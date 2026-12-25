@@ -2,201 +2,201 @@ Feynman.add('2-14', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 4,
-  "why": "<p>A divergence-free field can be represented as a curl. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Magnetic flux density is the curl of the vector potential. Locally, each component of <span class=\"fl-inline\">\\mathbf B</span> measures the circulation of <span class=\"fl-inline\">\\mathbf A</span> per unit area in a plane with that normal. A spatially varying potential can therefore generate a magnetic field.</p>",
   "other": {
-   "A": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: A divergence-free field can be represented as a curl. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: A divergence-free field can be represented as a curl. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"<b><i>B</i></b> <i>=-</i> ∇ <i>A</i> for every current geometry.\" That conflicts with the governing idea: A divergence-free field can be represented as a curl. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>A source and boundary conditions are needed to select a particular potential, with gauge freedom still available.</p>",
+   "B": "<p>A potential proportional to <span class=\"fl-inline\">\\hat{\\mathbf z}\\times\\mathbf r</span> has a nonzero uniform curl.</p>",
+   "D": "<p>The gradient of a vector contains a matrix of derivatives. The curl combines the antisymmetric derivatives into the required vector.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 4,
-  "why": "<p>A divergence-free field can be represented as a curl. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Substitute into the divergence to get <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=\\nabla\\cdot(\\nabla\\times\\mathbf A)</span>. Each mixed second derivative appears twice with opposite signs. For a smooth potential these pairs cancel, giving zero everywhere.</p>",
   "other": {
-   "A": "<p>This option says \"<b><i>B</i></b> <i>=-</i> ∇ <i>A</i> for every current geometry.\" That conflicts with the governing idea: A divergence-free field can be represented as a curl. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: A divergence-free field can be represented as a curl. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: A divergence-free field can be represented as a curl. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The gradient of a vector contains a matrix of derivatives. The curl combines the antisymmetric derivatives into the required vector.</p>",
+   "B": "<p>The divergence identity concerns magnetic flux and places no demand on destruction of electric charge.</p>",
+   "C": "<p>The divergence is zero for all smooth curls. The field itself still changes with its sources.</p>"
   }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The curl of a gradient is zero. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Replace <span class=\"fl-inline\">\\mathbf A</span> by <span class=\"fl-inline\">\\mathbf A+\\nabla\\psi</span>. The additional curl vanishes because the second mixed derivatives of smooth <span class=\"fl-inline\">\\psi</span> commute. The magnetic field and the magnetic force on a test charge at given velocity stay the same.</p>",
   "other": {
-   "A": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: The curl of a gradient is zero. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: The curl of a gradient is zero. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"Every gauge transformation changes the magnetic force.\" That conflicts with the governing idea: The curl of a gradient is zero. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The allowed transformation must respect the regularity and boundary conditions of the chosen description.</p>",
+   "B": "<p>A gauge change can preserve a nonzero field and a nonzero circulation.</p>",
+   "D": "<p>The magnetic force depends on the curl of the potential, which this change preserves.</p>"
   }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The curl of a gradient is zero. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>The added circulation is the line integral of a gradient. It equals the final value of <span class=\"fl-inline\">\\psi</span> minus its initial value. On a closed loop these coincide for a smooth single-valued function, so the circulation is unchanged.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: The curl of a gradient is zero. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: The curl of a gradient is zero. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"Every gauge transformation changes the magnetic force.\" That conflicts with the governing idea: The curl of a gradient is zero. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Adding a gradient changes the mathematical description while leaving the physical current and charges intact.</p>",
+   "B": "<p>Gauge invariance leaves the circulation free to depend on the linked flux and hence the source current.</p>",
+   "C": "<p>The magnetic force depends on the curl of the potential, which this change preserves.</p>"
   }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 6,
-  "why": "<p>A gauge condition selects a representative. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>The freedom to add a gradient allows us to choose a vector potential with <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>. Starting from another potential, solve <span class=\"fl-inline\">\\nabla^2\\psi=-\\nabla\\cdot\\mathbf A</span> with suitable boundary conditions. This is the Coulomb gauge.</p>",
   "other": {
-   "A": "<p>This option says \"It is a separately measurable law of nature.\" That conflicts with the governing idea: A gauge condition selects a representative. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: A gauge condition selects a representative. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: A gauge condition selects a representative. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Different gauges give the same magnetic field, so its measurement cannot independently fix this divergence.</p>",
+   "C": "<p>The Coulomb gauge sets only the divergence to zero. A potential identically zero throughout a region has zero curl there.</p>",
+   "D": "<p>The divergence condition is precisely the gauge choice that removes the first term.</p>"
   }
  },
  "MCQ-06": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A gauge condition selects a representative. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>The identity <span class=\"fl-inline\">\\nabla\\times(\\nabla\\times\\mathbf A)=\\nabla(\\nabla\\cdot\\mathbf A)-\\nabla^2\\mathbf A</span> has two terms. The first vanishes in this gauge. The steady curl law then reduces to <span class=\"fl-inline\">\\nabla^2\\mathbf A=-\\mu_0\\mathbf j</span>.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: A gauge condition selects a representative. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"It is a separately measurable law of nature.\" That conflicts with the governing idea: A gauge condition selects a representative. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: A gauge condition selects a representative. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The current density remains on the right of the simplified equation and determines the solution with boundary data.</p>",
+   "B": "<p>Different gauges give the same magnetic field, so its measurement cannot independently fix this divergence.</p>",
+   "C": "<p>This gauge imposes a condition on a potential and leaves every physical source unchanged.</p>"
   }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Take the curl and check the factor one half. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Align the uniform field with <span class=\"fl-inline\">z</span>. The potential <span class=\"fl-inline\">\\mathbf A=\\tfrac12\\mathbf B_0\\times\\mathbf r</span> then has <span class=\"fl-inline\">A_x=-B_0y/2</span> and <span class=\"fl-inline\">A_y=B_0x/2</span>. The difference <span class=\"fl-inline\">\\partial_x A_y-\\partial_y A_x</span> adds two halves of <span class=\"fl-inline\">B_0</span>, giving the required axial field.</p>",
   "other": {
-   "A": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Take the curl and check the factor one half. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"Its curl vanishes everywhere.\" That conflicts with the governing idea: Take the curl and check the factor one half. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Take the curl and check the factor one half. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>The origin and axis specify this particular symmetric choice of potential.</p>",
+   "B": "<p>The tangential potential varies with radius, and its curl equals the imposed uniform field.</p>",
+   "C": "<p>Only points on the chosen axis have zero potential in this gauge for nonzero field.</p>"
   }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Take the curl and check the factor one half. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>The cross product keeps only the displacement perpendicular to the field axis. At cylindrical distance <span class=\"fl-inline\">s</span> its magnitude is <span class=\"fl-inline\">B_0s</span>. The stated potential therefore has magnitude <span class=\"fl-inline\">B_0s/2</span>, zero on the axis and twice as large at twice the distance.</p>",
   "other": {
-   "B": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Take the curl and check the factor one half. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"Its curl vanishes everywhere.\" That conflicts with the governing idea: Take the curl and check the factor one half. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Take the curl and check the factor one half. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>A static uniform magnetic field can be represented without changing any source charge.</p>",
+   "C": "<p>The tangential potential varies with radius, and its curl equals the imposed uniform field.</p>",
+   "D": "<p>In the stated gauge the magnitude depends directly on the perpendicular distance from the axis.</p>"
   }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Apply Stokes' theorem to the vector-potential definition. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Stokes’s theorem converts circulation of <span class=\"fl-inline\">\\mathbf A</span> into the surface integral of <span class=\"fl-inline\">\\nabla\\times\\mathbf A</span>. Since the curl is <span class=\"fl-inline\">\\mathbf B</span>, the integral is the magnetic flux through a spanning surface with the corresponding orientation.</p>",
   "other": {
-   "B": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Apply Stokes' theorem to the vector-potential definition. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"It equals enclosed electric current rather than magnetic flux.\" That conflicts with the governing idea: Apply Stokes' theorem to the vector-potential definition. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Apply Stokes' theorem to the vector-potential definition. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>Reversing the loop traversal reverses the paired surface normal and the sign of the flux.</p>",
+   "C": "<p>Ampère’s law relates circulation of the magnetic field to current. Here the integrand is the vector potential.</p>",
+   "D": "<p>A loop enclosing nonzero magnetic flux has nonzero circulation of the potential.</p>"
   }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Apply Stokes' theorem to the vector-potential definition. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>A circle outside a long ideal solenoid lies where the magnetic field vanishes. Its spanning disk still crosses the field inside. The circulation of <span class=\"fl-inline\">\\mathbf A</span> around the circle equals that interior flux and can therefore be nonzero.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Apply Stokes' theorem to the vector-potential definition. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"It equals enclosed electric current rather than magnetic flux.\" That conflicts with the governing idea: Apply Stokes' theorem to the vector-potential definition. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Apply Stokes' theorem to the vector-potential definition. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Steady currents can maintain linked magnetic flux while electric charge is conserved.</p>",
+   "B": "<p>Ampère’s law relates circulation of the magnetic field to current. Here the integrand is the vector potential.</p>",
+   "D": "<p>The amount of linked flux depends on the source and on which part of the field the loop encloses.</p>"
   }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Use the double-curl identity after declaring the gauge. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> in the steady curl law and expand the double curl. In the Coulomb gauge <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>, so the only remaining term on the left is <span class=\"fl-inline\">-\\nabla^2\\mathbf A</span>. This fixes the source sign.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Use the double-curl identity after declaring the gauge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Use the double-curl identity after declaring the gauge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The source is charge density <i>ρ</i> rather than current.\" That conflicts with the governing idea: Use the double-curl identity after declaring the gauge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>A nonzero current density gives a nonzero vector Laplacian in the stated gauge.</p>",
+   "C": "<p>Without the gauge choice the gradient of the divergence must be retained.</p>",
+   "D": "<p>Charge density sources the electrostatic scalar potential. The magnetic vector potential uses current density.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Use the double-curl identity after declaring the gauge. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>In fixed Cartesian axes the unit vectors are constants. For example, the <span class=\"fl-inline\">x</span> equation reads <span class=\"fl-inline\">\\nabla^2 A_x=-\\mu_0 j_x</span>. The same scalar solution method applies separately to <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span>, with the gauge and boundary conditions checked for the combined vector.</p>",
   "other": {
-   "A": "<p>This option says \"The source is charge density <i>ρ</i> rather than current.\" That conflicts with the governing idea: Use the double-curl identity after declaring the gauge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Use the double-curl identity after declaring the gauge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Use the double-curl identity after declaring the gauge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Charge density sources the electrostatic scalar potential. The magnetic vector potential uses current density.</p>",
+   "C": "<p>Each Cartesian source component affects its corresponding potential through the Poisson equation.</p>",
+   "D": "<p>Steady divergence-free currents satisfy charge conservation while producing the magnetic potential.</p>"
   }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Use the Coulomb Green function component by component. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>In free space the solution kernel for a three-dimensional Poisson equation is <span class=\"fl-inline\">1/(4\\pi R)</span>, where <span class=\"fl-inline\">R=|\\mathbf r-\\mathbf r'|</span>. Multiply each source element by <span class=\"fl-inline\">\\mu_0\\mathbf j(\\mathbf r')\\,dV'</span> and add the vector contributions, with the potential vanishing at infinity.</p>",
   "other": {
-   "A": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Use the Coulomb Green function component by component. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The kernel is <i>R<sup>2</sup></i> in the denominator.\" That conflicts with the governing idea: Use the Coulomb Green function component by component. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Use the Coulomb Green function component by component. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Some components can cancel by symmetry, but the potential of a current distribution is generally nonzero.</p>",
+   "B": "<p>A spatial derivative of the inverse-distance kernel supplies the inverse-square factor in the field calculation.</p>",
+   "C": "<p>This integral assumes localized steady currents, the stated gauge and the free-space boundary condition.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Use the Coulomb Green function component by component. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Each current element contributes a vector parallel to its local current density and weighted by <span class=\"fl-inline\">1/R</span>. Two equal elements with opposite currents and equal distances therefore cancel at the observation point. The curl later produces the magnetic field.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Use the Coulomb Green function component by component. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The kernel is <i>R<sup>2</sup></i> in the denominator.\" That conflicts with the governing idea: Use the Coulomb Green function component by component. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Use the Coulomb Green function component by component. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Both source strength and distance enter the integrand, and current directions affect cancellation.</p>",
+   "B": "<p>A spatial derivative of the inverse-distance kernel supplies the inverse-square factor in the field calculation.</p>",
+   "C": "<p>A closed current distribution can generate this potential while maintaining constant charge density.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Component equations are scalar only in fixed directions. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>In a Cartesian basis the Laplacian passes through each constant unit vector. This reduces the magnetic vector equation to three scalar Poisson equations with sources proportional to <span class=\"fl-inline\">j_x</span>, <span class=\"fl-inline\">j_y</span> and <span class=\"fl-inline\">j_z</span>. Each component can be found by electrostatic methods.</p>",
   "other": {
-   "B": "<p>This option says \"Every radial component can be copied as though its basis were constant.\" That conflicts with the governing idea: Component equations are scalar only in fixed directions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Component equations are scalar only in fixed directions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Component equations are scalar only in fixed directions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>A radial unit vector rotates around the axis, so its angular derivative is nonzero.</p>",
+   "C": "<p>The fixed-basis condition justifies using the simple component analogy.</p>",
+   "D": "<p>A scalar Poisson problem with a nonzero component source generally has a nonzero solution.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Component equations are scalar only in fixed directions. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>The cylindrical vectors <span class=\"fl-inline\">\\hat{\\mathbf r}</span> and <span class=\"fl-inline\">\\hat{\\boldsymbol\\phi}</span> turn as the azimuth changes. Differentiating a vector field in that basis acts on the basis itself as well as the coefficients. Ignoring this can omit terms even in an axially symmetric problem.</p>",
   "other": {
-   "A": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Component equations are scalar only in fixed directions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"Every radial component can be copied as though its basis were constant.\" That conflicts with the governing idea: Component equations are scalar only in fixed directions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Component equations are scalar only in fixed directions. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>Changing coordinates or splitting a vector equation into components leaves the charge balance intact.</p>",
+   "B": "<p>A radial unit vector rotates around the axis, so its angular derivative is nonzero.</p>",
+   "D": "<p>The component source functions carry the current magnitude and the spatial geometry into the solution.</p>"
   }
  },
  "MCQ-17": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Use continuity and boundary falloff. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Steady charge density implies <span class=\"fl-inline\">\\nabla'\\cdot\\mathbf j=0</span> by continuity. Taking the divergence of the source integral converts its kernel derivative to a negative source derivative. Integration by parts leaves this zero current divergence and a boundary term that vanishes for localized currents.</p>",
   "other": {
-   "A": "<p>This option says \"A charging capacitor is exactly magnetostatic.\" That conflicts with the governing idea: Use continuity and boundary falloff. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "B": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Use continuity and boundary falloff. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Use continuity and boundary falloff. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>During capacitor charging, charge accumulates on the plates and the gap electric field changes.</p>",
+   "B": "<p>A uniform through-current can have zero divergence while remaining nonzero throughout a wire.</p>",
+   "D": "<p>Both steady flow and adequate decay of the current distribution are used to eliminate terms.</p>"
   }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Use continuity and boundary falloff. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>A steady current cannot simply stop at the end of a wire. Enclosing the end would give a net inflow that changes the charge there. A complete steady circuit includes return paths, so every such local current balance closes.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Use continuity and boundary falloff. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"A charging capacitor is exactly magnetostatic.\" That conflicts with the governing idea: Use continuity and boundary falloff. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Use continuity and boundary falloff. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>A divergence constraint permits many different closed circuits, each with its own potential.</p>",
+   "C": "<p>During capacitor charging, charge accumulates on the plates and the gap electric field changes.</p>",
+   "D": "<p>The requirement that steady currents have no unbalanced endpoints follows from charge conservation.</p>"
   }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Current distribution differs from electrostatic surface charge. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>For uniform axial current, every equal patch of cross-section carries the same current per area. Since the disk area is <span class=\"fl-inline\">\\pi a^2</span> and the total is <span class=\"fl-inline\">I</span>, division gives <span class=\"fl-inline\">j_z=I/(\\pi a^2)</span> with the chosen current direction positive.</p>",
   "other": {
-   "B": "<p>This option says \"No gauge, boundary, orientation, or steady-current assumption is ever needed.\" That conflicts with the governing idea: Current distribution differs from electrostatic surface charge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The result is zero for every current and observation point.\" That conflicts with the governing idea: Current distribution differs from electrostatic surface charge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"All direct current must lie on the wire surface.\" That conflicts with the governing idea: Current distribution differs from electrostatic surface charge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "B": "<p>The result uses uniformity, the wire radius and a direction along its axis.</p>",
+   "C": "<p>A finite current through a finite cross-section requires nonzero mean current density.</p>",
+   "D": "<p>A steady volume current can fill a conducting wire. The stated model explicitly assumes uniform density.</p>"
   }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Current distribution differs from electrostatic surface charge. This option preserves the source-observer direction, gauge-invariant relation, and distance scaling required by the stated geometry. It also survives a curl, flux, or limiting-case check.</p>",
+  "why": "<p>Integrating <span class=\"fl-inline\">j_z</span> over a concentric disk of radius <span class=\"fl-inline\">r\\le a</span> gives <span class=\"fl-inline\">I_{\\rm enc}=I r^2/a^2</span>. At <span class=\"fl-inline\">r=a</span> this recovers the whole current, and at half the radius it gives one quarter.</p>",
   "other": {
-   "A": "<p>This option says \"The result must be independent of current, distance, and source geometry.\" That conflicts with the governing idea: Current distribution differs from electrostatic surface charge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "C": "<p>This option says \"The conclusion requires electric charge to be destroyed.\" That conflicts with the governing idea: Current distribution differs from electrostatic surface charge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>",
-   "D": "<p>This option says \"All direct current must lie on the wire surface.\" That conflicts with the governing idea: Current distribution differs from electrostatic surface charge. It either changes a gauge convention into a physical law, reverses a cross product, confuses current with flux, applies the wrong power of distance, or ignores circuit closure.</p>"
+   "A": "<p>At fixed total current, doubling the wire radius reduces uniform current density by a factor of four.</p>",
+   "C": "<p>The same total current crosses successive complete sections in steady operation, consistent with charge balance.</p>",
+   "D": "<p>A steady volume current can fill a conducting wire. The stated model explicitly assumes uniform density.</p>"
   }
  },
  "MCQ-21": {

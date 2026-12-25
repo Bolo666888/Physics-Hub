@@ -3,222 +3,242 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>Which statement about vector-potential definition is correct?</p>",
+   "prompt": "<p>Which operation on a magnetic vector potential <span class=\"fl-inline\">\\mathbf A</span> gives the magnetic field <span class=\"fl-inline\">\\mathbf B</span>?</p>",
    "choices": [
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "The result is zero for every current and observation point.",
-    "<b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>.",
+    "<span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>.",
     "<b><i>B</i></b> <i>=-</i> ∇ <i>A</i> for every current geometry."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>.</p>",
+   "prompt": "<p><span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "<b><i>B</i></b> <i>=-</i> ∇ <i>A</i> for every current geometry.",
     "The conclusion requires electric charge to be destroyed.",
-    "The result must be independent of current, distance, and source geometry.",
+    "The magnetic field must be independent of the current and geometry.",
     "Magnetic divergence then vanishes identically."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>Which statement about gauge freedom is correct?</p>",
+   "prompt": "<p>Which change to a smooth vector potential leaves its magnetic field unchanged?</p>",
    "choices": [
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "The result is zero for every current and observation point.",
-    "<b><i>A</i></b> <i>+</i> ∇ <i>ψ</i> gives the same magnetic field as <b><i>A</i></b>.",
+    "<span class=\"fl-inline\">\\mathbf A+\\nabla\\psi</span> gives the same magnetic field as <span class=\"fl-inline\">\\mathbf A</span>.",
     "Every gauge transformation changes the magnetic force."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <b><i>A</i></b> <i>+</i> ∇ <i>ψ</i> gives the same magnetic field as <b><i>A</i></b>.</p>",
+   "prompt": "<p><span class=\"fl-inline\">\\mathbf A+\\nabla\\psi</span> gives the same magnetic field as <span class=\"fl-inline\">\\mathbf A</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion requires electric charge to be destroyed.",
     "The result must be independent of current, distance, and source geometry.",
     "Every gauge transformation changes the magnetic force.",
     "Closed-loop circulation is unchanged for smooth single-valued <i>ψ</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which statement about magnetostatic gauge is correct?</p>",
+   "prompt": "<p>Which gauge choice simplifies the equation for the vector potential of steady currents?</p>",
    "choices": [
     "It is a separately measurable law of nature.",
-    "A convenient steady-current choice is ∇ <i>·</i> <b><i>A</i></b> <i>=0</i>.",
-    "The result is zero for every current and observation point.",
+    "A convenient steady-current choice is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>.",
+    "The vector potential must vanish throughout every region with zero divergence.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: A convenient steady-current choice is ∇ <i>·</i> <b><i>A</i></b> <i>=0</i>.</p>",
+   "prompt": "<p>A convenient steady-current choice is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of current, distance, and source geometry.",
     "It is a separately measurable law of nature.",
     "The conclusion requires electric charge to be destroyed.",
     "It simplifies the double curl to a vector Laplacian."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>Which statement about uniform-field potential is correct?</p>",
+   "prompt": "<p>Which vector potential represents a uniform magnetic field <span class=\"fl-inline\">\\mathbf B_0</span>?</p>",
    "choices": [
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "Its curl vanishes everywhere.",
     "The result is zero for every current and observation point.",
-    "<b><i>A</i></b> <i>=½</i> <b><i>B</i></b><i><sub>0</sub>×</i> <b><i>r</i></b> represents uniform <b><i>B</i></b><i><sub>0</sub></i>."
-   ]
+    "<span class=\"fl-inline\">\\mathbf A=\\tfrac12\\mathbf B_0\\times\\mathbf r</span> represents a uniform field <span class=\"fl-inline\">\\mathbf B_0</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <b><i>A</i></b> <i>=½</i> <b><i>B</i></b><i><sub>0</sub>×</i> <b><i>r</i></b> represents uniform <b><i>B</i></b><i><sub>0</sub></i>.</p>",
+   "prompt": "<p><span class=\"fl-inline\">\\mathbf A=\\tfrac12\\mathbf B_0\\times\\mathbf r</span> represents a uniform field <span class=\"fl-inline\">\\mathbf B_0</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "Its magnitude grows linearly with distance from the axis.",
     "The conclusion requires electric charge to be destroyed.",
     "Its curl vanishes everywhere.",
     "The result must be independent of current, distance, and source geometry."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Which statement about flux-circulation relation is correct?</p>",
+   "prompt": "<p>What does the circulation of the vector potential around an oriented loop measure?</p>",
    "choices": [
-    "<i>∮</i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=Φ<sub>B</sub></i>.",
+    "<span class=\"fl-inline\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell=\\Phi_B</span>.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "It equals enclosed electric current rather than magnetic flux.",
     "The result is zero for every current and observation point."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <i>∮</i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=Φ<sub>B</sub></i>.</p>",
+   "prompt": "<p><span class=\"fl-inline\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell=\\Phi_B</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion requires electric charge to be destroyed.",
     "It equals enclosed electric current rather than magnetic flux.",
     "A nonzero loop integral may surround zero local exterior field.",
     "The result must be independent of current, distance, and source geometry."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>Which statement about vector Poisson equation is correct?</p>",
+   "prompt": "<p>What equation does the steady vector potential obey in the Coulomb gauge?</p>",
    "choices": [
     "The result is zero for every current and observation point.",
-    "In the chosen gauge, ∇ <i><sup>2</sup></i> <b><i>A</i></b> <i>=-μ<sub>0</sub></i> <b><i>j</i></b>.",
+    "In the Coulomb gauge, <span class=\"fl-inline\">\\nabla^2\\mathbf A=-\\mu_0\\mathbf j</span> for steady currents.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "The source is charge density <i>ρ</i> rather than current."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: In the chosen gauge, ∇ <i><sup>2</sup></i> <b><i>A</i></b> <i>=-μ<sub>0</sub></i> <b><i>j</i></b>.</p>",
+   "prompt": "<p>In the Coulomb gauge, <span class=\"fl-inline\">\\nabla^2\\mathbf A=-\\mu_0\\mathbf j</span> for steady currents. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The source is charge density <i>ρ</i> rather than current.",
     "Each fixed Cartesian component resembles a scalar Poisson problem.",
     "The result must be independent of current, distance, and source geometry.",
     "The conclusion requires electric charge to be destroyed."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>Which statement about current source integral is correct?</p>",
+   "prompt": "<p>What is the free-space vector potential of a localized steady current density in the Coulomb gauge?</p>",
    "choices": [
     "The result is zero for every current and observation point.",
     "The kernel is <i>R<sup>2</sup></i> in the denominator.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "<b><i>A</i></b> <i>=(μ<sub>0</sub>/4π)∫</i> <b><i>j</i></b> <i>/R dV'</i>."
-   ]
+    "<span class=\"fl-inline\">\\displaystyle\\mathbf A=\\frac{\\mu_0}{4\\pi}\\int\\frac{\\mathbf j(\\mathbf r')}{R}\\,dV'</span>, where <span class=\"fl-inline\">R=|\\mathbf r-\\mathbf r'|</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: <b><i>A</i></b> <i>=(μ<sub>0</sub>/4π)∫</i> <b><i>j</i></b> <i>/R dV'</i>.</p>",
+   "prompt": "<p><span class=\"fl-inline\">\\displaystyle\\mathbf A=\\frac{\\mu_0}{4\\pi}\\int\\frac{\\mathbf j(\\mathbf r')}{R}\\,dV'</span>, where <span class=\"fl-inline\">R=|\\mathbf r-\\mathbf r'|</span>. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of current, distance, and source geometry.",
     "The kernel is <i>R<sup>2</sup></i> in the denominator.",
     "The conclusion requires electric charge to be destroyed.",
     "Current direction is retained while distance supplies scalar weighting."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>Which statement about fixed-component analogy is correct?</p>",
+   "prompt": "<p>How can the electrostatic Poisson equation help us solve a vector-potential problem?</p>",
    "choices": [
     "The electrostatic analogy works directly for fixed Cartesian components.",
     "Every radial component can be copied as though its basis were constant.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "The result is zero for every current and observation point."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The electrostatic analogy works directly for fixed Cartesian components.</p>",
+   "prompt": "<p>The electrostatic analogy works directly for fixed Cartesian components. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The conclusion requires electric charge to be destroyed.",
     "Every radial component can be copied as though its basis were constant.",
     "A changing cylindrical basis requires additional derivative care.",
     "The result must be independent of current, distance, and source geometry."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which statement about steady-current consistency is correct?</p>",
+   "prompt": "<p>What condition on a localized source supports the usual magnetostatic potential integral?</p>",
    "choices": [
     "A charging capacitor is exactly magnetostatic.",
     "The result is zero for every current and observation point.",
-    "∇ <i>·</i> <b><i>j</i></b> <i>=0</i> supports the chosen source integral and gauge.",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span> supports the magnetostatic source integral and Coulomb gauge.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: ∇ <i>·</i> <b><i>j</i></b> <i>=0</i> supports the chosen source integral and gauge.</p>",
+   "prompt": "<p><span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span> supports the magnetostatic source integral and Coulomb gauge. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of current, distance, and source geometry.",
     "A complete circuit has no current endpoints.",
     "A charging capacitor is exactly magnetostatic.",
     "The conclusion requires electric charge to be destroyed."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>Which statement about wire current density is correct?</p>",
+   "prompt": "<p>A long cylindrical wire of radius <span class=\"fl-inline\">a</span> carries a steady current <span class=\"fl-inline\">I</span> distributed uniformly over its cross-section. What is the current density?</p>",
    "choices": [
-    "A uniform wire has <i>j<sub>z</sub>=I/(π a<sup>2</sup>)</i> inside.",
+    "For a uniform current along the wire axis, <span class=\"fl-inline\">j_z=I/(\\pi a^2)</span> inside.",
     "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
     "The result is zero for every current and observation point.",
     "All direct current must lie on the wire surface."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: A uniform wire has <i>j<sub>z</sub>=I/(π a<sup>2</sup>)</i> inside.</p>",
+   "prompt": "<p>For a uniform current along the wire axis, <span class=\"fl-inline\">j_z=I/(\\pi a^2)</span> inside. Which conclusion or test follows from this statement?</p>",
    "choices": [
     "The result must be independent of current, distance, and source geometry.",
     "Cross-sectional integration recovers total current.",
     "The conclusion requires electric charge to be destroyed.",
     "All direct current must lie on the wire surface."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-21",
