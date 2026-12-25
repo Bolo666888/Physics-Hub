@@ -369,95 +369,104 @@ Feynman.add('1-43', 'practice', {
     "doubles.",
     "stays fixed.",
     "quadruples."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>For several independent ionic species, total conductivity is</p>",
+   "prompt": "<p>For several independent ionic species with mechanical mobilities <span class=\"fl-inline\">\\mu_s</span>, how is total conductivity obtained?</p>",
    "choices": [
-    "the product of all species conductivities.",
-    "the sum of their individual <i>n<sub>s</sub>q<sub>s</sub><sup>2</sup>μ<sub>s</sub></i> contributions.",
-    "zero whenever both signs are present.",
-    "determined only by the heaviest species."
-   ]
+    "Multiply all the individual conductivities.",
+    "Sum the individual <span class=\"fl-inline\">n_s q_s^2\\mu_s</span> contributions.",
+    "Set it to zero whenever both charge signs are present.",
+    "Include only the heaviest species."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
    "prompt": "<p>Ohmic conductivity can fail at large field if</p>",
    "choices": [
-    "the charge is nonzero.",
-    "the units of current remain amperes.",
-    "the plate area is measurable.",
+    "The charges are nonzero and their mobilities remain fixed.",
+    "The current reverses when the voltage reverses.",
+    "The current doubles exactly when the voltage doubles at every operating point.",
     "carrier density, mobility, or field uniformity changes with the applied voltage."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 10,
    "prompt": "<p>Diffusion differs from convection because diffusion is</p>",
    "choices": [
-    "the transport of all particles by a common wind only.",
-    "possible only when the bulk speed is infinite.",
-    "a process with no random molecular motion.",
-    "molecular transport relative to the local bulk flow driven by concentration nonuniformity."
-   ]
+    "Carriage of all particles by the bulk wind.",
+    "Possible only when the fluid as a whole is moving.",
+    "A process without random molecular motion.",
+    "Molecular transport relative to the local bulk flow driven by concentration nonuniformity."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
    "page": 11,
    "prompt": "<p>Fick's first law in one dimension is</p>",
    "choices": [
-    "<i>J<sub>x</sub>=-D dn/dx</i>.",
-    "<i>J<sub>x</sub>=-n/D</i>.",
-    "<i>J<sub>x</sub>=D d<sup>2</sup>n/dx<sup>2</sup></i>.",
-    "<i>J<sub>x</sub>=+D dn/dx</i> for passive diffusion."
-   ]
+    "<span class=\"fl-inline\">J_x=-D\\,dn/dx</span>",
+    "<span class=\"fl-inline\">J_x=-n/D</span>",
+    "<span class=\"fl-inline\">J_x=D\\,d^2n/dx^2</span>",
+    "<span class=\"fl-inline\">J_x=+D\\,dn/dx</span> for passive diffusion"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>If <i>dn/dx&gt;0</i>, passive diffusive flux points</p>",
+   "prompt": "<p>In an isotropic medium with no bulk motion or external force, concentration varies only with <span class=\"fl-inline\">x</span>. If <span class=\"fl-inline\">dn/dx&gt;0</span>, which way does passive diffusive flux point?</p>",
    "choices": [
     "toward positive <i>x</i>.",
     "toward negative <i>x</i>.",
     "in no direction because the gradient is nonzero.",
     "perpendicular to the <i>x</i>-axis."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>The simple isotropic gas estimate for diffusion coefficient is</p>",
+   "prompt": "<p>For the chapter’s isotropic gas estimate, which expression gives the diffusion coefficient from mean free path <span class=\"fl-inline\">\\ell</span> and representative speed <span class=\"fl-inline\">v</span>?</p>",
    "choices": [
-    "<i>D=3lv<sup>2</sup></i>.",
-    "<i>D=3l/v</i>.",
-    "<i>D=l/(3v)</i>.",
-    "<i>D=lv/3</i>."
-   ]
+    "<span class=\"fl-inline\">D=3\\ell v^2</span>",
+    "<span class=\"fl-inline\">D=3\\ell/v</span>",
+    "<span class=\"fl-inline\">D=\\ell/(3v)</span>",
+    "<span class=\"fl-inline\">D=\\ell v/3</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>The factor one third in the gas diffusion estimate chiefly reflects</p>",
+   "prompt": "<p>In the isotropic gas estimate <span class=\"fl-inline\">D\\simeq\\ell v/3</span>, where does the factor <span class=\"fl-inline\">1/3</span> come from?</p>",
    "choices": [
-    "three particles collide at once in every event.",
-    "space has one direction.",
-    "mean free path is three times container length.",
-    "<i>mean(v<sub>x</sub><sup>2</sup>)=mean(v<sup>2</sup>)/3</i> for isotropic velocities."
-   ]
+    "Three particles collide simultaneously in each event.",
+    "Only one of the three velocity components exists for each molecule.",
+    "A mean free path is three times the container length.",
+    "<span class=\"fl-inline\">\\langle v_x^2\\rangle=\\langle v^2\\rangle/3</span> for isotropic velocities."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>With force mobility <i>μ</i>, the Einstein relation is</p>",
+   "prompt": "<p>What is the Einstein relation for mechanical mobility <span class=\"fl-inline\">\\mu</span> per applied force in thermal equilibrium?</p>",
    "choices": [
-    "<i>D=μ/(kT)</i>.",
-    "<i>D=kT/μ</i>.",
-    "<i>D=μ kT</i>.",
-    "<i>D=mμ</i>."
-   ]
+    "<span class=\"fl-inline\">D=\\mu/(kT)</span>",
+    "<span class=\"fl-inline\">D=kT/\\mu</span>",
+    "<span class=\"fl-inline\">D=\\mu kT</span>",
+    "<span class=\"fl-inline\">D=m\\mu</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
@@ -468,7 +477,8 @@ Feynman.add('1-43', 'practice', {
     "force-driven drift balances diffusive flux.",
     "diffusion coefficient becomes zero.",
     "the Boltzmann factor is uniform for every potential."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",

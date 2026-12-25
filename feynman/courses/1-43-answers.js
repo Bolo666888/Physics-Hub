@@ -302,52 +302,102 @@ Feynman.add('1-43', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Twice the cross-sectional area provides twice as many parallel carrier paths.</p>"
+  "why": "<p>At fixed conductivity <span class=\"fl-inline\">\\sigma</span> and separation <span class=\"fl-inline\">b</span>, the conductance is <span class=\"fl-inline\">G=I/V=\\sigma A/b</span>. Doubling <span class=\"fl-inline\">A</span> doubles the number of carriers crossing in a given time under the same field.</p>",
+  "other": {
+   "A": "<p>Resistance halves when the area doubles. Conductance is its reciprocal.</p>",
+   "C": "<p>Conductivity stays fixed because the material is unchanged. Conductance includes the geometry.</p>",
+   "D": "<p>Doubling both linear dimensions of a rectangular plate would quadruple the area. The question doubles the area itself.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Linear currents add, and each species' signed drift and charge combine into a positive response magnitude.</p>"
+  "why": "<p>Each species responds to the same field and contributes <span class=\"fl-inline\">j_s=n_s q_s^2\\mu_s E</span> for a positive mobility per unit force. Add the currents and divide by the field,</p><span class=\"fl-display\">\\sigma=\\sum_s n_s q_s^2\\mu_s.</span>",
+  "other": {
+   "A": "<p>Products of conductivities have the wrong dimensions. The carriers provide parallel current contributions.</p>",
+   "C": "<p>Neutrality constrains the charge density <span class=\"fl-inline\">\\sum_s n_s q_s</span>, while the conductivity depends on charge squared.</p>",
+   "D": "<p>A lighter and more mobile species can supply most of the current even at a smaller density.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 21,
-  "why": "<p>The derivation assumes fixed populations, linear mobility, and negligible space charge or recombination change.</p>"
+  "why": "<p>In the uniform one-species model,</p><span class=\"fl-display\">\\frac IV=nq^2\\mu\\frac Ab.</span><p>A large voltage can heat carriers, create new ions or build up space charge. The inferred conductance can then depend on voltage through the carrier distribution or the internal field.</p>",
+  "other": {
+   "A": "<p>Nonzero charge and fixed mobility are consistent with the ordinary linear current law.</p>",
+   "B": "<p>The Ohmic law <span class=\"fl-inline\">I=GV</span> already predicts a change of current sign at reversed bias.</p>",
+   "C": "<p>Proportional growth is the expected behavior under the Ohmic model, so it offers no evidence of a breakdown.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Convection contributes <i>n</i> <b><i>u</i></b>, whereas diffusion contributes a down-gradient relative flux.</p>"
+  "why": "<p>In a dilute isothermal mixture the number flux in the laboratory can be written</p><span class=\"fl-display\">J_x=n u_x-D\\frac{dn}{dx}.</span><p>The first term carries the species along with the bulk flow. The second gives net spreading relative to that flow even in a stationary fluid.</p>",
+  "other": {
+   "A": "<p>The bulk wind supplies the convective term <span class=\"fl-inline\">nu_x</span>.</p>",
+   "B": "<p>Molecules can cross a plane unequally from the two sides of a resting fluid when the concentration differs.</p>",
+   "C": "<p>Random molecular motion supplies crossings in both directions. Their rates differ in a concentration gradient.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Flux is proportional to the first spatial gradient and points down it; the second derivative enters the evolution equation after conservation.</p>"
+  "why": "<p>A small positive density gradient means more particles arrive from the right. The local flux therefore points toward decreasing <span class=\"fl-inline\">x</span>. For <span class=\"fl-inline\">D&gt;0</span> Fick’s first law is</p><span class=\"fl-display\">J_x=-D\\frac{dn}{dx}.</span>",
+  "other": {
+   "B": "<p>This predicts flow even at constant density and lacks the required units of number per area per time.</p>",
+   "C": "<p>With constant <span class=\"fl-inline\">D</span> the second derivative gives <span class=\"fl-inline\">\\partial n/\\partial t</span> through conservation of particles.</p>",
+   "D": "<p>A positive coefficient here would drive particles up the concentration gradient and amplify inhomogeneity.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The negative sign in Fick's law sends particles from the higher density on the right toward lower density on the left.</p>"
+  "why": "<p>If <span class=\"fl-inline\">dn/dx&gt;0</span>, the concentration rises toward the right. Fick’s law <span class=\"fl-inline\">J_x=-D\\,dn/dx</span> with <span class=\"fl-inline\">D&gt;0</span> gives <span class=\"fl-inline\">J_x&lt;0</span>, a net flow toward smaller <span class=\"fl-inline\">x</span>.</p>",
+  "other": {
+   "A": "<p>Moving toward positive <span class=\"fl-inline\">x</span> would transport particles into the more concentrated region.</p>",
+   "C": "<p>A nonzero gradient unbalances the opposing crossing rates and gives a net current.</p>",
+   "D": "<p>With variation only along <span class=\"fl-inline\">x</span> and isotropic diffusion there is no transverse gradient to drive such a current.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 23,
-  "why": "<p>A flight length times speed has diffusion units, and isotropic directional averaging supplies one third.</p>"
+  "why": "<p>At fixed speed <span class=\"fl-inline\">v</span> with an exponential direction-memory time <span class=\"fl-inline\">\\tau</span>, the component correlation contributes <span class=\"fl-inline\">D=\\langle v_x^2\\rangle\\tau</span>. Isotropy gives <span class=\"fl-inline\">\\langle v_x^2\\rangle=v^2/3</span>. Substituting <span class=\"fl-inline\">\\ell=v\\tau</span> yields</p><span class=\"fl-display\">D=\\frac{v^2\\tau}{3}=\\frac{\\ell v}{3}.</span>",
+  "other": {
+   "A": "<p>Multiplying length by speed squared gives cubic length per time squared. Diffusion requires area per time.</p>",
+   "B": "<p>The quotient <span class=\"fl-inline\">\\ell/v</span> is a flight time. Multiplying it by three still leaves a time.</p>",
+   "C": "<p>Isotropic averaging supplies the factor of one third, but dividing the path by speed gives the wrong units.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Three equivalent Cartesian components share the total mean squared speed.</p>"
+  "why": "<p>For isotropic velocities <span class=\"fl-inline\">x,y,z</span> are equivalent. Add their mean squares to obtain</p><span class=\"fl-display\">\\langle v^2\\rangle=3\\langle v_x^2\\rangle.</span><p>Transport across a plane depends on the normal component, which accounts for the one-third factor.</p>",
+  "other": {
+   "A": "<p>The factor already occurs when collisions involve only two partners.</p>",
+   "B": "<p>A molecule can have all three velocity components. Averaging over directions gives equal mean squares.</p>",
+   "C": "<p>The mean path is determined by collision statistics and can be much smaller than the container size.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Mobility times thermal energy has units of area per time and follows from zero flux in a Boltzmann profile.</p>"
+  "why": "<p>The equilibrium Boltzmann profile satisfies <span class=\"fl-inline\">dn/dx=nF/(kT)</span> under a weak conservative force. Requiring zero total number flux gives</p><span class=\"fl-display\">-D\\frac{nF}{kT}+n\\mu F=0.</span><p>Canceling a nonzero test force and density yields <span class=\"fl-inline\">D=\\mu kT</span>.</p>",
+  "other": {
+   "A": "<p>The density gradient needed to balance a given force decreases on heating, so the required diffusion coefficient increases at fixed mobility.</p>",
+   "B": "<p>At fixed temperature more mechanical mobility means greater diffusion, while this expression gives the opposite trend.</p>",
+   "D": "<p>Mass times force mobility gives the momentum relaxation time in the simple model.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 25,
-  "why": "<p>The total current is zero, not each microscopic flux component.</p>"
+  "why": "<p>In gravity, an isothermal gas can be denser at low heights. Upward diffusion then opposes downward drift. Its total particle current vanishes when</p><span class=\"fl-display\">-D\\frac{dn}{dx}+n\\mu F=0.</span><p>Individual molecules continue moving in both directions.</p>",
+  "other": {
+   "A": "<p>Thermal velocities remain distributed at any finite temperature in the classical model.</p>",
+   "C": "<p>The diffusion coefficient can stay positive. The force supplies a second current that cancels the diffusive contribution.</p>",
+   "D": "<p>The factor <span class=\"fl-inline\">e^{-U(x)/(kT)}</span> varies with position when <span class=\"fl-inline\">U</span> varies. This is the source of the equilibrium density gradient.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
