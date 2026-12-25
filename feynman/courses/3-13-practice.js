@@ -604,7 +604,8 @@ Feynman.add('3-13', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Nearest-neighbor equation",
-   "prompt": "<p>A chain has one equivalent orbital per site, on-site energy <i>E<sub>0</sub></i>, and hopping matrix element <i>-A</i>.</p><p><b>(a) (3 points)</b> Write <i>|ψ</i>⟩<i>=Σ<sub>n</sub>C<sub>n</sub>|n</i>⟩, state the site-basis and hopping assumptions, and give the finite-packet normalization.</p><p><b>(b) (3 points)</b> Project Schrödinger's equation onto ⟨ <i>n|</i> to derive the nearest-neighbor evolution equation with on-site energy <i>E<sub>0</sub></i> and hopping <i>-A</i>.</p><p><b>(c) (3 points)</b> Starting from <i>ρ<sub>n</sub>=|C<sub>n</sub>|<sup>2</sup></i>, derive <i>(d(ρ)/dt)<sub>n</sub>=J<sub>n-1→ n</sub>-J<sub>n→ n+1</sub></i> and identify the directed bond current.</p><p><b>(d) (3 points)</b> Add next-nearest-neighbor matrix element <i>-B</i>; write the modified recurrence and predict the additional term in <i>E(k)</i>.</p>"
+   "prompt": "<p>A uniform chain of spacing <span class=\"fl-inline\">b</span> has one equivalent orbital per site, on-site energy <span class=\"fl-inline\">E_0</span> and real nearest-neighbor hopping <span class=\"fl-inline\">-A</span>.</p><p><b>(a) (3 points)</b> Expand a state in the site basis, state the assumptions and normalize a finite packet.</p><p><b>(b) (3 points)</b> Project the Schrödinger equation onto <span class=\"fl-inline\">\\langle n|</span> to derive the site equations.</p><p><b>(c) (3 points)</b> From <span class=\"fl-inline\">\\rho_n=|C_n|^2</span>, derive <span class=\"fl-inline\">\\dot\\rho_n=J_{n-1\\to n}-J_{n\\to n+1}</span> and identify the signed current on each bond.</p><p><b>(d) (3 points)</b> Add real next-nearest-neighbor matrix element <span class=\"fl-inline\">-B</span>. Write the new recurrence and find its contribution to the dispersion <span class=\"fl-inline\">E(k)</span>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
