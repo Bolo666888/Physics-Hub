@@ -268,7 +268,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A conductor and a prescribed uniform surface shell share this spherical result, although their charge behavior under perturbation differs. Zero interior field does not mean zero potential; it means spatially constant potential.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-20-10.webp\" alt=\"Spherical Shell Field · + · direction is tangent; density represents magnitude\"></button><figcaption>A charged spherical shell has zero interior field but a nonzero constant interior potential.</figcaption></figure>",
+    "body": "<p>A conductor and a prescribed uniform surface shell share this spherical result, although their charge behavior under perturbation differs. Zero interior field does not mean zero potential; it means spatially constant potential.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"427\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii05-shell.svg\" alt=\"Inside radius R, the field vanishes while potential is constant. Outside, field and potential fall as the inverse square and inverse radius respectively. Each plot uses its own exterior surface value as one.\"></button><figcaption>For a positive shell, each graph uses its own value just outside the surface as the unit. The interior potential is constant and the field vanishes. Potential is zero at infinity.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -311,7 +311,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Experimental confirmation always has a scale range and uncertainty. 'Exactly' is a claim about the physical law; measurements bound deviation parameters rather than proving a real-number exponent with infinite precision.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-23-17.webp\" alt=\"Inverse Square Test · Inverse · input · Square · relation · Test · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>Concentric-sphere flux tests convert a small exponent deviation into a measurable radial trend.</figcaption></figure>",
+    "body": "<p>Experimental confirmation always has a scale range and uncertainty. 'Exactly' is a claim about the physical law; measurements bound deviation parameters rather than proving a real-number exponent with infinite precision.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"424\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii05-exponent.svg\" alt=\"The flux ratio for spheres of radii 2R and R falls as 2 to the power minus delta. It is one at zero, about 1.15 at minus 0.2 and about 0.87 at plus 0.2.\"></button><figcaption>Vary the power of the radial decay by a small amount. A positive change makes the outer sphere’s flux smaller. The inverse-square law gives equal fluxes.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
@@ -397,7 +397,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A closed conductor shields an empty cavity from external static fields. With an internal charge the cavity field need not be zero and depends on geometry, but the surrounding conducting material remains field-free in equilibrium.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-05T-28-17.webp\" alt=\"Conductor Cavity · Conductor · input · Cavity · relation · Cavity · prediction · define the system, apply the field law, then test a limit\"></button><figcaption>Gaussian and uniqueness arguments fix shielding and induced-charge totals in a conductor cavity.</figcaption></figure>",
+    "body": "<p>A closed conductor shields an empty cavity from external static fields. With an internal charge the cavity field need not be zero and depends on geometry, but the surrounding conducting material remains field-free in equilibrium.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img width=\"760\" height=\"460\" loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii05-cavity.svg\" alt=\"A positive point charge at the center of a spherical cavity induces minus q on the cavity wall and plus q outside a neutral isolated conductor. The green Gaussian surface lies in the metal.\"></button><figcaption>The dashed surface lies in field-free metal and encloses zero total charge. The cavity charge and the induced inner charge cancel. The conductor itself remains neutral.</figcaption></figure>",
     "heading": "Physical picture",
     "major": true
    },
