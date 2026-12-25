@@ -2,71 +2,71 @@ Feynman.add('2-18', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Electric divergence is set by local charge density.</p>",
+  "why": "<p>A small volume <span class=\"fl-inline\">dV</span> contains charge <span class=\"fl-inline\">\\rho\\,dV</span>. Dividing the electric flux out of its boundary by its volume and taking the limit gives Gauss's local law,</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0.</span>",
   "other": {
-   "B": "<p>The option states \"∇ <i>·</i> <b><i>B</i></b> <i>=ρ/ε<sub>0</sub></i>.\" It conflicts with the controlling result: Electric divergence is set by local charge density. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"∇ <i>×</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>.\" It conflicts with the controlling result: Electric divergence is set by local charge density. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"∇ <i>×</i> <b><i>B</i></b> <i>=-ρ/ε<sub>0</sub></i>.\" It conflicts with the controlling result: Electric divergence is set by local charge density. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>A closed surface has zero net magnetic flux even when it encloses electric charge.</p>",
+   "C": "<p>Curl describes local circulation. Its output is a vector, whereas <span class=\"fl-inline\">\\rho/\\epsilon_0</span> is a scalar.</p>",
+   "D": "<p>Magnetic curl depends on current density and changing electric field. A stationary point charge alone gives no such circulation.</p>"
   }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Faraday's law contains the negative time derivative of magnetic field.</p>",
+  "why": "<p>Keep the loop fixed and orient it by the surface normal. Stokes's theorem turns Faraday's circulation law into</p><span class=\"fl-display\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B.</span><p>For an increasing field into the page, the induced electric field circulates counterclockwise as seen by the reader.</p>",
   "other": {
-   "A": "<p>The option states \"∇ <i>×</i> <b><i>E</i></b> <i>=0</i> for every situation.\" It conflicts with the controlling result: Faraday's law contains the negative time derivative of magnetic field. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"∇ <i>×</i> <b><i>E</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b>.\" It conflicts with the controlling result: Faraday's law contains the negative time derivative of magnetic field. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"∇ <i>·</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>.\" It conflicts with the controlling result: Faraday's law contains the negative time derivative of magnetic field. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Zero electric curl applies when the magnetic field is time independent. A ramped solenoid provides a counterexample.</p>",
+   "C": "<p>The term <span class=\"fl-inline\">\\mu_0\\mathbf j</span> occurs in the magnetic curl law. A steady wire can carry current with zero electric curl.</p>",
+   "D": "<p>Electric divergence measures the signed flux out of a volume. Faraday's law concerns circulation along its chosen loop.</p>"
   }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The magnetic divergence law excludes isolated classical magnetic charge.</p>",
+  "why": "<p>Integrate over a volume <span class=\"fl-inline\">V</span> and apply the divergence theorem,</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf B\\cdot d\\mathbf a</span><span class=\"fl-display\">=\\int_V \\nabla\\cdot\\mathbf B\\,dV=0.</span><p>Flux can enter one side and leave the other. Only the signed sum must vanish.</p>",
   "other": {
-   "A": "<p>The option states \"Magnetic field cannot change with time..\" It conflicts with the controlling result: The magnetic divergence law excludes isolated classical magnetic charge. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Magnetic field is zero everywhere..\" It conflicts with the controlling result: The magnetic divergence law excludes isolated classical magnetic charge. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"Magnetic circulation is zero around every loop..\" It conflicts with the controlling result: The magnetic divergence law excludes isolated classical magnetic charge. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>A plane wave's magnetic field oscillates while its divergence remains zero.</p>",
+   "C": "<p>A uniform nonzero magnetic field gives exactly cancelling fluxes on opposite faces of a box.</p>",
+   "D": "<p>A loop around a steady current has magnetic circulation <span class=\"fl-inline\">\\mu_0 I</span> even though any closed surface has zero magnetic flux.</p>"
   }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 6,
-  "why": "<p>A changing electric field contributes to magnetic curl.</p>",
+  "why": "<p>In SI units the full magnetic curl equation reads</p><span class=\"fl-display\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf j+\\mu_0\\epsilon_0\\partial_t\\mathbf E.</span><p>When the electric field is stationary, the second term disappears and the magnetostatic relation remains.</p>",
   "other": {
-   "A": "<p>The option states \"∇ <i>·</i> <b><i>B</i></b>.\" It conflicts with the controlling result: A changing electric field contributes to magnetic curl. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"<i>-∂</i> <b><i>B</i></b> <i>/∂ t</i>.\" It conflicts with the controlling result: A changing electric field contributes to magnetic curl. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<i>ρ/ε<sub>0</sub></i>.\" It conflicts with the controlling result: A changing electric field contributes to magnetic curl. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Magnetic divergence vanishes in both static and time-dependent classical electromagnetism.</p>",
+   "B": "<p>The negative magnetic time derivative gives electric curl through Faraday's law.</p>",
+   "D": "<p>Charge density divided by permittivity is the source of electric divergence and has no vector direction.</p>"
   }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Outward current divergence equals the rate at which charge density decreases.</p>",
+  "why": "<p>An outward current carries charge away. The charge in a fixed volume therefore satisfies</p><span class=\"fl-display\">\\frac{dQ_V}{dt}=-\\oint_{\\partial V}\\mathbf j\\cdot d\\mathbf a.</span><p>Use the divergence theorem and shrink the volume to obtain <span class=\"fl-inline\">\\partial_t\\rho+\\nabla\\cdot\\mathbf j=0</span>.</p>",
   "other": {
-   "B": "<p>The option states \"<i>∂</i> <b><i>j</i></b> <i>/∂ t=0</i>.\" It conflicts with the controlling result: Outward current divergence equals the rate at which charge density decreases. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"∇ <i>·</i> <b><i>j</i></b> <i>-∂ρ/∂ t=0</i>.\" It conflicts with the controlling result: Outward current divergence equals the rate at which charge density decreases. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"∇ <i>×</i> <b><i>j</i></b> <i>=ρ</i>.\" It conflicts with the controlling result: Outward current divergence equals the rate at which charge density decreases. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>A spatially uniform oscillating current has a time derivative but zero divergence and can conserve charge at constant density.</p>",
+   "C": "<p>Positive divergence means a net outflow. This sign would predict that outflow increases the enclosed charge.</p>",
+   "D": "<p>A current can circulate around a loop without depositing charge. Its curl cannot determine the scalar density.</p>"
   }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The coefficient converts electric-field rate into an effective current density.</p>",
+  "why": "<p>Electric flux density <span class=\"fl-inline\">\\epsilon_0\\mathbf E</span> has units <span class=\"fl-inline\">\\mathrm{C/m^2}</span>. A time derivative gives <span class=\"fl-inline\">\\mathrm{A/m^2}</span>. Gauss's law and continuity then give</p><span class=\"fl-display\">\\nabla\\cdot(\\mathbf j+\\epsilon_0\\partial_t\\mathbf E)</span><span class=\"fl-display\">=\\nabla\\cdot\\mathbf j+\\partial_t\\rho=0.</span><p>This is exactly what the divergence of the magnetic curl law requires.</p>",
   "other": {
-   "B": "<p>The option states \"It is a magnetic charge density..\" It conflicts with the controlling result: The coefficient converts electric-field rate into an effective current density. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"It replaces conduction current in every conductor..\" It conflicts with the controlling result: The coefficient converts electric-field rate into an effective current density. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"It is always numerically equal to zero..\" It conflicts with the controlling result: The coefficient converts electric-field rate into an effective current density. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>This term is a vector formed from a changing electric field. A hypothetical magnetic charge density would be a scalar source of magnetic divergence.</p>",
+   "C": "<p>The two contributions add. A steady conducting wire has <span class=\"fl-inline\">\\partial_t\\mathbf E=0</span> and still creates a magnetic field.</p>",
+   "D": "<p>As a capacitor charges, the electric field in the gap increases and the integral of this term gives the charging current.</p>"
   }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Static laws are controlled limits of the complete equations.</p>",
+  "why": "<p>Stationary fields have <span class=\"fl-inline\">\\partial_t\\mathbf E=\\partial_t\\mathbf B=0</span>. The curl laws reduce to</p><span class=\"fl-display\">\\nabla\\times\\mathbf E=0,\\qquad \\nabla\\times\\mathbf B=\\mu_0\\mathbf j.</span><p>Gauss's two laws still hold. Continuity further requires a steady current to have zero divergence.</p>",
   "other": {
-   "A": "<p>The option states \"Charge density must vanish..\" It conflicts with the controlling result: Static laws are controlled limits of the complete equations. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Both electric and magnetic fields must vanish..\" It conflicts with the controlling result: Static laws are controlled limits of the complete equations. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"The displacement term doubles the conduction current..\" It conflicts with the controlling result: Static laws are controlled limits of the complete equations. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>A charged conductor at rest is a static source of a nonzero electric field.</p>",
+   "C": "<p>A steady current in a closed circuit produces a time-independent magnetic field.</p>",
+   "D": "<p>The time derivative of a static electric field is zero. The displacement term thus contributes nothing to the steady current.</p>"
   }
  },
  "MCQ-08": {

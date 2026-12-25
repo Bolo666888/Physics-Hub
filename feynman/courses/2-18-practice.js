@@ -9,7 +9,8 @@ Feynman.add('2-18', 'practice', {
     "∇ <i>·</i> <b><i>B</i></b> <i>=ρ/ε<sub>0</sub></i>",
     "∇ <i>×</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i>",
     "∇ <i>×</i> <b><i>B</i></b> <i>=-ρ/ε<sub>0</sub></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-18', 'practice', {
     "∇ <i>×</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>",
     "∇ <i>×</i> <b><i>E</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b>",
     "∇ <i>·</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,7 +33,8 @@ Feynman.add('2-18', 'practice', {
     "Magnetic flux through every closed surface is zero.",
     "Magnetic field is zero everywhere.",
     "Magnetic circulation is zero around every loop."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,7 +45,8 @@ Feynman.add('2-18', 'practice', {
     "<i>-∂</i> <b><i>B</i></b> <i>/∂ t</i>",
     "<i>μ<sub>0</sub>ε<sub>0</sub> ∂</i> <b><i>E</i></b> <i>/∂ t</i>",
     "<i>ρ/ε<sub>0</sub></i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('2-18', 'practice', {
     "<i>∂</i> <b><i>j</i></b> <i>/∂ t=0</i>",
     "∇ <i>·</i> <b><i>j</i></b> <i>-∂ρ/∂ t=0</i>",
     "∇ <i>×</i> <b><i>j</i></b> <i>=ρ</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-18', 'practice', {
     "It is a magnetic charge density.",
     "It replaces conduction current in every conductor.",
     "It is always numerically equal to zero."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-18', 'practice', {
     "All time-derivative terms vanish, recovering electrostatic and magnetostatic forms.",
     "Both electric and magnetic fields must vanish.",
     "The displacement term doubles the conduction current."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-08",
