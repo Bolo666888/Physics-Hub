@@ -282,81 +282,81 @@ Feynman.add('2-18', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Compatibility gives <i>v<sup>2</sup>=c<sup>2</sup></i> and the outward solution uses positive <i>c</i>.</p>",
+  "why": "<p>For a nonzero transverse step, Faraday's law gives <span class=\"fl-inline\">E=vB</span> and the magnetic curl law gives <span class=\"fl-inline\">c^2B=vE</span>. Eliminate <span class=\"fl-inline\">E</span>,</p><span class=\"fl-display\">c^2B=v^2B\\quad\\Longrightarrow\\quad v^2=c^2.</span><p>The speed is <span class=\"fl-inline\">c</span>. Opposite propagation directions correspond to opposite signs of a signed velocity.</p>",
   "other": {
-   "B": "<p>The option states \"<i>v=c<sup>2</sup></i>.\" It conflicts with the controlling result: Compatibility gives <i>v<sup>2</sup>=c<sup>2</sup></i> and the outward solution uses positive <i>c</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>v=E+B</i>.\" It conflicts with the controlling result: Compatibility gives <i>v<sup>2</sup>=c<sup>2</sup></i> and the outward solution uses positive <i>c</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<i>v=0</i>.\" It conflicts with the controlling result: Compatibility gives <i>v<sup>2</sup>=c<sup>2</sup></i> and the outward solution uses positive <i>c</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>The elimination determines the square of the speed. Take the positive square root to obtain the speed.</p>",
+   "C": "<p>Electric and magnetic fields have different SI units. Their magnitude ratio, rather than their sum, has speed units.</p>",
+   "D": "<p>Zero speed would force <span class=\"fl-inline\">E=0</span> from the first relation and <span class=\"fl-inline\">B=0</span> from the second, removing the step.</p>"
   }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The ordered transverse triad sets magnetic direction.</p>",
+  "why": "<p>For a vacuum wave with propagation unit vector <span class=\"fl-inline\">\\hat{\\mathbf n}</span>, the transverse fields obey</p><span class=\"fl-display\">\\mathbf B=\\frac{\\hat{\\mathbf n}\\times\\mathbf E}{c}.</span><p>The vector triple product then gives <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B=(E^2/c)\\hat{\\mathbf n}</span>. This checks the energy flow as well as the sign.</p>",
   "other": {
-   "A": "<p>The option states \"<b><i>B</i></b> <i>=c</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.\" It conflicts with the controlling result: The ordered transverse triad sets magnetic direction. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<b><i>B</i></b> <i>=</i> <b><i>E</i></b> <i>/c<sup>2</sup></i> without direction.\" It conflicts with the controlling result: The ordered transverse triad sets magnetic direction. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<b><i>B</i></b> <i>=(1/c)</i> <b><i>E</i></b> <i>×</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.\" It conflicts with the controlling result: The ordered transverse triad sets magnetic direction. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The magnetic field of the wave is transverse. A vector along the propagation direction would also have the wrong units here.</p>",
+   "C": "<p>The ratio <span class=\"fl-inline\">E/B</span> is one speed in SI units. A magnitude alone cannot determine the handedness.</p>",
+   "D": "<p>Reversing the cross product changes the magnetic sign and would send the energy opposite to the stated direction.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Leading and trailing fronts have a time separation <i>T</i>.</p>",
+  "why": "<p>At time <span class=\"fl-inline\">t&gt;T</span> after turn-on, the leading front is at <span class=\"fl-inline\">ct</span> and the trailing front at <span class=\"fl-inline\">c(t-T)</span> on the positive side. The separation stays fixed,</p><span class=\"fl-display\">\\Delta x=ct-c(t-T)=cT.</span><p>For a <span class=\"fl-inline\">2\\,\\mathrm{ns}</span> drive the pulse is about <span class=\"fl-inline\">0.60\\,\\mathrm m</span> thick.</p>",
   "other": {
-   "A": "<p>The option states \"<i>T/c</i>.\" It conflicts with the controlling result: Leading and trailing fronts have a time separation <i>T</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"<i>c/T</i>.\" It conflicts with the controlling result: Leading and trailing fronts have a time separation <i>T</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<i>cT<sup>2</sup></i>.\" It conflicts with the controlling result: Leading and trailing fronts have a time separation <i>T</i>. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Duration divided by speed has units of time squared per length. A distance requires multiplying by speed.</p>",
+   "C": "<p>A speed divided by a time has acceleration units and would shrink the pulse as the source stays on longer.</p>",
+   "D": "<p>The second factor of duration gives units of length times time. Both fronts move at constant speed.</p>"
   }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 24,
-  "why": "<p>The source has supplied nonzero field initial data and energy.</p>",
+  "why": "<p>Turning the sheet off launches a trailing change. This change travels at the same speed as the leading front, so it cannot overtake it. Between the two fronts the existing field and its energy continue to propagate according to the vacuum equations.</p>",
   "other": {
-   "B": "<p>The option states \"It vanishes everywhere at the same instant..\" It conflicts with the controlling result: The source has supplied nonzero field initial data and energy. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"It turns into static charge..\" It conflicts with the controlling result: The source has supplied nonzero field initial data and energy. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"Its front speed becomes zero..\" It conflicts with the controlling result: The source has supplied nonzero field initial data and energy. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "B": "<p>Instantaneous disappearance at a distance would transmit the turn-off signal faster than light.</p>",
+   "C": "<p>The detached pulse has zero electric divergence in vacuum. Propagation leaves the local charge density zero.</p>",
+   "D": "<p>The source duration fixes the spatial length of the pulse. Vacuum field equations continue to set the front speed.</p>"
   }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Both field amplitudes double and flux is bilinear in the fields.</p>",
+  "why": "<p>The field magnitudes emitted on either side of the sheet are <span class=\"fl-inline\">B=\\mu_0K/2</span> and <span class=\"fl-inline\">E=cB</span>. Their energy flux per side is</p><span class=\"fl-display\">S=\\frac{EB}{\\mu_0}=\\frac{\\mu_0 c K^2}{4}.</span><p>Replacing <span class=\"fl-inline\">K</span> by <span class=\"fl-inline\">2K</span> multiplies each field by two and the flux by four.</p>",
   "other": {
-   "A": "<p>The option states \"It doubles..\" It conflicts with the controlling result: Both field amplitudes double and flux is bilinear in the fields. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"It is unchanged..\" It conflicts with the controlling result: Both field amplitudes double and flux is bilinear in the fields. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"It becomes one half as large..\" It conflicts with the controlling result: Both field amplitudes double and flux is bilinear in the fields. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The magnetic amplitude doubles. The electric amplitude also doubles and contributes a second factor.</p>",
+   "B": "<p>The speed stays fixed but the energy carried by a unit volume of wave increases.</p>",
+   "D": "<p>The emitted flux grows with the squared current. Halving this flux would require reducing the current amplitude.</p>"
   }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Turn-on and turn-off responses combine linearly to isolate a traveling slab.</p>",
+  "why": "<p>Represent the square drive as a positive step at zero plus a negative step at <span class=\"fl-inline\">T</span>. At distance <span class=\"fl-inline\">x&gt;0</span> the corresponding field steps arrive at <span class=\"fl-inline\">x/c</span> and <span class=\"fl-inline\">T+x/c</span>. The observer sees a constant field between arrivals and cancellation after the second.</p>",
   "other": {
-   "A": "<p>The option states \"It removes the need for initial data..\" It conflicts with the controlling result: Turn-on and turn-off responses combine linearly to isolate a traveling slab. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"It changes the vacuum light speed..\" It conflicts with the controlling result: Turn-on and turn-off responses combine linearly to isolate a traveling slab. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"It violates the magnetic divergence law..\" It conflicts with the controlling result: Turn-on and turn-off responses combine linearly to isolate a traveling slab. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>Each step solution assumes a specified initial field. Superposition of those solutions preserves the combined initial data.</p>",
+   "B": "<p>Delaying one step changes its arrival time at a fixed position. Both steps still travel at <span class=\"fl-inline\">c</span>.</p>",
+   "D": "<p>Divergence is linear, so the sum of two divergence-free magnetic fields remains divergence free.</p>"
   }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 26,
-  "why": "<p>The product of vacuum magnetic and electric constants is inverse speed squared.</p>",
+  "why": "<p>Compare the field equation with the standard wave equation. Its second time derivative carries coefficient <span class=\"fl-inline\">\\mu_0\\epsilon_0=1/c^2</span>, so</p><span class=\"fl-display\">c=\\frac{1}{\\sqrt{\\mu_0\\epsilon_0}}</span><span class=\"fl-display\">\\simeq 3.00\\times10^8\\,\\mathrm{m/s}.</span><p>The product has units <span class=\"fl-inline\">\\mathrm{s^2/m^2}</span>. Taking its inverse square root gives the required units.</p>",
   "other": {
-   "A": "<p>The option states \"<i>c=μ<sub>0</sub>ε<sub>0</sub></i>.\" It conflicts with the controlling result: The product of vacuum magnetic and electric constants is inverse speed squared. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"<i>c=μ<sub>0</sub>/ε<sub>0</sub></i>.\" It conflicts with the controlling result: The product of vacuum magnetic and electric constants is inverse speed squared. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "D": "<p>The option states \"<i>c=√(μ<sub>0</sub>ε<sub>0</sub>)</i>.\" It conflicts with the controlling result: The product of vacuum magnetic and electric constants is inverse speed squared. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>The product is the inverse square of a speed. Its value in SI is about <span class=\"fl-inline\">1.11\\times10^{-17}\\,\\mathrm{s^2/m^2}</span>.</p>",
+   "B": "<p>The square root of this ratio gives the impedance of free space. Its units are ohms.</p>",
+   "D": "<p>The square root gives the time to travel a unit distance, about <span class=\"fl-inline\">3.34\\,\\mathrm{ns/m}</span>.</p>"
   }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The ratio defining the propagation coefficient is unit-convention invariant.</p>",
+  "why": "<p>Let every numerical charge and current be multiplied by <span class=\"fl-inline\">a</span> while mechanical units stay fixed. Coulomb force is proportional to <span class=\"fl-inline\">q_1q_2/\\epsilon_0</span> and the wire force to <span class=\"fl-inline\">\\mu_0I_1I_2</span>. Preserving the forces requires</p><span class=\"fl-display\">\\epsilon_0'=a^2\\epsilon_0,\\qquad \\mu_0'=\\mu_0/a^2.</span><p>The product <span class=\"fl-inline\">\\mu_0\\epsilon_0</span> and thus the predicted speed stay unchanged.</p>",
   "other": {
-   "A": "<p>The option states \"Vacuum permittivity is dimensionless..\" It conflicts with the controlling result: The ratio defining the propagation coefficient is unit-convention invariant. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "B": "<p>The option states \"Current no longer means charge per time..\" It conflicts with the controlling result: The ratio defining the propagation coefficient is unit-convention invariant. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>",
-   "C": "<p>The option states \"Only electric measurements change..\" It conflicts with the controlling result: The ratio defining the propagation coefficient is unit-convention invariant. It therefore changes a divergence into a curl, loses a sign or coefficient, confuses conduction with changing flux, violates transverse handedness, omits problem data, or mistakes a gauge representation for an observable.</p>"
+   "A": "<p>In SI, permittivity has units of farads per metre and its numerical value depends on the charge convention.</p>",
+   "B": "<p>Current remains the derivative of charge with respect to time. Changing the charge unit therefore rescales both numerical values.</p>",
+   "C": "<p>Magnetic force measurements use currents. Their numerical conversion changes alongside the conversion in electric force measurements.</p>"
   }
  },
  "MCQ-37": {

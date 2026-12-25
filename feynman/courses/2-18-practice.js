@@ -339,13 +339,14 @@ Feynman.add('2-18', 'practice', {
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>What nonzero propagation speed satisfies both front relations?</p>",
+   "prompt": "<p>A transverse step of nonzero amplitude propagates into empty vacuum. What speed satisfies both Maxwell curl laws?</p>",
    "choices": [
     "<i>v=c</i>",
     "<i>v=c<sup>2</sup></i>",
     "<i>v=E+B</i>",
     "<i>v=0</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
@@ -356,7 +357,8 @@ Feynman.add('2-18', 'practice', {
     "<b><i>B</i></b> <i>=(1/c)</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i> <b><i>E</i></b>",
     "<b><i>B</i></b> <i>=</i> <b><i>E</i></b> <i>/c<sup>2</sup></i> without direction",
     "<b><i>B</i></b> <i>=(1/c)</i> <b><i>E</i></b> <i>×</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-31",
@@ -367,7 +369,8 @@ Feynman.add('2-18', 'practice', {
     "<i>cT</i>",
     "<i>c/T</i>",
     "<i>cT<sup>2</sup></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -378,7 +381,8 @@ Feynman.add('2-18', 'practice', {
     "It vanishes everywhere at the same instant.",
     "It turns into static charge.",
     "Its front speed becomes zero."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
@@ -389,7 +393,8 @@ Feynman.add('2-18', 'practice', {
     "It is unchanged.",
     "It becomes four times as large.",
     "It becomes one half as large."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
@@ -400,7 +405,8 @@ Feynman.add('2-18', 'practice', {
     "It changes the vacuum light speed.",
     "A delayed negative step cancels the field behind a trailing front.",
     "It violates the magnetic divergence law."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
@@ -411,7 +417,8 @@ Feynman.add('2-18', 'practice', {
     "<i>c=μ<sub>0</sub>/ε<sub>0</sub></i>",
     "<i>c=1/√(μ<sub>0</sub>ε<sub>0</sub>)</i>",
     "<i>c=√(μ<sub>0</sub>ε<sub>0</sub>)</i>"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
@@ -422,7 +429,8 @@ Feynman.add('2-18', 'practice', {
     "Current no longer means charge per time.",
     "Only electric measurements change.",
     "Electric and magnetic force constants rescale together so their speed combination is unchanged."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
