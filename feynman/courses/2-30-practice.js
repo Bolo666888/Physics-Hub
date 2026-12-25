@@ -9,7 +9,8 @@ Feynman.add('2-30', 'practice', {
     "Arbitrary real combinations.",
     "One rotation only.",
     "A single atom without translations."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-02",
@@ -20,7 +21,8 @@ Feynman.add('2-30', 'practice', {
     "Only one chemical bond.",
     "A Bravais lattice decorated by a repeated basis.",
     "A random atomic set."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
@@ -31,18 +33,20 @@ Feynman.add('2-30', 'practice', {
     "<i>|</i> <b><i>a</i></b><i><sub>1</sub>+</i> <b><i>a</i></b><i><sub>2</sub>+</i> <b><i>a</i></b><i><sub>3</sub>|</i>.",
     "<b><i>a</i></b><i><sub>1</sub>·</i> <b><i>a</i></b><i><sub>2</sub></i>.",
     "By counting colors only."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>What condition marks a stable pair-potential separation?</p>",
+   "prompt": "<p>Which conditions identify a stable pair-potential separation with nonzero harmonic stiffness?</p>",
    "choices": [
     "Positive first derivative only.",
     "Zero energy at every distance.",
     "Negative curvature at the point.",
     "Zero first derivative and positive second derivative."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
@@ -53,7 +57,8 @@ Feynman.add('2-30', 'practice', {
     "All atoms are hard spheres only.",
     "Coulomb force vanishes.",
     "Temperature has no role."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
@@ -64,7 +69,8 @@ Feynman.add('2-30', 'practice', {
     "Electronic and residual angular energy differences also matter.",
     "Metals have no atoms.",
     "All structures have identical symmetry."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-30', 'practice', {
     "Every collision sticks permanently.",
     "Entropy is always zero.",
     "Favorable attachments persist longer than unfavorable ones."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-30', 'practice', {
     "Infinitely far from the surface.",
     "Only at the cell center.",
     "At a kink or step with several neighbors."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('2-30', 'practice', {
     "Two.",
     "Four.",
     "Eight wholly independent corners."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('2-30', 'practice', {
     "ABAB only.",
     "AAAA.",
     "A random nonrepeating stack by definition."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
@@ -119,7 +129,8 @@ Feynman.add('2-30', 'practice', {
     "HCP is zero.",
     "They are equal.",
     "They cannot be compared."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-12",
@@ -130,7 +141,8 @@ Feynman.add('2-30', 'practice', {
     "<i>1/8</i>.",
     "<i>π/(3√(2))</i>.",
     "<i>√(2)/π<sup>2</sup></i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-13",
@@ -278,134 +290,146 @@ Feynman.add('2-30', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A new primitive basis is chosen. What must be preserved?</p>",
+   "prompt": "<p>A different set of primitive translation vectors is chosen for the same Bravais lattice. What must be preserved?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "The lengths of the three chosen vectors and each angle between them.",
+    "The orientation of the new ordered triple, including the sign of its determinant.",
+    "The shape of the conventional cell as the shape of every primitive cell.",
     "The same lattice and primitive-cell volume magnitude."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Two species occupy each lattice point. What changes?</p>",
+   "prompt": "<p>Each lattice point now carries a repeated pair of atoms of two different species at fixed offsets. How is this described?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The primitive volume must double for each additional species.",
+    "The translation connecting A and B necessarily becomes a primitive translation.",
     "The basis contains two species while the Bravais lattice may remain the same.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Each species now requires a different set of primitive translation vectors."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What if the vectors are coplanar?</p>",
+   "prompt": "<p>What happens to the proposed three-dimensional primitive cell if its three translation vectors are coplanar?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It spans a volume equal to the product of the three lengths.",
+    "It has a negative signed volume that can be made positive by relabeling.",
+    "It has a smaller positive volume and a higher lattice density.",
     "The volume is zero and they do not span a 3D lattice."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>What does the curvature near the minimum influence?</p>",
+   "prompt": "<p>In a pair potential <span class=\"fl-inline\">U(r)</span> with an ordinary quadratic minimum, what does the curvature there directly set?</p>",
    "choices": [
     "Small-vibration stiffness.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The absolute value of the energy zero.",
+    "The distance at which the force changes sign, independent of the rest of the potential.",
+    "The total energy required to separate the pair to infinity."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>Which macroscopic behavior may reflect directionality?</p>",
+   "prompt": "<p>Which macroscopic observation can reflect the directional bonding in a single crystal?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Identical breaking energy on every possible cleavage plane as a necessary consequence.",
+    "A different equilibrium mass density for each orientation of the same piece.",
+    "Elimination of the shear modulus for all deformation directions.",
     "Anisotropic elasticity or cleavage."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>An element changes BCC to FCC with temperature. What does this show?</p>",
+   "prompt": "<p>At fixed pressure, the equilibrium structure of an element changes from body-centered cubic to face-centered cubic as temperature rises. What does the transition demonstrate?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Packing fraction alone fixes the structure at every temperature.",
+    "The number of protons in each nucleus changes with the lattice.",
+    "The phase with the lowest enthalpy must be the stable phase at every temperature.",
     "Free-energy balance can select different lattices."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>At equilibrium, how do attachment and detachment compare?</p>",
+   "prompt": "<p>At equilibrium between a crystal and its surroundings, how do attachment and detachment compare at the interface?</p>",
    "choices": [
     "Their rates balance on average.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Both processes must stop at the moment equilibrium is reached.",
+    "Attachment always wins because bonds release energy.",
+    "Detachment always wins because the surrounding phase has more configurations."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Why can a completed flat layer slow growth?</p>",
+   "prompt": "<p>Why can completing a flat layer on a perfect facet slow further growth at weak supersaturation?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Every new adsorption site now has the full coordination of the bulk.",
     "A new step or island must be nucleated.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Completing the layer makes the chemical potentials of the two phases identical.",
+    "The spacing of every lattice plane in the bulk changes abruptly."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>How many are counted in conventional FCC?</p>",
+   "prompt": "<p>How many lattice points does the conventional face-centered cubic cell contain after sharing boundary points among cells?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "Two, from a corner contribution and a body center.",
     "Four.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Six, by counting only whole face centers.",
+    "Fourteen, by counting every boundary point in full."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>What stacking produces ideal HCP?</p>",
+   "prompt": "<p>Label the first two close-packed layers A and B. Which stacking sequence forms ideal hexagonal close packing?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "ABCABC.",
+    "AAAA.",
     "ABAB.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "ABCACB."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>Can their diffraction patterns still differ?</p>",
+   "prompt": "<p>Can two ideal close-packed structures with the same nearest-neighbor distance and packing fraction, FCC and HCP, have different diffraction patterns?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "No, equal packing fraction determines every diffraction peak.",
+    "No, equal coordination number makes all atomic separations identical.",
     "Yes, because their translational symmetries and stacking differ.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "Yes, because HCP spheres have more nearest neighbors than FCC spheres."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What simple check must the result pass?</p>",
+   "prompt": "<p>Which bound must any calculated sphere packing fraction pass, even without knowing the lattice type?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It must exceed one if any spheres are shared across boundaries.",
     "It must lie between zero and one.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It must be an integer because a cell contains a whole number of lattice points.",
+    "It must be smaller than one half whenever there are voids."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",

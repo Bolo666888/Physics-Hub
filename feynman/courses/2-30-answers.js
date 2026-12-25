@@ -2,62 +2,62 @@ Feynman.add('2-30', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Translational periodicity is discrete.</p>"
+  "why": "<p>Once a lattice point is chosen as the origin, any other one can be reached by whole steps along the three independent primitive vectors. Allowing arbitrary real step counts would fill the space continuously.</p><span class=\"fl-display\">\\mathbf R=n_1\\mathbf a_1+n_2\\mathbf a_2+n_3\\mathbf a_3,\\quad n_i\\in\\mathbb Z</span>"
  },
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Translation reproduces the complete motif.</p>"
+  "why": "<p>The lattice specifies equivalent origins. At each origin place an identical motif of atoms with specified species and relative positions. Translating the whole motif by any lattice vector then reproduces the crystal.</p>"
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The scalar triple product measures the spanned parallelepiped.</p>"
+  "why": "<p>Two vectors span a base of area <span class=\"fl-inline\">|\\mathbf a_2\\times\\mathbf a_3|</span>. Dotting the cross product with the first vector supplies the perpendicular height and a sign for orientation. The absolute value gives volume, with units of length cubed.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>A local energy minimum is stationary and restoring.</p>"
+  "why": "<p>A stationary pair has <span class=\"fl-inline\">F=-U'(r_0)=0</span>. For a displacement <span class=\"fl-inline\">x</span>, the leading force is <span class=\"fl-inline\">-U''(r_0)x</span>. Positive curvature pulls both signs of <span class=\"fl-inline\">x</span> back toward equilibrium. A flat minimum can require higher terms, so the curvature test assumes a nonzero quadratic term.</p>"
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Quantum bonding density depends on orientation.</p>"
+  "why": "<p>Overlap of occupied bonding orbitals depends on the directions in which their lobes point. Bending the angle between neighbors can raise the energy even at fixed bond lengths. This can favor open structures with specific bond angles.</p>"
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Competing phases can be close in packing but differ in electronic energy.</p>"
+  "why": "<p>Close packing ranks arrangements by geometry alone. It even gives the same density for two different ideal stackings. The energies of occupied electron states and vibration spectra can still differ. A lower free energy can favor a less densely packed lattice.</p>"
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Repeated reversible trials are biased by free energy.</p>"
+  "why": "<p>Thermal motion samples many landing sites. An atom making several favorable bonds is less likely to escape promptly. When the environment favors crystallization, this difference in lifetimes helps correctly registered atoms accumulate. Heat release also changes the entropy of the surroundings.</p>"
  },
  "MCQ-08": {
   "answer": "D",
   "page": 6,
-  "why": "<p>More favorable local bonds lower attachment free energy.</p>"
+  "why": "<p>At a kink an incoming atom can make bonds to the terrace and to neighbors along the step. More satisfied bonds usually lower its energy and raise the barrier to leaving. The atom is more likely to stay long enough for another to join it.</p>"
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Eight shared corners contribute one and the body center contributes one.</p>"
+  "why": "<p>A corner belongs to eight adjoining cells. The eight corners together contribute one lattice point. The body center belongs entirely to this cell. Therefore a conventional body-centered cubic cell contains <span class=\"fl-inline\">8/8+1=2</span> points.</p>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The third layer occupies the complementary hollows.</p>"
+  "why": "<p>The second triangular layer occupies one set of hollows above A. The third chooses sites above the remaining hollows rather than directly above A. Repeating these three offsets produces the cubic close-packed sequence along a body diagonal.</p>"
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Both are close-packed sphere arrangements with coordination twelve.</p>"
+  "why": "<p>Each layer has the same area per sphere. The height between successive close-packed layers also stays fixed because every sphere sits in a triangular hollow. Changing which hollows are occupied beyond the second layer leaves the volume per sphere unchanged.</p>"
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Use four atoms per cell and face-diagonal contact.</p>"
+  "why": "<p>Four spheres of radius <span class=\"fl-inline\">r</span> belong to one conventional cell. Nearest neighbors touch along a face diagonal, so <span class=\"fl-inline\">\\sqrt2\\,a=4r</span>. Dividing the sphere volume by <span class=\"fl-inline\">a^3</span> yields</p><span class=\"fl-display\">\\eta=\\frac{4(4\\pi r^3/3)}{(2\\sqrt2\\,r)^3}=\\frac{\\pi}{3\\sqrt2}.</span>"
  },
  "MCQ-13": {
   "answer": "D",
@@ -127,62 +127,62 @@ Feynman.add('2-30', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Translational periodicity is discrete. In the changed situation, The same lattice and primitive-cell volume magnitude.</p>"
+  "why": "<p>Each new vector is an integer combination of the old ones and vice versa. The change-of-basis matrix and its inverse therefore have integer determinants. Their product is one, so each determinant is <span class=\"fl-inline\">+1</span> or <span class=\"fl-inline\">-1</span>. This preserves the absolute cell volume and all lattice points.</p>"
  },
  "MCQ-27": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Translation reproduces the complete motif. In the changed situation, The basis contains two species while the Bravais lattice may remain the same.</p>"
+  "why": "<p>If a motif has A at <span class=\"fl-inline\">\\mathbf r_A</span> and B at <span class=\"fl-inline\">\\mathbf r_B</span>, a translation <span class=\"fl-inline\">\\mathbf R</span> takes A to A and B to B in the next motif. Adding a second species need not enlarge the translation cell.</p>"
  },
  "MCQ-28": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The scalar triple product measures the spanned parallelepiped. In the changed situation, The volume is zero and they do not span a 3D lattice.</p>"
+  "why": "<p>The vector perpendicular to the base is orthogonal to every vector in its plane. The triple product vanishes, even with three nonzero lengths. Their integer combinations remain inside that plane.</p>"
  },
  "MCQ-29": {
   "answer": "A",
   "page": 17,
-  "why": "<p>A local energy minimum is stationary and restoring. In the changed situation, Small-vibration stiffness.</p>"
+  "why": "<p>Near the minimum <span class=\"fl-inline\">U\\simeq U_0+\\tfrac12 U''(r_0)x^2</span>. Comparing with a spring identifies <span class=\"fl-inline\">k=U''(r_0)</span>. With reduced mass <span class=\"fl-inline\">\\mu</span>, the small radial vibration has <span class=\"fl-inline\">\\omega=\\sqrt{k/\\mu}</span>.</p>"
  },
  "MCQ-30": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Quantum bonding density depends on orientation. In the changed situation, Anisotropic elasticity or cleavage.</p>"
+  "why": "<p>Strain along different crystal axes stretches and bends different sets of bonds. Similarly, a crack cutting a plane with fewer strong bonds per unit area can require less energy. Crystal symmetry determines which directions are equivalent.</p>"
  },
  "MCQ-31": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Competing phases can be close in packing but differ in electronic energy. In the changed situation, Free-energy balance can select different lattices.</p>"
+  "why": "<p>At fixed pressure equilibrium favors the smaller Gibbs free energy <span class=\"fl-inline\">G=H-TS</span>. Different vibrational or electronic entropies give the two phases different slopes of <span class=\"fl-inline\">G</span> versus <span class=\"fl-inline\">T</span>. A crossing can change which phase is stable.</p>"
  },
  "MCQ-32": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Repeated reversible trials are biased by free energy. In the changed situation, Their rates balance on average.</p>"
+  "why": "<p>The average crystal size stays fixed at coexistence. Atoms continue to exchange, but the mean rate of addition equals the mean rate of loss. A persistent imbalance would cause growth or dissolution.</p>"
  },
  "MCQ-33": {
   "answer": "B",
   "page": 19,
-  "why": "<p>More favorable local bonds lower attachment free energy. In the changed situation, A new step or island must be nucleated.</p>"
+  "why": "<p>The last step disappears when the layer closes. A lone atom landing on the new terrace has few neighbors. Small islands pay an edge-energy cost, so there can be a long wait for a cluster large enough to grow.</p>"
  },
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Eight shared corners contribute one and the body center contributes one. In the changed situation, Four.</p>"
+  "why": "<p>Eight shared corners contribute one. Each of the six face centers is shared by two cells, giving three more. The result <span class=\"fl-inline\">8(1/8)+6(1/2)=4</span> counts lattice points. A multi-atom basis multiplies the atom count.</p>"
  },
  "MCQ-35": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The third layer occupies the complementary hollows. In the changed situation, ABAB.</p>"
+  "why": "<p>In HCP the next layer lies directly above the first. The two-layer repeat <span class=\"fl-inline\">ABAB</span> differs from the three-layer repeat of FCC even though each sphere touches six in its own plane and three on either adjacent plane.</p>"
  },
  "MCQ-36": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Both are close-packed sphere arrangements with coordination twelve. In the changed situation, Yes, because their translational symmetries and stacking differ.</p>"
+  "why": "<p>Scattered waves add with phases set by the atomic positions. The two- and three-layer stacking repeats give different interplanar spacings and interference conditions. Equal density fixes only an average and does not fix those phases.</p>"
  },
  "MCQ-37": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Use four atoms per cell and face-diagonal contact. In the changed situation, It must lie between zero and one.</p>"
+  "why": "<p>The numerator is the volume occupied in the cell, counting each sphere share once. It cannot exceed the cell volume for nonoverlapping spheres. The FCC value is about <span class=\"fl-inline\">0.7405</span>, leaving about <span class=\"fl-inline\">26\\%</span> of the volume empty.</p>"
  },
  "MCQ-38": {
   "answer": "A",
