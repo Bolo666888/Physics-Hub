@@ -321,7 +321,8 @@ Feynman.add('1-52', 'practice', {
     "Numbers have no agreed ordering",
     "The observer can mirror every construction and still satisfy the same laws and instructions",
     "All physical laws are scale invariant"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-28",
@@ -332,7 +333,8 @@ Feynman.add('1-52', 'practice', {
     "magnetic field is axial and the electromagnetic orientation conventions can all be mirrored consistently",
     "current is a scalar with no direction",
     "north poles never occur"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-29",
@@ -343,7 +345,8 @@ Feynman.add('1-52', 'practice', {
     "a physically transmitted chiral sample with an agreed label",
     "a featureless sphere",
     "an unlabeled temperature reading"
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-30",
@@ -354,7 +357,8 @@ Feynman.add('1-52', 'practice', {
     "the particles had opposite electric charges",
     "pions could not be detected",
     "apparently identical parent particles decayed into final states assigned opposite parity"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-31",
@@ -365,40 +369,44 @@ Feynman.add('1-52', 'practice', {
     "abandon experimental tests in favor of geometry",
     "assume every symmetry fails equally",
     "replace parity with energy conservation"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>In the polarized cobalt beta-decay experiment, a term proportional to <b><i>J</i></b> <i>·</i> <b><i>p</i></b><i><sub>e</sub></i> signals parity violation because</p>",
+   "prompt": "<p>In polarized cobalt beta decay, why does a nonzero contribution proportional to <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf p_e</span> in the angular distribution signal parity violation? Here <span class=\"fl-inline\">\\mathbf J</span> is nuclear spin and <span class=\"fl-inline\">\\mathbf p_e</span> is electron momentum.</p>",
    "choices": [
     "both vectors are polar",
     "the dot product changes under every proper rotation",
     "the axial-polar dot product reverses sign under parity",
     "electron momentum is unchanged by parity"
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>For <i>W(θ)=W<sub>0</sub>(1+Acosθ)</i>, parity invariance in the absence of another pseudoscalar requires</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\theta</span> be the angle between nuclear spin and electron momentum. For <span class=\"fl-inline\">W(\\theta)=W_0(1+A\\cos\\theta)</span> with <span class=\"fl-inline\">W_0&gt;0</span>, what does parity invariance require in the absence of another pseudoscalar?</p>",
    "choices": [
-    "<i>A=1</i> always",
-    "<i>A=-1</i> always",
-    "<i>A=0</i>",
-    "<i>A=W<sub>0</sub></i>"
-   ]
+    "<span class=\"fl-inline\">A=1</span> always",
+    "<span class=\"fl-inline\">A=-1</span> always",
+    "<span class=\"fl-inline\">A=0</span>",
+    "<span class=\"fl-inline\">A=W_0</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>If <i>A=-0.50</i> in <i>W(θ)=W<sub>0</sub>(1+Acosθ)</i>, the ratio <i>W(0)/W(π)</i> is</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">A=-0.50</span> in <span class=\"fl-inline\">W(\\theta)=W_0(1+A\\cos\\theta)</span>, what is the ratio <span class=\"fl-inline\">W(0)/W(\\pi)</span>?</p>",
    "choices": [
-    "<i>1/3</i>",
-    "<i>3</i>",
-    "<i>1</i>",
-    "<i>-1/3</i>"
-   ]
+    "<span class=\"fl-inline\">1/3</span>",
+    "<span class=\"fl-inline\">3</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">-1/3</span>"
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-35",

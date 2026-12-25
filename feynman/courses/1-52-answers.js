@@ -262,17 +262,17 @@ Feynman.add('1-52', 'answers', {
  "MCQ-27": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Without a transmitted chiral standard or parity-violating process, two orientation choices remain physically equivalent under the available rules.</p><p><b>Reasoning path:</b> Telephone instructions can define lengths, angles, and ordered procedures, but a parity-even world admits a second construction obtained by mirroring every step. Both satisfy the words. A binary orientation standard must enter through a physical chiral reference or parity-odd process.</p><p><b>Transfer check:</b> Replace every right-hand construction with its mirror and check that parity-even predictions remain consistent.</p>",
+  "why": "<p>Tell the observer to draw two perpendicular arrows and a third perpendicular to both. There are two choices for the last arrow. A mirror exchanges the choices and preserves every stated length and angle. If every further instruction uses only parity-even tests, both constructions continue to pass. A shared chiral reference or a parity-violating experiment can settle which one is meant.</p>",
   "other": {
    "A": "<p>Angles and perpendicularity can be defined; absolute handedness is the unresolved binary choice.</p>",
    "B": "<p>Number and order conventions can be communicated without resolving spatial chirality.</p>",
-   "D": "<p>Scale is not an exact symmetry, which is why reproducible length standards can be communicated.</p>"
+   "D": "<p>A mirror preserves size, so even an agreed absolute length would leave the two constructions possible.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The current, coil geometry, pole labels, and right-hand rule contain compensating parity transformations; no lone parity-odd observable is supplied.</p><p><b>Reasoning path:</b> A single right-hand rule is never the complete electromagnetic experiment. Mirroring the coil reverses its winding and current geometry, while the axial magnetic field and polar particle motion transform with compensating signs. The measured trajectory is the mirror trajectory.</p><p><b>Transfer check:</b> Mirror the coil, current, field, and detector together rather than holding one labeled pole fixed.</p>",
+  "why": "<p>Mirror the winding and current together. A current element and the direction toward the detector are polar. Their cross product in the magnetic field is axial. Under inversion <span class=\"fl-inline\">\\mathbf B</span> stays fixed while <span class=\"fl-inline\">\\mathbf v</span> reverses, so <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> gives exactly the mirrored detector deflection. A description that starts with a named winding sense already assumes the orientation it is supposed to define.</p>",
   "other": {
    "A": "<p>Magnetic forces are measurable but remain parity covariant.</p>",
    "C": "<p>Current density is polar and its direction is central to the mirrored construction.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A shared glove, molecule, or circularly polarized signal carries an orientation standard that the receiver can compare directly.</p><p><b>Reasoning path:</b> A chiral object is not superposable on its mirror by any proper rotation, so a labeled specimen carries the missing orientation bit. This does not prove a parity-violating law; it merely lets two observers share the same handed convention.</p><p><b>Transfer check:</b> Ask whether the transmitted object is superposable on its mirror by proper rotations.</p>",
+  "why": "<p>Send a labeled right glove. The receiver can turn it in space and compare it with the two local candidate gloves. Only one fits by translation and rotation. A reflection would exchange the two, so the physical glove supplies the missing chiral information even if the comparison uses only parity-even forces.</p>",
   "other": {
    "A": "<p>A number contains no spatial orientation.</p>",
    "C": "<p>A sphere is achiral and identical to its mirror.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Equal mass and lifetime suggested one charged kaon, while two-pion and three-pion channels conflicted with the assumed weak-decay parity rule.</p><p><b>Reasoning path:</b> The two- and three-pion final states were assigned different parity, so parity conservation appeared to demand distinct parents. Their matching mass, lifetime, charge, and production behavior instead strongly suggested one kaon with two decay channels, exposing the assumption to direct test.</p><p><b>Transfer check:</b> Separate the evidence for one parent from the selection rule that appeared to require two parents.</p>",
+  "why": "<p>The charged states had nearly the same mass and lifetime, suggesting one spin-zero parent. Each pion has intrinsic parity <span class=\"fl-inline\">-1</span>. Two spinless pions with total angular momentum zero have orbital angular momentum zero, so their combined parity is <span class=\"fl-inline\">(-1)^2=+1</span>.</p><p>Three spinless pions have two relative orbital angular momenta. To couple to zero they must have equal quantum numbers <span class=\"fl-inline\">\\ell</span>, giving the orbital factor <span class=\"fl-inline\">(-1)^{2\\ell}=+1</span>. Their intrinsic product is <span class=\"fl-inline\">(-1)^3=-1</span>. A single parent of definite parity cannot give both results if the weak decay conserves parity.</p>",
   "other": {
    "A": "<p>The puzzle concerned parity assignments, not a failure of the energy ledger.</p>",
    "B": "<p>The compared charged states had the same relevant charge assignment.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 12,
-  "why": "<p>They distinguished strong and electromagnetic confirmation from an untested extrapolation to weak decays and proposed decisive experiments.</p><p><b>Reasoning path:</b> Lee and Yang's key move was an evidence audit. Reflection symmetry had strong support in gravitational, electromagnetic, and strong phenomena, but not in weak decays. A domain-specific untested assumption was converted into experimentally discriminating proposals.</p><p><b>Transfer check:</b> List which interaction domains had actually tested the symmetry before declaring it universal.</p>",
+  "why": "<p>The available symmetry tests in strong and electromagnetic processes did not establish the same result for weak decay. Lee and Yang proposed measuring quantities whose signs reverse under reflection. An example is the correlation of emitted electron momentum with a polarized nuclear spin. A reproducible nonzero average in a suitably controlled experiment distinguishes the two mirror predictions.</p>",
   "other": {
    "B": "<p>Their argument called for new experiments.</p>",
    "C": "<p>They questioned a specific operation in a specific interaction domain.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The correlation is rotationally scalar but parity odd, so unequal probabilities for its two signs distinguish mirror-related decays.</p><p><b>Reasoning path:</b> The cobalt nuclei supply an oriented axial spin, while emitted electron momentum is polar. A preference for one sign of <b><i>J</i></b> <i>·</i> <b><i>p</i></b><i><sub>e</sub></i> cannot be removed by rotating the apparatus, yet it reverses in the mirror experiment. That is a direct parity test.</p><p><b>Transfer check:</b> Transform spin and momentum separately; only one of them changes sign.</p>",
+  "why": "<p>Nuclear spin <span class=\"fl-inline\">\\mathbf J</span> is axial. Electron momentum <span class=\"fl-inline\">\\mathbf p_e</span> is polar. Invert the apparatus and the emission direction,</p><span class=\"fl-display\">\\mathbf J\\cdot\\mathbf p_e\\mapsto\\mathbf J\\cdot(-\\mathbf p_e)</span><span class=\"fl-display\">=-\\mathbf J\\cdot\\mathbf p_e.</span><p>The dot product is still invariant under proper rotations. A nonzero coefficient of this term in the decay rate would favor one of two mirror-related emissions, testing parity independently of rotational symmetry.</p>",
   "other": {
    "A": "<p>Nuclear spin is axial, while electron momentum is polar.</p>",
    "B": "<p>A dot product is invariant under proper rotations.</p>",
@@ -322,17 +322,17 @@ Feynman.add('1-52', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Parity changes <i>cosθ</i> to its negative, so a nonzero linear coefficient would distinguish mirror-related angular distributions.</p><p><b>Reasoning path:</b> With no other pseudoscalar available, <i>cosθ</i> is parity odd because the momentum direction reverses relative to axial spin. Equality of mirror-related probabilities therefore removes its linear coefficient. Normalization <i>W<sub>0</sub></i> does not determine that coefficient.</p><p><b>Transfer check:</b> Compare <i>W(θ)</i> with <i>W(π-θ)</i> after parity reverses the momentum.</p>",
+  "why": "<p>Parity reverses the electron momentum but preserves the spin direction. Thus <span class=\"fl-inline\">\\theta\\mapsto\\pi-\\theta</span> and the cosine changes sign. Subtract the mirror rates,</p><span class=\"fl-display\">W(\\theta)-W(\\pi-\\theta)=2W_0 A\\cos\\theta.</span><p>For <span class=\"fl-inline\">W_0&gt;0</span>, equality for every angle requires <span class=\"fl-inline\">A=0</span>. Equality at <span class=\"fl-inline\">90^\\circ</span> alone would give no information since the cosine already vanishes there.</p>",
   "other": {
    "A": "<p>That gives maximal anisotropy rather than parity invariance.</p>",
-   "B": "<p>That also gives a parity-odd distribution.</p>",
+   "B": "<p>The distribution would vanish at <span class=\"fl-inline\">\\theta=0</span> and reach <span class=\"fl-inline\">2W_0</span> at <span class=\"fl-inline\">\\pi</span>. This is a mirror asymmetry even though the rate is never negative.</p>",
    "D": "<p>The coefficient is dimensionless in this form and is not fixed by normalization.</p>"
   }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The numerator is <i>1-0.50=0.50</i> and the denominator is <i>1+0.50=1.50</i>, giving one third.</p><p><b>Reasoning path:</b> Evaluate the endpoints before dividing: <i>W(0)=0.50W<sub>0</sub></i> and <i>W(π)=1.50W<sub>0</sub></i>. The common normalization cancels, leaving <i>1/3</i>. Positivity of both rates also rules out the negative distractor immediately.</p><p><b>Transfer check:</b> Evaluate the cosine at zero and pi before forming the ratio.</p>",
+  "why": "<p>The two directions have cosines <span class=\"fl-inline\">+1</span> and <span class=\"fl-inline\">-1</span>. A negative <span class=\"fl-inline\">A</span> suppresses the forward count and enhances the backward count. The common normalization cancels,</p><span class=\"fl-display\">\\frac{W(0)}{W(\\pi)}=\\frac{1+A}{1-A}</span><span class=\"fl-display\">=\\frac{1-0.50}{1+0.50}=\\frac13.</span><p>As a check, taking <span class=\"fl-inline\">A</span> to zero gives equal rates and a ratio of one.</p>",
   "other": {
    "B": "<p>This reverses numerator and denominator.</p>",
    "C": "<p>That is the parity-even value for <i>A=0</i>.</p>",
