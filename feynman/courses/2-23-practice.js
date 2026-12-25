@@ -9,29 +9,32 @@ Feynman.add('2-23', 'practice', {
     "Frequency eliminates all fields.",
     "The component's finite geometry stores distributed electric and magnetic energy and can radiate.",
     "The component becomes dimensionless."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What happens to skin depth when angular frequency is multiplied by four?</p>",
+   "prompt": "<p>In a good conductor with fixed permeability and conductivity, what happens to skin depth when angular frequency is multiplied by four?</p>",
    "choices": [
     "It is divided by two.",
     "It is multiplied by four.",
     "It is unchanged.",
     "It becomes negative."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>A resistor with series lead inductance tends to look how as frequency rises?</p>",
+   "prompt": "<p>A resistor is modeled by <span class=\"fl-inline\">R</span> in series with its lead inductance. How does its behavior change as frequency rises within this model?</p>",
    "choices": [
     "Increasingly inductive.",
     "Increasingly like an ideal open capacitor only.",
     "Like a negative resistor.",
     "Exactly unchanged."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
@@ -42,29 +45,32 @@ Feynman.add('2-23', 'practice', {
     "Zero stored electric energy.",
     "A violation of passivity.",
     "A self-resonance above which terminal behavior may become capacitive."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>What is a lowest-order packaged-capacitor impedance model?</p>",
+   "prompt": "<p>Using <span class=\"fl-inline\">e^{i\\omega t}</span>, which impedance models a packaged capacitor with series resistance <span class=\"fl-inline\">R_s</span> and lead inductance <span class=\"fl-inline\">L_s</span>?</p>",
    "choices": [
     "<i>R<sub>s</sub>+ω/(L<sub>s</sub>C)</i>.",
     "<i>R<sub>s</sub>+iω L<sub>s</sub>+1/(iω C)</i>.",
     "<i>iC/ω+L<sub>s</sub></i>.",
     "<i>R<sub>s</sub>+iω C+1/(iω L<sub>s</sub>)</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What sets the lowest series self-resonance of that model?</p>",
+   "prompt": "<p>What is the lowest series self-resonant angular frequency of a capacitor <span class=\"fl-inline\">C</span> with lead inductance <span class=\"fl-inline\">L_s</span> and constant series resistance <span class=\"fl-inline\">R_s</span>?</p>",
    "choices": [
     "<i>ω<sub>sr</sub>=L<sub>s</sub>C</i>.",
     "<i>ω<sub>sr</sub>=C/L<sub>s</sub></i>.",
     "<i>ω<sub>sr</sub>=1/√(L<sub>s</sub>C)</i>.",
     "<i>ω<sub>sr</sub>=R<sub>s</sub>C</i>."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-07",
@@ -75,7 +81,8 @@ Feynman.add('2-23', 'practice', {
     "Yes, because current must be zero.",
     "No; electric and magnetic stored energies can be large while terminal reactance cancels.",
     "Only magnetic energy is forbidden."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-08",
@@ -86,7 +93,8 @@ Feynman.add('2-23', 'practice', {
     "The use of SI units.",
     "A perfectly short name.",
     "Appreciable propagation phase across the plate."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-09",
@@ -97,7 +105,8 @@ Feynman.add('2-23', 'practice', {
     "Electric field must be uniform.",
     "Magnetic field must be zero everywhere.",
     "Its tangential component vanishes at the wall."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
@@ -108,7 +117,8 @@ Feynman.add('2-23', 'practice', {
     "The speed of light is discrete.",
     "Energy conservation forbids continuous frequency in free space.",
     "Conductors eliminate phase."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -119,18 +129,20 @@ Feynman.add('2-23', 'practice', {
     "The electromagnetic wave equation together with divergence constraints.",
     "A direct-current resistor law.",
     "Only a scalar frequency table."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>How does every eigenfrequency change if all cavity dimensions double?</p>",
+   "prompt": "<p>If every length of an ideal vacuum cavity doubles, how does each corresponding eigenfrequency change?</p>",
    "choices": [
     "It is halved.",
     "It doubles.",
     "It is unchanged.",
     "It becomes four times larger."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
@@ -281,131 +293,143 @@ Feynman.add('2-23', 'practice', {
    "prompt": "<p>The component size is reduced at fixed frequency. What general trend follows?</p>",
    "choices": [
     "The lumped approximation usually improves.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The wavelength decreases in proportion to the component size.",
+    "Delay across the component necessarily increases.",
+    "The phase difference stays fixed because the frequency stays fixed."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Conductivity increases by four at fixed frequency. What happens to skin depth?</p>",
+   "prompt": "<p>In the good-conductor limit, conductivity increases by a factor of four at fixed frequency and permeability. How does the skin depth change?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "It grows by a factor of four.",
+    "It is divided by four.",
+    "It doubles.",
     "It is divided by two."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Lead length is reduced. What happens to the inductive departure?</p>",
+   "prompt": "<p>The leads of a resistor are shortened, reducing their series inductance with <span class=\"fl-inline\">R</span> fixed. What happens to the onset of appreciable inductive behavior?</p>",
    "choices": [
     "It tends to begin at a higher frequency.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It moves to a lower frequency.",
+    "It stays at the old frequency because the resistance is fixed.",
+    "The lead contribution becomes capacitive at all frequencies."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Capacitance increases with inductance fixed. What happens to self-resonance?</p>",
+   "prompt": "<p>A coil’s interturn capacitance increases while its inductance stays fixed. What happens to its first self-resonant frequency?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It increases in proportion to capacitance.",
+    "It increases as the square root of capacitance.",
     "It decreases.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It stays fixed because the inductance is unchanged."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>Angular frequency is far below self-resonance. Which reactive term dominates?</p>",
+   "prompt": "<p>Far below the series self-resonance of a packaged capacitor, which reactive term dominates?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The lead inductance.",
+    "The two reactive terms cancel at every frequency below resonance.",
     "The capacitive term.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The package resistance supplies the dominant reactance."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Effective lead inductance is divided by four. What happens to self-resonant frequency?</p>",
+   "prompt": "<p>The lead inductance of a capacitor is divided by four with <span class=\"fl-inline\">C</span> unchanged. What happens to the series self-resonant frequency?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It quadruples.",
     "It doubles.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It falls to half.",
+    "It drops to one quarter."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Loss is reduced while drive stays fixed near resonance. What can happen to internal field amplitude?</p>",
+   "prompt": "<p>The series loss of a resonant circuit decreases while the applied voltage and resonant drive frequency stay fixed. What can happen to the internal field amplitude?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "It must fall in proportion to the loss.",
     "It can increase.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "It must remain fixed because the applied voltage is fixed.",
+    "It must vanish along with the net reactance."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Frequency is halved with geometry fixed. What trend follows?</p>",
+   "prompt": "<p>A capacitor’s geometry and wave speed are fixed. If the frequency is halved, what happens to the propagation phase across a plate?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "The phase variation doubles.",
+    "The transit time doubles, leaving phase unchanged.",
     "Phase variation across the plate is reduced.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "The voltage becomes exactly uniform at every point."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A proposed mode has nonzero tangential field on one wall. Is it valid?</p>",
+   "prompt": "<p>A proposed electromagnetic mode has a nonzero tangential electric field at one wall of an ideal perfectly conducting cavity. Is the mode valid?</p>",
    "choices": [
-    "No.",
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "No, it violates the electric boundary condition at that wall.",
+    "Yes, if the field averages to zero over a period.",
+    "Yes, if the other walls satisfy the condition.",
+    "Yes, provided the normal electric component vanishes."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>One cavity dimension is increased. What general frequency trend applies to modes sensitive to it?</p>",
+   "prompt": "<p>One dimension of a rectangular vacuum cavity is increased while the others stay fixed. What happens to frequencies of modes with a nonzero index along the enlarged dimension?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
+    "They all rise.",
     "Their frequencies decrease.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "They remain fixed because the propagation speed is unchanged.",
+    "They all change by the same fractional amount, even when the other indices differ."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A scalar solution has nonzero electric divergence in vacuum. What does that imply?</p>",
+   "prompt": "<p>A field built from scalar wave solutions has nonzero electric divergence in the empty interior of a vacuum cavity. What follows?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
+    "It is valid whenever its frequency matches a listed resonance.",
+    "Wall charge alone permits nonzero divergence throughout the vacuum volume.",
     "It is not a complete valid source-free electric mode.",
-    "The chapter's governing relation cannot address this case at all."
-   ]
+    "A change of overall phase always restores zero divergence."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>All dimensions are divided by three. What happens?</p>",
+   "prompt": "<p>All lengths of an ideal vacuum cavity are divided by three. What happens to the corresponding mode frequencies?</p>",
    "choices": [
-    "The altered condition has no consequence in the stated model.",
-    "The governing trend reverses even though no directed quantity or sign was reversed.",
-    "The chapter's governing relation cannot address this case at all.",
+    "Every eigenfrequency is divided by three.",
+    "Each eigenfrequency increases ninefold.",
+    "Each frequency remains unchanged because the cavity shape is similar.",
     "Every ideal eigenfrequency is multiplied by three."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",

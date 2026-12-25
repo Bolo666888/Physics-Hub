@@ -2,62 +2,62 @@ Feynman.add('2-23', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>A real component is an electromagnetic structure, not only a schematic label.</p>"
+  "why": "<p>A lumped component has just a few terminal variables. As its size becomes comparable to a wavelength, the fields at different parts acquire appreciably different phases. Energy stored along leads or radiated away can then alter the measured impedance.</p>"
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Skin depth is inversely proportional to the square root of angular frequency.</p>"
+  "why": "<p>In the good-conductor regime, <span class=\"fl-inline\">\\delta=\\sqrt{2/(\\omega\\mu\\sigma)}</span>. With permeability and conductivity fixed, replacing <span class=\"fl-inline\">\\omega</span> by <span class=\"fl-inline\">4\\omega</span> multiplies the depth by <span class=\"fl-inline\">1/\\sqrt4=1/2</span>. Current crowds into a thinner surface layer.</p>"
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The series term has reactance proportional to frequency.</p>"
+  "why": "<p>In the model <span class=\"fl-inline\">Z=R+i\\omega L_s</span> the imaginary part grows while the resistance is fixed. The ratio <span class=\"fl-inline\">\\omega L_s/R</span> measures the error in treating this component as purely resistive.</p>"
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The winding supplies both magnetic and electric storage.</p>"
+  "why": "<p>Adjacent turns are conductors separated by insulation. Their capacitance provides a path in parallel with the winding. Near <span class=\"fl-inline\">1/\\sqrt{LC_p}</span> the opposing susceptances cancel. At still higher frequencies the capacitive branch can dominate.</p>"
  },
  "MCQ-05": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The intended capacitance, loss, and lead inductance are in series in the simplest model.</p>"
+  "why": "<p>With <span class=\"fl-inline\">e^{i\\omega t}</span>, the capacitor contributes <span class=\"fl-inline\">1/(i\\omega C)</span>. The leads contribute <span class=\"fl-inline\">i\\omega L_s</span> and the effective series loss contributes <span class=\"fl-inline\">R_s</span>. The same current passes through all three parts, so these impedances add.</p>"
  },
  "MCQ-06": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Set the inductive and capacitive reactance magnitudes equal.</p>"
+  "why": "<p>The series impedance has imaginary part <span class=\"fl-inline\">\\omega L_s-1/(\\omega C)</span>. Set it to zero and multiply by <span class=\"fl-inline\">\\omega C</span> to get <span class=\"fl-inline\">\\omega^2L_s C=1</span>. The positive solution is <span class=\"fl-inline\">\\omega_{\\rm sr}=1/\\sqrt{L_s C}</span>.</p>"
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Cancellation concerns the terminal phase relation, not the absence of internal fields.</p>"
+  "why": "<p>At resonance the inductor and capacitor voltage phasors cancel at the terminals. Each can be large individually. Energy alternates between <span class=\"fl-inline\">\\tfrac12 Li^2</span> and <span class=\"fl-inline\">\\tfrac12 Cv_C^2</span> even though the combined reactance is zero.</p>"
  },
  "MCQ-08": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A node is equipotential only in the lumped approximation.</p>"
+  "why": "<p>A single plate voltage assumes that field changes reach every part almost simultaneously. Over a length <span class=\"fl-inline\">\\ell</span> the propagation phase is <span class=\"fl-inline\">\\omega\\ell/v</span>. Once it is appreciable, voltage and current must be described as functions of position.</p>"
  },
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Free surface charge can support normal electric field, but a tangential field would drive unbounded conductor current in the ideal limit.</p>"
+  "why": "<p>A perfect conductor supports no tangential electric field in its interior. Apply Faraday’s law to a narrow rectangular loop straddling the surface. The flux term vanishes as the loop becomes thin, so the tangential field on the cavity side must also vanish.</p>"
  },
  "MCQ-10": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Reflections must return with compatible phase and vector boundary behavior.</p>"
+  "why": "<p>A wave must return to the same phase after a round trip including reflections. For two parallel conducting walls the allowed transverse patterns fit a whole number of half wavelengths. The remaining walls impose further restrictions on the wave vector.</p>"
  },
  "MCQ-11": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Maxwell curl equations combine into wave equations and still impose vector consistency.</p>"
+  "why": "<p>Maxwell’s curl equations give wave equations for the electric and magnetic fields. In empty space Gauss’s laws also impose <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span> and <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>. A trial field must satisfy these conditions as well as the walls.</p>"
  },
  "MCQ-12": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Allowed wave numbers are inversely proportional to length.</p>"
+  "why": "<p>Scaling the cavity by two lets the same mode pattern fit with twice the wavelength. In an unchanged nondispersive medium, <span class=\"fl-inline\">f=v/\\lambda</span> then gives half the original frequency for each mode.</p>"
  },
  "MCQ-13": {
   "answer": "D",
@@ -127,62 +127,62 @@ Feynman.add('2-23', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 17,
-  "why": "<p>A real component is an electromagnetic structure, not only a schematic label. In the changed situation, The lumped approximation usually improves.</p>"
+  "why": "<p>Compare length with wavelength using <span class=\"fl-inline\">\\Delta\\phi=2\\pi\\ell/\\lambda</span>. At fixed frequency and wave speed, reducing the size reduces the propagation phase. Treating the terminals as a single lumped element usually becomes more accurate.</p>"
  },
  "MCQ-27": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Skin depth is inversely proportional to the square root of angular frequency. In the changed situation, It is divided by two.</p>"
+  "why": "<p>Skin depth is inversely proportional to <span class=\"fl-inline\">\\sqrt{\\sigma}</span>. At four times the conductivity the fields fall to <span class=\"fl-inline\">1/e</span> of their surface value at half the original depth.</p>"
  },
  "MCQ-28": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The series term has reactance proportional to frequency. In the changed situation, It tends to begin at a higher frequency.</p>"
+  "why": "<p>Inductive effects become comparable with the resistance at <span class=\"fl-inline\">\\omega L_s\\sim R</span>. A smaller <span class=\"fl-inline\">L_s</span> moves this crossover to higher frequency. At the original frequency the impedance phase is closer to zero.</p>"
  },
  "MCQ-29": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The winding supplies both magnetic and electric storage. In the changed situation, It decreases.</p>"
+  "why": "<p>The first resonance in the parallel model has <span class=\"fl-inline\">f_{\\rm sr}=1/(2\\pi\\sqrt{LC_p})</span>. Increasing <span class=\"fl-inline\">C_p</span> lowers the frequency. Four times the capacitance, for example, halves it.</p>"
  },
  "MCQ-30": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The intended capacitance, loss, and lead inductance are in series in the simplest model. In the changed situation, The capacitive term.</p>"
+  "why": "<p>The ratio of inductive to capacitive reactance magnitudes is <span class=\"fl-inline\">\\omega^2 L_s C=(\\omega/\\omega_{\\rm sr})^2</span>. Far below resonance it is small. The net reactance is therefore negative.</p>"
  },
  "MCQ-31": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Set the inductive and capacitive reactance magnitudes equal. In the changed situation, It doubles.</p>"
+  "why": "<p>Since <span class=\"fl-inline\">\\omega_{\\rm sr}</span> varies as <span class=\"fl-inline\">L_s^{-1/2}</span>, replacing <span class=\"fl-inline\">L_s</span> by <span class=\"fl-inline\">L_s/4</span> gives twice the original angular frequency. Dividing by <span class=\"fl-inline\">2\\pi</span> gives the same factor in hertz.</p>"
  },
  "MCQ-32": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Cancellation concerns the terminal phase relation, not the absence of internal fields. In the changed situation, It can increase.</p>"
+  "why": "<p>At resonance <span class=\"fl-inline\">I=V/R_s</span>. Decreasing loss lets the drive build up a larger current, hence larger reactive voltages and fields. In the ideal zero-loss limit a finite steady resonant response would no longer exist.</p>"
  },
  "MCQ-33": {
   "answer": "C",
   "page": 21,
-  "why": "<p>A node is equipotential only in the lumped approximation. In the changed situation, Phase variation across the plate is reduced.</p>"
+  "why": "<p>The transit time <span class=\"fl-inline\">\\ell/v</span> stays fixed while the period doubles. The transit uses half the previous fraction of a cycle, so the phase variation in radians is halved.</p>"
  },
  "MCQ-34": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Free surface charge can support normal electric field, but a tangential field would drive unbounded conductor current in the ideal limit. In the changed situation, No.</p>"
+  "why": "<p>The boundary condition <span class=\"fl-inline\">\\hat{\\mathbf n}\\times\\mathbf E=0</span> holds at every point on every conducting wall. One local violation invalidates the proposed mode. A normal electric field can be supported by surface charge.</p>"
  },
  "MCQ-35": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Reflections must return with compatible phase and vector boundary behavior. In the changed situation, Their frequencies decrease.</p>"
+  "why": "<p>The wave-number component along a side of length <span class=\"fl-inline\">a</span> is <span class=\"fl-inline\">m\\pi/a</span>. With <span class=\"fl-inline\">m\\ne0</span> fixed, increasing <span class=\"fl-inline\">a</span> lowers this component’s square. The total wave number and the corresponding resonant frequency fall.</p>"
  },
  "MCQ-36": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Maxwell curl equations combine into wave equations and still impose vector consistency. In the changed situation, It is not a complete valid source-free electric mode.</p>"
+  "why": "<p>Gauss’s law there requires <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0=0</span>. The trial electric field would require volume charge. Adjusting its overall normalization cannot repair a nonzero divergence without removing the field.</p>"
  },
  "MCQ-37": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Allowed wave numbers are inversely proportional to length. In the changed situation, Every ideal eigenfrequency is multiplied by three.</p>"
+  "why": "<p>With fixed mode indices each wave-number component is proportional to the reciprocal of a length. Each triples, so <span class=\"fl-inline\">|\\mathbf k|</span> and <span class=\"fl-inline\">\\omega=c|\\mathbf k|</span> triple as well.</p>"
  },
  "MCQ-38": {
   "answer": "A",
