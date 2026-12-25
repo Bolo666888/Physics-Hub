@@ -322,42 +322,82 @@ Feynman.add('2-19', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Fixed boundary contributions have zero first variation within the stated comparison class.</p>"
+  "why": "<p>Integrating the total derivative gives <span class=\"fl-inline\">F(q_2,t_2)-F(q_1,t_1)</span>. Both endpoint events are fixed, so the variation of this contribution vanishes. The interior equations and stationary paths are unchanged, even if <span class=\"fl-inline\">L'</span> differs from <span class=\"fl-inline\">L</span> along the path.</p>",
+  "other": {
+   "A": "<p>The term <span class=\"fl-inline\">dF/dt=F_q\\dot q+F_t</span> shifts the canonical momentum by <span class=\"fl-inline\">F_q</span>.</p>",
+   "B": "<p>A total time derivative can be nonzero throughout the interval. Only its integrated boundary values have fixed variation.</p>",
+   "D": "<p>In the Euler–Lagrange expression the time derivative of the added momentum cancels the added coordinate derivative.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Fixed boundary contributions have zero first variation within the stated comparison class.</p>"
+  "why": "<p>Apply the fundamental theorem of calculus to the added derivative. With <span class=\"fl-inline\">F(x)=ax^2</span>,</p><span class=\"fl-display\">S'-S=a[(3\\ell)^2-\\ell^2]=8a\\ell^2.</span><p>The shift is the same for every path with those endpoints. Hence two numerically different actions yield the same stationary paths.</p>",
+  "other": {
+   "A": "<p>The variation of the shift is zero. The value of the shift need not vanish.</p>",
+   "C": "<p>Squaring the endpoint difference gives <span class=\"fl-inline\">4\\ell^2</span>. The integral requires the difference of the endpoint squares.</p>",
+   "D": "<p>Adding the endpoint values misses the minus sign from the lower limit.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 30,
-  "why": "<p>Velocity-dependent vector-potential coupling is essential for the magnetic part of the force.</p>"
+  "why": "<p>For a charge at rest the electrostatic potential energy is <span class=\"fl-inline\">q\\phi</span>, which enters <span class=\"fl-inline\">L</span> with a minus sign. The vector coupling must be linear in velocity to provide a magnetic term that reverses when the velocity reverses.</p><span class=\"fl-display\">L_{\\rm int}=q\\mathbf v\\cdot\\mathbf A-q\\phi.</span><p>Each contribution has energy units in SI.</p>",
+  "other": {
+   "A": "<p>The positive scalar term would give the wrong electrostatic force when the vector potential vanishes.</p>",
+   "B": "<p>A function of position alone cannot produce the magnetic velocity dependence. In SI this expression also lacks a speed factor for energy units.</p>",
+   "D": "<p>This reverses the magnetic coupling and gives the wrong sign for the induced electric field.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Velocity-dependent vector-potential coupling is essential for the magnetic part of the force.</p>"
+  "why": "<p>The momentum component is <span class=\"fl-inline\">mv_i+qA_i</span>. When differentiating it, include the time dependence along the moving trajectory. With repeated <span class=\"fl-inline\">j</span> summed, the equation becomes</p><span class=\"fl-display\">m\\dot v_i=q[-\\partial_i\\phi-\\partial_t A_i+v_j(\\partial_i A_j-\\partial_j A_i)].</span><p>The last difference of spatial derivatives is <span class=\"fl-inline\">(\\mathbf v\\times\\mathbf B)_i</span>. The other terms give <span class=\"fl-inline\">E_i</span>.</p>",
+  "other": {
+   "A": "<p>This drops the vector coupling and would miss both the magnetic force and the induced field.</p>",
+   "B": "<p>This reverses the sign obtained from the antisymmetric pair of spatial derivatives of the vector potential.</p>",
+   "D": "<p>Reversing the cross product changes its sign. Suppressing the time derivative of the vector potential also loses part of the electric field.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Gauge-equivalent Lagrangians differ by a boundary contribution.</p>"
+  "why": "<p>Substitute the changed potentials into <span class=\"fl-inline\">q\\mathbf v\\cdot\\mathbf A-q\\phi</span>. The extra terms combine by the chain rule along the particle’s path,</p><span class=\"fl-display\">\\Delta L=q(\\mathbf v\\cdot\\nabla\\chi+\\partial_t\\chi)=q\\frac{d\\chi}{dt}.</span><p>The total derivative includes both the spatial motion and the explicit time change.</p>",
+  "other": {
+   "A": "<p>This includes only the scalar-potential change and misses <span class=\"fl-inline\">q\\mathbf v\\cdot\\nabla\\chi</span>.</p>",
+   "C": "<p>The sign of the change in the scalar potential is reversed again by the minus sign in <span class=\"fl-inline\">-q\\phi</span>.</p>",
+   "D": "<p>Unchanged fields do not require unchanged Lagrangian values. The action can gain an endpoint contribution.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 33,
-  "why": "<p>Gauge-equivalent Lagrangians differ by a boundary contribution.</p>"
+  "why": "<p>The gauge change adds a fixed endpoint difference to the action, leaving the same physical motion. Meanwhile</p><span class=\"fl-display\">\\mathbf p_{\\rm can}=m\\mathbf v+q\\mathbf A,\\qquad \\Delta\\mathbf p_{\\rm can}=q\\nabla\\chi.</span><p>The mechanical momentum <span class=\"fl-inline\">\\mathbf p_{\\rm can}-q\\mathbf A=m\\mathbf v</span> stays unchanged.</p>",
+  "other": {
+   "B": "<p>Adding a gradient to <span class=\"fl-inline\">\\mathbf A</span> does not change its curl.</p>",
+   "C": "<p>The shift of canonical momentum cancels the vector potential shift in the mechanical momentum.</p>",
+   "D": "<p>The potentials can change without changing either field.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 33,
-  "why": "<p>Relativistic symmetry determines an integrand that is not simply kinetic energy minus potential energy.</p>"
+  "why": "<p>Proper time satisfies <span class=\"fl-inline\">d\\tau=dt\\sqrt{1-v^2/c^2}</span>. Multiplying by <span class=\"fl-inline\">-mc^2</span> and identifying the coefficient of <span class=\"fl-inline\">dt</span> gives the Lagrangian. At low speed it expands to <span class=\"fl-inline\">-mc^2+mv^2/2+\\cdots</span>, recovering the Newtonian kinetic term up to a constant.</p>",
+  "other": {
+   "A": "<p>This is the total relativistic energy. The proper-time rate is <span class=\"fl-inline\">1/\\gamma</span>.</p>",
+   "B": "<p>Relativistic kinetic energy vanishes at rest, whereas the specified proper-time integrand gives <span class=\"fl-inline\">-mc^2</span> there.</p>",
+   "C": "<p>This flips the overall sign specified in the action and would give a negative leading kinetic term.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 34,
-  "why": "<p>Relativistic symmetry determines an integrand that is not simply kinetic energy minus potential energy.</p>"
+  "why": "<p>Differentiate the square root with respect to <span class=\"fl-inline\">v_i</span>. The minus sign inside the root cancels the overall minus sign and the factor <span class=\"fl-inline\">2v_i</span> cancels the one half.</p><span class=\"fl-display\">p_i=\\frac{\\partial L}{\\partial v_i}=\\frac{mv_i}{\\sqrt{1-v^2/c^2}}=\\gamma mv_i.</span><p>The low-speed limit is <span class=\"fl-inline\">mv_i</span>.</p>",
+  "other": {
+   "A": "<p>Differentiating the square root places it in the denominator.</p>",
+   "B": "<p>There are two minus signs in the chain rule, producing positive momentum along the velocity.</p>",
+   "D": "<p>This is the leading low-speed approximation. The exact derivative retains the Lorentz factor.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "D",

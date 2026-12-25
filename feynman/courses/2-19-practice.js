@@ -387,90 +387,98 @@ Feynman.add('2-19', 'practice', {
   {
    "id": "MCQ-33",
    "page": 13,
-   "prompt": "<p>Which statement about a total time derivative is correct?</p>",
+   "prompt": "<p>For smooth <span class=\"fl-inline\">F(q,t)</span> replace <span class=\"fl-inline\">L</span> by <span class=\"fl-inline\">L'=L+dF/dt</span>. Which result holds when endpoint positions and times are fixed?</p>",
    "choices": [
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "Replacing <i>L</i> by <i>L+dF(q,t)/dt</i> preserves fixed-endpoint Euler-Lagrange equations.",
-    "A total derivative changes the bulk force by an arbitrary amount even with fixed endpoints."
-   ]
+    "The canonical momentum must stay unchanged.",
+    "<span class=\"fl-inline\">L'</span> equals <span class=\"fl-inline\">L</span> at every time.",
+    "The Euler–Lagrange equations stay the same.",
+    "The extra term applies a force <span class=\"fl-inline\">-\\partial F/\\partial q</span>."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: Replacing <i>L</i> by <i>L+dF(q,t)/dt</i> preserves fixed-endpoint Euler-Lagrange equations.</p>",
+   "prompt": "<p>A particle goes from <span class=\"fl-inline\">x=\\ell</span> to <span class=\"fl-inline\">x=3\\ell</span>. If <span class=\"fl-inline\">L'=L+d(ax^2)/dt</span> for constant <span class=\"fl-inline\">a</span>, what is <span class=\"fl-inline\">S'-S</span>?</p>",
    "choices": [
-    "A total derivative changes the bulk force by an arbitrary amount even with fixed endpoints.",
-    "The two actions differ by endpoint values of <i>F</i>, so their numerical values need not be identical.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared."
-   ]
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">8a\\ell^2</span>",
+    "<span class=\"fl-inline\">4a\\ell^2</span>",
+    "<span class=\"fl-inline\">10a\\ell^2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>Which statement about electromagnetic particle coupling is correct?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span> and <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>, which interaction term gives the Lorentz force on charge <span class=\"fl-inline\">q</span> in SI?</p>",
    "choices": [
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "Magnetic force follows from a position-only potential energy <i>q|</i> <b><i>A</i></b> <i>|</i>.",
-    "The nonrelativistic interaction term is <i>q</i> <b><i>v</i></b> <i>·</i> <b><i>A</i></b> <i>-qφ</i>.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition."
-   ]
+    "<span class=\"fl-inline\">q\\mathbf v\\cdot\\mathbf A+q\\phi</span>",
+    "<span class=\"fl-inline\">-q|\\mathbf A|</span>",
+    "<span class=\"fl-inline\">q\\mathbf v\\cdot\\mathbf A-q\\phi</span>",
+    "<span class=\"fl-inline\">-q\\mathbf v\\cdot\\mathbf A-q\\phi</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The nonrelativistic interaction term is <i>q</i> <b><i>v</i></b> <i>·</i> <b><i>A</i></b> <i>-qφ</i>.</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">L=mv^2/2+q\\mathbf v\\cdot\\mathbf A-q\\phi</span>, which force follows when the potentials can vary in both position and time?</p>",
    "choices": [
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "Magnetic force follows from a position-only potential energy <i>q|</i> <b><i>A</i></b> <i>|</i>.",
-    "Its variation combines spatial and time derivatives of the potentials into the Lorentz force.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared."
-   ]
+    "<span class=\"fl-inline\">-q\\nabla\\phi</span>",
+    "<span class=\"fl-inline\">q(\\mathbf E-\\mathbf v\\times\\mathbf B)</span>",
+    "<span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>",
+    "<span class=\"fl-inline\">q(\\mathbf E+\\mathbf B\\times\\mathbf v)</span> with <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span> only"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-37",
    "page": 14,
-   "prompt": "<p>Which statement about electromagnetic gauge change is correct?</p>",
+   "prompt": "<p>Under <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\chi</span> and <span class=\"fl-inline\">\\phi'=\\phi-\\partial_t\\chi</span>, how does the charged particle Lagrangian change?</p>",
    "choices": [
-    "A gauge change reverses the physical electric and magnetic fields.",
-    "The gauge transformation changes the particle Lagrangian by <i>q dχ/dt</i>.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter."
-   ]
+    "<span class=\"fl-inline\">\\Delta L=q\\partial_t\\chi</span> only",
+    "<span class=\"fl-inline\">\\Delta L=q\\,d\\chi/dt</span>",
+    "<span class=\"fl-inline\">\\Delta L=-q\\,d\\chi/dt</span>",
+    "<span class=\"fl-inline\">\\Delta L=0</span> for every path"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-38",
    "page": 14,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The gauge transformation changes the particle Lagrangian by <i>q dχ/dt</i>.</p>",
+   "prompt": "<p>A gauge transformation adds <span class=\"fl-inline\">q\\,d\\chi/dt</span> to the Lagrangian. Which quantities can change when the same physical trajectory is described in the new gauge?</p>",
    "choices": [
-    "Fixed-endpoint equations remain invariant although canonical momentum components can change.",
-    "A gauge change reverses the physical electric and magnetic fields.",
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths."
-   ]
+    "Canonical momentum components can change while the trajectory stays fixed.",
+    "The magnetic field reverses.",
+    "The mechanical momentum changes by <span class=\"fl-inline\">q\\nabla\\chi</span>.",
+    "Every potential and momentum must remain numerically fixed."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>Which statement about relativistic free-particle action is correct?</p>",
+   "prompt": "<p>For a free massive particle with action <span class=\"fl-inline\">S=-mc^2\\int d\\tau</span>, which Lagrangian uses coordinate time <span class=\"fl-inline\">t</span>?</p>",
    "choices": [
-    "The relevant integral must vanish numerically on every physical solution, so its units and sign never matter.",
-    "The square-root Lagrangian is exactly the relativistic kinetic energy.",
-    "The conclusion follows without specifying any endpoint, boundary, constraint, or admissibility condition.",
-    "The free relativistic Lagrangian is <i>-mc<sup>2</sup>√(1-v<sup>2</sup>/c<sup>2</sup>)</i>."
-   ]
+    "<span class=\"fl-inline\">+\\gamma mc^2</span>",
+    "<span class=\"fl-inline\">(\\gamma-1)mc^2</span>",
+    "<span class=\"fl-inline\">+mc^2\\sqrt{1-v^2/c^2}</span>",
+    "<span class=\"fl-inline\">-mc^2\\sqrt{1-v^2/c^2}</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>Which consequence or diagnostic best follows from this statement: The free relativistic Lagrangian is <i>-mc<sup>2</sup>√(1-v<sup>2</sup>/c<sup>2</sup>)</i>.</p>",
+   "prompt": "<p>What momentum follows from <span class=\"fl-inline\">L=-mc^2\\sqrt{1-v^2/c^2}</span>, with <span class=\"fl-inline\">\\gamma=(1-v^2/c^2)^{-1/2}</span>?</p>",
    "choices": [
-    "It permits the integration-by-parts boundary term to be discarded before the boundary data are declared.",
-    "It proves that every stationary history is the unique global minimum among all imaginable paths.",
-    "Its velocity derivative is the relativistic momentum <i>γ m</i> <b><i>v</i></b>.",
-    "The square-root Lagrangian is exactly the relativistic kinetic energy."
-   ]
+    "<span class=\"fl-inline\">m\\mathbf v/\\gamma</span>",
+    "<span class=\"fl-inline\">-\\gamma m\\mathbf v</span>",
+    "<span class=\"fl-inline\">\\gamma m\\mathbf v</span>",
+    "<span class=\"fl-inline\">m\\mathbf v</span> at every speed"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-41",
