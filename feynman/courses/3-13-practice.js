@@ -99,24 +99,26 @@ Feynman.add('3-13', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Why is group velocity zero at <i>k=π/b</i>?</p>",
+   "prompt": "<p>Why does the group velocity vanish at <span class=\"fl-inline\">k=\\pi/b</span> in an infinite nearest-neighbor chain?</p>",
    "choices": [
     "The site amplitudes all vanish at the upper edge.",
     "The energy is zero there for every <i>E<sub>0</sub></i> and <i>A</i>.",
     "The cosine dispersion has zero slope at the upper band edge.",
     "The wave number is physically forbidden."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>What distinguishes a wave packet from one Bloch energy state?</p>",
+   "prompt": "<p>What distinguishes a localized traveling wave packet in a dispersive band from a single Bloch eigenstate?</p>",
    "choices": [
     "It coherently superposes a range of k values and energies.",
     "It is an incoherent list of site probabilities with every phase discarded.",
     "It has exactly one k and one stationary probability pattern.",
     "It cannot be normalized on a finite lattice."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-11",
@@ -127,7 +129,8 @@ Feynman.add('3-13', 'practice', {
     "Variation of group velocity across its k distribution.",
     "A global phase common to all k components.",
     "Normalization at the initial time."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
@@ -382,35 +385,38 @@ Feynman.add('3-13', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>Does the upper-edge Bloch state have identical neighboring phases?</p>",
+   "prompt": "<p>At the upper edge of the cosine band with <span class=\"fl-inline\">A&gt;0</span>, do adjacent sites have identical Bloch phases?</p>",
    "choices": [
-    "No; neighboring amplitudes alternate sign.",
-    "Yes; every phase is one.",
-    "No; all amplitudes are zero.",
-    "Only for an odd number of sites."
-   ]
+    "No, their amplitudes alternate in sign.",
+    "Yes, the phase increment is zero.",
+    "No, the amplitudes all vanish.",
+    "Only on an odd ring."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>What determines the packet envelope speed when its k spread is narrow?</p>",
+   "prompt": "<p>A wave packet is narrow in wave number around <span class=\"fl-inline\">k_0</span>. What determines its envelope velocity to first order?</p>",
    "choices": [
     "The on-site energy divided by the lattice spacing.",
     "The phase of one arbitrary coefficient.",
     "The group velocity at the central k.",
     "The band width alone."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>When is quadratic expansion about the central k most reliable?</p>",
+   "prompt": "<p>For a wave packet in a nonflat band, when is a quadratic expansion of <span class=\"fl-inline\">E(k)</span> about the central wave number most reliable?</p>",
    "choices": [
     "For an equal superposition of the entire Brillouin zone.",
     "Only when A is zero.",
     "Whenever the lattice has one site.",
     "When the packet is narrow in k and avoids strongly nonquadratic regions."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",

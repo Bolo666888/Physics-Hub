@@ -82,31 +82,31 @@ Feynman.add('3-13', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Velocity depends on energy slope, whereas the state can retain a nontrivial alternating phase. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>For hopping <span class=\"fl-inline\">-A</span> the slope is <span class=\"fl-inline\">dE/dk=2Ab\\sin(kb)</span>. At <span class=\"fl-inline\">kb=\\pi</span> this is zero, although <span class=\"fl-inline\">E=E_0+2A</span>. Group velocity measures the slope divided by <span class=\"fl-inline\">\\hbar</span>, so a state can have high energy and zero velocity.</p>",
   "other": {
-   "A": "<p>The alternating upper-edge Bloch amplitudes are nonzero even though their envelope velocity vanishes. Velocity depends on energy slope, whereas the state can retain a nontrivial alternating phase.</p>",
-   "B": "<p>The upper-edge energy is <i>E<sub>0</sub>+2A</i> and is not generally zero. Velocity depends on energy slope, whereas the state can retain a nontrivial alternating phase.</p>",
-   "D": "<p>The zone-boundary wave number is an allowed translation eigenvalue. Velocity depends on energy slope, whereas the state can retain a nontrivial alternating phase.</p>"
+   "A": "<p>The alternating upper-edge Bloch amplitudes are nonzero even though their envelope velocity vanishes.</p>",
+   "B": "<p>The upper-edge energy is <i>E<sub>0</sub>+2A</i> and is not generally zero.</p>",
+   "D": "<p>The zone-boundary wave number is an allowed translation eigenvalue.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Linearizing energy over the packet's narrow k range translates its envelope. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>A single Bloch state has constant site probability along a uniform chain. To localize a packet, arrange the relative phases of several wave numbers so the amplitudes reinforce near one site and cancel farther away.</p><span class=\"fl-display\">C_n(t)=\\sum_k a_k e^{i(knb-E(k)t/\\hbar)}.</span><p>The different energy phases then move or reshape the packet.</p>",
   "other": {
-   "B": "<p>Discarding phases creates a mixture and cannot reproduce coherent packet translation or interference. Linearizing energy over the packet's narrow k range translates its envelope.</p>",
-   "C": "<p>A single-<i>k</i> Bloch state has stationary site probabilities and is not a localized packet. Linearizing energy over the packet's narrow k range translates its envelope.</p>",
-   "D": "<p>A packet on a finite lattice can be normalized by summing its site probabilities. Linearizing energy over the packet's narrow k range translates its envelope.</p>"
+   "B": "<p>Discarding phases creates a mixture and cannot reproduce coherent packet translation or interference.</p>",
+   "C": "<p>A single-<i>k</i> Bloch state has stationary site probabilities and is not a localized packet.</p>",
+   "D": "<p>A packet on a finite lattice can be normalized by summing its site probabilities.</p>"
   }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Higher derivatives of the dispersion give different component velocities and distort broad packets. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Two narrow parts of a packet separated by <span class=\"fl-inline\">\\Delta k</span> acquire a relative velocity <span class=\"fl-inline\">\\Delta v\\simeq E''(k_0)\\Delta k/\\hbar</span>. Over time <span class=\"fl-inline\">t</span> they separate by about <span class=\"fl-inline\">t\\Delta v</span>. A perfectly linear dispersion would move every part together and preserve the shape.</p>",
   "other": {
-   "A": "<p>Hermitian hopping conserves total probability; it redistributes rather than loses norm. Higher derivatives of the dispersion give different component velocities and distort broad packets.</p>",
-   "C": "<p>A phase common to every <i>k</i> component cannot change their relative phases or packet width. Higher derivatives of the dispersion give different component velocities and distort broad packets.</p>",
-   "D": "<p>Initial normalization fixes total probability but does not cause later spreading. Higher derivatives of the dispersion give different component velocities and distort broad packets.</p>"
+   "A": "<p>Hermitian hopping conserves total probability; it redistributes rather than loses norm.</p>",
+   "C": "<p>A phase common to every <i>k</i> component cannot change their relative phases or packet width.</p>",
+   "D": "<p>Initial normalization fixes total probability but does not cause later spreading.</p>"
   }
  },
  "MCQ-12": {
@@ -332,31 +332,31 @@ Feynman.add('3-13', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Velocity depends on energy slope, whereas the state can retain a nontrivial alternating phase. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Insert <span class=\"fl-inline\">k=\\pi/b</span> into the translation rule. Then <span class=\"fl-inline\">C_{n+1}=e^{i\\pi}C_n=-C_n</span>. Probabilities are equal on neighboring sites, while the amplitudes return to their original phase after two steps.</p>",
   "other": {
-   "B": "<p>At the upper edge, neighboring amplitudes differ by a phase <i>π</i> and therefore alternate sign. Velocity depends on energy slope, whereas the state can retain a nontrivial alternating phase.</p>",
-   "C": "<p>A nonzero Bloch eigenstate cannot have every amplitude zero. Velocity depends on energy slope, whereas the state can retain a nontrivial alternating phase.</p>",
-   "D": "<p>Ring parity affects whether the exact boundary <i>k</i> is sampled, not the local phase relation when it is present. Velocity depends on energy slope, whereas the state can retain a nontrivial alternating phase.</p>"
+   "B": "<p>At the upper edge, neighboring amplitudes differ by a phase <i>π</i> and therefore alternate sign.</p>",
+   "C": "<p>A nonzero Bloch eigenstate cannot have every amplitude zero.</p>",
+   "D": "<p>Ring parity affects whether the exact boundary <i>k</i> is sampled, not the local phase relation when it is present.</p>"
   }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Linearizing energy over the packet's narrow k range translates its envelope. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">q=k-k_0</span>. Keeping the linear change in energy makes the varying part of the phase</p><span class=\"fl-display\">qx-qE'(k_0)t/\\hbar=q(x-v_gt).</span><p>The envelope therefore translates at <span class=\"fl-inline\">v_g=E'(k_0)/\\hbar</span> to this order. A common energy shift changes the overall phase only.</p>",
   "other": {
-   "A": "<p><i>E<sub>0</sub>/b</i> is not an energy derivative and has the wrong velocity dependence. Linearizing energy over the packet's narrow k range translates its envelope.</p>",
-   "B": "<p>A common phase changes no envelope position. Linearizing energy over the packet's narrow k range translates its envelope.</p>",
-   "D": "<p>Bandwidth limits possible speeds but does not select the speed of a chosen central <i>k</i>. Linearizing energy over the packet's narrow k range translates its envelope.</p>"
+   "A": "<p><i>E<sub>0</sub>/b</i> is not an energy derivative and has the wrong velocity dependence.</p>",
+   "B": "<p>A common phase changes no envelope position.</p>",
+   "D": "<p>Bandwidth limits possible speeds but does not select the speed of a chosen central <i>k</i>.</p>"
   }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Higher derivatives of the dispersion give different component velocities and distort broad packets. Deeper check: Verify the choice directly in the difference equation and test the nearest band edge or zero-defect limit.</p>",
+  "why": "<p>Over a narrow interval <span class=\"fl-inline\">|k-k_0|\\lesssim\\Delta k</span>, the first neglected energy term in a quadratic expansion is typically <span class=\"fl-inline\">E'''(k_0)(\\Delta k)^3/6</span>. A useful time-dependent test is</p><span class=\"fl-display\">\\frac{|E'''(k_0)|(\\Delta k)^3t}{6\\hbar}\\ll1.</span><p>Even a small energy error can accumulate a large phase over a long time. If the third derivative vanishes, check the next nonzero term.</p>",
   "other": {
-   "A": "<p>A broad distribution samples nonquadratic dispersion and defeats one local Taylor expansion. Higher derivatives of the dispersion give different component velocities and distort broad packets.</p>",
-   "B": "<p>With <i>A=0</i> the band is flat, so no dispersion-induced spreading occurs. Higher derivatives of the dispersion give different component velocities and distort broad packets.</p>",
-   "C": "<p>One site has no spatial envelope or range of <i>k</i> velocities to compare. Higher derivatives of the dispersion give different component velocities and distort broad packets.</p>"
+   "A": "<p>A broad distribution samples nonquadratic dispersion and defeats one local Taylor expansion.</p>",
+   "B": "<p>With <i>A=0</i> the band is flat, so no dispersion-induced spreading occurs.</p>",
+   "C": "<p>One site has no spatial envelope or range of <i>k</i> velocities to compare.</p>"
   }
  },
  "MCQ-37": {
