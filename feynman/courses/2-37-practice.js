@@ -604,31 +604,36 @@ Feynman.add('2-37', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Exchange sign audit",
-   "prompt": "<p>Two localized spins interact through <i>-J</i> <b><i>S</i></b><i><sub>1</sub>·</i> <b><i>S</i></b><i><sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>Two localized moments are modeled by fixed-length spin vectors <span class=\"fl-inline\">\\mathbf S_1,\\mathbf S_2</span> of length <span class=\"fl-inline\">S</span> with pair energy <span class=\"fl-inline\">E=-J\\mathbf S_1\\cdot\\mathbf S_2</span>.</p><p><b>(a) (3 points)</b> Express the energy in terms of their included angle.</p><p><b>(b) (3 points)</b> Compare parallel and antiparallel configurations and calculate their energy difference.</p><p><b>(c) (3 points)</b> Which orientation does each sign of <span class=\"fl-inline\">J</span> favor?</p><p><b>(d) (3 points)</b> Could competition with a second-neighbor interaction favor an intermediate turn angle? Give an explicit chain example.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Mean-field self-consistency",
-   "prompt": "<p>A spin-half ferromagnet obeys <i>M=M<sub>s</sub>tanh[μ<sub>0</sub>μ(H+λ M)/(k<sub>B</sub>T)]</i>.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A spin-half ferromagnet has saturation magnetization <span class=\"fl-inline\">M_s</span> and moment projection magnitude <span class=\"fl-inline\">\\mu</span>. The model is <span class=\"fl-inline\">M=M_s\\tanh x</span> with <span class=\"fl-inline\">x=\\mu_0\\mu(H+\\lambda M)/(k_BT)</span> and <span class=\"fl-inline\">\\lambda&gt;0</span>.</p><p><b>(a) (3 points)</b> Explain the feedback represented by the equation.</p><p><b>(b) (3 points)</b> At <span class=\"fl-inline\">H=0</span>, derive the critical temperature by comparing slopes at the origin.</p><p><b>(c) (3 points)</b> Classify the roots above and below that temperature.</p><p><b>(d) (3 points)</b> Why might the predicted behavior near the transition differ from experiment?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Interaction-energy counting",
-   "prompt": "<p>A student sums each spin's molecular-field energy and obtains twice the expected thermodynamic energy.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A student sums the energy of each spin in the molecular field of all other spins, using symmetric couplings <span class=\"fl-inline\">J_{ij}=J_{ji}</span> with <span class=\"fl-inline\">J_{ii}=0</span>.</p><p><b>(a) (3 points)</b> Write a sum in which every physical pair occurs once.</p><p><b>(b) (3 points)</b> Express it as a sum over all sites and neighbors and explain the factor required.</p><p><b>(c) (3 points)</b> Derive the mean-field energy density for an exchange bias <span class=\"fl-inline\">H_{\\rm ex}=\\lambda M</span> in a uniformly magnetized sample.</p><p><b>(d) (3 points)</b> Compare the energy in a separately prescribed external field.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Magnetic calorimetry",
-   "prompt": "<p>Below <i>T<sub>C</sub></i>, a model gives <i>u<sub>m</sub>=-AM<sup>2</sup>/2</i> with known <i>M(T)</i>.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>At zero applied field a simple model uses <span class=\"fl-inline\">u_m=-AM^2/2</span> and <span class=\"fl-inline\">M(T)=M_0\\sqrt{1-T/T_C}</span> below <span class=\"fl-inline\">T_C</span>, with <span class=\"fl-inline\">M=0</span> above it. Assume <span class=\"fl-inline\">A&gt;0</span> and a smooth nonmagnetic background.</p><p><b>(a) (3 points)</b> Write the temperature derivative defining the magnetic heat capacity per volume.</p><p><b>(b) (3 points)</b> Evaluate it on both sides in this model.</p><p><b>(c) (3 points)</b> What feature appears in the total heat capacity, and why might measured magnetic contributions persist above the transition?</p><p><b>(d) (3 points)</b> Suggest a measurement linking this feature to spin correlations.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Critical-limit audit",
-   "prompt": "<p>Mean field predicts <i>M ∝ (T<sub>C</sub>-T)<sup>1/2</sup></i>.</p><p><b>(a) (3 points)</b> Identify the microscopic order, energy competition, material history, and assumptions.</p><p><b>(b) (3 points)</b> Develop the thermodynamic, domain, anisotropy, or sublattice argument quantitatively.</p><p><b>(c) (3 points)</b> Connect the result to a measurable curve, structure, loss, or device property and check a limit.</p><p><b>(d) (3 points)</b> Change one condition, predict the response, and state a diagnostic or historical limitation.</p>"
+   "prompt": "<p>A mean-field calculation predicts <span class=\"fl-inline\">M\\propto(T_C-T)^{1/2}</span> on the positive branch just below a continuous transition.</p><p><b>(a) (3 points)</b> Derive the exponent from <span class=\"fl-inline\">m=\\tanh[(T_C/T)m]</span> by expanding through cubic order.</p><p><b>(b) (3 points)</b> Explain how to estimate the exponent from a log–log graph.</p><p><b>(c) (3 points)</b> Two data points have reduced temperatures <span class=\"fl-inline\">0.010</span> and <span class=\"fl-inline\">0.040</span> and corresponding magnetizations <span class=\"fl-inline\">0.10M_s</span> and <span class=\"fl-inline\">0.20M_s</span>. What slope do they imply and what could make a fitted slope drift closer to the transition?</p><p><b>(d) (3 points)</b> How can an applied field complicate the fit?</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
