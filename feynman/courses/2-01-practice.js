@@ -123,112 +123,122 @@ Feynman.add('2-01', 'practice', {
   {
    "id": "MCQ-11",
    "page": 7,
-   "prompt": "<p>Which statement most accurately applies <b>magnetic work</b> to a charge moving in a purely magnetic field?</p>",
+   "prompt": "<p>A charge moves under a magnetic force alone. How can that force affect its motion?</p>",
    "choices": [
-    "A magnetic field always increases kinetic energy.",
-    "A magnetic force is perpendicular to instantaneous velocity and therefore changes momentum direction without doing instantaneous work.",
-    "Zero work means zero force and a straight path.",
-    "Perpendicular force changes speed but not direction."
-   ]
+    "The field continuously increases kinetic energy.",
+    "The force can bend the path while keeping the speed fixed.",
+    "Zero work forces the entire trajectory to be straight.",
+    "The force changes speed while keeping direction fixed."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-12",
    "page": 7,
-   "prompt": "<p>A student analyzes a particle following a circular magnetic orbit and proposes: \"A magnetic field always increases kinetic energy.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student claims that an orbiting particle gains kinetic energy on each turn because the magnetic force keeps accelerating it. Which correction explains the circular motion?</p>",
    "choices": [
-    "Accept the proposal because Zero work means zero force and a straight path.",
-    "Replace it with Perpendicular force changes speed but not direction.",
-    "No conclusion is possible even after using <i>P=</i> <b><i>F</i></b><i><sub>B</sub>·</i> <b><i>v</i></b> <i>=q(</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)·</i> <b><i>v</i></b> <i>=0</i>.",
-    "Use A magnetic force is perpendicular to instantaneous velocity and therefore changes momentum direction without doing instantaneous work. Therefore, Kinetic energy remains constant in a static pure magnetic field even though acceleration and direction change."
-   ]
+    "The force adds energy on one half-turn and removes it on the other.",
+    "The acceleration increases speed on every turn.",
+    "The force must vanish once the particle reaches the orbit.",
+    "The acceleration changes direction of motion with zero magnetic work."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>Which statement most accurately applies <b>scalar versus vector field</b> to temperature and fluid velocity assigned across a room?</p>",
+   "prompt": "<p>How should we classify temperature and air velocity measured throughout a room?</p>",
    "choices": [
-    "A scalar field assigns one coordinate-independent number per point; a vector field assigns a magnitude and direction with components that transform together.",
-    "Any quantity with three measured values is automatically a vector.",
-    "A scalar cannot vary with position.",
-    "A vector field must describe material motion."
-   ]
+    "Temperature is a scalar field and velocity is a vector field.",
+    "Both are vectors because each depends on three coordinates.",
+    "Temperature is a vector whenever it has a spatial gradient.",
+    "Both are scalars because each instrument gives numerical readings."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>A student analyzes pressure and magnetic field in a plasma and proposes: \"Any quantity with three measured values is automatically a vector.\" Which response gives the best correction?</p>",
+   "prompt": "<p>In a plasma with isotropic pressure, a student collects three pressure readings and three magnetic-field components. Does any set of three readings define a vector?</p>",
    "choices": [
-    "Accept the proposal because A scalar cannot vary with position.",
-    "Replace it with A vector field must describe material motion.",
-    "Use A scalar field assigns one coordinate-independent number per point; a vector field assigns a magnitude and direction with components that transform together. Therefore, The number of displayed components is representation-dependent, but scalar or vector character is physical.",
-    "No conclusion is possible even after using <i>T=T(</i> <b><i>r</i></b> <i>,t),</i> <b><i>v</i></b> <i>=</i> <b><i>v</i></b> <i>(</i> <b><i>r</i></b> <i>,t)</i>."
-   ]
+    "Yes, three values always form a physical vector.",
+    "Only the pressures do, since pressure acts on surfaces.",
+    "Only the field components do here, as their rotation law shows.",
+    "Neither does, since the instruments report one number at a time."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 8,
-   "prompt": "<p>Which statement most accurately applies <b>field-line interpretation</b> to a nonuniform electric field-line drawing?</p>",
+   "prompt": "<p>What can be inferred from a field-line drawing of a nonuniform electric field?</p>",
    "choices": [
-    "A charged particle must travel exactly along an electric field line.",
-    "Every drawn line carries one coulomb of charge.",
-    "At each point the field is tangent to the drawn line; only a declared relative line-density convention may suggest magnitude.",
-    "Crossing lines are allowed because vectors can have two directions at one point."
-   ]
+    "A released particle must follow one of the drawn curves.",
+    "Each curve represents exactly one coulomb of charge.",
+    "Tangents give direction. Density needs a convention to indicate strength.",
+    "Two lines may cross at a regular point and give different field directions."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>A student analyzes a magnetic field arrow plot around a wire and proposes: \"A charged particle must travel exactly along an electric field line.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student looks at magnetic field arrows around a wire and says that charged particles must follow field lines, just as in an electric field drawing. What do the arrows actually tell us?</p>",
    "choices": [
-    "Accept the proposal because Every drawn line carries one coulomb of charge.",
-    "Replace it with Crossing lines are allowed because vectors can have two directions at one point.",
-    "Use At each point the field is tangent to the drawn line; only a declared relative line-density convention may suggest magnitude. Therefore, Field lines are selected visualization curves, so their count and spacing are not independently measurable objects.",
-    "No conclusion is possible even after using <i>d</i> <b><i>r</i></b> <i>/ds parallel to</i> <b><i>E</i></b>."
-   ]
+    "They specify the trajectory of a positive particle at any speed.",
+    "They indicate the direction of magnetic force for any charge.",
+    "They give the local field direction. A trajectory also depends on motion.",
+    "They give the particle speed without a force measurement."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which statement most accurately applies <b>electric flux</b> to a uniform field crossing a tilted open surface?</p>",
+   "prompt": "<p>A uniform electric field meets a tilted open surface. Which quantity must be multiplied by its area to obtain signed electric flux through a flat patch?</p>",
    "choices": [
-    "Flux uses the tangential field component.",
-    "Electric flux sums the signed normal component times area, not the full field magnitude times area.",
-    "Flux is unchanged when the open-surface normal reverses.",
-    "A nonzero field guarantees nonzero flux through every surface."
-   ]
+    "The magnitude of the component tangent to the patch.",
+    "The component along the chosen unit normal.",
+    "The full field magnitude regardless of tilt.",
+    "The rate of change of the field along the rim."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>A student analyzes a curved surface divided into many small patches and proposes: \"Flux uses the tangential field component.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student divides a curved surface into small patches and proposes using the tangential field on each one for flux. Which sum approaches the correct result?</p>",
    "choices": [
-    "Accept the proposal because Flux is unchanged when the open-surface normal reverses.",
-    "Replace it with A nonzero field guarantees nonzero flux through every surface.",
-    "No conclusion is possible even after using <i>Φ<sub>E</sub>=∫<sub>S</sub></i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b>.",
-    "Use Electric flux sums the signed normal component times area, not the full field magnitude times area. Therefore, Tangent components contribute zero, and reversing the chosen normal reverses open-surface flux."
-   ]
+    "Tangential magnitude times patch perimeter.",
+    "Full field magnitude times patch area.",
+    "Field along a single fixed axis times every patch area.",
+    "Signed projection on each local normal times patch area."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>Which statement most accurately applies <b>closed electric flux</b> to a Gaussian surface containing several signed charges?</p>",
+   "prompt": "<p>A closed Gaussian surface encloses positive and negative charges, with other charges just outside. What determines the net outward electric flux?</p>",
    "choices": [
-    "Every nearby external charge must be included in <i>Q<sub>in</sub></i>.",
-    "Closed electric flux depends on enclosed net charge, not on surface shape or charges lying outside.",
-    "Only spherical Gaussian surfaces obey Gauss's law.",
-    "Zero net enclosed charge implies zero electric field at every surface point."
-   ]
+    "The sum of all enclosed charge magnitudes.",
+    "The algebraic sum of enclosed charges.",
+    "The charge nearest the surface, whether inside or out.",
+    "The total surface area and the largest field value."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>A student analyzes the same surface deformed without crossing a charge and proposes: \"Every nearby external charge must be included in <i>Q<sub>in</sub></i>.\" Which response gives the best correction?</p>",
+   "prompt": "<p>A student deforms a Gaussian surface without crossing a charge and claims that nearby external charges must now be included. How does the total outward flux change?</p>",
    "choices": [
-    "Accept the proposal because Only spherical Gaussian surfaces obey Gauss's law.",
-    "Replace it with Zero net enclosed charge implies zero electric field at every surface point.",
-    "Use Closed electric flux depends on enclosed net charge, not on surface shape or charges lying outside. Therefore, External sources alter local surface values but their entering and leaving flux cancels in the total.",
-    "No conclusion is possible even after using <i>∮ <sub>S</sub></i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b> <i>=Q<sub>in</sub>/ε<sub>0</sub></i>."
-   ]
+    "It grows as the boundary approaches an external charge.",
+    "It changes in direct proportion to the new area.",
+    "It stays fixed because the enclosed net charge is unchanged.",
+    "It vanishes once the surface loses its original symmetry."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",

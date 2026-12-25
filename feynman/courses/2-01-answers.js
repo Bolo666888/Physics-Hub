@@ -52,52 +52,52 @@ Feynman.add('2-01', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Kinetic energy remains constant in a static pure magnetic field even though acceleration and direction change.</p>"
+  "why": "<p>Mechanical power is <span class=\"fl-inline\">\\mathbf F\\cdot\\mathbf v</span>. The vector <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> is perpendicular to <span class=\"fl-inline\">\\mathbf v</span>, so the magnetic part of the power is zero at every instant. A nonzero perpendicular force changes the direction of momentum.</p>"
  },
  "MCQ-12": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The proposal is repaired by starting from <i>P=</i> <b><i>F</i></b><i><sub>B</sub>·</i> <b><i>v</i></b> <i>=q(</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)·</i> <b><i>v</i></b> <i>=0</i>. Kinetic energy remains constant in a static pure magnetic field even though acceleration and direction change.</p>"
+  "why": "<p>On a uniform circular orbit the acceleration points toward the center and the velocity is tangent. Their dot product vanishes. The force continually redirects the particle, but its work over every arc and over the full turn is zero.</p>"
  },
  "MCQ-13": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The number of displayed components is representation-dependent, but scalar or vector character is physical.</p>"
+  "why": "<p>Rotate the coordinate axes at a fixed point in the room. The thermometer reading stays the same. The components of the air velocity change together, preserving the arrow they represent. Both fields can vary with position and time.</p>"
  },
  "MCQ-14": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The proposal is repaired by starting from <i>T=T(</i> <b><i>r</i></b> <i>,t),</i> <b><i>v</i></b> <i>=</i> <b><i>v</i></b> <i>(</i> <b><i>r</i></b> <i>,t)</i>. The number of displayed components is representation-dependent, but scalar or vector character is physical.</p>"
+  "why": "<p>Under a rotation of the axes, the three magnetic components mix as components of one field and preserve its magnitude. Three readings of an isotropic pressure at different points are three samples of a scalar. Counting numbers alone gives no transformation law.</p>"
  },
  "MCQ-15": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Field lines are selected visualization curves, so their count and spacing are not independently measurable objects.</p>"
+  "why": "<p>A field line is constructed so that its tangent agrees with <span class=\"fl-inline\">\\mathbf E</span> wherever the field is nonzero. Its starting point can be chosen freely. Drawing twice as many lines for the same field demonstrates why counting lines requires a stated convention.</p>"
  },
  "MCQ-16": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The proposal is repaired by starting from <i>d</i> <b><i>r</i></b> <i>/ds parallel to</i> <b><i>E</i></b>. Field lines are selected visualization curves, so their count and spacing are not independently measurable objects.</p>"
+  "why": "<p>The arrows indicate <span class=\"fl-inline\">\\mathbf B</span> around the wire. A moving charge responds to <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>, which depends on its initial velocity. For example, motion locally along a magnetic field line gives zero magnetic force at that instant. A field line alone cannot prescribe the path.</p>"
  },
  "MCQ-17": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Tangent components contribute zero, and reversing the chosen normal reverses open-surface flux.</p>"
+  "why": "<p>For a flat patch of area <span class=\"fl-inline\">S</span> and unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>, the flux is <span class=\"fl-inline\">\\Phi=ES\\cos\\theta</span> with <span class=\"fl-inline\">\\theta</span> measured from the normal. Edge-on to the field, the patch has <span class=\"fl-inline\">\\theta=90^\\circ</span> and zero flux. Reversing the normal changes the sign.</p>"
  },
  "MCQ-18": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The proposal is repaired by starting from <i>Φ<sub>E</sub>=∫<sub>S</sub></i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b>. Tangent components contribute zero, and reversing the chosen normal reverses open-surface flux.</p>"
+  "why": "<p>On a curved surface, neighboring patches can have different orientations. Give each patch a unit normal consistent with the chosen side, then add <span class=\"fl-inline\">\\mathbf E_i\\cdot\\hat{\\mathbf n}_i\\,\\Delta S_i</span>. A tangent component slides along the surface and gives zero contribution to this sum.</p>"
  },
  "MCQ-19": {
   "answer": "B",
   "page": 16,
-  "why": "<p>External sources alter local surface values but their entering and leaving flux cancels in the total.</p>"
+  "why": "<p>Gauss’s law gives <span class=\"fl-inline\">\\Phi_E=Q_{\\rm in}/\\epsilon_0</span>. For charges <span class=\"fl-inline\">+3q</span> and <span class=\"fl-inline\">-2q</span> inside, the flux is <span class=\"fl-inline\">q/\\epsilon_0</span>. A charge outside changes local field values, but the flux due to it enters and leaves in equal amounts.</p>"
  },
  "MCQ-20": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The proposal is repaired by starting from <i>∮ <sub>S</sub></i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b> <i>=Q<sub>in</sub>/ε<sub>0</sub></i>. External sources alter local surface values but their entering and leaving flux cancels in the total.</p>"
+  "why": "<p>Deforming the surface can change which patches see a strong field. Because it crosses no charge, it still surrounds exactly the same signed charge. The total flux therefore remains fixed. An outside source contributes zero net flux through either shape.</p>"
  },
  "MCQ-21": {
   "answer": "C",
