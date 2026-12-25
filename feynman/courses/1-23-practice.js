@@ -675,7 +675,8 @@ Feynman.add('1-23', 'practice', {
    "id": "FRQ-20",
    "page": 19,
    "title": "Resonance synthesis",
-   "prompt": "<p>Compare a damped mechanical oscillator, a series RLC circuit, and an ensemble spectral line.</p><p><b>(a) (3 points)</b> State a common complex-response structure and identify the role of real and imaginary denominator components.</p><p><b>(b) (3 points)</b> Compare mechanical and electrical energy storage, loss, bandwidth, and <i>Q</i>.</p><p><b>(c) (3 points)</b> Distinguish intrinsic damping or natural linewidth from loading, inhomogeneous broadening, and instrumental broadening.</p><p><b>(d) (3 points)</b> Give a measurement checklist that prevents amplitude, phase, transient, coupling, and linewidth misinterpretations.</p>"
+   "prompt": "<p>Compare a damped mechanical oscillator, a series RLC circuit, and an ensemble spectral line.</p><p><b>(a) (3 points)</b> State a common complex-response structure and identify the role of real and imaginary denominator components.</p><p><b>(b) (3 points)</b> Compare mechanical and electrical energy storage, loss, bandwidth, and <i>Q</i>.</p><p><b>(c) (3 points)</b> Distinguish intrinsic damping or natural linewidth from loading, inhomogeneous broadening, and instrumental broadening.</p><p><b>(d) (3 points)</b> Give a measurement checklist that prevents amplitude, phase, transient, coupling, and linewidth misinterpretations.</p>",
+   "section": "4"
   }
  ],
  "reference": "<p>Use <span class=\"fl-inline\">x(t)=\\operatorname{Re}(Xe^{i\\omega t})</span>. Amplitudes are peak values. Assume viscous damping and a series RLC circuit unless stated otherwise.</p>"
