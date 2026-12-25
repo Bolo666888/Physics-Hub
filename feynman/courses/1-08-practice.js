@@ -269,10 +269,10 @@ Feynman.add('1-08', 'practice', {
    "page": 8,
    "prompt": "<p>Which is the correct product rule?</p>",
    "choices": [
-    "<i>(d)/(dt)(uw)=(du)/(dt)(dw)/(dt)</i>",
-    "<i>(d)/(dt)(uw)=u(dw)/(dt)+w(du)/(dt)</i>",
-    "<i>(d)/(dt)(uw)=u(du)/(dt)+w(dw)/(dt)</i>",
-    "<i>(d)/(dt)(uw)=(u)/(w)</i>"
+    "<span class=\"fl-inline\">\\frac{d(uw)}{dt}=\\frac{du}{dt}\\frac{dw}{dt}</span>",
+    "<span class=\"fl-inline\">\\frac{d(uw)}{dt}=u\\frac{dw}{dt}+w\\frac{du}{dt}</span>",
+    "<span class=\"fl-inline\">\\frac{d(uw)}{dt}=u\\frac{du}{dt}+w\\frac{dw}{dt}</span>",
+    "<span class=\"fl-inline\">\\frac{d(uw)}{dt}=\\frac uw</span>"
    ],
    "section": "3"
   },

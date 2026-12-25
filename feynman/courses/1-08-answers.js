@@ -222,11 +222,11 @@ Feynman.add('1-08', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The product rule has two terms because either factor can change: <i>d(uw)/dt=u dw/dt+w du/dt</i>. It follows from adding and subtracting an intermediate product in the difference quotient.</p>",
+  "why": "<p>Expand the product at the end of the interval and subtract its initial value. The change contains three terms.</p><span class=\"fl-display\">\\Delta(uw)=u\\,\\Delta w+w\\,\\Delta u+\\Delta u\\,\\Delta w.</span><p>Divide by <span class=\"fl-inline\">\\Delta t</span>. For differentiable functions, <span class=\"fl-inline\">\\Delta u/\\Delta t</span> has a finite limit and <span class=\"fl-inline\">\\Delta w</span> tends to zero, so the last term drops out. The other two give</p><span class=\"fl-display\">\\frac{d(uw)}{dt}=u\\frac{dw}{dt}+w\\frac{du}{dt}.</span>",
   "other": {
    "A": "<p>Multiplying derivatives has wrong behavior when one factor is constant; it would falsely give zero for <i>d(cw)/dt</i>.</p>",
    "C": "<p>It pairs each function with its own derivative instead of the other factor.</p>",
-   "D": "<p><i>u/w</i> is a quotient, not a derivative, and has no change-rate units.</p>"
+   "D": "<p>Set <span class=\"fl-inline\">u=w=1</span>. The product is constant, yet the quotient gives one.</p>"
   }
  },
  "MCQ-24": {
