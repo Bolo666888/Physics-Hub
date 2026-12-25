@@ -176,11 +176,11 @@ Feynman.add('3-18', 'lessons', [
     "body": "<p>How can a finite rotation amplitude be computed for arbitrary <i>j,m,m'</i>?</p>"
    },
    {
-    "body": "<p>Represent rotations by Wigner small-<i>d</i> coefficients in the convention <span class=\"fl-inline\">d^{j}_{m'm}</span><i>(θ)=</i>⟨ <i>j,m'|R<sub>y</sub>(θ)|j,m</i>⟩, with <i>R<sub>y</sub>|+</i>⟩<i>=c|+</i>⟩<i>-s|-</i>⟩, <i>R<sub>y</sub>|-</i>⟩<i>=s|+</i>⟩<i>+c|-</i>⟩, <i>c=cos(θ/2)</i>, and <i>s=sin(θ/2)</i>. The allowed total <i>j</i> stays fixed while the magnetic label mixes.</p><span class=\"fl-display\">d^j_{m',m}(\\theta)=N_m N_{m'}\\sum_t\\frac{(-1)^t c^{2j+m-m'-2t}s^{m'-m+2t}}{D_t},</span><span class=\"fl-display\">N_q=\\sqrt{(j+q)!(j-q)!},\\quad D_t=(j+m-t)!\\,t!\\allowbreak\\,(m'-m+t)!\\,(j-m'-t)!</span>",
+    "body": "<p>Use <span class=\"fl-inline\">d^j_{m'm}(\\theta)=\\langle j,m'|R_y(\\theta)|j,m\\rangle</span> for a change of axes. The input <span class=\"fl-inline\">m</span> labels a column and the output <span class=\"fl-inline\">m'</span> a row. The total <span class=\"fl-inline\">j</span> is unchanged. Set <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>. The spinor rule <span class=\"fl-inline\">R_y|+\\rangle=c|+\\rangle-s|-\\rangle</span> and <span class=\"fl-inline\">R_y|-\\rangle=s|+\\rangle+c|-\\rangle</span> fixes the signs in the general sum.</p><span class=\"fl-display\">d^j_{m',m}(\\theta)=N_m N_{m'}\\sum_t\\frac{(-1)^t c^{2j+m-m'-2t}s^{m'-m+2t}}{D_t},</span><span class=\"fl-display\">N_q=\\sqrt{(j+q)!(j-q)!},\\quad D_t=(j+m-t)!\\,t!\\allowbreak\\,(m'-m+t)!\\,(j-m'-t)!</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>The sum runs over integers <i>max(0,m-m')≤ t≤min(j+m,j-m')</i>, exactly the values for which all four denominator factorial arguments are nonnegative. The displayed sign <i>(-1)<sup>t</sup></i> follows from the declared spinor convention; changing basis phases can move signs but cannot change probabilities. Substituting <i>j=1/2,m=1/2,m'=-1/2</i> gives <i>-s</i>, which audits the sign against the defining spinor rotation. For integer <i>j</i> and <i>m=m'=0</i>, the sum reduces to <span class=\"fl-inline\">d^{j}_{00}</span><i>(θ)=P<sub>j</sub>(cosθ)</i>. A <i>z</i> rotation remains diagonal: <i>R<sub>z</sub>(φ)|j,m</i>⟩<i>=e<sup>imφ</sup>|j,m</i>⟩.</p>",
+    "body": "<p>List the conditions <span class=\"fl-inline\">t\\ge0</span>, <span class=\"fl-inline\">t\\ge m-m'</span>, <span class=\"fl-inline\">t\\le j+m</span> and <span class=\"fl-inline\">t\\le j-m'</span> from the four factorials. Their intersection gives the complete integer range</p><span class=\"fl-display\">\\max(0,m-m')\\le t\\le\\min(j+m,j-m').</span><p>Each flip from up to down brings a minus sign. For <span class=\"fl-inline\">j=m=1/2</span> and <span class=\"fl-inline\">m'=-1/2</span> only <span class=\"fl-inline\">t=1</span> remains and the matrix entry is <span class=\"fl-inline\">-s</span>, as required by the defining spinor. A basis rephasing can move signs between entries without altering probabilities.</p><p>For integer <span class=\"fl-inline\">j</span> and <span class=\"fl-inline\">m=m'=0</span> the sum reduces to <span class=\"fl-inline\">P_j(\\cos\\theta)</span>. A turn about <span class=\"fl-inline\">z</span> is simpler because each magnetic ket only acquires the factor <span class=\"fl-inline\">e^{im\\phi}</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -214,6 +214,12 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>With <span class=\"fl-inline\">c=s=1/\\sqrt2</span> the amplitude is <span class=\"fl-inline\">-1/(2\\sqrt2)</span> and the probability is <span class=\"fl-inline\">1/8</span>. The sign drops out of this one probability but is required when combining this amplitude coherently with other components in a subsequent rotation.</p>"
+   },
+   {
+    "heading": "Self-check - Counting the terms before calculating",
+    "kind": "check",
+    "body": "<p>For <span class=\"fl-inline\">j=2</span>, <span class=\"fl-inline\">m=1</span> and <span class=\"fl-inline\">m'=-1</span>, which terms survive? Find the signed amplitude at <span class=\"fl-inline\">\\theta=\\pi/2</span>.</p>",
+    "answer": "<p>The bounds give <span class=\"fl-inline\">2\\le t\\le3</span> and <span class=\"fl-inline\">N_1N_{-1}=6</span>. At a right angle <span class=\"fl-inline\">c=s=1/\\sqrt2</span>, so every monomial of degree four is <span class=\"fl-inline\">1/4</span>. The denominator products are <span class=\"fl-inline\">2</span> and <span class=\"fl-inline\">6</span>, with opposite signs for the two terms.</p><span class=\"fl-display\">d^2_{-1,1}(\\pi/2)=\\frac64\\left(\\frac12-\\frac16\\right)=\\frac12.</span>"
    }
   ]
  },
@@ -230,11 +236,11 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Rotate the initial <i>|j,0</i>⟩ state into the photon-axis basis and retain only the two transverse helicities. The associated-Legendre identity gives <i>|</i><span class=\"fl-inline\">d^{j}_{\\pm1,0}</span><i>|<sup>2</sup>=(1-x<sup>2</sup>)[P'<sub>j</sub>(x)]<sup>2</sup>/[j(j+1)]</i>; summing the two orthogonal helicity records produces the displayed rate. For <i>j=1</i>, it is proportional to <i>sin<sup>2</sup>θ</i>. For <i>j=2</i>, since <i>P'<sub>2</sub>(x)=3x</i>, it is proportional to <i>sin<sup>2</sup>θcos<sup>2</sup>θ</i>. Zeros and lobes therefore supply spin-sensitive signatures, but they are not the zeros and lobes of <i>[P<sub>j</sub>]<sup>2</sup></i>.</p>",
+    "body": "<p>Rotate <span class=\"fl-inline\">|j,0\\rangle</span> to the photon axis. A spin-zero daughter leaves the two photon helicities <span class=\"fl-inline\">\\lambda=\\pm1</span> as the only possible final projections. For <span class=\"fl-inline\">x=\\cos\\theta</span>, each rotation overlap has magnitude <span class=\"fl-inline\">|P_j^1(x)|/\\sqrt{j(j+1)}</span>. The identity</p><span class=\"fl-display\">P_j^1(x)=-\\sqrt{1-x^2}\\,P'_j(x)</span><p>supplies the transverse factor. Summing two equal squared magnitudes gives the factor of two in the rate.</p><p>For <span class=\"fl-inline\">j=1</span>, <span class=\"fl-inline\">P'_1=1</span> and the shape is <span class=\"fl-inline\">\\sin^2\\theta</span>. For <span class=\"fl-inline\">j=2</span>, <span class=\"fl-inline\">P'_2=3x</span> introduces an additional <span class=\"fl-inline\">\\cos^2\\theta</span> and an equatorial node. Using <span class=\"fl-inline\">P_j^2</span> as a squared return amplitude would instead be testing a longitudinal projection absent for a real photon.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>Transversality forces axial zeros for an aligned <i>m=0</i> source, while additional zeros come from the derivative of the Legendre polynomial. Phase information between multipoles requires polarization-sensitive interference.</p>",
+    "body": "<p>Every ideal pattern in this aligned, spin-zero-daughter experiment has axial zeros. Additional dark cones locate roots of <span class=\"fl-inline\">P'_j</span>. In a transition that admits several radiation orders, overlapping amplitudes can interfere within each helicity. A polarization analyzer can also reveal the relative phase between helicity components that the summed intensity discards.</p>",
     "heading": "What we can measure"
    },
    {
@@ -264,6 +270,12 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>For <span class=\"fl-inline\">j=2</span> the derivative is <span class=\"fl-inline\">3x</span>, so the equatorial intensity would vanish and the two internal cones would be absent. A detector with finite angular acceptance samples nearby nonzero angles. Incomplete alignment or background can also fill a minimum.</p>"
+   },
+   {
+    "heading": "Self-check - A finite equatorial aperture",
+    "kind": "check",
+    "body": "<p>A detector bins the interval <span class=\"fl-inline\">-h&lt;x&lt;h</span> uniformly in <span class=\"fl-inline\">x=\\cos\\theta</span>. For a spin-two pattern scaled to <span class=\"fl-inline\">I=x^2(1-x^2)</span>, what mean intensity does this equatorial bin report? How does a narrow bin respond when its width is halved?</p>",
+    "answer": "<p>Divide the integral by the bin width. Symmetry turns the integral into twice the positive half.</p><span class=\"fl-display\">\\bar I=\\frac1h\\int_0^h(x^2-x^4)\\,dx=\\frac{h^2}{3}-\\frac{h^4}{5}.</span><p>The leading term is quadratic, so halving a small width reduces the mean to about one-quarter. The exact point at the equator is dark even though this bin has counts.</p>"
    }
   ]
  },
@@ -280,7 +292,7 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The stretched product with <i>M=j<sub>a</sub>+j<sub>b</sub></i> uniquely belongs to <i>J=j<sub>a</sub>+j<sub>b</sub></i>. Lower it to generate that multiplet, then choose normalized states orthogonal to it at the next <i>M</i> to seed the next <i>J</i>, continuing until dimensions are exhausted. The number of distinct <i>J</i> multiplets is <i>2min(j<sub>a</sub>,j<sub>b</sub>)+1</i>. For one-half plus one-half, the triplet is symmetric and the singlet is antisymmetric. For one-half plus one, the <i>J=3/2</i> and <i>J=1/2</i> states have coefficients involving <i>√(2/3)</i> and <i>√(1/3)</i>, with signs set by convention.</p>",
+    "body": "<p>Only one product reaches <span class=\"fl-inline\">M=j_a+j_b</span>. Lowering that stretched state generates the entire largest multiplet. At the next projection, choose a normalized vector orthogonal to the one just generated. It is the highest weight for the next <span class=\"fl-inline\">J</span>. Repeat until the dimensions add to <span class=\"fl-inline\">(2j_a+1)(2j_b+1)</span>.</p><p>For <span class=\"fl-inline\">j_a\\ge j_b</span>, counting the endpoints gives</p><span class=\"fl-display\">(j_a+j_b)-(j_a-j_b)+1=2j_b+1</span><p>distinct multiplets. Interchanging the labels gives <span class=\"fl-inline\">2\\min(j_a,j_b)+1</span> in general.</p><p>For two spin halves the middle sum belongs to the symmetric triplet and the difference to the antisymmetric singlet. For spin one and spin one-half the first lowering coefficients have ratio <span class=\"fl-inline\">\\sqrt2:1</span>. Unit normalization therefore gives <span class=\"fl-inline\">\\sqrt{2/3}</span> and <span class=\"fl-inline\">\\sqrt{1/3}</span> in the quartet, with the orthogonal combination in the doublet.</p>",
     "heading": "Derivation"
    },
    {
@@ -314,6 +326,12 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>One choice is <span class=\"fl-inline\">\\sqrt{1/3}|0,1/2\\rangle-\\sqrt{2/3}|1,-1/2\\rangle</span>. The coefficients give zero overlap with the lowered state and unit norm. Only <span class=\"fl-inline\">J=3/2</span> and <span class=\"fl-inline\">1/2</span> are allowed, so this remaining state has <span class=\"fl-inline\">J=1/2</span>.</p>"
+   },
+   {
+    "heading": "Self-check - Separating projection and total spin",
+    "kind": "check",
+    "body": "<p>Two spin-one systems have total projection <span class=\"fl-inline\">M=0</span>. How many independent product states are possible? If one of these products is chosen uniformly at random and the label is hidden, what is the chance that a total-spin measurement gives <span class=\"fl-inline\">J=2</span>?</p>",
+    "answer": "<p>The possible projection pairs are <span class=\"fl-inline\">(1,-1)</span>, <span class=\"fl-inline\">(0,0)</span> and <span class=\"fl-inline\">(-1,1)</span>. Their uniform mixture is the identity divided by three on this subspace. The coupled basis has one <span class=\"fl-inline\">M=0</span> ket from each of <span class=\"fl-inline\">J=2,1,0</span>, so the probability of <span class=\"fl-inline\">J=2</span> is <span class=\"fl-inline\">1/3</span>. The other four members of the quintet lie outside the prepared subspace.</p>"
    }
   ]
  },
