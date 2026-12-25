@@ -369,7 +369,8 @@ Feynman.add('1-07', 'practice', {
     "The perihelion advance of Mercury.",
     "Earth's mean density, from a laboratory measurement of gravitational attraction.",
     "The mass of the electron."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-32",
@@ -380,7 +381,8 @@ Feynman.add('1-07', 'practice', {
     "<i>5.34×10<sup>−10</sup> N</i>.",
     "<i>2.67×10<sup>−10</sup> N</i>.",
     "<i>1.07×10<sup>−8</sup> N</i>."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-33",
@@ -391,7 +393,8 @@ Feynman.add('1-07', 'practice', {
     "It cannot produce any net attraction under any circumstances.",
     "It predicts a force proportional to distance rather than inverse-square in every version.",
     "It requires Kepler's first law to be false but has no other consequences."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-34",
@@ -402,7 +405,8 @@ Feynman.add('1-07', 'practice', {
     "Both have inverse-square forms, but electric forces can repel and are enormously stronger between electrons.",
     "Gravity is easily shielded, whereas electric fields cannot be screened.",
     "The two interactions have equal strength for elementary particles."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-35",
@@ -413,7 +417,8 @@ Feynman.add('1-07', 'practice', {
     "The electron mass increases as separation increases.",
     "Electric force is constant at all distances.",
     "Gravitational force is zero for elementary particles."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-36",
@@ -424,7 +429,8 @@ Feynman.add('1-07', 'practice', {
     "gravity has been shielded.",
     "no composition-dependent difference in their free-fall accelerations was detected at the experiment's precision.",
     "inertial mass is absent."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-37",
@@ -435,7 +441,8 @@ Feynman.add('1-07', 'practice', {
     "The spacecraft supplies an outward force equal to gravity.",
     "The astronaut's gravitational mass becomes zero.",
     "Astronaut and spacecraft undergo nearly the same free-fall acceleration, so there is little support force."
-   ]
+   ],
+   "section": "7"
   },
   {
    "id": "MCQ-38",
@@ -446,7 +453,8 @@ Feynman.add('1-07', 'practice', {
     "<i>g</i> is universal; <i>G</i> varies with altitude.",
     "Both always equal <i>9.81</i> in SI units.",
     "<i>G</i> has units of acceleration, while <i>g</i> has units of force."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",

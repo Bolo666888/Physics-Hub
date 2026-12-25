@@ -302,7 +302,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Cavendish titled and framed the work as experiments to determine Earth's density; modern algebra translates it into a value related to <i>G</i>.</p>",
+  "why": "<p>Comparing the laboratory attraction with surface gravity provides an estimate of Earth's mean density. In modern notation, combine <span class=\"fl-inline\">g=GM_\\oplus/R_\\oplus^2</span> with the volume of a sphere.</p><span class=\"fl-display\">\\bar\\rho_\\oplus=\\frac{3M_\\oplus}{4\\pi R_\\oplus^3}</span><span class=\"fl-display\">=\\frac{3g}{4\\pi G R_\\oplus}.</span><p>This shows why the density sought in Cavendish's experiment and a measurement of <span class=\"fl-inline\">G</span> are closely related.</p>",
   "other": {
    "A": "<p>The apparatus measured a static attraction, not propagation speed.</p>",
    "B": "<p>Mercury's relativistic anomaly is astronomical and much later.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 9,
-  "why": "<p><i>F=G(2.0)(2.0)/(0.50)<sup>2</sup>=16G=1.07×10<sup>−9</sup> N</i>.</p>",
+  "why": "<p>Substitute both masses and the center-to-center distance in SI units. The squared distance is <span class=\"fl-inline\">0.25\\,\\mathrm{m^2}</span>, so the numerical multiplier of <span class=\"fl-inline\">G</span> is sixteen.</p><span class=\"fl-display\">F=G\\frac{(2.0\\,\\mathrm{kg})^2}{(0.50\\,\\mathrm m)^2}</span><span class=\"fl-display\">\\simeq1.07\\times10^{-9}\\,\\mathrm N.</span><p>Each mass feels this force toward the other.</p>",
   "other": {
    "B": "<p>This is half the correct value, typically from mishandling the two masses.</p>",
    "C": "<p>This is one quarter of the result and effectively omits the <i>1/(0.50)<sup>2</sup>=4</i> factor.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Motion through the hypothetical flux produces an anisotropic impact rate, hence unobserved drag and energy deposition.</p>",
+  "why": "<p>A shielding model needs incoming particles to transfer momentum to matter. A moving body encounters the flux differently in front and behind, producing drag. Absorption can deposit energy as heat. The model must account for the absence of the large orbital damping and heating its simple version predicts.</p>",
   "other": {
    "B": "<p>Shadowing can be arranged to imitate attraction; the fatal issue is its other predictions.</p>",
    "C": "<p>The solid angle of the blocker can supply an approximate inverse-square dependence.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Both point laws contain <i>1/r<sup>2</sup></i>; electric interaction permits attraction or repulsion and exceeds electron-electron gravity by about <i>4.17×10<sup>42</sup></i>.</p>",
+  "why": "<p>Two electrons have like charges and positive masses. Their electric force pushes them apart, while their gravitational attraction pulls them together. Comparing the coefficients of the inverse-square forces gives</p><span class=\"fl-display\">\\frac{|F_e|}{|F_g|}=\\frac{k_e e^2}{Gm_e^2}</span><span class=\"fl-display\">\\simeq4.17\\times10^{42}.</span><p>Changing the sign of one charge would reverse the electric force.</p>",
   "other": {
    "A": "<p>Positive and negative electric charges exist, but ordinary negative mass has not been observed.</p>",
    "C": "<p>Electric influence can be screened through charge rearrangement; gravity cannot be conventionally shielded.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Dividing <i>k<sub>e</sub> e<sup>2</sup>/r<sup>2</sup></i> by <i>Gm<sub>e</sub><sup>2</sup>/r<sup>2</sup></i> cancels <i>r<sup>2</sup></i>.</p>",
+  "why": "<p>Write the magnitudes for the same separation <span class=\"fl-inline\">r</span>. Dividing them removes the shared geometric factor.</p><span class=\"fl-display\">\\frac{k_e e^2/r^2}{Gm_e^2/r^2}=\\frac{k_e e^2}{Gm_e^2}.</span><p>For example, doubling <span class=\"fl-inline\">r</span> reduces each force to one quarter, leaving the ratio unchanged.</p>",
   "other": {
    "B": "<p>Rest mass does not scale with separation in this comparison.</p>",
    "C": "<p>Coulomb force depends on <i>1/r<sup>2</sup></i>.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 9,
-  "why": "<p><i>η≈0</i> means the measured differential acceleration is consistent with zero at the stated uncertainty.</p>",
+  "why": "<p>The Eötvös parameter compares a difference in free-fall accelerations with their mean. For accelerations measured along the field one can use</p><span class=\"fl-display\">\\eta=\\frac{2|a_A-a_B|}{a_A+a_B}.</span><p>Equal nonzero accelerations give zero. A result consistent with zero places a limit on composition dependence set by the experimental uncertainty.</p>",
   "other": {
    "A": "<p>The bodies can share the same nonzero acceleration.</p>",
    "B": "<p>Gravity need not be shielded; the test compares responses within a common field.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-37": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Shared free fall removes most contact support force, which is what a scale and the body interpret as apparent weight.</p>",
+  "why": "<p>A scale reads the support force <span class=\"fl-inline\">N</span>. Choose inward as positive and let <span class=\"fl-inline\">g</span> be the gravitational acceleration at the spacecraft.</p><span class=\"fl-display\">mg-N=ma,\\qquad N=m(g-a).</span><p>In free fall <span class=\"fl-inline\">a\\simeq g</span>, so the reading is close to zero even though gravity supplies a substantial inward acceleration.</p>",
   "other": {
    "A": "<p>Gravity in low orbit remains a large fraction of surface gravity.</p>",
    "B": "<p>In an inertial frame, gravity supplies the inward net force; there is no canceling physical outward force.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-07', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 10,
-  "why": "<p><i>G</i> is a universal coupling; <i>g=GM/r<sup>2</sup></i> depends on source, location, and frame effects such as rotation.</p>",
+  "why": "<p>Outside a spherical source the local gravitational acceleration has magnitude</p><span class=\"fl-display\">g(r)=\\frac{GM}{r^2}.</span><p>At twice the distance from the center it is one quarter as large, although <span class=\"fl-inline\">G</span> is unchanged. A local measurement of apparent weight can also include the effects of rotation.</p>",
   "other": {
    "B": "<p>It reverses the meanings.</p>",
    "C": "<p><i>G</i> is about <i>6.67×10<sup>−11</sup></i> in its own SI units, while local <i>g</i> varies.</p>",
