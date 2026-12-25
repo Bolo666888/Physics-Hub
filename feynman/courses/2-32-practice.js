@@ -579,7 +579,7 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>In that same lossless free-electron model, what is predicted well above the plasma frequency?</p>",
+   "prompt": "<p>In a lossless free-electron model, what is predicted well above the plasma frequency?</p>",
    "choices": [
     "The field remains evanescent at every frequency.",
     "The effective permittivity stays negative and decreases indefinitely.",
@@ -604,31 +604,36 @@ Feynman.add('2-32', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Damped microscopic oscillator",
-   "prompt": "<p>A bound mode is driven sinusoidally using <i>e<sup>−iω t</sup></i>.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A bound charge <span class=\"fl-inline\">q</span> of mass <span class=\"fl-inline\">m</span> has natural angular frequency <span class=\"fl-inline\">\\omega_0</span> and damping force <span class=\"fl-inline\">-m\\gamma\\dot x</span>. Drive it by the local field with time factor <span class=\"fl-inline\">e^{-i\\omega t}</span>.</p><p><b>(a) (3 points)</b> Write the equation of motion and its phasor form.</p><p><b>(b) (3 points)</b> Derive the atomic volume polarizability defined by <span class=\"fl-inline\">p=\\epsilon_0\\alpha E_{\\rm loc}</span>.</p><p><b>(c) (3 points)</b> Determine the signs of the in-phase and absorptive parts for positive frequency and damping.</p><p><b>(d) (3 points)</b> Describe the conversion to <span class=\"fl-inline\">e^{+i\\omega t}</span>.</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Many-resonance response",
-   "prompt": "<p>A material has several active transitions with strengths <i>f<sub>s</sub></i>.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>Several bound transitions have oscillator strengths <span class=\"fl-inline\">f_s&gt;0</span>, frequencies <span class=\"fl-inline\">\\omega_{0s}</span> and positive damping rates <span class=\"fl-inline\">\\gamma_s</span>. Use <span class=\"fl-inline\">e^{-i\\omega t}</span> and <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span>.</p><p><b>(a) (3 points)</b> State which microscopic quantities can be added in linear response.</p><p><b>(b) (3 points)</b> Obtain the polarizability for independent damped modes of charge scale <span class=\"fl-inline\">q</span> and mass <span class=\"fl-inline\">m</span>.</p><p><b>(c) (3 points)</b> Describe the spectrum near an isolated resonance and well above all resonances.</p><p><b>(d) (3 points)</b> What does this model tell us about a quantum atom?</p>",
+   "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Polarization-source continuity",
-   "prompt": "<p>A smooth polarization field varies in space and time.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A smooth nonmagnetic medium has polarization <span class=\"fl-inline\">\\mathbf P=P_0x\\cos(\\omega t)\\,\\hat{\\mathbf x}</span> in a local region.</p><p><b>(a) (3 points)</b> State the polarization charge and current and evaluate them here.</p><p><b>(b) (3 points)</b> Check local charge conservation explicitly.</p><p><b>(c) (3 points)</b> Generalize the check to an arbitrary smooth polarization.</p><p><b>(d) (3 points)</b> Across an interface with unit normal from medium 1 into 2, derive the bound surface charge.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Displacement-field equations",
-   "prompt": "<p>A dielectric contains known free sources and polarization.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A nonmagnetic dielectric has prescribed free charge <span class=\"fl-inline\">\\rho_f</span>, free current <span class=\"fl-inline\">\\mathbf J_f</span> and polarization <span class=\"fl-inline\">\\mathbf P</span>.</p><p><b>(a) (3 points)</b> Start from the total-source forms of Gauss's law and the Ampère–Maxwell law.</p><p><b>(b) (3 points)</b> Introduce <span class=\"fl-inline\">\\mathbf D</span> and <span class=\"fl-inline\">\\mathbf H</span> to collect the polarization terms.</p><p><b>(c) (3 points)</b> Which two other Maxwell equations remain, and how are bound charges accounted for?</p><p><b>(d) (3 points)</b> Eliminate the auxiliary fields and check that the total-source laws return.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Dielectric wave equation",
-   "prompt": "<p>A homogeneous isotropic source-free dielectric carries a transverse wave.</p><p><b>(a) (3 points)</b> Identify the microscopic response, macroscopic fields, phasor convention, and frequency regime.</p><p><b>(b) (3 points)</b> Derive the requested polarization, wave, index, mixture, conductivity, skin-depth, or plasma relation.</p><p><b>(c) (3 points)</b> Apply the relation and interpret phase, attenuation, energy loss, penetration, or transparency.</p><p><b>(d) (3 points)</b> Change one assumption, predict the new trend, and state an independent check or domain limit.</p>"
+   "prompt": "<p>A transverse plane wave varies as <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span> in a homogeneous, isotropic, nonmagnetic dielectric with no free sources and <span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\chi(\\omega)\\mathbf E</span>.</p><p><b>(a) (3 points)</b> Take the curl of Faraday's law and insert the Ampère–Maxwell law.</p><p><b>(b) (3 points)</b> Derive the dispersion relation and index.</p><p><b>(c) (3 points)</b> Explain the roles of a complex wave number.</p><p><b>(d) (3 points)</b> Extend the dispersion relation to a local isotropic magnetic response.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-06",
