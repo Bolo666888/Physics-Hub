@@ -342,7 +342,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-35": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Causal information is tied to a modulated or front-like feature, not an infinitely extended constant-phase pattern.</p><p><b>Independent check.</b> Ask what identifiable new feature moves; an infinite phase crest is not such a feature.</p>",
+  "why": "<p>The equation <span class=\"fl-inline\">kx-\\omega t=\\mathrm{constant}</span> tracks one crest of an indefinitely repeating wave. A later crest is indistinguishable from an earlier one without a marker. Sending a new message requires changing the wave. Its earliest causal disturbance is constrained by <span class=\"fl-inline\">c</span>, even if the phase speed <span class=\"fl-inline\">\\omega/k</span> exceeds <span class=\"fl-inline\">c</span>.</p>",
   "other": {
    "A": "<p>Relativity also constrains causal electromagnetic signals.</p>",
    "B": "<p>Phase is measurable; its speed has a different interpretation.</p>",
@@ -352,9 +352,9 @@ Feynman.add('1-48', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Then the dispersion slope is nearly constant across the occupied spectrum and the envelope retains meaning.</p><p><b>Independent check.</b> Check that the packet spectrum is narrow enough for one tangent slope to represent it.</p>",
+  "why": "<p>A narrow packet samples a small range of slopes on the dispersion curve. If attenuation and reshaping are weak, the first-order approximation</p><span class=\"fl-display\">\\omega(k)\\simeq\\omega_0+v_g(k-k_0)</span><p>moves the envelope nearly intact by <span class=\"fl-inline\">v_gt</span>. One can then time its peak between receivers. A strongly reshaped peak can move without tracking the arrival of new information.</p>",
   "other": {
-   "A": "<p>Those conditions maximize reshaping and invalidate the simple interpretation.</p>",
+   "A": "<p>Spectral loss and strongly varying slopes can shift the observed peak by reshaping the pulse.</p>",
    "C": "<p>An exact monochromatic wave has no localized message envelope.</p>",
    "D": "<p>Velocity measurement requires temporal comparison.</p>"
   }
@@ -362,17 +362,17 @@ Feynman.add('1-48', 'answers', {
  "MCQ-37": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The difference quotient is <i>(30-20)/(7-5)=5</i>.</p><p><b>Independent check.</b> Subtract the two measured angular frequencies and divide by the wave-number separation.</p>",
+  "why": "<p>The phase difference between the two components changes as <span class=\"fl-inline\">\\Delta k\\,x-\\Delta\\omega\\,t</span>. Keeping it fixed gives</p><span class=\"fl-display\">v_{\\rm env}=\\frac{30-20}{7-5}\\,\\mathrm{m/s}=5\\,\\mathrm{m/s}.</span><p>In one second, a five-metre advance supplies the ten radians needed to keep that difference constant.</p>",
   "other": {
    "B": "<p>This uses only the first point's phase-speed ratio.</p>",
    "C": "<p>This is the second component's phase speed.</p>",
-   "D": "<p>This multiplies or mishandles the differences.</p>"
+   "D": "<p>Over <span class=\"fl-inline\">50\\,\\mathrm m</span> the relative spatial phase changes by <span class=\"fl-inline\">100</span> radians, ten times the phase accumulated in one second.</p>"
   }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 12,
-  "why": "<p>A locally linear relation gives all nearby components the same group velocity to that order.</p><p><b>Independent check.</b> Zero curvature leaves a nonzero constant slope possible, so translation need not stop.</p>",
+  "why": "<p>If <span class=\"fl-inline\">\\omega''(k)=0</span> throughout the band, write <span class=\"fl-inline\">\\omega(k)=a+bk</span> there. Each component then contains</p><span class=\"fl-display\">e^{i(kx-\\omega t)}=e^{-iat}e^{ik(x-bt)}.</span><p>The common phase factor leaves the envelope magnitude unchanged. The whole envelope translates at speed <span class=\"fl-inline\">b</span> without curvature-induced spreading.</p>",
   "other": {
    "A": "<p>The first derivative can be nonzero even when curvature is zero.</p>",
    "B": "<p>Phase remains well defined.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Switching on and off is modulation, so frequencies around the center are required to build the finite duration.</p><p><b>Independent check.</b> Finite duration is amplitude modulation and therefore cannot retain a delta-function spectrum.</p>",
+  "why": "<p>A finite burst multiplies the carrier by a time window. Its spectrum consists of shifted copies of the window spectrum. For a rectangular burst of duration <span class=\"fl-inline\">T</span>, the first zeros around the carrier are at offsets <span class=\"fl-inline\">\\pm1/T</span>. For <span class=\"fl-inline\">T=1\\,\\mathrm s</span> these are one hertz away. A smoother switch changes the shape of the spectrum but still gives nonzero width.</p>",
   "other": {
    "A": "<p>A finite burst carries finite energy.</p>",
    "B": "<p>It can have a well-defined center despite finite width.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Ten labeled maxima define nine intervals between the first and last.</p><p><b>Independent check.</b> Count gaps between labeled maxima rather than counting the endpoints themselves.</p>",
+  "why": "<p>Write the time of the <span class=\"fl-inline\">n</span>th maximum as <span class=\"fl-inline\">t_n=t_1+(n-1)T_b</span>. Subtract the first time from the tenth,</p><span class=\"fl-display\">t_{10}-t_1=9T_b.</span><p>If those ten maxima span <span class=\"fl-inline\">3\\,\\mathrm s</span>, the measured beat rate is <span class=\"fl-inline\">9/3=3\\,\\mathrm{Hz}</span>.</p>",
   "other": {
    "A": "<p>This common endpoint error counts maxima rather than gaps.</p>",
    "C": "<p>No extra intervals are created.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-41": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Fixed-frequency fields can form nodes and antinodes in space without temporal beats.</p><p><b>Independent check.</b> Hold time and scan position to separate standing spatial structure from temporal beating.</p>",
+  "why": "<p>Equal frequencies keep the relative phase fixed at a stationary microphone. Different path lengths add a position-dependent phase difference <span class=\"fl-inline\">k\\Delta r</span>. A path difference change of half a wavelength adds <span class=\"fl-inline\">\\pi</span>, enough to turn a maximum into a minimum. Reflections can therefore produce large changes from one position to another in a steady sound field.</p>",
   "other": {
    "A": "<p>Equal source frequencies give no relative phase drift at a fixed point.</p>",
    "B": "<p>Spatial interference is an application of superposition.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-48', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Each baseband tone produces symmetric offsets above and below the carrier.</p><p><b>Independent check.</b> Translate each of the two baseband tones both above and below the carrier.</p>",
+  "why": "<p>Shift each tone above and below <span class=\"fl-inline\">100\\,\\mathrm{kHz}</span>. The first produces <span class=\"fl-inline\">100\\pm1</span>, giving <span class=\"fl-inline\">99</span> and <span class=\"fl-inline\">101</span> kilohertz. The second produces <span class=\"fl-inline\">100\\pm3</span>, giving <span class=\"fl-inline\">97</span> and <span class=\"fl-inline\">103</span> kilohertz. Each pair is centered on the same carrier. A transmitted carrier adds a center line separate from these four sidebands.</p>",
   "other": {
    "A": "<p>The message tones are translated in the modulated radio spectrum.</p>",
    "B": "<p>These offsets do not match the message frequencies.</p>",

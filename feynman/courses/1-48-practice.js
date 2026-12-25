@@ -417,29 +417,32 @@ Feynman.add('1-48', 'practice', {
     "all measurements of phase are impossible",
     "<i>c</i> is only an average speed",
     "a monochromatic phase crest is not a localized new signal"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>The statement that group velocity is signal velocity is safest when the packet is</p>",
+   "prompt": "<p>When is group velocity most useful for estimating the travel time of an identifiable pulse envelope?</p>",
    "choices": [
-    "infinitely broadband and strongly absorbed",
-    "narrow-band and weakly distorted",
-    "exactly monochromatic",
-    "measured without any time reference"
-   ]
+    "For an extremely broad spectrum with strong absorption",
+    "For a narrow-band packet with weak distortion",
+    "For an exactly monochromatic wave",
+    "For observations without a time reference"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Two measured points are <i>(k,ω)=(5,20)</i> and <i>(7,30)</i> in SI-compatible units. The two-component envelope speed is</p>",
+   "prompt": "<p>Two waves have <span class=\"fl-inline\">(k,\\omega)=(5,20)</span> and <span class=\"fl-inline\">(7,30)</span>, with <span class=\"fl-inline\">k</span> in <span class=\"fl-inline\">\\mathrm{rad/m}</span> and <span class=\"fl-inline\">\\omega</span> in <span class=\"fl-inline\">\\mathrm{rad/s}</span>. What is their envelope speed?</p>",
    "choices": [
     "<i>5 m s<sup>−1</sup></i>",
     "<i>4 m s<sup>−1</sup></i>",
     "<i>30/7 m s<sup>−1</sup></i>",
     "<i>50 m s<sup>−1</sup></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-38",
@@ -450,7 +453,8 @@ Feynman.add('1-48', 'practice', {
     "has zero phase",
     "does not spread from dispersion curvature",
     "contains only one component"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-39",
@@ -461,7 +465,8 @@ Feynman.add('1-48', 'practice', {
     "has no central frequency",
     "must travel backward",
     "has nonzero spectral width"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-40",
@@ -472,18 +477,20 @@ Feynman.add('1-48', 'practice', {
     "nine beat periods",
     "eleven beat periods",
     "five beat periods"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Moving a microphone through a room changes the amplitude even when two source frequencies are equal. This can result from</p>",
+   "prompt": "<p>Two coherent sources emit at the same frequency. A microphone held still at several positions in a room records different amplitudes. This can result from</p>",
    "choices": [
     "a nonzero temporal beat frequency",
     "failure of superposition",
     "spatial interference and reflections",
     "the microphone creating energy"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-42",
@@ -494,7 +501,8 @@ Feynman.add('1-48', 'practice', {
     "<i>96,98,102,104 kHz</i>",
     "<i>100 kHz</i> only",
     "<i>97,99,101,103 kHz</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-43",
