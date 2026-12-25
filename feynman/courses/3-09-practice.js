@@ -667,25 +667,29 @@ Feynman.add('3-09', 'practice', {
    "id": "FRQ-10",
    "page": 16,
    "title": "Transit-time broadening",
-   "prompt": "<p>Two molecular beams traverse the same cavity at speeds <i>v</i> and <i>2v</i>.</p><p><b>(a) (3 points)</b> Relate cavity length to each interaction time.</p><p><b>(b) (3 points)</b> Predict the ratio of their ideal finite-time linewidths.</p><p><b>(c) (3 points)</b> Explain the prediction using phasor cancellation.</p><p><b>(d) (3 points)</b> Name two unrelated broadening mechanisms that could mask the result.</p>"
+   "prompt": "<p>Two molecular beams traverse the same cavity at speeds <i>v</i> and <i>2v</i>.</p><p><b>(a) (3 points)</b> Relate cavity length to each interaction time.</p><p><b>(b) (3 points)</b> Predict the ratio of their ideal finite-time linewidths.</p><p><b>(c) (3 points)</b> Explain the prediction using phasor cancellation.</p><p><b>(d) (3 points)</b> Name two unrelated broadening mechanisms that could mask the result.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Power broadening",
-   "prompt": "<p>The drive strength is increased until <i>Ω</i> is comparable with the detuning range being scanned.</p><p><b>(a) (3 points)</b> Identify why first-order absorption is insufficient.</p><p><b>(b) (3 points)</b> Use the exact detuned Rabi result to identify a coupling-set scale.</p><p><b>(c) (3 points)</b> Predict peak population and apparent width trends.</p><p><b>(d) (3 points)</b> State a strong-drive failure mode beyond two levels.</p>"
+   "prompt": "<p>The drive strength is increased until <i>Ω</i> is comparable with the detuning range being scanned.</p><p><b>(a) (3 points)</b> Identify why first-order absorption is insufficient.</p><p><b>(b) (3 points)</b> Use the exact detuned Rabi result to identify a coupling-set scale.</p><p><b>(c) (3 points)</b> Predict peak population and apparent width trends.</p><p><b>(d) (3 points)</b> State a strong-drive failure mode beyond two levels.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 16,
    "title": "Broadband absorption rate",
-   "prompt": "<p>A weak stationary radiation spectrum varies slowly across the molecular line.</p><p><b>(a) (3 points)</b> Represent the field as frequency components and identify the molecular response kernel.</p><p><b>(b) (3 points)</b> Show why integrating the finite-time kernel produces probability proportional to time.</p><p><b>(c) (3 points)</b> State the resulting dependence of absorption rate.</p><p><b>(d) (3 points)</b> Narrow the source spectrum below the inverse observation time and explain what changes.</p>"
+   "prompt": "<p>A weak stationary radiation spectrum varies slowly across the molecular line.</p><p><b>(a) (3 points)</b> Represent the field as frequency components and identify the molecular response kernel.</p><p><b>(b) (3 points)</b> Show why integrating the finite-time kernel produces probability proportional to time.</p><p><b>(c) (3 points)</b> State the resulting dependence of absorption rate.</p><p><b>(d) (3 points)</b> Narrow the source spectrum below the inverse observation time and explain what changes.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Absorption versus stimulated emission",
-   "prompt": "<p>An ensemble contains <i>N<sub>I</sub></i> upper-state and <i>N<sub>II</sub></i> lower-state molecules in a resonant field.</p><p><b>(a) (3 points)</b> Identify both stimulated processes and their common matrix element.</p><p><b>(b) (3 points)</b> Write the population-dependent net sign of field energy change.</p><p><b>(c) (3 points)</b> Evaluate equal populations and inversion.</p><p><b>(d) (3 points)</b> Add cavity loss and formulate a gain condition.</p>"
+   "prompt": "<p>An ensemble contains <i>N<sub>I</sub></i> upper-state and <i>N<sub>II</sub></i> lower-state molecules in a resonant field.</p><p><b>(a) (3 points)</b> Identify both stimulated processes and their common matrix element.</p><p><b>(b) (3 points)</b> Write the population-dependent net sign of field energy change.</p><p><b>(c) (3 points)</b> Evaluate equal populations and inversion.</p><p><b>(d) (3 points)</b> Add cavity loss and formulate a gain condition.</p>",
+   "section": "6"
   },
   {
    "id": "FRQ-14",
