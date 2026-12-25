@@ -113,88 +113,96 @@ Feynman.add('2-26', 'practice', {
    "page": 8,
    "prompt": "<p>What must be transformed together with a potential or field?</p>",
    "choices": [
-    "Nothing; components are absolute.",
+    "The field components alone suffice.",
     "Only the numerical charge sign.",
     "The spacetime event and source description.",
     "The value of <i>c</i>."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 8,
    "prompt": "<p>Which definition gives electric field from time-dependent potentials?</p>",
    "choices": [
-    "<b><i>E</i></b> <i>=</i> ∇ <i>φ+∂<sub>t</sub></i> <b><i>A</i></b>",
-    "<b><i>E</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>",
-    "<b><i>E</i></b> <i>=-∂<sub>t</sub>φ</i>",
-    "<b><i>E</i></b> <i>=-</i> ∇ <i>φ-∂<sub>t</sub></i> <b><i>A</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf E=\\nabla\\phi+\\partial_t\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf E=\\nabla\\times\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf E=-\\partial_t\\phi</span>",
+    "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Which term is essential for the longitudinal field of a moving charge?</p>",
+   "prompt": "<p>For uniform motion along <span class=\"fl-inline\">x</span> use the boosted Coulomb potentials with <span class=\"fl-inline\">A_x=v\\phi/c^2</span> and <span class=\"fl-inline\">A_y=A_z=0</span>. Which term must be combined with <span class=\"fl-inline\">-\\partial_x\\phi</span> to find the longitudinal electric field?</p>",
    "choices": [
-    "<i>∂<sub>y</sub> A<sub>z</sub></i>",
-    "<i>-∂<sub>t</sub> A<sub>x</sub></i>",
-    "<i>∂<sub>t</sub>ρ</i> added directly",
-    "∇ <i>·</i> <b><i>B</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\partial_y A_z</span>",
+    "<span class=\"fl-inline\">-\\partial_t A_x</span>",
+    "<span class=\"fl-inline\">\\partial_t\\rho</span> added directly",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf B</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>Relative to the present position, what is the direction of the uniform-motion electric field?</p>",
+   "prompt": "<p>A positive charge moves uniformly. Let <span class=\"fl-inline\">\\mathbf R</span> point from its present position to the observation point. Which direction does its electric field have?</p>",
    "choices": [
-    "Radially along <b><i>R</i></b>.",
+    "Radially outward along <span class=\"fl-inline\">\\mathbf R</span>.",
     "Always opposite the velocity.",
     "Always transverse to the velocity.",
-    "Toward the retarded position only."
-   ]
+    "Always toward the charge's retarded position."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>What factor multiplies the Coulomb field directly ahead of a charge moving at <i>β</i>?</p>",
+   "prompt": "<p>A charge moves uniformly with speed <span class=\"fl-inline\">\\beta c</span>. What factor multiplies the Coulomb field directly ahead at the same distance from its present position?</p>",
    "choices": [
-    "<i>β<sup>−1</sup></i>",
-    "<i>γ<sup>2</sup></i>",
-    "<i>1-β<sup>2</sup>=γ<sup>−2</sup></i>",
-    "<i>γ</i>"
-   ]
+    "<span class=\"fl-inline\">\\beta^{-1}</span>",
+    "<span class=\"fl-inline\">\\gamma^2</span>",
+    "<span class=\"fl-inline\">1-\\beta^2=\\gamma^{-2}</span>",
+    "<span class=\"fl-inline\">\\gamma</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>What factor multiplies the Coulomb field directly to the side?</p>",
+   "prompt": "<p>At a fixed distance directly to the side of a uniformly moving charge, what factor multiplies the static Coulomb field?</p>",
    "choices": [
-    "<i>γ<sup>−2</sup></i>",
-    "<i>γ</i>",
-    "<i>β<sup>2</sup></i>",
-    "<i>1-β</i>"
-   ]
+    "<span class=\"fl-inline\">\\gamma^{-2}</span>",
+    "<span class=\"fl-inline\">\\gamma</span>",
+    "<span class=\"fl-inline\">\\beta^2</span>",
+    "<span class=\"fl-inline\">1-\\beta</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>What happens to total electric flux despite the angular distortion?</p>",
+   "prompt": "<p>What is the net outward electric flux through a closed surface containing only a uniformly moving nonzero charge <span class=\"fl-inline\">q</span> strictly inside it?</p>",
    "choices": [
     "It becomes zero.",
-    "It grows by gamma.",
-    "It remains <i>q/ε<sub>0</sub></i>.",
+    "It equals <span class=\"fl-inline\">\\gamma q/\\epsilon_0</span>.",
+    "It equals <span class=\"fl-inline\">q/\\epsilon_0</span>.",
     "It depends on the boost direction of the surface."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 9,
    "prompt": "<p>Which magnetic field belongs to a uniformly moving point charge?</p>",
    "choices": [
-    "<b><i>B</i></b> <i>=c<sup>2</sup></i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b>",
-    "<b><i>B</i></b> <i>=</i> <b><i>v</i></b> <i>·</i> <b><i>E</i></b>",
-    "<b><i>B</i></b> <i>=</i> <b><i>E</i></b> <i>×</i> <b><i>v</i></b>",
-    "<b><i>B</i></b> <i>=</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>/c<sup>2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf B=c^2\\mathbf v\\times\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf v\\cdot\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf E\\times\\mathbf v</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c^2</span>"
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",

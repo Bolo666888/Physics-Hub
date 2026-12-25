@@ -92,9 +92,9 @@ Feynman.add('2-26', 'answers', {
  "MCQ-10": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Components are meaningful only at a specified event with consistently transformed sources.</p><p><b>Reasoning path.</b> Use an event ledger. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Transform a detector worldline. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>A field reading belongs to a specific detector event. Under an <span class=\"fl-inline\">x</span> boost, transform the detector's time and position along with the source trajectory, current and fields. For a detector at rest at <span class=\"fl-inline\">x=x_0</span> in the lab, eliminating lab time gives</p><span class=\"fl-display\">x'=\\frac{x_0}{\\gamma}-vt'.</span><p>The detector moves at <span class=\"fl-inline\">-v</span> in the primed description. Holding <span class=\"fl-inline\">x'</span> fixed instead would sample another path.</p>",
   "other": {
-   "A": "<p>Components depend on frame.</p>",
+   "A": "<p>Transforming only the components without matching the observation event can compare the field at two different physical points.</p>",
    "B": "<p>Charge is invariant, while event and current components transform.</p>",
    "D": "<p>All inertial frames use the same <i>c</i>.</p>"
   }
@@ -102,9 +102,9 @@ Feynman.add('2-26', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Both scalar gradient and vector-potential time derivative contribute.</p><p><b>Reasoning path.</b> Reconstruct fields from potentials. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Verify gauge invariance. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Check the signs under <span class=\"fl-inline\">\\mathbf A\\to\\mathbf A+\\nabla\\chi</span> and <span class=\"fl-inline\">\\phi\\to\\phi-\\partial_t\\chi</span>. The extra terms in <span class=\"fl-inline\">-\\nabla\\phi-\\partial_t\\mathbf A</span> cancel by equality of mixed derivatives.</p><span class=\"fl-display\">\\nabla\\partial_t\\chi-\\partial_t\\nabla\\chi=\\mathbf0</span><p>For static potentials the same formula gives the familiar field down the potential gradient.</p>",
   "other": {
-   "A": "<p>Both signs are reversed.</p>",
+   "A": "<p>Both signs reverse. In the static limit this would point the electric field toward increasing potential.</p>",
    "B": "<p>That defines magnetic field.</p>",
    "C": "<p>This is not a vector and omits spatial variation.</p>"
   }
@@ -112,9 +112,9 @@ Feynman.add('2-26', 'answers', {
  "MCQ-12": {
   "answer": "B",
   "page": 9,
-  "why": "<p>It combines with the scalar-potential derivative to give the correct relativistic factor.</p><p><b>Reasoning path.</b> Keep both contributions to <b><i>E</i></b>. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Predict the error if it is omitted. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The profile depends on <span class=\"fl-inline\">x-vt</span>, so <span class=\"fl-inline\">\\partial_t\\phi=-v\\partial_x\\phi</span>. Substitution into <span class=\"fl-inline\">A_x=v\\phi/c^2</span> shows how the time derivative reduces the longitudinal field.</p><span class=\"fl-display\">E_x=-(1-\\beta^2)\\partial_x\\phi</span><p>Omitting that correction makes any nonzero longitudinal result too large by <span class=\"fl-inline\">\\gamma^2</span>.</p>",
   "other": {
-   "A": "<p>Both vanish for the stated potential.</p>",
+   "A": "<p>Here <span class=\"fl-inline\">A_z</span> vanishes everywhere in this gauge, so its <span class=\"fl-inline\">y</span> derivative cannot correct the electric field.</p>",
    "C": "<p>Source derivatives are not added to the field definition.</p>",
    "D": "<p>This is a field constraint, not a potential term.</p>"
   }
@@ -122,17 +122,17 @@ Feynman.add('2-26', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Every component is proportional to the corresponding displacement component.</p><p><b>Reasoning path.</b> Separate direction from magnitude. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Sketch four representative points. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>For positive charge the uniform-motion formula multiplies the present displacement by a positive factor that depends on angle. For motion along <span class=\"fl-inline\">+x</span>, the arrows ahead and behind point toward <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">-x</span>, and those above and below point toward <span class=\"fl-inline\">+y</span> and <span class=\"fl-inline\">-y</span>. A negative charge reverses all four arrows.</p>",
   "other": {
    "B": "<p>Direction depends on observation point.</p>",
    "C": "<p>It has longitudinal components except on the transverse plane.</p>",
-   "D": "<p>That is not the direction of the uniform-motion result.</p>"
+   "D": "<p>Retardation is already incorporated in the uniform-motion formula. At a point beside the charge the radial direction is perpendicular to its velocity even though the emission point lies farther back.</p>"
   }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The longitudinal field is suppressed.</p><p><b>Reasoning path.</b> Use the axial limit. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Evaluate at <i>β=0.8</i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>The angular factor is <span class=\"fl-inline\">(1-\\beta^2)/(1-\\beta^2\\sin^2\\theta)^{3/2}</span>. Directly ahead, <span class=\"fl-inline\">\\sin\\theta=0</span>, so only the numerator remains. At <span class=\"fl-inline\">\\beta=0.8</span> the field is <span class=\"fl-inline\">1-0.8^2=0.36</span> times the static field at that distance.</p>",
   "other": {
    "A": "<p>It diverges incorrectly at low speed.</p>",
    "B": "<p>This predicts enhancement rather than suppression.</p>",
@@ -142,17 +142,17 @@ Feynman.add('2-26', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The transverse field is enhanced by the Lorentz factor.</p><p><b>Reasoning path.</b> Use the transverse limit. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Compare at <i>β=0.6</i>. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>At a side point <span class=\"fl-inline\">\\sin^2\\theta=1</span>. The denominator of the angular factor contributes one more square root than its numerator, giving</p><span class=\"fl-display\">\\frac{E_{\\rm side}}{E_C}=\\frac{1-\\beta^2}{(1-\\beta^2)^{3/2}}=\\gamma .</span><p>At <span class=\"fl-inline\">\\beta=0.6</span> the ratio is <span class=\"fl-inline\">1/0.8=1.25</span>, while the axial ratio is <span class=\"fl-inline\">0.64</span>.</p>",
   "other": {
    "A": "<p>That applies on the axis.</p>",
    "C": "<p>This would eliminate the static Coulomb limit.</p>",
-   "D": "<p>The dependence must be even under velocity reversal.</p>"
+   "D": "<p>The transverse enhancement depends on speed squared. At <span class=\"fl-inline\">\\beta=0.6</span> this option predicts suppression to <span class=\"fl-inline\">0.4</span> instead of enhancement.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Gauss's law depends on enclosed charge, not the field's angular distribution.</p><p><b>Reasoning path.</b> Distinguish local field strength from total flux. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Integrate over a sphere conceptually. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Sum the radial flux through spherical rings at one lab time. The rings near the equator carry enhanced flux, while the polar regions carry less. Their sum is fixed by the charge inside.</p><span class=\"fl-display\">\\oint\\mathbf E\\cdot d\\mathbf a=\\frac q{\\epsilon_0}</span><p>The same law holds for any closed surface that contains the source strictly inside.</p>",
   "other": {
    "A": "<p>A nonzero enclosed charge remains.</p>",
    "B": "<p>Local enhancement is balanced by suppression elsewhere.</p>",
@@ -162,11 +162,11 @@ Feynman.add('2-26', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The curl of <b><i>A</i></b> <i>=</i> <b><i>v</i></b> <i>φ/c<sup>2</sup></i> gives this relation.</p><p><b>Reasoning path.</b> Use force-law dimensions and right-hand rule. Name the frames and observation event; resolve parallel and transverse directions; apply the complete potential, tensor, or proper-time relation; then check dimensions, the low-speed limit, and an inverse boost. A component result is not credible until its source and detector descriptions are consistent.</p><p><b>Transfer check.</b> Find the field on the motion axis. Predict the direction and invariant outcome before calculating. If a field is transformed, also verify <i>E<sup>2</sup>-c<sup>2</sup>B<sup>2</sup></i> and <b><i>E</i></b> <i>·</i> <b><i>B</i></b>; if a force is involved, verify the power component and distinguish source velocity from test-particle velocity.</p>",
+  "why": "<p>Take the curl of <span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2</span> for constant source velocity. Because <span class=\"fl-inline\">\\partial_t\\mathbf A</span> is parallel to <span class=\"fl-inline\">\\mathbf v</span>, it makes no contribution to <span class=\"fl-inline\">\\mathbf v\\times\\mathbf E</span>.</p><span class=\"fl-display\">\\mathbf B=\\frac{\\nabla\\phi\\times\\mathbf v}{c^2}=\\frac{\\mathbf v\\times\\mathbf E}{c^2}</span><p>On either side along the motion axis, the radial field is collinear with velocity and <span class=\"fl-inline\">\\mathbf B=0</span>.</p>",
   "other": {
    "A": "<p>The SI factor is inverted.</p>",
    "B": "<p>A dot product is scalar.</p>",
-   "C": "<p>It has wrong units and, without <i>c<sup>−2</sup></i>, wrong scale.</p>"
+   "C": "<p>This reverses the cross product and omits <span class=\"fl-inline\">1/c^2</span>. Both the direction and SI units would be wrong.</p>"
   }
  },
  "MCQ-18": {
