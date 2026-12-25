@@ -2,101 +2,101 @@ Feynman.add('3-15', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Substituting <i>k=0</i> into <i>2A(1-cos kb)</i> gives zero. The symmetry interpretation independently confirms it: an isotropic Hamiltonian cannot distinguish the direction of uniform magnetization. Deeper check: Relate the gap to the frequency threshold of a magnetic-resonance measurement.</p>",
+  "why": "<p>In the isotropic model the uniform lowering operator commutes with exchange. Applying it to the aligned ground state produces the equal-amplitude one-reversal state. Its energy above the ground state is</p><span class=\"fl-display\">E(0)=2A[1-\\cos(0)]=0.</span><p>Exchange alone therefore gives no finite uniform-mode resonance gap. A field or anisotropy can introduce one.</p>",
   "other": {
-   "A": "<p>Substituting the candidate \"<i>2A</i>, because one bond is exchanged\" into the equation or state count in the one-magnon dispersion and rotational symmetry fails its stated check. Direct evaluation gives \"Zero, because the state is a uniform rotation of the aligned ferromagnet.\"</p>",
-   "B": "<p>Substituting the candidate \"<i>4A</i>, the band maximum\" into the equation or state count in the one-magnon dispersion and rotational symmetry fails its stated check. Direct evaluation gives \"Zero, because the state is a uniform rotation of the aligned ferromagnet.\"</p>",
-   "C": "<p>The absolute wording in \"An undefined value because periodic boundary conditions forbid the zero-momentum mode on every finite ring\" overreaches: the one-magnon dispersion and rotational symmetry changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"Zero, because the state is a uniform rotation of the aligned ferromagnet.\"</p>"
+   "A": "<p>The diagonal contribution <span class=\"fl-inline\">2A</span> is canceled by the two in-phase hopping terms at zero wave number.</p>",
+   "B": "<p>The maximum <span class=\"fl-inline\">4A</span> occurs at the alternating pattern <span class=\"fl-inline\">kb=\\pi</span>.</p>",
+   "C": "<p>This is the energy at the smallest positive wave number of a periodic ring. Periodicity also permits <span class=\"fl-inline\">k=0</span>.</p>"
   }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Propagation requires amplitudes at different site-basis states to mix. The off-diagonal exchange matrix elements do that; the diagonal term alone would only accumulate a phase. Deeper check: Sketch the qualitative scattering of a long-wavelength packet at the broken bond.</p>",
+  "why": "<p>Start from a reversal at <span class=\"fl-inline\">n</span>. Short-time evolution <span class=\"fl-inline\">I-iH\\Delta t/\\hbar</span> gives</p><span class=\"fl-display\">C_{n\\pm1}(\\Delta t)\\simeq iA\\Delta t/\\hbar.</span><p>Only the off-diagonal hopping creates these new amplitudes. Removing a bond eliminates that direct step and reflects an incident packet at a completely severed infinite chain.</p>",
   "other": {
-   "A": "<p>Substituting the candidate \"Only the diagonal <i>2A|x<sub>n</sub></i>⟩ term\" into the equation or state count in the discrete hopping equation fails its stated check. Direct evaluation gives \"The off-diagonal couplings <i>-A|x<sub>n±1</sub></i>⟩ between neighboring reversal locations.\"</p>",
-   "C": "<p>The mechanism \"A measurement that continually labels the reversed atom\" replaces a coherent state description by a classical label or path. Under the discrete hopping equation, amplitudes propagate and the valid conclusion is \"The off-diagonal couplings <i>-A|x<sub>n±1</sub></i>⟩ between neighboring reversal locations.\"</p>",
-   "D": "<p>The mechanism \"A classical force that carries one permanently identified reversed atom along a definite path through the lattice\" replaces a coherent state description by a classical label or path. Under the discrete hopping equation, amplitudes propagate and the valid conclusion is \"The off-diagonal couplings <i>-A|x<sub>n±1</sub></i>⟩ between neighboring reversal locations.\"</p>"
+   "A": "<p>A diagonal term multiplies the occupied component by a phase and leaves initially empty sites empty.</p>",
+   "C": "<p>A measurement can localize the state. It is absent from the exchange Hamiltonian that spreads the amplitudes.</p>",
+   "D": "<p>A common shift generates only a common phase, which cancels from the site probabilities.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The cosine expansion gives <i>E ≈ Ab<sup>2</sup>k<sup>2</sup></i>. Matching its curvature to ℏ<i><sup>2</sup>k<sup>2</sup>/(2m)</i> fixes the mass and shows why both the coupling and lattice spacing matter. Deeper check: Connect the mass change to the small-<i>k</i> group velocity at fixed <i>k</i>.</p>",
+  "why": "<p>For <span class=\"fl-inline\">|kb|\\ll1</span>, the leading term is <span class=\"fl-inline\">E\\simeq Ab^2k^2</span>. Comparing with <span class=\"fl-inline\">\\hbar^2 k^2/(2m_{\\rm eff})</span> gives</p><span class=\"fl-display\">m_{\\rm eff}=\\frac{\\hbar^2}{2Ab^2}.</span><p>The group velocity is <span class=\"fl-inline\">2Ab^2k/\\hbar</span>, so increasing the mass lowers the speed at fixed small <span class=\"fl-inline\">k</span>.</p>",
   "other": {
-   "A": "<p>Substituting the candidate \"<i>A/b<sup>2</sup></i>, with the inverse dimensions\" into the equation or state count in the curvature relation for effective mass fails its stated check. Direct evaluation gives \"<i>Ab<sup>2</sup></i>, through <i>m<sub>eff</sub>=</i>ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>.\"</p>",
-   "B": "<p>For \"Only the number of lattice sites,\" the named mechanism is absent from the curvature relation for effective mass or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"<i>Ab<sup>2</sup></i>, through <i>m<sub>eff</sub>=</i>ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>.\"</p>",
-   "C": "<p>The option \"The arbitrary zero of energy, because changing a common offset would supposedly change band curvature and mass\" confuses an energy reference with an observable difference. A common shift cancels from transition energies under the curvature relation for effective mass, whereas the stated result is \"<i>Ab<sup>2</sup></i>, through <i>m<sub>eff</sub>=</i>ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>.\"</p>"
+   "A": "<p>Differentiating <span class=\"fl-inline\">\\cos(kb)</span> twice with respect to <span class=\"fl-inline\">k</span> contributes two powers of <span class=\"fl-inline\">b</span> in the numerator.</p>",
+   "B": "<p>The number of sites changes the sampling of <span class=\"fl-inline\">k</span> on a ring. It does not set the curvature of the underlying dispersion.</p>",
+   "C": "<p>A constant offset disappears under differentiation with respect to <span class=\"fl-inline\">k</span>.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Deriving the difference equation requires counting bonds that act nontrivially. The count changes at adjacency, producing a boundary or scattering condition even though the far-separated energy is additive. Deeper check: Describe one observation that would still reveal a rare contact interaction.</p>",
+  "why": "<p>Counting the active bonds gives four when the two reversals are well separated. At contact the shared pair has equal spins, so <span class=\"fl-inline\">1-P</span> annihilates it. Only two outer bonds remain active. Even infrequent encounters can leave a measurable scattering phase in the outgoing wave packets.</p>",
   "other": {
-   "A": "<p>For \"Plane waves cease to exist throughout the periodic lattice as soon as any two reversals occupy neighboring sites,\" the named mechanism is absent from the special adjacency equation for two magnons or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The adjacent reversals share a bond whose exchange action differs from two separate hopping neighborhoods.\"</p>",
-   "C": "<p>The claim \"Magnons become distinguishable at contact\" assigns the wrong exchange rule. The special adjacency equation for two magnons changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"The adjacent reversals share a bond whose exchange action differs from two separate hopping neighborhoods.\"</p>",
-   "D": "<p>The assertion \"Energy conservation is suspended for adjacent sites\" invokes a prohibition that the Hamiltonian does not contain. Applying the special adjacency equation for two magnons conserves the appropriate quantity and yields \"The adjacent reversals share a bond whose exchange action differs from two separate hopping neighborhoods.\"</p>"
+   "A": "<p>The boundary around the whole ring is unchanged. The exceptional equation is local to the pair.</p>",
+   "C": "<p>Ordered site coordinates avoid double counting. Exchange symmetry is still required at contact.</p>",
+   "D": "<p>Each outer bond still connects a reversed spin to an aligned neighbor and can move a reversal outward.</p>"
   }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Bose symmetry relates the wavefunction across exchanged coordinate regions, while the contact boundary fixes the scattering phase <i>A<sub>21</sub>/A<sub>12</sub></i>. Setting the coefficients equal in advance discards the interaction information. Deeper check: Explain why the exact contact-compatible eigenstate need not be the naive equal-weight product.</p>",
+  "why": "<p>For <span class=\"fl-inline\">m&lt;n</span> let <span class=\"fl-inline\">z_j=e^{ik_j b}</span>. The two possible assignments give</p><span class=\"fl-display\">a_{mn}=A_{12}z_1^mz_2^n+A_{21}z_2^mz_1^n.</span><p>Both have the same separated energy. The contact equation fixes their relative amplitude. Exchange symmetry then extends the result to the other coordinate region without forcing the two coefficients here to be identical.</p>",
   "other": {
-   "A": "<p>Substituting the candidate \"Only <span class=\"fl-inline\">e^{ik_1 x_m +ik_2 x_n}</span>, with permanently named magnons\" into the equation or state count in bosonic exchange symmetry plus the two-magnon contact boundary fails its stated check. Direct evaluation gives \"A sum of the two momentum assignments with independent coefficients whose ratio is fixed by the adjacency equation.\"</p>",
-   "B": "<p>The claim \"An antisymmetric difference fixed by Pauli exclusion\" assigns the wrong exchange rule. Bosonic exchange symmetry plus the two-magnon contact boundary changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"A sum of the two momentum assignments with independent coefficients whose ratio is fixed by the adjacency equation.\"</p>",
-   "D": "<p>For \"An equal-weight sum imposed before the contact equation is evaluated, regardless of momentum, total wave number, or the shared exchange bond,\" the named mechanism is absent from bosonic exchange symmetry plus the two-magnon contact boundary or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"A sum of the two momentum assignments with independent coefficients whose ratio is fixed by the adjacency equation.\"</p>"
+   "A": "<p>A lone product solves the separated recurrence but generally fails the shared-bond equation.</p>",
+   "B": "<p>Spin reversals are not an antisymmetric pair of spinless fermions. The shared bond can give a momentum-dependent scattering phase.</p>",
+   "D": "<p>Extending the ordered-region amplitude symmetrically does not force equal coefficients inside that region.</p>"
   }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The symbol is an approximation to dynamics, not a change in particle identity. It makes orbital energies additive at leading order; symmetrization or antisymmetrization and occupation dependence remain. Deeper check: Give a spectroscopic pattern that would identify pair-dependent residual energy.</p>",
+  "why": "<p>Each one-particle eigenvalue contributes once per occupation. For occupations <span class=\"fl-inline\">n_\\alpha</span> the leading energy is</p><span class=\"fl-display\">E\\simeq\\sum_\\alpha n_\\alpha\\epsilon_\\alpha.</span><p>Exchange symmetry still constrains the allowed states. A spectral shift that depends on which second orbital is occupied can reveal residual pair interactions.</p>",
   "other": {
-   "B": "<p>The claim \"All particles become experimentally distinguishable\" assigns the wrong exchange rule. The sum-hamiltonian approximation and its residual term changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"The chosen effective Hamiltonian propagates each particle with a one-particle operator, while statistics still constrains the total state.\"</p>",
-   "C": "<p>The claim \"Every microscopic interaction is proven to vanish exactly, so neither exchange statistics nor residual pair corrections can ever matter\" assigns the wrong exchange rule. The sum-hamiltonian approximation and its residual term changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"The chosen effective Hamiltonian propagates each particle with a one-particle operator, while statistics still constrains the total state.\"</p>",
-   "D": "<p>For \"The total energy is independent of occupation,\" the named mechanism is absent from the sum-Hamiltonian approximation and its residual term or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The chosen effective Hamiltonian propagates each particle with a one-particle operator, while statistics still constrains the total state.\"</p>"
+   "B": "<p>Orbital labels describe occupied states. Swapping identical particle labels still imposes the same symmetry.</p>",
+   "C": "<p>An effective operator can include averaged interactions while omitting residual correlations that have nonzero matrix elements.</p>",
+   "D": "<p>Transferring a particle between orbitals with different energies changes the sum by their energy difference.</p>"
   }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Fermionic exclusion is encoded by antisymmetry. Substituting the same orbital into the two terms produces equal products with opposite signs, leaving no physical state. Deeper check: Write the spin singlet associated with a shared spatial orbital.</p>",
+  "why": "<p>Inserting the same orbital in both slots gives</p><span class=\"fl-display\">\\phi(1)\\phi(2)-\\phi(2)\\phi(1)=0.</span><p>No normalization can turn the zero vector into a state. Two spin-half electrons can share a spatial orbital because their spin singlet <span class=\"fl-inline\">(|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle)/\\sqrt2</span> supplies antisymmetry.</p>",
   "other": {
-   "B": "<p>The claim \"A classical collision always ejects one fermion from the orbital and thereby enforces exclusion dynamically\" assigns the wrong exchange rule. Antisymmetry of complete spin-orbitals changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"The antisymmetrized product cancels identically and has zero norm.\"</p>",
-   "C": "<p>For \"The orbital can contain only half a wave,\" the named mechanism is absent from antisymmetry of complete spin-orbitals or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The antisymmetrized product cancels identically and has zero norm.\"</p>",
-   "D": "<p>The absolute wording in \"Their individual energies would necessarily become negative\" overreaches: antisymmetry of complete spin-orbitals changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"The antisymmetrized product cancels identically and has zero norm.\"</p>"
+   "B": "<p>The exclusion persists when the interaction is set to zero.</p>",
+   "C": "<p>The product of two copies of one orbital is symmetric because the two scalar factors commute.</p>",
+   "D": "<p>Antisymmetrization cancels identically for any orbital energy, including zero.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p>After six translations the ring amplitude must return to itself, so <i>e<sup>i6kb</sup>=1</i>. This global boundary condition is distinct from electron filling. Deeper check: Compare the degeneracies before and after cutting the ring.</p>",
+  "why": "<p>The site ratio is <span class=\"fl-inline\">e^{ikb}</span>. Periodicity gives <span class=\"fl-inline\">e^{i6kb}=1</span> and hence <span class=\"fl-inline\">kb=2\\pi s/6</span>. Cutting a single bond gives an open chain with nodes beyond its ends. The grid becomes <span class=\"fl-inline\">kb=j\\pi/7</span> for <span class=\"fl-inline\">j=1,\\ldots,6</span>, resolving the ring's opposite-wave degeneracies.</p>",
   "other": {
-   "A": "<p>For \"Zero amplitude at the two ends of an open chain, even though the system is a closed periodic six-site ring,\" the named mechanism is absent from boundary-condition quantization or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"Periodicity <i>a<sub>n+6</sub>=a<sub>n</sub></i>, which requires <i>kb=2π s/6</i>.\"</p>",
-   "B": "<p>The claim \"Pauli exclusion alone\" assigns the wrong exchange rule. Boundary-condition quantization changes the dynamics or occupation pattern, not the Bose or Fermi symmetry; that is why the result is \"Periodicity <i>a<sub>n+6</sub>=a<sub>n</sub></i>, which requires <i>kb=2π s/6</i>.\"</p>",
-   "D": "<p>Substituting the candidate \"The arbitrary value of <i>E<sub>0</sub></i>\" into the equation or state count in boundary-condition quantization fails its stated check. Direct evaluation gives \"Periodicity <i>a<sub>n+6</sub>=a<sub>n</sub></i>, which requires <i>kb=2π s/6</i>.\"</p>"
+   "A": "<p>Those nodes give the standing waves of an open six-site chain.</p>",
+   "B": "<p>Fermion statistics constrain how the orbitals are filled after solving the one-particle problem.</p>",
+   "D": "<p>Shifting the same site energy everywhere shifts every eigenvalue equally and leaves the boundary condition unchanged.</p>"
   }
  },
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The cosine gives equal energies for <i>s</i> and (-s), except the self-paired <i>s=0</i> and zone-edge state. The degeneracies sum to six spatial orbitals. Deeper check: Identify a symmetry that could preserve a degeneracy after a different perturbation.</p>",
+  "why": "<p>For <span class=\"fl-inline\">s=0,\\pm1,\\pm2,3</span> the distinct cosines are <span class=\"fl-inline\">1,1/2,-1/2,-1</span>. Hence the increasing energies for hopping <span class=\"fl-inline\">-A</span> with <span class=\"fl-inline\">A&gt;0</span> have spatial multiplicities</p><span class=\"fl-display\">1+2+2+1=6.</span><p>The opposite traveling modes in each pair remain degenerate under a real, translation-invariant change in hopping that preserves <span class=\"fl-inline\">E(k)=E(-k)</span>.</p>",
   "other": {
-   "A": "<p>Substituting the candidate \"(2,2,2,2), giving eight spatial orbitals even though the six-site one-particle Hilbert space has dimension six\" into the equation or state count in the six-state ring spectrum and symmetry degeneracy fails its stated check. Direct evaluation gives \"(1,2,2,1) for the four distinct energies.\"</p>",
-   "B": "<p>Substituting the candidate \"(1,1,1,1), ignoring opposite traveling waves\" into the equation or state count in the six-state ring spectrum and symmetry degeneracy fails its stated check. Direct evaluation gives \"(1,2,2,1) for the four distinct energies.\"</p>",
-   "C": "<p>The absolute wording in \"(6,0,0,0), with every orbital at one energy\" overreaches: the six-state ring spectrum and symmetry degeneracy changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"(1,2,2,1) for the four distinct energies.\"</p>"
+   "A": "<p>Both extreme energies correspond to self-inverse wave numbers and are nondegenerate.</p>",
+   "B": "<p>The alternating mode <span class=\"fl-inline\">s=3</span> is identical to <span class=\"fl-inline\">s=-3</span> modulo six. The pair at <span class=\"fl-inline\">s=\\pm2</span> is distinct.</p>",
+   "C": "<p>The uniform state occurs once at a band edge. Both interior levels require two independent modes.</p>"
   }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Filling proceeds from the lowest one-electron energies, with capacity two per spatial orbital. The resulting total is <i>6E<sub>0</sub>-8A</i> and the shell is closed. Deeper check: Discuss why an observed optical line may differ from this bare gap.</p>",
+  "why": "<p>Each spatial orbital holds two opposite spins. For positive <span class=\"fl-inline\">A</span> the six electrons fill the nondegenerate bottom level and the first doublet, giving</p><span class=\"fl-display\">E_\\pi=2(E_0-2A)+4(E_0-A)</span><span class=\"fl-display\">=6E_0-8A.</span><p>The next spatial doublet lies <span class=\"fl-inline\">2A</span> above the occupied pair. Interaction shifts or optical selection rules can change the observed absorption onset.</p>",
   "other": {
-   "A": "<p>The absolute wording in \"All six spatial orbitals with one electron each, leaving the bonding and antibonding levels singly occupied despite their energy ordering\" overreaches: Aufbau filling of the benzene ring spectrum changes only the specified energy, bond, boundary, or occupation. The restricted conclusion is \"The <i>s=0</i> orbital and the <i>s=±1</i> pair, each with two opposite-spin electrons.\"</p>",
-   "C": "<p>Substituting the candidate \"Only <i>s=0</i> with six electrons\" into the equation or state count in Aufbau filling of the benzene ring spectrum fails its stated check. Direct evaluation gives \"The <i>s=0</i> orbital and the <i>s=±1</i> pair, each with two opposite-spin electrons.\"</p>",
-   "D": "<p>For \"The three highest-energy orbitals because bonding raises energy,\" the named mechanism is absent from Aufbau filling of the benzene ring spectrum or changes a quantity held fixed by the preparation. Evaluating the relevant Hamiltonian, boundary, or occupation rule gives \"The <i>s=0</i> orbital and the <i>s=±1</i> pair, each with two opposite-spin electrons.\"</p>"
+   "A": "<p>This promotes three electrons into higher spatial levels while lower spin states remain available.</p>",
+   "C": "<p>The <span class=\"fl-inline\">s=0</span> spatial orbital supplies only two different spin states.</p>",
+   "D": "<p>These are the highest three orbitals for the stated negative hopping.</p>"
   }
  },
  "MCQ-11": {

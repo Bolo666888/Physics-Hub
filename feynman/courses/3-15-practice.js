@@ -3,68 +3,74 @@ Feynman.add('3-15', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>For a one-magnon state with <i>k=0</i>, what excitation energy follows from the isotropic exchange model?</p>",
+   "prompt": "<p>For a one-magnon state with <span class=\"fl-inline\">k=0</span>, what excitation energy follows from isotropic ferromagnetic exchange alone, with <span class=\"fl-inline\">A&gt;0</span>?</p>",
    "choices": [
-    "<i>2A</i>, because one bond is exchanged.",
-    "<i>4A</i>, the band maximum.",
-    "An undefined value because periodic boundary conditions forbid the zero-momentum mode on every finite ring.",
-    "Zero, because the state is a uniform rotation of the aligned ferromagnet."
-   ]
+    "<span class=\"fl-inline\">2A</span>",
+    "<span class=\"fl-inline\">4A</span>",
+    "<span class=\"fl-inline\">2A[1-\\cos(2\\pi/N)]</span> on a ring of <span class=\"fl-inline\">N</span> sites",
+    "Zero"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
    "prompt": "<p>Which term in the one-reversal Hamiltonian makes the excitation propagate?</p>",
    "choices": [
-    "Only the diagonal <i>2A|x<sub>n</sub></i>⟩ term.",
-    "The off-diagonal couplings <i>-A|x<sub>n±1</sub></i>⟩ between neighboring reversal locations.",
-    "A measurement that continually labels the reversed atom.",
-    "A classical force that carries one permanently identified reversed atom along a definite path through the lattice."
-   ]
+    "The diagonal energy <span class=\"fl-inline\">2A</span> of a localized reversal.",
+    "The neighboring matrix elements <span class=\"fl-inline\">\\langle x_{n\\pm1}|H|x_n\\rangle=-A</span>.",
+    "Repeated measurements of the reversal position.",
+    "A common energy shift of every one-reversal basis ket."
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
    "prompt": "<p>At small <i>k</i>, which parameter combination determines the magnon effective mass?</p>",
    "choices": [
-    "<i>A/b<sup>2</sup></i>, with the inverse dimensions.",
-    "Only the number of lattice sites.",
-    "The arbitrary zero of energy, because changing a common offset would supposedly change band curvature and mass.",
-    "<i>Ab<sup>2</sup></i>, through <i>m<sub>eff</sub>=</i>ℏ<i><sup>2</sup>/(2Ab<sup>2</sup>)</i>."
-   ]
+    "<span class=\"fl-inline\">A/b^2</span>",
+    "<span class=\"fl-inline\">NA</span>",
+    "The common energy offset <span class=\"fl-inline\">E_0</span>",
+    "<span class=\"fl-inline\">Ab^2</span>"
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Why can the separated two-magnon equation fail at <i>n=m+1</i>?</p>",
+   "prompt": "<p>Why must the separated two-magnon equation be checked again at <span class=\"fl-inline\">n=m+1</span>?</p>",
    "choices": [
-    "Plane waves cease to exist throughout the periodic lattice as soon as any two reversals occupy neighboring sites.",
-    "The adjacent reversals share a bond whose exchange action differs from two separate hopping neighborhoods.",
-    "Magnons become distinguishable at contact.",
-    "Energy conservation is suspended for adjacent sites."
-   ]
+    "The periodic boundary phase must change at every encounter.",
+    "The shared bond between equal spins no longer contributes a separate hop for each reversal.",
+    "The two spin reversals acquire distinct particle labels at contact.",
+    "The two outer bonds stop acting together with the shared bond."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
    "prompt": "<p>Which ordered-region ansatz correctly allows two identical magnons to scatter at contact?</p>",
    "choices": [
-    "Only <span class=\"fl-inline\">e^{ik_1 x_m +ik_2 x_n}</span>, with permanently named magnons.",
-    "An antisymmetric difference fixed by Pauli exclusion.",
-    "A sum of the two momentum assignments with independent coefficients whose ratio is fixed by the adjacency equation.",
-    "An equal-weight sum imposed before the contact equation is evaluated, regardless of momentum, total wave number, or the shared exchange bond."
-   ]
+    "One traveling product <span class=\"fl-inline\">e^{i(k_1x_m+k_2x_n)}</span>.",
+    "A difference with fixed coefficient ratio <span class=\"fl-inline\">-1</span>.",
+    "Both momentum assignments with a ratio determined at adjacency.",
+    "A sum with fixed coefficient ratio <span class=\"fl-inline\">+1</span>."
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What does <i>H ≈ Σ<sub>i</sub> h(i)</i> assert?</p>",
+   "prompt": "<p>In the independent-particle approximation, what does <span class=\"fl-inline\">H\\simeq\\sum_i h(i)</span> assert?</p>",
    "choices": [
-    "The chosen effective Hamiltonian propagates each particle with a one-particle operator, while statistics still constrains the total state.",
-    "All particles become experimentally distinguishable.",
-    "Every microscopic interaction is proven to vanish exactly, so neither exchange statistics nor residual pair corrections can ever matter.",
-    "The total energy is independent of occupation."
-   ]
+    "One-particle operators determine the approximate dynamics, subject to particle statistics.",
+    "Distinct orbital labels make identical particles distinguishable.",
+    "Any remaining pair correction has zero matrix element in every state.",
+    "Rearranging occupations leaves the total energy fixed."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-07",
@@ -72,43 +78,47 @@ Feynman.add('3-15', 'practice', {
    "prompt": "<p>Why do two identical spinless fermions fail to occupy the same orbital?</p>",
    "choices": [
     "The antisymmetrized product cancels identically and has zero norm.",
-    "A classical collision always ejects one fermion from the orbital and thereby enforces exclusion dynamically.",
-    "The orbital can contain only half a wave.",
-    "Their individual energies would necessarily become negative."
-   ]
+    "Repulsive forces shift the common orbital above all others.",
+    "The spatial product changes sign on its own under exchange.",
+    "Occupancy is allowed only if the orbital has zero energy."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>For a six-site ring, what quantizes the allowed wave numbers?</p>",
+   "prompt": "<p>What fixes the allowed wave numbers of a uniform six-site ring with spacing <span class=\"fl-inline\">b</span> and no magnetic flux?</p>",
    "choices": [
-    "Zero amplitude at the two ends of an open chain, even though the system is a closed periodic six-site ring.",
-    "Pauli exclusion alone.",
-    "Periodicity <i>a<sub>n+6</sub>=a<sub>n</sub></i>, which requires <i>kb=2π s/6</i>.",
-    "The arbitrary value of <i>E<sub>0</sub></i>."
-   ]
+    "Extrapolated zero amplitudes on sites <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">7</span>.",
+    "The occupancy limit on each spatial orbital.",
+    "The cyclic condition <span class=\"fl-inline\">a_{n+6}=a_n</span>.",
+    "The on-site energy <span class=\"fl-inline\">E_0</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What are the degeneracies of the equal-bond benzene π levels from lowest to highest?</p>",
+   "prompt": "<p>For the equal-bond benzene ring with nonzero real nearest-neighbor hopping, what are the spatial degeneracies of the four <span class=\"fl-inline\">\\pi</span> energies in ascending order?</p>",
    "choices": [
-    "(2,2,2,2), giving eight spatial orbitals even though the six-site one-particle Hilbert space has dimension six.",
-    "(1,1,1,1), ignoring opposite traveling waves.",
-    "(6,0,0,0), with every orbital at one energy.",
-    "(1,2,2,1) for the four distinct energies."
-   ]
+    "<span class=\"fl-inline\">(2,1,1,2)</span>",
+    "<span class=\"fl-inline\">(1,2,1,2)</span>",
+    "<span class=\"fl-inline\">(2,2,1,1)</span>",
+    "<span class=\"fl-inline\">(1,2,2,1)</span>"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>Which orbitals are occupied by benzene's six π electrons in the simple model?</p>",
+   "prompt": "<p>In the ground state of the uniform benzene ring with hopping <span class=\"fl-inline\">-A</span> and <span class=\"fl-inline\">A&gt;0</span>, how are its six <span class=\"fl-inline\">\\pi</span> electrons distributed?</p>",
    "choices": [
-    "All six spatial orbitals with one electron each, leaving the bonding and antibonding levels singly occupied despite their energy ordering.",
-    "The <i>s=0</i> orbital and the <i>s=±1</i> pair, each with two opposite-spin electrons.",
-    "Only <i>s=0</i> with six electrons.",
-    "The three highest-energy orbitals because bonding raises energy."
-   ]
+    "One in each of the six spatial orbitals.",
+    "Two each in <span class=\"fl-inline\">s=0,+1,-1</span>.",
+    "All six in <span class=\"fl-inline\">s=0</span>.",
+    "Two each in <span class=\"fl-inline\">s=3,+2,-2</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-11",
