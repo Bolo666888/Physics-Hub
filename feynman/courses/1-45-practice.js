@@ -429,7 +429,8 @@ Feynman.add('1-45', 'practice', {
     "<i>u/3</i>",
     "<i>3u</i>",
     "<i>u/c</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-37",
@@ -440,40 +441,44 @@ Feynman.add('1-45', 'practice', {
     "4",
     "8",
     "16"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A radiation-filled cavity doubles its volume while temperature remains fixed. Its equilibrium energy density</p>",
+   "prompt": "<p>A large blackbody cavity doubles its volume and returns to equilibrium at the same positive temperature. Its radiation energy density</p>",
    "choices": [
     "doubles",
     "halves",
     "remains unchanged",
     "becomes zero"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>The outward energy flux through a small hole in an isotropic radiation cavity is</p>",
+   "prompt": "<p>In a large cavity with isotropic thermal radiation of energy density <span class=\"fl-inline\">u</span>, what is the gross outward energy flux per unit area through a small hole?</p>",
    "choices": [
-    "<i>cu/4</i>",
-    "<i>cu</i>",
-    "<i>u/(4c)</i>",
-    "<i>4cu</i>"
-   ]
+    "<span class=\"fl-inline\">cu/4</span>",
+    "<span class=\"fl-inline\">cu</span>",
+    "<span class=\"fl-inline\">u/(4c)</span>",
+    "<span class=\"fl-inline\">4cu</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>A black surface at <i>500 K</i> faces large surroundings at the same temperature. Its net radiative flux is</p>",
+   "prompt": "<p>A black surface at <span class=\"fl-inline\">500\\,\\mathrm K</span> faces a large isothermal black enclosure at the same temperature. Its net outward radiative flux is</p>",
    "choices": [
-    "<i>σ(500)<sup>4</sup></i>",
+    "<span class=\"fl-inline\">+\\sigma(500\\,\\mathrm K)^4</span>",
     "zero",
-    "<i>-σ(500)<sup>4</sup></i>",
+    "<span class=\"fl-inline\">-\\sigma(500\\,\\mathrm K)^4</span>",
     "undefined"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-41",
@@ -484,29 +489,32 @@ Feynman.add('1-45', 'practice', {
     "radiation has no energy",
     "the macroscopic differential equation leaves a multiplicative integration constant",
     "pressure cannot be measured"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>In the Planck integral, substituting <i>x=</i>ℏ<i>ω/(kT)</i> primarily serves to</p>",
+   "prompt": "<p>In the Planck integral, what is the primary purpose of substituting <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)</span>?</p>",
    "choices": [
-    "separate the <i>T<sup>4</sup></i> factor from a universal dimensionless integral",
+    "separate the <span class=\"fl-inline\">T^4</span> factor from a universal dimensionless integral",
     "make light classical",
     "remove the speed of light from physics",
     "set all frequencies equal"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Using <i>u=4σ T<sup>4</sup>/c</i>, the radiation energy density at <i>1000 K</i> is closest to</p>",
+   "prompt": "<p>Use <span class=\"fl-inline\">u=4\\sigma T^4/c</span> with <span class=\"fl-inline\">c=2.998\\times10^8\\,\\mathrm{m/s}</span>. Which value is closest to the equilibrium radiation energy density at <span class=\"fl-inline\">1000\\,\\mathrm K</span>?</p>",
    "choices": [
-    "<i>7.6×10<sup>4</sup> J m<sup>−3</sup></i>",
-    "<i>7.6×10<sup>0</sup> J m<sup>−3</sup></i>",
-    "<i>7.6×10<sup>−8</sup> J m<sup>−3</sup></i>",
-    "<i>7.6×10<sup>−4</sup> J m<sup>−3</sup></i>"
-   ]
+    "<span class=\"fl-inline\">7.6\\times10^4\\,\\mathrm{J/m^3}</span>",
+    "<span class=\"fl-inline\">7.6\\,\\mathrm{J/m^3}</span>",
+    "<span class=\"fl-inline\">7.6\\times10^{-8}\\,\\mathrm{J/m^3}</span>",
+    "<span class=\"fl-inline\">7.6\\times10^{-4}\\,\\mathrm{J/m^3}</span>"
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-44",
@@ -517,18 +525,20 @@ Feynman.add('1-45', 'practice', {
     "<i>4U/3</i>",
     "<i>2U</i>",
     "zero"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Which piece of the blackbody result requires quantum microscopic theory rather than thermodynamics alone?</p>",
+   "prompt": "<p>Which part of the blackbody result needs a microscopic quantum calculation to predict its numerical value from fundamental constants?</p>",
    "choices": [
     "that pressure exists",
     "that <i>u</i> increases with temperature",
     "the numerical coefficient <i>σ</i>",
     "that energy is conserved"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-46",

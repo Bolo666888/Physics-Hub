@@ -352,7 +352,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Angular averaging for isotropic photons gives <i>P=u/3</i>.</p><p><b>Diagnostic reasoning.</b> The factor one third is the photon-gas equation of state and is the starting point for the thermodynamic scaling. For radiation, distinguish total energy, energy density, gross emission, and net flux before applying the fourth-power law. Set the two temperatures equal in a net-flux expression and require zero, then double one absolute temperature to test the fourth power.</p>",
+  "why": "<p>Radiation striking a wall delivers normal momentum. One factor of <span class=\"fl-inline\">\\cos\\theta</span> projects photon momentum onto the normal. Another counts how rapidly the photons cross the surface. For isotropic radiation each of the three squared direction cosines has the same mean and their sum is one. Thus</p><span class=\"fl-display\">P=u\\langle\\cos^2\\theta\\rangle=\\frac u3.</span>",
   "other": {
    "A": "<p>Radiation momentum directions reduce the normal pressure relative to total energy density.</p>",
    "C": "<p>This reverses the correct factor.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-37": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Stefan-Boltzmann gives <i>j ∝ T<sup>4</sup></i>, so the ratio is <i>2<sup>4</sup>=16</i>.</p><p><b>Diagnostic reasoning.</b> Use absolute-temperature ratios; the fourth-power dependence is the central result. For radiation, distinguish total energy, energy density, gross emission, and net flux before applying the fourth-power law. Set the two temperatures equal in a net-flux expression and require zero, then double one absolute temperature to test the fourth power.</p>",
+  "why": "<p>Gross emission is <span class=\"fl-inline\">j=\\sigma T^4</span>. Divide the new flux by the old to cancel the same material-independent constant,</p><span class=\"fl-display\">\\frac{j(2T)}{j(T)}=\\frac{\\sigma(2T)^4}{\\sigma T^4}=16.</span><p>This factor applies before subtracting any radiation arriving from the surroundings.</p>",
   "other": {
    "A": "<p>The law is not linear in temperature.</p>",
    "B": "<p>A square law would describe neither energy density nor blackbody flux.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Energy density is a function of temperature alone; total energy scales with volume.</p><p><b>Diagnostic reasoning.</b> Distinguish an extensive quantity, total energy, from the intensive energy density and pressure. For radiation, distinguish total energy, energy density, gross emission, and net flux before applying the fourth-power law. Set the two temperatures equal in a net-flux expression and require zero, then double one absolute temperature to test the fourth power.</p>",
+  "why": "<p>In a large cavity at thermal equilibrium, <span class=\"fl-inline\">u=aT^4</span> depends only on the absolute temperature. Hence <span class=\"fl-inline\">u</span> stays fixed. The total radiation energy is <span class=\"fl-inline\">U=uV</span>, so it doubles when the volume doubles. Maintaining temperature requires energy exchange with the walls.</p>",
   "other": {
    "A": "<p>Total energy doubles, but density does not.</p>",
    "B": "<p>There is no dilution at equilibrium because additional photons populate the larger cavity at the same temperature.</p>",
@@ -382,17 +382,17 @@ Feynman.add('1-45', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Half-direction and average-projection factors combine to give one quarter.</p><p><b>Diagnostic reasoning.</b> Only the outward normal velocity component crosses the aperture, producing the geometric factor. For radiation, distinguish total energy, energy density, gross emission, and net flux before applying the fourth-power law. Set the two temperatures equal in a net-flux expression and require zero, then double one absolute temperature to test the fourth power.</p>",
+  "why": "<p>Divide the energy density among directions uniformly in solid angle. Only the outward hemisphere contributes, and each ray has normal speed <span class=\"fl-inline\">c\\cos\\theta</span>. With <span class=\"fl-inline\">z=\\cos\\theta</span>, the outward flux is</p><span class=\"fl-display\">j=\\frac{cu}{2}\\int_0^1 z\\,dz=\\frac{cu}{4}.</span><p>Half the rays head out and their average projection factor is one half.</p>",
   "other": {
    "B": "<p>This incorrectly sends all radiation outward normal to the hole.</p>",
    "C": "<p>The dimensions are not power per area.</p>",
-   "D": "<p>This exceeds even the impossible all-normal outward estimate.</p>"
+   "D": "<p>Even a beam carrying the whole energy density straight out would yield only <span class=\"fl-inline\">cu</span>. The angular spread decreases this flux.</p>"
   }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Equal temperatures give equal opposing fluxes and zero net exchange.</p><p><b>Diagnostic reasoning.</b> Always distinguish gross emission from net exchange with radiating surroundings. For radiation, distinguish total energy, energy density, gross emission, and net flux before applying the fourth-power law. Set the two temperatures equal in a net-flux expression and require zero, then double one absolute temperature to test the fourth power.</p>",
+  "why": "<p>At <span class=\"fl-inline\">500\\,\\mathrm K</span> each black surface emits about <span class=\"fl-inline\">3.54\\times10^3\\,\\mathrm{W/m^2}</span>. In an enclosure at the same temperature the absorbed flux equals the emitted flux, so</p><span class=\"fl-display\">j_{\\rm net}=\\sigma(T_s^4-T_{\\rm env}^4)=0.</span><p>Thermal radiation continues to travel both ways.</p>",
   "other": {
    "A": "<p>This is the gross outward emission but ignores equal incoming radiation.</p>",
    "C": "<p>There is no net inward flux when both temperatures are equal.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-41": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Integration fixes the functional dependence but not the coefficient; quantum theory supplies it.</p><p><b>Diagnostic reasoning.</b> General laws often determine relations or scaling while microscopic constants set absolute magnitudes. For quantum-radiation items, separate the thermodynamic scaling exponent from the microscopic coefficient and dimensionless integral. Use dimensional analysis with <i>kT</i>, ℏ, and <i>c</i> to confirm the powers in the radiation prefactor before trusting arithmetic.</p>",
+  "why": "<p>Insert <span class=\"fl-inline\">U=u(T)V</span> and <span class=\"fl-inline\">P=u(T)/3</span> into the internal-energy identity. Rearranging gives</p><span class=\"fl-display\">T\\frac{du}{dT}=4u,\\qquad u=aT^4.</span><p>Every positive value of <span class=\"fl-inline\">a</span> solves that differential equation. Thus <span class=\"fl-inline\">\\sigma=ac/4</span> needs a measured normalization or an independent microscopic calculation.</p>",
   "other": {
    "A": "<p>The fourth-power scaling is a valid thermodynamic result.</p>",
    "B": "<p>Radiation carries both energy and momentum.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-42": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The change of variable isolates temperature dependence and leaves the number <i>π<sup>4</sup>/15</i>.</p><p><b>Diagnostic reasoning.</b> A dimensionless substitution reveals universal scaling and identifies the remaining pure number. For quantum-radiation items, separate the thermodynamic scaling exponent from the microscopic coefficient and dimensionless integral. Use dimensional analysis with <i>kT</i>, ℏ, and <i>c</i> to confirm the powers in the radiation prefactor before trusting arithmetic.</p>",
+  "why": "<p>The cubic frequency factor supplies three powers of temperature and the integration measure supplies one more,</p><span class=\"fl-display\">\\omega^3d\\omega=\\left(\\frac{k_BT}{\\hbar}\\right)^4 x^3dx.</span><p>The exponential becomes <span class=\"fl-inline\">e^x</span>. All temperature dependence has moved outside the remaining integral, whose value is</p><span class=\"fl-display\">\\int_0^\\infty\\frac{x^3}{e^x-1}\\,dx=\\frac{\\pi^4}{15}.</span>",
   "other": {
    "B": "<p>The Planck spectrum is intrinsically quantum.</p>",
    "C": "<p>Powers of <i>c</i> remain in the prefactor.</p>",
@@ -422,17 +422,17 @@ Feynman.add('1-45', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Substitution gives about <i>7.57×10<sup>−4</sup> J m<sup>−3</sup></i>.</p><p><b>Diagnostic reasoning.</b> Track <i>T<sup>4</sup>=10<sup>12</sup></i> and <i>c≈3×10<sup>8</sup></i> explicitly to control powers of ten. For quantum-radiation items, separate the thermodynamic scaling exponent from the microscopic coefficient and dimensionless integral. Use dimensional analysis with <i>kT</i>, ℏ, and <i>c</i> to confirm the powers in the radiation prefactor before trusting arithmetic.</p>",
+  "why": "<p>At <span class=\"fl-inline\">1000\\,\\mathrm K</span>, the fourth power of the temperature is <span class=\"fl-inline\">10^{12}\\,\\mathrm{K^4}</span>. The gross flux is then <span class=\"fl-inline\">\\sigma T^4=5.67\\times10^4\\,\\mathrm{W/m^2}</span>. Convert this flux to an energy density,</p><span class=\"fl-display\">u=\\frac{4\\sigma T^4}{c}</span><span class=\"fl-display\">\\simeq\\frac{4(5.67\\times10^4)}{2.998\\times10^8}\\,\\mathrm{J/m^3}</span><span class=\"fl-display\">\\simeq7.57\\times10^{-4}\\,\\mathrm{J/m^3}.</span>",
   "other": {
    "A": "<p>This misses the large speed-of-light denominator by many orders.</p>",
-   "B": "<p>This remains much too large for a 1000-kelvin cavity.</p>",
+   "B": "<p>Substituting this density into <span class=\"fl-inline\">cu/4</span> would give roughly <span class=\"fl-inline\">5.7\\times10^8\\,\\mathrm{W/m^2}</span>, ten thousand times the stated temperature's blackbody flux.</p>",
    "C": "<p>This effectively divides by too many powers of ten.</p>"
   }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Since <i>PV=U/3</i>, <i>H=U+U/3=4U/3</i>.</p><p><b>Diagnostic reasoning.</b> Use the photon-gas equation of state before applying the enthalpy definition. For quantum-radiation items, separate the thermodynamic scaling exponent from the microscopic coefficient and dimensionless integral. Use dimensional analysis with <i>kT</i>, ℏ, and <i>c</i> to confirm the powers in the radiation prefactor before trusting arithmetic.</p>",
+  "why": "<p>The pressure equals one third of the energy density. Multiply by volume to obtain <span class=\"fl-inline\">PV=uV/3=U/3</span>, then include the internal energy,</p><span class=\"fl-display\">H=U+PV=U+\\frac U3=\\frac43 U.</span><p>Each term has dimensions of energy.</p>",
   "other": {
    "A": "<p>This equals <i>PV</i>, not total enthalpy.</p>",
    "C": "<p>The pressure-volume contribution is only one third of <i>U</i>.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-45', 'answers', {
  "MCQ-45": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The Planck spectrum and mode counting determine the absolute coefficient.</p><p><b>Diagnostic reasoning.</b> Separate the exponent, fixed macroscopically, from the coefficient, fixed by quantum constants. For quantum-radiation items, separate the thermodynamic scaling exponent from the microscopic coefficient and dimensionless integral. Use dimensional analysis with <i>kT</i>, ℏ, and <i>c</i> to confirm the powers in the radiation prefactor before trusting arithmetic.</p>",
+  "why": "<p>Thermodynamics with <span class=\"fl-inline\">P=u/3</span> fixes the fourth power of temperature. Counting the electromagnetic modes and weighting them with the Planck distribution fixes the coefficient as well,</p><span class=\"fl-display\">\\sigma=\\frac{\\pi^2 k_B^4}{60\\hbar^3c^2}.</span><p>This predicts the absolute emitted power per area at a specified temperature.</p>",
   "other": {
    "A": "<p>Radiation pressure follows from electromagnetic momentum transfer.</p>",
    "B": "<p>Thermodynamics establishes the fourth-power increase.</p>",
