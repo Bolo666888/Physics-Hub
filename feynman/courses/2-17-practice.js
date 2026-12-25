@@ -625,19 +625,22 @@ Feynman.add('2-17', 'practice', {
    "id": "FRQ-04",
    "page": 17,
    "title": "Faraday disc or homopolar generator",
-   "prompt": "<p><b>(a) (3 points)</b> A conducting disc of radius <i>a</i> rotates with angular speed <i>ω</i> in uniform axial field <i>B</i>. Derive the center-to-rim emf by integrating magnetic force per charge.</p><p><b>(b) (3 points)</b> Determine which terminal is at higher potential for specified directions: <b><i>ω</i></b> and <b><i>B</i></b> both point upward.</p><p><b>(c) (3 points)</b> Explain why differentiating flux through one fixed spatial circuit outline can incorrectly predict zero, without rejecting Maxwell-Faraday law.</p><p><b>(d) (3 points)</b> With load resistance <i>R</i>, calculate current, electromagnetic braking torque magnitude, and verify power balance.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> A conducting disc of radius <i>a</i> rotates with angular speed <i>ω</i> in uniform axial field <i>B</i>. Derive the center-to-rim emf by integrating magnetic force per charge.</p><p><b>(b) (3 points)</b> Determine which terminal is at higher potential for specified directions: <b><i>ω</i></b> and <b><i>B</i></b> both point upward.</p><p><b>(c) (3 points)</b> Explain why differentiating flux through one fixed spatial circuit outline can incorrectly predict zero, without rejecting Maxwell-Faraday law.</p><p><b>(d) (3 points)</b> With load resistance <i>R</i>, calculate current, electromagnetic braking torque magnitude, and verify power balance.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Rocking contacts and an apparent flux exception",
-   "prompt": "<p><b>(a) (3 points)</b> Two conducting plates touch along moving contact points while rocking slightly in a steady uniform magnetic field. Explain how a drawn circuit area may change greatly even when material speeds are arbitrarily small.</p><p><b>(b) (3 points)</b> Use local force reasoning to predict the limiting emf as the rocking speed tends to zero.</p><p><b>(c) (3 points)</b> Identify exactly which hypothesis behind the moving-loop flux rule fails.</p><p><b>(d) (3 points)</b> Design an experiment that distinguishes an apparent area-rate prediction from the local Lorentz-force prediction.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> Two conducting plates touch along moving contact points while rocking slightly in a steady uniform magnetic field. Explain how a drawn circuit area may change greatly even when material speeds are arbitrarily small.</p><p><b>(b) (3 points)</b> Use local force reasoning to predict the limiting emf as the rocking speed tends to zero.</p><p><b>(c) (3 points)</b> Identify exactly which hypothesis behind the moving-loop flux rule fails.</p><p><b>(d) (3 points)</b> Design an experiment that distinguishes an apparent area-rate prediction from the local Lorentz-force prediction.</p>",
+   "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 18,
    "title": "Betatron field and the two-to-one condition",
-   "prompt": "<p><b>(a) (3 points)</b> For an electron on a circular orbit of radius <i>r</i>, derive the induced azimuthal electric field in terms of the average magnetic field within the orbit.</p><p><b>(b) (3 points)</b> Integrate the tangential equation of motion to relate momentum change to average-field change.</p><p><b>(c) (3 points)</b> Use magnetic bending to relate momentum to the local magnetic field at the orbit.</p><p><b>(d) (3 points)</b> Combine the results to derive the condition that maintains a fixed orbit radius, and explain physically why average and local fields play different roles.</p>"
+   "prompt": "<p><b>(a) (3 points)</b> For an electron on a circular orbit of radius <i>r</i>, derive the induced azimuthal electric field in terms of the average magnetic field within the orbit.</p><p><b>(b) (3 points)</b> Integrate the tangential equation of motion to relate momentum change to average-field change.</p><p><b>(c) (3 points)</b> Use magnetic bending to relate momentum to the local magnetic field at the orbit.</p><p><b>(d) (3 points)</b> Combine the results to derive the condition that maintains a fixed orbit radius, and explain physically why average and local fields play different roles.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
