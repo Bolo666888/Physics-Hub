@@ -322,91 +322,91 @@ Feynman.add('2-15', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Kinetic momentum is canonical momentum minus <i>q</i> <b><i>A</i></b>. The statement \"<i>H=(</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)+qφ</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>For a spinless particle the kinetic momentum is <span class=\"fl-inline\">\\boldsymbol\\pi=\\mathbf p-q\\mathbf A</span>. Write the kinetic energy as <span class=\"fl-inline\">\\boldsymbol\\pi^2/(2m)</span> and add the electric potential energy.</p><span class=\"fl-display\">H=\\frac{(\\mathbf p-q\\mathbf A)^2}{2m}+q\\phi.</span><p>In the quantum Hamiltonian <span class=\"fl-inline\">\\mathbf p=-i\\hbar\\nabla</span> acts on the factors to its right.</p>",
   "other": {
-   "B": "<p>The option states \"<i>H=q</i> <b><i>A</i></b> <i>·</i> <b><i>B</i></b>.\" It conflicts with this controlling result: Kinetic momentum is canonical momentum minus <i>q</i> <b><i>A</i></b>. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>H=</i> <b><i>p</i></b> <i><sup>2</sup>/(2m)-q</i> <b><i>B</i></b> for every particle.\" It conflicts with this controlling result: Kinetic momentum is canonical momentum minus <i>q</i> <b><i>A</i></b>. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<i>H=m</i> <b><i>A</i></b> <i><sup>2</sup>/q</i>.\" It conflicts with this controlling result: Kinetic momentum is canonical momentum minus <i>q</i> <b><i>A</i></b>. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>A dot product of vector potential with field leaves out the particle momentum and the scalar potential.</p>",
+   "C": "<p>The product <span class=\"fl-inline\">qB</span> has units of mass per time. Minimal coupling changes the momentum in the kinetic term.</p>",
+   "D": "<p>This expression fails the free-particle limit when the potentials vanish and is singular at zero charge.</p>"
   }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 24,
-  "why": "<p>The canonical phase-gradient momentum contains the vector-potential term. The statement \"<i>m</i> <b><i>v</i></b> <i>=</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Start from <span class=\"fl-inline\">L=mv^2/2+q\\mathbf A\\cdot\\mathbf v-q\\phi</span>. The derivative with respect to velocity gives</p><span class=\"fl-display\">\\mathbf p=\\frac{\\partial L}{\\partial\\mathbf v}=m\\mathbf v+q\\mathbf A.</span><p>Subtracting <span class=\"fl-inline\">q\\mathbf A</span> leaves the kinetic momentum. The sign of the particle's charge is already contained in <span class=\"fl-inline\">q</span>.</p>",
   "other": {
-   "A": "<p>The option states \"<i>m</i> <b><i>v</i></b> <i>=</i> <b><i>A</i></b> <i>-</i> <b><i>p</i></b>.\" It conflicts with this controlling result: The canonical phase-gradient momentum contains the vector-potential term. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"<i>m</i> <b><i>v</i></b> <i>=</i> <b><i>p</i></b> <i>+q</i> <b><i>B</i></b>.\" It conflicts with this controlling result: The canonical phase-gradient momentum contains the vector-potential term. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<i>m</i> <b><i>v</i></b> <i>=q</i> <b><i>p</i></b>.\" It conflicts with this controlling result: The canonical phase-gradient momentum contains the vector-potential term. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p><span class=\"fl-inline\">\\mathbf A</span> must be multiplied by charge before it can be combined with momentum. The subtraction is reversed as well.</p>",
+   "B": "<p>A magnetic field enters the Lorentz force. Multiplying by charge alone does not give momentum.</p>",
+   "D": "<p>A neutral free particle still has kinetic momentum equal to its canonical momentum. Multiplication by <span class=\"fl-inline\">q</span> would erase it.</p>"
   }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 25,
-  "why": "<p>The vector-potential line integral shifts quantum phase. The statement \"<i>(q/</i>ℏ<i>)∫</i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>The vector interaction contributes <span class=\"fl-inline\">q\\mathbf A\\cdot\\mathbf v</span> to the Lagrangian. Integrate in time and use <span class=\"fl-inline\">\\mathbf v\\,dt=d\\boldsymbol\\ell</span>. The action divided by <span class=\"fl-inline\">\\hbar</span> gives</p><span class=\"fl-display\">\\Delta\\varphi_A=\\frac q\\hbar\\int_C\\mathbf A\\cdot d\\boldsymbol\\ell.</span><p>For an open path this is one gauge-dependent contribution to a complete phase.</p>",
   "other": {
-   "A": "<p>The option states \"<i>(q/</i>ℏ<i>)∫</i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b>.\" It conflicts with this controlling result: The vector-potential line integral shifts quantum phase. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>q</i>ℏ<i>∫ A<sup>2</sup>dt</i>.\" It conflicts with this controlling result: The vector-potential line integral shifts quantum phase. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<i>∫</i> ∇ <i>·</i> <b><i>A</i></b> <i>dt</i> without constants.\" It conflicts with this controlling result: The vector-potential line integral shifts quantum phase. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>A line integral of <span class=\"fl-inline\">\\mathbf B</span> is a circulation of field. The magnetic flux relation uses the circulation of <span class=\"fl-inline\">\\mathbf A</span>.</p>",
+   "C": "<p>A squared potential would give the same integral for a reversed path at the same speed in a static field. The vector term changes sign.</p>",
+   "D": "<p>The divergence can vanish in Coulomb gauge even when two paths acquire different magnetic phases.</p>"
   }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Potential energy <i>qφ</i> contributes negative time phase divided by ℏ. The statement \"<i>-(q/</i>ℏ<i>)∫φ dt</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>The scalar potential contributes potential energy <span class=\"fl-inline\">q\\phi</span> and hence a term <span class=\"fl-inline\">-q\\phi</span> to the Lagrangian. In the phase <span class=\"fl-inline\">S/\\hbar</span> this gives</p><span class=\"fl-display\">\\Delta\\varphi_\\phi=-\\frac q\\hbar\\int\\phi(\\mathbf r(t),t)\\,dt.</span><p>A constant potential for duration <span class=\"fl-inline\">T</span> gives the phase <span class=\"fl-inline\">-q\\phi T/\\hbar</span>.</p>",
   "other": {
-   "A": "<p>The option states \"<i>∫φ<sup>2</sup>dt</i>.\" It conflicts with this controlling result: Potential energy <i>qφ</i> contributes negative time phase divided by ℏ. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>q∫φ d</i> <b><i>ℓ</i></b>.\" It conflicts with this controlling result: Potential energy <i>qφ</i> contributes negative time phase divided by ℏ. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"<i>(q/</i>ℏ<i>)∫φ dt</i>.\" It conflicts with this controlling result: Potential energy <i>qφ</i> contributes negative time phase divided by ℏ. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>The electric potential enters the action linearly. Squaring it also removes the effect of its sign.</p>",
+   "C": "<p>The scalar term accumulates with time spent at each potential. A stationary particle can acquire it while traversing no distance.</p>",
+   "D": "<p>A positive potential energy enters the Lagrangian with a minus sign. This choice would reverse the time phase.</p>"
   }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Closed potential circulation equals the enclosed flux. The statement \"<i>qΦ<sub>B</sub>/</i>ℏ\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Subtract the phase of path 2 from that of path 1 between the same endpoints. This joins path 1 to the reverse of path 2, forming an oriented loop <span class=\"fl-inline\">C</span>. For static flux, Stokes' theorem gives</p><span class=\"fl-display\">\\Delta\\varphi_A=\\frac q\\hbar\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell</span><span class=\"fl-display\">=\\frac{q\\Phi_B}{\\hbar}\\pmod{2\\pi}.</span><p>The flux sign uses the orientation of this loop.</p>",
   "other": {
-   "A": "<p>The option states \"<i>q/(</i>ℏ<i>Φ<sub>B</sub>)</i>.\" It conflicts with this controlling result: Closed potential circulation equals the enclosed flux. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>qB<sup>2</sup>/(2μ<sub>0</sub>)</i>.\" It conflicts with this controlling result: Closed potential circulation equals the enclosed flux. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"ℏ<i>Φ<sub>B</sub>/q</i>.\" It conflicts with this controlling result: Closed potential circulation equals the enclosed flux. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>The phase should approach zero with the flux. This reciprocal expression diverges there.</p>",
+   "C": "<p>A squared field loses the sign of the flux and gives a local expression instead of a loop contribution.</p>",
+   "D": "<p>The phase must be dimensionless. The product of charge and flux already has units of action, so divide it by <span class=\"fl-inline\">\\hbar</span>.</p>"
   }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Set <i>|q|ΔΦ/</i>ℏ<i>=2π</i>. The statement \"<i>h/|q|</i>\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>A complete fringe period requires a phase change of magnitude <span class=\"fl-inline\">2\\pi</span>. Set the magnetic phase change equal to that value.</p><span class=\"fl-display\">\\frac{|q|\\,|\\Delta\\Phi|}{\\hbar}=2\\pi,\\qquad</span><span class=\"fl-display\">|\\Delta\\Phi|=\\frac{2\\pi\\hbar}{|q|}=\\frac{h}{|q|}.</span><p>A doubly charged particle therefore has half the flux period of a singly charged particle.</p>",
   "other": {
-   "A": "<p>The option states \"<i>|q|/h</i>.\" It conflicts with this controlling result: Set <i>|q|ΔΦ/</i>ℏ<i>=2π</i>. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"<i>2π h|q|</i>.\" It conflicts with this controlling result: Set <i>|q|ΔΦ/</i>ℏ<i>=2π</i>. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"ℏ<i>/|q|</i>.\" It conflicts with this controlling result: Set <i>|q|ΔΦ/</i>ℏ<i>=2π</i>. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>This has units of inverse magnetic flux and gives the reciprocal of a period.</p>",
+   "C": "<p>A larger charge accumulates more phase per unit flux, so the required flux period decreases with charge magnitude.</p>",
+   "D": "<p>A change of <span class=\"fl-inline\">\\hbar/|q|</span> gives a phase shift of one radian. A complete period requires <span class=\"fl-inline\">2\\pi</span> radians.</p>"
   }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 27,
-  "why": "<p>The closed-loop phase is nonzero without classical force along either arm. The statement \"Particles travel where local <b><i>B</i></b> is negligible while their paths enclose inaccessible flux.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>In the magnetic Aharonov–Bohm arrangement the paths pass on opposite sides of a shielded flux region. Even with <span class=\"fl-inline\">\\mathbf B=0</span> on the paths, their closed vector-potential integral can equal a nonzero enclosed flux. Recombination converts the relative phase into a measurable fringe displacement for generic flux.</p>",
   "other": {
-   "A": "<p>The option states \"Phase depends on an absolute gauge value at one point..\" It conflicts with this controlling result: The closed-loop phase is nonzero without classical force along either arm. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"Particles pass through the strongest field..\" It conflicts with this controlling result: The closed-loop phase is nonzero without classical force along either arm. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"Coherent interference is unnecessary..\" It conflicts with this controlling result: The closed-loop phase is nonzero without classical force along either arm. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>An absolute point value of <span class=\"fl-inline\">\\mathbf A</span> can be changed by a gauge transformation with no change in the interference pattern.</p>",
+   "B": "<p>The field can be confined to the region inaccessible to both paths, avoiding ordinary magnetic deflection along them.</p>",
+   "D": "<p>Coherent amplitudes supply the interference term. Adding incoherent probabilities loses sensitivity to their relative phase.</p>"
   }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 28,
-  "why": "<p>The phase is odd under flux reversal. The statement \"The flux and phase shift reverse sign.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>Compare two static settings after transients have died away. For a linear solenoid, reversing the current changes <span class=\"fl-inline\">\\Phi_B</span> to <span class=\"fl-inline\">-\\Phi_B</span>. With charge and path orientation fixed,</p><span class=\"fl-display\">\\Delta\\varphi_A(-\\Phi_B)=-\\Delta\\varphi_A(\\Phi_B).</span><p>The signed shift reverses. Periodicity can make the two observed patterns coincide at special fluxes.</p>",
   "other": {
-   "A": "<p>The option states \"The electron charge reverses..\" It conflicts with this controlling result: The phase is odd under flux reversal. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "B": "<p>The option states \"The pattern cannot change..\" It conflicts with this controlling result: The phase is odd under flux reversal. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"The phase magnitude becomes zero..\" It conflicts with this controlling result: The phase is odd under flux reversal. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "A": "<p>An electron retains charge <span class=\"fl-inline\">-e</span> when an external current is reversed.</p>",
+   "B": "<p>At general flux the fringe position changes. A coincident pattern is possible for special phase differences modulo <span class=\"fl-inline\">2\\pi</span>.</p>",
+   "D": "<p>The new flux has the same magnitude as before. Reversal alone does not remove the phase contribution.</p>"
   }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 28,
-  "why": "<p>The state transformation compensates the potential transformation. The statement \"Its phase changes so gauge-covariant probabilities and currents remain invariant.\" matches the requested object, sign, controlled variables, and physical regime.</p>",
+  "why": "<p>For <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\chi</span> and <span class=\"fl-inline\">\\phi'=\\phi-\\partial_t\\chi</span>, multiply the state by a phase,</p><span class=\"fl-display\">\\psi'=e^{iq\\chi/\\hbar}\\psi.</span><p>The modulus is unchanged. Differentiating the phase produces a term <span class=\"fl-inline\">q\\nabla\\chi</span> that cancels the extra potential in <span class=\"fl-inline\">-i\\hbar\\nabla-q\\mathbf A'</span>. The probability current is therefore unchanged too.</p>",
   "other": {
-   "B": "<p>The option states \"Its mass changes..\" It conflicts with this controlling result: The state transformation compensates the potential transformation. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "C": "<p>The option states \"Its probability becomes gauge-dependent..\" It conflicts with this controlling result: The state transformation compensates the potential transformation. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>",
-   "D": "<p>The option states \"It must vanish everywhere..\" It conflicts with this controlling result: The state transformation compensates the potential transformation. It therefore changes a vector direction, derivative, numerical factor, dimensional dependence, energy boundary, gauge status, or static-versus-dynamic condition required by the stem.</p>"
+   "B": "<p>A change of potentials representing the same fields leaves the particle mass unchanged.</p>",
+   "C": "<p>The phase multiplier has unit magnitude, which preserves <span class=\"fl-inline\">|\\psi|^2</span> at every point.</p>",
+   "D": "<p>Phase multiplication is invertible. It preserves the original nodes without creating a zero state.</p>"
   }
  },
  "MCQ-42": {

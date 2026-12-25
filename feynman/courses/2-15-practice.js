@@ -387,68 +387,74 @@ Feynman.add('2-15', 'practice', {
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>Which nonrelativistic Hamiltonian shows minimal electromagnetic coupling?</p>",
+   "prompt": "<p>Which nonrelativistic Hamiltonian describes minimal electromagnetic coupling for a spinless particle of signed charge <span class=\"fl-inline\">q</span> and canonical momentum <span class=\"fl-inline\">\\mathbf p</span>?</p>",
    "choices": [
-    "<i>H=(</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b> <i>)<sup>2</sup>/(2m)+qφ</i>",
-    "<i>H=q</i> <b><i>A</i></b> <i>·</i> <b><i>B</i></b>",
-    "<i>H=</i> <b><i>p</i></b> <i><sup>2</sup>/(2m)-q</i> <b><i>B</i></b> for every particle",
-    "<i>H=m</i> <b><i>A</i></b> <i><sup>2</sup>/q</i>"
-   ]
+    "<span class=\"fl-inline\">H=(\\mathbf p-q\\mathbf A)^2/(2m)+q\\phi</span>",
+    "<span class=\"fl-inline\">H=q\\mathbf A\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">H=\\mathbf p^2/(2m)-qB</span>",
+    "<span class=\"fl-inline\">H=mA^2/q</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>How are canonical and kinetic momentum related in the stated convention?</p>",
+   "prompt": "<p>With interaction Lagrangian <span class=\"fl-inline\">q\\mathbf A\\cdot\\mathbf v-q\\phi</span>, how are canonical momentum <span class=\"fl-inline\">\\mathbf p</span> and kinetic momentum related?</p>",
    "choices": [
-    "<i>m</i> <b><i>v</i></b> <i>=</i> <b><i>A</i></b> <i>-</i> <b><i>p</i></b>",
-    "<i>m</i> <b><i>v</i></b> <i>=</i> <b><i>p</i></b> <i>+q</i> <b><i>B</i></b>",
-    "<i>m</i> <b><i>v</i></b> <i>=</i> <b><i>p</i></b> <i>-q</i> <b><i>A</i></b>",
-    "<i>m</i> <b><i>v</i></b> <i>=q</i> <b><i>p</i></b>"
-   ]
+    "<span class=\"fl-inline\">m\\mathbf v=\\mathbf A-\\mathbf p</span>",
+    "<span class=\"fl-inline\">m\\mathbf v=\\mathbf p+q\\mathbf B</span>",
+    "<span class=\"fl-inline\">m\\mathbf v=\\mathbf p-q\\mathbf A</span>",
+    "<span class=\"fl-inline\">m\\mathbf v=q\\mathbf p</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>What magnetic phase contribution is accumulated along a path?</p>",
+   "prompt": "<p>In the phase convention <span class=\"fl-inline\">e^{iS/\\hbar}</span>, which term comes from the vector potential along a path <span class=\"fl-inline\">C</span>?</p>",
    "choices": [
-    "<i>(q/</i>ℏ<i>)∫</i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b>",
-    "<i>(q/</i>ℏ<i>)∫</i> <b><i>A</i></b> <i>· d</i> <b><i>ℓ</i></b>",
-    "<i>q</i>ℏ<i>∫ A<sup>2</sup>dt</i>",
-    "<i>∫</i> ∇ <i>·</i> <b><i>A</i></b> <i>dt</i> without constants"
-   ]
+    "<span class=\"fl-inline\">(q/\\hbar)\\int_C\\mathbf B\\cdot d\\boldsymbol\\ell</span>",
+    "<span class=\"fl-inline\">(q/\\hbar)\\int_C\\mathbf A\\cdot d\\boldsymbol\\ell</span>",
+    "<span class=\"fl-inline\">q\\hbar\\int A^2\\,dt</span>",
+    "<span class=\"fl-inline\">\\int\\nabla\\cdot\\mathbf A\\,dt</span> without constants"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>What is the scalar-potential phase contribution in the same convention?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">L=mv^2/2+q\\mathbf A\\cdot\\mathbf v-q\\phi</span> and amplitude phase <span class=\"fl-inline\">S/\\hbar</span>, what is the scalar-potential contribution?</p>",
    "choices": [
-    "<i>∫φ<sup>2</sup>dt</i>",
-    "<i>-(q/</i>ℏ<i>)∫φ dt</i>",
-    "<i>q∫φ d</i> <b><i>ℓ</i></b>",
-    "<i>(q/</i>ℏ<i>)∫φ dt</i>"
-   ]
+    "<span class=\"fl-inline\">\\int\\phi^2\\,dt</span>",
+    "<span class=\"fl-inline\">-(q/\\hbar)\\int\\phi\\,dt</span>",
+    "<span class=\"fl-inline\">q\\int\\phi\\,d\\ell</span>",
+    "<span class=\"fl-inline\">(q/\\hbar)\\int\\phi\\,dt</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>What extra relative phase arises for two paths enclosing magnetic flux <i>Φ<sub>B</sub></i>?</p>",
+   "prompt": "<p>Two coherent paths enclose a static signed flux <span class=\"fl-inline\">\\Phi_B</span>, oriented by traversing the first path and returning along the second. What extra magnetic phase does the first acquire relative to the second?</p>",
    "choices": [
-    "<i>q/(</i>ℏ<i>Φ<sub>B</sub>)</i>",
-    "<i>qΦ<sub>B</sub>/</i>ℏ",
-    "<i>qB<sup>2</sup>/(2μ<sub>0</sub>)</i>",
-    "ℏ<i>Φ<sub>B</sub>/q</i>"
-   ]
+    "<span class=\"fl-inline\">q/(\\hbar\\Phi_B)</span>",
+    "<span class=\"fl-inline\">q\\Phi_B/\\hbar</span>",
+    "<span class=\"fl-inline\">qB^2/(2\\mu_0)</span>",
+    "<span class=\"fl-inline\">\\hbar\\Phi_B/q</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>What flux change produces a <i>2π</i> phase period for charge magnitude <i>|q|</i>?</p>",
+   "prompt": "<p>What is the smallest positive flux change that produces a full <span class=\"fl-inline\">2\\pi</span> phase period for a nonzero charge of magnitude <span class=\"fl-inline\">|q|</span>?</p>",
    "choices": [
-    "<i>|q|/h</i>",
-    "<i>h/|q|</i>",
-    "<i>2π h|q|</i>",
-    "ℏ<i>/|q|</i>"
-   ]
+    "<span class=\"fl-inline\">|q|/h</span>",
+    "<span class=\"fl-inline\">h/|q|</span>",
+    "<span class=\"fl-inline\">2\\pi h|q|</span>",
+    "<span class=\"fl-inline\">\\hbar/|q|</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-39",
@@ -459,29 +465,32 @@ Feynman.add('2-15', 'practice', {
     "Particles pass through the strongest field.",
     "Particles travel where local <b><i>B</i></b> is negligible while their paths enclose inaccessible flux.",
     "Coherent interference is unnecessary."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>If solenoid current reverses in an Aharonov-Bohm experiment, what happens ideally?</p>",
+   "prompt": "<p>In an ideal magnetic Aharonov–Bohm experiment, compare steady settings with equal and opposite solenoid currents. What happens to the signed magnetic contribution to the phase?</p>",
    "choices": [
     "The electron charge reverses.",
     "The pattern cannot change.",
     "The flux and phase shift reverse sign.",
     "The phase magnitude becomes zero."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 14,
    "prompt": "<p>How does a wavefunction participate in a gauge transformation?</p>",
    "choices": [
-    "Its phase changes so gauge-covariant probabilities and currents remain invariant.",
+    "Its phase changes so the probability density and physical current remain invariant.",
     "Its mass changes.",
     "Its probability becomes gauge-dependent.",
     "It must vanish everywhere."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-42",
