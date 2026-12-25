@@ -315,68 +315,74 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Which statement about media is safest?</p>",
+   "prompt": "<p>How should electromagnetic energy conservation be applied to a medium with a frequency-dependent response?</p>",
    "choices": [
     "The vacuum formula always includes every material degree of freedom.",
     "Polarization has no energy.",
     "Poynting theorem never applies to media.",
     "Field-matter energy splitting can depend on constitutive convention and material dynamics."
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>Why are <i>u</i> and <b><i>S</i></b> not uniquely fixed by the balance equation alone?</p>",
+   "prompt": "<p>Why does the energy-balance equation alone leave freedom in the choice of density <span class=\"fl-inline\">u</span> and flux <span class=\"fl-inline\">\\mathbf S</span>?</p>",
    "choices": [
     "Fields have no energy.",
     "Linked divergence and time-derivative additions can cancel.",
     "Every arbitrary function is allowed independently.",
     "Energy conservation is false."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 11,
-   "prompt": "<p>Which linked redistribution preserves the balance?</p>",
+   "prompt": "<p>For a smooth auxiliary vector <span class=\"fl-inline\">\\mathbf C</span>, which linked change preserves the same local source term in the energy balance?</p>",
    "choices": [
-    "<i>u'=u+</i> ∇ <i>·</i> <b><i>C</i></b> <i>,</i> <b><i>S</i></b> <i>'=</i> <b><i>S</i></b> <i>-∂<sub>t</sub></i> <b><i>C</i></b>",
-    "<i>u'=u+</i> <b><i>C</i></b> <i>,</i> <b><i>S</i></b> <i>'=</i> <b><i>S</i></b>",
-    "<i>u'=u+∂<sub>t</sub></i> <b><i>C</i></b> <i>,</i> <b><i>S</i></b> <i>'=</i> <b><i>S</i></b> <i>+</i> ∇ <i>·</i> <b><i>C</i></b>",
-    "<i>u'=0,</i> <b><i>S</i></b> <i>'=0</i> always"
-   ]
+    "<span class=\"fl-inline\">u'=u+\\nabla\\cdot\\mathbf C</span>, <span class=\"fl-inline\">\\mathbf S'=\\mathbf S-\\partial_t\\mathbf C</span>",
+    "<span class=\"fl-inline\">u'=u+\\mathbf C</span>, <span class=\"fl-inline\">\\mathbf S'=\\mathbf S</span>",
+    "<span class=\"fl-inline\">u'=u+\\partial_t\\mathbf C</span>, <span class=\"fl-inline\">\\mathbf S'=\\mathbf S+\\nabla\\cdot\\mathbf C</span>",
+    "<span class=\"fl-inline\">u'=0</span>, <span class=\"fl-inline\">\\mathbf S'=\\mathbf0</span> for all fields"
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>When does the integrated energy remain unchanged under the redistribution?</p>",
+   "prompt": "<p>Under <span class=\"fl-inline\">u'=u+\\nabla\\cdot\\mathbf C</span>, when are the two volume integrals of density equal without a separate surface correction?</p>",
    "choices": [
-    "For every <b><i>C</i></b> with no boundary consideration.",
+    "For every <span class=\"fl-inline\">\\mathbf C</span>, regardless of boundary values.",
     "Only when fields vanish everywhere.",
     "Never.",
-    "When the added boundary term vanishes or is consistently included."
-   ]
+    "When <span class=\"fl-inline\">\\oint_{\\partial V}\\mathbf C\\cdot d\\mathbf a=0</span>."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>Why is the standard density widely used?</p>",
+   "prompt": "<p>What makes the standard vacuum energy density <span class=\"fl-inline\">u=\\epsilon_0E^2/2+B^2/(2\\mu_0)</span> useful?</p>",
    "choices": [
     "It is the only algebraic pair imaginable.",
-    "It is simple, local in the fields, positive, and dynamically successful.",
+    "It is local in the fields, nonnegative and gives the observed energy balance with the Poynting flux.",
     "It makes Poynting vector always zero.",
     "It depends on an arbitrary gauge potential."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>What is true of <i>U=½∫ρφ dV</i> in electrostatics?</p>",
+   "prompt": "<p>For smooth electrostatic sources, what can be said about <span class=\"fl-inline\">U_s=\\frac12\\int_V\\rho\\phi\\,dV</span>?</p>",
    "choices": [
     "It requires a magnetic field.",
     "It is always zero.",
-    "Under suitable boundaries it equals <i>(ε<sub>0</sub>)/(2)∫ E<sup>2</sup>dV</i>.",
-    "It proves <i>ρφ/2</i> is the unique dynamic local density."
-   ]
+    "It equals <span class=\"fl-inline\">\\frac{\\epsilon_0}{2}\\int_V E^2\\,dV</span> if the appropriate surface term vanishes.",
+    "It proves <span class=\"fl-inline\">\\rho\\phi/2</span> is the unique local density in time-dependent fields."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
@@ -386,19 +392,21 @@ Feynman.add('2-27', 'practice', {
     "No, because gauge freedom is physically observable.",
     "Yes, and both change measured work.",
     "Yes, because energy density is a potential.",
-    "No; the standard density and flux are already gauge invariant."
-   ]
+    "No. Gauge transformations already preserve the standard density and flux separately."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 12,
-   "prompt": "<p>For a vacuum plane wave, what is the relation between field magnitudes?</p>",
+   "prompt": "<p>What is the SI relation between the electric and magnetic field magnitudes in one traveling vacuum plane wave?</p>",
    "choices": [
-    "<i>E=cB</i>",
-    "<i>E=B</i> in SI",
-    "<i>E=B/c</i>",
-    "<i>E=0</i> whenever <i>B≠0</i>"
-   ]
+    "<span class=\"fl-inline\">E=cB</span>",
+    "<span class=\"fl-inline\">E=B</span>",
+    "<span class=\"fl-inline\">E=B/c</span>",
+    "<span class=\"fl-inline\">E=0</span> whenever <span class=\"fl-inline\">B\\ne0</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-35",

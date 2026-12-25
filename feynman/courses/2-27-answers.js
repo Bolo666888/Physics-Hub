@@ -262,27 +262,27 @@ Feynman.add('2-27', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Vacuum formulas alone may not include dispersive stored energy.</p><p><b>Reasoning path.</b> State the subsystem convention. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Consider a dispersive dielectric. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>In a dispersive dielectric the polarization depends on earlier fields. Bound charges can keep moving and storing energy after the applied field changes. A complete balance must include that response through material work or an appropriate storage term, with no double counting.</p>",
   "other": {
-   "A": "<p>It does not.</p>",
+   "A": "<p>The vacuum terms count the microscopic field energy. A macroscopic model must also account for energy stored and dissipated in the responding material.</p>",
    "B": "<p>Material response can store and dissipate energy.</p>",
-   "C": "<p>A total balance still exists with appropriate terms.</p>"
+   "C": "<p>Including the work on polarization currents allows a conservation equation in a medium. The division into stored and dissipated energy depends on the material model.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The equation constrains only their combined accumulation-divergence.</p><p><b>Reasoning path.</b> Look for a mathematical null pair. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Construct one with vector <b><i>C</i></b>. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>The balance constrains the combination <span class=\"fl-inline\">\\partial_t u+\\nabla\\cdot\\mathbf S</span>. Given a smooth <span class=\"fl-inline\">\\mathbf C</span> with appropriate units, take</p><span class=\"fl-display\">\\Delta u=\\nabla\\cdot\\mathbf C,\\qquad \\Delta\\mathbf S=-\\partial_t\\mathbf C.</span><p>Their net contribution vanishes because the time derivative commutes with the divergence. A finite region may also need a boundary correction.</p>",
   "other": {
    "A": "<p>They have measurable energy transfers.</p>",
-   "C": "<p>The changes must be linked and preserve boundaries.</p>",
+   "C": "<p>An arbitrary change to either term can spoil the balance. Their changes must satisfy a homogeneous conservation equation.</p>",
    "D": "<p>The total balance remains exact.</p>"
   }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Commuting derivatives make the added terms cancel.</p><p><b>Reasoning path.</b> Differentiate and take divergence. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Integrate the density change over a volume. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Substituting the paired changes adds <span class=\"fl-inline\">\\partial_t(\\nabla\\cdot\\mathbf C)-\\nabla\\cdot(\\partial_t\\mathbf C)=0</span>. Integrating the change in density shows where the energy assignment can differ in a finite volume.</p><span class=\"fl-display\">U'_V-U_V=\\oint_{\\partial V}\\mathbf C\\cdot d\\mathbf a</span>",
   "other": {
    "B": "<p>A vector cannot be added to scalar density.</p>",
    "C": "<p>Types and derivatives are mismatched.</p>",
@@ -292,27 +292,27 @@ Feynman.add('2-27', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The divergence addition becomes a surface integral.</p><p><b>Reasoning path.</b> Apply the divergence theorem. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Choose a localized <b><i>C</i></b>. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>The divergence theorem turns the density change into the outward flux of <span class=\"fl-inline\">\\mathbf C</span>. If <span class=\"fl-inline\">\\mathbf C</span> is smooth and supported strictly inside the region, every boundary value is zero. The total then agrees even though the density can change inside.</p>",
   "other": {
    "A": "<p>A nonzero surface term changes the finite-volume assignment.</p>",
-   "B": "<p>Weaker boundary conditions suffice.</p>",
+   "B": "<p>The electromagnetic fields may stay nonzero. Only the net outward integral of the auxiliary vector has to vanish.</p>",
    "C": "<p>Localized redistributions can preserve total energy.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 17,
-  "why": "<p>These properties make it the natural conventional choice.</p><p><b>Reasoning path.</b> Distinguish usefulness from uniqueness proof. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> List stable measurable predictions. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>The usual vacuum density is a sum of nonnegative local squares, and its accompanying flux gives a direct balance with the measured power <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span>. Together they predict results such as the energy delivered to a resistor and the energy transported by a pulse.</p>",
   "other": {
    "A": "<p>Alternative derivative-based pairs exist.</p>",
-   "C": "<p>The flux is often nonzero.</p>",
+   "C": "<p>A traveling plane wave stores energy and transports it. Its Poynting vector has magnitude <span class=\"fl-inline\">cu</span>.</p>",
    "D": "<p>It is built from gauge-invariant fields.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Field equations and integration by parts relate the totals.</p><p><b>Reasoning path.</b> Separate total integral from local density. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Identify the boundary term. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\rho=\\epsilon_0\\nabla\\cdot\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span> to expand <span class=\"fl-inline\">\\nabla\\cdot(\\phi\\mathbf E)</span>. Integration by parts gives the difference of the two energy expressions as</p><span class=\"fl-display\">U_s-U_f=\\frac{\\epsilon_0}{2}\\oint\\phi\\mathbf E\\cdot d\\mathbf a .</span><p>The totals agree if this term vanishes. The local densities can still differ.</p>",
   "other": {
    "A": "<p>It is an electrostatic identity.</p>",
    "B": "<p>Electrostatic systems can store energy.</p>",
@@ -322,7 +322,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The two freedoms concern different mathematical representations.</p><p><b>Reasoning path.</b> Name what each freedom transforms. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Give one gauge-invariant observable. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>A gauge transformation preserves the electric and magnetic fields. In particular it preserves the measured force <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span> and the standard field-based energy density and flux. An energy redistribution can change the assigned density and flux together while preserving their balance.</p>",
   "other": {
    "A": "<p>Gauge transformations do not change fields.</p>",
    "B": "<p>Admissible changes preserve measured transfers.</p>",
@@ -332,7 +332,7 @@ Feynman.add('2-27', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Maxwell's equations give this wave relation.</p><p><b>Reasoning path.</b> Use wave impedance and units. Declare the field-only or matter-plus-field subsystem, draw the full boundary with outward normal, and assign signs to accumulation, outward flux, and material work before calculating. Then check units and compare differential and integral balances.</p><p><b>Transfer check.</b> Insert it into energy density. Reverse one field, current, or normal and predict which vector direction and signed term changes. If momentum is involved, include density change and tensorial stress flux rather than checking particle forces alone.</p>",
+  "why": "<p>For a traveling vacuum wave, <span class=\"fl-inline\">\\mathbf B=\\hat{\\mathbf k}\\times\\mathbf E/c</span> with the electric field transverse to propagation. Thus <span class=\"fl-inline\">B=E/c</span>, making the two energy contributions equal.</p><span class=\"fl-display\">u=\\frac{\\epsilon_0E^2}{2}+\\frac{E^2}{2\\mu_0 c^2}=\\epsilon_0E^2</span><p>Using the electric energy alone would underestimate the total by a factor of two.</p>",
   "other": {
    "B": "<p>The fields have different units.</p>",
    "C": "<p>The SI factor is inverted.</p>",
