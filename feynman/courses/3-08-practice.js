@@ -639,25 +639,29 @@ Feynman.add('3-08', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Composite basis and entanglement",
-   "prompt": "<p>Two two-state systems have joint amplitudes <i>C<sub>ij</sub></i>.</p><p><b>(a) (3 points)</b> List the four tensor-product basis kets and state the coefficient-matrix condition for a product state.</p><p><b>(b) (3 points)</b> Write the joint coefficient matrix and test whether it factors into subsystem columns.</p><p><b>(c) (3 points)</b> Apply the factorization test to a Bell coefficient matrix and explain why no independent subsystem kets exist.</p><p><b>(d) (3 points)</b> Rotate the measurement basis of subsystem <i>A</i> and derive the conditional states and probabilities of subsystem <i>B</i>.</p>"
+   "prompt": "<p>Two two-state systems have joint amplitudes <i>C<sub>ij</sub></i>.</p><p><b>(a) (3 points)</b> List the four tensor-product basis kets and state the coefficient-matrix condition for a product state.</p><p><b>(b) (3 points)</b> Write the joint coefficient matrix and test whether it factors into subsystem columns.</p><p><b>(c) (3 points)</b> Apply the factorization test to a Bell coefficient matrix and explain why no independent subsystem kets exist.</p><p><b>(d) (3 points)</b> Rotate the measurement basis of subsystem <i>A</i> and derive the conditional states and probabilities of subsystem <i>B</i>.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Choosing the model space",
-   "prompt": "<p>A low-energy molecular experiment is proposed with a two-level description.</p><p><b>(a) (3 points)</b> Name the two retained molecular levels, the omitted rotational and vibrational sectors, the energy cutoff, and the measured observables.</p><p><b>(b) (3 points)</b> Construct the projection onto the proposed subspace and identify measurable leakage.</p><p><b>(c) (3 points)</b> Give two empirical tests of the two-level truncation: retained-subspace normalization and spectral convergence or unexplained lines.</p><p><b>(d) (3 points)</b> Raise the drive near one named omitted level and predict leakage, lost retained-space normalization, and the required basis enlargement.</p>"
+   "prompt": "<p>A low-energy molecular experiment is proposed with a two-level description.</p><p><b>(a) (3 points)</b> Name the two retained molecular levels, the omitted rotational and vibrational sectors, the energy cutoff, and the measured observables.</p><p><b>(b) (3 points)</b> Construct the projection onto the proposed subspace and identify measurable leakage.</p><p><b>(c) (3 points)</b> Give two empirical tests of the two-level truncation: retained-subspace normalization and spectral convergence or unexplained lines.</p><p><b>(d) (3 points)</b> Raise the drive near one named omitted level and predict leakage, lost retained-space normalization, and the required basis enlargement.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-08",
    "page": 16,
    "title": "Propagator composition",
-   "prompt": "<p>A system evolves from <i>t<sub>1</sub></i> to <i>t<sub>3</sub></i> through an unrecorded basis at <i>t<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Define <i>U<sub>ij</sub>(t<sub>b</sub>,t<sub>a</sub>)</i>, all three time-labelled bases, and why no record distinguishes the <i>t<sub>2</sub></i> alternatives.</p><p><b>(b) (3 points)</b> Insert a complete intermediate basis and derive the ordered matrix product.</p><p><b>(c) (3 points)</b> Explain why the intermediate sum is coherent, verify chronological matrix order, and check the equal-time identity limit.</p><p><b>(d) (3 points)</b> Store an orthogonal record of <i>k</i> and replace the coherent endpoint amplitude with the appropriate conditional or incoherent statistics.</p>"
+   "prompt": "<p>A system evolves from <i>t<sub>1</sub></i> to <i>t<sub>3</sub></i> through an unrecorded basis at <i>t<sub>2</sub></i>.</p><p><b>(a) (3 points)</b> Define <i>U<sub>ij</sub>(t<sub>b</sub>,t<sub>a</sub>)</i>, all three time-labelled bases, and why no record distinguishes the <i>t<sub>2</sub></i> alternatives.</p><p><b>(b) (3 points)</b> Insert a complete intermediate basis and derive the ordered matrix product.</p><p><b>(c) (3 points)</b> Explain why the intermediate sum is coherent, verify chronological matrix order, and check the equal-time identity limit.</p><p><b>(d) (3 points)</b> Store an orthogonal record of <i>k</i> and replace the coherent endpoint amplitude with the appropriate conditional or incoherent statistics.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Unitarity from probability conservation",
-   "prompt": "<p>A linear closed-system propagator must preserve the norm of every initial ket.</p><p><b>(a) (3 points)</b> State linearity, closed-system scope, and norm preservation for every input ket rather than one test state.</p><p><b>(b) (3 points)</b> Use norm preservation for every input state to prove <i>U</i><sup>†</sup> <i>U=I</i>.</p><p><b>(c) (3 points)</b> Derive preservation of inner products and explain how basis populations may change while their sum remains one.</p><p><b>(d) (3 points)</b> Postselect one outcome and explain where the missing norm resides in the full measurement description.</p>"
+   "prompt": "<p>A linear closed-system propagator must preserve the norm of every initial ket.</p><p><b>(a) (3 points)</b> State linearity, closed-system scope, and norm preservation for every input ket rather than one test state.</p><p><b>(b) (3 points)</b> Use norm preservation for every input state to prove <i>U</i><sup>†</sup> <i>U=I</i>.</p><p><b>(c) (3 points)</b> Derive preservation of inner products and explain how basis populations may change while their sum remains one.</p><p><b>(d) (3 points)</b> Postselect one outcome and explain where the missing norm resides in the full measurement description.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-10",
