@@ -620,13 +620,15 @@ Feynman.add('3-08', 'practice', {
    "id": "FRQ-10",
    "page": 16,
    "title": "Short-time Hamiltonian",
-   "prompt": "<p>A differentiable propagator is known over a very small interval.</p><p><b>(a) (3 points)</b> Define <i>Δ t</i>, the identity limit of <i>U</i>, the generator <i>H</i>, and the units of each <i>H<sub>ij</sub></i>.</p><p><b>(b) (3 points)</b> Take the difference quotient of the short-time propagator and derive the component equation.</p><p><b>(c) (3 points)</b> Interpret a diagonal and an off-diagonal <i>H<sub>ij</sub></i>, and verify the dimensions and zero-time limit of the component equation.</p><p><b>(d) (3 points)</b> Let <i>H(t<sub>1</sub>)</i> and <i>H(t<sub>2</sub>)</i> fail to commute and explain why chronological short-step products are required.</p>"
+   "prompt": "<p>A differentiable propagator is known over a very small interval.</p><p><b>(a) (3 points)</b> Define <i>Δ t</i>, the identity limit of <i>U</i>, the generator <i>H</i>, and the units of each <i>H<sub>ij</sub></i>.</p><p><b>(b) (3 points)</b> Take the difference quotient of the short-time propagator and derive the component equation.</p><p><b>(c) (3 points)</b> Interpret a diagonal and an off-diagonal <i>H<sub>ij</sub></i>, and verify the dimensions and zero-time limit of the component equation.</p><p><b>(d) (3 points)</b> Let <i>H(t<sub>1</sub>)</i> and <i>H(t<sub>2</sub>)</i> fail to commute and explain why chronological short-step products are required.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 16,
    "title": "Hermiticity derivation",
-   "prompt": "<p>The component equation is <i>i</i>ℏ<i>(d(C)/dt)=HC</i> for an isolated finite system.</p><p><b>(a) (3 points)</b> Write total probability <i>C</i><sup>†</sup> <i>C</i> and impose its time derivative as zero for every component column.</p><p><b>(b) (3 points)</b> Differentiate total norm and require cancellation for arbitrary component columns.</p><p><b>(c) (3 points)</b> Infer the constraints on diagonal and off-diagonal entries and connect Hermiticity to real energy eigenvalues.</p><p><b>(d) (3 points)</b> Give one level a negative imaginary energy, derive its norm decay, and identify the omitted decay-product channel.</p>"
+   "prompt": "<p>In a fixed orthonormal basis a finite isolated system satisfies <span class=\"fl-inline\">i\\hbar\\dot C=HC</span>.</p><p><b>(a) (3 points)</b> Write the total probability and impose its conservation for all initial columns.</p><p><b>(b) (3 points)</b> Differentiate the norm and derive the Hermiticity condition using arbitrary superpositions.</p><p><b>(c) (3 points)</b> State the diagonal and off-diagonal constraints and prove the energy eigenvalues are real.</p><p><b>(d) (3 points)</b> Assign an effective level energy <span class=\"fl-inline\">E_0-i\\Gamma/2</span> with <span class=\"fl-inline\">\\Gamma&gt;0</span>. Derive its norm decay and identify what an enlarged model must include.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-12",
