@@ -225,7 +225,8 @@ Feynman.add('1-52', 'practice', {
     "must equal the original profile point by point",
     "cannot satisfy the same law",
     "proves the diffusion constant changes sign"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-20",
@@ -236,29 +237,32 @@ Feynman.add('1-52', 'practice', {
     "the molecule is identical to its mirror by rotation",
     "absolute handedness follows without any convention",
     "a chiral state or sample, not necessarily parity violation of electromagnetism"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-21",
    "page": 8,
    "prompt": "<p>Under full inversion, an ordinary polar vector such as position transforms as</p>",
    "choices": [
-    "<b><i>r</i></b> <i>maps to</i> <b><i>r</i></b>",
-    "<b><i>r</i></b> <i>maps to i</i> <b><i>r</i></b>",
-    "<b><i>r</i></b> <i>maps to |</i> <b><i>r</i></b> <i>|</i>",
-    "<b><i>r</i></b> <i>maps to -</i> <b><i>r</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf r\\mapsto\\mathbf r</span>",
+    "<span class=\"fl-inline\">\\mathbf r\\mapsto i\\mathbf r</span>",
+    "<span class=\"fl-inline\">\\mathbf r\\mapsto|\\mathbf r|</span>",
+    "<span class=\"fl-inline\">\\mathbf r\\mapsto-\\mathbf r</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Under full inversion, angular momentum <b><i>L</i></b> <i>=</i> <b><i>r</i></b> <i>×</i> <b><i>p</i></b> transforms as</p>",
+   "prompt": "<p>Under full spatial inversion, how does orbital angular momentum <span class=\"fl-inline\">\\mathbf L=\\mathbf r\\times\\mathbf p</span> transform?</p>",
    "choices": [
-    "<b><i>L</i></b> <i>maps to</i> <b><i>L</i></b>",
-    "<b><i>L</i></b> <i>maps to -</i> <b><i>L</i></b>",
-    "<b><i>L</i></b> <i>maps to 0</i>",
-    "<b><i>L</i></b> <i>maps to</i> <b><i>r</i></b> <i>+</i> <b><i>p</i></b>"
-   ]
+    "<span class=\"fl-inline\">\\mathbf L\\mapsto\\mathbf L</span>",
+    "<span class=\"fl-inline\">\\mathbf L\\mapsto-\\mathbf L</span>",
+    "<span class=\"fl-inline\">\\mathbf L\\mapsto\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\mathbf L\\mapsto\\mathbf r+\\mathbf p</span>"
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-23",
@@ -269,40 +273,44 @@ Feynman.add('1-52', 'practice', {
     "an axial vector",
     "another polar vector",
     "undefined under reflection"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>In <b><i>F</i></b> <i>=q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b>, parity covariance requires the magnetic field to be</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">\\mathbf F=q\\,\\mathbf v\\times\\mathbf B</span>, parity covariance requires the magnetic field to be</p>",
    "choices": [
     "a parity-odd scalar",
     "polar with no additional sign",
     "axial",
     "unchanged under every possible transformation"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>The quantity <b><i>S</i></b> <i>·</i> <b><i>p</i></b>, with axial spin and polar momentum, is</p>",
+   "prompt": "<p>How does the quantity <span class=\"fl-inline\">\\mathbf S\\cdot\\mathbf p</span> transform, with axial spin and polar momentum?</p>",
    "choices": [
     "a parity-odd pseudoscalar",
     "a parity-even scalar",
     "a polar vector",
     "an axial vector"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A parity-invariant law for a polar force cannot contain <i>β</i> <b><i>L</i></b> with parity-even scalar <i>β</i> because</p>",
+   "prompt": "<p>Why would a nonzero force contribution <span class=\"fl-inline\">\\beta\\mathbf L</span>, with angular momentum <span class=\"fl-inline\">\\mathbf L</span> and parity-even scalar <span class=\"fl-inline\">\\beta</span>, violate parity covariance of a polar force?</p>",
    "choices": [
     "angular momentum has no units",
     "all force laws must be linear in velocity",
     "polar vectors vanish under reflection",
     "<b><i>L</i></b> is axial and cannot be added to a polar vector without extra parity-odd structure"
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-27",

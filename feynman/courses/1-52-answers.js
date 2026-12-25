@@ -182,7 +182,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The Laplacian is parity even, so reflecting the full initial-boundary problem maps a valid solution to another valid solution.</p><p><b>Reasoning path:</b> Invariance of an equation maps allowed solutions to allowed solutions. It does not require an asymmetric initial profile to equal its mirror. Reflect the initial data, boundaries, coordinates, and field together; the resulting profile obeys the same diffusion law.</p><p><b>Transfer check:</b> Substitute <i>n'(</i> <b><i>r</i></b> <i>,t)=n(-</i> <b><i>r</i></b> <i>,t)</i> and evaluate its Laplacian.</p>",
+  "why": "<p>Reflect the concentration by writing <span class=\"fl-inline\">n'(\\mathbf r,t)=n(-\\mathbf r,t)</span>. Each spatial derivative contributes a minus sign, so the two derivatives in each Laplacian term cancel those signs,</p><span class=\"fl-display\">\\nabla^2n'(\\mathbf r,t)=(\\nabla^2n)(-\\mathbf r,t).</span><p>Time is unchanged under parity. It follows that <span class=\"fl-inline\">\\partial_t n'=D\\nabla^2 n'</span> with the same <span class=\"fl-inline\">D</span>. Reflect the initial profile and any boundaries as well. An asymmetric profile then supplies a distinct solution.</p>",
   "other": {
    "B": "<p>That would require a parity-symmetric initial state, which was not assumed.</p>",
    "C": "<p>The reflected field does satisfy the same invariant equation.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Historical preparation can select one enantiomer; a fully mirrored sample and apparatus would give the correspondingly mirrored electromagnetic result.</p><p><b>Reasoning path:</b> A bottle containing one enantiomer is a one-sided state produced by chemistry or history. Parity invariance asks for comparison with the fully mirrored bottle, light, polarizers, and detector. Opposite optical rotation is then the corresponding, not contradictory, result.</p><p><b>Transfer check:</b> Imagine mirroring both the sample and every optical component; compare the predicted rotation sense.</p>",
+  "why": "<p>A sample prepared from one enantiomer already singles out a handed arrangement. Mirror the entire apparatus, including the molecules, the direction of propagation and the polarizer settings. With ordinary electromagnetic optical activity, the mirrored sample gives the opposite signed rotation in the corresponding comparison. Both results obey the same law. Comparing experiments that use the same enantiomer on both sides would leave part of the setup unreflected.</p>",
   "other": {
    "A": "<p>Ordinary electromagnetic laws are parity invariant.</p>",
    "B": "<p>An enantiomer is chiral precisely because proper rotations cannot superpose it on its mirror.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 9,
-  "why": "<p>A polar vector follows the orthogonal matrix directly; full inversion has <i>R=-I</i>.</p><p><b>Reasoning path:</b> Full inversion is represented by <i>R=-I</i>. A polar vector follows <i>R</i> directly, so every component changes sign. The vector does not disappear and does not lose its directional information; its arrow is carried into the mirrored geometry.</p><p><b>Transfer check:</b> Apply <b><i>v</i></b> <i>'=R</i> <b><i>v</i></b> with <i>R=-I</i>.</p>",
+  "why": "<p>A polar vector follows the coordinate transformation directly. In three dimensions full inversion is <span class=\"fl-inline\">R=-I</span>, so</p><span class=\"fl-display\">(x,y,z)\\mapsto(-x,-y,-z).</span><p>The length is unchanged since all three squares are unchanged. Applying the operation a second time restores the original vector.</p>",
   "other": {
    "A": "<p>That is the inversion behavior of an axial vector.</p>",
    "B": "<p>Spatial parity does not multiply classical coordinates by the imaginary unit.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-22": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Both polar factors reverse, and their cross product is an axial vector that remains unchanged under full inversion.</p><p><b>Reasoning path:</b> Both factors in <b><i>L</i></b> <i>=</i> <b><i>r</i></b> <i>×</i> <b><i>p</i></b> are polar and reverse under inversion. Their two minus signs cancel inside the cross product. This is why angular momentum is an axial vector and keeps its active-parity direction.</p><p><b>Transfer check:</b> Reverse both <b><i>r</i></b> and <b><i>p</i></b> inside the cross product and simplify.</p>",
+  "why": "<p>Position and momentum are polar, so both reverse. Cross-product bilinearity gives</p><span class=\"fl-display\">\\mathbf L'=(-\\mathbf r)\\times(-\\mathbf p)</span><span class=\"fl-display\">=\\mathbf r\\times\\mathbf p=\\mathbf L.</span><p>For instance, reversing both a radius along <span class=\"fl-inline\">+x</span> and a momentum along <span class=\"fl-inline\">+y</span> leaves angular momentum along <span class=\"fl-inline\">+z</span>.</p>",
   "other": {
    "B": "<p>That would treat angular momentum as polar and omit the determinant sign.</p>",
    "C": "<p>An invertible reflection does not erase angular momentum.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-52', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Under an improper transformation it gains an extra determinant sign, which is the defining behavior of an axial vector.</p><p><b>Reasoning path:</b> The cross product encodes orientation. Under an improper orthogonal map it acquires the extra factor <i>det R=-1</i>, unlike a polar vector. That determinant factor is exactly what distinguishes an axial vector from an ordinary polar vector.</p><p><b>Transfer check:</b> Use <i>(R</i> <b><i>a</i></b> <i>)×(R</i> <b><i>b</i></b> <i>)=(det R)R(</i> <b><i>a</i></b> <i>×</i> <b><i>b</i></b> <i>)</i>.</p>",
+  "why": "<p>For an orthogonal matrix <span class=\"fl-inline\">R</span>, the oriented volume of a parallelepiped changes by the factor <span class=\"fl-inline\">\\det R</span>. Taking the dot product with a third transformed vector then gives the cross-product rule</p><span class=\"fl-display\">(R\\mathbf a)\\times(R\\mathbf b)=\\det(R)\\,R(\\mathbf a\\times\\mathbf b).</span><p>The extra determinant equals <span class=\"fl-inline\">+1</span> for a proper rotation and <span class=\"fl-inline\">-1</span> for a reflection. This is the transformation of an axial vector.</p>",
   "other": {
    "A": "<p>A cross product has vector character, not scalar character.</p>",
    "C": "<p>That omits the orientation sign encoded by the cross product.</p>",
@@ -232,27 +232,27 @@ Feynman.add('1-52', 'answers', {
  "MCQ-24": {
   "answer": "C",
   "page": 10,
-  "why": "<p>A polar velocity crossed with an axial magnetic field produces a polar force, as required after reflection.</p><p><b>Reasoning path:</b> Force and velocity are polar. For <i>q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> to transform as a polar force, <b><i>B</i></b> must supply axial behavior that compensates the orientation sign of the cross product. This also explains why magnetic pole labels mirror consistently.</p><p><b>Transfer check:</b> Classify force and velocity as polar, then solve the parity-type multiplication rule for <b><i>B</i></b>.</p>",
+  "why": "<p>Electric charge is unchanged by spatial inversion, while force and velocity are polar. Substituting their signs into the magnetic force law gives</p><span class=\"fl-display\">-\\mathbf F=q(-\\mathbf v)\\times\\mathbf B'.</span><p>For agreement with the original law for every velocity, <span class=\"fl-inline\">\\mathbf B'=\\mathbf B</span> under full inversion. An axial field has exactly this property.</p>",
   "other": {
    "A": "<p>The magnetic field has directional vector character.</p>",
    "B": "<p>Then the cross product would be axial and could not match the polar force.</p>",
-   "D": "<p>It rotates as a vector and receives axial behavior only for improper operations.</p>"
+   "D": "<p>An axial vector can change direction under an ordinary rotation. Under a plane reflection it transforms with an extra determinant sign.</p>"
   }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 10,
-  "why": "<p>It is invariant under proper rotations because it is a dot product, but it reverses sign under parity because only momentum changes sign.</p><p><b>Reasoning path:</b> A dot product removes ordinary rotational direction, but it does not necessarily remove parity type. Axial <b><i>S</i></b> stays fixed under inversion while polar <b><i>p</i></b> reverses, so their dot product is a rotational scalar with odd parity.</p><p><b>Transfer check:</b> Apply parity to each factor separately and count the resulting minus signs.</p>",
+  "why": "<p>Proper rotations preserve the dot product. Under inversion the axial spin is unchanged and polar momentum reverses,</p><span class=\"fl-display\">\\mathbf S\\cdot\\mathbf p\\mapsto\\mathbf S\\cdot(-\\mathbf p)</span><span class=\"fl-display\">=-\\mathbf S\\cdot\\mathbf p.</span><p>A quantity that is rotationally scalar and odd under parity is a pseudoscalar.</p>",
   "other": {
    "B": "<p>That would require both factors to share the same inversion sign.</p>",
    "C": "<p>A dot product has scalar, not vector, transformation under rotations.</p>",
-   "D": "<p>Again, a fully contracted dot product is not a vector.</p>"
+   "D": "<p>An axial vector has three components and is unchanged by inversion. The spin projection here is one signed number.</p>"
   }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Terms added in one vector equation must share the same transformation law; a parity-even coefficient does not convert axial angular momentum into a polar force.</p><p><b>Reasoning path:</b> Every term in one vector equation must belong to the same transformation class. A parity-even scalar changes neither class nor sign, so multiplying axial <b><i>L</i></b> by it cannot create a polar quantity suitable for addition to force.</p><p><b>Transfer check:</b> Transform each side under full inversion and compare the signs term by term.</p>",
+  "why": "<p>A force term must reverse under inversion. An even coefficient and axial angular momentum instead give <span class=\"fl-inline\">\\beta'\\mathbf L'=\\beta\\mathbf L</span>. For a nonzero contribution this conflicts with the required sign. A pseudoscalar coefficient would supply the missing minus sign, provided its dimensions also gave force.</p>",
   "other": {
    "A": "<p>Angular momentum has well-defined units; the obstacle here is parity type, in addition to any dimensional coefficient.</p>",
    "B": "<p>Force laws can depend on many quantities; linearity in velocity is not the parity condition.</p>",
