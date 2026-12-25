@@ -688,25 +688,29 @@ Feynman.add('1-49', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Coupled-pendulum eigenproblem",
-   "prompt": "<p>Equal pendulums obey <span class=\"fl-inline\">m\\ddot x=-m\\omega_0^2x-k(x-y)</span> and the corresponding equation for <i>y</i>.</p><p><b>(a) (3 points)</b> Insert <i>x=Ae<sup>iω t</sup>,y=Be<sup>iω t</sup></i>.</p><p><b>(b) (3 points)</b> Find both eigenfrequencies.</p><p><b>(c) (3 points)</b> Find both amplitude ratios.</p><p><b>(d) (3 points)</b> Explain the frequency ordering through spring extension.</p>"
+   "prompt": "<p>Equal small-angle pendulums of mass <span class=\"fl-inline\">m</span> have uncoupled angular frequency <span class=\"fl-inline\">\\omega_0</span>. A spring of stiffness <span class=\"fl-inline\">k&gt;0</span> gives <span class=\"fl-inline\">m\\ddot x=-m\\omega_0^2x-k(x-y)</span> and the corresponding equation with <span class=\"fl-inline\">x,y</span> exchanged.</p><p><b>(a) (3 points)</b> Insert <i>x=Ae<sup>iω t</sup>,y=Be<sup>iω t</sup></i>.</p><p><b>(b) (3 points)</b> Find both eigenfrequencies.</p><p><b>(c) (3 points)</b> Find both amplitude ratios.</p><p><b>(d) (3 points)</b> Explain the frequency ordering through spring extension.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Normal-coordinate transformation",
-   "prompt": "<p>For the equal coupled pendulums, define <i>q<sub>s</sub>=(x+y)/√(2)</i> and <i>q<sub>a</sub>=(x-y)/√(2)</i>.</p><p><b>(a) (3 points)</b> Invert the transformation.</p><p><b>(b) (3 points)</b> Derive the equation for <i>q<sub>s</sub></i>.</p><p><b>(c) (3 points)</b> Derive the equation for <i>q<sub>a</sub></i>.</p><p><b>(d) (3 points)</b> Explain why the transformation is called diagonalization.</p>"
+   "prompt": "<p>Identical pendulums have mass <span class=\"fl-inline\">m</span>, uncoupled angular frequency <span class=\"fl-inline\">\\omega_0</span> and spring stiffness <span class=\"fl-inline\">k</span>. The force from the coupling on the first bob is <span class=\"fl-inline\">-k(x-y)</span> and that on the second is <span class=\"fl-inline\">-k(y-x)</span>. Define <span class=\"fl-inline\">q_s=(x+y)/\\sqrt2</span> and <span class=\"fl-inline\">q_a=(x-y)/\\sqrt2</span>.</p><p><b>(a) (3 points)</b> Invert the transformation.</p><p><b>(b) (3 points)</b> Derive the equation for <i>q<sub>s</sub></i>.</p><p><b>(c) (3 points)</b> Derive the equation for <i>q<sub>a</sub></i>.</p><p><b>(d) (3 points)</b> Explain why the transformation is called diagonalization.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-15",
    "page": 17,
    "title": "Modal energy exchange",
-   "prompt": "<p>Two mode frequencies are <i>f<sub>1</sub>=1.00 Hz</i> and <i>f<sub>2</sub>=1.06 Hz</i>. Only pendulum <i>x</i> is initially displaced.</p><p><b>(a) (3 points)</b> Write <i>x(t)</i> and <i>y(t)</i> as sums of mode cosines.</p><p><b>(b) (3 points)</b> Find first complete-transfer time.</p><p><b>(c) (3 points)</b> Find full recurrence time.</p><p><b>(d) (3 points)</b> Explain the difference between ideal transfer and damping.</p>"
+   "prompt": "<p>Two identical weakly coupled pendulums have symmetric and antisymmetric frequencies <span class=\"fl-inline\">f_1=1.00\\,\\mathrm{Hz}</span> and <span class=\"fl-inline\">f_2=1.06\\,\\mathrm{Hz}</span>, treated as exact. Release them from rest with <span class=\"fl-inline\">x=X</span> and <span class=\"fl-inline\">y=0</span>.</p><p><b>(a) (3 points)</b> Write both coordinates as sums of mode cosines.</p><p><b>(b) (3 points)</b> When does the slow envelope first transfer completely to the second pendulum?</p><p><b>(c) (3 points)</b> Find the envelope recurrence and the first exact return of the full mechanical state.</p><p><b>(d) (3 points)</b> Explain why ideal exchange differs from damping.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-16",
    "page": 18,
    "title": "Unequal coupled oscillators",
-   "prompt": "<p>Two linearly coupled pendulums have slightly different uncoupled frequencies.</p><p><b>(a) (3 points)</b> Explain why exact symmetric and antisymmetric vectors no longer follow.</p><p><b>(b) (3 points)</b> Describe how to find the modes algebraically.</p><p><b>(c) (3 points)</b> Predict the weak-coupling, large-detuning limit.</p><p><b>(d) (3 points)</b> Discuss energy-transfer completeness and an experimental signature.</p>"
+   "prompt": "<p>Two linearly coupled pendulums of equal bob mass <span class=\"fl-inline\">m</span> have slightly different uncoupled angular frequencies <span class=\"fl-inline\">\\Omega_1,\\Omega_2</span>. Their bobs are joined by a horizontal spring of stiffness <span class=\"fl-inline\">k&gt;0</span>. Use small transverse displacements.</p><p><b>(a) (3 points)</b> Explain why exact symmetric and antisymmetric vectors no longer follow.</p><p><b>(b) (3 points)</b> Describe how to find the modes algebraically.</p><p><b>(c) (3 points)</b> Predict the weak-coupling, large-detuning limit.</p><p><b>(d) (3 points)</b> Discuss energy-transfer completeness and an experimental signature.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-17",
