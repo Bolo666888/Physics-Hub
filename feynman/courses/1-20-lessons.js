@@ -256,7 +256,7 @@ Feynman.add('1-20', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For Worked example 13,</p><span class=\"fl-display\">K=\\frac12[2(1)^2+3(2)^2]=7.0\\ \\mathrm J</span><p>Also,</p><span class=\"fl-display\">\\frac12\\boldsymbol\\omega\\cdot \\mathbf L=\\frac12[(1)(2)+(2)(6)]=7.0\\ \\mathrm J</span><p>Using <i>(1)/(2)Lω</i> with magnitudes would give <i>(1)/(2)√(40)√(5)=√(50)=7.07 J</i>, slightly wrong because it assumes the vectors are parallel.</p>",
+    "body": "<p>For Worked example 13,</p><span class=\"fl-display\">K=\\frac12[2(1)^2+3(2)^2]=7.0\\ \\mathrm J</span><p>Also,</p><span class=\"fl-display\">\\frac12\\boldsymbol\\omega\\cdot \\mathbf L=\\frac12[(1)(2)+(2)(6)]=7.0\\ \\mathrm J</span><p>Using <span class=\"fl-inline\">\\tfrac12 L\\omega</span> with magnitudes would give <span class=\"fl-inline\">\\tfrac12\\sqrt{40}\\sqrt5=\\sqrt{50}\\simeq7.07\\,\\mathrm J</span>, slightly wrong because it assumes the vectors are parallel.</p>",
     "heading": "Worked example 15 - Energy with misaligned vectors",
     "kind": "example"
    },

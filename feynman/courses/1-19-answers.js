@@ -382,7 +382,7 @@ Feynman.add('1-19', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Summing <i>(1)/(2)m(ω r)<sup>2</sup></i> gives <i>(1)/(2)Iω<sup>2</sup></i>.</p><p><b>Reasoning checkpoint:</b> Rotational energy is the particle energy sum.</p>",
+  "why": "<p>Summing <span class=\"fl-inline\">\\tfrac12 m(\\omega r)^2</span> gives <span class=\"fl-inline\">\\tfrac12 I\\omega^2</span>.</p><p><b>Reasoning checkpoint:</b> Rotational energy is the particle energy sum.</p>",
   "other": {
    "A": "<p><i>Iω</i> is angular momentum.</p>",
    "B": "<p>This omits the one-half inherited from particle kinetic energy.</p>",
@@ -556,7 +556,7 @@ Feynman.add('1-19', 'answers', {
  },
  "FRQ-12": {
   "page": 29,
-  "why": "<p><b>(a)</b> Area ratio is <i>a<sup>2</sup>/(2a)<sup>2</sup>=1/4</i>, so</p><span class=\"fl-display\">M_h=M_0/4,\\quad  M_\\mathrm{rem}=3M_0/4</span><p><b>(b)</b> The hole disk's central inertia is <i>(1)/(2)(M<sub>0</sub>/4)a<sup>2</sup></i>. Its center is distance <i>a</i> from the original axis:</p><span class=\"fl-display\">I_h=\\frac18M_0a^2+\\frac14M_0a^2=\\frac38M_0a^2</span><p><b>(c)</b> The full disk inertia is</p><span class=\"fl-display\">I_0=\\frac12  M_0(2a)^2=2M_0a^2</span><p>Subtracting gives</p><span class=\"fl-display\">I_\\mathrm{rem}=\\frac{13}8 M_0a^2</span><p><b>(d)</b> Inertia is requested about the original axis. Integrals add linearly about any one common axis, so full material minus would-be hole material is exact. The remaining body's center matters only if later shifting to a center-of-mass axis.</p>",
+  "why": "<p><b>(a)</b> Area ratio is <i>a<sup>2</sup>/(2a)<sup>2</sup>=1/4</i>, so</p><span class=\"fl-display\">M_h=M_0/4,\\quad  M_\\mathrm{rem}=3M_0/4</span><p><b>(b)</b> The hole disk's central inertia is <span class=\"fl-inline\">\\tfrac12(M_0/4)a^2</span>. Its center is distance <i>a</i> from the original axis:</p><span class=\"fl-display\">I_h=\\frac18M_0a^2+\\frac14M_0a^2=\\frac38M_0a^2</span><p><b>(c)</b> The full disk inertia is</p><span class=\"fl-display\">I_0=\\frac12  M_0(2a)^2=2M_0a^2</span><p>Subtracting gives</p><span class=\"fl-display\">I_\\mathrm{rem}=\\frac{13}8 M_0a^2</span><p><b>(d)</b> Inertia is requested about the original axis. Integrals add linearly about any one common axis, so full material minus would-be hole material is exact. The remaining body's center matters only if later shifting to a center-of-mass axis.</p>",
   "review": "<div class=\"fl-table\" tabindex=\"0\"><table><tr><th><b>Part</b></th><th><b>Three-point allocation</b></th></tr><tr><th>(a)</th><td>area ratio; removed mass; remaining mass</td></tr><tr><th>(b)</th><td>hole center inertia; parallel shift; result</td></tr><tr><th>(c)</th><td>full disk inertia; subtraction; result</td></tr><tr><th>(d)</th><td>common-axis principle; linearity; shifted-center qualification</td></tr></table></div><p><b>Acceptable alternatives:</b> Direct negative-density integration is valid. <b>Common errors:</b> Subtracting only <i>M<sub>h</sub> a<sup>2</sup>/2</i>; using the remaining center axis unintentionally.</p>"
  },
  "FRQ-13": {
