@@ -392,61 +392,61 @@ Feynman.add('2-12', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Those omitted processes transfer momentum and create pressure and shear drag. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Points at polar angles <span class=\"fl-inline\">\\theta</span> and <span class=\"fl-inline\">\\pi-\\theta</span> on the ideal sphere have equal speeds. Bernoulli's relation gives equal pressures there, so their axial pressure forces cancel. The inviscid model has no shear stress. Viscous shear and an asymmetric separated wake can each produce drag in real flow.</p>",
   "other": {
-   "A": "<p>The mathematical analog uses a zero-normal-flux excluded sphere, not charge on a conductor. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>They do, but boundary-layer physics changes the force. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Mass conservation remains valid. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>The mathematical analog uses a zero-normal-flux excluded sphere, not charge on a conductor.</p>",
+   "B": "<p>They do, but boundary-layer physics changes the force.</p>",
+   "D": "<p>Mass conservation remains valid.</p>"
   }
  },
  "MCQ-41": {
   "answer": "B",
   "page": 24,
-  "why": "<p>The same ray power is distributed over a larger actual tilted area by the inverse projected-area factor. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\theta</span> be the angle between the surface normal pointing toward the source and the direction from the patch to the source. A patch <span class=\"fl-inline\">dA</span> presents the projected area <span class=\"fl-inline\">dA\\cos\\theta</span> to incoming rays. It intercepts less power as it tilts and approaches zero interception at grazing incidence.</p>",
   "other": {
-   "A": "<p>Distance spreading and projection both apply. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>The isotropic source emission is unchanged; only intercepted power per area changes. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Vacuum light speed is independent of incidence angle. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>Distance spreading and projection both apply.</p>",
+   "C": "<p>The isotropic source emission is unchanged; only intercepted power per area changes.</p>",
+   "D": "<p>Vacuum light speed is independent of incidence angle.</p>"
   }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 24,
-  "why": "<p>One inverse-square factor combines with the direction cosine <i>z/√(ρ<sup>2</sup>+z<sup>2</sup>)</i>. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>The distance from an isotropic source of strength <span class=\"fl-inline\">S</span> per solid angle to the patch is <span class=\"fl-inline\">r=\\sqrt{\\rho^2+z^2}</span>. The patch subtends a solid angle per area of <span class=\"fl-inline\">(z/r)/r^2</span>, so</p><span class=\"fl-display\">I_n=\\frac{S}{r^2}\\frac{z}{r}=\\frac{Sz}{(\\rho^2+z^2)^{3/2}}.</span><p>Directly below the source this reduces to <span class=\"fl-inline\">S/z^2</span>.</p>",
   "other": {
-   "A": "<p>This omits the projection cosine. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>That would project onto a lateral rather than vertical normal. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>This grows rather than decays with distance and is dimensionless. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>This omits the projection cosine.</p>",
+   "B": "<p>That would project onto a lateral rather than vertical normal.</p>",
+   "C": "<p>This grows rather than decays with distance and is dimensionless.</p>"
   }
  },
  "MCQ-43": {
   "answer": "C",
   "page": 25,
-  "why": "<p>The inverse-square ray vector projected on the surface normal gives incident power per actual area. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>Both the ray flux vector and a point-charge field have a radial <span class=\"fl-inline\">1/r^2</span> dependence. Power crossing a patch depends on the projection through the area. With the normal chosen along the incoming side of the ray path,</p><span class=\"fl-display\">I_n=\\frac{S}{r^2}|\\hat{\\mathbf r}\\cdot\\hat{\\mathbf n}|.</span><p>A ray parallel to the plane gives no incident flux through it.</p>",
   "other": {
-   "A": "<p>An electrostatic field is curl free and curl does not represent incident power. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>Potential falls as inverse distance and lacks the projection needed for illumination. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Tangential rays have zero projected interception by an ideal plane. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>An electrostatic field is curl free and curl does not represent incident power.</p>",
+   "B": "<p>Potential falls as inverse distance and lacks the projection needed for illumination.</p>",
+   "D": "<p>Tangential rays have zero projected interception by an ideal plane.</p>"
   }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Separation of variables in a source-free region gives exponential decay with lateral wavenumber <i>2π n/b</i>. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>The nonzero lateral harmonic has wavenumber <span class=\"fl-inline\">k_n=2\\pi n/b</span> for <span class=\"fl-inline\">n&gt;0</span>. In the source-free half-space Laplace's equation gives <span class=\"fl-inline\">F_n''=k_n^2F_n</span>. Only the decreasing exponential stays bounded at large positive height.</p><span class=\"fl-display\">F_n(z)=F_n(0)e^{-2\\pi n z/b}.</span>",
   "other": {
-   "A": "<p>The growing branch violates bounded far-field behavior. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "B": "<p>Periodic spatial modes have exponential, wavenumber-dependent decay. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Only the zero harmonic can persist without exponential attenuation. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "A": "<p>The growing branch violates bounded far-field behavior.</p>",
+   "B": "<p>Periodic spatial modes have exponential, wavenumber-dependent decay.</p>",
+   "D": "<p>Only the zero harmonic can persist without exponential attenuation.</p>"
   }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The zero mode does not decay, and nonzero modes decay faster as their index increases. It addresses the exact region and condition in the stem, and it remains compatible with units, sign, and the governing model.</p>",
+  "why": "<p>For an infinite periodic plane, power crossing one repeat area is conserved as height changes. This fixes the mean illumination. Spatial variations have factors <span class=\"fl-inline\">e^{-kz}</span>, so among the present nonzero modes the smallest wavenumber has the longest range.</p>",
   "other": {
-   "B": "<p>Short-wavelength detail has the largest decay exponent. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "C": "<p>Decay rate is proportional to harmonic index. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>",
-   "D": "<p>Physical illumination is nonnegative; Fourier components can have signs but their sum represents the pattern. It therefore describes another equation, boundary, approximation, or physical quantity and cannot satisfy every demand of this stem.</p>"
+   "B": "<p>Short-wavelength detail has the largest decay exponent.</p>",
+   "C": "<p>Decay rate is proportional to harmonic index.</p>",
+   "D": "<p>Physical illumination is nonnegative; Fourier components can have signs but their sum represents the pattern.</p>"
   }
  },
  "MCQ-46": {

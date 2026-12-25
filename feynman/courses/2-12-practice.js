@@ -477,7 +477,8 @@ Feynman.add('2-12', 'practice', {
     "Real fluids cannot move around solids.",
     "Viscosity, separation, and wake formation break the ideal fore-aft symmetry.",
     "Mass conservation is false in real fluids."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-41",
@@ -488,18 +489,20 @@ Feynman.add('2-12', 'practice', {
     "The receiving area projected perpendicular to the ray is smaller.",
     "Source power changes with receiver tilt.",
     "Light speed decreases by the cosine."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>For a source height <i>z</i> above a plane and lateral distance <i>ρ</i>, which shape describes point-source illumination?</p>",
+   "prompt": "<p>Which factor gives the spatial dependence of illumination from an isotropic point source at height <span class=\"fl-inline\">z&gt;0</span> above a plane, at lateral distance <span class=\"fl-inline\">\\rho</span>?</p>",
    "choices": [
-    "<i>1/(ρ<sup>2</sup>+z<sup>2</sup>)</i>",
-    "<i>ρ/(ρ<sup>2</sup>+z<sup>2</sup>)<sup>3/2</sup></i>",
-    "<i>√(ρ<sup>2</sup>+z<sup>2</sup>)/z</i>",
-    "<i>z/(ρ<sup>2</sup>+z<sup>2</sup>)<sup>3/2</sup></i>"
-   ]
+    "<span class=\"fl-inline\">1/(\\rho^2+z^2)</span>",
+    "<span class=\"fl-inline\">\\rho/(\\rho^2+z^2)^{3/2}</span>",
+    "<span class=\"fl-inline\">\\sqrt{\\rho^2+z^2}/z</span>",
+    "<span class=\"fl-inline\">z/(\\rho^2+z^2)^{3/2}</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-43",
@@ -510,29 +513,32 @@ Feynman.add('2-12', 'practice', {
     "The scalar potential alone.",
     "Its component normal to the receiving surface.",
     "Its tangential component only."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>How does the <i>n</i>th spatial harmonic of a periodic grid vary with distance <i>z</i> from the grid?</p>",
+   "prompt": "<p>In the illumination analogy, how does the <span class=\"fl-inline\">n</span>th spatial harmonic of period <span class=\"fl-inline\">b/n</span> with <span class=\"fl-inline\">n\\ge1</span> vary at distance <span class=\"fl-inline\">z&gt;0</span> from an infinite periodic grid?</p>",
    "choices": [
-    "It grows as <i>e<sup>2π nz/b</sup></i> in the physical far field.",
-    "It decays as <i>1/z</i> independent of <i>n</i>.",
-    "It is multiplied by <i>e<sup>−2π nz/b</sup></i>.",
-    "It remains unchanged for every <i>n</i>."
-   ]
+    "It grows as <span class=\"fl-inline\">e^{2\\pi nz/b}</span>.",
+    "It decays as <span class=\"fl-inline\">1/z</span> independently of <span class=\"fl-inline\">n</span>.",
+    "It is multiplied by <span class=\"fl-inline\">e^{-2\\pi nz/b}</span>.",
+    "It remains unchanged for every <span class=\"fl-inline\">n</span>."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>Which component of a periodic lamp pattern survives farthest from the source plane?</p>",
+   "prompt": "<p>Which component of an infinite periodic lamp pattern persists farthest from the source plane in the ideal lossless model?</p>",
    "choices": [
     "The spatial average, followed by the first nonzero harmonic.",
     "The highest harmonic.",
     "Every harmonic equally.",
     "Only alternating negative illumination."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
