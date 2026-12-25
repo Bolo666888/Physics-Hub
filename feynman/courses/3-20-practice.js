@@ -123,35 +123,38 @@ Feynman.add('3-20', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>After integration by parts, which expression represents the kinetic-energy expectation of a bound state?</p>",
+   "prompt": "<p>For a normalized bound state whose surface term vanishes, which expression gives the kinetic-energy expectation after integration by parts?</p>",
    "choices": [
-    "<i>-</i>ℏ<i><sup>2</sup>∫|</i> ∇ <i>ψ|<sup>2</sup>d<sup>3</sup>r/(2m)</i>, so localization lowers kinetic energy without limit.",
-    "<i>-i</i>ℏ<i>∫ψ<sup>*</sup></i> ∇ <i>ψ d<sup>3</sup>r/(2m)</i>, which is the kinetic energy itself.",
-    "<i>∫ V|ψ|<sup>2</sup>d<sup>3</sup>r</i>, because integration by parts converts all kinetic terms into potential terms.",
-    "ℏ<i><sup>2</sup>∫|</i> ∇ <i>ψ|<sup>2</sup>d<sup>3</sup>r/(2m)</i> for a normalized state."
-   ]
+    "<span class=\"fl-inline\">-\\hbar^2\\int |\\nabla\\psi|^2d^3r/(2m)</span>.",
+    "<span class=\"fl-inline\">-i\\hbar\\int\\psi^*\\nabla\\psi\\,d^3r/(2m)</span>.",
+    "<span class=\"fl-inline\">\\int V|\\psi|^2d^3r</span>.",
+    "<span class=\"fl-inline\">\\hbar^2\\int|\\nabla\\psi|^2d^3r/(2m)</span>."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>What does the variational principle guarantee for a normalized trial state <i>|χ</i>⟩?</p>",
+   "prompt": "<p>A normalized trial state <span class=\"fl-inline\">|\\chi\\rangle</span> has finite energy expectation for a Hamiltonian with ground energy <span class=\"fl-inline\">E_0</span>. What does the variational principle guarantee?</p>",
    "choices": [
-    "⟨<i>χ|H|χ</i>⟩<i>≤ E<sub>0</sub></i>, so every guess improves on the exact ground energy.",
-    "⟨<i>χ|H|χ</i>⟩<i>=E<sub>0</sub></i> for any square-integrable function with no nodes.",
-    "⟨<i>χ|H|χ</i>⟩<i>≥ E<sub>0</sub></i>.",
-    "⟨<i>χ|H|χ</i>⟩ equals the first excited energy whenever the trial state is even."
-   ]
+    "<span class=\"fl-inline\">\\langle\\chi|H|\\chi\\rangle\\le E_0</span>.",
+    "Every nodeless trial function gives <span class=\"fl-inline\">E_0</span>.",
+    "<span class=\"fl-inline\">\\langle\\chi|H|\\chi\\rangle\\ge E_0</span>.",
+    "Every even trial state gives the first excited energy."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 6,
    "prompt": "<p>Why does an extremely narrow trial wavefunction usually have a large kinetic expectation?</p>",
    "choices": [
-    "Its normalization integral becomes negative as the spatial support shrinks.",
-    "Its gradients scale inversely with its width.",
-    "Its potential energy must be positive for every attractive potential at small radius.",
-    "Hermiticity forces the particle to acquire a single infinitely large position eigenvalue."
-   ]
+    "Its normalization becomes negative.",
+    "Its characteristic gradient relative to its amplitude grows as the inverse width.",
+    "Localization makes the attractive potential energy positive.",
+    "Hermiticity gives the particle an infinite position eigenvalue."
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-14",
@@ -162,73 +165,80 @@ Feynman.add('3-20', 'practice', {
     "It shifts the wavefunction by one fixed unit regardless of the desired displacement.",
     "It replaces the entire wavefunction by its mean position before normalization.",
     "It multiplies the wavefunction by <i>x</i>."
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>A normalized spatial distribution is even about the origin. What must its mean position be?</p>",
+   "prompt": "<p>A normalized spatial distribution is even about the origin and has a finite first absolute moment. What is its mean position?</p>",
    "choices": [
-    "⟨ <i>x</i>⟩<i>=Δ x</i>, because the average distance and signed coordinate are identical.",
-    "⟨ <i>x</i>⟩<i>&gt;0</i>, because probability density cannot carry a negative sign.",
-    "⟨ <i>x</i>⟩<i>=0</i>.",
-    "⟨ <i>x</i>⟩ is undefined whenever the wavefunction itself has complex phase."
-   ]
+    "<span class=\"fl-inline\">\\langle x\\rangle=\\Delta x</span>.",
+    "<span class=\"fl-inline\">\\langle x\\rangle&gt;0</span>.",
+    "<span class=\"fl-inline\">\\langle x\\rangle=0</span>.",
+    "It is undefined when the wavefunction is complex."
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-16",
    "page": 7,
    "prompt": "<p>Using <i>T(a)=</i><span class=\"fl-inline\">e^{-ia\\hat p/\\hbar}</span>, how does translation act on a coordinate wavefunction?</p>",
    "choices": [
-    "<i>(T(a)ψ)(x)=ψ(x+a)</i> under the same active-translation convention and exponent sign.",
-    "<i>(T(a)ψ)(x)=ψ(x-a)</i>.",
-    "<i>(T(a)ψ)(x)=</i><span class=\"fl-inline\">e^{-iax/\\hbar}</span><i>ψ(x)</i>, multiplying by a position-dependent translation probability.",
-    "<i>(T(a)ψ)(x)=|ψ(x-a)|<sup>2</sup></i>, converting the amplitude into density during unitary motion."
-   ]
+    "<span class=\"fl-inline\">\\psi(x+a)</span>.",
+    "<span class=\"fl-inline\">\\psi(x-a)</span>.",
+    "<span class=\"fl-inline\">e^{-iax/\\hbar}\\psi(x)</span>.",
+    "<span class=\"fl-inline\">|\\psi(x-a)|^2</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-17",
    "page": 7,
    "prompt": "<p>Which operator generates infinitesimal translations in one spatial dimension?</p>",
    "choices": [
-    "<i>p̂=-i</i>ℏ <i>d/dx</i>.",
-    "<i>x̂=x</i>, because multiplying by position physically moves the packet through space.",
-    "<i>p̂=+</i>ℏ <i>d/dx</i>, which lacks the imaginary unit needed for Hermitian momentum.",
-    "<i>p̂=-i</i>ℏ <i>x d/dx</i>, which generates scale changes rather than uniform translations."
-   ]
+    "<span class=\"fl-inline\">\\hat p=-i\\hbar\\,d/dx</span>.",
+    "<span class=\"fl-inline\">\\hat x=x</span>.",
+    "<span class=\"fl-inline\">\\hat p=\\hbar\\,d/dx</span>.",
+    "<span class=\"fl-inline\">\\hat p=-i\\hbar x\\,d/dx</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>What momentum eigenvalue belongs to the plane wave <i>e<sup>ikx</sup></i>?</p>",
+   "prompt": "<p>What momentum eigenvalue belongs to the plane wave <span class=\"fl-inline\">e^{ikx}</span>?</p>",
    "choices": [
-    "<i>p=-</i>ℏ <i>k</i>, because the factor <i>-i</i> in the operator always reverses the wavevector.",
-    "<i>p=</i>ℏ <i>k<sup>2</sup></i>, because every momentum measurement applies two spatial derivatives.",
-    "<i>p=</i>ℏ <i>k</i>.",
-    "<i>p=ik</i>, with no ℏ and an imaginary measured momentum."
-   ]
+    "<span class=\"fl-inline\">-\\hbar k</span>.",
+    "<span class=\"fl-inline\">\\hbar k^2</span>.",
+    "<span class=\"fl-inline\">\\hbar k</span>.",
+    "<span class=\"fl-inline\">ik</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>When is the formal derivative momentum operator Hermitian on a finite interval?</p>",
+   "prompt": "<p>On a finite interval, what makes the formal operator <span class=\"fl-inline\">-i\\hbar\\,d/dx</span> symmetric on its chosen domain?</p>",
    "choices": [
     "When its domain makes the endpoint boundary form vanish.",
     "Whenever the wavefunction is differentiable, regardless of its values at either endpoint.",
     "Only when every allowed state is real, so complex boundary phases are prohibited.",
     "Whenever the interval length equals an integer multiple of Planck's constant."
-   ]
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 8,
    "prompt": "<p>What is the canonical position-momentum commutator in one dimension?</p>",
    "choices": [
-    "<i>[x̂,p̂]=i</i>ℏ.",
-    "<i>[x̂,p̂]=0</i>, because position and momentum are both ordinary real-valued observables.",
-    "<i>[x̂,p̂]=-i</i>ℏ<i>x̂</i>, leaving a position operator in the result.",
-    "<i>[x̂,p̂]=</i>ℏ<i><sup>2</sup></i>, a real scalar obtained by multiplying their physical units."
-   ]
+    "<span class=\"fl-inline\">[\\hat x,\\hat p]=i\\hbar I</span>.",
+    "<span class=\"fl-inline\">[\\hat x,\\hat p]=0</span>.",
+    "<span class=\"fl-inline\">[\\hat x,\\hat p]=-i\\hbar\\hat x</span>.",
+    "<span class=\"fl-inline\">[\\hat x,\\hat p]=\\hbar^2 I</span>."
+   ],
+   "section": "5"
   },
   {
    "id": "MCQ-21",

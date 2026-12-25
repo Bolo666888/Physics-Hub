@@ -102,101 +102,101 @@ Feynman.add('3-20', 'answers', {
  "MCQ-11": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Boundary-term cancellation transfers one derivative and changes the Laplacian's minus sign, making the kinetic quadratic form nonnegative. Deeper check: Compare periodic and vanishing endpoint conditions for a finite interval.</p>",
+  "why": "<p>Expand the divergence <span class=\"fl-inline\">\\nabla\\cdot(\\psi^*\\nabla\\psi)</span> and integrate. Moving one derivative onto the conjugate gives</p><span class=\"fl-display\">-\\int\\psi^*\\nabla^2\\psi\\,d^3r=\\int|\\nabla\\psi|^2\\,d^3r</span><p>when the surface term vanishes. The normalized kinetic expectation is this nonnegative integral times <span class=\"fl-inline\">\\hbar^2/(2m)</span>. On a finite interval, zero endpoint values kill the boundary term separately. With periodic wavefunction and derivative the two boundary contributions cancel each other.</p>",
   "other": {
-   "A": "<p>The negative result contradicts positivity of <i>p<sup>2</sup>/(2m)</i>.</p>",
-   "B": "<p>The first-derivative expression is related to momentum and lacks one factor of momentum.</p>",
-   "C": "<p>Kinetic and potential expectations remain distinct under integration by parts.</p>"
+   "A": "<p>The minus sign from integration by parts cancels the minus sign in the kinetic operator.</p>",
+   "B": "<p>A single gradient gives a vector. This expression is proportional to the mean velocity.</p>",
+   "C": "<p>This integral is the potential energy expectation, which depends explicitly on <span class=\"fl-inline\">V</span>.</p>"
   }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Expansion in exact eigenstates makes the energy a weighted average whose minimum possible eigenvalue is <i>E<sub>0</sub></i>. Deeper check: Explain why adding more variational parameters cannot raise the optimized minimum if the old family remains included.</p>",
+  "why": "<p>Expand the trial state over energy eigenstates. With <span class=\"fl-inline\">E_0</span> the ground energy every term in the following difference is nonnegative.</p><span class=\"fl-display\">\\langle H\\rangle_\\chi-E_0=\\sum_n|c_n|^2(E_n-E_0)\\ge0.</span><p>A continuum adds a nonnegative integral. Extending the variational family while retaining the old states can only maintain or lower its optimized minimum, since the old best choice remains available.</p>",
   "other": {
-   "A": "<p>A weighted average cannot lie below the smallest value in its support.</p>",
-   "B": "<p>Nodelessness alone does not make an arbitrary function the exact ground eigenfunction.</p>",
-   "D": "<p>Parity does not uniquely identify the first excited level for a general Hamiltonian.</p>"
+   "A": "<p>A weighted mean of available energies cannot fall below their minimum.</p>",
+   "B": "<p>A smooth nodeless function of the wrong width can have excess kinetic or potential energy.</p>",
+   "D": "<p>Even parity restricts the allowed components when parity is conserved. It does not fix which energy components occur.</p>"
   }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Localizing over width <i>a</i> gives derivatives of order <i>1/a</i> and kinetic energy scaling like ℏ<i><sup>2</sup>/(ma<sup>2</sup>)</i>. Deeper check: Use the scaling to explain why attraction and kinetic energy can select a finite atomic size.</p>",
+  "why": "<p>Scale a normalized packet in one dimension as <span class=\"fl-inline\">\\psi_a(x)=a^{-1/2}f(x/a)</span>. Each derivative brings a further <span class=\"fl-inline\">1/a</span>. After changing variables to <span class=\"fl-inline\">u=x/a</span>,</p><span class=\"fl-display\">\\langle T\\rangle=\\frac{\\hbar^2}{2ma^2}\\int|f'(u)|^2\\,du.</span><p>In three dimensions the same inverse-square scaling competes with Coulomb attraction proportional to <span class=\"fl-inline\">-1/a</span>. Their sum has a finite minimum.</p>",
   "other": {
-   "A": "<p>A norm is nonnegative and can be restored by amplitude rescaling.</p>",
-   "C": "<p>Attractive potentials may become more negative at small radius; the kinetic cost competes with them.</p>",
-   "D": "<p>Localization changes spread, not the eigenvalue assigned to position in each run.</p>"
+   "A": "<p>The squared norm is nonnegative for any width and can be kept exactly one by rescaling the amplitude.</p>",
+   "C": "<p>A Coulomb potential remains negative. The sharp spatial variation affects the kinetic term directly.</p>",
+   "D": "<p>A narrow packet has a distribution of positions near its center, which can remain finite throughout the narrowing.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 7,
-  "why": "<p>In the position representation, coordinate eigenvalues label the basis, so <i>(x̂ψ)(x)=xψ(x)</i>. Deeper check: Insert the kernel into a double integral and show it reproduces <i>xψ(x)</i>.</p>",
+  "why": "<p>Insert a position resolution of the identity. The kernel <span class=\"fl-inline\">x\\delta(x-x')</span> selects the amplitude at <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">(\\hat x\\psi)(x)=\\int x\\delta(x-x')\\psi(x')\\,dx'=x\\psi(x).</span><p>Multiplying by <span class=\"fl-inline\">\\psi^*(x)</span> and integrating over <span class=\"fl-inline\">x</span> collapses the corresponding double integral to <span class=\"fl-inline\">\\int x|\\psi(x)|^2dx</span>. The last integral is a number, while the operator output is a function.</p>",
   "other": {
-   "A": "<p>The derivative rule belongs to momentum.</p>",
-   "B": "<p>Finite translations are generated by momentum, not by the position observable itself.</p>",
-   "C": "<p>Operator action produces a new function rather than collapsing it to an ensemble mean.</p>"
+   "A": "<p>The derivative with <span class=\"fl-inline\">-i\\hbar</span> is the momentum operator in this representation.</p>",
+   "B": "<p>A spatial shift acts by changing the argument of the wavefunction.</p>",
+   "C": "<p>The mean is obtained only after taking an inner product with the state.</p>"
   }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 7,
-  "why": "<p>The density is even, so <i>x|ψ(x)|<sup>2</sup></i> is odd and integrates to zero over symmetric limits. Deeper check: Construct a two-peaked distribution with zero mean and large variance.</p>",
+  "why": "<p>If the first moment exists and <span class=\"fl-inline\">\\rho(-x)=\\rho(x)</span>, the integrand <span class=\"fl-inline\">x\\rho(x)</span> is odd. Contributions from opposite positions cancel.</p><p>For two equally weighted narrow peaks centered at <span class=\"fl-inline\">\\pm a</span>, each of variance <span class=\"fl-inline\">\\sigma^2</span>, the mean is zero and <span class=\"fl-inline\">\\langle x^2\\rangle=a^2+\\sigma^2</span>. Increasing <span class=\"fl-inline\">a</span> can make the spread arbitrarily large without moving the mean.</p>",
   "other": {
-   "A": "<p>Standard deviation is based on a squared displacement and need not equal the signed mean.</p>",
-   "B": "<p>Nonnegative density can be distributed on both positive and negative coordinates.</p>",
-   "D": "<p>Complex phase does not prevent <i>|ψ|<sup>2</sup></i> from defining a real mean when moments converge.</p>"
+   "A": "<p>The standard deviation measures spread and can be large for an even distribution.</p>",
+   "B": "<p>A positive density can weight negative coordinates as heavily as positive ones.</p>",
+   "D": "<p>The phase cancels in <span class=\"fl-inline\">|\\psi|^2</span>. Existence of the mean follows here from the stated integrability.</p>"
   }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 7,
-  "why": "<p>An actively translated packet centered at zero is centered at <i>a</i>, so its new value at x equals the old value at <i>x-a</i>. Deeper check: Check the composition directly by acting on an arbitrary function.</p>",
+  "why": "<p>A feature originally at <span class=\"fl-inline\">x_0</span> appears at <span class=\"fl-inline\">x_0+a</span> after an active shift. The translated value at <span class=\"fl-inline\">x</span> therefore comes from the old argument <span class=\"fl-inline\">x-a</span>. Applying two translations gives</p><span class=\"fl-display\">(T(b)T(a)\\psi)(x)=\\psi(x-b-a)</span><span class=\"fl-display\">=(T(a+b)\\psi)(x).</span><p>The result is valid for any packet on the whole line.</p>",
   "other": {
-   "A": "<p>The plus sign corresponds to the opposite active or passive convention when the exponential is not changed.</p>",
-   "C": "<p>Position-dependent phase multiplication is generated by position and resembles a momentum shift.</p>",
-   "D": "<p>Unitary translation preserves the complex amplitude and does not square it.</p>"
+   "A": "<p>This would move a peak at the origin to <span class=\"fl-inline\">-a</span>.</p>",
+   "C": "<p>Multiplying by a position-dependent phase leaves the coordinate density in place. Also <span class=\"fl-inline\">ax</span> for a displacement <span class=\"fl-inline\">a</span> has units of length squared.</p>",
+   "D": "<p>Squaring destroys the amplitude phase. A unitary translation acts linearly on the ket.</p>"
   }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Comparing the Taylor expansion of <i>ψ(x-a)</i> with <span class=\"fl-inline\">e^{-ia\\hat p/\\hbar}</span><i>ψ</i> yields the derivative operator. Deeper check: Extend the rule to total momentum of N particles.</p>",
+  "why": "<p>To first order in the displacement, compare the Taylor expansion with the unitary generator expansion.</p><span class=\"fl-display\">\\psi(x-a)\\simeq\\psi(x)-a\\psi'(x),</span><span class=\"fl-display\">T(a)\\psi\\simeq\\psi-\\frac{ia}{\\hbar}\\hat p\\psi.</span><p>Matching the linear terms gives <span class=\"fl-inline\">\\hat p=-i\\hbar\\partial_x</span>. Translating every particle by the same amount differentiates every coordinate, so <span class=\"fl-inline\">\\hat P=-i\\hbar\\sum_j\\partial_{x_j}</span>.</p>",
   "other": {
-   "B": "<p>Position generates momentum-space shifts, not uniform coordinate translations.</p>",
-   "C": "<p>Without <i>i</i>, the derivative does not have the correct Hermitian structure for standard boundaries.</p>",
-   "D": "<p>The extra x makes the displacement proportional to position, describing dilation.</p>"
+   "B": "<p>The coordinate operator generates a momentum shift through a phase in position space.</p>",
+   "C": "<p>A real derivative with this coefficient would give an imaginary eigenvalue on a plane wave.</p>",
+   "D": "<p>The extra <span class=\"fl-inline\">x</span> makes the displacement depend on position, as in a dilation.</p>"
   }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Applying <i>-i</i>ℏ <i>d/dx</i> gives <i>-i</i>ℏ<i>(ik)e<sup>ikx</sup>=</i>ℏ <i>k e<sup>ikx</sup></i>. Deeper check: Compute the momentum variance of the standing wave.</p>",
+  "why": "<p>For real <span class=\"fl-inline\">k</span>, applying momentum to the traveling wave gives</p><span class=\"fl-display\">-i\\hbar\\,\\partial_x e^{ikx}=\\hbar k\\,e^{ikx}.</span><p>In a periodic box an equal standing-wave combination of the distinct modes <span class=\"fl-inline\">\\pm k</span> gives equal probabilities for <span class=\"fl-inline\">\\pm\\hbar k</span>. Its mean is zero and its variance is <span class=\"fl-inline\">\\hbar^2k^2</span>.</p>",
   "other": {
-   "A": "<p>The two imaginary factors multiply to positive one.</p>",
-   "B": "<p>Two derivatives produce momentum squared, not momentum.</p>",
-   "D": "<p>Momentum has real eigenvalues and physical units supplied by ℏ.</p>"
+   "A": "<p>The factor <span class=\"fl-inline\">i</span> from the derivative cancels the operator's <span class=\"fl-inline\">-i</span>, giving a positive coefficient of <span class=\"fl-inline\">k</span>.</p>",
+   "B": "<p>Momentum uses one derivative. A second derivative enters kinetic energy.</p>",
+   "D": "<p>This is the derivative eigenvalue. The momentum generator includes the factor <span class=\"fl-inline\">-i\\hbar</span>.</p>"
   }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Integration by parts leaves an endpoint term; compatible periodic or other self-adjoint boundary conditions must cancel it for all domain states. Deeper check: Explain how a different boundary phase changes the allowed momentum sequence.</p>",
+  "why": "<p>Integration by parts on <span class=\"fl-inline\">[0,L]</span> gives the difference</p><span class=\"fl-display\">\\langle\\phi|p\\psi\\rangle-\\langle p\\phi|\\psi\\rangle=-i\\hbar[\\phi^*\\psi]_0^L.</span><p>Symmetry requires zero for every allowed pair. One self-adjoint choice imposes the same phase <span class=\"fl-inline\">\\psi(L)=e^{i\\gamma}\\psi(0)</span> on the domain. A plane wave then requires <span class=\"fl-inline\">kL=\\gamma+2\\pi n</span>, shifting the momentum sequence by <span class=\"fl-inline\">\\hbar\\gamma/L</span>.</p>",
   "other": {
-   "B": "<p>Differentiability is necessary but does not by itself remove the boundary contribution.</p>",
-   "C": "<p>Momentum eigenfunctions and general states may be complex.</p>",
-   "D": "<p>Interval length and ℏ have different dimensions and cannot satisfy the proposed condition.</p>"
+   "B": "<p>Differentiability alone leaves arbitrary endpoint products and hence a nonzero boundary form in general.</p>",
+   "C": "<p>A common complex boundary phase cancels between the bra and ket. The functions need not be real.</p>",
+   "D": "<p>The boundary condition relates endpoint data. A length also cannot be equated to an action.</p>"
   }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Direct action on a test function and the product rule leave <i>i</i>ℏ times that function. Deeper check: Use the result to derive <i>d</i>⟨ <i>x</i>⟩<i>/dt</i> for a standard kinetic Hamiltonian.</p>",
+  "why": "<p>Apply both orders to a smooth test function in their common domain. The product rule leaves one term.</p><span class=\"fl-display\">[x,p]\\psi=-i\\hbar x\\psi'+i\\hbar(x\\psi)'=i\\hbar\\psi.</span><p>For <span class=\"fl-inline\">H=p^2/(2m)+V(x)</span> this gives <span class=\"fl-inline\">[H,x]=-i\\hbar p/m</span> because the potential commutes with position. Thus <span class=\"fl-inline\">d\\langle x\\rangle/dt=(i/\\hbar)\\langle[H,x]\\rangle=\\langle p\\rangle/m</span>.</p>",
   "other": {
-   "B": "<p>Observable status does not imply commuting operator representations.</p>",
-   "C": "<p>The x-dependent derivative terms cancel, leaving the identity rather than x.</p>",
-   "D": "<p>The commutator has action units and is imaginary times ℏ, not ℏ<i><sup>2</sup></i>.</p>"
+   "B": "<p>Differentiating <span class=\"fl-inline\">x\\psi</span> produces an extra term that survives the subtraction.</p>",
+   "C": "<p>The terms containing the coordinate multiplier cancel, leaving a multiple of the identity.</p>",
+   "D": "<p>The commutator has units of action and is anti-Hermitian, inconsistent with a real action squared.</p>"
   }
  },
  "MCQ-21": {
