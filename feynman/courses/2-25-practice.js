@@ -513,62 +513,68 @@ Feynman.add('2-25', 'practice', {
     "Six.",
     "Sixteen.",
     "Four."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 14,
-   "prompt": "<p>What is <i>F<sup>μν</sup></i> in terms of four-potential?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">A^\\mu=(\\phi/c,\\mathbf A)</span> and <span class=\"fl-inline\">F^{0i}=-E_i/c</span>, how is <span class=\"fl-inline\">F^{\\mu\\nu}</span> defined?</p>",
    "choices": [
-    "<i>F<sup>μν</sup>=∂<sup>μ</sup> A<sup>ν</sup>-∂<sup>ν</sup> A<sup>μ</sup></i>",
-    "<i>F<sup>μν</sup>=A<sup>μ</sup> A<sup>ν</sup></i>",
-    "<i>F<sup>μν</sup>=∂<sup>μ</sup> A<sup>ν</sup>+∂<sup>ν</sup> A<sup>μ</sup></i>",
-    "<i>F<sup>μν</sup>=∂<sub>α</sub> J<sup>α</sup></i>"
-   ]
+    "<span class=\"fl-inline\">F^{\\mu\\nu}=\\partial^\\mu A^\\nu-\\partial^\\nu A^\\mu</span>",
+    "<span class=\"fl-inline\">F^{\\mu\\nu}=A^\\mu A^\\nu</span>",
+    "<span class=\"fl-inline\">F^{\\mu\\nu}=\\partial^\\mu A^\\nu+\\partial^\\nu A^\\mu</span>",
+    "<span class=\"fl-inline\">F^{\\mu\\nu}=\\partial_\\alpha J^\\alpha</span>"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>Which compact equation contains sourced Maxwell laws?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">F^{0i}=-E_i/c</span> and <span class=\"fl-inline\">J^0=c\\rho</span>, which equation contains the sourced Maxwell laws in SI?</p>",
    "choices": [
-    "<i>∂<sub>ν</sub> J<sup>ν</sup>=F<sup>μν</sup></i>",
-    "<i>F<sup>μν</sup>=μ<sub>0</sub>∂<sub>μ</sub> J<sup>ν</sup></i>",
-    "<i>∂<sub>μ</sub> F<sup>μν</sup>=μ<sub>0</sub>J<sup>ν</sup></i>",
-    "<i>∂<sub>μ</sub> F<sup>μν</sup>=0</i> even with charge"
-   ]
+    "<span class=\"fl-inline\">\\partial_\\alpha J^\\alpha=F^{\\mu\\nu}</span>",
+    "<span class=\"fl-inline\">F^{\\mu\\nu}=\\mu_0\\partial^\\mu J^\\nu</span>",
+    "<span class=\"fl-inline\">\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu</span>",
+    "<span class=\"fl-inline\">\\partial_\\mu F^{\\mu\\nu}=0</span> even inside a region of nonzero charge density"
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>What remains necessary after writing Maxwell equations covariantly?</p>",
+   "prompt": "<p>After writing Maxwell's equations covariantly, what must still be supplied or checked for a particular experiment?</p>",
    "choices": [
     "A preferred ether frame.",
-    "Nothing; notation uniquely fixes every solution.",
+    "The notation alone uniquely fixes the solution.",
     "Dropping all gauge conditions.",
     "Consistent sources, initial data, boundary conditions, and observable checks."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Which quantity is frame dependent?</p>",
+   "prompt": "<p>Which of these generally changes with the inertial frame?</p>",
    "choices": [
     "Rest mass of an isolated particle.",
     "Spacetime interval.",
     "The separation into electric and magnetic field components.",
-    "Charge-continuity truth value."
-   ]
+    "Whether the charge-continuity equation is satisfied."
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 15,
-   "prompt": "<p>Which statement about charge is correct in this framework?</p>",
+   "prompt": "<p>What is true for the total charge and local four-current of an isolated, localized distribution with conserved charge?</p>",
    "choices": [
     "Charge changes sign under every boost.",
     "Current density is always zero.",
     "Charge density is invariant point by point.",
     "Total electric charge is invariant while density and current components mix."
-   ]
+   ],
+   "section": "6"
   },
   {
    "id": "MCQ-49",
@@ -579,18 +585,20 @@ Feynman.add('2-25', 'practice', {
     "It makes every spatial component invariant.",
     "It proves all systems have a rest frame.",
     "It eliminates the need for transformation laws."
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>What is the correct response when <i>c=1</i> notation seems dimensionally ambiguous?</p>",
+   "prompt": "<p>When a relation written with <span class=\"fl-inline\">c=1</span> appears dimensionally ambiguous, how should it be translated into SI?</p>",
    "choices": [
     "Assume all physical quantities are dimensionless.",
-    "Restore <i>c</i> so every sum and four-vector component has consistent units.",
-    "Insert <i>c</i> randomly until a number looks plausible.",
+    "Restore factors of <span class=\"fl-inline\">c</span> so sums and the components in the <span class=\"fl-inline\">x^0=ct</span> convention have consistent units.",
+    "Insert <span class=\"fl-inline\">c</span> until a numerical value looks plausible.",
     "Discard relativity for SI problems."
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "FRQ-01",

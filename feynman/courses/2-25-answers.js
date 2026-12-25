@@ -422,81 +422,81 @@ Feynman.add('2-25', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The diagonal vanishes and each off-diagonal pair contributes one independent value. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>The relation <span class=\"fl-inline\">F^{\\mu\\nu}=-F^{\\nu\\mu}</span> makes every diagonal entry zero. Of the twelve remaining positions, each pair reflected across the diagonal has only one independent value.</p><span class=\"fl-display\">N=\\frac{16-4}{2}=6</span>",
   "other": {
-   "A": "<p>Antisymmetry imposes more constraints. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>That ignores antisymmetry. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>That is the component count of a four-vector. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Halving sixteen would count the diagonal as two more independent pairs. Each diagonal entry must vanish on its own.</p>",
+   "C": "<p>Sixteen counts all matrix positions before imposing any relation between opposite entries.</p>",
+   "D": "<p>That is the component count of a four-vector.</p>"
   }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The antisymmetric derivative removes gauge-dependent symmetric parts. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>The two derivatives exchange places when the indices are swapped, giving the required antisymmetry. A smooth gauge shift adds equal mixed derivatives with opposite signs, leaving the same field tensor.</p>",
   "other": {
-   "B": "<p>A product of potentials does not give the linear field tensor. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>That is symmetric rather than antisymmetric. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>That is a scalar source divergence. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>A product of potentials does not give the linear field tensor.</p>",
+   "C": "<p>That is symmetric rather than antisymmetric.</p>",
+   "D": "<p>That is a scalar source divergence.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Different values of <i>ν</i> give Gauss and Ampere-Maxwell components. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Contracting the first field index leaves one free index <span class=\"fl-inline\">\\nu</span>, as on the four-current. Its time component gives Gauss's law. The three spatial components give the Ampère–Maxwell law.</p><span class=\"fl-display\">\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu</span>",
   "other": {
-   "A": "<p>A scalar cannot equal a two-index tensor. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>The derivative and field are arranged incorrectly. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>Sources make the right side nonzero. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>A scalar cannot equal a two-index tensor.</p>",
+   "B": "<p>A source derivative generally has a symmetric part, so it cannot equal the antisymmetric field tensor. A source-free wave would also incorrectly have zero field.</p>",
+   "D": "<p>Sources make the right side nonzero.</p>"
   }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Compact notation exposes structure but does not complete a physical problem. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>A free radiation field can be added to a particular solution without altering the prescribed sources. Specify initial and boundary data, check source continuity and compare the resulting field with a measurable force or flux.</p>",
   "other": {
-   "A": "<p>Lorentz covariance rejects a preferred inertial frame. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>Many solutions share the same local equation. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Potential solutions still require a gauge or equivalent handling. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Lorentz covariance rejects a preferred inertial frame.</p>",
+   "B": "<p>Many solutions share the same local equation.</p>",
+   "C": "<p>Potential solutions still require a gauge or equivalent handling.</p>"
   }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Boosts mix the two parts of the field tensor. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>For a source at rest with a purely electric field, an observer moving across the field generally also measures a magnetic component. The observed split depends on the frame while the tensor transformation links the two descriptions.</p>",
   "other": {
-   "A": "<p>Rest mass is invariant. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>The interval is invariant. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The scalar equation holds in every inertial frame. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Rest mass is invariant.</p>",
+   "B": "<p>The interval is invariant.</p>",
+   "D": "<p>The scalar equation holds in every inertial frame.</p>"
   }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The four-current transforms, but integrated conserved charge is observer independent. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>The time entry <span class=\"fl-inline\">c\\rho</span> mixes with the parallel current under a boost. For a compact body at rest, a boost multiplies its density by <span class=\"fl-inline\">\\gamma</span> while reducing its simultaneous volume by <span class=\"fl-inline\">1/\\gamma</span>. These factors cancel in the total charge.</p>",
   "other": {
-   "A": "<p>Lorentz boosts do not reverse electric charge. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "B": "<p>It vanishes only in suitable source rest frames. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Boosts mix density with parallel current. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Lorentz boosts do not reverse electric charge.</p>",
+   "B": "<p>A stream of moving charges carries a current. A distribution with several moving populations need not have a frame where their net current vanishes.</p>",
+   "C": "<p>Boosts mix density with parallel current.</p>"
   }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 29,
-  "why": "<p>For example, four-momentum length becomes <i>mc</i>. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>For a massive particle at rest, <span class=\"fl-inline\">\\mathbf p=0</span> and <span class=\"fl-inline\">E=mc^2</span>. Its four-momentum therefore has square <span class=\"fl-inline\">m^2c^2</span>, a value every boosted version must reproduce. This exposes missing factors of <span class=\"fl-inline\">c</span> or incorrect signs.</p>",
   "other": {
-   "B": "<p>Spatial components still depend on frame. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Photons and some systems have no rest frame. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>A check complements rather than replaces them. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "B": "<p>Spatial components still depend on frame.</p>",
+   "C": "<p>Photons and some systems have no rest frame.</p>",
+   "D": "<p>A check complements rather than replaces them.</p>"
   }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Natural units hide conversion factors but not dimensional logic. It matches the declared metric and units, transforms with the required character, and answers the exact question.</p>",
+  "why": "<p>Recover the dimensions of one component at a time. For example, <span class=\"fl-inline\">P^\\mu=(E,\\mathbf p)</span> in units with <span class=\"fl-inline\">c=1</span> becomes <span class=\"fl-inline\">(E/c,\\mathbf p)</span> in SI because energy divided by speed has momentum units. Check the restored relation at rest.</p>",
   "other": {
-   "A": "<p>Natural units identify units but quantities retain dimensions. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "C": "<p>Factors must follow component units and limits. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>",
-   "D": "<p>The same theory is expressible in SI. It therefore fails a transformation, sign, dimensional, limiting-case, source-compatibility, or frame-interpretation check.</p>"
+   "A": "<p>Natural units identify units but quantities retain dimensions.</p>",
+   "C": "<p>Factors must follow component units and limits.</p>",
+   "D": "<p>The same theory is expressible in SI.</p>"
   }
  },
  "FRQ-01": {
