@@ -89,10 +89,10 @@ Feynman.add('1-06', 'practice', {
    "page": 5,
    "prompt": "<p>Two cards are drawn without replacement. Which expression is the probability that both are queens?</p>",
    "choices": [
-    "<i>((4)/(52))<sup>2</sup></i>",
-    "<i>(4)/(52)+(3)/(51)</i>",
-    "<i>(4)/(52)(3)/(51)</i>",
-    "<i>(4)/(52)(4)/(51)</i>"
+    "<span class=\"fl-inline\">\\left(\\tfrac4{52}\\right)^2</span>",
+    "<span class=\"fl-inline\">\\tfrac4{52}+\\tfrac3{51}</span>",
+    "<span class=\"fl-inline\">\\tfrac4{52}\\cdot\\tfrac3{51}</span>",
+    "<span class=\"fl-inline\">\\tfrac4{52}\\cdot\\tfrac4{51}</span>"
    ],
    "section": "1"
   },

@@ -15,7 +15,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A ball released from rest travels <i>0.80 m</i> in <i>2.0 s</i>, and its motion is modeled by <i>D=(1)/(2)at<sup>2</sup></i>. Then</p><span class=\"fl-display\">a=\\frac{2D}{t^2}=\\frac{2(0.80\\,\\mathrm m)}{(2.0\\,\\mathrm s)^2}=0.40\\,\\mathrm{m\\,s^{-2}}</span><p>At <i>t=5.0 s</i>, the predicted displacement is</p><span class=\"fl-display\">D=\\frac12(0.40)(5.0)^2\\,\\mathrm m=5.0\\,\\mathrm m</span><p>The extrapolation is justified only while the same acceleration model remains adequate.</p>",
+    "body": "<p>A ball released from rest travels <i>0.80 m</i> in <i>2.0 s</i>, and its motion is modeled by <span class=\"fl-inline\">D=\\tfrac12at^2</span>. Then</p><span class=\"fl-display\">a=\\frac{2D}{t^2}=\\frac{2(0.80\\,\\mathrm m)}{(2.0\\,\\mathrm s)^2}=0.40\\,\\mathrm{m\\,s^{-2}}</span><p>At <i>t=5.0 s</i>, the predicted displacement is</p><span class=\"fl-display\">D=\\frac12(0.40)(5.0)^2\\,\\mathrm m=5.0\\,\\mathrm m</span><p>The extrapolation is justified only while the same acceleration model remains adequate.</p>",
     "heading": "Worked example 1: infer acceleration from an inclined-plane datum",
     "kind": "example"
    },
