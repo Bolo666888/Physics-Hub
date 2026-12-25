@@ -82,7 +82,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 5,
-  "why": "<p><i>x'=1.25(600-600)=0</i> and <i>ct'=1.25(1000-360)=800 m</i>.</p><p><b>Diagnostic note.</b> The invariant is <i>1000<sup>2</sup>-600<sup>2</sup>=800<sup>2</sup></i>, providing an immediate numerical audit.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\beta=0.60</span> and <span class=\"fl-inline\">\\gamma=1.25</span>. Both <span class=\"fl-inline\">ct</span> and <span class=\"fl-inline\">x</span> are lengths, so each transformed coordinate is obtained from a difference in meters.</p><span class=\"fl-display\">x'=1.25(600-0.60\\cdot1000)=0</span><span class=\"fl-display\">ct'=1.25(1000-0.60\\cdot600)\\,\\mathrm m</span><span class=\"fl-display\">=800\\,\\mathrm m.</span><p>The invariant check is <span class=\"fl-inline\">1000^2-600^2=800^2</span>. This event lies on the moving origin's worldline.</p>",
   "other": {
    "A": "<p>It uses plus signs as if applying an inverse boost and gives inconsistent interval change.</p>",
    "B": "<p>Although <i>x'=0</i>, the transformed time lacks the required Lorentz factor.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-12": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The time contribution dominates, so <i>Δ s<sup>2</sup>&gt;0</i> under the stated signature.</p><p><b>Diagnostic note.</b> Interval class is invariant even though the numerical time and space differences separately change.</p>",
+  "why": "<p>The interval is the difference between a time contribution and the full spatial separation squared.</p><span class=\"fl-display\">\\Delta s^2=c^2\\Delta t^2-|\\Delta\\mathbf r|^2.</span><p>The given inequality makes this positive for the chapter's signature. In any other inertial frame the interval has the same value and remains timelike.</p>",
   "other": {
    "B": "<p>Spacelike separation requires spatial distance to dominate.</p>",
    "C": "<p>Null separation requires equality.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 7,
-  "why": "<p><i>Δ s<sup>2</sup>=300<sup>2</sup>-600<sup>2</sup>&lt;0</i>, so the pair is spacelike.</p><p><b>Diagnostic note.</b> A hypothetical direct influence would need <i>600 m/(1 μs)=2c</i>.</p>",
+  "why": "<p>Light travels <span class=\"fl-inline\">300\\,\\mathrm m</span> in <span class=\"fl-inline\">1.00\\,\\mu\\mathrm s</span>. Compare this length with the separation using the signed squared interval.</p><span class=\"fl-display\">\\Delta s^2=(300^2-600^2)\\,\\mathrm{m^2}</span><span class=\"fl-display\">=-2.70\\times10^5\\,\\mathrm{m^2}.</span><p>The interval is spacelike. A direct signal between the events would need speed <span class=\"fl-inline\">2c</span>.</p>",
   "other": {
    "A": "<p>A positive time coordinate does not determine interval class.</p>",
    "B": "<p>Light covers only <i>300 m</i> during the interval, not <i>600 m</i>.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Proper times are <i>4.00(0.80)=3.20</i> hours and <i>3.00(0.60)=1.80</i> hours, totaling <i>5.00</i> hours.</p><p><b>Diagnostic note.</b> Proper time is path-dependent and additive along the actual piecewise worldline.</p>",
+  "why": "<p>The clock accumulates proper time along each segment. In the given lab frame, multiply each duration by the corresponding <span class=\"fl-inline\">\\sqrt{1-\\beta^2}</span> and add.</p><span class=\"fl-display\">\\Delta\\tau=[4.00(0.80)+3.00(0.60)]\\,\\mathrm h</span><span class=\"fl-display\">=5.00\\,\\mathrm h.</span><p>Both terms are smaller than their lab durations, so the result is below the laboratory's seven hours.</p>",
   "other": {
    "A": "<p>Seven hours is laboratory coordinate time.</p>",
    "B": "<p>This value applies an unsuitable single factor or arithmetic average.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 9,
-  "why": "<p><i>Δ t=Δ x/c=3000 s=50.0 min</i>.</p><p><b>Diagnostic note.</b> Any earlier causal claim requires prior information, a shorter actual distance, or physics outside the assumed signal limit.</p>",
+  "why": "<p>The earliest causal arrival is on the light cone. Divide the distance by the vacuum light speed and convert the travel time into minutes.</p><span class=\"fl-display\">\\Delta t_{\\rm min}=\\frac{9.00\\times10^{11}\\,\\mathrm m}{3.00\\times10^8\\,\\mathrm{m/s}}</span><span class=\"fl-display\">=3000\\,\\mathrm s=50.0\\,\\mathrm{min}.</span><p>An earlier report could use prior information but could not carry news sent from this event.</p>",
   "other": {
    "A": "<p>This is smaller by a factor of one thousand.</p>",
    "B": "<p>Three hundred seconds covers only <i>9.00×10<sup>10</sup> m</i>.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 10,
-  "why": "<p>It follows by substituting velocity addition into <i>1-u'<sup>2</sup>/c<sup>2</sup></i> and taking the reciprocal square root.</p><p><b>Diagnostic note.</b> Multiplying this identity by <i>mc<sup>2</sup></i> produces <i>E'=γ<sub>V</sub>(E-Vp<sub>x</sub>)</i> without assuming the answer.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">D=1-u_xV/c^2</span>. Squaring the transformed longitudinal and transverse velocities and combining them gives</p><span class=\"fl-display\">1-\\frac{u'^2}{c^2}=\\frac{1-u^2/c^2}{\\gamma_V^2D^2}.</span><p>Take the positive reciprocal square root to get <span class=\"fl-inline\">\\gamma_{u'}=\\gamma_V\\gamma_u D</span>. Multiplying by <span class=\"fl-inline\">mc^2</span> then yields <span class=\"fl-inline\">E'=\\gamma_V(E-Vp_x)</span>.</p>",
   "other": {
    "A": "<p>It omits dependence on the particle's direction and is generally false.</p>",
    "C": "<p>Lorentz factors do not add.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 10,
-  "why": "<p><i>E'=1.25(5-1.8)=4.00 GeV</i> and <i>p'<sub>x</sub>c=1.25(3-3)=0</i>.</p><p><b>Diagnostic note.</b> The particle is not at rest because <i>p'<sub>y</sub>=2.00 GeV/c</i>.</p>",
+  "why": "<p>Boost along <span class=\"fl-inline\">+x</span> with <span class=\"fl-inline\">\\beta=0.60</span> and <span class=\"fl-inline\">\\gamma=1.25</span>. In GeV for both <span class=\"fl-inline\">E</span> and <span class=\"fl-inline\">p_xc</span>, the transformed quantities are</p><span class=\"fl-display\">E'=1.25(5-0.60\\cdot3)=4.00</span><span class=\"fl-display\">p'_xc=1.25(3-0.60\\cdot5)=0.</span><p>The boost leaves <span class=\"fl-inline\">p'_y=2.00\\,\\mathrm{GeV}/c</span>. Vanishing longitudinal momentum therefore does not put the particle at rest.</p>",
   "other": {
    "A": "<p>It subtracts components without the correct Lorentz mixing.</p>",
    "B": "<p>Transverse momentum remains <i>2.00 GeV/c</i>, but that is not <i>p'<sub>x</sub></i>.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-17', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 11,
-  "why": "<p><i>√((1-0.8)/(1+0.8))=1/3</i>.</p><p><b>Diagnostic note.</b> The wavelength therefore becomes three times longer in the chasing observer's frame.</p>",
+  "why": "<p>For a forward photon <span class=\"fl-inline\">p_x=E/c</span>. The energy transformation therefore gives <span class=\"fl-inline\">E'=\\gamma(1-\\beta)E</span>. Since energy is proportional to frequency,</p><span class=\"fl-display\">\\frac{\\nu'}{\\nu}=\\sqrt{\\frac{1-\\beta}{1+\\beta}}</span><span class=\"fl-display\">=\\sqrt{\\frac{0.20}{1.80}}=\\frac13.</span><p>The observer measures a wavelength three times as long, with unchanged propagation speed.</p>",
   "other": {
    "A": "<p>Three is the blueshift for moving toward the photon.</p>",
    "B": "<p><i>5/3</i> is the observer's Lorentz factor, not the full Doppler factor.</p>",

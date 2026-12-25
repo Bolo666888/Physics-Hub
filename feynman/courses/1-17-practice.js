@@ -97,7 +97,8 @@ Feynman.add('1-17', 'practice', {
     "<i>x'=0, ct'=640 m</i>",
     "<i>x'=750 m, ct'=1250 m</i>",
     "<i>x'=0, ct'=800 m</i>"
-   ]
+   ],
+   "section": "1"
   },
   {
    "id": "MCQ-10",
@@ -124,13 +125,14 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Two events satisfy <i>c|Δ t|&gt;|Δ</i><b><i>x</i></b><i>|</i>. How are they classified?</p>",
+   "prompt": "<p>Two events satisfy <span class=\"fl-inline\">c|\\Delta t|&gt;|\\Delta\\mathbf r|</span>, where <span class=\"fl-inline\">\\Delta\\mathbf r</span> is their entire spatial displacement. How are they classified?</p>",
    "choices": [
     "Timelike",
     "Spacelike",
     "Null",
     "Coincident"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-13",
@@ -185,7 +187,8 @@ Feynman.add('1-17', 'practice', {
     "Null because light travels <i>300 m</i> in <i>1.00 μs</i>",
     "Coincident because the units differ",
     "Spacelike because <i>600 m&gt;cΔ t=300 m</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-18",
@@ -196,7 +199,8 @@ Feynman.add('1-17', 'practice', {
     "<i>5.60 h</i>",
     "<i>4.20 h</i>",
     "<i>5.00 h</i>"
-   ]
+   ],
+   "section": "2"
   },
   {
    "id": "MCQ-19",
@@ -256,13 +260,14 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>An event is <i>9.00×10<sup>11</sup> m</i> away. What is the earliest a causal signal sent at that event can arrive?</p>",
+   "prompt": "<p>A receiver is at rest in the frame where a distant event occurs <span class=\"fl-inline\">9.00\\times10^{11}\\,\\mathrm m</span> away. How soon after that event can a causal signal sent from it reach the receiver?</p>",
    "choices": [
     "<i>3.00 s</i>",
     "<i>300 s</i>",
     "<i>30.0 min</i>",
     "<i>50.0 min</i>"
-   ]
+   ],
+   "section": "3"
   },
   {
    "id": "MCQ-25",
@@ -339,7 +344,8 @@ Feynman.add('1-17', 'practice', {
     "<i>γ<sub>u'</sub>=γ<sub>V</sub>γ<sub>u</sub>(1-u<sub>x</sub>V/c<sup>2</sup>)</i>",
     "<i>γ<sub>u'</sub>=γ<sub>V</sub>+γ<sub>u</sub></i>",
     "<i>γ<sub>u'</sub>=1-u<sub>x</sub>V/c<sup>2</sup></i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-32",
@@ -350,7 +356,8 @@ Feynman.add('1-17', 'practice', {
     "<i>E'=4.00 GeV, p'<sub>x</sub>=2.00 GeV/c</i>",
     "<i>E'=4.00 GeV, p'<sub>x</sub>=0</i>",
     "<i>E'=5.00 GeV, p'<sub>x</sub>=0</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-33",
@@ -372,7 +379,8 @@ Feynman.add('1-17', 'practice', {
     "<i>5/3</i>",
     "<i>3/5</i>",
     "<i>1/3</i>"
-   ]
+   ],
+   "section": "4"
   },
   {
    "id": "MCQ-35",
