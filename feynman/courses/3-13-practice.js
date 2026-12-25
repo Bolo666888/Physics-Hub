@@ -639,7 +639,8 @@ Feynman.add('3-13', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Lattice current",
-   "prompt": "<p>A stationary Bloch wave is to be assigned a probability current across each bond.</p><p><b>(a) (3 points)</b> Derive the probability current across bond <i>n→ n+1</i> from the discrete continuity equation.</p><p><b>(b) (3 points)</b> Evaluate the bond current for <i>C<sub>n</sub>=C<sub>0</sub>e<sup>iknb</sup></i> and relate it to the exact group velocity.</p><p><b>(c) (3 points)</b> Check the current under <i>k→-k</i> and at both band edges, distinguishing current from phase velocity.</p><p><b>(d) (3 points)</b> For transmission into a different band or lead, write the group-velocity factor required in the transmitted probability.</p>"
+   "prompt": "<p>A stationary Bloch wave is to be assigned a probability current across each bond.</p><p><b>(a) (3 points)</b> Derive the probability current across bond <i>n→ n+1</i> from the discrete continuity equation.</p><p><b>(b) (3 points)</b> Evaluate the bond current for <i>C<sub>n</sub>=C<sub>0</sub>e<sup>iknb</sup></i> and relate it to the exact group velocity.</p><p><b>(c) (3 points)</b> Check the current under <i>k→-k</i> and at both band edges, distinguishing current from phase velocity.</p><p><b>(d) (3 points)</b> For transmission into a different band or lead, write the group-velocity factor required in the transmitted probability.</p>",
+   "section": "3"
   },
   {
    "id": "FRQ-07",
@@ -652,19 +653,22 @@ Feynman.add('3-13', 'practice', {
    "id": "FRQ-08",
    "page": 16,
    "title": "Anisotropic mass tensor",
-   "prompt": "<p>The three hopping energies and cell lengths differ by crystallographic direction.</p><p><b>(a) (3 points)</b> For unequal <i>A<sub>i</sub></i> and <i>b<sub>i</sub></i>, define the inverse-effective-mass tensor from the k-space Hessian near a minimum.</p><p><b>(b) (3 points)</b> Derive its three principal-axis components and the quadratic constant-energy surface.</p><p><b>(c) (3 points)</b> State the same-sign curvature condition for a true extremum and show how the isotropic spherical limit is recovered.</p><p><b>(d) (3 points)</b> Rotate away from the principal axes and explain why off-diagonal tensor components appear while principal masses remain invariant.</p>"
+   "prompt": "<p>The three hopping energies and cell lengths differ by crystallographic direction.</p><p><b>(a) (3 points)</b> For unequal <i>A<sub>i</sub></i> and <i>b<sub>i</sub></i>, define the inverse-effective-mass tensor from the k-space Hessian near a minimum.</p><p><b>(b) (3 points)</b> Derive its three principal-axis components and the quadratic constant-energy surface.</p><p><b>(c) (3 points)</b> State the same-sign curvature condition for a true extremum and show how the isotropic spherical limit is recovered.</p><p><b>(d) (3 points)</b> Rotate away from the principal axes and explain why off-diagonal tensor components appear while principal masses remain invariant.</p>",
+   "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 16,
    "title": "Multiple lattice bands",
-   "prompt": "<p>Each site retains two localized orbitals with different on-site energies and symmetry-allowed mixing.</p><p><b>(a) (3 points)</b> For two retained orbitals per cell, count the uncoupled Bloch states and sketch their two bare bands.</p><p><b>(b) (3 points)</b> Diagonalize a two-by-two crossing with coupling <i>V</i> and derive the minimum avoided gap.</p><p><b>(c) (3 points)</b> Track normalization, total state count, and exchange of orbital character across the avoided crossing.</p><p><b>(d) (3 points)</b> If symmetry forces <i>V=0</i>, determine whether the crossing remains exact and what perturbation can open it.</p>"
+   "prompt": "<p>Each site retains two localized orbitals with different on-site energies and symmetry-allowed mixing.</p><p><b>(a) (3 points)</b> For two retained orbitals per cell, count the uncoupled Bloch states and sketch their two bare bands.</p><p><b>(b) (3 points)</b> Diagonalize a two-by-two crossing with coupling <i>V</i> and derive the minimum avoided gap.</p><p><b>(c) (3 points)</b> Track normalization, total state count, and exchange of orbital character across the avoided crossing.</p><p><b>(d) (3 points)</b> If symmetry forces <i>V=0</i>, determine whether the crossing remains exact and what perturbation can open it.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Hole bookkeeping",
-   "prompt": "<p>One electron is removed from an otherwise full inversion-symmetric band.</p><p><b>(a) (3 points)</b> Show explicitly why the current of a completely filled inversion-symmetric band cancels pairwise.</p><p><b>(b) (3 points)</b> Remove one electron at wave number <i>k</i> and define the corresponding hole charge, momentum convention, and current.</p><p><b>(c) (3 points)</b> Add the missing electron contribution back and verify recovery of the neutral zero-current filled-band reference.</p><p><b>(d) (3 points)</b> State why this hole is not a positron and identify a measurement that distinguishes the quasiparticle convention.</p>"
+   "prompt": "<p>One electron is removed from an otherwise full inversion-symmetric band.</p><p><b>(a) (3 points)</b> Show explicitly why the current of a completely filled inversion-symmetric band cancels pairwise.</p><p><b>(b) (3 points)</b> Remove one electron at wave number <i>k</i> and define the corresponding hole charge, momentum convention, and current.</p><p><b>(c) (3 points)</b> Add the missing electron contribution back and verify recovery of the neutral zero-current filled-band reference.</p><p><b>(d) (3 points)</b> State why this hole is not a positron and identify a measurement that distinguishes the quasiparticle convention.</p>",
+   "section": "5"
   },
   {
    "id": "FRQ-11",
