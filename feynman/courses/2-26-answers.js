@@ -82,11 +82,11 @@ Feynman.add('2-26', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The emission time changes with the observation event. Differentiating the velocity in a retarded potential therefore introduces the acceleration at emission by the chain rule.</p><span class=\"fl-display\">\\partial_t\\mathbf v(t_r)=\\mathbf a(t_r)\\,\\partial_t t_r</span><p>For a point source the acceleration-dependent radiation field falls as <span class=\"fl-inline\">1/R</span> at large distance, whereas the velocity field falls as <span class=\"fl-inline\">1/R^2</span>.</p>",
+  "why": "<p>At a fixed detector let <span class=\"fl-inline\">R=|\\mathbf x-\\mathbf x_q(t_r)|</span> and let <span class=\"fl-inline\">\\hat{\\mathbf n}</span> point from the emission point to the detector. A moving source changes the distance at the rate <span class=\"fl-inline\">dR/dt_r=-\\hat{\\mathbf n}\\cdot\\mathbf v(t_r)</span>. Differentiate <span class=\"fl-inline\">t=t_r+R/c</span> and invert.</p><span class=\"fl-display\">\\frac{\\partial t_r}{\\partial t}=\\frac{1}{1-\\hat{\\mathbf n}\\cdot\\mathbf v(t_r)/c}</span><p>Now apply the chain rule to the velocity in the retarded potential.</p><span class=\"fl-display\">\\partial_t\\mathbf v(t_r)=\\mathbf a(t_r)\\,\\partial_t t_r</span><p>For a point charge this differentiation supplies acceleration terms. The radiation field falls as <span class=\"fl-inline\">1/R</span> at large distance, while the velocity field falls as <span class=\"fl-inline\">1/R^2</span>.</p>",
   "other": {
-   "B": "<p>The quantities have different dimensions and roles.</p>",
-   "C": "<p>The radiation field is gauge invariant.</p>",
-   "D": "<p>They are derivatives of the potentials.</p>"
+   "B": "<p>In the point-charge potential the denominator contains the emission distance and radial velocity factor. The source acceleration first enters when taking derivatives to obtain the fields.</p>",
+   "C": "<p>One derivative of the source distance brings in a source velocity. To produce acceleration with a single derivative one needs the dependence on velocity itself.</p>",
+   "D": "<p>A field and a potential have different units. Differentiation of the potentials at a common observation event produces both the velocity and the acceleration parts of the field.</p>"
   }
  },
  "MCQ-10": {
@@ -94,9 +94,9 @@ Feynman.add('2-26', 'answers', {
   "page": 8,
   "why": "<p>A field reading belongs to a specific detector event. Under an <span class=\"fl-inline\">x</span> boost, transform the detector's time and position along with the source trajectory, current and fields. For a detector at rest at <span class=\"fl-inline\">x=x_0</span> in the lab, eliminating lab time gives</p><span class=\"fl-display\">x'=\\frac{x_0}{\\gamma}-vt'.</span><p>The detector moves at <span class=\"fl-inline\">-v</span> in the primed description. Holding <span class=\"fl-inline\">x'</span> fixed instead would sample another path.</p>",
   "other": {
-   "A": "<p>Transforming only the components without matching the observation event can compare the field at two different physical points.</p>",
-   "B": "<p>Charge is invariant, while event and current components transform.</p>",
-   "D": "<p>All inertial frames use the same <i>c</i>.</p>"
+   "A": "<p>This would describe a detector at rest in the new frame. The original detector moves in that frame.</p>",
+   "B": "<p>A boost mixes position and time. Keeping the old time while transforming only the source positions can assign a reading to the wrong source history.</p>",
+   "D": "<p>The contracted separation gives the intercept at <span class=\"fl-inline\">t'=0</span>. For subsequent readings the detector position contains the additional term <span class=\"fl-inline\">-vt'</span>.</p>"
   }
  },
  "MCQ-11": {
@@ -104,9 +104,9 @@ Feynman.add('2-26', 'answers', {
   "page": 9,
   "why": "<p>Check the signs under <span class=\"fl-inline\">\\mathbf A\\to\\mathbf A+\\nabla\\chi</span> and <span class=\"fl-inline\">\\phi\\to\\phi-\\partial_t\\chi</span>. The extra terms in <span class=\"fl-inline\">-\\nabla\\phi-\\partial_t\\mathbf A</span> cancel by equality of mixed derivatives.</p><span class=\"fl-display\">\\nabla\\partial_t\\chi-\\partial_t\\nabla\\chi=\\mathbf0</span><p>For static potentials the same formula gives the familiar field down the potential gradient.</p>",
   "other": {
-   "A": "<p>Both signs reverse. In the static limit this would point the electric field toward increasing potential.</p>",
-   "B": "<p>That defines magnetic field.</p>",
-   "C": "<p>This is not a vector and omits spatial variation.</p>"
+   "A": "<p>In a time-independent potential this would direct a positive test charge uphill in electric potential. The work done by the field is the decrease in potential energy.</p>",
+   "B": "<p>With this relative sign a change of gauge adds two copies of <span class=\"fl-inline\">\\nabla\\partial_t\\chi</span>. The physical electric field must be independent of the gauge function.</p>",
+   "C": "<p>This gradient has zero curl for smooth <span class=\"fl-inline\">\\phi</span>. A changing magnetic field requires a circulating electric field that the vector potential supplies.</p>"
   }
  },
  "MCQ-12": {
@@ -114,9 +114,9 @@ Feynman.add('2-26', 'answers', {
   "page": 9,
   "why": "<p>The profile depends on <span class=\"fl-inline\">x-vt</span>, so <span class=\"fl-inline\">\\partial_t\\phi=-v\\partial_x\\phi</span>. Substitution into <span class=\"fl-inline\">A_x=v\\phi/c^2</span> shows how the time derivative reduces the longitudinal field.</p><span class=\"fl-display\">E_x=-(1-\\beta^2)\\partial_x\\phi</span><p>Omitting that correction makes any nonzero longitudinal result too large by <span class=\"fl-inline\">\\gamma^2</span>.</p>",
   "other": {
-   "A": "<p>Here <span class=\"fl-inline\">A_z</span> vanishes everywhere in this gauge, so its <span class=\"fl-inline\">y</span> derivative cannot correct the electric field.</p>",
-   "C": "<p>Source derivatives are not added to the field definition.</p>",
-   "D": "<p>This is a field constraint, not a potential term.</p>"
+   "A": "<p>This sign would reinforce the scalar contribution for a translating profile, giving a factor <span class=\"fl-inline\">1+\\beta^2</span> where cancellation is required.</p>",
+   "C": "<p>That doubles even the static result. When <span class=\"fl-inline\">v=0</span>, the vector potential vanishes and the scalar gradient already gives the complete Coulomb field.</p>",
+   "D": "<p>The profile translates past the observer. At a fixed lab point <span class=\"fl-inline\">A_x</span> varies with <span class=\"fl-inline\">x-vt</span> even when <span class=\"fl-inline\">v</span> stays constant.</p>"
   }
  },
  "MCQ-13": {
@@ -124,9 +124,9 @@ Feynman.add('2-26', 'answers', {
   "page": 10,
   "why": "<p>For positive charge the uniform-motion formula multiplies the present displacement by a positive factor that depends on angle. For motion along <span class=\"fl-inline\">+x</span>, the arrows ahead and behind point toward <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">-x</span>, and those above and below point toward <span class=\"fl-inline\">+y</span> and <span class=\"fl-inline\">-y</span>. A negative charge reverses all four arrows.</p>",
   "other": {
-   "B": "<p>Direction depends on observation point.</p>",
-   "C": "<p>It has longitudinal components except on the transverse plane.</p>",
-   "D": "<p>Retardation is already incorporated in the uniform-motion formula. At a point beside the charge the radial direction is perpendicular to its velocity even though the emission point lies farther back.</p>"
+   "B": "<p>The velocity field points along <span class=\"fl-inline\">\\hat{\\mathbf n}-\\mathbf v/c</span>. Multiplying by the emission distance gives the displacement from the present position for uniform motion.</p>",
+   "C": "<p>Directly ahead of the charge the electric field points along the motion. The transverse enhancement affects strength, without removing the axial field.</p>",
+   "D": "<p>At a point both ahead of and above the charge the displacement has longitudinal and transverse components. Both survive in the electric field.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('2-26', 'answers', {
   "page": 10,
   "why": "<p>The angular factor is <span class=\"fl-inline\">(1-\\beta^2)/(1-\\beta^2\\sin^2\\theta)^{3/2}</span>. Directly ahead, <span class=\"fl-inline\">\\sin\\theta=0</span>, so only the numerator remains. At <span class=\"fl-inline\">\\beta=0.8</span> the field is <span class=\"fl-inline\">1-0.8^2=0.36</span> times the static field at that distance.</p>",
   "other": {
-   "A": "<p>It diverges incorrectly at low speed.</p>",
-   "B": "<p>This predicts enhancement rather than suppression.</p>",
-   "D": "<p>That is the transverse enhancement factor.</p>"
+   "A": "<p>The longitudinal field is unchanged at a fixed event under a boost parallel to it. The resting charge's distance to that event is <span class=\"fl-inline\">\\gamma</span> times the lab separation, so the inverse square gives two powers.</p>",
+   "B": "<p>This would enhance the axial field. At the same lab distance the rest-frame displacement is larger, reducing the Coulomb field there.</p>",
+   "D": "<p>This enhancement applies in the equatorial plane. Directly ahead there is no transverse electric component to receive that factor.</p>"
   }
  },
  "MCQ-15": {
@@ -144,9 +144,9 @@ Feynman.add('2-26', 'answers', {
   "page": 10,
   "why": "<p>At a side point <span class=\"fl-inline\">\\sin^2\\theta=1</span>. The denominator of the angular factor contributes one more square root than its numerator, giving</p><span class=\"fl-display\">\\frac{E_{\\rm side}}{E_C}=\\frac{1-\\beta^2}{(1-\\beta^2)^{3/2}}=\\gamma .</span><p>At <span class=\"fl-inline\">\\beta=0.6</span> the ratio is <span class=\"fl-inline\">1/0.8=1.25</span>, while the axial ratio is <span class=\"fl-inline\">0.64</span>.</p>",
   "other": {
-   "A": "<p>That applies on the axis.</p>",
-   "C": "<p>This would eliminate the static Coulomb limit.</p>",
-   "D": "<p>The transverse enhancement depends on speed squared. At <span class=\"fl-inline\">\\beta=0.6</span> this option predicts suppression to <span class=\"fl-inline\">0.4</span> instead of enhancement.</p>"
+   "A": "<p>The axial result uses <span class=\"fl-inline\">\\sin\\theta=0</span>. At a side point the angular denominator is <span class=\"fl-inline\">(1-\\beta^2)^{3/2}</span> and cannot be dropped.</p>",
+   "C": "<p>At equal transverse distance a pure Coulomb field gains one factor of <span class=\"fl-inline\">\\gamma</span> in the boost. Squaring that factor would describe a change of electric energy density.</p>",
+   "D": "<p>The transverse distance stays unchanged in the boost, but the transverse electric component transforms. The unchanged distance alone is insufficient to recover the lab field.</p>"
   }
  },
  "MCQ-16": {

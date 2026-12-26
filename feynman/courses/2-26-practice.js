@@ -102,21 +102,21 @@ Feynman.add('2-26', 'practice', {
    "prompt": "<p>The usual retarded point-charge potentials depend on source position and velocity. How can the derived fields also contain acceleration?</p>",
    "choices": [
     "Differentiating retarded position and velocity brings in retarded acceleration.",
-    "Acceleration is equal to scalar potential.",
-    "Acceleration appears from a gauge error.",
-    "The fields are unrelated to potentials."
+    "The second time derivative of source position is already an explicit factor in the retarded scalar potential.",
+    "The extra term comes solely from differentiating the inverse distance <span class=\"fl-inline\">1/R</span>.",
+    "One subtracts the uniform-motion field at the present position from the retarded potential."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>What must be transformed together with a potential or field?</p>",
+   "prompt": "<p>A detector fixed at <span class=\"fl-inline\">x=x_0</span> records a field history. Besides transforming the field components, what is required to describe the same experiment after a boost along <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
-    "The field components alone suffice.",
-    "Only the numerical charge sign.",
-    "The spacetime event and source description.",
-    "The value of <i>c</i>."
+    "Keep <span class=\"fl-inline\">x'=x_0</span> and allow only the clock reading to change.",
+    "Use the transformed source coordinates at the old numerical time for every reading.",
+    "Transform the sequence of detector events and the source worldlines together.",
+    "Contract <span class=\"fl-inline\">x_0</span> to <span class=\"fl-inline\">x_0/\\gamma</span> and hold that position fixed in the new frame."
    ],
    "section": "1"
   },
@@ -126,8 +126,8 @@ Feynman.add('2-26', 'practice', {
    "prompt": "<p>Which definition gives electric field from time-dependent potentials?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mathbf E=\\nabla\\phi+\\partial_t\\mathbf A</span>",
-    "<span class=\"fl-inline\">\\mathbf E=\\nabla\\times\\mathbf A</span>",
-    "<span class=\"fl-inline\">\\mathbf E=-\\partial_t\\phi</span>",
+    "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi+\\partial_t\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>",
     "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span>"
    ],
    "section": "2"
@@ -137,10 +137,10 @@ Feynman.add('2-26', 'practice', {
    "page": 8,
    "prompt": "<p>For uniform motion along <span class=\"fl-inline\">x</span> use the boosted Coulomb potentials with <span class=\"fl-inline\">A_x=v\\phi/c^2</span> and <span class=\"fl-inline\">A_y=A_z=0</span>. Which term must be combined with <span class=\"fl-inline\">-\\partial_x\\phi</span> to find the longitudinal electric field?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\partial_y A_z</span>",
+    "<span class=\"fl-inline\">+\\partial_t A_x</span>",
     "<span class=\"fl-inline\">-\\partial_t A_x</span>",
-    "<span class=\"fl-inline\">\\partial_t\\rho</span> added directly",
-    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf B</span>"
+    "<span class=\"fl-inline\">-\\partial_x\\phi</span> a second time",
+    "No correction, since the source velocity is constant."
    ],
    "section": "2"
   },
@@ -150,9 +150,9 @@ Feynman.add('2-26', 'practice', {
    "prompt": "<p>A positive charge moves uniformly. Let <span class=\"fl-inline\">\\mathbf R</span> point from its present position to the observation point. Which direction does its electric field have?</p>",
    "choices": [
     "Radially outward along <span class=\"fl-inline\">\\mathbf R</span>.",
-    "Always opposite the velocity.",
+    "Radially outward from the retarded position alone.",
     "Always transverse to the velocity.",
-    "Always toward the charge's retarded position."
+    "Along the velocity at every point ahead of the charge."
    ],
    "section": "2"
   },
@@ -161,7 +161,7 @@ Feynman.add('2-26', 'practice', {
    "page": 8,
    "prompt": "<p>A charge moves uniformly with speed <span class=\"fl-inline\">\\beta c</span>. What factor multiplies the Coulomb field directly ahead at the same distance from its present position?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\beta^{-1}</span>",
+    "<span class=\"fl-inline\">\\gamma^{-1}</span>",
     "<span class=\"fl-inline\">\\gamma^2</span>",
     "<span class=\"fl-inline\">1-\\beta^2=\\gamma^{-2}</span>",
     "<span class=\"fl-inline\">\\gamma</span>"
@@ -175,8 +175,8 @@ Feynman.add('2-26', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">\\gamma^{-2}</span>",
     "<span class=\"fl-inline\">\\gamma</span>",
-    "<span class=\"fl-inline\">\\beta^2</span>",
-    "<span class=\"fl-inline\">1-\\beta</span>"
+    "<span class=\"fl-inline\">\\gamma^2</span>",
+    "<span class=\"fl-inline\">1</span>"
    ],
    "section": "2"
   },
