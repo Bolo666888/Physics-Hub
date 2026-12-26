@@ -98,7 +98,7 @@ Feynman.add('1-17', 'lessons', [
     "heading": "Self-check · Turning back at the speed change",
     "kind": "check",
     "body": "<p>Suppose the second leg of Worked Example 4 is at <span class=\"fl-inline\">-0.80c</span>. Where does the probe finish, and how far apart are the readings on departure and return if the probe and station clocks started together?</p>",
-    "answer": "<p>The signed displacements cancel because <span class=\"fl-inline\">4(0.60)=3(0.80)</span>. Reversing a velocity leaves its square unchanged, so the probe still accumulates <span class=\"fl-inline\">3.20+1.80=5.00\\ \\mathrm h</span>. It reunites with the stationary clock, which has advanced <span class=\"fl-inline\">7.00\\ \\mathrm h</span>. Their final difference is <span class=\"fl-inline\">2.00\\ \\mathrm h</span>, and they can compare directly at the same event.</p>"
+    "answer": "<p>In station coordinates the two legs have opposite displacements. Measured in light-hours they add to <span class=\"fl-inline\">4(0.60)-3(0.80)=0</span>. Both clocks meet again at the station.</p><p>The proper time on each leg depends on the square of the velocity. In hours the probe records</p><span class=\"fl-display\">\\Delta\\tau=4\\sqrt{1-0.60^2}+3\\sqrt{1-0.80^2}=3.20+1.80=5.00.</span><p>The station clock advances <span class=\"fl-inline\">4+3=7.00\\,\\mathrm h</span>. Their difference at reunion is <span class=\"fl-inline\">2.00\\,\\mathrm h</span>, measurable at one event with no correction for signal travel time.</p>"
    }
   ]
  },
@@ -148,7 +148,7 @@ Feynman.add('1-17', 'lessons', [
     "heading": "Self-check · Passing the telescope on the way back",
     "kind": "check",
     "body": "<p>A second traveler passes Earth at the same reception event but heads away from the star at <span class=\"fl-inline\">0.60c</span>. What star-clock reading is simultaneous for this traveler, and when does Earth receive its light?</p>",
-    "answer": "<p>Keep the star on the positive <span class=\"fl-inline\">x</span> side and change the sign of <span class=\"fl-inline\">V</span>. The simultaneous star reading becomes <span class=\"fl-inline\">10.0-0.60(4.00)=7.60\\ \\mathrm{yr}</span>. A four-year light travel time puts its reception on Earth at year <span class=\"fl-inline\">11.6</span>. The traveler passing Earth in year <span class=\"fl-inline\">10.0</span> still sees the image of year <span class=\"fl-inline\">6.0</span>.</p>"
+    "answer": "<p>Put the star at <span class=\"fl-inline\">x=+4.00</span> light-years and use <span class=\"fl-inline\">V=-0.60c</span>. Setting the traveler’s time difference to zero in the Lorentz transformation gives <span class=\"fl-inline\">\\Delta t=V\\Delta x/c^2</span>. In Earth years the simultaneous star reading is</p><span class=\"fl-display\">t_{\\rm star}=10.0+(-0.60)(4.00)=7.60.</span><p>Its light reaches Earth four years later, at year <span class=\"fl-inline\">11.6</span>. At the crossing in year <span class=\"fl-inline\">10.0</span>, both travelers see the light emitted in year <span class=\"fl-inline\">6.0</span>. Their assignments of simultaneity can differ while they receive the same light.</p>"
    }
   ]
  },
@@ -287,7 +287,7 @@ Feynman.add('1-17', 'lessons', [
     "heading": "Self-check · Positive energy and a negative squared mass",
     "kind": "check",
     "body": "<p>An instrument reports <span class=\"fl-inline\">8.00\\,\\mathrm{GeV}</span> of energy and <span class=\"fl-inline\">12.0\\,\\mathrm{GeV}/c</span> of momentum for a particle of known mass <span class=\"fl-inline\">5.00\\,\\mathrm{GeV}/c^2</span>. Does the energy entry have to be an error?</p>",
-    "answer": "<p>If the entry meant total energy, the squared rest energy would be <span class=\"fl-inline\">8^2-12^2=-80</span> in <span class=\"fl-inline\">\\mathrm{GeV}^2</span>, inconsistent with the known mass. If it means kinetic energy, add <span class=\"fl-inline\">5.00\\,\\mathrm{GeV}</span> to obtain <span class=\"fl-inline\">E=13.0\\,\\mathrm{GeV}</span>. The result now satisfies <span class=\"fl-inline\">13^2-12^2=5^2</span>. Check what the instrument reports before rejecting the event.</p>"
+    "answer": "<p>Check whether the instrument reports total or kinetic energy. With total energy <span class=\"fl-inline\">8.00\\,\\mathrm{GeV}</span>, the inferred squared rest energy would be <span class=\"fl-inline\">8^2-12^2=-80</span> in <span class=\"fl-inline\">\\mathrm{GeV}^2</span>, impossible for this particle. If the entry is kinetic energy, first add <span class=\"fl-inline\">mc^2=5.00\\,\\mathrm{GeV}</span>.</p><span class=\"fl-display\">E^2-(pc)^2=\\left[(8+5)^2-12^2\\right]\\mathrm{GeV}^2=25\\,\\mathrm{GeV}^2.</span><p>This agrees with the known mass. The entry is consistent when interpreted as kinetic energy.</p>"
    },
    {
     "heading": "Worked example 17A - Unequal photons and a moving center of momentum",

@@ -223,7 +223,7 @@ Feynman.add('1-16', 'lessons', [
     "body": "<p>If a magnetic field bends a relativistic particle without changing speed, does its momentum change?</p>",
     "heading": "Concept check 5",
     "kind": "check",
-    "answer": "<p>Yes. In <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v</span>, fixed speed keeps <span class=\"fl-inline\">\\gamma</span> and the magnitude of the momentum constant. The momentum vector turns with the velocity. The magnetic force acts perpendicular to both parallel vectors, so its work vanishes while its impulse can be nonzero.</p>"
+    "answer": "<p>Yes. The magnetic force is perpendicular to the velocity, so its power <span class=\"fl-inline\">q(\\mathbf v\\times\\mathbf B)\\cdot\\mathbf v</span> vanishes. The speed and <span class=\"fl-inline\">\\gamma</span> stay fixed, but the direction of <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v</span> changes. If the velocity turns through an angle <span class=\"fl-inline\">\\alpha</span>,</p><span class=\"fl-display\">|\\Delta\\mathbf p|^2=2p^2(1-\\cos\\alpha).</span><p>For a right-angle turn the impulse has magnitude <span class=\"fl-inline\">\\sqrt2\\,p</span>, even though the energy is constant. After a complete circle the net impulse is zero.</p>"
    }
   ]
  },

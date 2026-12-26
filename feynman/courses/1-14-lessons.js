@@ -111,7 +111,7 @@ Feynman.add('1-14', 'lessons', [
     "body": "<p>Can a force do zero work and still change a particle's momentum?</p>",
     "heading": "Concept check 2",
     "kind": "check",
-    "answer": "<p>Yes. Consider the tension on a mass moving in a horizontal circle at constant speed. The tension points radially inward and the displacement is tangent, so the work is zero. After half a turn the momentum has reversed. Its change has magnitude <span class=\"fl-inline\">2mv</span> even though its initial and final magnitudes are equal.</p>"
+    "answer": "<p>Yes. In uniform circular motion a radial tension is perpendicular to the velocity, so its instantaneous power <span class=\"fl-inline\">\\mathbf F\\cdot\\mathbf v</span> vanishes. After half a turn the momentum points the other way,</p><span class=\"fl-display\">\\Delta\\mathbf p=(-\\mathbf p_i)-\\mathbf p_i=-2\\mathbf p_i.</span><p>The impulse has magnitude <span class=\"fl-inline\">2mv</span> even though the initial and final kinetic energies are equal. Work tracks the change in kinetic energy. Impulse tracks a vector change.</p>"
    }
   ]
  },
