@@ -653,7 +653,7 @@ Feynman.add('1-12', 'practice', {
    "id": "FRQ-08",
    "page": 16,
    "title": "Molecular potential and local elasticity",
-   "prompt": "<p>A pair interaction has a smooth potential <i>U(r)</i> with a minimum at <i>r=d</i>.</p><p><b>(a)</b> [3 points] State the derivative conditions for stable equilibrium and relate force to <i>U</i>.</p><p><b>(b)</b> [3 points] Taylor-expand <i>U(d+x)</i> through second order and derive <i>F≈-kx</i>.</p><p><b>(c)</b> [3 points] Sketch or describe aligned <i>U(r)</i> and <i>F(r)</i> graphs, including repulsive and attractive regions.</p><p><b>(d)</b> [3 points] Explain two mechanisms by which a macroscopic solid departs from the local Hooke model.</p>",
+   "prompt": "<p>A pair interaction has a smooth potential <span class=\"fl-inline\">U(r)</span> for <span class=\"fl-inline\">r&gt;0</span>, a steep repulsive core and one minimum at <span class=\"fl-inline\">r=d</span>. The minimum has nonzero curvature. At large <span class=\"fl-inline\">r</span> the attractive force tends to zero and <span class=\"fl-inline\">U(r)</span> approaches zero from below.</p><p><b>(a)</b> [3 points] State the derivative conditions at this minimum and relate the force to <span class=\"fl-inline\">U</span>.</p><p><b>(b)</b> [3 points] Expand <span class=\"fl-inline\">U(d+x)</span> through second order and derive the local spring law <span class=\"fl-inline\">F\\simeq-kx</span>.</p><p><b>(c)</b> [3 points] Sketch or describe <span class=\"fl-inline\">U(r)</span> and <span class=\"fl-inline\">F(r)</span> on aligned separation axes. Identify the repulsive and attractive regions.</p><p><b>(d)</b> [3 points] Explain two mechanisms by which a macroscopic solid departs from the local Hooke model.</p>",
    "section": "3"
   },
   {
