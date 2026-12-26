@@ -93,7 +93,7 @@ Feynman.add('1-11', 'lessons', [
     "heading": "Self-check · Translate only one end of a spring",
     "kind": "check",
     "body": "<p>For <span class=\"fl-inline\">F_1=-k(x_1-x_2)</span> take <span class=\"fl-inline\">k=3\\,\\mathrm{N/m}</span>, <span class=\"fl-inline\">x_1=5\\,\\mathrm m</span> and <span class=\"fl-inline\">x_2=2\\,\\mathrm m</span>. Compare moving the origin <span class=\"fl-inline\">1\\,\\mathrm m</span> to the right with moving only particle 1 that far to the right.</p>",
-    "answer": "<p>Initially <span class=\"fl-inline\">F_1=-3(5-2)=-9\\,\\mathrm N</span>. The new origin gives positions <span class=\"fl-inline\">4</span> and <span class=\"fl-inline\">1\\,\\mathrm m</span>, leaving the force unchanged. Moving only particle 1 gives <span class=\"fl-inline\">F_1=-3(6-2)=-12\\,\\mathrm N</span>. The extra force comes from the changed separation.</p>"
+    "answer": "<p>Initially <span class=\"fl-inline\">F_1=-3(5-2)=-9\\,\\mathrm N</span>. Moving the origin right subtracts one metre from both coordinates. Moving only the first particle right adds one metre to its coordinate and leaves the second fixed. The two new forces are</p><span class=\"fl-display\">F_{\\rm origin}=-3(4-1)\\,\\mathrm N=-9\\,\\mathrm N,</span><span class=\"fl-display\">F_{\\rm particle}=-3(6-2)\\,\\mathrm N=-12\\,\\mathrm N.</span><p>Only the second operation changes the separation. The force change is <span class=\"fl-inline\">-3\\,\\mathrm N</span>, as expected from extending the spring by <span class=\"fl-inline\">1\\,\\mathrm m</span>.</p>"
    }
   ]
  },
@@ -264,7 +264,7 @@ Feynman.add('1-11', 'lessons', [
     "body": "<p>Distinct vectors <span class=\"fl-inline\">\\mathbf A</span> and <span class=\"fl-inline\">\\mathbf B</span> have a common tail. Which way does <span class=\"fl-inline\">\\mathbf A-\\mathbf B</span> point?</p>",
     "heading": "Concept check 5",
     "kind": "check",
-    "answer": "<p>Draw an arrow from the head of <span class=\"fl-inline\">\\mathbf B</span> to the head of <span class=\"fl-inline\">\\mathbf A</span>. Calling that arrow <span class=\"fl-inline\">\\mathbf D</span>, the route along <span class=\"fl-inline\">\\mathbf B</span> then <span class=\"fl-inline\">\\mathbf D</span> ends at the head of <span class=\"fl-inline\">\\mathbf A</span>. Thus <span class=\"fl-inline\">\\mathbf B+\\mathbf D=\\mathbf A</span>, giving <span class=\"fl-inline\">\\mathbf D=\\mathbf A-\\mathbf B</span>. Reversing the arrow gives the opposite difference.</p>"
+    "answer": "<p>Draw an arrow <span class=\"fl-inline\">\\mathbf D</span> from the head of <span class=\"fl-inline\">\\mathbf B</span> to the head of <span class=\"fl-inline\">\\mathbf A</span>. Traveling along <span class=\"fl-inline\">\\mathbf B</span> and then along this arrow must reach the endpoint of <span class=\"fl-inline\">\\mathbf A</span>. Thus</p><span class=\"fl-display\">\\mathbf B+\\mathbf D=\\mathbf A\\quad\\Longrightarrow\\quad \\mathbf D=\\mathbf A-\\mathbf B.</span><p>For <span class=\"fl-inline\">\\mathbf A=(4,1)</span> and <span class=\"fl-inline\">\\mathbf B=(1,3)</span>, the arrow moves three units right and two down. Reversing it gives <span class=\"fl-inline\">(-3,2)</span>, the opposite difference.</p>"
    }
   ]
  },

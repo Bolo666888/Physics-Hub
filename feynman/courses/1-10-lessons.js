@@ -295,7 +295,7 @@ Feynman.add('1-10', 'lessons', [
     "heading": "Self-check · Which energy is reduced by a factor of four?",
     "kind": "check",
     "body": "<p>In the <span class=\"fl-inline\">e=0.50</span> collision the outgoing relative speed is half the incoming one. Why is the final kinetic energy <span class=\"fl-inline\">0.990\\,\\mathrm J</span> instead of one quarter of <span class=\"fl-inline\">1.80\\,\\mathrm J</span>?</p>",
-    "answer": "<p>The speed that halves is the relative speed. The center of mass keeps moving at <span class=\"fl-inline\">1.20\\,\\mathrm{m/s}</span>, carrying <span class=\"fl-inline\">\\tfrac12(1.00)(1.20)^2=0.720\\,\\mathrm J</span> throughout. Only the remaining <span class=\"fl-inline\">1.08\\,\\mathrm J</span> falls to one quarter. The final energy is <span class=\"fl-inline\">0.720+0.270=0.990\\,\\mathrm J</span>.</p>"
+    "answer": "<p>The center of mass still travels at <span class=\"fl-inline\">1.20\\,\\mathrm{m/s}</span>, so its kinetic energy stays at <span class=\"fl-inline\">\\tfrac12(1.00)(1.20)^2=0.720\\,\\mathrm J</span>. Subtract this part before applying the restitution factor <span class=\"fl-inline\">e^2</span> to the energy of relative motion.</p><span class=\"fl-display\">K_f=K_{\\rm cm}+e^2(K_i-K_{\\rm cm})</span><span class=\"fl-display\">=0.720\\,\\mathrm J+0.25(1.80-0.720)\\,\\mathrm J=0.990\\,\\mathrm J.</span><p>Only the initial <span class=\"fl-inline\">1.08\\,\\mathrm J</span> of relative kinetic energy falls to one quarter. An elastic collision with <span class=\"fl-inline\">e=1</span> would preserve both contributions.</p>"
    },
    {
     "heading": "Self-check · Equal masses expelled at different times",
@@ -369,7 +369,7 @@ Feynman.add('1-10', 'lessons', [
     "body": "<p>Does a photon's zero invariant mass imply zero momentum?</p>",
     "heading": "Concept check 5",
     "kind": "check",
-    "answer": "<p>No. In <span class=\"fl-inline\">E^2=p^2c^2+m^2c^4</span>, setting <span class=\"fl-inline\">m=0</span> leaves <span class=\"fl-inline\">p=E/c</span> for positive energy. A photon absorbed by a surface therefore transfers momentum along its direction of travel. This is one way light can exert pressure.</p>"
+    "answer": "<p>The energy–momentum relation includes a rest-energy term. Setting the invariant mass to zero leaves</p><span class=\"fl-display\">E^2=p^2c^2+m^2c^4\\quad\\Longrightarrow\\quad |\\mathbf p|=E/c.</span><p>A photon of positive energy therefore carries momentum. Absorption delivers this momentum to the surface. Normal reflection with unchanged energy reverses it and delivers twice as much normal impulse.</p>"
    }
   ]
  },
