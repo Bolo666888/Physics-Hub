@@ -639,7 +639,7 @@ Feynman.add('2-28', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Poincare stress accounting",
-   "prompt": "<p>A classical charged sphere is kept static by an internal supporting material.</p><p><b>(a) (3 points)</b> Identify the outward traction and the required support.</p><p><b>(b) (3 points)</b> Write the energy–momentum balance for the combined system.</p><p><b>(c) (3 points)</b> Explain why the support matters even in uniform motion.</p><p><b>(d) (3 points)</b> Remove the support and describe what remains conserved.</p>",
+   "prompt": "<p>A thin conducting spherical shell in vacuum carries charge and is held static by internal supporting material.</p><p><b>(a) (3 points)</b> Identify the outward traction and the required support.</p><p><b>(b) (3 points)</b> Write the energy–momentum balance for the combined system.</p><p><b>(c) (3 points)</b> Explain why the support matters even in uniform motion.</p><p><b>(d) (3 points)</b> Remove the support and describe what remains conserved.</p>",
    "section": "3"
   },
   {
