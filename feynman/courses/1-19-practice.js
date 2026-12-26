@@ -632,7 +632,7 @@ Feynman.add('1-19', 'practice', {
    "id": "FRQ-05",
    "page": 16,
    "title": "Triangle and semicircle centroids",
-   "prompt": "<p>A uniform right triangle has base <i>B</i> on <i>y=0</i> and height <i>H</i>.</p><p><b>(a)</b> Derive its centroid height using horizontal strips. <b>(3 points)</b></p><p><b>(b)</b> State the median division measured from the opposite vertex. <b>(3 points)</b></p><p><b>(c)</b> Use Pappus in reverse to derive the centroid distance of a semicircular lamina from its diameter. <b>(3 points)</b></p><p><b>(d)</b> Explain why a semicircular wire has a different centroid and state its distance. <b>(3 points)</b></p>",
+   "prompt": "<p>A uniform right triangle has base <span class=\"fl-inline\">B</span> along <span class=\"fl-inline\">y=0</span> and height <span class=\"fl-inline\">H</span>. In parts (c) and (d) let the semicircle have radius <span class=\"fl-inline\">R</span> and the wire consist of the curved arc alone.</p><p><b>(a)</b> Derive its centroid height using horizontal strips. <b>(3 points)</b></p><p><b>(b)</b> State the median division measured from the opposite vertex. <b>(3 points)</b></p><p><b>(c)</b> Use Pappus in reverse to derive the centroid distance of a semicircular lamina from its diameter. <b>(3 points)</b></p><p><b>(d)</b> Explain why a semicircular wire has a different centroid and state its distance. <b>(3 points)</b></p>",
    "section": "2"
   },
   {
@@ -653,7 +653,7 @@ Feynman.add('1-19', 'practice', {
    "id": "FRQ-08",
    "page": 16,
    "title": "Point-mass inertias",
-   "prompt": "<p>Four identical <i>0.50 kg</i> masses occupy corners <i>(±0.30,±0.40) m</i>.</p><p><b>(a)</b> Find <i>I<sub>z</sub></i> about the normal axis through the center. <b>(3 points)</b></p><p><b>(b)</b> Find <i>I<sub>x</sub></i> and <i>I<sub>y</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Verify the perpendicular-axis theorem. <b>(3 points)</b></p><p><b>(d)</b> Move all masses to twice their coordinates and state how each inertia changes. <b>(3 points)</b></p>",
+   "prompt": "<p>Four point masses of <span class=\"fl-inline\">0.50\\,\\mathrm{kg}</span> occupy the corners <span class=\"fl-inline\">(\\pm0.30,\\pm0.40)\\,\\mathrm m</span> in the <span class=\"fl-inline\">xy</span> plane.</p><p><b>(a)</b> Find <i>I<sub>z</sub></i> about the normal axis through the center. <b>(3 points)</b></p><p><b>(b)</b> Find <i>I<sub>x</sub></i> and <i>I<sub>y</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Verify the perpendicular-axis theorem. <b>(3 points)</b></p><p><b>(d)</b> Move all masses to twice their coordinates and state how each inertia changes. <b>(3 points)</b></p>",
    "section": "3"
   },
   {
@@ -667,7 +667,7 @@ Feynman.add('1-19', 'practice', {
    "id": "FRQ-10",
    "page": 17,
    "title": "Disk axes",
-   "prompt": "<p>A uniform disk has mass <i>5.0 kg</i> and radius <i>0.40 m</i>.</p><p><b>(a)</b> Find inertia about its central symmetry axis. <b>(3 points)</b></p><p><b>(b)</b> Use the perpendicular-axis theorem to find inertia about a diameter. <b>(3 points)</b></p><p><b>(c)</b> Find inertia about a tangent line in the disk's plane. <b>(3 points)</b></p><p><b>(d)</b> Find inertia about a perpendicular tangent axis and explain why it differs from part (c). <b>(3 points)</b></p>",
+   "prompt": "<p>A uniform thin disk has mass <span class=\"fl-inline\">5.0\\,\\mathrm{kg}</span> and radius <span class=\"fl-inline\">0.40\\,\\mathrm m</span>. Let <span class=\"fl-inline\">z</span> be normal to the disk through its center.</p><p><b>(a)</b> Find inertia about its central symmetry axis. <b>(3 points)</b></p><p><b>(b)</b> Use the perpendicular-axis theorem to find inertia about a diameter. <b>(3 points)</b></p><p><b>(c)</b> Find inertia about a tangent line in the disk's plane. <b>(3 points)</b></p><p><b>(d)</b> Find inertia about a perpendicular tangent axis and explain why it differs from part (c). <b>(3 points)</b></p>",
    "section": "3"
   },
   {
