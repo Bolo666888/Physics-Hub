@@ -3,24 +3,24 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>Which potential pair is the usual static Coulomb solution for a nonzero point charge at rest, with zero potential at infinity?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>. Which stationary potentials give the usual Coulomb solution for a nonzero point charge at rest, with zero scalar potential at infinity?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\phi'=0,\\ \\mathbf A'=\\mathbf0</span>",
-    "<span class=\"fl-inline\">\\phi'=q r',\\ \\mathbf A'=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\phi'=-kq/r',\\ \\mathbf A'=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\phi'=kqa/r'^2,\\ \\mathbf A'=\\mathbf0</span> with constant length <span class=\"fl-inline\">a</span>",
     "<span class=\"fl-inline\">\\phi'=q/(4\\pi\\epsilon_0 r'),\\ \\mathbf A'=\\mathbf0</span>",
-    "<span class=\"fl-inline\">\\phi'=0,\\ \\mathbf A'=q\\hat{\\mathbf r}'/r'</span>"
+    "<span class=\"fl-inline\">\\phi'=kq(1/r'-1/a),\\ \\mathbf A'=\\mathbf0</span> with finite <span class=\"fl-inline\">a&gt;0</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Why does a boost generate a vector potential from a static Coulomb potential?</p>",
+   "prompt": "<p>Starting with <span class=\"fl-inline\">\\mathbf A'=\\mathbf0</span> in the charge rest frame, why is <span class=\"fl-inline\">\\mathbf A</span> generally nonzero after a direct Lorentz boost of the Coulomb four-potential?</p>",
    "choices": [
     "Time and parallel spatial components of the four-potential mix.",
-    "Gauge invariance requires every component to be nonzero.",
-    "The magnetic field is an invariant scalar.",
-    "The charge accelerates during a boost."
+    "A boost rotates the three spatial components among themselves without involving <span class=\"fl-inline\">\\phi'</span>.",
+    "A scalar potential has the same numerical value in every inertial frame, so a spatial potential has to compensate.",
+    "A change of frame physically accelerates the charge and produces radiation."
    ],
    "section": "1"
   },
@@ -29,10 +29,10 @@ Feynman.add('2-26', 'practice', {
    "page": 6,
    "prompt": "<p>For a uniformly moving charge with velocity <span class=\"fl-inline\">\\mathbf v</span>, which SI relation follows by boosting the static Coulomb potentials?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf A=\\mathbf v\\times\\phi</span>",
-    "<span class=\"fl-inline\">\\mathbf A=c^2\\mathbf v\\phi</span>",
+    "<span class=\"fl-inline\">\\mathbf A=-\\mathbf v\\phi/c^2</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\gamma\\mathbf v\\phi/c^2</span>",
     "<span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2</span>",
-    "<span class=\"fl-inline\">\\mathbf A=\\phi/\\mathbf v</span>"
+    "<span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/(\\gamma c^2)</span>"
    ],
    "section": "1"
   },
@@ -43,8 +43,8 @@ Feynman.add('2-26', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">r'^2=\\gamma^2(x-vt)^2+y^2+z^2</span>",
     "<span class=\"fl-inline\">r'^2=(x-vt)^2+\\gamma^2(y^2+z^2)</span>",
-    "<span class=\"fl-inline\">r'^2=x^2+y^2+z^2</span>",
-    "<span class=\"fl-inline\">r'^2=\\gamma^2(x^2+y^2+z^2)</span>"
+    "<span class=\"fl-inline\">r'^2=(x-vt)^2+y^2+z^2</span>",
+    "<span class=\"fl-inline\">r'^2=(x-vt)^2/\\gamma^2+y^2+z^2</span>"
    ],
    "section": "1"
   },
@@ -53,10 +53,10 @@ Feynman.add('2-26', 'practice', {
    "page": 7,
    "prompt": "<p>For an observation at <span class=\"fl-inline\">(t,\\mathbf x)</span> away from a charge following <span class=\"fl-inline\">\\mathbf x_q(t)</span>, what defines the retarded source time <span class=\"fl-inline\">t_r</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">t_r=t</span> for every source",
-    "<span class=\"fl-inline\">t-t_r=v/c</span>",
+    "<span class=\"fl-inline\">t-t_r=|\\mathbf x-\\mathbf x_q(t)|/c</span>",
+    "<span class=\"fl-inline\">t_r-t=|\\mathbf x-\\mathbf x_q(t_r)|/c</span>",
     "<span class=\"fl-inline\">t-t_r=|\\mathbf x-\\mathbf x_q(t_r)|/c</span>",
-    "<span class=\"fl-inline\">t_r=t+|\\mathbf x|/c</span>"
+    "<span class=\"fl-inline\">t-t_r=\\gamma(t_r)|\\mathbf x-\\mathbf x_q(t_r)|/c</span> for the source Lorentz factor <span class=\"fl-inline\">\\gamma</span>"
    ],
    "section": "1"
   },
@@ -67,19 +67,19 @@ Feynman.add('2-26', 'practice', {
    "choices": [
     "The straight trajectory permits exact elimination of retarded variables.",
     "The retarded position equals the present position.",
-    "Signals travel infinitely fast.",
-    "All potentials are instantaneous in Lorenz gauge."
+    "The direction of every retarded field points directly away from the source at emission.",
+    "The Lorenz gauge removes the propagation delay from every source."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>What is a projected position for an accelerated source?</p>",
+   "prompt": "<p>The retarded time is <span class=\"fl-inline\">t_r</span> and the observation time is <span class=\"fl-inline\">t</span>. Which construction defines the projected source position used to describe the velocity field of an accelerating charge?</p>",
    "choices": [
-    "The detector's transformed coordinate.",
-    "The actual present position of the charge.",
-    "A location measured faster than light.",
+    "Extend the tangent backward from the actual position at <span class=\"fl-inline\">t</span> using the current velocity.",
+    "Follow the exact accelerating trajectory to <span class=\"fl-inline\">t</span>.",
+    "Advance from the retarded position by the retarded velocity and an acceleration correction <span class=\"fl-inline\">\\mathbf a(t_r)(t-t_r)^2/2</span>.",
     "The point reached by extending the retarded velocity uniformly to the observation time."
    ],
    "section": "1"

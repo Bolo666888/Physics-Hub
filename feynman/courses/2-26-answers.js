@@ -4,9 +4,9 @@ Feynman.add('2-26', 'answers', {
   "page": 5,
   "why": "<p>In the stationary Coulomb solution the current vanishes. Choose <span class=\"fl-inline\">\\mathbf A'=\\mathbf0</span> and integrate the radial field from infinity to get <span class=\"fl-inline\">\\phi'=q/(4\\pi\\epsilon_0r')</span>. Differentiating recovers the electric field, which points outward for <span class=\"fl-inline\">q&gt;0</span>.</p><span class=\"fl-display\">\\mathbf E'=-\\nabla'\\phi'=\\frac{q\\hat{\\mathbf r}'}{4\\pi\\epsilon_0 r'^2}</span>",
   "other": {
-   "A": "<p>Both potentials vanish, so their derivatives give zero field even near the charge.</p>",
-   "B": "<p>Coulomb potential varies as inverse distance.</p>",
-   "D": "<p>A static vector potential with zero scalar potential gives no electric field. The Coulomb field would be missing.</p>"
+   "A": "<p>Integrating the radial field from infinity cancels the minus sign in <span class=\"fl-inline\">\\mathbf E'=-\\nabla'\\phi'</span>. The proposed sign would direct the field of a positive charge inward.</p>",
+   "B": "<p>Differentiating this potential gives a field falling as <span class=\"fl-inline\">1/r'^3</span>. Its flux through concentric spheres would depend on radius despite the fixed enclosed charge.</p>",
+   "D": "<p>This gives the same electric field, but the zero of potential is at radius <span class=\"fl-inline\">a</span>. At infinity the constant <span class=\"fl-inline\">-kq/a</span> remains.</p>"
   }
  },
  "MCQ-02": {
@@ -14,9 +14,9 @@ Feynman.add('2-26', 'answers', {
   "page": 5,
   "why": "<p>In the rest frame only the time entry <span class=\"fl-inline\">\\phi'/c</span> is nonzero. Boosting to a lab where the charge moves along <span class=\"fl-inline\">+x</span> gives <span class=\"fl-inline\">A_x=\\gamma\\beta\\phi'/c</span>. The inverse boost subtracts the mixing term and gives <span class=\"fl-inline\">A'_x=\\gamma(A_x-\\beta\\phi/c)=0</span>.</p>",
   "other": {
-   "B": "<p>Gauge freedom does not demand nonzero components.</p>",
-   "C": "<p>Magnetic field is frame dependent.</p>",
-   "D": "<p>Changing frames does not physically accelerate the source.</p>"
+   "B": "<p>A spatial rotation of a zero three-vector gives zero. A boost also mixes the longitudinal component with the nonzero time component <span class=\"fl-inline\">\\phi'/c</span>.</p>",
+   "C": "<p>The name scalar here refers to spatial rotations. The time component of a four-vector changes under boosts, giving <span class=\"fl-inline\">\\phi=\\gamma\\phi'</span> in this example.</p>",
+   "D": "<p>A new observer assigns a different constant velocity to the same charge. The worldline remains straight and the boosted Coulomb solution contains no acceleration radiation.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('2-26', 'answers', {
   "page": 6,
   "why": "<p>For a charge moving along the boost, the lab components are <span class=\"fl-inline\">\\phi=\\gamma\\phi'</span> and <span class=\"fl-inline\">A_\\parallel=\\gamma(v/c)\\phi'/c</span>. Dividing eliminates both <span class=\"fl-inline\">\\gamma</span> and the unknown rest potential.</p><span class=\"fl-display\">\\mathbf A=\\frac{\\mathbf v}{c^2}\\phi</span><p>At fixed nonzero separation the vector potential tends to zero as the speed tends to zero.</p>",
   "other": {
-   "A": "<p>A scalar cannot be crossed with a vector.</p>",
-   "B": "<p>The dimensions and scaling are wrong.</p>",
-   "D": "<p>Division by a vector is undefined.</p>"
+   "A": "<p>The sign depends on which frame contains the moving charge. Here <span class=\"fl-inline\">\\mathbf v</span> is the charge velocity in the lab, so the inverse boost from the charge frame uses a plus sign.</p>",
+   "B": "<p>The lab scalar potential <span class=\"fl-inline\">\\phi</span> already contains the factor <span class=\"fl-inline\">\\gamma</span> from <span class=\"fl-inline\">\\phi'</span>. It cancels the same factor in the spatial component when taking their ratio.</p>",
+   "D": "<p>This amounts to using the rest-frame potential in place of the boosted one. Both lab components acquire the same boost factor when <span class=\"fl-inline\">\\mathbf A'=\\mathbf0</span>.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('2-26', 'answers', {
   "page": 6,
   "why": "<p>The field event has <span class=\"fl-inline\">x'=\\gamma(x-vt)</span>, <span class=\"fl-inline\">y'=y</span> and <span class=\"fl-inline\">z'=z</span> in the charge frame. Inserting these into the ordinary spatial distance there gives the longitudinal factor <span class=\"fl-inline\">\\gamma^2</span>. Directly beside the charge, <span class=\"fl-inline\">x=vt</span>, so <span class=\"fl-inline\">r'=\\sqrt{y^2+z^2}</span>.</p>",
   "other": {
-   "B": "<p>Gamma is wrongly applied transversely.</p>",
-   "C": "<p>The moving charge position is omitted.</p>",
-   "D": "<p>This ignores direction and source motion.</p>"
+   "B": "<p>Only the coordinate parallel to the boost mixes with time. Right beside the charge, the rest-frame distance should equal <span class=\"fl-inline\">\\sqrt{y^2+z^2}</span> for every speed.</p>",
+   "C": "<p>This uses the lab distance at one lab time. The field event's longitudinal coordinate in the charge frame is <span class=\"fl-inline\">\\gamma(x-vt)</span>, so its square contains <span class=\"fl-inline\">\\gamma^2</span>.</p>",
+   "D": "<p>A moving rod's lab length is its rest length divided by <span class=\"fl-inline\">\\gamma</span>. Here the task goes from a lab separation to the rest-frame field coordinate, inverting that factor.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('2-26', 'answers', {
   "page": 6,
   "why": "<p>Trace the observation event back along its past light cone. The delay is the distance from the emission point to the observer divided by <span class=\"fl-inline\">c</span>. For a stationary charge at <span class=\"fl-inline\">\\mathbf x_0</span> this solves explicitly as</p><span class=\"fl-display\">t_r=t-\\frac{|\\mathbf x-\\mathbf x_0|}{c}.</span>",
   "other": {
-   "A": "<p>That would imply instantaneous propagation.</p>",
-   "B": "<p>The right side is dimensionless rather than time.</p>",
-   "D": "<p>That is advanced rather than retarded and ignores source position.</p>"
+   "A": "<p>The wave travels from the position at emission. During that trip a moving charge can change its distance from the observer, so substituting its present position changes the delay.</p>",
+   "B": "<p>A positive right side would place the source event after the observation. This selects the advanced light cone.</p>",
+   "D": "<p>Both spacetime events are specified in the same frame. The null interval already determines their coordinate-time difference, with no conversion to the source's proper time.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('2-26', 'answers', {
   "page": 7,
   "why": "<p>During the light-travel interval a uniformly moving source covers exactly <span class=\"fl-inline\">\\mathbf v(t-t_r)</span>. Adding this displacement to its retarded position gives its current position. If the velocity changes, that extrapolation uses the wrong displacement, so the shortcut fails.</p>",
   "other": {
-   "B": "<p>Equality only occurs in special cases such as a stationary source. With nonzero constant speed and finite delay the two positions differ.</p>",
-   "C": "<p>Causal propagation remains at <i>c</i>.</p>",
-   "D": "<p>Lorenz-gauge retarded potentials are causal.</p>"
+   "B": "<p>For nonzero velocity the charge has moved by <span class=\"fl-inline\">\\mathbf v(t-t_r)</span> since emission. The two positions enter different stages of the calculation.</p>",
+   "C": "<p>The velocity field contains the factor <span class=\"fl-inline\">\\hat{\\mathbf n}-\\mathbf v/c</span> with <span class=\"fl-inline\">\\hat{\\mathbf n}</span> the retarded line of sight. Its second term accounts for motion after emission in the uniform-velocity construction.</p>",
+   "D": "<p>In that gauge the potentials satisfy wave equations. Retarded solutions still use earlier source data, especially when the trajectory bends.</p>"
   }
  },
  "MCQ-07": {
@@ -64,9 +64,9 @@ Feynman.add('2-26', 'answers', {
   "page": 7,
   "why": "<p>Extend the tangent to the trajectory at emission using the position and velocity at <span class=\"fl-inline\">t_r</span>. The result at observation time is</p><span class=\"fl-display\">\\mathbf x_{\\rm proj}=\\mathbf x_q(t_r)+\\mathbf v(t_r)(t-t_r).</span><p>Two trajectories agreeing up to emission can yield this same projected point and different actual positions at <span class=\"fl-inline\">t</span>.</p>",
   "other": {
-   "A": "<p>The construction starts on the source worldline at the emission event. No change of detector coordinates is needed.</p>",
-   "B": "<p>The real trajectory may bend after the retarded event.</p>",
-   "C": "<p>It is a construction, not a signal.</p>"
+   "A": "<p>This extrapolates from later data toward emission. The projected position uses only data available on the observer's past light cone.</p>",
+   "B": "<p>Motion after emission can change without affecting the field already arriving. The true position can therefore differ from the extrapolation based on the emitted signal.</p>",
+   "C": "<p>That is a second-order coordinate approximation to the actual position. The projection is defined by a straight tangent and excludes any bending.</p>"
   }
  },
  "MCQ-08": {
@@ -74,9 +74,9 @@ Feynman.add('2-26', 'answers', {
   "page": 8,
   "why": "<p>A single boost of the Coulomb solution handles a uniformly moving source. For general motion the wave equation and the causal boundary choice select earlier source events. Linearity then permits adding the retarded contributions of many charges to obtain the total potential.</p>",
   "other": {
-   "A": "<p>That follows once the transformation law is accepted.</p>",
-   "B": "<p>The inverse-distance dependence is already part of the assumed static solution.</p>",
-   "D": "<p>That is supplied by relativity.</p>"
+   "A": "<p>The factor <span class=\"fl-inline\">\\gamma</span> follows from the Lorentz transformation for any specified subluminal speed. It does not select a time direction for the field solution.</p>",
+   "B": "<p>This is the starting Coulomb solution. The new issue is how changes in the motion affect a distant event.</p>",
+   "D": "<p>A boost relates descriptions of the same events. That kinematic rule can be applied to either advanced or retarded solutions, so it cannot select between them.</p>"
   }
  },
  "MCQ-09": {
