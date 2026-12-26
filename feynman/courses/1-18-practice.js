@@ -639,14 +639,14 @@ Feynman.add('1-18', 'practice', {
    "id": "FRQ-06",
    "page": 16,
    "title": "Velocity and acceleration from coordinates",
-   "prompt": "<p>A plate has <i>ω=6.0 rad·s<sup>−1</sup></i> and <i>α=2.0 rad·s<sup>−2</sup></i>, both positive. A point is at <i>(x,y)=(0.20,0.15) m</i>.</p><p><b>(a)</b> Calculate the velocity vector. <b>(3 points)</b></p><p><b>(b)</b> Calculate tangential and inward acceleration vectors. <b>(3 points)</b></p><p><b>(c)</b> Find total acceleration magnitude. <b>(3 points)</b></p><p><b>(d)</b> Verify the velocity is tangent and explain which quantities all points on the plate share. <b>(3 points)</b></p>",
+   "prompt": "<p>A rigid plate turns about a fixed axis through the origin normal to the <span class=\"fl-inline\">xy</span> plane. Take counterclockwise as positive. At one instant <span class=\"fl-inline\">\\omega=6.0\\,\\mathrm{rad/s}</span>, <span class=\"fl-inline\">\\alpha=2.0\\,\\mathrm{rad/s^2}</span> and a marked point is at <span class=\"fl-inline\">(0.20,0.15)\\,\\mathrm m</span>.</p><p><b>(a)</b> Calculate the velocity vector. <b>(3 points)</b></p><p><b>(b)</b> Calculate tangential and inward acceleration vectors. <b>(3 points)</b></p><p><b>(c)</b> Find total acceleration magnitude. <b>(3 points)</b></p><p><b>(d)</b> Verify the velocity is tangent and explain which quantities all points on the plate share. <b>(3 points)</b></p>",
    "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 16,
    "title": "Three views of torque",
-   "prompt": "<p>A <i>50.0 N</i> force acts at <b><i>r</i></b><i>=(0.40,0.30) m</i>, directed <i>30.0°</i> above <i>+x</i>.</p><p><b>(a)</b> Find <i>F<sub>x</sub></i> and <i>F<sub>y</sub></i>. <b>(3 points)</b></p><p><b>(b)</b> Calculate signed torque using <i>xF<sub>y</sub>-yF<sub>x</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Calculate torque magnitude using <i>rFsinφ</i>, identifying <i>φ</i>. <b>(3 points)</b></p><p><b>(d)</b> Find the lever arm and explain why the three methods agree. <b>(3 points)</b></p>",
+   "prompt": "<p>A force of magnitude <span class=\"fl-inline\">50.0\\,\\mathrm N</span> acts at <span class=\"fl-inline\">\\mathbf r=(0.40,0.30)\\,\\mathrm m</span> and points <span class=\"fl-inline\">30.0^\\circ</span> above <span class=\"fl-inline\">+x</span>. Use counterclockwise as the positive sense of torque about the origin.</p><p><b>(a)</b> Find <i>F<sub>x</sub></i> and <i>F<sub>y</sub></i>. <b>(3 points)</b></p><p><b>(b)</b> Calculate signed torque using <i>xF<sub>y</sub>-yF<sub>x</sub></i>. <b>(3 points)</b></p><p><b>(c)</b> Calculate torque magnitude using <i>rFsinφ</i>, identifying <i>φ</i>. <b>(3 points)</b></p><p><b>(d)</b> Find the lever arm and explain why the three methods agree. <b>(3 points)</b></p>",
    "section": "2"
   },
   {
@@ -660,7 +660,7 @@ Feynman.add('1-18', 'practice', {
    "id": "FRQ-09",
    "page": 17,
    "title": "Motor, friction, work, and power",
-   "prompt": "<p>A flywheel has <i>I=1.50 kg·m<sup>2</sup></i>. A motor supplies <i>9.0 N·m</i>, while friction supplies constant torque <i>-1.5 N·m</i>. It starts from rest.</p><p><b>(a)</b> Find angular acceleration. <b>(3 points)</b></p><p><b>(b)</b> Find <i>ω</i> and <i>θ</i> after <i>4.0 s</i>. <b>(3 points)</b></p><p><b>(c)</b> Find work done by motor and by friction. <b>(3 points)</b></p><p><b>(d)</b> Find final rotational kinetic energy and motor power at <i>4.0 s</i>, then check the energy ledger. <b>(3 points)</b></p>",
+   "prompt": "<p>A flywheel of inertia <span class=\"fl-inline\">1.50\\,\\mathrm{kg\\,m^2}</span> starts from rest. A motor supplies a constant torque of <span class=\"fl-inline\">9.0\\,\\mathrm{N\\,m}</span> while friction supplies <span class=\"fl-inline\">-1.5\\,\\mathrm{N\\,m}</span>.</p><p><b>(a)</b> Find angular acceleration. <b>(3 points)</b></p><p><b>(b)</b> Find <i>ω</i> and <i>θ</i> after <i>4.0 s</i>. <b>(3 points)</b></p><p><b>(c)</b> Find work done by motor and by friction. <b>(3 points)</b></p><p><b>(d)</b> Find final rotational kinetic energy and motor power at <i>4.0 s</i>, then check the energy ledger. <b>(3 points)</b></p>",
    "section": "2"
   },
   {
