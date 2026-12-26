@@ -252,47 +252,92 @@ Feynman.add('2-36', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 15,
-  "why": "<p>All spatial derivatives of the constant magnetization vanish, so its bulk curl is zero. A current sheet can still remain where <span class=\"fl-inline\">\\mathbf M</span> ends at the material surface. The two kinds of current describe different parts of the sample.</p>"
+  "why": "<p>All spatial derivatives of the constant magnetization vanish, so its bulk curl is zero. A current sheet can still remain where <span class=\"fl-inline\">\\mathbf M</span> ends at the material surface. The two kinds of current describe different parts of the sample.</p>",
+  "other": {
+   "B": "<p>Magnetization specifies dipole moment per volume. The corresponding bulk current involves its curl, which vanishes for a constant vector.</p>",
+   "C": "<p>The magnetization has no position dependence in the interior. Every small interior loop has zero circulation of this uniform vector.</p>",
+   "D": "<p>Free current and magnetization current are distinct sources. A permanent magnet can have nonzero magnetization with no winding at all.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The normal is parallel or antiparallel to <span class=\"fl-inline\">\\mathbf M</span>. Thus the cross product vanishes and there is no sheet current on that face. Other faces whose normals have a transverse component can still carry current.</p>"
+  "why": "<p>The normal is parallel or antiparallel to <span class=\"fl-inline\">\\mathbf M</span>. Thus the cross product vanishes and there is no sheet current on that face. Other faces whose normals have a transverse component can still carry current.</p>",
+  "other": {
+   "A": "<p>A surface current is tangent to the surface. The normal component of magnetization instead sets the effective pole density.</p>",
+   "B": "<p>The surface current magnitude contains the sine of the angle to the normal. It vanishes for maximum normal projection.</p>",
+   "D": "<p>On a face parallel to the magnetization the normal is perpendicular to it. That face carries a sheet of magnitude <span class=\"fl-inline\">M</span>, unlike this end face.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 16,
-  "why": "<p>An ideal solenoid of the same radius and length has azimuthal sheet current <span class=\"fl-inline\">n_t I</span> when <span class=\"fl-inline\">n_t</span> is the turns per length. Taking <span class=\"fl-inline\">n_t I=M</span> reproduces the side current and its magnetic field, including end effects.</p>"
+  "why": "<p>An ideal solenoid of the same radius and length has azimuthal sheet current <span class=\"fl-inline\">n_t I</span> when <span class=\"fl-inline\">n_t</span> is the turns per length. Taking <span class=\"fl-inline\">n_t I=M</span> reproduces the side current and its magnetic field, including end effects.</p>",
+  "other": {
+   "A": "<p>An axial line current produces a magnetic field that circles the axis. The magnetization source here circles the axis itself.</p>",
+   "B": "<p>Stationary plate charges create an electric field. Sustained magnetic dipoles are represented by closed currents.</p>",
+   "D": "<p>A radial flow crosses cylindrical surfaces and requires a return path. The magnetization current closes around the cylindrical wall.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 17,
-  "why": "<p>In vacuum there is no material magnetization, so <span class=\"fl-inline\">\\mathbf M=0</span>. Substitution gives <span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0</span> or equivalently <span class=\"fl-inline\">\\mathbf B=\\mu_0\\mathbf H</span>. Both fields can be nonzero in vacuum.</p>"
+  "why": "<p>In vacuum there is no material magnetization, so <span class=\"fl-inline\">\\mathbf M=0</span>. Substitution gives <span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0</span> or equivalently <span class=\"fl-inline\">\\mathbf B=\\mu_0\\mathbf H</span>. Both fields can be nonzero in vacuum.</p>",
+  "other": {
+   "A": "<p>Vacuum eliminates magnetization but leaves the SI conversion factor between field strength and magnetic induction.</p>",
+   "C": "<p>Division by the vacuum permeability converts <span class=\"fl-inline\">\\mathbf B</span> to <span class=\"fl-inline\">\\mathbf H</span>. The proposed relation applies that operation to the wrong field.</p>",
+   "D": "<p>Fields produced by external currents can extend through empty space, where both magnetic fields remain finite.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The electric displacement includes vacuum and polarization terms. Their time derivatives combine as <span class=\"fl-inline\">\\partial_t\\mathbf D=\\epsilon_0\\partial_t\\mathbf E+\\partial_t\\mathbf P</span>. Including this term ensures consistency with free-charge continuity.</p>"
+  "why": "<p>The electric displacement includes vacuum and polarization terms. Their time derivatives combine as <span class=\"fl-inline\">\\partial_t\\mathbf D=\\epsilon_0\\partial_t\\mathbf E+\\partial_t\\mathbf P</span>. Including this term ensures consistency with free-charge continuity.</p>",
+  "other": {
+   "B": "<p>Magnetization current was removed from the right side when defining the auxiliary field. Adding its curl again would double count it.</p>",
+   "C": "<p>A static charge density is a scalar. The circulation equation needs a vector current density with units of amperes per square metre.</p>",
+   "D": "<p>A changing magnetic induction generates electric circulation through Faraday's law. The additional source in the magnetic circulation equation involves electric displacement.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Look at the equation defining <span class=\"fl-inline\">H</span> and the units reported. In modern SI, <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">M</span> are in <span class=\"fl-inline\">\\mathrm{A/m}</span> while <span class=\"fl-inline\">B</span> is in tesla. If a reference gives its auxiliary field in tesla, translate its definition before comparing the numbers.</p>"
+  "why": "<p>Look at the equation defining <span class=\"fl-inline\">H</span> and the units reported. In modern SI, <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">M</span> are in <span class=\"fl-inline\">\\mathrm{A/m}</span> while <span class=\"fl-inline\">B</span> is in tesla. If a reference gives its auxiliary field in tesla, translate its definition before comparing the numbers.</p>",
+  "other": {
+   "A": "<p>A symbol's appearance cannot identify its dimensions. Identical letters can represent quantities differing by a scale factor.</p>",
+   "B": "<p>A numerical comparison has no physical meaning until both units and definitions are known. Vacuum alone does not remove the conversion factor.</p>",
+   "C": "<p>In SI the magnetic induction is in tesla. The auxiliary field and magnetization have amperes per metre as their common unit.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The enclosed free current is the sum over all linked turns. At fixed <span class=\"fl-inline\">I</span>, doubling <span class=\"fl-inline\">N_t</span> doubles <span class=\"fl-inline\">N_t I/\\ell</span>. The resulting <span class=\"fl-inline\">B</span> can grow by a different factor if the core is nonlinear.</p>"
+  "why": "<p>The enclosed free current is the sum over all linked turns. At fixed <span class=\"fl-inline\">I</span>, doubling <span class=\"fl-inline\">N_t</span> doubles <span class=\"fl-inline\">N_t I/\\ell</span>. The resulting <span class=\"fl-inline\">B</span> can grow by a different factor if the core is nonlinear.</p>",
+  "other": {
+   "A": "<p>The second factor of turns in inductance comes from linking the flux to the winding. The field circulation counts the turns once.</p>",
+   "B": "<p>Each series turn carries the same current. The loop therefore encloses twice the original ampere-turns at the same path length.</p>",
+   "D": "<p>Permeability controls the relation between induction and field strength. The linked free current sets the mean field strength in this geometry.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Starting from saturation, the induction can remain positive when <span class=\"fl-inline\">H</span> returns to zero. Continue to negative <span class=\"fl-inline\">H</span> until <span class=\"fl-inline\">B=0</span>. The magnitude of that intercept is the normal coercive field. The field for zero <span class=\"fl-inline\">M</span> can differ.</p>"
+  "why": "<p>Starting from saturation, the induction can remain positive when <span class=\"fl-inline\">H</span> returns to zero. Continue to negative <span class=\"fl-inline\">H</span> until <span class=\"fl-inline\">B=0</span>. The magnitude of that intercept is the normal coercive field. The field for zero <span class=\"fl-inline\">M</span> can differ.</p>",
+  "other": {
+   "A": "<p>Remanence is the value of <span class=\"fl-inline\">B</span> when the magnetizing field has returned to zero. This question asks for the other axis intercept.</p>",
+   "B": "<p>Saturation magnetization measures the aligned moment density at large field. It does not specify the reverse field needed to cancel induction.</p>",
+   "D": "<p>Differential permeability is a local slope along a branch. The intercept cannot be determined from that slope alone.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 20,
-  "why": "<p>A high coercive field lets a magnet retain its chosen magnetization even when it encounters opposing fields. A soft core intended to reverse every cycle normally benefits from a narrow loop and low coercivity.</p>"
+  "why": "<p>A high coercive field lets a magnet retain its chosen magnetization even when it encounters opposing fields. A soft core intended to reverse every cycle normally benefits from a narrow loop and low coercivity.</p>",
+  "other": {
+   "B": "<p>Repeated reversals favor a narrow hysteresis loop. A large reverse field requirement generally makes a transformer core more costly to cycle.</p>",
+   "C": "<p>A weak alternating field must be able to reverse the material. High coercivity can prevent that reversal.</p>",
+   "D": "<p>A shield that follows weak reversals benefits from easy domain rearrangement with little residual magnetization. Large coercivity resists that change.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "B",

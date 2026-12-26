@@ -342,7 +342,7 @@ Feynman.add('2-36', 'practice', {
    "prompt": "<p>In vacuum, what does the SI definition of <span class=\"fl-inline\">\\mathbf H</span> imply for the relation to <span class=\"fl-inline\">\\mathbf B</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mathbf B=\\mathbf H</span> numerically in SI.",
-    "<b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>H</i></b>.",
+    "<span class=\"fl-inline\">\\mathbf B=\\mu_0\\mathbf H</span>",
     "<span class=\"fl-inline\">\\mathbf B=\\mathbf H/\\mu_0</span>.",
     "<span class=\"fl-inline\">\\mathbf H=\\mathbf0</span> whenever <span class=\"fl-inline\">\\mathbf M=\\mathbf0</span>."
    ],
@@ -353,7 +353,7 @@ Feynman.add('2-36', 'practice', {
    "page": 9,
    "prompt": "<p>In the macroscopic equation for <span class=\"fl-inline\">\\nabla\\times\\mathbf H</span> in time-dependent matter, what term accompanies <span class=\"fl-inline\">\\mathbf J_{\\rm free}</span>?</p>",
    "choices": [
-    "The displacement-current term <i>∂</i> <b><i>D</i></b> <i>/∂ t</i>.",
+    "The displacement-current term <span class=\"fl-inline\">\\partial\\mathbf D/\\partial t</span>.",
     "A second copy of the curl of <span class=\"fl-inline\">\\mathbf M</span>.",
     "The static free charge density with no derivative.",
     "The time derivative of the magnetic induction alone."
@@ -363,23 +363,23 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Before comparing magnetic field values called <span class=\"fl-inline\">H</span> in two references, what is the fastest way to test whether they use the same normalization?</p>",
+   "prompt": "<p>Before comparing magnetic fields labeled <span class=\"fl-inline\">H</span> in two references, how can you determine whether they use the same normalization?</p>",
    "choices": [
     "Check whether both books use the same symbol font.",
     "Compare their raw numerical values in vacuum without checking units.",
     "Assume every number called a magnetic field is measured in tesla.",
-    "Inspect the stated units and the defining relation among <i>B</i>, <i>H</i>, and <i>M</i>."
+    "Inspect the units and the defining relation among <span class=\"fl-inline\">B</span>, <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">M</span>."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>At fixed geometry and current, what happens to the approximate mean <span class=\"fl-inline\">H</span> of an ungapped toroid when its turns are doubled?</p>",
+   "prompt": "<p>At fixed geometry and current, what happens to the mean tangential <span class=\"fl-inline\">H</span> of a uniformly wound, ungapped toroid when the number of turns doubles?</p>",
    "choices": [
     "It quadruples because inductance scales as turns squared.",
     "It halves because each turn now contributes half as much flux.",
-    "It doubles <i>H</i>.",
+    "The mean <span class=\"fl-inline\">H</span> doubles.",
     "It stays fixed because the material permeability is unchanged."
    ],
    "section": "3"
@@ -387,11 +387,11 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Which field measure specifies the magnitude of reverse <span class=\"fl-inline\">H</span> required to make the induction <span class=\"fl-inline\">B</span> cross zero after positive saturation?</p>",
+   "prompt": "<p>After positive saturation, which quantity gives the magnitude of reverse <span class=\"fl-inline\">H</span> required to make the induction <span class=\"fl-inline\">B</span> cross zero?</p>",
    "choices": [
     "The remanent induction <span class=\"fl-inline\">B_r</span>.",
     "The saturation magnetization <span class=\"fl-inline\">M_s</span>.",
-    "The coercive field.",
+    "The normal coercive field.",
     "The differential permeability at the origin."
    ],
    "section": "3"
