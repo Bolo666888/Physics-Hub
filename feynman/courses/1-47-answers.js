@@ -24,7 +24,7 @@ Feynman.add('1-47', 'answers', {
   "page": 3,
   "why": "<p>For a right-moving nondispersive band <span class=\"fl-inline\">\\omega=ck</span>. Each sinusoidal phase becomes <span class=\"fl-inline\">kx-\\omega t=k(x-ct)</span>. The entire sum therefore translates at <span class=\"fl-inline\">c</span> without relative phase distortion. Frequency-dependent attenuation could still change its shape.</p>",
   "other": {
-   "A": "<p>Finite-amplitude waves may be nondispersive.</p>",
+   "A": "<p>The relation <span class=\"fl-inline\">\\omega=c_s k</span> fixes the propagation speed and leaves the size of the wave unspecified. A nonzero sinusoid can satisfy it at any allowed wave number.</p>",
    "B": "<p>A pulse requires a range of Fourier components.</p>",
    "D": "<p>Dispersion is a property of the wave relation, not a denial of the medium.</p>"
   }
@@ -34,7 +34,7 @@ Feynman.add('1-47', 'answers', {
   "page": 4,
   "why": "<p>In linear acoustics each pressure disturbance satisfies the same linear wave equation. Their sum does too. A microphone can receive <span class=\"fl-inline\">p_1(t)+p_2(t)</span> with the frequency patterns of both voices present. Strong nonlinear propagation or a saturated microphone could introduce extra frequencies.</p>",
   "other": {
-   "A": "<p>Shock steepening is nonlinear behavior.</p>",
+   "A": "<p>A steepening front indicates that the speed of a disturbance depends on its amplitude. In the linear model the stronger part cannot overtake the weaker part for this reason.</p>",
    "C": "<p>Saturation is a detector nonlinearity, not propagation superposition.</p>",
    "D": "<p>Strong thermodynamic changes signal departure from the small-disturbance model.</p>"
   }
@@ -95,7 +95,7 @@ Feynman.add('1-47', 'answers', {
   "why": "<p>Hold the equilibrium label <span class=\"fl-inline\">x</span> fixed and follow its parcel. Its actual position is <span class=\"fl-inline\">x+\\chi(x,t)</span>, so differentiating in time gives</p><span class=\"fl-display\">u(x,t)=\\left(\\frac{\\partial\\chi}{\\partial t}\\right)_x.</span><p>This velocity can reverse each half cycle even while the wave travels steadily in one direction.</p>",
   "other": {
    "A": "<p>The sound speed is the propagation speed, not the local material speed.</p>",
-   "C": "<p>The spatial derivative is strain.</p>",
+   "C": "<p>Differentiating displacement with respect to the parcel label gives the change in separation per unit initial separation. This strain is dimensionless, while particle velocity has units of speed.</p>",
    "D": "<p>This ratio has units of speed squared under the linear constitutive law.</p>"
   }
  },
@@ -126,7 +126,7 @@ Feynman.add('1-47', 'answers', {
   "other": {
    "A": "<p>That resembles compressibility, the reciprocal of a modulus.</p>",
    "C": "<p>Those are density units, not a derivative ratio.</p>",
-   "D": "<p>Those are surface-tension units.</p>"
+   "D": "<p>Force per length is a surface tension. Dividing pressure by density instead cancels the mass units and leaves length squared per time squared.</p>"
   }
  },
  "MCQ-14": {
@@ -155,7 +155,7 @@ Feynman.add('1-47', 'answers', {
   "why": "<p>For longitudinal strain <span class=\"fl-inline\">s=\\partial_x\\chi</span>, exact mass conservation gives <span class=\"fl-inline\">\\rho=\\rho_0/(1+s)</span>. Expanding for <span class=\"fl-inline\">|s|\\ll1</span> yields</p><span class=\"fl-display\">\\rho-\\rho_0=-\\rho_0s+\\rho_0s^2+\\cdots.</span><p>The quadratic correction is smaller than the leading change by a factor of order <span class=\"fl-inline\">|s|</span>. The exact law still applies when the strain is large, but its linear approximation loses accuracy.</p>",
   "other": {
    "B": "<p>The starting relation conserves mass; approximation enters only in expressing small departures.</p>",
-   "C": "<p>Equilibrium pressure remains finite.</p>",
+   "C": "<p>The gas has a finite background pressure <span class=\"fl-inline\">P_0</span>. Linearization keeps the small disturbance <span class=\"fl-inline\">P-P_0</span> and discards products of small disturbances.</p>",
    "D": "<p>The resulting linear equation permits arbitrary superpositions, not only sinusoids.</p>"
   }
  },
@@ -215,7 +215,7 @@ Feynman.add('1-47', 'answers', {
   "why": "<p>For an initial profile <span class=\"fl-inline\">h(x)</span> and zero initial velocity, take equal right- and left-going copies,</p><span class=\"fl-display\">\\chi(x,t)=\\tfrac12h(x-c_st)+\\tfrac12h(x+c_st).</span><p>At <span class=\"fl-inline\">t=0</span> the two halves add to <span class=\"fl-inline\">h(x)</span>. Their time derivatives have opposite signs, so their initial velocities cancel as required.</p>",
   "other": {
    "A": "<p>That would give nonzero initial velocity unless paired appropriately.</p>",
-   "C": "<p>Nonzero curvature generally generates acceleration.</p>",
+   "C": "<p>Initial velocity is zero, but the initial acceleration is <span class=\"fl-inline\">c_s^2 h''(x)</span>. A curved part of the profile starts moving as soon as it is released.</p>",
    "D": "<p>Superposition partitions the initial profile rather than doubling it.</p>"
   }
  },
@@ -275,7 +275,7 @@ Feynman.add('1-47', 'answers', {
   "why": "<p>For two progressive waves of the same shape and impedance, doubling pressure also doubles particle velocity. The mean product changes by</p><span class=\"fl-display\">\\frac{I_2}{I_1}=\\left(\\frac{2P_{\\rm rms}}{P_{\\rm rms}}\\right)^2=4.</span><p>The level increase is <span class=\"fl-inline\">10\\log_{10}4\\simeq6.02\\,\\mathrm{dB}</span>.</p>",
   "other": {
    "B": "<p>This would apply to a quantity linear in amplitude.</p>",
-   "C": "<p>Intensity increases rather than decreases.</p>",
+   "C": "<p>In a progressive plane wave, <span class=\"fl-inline\">I=P_{\\rm rms}^2/(\\rho c_s)</span>. The unchanged denominator leaves the intensity to grow with the square of the pressure ratio.</p>",
    "D": "<p>A cube dependence is not present in the linear plane-wave relation.</p>"
   }
  },
@@ -326,7 +326,7 @@ Feynman.add('1-47', 'answers', {
   "other": {
    "A": "<p>This would make speed grow too rapidly.</p>",
    "B": "<p>Speed increases rather than decreases when the gas is heated.</p>",
-   "D": "<p>No quadratic temperature dependence appears.</p>"
+   "D": "<p>A <span class=\"fl-inline\">T^2</span> law would quadruple the speed when absolute temperature doubles. The ideal-gas relation doubles only the squared speed, giving a factor of <span class=\"fl-inline\">\\sqrt2</span> in speed.</p>"
   }
  },
  "MCQ-34": {
