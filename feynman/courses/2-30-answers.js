@@ -332,42 +332,82 @@ Feynman.add('2-30', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Eight shared corners contribute one. Each of the six face centers is shared by two cells, giving three more. The result <span class=\"fl-inline\">8(1/8)+6(1/2)=4</span> counts lattice points. A multi-atom basis multiplies the atom count.</p>"
+  "why": "<p>Eight shared corners contribute one. Each of the six face centers is shared by two cells, giving three more. The result <span class=\"fl-inline\">8(1/8)+6(1/2)=4</span> counts lattice points. A multi-atom basis multiplies the atom count.</p>",
+  "other": {
+   "A": "<p>One point at the body center describes the body-centered cell. The extra points in FCC lie at face centers.</p>",
+   "C": "<p>Each face center belongs to two cells. Counting each one in full also leaves out the corner contribution.</p>",
+   "D": "<p>Fourteen marks are visible on the boundary, but all are shared. The corner and face weights are different.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 21,
-  "why": "<p>In HCP the next layer lies directly above the first. The two-layer repeat <span class=\"fl-inline\">ABAB</span> differs from the three-layer repeat of FCC even though each sphere touches six in its own plane and three on either adjacent plane.</p>"
+  "why": "<p>In HCP the next layer lies directly above the first. The two-layer repeat <span class=\"fl-inline\">ABAB</span> differs from the three-layer repeat of FCC even though each sphere touches six in its own plane and three on either adjacent plane.</p>",
+  "other": {
+   "A": "<p>The third layer in this sequence occupies a third offset. That three-layer repeat gives cubic close packing.</p>",
+   "B": "<p>Vertically aligned layers place spheres over other spheres. Close packing requires the second layer to sit in triangular hollows.</p>",
+   "D": "<p>The third layer here is C. In hexagonal close packing every second layer returns to its original offset.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Scattered waves add with phases set by the atomic positions. The two- and three-layer stacking repeats give different interplanar spacings and interference conditions. Equal density fixes only an average and does not fix those phases.</p>"
+  "why": "<p>Scattered waves add with phases set by the atomic positions. The two- and three-layer stacking repeats give different interplanar spacings and interference conditions. Equal density fixes only an average and does not fix those phases.</p>",
+  "other": {
+   "A": "<p>Packing fraction gives a volume average. Diffraction depends on the phases associated with many different relative positions.</p>",
+   "B": "<p>The coordination number counts only the nearest shell. More distant neighbors can be arranged differently even at identical contact distances.</p>",
+   "D": "<p>Each ideal close-packed sphere touches twelve neighbors in either structure. A different local count cannot explain the difference.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 22,
-  "why": "<p>The numerator is the volume occupied in the cell, counting each sphere share once. It cannot exceed the cell volume for nonoverlapping spheres. The FCC value is about <span class=\"fl-inline\">0.7405</span>, leaving about <span class=\"fl-inline\">26\\%</span> of the volume empty.</p>"
+  "why": "<p>The numerator is the volume occupied in the cell, counting each sphere share once. It cannot exceed the cell volume for nonoverlapping spheres. The FCC value is about <span class=\"fl-inline\">0.7405</span>, leaving about <span class=\"fl-inline\">26\\%</span> of the volume empty.</p>",
+  "other": {
+   "A": "<p>Sharing distributes one sphere's volume among cells. Counting each piece exactly once keeps the occupied volume within the cell.</p>",
+   "C": "<p>An integer number of spheres times one sphere's volume need not be an integer fraction of the cell volume.</p>",
+   "D": "<p>A void fraction below one half is possible. FCC spheres leave about <span class=\"fl-inline\">26\\%</span> empty and occupy about <span class=\"fl-inline\">74\\%</span>.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Fivefold rotation would give a noninteger trace <span class=\"fl-inline\">2\\cos72^\\circ</span> for a two-dimensional translation lattice. A quasicrystal can have long-range order without a two-vector repeating cell, so the integer-matrix argument does not apply.</p>"
+  "why": "<p>Fivefold rotation would give a noninteger trace <span class=\"fl-inline\">2\\cos72^\\circ</span> for a two-dimensional translation lattice. A quasicrystal can have long-range order without a two-vector repeating cell, so the integer-matrix argument does not apply.</p>",
+  "other": {
+   "B": "<p>A true repeat after five spacings would still be an ordinary translation. Choosing a longer repeat does not remove the restriction.</p>",
+   "C": "<p>The trace of a fixed rotation is invariant under a change of basis. A larger periodic cell cannot turn <span class=\"fl-inline\">2\\cos72^\\circ</span> into an integer.</p>",
+   "D": "<p>Quasicrystalline diffraction peaks reflect order over large distances. Lack of translational periodicity does not imply random placement.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The second reflection restores the transverse coordinate. Both translations point along the mirror, so the longitudinal shifts add. The net map <span class=\"fl-inline\">(x,y)\\mapsto(x+2d,y)</span> is a translation by twice the glide distance.</p>"
+  "why": "<p>The second reflection restores the transverse coordinate. Both translations point along the mirror, so the longitudinal shifts add. The net map <span class=\"fl-inline\">(x,y)\\mapsto(x+2d,y)</span> is a translation by twice the glide distance.</p>",
+  "other": {
+   "A": "<p>Two successive reflections in the same line restore the perpendicular coordinate. No reflection remains in the composed map.</p>",
+   "B": "<p>A half-turn reverses both directions. The glide squared keeps all displacement directions unchanged.</p>",
+   "D": "<p>Both shifts lie along the mirror, so the reflection leaves the second shift pointing the same way as the first.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 24,
-  "why": "<p>The inversion matrix <span class=\"fl-inline\">-I_3</span> has determinant <span class=\"fl-inline\">(-1)^3=-1</span> and reverses handedness. Every proper rotation has determinant <span class=\"fl-inline\">+1</span> and preserves handedness. A half-turn about <span class=\"fl-inline\">z</span>, for example, leaves <span class=\"fl-inline\">z</span> unchanged.</p>"
+  "why": "<p>The inversion matrix <span class=\"fl-inline\">-I_3</span> has determinant <span class=\"fl-inline\">(-1)^3=-1</span> and reverses handedness. Every proper rotation has determinant <span class=\"fl-inline\">+1</span> and preserves handedness. A half-turn about <span class=\"fl-inline\">z</span>, for example, leaves <span class=\"fl-inline\">z</span> unchanged.</p>",
+  "other": {
+   "B": "<p>Flipping two coordinates is a half-turn about the remaining axis. Inversion also flips the third coordinate.</p>",
+   "C": "<p>A right-handed triad becomes left-handed under three sign flips. A proper rotation preserves the handedness of the triad.</p>",
+   "D": "<p>Orthogonal inversion preserves <span class=\"fl-inline\">x^2+y^2+z^2</span>. It changes orientation while keeping distances intact.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "B",
   "page": 24,
-  "why": "<p>The conventional three-dimensional classification gives 230 types. A single Bravais lattice can support many different arrangements of rotations, reflections and fractional translations, so counting only the 14 translation lattices misses most of the possibilities.</p>"
+  "why": "<p>The conventional three-dimensional classification gives 230 types. A single Bravais lattice can support many different arrangements of rotations, reflections and fractional translations, so counting only the 14 translation lattices misses most of the possibilities.</p>",
+  "other": {
+   "A": "<p>Fourteen counts the three-dimensional Bravais lattice types before the additional symmetry operations of the decorated structure are distinguished.</p>",
+   "C": "<p>Thirty-two counts crystallographic point groups in three dimensions. Those omit the translational distinctions that separate space groups.</p>",
+   "D": "<p>Seventeen counts plane-periodic wallpaper groups. The present classification includes three-dimensional operations such as screw axes.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "D",
