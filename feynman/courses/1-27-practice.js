@@ -604,7 +604,7 @@ Feynman.add('1-27', 'practice', {
    "id": "FRQ-01",
    "page": 18,
    "title": "Small-height geometry and approximation",
-   "prompt": "<p>A ray path has base <i>d=1.20 m</i> and transverse offset <i>h=0.0600 m</i>.</p><p><b>(a)</b> Derive the exact rationalized expression for <i>Δ=√(d<sup>2</sup>+h<sup>2</sup>)-d</i>. <b>[3 points]</b></p><p><b>(b)</b> Calculate the exact and paraxial values of <i>Δ</i>. <b>[3 points]</b></p><p><b>(c)</b> Calculate the relative error of <i>h<sup>2</sup>/(2d)</i>. <b>[3 points]</b></p><p><b>(d)</b> Predict how the leading relative error scales with <i>h/d</i>, and state why this geometry matters in paraxial optics. <b>[3 points]</b></p>",
+   "prompt": "<p>A straight ray path has base <span class=\"fl-inline\">d=1.20\\,\\mathrm m</span> and transverse offset <span class=\"fl-inline\">h=0.0600\\,\\mathrm m</span>.</p><p><b>(a)</b> Derive a rationalized expression for the exact path excess <span class=\"fl-inline\">\\Delta=\\sqrt{d^2+h^2}-d</span>. <b>[3 points]</b></p><p><b>(b)</b> Calculate the exact and paraxial values of <span class=\"fl-inline\">\\Delta</span>. <b>[3 points]</b></p><p><b>(c)</b> Find the relative error of the estimate <span class=\"fl-inline\">h^2/(2d)</span> using the exact excess as the reference. <b>[3 points]</b></p><p><b>(d)</b> Derive the leading dependence of that relative error on <span class=\"fl-inline\">h/d</span>. Explain why this geometry matters in paraxial optics. <b>[3 points]</b></p>",
    "section": "1"
   },
   {
@@ -639,7 +639,7 @@ Feynman.add('1-27', 'practice', {
    "id": "FRQ-06",
    "page": 19,
    "title": "Lens maker and immersion",
-   "prompt": "<p>A thin lens has <i>n<sub>ℓ</sub>=1.54</i>, <i>R<sub>1</sub>=+0.180 m</i>, and <i>R<sub>2</sub>=-0.120 m</i>.</p><p><b>(a)</b> Calculate its focal length in air. <b>[3 points]</b></p><p><b>(b)</b> Calculate its power in diopters. <b>[3 points]</b></p><p><b>(c)</b> Calculate its focal length in water of index <i>1.33</i>. <b>[3 points]</b></p><p><b>(d)</b> Explain the limiting behavior as the surrounding index approaches and then exceeds <i>n<sub>ℓ</sub></i>. <b>[3 points]</b></p>",
+   "prompt": "<p>A thin lens has index <span class=\"fl-inline\">n_\\ell=1.54</span> and signed radii <span class=\"fl-inline\">R_1=+0.180\\,\\mathrm m</span> and <span class=\"fl-inline\">R_2=-0.120\\,\\mathrm m</span>. Take the index of air as <span class=\"fl-inline\">1.00</span> and use the same surrounding medium on both sides.</p><p><b>(a)</b> Calculate its focal length in air. <b>[3 points]</b></p><p><b>(b)</b> Calculate its power in diopters. <b>[3 points]</b></p><p><b>(c)</b> Calculate its focal length in water of index <span class=\"fl-inline\">1.33</span>. <b>[3 points]</b></p><p><b>(d)</b> Explain how the focal length and its sign behave as the surrounding index approaches and then exceeds <span class=\"fl-inline\">n_\\ell</span>. <b>[3 points]</b></p>",
    "section": "3"
   },
   {
