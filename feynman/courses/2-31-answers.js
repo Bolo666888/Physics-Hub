@@ -252,47 +252,92 @@ Feynman.add('2-31', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 15,
-  "why": "<p>An <span class=\"fl-inline\">x</span>-directed field selects the entire <span class=\"fl-inline\">x</span> column of the matrix. Taking its second row gives <span class=\"fl-inline\">P_y=\\alpha_{yx}E_x</span>. Equality of <span class=\"fl-inline\">\\alpha_{yx}</span> and <span class=\"fl-inline\">\\alpha_{xy}</span> needs an additional reciprocity condition.</p>"
+  "why": "<p>An <span class=\"fl-inline\">x</span>-directed field selects the entire <span class=\"fl-inline\">x</span> column of the matrix. Taking its second row gives <span class=\"fl-inline\">P_y=\\alpha_{yx}E_x</span>. Equality of <span class=\"fl-inline\">\\alpha_{yx}</span> and <span class=\"fl-inline\">\\alpha_{xy}</span> needs an additional reciprocity condition.</p>",
+  "other": {
+   "A": "<p>This coefficient measures the <span class=\"fl-inline\">x</span> response to a <span class=\"fl-inline\">y</span> input. Exchanging the indices assumes a reciprocity the question leaves open.</p>",
+   "B": "<p>The diagonal entry multiplies <span class=\"fl-inline\">E_y</span>, which vanishes. A field along <span class=\"fl-inline\">x</span> selects column <span class=\"fl-inline\">x</span>.</p>",
+   "C": "<p>A nondiagonal response can turn the polarization away from the applied field. Only a vanishing <span class=\"fl-inline\">\\alpha_{yx}</span> would guarantee this result here.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Isotropy gives <span class=\"fl-inline\">2u=\\alpha(E_x^2+E_y^2+E_z^2)</span>. All field vectors of the same magnitude store the same energy. At fixed <span class=\"fl-inline\">u</span> the radius is <span class=\"fl-inline\">\\sqrt{2u/\\alpha}</span> independently of direction.</p>"
+  "why": "<p>Isotropy gives <span class=\"fl-inline\">2u=\\alpha(E_x^2+E_y^2+E_z^2)</span>. All field vectors of the same magnitude store the same energy. At fixed <span class=\"fl-inline\">u</span> the radius is <span class=\"fl-inline\">\\sqrt{2u/\\alpha}</span> independently of direction.</p>",
+  "other": {
+   "B": "<p>A cylinder would permit arbitrary fields along its axis at fixed energy. Every direction has positive stiffness in this material.</p>",
+   "C": "<p>Unequal lengths would require direction-dependent response coefficients. Isotropy gives equal coefficients on all three axes.</p>",
+   "D": "<p>Two planes would constrain just one component up to sign. Here the energy depends on the squared magnitude of the whole vector.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 17,
-  "why": "<p>If <span class=\"fl-inline\">\\boldsymbol\\alpha\\mathbf u=\\lambda\\mathbf u</span>, then <span class=\"fl-inline\">(R\\boldsymbol\\alpha R^T)(R\\mathbf u)=\\lambda R\\mathbf u</span>. The vector components change while the physical response along that direction retains the same factor <span class=\"fl-inline\">\\lambda</span>.</p>"
+  "why": "<p>If <span class=\"fl-inline\">\\boldsymbol\\alpha\\mathbf u=\\lambda\\mathbf u</span>, then <span class=\"fl-inline\">(R\\boldsymbol\\alpha R^T)(R\\mathbf u)=\\lambda R\\mathbf u</span>. The vector components change while the physical response along that direction retains the same factor <span class=\"fl-inline\">\\lambda</span>.</p>",
+  "other": {
+   "A": "<p>A scalar eigenvalue is the ratio of output to input along a principal direction. Both vectors rotate together, preserving that ratio.</p>",
+   "B": "<p>Only principal axes put the eigenvalues on the diagonal in general. An oblique frame mixes different principal responses.</p>",
+   "D": "<p>A similarity transformation preserves the entire characteristic polynomial, so it fixes each root as well as their sum.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Increase the field along a straight path <span class=\"fl-inline\">\\mathbf E(t)=t\\mathbf E</span> with <span class=\"fl-inline\">0\\le t\\le1</span>. The work density is <span class=\"fl-inline\">\\int\\mathbf E(t)\\cdot d\\mathbf P(t)</span>. The factor <span class=\"fl-inline\">\\int_0^1t\\,dt=1/2</span> gives <span class=\"fl-inline\">u_P=\\mathbf E^T\\boldsymbol\\alpha\\mathbf E/2</span>.</p>"
+  "why": "<p>Increase the field along a straight path <span class=\"fl-inline\">\\mathbf E(t)=t\\mathbf E</span> with <span class=\"fl-inline\">0\\le t\\le1</span>. The work density is <span class=\"fl-inline\">\\int\\mathbf E(t)\\cdot d\\mathbf P(t)</span>. The factor <span class=\"fl-inline\">\\int_0^1t\\,dt=1/2</span> gives <span class=\"fl-inline\">u_P=\\mathbf E^T\\boldsymbol\\alpha\\mathbf E/2</span>.</p>",
+  "other": {
+   "A": "<p>A single contraction produces the polarization vector. Taking its dot product with the field adds another factor of field and changes the units.</p>",
+   "B": "<p>No magnetic field appears in this expression. Varying the magnetic field independently would change the total energy.</p>",
+   "D": "<p>The factor of one half multiplies the contraction when computing the work. Solving for the contraction reverses the factor.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Turning on <span class=\"fl-inline\">E_x</span> and then <span class=\"fl-inline\">E_y</span> gives cross work <span class=\"fl-inline\">\\alpha_{xy}E_xE_y</span>. In the opposite order it is <span class=\"fl-inline\">\\alpha_{yx}E_xE_y</span>. The final state is the same, so the cross coefficients must agree even when both are nonzero.</p>"
+  "why": "<p>Turning on <span class=\"fl-inline\">E_x</span> and then <span class=\"fl-inline\">E_y</span> gives cross work <span class=\"fl-inline\">\\alpha_{xy}E_xE_y</span>. In the opposite order it is <span class=\"fl-inline\">\\alpha_{yx}E_xE_y</span>. The final state is the same, so the cross coefficients must agree even when both are nonzero.</p>",
+  "other": {
+   "A": "<p>Opposite signs for nonzero mixed entries would make the work depend on the order of the field increments.</p>",
+   "B": "<p>An oblique coordinate system can have nonzero cross terms for a material with unequal principal responses. Reversibility equates the terms.</p>",
+   "C": "<p>Multiplying two response coefficients gives a dimensionful quantity whose value varies with material. The work argument compares their difference.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 18,
-  "why": "<p>The squared intercept is <span class=\"fl-inline\">2u_0/\\alpha_i</span>. Increasing <span class=\"fl-inline\">\\alpha_i</span> fourfold divides the squared intercept by four. The length itself therefore scales by <span class=\"fl-inline\">1/\\sqrt4=1/2</span>.</p>"
+  "why": "<p>The squared intercept is <span class=\"fl-inline\">2u_0/\\alpha_i</span>. Increasing <span class=\"fl-inline\">\\alpha_i</span> fourfold divides the squared intercept by four. The length itself therefore scales by <span class=\"fl-inline\">1/\\sqrt4=1/2</span>.</p>",
+  "other": {
+   "A": "<p>Doubling the field while quadrupling the response coefficient would raise the energy by a factor of sixteen.</p>",
+   "C": "<p>The square of the semiaxis falls by this factor. Extract the square root to get the intercept itself.</p>",
+   "D": "<p>The larger coefficient raises the energy at any given field strength. The field must decrease to compensate.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 19,
-  "why": "<p>A unit principal vector <span class=\"fl-inline\">\\mathbf e_i</span> obeys <span class=\"fl-inline\">\\boldsymbol\\alpha\\mathbf e_i=\\alpha_i\\mathbf e_i</span>. For <span class=\"fl-inline\">\\mathbf E=E_i\\mathbf e_i</span>, the response is <span class=\"fl-inline\">\\mathbf P=\\alpha_i\\mathbf E</span>. The positive eigenvalue keeps the vectors pointing the same way.</p>"
+  "why": "<p>A unit principal vector <span class=\"fl-inline\">\\mathbf e_i</span> obeys <span class=\"fl-inline\">\\boldsymbol\\alpha\\mathbf e_i=\\alpha_i\\mathbf e_i</span>. For <span class=\"fl-inline\">\\mathbf E=E_i\\mathbf e_i</span>, the response is <span class=\"fl-inline\">\\mathbf P=\\alpha_i\\mathbf E</span>. The positive eigenvalue keeps the vectors pointing the same way.</p>",
+  "other": {
+   "A": "<p>A principal vector retains its line of action. The trace sums all eigenvalues and cannot select the response on one axis.</p>",
+   "B": "<p>The eigenvalue converts between electric field and polarization, which have different dimensions. Its numerical value depends on the material.</p>",
+   "C": "<p>A principal direction has no coupling into the perpendicular subspace. All transverse projections of the polarization vanish.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Equal positive eigenvalues give three equal intercepts <span class=\"fl-inline\">\\sqrt{2u_0/\\alpha}</span>. Thus the energy surface is spherical. A higher-rank response such as elasticity can still distinguish some directions.</p>"
+  "why": "<p>Equal positive eigenvalues give three equal intercepts <span class=\"fl-inline\">\\sqrt{2u_0/\\alpha}</span>. Thus the energy surface is spherical. A higher-rank response such as elasticity can still distinguish some directions.</p>",
+  "other": {
+   "B": "<p>A cube shares the crystal symmetries but has flat faces and edges. A positive quadratic energy gives a smooth surface.</p>",
+   "C": "<p>A unique long axis could be rotated into a short one by a cubic symmetry operation, contradicting invariance.</p>",
+   "D": "<p>The octahedron would constrain a sum of absolute values. The quadratic energy constrains a sum of squares.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>A diagonal component sums masses times squared perpendicular distances. Off-diagonal components contain products of two distances instead. Both have units <span class=\"fl-inline\">\\mathrm{kg\\,m^2}</span>, which also follow from dividing angular momentum by angular speed.</p>"
+  "why": "<p>A diagonal component sums masses times squared perpendicular distances. Off-diagonal components contain products of two distances instead. Both have units <span class=\"fl-inline\">\\mathrm{kg\\,m^2}</span>, which also follow from dividing angular momentum by angular speed.</p>",
+  "other": {
+   "A": "<p>This is a first moment of mass. Inertia involves a second distance factor from the rotational velocity.</p>",
+   "C": "<p>Moving each mass twice as far from the origin multiplies the inertia by four. Inverse area would predict a decrease.</p>",
+   "D": "<p>These are angular momentum units. Divide angular momentum by angular speed to obtain the inertia units.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",

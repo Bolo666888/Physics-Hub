@@ -308,7 +308,7 @@ Feynman.add('2-31', 'practice', {
     "<span class=\"fl-inline\">P_y=\\alpha_{xy}E_x</span> for every linear map.",
     "<span class=\"fl-inline\">P_y=\\alpha_{yy}E_x</span>.",
     "<span class=\"fl-inline\">P_y=0</span> because the field has no <span class=\"fl-inline\">y</span> component.",
-    "<i>P<sub>y</sub>=α<sub>yx</sub>E<sub>x</sub></i>."
+    "<span class=\"fl-inline\">P_y=\\alpha_{yx}E_x</span>."
    ],
    "section": "1"
   },
@@ -356,7 +356,7 @@ Feynman.add('2-31', 'practice', {
     "<span class=\"fl-inline\">\\alpha_{xy}=-\\alpha_{yx}</span> for all materials.",
     "<span class=\"fl-inline\">\\alpha_{xy}=\\alpha_{yx}=0</span> in every orthonormal frame.",
     "<span class=\"fl-inline\">\\alpha_{xy}\\alpha_{yx}=1</span> in SI units.",
-    "<i>α<sub>xy</sub>=α<sub>yx</sub></i>."
+    "<span class=\"fl-inline\">\\alpha_{xy}=\\alpha_{yx}</span>."
    ],
    "section": "3"
   },
