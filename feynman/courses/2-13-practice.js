@@ -75,96 +75,96 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>How do the charge and drift velocity of one carrier species determine its current density?</p>",
+   "prompt": "<p>A single carrier species has number density <span class=\"fl-inline\">n</span>, signed charge <span class=\"fl-inline\">q</span> per particle and mean drift velocity <span class=\"fl-inline\">\\mathbf v_d</span>. What is the conventional current density?</p>",
    "choices": [
-    "The result is zero for every source, geometry, and reference frame.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "Current direction always equals negative-carrier velocity.",
-    "For one species, <b><i>j</i></b> <i>=nq</i> <b><i>v</i></b>."
+    "<span class=\"fl-inline\">n|q|\\mathbf v_d</span>",
+    "<span class=\"fl-inline\">nq|\\mathbf v_d|</span>",
+    "<span class=\"fl-inline\">q\\mathbf v_d/n</span>",
+    "<span class=\"fl-inline\">nq\\mathbf v_d</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>For one species, <b><i>j</i></b> <i>=nq</i> <b><i>v</i></b>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Electrons of density <span class=\"fl-inline\">2.0\\times10^{20}\\,\\mathrm{m^{-3}}</span> drift at <span class=\"fl-inline\">5.0\\times10^{-3}\\,\\mathrm{m/s}</span> toward <span class=\"fl-inline\">-x</span>. Take <span class=\"fl-inline\">e=1.60\\times10^{-19}\\,\\mathrm C</span>. What is the conventional current density component <span class=\"fl-inline\">j_x</span>?</p>",
    "choices": [
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "Current direction always equals negative-carrier velocity.",
-    "Electron conventional current points opposite electron drift."
+    "<span class=\"fl-inline\">-0.16\\,\\mathrm{A/m^2}</span>",
+    "<span class=\"fl-inline\">+160\\,\\mathrm{A/m^2}</span>",
+    "<span class=\"fl-inline\">+32\\,\\mathrm{A/m^2}</span>",
+    "<span class=\"fl-inline\">+0.16\\,\\mathrm{A/m^2}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>How is the signed current through an oriented surface related to current density?</p>",
+   "prompt": "<p>The current density <span class=\"fl-inline\">\\mathbf j</span> varies across an oriented surface <span class=\"fl-inline\">S</span> with unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>. Which integral gives the signed current through it?</p>",
    "choices": [
-    "Current is <i>I=∫<sub>S</sub></i> <b><i>j</i></b> <i>· d</i> <b><i>a</i></b>.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "Only the tangential component of current density contributes."
+    "<span class=\"fl-inline\">\\displaystyle\\int_S\\mathbf j\\cdot\\hat{\\mathbf n}\\,dA</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\int_S|\\mathbf j|\\,dA</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\int_S\\mathbf j\\times\\hat{\\mathbf n}\\,dA</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\oint_{\\partial S}\\mathbf j\\cdot d\\boldsymbol\\ell</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>Current is <i>I=∫<sub>S</sub></i> <b><i>j</i></b> <i>· d</i> <b><i>a</i></b>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A flat patch of area <span class=\"fl-inline\">0.50\\,\\mathrm{m^2}</span> has uniform current density <span class=\"fl-inline\">(6\\hat{\\mathbf x}+8\\hat{\\mathbf y})\\,\\mathrm{A/m^2}</span>. Its normal is changed from <span class=\"fl-inline\">+\\hat{\\mathbf x}</span> to <span class=\"fl-inline\">-\\hat{\\mathbf x}</span> without moving the patch. What are the signed currents before and after?</p>",
    "choices": [
-    "The conclusion violates charge conservation in every possible circuit.",
-    "Only the tangential component of current density contributes.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "Reversing the chosen surface normal reverses signed current."
+    "<span class=\"fl-inline\">+5\\,\\mathrm A</span> and <span class=\"fl-inline\">-5\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">+4\\,\\mathrm A</span> and <span class=\"fl-inline\">-4\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">+3\\,\\mathrm A</span> and <span class=\"fl-inline\">+3\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">+3\\,\\mathrm A</span> and <span class=\"fl-inline\">-3\\,\\mathrm A</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>How does net outward current affect the charge enclosed by a fixed surface?</p>",
+   "prompt": "<p>A fixed closed surface encloses a total signed charge <span class=\"fl-inline\">Q(t)</span>. If <span class=\"fl-inline\">I_{\\rm out}</span> denotes net conventional current outward, which equation holds?</p>",
    "choices": [
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "Positive outward current increases enclosed positive charge.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "Net outward current equals the negative rate of enclosed-charge change."
+    "<span class=\"fl-inline\">dQ/dt=I_{\\rm out}</span>",
+    "<span class=\"fl-inline\">dQ/dt=-|I_{\\rm out}|</span>",
+    "<span class=\"fl-inline\">dQ/dt=0</span> whenever the surface is closed.",
+    "<span class=\"fl-inline\">dQ/dt=-I_{\\rm out}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Net outward current equals the negative rate of enclosed-charge change. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A region initially encloses <span class=\"fl-inline\">+4\\,\\mathrm C</span>. Currents of <span class=\"fl-inline\">5\\,\\mathrm A</span> outward and <span class=\"fl-inline\">3\\,\\mathrm A</span> inward persist for <span class=\"fl-inline\">3\\,\\mathrm s</span>. What is the final enclosed charge?</p>",
    "choices": [
-    "Positive outward current increases enclosed positive charge.",
-    "Positive net outward current lowers the enclosed charge.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "The prediction must be independent of charge, current, distance, and reference frame."
+    "<span class=\"fl-inline\">+10\\,\\mathrm C</span>",
+    "<span class=\"fl-inline\">-2\\,\\mathrm C</span>",
+    "<span class=\"fl-inline\">-6\\,\\mathrm C</span>",
+    "<span class=\"fl-inline\">-20\\,\\mathrm C</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>What is the local statement of charge conservation?</p>",
+   "prompt": "<p>Which local equation describes conservation of charge for density <span class=\"fl-inline\">\\rho</span> and conventional current density <span class=\"fl-inline\">\\mathbf j</span>?</p>",
    "choices": [
-    "Divergence-free current must vanish everywhere.",
-    "∇ <i>·</i> <b><i>j</i></b> <i>=-∂ρ/∂ t</i>.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=\\partial_t\\rho</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=-\\partial_t\\rho</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf j=-\\partial_t\\rho</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span> at all times."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>∇ <i>·</i> <b><i>j</i></b> <i>=-∂ρ/∂ t</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A wire narrows smoothly while carrying a steady current with no leakage or charge accumulation. Which local statement must hold inside it?</p>",
    "choices": [
-    "The conclusion violates charge conservation in every possible circuit.",
-    "A steady current has divergence-free current density.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "Divergence-free current must vanish everywhere."
+    "The current density magnitude is constant throughout the wire.",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span> even where the current density varies.",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf j=0</span> follows from charge conservation.",
+    "The charge density must be zero at every point."
    ],
    "section": "2"
   },

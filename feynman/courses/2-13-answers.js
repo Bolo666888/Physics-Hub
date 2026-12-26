@@ -64,19 +64,19 @@ Feynman.add('2-13', 'answers', {
   "page": 8,
   "why": "<p>In a short time <span class=\"fl-inline\">dt</span> a surface of area <span class=\"fl-inline\">A</span> normal to the drift is crossed by carriers from a volume <span class=\"fl-inline\">Av\\,dt</span>. Multiplying by number density <span class=\"fl-inline\">n</span> and signed charge <span class=\"fl-inline\">q</span> gives <span class=\"fl-inline\">\\mathbf j=nq\\mathbf v</span> after division by area and time.</p>",
   "other": {
-   "A": "<p>Even an electrically neutral metal can carry current because electrons and ions have different velocities.</p>",
-   "B": "<p>The direction of drift and the sign of the charge both matter.</p>",
-   "C": "<p>A negative carrier’s signed charge reverses the direction of its contribution to conventional current.</p>"
+   "A": "<p>The absolute value would assign current along the particle drift even for negatively charged carriers.</p>",
+   "B": "<p>This scalar loses the orientation of the drift. Current density must specify a direction in space.</p>",
+   "C": "<p>A higher carrier density increases the transported charge per unit area at fixed drift speed. Division reverses that dependence.</p>"
   }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 8,
-  "why": "<p>For electrons <span class=\"fl-inline\">q=-e</span>, so the current density is <span class=\"fl-inline\">-ne\\mathbf v_{\\rm drift}</span>. If electrons move to the left, conventional current points to the right. Moving negative charge left has the same charge-transfer sign as moving positive charge right.</p>",
+  "why": "<p>Conventional current counts signed charge transported per unit area and time. Both <span class=\"fl-inline\">q=-e</span> and <span class=\"fl-inline\">v_x</span> are negative, so <span class=\"fl-inline\">j_x=nqv_x</span> is positive.</p><span class=\"fl-display\">j_x=(2.0\\times10^{20})(-1.60\\times10^{-19})</span><span class=\"fl-display\">\\quad{}\\times(-5.0\\times10^{-3})\\,\\mathrm{A/m^2}</span><span class=\"fl-display\">=+0.16\\,\\mathrm{A/m^2}.</span><p>Transporting negative charge left contributes the same conventional current as transporting equal positive charge right.</p>",
   "other": {
-   "A": "<p>Changing either the charge per particle or its drift changes current density.</p>",
-   "B": "<p>The sign convention records which charge crosses a surface and is consistent with conservation.</p>",
-   "C": "<p>A negative carrier’s signed charge reverses the direction of its contribution to conventional current.</p>"
+   "A": "<p>This assigns the current the sign of the drift velocity alone. The electron charge is also negative.</p>",
+   "B": "<p>This uses a speed of <span class=\"fl-inline\">5.0\\,\\mathrm{m/s}</span> instead of <span class=\"fl-inline\">5.0</span> millimetres per second.</p>",
+   "C": "<p>The number <span class=\"fl-inline\">32</span> is the magnitude of the electron charge density in coulombs per cubic metre. It still needs a drift speed.</p>"
   }
  },
  "MCQ-09": {
@@ -84,19 +84,19 @@ Feynman.add('2-13', 'answers', {
   "page": 9,
   "why": "<p>During a short time only the normal displacement of carriers takes them from one side of a surface to the other. Add the signed contributions <span class=\"fl-inline\">\\mathbf j\\cdot\\hat{\\mathbf n}\\,dA</span> over the surface to obtain current in amperes.</p>",
   "other": {
-   "B": "<p>A signed current requires a choice of positive surface normal.</p>",
-   "C": "<p>A uniform perpendicular current density across a flat area gives a finite current <span class=\"fl-inline\">jA</span>.</p>",
-   "D": "<p>Tangential motion is along the surface and transports no charge through it.</p>"
+   "B": "<p>The magnitude counts flow tangent to the surface and makes opposite crossings add instead of cancel.</p>",
+   "C": "<p>This cross product is largest for flow along the surface, where no carriers pass through it.</p>",
+   "D": "<p>This measures circulation around an edge. Current through the surface depends on flow normal to its area.</p>"
   }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Reversing <span class=\"fl-inline\">\\hat{\\mathbf n}</span> changes the sign of every dot product in the integral. The carriers continue moving as before. The numerical sign changes because we changed which way through the surface counts as positive.</p>",
+  "why": "<p>Only the <span class=\"fl-inline\">x</span> component contributes. For a uniform current density on a plane, <span class=\"fl-inline\">I=A\\mathbf j\\cdot\\hat{\\mathbf n}</span>. Thus</p><span class=\"fl-display\">I_+=(0.50)(6)\\,\\mathrm A=3.0\\,\\mathrm A,</span><span class=\"fl-display\">I_-=(0.50)(-6)\\,\\mathrm A=-3.0\\,\\mathrm A.</span><p>The new sign describes the orientation of the measurement. The physical flow is unchanged.</p>",
   "other": {
-   "A": "<p>Changing the reference direction changes the bookkeeping sign and leaves the actual charge motion unchanged.</p>",
-   "B": "<p>Tangential motion is along the surface and transports no charge through it.</p>",
-   "C": "<p>The magnitude of the flux depends on the current density and on the chosen area.</p>"
+   "A": "<p>This uses the full magnitude <span class=\"fl-inline\">10\\,\\mathrm{A/m^2}</span>. The <span class=\"fl-inline\">y</span> component runs parallel to the patch.</p>",
+   "B": "<p>The <span class=\"fl-inline\">8\\,\\mathrm{A/m^2}</span> component crosses a surface normal to <span class=\"fl-inline\">y</span>, whereas this patch is normal to <span class=\"fl-inline\">x</span>.</p>",
+   "C": "<p>The same carriers cross the patch, but reversing the oriented normal changes which direction counts as positive.</p>"
   }
  },
  "MCQ-11": {
@@ -104,19 +104,19 @@ Feynman.add('2-13', 'answers', {
   "page": 10,
   "why": "<p>During <span class=\"fl-inline\">dt</span>, outward conventional current <span class=\"fl-inline\">I_{\\rm out}</span> carries signed charge <span class=\"fl-inline\">I_{\\rm out}\\,dt</span> out of the region. With no creation of charge inside, the change in enclosed charge is its negative. Thus <span class=\"fl-inline\">dQ_{\\rm in}/dt=-I_{\\rm out}</span>.</p>",
   "other": {
-   "A": "<p>The minus sign assumes an outward normal on a specified closed surface.</p>",
-   "B": "<p>Positive charge flowing outward is subtracted from the enclosed total.</p>",
-   "C": "<p>During discharge the net outward current and the rate of charge change can both be nonzero.</p>"
+   "A": "<p>This would count positive charge leaving the region as an increase of the enclosed charge.</p>",
+   "B": "<p>This forces a decrease even when charge flows inward. The sign of the net current must be retained.</p>",
+   "C": "<p>A geometrically closed surface can still be crossed by charges. A constant enclosed charge requires zero net current through it.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A net outward current of <span class=\"fl-inline\">2\\,\\mathrm A</span> sustained for <span class=\"fl-inline\">3\\,\\mathrm s</span> lowers enclosed charge by <span class=\"fl-inline\">6\\,\\mathrm C</span>. The region can lose positive charge or gain negative charge. Both changes have the same sign.</p>",
+  "why": "<p>Subtract the inward current to obtain <span class=\"fl-inline\">I_{\\rm out}=5-3=2\\,\\mathrm A</span>. The charge change is <span class=\"fl-inline\">-I_{\\rm out}\\Delta t=-6\\,\\mathrm C</span>. Hence</p><span class=\"fl-display\">Q_{\\rm final}=4\\,\\mathrm C-6\\,\\mathrm C=-2\\,\\mathrm C.</span><p>A positive net outward current can remove positive charge or bring in negative charge. Either lowers the signed charge enclosed.</p>",
   "other": {
-   "A": "<p>Positive charge flowing outward is subtracted from the enclosed total.</p>",
-   "C": "<p>The negative sign is needed for total charge inside and outside together to be conserved.</p>",
-   "D": "<p>The amount of charge lost is the time integral of the actual net outward current.</p>"
+   "A": "<p>This adds the net outward transfer to the starting charge. The region loses that amount.</p>",
+   "C": "<p>This is the change in charge. Include the initial <span class=\"fl-inline\">+4\\,\\mathrm C</span> when finding the final value.</p>",
+   "D": "<p>This treats both currents as outward. The incoming <span class=\"fl-inline\">3\\,\\mathrm A</span> partly replaces the outgoing charge.</p>"
   }
  },
  "MCQ-13": {
@@ -124,9 +124,9 @@ Feynman.add('2-13', 'answers', {
   "page": 12,
   "why": "<p>In any fixed small volume, the rate of increase of charge is the negative outward flux of current. The divergence theorem converts that flux to a volume integral of <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j</span>. Equality for every volume gives <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=-\\partial_t\\rho</span>.</p>",
   "other": {
-   "A": "<p>A spatially uniform nonzero current has zero divergence because equal currents enter and leave.</p>",
-   "C": "<p>Charge can accumulate in time-dependent conditions, giving nonzero current divergence.</p>",
-   "D": "<p>Only when the local charge density is time-independent can we set its derivative to zero here.</p>"
+   "A": "<p>A positive divergence means more current leaves than enters. The enclosed density must decrease.</p>",
+   "C": "<p>Curl describes local circulation and is vector-valued. The local rate of density change is scalar.</p>",
+   "D": "<p>This holds where the charge density is steady. During charging, a nonzero divergence accounts for the accumulation.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('2-13', 'answers', {
   "page": 12,
   "why": "<p>In steady conditions <span class=\"fl-inline\">\\partial_t\\rho=0</span>, so <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span>. A small region can still carry a large through-current if charge enters at exactly the rate at which it leaves.</p>",
   "other": {
-   "A": "<p>The vanishing steady divergence is a direct consequence of conserving charge in every small volume.</p>",
-   "C": "<p>Zero divergence constrains how current flows locally without prescribing a universal magnitude.</p>",
-   "D": "<p>A spatially uniform nonzero current has zero divergence because equal currents enter and leave.</p>"
+   "A": "<p>The same current crosses smaller sections in the neck. The mean normal current density there increases.</p>",
+   "C": "<p>Conservation constrains net outflow through a small surface. It does not by itself constrain circulation around a loop.</p>",
+   "D": "<p>Continuity sets the time derivative of charge density to zero. It does not prescribe the static density.</p>"
   }
  },
  "MCQ-15": {
