@@ -567,12 +567,12 @@ Feynman.add('1-44', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A measured engine efficiency exceeds <i>1-T<sub>C</sub>/T<sub>H</sub></i>. The best conclusion is</p>",
+   "prompt": "<p>An engine is reported to operate cyclically between just two reservoirs, yet its measured efficiency exceeds <span class=\"fl-inline\">1-T_C/T_H</span> for their absolute temperatures. What should an investigator do first?</p>",
    "choices": [
-    "the second law has been disproved",
-    "kelvin temperatures are unnecessary",
-    "the working substance is reversible",
-    "the system boundary, heat flows, or temperatures have been measured incorrectly"
+    "Declare the second law disproved",
+    "Recalculate with Celsius temperatures",
+    "Classify the engine as reversible",
+    "Check the system boundary, cyclic operation, temperatures and energy flows"
    ],
    "section": "4"
   },

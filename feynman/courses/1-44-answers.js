@@ -92,9 +92,9 @@ Feynman.add('1-44', 'answers', {
  "MCQ-10": {
   "answer": "A",
   "page": 5,
-  "why": "<p>This is the Kelvin-Planck form of the second law, including the crucial cyclic and only-net-result qualifications.</p><p>A one-shot system may release stored energy. The prohibition concerns restoring the working substance so that heat from one reservoir is the only net resource consumed.</p>",
+  "why": "<p>Let a cyclic device take heat <span class=\"fl-inline\">Q&gt;0</span> from a single reservoir at temperature <span class=\"fl-inline\">T</span> and return to its initial state. If the entire input left as work with no other change, then</p><span class=\"fl-display\">\\Delta S_{\\rm cycle}=0,\\qquad \\Delta S_{\\rm reservoir}=-Q/T.</span><p>The total entropy change would be negative. The cyclic condition rules out a one-time expansion in which the working substance itself changes state.</p>",
   "other": {
-   "B": "<p>Hot-to-cold heat transfer occurs spontaneously.</p>",
+   "B": "<p>A transfer of <span class=\"fl-inline\">Q</span> from hot to cold gives <span class=\"fl-inline\">Q/T_C-Q/T_H&gt;0</span> for the combined entropy change. The two reservoirs both change state.</p>",
    "C": "<p>Work readily becomes heat through friction or resistance.</p>",
    "D": "<p>Rejecting heat to a colder reservoir is required for ordinary cyclic heat engines.</p>"
   }
@@ -104,7 +104,7 @@ Feynman.add('1-44', 'answers', {
   "page": 5,
   "why": "<p>A transfer <span class=\"fl-inline\">Q&gt;0</span> from cold to hot with no other effect would change the entropy of the reservoirs by</p><span class=\"fl-display\">\\frac{Q}{T_H}-\\frac{Q}{T_C}&lt;0.</span><p>A refrigerator uses work to deliver additional energy to the hot reservoir, allowing a nonnegative total entropy change.</p>",
   "other": {
-   "A": "<p>Dissipative work-to-heat conversion is permitted.</p>",
+   "A": "<p>Stirring a fluid and letting it settle converts shaft work into internal energy. The fluid can then transfer that energy as heat to its surroundings.</p>",
    "B": "<p>Expansion is not prohibited; its feasibility depends on constraints.</p>",
    "D": "<p>Entropy can cross a system boundary with heat.</p><p>\"With no other net effect\" distinguishes an impossible spontaneous transfer from a refrigerator, which moves heat uphill while consuming work.</p>"
   }
@@ -152,9 +152,9 @@ Feynman.add('1-44', 'answers', {
  "MCQ-16": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Slowness can keep states near equilibrium, but friction still dissipates work and generates entropy.</p><p>Quasistatic is a kinematic condition; reversible is a stronger thermodynamic condition.</p>",
+  "why": "<p>Slow motion can keep a piston near mechanical equilibrium while sliding friction still converts work into heat. For a constant friction magnitude <span class=\"fl-inline\">f</span> and a stroke of length <span class=\"fl-inline\">L</span>, the energy dissipated on the outward and return strokes is</p><span class=\"fl-display\">W_{\\rm diss}=fL+fL=2fL.</span><p>Reducing the speed lowers the dissipation rate but leaves this energy unchanged. Restoring both the piston and its surroundings would require compensating that dissipation.</p>",
   "other": {
-   "B": "<p>It ignores dissipation.</p>",
+   "B": "<p>Even if every state is nearly static, friction can dissipate a finite amount of energy over a finite displacement.</p>",
    "C": "<p>Reversible adiabatic processes are central Carnot-cycle legs.</p>",
    "D": "<p>Reversible heat transfer requires an infinitesimal, not large, temperature difference.</p>"
   }
@@ -266,7 +266,7 @@ Feynman.add('1-44', 'answers', {
   "other": {
    "A": "<p>It is the reciprocal of the reversible refrigerator expression.</p>",
    "B": "<p>This is the reversible ratio <span class=\"fl-inline\">Q_H/Q_C</span>. For refrigeration compare the cold-side heat with the work required.</p>",
-   "C": "<p>That is Carnot heat-engine efficiency.</p>"
+   "C": "<p>An engine's efficiency compares output work with absorbed heat. A refrigerator's coefficient compares heat removed from the cold side with supplied work and can exceed one.</p>"
   }
  },
  "MCQ-28": {
@@ -282,9 +282,9 @@ Feynman.add('1-44', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Universal reversible heat ratios define temperature independently of thermometer material.</p><p>The universality is a law of the world rather than a property of steam, rubber, or ideal gas.</p>",
+  "why": "<p>All reversible engines between the same two reservoirs have the same efficiency. With <span class=\"fl-inline\">Q_H</span> and <span class=\"fl-inline\">Q_C</span> the positive heat magnitudes, this fixes a common ratio</p><span class=\"fl-display\">\\frac{Q_C}{Q_H}=1-\\eta_{\\rm rev}=\\frac{T_C}{T_H}.</span><p>Choosing a temperature reference lets these heat ratios set other thermodynamic temperatures independently of which substance circulates in the engine.</p>",
   "other": {
-   "B": "<p>Heat capacity remains substance dependent.</p>",
+   "B": "<p>The ratio of heat flows over a reversible cycle is universal for fixed reservoirs. Heating a sample through one degree still requires a material-dependent amount of energy.</p>",
    "C": "<p>The first law is more general than the ideal-gas law and is not replaced.</p>",
    "D": "<p>Celsius has an arbitrary zero, so its ratios do not encode reversible heat ratios.</p>"
   }
@@ -392,9 +392,9 @@ Feynman.add('1-44', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 12,
-  "why": "<p><i>S<sub>gen</sub>≥0</i>, with friction, mixing, resistance, and finite-gradient transport as examples.</p><p>Reversible processes have zero generation; entropy may still be transferred between system and surroundings.</p>",
+  "why": "<p>In a closed system, separate entropy carried across the boundary by heat from entropy produced inside. For heat amounts <span class=\"fl-inline\">Q_j</span> entering at fixed boundary temperatures <span class=\"fl-inline\">T_j</span>, the balance is</p><span class=\"fl-display\">\\Delta S=\\sum_j\\frac{Q_j}{T_j}+S_{\\rm gen},\\qquad S_{\\rm gen}\\ge0.</span><p>A reversible process has zero generation. Friction or diffusion can produce positive entropy even in an insulated system.</p>",
   "other": {
-   "B": "<p>Energy remains conserved.</p>",
+   "B": "<p>Friction can turn organized motion into thermal energy while total energy stays fixed. Positive entropy generation records the irreversibility of that conversion.</p>",
    "C": "<p>Entropy generation is not an energy and need not equal heat.</p>",
    "D": "<p>Friction is a canonical positive-generation process.</p>"
   }
@@ -456,7 +456,7 @@ Feynman.add('1-44', 'answers', {
   "other": {
    "A": "<p>Adiabatic expansion or compression commonly changes temperature.</p>",
    "B": "<p><i>pV=constant</i> describes an ideal-gas isotherm, not a general adiabat.</p>",
-   "C": "<p>\"Reversible\" rules out entropy generation.</p>"
+   "C": "<p>An irreversible insulated process can generate entropy. The stated path is reversible, so both generation and entropy transfer by heat vanish.</p>"
   }
  },
  "MCQ-47": {
@@ -472,11 +472,11 @@ Feynman.add('1-44', 'answers', {
  "MCQ-48": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Uncounted heat, wrong boundary temperatures, stored energy, noncyclic operation, or calibration error can produce an apparent excess.</p><p>A claimed violation is evidence that the experimental ledger is incomplete until every conventional explanation has been excluded.</p>",
+  "why": "<p>For a cyclic engine exchanging heat only with two reservoirs, write heat magnitudes as positive numbers. The entropy balance of the reservoirs requires</p><span class=\"fl-display\">\\frac{Q_C}{T_C}-\\frac{Q_H}{T_H}\\ge0,</span><span class=\"fl-display\">\\eta=1-\\frac{Q_C}{Q_H}\\le1-\\frac{T_C}{T_H}.</span><p>An apparent excess calls for checking the reservoir temperatures, work and heat measurements. Also verify that all energy inputs are counted and the engine actually returns to its original state each cycle.</p>",
   "other": {
    "A": "<p>Established physical limits should first trigger an audit of assumptions and measurements.</p>",
-   "B": "<p>Absolute temperatures are essential.</p>",
-   "C": "<p>Reversibility would at most reach, not exceed, the bound.</p>"
+   "B": "<p>The temperature ratio must use an absolute scale. Adding an arbitrary offset changes the ratio while leaving the physical engine untouched.</p>",
+   "C": "<p>A reversible two-reservoir engine reaches the limit exactly. It cannot explain a reported value above the limit.</p>"
   }
  },
  "MCQ-49": {
