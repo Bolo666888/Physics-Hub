@@ -176,10 +176,10 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Can <span class=\"fl-inline\">P_{12}</span> exceed <span class=\"fl-inline\">P_1+P_2</span> at one detector location without violating probability conservation?</p>",
+    "body": "<p>Can <span class=\"fl-inline\">P_{12}</span> exceed <span class=\"fl-inline\">P_1+P_2</span> at one detector location without violating probability conservation? Check two outputs where path 1 contributes amplitudes <span class=\"fl-inline\">(1/2,1/2)</span> and path 2 contributes <span class=\"fl-inline\">(1/2,-1/2)</span>.</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p>Yes. A positive interference term increases the probability at that location. To check conservation, add the probabilities of all mutually exclusive outputs for the same preparation. A bright fringe can gain probability while dark fringes lose it. Include any lost or absorbed particles in the accounting.</p>"
+    "answer": "<p>The separate contributions give <span class=\"fl-inline\">1/4+1/4=1/2</span> at either output before including interference. Add the indistinguishable amplitudes within each output,</p><span class=\"fl-display\">P_A=|1/2+1/2|^2=1,\\qquad P_B=|1/2-1/2|^2=0.</span><p>The gain at A equals the loss at B. The probabilities of the exclusive outputs sum to one. In a setup with losses, include absorption and missed detections among the outcomes for the same preparation.</p>"
    }
   ]
  },

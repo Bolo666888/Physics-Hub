@@ -100,10 +100,10 @@ Feynman.add('1-46', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Is the reversible operating point the point of maximum power?</p>",
+    "body": "<p>Is the reversible operating point the point of maximum power in the ideal two-temperature ratchet model?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. At reversible balance, forward and backward rates are equal, so mean velocity and power vanish. Finite power requires a finite imbalance and therefore entropy production; efficiency then falls below Carnot.</p>"
+    "answer": "<p>Let <span class=\"fl-inline\">r_+</span> and <span class=\"fl-inline\">r_-</span> be the forward and reverse step rates. The work delivered per net step is the load torque <span class=\"fl-inline\">L</span> times the tooth angle <span class=\"fl-inline\">\\theta</span>. Thus</p><span class=\"fl-display\">\\mathcal P=L\\theta(r_+-r_-).</span><p>Reversible balance makes the rates equal. Both the mean speed and the delivered power vanish at stall. Positive power needs a net forward rate under load, which in this model produces entropy and gives an efficiency below the reversible limit.</p>"
    },
    {
     "heading": "Worked example 6A - Which load gives the greatest power?",
@@ -114,7 +114,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Self-check · Faster attempts",
     "kind": "check",
     "body": "<p>In the maximum-power example, reduce the common attempt time <span class=\"fl-inline\">\\tau</span> by half without changing the temperatures, tooth angle or activation barriers. What happens to the best load and to the maximum power?</p>",
-    "answer": "<p>Both directional rates double. The whole power curve in physical units doubles, so the maximizing load stays fixed while the maximum power doubles. The work and heat per step stay fixed, leaving efficiency at that load unchanged.</p>"
+    "answer": "<p>Both directional rates are proportional to <span class=\"fl-inline\">1/\\tau</span>. Halving the common attempt time therefore doubles the net rate at every load.</p><span class=\"fl-display\">\\mathcal P(L,\\tau/2)=2\\mathcal P(L,\\tau).</span><p>Multiplying an entire power curve by the same positive factor preserves the maximizing load. The maximum power doubles. The dimensionless optimum remains <span class=\"fl-inline\">x\\simeq0.7215</span>, and the work and heat per step stay fixed, so the efficiency there is unchanged.</p>"
    }
   ]
  },

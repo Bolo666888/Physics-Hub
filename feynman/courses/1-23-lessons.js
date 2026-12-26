@@ -13,10 +13,10 @@ Feynman.add('1-23', 'lessons', [
     "heading": "Why taking the real part works-and where it fails"
    },
    {
-    "body": "<p>Why may a complex phasor solve <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=F(t)</span>, but not automatically solve the same equation after adding <i>λ x<sup>2</sup></i>?</p>",
+    "body": "<p>Why can a complex phasor solve <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=F(t)</span> with real coefficients but fail after adding a term <span class=\"fl-inline\">\\lambda x^2</span>?</p>",
     "heading": "Concept Check 1A",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> The first equation is linear, so its real and imaginary parts separate into independent real equations. Squaring <i>u+iv</i> produces both <i>u<sup>2</sup>-v<sup>2</sup></i> and <i>2uv</i>, coupling the artificial imaginary part back into the real equation.</p>"
+    "answer": "<p>For <span class=\"fl-inline\">z=u+iv</span> the real part of the linear left side is exactly <span class=\"fl-inline\">m\\ddot u+c\\dot u+ku</span>. But squaring gives</p><span class=\"fl-display\">z^2=u^2-v^2+2iuv,\\qquad \\operatorname{Re}(z^2)=u^2-v^2.</span><p>The real equation now depends on the auxiliary <span class=\"fl-inline\">v</span>. For example, <span class=\"fl-inline\">z=i</span> has zero real part yet its square is <span class=\"fl-inline\">-1</span>. To model the square of a physical displacement, take the real displacement first and then square it.</p>"
    },
    {
     "body": "<p>Suppose two same-frequency motions are</p><span class=\"fl-display\">x_1=A_1\\cos(\\omega  t-\\delta_1),\\quad  x_2=A_2\\cos(\\omega  t-\\delta_2)</span><p>Their complex amplitudes are <i>X<sub>1</sub>=A<sub>1</sub></i><span class=\"fl-inline\">e^{-i\\delta_1}</span> and <i>X<sub>2</sub>=A<sub>2</sub></i><span class=\"fl-inline\">e^{-i\\delta_2}</span>. The sum is obtained from <i>X=X<sub>1</sub>+X<sub>2</sub></i>, after which <i>A=|X|</i> and <i>δ=-arg X</i>. The vector geometry explains constructive and destructive interference without expanding every trigonometric identity.</p>",
@@ -33,10 +33,10 @@ Feynman.add('1-23', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why is <i>|Xe<sup>iω t</sup>|</i> not the oscillating coordinate?</p>",
+    "body": "<p>Why is <span class=\"fl-inline\">|Xe^{i\\omega t}|</span> different from the oscillating displacement? Compare the modulus and the real projection at zero phase and a quarter turn later for real <span class=\"fl-inline\">X&gt;0</span>.</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Its value is the constant <i>|X|</i>. The chosen real readout, <i>Re[Xe<sup>iω t</sup>]</i>, oscillates. Modulus and real projection answer different questions.</p>"
+    "answer": "<p>The complex factor has unit modulus. The real projection depends on the phase.</p><span class=\"fl-display\">|Xe^{i\\omega t}|=X,\\qquad \\operatorname{Re}(Xe^{i\\omega t})=X\\cos\\omega t.</span><p>The modulus stays at <span class=\"fl-inline\">X</span> at both instants. The real projection moves from <span class=\"fl-inline\">X</span> to zero.</p>"
    },
    {
     "body": "<p>A linear driven system at fixed frequency maps a force phasor <i>F</i> to a response phasor <i>X</i>:</p><span class=\"fl-display\">X=\\chi(\\omega )\\mathcal F</span><p>The complex function <i>χ(ω)</i> is a susceptibility or transfer function. Its modulus gives response per unit drive, and its argument gives response phase relative to drive. Resonance is therefore best understood from both parts. A large magnitude alone does not say how much net energy enters per cycle; the phase between force and velocity controls average power.</p>",
