@@ -245,9 +245,9 @@ Feynman.add('2-26', 'practice', {
    "page": 10,
    "prompt": "<p>Which electric component is guaranteed unchanged by a pure Lorentz boost for an arbitrary initial field?</p>",
    "choices": [
-    "No component under any circumstance.",
+    "No component, since both electric and magnetic fields participate in the transformation.",
     "The component parallel to the boost.",
-    "Only the field magnitude.",
+    "The magnitude of the entire electric field.",
     "Every transverse component."
    ],
    "section": "3"
@@ -255,12 +255,12 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>Let <span class=\"fl-inline\">S'</span> move with velocity <span class=\"fl-inline\">\\mathbf v</span> relative to <span class=\"fl-inline\">S</span>. Which equation gives its transverse electric field?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">S'</span> move with velocity <span class=\"fl-inline\">\\mathbf v</span> relative to <span class=\"fl-inline\">S</span>. Which equation gives its transverse electric field from the unprimed fields?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf E'_\\perp=\\gamma(\\mathbf E-\\mathbf v/c^2)_\\perp</span>",
+    "<span class=\"fl-inline\">\\mathbf E'_\\perp=\\gamma(\\mathbf E_\\perp-\\mathbf v\\times\\mathbf B)</span>",
     "<span class=\"fl-inline\">\\mathbf E'_\\perp=\\gamma(\\mathbf E+\\mathbf v\\times\\mathbf B)_\\perp</span>",
-    "<span class=\"fl-inline\">\\mathbf E'_\\perp=\\mathbf E_\\perp/\\gamma</span> for all fields",
-    "<span class=\"fl-inline\">\\mathbf E'_\\perp=\\mathbf B_\\perp</span>"
+    "<span class=\"fl-inline\">\\mathbf E'_\\perp=(\\mathbf E_\\perp+\\mathbf v\\times\\mathbf B)/\\gamma</span>",
+    "<span class=\"fl-inline\">\\mathbf E'_\\perp=\\gamma\\mathbf E_\\perp+\\mathbf v\\times\\mathbf B</span>"
    ],
    "section": "3"
   },
@@ -269,8 +269,8 @@ Feynman.add('2-26', 'practice', {
    "page": 10,
    "prompt": "<p>Let <span class=\"fl-inline\">S'</span> move with velocity <span class=\"fl-inline\">\\mathbf v</span> relative to <span class=\"fl-inline\">S</span>. Which equation gives the transverse magnetic field in SI?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf B'_\\perp=\\gamma(\\mathbf B+\\mathbf v\\times\\mathbf E)_\\perp</span>",
-    "<span class=\"fl-inline\">\\mathbf B'_\\perp=\\mathbf E_\\perp/c</span> for all fields",
+    "<span class=\"fl-inline\">\\mathbf B'_\\perp=\\gamma(\\mathbf B_\\perp+\\mathbf v\\times\\mathbf E/c^2)</span>",
+    "<span class=\"fl-inline\">\\mathbf B'_\\perp=\\gamma(\\mathbf B_\\perp-\\mathbf v\\times\\mathbf E/c)</span>",
     "<span class=\"fl-inline\">\\mathbf B'_\\perp=\\gamma(\\mathbf B-\\mathbf v\\times\\mathbf E/c^2)_\\perp</span>",
     "<span class=\"fl-inline\">\\mathbf B'_\\perp=\\mathbf B_\\perp/\\gamma</span> for all fields"
    ],
@@ -281,9 +281,9 @@ Feynman.add('2-26', 'practice', {
    "page": 10,
    "prompt": "<p>In <span class=\"fl-inline\">S</span> a nonzero electric field is perpendicular to the velocity of frame <span class=\"fl-inline\">S'</span>, and the magnetic field is zero. What does <span class=\"fl-inline\">S'</span> measure for a nonzero boost?</p>",
    "choices": [
-    "Zero fields.",
+    "An enhanced electric field with the magnetic field still zero.",
     "An enhanced transverse electric field plus a magnetic field.",
-    "A pure longitudinal magnetic field.",
+    "An unchanged electric field plus a transverse magnetic field.",
     "The same electric field and no magnetic field."
    ],
    "section": "3"
@@ -291,12 +291,12 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>A boost parallel to a pure electric field generates what magnetic field?</p>",
+   "prompt": "<p>A nonzero pure electric field is viewed from a frame boosted parallel to the field. What magnetic field appears?</p>",
    "choices": [
     "None.",
-    "A parallel magnetic field.",
-    "A field whose sign is undefined.",
-    "An infinite transverse magnetic field."
+    "A parallel magnetic field of magnitude <span class=\"fl-inline\">vE/c^2</span>.",
+    "A transverse magnetic field of magnitude <span class=\"fl-inline\">\\gamma vE/c^2</span>.",
+    "A transverse magnetic field of magnitude <span class=\"fl-inline\">E/c</span>."
    ],
    "section": "3"
   },
@@ -317,10 +317,10 @@ Feynman.add('2-26', 'practice', {
    "page": 11,
    "prompt": "<p>Why would appending one component to each of <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> fail to make them separate four-vectors?</p>",
    "choices": [
-    "Four-vectors cannot describe physics.",
-    "Each field already has six components.",
+    "A four-vector would require the magnitude of its three spatial entries to be invariant.",
+    "The components of a three-vector cannot occur inside any four-dimensional object.",
     "Their six components mix as one rank-two antisymmetric tensor.",
-    "Both fields are invariant scalars."
+    "The three entries of each field already mix only with one another under a boost."
    ],
    "section": "3"
   },

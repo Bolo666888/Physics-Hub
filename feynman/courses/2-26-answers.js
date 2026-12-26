@@ -204,9 +204,9 @@ Feynman.add('2-26', 'answers', {
   "page": 13,
   "why": "<p>Choose the boost along <span class=\"fl-inline\">x</span>. The electric component <span class=\"fl-inline\">E_x</span> comes from the antisymmetric <span class=\"fl-inline\">0,x</span> pair. Its boost factor is the determinant <span class=\"fl-inline\">\\gamma^2(1-\\beta^2)=1</span>. The entry for <span class=\"fl-inline\">B_x</span> uses <span class=\"fl-inline\">y,z</span>, which are unaffected. Both parallel components stay fixed.</p>",
   "other": {
-   "A": "<p>Parallel components are invariant for this boost.</p>",
-   "C": "<p>Magnitude is not generally invariant.</p>",
-   "D": "<p>Transverse components mix with magnetic field.</p>"
+   "A": "<p>The mixing term <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> is transverse. The remaining longitudinal factors combine to leave the parallel component unchanged.</p>",
+   "C": "<p>A pure electric field transverse to the boost grows in magnitude by <span class=\"fl-inline\">\\gamma</span>. One needs both fields to form the invariant <span class=\"fl-inline\">E^2-c^2B^2</span>.</p>",
+   "D": "<p>A boost of a pure magnetic field can induce a transverse electric component starting from zero. The unchanged transverse position coordinates do not imply unchanged transverse fields.</p>"
   }
  },
  "MCQ-22": {
@@ -214,9 +214,9 @@ Feynman.add('2-26', 'answers', {
   "page": 13,
   "why": "<p>For <span class=\"fl-inline\">S'</span> moving at <span class=\"fl-inline\">\\mathbf v</span> relative to <span class=\"fl-inline\">S</span>, a charge at rest in <span class=\"fl-inline\">S'</span> moves with <span class=\"fl-inline\">\\mathbf v</span> in <span class=\"fl-inline\">S</span>. Its lab magnetic force explains the positive cross product in the electric transformation.</p><span class=\"fl-display\">\\mathbf E'_\\perp=\\gamma(\\mathbf E_\\perp+\\mathbf v\\times\\mathbf B)</span><p>For the inverse, exchange primed and unprimed fields and replace <span class=\"fl-inline\">\\mathbf v</span> by <span class=\"fl-inline\">-\\mathbf v</span>.</p>",
   "other": {
-   "A": "<p>A velocity alone cannot be subtracted from electric field.</p>",
-   "C": "<p>It omits magnetic mixing.</p>",
-   "D": "<p>Fields have different SI units.</p>"
+   "A": "<p>The minus sign belongs to the inverse boost. With <span class=\"fl-inline\">\\mathbf E=0</span>, a test charge at rest in the primed frame moves with <span class=\"fl-inline\">+\\mathbf v</span> in the original frame and feels <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>.</p>",
+   "C": "<p>A transverse pure electric field would shrink under this rule. Together with the induced magnetic field that would reduce <span class=\"fl-inline\">E^2-c^2B^2</span>, violating invariance.</p>",
+   "D": "<p>The boost acts on both tensor entries. Starting with a pure transverse magnetic field gives an electric magnitude <span class=\"fl-inline\">\\gamma vB</span>, so the factor on the cross term matters too.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('2-26', 'answers', {
   "page": 14,
   "why": "<p>The magnetic transformation contains the opposite mixing sign to the electric one. In SI, <span class=\"fl-inline\">vE/c^2</span> has the units of magnetic field. With <span class=\"fl-inline\">\\mathbf B=0</span> and a transverse electric field the equation reduces to</p><span class=\"fl-display\">\\mathbf B'=-\\frac{\\gamma}{c^2}\\mathbf v\\times\\mathbf E .</span><p>For velocity along <span class=\"fl-inline\">+x</span> and electric field along <span class=\"fl-inline\">+y</span> the induced field points toward <span class=\"fl-inline\">-z</span>.</p>",
   "other": {
-   "A": "<p>The sign and SI units are wrong.</p>",
-   "B": "<p>The magnitude relation <span class=\"fl-inline\">B=E/c</span> holds for a traveling vacuum plane wave. Even then the two fields point along different axes.</p>",
-   "D": "<p>Electric mixing is omitted.</p>"
+   "A": "<p>With <span class=\"fl-inline\">\\mathbf E</span> along <span class=\"fl-inline\">+y</span> and the new frame moving along <span class=\"fl-inline\">+x</span>, sources at rest in the original frame move along <span class=\"fl-inline\">-x</span> in the new one. The induced magnetic field of a pure electric configuration points toward <span class=\"fl-inline\">-z</span>.</p>",
+   "B": "<p>Dividing <span class=\"fl-inline\">vE</span> by <span class=\"fl-inline\">c</span> still leaves the units of electric field. The extra division by <span class=\"fl-inline\">c</span> converts those units to teslas.</p>",
+   "D": "<p>Starting from a purely electric field, this rule predicts no magnetic field for any boost. Transverse relative motion of the charges can generate a nonzero magnetic field.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('2-26', 'answers', {
   "page": 14,
   "why": "<p>For a transverse boost of a pure electric field the measured magnitudes are <span class=\"fl-inline\">E'=\\gamma E</span> and <span class=\"fl-inline\">B'=\\gamma vE/c^2</span>. Both changes are needed to keep the invariant fixed.</p><span class=\"fl-display\">E'^2-c^2B'^2=\\gamma^2(1-\\beta^2)E^2=E^2</span>",
   "other": {
-   "A": "<p>A finite boost cannot remove this electric-dominated field entirely.</p>",
-   "C": "<p>The generated magnetic field is perpendicular to both boost and electric field.</p>",
-   "D": "<p>That ignores transverse transformation.</p>"
+   "A": "<p>The invariant <span class=\"fl-inline\">E'^2-c^2 B'^2</span> would then exceed its original value. The new magnetic term makes up exactly the difference.</p>",
+   "C": "<p>Keeping <span class=\"fl-inline\">E</span> fixed while generating a magnetic field would make the same invariant smaller. The electric field must also change.</p>",
+   "D": "<p>For a boost parallel to the field the mixing term vanishes. Here the angle is <span class=\"fl-inline\">90^\\circ</span>, so the magnetic term <span class=\"fl-inline\">\\mathbf v\\times\\mathbf E</span> has maximum magnitude at this speed.</p>"
   }
  },
  "MCQ-25": {
@@ -244,9 +244,9 @@ Feynman.add('2-26', 'answers', {
   "page": 15,
   "why": "<p>A parallel boost has <span class=\"fl-inline\">\\mathbf v\\times\\mathbf E=\\mathbf0</span>, so a pure electric field stays purely electric. Tilt the boost by angle <span class=\"fl-inline\">\\theta</span> at fixed speed and it generates</p><span class=\"fl-display\">B'=\\frac{\\gamma vE}{c^2}|\\sin\\theta| .</span><p>Near zero angle the magnitude grows linearly with <span class=\"fl-inline\">|\\theta|</span> in radians.</p>",
   "other": {
-   "B": "<p>A boost leaves the parallel magnetic component unchanged. It starts at zero, so it stays zero.</p>",
-   "C": "<p>The result is unambiguously zero.</p>",
-   "D": "<p>The factor <span class=\"fl-inline\">\\gamma</span> is finite at every physical boost speed and it multiplies a vanishing cross product here.</p>"
+   "B": "<p>A parallel field would make the product <span class=\"fl-inline\">\\mathbf E'\\cdot\\mathbf B'</span> nonzero. That product vanishes in the initial frame and is invariant under boosts.</p>",
+   "C": "<p>This magnitude uses the perpendicular case. In the stated geometry the sine of the angle between <span class=\"fl-inline\">\\mathbf v</span> and <span class=\"fl-inline\">\\mathbf E</span> is zero.</p>",
+   "D": "<p>This ratio describes a traveling plane wave. It would incorrectly predict a finite induced field even as the speed approaches zero.</p>"
   }
  },
  "MCQ-26": {
@@ -254,9 +254,9 @@ Feynman.add('2-26', 'answers', {
   "page": 15,
   "why": "<p>The four diagonal entries vanish and each off-diagonal entry fixes its reflected partner. That leaves <span class=\"fl-inline\">4\\cdot3/2=6</span> independent entries. In the convention <span class=\"fl-inline\">F^{0i}=-E_i/c</span>, three contain the electric field and <span class=\"fl-inline\">(F^{23},F^{31},F^{12})=-\\mathbf B</span> supplies the other three.</p>",
   "other": {
-   "B": "<p>That is a four-vector count.</p>",
-   "C": "<p>Antisymmetry removes diagonal and duplicate entries.</p>",
-   "D": "<p>That is a general three-by-three tensor count.</p>"
+   "B": "<p>Four counts the entries in a single four-vector. Here each independent entry uses a pair of distinct indices from four choices.</p>",
+   "C": "<p>Sixteen counts all the positions in a <span class=\"fl-inline\">4\\times4</span> array. The diagonals vanish and entries on opposite sides of the diagonal are negatives of one another.</p>",
+   "D": "<p>Nine is the number of positions in the spatial block alone. Only three of those are independent, and the time-space pairs add three more.</p>"
   }
  },
  "MCQ-27": {
@@ -264,9 +264,9 @@ Feynman.add('2-26', 'answers', {
   "page": 15,
   "why": "<p>A boost mixes, for example, <span class=\"fl-inline\">E_y</span> with <span class=\"fl-inline\">B_z</span>. This requires both sets of entries. In three dimensions the antisymmetric angular momentum array <span class=\"fl-inline\">L_{ij}=x_i p_j-x_j p_i</span> has just three independent spatial pairs. In spacetime the three additional time-space pairs give six.</p>",
   "other": {
-   "A": "<p>Four-potential and four-current are examples.</p>",
-   "B": "<p>Each three-field has three components.</p>",
-   "D": "<p>Their components transform.</p>"
+   "A": "<p>A four-momentum is a counterexample. Its spatial momentum can change under boosts while its Minkowski norm stays fixed.</p>",
+   "B": "<p>Three-momentum is precisely the spatial part of four-momentum. The obstruction here is the way boosts mix two different three-fields.</p>",
+   "D": "<p>With no initial electric field, a transverse boost of a magnetic field produces an electric field. Separate transformations of the three components alone miss this effect.</p>"
   }
  },
  "MCQ-28": {
