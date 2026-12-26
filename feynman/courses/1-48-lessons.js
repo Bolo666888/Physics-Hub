@@ -238,7 +238,7 @@ Feynman.add('1-48', 'lessons', [
     "major": true
    },
    {
-    "heading": "Worked example - When does a free packet double its width?",
+    "heading": "Worked example 18A - When does a free packet double its width?",
     "kind": "example",
     "body": "<p><b>Problem.</b> A nonrelativistic Gaussian packet begins with position standard deviation <span class=\"fl-inline\">\\sigma_0</span> and zero position-momentum covariance. Take <span class=\"fl-inline\">\\sigma_p=\\hbar/(2\\sigma_0)</span>. When will the position standard deviation be twice its initial value?</p><p><b>Solution.</b> Free motion gives <span class=\"fl-inline\">x(t)=x(0)+p(0)t/m</span>. With vanishing initial covariance the two variance contributions add,</p><span class=\"fl-display\">\\sigma_x^2(t)=\\sigma_0^2+\\frac{\\hbar^2t^2}{4m^2\\sigma_0^2}.</span><p>A doubled standard deviation means four times the variance, so the second term must supply <span class=\"fl-inline\">3\\sigma_0^2</span>. The first positive solution is</p><span class=\"fl-display\">t_2=\\frac{2\\sqrt3\\,m\\sigma_0^2}{\\hbar}.</span><p>A narrower initial packet has a larger velocity spread and a smaller distance to cover before doubling. Both effects shorten the doubling time.</p>"
    },

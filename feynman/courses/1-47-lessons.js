@@ -79,7 +79,7 @@ Feynman.add('1-47', 'lessons', [
     "answer": "<p><b>Answer.</b> Collisions transfer momentum to adjacent layers. Inertia carries material past equilibrium while compressibility supplies a restoring pressure force. Diffusion and viscosity attenuate the wave, but on appropriate scales inertia and elasticity support oscillation.</p>"
    },
    {
-    "heading": "Worked example - Spreading without absorption",
+    "heading": "Worked example 3A - Spreading without absorption",
     "kind": "example",
     "body": "<p><b>Problem.</b> A compact source radiates <span class=\"fl-inline\">4\\pi\\,\\mathrm{mW}</span> uniformly in still air. Find the mean intensity at <span class=\"fl-inline\">2.0\\,\\mathrm m</span> and <span class=\"fl-inline\">6.0\\,\\mathrm m</span> in the far field. How much does the rms pressure change if no power is absorbed?</p><p><b>Solution.</b> The same power <span class=\"fl-inline\">W</span> crosses every surrounding sphere. Divide by the surface area to get</p><span class=\"fl-display\">I(r)=\\frac{W}{4\\pi r^2}.</span><p>Substitution gives <span class=\"fl-inline\">0.250\\,\\mathrm{mW/m^2}</span> at the first receiver and <span class=\"fl-inline\">0.0278\\,\\mathrm{mW/m^2}</span> at the second. Multiplying each by its sphere area recovers the emitted power.</p><p>A small region of the outgoing wave is locally nearly planar. Its intensity is proportional to the square of its rms pressure at fixed impedance. The second receiver therefore measures <span class=\"fl-inline\">\\sqrt{1/9}=1/3</span> of the first pressure.</p>"
    },
@@ -148,7 +148,7 @@ Feynman.add('1-47', 'lessons', [
     "answer": "<p><b>Answer.</b> Both factors are small first-order acoustic quantities, so their product is second order. Linear acoustics keeps only terms proportional to one small amplitude.</p>"
    },
    {
-    "heading": "Worked example - Direction of acoustic energy flow",
+    "heading": "Worked example 6A - Direction of acoustic energy flow",
     "kind": "example",
     "body": "<p><b>Problem.</b> A single plane wave in air has rms pressure <span class=\"fl-inline\">0.200\\,\\mathrm{Pa}</span>. Given <span class=\"fl-inline\">\\rho_0=1.20\\,\\mathrm{kg/m^3}</span> and <span class=\"fl-inline\">c_s=340\\,\\mathrm{m/s}</span>, find the rms particle velocity and signed mean intensity for each direction of travel.</p><p><b>Solution.</b> Write a right-going displacement as <span class=\"fl-inline\">F(x-c_st)</span>. Then <span class=\"fl-inline\">u=-c_sF'</span> and <span class=\"fl-inline\">P_e=-\\rho_0c_s^2F'</span>, so <span class=\"fl-inline\">P_e=Zu</span> with <span class=\"fl-inline\">Z=\\rho_0c_s=408\\,\\mathrm{Pa\\,s/m}</span>. For <span class=\"fl-inline\">G(x+c_st)</span> the velocity changes sign at the same strain. The left-going relation is <span class=\"fl-inline\">P_e=-Zu</span>.</p><p>The rms speed is positive in both cases,</p><span class=\"fl-display\">u_{\\rm rms}=\\frac{0.200}{408}\\,\\mathrm{m/s}\\simeq4.90\\times10^{-4}\\,\\mathrm{m/s}.</span><p>The pressure force per area times particle velocity gives the energy crossing a unit area per unit time. Take the time average,</p><span class=\"fl-display\">I_x=\\langle P_eu\\rangle=\\pm\\frac{P_{\\rm rms}^2}{Z}</span><span class=\"fl-display\">\\simeq\\pm9.80\\times10^{-5}\\,\\mathrm{W/m^2}.</span><p>The plus sign denotes rightward transport. A pressure reading alone cannot distinguish these directions.</p>"
    },
@@ -201,7 +201,7 @@ Feynman.add('1-47', 'lessons', [
     "answer": "<p><b>Answer.</b> In the linear approximation, no. Their displacements add during overlap, and afterward each continues with its original shape. Nonlinear high-amplitude waves can interact.</p>"
    },
    {
-    "heading": "Worked example - A partially reflecting interface",
+    "heading": "Worked example 8A - A partially reflecting interface",
     "kind": "example",
     "body": "<p><b>Problem.</b> A plane sound wave meets a second fluid at normal incidence. The second impedance is three times the first. What fraction of the incident pressure amplitude returns? What fraction of the incident power crosses the interface?</p><p><b>Solution.</b> At the boundary the pressures on the two sides agree. So do their normal velocities. Write <span class=\"fl-inline\">P_i,P_r,P_t</span> for signed incident, reflected and transmitted pressure amplitudes. The reflected component moves left, giving</p><span class=\"fl-display\">P_i+P_r=P_t,\\qquad\\frac{P_i-P_r}{Z_1}=\\frac{P_t}{Z_2}.</span><p>Eliminating <span class=\"fl-inline\">P_t</span> gives the pressure coefficient</p><span class=\"fl-display\">r=\\frac{P_r}{P_i}=\\frac{Z_2-Z_1}{Z_2+Z_1}=\\frac12.</span><p>The transmitted pressure is <span class=\"fl-inline\">(1+r)P_i=1.5P_i</span>. For lossless media the intensity includes the impedance of each medium. The transmitted fraction is</p><span class=\"fl-display\">\\frac{I_t}{I_i}=\\frac{Z_1}{Z_2}(1+r)^2=\\frac34.</span><p>The reflected power fraction is <span class=\"fl-inline\">r^2=1/4</span>. The sum is one even though the transmitted pressure amplitude exceeds the incident amplitude.</p>"
    },

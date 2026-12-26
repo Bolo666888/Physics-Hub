@@ -106,7 +106,7 @@ Feynman.add('1-49', 'lessons', [
     "answer": "<p><b>Resolution.</b> No. A nonsinusoidal shape is represented by a sum of allowed sine modes. Each mode has simple time dependence; their sum can have a complicated instantaneous shape.</p>"
    },
    {
-    "heading": "Worked example - Plucking a string one third of the way along",
+    "heading": "Worked example 7A - Plucking a string one third of the way along",
     "kind": "example",
     "body": "<p><b>Problem.</b> A string of length <span class=\"fl-inline\">L</span> is pulled to height <span class=\"fl-inline\">h</span> at <span class=\"fl-inline\">x=L/3</span> and released from rest. Its sides are straight before release. Compare the first three displacement coefficients in the unnormalized basis <span class=\"fl-inline\">\\sin(n\\pi x/L)</span>.</p><p><b>Solution.</b> Write the initial displacement as <span class=\"fl-inline\">F(x)</span>. The left segment has slope <span class=\"fl-inline\">s_1=3h/L</span> and the right one has slope <span class=\"fl-inline\">s_2=-3h/(2L)</span>. Set <span class=\"fl-inline\">k_n=n\\pi/L</span>. The sine projection is</p><span class=\"fl-display\">a_n=\\frac2L\\int_0^L F(x)\\sin(k_nx)\\,dx.</span><p>Integrate by parts. Because <span class=\"fl-inline\">F(0)=F(L)=0</span>, the boundary term vanishes. Split the integral of <span class=\"fl-inline\">F'(x)\\cos(k_nx)</span> where the slope changes. The endpoint sines vanish and the two pieces leave</p><span class=\"fl-display\">a_n=\\frac{2(s_1-s_2)}{Lk_n^2}\\sin(k_nL/3)</span><span class=\"fl-display\">=\\frac{9h}{n^2\\pi^2}\\sin(n\\pi/3).</span><p>For <span class=\"fl-inline\">n=1,2</span> the sine has the same value, <span class=\"fl-inline\">\\sqrt3/2</span>. For <span class=\"fl-inline\">n=3</span> it vanishes. Thus <span class=\"fl-inline\">a_1=9\\sqrt3\\,h/(2\\pi^2)</span>, <span class=\"fl-inline\">a_2=a_1/4</span> and <span class=\"fl-inline\">a_3=0</span>.</p><p><b>Check.</b> Every third mode has a node at the pluck point. The projection gives zero for each of them. Zero initial velocity also sets every sine-in-time coefficient to zero.</p>"
    },
@@ -180,7 +180,7 @@ Feynman.add('1-49', 'lessons', [
     "kind": "example"
    },
    {
-    "heading": "Worked example - Degeneracy without a square",
+    "heading": "Worked example 12A - Degeneracy without a square",
     "kind": "example",
     "body": "<p><b>Problem.</b> The edges of a uniform rectangular membrane have lengths <span class=\"fl-inline\">a=2b</span> and <span class=\"fl-inline\">b</span>. Can two different patterns share a frequency even though interchanging the indices changes it?</p><p><b>Solution.</b> Factor the frequency as <span class=\"fl-inline\">f_{nm}=c\\sqrt{n^2+4m^2}/(4b)</span>. Compare a four-column pattern with one row to a two-column pattern with two rows,</p><span class=\"fl-display\">4^2+4(1)^2=20,\\qquad 2^2+4(2)^2=20.</span><p>Thus <span class=\"fl-inline\">f_{41}=f_{22}=c\\sqrt{20}/(4b)</span>. Their nodal grids differ. The first has three vertical interior lines and the second has one vertical and one horizontal. They are independent because their sine factors are orthogonal.</p><p><b>Check.</b> The swapped pair <span class=\"fl-inline\">(1,4)</span> instead gives <span class=\"fl-inline\">1+4(16)=65</span>. This degeneracy relies on the numerical aspect ratio, not a symmetry that interchanges the two axes.</p>"
    },
