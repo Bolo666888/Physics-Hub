@@ -40,6 +40,12 @@ Feynman.add('1-09', 'lessons', [
     "heading": "Concept Check 1",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Its momentum magnitude <i>mv</i> is constant, but its momentum vector is not: the direction changes continuously. Therefore <i>d</i><b><i>p</i></b><i>/dt≠</i><b><i>0</i></b>, consistent with an inward gravitational force.</p>"
+   },
+   {
+    "heading": "Self-check · Apply the same impulse at a different time",
+    "kind": "check",
+    "body": "<p>A <span class=\"fl-inline\">2.0\\,\\mathrm{kg}</span> cart starts at rest. In run A a <span class=\"fl-inline\">4.0\\,\\mathrm N</span> force acts east for the first second, then vanishes for the next second. In run B the same force acts only during the second second. Ignore friction. Compare the final momenta and displacements at <span class=\"fl-inline\">t=2.0\\,\\mathrm s</span>.</p>",
+    "answer": "<p>Each force pulse supplies <span class=\"fl-inline\">4.0\\,\\mathrm{N\\,s}</span>, so both final momenta are <span class=\"fl-inline\">4.0\\,\\mathrm{kg\\,m/s}</span> east. During the pulse the acceleration is <span class=\"fl-inline\">2.0\\,\\mathrm{m/s^2}</span> and the cart covers <span class=\"fl-inline\">1.0\\,\\mathrm m</span>. The difference comes from the unforced second.</p><span class=\"fl-display\">x_A=1.0\\,\\mathrm m+(2.0\\,\\mathrm{m/s})(1.0\\,\\mathrm s)=3.0\\,\\mathrm m</span><span class=\"fl-display\">x_B=0+1.0\\,\\mathrm m=1.0\\,\\mathrm m</span><p>The force integral fixes final momentum. Finding displacement also requires knowing when the velocity changed.</p>"
    }
   ]
  },
@@ -75,6 +81,17 @@ Feynman.add('1-09', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Yes. A mass released from rest in gravity has <b><i>v</i></b><i>=</i><b><i>0</i></b> at the release instant but <b><i>a</i></b><i>=</i><b><i>g</i></b>. A spring oscillator at a turning point similarly has zero velocity and maximum-magnitude acceleration toward equilibrium.</p>"
+   },
+   {
+    "heading": "Worked Example · Interpret a zero range rate on a straight track",
+    "kind": "example",
+    "body": "<p>A cart passes a fixed sensor along a straight track at <span class=\"fl-inline\">4.0\\,\\mathrm{m/s}</span>. The closest point lies <span class=\"fl-inline\">3.0\\,\\mathrm m</span> from the sensor. Set <span class=\"fl-inline\">t=0</span> there. What range rate does the sensor report one second before, at, and one second after closest approach?</p><p><b>Solution.</b> Use the sensor as the origin and align <span class=\"fl-inline\">x</span> with the track. The position is <span class=\"fl-inline\">(vt,b)</span> where <span class=\"fl-inline\">b</span> is the perpendicular distance. The range and its derivative are</p><span class=\"fl-display\">r=\\sqrt{v^2t^2+b^2},\\qquad 2r\\dot r=2v^2t,\\qquad \\dot r=\\frac{v^2t}{r}.</span><p>At <span class=\"fl-inline\">t=\\pm1.0\\,\\mathrm s</span> the range is <span class=\"fl-inline\">5.0\\,\\mathrm m</span>. In time order the readings are <span class=\"fl-inline\">-3.2</span>, <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">+3.2\\,\\mathrm{m/s}</span>. The cart’s velocity vector stays constant throughout. Only the direction from the sensor to the cart changes.</p>"
+   },
+   {
+    "heading": "Self-check · Recover the sideways speed",
+    "kind": "check",
+    "body": "<p>At the later reading the cart’s speed is <span class=\"fl-inline\">4.0\\,\\mathrm{m/s}</span> and its range rate is <span class=\"fl-inline\">+3.2\\,\\mathrm{m/s}</span>. How large is its velocity component perpendicular to the line of sight? Can a single range-rate reading reveal which side the cart is moving toward?</p>",
+    "answer": "<p>The radial and transverse directions form perpendicular axes. Subtract the squared radial component.</p><span class=\"fl-display\">|v_\\perp|=\\sqrt{4.0^2-3.2^2}\\,\\mathrm{m/s}=2.4\\,\\mathrm{m/s}</span><p>The sign of the transverse component is missing. Reflecting the whole path across the instantaneous line of sight leaves the speed and range rate unchanged.</p>"
    }
   ]
  },
@@ -119,6 +136,12 @@ Feynman.add('1-09', 'lessons', [
     "body": "<p>A force is <b><i>F</i></b><i>=(3.00</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+4.00</i> <span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span><i>) N</i>. Its magnitude is</p><span class=\"fl-display\">F=\\sqrt{3.00^2+4.00^2}=5.00\\ \\mathrm N</span><p>Choose a new <i>x'</i>-axis along the force. Then</p><span class=\"fl-display\">F_{x'}=5.00\\ \\mathrm N,\\quad F_{y'}=0</span><p>For a <i>2.00 kg</i> particle, the acceleration magnitude is <i>2.50 m s<sup>−2</sup></i> in either coordinate system. In the original axes,</p><span class=\"fl-display\">(a_x,a_y)=(1.50,2.00)\\ \\mathrm{m\\,s^{-2}}</span><p>and in the rotated axes,</p><span class=\"fl-display\">(a_{x'},a_{y'})=(2.50,0)\\ \\mathrm{m\\,s^{-2}}</span><p><b>Interpretation.</b> Components change under rotation; vector magnitude and predicted geometric direction do not.</p><p><b>Reasonableness check.</b> <i>√(1.50<sup>2</sup>+2.00<sup>2</sup>)=2.50 m s<sup>−2</sup></i>.</p>",
     "heading": "Worked Example 7A - Same vector in rotated axes",
     "kind": "example"
+   },
+   {
+    "heading": "Self-check · Look just beyond the projectile’s highest point",
+    "kind": "check",
+    "body": "<p>For the launch at <span class=\"fl-inline\">20.0\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">30.0^\\circ</span> above horizontal, compare the velocities <span class=\"fl-inline\">0.20\\,\\mathrm s</span> before and after the apex. Is the projectile accelerating at the apex? Use <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span> and neglect drag.</p>",
+    "answer": "<p>The horizontal component stays at <span class=\"fl-inline\">20.0\\cos30^\\circ\\simeq17.3\\,\\mathrm{m/s}</span>. Use time <span class=\"fl-inline\">u</span> measured from the apex, where <span class=\"fl-inline\">v_y=0</span>.</p><span class=\"fl-display\">v_y=-gu,\\qquad v_y(-0.20\\,\\mathrm s)=+1.96\\,\\mathrm{m/s},\\qquad v_y(+0.20\\,\\mathrm s)=-1.96\\,\\mathrm{m/s}</span><p>The velocities differ while their magnitudes agree. At the apex the acceleration still points downward. It is perpendicular to the velocity at that instant, so the speed has zero first derivative there.</p>"
    }
   ]
  },
