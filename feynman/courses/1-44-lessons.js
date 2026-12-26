@@ -131,7 +131,7 @@ Feynman.add('1-44', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Two engines absorb <i>2.00 kJ</i> per cycle from the same <i>600 K</i> source and reject heat to the same <i>300 K</i> sink. A reversible engine delivers <i>1.00 kJ</i>. A proposed engine delivers <i>1.10 kJ</i>. What does Carnot's theorem say?</p><p><b>Analysis.</b> The reversible engine sets the maximum. The proposed engine's <i>55%</i> efficiency exceeds the reversible engine's <i>50%</i>. Driving the reversible engine backward with <i>1.00 kJ</i> would leave <i>0.10 kJ</i> of work while canceling the hot-reservoir exchange, making the combined device extract heat from a single cold reservoir and convert it to work.</p><p><b>Conclusion.</b> The proposal is impossible, even though its separate energy ledger might balance.</p><p><b>Reasonableness check.</b> The contradiction arises from directionality, not missing energy.</p>",
+    "body": "<p><b>Problem.</b> Two engines absorb <i>2.00 kJ</i> per cycle from the same <i>600 K</i> source and reject heat to the same <i>300 K</i> sink. A reversible engine delivers <i>1.00 kJ</i>. A proposed engine delivers <i>1.10 kJ</i>. What does Carnot's theorem say?</p><p><b>Solution.</b> The reversible efficiency is <span class=\"fl-inline\">1-300/600=0.500</span>. The proposed engine claims <span class=\"fl-inline\">1.10/2.00=0.550</span>. To see the contradiction, run one cycle of the proposed engine and use part of its work to reverse one cycle of the reversible engine.</p><p>The proposal rejects <span class=\"fl-inline\">2.00-1.10=0.90\\ \\mathrm{kJ}</span> to the cold bath. The reversed engine consumes <span class=\"fl-inline\">1.00\\ \\mathrm{kJ}</span> of work and removes <span class=\"fl-inline\">1.00\\ \\mathrm{kJ}</span> from that bath to return <span class=\"fl-inline\">2.00\\ \\mathrm{kJ}</span> to the hot bath. The hot bath is unchanged. Combining the other transfers gives</p><span class=\"fl-display\">Q_{\\rm from\\,cold}=1.00-0.90=0.10\\ \\mathrm{kJ},</span><span class=\"fl-display\">W_{\\rm out}=1.10-1.00=0.10\\ \\mathrm{kJ}.</span><p>With both devices back in their initial states, the sole result would be conversion of heat drawn from a single reservoir entirely into work. The second law excludes this result even though the energy balance closes.</p>",
     "heading": "Worked Example 7 - Comparing real and reversible engines",
     "kind": "example"
    },
@@ -140,6 +140,12 @@ Feynman.add('1-44', 'lessons', [
     "heading": "Concept Check 3",
     "kind": "check",
     "answer": "<p><b>Resolution.</b> No. Reversible means no entropy is generated. A reversible engine must still reject heat when <i>T<sub>C</sub>&gt;0</i>. Its efficiency is the maximum allowed between those temperatures, not necessarily unity.</p>"
+   },
+   {
+    "heading": "Self-check · A proposal below the reversible limit",
+    "kind": "check",
+    "body": "<p>Keep the same two baths and <span class=\"fl-inline\">2.00\\ \\mathrm{kJ}</span> input. A second proposal delivers only <span class=\"fl-inline\">0.90\\ \\mathrm{kJ}</span>. If it is coupled to the same reversed engine, what must be supplied from outside, and where does that energy go?</p>",
+    "answer": "<p>The proposal rejects <span class=\"fl-inline\">1.10\\ \\mathrm{kJ}</span> to the cold bath. The reversed engine removes <span class=\"fl-inline\">1.00\\ \\mathrm{kJ}</span> from it and needs <span class=\"fl-inline\">1.00\\ \\mathrm{kJ}</span> of work. The hot exchanges cancel, and the remaining work deficit is <span class=\"fl-inline\">0.10\\ \\mathrm{kJ}</span>. Supplying this work externally leaves <span class=\"fl-inline\">0.10\\ \\mathrm{kJ}</span> in the cold bath. Ordinary work dissipation is consistent with the second law.</p>"
    }
   ]
  },
@@ -174,7 +180,7 @@ Feynman.add('1-44', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A refrigerator maintains <i>270 K</i> while rejecting heat to a <i>300 K</i> room. What is the largest possible <i>COP<sub>R</sub></i>? If it removes <i>900 J</i>, what minimum work is required?</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\mathrm{COP}_{R,\\mathrm{rev}}=\\frac{270}{300-270}=9.00</span><p>Therefore</p><span class=\"fl-display\">W_{\\min}=\\frac{Q_C}{\\mathrm{COP}_R}=\\frac{900\\ \\mathrm J}{9.00}=100\\ \\mathrm J</span><p>The room receives <i>Q<sub>H</sub>=1000 J</i>.</p><p><b>Interpretation.</b> Any real refrigerator requires more than <i>100 J</i> for the same transfer.</p><p><b>Reasonableness check.</b> The relatively small <i>30 K</i> lift permits a COP much greater than one.</p>",
+    "body": "<p><b>Problem.</b> A refrigerator maintains <i>270 K</i> while rejecting heat to a <i>300 K</i> room. What is the largest possible <i>COP<sub>R</sub></i>? If it removes <i>900 J</i>, what minimum work is required?</p><p><b>Solution.</b> A reversible refrigerator transfers heat magnitudes satisfying <span class=\"fl-inline\">Q_H/T_H=Q_C/T_C</span>. The required work is <span class=\"fl-inline\">Q_H-Q_C</span>. Substitute <span class=\"fl-inline\">Q_H=Q_CT_H/T_C</span> into <span class=\"fl-inline\">Q_C/(Q_H-Q_C)</span> to obtain the maximum coefficient of performance.</p><span class=\"fl-display\">\\mathrm{COP}_{R,\\mathrm{rev}}=\\frac{270}{300-270}=9.00</span><p>This ratio is the heat removed per unit work supplied. Invert it to find the least work for the specified cooling.</p><span class=\"fl-display\">W_{\\min}=\\frac{Q_C}{\\mathrm{COP}_R}=\\frac{900\\ \\mathrm J}{9.00}=100\\ \\mathrm J</span><p>Energy conservation gives the room <span class=\"fl-inline\">Q_H=900+100=1000\\ \\mathrm J</span>. The entropy gain <span class=\"fl-inline\">1000/300</span> equals the cold bath's entropy loss <span class=\"fl-inline\">900/270</span> in joules per kelvin. Any entropy production increases the required work at the same cooling load and bath temperatures.</p>",
     "heading": "Worked Example 10 - Ideal refrigerator limit",
     "kind": "example"
    },
@@ -218,7 +224,7 @@ Feynman.add('1-44', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A reversible engine operating between an unknown hot reservoir and a <i>250 K</i> reference absorbs <i>600 J</i> and rejects <i>375 J</i>. Find the unknown temperature and efficiency.</p><p><b>Calculation.</b> Reversibility gives</p><span class=\"fl-display\">\\frac{600\\ \\mathrm J}{T_H}=\\frac{375\\ \\mathrm J}{250\\ \\mathrm{K}}</span><p>Thus</p><span class=\"fl-display\">T_H=400\\ \\mathrm{K}</span><p>Work is <i>225 J</i>, so</p><span class=\"fl-display\">\\eta=\\frac{225}{600}=0.375=1-\\frac{250}{400}</span><p><b>Interpretation.</b> Heat ratios operationally measure a temperature ratio without specifying a thermometer fluid.</p><p><b>Reasonableness check.</b> The reservoir that supplies more reversible heat has the higher absolute temperature.</p>",
+    "body": "<p><b>Problem.</b> A reversible engine operating between an unknown hot reservoir and a <i>250 K</i> reference absorbs <i>600 J</i> and rejects <i>375 J</i>. Find the unknown temperature and efficiency.</p><p><b>Solution.</b> During a complete cycle the working fluid returns to its original state. For a reversible cycle the hot reservoir's entropy loss and the reference reservoir's entropy gain must therefore agree.</p><span class=\"fl-display\">\\frac{600\\ \\mathrm J}{T_H}=\\frac{375\\ \\mathrm J}{250\\ \\mathrm{K}}</span><p>The reference gains <span class=\"fl-inline\">375/250=1.50\\ \\mathrm{J/K}</span>. Dividing <span class=\"fl-inline\">600\\ \\mathrm J</span> by this entropy transfer gives</p><span class=\"fl-display\">T_H=400\\ \\mathrm{K}</span><p>The difference of heat magnitudes is the work output, <span class=\"fl-inline\">600-375=225\\ \\mathrm J</span>. Dividing by the heat input gives</p><span class=\"fl-display\">\\eta=\\frac{225}{600}=0.375=1-\\frac{250}{400}</span><p>The heat ratio thus assigns an absolute temperature without a choice of thermometer fluid. Reversibility is essential to this inference.</p>",
     "heading": "Worked Example 11 - Defining a temperature by heat ratios",
     "kind": "example"
    },
@@ -232,6 +238,12 @@ Feynman.add('1-44', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Work upward from the known bath. Reversibility gives a heat ratio equal to the absolute temperature ratio for each engine.</p><span class=\"fl-display\">T_M=300\\,\\mathrm K\\frac{400}{300}=400\\,\\mathrm K,</span><span class=\"fl-display\">T_H=400\\,\\mathrm K\\frac{600}{400}=600\\,\\mathrm K.</span><p>The intermediate heat cancels when the ratios are multiplied. A single reversible engine between the endpoint baths has the same <span class=\"fl-inline\">600/300</span> ratio. This consistency allows different reversible devices to define the same scale.</p>"
+   },
+   {
+    "heading": "Self-check · Can an irreversible engine serve as this thermometer?",
+    "kind": "check",
+    "body": "<p>The same heat readings of <span class=\"fl-inline\">600\\ \\mathrm J</span> in and <span class=\"fl-inline\">375\\ \\mathrm J</span> out are obtained with a cyclic engine of unknown reversibility and the same <span class=\"fl-inline\">250\\ \\mathrm K</span> reference. Is <span class=\"fl-inline\">400\\ \\mathrm K</span> an upper bound, a lower bound or an exact value for the hot bath?</p>",
+    "answer": "<p>For a two-reservoir cycle the total entropy change must be nonnegative.</p><span class=\"fl-display\">\\frac{375}{250}-\\frac{600}{T_H}\\ge0.</span><p>Thus <span class=\"fl-inline\">T_H\\ge400\\ \\mathrm K</span>. The reversible inference gives the <b>lower</b> bound. Any positive entropy generation requires a hotter source for the same two heat transfers.</p>"
    }
   ]
  },
