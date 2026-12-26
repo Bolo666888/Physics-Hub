@@ -35,7 +35,7 @@ Feynman.add('1-06', 'answers', {
   "why": "<p>Every trial falls in exactly one of <span class=\"fl-inline\">A</span> or its complement <span class=\"fl-inline\">A^c</span>. Their probabilities must therefore add to one.</p><span class=\"fl-display\">P(A^c)=1-P(A)=0.63.</span><p>In a hundred similar trials that corresponds to an expected 63 outcomes outside <span class=\"fl-inline\">A</span>.</p>",
   "other": {
    "B": "<p>Subtracting <i>0.10</i> has no complement-rule basis.</p>",
-   "C": "<p>A probability cannot exceed <i>1</i>.</p>",
+   "C": "<p>The complement must add to <span class=\"fl-inline\">0.37</span> to give one. Adding <span class=\"fl-inline\">0.37</span> to one already exceeds the entire sample space.</p>",
    "D": "<p>An event and its complement need not have equal probability.</p>"
   }
  },
@@ -154,9 +154,9 @@ Feynman.add('1-06', 'answers', {
   "page": 5,
   "why": "<p>Exactly three heads leave one tail, which can occupy any of four positions. Each ordered sequence of four independent fair tosses has probability <span class=\"fl-inline\">2^{-4}</span>.</p><span class=\"fl-display\">P(K=3)=\\binom43\\,2^{-4}</span><span class=\"fl-display\">=\\frac4{16}=\\frac14.</span><p>Counting just HHHT would miss the three other possible positions of the tail.</p>",
   "other": {
-   "A": "<p>It counts only one ordering.</p>",
-   "B": "<p>There are four, not three, placements of the single tail.</p>",
-   "D": "<p>This is the fraction of heads in such a sequence, not the event probability.</p>"
+   "A": "<p>One ordered result such as HHHT has probability <span class=\"fl-inline\">1/16</span>. The tail could also occur on any of the first three tosses.</p>",
+   "B": "<p>The position to choose is that of the single tail, which can occupy any of four places.</p>",
+   "D": "<p>The fraction of heads in a qualifying sequence is <span class=\"fl-inline\">3/4</span>. The probability asks what fraction of all sixteen sequences qualify.</p>"
   }
  },
  "MCQ-17": {
@@ -194,7 +194,7 @@ Feynman.add('1-06', 'answers', {
   "page": 6,
   "why": "<p>Each fair head indicator contributes a variance of <span class=\"fl-inline\">(1/2)(1/2)=1/4</span>. Independent variances add across the 400 tosses.</p><span class=\"fl-display\">\\operatorname{Var}(K)=400/4=100</span><span class=\"fl-display\">\\sigma_K=\\sqrt{100}=10.</span><p>The expected number of heads is 200, and a typical deviation is about ten heads.</p>",
   "other": {
-   "A": "<p><i>20=√(400)</i> omits the factor <i>√(pq)=1/2</i>.</p>",
+   "A": "<p>The factor <span class=\"fl-inline\">\\sqrt{400}=20</span> multiplies the single-toss standard deviation <span class=\"fl-inline\">\\sqrt{(1/2)(1/2)}=1/2</span>.</p>",
    "B": "<p><i>100</i> is the variance, not the standard deviation.</p>",
    "D": "<p><i>200</i> is the expected head count.</p>"
   }
@@ -206,7 +206,7 @@ Feynman.add('1-06', 'answers', {
   "other": {
    "B": "<p>Dividing the count spread by <i>N</i> reverses its scaling.</p>",
    "C": "<p>Large fluctuations retain finite probability for every finite <i>N</i>.</p>",
-   "D": "<p>Neither scaling is correct.</p>"
+   "D": "<p>At <span class=\"fl-inline\">N=100</span> the count and proportion spreads are <span class=\"fl-inline\">5</span> and <span class=\"fl-inline\">0.05</span>. At <span class=\"fl-inline\">N=400</span> they are <span class=\"fl-inline\">10</span> and <span class=\"fl-inline\">0.025</span>. The absolute spread grows while the relative one shrinks.</p>"
   }
  },
  "MCQ-22": {
@@ -224,9 +224,9 @@ Feynman.add('1-06', 'answers', {
   "page": 7,
   "why": "<p>Four successes allow five positions for the lone failure. Five successes have just one arrangement. These alternatives are mutually exclusive, so add their probabilities.</p><span class=\"fl-display\">P(K\\ge4)=5(0.8)^4(0.2)+(0.8)^5</span><span class=\"fl-display\">=0.40960+0.32768=0.73728.</span>",
   "other": {
-   "A": "<p>It includes exactly four only.</p>",
-   "B": "<p>This complement is \"not exactly four,\" not \"at least four.\"</p>",
-   "C": "<p>The exactly-four term needs the coefficient and one failure factor.</p>"
+   "A": "<p>Exactly four successes have probability <span class=\"fl-inline\">0.40960</span>. The event also includes all five successes, contributing another <span class=\"fl-inline\">0.32768</span>.</p>",
+   "B": "<p>Subtracting <span class=\"fl-inline\">P(K=4)</span> from one keeps zero through three successes and five. The complement to exclude here is <span class=\"fl-inline\">K\\le3</span>.</p>",
+   "C": "<p><span class=\"fl-inline\">(0.8)^5</span> is the probability of five successes. Subtracting it from one counts at least one failure, including outcomes with fewer than four successes.</p>"
   }
  },
  "MCQ-24": {
@@ -235,7 +235,7 @@ Feynman.add('1-06', 'answers', {
   "why": "<p>The expected numbers of successes and failures are <span class=\"fl-inline\">np</span> and <span class=\"fl-inline\">n(1-p)</span>. When both are large, the main mass of the distribution lies well inside the allowed count range. Even a thousand trials can give a poor Gaussian approximation if <span class=\"fl-inline\">p=0.001</span>, since the expected success count is only one.</p>",
   "other": {
    "A": "<p>At <i>p=0</i> or <i>1</i>, the distribution is degenerate, not bell-shaped.</p>",
-   "C": "<p>Parity of <i>n</i> is irrelevant.</p>",
+   "C": "<p>An even sample such as <span class=\"fl-inline\">n=100</span> with <span class=\"fl-inline\">p=1/2</span> has 50 expected counts of each outcome and a nearly bell-shaped histogram.</p>",
    "D": "<p>One observed count does not determine approximation quality.</p>"
   }
  },
@@ -246,7 +246,7 @@ Feynman.add('1-06', 'answers', {
   "other": {
    "B": "<p>It improves but does not make the approximation exact.</p>",
    "C": "<p>The correction changes integration bounds, not variance.</p>",
-   "D": "<p>It does not remove skewness.</p>"
+   "D": "<p>Moving the integration limits changes the area assigned to a count. It leaves any asymmetry of the original count distribution intact.</p>"
   }
  },
  "MCQ-26": {

@@ -39,7 +39,7 @@ Feynman.add('1-06', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>If <i>P(A)=0.37</i>, what is <i>P(A<sup>c</sup>)</i>?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">P(A)=0.37</span>, what is the probability <span class=\"fl-inline\">P(A^c)</span> of the complementary event?</p>",
    "choices": [
     "<i>0.63</i>",
     "<i>0.27</i>",
@@ -183,12 +183,12 @@ Feynman.add('1-06', 'practice', {
   {
    "id": "MCQ-16",
    "page": 6,
-   "prompt": "<p>A fair coin is tossed four times. What is the probability of exactly three heads?</p>",
+   "prompt": "<p>A fair coin is tossed independently four times. What is the probability of exactly three heads?</p>",
    "choices": [
-    "<i>1/16</i>",
-    "<i>3/16</i>",
-    "<i>C(4,3)/2<sup>4</sup>=1/4</i>",
-    "<i>3/4</i>"
+    "<span class=\"fl-inline\">1/16</span>",
+    "<span class=\"fl-inline\">3/16</span>",
+    "<span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">3/4</span>"
    ],
    "section": "2"
   },
@@ -231,7 +231,7 @@ Feynman.add('1-06', 'practice', {
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>For <i>400</i> fair tosses, what is the standard deviation of the number of heads?</p>",
+   "prompt": "<p>For 400 independent tosses of a fair coin, what is the standard deviation of the number of heads?</p>",
    "choices": [
     "<i>20</i>",
     "<i>100</i>",
@@ -243,12 +243,12 @@ Feynman.add('1-06', 'practice', {
   {
    "id": "MCQ-21",
    "page": 7,
-   "prompt": "<p>As <i>N</i> fair tosses increase, which scaling is correct?</p>",
+   "prompt": "<p>As the number <span class=\"fl-inline\">N</span> of independent fair coin tosses increases, how do the standard deviations of the count and proportion of heads scale?</p>",
    "choices": [
-    "Typical count fluctuation grows as <i>√(N)</i>, while proportion fluctuation shrinks as <i>1/√(N)</i>.",
-    "Both the count fluctuation and proportion fluctuation grow as <i>√(N)</i>.",
+    "The count spread grows as <span class=\"fl-inline\">\\sqrt N</span> and the proportion spread shrinks as <span class=\"fl-inline\">1/\\sqrt N</span>.",
+    "Both spreads grow as <span class=\"fl-inline\">\\sqrt N</span>.",
     "Both fluctuations disappear exactly after a finite threshold.",
-    "Count fluctuation stays constant, while proportion fluctuation grows as <i>N</i>."
+    "The count spread stays constant and the proportion spread grows as <span class=\"fl-inline\">N</span>."
    ],
    "section": "2"
   },
@@ -267,12 +267,12 @@ Feynman.add('1-06', 'practice', {
   {
    "id": "MCQ-23",
    "page": 7,
-   "prompt": "<p>For <i>K~Binomial(5,0.8)</i>, which expression gives <i>P(K≥4)</i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">K\\sim\\operatorname{Binomial}(5,0.8)</span>, which expression gives <span class=\"fl-inline\">P(K\\ge4)</span>?</p>",
    "choices": [
-    "<i>C(5,4)(0.8)<sup>4</sup>(0.2)</i>",
-    "<i>1-C(5,4)(0.8)<sup>4</sup>(0.2)</i>",
-    "<i>(0.8)<sup>4</sup>+(0.8)<sup>5</sup></i>",
-    "<i>C(5,4)(0.8)<sup>4</sup>(0.2)+(0.8)<sup>5</sup></i>"
+    "<span class=\"fl-inline\">\\binom54(0.8)^4(0.2)</span>",
+    "<span class=\"fl-inline\">1-\\binom54(0.8)^4(0.2)</span>",
+    "<span class=\"fl-inline\">1-(0.8)^5</span>",
+    "<span class=\"fl-inline\">\\binom54(0.8)^4(0.2)+(0.8)^5</span>"
    ],
    "section": "2"
   },
@@ -291,7 +291,7 @@ Feynman.add('1-06', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Why is a continuity correction useful when approximating <i>P(45≤ K≤55)</i> by a Gaussian?</p>",
+   "prompt": "<p>Why is a continuity correction useful when approximating <span class=\"fl-inline\">P(45\\le K\\le55)</span> for an integer count by a Gaussian?</p>",
    "choices": [
     "It maps integer-centered bars to continuous interval boundaries such as <i>44.5</i> and <i>55.5</i>.",
     "It removes all tail error even for tiny samples.",
