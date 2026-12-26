@@ -108,27 +108,27 @@ Feynman.add('2-34', 'lessons', [
     "body": "<p>Why does a magnetic moment tied to angular momentum precess around a uniform field rather than simply fall into alignment?</p>"
    },
    {
-    "body": "<p>Let <b><i>μ</i></b> <i>=γ</i> <b><i>J</i></b> with signed gyromagnetic ratio <i>γ</i>. A uniform magnetic field exerts torque <b><i>τ</i></b> <i>=</i> <b><i>μ</i></b> <i>×</i> <b><i>B</i></b>, so <i>d</i> <b><i>J</i></b> <i>/dt=</i> <b><i>τ</i></b>. Define the signed precession vector by <i>d</i> <b><i>J</i></b> <i>/dt=</i> <b><i>Ω</i></b> <i>×</i> <b><i>J</i></b>. Ignore damping and environmental relaxation.</p><span class=\"fl-display\">\\frac{d\\mathbf J}{dt}=\\boldsymbol\\mu\\times\\mathbf B=\\gamma \\mathbf J\\times\\mathbf B,\\quad\\boldsymbol\\Omega=-\\gamma \\mathbf B,\\quad\\omega _p=|\\gamma |B</span>",
+    "body": "<p>Let <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span>, where the gyromagnetic ratio <span class=\"fl-inline\">\\gamma</span> includes its sign. In a uniform static field the torque is <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf B</span>. For now ignore collisions and relaxation. Define the signed rotation vector about the field by <span class=\"fl-inline\">\\dot{\\mathbf J}=\\boldsymbol\\Omega\\times\\mathbf J</span>.</p><span class=\"fl-display\">\\frac{d\\mathbf J}{dt}=\\boldsymbol\\mu\\times\\mathbf B=\\gamma \\mathbf J\\times\\mathbf B,\\quad\\boldsymbol\\Omega=-\\gamma \\mathbf B,\\quad\\omega _p=|\\gamma |B</span><p>The minus sign comes from exchanging the order of the vectors in the cross product. The angular speed <span class=\"fl-inline\">\\omega_p</span> is always nonnegative.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>The torque is perpendicular to <b><i>J</i></b>, so it changes direction but not magnitude. During a short interval, the tip of <b><i>J</i></b> advances around a cone. Matching <i>d</i> <b><i>J</i></b> <i>/dt</i> to <b><i>Ω</i></b> <i>×</i> <b><i>J</i></b> gives the signed vector above. If <b><i>μ</i></b> <i>=-gμ<sub>B</sub></i> <b><i>J</i></b> <i>/</i>ℏ, then the magnitude is <i>gμ<sub>B</sub>B/</i>ℏ. Quantum mechanically, stationary magnetic substates accumulate different phases; expectation values or coherent superpositions can display the same precession frequency, but one should not assume a simultaneously definite classical direction.</p>",
+    "body": "<p>Take <span class=\"fl-inline\">\\mathbf B=B\\hat{\\mathbf z}</span> with <span class=\"fl-inline\">B&gt;0</span>. The torque has no <span class=\"fl-inline\">z</span> component, and the two transverse components are coupled.</p><span class=\"fl-display\">\\dot J_x=\\gamma B J_y,\\qquad \\dot J_y=-\\gamma B J_x.</span><p>A single complex variable keeps track of the sense of rotation. Set <span class=\"fl-inline\">J_+=J_x+iJ_y</span>, then combine the two equations and integrate.</p><span class=\"fl-display\">\\begin{aligned}\\dot J_+&amp;=-i\\gamma B J_+,\\\\J_+(t)&amp;=J_+(0)e^{-i\\gamma Bt}.\\end{aligned}</span><p>The amplitude stays fixed. With <span class=\"fl-inline\">J_z</span> constant, the tip traces a circle around the field. For an electron level with <span class=\"fl-inline\">\\boldsymbol\\mu=-g\\mu_B\\mathbf J/\\hbar</span> and <span class=\"fl-inline\">g&gt;0</span>, the phase advances at <span class=\"fl-inline\">g\\mu_BB/\\hbar</span>.</p><p>In quantum mechanics adjacent projections have an energy difference <span class=\"fl-inline\">g\\mu_BB</span>. Their relative phase changes at the same angular speed. A coherent superposition can have a precessing transverse expectation value. A single stationary projection state has no rotating transverse expectation value.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>Torque alone does not imply alignment when angular momentum is conserved and there is no dissipation. Alignment and thermal magnetization require energy exchange and relaxation. The sign of precession depends on charge and the chosen vector convention; the measurable magnitude is the absolute gyromagnetic ratio times field.</p>",
+    "body": "<p>The angular momentum <b>vector</b> changes under a nonzero torque. Its length and its projection along the static field stay fixed. These two invariants also keep the interaction energy <span class=\"fl-inline\">U=-\\gamma\\mathbf J\\cdot\\mathbf B</span> constant. For a tilted moment to settle along the field, some other system must take up the released energy.</p>",
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>Because torque is perpendicular, <i>d(J<sup>2</sup>)/dt=0</i>. Frequency is proportional to field and vanishes with it. Reversing the field reverses the precession direction but not its magnitude. Adding damping can shrink the cone and allow alignment.</p>",
+    "body": "<p>Take dot products of the torque with <span class=\"fl-inline\">\\mathbf J</span> and <span class=\"fl-inline\">\\mathbf B</span>. Both vanish by orthogonality.</p><span class=\"fl-display\">\\frac{d|\\mathbf J|^2}{dt}=0,\\qquad \\frac{d(\\mathbf J\\cdot\\mathbf B)}{dt}=0.</span><p>Reversing the field reverses the signed rotation and leaves the speed unchanged. Setting <span class=\"fl-inline\">B=0</span> stops this precession altogether.</p>",
     "heading": "Independent checks"
    },
    {
-    "body": "<p>Strong fields can decouple angular momenta or make <i>g</i> field dependent. Collisions, spin-lattice relaxation, field gradients, and quantum transitions add dynamics beyond ideal uniform precession.</p>",
+    "body": "<p>This description assumes one constant gyromagnetic ratio and a uniform static field. A strong field can mix levels or decouple orbital and spin motion. Field gradients can separate the phases of different spins. Collisions and spin–lattice relaxation can change individual spin states.</p>",
     "heading": "Domain of validity"
    },
    {
-    "body": "<p>A freely precessing atomic magnet does not automatically align with the field; alignment requires a channel that removes energy while angular momentum is exchanged.</p>",
+    "body": "<p>A fading transverse signal from a collection of spins need not indicate alignment. Two moments with opposite transverse components can cancel in the measured sum while each still has its original tilt. To test for alignment, measure the longitudinal component too.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
