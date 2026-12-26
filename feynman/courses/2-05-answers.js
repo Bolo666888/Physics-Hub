@@ -262,42 +262,82 @@ Feynman.add('2-05', 'answers', {
  "MCQ-27": {
   "answer": "C",
   "page": 18,
-  "why": "<p>An isolated uniform sheet is symmetric under reflection through its plane. The fields above and below have equal magnitude and opposite directions. Each pillbox face contributes the same signed flux, giving <span class=\"fl-inline\">2EA=|\\sigma|A/\\epsilon_0</span> in magnitude. The two faces explain the factor of two.</p>"
+  "why": "<p>An isolated uniform sheet is symmetric under reflection through its plane. The fields above and below have equal magnitude and opposite directions. Each pillbox face contributes the same signed flux, giving <span class=\"fl-inline\">2EA=|\\sigma|A/\\epsilon_0</span> in magnitude. The two faces explain the factor of two.</p>",
+  "other": {
+   "A": "<p>This gives the magnitude of the jump across the sheet. Reflection symmetry divides that jump equally between the two sides.</p>",
+   "B": "<p>A pillbox with two faces of area <span class=\"fl-inline\">A</span> would collect flux <span class=\"fl-inline\">|\\sigma|A/(2\\epsilon_0)</span> in magnitude, only half the required value.</p>",
+   "D": "<p>A one-sided field needs an additional source or boundary condition. The isolated plane gives equal magnitudes on the two sides.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The expression <span class=\"fl-inline\">\\sigma/\\epsilon_0</span> is the jump in the signed normal field. In this case <span class=\"fl-inline\">E_z</span> changes from <span class=\"fl-inline\">-\\sigma/(2\\epsilon_0)</span> below to <span class=\"fl-inline\">+\\sigma/(2\\epsilon_0)</span> above. Its magnitude on one side is half the jump.</p>"
+  "why": "<p>The expression <span class=\"fl-inline\">\\sigma/\\epsilon_0</span> is the jump in the signed normal field. In this case <span class=\"fl-inline\">E_z</span> changes from <span class=\"fl-inline\">-\\sigma/(2\\epsilon_0)</span> below to <span class=\"fl-inline\">+\\sigma/(2\\epsilon_0)</span> above. Its magnitude on one side is half the jump.</p>",
+  "other": {
+   "A": "<p>This uses only the upper value. The lower field contributes a negative term inside the subtraction.</p>",
+   "C": "<p>The magnitudes agree, but the components along the fixed <span class=\"fl-inline\">z</span> axis are opposite.</p>",
+   "D": "<p>This subtracts upper from lower. The specified order is upper minus lower, so the jump is positive.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Between the sheets each field points from the positive sheet toward the negative one. The two contributions have equal magnitude <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span> and add. Outside, one points away from the positive sheet and the other toward the negative sheet, in opposite directions.</p>"
+  "why": "<p>Between the sheets each field points from the positive sheet toward the negative one. The two contributions have equal magnitude <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span> and add. Outside, one points away from the positive sheet and the other toward the negative sheet, in opposite directions.</p>",
+  "other": {
+   "A": "<p>This is the field of one plane alone. Both sources contribute at points on either side of the pair.</p>",
+   "C": "<p>The field points away from positive charge and toward negative charge. These directions agree between the planes.</p>",
+   "D": "<p>For an infinite uniform sheet the flux through two fixed-area caps is independent of their distance from the sheet.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 20,
-  "why": "<p>In the gap both fields point upward and add to <span class=\"fl-inline\">\\sigma/\\epsilon_0</span>. Above the upper sheet the positive sheet's field points up and the negative sheet's field points down, so they cancel. Doubling the gap doubles the voltage drop at fixed sheet charge but leaves these ideal fields unchanged.</p>"
+  "why": "<p>In the gap both fields point upward and add to <span class=\"fl-inline\">\\sigma/\\epsilon_0</span>. Above the upper sheet the positive sheet's field points up and the negative sheet's field points down, so they cancel. Doubling the gap doubles the voltage drop at fixed sheet charge but leaves these ideal fields unchanged.</p>",
+  "other": {
+   "A": "<p>Above the pair the positive sheet pushes a test charge upward and the negative one pulls it downward with equal strength.</p>",
+   "B": "<p>Doubling the gap leaves each sheet's field unchanged. In the gap the two contributions still add.</p>",
+   "C": "<p>Above both sheets the two contributions oppose each other. The region of reinforcement lies inside the gap.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Each positive sheet produces a field directed away from its plane. Between the sheets those directions are opposite and each magnitude is <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span>. Their sum vanishes throughout the gap. Outside the two sheets the contributions reinforce.</p>"
+  "why": "<p>Each positive sheet produces a field directed away from its plane. Between the sheets those directions are opposite and each magnitude is <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span>. Their sum vanishes throughout the gap. Outside the two sheets the contributions reinforce.</p>",
+  "other": {
+   "A": "<p>A positive plane repels a positive probe. The two repulsions are equal even at unequal distances from the planes.</p>",
+   "B": "<p>Each sheet contributes only <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span> in magnitude. Their vertical components have opposite signs in the gap.</p>",
+   "D": "<p>A pillbox still measures the correct field jump at each sheet. Superposition gives the field in each region.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The isolated pair is symmetric about the midpoint plane. A positive sheet produces a distance-independent normal field. The fields cancel everywhere in the gap, including points much closer to one sheet. A nonzero net field appears outside the pair.</p>"
+  "why": "<p>The isolated pair is symmetric about the midpoint plane. A positive sheet produces a distance-independent normal field. The fields cancel everywhere in the gap, including points much closer to one sheet. A nonzero net field appears outside the pair.</p>",
+  "other": {
+   "A": "<p>The repulsion from the more distant plane would have to be stronger to push a positive probe toward the nearer plane.</p>",
+   "B": "<p>Moving closer to the first plane does not strengthen its field. The repulsions remain equal.</p>",
+   "D": "<p>An inverse-distance law describes a line of charge. The ideal sheet field is independent of distance.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 22,
-  "why": "<p>For a concentric Gaussian sphere of radius <span class=\"fl-inline\">r&lt;R</span>, no shell charge is enclosed. Rotational symmetry makes the radial component constant over the Gaussian sphere. The relation <span class=\"fl-inline\">4\\pi r^2E_r=0</span> gives zero field for <span class=\"fl-inline\">0&lt;r&lt;R</span>, and symmetry also gives zero at the center.</p>"
+  "why": "<p>For a concentric Gaussian sphere of radius <span class=\"fl-inline\">r&lt;R</span>, no shell charge is enclosed. Rotational symmetry makes the radial component constant over the Gaussian sphere. The relation <span class=\"fl-inline\">4\\pi r^2E_r=0</span> gives zero field for <span class=\"fl-inline\">0&lt;r&lt;R</span>, and symmetry also gives zero at the center.</p>",
+  "other": {
+   "A": "<p>This uses the total shell charge inside the Gaussian sphere. All of it lies at <span class=\"fl-inline\">R&gt;r</span>.</p>",
+   "B": "<p>Such a field would produce nonzero flux <span class=\"fl-inline\">4\\pi r^2 E_r</span> around empty space, contrary to Gauss's law.</p>",
+   "C": "<p>Spherical symmetry fixes a common radial component on <b>every</b> concentric sphere. Zero flux therefore gives zero field on each one.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The expression <span class=\"fl-inline\">kQ/r^2</span> assumes all <span class=\"fl-inline\">Q</span> is enclosed. Inside a uniform shell the entire shell is outside the Gaussian sphere, and spherical symmetry gives zero field. Moving the probe off center does not create enclosed charge or break the source symmetry.</p>"
+  "why": "<p>The expression <span class=\"fl-inline\">kQ/r^2</span> assumes all <span class=\"fl-inline\">Q</span> is enclosed. Inside a uniform shell the entire shell is outside the Gaussian sphere, and spherical symmetry gives zero field. Moving the probe off center does not create enclosed charge or break the source symmetry.</p>",
+  "other": {
+   "A": "<p>Substituting <span class=\"fl-inline\">R/2</span> into the exterior result wrongly puts the charge of the entire shell inside the smaller sphere.</p>",
+   "B": "<p>This is the field immediately outside the shell. The normal field jumps across the charged surface.</p>",
+   "D": "<p>A field proportional to radius would arise inside a uniformly filled ball. The hollow shell has no volume charge in its interior.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
