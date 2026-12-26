@@ -87,6 +87,10 @@ function inspect(value, where) {
   assert.equal(tags.length, 0, where + ' unclosed tag');
   const legacy = value.replace(/<span class="fl-(?:display|inline)">[^<>]*<\/span>/g, ' ');
   const prose = legacy.replace(/<[^>]*>/g, '');
+  // The conversion of D and V in the path-marker lesson lost the
+  // backslash and left names of TeX commands in the running text.
+  assert.doesNotMatch(prose, /\b(?:mathcal|mathrm|mathbf|mathbb|boldsymbol)\s*(?:\{[^{}]*\}|[A-Za-z]\b)/,
+    where + ' unrendered math alphabet command');
   // Import artifacts outside the rendered expressions include a literal
   // approximation command, TeX digit separators and doubled tuple delimiters.
   assert.doesNotMatch(prose, /~eq|\d\{,\}\d|(?:^|\s)\(\([-.\w]+(?:,[-.\w]+){1,4}\)\)/,
@@ -178,6 +182,13 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
       for (const [i, group] of lesson.groups.entries()) {
         if (group.kind === 'example') {
           assert(group.heading?.trim() && group.body?.trim(), id + ' has an empty example');
+          // A bare label directly followed by a substitution skipped the
+          // model or reasoning step in the original worked calculations.
+          if (group.body.startsWith('<p><b>Problem.</b>')) {
+            const work = group.body.slice(group.body.indexOf('</p>') + 4).trimStart();
+            assert.doesNotMatch(work, /^<p><b>(?:Calculation|Work|Solution)\.<\/b><\/p>\s*<span class="fl-display">/,
+              id + ' unexplained worked calculation');
+          }
           examples++;
         }
         if (group.kind === 'check') {
