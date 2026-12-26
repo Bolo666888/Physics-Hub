@@ -185,7 +185,7 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Let <i>x=μ B/(k<sub>B</sub>T)</i>. The partition function for energies <i>-μ B</i> and <i>+μ B</i> is <i>Z=2cosh x</i>. The mean moment along the field is <i>μ(e<sup>x</sup>-e<sup>−x</sup>)/Z=μtanh x</i>; multiplying by number density gives <i>M</i>. When <i>x&lt;&lt;1</i>, <i>tanh x≈ x</i>, producing the Curie <i>1/T</i> behavior. When <i>x&gt;&gt;1</i>, nearly every moment occupies the lower state and <i>M</i> approaches <i>Nμ</i>. A classical freely oriented fixed moment instead gives the small-field factor <i>1/3</i>.</p>",
+    "body": "<p>Use <span class=\"fl-inline\">\\mu&gt;0</span> for the magnitude of either allowed projection. The two energies are <span class=\"fl-inline\">-\\mu B</span> and <span class=\"fl-inline\">+\\mu B</span>. Writing <span class=\"fl-inline\">x=\\mu B/(k_BT)</span>, normalize the weights and take their difference.</p><span class=\"fl-display\">Z=e^x+e^{-x},\\qquad p_\\pm=\\frac{e^{\\pm x}}{Z}</span><span class=\"fl-display\">M=N\\mu(p_+-p_-)=N\\mu\\tanh x</span><p>In a weak field, <span class=\"fl-inline\">\\tanh x=x+O(x^3)</span>. If <span class=\"fl-inline\">B\\simeq\\mu_0 H</span>, then <span class=\"fl-inline\">M/H\\simeq\\mu_0 N\\mu^2/(k_BT)</span>, giving Curie’s inverse temperature law. For <span class=\"fl-inline\">x\\gg1</span>, the opposed population becomes negligible and <span class=\"fl-inline\">M</span> tends to <span class=\"fl-inline\">N\\mu</span>.</p><p>A freely oriented classical dipole has a different weak-field coefficient. Its initial response is proportional to the zero-field mean of the squared projection. Averaging the projection factor over a sphere gives <span class=\"fl-inline\">\\tfrac12\\int_{-1}^1 u^2\\,du=1/3</span>, compared with one for the two allowed projections <span class=\"fl-inline\">\\pm\\mu</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -219,6 +219,12 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The exponent in the population ratio doubles, so the ratio is now <span class=\"fl-inline\">3^2=9</span>. Nine aligned moments for every opposed one give <span class=\"fl-inline\">(9-1)/(9+1)=0.80</span> of saturation. The magnetization increase slows as the opposed population runs out.</p>"
+   },
+   {
+    "heading": "Self-check · Small changes close to saturation",
+    "kind": "check",
+    "body": "<p>A sample is at <span class=\"fl-inline\">80</span> percent of saturation. At fixed temperature, how does its response to a tiny added field compare with its slope at zero field?</p>",
+    "answer": "<p>Differentiate the magnetization with respect to <span class=\"fl-inline\">B</span> at fixed <span class=\"fl-inline\">T</span>.</p><span class=\"fl-display\">\\frac{\\partial M}{\\partial B}=\\frac{N\\mu^2}{k_BT}\\left[1-\\left(\\frac{M}{N\\mu}\\right)^2\\right]</span><p>At <span class=\"fl-inline\">M/(N\\mu)=0.80</span> the factor in brackets is <span class=\"fl-inline\">1-0.64=0.36</span>. The differential response has fallen to 36 percent of its zero-field value even though each moment still has the same two projections.</p>"
    }
   ]
  },
@@ -280,6 +286,12 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The effective field falls from <span class=\"fl-inline\">\\sqrt2 B_{\\rm int}</span> to <span class=\"fl-inline\">B_{\\rm int}</span>. The temperature becomes <span class=\"fl-inline\">1/\\sqrt2</span> of its previous value. The last reduction of the applied field has much less effect than the ideal noninteracting law using <span class=\"fl-inline\">B</span> alone would predict.</p>"
+   },
+   {
+    "heading": "Self-check · Extend a small cooling step to a finite sweep",
+    "kind": "check",
+    "body": "<p>Suppose the ratio <span class=\"fl-inline\">C_s/(C_s+C_l)</span> stays equal to <span class=\"fl-inline\">1/2</span> along a reversible isolated sweep from <span class=\"fl-inline\">4.0</span> to <span class=\"fl-inline\">1.0\\,\\mathrm T</span>. If the initial temperature is <span class=\"fl-inline\">0.80\\,\\mathrm K</span>, what is the final temperature? Which assumption allows a single power law?</p>",
+    "answer": "<p>The local equation relates logarithmic increments. The constant heat capacity ratio can be pulled outside the integral.</p><span class=\"fl-display\">\\ln\\frac{T_f}{T_i}=\\frac12\\ln\\frac{B_f}{B_i},\\qquad T_f=0.80\\sqrt{\\frac14}\\,\\mathrm K=0.40\\,\\mathrm K</span><p>Multiplying the finite 75 percent decrease of field by <span class=\"fl-inline\">1/2</span> would misuse a differential approximation. A varying heat capacity ratio would have to remain inside the integral along the path.</p>"
    }
   ]
  },
@@ -296,7 +308,7 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The static field creates a small population excess in the lower Zeeman state. At resonance, the transverse field transfers energy ℏ<i>ω<sub>0</sub></i> per transition and changes the circuit loading. Field modulation can repeatedly carry the sample through resonance so a phase-sensitive trace is recorded. The line has finite width because nuclei experience a distribution of local fields and lose transverse phase coherence. In modern language, longitudinal relaxation restores the population difference over <i>T<sub>1</sub></i>, while transverse relaxation and inhomogeneity determine the observed coherence time and linewidth.</p>",
+    "body": "<p>The static field produces a small population excess in the lower Zeeman level. A driven transition exchanges energy <span class=\"fl-inline\">\\hbar\\omega_0</span> with the circuit, where <span class=\"fl-inline\">\\omega_0=|\\gamma_n|B_0</span>. Modulating the field can carry the sample repeatedly through resonance for phase-sensitive detection.</p><p>Longitudinal relaxation restores the population difference over <span class=\"fl-inline\">T_1</span>. Transverse coherence determines the width of a weak-drive resonance. For exponential decay of that coherence, write <span class=\"fl-inline\">\\Delta=\\omega-\\omega_0</span>. The in-phase absorptive line shape, up to normalization, follows by summing a decaying signal in the rotating frame.</p><span class=\"fl-display\">L(\\Delta)=\\operatorname{Re}\\int_0^\\infty e^{-t/T_2}e^{i\\Delta t}\\,dt=\\frac{T_2}{1+\\Delta^2 T_2^2}</span><p>Half of the peak occurs at <span class=\"fl-inline\">|\\Delta|=1/T_2</span>. Thus the full width at half maximum is <span class=\"fl-inline\">2/T_2</span> in angular frequency or <span class=\"fl-inline\">1/(\\pi T_2)</span> in cycles per second. Static variations of local field can broaden the observed line further. A measured width then need not give the intrinsic <span class=\"fl-inline\">T_2</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -330,6 +342,17 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The two sites experience equal changes of field because they move the same distance through a constant gradient. The separation in frequency stays at 2.13 kHz. The common field shift has magnitude <span class=\"fl-inline\">10\\,\\mu\\mathrm T</span>, so the center frequency shifts by 426 Hz with sign set by the motion relative to the gradient.</p>"
+   },
+   {
+    "heading": "Worked Example · Match a frequency width to a field sweep",
+    "kind": "example",
+    "body": "<p>A weak-drive resonance has a full width at half maximum of <span class=\"fl-inline\">20\\,\\mathrm{Hz}</span>. Assume a homogeneous Lorentzian line and use <span class=\"fl-inline\">|\\gamma_n|/(2\\pi)=42.6\\,\\mathrm{MHz/T}</span>. Find <span class=\"fl-inline\">T_2</span> and the corresponding full width in a slow field sweep.</p><p><b>Solution.</b> Convert the measured width to the angular half-width. This requires dividing by two as well as multiplying by <span class=\"fl-inline\">2\\pi</span>.</p><span class=\"fl-display\">T_2^{-1}=2\\pi(10\\,\\mathrm{Hz}),\\qquad T_2\\simeq15.9\\,\\mathrm{ms}</span><p>For the field sweep use the full width in cycles per second with the gyromagnetic ratio in the same convention.</p><span class=\"fl-display\">\\Delta B_{\\rm full}=\\frac{20\\,\\mathrm{Hz}}{42.6\\times10^6\\,\\mathrm{Hz/T}}\\simeq0.469\\,\\mu\\mathrm T</span>"
+   },
+   {
+    "heading": "Self-check · Two half-widths off resonance",
+    "kind": "check",
+    "body": "<p>For that same line, tune the frequency <span class=\"fl-inline\">20\\,\\mathrm{Hz}</span> above the center. What fraction of the peak absorption remains? Would the full width change if the intrinsic coherence time doubled?</p>",
+    "answer": "<p>The frequency offset is twice the half-width, so <span class=\"fl-inline\">|\\Delta|T_2=2</span>. The line shape gives <span class=\"fl-inline\">L(\\Delta)/L(0)=1/(1+2^2)=1/5</span>. A doubled <span class=\"fl-inline\">T_2</span> halves the full width to <span class=\"fl-inline\">10\\,\\mathrm{Hz}</span> if other broadening mechanisms stay negligible.</p>"
    }
   ]
  },
