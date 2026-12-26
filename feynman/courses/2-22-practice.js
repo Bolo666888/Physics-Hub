@@ -3,12 +3,12 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>With an <i>e<sup>iω t</sup></i> convention, what is ideal inductor impedance?</p>",
+   "prompt": "<p>With time dependence <span class=\"fl-inline\">e^{i\\omega t}</span>, what is the impedance of an ideal inductor?</p>",
    "choices": [
-    "<i>1/(iω L)</i>.",
-    "<i>R-iω L</i>.",
-    "<i>ω/L</i>.",
-    "<i>iω L</i>."
+    "<span class=\"fl-inline\">1/(i\\omega L)</span>",
+    "<span class=\"fl-inline\">R-i\\omega L</span>",
+    "<span class=\"fl-inline\">\\omega/L</span>",
+    "<span class=\"fl-inline\">i\\omega L</span>"
    ],
    "section": "1"
   },
@@ -17,10 +17,10 @@ Feynman.add('2-22', 'practice', {
    "page": 4,
    "prompt": "<p>With time dependence <span class=\"fl-inline\">e^{i\\omega t}</span>, what is the impedance of an ideal capacitor?</p>",
    "choices": [
-    "<i>iω C</i>.",
-    "<i>C/(iω)</i>.",
-    "<i>iC/ω</i>.",
-    "<i>1/(iω C)</i>."
+    "<span class=\"fl-inline\">i\\omega C</span>",
+    "<span class=\"fl-inline\">C/(i\\omega)</span>",
+    "<span class=\"fl-inline\">iC/\\omega</span>",
+    "<span class=\"fl-inline\">1/(i\\omega C)</span>"
    ],
    "section": "1"
   },
@@ -39,7 +39,7 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>At series RLC resonance, what cancels?</p>",
+   "prompt": "<p>In a driven series RLC circuit, which pair of terms in the impedance cancels at resonance?</p>",
    "choices": [
     "Resistance and current.",
     "All instantaneous energy.",
@@ -63,7 +63,7 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A loaded source terminal voltage is found from what model?</p>",
+   "prompt": "<p>A linear source has a known open-circuit phasor voltage and internal impedance. Which model determines its terminal voltage when a load is connected?</p>",
    "choices": [
     "The open-circuit voltage alone.",
     "An ideal source in series with its internal impedance and the load.",
@@ -75,7 +75,7 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>For maximum average power from a fixed complex Thevenin source, what load is used?</p>",
+   "prompt": "<p>At one fixed frequency, a Thévenin source has nonzero voltage and impedance <span class=\"fl-inline\">R_s+iX_s</span> with <span class=\"fl-inline\">R_s&gt;0</span>. Which passive load maximizes its received average power?</p>",
    "choices": [
     "Zero impedance.",
     "The complex conjugate of source impedance.",

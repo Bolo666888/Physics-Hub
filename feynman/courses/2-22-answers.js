@@ -2,42 +2,82 @@ Feynman.add('2-22', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The inductor law is <span class=\"fl-inline\">v=L\\,di/dt</span>. Differentiating <span class=\"fl-inline\">Ie^{i\\omega t}</span> brings down <span class=\"fl-inline\">i\\omega</span>, so the phasors satisfy <span class=\"fl-inline\">V=i\\omega LI</span>. Dividing by <span class=\"fl-inline\">I</span> gives <span class=\"fl-inline\">Z_L=i\\omega L</span>. Voltage leads current by a quarter cycle.</p>"
+  "why": "<p>The inductor law is <span class=\"fl-inline\">v=L\\,di/dt</span>. Differentiating <span class=\"fl-inline\">Ie^{i\\omega t}</span> brings down <span class=\"fl-inline\">i\\omega</span>, so the phasors satisfy <span class=\"fl-inline\">V=i\\omega LI</span>. Dividing by <span class=\"fl-inline\">I</span> gives <span class=\"fl-inline\">Z_L=i\\omega L</span>. Voltage leads current by a quarter cycle.</p>",
+  "other": {
+   "A": "<p>This is the admittance <span class=\"fl-inline\">I/V</span>. The question asks for the ratio <span class=\"fl-inline\">V/I</span>.</p>",
+   "B": "<p>An ideal inductor has no series resistance. With the specified exponential, differentiation also gives a positive imaginary factor.</p>",
+   "C": "<p>The product of frequency and inductance has units of ohms. Division by inductance gives the wrong dimensions and loses the phase.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Charge on the capacitor is <span class=\"fl-inline\">q=Cv</span>. Therefore <span class=\"fl-inline\">I=i\\omega CV</span>. Impedance is voltage divided by current, giving <span class=\"fl-inline\">Z_C=1/(i\\omega C)</span>. The negative imaginary sign means voltage lags current.</p>"
+  "why": "<p>Charge on the capacitor is <span class=\"fl-inline\">q=Cv</span>. Therefore <span class=\"fl-inline\">I=i\\omega CV</span>. Impedance is voltage divided by current, giving <span class=\"fl-inline\">Z_C=1/(i\\omega C)</span>. The negative imaginary sign means voltage lags current.</p>",
+  "other": {
+   "A": "<p>This is the current per unit voltage. Invert it to obtain the impedance.</p>",
+   "B": "<p>At fixed frequency a larger capacitance carries more current for the same applied voltage. Its impedance magnitude must decrease.</p>",
+   "C": "<p>The positive imaginary sign would put voltage ahead of current. Capacitor current leads voltage with this convention.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>All branches share a voltage <span class=\"fl-inline\">V</span>. Each draws current <span class=\"fl-inline\">I_j=Y_jV</span>. Summing gives <span class=\"fl-inline\">I=(\\sum_jY_j)V</span>, so the equivalent admittance is the sum of the individual complex admittances.</p>"
+  "why": "<p>All branches share a voltage <span class=\"fl-inline\">V</span>. Each draws current <span class=\"fl-inline\">I_j=Y_jV</span>. Summing gives <span class=\"fl-inline\">I=(\\sum_jY_j)V</span>, so the equivalent admittance is the sum of the individual complex admittances.</p>",
+  "other": {
+   "A": "<p>Even two equal resistors in parallel give half a single resistance. Adding their impedance magnitudes gives twice that resistance.</p>",
+   "B": "<p>The sign omits the size of each reactive current. Opposite signs alone do not ensure cancellation.</p>",
+   "D": "<p>The phase of the sum depends on the magnitudes of the branch currents as well as their individual phases.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>In series, <span class=\"fl-inline\">Z=R+i(\\omega L-1/\\omega C)</span>. At resonance <span class=\"fl-inline\">\\omega L=1/(\\omega C)</span>. The two reactive voltage drops have opposite phases and equal magnitudes. Current and source voltage are then in phase.</p>"
+  "why": "<p>In series, <span class=\"fl-inline\">Z=R+i(\\omega L-1/\\omega C)</span>. At resonance <span class=\"fl-inline\">\\omega L=1/(\\omega C)</span>. The two reactive voltage drops have opposite phases and equal magnitudes. Current and source voltage are then in phase.</p>",
+  "other": {
+   "A": "<p>Resistance and current have different dimensions. At series resonance the resistance still limits the current.</p>",
+   "B": "<p>Electric and magnetic energies can exchange during the cycle. Both are nonnegative, so they cannot cancel each other.</p>",
+   "C": "<p>Voltage balance around the complete circuit holds at every frequency. Resonance specifically removes the reactive part of the series voltage.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>As <span class=\"fl-inline\">\\omega</span> approaches zero, <span class=\"fl-inline\">|Z_L|=\\omega L</span> goes to zero and <span class=\"fl-inline\">|Z_C|=1/(\\omega C)</span> grows without bound. This describes steady behavior after transients have died away.</p>"
+  "why": "<p>As <span class=\"fl-inline\">\\omega</span> approaches zero, <span class=\"fl-inline\">|Z_L|=\\omega L</span> goes to zero and <span class=\"fl-inline\">|Z_C|=1/(\\omega C)</span> grows without bound. This describes steady behavior after transients have died away.</p>",
+  "other": {
+   "A": "<p>With slow voltage variations <span class=\"fl-inline\">C\\,dv/dt</span> becomes small. A capacitor then draws little current.</p>",
+   "B": "<p>The inductor voltage <span class=\"fl-inline\">L\\,di/dt</span> becomes small for a fixed current amplitude at low frequency.</p>",
+   "D": "<p>This is the high-frequency limit of the two ideal components. Decreasing frequency reverses both trends.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The same current flows through the source impedance <span class=\"fl-inline\">Z_s</span> and load <span class=\"fl-inline\">Z_L</span>. The source supplies <span class=\"fl-inline\">I=V_s/(Z_s+Z_L)</span>. Its terminals show <span class=\"fl-inline\">V_s-IZ_s</span>, which equals the voltage across the load. The internal drop depends on the load.</p>"
+  "why": "<p>The same current flows through the source impedance <span class=\"fl-inline\">Z_s</span> and load <span class=\"fl-inline\">Z_L</span>. The source supplies <span class=\"fl-inline\">I=V_s/(Z_s+Z_L)</span>. Its terminals show <span class=\"fl-inline\">V_s-IZ_s</span>, which equals the voltage across the load. The internal drop depends on the load.</p>",
+  "other": {
+   "A": "<p>Open-circuit voltage is measured at zero load current. A connected load can produce a drop across the source impedance.</p>",
+   "C": "<p>The same load gives different terminal voltages with different source voltages or internal impedances.</p>",
+   "D": "<p>Average power alone contains no terminal phase information and does not specify the division of voltage.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Write <span class=\"fl-inline\">Z_s=R_s+iX_s</span> with <span class=\"fl-inline\">R_s&gt;0</span>. The load power is greatest when <span class=\"fl-inline\">X_L=-X_s</span>, so the total reactance vanishes. The remaining factor <span class=\"fl-inline\">R_L/(R_s+R_L)^2</span> peaks at <span class=\"fl-inline\">R_L=R_s</span>. These conditions give <span class=\"fl-inline\">Z_L=Z_s^*</span>.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">Z_s=R_s+iX_s</span> with <span class=\"fl-inline\">R_s&gt;0</span>. The load power is greatest when <span class=\"fl-inline\">X_L=-X_s</span>, so the total reactance vanishes. The remaining factor <span class=\"fl-inline\">R_L/(R_s+R_L)^2</span> peaks at <span class=\"fl-inline\">R_L=R_s</span>. These conditions give <span class=\"fl-inline\">Z_L=Z_s^*</span>.</p>",
+  "other": {
+   "A": "<p>A short circuit gives zero load voltage and therefore zero useful power in the load.</p>",
+   "C": "<p>An open circuit draws no current. Its nonzero voltage alone cannot deliver average power.</p>",
+   "D": "<p>A negative resistance can supply power. The passive maximum requires a positive resistance equal to the source resistance.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Charge conservation gives <span class=\"fl-inline\">\\sum I_{\\rm in}-\\sum I_{\\rm out}=dQ/dt</span>. A lumped node has negligible unmodeled charge accumulation. The incoming and outgoing currents then balance at every instant.</p>"
+  "why": "<p>Charge conservation gives <span class=\"fl-inline\">\\sum I_{\\rm in}-\\sum I_{\\rm out}=dQ/dt</span>. A lumped node has negligible unmodeled charge accumulation. The incoming and outgoing currents then balance at every instant.</p>",
+  "other": {
+   "B": "<p>Reactive elements store energy and can move charge between terminals. They do not create electric charge.</p>",
+   "C": "<p>Parallel branches share a voltage because they connect to the same pair of nodes. The current rule applies even when their other endpoints differ.</p>",
+   "D": "<p>Current balance holds for any permitted load, including one far from a power match.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",
