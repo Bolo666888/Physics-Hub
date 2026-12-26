@@ -342,7 +342,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-35": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Exhaust crosses the boundary and carries mass, momentum, and energy. A momentum-flux term is therefore required for the rocket-only balance.</p><p><b>Diagnostic idea:</b> Rocket plus all exhaust can be treated as a closed system, while the remaining rocket is a convenient but open changing-mass system.</p>",
+  "why": "<p>The remaining rocket loses matter through the nozzle. If its mass decreases at rate <span class=\"fl-inline\">\\dot m&lt;0</span>, the outgoing gas carries away mass at rate <span class=\"fl-inline\">-\\dot m</span>. In an inertial frame where that gas leaves at velocity <span class=\"fl-inline\">\\mathbf v_e</span>, its outgoing momentum per unit time is</p><span class=\"fl-display\">\\dot{\\mathbf P}_{\\rm out}=(-\\dot m)\\mathbf v_e.</span><p>Account for this flux when following the rocket alone. Following the rocket and all its exhaust together gives a fixed collection of matter instead.</p>",
   "other": {
    "A": "<p>The rocket has positive energy in every ordinary state; open-system status has nothing to do with energy being zero.</p>",
    "B": "<p>Gravity can act, but even a deep-space rocket with negligible gravity is open when it ejects mass.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The invariant mass <i>m</i> stays fixed; observer dependence enters through <i>γ</i>, energy, and momentum. These form the energy-momentum four-vector.</p><p><b>Diagnostic idea:</b> Modern notation changes the formula rather than making intrinsic mass velocity dependent.</p>",
+  "why": "<p>Start in the particle's rest frame, where its energy is <span class=\"fl-inline\">mc^2</span> and its momentum is zero. In a frame where the particle has velocity <span class=\"fl-inline\">\\mathbf v</span>, the energy and momentum components are</p><span class=\"fl-display\">E=\\gamma mc^2,\\qquad\\mathbf p=\\gamma m\\mathbf v.</span><p>Their values depend on the observer. The combination <span class=\"fl-inline\">E^2-c^2|\\mathbf p|^2=m^2c^4</span> has the same value in both frames, so the same <span class=\"fl-inline\">m</span> describes the particle.</p>",
   "other": {
    "A": "<p>This is historical \"relativistic mass\" language. It can mimic selected formulas but obscures the frame-invariant mass used in modern particle physics.</p>",
    "C": "<p><i>m</i><b><i>v</i></b> is only the low-speed approximation. At high speed the required momentum is <i>γ m</i><b><i>v</i></b>.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 13,
-  "why": "<p><i>mv=(γ mv)/γ</i>, so Newtonian momentum is the relativistic value multiplied by <i>1/γ</i>.</p><p><b>Diagnostic idea:</b> The fractional underestimate relative to the relativistic value is <i>1-1/γ</i>, and it grows as speed approaches <i>c</i>.</p>",
+  "why": "<p>Both momentum expressions point in the direction of motion for a massive particle. Divide their magnitudes at the same nonzero speed.</p><span class=\"fl-display\">\\frac{p_{\\rm N}}{p_{\\rm rel}}=\\frac{mv}{\\gamma mv}=\\frac1\\gamma.</span><p>At <span class=\"fl-inline\">v=0.8c</span> this ratio is <span class=\"fl-inline\">0.60</span>. The Newtonian estimate falls short by <span class=\"fl-inline\">40\\%</span> of the relativistic value. At low speed the discrepancy tends to zero.</p>",
   "other": {
    "A": "<p>Because <i>γ&gt;1</i>, the Newtonian value is smaller, not larger, than the relativistic momentum at the same invariant mass and velocity.</p>",
    "B": "<p>Invariant mass does not eliminate the Lorentz factor. Equality occurs only in the limiting approximation <i>v≪ c</i>, where <i>γ≈1</i>.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 14,
-  "why": "<p><i>γ=1/√(1-0.80<sup>2</sup>)=1/√(0.36)=1/0.60=1.667</i>.</p><p><b>Diagnostic idea:</b> Check limits: <i>γ</i> equals one at rest and increases without bound near <i>c</i>, so any value below one is impossible.</p>",
+  "why": "<p>The velocity enters through the dimensionless ratio <span class=\"fl-inline\">\\beta=v/c</span>. Square it, subtract from one, then take the reciprocal square root.</p><span class=\"fl-display\">1-\\beta^2=1-0.80^2=0.36</span><span class=\"fl-display\">\\gamma=\\frac{1}{\\sqrt{0.36}}=\\frac53\\simeq1.667.</span><p>The intermediate value <span class=\"fl-inline\">0.60</span> is <span class=\"fl-inline\">1/\\gamma</span>. For nonzero subluminal speeds the Lorentz factor must exceed one.</p>",
   "other": {
    "B": "<p><i>1.25</i> is the Lorentz factor for <i>0.60c</i>, a common swapped-speed distractor.</p>",
    "C": "<p><i>0.600</i> is the square-root denominator, not its reciprocal. A massive moving particle must have <i>γ≥1</i>.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The invariant relation is <i>E<sup>2</sup>=(pc)<sup>2</sup>+(mc<sup>2</sup>)<sup>2</sup></i>. It yields <i>E=mc<sup>2</sup></i> at rest and <i>E=pc</i> for a photon.</p><p><b>Diagnostic idea:</b> Dimensional consistency and the rest and massless limits quickly identify the proper relation.</p>",
+  "why": "<p>For a massive particle substitute <span class=\"fl-inline\">E=\\gamma mc^2</span> and <span class=\"fl-inline\">p=\\gamma mv</span> into the difference of the two squared energy scales.</p><span class=\"fl-display\">E^2-(pc)^2=\\gamma^2m^2c^4(1-v^2/c^2)</span><span class=\"fl-display\">=m^2c^4.</span><p>The rest limit <span class=\"fl-inline\">p=0</span> gives <span class=\"fl-inline\">E=mc^2</span>. The same invariant relation for a massless particle gives <span class=\"fl-inline\">E=pc</span>. The three terms in the squared relation all have units of energy squared.</p>",
   "other": {
    "A": "<p>Energy components do not add linearly as <i>pc+mc<sup>2</sup></i>; that expression fails known limits and overestimates total energy.</p>",
    "B": "<p>The terms do not have common units: <i>p<sup>2</sup></i> is not energy squared unless accompanied by <i>c<sup>2</sup></i>, and <i>mc<sup>2</sup></i> is not squared.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-42": {
   "answer": "B",
   "page": 14,
-  "why": "<p>For zero invariant mass, <i>E<sup>2</sup>=(pc)<sup>2</sup></i>, so positive magnitudes satisfy <i>p=E/c</i>.</p><p><b>Diagnostic idea:</b> The photon formulas <i>E=hf</i> and <i>p=h/λ</i> agree because <i>f=c/λ</i>, giving <i>p=E/c</i>.</p>",
+  "why": "<p>A photon has zero invariant mass. Substituting this into the energy–momentum relation removes the rest-energy term and gives <span class=\"fl-inline\">E^2=p^2c^2</span>. With positive energy and momentum magnitude,</p><span class=\"fl-display\">p=\\frac Ec.</span><p>As a check, use the vacuum wave relations <span class=\"fl-inline\">E=hf</span> and <span class=\"fl-inline\">f=c/\\lambda</span>. They give the same result <span class=\"fl-inline\">p=h/\\lambda</span>.</p>",
   "other": {
    "A": "<p>Multiplying energy by <i>c</i> has units inconsistent with momentum. The massless energy relation is <i>E=pc</i>, which must be solved by division.</p>",
    "C": "<p>A photon has zero invariant mass, making <i>mc=0</i>, even though its energy and momentum are nonzero.</p>",

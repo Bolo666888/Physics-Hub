@@ -437,9 +437,9 @@ Feynman.add('1-10', 'practice', {
    "page": 11,
    "prompt": "<p>In the modern invariant-mass convention, which statement is correct for a massive particle?</p>",
    "choices": [
-    "Its mass is <i>γ m</i> and changes with the observer.",
-    "Its invariant mass is fixed, while <i>E=γ mc<sup>2</sup></i> and <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>.",
-    "Its momentum remains <i>m</i><b><i>v</i></b> at every speed.",
+    "Its mass is <span class=\"fl-inline\">\\gamma m</span> and changes with the observer.",
+    "Its invariant mass is fixed, while <span class=\"fl-inline\">E=\\gamma mc^2</span> and <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v</span>.",
+    "Its momentum remains <span class=\"fl-inline\">m\\mathbf v</span> at every speed.",
     "Its kinetic energy is always <span class=\"fl-inline\">\\tfrac12 mv^2</span>."
    ],
    "section": "5"
@@ -447,19 +447,19 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>For a massive particle moving at appreciable fraction of <i>c</i>, the Newtonian expression <i>mv</i> compared with <i>γ mv</i> is</p>",
+   "prompt": "<p>A massive particle moves at a nonzero speed <span class=\"fl-inline\">v&lt;c</span>. How does its Newtonian momentum <span class=\"fl-inline\">m\\mathbf v</span> compare with the relativistic momentum <span class=\"fl-inline\">\\gamma m\\mathbf v</span>?</p>",
    "choices": [
-    "always larger by a factor <i>γ</i>",
+    "Its magnitude is larger by a factor <span class=\"fl-inline\">\\gamma</span>.",
     "equal if the mass is invariant",
-    "opposite in direction",
-    "smaller by the factor <i>1/γ</i>"
+    "It points in the opposite direction.",
+    "Its magnitude is <span class=\"fl-inline\">1/\\gamma</span> times the relativistic value."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 12,
-   "prompt": "<p>What is <i>γ</i> for <i>v=0.80c</i>?</p>",
+   "prompt": "<p>What is the Lorentz factor <span class=\"fl-inline\">\\gamma</span> for <span class=\"fl-inline\">v=0.80c</span>?</p>",
    "choices": [
     "<i>1.667</i>",
     "<i>1.250</i>",
@@ -473,9 +473,9 @@ Feynman.add('1-10', 'practice', {
    "page": 12,
    "prompt": "<p>Which relation connects a particle's total energy, momentum magnitude, and invariant mass?</p>",
    "choices": [
-    "<i>E=pc+mc<sup>2</sup></i>",
-    "<i>E<sup>2</sup>=p<sup>2</sup>+mc<sup>2</sup></i>",
-    "<i>E<sup>2</sup>=(pc)<sup>2</sup>+(mc<sup>2</sup>)<sup>2</sup></i>",
+    "<span class=\"fl-inline\">E=pc+mc^2</span>",
+    "<span class=\"fl-inline\">E^2=p^2+mc^2</span>",
+    "<span class=\"fl-inline\">E^2=(pc)^2+(mc^2)^2</span>",
     "<span class=\"fl-inline\">E=\\tfrac12mv^2</span>"
    ],
    "section": "5"
@@ -495,12 +495,12 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Which expression gives the momentum magnitude of a photon of energy <i>E</i>?</p>",
+   "prompt": "<p>Which expression gives the momentum magnitude of a photon of energy <span class=\"fl-inline\">E</span> in vacuum?</p>",
    "choices": [
-    "<i>p=Ec</i>",
-    "<i>p=E/c</i>",
-    "<i>p=mc</i>",
-    "<i>p=E/c<sup>2</sup></i>"
+    "<span class=\"fl-inline\">p=Ec</span>",
+    "<span class=\"fl-inline\">p=E/c</span>",
+    "<span class=\"fl-inline\">p=mc</span>",
+    "<span class=\"fl-inline\">p=E/c^2</span>"
    ],
    "section": "5"
   },
