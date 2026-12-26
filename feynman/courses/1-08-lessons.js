@@ -48,7 +48,7 @@ Feynman.add('1-08', 'lessons', [
     "body": "<p>A runner completes a lap and returns to the starting line. What are displacement and distance traveled?</p>",
     "heading": "Concept check 1",
     "kind": "check",
-    "answer": "<p>Displacement is final position minus initial position, so it is zero. Distance adds the lengths of all the segments, giving one lap. On a <span class=\"fl-inline\">400\\,\\mathrm m</span> track the runner travels <span class=\"fl-inline\">400\\,\\mathrm m</span> even though the average velocity for the lap is zero.</p>"
+    "answer": "<p>Displacement compares the endpoints. Distance adds the lengths of all the segments. On a <span class=\"fl-inline\">400\\,\\mathrm m</span> track a completed lap gives</p><span class=\"fl-display\">\\Delta\\mathbf r=\\mathbf r_f-\\mathbf r_i=\\mathbf0,\\qquad s=400\\,\\mathrm m.</span><p>If the lap takes <span class=\"fl-inline\">80\\,\\mathrm s</span>, the average speed is <span class=\"fl-inline\">400/80=5\\,\\mathrm{m/s}</span>. The average velocity is zero because the displacement vanishes.</p>"
    },
    {
     "body": "<p>Can the car table prove the car was stationary throughout minute 4-5 because its position changed by only <i>100 ft</i>?</p>",
