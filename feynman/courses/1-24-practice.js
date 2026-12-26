@@ -75,7 +75,7 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-07",
    "page": 6,
-   "prompt": "<p>Why can energy determine only speed magnitude at an intermediate position?</p>",
+   "prompt": "<p>For an ideal mass–spring oscillator of known mass, stiffness and amplitude, why does energy at an intermediate position determine only the speed?</p>",
    "choices": [
     "Spring stiffness is unknown.",
     "Energy changes sign each half-cycle.",
@@ -123,12 +123,12 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-11",
    "page": 7,
-   "prompt": "<p>Which characteristic equation follows from <i>x=e<sup>rt</sup></i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\ddot x+2\\beta\\dot x+\\omega_0^2x=0</span>, which characteristic equation follows from <span class=\"fl-inline\">x=e^{rt}</span>?</p>",
    "choices": [
-    "<i>r<sup>2</sup>+2β r+ω<sub>0</sub><sup>2</sup>=0</i>",
-    "<i>r+2β+ω<sub>0</sub>=0</i>",
-    "<i>r<sup>2</sup>-2β r-ω<sub>0</sub><sup>2</sup>=0</i>",
-    "<i>r<sup>2</sup>+ω<sub>0</sub>r+2β=0</i>"
+    "<span class=\"fl-inline\">r^2+2\\beta r+\\omega_0^2=0</span>",
+    "<span class=\"fl-inline\">r+2\\beta+\\omega_0=0</span>",
+    "<span class=\"fl-inline\">r^2-2\\beta r-\\omega_0^2=0</span>",
+    "<span class=\"fl-inline\">r^2+\\omega_0r+2\\beta=0</span>"
    ],
    "section": "2"
   },
@@ -159,12 +159,12 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-14",
    "page": 7,
-   "prompt": "<p>What is the underdamped angular frequency?</p>",
+   "prompt": "<p>For the underdamped equation <span class=\"fl-inline\">\\ddot x+2\\beta\\dot x+\\omega_0^2x=0</span>, what is the angular frequency of the free oscillation?</p>",
    "choices": [
-    "<i>√(ω<sub>0</sub><sup>2</sup>+β<sup>2</sup>)</i>",
-    "<i>ω<sub>0</sub>+β</i>",
-    "<i>ω<sub>0</sub>-β</i>",
-    "<i>√(ω<sub>0</sub><sup>2</sup>-β<sup>2</sup>)</i>"
+    "<span class=\"fl-inline\">\\sqrt{\\omega_0^2+\\beta^2}</span>",
+    "<span class=\"fl-inline\">\\omega_0+\\beta</span>",
+    "<span class=\"fl-inline\">\\omega_0-\\beta</span>",
+    "<span class=\"fl-inline\">\\sqrt{\\omega_0^2-\\beta^2}</span>"
    ],
    "section": "2"
   },
@@ -315,12 +315,12 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-27",
    "page": 10,
-   "prompt": "<p>For a series RLC circuit, the decay parameter is</p>",
+   "prompt": "<p>In an underdamped series RLC circuit, what is the free amplitude decay rate <span class=\"fl-inline\">\\alpha</span>?</p>",
    "choices": [
-    "<i>α=R/(2L)</i>.",
-    "<i>α=L/(2R)</i>.",
-    "<i>α=1/(2RC)</i>.",
-    "<i>α=R/L</i>."
+    "<span class=\"fl-inline\">\\alpha=R/(2L)</span>",
+    "<span class=\"fl-inline\">\\alpha=L/(2R)</span>",
+    "<span class=\"fl-inline\">\\alpha=1/(2RC)</span>",
+    "<span class=\"fl-inline\">\\alpha=R/L</span>"
    ],
    "section": "3"
   },
@@ -411,11 +411,11 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-35",
    "page": 12,
-   "prompt": "<p>An initially uncharged capacitor subjected to a finite voltage step has</p>",
+   "prompt": "<p>An initially uncharged capacitor is connected to a finite voltage step through a positive series resistance. What happens at switching?</p>",
    "choices": [
     "an infinite final voltage.",
     "an immediate voltage equal to the source.",
-    "<i>v<sub>C</sub>(0<sup>+</sup>)=0</i>.",
+    "<span class=\"fl-inline\">v_C(0^+)=0</span>.",
     "a negative time constant."
    ],
    "section": "3"
@@ -475,7 +475,7 @@ Feynman.add('1-24', 'practice', {
    "choices": [
     "Divide capacitor voltage by capacitance.",
     "Differentiate source voltage only.",
-    "Use <i>i=v<sub>R</sub>/R</i> with calibrated polarity and resistance.",
+    "Use <span class=\"fl-inline\">i=v_R/R</span> with calibrated resistance and polarity.",
     "Multiply inductor voltage by <i>L</i>."
    ],
    "section": "3"
@@ -495,7 +495,7 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-42",
    "page": 13,
-   "prompt": "<p>After one RC charging time constant from zero, capacitor voltage reaches</p>",
+   "prompt": "<p>After one time constant in a series RC charging circuit starting from zero capacitor voltage, what fraction of the final voltage has been reached?</p>",
    "choices": [
     "<i>36.8%</i> of its final value.",
     "<i>50.0%</i>.",

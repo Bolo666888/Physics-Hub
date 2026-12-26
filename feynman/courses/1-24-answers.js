@@ -62,11 +62,11 @@ Feynman.add('1-24', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Squaring erases velocity direction.</p><p>Phase or a second nearby observation supplies the missing sign.</p>",
+  "why": "<p>Subtract the spring energy from the conserved total to obtain the kinetic energy. For amplitude <span class=\"fl-inline\">A</span> at any interior point <span class=\"fl-inline\">|x|&lt;A</span>,</p><span class=\"fl-display\">\\tfrac12mv^2=\\tfrac12k(A^2-x^2),</span><span class=\"fl-display\">v=\\pm\\sqrt{\\frac km(A^2-x^2)}.</span><p>The mass passes this point going in both directions each cycle. Its phase or a nearby position measurement identifies which velocity sign applies.</p>",
   "other": {
-   "A": "<p>Known <i>m,k,A,x</i> can determine the speed magnitude.</p>",
+   "A": "<p>The known values <span class=\"fl-inline\">m,k,A,x</span> give the kinetic energy by subtraction. Even exact values leave two possible signs for the velocity.</p>",
    "B": "<p>Energy is nonnegative and constant in the ideal model.</p>",
-   "C": "<p>Signed displacement is retained in the state.</p>"
+   "C": "<p>Displacement is signed. The mass can cross the same positive displacement once going outward and once returning.</p>"
   }
  },
  "MCQ-08": {
@@ -102,11 +102,11 @@ Feynman.add('1-24', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Substitution produces <i>r<sup>2</sup>+(c/m)r+k/m=0=r<sup>2</sup>+2β r+ω<sub>0</sub><sup>2</sup></i>.</p><p>Root real parts must be nonpositive for positive damping.</p>",
+  "why": "<p>For a trial motion <span class=\"fl-inline\">x=e^{rt}</span>, the first derivative is <span class=\"fl-inline\">rx</span> and the second is <span class=\"fl-inline\">r^2x</span>. Substitute into the normalized damped oscillator equation.</p><span class=\"fl-display\">(r^2+2\\beta r+\\omega_0^2)e^{rt}=0.</span><p>The exponential never vanishes, so its coefficient must be zero. Each term in that coefficient has units of inverse time squared.</p>",
   "other": {
    "B": "<p>A second-order equation requires a quadratic characteristic equation.</p>",
    "C": "<p>Its signs imply growth rather than passive decay.</p>",
-   "D": "<p>It places quantities in dimensionally wrong coefficients.</p>"
+   "D": "<p>The term <span class=\"fl-inline\">2\\beta</span> has units of inverse time, so it cannot be added directly to <span class=\"fl-inline\">r^2</span>. The derivative contributes the missing factor <span class=\"fl-inline\">r</span>.</p>"
   }
  },
  "MCQ-12": {
@@ -132,11 +132,11 @@ Feynman.add('1-24', 'answers', {
  "MCQ-14": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Imaginary root magnitude is <i>√(ω<sub>0</sub><sup>2</sup>-β<sup>2</sup>)</i>.</p><p>For weak damping it lies just below <i>ω<sub>0</sub></i>.</p>",
+  "why": "<p>Complete the square in the characteristic equation. For <span class=\"fl-inline\">0&lt;\\beta&lt;\\omega_0</span> the right side is negative.</p><span class=\"fl-display\">(r+\\beta)^2=-(\\omega_0^2-\\beta^2),</span><span class=\"fl-display\">r=-\\beta\\pm i\\sqrt{\\omega_0^2-\\beta^2}.</span><p>The positive magnitude of the imaginary part is the oscillation frequency <span class=\"fl-inline\">\\omega_d</span>. It tends to <span class=\"fl-inline\">\\omega_0</span> for negligible damping and to zero at critical damping.</p>",
   "other": {
    "A": "<p>Damping lowers rather than raises the ring frequency.</p>",
-   "B": "<p>Frequencies do not add this way.</p>",
-   "C": "<p>Linear subtraction is not the root formula.</p>"
+   "B": "<p>At critical damping this expression tends to <span class=\"fl-inline\">2\\omega_0</span>, even though the oscillatory part must disappear.</p>",
+   "C": "<p>For <span class=\"fl-inline\">\\beta=0.6\\omega_0</span> the imaginary root magnitude is <span class=\"fl-inline\">0.8\\omega_0</span>. Linear subtraction would give only <span class=\"fl-inline\">0.4\\omega_0</span>.</p>"
   }
  },
  "MCQ-15": {
@@ -192,10 +192,10 @@ Feynman.add('1-24', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The exponential factor supplies an amplitude bound.</p><p>Peak fitting should use the full waveform or true extrema.</p>",
+  "why": "<p>Write the free motion as <span class=\"fl-inline\">x=Ae^{-\\beta t}\\cos(\\omega_dt+\\phi)</span> with <span class=\"fl-inline\">A&gt;0</span>. Since the absolute cosine never exceeds one,</p><span class=\"fl-display\">|x(t)|\\le Ae^{-\\beta t}.</span><p>A displacement extremum requires <span class=\"fl-inline\">\\dot x=0</span>, giving <span class=\"fl-inline\">\\tan(\\omega_dt+\\phi)=-\\beta/\\omega_d</span>. The extrema therefore occur slightly away from the times when the cosine itself is at an extreme.</p>",
   "other": {
    "A": "<p>The waveform oscillates between the two bounds.</p>",
-   "B": "<p>Energy decays twice as fast in exponent under weak damping.</p>",
+   "B": "<p>After one damped period <span class=\"fl-inline\">T_d</span> both displacement and velocity acquire the factor <span class=\"fl-inline\">e^{-\\beta T_d}</span>. The quadratic mechanical energy acquires its square.</p>",
    "C": "<p>Phase and coefficient mixture affect peak timing.</p>"
   }
  },
@@ -262,10 +262,10 @@ Feynman.add('1-24', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Normalizing by <i>L</i> gives the first-derivative coefficient <i>R/L=2α</i>.</p><p>The underdamped envelope is <i>e<sup>−α t</sup></i>.</p>",
+  "why": "<p>For charge <span class=\"fl-inline\">q</span> the source-free series loop gives <span class=\"fl-inline\">L\\ddot q+R\\dot q+q/C=0</span>. Divide by <span class=\"fl-inline\">L</span> and compare with the standard equation <span class=\"fl-inline\">\\ddot q+2\\alpha\\dot q+\\omega_0^2q=0</span>.</p><span class=\"fl-display\">2\\alpha=\\frac RL,\\qquad \\alpha=\\frac R{2L}.</span><p>In the underdamped case the amplitude falls as <span class=\"fl-inline\">e^{-\\alpha t}</span>. The time constant is <span class=\"fl-inline\">2L/R</span>.</p>",
   "other": {
    "B": "<p>It has time units rather than inverse time.</p>",
-   "C": "<p>This belongs to neither the series RLC root coefficient nor its dimensions generally.</p>",
+   "C": "<p>This has the right units and applies to the voltage in a parallel RLC circuit. The series charge equation instead pairs the resistance with the inductance.</p>",
    "D": "<p>It is twice the amplitude decay rate.</p>"
   }
  },
@@ -342,10 +342,10 @@ Feynman.add('1-24', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Continuity preserves the pre-step zero capacitor voltage.</p><p>Other element voltages initially satisfy the source loop.</p>",
+  "why": "<p>The capacitor current satisfies <span class=\"fl-inline\">i=C\\,dv_C/dt</span>. Integrate across a shrinking interval around the switching time.</p><span class=\"fl-display\">v_C(0^+)-v_C(0^-)=\\frac1C\\int_{0^-}^{0^+} i(t)\\,dt=0.</span><p>A finite series resistance keeps the current bounded during a finite voltage step. The initially uncharged capacitor therefore starts at zero voltage. The resistor initially takes the full source step.</p>",
   "other": {
    "A": "<p>Finite source and passive elements give a finite voltage.</p>",
-   "B": "<p>An instantaneous capacitor jump would require impulsive current.</p>",
+   "B": "<p>An instantaneous voltage jump would require a finite amount of charge in zero time. The resistor limits the initial current to <span class=\"fl-inline\">V_s/R</span>.</p>",
    "D": "<p>Positive components yield positive time scales.</p>"
   }
  },
@@ -392,11 +392,11 @@ Feynman.add('1-24', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Ohm's law converts measured sense-resistor voltage to current.</p><p>Polarity fixes the current sign.</p>",
+  "why": "<p>A calibrated resistor inserted in series carries the same current as the branch. Define positive current as entering the terminal marked positive for the measured voltage. Then</p><span class=\"fl-display\">i(t)=\\frac{v_R(t)}R.</span><p>A measured <span class=\"fl-inline\">-20\\,\\mathrm{mV}</span> across <span class=\"fl-inline\">0.50\\,\\Omega</span> means <span class=\"fl-inline\">-40\\,\\mathrm{mA}</span> with this convention. Reversing the voltage leads reverses the reported sign.</p>",
   "other": {
    "A": "<p>Capacitor voltage divided by capacitance has wrong dimensions for current.</p>",
    "B": "<p>Source derivative does not isolate branch current.</p>",
-   "D": "<p>Inductor voltage divided by <i>L</i>, not multiplied, gives <i>di/dt</i>, not current directly.</p>"
+   "D": "<p>Dividing an ideal inductor's voltage by <span class=\"fl-inline\">L</span> gives the current's time derivative. Finding the current then requires integration and an initial value.</p>"
   }
  },
  "MCQ-41": {
@@ -412,10 +412,10 @@ Feynman.add('1-24', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 12,
-  "why": "<p><i>1-e<sup>−1</sup>=0.632</i>.</p><p>After five time constants the remaining error is about <i>0.674%</i>.</p>",
+  "why": "<p>The voltage still missing from the final value decays exponentially. For initially zero capacitor voltage and a constant step <span class=\"fl-inline\">V_s</span>,</p><span class=\"fl-display\">\\frac{v_C(t)}{V_s}=1-e^{-t/(RC)}.</span><p>At <span class=\"fl-inline\">t=RC</span> the fraction is <span class=\"fl-inline\">1-e^{-1}\\simeq0.632</span>, or <span class=\"fl-inline\">63.2\\%</span>. At <span class=\"fl-inline\">5RC</span> only <span class=\"fl-inline\">e^{-5}\\simeq0.674\\%</span> of the final voltage remains to be added.</p>",
   "other": {
    "A": "<p>This is the fraction still missing or remaining during discharge.</p>",
-   "B": "<p>Half charge occurs at <i>t=τln2</i>, not at one <i>τ</i>.</p>",
+   "B": "<p>Setting the fraction to <span class=\"fl-inline\">1/2</span> gives <span class=\"fl-inline\">t=RC\\ln2\\simeq0.693RC</span>, earlier than one full time constant.</p>",
    "C": "<p>Exponential approach reaches the ideal final value only asymptotically.</p>"
   }
  },
