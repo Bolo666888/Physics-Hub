@@ -310,7 +310,7 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>Set a component to a limiting open or short value and verify the quadratic reduces correctly. Substitute the selected root back into the recurrence. For a passive ladder the real part of input impedance cannot be negative. Compare a long finite ladder terminated in the fixed-point impedance; its input should become nearly independent of length.</p>",
+    "body": "<p>Substitute a proposed input back into the original series-parallel recurrence. For example, when the shunt is shorted, the only input impedance is <span class=\"fl-inline\">Z_1</span>. The quadratic alone would also produce a zero root, which can make the original denominator vanish.</p><p>For positive resistance values, iterate the recurrence from an open end and from a shorted end and compare their approach to the passive solution. Terminating the ideal finite chain in its exact fixed-point impedance makes the input independent of the number of complete cells at that frequency.</p>",
     "heading": "Independent checks"
    },
    {
@@ -363,7 +363,7 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For the series resistor and shunt capacitor low-pass circuit, form a complex voltage divider using capacitor impedance. Simplification gives a dimensionless ratio. Its magnitude follows from multiplying numerator and denominator by the complex conjugate. At the half-power angular frequency, magnitude is the reciprocal of square root of two and phase is minus one eighth of a cycle.</p>",
+    "body": "<p>Put the output across the capacitor of a series <span class=\"fl-inline\">RC</span> circuit. For an ideal voltage source and negligible load current the voltage divider gives</p><span class=\"fl-display\">H=\\frac{1/(i\\omega C)}{R+1/(i\\omega C)}=\\frac1{1+i\\omega RC}.</span><p>With <span class=\"fl-inline\">x=\\omega RC</span>, multiply numerator and denominator by <span class=\"fl-inline\">1-ix</span>. The result <span class=\"fl-inline\">H=(1-ix)/(1+x^2)</span> has phase <span class=\"fl-inline\">-\\arctan x</span> and magnitude <span class=\"fl-inline\">1/\\sqrt{1+x^2}</span>. At <span class=\"fl-inline\">x=1</span>, <span class=\"fl-inline\">H=(1-i)/2</span>, so the output magnitude is <span class=\"fl-inline\">1/\\sqrt2</span> of its low-frequency value and the phase lag is <span class=\"fl-inline\">45^\\circ</span>.</p><p>A finite resistance <span class=\"fl-inline\">R_L</span> connected across the capacitor takes current from the same node. The total shunt admittance is <span class=\"fl-inline\">1/R_L+i\\omega C</span>. Its loaded transfer function can be written</p><span class=\"fl-display\">H_L=\\frac{1}{1+R/R_L+i\\omega RC}</span><span class=\"fl-display\">=\\frac{R_L}{R+R_L}\\frac{1}{1+i\\omega(R\\parallel R_L)C}.</span><p>The first factor sets the passband gain. The pole depends on the resistance seen by the capacitor with the input source set to zero.</p>",
     "heading": "Derivation"
    },
    {
@@ -397,6 +397,12 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The passband output is 1.0 V rms. At <span class=\"fl-inline\">\\omega\\tau=1</span> the denominator <span class=\"fl-inline\">1+i</span> has magnitude <span class=\"fl-inline\">\\sqrt2</span> and angle <span class=\"fl-inline\">45^\\circ</span>. Division gives <span class=\"fl-inline\">0.707\\,\\mathrm V</span> rms at <span class=\"fl-inline\">-45^\\circ</span>. Using the input voltage as the passband output would miss the resistive divider.</p>"
+   },
+   {
+    "heading": "Self-check · Two buffered low-pass stages",
+    "kind": "check",
+    "body": "<p>Two identical unloaded <span class=\"fl-inline\">RC</span> stages are separated by an ideal voltage buffer with unity gain. Each has corner frequency <span class=\"fl-inline\">f_c</span>. At what fraction of <span class=\"fl-inline\">f_c</span> does the complete filter first fall to <span class=\"fl-inline\">1/\\sqrt2</span> of its zero-frequency magnitude?</p>",
+    "answer": "<p>The buffer prevents the second stage from loading the first. The complex gains multiply. Put <span class=\"fl-inline\">x=f/f_c</span>.</p><span class=\"fl-display\">|H_{\\rm pair}|=\\frac1{1+x^2}=\\frac1{\\sqrt2}</span><span class=\"fl-display\">x=\\sqrt{\\sqrt2-1}\\approx0.644</span><p>At the original single-stage corner the combined magnitude is already <span class=\"fl-inline\">1/2</span>, and the phase lag is <span class=\"fl-inline\">90^\\circ</span>. Directly connecting the stages without a buffer would change the voltage divider.</p>"
    }
   ]
  },
@@ -413,7 +419,7 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Changing flux links both windings, so each voltage depends on both phasor currents. Dot orientation fixes the sign of mutual terms. In an ideal transformer, voltage ratio follows turns ratio and current ratio follows its reciprocal so instantaneous power is conserved. Eliminating secondary variables reflects the load to the primary multiplied by the square of the turns ratio.</p>",
+    "body": "<p>For a pair of coupled inductors, choose the two currents into the dotted terminals and measure voltages from dot to undotted end. In addition to the first winding relation above, the second obeys</p><span class=\"fl-display\">\\widetilde V_2=i\\omega M\\widetilde I_1+i\\omega L_2\\widetilde I_2.</span><p>The common sign of the cross terms is tied to these references. For the ideal transformer limit, assume negligible magnetizing current and no loss or leakage. Let <span class=\"fl-inline\">n=N_1/N_2</span> and take the secondary <b>load</b> current <span class=\"fl-inline\">\\widetilde I_L</span> out of the dot, so <span class=\"fl-inline\">\\widetilde I_L=-\\widetilde I_2</span>. The voltage ratio and ampere-turn balance give</p><span class=\"fl-display\">\\widetilde V_1=n\\widetilde V_2,\\qquad \\widetilde I_1=\\widetilde I_L/n.</span><p>Divide the equations to get <span class=\"fl-inline\">\\widetilde V_1/\\widetilde I_1=n^2Z_L</span>. Multiply the voltage by the conjugate current instead to verify <span class=\"fl-inline\">\\widetilde V_1\\widetilde I_1^*=\\widetilde V_2\\widetilde I_L^*</span>. The ideal transformer changes impedance without changing complex power.</p>",
     "heading": "Derivation"
    },
    {
@@ -447,6 +453,12 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>At a fixed frequency the same voltage and current ratios apply to phasors with consistent terminal references. Multiplying the entire impedance by 25 gives <span class=\"fl-inline\">(200+150i)\\,\\Omega</span>. Its argument is unchanged because the multiplier is real and positive. Additional reactive compensation would be needed to present a purely real input.</p>"
+   },
+   {
+    "heading": "Self-check · Does perfect coupling guarantee the ideal input current?",
+    "kind": "check",
+    "body": "<p>A transformer with <span class=\"fl-inline\">n=5</span> has an <span class=\"fl-inline\">8\\,\\Omega</span> secondary load. Model its primary by the reflected load in parallel with a lossless magnetizing reactance <span class=\"fl-inline\">i\\,200\\,\\Omega</span>. At <span class=\"fl-inline\">10\\,\\mathrm V</span> rms on the primary, what current flows even if the windings have no leakage? What happens when the load is disconnected?</p>",
+    "answer": "<p>The reflected load is <span class=\"fl-inline\">200\\,\\Omega</span>. With voltage taken as real, the resistive current and magnetizing current add as phasors.</p><span class=\"fl-display\">\\widetilde I_1=\\frac{10}{200}+\\frac{10}{200i}=(0.050-0.050i)\\,\\mathrm A</span><p>Its magnitude is <span class=\"fl-inline\">70.7\\,\\mathrm{mA}</span> and the input real power is still <span class=\"fl-inline\">0.50\\,\\mathrm W</span>. Disconnecting the secondary leaves <span class=\"fl-inline\">-0.050i\\,\\mathrm A</span> of magnetizing current. Neglecting that branch is an additional approximation even for perfect magnetic coupling.</p>"
    }
   ]
  },
