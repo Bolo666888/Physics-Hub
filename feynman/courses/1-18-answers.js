@@ -92,11 +92,11 @@ Feynman.add('1-18', 'answers', {
  "MCQ-10": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Rigidity and fixed-axis rotation give one orientation angle, so every point shares the same <i>ω=dθ/dt</i>.</p><p><b>Reasoning checkpoint:</b> Shared angular quantities do not imply shared linear quantities.</p>",
+  "why": "<p>Draw a line from the axis through each mark. The angle between those lines stays fixed as the disk turns. Differentiate their constant angular separation.</p><span class=\"fl-display\">\\frac{d}{dt}(\\theta_2-\\theta_1)=0,\\qquad \\omega_2=\\omega_1.</span><p>Each linear distance or speed also carries a factor of radius, so those quantities differ.</p>",
   "other": {
-   "B": "<p>Tangential speed is <i>r|ω|</i>, so it grows with radius.</p>",
-   "C": "<p>Inward acceleration <i>rω<sup>2</sup></i> varies with radius.</p>",
-   "D": "<p>Arc length <i>rΔθ</i> varies with radius even for a common angular displacement.</p>"
+   "B": "<p>The outer mark travels twice as far in the same time, so it has twice the tangential speed.</p>",
+   "C": "<p>Both have the same angular speed but <span class=\"fl-inline\">a_{\\rm in}=r\\omega^2</span> doubles at twice the radius.</p>",
+   "D": "<p>The radii give circumferences <span class=\"fl-inline\">2\\pi r</span> and <span class=\"fl-inline\">4\\pi r</span>.</p>"
   }
  },
  "MCQ-11": {
@@ -112,11 +112,11 @@ Feynman.add('1-18', 'answers', {
  "MCQ-12": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The inward component <i>rω<sup>2</sup></i> bends the velocity even when its magnitude is constant.</p><p><b>Reasoning checkpoint:</b> Constant speed removes tangential acceleration, not normal acceleration.</p>",
+  "why": "<p>Write the position in the disk plane and differentiate it twice at constant angular rate.</p><span class=\"fl-display\">\\mathbf r(t)=r(\\cos\\omega t,\\sin\\omega t)</span><span class=\"fl-display\">\\mathbf a(t)=-\\omega^2\\mathbf r(t).</span><p>The minus sign selects the inward direction. Reversing the sense of rotation preserves the acceleration at each given point.</p>",
   "other": {
-   "A": "<p>Tangential acceleration is <i>rα</i> and vanishes when angular speed is constant.</p>",
-   "B": "<p>Velocity direction still changes, so acceleration cannot vanish for circular motion away from the axis.</p>",
-   "D": "<p><i>rω</i> has speed units and an outward \"kinematic acceleration\" is not the inertial-frame result.</p>"
+   "A": "<p>A tangential acceleration would change the speed. The point covers equal arc lengths in equal times.</p>",
+   "B": "<p>Velocity changes as the tangent turns. Its derivative can be nonzero even if its magnitude is constant.</p>",
+   "D": "<p>An outward centrifugal term belongs in an equation written on the turning disk. In the inertial frame the path curves toward the axis.</p>"
   }
  },
  "MCQ-13": {
@@ -132,31 +132,31 @@ Feynman.add('1-18', 'answers', {
  "MCQ-14": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Substitution into <i>dW=F<sub>x</sub>dx+F<sub>y</sub>dy</i> gives <i>τ=xF<sub>y</sub>-yF<sub>x</sub></i>.</p><p><b>Reasoning checkpoint:</b> Torque selects perpendicular force and carries a signed sense of rotation.</p>",
+  "why": "<p>In a small positive rotation the application point moves by <span class=\"fl-inline\">(-y\\,d\\theta,x\\,d\\theta)</span>. Calculate the work.</p><span class=\"fl-display\">dW=F_x(-y\\,d\\theta)+F_y(x\\,d\\theta)</span><span class=\"fl-display\">=(xF_y-yF_x)\\,d\\theta</span><p>Comparing with <span class=\"fl-inline\">dW=\\tau\\,d\\theta</span> gives the signed torque. The units are force times distance.</p>",
   "other": {
-   "A": "<p><i>xF<sub>x</sub>+yF<sub>y</sub></i> is a dot-product form connected to radial work, not planar torque.</p>",
-   "B": "<p>Torque magnitude uses <i>rFsinφ</i>, not the radial cosine component.</p>",
-   "D": "<p>The sign between cross terms must be negative; addition fails the orientation rule.</p>"
+   "A": "<p>This dot product is largest for a radial outward force, whose line of action actually passes through the pivot.</p>",
+   "B": "<p>Try an upward force at positive <span class=\"fl-inline\">x</span>. This sign would call its counterclockwise torque negative.</p>",
+   "D": "<p>At positive <span class=\"fl-inline\">y</span>, a rightward force gives a clockwise torque. Its contribution needs a minus sign.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 6,
-  "why": "<p>A radial force's line of action passes through the axis, so its perpendicular lever arm is zero.</p><p><b>Reasoning checkpoint:</b> Extend the force's line of action and inspect its shortest distance to the axis.</p>",
+  "why": "<p>Draw the line through the point along the force. It passes through the axis, so the perpendicular distance is zero. Equivalently the angle between the outward radius and the force is <span class=\"fl-inline\">\\pi</span>.</p><span class=\"fl-display\">|\\tau|=rF\\sin\\pi=0</span><p>The same force can still supply the inward acceleration needed for a circular path.</p>",
   "other": {
-   "B": "<p><i>rF</i> is attained only when force is perpendicular to radius.</p>",
-   "C": "<p>Torque does not scale as force divided by distance.</p>",
-   "D": "<p>Radial alignment produces the minimum magnitude, not the maximum.</p>"
+   "B": "<p>The positive maximum requires a force tangent to the circle in the positive direction of rotation.</p>",
+   "C": "<p>Pointing inward specifies a radial direction. A negative maximum would require a clockwise tangential push.</p>",
+   "D": "<p>No component of a radial force acts along the tangent. A half-maximum torque needs a tangential component <span class=\"fl-inline\">F/2</span>.</p>"
   }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The lever arm is precisely the perpendicular distance from axis to line of action, giving <i>|τ|=Fℓ</i>.</p><p><b>Reasoning checkpoint:</b> Lever arm is geometric and axis-dependent.</p>",
+  "why": "<p>Extend the line in both directions if necessary. The right triangle with hypotenuse <span class=\"fl-inline\">r</span> and angle <span class=\"fl-inline\">\\phi</span> between the force and radius gives</p><span class=\"fl-display\">\\ell=r\\sin\\phi,\\qquad 0\\le\\phi\\le\\pi.</span><p>Sliding the application point along that same line changes <span class=\"fl-inline\">r</span> and the angle but preserves their product <span class=\"fl-inline\">r\\sin\\phi</span>.</p>",
   "other": {
-   "A": "<p>The full radius is not generally perpendicular to the force line; only its perpendicular projection matters.</p>",
-   "B": "<p>A force component is not a distance and cannot be a lever arm.</p>",
-   "C": "<p>Arc length concerns motion, not geometry of a force's line of action.</p>"
+   "A": "<p>This radius equals the lever arm only for a force perpendicular to it. A radial force can act far from the pivot with zero lever arm.</p>",
+   "B": "<p>The parallel projection would give <span class=\"fl-inline\">r|\\cos\\phi|</span>, largest for a force through the pivot.</p>",
+   "C": "<p>The traveled arc depends on how far the body turns. A stationary wrench already has a lever arm.</p>"
   }
  },
  "MCQ-17": {
@@ -172,11 +172,11 @@ Feynman.add('1-18', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Zero net force prevents translational acceleration and zero net torque prevents angular-momentum change.</p><p><b>Reasoning checkpoint:</b> Extended bodies have independent translational and rotational balances.</p>",
+  "why": "<p>For the center of mass to stay at rest, both Cartesian force sums must vanish. Rotation also has to stay absent.</p><span class=\"fl-display\">\\sum F_x=0,\\qquad\\sum F_y=0,\\qquad\\sum\\tau_O=0.</span><p>Once the resultant force vanishes, the total torque has the same value about every origin. A single moment balance therefore suffices.</p>",
   "other": {
-   "B": "<p>A force couple has zero net force but can start rotation.</p>",
-   "C": "<p>Equal opposing torques can coexist with a nonzero net force and translational acceleration.</p>",
-   "D": "<p>Static equilibrium requires zero velocity, not merely constant nonzero angular velocity.</p>"
+   "B": "<p>A couple has no net force and can still start a rotation.</p>",
+   "C": "<p>A single force through <span class=\"fl-inline\">O</span> gives zero moment there and still accelerates the center of mass.</p>",
+   "D": "<p>A vertical resultant through <span class=\"fl-inline\">O</span> would satisfy both proposed tests and move the body vertically.</p>"
   }
  },
  "MCQ-19": {
@@ -194,9 +194,9 @@ Feynman.add('1-18', 'answers', {
   "page": 8,
   "why": "<p>Shift the origin by <span class=\"fl-inline\">\\mathbf d</span>. Each force then has moment arm <span class=\"fl-inline\">\\mathbf r_i-\\mathbf d</span>, so the summed torque changes by</p><span class=\"fl-display\">\\boldsymbol\\tau'-\\boldsymbol\\tau=-\\mathbf d\\times\\sum_i\\mathbf F_i.</span><p>The given zero resultant makes this correction vanish. A force couple shows that the common torque can still be nonzero.</p>",
   "other": {
-   "B": "<p>Origin independence does not imply the common torque value is zero.</p>",
-   "C": "<p>No universal doubling follows from an origin shift.</p>",
-   "D": "<p>Torque remains well defined about every specified origin.</p>"
+   "B": "<p>Equal and opposite forces on separate parallel lines produce the same nonzero couple about either origin.</p>",
+   "C": "<p>The correction uses the vector sum of the forces. Adding magnitudes discards the cancellation between opposing forces.</p>",
+   "D": "<p>Individual moments may change signs. Their sum changes by a term proportional to the net force, which here vanishes.</p>"
   }
  },
  "MCQ-21": {

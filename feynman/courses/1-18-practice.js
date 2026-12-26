@@ -111,12 +111,12 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>Which quantity is the same for every point of a rigid body rotating about a fixed axis?</p>",
+   "prompt": "<p>Two marks on a rigid disk lie at distances <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">2r</span> from its fixed axis, with <span class=\"fl-inline\">r&gt;0</span>. While it spins at nonzero speed, which quantity must be the same for the marks?</p>",
    "choices": [
     "Angular velocity",
     "Tangential speed",
     "Centripetal acceleration",
-    "Arc length traveled"
+    "Arc length traveled in one turn"
    ],
    "section": "2"
   },
@@ -135,12 +135,12 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>For constant angular speed, which acceleration component remains nonzero for a point away from the axis?</p>",
+   "prompt": "<p>A mark on a disk moves at constant nonzero angular speed <span class=\"fl-inline\">|\\omega|</span> a distance <span class=\"fl-inline\">r&gt;0</span> from a fixed axis. What acceleration does an inertial observer measure?</p>",
    "choices": [
-    "Tangential acceleration only",
-    "Neither component",
-    "Inward acceleration <i>rω<sup>2</sup></i>",
-    "Outward kinematic acceleration <i>rω</i>"
+    "Tangential with magnitude <span class=\"fl-inline\">r\\omega^2</span>",
+    "Zero because the speed is constant",
+    "Inward with magnitude <span class=\"fl-inline\">r\\omega^2</span>",
+    "Outward with magnitude <span class=\"fl-inline\">r\\omega^2</span>"
    ],
    "section": "2"
   },
@@ -159,36 +159,36 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Which expression is planar torque about the origin?</p>",
+   "prompt": "<p>A force <span class=\"fl-inline\">(F_x,F_y)</span> acts at <span class=\"fl-inline\">(x,y)</span> in the plane. Which expression gives its signed torque about the origin, taking counterclockwise as positive?</p>",
    "choices": [
-    "<i>xF<sub>x</sub>+yF<sub>y</sub></i>",
-    "<i>rFcosφ</i>",
-    "<i>xF<sub>y</sub>-yF<sub>x</sub></i>",
-    "<i>xF<sub>y</sub>+yF<sub>x</sub></i>"
+    "<span class=\"fl-inline\">xF_x+yF_y</span>",
+    "<span class=\"fl-inline\">yF_x-xF_y</span>",
+    "<span class=\"fl-inline\">xF_y-yF_x</span>",
+    "<span class=\"fl-inline\">xF_y+yF_x</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>A force points directly toward the rotation axis. Its torque about that axis is</p>",
+   "prompt": "<p>A force of magnitude <span class=\"fl-inline\">F</span> points radially inward from a point at radius <span class=\"fl-inline\">r&gt;0</span>. What is its signed torque about the rotation axis?</p>",
    "choices": [
-    "zero.",
-    "<i>rF</i>.",
-    "<i>F/r</i>.",
-    "maximum and positive."
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">+rF</span>",
+    "<span class=\"fl-inline\">-rF</span>",
+    "<span class=\"fl-inline\">-rF/2</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>The lever arm of a force is</p>",
+   "prompt": "<p>In a planar torque calculation with a nonzero force, how do you construct the lever arm <span class=\"fl-inline\">\\ell</span> in <span class=\"fl-inline\">|\\tau|=F\\ell</span>?</p>",
    "choices": [
-    "the distance from the origin to the force's application point in every direction.",
-    "the force component parallel to the radius.",
-    "the arc length swept by the body.",
-    "the perpendicular distance from the axis to the force's line of action."
+    "Measure the distance from the pivot to the application point.",
+    "Project the radius along the force.",
+    "Measure the distance the application point moves during the turn.",
+    "Drop a perpendicular from the pivot to the force's line of action."
    ],
    "section": "2"
   },
@@ -207,12 +207,12 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>Which conditions are both required for static equilibrium in a plane?</p>",
+   "prompt": "<p>A planar rigid body starts at rest in an inertial frame. Which balances must continue to hold for the body to remain at rest?</p>",
    "choices": [
-    "<i>Σ</i><b><i>F</i></b><i>=0</i> and <i>Στ=0</i>",
-    "<i>Σ</i><b><i>F</i></b><i>=0</i> only",
-    "<i>Στ=0</i> only",
-    "constant nonzero angular velocity and zero force"
+    "<span class=\"fl-inline\">\\sum\\mathbf F=\\mathbf0</span> and <span class=\"fl-inline\">\\sum\\tau_O=0</span> about one fixed point <span class=\"fl-inline\">O</span>.",
+    "Only <span class=\"fl-inline\">\\sum\\mathbf F=\\mathbf0</span>.",
+    "Only <span class=\"fl-inline\">\\sum\\tau_O=0</span> about one fixed point <span class=\"fl-inline\">O</span>.",
+    "Zero horizontal force and zero torque, with no vertical condition."
    ],
    "section": "2"
   },
@@ -231,12 +231,12 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>If the net force on a planar body is already zero, what is true about net torque calculated about different origins?</p>",
+   "prompt": "<p>The forces on a planar rigid body sum to zero. What must be true when you compare their total signed torque about two different origins?</p>",
    "choices": [
     "It is the same about all origins.",
     "It must be zero.",
-    "It doubles whenever the origin moves.",
-    "It becomes undefined."
+    "It changes by the distance between origins times the sum of the force magnitudes.",
+    "The two torques must have opposite signs for origins on opposite sides of the body."
    ],
    "section": "2"
   },
