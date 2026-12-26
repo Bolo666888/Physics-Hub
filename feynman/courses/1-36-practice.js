@@ -660,14 +660,14 @@ Feynman.add('1-36', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Visible photon and vitamin A",
-   "prompt": "<p>Use <i>λ=507 nm</i>.</p><p><b>(a) (3 points)</b> Calculate photon energy in joules.</p><p><b>(b) (3 points)</b> Convert it to electron-volts.</p><p><b>(c) (3 points)</b> Relate this scale to molecular electronic transitions and retinal isomerization.</p><p><b>(d) (3 points)</b> Explain vitamin A's connection to night vision and include a safety qualification.</p>",
+   "prompt": "<p>Use a vacuum wavelength <span class=\"fl-inline\">\\lambda=507\\,\\mathrm{nm}</span>.</p><p><b>(a) (3 points)</b> Calculate photon energy in joules.</p><p><b>(b) (3 points)</b> Convert it to electron-volts.</p><p><b>(c) (3 points)</b> Relate this scale to molecular electronic transitions and retinal isomerization.</p><p><b>(d) (3 points)</b> Explain vitamin A's connection to night vision and include a safety qualification.</p>",
    "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Sensitivity and adaptation",
-   "prompt": "<p>Each of eight photons is absorbed independently with probability <i>0.30</i>.</p><p><b>(a) (3 points)</b> Calculate the probability of no absorption.</p><p><b>(b) (3 points)</b> Calculate the probability of at least one absorption.</p><p><b>(c) (3 points)</b> Explain why absorption is not identical to conscious detection.</p><p><b>(d) (3 points)</b> Interpret an onset burst followed by a sustained lower firing rate.</p>",
+   "prompt": "<p>Each of eight incident photons has an independent probability <span class=\"fl-inline\">p=0.30</span> of being absorbed.</p><p><b>(a) (3 points)</b> Calculate the probability of no absorption.</p><p><b>(b) (3 points)</b> Calculate the probability of at least one absorption.</p><p><b>(c) (3 points)</b> Explain why absorption is not identical to conscious detection.</p><p><b>(d) (3 points)</b> Interpret an onset burst followed by a sustained lower firing rate.</p>",
    "section": "3"
   },
   {
@@ -688,14 +688,14 @@ Feynman.add('1-36', 'practice', {
    "id": "FRQ-13",
    "page": 16,
    "title": "Compound-eye optimum",
-   "prompt": "<p>Use <i>Δθ(δ)=δ/r+λ/δ</i>.</p><p><b>(a) (3 points)</b> Explain the origin and limiting behavior of both terms.</p><p><b>(b) (3 points)</b> Differentiate to derive the optimal <i>δ</i>.</p><p><b>(c) (3 points)</b> Derive the corresponding minimum angular blur.</p><p><b>(d) (3 points)</b> State what order-one constants and biological constraints the model omits.</p>",
+   "prompt": "<p>Model the angular blur of a compound eye as <span class=\"fl-inline\">\\Delta\\theta(\\delta)=\\delta/r+\\lambda/\\delta</span>, where <span class=\"fl-inline\">r</span> is the eye radius, <span class=\"fl-inline\">\\delta&gt;0</span> is the facet size and <span class=\"fl-inline\">\\lambda</span> is the wavelength.</p><p><b>(a) (3 points)</b> Explain the origin and limiting behavior of both terms.</p><p><b>(b) (3 points)</b> Differentiate to find the best facet size and verify that it is a minimum.</p><p><b>(c) (3 points)</b> Derive the minimum angular blur.</p><p><b>(d) (3 points)</b> Describe three optical or biological effects omitted from the model.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "Bee-scale calculation",
-   "prompt": "<p>Let <i>r=3.0 mm</i> and <i>λ=400 nm</i>.</p><p><b>(a) (3 points)</b> Calculate <i>δ<sub>opt</sub></i>.</p><p><b>(b) (3 points)</b> Calculate <i>Δθ<sub>min</sub></i> in radians and degrees.</p><p><b>(c) (3 points)</b> Predict changes if <i>r</i> becomes four times larger.</p><p><b>(d) (3 points)</b> Explain why actual acuity can differ from this estimate.</p>",
+   "prompt": "<p>Use <span class=\"fl-inline\">\\Delta\\theta=\\delta/r+\\lambda/\\delta</span> for an eye of radius <span class=\"fl-inline\">r=3.00\\,\\mathrm{mm}</span> at <span class=\"fl-inline\">\\lambda=400\\,\\mathrm{nm}</span>.</p><p><b>(a) (3 points)</b> Calculate the optimum facet size.</p><p><b>(b) (3 points)</b> Calculate the minimum angular blur in radians and degrees.</p><p><b>(c) (3 points)</b> Find both quantities if the eye radius is quadrupled and the facet size is reoptimized.</p><p><b>(d) (3 points)</b> Explain why actual acuity can differ from this estimate.</p>",
    "section": "4"
   },
   {
