@@ -730,7 +730,7 @@ Feynman.add('2-22', 'practice', {
    "id": "FRQ-19",
    "page": 18,
    "title": "Measurement loading",
-   "prompt": "<p>A source of open-circuit voltage <span class=\"fl-inline\">V_s</span> and high series resistance <span class=\"fl-inline\">R_s</span> drives a measuring instrument modeled by <span class=\"fl-inline\">R_p</span> in parallel with <span class=\"fl-inline\">C_p</span>.</p><p><b>(a) (3 points)</b> Write the instrument admittance.</p><p><b>(b) (3 points)</b> Find the displayed voltage as a complex fraction of <span class=\"fl-inline\">V_s</span>.</p><p><b>(c) (3 points)</b> Compare the DC and high-frequency readings.</p><p><b>(d) (3 points)</b> Add a compensated divider to the model. Derive the condition for a constant voltage ratio across the two divider arms.</p>",
+   "prompt": "<p>A source of open-circuit voltage <span class=\"fl-inline\">V_s</span> and high series resistance <span class=\"fl-inline\">R_s</span> drives a measuring instrument modeled by <span class=\"fl-inline\">R_p</span> in parallel with <span class=\"fl-inline\">C_p</span>.</p><p><b>(a) (3 points)</b> Write the instrument admittance.</p><p><b>(b) (3 points)</b> Find the displayed voltage as a complex fraction of <span class=\"fl-inline\">V_s</span>.</p><p><b>(c) (3 points)</b> Compare the DC and high-frequency readings.</p><p><b>(d) (3 points)</b> Insert an upper arm <span class=\"fl-inline\">R_1\\parallel C_1</span> in series with the instrument. Find the condition for the measured voltage to be a frequency-independent fraction of the voltage across both arms.</p>",
    "section": "8"
   },
   {
