@@ -247,6 +247,12 @@ Feynman.add('1-03', 'lessons', [
    {
     "body": "<p><b>Misconception: A star burns like a chemical flame.</b> Its long-term energy source is nuclear fusion, not oxygen-based chemical combustion.</p><p><b>Misconception: One spectral line proves an element is present.</b> Reliable identification uses several consistent features and accounts for shifts, blending, and conditions.</p><p><b>Misconception: Every element was made in the Sun.</b> The Sun inherited most heavy elements from earlier astrophysical events; it is presently dominated by hydrogen-to-helium fusion.</p>",
     "heading": "Common misconceptions"
+   },
+   {
+    "heading": "Self-check · Test a pair of shifted lines",
+    "kind": "check",
+    "body": "<p>A candidate species has laboratory lines at 500 and 600 nm. Suppose one common fractional wavelength shift applies to both. A telescope places the first line at 505 nm. Where should the second appear? Would a second line at 605 nm agree to within a tolerance of <span class=\"fl-inline\">0.2\\,\\mathrm{nm}</span>?</p>",
+    "answer": "<p>The first wavelength has been multiplied by <span class=\"fl-inline\">505/500=1.010</span>. Apply the same ratio to the second.</p><span class=\"fl-display\">\\lambda_{2,\\rm obs}=600(1.010)\\,\\mathrm{nm}=606\\,\\mathrm{nm}</span><p>Adding five nanometers to both would give different fractional shifts. The proposed 605 nm reading misses by <span class=\"fl-inline\">1\\,\\mathrm{nm}</span>, five times the stated tolerance. Check the identification, calibration and single-shift assumption.</p>"
    }
   ]
  },
@@ -261,7 +267,7 @@ Feynman.add('1-03', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Suppose a small state error doubles every two days. After ten days there are five doubling intervals, so</p><span class=\"fl-display\">\\frac{\\delta_{10}}{\\delta_0}=2^5=32</span><p>An initial uncertainty of <i>0.1</i> unit becomes <i>3.2</i> units in this toy model. Better measurements reduce <i>delta<sub>0</sub></i> and improve forecasts, but exponential growth eventually restores a horizon for detailed prediction.</p><p><b>Modern context - weather and climate:</b> Weather remains chaotic, yet forecasting and climate science have advanced enormously through satellites, data assimilation, ensembles, numerical models, and theory. Short-term weather uncertainty does not make long-term climate statistics unknowable. Climate predictions concern distributions, energy balance, and forced trends rather than the exact weather on a particular future afternoon.</p>",
+    "body": "<p>Suppose the magnitude of a small forecast error doubles every two days. How far can an initial uncertainty of <span class=\"fl-inline\">0.1</span> unit grow in ten days? Assume the doubling model holds throughout this interval.</p><p><b>Solution.</b> The relevant count is the number of doubling intervals. In ten days there are <span class=\"fl-inline\">10/2=5</span> of them.</p><span class=\"fl-display\">\\frac{\\delta_{10}}{\\delta_0}=2^5=32</span><p>The final uncertainty is <span class=\"fl-inline\">32(0.1)=3.2</span> units. A better starting measurement reduces <span class=\"fl-inline\">\\delta_0</span>. Halving it buys one more doubling interval, or two extra days, before reaching the same error threshold.</p><p><b>Modern context - weather and climate:</b> Weather remains chaotic, yet forecasting and climate science have advanced enormously through satellites, data assimilation, ensembles, numerical models, and theory. Short-term weather uncertainty does not make long-term climate statistics unknowable. Climate predictions concern distributions, energy balance, and forced trends rather than the exact weather on a particular future afternoon.</p>",
     "heading": "Worked example 8: error growth in a toy forecast",
     "kind": "example"
    },
@@ -276,7 +282,7 @@ Feynman.add('1-03', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A plate moves at <i>5.0</i> cm/year for <i>50</i> million years. The distance is</p><span class=\"fl-display\">d=(5.0\\,\\mathrm{cm/yr})(5.0\\times10^7\\,\\mathrm{yr})=2.5\\times10^8\\,\\mathrm{cm}</span><p>Converting,</p><span class=\"fl-display\">d=2.5\\times10^3\\,\\mathrm{km}=2500\\,\\mathrm{km}</span><p>Human-scale rates accumulate into ocean- and mountain-scale change over geological time.</p>",
+    "body": "<p>A plate moves at <span class=\"fl-inline\">5.0\\,\\mathrm{cm/yr}</span> for 50 million years. Find the displacement relative to a fixed reference, assuming the direction and speed remain constant.</p><p><b>Solution.</b> Convert 50 million years to <span class=\"fl-inline\">5.0\\times10^7\\,\\mathrm{yr}</span> before multiplying. The years cancel.</p><span class=\"fl-display\">d=(5.0\\,\\mathrm{cm/yr})(5.0\\times10^7\\,\\mathrm{yr})=2.5\\times10^8\\,\\mathrm{cm}</span><p>One kilometer contains <span class=\"fl-inline\">10^3</span> meters and therefore <span class=\"fl-inline\">10^5</span> centimeters. Divide by <span class=\"fl-inline\">10^5</span> to obtain</p><span class=\"fl-display\">d=2.5\\times10^3\\,\\mathrm{km}=2500\\,\\mathrm{km}</span><p>As a scale check, <span class=\"fl-inline\">1\\,\\mathrm{cm/yr}</span> accumulates to 10 km in a million years. Multiplying by five for the speed and by fifty for the duration gives the same distance. If the direction changed, the distance along the path could exceed the net displacement.</p>",
     "heading": "Worked example 9: centimetres per year become continents apart",
     "kind": "example"
    },
@@ -291,7 +297,7 @@ Feynman.add('1-03', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If a seismic phase travels an effective path of <i>6000</i> km at an average speed of <i>10</i> km/s, its travel time is</p><span class=\"fl-display\">t=\\frac dv=\\frac{6000\\,\\mathrm{km}}{10\\,\\mathrm{km/s}}=600\\,\\mathrm s=10\\,\\mathrm{min}</span><p>Actual inference uses curved paths and speeds that vary with depth, composition, phase, temperature, and pressure. The simple result gives the right order of magnitude.</p>",
+    "body": "<p>A seismic phase travels an effective path of 6000 km at an average speed of <span class=\"fl-inline\">10\\,\\mathrm{km/s}</span>. Estimate its travel time.</p><p><b>Solution.</b> Use the average defined as total path length divided by total elapsed time. The distances are already in compatible units.</p><span class=\"fl-display\">t=\\frac dv=\\frac{6000\\,\\mathrm{km}}{10\\,\\mathrm{km/s}}=600\\,\\mathrm s=10\\,\\mathrm{min}</span><p>For a piecewise uniform path, each segment contributes <span class=\"fl-inline\">d_i/v_i</span> seconds. Summing those times allows for variations with depth, composition and temperature. In a real inversion one also has to determine the curved path taken by the phase.</p>",
     "heading": "Worked example 10: a first travel-time scale",
     "kind": "example"
    },
@@ -309,6 +315,12 @@ Feynman.add('1-03', 'lessons', [
    {
     "body": "<p><b>Misconception: Chaos means the atmosphere violates physical law.</b> Chaotic dynamics can be deterministic while remaining sensitively dependent on initial conditions.</p><p><b>Misconception: Plate tectonics says earthquakes are caused by molten plates floating freely.</b> Rigid lithospheric plates deform mainly at boundaries; stress, friction, buoyancy, and mantle dynamics govern their interactions.</p><p><b>Misconception: Earth's interior is known only by guesswork.</b> Multiple quantitative observations - especially seismic waves - constrain models, although important uncertainties remain.</p>",
     "heading": "Common misconceptions"
+   },
+   {
+    "heading": "Self-check · Average the travel times",
+    "kind": "check",
+    "body": "<p>The first 3000 km of that path has speed <span class=\"fl-inline\">8\\,\\mathrm{km/s}</span> and the second 3000 km speed <span class=\"fl-inline\">12\\,\\mathrm{km/s}</span>. Does using their arithmetic mean of <span class=\"fl-inline\">10\\,\\mathrm{km/s}</span> reproduce the arrival time?</p>",
+    "answer": "<p>The slower segment takes more time. Add the two durations.</p><span class=\"fl-display\">t=\\left(\\frac{3000}{8}+\\frac{3000}{12}\\right)\\mathrm s=375\\,\\mathrm s+250\\,\\mathrm s=625\\,\\mathrm s</span><p>The effective speed is <span class=\"fl-inline\">6000/625=9.6\\,\\mathrm{km/s}</span>. The arithmetic mean predicts arrival 25 seconds too early. Equal distances give a harmonic mean of the speeds.</p>"
    }
   ]
  },
