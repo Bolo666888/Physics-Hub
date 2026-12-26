@@ -199,7 +199,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Suppose <i>70%</i> of electrons scatter a resolving photon and yield a no-fringe distribution <i>P<sub>N</sub>(x)</i>, while <i>30%</i> remain untagged with fringe distribution <i>P<sub>I</sub>(x)</i>. Ignoring other correlations,</p><span class=\"fl-display\">P(x)=0.70P_N(x)+0.30P_I(x)</span><p>If the two component means are comparable, maximum visibility cannot exceed roughly <i>0.30</i>. Dimming changes the mixture, not the kick size of each fixed-wavelength photon.</p>",
+    "body": "<p>Suppose <span class=\"fl-inline\">70\\%</span> of electrons scatter a resolving photon and give a no-fringe distribution <span class=\"fl-inline\">P_N(x)</span>. The other <span class=\"fl-inline\">30\\%</span> give the untagged distribution <span class=\"fl-inline\">P_I(x)</span>. These are distinguishable event classes, so the unconditioned histogram is</p><span class=\"fl-display\">P(x)=0.70P_N(x)+0.30P_I(x)</span><p>Over one small region assume a flat tagged background <span class=\"fl-inline\">P_N=B</span> and untagged fringes <span class=\"fl-inline\">P_I=A(1+\\cos\\delta)</span>. Their local means need not agree. At constructive and destructive phases the mixed count densities are</p><span class=\"fl-display\">P_{\\max}=0.70B+0.60A,\\qquad P_{\\min}=0.70B.</span><p>Using the difference divided by the sum gives</p><span class=\"fl-display\">\\mathcal V=\\frac{0.30A}{0.70B+0.30A}.</span><p>Only when <span class=\"fl-inline\">A=B</span> does the visibility equal the untagged fraction <span class=\"fl-inline\">0.30</span> in this model. Dimming the illumination can change the fraction of tagged events while the momentum scale of each photon remains set by its wavelength.</p>",
     "heading": "Worked Example 10 - Tagged and untagged mixture",
     "kind": "example"
    },
@@ -214,7 +214,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Equal electron amplitudes would give unit visibility without marking. If the marker overlap magnitude is <i>0.60</i>, the ideal fringe visibility falls to <i>0.60</i> in the symmetric case. The record need not be perfectly readable to degrade interference.</p>",
+    "body": "<p>Two equally strong paths acquire normalized marker states with overlap <span class=\"fl-inline\">\\langle D_1|D_2\\rangle=0.60e^{i\\chi}</span>. How much contrast remains when the marker is ignored?</p><p><b>Solution.</b> Give each path alone intensity <span class=\"fl-inline\">I_0</span> at the observation point. Multiply the cross term by the overlap before taking its real part.</p><span class=\"fl-display\">I(\\delta)=2I_0[1+0.60\\cos(\\delta+\\chi)].</span><p>The maximum is <span class=\"fl-inline\">3.20I_0</span> and the minimum is <span class=\"fl-inline\">0.80I_0</span>, so</p><span class=\"fl-display\">\\mathcal V=\\frac{3.20-0.80}{3.20+0.80}=0.60.</span><p>The phase <span class=\"fl-inline\">\\chi</span> shifts the pattern, while the overlap magnitude sets its contrast. A marker need not distinguish the paths perfectly to reduce interference.</p>",
     "heading": "Worked Example 11 - Partial path marking",
     "kind": "example"
    },
@@ -223,6 +223,12 @@ Feynman.add('1-37', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p>Ordinary deletion after an irreversible distinguishable record does not restore the lost coherence. Recovery requires coherent erasure of the physical path distinction before it becomes uncontrolled environmental information.</p>"
+   },
+   {
+    "heading": "Self-check · Changing the background at one part of the screen",
+    "kind": "check",
+    "body": "<p>Keep the same <span class=\"fl-inline\">70\\%</span> tagged fraction as in Worked Example 10. In one region the tagged background is <span class=\"fl-inline\">B=A/2</span>. Can the local visibility exceed <span class=\"fl-inline\">0.30</span> without any tagged electron contributing to a fringe?</p>",
+    "answer": "<p>In that region the tagged contribution is only <span class=\"fl-inline\">0.70A/2=0.35A</span>. The untagged component ranges from zero to <span class=\"fl-inline\">0.60A</span>, so the combined extrema are <span class=\"fl-inline\">0.35A</span> and <span class=\"fl-inline\">0.95A</span>.</p><span class=\"fl-display\">\\mathcal V=\\frac{0.95-0.35}{0.95+0.35}=\\frac6{13}\\approx0.462.</span><p>Yes. Local visibility depends on the relative counts in that region. The stated fractions describe all detected electrons.</p>"
    }
   ]
  },
@@ -455,7 +461,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For zero-mean Gaussian phase fluctuation with variance <i>σ<sub>φ</sub><sup>2</sup></i>, the average phasor is <span class=\"fl-inline\">e^{-\\sigma_\\phi^2/2}</span>. In an equal-path idealization, <i>V=</i><span class=\"fl-inline\">e^{-\\sigma_\\phi^2/2}</span>. At <i>σ<sub>φ</sub>=1</i>, visibility is about <i>0.607</i>.</p>",
+    "body": "<p>Two equally strong paths acquire a random relative phase error <span class=\"fl-inline\">\\phi</span> with a zero-mean Gaussian distribution and variance <span class=\"fl-inline\">\\sigma_\\phi^2</span>. What contrast remains after many trials?</p><p><b>Solution.</b> Let <span class=\"fl-inline\">G(t)=\\langle e^{it\\phi}\\rangle</span>. For the Gaussian density <span class=\"fl-inline\">p</span>, differentiation gives <span class=\"fl-inline\">\\phi p=-\\sigma_\\phi^2p'</span>. Differentiate <span class=\"fl-inline\">G</span> under the integral and integrate by parts. The Gaussian vanishes at both endpoints.</p><span class=\"fl-display\">G'(t)=i\\int\\phi p(\\phi)e^{it\\phi}\\,d\\phi</span><span class=\"fl-display\">=-\\sigma_\\phi^2tG(t).</span><p>Since <span class=\"fl-inline\">G(0)=1</span>, we have <span class=\"fl-inline\">G(t)=e^{-\\sigma_\\phi^2t^2/2}</span>. The interference term is multiplied by <span class=\"fl-inline\">G(1)</span>, so for unit initial visibility</p><span class=\"fl-display\">\\mathcal V=e^{-\\sigma_\\phi^2/2}.</span><p>An rms phase fluctuation of one radian leaves about <span class=\"fl-inline\">0.607</span> visibility. Doubling the rms fluctuation gives <span class=\"fl-inline\">e^{-2}\\approx0.135</span>, since the variance grows fourfold.</p>",
     "heading": "Worked Example 19 - Gaussian phase noise",
     "kind": "example"
    },
@@ -480,12 +486,12 @@ Feynman.add('1-37', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>For symmetric pure two-path states with an optimal path marker, fringe visibility (mathcal V) and path distinguishability (mathcal D) obey a relation of the form</p><span class=\"fl-display\">\\mathcal D^2+\\mathcal V^2\\le1</span><p>This modern extension is not needed for the official qualitative conclusion, but it makes partial cases precise. Full visibility forces zero available path distinction; perfect distinction forces zero direct visibility. Mixed states and experimental imperfections make the inequality strict.</p><p>Distinguishability is an achievable guessing advantage based on marker states, not merely a researcher's feeling that paths look different. Visibility is measured from controlled phase-dependent extrema. Both need operational definitions.</p>",
+    "body": "<p>For equally likely paths, define the path distinguishability by <span class=\"fl-inline\">\\mathcal D=2P_{\\rm guess}-1</span>, using the optimal probability of a correct guess from the marker. A random guess gives zero distinguishability. Let the fringe visibility <span class=\"fl-inline\">\\mathcal V</span> be the difference of the intensity extrema divided by their sum in a phase scan. For the same two-path ensemble,</p><span class=\"fl-display\">\\mathcal D^2+\\mathcal V^2\\le1</span><p>For pure normalized marker states in an ideal balanced interferometer, put <span class=\"fl-inline\">s=|\\langle D_1|D_2\\rangle|</span>. Then <span class=\"fl-inline\">\\mathcal V=s</span> and optimal marker discrimination gives <span class=\"fl-inline\">\\mathcal D=\\sqrt{1-s^2}</span>. These values saturate the bound. Background counts, phase fluctuations and imperfect preparation can reduce the measured contrast further. Comparing a selected subset for one measurement with the full ensemble for the other can make a reported pair misleading.</p>",
     "heading": "Laboratory 6 - Partial distinguishability and a quantitative tradeoff",
     "major": true
    },
    {
-    "body": "<p>If measured visibility is <i>0.80</i>, ideal two-path distinguishability cannot exceed <i>√(1-0.80<sup>2</sup>)=0.60</i>. A claim of simultaneous <i>0.80</i> visibility and <i>0.90</i> path distinguishability would require rechecking definitions, postselection, and systematics.</p>",
+    "body": "<p>An experiment reports <span class=\"fl-inline\">\\mathcal V=0.80</span>. How well could a path measurement identify the route for the same equally populated ensemble?</p><p><b>Solution.</b> Solve the bound for the nonnegative distinguishability.</p><span class=\"fl-display\">\\mathcal D\\le\\sqrt{1-0.80^2}=0.60.</span><p>The guessing probability then satisfies <span class=\"fl-inline\">P_{\\rm guess}\\le(1+0.60)/2=0.80</span>. A claimed <b>distinguishability</b> of <span class=\"fl-inline\">0.90</span> would instead imply <span class=\"fl-inline\">0.80^2+0.90^2=1.45</span>, above the bound. Check the definitions, selection of events and calibration before comparing such a pair.</p>",
     "heading": "Worked Example 22 - Tradeoff check",
     "kind": "example"
    },
