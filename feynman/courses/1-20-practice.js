@@ -646,7 +646,7 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-07",
    "page": 17,
    "title": "Vector power and torque decomposition",
-   "prompt": "<p>A body has <b><i>ω</i></b><i>=(1,2,5) rad s<sup>−1</sup></i> and applied torque <b><i>τ</i></b><i>=(3,4,2) N m</i>.</p><p><b>(a)</b> Find instantaneous power. <b>(3 points)</b></p><p><b>(b)</b> Decompose torque into components parallel and perpendicular to <b><i>ω</i></b>. <b>(3 points)</b></p><p><b>(c)</b> Identify which component transfers energy. <b>(3 points)</b></p><p><b>(d)</b> Explain why the perpendicular component can still alter angular motion. <b>(3 points)</b></p>",
+   "prompt": "<p>A rigid body rotates about a fixed point with <span class=\"fl-inline\">\\boldsymbol\\omega=(1,2,5)\\,\\mathrm{rad/s}</span>. The net external torque about that point is <span class=\"fl-inline\">\\boldsymbol\\tau=(3,4,2)\\,\\mathrm{N\\,m}</span>. Both vectors use the same instantaneous Cartesian axes.</p><p><b>(a)</b> Find instantaneous power. <b>(3 points)</b></p><p><b>(b)</b> Decompose the torque into components parallel and perpendicular to <span class=\"fl-inline\">\\boldsymbol\\omega</span>. <b>(3 points)</b></p><p><b>(c)</b> Identify which component transfers energy. <b>(3 points)</b></p><p><b>(d)</b> Explain how a perpendicular torque can affect angular momentum even at zero instantaneous power. Give an example. <b>(3 points)</b></p>",
    "section": "2"
   },
   {
@@ -660,7 +660,7 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-09",
    "page": 17,
    "title": "Wheel and chair",
-   "prompt": "<p>A wheel has angular momentum magnitude <i>12 kg m<sup>2</sup> s<sup>−1</sup></i>. A person on a chair of combined vertical inertia <i>4.0 kg m<sup>2</sup></i> turns the wheel axis from horizontal to vertically upward.</p><p><b>(a)</b> Define the system and conservation condition. <b>(3 points)</b></p><p><b>(b)</b> Find the chair's final angular velocity. <b>(3 points)</b></p><p><b>(c)</b> Predict the result if the wheel is turned vertically downward. <b>(3 points)</b></p><p><b>(d)</b> Explain why mechanical energy need not be conserved during the maneuver. <b>(3 points)</b></p>",
+   "prompt": "<p>A chair and rider initially at rest have a combined moment of inertia <span class=\"fl-inline\">I_c=4.0\\,\\mathrm{kg\\,m^2}</span> about the vertical swivel axis, excluding a wheel held with its center on that axis. The wheel’s angular momentum in the laboratory has magnitude <span class=\"fl-inline\">12\\,\\mathrm{kg\\,m^2/s}</span> at both endpoints. The rider turns it from horizontal to vertically upward. Take <span class=\"fl-inline\">+z</span> upward and neglect external torque about the swivel axis.</p><p><b>(a)</b> Define the system and conservation condition. <b>(3 points)</b></p><p><b>(b)</b> Find the chair's final angular velocity. <b>(3 points)</b></p><p><b>(c)</b> Repeat from the same initial state with the wheel’s angular momentum turned vertically downward. <b>(3 points)</b></p><p><b>(d)</b> Explain why mechanical energy need not be conserved during the maneuver. <b>(3 points)</b></p>",
    "section": "3"
   },
   {
