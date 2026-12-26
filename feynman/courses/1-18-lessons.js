@@ -20,7 +20,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A <i>600 kg</i> spacecraft and an <i>80.0 kg</i> astronaut are initially at rest relative to an inertial frame. The astronaut walks <i>5.00 m</i> toward the nose relative to the spacecraft. Let the craft displacement be <i>x<sub>s</sub></i>; the astronaut's inertial displacement is <i>x<sub>s</sub>+5.00</i>. With no horizontal external force, the center of mass stays fixed:</p><span class=\"fl-display\">(600)x_s+(80.0)(x_s+5.00)=0</span><p>Hence</p><span class=\"fl-display\">x_s=-\\frac{400}{680}\\approx-0.588\\ \\mathrm m</span><p>The spacecraft moves backward while the astronaut moves forward. Nothing violates the fixed center of mass: their mass-weighted displacements cancel. The calculation assumes no expelled material; a rocket moves its retained portion by assigning opposite momentum to exhaust.</p>",
+    "body": "<p>A <span class=\"fl-inline\">600\\ \\mathrm{kg}</span> spacecraft and an <span class=\"fl-inline\">80.0\\ \\mathrm{kg}</span> astronaut start at rest. The astronaut moves <span class=\"fl-inline\">5.00\\ \\mathrm m</span> toward the nose relative to the craft, along a line through their common center of mass. Let the inertial displacements be <span class=\"fl-inline\">x_s</span> and <span class=\"fl-inline\">x_a</span>. The measured difference is <span class=\"fl-inline\">x_a-x_s=5.00\\ \\mathrm m</span>.</p><p>In the absence of an external horizontal force, the mass-weighted displacement vanishes. Substitute for <span class=\"fl-inline\">x_a</span>, using meters and kilograms.</p><span class=\"fl-display\">(600)x_s+(80.0)(x_s+5.00)=0</span><p>Solving for the craft gives</p><span class=\"fl-display\">x_s=-\\frac{400}{680}\\approx-0.588\\ \\mathrm m</span><p>The astronaut advances only <span class=\"fl-inline\">5.00-0.588=4.41\\ \\mathrm m</span> in the inertial frame. The two displacements point in opposite directions and their magnitudes are inversely proportional to the masses. This calculation keeps both masses inside the system. With expelled material the exhaust must also be included in a closed-system momentum balance.</p>",
     "heading": "Worked example 2 - An astronaut crosses a free spacecraft",
     "kind": "example"
    },
@@ -30,7 +30,7 @@ Feynman.add('1-18', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A <i>4.0 kg</i> tool is thrown with center-of-mass velocity</p><span class=\"fl-display\">\\mathbf V_0=(8.0\\hat{\\mathbf i}+6.0\\hat{\\mathbf j})\\ \\mathrm{m\\,s^{-1}}</span><p>Neglect air drag. Gravity is the only external force, so</p><span class=\"fl-display\">X(t)=8.0t,\\quad Y(t)=6.0t-4.90t^2</span><p>Its center of mass returns to launch height at <i>t=2(6.0)/9.80=1.22 s</i> and travels <i>9.80 m</i> horizontally. Tumbling changes the motion of marked points but not this trajectory. Air drag could couple attitude to translation, so the claim is model-dependent.</p>",
+    "body": "<p>A <span class=\"fl-inline\">4.0\\ \\mathrm{kg}</span> tool is thrown from the origin with center-of-mass velocity</p><span class=\"fl-display\">\\mathbf V_0=(8.0\\hat{\\mathbf i}+6.0\\hat{\\mathbf j})\\ \\mathrm{m\\,s^{-1}}</span><p>Uniform gravity exerts zero horizontal force and a vertical force <span class=\"fl-inline\">-Mg</span>. Divide by <span class=\"fl-inline\">M</span> and integrate twice with <span class=\"fl-inline\">g=9.80\\ \\mathrm{m/s^2}</span>, using seconds and meters.</p><span class=\"fl-display\">X(t)=8.0t,\\quad Y(t)=6.0t-4.90t^2</span><p>The nonzero root of <span class=\"fl-inline\">t(6.0-4.90t)=0</span> gives the time to return to launch height. Keep unrounded values for the range.</p><span class=\"fl-display\">T=\\frac{12.0}{9.80}\\ \\mathrm s\\approx1.22\\ \\mathrm s,</span><span class=\"fl-display\">X(T)=\\frac{8.0(12.0)}{9.80}\\ \\mathrm m\\approx9.80\\ \\mathrm m.</span><p>A mark away from the center can pass through launch height at a different time as the tool tumbles. Air drag would also allow the orientation to influence the center's motion.</p>",
     "heading": "Worked example 3 - A tumbling projectile",
     "kind": "example"
    },
@@ -44,6 +44,12 @@ Feynman.add('1-18', 'lessons', [
     "heading": "Concept check 1",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. They can move the car relative to the ground temporarily while moving oppositely inside, but the center of mass of passengers plus car keeps constant velocity.</p>"
+   },
+   {
+    "heading": "Self-check · A point that keeps moving upward",
+    "kind": "check",
+    "body": "<p>At the top of the tool's flight, a spot lies <span class=\"fl-inline\">0.20\\ \\mathrm m</span> to the right of the center of mass. The tool spins counterclockwise in the plane of motion at <span class=\"fl-inline\">15\\ \\mathrm{rad/s}</span>. What velocity does the spot have then? Could the opposite spot already be falling?</p>",
+    "answer": "<p>At the apex the center moves horizontally at <span class=\"fl-inline\">8.0\\ \\mathrm{m/s}</span>. The spot also has velocity <span class=\"fl-inline\">\\boldsymbol\\omega\\times\\boldsymbol\\rho</span> relative to the center, directed upward on the right.</p><span class=\"fl-display\">\\mathbf v_{\\rm spot}=(8.0\\,\\hat{\\mathbf i}+3.0\\,\\hat{\\mathbf j})\\ \\mathrm{m/s}.</span><p>At the diametrically opposite point the rotational term reverses. That point is already falling at <span class=\"fl-inline\">3.0\\ \\mathrm{m/s}</span> while the center has zero vertical speed.</p>"
    }
   ]
  },
