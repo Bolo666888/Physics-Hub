@@ -246,7 +246,7 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The crystallographic restriction follows by comparing a primitive translation with its rotated image and requiring lattice closure; the trace <i>2cosθ</i> must be integer. Therefore periodic plane lattices allow only one-, two-, three-, four-, and sixfold rotations. Combining translations with rotations, mirrors, and glides yields seventeen wallpaper groups.</p>",
+    "body": "<p>A rotation preserving a periodic pattern sends every lattice translation to another translation. Write the two rotated primitive vectors as integer combinations of the original pair. In that basis the rotation has a matrix with integer entries, so its trace is an integer.</p><p>The trace does not depend on the basis. In orthonormal coordinates the same rotation has trace <span class=\"fl-inline\">2\\cos\\theta</span>. Since <span class=\"fl-inline\">|\\cos\\theta|\\le1</span>, this leaves only</p><span class=\"fl-display\">2\\cos\\theta\\in\\{-2,-1,0,1,2\\}.</span><p>For the generating angle <span class=\"fl-inline\">\\theta=2\\pi/m</span>, the allowed orders are <span class=\"fl-inline\">m=1,2,3,4,6</span>. A periodic lattice therefore excludes a fivefold rotation even though a single isolated motif may have that symmetry.</p><p>The trace test is necessary for the translations. To determine the symmetry of the actual pattern also check the positions and orientations of all motifs. Combining rotations with translations, mirrors and glide reflections leads to the seventeen wallpaper groups.</p>",
     "heading": "Derivation"
    },
    {
@@ -280,6 +280,12 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Apply the mirror to <span class=\"fl-inline\">(x,y)</span> to obtain <span class=\"fl-inline\">(x,-y)</span>. Then apply the glide. The result is <span class=\"fl-inline\">(x+a/2,y)</span>. A composition of symmetries is again a symmetry, so the horizontal translation through <span class=\"fl-inline\">a/2</span> is now guaranteed.</p>"
+   },
+   {
+    "heading": "Self-check · Rotate a nonorthogonal lattice basis",
+    "kind": "check",
+    "body": "<p>Two equal-length primitive vectors <span class=\"fl-inline\">\\mathbf a,\\mathbf b</span> enclose <span class=\"fl-inline\">60^\\circ</span>, with <span class=\"fl-inline\">\\mathbf b</span> counterclockwise from <span class=\"fl-inline\">\\mathbf a</span>. Under a counterclockwise <span class=\"fl-inline\">60^\\circ</span> rotation, <span class=\"fl-inline\">\\mathbf a</span> goes to <span class=\"fl-inline\">\\mathbf b</span>. Where does <span class=\"fl-inline\">\\mathbf b</span> go? Give the matrix in this basis and test its trace.</p>",
+    "answer": "<p>The vector at <span class=\"fl-inline\">120^\\circ</span> is <span class=\"fl-inline\">\\mathbf b-\\mathbf a</span>. Use the coefficients of each rotated vector as a column.</p><span class=\"fl-display\">M=\\begin{pmatrix}0&amp;-1\\\\1&amp;1\\end{pmatrix},\\qquad \\operatorname{Tr}M=1=2\\cos60^\\circ</span><p>Both columns have integer entries and <span class=\"fl-inline\">\\det M=1</span>. Applying the rotation three times gives <span class=\"fl-inline\">M^3=-I</span>, and six times gives <span class=\"fl-inline\">I</span>. Its entries differ from a Cartesian rotation matrix because the basis is oblique.</p>"
    }
   ]
  },
@@ -296,7 +302,7 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Cell lengths and angles distinguish triclinic, monoclinic, orthorhombic, tetragonal, trigonal, hexagonal, and cubic systems. A material tensor must remain unchanged under each symmetry operation of the crystal. Cubic symmetry relates all three coordinate axes. Its rotations force a second-rank dielectric tensor to have equal diagonal components and zero off-diagonal components in symmetry axes, making it isotropic at that rank.</p>",
+    "body": "<p>The seven crystal systems are triclinic, monoclinic, orthorhombic, tetragonal, trigonal, hexagonal and cubic. The crystal’s symmetry restricts its possible response tensors. For a homogeneous dielectric with <span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\boldsymbol\\chi\\mathbf E</span>, rotate both vectors by a crystal symmetry <span class=\"fl-inline\">R</span>. The two ways to compute the transformed polarization are</p><span class=\"fl-display\">R\\mathbf P=\\epsilon_0 R\\boldsymbol\\chi\\mathbf E,\\qquad \\mathbf P'=\\epsilon_0\\boldsymbol\\chi R\\mathbf E.</span><p>Equality for every applied field requires <span class=\"fl-inline\">R\\boldsymbol\\chi=\\boldsymbol\\chi R</span>. Multiplying by <span class=\"fl-inline\">R^T</span> on the right gives the invariance condition above.</p><p>In cubic symmetry the half-turns about the coordinate axes force the off-diagonal components to vanish. A rotation cycling the three axes then equates the diagonal entries. The linear dielectric response is isotropic at this tensor rank. Higher-rank properties can still depend on direction.</p>",
     "heading": "Derivation"
    },
    {
@@ -330,6 +336,17 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Multiplication by the tensor gives <span class=\"fl-inline\">P_z/P_x=3/2</span>. The field lies at <span class=\"fl-inline\">45^\\circ</span> above <span class=\"fl-inline\">x</span>, whereas the polarization lies at <span class=\"fl-inline\">\\tan^{-1}(3/2)\\approx56.3^\\circ</span>. The stronger longitudinal response tilts the polarization toward <span class=\"fl-inline\">z</span>.</p>"
+   },
+   {
+    "heading": "Worked Example · Why inversion alone cannot prove isotropy",
+    "kind": "example",
+    "body": "<p>A crystal has inversion symmetry. For the local electric response write <span class=\"fl-inline\">P_i=\\epsilon_0\\chi_{ij}E_j+C_{ijk}E_jE_k+\\cdots</span>, summing over repeated indices. What does inversion require of the linear response? Can there be a nonzero quadratic contribution?</p><p><b>Solution.</b> Electric field and polarization are polar vectors. Under inversion <span class=\"fl-inline\">R=-I</span> both reverse. The material is unchanged, so <span class=\"fl-inline\">\\mathbf P(-\\mathbf E)=-\\mathbf P(\\mathbf E)</span>. For the linear term the tensor test gives</p><span class=\"fl-display\">(-I)\\boldsymbol\\chi(-I)^T=\\boldsymbol\\chi.</span><p>This holds even for three unequal diagonal entries. In the quadratic term the two field factors both reverse, leaving their product unchanged. The required sign change of polarization forces the quadratic contribution to vanish for every <span class=\"fl-inline\">\\mathbf E</span>. Only the symmetric part in the last two indices contributes to that product. This conclusion concerns a local bulk response in the inversion-symmetric state.</p>"
+   },
+   {
+    "heading": "Self-check · Does a cubic power survive inversion?",
+    "kind": "check",
+    "body": "<p>A scalar test along one axis gives <span class=\"fl-inline\">P_x=aE_x+bE_x^2+cE_x^3</span>. What can you infer by comparing equal and opposite applied fields? Would inversion alone rule out <span class=\"fl-inline\">c</span>?</p>",
+    "answer": "<p>The sum isolates the even term and the difference isolates the odd terms.</p><span class=\"fl-display\">P_x(E)+P_x(-E)=2bE^2</span><span class=\"fl-display\">P_x(E)-P_x(-E)=2aE+2cE^3</span><p>For an inversion-symmetric response the sum vanishes, requiring <span class=\"fl-inline\">b=0</span>. The cubic term reverses with the field and is allowed. Measurements at several magnitudes can distinguish it from the linear response.</p>"
    }
   ]
  },
