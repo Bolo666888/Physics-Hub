@@ -175,8 +175,8 @@ Feynman.add('2-40', 'practice', {
    "choices": [
     "The fluid loses mass.",
     "Continuity raises speed and a pressure gradient supplies acceleration.",
-    "Gravity always points sideways.",
-    "Pressure cannot vary in a moving fluid."
+    "The throat is at a higher gravitational potential than the inlet.",
+    "The static pressure must be uniform in any steady flow."
    ],
    "section": "3"
   },
@@ -198,9 +198,9 @@ Feynman.add('2-40', 'practice', {
    "prompt": "<p>What geometric condition allows zero vorticity to imply zero circulation by Stokes' theorem for a particular loop?</p>",
    "choices": [
     "When a loop bounds a surface lying wholly in the smooth, curl-free fluid.",
-    "For every loop around every hole.",
-    "Only when speed is infinite.",
-    "Never."
+    "It is enough that the loop lies in the fluid, even if it encircles an excluded core.",
+    "It is enough that the speed be finite all along the loop.",
+    "The spanning surface must always be a flat disk."
    ],
    "section": "4"
   },

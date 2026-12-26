@@ -92,42 +92,82 @@ Feynman.add('2-40', 'answers', {
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>In components, <span class=\"fl-inline\">[\\mathbf v\\times\\boldsymbol\\omega]_i</span> equals <span class=\"fl-inline\">v_j\\partial_i v_j-v_j\\partial_j v_i</span>. Its first term is <span class=\"fl-inline\">\\partial_i(v^2/2)</span>. Moving the cross product to the other side reverses its sign, giving</p><span class=\"fl-display\">(\\mathbf v\\cdot\\nabla)\\mathbf v=\\nabla(v^2/2)+\\boldsymbol\\omega\\times\\mathbf v.</span>"
+  "why": "<p>In components, <span class=\"fl-inline\">[\\mathbf v\\times\\boldsymbol\\omega]_i</span> equals <span class=\"fl-inline\">v_j\\partial_i v_j-v_j\\partial_j v_i</span>. Its first term is <span class=\"fl-inline\">\\partial_i(v^2/2)</span>. Moving the cross product to the other side reverses its sign, giving</p><span class=\"fl-display\">(\\mathbf v\\cdot\\nabla)\\mathbf v=\\nabla(v^2/2)+\\boldsymbol\\omega\\times\\mathbf v.</span>",
+  "other": {
+   "B": "<p>Reversing the two vectors in a cross product reverses its sign. In rigid rotation this choice would give an outward acceleration.</p>",
+   "C": "<p>Differentiating <span class=\"fl-inline\">v_jv_j</span> produces two equal terms. The factor of one half is needed to recover a single <span class=\"fl-inline\">v_j\\partial_i v_j</span>.</p>",
+   "D": "<p>An irrotational flow can accelerate along a streamline. The speed-gradient contribution survives even when the vorticity vanishes.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>A probe fixed at one location sees time-independent velocity, density and pressure. A parcel passing the probe can still encounter different conditions downstream. Steadiness sets local time derivatives to zero.</p>"
+  "why": "<p>A probe fixed at one location sees time-independent velocity, density and pressure. A parcel passing the probe can still encounter different conditions downstream. Steadiness sets local time derivatives to zero.</p>",
+  "other": {
+   "A": "<p>A fixed probe can report a constant nonzero velocity while many parcels pass by it. Rest is just a special steady state.</p>",
+   "B": "<p>A parcel in time-independent circular motion has centripetal acceleration as its velocity changes direction along the path.</p>",
+   "D": "<p>A steady pressure field can vary in space. In a rotating liquid a radial pressure gradient supplies the inward force.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Dot the steady Euler equation with the velocity. The vorticity cross product drops out, leaving <span class=\"fl-inline\">\\mathbf v\\cdot\\nabla B=0</span> for the Bernoulli function <span class=\"fl-inline\">B</span>. Its derivative along the flow vanishes. The same argument does not constrain derivatives between streamlines.</p>"
+  "why": "<p>Dot the steady Euler equation with the velocity. The vorticity cross product drops out, leaving <span class=\"fl-inline\">\\mathbf v\\cdot\\nabla B=0</span> for the Bernoulli function <span class=\"fl-inline\">B</span>. Its derivative along the flow vanishes. The same argument does not constrain derivatives between streamlines.</p>",
+  "other": {
+   "A": "<p>In a steady rotating fluid the Bernoulli function can vary with radius. Steadiness alone cannot equate values on different streamlines.</p>",
+   "C": "<p>The hypotheses describe smooth flow. A shock would require separate jump conditions, outside the differential argument.</p>",
+   "D": "<p>The component of the steady Euler equation parallel to the velocity is an exact derivative along a streamline. Vorticity need not vanish for that projection.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Divide pressure by density to obtain energy per mass. Add kinetic energy per mass <span class=\"fl-inline\">v^2/2</span> and potential per mass <span class=\"fl-inline\">\\phi</span>. Each term has dimensions of speed squared. The sum is conserved along a streamline under the stated assumptions.</p>"
+  "why": "<p>Divide pressure by density to obtain energy per mass. Add kinetic energy per mass <span class=\"fl-inline\">v^2/2</span> and potential per mass <span class=\"fl-inline\">\\phi</span>. Each term has dimensions of speed squared. The sum is conserved along a streamline under the stated assumptions.</p>",
+  "other": {
+   "A": "<p>Pressure is an energy per volume. Multiplying by mass per volume cannot give the specific energy needed for the other terms.</p>",
+   "C": "<p>The work required per mass to accelerate from rest is <span class=\"fl-inline\">\\int_0^v u\\,du=v^2/2</span>. The full square doubles it.</p>",
+   "D": "<p>A higher kinetic energy can be obtained at the expense of pressure energy. Their positive sum is conserved along the streamline.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The surface and jet are at the same ambient pressure. Neglecting free-surface speed, the available gravitational energy per mass <span class=\"fl-inline\">gh</span> becomes exit kinetic energy per mass <span class=\"fl-inline\">v^2/2</span>. Thus <span class=\"fl-inline\">v=\\sqrt{2gh}</span>.</p>"
+  "why": "<p>The surface and jet are at the same ambient pressure. Neglecting free-surface speed, the available gravitational energy per mass <span class=\"fl-inline\">gh</span> becomes exit kinetic energy per mass <span class=\"fl-inline\">v^2/2</span>. Thus <span class=\"fl-inline\">v=\\sqrt{2gh}</span>.</p>",
+  "other": {
+   "A": "<p>The product <span class=\"fl-inline\">gh</span> has units of speed squared. An exit speed requires taking a square root after the kinetic-energy factor is included.</p>",
+   "B": "<p>Density appears on both sides if the balance is written per volume. It cancels for this uniform liquid.</p>",
+   "D": "<p>Substitution gives <span class=\"fl-inline\">v^2/2=gh/4</span>. Only a quarter of the available gravitational energy would appear in the jet.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Conservation of mass requires <span class=\"fl-inline\">A\\bar v</span> to stay fixed. In a smaller section the mean speed increases. A decrease in pressure along the converging part supplies the net forward force. Bernoulli's equation quantifies that decrease in an ideal horizontal tube.</p>"
+  "why": "<p>Conservation of mass requires <span class=\"fl-inline\">A\\bar v</span> to stay fixed. In a smaller section the mean speed increases. A decrease in pressure along the converging part supplies the net forward force. Bernoulli's equation quantifies that decrease in an ideal horizontal tube.</p>",
+  "other": {
+   "A": "<p>The mass flow through successive cross sections is the same. Reducing the area requires an increase in speed at constant density.</p>",
+   "C": "<p>The two locations have equal height. Their gravitational potential energies per mass cancel from the pressure balance.</p>",
+   "D": "<p>A spatially varying steady pressure can accelerate a moving parcel. Without a pressure gradient here there would be no axial force to increase its speed.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Split an oriented closed curve into short segments. On each segment the tangential velocity contributes its component times the segment length. Summing in the limit gives the line integral of velocity and has units <span class=\"fl-inline\">\\mathrm{m^2/s}</span>.</p>"
+  "why": "<p>Split an oriented closed curve into short segments. On each segment the tangential velocity contributes its component times the segment length. Summing in the limit gives the line integral of velocity and has units <span class=\"fl-inline\">\\mathrm{m^2/s}</span>.</p>",
+  "other": {
+   "B": "<p>This integral gives the volume flow across an oriented surface. Circulation follows the tangential motion along its edge.</p>",
+   "C": "<p>Speed is nonnegative and ignores the direction of the tangent. A uniform velocity has zero circulation around any closed path even though this integral is positive for nonzero speed.</p>",
+   "D": "<p>Pressure times area has force units. The tangential component of velocity is absent from this expression.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Stokes' theorem converts circulation to the vorticity flux through a spanning surface. For zero vorticity that flux vanishes if the whole surface lies in the region where the field is smooth. In a simply connected region, a smooth loop can be contracted without crossing a hole.</p>"
+  "why": "<p>Stokes' theorem converts circulation to the vorticity flux through a spanning surface. For zero vorticity that flux vanishes if the whole surface lies in the region where the field is smooth. In a simply connected region, a smooth loop can be contracted without crossing a hole.</p>",
+  "other": {
+   "B": "<p>A loop linking an excluded core need not bound a surface in the fluid. Vorticity outside that core cannot determine the circulation around it.</p>",
+   "C": "<p>A finite velocity along a curve says nothing about whether the field extends smoothly across its interior. A vortex can have finite speed everywhere on the loop.</p>",
+   "D": "<p>A surface across a loop can be curved. Stokes’ theorem works with an oriented smooth spanning surface even when a convenient planar disk is unavailable.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
