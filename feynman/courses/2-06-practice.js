@@ -363,7 +363,7 @@ Feynman.add('2-06', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>A proposed image potential has the correct real sources, no extra singularities in the physical region and the correct far limit. Which boundary check alone would still be insufficient for a grounded conductor?</p>",
+   "prompt": "<p>A proposed image potential obeys Poisson's equation with exactly the real sources throughout the exterior region and has the correct far limit. Which boundary check alone would still be insufficient for a grounded conductor?</p>",
    "choices": [
     "Show analytically that the potential vanishes at every surface point.",
     "Verify a formula that gives zero over the complete boundary.",

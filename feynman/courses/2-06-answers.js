@@ -242,42 +242,82 @@ Feynman.add('2-06', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Moving the origin by <span class=\"fl-inline\">\\mathbf a</span> changes each position to <span class=\"fl-inline\">\\mathbf r_i-\\mathbf a</span>. The total dipole moment becomes</p><span class=\"fl-display\">\\mathbf p'=\\sum_iq_i(\\mathbf r_i-\\mathbf a)=\\mathbf p-Q\\mathbf a.</span><p>For a neutral distribution <span class=\"fl-inline\">Q=0</span>, so all translations give the same moment even when it is nonzero.</p>"
+  "why": "<p>Moving the origin by <span class=\"fl-inline\">\\mathbf a</span> changes each position to <span class=\"fl-inline\">\\mathbf r_i-\\mathbf a</span>. The total dipole moment becomes</p><span class=\"fl-display\">\\mathbf p'=\\sum_iq_i(\\mathbf r_i-\\mathbf a)=\\mathbf p-Q\\mathbf a.</span><p>For a neutral distribution <span class=\"fl-inline\">Q=0</span>, so all translations give the same moment even when it is nonzero.</p>",
+  "other": {
+   "A": "<p>Each shift enters multiplied by the corresponding charge. Summing gives a correction proportional to the total charge, which is zero here.</p>",
+   "B": "<p>A separated pair of equal and opposite charges retains its nonzero separation in any translated coordinate system.</p>",
+   "D": "<p>Reversal would require changing the relative orientation of the charge pair and axes. A translation keeps both orientations fixed.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Assign the coordinates relative to the new origin before summing. The new positions are <span class=\"fl-inline\">-3a</span> and <span class=\"fl-inline\">-a</span>. Thus <span class=\"fl-inline\">p'_x=(-q)(-3a)+q(-a)=2qa</span>. The original moment was also <span class=\"fl-inline\">2qa</span>. The origin shift multiplies the total charge, which is zero here.</p>"
+  "why": "<p>Assign the coordinates relative to the new origin before summing. The new positions are <span class=\"fl-inline\">-3a</span> and <span class=\"fl-inline\">-a</span>. Thus <span class=\"fl-inline\">p'_x=(-q)(-3a)+q(-a)=2qa</span>. The original moment was also <span class=\"fl-inline\">2qa</span>. The origin shift multiplies the total charge, which is zero here.</p>",
+  "other": {
+   "A": "<p>Neutrality cancels the origin-dependent correction. The signed separation is still <span class=\"fl-inline\">2a</span>.</p>",
+   "B": "<p>Moving the origin beyond both charges leaves the positive one to the right of the negative one, so the moment still points toward positive <span class=\"fl-inline\">x</span>.</p>",
+   "C": "<p>The new distances from the origin are <span class=\"fl-inline\">3a</span> and <span class=\"fl-inline\">a</span>. Both coordinates are negative, so the signed charge contributions oppose each other.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Just outside the metal the normal field is <span class=\"fl-inline\">E_n=-\\partial\\phi/\\partial n</span>. The interior field is zero and the normal jump is <span class=\"fl-inline\">\\sigma/\\epsilon_0</span>. Equating the two expressions gives the signed density. An absolute potential value alone carries no information about the local slope.</p>"
+  "why": "<p>Just outside the metal the normal field is <span class=\"fl-inline\">E_n=-\\partial\\phi/\\partial n</span>. The interior field is zero and the normal jump is <span class=\"fl-inline\">\\sigma/\\epsilon_0</span>. Equating the two expressions gives the signed density. An absolute potential value alone carries no information about the local slope.</p>",
+  "other": {
+   "A": "<p>Shifting the voltage reference would change this expression even though the physical surface charge stays the same.</p>",
+   "B": "<p>The ordinary exterior Laplacian can be zero right up to a charged surface. A surface source appears through the jump in normal derivative.</p>",
+   "C": "<p>An equipotential surface has zero tangential field. Its normal field can vary from one surface point to another.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The potential falls by <span class=\"fl-inline\">4.0\\,\\mathrm V</span> over <span class=\"fl-inline\">0.0020\\,\\mathrm m</span> in the outward direction. Thus the normal derivative is <span class=\"fl-inline\">-2.0\\times10^3\\,\\mathrm{V/m}</span>. The outward field is positive, so the charge density is also positive.</p><span class=\"fl-display\">\\sigma=\\epsilon_0 E_n\\simeq1.77\\times10^{-8}\\,\\mathrm{C/m^2}.</span>"
+  "why": "<p>The potential falls by <span class=\"fl-inline\">4.0\\,\\mathrm V</span> over <span class=\"fl-inline\">0.0020\\,\\mathrm m</span> in the outward direction. Thus the normal derivative is <span class=\"fl-inline\">-2.0\\times10^3\\,\\mathrm{V/m}</span>. The outward field is positive, so the charge density is also positive.</p><span class=\"fl-display\">\\sigma=\\epsilon_0 E_n\\simeq1.77\\times10^{-8}\\,\\mathrm{C/m^2}.</span>",
+  "other": {
+   "A": "<p>Falling voltage in the outward direction means a positive outward electric field and hence positive surface charge.</p>",
+   "B": "<p>Both the sign and the length scale need correction. The voltage slope is negative and the distance is <span class=\"fl-inline\">0.0020\\,\\mathrm m</span>.</p>",
+   "C": "<p>The outward field is positive, but dividing by <span class=\"fl-inline\">2</span> meters instead of <span class=\"fl-inline\">0.0020</span> meters underestimates it by a thousand.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The candidate potential has the actual charge singularities in the physical domain and the required conductor potential on the entire boundary. With the far condition also satisfied, uniqueness gives the physical solution there. The fictitious singularity must lie outside the solution region.</p>"
+  "why": "<p>The candidate potential has the actual charge singularities in the physical domain and the required conductor potential on the entire boundary. With the far condition also satisfied, uniqueness gives the physical solution there. The fictitious singularity must lie outside the solution region.</p>",
+  "other": {
+   "B": "<p>The actual charge in the metal redistributes over its surface. The image position is chosen to reproduce the exterior field.</p>",
+   "C": "<p>The real induced charge generally spreads over many surface points. A mathematical image can be placed behind that surface.</p>",
+   "D": "<p>Boundary conditions determine which image arrangement works. The constructed potential must still be tested on the entire boundary.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The image reproduces the field in the exterior domain. Inside the conducting material the true electrostatic field vanishes. Continuing the two-charge solution through the boundary gives an artificial singularity in that excluded region, so the image cannot be interpreted as a hidden particle.</p>"
+  "why": "<p>The image reproduces the field in the exterior domain. Inside the conducting material the true electrostatic field vanishes. Continuing the two-charge solution through the boundary gives an artificial singularity in that excluded region, so the image cannot be interpreted as a hidden particle.</p>",
+  "other": {
+   "A": "<p>The potential is singular at that artificial point, which lies outside the physical domain of this solution.</p>",
+   "B": "<p>The field in the equilibrium metal vanishes. Extending the two-charge expression through the boundary gives a fictitious interior field.</p>",
+   "D": "<p>The image already represents the effect of induced charge. Including an additional real source would change the apparatus.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The candidate already has the right sources in the region, solves the field equation there and satisfies the condition at infinity. To use uniqueness it must also match the prescribed voltage on the entire conducting boundary. One matching point leaves the values at other boundary points untested.</p>"
+  "why": "<p>The candidate already has the right sources in the region, solves the field equation there and satisfies the condition at infinity. To use uniqueness it must also match the prescribed voltage on the entire conducting boundary. One matching point leaves the values at other boundary points untested.</p>",
+  "other": {
+   "A": "<p>This establishes the required Dirichlet data throughout the grounded surface. With the other checks in the question, uniqueness applies.</p>",
+   "B": "<p>An identity on the entire boundary covers even the points far from the real charge. It supplies the full voltage condition.</p>",
+   "C": "<p>Once constancy has been proved, a single measured value fixes the common potential everywhere on that boundary.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Matching every boundary point is necessary, but a fictitious charge inside the physical region adds a source to Poisson's equation. A potential with that extra singularity does not solve the same boundary-value problem. The candidate must reproduce exactly the physical sources in the solution region.</p>"
+  "why": "<p>Matching every boundary point is necessary, but a fictitious charge inside the physical region adds a source to Poisson's equation. A potential with that extra singularity does not solve the same boundary-value problem. The candidate must reproduce exactly the physical sources in the solution region.</p>",
+  "other": {
+   "A": "<p>Grounding fixes the potential on the surface. The normal field can vary as induced charge redistributes.</p>",
+   "B": "<p>Uniqueness applies to many shapes. The difficulty for an irregular surface is finding images that satisfy its boundary condition.</p>",
+   "C": "<p>A nearby point source commonly induces more charge per area on the nearest part of a grounded surface.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "A",
