@@ -332,42 +332,82 @@ Feynman.add('2-28', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 20,
-  "why": "<p>With constant velocity the acceleration and all its derivatives vanish. The shell’s inertial and radiation-reaction terms both vanish. This allows a nonzero local outward electrostatic pressure whose vector sum over the sphere is zero.</p>"
+  "why": "<p>With constant velocity the acceleration and all its derivatives vanish. The shell’s inertial and radiation-reaction terms both vanish. This allows a nonzero local outward electrostatic pressure whose vector sum over the sphere is zero.</p>",
+  "other": {
+   "B": "<p>Constant speed on a circle requires a changing velocity vector. Both acceleration and the time derivative of acceleration are nonzero.</p>",
+   "C": "<p>The derivative term vanishes for constant acceleration, but a finite charged shell still has the inertial term <span class=\"fl-inline\">-m_{\\rm em}\\mathbf a</span>.</p>",
+   "D": "<p>Oscillation produces nonzero self-force terms during the cycle. A zero average of a component does not make it zero at each instant.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 21,
-  "why": "<p>In addition to the divergent acceleration term, the expansion contains <span class=\"fl-inline\">q^2\\dot{\\mathbf a}/(6\\pi\\epsilon_0c^3)</span>. Its coefficient is independent of the shell radius. Higher finite-size corrections vanish in the smooth-motion limit.</p>"
+  "why": "<p>In addition to the divergent acceleration term, the expansion contains <span class=\"fl-inline\">q^2\\dot{\\mathbf a}/(6\\pi\\epsilon_0c^3)</span>. Its coefficient is independent of the shell radius. Higher finite-size corrections vanish in the smooth-motion limit.</p>",
+  "other": {
+   "A": "<p>For fixed charge the field inertia grows as the inverse radius and has no finite point limit.</p>",
+   "C": "<p>With smooth prescribed motion this correction vanishes in proportion to the radius.</p>",
+   "D": "<p>A drag force on a freely translating shell would pick out a preferred inertial frame. The expansion starts with acceleration.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 21,
-  "why": "<p>By the product rule, <span class=\"fl-inline\">\\dot{\\mathbf a}\\cdot\\mathbf v</span> equals the derivative of <span class=\"fl-inline\">\\mathbf a\\cdot\\mathbf v</span> minus <span class=\"fl-inline\">|\\mathbf a|^2</span>. The derivative integrates to zero over a period. The mechanical power therefore has the opposite sign to the outward radiation flux.</p><span class=\"fl-display\">\\langle\\mathbf F_r\\cdot\\mathbf v\\rangle=-K\\langle|\\mathbf a|^2\\rangle=-\\langle P_{\\rm rad}\\rangle</span>"
+  "why": "<p>By the product rule, <span class=\"fl-inline\">\\dot{\\mathbf a}\\cdot\\mathbf v</span> equals the derivative of <span class=\"fl-inline\">\\mathbf a\\cdot\\mathbf v</span> minus <span class=\"fl-inline\">|\\mathbf a|^2</span>. The derivative integrates to zero over a period. The mechanical power therefore has the opposite sign to the outward radiation flux.</p><span class=\"fl-display\">\\langle\\mathbf F_r\\cdot\\mathbf v\\rangle=-K\\langle|\\mathbf a|^2\\rangle=-\\langle P_{\\rm rad}\\rangle</span>",
+  "other": {
+   "A": "<p>The Larmor power counts energy leaving the system. The mechanical reaction removes that energy over a full cycle, so its average work is negative.</p>",
+   "B": "<p>Averaging the acceleration first erases the oscillation. The radiated power depends on the average <b>square</b>, which remains positive.</p>",
+   "C": "<p>Integrating the product rule leaves exactly one negative copy of the mean acceleration squared. Both power expressions have the same coefficient.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Its integral is the final value of <span class=\"fl-inline\">\\mathbf a\\cdot\\mathbf v</span> minus its initial value. Both velocity and acceleration recur after a full period, so the endpoint contribution vanishes. The average reaction power then balances the radiated power with the opposite sign.</p>"
+  "why": "<p>Its integral is the final value of <span class=\"fl-inline\">\\mathbf a\\cdot\\mathbf v</span> minus its initial value. Both velocity and acceleration recur after a full period, so the endpoint contribution vanishes. The average reaction power then balances the radiated power with the opposite sign.</p>",
+  "other": {
+   "A": "<p>A growing speed can give different initial and final values of <span class=\"fl-inline\">\\mathbf a\\cdot\\mathbf v</span>. For constant acceleration from rest the final value is <span class=\"fl-inline\">|\\mathbf a|^2 t</span>.</p>",
+   "B": "<p>Starting at rest makes the first endpoint zero. The later endpoint can have a nonzero projection of acceleration on velocity.</p>",
+   "D": "<p>The boundary term contains velocity and acceleration. A trajectory can revisit a position with different values of both.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Use the leading equation <span class=\"fl-inline\">m\\mathbf a=\\mathbf F_{\\rm ext}</span> inside the small derivative correction. To first order, <span class=\"fl-inline\">m\\mathbf a\\simeq\\mathbf F_{\\rm ext}+\\tau\\dot{\\mathbf F}_{\\rm ext}</span>. This reduces the derivative order and keeps only terms controlled by the slow-variation approximation.</p>"
+  "why": "<p>Use the leading equation <span class=\"fl-inline\">m\\mathbf a=\\mathbf F_{\\rm ext}</span> inside the small derivative correction. To first order, <span class=\"fl-inline\">m\\mathbf a\\simeq\\mathbf F_{\\rm ext}+\\tau\\dot{\\mathbf F}_{\\rm ext}</span>. This reduces the derivative order and keeps only terms controlled by the slow-variation approximation.</p>",
+  "other": {
+   "A": "<p>Retaining the growing homogeneous part gives a nonzero acceleration even after the force has ended. This is the runaway motion to be excluded.</p>",
+   "B": "<p>Increasing a positive <span class=\"fl-inline\">\\tau</span> changes the time scale of <span class=\"fl-inline\">e^{t/\\tau}</span> but leaves the growing solution in the equation.</p>",
+   "D": "<p>Reversing the applied force changes the driven motion. The force-free homogeneous equation still admits the same runaway.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 23,
-  "why": "<p>In a driven periodic experiment, measure the energy supplied by the drive and compare it with the energy radiated over a cycle. Once the mechanical and near-field energies repeat, the extra input work must account for the outgoing radiation.</p>"
+  "why": "<p>In a driven periodic experiment, measure the energy supplied by the drive and compare it with the energy radiated over a cycle. Once the mechanical and near-field energies repeat, the extra input work must account for the outgoing radiation.</p>",
+  "other": {
+   "A": "<p>A uniformly translating charge in vacuum has no acceleration radiation. An extra drag in that case would introduce a new problem.</p>",
+   "B": "<p>Radiation carries energy and momentum away while the source's electric charge is conserved.</p>",
+   "C": "<p>A stationary and an accelerating charge can occupy the same position. Their radiation powers need not agree.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 24,
-  "why": "<p>When the fields are small compared with the nonlinear scale, expanding the field energy leaves the ordinary quadratic Maxwell term at leading order. The familiar linear field equations and superposition must then be recovered to that accuracy.</p>"
+  "why": "<p>When the fields are small compared with the nonlinear scale, expanding the field energy leaves the ordinary quadratic Maxwell term at leading order. The familiar linear field equations and superposition must then be recovered to that accuracy.</p>",
+  "other": {
+   "A": "<p>In the weak static field of a localized charge, the leading Maxwell field still has its inverse-square dependence on distance.</p>",
+   "B": "<p>Weak sources give a weak response proportional to the source strength at leading order. An identically vanishing response would miss that term.</p>",
+   "D": "<p>Mixing comes from nonlinear corrections. Those corrections become small relative to the linear term as the amplitudes decrease.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Treating future source values as inputs to an earlier measurement raises a causality problem. An advanced Green function can be used mathematically with final boundary conditions. A physical model must explain how its global conditions reproduce observed causal responses.</p>"
+  "why": "<p>Treating future source values as inputs to an earlier measurement raises a causality problem. An advanced Green function can be used mathematically with final boundary conditions. A physical model must explain how its global conditions reproduce observed causal responses.</p>",
+  "other": {
+   "A": "<p>Both advanced and retarded Green functions solve the same local differential equation. Their support in time is different.</p>",
+   "B": "<p>Vacuum electromagnetic energy is a sum of squares with positive coefficients. A reversal of energy flow need not change the sign of stored energy.</p>",
+   "C": "<p>An advanced solution depends on a later source state even for a source whose entire motion remains slower than light.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "C",

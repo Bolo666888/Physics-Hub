@@ -487,8 +487,8 @@ Feynman.add('2-28', 'practice', {
    "choices": [
     "The advanced Green function violates the local wave equation by definition.",
     "Every advanced field has negative electromagnetic energy density.",
-    "Advanced fields necessarily have different electric charge units.",
-    "It raises causality and global-boundary questions."
+    "They require charges to move faster than light.",
+    "They depend on future source data and require a physical account of the boundary conditions."
    ],
    "section": "5"
   },
