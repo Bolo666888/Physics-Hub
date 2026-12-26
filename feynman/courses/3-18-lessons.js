@@ -244,21 +244,21 @@ Feynman.add('3-18', 'lessons', [
     "heading": "What we can measure"
    },
    {
-    "body": "<p>Verify nonnegativity, the axial zeros at <i>θ=0,π</i>, the <i>sin<sup>2</sup>θ</i> dipole limit for <i>j=1</i>, and the <i>0,π/2,π</i> nodes for <i>j=2</i>. Normalize with the solid-angle measure only after fixing the overall reduced matrix element.</p>",
-    "heading": "Independent checks"
+    "body": "<p>Let <span class=\"fl-inline\">x=\\cos\\theta</span>. At either pole, <span class=\"fl-inline\">1-x^2=0</span> forces both helicity amplitudes to vanish. At the equator, <span class=\"fl-inline\">P'_1(0)=1</span> but <span class=\"fl-inline\">P'_2(0)=0</span>. Thus a dipole peaks there while a quadrupole has its third angular zero, in addition to the two poles.</p><p>To compare shapes with the same total count, integrate over solid angle. With azimuthal symmetry a strip of width <span class=\"fl-inline\">dx</span> subtends <span class=\"fl-inline\">2\\pi\\,dx</span> when the integration runs from <span class=\"fl-inline\">x=-1</span> to <span class=\"fl-inline\">1</span>.</p>",
+    "heading": "Checks at the axis and equator"
    },
    {
     "body": "<p>Incomplete alignment, mixed <i>m</i> populations, multipole mixing, cascades, and detector geometry modify the ideal squared-polynomial curve.</p>",
     "heading": "Domain of validity"
    },
    {
-    "body": "<p>The zero-to-zero coefficient <span class=\"fl-inline\">d^{j}_{00}</span><i>=P<sub>j</sub></i> would describe a scalar <i>m'=0</i> channel; substituting it for a gamma ray invents a forbidden longitudinal photon polarization.</p>",
-    "heading": "Common mistake",
+    "body": "<p>The rotation element <span class=\"fl-inline\">d^j_{00}=P_j(\\cos\\theta)</span> projects back onto zero angular momentum along the new axis. A real photon has no helicity-zero channel. Its intensity requires the two transverse projections.</p>",
+    "heading": "A misleading return probability",
     "kind": "alert"
    },
    {
-    "body": "<p>Fit corrected angular counts to helicity-summed <i>|</i><span class=\"fl-inline\">d^{j}_{1,0}</span><i>|<sup>2</sup>+|</i><span class=\"fl-inline\">d^{j}_{-1,0}</span><i>|<sup>2</sup></i> forms, then test robustness to alignment and multipole mixing.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-10-20.webp\" alt=\"The scalar spin-one curve vanishes at the center. The spin-two curve has two symmetric zeros. Both rise to the same height at the ends.\"></button><figcaption>These curves show the scalar return probabilities <span class=\"fl-inline\">P_j(x)^2</span> for <span class=\"fl-inline\">j=1,2</span>, with <span class=\"fl-inline\">x=\\cos\\theta</span>. Use them for comparison. An aligned source emitting a real photon to a spin-zero daughter has a dark axis even at <span class=\"fl-inline\">x=\\pm1</span>.</figcaption></figure>",
-    "heading": "Applications"
+    "body": "<p>Start with the scalar return probabilities in the graph. Both reach unity at the ends of the horizontal axis. That single feature rules out either curve as the photon distribution for this aligned source.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-10-20.webp\" alt=\"The scalar spin-one curve vanishes at the center. The spin-two curve has two symmetric zeros. Both rise to the same height at the ends.\"></button><figcaption>These curves show the scalar return probabilities <span class=\"fl-inline\">P_j(x)^2</span> for <span class=\"fl-inline\">j=1,2</span>, with <span class=\"fl-inline\">x=\\cos\\theta</span>. Use them for comparison. An aligned source emitting a real photon to a spin-zero daughter has a dark axis even at <span class=\"fl-inline\">x=\\pm1</span>.</figcaption></figure><p>For photon counts, integrate <span class=\"fl-inline\">|d^j_{1,0}|^2+|d^j_{-1,0}|^2</span> over each detector bin with its measured efficiency. Test the inferred spin against imperfect alignment. If the final spin permits multiple radiation orders, also test for mixing.</p>",
+    "heading": "Comparing angular distributions"
    },
    {
     "body": "<p>An aligned sample is prepared in <span class=\"fl-inline\">|j,0\\rangle</span> and decays by emission of one photon to a spin-zero state. In addition to zeros on the axis, the detector sees dark cones at approximately <span class=\"fl-inline\">63^\\circ</span> and <span class=\"fl-inline\">117^\\circ</span> with a nonzero equatorial count. Test a candidate <span class=\"fl-inline\">j=3</span>.</p><p>The angular intensity is proportional to <span class=\"fl-inline\">(1-x^2)[P'_j(x)]^2</span> with <span class=\"fl-inline\">x=\\cos\\theta</span>. Differentiate <span class=\"fl-inline\">P_3(x)=(5x^3-3x)/2</span>.</p><span class=\"fl-display\">I_3(\\theta)\\propto(1-x^2)(5x^2-1)^2.</span><p>The internal zeros occur at <span class=\"fl-inline\">x=\\pm1/\\sqrt5</span>, corresponding to <span class=\"fl-inline\">63.4^\\circ</span> and <span class=\"fl-inline\">116.6^\\circ</span>. At the equator <span class=\"fl-inline\">x=0</span> the expression remains positive. This matches the observation under the assumed pure alignment and transition.</p>",
@@ -276,6 +276,17 @@ Feynman.add('3-18', 'lessons', [
     "kind": "check",
     "body": "<p>A detector bins the interval <span class=\"fl-inline\">-h&lt;x&lt;h</span> uniformly in <span class=\"fl-inline\">x=\\cos\\theta</span>. For a spin-two pattern scaled to <span class=\"fl-inline\">I=x^2(1-x^2)</span>, what mean intensity does this equatorial bin report? How does a narrow bin respond when its width is halved?</p>",
     "answer": "<p>Divide the integral by the bin width. Symmetry turns the integral into twice the positive half.</p><span class=\"fl-display\">\\bar I=\\frac1h\\int_0^h(x^2-x^4)\\,dx=\\frac{h^2}{3}-\\frac{h^4}{5}.</span><p>The leading term is quadratic, so halving a small width reduces the mean to about one-quarter. The exact point at the equator is dark even though this bin has counts.</p>"
+   },
+   {
+    "heading": "Worked example · A dark band in a scalar pattern",
+    "kind": "example",
+    "body": "<p><b>Problem.</b> A nucleus in <span class=\"fl-inline\">j=2,m=0</span> emits a photon to a spin-zero daughter. A narrow detector points at <span class=\"fl-inline\">x=\\cos\\theta=1/\\sqrt3</span>, a zero of the scalar curve. What fraction of the peak photon intensity should it see in the small-aperture limit?</p><p><b>Solution.</b> At this angle <span class=\"fl-inline\">P_2(x)=(3x^2-1)/2</span> vanishes, but <span class=\"fl-inline\">P'_2(x)=3x</span> does not. Sum over the two transverse photon polarizations and suppress the common strength.</p><span class=\"fl-display\">I_2(x)=3x^2(1-x^2).</span><span class=\"fl-display\">I_2(1/\\sqrt3)=3\\cdot\\frac13\\cdot\\frac23=\\frac23.</span><p>Write <span class=\"fl-inline\">u=x^2</span>. Completing the square locates both bright cones and gives the peak height.</p><span class=\"fl-display\">I_2=\\frac34-3\\left(u-\\frac12\\right)^2.</span><p>The detector sees <span class=\"fl-inline\">(2/3)/(3/4)=8/9</span> of the peak at equal solid angle and efficiency. A node of the scalar return probability can lie in a bright part of the photon pattern.</p>"
+   },
+   {
+    "heading": "Self-check · Equal counts from two pure multipoles",
+    "kind": "check",
+    "body": "<p>Two aligned sources emit the same total number of photons, one in a dipole transition and the other in a quadrupole transition, each to spin zero. At which nonaxial directions would identical narrow detectors record equal rates?</p>",
+    "answer": "<p>Normalize each intensity over <span class=\"fl-inline\">-1\\le x\\le1</span>. The azimuthal factor cancels, but the two integrals are different.</p><span class=\"fl-display\">\\int_{-1}^{1}(1-x^2)\\,dx=\\frac43,</span><span class=\"fl-display\">\\int_{-1}^{1}3x^2(1-x^2)\\,dx=\\frac45.</span><p>Away from the poles the common factor <span class=\"fl-inline\">1-x^2</span> cancels. Equate the remaining factors.</p><span class=\"fl-display\">\\frac34=\\frac{15}{4}x^2\\quad\\Rightarrow\\quad x=\\pm\\frac1{\\sqrt5}.</span><p>The angles are approximately <span class=\"fl-inline\">63.4^\\circ</span> and <span class=\"fl-inline\">116.6^\\circ</span>. The two patterns also agree at the poles, where both rates vanish.</p>"
    }
   ]
  },
