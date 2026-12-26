@@ -159,7 +159,7 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>In the same passive <span class=\"fl-inline\">y</span> convention, a rotation of the axes by <span class=\"fl-inline\">+\\pi/2</span> gives which ordered pair <span class=\"fl-inline\">(C'_+,C'_-)</span>?</p>",
+   "prompt": "<p>In the chapter's passive <span class=\"fl-inline\">y</span> convention, a rotation of the axes by <span class=\"fl-inline\">+\\pi/2</span> gives which ordered pair <span class=\"fl-inline\">(C'_+,C'_-)</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">(C_+,C_-)</span>",
     "<span class=\"fl-inline\">(C_++C_-,-C_++C_-)</span>",
@@ -231,48 +231,48 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>Two normalized spinors have equal component magnitudes but different relative phases. Are they necessarily the same state?</p>",
+   "prompt": "<p>Two normalized spinors have identical nonzero component magnitudes in the <span class=\"fl-inline\">z</span> basis and different relative phases modulo <span class=\"fl-inline\">2\\pi</span>. What can an experiment reveal?</p>",
    "choices": [
-    "Equal populations in one basis determine the full state.",
-    "The spinors can describe different azimuthal directions.",
-    "All phases of a two-component state are global.",
-    "One of the spinors must have lost normalization."
+    "Their spin probabilities agree for every analyzer axis.",
+    "Their Bloch vectors have different azimuths.",
+    "Their difference can always be removed by a global phase.",
+    "Their total spin probabilities differ."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Why do finite rotations about <i>x</i> and <i>y</i> generally not commute?</p>",
+   "prompt": "<p>Which property of the Pauli matrices explains why finite rotations about <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> generally depend on their order?</p>",
    "choices": [
-    "All matrix multiplication is commutative.",
-    "<i>σ<sub>x</sub>σ<sub>y</sub>≠σ<sub>y</sub>σ<sub>x</sub></i>.",
-    "Because normalization fails after the first rotation.",
-    "Because one rotation becomes a probability."
+    "<span class=\"fl-inline\">\\sigma_x\\sigma_y=\\sigma_y\\sigma_x</span>",
+    "<span class=\"fl-inline\">\\sigma_x\\sigma_y=-\\sigma_y\\sigma_x\\ne0</span>",
+    "<span class=\"fl-inline\">\\sigma_x^2=-\\sigma_y^2</span>",
+    "<span class=\"fl-inline\">\\sigma_x^\\dagger=-\\sigma_x</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>What is the active axis-angle rotation unitary?</p>",
+   "prompt": "<p>For a unit axis <span class=\"fl-inline\">\\hat{\\mathbf n}</span> set <span class=\"fl-inline\">N=\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma</span>, <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>. Which matrix actively rotates a spinor through <span class=\"fl-inline\">+\\theta</span>?</p>",
    "choices": [
-    "<i>U=cos(θ/2)I-isin(θ/2)</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b>.",
-    "<i>U=cosθ I-isinθ</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.",
-    "<i>U=I+θ</i> exactly.",
-    "<i>U=|</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b> <i>|<sup>2</sup></i>."
+    "<span class=\"fl-inline\">cI-isN</span>",
+    "<span class=\"fl-inline\">cI+isN</span>",
+    "<span class=\"fl-inline\">\\cos\\theta\\,I-i\\sin\\theta\\,N</span>",
+    "<span class=\"fl-inline\">cI-sN</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Which statement defines the two-to-one relation between spinor matrices in <i>SU(2)</i> and ordinary rotations in <i>SO(3)</i>?</p>",
+   "prompt": "<p>For any <span class=\"fl-inline\">U</span> in <span class=\"fl-inline\">\\mathrm{SU}(2)</span>, which pair of distinct spinor matrices always represents the same rotation of physical vectors?</p>",
    "choices": [
-    "The spinor matrices <i>U</i> and <i>-U</i> produce the same rotation of physical vectors.",
-    "Every spatial rotation has four unrelated probabilities.",
-    "Spinors live in ordinary three-space as classical arrows.",
-    "A <i>2π</i> rotation is physically distinguishable in every isolated measurement."
+    "<span class=\"fl-inline\">U</span> and <span class=\"fl-inline\">-U</span>",
+    "<span class=\"fl-inline\">U</span> and <span class=\"fl-inline\">U^\\dagger</span>",
+    "<span class=\"fl-inline\">U</span> and <span class=\"fl-inline\">U^2</span>",
+    "<span class=\"fl-inline\">U</span> and <span class=\"fl-inline\">U^*</span>"
    ],
    "section": "6"
   },
@@ -291,12 +291,12 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>Which statement about the Bloch sphere is correct?</p>",
+   "prompt": "<p>For a normalized spin-<span class=\"fl-inline\">1/2</span> density matrix, how does the Bloch vector distinguish pure states from mixed states?</p>",
    "choices": [
-    "Every point describes a classical simultaneously definite spin vector.",
-    "Global phase is a visible longitude.",
-    "Pure states lie on its surface, while mixed one-qubit states lie inside.",
-    "An entangled subsystem must always have a surface point."
+    "All physical states have unit Bloch radius.",
+    "Longitude measures the global phase of a pure state.",
+    "Pure states have unit radius and mixed states lie strictly inside the sphere.",
+    "A state with zero Bloch vector has zero probability of being detected."
    ],
    "section": "6"
   },

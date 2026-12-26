@@ -194,9 +194,9 @@ Feynman.add('3-06', 'answers', {
   "page": 9,
   "why": "<p>Take the normalized columns <span class=\"fl-inline\">(1,1)^T/\\sqrt2</span> and <span class=\"fl-inline\">(1,-1)^T/\\sqrt2</span>. Their <span class=\"fl-inline\">z</span> counts are identical, yet their inner product is zero. They represent opposite <span class=\"fl-inline\">x</span> directions, so a positive <span class=\"fl-inline\">x</span> test accepts the first and rejects the second.</p>",
   "other": {
-   "A": "<p>Tomography needs more than one basis.</p>",
-   "C": "<p>Only a common phase is globally irrelevant.</p>",
-   "D": "<p>Both can be normalized.</p>"
+   "A": "<p>An <span class=\"fl-inline\">x</span> test can distinguish the equal superpositions with relative phases zero and <span class=\"fl-inline\">\\pi</span> perfectly, despite their identical <span class=\"fl-inline\">z</span> counts.</p>",
+   "C": "<p>A common factor multiplies both entries and cancels from the ratio <span class=\"fl-inline\">C_-/C_+</span>. A change in that ratio survives any global rephasing.</p>",
+   "D": "<p>The sum <span class=\"fl-inline\">|C_+|^2+|C_-|^2</span> is one in both cases. Changing the relative phase can redistribute counts in another basis while preserving their total.</p>"
   }
  },
  "MCQ-21": {
@@ -204,9 +204,9 @@ Feynman.add('3-06', 'answers', {
   "page": 10,
   "why": "<p>The Pauli products depend on order,</p><span class=\"fl-display\">\\sigma_x\\sigma_y=i\\sigma_z,\\qquad \\sigma_y\\sigma_x=-i\\sigma_z.</span><p>When the rotation matrices are multiplied, the terms containing both sines therefore acquire opposite signs in the two orders. Special angles can make those terms vanish, but generically they survive.</p>",
   "other": {
-   "A": "<p>Matrix products are order sensitive.</p>",
-   "C": "<p>Each rotation remains normalized.</p>",
-   "D": "<p>Both operations are unitary amplitude maps.</p>"
+   "A": "<p>If their generators commuted, so would the two rotation exponentials. The product reverses sign when the axes are exchanged.</p>",
+   "C": "<p>Both squares equal <span class=\"fl-inline\">I</span>. The order dependence comes from the cross term containing one matrix of each kind.</p>",
+   "D": "<p>Both Pauli matrices are Hermitian. Multiplication by <span class=\"fl-inline\">-i</span> in the active generator makes the resulting transformation unitary.</p>"
   }
  },
  "MCQ-22": {
@@ -214,9 +214,9 @@ Feynman.add('3-06', 'answers', {
   "page": 10,
   "why": "<p>Define <span class=\"fl-inline\">N=\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma</span>. For a unit axis, <span class=\"fl-inline\">N^2=I</span>, so even powers of the generator give the identity and odd powers give <span class=\"fl-inline\">N</span>. Group the terms in the active exponential,</p><span class=\"fl-display\">U=e^{-i\\theta N/2}</span><span class=\"fl-display\">=\\cos(\\theta/2)I-i\\sin(\\theta/2)N.</span><p>Negating the angle produces the adjoint, as required for the inverse turn.</p>",
   "other": {
-   "B": "<p>The full angle and vector dimensions are wrong.</p>",
-   "C": "<p>A finite exponential is not exactly first order.</p>",
-   "D": "<p>Squaring loses the direction and rotation phase.</p>"
+   "B": "<p>This is the adjoint of the active operator. It reverses the specified angle and implements the corresponding passive change of axes.</p>",
+   "C": "<p>Using the full angle in these functions gives a spatial rotation by <span class=\"fl-inline\">2\\theta</span>. At <span class=\"fl-inline\">\\theta=2\\pi</span> it would return <span class=\"fl-inline\">I</span> instead of <span class=\"fl-inline\">-I</span>.</p>",
+   "D": "<p>Removing the imaginary factor leaves a cross term in <span class=\"fl-inline\">U^\\dagger U</span>. For example, at <span class=\"fl-inline\">\\theta=\\pi/2</span> this map annihilates a positive eigenstate of <span class=\"fl-inline\">N</span>.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('3-06', 'answers', {
   "page": 10,
   "why": "<p>A physical spin direction is encoded by the Pauli expectations. Replacing a rotation by its negative gives</p><span class=\"fl-display\">(-U)^\\dagger\\sigma_j(-U)=U^\\dagger\\sigma_j U.</span><p>All three expectations therefore rotate in exactly the same way. A coherent reference can still detect a relative sign placed in one arm only.</p>",
   "other": {
-   "B": "<p>The cover concerns group elements, not probability count.</p>",
-   "C": "<p>Spinors are state-space objects.</p>",
-   "D": "<p>The sign is global unless compared with a reference.</p>"
+   "B": "<p>The adjoint implements the inverse rotation. A quarter-turn and its inverse generally send a given direction to different vectors.</p>",
+   "C": "<p>A square applies the rotation twice. Two quarter-turns give a half-turn, which has a different action on a transverse vector.</p>",
+   "D": "<p>Entrywise conjugation can reverse a <span class=\"fl-inline\">z</span> rotation. For real rotation matrices it can even give back the same matrix, so this cannot specify the distinct pair.</p>"
   }
  },
  "MCQ-24": {
@@ -244,9 +244,9 @@ Feynman.add('3-06', 'answers', {
   "page": 11,
   "why": "<p>For a two-state system write <span class=\"fl-inline\">\\rho=(I+\\mathbf s\\cdot\\boldsymbol\\sigma)/2</span>. Squaring and tracing gives</p><span class=\"fl-display\">\\operatorname{Tr}(\\rho^2)=\\frac{1+|\\mathbf s|^2}{2}.</span><p>Pure states have trace of the square equal to one and hence unit Bloch radius. A mixed state gives a smaller value and an interior vector.</p>",
   "other": {
-   "A": "<p>The sphere encodes measurement probabilities, not hidden components.</p>",
-   "B": "<p>Global phase is omitted.</p>",
-   "D": "<p>Entanglement can make the reduced state mixed and shorten the vector.</p>"
+   "A": "<p>Equal probabilities for opposite pure states give <span class=\"fl-inline\">\\rho=I/2</span> and radius zero. Convex mixtures can have a radius below one.</p>",
+   "B": "<p>A global phase cancels in <span class=\"fl-inline\">|\\psi\\rangle\\langle\\psi|</span>. Away from the poles it is the relative phase of the two components that determines longitude.</p>",
+   "D": "<p>At the center <span class=\"fl-inline\">\\rho=I/2</span> still has trace one. An analyzer along any direction finds the two outcomes equally often.</p>"
   }
  },
  "MCQ-26": {
@@ -255,7 +255,7 @@ Feynman.add('3-06', 'answers', {
   "why": "<p>Apply the projectors separately to <span class=\"fl-inline\">|\\psi\\rangle=a|+\\rangle+b|-\\rangle</span>. The first returns <span class=\"fl-inline\">a|+\\rangle</span> and the second <span class=\"fl-inline\">b|-\\rangle</span>. Their sum is the original state, including the relative phase of its two components.</p>",
   "other": {
    "A": "<p>A complete projector sum is the identity, not the zero operator.</p>",
-   "B": "<p>Completeness includes both basis projectors.</p>",
+   "B": "<p>The positive projector returns only the positive component. The second projector restores the negative component with its original amplitude.</p>",
    "D": "<p>Identity action preserves normalization rather than multiplying it.</p>"
   }
  },
@@ -274,7 +274,7 @@ Feynman.add('3-06', 'answers', {
   "page": 12,
   "why": "<p>Swapping bra and ket conjugates the overlap. Thus <span class=\"fl-inline\">(i/2)^*=-i/2</span>. Both directions give probability <span class=\"fl-inline\">1/4</span>. The sign change is visible in an interference calculation even though either overlap alone has the same squared magnitude.</p>",
   "other": {
-   "A": "<p>The reverse requires complex conjugation.</p>",
+   "A": "<p>Interchanging the bra and ket reverses the sign of the imaginary part. Here the entire overlap is imaginary.</p>",
    "C": "<p>Probability is the absolute square, not the reverse amplitude.</p>",
    "D": "<p>Reciprocal and conjugate are different operations.</p>"
   }
@@ -295,7 +295,7 @@ Feynman.add('3-06', 'answers', {
   "why": "<p>The entries of <span class=\"fl-inline\">R^\\dagger R</span> are inner products of the columns of <span class=\"fl-inline\">R</span>. Ones on the diagonal enforce unit length and zeros off the diagonal enforce orthogonality. Consequently every pair of transformed vectors has the same overlap as before.</p>",
   "other": {
    "B": "<p>The unitary diagonal matrix <span class=\"fl-inline\">\\operatorname{diag}(1,i)</span> squares to <span class=\"fl-inline\">\\operatorname{diag}(1,-1)</span>, so a second application need not undo the first.</p>",
-   "C": "<p>Unitary need not mean Hermitian.</p>",
+   "C": "<p>Hermiticity alone allows matrices such as <span class=\"fl-inline\">2I</span>, which doubles all vector lengths. Conversely <span class=\"fl-inline\">iI</span> preserves all inner products without being Hermitian.</p>",
    "D": "<p>A unitary matrix has nonzero determinant of unit modulus.</p>"
   }
  },
