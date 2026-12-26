@@ -454,9 +454,9 @@ Feynman.add('3-10', 'answers', {
   "page": 20,
   "why": "<p>In an adiabatic magnetic gradient the spin energies depend on position. With <span class=\"fl-inline\">E_\\pm=\\mp\\mu B(\\mathbf r)</span> the branch forces are</p><span class=\"fl-display\">\\mathbf F_\\pm=-\\nabla E_\\pm=\\pm\\mu\\nabla B.</span><p>Different impulses can then correlate the spin and spatial wave packets while preserving joint norm.</p>",
   "other": {
-   "A": "<p>A gradient couples internal energy to motion.</p>",
-   "B": "<p>Magnetic moments feel field gradients.</p>",
-   "C": "<p>The full evolution remains normalized.</p>"
+   "A": "<p>Opposite spin energies produce opposite phase gradients. The resulting momentum changes can separate the two packets.</p>",
+   "B": "<p>A permanent magnetic moment can have a position-dependent energy even on a neutral particle. Its negative gradient supplies a force.</p>",
+   "C": "<p>A detector selecting only one path can lose counts. Counting both paths in the isolated model recovers the full probability.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('3-10', 'answers', {
   "page": 20,
   "why": "<p>The term <span class=\"fl-inline\">h_0I</span> commutes with the traceless part and multiplies all amplitudes by <span class=\"fl-inline\">e^{-ih_0t/\\hbar}</span>. Multiplying by the conjugate to compute a probability cancels that factor, so every closed-system probability is unchanged.</p>",
   "other": {
-   "B": "<p>Identity shifts both levels equally.</p>",
-   "C": "<p>It cannot change the effective axis.</p>",
-   "D": "<p>A common phase cancels from closed probabilities.</p>"
+   "B": "<p>The beat uses the difference of the energy eigenvalues. Adding the same <span class=\"fl-inline\">h_0</span> to both leaves the difference fixed.</p>",
+   "C": "<p>A term in <span class=\"fl-inline\">\\sigma_z</span> would change the axis for a transverse Hamiltonian. The identity has no preferred spin direction.</p>",
+   "D": "<p>The extra factor has unit modulus and the eigenvectors are unchanged, so both energy probabilities stay fixed.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('3-10', 'answers', {
   "page": 20,
   "why": "<p>For nonzero <span class=\"fl-inline\">\\mathbf h</span>, a Bloch vector parallel to <span class=\"fl-inline\">\\mathbf h</span> represents the eigenket of energy <span class=\"fl-inline\">h_0+|\\mathbf h|</span>. Evolution multiplies that ket by one phase. Equivalently, the cross product of the axis and the Bloch vector vanishes.</p>",
   "other": {
-   "A": "<p>There is no transverse component to trace out a circle, even though the Hamiltonian has a nonzero energy gap.</p>",
-   "C": "<p>No instantaneous antipodal jump occurs.</p>",
-   "D": "<p>Unitary evolution preserves norm.</p>"
+   "A": "<p>A great circle requires an initial vector perpendicular to the axis. Here there is no transverse component to rotate.</p>",
+   "C": "<p>Every rotation about an axis leaves vectors along that axis unchanged, including a half-turn.</p>",
+   "D": "<p>The state is an eigenket and stays pure. A pure two-state system has a Bloch vector of unit length.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('3-10', 'answers', {
   "page": 21,
   "why": "<p>Torque predicts how the mean spin direction turns. For example, the equation <span class=\"fl-inline\">\\dot{\\mathbf s}=\\gamma\\,\\mathbf s\\times\\mathbf B</span> describes precession of <span class=\"fl-inline\">\\mathbf s=\\langle\\mathbf S\\rangle</span>. A single analyzer still produces discrete results, and the spinor contains phase information beyond the arrow.</p>",
   "other": {
-   "B": "<p>The vector is only an expectation-value analogy.</p>",
-   "C": "<p>Noncommuting components are not jointly definite.</p>",
-   "D": "<p>Spinor half-angle topology remains essential.</p>"
+   "B": "<p>The mean varies continuously. Each individual projective measurement still yields one of two discrete results.</p>",
+   "C": "<p>An eigenstate of one spin component has uncertain transverse components. A mean vector does not give three simultaneous outcomes.</p>",
+   "D": "<p>The classical arrow returns to itself. A spinor can acquire a minus sign that is detectable relative to a coherent reference.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('3-10', 'answers', {
   "page": 21,
   "why": "<p>For specified real coefficients and <span class=\"fl-inline\">\\mathbf h\\ne0</span>, the eigenenergies are <span class=\"fl-inline\">h_0\\pm|\\mathbf h|</span>. The eigenstates lie along opposite Bloch directions <span class=\"fl-inline\">\\pm\\hat{\\mathbf h}</span>, and a transverse component rotates at <span class=\"fl-inline\">2|\\mathbf h|/\\hbar</span>. To predict detector counts one also needs the preparation and the measurement operator.</p>",
   "other": {
-   "A": "<p>Distinct physical couplings can give the same numerical matrix. The detector is specified independently.</p>",
-   "B": "<p>A two-state truncation has a domain.</p>",
-   "D": "<p>Transition operators are additional data.</p>"
+   "A": "<p>Different physical systems can realize the same two-by-two matrix. A map from the basis labels to the apparatus is additional information.</p>",
+   "B": "<p>The matrix acts only on the retained pair. It contains no spectrum for other states.</p>",
+   "D": "<p>Even a known gap and eigenvectors require a transition operator and initial population to predict line strengths.</p>"
   }
  },
  "FRQ-01": {

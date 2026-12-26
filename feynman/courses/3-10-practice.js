@@ -543,60 +543,60 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>A beam initially in a spin superposition enters a region where the magnetic field magnitude varies across the beam. What new effect can arise from its magnetic moment?</p>",
+   "prompt": "<p>A neutral beam with a magnetic moment enters a slowly varying field in a superposition of its two local spin states. How can a transverse gradient of the field magnitude affect the beam?</p>",
    "choices": [
-    "Only a faster global phase.",
-    "No force if the particle is electrically neutral.",
-    "Loss of total normalization.",
-    "Spin-dependent force can correlate the internal state with spatial paths."
+    "It adds only the same spatially varying phase to both branches.",
+    "The force vanishes because the particles carry no net charge.",
+    "The gradient alone removes probability from the joint spin and spatial state.",
+    "Opposite transverse forces can correlate the spin components with different paths."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>How does adding a constant <span class=\"fl-inline\">h_0 I</span> to the Hamiltonian affect a closed two-level system?</p>",
+   "prompt": "<p>Add a real constant <span class=\"fl-inline\">h_0I</span> to a closed two-level Hamiltonian. Which effect can be attributed to this term alone?</p>",
    "choices": [
-    "It adds only a common phase.",
-    "It changes the eigenvalue gap.",
-    "It rotates the Bloch vector about a new axis.",
-    "It changes transition probabilities even in a closed isolated system."
+    "A phase factor common to both amplitudes.",
+    "A shift of the beat frequency by <span class=\"fl-inline\">h_0/\\hbar</span>.",
+    "A tilt of the rotation axis toward <span class=\"fl-inline\">z</span>.",
+    "A change in the relative population of the two eigenstates."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>The Bloch vector is initially parallel to the fixed nonzero vector <span class=\"fl-inline\">\\mathbf h</span> in <span class=\"fl-inline\">H=h_0I+\\mathbf h\\cdot\\boldsymbol\\sigma</span>. What trajectory follows?</p>",
+   "prompt": "<p>A pure state’s Bloch vector points along the fixed nonzero vector <span class=\"fl-inline\">\\mathbf h</span> in <span class=\"fl-inline\">H=h_0I+\\mathbf h\\cdot\\boldsymbol\\sigma</span>. What motion follows?</p>",
    "choices": [
-    "It precesses at the maximum rate around itself.",
-    "Its Bloch direction remains fixed while the ket gains only phase.",
-    "It moves to the antipodal state immediately.",
-    "It loses normalization."
+    "It traces a great circle at angular rate <span class=\"fl-inline\">2\\lvert\\mathbf h\\rvert/\\hbar</span>.",
+    "It stays fixed while the ket evolves by a phase.",
+    "It reverses after a rotation by <span class=\"fl-inline\">\\pi</span> about <span class=\"fl-inline\">\\mathbf h</span>.",
+    "It gradually shrinks to zero."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Which part of a classical picture remains useful for electron spin in a uniform field?</p>",
+   "prompt": "<p>Which prediction can the classical torque equation give for electron spin in a uniform field?</p>",
    "choices": [
-    "A vector precessing under torque can visualize expectation-value direction, if it is not treated as microscopic mechanism.",
-    "The electron is literally an extended sphere after all.",
-    "All three spin components become simultaneously definite.",
-    "The half-angle and <i>4π</i> features disappear."
+    "The time dependence of the mean spin direction.",
+    "A continuously variable value of each individual spin projection measured along a fixed axis.",
+    "Simultaneously sharp values of all three spin components.",
+    "The sign of the spinor relative to an unrotated reference after a <span class=\"fl-inline\">2\\pi</span> rotation."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A system is modeled by a known constant <span class=\"fl-inline\">H=h_0I+\\mathbf h\\cdot\\boldsymbol\\sigma</span> with real coefficients and <span class=\"fl-inline\">\\mathbf h\\ne0</span>. What can be inferred before specifying its microscopic interpretation?</p>",
+   "prompt": "<p>A constant <span class=\"fl-inline\">H=h_0I+\\mathbf h\\cdot\\boldsymbol\\sigma</span> is specified with real coefficients and <span class=\"fl-inline\">\\mathbf h\\ne0</span>. Which predictions follow without knowing what physical system the two basis states represent?</p>",
    "choices": [
-    "The microscopic coupling mechanism and measured operator are determined uniquely.",
-    "The model is guaranteed exact at arbitrary energy.",
-    "Its two energies, gap, eigenstate axis, and ideal Bloch rotation can be inferred, but not the physical meaning of its observables.",
-    "Every transition intensity follows from the gap alone."
+    "The microscopic origin of each coupling and the physical orientation of the apparatus.",
+    "The energies of all higher levels omitted from the model.",
+    "The two energies, the eigenstate axis in Bloch coordinates and the rate of ideal transverse rotation.",
+    "The absolute intensity of every spectral line."
    ],
    "section": "6"
   },
