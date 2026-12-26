@@ -54,7 +54,7 @@ Feynman.add('1-46', 'answers', {
   "page": 4,
   "why": "<p>Activity counts every event once, whichever way it goes. Therefore</p><span class=\"fl-display\">r_++r_-=90+90=180\\,\\mathrm{s^{-1}}.</span><p>The signed rate <span class=\"fl-inline\">r_+-r_-</span> vanishes. Over one second one expects 180 events in total and zero net steps on average.</p>",
   "other": {
-   "B": "<p>This counts only one direction.</p>",
+   "B": "<p>The reverse events still count toward activity. In a second the expected counts are <span class=\"fl-inline\">90</span> forward and <span class=\"fl-inline\">90</span> backward, even when their signed sum is zero.</p>",
    "C": "<p>Only the net rate is zero; transitions continue.</p>",
    "D": "<p>Activity is a nonnegative count rate.</p>"
   }
@@ -124,7 +124,7 @@ Feynman.add('1-46', 'answers', {
   "page": 6,
   "why": "<p>The signed step current is <span class=\"fl-inline\">r_+-r_-</span>. At the stall torque it crosses zero, so the two positive rates are equal. A small increase in the resisting load reduces the forward rate and reverses the current. A small decrease restores forward operation.</p>",
   "other": {
-   "A": "<p>Thermal transitions continue at stall.</p>",
+   "A": "<p>The pawl can still lift and fall at the stall torque. Equal forward and backward rates cancel the mean motion without stopping the thermal fluctuations.</p>",
    "C": "<p>Two reservoirs remain part of the reversible engine.</p>",
    "D": "<p>Exactly at stall the net work and net input heat both vanish, giving an undefined ratio. Approaching stall from forward operation gives the Carnot efficiency.</p>"
   }
@@ -165,7 +165,7 @@ Feynman.add('1-46', 'answers', {
   "why": "<p>The expected excess of forward events is <span class=\"fl-inline\">80-50=30</span> per second. Each advances the axle through <span class=\"fl-inline\">0.015</span> radians, giving</p><span class=\"fl-display\">\\omega=\\theta(r_+-r_-)=0.45\\,\\mathrm{rad/s}.</span><p>The sum of rates would count all events, including pairs that cancel in the signed displacement.</p>",
   "other": {
    "B": "<p>This uses the sum of rates and therefore measures activity rather than drift.</p>",
-   "C": "<p>This omits the step angle.</p>",
+   "C": "<p>The number <span class=\"fl-inline\">30</span> measures net teeth per second. Multiplication by <span class=\"fl-inline\">0.015\\,\\mathrm{rad}</span> per tooth converts that count to angular velocity.</p>",
    "D": "<p>The forward rate is larger, so the sign is positive under the stated convention.</p>"
   }
  },
@@ -176,7 +176,7 @@ Feynman.add('1-46', 'answers', {
   "other": {
    "A": "<p>The reversible load can be finite.</p>",
    "B": "<p>Forward and backward heat exchanges continue microscopically.</p>",
-   "C": "<p>Entropy remains finite and balanced.</p>"
+   "C": "<p>Stall follows from cancellation of directed step currents. In the reversible limit a cycle transfers entropy between reservoirs with zero net production.</p>"
   }
  },
  "MCQ-19": {
@@ -215,8 +215,8 @@ Feynman.add('1-46', 'answers', {
   "why": "<p>At zero load the forward and reverse rates have the same positive barrier but use different bath temperatures. With a common attempt rate and <span class=\"fl-inline\">T_2&gt;T_1</span>,</p><span class=\"fl-display\">e^{-\\varepsilon/(k_BT_2)}&gt;e^{-\\varepsilon/(k_BT_1)}.</span><p>The hotter pawl initiates more backward steps. The mean angular velocity becomes negative with the original tooth direction defined as positive.</p>",
   "other": {
    "A": "<p>The hotter pawl lifts more often, favoring reverse motion.</p>",
-   "B": "<p>Unequal temperatures break equilibrium balance.</p>",
-   "C": "<p>Activated rates remain finite.</p>"
+   "B": "<p>At equal temperatures the two activated rates match for zero load. Heating the pawl side increases the reverse rate relative to the forward one.</p>",
+   "C": "<p>For a positive barrier and finite positive temperature, the Boltzmann factor lies between zero and one. Each rate stays below its finite attempt frequency.</p>"
   }
  },
  "MCQ-23": {
@@ -235,7 +235,7 @@ Feynman.add('1-46', 'answers', {
   "why": "<p>Applying the chain rule once to <span class=\"fl-inline\">x(-t)</span> introduces a minus sign. Applying it twice introduces two,</p><span class=\"fl-display\">v_R(t)=-v(-t),\\quad a_R(t)=a(-t).</span><p>Compare at corresponding points of the original and reversed motions. The acceleration has the same direction and magnitude there.</p>",
   "other": {
    "A": "<p>A ball at its highest point can have zero velocity and still have downward acceleration in both movies.</p>",
-   "C": "<p>Finite smooth trajectories remain finite.</p>",
+   "C": "<p>In the reversed motion <span class=\"fl-inline\">x_R(t)=x(-t)</span>, the second derivative is <span class=\"fl-inline\">a(-t)</span>. A smooth trajectory keeps the same finite acceleration at the corresponding point.</p>",
    "D": "<p>Acceleration remains the second derivative of position.</p>"
   }
  },
@@ -264,9 +264,9 @@ Feynman.add('1-46', 'answers', {
   "page": 10,
   "why": "<p>Initially the two equally probable logical states contribute entropy <span class=\"fl-inline\">k_B\\ln2</span>. Resetting to one known state removes that entropy from a symmetric memory. The bath must receive at least as much,</p><span class=\"fl-display\">\\frac{Q_{\\rm bath}}{T}\\ge k_B\\ln2,</span><span class=\"fl-display\">Q_{\\rm bath}\\ge k_BT\\ln2.</span><p>Equality is the ideal reversible limit for the combined memory and bath.</p>",
   "other": {
-   "A": "<p>The units are not energy.</p>",
+   "A": "<p>Boltzmann's constant has units <span class=\"fl-inline\">\\mathrm{J/K}</span>. Dividing by temperature would give <span class=\"fl-inline\">\\mathrm{J/K^2}</span>, whereas the heat transferred must have units of joules.</p>",
    "B": "<p>A logically irreversible cyclic reset has a nonzero ideal bound for an unknown bit.</p>",
-   "C": "<p>This again has incorrect units.</p>"
+   "C": "<p>This ratio has units <span class=\"fl-inline\">\\mathrm{K^2/J}</span>. The reset heat scale comes from multiplying the lost entropy <span class=\"fl-inline\">k_B\\ln2</span> by the bath temperature.</p>"
   }
  },
  "MCQ-28": {
