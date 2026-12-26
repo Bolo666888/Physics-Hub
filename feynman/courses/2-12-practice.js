@@ -447,12 +447,12 @@ Feynman.add('2-12', 'practice', {
   {
    "id": "MCQ-38",
    "page": 14,
-   "prompt": "<p>What is the ideal tangential speed at the equator of the sphere?</p>",
+   "prompt": "<p>A fixed sphere of radius <span class=\"fl-inline\">a</span> is placed in steady, incompressible, irrotational flow of speed <span class=\"fl-inline\">v_0</span> at infinity. What is the ideal tangential speed on the sphere at the equator relative to the flow axis?</p>",
    "choices": [
-    "<i>3v<sub>0</sub>/2</i>",
-    "<i>v<sub>0</sub>/2</i>",
-    "<i>2v<sub>0</sub></i>",
-    "<i>0</i>"
+    "<span class=\"fl-inline\">3v_0/2</span>",
+    "<span class=\"fl-inline\">v_0/2</span>",
+    "<span class=\"fl-inline\">2v_0</span>",
+    "Zero"
    ],
    "section": "5"
   },
@@ -555,7 +555,7 @@ Feynman.add('2-12', 'practice', {
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Why is the first-harmonic lamp estimate least reliable very near the array?</p>",
+   "prompt": "<p>In the spatial Fourier expansion of illumination from a periodic array of identical lamps, why is the mean plus first harmonic least reliable very close to the array?</p>",
    "choices": [
     "Laplace's equation forbids periodic solutions.",
     "The inverse-square law reverses sign.",

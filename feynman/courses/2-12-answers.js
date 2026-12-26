@@ -24,7 +24,7 @@ Feynman.add('2-12', 'answers', {
   "page": 5,
   "why": "<p>Prescribing <span class=\"fl-inline\">u=g</span> on the boundary fixes the field value at each boundary point. A membrane clamped to a specified height profile and a wall held at a specified temperature both give Dirichlet data.</p>",
   "other": {
-   "A": "<p>That is a Neumann-type condition.</p>",
+   "A": "<p>A specified normal flux constrains a derivative of the field when the conductivity is known. That is a Neumann condition. A specified surface temperature would instead be a Dirichlet condition.</p>",
    "B": "<p>That is a property of the domain equation, not boundary data.</p>",
    "C": "<p>A constant solution is much more restrictive than general Dirichlet data.</p>"
   }
@@ -95,7 +95,7 @@ Feynman.add('2-12', 'answers', {
   "why": "<p>At fixed surface temperatures and radii the steady power through the cylindrical layer is</p><span class=\"fl-display\">G=\\frac{2\\pi KL[T(a)-T(b)]}{\\ln(b/a)}.</span><p>Only <span class=\"fl-inline\">K</span> changes. Replacing it by <span class=\"fl-inline\">2K</span> doubles the power, while the thermal resistance of the layer halves.</p>",
   "other": {
    "A": "<p>That would describe the resistance, not the heat rate at fixed temperature difference.</p>",
-   "C": "<p>Conductivity controls the gradient-to-flux response.</p>",
+   "C": "<p>The two boundary temperatures fix the logarithmic temperature profile. Doubling <span class=\"fl-inline\">K</span> at the same gradient doubles the magnitude of the heat flux <span class=\"fl-inline\">-K\\nabla T</span>.</p>",
    "D": "<p>There is no squared conductivity in the linear model.</p>"
   }
  },
@@ -176,7 +176,7 @@ Feynman.add('2-12', 'answers', {
   "other": {
    "B": "<p>The local derivation works for varying load if slopes stay small.</p>",
    "C": "<p>Mass is irrelevant in static balance and would not justify the geometry.</p>",
-   "D": "<p>Nonzero prescribed heights are allowed.</p>"
+   "D": "<p>A membrane can be shifted vertically without changing its slopes. The small-angle approximation depends on height differences per horizontal distance, so the entire rim may sit above zero.</p>"
   }
  },
  "MCQ-19": {
@@ -224,7 +224,7 @@ Feynman.add('2-12', 'answers', {
   "page": 15,
   "why": "<p>For independent isotropic flight directions and exponentially distributed path lengths <span class=\"fl-inline\">s</span> of mean <span class=\"fl-inline\">\\ell</span>, <span class=\"fl-inline\">\\langle s^2\\rangle=2\\ell^2</span>. In a long time <span class=\"fl-inline\">t</span> there are about <span class=\"fl-inline\">vt/\\ell</span> flights. The cross terms in the mean squared displacement average to zero.</p><span class=\"fl-display\">6Dt\\simeq\\frac{vt}{\\ell}\\,2\\ell^2,\\qquad D\\simeq\\frac{\\ell v}{3}.</span><p>The result has units of area per time.</p>",
   "other": {
-   "A": "<p>The units are inverse time.</p>",
+   "A": "<p>The ratio <span class=\"fl-inline\">v/\\ell</span> counts flights per unit time. A diffusion coefficient must have units of area per time, requiring a further length squared.</p>",
    "B": "<p>The units are fourth power of length per time squared.</p>",
    "D": "<p>The units are time, not area per time.</p>"
   }
@@ -374,7 +374,7 @@ Feynman.add('2-12', 'answers', {
   "page": 22,
   "why": "<p>Differentiating the sphere potential along increasing polar angle gives the signed component</p><span class=\"fl-display\">v_\\theta=-\\frac1r\\partial_\\theta\\psi</span><span class=\"fl-display\">=-v_0\\sin\\theta\\left(1+\\frac{a^3}{2r^3}\\right).</span><p>At <span class=\"fl-inline\">r=a</span> and <span class=\"fl-inline\">\\theta=\\pi/2</span> it equals <span class=\"fl-inline\">-3v_0/2</span>. The requested speed is its positive magnitude.</p>",
   "other": {
-   "B": "<p>This omits the uniform-flow contribution.</p>",
+   "B": "<p>The dipole correction adds <span class=\"fl-inline\">v_0/2</span> to the uniform tangential speed <span class=\"fl-inline\">v_0</span> there. This choice counts only the correction.</p>",
    "C": "<p>The dipole adds half the uniform tangential speed at the equator. A factor of two applies to a different geometry, the circular cylinder.</p>",
    "D": "<p>Zero speed occurs at the stagnation poles, not the equator.</p>"
   }
@@ -396,7 +396,7 @@ Feynman.add('2-12', 'answers', {
   "other": {
    "A": "<p>The mathematical analog uses a zero-normal-flux excluded sphere, not charge on a conductor.</p>",
    "B": "<p>They do, but boundary-layer physics changes the force.</p>",
-   "D": "<p>Mass conservation remains valid.</p>"
+   "D": "<p>Real fluids still obey mass conservation. Viscous stresses and separation can alter the momentum flux in the wake without destroying mass.</p>"
   }
  },
  "MCQ-41": {
@@ -414,7 +414,7 @@ Feynman.add('2-12', 'answers', {
   "page": 24,
   "why": "<p>The distance from an isotropic source of strength <span class=\"fl-inline\">S</span> per solid angle to the patch is <span class=\"fl-inline\">r=\\sqrt{\\rho^2+z^2}</span>. The patch subtends a solid angle per area of <span class=\"fl-inline\">(z/r)/r^2</span>, so</p><span class=\"fl-display\">I_n=\\frac{S}{r^2}\\frac{z}{r}=\\frac{Sz}{(\\rho^2+z^2)^{3/2}}.</span><p>Directly below the source this reduces to <span class=\"fl-inline\">S/z^2</span>.</p>",
   "other": {
-   "A": "<p>This omits the projection cosine.</p>",
+   "A": "<p>Inverse-square spreading gives the flux through a patch normal to the ray. The horizontal patch presents only the fraction <span class=\"fl-inline\">\\cos\\theta=z/r</span> of its area to that ray.</p>",
    "B": "<p>That would project onto a lateral rather than vertical normal.</p>",
    "C": "<p>This grows rather than decays with distance and is dimensionless.</p>"
   }
@@ -466,7 +466,7 @@ Feynman.add('2-12', 'answers', {
   "other": {
    "A": "<p>Periodic harmonic solutions are precisely the basis of the estimate.</p>",
    "B": "<p>Radiant contributions do not reverse sign.</p>",
-   "D": "<p>The spatial average stays finite.</p>"
+   "D": "<p>The mean is fixed by the emitted power per repeat interval. Near the lamps a growing number of nonzero harmonics is needed to represent the narrow peaks.</p>"
   }
  },
  "MCQ-48": {
