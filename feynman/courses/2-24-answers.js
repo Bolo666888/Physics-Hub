@@ -332,42 +332,82 @@ Feynman.add('2-24', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 23,
-  "why": "<p>An evanescent field decays over the distance <span class=\"fl-inline\">1/\\alpha</span>. With a section only that long or shorter, substantial field may reach the next interface and excite a propagating output mode. Transmission usually decreases rapidly as the section length increases.</p>"
+  "why": "<p>In a finite section the field is matched at <b>both</b> ends. For a mode with decay constant <span class=\"fl-inline\">\\alpha&gt;0</span>, the axial dependence can contain both exponentials.</p><span class=\"fl-display\">F(z)=A e^{-\\alpha z}+B e^{\\alpha z}.</span><p>A single decaying wave in a semi-infinite guide carries no average axial power. In a short section the two components can combine to transfer power to the outgoing guide. The coupling is usually much weaker when the length greatly exceeds <span class=\"fl-inline\">1/\\alpha</span>.</p>",
+  "other": {
+   "A": "<p>Exponential decay leaves finite amplitude after a finite distance. The interfaces can excite that field even though no traveling mode exists inside the section.</p>",
+   "B": "<p>The two transitions generally reflect part of the incident power. Transmission depends on the length and the modal coupling at each end.</p>",
+   "C": "<p>A pair of perfectly conducting transitions can transmit power through a short gap. Heating would consume energy.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The axial phase constant tends to zero. Since <span class=\"fl-inline\">\\lambda_g=2\\pi/\\beta</span>, a full cycle of axial phase then takes an increasingly long distance. The transverse pattern still fits the fixed guide width.</p>"
+  "why": "<p>The axial phase constant tends to zero. Since <span class=\"fl-inline\">\\lambda_g=2\\pi/\\beta</span>, a full cycle of axial phase then takes an increasingly long distance. The transverse pattern still fits the fixed guide width.</p>",
+  "other": {
+   "A": "<p>A vanishing axial wave number means the phase advances very slowly in space. A given phase interval then spans a greater distance.</p>",
+   "B": "<p>The width fixes a transverse standing-wave scale. The axial wavelength depends on the drive frequency as well.</p>",
+   "C": "<p>The free-space wavelength remains finite at this positive cutoff frequency. The axial wavelength diverges.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 24,
-  "why": "<p>The ratio is <span class=\"fl-inline\">\\lambda_g/\\lambda_0=1/\\sqrt{1-(f_c/f)^2}</span>. As <span class=\"fl-inline\">f_c/f</span> gets small, it approaches one from above. For example at <span class=\"fl-inline\">10f_c</span> the ratio is about <span class=\"fl-inline\">1.005</span>.</p>"
+  "why": "<p>The ratio is <span class=\"fl-inline\">\\lambda_g/\\lambda_0=1/\\sqrt{1-(f_c/f)^2}</span>. As <span class=\"fl-inline\">f_c/f</span> gets small, it approaches one from above. For example at <span class=\"fl-inline\">10f_c</span> the ratio is about <span class=\"fl-inline\">1.005</span>.</p>",
+  "other": {
+   "B": "<p>A ratio of two would require <span class=\"fl-inline\">f_c/f=\\sqrt{3}/2</span>. That puts the drive close to cutoff.</p>",
+   "C": "<p>For the same frequency the axial wave number is smaller than the free-space wave number. The guide wavelength therefore remains longer.</p>",
+   "D": "<p>This divergence occurs just above cutoff, where <span class=\"fl-inline\">f_c/f</span> approaches one. At much higher frequency that fraction tends to zero.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 24,
-  "why": "<p>A new message requires a change in the wave. In the ideal guide, a narrow packet has <span class=\"fl-inline\">v_g=d\\omega/d\\beta=c^2/v_{\\rm ph}&lt;c</span>. A sudden signal front is also limited by the local electromagnetic propagation speed.</p>"
+  "why": "<p>A new message requires a change in the wave. In the ideal guide, a narrow packet has <span class=\"fl-inline\">v_g=d\\omega/d\\beta=c^2/v_{\\rm ph}&lt;c</span>. A sudden signal front is also limited by the local electromagnetic propagation speed.</p>",
+  "other": {
+   "A": "<p>A strictly monochromatic sinusoid repeats indefinitely. Introducing a new symbol changes the waveform and requires additional frequencies.</p>",
+   "B": "<p>Near cutoff the phase speed increases but the group speed decreases. A localized envelope takes longer to travel a fixed distance.</p>",
+   "C": "<p>The ideal guide has <span class=\"fl-inline\">v_gv_p=c^2</span>. A phase speed above <span class=\"fl-inline\">c</span> puts the group speed below it.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 25,
-  "why": "<p>At cutoff the axial wave number <span class=\"fl-inline\">\\beta</span> tends to zero while <span class=\"fl-inline\">\\omega</span> tends to a positive value. The slope <span class=\"fl-inline\">d\\omega/d\\beta=c^2\\beta/\\omega</span> therefore vanishes. A narrow packet travels ever more slowly along the guide.</p>"
+  "why": "<p>At cutoff the axial wave number <span class=\"fl-inline\">\\beta</span> tends to zero while <span class=\"fl-inline\">\\omega</span> tends to a positive value. The slope <span class=\"fl-inline\">d\\omega/d\\beta=c^2\\beta/\\omega</span> therefore vanishes. A narrow packet travels ever more slowly along the guide.</p>",
+  "other": {
+   "A": "<p>This is the behavior of <span class=\"fl-inline\">\\omega/\\beta</span> near a positive cutoff. The derivative <span class=\"fl-inline\">d\\omega/d\\beta</span> has the opposite trend.</p>",
+   "C": "<p>Approach to <span class=\"fl-inline\">c</span> occurs at frequencies far above cutoff where the transverse wave number is relatively small.</p>",
+   "D": "<p>With positive axial wave number the slope of the forward dispersion curve is positive. It goes to zero without changing sign.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Write <span class=\"fl-inline\">s=\\sqrt{1-(\\omega_c/\\omega)^2}</span>. Then <span class=\"fl-inline\">v_p=c/s</span> and <span class=\"fl-inline\">v_g=cs</span>. As the cutoff correction becomes small, <span class=\"fl-inline\">s</span> rises toward one. Phase speed approaches <span class=\"fl-inline\">c</span> from above and group speed approaches it from below.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">s=\\sqrt{1-(\\omega_c/\\omega)^2}</span>. Then <span class=\"fl-inline\">v_p=c/s</span> and <span class=\"fl-inline\">v_g=cs</span>. As the cutoff correction becomes small, <span class=\"fl-inline\">s</span> rises toward one. Phase speed approaches <span class=\"fl-inline\">c</span> from above and group speed approaches it from below.</p>",
+  "other": {
+   "A": "<p>Their product remains <span class=\"fl-inline\">c^2</span> at every finite frequency above cutoff, so they cannot both approach zero.</p>",
+   "B": "<p>The group speed is <span class=\"fl-inline\">c\\sqrt{1-(f_c/f)^2}</span>, less than <span class=\"fl-inline\">c</span> for a nonzero cutoff.</p>",
+   "D": "<p>The phase speed is the reciprocal of that square-root factor times <span class=\"fl-inline\">c</span>. It stays above <span class=\"fl-inline\">c</span>.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Average axial power divided by stored energy per unit length is the speed at which energy travels. For this mode it equals <span class=\"fl-inline\">c^2\\beta/\\omega</span>, the slope of the dispersion relation and hence the group velocity.</p>"
+  "why": "<p>Average axial power divided by stored energy per unit length is the speed at which energy travels. For this mode it equals <span class=\"fl-inline\">c^2\\beta/\\omega</span>, the slope of the dispersion relation and hence the group velocity.</p>",
+  "other": {
+   "B": "<p>The phase speed tracks an axial crest. It can exceed <span class=\"fl-inline\">c</span> even though the energy flux divided by stored energy per length is smaller than <span class=\"fl-inline\">c</span>.</p>",
+   "C": "<p>A moving intersection of phase surfaces with a wall is a geometric feature. It does not measure net power through a guide cross section.</p>",
+   "D": "<p>Even though the constituent plane waves travel at <span class=\"fl-inline\">c</span>, only their axial velocity component contributes to forward energy transport.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "B",
   "page": 27,
-  "why": "<p>If the two magnitudes are <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span>, the largest amplitude is <span class=\"fl-inline\">A+B</span> and the smallest is <span class=\"fl-inline\">|A-B|</span>. A nonzero minimum therefore requires unequal magnitudes, assuming the probe has no background offset.</p>"
+  "why": "<p>If the two magnitudes are <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span>, the largest amplitude is <span class=\"fl-inline\">A+B</span> and the smallest is <span class=\"fl-inline\">|A-B|</span>. A nonzero minimum therefore requires unequal magnitudes, assuming the probe has no background offset.</p>",
+  "other": {
+   "A": "<p>Equal magnitudes would cancel completely at the positions of destructive interference, producing zero minima.</p>",
+   "C": "<p>A single forward mode in a lossless uniform guide has no axial amplitude modulation. The observed maxima require interference.</p>",
+   "D": "<p>Two counterpropagating waves with the same transverse pattern already produce the observed periodic modulation.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "B",
