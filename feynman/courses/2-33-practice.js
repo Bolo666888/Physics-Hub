@@ -344,7 +344,7 @@ Feynman.add('2-33', 'practice', {
     "<span class=\"fl-inline\">\\mathbf B</span> is parallel to <span class=\"fl-inline\">\\mathbf k</span>.",
     "<span class=\"fl-inline\">\\mathbf B</span> and <span class=\"fl-inline\">\\mathbf E</span> are antiparallel.",
     "<span class=\"fl-inline\">\\mathbf B</span> lies along the projection of <span class=\"fl-inline\">\\mathbf E</span> on <span class=\"fl-inline\">\\mathbf k</span>.",
-    "<b><i>B</i></b> is perpendicular to <b><i>k</i></b> and <b><i>E</i></b>."
+    "<span class=\"fl-inline\">\\mathbf B</span> is perpendicular to <span class=\"fl-inline\">\\mathbf k</span> and <span class=\"fl-inline\">\\mathbf E</span>."
    ],
    "section": "2"
   },

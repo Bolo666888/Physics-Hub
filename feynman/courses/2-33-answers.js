@@ -252,47 +252,92 @@ Feynman.add('2-33', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 15,
-  "why": "<p>A boundary parameter varying at angular frequency <span class=\"fl-inline\">\\Omega</span> multiplies the incident harmonic at <span class=\"fl-inline\">\\omega</span>. Products of the time factors contain sidebands at <span class=\"fl-inline\">\\omega\\pm\\Omega</span>. The modulation can supply or remove energy, allowing frequency conversion.</p>"
+  "why": "<p>A boundary parameter varying at angular frequency <span class=\"fl-inline\">\\Omega</span> multiplies the incident harmonic at <span class=\"fl-inline\">\\omega</span>. Products of the time factors contain sidebands at <span class=\"fl-inline\">\\omega\\pm\\Omega</span>. The modulation can supply or remove energy, allowing frequency conversion.</p>",
+  "other": {
+   "A": "<p>The drive that modulates the interface can supply or remove energy. A changing boundary can alter the outgoing optical frequency.</p>",
+   "C": "<p>Multiplication by a periodic response produces sums and differences with the incident frequency. The carrier frequency still enters those combinations.</p>",
+   "D": "<p>A fixed position does not ensure a time-independent material law. An externally varied permittivity can produce sidebands without moving the plane.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The tangential magnitude is <span class=\"fl-inline\">(n\\omega/c)\\sin\\theta</span> when angles are measured from the normal. Equate it on both sides and cancel <span class=\"fl-inline\">\\omega/c</span> to obtain <span class=\"fl-inline\">n_1\\sin\\theta_i=n_2\\sin\\theta_t</span>.</p>"
+  "why": "<p>The tangential magnitude is <span class=\"fl-inline\">(n\\omega/c)\\sin\\theta</span> when angles are measured from the normal. Equate it on both sides and cancel <span class=\"fl-inline\">\\omega/c</span> to obtain <span class=\"fl-inline\">n_1\\sin\\theta_i=n_2\\sin\\theta_t</span>.</p>",
+  "other": {
+   "A": "<p>Normal phase variation can differ because the two media have different wave-number magnitudes. Matching along the surface fixes only the common tangential part.</p>",
+   "C": "<p>At oblique incidence equal angles with unequal indices would give different tangential phase gradients.</p>",
+   "D": "<p>The Brewster condition sets a particular reflection amplitude to zero. Tangential phase matching also holds for angles with nonzero reflection.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The reflected wave is the outgoing solution in medium 1. With the incident energy traveling toward the surface, the reflected Poynting vector must point back into medium 1. In an ordinary positive-index material this selects the corresponding sign of <span class=\"fl-inline\">k_\\perp</span>.</p>"
+  "why": "<p>The reflected wave is the outgoing solution in medium 1. With the incident energy traveling toward the surface, the reflected Poynting vector must point back into medium 1. In an ordinary positive-index material this selects the corresponding sign of <span class=\"fl-inline\">k_\\perp</span>.</p>",
+  "other": {
+   "B": "<p>The two outgoing waves go into opposite half-spaces and usually have different wave-number magnitudes. Matching applies along the plane.</p>",
+   "C": "<p>An s-polarized reflected field is entirely tangent to the plane. Polarization alone cannot select which way energy travels.</p>",
+   "D": "<p>Full reversal would change the tangential component as well. Specular reflection preserves that component, so only normal incidence retraces the ray.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The cross product has zero dot product with either factor. Thus the magnetic field is transverse to the propagation direction and orthogonal to the electric field. Their relative orientation gives forward energy flow along <span class=\"fl-inline\">\\mathbf k</span>.</p>"
+  "why": "<p>The cross product has zero dot product with either factor. Thus the magnetic field is transverse to the propagation direction and orthogonal to the electric field. Their relative orientation gives forward energy flow along <span class=\"fl-inline\">\\mathbf k</span>.</p>",
+  "other": {
+   "A": "<p>A cross product is orthogonal to its first argument. A propagating magnetic field has zero longitudinal projection here.</p>",
+   "B": "<p>A nonzero vector antiparallel to the electric field would have a nonzero dot product with it. The cross product enforces a zero dot product.</p>",
+   "C": "<p>The transverse electric field has zero projection on the wave vector. Its magnetic partner is finite and points out of their plane.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The electric field must also be perpendicular to <span class=\"fl-inline\">\\mathbf k</span>. Within the plane containing the normal and <span class=\"fl-inline\">\\mathbf k</span>, this fixes the p direction up to sign. At oblique incidence it usually has both normal and tangential components.</p>"
+  "why": "<p>The electric field must also be perpendicular to <span class=\"fl-inline\">\\mathbf k</span>. Within the plane containing the normal and <span class=\"fl-inline\">\\mathbf k</span>, this fixes the p direction up to sign. At oblique incidence it usually has both normal and tangential components.</p>",
+  "other": {
+   "B": "<p>This is s polarization. The p electric vector instead lies in the plane through the ray and the interface normal.</p>",
+   "C": "<p>Transversality requires zero projection along the wave vector. The p direction lies within the incidence plane and is perpendicular to the ray.</p>",
+   "D": "<p>A p wave has a magnetic field normal to the incidence plane. It can have a finite value at the material boundary.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 18,
-  "why": "<p>For linear isotropic media <span class=\"fl-inline\">\\epsilon_1E_{1n}=\\epsilon_2E_{2n}</span>. At nonzero <span class=\"fl-inline\">D_n</span> a change of permittivity therefore changes <span class=\"fl-inline\">E_n</span>. Equivalently a discontinuity of normal polarization can supply bound surface charge.</p>"
+  "why": "<p>For linear isotropic media <span class=\"fl-inline\">\\epsilon_1E_{1n}=\\epsilon_2E_{2n}</span>. At nonzero <span class=\"fl-inline\">D_n</span> a change of permittivity therefore changes <span class=\"fl-inline\">E_n</span>. Equivalently a discontinuity of normal polarization can supply bound surface charge.</p>",
+  "other": {
+   "A": "<p>The common displacement fixes a product of permittivity and normal electric field in each linear isotropic medium. Different factors give different electric fields.</p>",
+   "C": "<p>The magnetic divergence law keeps <span class=\"fl-inline\">B_n</span> continuous. An electric polarization jump needs no accompanying magnetic discontinuity.</p>",
+   "D": "<p>An ordinary sheet current controls the tangential magnetic-field jump. Surface charge, including bound charge, affects the normal electric field.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The common tangential field obeys <span class=\"fl-inline\">\\mathbf B_{1t}=\\mu_1\\mathbf H_t</span> and <span class=\"fl-inline\">\\mathbf B_{2t}=\\mu_2\\mathbf H_t</span>. Matching the permeabilities ensures equal tangential induction. Equal permittivities alone do not impose this condition.</p>"
+  "why": "<p>The common tangential field obeys <span class=\"fl-inline\">\\mathbf B_{1t}=\\mu_1\\mathbf H_t</span> and <span class=\"fl-inline\">\\mathbf B_{2t}=\\mu_2\\mathbf H_t</span>. Matching the permeabilities ensures equal tangential induction. Equal permittivities alone do not impose this condition.</p>",
+  "other": {
+   "B": "<p>The magnetic relation uses permeability to convert a common <span class=\"fl-inline\">H_t</span> to <span class=\"fl-inline\">B_t</span>. Equal electric response leaves that conversion open.</p>",
+   "C": "<p>This condition constrains an electric component normal to the surface. It gives no relation between the two magnetic response coefficients.</p>",
+   "D": "<p>The equal products can match phase speeds while the permeabilities multiplying the shared tangential magnetic field remain unequal.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 20,
-  "why": "<p>A generalized magnetic current contributes directly to the loop integral of <span class=\"fl-inline\">\\mathbf E</span>. A singular changing magnetic flux can likewise survive the shrinking-loop limit. Ordinary electric sheet current instead enters the boundary condition on <span class=\"fl-inline\">\\mathbf H</span>.</p>"
+  "why": "<p>A generalized magnetic current contributes directly to the loop integral of <span class=\"fl-inline\">\\mathbf E</span>. A singular changing magnetic flux can likewise survive the shrinking-loop limit. Ordinary electric sheet current instead enters the boundary condition on <span class=\"fl-inline\">\\mathbf H</span>.</p>",
+  "other": {
+   "A": "<p>A static charge sheet changes the normal field through Gauss's law. It adds no electromotive term to the shrinking Faraday loop.</p>",
+   "B": "<p>An electric current sheet enters the circulation law for <span class=\"fl-inline\">\\mathbf H</span>. With bounded varying flux the tangential electric field still matches.</p>",
+   "D": "<p>A finite permittivity step can change normal electric field. It provides no finite flux through a loop whose area goes to zero.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 20,
-  "why": "<p>The numerator <span class=\"fl-inline\">n_1-n_2</span> then vanishes and the optical admittances match. The boundary equations accept <span class=\"fl-inline\">r=0</span> and <span class=\"fl-inline\">t=1</span>. All the incident power is transmitted in this ideal case.</p>"
+  "why": "<p>The numerator <span class=\"fl-inline\">n_1-n_2</span> then vanishes and the optical admittances match. The boundary equations accept <span class=\"fl-inline\">r=0</span> and <span class=\"fl-inline\">t=1</span>. All the incident power is transmitted in this ideal case.</p>",
+  "other": {
+   "B": "<p>Matching optical admittances allows the incident wave to continue across the boundary with no returning component. Unit reflectance would block all transmission.</p>",
+   "C": "<p>There is no universal reflected fraction for two arbitrary dielectrics. Here the reflected amplitude has an exactly vanishing numerator.</p>",
+   "D": "<p>Changing the common index alters the phase speed on both sides equally. Reflection depends on the contrast at the boundary.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
