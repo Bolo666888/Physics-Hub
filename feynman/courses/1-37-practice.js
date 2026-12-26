@@ -147,96 +147,96 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>For two coherent classical waves, which quantities add first?</p>",
+   "prompt": "<p>Two same-frequency waves of the same polarization overlap in a linear medium. Which quantities should be added before computing the intensity?</p>",
    "choices": [
-    "Complex amplitudes",
-    "Intensities only",
-    "Wavelength squares",
-    "Detector probabilities after squaring"
+    "The complex field amplitudes.",
+    "The two field magnitudes regardless of phase.",
+    "The two separate intensities.",
+    "The two phases at the observation point."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Expanding <i>|h<sub>1</sub>+h<sub>2</sub>|<sup>2</sup></i> produces the cross term</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">I_j=|h_j|^2</span> and <span class=\"fl-inline\">\\delta=\\arg h_2-\\arg h_1</span>. Which term must be added to <span class=\"fl-inline\">I_1+I_2</span> to obtain <span class=\"fl-inline\">|h_1+h_2|^2</span>?</p>",
    "choices": [
-    "<i>I<sub>1</sub>I<sub>2</sub></i>",
-    "<i>I<sub>1</sub>-I<sub>2</sub></i>",
-    "<i>2(I<sub>1</sub>+I<sub>2</sub>)</i>",
-    "<i>2√(I<sub>1</sub>I<sub>2</sub>)cosδ</i>"
+    "<span class=\"fl-inline\">2I_1I_2\\cos\\delta</span>",
+    "<span class=\"fl-inline\">(I_1-I_2)\\cos\\delta</span>",
+    "<span class=\"fl-inline\">2\\sqrt{I_1I_2}\\sin\\delta</span>",
+    "<span class=\"fl-inline\">2\\sqrt{I_1I_2}\\cos\\delta</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>Equal path intensities <i>I<sub>0</sub></i> with phase difference zero give total intensity</p>",
+   "prompt": "<p>Two coherent waves have the same polarization, the same intensity <span class=\"fl-inline\">I_0&gt;0</span> and zero phase difference at a detector. What is their combined intensity there?</p>",
    "choices": [
-    "<i>I<sub>0</sub></i>",
-    "<i>4I<sub>0</sub></i>",
-    "<i>2I<sub>0</sub></i>",
-    "zero"
+    "<span class=\"fl-inline\">I_0</span>",
+    "<span class=\"fl-inline\">4I_0</span>",
+    "<span class=\"fl-inline\">2I_0</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Equal amplitudes with phase difference <i>π</i> give</p>",
+   "prompt": "<p>Two coherent waves of the same polarization each have intensity <span class=\"fl-inline\">I_0&gt;0</span>. Their relative phase at a point is <span class=\"fl-inline\">\\pi</span>. What is the intensity there?</p>",
    "choices": [
-    "maximum intensity.",
-    "twice the incoherent sum.",
-    "ideal destructive cancellation at that point.",
-    "an undefined result."
+    "<span class=\"fl-inline\">4I_0</span>",
+    "<span class=\"fl-inline\">2I_0</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">I_0</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>If <i>I<sub>1</sub>=9</i> and <i>I<sub>2</sub>=4</i>, the maximum coherent intensity is</p>",
+   "prompt": "<p>Two coherent waves with the same polarization have separate intensities 9 and 4 in common units. What is the largest intensity as their phase difference varies?</p>",
    "choices": [
-    "<i>13</i>",
-    "<i>5</i>",
-    "<i>169</i>",
-    "<i>25</i>"
+    "<span class=\"fl-inline\">13</span>",
+    "<span class=\"fl-inline\">5</span>",
+    "<span class=\"fl-inline\">169</span>",
+    "<span class=\"fl-inline\">25</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For <i>I<sub>1</sub>=I<sub>2</sub></i> and perfect coherence, ideal fringe visibility is</p>",
+   "prompt": "<p>Two perfectly coherent waves of the same polarization have identical nonzero intensity. What visibility does an ideal full phase scan produce?</p>",
    "choices": [
-    "<i>1</i>",
-    "<i>1/2</i>",
-    "<i>2</i>",
-    "<i>0</i>"
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">2</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>A path difference of one half-wavelength produces phase difference</p>",
+   "prompt": "<p>In a uniform medium with wavelength <span class=\"fl-inline\">\\lambda</span>, what phase is accumulated over an additional path length <span class=\"fl-inline\">\\lambda/2</span>?</p>",
    "choices": [
-    "<i>π/2</i>",
-    "<i>2π</i>",
-    "<i>π</i>",
-    "<i>4π</i>"
+    "<span class=\"fl-inline\">\\pi/2</span>",
+    "<span class=\"fl-inline\">2\\pi</span>",
+    "<span class=\"fl-inline\">\\pi</span>",
+    "<span class=\"fl-inline\">4\\pi</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>At <i>δ=π/2</i>, the interference cross term is</p>",
+   "prompt": "<p>Two coherent waves with the same polarization each have intensity <span class=\"fl-inline\">I_0&gt;0</span>. What is their interference cross term at a phase difference <span class=\"fl-inline\">\\delta=\\pi/2</span>?</p>",
    "choices": [
-    "maximal positive.",
-    "zero.",
-    "maximal negative.",
-    "equal to <i>I<sub>1</sub>I<sub>2</sub></i>."
+    "<span class=\"fl-inline\">+2I_0</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-2I_0</span>",
+    "<span class=\"fl-inline\">+I_0</span>"
    ],
    "section": "3"
   },

@@ -122,41 +122,41 @@ Feynman.add('1-37', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Linear wave equations superpose displacements or complex amplitudes. Intensity is calculated after the total amplitude is formed.</p><p>This ordering creates interference.</p>",
+  "why": "<p>The physical displacement is the sum of the two displacements. Representing each by a phasor <span class=\"fl-inline\">h_j</span> makes the total phasor <span class=\"fl-inline\">h_1+h_2</span>. In units where a single intensity is <span class=\"fl-inline\">|h_j|^2</span>, the combined intensity is <span class=\"fl-inline\">|h_1+h_2|^2</span>.</p>",
   "other": {
-   "B": "<p>Adding intensities prematurely removes phase dependence.</p>",
-   "C": "<p>Wavelength squares are not superposed fields.</p>",
-   "D": "<p>Classical wave intensity is not a detector-event probability in this comparison.</p>"
+   "B": "<p>Adding magnitudes predicts the maximum possible signal. It misses cancellation when the fields point in opposite directions.</p>",
+   "C": "<p>This omits the product of the two fields. That term can survive time averaging when the waves maintain a fixed phase difference.</p>",
+   "D": "<p>Interference depends on the phase difference. Adding a common phase to both waves can change their phase sum without changing the intensity.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Writing amplitudes in magnitude-phase form and multiplying the sum by its complex conjugate gives the real cross term <i>2√(I<sub>1</sub>I<sub>2</sub>)cosδ</i>.</p><p>It supplies constructive and destructive signs through cosine.</p>",
+  "why": "<p>Expand the product <span class=\"fl-inline\">(h_1+h_2)^*(h_1+h_2)</span>. The mixed products are complex conjugates, so their sum is real.</p><span class=\"fl-display\">h_1^*h_2+h_2^*h_1=2\\operatorname{Re}(h_1^*h_2)</span><span class=\"fl-display\">=2\\sqrt{I_1I_2}\\cos\\delta.</span><p>The cosine lets the same two magnitudes produce enhancement or suppression at different points.</p>",
   "other": {
-   "A": "<p>It has wrong dimensions for an intensity cross term.</p>",
-   "B": "<p>Difference alone ignores phase.</p>",
-   "C": "<p>It does not arise from complex expansion.</p>"
+   "A": "<p>A product of intensities has the wrong units. The product of two field magnitudes has the units of intensity.</p>",
+   "B": "<p>Equal intensities would give zero modulation with this expression. They can instead give complete cancellation at a minimum.</p>",
+   "C": "<p>A sine gives zero for in-phase waves. At zero phase difference the cross term must be largest and positive.</p>"
   }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Equal in-phase amplitudes each have magnitude <i>√(I<sub>0</sub>)</i>. Their sum has magnitude <i>2√(I<sub>0</sub>)</i>, whose square is <i>4I<sub>0</sub></i>.</p><p>Coherent amplitude doubling produces intensity quadrupling locally.</p>",
+  "why": "<p>Each wave has amplitude magnitude <span class=\"fl-inline\">\\sqrt{I_0}</span> in the chosen units. At equal phase the resultant has twice that magnitude, giving</p><span class=\"fl-display\">I_{\\max}=(2\\sqrt{I_0})^2=4I_0.</span><p>This is a local maximum. The redistribution also produces regions of lower intensity.</p>",
   "other": {
-   "A": "<p>It ignores the second wave.</p>",
-   "C": "<p><i>2I<sub>0</sub></i> is the incoherent sum.</p>",
-   "D": "<p>Zero occurs for opposite phase.</p>"
+   "A": "<p>This would be the result from one wave alone. A second field of the same magnitude contributes coherently at this point.</p>",
+   "C": "<p>The sum of the intensities is the average over a uniform phase scan. The specified phase selects a bright fringe.</p>",
+   "D": "<p>Cancellation requires the two equal fields to have opposite signs. They are aligned in this question.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 11,
-  "why": "<p>A phase of <i>π</i> reverses one equal amplitude, so their vector sum is zero at that position.</p><p>It states the ideal local cancellation.</p>",
+  "why": "<p>Factor out one of the equal amplitudes <span class=\"fl-inline\">h</span>. The second amplitude is <span class=\"fl-inline\">he^{i\\pi}=-h</span>, so</p><span class=\"fl-display\">I=|h(1+e^{i\\pi})|^2=0.</span><p>A zero intensity here is compatible with nonzero intensity at other positions.</p>",
   "other": {
-   "A": "<p>Maximum occurs at equal phase.</p>",
-   "B": "<p>Twice the incoherent sum is the constructive equal-path maximum.</p>",
-   "D": "<p>The result is precisely defined given equal amplitudes and phase.</p>"
+   "A": "<p>This is the bright-fringe result for a phase difference of zero. A phase difference of <span class=\"fl-inline\">\\pi</span> reverses the second amplitude.</p>",
+   "B": "<p>Adding the two individual intensities leaves out the negative cross term <span class=\"fl-inline\">-2I_0</span> at this point.</p>",
+   "D": "<p>Blocking either wave would leave <span class=\"fl-inline\">I_0</span>. With both present their amplitudes cancel exactly.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('1-37', 'answers', {
   "page": 11,
   "why": "<p>The two wave amplitudes have magnitudes <span class=\"fl-inline\">\\sqrt9=3</span> and <span class=\"fl-inline\">\\sqrt4=2</span>. At constructive interference their phases agree. Add the magnitudes and square the result.</p><span class=\"fl-display\">I_{\\max}=(3+2)^2=25.</span><p>At the opposite phase the intensity falls to <span class=\"fl-inline\">(3-2)^2=1</span>. Averaging the two extremes gives <span class=\"fl-inline\">13</span>, the sum of the individual intensities.</p>",
   "other": {
-   "A": "<p><i>13</i> is the incoherent sum <i>9+4</i>.</p>",
-   "B": "<p>It subtracts intensities rather than adding amplitudes.</p>",
-   "C": "<p>It squares the intensity sum.</p>"
+   "A": "<p>This is the sum without the interference term. At the maximum a cross term of <span class=\"fl-inline\">2(3)(2)=12</span> is added.</p>",
+   "B": "<p>The two amplitude magnitudes add to five. Intensity comes from squaring that amplitude.</p>",
+   "C": "<p>This squares two quantities that are already intensities after adding them. Take the square roots before performing the coherent addition.</p>"
   }
  },
  "MCQ-18": {
@@ -174,29 +174,29 @@ Feynman.add('1-37', 'answers', {
   "page": 11,
   "why": "<p>Two coherent waves of equal amplitude cancel at a dark fringe and add at a bright one. With <i>I<sub>min</sub> = 0</i> and a nonzero maximum, the normalized contrast is</p><span class=\"fl-display\">\\mathcal V=(I_{\\max}-I_{\\min})/(I_{\\max}+I_{\\min})=1.</span><p>The numerator now equals the denominator, so the visibility reaches its upper limit.</p>",
   "other": {
-   "B": "<p>It understates ideal contrast.</p>",
-   "C": "<p>Visibility defined this way cannot exceed one.</p>",
-   "D": "<p>Zero describes no fringe contrast.</p>"
+   "B": "<p>Half visibility would leave nonzero intensity at the minimum. The two matched fields can cancel completely.</p>",
+   "C": "<p>A difference of two nonnegative intensities cannot exceed their sum. Their normalized contrast is at most one.</p>",
+   "D": "<p>Zero visibility means the intensity is constant across the scan. Here the phase changes the resultant amplitude from zero to twice a single amplitude.</p>"
   }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Phase from path difference is <i>2πΔ r/λ</i>. With <i>Δ r=λ/2</i>, the phase is <i>π</i>.</p><p>Half a wavelength reverses phase.</p>",
+  "why": "<p>Propagation changes the phase by <span class=\"fl-inline\">2\\pi</span> radians per wavelength. Multiply that rate by the extra distance.</p><span class=\"fl-display\">\\Delta\\phi=\\frac{2\\pi}{\\lambda}\\frac{\\lambda}{2}=\\pi.</span><p>With sources initially in phase, this propagation difference brings their contributions into opposition.</p>",
   "other": {
-   "A": "<p>It corresponds to a quarter-wavelength path difference.</p>",
-   "B": "<p>It corresponds to one whole wavelength.</p>",
-   "D": "<p>It corresponds to two wavelengths.</p>"
+   "A": "<p>A quarter cycle corresponds to a distance <span class=\"fl-inline\">\\lambda/4</span>. This path difference spans twice that length.</p>",
+   "B": "<p>One full turn requires a whole additional wavelength. The stated difference is only half a wavelength.</p>",
+   "D": "<p>This would be the propagation phase accumulated across two complete wavelengths.</p>"
   }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The cross term is proportional to <i>cosδ</i>. Since <i>cos(π/2)=0</i>, it vanishes at that location.</p><p>It follows directly from the cosine.</p>",
+  "why": "<p>The cross term is <span class=\"fl-inline\">2I_0\\cos\\delta</span>. At a quarter cycle it vanishes. The total intensity is still <span class=\"fl-inline\">I_0+I_0=2I_0</span>, so vanishing of the cross term alone does not imply a dark point.</p>",
   "other": {
-   "A": "<p>Maximum positive occurs at <i>δ=0</i>.</p>",
-   "C": "<p>Maximum negative occurs at <i>δ=π</i>.</p>",
-   "D": "<p>The cross term is not the simple intensity product.</p>"
+   "A": "<p>This is the maximum enhancement at equal phase, where the cosine equals one.</p>",
+   "C": "<p>This is the maximal suppression at phase difference <span class=\"fl-inline\">\\pi</span>, where the cosine equals minus one.</p>",
+   "D": "<p>A cross term equal to one individual intensity would require <span class=\"fl-inline\">\\cos\\delta=1/2</span>. The two phasors here are perpendicular.</p>"
   }
  },
  "MCQ-21": {
