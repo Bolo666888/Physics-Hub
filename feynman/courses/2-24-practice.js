@@ -195,24 +195,24 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>What is the distance between adjacent standing-wave maxima?</p>",
+   "prompt": "<p>A single propagating guide mode interferes with a nonzero reflection of that mode. How far apart are adjacent maxima of the electric-field amplitude along the guide?</p>",
    "choices": [
-    "One full free-space wavelength always.",
-    "Twice the cutoff wavelength.",
+    "One full free-space wavelength at every frequency.",
+    "One quarter of the guide wavelength.",
     "One half of the guide wavelength.",
-    "Zero."
+    "One full guide wavelength."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>What does standing-wave ratio determine directly?</p>",
+   "prompt": "<p>A passive load terminates a lossless single-mode guide. What does the standing-wave ratio determine directly about the reflection?</p>",
    "choices": [
     "Reflection phase uniquely.",
     "Reflection magnitude.",
-    "The mode cutoff without frequency.",
-    "The sign of every wall charge."
+    "The cutoff frequency from the amplitude ratio alone.",
+    "The complete complex load impedance."
    ],
    "section": "5"
   },
@@ -231,9 +231,9 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>A closed, lossless waveguide discontinuity is in sinusoidal steady state. Which time-averaged power balance applies when all propagating modes are counted?</p>",
+   "prompt": "<p>A waveguide junction has perfectly conducting walls, no absorption and no radiation leakage. In sinusoidal steady state, what power balance holds far from the junction when all propagating modes are included?</p>",
    "choices": [
-    "It may create arbitrary net power.",
+    "The junction can supply net average power from its stored energy.",
     "All reflection must be zero.",
     "Incident propagating power equals reflected plus transmitted propagating power.",
     "Evanescent fields must be absent."
@@ -267,12 +267,12 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Which indices are allowed for rectangular-guide TM modes?</p>",
+   "prompt": "<p>Using nonnegative indices, what restriction holds for TM modes in a hollow rectangular conducting guide?</p>",
    "choices": [
     "Both must be zero.",
     "Both transverse indices must be nonzero.",
     "Exactly one must always be zero.",
-    "Only negative indices are allowed."
+    "The two indices must be equal."
    ],
    "section": "7"
   },
@@ -291,12 +291,12 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>In the plane-wave picture of a vacuum guide, each wave travels at angle <span class=\"fl-inline\">\\theta</span> to the guide axis. What are the axial phase and energy speeds?</p>",
+   "prompt": "<p>In the plane-wave description of a propagating vacuum-guide mode, each constituent wave makes an angle <span class=\"fl-inline\">0&lt;\\theta&lt;90^\\circ</span> with the guide axis. What are the axial phase and energy speeds?</p>",
    "choices": [
-    "<i>v<sub>p</sub>=v<sub>g</sub>=csinθ</i>.",
-    "<i>v<sub>p</sub>=ccosθ</i> and <i>v<sub>g</sub>=c/cosθ</i>.",
-    "<i>v<sub>p</sub>=v<sub>g</sub>=0</i>.",
-    "<i>v<sub>p</sub>=c/cosθ</i> and <i>v<sub>g</sub>=ccosθ</i>."
+    "<span class=\"fl-inline\">v_p=v_g=c\\sin\\theta</span>",
+    "<span class=\"fl-inline\">v_p=c\\cos\\theta</span>, <span class=\"fl-inline\">v_g=c/\\cos\\theta</span>",
+    "<span class=\"fl-inline\">v_p=v_g=0</span>",
+    "<span class=\"fl-inline\">v_p=c/\\cos\\theta</span>, <span class=\"fl-inline\">v_g=c\\cos\\theta</span>"
    ],
    "section": "8"
   },

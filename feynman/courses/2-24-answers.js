@@ -162,47 +162,92 @@ Feynman.add('2-24', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The relative phase of opposite waves changes by <span class=\"fl-inline\">2\\beta\\Delta z</span>. For one maximum to repeat this change must be <span class=\"fl-inline\">2\\pi</span>. Thus the spacing is <span class=\"fl-inline\">\\pi/\\beta=\\lambda_g/2</span>.</p>"
+  "why": "<p>The relative phase of opposite waves changes by <span class=\"fl-inline\">2\\beta\\Delta z</span>. For one maximum to repeat this change must be <span class=\"fl-inline\">2\\pi</span>. Thus the spacing is <span class=\"fl-inline\">\\pi/\\beta=\\lambda_g/2</span>.</p>",
+  "other": {
+   "A": "<p>The axial phase uses the guide wavelength, which varies relative to the free-space wavelength with frequency.</p>",
+   "B": "<p>A quarter guide wavelength takes the pattern from a maximum to a minimum. A second quarter returns it to a maximum.</p>",
+   "D": "<p>After a full guide wavelength an intermediate maximum has already occurred. The relative phase advances twice as fast as either wave's phase.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 13,
-  "why": "<p>For a passive load, the ratio of maximum to minimum field amplitude is <span class=\"fl-inline\">S=(1+|\\Gamma|)/(1-|\\Gamma|)</span>. Solving gives <span class=\"fl-inline\">|\\Gamma|=(S-1)/(S+1)</span>. Moving the pattern along the line leaves this ratio unchanged.</p>"
+  "why": "<p>For a passive load, the ratio of maximum to minimum field amplitude is <span class=\"fl-inline\">S=(1+|\\Gamma|)/(1-|\\Gamma|)</span>. Solving gives <span class=\"fl-inline\">|\\Gamma|=(S-1)/(S+1)</span>. Moving the pattern along the line leaves this ratio unchanged.</p>",
+  "other": {
+   "A": "<p>Changing the reflection phase shifts the positions of the extrema while preserving their ratio. Their positions furnish the missing phase information.</p>",
+   "C": "<p>The ratio contains no length scale. Even guides with different cutoffs can have the same degree of mismatch.</p>",
+   "D": "<p>Different complex loads can have the same reflection magnitude. A measurement of phase or of a minimum's position is also needed.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 14,
-  "why": "<p>A small electric probe samples a local field component. Its induced voltage can be tiny when placed at a field node or rotated across the local polarization. A low reading at one point cannot establish the total guided power.</p>"
+  "why": "<p>A small electric probe samples a local field component. Its induced voltage can be tiny when placed at a field node or rotated across the local polarization. A low reading at one point cannot establish the total guided power.</p>",
+  "other": {
+   "A": "<p>Electric and magnetic standing-wave maxima need not coincide. A magnetic field can be strong at an electric node.</p>",
+   "B": "<p>An above-cutoff mode can have a local node. Sampling one point cannot identify the sign of the squared propagation constant.</p>",
+   "C": "<p>Conservation constrains the integral of the Poynting flux through the cross section. A single probe samples only one component at one position.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Integrate energy conservation over the bend or junction and average over one settled cycle. The net change of stored energy vanishes. For a closed, lossless junction the power incident in propagating modes must equal all outgoing propagating power.</p>"
+  "why": "<p>Integrate energy conservation over the bend or junction and average over one settled cycle. The net change of stored energy vanishes. For a closed, lossless junction the power incident in propagating modes must equal all outgoing propagating power.</p>",
+  "other": {
+   "A": "<p>Local stored energy can grow during part of a cycle, but its net change over a complete steady cycle is zero.</p>",
+   "B": "<p>A lossless step can still reflect incident energy. Only the sum of all outgoing powers is fixed by conservation.</p>",
+   "D": "<p>Evanescent fields can store energy near the junction even though they decay before reaching the distant measurement planes.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 15,
-  "why": "<p>A sharp corner changes the allowed field shape over a short distance. The propagating modes alone may lack the spatial detail needed to enforce tangential boundary conditions. Decaying modes supply that detail and store energy locally.</p>"
+  "why": "<p>A sharp corner changes the allowed field shape over a short distance. The propagating modes alone may lack the spatial detail needed to enforce tangential boundary conditions. Decaying modes supply that detail and store energy locally.</p>",
+  "other": {
+   "A": "<p>Each evanescent contribution in a uniform semi-infinite outgoing guide decays away from the junction. It cannot deliver a finite flux at infinity.</p>",
+   "C": "<p>These fields solve the same Maxwell equations as traveling modes. Omitting them can leave an error in the wall conditions.</p>",
+   "D": "<p>Near a discontinuity the field can contain both propagating and evanescent components at one frequency.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 15,
-  "why": "<p>A slowly varying cross section allows the field to adjust continuously to a local mode. When neighboring modes are well separated, the small scattered contributions can cancel in phase, reducing both reflection and unwanted conversion.</p>"
+  "why": "<p>A slowly varying cross section allows the field to adjust continuously to a local mode. When neighboring modes are well separated, the small scattered contributions can cancel in phase, reducing both reflection and unwanted conversion.</p>",
+  "other": {
+   "A": "<p>Smooth variation can limit scattering, but it cannot eliminate ohmic losses in real walls or guarantee perfect matching.</p>",
+   "B": "<p>Local dimensions still set a local cutoff. A taper may even become too narrow for a particular mode to propagate.</p>",
+   "D": "<p>The local modes are determined by the metal boundary conditions throughout the taper.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 16,
-  "why": "<p>For a rectangular TM mode, the longitudinal electric field must vanish on every side wall. It contains <span class=\"fl-inline\">\\sin(m\\pi x/a)\\sin(n\\pi y/b)</span>. If either index is zero this product vanishes everywhere and gives no nontrivial TM mode.</p>"
+  "why": "<p>For a rectangular TM mode, the longitudinal electric field must vanish on every side wall. It contains <span class=\"fl-inline\">\\sin(m\\pi x/a)\\sin(n\\pi y/b)</span>. If either index is zero this product vanishes everywhere and gives no nontrivial TM mode.</p>",
+  "other": {
+   "A": "<p>The longitudinal electric field would vanish because both transverse sine factors are zero.</p>",
+   "C": "<p>A single zero index is possible for some TE modes. In the TM solution it kills one of the two required sine factors.</p>",
+   "D": "<p>A rectangular TM pattern need not have equal numbers of half waves along the two sides. The <span class=\"fl-inline\">(1,2)</span> pattern is an allowed example.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Each mode has its own cutoff. In the interval above the lowest cutoff and below the next one, only the lowest mode has a real nonzero propagation constant. Local evanescent fields can still be present near discontinuities.</p>"
+  "why": "<p>Each mode has its own cutoff. In the interval above the lowest cutoff and below the next one, only the lowest mode has a real nonzero propagation constant. Local evanescent fields can still be present near discontinuities.</p>",
+  "other": {
+   "A": "<p>A hollow single-conductor guide has a positive lowest cutoff. No ordinary mode propagates at arbitrarily low frequency.</p>",
+   "B": "<p>Below all cutoffs there are no propagating modes. Single-mode operation requires one of them to carry power.</p>",
+   "C": "<p>Degenerate propagating modes provide multiple independent field patterns at the same frequency. An arbitrary launch could excite more than one.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 17,
-  "why": "<p>A constituent plane wave at angle <span class=\"fl-inline\">\\theta</span> to the axis has axial wave number <span class=\"fl-inline\">k\\cos\\theta</span>. Dividing <span class=\"fl-inline\">\\omega</span> by it gives <span class=\"fl-inline\">c/\\cos\\theta</span>. The axial component of its energy velocity, by contrast, is <span class=\"fl-inline\">c\\cos\\theta</span>.</p>"
+  "why": "<p>A constituent plane wave at angle <span class=\"fl-inline\">\\theta</span> to the axis has axial wave number <span class=\"fl-inline\">k\\cos\\theta</span>. Dividing <span class=\"fl-inline\">\\omega</span> by it gives <span class=\"fl-inline\">c/\\cos\\theta</span>. The axial component of its energy velocity, by contrast, is <span class=\"fl-inline\">c\\cos\\theta</span>.</p>",
+  "other": {
+   "A": "<p>For an angle measured from the axis, <span class=\"fl-inline\">c\\sin\\theta</span> is the transverse component of the constituent wave velocity.</p>",
+   "B": "<p>The energy velocity projects onto the axis by multiplication by <span class=\"fl-inline\">\\cos\\theta</span>. The axial phase speed comes from dividing by the projected wave number.</p>",
+   "C": "<p>The forward wave has a positive axial projection for <span class=\"fl-inline\">\\theta&lt;90^\\circ</span>. Near cutoff the energy speed falls, while the phase speed increases.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "B",
