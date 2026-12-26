@@ -114,6 +114,17 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Yes. Restore <span class=\"fl-inline\">2t\\,\\mathrm{Cov}(x,v_x)</span> in the variance, using the symmetrized covariance for quantum operators. With a negative covariance, components farther to the right tend to move left relative to the mean. The packet can contract before it spreads.</p>"
+   },
+   {
+    "heading": "Worked Example · Reconstruct a contracting packet from three images",
+    "kind": "example",
+    "body": "<p>Independent copies of one preparation are imaged after free flight. The position standard deviations are <span class=\"fl-inline\">0.30</span>, <span class=\"fl-inline\">0.20</span> and <span class=\"fl-inline\">0.30\\,\\mathrm{mm}</span> at times <span class=\"fl-inline\">0</span>, <span class=\"fl-inline\">0.10</span> and <span class=\"fl-inline\">0.20\\,\\mathrm s</span>. Ignore imaging blur. Determine the velocity spread, the initial symmetrized position–velocity covariance <span class=\"fl-inline\">C</span> and the time of minimum width.</p><p><b>Solution.</b> For <span class=\"fl-inline\">x(t)=x_0+v_xt</span>, expand the square about the moving mean. The two mixed terms give the symmetrized covariance.</p><span class=\"fl-display\">\\sigma_x^2(t)=\\sigma_x^2(0)+2Ct+\\sigma_v^2t^2</span><p>With times in seconds and distances in millimeters the last two images give</p><span class=\"fl-display\">-0.05=0.20C+0.01\\sigma_v^2,\\qquad 0=0.40C+0.04\\sigma_v^2.</span><p>Subtract twice the first equation from the second. The covariance cancels, leaving <span class=\"fl-inline\">\\sigma_v^2=5.0\\,\\mathrm{mm^2/s^2}</span>. Substitution gives <span class=\"fl-inline\">C=-0.50\\,\\mathrm{mm^2/s}</span> and <span class=\"fl-inline\">\\sigma_v\\simeq2.24\\,\\mathrm{mm/s}</span>. Differentiating the variance gives <span class=\"fl-inline\">t_{\\min}=-C/\\sigma_v^2=0.10\\,\\mathrm s</span>.</p>"
+   },
+   {
+    "heading": "Self-check · Predict a fourth image",
+    "kind": "check",
+    "body": "<p>At <span class=\"fl-inline\">0.30\\,\\mathrm s</span>, what width should the contracting packet have? If only the two equal widths at zero and <span class=\"fl-inline\">0.20\\,\\mathrm s</span> were known, would they imply a vanishing velocity spread?</p>",
+    "answer": "<p>Use the minimum as the time origin. The linear term then vanishes and</p><span class=\"fl-display\">\\sigma_x(0.30\\,\\mathrm s)=\\sqrt{0.20^2+5.0(0.30-0.10)^2}\\,\\mathrm{mm}\\simeq0.490\\,\\mathrm{mm}.</span><p>Equal endpoint widths give only one equation relating <span class=\"fl-inline\">C</span> and <span class=\"fl-inline\">\\sigma_v^2</span>. The third image reveals the intervening contraction. No force is needed for a packet with initial position–velocity anticorrelation to narrow.</p>"
    }
   ]
  },
@@ -198,7 +209,7 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>Differentiate the estimate: <i>dE/da~-</i>ℏ<i><sup>2</sup>/(ma<sup>3</sup>)+e<sup>2</sup>/(4πε<sub>0</sub>a<sup>2</sup>)</i>. The stationary scale is <i>a~ a<sub>0</sub></i>. At very small <i>a</i>, kinetic confinement grows as <i>1/a<sup>2</sup></i>, faster than Coulomb attraction grows as <i>1/a</i>, preventing collapse within the model. At very large <i>a</i>, attraction is weak and the energy approaches the ionization threshold. An exact hydrogen solution supplies the precise ground-state distribution and energy.</p>",
+    "body": "<p>Write <span class=\"fl-inline\">K=e^2/(4\\pi\\epsilon_0)</span> and estimate <span class=\"fl-inline\">E(a)=\\hbar^2/(2ma^2)-K/a</span>. The kinetic term estimates the cost of momentum spread on localizing a state to size <span class=\"fl-inline\">a</span>. The Coulomb term lowers the energy.</p><span class=\"fl-display\">\\frac{dE}{da}=-\\frac{\\hbar^2}{ma^3}+\\frac{K}{a^2}=\\frac{K}{a^3}(a-a_0),\\qquad a_0=\\frac{\\hbar^2}{mK}</span><p>For <span class=\"fl-inline\">0&lt;a&lt;a_0</span> the slope is negative. Above <span class=\"fl-inline\">a_0</span> it is positive, giving a minimum. At very small <span class=\"fl-inline\">a</span> the inverse-square kinetic term dominates the inverse-radius attraction. Far away the energy approaches zero from below. The exact hydrogen wavefunction determines the distribution of radii around the characteristic scale.</p>",
     "heading": "Derivation"
    },
    {
@@ -223,7 +234,7 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Application"
    },
    {
-    "body": "<p>Substituting the Bohr scale into the hydrogen estimate yields the characteristic binding energy. With the exact ground-state numerical factors, <i>E<sub>0</sub>=-13.6 eV</i>, and the corresponding positive ionization energy is one Rydberg, <i>13.6 eV</i>. At the Coulomb minimum the virial relation gives <i>2</i>⟨ <i>T</i>⟩<i>=-</i>⟨ <i>V</i>⟩, so the total energy is negative and equals <i>-</i>⟨ <i>T</i>⟩. This connects the size estimate, the ground energy, and the measured spectral scale.</p><p>The same localization cost explains resistance to compression. Forcing electronic wavefunctions into a smaller region broadens their momentum distributions and rapidly raises kinetic energy. In many-electron matter, the Pauli principle adds another constraint: identical electrons cannot all occupy the same complete low-energy state. Filling distinct states produces degeneracy pressure and much of the effective stiffness and solidity of ordinary matter. \"Uncertainty pressure\" is useful shorthand only when it is traced back to kinetic energy and antisymmetric state counting, not treated as a new classical force.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-15-13.webp\" alt=\"Atomic Confinement Scale · radius · energy · confinement · attraction · balancing localization energy against attraction selects the atomic scale\"></button><figcaption>Confinement energy rising as inverse radius squared balances Coulomb attraction rising as inverse radius.</figcaption></figure>",
+    "body": "<p>At the stationary point <span class=\"fl-inline\">K/a_0=\\hbar^2/(ma_0^2)</span>. The attractive potential term is twice the kinetic term in magnitude. This is the Coulomb virial relation <span class=\"fl-inline\">2\\langle T\\rangle=-\\langle V\\rangle</span> for a bound stationary state.</p><span class=\"fl-display\">E_0=-\\frac{\\hbar^2}{2ma_0^2}=-\\frac{mK^2}{2\\hbar^2}</span><p>The nonrelativistic fixed-nucleus hydrogen ground state gives about <span class=\"fl-inline\">-13.6\\,\\mathrm{eV}</span>. The ionization energy measured up to the zero-energy threshold is positive, about one Rydberg.</p><p>Compressing a wavefunction broadens its momentum distribution and raises kinetic energy. In many-electron matter the Pauli principle also prevents identical electrons from occupying the same complete low-energy state. The need to fill distinct states contributes to degeneracy pressure and the stiffness of matter. The pressure is obtained from the energy cost of compression.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-02T-15-13.webp\" alt=\"Atomic Confinement Scale · radius · energy · confinement · attraction · balancing localization energy against attraction selects the atomic scale\"></button><figcaption>Confinement energy rising as inverse radius squared balances Coulomb attraction rising as inverse radius.</figcaption></figure>",
     "heading": "Working through the argument"
    },
    {
@@ -236,6 +247,12 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The relative coordinate has reduced mass <span class=\"fl-inline\">\\mu=mM/(m+M)=180m_e</span>. The radius is therefore about <span class=\"fl-inline\">1/180</span> of the reference radius and the binding magnitude about 180 times the reference value. Recoil makes the atom less tightly bound than the fixed-nucleus calculation predicts.</p>"
+   },
+   {
+    "heading": "Self-check · Two sizes with the same energy",
+    "kind": "check",
+    "body": "<p>Within the one-scale hydrogen estimate, write <span class=\"fl-inline\">u=a_0/a</span>. Show that <span class=\"fl-inline\">a=2a_0</span> and <span class=\"fl-inline\">a=2a_0/3</span> have the same estimated energy. Do they have the same kinetic energy?</p>",
+    "answer": "<p>Divide the energy by the magnitude of the minimum and complete the square.</p><span class=\"fl-display\">\\frac{E(a)}{|E_0|}=u^2-2u=(u-1)^2-1</span><p>Both <span class=\"fl-inline\">u=1/2</span> and <span class=\"fl-inline\">u=3/2</span> give <span class=\"fl-inline\">E=-3|E_0|/4</span>. Their kinetic terms are <span class=\"fl-inline\">|E_0|/4</span> and <span class=\"fl-inline\">9|E_0|/4</span>. The compressed state has nine times the kinetic energy and a more negative potential energy. These are trial sizes, not two distinct stationary hydrogen levels.</p>"
    }
   ]
  },
