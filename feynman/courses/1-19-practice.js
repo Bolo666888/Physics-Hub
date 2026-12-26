@@ -399,59 +399,59 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-34",
    "page": 11,
-   "prompt": "<p>The radius of gyration <i>k</i> is defined by</p>",
+   "prompt": "<p>A body has mass <span class=\"fl-inline\">M</span> and moment of inertia <span class=\"fl-inline\">I</span> about a specified axis. At which effective radius <span class=\"fl-inline\">k</span> could a thin coaxial hoop of the same mass reproduce that inertia?</p>",
    "choices": [
-    "<i>I=Mk<sup>2</sup></i>.",
-    "<i>I=M/k<sup>2</sup></i>.",
-    "<i>k=IM</i>.",
-    "<i>I=k/M</i>."
+    "<span class=\"fl-inline\">k=\\sqrt{I/M}</span>",
+    "<span class=\"fl-inline\">k=I/M</span>",
+    "<span class=\"fl-inline\">k=\\dfrac{1}{M}\\int r_\\perp\\,dm</span>",
+    "<span class=\"fl-inline\">k=\\sqrt{M/I}</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>When computing inertia of a composite body with a hole, one should</p>",
+   "prompt": "<p>A circular hole of radius <span class=\"fl-inline\">a</span> is cut from a uniform disk. The removed piece has mass <span class=\"fl-inline\">m</span> and its center is a distance <span class=\"fl-inline\">d&gt;0</span> from the original axis normal to the disk. How much inertia about that original axis should be subtracted?</p>",
    "choices": [
-    "add the hole's inertia.",
-    "ignore the hole's displaced axis.",
-    "subtract the would-be material's inertia about the same final axis.",
-    "subtract only the hole's mass, not its second moment."
+    "<span class=\"fl-inline\">\\tfrac12 ma^2</span>",
+    "<span class=\"fl-inline\">md^2</span>",
+    "<span class=\"fl-inline\">\\tfrac12 ma^2+md^2</span>",
+    "<span class=\"fl-inline\">\\tfrac12 m(a+d)^2</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A solid sphere and thin spherical shell have equal <i>M,R</i>. About a diameter, which has larger <i>I</i>?</p>",
+   "prompt": "<p>A uniform solid sphere and a uniform thin spherical shell have the same mass <span class=\"fl-inline\">M</span> and outer radius <span class=\"fl-inline\">R</span>. Which has larger inertia about a diameter?</p>",
    "choices": [
-    "They are equal.",
-    "The solid sphere, because it fills more volume.",
-    "It depends only on angular speed.",
-    "The shell, because more mass lies at large radius."
+    "They are equal because their outer radii agree.",
+    "The solid sphere, because filling its interior adds mass.",
+    "It depends on which body spins faster.",
+    "The shell, because all its mass is at the outer spherical radius."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 12,
-   "prompt": "<p>Which experiment most directly extracts <i>I</i> from the slope of a multi-trial graph?</p>",
+   "prompt": "<p>The net torque on a fixed rotor is measured after correcting for resistance. Which graph has slope equal to the rotor's moment of inertia? Each description gives the vertical quantity first.</p>",
    "choices": [
-    "Measure only one angular position.",
-    "Plot applied torque versus measured angular acceleration after correcting friction.",
-    "Plot mass versus time.",
-    "Balance the body at one point."
+    "Angular acceleration versus net torque.",
+    "Net torque versus angular acceleration.",
+    "Net torque versus angular speed.",
+    "Rotational energy versus angular speed squared."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-38",
    "page": 12,
-   "prompt": "<p>In a torsion pendulum with torsion constant <i>κ</i>, the period obeys</p>",
+   "prompt": "<p>A torsion pendulum of inertia <span class=\"fl-inline\">I</span> has restoring torque <span class=\"fl-inline\">-\\kappa\\theta</span>, with <span class=\"fl-inline\">\\kappa&gt;0</span> and negligible damping. What is its period?</p>",
    "choices": [
     "<span class=\"fl-inline\">T=2\\pi\\sqrt{I/\\kappa}</span>.",
     "<span class=\"fl-inline\">T=2\\pi\\sqrt{\\kappa/I}</span>.",
-    "<span class=\"fl-inline\">T=I\\kappa</span>.",
+    "<span class=\"fl-inline\">T=\\pi\\sqrt{I/\\kappa}</span>",
     "<span class=\"fl-inline\">T=2\\pi I/\\kappa</span>."
    ],
    "section": "3"

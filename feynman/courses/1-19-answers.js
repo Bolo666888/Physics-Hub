@@ -332,21 +332,21 @@ Feynman.add('1-19', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Radius of gyration is defined so <i>I=Mk<sup>2</sup></i>.</p><p><b>Reasoning checkpoint:</b> <i>k=√(I/M)</i> is an effective distance from the axis.</p>",
+  "why": "<p>For a hoop every mass element lies at distance <span class=\"fl-inline\">k</span>. Equate its inertia to that of the actual distribution.</p><span class=\"fl-display\">Mk^2=I=\\int r_\\perp^2\\,dm</span><span class=\"fl-display\">k=\\sqrt{\\frac{1}{M}\\int r_\\perp^2\\,dm}</span><p>This is the radius of gyration. It is a root-mean-square distance and depends on the choice of axis.</p>",
   "other": {
-   "B": "<p>This has incorrect dimensions.</p>",
-   "C": "<p><i>IM</i> is not a length.</p>",
-   "D": "<p>Dividing length by mass cannot produce inertia.</p>"
+   "B": "<p>This is the mean squared distance and has units of <span class=\"fl-inline\">\\mathrm{m^2}</span>. Take its square root to obtain a radius.</p>",
+   "C": "<p>This is the mean distance. For half the mass on the axis and half at radius <span class=\"fl-inline\">R</span> it gives <span class=\"fl-inline\">R/2</span>, while the inertia requires <span class=\"fl-inline\">R/\\sqrt2</span>.</p>",
+   "D": "<p>This quantity has units of inverse length. Moving the entire mass out to a larger radius would make this expression smaller.</p>"
   }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Negative-mass bookkeeping subtracts its positive would-be <i>r<sub>⊥</sub><sup>2</sup>dm</i> integral about that axis.</p><p><b>Reasoning checkpoint:</b> Add or subtract components only after expressing all inertias about one axis.</p>",
+  "why": "<p>Compute the inertia of the imaginary replacement piece before subtracting it. Its central moment is <span class=\"fl-inline\">\\tfrac12 ma^2</span>. The parallel-axis theorem transfers that to the fixed reference line.</p><span class=\"fl-display\">I_{\\rm hole}=\\tfrac12 ma^2+md^2</span><span class=\"fl-display\">I_{\\rm left}=I_{\\rm full}-I_{\\rm hole}</span><p>If the requested axis were through the remaining material's center, we would also need its location.</p>",
   "other": {
-   "A": "<p>Removed material must reduce total inertia.</p>",
-   "B": "<p>The hole's center inertia must be shifted to the requested common axis.</p>",
-   "D": "<p>Removing mass changes both zeroth and second moments.</p>"
+   "A": "<p>This uses the piece's own center. Its displacement from the requested axis adds a parallel-axis contribution.</p>",
+   "B": "<p>Collapsing the removed piece to a point preserves its first moment. The finite circle also has inertia about its own center.</p>",
+   "D": "<p>The farthest point is at distance <span class=\"fl-inline\">a+d</span>. The removed material is a disk about its displaced center, and its linear cross term integrates to zero.</p>"
   }
  },
  "MCQ-36": {
@@ -354,19 +354,19 @@ Feynman.add('1-19', 'answers', {
   "page": 11,
   "why": "<p>For a thin spherical shell of radius <span class=\"fl-inline\">r</span>, the angular average of the squared distance to a diameter is <span class=\"fl-inline\">2r^2/3</span>. The solid sphere places some of its mass on smaller shells. Its mass-weighted average of <span class=\"fl-inline\">r^2</span> is <span class=\"fl-inline\">3R^2/5</span>, so</p><span class=\"fl-display\">I_{\\rm solid}=\\frac25MR^2&lt;\\frac23MR^2=I_{\\rm shell}.</span>",
   "other": {
-   "A": "<p>Equal outer radius does not imply equal radial distribution.</p>",
-   "B": "<p>Filling the center adds mass at relatively small perpendicular distances.</p>",
-   "C": "<p>Inertia is geometric and independent of angular speed.</p>"
+   "A": "<p>Equality of outer radii fixes the maximum distance from the axis. The mean square can still differ.</p>",
+   "B": "<p>The masses are specified as equal. Filling the center redistributes some mass toward smaller radii.</p>",
+   "C": "<p>The inertia integral uses only mass and geometry about the stated axis. Spin rate affects the energy at that inertia.</p>"
   }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A torque-versus-<i>α</i> multi-trial plot, after friction correction, has slope <i>I</i>.</p><p><b>Reasoning checkpoint:</b> Vary input torque and measure response; do not infer inertia from one static datum.</p>",
+  "why": "<p>With constant inertia the model is <span class=\"fl-inline\">\\tau_{\\rm net}=I\\alpha</span>. Compare two trials, for example <span class=\"fl-inline\">(\\alpha,\\tau_{\\rm net})=(2,0.8)</span> and <span class=\"fl-inline\">(5,2.0)</span> in SI units.</p><span class=\"fl-display\">I=\\frac{2.0-0.8}{5-2}\\,\\mathrm{kg\\,m^2}=0.40\\,\\mathrm{kg\\,m^2}</span><p>Multiple trials test linearity. A residual intercept after correction suggests a zero offset or an unaccounted resisting torque.</p>",
   "other": {
-   "A": "<p>One angular position provides no torque-response relation and cannot determine inertia.</p>",
-   "C": "<p>Mass versus time contains no rotational response information.</p>",
-   "D": "<p>One balance point locates a first moment, not a second moment.</p>"
+   "A": "<p>Reversing the axes yields <span class=\"fl-inline\">\\alpha=\\tau_{\\rm net}/I</span>, with slope <span class=\"fl-inline\">1/I</span>.</p>",
+   "C": "<p>At a given angular speed a rotor can be accelerating or coasting. The torque determines the rate of change of speed.</p>",
+   "D": "<p>This graph is linear too, but <span class=\"fl-inline\">K=I\\omega^2/2</span> makes its slope <span class=\"fl-inline\">I/2</span>.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('1-19', 'answers', {
   "page": 12,
   "why": "<p>With negligible damping, the wire supplies a restoring torque proportional to the twist. In <span class=\"fl-inline\">I\\ddot\\theta=-\\kappa\\theta</span> the coefficient <span class=\"fl-inline\">\\kappa/I</span> is the <b>square</b> of the angular frequency.</p><span class=\"fl-display\">T=\\frac{2\\pi}{\\omega_0}=2\\pi\\sqrt{\\frac I\\kappa}.</span><p>Doubling the period with the same wire requires four times the inertia.</p>",
   "other": {
-   "B": "<p>This reciprocal predicts that increasing inertia shortens the period, opposite the dynamics.</p>",
-   "C": "<p>The product has wrong dimensions for time.</p>",
-   "D": "<p>The linear ratio also has wrong dimensions.</p>"
+   "B": "<p>The ratio <span class=\"fl-inline\">\\kappa/I</span> gives angular frequency squared. Increasing <span class=\"fl-inline\">I</span> should make the period longer, while this expression shortens it.</p>",
+   "C": "<p>This is the time to travel from one extreme to the other. Returning to the original extreme takes the other half cycle.</p>",
+   "D": "<p><span class=\"fl-inline\">I/\\kappa</span> has units of seconds squared. The square root is required to convert the ratio to time.</p>"
   }
  },
  "MCQ-39": {
