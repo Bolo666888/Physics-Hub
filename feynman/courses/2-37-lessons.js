@@ -129,7 +129,7 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>At zero field, domain geometry balances wall area against stray and elastic energies. A small field changes the energy density of oppositely oriented domains by an amount proportional to <i>-μ<sub>0</sub></i> <b><i>H</i></b> <i>·</i> <b><i>M</i></b>, driving walls so favorable domains grow. Defects, grain boundaries, inclusions, and stress pin walls. When the drive is reversed, barriers delay the return path, producing remanence, coercivity, minor loops, Barkhausen jumps, and energy loss. At larger field, wall motion is exhausted and coherent or nonuniform rotation toward the field dominates.</p>",
+    "body": "<p>At zero field there is a tradeoff between stray-field energy, elastic energy and the cost of walls. In an energy budget, count the exchange and anisotropy excess inside a wall either in the spatial integrals or as a separate wall energy, just once. Take <span class=\"fl-inline\">\\mathbf H</span> in the applied-field term to be the external field.</p><p>For two domains with moments parallel and antiparallel to the applied field, the field-dependent energy densities are <span class=\"fl-inline\">u_+=-\\mu_0HM_s</span> and <span class=\"fl-inline\">u_-=\\mu_0HM_s</span>. Shift a flat wall of area <span class=\"fl-inline\">A</span> by <span class=\"fl-inline\">dx</span> to increase the parallel volume.</p><span class=\"fl-display\">dU=(u_+-u_-)A\\,dx=-2\\mu_0HM_s A\\,dx</span><span class=\"fl-display\">\\frac{F}{A}=-\\frac1A\\frac{dU}{dx}=2\\mu_0HM_s</span><p>This is the field contribution to the driving pressure. Defects, inclusions, grain boundaries and stress can pin the wall until this drive is sufficient. On reversal the wall can follow another sequence of jumps, giving remanence, coercivity, minor loops and energy loss. Once favorable domains occupy most of the sample, rotation of the magnetization becomes increasingly important.</p>",
     "heading": "Derivation"
    },
    {
@@ -163,6 +163,12 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The remanent magnetization is <span class=\"fl-inline\">(2\\times0.65-1)M_s=0.30M_s</span>. Zero magnetization requires equal volumes at <span class=\"fl-inline\">f=0.50</span>. The starting position had <span class=\"fl-inline\">f=0.30</span> and would restore a negative magnetization.</p>"
+   },
+   {
+    "heading": "Self-check · A wall that will not move",
+    "kind": "check",
+    "body": "<p>Ignore other forces and take <span class=\"fl-inline\">\\mu_0 M_s=1.6\\,\\mathrm T</span>. A defect can oppose wall motion with pressure up to <span class=\"fl-inline\">96\\,\\mathrm{Pa}</span>. What field just reaches that threshold? Does a larger wall need a larger field if the pinning pressure stays the same?</p>",
+    "answer": "<p>Divide the threshold by twice <span class=\"fl-inline\">\\mu_0 M_s</span>.</p><span class=\"fl-display\">H_*=\\frac{96\\,\\mathrm{Pa}}{2(1.6\\,\\mathrm T)}=30\\,\\mathrm{A/m}</span><p>Both forces scale with area, so the field threshold is unchanged at fixed pinning pressure. The factor of two reflects replacing an opposing moment by an aligned one.</p>"
    }
   ]
  },
@@ -179,7 +185,7 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>In a single crystal, weak fields grow domains already pointing near an easy axis. Saturating along a hard direction then requires rotational work against anisotropy. In polycrystals, differently oriented grains and their boundaries impede walls. Mechanical working introduces dislocations and residual stress; annealing can restore mobility. Silicon steel reduces loss for transformers. Nickel-iron permalloys exploit compositions with small anisotropy and magnetostriction. Alnico and later hard-magnet families use microstructure and shape anisotropy to resist reversal.</p>",
+    "body": "<p>In a cubic crystal, set <span class=\"fl-inline\">x_i=\\alpha_i^2</span> so each <span class=\"fl-inline\">x_i</span> is nonnegative and <span class=\"fl-inline\">\\sum_i x_i=1</span>. Squaring that sum rewrites the first anisotropy term as</p><span class=\"fl-display\">u_{\\rm anis}=\\frac{K_1}{2}\\left(1-\\sum_i x_i^2\\right).</span><p>The sum of squares ranges from <span class=\"fl-inline\">1/3</span> for equal components to one for an edge direction. With <span class=\"fl-inline\">K_1&gt;0</span>, weak fields can grow domains oriented along a favorable cube edge. Saturating the crystal along a body diagonal then requires rotation against the anisotropy.</p><p>In polycrystals the differently oriented grains and their boundaries impede walls. Mechanical working creates dislocations and residual stress. Annealing can restore mobility. Transformer steels use silicon to reduce circulating-current losses. Nickel–iron permalloys exploit low anisotropy and magnetostriction. Hard magnets such as Alnico use microstructure and particle shape to resist reversal.</p>",
     "heading": "Derivation"
    },
    {
@@ -213,6 +219,12 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The body diagonal now minimizes the energy because the coefficient multiplying <span class=\"fl-inline\">K_1</span> is largest there. Coercivity also depends on how reversal starts, how walls move and which defects pin them. A comparison of uniform orientations cannot determine it alone.</p>"
+   },
+   {
+    "heading": "Self-check · Rotate just within a face",
+    "kind": "check",
+    "body": "<p>With positive <span class=\"fl-inline\">K_1</span> and no higher anisotropy terms, take the magnetization direction to be <span class=\"fl-inline\">(\\cos\\phi,\\sin\\phi,0)</span>. Where between two neighboring cube edges is the rotation barrier highest? Find the barrier for <span class=\"fl-inline\">K_1=48\\,\\mathrm{kJ/m^3}</span>.</p>",
+    "answer": "<p>Only the product of the first two squared components remains.</p><span class=\"fl-display\">u_{\\rm anis}=K_1\\cos^2\\phi\\sin^2\\phi=\\tfrac14K_1\\sin^2(2\\phi)</span><p>The maximum on the quarter turn occurs at <span class=\"fl-inline\">\\phi=45^\\circ</span>, along a face diagonal. The height is <span class=\"fl-inline\">12\\,\\mathrm{kJ/m^3}</span> relative to either edge. A real grain may avoid this uniform rotation path by nucleating another domain.</p>"
    }
   ]
  },
@@ -229,7 +241,7 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>With negative effective nearest-neighbor exchange under the chosen convention, alternating order lowers energy. Equal sublattices cancel; unequal ferrimagnetic sublattices do not. In spinel ferrites, ions occupy distinct tetrahedral and octahedral sites, and superexchange through oxygen couples sublattices. Competing <i>J<sub>n</sub></i> values can minimize energy at an intermediate wave vector <i>q</i>, creating a helix. A field may cant the spins or add a uniform component, producing a cone.</p>",
+    "body": "<p>With pair energy <span class=\"fl-inline\">-J\\cos\\theta</span>, a negative nearest-neighbor <span class=\"fl-inline\">J</span> favors alternating order. Equal opposing sublattices then cancel. In a ferrimagnet their contributions differ. In spinel ferrites, oxygen-mediated superexchange couples ions on distinct tetrahedral and octahedral sites.</p><p>A chain with competing couplings can favor a turn angle between zero and <span class=\"fl-inline\">\\pi</span>. For unit spins making the same turn <span class=\"fl-inline\">\\theta=qa</span> at every step, nearest and next-nearest bonds give, per site,</p><span class=\"fl-display\">E=-J_1\\cos\\theta-J_2\\cos(2\\theta).</span><span class=\"fl-display\">\\frac{dE}{d\\theta}=\\sin\\theta\\,(J_1+4J_2\\cos\\theta)</span><p>The two collinear possibilities remain stationary. When <span class=\"fl-inline\">|J_1|&lt;4|J_2|</span> there is also an intermediate solution. Check its energy or curvature before calling it the equilibrium helix. A field may cant the moments or add a uniform component along the helix axis to form a cone.</p>",
     "heading": "Derivation"
    },
    {
@@ -274,6 +286,17 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. Cancellation and loss of order both permit zero net moment. Magnetic diffraction can detect a periodic pattern of oppositely oriented moments. Persistence of peaks specific to long-range magnetic order at 150 K would support compensation between ordered sublattices.</p>"
+   },
+   {
+    "heading": "Worked Example · Choose a six-site magnetic period",
+    "kind": "example",
+    "body": "<p>Let <span class=\"fl-inline\">J_1=2J</span> and <span class=\"fl-inline\">J_2=-J</span> with <span class=\"fl-inline\">J&gt;0</span>. Find the minimum-energy uniform turn and compare it with the parallel and alternating cases.</p><p><b>Solution.</b> Put <span class=\"fl-inline\">u=\\cos\\theta</span> and complete the square.</p><span class=\"fl-display\">\\frac{E}{J}=-2u+2u^2-1=2(u-\\tfrac12)^2-\\tfrac32</span><p>The vertex lies in <span class=\"fl-inline\">[-1,1]</span>, so the minimum occurs at <span class=\"fl-inline\">\\cos\\theta=1/2</span>. Either sign of <span class=\"fl-inline\">\\theta=\\pm\\pi/3</span> gives the same energy. Six lattice spacings complete one rotation. The energies per site are <span class=\"fl-inline\">-1.5J</span> for the helix, <span class=\"fl-inline\">-J</span> for parallel order and <span class=\"fl-inline\">3J</span> for alternating order.</p>"
+   },
+   {
+    "heading": "Self-check · A stationary helix with the wrong curvature",
+    "kind": "check",
+    "body": "<p>Reverse both couplings in that example. Does the same six-site helix still minimize the energy? What order is now preferred?</p>",
+    "answer": "<p>Every energy changes sign, so the location of the stationary helix is unchanged but it is now a maximum. The function <span class=\"fl-inline\">E/J=3/2-2(u-1/2)^2</span> is smallest at the allowed endpoint farthest from <span class=\"fl-inline\">1/2</span>. That endpoint is <span class=\"fl-inline\">u=-1</span>, giving alternating order with energy <span class=\"fl-inline\">-3J</span> per site.</p>"
    }
   ]
  },
