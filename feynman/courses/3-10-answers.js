@@ -154,9 +154,9 @@ Feynman.add('3-10', 'answers', {
   "page": 8,
   "why": "<p>The diagonal terms come from <span class=\"fl-inline\">\\sigma_z</span>. In the upper right, <span class=\"fl-inline\">\\sigma_x</span> contributes <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">\\sigma_y</span> contributes <span class=\"fl-inline\">-i</span>. Adding them with the field components gives</p><span class=\"fl-display\">H=-\\mu\\begin{pmatrix}B_z&amp;B_x-iB_y\\\\B_x+iB_y&amp;-B_z\\end{pmatrix}.</span><p>The lower-left entry is the complex conjugate of the upper-right entry for a real field.</p>",
   "other": {
-   "A": "<p>Transverse fields must couple <i>z</i> states.</p>",
-   "C": "<p>This permutes physical components incorrectly.</p>",
-   "D": "<p>Hermiticity requires conjugate off-diagonal entries.</p>"
+   "A": "<p>A pure <span class=\"fl-inline\">x</span> field must mix the two <span class=\"fl-inline\">z</span> states. Even for a pure <span class=\"fl-inline\">z</span> field the two diagonal shifts have opposite signs.</p>",
+   "C": "<p>Set <span class=\"fl-inline\">B_x=B_y=0</span>. This choice would put the remaining <span class=\"fl-inline\">B_z</span> into off-diagonal elements, although <span class=\"fl-inline\">\\sigma_z</span> is diagonal in the stated basis.</p>",
+   "D": "<p>A pure <span class=\"fl-inline\">y</span> field requires <span class=\"fl-inline\">H_{12}=i\\mu B_y</span> and <span class=\"fl-inline\">H_{21}=-i\\mu B_y</span>. Giving both entries the same imaginary sign destroys Hermiticity.</p>"
   }
  },
  "MCQ-17": {

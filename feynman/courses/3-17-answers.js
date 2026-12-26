@@ -74,7 +74,7 @@ Feynman.add('3-17', 'answers', {
   "page": 5,
   "why": "<p>An active translation to the right gives</p><span class=\"fl-display\">\\psi(x-a)\\simeq\\psi(x)-a\\partial_x\\psi(x).</span><p>Comparing with <span class=\"fl-inline\">(I-ia p_x/\\hbar)\\psi(x)</span> identifies <span class=\"fl-inline\">p_x=-i\\hbar\\partial_x</span>. A fixed wall breaks particle translation symmetry. Including the recoiling wall in an isolated system allows total momentum to be conserved.</p>",
   "other": {
-   "A": "<p>The Hamiltonian generates time evolution.</p>",
+   "A": "<p>The operator <span class=\"fl-inline\">e^{-iHt/\\hbar}</span> advances a state in time for a time-independent Hamiltonian. A spatial displacement uses a length multiplied by a momentum in the exponent.</p>",
    "C": "<p>Spatial inversion is discrete and reverses position about the origin.</p>",
    "D": "<p>An exponential of the position operator supplies a phase linear in <span class=\"fl-inline\">x</span> and generates momentum shifts.</p>"
   }
@@ -486,7 +486,7 @@ Feynman.add('3-17', 'answers', {
   "other": {
    "A": "<p>A passive redefinition of basis phases leaves the apparatus fixed.</p>",
    "B": "<p>A phase redefinition is unitary and preserves all norms.</p>",
-   "C": "<p>Unitary similarity preserves the spectrum.</p>"
+   "C": "<p>If <span class=\"fl-inline\">R v=\\lambda v</span>, then <span class=\"fl-inline\">(D^\\dagger R D)(D^\\dagger v)=\\lambda D^\\dagger v</span> for a unitary rephasing <span class=\"fl-inline\">D</span>. The eigenvector coordinates change while the eigenvalue stays fixed.</p>"
   }
  },
  "MCQ-50": {

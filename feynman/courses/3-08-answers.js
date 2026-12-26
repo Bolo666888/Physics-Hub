@@ -294,8 +294,8 @@ Feynman.add('3-08', 'answers', {
   "page": 13,
   "why": "<p>For real components, <span class=\"fl-inline\">D_i^*=D_i</span> and hence <span class=\"fl-inline\">D^\\dagger C=D^{\\mathsf T}C</span>. Negative signs still matter. The real columns <span class=\"fl-inline\">(1,1)/\\sqrt2</span> and <span class=\"fl-inline\">(1,-1)/\\sqrt2</span> have zero overlap, although their component magnitudes coincide.</p>",
   "other": {
-   "A": "<p>The complex rule remains conceptually required.</p>",
-   "B": "<p>Absolute values destroy phase information.</p>",
+   "A": "<p>A basis transformation can make the columns complex. For example, <span class=\"fl-inline\">D=(i,0)^{\\mathsf T}</span> has <span class=\"fl-inline\">D^\\dagger D=1</span> but <span class=\"fl-inline\">D^{\\mathsf T}D=-1</span>.</p>",
+   "B": "<p>Taking magnitudes turns two opposite signs into two plus signs. An overlap that originally vanished by cancellation can then become one.</p>",
    "C": "<p>A real unit column has overlap one with itself. Reality alone places no orthogonality constraint on two vectors.</p>"
   }
  },

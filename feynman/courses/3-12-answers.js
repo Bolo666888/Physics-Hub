@@ -274,8 +274,8 @@ Feynman.add('3-12', 'answers', {
   "page": 11,
   "why": "<p>The proton occupies the second tensor slot. The operator <span class=\"fl-inline\">I\\otimes\\sigma_x</span> sends <span class=\"fl-inline\">|++\\rangle</span> to <span class=\"fl-inline\">|+-\\rangle</span> without changing the electron. Multiplication by <span class=\"fl-inline\">\\hbar/2</span> gives the physical proton spin component.</p>",
   "other": {
-   "A": "<p>The first slot is the electron, so this gives <span class=\"fl-inline\">|-+\\rangle</span> on the stated all-up test input.</p>",
-   "B": "<p>The identity preserves both labels.</p>",
+   "A": "<p>Acting on <span class=\"fl-inline\">|++\\rangle</span>, this flips the first spin and gives <span class=\"fl-inline\">|-+\\rangle</span>. In the electron-first basis that changes the electron, leaving the proton unchanged.</p>",
+   "B": "<p>The identity sends <span class=\"fl-inline\">|++\\rangle</span> back to itself. The proton's <span class=\"fl-inline\">x</span> Pauli operator must reverse the second <span class=\"fl-inline\">z</span> label.</p>",
    "D": "<p>This diagonal product reads the correlation of the two <span class=\"fl-inline\">z</span> labels. It cannot flip either one.</p>"
   }
  },
