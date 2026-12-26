@@ -195,7 +195,7 @@ Feynman.add('1-31', 'lessons', [
     "heading": "Self-check · A third thickness",
     "kind": "check",
     "body": "<p>In the same two-surface model, what intensity transmission would you predict for a single <span class=\"fl-inline\">25.0\\ \\mathrm{mm}</span> slab? Why could a stack of five <span class=\"fl-inline\">5.00\\ \\mathrm{mm}</span> plates give a different result?</p>",
-    "answer": "<p>Adding another <span class=\"fl-inline\">10.0\\ \\mathrm{mm}</span> of bulk halves the <span class=\"fl-inline\">15.0\\ \\mathrm{mm}</span> reading, so the single slab transmits <span class=\"fl-inline\">15.0\\%</span>. Five separated plates introduce five pairs of surfaces. Ignoring all reflected return paths, the stack transmits <span class=\"fl-inline\">0.600^5\\approx7.78\\%</span>. Replacing the stack by a single slab removes four pairs of interfaces.</p>"
+    "answer": "<p>The <span class=\"fl-inline\">15.0\\,\\mathrm{mm}</span> slab transmits <span class=\"fl-inline\">30.0\\%</span>. Adding another <span class=\"fl-inline\">10.0\\,\\mathrm{mm}</span> of material with the same two outer surfaces halves this reading. For five separated plates the surface loss recurs at every plate. Neglect reflected return paths and multiply intensities by the appropriate transmission factors,</p><span class=\"fl-display\">T_{\\rm slab}=0.300(0.500)=0.150,\\qquad T_{\\rm stack}=0.600^5\\approx0.0778.</span><p>The same bulk thickness gives <span class=\"fl-inline\">15.0\\%</span> and <span class=\"fl-inline\">7.78\\%</span> transmission. Joining the plates into one homogeneous slab eliminates four pairs of interfaces.</p>"
    }
   ]
  },
@@ -288,7 +288,7 @@ Feynman.add('1-31', 'lessons', [
     "heading": "Self-check · Comparing complementary patterns with a reference",
     "kind": "check",
     "body": "<p>Away from the forward beam, suppose an aperture gives complex field <span class=\"fl-inline\">A</span> and its complementary obstacle gives <span class=\"fl-inline\">-A</span>. Each is measured separately with the same phase-locked reference field <span class=\"fl-inline\">A</span> added at the detector. Are the two measured intensities still equal?</p>",
-    "answer": "<p>Without the reference, <span class=\"fl-inline\">|A|^2=|-A|^2</span>. With it, the total fields are <span class=\"fl-inline\">2A</span> and zero. The respective intensities are four times the reference intensity and zero. This comparison reveals the relative phase that ordinary separate intensity measurements discard. It assumes scalar complementary screens and a reference of the same polarization.</p>"
+    "answer": "<p>Without a reference the two diffracted fields give <span class=\"fl-inline\">|A|^2=|-A|^2</span>. Add the reference of amplitude <span class=\"fl-inline\">A</span> and the same polarization to the field before calculating each intensity,</p><span class=\"fl-display\">I_{\\rm aperture}\\propto|A+A|^2=4|A|^2,</span><span class=\"fl-display\">I_{\\rm obstacle}\\propto|-A+A|^2=0.</span><p>The first signal is four times the reference intensity. The other vanishes. The phase-locked reference reveals the relative sign that separate intensity measurements discard.</p>"
    }
   ]
  },

@@ -73,7 +73,7 @@ Feynman.add('1-34', 'lessons', [
     "heading": "Self-check · Doubling the electron energy",
     "kind": "check",
     "body": "<p>At fixed radius and high energy, double <span class=\"fl-inline\">\\gamma</span> and again use the arc from <span class=\"fl-inline\">-1/\\gamma</span> to <span class=\"fl-inline\">+1/\\gamma</span>. By what factors do the emission and reception intervals change?</p>",
-    "answer": "<p>The arc shrinks by a factor of two while the speed stays close to <span class=\"fl-inline\">c</span>, so the emission interval roughly halves. The arrival interval varies as <span class=\"fl-inline\">\\gamma^{-3}</span> and falls by a factor of eight. The additional factor of four comes from the stronger arrival-time compression.</p>"
+    "answer": "<p>At high energy <span class=\"fl-inline\">v\\simeq c</span>, so halving the swept angle halves the emission interval. With <span class=\"fl-inline\">a=1/\\gamma</span>, the reception interval is much more sensitive to the Lorentz factor,</p><span class=\"fl-display\">\\Delta t_{\\rm arr}\\simeq\\frac{4R}{3c\\gamma^3},\\qquad \\frac{\\Delta t'_{\\rm arr}}{\\Delta t_{\\rm arr}}\\simeq\\frac1{2^3}.</span><p>The emission interval falls from about <span class=\"fl-inline\">200</span> to <span class=\"fl-inline\">100\\,\\mathrm{ps}</span>. The arrival interval falls from about <span class=\"fl-inline\">13.3</span> to <span class=\"fl-inline\">1.67\\,\\mathrm{fs}</span>. The extra factor of four comes from stronger compression of the arrival times.</p>"
    }
   ]
  },
