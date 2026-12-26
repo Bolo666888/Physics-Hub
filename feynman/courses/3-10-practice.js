@@ -198,69 +198,69 @@ Feynman.add('3-10', 'practice', {
    "prompt": "<p>What are the energy eigenvalues of <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span> with <span class=\"fl-inline\">\\mu&gt;0</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mp\\mu B_z</span> for all directions",
-    "<span class=\"fl-inline\">\\pm\\mu|\\mathbf B|^2</span>",
+    "<span class=\"fl-inline\">\\pm\\mu(B_x+B_y+B_z)</span>",
     "<span class=\"fl-inline\">\\mp\\mu|\\mathbf B|</span>",
-    "Both zero whenever <i>B<sub>y</sub>=0</i>."
+    "<span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">\\mu\\lvert\\mathbf B\\rvert</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For a general direction of polar angle <span class=\"fl-inline\">\\theta</span> and azimuth <span class=\"fl-inline\">\\phi</span>, which normalized <span class=\"fl-inline\">z</span>-basis spinor points along that direction?</p>",
+   "prompt": "<p>For polar angle <span class=\"fl-inline\">\\theta</span> and azimuth <span class=\"fl-inline\">\\phi</span>, which normalized column in the ordered <span class=\"fl-inline\">+z,-z</span> basis points along the specified direction for general angles?</p>",
    "choices": [
-    "<i>cosθ|+z</i>⟩<i>+sinθ|-z</i>⟩",
-    "<i>sin(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup>sin(θ/2)|-z</i>⟩ with no independent normalization correction.",
-    "<i>cos(θ/2)|+z</i>⟩<i>+e<sup>iφ</sup>sin(θ/2)|-z</i>⟩",
-    "<i>cos(φ/2)|+z</i>⟩<i>+e<sup>iθ</sup>sin(φ/2)|-z</i>⟩"
+    "<span class=\"fl-inline\">(\\cos\\theta,e^{i\\phi}\\sin\\theta)^{\\mathsf T}</span>",
+    "<span class=\"fl-inline\">(\\cos(\\theta/2),e^{-i\\phi}\\sin(\\theta/2))^{\\mathsf T}</span>",
+    "<span class=\"fl-inline\">(\\cos(\\theta/2),e^{i\\phi}\\sin(\\theta/2))^{\\mathsf T}</span>",
+    "<span class=\"fl-inline\">(\\sin(\\theta/2),e^{i\\phi}\\cos(\\theta/2))^{\\mathsf T}</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>For <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span>, take <span class=\"fl-inline\">\\mu&gt;0</span> and <span class=\"fl-inline\">B=|\\mathbf B|&gt;0</span>. What is the level gap?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span> with <span class=\"fl-inline\">\\mu&gt;0</span>, a field has components <span class=\"fl-inline\">(3,4,0)\\,\\mathrm{mT}</span>. What is the level gap?</p>",
    "choices": [
-    "<i>μ B</i>",
-    "<i>2μ B</i>",
-    "<i>2μ B<sup>2</sup></i>",
-    "<i>μ/B</i>"
+    "<span class=\"fl-inline\">\\mu(5\\,\\mathrm{mT})</span>",
+    "<span class=\"fl-inline\">\\mu(10\\,\\mathrm{mT})</span>",
+    "<span class=\"fl-inline\">\\mu(14\\,\\mathrm{mT})</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>For a real electron, why must the magnetic-moment sign be handled explicitly?</p>",
+   "prompt": "<p>For an electron with <span class=\"fl-inline\">\\boldsymbol\\mu_e=\\gamma_e\\mathbf S</span> and <span class=\"fl-inline\">\\gamma_e&lt;0</span>, how are spin and magnetic moment oriented in the lower spin energy level of a nonzero field?</p>",
    "choices": [
-    "Spin has no magnetic moment.",
-    "The electron has positive electric charge.",
-    "Its magnetic moment is opposite its spin because the electron charge is negative.",
-    "Every convention assigns <i>μ&gt;0</i> as a signed vector coefficient."
+    "Both point along the field.",
+    "Spin points along the field and the moment opposes it.",
+    "Spin opposes the field and the moment points along it.",
+    "Both point opposite the field."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Consider only the spin Hamiltonian in a uniform, static, nonzero magnetic field. What happens to an initially transverse spin?</p>",
+   "prompt": "<p>In a uniform static field along <span class=\"fl-inline\">z</span>, a spin initially points along <span class=\"fl-inline\">+x</span>. Under its spin Hamiltonian alone, which change occurs?</p>",
    "choices": [
-    "It spatially separates spin components without a gradient.",
-    "It changes total probability.",
-    "It changes the relative phase and rotates the Bloch expectation about the field.",
-    "It makes the field-axis populations oscillate in their own eigenbasis."
+    "Two spatial paths separate because the two spin energies differ.",
+    "The <span class=\"fl-inline\">+z</span> population grows until the spin aligns with the field.",
+    "The relative phase evolves and the transverse expectation precesses.",
+    "The <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">-z</span> probabilities oscillate in opposition."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Which general form represents every Hermitian two-state Hamiltonian?</p>",
+   "prompt": "<p>Which real-coefficient expansion describes every Hermitian two-state Hamiltonian?</p>",
    "choices": [
-    "<i>H=h<sub>0</sub>I</i> only",
-    "<i>H=h<sub>0</sub>I+</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b> with real <i>h<sub>0</sub>,</i> <b><i>h</i></b>.",
-    "<i>H=</i> <b><i>h</i></b> <i>·</i> <b><i>σ</i></b> with arbitrary complex eigenvalues",
-    "<i>H=|h<sub>0</sub>|<sup>2</sup>+Σ<sub>i</sub>|h<sub>i</sub>|<sup>2</sup></i> as a scalar"
+    "<span class=\"fl-inline\">H=h_0I+h_z\\sigma_z</span>",
+    "<span class=\"fl-inline\">H=h_0I+h_x\\sigma_x+h_y\\sigma_y+h_z\\sigma_z</span>",
+    "<span class=\"fl-inline\">H=h_x\\sigma_x+h_y\\sigma_y+h_z\\sigma_z</span>",
+    "<span class=\"fl-inline\">H=h_0I+h_x\\sigma_x+h_z\\sigma_z</span>"
    ],
    "section": "6"
   },
@@ -269,10 +269,10 @@ Feynman.add('3-10', 'practice', {
    "page": 8,
    "prompt": "<p>For constant <span class=\"fl-inline\">H=h_0I+\\mathbf h\\cdot\\boldsymbol\\sigma</span> with <span class=\"fl-inline\">\\mathbf h\\ne0</span>, at what angular rate does a transverse Bloch component rotate?</p>",
    "choices": [
-    "<i>|</i> <b><i>h</i></b> <i>|/</i>ℏ",
-    "<i>2h<sub>0</sub>/</i>ℏ",
-    "<i>|</i> <b><i>h</i></b> <i>|<sup>2</sup>/</i>ℏ",
-    "<i>2|</i> <b><i>h</i></b> <i>|/</i>ℏ"
+    "<span class=\"fl-inline\">\\lvert\\mathbf h\\rvert/\\hbar</span>",
+    "<span class=\"fl-inline\">2h_0/\\hbar</span>",
+    "<span class=\"fl-inline\">2\\lvert\\mathbf h\\rvert/h</span>",
+    "<span class=\"fl-inline\">2\\lvert\\mathbf h\\rvert/\\hbar</span>"
    ],
    "section": "6"
   },

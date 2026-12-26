@@ -164,9 +164,9 @@ Feynman.add('3-10', 'answers', {
   "page": 9,
   "why": "<p>Anticommuting distinct Pauli matrices cancels the mixed terms in <span class=\"fl-inline\">H^2</span>.</p><span class=\"fl-display\">H^2=\\mu^2(B_x^2+B_y^2+B_z^2)I.</span><p>The trace is zero, so the two energies are opposite and have magnitude <span class=\"fl-inline\">\\mu|\\mathbf B|</span> for <span class=\"fl-inline\">\\mu&gt;0</span>.</p>",
   "other": {
-   "A": "<p>A transverse field gives a nonzero splitting even at <span class=\"fl-inline\">B_z=0</span>. The full magnitude is needed.</p>",
-   "B": "<p>This has the wrong field dependence and units.</p>",
-   "D": "<p>Fields in the <i>xz</i> plane still split levels.</p>"
+   "A": "<p>This retains the diagonal entries alone. A field along <span class=\"fl-inline\">x</span> has zero <span class=\"fl-inline\">B_z</span> and still splits the levels.</p>",
+   "B": "<p>A signed sum can vanish even for a nonzero field. Anticommutation removes the mixed terms when the Hamiltonian is squared.</p>",
+   "D": "<p>These would have nonzero trace for a nonzero field. Every Pauli matrix in this Hamiltonian is traceless.</p>"
   }
  },
  "MCQ-18": {
@@ -174,19 +174,19 @@ Feynman.add('3-10', 'answers', {
   "page": 9,
   "why": "<p>The positive eigenvector of <span class=\"fl-inline\">\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma</span> obeys <span class=\"fl-inline\">c_-/c_+=e^{i\\phi}\\tan(\\theta/2)</span> away from the south pole. Normalization gives</p><span class=\"fl-display\">c=\\binom{\\cos(\\theta/2)}{e^{i\\phi}\\sin(\\theta/2)}.</span><p>The limiting state at <span class=\"fl-inline\">\\theta=\\pi</span> has only the lower component.</p>",
   "other": {
-   "A": "<p>Full angles give incorrect directional probabilities.</p>",
-   "B": "<p>This is not normalized except at special angles.</p>",
-   "D": "<p>Polar and azimuthal roles are interchanged.</p>"
+   "A": "<p>At <span class=\"fl-inline\">\\theta=\\pi/2</span> this gives the south pole. The intended direction lies on the equator.</p>",
+   "B": "<p>The negative phase sends <span class=\"fl-inline\">+y</span> to <span class=\"fl-inline\">-y</span> at <span class=\"fl-inline\">\\theta=\\phi=\\pi/2</span>. It reverses the azimuth.</p>",
+   "D": "<p>Interchanging the two magnitudes reverses the <span class=\"fl-inline\">z</span> projection. At zero polar angle it gives the lower component alone.</p>"
   }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The two energies lie a distance <span class=\"fl-inline\">\\mu B</span> on either side of their midpoint. The separation is <span class=\"fl-inline\">E_{\\rm high}-E_{\\rm low}=\\mu B-(-\\mu B)=2\\mu B</span>.</p>",
+  "why": "<p>Find the field magnitude first, <span class=\"fl-inline\">B=\\sqrt{3^2+4^2}\\,\\mathrm{mT}=5\\,\\mathrm{mT}</span>. The two eigenenergies lie on opposite sides of the midpoint, so</p><span class=\"fl-display\">\\Delta E=\\mu B-(-\\mu B)=\\mu(10\\,\\mathrm{mT}).</span><p>Rotating the entire field without changing its length would give the same gap.</p>",
   "other": {
-   "A": "<p>This is one projection magnitude, not the gap.</p>",
-   "C": "<p>Energy is linear in field here.</p>",
-   "D": "<p>This has wrong dimensions.</p>"
+   "A": "<p>This is the magnitude of one eigenvalue measured from the center of the doublet.</p>",
+   "C": "<p>This doubles the sum of the field components. Orthogonal components combine by the square root of the sum of squares.</p>",
+   "D": "<p>Zero <span class=\"fl-inline\">B_z</span> makes the diagonal entries zero in the <span class=\"fl-inline\">z</span> basis. The transverse field still gives off-diagonal coupling.</p>"
   }
  },
  "MCQ-20": {
@@ -194,9 +194,9 @@ Feynman.add('3-10', 'answers', {
   "page": 10,
   "why": "<p>Write <span class=\"fl-inline\">\\boldsymbol\\mu_e=\\gamma_e\\mathbf S</span> with <span class=\"fl-inline\">\\gamma_e&lt;0</span>. The moment is antiparallel to the spin. Minimizing <span class=\"fl-inline\">-\\boldsymbol\\mu_e\\cdot\\mathbf B</span> thus favors spin opposite the field for an electron.</p>",
   "other": {
-   "A": "<p>Electron spin does carry a moment.</p>",
-   "B": "<p>The physical electron charge is negative.</p>",
-   "D": "<p>A positive projection magnitude is not the signed gyromagnetic ratio.</p>"
+   "A": "<p>With a negative gyromagnetic ratio, spin and moment have opposite directions in either energy eigenstate.</p>",
+   "B": "<p>This makes <span class=\"fl-inline\">-\\boldsymbol\\mu_e\\cdot\\mathbf B</span> positive. It describes the upper level.</p>",
+   "D": "<p>An opposing moment raises the magnetic energy, and a negative <span class=\"fl-inline\">\\gamma_e</span> would require the spin to point along the field.</p>"
   }
  },
  "MCQ-21": {
@@ -204,9 +204,9 @@ Feynman.add('3-10', 'answers', {
   "page": 10,
   "why": "<p>For a fixed uniform field, use its spin eigenbasis. The amplitudes evolve as <span class=\"fl-inline\">C_\\pm(t)=C_\\pm(0)e^{-iE_\\pm t/\\hbar}</span>. Each magnitude stays fixed while the phase difference changes, rotating the transverse expectation. This concerns the spin part of the motion.</p>",
   "other": {
-   "A": "<p>Stern-Gerlach separation requires position-dependent energy.</p>",
-   "B": "<p>Unitary evolution preserves norm.</p>",
-   "D": "<p>A diagonal Hamiltonian preserves its basis populations.</p>"
+   "A": "<p>Spatial separation from the magnetic moment requires a gradient of its energy. Both energies are constant in space here.</p>",
+   "B": "<p>The two phase factors have unit modulus. Alignment would require relaxation beyond this Hamiltonian.</p>",
+   "D": "<p>The field eigenbasis has no off-diagonal coupling. Oscillating populations appear for a transverse test.</p>"
   }
  },
  "MCQ-22": {
@@ -214,9 +214,9 @@ Feynman.add('3-10', 'answers', {
   "page": 11,
   "why": "<p>A Hermitian matrix has real diagonal entries <span class=\"fl-inline\">a,d</span> and conjugate off-diagonal entries <span class=\"fl-inline\">z,z^*</span>. Matching entries gives</p><span class=\"fl-display\">h_0=\\frac{a+d}2,\\quad h_z=\\frac{a-d}2,\\quad h_x=\\operatorname{Re}z,\\quad h_y=-\\operatorname{Im}z.</span><p>Here <span class=\"fl-inline\">z=H_{12}</span>. These four real numbers determine <span class=\"fl-inline\">h_0 I+\\mathbf h\\cdot\\boldsymbol\\sigma</span>.</p>",
   "other": {
-   "A": "<p>This omits coupling and detuning.</p>",
-   "C": "<p>Hermiticity makes eigenvalues real and coefficients can be chosen real.</p>",
-   "D": "<p>A scalar cannot reproduce matrix dynamics.</p>"
+   "A": "<p>This allows arbitrary diagonal energies but misses the complex coupling in the chosen basis.</p>",
+   "C": "<p>Every term here is traceless. A nonzero mean energy requires a multiple of the identity.</p>",
+   "D": "<p>The imaginary part of an off-diagonal element needs <span class=\"fl-inline\">\\sigma_y</span>. These real matrices cannot supply it in a fixed basis.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('3-10', 'answers', {
   "page": 11,
   "why": "<p>The matrix <span class=\"fl-inline\">\\mathbf h\\cdot\\boldsymbol\\sigma</span> has eigenvalues <span class=\"fl-inline\">\\pm|\\mathbf h|</span>. The identity term shifts both levels together, leaving the angular rate</p><span class=\"fl-display\">\\omega=\\frac{(h_0+|\\mathbf h|)-(h_0-|\\mathbf h|)}{\\hbar}=\\frac{2|\\mathbf h|}{\\hbar}.</span><p>Only the component transverse to <span class=\"fl-inline\">\\mathbf h</span> moves.</p>",
   "other": {
-   "A": "<p>This misses the eigenvalue gap factor.</p>",
-   "B": "<p>The identity energy produces only global phase.</p>",
-   "C": "<p>This has wrong dimensions.</p>"
+   "A": "<p>This is the angular rate of one energy phase relative to the midpoint. A transverse signal compares the two opposite phase rates.</p>",
+   "B": "<p>This would change if the energy zero were moved. The common shift <span class=\"fl-inline\">h_0</span> cancels in a relative phase.</p>",
+   "C": "<p>Dividing the gap by Planck’s constant <span class=\"fl-inline\">h</span> gives cycles per unit time. The angular rate is larger by <span class=\"fl-inline\">2\\pi</span>.</p>"
   }
  },
  "MCQ-24": {
