@@ -404,12 +404,12 @@ Feynman.add('1-36', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>The two-term angular model omits sensitivity. Collected photon number per facet is roughly proportional to area, <i>N ∝ δ<sup>2</sup></i>, for fixed exposure and radiance. Smaller facets therefore suffer both larger diffraction and lower photon count. One could add a noise penalty proportional to <i>1/δ</i> or <i>1/δ<sup>2</sup></i>, depending on the detection task.</p><p>This changes the numerical optimum but not the reasoning pattern: write every relevant cost with units made compatible, find stationary points, and test boundaries. A nocturnal insect may favor larger facets or neural pooling than a bright-day optical-resolution optimum predicts. Fast flight may favor temporal bandwidth even at spatial cost. There is no context-free best ommatidium.</p>",
+    "body": "<p>The two-term angular model omits sensitivity. For a fixed angular acceptance, exposure and radiance, the expected photon count per facet is proportional to collecting area, <span class=\"fl-inline\">N\\propto\\delta^2</span>. A smaller facet has both a larger diffraction angle and a smaller photon count.</p><p>For example, penalize fractional shot noise by adding <span class=\"fl-inline\">w/\\sqrt{N}</span> to the angular cost. Choose <span class=\"fl-inline\">w</span> in radians so the terms share units. With <span class=\"fl-inline\">N=k\\delta^2</span>, the new penalty is <span class=\"fl-inline\">w/(\\sqrt{k}\\,\\delta)</span>. It increases the coefficient of the diffraction-like term and favors a larger facet. A cost proportional to <span class=\"fl-inline\">1/N</span> would vary as <span class=\"fl-inline\">1/\\delta^2</span> instead.</p><p>A nocturnal insect might also pool signals across facets. Fast flight can make integration time expensive. Check the best diameter against the available eye size and the requirements of the task.</p>",
     "heading": "Laboratory 5 - Compound-eye optimization with photon cost",
     "major": true
    },
    {
-    "body": "<p>Halving facet diameter quarters collecting area. If the original facet receives <i>400</i> detected photons in an integration time, the smaller one receives about <i>100</i>. Shot-noise signal-to-noise scales as <i>√(N)</i>, so it falls from <i>20</i> to <i>10</i>, a factor of two.</p>",
+    "body": "<p>A facet collects an average of <span class=\"fl-inline\">400</span> photons in one integration. If its diameter is halved, how long must the new integration be to recover the original signal-to-noise ratio?</p><p><b>Solution.</b> Hold the angular acceptance, radiance and efficiency fixed. The mean count scales with area times duration. In the original time the smaller facet collects</p><span class=\"fl-display\">N'=400\\left(\\frac12\\right)^2=100.</span><p>For Poisson counts the noise is <span class=\"fl-inline\">\\sqrt N</span>, so the ratio <span class=\"fl-inline\">N/\\sqrt N</span> falls from <span class=\"fl-inline\">20</span> to <span class=\"fl-inline\">10</span>. Recovering <span class=\"fl-inline\">400</span> counts now takes four times as long. The cost is extra blur for a moving target.</p>",
     "heading": "Worked Example 19 - Photon scaling",
     "kind": "example"
    },
@@ -465,12 +465,12 @@ Feynman.add('1-36', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>If detected photons follow approximately Poisson statistics, count noise is <i>√(N)</i> and signal-to-shot-noise ratio is of order <i>√(N)</i>. Increasing pupil or facet area raises <i>N</i>, but may worsen aberration, depth of field, or spatial sampling. The optimal aperture depends on whether the task is detecting a faint object, resolving two objects, or tracking rapid motion.</p>",
+    "body": "<p>For a Poisson count with mean <span class=\"fl-inline\">N</span>, the standard deviation is <span class=\"fl-inline\">\\sqrt N</span>. This describes noise in the count. The uncertainty of a fractional intensity change scales as <span class=\"fl-inline\">1/\\sqrt N</span> if the reference intensity is accurately known.</p><p>More collecting area raises <span class=\"fl-inline\">N</span>, but can worsen aberrations, depth of field or spatial sampling. The best aperture depends on whether the task is detecting a faint object, resolving two objects or tracking rapid motion.</p>",
     "heading": "Workshop 11 - Shot noise and aperture choice",
     "major": true
    },
    {
-    "body": "<p>A larger facet raises expected count from <i>25</i> to <i>100</i> in one integration. Shot-noise signal-to-noise rises from <i>5</i> to <i>10</i>, only a factor of two although photon number quadrupled. If diameter doubled, this is consistent with area scaling.</p>",
+    "body": "<p>A larger facet raises the mean count in one integration from <span class=\"fl-inline\">25</span> to <span class=\"fl-inline\">100</span>. How does that affect detection of a <span class=\"fl-inline\">20\\%</span> increase over a precisely known mean?</p><p><b>Solution.</b> Compare the extra count with one standard deviation of the baseline. In the two cases the ratios are</p><span class=\"fl-display\">\\frac{0.20(25)}{\\sqrt{25}}=1,\\qquad \\frac{0.20(100)}{\\sqrt{100}}=2.</span><p>The full count divided by its own shot noise rises from <span class=\"fl-inline\">5</span> to <span class=\"fl-inline\">10</span>. Doubling the diameter can therefore quadruple the count yet only double the significance of the same fractional change. Comparing two noisy exposures would also require the variance of the reference.</p>",
     "heading": "Worked Example 24 - Detection improvement",
     "kind": "example"
    },
