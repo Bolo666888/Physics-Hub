@@ -238,6 +238,12 @@ Feynman.add('1-14', 'lessons', [
     "heading": "Concept check 4",
     "kind": "check",
     "answer": "<p>Must its kinetic energy?</p><p><b>Answer:</b> A position-based potential energy returns to its original value. The kinetic energy need not: friction can reduce it, with the difference entering internal energy. The closed-loop work of friction is generally negative.</p>"
+   },
+   {
+    "heading": "Self-check · Compare half the speed with half the energy",
+    "kind": "check",
+    "body": "<p>In the linear-drag example, let drag be the only horizontal force so <span class=\"fl-inline\">v(t)=v_0 e^{-t/\\tau}</span> with <span class=\"fl-inline\">\\tau=m/b</span>. At what time has the fluid received half the initial kinetic energy? What fraction has it received by the time the speed halves?</p>",
+    "answer": "<p>Divide the kinetic energy at time <span class=\"fl-inline\">t</span> by its initial value. The mass cancels, leaving the square of the speed ratio.</p><span class=\"fl-display\">\\frac{K(t)}{K(0)}=e^{-2t/\\tau},\\qquad t_{\\rm half\\ energy}=\\frac{\\tau}{2}\\ln2</span><p>At <span class=\"fl-inline\">t=\\tau\\ln2</span> the speed is half its initial value. The object retains only a quarter of its initial kinetic energy, so the fluid has received three quarters. The energy transfer rate depends on <span class=\"fl-inline\">v^2</span>.</p>"
    }
   ]
  },
@@ -322,6 +328,17 @@ Feynman.add('1-14', 'lessons', [
     "heading": "Concept check 6",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. The field measures spatial slope. Example 17 has zero net field and a negative potential. Inside a spherical shell the field is zero throughout, while the constant potential is generally nonzero relative to infinity.</p>"
+   },
+   {
+    "heading": "Worked Example · Test stability at the gravitational balance point",
+    "kind": "example",
+    "body": "<p>Return to the two fixed masses <span class=\"fl-inline\">M_1=4.00\\times10^{10}\\,\\mathrm{kg}</span> and <span class=\"fl-inline\">M_2=9.00\\times10^{10}\\,\\mathrm{kg}</span> at <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=10.0\\,\\mathrm m</span>. Their fields cancel at <span class=\"fl-inline\">x=4.00\\,\\mathrm m</span>. What happens to a test mass displaced slightly along the line joining them?</p><p><b>Solution.</b> Let <span class=\"fl-inline\">D</span> be the distance between the fixed sources. Between them the first attraction is leftward and the second rightward.</p><span class=\"fl-display\">g_x(x)=-\\frac{GM_1}{x^2}+\\frac{GM_2}{(D-x)^2}</span><p>The derivatives have the same sign because moving right weakens the leftward attraction and strengthens the rightward one.</p><span class=\"fl-display\">g_x'(x)=\\frac{2GM_1}{x^3}+\\frac{2GM_2}{(D-x)^3}</span><p>At the balance point <span class=\"fl-inline\">g_x'\\simeq0.139\\,\\mathrm{s^{-2}}</span>. A <span class=\"fl-inline\">1.0\\,\\mathrm{cm}</span> displacement to the right gives an initial acceleration of about <span class=\"fl-inline\">1.39\\times10^{-3}\\,\\mathrm{m/s^2}</span> to the right. The displacement grows, showing instability along this line.</p>"
+   },
+   {
+    "heading": "Self-check · Move sideways instead",
+    "kind": "check",
+    "body": "<p>Keep <span class=\"fl-inline\">x=4.00\\,\\mathrm m</span> and displace the test mass slightly along positive <span class=\"fl-inline\">y</span>. What is the sign of the new <span class=\"fl-inline\">y</span> acceleration? Is the potential a local maximum, minimum or saddle in the full space?</p>",
+    "answer": "<p>Each attraction has a component back toward the line. The source distances change only to second order in the sideways displacement. With <span class=\"fl-inline\">x_0=4.00\\,\\mathrm m</span> the leading term is</p><span class=\"fl-display\">g_y\\simeq-G\\left(\\frac{M_1}{x_0^3}+\\frac{M_2}{(D-x_0)^3}\\right)y=-\\tfrac12 g_x'(x_0)y.</span><p>The transverse force is restoring, while the longitudinal one is destabilizing. Since <span class=\"fl-inline\">\\mathbf g=-\\nabla\\Phi</span>, the potential curves upward sideways and downward along the line. The balance point is a saddle.</p>"
    }
   ]
  },
