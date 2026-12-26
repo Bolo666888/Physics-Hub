@@ -332,47 +332,92 @@ Feynman.add('2-34', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 22,
-  "why": "<p>The precession vector is proportional to the field vector. Reversing <span class=\"fl-inline\">\\mathbf B</span> reverses the sense about a fixed laboratory axis. Its norm <span class=\"fl-inline\">|\\gamma|B</span> and the period <span class=\"fl-inline\">2\\pi/(|\\gamma|B)</span> stay fixed.</p>"
+  "why": "<p>The precession vector is proportional to the field vector. Reversing <span class=\"fl-inline\">\\mathbf B</span> reverses the sense about a fixed laboratory axis. Its norm <span class=\"fl-inline\">|\\gamma|B</span> and the period <span class=\"fl-inline\">2\\pi/(|\\gamma|B)</span> stay fixed.</p>",
+  "other": {
+   "A": "<p>The projected field on a fixed laboratory axis changes sign. The product of the signed gyromagnetic ratio and that projection therefore changes sign.</p>",
+   "B": "<p>The rate depends on the magnitude of the field. Reversing the field with no strength change cannot double it.</p>",
+   "C": "<p>A fixed tilt is compatible with a changing azimuth. A moment with nonzero transverse projection continues to precess.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Coupling to neighboring spins or lattice vibrations can transfer energy and angular momentum. It allows populations to redistribute between magnetic energy levels. At finite temperature the resulting alignment is statistical and usually incomplete.</p>"
+  "why": "<p>Coupling to neighboring spins or lattice vibrations can transfer energy and angular momentum. It allows populations to redistribute between magnetic energy levels. At finite temperature the resulting alignment is statistical and usually incomplete.</p>",
+  "other": {
+   "A": "<p>An isolated conservative torque keeps the angle of each moment to the field constant. Waiting longer only changes the azimuth.</p>",
+   "B": "<p>In a rotating frame the moments may look stationary. Their energy populations and measured longitudinal polarization stay the same.</p>",
+   "D": "<p>A torque perpendicular to the field leaves the field-directed angular momentum unchanged. It cannot provide longitudinal relaxation.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Magnetic flux through a fixed loop is <span class=\"fl-inline\">BA</span> for this geometry. Its time derivative is <span class=\"fl-inline\">A\\dot B</span> even with no spatial gradient. Faraday's law ties this derivative to the circulation of the electric field.</p>"
+  "why": "<p>Magnetic flux through a fixed loop is <span class=\"fl-inline\">BA</span> for this geometry. Its time derivative is <span class=\"fl-inline\">A\\dot B</span> even with no spatial gradient. Faraday's law ties this derivative to the circulation of the electric field.</p>",
+  "other": {
+   "B": "<p>A spatially uniform magnetic field has zero divergence even during the ramp. The relevant Maxwell equation involves the electric curl.</p>",
+   "C": "<p>The magnetic part of the Lorentz force is perpendicular to velocity. The induced electric field can do work on the charges.</p>",
+   "D": "<p>A fixed loop with constant flux has zero induced circulation. It is the rate of change of flux that controls the result.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 24,
-  "why": "<p>To first order the induced magnetic moment is a negative multiple of the applied field. Reversing the applied field therefore reverses the induced moment as well. The induced component still opposes the new field.</p>"
+  "why": "<p>To first order the induced magnetic moment is a negative multiple of the applied field. Reversing the applied field therefore reverses the induced moment as well. The induced component still opposes the new field.</p>",
+  "other": {
+   "A": "<p>The charge squared sets the coefficient of the response. Its product with the signed field still changes sign when the field reverses.</p>",
+   "B": "<p>A diamagnetic correction has a negative coefficient for either field direction. Its projection on the new field remains negative.</p>",
+   "C": "<p>In a reversible linear response the induced term vanishes at zero field and grows again as the opposite field is established.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 24,
-  "why": "<p>The fixed-radius result is <span class=\"fl-inline\">\\Delta\\mu_z=-e^2r_\\perp^2 B/(4m_e)</span>. Averaging replaces <span class=\"fl-inline\">r_\\perp^2</span> by <span class=\"fl-inline\">2\\langle r^2\\rangle/3</span>. The factor <span class=\"fl-inline\">2/3</span> changes the denominator from four to six and preserves the opposing sign.</p>"
+  "why": "<p>The fixed-radius result is <span class=\"fl-inline\">\\Delta\\mu_z=-e^2r_\\perp^2 B/(4m_e)</span>. Averaging replaces <span class=\"fl-inline\">r_\\perp^2</span> by <span class=\"fl-inline\">2\\langle r^2\\rangle/3</span>. The factor <span class=\"fl-inline\">2/3</span> changes the denominator from four to six and preserves the opposing sign.</p>",
+  "other": {
+   "A": "<p>This has the correct magnitude for the isotropic mean but describes a reinforcing moment. The circulation induced by the ramp opposes the increase of flux.</p>",
+   "C": "<p>This keeps just one transverse coordinate variance. Both <span class=\"fl-inline\">x^2</span> and <span class=\"fl-inline\">y^2</span> enter the squared distance from the axis.</p>",
+   "D": "<p>A distribution centered at the origin can have positive mean square radius. Contributions from opposite positions add in the second moment.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 25,
-  "why": "<p>The required angular velocity is <span class=\"fl-inline\">-q\\mathbf B/(2m)</span>. With <span class=\"fl-inline\">q=-e</span> it points along <span class=\"fl-inline\">\\mathbf B</span>, while with <span class=\"fl-inline\">q=+e</span> it points opposite to <span class=\"fl-inline\">\\mathbf B</span>. Both angular speeds are <span class=\"fl-inline\">eB/(2m)</span>.</p>"
+  "why": "<p>The required angular velocity is <span class=\"fl-inline\">-q\\mathbf B/(2m)</span>. With <span class=\"fl-inline\">q=-e</span> it points along <span class=\"fl-inline\">\\mathbf B</span>, while with <span class=\"fl-inline\">q=+e</span> it points opposite to <span class=\"fl-inline\">\\mathbf B</span>. Both angular speeds are <span class=\"fl-inline\">eB/(2m)</span>.</p>",
+  "other": {
+   "B": "<p>The signed frame rotation cancels a Lorentz term linear in charge. A second charge factor arises only when converting an orbital velocity change to a magnetic moment.</p>",
+   "C": "<p>The orbital frame transformation uses the charge-to-mass ratio. The intrinsic spin coupling enters a different precession law.</p>",
+   "D": "<p>Changing the sign preserves the magnitude of the magnetic force at fixed transverse velocity. The rotation has to reverse to cancel it.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 25,
-  "why": "<p>The needed frame rotation is proportional to <span class=\"fl-inline\">B</span>. The centrifugal acceleration <span class=\"fl-inline\">\\boldsymbol\\Omega\\times(\\boldsymbol\\Omega\\times\\mathbf r)</span> contains two such factors. Its magnitude is of order <span class=\"fl-inline\">B^2</span>, as is the magnetic correction from the frame velocity.</p>"
+  "why": "<p>The Larmor frame has <span class=\"fl-inline\">\\boldsymbol\\Omega=-q\\mathbf B/(2m)</span>. In the equation of motion in that rotating frame, the centrifugal acceleration points away from the rotation axis.</p><span class=\"fl-display\">\\mathbf a_{\\rm cf}=-\\boldsymbol\\Omega\\times(\\boldsymbol\\Omega\\times\\mathbf r)=\\Omega^2\\mathbf r_\\perp.</span><p>Its magnitude is second order in field, as is the magnetic force correction from the frame velocity. The Coriolis term is first order and must be retained.</p>",
+  "other": {
+   "A": "<p>A point off the rotation axis experiences a centrifugal term of magnitude <span class=\"fl-inline\">\\Omega^2r_\\perp</span>. It is small in this expansion but finite.</p>",
+   "C": "<p>The Coriolis force is linear in both the frame angular velocity and the relative particle velocity. A stationary point in that frame can still have a centrifugal term.</p>",
+   "D": "<p>Reversing the field reverses both factors of angular velocity. The centrifugal contribution is unchanged.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 26,
-  "why": "<p>A magnetic field still changes the direction of a moving charge through the Lorentz force. The theorem averages over the full equilibrium distribution, including trajectories near boundaries. A particular orbit or a prepared transient can still carry a moment.</p>"
+  "why": "<p>A magnetic field still changes the direction of a moving charge through the Lorentz force. The theorem averages over the full equilibrium distribution, including trajectories near boundaries. A particular orbit or a prepared transient can still carry a moment.</p>",
+  "other": {
+   "A": "<p>A thermal mean can vanish despite nonzero forces along individual trajectories. A charge moving across the field still feels a transverse force.</p>",
+   "B": "<p>Finite circular orbits are possible. The theorem addresses the aggregate equilibrium moment, including the effect of the confinement.</p>",
+   "C": "<p>The theorem gives a vanishing equilibrium derivative of free energy with respect to field. It leaves individual dynamical responses possible.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Translation by a fixed vector at a given position maps all of <span class=\"fl-inline\">\\mathbb R^3</span> back onto itself. Its Jacobian is one. A fixed cutoff on canonical momentum would generally move under the shift, invalidating this argument.</p>"
+  "why": "<p>Translation by a fixed vector at a given position maps all of <span class=\"fl-inline\">\\mathbb R^3</span> back onto itself. Its Jacobian is one. A fixed cutoff on canonical momentum would generally move under the shift, invalidating this argument.</p>",
+  "other": {
+   "A": "<p>A fixed interval of canonical momentum acquires shifted endpoints after translation. The resulting integral can depend on the shift.</p>",
+   "B": "<p>The canonical classical calculation uses continuous momenta weighted by the Boltzmann factor. Discrete shells would change the measure and available translations.</p>",
+   "D": "<p>At a given position the vector potential is fixed while momentum is integrated. Its value may vary substantially from position to position.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "A",
