@@ -243,72 +243,72 @@ Feynman.add('2-08', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>What is the sign of the Coulomb energy of a stable alternating ionic lattice relative to separated ions?</p>",
+   "prompt": "<p>In a bound alternating ionic lattice, take the separated ions at infinity as the zero of energy and omit their self-energies. Which statement describes the Coulomb contribution?</p>",
    "choices": [
-    "No boundary condition or constraint is ever needed.",
-    "Every neighboring pair contributes attraction.",
-    "An alternating ionic lattice has negative leading Coulomb energy.",
-    "The result is zero for every geometry and charge choice."
+    "It vanishes because each unit cell is neutral.",
+    "It is positive because both signs of charge occur.",
+    "It is negative when the attraction outweighs the repulsive sums.",
+    "It equals the nearest-neighbor contribution alone."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>An alternating ionic lattice has negative leading Coulomb energy. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>For a specified crystal, the Coulomb energy per ion pair is <span class=\"fl-inline\">-7.0\\,\\mathrm{eV}</span> relative to separated ions. A short-range interaction adds <span class=\"fl-inline\">+1.5\\,\\mathrm{eV}</span> per pair and vanishes at large separation. What external work per pair dissociates the crystal reversibly in this model?</p>",
    "choices": [
-    "The result must be independent of charge, distance, and geometry.",
-    "Negative energy indicates binding relative to separated ions.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "Every neighboring pair contributes attraction."
+    "<span class=\"fl-inline\">-5.5\\,\\mathrm{eV}</span>",
+    "<span class=\"fl-inline\">+5.5\\,\\mathrm{eV}</span>",
+    "<span class=\"fl-inline\">+7.0\\,\\mathrm{eV}</span>",
+    "<span class=\"fl-inline\">+8.5\\,\\mathrm{eV}</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>What determines the Madelung constant of an ionic crystal?</p>",
+   "prompt": "<p>For a crystal of ions <span class=\"fl-inline\">\\pm q</span> with nearest-neighbor distance <span class=\"fl-inline\">a</span>, write the Coulomb energy per ion pair as <span class=\"fl-inline\">-\\alpha kq^2/a</span>. Which information determines the dimensionless Madelung constant <span class=\"fl-inline\">\\alpha</span>?</p>",
    "choices": [
-    "It is a universal value for every ionic solid.",
-    "The Madelung constant depends on lattice geometry.",
-    "The result is zero for every geometry and charge choice.",
-    "No boundary condition or constraint is ever needed."
+    "The value of <span class=\"fl-inline\">q</span> in coulombs.",
+    "The neighbor counts, relative distances and signs in the lattice.",
+    "Only the number of nearest neighbors.",
+    "The repulsive force at the equilibrium spacing."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>The Madelung constant depends on lattice geometry. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Which change can alter the Madelung constant of an ideal alternating crystal?</p>",
    "choices": [
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "It is a universal value for every ionic solid.",
-    "Changing crystal structure changes the dimensionless sum.",
-    "The result must be independent of charge, distance, and geometry."
+    "Increase every distance by the same factor.",
+    "Double the magnitudes of all charges while retaining their signs.",
+    "Rearrange the ions into a different coordination geometry at the same nearest-neighbor spacing.",
+    "Exchange the signs of every ion simultaneously."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>What sets a finite equilibrium distance between ions in a crystal?</p>",
+   "prompt": "<p>The attractive contribution per pair in a lattice is <span class=\"fl-inline\">-A/a</span> with <span class=\"fl-inline\">A&gt;0</span> and spacing <span class=\"fl-inline\">a&gt;0</span>. Which addition produces a stable minimum at a finite spacing for any positive <span class=\"fl-inline\">B</span> with suitable units?</p>",
    "choices": [
-    "No boundary condition or constraint is ever needed.",
-    "Short-range repulsion is required for finite equilibrium spacing.",
-    "The result is zero for every geometry and charge choice.",
-    "Pure Coulomb attraction creates a stable minimum by itself."
+    "<span class=\"fl-inline\">+B</span>",
+    "<span class=\"fl-inline\">+B/a^9</span>",
+    "<span class=\"fl-inline\">-B/a^9</span>",
+    "<span class=\"fl-inline\">+B/a</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Short-range repulsion is required for finite equilibrium spacing. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>In a lattice model <span class=\"fl-inline\">U(a)=-A/a+B/a^n</span> with <span class=\"fl-inline\">A,B&gt;0</span> and <span class=\"fl-inline\">n&gt;1</span>, what condition identifies the stable equilibrium spacing <span class=\"fl-inline\">a_0</span>?</p>",
    "choices": [
-    "Pure Coulomb attraction creates a stable minimum by itself.",
-    "The result must be independent of charge, distance, and geometry.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "Attraction and repulsion balance at an energy minimum."
+    "<span class=\"fl-inline\">Aa_0^{n-1}=B</span>",
+    "<span class=\"fl-inline\">Aa_0^{n-1}=B/n</span>",
+    "<span class=\"fl-inline\">Aa_0^{n-1}=-nB</span>",
+    "<span class=\"fl-inline\">Aa_0^{n-1}=nB</span>"
    ],
    "section": "3"
   },

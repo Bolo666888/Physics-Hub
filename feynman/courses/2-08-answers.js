@@ -204,19 +204,19 @@ Feynman.add('2-08', 'answers', {
   "page": 15,
   "why": "<p>In an alternating lattice each ion is surrounded first by neighbors of the opposite sign. Further shells can add repulsion. Summing the signed interactions in neutral groups gives a negative total for a bound ionic lattice relative to free ions at infinity.</p>",
   "other": {
-   "A": "<p>The reference is separated ions and the lattice sum must respect the arrangement of both signs.</p>",
-   "B": "<p>Like charges occur in more distant shells and add repulsive terms to the sum.</p>",
-   "D": "<p>Neutrality cancels net charge but does not cancel interactions at different distances.</p>"
+   "A": "<p>Net charge sums individual charges. Interaction energy sums products weighted by inverse separation, so neutrality need not cancel it.</p>",
+   "B": "<p>Opposite charges contribute negative pair energies. In the alternating lattice they are the closest neighbors.</p>",
+   "D": "<p>More distant shells contribute alternating signs. They change the magnitude even when they leave the leading sign unchanged.</p>"
   }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Take the separated ions as the zero of energy. If the lattice energy is <span class=\"fl-inline\">-B</span> with <span class=\"fl-inline\">B&gt;0</span>, separating the ions reversibly requires a positive input <span class=\"fl-inline\">B</span>. This is the electrostatic contribution to binding. Short-range forces also affect the actual binding energy.</p>",
+  "why": "<p>Add the two contributions in the bound configuration before taking the difference between endpoints.</p><span class=\"fl-display\">U_{\\rm bound}=(-7.0+1.5)\\,\\mathrm{eV}=-5.5\\,\\mathrm{eV}.</span><p>The separated state has energy zero. With no kinetic or other energy changes the required work is <span class=\"fl-inline\">0-U_{\\rm bound}=+5.5\\,\\mathrm{eV}</span> per ion pair. The attraction alone would overstate the binding.</p>",
   "other": {
-   "A": "<p>The magnitude of the binding scale contains the squared ionic charge divided by the spacing.</p>",
-   "C": "<p>The released binding energy can leave through vibrations or radiation when the lattice forms.</p>",
-   "D": "<p>Like charges occur in more distant shells and add repulsive terms to the sum.</p>"
+   "A": "<p>This is the energy change on assembling the crystal from free ions. Dissociation reverses the change.</p>",
+   "C": "<p>This includes only the Coulomb attraction. Releasing the short-range repulsion supplies part of the work.</p>",
+   "D": "<p>The repulsive energy raises the bound state's energy toward zero. It reduces the work required to reach zero.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('2-08', 'answers', {
   "page": 16,
   "why": "<p>Factor out the energy scale <span class=\"fl-inline\">q^2/(4\\pi\\epsilon_0 a)</span>, where <span class=\"fl-inline\">a</span> is the nearest-neighbor spacing. Each remaining contribution depends on the sign, number of ions and distance in units of <span class=\"fl-inline\">a</span>. Their signed sum determines the Madelung constant.</p>",
   "other": {
-   "A": "<p>Different structures have different shell populations and relative distances even for equal charge magnitudes.</p>",
-   "C": "<p>Positive and negative shells generally lie at unequal distances and need not cancel.</p>",
-   "D": "<p>A lattice geometry, distance convention and consistent summation over neutral material are needed.</p>"
+   "A": "<p>The common factor <span class=\"fl-inline\">q^2</span> has been removed from the sum. Changing its magnitude rescales the energy.</p>",
+   "C": "<p>Ions beyond the nearest shell still interact. Their distances and signs affect the dimensionless sum.</p>",
+   "D": "<p>Short-range repulsion affects the equilibrium spacing. The Madelung sum counts the Coulomb terms for the given geometry.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('2-08', 'answers', {
   "page": 17,
   "why": "<p>Uniform expansion multiplies all distances and <span class=\"fl-inline\">a</span> by the same factor, leaving each ratio unchanged. Changing the crystal structure can change both the coordination number and the distance ratios, so the dimensionless constant can change.</p>",
   "other": {
-   "A": "<p>The dimensionless geometric factor is compatible with energy conservation during a structural change.</p>",
-   "B": "<p>Different structures have different shell populations and relative distances even for equal charge magnitudes.</p>",
-   "D": "<p>Factoring out the charge and length scales still leaves a dependence on relative positions.</p>"
+   "A": "<p>Each ratio <span class=\"fl-inline\">r_{ij}/a</span> remains the same under a uniform dilation. The dimensional energy scale changes.</p>",
+   "B": "<p>The energy grows by four and so does the factor <span class=\"fl-inline\">kq^2/a</span> extracted from it.</p>",
+   "D": "<p>Every charge product is unchanged by reversing both factors. The relative signs in the sum survive.</p>"
   }
  },
  "MCQ-25": {
@@ -244,19 +244,19 @@ Feynman.add('2-08', 'answers', {
   "page": 17,
   "why": "<p>A purely attractive term <span class=\"fl-inline\">-A/a</span> decreases without bound as the spacing <span class=\"fl-inline\">a</span> shrinks. A repulsive term growing faster at small <span class=\"fl-inline\">a</span>, for example <span class=\"fl-inline\">B/a^n</span> with <span class=\"fl-inline\">B&gt;0</span> and <span class=\"fl-inline\">n&gt;1</span>, can turn the curve upward and produce a finite minimum.</p>",
   "other": {
-   "A": "<p>Equilibrium depends on the signs, strengths and distance dependence of the two terms.</p>",
-   "C": "<p>A zero derivative at one spacing does not imply zero energy or zero force everywhere.</p>",
-   "D": "<p>The derivative of <span class=\"fl-inline\">-A/a</span> is positive at every finite spacing for <span class=\"fl-inline\">A&gt;0</span> and cannot vanish.</p>"
+   "A": "<p>An additive constant moves the entire curve up without changing its slope or force.</p>",
+   "C": "<p>This makes the short-range attraction still stronger, driving the energy down as the spacing shrinks.</p>",
+   "D": "<p>The sum is <span class=\"fl-inline\">(B-A)/a</span>. It is monotonic unless <span class=\"fl-inline\">A=B</span>, when it is flat with no restoring force.</p>"
   }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 18,
-  "why": "<p>At the equilibrium spacing <span class=\"fl-inline\">a_0</span>, the derivative vanishes, giving <span class=\"fl-inline\">Aa_0^{n-1}=nB</span>. The curvature there is <span class=\"fl-inline\">(n-1)A/a_0^3&gt;0</span>. A small compression now gives an outward force, while a small expansion gives an inward one.</p>",
+  "why": "<p>The force is <span class=\"fl-inline\">-U'(a)</span>, so set the derivative to zero.</p><span class=\"fl-display\">U'(a)=\\frac A{a^2}-\\frac{nB}{a^{n+1}}=0.</span><p>Multiplying by <span class=\"fl-inline\">a^{n+1}</span> gives <span class=\"fl-inline\">Aa_0^{n-1}=nB</span>. Insert this relation into the second derivative.</p><span class=\"fl-display\">U''(a_0)=\\frac{(n-1)A}{a_0^3}&gt;0.</span><p>A small compression produces an outward force and a small expansion produces an inward one.</p>",
   "other": {
-   "A": "<p>The derivative of <span class=\"fl-inline\">-A/a</span> is positive at every finite spacing for <span class=\"fl-inline\">A&gt;0</span> and cannot vanish.</p>",
-   "B": "<p>Changing the relative strength of repulsion and attraction shifts the equilibrium spacing.</p>",
-   "C": "<p>A conservative potential with a minimum describes stable oscillations while conserving total mechanical energy.</p>"
+   "A": "<p>This locates a zero of the energy, where attraction and repulsion have equal energy magnitudes. Their derivatives differ by the exponent factor.</p>",
+   "B": "<p>Differentiating the repulsive term multiplies its magnitude by <span class=\"fl-inline\">n/a</span>. Moving the factor into the denominator inverts its effect.</p>",
+   "C": "<p>The two terms of the derivative have opposite signs, so their positive magnitudes must agree at the stationary point.</p>"
   }
  },
  "MCQ-27": {
