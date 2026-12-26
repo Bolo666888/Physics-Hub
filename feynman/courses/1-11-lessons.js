@@ -39,6 +39,12 @@ Feynman.add('1-11', 'lessons', [
     "heading": "Concept check 1",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. The clock's orientation relative to the external gravitational field changed. A valid comparison must rotate the full relevant arrangement or transform the gravitational field with the apparatus.</p>"
+   },
+   {
+    "heading": "Self-check · Separate a site effect from an instrument offset",
+    "kind": "check",
+    "body": "<p>Before swapping the tubes, A at the west site shows <span class=\"fl-inline\">5.0\\,\\mathrm{mm}</span> deflection and B at the east site shows <span class=\"fl-inline\">8.0\\,\\mathrm{mm}</span>. After swapping, A at the east site shows <span class=\"fl-inline\">7.0\\,\\mathrm{mm}</span> and B at the west site shows <span class=\"fl-inline\">6.0\\,\\mathrm{mm}</span>. Assume the site and tube offsets add and remain stable. How much of the original difference follows each?</p>",
+    "answer": "<p>Compare one tube at both sites to cancel its calibration offset. Then compare the two tubes at one site to cancel the local field contribution.</p><span class=\"fl-display\">\\Delta_{\\rm site}=7.0-5.0=8.0-6.0=2.0\\,\\mathrm{mm}</span><span class=\"fl-display\">\\Delta_{\\rm tube}=6.0-5.0=8.0-7.0=1.0\\,\\mathrm{mm}</span><p>The east site adds two millimeters and B reads one millimeter higher. Together these account for the original three-millimeter difference. Neither comparison requires knowing the absolute deflection of an ideal tube.</p>"
    }
   ]
  },
@@ -68,7 +74,7 @@ Feynman.add('1-11', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Suppose the force on particle 1 due to particle 2 is modeled as</p><span class=\"fl-display\">\\mathbf F_{12}=-k(\\mathbf r_1-\\mathbf r_2)</span><p>where <i>k&gt;0</i>. Translate both particles by <b><i>d</i></b>:</p><span class=\"fl-display\">\\mathbf r'_1=\\mathbf r_1-\\mathbf d,\\quad \\mathbf r'_2=\\mathbf r_2-\\mathbf d</span><p>Their primed separation is</p><span class=\"fl-display\">\\mathbf r'_1-\\mathbf r'_2=(\\mathbf r_1-\\mathbf d)-(\\mathbf r_2-\\mathbf d)=\\mathbf r_1-\\mathbf r_2</span><p>Thus</p><span class=\"fl-display\">\\mathbf F'_{12}=-k(\\mathbf r'_1-\\mathbf r'_2)=\\mathbf F_{12}</span><p>The dependence on relative position passes the translation test. Dimensions also check: <i>k</i> must have units <i>N m<sup>−1</sup></i>.</p>",
+    "body": "<p>Suppose particle 2 exerts the following force on particle 1 with <span class=\"fl-inline\">k&gt;0</span>.</p><span class=\"fl-display\">\\mathbf F_{12}=-k(\\mathbf r_1-\\mathbf r_2)</span><p>Does it matter which point we use as the origin?</p><p><b>Solution.</b> Move the coordinate origin by <span class=\"fl-inline\">+\\mathbf d</span> while leaving the particles in place and the axes parallel. Subtract the position of the new origin from each old position vector.</p><span class=\"fl-display\">\\mathbf r'_1=\\mathbf r_1-\\mathbf d,\\quad \\mathbf r'_2=\\mathbf r_2-\\mathbf d</span><p>The two copies of the translation cancel in the relative position.</p><span class=\"fl-display\">\\mathbf r'_1-\\mathbf r'_2=(\\mathbf r_1-\\mathbf d)-(\\mathbf r_2-\\mathbf d)=\\mathbf r_1-\\mathbf r_2</span><p>Substituting in the force law gives</p><span class=\"fl-display\">\\mathbf F'_{12}=-k(\\mathbf r'_1-\\mathbf r'_2)=\\mathbf F_{12}</span><p>A physical displacement of both particles by <span class=\"fl-inline\">+\\mathbf d</span> at fixed origin would instead <b>add</b> <span class=\"fl-inline\">\\mathbf d</span> to each position. The same cancellation occurs in their difference. In either description <span class=\"fl-inline\">k</span> has units <span class=\"fl-inline\">\\mathrm{N/m}</span>, so multiplying by separation gives a force.</p>",
     "heading": "Worked example 4: translate a two-particle force law",
     "kind": "example"
    },
@@ -82,6 +88,12 @@ Feynman.add('1-11', 'lessons', [
     "heading": "Concept check 2",
     "kind": "check",
     "answer": "<p>On its displacement between two events?</p><p><b>Answer:</b> They generally disagree on position because each position is measured from a different origin. They agree on displacement because the constant origin offset cancels.</p>"
+   },
+   {
+    "heading": "Self-check · Translate only one end of a spring",
+    "kind": "check",
+    "body": "<p>For <span class=\"fl-inline\">F_1=-k(x_1-x_2)</span> take <span class=\"fl-inline\">k=3\\,\\mathrm{N/m}</span>, <span class=\"fl-inline\">x_1=5\\,\\mathrm m</span> and <span class=\"fl-inline\">x_2=2\\,\\mathrm m</span>. Compare moving the origin <span class=\"fl-inline\">1\\,\\mathrm m</span> to the right with moving only particle 1 that far to the right.</p>",
+    "answer": "<p>Initially <span class=\"fl-inline\">F_1=-3(5-2)=-9\\,\\mathrm N</span>. The new origin gives positions <span class=\"fl-inline\">4</span> and <span class=\"fl-inline\">1\\,\\mathrm m</span>, leaving the force unchanged. Moving only particle 1 gives <span class=\"fl-inline\">F_1=-3(6-2)=-12\\,\\mathrm N</span>. The extra force comes from the changed separation.</p>"
    }
   ]
  },
@@ -194,6 +206,12 @@ Feynman.add('1-11', 'lessons', [
     "heading": "Concept check 4",
     "kind": "check",
     "answer": "<p><b>Answer:</b> The three numbers must be components tied to axes and must transform under rotations exactly as displacement components do. An arbitrary triple or an axis-dependent recipe need not satisfy that law.</p>"
+   },
+   {
+    "heading": "Self-check · Give a projection a physical direction",
+    "kind": "check",
+    "body": "<p>Let <span class=\"fl-inline\">\\mathbf A=(3,4)</span> and let a fixed rail point along <span class=\"fl-inline\">\\mathbf n=(1,0)</span> in the original axes. Project by <span class=\"fl-inline\">\\mathbf C=(\\mathbf A\\cdot\\mathbf n)\\mathbf n</span>. Rotate the coordinate axes counterclockwise through <span class=\"fl-inline\">90^\\circ</span> and repeat. Why does this rule pass the vector test while simply setting the second component to zero in every frame fails?</p>",
+    "answer": "<p>The original projection is <span class=\"fl-inline\">(3,0)</span>. In the new axes the components are <span class=\"fl-inline\">\\mathbf A'=(4,-3)</span> and <span class=\"fl-inline\">\\mathbf n'=(0,-1)</span>. Therefore</p><span class=\"fl-display\">\\mathbf C'=[4(0)+(-3)(-1)](0,-1)=(0,-3).</span><p>This is the same physical projection viewed from the new axes. Blindly dropping the second component would give <span class=\"fl-inline\">(4,0)</span> and would project along the new coordinate axis instead of the rail.</p>"
    }
   ]
  },
