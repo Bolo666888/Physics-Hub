@@ -224,6 +224,12 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The mean square radius is multiplied by <span class=\"fl-inline\">1.20^2=1.44</span>. The induced diamagnetic moment is therefore 44 percent larger in magnitude in this model. Its direction remains opposite to the applied field.</p>"
+   },
+   {
+    "heading": "Self-check · Rotate a nonspherical distribution",
+    "kind": "check",
+    "body": "<p>Suppose the six equally weighted positions are now at <span class=\"fl-inline\">\\pm a</span> along <span class=\"fl-inline\">x</span>, <span class=\"fl-inline\">\\pm a</span> along <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">\\pm2a</span> along <span class=\"fl-inline\">z</span>. Compare the magnitudes of the direct diamagnetic term for equal fields along <span class=\"fl-inline\">x</span> and along <span class=\"fl-inline\">z</span>. Keep only the perpendicular-radius contribution just derived.</p>",
+    "answer": "<p>The three coordinate mean squares are <span class=\"fl-inline\">a^2/3</span>, <span class=\"fl-inline\">a^2/3</span> and <span class=\"fl-inline\">4a^2/3</span>. For a field along <span class=\"fl-inline\">x</span> count the <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> distances. For a field along <span class=\"fl-inline\">z</span> count <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span>.</p><span class=\"fl-display\">\\frac{|\\Delta\\mu_x|}{|\\Delta\\mu_z|}=\\frac{\\langle y^2+z^2\\rangle}{\\langle x^2+y^2\\rangle}=\\frac52</span><p>Both induced components oppose the applied field. Substituting <span class=\"fl-inline\">2\\langle r^2\\rangle/3</span> for each perpendicular mean square would wrongly impose spherical symmetry on this distribution.</p>"
    }
   ]
  },
@@ -391,6 +397,12 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The <span class=\"fl-inline\">z</span> contribution is zero and the total remains <span class=\"fl-inline\">6\\hbar^2</span>. Axial symmetry divides this into <span class=\"fl-inline\">3\\hbar^2</span> for each transverse component. A definite zero value of one projection leaves the total angular momentum quantum number unchanged.</p>"
+   },
+   {
+    "heading": "Self-check · Distinguish a zero mean from a definite zero",
+    "kind": "check",
+    "body": "<p>Two samples have <span class=\"fl-inline\">j=2</span>. Sample A is an equal incoherent mixture of <span class=\"fl-inline\">m_j=+2</span> and <span class=\"fl-inline\">m_j=-2</span>. Sample B is entirely in <span class=\"fl-inline\">m_j=0</span>. Both have <span class=\"fl-inline\">\\langle J_z\\rangle=0</span>. Which sample has greater variance along <span class=\"fl-inline\">z</span>? Which has greater transverse mean square?</p>",
+    "answer": "<p>In A, every <span class=\"fl-inline\">J_z</span> measurement gives <span class=\"fl-inline\">+2\\hbar</span> or <span class=\"fl-inline\">-2\\hbar</span>. In B, every measurement gives zero. Their longitudinal variances are <span class=\"fl-inline\">4\\hbar^2</span> and zero because the means vanish. Subtract from the common total <span class=\"fl-inline\">6\\hbar^2</span>.</p><span class=\"fl-display\">\\langle J_x^2+J_y^2\\rangle_A=2\\hbar^2,\\qquad \\langle J_x^2+J_y^2\\rangle_B=6\\hbar^2</span><p>A single measurement along <span class=\"fl-inline\">z</span> separates these two preparations. The average alone discards that information.</p>"
    }
   ]
  },
