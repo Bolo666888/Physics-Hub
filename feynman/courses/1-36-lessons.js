@@ -31,7 +31,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Let normalized cone excitations be <i>(L,M,S)=(0.70,0.40,0.20)</i> and choose <i>k=0.50</i>. Then</p><span class=\"fl-display\">Y=1.10,\\quad  R_G=0.30,\\quad  B_Y=0.20-0.55=-0.35</span><p>After adapting primarily by subtracting a steady baseline <span class=\"fl-inline\">(0.50,0.50,0.20)</span>, the same absolute input is encoded relative to that background. This toy calculation illustrates why the sensation is not the arithmetic sum of three cone colors.</p>",
+    "body": "<p>Transform the cone excitations <span class=\"fl-inline\">(L,M,S)=(0.70,0.40,0.20)</span> to the three model channels with <span class=\"fl-inline\">k=0.50</span>. How do the results change if the circuit first subtracts a background <span class=\"fl-inline\">(0.50,0.50,0.20)</span>?</p><p><b>Solution.</b> Add and subtract the first two components and then subtract half their sum from the third.</p><span class=\"fl-display\">Y=1.10,\\quad  R_G=0.30,\\quad  B_Y=0.20-0.55=-0.35</span><p>Relative to the background the input becomes <span class=\"fl-inline\">(0.20,-0.10,0)</span>. The same transformation now gives</p><span class=\"fl-display\">Y'=0.10,\\qquad R_G'=0.30,\\qquad B_Y'=0-0.05=-0.05.</span><p>The red–green signal is unchanged because the two background terms cancel in <span class=\"fl-inline\">L-M</span>. The other two channels respond to the change in reference. Negative entries represent departures below a baseline.</p>",
     "heading": "Worked Example 2 - Transforming receptor coordinates",
     "kind": "example"
    },
@@ -45,6 +45,12 @@ Feynman.add('1-36', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p>No. An opponent signal shows one way that retinal circuits compare inputs. It constrains what later stages receive. Explaining how the same local input appears in two different scenes also requires an account of how the visual system uses surrounding information.</p>"
+   },
+   {
+    "heading": "Self-check · Recovering the three inputs",
+    "kind": "check",
+    "body": "<p>A linear model reports <span class=\"fl-inline\">Y=L+M=1.20</span>, <span class=\"fl-inline\">R_G=L-M=-0.20</span> and <span class=\"fl-inline\">B_Y=S-0.50Y=0.10</span>. Can the three receptor excitations be recovered from these signals?</p>",
+    "answer": "<p>Add and subtract the first two equations, then undo the subtraction in the third.</p><span class=\"fl-display\">L=\\frac{Y+R_G}{2}=0.50,\\qquad M=\\frac{Y-R_G}{2}=0.70,</span><span class=\"fl-display\">S=B_Y+0.50Y=0.70.</span><p>These three channels preserve the input triple. If only <span class=\"fl-inline\">Y</span> and <span class=\"fl-inline\">B_Y</span> were retained, transferring excitation from <span class=\"fl-inline\">L</span> to <span class=\"fl-inline\">M</span> could leave both recorded values unchanged.</p>"
    }
   ]
  },
@@ -93,6 +99,12 @@ Feynman.add('1-36', 'lessons', [
     "heading": "Concept Check 3",
     "kind": "check",
     "answer": "<p>No. A map can keep neighbors next to one another while stretching some regions. In vision a small central region of the retina can occupy much more cortical area than an equally large peripheral region. This change of scale preserves approximate neighborhood relations.</p>"
+   },
+   {
+    "heading": "Self-check · Area and exposure",
+    "kind": "check",
+    "body": "<p>A pupil narrows from <span class=\"fl-inline\">6</span> to <span class=\"fl-inline\">2\\,\\mathrm{mm}</span>. At the same time an integration window grows from <span class=\"fl-inline\">10</span> to <span class=\"fl-inline\">30\\,\\mathrm{ms}</span>. In a model with fixed scene radiance and transmission, what fraction of the original photon count remains?</p>",
+    "answer": "<p>Multiply the area ratio by the exposure ratio,</p><span class=\"fl-display\">\\frac{N_2}{N_1}=\\left(\\frac{2}{6}\\right)^2\\frac{30}{10}=\\frac13.</span><p>The longer exposure compensates for only part of the area loss. Matching the original count at this smaller diameter would take <span class=\"fl-inline\">90\\,\\mathrm{ms}</span>.</p>"
    }
   ]
  },
@@ -131,6 +143,12 @@ Feynman.add('1-36', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p>No. Receptor potentials can be graded, but axonal action potentials are nearly all-or-none; intensity is commonly represented by timing, rate, and population activity.</p>"
+   },
+   {
+    "heading": "Self-check · Two absorptions required",
+    "kind": "check",
+    "body": "<p>Eight photons each have an independent probability <span class=\"fl-inline\">0.30</span> of absorption. Suppose a model reports a signal only if at least two are absorbed. What is the signal probability?</p>",
+    "answer": "<p>Exclude zero and exactly one absorption. There are eight choices for the lone absorbed photon.</p><span class=\"fl-display\">P(N\\ge2)=1-0.70^8-8(0.30)(0.70)^7\\approx0.745.</span><p>This is less than the probability <span class=\"fl-inline\">0.942</span> of any absorption. A decision threshold can change the reported detection rate even when the absorption probability stays fixed.</p>"
    }
   ]
  },
