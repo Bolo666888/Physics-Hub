@@ -399,55 +399,55 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-34",
    "page": 11,
-   "prompt": "<p>What is <i>(3+2i)+(1-5i)</i>?</p>",
+   "prompt": "<p>What is <span class=\"fl-inline\">(3+2i)+(1-5i)</span>?</p>",
    "choices": [
-    "<i>2+7i</i>",
-    "<i>4-3i</i>",
-    "<i>4+7i</i>",
-    "<i>2-3i</i>"
+    "<span class=\"fl-inline\">2+7i</span>",
+    "<span class=\"fl-inline\">4-3i</span>",
+    "<span class=\"fl-inline\">4+7i</span>",
+    "<span class=\"fl-inline\">2-3i</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>What is <i>i<sup>2</sup></i>?</p>",
+   "prompt": "<p>What is <span class=\"fl-inline\">i^2</span> for the imaginary unit <span class=\"fl-inline\">i</span>?</p>",
    "choices": [
-    "<i>1</i>",
-    "<i>i</i>",
-    "<i>-1</i>",
-    "<i>-i</i>"
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">i</span>",
+    "<span class=\"fl-inline\">-1</span>",
+    "<span class=\"fl-inline\">-i</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 12,
-   "prompt": "<p>What is <i>(2+i)(3-i)</i>?</p>",
+   "prompt": "<p>What is <span class=\"fl-inline\">(2+i)(3-i)</span>?</p>",
    "choices": [
-    "<i>7+i</i>",
-    "<i>5+i</i>",
-    "<i>7-i</i>",
-    "<i>5-i</i>"
+    "<span class=\"fl-inline\">7+i</span>",
+    "<span class=\"fl-inline\">5+i</span>",
+    "<span class=\"fl-inline\">7-i</span>",
+    "<span class=\"fl-inline\">5-i</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 12,
-   "prompt": "<p>What is the conjugate of <i>4-3i</i>?</p>",
+   "prompt": "<p>What is the complex conjugate of <span class=\"fl-inline\">4-3i</span>?</p>",
    "choices": [
-    "<i>-4+3i</i>",
-    "<i>4+3i</i>",
-    "<i>-4-3i</i>",
-    "<i>1/(4-3i)</i>"
+    "<span class=\"fl-inline\">-4+3i</span>",
+    "<span class=\"fl-inline\">4+3i</span>",
+    "<span class=\"fl-inline\">-4-3i</span>",
+    "<span class=\"fl-inline\">1/(4-3i)</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 12,
-   "prompt": "<p>What is <i>|3+4i|</i>?</p>",
+   "prompt": "<p>What is <span class=\"fl-inline\">|3+4i|</span>?</p>",
    "choices": [
     "<i>7</i>",
     "<i>25</i>",
@@ -459,9 +459,9 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-39",
    "page": 12,
-   "prompt": "<p>Why is the conjugate useful in complex division?</p>",
+   "prompt": "<p>Why multiply the numerator and denominator by the conjugate of a nonzero denominator <span class=\"fl-inline\">a+bi</span>?</p>",
    "choices": [
-    "It makes the denominator <i>a<sup>2</sup>+b<sup>2</sup></i>, a real nonnegative number.",
+    "It makes the denominator <span class=\"fl-inline\">a^2+b^2</span>, a positive real number.",
     "It changes every quotient to an integer.",
     "It removes the real part.",
     "It selects all root branches automatically."

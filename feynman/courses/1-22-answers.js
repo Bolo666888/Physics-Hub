@@ -332,7 +332,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Add components: <i>3+1=4</i> and <i>2-5=-3</i>.</p><p><b>Diagnostic connection:</b> Rectangular complex addition is ordinary vector-component addition in the complex plane.</p>",
+  "why": "<p>Add the real coordinates of the two points, then add the signed imaginary coordinates.</p><span class=\"fl-display\">(3+2i)+(1-5i)=(3+1)+(2-5)i</span><span class=\"fl-display\">=4-3i.</span><p>In the complex plane the second term moves the first point one unit to the right and five units down.</p>",
   "other": {
    "A": "<p>It subtracts real parts and adds imaginary magnitudes incorrectly.</p>",
    "C": "<p>The imaginary parts have opposite signs and sum to <i>-3</i>, not <i>7</i>.</p>",
@@ -342,19 +342,19 @@ Feynman.add('1-22', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The imaginary unit is defined by <i>i<sup>2</sup>=-1</i>.</p><p><b>Diagnostic connection:</b> Consequences such as <i>i<sup>3</sup>=-i</i> and <i>i<sup>4</sup>=1</i> follow by ordinary associative multiplication.</p>",
+  "why": "<p>Multiplication by <span class=\"fl-inline\">i</span> rotates the complex plane a quarter turn counterclockwise. Starting at <span class=\"fl-inline\">1</span>, the first multiplication reaches <span class=\"fl-inline\">i</span> and the second reaches <span class=\"fl-inline\">-1</span>. This is the defining relation <span class=\"fl-inline\">i^2=-1</span>.</p><span class=\"fl-display\">i^3=i^2 i=-i,\\qquad i^4=(i^2)^2=1.</span><p>Further powers follow the same four-step cycle.</p>",
   "other": {
-   "A": "<p>Defining <i>i<sup>2</sup>=1</i> would not extend real roots of <i>-1</i>.</p>",
-   "B": "<p>A square changes power and cannot equal the original unit by definition.</p>",
-   "D": "<p><i>-i</i> is a fourth power-related direction, not the square.</p>"
+   "A": "<p>Positive one is reached after four quarter turns. Two quarter turns put the point opposite its starting position.</p>",
+   "B": "<p>One factor of <span class=\"fl-inline\">i</span> reaches the positive imaginary axis. A second factor rotates the point through another quarter turn.</p>",
+   "D": "<p>The point <span class=\"fl-inline\">-i</span> is reached at the third power, after a rotation of <span class=\"fl-inline\">3\\pi/2</span>.</p>"
   }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Distribution gives <i>6-2i+3i-i<sup>2</sup>=7+i</i>.</p><p><b>Diagnostic connection:</b> Treat <i>i</i> algebraically through distribution, then reduce powers using <i>i<sup>2</sup>=-1</i>.</p>",
+  "why": "<p>Multiply each term in the first factor by each term in the second. Keep the signs until the powers of <span class=\"fl-inline\">i</span> are reduced.</p><span class=\"fl-display\">(2+i)(3-i)=6-2i+3i-i^2</span><span class=\"fl-display\">=6+1+(-2+3)i=7+i.</span><p>As a check, the squared moduli multiply to <span class=\"fl-inline\">(4+1)(9+1)=50</span>, matching <span class=\"fl-inline\">7^2+1^2</span>.</p>",
   "other": {
-   "B": "<p>It fails to replace <i>-i<sup>2</sup></i> by <i>+1</i>.</p>",
+   "B": "<p>The final product <span class=\"fl-inline\">i(-i)=-i^2</span> adds one to the real part. Subtracting one gives the spurious value five.</p>",
    "C": "<p>The cross terms combine to <i>+i</i>, not <i>-i</i>.</p>",
    "D": "<p>Both the real correction and imaginary sign are wrong.</p>"
   }
@@ -362,27 +362,27 @@ Feynman.add('1-22', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 12,
-  "why": "<p>It keeps <i>4</i> and reverses the sign of the imaginary component.</p><p><b>Diagnostic connection:</b> Multiplying <i>4-3i</i> by <i>4+3i</i> gives real <i>25</i>.</p>",
+  "why": "<p>Reflect the point <span class=\"fl-inline\">(4,-3)</span> in the real axis. The real coordinate stays at four while the imaginary coordinate becomes positive three.</p><span class=\"fl-display\">\\overline{4-3i}=4+3i.</span><p>A check is that the product with the original value is real and positive, <span class=\"fl-inline\">(4-3i)(4+3i)=16+9=25</span>.</p>",
   "other": {
-   "A": "<p>Conjugation does not reverse the real part.</p>",
-   "C": "<p>This is the original multiplied by <i>-1</i>, not its conjugate.</p>",
-   "D": "<p>Reciprocal involves conjugation plus division by modulus squared.</p>"
+   "A": "<p>This is the negative <span class=\"fl-inline\">-(4-3i)</span>. Negation reverses both coordinates, whereas conjugation preserves the real coordinate.</p>",
+   "C": "<p>This reflects the point in the imaginary axis by reversing only its real coordinate. Conjugation reflects it in the real axis.</p>",
+   "D": "<p>The reciprocal is <span class=\"fl-inline\">(4+3i)/25</span>. Its length is <span class=\"fl-inline\">1/5</span>, while conjugation preserves the original length <span class=\"fl-inline\">5</span>.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 12,
-  "why": "<p><i>|3+4i|=√(3<sup>2</sup>+4<sup>2</sup>)=5</i>.</p><p><b>Diagnostic connection:</b> Modulus is distance from the origin and is always nonnegative.</p>",
+  "why": "<p>Plot the point <span class=\"fl-inline\">(3,4)</span> relative to the origin. The modulus is the hypotenuse of a right triangle with legs of lengths three and four.</p><span class=\"fl-display\">|3+4i|=\\sqrt{3^2+4^2}=\\sqrt{25}=5.</span><p>Equivalently, multiplying the number by its conjugate gives the squared length, which still requires a positive square root.</p>",
   "other": {
    "A": "<p>Adding component magnitudes ignores Euclidean geometry.</p>",
-   "B": "<p><i>25</i> is modulus squared.</p>",
+   "B": "<p>The product <span class=\"fl-inline\">(3+4i)(3-4i)=25</span> is the squared modulus. The length itself is the positive square root.</p>",
    "C": "<p>The number is not on the unit circle.</p>"
   }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Multiplication by the denominator's conjugate makes its product <i>a<sup>2</sup>+b<sup>2</sup></i>, which is real.</p><p><b>Diagnostic connection:</b> Multiply numerator and denominator by the same nonzero conjugate to preserve the quotient.</p>",
+  "why": "<p>For a nonzero denominator <span class=\"fl-inline\">a+bi</span>, multiply both numerator and denominator by <span class=\"fl-inline\">a-bi</span>. The cross terms in the denominator cancel and leave <span class=\"fl-inline\">a^2+b^2&gt;0</span>. For example,</p><span class=\"fl-display\">\\frac{1}{2+i}=\\frac{2-i}{(2+i)(2-i)}=\\frac{2-i}{5}.</span><p>The quotient is unchanged because the multiplying fraction equals one.</p>",
   "other": {
    "B": "<p>Complex division can yield noninteger real and imaginary parts.</p>",
    "C": "<p>The method preserves and recombines both components rather than simply removing the real part.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 12,
-  "why": "<p><i>r<sub>1</sub></i><span class=\"fl-inline\">e^{i\\theta_1}</span><i>r<sub>2</sub></i><span class=\"fl-inline\">e^{i\\theta_2}</span><i>=r<sub>1</sub>r<sub>2</sub></i><span class=\"fl-inline\">e^{i(\\theta_1 +\\theta_2)}</span>.</p><p><b>Diagnostic connection:</b> Polar form turns multiplication into radial scaling plus rotation.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">z_j=r_j e^{i\\theta_j}</span>. Group the two positive scale factors and use the product law for the exponentials.</p><span class=\"fl-display\">z_1z_2=(r_1r_2)e^{i(\\theta_1+\\theta_2)}.</span><p>The new length is <span class=\"fl-inline\">r_1r_2</span> and the angle is the sum modulo <span class=\"fl-inline\">2\\pi</span>. For example, multiplying by <span class=\"fl-inline\">2i</span> doubles a vector's length and rotates it through <span class=\"fl-inline\">\\pi/2</span>.</p>",
   "other": {
    "A": "<p>It reverses the correct roles of radial scale and angular phase.</p>",
    "B": "<p>Subtraction and division describe neither a general product nor its geometry.</p>",
