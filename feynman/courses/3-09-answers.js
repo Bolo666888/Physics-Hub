@@ -354,9 +354,9 @@ Feynman.add('3-09', 'answers', {
   "page": 15,
   "why": "<p>A resonant pulse of area <span class=\"fl-inline\">\\pi</span> gives an opposite-state amplitude with magnitude <span class=\"fl-inline\">\\sin(\\pi/2)=1</span>. Its squared magnitude is one, so the initial level is empty.</p>",
   "other": {
-   "A": "<p>A pi pulse gives transfer, not return.</p>",
-   "C": "<p>Half transfer is a half-pi result.</p>",
-   "D": "<p>Unitarity bounds probability.</p>"
+   "A": "<p>A return needs a pulse area of <span class=\"fl-inline\">2\\pi</span>. At <span class=\"fl-inline\">\\pi</span> the amplitude of the initial state reaches zero instead.</p>",
+   "C": "<p>An equal split first occurs at area <span class=\"fl-inline\">\\pi/2</span> because the amplitude angle is half the pulse area.</p>",
+   "D": "<p>An amplitude of magnitude <span class=\"fl-inline\">1/2</span> would give this probability. Here the amplitude magnitude is <span class=\"fl-inline\">\\sin(\\pi/2)</span>.</p>"
   }
  },
  "MCQ-37": {
@@ -364,9 +364,9 @@ Feynman.add('3-09', 'answers', {
   "page": 16,
   "why": "<p>The second pulse mixes the two components before counting. For equal weights, an effective test onto <span class=\"fl-inline\">(|l\\rangle+e^{i\\alpha}|u\\rangle)/\\sqrt2</span> gives</p><span class=\"fl-display\">P=\\frac{1+\\cos(\\phi-\\alpha)}2</span><p>when the superposition has relative phase <span class=\"fl-inline\">\\phi</span>. Scanning <span class=\"fl-inline\">\\alpha</span> measures the fringe offset.</p>",
   "other": {
-   "A": "<p>Ramsey interference reads relative phase.</p>",
-   "C": "<p>Unitary pulses preserve normalization.</p>",
-   "D": "<p>Parity states do not carry a fixed classical orientation.</p>"
+   "A": "<p>Both components accumulate the same phase from <span class=\"fl-inline\">E_0</span>. That factor cancels when taking the squared magnitude of the projection onto the reference state.</p>",
+   "C": "<p>Multiplying both amplitudes by <span class=\"fl-inline\">e^{i\\chi}</span> multiplies each output amplitude by that same factor, leaving the fringe position unchanged.</p>",
+   "D": "<p>The interference requires two coherent contributions. A definite intermediate level recorded by a measurement would remove their relative-phase information.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('3-09', 'answers', {
   "page": 16,
   "why": "<p>In the resonant rotating frame the coherent pulse has <span class=\"fl-inline\">U=\\cos(\\theta/2)I-i\\sin(\\theta/2)\\sigma_x</span>. At area <span class=\"fl-inline\">\\theta=2\\pi</span> the result is <span class=\"fl-inline\">-I</span>. A separate reference path that skipped the pulse could reveal that sign.</p>",
   "other": {
-   "B": "<p>A common sign is global without a reference.</p>",
-   "C": "<p>A coherent full rotation does not dephase.</p>",
-   "D": "<p>The Hamiltonian spectrum is unchanged.</p>"
+   "B": "<p>The propagator at <span class=\"fl-inline\">2\\pi</span> acts as <span class=\"fl-inline\">-I</span> on the whole doublet, so it preserves the relative sign of the two components.</p>",
+   "C": "<p>A pulse with known phase gives a deterministic unitary transformation. Applying it to a coherent superposition preserves the coherence.</p>",
+   "D": "<p>Returning populations alone cannot distinguish <span class=\"fl-inline\">I</span> from <span class=\"fl-inline\">-I</span>. The amplitude factor <span class=\"fl-inline\">\\cos(\\theta/2)</span> is negative at <span class=\"fl-inline\">\\theta=2\\pi</span>.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('3-09', 'answers', {
   "page": 16,
   "why": "<p>On resonance <span class=\"fl-inline\">R=\\sqrt{\\Omega^2+\\Delta^2}=|\\Omega|</span>. The factor <span class=\"fl-inline\">\\Omega^2/R^2</span> becomes one, leaving <span class=\"fl-inline\">\\sin^2(\\Omega T/2)</span>. This starts at zero and first reaches one when <span class=\"fl-inline\">|\\Omega|T=\\pi</span>.</p>",
   "other": {
-   "A": "<p>The resonant limit depends on <i>Ω</i>, not detuning oscillation.</p>",
-   "B": "<p>Coherent closed dynamics is not exponential.</p>",
-   "C": "<p>Even the short-time expansion is <span class=\"fl-inline\">\\Omega^2 T^2/4</span>. Omitting the half-angle introduces a factor of four.</p>"
+   "A": "<p>This vanishes for every duration on resonance, including a pulse that transfers all the population. The coupling still sets a nonzero oscillation rate.</p>",
+   "B": "<p>The cosine squared measures survival in the starting state. It equals one before any transition has occurred.</p>",
+   "C": "<p>This approximation follows by linearizing the sine. It fails once the pulse area is large enough for the population to return.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('3-09', 'answers', {
   "page": 17,
   "why": "<p>The maximum over pulse lengths is <span class=\"fl-inline\">[1+(\\Delta/\\Omega)^2]^{-1}</span>. Increasing <span class=\"fl-inline\">|\\Omega|</span> at fixed detuning drives the ratio toward zero. The maximum approaches one, though a fixed pulse length can still miss it.</p>",
   "other": {
-   "B": "<p>The transverse coupling dominates at strong drive.</p>",
-   "C": "<p>No universal half bound remains.</p>",
-   "D": "<p>Probabilities cannot exceed one.</p>"
+   "B": "<p>Suppression to zero occurs for <span class=\"fl-inline\">|\\Delta|\\gg|\\Omega|</span>. Here the detuning is the smaller frequency.</p>",
+   "C": "<p>A maximum of one half occurs at <span class=\"fl-inline\">|\\Omega|=|\\Delta|</span>. Increasing the coupling further raises the achievable transfer.</p>",
+   "D": "<p>A fixed-duration measurement can oscillate with increasing coupling. The question maximizes over duration, so the sine squared can always reach one.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('3-09', 'answers', {
   "page": 17,
   "why": "<p>In weak excitation the amplitude is the Fourier transform of the pulse envelope. For an ideal Gaussian proportional to <span class=\"fl-inline\">e^{-t^2/(2\\sigma^2)}</span>, the amplitude scales as <span class=\"fl-inline\">e^{-\\sigma^2\\Delta^2/2}</span> and the probability as <span class=\"fl-inline\">e^{-\\sigma^2\\Delta^2}</span>. Abrupt rectangular edges produce the usual sidelobes.</p>",
   "other": {
-   "A": "<p>Pulse shape changes its Fourier transform.</p>",
-   "B": "<p>Finite duration cannot give an exact delta.</p>",
-   "D": "<p>Gaussian time dependence does not create hyperbolic growth.</p>"
+   "A": "<p>Exact sidelobe zeros come from the sharp edges of a rectangular pulse. A Gaussian transform has no such zeros.</p>",
+   "B": "<p>This is the normalized amplitude. Squaring its magnitude doubles the exponent.</p>",
+   "D": "<p>This Lorentzian results from an amplitude that decays exponentially after a sharp turn-on. The Gaussian falls much faster in the wings.</p>"
   }
  },
  "MCQ-42": {
@@ -414,9 +414,9 @@ Feynman.add('3-09', 'answers', {
   "page": 17,
   "why": "<p>For cavity length <span class=\"fl-inline\">L</span> along the beam, the transit time is <span class=\"fl-inline\">T=L/v</span>. At fixed length the width scales as <span class=\"fl-inline\">1/T=v/L</span>. Doubling the speed therefore doubles the transit-time contribution.</p>",
   "other": {
-   "A": "<p>Width scales inversely with time.</p>",
-   "C": "<p>Interaction time has changed.</p>",
-   "D": "<p>The ratio is two, not four.</p>"
+   "A": "<p>The duration halves. The width varies inversely with that duration, so the change is in the opposite direction.</p>",
+   "C": "<p>Holding the cavity length fixed keeps the spatial profile unchanged. Traversing it faster shortens the time over which amplitudes can accumulate.</p>",
+   "D": "<p>The peak probability at weak drive has a quadratic dependence on duration. The positions of the first zeros follow <span class=\"fl-inline\">|\\Delta|T=2\\pi</span> instead.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('3-09', 'answers', {
   "page": 18,
   "why": "<p>At fixed detuning the phase spread is <span class=\"fl-inline\">|\\Delta|T</span>. Shortening the pulse keeps the contributions nearer alignment across the central lobe. Larger detunings are then required to reach its first zeros, even as the peak probability falls for fixed weak drive.</p>",
   "other": {
-   "A": "<p>Shorter time means poorer resolution.</p>",
-   "C": "<p>There is less phasor cancellation.</p>",
-   "D": "<p>The molecular gap is independent of transit time.</p>"
+   "A": "<p>The unnormalized peak falls by a factor of four. Dividing by the new peak removes that change without restoring the original zero positions.</p>",
+   "C": "<p>The shorter pulse spans a smaller range of phases <span class=\"fl-inline\">|\\Delta|T</span>. The contributions then point more nearly in the same direction.</p>",
+   "D": "<p>Rescaling the vertical axis cannot move the response zeros. Halving <span class=\"fl-inline\">T</span> moves both first zeros twice as far from resonance.</p>"
   }
  },
  "MCQ-44": {

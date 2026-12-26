@@ -425,10 +425,10 @@ Feynman.add('3-09', 'practice', {
    "page": 11,
    "prompt": "<p>Starting in one energy eigenstate, apply an ideal resonant pulse of area <span class=\"fl-inline\">\\pi</span>. What is the probability of finding the other energy eigenstate?</p>",
    "choices": [
-    "Zero, because a pi pulse returns the population.",
+    "Zero.",
     "One.",
     "One half.",
-    "A value larger than one."
+    "One quarter."
    ],
    "section": "4"
   },
@@ -437,10 +437,10 @@ Feynman.add('3-09', 'practice', {
    "page": 11,
    "prompt": "<p>A first pulse prepares a coherent superposition of two levels. What can a second pulse with adjustable reference phase reveal?</p>",
    "choices": [
-    "Only the absolute energy <i>E<sub>0</sub></i>.",
+    "Only the absolute energy <span class=\"fl-inline\">E_0</span>.",
     "The relative phase of the superposition.",
-    "Whether the first pulse changed total normalization.",
-    "A permanent classical dipole orientation fixed before the pulse."
+    "The overall phase acquired by the entire state.",
+    "Which energy level the molecule occupied between pulses with certainty."
    ],
    "section": "4"
   },
@@ -450,9 +450,9 @@ Feynman.add('3-09', 'practice', {
    "prompt": "<p>After an ideal resonant <span class=\"fl-inline\">2\\pi</span> pulse, what phase feature may remain in the rotating frame even though the energy populations return?</p>",
    "choices": [
     "The state vector can acquire an overall minus sign.",
-    "A measurable change in every one-arm population.",
-    "Complete dephasing of the energy basis.",
-    "A doubling of the inversion gap."
+    "The lower amplitude changes sign and the upper one does not.",
+    "The relative phase between upper and lower amplitudes becomes random.",
+    "Both components acquire a factor <span class=\"fl-inline\">+1</span> because all populations return."
    ],
    "section": "4"
   },
@@ -461,10 +461,10 @@ Feynman.add('3-09', 'practice', {
    "page": 11,
    "prompt": "<p>In the square-pulse transition probability of the rotating-wave model, set <span class=\"fl-inline\">\\Delta=0</span> with nonzero coupling. Which result is recovered?</p>",
    "choices": [
-    "<i>sin<sup>2</sup>(Δ T/2)</i>.",
-    "<i>exp(-Ω T)</i>.",
-    "<i>Ω<sup>2</sup>T<sup>2</sup></i> with no bound.",
-    "<i>sin<sup>2</sup>(Ω T/2)</i>"
+    "<span class=\"fl-inline\">\\sin^2(\\Delta T/2)</span>",
+    "<span class=\"fl-inline\">\\cos^2(\\Omega T/2)</span>",
+    "<span class=\"fl-inline\">(\\Omega T/2)^2</span> for every <span class=\"fl-inline\">T</span>",
+    "<span class=\"fl-inline\">\\sin^2(\\Omega T/2)</span>"
    ],
    "section": "5"
   },
@@ -476,43 +476,43 @@ Feynman.add('3-09', 'practice', {
     "The upper bound approaches one.",
     "It approaches zero.",
     "It stays fixed at one half.",
-    "It becomes larger than one."
+    "It oscillates between zero and one without a limit."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>In the weak-drive limit a rectangular pulse is replaced by a smooth Gaussian envelope. What changes in the detuning dependence of the transition probability?</p>",
+   "prompt": "<p>In weak excitation a rectangular pulse is replaced by an ideal envelope proportional to <span class=\"fl-inline\">\\exp[-t^2/(2\\sigma^2)]</span>. What is the <b>probability</b> profile, divided by its value on resonance?</p>",
    "choices": [
-    "It remains sinc-squared with identical sidelobes.",
-    "It becomes a delta function for every finite pulse.",
-    "The detailed spectral envelope becomes approximately Gaussian rather than sinc-squared.",
-    "It becomes a growing hyperbolic response."
+    "<span class=\"fl-inline\">\\left[\\sin(\\sigma\\Delta)/(\\sigma\\Delta)\\right]^2</span>",
+    "<span class=\"fl-inline\">\\exp(-\\sigma^2\\Delta^2/2)</span>",
+    "<span class=\"fl-inline\">\\exp(-\\sigma^2\\Delta^2)</span>",
+    "<span class=\"fl-inline\">1/(1+\\sigma^2\\Delta^2)</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Molecules pass through a cavity twice as fast. What happens to transit-time width?</p>",
+   "prompt": "<p>Molecules pass through a fixed-length cavity twice as fast along the same path. What happens to the transit-time contribution to the spectral width in weak excitation?</p>",
    "choices": [
     "It is halved.",
     "It roughly doubles.",
     "It is unchanged.",
-    "It narrows by a factor of four."
+    "It increases by a factor of four."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Shorten a weak rectangular interaction at fixed field amplitude. What happens to cancellation in the central part of the normalized detuning response?</p>",
+   "prompt": "<p>For an initially weak rectangular pulse of fixed amplitude, halve the duration without changing the detuning scale. What happens to the <b>normalized</b> central lobe?</p>",
    "choices": [
-    "The response narrows because less time is available.",
-    "It becomes less complete, broadening the response.",
-    "Detuned amplitudes cancel more completely.",
-    "The intrinsic gap <i>2A</i> doubles."
+    "The response narrows because the peak probability falls.",
+    "Phase cancellation is less complete at a fixed small detuning, broadening the lobe.",
+    "Phase cancellation is more complete at a fixed small detuning, narrowing the lobe.",
+    "Normalization leaves the width unchanged."
    ],
    "section": "5"
   },
