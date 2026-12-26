@@ -66,10 +66,10 @@ Feynman.add('1-07', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Does the area law prove the orbit is an ellipse?</p>",
+    "body": "<p>A body moves under a central force. Its distance from the center doubles between observations. What must happen to its angular speed? Does the area law prove the orbit is an ellipse?</p>",
     "heading": "Concept check",
     "kind": "check",
-    "answer": "<p>No. Any motion under a central force conserves angular momentum and obeys an area law. The inverse-square form adds the conic-section result.</p>"
+    "answer": "<p>Conservation of angular momentum makes the swept area per unit time constant. For polar angle <span class=\"fl-inline\">\\theta</span>,</p><span class=\"fl-display\">\\frac{dA}{dt}=\\frac12r^2\\dot\\theta,\\qquad \\dot\\theta_2=\\left(\\frac{r_1}{r_2}\\right)^2\\dot\\theta_1=\\frac14\\dot\\theta_1.</span><p>This constrains how the radius vector turns. It does not determine the shape of the path. An attractive inverse-square law gives conic sections, of which the bound nonradial orbits are ellipses.</p>"
    },
    {
     "body": "<p>Kepler's laws contain three different kinds of information, and keeping them separate prevents circular reasoning.</p><ul><li>The first law describes a <b>shape</b> and the location of the attracting focus.</li><li>The second law describes how position changes with <b>time</b> along one orbit.</li><li>The third law compares the <b>scales</b> of different orbits around the same central system.</li></ul><p>In polar coordinates measured from a focus, a Kepler ellipse can be written</p><span class=\"fl-display\">r(\\theta)=\\frac p{1+e\\cos\\theta},\\quad p=a(1-e^2)</span><p>At <i>θ=0</i>, the denominator is <i>1+e</i>, so <i>r=p/(1+e)=a(1-e)=r<sub>p</sub></i>. At <i>θ=π</i>, the denominator is <i>1-e</i>, so <i>r=p/(1-e)=a(1+e)=r<sub>a</sub></i>. This equation makes the focus-not the geometric center-the natural origin for gravitational dynamics.</p><p>The area law has an immediate quantitative consequence at the apsides. Because <i>dr/dt=0</i> there, velocity is entirely transverse:</p><span class=\"fl-display\">\\frac{dA}{dt}=\\frac12r_{\\mathrm p}v_{\\mathrm p}=\\frac12r_{\\mathrm a}v_{\\mathrm a}</span><p>Therefore a single measured speed at one apsis fixes the speed ratio at the other without knowing <i>G</i> or the central mass. That is an example of an invariant doing useful work: angular momentum links separated points of the orbit.</p><p>The third law's exact Newtonian two-body form also clarifies what astronomers \"weigh\":</p><span class=\"fl-display\">G(M+m)=\\frac{4\\pi^2a^3}{T^2}</span><p>Observations determine the combination <i>G(M+m)</i>. If one body is not negligible, replacing <i>M+m</i> with <i>M</i> introduces a systematic error. For a planet around the Sun the approximation is usually excellent; for two comparable stars it is not.</p>",
@@ -108,10 +108,10 @@ Feynman.add('1-07', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>At one instant, a circular satellite's velocity points east. Which way does its acceleration point?</p>",
+    "body": "<p>A satellite in a circular orbit of radius <span class=\"fl-inline\">7.0\\times10^6\\,\\mathrm m</span> is moving east at <span class=\"fl-inline\">7.5\\,\\mathrm{km/s}</span>. Which way does its acceleration point, and how large is it?</p>",
     "heading": "Concept check",
     "kind": "check",
-    "answer": "<p>The acceleration points toward Earth’s center in the spherical Earth model. The velocity points along the tangent, so a small change of velocity points inward, perpendicular to that tangent. An eastward acceleration would instead increase the speed at this instant.</p>"
+    "answer": "<p>In a spherical Earth model the acceleration points toward Earth's center, perpendicular to the velocity. The direction of the velocity turns at angular speed <span class=\"fl-inline\">v/r</span>, so its rate of change has magnitude</p><span class=\"fl-display\">a=\\frac{v^2}{r}=\\frac{(7500\\,\\mathrm{m/s})^2}{7.0\\times10^6\\,\\mathrm m}\\approx8.0\\,\\mathrm{m/s^2}.</span><p>An eastward acceleration at this instant would increase the speed. The inward acceleration changes the direction while preserving the speed.</p>"
    }
   ]
  },
@@ -244,10 +244,10 @@ Feynman.add('1-07', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>If a binary's orbital plane is tilted to the sky, can you identify the true focus by treating the photographed ellipse as the physical orbital ellipse?</p>",
+    "body": "<p>A circular relative orbit of radius <span class=\"fl-inline\">a</span> in a binary system is tilted <span class=\"fl-inline\">60^\\circ</span> from the plane of the sky. How far from the center are the foci of the projected ellipse? Do they locate the projected force center?</p>",
     "heading": "Concept check",
     "kind": "check",
-    "answer": "<p>No. Projection changes the axes and eccentricity of an ellipse. For instance, tilt a circular orbit so it appears elliptical. The central body still projects to the center, while the apparent ellipse has two foci away from the center. Recover the orbital orientation before using the physical focus relation.</p>"
+    "answer": "<p>Projection leaves one semiaxis equal to <span class=\"fl-inline\">a</span> and shortens the other to <span class=\"fl-inline\">b=a\\cos60^\\circ=a/2</span>. Each apparent focus is displaced from the center by</p><span class=\"fl-display\">c=\\sqrt{a^2-b^2}=\\frac{\\sqrt3}{2}a.</span><p>The true center of the circular relative orbit projects to the center of the apparent ellipse, far from either apparent focus. Recover the orbital orientation before using the physical focus relation.</p>"
    },
    {
     "body": "<p>The universal law is powerful because it ties phenomena together that could otherwise receive unrelated explanations. The same constant and distance law connect laboratory masses, surface fall, moons, planets, binaries, and large self-gravitating systems. A successful connection is stronger than fitting each case with an adjustable rule.</p><p>But \"universal\" does not mean that every observed path must look like a pristine ellipse. Newtonian prediction for <i>N</i> bodies is a coupled set:</p><span class=\"fl-display\">\\ddot{\\mathbf r}_i=-G\\sum_{j\\ne i}m_j\\frac{\\mathbf r_i-\\mathbf r_j}{|\\mathbf r_i-\\mathbf r_j|^3}</span><p>Except in special cases, these equations do not reduce to independent closed-form ellipses. Astronomers often use an <b>osculating orbit</b>: the Kepler ellipse that matches a body's position and velocity at one instant. Perturbations then make its semimajor axis, eccentricity, orientation, and orbital phase drift. The ellipse is a moving reference description, not a claim that all other forces vanish.</p><p>The Neptune inference illustrates an inverse problem. Forward prediction asks, \"Given masses and initial conditions, what positions follow?\" Inverse inference asks, \"Given imperfect positions, what masses and initial conditions most plausibly produced them?\" The inverse problem can be degenerate: source mass, distance, orbital phase, and observational bias may imitate one another over a short data arc. A scientifically useful solution must therefore predict new observations outside the data used to fit it.</p><p>Rømer's case supplies a complementary warning. A timing discrepancy need not mean the orbit is dynamically wrong; the information itself takes time to arrive. Modern astronomy routinely distinguishes source dynamics, signal propagation, instrument response, and observer motion. Chapter 7's historical episodes are early examples of this layered model.</p>",

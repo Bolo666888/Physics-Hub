@@ -227,10 +227,10 @@ Feynman.add('1-08', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>The signed areas above and below a velocity-time axis are <i>+12 m</i> and <i>-12 m</i>. What are displacement and minimum possible distance traveled?</p>",
+    "body": "<p>A velocity–time graph has signed areas <span class=\"fl-inline\">+12\\,\\mathrm m</span> and <span class=\"fl-inline\">-12\\,\\mathrm m</span> above and below the time axis. What are the displacement and minimum distance traveled? If the object started at <span class=\"fl-inline\">x=5\\,\\mathrm m</span>, where does it finish?</p>",
     "heading": "Concept check 5",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Displacement is zero. Distance traveled is <i>12+12=24 m</i>, assuming those signed areas include all motion.</p><p><b>Misconception - integrating velocity always gives absolute position.</b> It gives displacement. An initial position supplies the integration constant, and integrating speed gives path length rather than signed displacement.</p>"
+    "answer": "<p>Signed areas give the displacement. For distance, integrate the absolute value of the velocity.</p><span class=\"fl-display\">\\Delta x=12-12=0\\,\\mathrm m,\\qquad s=12+12=24\\,\\mathrm m.</span><p>The distance is exactly <span class=\"fl-inline\">24\\,\\mathrm m</span> if the given areas account for all motion. Any extra unrecorded round trip would increase the distance. Add the displacement to the initial position to obtain <span class=\"fl-inline\">x_f=5\\,\\mathrm m</span>.</p>"
    }
   ]
  },
