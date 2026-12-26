@@ -204,19 +204,19 @@ Feynman.add('2-13', 'answers', {
   "page": 17,
   "why": "<p>Magnetic field lines have no isolated beginnings or endings in classical Maxwell theory. Any small closed volume has as much magnetic flux entering as leaving. Dividing the outward flux by the volume in the small-volume limit gives <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>.</p>",
   "other": {
-   "B": "<p>A nonzero uniform magnetic field can pass through the entire closed surface with equal incoming and outgoing flux.</p>",
-   "C": "<p>Equal inward and outward flux permits the field to cross individual patches of a closed surface.</p>",
-   "D": "<p>The divergence is zero. The curl can be nonzero inside a wire carrying current.</p>"
+   "B": "<p>Steady currents can give the magnetic field a nonzero curl even when its divergence vanishes.</p>",
+   "C": "<p>Electric charge sources the divergence of the electric field. It does not act as magnetic charge.</p>",
+   "D": "<p>A current-free region can contain a magnetic field produced by distant currents. A uniform nonzero field has zero divergence.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Apply the divergence theorem to the entire enclosed volume. The flux <span class=\"fl-inline\">\\oint\\mathbf B\\cdot d\\mathbf A</span> is the volume integral of <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B</span> and hence vanishes. A uniform field crossing a box illustrates the cancellation between opposite faces.</p>",
+  "why": "<p>Gauss's magnetic law gives <span class=\"fl-inline\">\\oint\\mathbf B\\cdot d\\mathbf a=0</span>. Using outward normals for every face, the first five fluxes add to</p><span class=\"fl-display\">(3-1+4-2+1)\\,\\mathrm{mWb}=5\\,\\mathrm{mWb}.</span><p>The sixth contributes <span class=\"fl-inline\">-5\\,\\mathrm{mWb}</span>, meaning the net field flux there is inward.</p>",
   "other": {
-   "A": "<p>A uniform field perpendicular to a single disk gives finite flux through that disk.</p>",
-   "B": "<p>A nonzero uniform magnetic field can pass through the entire closed surface with equal incoming and outgoing flux.</p>",
-   "C": "<p>A wire can carry current and produce a circulating field whose magnetic divergence is zero.</p>"
+   "A": "<p>This is the sum already passing outward through the five faces. The last face must offset it.</p>",
+   "B": "<p>Adding absolute magnitudes loses the two inward contributions. The flux balance uses signed surface normals.</p>",
+   "C": "<p>The total flux through the complete surface must vanish. That condition need not hold separately on each face.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('2-13', 'answers', {
   "page": 18,
   "why": "<p>In magnetostatics the circulation around a small oriented loop is <span class=\"fl-inline\">\\mu_0</span> times the current crossing it. Divide by the loop area and shrink the loop. Its normal curl component is <span class=\"fl-inline\">\\mu_0 j_n</span>, giving <span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf j</span>.</p>",
   "other": {
-   "B": "<p>The displayed curl relation omits the changing electric field term and assumes magnetostatic conditions.</p>",
-   "C": "<p>Within a wire carrying steady current the curl can be nonzero even if the divergence is zero.</p>",
-   "D": "<p>During charging, the changing electric field contributes a displacement current in the capacitor gap.</p>"
+   "B": "<p>In SI units the circulation per ampere has a factor of <span class=\"fl-inline\">\\mu_0</span> multiplying the current. Dividing gives the wrong units.</p>",
+   "C": "<p>Steady current removes time dependence from this model. It still sources magnetic circulation.</p>",
+   "D": "<p>The direction of positive circulation and its normal follow the same right-hand convention. An extra minus sign would reverse that relation.</p>"
   }
  },
  "MCQ-24": {
@@ -234,29 +234,29 @@ Feynman.add('2-13', 'answers', {
   "page": 19,
   "why": "<p>Take the divergence of both sides. The divergence of any smooth curl is zero, so <span class=\"fl-inline\">\\mu_0\\nabla\\cdot\\mathbf j=0</span>. Continuity then gives <span class=\"fl-inline\">\\partial_t\\rho=0</span>, consistent with steady conditions.</p>",
   "other": {
-   "A": "<p>The vanishing current divergence is exactly what charge conservation requires in a steady state.</p>",
-   "C": "<p>During charging, the changing electric field contributes a displacement current in the capacitor gap.</p>",
-   "D": "<p>The curl scales with the local current density, which can change from point to point.</p>"
+   "A": "<p>Adding a constant leaves the curl unchanged. It cannot change the divergence of the proposed source.</p>",
+   "C": "<p>Magnetic charge would concern the divergence of <span class=\"fl-inline\">\\mathbf B</span>. The inconsistency concerns the divergence of its curl.</p>",
+   "D": "<p>A global cancellation cannot repair a local failure. Each smooth subregion must satisfy the differential identity.</p>"
   }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 20,
-  "why": "<p>A spanning surface cuts across the currents threading the loop. Stokes’s theorem converts the surface integral of the magnetostatic curl into the circulation. Each current contributes with the sign set by the oriented normal, giving <span class=\"fl-inline\">\\oint\\mathbf B\\cdot d\\boldsymbol\\ell=\\mu_0 I_{\\rm through}</span>.</p>",
+  "why": "<p>By Stokes's theorem the circulation is <span class=\"fl-inline\">\\mu_0</span> times the signed current through the spanning surface. The two crossings give</p><span class=\"fl-display\">I_{\\rm through}=7.0\\,\\mathrm A-3.0\\,\\mathrm A=4.0\\,\\mathrm A.</span><p>The <span class=\"fl-inline\">5.0\\,\\mathrm A</span> wire can contribute to the field at points on the loop but contributes zero to its closed circulation.</p>",
   "other": {
-   "B": "<p>A loop threading one steady current has circulation <span class=\"fl-inline\">\\mu_0 I</span>, which can be nonzero.</p>",
-   "C": "<p>Choosing a traversal direction fixes the matching surface orientation and the sign of each current.</p>",
-   "D": "<p>An unlinked current can alter the local field while adding zero net circulation around this path.</p>"
+   "B": "<p>Adding the two enclosed current magnitudes treats both crossings as positive. The second crosses against the chosen normal.</p>",
+   "C": "<p>The outside wire changes the local field but gives no net circulation around this loop. It does not pierce the spanning surface.</p>",
+   "D": "<p>Only signed crossings count. This sum includes an outside current and drops a minus sign.</p>"
   }
  },
  "MCQ-26": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Curl the fingers of the right hand along the direction of integration. The thumb gives the positive surface normal. Reversing the traversal reverses both the circulation and the signed current, preserving the equation.</p>",
+  "why": "<p>Curl the right-hand fingers clockwise as seen from <span class=\"fl-inline\">+z</span>. The thumb points toward <span class=\"fl-inline\">-z</span>, opposite to the current. Hence <span class=\"fl-inline\">I_{\\rm through}=-I</span> and</p><span class=\"fl-display\">\\oint\\mathbf B\\cdot d\\boldsymbol\\ell=-\\mu_0 I.</span><p>Reversing the path reverses both the circulation and the induced positive normal.</p>",
   "other": {
-   "A": "<p>An unlinked current can alter the local field while adding zero net circulation around this path.</p>",
-   "B": "<p>The circulation scales with the net signed current even when several contributions partly cancel.</p>",
-   "D": "<p>Current conservation makes the answer independent of which spanning surface is used in the steady case.</p>"
+   "A": "<p>The normal for a clockwise traversal viewed from above points along <span class=\"fl-inline\">-z</span>. The wire therefore has a negative signed crossing.</p>",
+   "B": "<p>The current pierces the surface. Reversing the viewing direction or path orientation can change a sign but cannot remove the crossing.</p>",
+   "D": "<p>One current piercing contributes its full magnitude. The orientation selects the sign and introduces no weighting factor.</p>"
   }
  },
  "MCQ-27": {
@@ -264,9 +264,9 @@ Feynman.add('2-13', 'answers', {
   "page": 21,
   "why": "<p>Ampère’s law supplies one number, the integral of the tangential field around a loop. To replace that integral by <span class=\"fl-inline\">B</span> times the loop length, we need an independent reason that the field is tangent and has constant magnitude along the path.</p>",
   "other": {
-   "B": "<p>The value of a line integral alone cannot specify its integrand at every point.</p>",
-   "C": "<p>The source symmetry must justify the choice of a path on which the field simplifies.</p>",
-   "D": "<p>A missing symmetry makes the local field harder to infer but does not force the circulation to vanish.</p>"
+   "B": "<p>An off-center path samples several distances and angles. The one enclosed current fixes an integral without fixing each local projection.</p>",
+   "C": "<p>Zero divergence constrains closed-surface flux. It does not establish a constant field along a path.</p>",
+   "D": "<p>The integrand is <span class=\"fl-inline\">B\\cos\\theta\\,d\\ell</span>. Unknown projection angles prevent the substitution even for constant magnitude.</p>"
   }
  },
  "MCQ-28": {
@@ -274,9 +274,9 @@ Feynman.add('2-13', 'answers', {
   "page": 22,
   "why": "<p>Take a circle enclosing a straight wire with its center displaced from the wire. The distance to the wire varies, and the wire’s field is tangent to circles centered on the wire. The circulation is still <span class=\"fl-inline\">\\mu_0 I</span> even though the local tangential field varies.</p>",
   "other": {
-   "A": "<p>Local field values depend on the position relative to the source even at fixed circulation.</p>",
-   "B": "<p>A nonuniform field around an off-center loop is fully compatible with a conserved steady current.</p>",
-   "D": "<p>The value of a line integral alone cannot specify its integrand at every point.</p>"
+   "A": "<p>The field follows circles centered on the wire. Their tangents generally differ from those of the displaced path.</p>",
+   "B": "<p>The near and far sides have different distances from the wire and hence different field magnitudes.</p>",
+   "D": "<p>The enclosed current stays fixed until the wire leaves the disk. The integrand redistributes while the integral is unchanged.</p>"
   }
  },
  "MCQ-29": {

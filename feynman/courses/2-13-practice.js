@@ -243,96 +243,96 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which local equation expresses the absence of magnetic monopoles in classical electromagnetism?</p>",
+   "prompt": "<p>Which local condition expresses the absence of isolated magnetic poles in classical Maxwell theory?</p>",
    "choices": [
-    "∇ <i>·</i> <b><i>B</i></b> <i>=0</i>.",
-    "Magnetic field must be zero inside every closed surface.",
-    "The normal component of the magnetic field vanishes on every possible surface.",
-    "The curl of every magnetic field must vanish."
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf0</span> wherever <span class=\"fl-inline\">\\mathbf j=\\mathbf0</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>∇ <i>·</i> <b><i>B</i></b> <i>=0</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>For five faces of a closed box the signed outward magnetic fluxes are <span class=\"fl-inline\">+3</span>, <span class=\"fl-inline\">-1</span>, <span class=\"fl-inline\">+4</span>, <span class=\"fl-inline\">-2</span> and <span class=\"fl-inline\">+1</span> in milliwebers. What is the outward flux through the sixth face?</p>",
    "choices": [
-    "The flux through any open surface must also be zero.",
-    "Magnetic field must be zero inside every closed surface.",
-    "No electric current can cross a region with zero magnetic divergence.",
-    "Net magnetic flux through a closed surface is zero."
+    "<span class=\"fl-inline\">+5\\,\\mathrm{mWb}</span>",
+    "<span class=\"fl-inline\">-11\\,\\mathrm{mWb}</span>",
+    "Zero",
+    "<span class=\"fl-inline\">-5\\,\\mathrm{mWb}</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>How is the curl of the magnetic field related to a steady current in vacuum?</p>",
+   "prompt": "<p>For a steady current distribution in vacuum with time-independent fields, what is the local form of Ampère's law?</p>",
    "choices": [
-    "∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b> for steady fields.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "It remains complete for a charging capacitor without modification."
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf j</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mathbf j/\\mu_0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mathbf0</span> wherever the current is time independent.",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=-\\mu_0\\mathbf j</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>∇ <i>×</i> <b><i>B</i></b> <i>=μ<sub>0</sub></i> <b><i>j</i></b> for steady fields. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A proposed steady current density has <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j\\ne0</span> inside a smooth region. What happens when one tries to solve <span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf j</span> there?</p>",
    "choices": [
-    "The conclusion violates charge conservation in every possible circuit.",
-    "Its divergence requires ∇ <i>·</i> <b><i>j</i></b> <i>=0</i>.",
-    "It remains complete for a charging capacitor without modification.",
-    "The prediction must be independent of charge, current, distance, and reference frame."
+    "An arbitrary constant magnetic field can correct the mismatch.",
+    "The divergence of a curl vanishes, so the proposed source is incompatible with the steady equation.",
+    "The curl determines a nonzero magnetic charge density there.",
+    "The equation works if the total current through a distant surface is zero."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>What determines the circulation of the magnetic field around an oriented closed loop in magnetostatics?</p>",
+   "prompt": "<p>An oriented magnetostatic loop encloses two wires carrying <span class=\"fl-inline\">7.0\\,\\mathrm A</span> along its positive normal and <span class=\"fl-inline\">3.0\\,\\mathrm A</span> in the opposite direction. A third wire carrying <span class=\"fl-inline\">5.0\\,\\mathrm A</span> is outside. What is <span class=\"fl-inline\">\\oint\\mathbf B\\cdot d\\boldsymbol\\ell</span>?</p>",
    "choices": [
-    "<i>∮</i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I<sub>through</sub></i>.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "All currents near the path count even if they do not thread it."
+    "<span class=\"fl-inline\">\\mu_0(4.0\\,\\mathrm A)</span>",
+    "<span class=\"fl-inline\">\\mu_0(10.0\\,\\mathrm A)</span>",
+    "<span class=\"fl-inline\">\\mu_0(9.0\\,\\mathrm A)</span>",
+    "<span class=\"fl-inline\">\\mu_0(15.0\\,\\mathrm A)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p><i>∮</i> <b><i>B</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=μ<sub>0</sub>I<sub>through</sub></i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Seen from the <span class=\"fl-inline\">+z</span> side, a loop in the <span class=\"fl-inline\">xy</span> plane is traversed clockwise. A steady current <span class=\"fl-inline\">I&gt;0</span> pierces its interior along <span class=\"fl-inline\">+z</span>. What is the circulation in that direction?</p>",
    "choices": [
-    "All currents near the path count even if they do not thread it.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "The current is signed by the paired loop-surface orientation.",
-    "The conclusion violates charge conservation in every possible circuit."
+    "<span class=\"fl-inline\">+\\mu_0 I</span>",
+    "Zero",
+    "<span class=\"fl-inline\">-\\mu_0 I</span>",
+    "<span class=\"fl-inline\">-\\mu_0 I/2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>When does Ampère’s law let us find the magnetic field at a point directly from the circulation?</p>",
+   "prompt": "<p>A closed path of length <span class=\"fl-inline\">L</span> has known magnetic circulation. When can one directly replace the circulation by <span class=\"fl-inline\">BL</span> to infer the local magnitude?</p>",
    "choices": [
-    "Symmetry is needed to turn circulation into a simple local field value.",
-    "Ampere's law guarantees constant <i>B</i> on every chosen loop.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "The result is zero for every source, geometry, and reference frame."
+    "When the field follows the path in the positive direction with constant magnitude.",
+    "Whenever the path encloses one straight wire, even if the path is off center.",
+    "Whenever the field has zero divergence inside the loop.",
+    "When the field magnitude is constant but its angle to the path is unknown."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>Symmetry is needed to turn circulation into a simple local field value. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A circle perpendicular to an infinite straight wire surrounds the wire but is centered away from its axis. The current <span class=\"fl-inline\">I</span> pierces the circle along the positive normal. Which result survives this displacement?</p>",
    "choices": [
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "An off-center loop may have correct circulation without constant field magnitude.",
-    "Ampere's law guarantees constant <i>B</i> on every chosen loop."
+    "The wire's field is tangent to the displaced circle everywhere.",
+    "The field magnitude is still uniform on the displaced circle.",
+    "The circulation stays <span class=\"fl-inline\">\\mu_0 I</span> even though the tangential component varies.",
+    "The circulation decreases in proportion to the offset."
    ],
    "section": "4"
   },
