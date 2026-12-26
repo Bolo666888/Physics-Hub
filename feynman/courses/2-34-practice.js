@@ -521,7 +521,7 @@ Feynman.add('2-34', 'practice', {
    "page": 12,
    "prompt": "<p>Which magnetic quantum numbers <span class=\"fl-inline\">m_j</span> occur for a state multiplet with <span class=\"fl-inline\">j=3/2</span>?</p>",
    "choices": [
-    "<i>m<sub>j</sub>=-3/2,-1/2,1/2,3/2</i>.",
+    "<span class=\"fl-inline\">m_j=-3/2,-1/2,1/2,3/2</span>",
     "<span class=\"fl-inline\">-3/2,0,3/2</span>.",
     "<span class=\"fl-inline\">-1,0,1</span>.",
     "<span class=\"fl-inline\">-3,-2,-1,0,1,2,3</span>."
@@ -548,7 +548,7 @@ Feynman.add('2-34', 'practice', {
     "Every allowed <span class=\"fl-inline\">j</span> is itself an even integer.",
     "A half-integer substate count must be rounded up.",
     "The formula counts only positive projections.",
-    "Because <i>2j</i> is an integer for both integer and half-integer <i>j</i>."
+    "Because <span class=\"fl-inline\">2j</span> is an integer for both integer and half-integer <span class=\"fl-inline\">j</span>."
    ],
    "section": "7"
   },
@@ -560,7 +560,7 @@ Feynman.add('2-34', 'practice', {
     "<span class=\"fl-inline\">\\hbar^2/4</span>.",
     "<span class=\"fl-inline\">\\hbar^2/2</span>.",
     "<span class=\"fl-inline\">3\\hbar^2/2</span>.",
-    "<i>3</i>ℏ<i><sup>2</sup>/4</i>."
+    "<span class=\"fl-inline\">3\\hbar^2/4</span>"
    ],
    "section": "7"
   },
@@ -582,7 +582,7 @@ Feynman.add('2-34', 'practice', {
    "prompt": "<p>In the electron convention <span class=\"fl-inline\">\\boldsymbol\\mu=-g\\mu_B\\mathbf J/\\hbar</span>, with <span class=\"fl-inline\">gB&gt;0</span> and <span class=\"fl-inline\">j&gt;0</span>, which projection has lower Zeeman energy, <span class=\"fl-inline\">+j</span> or <span class=\"fl-inline\">-j</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">+j</span>.",
-    "<i>-j</i>.",
+    "<span class=\"fl-inline\">-j</span>",
     "Both have the same energy for every positive <span class=\"fl-inline\">B</span>.",
     "The ordering reverses whenever <span class=\"fl-inline\">j</span> is half-integer."
    ],

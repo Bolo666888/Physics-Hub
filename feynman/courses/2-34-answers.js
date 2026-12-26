@@ -422,42 +422,82 @@ Feynman.add('2-34', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Quantum spectra can change with field, and intrinsic spins carry magnetic moments. The equilibrium sum over quantum states can therefore depend on <span class=\"fl-inline\">B</span>. The continuous momentum translation used in the classical proof does not remove level shifts or spin energies.</p>"
+  "why": "<p>Quantum spectra can change with field, and intrinsic spins carry magnetic moments. The equilibrium sum over quantum states can therefore depend on <span class=\"fl-inline\">B</span>. The continuous momentum translation used in the classical proof does not remove level shifts or spin energies.</p>",
+  "other": {
+   "B": "<p>A gauge change can move the canonical momentum origin in the integral. It leaves the magnetic field and equilibrium observables unchanged.</p>",
+   "C": "<p>Leaving out boundary paths changes the equilibrium ensemble. An incomplete average would give no prediction for the full sample.</p>",
+   "D": "<p>Transforming the same ensemble consistently leaves its physical magnetization unchanged. A material actually set into rotation would be a different preparation.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Start at <span class=\"fl-inline\">-3/2</span> and advance in unit steps until <span class=\"fl-inline\">+3/2</span>. The four values are <span class=\"fl-inline\">-3/2,-1/2,1/2,3/2</span>. Zero cannot occur in this half-integer multiplet.</p>"
+  "why": "<p>Start at <span class=\"fl-inline\">-3/2</span> and advance in unit steps until <span class=\"fl-inline\">+3/2</span>. The four values are <span class=\"fl-inline\">-3/2,-1/2,1/2,3/2</span>. Zero cannot occur in this half-integer multiplet.</p>",
+  "other": {
+   "B": "<p>The allowed projections are separated by one. The sequence from <span class=\"fl-inline\">-3/2</span> cannot land on zero in an integer number of steps.</p>",
+   "C": "<p>This triplet fits <span class=\"fl-inline\">j=1</span>. Half-integer angular momentum requires half-integer projection labels.</p>",
+   "D": "<p>These would be the seven projections of <span class=\"fl-inline\">j=3</span>. The largest projection label in the specified multiplet is only <span class=\"fl-inline\">3/2</span>.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 29,
-  "why": "<p>The allowed values are <span class=\"fl-inline\">m_j=-2,-1,0,1,2</span>. Counting them gives five. They can have equal energies in zero field even though the projections are distinct.</p>"
+  "why": "<p>The allowed values are <span class=\"fl-inline\">m_j=-2,-1,0,1,2</span>. Counting them gives five. They can have equal energies in zero field even though the projections are distinct.</p>",
+  "other": {
+   "A": "<p>Two is the largest projection label. Negative projections and zero also belong to this multiplet.</p>",
+   "B": "<p>There are four unit intervals from <span class=\"fl-inline\">-2</span> to <span class=\"fl-inline\">2</span>. The number of endpoint values is one greater.</p>",
+   "D": "<p>Adding a sixth value would either exceed the allowed range or duplicate a projection. Zero belongs in the list only once.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 29,
-  "why": "<p>For half-integer <span class=\"fl-inline\">j=k+1/2</span> with integer <span class=\"fl-inline\">k</span>, the count is <span class=\"fl-inline\">2k+2</span>. For integer <span class=\"fl-inline\">j</span> the count is odd. Both forms count a discrete set of allowed projections.</p>"
+  "why": "<p>For half-integer <span class=\"fl-inline\">j=k+1/2</span> with integer <span class=\"fl-inline\">k</span>, the count is <span class=\"fl-inline\">2k+2</span>. For integer <span class=\"fl-inline\">j</span> the count is odd. Both forms count a discrete set of allowed projections.</p>",
+  "other": {
+   "A": "<p>A half-integer such as <span class=\"fl-inline\">3/2</span> is allowed and gives four substates. No restriction to even integers is needed.</p>",
+   "B": "<p>The count is exactly the number of unit steps plus one. No fractional state or rounding enters that construction.</p>",
+   "C": "<p>The count runs from the most negative projection to the most positive. For an integer multiplet it also includes zero.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Substitute <span class=\"fl-inline\">j=1/2</span> into <span class=\"fl-inline\">j(j+1)\\hbar^2</span>. The product <span class=\"fl-inline\">(1/2)(3/2)=3/4</span>. The smaller number <span class=\"fl-inline\">\\hbar^2/4</span> describes a squared projection in this multiplet.</p>"
+  "why": "<p>Substitute <span class=\"fl-inline\">j=1/2</span> into <span class=\"fl-inline\">j(j+1)\\hbar^2</span>. The product <span class=\"fl-inline\">(1/2)(3/2)=3/4</span>. The smaller number <span class=\"fl-inline\">\\hbar^2/4</span> describes a squared projection in this multiplet.</p>",
+  "other": {
+   "A": "<p>Each squared spin-half projection along one axis has this eigenvalue. The full operator includes all three axes.</p>",
+   "B": "<p>This accounts for only two squared components of a spin-half system. The third adds another <span class=\"fl-inline\">\\hbar^2/4</span>.</p>",
+   "C": "<p>This keeps the factor <span class=\"fl-inline\">j+1</span> but omits the multiplying factor <span class=\"fl-inline\">j=1/2</span> in the total eigenvalue.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 30,
-  "why": "<p>The projection-to-magnitude ratio is <span class=\"fl-inline\">\\sqrt{j/(j+1)}</span>. For large <span class=\"fl-inline\">j</span> this is approximately <span class=\"fl-inline\">1-1/(2j)</span>. The relative difference tends to zero although the absolute difference tends to <span class=\"fl-inline\">\\hbar/2</span>.</p>"
+  "why": "<p>The projection-to-magnitude ratio is <span class=\"fl-inline\">\\sqrt{j/(j+1)}</span>. For large <span class=\"fl-inline\">j</span> this is approximately <span class=\"fl-inline\">1-1/(2j)</span>. The relative difference tends to zero although the absolute difference tends to <span class=\"fl-inline\">\\hbar/2</span>.</p>",
+  "other": {
+   "B": "<p>The absolute difference approaches half a quantum of angular momentum. Dividing by an increasing magnitude makes the fractional difference shrink.</p>",
+   "C": "<p>The total square grows as <span class=\"fl-inline\">j^2</span> to leading order. A term linear in <span class=\"fl-inline\">j</span> becomes a smaller fraction of that total.</p>",
+   "D": "<p>For each positive finite <span class=\"fl-inline\">j</span>, the ratio of largest projection to magnitude is strictly less than one. Integer labels do not remove transverse fluctuations.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 31,
-  "why": "<p>The coefficient of <span class=\"fl-inline\">m_j</span> in <span class=\"fl-inline\">U_{m_j}=g\\mu_Bm_j B</span> is positive. The lower projection <span class=\"fl-inline\">-j</span> has lower energy. Its moment points along the field because of the negative relation between the electron moment and angular momentum.</p>"
+  "why": "<p>The coefficient of <span class=\"fl-inline\">m_j</span> in <span class=\"fl-inline\">U_{m_j}=g\\mu_Bm_j B</span> is positive. The lower projection <span class=\"fl-inline\">-j</span> has lower energy. Its moment points along the field because of the negative relation between the electron moment and angular momentum.</p>",
+  "other": {
+   "A": "<p>The electron moment points opposite to its angular momentum in the given convention. The positive projection thus gives the higher energy for <span class=\"fl-inline\">gB&gt;0</span>.</p>",
+   "C": "<p>Their energy difference is <span class=\"fl-inline\">2jg\\mu_B B</span>, which is positive with the stated parameters.</p>",
+   "D": "<p>Half-integer labels change the allowed projection list. They leave the positive slope of energy against projection unchanged.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 32,
-  "why": "<p>Every energy shift contains a factor <span class=\"fl-inline\">B</span>. At zero field they all vanish and the original common energy is recovered. The <span class=\"fl-inline\">2j+1</span> projection states remain distinct possible states despite sharing that energy.</p>"
+  "why": "<p>Every energy shift contains a factor <span class=\"fl-inline\">B</span>. At zero field they all vanish and the original common energy is recovered. The <span class=\"fl-inline\">2j+1</span> projection states remain distinct possible states despite sharing that energy.</p>",
+  "other": {
+   "A": "<p>The magnetic field lifts degeneracy without creating the projection states. Half-integer multiplets even lack a zero projection.</p>",
+   "C": "<p>This product has units of energy per field. The splitting requires a field factor and vanishes when the field does.</p>",
+   "D": "<p>The dimension <span class=\"fl-inline\">2j+1</span> depends on angular momentum. A zero field leaves the whole multiplet present, with a doublet only for <span class=\"fl-inline\">j=1/2</span>.</p>"
+  }
  },
  "FRQ-01": {
   "page": 33,
