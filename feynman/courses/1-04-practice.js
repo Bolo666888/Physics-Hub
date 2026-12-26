@@ -411,7 +411,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>In modern thermodynamic language, heating is best defined as</p>",
+   "prompt": "<p>In thermodynamics, which description defines energy transfer as heat?</p>",
    "choices": [
     "all microscopic energy stored in an object.",
     "energy transfer caused by a temperature difference.",
@@ -423,7 +423,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>A hot metal sample warms cooler water in an insulated container. Which wording is most accurate?</p>",
+   "prompt": "<p>Hot metal warms cooler water in a rigid insulated container. Neglect the heat capacity of the container and any evaporation or external work. Which description is most accurate?</p>",
    "choices": [
     "Heat stored in the metal is converted into cold stored in the water.",
     "The total internal energy of the metal-water system must increase.",
@@ -447,10 +447,10 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Sunlight deposits <i>2400 J</i> in a black panel. In a ledger for the panel alone, the sunlight is best represented as</p>",
+   "prompt": "<p>A black panel absorbs <span class=\"fl-inline\">2400\\,\\mathrm J</span> of sunlight. How should the incident energy crossing the panel boundary be recorded?</p>",
    "choices": [
     "radiant energy transferred into the system.",
-    "rest energy newly created in the panel.",
+    "mechanical work delivered by a rotating shaft.",
     "gravitational energy stored outside the panel.",
     "an internal energy loss of <i>2400 J</i>."
    ],
@@ -471,12 +471,12 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>A closed system releases <i>9.0×10<sup>13</sup> J</i> while its rest mass decreases. Using <i>c=3.0×10<sup>8</sup> m s<sup>−1</sup></i>, what mass decrease corresponds to this energy?</p>",
+   "prompt": "<p>An initially stationary system radiates <span class=\"fl-inline\">9.0\\times10^{13}\\,\\mathrm J</span> with zero net emitted momentum. No matter crosses the boundary and there are no other transfers. For <span class=\"fl-inline\">c=3.0\\times10^8\\,\\mathrm{m/s}</span>, how much does the system's rest mass decrease?</p>",
    "choices": [
-    "<i>1.0×10<sup>−6</sup> kg</i>",
-    "<i>1.0×10<sup>−3</sup> kg</i>",
-    "<i>3.0×10<sup>5</sup> kg</i>",
-    "<i>8.1×10<sup>30</sup> kg</i>"
+    "<span class=\"fl-inline\">1.0\\times10^{-6}\\,\\mathrm{kg}</span>",
+    "<span class=\"fl-inline\">1.0\\times10^{-3}\\,\\mathrm{kg}</span>",
+    "<span class=\"fl-inline\">3.0\\times10^5\\,\\mathrm{kg}</span>",
+    "<span class=\"fl-inline\">8.1\\times10^{30}\\,\\mathrm{kg}</span>"
    ],
    "section": "4"
   },

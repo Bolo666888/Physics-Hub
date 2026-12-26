@@ -342,7 +342,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Heating names energy in transit across a boundary specifically because of a temperature difference between systems.</p><p><b>Diagnostic note.</b> It is clearer to say \"the water gained internal energy by heating\" than \"the water contains heat.\" After transfer stops, the added energy is part of the water's internal-energy ledger.</p>",
+  "why": "<p>Consider two ways to raise the temperature of water in a cup. Contact with a hotter object can transfer energy because of the temperature difference. Stirring the water with a paddle transfers energy by mechanical work. Either process can increase the water's internal energy. The cause of the transfer determines whether it counts as heating.</p>",
   "other": {
    "A": "<p>Microscopic energy stored in a system is internal energy. It is a state property, not synonymous with heating.</p>",
    "C": "<p>Work can raise temperature through stirring, compression, or friction without being classified as heating at the boundary.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The temperature difference drives energy transfer from the metal to the water. Their internal-energy changes are opposite and sum to zero for the insulated combined system.</p><p><b>Diagnostic note.</b> Boundary selection resolves the language: each component exchanges energy by heating, while the combined system has an internal redistribution and nearly no boundary transfer.</p>",
+  "why": "<p>Choose the metal and water together first. Insulation blocks energy exchange as heat with the environment. With no external work and negligible energy stored by the container,</p><span class=\"fl-display\">\\Delta U_{\\rm metal}+\\Delta U_{\\rm water}=0.</span><p>Now draw the boundary around the water only. Energy enters it from the hotter metal, so its increase in internal energy equals the metal's decrease in magnitude.</p>",
   "other": {
    "A": "<p>\"Cold\" is not a conserved substance, and heat is not a stored material moving in exchange for cold.</p>",
    "B": "<p>Insulation makes the combined metal-water system approximately isolated, so its total energy remains constant rather than increasing.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 14,
-  "why": "<p>An open system permits mass flow, and incoming or outgoing matter carries kinetic, potential, chemical, internal, and rest energy across the boundary.</p><p><b>Diagnostic note.</b> A turbine, living organism, or rocket cannot be audited completely with a fixed-mass ledger. Matter flow may dominate the energy budget even when work, heating, and radiation are also present.</p>",
+  "why": "<p>Imagine drawing a fixed boundary around a turbine. Steam enters and leaves, carrying energy with it. For a stream with mass flow rate <span class=\"fl-inline\">\\dot m</span> and speed <span class=\"fl-inline\">v</span>, just the kinetic energy carried per second is</p><span class=\"fl-display\">\\dot E_{\\rm kinetic}=\\tfrac12\\dot m v^2.</span><p>The stream can also carry internal energy and gravitational energy. A sealed system has no mass transfer of this kind, although energy can still cross its boundary as work or heat.</p>",
   "other": {
    "A": "<p>Changing a potential reference shifts a bookkeeping constant; it does not create a physical boundary transfer.</p>",
    "B": "<p>Relabeling a term changes vocabulary, not system energy or exchange.</p>",
@@ -372,9 +372,9 @@ Feynman.add('1-04', 'answers', {
  "MCQ-38": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Electromagnetic radiation crosses the panel boundary and deposits energy. For the panel-only system, it is a <i>2400 J</i> radiant input that may increase internal energy.</p><p><b>Diagnostic note.</b> \"Radiant\" is especially useful as a transfer label. After absorption and equilibration, the energy is more naturally counted among the panel's internal energy rather than as light still inside it.</p>",
+  "why": "<p>The panel is the system and the incoming electromagnetic wave crosses its surface. Record <span class=\"fl-inline\">+2400\\,\\mathrm J</span> as a radiative input. If the panel also emits <span class=\"fl-inline\">400\\,\\mathrm J</span> during the interval and there are no other transfers, its net energy increase is</p><span class=\"fl-display\">\\Delta E=2400\\,\\mathrm J-400\\,\\mathrm J=2000\\,\\mathrm J.</span><p>After absorption and equilibration, the retained energy contributes to the panel's internal energy. Counting it again as trapped incident light would double count it.</p>",
   "other": {
-   "B": "<p>The panel's rest energy may increase slightly after absorption, but that increase comes from the incoming radiation. In a panel-only boundary ledger, the event must first be recorded as radiant energy crossing into the system, not energy created there.</p>",
+   "B": "<p>Shaft work needs a turning force acting through an angle. The stated transfer occurs through electromagnetic radiation at the surface.</p>",
    "C": "<p>The transfer does not depend on a gravitational reference and is not stored outside after absorption.</p>",
    "D": "<p>An incoming <i>2400 J</i> transfer tends to increase, not decrease, the panel's stored energy unless larger outputs occur simultaneously.</p>"
   }
@@ -382,7 +382,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The categories describe where energy is stored or how it crosses a boundary in a chosen model. They belong to one unified total-energy account.</p><p><b>Diagnostic note.</b> Category boundaries are model-dependent. A battery's energy may be called chemical in one analysis and described microscopically through electromagnetic interactions in a deeper model without changing any measurable total.</p>",
+  "why": "<p>Trace the energy in a battery-powered lamp. A decrease in chemical energy can supply electrical work that ultimately produces outgoing light and warming. In a microscopic model, electromagnetic interactions may already account for the chemical energy. Adding both descriptions as independent stores would count the same energy twice.</p>",
   "other": {
    "A": "<p>Energy can be converted among chemical, electrical, radiant, mechanical, nuclear, and internal categories while total energy is conserved.</p>",
    "B": "<p>Restricting the ledger to mechanical terms is precisely why friction, batteries, light, and nuclear reactions can appear to have missing energy.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 15,
-  "why": "<p><i>Δ m=E/c<sup>2</sup>=(9.0×10<sup>13</sup>)/(9.0×10<sup>16</sup>)=1.0×10<sup>−3</sup> kg</i>.</p><p><b>Diagnostic note.</b> One gram corresponds to roughly <i>9×10<sup>13</sup> J</i>, so the result is reasonable. The mass decrease is an energy-accounting change, not matter vanishing outside the total ledger.</p>",
+  "why": "<p>Compare the system in its rest frame before and after emission. With zero total momentum carried away, there is no recoil energy to subtract. Write the positive mass decrease as <span class=\"fl-inline\">M_i-M_f</span>.</p><span class=\"fl-display\">(M_i-M_f)c^2=E_{\\rm out}</span><span class=\"fl-display\">M_i-M_f=\\frac{9.0\\times10^{13}}{9.0\\times10^{16}}\\,\\mathrm{kg}</span><span class=\"fl-display\">=1.0\\times10^{-3}\\,\\mathrm{kg}.</span><p>That is one gram. Multiplying by <span class=\"fl-inline\">c^2</span> recovers the energy carried away.</p>",
   "other": {
    "A": "<p>A milligram-scale value would correspond to only about <i>9×10<sup>10</sup> J</i>, one thousandth of the stated energy.</p>",
    "C": "<p>This treats division by <i>c<sup>2</sup></i> incorrectly and produces an enormous mass inconsistent with the high energy per unit mass in <i>mc<sup>2</sup></i>.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-41": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Entropy increases as the temperature difference relaxes. The same total energy remains, but less of it is available to drive an engine or restore organized change without other effects.</p><p><b>Diagnostic note.</b> Energy quantity and energy usefulness are different ideas. The first law constrains the total amount; the second-law direction of irreversible processes constrains what conversions can occur spontaneously.</p>",
+  "why": "<p>Suppose a small amount of energy <span class=\"fl-inline\">\\delta Q&gt;0</span> passes from water at temperature <span class=\"fl-inline\">T_h</span> to a cooler room at <span class=\"fl-inline\">T_c</span>, using absolute temperatures. The energy changes sum to zero. At this instant the entropy change of the pair is</p><span class=\"fl-display\">dS_{\\rm total}=\\delta Q\\left(\\frac1{T_c}-\\frac1{T_h}\\right)&gt;0.</span><p>The temperature difference shrinks. Once the two temperatures agree, an engine running between them has no temperature difference available to produce work.</p>",
   "other": {
    "A": "<p>The energy remains in the room-water system, mainly as a more uniform distribution of internal energy. Conservation still holds.</p>",
    "B": "<p>Internal energy is an essential part of total energy and accounts for microscopic molecular motion and interactions.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Friction disperses coherent sliding energy among enormous numbers of microscopic degrees of freedom. Their spontaneous coordination back into block motion is macroscopically overwhelmingly unlikely.</p><p><b>Diagnostic note.</b> Irreversibility does not mean microscopic laws consume energy. It describes the practical direction in which energy spreads and entropy rises, reducing recoverable organized work.</p>",
+  "why": "<p>During sliding, organized motion excites vibrations and other microscopic motions in the surfaces. Reversing the visible motion of the block would leave those microscopic motions uncoordinated. Restoring the original state would require coordinating them as well. This makes friction macroscopically irreversible even while the combined system conserves energy.</p>",
   "other": {
    "A": "<p>In the idealized no-resistance model, reversing all velocities retraces the pendulum motion and restores the earlier state.</p>",
    "B": "<p>A perfectly elastic ideal collision is compatible with time-reversed motion under the same microscopic equations.</p>",
