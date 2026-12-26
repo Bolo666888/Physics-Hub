@@ -75,12 +75,12 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>How many joules are in <i>1.0 kWh</i>?</p>",
+   "prompt": "<p>How much energy, in joules, does a device operating at <span class=\"fl-inline\">1.0\\,\\mathrm{kW}</span> consume in one hour?</p>",
    "choices": [
-    "<i>3.6×10<sup>6</sup> J</i>",
-    "<i>3.6×10<sup>3</sup> J</i>",
-    "<i>1000 J</i>",
-    "<i>3600 J</i>"
+    "<span class=\"fl-inline\">3.6\\times10^6\\,\\mathrm J</span>",
+    "<span class=\"fl-inline\">3.6\\times10^3\\,\\mathrm J</span>",
+    "<span class=\"fl-inline\">1.0\\times10^3\\,\\mathrm J</span>",
+    "<span class=\"fl-inline\">6.0\\times10^4\\,\\mathrm J</span>"
    ],
    "section": "1"
   },

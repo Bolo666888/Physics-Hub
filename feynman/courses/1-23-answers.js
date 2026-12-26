@@ -322,11 +322,11 @@ Feynman.add('1-23', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The two reactances cancel, leaving the real series resistance.</p><p>Source and current are in phase at this point.</p>",
+  "why": "<p>For the series combination add the three complex impedances. The inductor and capacitor have opposite imaginary parts at resonance.</p><span class=\"fl-display\">Z=R+i\\left(\\omega L-\\frac1{\\omega C}\\right).</span><p>Since <span class=\"fl-inline\">\\omega_0^2LC=1</span>, the bracket vanishes at <span class=\"fl-inline\">\\omega_0</span>. The remaining real impedance puts voltage and current in phase.</p>",
   "other": {
-   "B": "<p>Inductor impedance is canceled by capacitor impedance in the sum.</p>",
-   "C": "<p>Capacitor impedance is likewise not the total.</p>",
-   "D": "<p>Nonzero resistance prevents zero total impedance and infinite current.</p>"
+   "B": "<p>The inductor alone has this impedance. Its positive imaginary part cancels the capacitor contribution in the series sum.</p>",
+   "C": "<p>The negative imaginary impedance belongs to the capacitor alone. At resonance the inductor contributes its opposite.</p>",
+   "D": "<p>Only the sum of the two reactances vanishes. A steady current still dissipates power in the resistor.</p>"
   }
  },
  "MCQ-34": {
@@ -352,11 +352,11 @@ Feynman.add('1-23', 'answers', {
  "MCQ-36": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Center frequency divided by <i>R/L</i> gives <i>ω<sub>0</sub>L/R</i>.</p><p>The equivalent expression <i>1/(ω<sub>0</sub>RC)</i> follows from the resonance condition.</p>",
+  "why": "<p>The power response peaks at <span class=\"fl-inline\">\\omega_0=1/\\sqrt{LC}</span> and its full width at half maximum is <span class=\"fl-inline\">\\Delta\\omega=R/L</span>. Their ratio gives</p><span class=\"fl-display\">Q=\\frac{\\omega_0}{\\Delta\\omega}=\\frac{\\omega_0 L}{R}</span><span class=\"fl-display\">=\\frac{1}{\\omega_0RC}.</span><p>The last equality follows from <span class=\"fl-inline\">\\omega_0^2LC=1</span>. Increasing <span class=\"fl-inline\">R</span> broadens the peak and lowers this dimensionless ratio.</p>",
   "other": {
-   "B": "<p>It is the reciprocal quality factor.</p>",
-   "C": "<p>Using <i>ω<sub>0</sub><sup>2</sup>LC=1</i>, this also reduces to the reciprocal of the correct form.</p>",
-   "D": "<p>It has the wrong resistance dependence.</p>"
+   "B": "<p>Dividing the bandwidth by the center frequency gives the reciprocal of the quality factor.</p>",
+   "C": "<p>At resonance <span class=\"fl-inline\">1/(\\omega_0 C)=\\omega_0 L</span>. The extra two would halve the correct ratio, as if the full power bandwidth were counted twice.</p>",
+   "D": "<p>The resonance condition gives <span class=\"fl-inline\">L/(R^2C)=(\\omega_0L/R)^2</span>. This squares the frequency ratio and predicts a fourfold reduction on doubling <span class=\"fl-inline\">R</span>.</p>"
   }
  },
  "MCQ-37": {

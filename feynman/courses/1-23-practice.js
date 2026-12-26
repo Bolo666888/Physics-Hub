@@ -387,12 +387,12 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-33",
    "page": 11,
-   "prompt": "<p>At series resonance, the source sees an impedance equal to</p>",
+   "prompt": "<p>A resistor <span class=\"fl-inline\">R&gt;0</span>, an inductor <span class=\"fl-inline\">L</span> and a capacitor <span class=\"fl-inline\">C</span> are in series. With the <span class=\"fl-inline\">e^{i\\omega t}</span> convention, which impedance does the source see at resonance?</p>",
    "choices": [
-    "<i>R</i>.",
-    "<i>iω<sub>0</sub>L</i>.",
-    "<i>1/(iω<sub>0</sub>C)</i>.",
-    "zero even when <i>R&gt;0</i>."
+    "<span class=\"fl-inline\">R</span>",
+    "<span class=\"fl-inline\">i\\omega_0 L</span>",
+    "<span class=\"fl-inline\">1/(i\\omega_0 C)</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "3"
   },
@@ -423,12 +423,12 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>Which formula is equivalent to the series-circuit quality factor?</p>",
+   "prompt": "<p>For an ideal series RLC circuit with positive component values, let <span class=\"fl-inline\">\\omega_0</span> be the angular frequency of the current maximum at fixed applied voltage. Which formula gives the quality factor for arbitrary <span class=\"fl-inline\">R,L,C</span>?</p>",
    "choices": [
-    "<i>Q=ω<sub>0</sub>L/R</i>.",
-    "<i>Q=R/(ω<sub>0</sub>L)</i>.",
-    "<i>Q=ω<sub>0</sub>RC</i>.",
-    "<i>Q=Rω<sub>0</sub>C</i>."
+    "<span class=\"fl-inline\">Q=\\omega_0 L/R</span>",
+    "<span class=\"fl-inline\">Q=R/(\\omega_0 L)</span>",
+    "<span class=\"fl-inline\">Q=1/(2\\omega_0RC)</span>",
+    "<span class=\"fl-inline\">Q=L/(R^2C)</span>"
    ],
    "section": "3"
   },

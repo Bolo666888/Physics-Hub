@@ -62,11 +62,11 @@ Feynman.add('1-13', 'answers', {
  "MCQ-07": {
   "answer": "A",
   "page": 4,
-  "why": "<p><i>(1000 J/s)(3600 s)=3.6×10<sup>6</sup> J</i>.</p><p><b>Diagnostic idea:</b> A kilowatt-hour is energy because power multiplied by time is energy.</p>",
+  "why": "<p>A kilowatt-hour is the energy delivered by a constant power of one kilowatt over one hour. Convert power and duration separately before multiplying.</p><span class=\"fl-display\">1\\,\\mathrm{kW}=10^3\\,\\mathrm{J/s}</span><span class=\"fl-display\">1\\,\\mathrm h=60(60\\,\\mathrm s)=3600\\,\\mathrm s</span><span class=\"fl-display\">E=Pt=3.6\\times10^6\\,\\mathrm J.</span>",
   "other": {
-   "B": "<p>This includes the seconds per hour but omits the kilo factor.</p>",
-   "C": "<p>This treats one kilowatt-hour as one second at one kilowatt.</p>",
-   "D": "<p>This uses one watt for an hour, not one kilowatt.</p>"
+   "B": "<p>At one joule per second an hour gives <span class=\"fl-inline\">3600\\,\\mathrm J</span>. The kilowatt rating supplies a thousand joules each second.</p>",
+   "C": "<p>One kilowatt delivers this amount in a single second. The specified run lasts <span class=\"fl-inline\">3600</span> seconds.</p>",
+   "D": "<p>Multiplying the power by <span class=\"fl-inline\">60\\,\\mathrm s</span> gives the energy consumed in one minute. An hour contains sixty such intervals.</p>"
   }
  },
  "MCQ-08": {
