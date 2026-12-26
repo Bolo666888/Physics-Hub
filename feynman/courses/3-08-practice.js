@@ -303,48 +303,48 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>If <span class=\"fl-inline\">\\langle\\phi|\\psi\\rangle</span> is the initial overlap, what is the amplitude when the preparation and tested outcome are exchanged?</p>",
+   "prompt": "<p>For a particular preparation and test, <span class=\"fl-inline\">\\langle\\phi\\vert\\psi\\rangle=(1+i)/2</span>. What amplitude results if preparation and test are exchanged?</p>",
    "choices": [
-    "It is always the unchanged original amplitude.",
-    "<span class=\"fl-inline\">\\langle\\psi|\\phi\\rangle=\\langle\\phi|\\psi\\rangle^*</span>",
-    "The negative of the amplitude for every pair of states.",
-    "A real number independent of the states."
+    "<span class=\"fl-inline\">(1+i)/2</span>",
+    "<span class=\"fl-inline\">(1-i)/2</span>",
+    "<span class=\"fl-inline\">(-1-i)/2</span>",
+    "<span class=\"fl-inline\">1/2</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A normalized ket is multiplied by <span class=\"fl-inline\">e^{i\\alpha}</span> with real <span class=\"fl-inline\">\\alpha</span>. What happens to its norm?</p>",
+   "prompt": "<p>A normalized ket is multiplied by <span class=\"fl-inline\">e^{i\\alpha}</span> with real <span class=\"fl-inline\">\\alpha</span>. Which expression gives the new squared norm for every <span class=\"fl-inline\">\\alpha</span>?</p>",
    "choices": [
-    "It remains one.",
-    "It doubles.",
-    "It acquires the phase <span class=\"fl-inline\">e^{i\\alpha}</span>.",
-    "It becomes zero."
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">\\cos^2\\alpha</span>",
+    "<span class=\"fl-inline\">e^{i\\alpha}</span>",
+    "<span class=\"fl-inline\">e^{2i\\alpha}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>When the complete projector sum <span class=\"fl-inline\">\\sum_i|i\\rangle\\langle i|</span> acts on <span class=\"fl-inline\">|\\psi\\rangle</span>, which reconstruction results?</p>",
+   "prompt": "<p>A ket has components <span class=\"fl-inline\">(1,i)/\\sqrt2</span> in a complete orthonormal basis. What are the components after applying <span class=\"fl-inline\">\\sum_j\\lvert j\\rangle\\langle j\\rvert</span>?</p>",
    "choices": [
-    "Only the largest basis component survives.",
-    "The ket becomes the identity operator.",
-    "Every component is replaced by its absolute square.",
-    "<span class=\"fl-inline\">|\\psi\\rangle=\\sum_i|i\\rangle\\langle i|\\psi\\rangle</span>"
+    "<span class=\"fl-inline\">(1,0)</span>",
+    "<span class=\"fl-inline\">(1,-i)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(1/2,1/2)</span>",
+    "<span class=\"fl-inline\">(1,i)/\\sqrt2</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>A state and a fixed physical measurement are rewritten in another orthonormal basis. What happens to the components and probabilities?</p>",
+   "prompt": "<p>A state and a fixed detector are both rewritten in a new orthonormal basis. What happens to the coordinate columns and their overlap?</p>",
    "choices": [
-    "Components can change while the probabilities for the specified measurement stay invariant.",
-    "The components must be numerically identical.",
-    "It becomes a basis-independent list of probabilities.",
-    "It loses normalization."
+    "The columns can change while the overlap stays fixed.",
+    "Both columns must have the same numerical entries as before.",
+    "Only the squared modulus of the overlap is preserved.",
+    "The overlap changes to its complex conjugate."
    ],
    "section": "2"
   },
@@ -363,24 +363,24 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Adopt the passive coordinate convention <i>C'=S</i><sup>†</sup> <i>C</i>, where the columns of unitary <i>S</i> are the new orthonormal basis kets written in the old basis. Which operator transformation keeps <i>C'</i><sup>†</sup> <i>A'C'=C</i><sup>†</sup> <i>AC</i>?</p>",
+   "prompt": "<p>The columns of unitary <span class=\"fl-inline\">S</span> are the new basis vectors in old coordinates. With <span class=\"fl-inline\">C'=S^\\dagger C</span>, which operator matrix preserves <span class=\"fl-inline\">C'^\\dagger A'C'=C^\\dagger AC</span> for all <span class=\"fl-inline\">C</span>?</p>",
    "choices": [
-    "<i>A'=SAS</i><sup>†</sup> while the state uses the same stated convention.",
-    "<i>A'=A+S</i>.",
-    "<i>A'=S</i><sup>†</sup> <i>A S</i>, for the stated coordinate convention.",
-    "<i>A'=|S|<sup>2</sup>A</i>."
+    "<span class=\"fl-inline\">A'=SAS^\\dagger</span>",
+    "<span class=\"fl-inline\">A'=S^\\dagger A</span>",
+    "<span class=\"fl-inline\">A'=S^\\dagger A S</span>",
+    "<span class=\"fl-inline\">A'=S^{\\mathsf T}AS</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>A normalized pure state of two subsystems has joint coefficients <span class=\"fl-inline\">C_{ij}</span> that cannot be written as <span class=\"fl-inline\">a_i b_j</span> in a product basis. How is it classified?</p>",
+   "prompt": "<p>The only nonzero joint amplitudes of a two-qubit pure state are <span class=\"fl-inline\">C_{00}=C_{11}=1/\\sqrt2</span>. How is this state classified?</p>",
    "choices": [
-    "A classical mixture.",
-    "A separable product state.",
-    "Entangled.",
-    "A state with zero norm."
+    "An equal classical mixture of the two configurations.",
+    "A product of two equal superpositions.",
+    "An entangled pure state.",
+    "A product state in suitably rotated local bases."
    ],
    "section": "3"
   },

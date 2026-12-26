@@ -254,9 +254,9 @@ Feynman.add('3-08', 'answers', {
   "page": 11,
   "why": "<p>Swapping the two states conjugates the overlap. If the original value is <span class=\"fl-inline\">(1+i)/2</span>, the new one is <span class=\"fl-inline\">(1-i)/2</span>. Both absolute squares are <span class=\"fl-inline\">1/2</span>, but the amplitudes have different phases.</p>",
   "other": {
-   "A": "<p>Reversal conjugates an ordered complex overlap.</p>",
-   "C": "<p>No universal minus sign follows.</p>",
-   "D": "<p>Complex phase depends on the states.</p>"
+   "A": "<p>Exchanging the states leaves the probability fixed. The imaginary part of the amplitude changes sign.</p>",
+   "C": "<p>A minus sign would reverse both parts. Conjugation leaves the real part <span class=\"fl-inline\">1/2</span> unchanged.</p>",
+   "D": "<p>This is the squared modulus of either amplitude. It contains no information about the direction of the phase.</p>"
   }
  },
  "MCQ-27": {
@@ -264,9 +264,9 @@ Feynman.add('3-08', 'answers', {
   "page": 12,
   "why": "<p>Multiplying the ket by <span class=\"fl-inline\">e^{i\\alpha}</span> changes the bra by <span class=\"fl-inline\">e^{-i\\alpha}</span>. In the resulting overlap,</p><span class=\"fl-display\">\\langle\\psi'|\\psi'\\rangle=e^{-i\\alpha}e^{i\\alpha}\\langle\\psi|\\psi\\rangle=1.</span><p>The state is still normalized for every real <span class=\"fl-inline\">\\alpha</span>.</p>",
   "other": {
-   "B": "<p>A ket phase and bra conjugate phase cancel.</p>",
-   "C": "<p>Norm is phase invariant.</p>",
-   "D": "<p>A nonzero normalized state stays nonzero.</p>"
+   "B": "<p>This counts only the real part of the multiplier. The imaginary part adds <span class=\"fl-inline\">\\sin^2\\alpha</span>.</p>",
+   "C": "<p>The bra changes as well as the ket. Its conjugate phase cancels the phase of the ket.</p>",
+   "D": "<p>This would multiply the bra and ket by the same factor. At <span class=\"fl-inline\">\\alpha=\\pi/2</span> the result would even be negative.</p>"
   }
  },
  "MCQ-28": {
@@ -274,9 +274,9 @@ Feynman.add('3-08', 'answers', {
   "page": 12,
   "why": "<p>Each bra produces the coefficient <span class=\"fl-inline\">\\langle i|\\psi\\rangle</span>, and multiplying by the corresponding ket restores its direction. For example, components <span class=\"fl-inline\">(1,i)/\\sqrt2</span> reconstruct <span class=\"fl-inline\">(|1\\rangle+i|2\\rangle)/\\sqrt2</span>. Replacing them by the probabilities <span class=\"fl-inline\">(1/2,1/2)</span> would lose the relative phase.</p>",
   "other": {
-   "A": "<p>Completeness reconstructs every component.</p>",
-   "B": "<p>The result is a ket, not an operator.</p>",
-   "C": "<p>Components are amplitudes before measurement.</p>"
+   "A": "<p>This keeps only one basis direction. The complete sum also restores the second component.</p>",
+   "B": "<p>Forming <span class=\"fl-inline\">\\langle\\psi\\vert j\\rangle</span> would conjugate each coefficient. The projector uses <span class=\"fl-inline\">\\langle j\\vert\\psi\\rangle</span>.</p>",
+   "C": "<p>These are the two outcome probabilities. Reconstructing the ket also needs their relative phase.</p>"
   }
  },
  "MCQ-29": {
@@ -284,9 +284,9 @@ Feynman.add('3-08', 'answers', {
   "page": 13,
   "why": "<p>Under a passive unitary change the component columns of the state and the detector both transform. If they are <span class=\"fl-inline\">C</span> and <span class=\"fl-inline\">D</span>, respectively, then</p><span class=\"fl-display\">(UD)^\\dagger(UC)=D^\\dagger U^\\dagger U C=D^\\dagger C.</span><p>Hence a change in the coordinate lists need not produce any change in measured probabilities.</p>",
   "other": {
-   "B": "<p>Coordinates change under a basis rotation.</p>",
-   "C": "<p>Components are not intrinsic probabilities.</p>",
-   "D": "<p>Unitary transformations preserve norm.</p>"
+   "B": "<p>A swap of two basis labels exchanges the corresponding rows of both columns without changing the experiment.</p>",
+   "C": "<p>The two factors from a common unitary basis change multiply to the identity. Even the complex phase of the overlap is preserved.</p>",
+   "D": "<p>Conjugation would follow from exchanging the preparation and test. Here their order stays fixed.</p>"
   }
  },
  "MCQ-30": {
@@ -304,9 +304,9 @@ Feynman.add('3-08', 'answers', {
   "page": 13,
   "why": "<p>Substituting <span class=\"fl-inline\">C=SC'</span> in the expectation value gives</p><span class=\"fl-display\">C^\\dagger A C=C'^\\dagger(S^\\dagger A S)C'.</span><p>The expression in parentheses is the matrix in the new basis. Its entries are the old operator evaluated between pairs of new basis vectors.</p>",
   "other": {
-   "A": "<p>This is the opposite coordinate convention.</p>",
-   "B": "<p>Operators do not transform by addition.</p>",
-   "D": "<p>Entrywise magnitude is not a similarity transformation.</p>"
+   "A": "<p>This is the inverse transformation. It would accompany the opposite convention <span class=\"fl-inline\">C'=SC</span>.</p>",
+   "B": "<p>Left multiplication changes the output coordinates alone. The input must first be expressed in the old basis.</p>",
+   "D": "<p>For complex bases the new bras carry conjugated entries. A plain transpose can even change the matrix of the identity.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('3-08', 'answers', {
   "page": 14,
   "why": "<p>For a pure product, <span class=\"fl-inline\">C_{ij}=a_i b_j</span> has rank one. For example, the normalized two-qubit coefficient matrix <span class=\"fl-inline\">\\operatorname{diag}(1,1)/\\sqrt2</span> has rank two, so its state is entangled.</p>",
   "other": {
-   "A": "<p>A classical mixture needs probabilities over preparations. This question specifies a single pure state.</p>",
-   "B": "<p>Nonfactorability rules out a product.</p>",
-   "D": "<p>Normalized entangled states have unit norm.</p>"
+   "A": "<p>A mixture would have no coherence between the configurations. Here the amplitudes can interfere in another measurement basis.</p>",
+   "B": "<p>That product also populates <span class=\"fl-inline\">01</span> and <span class=\"fl-inline\">10</span>, each with probability <span class=\"fl-inline\">1/4</span>.</p>",
+   "D": "<p>Independent basis changes multiply the coefficient matrix on its two sides by invertible matrices. Its rank stays two.</p>"
   }
  },
  "MCQ-33": {
