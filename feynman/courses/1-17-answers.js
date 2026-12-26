@@ -174,59 +174,59 @@ Feynman.add('1-17', 'answers', {
   "page": 7,
   "why": "<p>The clock accumulates proper time along each segment. In the given lab frame, multiply each duration by the corresponding <span class=\"fl-inline\">\\sqrt{1-\\beta^2}</span> and add.</p><span class=\"fl-display\">\\Delta\\tau=[4.00(0.80)+3.00(0.60)]\\,\\mathrm h</span><span class=\"fl-display\">=5.00\\,\\mathrm h.</span><p>Both terms are smaller than their lab durations, so the result is below the laboratory's seven hours.</p>",
   "other": {
-   "A": "<p>Seven hours is laboratory coordinate time.</p>",
-   "B": "<p>This value applies an unsuitable single factor or arithmetic average.</p>",
-   "C": "<p>It misassigns the time-dilation factors to the segment durations.</p>"
+   "A": "<p>This simply adds the laboratory durations. The moving probe records less than the lab time on each segment.</p>",
+   "B": "<p>Multiplying all seven hours by <span class=\"fl-inline\">0.80</span> treats the probe as if it stayed at <span class=\"fl-inline\">0.60c</span>. On the second leg the clock advances only <span class=\"fl-inline\">0.60</span> hour per lab hour.</p>",
+   "C": "<p>Applying the faster leg's factor <span class=\"fl-inline\">0.60</span> throughout gives <span class=\"fl-inline\">4.20\\,\\mathrm h</span>. The first four hours instead need the larger factor <span class=\"fl-inline\">0.80</span>.</p>"
   }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Future-directed null or timelike paths carry signals from <i>O</i> at speeds at or below <i>c</i>.</p><p><b>Diagnostic note.</b> Causal future is invariant under ordinary Lorentz transformations; a coordinate future half-space is not.</p>",
+  "why": "<p>For a future-directed signal there must be positive elapsed time and enough time to cover the spatial separation.</p><span class=\"fl-display\">\\Delta t&gt;0,\\qquad |\\Delta\\mathbf r|\\le c\\Delta t</span><p>Equality gives a null path. Strict inequality permits a timelike path. Both conditions are preserved under ordinary boosts, so the answer does not depend on the observer's inertial frame.</p>",
   "other": {
-   "A": "<p>The cone surface contains null reachability, but massive causal paths fill its interior.</p>",
-   "C": "<p>Some later-coordinate-time events are spacelike and unreachable.</p>",
-   "D": "<p>The spacelike exterior is not causally reachable from <i>O</i> at that event.</p>"
+   "A": "<p>The light-cone surface accounts for signals traveling at <span class=\"fl-inline\">c</span>. A slower signal can also arrive at a later event inside the cone.</p>",
+   "C": "<p>A very distant location one second later may be beyond the reach of any signal leaving <span class=\"fl-inline\">O</span>. A positive time difference alone is insufficient.</p>",
+   "D": "<p>A spacelike event lies outside both causal cones. A signal would have to travel faster than light to get there from <span class=\"fl-inline\">O</span>.</p>"
   }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The causal past consists of events linked to <i>O</i> by future-directed timelike or null paths ending at <i>O</i>.</p><p><b>Diagnostic note.</b> Every event in the causal past can in principle send influence to <i>O</i>; spacelike events cannot yet do so.</p>",
+  "why": "<p>Test a candidate event <span class=\"fl-inline\">P</span> by asking whether a signal from it could arrive at <span class=\"fl-inline\">O</span>. In any one inertial frame the test is</p><span class=\"fl-display\">t_O-t_P\\ge\\frac{|\\mathbf r_O-\\mathbf r_P|}{c}.</span><p>A flash one light-second away and two seconds earlier passes the test. One emitted half a second earlier at the same place does not.</p>",
   "other": {
-   "B": "<p>Optical reception order alone can reflect propagation delays and does not define the full causal region.</p>",
-   "C": "<p>Past events may be spatially separated if a signal can reach <i>O</i>.</p>",
-   "D": "<p>Spatial sign is unrelated to past versus future.</p>"
+   "B": "<p>Signal arrival times include travel delays. An observer close to a distant flash may see it before seeing <span class=\"fl-inline\">O</span> even if no light signal from that flash could reach <span class=\"fl-inline\">O</span> in time.</p>",
+   "C": "<p>A nearby event could have sent a signal from a different location if enough time had passed. The distance may be nonzero.</p>",
+   "D": "<p>The choice of spatial origin is arbitrary. An event with negative <span class=\"fl-inline\">x</span> may occur long after <span class=\"fl-inline\">O</span>.</p>"
   }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Spacelike pairs have a simultaneous frame and frames on opposite sides of it assign opposite time order.</p><p><b>Diagnostic note.</b> Order reversal is harmless for events that cannot be causally connected under the light-speed limit.</p>",
+  "why": "<p>Take <span class=\"fl-inline\">\\Delta x&gt;0</span> along the separation. A boost changes the time difference according to</p><span class=\"fl-display\">\\Delta t'=\\gamma_V(\\Delta t-V\\Delta x/c^2).</span><p>The sign can change if <span class=\"fl-inline\">V_*=c^2\\Delta t/\\Delta x</span> lies strictly between <span class=\"fl-inline\">-c</span> and <span class=\"fl-inline\">c</span>. This is exactly the spacelike condition. For <span class=\"fl-inline\">c\\Delta t=\\Delta x/2</span>, a boost faster than <span class=\"fl-inline\">0.5c</span> toward <span class=\"fl-inline\">+x</span> reverses the order.</p>",
   "other": {
-   "A": "<p>Timelike order is invariant because reversing it would require a superluminal boost.</p>",
-   "C": "<p>Consistent clocks can produce the transformed order.</p>",
-   "D": "<p>Null and timelike separated events may have different positions yet keep order.</p>"
+   "A": "<p>A timelike pair permits a subluminal observer to visit both. All ordinary inertial frames agree on which visit came first.</p>",
+   "C": "<p>Correctly synchronized clocks in different inertial frames can assign different simultaneity slices to distant events.</p>",
+   "D": "<p>A light pulse emitted at one location and received elsewhere provides a counterexample. A boost cannot make reception precede emission.</p>"
   }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 8,
-  "why": "<p>A distant present is a constant-time slice defined by a stated inertial frame and synchronization procedure.</p><p><b>Diagnostic note.</b> Distinguish coordinate assignment from information available at the reception event.</p>",
+  "why": "<p>In a frame with synchronized clocks, “now” at the star selects the stellar event with the same time coordinate as the observer's event. For a star at rest a distance <span class=\"fl-inline\">D</span> away, the light seen at <span class=\"fl-inline\">t_0</span> left at</p><span class=\"fl-display\">t_{\\rm emit}=t_0-D/c.</span><p>A change of inertial frame can change which stellar event is simultaneous with reception. It cannot change which emission event produced the light being received.</p>",
   "other": {
-   "A": "<p>Arriving light reports an earlier emission event, not a distant simultaneous state.</p>",
-   "B": "<p>Relativity provides no universal synchronization shared by moving frames.</p>",
-   "D": "<p>No faster-than-light signal is required to define coordinates, though the assigned state is not observed immediately.</p>"
+   "A": "<p>The light now arriving was emitted in the past. It contains information about the emission event at the star.</p>",
+   "B": "<p>A clock network defines simultaneity in its own frame. A boosted network generally labels a different stellar event as simultaneous with reception.</p>",
+   "D": "<p>One can assign a time coordinate using a synchronized network before any signal carrying news of that event has arrived.</p>"
   }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Since spacelike order can reverse, a reciprocal FTL response rule can return information before the initiating emission in another frame.</p><p><b>Diagnostic note.</b> Uncontrollable correlations do not supply the selectable messages needed to build such a loop.</p>",
+  "why": "<p>Measure distance in light-seconds and time in seconds. Let A and B cross at zero, with B receding at <span class=\"fl-inline\">0.9c</span>. A sends at <span class=\"fl-inline\">t=1</span>. In A's frame the message catches B when</p><span class=\"fl-display\">2(t_B-1)=0.9t_B,\\qquad t_B=\\frac{2}{1.1}.</span><p>B's clock reads <span class=\"fl-inline\">t_B'=t_B/\\gamma</span>. In B's frame A recedes at <span class=\"fl-inline\">0.9c</span> in the negative direction. B sends a reply at <span class=\"fl-inline\">2c</span> toward A. Its travel condition is</p><span class=\"fl-display\">2(t_R'-t_B')=0.9t_R'.</span><p>Convert the reception event on A's worldline back to A's clock, using <span class=\"fl-inline\">\\gamma^{-2}=1-0.9^2</span>.</p><span class=\"fl-display\">t_R=\\frac{t_R'}{\\gamma}=\\frac{4(1-0.9^2)}{1.1^2}\\,\\mathrm s</span><span class=\"fl-display\">\\approx0.628\\,\\mathrm s</span><p>This precedes the original transmission on the same clock. The example requires controllable signals in both frames. Correlations that cannot be used to select a message do not implement this procedure.</p>",
   "other": {
-   "A": "<p>Faster-than-light connections are spacelike, not timelike.</p>",
-   "B": "<p>Photon energy depends on frequency and need not vanish.</p>",
-   "D": "<p>Spacelike order reversal is central to the loop construction.</p>"
+   "A": "<p>A signal traveling at <span class=\"fl-inline\">2c</span> connects spacelike events. The signed interval stays spacelike for every boost.</p>",
+   "B": "<p>Ordinary photon frequency shifts remain finite under subluminal boosts. The issue is the ordering of the proposed signals.</p>",
+   "D": "<p>The spacelike interval is precisely what makes reversal of coordinate order possible. The assumed signaling rule would turn this into a potential causal loop.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('1-17', 'answers', {
   "page": 9,
   "why": "<p>The earliest causal arrival is on the light cone. Divide the distance by the vacuum light speed and convert the travel time into minutes.</p><span class=\"fl-display\">\\Delta t_{\\rm min}=\\frac{9.00\\times10^{11}\\,\\mathrm m}{3.00\\times10^8\\,\\mathrm{m/s}}</span><span class=\"fl-display\">=3000\\,\\mathrm s=50.0\\,\\mathrm{min}.</span><p>An earlier report could use prior information but could not carry news sent from this event.</p>",
   "other": {
-   "A": "<p>This is smaller by a factor of one thousand.</p>",
-   "B": "<p>Three hundred seconds covers only <i>9.00×10<sup>10</sup> m</i>.</p>",
-   "C": "<p>Thirty minutes is <i>1800 s</i>, too short.</p>"
+   "A": "<p>Light covers about <span class=\"fl-inline\">9.00\\times10^8\\,\\mathrm m</span> in three seconds. That is one thousandth of the specified separation.</p>",
+   "B": "<p>A travel time of <span class=\"fl-inline\">300\\,\\mathrm s</span> covers <span class=\"fl-inline\">9.00\\times10^{10}\\,\\mathrm m</span> at light speed. The stated distance is ten times as far.</p>",
+   "C": "<p>In <span class=\"fl-inline\">30.0\\,\\mathrm{min}=1800\\,\\mathrm s</span>, light travels about <span class=\"fl-inline\">5.40\\times10^{11}\\,\\mathrm m</span>, short of the receiver.</p>"
   }
  },
  "MCQ-25": {

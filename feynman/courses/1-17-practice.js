@@ -207,7 +207,7 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>A probe travels <i>4.00 h</i> at <i>0.60c</i> and then <i>3.00 h</i> at <i>0.80c</i> in one laboratory. What proper time does it record?</p>",
+   "prompt": "<p>A laboratory measures a probe traveling for <span class=\"fl-inline\">4.00\\,\\mathrm h</span> at <span class=\"fl-inline\">0.60c</span> and then <span class=\"fl-inline\">3.00\\,\\mathrm h</span> at <span class=\"fl-inline\">0.80c</span>. Neglect the duration of the speed change. What proper time does the probe record?</p>",
    "choices": [
     "<i>7.00 h</i>",
     "<i>5.60 h</i>",
@@ -219,10 +219,10 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Which events lie in event <i>O</i>'s causal future?</p>",
+   "prompt": "<p>Which distinct events are in the causal future of an event <span class=\"fl-inline\">O</span> in flat spacetime?</p>",
    "choices": [
     "Only events on the future light-cone surface",
-    "Future-directed timelike and null separated events",
+    "Future-directed timelike or null events relative to <span class=\"fl-inline\">O</span>.",
     "Every event assigned a later coordinate time in one frame",
     "All spacelike events outside the past cone"
    ],
@@ -231,10 +231,10 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>What defines the causal past of <i>O</i>?</p>",
+   "prompt": "<p>Which earlier events can be in the causal past of <span class=\"fl-inline\">O</span>?</p>",
    "choices": [
     "Events that can influence <i>O</i> by a future-directed signal at or below <i>c</i>",
-    "Events that one observer happens to see before <i>O</i>",
+    "Every event from which one observer receives light before seeing <span class=\"fl-inline\">O</span>.",
     "Only events at the same spatial coordinate",
     "All events with negative <i>x</i>"
    ],
@@ -255,7 +255,7 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>What is physically required to define \"the state of a distant star right now\"?</p>",
+   "prompt": "<p>To assign a coordinate meaning to “what is happening at a distant star right now,” what must an observer specify?</p>",
    "choices": [
     "Only the light arriving at the observer now",
     "A universal clock shared by all frames",
@@ -267,11 +267,11 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Why would controllable faster-than-light signaling threaten causality when combined with Lorentz symmetry?</p>",
+   "prompt": "<p>Suppose any inertial sender could transmit a controllable message at <span class=\"fl-inline\">2c</span> in either direction in the sender's own frame. What problem could arise if a relatively moving receiver could answer immediately under the same rule?</p>",
    "choices": [
     "It would make all intervals timelike.",
     "It would reduce photon energy to zero.",
-    "Reciprocal superluminal signals could form a loop returning before the original emission.",
+    "A reply could arrive on the original sender's clock before that sender issued the message.",
     "It would prevent spacelike order reversal."
    ],
    "section": "3"
