@@ -446,6 +446,17 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Keep the inversion image <span class=\"fl-inline\">q'=-qR/a</span>. Add a second image of charge <span class=\"fl-inline\">-q'</span> at the center. It adds the same potential at every surface point, preserving the equipotential condition while allowing the surface voltage to float. The two images have zero net charge, so a surface just outside the sphere measures zero enclosed charge.</p>"
+   },
+   {
+    "heading": "Worked Example · Attraction to an uncharged sphere",
+    "kind": "example",
+    "body": "<p>An isolated, neutral conducting sphere of radius <span class=\"fl-inline\">R</span> has a point charge <span class=\"fl-inline\">q</span> at distance <span class=\"fl-inline\">a&gt;R</span> from its center. Find the radial force on the charge, taking outward as positive. How fast does it decrease for large <span class=\"fl-inline\">a</span>?</p><p><b>Solution.</b> The inversion image <span class=\"fl-inline\">-qR/a</span> at distance <span class=\"fl-inline\">b=R^2/a</span> cancels the boundary potential of the external charge. To preserve neutrality add <span class=\"fl-inline\">+qR/a</span> at the center. This shifts the sphere to a uniform potential <span class=\"fl-inline\">kq/a</span>, with <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>. The two image forces have opposite signs but unequal distances.</p><span class=\"fl-display\">F_r=\\frac{kq^2R}{a}\\left[\\frac1{a^2}-\\frac1{(a-R^2/a)^2}\\right]</span><span class=\"fl-display\">=\\frac{kq^2R}{a^3}\\left[1-\\left(1-\\frac{R^2}{a^2}\\right)^{-2}\\right]</span><p>The nearer, opposite charge always wins. For <span class=\"fl-inline\">a\\gg R</span> expand <span class=\"fl-inline\">(1-u)^{-2}=1+2u+\\cdots</span> to obtain <span class=\"fl-inline\">F_r\\simeq-2kq^2R^3/a^5</span>. Neutrality removes the leading attraction that the grounded sphere would exert.</p>"
+   },
+   {
+    "heading": "Self-check · Switch to ground",
+    "kind": "check",
+    "body": "<p>With the real charge at <span class=\"fl-inline\">a=2R</span>, what fraction of the grounded sphere’s attraction remains if the sphere is instead isolated and neutral?</p>",
+    "answer": "<p>The inversion image lies at <span class=\"fl-inline\">R/2</span>, so its distance from the probe is <span class=\"fl-inline\">3R/2</span>. The neutral sphere also needs the repulsive central image at distance <span class=\"fl-inline\">2R</span>. Its charge has the same magnitude.</p><span class=\"fl-display\">\\frac{|F_{\\rm neutral}|}{|F_{\\rm grounded}|}=1-\\left(\\frac{3R/2}{2R}\\right)^2=\\frac7{16}</span><p>The grounded sphere can take on net charge. Isolation cancels some of the attraction while keeping the surface equipotential.</p>"
    }
   ]
  },
@@ -465,7 +476,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For conductors carrying <i>± Q</i>,</p><span class=\"fl-display\">C=\\frac Q{\\Delta V},\\quad  C_{\\mathrm{pp}}\\approx \\frac{\\epsilon_0 A}d,\\quad  U=\\frac{Q^2}{2C}=\\frac12 C(\\Delta V)^2=\\frac12 Q\\Delta V</span><p>Between ideal plates, <i>E≈Δ V/d</i>.</p><p>Opposite large sheets give <i>E=σ/ε<sub>0</sub>=Q/(ε<sub>0</sub>A)</i>. Multiplying by <i>d</i> gives <i>Δ V=Qd/(ε<sub>0</sub>A)</i>, hence <i>C=ε<sub>0</sub>A/d</i>. Energy gains a factor one-half because assembly voltage rises linearly from zero to its final value.</p>",
+    "body": "<p>Consider two conductors bearing opposite charges of magnitude <span class=\"fl-inline\">Q</span>. Write <span class=\"fl-inline\">\\Delta V</span> for the positive potential difference. In a linear medium each additional increment of charge raises the voltage in proportion to that increment. For parallel plates in vacuum with negligible fringing, the fields of the two sheets add in the gap.</p><span class=\"fl-display\">E=\\frac{Q}{\\epsilon_0 A},\\qquad \\Delta V\\simeq Ed</span><p>Integrating the voltage <span class=\"fl-inline\">q/C</span> from zero to the final charge <span class=\"fl-inline\">Q</span> gives the stored energy <span class=\"fl-inline\">U</span>. In particular,</p><span class=\"fl-display\">C=\\frac Q{\\Delta V},\\quad  C_{\\mathrm{pp}}\\approx \\frac{\\epsilon_0 A}d,\\quad  U=\\frac{Q^2}{2C}=\\frac12 C(\\Delta V)^2=\\frac12 Q\\Delta V</span><p>The factor of one-half reflects the average voltage during charging. Connecting or disconnecting a source before changing the gap determines whether <span class=\"fl-inline\">\\Delta V</span> or <span class=\"fl-inline\">Q</span> remains fixed.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -489,6 +500,12 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The charge is fixed and the plate area stays the same, so <span class=\"fl-inline\">E=Q/(\\epsilon_0A)</span> remains constant. Doubling the gap doubles <span class=\"fl-inline\">V=Ed</span>. Since <span class=\"fl-inline\">U=QV/2</span>, the energy also doubles. The extra energy is exactly the mechanical work done against attraction when no electrical energy crosses to a source.</p>"
+   },
+   {
+    "heading": "Self-check · Insert a floating metal slab",
+    "kind": "check",
+    "body": "<p>Place an uncharged conducting slab of thickness <span class=\"fl-inline\">d/3</span> parallel to the plates of a vacuum capacitor of gap <span class=\"fl-inline\">d</span>, leaving a gap on both sides. With fixed plate charge and negligible fringing, how does <span class=\"fl-inline\">C</span> change? Must the slab be centered?</p>",
+    "answer": "<p>Equal and opposite induced charges on the slab keep the field inside the metal zero. Both remaining gaps have the same field magnitude <span class=\"fl-inline\">Q/(\\epsilon_0A)</span> and their widths sum to <span class=\"fl-inline\">2d/3</span>. Thus</p><span class=\"fl-display\">\\Delta V'=\\frac{2Qd}{3\\epsilon_0 A},\\qquad C'=\\frac{3\\epsilon_0 A}{2d}=\\tfrac32 C.</span><p>The position of the slab determines how the voltage divides between the gaps. The total voltage is independent of that division as long as both gaps remain open.</p>"
    }
   ]
  },
