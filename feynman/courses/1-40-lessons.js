@@ -25,7 +25,7 @@ Feynman.add('1-40', 'lessons', [
     "body": "<p>Why does a heavier species have a smaller equilibrium scale height?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p>One scale height is the distance over which the gravitational energy increase equals <span class=\"fl-inline\">kT</span>. A heavier molecule gains more energy per meter. Doubling its mass at fixed <span class=\"fl-inline\">T</span> and <span class=\"fl-inline\">g</span> halves <span class=\"fl-inline\">H=kT/(mg)</span> and makes the density drop faster with altitude.</p>"
+    "answer": "<p>One scale height raises a molecule's gravitational potential energy by <span class=\"fl-inline\">kT</span>. For an isothermal atmosphere with constant <span class=\"fl-inline\">g</span>,</p><span class=\"fl-display\">mgH=kT\\quad\\Longrightarrow\\quad H=\\frac{kT}{mg}.</span><p>Doubling the mass halves the scale height. At the original height <span class=\"fl-inline\">H</span> the heavier species has already passed through two of its own scale heights. Its number density is <span class=\"fl-inline\">e^{-2}</span> times its ground value, compared with <span class=\"fl-inline\">e^{-1}</span> for the lighter species.</p>"
    }
   ]
  },
@@ -170,7 +170,7 @@ Feynman.add('1-40', 'lessons', [
     "body": "<p>How does quantization repair classical equipartition?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p>For a quantum oscillator a thermal fluctuation has to supply a whole level spacing <span class=\"fl-inline\">\\hbar\\omega</span> to excite the ground state. If <span class=\"fl-inline\">\\hbar\\omega\\gg kT</span>, the excited populations are tiny and the heat capacity is small. When many nearly adjacent levels are occupied, their mean thermal energy approaches the classical prediction.</p>"
+    "answer": "<p>A quantum oscillator needs a whole energy spacing <span class=\"fl-inline\">\\hbar\\omega</span> to leave the ground state. For <span class=\"fl-inline\">x=\\hbar\\omega/(kT)</span> the ratio of neighboring thermal populations is <span class=\"fl-inline\">e^{-x}</span>. Summing the geometric distribution gives the energy above the ground state,</p><span class=\"fl-display\">\\langle E_{\\rm th}\\rangle=\\frac{\\hbar\\omega}{e^x-1}.</span><p>When <span class=\"fl-inline\">x\\gg1</span>, the exponential suppresses excitations and the heat capacity is small. When <span class=\"fl-inline\">x\\ll1</span>, using <span class=\"fl-inline\">e^x-1\\simeq x</span> gives <span class=\"fl-inline\">\\langle E_{\\rm th}\\rangle\\simeq kT</span>. This recovers classical equipartition for the two quadratic terms of one oscillator.</p>"
    }
   ]
  },

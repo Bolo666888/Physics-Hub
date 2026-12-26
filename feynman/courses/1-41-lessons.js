@@ -87,7 +87,7 @@ Feynman.add('1-41', 'lessons', [
     "body": "<p>Why does changing the electron's charge not cure the ultraviolet catastrophe?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p>A weaker charge gives a smaller <span class=\"fl-inline\">r_0</span> and a smaller radiative damping rate <span class=\"fl-inline\">\\gamma</span>. The line area scales as <span class=\"fl-inline\">r_0^2/\\gamma</span>, so both emitted power and integrated response fall in the same proportion. Their ratio still grows as <span class=\"fl-inline\">\\omega_0^2 kT</span>. Reducing coupling changes the equilibration time without curing the divergence.</p>"
+    "answer": "<p>At fixed mass and resonance frequency, the classical radius <span class=\"fl-inline\">r_0</span> and the radiative damping rate <span class=\"fl-inline\">\\gamma</span> both scale as <span class=\"fl-inline\">q^2</span>. The emitted power and the integrated resonance area therefore scale together,</p><span class=\"fl-display\">P_{\\rm emit}\\propto\\gamma\\propto q^2,\\qquad \\mathcal A\\propto\\frac{r_0^2}{\\gamma}\\propto q^2.</span><p>Halving a nonzero charge divides both by four. Their ratio, which determines the equilibrium intensity in this model, still grows as <span class=\"fl-inline\">\\omega_0^2 kT</span>. Weaker coupling slows equilibration and leaves the high-frequency divergence intact.</p>"
    },
    {
     "body": "<p>A blackbody is an ideal absorber and equilibrium emitter. Its spectrum depends on temperature, not on the visible color of a painted surface. A cavity with a small hole approximates a blackbody because incoming radiation is unlikely to escape without many absorptions, and radiation leaving the hole samples the cavity field.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-41', 'lessons', [
     "heading": "Self-check · Heating the cavity",
     "kind": "check",
     "body": "<p>Double the absolute temperature of a large cavity. For the Planck spectrum per angular frequency, by what factors do the peak frequency, peak intensity and integrated intensity change?</p>",
-    "answer": "<p>The horizontal scale doubles because the peak is at a fixed <span class=\"fl-inline\">\\hbar\\omega/(kT)</span>. At corresponding frequencies the intensity scales as <span class=\"fl-inline\">T^3</span>, so the peak height grows by eight. The extra factor of two from the frequency interval raises the integrated intensity by sixteen.</p>"
+    "answer": "<p>At the peak the dimensionless argument <span class=\"fl-inline\">\\hbar\\omega/(kT)</span> is fixed, so doubling <span class=\"fl-inline\">T</span> doubles <span class=\"fl-inline\">\\omega_{\\rm peak}</span>. At corresponding frequencies the Planck denominator is unchanged. The cubic numerator gives</p><span class=\"fl-display\">I_{2T}(2\\omega)=2^3 I_T(\\omega).</span><p>The peak height increases eightfold. The frequency element also scales, <span class=\"fl-inline\">d(2\\omega)=2\\,d\\omega</span>, so the area under the curve grows by <span class=\"fl-inline\">8\\times2=16</span>.</p>"
    }
   ]
  },
