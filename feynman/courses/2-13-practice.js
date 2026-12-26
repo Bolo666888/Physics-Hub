@@ -618,21 +618,21 @@ Feynman.add('2-13', 'practice', {
    "id": "FRQ-03",
    "page": 17,
    "title": "Current density from carriers",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>j</i></b> <i>=ρ</i> <b><i>v</i></b> by considering charge swept through an oriented area.</p><p><b>(b) (3 points)</b> Extend the formula to several carrier species and explain conventional-current direction for electrons.</p><p><b>(c) (3 points)</b> Calculate current through a cross-section when current density is uniform but tilted relative to its normal.</p><p><b>(d) (3 points)</b> Explain why large thermal speeds need not imply a large net current.</p>",
+   "prompt": "<p>Carriers of signed charge density <span class=\"fl-inline\">\\rho</span> have mean velocity <span class=\"fl-inline\">\\mathbf v</span>. An oriented surface has area <span class=\"fl-inline\">A</span> and unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>.</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">\\mathbf j=\\rho\\mathbf v</span> by considering charge swept through a small oriented area.</p><p><b>(b) (3 points)</b> Extend the formula to several carrier species and explain the conventional-current direction for electrons.</p><p><b>(c) (3 points)</b> Calculate the current for uniform current density of magnitude <span class=\"fl-inline\">j</span> at <span class=\"fl-inline\">60^\\circ</span> to the normal. Check reversal of the normal and tangential flow.</p><p><b>(d) (3 points)</b> Explain why large thermal speeds need not imply a large net current.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Continuity from global to local",
-   "prompt": "<p><b>(a) (3 points)</b> Write an inventory equation for charge inside an arbitrary closed surface.</p><p><b>(b) (3 points)</b> Use the divergence theorem to obtain the differential continuity equation.</p><p><b>(c) (3 points)</b> Apply the result to a steady junction with three branches.</p><p><b>(d) (3 points)</b> Explain why a charging capacitor is not a complete magnetostatic circuit model.</p>",
+   "prompt": "<p><b>(a) (3 points)</b> Write an inventory equation for charge inside an arbitrary closed surface.</p><p><b>(b) (3 points)</b> Use the divergence theorem to obtain the differential continuity equation.</p><p><b>(c) (3 points)</b> At a steady junction <span class=\"fl-inline\">5\\,\\mathrm A</span> enters one branch and <span class=\"fl-inline\">2\\,\\mathrm A</span> leaves through another. Find the magnitude and direction of current in the third branch.</p><p><b>(d) (3 points)</b> Explain why a charging capacitor is not a complete magnetostatic circuit model.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Force density to wire force",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>f</i></b> <i>=</i> <b><i>j</i></b> <i>×</i> <b><i>B</i></b> from carrier forces.</p><p><b>(b) (3 points)</b> Reduce the expression to the force on a thin wire element.</p><p><b>(c) (3 points)</b> Evaluate the vector direction for a specified current and field using components rather than a mnemonic.</p><p><b>(d) (3 points)</b> Explain how the lattice of a metal experiences force even though conduction carriers are mobile.</p>",
+   "prompt": "<p>A thin wire carries conventional current <span class=\"fl-inline\">I&gt;0</span> along <span class=\"fl-inline\">+\\hat{\\mathbf x}</span> in a uniform field <span class=\"fl-inline\">\\mathbf B=B_y\\hat{\\mathbf y}+B_z\\hat{\\mathbf z}</span>.</p><p><b>(a) (3 points)</b> Derive the magnetic force density <span class=\"fl-inline\">\\mathbf f=\\mathbf j\\times\\mathbf B</span> from the forces on all carrier species.</p><p><b>(b) (3 points)</b> Reduce the volume integral to the force on a thin wire element.</p><p><b>(c) (3 points)</b> Calculate the components for a length <span class=\"fl-inline\">dx</span> of the specified wire. Check the sign for a field along positive <span class=\"fl-inline\">y</span>.</p><p><b>(d) (3 points)</b> Explain how the metal lattice experiences force even though the conduction carriers are mobile.</p>",
    "section": "3"
   },
   {
