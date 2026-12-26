@@ -365,10 +365,10 @@ Feynman.add('2-38', 'practice', {
    "page": 10,
    "prompt": "<p>What bound on Poisson's ratio follows from positive finite bulk and shear moduli in a stable isotropic solid?</p>",
    "choices": [
-    "<span class=\"fl-inline\">0&lt;\\nu&lt;1</span> for every isotropic solid.",
-    "<i>-1&lt;ν&lt;1/2</i>.",
-    "<span class=\"fl-inline\">-1/2&lt;\\nu&lt;1</span>.",
-    "<span class=\"fl-inline\">\\nu&gt;1/2</span> with no upper bound."
+    "<span class=\"fl-inline\">0&lt;\\nu&lt;1</span>",
+    "<span class=\"fl-inline\">-1&lt;\\nu&lt;1/2</span>",
+    "<span class=\"fl-inline\">-1/2&lt;\\nu&lt;1</span>",
+    "<span class=\"fl-inline\">\\nu&gt;1/2</span>"
    ],
    "section": "2"
   },
@@ -387,12 +387,12 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>For fixed <i>Y</i>, what does increasing <i>ν</i> do to <i>G</i>?</p>",
+   "prompt": "<p>For an isotropic linear solid at fixed positive <span class=\"fl-inline\">Y</span>, what happens to <span class=\"fl-inline\">G</span> as <span class=\"fl-inline\">\\nu</span> increases within the stable interval?</p>",
    "choices": [
-    "It increases <span class=\"fl-inline\">G</span>.",
-    "It leaves <span class=\"fl-inline\">G</span> unchanged.",
-    "It decreases <i>G</i>.",
-    "It forces <span class=\"fl-inline\">G</span> to diverge as <span class=\"fl-inline\">\\nu</span> approaches <span class=\"fl-inline\">1/2</span> from below."
+    "<span class=\"fl-inline\">G</span> increases.",
+    "<span class=\"fl-inline\">G</span> remains unchanged.",
+    "<span class=\"fl-inline\">G</span> decreases.",
+    "<span class=\"fl-inline\">G</span> diverges as <span class=\"fl-inline\">\\nu</span> approaches <span class=\"fl-inline\">1/2</span> from below."
    ],
    "section": "2"
   },

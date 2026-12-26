@@ -252,42 +252,82 @@ Feynman.add('2-38', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The same force is distributed over twice the area. Substitution gives <span class=\"fl-inline\">\\sigma'=F/(2A)=\\sigma/2</span>. This comparison holds away from the grips, where the stress is approximately uniform.</p>"
+  "why": "<p>The same force is distributed over twice the area. Substitution gives <span class=\"fl-inline\">\\sigma'=F/(2A)=\\sigma/2</span>. This comparison holds away from the grips, where the stress is approximately uniform.</p>",
+  "other": {
+   "A": "<p>The force stays fixed, but the area supporting that force changes. Keeping stress constant would require doubling the load as well.</p>",
+   "B": "<p>Stress grows with load at fixed area. Increasing the area at fixed load changes stress in the opposite direction.</p>",
+   "D": "<p>A fourfold area would be needed to quarter the stress. That would occur on doubling the diameter of a circular bar.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The new ratio is <span class=\"fl-inline\">2\\Delta L/(2L)=\\Delta L/L</span>, so the strain is unchanged. The absolute extension doubles, and that is exactly what the same strain produces over twice the distance.</p>"
+  "why": "<p>The new ratio is <span class=\"fl-inline\">2\\Delta L/(2L)=\\Delta L/L</span>, so the strain is unchanged. The absolute extension doubles, and that is exactly what the same strain produces over twice the distance.</p>",
+  "other": {
+   "A": "<p>Doubling the numerator alone would double the ratio. The original gauge length has also doubled here.</p>",
+   "C": "<p>This would be the result for a doubled gauge length with unchanged extension. Both lengths scale in the question.</p>",
+   "D": "<p>Multiplying the two lengths would give a factor of four and units of area. Engineering strain is a ratio.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The relation <span class=\"fl-inline\">\\sigma=Y\\varepsilon</span> converts a dimensionless strain to a stress. For example, <span class=\"fl-inline\">Y=200</span> GPa and <span class=\"fl-inline\">\\varepsilon=10^{-3}</span> give <span class=\"fl-inline\">\\sigma=200</span> MPa. A force alone still needs to be divided by area.</p>"
+  "why": "<p>The relation <span class=\"fl-inline\">\\sigma=Y\\varepsilon</span> converts a dimensionless strain to a stress. For example, <span class=\"fl-inline\">Y=200</span> GPa and <span class=\"fl-inline\">\\varepsilon=10^{-3}</span> give <span class=\"fl-inline\">\\sigma=200</span> MPa. A force alone still needs to be divided by area.</p>",
+  "other": {
+   "A": "<p>Strain reports extension as a fraction of the original length. It carries no pressure units.</p>",
+   "C": "<p>Force is measured in newtons. Stress and Young’s modulus are measured in newtons per square metre.</p>",
+   "D": "<p>The spring constant has units of force per length. Multiplying it by <span class=\"fl-inline\">L/A</span> recovers the pressure units of the modulus.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The two equal halves behave like springs in series. Each carries the same force and contributes the original extension. Doubling the extension per unit force halves the stiffness, as <span class=\"fl-inline\">k'=YA/(2L)=k/2</span> predicts.</p>"
+  "why": "<p>The two equal halves behave like springs in series. Each carries the same force and contributes the original extension. Doubling the extension per unit force halves the stiffness, as <span class=\"fl-inline\">k'=YA/(2L)=k/2</span> predicts.</p>",
+  "other": {
+   "A": "<p>Adding an identical bar in parallel would double stiffness. Joining the bars end to end increases their total compliance.</p>",
+   "B": "<p>Axial compliance is proportional to the length to the first power. A fourfold decrease in stiffness would require four times the length.</p>",
+   "C": "<p>The material modulus stays fixed. The end displacement under the same load increases because the gauge length is greater.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 17,
-  "why": "<p>With <span class=\"fl-inline\">\\varepsilon_\\parallel&gt;0</span> and <span class=\"fl-inline\">\\nu&lt;0</span>, the product <span class=\"fl-inline\">-\\nu\\varepsilon_\\parallel</span> is positive. The cross section expands while the length grows. This behavior is possible in materials with a structure that opens out under tension.</p>"
+  "why": "<p>With <span class=\"fl-inline\">\\varepsilon_\\parallel&gt;0</span> and <span class=\"fl-inline\">\\nu&lt;0</span>, the product <span class=\"fl-inline\">-\\nu\\varepsilon_\\parallel</span> is positive. The cross section expands while the length grows. This behavior is possible in materials with a structure that opens out under tension.</p>",
+  "other": {
+   "A": "<p>Contraction means a negative transverse strain. With positive axial strain the minus sign in the definition would give a positive Poisson ratio.</p>",
+   "B": "<p>No lateral strain under a nonzero longitudinal strain corresponds to exactly zero Poisson ratio.</p>",
+   "D": "<p>A negative Poisson ratio changes the sign of the lateral response. A stable bar with positive axial stiffness still lengthens under tensile load.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 18,
-  "why": "<p>For positive <span class=\"fl-inline\">Y</span>, the denominators of <span class=\"fl-inline\">G=Y/[2(1+\\nu)]</span> and <span class=\"fl-inline\">K=Y/[3(1-2\\nu)]</span> must both be positive. The first requires <span class=\"fl-inline\">\\nu&gt;-1</span> and the second <span class=\"fl-inline\">\\nu&lt;1/2</span>. Together they give <span class=\"fl-inline\">-1&lt;\\nu&lt;1/2</span>.</p>"
+  "why": "<p>For positive <span class=\"fl-inline\">Y</span>, the denominators of <span class=\"fl-inline\">G=Y/[2(1+\\nu)]</span> and <span class=\"fl-inline\">K=Y/[3(1-2\\nu)]</span> must both be positive. The first requires <span class=\"fl-inline\">\\nu&gt;-1</span> and the second <span class=\"fl-inline\">\\nu&lt;1/2</span>. Together they give <span class=\"fl-inline\">-1&lt;\\nu&lt;1/2</span>.</p>",
+  "other": {
+   "A": "<p>Stability permits a material to expand sideways in tension. This interval excludes such negative values and admits values that violate bulk stability.</p>",
+   "C": "<p>For example, <span class=\"fl-inline\">\\nu=-0.75</span> gives two positive moduli for positive <span class=\"fl-inline\">Y</span>, while <span class=\"fl-inline\">\\nu=0.75</span> gives a negative bulk modulus.</p>",
+   "D": "<p>Above one half a positive <span class=\"fl-inline\">Y</span> would make the hydrostatic response unstable. Small compressions must store positive energy.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The denominator <span class=\"fl-inline\">3(1-2\\nu)</span> tends to zero from the positive side, so <span class=\"fl-inline\">K</span> becomes very large. A finite hydrostatic pressure then produces very little volume change. Shear deformation can still occur.</p>"
+  "why": "<p>The denominator <span class=\"fl-inline\">3(1-2\\nu)</span> tends to zero from the positive side, so <span class=\"fl-inline\">K</span> becomes very large. A finite hydrostatic pressure then produces very little volume change. Shear deformation can still occur.</p>",
+  "other": {
+   "A": "<p>It is the compressibility <span class=\"fl-inline\">1/K</span> that approaches zero. The material offers increasing resistance to a volume change.</p>",
+   "B": "<p>The limiting value <span class=\"fl-inline\">Y/3</span> applies to the shear modulus here. The factor <span class=\"fl-inline\">1-2\\nu</span> in the bulk relation vanishes.</p>",
+   "D": "<p>Throughout the approach from below, both <span class=\"fl-inline\">Y</span> and <span class=\"fl-inline\">1-2\\nu</span> remain positive. Their ratio cannot change sign.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 19,
-  "why": "<p>At fixed <span class=\"fl-inline\">Y</span>, increasing <span class=\"fl-inline\">\\nu</span> increases the denominator in <span class=\"fl-inline\">G=Y/[2(1+\\nu)]</span>. The same shear stress now produces a larger angular distortion, so the shear modulus is smaller.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">Y</span>, increasing <span class=\"fl-inline\">\\nu</span> increases the denominator in <span class=\"fl-inline\">G=Y/[2(1+\\nu)]</span>. The same shear stress now produces a larger angular distortion, so the shear modulus is smaller.</p>",
+  "other": {
+   "A": "<p>Increasing <span class=\"fl-inline\">\\nu</span> at fixed <span class=\"fl-inline\">Y</span> increases the shear strain per unit shear stress. Higher compliance means lower stiffness.</p>",
+   "B": "<p>Keeping <span class=\"fl-inline\">G</span> fixed as the ratio changes would require a corresponding change in <span class=\"fl-inline\">Y=2G(1+\\nu)</span>.</p>",
+   "D": "<p>The denominator approaches three at this upper limit. The divergent quantity at fixed <span class=\"fl-inline\">Y</span> is the bulk modulus.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
