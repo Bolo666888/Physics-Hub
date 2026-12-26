@@ -32,7 +32,7 @@ Feynman.add('2-07', 'lessons', [
     "kind": "example"
    },
    {
-    "heading": "Worked Example · Two mutually dependent grid points",
+    "heading": "Worked Example 2A · Two mutually dependent grid points",
     "kind": "example",
     "body": "<p>Two adjacent free nodes <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span> lie on a square mesh in a charge-free region. The three other neighbors of <span class=\"fl-inline\">A</span> are held at <span class=\"fl-inline\">12,0,0</span> volts. The three other neighbors of <span class=\"fl-inline\">B</span> are grounded. What values should relaxation approach?</p><p><b>Solution.</b> Each node averages its four neighbors, one of which is unknown. Writing the potentials in volts gives two equations.</p><span class=\"fl-display\">4A=12+B,\\qquad 4B=A</span><p>Substitute <span class=\"fl-inline\">B=A/4</span> into the first. Then <span class=\"fl-inline\">(15/4)A=12</span>, giving <span class=\"fl-inline\">A=3.2\\,\\mathrm V</span> and <span class=\"fl-inline\">B=0.8\\,\\mathrm V</span>.</p><p>Starting both values at zero and updating both from the old values gives <span class=\"fl-inline\">(3,0)</span> after one sweep and <span class=\"fl-inline\">(3,0.75)</span> after two. Information from the <span class=\"fl-inline\">12\\,\\mathrm V</span> boundary takes two simultaneous updates to reach <span class=\"fl-inline\">B</span>. In the final pair both discrete residuals vanish.</p>"
    },
@@ -140,7 +140,7 @@ Feynman.add('2-07', 'lessons', [
     "heading": "From classical plasma motion to measurable resonances"
    },
    {
-    "heading": "Worked Example · Let the ions move",
+    "heading": "Worked Example 6A · Let the ions move",
     "kind": "example",
     "body": "<p>Allow singly charged ions of mass <span class=\"fl-inline\">M</span> to oscillate along with the electrons. For a longitudinal mode of zero spatial mean, find the oscillation rate of the relative displacement <span class=\"fl-inline\">u=s_e-s_i</span>. Both equilibrium densities are <span class=\"fl-inline\">n_0</span>.</p><p><b>Solution.</b> The electron and ion density changes have opposite signs in the charge sum, so <span class=\"fl-inline\">\\rho=n_0e\\,\\partial_x u</span>. With zero mean field the integrated result is <span class=\"fl-inline\">E_x=n_0eu/\\epsilon_0</span>. The accelerations have opposite signs.</p><span class=\"fl-display\">\\ddot s_e=-\\frac{eE_x}{m_e},\\qquad\\ddot s_i=\\frac{eE_x}{M}</span><p>Subtract the ion acceleration from the electron acceleration. The two restoring contributions add.</p><span class=\"fl-display\">\\ddot u+\\frac{n_0e^2}{\\epsilon_0}\\left(\\frac1{m_e}+\\frac1M\\right)u=0</span><p>The relative frequency is <span class=\"fl-inline\">\\omega_p\\sqrt{1+m_e/M}</span>. For <span class=\"fl-inline\">M\\gg m_e</span> this approaches the fixed-ion answer. Adding the two force equations gives <span class=\"fl-inline\">m_e\\ddot s_e+M\\ddot s_i=0</span>, so the common center of mass has no electric acceleration.</p>"
    },

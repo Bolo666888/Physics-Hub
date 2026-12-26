@@ -134,7 +134,7 @@ Feynman.add('2-08', 'lessons', [
     "answer": "<p><b>Answer.</b> A negative value places the crystal below separated ions. To predict a stable spacing we also need <span class=\"fl-inline\">U'(a_0)=0</span> and positive curvature for a quadratic minimum. The Coulomb term alone has slope <span class=\"fl-inline\">A/a^2&gt;0</span> at every finite spacing.</p>"
    },
    {
-    "heading": "Worked example - Estimating the cost of compression",
+    "heading": "Worked example 8A - Estimating the cost of compression",
     "kind": "example",
     "body": "<p>Suppose the magnitude of the Coulomb contribution at equilibrium is <span class=\"fl-inline\">A/a_0=9.0\\,\\mathrm{eV}</span> per pair and the repulsive exponent is <span class=\"fl-inline\">n=9</span>. Find the binding energy in this model and estimate the work per pair of reducing the spacing by one percent.</p><p><b>Solution.</b> Force balance fixes the repulsive contribution at <span class=\"fl-inline\">9.0/9=1.0\\,\\mathrm{eV}</span>. The energy is <span class=\"fl-inline\">-8.0\\,\\mathrm{eV}</span>, so complete separation costs <span class=\"fl-inline\">8.0\\,\\mathrm{eV}</span> per pair. The slope at equilibrium vanishes. Keep the leading quadratic change.</p><span class=\"fl-display\">\\Delta U\\simeq\\frac12U''(a_0)(0.01a_0)^2</span><span class=\"fl-display\">=\\frac12(9-1)(9.0\\,\\mathrm{eV})(0.01)^2=0.0036\\,\\mathrm{eV}.</span><p>A small fractional compression costs much less than dissociation. The curvature estimate neglects terms of third and higher order in the fractional change.</p>"
    },
@@ -183,7 +183,7 @@ Feynman.add('2-08', 'lessons', [
     "answer": "<p><b>Answer.</b> Each of the <span class=\"fl-inline\">Z</span> protons has <span class=\"fl-inline\">Z-1</span> other partners. This counts each pair twice, so the number of independent pairs is</p><span class=\"fl-display\">N_{\\rm pairs}=\\frac{Z(Z-1)}{2}.</span><p>The mutual energy must vanish for a single proton and contain just one pair for two protons. Keeping the self terms in <span class=\"fl-inline\">Z^2</span> fails that check. The fractional correction <span class=\"fl-inline\">1/Z</span> matters most for small nuclei.</p>"
    },
    {
-    "heading": "Worked example - Inferring a radius from a mirror shift",
+    "heading": "Worked example 10A - Inferring a radius from a mirror shift",
     "kind": "example",
     "body": "<p>As a model exercise, take mirror partners with <span class=\"fl-inline\">Z=7</span> and <span class=\"fl-inline\">Z=6</span>, both at <span class=\"fl-inline\">A=13</span>. Suppose the proton-richer state is higher by <span class=\"fl-inline\">3.24\\,\\mathrm{MeV}</span> after subtracting rest-energy and structural contributions. Assume the same uniform radius for both and use <span class=\"fl-inline\">ke^2=1.44\\,\\mathrm{MeV\\,fm}</span>. Find <span class=\"fl-inline\">R</span>.</p><p><b>Solution.</b> The difference in the ordered distinct-pair factors is <span class=\"fl-inline\">7\\cdot6-6\\cdot5=12</span>. Taking the difference in the same order as the energies gives</p><span class=\"fl-display\">\\Delta U_C=\\frac35\\frac{12ke^2}{R}.</span><span class=\"fl-display\">R=\\frac{(3/5)(12)(1.44\\,\\mathrm{MeV\\,fm})}{3.24\\,\\mathrm{MeV}}=3.20\\,\\mathrm{fm}.</span><p>The positive difference is expected because the seventh proton has six new partners. These numbers illustrate the inversion of a model, without claiming a measured radius for either nucleus.</p>"
    },
@@ -227,7 +227,7 @@ Feynman.add('2-08', 'lessons', [
     "answer": "<p><b>Answer.</b> Yes. Consider the vacuum between two large oppositely charged plates, far from their edges. There is no volume charge in the gap, yet the field there is nearly uniform. A small volume <span class=\"fl-inline\">\\Delta V</span> in the gap stores</p><span class=\"fl-display\">\\Delta U=\\frac{\\epsilon_0 E^2}{2}\\Delta V.</span><p>Zero charge density fixes the divergence of the field. Boundary charges can still produce a nonzero field throughout the gap.</p>"
    },
    {
-    "heading": "Worked example - A box cut out of a capacitor gap",
+    "heading": "Worked example 11A - A box cut out of a capacitor gap",
     "kind": "example",
     "body": "<p>Choose an imaginary rectangular box entirely in the uniform vacuum field <span class=\"fl-inline\">\\mathbf E=E\\hat{\\mathbf z}</span> between large charged plates. The box has cap area <span class=\"fl-inline\">A</span> and height <span class=\"fl-inline\">h</span>. Use <span class=\"fl-inline\">\\phi(z)=\\phi_0-Ez</span> with its lower cap at <span class=\"fl-inline\">z=0</span>. Evaluate both terms in the finite-volume identity.</p><p><b>Solution.</b> The field integral gives <span class=\"fl-inline\">\\epsilon_0 E^2Ah/2</span>. The sides carry no normal electric flux. The upper cap points along <span class=\"fl-inline\">+\\hat{\\mathbf z}</span>, and the lower one points along <span class=\"fl-inline\">-\\hat{\\mathbf z}</span>. Hence</p><span class=\"fl-display\">\\oint\\phi\\mathbf E\\cdot d\\mathbf a=EA[\\phi(h)-\\phi(0)]=-E^2Ah.</span><p>The surface contribution is <span class=\"fl-inline\">-\\epsilon_0 E^2Ah/2</span>. The two terms sum to zero, as required by <span class=\"fl-inline\">\\rho=0</span> throughout the box. The box still contains the positive field energy accounted for by the first term.</p>"
    },
