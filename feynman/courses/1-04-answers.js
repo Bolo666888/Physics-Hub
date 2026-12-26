@@ -422,7 +422,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Linear momentum, angular momentum, and electric charge each have broad conservation principles, though the conditions and system boundaries for applying them must be stated.</p><p><b>Diagnostic note.</b> Different conservation laws track different numerical or vector inventories. One should not infer momentum conservation merely from energy conservation, or vice versa; each has its own symmetry and boundary conditions.</p>",
+  "why": "<p>Check each quantity with its own balance. Total linear momentum stays constant in the absence of external force, and angular momentum about a fixed inertial origin stays constant in the absence of external torque about that origin. Total charge stays constant when there is no net charge transfer. Conserving one quantity alone does not establish the other balances.</p>",
   "other": {
    "B": "<p>Temperature, color, and speed can change without a compensating conserved total of the same kind.</p>",
    "C": "<p>Force, power, and pressure describe interactions, rates, or local mechanical conditions; they are not generally conserved inventory quantities.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Flavor states are mixtures of different neutrino mass states. Their relative phases evolve, so flavor probabilities change during propagation.</p><p><b>Diagnostic note.</b> This is why historical statements about exact electron-, muon-, and tau-type counting need updating. It does not automatically establish violation of every possible total-lepton-number rule.</p>",
+  "why": "<p>A neutrino prepared in one flavor is a superposition of mass states. During propagation their phases change by different amounts. A flavor measurement combines the corresponding amplitudes, so interference can raise the probability of one flavor while lowering another. Changing the flavor probabilities does not by itself decide whether total lepton number is conserved.</p>",
   "other": {
    "A": "<p>Neutrino oscillation observations show that a neutrino produced with one flavor can later be detected with another; separate flavor numbers are not exact propagation invariants.</p>",
    "B": "<p>Flavor mixing is described by energy-conserving quantum dynamics and does not imply failure of total energy conservation.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 17,
-  "why": "<p>These rules organized particle reactions successfully, but modern summaries distinguish robust observations from absolute claims while experiments continue searching for rare violation.</p><p><b>Diagnostic note.</b> A scientifically accurate learning text preserves historical reasoning while labeling its limits. \"No violation yet observed within strong bounds\" is not logically identical to \"proved exact under all conditions.\"</p>",
+  "why": "<p>A counting rule can organize observed reactions without settling what happens in every possible process. Suppose an experiment sees no violations in a certain exposure. That result can constrain how often an unobserved channel occurs, but an even rarer channel could still have escaped the sample. This is why searches for violations remain meaningful.</p>",
   "other": {
    "A": "<p>Many observed reactions respect baryon and lepton counting, and no blanket violation in every process has been established.</p>",
    "C": "<p>Baryon number, lepton number, and energy are distinct quantities with different definitions and empirical status.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 17,
-  "why": "<p>If the fundamental laws do not depend on which instant is chosen as time zero, Noether's theorem links that continuous time-translation symmetry to conserved energy.</p><p><b>Diagnostic note.</b> Symmetry explains why conservation is deeper than a catalog of mechanical forms. If laws explicitly changed with time, the corresponding system might not possess the ordinary conserved-energy quantity.</p>",
+  "why": "<p>Imagine repeating an isolated experiment tomorrow with the same starting state and elapsed duration. If shifting the entire experiment in time leaves its dynamics unchanged, the action has time-translation symmetry. Noether's theorem associates a conserved energy with this continuous symmetry. A prescribed external drive that varies in time can exchange energy with a subsystem.</p>",
   "other": {
    "B": "<p>Spatial rotation symmetry is associated with angular momentum conservation, not energy conservation.</p>",
    "C": "<p>Spatial translation symmetry is associated with linear momentum conservation.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-47": {
   "answer": "D",
   "page": 17,
-  "why": "<p>From <i>U<sub>g</sub>=mgh+C</i>, the slope is <i>Δ U<sub>g</sub>/Δ h=mg</i>, equal to the object's weight in the uniform-field approximation.</p><p><b>Diagnostic note.</b> The vertical intercept depends on the chosen energy zero, but the slope does not. Its units are joules per metre, equivalent to newtons, linking potential-energy change to force.</p>",
+  "why": "<p>The zero of potential energy determines the intercept <span class=\"fl-inline\">C</span>. For a fixed mass in a uniform field the equation of the line and its slope are</p><span class=\"fl-display\">U_g=mgh+C,\\qquad \\frac{dU_g}{dh}=mg.</span><p>The slope has units of joules per meter, equal to newtons. Its positive value is the magnitude of the weight. The force component along upward height is the negative slope, <span class=\"fl-inline\">-mg</span>.</p>",
   "other": {
    "A": "<p><i>g/m</i> has neither the value nor dimensions of the derivative of energy with respect to height.</p>",
    "B": "<p><i>m/g</i> is an inverted ratio unrelated to the graph's rise per unit height.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-48": {
   "answer": "B",
   "page": 18,
-  "why": "<p>The sign and repeatability suggest an omitted output such as rolling friction, air drag, sound, or a systematic calibration bias. These should be measured or bounded.</p><p><b>Diagnostic note.</b> Conservation is tested through closure within uncertainty, not forced equality. Calibrate sensors independently, repeat trials, vary speed and compression, and examine whether the residual follows a physical scaling law.</p>",
+  "why": "<p>Compare the shortfall and the random uncertainty on the same energy scale. A deficit of <span class=\"fl-inline\">12\\%</span> is six times the quoted <span class=\"fl-inline\">2\\%</span> uncertainty. A persistent sign across repeated runs makes a missing transfer or systematic bias worth testing. Calibrate the speed and spring measurements independently, then vary the travel distance. An approximately constant rolling resistance would give a deficit proportional to that distance.</p>",
   "other": {
    "A": "<p>A reproducible <i>12%</i> residual is much larger than the stated <i>2%</i> random uncertainty, so dismissing it as random scatter is not justified.</p>",
    "C": "<p>Spring constant has units of newtons per metre; changing its unit label cannot resolve the discrepancy.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-49": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Enlarging the system includes the contact interaction. Temperature measurements or calibrated force-distance data can then test whether the missing mechanical energy appears as increased internal energy.</p><p><b>Diagnostic note.</b> A strong audit combines boundary choice with independent measurements. Force sensors require zeroing, temperature probes require sensitivity estimates, and all conclusions should include uncertainty and unmeasured-channel bounds.</p>",
+  "why": "<p>Include the cart, wheels and track so their contact forces act inside the system. Measure the rolling resistance independently, using the magnitude <span class=\"fl-inline\">F_r</span> and the distance <span class=\"fl-inline\">s</span> along the track. Compare the missing mechanical energy with</p><span class=\"fl-display\">E_{\\rm diss}=\\int F_r\\,ds.</span><p>For a thermal check, estimate <span class=\"fl-inline\">\\Delta T=E_{\\rm diss}/C</span> for the warmed parts with combined heat capacity <span class=\"fl-inline\">C</span>. If the predicted rise is smaller than the thermometer resolution, a null reading cannot rule out dissipation.</p>",
   "other": {
    "A": "<p>Shifting the gravitational zero changes absolute potential values but leaves every energy difference and the observed residual unchanged.</p>",
    "B": "<p>Final position alone does not reveal the destination of mechanical energy or quantify rolling resistance.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-50": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Initially <i>U<sub>g</sub>=(1.00)(9.80)(1.20)=11.76 J</i>. After <i>3.76 J</i> becomes internal energy, <i>K=8.00 J</i>, so <i>v=√(2K/m)=4.00 m s<sup>−1</sup></i>.</p><p><b>Diagnostic note.</b> A complete ledger is <i>mgh=K<sub>f</sub>+Δ E<sub>int</sub></i>. The result lies below the frictionless limit and above zero, providing useful limiting-case and reasonableness checks.</p>",
+  "why": "<p>Take the level patch as the zero of potential energy. The initial energy is <span class=\"fl-inline\">mgh=(1.00)(9.80)(1.20)\\,\\mathrm J=11.76\\,\\mathrm J</span>. Subtract the increase in internal energy before converting the remainder to speed.</p><span class=\"fl-display\">K_f=11.76\\,\\mathrm J-3.76\\,\\mathrm J=8.00\\,\\mathrm J</span><span class=\"fl-display\">v_f=\\sqrt{\\frac{2K_f}{m}}=4.00\\,\\mathrm{m/s}.</span><p>The result is below the frictionless speed <span class=\"fl-inline\">\\sqrt{2gh}\\simeq4.85\\,\\mathrm{m/s}</span>, as expected.</p>",
   "other": {
    "B": "<p><i>2.00 m s<sup>−1</sup></i> corresponds to only <i>2.00 J</i> of kinetic energy and leaves <i>6.00 J</i> unaccounted for.</p>",
    "C": "<p><i>4.85 m s<sup>−1</sup></i> is the frictionless speed from the full <i>11.76 J</i>, ignoring the stated internal-energy increase.</p>",

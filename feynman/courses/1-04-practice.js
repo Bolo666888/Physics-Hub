@@ -545,9 +545,9 @@ Feynman.add('1-04', 'practice', {
    "page": 13,
    "prompt": "<p>What symmetry is linked most directly to conservation of energy in modern physics?</p>",
    "choices": [
-    "Invariance of the laws under shifting the origin of time",
-    "Invariance under rotating spatial axes",
-    "Invariance under shifting the origin of position",
+    "Invariance under shifting the entire experiment in time",
+    "Invariance under spatial rotations",
+    "Invariance under spatial translations",
     "Invariance under exchanging positive and negative charge"
    ],
    "section": "4"
@@ -555,19 +555,19 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>A graph of near-Earth gravitational potential energy <i>U<sub>g</sub></i> versus height <i>h</i> is a straight line for a fixed object. What is the line's slope?</p>",
+   "prompt": "<p>In a uniform gravitational field of magnitude <span class=\"fl-inline\">g</span>, a graph of gravitational energy <span class=\"fl-inline\">U_g</span> against upward height <span class=\"fl-inline\">h</span> is a straight line for a fixed mass <span class=\"fl-inline\">m</span>. What is its slope?</p>",
    "choices": [
-    "<i>g/m</i>",
-    "<i>m/g</i>",
-    "<i>gh</i>",
-    "<i>mg</i>"
+    "<span class=\"fl-inline\">g/m</span>",
+    "<span class=\"fl-inline\">m/g</span>",
+    "<span class=\"fl-inline\">gh</span>",
+    "<span class=\"fl-inline\">mg</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>In repeated cart-and-spring trials, measured final kinetic energy is consistently <i>12%</i> below the decrease in spring energy, while combined random uncertainty is <i>2%</i>. What is the best conclusion?</p>",
+   "prompt": "<p>A cart starts from rest on a level track. In repeated trials the final kinetic energy falls short of the spring energy released by <span class=\"fl-inline\">12\\%</span> of that release. The combined random uncertainty in the difference is <span class=\"fl-inline\">2\\%</span> on the same scale. What is the best conclusion?</p>",
    "choices": [
     "The discrepancy is certainly just random uncertainty.",
     "A systematic effect or omitted channel such as frictional heating should be investigated.",
@@ -591,7 +591,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A <i>1.00 kg</i> cart starts from rest <i>1.20 m</i> above the bottom, then crosses a rough patch that increases internal energy by <i>3.76 J</i>. What speed does it have afterward, assuming no other transfer?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">1.00\\,\\mathrm{kg}</span> cart rolls from rest through a vertical drop of <span class=\"fl-inline\">1.20\\,\\mathrm m</span>, then crosses a level rough patch that increases internal energy by <span class=\"fl-inline\">3.76\\,\\mathrm J</span>. Neglect wheel inertia and all other energy changes. Take <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span>. What is the cart's final speed?</p>",
    "choices": [
     "<i>4.00 m s<sup>−1</sup></i>",
     "<i>2.00 m s<sup>−1</sup></i>",
