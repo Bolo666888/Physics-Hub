@@ -84,29 +84,29 @@ Feynman.add('2-17', 'answers', {
   "page": 9,
   "why": "<p>On a thin closed material loop, the velocity used to transport the boundary is the velocity of the conductor itself. The flux derivative then includes both motion and field change. With sliding contacts one must check that the chosen contour accounts for the actual motional contributions.</p>",
   "other": {
-   "A": "<p>Resistance affects current, not the emf identity.</p>",
-   "B": "<p>A magnetic field can be present. Its strength and the area projected onto it can both vary as the loop evolves.</p>",
-   "C": "<p>An arbitrary spatial outline need not follow current-carrying material.</p>"
+   "A": "<p>Resistance helps determine the current that responds to an emf. It does not determine whether a drawn boundary travels with the conductor.</p>",
+   "B": "<p>A rotating conducting disk in a uniform axial field can have moving metal all along a fixed spatial radius. Uniformity does not resolve the contact motion.</p>",
+   "C": "<p>A time derivative requires a sequence of contours. Knowing one instantaneous area says nothing about how its boundary will move or which conductor elements it follows.</p>"
   }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Although stationary brushes define a fixed circuit outline, the disk material passing through that outline is moving. At radius <span class=\"fl-inline\">r</span> its speed is <span class=\"fl-inline\">\\omega r</span>. In an axial field the magnetic force per charge has radial component <span class=\"fl-inline\">\\omega rB</span>, whose integral along the disk can be nonzero despite constant flux through the fixed outline.</p>",
+  "why": "<p>At radius <span class=\"fl-inline\">r</span> the metal moves at speed <span class=\"fl-inline\">\\omega r</span>. If the angular velocity and field point along the same axis, the magnetic force per unit charge is radially outward. A fixed spatial path has zero total electric circulation, but the metal on its radial segment is moving.</p><span class=\"fl-display\">\\mathcal E_{\\rm mot}=\\int_0^a \\omega rB\\,dr=\\frac{B\\omega a^2}2</span><p>Here <span class=\"fl-inline\">a</span> is the disk radius. The return wire is stationary. A flux calculation based only on the fixed outline omits the rotating metal's contribution.</p>",
   "other": {
-   "A": "<p>Maxwell and Lorentz laws correctly predict the effect.</p>",
-   "B": "<p>Ordinary positive resistance can be present.</p>",
-   "C": "<p>No monopoles are needed.</p>"
+   "A": "<p>A marked radius rotates away from the brushes. Its swept sector does not coincide with the fixed spatial outline through the contacts.</p>",
+   "B": "<p>The fixed-path circulation of <span class=\"fl-inline\">\\mathbf E</span> equals the negative time derivative of flux through that path. For a steady magnetic field the electric circulation is zero.</p>",
+   "C": "<p>The brushes permit relative motion. The stationary return lead has no <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> contribution even as the disk slides past its contact.</p>"
   }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 10,
-  "why": "<p>For parallel angular velocity and magnetic field, <span class=\"fl-inline\">\\mathbf v=\\omega r\\hat{\\boldsymbol\\varphi}</span> and <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B=\\omega rB\\hat{\\mathbf r}</span>. The rim moves fastest. Integrating all radial contributions gives</p><span class=\"fl-display\">\\mathcal E_{\\rm center\\to rim}=\\int_0^a B\\omega r\\,dr=\\tfrac12 B\\omega a^2.</span><p>Reversing either the rotation or the field reverses this polarity.</p>",
+  "why": "<p>For parallel angular velocity and magnetic field, <span class=\"fl-inline\">\\mathbf v=\\omega r\\hat{\\boldsymbol\\varphi}</span> gives an outward force per charge <span class=\"fl-inline\">\\omega rB</span>. The full center-to-rim integral provides a reference.</p><span class=\"fl-display\">\\mathcal E_{\\rm center\\to rim}=\\int_0^a B\\omega r\\,dr=\\tfrac12 B\\omega a^2.</span><p>Subtract the inner segment, which ends at <span class=\"fl-inline\">a/2</span>.</p><span class=\"fl-display\">\\begin{aligned}|\\mathcal E|&amp;=\\frac{B\\omega}{2}\\left(a^2-\\frac{a^2}{4}\\right)\\\\&amp;=\\frac38B\\omega a^2.\\end{aligned}</span><p>Thus three quarters of the full motional emf comes from the outer half. Reversing the magnetic field or the rotation reverses the signed result.</p>",
   "other": {
-   "A": "<p>The radial integral produces one half, not two.</p>",
-   "B": "<p>This has electric-field rather than voltage scaling.</p>",
-   "C": "<p>Voltage grows with speed rather than falling.</p>"
+   "A": "<p>The full center-to-rim result includes the segment from the axis to <span class=\"fl-inline\">a/2</span>. That segment is excluded by the inner brush.</p>",
+   "B": "<p>Halving the radial length retains more than half the emf. The remaining outer half moves faster, and its mean speed is <span class=\"fl-inline\">3\\omega a/4</span>.</p>",
+   "C": "<p>This would be the emf from the center to the inner brush. The outer half of the radius contributes three times as much.</p>"
   }
  },
  "MCQ-12": {
@@ -114,9 +114,9 @@ Feynman.add('2-17', 'answers', {
   "page": 11,
   "why": "<p>A rocking contact can transfer the electrical path from one part of a plate to another. The geometric area assigned to a circuit can then change greatly while the plate elements move only slightly. In a steady field the small actual material velocities keep the motional emf small.</p>",
   "other": {
-   "B": "<p>Resistance is not the conceptual reason.</p>",
-   "C": "<p>A changing magnetic field through a fixed loop does give electric circulation. The difficulty here concerns a change of circuit membership in a steady field.</p>",
-   "D": "<p>It is uniform and directed; that is not the issue.</p>"
+   "B": "<p>A succession of neighboring patches can touch the other conductor in turn. The contact location can travel rapidly even when each patch moves only slightly.</p>",
+   "C": "<p>The mismatch already occurs in a steady imposed field. It comes from tracking the wrong moving boundary for the material forces.</p>",
+   "D": "<p>A resistance can suppress current for a given emf. Here the motional force integral itself can be small because the active metal moves slowly.</p>"
   }
  },
  "MCQ-13": {
@@ -124,9 +124,9 @@ Feynman.add('2-17', 'answers', {
   "page": 12,
   "why": "<p>Divide the actual current path into stationary and moving portions. Use the material velocity appropriate to each portion before adding the contributions.</p><span class=\"fl-display\">\\mathcal E=\\sum_j\\int_{C_j}(\\mathbf E+\\mathbf v_j\\times\\mathbf B)\\cdot d\\boldsymbol\\ell.</span><p>For a stationary return lead <span class=\"fl-inline\">\\mathbf v_j=0</span> even when the conducting disk or bar at its contact moves.</p>",
   "other": {
-   "B": "<p>Ohm's law needs an emf or field input.</p>",
-   "C": "<p>Charge conservation does not determine the driving emf.</p>",
-   "D": "<p>That repeats the invalid step.</p>"
+   "B": "<p>This gives zero in the steady-field disk experiment and omits the force on charges moving with the metal.</p>",
+   "C": "<p>A brush can stay fixed while the conducting surface slides under it. The two materials at the same location can have very different velocities.</p>",
+   "D": "<p>The voltage is determined by forces along the actual circuit. A larger auxiliary area can change without any corresponding displacement of charge-carrying material.</p>"
   }
  },
  "MCQ-14": {

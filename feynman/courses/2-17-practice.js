@@ -99,36 +99,36 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>When is the simple total flux derivative safest to apply?</p>",
+   "prompt": "<p>When does following the same boundary automatically include the material velocity needed for the electromagnetic flux rule?</p>",
    "choices": [
-    "Only when resistance is infinite.",
-    "Only when magnetic field is zero.",
-    "To any contour drawn after the experiment.",
-    "To a thin closed circuit made from the same material elements as it evolves."
+    "Only when the conducting loop has negligible resistance.",
+    "Whenever the enclosed magnetic field is uniform.",
+    "Whenever the chosen area passes through the two terminals at one instant.",
+    "When the closed thin-wire contour follows the same material elements as it moves and deforms."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>Why can the Faraday disc show emf with constant flux through a fixed spatial circuit outline?</p>",
+   "prompt": "<p>A rotating conducting disk in a steady axial magnetic field is connected to a stationary return lead by brushes at the center and rim. How can there be a motional emf when the flux through the fixed circuit outline stays constant?</p>",
    "choices": [
-    "Faraday's law is experimentally false.",
-    "Resistance becomes negative.",
-    "The disc creates magnetic monopoles.",
-    "The rotating material has a radial <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> contribution along a path that crosses different parts of the disk."
+    "The magnetic flux through the fixed outline grows by the area swept out by one marked radius each second.",
+    "A nonzero line integral of the electric field alone must develop around that stationary outline.",
+    "The return lead moves at the rim speed and supplies the entire emf.",
+    "The metal passing through the fixed radial path has a nonzero radial <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> along that path."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>A conducting disk of radius <span class=\"fl-inline\">a</span> rotates at angular speed <span class=\"fl-inline\">\\omega</span> in a uniform axial field of magnitude <span class=\"fl-inline\">B</span>. What is the magnitude of the motional emf from center to rim?</p>",
+   "prompt": "<p>A conducting disk of radius <span class=\"fl-inline\">a</span> rotates at angular speed <span class=\"fl-inline\">\\omega</span> in a uniform axial field of magnitude <span class=\"fl-inline\">B</span>. What motional emf magnitude would two brushes at <span class=\"fl-inline\">r=a/2</span> and <span class=\"fl-inline\">r=a</span> pick up?</p>",
    "choices": [
-    "<span class=\"fl-inline\">2B\\omega a^2</span>",
-    "<span class=\"fl-inline\">B\\omega a</span>",
-    "<span class=\"fl-inline\">Ba^2/\\omega</span>",
-    "<span class=\"fl-inline\">\\tfrac12 B\\omega a^2</span>"
+    "<span class=\"fl-inline\">B\\omega a^2/2</span>",
+    "<span class=\"fl-inline\">B\\omega a^2/4</span>",
+    "<span class=\"fl-inline\">B\\omega a^2/8</span>",
+    "<span class=\"fl-inline\">3B\\omega a^2/8</span>"
    ],
    "section": "2"
   },
@@ -138,9 +138,9 @@ Feynman.add('2-17', 'practice', {
    "prompt": "<p>In the rocking-plate example, why can a large change in a chosen enclosed flux produce little emf?</p>",
    "choices": [
     "The drawn circuit changes which material carries current, and material velocities are small.",
-    "The galvanometer must have zero resistance.",
-    "Changing flux never produces emf.",
-    "The magnetic field has no direction."
+    "The moving point of contact always travels at exactly the velocity of the plate material.",
+    "The large area change is canceled by a rapid change in the imposed magnetic field.",
+    "The galvanometer current is small only because of large resistance."
    ],
    "section": "2"
   },
@@ -150,9 +150,9 @@ Feynman.add('2-17', 'practice', {
    "prompt": "<p>What should replace the flux mnemonic when current paths switch through contacts?</p>",
    "choices": [
     "Integrate <span class=\"fl-inline\">\\mathbf E+\\mathbf v_{\\rm material}\\times\\mathbf B</span> along the actual path.",
-    "Ohm's law alone.",
-    "Conservation of charge without force.",
-    "An arbitrary area chosen for convenience."
+    "Integrate only the field <span class=\"fl-inline\">\\mathbf E</span> along the instantaneous closed path.",
+    "Use the velocity of the contact point for every piece of conductor.",
+    "Choose a contour with the largest possible swept area."
    ],
    "section": "2"
   },
