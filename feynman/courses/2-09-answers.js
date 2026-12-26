@@ -122,7 +122,7 @@ Feynman.add('2-09', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>In a weak field the average drift of each ion species is proportional to the field because collisions limit its acceleration. Multiplying each drift velocity by the corresponding charge density and summing gives <span class=\"fl-inline\">\\mathbf J=\\kappa\\mathbf E</span>.</p>",
+  "why": "<p>In the linear regime each drift velocity is proportional to the field. The fixed carrier densities and mobilities keep the conductivity <span class=\"fl-inline\">\\kappa</span> unchanged. Thus</p><span class=\"fl-display\">\\mathbf J'=\\kappa(2\\mathbf E)=2\\mathbf J.</span><p>The current density doubles without changing direction. The power density changes by a different factor because both <span class=\"fl-inline\">\\mathbf J</span> and <span class=\"fl-inline\">\\mathbf E</span> enter the dot product.</p>",
   "other": {
    "A": "<p>The drift speed of each carrier also enters the current. At fixed mobility that speed increases with field.</p>",
    "B": "<p>An inverse dependence on conductivity arises for the field at fixed current. Here the field is varied and the conductivity stays fixed.</p>",
@@ -484,7 +484,7 @@ Feynman.add('2-09', 'answers', {
   "page": 31,
   "why": "<p>A channel takes time to cool and lose its conductivity. A later supply of cloud charge may follow this easier route in a dart leader. A fresh attachment can then produce another return stroke along much of the old track.</p>",
   "other": {
-   "A": "<p>The path is a cooling and recombining plasma. Its elevated conductivity lasts a limited time.</p>",
+   "A": "<p>A channel begins to cool and recombine after a stroke. Its conductivity can fall well below its peak yet remain high enough to favor a later leader.</p>",
    "B": "<p>Complete recovery would remove the conductivity advantage of that path over nearby air.</p>",
    "C": "<p>Repeated strokes can involve another downward leader before the next upward bright pulse. A simple reflection omits this stage.</p>"
   }

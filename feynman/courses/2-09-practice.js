@@ -581,7 +581,7 @@ Feynman.add('2-09', 'practice', {
    "page": 16,
    "prompt": "<p>Why can a later leader in the same flash advance rapidly along much of an earlier channel?</p>",
    "choices": [
-    "The first stroke leaves a permanent metallic wire in the air.",
+    "The path remains at its peak conductivity until the cloud has fully discharged.",
     "The original channel has completely returned to neutral cold air.",
     "The return stroke reflects from the cloud and immediately becomes a second return stroke.",
     "Residual ionization can guide a dart leader when more charge becomes available."

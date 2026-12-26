@@ -36,7 +36,7 @@ Feynman.add('2-08', 'answers', {
   "other": {
    "A": "<p>The attractive field does negative work during separation. The external agent must supply the opposite work in this slow process.</p>",
    "B": "<p>Work depends on the change from the initial negative energy, even when the chosen endpoint has zero energy.</p>",
-   "D": "<p>This is the magnitude of the initial force. Integrating the decreasing force over the separation gives energy with a single power of <span class=\"fl-inline\">r</span> below the line.</p>"
+   "D": "<p>This gives the magnitude of the force at the initial separation. Integrating the inverse-square force from <span class=\"fl-inline\">r</span> to infinity gives work proportional to <span class=\"fl-inline\">1/r</span>.</p>"
   }
  },
  "MCQ-05": {
@@ -182,7 +182,7 @@ Feynman.add('2-08', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 14,
-  "why": "<p>A charged surface element feels the field from all other charges. Remove its own sheet field by averaging the fields just inside and outside. The interior field is zero, so the effective field is <span class=\"fl-inline\">E/2</span>. Multiplying by <span class=\"fl-inline\">\\sigma=\\epsilon_0 E</span> gives the outward pressure.</p>",
+  "why": "<p>Write the <b>signed</b> exterior component as <span class=\"fl-inline\">E_n</span>, with magnitude <span class=\"fl-inline\">E=|E_n|</span>. The interior field of the conductor vanishes. The surface charge density is <span class=\"fl-inline\">\\sigma=\\epsilon_0 E_n</span>, and the field acting on the layer is the average of the two limiting fields, <span class=\"fl-inline\">E_n/2</span>. This average removes the layer's own sheet field.</p><span class=\"fl-display\">p=\\sigma\\frac{E_n}{2}=\\frac{\\epsilon_0 E_n^2}{2}=\\frac{\\epsilon_0 E^2}{2}.</span><p>For negative surface charge the acting field points inward and the force on the charge points outward. Both polarities therefore produce outward pressure.</p>",
   "other": {
    "A": "<p>Multiplying <span class=\"fl-inline\">|\\sigma|</span> by the full exterior field includes the surface element's own field. Use the average field across the surface.</p>",
    "B": "<p>The force uses <span class=\"fl-inline\">E/2</span> but the surface charge magnitude is <span class=\"fl-inline\">\\epsilon_0 E</span>. Halving both factors undercounts the pressure.</p>",
