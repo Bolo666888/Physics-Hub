@@ -103,6 +103,10 @@ async function visit({key, lessons, answers, mode}) {
       count.checks++;
     }
     requireTrue(hides.length === checks, 'wrong number of checks');
+    if (/^\d+$/.test(id)) {
+      requireTrue(root.querySelector('.fl-example .fl-display .katex'), 'missing displayed example equation');
+      requireTrue(root.querySelector('.fl-check .fl-panel:not([hidden]) .katex'), 'missing math in self-check answers');
+    }
     const images = root.querySelectorAll('.fl-reader img');
     await verifyImages([...images]);
     count.images += images.length;
