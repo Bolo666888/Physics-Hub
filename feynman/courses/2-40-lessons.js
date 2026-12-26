@@ -12,7 +12,7 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Compare pressure forces on opposite faces of a differential box. Their leading terms cancel and their differences give <i>-∂<sub>i</sub> p</i> times volume. Add body-force density <i>-ρ∂<sub>i</sub>φ</i> and set acceleration to zero. For constant density, the sum is one gradient, so <i>p+ρφ</i> is spatially constant in a connected static fluid. With gravity this gives <i>dp/dz=-ρ g</i>. For a compressible barotropic fluid with <i>ρ=ρ(p)</i>, integrate <i>dp/ρ+dφ=0</i> instead.</p>",
+    "body": "<p>In a rectangular fluid element of length <span class=\"fl-inline\">dx</span> and face area <span class=\"fl-inline\">A</span>, the pressure pushes inward at both ends. Expand the pressure at the second face through first order.</p><span class=\"fl-display\">F_x=[p(x)-p(x+dx)]A\\simeq-\\partial_xp\\,A\\,dx</span><p>Divide by the volume and add the body force per volume. Static balance in all three directions gives</p><span class=\"fl-display\">\\nabla p=-\\rho\\nabla\\phi.</span><p>For constant density this makes <span class=\"fl-inline\">p+\\rho\\phi</span> constant throughout a connected region. With <span class=\"fl-inline\">\\phi=gz</span> and <span class=\"fl-inline\">z</span> upward, <span class=\"fl-inline\">dp/dz=-\\rho g</span>. If the density is a function of pressure alone, divide by <span class=\"fl-inline\">\\rho(p)</span> before integrating.</p><span class=\"fl-display\">\\int_{p_1}^{p_2}\\frac{dp}{\\rho(p)}=-(\\phi_2-\\phi_1)</span><p>Pressure is continuous across an ordinary static interface with negligible surface tension. Its gradient can change when the density changes.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The center has fallen too. Averaging <span class=\"fl-inline\">r^2</span> over the circular area gives <span class=\"fl-inline\">\\int_0^R r^2(2\\pi r)\\,dr/(\\pi R^2)=R^2/2</span>. The original level lies halfway between the new center and rim heights. The rim rises by about 1.6 cm.</p>"
+   },
+   {
+    "heading": "Self-check · Compare two equal climbs",
+    "kind": "check",
+    "body": "<p>In an isothermal model atmosphere let <span class=\"fl-inline\">p=c_T^2\\rho</span> with constant <span class=\"fl-inline\">c_T</span> and take <span class=\"fl-inline\">g</span> constant. If the pressure falls by 20 percent in the first kilometer, what fraction of its starting value remains after two kilometers?</p>",
+    "answer": "<p>Substitute <span class=\"fl-inline\">\\rho=p/c_T^2</span> into the vertical balance and integrate.</p><span class=\"fl-display\">\\frac{dp}{p}=-\\frac{g}{c_T^2}\\,dz,\\qquad \\frac{p(z)}{p(0)}=e^{-gz/c_T^2}</span><p>Each equal climb multiplies pressure by the same factor. The fraction left is <span class=\"fl-inline\">0.80^2=0.64</span>. The second kilometer has a smaller absolute drop because the fluid is less dense.</p>"
    }
   ]
  },
@@ -123,7 +129,7 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>In steady flow the local time derivative vanishes. Dotting <b><i>ω</i></b> <i>×</i> <b><i>v</i></b> <i>+</i> ∇ <i>(v<sup>2</sup>/2)=-</i> ∇ <i>(p/ρ)-</i> ∇ <i>φ</i> with <b><i>v</i></b> eliminates the cross product. The directional derivative of <i>B</i> along <b><i>v</i></b> is therefore zero. Pressure work can give the same result for a stream tube: equal mass crosses two sections, and inlet pressure work minus outlet pressure work changes kinetic plus potential energy. For barotropic variable density, replace <i>p/ρ</i> by <i>∫ dp/ρ</i>.</p>",
+    "body": "<p>In a steady inviscid flow the velocity at a fixed point is time independent, but a moving parcel can accelerate. Use <span class=\"fl-inline\">\\boldsymbol\\omega=\\nabla\\times\\mathbf v</span> to separate its convective acceleration.</p><span class=\"fl-display\">(\\mathbf v\\cdot\\nabla)\\mathbf v=\\nabla(v^2/2)+\\boldsymbol\\omega\\times\\mathbf v</span><p>Euler’s equation with constant density and a conservative body force therefore gives</p><span class=\"fl-display\">\\nabla B=\\mathbf v\\times\\boldsymbol\\omega,\\qquad B=\\frac p\\rho+\\frac{v^2}{2}+\\phi.</span><p>The right side is perpendicular to <span class=\"fl-inline\">\\mathbf v</span>. It follows that <span class=\"fl-inline\">\\mathbf v\\cdot\\nabla B=0</span> along a streamline. If the flow is irrotational, the full gradient vanishes throughout each connected region.</p><p>For a stream tube carrying a mass <span class=\"fl-inline\">dm</span>, the net pressure work is <span class=\"fl-inline\">(p_1-p_2)dm/\\rho</span>. It supplies the increase in kinetic and potential energies of that mass. In a barotropic compressible flow the corresponding pressure contribution to <span class=\"fl-inline\">B</span> is <span class=\"fl-inline\">\\int dp/\\rho(p)</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -157,6 +163,17 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The outlet drop still fixes the speed, so it remains about 6.3 m/s. The extra meter lowers the crest pressure by another 9.8 kPa to about 42 kPa absolute. Vapor formation can interrupt the liquid column if the pressure approaches the vapor pressure.</p>"
+   },
+   {
+    "heading": "Worked Example · Compare two streamlines of a rotating bucket",
+    "kind": "example",
+    "body": "<p>View the spinning water from the laboratory. Its velocity is <span class=\"fl-inline\">v_\\theta=\\Omega r</span>. At a common height inside the water, is <span class=\"fl-inline\">B</span> the same on circles of radii <span class=\"fl-inline\">0.10</span> and <span class=\"fl-inline\">0.20\\,\\mathrm m</span>? Take <span class=\"fl-inline\">\\Omega=4.0\\,\\mathrm{rad/s}</span> and neglect viscous stresses in the established rotation.</p><p><b>Solution.</b> Inward centripetal acceleration requires a pressure increasing outward, <span class=\"fl-inline\">dp/dr=\\rho\\Omega^2r</span>. Integrate between the two circles. The kinetic term changes by the same amount.</p><span class=\"fl-display\">\\frac{p_2-p_1}{\\rho}=\\frac{\\Omega^2}{2}(r_2^2-r_1^2)=0.24\\,\\mathrm{J/kg}</span><span class=\"fl-display\">B_2-B_1=\\Omega^2(r_2^2-r_1^2)=0.48\\,\\mathrm{J/kg}</span><p>Each circle has constant <span class=\"fl-inline\">B</span> along it. The radial difference is allowed because solid rotation has vorticity <span class=\"fl-inline\">2\\Omega\\hat{\\mathbf z}</span>.</p>"
+   },
+   {
+    "heading": "Self-check · Replace solid rotation by a free vortex",
+    "kind": "check",
+    "body": "<p>In an annulus at the same height let <span class=\"fl-inline\">v_\\theta=C/r</span> with constant <span class=\"fl-inline\">C</span>. The pressure still rises outward. What now happens to <span class=\"fl-inline\">B</span> between circles?</p>",
+    "answer": "<p>Radial balance gives <span class=\"fl-inline\">dp/dr=\\rho v_\\theta^2/r=\\rho C^2/r^3</span>. This time the kinetic term decreases outward.</p><span class=\"fl-display\">\\frac{dB}{dr}=\\frac{C^2}{r^3}+\\frac{d}{dr}\\left(\\frac{C^2}{2r^2}\\right)=0</span><p>The free vortex is irrotational away from its core, so the Bernoulli constant is shared by these streamlines despite their different speeds.</p>"
    }
   ]
  },
