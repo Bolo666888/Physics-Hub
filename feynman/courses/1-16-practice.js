@@ -519,24 +519,24 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Which wording best follows modern particle-physics convention?</p>",
+   "prompt": "<p>Which statement consistently uses invariant mass to describe the same free massive particle in different inertial frames?</p>",
    "choices": [
     "A particle's mass rises with speed, and its total energy remains fixed.",
     "Rest mass and relativistic mass are two independent intrinsic properties.",
     "Mass means <i>E/c<sup>2</sup></i> in every sentence.",
-    "Invariant mass <i>m</i> is fixed; energy <i>E=γ mc<sup>2</sup></i> and momentum <b><i>p</i></b><i>=γ m</i><b><i>v</i></b> depend on frame."
+    "The mass <span class=\"fl-inline\">m</span> is unchanged. Energy <span class=\"fl-inline\">E=\\gamma mc^2</span> and momentum <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v</span> depend on the frame."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>For a force parallel to a particle's velocity, which relation holds in one inertial frame?</p>",
+   "prompt": "<p>For a force parallel to a massive particle's velocity, which relation between force and coordinate acceleration holds at arbitrary speed in one inertial frame?</p>",
    "choices": [
-    "<i>F<sub>∥</sub>=ma<sub>∥</sub></i>",
-    "<i>F<sub>∥</sub>=γ ma<sub>∥</sub></i>",
-    "<i>F<sub>∥</sub>=γ<sup>2</sup>ma<sub>∥</sub></i>",
-    "<i>F<sub>∥</sub>=γ<sup>3</sup>ma<sub>∥</sub></i>"
+    "<span class=\"fl-inline\">F_\\parallel=ma_\\parallel</span>",
+    "<span class=\"fl-inline\">F_\\parallel=\\gamma ma_\\parallel</span>",
+    "<span class=\"fl-inline\">F_\\parallel=\\gamma^2ma_\\parallel</span>",
+    "<span class=\"fl-inline\">F_\\parallel=\\gamma^3ma_\\parallel</span>"
    ],
    "section": "4"
   },
@@ -546,7 +546,7 @@ Feynman.add('1-16', 'practice', {
    "prompt": "<p>Which statement correctly marks the domain of the Chapter 16 twin analysis?</p>",
    "choices": [
     "Special relativity cannot treat accelerated worldlines at all.",
-    "Flat-spacetime proper time handles accelerated paths, while gravity or curved spacetime requires general relativity.",
+    "Special relativity handles accelerated paths in flat spacetime. Significant spacetime curvature requires general relativity.",
     "Any turnaround automatically creates spacetime curvature.",
     "A gravitational potential is required for all time dilation."
    ],
@@ -555,10 +555,10 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>For an isolated reaction, the <i>Q</i>-value in the center-of-momentum frame is most directly related to</p>",
+   "prompt": "<p>For a reaction between free massive particles with no radiation, which quantity defines the reaction <span class=\"fl-inline\">Q</span>-value?</p>",
    "choices": [
     "the laboratory coordinate time of collision.",
-    "the difference between initial and final total rest-energy requirements.",
+    "The initial sum of particle rest energies minus the final sum.",
     "the velocity of the chosen observer.",
     "the sum of momenta without their directions."
    ],
@@ -567,7 +567,7 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Which collision can convert kinetic energy into increased composite invariant mass?</p>",
+   "prompt": "<p>Which process can leave one object with invariant mass greater than the sum of the incoming particles' individual rest masses by retaining their kinetic energy?</p>",
    "choices": [
     "A perfectly elastic collision with unchanged internal states only",
     "Uniform motion of a single free particle",

@@ -432,7 +432,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-44": {
   "answer": "D",
   "page": 14,
-  "why": "<p>This convention keeps <i>m<sup>2</sup>c<sup>4</sup>=E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup></i> invariant and explicitly labels changing components.</p><p><b>Diagnostic note.</b> Historical formulas remain correct when translated consistently, but invariant-mass language makes conservation and composite systems clearer.</p>",
+  "why": "<p>Compare two observers describing the same free massive particle. In the rest frame <span class=\"fl-inline\">E=mc^2</span> and <span class=\"fl-inline\">\\mathbf p=\\mathbf0</span>. In another frame it has velocity <span class=\"fl-inline\">\\mathbf v</span> and the measured energy and momentum are</p><span class=\"fl-display\">E=\\gamma mc^2,\\qquad \\mathbf p=\\gamma m\\mathbf v.</span><p>Both observers obtain <span class=\"fl-inline\">m</span> by taking <span class=\"fl-inline\">\\sqrt{E^2-p^2c^2}/c^2</span>. Calling <span class=\"fl-inline\">E/c^2</span> the mass would instead assign different values in the two frames.</p>",
   "other": {
    "A": "<p>Total energy changes between frames and in interactions; modern terminology does not make intrinsic mass rise with speed.</p>",
    "B": "<p>\"Relativistic mass\" is an older name for <i>E/c<sup>2</sup></i>, not a second intrinsic property.</p>",
@@ -442,17 +442,17 @@ Feynman.add('1-16', 'answers', {
  "MCQ-45": {
   "answer": "D",
   "page": 14,
-  "why": "<p>For collinear force and velocity, <i>dp/dt=m d(γ v)/dt=γ<sup>3</sup>ma<sub>∥</sub></i>.</p><p><b>Diagnostic note.</b> For the same applied parallel force, coordinate acceleration decreases strongly as speed approaches <i>c</i>; the particle never crosses the light-speed boundary.</p>",
+  "why": "<p>For motion along a line take <span class=\"fl-inline\">v</span> and <span class=\"fl-inline\">a_\\parallel</span> as signed components. Since <span class=\"fl-inline\">\\gamma</span> depends on the speed, differentiating <span class=\"fl-inline\">p=\\gamma mv</span> gives two terms.</p><span class=\"fl-display\">F_\\parallel=m\\left(\\gamma a_\\parallel+v\\dot\\gamma\\right),</span><span class=\"fl-display\">\\dot\\gamma=\\gamma^3va_\\parallel/c^2.</span><p>Combining them gives <span class=\"fl-inline\">\\gamma+\\gamma^3v^2/c^2=\\gamma^3</span>. Thus <span class=\"fl-inline\">F_\\parallel=\\gamma^3ma_\\parallel</span>. At <span class=\"fl-inline\">\\gamma=2</span> a given force produces only one eighth of its low-speed acceleration.</p>",
   "other": {
    "A": "<p>This is the Newtonian relation and omits velocity dependence.</p>",
-   "B": "<p>The factor <i>γ</i> applies to transverse acceleration for the parallel-force special decomposition.</p>",
-   "C": "<p>Differentiating <i>γ</i> produces one additional factor beyond <i>γ<sup>2</sup></i>.</p>"
+   "B": "<p>This is the transverse factor. For longitudinal acceleration, the speed changes and so does <span class=\"fl-inline\">\\gamma</span>.</p>",
+   "C": "<p>At <span class=\"fl-inline\">\\gamma=2</span> this predicts a force four times <span class=\"fl-inline\">ma_\\parallel</span>. The product rule gives a factor of eight.</p>"
   }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Acceleration does not by itself require curved spacetime; gravity and curvature call for general relativity when their effects matter.</p><p><b>Diagnostic note.</b> An accelerating coordinate description may resemble a gravitational field locally, but distinguish coordinate effects from actual spacetime curvature.</p>",
+  "why": "<p>Choose one inertial coordinate system for the entire trip. Break the accelerated path into infinitesimal segments and sum their proper times.</p><span class=\"fl-display\">\\tau=\\int_{t_i}^{t_f}\\sqrt{1-v(t)^2/c^2}\\,dt.</span><p>Acceleration changes the velocity history in this integral. A turnaround in flat spacetime therefore fits within special relativity. When spacetime curvature matters, elapsed time must be computed using the actual spacetime metric.</p>",
   "other": {
    "A": "<p>Special relativity handles arbitrary worldlines in flat spacetime by integrating proper time and applying local dynamics.</p>",
    "C": "<p>A rocket turning in otherwise flat spacetime does not create global curvature merely by accelerating.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The <i>Q</i>-value compares the rest-energy content of initial and final products; its sign indicates whether kinetic energy may be released or must be supplied.</p><p><b>Diagnostic note.</b> Threshold calculations still require momentum conservation; supplying a positive rest-energy deficit is necessary but may not be sufficient in a fixed-target frame.</p>",
+  "why": "<p>Add the individual rest energies on each side of the reaction. Define <span class=\"fl-inline\">Q</span> using the initial sum minus the final sum.</p><span class=\"fl-display\">Q=\\left(\\sum_{\\rm in}m_i-\\sum_{\\rm out}m_j\\right)c^2.</span><p>For a complete set of massive products, energy conservation gives <span class=\"fl-inline\">K_{\\rm out}-K_{\\rm in}=Q</span>. Positive <span class=\"fl-inline\">Q</span> releases energy. For negative <span class=\"fl-inline\">Q</span> at least <span class=\"fl-inline\">|Q|</span> must be supplied, and a fixed target may require more beam energy to accommodate recoil.</p>",
   "other": {
    "A": "<p>Laboratory time coordinates do not determine reaction energetics.</p>",
    "C": "<p>Although kinetic-energy allocations are frame-dependent, the rest-mass balance is not chosen by observer velocity.</p>",
@@ -472,17 +472,17 @@ Feynman.add('1-16', 'answers', {
  "MCQ-48": {
   "answer": "D",
   "page": 15,
-  "why": "<p>If no radiation escapes, lost bulk kinetic energy becomes internal energy, increasing the composite's invariant mass above the constituent-mass sum.</p><p><b>Diagnostic note.</b> \"Kinetic energy is not conserved\" does not mean energy disappears; total energy remains in the complete closed system.</p>",
+  "why": "<p>In the center-of-momentum frame let two particles of mass <span class=\"fl-inline\">m</span> approach with equal speeds and opposite momenta. If they stick with no escaping radiation, the final object is at rest and retains both particles' energies.</p><span class=\"fl-display\">Mc^2=2\\gamma mc^2,\\qquad M-2m=2(\\gamma-1)m.</span><p>The composite exceeds the sum of the original rest masses by the retained kinetic energy divided by <span class=\"fl-inline\">c^2</span>. The invariant mass of the complete isolated system was already <span class=\"fl-inline\">2\\gamma m</span> before impact and stays constant.</p>",
   "other": {
    "A": "<p>In a strictly elastic collision with unchanged internal states, the relevant rest masses remain unchanged.</p>",
-   "B": "<p>A boost changes energy components but not a free particle's invariant mass.</p>",
+   "B": "<p>A free particle has no collision partner with which to convert relative motion into stored internal energy.</p>",
    "C": "<p>Re-describing one event cannot change physical internal energy.</p>"
   }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Forces transfer energy-momentum between charges and fields, so a particle-only balance can appear incomplete.</p><p><b>Diagnostic note.</b> Before declaring a conservation failure, draw a system boundary and include radiation, fields, supports, and any unobserved products crossing it.</p>",
+  "why": "<p>An emitted light pulse of energy <span class=\"fl-inline\">E_\\gamma</span> traveling in direction <span class=\"fl-inline\">\\hat{\\mathbf n}</span> carries momentum as well as energy.</p><span class=\"fl-display\">\\mathbf p_\\gamma=\\frac{E_\\gamma}{c}\\hat{\\mathbf n}.</span><p>For an initially stationary source with no external forces, the recoiling matter has momentum <span class=\"fl-inline\">-\\mathbf p_\\gamma</span>. Adding the radiation restores zero total momentum. In more general problems include the fields, supports and any energy or momentum crossing the chosen boundary.</p>",
   "other": {
    "A": "<p>Electromagnetic fields have measurable energy density and momentum flux.</p>",
    "B": "<p>A particle's invariant mass does not automatically include arbitrarily extended external field energy.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 16,
-  "why": "<p>This workflow uses covariant conservation, calculates frame-independent checks, and catches dimensional or limiting errors.</p><p><b>Diagnostic note.</b> A final audit should verify the same invariant <i>P<sup>μ</sup> P<sub>μ</sub></i> before and after, while remembering that subsystem masses can change if energy crosses the chosen boundary.</p>",
+  "why": "<p>For example, a projectile striking a stationary target carries nonzero momentum into the collision. Add the target's rest energy to the projectile energy while retaining the projectile momentum.</p><span class=\"fl-display\">M^2c^4=(E_{\\rm beam}+m_tc^2)^2-p_{\\rm beam}^2c^2.</span><p>The final state must have this same invariant mass and the same total four-momentum. Setting <span class=\"fl-inline\">p_{\\rm beam}=0</span> recovers the sum of the two free rest masses. This check catches lost recoil terms when compared with a finite-momentum calculation.</p>",
   "other": {
    "A": "<p>Ordinary speed addition, velocity-dependent mass language, and omitted recoil obscure invariants and can violate the speed limit or momentum conservation.</p>",
    "B": "<p>Kinetic energy is not conserved in inelastic reactions, although total energy is.</p>",
