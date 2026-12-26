@@ -2,41 +2,41 @@ Feynman.add('1-18', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The center of mass is the mass-weighted position divided by total mass, <i>Σ m<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub>/M</i>.</p><p><b>Reasoning checkpoint:</b> Translate \"average\" into numerator and normalization: weighted quantity upstairs, total weight downstairs.</p>",
+  "why": "<p>The mass moment of all particles about the origin must equal the moment of the total mass <span class=\"fl-inline\">M</span> placed at <span class=\"fl-inline\">\\mathbf R</span>.</p><span class=\"fl-display\">M\\mathbf R=\\sum_i m_i\\mathbf r_i,\\qquad M=\\sum_i m_i</span><p>Divide by <span class=\"fl-inline\">M</span> to obtain the weighted average. For equal masses this reduces to the arithmetic mean.</p>",
   "other": {
-   "A": "<p>An unweighted average is valid only when all masses are equal. Different masses must contribute in proportion to their mass.</p>",
-   "B": "<p>Multiplying by <i>M</i> gives incorrect dimensions and weights the sum twice instead of normalizing it.</p>",
-   "D": "<p>A vector-position sum cannot sensibly appear in a denominator, and the expression has neither the right dimensions nor weighting.</p>"
+   "A": "<p>An unweighted average treats each location equally. It gives the midpoint of two particles even when one carries almost all the mass.</p>",
+   "B": "<p>The mass weights already sum to one after division by total mass. For <span class=\"fl-inline\">N</span> particles at the same point this extra division would move the result toward the origin.</p>",
+   "D": "<p>Doubling a mass doubles its contribution to the first mass moment. This weighting would quadruple that contribution.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>A weighted average can lie in empty space, as it does for a hoop, hollow sphere, or some curved frames.</p><p><b>Reasoning checkpoint:</b> Separate the location of material from the location representing its first mass moment.</p>",
+  "why": "<p>Put the origin at the center. For each mass element at <span class=\"fl-inline\">\\mathbf r</span> there is an equal element at <span class=\"fl-inline\">-\\mathbf r</span>, giving</p><span class=\"fl-display\">\\mathbf r\\,dm+(-\\mathbf r)\\,dm=\\mathbf0.</span><p>All pairs cancel in the first moment. Dividing by the total mass leaves <span class=\"fl-inline\">\\mathbf R=\\mathbf0</span> even when the center is empty.</p>",
   "other": {
-   "A": "<p>Center of mass is a calculated point, not a requirement that a particular atom occupy the location.</p>",
-   "B": "<p>The rim contains the material, but symmetry makes all opposite mass contributions balance at the empty geometric center.</p>",
-   "C": "<p>The center of mass is defined in static and moving configurations; rotation is not required.</p>"
+   "A": "<p>The weighted coordinates can fall between points. Two equal particles already have a center of mass halfway across the empty gap.</p>",
+   "B": "<p>Turning a uniform hoop about its center leaves its mass distribution unchanged. No point on the rim is singled out.</p>",
+   "C": "<p>Masses and positions at one instant determine the average. Its calculation needs no velocities or time average.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Summing Newton's laws cancels internal forces and gives external force equal to total mass times center-of-mass acceleration.</p><p><b>Reasoning checkpoint:</b> Treat the center of mass as the point whose particle-like mass is the system's total mass.</p>",
+  "why": "<p>Differentiate the center-of-mass definition twice. The masses are constant, so the derivatives act only on the positions.</p><span class=\"fl-display\">M\\mathbf a_{\\rm CM}=\\sum_i m_i\\mathbf a_i</span><span class=\"fl-display\">=\\sum_i\\mathbf F_{i,\\rm ext}+\\sum_i\\mathbf F_{i,\\rm int}</span><p>Every internal pair adds to zero. The remaining total is the external force, whether the particles translate together or also move relative to each other.</p>",
   "other": {
-   "B": "<p>Internal forces cancel from the total force equation for the closed Newtonian system rather than driving its center of mass.</p>",
-   "C": "<p>This reverses the role of mass and is dimensionally wrong: force divided by mass is acceleration.</p>",
-   "D": "<p>Extended bodies accelerate whenever a nonzero net external force acts; extension alone does not prevent translation.</p>"
+   "B": "<p>The internal sum vanishes in pairs even while gravity accelerates the entire system.</p>",
+   "C": "<p>With a fixed net force, doubling the mass halves the acceleration. Multiplication by <span class=\"fl-inline\">M</span> also gives the wrong units.</p>",
+   "D": "<p>Rigidity constrains particle separations. An intact ball in free fall still accelerates at <span class=\"fl-inline\">\\mathbf g</span>.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Newtonian action-reaction pairs are equal and opposite, so each internal pair contributes zero to the total force sum.</p><p><b>Reasoning checkpoint:</b> Cancellation is an ensemble statement about paired contributions, not a statement that local dynamics disappear.</p>",
+  "why": "<p>Write the force on particle 1 due to particle 2 as <span class=\"fl-inline\">\\mathbf F_{12}</span>. In the equation for <span class=\"fl-inline\">\\dot{\\mathbf p}_1+\\dot{\\mathbf p}_2</span> the corresponding internal contribution is</p><span class=\"fl-display\">\\mathbf F_{12}+\\mathbf F_{21}=\\mathbf F_{12}-\\mathbf F_{12}=\\mathbf0.</span><p>Add both particle equations before canceling the pair. In the equation for particle 1 alone only <span class=\"fl-inline\">\\mathbf F_{12}</span> is present.</p>",
   "other": {
-   "A": "<p>Internal forces can do work on parts and convert internal energy; work is not the reason their vector sum vanishes.</p>",
-   "C": "<p>Internal forces can be enormous in a stressed or colliding body; their cancellation does not mean individual forces vanish.</p>",
-   "D": "<p>Particles can accelerate substantially because of internal forces while the system center of mass follows the external-force law.</p>"
+   "A": "<p>When a compressed spring pushes two masses apart both can gain kinetic energy. Their displacements differ, so opposite forces need not cancel in the work sum.</p>",
+   "C": "<p>One mass attached to a stretched spring can feel a substantial pull. Its partner feels the opposite pull.</p>",
+   "D": "<p>Internal collisions can transfer momentum from one particle to another while leaving their sum unchanged.</p>"
   }
  },
  "MCQ-05": {
@@ -52,21 +52,21 @@ Feynman.add('1-18', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p>With zero external horizontal force, total momentum and center-of-mass velocity stay constant; craft recoil balances the astronaut's motion.</p><p><b>Reasoning checkpoint:</b> Apply the theorem to astronaut plus spacecraft, not to either subsystem alone.</p>",
+  "why": "<p>Measure both velocities in the original rest frame. The astronaut of mass <span class=\"fl-inline\">m</span> and the craft of mass <span class=\"fl-inline\">M</span> must retain zero total momentum.</p><span class=\"fl-display\">mv+MV=0,\\qquad V=-\\frac mM v.</span><p>The minus sign gives the recoil. Once the astronaut stops walking and both move together, their common velocity must again be zero.</p>",
   "other": {
-   "B": "<p>Directional intention is internal to the system and cannot supply external impulse to the combined center of mass.</p>",
-   "C": "<p>The craft must respond because the astronaut pushes it; momentum is transferred rather than disappearing.</p>",
-   "D": "<p>Equal speeds would not generally balance momentum because the masses differ, and the directions must oppose.</p>"
+   "B": "<p>The floor's forward push on the walker is balanced by the walker's backward push on the floor. There is no net external impulse.</p>",
+   "C": "<p>A large but finite craft needs a small backward velocity to carry the compensating momentum.</p>",
+   "D": "<p>Their mass-weighted displacements balance. Equal distances would require equal masses.</p>"
   }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Uniform gravity gives <i>M</i><b><i>a</i></b><i><sub>CM</sub>=M</i><b><i>g</i></b>, so the center of mass follows ordinary projectile motion.</p><p><b>Reasoning checkpoint:</b> External force determines the representative trajectory; internal rotation determines motion relative to it.</p>",
+  "why": "<p>Sum the gravitational forces. Since each mass sees the same <span class=\"fl-inline\">\\mathbf g</span>, the total force is <span class=\"fl-inline\">M\\mathbf g</span>. Integrating the center-of-mass acceleration gives</p><span class=\"fl-display\">X=X_0+V_{0x}t,\\qquad Y=Y_0+V_{0y}t-\\tfrac12gt^2.</span><p>Eliminating time with the horizontal equation gives a parabola. Rotation affects the positions of individual marks relative to this trajectory.</p>",
   "other": {
-   "A": "<p>Marked points combine the parabolic center-of-mass motion with rotation, so their trajectories generally wiggle around the parabola.</p>",
-   "B": "<p>Rotation does not screen gravity; every mass element still experiences gravitational force.</p>",
-   "D": "<p>A circle would require inward acceleration toward the launch point, which gravity does not provide.</p>"
+   "A": "<p>A rim mark moves relative to the center. Its changing offset can add loops or ripples to the projectile motion.</p>",
+   "B": "<p>Spin provides no upward force. The sum of the gravitational forces is still <span class=\"fl-inline\">M\\mathbf g</span>.</p>",
+   "D": "<p>Circular motion would require an inward acceleration whose direction changes. Uniform gravitational acceleration has fixed direction.</p>"
   }
  },
  "MCQ-08": {
@@ -74,19 +74,19 @@ Feynman.add('1-18', 'answers', {
   "page": 5,
   "why": "<p>Split each velocity as <span class=\"fl-inline\">\\mathbf v_i=\\mathbf V+\\mathbf u_i</span>, where <span class=\"fl-inline\">\\mathbf V</span> is the center-of-mass velocity. The relative momenta sum to zero, so the cross term in the kinetic energy vanishes.</p><span class=\"fl-display\">\\sum_i m_i\\mathbf u_i=\\mathbf0</span><span class=\"fl-display\">K=\\tfrac12 MV^2+\\sum_i\\tfrac12m_i u_i^2.</span><p>The second term can include rotation, vibration and other internal motion.</p>",
   "other": {
-   "A": "<p>Potential energy is not part of the kinetic-energy decomposition, and torque is not an energy term.</p>",
-   "C": "<p>Angular momentum and impulse have different dimensions and cannot be added as kinetic-energy pieces.</p>",
-   "D": "<p>A rotating body may also translate, and a nonrigid system can contain vibration and other relative motion.</p>"
+   "A": "<p>The laboratory sum already includes translation of the center of mass. Adding that term again counts it twice.</p>",
+   "C": "<p>A pair of masses vibrating along their line of centers can store relative kinetic energy with no rotation.</p>",
+   "D": "<p>A system moving together at constant speed has zero relative velocities and positive laboratory kinetic energy.</p>"
   }
  },
  "MCQ-09": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Exhaust carries mass and momentum out, so a fixed-particle derivation cannot be applied unchanged to the remaining rocket.</p><p><b>Reasoning checkpoint:</b> When material crosses a boundary, identify the open system and account for transported momentum.</p>",
+  "why": "<p>Choose a fixed mass consisting of the rocket and the fuel about to leave. In a short time the rocket of initial mass <span class=\"fl-inline\">M</span> loses positive mass <span class=\"fl-inline\">\\delta m</span> backward with relative speed <span class=\"fl-inline\">u</span>.</p><span class=\"fl-display\">Mv=(M-\\delta m)(v+\\delta v)+\\delta m(v-u)</span><p>To first order <span class=\"fl-inline\">M\\,\\delta v=u\\,\\delta m</span>. A balance on the vehicle alone must include the momentum carried across its boundary.</p>",
   "other": {
-   "A": "<p>A rocket and its remaining material still have a definable center of mass at every instant.</p>",
-   "B": "<p>Gravity may act, but the conceptual difficulty here is changing system membership, not disappearance of gravity.</p>",
-   "C": "<p>Newtonian momentum accounting applies to gas; it requires including momentum flux through a boundary.</p>"
+   "A": "<p>At each time one can still average the positions of the mass elements on board. Their membership changes with time.</p>",
+   "B": "<p>The rocket and the expelled gas together retain the initial momentum. The vehicle can speed up as the gas carries momentum away.</p>",
+   "C": "<p>The gas and vehicle exert opposite forces on each other. Thrust is internal to the combined system.</p>"
   }
  },
  "MCQ-10": {

@@ -3,48 +3,48 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which expression defines the center of mass of discrete particles?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">N</span> particles of positive masses <span class=\"fl-inline\">m_i</span> at positions <span class=\"fl-inline\">\\mathbf r_i</span>, which expression gives the center of mass for arbitrary masses?</p>",
    "choices": [
-    "<i>Σ<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub>/N</i> for every mass distribution",
-    "<i>MΣ<sub>i</sub> m<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub></i>",
-    "<i>Σ<sub>i</sub> m<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub>/Σ<sub>i</sub> m<sub>i</sub></i>",
-    "<i>Σ<sub>i</sub> m<sub>i</sub>/Σ<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub></i>"
+    "<span class=\"fl-inline\">\\dfrac{1}{N}\\sum_i\\mathbf r_i</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\sum_i m_i\\mathbf r_i}{N\\sum_i m_i}</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\sum_i m_i\\mathbf r_i}{\\sum_i m_i}</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\sum_i m_i^2\\mathbf r_i}{\\sum_i m_i^2}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>A hoop's center of mass is at its geometric center. What is important about that point?</p>",
+   "prompt": "<p>A thin circular hoop of uniform density has an empty center. What does the definition of center of mass imply?</p>",
    "choices": [
-    "It must contain one of the hoop's atoms.",
-    "It must lie on the rim because all mass is there.",
-    "It exists only while the hoop rotates.",
-    "It may lie in empty space and still be the mass-weighted position."
+    "The center of mass must coincide with a material point.",
+    "A point on the rim is selected by the hoop's orientation.",
+    "The center is the center of mass only while the hoop spins.",
+    "The center of mass is at the empty geometric center."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>For a fixed set of constant masses, which equation governs center-of-mass acceleration?</p>",
+   "prompt": "<p>A fixed set of particles has constant masses, total mass <span class=\"fl-inline\">M</span> and pairwise equal and opposite internal forces. How is its center-of-mass acceleration related to the net external force?</p>",
    "choices": [
-    "<i>M</i><b><i>a</i></b><i><sub>CM</sub>=</i><b><i>F</i></b><i><sub>ext</sub></i>",
-    "<i>M</i><b><i>a</i></b><i><sub>CM</sub>=Σ</i><b><i>F</i></b><i><sub>internal</sub></i>",
-    "<b><i>a</i></b><i><sub>CM</sub>=M</i><b><i>F</i></b><i><sub>ext</sub></i>",
-    "<b><i>a</i></b><i><sub>CM</sub>=0</i> for every extended body"
+    "<span class=\"fl-inline\">M\\mathbf a_{\\rm CM}=\\mathbf F_{\\rm ext}</span>",
+    "<span class=\"fl-inline\">M\\mathbf a_{\\rm CM}=\\sum_i\\mathbf F_{i,\\rm int}</span>",
+    "<span class=\"fl-inline\">\\mathbf a_{\\rm CM}=M\\mathbf F_{\\rm ext}</span>",
+    "<span class=\"fl-inline\">\\mathbf a_{\\rm CM}=\\mathbf0</span> whenever the body is rigid."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Why do ordinary internal forces not appear in the total linear-momentum equation of a closed Newtonian system?</p>",
+   "prompt": "<p>Why do ordinary Newtonian action-reaction pairs drop out of the total linear-momentum equation for a fixed set of particles?</p>",
    "choices": [
-    "Internal forces do no work.",
-    "Equal-and-opposite internal force pairs cancel in the sum.",
-    "Every internal force is zero.",
-    "Internal particles have no acceleration."
+    "The work of each internal pair always sums to zero.",
+    "Equal and opposite forces on different members cancel when their momentum equations are added.",
+    "Each member feels zero net internal force.",
+    "Each member's momentum is individually conserved."
    ],
    "section": "1"
   },
@@ -63,47 +63,47 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>With no external force, an astronaut walks forward inside a free spacecraft. What must occur?</p>",
+   "prompt": "<p>A spacecraft and its astronaut start at rest in an inertial frame. With negligible external force, the astronaut walks forward inside the craft. What happens during the walk?</p>",
    "choices": [
-    "The craft moves backward so the combined center of mass retains constant velocity.",
-    "The combined center of mass moves forward because the astronaut chose that direction.",
-    "The craft stays fixed while internal momentum disappears.",
-    "Both astronaut and craft move forward with equal speeds."
+    "The craft moves backward so their combined center of mass stays fixed.",
+    "The combined center of mass moves forward but more slowly than the astronaut.",
+    "The craft stays at rest because its mass is much larger.",
+    "The craft and astronaut must move equal distances in opposite directions for any mass ratio."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which statement about a tumbling projectile is correct when air drag is negligible and gravity is uniform?</p>",
+   "prompt": "<p>A rigid projectile tumbles after launch with nonzero horizontal velocity. Assume uniform gravity and negligible drag. Which path is guaranteed?</p>",
    "choices": [
-    "Every marked point follows the same parabola.",
-    "Rotation eliminates gravitational acceleration.",
-    "Its center of mass follows a projectile parabola despite internal rotation.",
-    "Its center of mass follows a circle around the launch point."
+    "Every painted mark follows a translated copy of a single parabola.",
+    "The center follows a straight line if the spin is fast enough.",
+    "The center of mass follows a parabola regardless of the tumbling.",
+    "The center of mass moves in a circle about the launch point."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>The total kinetic energy of a many-particle system can be separated into</p>",
+   "prompt": "<p>Which split of the total kinetic energy is valid for an arbitrary Newtonian many-particle system, including one that can deform?</p>",
    "choices": [
-    "potential energy plus torque.",
+    "Center-of-mass kinetic energy plus the sum of all laboratory kinetic energies.",
     "center-of-mass translational energy plus kinetic energy relative to the center of mass.",
-    "angular momentum plus force impulse.",
-    "only rotational energy, regardless of translation."
+    "Center-of-mass kinetic energy plus only the energy of rigid rotation.",
+    "The sum of kinetic energies relative to the center of mass alone."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Why must a rocket be treated carefully if the \"system\" is only the remaining rocket?</p>",
+   "prompt": "<p>A rocket ejects gas while traveling in free space. Why does the remaining vehicle require extra care in a momentum balance?</p>",
    "choices": [
-    "Its center of mass does not exist.",
-    "Gravity always vanishes during propulsion.",
-    "Newton's laws fail for gases.",
+    "A changing mass has no instantaneous center of mass.",
+    "Momentum conservation requires the rocket's speed to stay fixed.",
+    "The net force on the combined rocket and gas equals the thrust on the vehicle.",
     "Mass and momentum cross the system boundary with the exhaust."
    ],
    "section": "1"
