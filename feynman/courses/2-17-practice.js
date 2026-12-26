@@ -389,10 +389,10 @@ Feynman.add('2-17', 'practice', {
    "page": 12,
    "prompt": "<p>For two long coaxial air-core solenoids with common area <span class=\"fl-inline\">A</span>, overlap length <span class=\"fl-inline\">\\ell</span> and turn densities <span class=\"fl-inline\">n_1,n_2</span>, what is the approximate magnitude of their mutual inductance?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mu_0 A/(n_1n_2\\ell)</span>",
+    "<span class=\"fl-inline\">\\mu_0 n_1^2 A\\ell</span>",
     "<span class=\"fl-inline\">\\mu_0 n_1n_2A\\ell</span>",
-    "<span class=\"fl-inline\">n_1+n_2</span>",
-    "<span class=\"fl-inline\">\\mu_0 n_1A/n_2</span>"
+    "<span class=\"fl-inline\">\\mu_0 n_2^2 A\\ell</span>",
+    "<span class=\"fl-inline\">2\\mu_0 n_1n_2 A\\ell</span>"
    ],
    "section": "6"
   },
@@ -403,7 +403,7 @@ Feynman.add('2-17', 'practice', {
    "choices": [
     "The tesla.",
     "The weber per second.",
-    "The coulomb.",
+    "The weber.",
     "The henry."
    ],
    "section": "6"
@@ -413,9 +413,9 @@ Feynman.add('2-17', 'practice', {
    "page": 13,
    "prompt": "<p>What reciprocity relation holds for two fixed, separate wire loops in vacuum with consistent winding orientations?</p>",
    "choices": [
-    "<span class=\"fl-inline\">M_{12}M_{21}=0</span>",
+    "<span class=\"fl-inline\">M_{12}/M_{21}=L_1/L_2</span> for nonzero coupling.",
     "<span class=\"fl-inline\">M_{12}=M_{21}</span>",
-    "<span class=\"fl-inline\">M_{12}=L_1+L_2</span>",
+    "<span class=\"fl-inline\">M_{12}=M_{21}</span> only if the two windings have equal numbers of turns.",
     "<span class=\"fl-inline\">M_{12}=-M_{21}</span> for every orientation"
    ],
    "section": "6"
@@ -425,22 +425,22 @@ Feynman.add('2-17', 'practice', {
    "page": 13,
    "prompt": "<p>Why does reciprocity follow for a fixed lossless linear system whose flux linkages are derivatives of a smooth magnetic coenergy?</p>",
    "choices": [
-    "Because the fields vanish outside wires.",
-    "Because every coil has the same resistance.",
+    "Because the two flux linkages are equal for any pair of currents.",
+    "Because lossless coils must have equal self-inductances.",
     "A single magnetic-energy function must have equal mixed derivatives.",
-    "Because inductance is defined as current divided by voltage."
+    "Because differentiating once with respect to each current removes all interaction terms."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>How is self-inductance defined for a linear fixed circuit?</p>",
+   "prompt": "<p>For a linear coil of fixed geometry, let <span class=\"fl-inline\">\\lambda_{\\rm self}</span> denote the linkage due to the coil's own current. Which relation defines its self-inductance?</p>",
    "choices": [
-    "<span class=\"fl-inline\">L=RI</span>",
-    "<span class=\"fl-inline\">L=dI/dt</span> alone",
+    "<span class=\"fl-inline\">L=I/\\lambda_{\\rm self}</span> at nonzero current.",
+    "<span class=\"fl-inline\">L=d\\lambda_{\\rm self}/dt</span>",
     "<span class=\"fl-inline\">\\lambda_{\\rm self}=LI</span>",
-    "<span class=\"fl-inline\">L=I^2R</span>"
+    "<span class=\"fl-inline\">\\lambda_{\\rm self}=LI^2/2</span>"
    ],
    "section": "7"
   },
@@ -450,7 +450,7 @@ Feynman.add('2-17', 'practice', {
    "prompt": "<p>Two fixed linear coils have self-inductances <span class=\"fl-inline\">L_1,L_2</span> and signed mutual inductance <span class=\"fl-inline\">M</span> defined by <span class=\"fl-inline\">\\Lambda_1=L_1I_1+MI_2</span>. Which pair of induced emfs follows for reciprocal coils?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mathcal E_1=-L_1\\dot I_1</span> and <span class=\"fl-inline\">\\mathcal E_2=-L_2\\dot I_2</span> for every <span class=\"fl-inline\">M</span>",
-    "<span class=\"fl-inline\">\\mathcal E_1=-R_1 I_2</span> and <span class=\"fl-inline\">\\mathcal E_2=-R_2 I_1</span>",
+    "<span class=\"fl-inline\">\\mathcal E_1=-L_1\\dot I_1+M\\dot I_2</span> and <span class=\"fl-inline\">\\mathcal E_2=-M\\dot I_1-L_2\\dot I_2</span>",
     "<span class=\"fl-inline\">\\mathcal E_1=-L_1\\dot I_1-M\\dot I_2</span> and <span class=\"fl-inline\">\\mathcal E_2=-M\\dot I_1-L_2\\dot I_2</span>",
     "<span class=\"fl-inline\">\\mathcal E_1=L_1I_1+MI_2</span> and <span class=\"fl-inline\">\\mathcal E_2=MI_1+L_2I_2</span>"
    ],
@@ -459,11 +459,11 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>In the mechanical analogy for an ideal inductor, current corresponds most closely to what?</p>",
+   "prompt": "<p>In the analogy where voltage corresponds to force, what mechanical variable corresponds to inductor current?</p>",
    "choices": [
-    "Friction coefficient.",
+    "A coefficient of viscous friction.",
     "Velocity.",
-    "Potential energy height.",
+    "Acceleration.",
     "Position."
    ],
    "section": "7"
@@ -476,19 +476,19 @@ Feynman.add('2-17', 'practice', {
     "Resistance.",
     "Current.",
     "Inductance.",
-    "Charge alone."
+    "The capacitance."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>Why should one not call <i>LI</i> literal mechanical momentum?</p>",
+   "prompt": "<p>In the force–voltage analogy, what is the physical status of <span class=\"fl-inline\">LI</span> for a linear coil of constant inductance?</p>",
    "choices": [
-    "The equations have corresponding forms, while the quantities have different dimensions and physical meanings.",
-    "Because inductance has no units.",
-    "Because analogies are forbidden in physics.",
-    "Because <i>LI</i> is always zero."
+    "It is flux linkage, with a rate equation like momentum's but different units and physical meaning.",
+    "It is mechanical momentum expressed in electrical units, since <span class=\"fl-inline\">L</span> is a mass.",
+    "It is the energy stored by the coil.",
+    "It is the electrical analog of displacement because it integrates current."
    ],
    "section": "7"
   },

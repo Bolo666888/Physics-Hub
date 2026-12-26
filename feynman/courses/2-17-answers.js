@@ -324,9 +324,9 @@ Feynman.add('2-17', 'answers', {
   "page": 23,
   "why": "<p>The first long solenoid gives an approximately uniform interior field <span class=\"fl-inline\">B_1=\\mu_0 n_1I_1</span>. Each of the <span class=\"fl-inline\">n_2\\ell</span> overlapping turns of the second links flux <span class=\"fl-inline\">B_1A</span>. Divide the total linkage by <span class=\"fl-inline\">I_1</span>.</p><span class=\"fl-display\">|M|=\\frac{n_2\\ell B_1A}{I_1}=\\mu_0 n_1n_2A\\ell.</span><p>Interchanging the two windings leaves the magnitude unchanged.</p>",
   "other": {
-   "A": "<p>All winding and length dependences are inverted.</p>",
-   "C": "<p>This lacks inductance units and field geometry.</p>",
-   "D": "<p>Mutual linkage grows, not shrinks, with secondary turns.</p>"
+   "A": "<p>This is the approximate self-inductance of the overlapping length of the first solenoid. The receiving winding contributes its own turn density <span class=\"fl-inline\">n_2</span> to the mutual linkage.</p>",
+   "C": "<p>The first coil generates the applied field, so its turns per meter must also enter the response. This expression would give a finite coupling even as <span class=\"fl-inline\">n_1</span> tends to zero.</p>",
+   "D": "<p>Computing the reciprocal linkage by interchanging coils gives the same mutual inductance a second way. These are two evaluations of the same coefficient.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('2-17', 'answers', {
   "page": 23,
   "why": "<p>Inductance is flux linkage per current. Equivalently, <span class=\"fl-inline\">|\\mathcal E|=L|dI/dt|</span> shows that a change of one ampere per second through one henry induces one volt in magnitude.</p><span class=\"fl-display\">1\\,\\mathrm H=1\\,\\mathrm{Wb/A}=1\\,\\mathrm{V\\,s/A}.</span>",
   "other": {
-   "A": "<p>Tesla measures magnetic field.</p>",
-   "B": "<p>That is a volt, not an inductance.</p>",
-   "C": "<p>Coulomb measures charge.</p>"
+   "A": "<p>A tesla is magnetic flux per area. To obtain an inductance, integrate the field over the linked area, sum the turns and divide by current.</p>",
+   "B": "<p>A weber per second is a volt. Dividing voltage by a rate of change of current gives <span class=\"fl-inline\">\\mathrm{V\\,s/A}</span>, the inductance unit.</p>",
+   "C": "<p>A weber measures flux. The defining relation <span class=\"fl-inline\">\\lambda=LI</span> also requires division by amperes to recover <span class=\"fl-inline\">L</span>.</p>"
   }
  },
  "MCQ-35": {
@@ -344,9 +344,9 @@ Feynman.add('2-17', 'answers', {
   "page": 24,
   "why": "<p>In vacuum, let <span class=\"fl-inline\">r_{12}=|\\mathbf r_1-\\mathbf r_2|</span> be the separation of two oriented wire elements. For distinct loops the mutual coefficient is</p><span class=\"fl-display\">M=\\frac{\\mu_0}{4\\pi}\\oint_{C_1}\\oint_{C_2}\\frac{d\\boldsymbol\\ell_1\\cdot d\\boldsymbol\\ell_2}{r_{12}}.</span><p>The distance and the dot product are symmetric when the loop labels are exchanged. Hence <span class=\"fl-inline\">M_{12}=M_{21}</span> for consistent orientations.</p>",
   "other": {
-   "A": "<p>Separated circuits can have nonzero reciprocal coupling.</p>",
-   "C": "<p>Mutual coupling is not generally the sum of self-inductances.</p>",
-   "D": "<p>A consistent dot or orientation convention permits a common signed mutual inductance.</p>"
+   "A": "<p>Different self-inductances can arise from unequal turns or wire geometry. The mutual integral contains one element from each winding and stays symmetric when their roles reverse.</p>",
+   "C": "<p>Adding a turn to either winding contributes a new set of coupled pairs to both mutual measurements. The symmetry applies to each pair separately.</p>",
+   "D": "<p>Interchanging source and receiver leaves the dot product in the mutual integral fixed. Reversing the reference on one winding changes the signs of both reciprocal coefficients together.</p>"
   }
  },
  "MCQ-36": {
@@ -354,9 +354,9 @@ Feynman.add('2-17', 'answers', {
   "page": 25,
   "why": "<p>In a lossless linear system at fixed geometry, magnetic coenergy <span class=\"fl-inline\">W'</span> equals stored magnetic energy. Its current derivatives give the flux linkages <span class=\"fl-inline\">\\lambda_i=\\partial W'/\\partial I_i</span>. Equality of mixed derivatives therefore implies</p><span class=\"fl-display\">\\frac{\\partial\\lambda_1}{\\partial I_2}=\\frac{\\partial\\lambda_2}{\\partial I_1}.</span><p>These derivatives are the mutual coefficients.</p>",
   "other": {
-   "A": "<p>Magnetic fields extend through space.</p>",
-   "B": "<p>Reciprocity does not require equal resistance.</p>",
-   "D": "<p>Inductance relates linkage to current and emf to current rate.</p>"
+   "A": "<p>Linkages include different self terms. Reciprocity compares the derivative of one winding's linkage with respect to the other winding's current.</p>",
+   "B": "<p>Self-inductances are the diagonal second derivatives of coenergy. A symmetric Hessian can have unequal diagonal entries.</p>",
+   "D": "<p>The term <span class=\"fl-inline\">MI_1I_2</span> has mixed derivative <span class=\"fl-inline\">M</span>. Differentiating in either order gives that same nonzero coefficient for coupled coils.</p>"
   }
  },
  "MCQ-37": {
@@ -364,9 +364,9 @@ Feynman.add('2-17', 'answers', {
   "page": 25,
   "why": "<p>Isolate the linkage produced by the winding's own current. For fixed geometry and a linear magnetic response it is proportional to that current.</p><span class=\"fl-display\">\\lambda_{\\rm self}=LI,\\qquad L=\\frac{d\\lambda_{\\rm self}}{dI}.</span><p>The derivative gives the same constant even at <span class=\"fl-inline\">I=0</span>, where the ratio would be undefined.</p>",
   "other": {
-   "A": "<p>This has voltage units, not henries.</p>",
-   "B": "<p>Current rate is not a geometric circuit property.</p>",
-   "D": "<p>That is resistive power.</p>"
+   "A": "<p>This gives amperes per weber. Inductance measures how much linkage is produced by a given current, with units of webers per ampere.</p>",
+   "B": "<p>The linkage rate sets the induced emf up to its sign. Dividing that rate by the current rate when it is nonzero gives the self-inductance.</p>",
+   "D": "<p>The right side has energy units and is unchanged by current reversal. Linkage in a linear coil reverses with the current.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('2-17', 'answers', {
   "page": 26,
   "why": "<p>Write the two flux linkages as <span class=\"fl-inline\">\\Lambda_1=L_1I_1+MI_2</span> and <span class=\"fl-inline\">\\Lambda_2=MI_1+L_2I_2</span>. For fixed coils the coefficients stay constant. Faraday’s law gives <span class=\"fl-inline\">\\mathcal E_i=-d\\Lambda_i/dt</span>, so each coil responds to its own current change and the other coil’s current change.</p><span class=\"fl-display\">\\mathcal E_1=-L_1\\dot I_1-M\\dot I_2,\\qquad\\mathcal E_2=-M\\dot I_1-L_2\\dot I_2.</span><p>For example, if only the first current ramps up, the second coil develops <span class=\"fl-inline\">-M\\dot I_1</span> even when its own current stays fixed.</p>",
   "other": {
-   "A": "<p>The other winding changes the linkage too. These formulas work for uncoupled coils or when the omitted derivatives vanish.</p>",
-   "B": "<p>A fixed current in the other winding can produce a voltage drop across its own resistance, but it produces no changing flux in this winding.</p>",
-   "D": "<p>These sums are flux linkages in weber turns. An induced emf in volts requires the negative time derivative of that linkage.</p>"
+   "A": "<p>These are the self terms alone. With coil 1 open, a changing current in coil 2 can still induce the emf <span class=\"fl-inline\">-M\\dot I_2</span> in coil 1.</p>",
+   "B": "<p>The same signed <span class=\"fl-inline\">M</span> appears in both linkages by reciprocity. The minus sign of Faraday's law acts on both mutual terms, so flipping just one violates the stated convention.</p>",
+   "D": "<p>Those expressions give the flux linkages. A constant current pair can maintain finite linkage indefinitely while the induced emfs are zero.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('2-17', 'answers', {
   "page": 26,
   "why": "<p>Compare the ideal inductor relation with Newton's law for a constant mass,</p><span class=\"fl-display\">V=L\\,\\frac{dI}{dt},\\qquad F=m\\,\\frac{dv}{dt}.</span><p>With voltage corresponding to force, current corresponds to velocity. The integrated current, charge, then plays the role of position.</p>",
   "other": {
-   "A": "<p>Resistance corresponds to damping.</p>",
-   "C": "<p>Current is the evolving rate-like state variable here.</p>",
-   "D": "<p>Capacitor charge is the closer positional analogue.</p>"
+   "A": "<p>A drag coefficient multiplies velocity to produce a dissipative force, just as resistance multiplies current to produce a voltage drop. The current is the evolving variable.</p>",
+   "C": "<p>The time derivative of the current corresponds to the time derivative of velocity. The applied voltage controls that derivative through <span class=\"fl-inline\">L</span>.</p>",
+   "D": "<p>Position is the time integral of velocity. Its electrical counterpart is transported charge, <span class=\"fl-inline\">\\int I\\,dt</span>.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('2-17', 'answers', {
   "page": 27,
   "why": "<p>In the force–voltage analogy the same applied voltage produces a smaller current slope when <span class=\"fl-inline\">L</span> is larger, just as the same force produces smaller acceleration for larger mass. The energy comparison confirms the mapping,</p><span class=\"fl-display\">\\tfrac12 LI^2\\ \\longleftrightarrow\\ \\tfrac12 mv^2.</span>",
   "other": {
-   "A": "<p>Resistance maps to viscous damping.</p>",
-   "B": "<p>Current maps to velocity.</p>",
-   "D": "<p>Charge is an integrated electrical coordinate, not inertia parameter.</p>"
+   "A": "<p>A resistance converts power <span class=\"fl-inline\">I^2R</span> to heat. The analogous element is a damping coefficient, whereas an ideal mass stores kinetic energy.</p>",
+   "B": "<p>Current is the quantity whose rate of change is controlled by the applied voltage. Its mechanical partner is velocity, leaving a separate coefficient to represent inertia.</p>",
+   "D": "<p>For a capacitor the voltage is <span class=\"fl-inline\">Q/C</span>. With charge corresponding to displacement, <span class=\"fl-inline\">1/C</span> plays the role of a spring constant.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('2-17', 'answers', {
   "page": 27,
   "why": "<p>Integrating the voltage law for constant inductance gives <span class=\"fl-inline\">\\Delta(LI)=\\int V\\,dt</span>. It resembles the impulse relation <span class=\"fl-inline\">\\Delta(mv)=\\int F\\,dt</span>. The units distinguish the quantities,</p><span class=\"fl-display\">[LI]=\\mathrm{V\\,s}=\\mathrm{Wb},\\qquad [mv]=\\mathrm{kg\\,m/s}.</span><p>Flux linkage is a useful circuit analog of momentum.</p>",
   "other": {
-   "B": "<p>Inductance has henry units.</p>",
-   "C": "<p>Analogies are useful when their limits are stated.</p>",
-   "D": "<p>It is generally nonzero when current flows.</p>"
+   "B": "<p>The coefficient <span class=\"fl-inline\">L</span> has units <span class=\"fl-inline\">\\mathrm{V\\,s/A}</span>. The product <span class=\"fl-inline\">LI</span> is a weber and cannot be identified with a momentum in <span class=\"fl-inline\">\\mathrm{kg\\,m/s}</span> by a change of unit prefix.</p>",
+   "C": "<p>Stored energy is quadratic in current and is unchanged by reversal. The linkage <span class=\"fl-inline\">LI</span> changes sign with current.</p>",
+   "D": "<p>With constant <span class=\"fl-inline\">L</span> the change in <span class=\"fl-inline\">LI</span> integrates the voltage. The integral of current is the transferred charge, corresponding to displacement.</p>"
   }
  },
  "MCQ-42": {
