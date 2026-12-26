@@ -344,9 +344,9 @@ Feynman.add('3-05', 'answers', {
   "page": 17,
   "why": "<p>Write the final-channel amplitude together with the records as <span class=\"fl-inline\">\\sum_j a_j|m_j\\rangle</span>. Ignoring the records means evaluating the full norm,</p><span class=\"fl-display\">P=\\sum_{i,j}a_i^*a_j\\langle m_i|m_j\\rangle.</span><p>Orthogonal normalized records have <span class=\"fl-inline\">\\langle m_i|m_j\\rangle=\\delta_{ij}</span>, leaving <span class=\"fl-inline\">\\sum_j|a_j|^2</span>. The physical distinguishability persists without an observer reading the record.</p>",
   "other": {
-   "A": "<p>Record overlap controls the cross terms.</p>",
-   "B": "<p>No maximum-amplitude rule exists.</p>",
-   "D": "<p>Unread physical records still affect interference.</p>"
+   "A": "<p>This expression allows interference as if all three marker states coincided. Orthogonal records suppress the cross terms.</p>",
+   "B": "<p>Adding magnitudes first would make every cross term positive, even when the paths leave distinguishable records.</p>",
+   "D": "<p>The route amplitudes already include the probabilities of entering their paths. An additional average would lose two thirds of the total probability.</p>"
   }
  },
  "MCQ-36": {
@@ -354,9 +354,9 @@ Feynman.add('3-05', 'answers', {
   "page": 17,
   "why": "<p>To return to the original state the reverse amplitude is the conjugate of the outward one. Thus each path contributes a positive squared overlap to the return amplitude,</p><span class=\"fl-display\">\\mathcal A_{+S}=\\frac14+\\frac12+\\frac14=1.</span><p>Here the paths have no relative phase shifts and the common phase has been set to zero.</p>",
   "other": {
-   "A": "<p>Cancellation depends on the chosen final state.</p>",
-   "B": "<p>Equal path count does not imply probability averaging.</p>",
-   "D": "<p>Unitarity forbids an amplitude magnitude exceeding one here.</p>"
+   "A": "<p>A path with a negative outward overlap also has a negative return overlap in this convention. Its two signs cancel in the product.</p>",
+   "B": "<p>Each path contributes a squared overlap. The weights at this angle are <span class=\"fl-inline\">1/4,1/2,1/4</span>, and no averaging factor enters their sum.</p>",
+   "D": "<p>Squaring each return contribution before summing gives <span class=\"fl-inline\">1/16+1/4+1/16</span>. That is the return probability if a record distinguishes the paths.</p>"
   }
  },
  "MCQ-37": {
@@ -364,9 +364,9 @@ Feynman.add('3-05', 'answers', {
   "page": 17,
   "why": "<p>Omitting channel <span class=\"fl-inline\">m</span> replaces the identity with <span class=\"fl-inline\">I-|m\\rangle\\langle m|</span>. The reconstructed amplitude becomes</p><span class=\"fl-display\">\\langle f|i\\rangle-\\langle f|m\\rangle\\langle m|i\\rangle.</span><p>If this omission is made for all final states, their total probability is <span class=\"fl-inline\">1-|\\langle m|i\\rangle|^2</span>. The omission is harmless to a particular amplitude only when its removed contribution vanishes.</p>",
   "other": {
-   "B": "<p>No automatic rescaling follows.</p>",
-   "C": "<p>The missing contribution need not be a common phase.</p>",
-   "D": "<p>Omission removes rather than doubles a route.</p>"
+   "B": "<p>The partial sum over intermediate states acts as a projector. The discarded component's norm is missing from the output.</p>",
+   "C": "<p>The squared norm of the discarded component is already <span class=\"fl-inline\">p</span>. The surviving norm squared needs no further square.</p>",
+   "D": "<p>The removed amplitude has magnitude <span class=\"fl-inline\">\\sqrt p</span>. Orthogonal components contribute their squared magnitudes to the normalization.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('3-05', 'answers', {
   "page": 18,
   "why": "<p>In an orthonormal basis <span class=\"fl-inline\">\\langle\\phi|\\chi\\rangle=\\sum_j\\phi_j^*\\chi_j</span>. Reverse the states and conjugate,</p><span class=\"fl-display\">\\langle\\chi|\\phi\\rangle^*=\\sum_j\\chi_j\\phi_j^*=\\langle\\phi|\\chi\\rangle.</span><p>A purely imaginary overlap such as <span class=\"fl-inline\">i/2</span> becomes <span class=\"fl-inline\">-i/2</span> on reversal. Either direction gives probability <span class=\"fl-inline\">1/4</span>.</p>",
   "other": {
-   "A": "<p>Complex overlaps need not be real.</p>",
-   "B": "<p>Antisymmetry is not a universal state-overlap rule.</p>",
-   "D": "<p>An amplitude is not its squared magnitude.</p>"
+   "A": "<p>Real overlaps satisfy this equality, but reversing a purely imaginary nonzero overlap changes its sign.</p>",
+   "B": "<p>Using the same normalized ket on both sides would give <span class=\"fl-inline\">1=-1</span>. Only the imaginary part reverses sign.</p>",
+   "D": "<p>The squared magnitude gives a real transition probability. It discards the phase of the overlap and generally changes its magnitude.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('3-05', 'answers', {
   "page": 18,
   "why": "<p>Any final bra acts linearly on a prepared ket. Multiplying the entire ket by <span class=\"fl-inline\">e^{i\\gamma}</span> sends each amplitude <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">e^{i\\gamma}a</span>, so</p><span class=\"fl-display\">|e^{i\\gamma}a|^2=e^{-i\\gamma}e^{i\\gamma}|a|^2=|a|^2.</span><p>Only changing phases relative to one another could alter the interference.</p>",
   "other": {
-   "B": "<p>A phase in state space is not automatically a spatial rotation.</p>",
-   "C": "<p>Coherence is retained.</p>",
-   "D": "<p>Probabilities cannot become complex.</p>"
+   "B": "<p>A projection in a new basis is a linear combination of the components. The same factor comes out of every sum.</p>",
+   "C": "<p>The operation preserves each component's magnitude and cannot equalize unequal populations.</p>",
+   "D": "<p>The imaginary part of the phase also contributes. Its <span class=\"fl-inline\">\\sin^2\\gamma</span> term brings the factor back to one.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('3-05', 'answers', {
   "page": 19,
   "why": "<p>The matching products of test and preparation amplitudes are <span class=\"fl-inline\">1/3,1/3,-1/3</span>. Sum these before squaring,</p><span class=\"fl-display\">\\mathcal A=\\frac{1+1-1}{3}=\\frac13,</span><span class=\"fl-display\">P=|\\mathcal A|^2=\\frac19.</span><p>An incoherent mixture with the same direct populations would give <span class=\"fl-inline\">1/3</span> because its three contributions add as probabilities.</p>",
   "other": {
-   "B": "<p>Adding three squared path magnitudes gives <span class=\"fl-inline\">3(1/9)=1/3</span>, which describes a mixture. The given preparation retains the negative relative amplitude.</p>",
-   "C": "<p>Matching magnitudes does not guarantee matching phase.</p>",
-   "D": "<p>The cancellation is only partial.</p>"
+   "B": "<p>This is the overlap amplitude. The probability requires its squared magnitude, even when the overlap is real and positive.</p>",
+   "C": "<p>Matching magnitudes do not guarantee equal kets up to a common phase. The relative minus sign changes the projection.</p>",
+   "D": "<p>One negative path cancels one of the two positive paths. A third contribution of <span class=\"fl-inline\">1/3</span> remains.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('3-05', 'answers', {
   "page": 19,
   "why": "<p>Insert the identity to the left and to the right of <span class=\"fl-inline\">A</span>. First resolve the prepared ket and then project each output on the test state,</p><span class=\"fl-display\">\\langle\\chi|A|\\phi\\rangle</span><span class=\"fl-display\">=\\sum_{i,j}\\langle\\chi|j\\rangle A_{ji}\\langle i|\\phi\\rangle.</span><p>Each term is one connected route from the input through the apparatus to the final test. Sum the products before computing a probability.</p>",
   "other": {
-   "A": "<p>That gives only input normalization.</p>",
-   "C": "<p>Matrix-entry probabilities do not compose coherently.</p>",
-   "D": "<p>The terms do not represent alternative chains with matched indices.</p>"
+   "A": "<p>An input <span class=\"fl-inline\">i</span> and output <span class=\"fl-inline\">j</span> require row <span class=\"fl-inline\">j</span>, column <span class=\"fl-inline\">i</span>. Swapping the indices would apply the transpose of <span class=\"fl-inline\">A</span>.</p>",
+   "C": "<p>The final test acts as a bra. Reversing its overlap conjugates the factor involving <span class=\"fl-inline\">\\chi</span>.</p>",
+   "D": "<p>This sum discards interference between routes and has the form of a probability. The requested amplitude retains the complex products.</p>"
   }
  },
  "MCQ-42": {

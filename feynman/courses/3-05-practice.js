@@ -411,84 +411,84 @@ Feynman.add('3-05', 'practice', {
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>If an orthogonal detector record labels each intermediate path and the record is ignored, how should the final probability be formed?</p>",
+   "prompt": "<p>The three paths have amplitudes <span class=\"fl-inline\">a_j</span> for reaching one final channel. Each leaves a different orthogonal detector record. If no record is selected, what is the final probability?</p>",
    "choices": [
-    "Add the three signed path amplitudes exactly as if the records were identical.",
-    "Keep only the path with the largest amplitude and discard the others.",
-    "Add the three path probabilities; the cross terms are removed by orthogonal records.",
-    "Set the final probability to zero because nobody looked at the records."
+    "<span class=\"fl-inline\">\\left|\\sum_j a_j\\right|^2</span>",
+    "<span class=\"fl-inline\">\\left(\\sum_j |a_j|\\right)^2</span>",
+    "<span class=\"fl-inline\">\\sum_j |a_j|^2</span>",
+    "<span class=\"fl-inline\">\\tfrac13\\sum_j |a_j|^2</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>An initial <i>+S</i> state passes through a wide-open, balanced <i>T</i> analyzer-recombiner at <i>α=π/2</i> and is finally tested in <i>+S</i>. What is the coherent amplitude, using the conventional common phase?</p>",
+   "prompt": "<p>An atom in <span class=\"fl-inline\">|{+}S\\rangle</span> passes through a balanced <span class=\"fl-inline\">T</span> analyzer and recombiner at <span class=\"fl-inline\">\\alpha=\\pi/2</span>. All paths remain coherent with zero additional phase. What is the amplitude to pass a final <span class=\"fl-inline\">+S</span> test?</p>",
    "choices": [
-    "Zero, because the three paths always cancel after recombination.",
-    "<i>1/3</i>, because three paths contribute equally as probabilities.",
-    "One.",
-    "<i>√(3)</i>, obtained by adding three normalized path magnitudes."
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1/3</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">3/8</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>For propagation from <i>|i</i>⟩ to <i>|f</i>⟩ through a complete basis <i>{|j</i>⟩<i>}</i>, what is the likely consequence of omitting one allowed term from <i>Σ<sub>j</sub></i>⟨ <i>f|j</i>⟩⟨ <i>j|i</i>⟩?</p>",
+   "prompt": "<p>A calculation of <span class=\"fl-inline\">\\langle f|i\\rangle</span> omits the term through <span class=\"fl-inline\">|m\\rangle</span> in an orthonormal resolution of the identity. For normalized <span class=\"fl-inline\">|i\\rangle</span> and <span class=\"fl-inline\">p=|\\langle m|i\\rangle|^2</span> with <span class=\"fl-inline\">0&lt;p&lt;1</span>, what do the resulting probabilities sum to over a complete set of final states, without renormalization?</p>",
    "choices": [
-    "A missing channel can change the predicted amplitude and reduce the total probability across a complete set of outputs.",
-    "The remaining amplitudes automatically rescale themselves to give the exact same answer.",
-    "Only a global phase changes, so every probability is guaranteed unchanged.",
-    "The omitted state becomes distinguishable and therefore contributes twice."
+    "<span class=\"fl-inline\">1-p</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">(1-p)^2</span>",
+    "<span class=\"fl-inline\">1-\\sqrt p</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Which reciprocity law relates two arbitrary state overlaps?</p>",
+   "prompt": "<p>For arbitrary normalized states, which identity relates the two directions of an overlap?</p>",
    "choices": [
-    "⟨<i>φ|χ</i>⟩<i>=</i>⟨<i>χ|φ</i>⟩ with no conjugation in every convention.",
-    "⟨<i>φ|χ</i>⟩<i>=-</i>⟨<i>χ|φ</i>⟩ for all spin-one states.",
-    "⟨<i>φ|χ</i>⟩<i>=</i>⟨<i>χ|φ</i>⟩<i><sup>*</sup></i>.",
-    "⟨<i>φ|χ</i>⟩<i>=|</i>⟨<i>χ|φ</i>⟩<i>|<sup>2</sup></i>, replacing amplitude by probability."
+    "<span class=\"fl-inline\">\\langle\\phi|\\chi\\rangle=\\langle\\chi|\\phi\\rangle</span>",
+    "<span class=\"fl-inline\">\\langle\\phi|\\chi\\rangle=-\\langle\\chi|\\phi\\rangle</span>",
+    "<span class=\"fl-inline\">\\langle\\phi|\\chi\\rangle=\\langle\\chi|\\phi\\rangle^*</span>",
+    "<span class=\"fl-inline\">\\langle\\phi|\\chi\\rangle=|\\langle\\chi|\\phi\\rangle|^2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>Multiplying all three components by <i>e<sup>iγ</sup></i> has what effect on all measurement probabilities?</p>",
+   "prompt": "<p>A state has three components in the <span class=\"fl-inline\">S</span> basis. Each is multiplied by the same factor <span class=\"fl-inline\">e^{i\\gamma}</span>, with <span class=\"fl-inline\">\\gamma</span> real. How do the probabilities of a subsequent measurement change?</p>",
    "choices": [
-    "It has no effect because the same phase multiplies the whole state.",
-    "It rotates every analyzer physically through angle <i>γ</i>.",
-    "It converts the pure state into an equal incoherent mixture.",
-    "It multiplies every probability by <i>e<sup>2iγ</sup></i>."
+    "They remain unchanged in every measurement basis.",
+    "Only the <span class=\"fl-inline\">S</span> probabilities remain unchanged.",
+    "All three <span class=\"fl-inline\">S</span> probabilities become <span class=\"fl-inline\">1/3</span>.",
+    "Every probability is multiplied by <span class=\"fl-inline\">\\cos^2\\gamma</span>."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>A prepared state has ordered <i>S</i>-basis components <i>(1,1,1)/√(3)</i>. A test state has overlaps <i>(1,1,-1)/√(3)</i> with that basis. What is the probability for the prepared state to pass the test?</p>",
+   "prompt": "<p>A normalized preparation has components <span class=\"fl-inline\">(1,1,1)/\\sqrt3</span> and a test ket has components <span class=\"fl-inline\">(1,1,-1)/\\sqrt3</span> in the same basis. What is the probability of passing the test?</p>",
    "choices": [
-    "<i>1/9</i>.",
-    "<i>1/3</i>, obtained by averaging the three path probabilities.",
-    "<i>1</i>, because the component magnitudes match exactly.",
-    "<i>0</i>, because one path has an opposite sign."
+    "<span class=\"fl-inline\">1/9</span>",
+    "<span class=\"fl-inline\">1/3</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Which expression gives a general amplitude through <i>A</i> from <i>|φ</i>⟩ to a tested <i>|χ</i>⟩?</p>",
+   "prompt": "<p>In an orthonormal basis let <span class=\"fl-inline\">A_{ji}=\\langle j|A|i\\rangle</span>. Which sum gives the amplitude for preparation <span class=\"fl-inline\">|\\phi\\rangle</span>, passage through <span class=\"fl-inline\">A</span>, and a test for <span class=\"fl-inline\">|\\chi\\rangle</span>?</p>",
    "choices": [
-    "<i>Σ<sub>i</sub>|</i>⟨ <i>i|φ</i>⟩<i>|<sup>2</sup></i>, ignoring both apparatus and final test.",
-    "<i>Σ<sub>i,j</sub></i>⟨<i>χ|j</i>⟩ <i>A<sub>ji</sub></i>⟨ <i>i|φ</i>⟩.",
-    "<i>Σ<sub>i,j</sub>|A<sub>ji</sub>|<sup>2</sup></i>, adding every matrix-entry probability.",
-    "⟨<i>χ|φ</i>⟩<i>+Σ<sub>i,j</sub>A<sub>ji</sub></i>, adding unrelated amplitudes."
+    "<span class=\"fl-inline\">\\sum_{i,j}\\langle\\chi|j\\rangle A_{ij}\\langle i|\\phi\\rangle</span>",
+    "<span class=\"fl-inline\">\\sum_{i,j}\\langle\\chi|j\\rangle A_{ji}\\langle i|\\phi\\rangle</span>",
+    "<span class=\"fl-inline\">\\sum_{i,j}\\langle j|\\chi\\rangle A_{ji}\\langle i|\\phi\\rangle</span>",
+    "<span class=\"fl-inline\">\\sum_{i,j}|\\langle\\chi|j\\rangle A_{ji}\\langle i|\\phi\\rangle|^2</span>"
    ],
    "section": "6"
   },
