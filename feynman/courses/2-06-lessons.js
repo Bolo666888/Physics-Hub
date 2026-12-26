@@ -118,7 +118,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A central example is</p><span class=\"fl-display\">\\mathbf E(\\mathbf r)=\\frac1{4\\pi\\epsilon_0r^3}[3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p]</span><p>A dot product selects a scalar projection, while vectors outside it retain direction.</p><p>Audit the expression in special orientations. With <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span><i> parallel to</i> <b><i>p</i></b>, the bracket is <i>2</i> <b><i>p</i></b>. With <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span><i> perpendicular to</i> <b><i>p</i></b>, the projection vanishes and the bracket is <i>-</i> <b><i>p</i></b>. These checks are faster than a full component expansion.</p>",
+    "body": "<p>For a fixed dipole moment <span class=\"fl-inline\">\\mathbf p</span>, the dependence on the observation direction enters through the radial unit vector in</p><span class=\"fl-display\">\\mathbf E(\\mathbf r)=\\frac1{4\\pi\\epsilon_0r^3}[3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p]</span><p>A simultaneous rotation of the source and observation point leaves their dot product unchanged and rotates the output field by the same amount. To separate the strength from the direction, set <span class=\"fl-inline\">p=|\\mathbf p|</span>, <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}=p\\cos\\theta</span> and <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>. Square the vector expression, including its cross term.</p><span class=\"fl-display\">\\frac{r^6 E^2}{k^2}=9p^2\\cos^2\\theta-6p^2\\cos^2\\theta+p^2</span><span class=\"fl-display\">E=\\frac{kp}{r^3}\\sqrt{1+3\\cos^2\\theta}</span><p>At fixed radius, the minimum is on the equator and the maximum lies on the axis. A single field component can vanish elsewhere without the magnitude vanishing.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -142,6 +142,12 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The radial projection is <span class=\"fl-inline\">p_0\\hat{\\mathbf x}</span> and the perpendicular part is <span class=\"fl-inline\">2p_0\\hat{\\mathbf y}</span>. Double the radial part and reverse the perpendicular part. For <span class=\"fl-inline\">p_0&gt;0</span> the result is along <span class=\"fl-inline\">(\\hat{\\mathbf x}-\\hat{\\mathbf y})/\\sqrt2</span>, at <span class=\"fl-inline\">45^\\circ</span> below the positive <span class=\"fl-inline\">x</span> axis. A dot product alone would have lost the transverse part.</p>"
+   },
+   {
+    "heading": "Self-check · Where is the field perpendicular to the moment?",
+    "kind": "check",
+    "body": "<p>A point dipole has <span class=\"fl-inline\">\\mathbf p=p\\hat{\\mathbf z}</span>, with <span class=\"fl-inline\">p&gt;0</span>. At what polar angles does <span class=\"fl-inline\">E_z</span> vanish? What is the field magnitude there?</p>",
+    "answer": "<p>Project the full vector onto <span class=\"fl-inline\">\\hat{\\mathbf z}</span>. The first term contains two factors of <span class=\"fl-inline\">\\cos\\theta</span>.</p><span class=\"fl-display\">E_z=\\frac{kp}{r^3}(3\\cos^2\\theta-1)</span><p>Thus <span class=\"fl-inline\">\\cos\\theta=\\pm1/\\sqrt3</span>, or <span class=\"fl-inline\">\\theta\\approx54.74^\\circ</span> and <span class=\"fl-inline\">125.26^\\circ</span>. The magnitude formula gives <span class=\"fl-inline\">\\sqrt2\\,kp/r^3</span>. The field lies entirely transverse to the dipole at those angles.</p>"
    }
   ]
  },
@@ -161,7 +167,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Since ∇ <i>(1/r)=-</i> <b><i>r</i></b> <i>/r<sup>3</sup></i>,</p><span class=\"fl-display\">\\phi _{\\mathrm{dip}}=-\\mathbf p\\cdot \\nabla \\left(\\frac1{4\\pi\\epsilon_0r}\\right)=\\frac{\\mathbf p\\cdot \\mathbf r}{4\\pi\\epsilon_0r^3}</span><p>The dipole field is then <i>-</i> ∇ <i>φ<sub>dip</sub></i>.</p><p>Regard two shifted monopole potentials as a finite difference. In the small-separation limit it becomes a directional derivative along <b><i>d</i></b>. Differentiating with respect to source location is the negative of differentiating with respect to observation coordinate, accounting for the sign.</p>",
+    "body": "<p>Write <span class=\"fl-inline\">G(\\mathbf r)=1/(4\\pi\\epsilon_0r)</span>. At a fixed observation point, displacing a source by <span class=\"fl-inline\">\\mathbf a</span> replaces <span class=\"fl-inline\">G(\\mathbf r)</span> by <span class=\"fl-inline\">G(\\mathbf r-\\mathbf a)</span>. For a pair of charges with separation vector <span class=\"fl-inline\">\\mathbf d</span>, the first-order difference is</p><span class=\"fl-display\">q[G(\\mathbf r-\\mathbf d/2)-G(\\mathbf r+\\mathbf d/2)]\\simeq-q\\mathbf d\\cdot\\nabla G.</span><p>The minus sign comes from differentiating with respect to observation coordinates. Using <span class=\"fl-inline\">\\nabla(1/r)=-\\mathbf r/r^3</span> gives the ideal dipole potential</p><span class=\"fl-display\">\\phi _{\\mathrm{dip}}=-\\mathbf p\\cdot \\nabla \\left(\\frac1{4\\pi\\epsilon_0r}\\right)=\\frac{\\mathbf p\\cdot \\mathbf r}{4\\pi\\epsilon_0r^3}</span><p>To recover the field, differentiate both factors in <span class=\"fl-inline\">(\\mathbf p\\cdot\\mathbf r)r^{-3}</span>, keeping <span class=\"fl-inline\">\\mathbf p</span> fixed.</p><span class=\"fl-display\">\\nabla\\phi_{\\rm dip}=\\frac{1}{4\\pi\\epsilon_0}\\left[\\frac{\\mathbf p}{r^3}-\\frac{3(\\mathbf p\\cdot\\mathbf r)\\mathbf r}{r^5}\\right]</span><p>Its negative is the dipole field. Omitting the first term would predict zero field everywhere in the equatorial plane.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -185,6 +191,12 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Moving within the plane leaves the potential zero, so both tangential derivatives vanish. Moving in <span class=\"fl-inline\">z</span> changes the numerator of <span class=\"fl-inline\">pz/(4\\pi\\epsilon_0r^3)</span> to first order. At <span class=\"fl-inline\">z=0</span> this leaves <span class=\"fl-inline\">\\partial_z\\phi=p/(4\\pi\\epsilon_0r^3)</span>. The electric field is normal to the plane and directed opposite to the dipole moment.</p>"
+   },
+   {
+    "heading": "Self-check · Differentiate a displaced source",
+    "kind": "check",
+    "body": "<p>A source coordinate is <span class=\"fl-inline\">z_s</span> and a probe lies at fixed <span class=\"fl-inline\">z&gt;z_s</span> on the same axis. For <span class=\"fl-inline\">G=k/(z-z_s)</span>, compare <span class=\"fl-inline\">\\partial_{z_s}G</span> and <span class=\"fl-inline\">\\partial_zG</span>. Which derivative, multiplied by <span class=\"fl-inline\">p&gt;0</span>, gives the potential of a dipole pointing toward the probe?</p>",
+    "answer": "<p>Increasing <span class=\"fl-inline\">z_s</span> shortens the separation, while increasing <span class=\"fl-inline\">z</span> lengthens it. Consequently</p><span class=\"fl-display\">\\partial_{z_s}G=\\frac{k}{(z-z_s)^2}=-\\partial_zG.</span><p>The desired potential is <span class=\"fl-inline\">p\\,\\partial_{z_s}G=-p\\,\\partial_zG&gt;0</span>. The closer end of the dipole is positive, which checks the sign.</p>"
    }
   ]
  },
@@ -228,6 +240,17 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The total charge is <span class=\"fl-inline\">q+q-2q=0</span> and the moments <span class=\"fl-inline\">qa</span> and <span class=\"fl-inline\">-qa</span> cancel. Both terms vanish. A probe close to either positive charge still sees a large positive contribution, so the field cannot vanish everywhere. The quadrupole term generally leads at long range, with potential of order <span class=\"fl-inline\">1/r^3</span>.</p>"
+   },
+   {
+    "heading": "Worked Example · Resolve the next term after a cancellation",
+    "kind": "example",
+    "body": "<p>The charges <span class=\"fl-inline\">+q,+q,-2q</span> sit at <span class=\"fl-inline\">x=a,-a,0</span> respectively. Both <span class=\"fl-inline\">Q</span> and <span class=\"fl-inline\">\\mathbf p</span> vanish. Compare the potential at <span class=\"fl-inline\">x=r&gt;a</span> with the potential at <span class=\"fl-inline\">y=r</span> on the perpendicular axis, taking zero at infinity.</p><p><b>Solution.</b> On the <span class=\"fl-inline\">x</span> axis the two positive charges lie at distances <span class=\"fl-inline\">r-a</span> and <span class=\"fl-inline\">r+a</span>. Adding their terms and subtracting the central contribution gives</p><span class=\"fl-display\">\\phi_x=kq\\left(\\frac1{r-a}+\\frac1{r+a}-\\frac2r\\right)</span><span class=\"fl-display\">=\\frac{2kqa^2}{r(r^2-a^2)}\\simeq\\frac{2kqa^2}{r^3}.</span><p>On the <span class=\"fl-inline\">y</span> axis both positive charges are farther from the probe than the negative charge. Use <span class=\"fl-inline\">(1+u)^{-1/2}\\simeq1-u/2</span> for <span class=\"fl-inline\">u=a^2/r^2\\ll1</span>.</p><span class=\"fl-display\">\\phi_y=2kq\\left(\\frac1{\\sqrt{r^2+a^2}}-\\frac1r\\right)\\simeq-\\frac{kqa^2}{r^3}</span><p>The same inverse-cube dependence has different signs in the two directions. The ratio <span class=\"fl-inline\">\\phi_x/\\phi_y</span> tends to <span class=\"fl-inline\">-2</span>.</p>"
+   },
+   {
+    "heading": "Self-check · A small monopole leak",
+    "kind": "check",
+    "body": "<p>Suppose the center charge in this example changes to <span class=\"fl-inline\">-1.99q</span>. At about what distance on the positive <span class=\"fl-inline\">x</span> axis does the new monopole contribution match the leading quadrupole contribution?</p>",
+    "answer": "<p>This change adds <span class=\"fl-inline\">0.01q</span> at the origin. It contributes <span class=\"fl-inline\">0.01kq/r</span> without changing the dipole moment. Equate it to the leading axial term.</p><span class=\"fl-display\">\\frac{0.01}{r}=\\frac{2a^2}{r^3}\\quad\\Rightarrow\\quad r=\\sqrt{200}\\,a\\approx14.1a</span><p>Using the exact axial expression gives <span class=\"fl-inline\">r=\\sqrt{201}\\,a</span>. Farther away, even this small residual charge dominates the potential.</p>"
    }
   ]
  },
