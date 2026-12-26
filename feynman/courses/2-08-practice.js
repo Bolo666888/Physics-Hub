@@ -653,49 +653,49 @@ Feynman.add('2-08', 'practice', {
    "id": "FRQ-08",
    "page": 18,
    "title": "Ionic lattice sum",
-   "prompt": "<p><b>(a) (3 points)</b> Explain the signs of nearest and next-nearest neighbors.</p><p><b>(b) (3 points)</b> Define the Madelung constant.</p><p><b>(c) (3 points)</b> Estimate energy from <i>α</i>, spacing, and charge.</p><p><b>(d) (3 points)</b> Explain missing ten-percent-scale physics.</p>",
+   "prompt": "<p>In a rock-salt lattice take the nearest-neighbor spacing to be <span class=\"fl-inline\">a</span>, the ion charges to be <span class=\"fl-inline\">\\pm q</span> and <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>.</p><p><b>(a) (3 points)</b> Explain how the first two neighbor shells contribute, including their signs.</p><p><b>(b) (3 points)</b> Define a positive Madelung constant <span class=\"fl-inline\">\\alpha</span> for the lattice and state the summation convention.</p><p><b>(c) (3 points)</b> Estimate the Coulomb energy per neutral pair for <span class=\"fl-inline\">\\alpha=1.75</span>, <span class=\"fl-inline\">q=e</span>, <span class=\"fl-inline\">a=0.28\\,\\mathrm{nm}</span> and <span class=\"fl-inline\">ke^2=1.44\\,\\mathrm{eV\\,nm}</span>.</p><p><b>(d) (3 points)</b> Explain one correction to the point-ion model and show how it could account for a change of order ten percent.</p>",
    "section": "3"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Crystal equilibrium model",
-   "prompt": "<p><b>(a) (3 points)</b> Analyze <i>U=-A/a+B/a<sup>n</sup></i>.</p><p><b>(b) (3 points)</b> Find the equilibrium condition.</p><p><b>(c) (3 points)</b> Relate curvature to compressibility.</p><p><b>(d) (3 points)</b> Discuss limitations of the power law.</p>",
+   "prompt": "<p>A model gives the energy per ion pair as <span class=\"fl-inline\">U(a)=-A/a+B/a^n</span> and the volume per pair as <span class=\"fl-inline\">\\mathcal V=ca^3</span>, where <span class=\"fl-inline\">A,B,c&gt;0</span> and <span class=\"fl-inline\">n&gt;1</span>.</p><p><b>(a) (3 points)</b> Describe the limits of <span class=\"fl-inline\">U(a)</span> for small and large positive spacing.</p><p><b>(b) (3 points)</b> Derive the equilibrium spacing.</p><p><b>(c) (3 points)</b> Check stability and relate the curvature to the bulk modulus and compressibility.</p><p><b>(d) (3 points)</b> Explain the limitations of the repulsive power law.</p>",
    "section": "3"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Mirror nuclei",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why corresponding level patterns form a controlled comparison.</p><p><b>(b) (3 points)</b> Separate rest-mass and Coulomb contributions.</p><p><b>(c) (3 points)</b> Use a Coulomb shift to infer a radius symbolically.</p><p><b>(d) (3 points)</b> List structural corrections.</p>",
+   "prompt": "<p>Two mirror nuclei have the same mass number <span class=\"fl-inline\">A</span> and interchanged proton and neutron counts. Compare corresponding states using nuclear masses.</p><p><b>(a) (3 points)</b> Explain how matching the states controls the comparison.</p><p><b>(b) (3 points)</b> Separate the change of constituent rest energy from the approximate Coulomb shift.</p><p><b>(c) (3 points)</b> Using a common radius <span class=\"fl-inline\">R</span> and a uniform proton distribution with no self-pairs, solve symbolically for <span class=\"fl-inline\">R</span>.</p><p><b>(d) (3 points)</b> Identify structural corrections to the estimate.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Finite nuclear counting",
-   "prompt": "<p><b>(a) (3 points)</b> Derive why <i>Z<sup>2</sup></i> becomes <i>Z(Z-1)</i>.</p><p><b>(b) (3 points)</b> Evaluate the correction ratio for a stated <i>Z</i>.</p><p><b>(c) (3 points)</b> Combine with <i>R=r<sub>0</sub>A<sup>1/3</sup></i>.</p><p><b>(d) (3 points)</b> Predict qualitative growth across nuclei.</p>",
+   "prompt": "<p>In the uniform-sphere estimate for the Coulomb energy of <span class=\"fl-inline\">Z</span> protons, exclude self-pairs.</p><p><b>(a) (3 points)</b> Explain the change from <span class=\"fl-inline\">Z^2</span> to <span class=\"fl-inline\">Z(Z-1)</span> and the role of the pair-count factor.</p><p><b>(b) (3 points)</b> Compute the corrected-to-continuum energy ratio at <span class=\"fl-inline\">Z=8</span> and check <span class=\"fl-inline\">Z=1</span>.</p><p><b>(c) (3 points)</b> Insert <span class=\"fl-inline\">R=r_0 A^{1/3}</span> and give the energy in Coulomb units.</p><p><b>(d) (3 points)</b> At nearly fixed proton fraction, estimate the large-<span class=\"fl-inline\">A</span> growth of the total and per-nucleon Coulomb costs.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Field-energy derivation",
-   "prompt": "<p><b>(a) (3 points)</b> Insert Poisson's equation into charge energy.</p><p><b>(b) (3 points)</b> Apply the vector identity and Gauss theorem.</p><p><b>(c) (3 points)</b> State the boundary falloff that removes the surface term.</p><p><b>(d) (3 points)</b> Reach field-energy density.</p>",
+   "prompt": "<p>A smooth charge distribution is localized in vacuum. Take <span class=\"fl-inline\">\\phi\\to0</span> at spatial infinity.</p><p><b>(a) (3 points)</b> Substitute Poisson's equation in the charge expression for the electrostatic energy.</p><p><b>(b) (3 points)</b> Integrate by parts in a finite volume with an outward area vector.</p><p><b>(c) (3 points)</b> Justify the boundary limit on spheres of increasing radius.</p><p><b>(d) (3 points)</b> Identify the resulting field-energy density and explain whether it can be nonzero outside the source.</p>",
    "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 19,
    "title": "Capacitor field cross-check",
-   "prompt": "<p><b>(a) (3 points)</b> Write field and active volume between plates.</p><p><b>(b) (3 points)</b> Integrate field density.</p><p><b>(c) (3 points)</b> Show agreement with capacitance energy.</p><p><b>(d) (3 points)</b> Discuss fringe energy.</p>",
+   "prompt": "<p>Two wide plates of area <span class=\"fl-inline\">A</span> and spacing <span class=\"fl-inline\">d</span> have voltage difference <span class=\"fl-inline\">V</span> in vacuum.</p><p><b>(a) (3 points)</b> Estimate the field and the volume it occupies in the narrow-gap limit.</p><p><b>(b) (3 points)</b> Integrate the field-energy density.</p><p><b>(c) (3 points)</b> Use Gauss's law to recover the energy formula involving capacitance.</p><p><b>(d) (3 points)</b> Explain how to include fringe fields when a measured capacitance is available.</p>",
    "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Surface-term audit",
-   "prompt": "<p><b>(a) (3 points)</b> Write the finite-volume energy identity including its boundary term.</p><p><b>(b) (3 points)</b> Explain its sign and orientation dependence.</p><p><b>(c) (3 points)</b> Give a case where it cannot be dropped.</p><p><b>(d) (3 points)</b> Propose a numerical check.</p>",
+   "prompt": "<p>For a smooth electrostatic source in vacuum, define <span class=\"fl-inline\">U_\\rho=\\tfrac12\\int_\\Omega\\rho\\phi\\,dV</span> on a finite region <span class=\"fl-inline\">\\Omega</span>.</p><p><b>(a) (3 points)</b> Write its field-energy identity with the boundary term.</p><p><b>(b) (3 points)</b> Explain how the boundary sign depends on the field and normal conventions.</p><p><b>(c) (3 points)</b> Give a geometry where the term survives.</p><p><b>(d) (3 points)</b> Propose a numerical test that separates domain-size error from integration error.</p>",
    "section": "5"
   },
   {
