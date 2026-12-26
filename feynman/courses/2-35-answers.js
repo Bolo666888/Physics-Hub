@@ -422,42 +422,82 @@ Feynman.add('2-35', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The relation <span class=\"fl-inline\">B_i/T_i=B_f/T_f</span> gives <span class=\"fl-inline\">T_f=T_i B_f/B_i</span>. With a field ratio of <span class=\"fl-inline\">1/4</span>, the temperature ratio is also <span class=\"fl-inline\">1/4</span>. Finite lattice heat capacity would generally reduce the amount of cooling.</p>"
+  "why": "<p>The relation <span class=\"fl-inline\">B_i/T_i=B_f/T_f</span> gives <span class=\"fl-inline\">T_f=T_i B_f/B_i</span>. With a field ratio of <span class=\"fl-inline\">1/4</span>, the temperature ratio is also <span class=\"fl-inline\">1/4</span>. Finite lattice heat capacity would generally reduce the amount of cooling.</p>",
+  "other": {
+   "B": "<p>This would preserve the product of field and temperature. The spin entropy instead fixes their ratio for positive fields.</p>",
+   "C": "<p>A factor of one half would follow from a square-root dependence. The ideal spin level gaps shrink directly with the field.</p>",
+   "D": "<p>Thermal isolation prevents heat transfer. The varying field still changes the spin energies and the equilibrium temperature.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Energy entering from warmer surroundings increases the sample entropy relative to the ideal isolated process. With positive heat capacity at the final field this gives a higher final temperature. Slower sweeps can also allow more time for heat to leak in.</p>"
+  "why": "<p>Energy entering from warmer surroundings increases the sample entropy relative to the ideal isolated process. With positive heat capacity at the final field this gives a higher final temperature. Slower sweeps can also allow more time for heat to leak in.</p>",
+  "other": {
+   "A": "<p>Incoming heat adds entropy to the sample. At the same final field a lower temperature would require less entropy for a positive heat capacity.</p>",
+   "C": "<p>The endpoints alone determine the ideal ratio only if the spin entropy is fixed. A heat leak changes this condition.</p>",
+   "D": "<p>A heat leak changes the thermal budget. It supplies no precisely directed compensating magnetic field.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 27,
-  "why": "<p>At high temperature the ratio <span class=\"fl-inline\">\\mu_NB/(k_BT)</span> is small. A field then produces little change in nuclear populations or spin entropy. Precooling the sample, followed by magnetization with heat removal, creates a useful population bias for the isolated sweep.</p>"
+  "why": "<p>At high temperature the ratio <span class=\"fl-inline\">\\mu_NB/(k_BT)</span> is small. A field then produces little change in nuclear populations or spin entropy. Precooling the sample, followed by magnetization with heat removal, creates a useful population bias for the isolated sweep.</p>",
+  "other": {
+   "A": "<p>Equal populations maximize the spin entropy. Such a preparation has little remaining capacity to take up entropy from the lattice.</p>",
+   "C": "<p>Without initial polarization the falling field offers little additional freedom for the spin populations to redistribute.</p>",
+   "D": "<p>The nuclei need a route to release entropy during preparation. Complete thermal decoupling prevents them from equilibrating with the precooled sample.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 28,
-  "why": "<p>The drive must match the precession rate in magnitude. Therefore <span class=\"fl-inline\">B_{\\rm res}=\\omega/|\\gamma_n|</span>. If a drive frequency in hertz is supplied, insert <span class=\"fl-inline\">\\omega=2\\pi f</span> before dividing by an angular gyro ratio.</p>"
+  "why": "<p>The drive must match the precession rate in magnitude. Therefore <span class=\"fl-inline\">B_{\\rm res}=\\omega/|\\gamma_n|</span>. If a drive frequency in hertz is supplied, insert <span class=\"fl-inline\">\\omega=2\\pi f</span> before dividing by an angular gyro ratio.</p>",
+  "other": {
+   "A": "<p>An angular gyromagnetic ratio gives radians per second after multiplication by the field. Multiply the drive frequency in hertz by <span class=\"fl-inline\">2\\pi</span> before comparing.</p>",
+   "B": "<p>At zero field the simple nuclear Zeeman gap vanishes. Matching a finite drive frequency needs a nonzero bias.</p>",
+   "D": "<p>A gradient has units of field per distance. It describes spatial changes of the local resonance frequency after multiplication by the gyromagnetic ratio.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 28,
-  "why": "<p>Close to resonance, a small field variation changes the absorbed power in synchrony with the modulation. Phase-sensitive detection picks out that frequency and reduces unrelated background. In the small-modulation limit the first harmonic follows the slope of the absorption curve.</p>"
+  "why": "<p>Close to resonance, a small field variation changes the absorbed power in synchrony with the modulation. Phase-sensitive detection picks out that frequency and reduces unrelated background. In the small-modulation limit the first harmonic follows the slope of the absorption curve.</p>",
+  "other": {
+   "A": "<p>A common modulation field changes the instantaneous resonance condition. Each isotope retains its own coupling between magnetic moment and angular momentum.</p>",
+   "B": "<p>Adding a uniform time-dependent field leaves spatial differences in the original field. These differences can still broaden the line.</p>",
+   "C": "<p>The modulation samples a changing absorption response as the levels move. The detector can isolate this oscillation without altering any intrinsic moment.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Each region precesses at its local <span class=\"fl-inline\">\\omega_0=|\\gamma_n|B_0</span>. A distribution of fields therefore produces a distribution of resonance frequencies. Their superposition broadens the line and can shorten the apparent free-induction time <span class=\"fl-inline\">T_2^*</span>.</p>"
+  "why": "<p>Each region precesses at its local <span class=\"fl-inline\">\\omega_0=|\\gamma_n|B_0</span>. A distribution of fields therefore produces a distribution of resonance frequencies. Their superposition broadens the line and can shorten the apparent free-induction time <span class=\"fl-inline\">T_2^*</span>.</p>",
+  "other": {
+   "A": "<p>Different static fields generally spread resonance centers across frequencies. Summing those lines can make a sharp intrinsic line appear broader.</p>",
+   "B": "<p>The nuclear mass stays fixed. The local precession frequency responds directly to changes in the applied field.</p>",
+   "D": "<p>A distribution of static detunings can dephase the ensemble in addition to the intrinsic transverse decay. Neither process eliminates the other.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Each nuclear species has its own spin and magnetic coupling. A different isotope or element with nonzero magnetic moment can have a Zeeman transition. Its abundance, population imbalance and resonance frequency determine whether its signal is observed.</p>"
+  "why": "<p>Each nuclear species has its own spin and magnetic coupling. A different isotope or element with nonzero magnetic moment can have a Zeeman transition. Its abundance, population imbalance and resonance frequency determine whether its signal is observed.</p>",
+  "other": {
+   "B": "<p>The absence of a magnetic dipole on one nucleus does not cancel the Zeeman couplings of its neighbors.</p>",
+   "C": "<p>Isotopes have different neutron numbers. Their nucleons can combine into ground states with different total spin.</p>",
+   "D": "<p>The spin-zero ground multiplet contains one projection. The ordinary magnetic dipole interaction cannot split that single state into additional projections.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Convert the prefix first. Ten megahertz is <span class=\"fl-inline\">10^7</span> cycles per second. Multiplying by <span class=\"fl-inline\">2\\pi</span> radians per cycle gives approximately <span class=\"fl-inline\">6.28\\times10^7\\,\\mathrm{rad/s}</span>.</p>"
+  "why": "<p>Convert the prefix first. Ten megahertz is <span class=\"fl-inline\">10^7</span> cycles per second. Multiplying by <span class=\"fl-inline\">2\\pi</span> radians per cycle gives approximately <span class=\"fl-inline\">6.28\\times10^7\\,\\mathrm{rad/s}</span>.</p>",
+  "other": {
+   "A": "<p>Dividing by <span class=\"fl-inline\">2\\pi</span> converts an angular rate into an ordinary frequency. This input already counts cycles per second.</p>",
+   "C": "<p>The prefix conversion is correct, but a full cycle lasts <span class=\"fl-inline\">2\\pi</span> radians of phase. That factor is still missing.</p>",
+   "D": "<p>This is the angular frequency corresponding to one megahertz. The specified frequency is ten times as large.</p>"
+  }
  },
  "FRQ-01": {
   "page": 31,

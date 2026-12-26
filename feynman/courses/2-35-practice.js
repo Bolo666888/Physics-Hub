@@ -507,7 +507,7 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>In an ideal spin-dominated reversible demagnetization, the field is reduced to one quarter of its initial positive value. How does the temperature change?</p>",
+   "prompt": "<p>In an ideal reversible adiabatic demagnetization of independent spins, neglect internal fields and all other heat capacities. The field drops to one quarter of its initial positive value. How does the temperature change?</p>",
    "choices": [
     "The temperature falls to one quarter.",
     "The temperature rises fourfold.",
@@ -519,7 +519,7 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>During an otherwise identical adiabatic demagnetization sweep to the same final field, what does a small positive heat leak usually do to the measured final temperature?</p>",
+   "prompt": "<p>Compare a reversible adiabatic demagnetization with a sweep from the same starting state to the same final field with a small heat leak into the sample. For a sample of positive heat capacity, how does that leak affect the final temperature?</p>",
    "choices": [
     "It lowers the temperature below the reversible ideal value.",
     "It raises the final temperature above the ideal estimate.",
@@ -543,11 +543,11 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>In a field sweep at fixed drive angular frequency <span class=\"fl-inline\">\\omega</span>, when does a nucleus with angular gyromagnetic ratio <span class=\"fl-inline\">\\gamma_n</span> reach resonance?</p>",
+   "prompt": "<p>In the simple Zeeman regime a fixed drive has angular frequency <span class=\"fl-inline\">\\omega&gt;0</span>. At what bias field magnitude <span class=\"fl-inline\">B_0</span> does a nucleus with angular gyromagnetic ratio <span class=\"fl-inline\">\\gamma_n\\ne0</span> reach resonance during a field sweep?</p>",
    "choices": [
     "When <span class=\"fl-inline\">|\\gamma_n|B_0</span> equals the ordinary frequency in hertz with no conversion.",
     "Only at zero bias field for any nonzero drive frequency.",
-    "When the swept field makes <i>|γ<sub>n</sub>|B<sub>0</sub></i> equal the drive angular frequency.",
+    "When <span class=\"fl-inline\">\\lvert\\gamma_n\\rvert B_0=\\omega</span>.",
     "When the field gradient equals the drive frequency regardless of field magnitude."
    ],
    "section": "6"
@@ -571,7 +571,7 @@ Feynman.add('2-35', 'practice', {
    "choices": [
     "It narrows every measured line below its homogeneous width.",
     "It changes only the nuclear mass and leaves precession unchanged.",
-    "It broadens the observed line even if intrinsic <i>T<sub>2</sub></i> is long.",
+    "It can broaden the observed line even when intrinsic <span class=\"fl-inline\">T_2</span> is long.",
     "It forces the intrinsic transverse coherence time to be infinite."
    ],
    "section": "6"
