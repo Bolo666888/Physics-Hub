@@ -162,47 +162,92 @@ Feynman.add('2-29', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 11,
-  "why": "<p>With <span class=\"fl-inline\">n=(r/B)dB/dr</span>, a decreasing field gives a radial field component above the orbit plane. For the circulating charge its vertical force points back toward the plane. The linear vertical restoring coefficient is proportional to <span class=\"fl-inline\">-n</span>.</p>"
+  "why": "<p>With <span class=\"fl-inline\">n=(r/B)dB/dr</span>, a decreasing field gives a radial field component above the orbit plane. For the circulating charge its vertical force points back toward the plane. The linear vertical restoring coefficient is proportional to <span class=\"fl-inline\">-n</span>.</p>",
+  "other": {
+   "A": "<p>For a positive index the linear vertical force points away from the median plane. Its magnitude cannot restore stability.</p>",
+   "C": "<p>This range would give vertical focusing with the convention that defines the index using a minus sign. The question uses the opposite convention.</p>",
+   "D": "<p>When the local gradient vanishes, the linear vertical restoring term vanishes as well.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 11,
-  "why": "<p>In a static current-free aperture <span class=\"fl-inline\">\\nabla\\times\\mathbf B=0</span>. Near a symmetric median plane this implies <span class=\"fl-inline\">\\partial_z B_r=\\partial_r B_z</span>. A radial gradient of the vertical guide field therefore requires a radial field away from the plane.</p>"
+  "why": "<p>In a static current-free aperture <span class=\"fl-inline\">\\nabla\\times\\mathbf B=0</span>. Near a symmetric median plane this implies <span class=\"fl-inline\">\\partial_z B_r=\\partial_r B_z</span>. A radial gradient of the vertical guide field therefore requires a radial field away from the plane.</p>",
+  "other": {
+   "A": "<p>Magnetic field has zero divergence. No magnetic sources are required to produce the changing field direction.</p>",
+   "B": "<p>The applied guide field is present even when there is no beam. The current-free aperture must still obey the static field equations.</p>",
+   "D": "<p>Energy conservation places no requirement that a static guide field be zero. The curl equation controls the linked derivatives.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 12,
-  "why": "<p>An ideal quadrupole gives a horizontal force proportional to one displacement and a vertical force of the opposite sign for the other displacement. A beam displaced horizontally can be pushed inward while a vertical displacement is pushed farther out.</p>"
+  "why": "<p>An ideal quadrupole gives a horizontal force proportional to one displacement and a vertical force of the opposite sign for the other displacement. A beam displaced horizontally can be pushed inward while a vertical displacement is pushed farther out.</p>",
+  "other": {
+   "B": "<p>A quadrupole reverses the sign of its transverse restoring coefficient between the two planes. Simultaneous inward forces would require a different field pattern.</p>",
+   "C": "<p>The magnetic force changes the beam direction with zero instantaneous power.</p>",
+   "D": "<p>The ideal quadrupole field vanishes on the reference axis and grows linearly with transverse displacement.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 12,
-  "why": "<p>A first lens changes the ray’s slope. The intervening drift converts that change into a different offset at the second lens. Equal and opposite strengths can then produce unequal kicks, allowing a repeating cell to focus in both planes.</p>"
+  "why": "<p>A first lens changes the ray’s slope. The intervening drift converts that change into a different offset at the second lens. Equal and opposite strengths can then produce unequal kicks, allowing a repeating cell to focus in both planes.</p>",
+  "other": {
+   "A": "<p>If two opposite thin kicks acted at the same position with no drift, the second would undo the first.</p>",
+   "C": "<p>The magnetic lenses can change slopes and positions while keeping the kinetic energy constant.</p>",
+   "D": "<p>Each lens still defocuses in one plane. The order of focusing and defocusing is reversed in the other plane.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Let <span class=\"fl-inline\">t=\\operatorname{Tr}M</span>. A real matrix with determinant one has characteristic polynomial <span class=\"fl-inline\">\\lambda^2-t\\lambda+1</span>. When <span class=\"fl-inline\">|t|&lt;2</span> its two distinct roots are conjugates of modulus one. Repeating the cell advances phase while keeping the orbit bounded.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">t=\\operatorname{Tr}M</span>. A real matrix with determinant one has characteristic polynomial <span class=\"fl-inline\">\\lambda^2-t\\lambda+1</span>. When <span class=\"fl-inline\">|t|&lt;2</span> its two distinct roots are conjugates of modulus one. Repeating the cell advances phase while keeping the orbit bounded.</p>",
+  "other": {
+   "A": "<p>A trace magnitude above two gives real reciprocal eigenvalues. One has magnitude greater than one and amplifies a displacement on repeated passes.</p>",
+   "C": "<p>At the endpoints the two eigenvalues coincide. A nontrivial shear can then produce linear growth, so equality is outside the strict oscillatory region.</p>",
+   "D": "<p>The determinant is already fixed. Both stable rotations and unstable stretches can preserve area.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>For perpendicular uniform fields, seek a constant velocity <span class=\"fl-inline\">\\mathbf u</span> satisfying <span class=\"fl-inline\">\\mathbf E+\\mathbf u\\times\\mathbf B=0</span>. Cross with <span class=\"fl-inline\">\\mathbf B</span> and take the part perpendicular to it. The resulting guiding-center drift is <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B/B^2</span>.</p>"
+  "why": "<p>For perpendicular uniform fields, seek a constant velocity <span class=\"fl-inline\">\\mathbf u</span> satisfying <span class=\"fl-inline\">\\mathbf E+\\mathbf u\\times\\mathbf B=0</span>. Cross with <span class=\"fl-inline\">\\mathbf B</span> and take the part perpendicular to it. The resulting guiding-center drift is <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B/B^2</span>.</p>",
+  "other": {
+   "A": "<p>Electric and magnetic fields have different SI units. A sum of the two cannot be a velocity.</p>",
+   "B": "<p>The same charge multiplies both forces and cancels. The drift direction is transverse to <span class=\"fl-inline\">\\mathbf E</span>.</p>",
+   "C": "<p>This reverses the cross product and uses the electric field squared. Its magnitude has units of inverse velocity.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 14,
-  "why": "<p>For nonzero charge the balance condition <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v_d\\times\\mathbf B)=0</span> contains the same factor <span class=\"fl-inline\">q</span> in both terms. Dividing it out leaves the same drift for either sign of charge.</p>"
+  "why": "<p>For nonzero charge the balance condition <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v_d\\times\\mathbf B)=0</span> contains the same factor <span class=\"fl-inline\">q</span> in both terms. Dividing it out leaves the same drift for either sign of charge.</p>",
+  "other": {
+   "A": "<p>Both electric and magnetic forces reverse sign together. The zero of their sum stays at the same velocity.</p>",
+   "B": "<p>Negative charges also have a frame in which the electric and magnetic forces balance. Their cyclotron rotation reverses.</p>",
+   "D": "<p>The force-balance equation can be divided by the nonzero charge, so no factor of its magnitude remains.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>In the nonrelativistic frame moving with <span class=\"fl-inline\">\\mathbf v_d</span>, a particle initially at rest in the laboratory starts with velocity <span class=\"fl-inline\">-\\mathbf v_d</span>. It circles in that frame. Adding the uniform translation back gives a cycloid with instants of zero laboratory speed.</p>"
+  "why": "<p>In the nonrelativistic frame moving with <span class=\"fl-inline\">\\mathbf v_d</span>, a particle initially at rest in the laboratory starts with velocity <span class=\"fl-inline\">-\\mathbf v_d</span>. It circles in that frame. Adding the uniform translation back gives a cycloid with instants of zero laboratory speed.</p>",
+  "other": {
+   "B": "<p>The initial acceleration is electric. As soon as the particle gains speed across the field, magnetic deflection also matters.</p>",
+   "C": "<p>The orbit about the guiding center has constant radius in the ideal uniform fields. No damping is included.</p>",
+   "D": "<p>At rest the magnetic force vanishes but the electric force is <span class=\"fl-inline\">q\\mathbf E\\ne0</span>, so the particle starts moving.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>For a straight path at constant velocity the transverse electric and magnetic forces must cancel. Their sum is <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>. Dividing by the nonzero charge gives the vector selection rule.</p>"
+  "why": "<p>For a straight path at constant velocity the transverse electric and magnetic forces must cancel. Their sum is <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>. Dividing by the nonzero charge gives the vector selection rule.</p>",
+  "other": {
+   "A": "<p>Vanishing fields let every speed through. A selector uses nonzero forces that cancel for the desired velocity.</p>",
+   "B": "<p>Adding the fields directly gives neither a velocity nor a rule for cancellation. The magnetic contribution depends on a cross product.</p>",
+   "C": "<p>A neutral particle would pass undeflected at any speed. The selector is intended to discriminate speeds of charged particles.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "C",

@@ -195,12 +195,12 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>Using <span class=\"fl-inline\">n=(r/B)dB/dr</span>, what condition gives vertical weak focusing about a circular orbit?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">n=(r/B)\\,dB/dr</span> on a circular reference orbit. Which condition gives a linear restoring force in the vertical direction, considered separately from radial stability?</p>",
    "choices": [
-    "<i>n&gt;1</i>.",
-    "<i>n&lt;0</i>.",
-    "<i>n=+∞</i>.",
-    "Any sign gives equal focusing."
+    "<span class=\"fl-inline\">n&gt;1</span>",
+    "<span class=\"fl-inline\">n&lt;0</span>",
+    "<span class=\"fl-inline\">0&lt;n&lt;1</span>",
+    "<span class=\"fl-inline\">n=0</span>"
    ],
    "section": "6"
   },
@@ -243,12 +243,12 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For a real two-by-two transverse cell matrix <span class=\"fl-inline\">M</span> with determinant one, which strict inequality identifies the interior of the stable oscillatory region?</p>",
+   "prompt": "<p>A real two-by-two transverse cell matrix <span class=\"fl-inline\">M</span> has determinant one. Which trace condition identifies the interior of the stable oscillatory region?</p>",
    "choices": [
-    "<i>|TrM|&gt;20</i>.",
-    "<i>|TrM|&lt;2</i>.",
-    "The matrix has zero determinant.",
-    "<i>M</i> must be the identity only."
+    "<span class=\"fl-inline\">|\\operatorname{Tr} M|&gt;2</span>",
+    "<span class=\"fl-inline\">|\\operatorname{Tr} M|&lt;2</span>",
+    "<span class=\"fl-inline\">|\\operatorname{Tr} M|=2</span>",
+    "Every trace is stable for determinant one."
    ],
    "section": "7"
   },
@@ -257,22 +257,22 @@ Feynman.add('2-29', 'practice', {
    "page": 8,
    "prompt": "<p>In uniform perpendicular electric and magnetic fields with <span class=\"fl-inline\">E/B\\ll c</span>, which expression gives the transverse guiding-center drift?</p>",
    "choices": [
-    "<b><i>v</i></b><i><sub>d</sub>=</i> <b><i>E</i></b> <i>+</i> <b><i>B</i></b>.",
-    "<b><i>v</i></b><i><sub>d</sub>=q</i> <b><i>E</i></b> <i>/B</i>.",
-    "<b><i>v</i></b><i><sub>d</sub>=</i> <b><i>B</i></b> <i>×</i> <b><i>E</i></b> <i>/E<sup>2</sup></i>.",
-    "<b><i>v</i></b><i><sub>d</sub>=</i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b> <i>/B<sup>2</sup></i>."
+    "<span class=\"fl-inline\">\\mathbf v_d=\\mathbf E+\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf v_d=q\\mathbf E/B</span>",
+    "<span class=\"fl-inline\">\\mathbf v_d=(\\mathbf B\\times\\mathbf E)/E^2</span>",
+    "<span class=\"fl-inline\">\\mathbf v_d=(\\mathbf E\\times\\mathbf B)/B^2</span>"
    ],
    "section": "8"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>How does <b><i>E</i></b> <i>×</i> <b><i>B</i></b> drift depend on charge sign?</p>",
+   "prompt": "<p>In the same uniform perpendicular fields, how does the <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> guiding-center velocity depend on a particle's nonzero charge <span class=\"fl-inline\">q</span>?</p>",
    "choices": [
     "It reverses for negative charge.",
     "It exists only for positive charge.",
-    "It does not.",
-    "It is proportional to charge squared."
+    "It is independent of both sign and magnitude.",
+    "It is proportional to <span class=\"fl-inline\">q^2</span>."
    ],
    "section": "8"
   },
@@ -281,7 +281,7 @@ Feynman.add('2-29', 'practice', {
    "page": 8,
    "prompt": "<p>In the nonrelativistic limit, what path does a charged particle released from rest trace in uniform, perpendicular, nonzero electric and magnetic fields?</p>",
    "choices": [
-    "A cycloidal-type trajectory superposed on drift.",
+    "A cycloid with cusps at successive instants of rest.",
     "Only a straight line with constant acceleration.",
     "A shrinking spiral.",
     "No motion."
@@ -291,12 +291,12 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>What condition defines a straight-through velocity selector?</p>",
+   "prompt": "<p>In uniform nonzero crossed fields, which condition selects a constant velocity for an undeflected particle with <span class=\"fl-inline\">q\\ne0</span>?</p>",
    "choices": [
-    "<b><i>E</i></b> <i>=</i> <b><i>B</i></b> <i>=0</i> only.",
-    "<b><i>v</i></b> <i>=</i> <b><i>E</i></b> <i>+</i> <b><i>B</i></b>.",
-    "<i>q=0</i>.",
-    "<b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>=0</i>."
+    "<span class=\"fl-inline\">\\mathbf E=\\mathbf B=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\mathbf v=\\mathbf E+\\mathbf B</span>",
+    "<span class=\"fl-inline\">q=0</span>",
+    "<span class=\"fl-inline\">\\mathbf E+\\mathbf v\\times\\mathbf B=\\mathbf0</span>"
    ],
    "section": "8"
   },
