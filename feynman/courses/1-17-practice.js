@@ -447,48 +447,48 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>How are two four-vectors added?</p>",
+   "prompt": "<p>Two particles have four-momenta in the same frame. How do you form the total four-momentum?</p>",
    "choices": [
-    "Add their invariant norms.",
+    "Add the individual squared norms.",
     "Add time components but subtract spatial components.",
-    "Add corresponding components; the metric enters scalar products, not vector addition.",
-    "Transform each to a scalar before adding."
+    "Add corresponding components in that common frame.",
+    "Boost each particle to its own rest frame before adding."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What does <i>Σ<sub>in</sub>p<sup>μ</sup>=Σ<sub>out</sub>p<sup>μ</sup></i> contain?</p>",
+   "prompt": "<p>For an isolated reaction, what is contained in <span class=\"fl-inline\">\\sum_{\\rm in}p^\\mu=\\sum_{\\rm out}p^\\mu</span> when <span class=\"fl-inline\">p^\\mu=(E/c,\\mathbf p)</span>?</p>",
    "choices": [
-    "Invariant-mass conservation only",
-    "Energy conservation and all three momentum-component equations",
-    "Kinetic-energy conservation only",
-    "A statement true only in the center-of-momentum frame"
+    "Only equality of the sums of the individual rest masses.",
+    "Energy conservation and all three momentum-component equations.",
+    "Only equality of the total kinetic energies.",
+    "A balance valid only in the center-of-momentum frame."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>With signature <span class=\"fl-inline\">(+,-,-,-)</span>, what is the squared Minkowski norm of one massive particle's four-momentum?</p>",
+   "prompt": "<p>With signature <span class=\"fl-inline\">(+,-,-,-)</span>, what is the squared Minkowski norm <span class=\"fl-inline\">p^\\mu p_\\mu</span> of one particle of invariant mass <span class=\"fl-inline\">m&gt;0</span>?</p>",
    "choices": [
-    "<i>p<sup>μ</sup> p<sub>μ</sub>=E<sup>2</sup>/c<sup>2</sup>+</i><b><i>p</i></b><i><sup>2</sup></i>",
-    "<i>p<sup>μ</sup> p<sub>μ</sub>=0</i>",
-    "<i>p<sup>μ</sup> p<sub>μ</sub>=m<sup>2</sup>c<sup>2</sup></i>",
-    "<i>p<sup>μ</sup> p<sub>μ</sub>=mc</i>"
+    "<span class=\"fl-inline\">E^2/c^2+|\\mathbf p|^2</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">m^2 c^2</span>",
+    "<span class=\"fl-inline\">mc</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>A particle has <i>E=13.0 GeV</i> and <i>p=12.0 GeV/c</i>. What is its invariant mass?</p>",
+   "prompt": "<p>A particle has <span class=\"fl-inline\">E=13.0\\,\\mathrm{GeV}</span> and momentum magnitude <span class=\"fl-inline\">p=12.0\\,\\mathrm{GeV}/c</span>. What is its invariant mass?</p>",
    "choices": [
-    "<i>5.00 GeV/c<sup>2</sup></i>",
-    "<i>1.00 GeV/c<sup>2</sup></i>",
-    "<i>12.5 GeV/c<sup>2</sup></i>",
-    "<i>25.0 GeV/c<sup>2</sup></i>"
+    "<span class=\"fl-inline\">5.00\\,\\mathrm{GeV}/c^2</span>",
+    "<span class=\"fl-inline\">1.00\\,\\mathrm{GeV}/c^2</span>",
+    "<span class=\"fl-inline\">12.5\\,\\mathrm{GeV}/c^2</span>",
+    "<span class=\"fl-inline\">25.0\\,\\mathrm{GeV}/c^2</span>"
    ],
    "section": "5"
   },

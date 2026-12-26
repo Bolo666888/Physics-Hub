@@ -372,21 +372,21 @@ Feynman.add('1-17', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Lorentz-vector addition is componentwise just like ordinary vector addition.</p><p><b>Diagnostic note.</b> Sum four-momenta first, then take the norm of the result.</p>",
+  "why": "<p>Four-vectors add by ordinary componentwise addition. For two particles this gives</p><span class=\"fl-display\">P^\\mu=\\left(\\frac{E_1+E_2}{c},\\,\\mathbf p_1+\\mathbf p_2\\right).</span><p>A Lorentz transformation is linear, so boosting this total gives the same result as boosting both momenta by the same matrix and adding afterward.</p>",
   "other": {
-   "A": "<p>Norms lose directional information, so their sum cannot reconstruct the vector sum.</p>",
-   "B": "<p>Subtraction enters covariant components and contractions, not basic vector addition.</p>",
-   "D": "<p>Transforming to scalars would discard the information needed for conservation.</p>"
+   "A": "<p>Each norm is a scalar, so this operation cannot produce four components. It also drops the cross term needed for the squared total.</p>",
+   "B": "<p>The spatial minus signs enter a metric contraction. Two particles moving together have momenta in the same direction that reinforce each other.</p>",
+   "D": "<p>Those entries would belong to different frames, losing all information about relative motion. A common frame is needed first.</p>"
   }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The time component is energy conservation, and the three spatial components are momentum conservation.</p><p><b>Diagnostic note.</b> The combined equation is covariant because boosts mix energy with longitudinal momentum.</p>",
+  "why": "<p>Read the time component first and multiply by <span class=\"fl-inline\">c</span>. Read the spatial components as a vector equality.</p><span class=\"fl-display\">\\sum_{\\rm in}E=\\sum_{\\rm out}E</span><span class=\"fl-display\">\\sum_{\\rm in}\\mathbf p=\\sum_{\\rm out}\\mathbf p</span><p>This gives four independent component balances in any chosen inertial frame. Boosting along <span class=\"fl-inline\">x</span> mixes the energy and <span class=\"fl-inline\">x</span> equations, which is why both balances are essential.</p>",
   "other": {
-   "A": "<p>Invariant masses need not add or remain the same across an inelastic reaction.</p>",
-   "C": "<p>Kinetic energy may become rest or internal energy.</p>",
-   "D": "<p>A four-vector equality holding in one frame holds in every inertial frame.</p>"
+   "A": "<p>Reaction products can have different rest masses from the incoming particles. Available kinetic energy can supply that change.</p>",
+   "C": "<p>The time component contains the full energy divided by <span class=\"fl-inline\">c</span>, including rest energy. Kinetic energy can change in a reaction.</p>",
+   "D": "<p>A common Lorentz transformation of both sides preserves the equality, even when the total momentum in the new frame is nonzero.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('1-17', 'answers', {
   "page": 12,
   "why": "<p>In the rest frame <span class=\"fl-inline\">p^\\mu=(mc,0,0,0)</span>. Form the scalar product there, where the spatial part vanishes, and use invariance to write it in any frame.</p><span class=\"fl-display\">p^\\mu p_\\mu=\\frac{E^2}{c^2}-|\\mathbf p|^2</span><span class=\"fl-display\">=m^2c^2.</span><p>Multiplication by <span class=\"fl-inline\">c^2</span> gives the energy-momentum relation.</p>",
   "other": {
-   "A": "<p>The spatial contribution has the wrong sign.</p>",
-   "B": "<p>Only zero-invariant-mass particles have null four-momentum.</p>",
-   "D": "<p>This has momentum rather than momentum-squared units.</p>"
+   "A": "<p>This Euclidean sum would grow with boost speed for a particle initially at rest. The metric subtracts the spatial square.</p>",
+   "B": "<p>A null momentum would require <span class=\"fl-inline\">E=c|\\mathbf p|</span>. A particle of positive rest mass has <span class=\"fl-inline\">E^2-c^2|\\mathbf p|^2=m^2c^4&gt;0</span>.</p>",
+   "D": "<p>This is the time component at rest, with units of momentum. The contraction is a squared quantity.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('1-17', 'answers', {
   "page": 13,
   "why": "<p>Calculate the rest energy by factoring the difference of squares. In energy units <span class=\"fl-inline\">pc=12.0\\,\\mathrm{GeV}</span>.</p><span class=\"fl-display\">mc^2=\\sqrt{(E-pc)(E+pc)}</span><span class=\"fl-display\">=\\sqrt{(13-12)(13+12)}\\,\\mathrm{GeV}</span><span class=\"fl-display\">=5.00\\,\\mathrm{GeV}.</span><p>Thus <span class=\"fl-inline\">m=5.00\\,\\mathrm{GeV}/c^2</span>. The corresponding speed ratio <span class=\"fl-inline\">pc/E=12/13</span> is less than one.</p>",
   "other": {
-   "B": "<p>Subtracting <i>13-12</i> ignores the quadratic invariant.</p>",
-   "C": "<p>This resembles an average and has no mass-shell basis.</p>",
-   "D": "<p>Adding energy and momentum numbers is dimensionally and physically wrong.</p>"
+   "B": "<p>The difference <span class=\"fl-inline\">E-pc</span> equals <span class=\"fl-inline\">1.00\\,\\mathrm{GeV}</span>. The squared rest energy is this difference times the sum <span class=\"fl-inline\">E+pc</span>.</p>",
+   "C": "<p>The arithmetic mean of <span class=\"fl-inline\">E</span> and <span class=\"fl-inline\">pc</span> is <span class=\"fl-inline\">12.5\\,\\mathrm{GeV}</span>. That mean changes between frames and does not give a rest energy.</p>",
+   "D": "<p>The sum <span class=\"fl-inline\">E+pc</span> gives <span class=\"fl-inline\">25.0\\,\\mathrm{GeV}</span>. This is only one factor in the difference of squares. The proposed rest energy would exceed the total energy.</p>"
   }
  },
  "MCQ-42": {
