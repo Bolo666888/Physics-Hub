@@ -314,8 +314,8 @@ Feynman.add('1-08', 'answers', {
   "page": 11,
   "why": "<p>Velocity measures how position changes with time. Taking one more derivative measures how that signed velocity changes.</p><span class=\"fl-display\">a_x=\\frac{dv_x}{dt}=\\frac{d^2x}{dt^2}.</span><p>For <span class=\"fl-inline\">x=ut</span> with constant <span class=\"fl-inline\">u</span>, the acceleration is zero even though <span class=\"fl-inline\">x/t^2</span> can be nonzero.</p>",
   "other": {
-   "B": "<p><i>x/t<sup>2</sup></i> equals acceleration only in special origin and initial-condition cases, and may miss factors such as <i>2</i>. It is not the definition.</p>",
-   "C": "<p><i>dx/dt</i> is velocity.</p>",
+   "B": "<p>For motion from rest at constant acceleration with <span class=\"fl-inline\">x(0)=0</span>, the ratio <span class=\"fl-inline\">x/t^2</span> gives only <span class=\"fl-inline\">a_x/2</span>. A change of origin would also alter this ratio.</p>",
+   "C": "<p>One time derivative gives velocity. A particle moving at constant nonzero velocity has <span class=\"fl-inline\">dx/dt\\ne0</span> and zero acceleration.</p>",
    "D": "<p><span class=\"fl-inline\">\\int v_x\\,dt</span> gives position change. The inverse relationship would be <span class=\"fl-inline\">\\Delta v_x=\\int a_x\\,dt</span>.</p>"
   }
  },
@@ -352,21 +352,21 @@ Feynman.add('1-08', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Combining the two constant-acceleration time equations or integrating <i>a=v dv/dx</i> gives <i>v<sup>2</sup>=v<sub>0</sub><sup>2</sup>+2a(x-x<sub>0</sub>)</i>, which relates speed and displacement without <i>t</i>.</p>",
+  "why": "<p>The change in velocity is <span class=\"fl-inline\">v-v_0=at</span>. Constant acceleration also makes the average velocity <span class=\"fl-inline\">(v+v_0)/2</span>. Multiply the first equation by the sum of the two velocities to replace the time factor with displacement.</p><span class=\"fl-display\">v^2-v_0^2=at(v+v_0)</span><span class=\"fl-display\">=2a(x-x_0).</span><p>The result applies even if the velocity reverses during the interval. The square alone leaves the final direction undetermined.</p>",
   "other": {
-   "A": "<p>It has incorrect units: displacement divided by time is velocity, not acceleration. It also omits initial conditions and does not follow from constant acceleration.</p>",
+   "A": "<p>Displacement divided by time gives the average velocity. Its units are <span class=\"fl-inline\">\\mathrm{m/s}</span>, while acceleration has units of <span class=\"fl-inline\">\\mathrm{m/s^2}</span>.</p>",
    "B": "<p>The position-time equation also contains time.</p>",
-   "C": "<p>This equation explicitly contains time.</p>"
+   "C": "<p>The change in velocity is determined here by the elapsed time. Eliminating <span class=\"fl-inline\">t</span> also requires a relation involving displacement.</p>"
   }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 12,
-  "why": "<p>With fixed Cartesian unit vectors, differentiate component by component:</p><span class=\"fl-display\">\\mathbf v=\\dot x\\hat{\\mathbf i}+\\dot y\\hat{\\mathbf j}</span><p>Each component is a signed velocity along one axis.</p>",
+  "why": "<p>For fixed Cartesian axes only the two scalar coordinate functions depend on time. Taking the derivative of each coefficient gives</p><span class=\"fl-display\">\\mathbf v=\\dot x\\hat{\\mathbf i}+\\dot y\\hat{\\mathbf j}</span><p>The signs specify motion along the two axes. The speed is the length of this vector.</p>",
   "other": {
    "B": "<p><i>√(x<sup>2</sup>+y<sup>2</sup>)</i> is distance from the coordinate origin, a scalar, and does not specify the direction or time rate of position.</p>",
    "C": "<p>This repeats the position vector rather than taking its time derivative.</p>",
-   "D": "<p>Second derivatives are acceleration components.</p>"
+   "D": "<p>The second time derivatives form acceleration. For uniform straight motion both vanish even when the velocity is nonzero.</p>"
   }
  },
  "MCQ-38": {

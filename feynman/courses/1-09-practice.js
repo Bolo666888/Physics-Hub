@@ -123,12 +123,12 @@ Feynman.add('1-09', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>If <b><i>r</i></b><i>(t)=(2t<sup>2</sup>,-3t,t<sup>3</sup>)</i> in metres with <i>t</i> in seconds, what is <i>a<sub>x</sub></i>?</p>",
+   "prompt": "<p>The Cartesian coordinates in meters are <span class=\"fl-inline\">\\mathbf r(t)=(2t^2,-3t,t^3)</span> with <span class=\"fl-inline\">t</span> in seconds. What is the <span class=\"fl-inline\">x</span> component of acceleration?</p>",
    "choices": [
-    "<i>2 m s<sup>−2</sup></i>",
-    "<i>2t m s<sup>−2</sup></i>",
-    "<i>4 m s<sup>−2</sup></i>",
-    "<i>4t m s<sup>−2</sup></i>"
+    "<span class=\"fl-inline\">2\\,\\mathrm{m/s^2}</span>",
+    "<span class=\"fl-inline\">2t\\,\\mathrm{m/s^2}</span>",
+    "<span class=\"fl-inline\">4\\,\\mathrm{m/s^2}</span>",
+    "<span class=\"fl-inline\">4t\\,\\mathrm{m/s^2}</span>"
    ],
    "section": "3"
   },
@@ -471,7 +471,7 @@ Feynman.add('1-09', 'practice', {
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>For <i>μ=1</i>, a planet begins at <i>(0.500,0)</i>. What is its initial <i>x</i>-acceleration?</p>",
+   "prompt": "<p>In scaled units a planet orbits a fixed point mass at the origin with gravitational parameter <span class=\"fl-inline\">\\mu=1</span>. It begins at <span class=\"fl-inline\">(0.500,0)</span>. What is its initial <span class=\"fl-inline\">x</span> acceleration?</p>",
    "choices": [
     "<i>-2.00</i>",
     "<i>+4.00</i>",

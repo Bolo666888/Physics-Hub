@@ -102,11 +102,11 @@ Feynman.add('1-09', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 6,
-  "why": "<p><i>v<sub>x</sub>=dx/dt=4t</i>, and <i>a<sub>x</sub>=dv<sub>x</sub>/dt=4 m s<sup>−2</sup></i>.</p><p>Vector differentiation can be performed component by component in a fixed Cartesian basis. Other components of <b><i>r</i></b><i>(t)</i> do not affect <i>a<sub>x</sub></i>, though a force law may later couple the equations through position.</p>",
+  "why": "<p>With time in seconds and coordinates in meters, use the <span class=\"fl-inline\">x</span> coordinate alone. In the fixed basis, differentiating twice gives</p><span class=\"fl-display\">x(t)=2t^2,\\qquad v_x(t)=4t</span><span class=\"fl-display\">a_x=\\frac{d}{dt}(4t)=4\\,\\mathrm{m/s^2}.</span><p>The varying acceleration in the <span class=\"fl-inline\">z</span> direction has no effect on this component calculation.</p>",
   "other": {
    "A": "<p><i>2</i> is the coefficient in <i>x(t)</i>, not the second derivative.</p>",
-   "B": "<p><i>2t</i> is not even the first derivative of <i>2t<sup>2</sup></i>; that derivative is <i>4t</i>.</p>",
-   "D": "<p><i>4t</i> is <i>v<sub>x</sub></i>, not <i>a<sub>x</sub></i>.</p>"
+   "B": "<p>The first derivative of <span class=\"fl-inline\">2t^2</span> contains the power-rule factor of two. A second derivative then removes the remaining time factor.</p>",
+   "D": "<p>The numerical value <span class=\"fl-inline\">4t</span> belongs to the velocity in meters per second. Its slope is constant.</p>"
   }
  },
  "MCQ-12": {
@@ -292,10 +292,10 @@ Feynman.add('1-09', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Since <i>|</i><b><i>a</i></b><i>|=μ/r<sup>2</sup></i>, both magnitude and direction can change rapidly at small <i>r</i>, so a formerly adequate step may skip essential curvature.</p><p>Adaptive methods shorten steps where estimated error is large. A point-mass collision also exposes the model's singularity; finite size or collision physics may then matter.</p>",
+  "why": "<p>The magnitude of the gravitational acceleration is <span class=\"fl-inline\">\\mu/r^2</span>. Halving the distance quadruples the acceleration. During a close approach the radial direction can swing rapidly as well, and a long step can skip much of the deflection. Repeat with smaller steps until the outgoing velocity converges. A collision at <span class=\"fl-inline\">r=0</span> is a singularity of the point-mass model and needs a separate physical treatment.</p>",
   "other": {
    "A": "<p>Newtonian gravity remains attractive in the model.</p>",
-   "B": "<p>Velocity components remain well defined.</p>",
+   "B": "<p>The Cartesian components still exist. The numerical problem is that a single step can span a large change in those components.</p>",
    "C": "<p>A planet's mass need not change during a close encounter.</p>"
   }
  },
@@ -342,11 +342,11 @@ Feynman.add('1-09', 'answers', {
  "MCQ-35": {
   "answer": "D",
   "page": 12,
-  "why": "<p><i>T∝ r<sup>3/2</sup></i>, so <i>T<sub>2</sub>/T<sub>1</sub>=4<sup>3/2</sup>=(√(4))<sup>3</sup>=8</i>.</p><p>Equivalently, <i>T<sup>2</sup>∝ r<sup>3</sup></i>: increasing radius by four increases <i>T<sup>2</sup></i> by <i>64</i>, so <i>T</i> increases by eight.</p>",
+  "why": "<p>For fixed central mass the period follows from <span class=\"fl-inline\">v^2=GM/r</span> and <span class=\"fl-inline\">T=2\\pi r/v</span>. Forming a ratio cancels the common factors.</p><span class=\"fl-display\">\\frac{T_2}{T_1}=\\left(\\frac{r_2}{r_1}\\right)^{3/2}=4^{3/2}=8.</span><p>The new path is four times as long and the new speed is half the old one.</p>",
   "other": {
    "A": "<p>A factor of two would follow from <i>T∝√(r)</i>, not Kepler scaling.</p>",
    "B": "<p>Period is not directly proportional to radius.</p>",
-   "C": "<p>This uses <i>T∝ r<sup>2</sup></i>.</p>"
+   "C": "<p>A factor of sixteen would follow from <span class=\"fl-inline\">T\\propto r^2</span>. The square applies to the period in <span class=\"fl-inline\">T^2\\propto r^3</span>.</p>"
   }
  },
  "MCQ-36": {
@@ -392,9 +392,9 @@ Feynman.add('1-09', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 13,
-  "why": "<p>At <i>r=0.500</i>, <i>r<sup>3</sup>=0.125</i>, so <i>a<sub>x</sub>=-x/r<sup>3</sup>=-0.500/0.125=-4.00</i>.</p><p>Since <i>y=0</i>, <i>a<sub>y</sub>=0</i>. The acceleration magnitude also equals <i>μ/r<sup>2</sup>=1/0.25=4</i>, confirming the component calculation.</p>",
+  "why": "<p>The acceleration points toward the central mass at the origin. In the given scaled coordinates <span class=\"fl-inline\">r=0.500</span>, and the radial unit vector points along <span class=\"fl-inline\">+x</span>. Therefore</p><span class=\"fl-display\">a_x=-\\frac{\\mu x}{r^3}=-\\frac{0.500}{0.125}=-4.00.</span><p>The <span class=\"fl-inline\">y</span> component vanishes and the magnitude agrees with <span class=\"fl-inline\">\\mu/r^2</span>.</p>",
   "other": {
-   "A": "<p>This equals <i>-1/r</i>, not <i>-x/r<sup>3</sup></i>.</p>",
+   "A": "<p>The value <span class=\"fl-inline\">-2</span> comes from <span class=\"fl-inline\">-\\mu/r</span>, the potential per unit mass. The radial acceleration requires the negative spatial derivative.</p>",
    "B": "<p>The magnitude <i>4</i> is right, but gravity points toward negative <i>x</i>.</p>",
    "C": "<p>This treats acceleration as simply <i>-x</i>, which is the oscillator law.</p>"
   }

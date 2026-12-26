@@ -377,10 +377,10 @@ Feynman.add('1-08', 'practice', {
    "page": 10,
    "prompt": "<p>Which equation defines acceleration in one dimension?</p>",
    "choices": [
-    "<i>a<sub>x</sub>=dv<sub>x</sub>/dt=d<sup>2</sup>x/dt<sup>2</sup></i>",
-    "<i>a<sub>x</sub>=x/t<sup>2</sup></i>",
-    "<i>a<sub>x</sub>=dx/dt</i>",
-    "<i>a<sub>x</sub>=∫ v<sub>x</sub> dt</i>"
+    "<span class=\"fl-inline\">a_x=dv_x/dt=d^2x/dt^2</span>",
+    "<span class=\"fl-inline\">a_x=x/t^2</span>",
+    "<span class=\"fl-inline\">a_x=dx/dt</span>",
+    "<span class=\"fl-inline\">a_x=\\int v_x\\,dt</span>"
    ],
    "section": "5"
   },
@@ -435,12 +435,12 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>If <b><i>r</i></b><i>(t)=x(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+y(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\jmath}}</span>, what is <b><i>v</i></b><i>(t)</i>?</p>",
+   "prompt": "<p>In a fixed Cartesian basis, <span class=\"fl-inline\">\\mathbf r(t)=x(t)\\hat{\\mathbf i}+y(t)\\hat{\\mathbf j}</span>. What is <span class=\"fl-inline\">\\mathbf v(t)</span>?</p>",
    "choices": [
-    "<i>ẋ(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+ẏ(t)</i><b><i>j</i></b>",
-    "<i>√(x<sup>2</sup>+y<sup>2</sup>)</i>",
-    "<i>x(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+y(t)</i><b><i>j</i></b>",
-    "<i>ẍ(t)</i><span class=\"fl-inline\">\\hat{\\boldsymbol{\\imath}}</span><i>+ÿ(t)</i><b><i>j</i></b>"
+    "<span class=\"fl-inline\">\\dot x(t)\\hat{\\mathbf i}+\\dot y(t)\\hat{\\mathbf j}</span>",
+    "<span class=\"fl-inline\">\\sqrt{x^2+y^2}</span>",
+    "<span class=\"fl-inline\">x(t)\\hat{\\mathbf i}+y(t)\\hat{\\mathbf j}</span>",
+    "<span class=\"fl-inline\">\\ddot x(t)\\hat{\\mathbf i}+\\ddot y(t)\\hat{\\mathbf j}</span>"
    ],
    "section": "5"
   },
