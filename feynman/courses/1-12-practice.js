@@ -243,12 +243,12 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What is the main purpose of separating a field source law from a response law?</p>",
+   "prompt": "<p>Two stationary test charges <span class=\"fl-inline\">+q</span> and <span class=\"fl-inline\">-2q</span> are placed separately at the same point without changing the sources. What does separating the field calculation from the response law allow you to do?</p>",
    "choices": [
-    "To compute what sources create independently from how a test object responds",
-    "To eliminate vectors from dynamics",
-    "To make every force independent of distance",
-    "To prove that fields never carry energy"
+    "Compute the same source field once and use each test charge in the force law.",
+    "Use only the magnitude of the source field for both forces.",
+    "Give both particles the same force because their positions agree.",
+    "Reverse the source field when replacing the positive charge with the negative one."
    ],
    "section": "4"
   },
@@ -279,12 +279,12 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Which are the SI units of Coulomb's constant <i>k<sub>e</sub></i>?</p>",
+   "prompt": "<p>Which SI units must Coulomb's constant <span class=\"fl-inline\">k_e</span> have in <span class=\"fl-inline\">F=k_e|q_1q_2|/r^2</span>?</p>",
    "choices": [
-    "<i>N m<sup>2</sup> C<sup>−2</sup></i>",
-    "<i>N C<sup>−1</sup></i>",
-    "<i>C m<sup>−2</sup></i>",
-    "<i>kg C<sup>−1</sup></i>"
+    "<span class=\"fl-inline\">\\mathrm{N\\,m^2\\,C^{-2}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{N\\,C^{-1}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{C\\,m^{-2}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{N\\,C^{-2}\\,m^{-2}}</span>"
    ],
    "section": "4"
   },
@@ -303,12 +303,12 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>Why is the field concept more than a notational split in time-dependent electromagnetism?</p>",
+   "prompt": "<p>A distant charge is suddenly accelerated. Why is the time-dependent field at a detector more than bookkeeping for an instantaneous force between two charges?</p>",
    "choices": [
-    "Fields propagate and locally store information, energy, and momentum.",
-    "A field makes interactions instantaneous.",
-    "Fields remove the need for sources.",
-    "Electric forces cease to depend on charge."
+    "Electromagnetic disturbances propagate and can transport energy and momentum through space.",
+    "The detector responds to every change in the source at the exact instant it occurs.",
+    "An empty region cannot contain a field once the source stops accelerating.",
+    "A field carries energy only while pushing a test particle."
    ],
    "section": "4"
   },
@@ -341,17 +341,17 @@ Feynman.add('1-12', 'practice', {
    "page": 9,
    "prompt": "<p>A charged particle moves perpendicular to uniform crossed electric and magnetic fields, with <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> opposite <span class=\"fl-inline\">\\mathbf E</span>. For an attainable speed, zero deflection occurs at</p>",
    "choices": [
-    "<i>E/B</i>",
-    "<i>EB</i>",
-    "<i>B/E</i>",
-    "<i>√(E/B)</i>"
+    "<span class=\"fl-inline\">\\dfrac EB</span>",
+    "<span class=\"fl-inline\">EB</span>",
+    "<span class=\"fl-inline\">\\dfrac BE</span>",
+    "<span class=\"fl-inline\">\\sqrt{E/B}</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>An electron and proton have the same velocity in the same magnetic field. Ignoring mass effects on instantaneous force, how do their magnetic forces compare?</p>",
+   "prompt": "<p>An electron and a proton have the same velocity <span class=\"fl-inline\">\\mathbf v</span> at a point with <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B\\ne\\mathbf0</span>. How do the instantaneous magnetic forces compare?</p>",
    "choices": [
     "Same magnitude and same direction",
     "Proton force is zero.",

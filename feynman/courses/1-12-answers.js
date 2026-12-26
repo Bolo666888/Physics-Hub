@@ -202,21 +202,21 @@ Feynman.add('1-12', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The source law determines a field independent of a chosen ideal test object; a separate response law converts field to force.</p><p>The split also makes superposition and multi-source problems easier to organize.</p>",
+  "why": "<p>Add the fields due to the fixed sources to obtain the vector <span class=\"fl-inline\">\\mathbf E</span> at the point. The two forces then follow from one response law.</p><span class=\"fl-display\">\\mathbf F_1=q\\mathbf E,\\qquad \\mathbf F_2=-2q\\mathbf E=-2\\mathbf F_1</span><p>The second charge feels twice the force magnitude in the opposite direction for a nonzero field. The test charges must leave the source distribution effectively undisturbed.</p>",
   "other": {
-   "B": "<p>Fields and forces remain vectors.</p>",
-   "C": "<p>Coulomb and gravitational fields retain distance dependence.</p>",
-   "D": "<p>Electromagnetic fields can carry energy and momentum.</p>"
+   "B": "<p>A field vector specifies the direction of force on the positive charge. A magnitude alone cannot tell which way either test charge moves.</p>",
+   "C": "<p>Equal positions sample equal electric fields. The factors <span class=\"fl-inline\">+q</span> and <span class=\"fl-inline\">-2q</span> in the response law still differ.</p>",
+   "D": "<p>The source configuration is fixed. Reversing the test charge changes the force it feels, leaving the specified source field unchanged.</p>"
   }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 8,
-  "why": "<p><b><i>F</i></b><i>=q</i><b><i>E</i></b>; negative <i>q</i> reverses the field direction.</p><p>Electric-field arrows are defined by the force direction on a positive test charge.</p>",
+  "why": "<p>Choose <span class=\"fl-inline\">+x</span> east, so <span class=\"fl-inline\">\\mathbf E=E\\hat{\\mathbf x}</span> with <span class=\"fl-inline\">E&gt;0</span>. For a negative test charge write <span class=\"fl-inline\">q=-|q|</span>.</p><span class=\"fl-display\">\\mathbf F=q\\mathbf E=-|q|E\\hat{\\mathbf x}</span><p>The negative <span class=\"fl-inline\">x</span> component means west. The electric field keeps its direction when the sign of the test charge changes.</p>",
   "other": {
-   "A": "<p>A positive test charge would feel eastward force.</p>",
-   "C": "<p>No northward component is specified.</p>",
-   "D": "<p>Nonzero field and nonzero charge give nonzero force.</p>"
+   "A": "<p>East is the direction of force on a positive test charge. Changing the sign of the charge reverses that direction.</p>",
+   "C": "<p>The field has zero northward component. Multiplying by a negative charge reverses the east-west component and leaves the northward one zero.</p>",
+   "D": "<p>A nonzero charge in the stated nonzero field feels a force of magnitude <span class=\"fl-inline\">|q|E</span>. Changing its sign cannot make this magnitude vanish.</p>"
   }
  },
  "MCQ-23": {
@@ -232,11 +232,11 @@ Feynman.add('1-12', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 9,
-  "why": "<p>From <span class=\"fl-inline\">F=k_e|q_1q_2|/r^2</span>, <i>[k<sub>e</sub>]=N m<sup>2</sup> C<sup>−2</sup></i>.</p><p>Dimensional checks distinguish the source-law constant from the field it produces.</p>",
+  "why": "<p>Isolate the constant before inserting units. Both powers of charge appear in the denominator and the squared distance in the numerator.</p><span class=\"fl-display\">k_e=\\frac{Fr^2}{|q_1q_2|},\\qquad [k_e]=\\frac{\\mathrm{N\\,m^2}}{\\mathrm{C^2}}.</span><p>Substituting these units into the source law cancels both the coulombs squared and the meters squared, leaving newtons.</p>",
   "other": {
-   "B": "<p><i>N C<sup>−1</sup></i> is electric-field unit.</p>",
-   "C": "<p><i>C m<sup>−2</sup></i> is a surface charge-density unit.</p>",
-   "D": "<p>It does not reconstruct force in Coulomb's law.</p>"
+   "B": "<p>This is the unit of electric field, the force per unit test charge. The source law also contains a source charge and an inverse squared distance.</p>",
+   "C": "<p>Charge per area is surface charge density. It supplies no unit of force when multiplied by two charges and divided by distance squared.</p>",
+   "D": "<p>Solving for <span class=\"fl-inline\">k_e</span> moves <span class=\"fl-inline\">r^2</span> into the numerator. A second inverse square here would leave a spurious length factor in the force.</p>"
   }
  },
  "MCQ-25": {
@@ -252,11 +252,11 @@ Feynman.add('1-12', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Time-dependent fields propagate locally and possess energy and momentum, so they encode physical history rather than instantaneous bookkeeping alone.</p><p>The source-field-response split becomes especially powerful when sources move and radiation travels through space.</p>",
+  "why": "<p>Light takes a finite time to travel from source to detector. The change produced at source time <span class=\"fl-inline\">t_s</span> reaches a stationary detector in vacuum at</p><span class=\"fl-display\">t_{\\rm arrival}=t_s+\\frac Rc</span><p>where <span class=\"fl-inline\">R</span> is the distance from the source event to the detector. Fields along the path describe the transport of energy and momentum during the delay.</p>",
   "other": {
-   "B": "<p>Relativistic electromagnetism forbids instantaneous propagation.</p>",
-   "C": "<p>Sources remain part of field equations.</p>",
-   "D": "<p>Electric response remains proportional to charge.</p>"
+   "B": "<p>A disturbance from a source a distance <span class=\"fl-inline\">R</span> away takes time <span class=\"fl-inline\">R/c</span> to reach the detector through vacuum.</p>",
+   "C": "<p>A wave already traveling through that region can keep propagating after the acceleration event has ended.</p>",
+   "D": "<p>Electromagnetic energy density depends on the local electric and magnetic fields. A wave can cross an empty region before meeting any detector.</p>"
   }
  },
  "MCQ-27": {
@@ -284,19 +284,19 @@ Feynman.add('1-12', 'answers', {
   "page": 10,
   "why": "<p>For a charge moving perpendicular to both fields, orient <span class=\"fl-inline\">\\mathbf v</span> so that <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> opposes <span class=\"fl-inline\">\\mathbf E</span>. The two force magnitudes then match when</p><span class=\"fl-display\">|q|E=|q|vB,\\qquad v=\\frac EB.</span><p>The charge magnitude cancels. Reversing the sign of the charge reverses both forces, preserving the cancellation.</p>",
   "other": {
-   "B": "<p><i>EB</i> has the wrong dimensions for speed.</p>",
-   "C": "<p>It is the reciprocal.</p>",
-   "D": "<p>No square root arises because magnetic force is linear in <i>v</i>.</p>"
+   "B": "<p>With <span class=\"fl-inline\">E</span> fixed, increasing <span class=\"fl-inline\">B</span> requires a smaller speed for cancellation. The product would grow as the magnet is strengthened.</p>",
+   "C": "<p>From <span class=\"fl-inline\">qvB</span> having units of force, <span class=\"fl-inline\">B/E</span> has units of seconds per meter. It would also predict a smaller selected speed when <span class=\"fl-inline\">E</span> increases.</p>",
+   "D": "<p>The magnetic force is proportional to <span class=\"fl-inline\">v</span> at fixed perpendicular field. The balance is linear in speed, so taking a square root changes the units.</p>"
   }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Proton and electron charge magnitudes are equal and signs opposite, so instantaneous force magnitudes match and directions reverse.</p><p>Equal forces produce very different curvatures because the electron's mass is much smaller.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">e&gt;0</span> for the magnitude of either charge. At the same velocity and magnetic field, evaluate the cross product once.</p><span class=\"fl-display\">\\mathbf F_p=e\\,\\mathbf v\\times\\mathbf B</span><span class=\"fl-display\">\\mathbf F_e=-e\\,\\mathbf v\\times\\mathbf B=-\\mathbf F_p</span><p>The magnitudes agree and the directions oppose. A velocity parallel to the field would instead give two zero forces with no defined direction.</p>",
   "other": {
-   "A": "<p>Opposite charge signs reverse direction.</p>",
-   "B": "<p>A moving proton in nonparallel <b><i>B</i></b> feels magnetic force.</p>",
-   "D": "<p>Lorentz force depends on charge and velocity, not particle mass; mass changes acceleration.</p>"
+   "A": "<p>The cross product of velocity and field is common to the two particles, while multiplying by opposite charges reverses the direction.</p>",
+   "B": "<p>A positive proton has nonzero charge and the assumed cross product is nonzero. Its magnetic force cannot vanish here.</p>",
+   "D": "<p>The masses set how much each particle accelerates for a given force. They do not multiply the magnetic part of the Lorentz force.</p>"
   }
  },
  "MCQ-31": {
