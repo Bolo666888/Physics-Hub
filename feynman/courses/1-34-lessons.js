@@ -113,10 +113,10 @@ Feynman.add('1-34', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>How can radiation emitted once per orbit contain x-ray frequencies far above the orbit frequency?</p>",
+    "body": "<p>How can a pulse of synchrotron radiation received once per orbit contain frequencies far above the orbit frequency? As a toy model, take a rectangular pulse of duration <span class=\"fl-inline\">\\tau=10^{-4}T</span> repeated every period <span class=\"fl-inline\">T</span>. Where is the first zero of the harmonic envelope?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> Once-per-orbit periodicity sets the spacing of Fourier harmonics, not the highest harmonic. A very narrow pulse within each period requires a broad harmonic spectrum extending to high frequencies.</p>"
+    "answer": "<p>Periodicity fixes the harmonic spacing <span class=\"fl-inline\">1/T</span>. Integrating a Fourier component over a rectangular pulse gives an amplitude proportional to</p><span class=\"fl-display\">\\frac{\\sin(\\pi n\\tau/T)}{\\pi n\\tau/T}.</span><p>The first positive zero occurs at <span class=\"fl-inline\">n=T/\\tau=10^4</span>. Thousands of harmonics fit below that first zero. A real synchrotron pulse has a different shape, but the brief time during which the beam sweeps past a detector still permits very high frequencies, including x rays for sufficiently energetic electrons.</p>"
    }
   ]
  },
@@ -229,10 +229,10 @@ Feynman.add('1-34', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why is <i>ω<sub>0</sub>/(1-β)</i> not the complete Doppler formula for an approaching atom?</p>",
+    "body": "<p>Why is <span class=\"fl-inline\">\\omega_0/(1-\\beta)</span> incomplete for an atom approaching the observer head-on? Compare this expression with the relativistic prediction at <span class=\"fl-inline\">\\beta=0.80</span>.</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> It includes changing path length but treats the atom's laboratory oscillation frequency as though it equaled its proper frequency. Time dilation contributes the additional factor <i>1/γ=√(1-β<sup>2</sup>)</i>.</p>"
+    "answer": "<p>The shortening path reduces the arrival interval by a factor <span class=\"fl-inline\">1-\\beta</span>. But the laboratory interval between emissions is already longer than the atom's proper period by <span class=\"fl-inline\">\\gamma</span>. Thus</p><span class=\"fl-display\">\\frac{\\omega}{\\omega_0}=\\frac{1}{\\gamma(1-\\beta)}=\\frac{\\sqrt{1-\\beta^2}}{1-\\beta}.</span><p>The path change alone gives a factor of <span class=\"fl-inline\">5</span>. Time dilation multiplies it by <span class=\"fl-inline\">0.60</span>, leaving a factor of <span class=\"fl-inline\">3</span>.</p>"
    }
   ]
  },
@@ -311,10 +311,10 @@ Feynman.add('1-34', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why does annual aberration not reveal stellar distance by itself?</p>",
+    "body": "<p>Two stars are nearly in the same direction. The second is twice as distant. Compare their annual aberration angles and parallaxes for the same transverse observing geometry.</p>",
     "heading": "Concept Check 8",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> Its leading angular scale is Earth's velocity divided by <i>c</i>, independent of distance for a distant plane wave. Parallax instead comes from viewing geometry across Earth's orbital baseline and decreases with distance.</p>"
+    "answer": "<p>To leading order the aberration angle is <span class=\"fl-inline\">v_\\perp/c</span>, where <span class=\"fl-inline\">v_\\perp</span> is the observer's transverse velocity. Both stars have essentially the same angle. For <span class=\"fl-inline\">v_\\perp=30\\,\\mathrm{km/s}</span> this is about <span class=\"fl-inline\">10^{-4}\\,\\mathrm{rad}</span> or <span class=\"fl-inline\">20.6</span> arcseconds.</p><p>For a transverse baseline <span class=\"fl-inline\">b</span>, the small parallax angles instead obey</p><span class=\"fl-display\">\\frac{p_2}{p_1}\\simeq\\frac{b/(2d)}{b/d}=\\frac12.</span><p>Apparent shifts from the observer's velocity alone therefore cannot give a stellar distance.</p>"
    }
   ]
  },
