@@ -262,7 +262,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-27": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Signed displacement is <i>15+(-9)=+6 m</i>. Distance adds absolute areas: <i>15+9=24 m</i>.</p>",
+  "why": "<p>A velocity below the time axis moves the particle back toward its starting point. The area below the axis therefore enters with opposite signs in the two calculations.</p><span class=\"fl-display\">\\Delta x=\\int v\\,dt=(15-9)\\,\\mathrm m=+6\\,\\mathrm m</span><span class=\"fl-display\">L=\\int |v|\\,dt=(15+9)\\,\\mathrm m=24\\,\\mathrm m.</span><p>The distance exceeds the net displacement magnitude by twice the backward travel.</p>",
   "other": {
    "A": "<p>It assigns the sign of the smaller negative area to the net result; the positive area dominates.</p>",
    "B": "<p>It uses net area for both quantities and ignores the travel represented below the axis. Reversal is exactly when absolute area matters.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 10,
-  "why": "<span class=\"fl-display\">s(t)=\\int_0^t32\\tau\\,d\\tau=16t^2</span><p>and the initial condition makes the constant zero. Differentiation returns <i>32t</i>, checking the answer.</p>",
+  "why": "<p>Accumulate velocity over time to obtain the change of position. Since <span class=\"fl-inline\">s(0)=0</span>, the integral also gives the final position in feet.</p><span class=\"fl-display\">s(t)=\\int_0^t32\\tau\\,d\\tau=16t^2</span><p>The same result follows from the area of a triangle on the velocity graph. Its base is <span class=\"fl-inline\">t</span> and height is <span class=\"fl-inline\">32t</span>.</p>",
   "other": {
    "B": "<p>It omits the factor <i>1/2</i> introduced by integrating <i>t</i>.</p>",
    "C": "<p>A constant position would have zero velocity.</p>",
@@ -332,9 +332,9 @@ Feynman.add('1-08', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 11,
-  "why": "<p>From <i>v<sub>x</sub>=3At<sup>2</sup>+B</i>,</p><span class=\"fl-display\">a_x=\\frac{dv_x}{dt}=6At</span><p>The constant velocity contribution <i>B</i> has zero derivative, while <i>C</i> disappeared one derivative earlier.</p>",
+  "why": "<p>Differentiating position once gives <span class=\"fl-inline\">v_x=3At^2+B</span>. The constant position offset <span class=\"fl-inline\">C</span> has dropped out. Differentiate again to obtain the acceleration.</p><span class=\"fl-display\">a_x=\\frac{dv_x}{dt}=6At</span><p>The term <span class=\"fl-inline\">B</span> gives a steady velocity and therefore contributes no acceleration.</p>",
   "other": {
-   "A": "<p>This differentiates neither the power nor coefficient and also drops <i>B</i> without completing the first derivative.</p>",
+   "A": "<p>The term <span class=\"fl-inline\">3At^2</span> gives only the cubic term's contribution to velocity. It still needs one more derivative.</p>",
    "C": "<p>This is the velocity, the first derivative, not acceleration.</p>",
    "D": "<p>Differentiating <i>3At<sup>2</sup></i> gives <i>6At</i>, so time cannot be omitted.</p>"
   }
@@ -342,11 +342,11 @@ Feynman.add('1-08', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Integrating constant acceleration gives <i>v=v<sub>0</sub>+at</i>; integrating again with <i>x(0)=x<sub>0</sub></i> gives <span class=\"fl-inline\">x=x_0+v_0t+\\tfrac12at^2</span>. Every term has length units.</p>",
+  "why": "<p>The velocity increases by <span class=\"fl-inline\">at</span> over the interval, giving <span class=\"fl-inline\">v(t)=v_0+at</span>. The area under this line has a rectangular part from the initial velocity and a triangular correction due to acceleration.</p><span class=\"fl-display\">x(t)-x_0=\\int_0^t(v_0+a\\tau)\\,d\\tau</span><span class=\"fl-display\">=v_0t+\\tfrac12at^2.</span><p>At zero time the position is <span class=\"fl-inline\">x_0</span> and the slope is <span class=\"fl-inline\">v_0</span>, as required.</p>",
   "other": {
    "A": "<p>The term <span class=\"fl-inline\">v_0t^2</span> has units of length times time, and <span class=\"fl-inline\">at</span> is a velocity. Neither can be added to a position.</p>",
    "C": "<p>This is velocity, not position; its units are <i>m s<sup>−1</sup></i>.</p>",
-   "D": "<p>It omits initial velocity and the factor <i>1/2</i>; it applies only to no standard constant-acceleration initial-value problem.</p>"
+   "D": "<p>Differentiating this twice gives <span class=\"fl-inline\">2a</span> and the initial slope is zero. It fails both the acceleration and the general initial-velocity condition.</p>"
   }
  },
  "MCQ-36": {
@@ -412,7 +412,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Substitute <i>t=x/u</i> into <span class=\"fl-inline\">y=-\\tfrac12gt^2</span>:</p><span class=\"fl-display\">y=-\\frac g2\\frac{x^2}{u^2}</span><p>The quadratic relation is a parabola.</p>",
+  "why": "<p>The horizontal coordinate is a clock because the horizontal speed <span class=\"fl-inline\">u&gt;0</span> is constant. Reaching <span class=\"fl-inline\">x</span> takes <span class=\"fl-inline\">t=x/u</span>. Replace both factors of time in the vertical displacement by this value.</p><span class=\"fl-display\">y=-\\frac g2\\frac{x^2}{u^2}</span><p>The trajectory is a parabola. Doubling the launch speed at a fixed horizontal distance reduces the fall to one quarter.</p>",
   "other": {
    "A": "<p>It has only one power of <i>u</i>; <i>gx<sup>2</sup>/u</i> has units <i>m<sup>2</sup> s<sup>−1</sup></i>, not length.</p>",
    "B": "<p>It is linear in <i>x</i>, so it cannot follow from <i>t<sup>2</sup></i> vertical motion and <i>t</i> horizontal motion.</p>",
@@ -422,10 +422,10 @@ Feynman.add('1-08', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 14,
-  "why": "<p>For equal heights, flight time is <i>2v<sub>0</sub>sinθ/g</i>. Multiplying by horizontal speed <i>v<sub>0</sub>cosθ</i> gives</p><span class=\"fl-display\">R=\\frac{2v_0^2\\sin\\theta\\cos\\theta}g=\\frac{v_0^2\\sin2\\theta}g</span>",
+  "why": "<p>Returning to launch height requires <span class=\"fl-inline\">v_0t\\sin\\theta-gt^2/2=0</span>. The root <span class=\"fl-inline\">t=0</span> is launch itself. The later root is <span class=\"fl-inline\">t=2v_0\\sin\\theta/g</span>. Multiplying it by the horizontal speed <span class=\"fl-inline\">v_0\\cos\\theta</span> gives</p><span class=\"fl-display\">R=\\frac{2v_0^2\\sin\\theta\\cos\\theta}g=\\frac{v_0^2\\sin2\\theta}g</span><p>The factors of speed and gravity give units of length. Complementary launch angles have the same range because their double angles have equal sines.</p>",
   "other": {
    "A": "<p>This is flight time, with seconds rather than metres.</p>",
-   "B": "<p>It uses cosine where the product of sine and cosine is required and includes an incorrect factor.</p>",
+   "B": "<p>This expression would vanish at <span class=\"fl-inline\">45^\\circ</span>, where both the upward and horizontal components are positive and the range is maximal.</p>",
    "C": "<p>It also has time units and omits the vertical component governing duration.</p>"
   }
  },

@@ -315,7 +315,7 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>If a velocity graph has area <i>+15 m</i> above the axis and area <i>-9 m</i> below it, what are displacement and distance traveled?</p>",
+   "prompt": "<p>A velocity–time graph has signed areas <span class=\"fl-inline\">+15\\,\\mathrm m</span> above the axis and <span class=\"fl-inline\">-9\\,\\mathrm m</span> below it. What are the displacement and the total distance traveled, in that order?</p>",
    "choices": [
     "<i>-6 m</i> and <i>24 m</i>",
     "<i>+6 m</i> and <i>6 m</i>",
@@ -339,12 +339,12 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>If <i>v(t)=32t ft s<sup>−1</sup></i> and <i>s(0)=0</i>, what is <i>s(t)</i>?</p>",
+   "prompt": "<p>The velocity in feet per second is <span class=\"fl-inline\">v(t)=32t</span> with <span class=\"fl-inline\">t</span> measured in seconds. Given <span class=\"fl-inline\">s(0)=0</span>, what is the position in feet?</p>",
    "choices": [
-    "<i>16t<sup>2</sup> ft</i>",
-    "<i>32t<sup>2</sup> ft</i>",
-    "<i>32 ft</i>",
-    "<i>16t ft</i>"
+    "<span class=\"fl-inline\">16t^2</span>",
+    "<span class=\"fl-inline\">32t^2</span>",
+    "<span class=\"fl-inline\">32</span>",
+    "<span class=\"fl-inline\">16t</span>"
    ],
    "section": "4"
   },
@@ -399,24 +399,24 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>For <i>x(t)=At<sup>3</sup>+Bt+C</i>, what is <i>a<sub>x</sub>(t)</i>?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">x(t)=At^3+Bt+C</span> with constant coefficients. What is <span class=\"fl-inline\">a_x(t)</span>?</p>",
    "choices": [
-    "<i>3At<sup>2</sup></i>",
-    "<i>6At</i>",
-    "<i>3At<sup>2</sup>+B</i>",
-    "<i>6A</i>"
+    "<span class=\"fl-inline\">3At^2</span>",
+    "<span class=\"fl-inline\">6At</span>",
+    "<span class=\"fl-inline\">3At^2+B</span>",
+    "<span class=\"fl-inline\">6A</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>Which position formula applies for constant one-dimensional acceleration <i>a</i> with initial conditions <i>x<sub>0</sub></i> and <i>v<sub>0</sub></i> at <i>t=0</i>?</p>",
+   "prompt": "<p>Which position formula applies for constant one-dimensional acceleration <span class=\"fl-inline\">a</span> with <span class=\"fl-inline\">x(0)=x_0</span> and <span class=\"fl-inline\">v(0)=v_0</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">x=x_0+\\tfrac12 v_0t^2+at</span>",
     "<span class=\"fl-inline\">x=x_0+v_0t+\\tfrac12at^2</span>",
-    "<i>x=v<sub>0</sub>+at</i>",
-    "<i>x=x<sub>0</sub>+at<sup>2</sup></i>"
+    "<span class=\"fl-inline\">x=v_0+at</span>",
+    "<span class=\"fl-inline\">x=x_0+at^2</span>"
    ],
    "section": "5"
   },
@@ -495,24 +495,24 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>For a horizontal launch with <i>x=ut</i> and <span class=\"fl-inline\">y=-\\tfrac12gt^2</span>, what is the path equation after eliminating <i>t</i>?</p>",
+   "prompt": "<p>For a horizontal launch with <span class=\"fl-inline\">x=ut</span>, <span class=\"fl-inline\">u&gt;0</span>, and <span class=\"fl-inline\">y=-\\tfrac12gt^2</span>, what path equation results after eliminating <span class=\"fl-inline\">t</span>?</p>",
    "choices": [
-    "<i>y=-gx<sup>2</sup>/(2u)</i>",
-    "<i>y=-(g/2u)x</i>",
-    "<i>y=-gx<sup>2</sup>/(2u<sup>2</sup>)</i>",
-    "<i>y=-u<sup>2</sup>x/(2g)</i>"
+    "<span class=\"fl-inline\">y=-gx^2/(2u)</span>",
+    "<span class=\"fl-inline\">y=-gx/(2u)</span>",
+    "<span class=\"fl-inline\">y=-gx^2/(2u^2)</span>",
+    "<span class=\"fl-inline\">y=-u^2x/(2g)</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>For an ideal projectile launched and landing at the same height, what is the range?</p>",
+   "prompt": "<p>An ideal projectile leaves at speed <span class=\"fl-inline\">v_0</span> and angle <span class=\"fl-inline\">0&lt;\\theta&lt;90^\\circ</span> above the horizontal. It lands at the launch height under uniform gravity <span class=\"fl-inline\">g</span>, with no drag. What is its horizontal range?</p>",
    "choices": [
-    "<i> R=(2v<sub>0</sub>sinθ)/(g)</i>",
-    "<i> R=(v<sub>0</sub><sup>2</sup>cos2θ)/(2g)</i>",
-    "<i> R=(v<sub>0</sub>cosθ)/(g)</i>",
-    "<i> R=(v<sub>0</sub><sup>2</sup>sin2θ)/(g)</i>"
+    "<span class=\"fl-inline\">R=2v_0\\sin\\theta/g</span>",
+    "<span class=\"fl-inline\">R=v_0^2\\cos(2\\theta)/(2g)</span>",
+    "<span class=\"fl-inline\">R=v_0\\cos\\theta/g</span>",
+    "<span class=\"fl-inline\">R=v_0^2\\sin(2\\theta)/g</span>"
    ],
    "section": "5"
   },
