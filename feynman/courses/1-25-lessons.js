@@ -32,10 +32,10 @@ Feynman.add('1-25', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>If <i>x<sub>1</sub></i> and <i>x<sub>2</sub></i> solve the same nonzero-input equation <i>L[x]=F</i>, is <i>x<sub>1</sub>+x<sub>2</sub></i> also a solution for input <i>F</i>?</p>",
+    "body": "<p>If <span class=\"fl-inline\">x_1</span> and <span class=\"fl-inline\">x_2</span> solve the same linear equation <span class=\"fl-inline\">L[x]=F</span> with nonzero input, which of their sum, difference and average solve the original equation?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Generally no. It solves the equation for <i>2F</i>. However, <i>x<sub>1</sub>-x<sub>2</sub></i> solves the homogeneous equation because the two input terms cancel.</p>"
+    "answer": "<p>Apply the operator before combining the results.</p><span class=\"fl-display\">\\begin{aligned}L[x_1+x_2]&amp;=2F,\\\\ L[x_1-x_2]&amp;=0,\\\\ L[(x_1+x_2)/2]&amp;=F.\\end{aligned}</span><p>Only the average solves the equation with the original drive. The difference is a free solution. More generally <span class=\"fl-inline\">ax_1+bx_2</span> has drive <span class=\"fl-inline\">F</span> for constants satisfying <span class=\"fl-inline\">a+b=1</span>. Any specified boundary or initial conditions must also be checked.</p>"
    }
   ]
  },

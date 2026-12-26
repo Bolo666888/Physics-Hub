@@ -218,16 +218,16 @@ Feynman.add('1-24', 'lessons', [
     "heading": "Why RC and RL do not replace RLC"
    },
    {
-    "body": "<p>Immediately after a step is applied to an initially uncharged series RLC circuit, what are <i>v<sub>C</sub>(0<sup>+</sup>)</i> and <i>i<sub>L</sub>(0<sup>+</sup>)</i>?</p>",
+    "body": "<p>A <span class=\"fl-inline\">6.0\\,\\mathrm V</span> step drives a series RLC circuit with <span class=\"fl-inline\">L=3.0\\,\\mathrm{mH}</span>. Initially the capacitor is uncharged and the inductor current is zero. What are <span class=\"fl-inline\">v_C(0^+)</span>, <span class=\"fl-inline\">i_L(0^+)</span> and the initial current slope?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Both remain zero under a finite step, because capacitor voltage and inductor current are continuous. Other element voltages can jump to satisfy the loop rule.</p>"
+    "answer": "<p>A finite voltage step cannot change the inductor current instantaneously. The capacitor voltage also stays continuous because there is no impulse of current. Thus <span class=\"fl-inline\">i_L(0^+)=0</span> and <span class=\"fl-inline\">v_C(0^+)=0</span>. The resistor drop starts at zero, leaving the full step across the inductor.</p><span class=\"fl-display\">\\left.\\frac{di}{dt}\\right|_{0^+}=\\frac{6.0\\,\\mathrm V}{3.0\\,\\mathrm{mH}}=2.0\\times10^3\\,\\mathrm{A/s}.</span><p>Knowing the capacitor charge alone would leave the initial inductor current unspecified.</p>"
    },
    {
-    "body": "<p>If added resistance makes an underdamped envelope decay faster, why can still more resistance eventually make settling slower?</p>",
+    "body": "<p>Increasing the series resistance makes an underdamped envelope decay faster. Why can still more resistance eventually make settling slower? Estimate the dominant time constant when <span class=\"fl-inline\">R</span> is very large.</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Beyond critical damping, the response is controlled by a slow real root. Very large resistance restricts current so strongly that capacitor charge changes only slowly.</p>"
+    "answer": "<p>The current and charge transients share the characteristic equation <span class=\"fl-inline\">Ls^2+Rs+1/C=0</span>. In the underdamped case the decay rate is <span class=\"fl-inline\">R/(2L)</span>. Far beyond critical damping the slow root is small, so balance <span class=\"fl-inline\">Rs</span> against <span class=\"fl-inline\">1/C</span>.</p><span class=\"fl-display\">s_{\\rm slow}\\simeq-\\frac1{RC},\\qquad \\tau_{\\rm slow}\\simeq RC.</span><p>At this root the neglected term is smaller than <span class=\"fl-inline\">1/C</span> by a factor of about <span class=\"fl-inline\">L/(R^2C)</span>. When this is small, doubling <span class=\"fl-inline\">R</span> nearly doubles the slow settling time because the capacitor charges through a larger resistance.</p>"
    }
   ]
  },

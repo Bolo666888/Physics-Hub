@@ -36,10 +36,10 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Polarization belongs in every comparison"
    },
    {
-    "body": "<p>At one instant a detector is twice as far from a compact radiator but in the same direction. What changes?</p>",
+    "body": "<p>Two stationary detectors lie on the same ray at distances <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">2r</span> in the radiation zone of a steady monochromatic source. At the same observation time, compare the source times, field amplitudes, mean intensities and frequencies they sample.</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> The retarded source time is earlier by the additional travel time; the far-zone field amplitude is half as large; and the intensity is one quarter as large. The frequency does not change merely because of the added stationary path length.</p>"
+    "answer": "<p>In vacuum the detectors receive signals emitted at <span class=\"fl-inline\">t-r/c</span> and <span class=\"fl-inline\">t-2r/c</span>. The more distant one samples an earlier source time by <span class=\"fl-inline\">r/c</span>. Away from a radiation null,</p><span class=\"fl-display\">\\frac{E_{0,2}}{E_{0,1}}=\\frac12,\\qquad \\frac{\\bar I_2}{\\bar I_1}=\\frac14.</span><p>The extra distance changes the phase by a fixed lag <span class=\"fl-inline\">\\omega r/c</span>, so the frequencies are equal. Because of this lag the instantaneous signed fields need not have the same ratio as the amplitudes.</p>"
    }
   ]
  },
