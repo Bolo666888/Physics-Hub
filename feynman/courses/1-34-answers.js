@@ -52,11 +52,11 @@ Feynman.add('1-34', 'answers', {
  "MCQ-06": {
   "answer": "C",
   "page": 7,
-  "why": "<span class=\"fl-display\">\\gamma =\\frac1{\\sqrt{1-\\beta ^2}}=\\frac1{\\sqrt{1-0.800^2}}=\\frac1{0.600}=1.67.</span><p>It follows directly from the definition and retains three significant figures.</p>",
+  "why": "<p>The speed ratio is already dimensionless. Square it first, subtract from one, and take the positive square root before inverting. In this case <span class=\"fl-inline\">1-\\beta^2=1-0.640=0.360</span>.</p><span class=\"fl-display\">\\gamma =\\frac1{\\sqrt{1-\\beta ^2}}=\\frac1{\\sqrt{1-0.800^2}}=\\frac1{0.600}=1.67.</span><p>The unrounded value is <span class=\"fl-inline\">5/3</span>. Quoting three significant figures gives <span class=\"fl-inline\">1.67</span>, consistent with the requirement <span class=\"fl-inline\">\\gamma\\ge1</span>.</p>",
   "other": {
    "A": "<p><i>1.25</i> is <i>1/β</i>, not the Lorentz factor.</p>",
    "B": "<p><i>1.33</i> would correspond to a different speed near <i>0.66c</i>.</p>",
-   "D": "<p><i>2.50</i> is <i>1/(1-β<sup>2</sup>)</i>, missing the square root.</p>"
+   "D": "<p>The value <span class=\"fl-inline\">2.50</span> would require <span class=\"fl-inline\">\\sqrt{1-\\beta^2}=0.400</span>, or <span class=\"fl-inline\">\\beta\\simeq0.917</span>. At the given speed, omitting the square root would instead give <span class=\"fl-inline\">1/0.360\\simeq2.78</span>.</p>"
   }
  },
  "MCQ-07": {
@@ -172,10 +172,10 @@ Feynman.add('1-34', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 11,
-  "why": "<p>For recession,</p><span class=\"fl-display\">D=\\sqrt{\\frac{1-\\beta }{1+\\beta }}=\\sqrt{\\frac{0.400}{1.600}}=\\sqrt{0.250}=0.500.</span><p>Frequency is halved for direct recession at <i>0.600c</i>.</p>",
+  "why": "<p>Let the source emit crests one proper period <span class=\"fl-inline\">T_0</span> apart. In the observer's frame the emissions are <span class=\"fl-inline\">\\gamma T_0</span> apart, and the extra travel distance adds another <span class=\"fl-inline\">\\beta\\gamma T_0</span> of delay. Thus <span class=\"fl-inline\">T_{\\rm obs}=\\gamma(1+\\beta)T_0</span>. Taking the reciprocal period ratio gives the frequency ratio for recession.</p><span class=\"fl-display\">D=\\sqrt{\\frac{1-\\beta }{1+\\beta }}=\\sqrt{\\frac{0.400}{1.600}}=\\sqrt{0.250}=0.500.</span><p>At <span class=\"fl-inline\">0.600c</span>, time dilation multiplies the period by <span class=\"fl-inline\">1.25</span> and recession multiplies it by <span class=\"fl-inline\">1.60</span>. The observed period doubles and the frequency halves.</p>",
   "other": {
    "B": "<p><i>0.625</i> equals <i>1/(1+β)</i> and omits time dilation.</p>",
-   "C": "<p><i>1.600</i> is a classical path denominator's inverse relation and has the wrong redshift direction.</p>",
+   "C": "<p>This is the travel-delay factor <span class=\"fl-inline\">1+\\beta</span> in the period, before time dilation. For the frequency ratio, invert the entire period multiplier.</p>",
    "D": "<p><i>2.000</i> is the approach factor, reciprocal to the recession factor.</p>"
   }
  },
@@ -222,10 +222,10 @@ Feynman.add('1-34', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 13,
-  "why": "<p>At the same spacetime event, all inertial observers must assign the same phase:</p><span class=\"fl-display\">\\Phi=\\omega  t-\\mathbf k\\cdot \\mathbf r.</span><p>Frequency and components of <b><i>k</i></b> change together so this scalar remains unchanged.</p><p>Phase is the Lorentz scalar that organizes the transformation.</p>",
+  "why": "<p>Fix the same phase origin for both observers. The wave four-vector <span class=\"fl-inline\">(\\omega/c,\\mathbf k)</span> and the event four-vector <span class=\"fl-inline\">(ct,\\mathbf r)</span> transform by the same Lorentz boost. Their time-positive Minkowski product is</p><span class=\"fl-display\">\\Phi=\\omega  t-\\mathbf k\\cdot \\mathbf r.</span><p>The factors of <span class=\"fl-inline\">c</span> cancel. A boost changes the measured frequency and wavelength together, preserving the phase difference between any specified pair of events. Both observers agree which events belong to a given crest.</p>",
   "other": {
-   "A": "<p>Frequency Doppler shifts between frames.</p>",
-   "B": "<p>Wavelength changes with transformed wave number.</p>",
+   "A": "<p>A boost along the propagation direction changes the observed frequency by the longitudinal Doppler factor.</p>",
+   "B": "<p>A changed wave number changes the spatial distance <span class=\"fl-inline\">\\lambda=2\\pi/|\\mathbf k|</span> between neighboring crests.</p>",
    "D": "<p>The longitudinal wave-vector component mixes with frequency under a parallel boost.</p>"
   }
  },
@@ -372,17 +372,17 @@ Feynman.add('1-34', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Use the accelerator relation</p><span class=\"fl-display\">p[\\mathrm{GeV}/c]\\simeq0.2998\\,|q/e|B[\\mathrm T]R[\\mathrm m].</span><p>Thus <i>p=(0.2998)(2.00)(5.00)=3.00 GeV/c</i>.</p><p>It follows from <i>p=|q|BR</i> with unit conversion.</p>",
+  "why": "<p>The magnetic force bends the momentum without changing its magnitude. For motion perpendicular to the field the direction turns at <span class=\"fl-inline\">v/R</span>, so <span class=\"fl-inline\">pv/R=|q|vB</span> and <span class=\"fl-inline\">p=|q|BR</span>. In accelerator units,</p><span class=\"fl-display\">p[\\mathrm{GeV}/c]\\simeq0.2998\\,|q/e|B[\\mathrm T]R[\\mathrm m].</span><p>For one elementary charge the numerical value is</p><span class=\"fl-display\">p\\simeq(0.2998)(2.00)(5.00)\\,\\mathrm{GeV}/c</span><span class=\"fl-display\">\\simeq3.00\\,\\mathrm{GeV}/c.</span><p>For helical motion the radius would determine only the transverse momentum.</p>",
   "other": {
    "A": "<p>It effectively uses <i>BR=1</i> instead of <i>10 T m</i>.</p>",
-   "B": "<p>It omits either the factor two in field or one factor in the product.</p>",
+   "B": "<p>At this radius a <span class=\"fl-inline\">1.00\\,\\mathrm T</span> field would give about <span class=\"fl-inline\">1.50\\,\\mathrm{GeV}/c</span>. Doubling the field doubles the momentum for the same radius.</p>",
    "D": "<p>It treats the numerical <i>BR</i> directly as GeV per <i>c</i>, omitting the <i>0.2998</i> conversion.</p>"
   }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Electron rest energy is <i>0.511 MeV</i>. Therefore</p><span class=\"fl-display\">\\gamma =\\frac E{mc^2}=\\frac{511\\,\\mathrm{MeV}}{0.511\\,\\mathrm{MeV}}=1000.</span><p>Total energy is one thousand rest energies.</p>",
+  "why": "<p>The given energy already includes the electron rest energy. Divide the total by the rest energy, using the same units for both.</p><span class=\"fl-display\">\\gamma =\\frac E{mc^2}=\\frac{511\\,\\mathrm{MeV}}{0.511\\,\\mathrm{MeV}}=1000.</span><p>The electron has a kinetic energy of approximately <span class=\"fl-inline\">511-0.511=510.489\\,\\mathrm{MeV}</span> using the stated inputs. Using that difference in the numerator would give <span class=\"fl-inline\">\\gamma-1</span>.</p>",
   "other": {
    "B": "<p>It divides by <i>1 MeV</i>, not by the electron rest energy.</p>",
    "C": "<p><i>γ=1</i> describes an electron at rest, not a <i>511 MeV</i> electron.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The characteristic beam angle is</p><span class=\"fl-display\">\\theta \\sim\\frac1{\\gamma}=\\frac1{1000}=1.0\\times10^{-3}\\,\\mathrm{rad}.</span><p>It is the inverse-<i>γ</i> scale.</p>",
+  "why": "<p>The energy ratio gives <span class=\"fl-inline\">\\gamma=511/0.511=1000</span>. Relativistic aberration sends radiation emitted transversely in the instantaneous rest frame into a laboratory direction with <span class=\"fl-inline\">\\sin\\theta=1/\\gamma</span>. For a narrow beam, <span class=\"fl-inline\">\\sin\\theta\\simeq\\theta</span>, so the characteristic angular scale is</p><span class=\"fl-display\">\\theta \\sim\\frac1{\\gamma}=\\frac1{1000}=1.0\\times10^{-3}\\,\\mathrm{rad}.</span><p>This is about <span class=\"fl-inline\">0.057^\\circ</span> around the velocity direction. The scale describes beaming, without implying a hard cutoff of the angular distribution.</p>",
   "other": {
    "A": "<p>A one-radian pattern is not relativistically narrow.</p>",
    "B": "<p>It corresponds to <i>γ~10</i>, far below the stated value.</p>",

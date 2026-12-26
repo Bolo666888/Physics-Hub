@@ -63,7 +63,7 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A particle has <i>β=0.800</i>. Its Lorentz factor is</p>",
+   "prompt": "<p>A particle has speed ratio <span class=\"fl-inline\">\\beta=0.800</span>. What is its Lorentz factor to three significant figures?</p>",
    "choices": [
     "<i>1.25</i>",
     "<i>1.33</i>",
@@ -207,7 +207,7 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>A source recedes directly at <i>0.600c</i>. The observed frequency divided by its rest-frame frequency is</p>",
+   "prompt": "<p>A light source recedes directly from an observer at <span class=\"fl-inline\">0.600c</span>. What is the ratio of observed frequency to the rest-frame emission frequency?</p>",
    "choices": [
     "<i>0.500</i>",
     "<i>0.625</i>",
@@ -267,12 +267,12 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Which plane-wave quantity is Lorentz invariant?</p>",
+   "prompt": "<p>With a common phase reference, which plane-wave quantity is invariant under arbitrary Lorentz boosts at the same spacetime event?</p>",
    "choices": [
     "Frequency alone",
     "Wavelength alone",
-    "Phase <i>ω t-</i><b><i>k</i></b><i>·</i><b><i>r</i></b>",
-    "The <i>x</i> component of wave vector alone"
+    "Phase <span class=\"fl-inline\">\\omega t-\\mathbf k\\cdot\\mathbf r</span>",
+    "The <span class=\"fl-inline\">x</span> component of the wave vector alone"
    ],
    "section": "7"
   },
@@ -447,24 +447,24 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A singly charged ultrarelativistic particle moves in a <i>2.00 T</i> field with radius <i>5.00 m</i>. Its momentum is closest to</p>",
+   "prompt": "<p>A particle of charge magnitude <span class=\"fl-inline\">e</span> moves perpendicular to a uniform <span class=\"fl-inline\">2.00\\,\\mathrm T</span> magnetic field in a circle of radius <span class=\"fl-inline\">5.00\\,\\mathrm m</span>. What is its momentum magnitude?</p>",
    "choices": [
-    "<i>0.300 GeV/c</i>",
-    "<i>1.50 GeV/c</i>",
-    "<i>3.00 GeV/c</i>",
-    "<i>10.0 GeV/c</i>"
+    "<span class=\"fl-inline\">0.300\\,\\mathrm{GeV}/c</span>",
+    "<span class=\"fl-inline\">1.50\\,\\mathrm{GeV}/c</span>",
+    "<span class=\"fl-inline\">3.00\\,\\mathrm{GeV}/c</span>",
+    "<span class=\"fl-inline\">10.0\\,\\mathrm{GeV}/c</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>An electron with total energy <i>511 MeV</i> has Lorentz factor closest to</p>",
+   "prompt": "<p>An electron has total energy <span class=\"fl-inline\">511\\,\\mathrm{MeV}</span> and rest energy <span class=\"fl-inline\">0.511\\,\\mathrm{MeV}</span>. What is its Lorentz factor?</p>",
    "choices": [
-    "<i>1000</i>",
-    "<i>511</i>",
-    "<i>1.00</i>",
-    "<i>2.61×10<sup>5</sup></i>"
+    "<span class=\"fl-inline\">1000</span>",
+    "<span class=\"fl-inline\">511</span>",
+    "<span class=\"fl-inline\">1.00</span>",
+    "<span class=\"fl-inline\">2.61\\times10^5</span>"
    ],
    "section": "3"
   },
