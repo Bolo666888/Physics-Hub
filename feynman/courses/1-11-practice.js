@@ -147,12 +147,12 @@ Feynman.add('1-11', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>Under the classical transformation <i>x'=x-Ut</i> with constant <i>U</i>, what follows?</p>",
+   "prompt": "<p>In classical mechanics take <span class=\"fl-inline\">x'=x-Ut</span> and <span class=\"fl-inline\">t'=t</span> with constant <span class=\"fl-inline\">U</span>. What follows for velocity and acceleration?</p>",
    "choices": [
-    "<i>v<sub>x</sub>'=v<sub>x</sub>−U</i> and <i>a<sub>x</sub>'=a<sub>x</sub></i>",
-    "<i>v<sub>x</sub>'=v<sub>x</sub></i> and <i>a<sub>x</sub>'=a<sub>x</sub>−U</i>",
-    "<i>x'=x</i> and <i>v<sub>x</sub>'=v<sub>x</sub></i>",
-    "<span class=\"fl-inline\">v'_x=v_x+U</span> and <i>a<sub>x</sub>'=0</i>"
+    "<span class=\"fl-inline\">v'_x=v_x-U</span> and <span class=\"fl-inline\">a'_x=a_x</span>",
+    "<span class=\"fl-inline\">v'_x=v_x</span> and <span class=\"fl-inline\">a'_x=a_x-U</span>",
+    "<span class=\"fl-inline\">x'=x</span> and <span class=\"fl-inline\">v'_x=v_x</span>",
+    "<span class=\"fl-inline\">v'_x=v_x+U</span> and <span class=\"fl-inline\">a'_x=0</span>"
    ],
    "section": "2"
   },
@@ -171,12 +171,12 @@ Feynman.add('1-11', 'practice', {
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>For axes rotated counterclockwise by fixed <i>θ</i>, which passive component formula is used?</p>",
+   "prompt": "<p>The axes rotate counterclockwise through a fixed angle <span class=\"fl-inline\">\\theta</span> in the plane while the point stays fixed. What is its new <span class=\"fl-inline\">x'</span> coordinate?</p>",
    "choices": [
-    "<i>x'=xsinθ+ycosθ</i>",
-    "<i>x'=x+y+θ</i>",
-    "<i>x'=xcosθ+ysinθ</i>",
-    "<i>x'=xcosθ-ysinθ</i>"
+    "<span class=\"fl-inline\">x'=x\\sin\\theta+y\\cos\\theta</span>",
+    "<span class=\"fl-inline\">x'=x+y+\\theta</span>",
+    "<span class=\"fl-inline\">x'=x\\cos\\theta+y\\sin\\theta</span>",
+    "<span class=\"fl-inline\">x'=x\\cos\\theta-y\\sin\\theta</span>"
    ],
    "section": "3"
   },
@@ -255,12 +255,12 @@ Feynman.add('1-11', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Which property characterizes a rotation matrix <i>Q</i> that preserves dot products?</p>",
+   "prompt": "<p>A real matrix <span class=\"fl-inline\">Q</span> acts on Cartesian components. Which identity is necessary and sufficient for it to preserve every dot product?</p>",
    "choices": [
-    "<i>Q<sup>2</sup>=0</i>",
+    "<span class=\"fl-inline\">Q^2=0</span>",
     "Every entry of <i>Q</i> equals one.",
-    "<i>Q<sup>T</sup>Q=0</i>",
-    "<i>Q<sup>T</sup>Q=I</i>"
+    "<span class=\"fl-inline\">Q^\\mathsf T Q=0</span>",
+    "<span class=\"fl-inline\">Q^\\mathsf T Q=I</span>"
    ],
    "section": "3"
   },

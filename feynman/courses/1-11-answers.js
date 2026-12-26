@@ -122,7 +122,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Differentiate <i>x'=x-Ut</i>: <i>v<sub>x</sub>'=v<sub>x</sub>−U</i>. Differentiate once more with constant <i>U</i>: <i>a<sub>x</sub>'=a<sub>x</sub></i>.</p>",
+  "why": "<p>Differentiate the position transformation using the shared Newtonian time. The first derivative subtracts the frame speed. The second would subtract the frame acceleration, which is zero here.</p><span class=\"fl-display\">v'_x=v_x-U,\\qquad a'_x=a_x.</span><p>For instance, a particle moving with the new frame at constant velocity <span class=\"fl-inline\">U</span> has zero velocity in that frame and zero acceleration in both frames.</p>",
   "other": {
    "B": "<p>Velocity must change by the frame speed, while constant frame speed has zero derivative and cannot be subtracted from acceleration.</p>",
    "C": "<p>Position and velocity generally differ between the frames; equality is not the transformation given.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 7,
-  "why": "<p>For a passive counterclockwise rotation of axes, projection on the new <i>x'</i>-axis gives <i>x'=xcosθ+ysinθ</i>.</p>",
+  "why": "<p>In the original basis the new positive <span class=\"fl-inline\">x'</span> direction has components <span class=\"fl-inline\">(\\cos\\theta,\\sin\\theta)</span>. Take the dot product of this unit vector with the unchanged position vector.</p><span class=\"fl-display\">x'=x\\cos\\theta+y\\sin\\theta.</span><p>At <span class=\"fl-inline\">\\theta=90^\\circ</span> the new <span class=\"fl-inline\">x'</span> axis points along the old <span class=\"fl-inline\">+y</span> axis, so <span class=\"fl-inline\">x'=y</span>. This tests the sign of the sine term.</p>",
   "other": {
    "A": "<p>This swaps the sine and cosine roles and fails the <i>θ=0</i> check because it would give <i>x'=y</i>.</p>",
    "B": "<p>Coordinates and an angle cannot be added; the expression is dimensionally and geometrically meaningless.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Rotations are length-preserving transformations, so the magnitude remains <i>13</i>. Equivalently, <i>Q<sup>T</sup>Q=I</i> preserves <b><i>A</i></b><i>·</i><b><i>A</i></b>.</p>",
+  "why": "<p>A rotation of the axes changes the components but preserves the dot product with the vector itself. For <span class=\"fl-inline\">\\mathbf A'=Q\\mathbf A</span> and <span class=\"fl-inline\">Q^\\mathsf TQ=I</span>,</p><span class=\"fl-display\">|\\mathbf A'|^2=\\mathbf A^\\mathsf T Q^\\mathsf T Q\\mathbf A</span><span class=\"fl-display\">=|\\mathbf A|^2=169.</span><p>The magnitude is the positive square root, so it remains <span class=\"fl-inline\">13</span>.</p>",
   "other": {
    "A": "<p>Components depend on angle, but magnitude does not under a pure rotation.</p>",
    "B": "<p>A nonzero vector cannot become the zero vector under an invertible rotation.</p>",
@@ -194,9 +194,9 @@ Feynman.add('1-11', 'answers', {
   "page": 8,
   "why": "<p>The gravitational field supplies a physical direction. Tilting only the apparatus changes its orientation relative to that vector, so the physical configuration is not a rotated copy of the complete original system.</p>",
   "other": {
-   "A": "<p>Proper rotations preserve length.</p>",
+   "A": "<p>Rigid rotation preserves the distances between parts of the apparatus. It can still change the component of gravity along an incline.</p>",
    "C": "<p>Newton's vector law has no preferred coordinate axis. Convenient alignment with gravity is a choice, not a requirement.</p>",
-   "D": "<p>Mass remains a scalar.</p>"
+   "D": "<p>The mass is unchanged by a tilt. For a cart on a ramp the component <span class=\"fl-inline\">mg\\sin\\theta</span> changes because of the direction of the ramp.</p>"
   }
  },
  "MCQ-21": {
@@ -216,13 +216,13 @@ Feynman.add('1-11', 'answers', {
   "other": {
    "A": "<p>A rotation matrix is invertible, so it cannot square to the zero matrix.</p>",
    "B": "<p>A matrix of ones is not generally length preserving or invertible.</p>",
-   "C": "<p><i>Q<sup>T</sup>Q=0</i> would destroy nonzero lengths.</p>"
+   "C": "<p>Taking any nonzero <span class=\"fl-inline\">\\mathbf x</span> would give <span class=\"fl-inline\">|Q\\mathbf x|^2=\\mathbf x^\\mathsf T Q^\\mathsf T Q\\mathbf x=0</span>, so the map would erase every length.</p>"
   }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Transformation behavior is the precise criterion: vector components must change under rotated axes as displacement components do.</p>",
+  "why": "<p>The numbers specifying a vector in one frame determine its components on any rotated axes. For example, the same rotation matrix that changes displacement coordinates must change the components of force in the same way.</p><span class=\"fl-display\">\\Delta\\mathbf r'=Q\\Delta\\mathbf r,\\qquad</span><span class=\"fl-display\">\\mathbf F'=Q\\mathbf F.</span><p>This gives an experimental way to distinguish vector components from an arbitrary collection of three numbers.</p>",
   "other": {
    "B": "<p>A positive number with units is typically a scalar magnitude, not necessarily a vector.</p>",
    "C": "<p>Three readings might be unrelated or might obey another transformation rule. The count alone proves nothing.</p>",
@@ -232,9 +232,9 @@ Feynman.add('1-11', 'answers', {
  "MCQ-24": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Temperature at an event does not depend on how spatial axes are oriented, making it a scalar under these rotations.</p>",
+  "why": "<p>At a single event a thermometer reads the same temperature regardless of which direction the observer calls <span class=\"fl-inline\">x</span>. A vector can have a rotation-invariant magnitude, but its individual components generally change when the axes rotate.</p>",
   "other": {
-   "A": "<p>Force is also a vector.</p>",
+   "A": "<p>A force of fixed magnitude can point along <span class=\"fl-inline\">x</span> in one basis and along <span class=\"fl-inline\">y'</span> in another. Its components transform as a vector.</p>",
    "B": "<p>Velocity has direction and components that mix under rotation, so it is a vector.</p>",
    "D": "<p>Displacement transforms as the prototype vector.</p>"
   }
