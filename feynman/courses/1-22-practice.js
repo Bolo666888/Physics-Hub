@@ -483,33 +483,33 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-41",
    "page": 13,
-   "prompt": "<p>What are the cube-root arguments of <i>1</i>?</p>",
+   "prompt": "<p>Which three arguments in <span class=\"fl-inline\">0\\le\\theta&lt;2\\pi</span> give the distinct cube roots of <span class=\"fl-inline\">1</span>?</p>",
    "choices": [
-    "<i>0,π/3,2π/3</i>",
-    "<i>0,2π/3,4π/3</i>",
-    "<i>0,π,2π</i>",
-    "<i>π/2,π,3π/2</i>"
+    "<span class=\"fl-inline\">0,\\pi/3,2\\pi/3</span>",
+    "<span class=\"fl-inline\">0,2\\pi/3,4\\pi/3</span>",
+    "<span class=\"fl-inline\">0,\\pi,3\\pi/2</span>",
+    "<span class=\"fl-inline\">\\pi/2,\\pi,3\\pi/2</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 13,
-   "prompt": "<p>How many distinct <i>n</i>th roots does a nonzero complex number have?</p>",
+   "prompt": "<p>For a positive integer <span class=\"fl-inline\">n</span>, how many distinct <span class=\"fl-inline\">n</span>th roots does a nonzero complex number have?</p>",
    "choices": [
     "One",
-    "Two for every <i>n</i>",
+    "Two for every <span class=\"fl-inline\">n</span>",
     "Infinitely many distinct values",
-    "<i>n</i>"
+    "<span class=\"fl-inline\">n</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 13,
-   "prompt": "<p>Why is a complex argument not unique?</p>",
+   "prompt": "<p>Why does a nonzero complex number have more than one possible argument?</p>",
    "choices": [
-    "Adding <i>2π k</i> gives the same direction.",
+    "Adding <span class=\"fl-inline\">2\\pi k</span> for integer <span class=\"fl-inline\">k</span> preserves its direction.",
     "Modulus can be negative.",
     "Conjugation changes no sign.",
     "The complex plane has no angles."
@@ -519,36 +519,36 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-44",
    "page": 13,
-   "prompt": "<p>Which identity is Euler's relation?</p>",
+   "prompt": "<p>Which identity is Euler's relation for all real <span class=\"fl-inline\">\\theta</span>?</p>",
    "choices": [
-    "<i>e<sup>θ</sup>=cosθ+isinθ</i>",
-    "<i>e<sup>iθ</sup>=coshθ+sinhθ</i>",
-    "<i>e<sup>iθ</sup>=cosθ+isinθ</i>",
-    "<i>i<sup>θ</sup>=cosθ+sinθ</i>"
+    "<span class=\"fl-inline\">e^\\theta=\\cos\\theta+i\\sin\\theta</span>",
+    "<span class=\"fl-inline\">e^{i\\theta}=\\cosh\\theta+\\sinh\\theta</span>",
+    "<span class=\"fl-inline\">e^{i\\theta}=\\cos\\theta+i\\sin\\theta</span>",
+    "<span class=\"fl-inline\">i^\\theta=\\cos\\theta+\\sin\\theta</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>What is <i>e<sup>iπ</sup></i>?</p>",
+   "prompt": "<p>What is <span class=\"fl-inline\">e^{i\\pi}</span>?</p>",
    "choices": [
-    "<i>1</i>",
-    "<i>i</i>",
-    "<i>0</i>",
-    "<i>-1</i>"
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">i</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-1</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 14,
-   "prompt": "<p>What is the modulus of <i>e<sup>iθ</sup></i> for real <i>θ</i>?</p>",
+   "prompt": "<p>For real <span class=\"fl-inline\">\\theta</span>, what is the modulus of <span class=\"fl-inline\">e^{i\\theta}</span>?</p>",
    "choices": [
-    "<i>1</i>",
-    "<i>θ</i>",
-    "<i>e<sup>θ</sup></i>",
-    "<i>0</i>"
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">\\theta</span>",
+    "<span class=\"fl-inline\">e^\\theta</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "6"
   },

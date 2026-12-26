@@ -402,29 +402,29 @@ Feynman.add('1-22', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Dividing argument branches <i>2π k</i> by three gives <i>0,2π/3,4π/3</i>.</p><p><b>Diagnostic connection:</b> The roots are equally spaced on the unit circle and form an equilateral triangle.</p>",
+  "why": "<p>Write a cube root as <span class=\"fl-inline\">z=re^{i\\theta}</span>. Then <span class=\"fl-inline\">z^3=1</span> requires <span class=\"fl-inline\">r^3=1</span> and <span class=\"fl-inline\">3\\theta=2\\pi k</span> for some integer <span class=\"fl-inline\">k</span>. Thus <span class=\"fl-inline\">r=1</span> and</p><span class=\"fl-display\">\\theta_k=\\frac{2\\pi k}{3},\\qquad k=0,1,2.</span><p>These directions are equally spaced by <span class=\"fl-inline\">120^\\circ</span>, forming an equilateral triangle on the unit circle. Choosing <span class=\"fl-inline\">k=3</span> repeats the first direction.</p>",
   "other": {
-   "A": "<p>These angles are separated by <i>π/3</i>, not the required <i>2π/3</i>.</p>",
-   "C": "<p>The angle <i>π</i> cubes to argument <i>3π</i>, giving <i>-1</i>, not <i>1</i>.</p>",
+   "A": "<p>The angle <span class=\"fl-inline\">\\pi/3</span> becomes <span class=\"fl-inline\">\\pi</span> on cubing. This point cubes to <span class=\"fl-inline\">-1</span>.</p>",
+   "C": "<p>A root with argument <span class=\"fl-inline\">\\pi</span> would cube to a negative real number, because <span class=\"fl-inline\">3\\pi</span> also points along the negative real axis.</p>",
    "D": "<p>These are not equally spaced by <i>2π/3</i>.</p>"
   }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 13,
-  "why": "<p>A nonzero complex number has <i>n</i> distinct <i>n</i>th roots.</p><p><b>Diagnostic connection:</b> Use <i>k=0,...,n-1</i>; later integer values repeat earlier directions.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">z=re^{i\\theta}</span> with <span class=\"fl-inline\">r&gt;0</span>. Each solution of <span class=\"fl-inline\">w^n=z</span> has length <span class=\"fl-inline\">r^{1/n}</span> and a direction obtained by dividing one of the arguments of <span class=\"fl-inline\">z</span> by <span class=\"fl-inline\">n</span>.</p><span class=\"fl-display\">w_k=r^{1/n}\\exp\\!\\left(i\\frac{\\theta+2\\pi k}{n}\\right).</span><p>The indices <span class=\"fl-inline\">0,\\ldots,n-1</span> give distinct directions, and <span class=\"fl-inline\">k+n</span> repeats <span class=\"fl-inline\">k</span>. If <span class=\"fl-inline\">r=0</span> the directions would collapse to one point, which explains the nonzero condition.</p>",
   "other": {
    "A": "<p>A principal root is a convention, not the complete solution set.</p>",
-   "B": "<p>Two is correct only when <i>n=2</i>.</p>",
+   "B": "<p>Squaring gives the familiar pair of roots. Cubing already gives three possible directions for any nonzero target.</p>",
    "C": "<p>Arguments differing by <i>2π n</i> collapse to the same <i>n</i> distinct root directions.</p>"
   }
  },
  "MCQ-43": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Full turns do not change a direction, so <i>θ</i> and <i>θ+2π k</i> describe the same number.</p><p><b>Diagnostic connection:</b> Argument periodicity is the source of multiple logarithm and root branches in complex analysis.</p>",
+  "why": "<p>For <span class=\"fl-inline\">z\\ne0</span>, its argument gives the direction of the ray from the origin through <span class=\"fl-inline\">z</span>. Adding any whole number of turns gives the same ray.</p><span class=\"fl-display\">re^{i(\\theta+2\\pi k)}=re^{i\\theta},\\qquad k\\in\\mathbb Z.</span><p>An interval such as <span class=\"fl-inline\">(-\\pi,\\pi]</span> selects one representative. Dividing the different arguments by an integer to find roots can give distinct directions.</p>",
   "other": {
-   "B": "<p>Modulus is conventionally nonnegative.</p>",
+   "B": "<p>For a nonzero number the modulus is a strictly positive length. The ambiguity is in how many full turns accompany the angle.</p>",
    "C": "<p>Conjugation reverses the argument sign and imaginary component.</p>",
    "D": "<p>The complex plane has ordinary plane angles.</p>"
   }
@@ -432,31 +432,31 @@ Feynman.add('1-22', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Power-series grouping gives <i>e<sup>iθ</sup>=cosθ+isinθ</i>.</p><p><b>Diagnostic connection:</b> The identity unites exponential multiplication with angle addition and rotation.</p>",
+  "why": "<p>Expand the exponential at an imaginary argument. Even powers of <span class=\"fl-inline\">i</span> alternate between <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">-1</span>, while the odd powers alternate between <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">-i</span>.</p><span class=\"fl-display\">e^{i\\theta}=\\left(1-\\frac{\\theta^2}{2!}+\\cdots\\right)</span><span class=\"fl-display\">\\quad+i\\left(\\theta-\\frac{\\theta^3}{3!}+\\cdots\\right).</span><p>The two series are the cosine and sine series. The real and imaginary coordinates therefore trace the unit circle.</p>",
   "other": {
    "A": "<p>A real exponential lacks the imaginary unit in the exponent and does not trace the unit circle.</p>",
    "B": "<p>Hyperbolic functions describe a different decomposition.</p>",
-   "D": "<p>The base and right-side form are not Euler's relation.</p>"
+   "D": "<p>At <span class=\"fl-inline\">\\theta=1</span> the left side is <span class=\"fl-inline\">i</span> while the right side is real, so this equation cannot hold for every angle.</p>"
   }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 14,
-  "why": "<p><i>cosπ=-1</i> and <i>sinπ=0</i>.</p><p><b>Diagnostic connection:</b> This gives the compact identity <i>e<sup>iπ</sup>+1=0</i>.</p>",
+  "why": "<p>A phase of <span class=\"fl-inline\">\\pi</span> is a half turn from the positive real axis. Substitute the corresponding cosine and sine into Euler's formula.</p><span class=\"fl-display\">e^{i\\pi}=\\cos\\pi+i\\sin\\pi=-1+i\\,0=-1.</span><p>Moving this result to the left gives <span class=\"fl-inline\">e^{i\\pi}+1=0</span>.</p>",
   "other": {
-   "A": "<p><i>e<sup>i2π</sup>=1</i>, not the half-turn value.</p>",
-   "B": "<p><i>i</i> occurs at argument <i>π/2</i>.</p>",
-   "C": "<p>Complex exponentials are never zero.</p>"
+   "A": "<p>Returning to <span class=\"fl-inline\">1</span> requires a full turn of <span class=\"fl-inline\">2\\pi</span>. Half a turn lands at the opposite point.</p>",
+   "B": "<p>The positive imaginary unit is reached at <span class=\"fl-inline\">\\theta=\\pi/2</span>, halfway through the rotation in the question.</p>",
+   "C": "<p>The real and imaginary parts cannot vanish together because their squares sum to one.</p>"
   }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 14,
-  "why": "<p><i>cos<sup>2</sup>θ+sin<sup>2</sup>θ=1</i>, so the unit-circle point has modulus one.</p><p><b>Diagnostic connection:</b> Imaginary exponent changes phase while real exponent changes magnitude.</p>",
+  "why": "<p>Compute the squared length of the point with coordinates <span class=\"fl-inline\">(\\cos\\theta,\\sin\\theta)</span>.</p><span class=\"fl-display\">|e^{i\\theta}|^2=\\cos^2\\theta+\\sin^2\\theta=1.</span><p>Taking the nonnegative square root gives modulus one for every real angle. Multiplying a complex amplitude by this factor changes only its phase.</p>",
   "other": {
-   "B": "<p>Argument and modulus are distinct.</p>",
+   "B": "<p>The angle can be negative or zero. It specifies direction, while the modulus measures distance from the origin.</p>",
    "C": "<p>That is the magnitude behavior of a real exponential <i>e<sup>θ</sup></i>, not an imaginary exponent.</p>",
-   "D": "<p>A complex exponential is nonzero.</p>"
+   "D": "<p>The exponential has the multiplicative inverse <span class=\"fl-inline\">e^{-i\\theta}</span>, so it can never equal zero.</p>"
   }
  },
  "MCQ-47": {
