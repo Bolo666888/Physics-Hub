@@ -394,9 +394,9 @@ Feynman.add('2-20', 'answers', {
   "page": 25,
   "why": "<p>A radial gradient has component <span class=\"fl-inline\">\\partial_r\\psi</span>. Its flux through a sphere carries the area factor <span class=\"fl-inline\">4\\pi r^2</span>. Taking flux difference per shell volume gives, for <span class=\"fl-inline\">r&gt;0</span>,</p><span class=\"fl-display\">\\nabla^2\\psi=\\frac1{r^2}\\partial_r(r^2\\partial_r\\psi)</span><span class=\"fl-display\">=\\partial_r^2\\psi+\\frac2r\\partial_r\\psi.</span><p>As a check, <span class=\"fl-inline\">\\psi=r^2</span> yields <span class=\"fl-inline\">2+4=6</span>, matching the Cartesian calculation.</p>",
   "other": {
-   "B": "<p>Only special radial functions are harmonic.</p>",
-   "C": "<p>That omits the spherical geometry term.</p>",
-   "D": "<p>A derivative is missing and units are wrong.</p>"
+   "B": "<p>This describes a two-dimensional radial field. The circumference grows like <span class=\"fl-inline\">r</span> in a plane while the spherical area here grows like <span class=\"fl-inline\">r^2</span>.</p>",
+   "C": "<p>A constant radial gradient would give zero by this rule. More flux leaves the outer surface of a thin spherical shell because its area is larger.</p>",
+   "D": "<p>For <span class=\"fl-inline\">\\psi=r^2</span> this gives <span class=\"fl-inline\">2-4=-2</span>. Each Cartesian coordinate contributes <span class=\"fl-inline\">+2</span> to the Laplacian of <span class=\"fl-inline\">x^2+y^2+z^2</span>.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('2-20', 'answers', {
   "page": 26,
   "why": "<p>Differentiate the rescaled variable <span class=\"fl-inline\">u=r\\psi</span> twice with respect to radius,</p><span class=\"fl-display\">\\partial_r^2u=r\\partial_r^2\\psi+2\\partial_r\\psi=r\\nabla^2\\psi.</span><p>Also <span class=\"fl-inline\">\\partial_t^2u=r\\partial_t^2\\psi</span>. Multiplying the radial wave equation by <span class=\"fl-inline\">r</span> thus gives <span class=\"fl-inline\">\\partial_r^2u=c^{-2}\\partial_t^2u</span> for <span class=\"fl-inline\">r&gt;0</span>. The original field is recovered by division by <span class=\"fl-inline\">r</span>.</p>",
   "other": {
-   "A": "<p>The origin still requires special treatment.</p>",
-   "B": "<p>The propagation speed remains <i>c</i>.</p>",
-   "D": "<p>Time derivatives remain.</p>"
+   "A": "<p>Even <span class=\"fl-inline\">u=1</span> is smooth, yet <span class=\"fl-inline\">\\psi=1/r</span> is singular. A finite center requires more information about <span class=\"fl-inline\">u(0,t)</span>.</p>",
+   "B": "<p>The functions <span class=\"fl-inline\">g(t+r/c)</span> and <span class=\"fl-inline\">f(t-r/c)</span> both solve the reduced equation. Boundary and initial conditions determine their weights.</p>",
+   "D": "<p>The transformation is linear in the signed field and can take either sign. A wave energy density is normally quadratic in the fields or their derivatives.</p>"
   }
  },
  "MCQ-42": {
@@ -414,19 +414,19 @@ Feynman.add('2-20', 'answers', {
   "page": 26,
   "why": "<p>A feature of the reduced profile <span class=\"fl-inline\">r\\psi</span> has fixed argument <span class=\"fl-inline\">t-r/c=t_0</span>. Solving gives</p><span class=\"fl-display\">r=c(t-t_0).</span><p>It therefore moves outward at <span class=\"fl-inline\">c</span>. The amplitude factor <span class=\"fl-inline\">1/r</span> accounts for geometric spreading without changing the feature's travel speed.</p>",
   "other": {
-   "A": "<p>It has no traveling radial phase and wrong amplitude law.</p>",
-   "B": "<p>That represents inward motion.</p>",
-   "D": "<p>The spherical amplitude factor is inverted.</p>"
+   "A": "<p>This carries the correct delay but gives the field the inverse-square scaling of intensity. Multiplying by <span class=\"fl-inline\">r</span> would still leave a radius-dependent amplitude in the reduced wave.</p>",
+   "B": "<p>Holding the argument fixed yields a decreasing radius with increasing time. The profile moves inward.</p>",
+   "D": "<p>A planar waveform keeps its amplitude under translation. Spherical spreading introduces an additional <span class=\"fl-inline\">1/r</span> in the original field.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Track a fixed feature of <span class=\"fl-inline\">r\\psi</span> by setting <span class=\"fl-inline\">t+r/c=t_0</span>. Solving for radius gives <span class=\"fl-inline\">r=c(t_0-t)</span>, which decreases as time advances. The incoming solution reaches the center at <span class=\"fl-inline\">t_0</span>, where the source, boundary or regularity condition matters.</p>",
+  "why": "<p>A fixed feature of the reduced profile satisfies <span class=\"fl-inline\">t+r/c=t_0</span>, or <span class=\"fl-inline\">r=c(t_0-t)</span>. Match its argument at the two detectors.</p><span class=\"fl-display\">t_1+\\frac{3a}{c}=t_2+\\frac a c</span><p>The inner arrival is <span class=\"fl-inline\">t_2=t_1+2a/c</span>. The predicted center time would be <span class=\"fl-inline\">t_0=t_1+3a/c</span>, where the source, boundary or regularity of the field matters.</p>",
   "other": {
-   "A": "<p>It lacks an inward traveling argument.</p>",
-   "C": "<p>This is not the characteristic solution.</p>",
-   "D": "<p>That moves outward.</p>"
+   "A": "<p>An earlier arrival at the inner detector would indicate an outward pulse. The plus sign in <span class=\"fl-inline\">t+r/c</span> describes decreasing radius.</p>",
+   "C": "<p>This is the travel time from the inner detector to the center added to <span class=\"fl-inline\">t_1</span>. The two detectors are separated by <span class=\"fl-inline\">2a</span>.</p>",
+   "D": "<p>This gives the time that the tracked feature would reach the center. The inner detector records it before that.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('2-20', 'answers', {
   "page": 27,
   "why": "<p>Compare the same outgoing feature at successive radii in the radiation zone. The product <span class=\"fl-inline\">r\\psi=f(t-r/c)</span> stays fixed along its path. Thus</p><span class=\"fl-display\">\\frac{\\psi_2}{\\psi_1}=\\frac{r_1}{r_2}.</span><p>At twice the radius the amplitude is halved and the intensity is quartered.</p>",
   "other": {
-   "A": "<p>That is the intensity scaling.</p>",
-   "B": "<p>That would make total power grow with sphere area.</p>",
-   "D": "<p>That contradicts spreading and energy conservation.</p>"
+   "A": "<p>This is the intensity ratio. The field amplitude enters quadratically in that intensity.</p>",
+   "B": "<p>The waveform of <span class=\"fl-inline\">r\\psi</span> keeps its height at corresponding retarded times. The physical field <span class=\"fl-inline\">\\psi</span> includes the inverse distance factor.</p>",
+   "D": "<p>This would spread a fixed power over an area growing linearly with radius, as in cylindrical spreading per unit length. A spherical surface grows quadratically.</p>"
   }
  },
  "MCQ-45": {
@@ -444,9 +444,9 @@ Feynman.add('2-20', 'answers', {
   "page": 28,
   "why": "<p>Let <span class=\"fl-inline\">dP/d\\Omega</span> denote the power per unit solid angle radiated into a given direction in lossless space. The corresponding area is <span class=\"fl-inline\">r^2d\\Omega</span>. Therefore the far-zone radial intensity obeys</p><span class=\"fl-display\">\\langle S_r\\rangle=\\frac1{r^2}\\frac{dP}{d\\Omega}.</span><p>An uneven angular pattern changes the coefficient with direction while preserving inverse-square spreading along a ray.</p>",
   "other": {
-   "A": "<p>That is the field-amplitude law.</p>",
-   "B": "<p>That is too rapid for leading far-zone fields.</p>",
-   "D": "<p>That would create increasing total power.</p>"
+   "A": "<p>A field amplitude falls in this way. The mean flux uses a product of electric and magnetic fields, each supplying one inverse distance.</p>",
+   "B": "<p>This squares the inverse-square law a second time. The integrated power through a sphere would then shrink like <span class=\"fl-inline\">1/r^2</span> even in a lossless region.</p>",
+   "D": "<p>Power entering a fixed solid angle stays constant. The area sharing that power grows by a factor of four each time the radius doubles.</p>"
   }
  },
  "MCQ-46": {

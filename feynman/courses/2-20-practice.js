@@ -471,72 +471,72 @@ Feynman.add('2-20', 'practice', {
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>For a spherically symmetric scalar <i>ψ(r)</i>, what is its Laplacian for <i>r&gt;0</i>?</p>",
+   "prompt": "<p>For a spherically symmetric scalar <span class=\"fl-inline\">\\psi(r)</span> in three dimensions, which expression gives <span class=\"fl-inline\">\\nabla^2\\psi</span> at <span class=\"fl-inline\">r&gt;0</span>?</p>",
    "choices": [
-    "∇ <i><sup>2</sup>ψ=∂<sub>r</sub><sup>2</sup>ψ+(2/r)∂<sub>r</sub>ψ</i>",
-    "∇ <i><sup>2</sup>ψ=0</i> for every radial function.",
-    "∇ <i><sup>2</sup>ψ=∂<sub>r</sub><sup>2</sup>ψ</i> only.",
-    "∇ <i><sup>2</sup>ψ=(2/r)ψ</i>"
+    "<span class=\"fl-inline\">\\partial_r^2\\psi+(2/r)\\partial_r\\psi</span>",
+    "<span class=\"fl-inline\">\\partial_r^2\\psi+(1/r)\\partial_r\\psi</span>",
+    "<span class=\"fl-inline\">\\partial_r^2\\psi</span>",
+    "<span class=\"fl-inline\">\\partial_r^2\\psi-(2/r)\\partial_r\\psi</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>Why define <i>u(r,t)=rψ(r,t)</i> for a radial wave?</p>",
+   "prompt": "<p>Why introduce <span class=\"fl-inline\">u(r,t)=r\\psi(r,t)</span> for a scalar radial wave in three dimensions?</p>",
    "choices": [
-    "It makes the origin automatically source-free.",
-    "It changes the physical speed to <i>rc</i>.",
-    "It makes <i>u</i> satisfy a one-dimensional wave equation.",
-    "It removes all time dependence."
+    "It guarantees that the original field is regular at the origin.",
+    "It eliminates every incoming solution, leaving only outward waves.",
+    "It converts the radial equation for <span class=\"fl-inline\">r&gt;0</span> into a one-dimensional wave equation.",
+    "It turns the reduced amplitude into an energy density."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>Which term represents an outgoing spherical profile?</p>",
+   "prompt": "<p>For a general localized waveform <span class=\"fl-inline\">f</span> and <span class=\"fl-inline\">r&gt;0</span>, which scalar profile describes a purely outgoing three-dimensional spherical wave of speed <span class=\"fl-inline\">c</span>?</p>",
    "choices": [
-    "<i>f(t)/r<sup>2</sup></i>",
-    "<i>g(t+r/c)/r</i>",
-    "<i>f(t-r/c)/r</i>",
-    "<i>rf(t-r/c)</i>"
+    "<span class=\"fl-inline\">f(t-r/c)/r^2</span>",
+    "<span class=\"fl-inline\">f(t+r/c)/r</span>",
+    "<span class=\"fl-inline\">f(t-r/c)/r</span>",
+    "<span class=\"fl-inline\">f(t-r/c)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-43",
    "page": 14,
-   "prompt": "<p>Which term represents an incoming spherical profile?</p>",
+   "prompt": "<p>Two detectors lie at radii <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">3a</span> with <span class=\"fl-inline\">a&gt;0</span>. An incoming spherical pulse has reduced profile <span class=\"fl-inline\">r\\psi=g(t+r/c)</span> with a single peak. The outer detector sees this peak at time <span class=\"fl-inline\">t_1</span>. When does the inner detector see it?</p>",
    "choices": [
-    "<i>g(t)/r<sup>3</sup></i>",
-    "<i>g(t+r/c)/r</i>",
-    "<i>g(r)/t</i>",
-    "<i>g(t-r/c)/r</i>"
+    "<span class=\"fl-inline\">t_1-2a/c</span>",
+    "<span class=\"fl-inline\">t_1+2a/c</span>",
+    "<span class=\"fl-inline\">t_1+a/c</span>",
+    "<span class=\"fl-inline\">t_1+3a/c</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>How does far-zone spherical-wave field amplitude scale with radius?</p>",
+   "prompt": "<p>In a lossless radiation zone, compare the same feature of an outgoing spherical wave at <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">2r</span> along a ray of nonzero amplitude. What is the field amplitude at the second radius relative to the first?</p>",
    "choices": [
-    "As <i>1/r<sup>2</sup></i>.",
-    "It remains constant globally.",
-    "As <i>1/r</i>.",
-    "As <i>r<sup>2</sup></i>."
+    "<span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1/\\sqrt2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>How does far-zone intensity from a fixed angular radiation pattern scale with radius?</p>",
+   "prompt": "<p>A fixed source pattern radiates into a lossless far zone. Along a fixed ray, which radial dependence should the time-averaged outward intensity have?</p>",
    "choices": [
-    "As <i>1/r</i>.",
-    "As <i>1/r<sup>4</sup></i> for all radiation.",
-    "As <i>1/r<sup>2</sup></i>.",
-    "As a constant while area grows."
+    "<span class=\"fl-inline\">1/r</span>",
+    "<span class=\"fl-inline\">1/r^4</span>",
+    "<span class=\"fl-inline\">1/r^2</span>",
+    "A constant independent of radius."
    ],
    "section": "4"
   },
