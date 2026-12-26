@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="618" viewBox="0 0 720 618" role="img" aria-labelledby="title description">
+<title id="title">First buckling modes for four ideal restraints</title>
+<desc id="description">Four equally long columns buckle with different shapes. Pin–pin, clamp–free, clamp–clamp and clamp–pin have loads of 1, 0.25, 4 and about 2.05 times the pinned load, respectively.</desc>
+<rect x="1" y="1" width="718" height="616" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="42" y="48" fill="#eff5ff" font-size="29" text-anchor="start" font-weight="650">First buckling mode</text>
+<text x="514" y="48" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">Effective</text>
+<text x="514" y="74" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">length</text>
+<text x="646" y="48" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">Load</text>
+<text x="646" y="74" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">ratio</text>
+<path d="M26 87L694 87" fill="none" stroke="#40536c" stroke-width="1.6"/>
+<text x="43" y="122" fill="#eff5ff" font-size="25" text-anchor="start" font-weight="600">Pin – pin</text>
+<path d="M47 186L420 186" fill="none" stroke="#b5c8df" stroke-width="1.9" stroke-dasharray="7 7"/>
+<path d="M47 186L50.73 184.65L54.46 183.3L58.19 181.95L61.92 180.61L65.65 179.27L69.38 177.94L73.11 176.62L76.84 175.31L80.57 174L84.3 172.71L88.03 171.43L91.76 170.17L95.49 168.92L99.22 167.69L102.95 166.48L106.68 165.28L110.41 164.11L114.14 162.96L117.87 161.83L121.6 160.73L125.33 159.64L129.06 158.59L132.79 157.56L136.52 156.56L140.25 155.59L143.98 154.65L147.71 153.75L151.44 152.87L155.17 152.02L158.9 151.21L162.63 150.44L166.36 149.69L170.09 148.99L173.82 148.32L177.55 147.69L181.28 147.09L185.01 146.54L188.74 146.02L192.47 145.54L196.2 145.1L199.93 144.71L203.66 144.35L207.39 144.04L211.12 143.76L214.85 143.53L218.58 143.34L222.31 143.19L226.04 143.08L229.77 143.02L233.5 143L237.23 143.02L240.96 143.08L244.69 143.19L248.42 143.34L252.15 143.53L255.88 143.76L259.61 144.04L263.34 144.35L267.07 144.71L270.8 145.1L274.53 145.54L278.26 146.02L281.99 146.54L285.72 147.09L289.45 147.69L293.18 148.32L296.91 148.99L300.64 149.69L304.37 150.44L308.1 151.21L311.83 152.02L315.56 152.87L319.29 153.75L323.02 154.65L326.75 155.59L330.48 156.56L334.21 157.56L337.94 158.59L341.67 159.64L345.4 160.73L349.13 161.83L352.86 162.96L356.59 164.11L360.32 165.28L364.05 166.48L367.78 167.69L371.51 168.92L375.24 170.17L378.97 171.43L382.7 172.71L386.43 174L390.16 175.31L393.89 176.62L397.62 177.94L401.35 179.27L405.08 180.61L408.81 181.95L412.54 183.3L416.27 184.65L420 186" fill="none" stroke="#6ee3d2" stroke-width="5.4"/>
+<path d="M47 189L31 206L63 206Z" fill="#101925" stroke="#eff5ff" stroke-width="2.3"/>
+<circle cx="47" cy="186" r="7.5" fill="#101925" stroke="#eff5ff" stroke-width="3.5"/>
+<path d="M420 189L404 206L436 206Z" fill="#101925" stroke="#eff5ff" stroke-width="2.3"/>
+<circle cx="420" cy="186" r="7.5" fill="#101925" stroke="#eff5ff" stroke-width="3.5"/>
+<text x="514" y="164" fill="#6ee3d2" font-size="29" text-anchor="middle" font-weight="550">L</text>
+<text x="646" y="164" fill="#eff5ff" font-size="30" text-anchor="middle" font-weight="550">1</text>
+<path d="M26 218L694 218" fill="none" stroke="#40536c" stroke-width="1.6"/>
+<text x="43" y="253" fill="#eff5ff" font-size="25" text-anchor="start" font-weight="600">Clamp – free</text>
+<path d="M47 317L420 317" fill="none" stroke="#b5c8df" stroke-width="1.9" stroke-dasharray="7 7"/>
+<path d="M47 317L50.73 316.99L54.46 316.98L58.19 316.95L61.92 316.92L65.65 316.87L69.38 316.81L73.11 316.74L76.84 316.66L80.57 316.57L84.3 316.47L88.03 316.36L91.76 316.24L95.49 316.11L99.22 315.96L102.95 315.81L106.68 315.65L110.41 315.48L114.14 315.29L117.87 315.1L121.6 314.9L125.33 314.68L129.06 314.46L132.79 314.22L136.52 313.98L140.25 313.73L143.98 313.46L147.71 313.19L151.44 312.91L155.17 312.62L158.9 312.31L162.63 312L166.36 311.68L170.09 311.35L173.82 311.01L177.55 310.66L181.28 310.31L185.01 309.94L188.74 309.56L192.47 309.18L196.2 308.79L199.93 308.39L203.66 307.98L207.39 307.56L211.12 307.13L214.85 306.7L218.58 306.25L222.31 305.8L226.04 305.35L229.77 304.88L233.5 304.41L237.23 303.92L240.96 303.44L244.69 302.94L248.42 302.44L252.15 301.93L255.88 301.41L259.61 300.89L263.34 300.36L267.07 299.82L270.8 299.27L274.53 298.73L278.26 298.17L281.99 297.61L285.72 297.04L289.45 296.47L293.18 295.89L296.91 295.3L300.64 294.72L304.37 294.12L308.1 293.52L311.83 292.92L315.56 292.31L319.29 291.7L323.02 291.08L326.75 290.46L330.48 289.83L334.21 289.2L337.94 288.57L341.67 287.93L345.4 287.29L349.13 286.64L352.86 286L356.59 285.35L360.32 284.69L364.05 284.04L367.78 283.38L371.51 282.72L375.24 282.06L378.97 281.39L382.7 280.73L386.43 280.06L390.16 279.39L393.89 278.72L397.62 278.05L401.35 277.37L405.08 276.7L408.81 276.03L412.54 275.35L416.27 274.68L420 274" fill="none" stroke="#ffbe78" stroke-width="5.4"/>
+<path d="M46 303L35 309" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M46 312L35 318" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M46 321L35 327" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M46 330L35 336" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M47 297L47 337" fill="none" stroke="#eff5ff" stroke-width="5"/>
+<circle cx="420" cy="274" r="6" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="514" y="295" fill="#ffbe78" font-size="29" text-anchor="middle" font-weight="550">2L</text>
+<text x="646" y="295" fill="#eff5ff" font-size="30" text-anchor="middle" font-weight="550">0.25</text>
+<path d="M26 349L694 349" fill="none" stroke="#40536c" stroke-width="1.6"/>
+<text x="43" y="384" fill="#eff5ff" font-size="25" text-anchor="start" font-weight="600">Clamp – clamp</text>
+<path d="M47 448L420 448" fill="none" stroke="#b5c8df" stroke-width="1.9" stroke-dasharray="7 7"/>
+<path d="M47 448L50.73 447.96L54.46 447.83L58.19 447.62L61.92 447.32L65.65 446.95L69.38 446.49L73.11 445.95L76.84 445.34L80.57 444.65L84.3 443.89L88.03 443.07L91.76 442.17L95.49 441.22L99.22 440.2L102.95 439.14L106.68 438.02L110.41 436.86L114.14 435.65L117.87 434.41L121.6 433.14L125.33 431.85L129.06 430.53L132.79 429.19L136.52 427.85L140.25 426.5L143.98 425.15L147.71 423.81L151.44 422.47L155.17 421.15L158.9 419.86L162.63 418.59L166.36 417.35L170.09 416.14L173.82 414.98L177.55 413.86L181.28 412.8L185.01 411.78L188.74 410.83L192.47 409.93L196.2 409.11L199.93 408.35L203.66 407.66L207.39 407.05L211.12 406.51L214.85 406.05L218.58 405.68L222.31 405.38L226.04 405.17L229.77 405.04L233.5 405L237.23 405.04L240.96 405.17L244.69 405.38L248.42 405.68L252.15 406.05L255.88 406.51L259.61 407.05L263.34 407.66L267.07 408.35L270.8 409.11L274.53 409.93L278.26 410.83L281.99 411.78L285.72 412.8L289.45 413.86L293.18 414.98L296.91 416.14L300.64 417.35L304.37 418.59L308.1 419.86L311.83 421.15L315.56 422.47L319.29 423.81L323.02 425.15L326.75 426.5L330.48 427.85L334.21 429.19L337.94 430.53L341.67 431.85L345.4 433.14L349.13 434.41L352.86 435.65L356.59 436.86L360.32 438.02L364.05 439.14L367.78 440.2L371.51 441.22L375.24 442.17L378.97 443.07L382.7 443.89L386.43 444.65L390.16 445.34L393.89 445.95L397.62 446.49L401.35 446.95L405.08 447.32L408.81 447.62L412.54 447.83L416.27 447.96L420 448" fill="none" stroke="#8ec8ff" stroke-width="5.4"/>
+<path d="M46 434L35 440" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M46 443L35 449" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M46 452L35 458" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M46 461L35 467" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M47 428L47 468" fill="none" stroke="#eff5ff" stroke-width="5"/>
+<path d="M421 434L432 440" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M421 443L432 449" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M421 452L432 458" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M421 461L432 467" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M420 428L420 468" fill="none" stroke="#eff5ff" stroke-width="5"/>
+<text x="514" y="426" fill="#8ec8ff" font-size="29" text-anchor="middle" font-weight="550">L / 2</text>
+<text x="646" y="426" fill="#eff5ff" font-size="30" text-anchor="middle" font-weight="550">4</text>
+<path d="M26 480L694 480" fill="none" stroke="#40536c" stroke-width="1.6"/>
+<text x="43" y="515" fill="#eff5ff" font-size="25" text-anchor="start" font-weight="600">Clamp – pin</text>
+<path d="M47 579L420 579" fill="none" stroke="#b5c8df" stroke-width="1.9" stroke-dasharray="7 7"/>
+<path d="M47 579L50.73 578.97L54.46 578.88L58.19 578.72L61.92 578.51L65.65 578.24L69.38 577.91L73.11 577.53L76.84 577.09L80.57 576.59L84.3 576.05L88.03 575.46L91.76 574.81L95.49 574.12L99.22 573.39L102.95 572.62L106.68 571.8L110.41 570.95L114.14 570.06L117.87 569.14L121.6 568.19L125.33 567.21L129.06 566.21L132.79 565.18L136.52 564.14L140.25 563.07L143.98 561.99L147.71 560.9L151.44 559.81L155.17 558.7L158.9 557.59L162.63 556.49L166.36 555.38L170.09 554.28L173.82 553.19L177.55 552.11L181.28 551.04L185.01 549.99L188.74 548.96L192.47 547.96L196.2 546.97L199.93 546.02L203.66 545.09L207.39 544.2L211.12 543.34L214.85 542.52L218.58 541.74L222.31 541L226.04 540.3L229.77 539.65L233.5 539.05L237.23 538.49L240.96 537.99L244.69 537.54L248.42 537.15L252.15 536.81L255.88 536.53L259.61 536.31L263.34 536.14L267.07 536.04L270.8 536L274.53 536.02L278.26 536.1L281.99 536.25L285.72 536.46L289.45 536.73L293.18 537.07L296.91 537.47L300.64 537.93L304.37 538.46L308.1 539.05L311.83 539.7L315.56 540.41L319.29 541.19L323.02 542.02L326.75 542.91L330.48 543.86L334.21 544.86L337.94 545.92L341.67 547.03L345.4 548.2L349.13 549.41L352.86 550.67L356.59 551.98L360.32 553.33L364.05 554.73L367.78 556.16L371.51 557.63L375.24 559.13L378.97 560.67L382.7 562.24L386.43 563.84L390.16 565.46L393.89 567.1L397.62 568.76L401.35 570.44L405.08 572.14L408.81 573.84L412.54 575.56L416.27 577.28L420 579" fill="none" stroke="#c5acff" stroke-width="5.4"/>
+<path d="M46 565L35 571" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M46 574L35 580" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M46 583L35 589" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M46 592L35 598" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M47 559L47 599" fill="none" stroke="#eff5ff" stroke-width="5"/>
+<path d="M420 582L404 599L436 599Z" fill="#101925" stroke="#eff5ff" stroke-width="2.3"/>
+<circle cx="420" cy="579" r="7.5" fill="#101925" stroke="#eff5ff" stroke-width="3.5"/>
+<text x="514" y="557" fill="#c5acff" font-size="29" text-anchor="middle" font-weight="550">0.699L</text>
+<text x="646" y="557" fill="#eff5ff" font-size="30" text-anchor="middle" font-weight="550">2.05</text>
+</g>
+</svg>
