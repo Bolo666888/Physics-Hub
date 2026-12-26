@@ -315,11 +315,11 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>For a set of distinct moment projections <span class=\"fl-inline\">\\mu_z</span> in a linear Zeeman field, what happens to the ordering of their energies when the field reverses along the same laboratory axis?</p>",
+   "prompt": "<p>Within one multiplet with no zero-field splitting, the distinct moment projections <span class=\"fl-inline\">\\mu_z</span> are labeled along a fixed laboratory axis. What happens to their linear Zeeman energies when a nonzero field reverses at the same magnitude?</p>",
    "choices": [
     "Only the gap magnitudes change and the order stays fixed.",
     "All states become degenerate and remain so after reversal.",
-    "The ordering of signed moment projections reverses.",
+    "The states occur in the reverse order of energy.",
     "The ordering is independent of field direction even with fixed projection labels."
    ],
    "section": "1"
@@ -327,7 +327,7 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Under <span class=\"fl-inline\">\\boldsymbol\\mu=gq\\mathbf J/(2m)</span>, what is the relative orientation of moment and angular momentum for <span class=\"fl-inline\">q&gt;0</span> and <span class=\"fl-inline\">g&gt;0</span>?</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">\\boldsymbol\\mu=gq\\mathbf J/(2m)</span>, take <span class=\"fl-inline\">\\mathbf J\\ne0</span>, <span class=\"fl-inline\">q&gt;0</span> and <span class=\"fl-inline\">g&gt;0</span>. How is the moment oriented relative to the angular momentum?</p>",
    "choices": [
     "Its moment must be antiparallel to its angular momentum.",
     "Its magnetic moment is parallel to its angular momentum.",
@@ -341,7 +341,7 @@ Feynman.add('2-35', 'practice', {
    "page": 9,
    "prompt": "<p>In a Stern–Gerlach analyzer the signed gradient <span class=\"fl-inline\">\\partial_z B_z</span> is reversed at the same magnitude while each state retains its <span class=\"fl-inline\">\\mu_z</span> label. What happens to the deflections?</p>",
    "choices": [
-    "The deflection associated with each fixed <i>μ<sub>z</sub></i> changes sign.",
+    "Each nonzero deflection reverses for its fixed <span class=\"fl-inline\">\\mu_z</span>, and a central component stays centered.",
     "All initially separated beams collapse into one because the gradient is negative.",
     "The deflections stay fixed because only the magnitude of the gradient matters.",
     "Each deflection doubles while keeping the same sign."
@@ -363,7 +363,7 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>An unpolarized <span class=\"fl-inline\">j=1</span> beam with moment proportional to <span class=\"fl-inline\">\\mathbf J</span> enters an ideal resolved Stern–Gerlach analyzer. What pattern is expected?</p>",
+   "prompt": "<p>An unpolarized <span class=\"fl-inline\">j=1</span> beam with <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span> and <span class=\"fl-inline\">\\gamma\\ne0</span> enters an ideal resolved Stern–Gerlach analyzer. What pattern is expected?</p>",
    "choices": [
     "One central component only.",
     "Two components with no central component.",
@@ -399,12 +399,12 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What is the effect of large frequency detuning on a weak, long, monochromatic magnetic-resonance drive compared with resonant excitation?</p>",
+   "prompt": "<p>Start in one of two Zeeman levels. For a weak monochromatic drive in the rotating-wave model, how does detuning much larger than the resonant Rabi rate affect the <b>maximum</b> transition probability over all pulse durations?</p>",
    "choices": [
     "Detuning increases the maximum population transfer toward unity.",
     "Detuning removes the original energy gap between the two stationary states.",
     "Only the sign of the detected beam changes, with no effect on transition probability.",
-    "It strongly reduces the transition probability."
+    "It strongly reduces the largest attainable transfer."
    ],
    "section": "3"
   },

@@ -252,47 +252,92 @@ Feynman.add('2-35', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The range <span class=\"fl-inline\">-5/2</span> to <span class=\"fl-inline\">+5/2</span> contains five unit intervals. Including the starting value gives six labels, namely <span class=\"fl-inline\">\\pm1/2,\\pm3/2,\\pm5/2</span>. There is no zero projection for this half-integer case.</p>"
+  "why": "<p>The range <span class=\"fl-inline\">-5/2</span> to <span class=\"fl-inline\">+5/2</span> contains five unit intervals. Including the starting value gives six labels, namely <span class=\"fl-inline\">\\pm1/2,\\pm3/2,\\pm5/2</span>. There is no zero projection for this half-integer case.</p>",
+  "other": {
+   "A": "<p>Five counts the steps between the extreme labels. Include the starting value to count the projections.</p>",
+   "C": "<p>A seventh central value would require zero projection. The ladder advances by one from a half-integer and cannot reach zero.</p>",
+   "D": "<p>Three different nonzero magnitudes occur with each sign. A two-state pattern describes a spin-half multiplet.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The shifts are <span class=\"fl-inline\">-\\mu_z B</span>. At fixed labels every shift changes sign when <span class=\"fl-inline\">B</span> changes sign. The lowest becomes the highest and vice versa. Spacing magnitudes remain fixed for an unchanged field magnitude.</p>"
+  "why": "<p>The shifts are <span class=\"fl-inline\">-\\mu_z B</span>. At fixed labels every shift changes sign when <span class=\"fl-inline\">B</span> changes sign. The lowest becomes the highest and vice versa. Spacing magnitudes remain fixed for an unchanged field magnitude.</p>",
+  "other": {
+   "A": "<p>Reversal with unchanged magnitude leaves the gap sizes fixed. The signed difference between any two shifts changes sign.</p>",
+   "B": "<p>The shifts coincide at the zero crossing. At a finite reversed field the distinct moment projections again have distinct energies.</p>",
+   "D": "<p>For positive field the largest moment projection minimizes the interaction energy. For negative field the smallest projection minimizes it.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 17,
-  "why": "<p>All factors multiplying <span class=\"fl-inline\">\\mathbf J</span> are positive, so <span class=\"fl-inline\">\\boldsymbol\\mu</span> has the same direction. Reversing the charge while keeping the same positive dimensionless coupling would reverse this relation.</p>"
+  "why": "<p>All factors multiplying <span class=\"fl-inline\">\\mathbf J</span> are positive, so <span class=\"fl-inline\">\\boldsymbol\\mu</span> has the same direction. Reversing the charge while keeping the same positive dimensionless coupling would reverse this relation.</p>",
+  "other": {
+   "A": "<p>Antiparallel vectors would require a negative coefficient. That is the electron sign with positive coupling factor.</p>",
+   "C": "<p>The formula multiplies the angular momentum by a scalar and contains no cross product that would turn it through a right angle.</p>",
+   "D": "<p>A nonzero positive charge gives a nonzero coefficient. With finite spin or orbital angular momentum the moment is then finite.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 17,
-  "why": "<p>In <span class=\"fl-inline\">F_z=\\mu_z\\partial_zB_z</span>, changing only the gradient changes the sign of the force. For the same beam speed and flight path the deflections mirror across the undeflected position. A zero projection would remain undeflected.</p>"
+  "why": "<p>In <span class=\"fl-inline\">F_z=\\mu_z\\partial_zB_z</span>, changing only the gradient changes the sign of the force. For the same beam speed and flight path the deflections mirror across the undeflected position. A zero projection would remain undeflected.</p>",
+  "other": {
+   "B": "<p>A negative gradient of the same strength still separates distinct moment projections. Their spatial order reverses.</p>",
+   "C": "<p>The gradient is a signed factor in the force. Its magnitude determines the separation scale while the sign determines the ordering.</p>",
+   "D": "<p>Only one factor in the force changes sign and no magnitude doubles. The absolute deflections remain fixed.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Ions have a net charge and can curve in a spatially uniform magnetic field. This beam bending scales with charge, velocity and field. A measurement would need to distinguish that contribution from the much smaller force set by the magnetic moment and gradient.</p>"
+  "why": "<p>Ions have a net charge and can curve in a spatially uniform magnetic field. This beam bending scales with charge, velocity and field. A measurement would need to distinguish that contribution from the much smaller force set by the magnetic moment and gradient.</p>",
+  "other": {
+   "A": "<p>An ion can carry angular momentum from its remaining electrons or its nucleus. Net charge alone does not determine the magnetic moment.</p>",
+   "B": "<p>Removing the gradient removes the force one wants to measure. An ordinary magnetic force on a moving charge may still remain.</p>",
+   "D": "<p>Inertia affects all deflections, but the two forces also depend on charge, velocity, magnetic moment and the local field profile.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The allowed labels <span class=\"fl-inline\">m=-1,0,1</span> give three different forces proportional to the projection. The zero state follows the undeflected center trajectory, with two displaced components on either side.</p>"
+  "why": "<p>The allowed labels <span class=\"fl-inline\">m=-1,0,1</span> give three different forces proportional to the projection. The zero state follows the undeflected center trajectory, with two displaced components on either side.</p>",
+  "other": {
+   "A": "<p>The <span class=\"fl-inline\">m=0</span> channel is present. An unpolarized input also populates the two states that receive opposite kicks.</p>",
+   "B": "<p>This omits the zero projection allowed for integer angular momentum. A spin-half doublet would lack that central path.</p>",
+   "D": "<p>Four distinct projections require <span class=\"fl-inline\">j=3/2</span>. The <span class=\"fl-inline\">j=1</span> ladder stops after two unit steps from the lowest projection.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 19,
-  "why": "<p>With <span class=\"fl-inline\">\\partial_z B_z=0</span> there is no state-dependent transverse kick <span class=\"fl-inline\">\\mu_z\\partial_z B_z</span>. Distinct states can still have different energies in a uniform field, but the first magnet no longer separates their trajectories for selection.</p>"
+  "why": "<p>With <span class=\"fl-inline\">\\partial_z B_z=0</span> there is no state-dependent transverse kick <span class=\"fl-inline\">\\mu_z\\partial_z B_z</span>. Distinct states can still have different energies in a uniform field, but the first magnet no longer separates their trajectories for selection.</p>",
+  "other": {
+   "A": "<p>The separate bias field controls the level splitting in the central region. Changing the first gradient does not switch that field off.</p>",
+   "B": "<p>The oscillating drive can still couple internal states. Removing the first gradient interferes with their preparation and spatial readout.</p>",
+   "C": "<p>The material apertures continue to restrict trajectories geometrically. They lose the correlation between a particle's path and its spin projection.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The gap between adjacent projection states is proportional to <span class=\"fl-inline\">|B|</span>. Dividing the gap by <span class=\"fl-inline\">\\hbar</span> gives the resonant angular frequency. Doubling the bias field therefore doubles both angular and ordinary resonance frequencies.</p>"
+  "why": "<p>The gap between adjacent projection states is proportional to <span class=\"fl-inline\">|B|</span>. Dividing the gap by <span class=\"fl-inline\">\\hbar</span> gives the resonant angular frequency. Doubling the bias field therefore doubles both angular and ordinary resonance frequencies.</p>",
+  "other": {
+   "A": "<p>The static bias field determines the weak-drive transition frequency. Drive strength primarily controls the rate of transfer.</p>",
+   "C": "<p>Doubling the field doubles the precession speed and halves the period. The frequency increases.</p>",
+   "D": "<p>The magnetic field energy density is quadratic, but the energy of a fixed moment component in the linear Zeeman regime is proportional to the field.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The relative phase slips rapidly. Contributions to the transition amplitude from different times cancel. In the rotating-wave model a drive of strength <span class=\"fl-inline\">\\Omega_1</span> detuned by <span class=\"fl-inline\">\\Delta</span> has a maximum transfer fraction <span class=\"fl-inline\">\\Omega_1^2/(\\Omega_1^2+\\Delta^2)</span>.</p>"
+  "why": "<p>The relative phase slips rapidly. Contributions to the transition amplitude from different times cancel. In the rotating-wave model a drive of strength <span class=\"fl-inline\">\\Omega_1</span> detuned by <span class=\"fl-inline\">\\Delta</span> has a maximum transfer fraction <span class=\"fl-inline\">\\Omega_1^2/(\\Omega_1^2+\\Delta^2)</span>.</p>",
+  "other": {
+   "A": "<p>The largest transfer occurs on resonance. Increasing the mismatch tilts the effective rotation axis away from the transverse plane.</p>",
+   "B": "<p>Changing the drive frequency changes its mismatch with the transition. The static field still separates the energy levels.</p>",
+   "C": "<p>Detuning changes the coherence of successive transition amplitudes. It affects the probability of reaching the other state before the beam reaches the detector.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "B",
