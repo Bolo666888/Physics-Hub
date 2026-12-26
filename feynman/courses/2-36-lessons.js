@@ -56,7 +56,7 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Self-check · Moving the counting loop",
     "kind": "check",
     "body": "<p>For this cylinder, what fraction of the positive bulk current crosses a disk of radius <span class=\"fl-inline\">a/2</span>? Does that fraction change when <span class=\"fl-inline\">\\beta</span> doubles?</p>",
-    "answer": "<p>The current ratio is <span class=\"fl-inline\">I_b(a/2)/I_b(a)=(1/2)^2=1/4</span>, taking the full bulk value just inside the wall. Doubling <span class=\"fl-inline\">\\beta</span> doubles both currents and leaves the fraction fixed. Including the surface sheet in the denominator would instead give zero net current and an undefined ratio.</p>"
+    "answer": "<p>Inside the cylinder the axial bulk current density is uniform, <span class=\"fl-inline\">J_{b,z}=2\\beta</span>. Multiply by the area of the smaller disk and divide by the bulk current just inside the wall,</p><span class=\"fl-display\">\\frac{I_b(a/2)}{I_b(a^-)}=\\frac{2\\beta\\pi(a/2)^2}{2\\beta\\pi a^2}=\\frac14.</span><p>Doubling <span class=\"fl-inline\">\\beta</span> doubles both currents and leaves this fraction fixed. If we included the return sheet in the denominator, the net current would be zero and the ratio would be undefined.</p>"
    }
   ]
  },
@@ -117,7 +117,7 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Self-check · Half the displacement current",
     "kind": "check",
     "body": "<p>At what radius inside the ideal capacitor gap does the loop enclose half the total displacement current? What fraction of the rim field is present there?</p>",
-    "answer": "<p>The current fraction is <span class=\"fl-inline\">r^2/a^2</span>, so <span class=\"fl-inline\">r=a/\\sqrt2\\simeq2.83\\,\\mathrm{cm}</span>. The field fraction is <span class=\"fl-inline\">r/a=1/\\sqrt2\\simeq0.707</span>. A shorter circumference carries the smaller circulation, so halving the enclosed current does not halve the field.</p>"
+    "answer": "<p>The enclosed displacement current is proportional to disk area. To intercept half the current, set <span class=\"fl-inline\">r^2/a^2=1/2</span>. This gives <span class=\"fl-inline\">r=a/\\sqrt2\\simeq2.83\\,\\mathrm{cm}</span>. The field is the circulation divided by the circumference, so</p><span class=\"fl-display\">\\frac{H_\\phi(r)}{H_\\phi(a)}=\\frac{I_{\\rm enc}}I\\frac ar=\\frac12\\sqrt2\\approx0.707.</span><p>The shorter circumference partly offsets the smaller circulation. Enclosing half the current leaves more than half the rim field.</p>"
    }
   ]
  },
@@ -234,7 +234,7 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Self-check · Try the chord inductance",
     "kind": "check",
     "body": "<p>The ramp starts with zero linkage and ends at <span class=\"fl-inline\">0.0129\\,\\mathrm{Wb\\,turn}</span>. Does using the endpoint chord inductance in <span class=\"fl-inline\">\\tfrac12 L I^2</span> recover the work?</p>",
-    "answer": "<p>That shortcut gives <span class=\"fl-inline\">\\lambda I/2=4.515\\,\\mathrm{mJ}</span>, exceeding <span class=\"fl-inline\">2.895\\,\\mathrm{mJ}</span>. It assigns the endpoint ratio <span class=\"fl-inline\">\\lambda/I</span> to the entire path. Here most linkage was gained early, when the current multiplying <span class=\"fl-inline\">d\\lambda</span> was still small.</p>"
+    "answer": "<p>The endpoint ratio is <span class=\"fl-inline\">L_{\\rm chord}=\\lambda_f/I_f</span>. A straight line from the origin would give</p><span class=\"fl-display\">W_{\\rm chord}=\\frac{\\lambda_f I_f}{2}=\\frac{(0.0129)(0.70)}2\\,\\mathrm J=4.515\\,\\mathrm{mJ}.</span><p>This exceeds the integrated work of <span class=\"fl-inline\">2.895\\,\\mathrm{mJ}</span> by <span class=\"fl-inline\">1.620\\,\\mathrm{mJ}</span>. In the actual ramp most of the linkage is gained while the current in <span class=\"fl-inline\">I\\,d\\lambda</span> is still small. The endpoint alone does not give the area under the <span class=\"fl-inline\">I</span> versus <span class=\"fl-inline\">\\lambda</span> curve.</p>"
    }
   ]
  },

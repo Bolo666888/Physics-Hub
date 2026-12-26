@@ -101,7 +101,7 @@ Feynman.add('2-37', 'lessons', [
     "body": "<p>Another interval from 200 K to 250 K has the same constant magnetic heat capacity. Will the same heat input give the same entropy increase?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The heat is again 200 J per mole. At the higher temperatures each joule supplies less entropy. The change is <span class=\"fl-inline\">4.0\\ln(250/200)=0.893\\,\\mathrm{J/(mol\\,K)}</span>. Measuring the area under <span class=\"fl-inline\">C_m/T</span> incorporates this weighting.</p>"
+    "answer": "<p>The temperature interval is still <span class=\"fl-inline\">50\\,\\mathrm K</span>, giving the same <span class=\"fl-inline\">200\\,\\mathrm{J/mol}</span> of heat. Each joule now enters at a higher temperature and contributes less entropy. For the constant molar heat capacity,</p><span class=\"fl-display\">\\Delta S_m=\\int_{200}^{250}\\frac{C_m}T\\,dT=4.0\\ln(250/200)\\,\\frac{\\mathrm J}{\\mathrm{mol\\,K}}.</span><p>This is about <span class=\"fl-inline\">0.893\\,\\mathrm{J/(mol\\,K)}</span>. The entropy change measures the area under <span class=\"fl-inline\">C_m/T</span>, while heat measures the area under <span class=\"fl-inline\">C_m</span> for this path.</p>"
    },
    {
     "heading": "Worked Example · Read a transition temperature from two measurements",
@@ -296,7 +296,7 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Self-check · A stationary helix with the wrong curvature",
     "kind": "check",
     "body": "<p>Reverse both couplings in that example. Does the same six-site helix still minimize the energy? What order is now preferred?</p>",
-    "answer": "<p>Every energy changes sign, so the location of the stationary helix is unchanged but it is now a maximum. The function <span class=\"fl-inline\">E/J=3/2-2(u-1/2)^2</span> is smallest at the allowed endpoint farthest from <span class=\"fl-inline\">1/2</span>. That endpoint is <span class=\"fl-inline\">u=-1</span>, giving alternating order with energy <span class=\"fl-inline\">-3J</span> per site.</p>"
+    "answer": "<p>Reversing both couplings reverses every energy. With <span class=\"fl-inline\">u=\\cos\\theta</span> and the same positive energy scale <span class=\"fl-inline\">J</span>, the new energy per site is</p><span class=\"fl-display\">\\frac EJ=\\frac32-2\\left(u-\\tfrac12\\right)^2,\\qquad -1\\le u\\le1.</span><p>The six-site helix at <span class=\"fl-inline\">u=1/2</span> is still stationary but is now a maximum. The lowest energy occurs at the permitted endpoint farthest from <span class=\"fl-inline\">1/2</span>. This is <span class=\"fl-inline\">u=-1</span>, or alternating order, with energy <span class=\"fl-inline\">-3J</span> per site.</p>"
    }
   ]
  },
