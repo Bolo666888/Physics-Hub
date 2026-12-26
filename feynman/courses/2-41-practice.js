@@ -17,10 +17,10 @@ Feynman.add('2-41', 'practice', {
    "page": 4,
    "prompt": "<p>In simple shear of a Newtonian fluid, what two quantities are proportional through the dynamic viscosity?</p>",
    "choices": [
-    "Shear stress to velocity gradient.",
-    "Pressure to density only.",
-    "Speed to position without a derivative.",
-    "Vorticity to mass."
+    "Shear stress and the transverse gradient of tangential velocity.",
+    "Pressure and density.",
+    "Shear stress and the absolute speed of a layer.",
+    "Shear stress and the second transverse derivative of velocity."
    ],
    "section": "1"
   },
@@ -92,7 +92,7 @@ Feynman.add('2-41', 'practice', {
     "Parabolic.",
     "Uniform with a jump at the wall.",
     "Exponential in radius.",
-    "Always turbulent."
+    "Linear in radius from a maximum on the axis to zero at the wall."
    ],
    "section": "2"
   },

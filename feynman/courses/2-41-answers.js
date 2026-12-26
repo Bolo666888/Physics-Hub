@@ -2,47 +2,92 @@ Feynman.add('2-41', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>For a macroscopic fluid adhering to a solid, the tangential velocity at contact matches the wall. An impermeable wall also prevents normal relative motion. Together these conditions fix the whole fluid velocity at the surface.</p>"
+  "why": "<p>For a macroscopic fluid adhering to a solid, the tangential velocity at contact matches the wall. An impermeable wall also prevents normal relative motion. Together these conditions fix the whole fluid velocity at the surface.</p>",
+  "other": {
+   "A": "<p>Matching only the normal component enforces impermeability. It still allows sliding along the surface, and a moving wall can have nonzero normal speed.</p>",
+   "C": "<p>Even a stationary wall can support pressure. The no-slip condition constrains motion at contact.</p>",
+   "D": "<p>A velocity profile that reaches zero at a fixed wall can still have a large normal derivative there. That shear can give finite vorticity.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>In a parallel shear flow <span class=\"fl-inline\">v_x=u(y)</span> the tangential force per unit area on a plane normal to <span class=\"fl-inline\">y</span> is <span class=\"fl-inline\">\\tau_{xy}=\\eta\\,du/dy</span>. Equal translation of all layers leaves the derivative and hence the stress unchanged.</p>"
+  "why": "<p>In a parallel shear flow <span class=\"fl-inline\">v_x=u(y)</span> the tangential force per unit area on a plane normal to <span class=\"fl-inline\">y</span> is <span class=\"fl-inline\">\\tau_{xy}=\\eta\\,du/dy</span>. Equal translation of all layers leaves the derivative and hence the stress unchanged.</p>",
+  "other": {
+   "B": "<p>A relation between pressure and density describes compression. A liquid can sustain viscous shear at uniform density.</p>",
+   "C": "<p>Two neighboring layers can move together rapidly with zero relative motion. Uniform translation produces no shear stress.</p>",
+   "D": "<p>A constant shear gradient gives a finite stress even when its spatial derivative is zero. A second derivative enters the force per volume.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Shear stress is measured in pascals. The derivative of speed with respect to distance has units of inverse seconds. Dividing stress by this rate gives <span class=\"fl-inline\">\\mathrm{Pa\\,s}</span>, equivalently <span class=\"fl-inline\">\\mathrm{kg/(m\\,s)}</span>.</p>"
+  "why": "<p>Shear stress is measured in pascals. The derivative of speed with respect to distance has units of inverse seconds. Dividing stress by this rate gives <span class=\"fl-inline\">\\mathrm{Pa\\,s}</span>, equivalently <span class=\"fl-inline\">\\mathrm{kg/(m\\,s)}</span>.</p>",
+  "other": {
+   "A": "<p>Area per time is the unit of momentum diffusivity. It results when dynamic viscosity is divided by density.</p>",
+   "B": "<p>Mass per volume is the density. A shear relation requires a force per area divided by a rate.</p>",
+   "D": "<p>Force times length has dimensions of energy. Viscosity multiplies a rate of deformation to give force per area.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Divide the viscous force per volume <span class=\"fl-inline\">\\eta\\nabla^2\\mathbf v</span> by density to get acceleration. The multiplier of the velocity Laplacian becomes <span class=\"fl-inline\">\\eta/\\rho</span>. This kinematic viscosity controls momentum diffusion.</p>"
+  "why": "<p>Divide the viscous force per volume <span class=\"fl-inline\">\\eta\\nabla^2\\mathbf v</span> by density to get acceleration. The multiplier of the velocity Laplacian becomes <span class=\"fl-inline\">\\eta/\\rho</span>. This kinematic viscosity controls momentum diffusion.</p>",
+  "other": {
+   "A": "<p>Multiplying by density retains two powers of mass. A diffusion coefficient has dimensions of length squared per time.</p>",
+   "B": "<p>This gives time per area. Momentum diffusion over a distance <span class=\"fl-inline\">L</span> takes a time of order <span class=\"fl-inline\">L^2/\\nu</span>.</p>",
+   "C": "<p>The equation per unit mass requires dividing the viscous force density by mass density once. A second division would leave inverse mass units.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>A Newtonian fluid resists the rate at which neighboring elements deform. The symmetric velocity gradient measures that deformation. The antisymmetric part describes local rigid rotation. For incompressible flow the symmetric part is traceless and its viscous stress is <span class=\"fl-inline\">2\\eta D</span>.</p>"
+  "why": "<p>A Newtonian fluid resists the rate at which neighboring elements deform. The symmetric velocity gradient measures that deformation. The antisymmetric part describes local rigid rotation. For incompressible flow the symmetric part is traceless and its viscous stress is <span class=\"fl-inline\">2\\eta D</span>.</p>",
+  "other": {
+   "A": "<p>A rigid spin turns a small volume without distorting it. Such a motion can have vorticity and zero viscous stress.</p>",
+   "B": "<p>Adding the same speed to every layer changes the velocity in a chosen frame while leaving deformation rates unchanged.</p>",
+   "D": "<p>A moving plate can maintain a shear stress in a fluid with no imposed pressure gradient. Relative motion of the layers suffices.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The viscous stress is <span class=\"fl-inline\">\\tau_{ij}=\\eta(\\partial_jv_i+\\partial_iv_j)</span>. Taking its divergence gives a Laplacian and a gradient of divergence. Constant <span class=\"fl-inline\">\\eta</span> permits it to be taken outside the derivatives and incompressibility removes the second term.</p>"
+  "why": "<p>The viscous stress is <span class=\"fl-inline\">\\tau_{ij}=\\eta(\\partial_jv_i+\\partial_iv_j)</span>. Taking its divergence gives a Laplacian and a gradient of divergence. Constant <span class=\"fl-inline\">\\eta</span> permits it to be taken outside the derivatives and incompressibility removes the second term.</p>",
+  "other": {
+   "B": "<p>A spatially uniform flow would then experience a viscous force everywhere. The velocity derivatives of that flow actually vanish.</p>",
+   "C": "<p>Incompressibility makes this entire expression zero. A curved velocity profile can still have nonzero viscous momentum transport.</p>",
+   "D": "<p>This is the viscous acceleration. Multiplying by density converts it to the requested force per volume.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The force balance includes pressure, body force and the divergence of viscous stress. The acceleration on the left is <span class=\"fl-inline\">\\partial_t\\mathbf v+(\\mathbf v\\cdot\\nabla)\\mathbf v</span>. With constant viscosity and zero divergence the full momentum equation is</p><span class=\"fl-display\">\\rho\\frac{D\\mathbf v}{Dt}=-\\nabla p-\\rho\\nabla\\phi+\\eta\\nabla^2\\mathbf v.</span>"
+  "why": "<p>The force balance includes pressure, body force and the divergence of viscous stress. The acceleration on the left is <span class=\"fl-inline\">\\partial_t\\mathbf v+(\\mathbf v\\cdot\\nabla)\\mathbf v</span>. With constant viscosity and zero divergence the full momentum equation is</p><span class=\"fl-display\">\\rho\\frac{D\\mathbf v}{Dt}=-\\nabla p-\\rho\\nabla\\phi+\\eta\\nabla^2\\mathbf v.</span>",
+  "other": {
+   "A": "<p>For a sinusoidal velocity perturbation the Laplacian contributes a negative squared wavenumber. The proposed minus sign would amplify it through viscosity.</p>",
+   "B": "<p>A potential per mass gives acceleration down its gradient. For <span class=\"fl-inline\">\\phi=gz</span> this option would accelerate the fluid upward.</p>",
+   "C": "<p>A uniform translation cannot produce internal viscous forces. The last term lacks the spatial derivatives needed for a shear-stress divergence.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 6,
-  "why": "<p>In a straight pipe, a uniform axial pressure gradient drives the flow. Viscous stress balances this force and the shear rate grows linearly with radius. Integrating and imposing no slip gives <span class=\"fl-inline\">u(r)=u_{\\max}(1-r^2/R^2)</span>.</p>"
+  "why": "<p>In a straight pipe, a uniform axial pressure gradient drives the flow. Viscous stress balances this force and the shear rate grows linearly with radius. Integrating and imposing no slip gives <span class=\"fl-inline\">u(r)=u_{\\max}(1-r^2/R^2)</span>.</p>",
+  "other": {
+   "B": "<p>A nonzero uniform velocity right up to the stationary wall would require slip or a discontinuity in the velocity.</p>",
+   "C": "<p>A simple radial exponential has a nonzero centerline slope. Symmetry requires zero slope there, and pressure balance gives a linear radial shear rate.</p>",
+   "D": "<p>A linear radial profile has a cusp at the center when viewed across a diameter. Its constant radial derivative also fails the pressure balance.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>At fixed pressure drop, length and viscosity the center speed is proportional to <span class=\"fl-inline\">R^2</span>. Integrating over a cross section supplies a second factor of <span class=\"fl-inline\">R^2</span>. Poiseuille's law is</p><span class=\"fl-display\">Q=\\frac{\\pi R^4\\Delta p}{8\\eta L}.</span>"
+  "why": "<p>At fixed pressure drop, length and viscosity the center speed is proportional to <span class=\"fl-inline\">R^2</span>. Integrating over a cross section supplies a second factor of <span class=\"fl-inline\">R^2</span>. Poiseuille's law is</p><span class=\"fl-display\">Q=\\frac{\\pi R^4\\Delta p}{8\\eta L}.</span>",
+  "other": {
+   "A": "<p>A factor proportional to radius alone misses both the growing flow area and the rising speed scale at fixed pressure gradient.</p>",
+   "C": "<p>Area scales this way. The mean speed also grows with the square of the pipe radius for the stated operating conditions.</p>",
+   "D": "<p>The pressure drop needed for a fixed flow rate scales as this inverse power. At fixed pressure drop the flow increases with radius.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "B",
