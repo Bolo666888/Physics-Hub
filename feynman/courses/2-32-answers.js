@@ -82,42 +82,82 @@ Feynman.add('2-32', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The transverse wave equation gives <span class=\"fl-inline\">k^2=\\omega^2\\mu_0\\epsilon_0\\epsilon_r</span> in a uniform nonmagnetic material. With <span class=\"fl-inline\">k=\\widetilde n\\omega/c</span> and <span class=\"fl-inline\">c^{-2}=\\mu_0\\epsilon_0</span>, this becomes <span class=\"fl-inline\">\\widetilde n^2=\\epsilon_r</span>. Loss can make both sides complex.</p>"
+  "why": "<p>The transverse wave equation gives <span class=\"fl-inline\">k^2=\\omega^2\\mu_0\\epsilon_0\\epsilon_r</span> in a uniform nonmagnetic material. With <span class=\"fl-inline\">k=\\widetilde n\\omega/c</span> and <span class=\"fl-inline\">c^{-2}=\\mu_0\\epsilon_0</span>, this becomes <span class=\"fl-inline\">\\widetilde n^2=\\epsilon_r</span>. Loss can make both sides complex.</p>",
+  "other": {
+   "A": "<p>The wave equation is quadratic in the wave number and linear in permittivity. For <span class=\"fl-inline\">\\epsilon_r=4</span> the usual positive index is 2.</p>",
+   "C": "<p>An inverse relation would predict an index below one for every transparent dielectric with <span class=\"fl-inline\">\\epsilon_r&gt;1</span>. Substitution in the wave equation rules that out.</p>",
+   "D": "<p>Both quantities enter the same plane-wave dispersion relation. Loss makes their values complex without removing the relation.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Put <span class=\"fl-inline\">x=N\\alpha/3</span>. Lorentz self-consistency gives <span class=\"fl-inline\">\\chi=3x/(1-x)</span> and <span class=\"fl-inline\">\\widetilde n^2=1+\\chi</span>. Solving for <span class=\"fl-inline\">x</span> gives</p><span class=\"fl-display\">\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\frac{N\\alpha}{3}.</span>"
+  "why": "<p>Put <span class=\"fl-inline\">x=N\\alpha/3</span>. Lorentz self-consistency gives <span class=\"fl-inline\">\\chi=3x/(1-x)</span> and <span class=\"fl-inline\">\\widetilde n^2=1+\\chi</span>. Solving for <span class=\"fl-inline\">x</span> gives</p><span class=\"fl-display\">\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\frac{N\\alpha}{3}.</span>",
+  "other": {
+   "A": "<p>At zero density the propagating vacuum branch has index one. A term proportional to density alone would give zero.</p>",
+   "C": "<p>A ratio linear in the index resembles a normal-incidence reflection coefficient. Here the local field couples to susceptibility, which depends on the squared index.</p>",
+   "D": "<p>Near zero density the squared index approaches one with a first correction <span class=\"fl-inline\">+N\\alpha</span>. A purely negative density term misses both contributions.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Substitute <span class=\"fl-inline\">k=(n+i\\kappa)\\omega/c</span> into the spatial factor. Multiplication of <span class=\"fl-inline\">i</span> by <span class=\"fl-inline\">i\\kappa</span> gives <span class=\"fl-inline\">-\\kappa</span>. Thus a nonnegative imaginary part gives a non-growing field into <span class=\"fl-inline\">+z</span>, with strictly positive <span class=\"fl-inline\">\\kappa</span> required for decay.</p>"
+  "why": "<p>Substitute <span class=\"fl-inline\">k=(n+i\\kappa)\\omega/c</span> into the spatial factor. Multiplication of <span class=\"fl-inline\">i</span> by <span class=\"fl-inline\">i\\kappa</span> gives <span class=\"fl-inline\">-\\kappa</span>. Thus a nonnegative imaginary part gives a non-growing field into <span class=\"fl-inline\">+z</span>, with strictly positive <span class=\"fl-inline\">\\kappa</span> required for decay.</p>",
+  "other": {
+   "B": "<p>With positive <span class=\"fl-inline\">\\kappa</span> the spatial exponential would include <span class=\"fl-inline\">e^{+\\kappa\\omega z/c}</span>, giving growth into the passive material.</p>",
+   "C": "<p>A purely imaginary index leaves out the propagating phase of an ordinary transparent wave and does not represent a general complex index.</p>",
+   "D": "<p>The real part sets phase advance. Decay follows from the imaginary part in the exponential and can occur for positive real index.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>At fixed frequency in a uniform medium the mean flux carried by one traveling wave scales as the squared field amplitude. The amplitude decays as <span class=\"fl-inline\">e^{-\\kappa\\omega z/c}</span>, so intensity has twice that exponent. The coefficient has units of inverse length.</p>"
+  "why": "<p>At fixed frequency in a uniform medium the mean flux carried by one traveling wave scales as the squared field amplitude. The amplitude decays as <span class=\"fl-inline\">e^{-\\kappa\\omega z/c}</span>, so intensity has twice that exponent. The coefficient has units of inverse length.</p>",
+  "other": {
+   "A": "<p>The ratio <span class=\"fl-inline\">c/\\omega</span> has dimensions of length. An exponential decay coefficient multiplying <span class=\"fl-inline\">z</span> must have inverse length units.</p>",
+   "B": "<p>Squaring the field magnitude doubles the exponent. Halving the amplitude decay rate goes in the wrong direction.</p>",
+   "D": "<p>The real index is dimensionless and can be nonzero in a transparent medium. The loss coefficient vanishes there.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Expanding the complex square gives <span class=\"fl-inline\">(n+i\\kappa)^2=n^2-\\kappa^2+2in\\kappa</span>. The imaginary part is the real coefficient of <span class=\"fl-inline\">i</span>, namely <span class=\"fl-inline\">2n\\kappa</span>. The two equal cross terms account for the factor of two.</p>"
+  "why": "<p>Expanding the complex square gives <span class=\"fl-inline\">(n+i\\kappa)^2=n^2-\\kappa^2+2in\\kappa</span>. The imaginary part is the real coefficient of <span class=\"fl-inline\">i</span>, namely <span class=\"fl-inline\">2n\\kappa</span>. The two equal cross terms account for the factor of two.</p>",
+  "other": {
+   "A": "<p>This is the real part of the square. The imaginary part comes entirely from the cross terms.</p>",
+   "B": "<p>Squaring the index forms products of its components. This sum would give nonzero absorption even with <span class=\"fl-inline\">\\kappa=0</span> and real positive <span class=\"fl-inline\">n</span>.</p>",
+   "C": "<p>This is the negative of the real part. The two terms quadratic in a single component contain no factor of <span class=\"fl-inline\">i</span> after simplification.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>In the simple model the species see a common local field and retain their individual molecular responses. Adding their dipoles per volume gives <span class=\"fl-inline\">\\mathbf P=\\epsilon_0(\\sum_sN_s\\alpha_s)\\mathbf E_{\\rm loc}</span>. Self-consistency with the macroscopic field is applied after this sum.</p>"
+  "why": "<p>In the simple model the species see a common local field and retain their individual molecular responses. Adding their dipoles per volume gives <span class=\"fl-inline\">\\mathbf P=\\epsilon_0(\\sum_sN_s\\alpha_s)\\mathbf E_{\\rm loc}</span>. Self-consistency with the macroscopic field is applied after this sum.</p>",
+  "other": {
+   "A": "<p>An index includes the vacuum contribution and a nonlinear dependence on polarization. Adding two pure indices would even count the vacuum term twice.</p>",
+   "B": "<p>Phase velocity is obtained from the wave number of the combined medium. Individual dipoles contribute polarization at a common field.</p>",
+   "D": "<p>A penetration length is the reciprocal of a decay rate. It can become infinite in a transparent constituent without making the mixture transparent.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The mixture law assumes that each component retains a definite molecular polarizability and shares the same local-field prescription. Reactions can form different species. Solvation or alignment can also change the response of molecules that retain their chemical identities.</p>"
+  "why": "<p>The mixture law assumes that each component retains a definite molecular polarizability and shares the same local-field prescription. Reactions can form different species. Solvation or alignment can also change the response of molecules that retain their chemical identities.</p>",
+  "other": {
+   "B": "<p>Maxwell's equations accommodate a total polarization from many species. A separate constitutive model is needed to predict its value.</p>",
+   "C": "<p>The number of molecules of each species per volume is well defined. The difficulty is determining which species and responses survive mixing.</p>",
+   "D": "<p>Polarizable molecules continue to respond to the local field after mixing. The size and phase of their response can change.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 10,
-  "why": "<p>In steady field the Drude drag <span class=\"fl-inline\">m\\mathbf v_d/\\tau</span> balances <span class=\"fl-inline\">q\\mathbf E</span>. Then <span class=\"fl-inline\">\\mathbf J=Nq\\mathbf v_d=(Nq^2\\tau/m)\\mathbf E</span>. For electrons <span class=\"fl-inline\">q^2=e^2</span>. Longer momentum relaxation times permit larger drift.</p>"
+  "why": "<p>In steady field the Drude drag <span class=\"fl-inline\">m\\mathbf v_d/\\tau</span> balances <span class=\"fl-inline\">q\\mathbf E</span>. Then <span class=\"fl-inline\">\\mathbf J=Nq\\mathbf v_d=(Nq^2\\tau/m)\\mathbf E</span>. For electrons <span class=\"fl-inline\">q^2=e^2</span>. Longer momentum relaxation times permit larger drift.</p>",
+  "other": {
+   "B": "<p>This is the reciprocal of conductivity, the Drude resistivity. Longer relaxation times should increase the current at fixed field.</p>",
+   "C": "<p>The drift response to force requires division by the carrier mass. Another charge factor enters when converting velocity to current.</p>",
+   "D": "<p>In the Drude model a finite density of mobile carriers with positive relaxation time supports a finite direct current under an applied field.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "C",

@@ -101,9 +101,9 @@ Feynman.add('2-32', 'practice', {
    "page": 5,
    "prompt": "<p>For a nonmagnetic isotropic dielectric, what is the index-permittivity relation?</p>",
    "choices": [
-    "<i>ñ=ε<sub>r</sub><sup>2</sup></i>.",
-    "<i>ñ<sup>2</sup>=ε<sub>r</sub></i>.",
-    "<i>ñ=1/ε<sub>r</sub></i> always.",
+    "<span class=\"fl-inline\">\\widetilde n=\\epsilon_r^2</span>",
+    "<span class=\"fl-inline\">\\widetilde n^2=\\epsilon_r</span>",
+    "<span class=\"fl-inline\">\\widetilde n=1/\\epsilon_r</span> always.",
     "They are unrelated."
    ],
    "section": "3"
@@ -113,21 +113,21 @@ Feynman.add('2-32', 'practice', {
    "page": 5,
    "prompt": "<p>In a nonmagnetic Lorentz-cavity model with <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span> and number density <span class=\"fl-inline\">N</span>, which is the Clausius–Mossotti relation expressed in terms of the index?</p>",
    "choices": [
-    "<i>ñ=Nα</i> exactly.",
-    "<i>(ñ<sup>2</sup>-1)/(ñ<sup>2</sup>+2)=Nα/3</i>.",
-    "<i>(ñ-1)/(ñ+1)=3Nα</i>.",
-    "<i>ñ<sup>2</sup>=-Nα</i> always."
+    "<span class=\"fl-inline\">\\widetilde n=N\\alpha</span> exactly.",
+    "<span class=\"fl-inline\">\\dfrac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\dfrac{N\\alpha}{3}</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\widetilde n-1}{\\widetilde n+1}=3N\\alpha</span>",
+    "<span class=\"fl-inline\">\\widetilde n^2=-N\\alpha</span> always."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>For <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>, <span class=\"fl-inline\">k=\\widetilde n\\omega/c</span> and <span class=\"fl-inline\">n</span> the real part of the index, which sign convention describes a passive wave entering <span class=\"fl-inline\">z&gt;0</span>, including the lossless limit?</p>",
+   "prompt": "<p>Use <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span> with <span class=\"fl-inline\">k=\\widetilde n\\omega/c</span> and <span class=\"fl-inline\">\\omega&gt;0</span>. Write <span class=\"fl-inline\">n</span> for the real part of the index and <span class=\"fl-inline\">\\kappa\\ge0</span> for the extinction coefficient. Which convention covers a passive wave entering <span class=\"fl-inline\">z&gt;0</span>, including the lossless limit?</p>",
    "choices": [
-    "<i>ñ=n+iκ</i> with <i>κ≥0</i>.",
-    "<i>ñ=n-iκ</i> with no other change.",
-    "<i>ñ=in</i> only.",
+    "<span class=\"fl-inline\">\\widetilde n=n+i\\kappa</span>",
+    "<span class=\"fl-inline\">\\widetilde n=n-i\\kappa</span>",
+    "<span class=\"fl-inline\">\\widetilde n=in</span> only.",
     "Only a negative real index can decay."
    ],
    "section": "4"
@@ -137,22 +137,22 @@ Feynman.add('2-32', 'practice', {
    "page": 6,
    "prompt": "<p>A traveling wave has index <span class=\"fl-inline\">\\widetilde n=n+i\\kappa</span> under <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>. Which coefficient <span class=\"fl-inline\">\\beta</span> appears in the intensity law <span class=\"fl-inline\">I(z)=I_0e^{-\\beta z}</span>?</p>",
    "choices": [
-    "<i>β=κ c/ω</i>.",
-    "<i>β=κω/(2c)</i>.",
-    "<i>β=2κω/c</i>.",
-    "<i>β=n</i> always."
+    "<span class=\"fl-inline\">\\beta=\\kappa c/\\omega</span>",
+    "<span class=\"fl-inline\">\\beta=\\kappa\\omega/(2c)</span>",
+    "<span class=\"fl-inline\">\\beta=2\\kappa\\omega/c</span>",
+    "<span class=\"fl-inline\">\\beta=n</span> always."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>If <i>ñ=n+iκ</i>, what is the imaginary part of <i>ε<sub>r</sub>=ñ<sup>2</sup></i>?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">\\widetilde n=n+i\\kappa</span> with real <span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">\\kappa</span>, what is the imaginary part of <span class=\"fl-inline\">\\epsilon_r=\\widetilde n^2</span>?</p>",
    "choices": [
-    "<i>n<sup>2</sup>-κ<sup>2</sup></i>.",
-    "<i>n+κ</i>.",
-    "<i>κ<sup>2</sup>-n<sup>2</sup></i>.",
-    "<i>2nκ</i>."
+    "<span class=\"fl-inline\">n^2-\\kappa^2</span>",
+    "<span class=\"fl-inline\">n+\\kappa</span>",
+    "<span class=\"fl-inline\">\\kappa^2-n^2</span>",
+    "<span class=\"fl-inline\">2n\\kappa</span>"
    ],
    "section": "4"
   },
@@ -163,7 +163,7 @@ Feynman.add('2-32', 'practice', {
    "choices": [
     "The refractive indexes directly.",
     "The phase velocities directly.",
-    "<i>Σ<sub>s</sub>N<sub>s</sub>α<sub>s</sub></i>.",
+    "<span class=\"fl-inline\">\\sum_s N_s\\alpha_s</span>",
     "The skin depths directly."
    ],
    "section": "5"
@@ -185,10 +185,10 @@ Feynman.add('2-32', 'practice', {
    "page": 7,
    "prompt": "<p>What is Drude dc conductivity?</p>",
    "choices": [
-    "<i>σ<sub>0</sub>=Ne<sup>2</sup>τ/m</i>.",
-    "<i>σ<sub>0</sub>=m/(Ne<sup>2</sup>τ)</i>.",
-    "<i>σ<sub>0</sub>=Neτ</i>.",
-    "<i>σ<sub>0</sub>=0</i> for every metal."
+    "<span class=\"fl-inline\">\\sigma_0=Ne^2\\tau/m</span>",
+    "<span class=\"fl-inline\">\\sigma_0=m/(Ne^2\\tau)</span>",
+    "<span class=\"fl-inline\">\\sigma_0=Ne\\tau</span>",
+    "<span class=\"fl-inline\">\\sigma_0=0</span> for every metal."
    ],
    "section": "6"
   },
