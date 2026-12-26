@@ -402,42 +402,82 @@ Feynman.add('2-06', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 26,
-  "why": "<p>For the image at distance <span class=\"fl-inline\">R^2/a</span> from the center, a surface point lies <span class=\"fl-inline\">R/a</span> times as far from the image as from the real charge. Write the distances <span class=\"fl-inline\">d'</span> and <span class=\"fl-inline\">d</span> respectively. Zero potential requires <span class=\"fl-inline\">q/d+q'/d'=0</span>, giving <span class=\"fl-inline\">q'=-qR/a</span>. The magnitude approaches <span class=\"fl-inline\">|q|</span> as the source approaches the surface.</p>"
+  "why": "<p>For the image at distance <span class=\"fl-inline\">R^2/a</span> from the center, a surface point lies <span class=\"fl-inline\">R/a</span> times as far from the image as from the real charge. Write the distances <span class=\"fl-inline\">d'</span> and <span class=\"fl-inline\">d</span> respectively. Zero potential requires <span class=\"fl-inline\">q/d+q'/d'=0</span>, giving <span class=\"fl-inline\">q'=-qR/a</span>. The magnitude approaches <span class=\"fl-inline\">|q|</span> as the source approaches the surface.</p>",
+  "other": {
+   "A": "<p>Equal signs reinforce the surface potentials. To maintain zero voltage the image contribution must oppose the source everywhere on the sphere.</p>",
+   "C": "<p>At each surface point the image is <b>nearer</b> than the real charge. Cancellation therefore requires a smaller charge magnitude.</p>",
+   "D": "<p>Equal image and source magnitudes work for a plane with equal distances. The sphere gives a distance ratio <span class=\"fl-inline\">R/a</span>.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The image has opposite sign to make the two surface potentials cancel. Its charge is the negative of the real charge multiplied by the ratio <span class=\"fl-inline\">R/a</span>. Here <span class=\"fl-inline\">a=4R</span>, so <span class=\"fl-inline\">q'=-(8.0\\,\\mathrm{nC})/4=-2.0\\,\\mathrm{nC}</span>.</p>"
+  "why": "<p>The image has opposite sign to make the two surface potentials cancel. Its charge is the negative of the real charge multiplied by the ratio <span class=\"fl-inline\">R/a</span>. Here <span class=\"fl-inline\">a=4R</span>, so <span class=\"fl-inline\">q'=-(8.0\\,\\mathrm{nC})/4=-2.0\\,\\mathrm{nC}</span>.</p>",
+  "other": {
+   "A": "<p>The magnitude is reduced by the right factor of four, but a positive image would raise the voltage of the sphere.</p>",
+   "C": "<p>This uses the plane-image result. The image in the sphere is one quarter as far from each surface point as the real charge.</p>",
+   "D": "<p>This multiplies the charge by <span class=\"fl-inline\">a/R</span>. Since the image lies closer to the boundary, its magnitude must decrease.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 27,
-  "why": "<p>An isolated neutral sphere must stay equipotential with zero total conductor charge. Keep the grounded-sphere image <span class=\"fl-inline\">q'=-qR/a</span> and add <span class=\"fl-inline\">-q'</span> at the center. This changes the surface voltage by the same amount at every point, and the two interior images sum to zero.</p>"
+  "why": "<p>An isolated neutral sphere must stay equipotential with zero total conductor charge. Keep the grounded-sphere image <span class=\"fl-inline\">q'=-qR/a</span> and add <span class=\"fl-inline\">-q'</span> at the center. This changes the surface voltage by the same amount at every point, and the two interior images sum to zero.</p>",
+  "other": {
+   "A": "<p>Even an uncharged sphere polarizes. The real source by itself gives different potentials at the nearest and farthest surface points.</p>",
+   "B": "<p>Moving the external charge would remove the required singularity at its specified location and change the physical problem.</p>",
+   "C": "<p>A grounded sphere can exchange charge to maintain zero potential. An isolated neutral sphere must retain zero total charge.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 28,
-  "why": "<p>The original <span class=\"fl-inline\">-3\\,\\mathrm{nC}</span> image enforces the angular cancellation on the surface. Keeping it and adding <span class=\"fl-inline\">+3\\,\\mathrm{nC}</span> at the center restores neutrality while adding a constant to the surface potential. Removing the off-center image would leave an angle-dependent potential from the real charge.</p>"
+  "why": "<p>The original <span class=\"fl-inline\">-3\\,\\mathrm{nC}</span> image enforces the angular cancellation on the surface. Keeping it and adding <span class=\"fl-inline\">+3\\,\\mathrm{nC}</span> at the center restores neutrality while adding a constant to the surface potential. Removing the off-center image would leave an angle-dependent potential from the real charge.</p>",
+  "other": {
+   "B": "<p>With no images the external point charge would produce a tangential field over much of the metal surface.</p>",
+   "C": "<p>Reversing the off-center image destroys the cancellation of angular variation. It also leaves a nonzero image charge sum.</p>",
+   "D": "<p>The two images would sum to <span class=\"fl-inline\">-6\\,\\mathrm{nC}</span>, implying a net charge on the originally neutral sphere.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 28,
-  "why": "<p>For charges <span class=\"fl-inline\">\\pm Q</span> on large parallel plates, the field magnitude in the gap is <span class=\"fl-inline\">Q/(\\epsilon_0 A)</span>. Multiply by <span class=\"fl-inline\">d</span> to get the voltage and use the definition of capacitance.</p><span class=\"fl-display\">C=\\frac QV=\\frac{Q}{Qd/(\\epsilon_0 A)}=\\frac{\\epsilon_0 A}{d}.</span><p>Increasing the area lets more charge fit at fixed voltage. Increasing the separation reduces the capacitance.</p>"
+  "why": "<p>For charges <span class=\"fl-inline\">\\pm Q</span> on large parallel plates, the field magnitude in the gap is <span class=\"fl-inline\">Q/(\\epsilon_0 A)</span>. Multiply by <span class=\"fl-inline\">d</span> to get the voltage and use the definition of capacitance.</p><span class=\"fl-display\">C=\\frac QV=\\frac{Q}{Qd/(\\epsilon_0 A)}=\\frac{\\epsilon_0 A}{d}.</span><p>Increasing the area lets more charge fit at fixed voltage. Increasing the separation reduces the capacitance.</p>",
+  "other": {
+   "B": "<p>Increasing the area allows more charge at fixed voltage. This expression instead decreases with area and has units of farads per square meter.</p>",
+   "C": "<p><span class=\"fl-inline\">Qd</span> has the dimensions of a dipole moment and varies with the amount of charge placed on the plates.</p>",
+   "D": "<p>Voltage per area has different dimensions from capacitance. Use the ratio of plate charge to voltage difference.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The capacitance is proportional to area and inversely proportional to separation. Replacing <span class=\"fl-inline\">A</span> by <span class=\"fl-inline\">2A</span> multiplies <span class=\"fl-inline\">C</span> by two. Replacing <span class=\"fl-inline\">d</span> by <span class=\"fl-inline\">d/2</span> contributes another factor of two, giving <span class=\"fl-inline\">4C</span>.</p>"
+  "why": "<p>The capacitance is proportional to area and inversely proportional to separation. Replacing <span class=\"fl-inline\">A</span> by <span class=\"fl-inline\">2A</span> multiplies <span class=\"fl-inline\">C</span> by two. Replacing <span class=\"fl-inline\">d</span> by <span class=\"fl-inline\">d/2</span> contributes another factor of two, giving <span class=\"fl-inline\">4C</span>.</p>",
+  "other": {
+   "A": "<p>This reverses both changes. A larger area and a smaller gap each increase the amount of charge stored at the same voltage.</p>",
+   "B": "<p>The factors would cancel if both area and gap doubled. Halving the denominator doubles the ratio again.</p>",
+   "C": "<p>This accounts for one change alone. The increased area supplies one factor of two and the smaller spacing supplies another.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Charging from zero, an intermediate charge <span class=\"fl-inline\">q</span> requires voltage <span class=\"fl-inline\">q/C</span>. The work of adding <span class=\"fl-inline\">dq</span> is <span class=\"fl-inline\">(q/C)\\,dq</span>. Integrate over the full charge range.</p><span class=\"fl-display\">U=\\int_0^Q\\frac{q}{C}\\,dq=\\frac{Q^2}{2C}=\\frac12CV^2.</span><p>Using the final voltage for every charge increment would double the work.</p>"
+  "why": "<p>Charging from zero, an intermediate charge <span class=\"fl-inline\">q</span> requires voltage <span class=\"fl-inline\">q/C</span>. The work of adding <span class=\"fl-inline\">dq</span> is <span class=\"fl-inline\">(q/C)\\,dq</span>. Integrate over the full charge range.</p><span class=\"fl-display\">U=\\int_0^Q\\frac{q}{C}\\,dq=\\frac{Q^2}{2C}=\\frac12CV^2.</span><p>Using the final voltage for every charge increment would double the work.</p>",
+  "other": {
+   "B": "<p>This assigns every charge element the final voltage. The charging voltage rises linearly from zero, so its mean is half as large.</p>",
+   "C": "<p>The stored energy vanishes at zero voltage. An inverse square would instead diverge there.</p>",
+   "D": "<p>Charge divided by voltage is the capacitance itself. The energy is the area under the voltage versus charge curve.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 30,
-  "why": "<p>The mean assembly voltage is half the final voltage for a capacitor with fixed <span class=\"fl-inline\">C</span>. With <span class=\"fl-inline\">Q=CV=12\\,\\mu\\mathrm C</span>, the stored energy is <span class=\"fl-inline\">Q(3.0\\,\\mathrm V)/2=18\\,\\mu\\mathrm J</span>. Multiplying <span class=\"fl-inline\">Q</span> by the full voltage would give <span class=\"fl-inline\">36\\,\\mu\\mathrm J</span>.</p>"
+  "why": "<p>The mean assembly voltage is half the final voltage for a capacitor with fixed <span class=\"fl-inline\">C</span>. With <span class=\"fl-inline\">Q=CV=12\\,\\mu\\mathrm C</span>, the stored energy is <span class=\"fl-inline\">Q(3.0\\,\\mathrm V)/2=18\\,\\mu\\mathrm J</span>. Multiplying <span class=\"fl-inline\">Q</span> by the full voltage would give <span class=\"fl-inline\">36\\,\\mu\\mathrm J</span>.</p>",
+  "other": {
+   "A": "<p>This gives the work of moving all the charge through <span class=\"fl-inline\">3.0\\,\\mathrm V</span>. Early charge elements enter at lower voltages.</p>",
+   "C": "<p>The product <span class=\"fl-inline\">CV</span> is <span class=\"fl-inline\">12\\,\\mu\\mathrm C</span>, a charge. Multiply by the mean charging voltage to get energy.</p>",
+   "D": "<p>Half of <span class=\"fl-inline\">CV</span> still has units of charge. A second factor of voltage is needed to obtain joules.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "A",
