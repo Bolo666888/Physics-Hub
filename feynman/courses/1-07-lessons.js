@@ -25,7 +25,7 @@ Feynman.add('1-07', 'lessons', [
     "body": "<p>Why could a nearly circular model appear successful for a long time?</p>",
     "heading": "Concept check",
     "kind": "check",
-    "answer": "<p>An ellipse with small eccentricity <span class=\"fl-inline\">e</span> ranges from <span class=\"fl-inline\">a(1-e)</span> to <span class=\"fl-inline\">a(1+e)</span> in distance from a focus. At <span class=\"fl-inline\">e=0.01</span> those extremes differ from <span class=\"fl-inline\">a</span> by only one percent. If observational errors are comparable to the signal, the small systematic departures from a circular model are easy to miss.</p>"
+    "answer": "<p>An ellipse of semimajor axis <span class=\"fl-inline\">a</span> and eccentricity <span class=\"fl-inline\">e</span> has extreme distances <span class=\"fl-inline\">a(1-e)</span> and <span class=\"fl-inline\">a(1+e)</span> from a focus. Relative to a circle of radius <span class=\"fl-inline\">a</span>, the largest fractional departure is</p><span class=\"fl-display\">\\frac{\\max|r-a|}{a}=\\frac{ae}{a}=e.</span><p>At <span class=\"fl-inline\">e=0.01</span> the departure is at most one percent in radius. Comparable measurement errors or observations covering only a small part of an orbit can hide a systematic departure for a long time.</p>"
    }
   ]
  },
@@ -168,7 +168,7 @@ Feynman.add('1-07', 'lessons', [
     "body": "<p>If Earth's mass doubled without changing its radius, what happens to surface <i>g</i>?</p>",
     "heading": "Self-check 1",
     "kind": "check",
-    "answer": "<p>It doubles.</p><p>At fixed surface radius <span class=\"fl-inline\">R</span>, the factor <span class=\"fl-inline\">G/R^2</span> stays fixed in <span class=\"fl-inline\">g=GM/R^2</span>. Doubling <span class=\"fl-inline\">M</span> doubles the force per kilogram. A change in the radius would also enter through the square in the denominator.</p>"
+    "answer": "<p>The surface value follows by dividing the gravitational force by the test mass. For the same radius and twice the mass,</p><span class=\"fl-display\">\\frac{g'}{g}=\\frac{G(2M)/R^2}{GM/R^2}=2.</span><p>The acceleration doubles. If the radius also doubled, its square in the denominator would instead make the new acceleration half the original.</p>"
    },
    {
     "body": "<p>If a circular orbital radius becomes four times larger around the same mass, what happens to speed?</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-07', 'lessons', [
     "heading": "Self-check · Change the particle mass",
     "kind": "check",
     "body": "<p>Replace each electron by a hypothetical particle with the same charge and ten times the mass. What happens to <span class=\"fl-inline\">F_e/F_g</span> at a fixed separation? Could you restore the old ratio by changing the separation?</p>",
-    "answer": "<p>The electric numerator is unchanged. Gravity contains the product of both masses and grows by <span class=\"fl-inline\">10^2=100</span>. Thus the new force ratio is about <span class=\"fl-inline\">4.17\\times10^{40}</span>. Both magnitudes retain the factor <span class=\"fl-inline\">1/r^2</span>, so adjusting <span class=\"fl-inline\">r</span> cannot restore the original ratio.</p>"
+    "answer": "<p>The electrostatic force stays fixed. The gravitational force contains both masses, so it grows by <span class=\"fl-inline\">10^2</span>. Dividing the two inverse-square laws gives</p><span class=\"fl-display\">\\frac{F_e'}{F_g'}=\\frac{k_e e^2}{G(10m_e)^2}=\\frac1{100}\\frac{F_e}{F_g}\\approx4.17\\times10^{40}.</span><p>The common <span class=\"fl-inline\">1/r^2</span> cancels. Changing the separation cannot restore the original ratio.</p>"
    }
   ]
  },
@@ -411,7 +411,7 @@ Feynman.add('1-07', 'lessons', [
     "body": "<p>Is Newtonian gravity useless after Einstein?</p>",
     "heading": "Self-check 2",
     "kind": "check",
-    "answer": "<p>No. It is the leading weak-field, slow-motion approximation.</p><p>Two small ratios help you decide when to use it. The orbital speed must be small compared with <span class=\"fl-inline\">c</span>, and <span class=\"fl-inline\">GM/(rc^2)</span> must be small compared with one. Near Earth both conditions hold for ordinary satellites. A precise clock comparison can still resolve a tiny correction after many orbits.</p>"
+    "answer": "<p>Newtonian gravity gives the leading approximation in weak fields and at low speeds. For a circular orbit the Newtonian relation <span class=\"fl-inline\">v^2=GM/r</span> connects the two small parameters,</p><span class=\"fl-display\">\\frac{GM}{rc^2}=\\left(\\frac vc\\right)^2.</span><p>At <span class=\"fl-inline\">v=7.5\\,\\mathrm{km/s}</span> the speed ratio is about <span class=\"fl-inline\">2.5\\times10^{-5}</span>, giving a field parameter near <span class=\"fl-inline\">6.3\\times10^{-10}</span>. The approximation can be excellent for orbital motion while a precise clock comparison remains sensitive to small corrections.</p>"
    },
    {
     "body": "<p>Has quantum gravity been experimentally completed?</p>",
