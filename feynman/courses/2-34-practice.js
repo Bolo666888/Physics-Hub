@@ -5,9 +5,9 @@ Feynman.add('2-34', 'practice', {
    "page": 4,
    "prompt": "<p>In the weak linear regime, which sign of magnetic susceptibility describes a diamagnet?</p>",
    "choices": [
-    "<i>χ<sub>m</sub>&gt;0</i>.",
-    "<i>χ<sub>m</sub>=1</i> for every diamagnet.",
-    "<i>χ<sub>m</sub>&lt;0</i>.",
+    "<span class=\"fl-inline\">\\chi_m&gt;0</span>",
+    "<span class=\"fl-inline\">\\chi_m=1</span> for every diamagnet.",
+    "<span class=\"fl-inline\">\\chi_m&lt;0</span>",
     "The sign is undefined because a diamagnet has no magnetic response."
    ],
    "section": "1"
@@ -17,10 +17,10 @@ Feynman.add('2-34', 'practice', {
    "page": 4,
    "prompt": "<p>A small, weakly and linearly magnetizable isotropic sample has no permanent moment. Which spatial quantity controls its leading translational force in an imposed static magnetic field?</p>",
    "choices": [
-    "The sign of <i>B</i> alone.",
-    "A uniform value of <i>B</i> with no gradient.",
-    "The spatial gradient ∇ <i>B<sup>2</sup></i>.",
-    "The time derivative <i>dB/dt</i> even after equilibrium is reached."
+    "The sign of one component of <span class=\"fl-inline\">\\mathbf B</span> alone.",
+    "A uniform value of <span class=\"fl-inline\">\\mathbf B</span> with no gradient.",
+    "The spatial gradient <span class=\"fl-inline\">\\nabla |\\mathbf B|^2</span>.",
+    "The time derivative <span class=\"fl-inline\">\\partial_t\\mathbf B</span> even after equilibrium is reached."
    ],
    "section": "1"
   },
@@ -32,7 +32,7 @@ Feynman.add('2-34', 'practice', {
     "A uniform field is necessarily zero.",
     "Its magnetic energy has no spatial gradient.",
     "All magnetic moments vanish in a uniform field.",
-    "The sample's mass becomes infinite."
+    "Its magnetic torque must vanish for every orientation and every moment."
    ],
    "section": "1"
   },
@@ -51,7 +51,7 @@ Feynman.add('2-34', 'practice', {
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>How are an electron's orbital magnetic moment and orbital angular momentum oriented?</p>",
+   "prompt": "<p>How are an electron's orbital magnetic moment and its nonzero orbital angular momentum related in the nonrelativistic orbital model?</p>",
    "choices": [
     "They are always parallel.",
     "They are always perpendicular.",
@@ -99,19 +99,19 @@ Feynman.add('2-34', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>If <b><i>μ</i></b> <i>=γ</i> <b><i>J</i></b>, what is the magnitude of the ideal precession frequency?</p>",
+   "prompt": "<p>A tilted isolated magnetic moment <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span> is in a static uniform field of magnitude <span class=\"fl-inline\">B</span>. What is its ideal precession angular speed?</p>",
    "choices": [
-    "<i>ω<sub>p</sub>=|γ|B</i>.",
-    "<i>ω<sub>p</sub>=γ/B</i>.",
-    "<i>ω<sub>p</sub>=B<sup>2</sup>/|γ|</i>.",
-    "<i>ω<sub>p</sub></i> is independent of field."
+    "<span class=\"fl-inline\">\\omega_p=\\lvert\\gamma\\rvert B</span>",
+    "<span class=\"fl-inline\">\\omega_p=\\gamma/B</span>",
+    "<span class=\"fl-inline\">\\omega_p=B^2/\\lvert\\gamma\\rvert</span>",
+    "<span class=\"fl-inline\">\\omega_p</span> is independent of field."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>Why does magnetic torque alone not align an isolated atomic gyroscope with a static field?</p>",
+   "prompt": "<p>Why does magnetic torque alone fail to align an isolated, tilted atomic gyroscope with <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span> in a static field?</p>",
    "choices": [
     "The torque is perpendicular to <b><i>J</i></b>, so it turns the direction without dissipating energy.",
     "The torque is always zero.",

@@ -2,17 +2,32 @@ Feynman.add('2-34', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>In the linear isotropic regime <span class=\"fl-inline\">\\mathbf M=\\chi_m\\mathbf H</span>. A diamagnetic response opposes the applied field, so the projection of <span class=\"fl-inline\">\\mathbf M</span> along <span class=\"fl-inline\">\\mathbf H</span> is negative. This requires <span class=\"fl-inline\">\\chi_m&lt;0</span>.</p>"
+  "why": "<p>In the linear isotropic regime <span class=\"fl-inline\">\\mathbf M=\\chi_m\\mathbf H</span>. A diamagnetic response opposes the applied field, so the projection of <span class=\"fl-inline\">\\mathbf M</span> along <span class=\"fl-inline\">\\mathbf H</span> is negative. This requires <span class=\"fl-inline\">\\chi_m&lt;0</span>.</p>",
+  "other": {
+   "A": "<p>A positive susceptibility gives a magnetization component along the applied field, as in a weak paramagnet.</p>",
+   "B": "<p>A value of one would imply a magnetization equal to the magnetic field strength in SI. That response is positive and large for this regime.</p>",
+   "D": "<p>A diamagnet acquires a moment when the field is applied. The direction of that induced moment determines a measurable sign.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The induced moment grows with field, <span class=\"fl-inline\">\\boldsymbol\\mu\\simeq\\chi_m V\\mathbf B/\\mu_0</span>. Integrating the response from zero field supplies the factor <span class=\"fl-inline\">1/2</span> in the potential. For a small isotropic sample in vacuum,</p><span class=\"fl-display\">\\mathbf F\\simeq\\frac{\\chi_m V}{2\\mu_0}\\nabla B^2.</span>"
+  "why": "<p>The induced moment grows with field, <span class=\"fl-inline\">\\boldsymbol\\mu\\simeq\\chi_m V\\mathbf B/\\mu_0</span>. Integrating the response from zero field supplies the factor <span class=\"fl-inline\">1/2</span> in the potential. For a small isotropic sample in vacuum,</p><span class=\"fl-display\">\\mathbf F\\simeq\\frac{\\chi_m V}{2\\mu_0}\\nabla B^2.</span>",
+  "other": {
+   "A": "<p>Reversing the entire field also reverses the induced moment. The leading energy and force are therefore unchanged.</p>",
+   "B": "<p>A uniform field can induce magnetization throughout the sample. Its strength is the same after any small translation and gives no net pull.</p>",
+   "D": "<p>The setup is static. A force toward stronger or weaker field can persist without a time derivative.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>A translation through a uniform field places the sample in the same magnetic environment. For a fixed orientation its interaction energy therefore stays constant with position. The gradient giving the net translational force is zero.</p>"
+  "why": "<p>A translation through a uniform field places the sample in the same magnetic environment. For a fixed orientation its interaction energy therefore stays constant with position. The gradient giving the net translational force is zero.</p>",
+  "other": {
+   "A": "<p>The field can have any fixed nonzero strength. Uniformity concerns how it varies between positions.</p>",
+   "C": "<p>A finite moment can give a torque in a uniform field. Rotation and translation probe different changes of the interaction energy.</p>",
+   "D": "<p>A finite field can exert a torque on a tilted permanent moment. The vanishing net force follows from the lack of spatial variation.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "C",
@@ -27,7 +42,12 @@ Feynman.add('2-34', 'answers', {
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>For an electron <span class=\"fl-inline\">q=-e</span> with <span class=\"fl-inline\">e&gt;0</span>. In <span class=\"fl-inline\">\\boldsymbol\\mu_L=(q/2m_e)\\mathbf L</span>, the negative coefficient makes the magnetic moment antiparallel to the electron's orbital angular momentum. Conventional current follows the opposite sense to the electron motion.</p>"
+  "why": "<p>For an electron <span class=\"fl-inline\">q=-e</span> with <span class=\"fl-inline\">e&gt;0</span>. In <span class=\"fl-inline\">\\boldsymbol\\mu_L=(q/2m_e)\\mathbf L</span>, the negative coefficient makes the magnetic moment antiparallel to the electron's orbital angular momentum. Conventional current follows the opposite sense to the electron motion.</p>",
+  "other": {
+   "A": "<p>A positive orbiting charge would give parallel vectors. The electron's charge changes the sign of the moment for a given angular momentum.</p>",
+   "B": "<p>Both vectors lie along the orbit normal in the loop picture. The sign of the charge determines which sense along that line.</p>",
+   "D": "<p>The orbital moment operator is proportional to the orbital angular momentum operator. Their components are linked by the same negative coefficient.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
@@ -42,7 +62,12 @@ Feynman.add('2-34', 'answers', {
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The spin moment satisfies <span class=\"fl-inline\">\\boldsymbol\\mu_s=-g_s\\mu_B\\mathbf S/\\hbar</span> for the electron. The factor near two fixes the magnetic coupling per unit of intrinsic angular momentum. It does not specify the mechanical rotation rate of a charged sphere.</p>"
+  "why": "<p>The spin moment satisfies <span class=\"fl-inline\">\\boldsymbol\\mu_s=-g_s\\mu_B\\mathbf S/\\hbar</span> for the electron. The factor near two fixes the magnetic coupling per unit of intrinsic angular momentum. It does not specify the mechanical rotation rate of a charged sphere.</p>",
+  "other": {
+   "B": "<p>The coefficient is measured by comparing a magnetic splitting with an angular momentum. It does not prescribe a mechanical period or radius.</p>",
+   "C": "<p>Spin supplies intrinsic angular momentum. The coupling coefficient tells how much magnetic moment corresponds to it.</p>",
+   "D": "<p>Reversing the spin projection reverses the spin magnetic moment. The coupling near two scales that dependence.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "C",
@@ -57,12 +82,22 @@ Feynman.add('2-34', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Insert <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span> to get <span class=\"fl-inline\">\\dot{\\mathbf J}=\\gamma\\mathbf J\\times\\mathbf B=(-\\gamma\\mathbf B)\\times\\mathbf J</span>. The precession vector is <span class=\"fl-inline\">-\\gamma\\mathbf B</span>. Its angular speed is <span class=\"fl-inline\">|\\gamma|B</span> for a tilted moment.</p>"
+  "why": "<p>Insert <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span> to get <span class=\"fl-inline\">\\dot{\\mathbf J}=\\gamma\\mathbf J\\times\\mathbf B=(-\\gamma\\mathbf B)\\times\\mathbf J</span>. The precession vector is <span class=\"fl-inline\">-\\gamma\\mathbf B</span>. Its angular speed is <span class=\"fl-inline\">|\\gamma|B</span> for a tilted moment.</p>",
+  "other": {
+   "B": "<p>This predicts slower motion in a stronger field. The magnetic torque grows with field at fixed tilt, so the turning rate grows too.</p>",
+   "C": "<p>The gyromagnetic ratio has units of angular speed per field. Dividing the squared field by it cannot give a frequency.</p>",
+   "D": "<p>With the field removed there is no magnetic torque. The field-induced precession rate must then vanish.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The magnetic torque is perpendicular to both <span class=\"fl-inline\">\\mathbf J</span> and <span class=\"fl-inline\">\\mathbf B</span> when <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span>. Consequently <span class=\"fl-inline\">dJ^2/dt=0</span> and <span class=\"fl-inline\">d(\\mathbf J\\cdot\\mathbf B)/dt=0</span> for static field. The tip traces a cone with constant tilt.</p>"
+  "why": "<p>The magnetic torque is perpendicular to both <span class=\"fl-inline\">\\mathbf J</span> and <span class=\"fl-inline\">\\mathbf B</span> when <span class=\"fl-inline\">\\boldsymbol\\mu=\\gamma\\mathbf J</span>. Consequently <span class=\"fl-inline\">dJ^2/dt=0</span> and <span class=\"fl-inline\">d(\\mathbf J\\cdot\\mathbf B)/dt=0</span> for static field. The tip traces a cone with constant tilt.</p>",
+  "other": {
+   "B": "<p>A nonzero tilted moment has torque magnitude <span class=\"fl-inline\">\\mu B\\sin\\theta</span>. The torque vanishes only at special orientations for a nonzero field.</p>",
+   "C": "<p>Coupling to an environment can change the magnetic energy and the angle. The question isolates the conservative torque.</p>",
+   "D": "<p>The interaction produces a steady azimuthal change. The fixed tilt follows from the direction of that change.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
@@ -77,7 +112,12 @@ Feynman.add('2-34', 'answers', {
  "MCQ-12": {
   "answer": "A",
   "page": 9,
-  "why": "<p>During a slow ramp of the applied field the induced azimuthal force changes the mechanical orbital angular momentum. Converting that change into a moment gives <span class=\"fl-inline\">\\Delta\\mu_z=-q^2r_\\perp^2 B/(4m)</span> in the elementary fixed-radius estimate. The minus sign is the diamagnetic response.</p>"
+  "why": "<p>During a slow ramp of the applied field the induced azimuthal force changes the mechanical orbital angular momentum. Converting that change into a moment gives <span class=\"fl-inline\">\\Delta\\mu_z=-q^2r_\\perp^2 B/(4m)</span> in the elementary fixed-radius estimate. The minus sign is the diamagnetic response.</p>",
+  "other": {
+   "B": "<p>The induced circulation opposes the increase in flux during a slow ramp. The product of two charge factors does not reverse this opposing sign.</p>",
+   "C": "<p>Azimuthal charge motion forms a current loop whose moment lies along its axis. The induced axial component opposes the applied field.</p>",
+   "D": "<p>Reversing the sense of the initial orbit leaves the field-induced correction proportional to the same squared transverse radius.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
@@ -102,7 +142,12 @@ Feynman.add('2-34', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 11,
-  "why": "<p>A single rotating frame can cancel the velocity-dependent magnetic force for all particles only if they share <span class=\"fl-inline\">q/m</span> and experience the same field. The weak-field assumption lets us discard quadratic terms. Rotationally invariant binding forces keep their form in the rotating description.</p>"
+  "why": "<p>A single rotating frame can cancel the velocity-dependent magnetic force for all particles only if they share <span class=\"fl-inline\">q/m</span> and experience the same field. The weak-field assumption lets us discard quadratic terms. Rotationally invariant binding forces keep their form in the rotating description.</p>",
+  "other": {
+   "A": "<p>The elementary frame argument cancels the terms linear in the applied field. Terms quadratic in field remain at larger strength.</p>",
+   "B": "<p>The theorem concerns orbital motion and the velocity-dependent Lorentz force. Intrinsic spin has its own gyromagnetic coupling.</p>",
+   "D": "<p>Unequal charge-to-mass ratios would require different frame angular velocities for the particles. There is only one common rotating frame.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "C",
