@@ -63,12 +63,12 @@ Feynman.add('1-48', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Two coherent amplitudes are <i>5A</i> and <i>2A</i>. Their minimum resultant amplitude is</p>",
+   "prompt": "<p>Two same-frequency coherent contributions have magnitudes <span class=\"fl-inline\">5A</span> and <span class=\"fl-inline\">2A</span>, with <span class=\"fl-inline\">A&gt;0</span>. What is the minimum magnitude of their sum as their phase difference varies?</p>",
    "choices": [
-    "zero",
-    "<i>7A</i>",
-    "<i>3A</i>",
-    "<i>21A<sup>2</sup></i>"
+    "Zero",
+    "<span class=\"fl-inline\">7A</span>",
+    "<span class=\"fl-inline\">3A</span>",
+    "<span class=\"fl-inline\">\\sqrt{29}\\,A</span>"
    ],
    "section": "1"
   },
@@ -99,12 +99,12 @@ Feynman.add('1-48', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>A slow detector averages over many complete beat periods. Its mean ideal intensity approaches</p>",
+   "prompt": "<p>Two sinusoids of distinct nearby frequencies have individual intensities <span class=\"fl-inline\">I_1</span> and <span class=\"fl-inline\">I_2</span>. A detector averages over many complete beat periods. What mean intensity does it measure?</p>",
    "choices": [
-    "<i>I<sub>1</sub>+I<sub>2</sub></i>",
-    "zero",
-    "<i>(√(I<sub>1</sub>)+√(I<sub>2</sub>))<sup>2</sup></i>",
-    "<i>|I<sub>1</sub>-I<sub>2</sub>|</i>"
+    "<span class=\"fl-inline\">I_1+I_2</span>",
+    "Zero",
+    "<span class=\"fl-inline\">(\\sqrt{I_1}+\\sqrt{I_2})^2</span>",
+    "<span class=\"fl-inline\">|I_1-I_2|</span>"
    ],
    "section": "1"
   },
@@ -171,19 +171,19 @@ Feynman.add('1-48', 'practice', {
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>For ideal envelope detection, overmodulation begins when</p>",
+   "prompt": "<p>For a carrier multiplied by <span class=\"fl-inline\">1+m\\cos\\omega_m t</span> with <span class=\"fl-inline\">m\\ge0</span>, when does overmodulation start to distort the signal recovered by an ideal envelope detector?</p>",
    "choices": [
-    "<i>m=0</i>",
-    "<i>0&lt;m&lt;1</i>",
-    "<i>m&gt;1</i>",
-    "<i>ω<sub>m</sub>=ω<sub>c</sub>/2</i>"
+    "<span class=\"fl-inline\">m=0</span>",
+    "<span class=\"fl-inline\">0&lt;m&lt;1</span>",
+    "<span class=\"fl-inline\">m&gt;1</span>",
+    "<span class=\"fl-inline\">\\omega_m=\\omega_c/2</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A <i>2.0 MHz</i> carrier modulated by a <i>5.0 kHz</i> tone has sidebands at</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">2.000\\,\\mathrm{MHz}</span> carrier is amplitude-modulated by one <span class=\"fl-inline\">5.0\\,\\mathrm{kHz}</span> tone. At which frequencies are the two sidebands?</p>",
    "choices": [
     "<i>1.000 MHz</i> and <i>4.000 MHz</i>",
     "<i>5.0 kHz</i> only",
@@ -495,7 +495,7 @@ Feynman.add('1-48', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A message contains tones at <i>1</i> and <i>3 kHz</i> and modulates a <i>100 kHz</i> carrier. Ideal sidebands occur at</p>",
+   "prompt": "<p>A message with tones at <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">3\\,\\mathrm{kHz}</span> amplitude-modulates a <span class=\"fl-inline\">100\\,\\mathrm{kHz}</span> carrier. Where do the ideal first-order sidebands occur?</p>",
    "choices": [
     "<i>1,3,100 kHz</i> only",
     "<i>96,98,102,104 kHz</i>",

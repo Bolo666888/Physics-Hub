@@ -54,9 +54,9 @@ Feynman.add('1-48', 'answers', {
   "page": 4,
   "why": "<p>Represent the inputs by vectors of lengths <span class=\"fl-inline\">5A</span> and <span class=\"fl-inline\">2A</span>. Their sum is shortest when they point in opposite directions,</p><span class=\"fl-display\">R_{\\min}=|5A-2A|=3A.</span><p>At alignment their sum reaches <span class=\"fl-inline\">7A</span>. The unequal lengths prevent complete cancellation at any angle.</p>",
   "other": {
-   "A": "<p>Complete cancellation requires equal amplitudes.</p>",
-   "B": "<p>That is the aligned maximum.</p>",
-   "D": "<p>This neither has amplitude units nor represents the minimum.</p>"
+   "A": "<p>Even directly opposing the two contributions leaves the excess <span class=\"fl-inline\">5A-2A</span>. Only equal magnitudes could give a null.</p>",
+   "B": "<p>Adding the two lengths describes a phase difference of zero. To minimize the sum, the arrows must point in opposite directions.</p>",
+   "D": "<p>The square root of <span class=\"fl-inline\">25A^2+4A^2</span> applies to a quarter-cycle phase difference. Antiparallel amplitudes give a smaller resultant.</p>"
   }
  },
  "MCQ-07": {
@@ -84,9 +84,9 @@ Feynman.add('1-48', 'answers', {
   "page": 5,
   "why": "<p>The slowly varying interference term is proportional to <span class=\"fl-inline\">\\cos(\\Delta\\omega t+\\phi_0)</span>. For two distinct frequencies, a full beat period is <span class=\"fl-inline\">T_b=2\\pi/|\\Delta\\omega|</span>, so</p><span class=\"fl-display\">\\int_0^{T_b}\\cos(\\Delta\\omega t+\\phi_0)\\,dt=0.</span><p>Averaging over complete periods leaves the two positive contributions <span class=\"fl-inline\">I_1+I_2</span>, regardless of the starting phase.</p>",
   "other": {
-   "B": "<p>Positive self-intensity terms remain.</p>",
+   "B": "<p>Destructive phases alternate with constructive phases. Only the interference term averages to zero, leaving both positive single-wave intensities.</p>",
    "C": "<p>That is the instantaneous aligned maximum.</p>",
-   "D": "<p>That is not the time average of coherent beating.</p>"
+   "D": "<p>The difference of the two intensities would cancel equal sources completely. Equal beating sources still produce positive intensity during most of the cycle.</p>"
   }
  },
  "MCQ-10": {
@@ -144,8 +144,8 @@ Feynman.add('1-48', 'answers', {
   "page": 6,
   "why": "<p>At a message trough the carrier multiplier reaches <span class=\"fl-inline\">1-m</span>. With <span class=\"fl-inline\">m=1</span> it only touches zero. When <span class=\"fl-inline\">m&gt;1</span> the multiplier becomes negative over a finite interval, shifting the carrier phase by <span class=\"fl-inline\">\\pi</span>. A simple envelope detector follows the absolute value and folds that interval upward.</p>",
   "other": {
-   "A": "<p>That is an unmodulated carrier.</p>",
-   "B": "<p>The envelope remains positive in this range.</p>",
+   "A": "<p>At zero modulation depth the multiplier stays at one. A flat envelope cannot cross through zero.</p>",
+   "B": "<p>In this interval the minimum multiplier <span class=\"fl-inline\">1-m</span> remains positive, so taking its absolute value does not fold the waveform.</p>",
    "D": "<p>Overmodulation is an amplitude-depth condition, not this frequency ratio.</p>"
   }
  },
@@ -156,7 +156,7 @@ Feynman.add('1-48', 'answers', {
   "other": {
    "A": "<p>These are simple fractions and multiples, not modulation offsets.</p>",
    "B": "<p>The baseband tone is translated around the carrier.</p>",
-   "C": "<p>That omits both information-bearing sidebands.</p>"
+   "C": "<p>The center line represents the carrier. Multiplication by the tone also produces two shifted lines, one <span class=\"fl-inline\">5\\,\\mathrm{kHz}</span> above and one below it.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('1-48', 'answers', {
   "page": 7,
   "why": "<p>Write <span class=\"fl-inline\">\\omega_\\pm=\\omega_c\\pm\\omega_m</span>. The varying part of the amplitude-modulated signal is</p><span class=\"fl-display\">mA_c\\cos(\\omega_mt)\\cos(\\omega_ct)</span><span class=\"fl-display\">=\\frac{mA_c}{2}[\\cos(\\omega_+t)+\\cos(\\omega_-t)].</span><p>Both sidebands therefore have amplitude <span class=\"fl-inline\">mA_c/2</span>. Dividing by the carrier amplitude <span class=\"fl-inline\">A_c</span> gives <span class=\"fl-inline\">m/2</span> per sideband.</p>",
   "other": {
-   "A": "<p>This omits the product-to-sum factor.</p>",
-   "B": "<p>That resembles a combined power ratio, not amplitude ratio.</p>",
-   "D": "<p>The identity does not double each sideband.</p>"
+   "A": "<p>Substituting <span class=\"fl-inline\">m=1</span> into the product-to-sum identity gives two sidebands each half as large as the carrier. This choice would give each the full carrier amplitude.</p>",
+   "B": "<p>For equal load impedance, each sideband power relative to carrier power is <span class=\"fl-inline\">(m/2)^2</span>. Adding both powers gives <span class=\"fl-inline\">m^2/2</span>, a different quantity from the requested amplitude ratio.</p>",
+   "D": "<p>At <span class=\"fl-inline\">t=0</span> the two cosine sidebands of a zero-phase modulation must add to <span class=\"fl-inline\">mA_c</span>. Giving each a coefficient <span class=\"fl-inline\">2mA_c</span> would make their sum four times too large.</p>"
   }
  },
  "MCQ-18": {
@@ -395,8 +395,8 @@ Feynman.add('1-48', 'answers', {
   "why": "<p>Write the time of the <span class=\"fl-inline\">n</span>th maximum as <span class=\"fl-inline\">t_n=t_1+(n-1)T_b</span>. Subtract the first time from the tenth,</p><span class=\"fl-display\">t_{10}-t_1=9T_b.</span><p>If those ten maxima span <span class=\"fl-inline\">3\\,\\mathrm s</span>, the measured beat rate is <span class=\"fl-inline\">9/3=3\\,\\mathrm{Hz}</span>.</p>",
   "other": {
    "A": "<p>This common endpoint error counts maxima rather than gaps.</p>",
-   "C": "<p>No extra intervals are created.</p>",
-   "D": "<p>There is no factor-of-two reduction here.</p>"
+   "C": "<p>Label the maxima <span class=\"fl-inline\">1</span> through <span class=\"fl-inline\">10</span>. Starting at the first leaves one interval to the second and only eight more to the tenth.</p>",
+   "D": "<p>Count each pair of consecutive maxima once. The minima between them mark phase opposition and do not combine adjacent beat intervals into pairs.</p>"
   }
  },
  "MCQ-41": {
@@ -415,8 +415,8 @@ Feynman.add('1-48', 'answers', {
   "why": "<p>Shift each tone above and below <span class=\"fl-inline\">100\\,\\mathrm{kHz}</span>. The first produces <span class=\"fl-inline\">100\\pm1</span>, giving <span class=\"fl-inline\">99</span> and <span class=\"fl-inline\">101</span> kilohertz. The second produces <span class=\"fl-inline\">100\\pm3</span>, giving <span class=\"fl-inline\">97</span> and <span class=\"fl-inline\">103</span> kilohertz. Each pair is centered on the same carrier. A transmitted carrier adds a center line separate from these four sidebands.</p>",
   "other": {
    "A": "<p>The message tones are translated in the modulated radio spectrum.</p>",
-   "B": "<p>These offsets do not match the message frequencies.</p>",
-   "C": "<p>This omits every modulation product.</p>"
+   "B": "<p>These lines are offset by <span class=\"fl-inline\">2</span> and <span class=\"fl-inline\">4\\,\\mathrm{kHz}</span>. Linear amplitude modulation uses each input tone directly, without adding or subtracting the two tones first.</p>",
+   "C": "<p>A carrier alone has constant amplitude. The variation due to the two message tones generates an upper and a lower sideband for each.</p>"
   }
  },
  "MCQ-43": {
