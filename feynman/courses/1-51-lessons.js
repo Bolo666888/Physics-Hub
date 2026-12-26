@@ -171,8 +171,8 @@ Feynman.add('1-51', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Use <i>v<sub>P</sub>=8.0 km/s</i>, <i>v<sub>S</sub>=4.5 km/s</i>, and <i>Δ t=70 s</i> to estimate path length.</p><p><b>Calculation.</b></p><span class=\"fl-display\">D=\\frac{70}{1/4.5-1/8.0}\\ \\mathrm{km}=720\\ \\mathrm{km}</span><p><b>Check.</b> At <i>720 km</i>, the P time is <i>90 s</i> and the S time is <i>160 s</i>, differing by <i>70 s</i>.</p>",
-    "heading": "Worked Example 8 - P-S arrival difference",
+    "body": "<p><b>Problem.</b> Compressional and shear signals travel at <span class=\"fl-inline\">v_P=8.0\\ \\mathrm{km/s}</span> and <span class=\"fl-inline\">v_S=4.5\\ \\mathrm{km/s}</span> in a uniform medium. The shear signal arrives <span class=\"fl-inline\">70\\ \\mathrm s</span> later. Estimate the path length if both signals followed the same route.</p><p><b>Solution.</b> Let the unknown start time be <span class=\"fl-inline\">t_0</span>. The arrivals satisfy <span class=\"fl-inline\">t_P=t_0+D/v_P</span> and <span class=\"fl-inline\">t_S=t_0+D/v_S</span>. Subtract the earlier reading from the later one. The start time cancels.</p><span class=\"fl-display\">t_S-t_P=D\\left(\\frac1{v_S}-\\frac1{v_P}\\right).</span><p>Divide by the difference in travel time per kilometer.</p><span class=\"fl-display\">D=\\frac{70}{1/4.5-1/8.0}\\ \\mathrm{km}=720\\ \\mathrm{km}</span><p>At <span class=\"fl-inline\">720\\ \\mathrm{km}</span> the P travel time is <span class=\"fl-inline\">90\\ \\mathrm s</span> and the S travel time is <span class=\"fl-inline\">160\\ \\mathrm s</span>. The inferred distance depends on the speed model. Different paths or speeds varying with depth require the corresponding travel-time curves.</p>",
+    "heading": "Worked Example 8 - Distance from the S minus P arrival time",
     "kind": "example"
    },
    {
@@ -220,7 +220,7 @@ Feynman.add('1-51', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Find the phase speed and period of a deep-water gravity wave with <i>λ=100 m</i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">v_p=\\sqrt{\\frac{(9.81)(100)}{2\\pi}}=12.5\\ \\mathrm{m\\,s^{-1}}</span><p>Since <i>v<sub>p</sub>=λ/T</i>,</p><span class=\"fl-display\">T=\\frac{100}{12.5}=8.00\\ \\mathrm s</span><p><b>Check.</b> The equivalent relation <i>T=√(2πλ/g)</i> gives the same result.</p>",
+    "body": "<p><b>Problem.</b> Find the phase speed and period of a deep-water gravity wave of wavelength <span class=\"fl-inline\">100\\ \\mathrm m</span>. Use <span class=\"fl-inline\">g=9.81\\ \\mathrm{m/s^2}</span> and neglect surface tension.</p><p><b>Solution.</b> The dispersion relation is <span class=\"fl-inline\">\\omega^2=gk</span>. Divide by <span class=\"fl-inline\">k^2</span> and take the positive root for the speed of a crest. Inserting <span class=\"fl-inline\">k=2\\pi/\\lambda</span> gives <span class=\"fl-inline\">v_p=\\sqrt{g\\lambda/(2\\pi)}</span>.</p><span class=\"fl-display\">v_p=\\sqrt{\\frac{(9.81)(100)}{2\\pi}}=12.5\\ \\mathrm{m\\,s^{-1}}</span><p>A crest travels one wavelength per period, so <span class=\"fl-inline\">T=\\lambda/v_p</span>.</p><span class=\"fl-display\">T=\\frac{100}{12.5}=8.00\\ \\mathrm s</span><p>A direct check uses <span class=\"fl-inline\">T=2\\pi/\\omega=\\sqrt{2\\pi\\lambda/g}\\approx8.003\\ \\mathrm s</span>. The packet envelope travels more slowly. Differentiating <span class=\"fl-inline\">\\sqrt{gk}</span> gives <span class=\"fl-inline\">v_g=v_p/2\\approx6.25\\ \\mathrm{m/s}</span>.</p>",
     "heading": "Worked Example 10 - Deep-water phase speed",
     "kind": "example"
    },
