@@ -363,7 +363,7 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Coherent slip would require many atoms to cross energy barriers simultaneously. A dislocation localizes the rearrangement, so only atoms near its core move at one time and the required stress is much smaller. Plastic strain accumulates as dislocations traverse the crystal. Obstacles, impurity atoms, precipitates, grain boundaries, and other dislocations impede motion, raising the stress required for further deformation.</p>",
+    "body": "<p>Coherent slip of an entire plane would require many atoms to cross a barrier at the same time. A dislocation localizes the rearrangement along a moving line. To calculate the driving force, consider a straight dislocation segment of length <span class=\"fl-inline\">L</span> gliding through a distance <span class=\"fl-inline\">dx</span> perpendicular to itself under a resolved shear stress <span class=\"fl-inline\">\\tau</span>.</p><p>The line sweeps out area <span class=\"fl-inline\">L\\,dx</span>. A slip <span class=\"fl-inline\">b</span> across that area permits the applied stress to do work <span class=\"fl-inline\">\\tau b L\\,dx</span>. Equate this to the force on the line times its displacement.</p><span class=\"fl-display\">F\\,dx=\\tau bL\\,dx\\quad\\Rightarrow\\quad\\frac FL=\\tau b</span><p>The units are newtons per meter. This gives the glide force for the specified geometry. Motion still requires the line to overcome obstacles. Impurities, precipitates, grain boundaries and other dislocations can all impede its progress.</p>",
     "heading": "Derivation"
    },
    {
@@ -371,7 +371,7 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>Annealing often softens a work-hardened metal by enabling recovery, rearrangement, and recrystallization. Alloying can strengthen when solute or precipitate strain fields pin dislocations.</p><p>Estimate an order of magnitude whenever a numerical scale is available. Agreement among these independent checks is stronger evidence than repeating the same algebra.</p>",
+    "body": "<p>An applied shear of <span class=\"fl-inline\">20\\,\\mathrm{MPa}</span> acting on a dislocation with <span class=\"fl-inline\">b=0.25\\,\\mathrm{nm}</span> gives <span class=\"fl-inline\">F/L=(2.0\\times10^7)(2.5\\times10^{-10})\\,\\mathrm{N/m}=5.0\\times10^{-3}\\,\\mathrm{N/m}</span>. A freely gliding <span class=\"fl-inline\">1\\,\\mu\\mathrm m</span> segment would have a driving force of <span class=\"fl-inline\">5\\,\\mathrm{nN}</span>.</p><p>A work-hardened sample can have more dislocations but lower mobility because they obstruct one another. Annealing can soften it by allowing recovery and rearrangement. Solute atoms and precipitates can raise the stress needed to move the same line.</p>",
     "heading": "Independent checks"
    },
    {
@@ -397,6 +397,17 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Displacements add with sign. The net count is <span class=\"fl-inline\">1500-500=1000</span>, so the permanent shear is <span class=\"fl-inline\">1000b/H=0.005</span>, or 0.5 percent. Counting all motion without its direction would overestimate the final shape change.</p>"
+   },
+   {
+    "heading": "Worked Example · Infer shear rate from moving line length",
+    "kind": "example",
+    "body": "<p>In a volume <span class=\"fl-inline\">V</span> the total length of mobile dislocations on one slip system is <span class=\"fl-inline\">\\mathcal L</span>. Suppose the lines glide at mean speed <span class=\"fl-inline\">v</span> perpendicular to their length, all contributing the same sign of shear. What is the rate of plastic shear?</p><p><b>Solution.</b> In time <span class=\"fl-inline\">dt</span> the moving lines sweep a total area <span class=\"fl-inline\">\\mathcal L v\\,dt</span>. Multiplying by the slip <span class=\"fl-inline\">b</span> and dividing by volume gives the average shear increment. Put <span class=\"fl-inline\">\\rho_m=\\mathcal L/V</span>.</p><span class=\"fl-display\">d\\gamma=\\frac{b\\mathcal L v\\,dt}{V},\\qquad \\dot\\gamma=\\rho_m b v</span><p>For <span class=\"fl-inline\">\\rho_m=2.0\\times10^{10}\\,\\mathrm{m^{-2}}</span>, <span class=\"fl-inline\">b=0.25\\,\\mathrm{nm}</span> and <span class=\"fl-inline\">v=2.0\\,\\mathrm{mm/s}</span>, the result is</p><span class=\"fl-display\">\\dot\\gamma=(2.0\\times10^{10})(2.5\\times10^{-10})(2.0\\times10^{-3})\\,\\mathrm{s^{-1}}</span><span class=\"fl-display\">=0.010\\,\\mathrm{s^{-1}}.</span><p>The units of line length per volume are inverse area. Immobile lines can affect the stress needed for motion but do not contribute directly to this swept area.</p>"
+   },
+   {
+    "heading": "Self-check · Count only moving defects",
+    "kind": "check",
+    "body": "<p>A specimen has four times the total line density of the example’s mobile population. Only one eighth of that total is moving and the moving lines glide at half the example’s speed. What shear rate follows, with the same <span class=\"fl-inline\">b</span> and slip direction?</p>",
+    "answer": "<p>The mobile density is <span class=\"fl-inline\">4/8=1/2</span> of its former value. The speed is also halved, so</p><span class=\"fl-display\">\\dot\\gamma'=\\tfrac12\\times\\tfrac12\\times0.010\\,\\mathrm{s^{-1}}=0.0025\\,\\mathrm{s^{-1}}.</span><p>Total line density alone would have predicted the wrong direction of change.</p>"
    }
   ]
  },
@@ -413,7 +424,7 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>As particles fill the ledge, the step advances laterally. Around a screw dislocation, one circuit changes height by one Burgers-vector component, so the ledge becomes a spiral. Growth can continue by step flow at lower supersaturation than repeated layer nucleation would require.</p>",
+    "body": "<p>A screw dislocation intersecting a growth face creates a step that winds around the intersection. Following the surface around the core by one turn changes its height by the normal component of the Burgers vector. As particles join the ledge, it moves sideways and a step remains available for further growth.</p><p>Let successive ledges of height <span class=\"fl-inline\">h</span> pass a fixed mark with local spacing <span class=\"fl-inline\">D</span> and speed <span class=\"fl-inline\">u</span> normal to the ledges within the surface. The interval between passages is <span class=\"fl-inline\">D/u</span>. Thus</p><span class=\"fl-display\">\\nu_{\\rm step}=\\frac{u}{D},\\qquad v_{\\rm normal}=h\\,\\frac{u}{D}.</span><p>The normal speed is smaller than the lateral speed by the local surface slope <span class=\"fl-inline\">h/D</span>. A persistent step permits growth without forming a fresh two-dimensional island on every completed layer.</p>",
     "heading": "Derivation"
    },
    {
@@ -447,6 +458,12 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The time between crossings is spacing divided by lateral speed. It doubles, so a fixed point receives half as many steps per second. With unchanged step height the normal growth falls to <span class=\"fl-inline\">0.40\\,\\mathrm{nm/s}</span>.</p>"
+   },
+   {
+    "heading": "Self-check · Pair the steps",
+    "kind": "check",
+    "body": "<p>Two neighboring steps merge into one ledge of twice the height. Suppose every pair does this, doubling the spacing while the lateral speed stays unchanged. What happens to the mean vertical growth and the height record at a fixed point?</p>",
+    "answer": "<p>The height increment per passage doubles but the number of passages per second halves.</p><span class=\"fl-display\">v'_{\\rm normal}=\\frac{(2h)u}{2D}=v_{\\rm normal}</span><p>The mean slope of the height record stays the same. Its jumps are twice as large and twice as far apart in time. A mean growth measurement alone could miss the change in step structure.</p>"
    }
   ]
  },
@@ -497,6 +514,12 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Both <span class=\"fl-inline\">b</span> and <span class=\"fl-inline\">D</span> double, leaving the angle estimate unchanged. The force scale depends on bubble deformation, surface tension and confinement. A geometric match alone supplies no force calibration for a metal crystal.</p>"
+   },
+   {
+    "heading": "Self-check · Check the small-angle estimate",
+    "kind": "check",
+    "body": "<p>In a symmetric tilt boundary picture, the exact mismatch of two length-<span class=\"fl-inline\">D</span> vectors separated by angle <span class=\"fl-inline\">\\theta</span> is <span class=\"fl-inline\">2D\\sin(\\theta/2)</span>. If this equals one spacing <span class=\"fl-inline\">b</span> and <span class=\"fl-inline\">D=20b</span>, how closely does <span class=\"fl-inline\">\\theta\\simeq b/D</span> agree with the geometric value?</p>",
+    "answer": "<p>Bisecting the angle gives <span class=\"fl-inline\">\\theta=2\\arcsin[b/(2D)]</span>. For this spacing,</p><span class=\"fl-display\">\\theta=2\\arcsin(1/40)\\simeq0.0500052\\,\\mathrm{rad}.</span><p>The linear estimate is <span class=\"fl-inline\">0.0500000\\,\\mathrm{rad}</span>, about <span class=\"fl-inline\">0.0104\\%</span> low. At this spacing imperfect row counting could easily matter more than the small-angle approximation.</p>"
    }
   ]
  },
