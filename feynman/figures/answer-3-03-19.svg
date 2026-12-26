@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="530" viewBox="0 0 720 530" role="img" aria-labelledby="title description">
+<title id="title">Direct and exchanged routes through a common output mixer</title>
+<desc id="description">The two input arms a and b stay separate before the mixer. In the direct assignment a reaches c and b reaches d. In the exchanged assignment a reaches d and b reaches c. Both give one click at each detector.</desc>
+<rect x="1" y="1" width="718" height="528" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="74" y="45" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Input</text>
+<text x="391" y="45" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Mixer</text>
+<text x="637" y="45" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Detector</text>
+<path d="M35 284L685 284" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M296 94L486 94L486 256L296 256Z" fill="#172739" stroke="#40536c" stroke-width="2.4"/>
+<text x="176" y="184" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Direct  D</text>
+<circle cx="74" cy="120" r="26" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="74" y="128" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">a</text>
+<circle cx="637" cy="120" r="26" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<text x="637" y="128" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">c</text>
+<path d="M103 120L312 120L470 120L601 120" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M604 120L587 128.16L590.74 120L587 111.84Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M223 120L206 128.16L209.74 120L206 111.84Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="74" cy="230" r="26" fill="#101925" stroke="#ffbe78" stroke-width="3"/>
+<text x="74" y="238" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">b</text>
+<circle cx="637" cy="230" r="26" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<text x="637" y="238" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">d</text>
+<path d="M103 230L312 230L470 230L601 230" fill="none" stroke="#ffbe78" stroke-width="4"/>
+<path d="M604 230L587 238.16L590.74 230L587 221.84Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M223 230L206 238.16L209.74 230L206 221.84Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M296 323L486 323L486 485L296 485Z" fill="#172739" stroke="#40536c" stroke-width="2.4"/>
+<text x="176" y="413" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Exchanged  X</text>
+<circle cx="74" cy="349" r="26" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="74" y="357" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">a</text>
+<circle cx="637" cy="349" r="26" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<text x="637" y="357" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">c</text>
+<path d="M103 349L312 349L470 459L601 459" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M604 459L587 467.16L590.74 459L587 450.84Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M223 349L206 357.16L209.74 349L206 340.84Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="74" cy="459" r="26" fill="#101925" stroke="#ffbe78" stroke-width="3"/>
+<text x="74" y="467" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">b</text>
+<circle cx="637" cy="459" r="26" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<text x="637" y="467" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">d</text>
+<path d="M312 459L470 349" fill="none" stroke="#101925" stroke-width="14"/>
+<path d="M103 459L312 459L470 349L601 349" fill="none" stroke="#ffbe78" stroke-width="4"/>
+<path d="M604 349L587 357.16L590.74 349L587 340.84Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M223 459L206 467.16L209.74 459L206 450.84Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+</g>
+</svg>

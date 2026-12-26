@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="557" viewBox="0 0 720 557" role="img" aria-labelledby="title description">
+<title id="title">Two assignments and their exchange contributions</title>
+<desc id="description">One assignment takes inputs 1 and 2 to A and B. The other interchanges A and B. For the given amplitudes the distinguishable count weight is 8, the boson result is 12 and the common-spin fermion result is 4.</desc>
+<rect x="1" y="1" width="718" height="555" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M360 31L360 256" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="180" y="48" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Direct    a</text>
+<circle cx="65" cy="107" r="25" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="65" y="116" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">1</text>
+<circle cx="295" cy="107" r="25" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<text x="295" y="116" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">A</text>
+<path d="M94 107L255.12 107" fill="none" stroke="#6ee3d2" stroke-width="4.3"/>
+<path d="M266 107L249 115.16L252.74 107L249 98.84Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="65" cy="224" r="25" fill="#101925" stroke="#ffbe78" stroke-width="3"/>
+<text x="65" y="233" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">2</text>
+<circle cx="295" cy="224" r="25" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<text x="295" y="233" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">B</text>
+<path d="M94 224L255.12 224" fill="none" stroke="#ffbe78" stroke-width="4.3"/>
+<path d="M266 224L249 232.16L252.74 224L249 215.84Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="540" y="48" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Exchange    b</text>
+<circle cx="425" cy="107" r="25" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="425" y="116" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">1</text>
+<circle cx="655" cy="107" r="25" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<text x="655" y="116" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">A</text>
+<path d="M450.85 120.15L619.45 205.92" fill="none" stroke="#6ee3d2" stroke-width="4.3"/>
+<path d="M629.15 210.85L610.3 210.42L617.33 204.84L617.7 195.87Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="425" cy="224" r="25" fill="#101925" stroke="#ffbe78" stroke-width="3"/>
+<text x="425" y="233" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">2</text>
+<circle cx="655" cy="224" r="25" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<text x="655" y="233" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">B</text>
+<path d="M515 178.22L565 152.78" fill="none" stroke="#101925" stroke-width="13"/>
+<path d="M450.85 210.85L619.45 125.08" fill="none" stroke="#ffbe78" stroke-width="4.3"/>
+<path d="M629.15 120.15L617.7 135.13L617.33 126.16L610.3 120.58Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M34 284L686 284" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="36" y="330" fill="#eff5ff" font-size="26" text-anchor="start" font-weight="550">Relative count weight</text>
+<text x="220" y="386" fill="#eff5ff" font-size="23" text-anchor="end" font-weight="550">Bosons</text>
+<path d="M247 366L619 366L619 390L247 390Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="0"/>
+<text x="639" y="387" fill="#6ee3d2" font-size="25" text-anchor="start" font-weight="550">12</text>
+<text x="220" y="447" fill="#eff5ff" font-size="23" text-anchor="end" font-weight="550">Distinguishable</text>
+<path d="M247 427L495 427L495 451L247 451Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="0"/>
+<text x="515" y="448" fill="#8ec8ff" font-size="25" text-anchor="start" font-weight="550">8</text>
+<text x="220" y="508" fill="#eff5ff" font-size="23" text-anchor="end" font-weight="550">Fermions</text>
+<path d="M247 488L371 488L371 512L247 512Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="0"/>
+<text x="391" y="509" fill="#ffbe78" font-size="25" text-anchor="start" font-weight="550">4</text>
+<path d="M495 349L495 524" fill="none" stroke="#8ec8ff" stroke-width="2.6" stroke-dasharray="4 6"/>
+</g>
+</svg>
