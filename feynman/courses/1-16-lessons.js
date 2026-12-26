@@ -17,7 +17,7 @@ Feynman.add('1-16', 'lessons', [
     "heading": "From arrival times to event times"
    },
    {
-    "body": "<p>A particle of invariant mass <i>m</i> is at rest in <i>S</i>. Then</p><span class=\"fl-display\">E=mc^2,\\quad \\mathbf p=\\mathbf 0</span><p>Frame <i>S'</i> moves at <i>0.80c</i>, so it sees the particle moving at <i>-0.80c</i> with <i>γ=1.667</i>:</p><span class=\"fl-display\">E'\\approx1.667\\,mc^2,\\quad p'_x\\approx-1.333\\,mc</span><p>Although energy and momentum differ, both frames calculate</p><span class=\"fl-display\">E^2-p^2c^2=m^2c^4</span><p>The invariant mass is objective; its frame components are not individually invariant.</p>",
+    "body": "<p>A particle of invariant mass <span class=\"fl-inline\">m</span> is at rest in <span class=\"fl-inline\">S</span>. Its four-momentum has only a time component.</p><span class=\"fl-display\">E=mc^2,\\quad \\mathbf p=\\mathbf 0</span><p>Frame <span class=\"fl-inline\">S'</span> moves along <span class=\"fl-inline\">+x</span> at <span class=\"fl-inline\">0.80c</span>. The particle therefore moves toward negative <span class=\"fl-inline\">x</span> in <span class=\"fl-inline\">S'</span>. Use <span class=\"fl-inline\">\\beta=4/5</span> and <span class=\"fl-inline\">\\gamma=5/3</span> in the component transformation.</p><span class=\"fl-display\">E'=\\gamma(E-\\beta p_xc)=\\tfrac53mc^2,</span><span class=\"fl-display\">p'_xc=\\gamma(p_xc-\\beta E)=-\\tfrac43mc^2.</span><p>In decimals the readings are</p><span class=\"fl-display\">E'\\approx1.667\\,mc^2,\\quad p'_x\\approx-1.333\\,mc</span><p>Taking the difference of the squares gives a factor <span class=\"fl-inline\">(25-16)/9=1</span>. Hence both observers infer the same mass from</p><span class=\"fl-display\">E^2-p^2c^2=m^2c^4</span><p>The invariant fixes a relation between the measurements. The sign of the momentum still requires a direction of motion.</p>",
     "heading": "Worked Example 1 - Different energy, same invariant mass",
     "kind": "example"
    },
@@ -26,6 +26,12 @@ Feynman.add('1-16', 'lessons', [
     "heading": "Concept check 1",
     "kind": "check",
     "answer": "<p>No. Once the relative frame is specified, Lorentz transformation fixes the value. Relativity constrains disagreement.</p><p><b>Misconception - Relativity proves there are no facts.</b> It supplies invariant facts and precise relations among frame-dependent measurements.</p>"
+   },
+   {
+    "heading": "Self-check · A sign that the mass test misses",
+    "kind": "check",
+    "body": "<p>A detector in <span class=\"fl-inline\">S'</span> reports <span class=\"fl-inline\">E'=5mc^2/3</span> and <span class=\"fl-inline\">p'_x=+4mc/3</span> for the same particle. Does this pair pass the mass test? Does it describe a particle at rest in <span class=\"fl-inline\">S</span>?</p>",
+    "answer": "<p>Squaring loses the sign, so the mass test still passes. Invert the specified boost, keeping the reported momentum positive.</p><span class=\"fl-display\">p_xc=\\gamma(p'_xc+\\beta E')=\\frac{40}{9}mc^2.</span><p>This is incompatible with rest in <span class=\"fl-inline\">S</span>. Using <span class=\"fl-inline\">-4mc/3</span> instead would cancel the two terms exactly.</p>"
    }
   ]
  },
