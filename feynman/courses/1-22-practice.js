@@ -625,7 +625,7 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-04",
    "page": 17,
    "title": "Reversible steps",
-   "prompt": "<p>Solve <i>√(x+4)=x-2</i> over the reals.</p><p><b>(a) (3 points)</b> State domain and sign restrictions before transforming.</p><p><b>(b) (3 points)</b> Square and find all algebraic candidates.</p><p><b>(c) (3 points)</b> test each candidate in the original equation.</p><p><b>(d) (3 points)</b> Explain why squaring was not logically reversible and give another many-to-one operation.</p>",
+   "prompt": "<p>Solve <span class=\"fl-inline\">\\sqrt{x+4}=x-2</span> over the reals.</p><p><b>(a) (3 points)</b> State domain and sign restrictions before transforming.</p><p><b>(b) (3 points)</b> Square and find all algebraic candidates.</p><p><b>(c) (3 points)</b> Test each candidate in the original equation.</p><p><b>(d) (3 points)</b> Explain how retaining the sign condition affects the reversibility of squaring. Give another many-to-one operation.</p>",
    "section": "2"
   },
   {
@@ -660,7 +660,7 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-09",
    "page": 18,
    "title": "Bisection and error",
-   "prompt": "<p>Approximate <i>√(5)</i> starting from bracket <i>[2,3]</i>.</p><p><b>(a) (3 points)</b> Perform four bisection decisions, showing squared midpoints.</p><p><b>(b) (3 points)</b> Give the resulting bracket and midpoint estimate.</p><p><b>(c) (3 points)</b> State an absolute-error bound based on bracket width.</p><p><b>(d) (3 points)</b> Explain the convergence rate and one advantage over a faster unbracketed method.</p>",
+   "prompt": "<p>Approximate <span class=\"fl-inline\">\\sqrt5</span> starting with the bracket <span class=\"fl-inline\">[2,3]</span>.</p><p><b>(a) (3 points)</b> Perform four bisection decisions, showing squared midpoints.</p><p><b>(b) (3 points)</b> Give the resulting bracket and midpoint estimate.</p><p><b>(c) (3 points)</b> State an absolute-error bound based on bracket width.</p><p><b>(d) (3 points)</b> Explain the convergence rate and one advantage over a faster unbracketed method.</p>",
    "section": "4"
   },
   {
@@ -702,7 +702,7 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-15",
    "page": 19,
    "title": "All roots",
-   "prompt": "<p>Solve <i>z<sup>4</sup>=-16</i>.</p><p><b>(a) (3 points)</b> Express <i>-16</i> with all argument branches.</p><p><b>(b) (3 points)</b> derive the four root moduli and arguments.</p><p><b>(c) (3 points)</b> List the roots in rectangular form.</p><p><b>(d) (3 points)</b> Check their spacing and verify one root by a fourth power.</p>",
+   "prompt": "<p>Solve <span class=\"fl-inline\">z^4=-16</span> over the complex numbers.</p><p><b>(a) (3 points)</b> Express <span class=\"fl-inline\">-16</span> with all argument branches.</p><p><b>(b) (3 points)</b> Derive the moduli and arguments of the four roots.</p><p><b>(c) (3 points)</b> List the roots in rectangular form.</p><p><b>(d) (3 points)</b> Check their spacing and verify one root by a fourth power.</p>",
    "section": "5"
   },
   {
