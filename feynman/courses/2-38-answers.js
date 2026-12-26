@@ -412,47 +412,92 @@ Feynman.add('2-38', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 24,
-  "why": "<p>In <span class=\"fl-inline\">I=\\int y^2\\,dA</span>, the squared distance and area element each have dimensions of length squared. The result has dimensions of length to the fourth power, such as <span class=\"fl-inline\">\\mathrm{m^4}</span>. A mass moment of inertia has different units.</p>"
+  "why": "<p>In <span class=\"fl-inline\">I=\\int y^2\\,dA</span>, the squared distance and area element each have dimensions of length squared. The result has dimensions of length to the fourth power, such as <span class=\"fl-inline\">\\mathrm{m^4}</span>. A mass moment of inertia has different units.</p>",
+  "other": {
+   "A": "<p>The area element alone has dimensions of length squared. The distance weighting contributes another factor with the same dimensions.</p>",
+   "B": "<p>This is the unit of a first area moment, which includes a single power of distance.</p>",
+   "D": "<p>Weighting mass by squared distance produces rotational inertia. Here the measure in the integral is area.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "A",
   "page": 25,
-  "why": "<p>For a given moment the magnitude is <span class=\"fl-inline\">|M_b y|/I</span>. The farthest fibers have the largest <span class=\"fl-inline\">|y|</span>, hence the greatest stress magnitude. The two sides differ in sign because one is stretched and the other compressed.</p>"
+  "why": "<p>For a given moment the magnitude is <span class=\"fl-inline\">|M_b y|/I</span>. The farthest fibers have the largest <span class=\"fl-inline\">|y|</span>, hence the greatest stress magnitude. The two sides differ in sign because one is stretched and the other compressed.</p>",
+  "other": {
+   "B": "<p>At the neutral axis the fibers keep their original length. Their axial stress from pure bending vanishes.</p>",
+   "C": "<p>In a homogeneous section with pure bending and no axial resultant, the centroid lies on the neutral axis. It marks a zero of the bending stress.</p>",
+   "D": "<p>Uniform axial stress would give an axial resultant and no moment about the centroid. Pure bending needs tension on one side and compression on the other.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The bending moment grows with the lever arm, and integrating curvature twice adds two further powers of length. Thus <span class=\"fl-inline\">w_{\\rm tip}\\propto L^3</span>. Doubling <span class=\"fl-inline\">L</span> multiplies the small deflection by <span class=\"fl-inline\">2^3=8</span>.</p>"
+  "why": "<p>The bending moment grows with the lever arm, and integrating curvature twice adds two further powers of length. Thus <span class=\"fl-inline\">w_{\\rm tip}\\propto L^3</span>. Doubling <span class=\"fl-inline\">L</span> multiplies the small deflection by <span class=\"fl-inline\">2^3=8</span>.</p>",
+  "other": {
+   "A": "<p>The moment at the clamp doubles, but the curvature acts over a longer distance as well. The tip displacement contains both effects.</p>",
+   "C": "<p>The tip rotation scales as length squared. One further integration is needed to find displacement.</p>",
+   "D": "<p>The inverse cube determines the stiffness. At fixed load the displacement scales with its reciprocal.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Timoshenko theory lets the section rotate independently of the centerline slope. Their difference represents shear strain. This supplies the additional compliance omitted in the slender Euler–Bernoulli approximation.</p>"
+  "why": "<p>Timoshenko theory lets the section rotate independently of the centerline slope. Their difference represents shear strain. This supplies the additional compliance omitted in the slender Euler–Bernoulli approximation.</p>",
+  "other": {
+   "B": "<p>This model keeps sections perpendicular to the deflected axis. The shear contribution specified in the question would be omitted.</p>",
+   "C": "<p>An axially loaded bar model treats stretching or shortening along the member. It omits the cross-sectional rotation and shear required here.</p>",
+   "D": "<p>An Euler load predicts an ideal instability under compression. It does not calculate transverse deflection including shear strain.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The squared length appears in the denominator. With the same supports, <span class=\"fl-inline\">P'_{\\rm cr}/P_{\\rm cr}=L^2/(2L)^2=1/4</span>. A long column can therefore buckle at a much lower stress than a short one.</p>"
+  "why": "<p>The squared length appears in the denominator. With the same supports, <span class=\"fl-inline\">P'_{\\rm cr}/P_{\\rm cr}=L^2/(2L)^2=1/4</span>. A long column can therefore buckle at a much lower stress than a short one.</p>",
+  "other": {
+   "A": "<p>Greater length gives a more gradual bending mode with smaller curvature at a fixed lateral amplitude. The threshold falls.</p>",
+   "C": "<p>An inverse first power would give this ratio. The curvature of the first mode involves two derivatives along the column.</p>",
+   "D": "<p>An inverse cube describes the lateral stiffness of a cantilever under a point load. A critical axial force follows a different length law.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Replace <span class=\"fl-inline\">L</span> by <span class=\"fl-inline\">2L</span> in the pinned formula. The critical load is <span class=\"fl-inline\">\\pi^2YI/(2L)^2</span>, one quarter of the pinned value. The unsupported end can move laterally and rotate, reducing stability.</p>"
+  "why": "<p>Replace <span class=\"fl-inline\">L</span> by <span class=\"fl-inline\">2L</span> in the pinned formula. The critical load is <span class=\"fl-inline\">\\pi^2YI/(2L)^2</span>, one quarter of the pinned value. The unsupported end can move laterally and rotate, reducing stability.</p>",
+  "other": {
+   "A": "<p>The constraints select different mode shapes and wave numbers. Matching the physical length alone does not match the effective length.</p>",
+   "C": "<p>Releasing the second end allows lateral displacement there. The lowest mode has smaller curvature and requires less axial load.</p>",
+   "D": "<p>Doubling the effective length halves the wave number. Since the load depends on its square, the reduction is greater than a factor of two.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Rotation is restrained at both ends. The effective span is halved, so the critical load is multiplied by <span class=\"fl-inline\">(L/(L/2))^2=4</span>. Partial restraint would give a smaller increase.</p>"
+  "why": "<p>Rotation is restrained at both ends. The effective span is halved, so the critical load is multiplied by <span class=\"fl-inline\">(L/(L/2))^2=4</span>. Partial restraint would give a smaller increase.</p>",
+  "other": {
+   "A": "<p>This would be the result of doubling the effective length. Two ideal clamps shorten that length.</p>",
+   "B": "<p>The wave number doubles, but the load is proportional to the square of the wave number.</p>",
+   "D": "<p>A pin allows an end rotation and a clamp forbids it. This difference remains even when the physical dimensions match.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 29,
-  "why": "<p>A brace can force a node in a would-be long buckling mode. With an ideal midpoint brace in a pinned column, the effective length in that direction halves and the load for that mode quadruples. Check the unbraced direction separately.</p>"
+  "why": "<p>A brace can force a node in a would-be long buckling mode. With an ideal midpoint brace in a pinned column, the effective length in that direction halves and the load for that mode quadruples. Check the unbraced direction separately.</p>",
+  "other": {
+   "A": "<p>A restraint that blocks an existing lateral mode forces the column to bend over a shorter span in that direction.</p>",
+   "C": "<p>A brace changes the boundary constraints. The stress–strain law of the original column material remains the same.</p>",
+   "D": "<p>A displacement normal to the braced direction may still be free. A mode in that plane can become the first instability.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Reducing <span class=\"fl-inline\">L</span> raises the Euler prediction as <span class=\"fl-inline\">1/L^2</span>. For a short column the stress <span class=\"fl-inline\">P/A</span> can reach the material's yield or crushing strength before elastic buckling occurs. The elastic stability formula then ceases to set the first limit.</p>"
+  "why": "<p>Reducing <span class=\"fl-inline\">L</span> raises the Euler prediction as <span class=\"fl-inline\">1/L^2</span>. For a short column the stress <span class=\"fl-inline\">P/A</span> can reach the material's yield or crushing strength before elastic buckling occurs. The elastic stability formula then ceases to set the first limit.</p>",
+  "other": {
+   "B": "<p>Shortening the effective span at fixed rigidity raises the elastic buckling threshold. A material strength limit can then intervene.</p>",
+   "C": "<p>The second moment depends on geometry. Applying a small axial load to a finite section does not collapse its area onto a line.</p>",
+   "D": "<p>A static compressive test can reach a material strength limit without a periodic excitation. Resonance would require dynamical information.</p>"
+  }
  },
  "FRQ-01": {
   "page": 30,

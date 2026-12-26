@@ -519,7 +519,7 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>A cantilever supports the same point load at its free end. What does doubling the length do to the tip deflection if material and cross section stay fixed?</p>",
+   "prompt": "<p>A uniform slender cantilever supports a fixed transverse tip load. Both configurations remain in the small-deflection regime. How does doubling the length at fixed material and cross section affect its tip deflection?</p>",
    "choices": [
     "The tip deflection doubles.",
     "The tip deflection increases by a factor of eight.",
@@ -596,7 +596,7 @@ Feynman.add('2-38', 'practice', {
     "Material yielding or crushing.",
     "Elastic Euler buckling at ever smaller loads as the column becomes shorter.",
     "Loss of the cross section's second moment at any positive axial force.",
-    "A height-dependent resonance that requires no time-varying load."
+    "Resonance caused solely by a constant axial force in an initially stationary column."
    ],
    "section": "5"
   },
