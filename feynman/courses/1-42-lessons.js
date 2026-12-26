@@ -165,7 +165,7 @@ Feynman.add('1-42', 'lessons', [
     "heading": "Self-check · Which barrier changes the equilibrium ratio?",
     "kind": "check",
     "body": "<p>A bound product lies <span class=\"fl-inline\">0.30\\,\\mathrm{eV}</span> below its reactants. The forward barrier is <span class=\"fl-inline\">0.50\\,\\mathrm{eV}</span>. Find the reverse barrier. What happens to their difference if a catalyst lowers the common peak by <span class=\"fl-inline\">0.20\\,\\mathrm{eV}</span>?</p>",
-    "answer": "<p>Since <span class=\"fl-inline\">E_{a,f}-E_{a,r}=-0.30\\,\\mathrm{eV}</span>, the reverse barrier is <span class=\"fl-inline\">0.80\\,\\mathrm{eV}</span>. After catalysis the barriers are <span class=\"fl-inline\">0.30</span> and <span class=\"fl-inline\">0.60\\,\\mathrm{eV}</span>. Their difference stays at <span class=\"fl-inline\">-0.30\\,\\mathrm{eV}</span> and the endpoint equilibrium is unchanged.</p>"
+    "answer": "<p>Set the reactants at zero energy. The product is at <span class=\"fl-inline\">-0.30\\,\\mathrm{eV}</span> and the transition state at <span class=\"fl-inline\">+0.50\\,\\mathrm{eV}</span>. The reverse barrier starts at the product, so</p><span class=\"fl-display\">E_{a,r}=0.50\\,\\mathrm{eV}-(-0.30\\,\\mathrm{eV})=0.80\\,\\mathrm{eV}.</span><p>Lowering the shared peak by <span class=\"fl-inline\">0.20\\,\\mathrm{eV}</span> gives forward and reverse barriers of <span class=\"fl-inline\">0.30</span> and <span class=\"fl-inline\">0.60\\,\\mathrm{eV}</span>. The difference <span class=\"fl-inline\">E_{a,f}-E_{a,r}=-0.30\\,\\mathrm{eV}</span> is unchanged. The catalyst changes the rates while leaving the endpoint equilibrium intact.</p>"
    }
   ]
  },

@@ -27,7 +27,7 @@ Feynman.add('1-43', 'lessons', [
     "body": "<p>Why can fewer than half of the molecules survive one mean waiting time?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p>The median is <span class=\"fl-inline\">\\tau\\ln 2&lt;\\tau</span>. A minority of long flights pulls the mean upward. Quantitatively <span class=\"fl-inline\">S(\\tau)=e^{-1}\\simeq0.368</span>, so about <span class=\"fl-inline\">63.2\\%</span> have already collided before the mean waiting time.</p>"
+    "answer": "<p>In the constant-rate model the fraction with no collision by time <span class=\"fl-inline\">t</span> is <span class=\"fl-inline\">S(t)=e^{-t/\\tau}</span>. Set this to one half to find the median, then evaluate the survival fraction at the mean.</p><span class=\"fl-display\">t_{\\rm median}=\\tau\\ln 2\\approx0.693\\tau,\\qquad S(\\tau)=e^{-1}\\approx0.368.</span><p>By one mean flight time about <span class=\"fl-inline\">63.2\\%</span> have collided. A minority of exceptionally long flights pulls the mean above the median.</p>"
    }
   ]
  },
@@ -103,7 +103,7 @@ Feynman.add('1-43', 'lessons', [
     "heading": "Self-check · Same mean, different spread",
     "kind": "check",
     "body": "<p>The mean flight time is <span class=\"fl-inline\">\\tau</span> and the standard deviation is <span class=\"fl-inline\">\\tau/2</span>. Impacts fully reset the directed velocity. How large is the steady drift relative to that for exponentially distributed flights of the same mean?</p>",
-    "answer": "<p>Use <span class=\"fl-inline\">\\langle T^2\\rangle=\\tau^2+(\\tau/2)^2=5\\tau^2/4</span>. Dividing by <span class=\"fl-inline\">2\\langle T\\rangle</span> gives mean age <span class=\"fl-inline\">5\\tau/8</span>. Hence the drift is <span class=\"fl-inline\">5/8</span> of the exponential-flight value, between the fixed-duration and exponential results.</p>"
+    "answer": "<p>The second moment combines the variance and squared mean, giving <span class=\"fl-inline\">\\langle T^2\\rangle=(\\tau/2)^2+\\tau^2=5\\tau^2/4</span>. Sampling at a random time weights longer flights more heavily. The mean time since the last impact is</p><span class=\"fl-display\">\\langle t_{\\rm age}\\rangle=\\frac{\\langle T^2\\rangle}{2\\langle T\\rangle}=\\frac{5\\tau}{8}.</span><p>At fixed acceleration the drift is proportional to this age. Exponential flights have mean age <span class=\"fl-inline\">\\tau</span>, so the drift ratio is <span class=\"fl-inline\">5/8</span>. This lies between the constant-duration ratio <span class=\"fl-inline\">1/2</span> and the exponential value <span class=\"fl-inline\">1</span>.</p>"
    }
   ]
  },
@@ -135,7 +135,7 @@ Feynman.add('1-43', 'lessons', [
     "body": "<p>A neutral gas has equal densities of singly charged positive and negative ions. The negative ions have twice the mobility per unit force of the positive ions. What fraction of the total current comes from the negative ions?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>For each species, reversing the charge reverses both the force and the drift. Hence <span class=\"fl-inline\">qv_d=\\mu q^2E</span> has the same sign for both species. Densities and charge magnitudes are equal, so the currents are in the ratio of mobilities. The negative ions carry two parts out of three. Electrical neutrality fixes the net charge density and still allows a current.</p>"
+    "answer": "<p>The force is <span class=\"fl-inline\">qE</span> and the drift velocity is <span class=\"fl-inline\">\\mu qE</span> for mobility per unit force <span class=\"fl-inline\">\\mu</span>. The current density <span class=\"fl-inline\">j=n\\mu q^2E</span> has the same sign for both species. With equal densities and charge magnitudes,</p><span class=\"fl-display\">\\frac{j_-}{j_-+j_+}=\\frac{2\\mu_+}{2\\mu_++\\mu_+}=\\frac23.</span><p>Neutrality cancels the charge densities. The opposite drift directions make their conventional currents add.</p>"
    }
   ]
  },
@@ -173,7 +173,7 @@ Feynman.add('1-43', 'lessons', [
     "body": "<p>Why can an equilibrium density gradient exist without diffusion erasing it?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p>An external force supplies an opposing drift flux. Insert the equilibrium gradient <span class=\"fl-inline\">dn/dx=nF/(kT)</span> into Fick's law. Since <span class=\"fl-inline\">D=\\mu kT</span>, the diffusive flux is <span class=\"fl-inline\">-n\\mu F</span>, exactly canceling the drift flux <span class=\"fl-inline\">n\\mu F</span>. Particles still cross in both directions.</p>"
+    "answer": "<p>The external force produces a drift flux <span class=\"fl-inline\">n\\mu F</span>. The equilibrium gradient is <span class=\"fl-inline\">dn/dx=nF/(kT)</span>. Substitute this into Fick's law and use <span class=\"fl-inline\">D=\\mu kT</span>,</p><span class=\"fl-display\">J=n\\mu F-D\\frac{dn}{dx}=n\\mu F-\\mu kT\\frac{nF}{kT}=0.</span><p>A nonuniform equilibrium density is possible because the two fluxes cancel. Individual particles still cross in both directions.</p>"
    },
    {
     "body": "<p>Particle conservation in one dimension is</p><span class=\"fl-display\">\\frac{\\partial n}{\\partial t}=-\\frac{\\partial J_x}{\\partial x}</span><p>For constant <i>D</i> and no convection,</p><span class=\"fl-display\">\\frac{\\partial n}{\\partial t}=D\\frac{\\partial^2 n}{\\partial x^2}</span><p>A point-like initial cloud spreads as a Gaussian whose variance is <i>2Dt</i> per coordinate. The equation explains how Fick's flux law changes a density field over time. Boundaries require flux or concentration conditions, and density-dependent <i>D</i> makes the equation nonlinear.</p>",
@@ -238,7 +238,7 @@ Feynman.add('1-43', 'lessons', [
     "heading": "Self-check · A thermal gradient across a thin layer",
     "kind": "check",
     "body": "<p>A cell is <span class=\"fl-inline\">1\\,\\mathrm{cm}</span> wide, but nearly all the temperature change occurs in a layer <span class=\"fl-inline\">10\\,\\mu\\mathrm m</span> thick. The mean free path is <span class=\"fl-inline\">5\\,\\mu\\mathrm m</span>. Does the small ratio <span class=\"fl-inline\">\\ell/L_{\\rm cell}</span> justify a bulk conductivity law throughout?</p>",
-    "answer": "<p>No. The cell ratio is <span class=\"fl-inline\">5\\times10^{-4}</span>, yet the ratio to the gradient length in the layer is <span class=\"fl-inline\">5/10=0.5</span>. A molecule samples much of the temperature variation in one flight, so the local approximation is questionable there.</p>"
+    "answer": "<p>Compare the path with the distance over which temperature varies. Convert the cell width to <span class=\"fl-inline\">10^4\\,\\mu\\mathrm m</span> and form both ratios,</p><span class=\"fl-display\">\\frac{\\ell}{L_{\\rm cell}}=\\frac5{10^4}=5\\times10^{-4},\\qquad \\frac{\\ell}{L_{\\rm layer}}=\\frac5{10}=0.5.</span><p>A molecule can sample much of the temperature change in one flight within the layer. The small ratio for the full cell cannot justify a local conductivity law there.</p>"
    }
   ]
  },
