@@ -62,7 +62,7 @@ Feynman.add('3-01', 'lessons', [
     "body": "<p>What probability pattern is predicted when classical localized projectiles pass through two openings and each projectile follows one exclusive route?</p>"
    },
    {
-    "body": "<p>A source fires bullets one at a time toward a wall with two slits. Bullets are assumed indivisible, approximately classical, and unable to interfere with one another. Each impact is localized. With both slits open, let <i>w<sub>j</sub></i> be the probability of route <i>j</i>, and let <i>q<sub>j</sub>(x)</i> be the normalized conditional impact density for that route. The subnormalized joint contribution is <i>P<sub>j</sub>(x)=w<sub>j</sub>q<sub>j</sub>(x)</i>. The two routes are mutually exclusive classical events.</p>",
+    "body": "<p>A source fires bullets one at a time toward two openings. Each detected bullet makes one localized impact and uses one definite route in this classical model. With both slits open, let <span class=\"fl-inline\">w_j</span> be the fraction of arrivals that took route <span class=\"fl-inline\">j</span>. Among these, let <span class=\"fl-inline\">q_j(x)</span> be the conditional density of the impact coordinate.</p><p>A narrow interval of width <span class=\"fl-inline\">dx</span> near <span class=\"fl-inline\">x</span> receives the fraction <span class=\"fl-inline\">q_j(x)\\,dx</span> of the bullets from route <span class=\"fl-inline\">j</span>. As a fraction of <b>all</b> arrivals the same contribution is <span class=\"fl-inline\">P_j(x)\\,dx=w_j q_j(x)\\,dx</span>.</p>",
     "heading": "Preparation, assumptions, and notation"
    },
    {
@@ -70,7 +70,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>Partition the event \"a bullet arrives near <i>x</i>\" into the disjoint events \"it passed slit 1\" and \"it passed slit 2.\" For disjoint classical alternatives the ordinary probability sum rule applies. Since each <i>q<sub>j</sub></i> integrates to one and the source weights satisfy <i>w<sub>1</sub>+w<sub>2</sub>=1</i>, the both-open density is normalized. Separately measured one-slit curves are conditional densities and must be multiplied by the appropriate source weights before being inserted into this sum. The resulting curves can overlap, but they cannot produce a phase-dependent cross term.</p>",
+    "body": "<p>Partition the event “a bullet arrives in interval <span class=\"fl-inline\">B</span>” according to the route. Even where both routes can send bullets to the same interval, the two sets of impacts are disjoint. Their probabilities add.</p><span class=\"fl-display\">\\Pr(B)=\\sum_{j=1}^2w_j\\int_B q_j(x)\\,dx.</span><p>A histogram measured with the other opening closed can stand in for <span class=\"fl-inline\">q_j</span> only if closing it leaves the distribution for route <span class=\"fl-inline\">j</span> unchanged. Normalize that histogram within the route, then multiply it by the route fraction for both openings together.</p>",
     "heading": "Derivation"
    },
    {
@@ -78,7 +78,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "What we can measure"
    },
    {
-    "body": "<p>Every bin count is nonnegative and <i>∫ P<sub>12</sub>(x) dx=w<sub>1</sub>+w<sub>2</sub>=1</i>. Conditioning on route 1 recovers <i>q<sub>1</sub></i>, while blocking slit 2 requires the source normalization to be updated for the new apparatus. If the two humps overlap, their weighted values still add without alternating excesses and deficits.</p>",
+    "body": "<p>Every bin count is nonnegative. Integrating a single contribution over the whole screen gives <span class=\"fl-inline\">\\int P_j(x)\\,dx=w_j</span>, so the total integral is <span class=\"fl-inline\">w_1+w_2=1</span>. Conditioning on route 1 divides <span class=\"fl-inline\">P_1</span> by <span class=\"fl-inline\">w_1</span> and recovers <span class=\"fl-inline\">q_1</span>. If an opening is blocked, update the weights before predicting the new distribution.</p>",
     "heading": "Independent checks"
    },
    {
@@ -95,8 +95,8 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Application"
    },
    {
-    "body": "<p>The symbols in the classical bullet sum need one careful normalization convention. Let <i>w<sub>1</sub></i> and <i>w<sub>2</sub></i> be the probabilities that a detected bullet uses slit 1 or slit 2 when both slits are open, with <i>w<sub>1</sub>+w<sub>2</sub>=1</i>. Let <i>q<sub>j</sub>(x)</i> be the conditional impact density given route <i>j</i>, so each <i>q<sub>j</sub></i> integrates to one. The joint, subnormalized contributions are <i>P<sub>j</sub>(x)=w<sub>j</sub>q<sub>j</sub>(x)</i>. Therefore <i>P<sub>12</sub>=P<sub>1</sub>+P<sub>2</sub></i> integrates to one. If one instead calls the separately normalized one-slit curves <i>P<sub>1</sub></i> and <i>P<sub>2</sub></i>, weights must be written explicitly. This distinction repairs the apparent contradiction between two unit-normalized one-slit curves and one unit-normalized sum.</p><p>Quantum mechanics assigns a de Broglie wavelength even to a macroscopic bullet, but that does not make ordinary bullets a practical interference source. Their enormous momentum makes <i>λ=h/p</i> extraordinarily small, so the predicted fringe spacing <i>λ L/d</i> is far below any realistic control of slit edges, source coherence, vibration, or detector pixels. Environmental collisions also record path information almost immediately. The classical bullet curve is thus an excellent coarse-grained limit, not a claim that matter waves abruptly cease above an arbitrary size.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-01T-08-10.webp\" alt=\"Bullets Two Slit · S · localized impacts form the sum of two single-slit distributions\"></button><figcaption>Exclusive bullet paths generate an additive two-hump probability distribution.</figcaption></figure>",
-    "heading": "Working through the argument"
+    "body": "<p>Suppose the two one-slit histograms have each been divided by their own number of impacts. Adding them directly gives area two. The histogram of all arrivals, normalized once, must have area one. For <span class=\"fl-inline\">N</span> arrivals with both openings available the count near <span class=\"fl-inline\">x</span> is approximately</p><span class=\"fl-display\">Nw_1q_1(x)\\,dx+Nw_2q_2(x)\\,dx.</span><p>Dividing by <span class=\"fl-inline\">N</span> recovers the weighted sum. It can have two broad humps or a single merged peak, but changing a relative wave phase cannot alter this classical count.</p><p>Macroscopic projectiles also have a de Broglie wavelength <span class=\"fl-inline\">\\lambda=h/p</span>. Their large momenta make the angular spacing <span class=\"fl-inline\">\\lambda/d</span> for coherent alternatives separated by <span class=\"fl-inline\">d</span> extraordinarily small. Source coherence, slit tolerances, vibration and detector resolution all matter. Environmental collisions can also record the route. These effects explain the success of the classical calculation without requiring a sharp mass cutoff for wave behavior.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-01T-08-10.webp\" alt=\"Bullets Two Slit · S · localized impacts form the sum of two single-slit distributions\"></button><figcaption>Exclusive bullet paths generate an additive two-hump probability distribution.</figcaption></figure>",
+    "heading": "Why the two curves add"
    },
    {
     "body": "<p>Of the projectiles that reach a screen, 60 percent came through opening 1. A narrow strip catches 10 percent of those and 30 percent of the projectiles from opening 2. If a projectile hits the strip, how likely is it to have used opening 1?</p><p>Imagine 1000 arrivals. Opening 1 accounts for 600, of which about 60 hit the strip. Opening 2 supplies 400, of which about 120 hit it. These are disjoint sets of events, so their expected counts add.</p><span class=\"fl-display\">P(1\\mid\\mathrm{strip})=\\frac{0.60(0.10)}{0.60(0.10)+0.40(0.30)}=\\frac13.</span><p>A route used by most of the projectiles accounts for only a third of the hits in this strip. A route label is meaningful in the classical model before anyone sorts the records.</p>",
@@ -108,6 +108,12 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The common fraction cancels between numerator and denominator. The probability for opening 1 given the hit returns to 0.60. Hitting this particular strip provides no new evidence favoring one opening over the other.</p>"
+   },
+   {
+    "heading": "Self-check · Normalization after selection",
+    "kind": "check",
+    "body": "<p>A screen records 800 impacts, 200 via route 1 and 600 via route 2. A strip catches 40 impacts from each route. What are the two conditional fractions and the strip's share of the total? How would an equal average of the conditional fractions go wrong?</p>",
+    "answer": "<p>The conditional fractions are <span class=\"fl-inline\">40/200=1/5</span> and <span class=\"fl-inline\">40/600=1/15</span>. Route 1 supplied one quarter of the arrivals, so</p><span class=\"fl-display\">\\Pr(\\text{strip})=\\frac14\\frac15+\\frac34\\frac1{15}=\\frac1{10}.</span><p>This agrees with <span class=\"fl-inline\">80/800</span>. An equal average gives <span class=\"fl-inline\">2/15</span> because it gives the less frequent route too much weight.</p>"
    }
   ]
  },
@@ -228,7 +234,7 @@ Feynman.add('3-01', 'lessons', [
     "body": "<p>How do complex probability amplitudes encode path length, electron wavelength, fringe spacing, and visibility?</p>"
    },
    {
-    "body": "<p>Represent the contribution from path <i>j</i> by <i>φ<sub>j</sub>=a<sub>j</sub> </i><span class=\"fl-inline\">e^{i\\theta_j}</span>. The relative phase, not the global phase, controls the cross term. In the far field a path difference <i>Δ ℓ</i> produces approximately <i>δ=2πΔℓ/λ</i>, with electron de Broglie wavelength <i>λ=h/p</i>.</p>",
+    "body": "<p>Let <span class=\"fl-inline\">\\phi_j=a_j e^{i\\theta_j}</span> with <span class=\"fl-inline\">a_j\\ge0</span> be the electron amplitude for reaching one point via path <span class=\"fl-inline\">j</span>. A common phase cancels when the total amplitude is squared. The relative phase <span class=\"fl-inline\">\\delta=\\theta_2-\\theta_1</span> remains. In the far field, a path difference <span class=\"fl-inline\">\\Delta\\ell</span> contributes <span class=\"fl-inline\">2\\pi\\Delta\\ell/\\lambda</span>, with <span class=\"fl-inline\">\\lambda=h/p</span>.</p>",
     "heading": "Preparation, assumptions, and notation"
    },
    {
@@ -236,7 +242,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>Multiply the total amplitude by its complex conjugate. The self-products give the one-path probabilities; the mixed products form <i>2a<sub>1</sub>a<sub>2</sub>cosδ</i>. For slit separation <i>d</i>, screen distance <i>L</i>, and small transverse coordinate <i>x</i>, the far-field path difference is approximately <i>dx/L</i>. Adjacent maxima differ in phase by <i>2π</i>, so the fringe spacing is <i>Δ x≈λ L/d</i>. Unequal amplitudes prevent complete cancellation and give visibility <i>V=2a<sub>1</sub>a<sub>2</sub>/(a<sub>1</sub><sup>2</sup>+a<sub>2</sub><sup>2</sup>)</i>.</p>",
+    "body": "<p>Multiply <span class=\"fl-inline\">\\phi_1+\\phi_2</span> by its complex conjugate. The two mixed terms are conjugates.</p><span class=\"fl-display\">\\phi_1^*\\phi_2+\\phi_2^*\\phi_1=2a_1a_2\\cos\\delta.</span><p>At fixed amplitudes the maximum and minimum are <span class=\"fl-inline\">(a_1+a_2)^2</span> and <span class=\"fl-inline\">(a_1-a_2)^2</span>. Their difference divided by their sum gives the visibility</p><span class=\"fl-display\">V=\\frac{P_{\\max}-P_{\\min}}{P_{\\max}+P_{\\min}}</span><span class=\"fl-display\">=\\frac{2a_1a_2}{a_1^2+a_2^2}.</span><p>For slit separation <span class=\"fl-inline\">d</span>, screen distance <span class=\"fl-inline\">L</span> and small transverse offset <span class=\"fl-inline\">x</span>, choose the sign of <span class=\"fl-inline\">x</span> so that <span class=\"fl-inline\">\\Delta\\ell\\simeq dx/L</span>. A change of one wavelength takes the relative phase through <span class=\"fl-inline\">2\\pi</span>. The fringe spacing is therefore <span class=\"fl-inline\">\\Delta x\\simeq\\lambda L/d</span> if the envelope changes slowly.</p>",
     "heading": "Derivation"
    },
    {
@@ -270,6 +276,17 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The tracked fringe moves one full spacing toward decreasing <span class=\"fl-inline\">x</span>. In a periodic pattern each maximum then occupies the previous position of a neighbor. The final intensities at every point are the same as at the start because <span class=\"fl-inline\">e^{2\\pi i}=1</span>.</p>"
+   },
+   {
+    "heading": "Worked example - Unequal beams at a dark fringe",
+    "kind": "example",
+    "body": "<p>Two paths in a coherent electron interferometer contribute single-path count rates of <span class=\"fl-inline\">900</span> and <span class=\"fl-inline\">100</span> per minute to one detector. Vary their relative phase without changing either transmission. What range of rates and what visibility should the detector show?</p><p><b>Solution.</b> The amplitudes scale as the square roots of the rates, giving magnitudes <span class=\"fl-inline\">30</span> and <span class=\"fl-inline\">10</span> in common units. At the two phase extremes,</p><span class=\"fl-display\">R_{\\max}=(30+10)^2=1600\\ \\mathrm{min}^{-1},</span><span class=\"fl-display\">R_{\\min}=(30-10)^2=400\\ \\mathrm{min}^{-1}.</span><p>The visibility is <span class=\"fl-inline\">1200/2000=0.60</span>. The minimum stays positive even with perfect coherence. Averaging over a complete phase cycle gives <span class=\"fl-inline\">1000</span> per minute, the sum of the single-path rates.</p>"
+   },
+   {
+    "heading": "Self-check · Balancing the arms",
+    "kind": "check",
+    "body": "<p>A filter cuts the stronger path's count rate to one ninth of its previous value without disturbing phase coherence. What happens to the maximum rate and visibility?</p>",
+    "answer": "<p>The filter cuts the amplitude by a factor of three. Both magnitudes now equal <span class=\"fl-inline\">10</span>, so the extrema are <span class=\"fl-inline\">(10+10)^2=400</span> and <span class=\"fl-inline\">(10-10)^2=0</span> per minute. The visibility reaches one even though the maximum count rate fell by a factor of four.</p>"
    }
   ]
  },
