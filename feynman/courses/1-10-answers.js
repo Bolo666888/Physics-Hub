@@ -334,7 +334,7 @@ Feynman.add('1-10', 'answers', {
   "page": 12,
   "why": "<p>Put <span class=\"fl-inline\">R=M_i/M_f</span>. Compare the velocity gains for <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">2R</span> at the same exhaust speed.</p><span class=\"fl-display\">\\Delta v(2R)-\\Delta v(R)</span><span class=\"fl-display\">=v_e[\\ln(2R)-\\ln R]=v_e\\ln2.</span><p>Every doubling gives the same additional speed. A rocket must carry extra propellant while accelerating the propellant it will use later.</p>",
   "other": {
-   "B": "<p>The logarithm does not preserve simple multiplication: <i>ln(2R)ne2ln R</i> in general.</p>",
+   "B": "<p>In general <span class=\"fl-inline\">\\ln(2R)\\ne2\\ln R</span>. For example, at <span class=\"fl-inline\">R=4</span> the new logarithm is <span class=\"fl-inline\">\\ln8=3\\ln2</span>, while twice the original would be <span class=\"fl-inline\">\\ln16=4\\ln2</span>.</p>",
    "C": "<p>The added delta-v is about <i>0.693v<sub>e</sub></i>, not <i>2v<sub>e</sub></i>.</p>",
    "D": "<p>Momentum conservation is precisely what produces the rocket equation; it does not make mass ratio irrelevant.</p>"
   }

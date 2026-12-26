@@ -646,7 +646,7 @@ Feynman.add('1-10', 'practice', {
    "id": "FRQ-07",
    "page": 16,
    "title": "Galilean relativity and sticking",
-   "prompt": "<p>Two equal <i>0.40 kg</i> carts have laboratory velocities <i>+5.0 m/s</i> and <i>-1.0 m/s</i> and then stick.</p><p><b>(a)</b> Choose the inertial frame moving with the second cart initially and find both initial velocities in that frame. [2 points]</p><p><b>(b)</b> Use momentum conservation in that frame to find the stuck velocity there. [3 points]</p><p><b>(c)</b> Transform the result back to the laboratory and verify it directly from laboratory momentum. [3 points]</p><p><b>(d)</b> Derive <b><i>P</i></b><i>'=</i><b><i>P</i></b><i>-M</i><b><i>u</i></b> for a fixed-mass system and explain why momentum conservation holds in both frames even though <b><i>P</i></b><i>'ne</i><b><i>P</i></b>. [4 points]</p>",
+   "prompt": "<p>Two equal <i>0.40 kg</i> carts have laboratory velocities <i>+5.0 m/s</i> and <i>-1.0 m/s</i> and then stick.</p><p><b>(a)</b> Choose the inertial frame moving with the second cart initially and find both initial velocities in that frame. [2 points]</p><p><b>(b)</b> Use momentum conservation in that frame to find the stuck velocity there. [3 points]</p><p><b>(c)</b> Transform the result back to the laboratory and verify it directly from laboratory momentum. [3 points]</p><p><b>(d)</b> For a fixed system of total mass <span class=\"fl-inline\">M</span>, derive <span class=\"fl-inline\">\\mathbf P'=\\mathbf P-M\\mathbf u</span> for a Galilean frame change at constant velocity <span class=\"fl-inline\">\\mathbf u</span>. Explain why both frames agree about momentum conservation even when <span class=\"fl-inline\">\\mathbf P'\\ne\\mathbf P</span>. [4 points]</p>",
    "section": "3"
   },
   {
