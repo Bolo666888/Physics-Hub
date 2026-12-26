@@ -101,7 +101,7 @@ Feynman.add('1-12', 'lessons', [
     "answer": "<p><b>Answer.</b> <i>2 N</i>, not <i>10 N</i>. Static friction supplies what is needed for no relative motion, up to the approximate maximum.</p>"
    },
    {
-    "heading": "Worked Example · Which pull angle gives the largest acceleration?",
+    "heading": "Worked Example 5B · Which pull angle gives the largest acceleration?",
     "kind": "example",
     "body": "<p>The <span class=\"fl-inline\">12.0\\,\\mathrm{kg}</span> crate is already sliding to the right on a level floor. Keep the pull at <span class=\"fl-inline\">F=50.0\\,\\mathrm N</span> and <span class=\"fl-inline\">\\mu_k=0.300</span>. Choose an angle <span class=\"fl-inline\">0\\le\\theta\\le90^\\circ</span> above the horizontal. Which angle maximizes the rightward acceleration while the crate stays in contact?</p><p><b>Solution.</b> Vertical balance gives <span class=\"fl-inline\">N=mg-F\\sin\\theta</span>. Subtract kinetic friction from the horizontal pull.</p><span class=\"fl-display\">ma_x=F(\\cos\\theta+\\mu_k\\sin\\theta)-\\mu_kmg</span><p>The bracket is the dot product of the unit direction of the pull with <span class=\"fl-inline\">(1,\\mu_k)</span>. The largest value occurs when the vectors are parallel.</p><span class=\"fl-display\">\\theta_*=\\tan^{-1}\\mu_k\\simeq16.7^\\circ,\\qquad \\max(\\cos\\theta+\\mu_k\\sin\\theta)=\\sqrt{1+\\mu_k^2}</span><span class=\"fl-display\">a_{\\max}=\\frac{50.0\\sqrt{1+0.300^2}}{12.0}-0.300(9.81)\\simeq1.41\\,\\mathrm{m/s^2}</span><p>The pull is smaller than the weight, so the normal force stays positive for every angle considered. This maximum exceeds the <span class=\"fl-inline\">1.22</span> and <span class=\"fl-inline\">1.29\\,\\mathrm{m/s^2}</span> results for horizontal and <span class=\"fl-inline\">30^\\circ</span> pulls.</p>"
    },
@@ -160,7 +160,7 @@ Feynman.add('1-12', 'lessons', [
     "answer": "<p><b>Answer.</b> No. Stable equilibrium corresponds to a local minimum of potential, whose numerical zero is conventional. The force depends on the slope <i>dU/dr</i>, not the absolute value of <i>U</i>.</p>"
    },
    {
-    "heading": "Worked example - Equal displacements on opposite sides of the well",
+    "heading": "Worked example 7A - Equal displacements on opposite sides of the well",
     "kind": "example",
     "body": "<p><b>Problem.</b> Use the Lennard-Jones parameters of Example 6. Compare the exact energy costs of increasing and decreasing the spacing by <span class=\"fl-inline\">0.0500\\,\\mathrm{nm}</span>. Would the local spring model distinguish them?</p><p><b>Solution.</b> Write <span class=\"fl-inline\">y=r/r_0</span>. Since <span class=\"fl-inline\">(\\sigma/r_0)^6=1/2</span> and <span class=\"fl-inline\">U(r_0)=-\\varepsilon</span>, completing the square gives</p><span class=\"fl-display\">\\frac{U(r)-U(r_0)}{\\varepsilon}=(y^{-6}-1)^2.</span><p>For extension <span class=\"fl-inline\">y=8/7</span>, the cost is <span class=\"fl-inline\">0.304\\varepsilon</span>. For compression <span class=\"fl-inline\">y=6/7</span>, the cost is <span class=\"fl-inline\">2.32\\varepsilon</span>. The repulsive side is much steeper.</p><p>The quadratic model uses the curvature of Example 6 and gives the same result on both sides,</p><span class=\"fl-display\">\\frac{k_{\\rm eff}x^2}{2\\varepsilon}=36\\left(\\frac{x}{r_0}\\right)^2=\\frac{36}{49}\\simeq0.735.</span><p>The discrepancy tests how far a local expansion can be trusted. The slight rounding of the stiffness in Example 6A is much smaller than this effect.</p>"
    },

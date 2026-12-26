@@ -413,7 +413,7 @@ Feynman.add('1-03', 'lessons', [
     "heading": "Common misconceptions"
    },
    {
-    "heading": "Worked Example · Relate pressure loss to pumping power",
+    "heading": "Worked Example 11A · Relate pressure loss to pumping power",
     "kind": "example",
     "body": "<p>For the thick liquid above, take <span class=\"fl-inline\">\\mu=1.0\\,\\mathrm{Pa\\,s}</span> and mean speed <span class=\"fl-inline\">v=1.0\\,\\mathrm{m/s}</span> in a horizontal pipe of diameter <span class=\"fl-inline\">D=0.010\\,\\mathrm m</span>. Use the fully developed laminar relation <span class=\"fl-inline\">\\Delta p=32\\mu v l/D^2</span> over length <span class=\"fl-inline\">l=1.0\\,\\mathrm m</span>. What mechanical power must reach the liquid to overcome the pressure drop?</p><p><b>Solution.</b> The Reynolds number of 10 is consistent with laminar flow. Neglect entrance effects. The pressure drop and volume flow are</p><span class=\"fl-display\">\\Delta p=\\frac{32(1.0)(1.0)(1.0)}{(0.010)^2}\\,\\mathrm{Pa}=3.2\\times10^5\\,\\mathrm{Pa}</span><span class=\"fl-display\">Q=v\\frac{\\pi D^2}{4}\\simeq7.85\\times10^{-5}\\,\\mathrm{m^3/s}.</span><p>The pump does work <span class=\"fl-inline\">\\Delta p</span> per volume displaced, so <span class=\"fl-inline\">P=\\Delta p\\,Q\\simeq25\\,\\mathrm W</span>. A real drive would also need to supply its own losses. The water example has a very different Reynolds number, so applying the same laminar law to it would require separate justification.</p>"
    },

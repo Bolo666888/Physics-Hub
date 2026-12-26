@@ -208,7 +208,7 @@ Feynman.add('1-10', 'lessons', [
     "answer": "<p><b>Answer:</b> With positive masses, the final velocity is a weighted average of the two initial velocities, so it lies between them. If extra internal energy drives an explosion rather than simple sticking, the objects need not share one final velocity and this conclusion does not apply.</p>"
    },
    {
-    "heading": "Worked Example · Remove a common velocity offset",
+    "heading": "Worked Example 8B · Remove a common velocity offset",
     "kind": "example",
     "body": "<p>Use the recoil measurements <span class=\"fl-inline\">+0.842</span> and <span class=\"fl-inline\">-0.834\\,\\mathrm{m/s}</span> for equal <span class=\"fl-inline\">0.2500\\,\\mathrm{kg}</span> carts. A stationary marker processed by the same tracking program appears to move at <span class=\"fl-inline\">+0.004\\,\\mathrm{m/s}</span>. Suppose the same additive offset affects all three readings. What are the corrected total momentum and the speed of separation?</p><p><b>Solution.</b> Subtract the marker reading from both signed velocities.</p><span class=\"fl-display\">v_1=0.842-0.004=0.838\\,\\mathrm{m/s}</span><span class=\"fl-display\">v_2=-0.834-0.004=-0.838\\,\\mathrm{m/s}</span><p>The corrected total momentum vanishes to the displayed precision. The original excess was <span class=\"fl-inline\">2m(0.004\\,\\mathrm{m/s})=0.0020\\,\\mathrm{kg\\,m/s}</span>. The separation speed is unchanged.</p><span class=\"fl-display\">v_1-v_2=0.838-(-0.838)=1.676\\,\\mathrm{m/s}</span><p>A common translation of the tracking frame affects the sum of velocities and cancels from their difference.</p>"
    },

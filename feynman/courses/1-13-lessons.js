@@ -76,7 +76,7 @@ Feynman.add('1-13', 'lessons', [
     "answer": "<p><b>Answer:</b> At every instant the gravitational force is radial and the velocity is tangential, so <b><i>F</i></b><i>·</i><b><i>v</i></b><i>=0</i>. Its speed and kinetic energy remain constant even though its velocity direction changes.</p>"
    },
    {
-    "heading": "Worked Example · Is the speed enough to stay on the track?",
+    "heading": "Worked Example 5B · Is the speed enough to stay on the track?",
     "kind": "example",
     "body": "<p>A small sliding block starts from rest and enters the inside of a vertical circular loop of radius <span class=\"fl-inline\">R</span> on a fixed, smooth track. The track can push the block inward but cannot pull it. How high above the bottom must the starting point be for the block just to maintain contact through the top?</p><p><b>Solution.</b> At the top, take inward to be downward. Weight and the normal force both point inward. The required acceleration is <span class=\"fl-inline\">v_{\\rm top}^2/R</span>.</p><span class=\"fl-display\">mg+N=\\frac{mv_{\\rm top}^2}{R},\\qquad N\\ge0</span><p>The smallest admissible speed at the top obeys <span class=\"fl-inline\">v_{\\rm top}^2=gR</span>. The track does no work. Use energy conservation from release height <span class=\"fl-inline\">H</span> to the top at height <span class=\"fl-inline\">2R</span>.</p><span class=\"fl-display\">mgH=2mgR+\\tfrac12m v_{\\rm top}^2,\\qquad H_{\\min}=\\frac52 R</span><p>The block moves faster below the top and the inward component of weight is smaller there, so those points require a larger positive reaction. The top sets the limiting condition.</p>"
    },
@@ -370,7 +370,7 @@ Feynman.add('1-13', 'lessons', [
     "major": true
    },
    {
-    "heading": "Worked Example · Compare two straight tunnels in a uniform sphere",
+    "heading": "Worked Example 18B · Compare two straight tunnels in a uniform sphere",
     "kind": "example",
     "body": "<p>Take the same nonrotating uniform sphere and a frictionless straight guide along a chord whose midpoint is distance <span class=\"fl-inline\">b&lt;R</span> from the center. Neglect the mass removed for the tunnel. If a particle starts at rest at one surface endpoint, how long does it take to reach the other relative to a diameter tunnel?</p><p><b>Solution.</b> Measure <span class=\"fl-inline\">s</span> along the chord from its midpoint. Resolve the radius vector as <span class=\"fl-inline\">\\mathbf r=\\mathbf b+s\\hat{\\mathbf t}</span>, where <span class=\"fl-inline\">\\mathbf b\\cdot\\hat{\\mathbf t}=0</span>. The guide balances the perpendicular part of gravity. Project the linear interior field along the guide.</p><span class=\"fl-display\">\\ddot s=-\\frac{GM}{R^3}\\mathbf r\\cdot\\hat{\\mathbf t}=-\\frac{GM}{R^3}s</span><p>The endpoint is at <span class=\"fl-inline\">s_0=\\sqrt{R^2-b^2}</span>. With zero initial velocity,</p><span class=\"fl-display\">s(t)=s_0\\cos(\\omega t),\\qquad \\omega=\\sqrt{GM/R^3}.</span><p>Reaching <span class=\"fl-inline\">-s_0</span> takes <span class=\"fl-inline\">\\pi/\\omega</span>, half a period, for every such chord. A shorter path comes with a smaller maximum speed. The equality depends on the linear field of uniform density.</p>"
    },
