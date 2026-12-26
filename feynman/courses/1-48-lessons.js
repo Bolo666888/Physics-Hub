@@ -207,7 +207,7 @@ Feynman.add('1-48', 'lessons', [
     "heading": "Self-check - Equal phase speeds, unequal delays",
     "kind": "check",
     "body": "<p>Two transparent slabs each have thickness <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">n=1.5</span> at the same carrier frequency <span class=\"fl-inline\">\\omega_0</span>. There <span class=\"fl-inline\">\\omega_0\\,dn/d\\omega</span> equals <span class=\"fl-inline\">0</span> in A and <span class=\"fl-inline\">0.1</span> in B. Which pulse arrives later and by how much? Assume identical narrow incident pulses with negligible distortion and reflection.</p>",
-    "answer": "<p>The group indices are <span class=\"fl-inline\">1.5</span> and <span class=\"fl-inline\">1.6</span>. The envelope takes <span class=\"fl-inline\">Ln_g/c</span> to cross, so B delays the pulse by an additional <span class=\"fl-inline\">0.1L/c</span>. Both slabs give the same carrier phase shift at <span class=\"fl-inline\">\\omega_0</span>.</p>"
+    "answer": "<p>Use <span class=\"fl-inline\">n_g=n+\\omega\\,dn/d\\omega</span> for the envelope. At the carrier frequency the group indices are <span class=\"fl-inline\">1.50</span> and <span class=\"fl-inline\">1.60</span>. Subtract the crossing times,</p><span class=\"fl-display\">t_B-t_A=\\frac{L}{c}(n_{g,B}-n_{g,A})=\\frac{0.10L}{c}.</span><p>The pulse in B arrives later. The carrier still accumulates the same phase <span class=\"fl-inline\">n\\omega_0L/c</span> in both slabs, since their phase indices agree at <span class=\"fl-inline\">\\omega_0</span>.</p>"
    }
   ]
  },
@@ -246,7 +246,7 @@ Feynman.add('1-48', 'lessons', [
     "heading": "Self-check · Changing the mean momentum",
     "kind": "check",
     "body": "<p>Leave the initial Gaussian width and covariance unchanged and multiply the initial wavefunction by <span class=\"fl-inline\">e^{ik_bx}</span>. What happens to its center velocity and doubling time in the nonrelativistic regime?</p>",
-    "answer": "<p>All wave numbers shift by <span class=\"fl-inline\">k_b</span>, so the mean momentum increases by <span class=\"fl-inline\">\\hbar k_b</span> and the velocity changes by <span class=\"fl-inline\">\\hbar k_b/m</span>. The momentum variance remains fixed. The packet follows a shifted trajectory with the same <span class=\"fl-inline\">t_2</span>, since its spreading depends on differences of velocities.</p>"
+    "answer": "<p>Each wave number gains <span class=\"fl-inline\">k_b</span>. For a free nonrelativistic particle the velocity is <span class=\"fl-inline\">\\hbar k/m</span>, so</p><span class=\"fl-display\">\\bar v'=\\bar v+\\frac{\\hbar k_b}{m},\\qquad \\operatorname{Var}(v')=\\operatorname{Var}(v).</span><p>Adding one velocity to every component leaves all velocity differences unchanged. The center shifts by <span class=\"fl-inline\">\\hbar k_b t/m</span> relative to the old trajectory. The initial width, velocity spread and covariance governing expansion are unchanged, so the doubling time <span class=\"fl-inline\">t_2</span> also stays fixed.</p>"
    }
   ]
  },
@@ -280,7 +280,7 @@ Feynman.add('1-48', 'lessons', [
     "heading": "Self-check · Where does the crest go?",
     "kind": "check",
     "body": "<p>For <span class=\"fl-inline\">\\mathbf k=(3,4,0)\\,\\mathrm{m^{-1}}</span> and <span class=\"fl-inline\">\\omega=1700\\,\\mathrm{rad/s}</span>, a line of sensors lies along the <span class=\"fl-inline\">x</span> axis. How fast does a fixed crest cross the line? Compare this with its normal propagation speed.</p>",
-    "answer": "<p>On the sensor line, <span class=\"fl-inline\">y=z=0</span>. Constant phase requires <span class=\"fl-inline\">3x-1700t</span> to stay fixed when <span class=\"fl-inline\">x</span> is in metres and <span class=\"fl-inline\">t</span> in seconds. The intersection speed is <span class=\"fl-inline\">1700/3\\simeq567\\,\\mathrm{m/s}</span>. The wavefront itself moves along <span class=\"fl-inline\">(3/5,4/5,0)</span> at <span class=\"fl-inline\">340\\,\\mathrm{m/s}</span>. An intersection can sweep along an oblique line faster than the wave advances along its normal.</p>"
+    "answer": "<p>On the sensor line <span class=\"fl-inline\">y=z=0</span>, a crest obeys <span class=\"fl-inline\">3x-1700t=\\text{constant}</span> in SI units. Compare the speed of its intersection with the line to the speed normal to the wavefront,</p><span class=\"fl-display\">v_{\\rm line}=\\frac{\\omega}{k_x}=\\frac{1700}{3}\\,\\mathrm{m/s}\\approx567\\,\\mathrm{m/s},</span><span class=\"fl-display\">v_{\\rm normal}=\\frac{\\omega}{|\\mathbf k|}=\\frac{1700}{5}\\,\\mathrm{m/s}=340\\,\\mathrm{m/s}.</span><p>The front advances along <span class=\"fl-inline\">(3/5,4/5,0)</span>. Only <span class=\"fl-inline\">3/5</span> of a displacement along the sensor line projects onto this normal, so the intersection moves faster.</p>"
    }
   ]
  },

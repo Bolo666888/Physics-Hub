@@ -156,7 +156,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Self-check · A pressure maximum at a wall",
     "kind": "check",
     "body": "<p>A wave like the one above reflects perfectly from a rigid wall. What rms pressure and normal velocity does a sensor at the wall measure? How much acoustic power per unit area crosses the wall?</p>",
-    "answer": "<p>The reflected pressure has the incident sign and the reflected velocity has the opposite sign. At the wall <span class=\"fl-inline\">P_{\\rm rms}=0.400\\,\\mathrm{Pa}</span> and <span class=\"fl-inline\">u=0</span> at every instant. Therefore <span class=\"fl-inline\">\\langle P_eu\\rangle=0</span>. Using the total pressure in <span class=\"fl-inline\">P_{\\rm rms}^2/Z</span> would wrongly treat two counterpropagating waves as a single traveling wave.</p>"
+    "answer": "<p>At a rigid wall the incident and reflected pressure waves arrive in phase, and their normal velocities cancel. Thus <span class=\"fl-inline\">P_{\\rm rms}=2(0.200\\,\\mathrm{Pa})=0.400\\,\\mathrm{Pa}</span> while <span class=\"fl-inline\">u_n=0</span> at all times. The normal intensity is</p><span class=\"fl-display\">I_n=\\langle P_e u_n\\rangle=0.</span><p>Using <span class=\"fl-inline\">P_{\\rm rms}^2/Z</span> with the total pressure would treat a standing wave as a single traveling wave. The two traveling components carry equal and opposite power.</p>"
    }
   ]
  },
@@ -209,7 +209,7 @@ Feynman.add('1-47', 'lessons', [
     "heading": "Self-check · Reversing the interface",
     "kind": "check",
     "body": "<p>Send the wave from the high-impedance side of the same boundary. What changes in the reflected pressure? Does the same fraction of incident power get through?</p>",
-    "answer": "<p>Exchanging the impedances changes <span class=\"fl-inline\">r</span> to <span class=\"fl-inline\">-1/2</span>. A compression now reflects as a rarefaction. The transmitted pressure amplitude is <span class=\"fl-inline\">P_i/2</span>. The ratio of incident to transmitted impedance is now three, so <span class=\"fl-inline\">I_t/I_i=3(1/2)^2=3/4</span> as before. Equal impedances would give <span class=\"fl-inline\">r=0</span> from either side.</p>"
+    "answer": "<p>The incident impedance is now three times the transmitted impedance. The pressure coefficients at normal incidence are</p><span class=\"fl-display\">r=\\frac{Z_t-Z_i}{Z_t+Z_i}=-\\tfrac12,\\qquad t=1+r=\\tfrac12.</span><p>A compression reflects as a rarefaction. The transmitted pressure is <span class=\"fl-inline\">P_i/2</span>. Correct for the different impedances when comparing powers,</p><span class=\"fl-display\">\\frac{I_t}{I_i}=\\frac{Z_i}{Z_t}|t|^2=3\\left(\\tfrac12\\right)^2=\\tfrac34.</span><p>The same fraction gets through in either direction. The reflected fraction is <span class=\"fl-inline\">1/4</span> in both cases, although the pressure reflection coefficient changes sign.</p>"
    }
   ]
  },
@@ -267,7 +267,7 @@ Feynman.add('1-47', 'lessons', [
     "body": "<p>At fixed temperature and composition in an ideal gas, why does changing the equilibrium pressure not independently change <span class=\"fl-inline\">c_s</span>?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p>Doubling the pressure also doubles the density since <span class=\"fl-inline\">P/\\rho=RT/\\mu</span>. For the same heat-capacity ratio the speed obeys <span class=\"fl-inline\">c_s^2=\\gamma P/\\rho</span>, so these two changes cancel. The pressure oscillations of the sound wave itself can still be approximately adiabatic.</p>"
+    "answer": "<p>Sound propagation can be approximately adiabatic even when we compare two equilibrium gases at the same temperature. The adiabatic derivative gives <span class=\"fl-inline\">c_s^2=\\gamma P/\\rho</span>. For an ideal gas of molar mass <span class=\"fl-inline\">\\mu</span> at temperature <span class=\"fl-inline\">T</span>,</p><span class=\"fl-display\">\\frac P\\rho=\\frac{RT}{\\mu}\\quad\\Longrightarrow\\quad c_s=\\sqrt{\\frac{\\gamma RT}{\\mu}}.</span><p>Doubling the equilibrium pressure doubles the density. Their ratio stays fixed, so the speed is unchanged when composition and <span class=\"fl-inline\">\\gamma</span> stay fixed.</p>"
    }
   ]
  },
