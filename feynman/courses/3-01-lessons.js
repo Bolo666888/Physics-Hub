@@ -16,7 +16,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>Begin with an operational fact: similarly prepared atoms do not always yield the same result for every measurement, yet their long-run frequencies are stable. Assign a complex amplitude <i>ψ<sub>a</sub></i> to each outcome <i>a</i> allowed by the chosen measurement <i>M</i>. The probability rule takes the absolute square, so phases can influence later interference while each final probability is real and nonnegative. Normalization expresses certainty that one exhaustive outcome occurs. Classical mechanics may emerge for coarse variables when many rapidly varying phases average out, but imposing an unseen precise orbit is an additional hypothesis rather than a consequence of the observed statistics.</p>",
+    "body": "<p>Prepare the system by the same procedure <span class=\"fl-inline\">\\mathcal P</span> and use the same measurement <span class=\"fl-inline\">\\mathcal M</span> each time. A particular trial gives a definite record <span class=\"fl-inline\">a</span>. Over many independent trials the relative frequencies approach stable probabilities. The rule <span class=\"fl-inline\">P(a)=|\\psi_a|^2</span> assigns these probabilities from a complex amplitude for each final record.</p><p>If the outcomes are exclusive and exhaustive, the sum of the probabilities is one. For unnormalized amplitudes <span class=\"fl-inline\">z_a</span> with at least one nonzero entry, a common normalization factor gives</p><span class=\"fl-display\">\\psi_a=\\frac{z_a}{\\sqrt{\\sum_b|z_b|^2}},\\qquad P(a)=\\frac{|z_a|^2}{\\sum_b |z_b|^2}.</span><p>A common phase <span class=\"fl-inline\">e^{i\\theta}</span> multiplies all the amplitudes without changing any probability. A relative phase can matter when a later measurement combines components. Rapidly varying phases can average out in coarse measurements, producing some familiar classical statistics. A precise unseen orbit would be an additional hypothesis.</p>",
     "heading": "Derivation"
    },
    {
@@ -50,6 +50,12 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>All ten independent trials must give the lower result, so the probability is <span class=\"fl-inline\">0.8^{10}\\simeq0.107</span>. That happens about once in nine or ten runs. A test of the model should examine many runs and their distribution of counts.</p>"
+   },
+   {
+    "heading": "Self-check · Normalize a source with losses",
+    "kind": "check",
+    "body": "<p>An apparatus predicts three distinct records with relative amplitudes <span class=\"fl-inline\">1+i</span>, <span class=\"fl-inline\">-2i</span> and <span class=\"fl-inline\">2</span> for upper, lower and lost. What fraction of launches click in the upper detector? What fraction of the detected events are upper clicks?</p>",
+    "answer": "<p>Squared magnitudes give weights <span class=\"fl-inline\">2,4,4</span>, for a total of ten. The upper probability per launch is <span class=\"fl-inline\">2/10=1/5</span>. Only six of the ten weight units correspond to detection.</p><span class=\"fl-display\">P(\\text{upper}\\mid\\text{detected})=\\frac{2/10}{(2+4)/10}=\\frac13</span><p>The two answers describe the same source with different denominators. Removing the loss channel changes the probability question.</p>"
    }
   ]
  },
@@ -134,7 +140,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>Superposition gives the total field before any intensity is calculated. Expanding the absolute square produces the interference term. For equal magnitudes <i>A</i> and phase difference <i>δ</i>, the intensity is <i>2A<sup>2</sup>(1+cosδ)=4A<sup>2</sup>cos<sup>2</sup>(δ/2)</i>. At <i>δ=0</i> the fields reinforce; at <i>δ=π</i> they cancel. Energy conservation is global: dark regions are balanced by brighter regions rather than energy being destroyed.</p>",
+    "body": "<p>Write the contributions as <span class=\"fl-inline\">h_j=A_j e^{i\\theta_j}</span> with <span class=\"fl-inline\">A_j\\ge0</span>, and put <span class=\"fl-inline\">\\delta=\\theta_2-\\theta_1</span>. Multiply the total field by its complex conjugate. The two mixed products are conjugates, so they combine to give a real cosine term.</p><span class=\"fl-display\">I_{12}=A_1^2+A_2^2+2A_1A_2\\cos\\delta</span><p>The largest and smallest readings are <span class=\"fl-inline\">(A_1+A_2)^2</span> and <span class=\"fl-inline\">(A_1-A_2)^2</span>. For equal magnitudes <span class=\"fl-inline\">A</span> the half-angle identity gives</p><span class=\"fl-display\">I_{12}=2A^2(1+\\cos\\delta)=4A^2\\cos^2(\\delta/2).</span><p>A phase difference of <span class=\"fl-inline\">\\pi</span> gives a true zero only if the magnitudes match. In a lossless interferometer with fixed incident power, cancellation at one output is balanced by reinforcement elsewhere.</p>",
     "heading": "Derivation"
    },
    {
@@ -168,6 +174,12 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Starting at <span class=\"fl-inline\">120^\\circ</span> gives <span class=\"fl-inline\">13+12\\cos210^\\circ\\simeq2.61</span>. Starting at <span class=\"fl-inline\">240^\\circ</span> gives <span class=\"fl-inline\">13+12\\cos330^\\circ\\simeq23.39</span>. A controlled phase change turns the missing sign information into a measurable intensity difference.</p>"
+   },
+   {
+    "heading": "Self-check · Unequal waves or lost coherence?",
+    "kind": "check",
+    "body": "<p>For the same two contributions of amplitudes 3 and 2, scan the phase through a complete turn. What maximum, minimum and visibility <span class=\"fl-inline\">\\mathcal V=(I_{\\max}-I_{\\min})/(I_{\\max}+I_{\\min})</span> would perfect phase control give? Does a nonzero minimum prove that the waves have lost coherence?</p>",
+    "answer": "<p>The two extrema are <span class=\"fl-inline\">(3+2)^2=25</span> and <span class=\"fl-inline\">(3-2)^2=1</span>. Therefore</p><span class=\"fl-display\">\\mathcal V=\\frac{25-1}{25+1}=\\frac{12}{13}.</span><p>The smaller wave cannot completely cancel the larger one. Unequal amplitudes alone account for this residual intensity, even with a fixed phase relation at each setting.</p>"
    }
   ]
  },
@@ -184,11 +196,11 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Preparation, assumptions, and notation"
    },
    {
-    "body": "<span class=\"fl-display\">P_{12}(x)=|\\phi _1(x)+\\phi _2(x)|^2\\ne P_1(x)+P_2(x),\\quad P_j=|\\phi _j|^2</span>",
+    "body": "<p>The inequality denotes the general failure of the sum rule across a pattern. Individual bins can still show equality when the cross term vanishes.</p><span class=\"fl-display\">P_{12}(x)=|\\phi _1(x)+\\phi _2(x)|^2\\ne P_1(x)+P_2(x),\\quad P_j=|\\phi _j|^2</span>",
     "heading": "Central relation"
    },
    {
-    "body": "<p>Each arrival contributes one count to one detector bin, so the events are particle-like. Yet the accumulated both-open histogram contains alternating maxima and minima not obtained by adding the one-slit histograms. Assigning amplitudes <i>φ<sub>1</sub></i> and <i>φ<sub>2</sub></i> to the alternatives gives the observed cross term. Sending electrons farther apart rules out ordinary inter-electron collisions as the source of the pattern. The probability law concerns an ensemble of repeated preparations, while the interference occurs in the alternatives contributing to each event.</p>",
+    "body": "<p>Compare counts per launched electron in the same detector bin. If closing one route leaves the other amplitude unchanged, its squared magnitude can be calibrated with that route alone. With both paths open and no distinguishing record,</p><span class=\"fl-display\">P_{12}=P_1+P_2+2\\sqrt{P_1P_2}\\cos\\delta,</span><p>where <span class=\"fl-inline\">\\delta</span> is the phase of the second contribution relative to the first. If the histograms have instead been normalized separately to unit total detected counts, restore their transmission fractions before this comparison.</p><p>Each electron gives a localized event. The cross term enters the probability for that event, so it persists when successive electrons pass through the apparatus far apart in time. This rules out collisions between successive electrons as the explanation for the fringes in the sparse-beam experiment.</p>",
     "heading": "Derivation"
    },
    {
@@ -222,6 +234,17 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The output amplitudes become <span class=\"fl-inline\">(1+i)/2</span> and <span class=\"fl-inline\">(1-i)/2</span>. Both have probability <span class=\"fl-inline\">1/2</span>. The phase is still controlled, and changing it again can restore a dark output. Equal counts at one setting are insufficient evidence of a path record.</p>"
+   },
+   {
+    "heading": "Worked Example · Compare histograms on the same scale",
+    "kind": "example",
+    "body": "<p>Each of two runs launches 10,000 electrons. With slit 1 alone, 4,000 hit the screen and 10 percent of those land in a chosen bin. With slit 2 alone, 2,500 hit the screen and 4 percent of those land there. If the route amplitudes are unchanged on opening both slits, what range of bin counts is expected for 10,000 launches as the phase is varied?</p><p><b>Solution.</b> Restore the probability per launch before taking square roots.</p><span class=\"fl-display\">P_1=0.40(0.10)=0.040,\\qquad P_2=0.25(0.04)=0.010</span><span class=\"fl-display\">P_{12}=(0.20)^2+(0.10)^2+2(0.20)(0.10)\\cos\\delta</span><p>The extremes are <span class=\"fl-inline\">0.010</span> and <span class=\"fl-inline\">0.090</span>. The expected counts run from 100 to 900. These are means over repeated runs. A single observed count can fluctuate.</p>"
+   },
+   {
+    "heading": "Self-check · A bin with 500 counts",
+    "kind": "check",
+    "body": "<p>In the same setup, suppose many runs give an average of 500 clicks per 10,000 launches at one setting. Can this result distinguish a stable phase of <span class=\"fl-inline\">\\pi/2</span> from a uniformly random phase?</p>",
+    "answer": "<p>Both give zero mean cross term and <span class=\"fl-inline\">P_{12}=0.050</span>. Shift the second route by a controlled <span class=\"fl-inline\">+\\pi/2</span>. The stable phase becomes <span class=\"fl-inline\">\\pi</span> and predicts 100 mean clicks. Adding a fixed phase to a uniform distribution leaves it uniform, so that model still predicts 500.</p>"
    }
   ]
  },
