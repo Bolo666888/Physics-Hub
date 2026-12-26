@@ -5,7 +5,7 @@ Feynman.add('2-39', 'practice', {
    "page": 4,
    "prompt": "<p>Which tensor describes infinitesimal strain?</p>",
    "choices": [
-    "The antisymmetric part of ∇ <b><i>u</i></b>.",
+    "The antisymmetric part of <span class=\"fl-inline\">\\nabla\\mathbf u</span>.",
     "The displacement vector alone.",
     "The symmetric part of <span class=\"fl-inline\">\\nabla\\mathbf u</span>.",
     "The stress trace only."
@@ -17,8 +17,8 @@ Feynman.add('2-39', 'practice', {
    "page": 4,
    "prompt": "<p>For a small simple shear <span class=\"fl-inline\">u_x=\\gamma y</span> with <span class=\"fl-inline\">u_y=u_z=0</span>, what is the tensor shear component <span class=\"fl-inline\">e_{xy}</span>?</p>",
    "choices": [
-    "<i>γ</i>.",
-    "<i>2γ</i>.",
+    "<span class=\"fl-inline\">\\gamma</span>",
+    "<span class=\"fl-inline\">2\\gamma</span>",
     "Zero.",
     "<span class=\"fl-inline\">\\gamma/2</span>."
    ],
@@ -29,10 +29,10 @@ Feynman.add('2-39', 'practice', {
    "page": 4,
    "prompt": "<p>Which contraction of the infinitesimal strain tensor gives the fractional change of volume to first order?</p>",
    "choices": [
-    "<i>e<sub>xy</sub></i>.",
-    "<i>det(e)</i> only.",
+    "<span class=\"fl-inline\">e_{xy}</span>",
+    "<span class=\"fl-inline\">\\det e</span>",
     "<span class=\"fl-inline\">e_{kk}</span>, summing over <span class=\"fl-inline\">k</span>.",
-    "<i>ω<sub>kk</sub></i>."
+    "<span class=\"fl-inline\">\\omega_{kk}</span>, the trace of the infinitesimal rotation tensor."
    ],
    "section": "1"
   },
@@ -54,8 +54,8 @@ Feynman.add('2-39', 'practice', {
    "prompt": "<p>Which major symmetry of the linear stiffness tensor follows from a smooth strain-energy potential?</p>",
    "choices": [
     "<span class=\"fl-inline\">C_{ijkl}=C_{klij}</span>.",
-    "<i>C<sub>ijkl</sub>=-C<sub>klij</sub></i>.",
-    "<i>C<sub>ijkl</sub>=0</i>.",
+    "<span class=\"fl-inline\">C_{ijkl}=-C_{klij}</span>",
+    "<span class=\"fl-inline\">C_{ijkl}=0</span> for every set of indices.",
     "No index relation."
    ],
    "section": "2"
@@ -77,9 +77,9 @@ Feynman.add('2-39', 'practice', {
    "page": 5,
    "prompt": "<p>What is the isotropic linear stress–strain law in terms of tensor strain <span class=\"fl-inline\">e_{ij}</span> and Lamé parameters <span class=\"fl-inline\">\\lambda,\\mu</span>?</p>",
    "choices": [
-    "<i>σ<sub>ij</sub>=μω<sub>ij</sub></i>.",
-    "<i>σ<sub>ij</sub>=λδ<sub>ij</sub></i> independent of strain.",
-    "<i>σ<sub>ij</sub>=e<sub>kk</sub></i> with no units.",
+    "<span class=\"fl-inline\">\\sigma_{ij}=\\mu\\omega_{ij}</span>, with <span class=\"fl-inline\">\\omega</span> the rotation tensor.",
+    "<span class=\"fl-inline\">\\sigma_{ij}=\\lambda\\delta_{ij}</span> for every deformation.",
+    "<span class=\"fl-inline\">\\sigma_{ij}=e_{kk}</span> for all <span class=\"fl-inline\">i,j</span>.",
     "<span class=\"fl-inline\">\\sigma_{ij}=2\\mu e_{ij}+\\lambda e_{kk}\\delta_{ij}</span>."
    ],
    "section": "2"
@@ -90,9 +90,9 @@ Feynman.add('2-39', 'practice', {
    "prompt": "<p>Which expression gives the bulk modulus <span class=\"fl-inline\">K</span> of an isotropic solid in terms of its Lamé parameters?</p>",
    "choices": [
     "<span class=\"fl-inline\">K=\\lambda+2\\mu/3</span>.",
-    "<i>K=λ-μ</i>.",
-    "<i>K=μ/3</i>.",
-    "<i>K=1/ρ</i>."
+    "<span class=\"fl-inline\">K=\\lambda-\\mu</span>",
+    "<span class=\"fl-inline\">K=\\mu/3</span>",
+    "<span class=\"fl-inline\">K=1/\\rho</span>"
    ],
    "section": "2"
   },
@@ -101,9 +101,9 @@ Feynman.add('2-39', 'practice', {
    "page": 5,
    "prompt": "<p>For a stable isotropic solid with strictly positive elastic energy for every nonzero small strain, what sign must the shear modulus <span class=\"fl-inline\">\\mu</span> have?</p>",
    "choices": [
-    "<i>μ&gt;0</i>.",
-    "<i>μ&lt;0</i>.",
-    "<i>μ=0</i> for every solid.",
+    "<span class=\"fl-inline\">\\mu&gt;0</span>",
+    "<span class=\"fl-inline\">\\mu&lt;0</span>",
+    "<span class=\"fl-inline\">\\mu=0</span> for every solid.",
     "Its sign is irrelevant."
    ],
    "section": "2"

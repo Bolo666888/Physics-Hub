@@ -2,47 +2,92 @@ Feynman.add('2-39', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>A small material segment changes length through the projection of the displacement difference along its original direction. The antisymmetric part of the gradient turns that segment without changing its length at first order. The linear strain is</p><span class=\"fl-display\">e_{ij}=\\tfrac12(\\partial_j u_i+\\partial_i u_j).</span>"
+  "why": "<p>A small material segment changes length through the projection of the displacement difference along its original direction. The antisymmetric part of the gradient turns that segment without changing its length at first order. The linear strain is</p><span class=\"fl-display\">e_{ij}=\\tfrac12(\\partial_j u_i+\\partial_i u_j).</span>",
+  "other": {
+   "A": "<p>An antisymmetric matrix gives <span class=\"fl-inline\">\\mathbf n^T\\omega\\mathbf n=0</span> along every direction. It represents a local rotation to first order.</p>",
+   "B": "<p>A constant nonzero displacement translates the entire specimen without changing distances. Relative displacements are needed.</p>",
+   "D": "<p>A single scalar cannot record the changes of shape. A pure shear can have zero stress trace and a nonzero strain.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>With <span class=\"fl-inline\">u_x=\\gamma y</span> and all other components zero, <span class=\"fl-inline\">\\partial_y u_x=\\gamma</span> and <span class=\"fl-inline\">\\partial_x u_y=0</span>. The symmetric part takes the average of these two entries. Thus <span class=\"fl-inline\">e_{xy}=e_{yx}=\\gamma/2</span>.</p>"
+  "why": "<p>With <span class=\"fl-inline\">u_x=\\gamma y</span> and all other components zero, <span class=\"fl-inline\">\\partial_y u_x=\\gamma</span> and <span class=\"fl-inline\">\\partial_x u_y=0</span>. The symmetric part takes the average of these two entries. Thus <span class=\"fl-inline\">e_{xy}=e_{yx}=\\gamma/2</span>.</p>",
+  "other": {
+   "A": "<p>The engineering shear is the sum of the two displacement derivatives. The tensor component is half that sum.</p>",
+   "B": "<p>Symmetrizing requires taking the average of the two derivatives. Only one of them is nonzero here.</p>",
+   "C": "<p>A zero transverse displacement does not remove the dependence of <span class=\"fl-inline\">u_x</span> on <span class=\"fl-inline\">y</span>. Adjacent layers slide relative to one another.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The local volume ratio is the determinant of <span class=\"fl-inline\">I+\\nabla\\mathbf u</span>. To first order the determinant adds the three diagonal increments to one. The antisymmetric part has zero diagonal, so the fractional change is <span class=\"fl-inline\">\\operatorname{tr}e=\\nabla\\cdot\\mathbf u</span>.</p>"
+  "why": "<p>The local volume ratio is the determinant of <span class=\"fl-inline\">I+\\nabla\\mathbf u</span>. To first order the determinant adds the three diagonal increments to one. The antisymmetric part has zero diagonal, so the fractional change is <span class=\"fl-inline\">\\operatorname{tr}e=\\nabla\\cdot\\mathbf u</span>.</p>",
+  "other": {
+   "A": "<p>The off-diagonal component measures angular distortion in the chosen axes. A pure shear can change it while preserving volume.</p>",
+   "B": "<p>The determinant of the strain alone is cubic in its entries. The first-order volume change comes from expanding the determinant about the identity.</p>",
+   "D": "<p>The diagonal of the antisymmetric rotation tensor vanishes identically. It cannot describe a change of volume.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>For a unit direction <span class=\"fl-inline\">\\mathbf n</span>, the fractional extension is <span class=\"fl-inline\">\\mathbf n^T e\\mathbf n</span>. In an eigenbasis of the real symmetric <span class=\"fl-inline\">e</span>, extensions on the axes are its eigenvalues. These coordinate-independent values are the principal strains.</p>"
+  "why": "<p>For a unit direction <span class=\"fl-inline\">\\mathbf n</span>, the fractional extension is <span class=\"fl-inline\">\\mathbf n^T e\\mathbf n</span>. In an eigenbasis of the real symmetric <span class=\"fl-inline\">e</span>, extensions on the axes are its eigenvalues. These coordinate-independent values are the principal strains.</p>",
+  "other": {
+   "B": "<p>A displacement has units of length and depends on the chosen reference. Principal strains are dimensionless changes of length per original length.</p>",
+   "C": "<p>The diagonal entries give extensions along the chosen axes. They become the principal strains when those axes diagonalize the strain tensor.</p>",
+   "D": "<p>A rigid rotation contributes to the antisymmetric gradient and keeps lengths fixed to first order. Principal strains describe changes of length.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>In a conservative elastic material, stress is the derivative of energy density with respect to strain. Differentiating again gives stiffness. Equality of mixed derivatives allows the two index pairs to exchange places. This major symmetry adds to the symmetries within each pair.</p>"
+  "why": "<p>In a conservative elastic material, stress is the derivative of energy density with respect to strain. Differentiating again gives stiffness. Equality of mixed derivatives allows the two index pairs to exchange places. This major symmetry adds to the symmetries within each pair.</p>",
+  "other": {
+   "B": "<p>Interchanging the two derivatives of a smooth energy does not introduce a minus sign. Antisymmetry would force every corresponding diagonal stiffness to vanish.</p>",
+   "C": "<p>For an energy quadratic in strain the second derivative can be a nonzero constant. Symmetry constrains its entries without requiring zero response.</p>",
+   "D": "<p>Differentiate once in each of two independent strain directions and reverse the order. A smooth elastic energy gives the same result both ways.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Isotropy leaves only two kinds of linear response. Uniform dilation measures the bulk modulus <span class=\"fl-inline\">K</span>, and volume-preserving shape change measures the shear modulus <span class=\"fl-inline\">\\mu</span>. All other elastic constants of the stable isotropic model follow from those two.</p>"
+  "why": "<p>Isotropy leaves only two kinds of linear response. Uniform dilation measures the bulk modulus <span class=\"fl-inline\">K</span>, and volume-preserving shape change measures the shear modulus <span class=\"fl-inline\">\\mu</span>. All other elastic constants of the stable isotropic model follow from those two.</p>",
+  "other": {
+   "A": "<p>A hydrostatic test alone leaves the response to a volume-preserving shear undetermined. These two measurements can vary independently.</p>",
+   "C": "<p>Three familiar moduli can be quoted, but isotropy relates them. For example, <span class=\"fl-inline\">Y</span> is determined once <span class=\"fl-inline\">K</span> and <span class=\"fl-inline\">\\mu</span> are known.</p>",
+   "D": "<p>This is the general count for an anisotropic solid with the usual elastic energy symmetries. Invariance under all rotations constrains many of those entries.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>An isotropic law can use the strain tensor itself and a scalar volume change times the identity. With the engineering shear convention <span class=\"fl-inline\">\\gamma_{xy}=2e_{xy}</span>, the coefficient of <span class=\"fl-inline\">e_{ij}</span> is <span class=\"fl-inline\">2\\mu</span>. The trace contribution is <span class=\"fl-inline\">\\lambda e_{kk}\\delta_{ij}</span>.</p>"
+  "why": "<p>An isotropic law can use the strain tensor itself and a scalar volume change times the identity. With the engineering shear convention <span class=\"fl-inline\">\\gamma_{xy}=2e_{xy}</span>, the coefficient of <span class=\"fl-inline\">e_{ij}</span> is <span class=\"fl-inline\">2\\mu</span>. The trace contribution is <span class=\"fl-inline\">\\lambda e_{kk}\\delta_{ij}</span>.</p>",
+  "other": {
+   "A": "<p>Coupling to the antisymmetric rotation would generate stress even for an infinitesimal rigid turn of an unstressed body.</p>",
+   "B": "<p>This form would give the same pressure in the reference state and a dilated state. It contains no strain to set the stress.</p>",
+   "C": "<p>The strain trace is dimensionless and scalar. A stress needs a stiffness scale and tensor components to describe shear as well.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Let <span class=\"fl-inline\">e_{ij}=a\\delta_{ij}</span>. The volume strain is <span class=\"fl-inline\">3a</span> and the stress in each direction is <span class=\"fl-inline\">(2\\mu+3\\lambda)a</span>. Dividing mean normal stress by the volume strain gives <span class=\"fl-inline\">K=\\lambda+2\\mu/3</span>.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">e_{ij}=a\\delta_{ij}</span>. The volume strain is <span class=\"fl-inline\">3a</span> and the stress in each direction is <span class=\"fl-inline\">(2\\mu+3\\lambda)a</span>. Dividing mean normal stress by the volume strain gives <span class=\"fl-inline\">K=\\lambda+2\\mu/3</span>.</p>",
+  "other": {
+   "B": "<p>Under a positive uniform extension, the two terms in the stress add with a shear-modulus coefficient of <span class=\"fl-inline\">2/3</span> per unit volume strain.</p>",
+   "C": "<p>The trace term proportional to <span class=\"fl-inline\">\\lambda</span> contributes to all three normal stresses. A uniform dilation cannot remove it.</p>",
+   "D": "<p>Inverse mass density has volume per mass units. Bulk stiffness is the ratio of a pressure to a dimensionless compression.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 7,
-  "why": "<p>A small engineering shear <span class=\"fl-inline\">\\gamma</span> stores energy density <span class=\"fl-inline\">\\mu\\gamma^2/2</span>. Stability against spontaneous shape change requires this to be positive for every nonzero small shear. A zero value would give no linear shear stiffness.</p>"
+  "why": "<p>A small engineering shear <span class=\"fl-inline\">\\gamma</span> stores energy density <span class=\"fl-inline\">\\mu\\gamma^2/2</span>. Stability against spontaneous shape change requires this to be positive for every nonzero small shear. A zero value would give no linear shear stiffness.</p>",
+  "other": {
+   "B": "<p>A negative modulus would make a nonzero pure shear lower the elastic energy below that of the reference state.</p>",
+   "C": "<p>Zero shear modulus gives a zero-energy distortion. That is incompatible with the strict energy condition.</p>",
+   "D": "<p>Pure shear has zero trace. Its energy therefore tests the sign of the shear modulus independently of the other Lamé coefficient.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "D",
