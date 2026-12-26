@@ -286,7 +286,7 @@ Feynman.add('1-46', 'answers', {
   "other": {
    "A": "<p>Microscopic closed-system laws can be reversible even when effective friction appears after coarse graining.</p>",
    "B": "<p>Precisely reversed correlated trajectories are allowed.</p>",
-   "D": "<p>Energy conservation remains intact.</p>"
+   "D": "<p>Elastic collisions can mix two gases while leaving their combined energy unchanged. The overwhelming count of mixed configurations explains why spontaneous unmixing is rare.</p>"
   }
  },
  "MCQ-30": {
@@ -316,7 +316,7 @@ Feynman.add('1-46', 'answers', {
   "other": {
    "A": "<p>This counts expansion of only one species.</p>",
    "C": "<p>Zero applies to identical gases in identical initial states, not distinguishable species.</p>",
-   "D": "<p>This double-counts both contributions.</p>"
+   "D": "<p>Each mole expands into twice its original volume. The factor two is already inside the logarithm, giving <span class=\"fl-inline\">R\\ln2</span> once per species.</p>"
   }
  },
  "MCQ-33": {
@@ -324,7 +324,7 @@ Feynman.add('1-46', 'answers', {
   "page": 12,
   "why": "<p>With the same gas at equal temperature and pressure on both sides, the total volume per mole is unchanged. Entropy is extensive, so for two equal samples</p><span class=\"fl-display\">S(2U,2V,2N)=2S(U,V,N).</span><p>Removing the partition creates no new thermodynamic species. Labels recording which side a molecule came from would overcount the mixing entropy.</p>",
   "other": {
-   "A": "<p>No thermodynamic singularity occurs.</p>",
+   "A": "<p>Removing a partition between samples in the same thermodynamic state leaves the intensive properties finite. The total entropy is already the sum over both samples.</p>",
    "B": "<p>This would count artificial labels as physical distinctions.</p>",
    "D": "<p>Removing a fictitious constraint cannot lower entropy in this situation.</p>"
   }
@@ -344,7 +344,7 @@ Feynman.add('1-46', 'answers', {
   "page": 13,
   "why": "<p>If two systems have independently selectable microstates, each choice in A pairs with every choice in B. Hence <span class=\"fl-inline\">\\Omega_{AB}=\\Omega_A\\Omega_B</span>. The logarithm turns that product into the sum required for independent entropies,</p><span class=\"fl-display\">k_B\\ln\\Omega_{AB}=k_B\\ln\\Omega_A+k_B\\ln\\Omega_B.</span>",
   "other": {
-   "A": "<p>Entropy differences need not vanish.</p>",
+   "A": "<p>A doubling of accessible multiplicity increases entropy by <span class=\"fl-inline\">k_B\\ln2</span>. Only a multiplicity ratio of one gives zero change.</p>",
    "B": "<p>Temperature is not removed by the mathematical choice.</p>",
    "C": "<p>The argument concerns real independent state counts.</p>"
   }
@@ -375,7 +375,7 @@ Feynman.add('1-46', 'answers', {
   "why": "<p>Reverse every particle's velocity in an ideal time-reversal-invariant mixing experiment. The resulting correlated state retraces the earlier path. A fresh sample prepared only at the same macroscopic density and temperature almost never has the particular correlations that would separate the gases again.</p>",
   "other": {
    "B": "<p>Playback does not alter the mathematical force law.</p>",
-   "C": "<p>Elastic reverse motion conserves energy.</p>",
+   "C": "<p>Reversing every velocity preserves each kinetic energy <span class=\"fl-inline\">m|\\mathbf v|^2/2</span>. The unusual feature is the set of correlations needed for unmixing.</p>",
    "D": "<p>Distinguishability is unrelated to trajectory reversal.</p>"
   }
  },
@@ -385,7 +385,7 @@ Feynman.add('1-46', 'answers', {
   "why": "<p>Multiply the conditional transition rate by the probability that its starting state is occupied. Detailed balance requires pairwise equality of the two probability currents,</p><span class=\"fl-display\">p_iw_{i\\to j}=p_jw_{j\\to i}.</span><p>For example, if <span class=\"fl-inline\">p_i=2p_j</span>, the forward conditional rate must be half the reverse one. Equal currents need not mean equal conditional rates.</p>",
   "other": {
    "A": "<p>States with different energy can have different equilibrium probabilities.</p>",
-   "B": "<p>Equilibrium transitions may be frequent.</p>",
+   "B": "<p>For example, two states with equal occupancy and a rate of <span class=\"fl-inline\">5\\,\\mathrm{s^{-1}}</span> in each direction satisfy detailed balance with nonzero transitions.</p>",
    "D": "<p>Probabilities are nonnegative and normally sum to a positive value.</p>"
   }
  },
@@ -396,7 +396,7 @@ Feynman.add('1-46', 'answers', {
   "other": {
    "A": "<p>Spatial asymmetry without driving still satisfies equilibrium detailed balance.</p>",
    "C": "<p>Isolation provides no sustained thermal or chemical resource.</p>",
-   "D": "<p>Renaming positions cannot perform work.</p>"
+   "D": "<p>Calling one end of the track positive specifies which way to count steps. This convention changes neither transition rates nor the energy available per step.</p>"
   }
  },
  "MCQ-41": {
@@ -414,7 +414,7 @@ Feynman.add('1-46', 'answers', {
   "page": 15,
   "why": "<p>The water can be at one fixed temperature while the motor is driven by light or a fuel reaction. In each cycle the drive supplies free energy and the motor can export heat to the water. Including that input removes the apparent one-bath paradox.</p>",
   "other": {
-   "A": "<p>Geometry alone is not fuel.</p>",
+   "A": "<p>Asymmetric teeth affect the barriers in both directions. With one equilibrium bath and no additional drive, detailed balance still cancels the net step current.</p>",
    "B": "<p>Ignoring dissipation produces an inconsistent model.</p>",
    "D": "<p>Short observation can mistake fluctuations for drift but does not create steady operation.</p>"
   }
