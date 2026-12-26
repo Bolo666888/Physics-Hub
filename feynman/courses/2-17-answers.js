@@ -4,9 +4,9 @@ Feynman.add('2-17', 'answers', {
   "page": 5,
   "why": "<p>Along an oriented circuit, add the tangential driving force per unit charge times each line element.</p><span class=\"fl-display\">\\mathcal E=\\oint_C\\frac{\\mathbf F_{\\rm drive}}{q}\\cdot d\\boldsymbol\\ell.</span><p>The result measures work per charge in volts. In electromagnetic induction the electric and motional contributions are supplied by the Lorentz force law.</p>",
   "other": {
-   "A": "<p>Flux has weber units, not volts.</p>",
-   "C": "<p>Emf is energy per charge, not net force.</p>",
-   "D": "<p>Ohm's law would give voltage as current times resistance, not this ratio.</p>"
+   "A": "<p>A stationary closed loop in a steady magnetic field can enclose a large flux and still have zero induced emf. Flux has units of weber, whereas emf has units of volt.</p>",
+   "C": "<p>Opposite parts of a loop can have canceling vector forces. The emf instead sums projections along successive path elements, even for a neutral conductor.</p>",
+   "D": "<p>That difference must vanish. A changing flux can produce nonzero electric circulation around a closed path.</p>"
   }
  },
  "MCQ-02": {
@@ -14,9 +14,9 @@ Feynman.add('2-17', 'answers', {
   "page": 5,
   "why": "<p>The charge velocity is the sum of wire velocity and drift along the thin wire. The drift cross field contribution is perpendicular to that wire and drops out of the tangential projection. Thus the electromagnetic emf is</p><span class=\"fl-display\">\\mathcal E=\\oint_C(\\mathbf E+\\mathbf v_{\\rm wire}\\times\\mathbf B)\\cdot d\\boldsymbol\\ell.</span>",
   "other": {
-   "A": "<p>This is a scalar and cannot represent force per charge.</p>",
-   "B": "<p>Fields and cross product are interchanged.</p>",
-   "C": "<p>A magnetic gradient is not the Lorentz velocity force.</p>"
+   "A": "<p>In a steady magnetic field a moving crossbar can have a longitudinal force on its charges from <span class=\"fl-inline\">\\mathbf v_{\\rm wire}\\times\\mathbf B</span>. The electric term alone would miss this contribution.</p>",
+   "B": "<p>Reversing the magnetic cross product changes which end of the moving wire is driven positive. The velocity is the first factor in the Lorentz force.</p>",
+   "C": "<p>With drift along the wire the second term is perpendicular to <span class=\"fl-inline\">d\\boldsymbol\\ell</span>. It omits the motion of the wire itself.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('2-17', 'answers', {
   "page": 6,
   "why": "<p>The moving rod sweeps area <span class=\"fl-inline\">wv\\,dt</span> in time <span class=\"fl-inline\">dt</span>. Multiplying by the uniform normal field gives the flux change in magnitude. Equivalently, integrate the motional force per charge <span class=\"fl-inline\">vB</span> along the rod.</p><span class=\"fl-display\">|\\mathcal E|=B\\frac{dA}{dt}=Bwv</span><p>Here <span class=\"fl-inline\">dA/dt</span> denotes the positive swept area per second.</p>",
   "other": {
-   "B": "<p>Only one bar length enters the line integral.</p>",
-   "C": "<p>Faster motion increases emf.</p>",
-   "D": "<p>Length scaling and units are wrong.</p>"
+   "B": "<p>A factor of one half appears for a bar rotating about one end when <span class=\"fl-inline\">v</span> is its tip speed. In translation every element of this bar moves at the same speed.</p>",
+   "C": "<p>Both moving endpoints belong to the same segment. Integrating the uniform motional term along it uses the length once.</p>",
+   "D": "<p>Time-independent <span class=\"fl-inline\">B</span> makes the fixed-loop electric circulation vanish. The bar moves, so its magnetic force per charge can still have a component along its length.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('2-17', 'answers', {
   "page": 6,
   "why": "<p>The contour follows the stationary rails and the moving crossbar. The contacts change which rail points belong to the contour, but the added rail lengths are along the rails. A tangential contour motion contributes nothing to <span class=\"fl-inline\">(\\mathbf v\\times\\mathbf B)\\cdot d\\boldsymbol\\ell</span>. The moving bar supplies the entire swept area rate <span class=\"fl-inline\">wv</span> and the same signed emf as the flux calculation.</p>",
   "other": {
-   "A": "<p>External mechanical work supplies energy; magnetic force redirects charge motion.</p>",
-   "C": "<p>A conservative electric field has zero circulation around the circuit. It cannot account for the nonzero motional emf by itself.</p>",
-   "D": "<p>Flux has units of volt seconds, so its rate of change has the units of emf.</p>"
+   "A": "<p>A fixed rail has zero material velocity. Shifting the point where the contact meets the rail changes the contour length but contributes no tangential motional term on the rail.</p>",
+   "C": "<p>The bar contacts different rail particles as it moves. Here the difference in the contour velocity along the rails is tangential and drops out of the magnetic line integral.</p>",
+   "D": "<p>The field is fixed, but the area within the rails changes. The resulting magnitude <span class=\"fl-inline\">Bwv</span> agrees with the motional integral over the bar.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('2-17', 'answers', {
   "page": 7,
   "why": "<p>Apply Stokes' theorem to the electric circulation around a fixed contour. The result for arbitrary small surfaces is</p><span class=\"fl-display\">\\nabla\\times\\mathbf E=-\\frac{\\partial\\mathbf B}{\\partial t}.</span><p>This Maxwell–Faraday equation connects local circulation to the field change at fixed position.</p>",
   "other": {
-   "A": "<p>Divergence and vector types do not match the induction law.</p>",
-   "B": "<p>That is not Maxwell-Faraday and omits current and constants.</p>",
-   "D": "<p>Changing magnetic field can create nonzero circulating electric field.</p>"
+   "A": "<p>Choose the boundary orientation by the right-hand rule about the surface normal. An increasing positive flux induces circulation opposite that orientation.</p>",
+   "B": "<p>This describes the magnetic curl in a current-free region. The circulation here is that of the electric field, and the magnetic field is differentiated in time.</p>",
+   "D": "<p>This is the curl condition in electrostatics. It cannot produce a nonzero electric circulation when the magnetic flux through a fixed surface changes.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('2-17', 'answers', {
   "page": 8,
   "why": "<p>Maxwell–Faraday induction applies to any fixed imaginary contour, including one in vacuum. If the flux through the contour changes, <span class=\"fl-inline\">\\oint\\mathbf E\\cdot d\\boldsymbol\\ell</span> is nonzero. Inserting a wire gives mobile charges a path along which to respond.</p>",
   "other": {
-   "B": "<p>Emf can be defined around an imaginary curve with no current.</p>",
-   "C": "<p>Net charge is unrelated to existence of induced circulation.</p>",
-   "D": "<p>Fields exist in vacuum.</p>"
+   "B": "<p>The electric circulation depends on the rate of change of magnetic flux. An induced current would require mobile charges, while the field exists without them.</p>",
+   "C": "<p>The normal electric flux through a closed surface measures enclosed charge. The changing magnetic flux through this disk fixes a tangential line integral along its rim.</p>",
+   "D": "<p>Resistance can help convert an emf into a circuit current under appropriate conditions. Maxwell–Faraday induction already gives the circulation in volts.</p>"
   }
  },
  "MCQ-07": {
@@ -64,9 +64,9 @@ Feynman.add('2-17', 'answers', {
   "page": 8,
   "why": "<p>The circulation of a static potential field <span class=\"fl-inline\">-\\nabla\\phi</span> is zero because the potential returns to its starting value. For a fixed loop with changing magnetic flux, <span class=\"fl-inline\">\\oint\\mathbf E\\cdot d\\boldsymbol\\ell=-d\\Phi_B/dt</span> can be nonzero. An induced field therefore need not have a single-valued scalar potential.</p>",
   "other": {
-   "B": "<p>Its geometry depends on the changing magnetic field and is often azimuthal.</p>",
-   "C": "<p>It accelerates charges.</p>",
-   "D": "<p>Both electric fields have volts-per-meter units.</p>"
+   "B": "<p>The gap between stationary charged plates can have a uniform electrostatic field without any charge in the gap itself.</p>",
+   "C": "<p>A static field also exerts <span class=\"fl-inline\">q\\mathbf E</span>. To distinguish the cases by work, measure the work per charge all the way around the closed path.</p>",
+   "D": "<p>An ordinary electrostatic field can have a potential drop between different points. The integral must vanish when the circuit returns to its starting point.</p>"
   }
  },
  "MCQ-08": {
@@ -74,9 +74,9 @@ Feynman.add('2-17', 'answers', {
   "page": 9,
   "why": "<p>A changing field through a stationary loop produces electric circulation. A wire moving through a steady field can instead have a motional contribution. For a thin material loop these combine as</p><span class=\"fl-display\">\\oint_C(\\mathbf E+\\mathbf v\\times\\mathbf B)\\cdot d\\boldsymbol\\ell=-\\frac{d\\Phi_B}{dt}.</span><p>The compact right-hand side gives the total without separately displaying the two mechanisms.</p>",
   "other": {
-   "A": "<p>Charge definition is unchanged.</p>",
-   "C": "<p>Lorentz force remains fundamental.</p>",
-   "D": "<p>No monopole is involved.</p>"
+   "A": "<p>For an evolving material loop with the stated orientation, the negative flux derivative gives its total electromagnetic emf directly.</p>",
+   "C": "<p>Reversing the loop reverses the associated surface normal and the oriented integral. Both descriptions change sign consistently.</p>",
+   "D": "<p>Equal signed flux rates already fix equal total emf magnitudes in the material-loop setting. Different local mechanisms can yield the same sum.</p>"
   }
  },
  "MCQ-09": {

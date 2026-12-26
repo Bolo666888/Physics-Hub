@@ -3,12 +3,12 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>What is emf fundamentally defined as?</p>",
+   "prompt": "<p>What is the electromotive force around an oriented circuit?</p>",
    "choices": [
-    "Magnetic flux itself.",
-    "Closed-loop accumulated tangential force per charge.",
-    "Mechanical force on the whole wire.",
-    "Resistance divided by current."
+    "The magnetic flux through the enclosed surface.",
+    "The line integral around the circuit of tangential driving force per unit charge.",
+    "The net vector force on the complete wire divided by its total charge.",
+    "The potential difference between the coincident start and end points of a single-valued scalar potential."
    ],
    "section": "1"
   },
@@ -17,9 +17,9 @@ Feynman.add('2-17', 'practice', {
    "page": 6,
    "prompt": "<p>In a thin moving wire with carrier drift along its tangent, which vector must be dotted with <span class=\"fl-inline\">d\\boldsymbol\\ell</span> to find the electromagnetic emf contribution?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf v_{\\rm wire}\\cdot\\mathbf B</span>",
-    "<span class=\"fl-inline\">\\mathbf B+\\mathbf v_{\\rm wire}\\times\\mathbf E</span>",
-    "<span class=\"fl-inline\">\\mathbf E-\\nabla B</span>",
+    "<span class=\"fl-inline\">\\mathbf E</span> alone even when the wire moves",
+    "<span class=\"fl-inline\">\\mathbf E+\\mathbf B\\times\\mathbf v_{\\rm wire}</span>",
+    "<span class=\"fl-inline\">\\mathbf E+\\mathbf v_{\\rm drift}\\times\\mathbf B</span> using drift relative to the wire",
     "<span class=\"fl-inline\">\\mathbf E+\\mathbf v_{\\rm wire}\\times\\mathbf B</span>"
    ],
    "section": "1"
@@ -27,12 +27,12 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>A sliding bar of length <span class=\"fl-inline\">w</span> moves at speed <span class=\"fl-inline\">v</span> perpendicular to its length in a uniform field <span class=\"fl-inline\">B</span> normal to the plane of motion. What is the magnitude of the motional emf?</p>",
+   "prompt": "<p>A conducting bar of length <span class=\"fl-inline\">w</span> slides at speed <span class=\"fl-inline\">v</span> perpendicular to its length. A uniform magnetic field of magnitude <span class=\"fl-inline\">B</span> is normal to the plane of motion. What is the magnitude of the motional emf?</p>",
    "choices": [
     "<span class=\"fl-inline\">Bwv</span>",
-    "<span class=\"fl-inline\">Bw^2v</span>",
-    "<span class=\"fl-inline\">Bw/v</span>",
-    "<span class=\"fl-inline\">Bv/w</span>"
+    "<span class=\"fl-inline\">Bwv/2</span>",
+    "<span class=\"fl-inline\">2Bwv</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "1"
   },
@@ -41,58 +41,58 @@ Feynman.add('2-17', 'practice', {
    "page": 6,
    "prompt": "<p>Why do flux-rate and magnetic-force calculations agree for a bar sliding on fixed straight rails in a steady uniform field normal to the circuit?</p>",
    "choices": [
-    "Magnetic force performs all work on charges.",
+    "Each fixed rail contributes the same motional emf as the bar.",
     "The bar sweeps the changing area and supplies the entire motional emf along the contour.",
-    "The electric field must be electrostatic.",
-    "Flux and emf have the same units."
+    "Every sliding contact defines a closed material loop without further checks.",
+    "A steady magnetic field guarantees constant flux through the circuit."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which differential equation describes electric field produced by changing magnetic field?</p>",
+   "prompt": "<p>Which local field equation follows from applying the electric circulation law to every small stationary loop in a time-varying magnetic field?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=-\\partial_t\\mathbf B</span>",
-    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=-\\partial_t\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=+\\partial_t\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=c^{-2}\\partial_t\\mathbf E</span>",
     "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>",
-    "<span class=\"fl-inline\">\\mathbf E=0</span>"
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=0</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>Does an induced electric field require a conducting wire?</p>",
+   "prompt": "<p>Magnetic flux through a fixed circular path in vacuum is changing. No wire follows the path. What can one conclude about the electric circulation?</p>",
    "choices": [
-    "No. A changing magnetic field produces electric circulation even in vacuum.",
-    "Yes, because emf is resistance times current.",
-    "Only if net electric charge is zero.",
-    "Yes, because fields live only inside metals."
+    "It is nonzero even without a conductor.",
+    "It vanishes because the conduction current along the path is zero.",
+    "Only the normal electric flux is fixed by the changing magnetic flux.",
+    "It can be calculated only after specifying a wire resistance."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>How does induced electric field differ from an electrostatic field?</p>",
+   "prompt": "<p>Which observation on a fixed path rules out a purely electrostatic field in that region?</p>",
    "choices": [
-    "Its closed-loop line integral can be nonzero.",
-    "It is always radial.",
-    "It cannot exert force.",
-    "It has no units."
+    "A nonzero closed-loop electric line integral.",
+    "A nonzero electric field in a region with zero charge density.",
+    "A nonzero force on a stationary test charge.",
+    "A nonzero potential difference between two distinct points."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>What does the flux rule conceal?</p>",
+   "prompt": "<p>Two closed, thin material loops have the same signed rate of change of magnetic flux. One is stationary and the other moves. What information does that common rate alone leave undetermined?</p>",
    "choices": [
-    "Two different definitions of charge.",
-    "Separate motional magnetic and changing-field electric mechanisms.",
-    "A violation of Lorentz force.",
-    "A necessary magnetic monopole."
+    "The total induced emf for each oriented material loop.",
+    "How much of the emf comes from electric circulation and how much from the magnetic force on moving material.",
+    "Whether reversing the reference orientation reverses the emf sign.",
+    "Whether the magnitudes of the two total induced emfs agree."
    ],
    "section": "1"
   },
