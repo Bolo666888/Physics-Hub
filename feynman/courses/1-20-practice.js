@@ -267,72 +267,72 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-23",
    "page": 9,
-   "prompt": "<p>In the wheel-and-chair demonstration, chair rotation results from</p>",
+   "prompt": "<p>A rider and chair are initially still. A spinning wheel held on the vertical swivel axis gains an upward angular-momentum component <span class=\"fl-inline\">L</span> as the rider turns it. With negligible external torque about that axis, what happens to the rider and chair together?</p>",
    "choices": [
-    "creation of angular momentum by the person.",
-    "gravitational potential alone.",
-    "friction with the air only.",
-    "redistribution of angular momentum within the combined system."
+    "They gain upward angular momentum <span class=\"fl-inline\">L</span>.",
+    "Their angular momentum stays zero because the hand torques are internal.",
+    "They gain downward angular momentum <span class=\"fl-inline\">L/2</span> because each subsystem gets half the change.",
+    "They gain downward angular momentum <span class=\"fl-inline\">L</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 9,
-   "prompt": "<p>For a supported wheel, gravitational torque about the pivot is</p>",
+   "prompt": "<p>A wheel of mass <span class=\"fl-inline\">M</span> has its center at <span class=\"fl-inline\">\\mathbf r_{\\rm CM}=d\\hat{\\mathbf x}</span> from a point pivot, with gravity <span class=\"fl-inline\">\\mathbf g=-g\\hat{\\mathbf z}</span>. What is the gravitational torque about the pivot?</p>",
    "choices": [
-    "<b><i>r</i></b><i><sub>CM</sub>× M</i><b><i>g</i></b>.",
-    "<i>M</i><b><i>g</i></b><i>·</i><b><i>r</i></b><i><sub>CM</sub></i>.",
-    "always zero.",
-    "parallel to gravity."
+    "<span class=\"fl-inline\">+Mgd\\,\\hat{\\mathbf y}</span>",
+    "<span class=\"fl-inline\">-Mgd\\,\\hat{\\mathbf y}</span>",
+    "<span class=\"fl-inline\">-Mgd\\,\\hat{\\mathbf z}</span>",
+    "Zero because the pivot balances the weight."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 10,
-   "prompt": "<p>For steady precession of constant-magnitude <b><i>L</i></b>,</p>",
+   "prompt": "<p>In steady precession, <span class=\"fl-inline\">\\mathbf L</span> has fixed magnitude and rotates with angular velocity <span class=\"fl-inline\">\\boldsymbol\\Omega</span> about a fixed axis. Which equation gives the net torque about the pivot?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\tau=L/\\Omega</span>.",
-    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\mathbf L\\times\\boldsymbol\\Omega</span>.",
-    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\Omega+\\mathbf L</span>.",
-    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\Omega\\times\\mathbf L</span>."
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\Omega\\mathbf L</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\mathbf L\\times\\boldsymbol\\Omega</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=L\\boldsymbol\\Omega</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\Omega\\times\\mathbf L</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 10,
-   "prompt": "<p>The slow-precession magnitude for a rapidly spinning supported symmetric wheel is approximately</p>",
+   "prompt": "<p>A rapidly spinning symmetric wheel precesses slowly at a constant nonvertical tilt. Its center lies a distance <span class=\"fl-inline\">d</span> along the axle from the pivot. With spin inertia <span class=\"fl-inline\">I_s</span> and spin speed <span class=\"fl-inline\">\\omega_s</span>, what is the approximate magnitude of gravitational precession?</p>",
    "choices": [
-    "<i>I<sub>s</sub>ω<sub>s</sub>/(Mgd)</i>.",
-    "<i>Mgd I<sub>s</sub>ω<sub>s</sub></i>.",
-    "<i>Mgd/(I<sub>s</sub>ω<sub>s</sub>)</i>.",
-    "<i>Mgd/ω<sub>s</sub><sup>2</sup></i>."
+    "<span class=\"fl-inline\">I_s\\omega_s/(Mgd)</span>",
+    "<span class=\"fl-inline\">Mgd\\sin\\theta/(I_s\\omega_s)</span> with <span class=\"fl-inline\">\\theta</span> the tilt from vertical.",
+    "<span class=\"fl-inline\">Mgd/(I_s\\omega_s)</span>",
+    "<span class=\"fl-inline\">Mgd/(I_s\\omega_s\\sin\\theta)</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 10,
-   "prompt": "<p>If wheel spin direction reverses while gravity torque is unchanged, slow precession direction</p>",
+   "prompt": "<p>A rapidly spinning wheel undergoes slow steady precession under gravity. Compare a second run at the same tilt and spin speed with the spin reversed. How does the predicted precession change?</p>",
    "choices": [
-    "stays unchanged.",
-    "reverses.",
-    "becomes undefined because gravity vanishes.",
-    "always points downward."
+    "Its direction and magnitude stay fixed.",
+    "Its direction reverses at the same magnitude.",
+    "Its magnitude doubles because the spin changes sign.",
+    "Its rate becomes zero because the spin opposes gravity."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 10,
-   "prompt": "<p>Why does faster spin usually produce slower gravitational precession in the simple model?</p>",
+   "prompt": "<p>A wheel with <span class=\"fl-inline\">Mgd=5.88\\,\\mathrm{N\\,m}</span> has spin angular momentum <span class=\"fl-inline\">12.0\\,\\mathrm{kg\\,m^2/s}</span>. The spin speed doubles at the same tilt. What is its new slow gravitational precession rate?</p>",
    "choices": [
-    "Larger <i>L</i> requires a smaller directional rate for the same torque.",
-    "Gravity decreases with spin.",
-    "The lever arm becomes zero.",
-    "Mass disappears."
+    "<span class=\"fl-inline\">0.245\\,\\mathrm{rad/s}</span>",
+    "<span class=\"fl-inline\">0.490\\,\\mathrm{rad/s}</span>",
+    "<span class=\"fl-inline\">0.980\\,\\mathrm{rad/s}</span>",
+    "<span class=\"fl-inline\">0.1225\\,\\mathrm{rad/s}</span>"
    ],
    "section": "3"
   },

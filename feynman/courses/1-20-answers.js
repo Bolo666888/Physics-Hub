@@ -222,21 +222,21 @@ Feynman.add('1-20', 'answers', {
  "MCQ-23": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Turning the wheel changes its vertical <i>L</i>, and the chair acquires the compensating component.</p><p><b>Reasoning checkpoint:</b> Choose chair, person, and wheel as one system.</p>",
+  "why": "<p>Choose the rider, chair and wheel together. Their total vertical angular momentum stays fixed. The wheel’s change and that of the rest of the system therefore obey</p><span class=\"fl-display\">\\Delta L_{{\\rm chair+rider},z}=-\\Delta L_{{\\rm wheel},z}=-L.</span><p>The chair’s moment of inertia sets the resulting angular speed, while the exchange sets the angular momentum.</p>",
   "other": {
-   "A": "<p>Internal action cannot create total angular momentum.</p>",
-   "B": "<p>Gravity is not the essential vertical angular-impulse source in the ideal demonstration.</p>",
-   "C": "<p>Air friction is neglected and cannot account for the chair's compensating rotation.</p>"
+   "A": "<p>Both subsystems would then gain angular momentum in the same direction. The total change would require an external angular impulse.</p>",
+   "B": "<p>A hand torque is internal to the full system. It can still transfer angular momentum between the wheel and the rider.</p>",
+   "C": "<p>The specified <span class=\"fl-inline\">L</span> is already the change of the wheel alone. Its full change must be balanced.</p>"
   }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Gravity at the center of mass has moment <b><i>r</i></b><i><sub>CM</sub>× M</i><b><i>g</i></b> about the pivot.</p><p><b>Reasoning checkpoint:</b> Pivot-centered moments eliminate pivot force but retain gravity.</p>",
+  "why": "<p>In uniform gravity the weight acts at the center of mass. Use the lever arm from the pivot and the right-handed relation <span class=\"fl-inline\">\\hat{\\mathbf x}\\times\\hat{\\mathbf z}=-\\hat{\\mathbf y}</span>,</p><span class=\"fl-display\">\\boldsymbol\\tau_g=d\\hat{\\mathbf x}\\times(-Mg\\hat{\\mathbf z})=Mgd\\,\\hat{\\mathbf y}.</span><p>The support can exert a force at the pivot without contributing a torque about that point.</p>",
   "other": {
-   "B": "<p>The dot product relates potential or power-like projection, not torque.</p>",
-   "C": "<p>It vanishes only when the center line is vertical through the pivot.</p>",
-   "D": "<p>Nonzero torque is perpendicular to gravity and lever arm.</p>"
+   "B": "<p>This reverses the cross product. The downward force already contributes one minus sign, which cancels the sign from <span class=\"fl-inline\">\\hat{\\mathbf x}\\times\\hat{\\mathbf z}</span>.</p>",
+   "C": "<p>Gravity points downward. Its torque must be perpendicular to both gravity and the lever arm.</p>",
+   "D": "<p>A force acting at the pivot has zero moment there. It cannot cancel a separate gravitational moment by balancing the force alone.</p>"
   }
  },
  "MCQ-25": {
@@ -244,39 +244,39 @@ Feynman.add('1-20', 'answers', {
   "page": 9,
   "why": "<p>During a short interval <span class=\"fl-inline\">\\Delta t</span>, precession turns the angular momentum by the infinitesimal rotation <span class=\"fl-inline\">\\boldsymbol\\Omega\\Delta t</span>. Divide the resulting vector change by the interval to find</p><span class=\"fl-display\">\\boldsymbol\\tau=\\frac{d\\mathbf L}{dt}=\\boldsymbol\\Omega\\times\\mathbf L.</span><p>For example, precession about <span class=\"fl-inline\">+z</span> carries <span class=\"fl-inline\">\\mathbf L</span> along <span class=\"fl-inline\">+x</span> toward <span class=\"fl-inline\">+y</span>, which sets the cross-product order.</p>",
   "other": {
-   "A": "<p>The units of torque are angular momentum divided by time. Dividing by a frequency instead multiplies the units of angular momentum by time.</p>",
-   "B": "<p>Reversed order gives the negative torque.</p>",
-   "C": "<p>Vector addition is not the derivative relation.</p>"
+   "A": "<p>A torque along <span class=\"fl-inline\">\\mathbf L</span> would increase its magnitude. Precession changes the orientation.</p>",
+   "B": "<p>A positive rotation about <span class=\"fl-inline\">z</span> takes an <span class=\"fl-inline\">x</span>-directed vector toward <span class=\"fl-inline\">+y</span>. This order would instead give <span class=\"fl-inline\">-y</span>.</p>",
+   "C": "<p>The derivative of a rotating vector has zero projection on the fixed rotation axis. This candidate lies along that axis.</p>"
   }
  },
  "MCQ-26": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Equating <i>Mgdsinθ</i> to <i>Ω(I<sub>s</sub>ω<sub>s</sub>)sinθ</i> gives the result.</p><p><b>Reasoning checkpoint:</b> Same torque turns a larger <i>L</i> more slowly.</p>",
+  "why": "<p>The weight has moment arm <span class=\"fl-inline\">d\\sin\\theta</span>. Meanwhile the tip of <span class=\"fl-inline\">\\mathbf L</span> circles the vertical at radius <span class=\"fl-inline\">L\\sin\\theta</span> in angular-momentum space. Match their rates,</p><span class=\"fl-display\">Mgd\\sin\\theta=\\Omega L\\sin\\theta.</span><p>For a nonvertical axle divide by <span class=\"fl-inline\">\\sin\\theta</span> and use <span class=\"fl-inline\">L\\simeq I_s\\omega_s</span>. This is the slow branch with angular momentum dominated by the spin.</p>",
   "other": {
-   "A": "<p>This is the reciprocal and has time-like rather than rate dimensions.</p>",
-   "B": "<p>Multiplication has wrong dimensions.</p>",
-   "D": "<p>Spin enters linearly through angular momentum.</p>"
+   "A": "<p>This ratio has units of time. The requested rate is a torque divided by an angular momentum.</p>",
+   "B": "<p>Only <span class=\"fl-inline\">L\\sin\\theta</span> moves around the vertical axis. The same sine occurs in the torque and cancels in the rate.</p>",
+   "D": "<p>This accounts for the radius of the precession circle but uses the full distance <span class=\"fl-inline\">d</span> as the horizontal lever arm even at a tilt.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Reversing both <b><i>L</i></b> and <b><i>Ω</i></b> preserves the same <b><i>τ</i></b>.</p><p><b>Reasoning checkpoint:</b> Apply the full vector equation rather than a memorized visual rule.</p>",
+  "why": "<p>The two runs have the same gravitational torque. At fixed axle direction the dominant angular momentum reverses when spin reverses. Reversing the vertical precession vector as well gives</p><span class=\"fl-display\">(-\\boldsymbol\\Omega)\\times(-\\mathbf L)=\\boldsymbol\\Omega\\times\\mathbf L.</span><p>The magnitude is unchanged because both <span class=\"fl-inline\">I_s</span> and the spin speed stay fixed.</p>",
   "other": {
-   "A": "<p>Keeping <b><i>Ω</i></b> would reverse the cross-product torque.</p>",
-   "C": "<p>Gravity remains.</p>",
-   "D": "<p>Precession is around a vertical direction, not simply downward.</p>"
+   "A": "<p>Keeping <span class=\"fl-inline\">\\boldsymbol\\Omega</span> fixed while reversing <span class=\"fl-inline\">\\mathbf L</span> would reverse <span class=\"fl-inline\">\\boldsymbol\\Omega\\times\\mathbf L</span>. Gravity has the same moment in both runs.</p>",
+   "C": "<p>The vector difference between the two spins has magnitude <span class=\"fl-inline\">2L</span>, but each separate run has the same <span class=\"fl-inline\">L</span>.</p>",
+   "D": "<p>The gravitational moment depends on the center of mass and the weight. Neither changes when the wheel is spun the other way.</p>"
   }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 9,
-  "why": "<p>For fixed torque, directional rate scales like <i>τ/L</i>.</p><p><b>Reasoning checkpoint:</b> Larger angular momentum is harder to redirect rapidly.</p>",
+  "why": "<p>The spin angular momentum <span class=\"fl-inline\">L=I_s\\omega_s</span> doubles to <span class=\"fl-inline\">24.0\\,\\mathrm{kg\\,m^2/s}</span>. The torque and tilt have the same values in both runs, so</p><span class=\"fl-display\">\\Omega_{\\rm new}=\\frac{Mgd}{2L_{\\rm old}}=\\frac{5.88}{24.0}\\,\\mathrm{rad/s}=0.245\\,\\mathrm{rad/s}.</span><p>The tip of a longer angular momentum vector takes more time to turn through the same angle.</p>",
   "other": {
-   "B": "<p>Gravity is independent of wheel spin in this model.</p>",
-   "C": "<p>Geometry does not collapse as spin rises.</p>",
-   "D": "<p>Mass is constant.</p>"
+   "B": "<p>This is the original rate. Doubling the spin angular momentum doubles the radius traversed by its tip at fixed tilt.</p>",
+   "C": "<p>Precession at a fixed torque varies inversely with the angular momentum. This answer scales it directly with spin.</p>",
+   "D": "<p>The spin energy quadruples. The angular momentum that enters the precession law only doubles.</p>"
   }
  },
  "MCQ-29": {
