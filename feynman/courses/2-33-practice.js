@@ -3,7 +3,7 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>A monochromatic wave strikes a stationary, time-independent linear interface. What equality follows from its time-translation symmetry?</p>",
+   "prompt": "<p>A monochromatic wave strikes a stationary, time-independent linear interface. Which statement about the incident, reflected and transmitted waves follows from time-translation symmetry?</p>",
    "choices": [
     "Their amplitudes are equal.",
     "All three waves have the same frequency.",
@@ -27,7 +27,7 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>Why is the reflected angle equal to the incident angle?</p>",
+   "prompt": "<p>Why does a plane wave reflecting specularly from a stationary uniform plane in an isotropic medium have equal angles of incidence and reflection relative to the normal?</p>",
    "choices": [
     "Tangential wave number is unchanged and the normal component reverses sign.",
     "All wave-vector components reverse.",
@@ -41,10 +41,10 @@ Feynman.add('2-33', 'practice', {
    "page": 4,
    "prompt": "<p>A plane wave has phase <span class=\"fl-inline\">e^{i(\\mathbf k\\cdot\\mathbf r-\\omega t)}</span> with <span class=\"fl-inline\">\\omega&gt;0</span>. What is its magnetic field amplitude <span class=\"fl-inline\">\\mathbf B</span>?</p>",
    "choices": [
-    "<b><i>B</i></b> <i>=ω</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b>.",
-    "<b><i>B</i></b> <i>=</i> <b><i>E</i></b> <i>×</i> <b><i>k</i></b> <i>/ω</i>.",
-    "<b><i>B</i></b> <i>=</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b> <i>/ω</i>.",
-    "<b><i>B</i></b> <i>=</i> <b><i>k</i></b> <i>·</i> <b><i>E</i></b>."
+    "<span class=\"fl-inline\">\\mathbf B=\\omega\\mathbf k\\times\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf E\\times\\mathbf k/\\omega</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf k\\times\\mathbf E/\\omega</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf k\\cdot\\mathbf E</span>"
    ],
    "section": "2"
   },
@@ -63,11 +63,11 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>With no free surface charge, which normal component is continuous?</p>",
+   "prompt": "<p>Two ordinary media can have different permittivities and permeabilities. Which listed normal component must be continuous when the free surface charge vanishes?</p>",
    "choices": [
-    "<i>E<sub>n</sub></i> in every dielectric.",
-    "<i>H<sub>n</sub></i>.",
-    "<i>D<sub>n</sub></i>.",
+    "<span class=\"fl-inline\">E_n</span> in every dielectric.",
+    "<span class=\"fl-inline\">H_n</span>",
+    "<span class=\"fl-inline\">D_n</span>",
     "No normal field component."
    ],
    "section": "3"
@@ -75,12 +75,12 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>With no free sheet current, which tangential component is continuous?</p>",
+   "prompt": "<p>Two media can have different permittivities and permeabilities. With no free current sheet and bounded displacement current, which listed tangential component must be continuous?</p>",
    "choices": [
-    "<b><i>D</i></b><i><sub>t</sub></i> always.",
-    "<b><i>B</i></b><i><sub>t</sub></i> regardless of permeability.",
-    "<b><i>H</i></b><i><sub>t</sub></i>.",
-    "<i>E<sub>n</sub></i> only."
+    "<span class=\"fl-inline\">D_t</span> always.",
+    "<span class=\"fl-inline\">B_t</span> regardless of permeability.",
+    "<span class=\"fl-inline\">H_t</span>",
+    "<span class=\"fl-inline\">E_n</span> only."
    ],
    "section": "3"
   },
@@ -89,8 +89,8 @@ Feynman.add('2-33', 'practice', {
    "page": 5,
    "prompt": "<p>Which electric-field component is continuous across an ordinary interface?</p>",
    "choices": [
-    "<b><i>E</i></b><i><sub>t</sub></i>.",
-    "<i>E<sub>n</sub></i> regardless of surface charge.",
+    "<span class=\"fl-inline\">E_t</span>",
+    "<span class=\"fl-inline\">E_n</span> regardless of surface charge.",
     "Only the total field magnitude.",
     "No component."
    ],

@@ -2,42 +2,82 @@ Feynman.add('2-33', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>At a fixed point on a stationary linear interface the incident and scattered fields must satisfy the boundary conditions at every instant. Different harmonic time factors could not cancel for all times. The incident, reflected and transmitted components therefore share the same frequency.</p>"
+  "why": "<p>At a fixed point on a stationary linear interface the incident and scattered fields must satisfy the boundary conditions at every instant. Different harmonic time factors could not cancel for all times. The incident, reflected and transmitted components therefore share the same frequency.</p>",
+  "other": {
+   "A": "<p>Amplitudes depend on the material properties and polarization. A stationary mirror and a weakly reflecting window can have very different reflection amplitudes.</p>",
+   "C": "<p>A reflected plane wave usually reverses its normal wave number. Time symmetry constrains oscillation in time, not this spatial component.</p>",
+   "D": "<p>An interface with an impedance mismatch can reflect strongly while leaving the incident frequency unchanged.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Along a uniform plane the boundary conditions must hold at every tangential position. Matching the spatial phases requires equal <span class=\"fl-inline\">\\mathbf k_\\parallel</span> for the incident, reflected and transmitted waves. Normal phase variation can differ because the media change across the boundary.</p>"
+  "why": "<p>Along a uniform plane the boundary conditions must hold at every tangential position. Matching the spatial phases requires equal <span class=\"fl-inline\">\\mathbf k_\\parallel</span> for the incident, reflected and transmitted waves. Normal phase variation can differ because the media change across the boundary.</p>",
+  "other": {
+   "A": "<p>Moving away from the plane samples different materials. The normal wave number adjusts to the dispersion relation in each medium.</p>",
+   "B": "<p>The incident and transmitted waves can have different speeds at the same frequency. Their wave-number magnitudes then differ.</p>",
+   "C": "<p>Moving the observation point along a uniform plane cannot change the relative phase required by the boundary conditions. This constrains both in-plane components.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Incident and reflected waves occupy the same isotropic medium, so they share <span class=\"fl-inline\">|\\mathbf k|</span> at the common frequency. The common tangential component fixes the magnitude of the normal one. Reversing its sign gives equal angles to the normal and the reflected outgoing direction.</p>"
+  "why": "<p>Incident and reflected waves occupy the same isotropic medium, so they share <span class=\"fl-inline\">|\\mathbf k|</span> at the common frequency. The common tangential component fixes the magnitude of the normal one. Reversing its sign gives equal angles to the normal and the reflected outgoing direction.</p>",
+  "other": {
+   "B": "<p>Reversing all components would retrace the incoming ray. At oblique incidence this would also reverse the tangential phase variation.</p>",
+   "C": "<p>The reflected wave stays in the incident medium. Equal reflection angles do not require a vacuum on the far side.</p>",
+   "D": "<p>For s polarization the electric field is entirely tangent to the surface and the same law of reflection holds.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Faraday's law is <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>. Inserting the plane-wave phase gives <span class=\"fl-inline\">i\\mathbf k\\times\\mathbf E=i\\omega\\mathbf B</span>. Cancel <span class=\"fl-inline\">i</span> and divide by <span class=\"fl-inline\">\\omega</span>. Reversing the cross product would reverse the magnetic field.</p>"
+  "why": "<p>Faraday's law is <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>. Inserting the plane-wave phase gives <span class=\"fl-inline\">i\\mathbf k\\times\\mathbf E=i\\omega\\mathbf B</span>. Cancel <span class=\"fl-inline\">i</span> and divide by <span class=\"fl-inline\">\\omega</span>. Reversing the cross product would reverse the magnetic field.</p>",
+  "other": {
+   "A": "<p>Faraday's time derivative supplies a factor of <span class=\"fl-inline\">\\omega</span> multiplying <span class=\"fl-inline\">\\mathbf B</span>. Solving for the field requires division by that factor.</p>",
+   "B": "<p>Exchanging the two vectors in the cross product reverses the magnetic field for a fixed propagation direction.</p>",
+   "D": "<p>A dot product gives a scalar. For a transverse wave it even vanishes while the magnetic field remains finite.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "D",
   "page": 5,
-  "why": "<p>At oblique incidence the surface normal and incident wave vector span a plane. The s direction is perpendicular to that plane, so its electric field is also tangent to the surface. Both polarizations share the same incident wave vector.</p>"
+  "why": "<p>At oblique incidence the surface normal and incident wave vector span a plane. The s direction is perpendicular to that plane, so its electric field is also tangent to the surface. Both polarizations share the same incident wave vector.</p>",
+  "other": {
+   "A": "<p>This describes p polarization. Its electric vector lies in the plane spanned by the ray direction and the normal.</p>",
+   "B": "<p>A propagating s wave has a magnetic field in the incidence plane, fixed by the cross product of wave vector and electric field.</p>",
+   "C": "<p>A wave vector normal to the surface specifies normal incidence. At the stated oblique angle the wave vector has a tangential part.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 5,
-  "why": "<p>A thin pillbox gives <span class=\"fl-inline\">\\mathbf n\\cdot(\\mathbf D_2-\\mathbf D_1)=\\sigma_f</span>. Side-face contributions vanish with height. If there is no free surface charge, the normal displacement is continuous even when the polarization changes.</p>"
+  "why": "<p>A thin pillbox gives <span class=\"fl-inline\">\\mathbf n\\cdot(\\mathbf D_2-\\mathbf D_1)=\\sigma_f</span>. Side-face contributions vanish with height. If there is no free surface charge, the normal displacement is continuous even when the polarization changes.</p>",
+  "other": {
+   "A": "<p>At equal normal displacement, two different permittivities can give different normal electric fields. Bound surface charge can supply the jump.</p>",
+   "B": "<p>Magnetic flux conservation makes <span class=\"fl-inline\">B_n</span> continuous. If permeability changes, <span class=\"fl-inline\">H_n</span> can change too.</p>",
+   "D": "<p>A vanishing free charge in a thin pillbox directly constrains the difference in normal displacement across its two faces.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Integrate the Ampère–Maxwell law around a narrow rectangular loop straddling the surface. A bounded displacement current contributes vanishing flux as the height goes to zero. With no free sheet current the parallel sides then require equal tangential <span class=\"fl-inline\">\\mathbf H</span>.</p>"
+  "why": "<p>Integrate the Ampère–Maxwell law around a narrow rectangular loop straddling the surface. A bounded displacement current contributes vanishing flux as the height goes to zero. With no free sheet current the parallel sides then require equal tangential <span class=\"fl-inline\">\\mathbf H</span>.</p>",
+  "other": {
+   "A": "<p>Even with continuous tangential electric field, different permittivities can give different tangential displacements.</p>",
+   "B": "<p>Continuity of <span class=\"fl-inline\">H_t</span> allows <span class=\"fl-inline\">B_t</span> to change in proportion to the permeability in an isotropic medium.</p>",
+   "D": "<p>This is a normal component. Its jump depends on electric charge and polarization rather than the absence of a current sheet.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Apply Faraday's law to a thin loop crossing the boundary. For bounded time-changing magnetic field the flux derivative vanishes with the loop area. The two surviving line integrals cancel, requiring equal tangential components of <span class=\"fl-inline\">\\mathbf E</span>.</p>"
+  "why": "<p>Apply Faraday's law to a thin loop crossing the boundary. For bounded time-changing magnetic field the flux derivative vanishes with the loop area. The two surviving line integrals cancel, requiring equal tangential components of <span class=\"fl-inline\">\\mathbf E</span>.</p>",
+  "other": {
+   "B": "<p>A charged sheet can produce opposite normal electric fields on its two sides. The small-loop argument does not fix this component.</p>",
+   "C": "<p>The normal component can jump while the tangential components agree, changing the total field magnitude.</p>",
+   "D": "<p>In a shrinking loop the two sides running along the interface have equal and opposite contributions. This enforces continuity for every tangent.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "C",
