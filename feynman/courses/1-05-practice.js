@@ -39,12 +39,12 @@ Feynman.add('1-05', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Which data transformation is the most direct test of the hypothesis <i>D=kt<sup>2</sup></i> for measurements with <i>t&gt;0</i>?</p>",
+   "prompt": "<p>Which transformation of measurements with <span class=\"fl-inline\">t&gt;0</span> most directly tests the hypothesis <span class=\"fl-inline\">D=kt^2</span> for a constant <span class=\"fl-inline\">k</span>?</p>",
    "choices": [
-    "Check whether <i>D+t</i> is constant.",
-    "Check whether <i>D/t</i> is constant.",
-    "Check whether <i>D/t<sup>2</sup></i> is constant.",
-    "Check whether <i>D<sup>2</sup>/t</i> is constant."
+    "Check whether <span class=\"fl-inline\">D+t</span> is constant.",
+    "Check whether <span class=\"fl-inline\">D/t</span> is constant.",
+    "Check whether <span class=\"fl-inline\">D/t^2</span> is constant.",
+    "Check whether <span class=\"fl-inline\">D^2/t</span> is constant."
    ],
    "section": "1"
   },

@@ -183,12 +183,12 @@ Feynman.add('1-01', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A gas exerts a pressure of <i>2.0 × 10<sup>5</sup> Pa</i> on a piston of area <i>3.0 × 10<sup>−3</sup> m<sup>2</sup></i>. Using <i>F=pA</i>, what force does the gas exert on the piston?</p>",
+   "prompt": "<p>A gas exerts a uniform pressure of <span class=\"fl-inline\">2.0\\times10^5\\,\\mathrm{Pa}</span> on a piston of area <span class=\"fl-inline\">3.0\\times10^{-3}\\,\\mathrm{m^2}</span>. What force does the gas exert on that face?</p>",
    "choices": [
-    "<i>6.0 × 10<sup>−8</sup> N</i>",
-    "<i>6.7 × 10<sup>1</sup> N</i>",
-    "<i>2.0 × 10<sup>5</sup> N</i>",
-    "<i>6.0 × 10<sup>2</sup> N</i>"
+    "<span class=\"fl-inline\">6.0\\times10^{-8}\\,\\mathrm N</span>",
+    "<span class=\"fl-inline\">6.7\\times10^1\\,\\mathrm N</span>",
+    "<span class=\"fl-inline\">2.0\\times10^5\\,\\mathrm N</span>",
+    "<span class=\"fl-inline\">6.0\\times10^2\\,\\mathrm N</span>"
    ],
    "section": "2"
   },

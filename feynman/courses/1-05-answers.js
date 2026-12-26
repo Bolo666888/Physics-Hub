@@ -32,11 +32,11 @@ Feynman.add('1-05', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 3,
-  "why": "<p>If <i>D=kt<sup>2</sup></i>, division by <i>t<sup>2</sup></i> gives <i>D/t<sup>2</sup>=k</i>, a constant. This is a direct ratio test.</p>",
+  "why": "<p>At each measured time divide the distance by the predicted time dependence. If the model holds with one constant <span class=\"fl-inline\">k</span>, then</p><span class=\"fl-display\">\\frac{D}{t^2}=k\\qquad(t&gt;0).</span><p>For example, doubling the time should quadruple the distance and leave this ratio unchanged within measurement uncertainty.</p>",
   "other": {
-   "A": "<p>The sum <i>D+t</i> has no reason to remain constant.</p>",
-   "B": "<p>Constant <i>D/t</i> would test uniform speed, <i>D∝ t</i>.</p>",
-   "D": "<p><i>D<sup>2</sup>/t</i> scales as <i>t<sup>3</sup></i> under the proposed law.</p>"
+   "A": "<p>Distance and time have different units. Their sum cannot isolate the coefficient of a quadratic relation.</p>",
+   "B": "<p>Under the proposed law <span class=\"fl-inline\">D/t=kt</span> would double when time doubles.</p>",
+   "D": "<p>Substitution gives <span class=\"fl-inline\">D^2/t=k^2t^3</span>. This rises eightfold when time doubles.</p>"
   }
  },
  "MCQ-05": {
@@ -72,10 +72,10 @@ Feynman.add('1-05', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Comparing processes based on different physics creates cross-checks. Disagreement reveals relative drift and motivates more tests.</p>",
+  "why": "<p>Count the runs of the hourglass during a fixed number of astronomical cycles and repeat the comparison. A systematic change in that count shows relative drift. A third clock based on a different mechanism helps identify which device is drifting, provided the references do not share the same disturbance.</p>",
   "other": {
    "A": "<p>Independence is valuable precisely because the mechanisms differ.</p>",
-   "C": "<p>Comparison can detect effects; it does not prove sand flow immune to them.</p>",
+   "C": "<p>Agreement under one set of conditions leaves open the possibility of temperature-dependent drift. A controlled change of temperature would test that separately.</p>",
    "D": "<p>Unit choice remains conventional even when the underlying regularity is physical.</p>"
   }
  },
@@ -202,7 +202,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Modern evidence places Earth near <i>4.54×10<sup>9</sup> yr</i> and the universe near <i>13.8×10<sup>9</sup> yr=1.38×10<sup>10</sup> yr</i>.</p>",
+  "why": "<p>Express both estimates in billions of years before comparing exponents. Earth is about <span class=\"fl-inline\">4.54</span> billion years old. The universe is about <span class=\"fl-inline\">13.8</span> billion years old, which in scientific notation is</p><span class=\"fl-display\">13.8\\times10^9=1.38\\times10^{10}.</span><p>The ratio <span class=\"fl-inline\">13.8/4.54\\simeq3.04</span> is a check on the order and the powers of ten.</p>",
   "other": {
    "A": "<p>Its Earth age is too small by about three orders of magnitude, and its universe age is too small by one order of magnitude.</p>",
    "C": "<p>It reverses the two ages, which would make Earth older than the universe.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-23": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The SI fixes the unperturbed caesium-133 ground-state hyperfine transition frequency at exactly <i>9 192 631 770 Hz</i>.</p>",
+  "why": "<p>Frequency is the number of cycles per second. Fixing the unperturbed ground-state hyperfine transition frequency of caesium-133 fixes the time unit. At this reference frequency, one period is</p><span class=\"fl-display\">T=\\frac{1}{9\\,192\\,631\\,770}\\,\\mathrm s.</span><p>Exactly <span class=\"fl-inline\">9\\,192\\,631\\,770</span> such periods make one second.</p>",
   "other": {
    "B": "<p>Earth rotation is not the current definition and is not perfectly uniform.</p>",
    "C": "<p>Hydrogen masers are valuable clocks, but that frequency and number do not define the second.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-05', 'answers', {
  "MCQ-42": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The ordinary diffraction scale <i>δ x≈0.61λ/NA</i> decreases with shorter <i>λ</i> and larger <i>NA</i>.</p>",
+  "why": "<p>For a circular pupil the Rayleigh separation in the object plane is approximately</p><span class=\"fl-display\">\\delta x\\simeq0.61\\,\\frac{\\lambda}{\\mathrm{NA}}.</span><p>Smaller separation means finer detail can be distinguished. Halving the vacuum wavelength or doubling the numerical aperture halves this scale if the other quantity is held fixed.</p>",
   "other": {
    "B": "<p>The diffraction scale varies as <span class=\"fl-inline\">\\lambda/\\mathrm{NA}</span>. A longer wavelength increases the numerator and closing the aperture reduces the denominator, broadening the smallest resolvable detail.</p>",
    "C": "<p>Object mass is not the controlling variable in optical diffraction.</p>",

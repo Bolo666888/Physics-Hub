@@ -152,11 +152,11 @@ Feynman.add('1-01', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Use the pressure-area relation:</p><span class=\"fl-display\">F=pA=(2.0\\times10^5\\ \\mathrm{Pa})(3.0\\times10^{-3}\\ \\mathrm{m^2})=6.0\\times10^2\\ \\mathrm N</span><p>Multiplying pressure by area gives <i>600 N</i>.</p>",
+  "why": "<p>Pressure is the normal force per unit area. A uniform pressure therefore contributes a force <span class=\"fl-inline\">pA</span> on this face. The powers of ten combine as <span class=\"fl-inline\">10^{5-3}=10^2</span>, and the units reduce using <span class=\"fl-inline\">1\\,\\mathrm{Pa}=1\\,\\mathrm{N/m^2}</span>.</p><span class=\"fl-display\">F=pA=(2.0\\times10^5\\ \\mathrm{Pa})(3.0\\times10^{-3}\\ \\mathrm{m^2})=6.0\\times10^2\\ \\mathrm N</span><p>This is the <span class=\"fl-inline\">600\\,\\mathrm N</span> force from the gas on one face. The net force would also depend on what presses on the other face.</p>",
   "other": {
-   "A": "<p>The powers of ten were combined incorrectly, producing an implausibly tiny force.</p>",
-   "B": "<p><i>6.7 × 10<sup>1</sup> N</i> is not the product of the two given numbers and exponents.</p>",
-   "C": "<p>It copies the pressure's numerical value while ignoring area; pascals are newtons per square metre, not newtons.</p>"
+   "A": "<p>In a product, add the signed exponents. The pressure contributes <span class=\"fl-inline\">+5</span> and the area contributes <span class=\"fl-inline\">-3</span>, leaving a positive exponent.</p>",
+   "B": "<p>The coefficient <span class=\"fl-inline\">6.7</span> would arise from rounding <span class=\"fl-inline\">20/3</span>. The area multiplies the pressure, so the two coefficients must multiply to six.</p>",
+   "C": "<p>This number would apply to a full square meter. The actual area is only three thousandths of that.</p>"
   }
  },
  "MCQ-17": {
