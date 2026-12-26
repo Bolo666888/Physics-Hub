@@ -364,9 +364,9 @@ Feynman.add('2-11', 'answers', {
   "page": 25,
   "why": "<p>Oppositely charged ions feel forces in opposite directions. A relative shift <span class=\"fl-inline\">u</span> of their sublattices gives each cell a dipole change <span class=\"fl-inline\">q^*u</span>, where <span class=\"fl-inline\">q^*</span> is the effective charge. The crystal remains neutral and the ions remain bound to the lattice.</p>",
   "other": {
-   "B": "<p>That is orientation polarization.</p>",
-   "C": "<p>That is conduction current, not bound ionic polarization.</p>",
-   "D": "<p>That is electronic polarization.</p>"
+   "B": "<p>Reorienting an existing molecular dipole changes its projection on the field. Ionic polarization instead changes the relative positions of charged sublattices inside a solid.</p>",
+   "C": "<p>A steady flow through a wire transports charge over macroscopic distances. The ionic spring model reaches a finite displacement and stops moving under a static field.</p>",
+   "D": "<p>Electronic polarization can occur with the nuclei held fixed. The ionic contribution requires relative motion of the ionic centers.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('2-11', 'answers', {
   "page": 26,
   "why": "<p>In a linear anisotropic crystal the response has components <span class=\"fl-inline\">D_i=\\sum_j\\epsilon_{ij}E_j</span>. For example, apply equal field components along two principal axes. If <span class=\"fl-inline\">\\epsilon_x\\ne\\epsilon_y</span>, then <span class=\"fl-inline\">D_x/D_y=\\epsilon_x/\\epsilon_y\\ne1</span>. The displacement and applied field point in different directions, which a single scalar cannot describe.</p>",
   "other": {
-   "A": "<p>Electric field remains a vector.</p>",
-   "C": "<p>The need follows from anisotropy, not the unit system.</p>",
-   "D": "<p>Cubic symmetry can make the linear permittivity isotropic.</p>"
+   "A": "<p>Independent field components can be applied along several axes at once. A tensor predicts the resulting polarization for such a combination.</p>",
+   "C": "<p>With unequal principal susceptibilities, equal electric components can give unequal polarization components. The directions then differ.</p>",
+   "D": "<p>Cubic symmetry can force the principal values to coincide. Even a uniaxial crystal needs only two distinct values.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('2-11', 'answers', {
   "page": 26,
   "why": "<p>For effective charge <span class=\"fl-inline\">q^*</span>, balance the forces to get <span class=\"fl-inline\">Ku=q^*E_{\\rm loc}</span>. The polarization is the number of responding units per volume times their induced moment.</p><span class=\"fl-display\">P_{\\rm ion}=Nq^*u=\\frac{N(q^*)^2}{K}E_{\\rm loc}.</span><p>With the local-to-applied field ratio fixed, doubling <span class=\"fl-inline\">K</span> halves the displacement and the ionic susceptibility.</p>",
   "other": {
-   "A": "<p>Stiffness directly controls displacement.</p>",
-   "B": "<p>That reverses the effect of a stiffer lattice.</p>",
-   "D": "<p>No squared stiffness appears in the static balance.</p>"
+   "A": "<p>The applied electric force on each pair stays the same, but the displacement <span class=\"fl-inline\">u=q^*E_{\\rm loc}/K</span> falls. Each pair contributes a smaller induced moment.</p>",
+   "B": "<p>A stiffer bond gives less displacement at the same force. Doubling the response would require halving the stiffness in this model.</p>",
+   "D": "<p>The effective charge is squared because it determines both the driving force and the dipole. The stiffness appears only once, in the denominator.</p>"
   }
  },
  "MCQ-40": {
@@ -474,9 +474,9 @@ Feynman.add('2-11', 'answers', {
   "page": 32,
   "why": "<p>An electrical loop is often reconstructed by integrating current. Leakage and trapped charge also transfer charge, and an ordinary lossy response can lag the field. Compare reversing and nonreversing pulses and look for persistent domain reversal after removing the drive.</p>",
   "other": {
-   "A": "<p>It can, but measurement must control nonpolar currents.</p>",
-   "C": "<p>Real loop shape depends on domains, frequency, defects, and geometry.</p>",
-   "D": "<p>Domain switching commonly dissipates energy.</p>"
+   "A": "<p>Integrating the electrode current can measure changes of polarization once the vacuum and leakage contributions are accounted for. Those corrections are precisely why an isolated loop needs interpretation.</p>",
+   "C": "<p>Different regions can switch at different fields. A distribution of switching thresholds can round the sides of a genuine ferroelectric loop.</p>",
+   "D": "<p>Irreversible switching dissipates energy. A finite loop area can measure that loss, but other electrical processes can dissipate energy as well.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('2-11', 'answers', {
   "page": 32,
   "why": "<p>In the paraelectric phase the equilibrium equation is <span class=\"fl-inline\">E=a(T-T_c)P+bP^3</span>. Differentiate at <span class=\"fl-inline\">P=0</span> for <span class=\"fl-inline\">T&gt;T_c</span> to obtain the small-signal result</p><span class=\"fl-display\">\\chi_e=\\frac{1}{\\epsilon_0}\\frac{\\partial P}{\\partial E}</span><span class=\"fl-display\">=\\frac{1}{\\epsilon_0 a(T-T_c)}.</span><p>The divergence describes the ideal zero-field limit. At fixed nonzero field the cubic term matters sufficiently close to the transition.</p>",
   "other": {
-   "B": "<p>That scaling belongs to a different fixed-pressure orientation-gas context.</p>",
-   "C": "<p>This reverses the softening trend.</p>",
-   "D": "<p>The paraelectric phase remains polarizable.</p>"
+   "B": "<p>This temperature dependence can occur for dilute orientational polarization at fixed gas pressure. The crystal model instead has a stiffness that vanishes at a finite temperature.</p>",
+   "C": "<p>This is the variation of the restoring curvature <span class=\"fl-inline\">dE/dP</span> at zero polarization. The susceptibility measures the inverse slope divided by <span class=\"fl-inline\">\\epsilon_0</span>.</p>",
+   "D": "<p>The spontaneous polarization vanishes in this phase. A weak field can still displace the equilibrium and produce a nonzero derivative <span class=\"fl-inline\">dP/dE</span>.</p>"
   }
  },
  "MCQ-50": {

@@ -449,17 +449,17 @@ Feynman.add('2-11', 'practice', {
    "page": 14,
    "prompt": "<p>Why may a crystal require a permittivity tensor?</p>",
    "choices": [
-    "Electric field has no direction in a solid.",
-    "Its response can depend on direction because the lattice lacks full rotational symmetry.",
-    "Tensors are required only because SI units are used.",
-    "A scalar is forbidden even in a cubic crystal."
+    "The applied field must always lie along one crystal axis.",
+    "The ratio of a displacement-field component to the corresponding applied-field component can differ between principal axes.",
+    "The polarization and applied field must remain parallel at every angle.",
+    "Every solid has three different principal permittivities."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>In the simple ionic spring model, how does the static ionic susceptibility change if stiffness <span class=\"fl-inline\">K</span> doubles while density, effective charge and the local-field factor are fixed?</p>",
+   "prompt": "<p>In the ionic spring model, the stiffness <span class=\"fl-inline\">K</span> doubles with the density, effective charge and local-field factor held fixed. How does the static ionic susceptibility change?</p>",
    "choices": [
     "It is unchanged.",
     "It doubles.",
@@ -579,12 +579,12 @@ Feynman.add('2-11', 'practice', {
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>In the high-temperature weak-field phase of the minimal model, how does susceptibility scale near <i>T<sub>c</sub></i>?</p>",
+   "prompt": "<p>Above <span class=\"fl-inline\">T_c</span> in the minimal quartic model, how does the zero-field susceptibility vary on approach to <span class=\"fl-inline\">T_c</span>?</p>",
    "choices": [
-    "Approximately as <i>1/(T-T<sub>c</sub>)</i>.",
-    "Approximately as <i>1/T<sup>2</sup></i> for the lattice transition.",
-    "Approximately as <i>T-T<sub>c</sub></i>.",
-    "It is exactly zero at all temperatures."
+    "As <span class=\"fl-inline\">1/(T-T_c)</span>.",
+    "As <span class=\"fl-inline\">1/T^2</span>.",
+    "As <span class=\"fl-inline\">T-T_c</span>.",
+    "It is zero for all <span class=\"fl-inline\">T&gt;T_c</span>."
    ],
    "section": "7"
   },
