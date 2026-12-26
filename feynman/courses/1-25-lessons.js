@@ -152,7 +152,7 @@ Feynman.add('1-25', 'lessons', [
     "heading": "Self-check · Energy missing between peaks",
     "kind": "check",
     "body": "<p>At successive positive turning points in Worked Example 8, the displacements are <span class=\"fl-inline\">20.0</span> and <span class=\"fl-inline\">14.0\\ \\mathrm{mm}</span>. How much of the initial mechanical energy has been lost after two full periods if the decay rate stays fixed?</p>",
-    "answer": "<p>At each turning point the kinetic energy vanishes, so the energy is <span class=\"fl-inline\">kx^2/2</span>. Each period multiplies the amplitude by <span class=\"fl-inline\">0.700</span> and the energy by <span class=\"fl-inline\">0.490</span>. After two periods the fraction lost is <span class=\"fl-inline\">1-0.700^4=0.7599</span>, about <span class=\"fl-inline\">76\\%</span>. This turning-point comparison requires no cycle averaging.</p>"
+    "answer": "<p>At a turning point the energy is <span class=\"fl-inline\">kx^2/2</span> because the velocity vanishes. Each period multiplies the amplitude by <span class=\"fl-inline\">14.0/20.0=0.700</span> and the energy by <span class=\"fl-inline\">0.700^2=0.490</span>. After two periods the lost fraction is</p><span class=\"fl-display\">1-\\frac{E_2}{E_0}=1-(0.490)^2=0.7599.</span><p>About <span class=\"fl-inline\">76\\%</span> has been dissipated. The next positive turning point is <span class=\"fl-inline\">9.80\\,\\mathrm{mm}</span>, which gives the same ratio when compared with <span class=\"fl-inline\">20.0\\,\\mathrm{mm}</span>. No cycle averaging is needed.</p>"
    }
   ]
  },
@@ -210,7 +210,7 @@ Feynman.add('1-25', 'lessons', [
     "heading": "Self-check · Driving the rescaled circuit",
     "kind": "check",
     "body": "<p>The original circuit is now driven by a voltage <span class=\"fl-inline\">V(t)</span>. Which voltage makes the rescaled circuit reproduce the same charge history from matching initial data? What happens with the original drive if both start uncharged and at rest?</p>",
-    "answer": "<p>The normalized drive is <span class=\"fl-inline\">V(t)/L</span>. The tenfold inductance requires <span class=\"fl-inline\">V'(t)=10V(t)</span> to keep that term unchanged. With the original voltage the normalized forcing is one tenth as large. From zero initial data linearity gives one tenth the charge and current at each time.</p>"
+    "answer": "<p>Dividing the driven loop equation by <span class=\"fl-inline\">L</span> gives <span class=\"fl-inline\">V(t)/L</span> on the right. The rescaling keeps the coefficients of <span class=\"fl-inline\">q</span> and <span class=\"fl-inline\">\\dot q</span> fixed. Matching the remaining term requires</p><span class=\"fl-display\">\\frac{V'(t)}{10L}=\\frac{V(t)}{L}\\quad\\Longrightarrow\\quad V'(t)=10V(t).</span><p>With the original voltage the normalized forcing falls to one tenth. From zero initial charge and current, linearity makes <span class=\"fl-inline\">q'</span> and <span class=\"fl-inline\">i'</span> one tenth of the original responses. A nonzero free response would have to be added separately.</p>"
    }
   ]
  },
