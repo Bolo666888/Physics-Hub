@@ -68,7 +68,7 @@ Feynman.add('3-05', 'lessons', [
     "heading": "Self-check · Zero net impulse",
     "kind": "check",
     "body": "<p>Use just two stages, with accelerations <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">-a</span>, each lasting <span class=\"fl-inline\">\\tau</span>. Do the outgoing paths overlap the central one when they leave the second stage?</p>",
-    "answer": "<p>The final transverse velocity is zero, but the velocity has the same sign throughout both stages. The displacement is <span class=\"fl-inline\">a\\tau^2/2+a\\tau^2/2=a\\tau^2</span>. The other outer beam ends at <span class=\"fl-inline\">-a\\tau^2</span>. Equal outgoing velocities by themselves leave the paths separated.</p>"
+    "answer": "<p>The outgoing velocities agree, but the paths are still separated. For the upper beam the first stage gives displacement <span class=\"fl-inline\">a\\tau^2/2</span> and velocity <span class=\"fl-inline\">a\\tau</span>. During the second stage it slows to rest while continuing in the same direction.</p><span class=\"fl-display\">z_f=\\frac{a\\tau^2}{2}+\\left(a\\tau^2-\\frac{a\\tau^2}{2}\\right)=a\\tau^2.</span><p>The other outer path ends at <span class=\"fl-inline\">-a\\tau^2</span>. The two beams leave parallel to the central beam, with separation <span class=\"fl-inline\">2a\\tau^2</span> between them.</p>"
    }
   ]
  },
@@ -198,7 +198,7 @@ Feynman.add('3-05', 'lessons', [
     "body": "<p>Add distinct path records to the two surviving channels without changing the probability that each is transmitted. What fraction of the incident atoms now reaches the final positive detector?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The records are orthogonal, so the two product amplitudes contribute separate probabilities. The fraction is <span class=\"fl-inline\">|1/4|^2+|1/4|^2=1/8</span> of the incident atoms, or <span class=\"fl-inline\">1/4</span> of the transmitted atoms. The blocker still passes one half.</p>"
+    "answer": "<p>Orthogonal records prevent the two returning paths from interfering in the unsorted detector. Each path still contributes a product amplitude of magnitude <span class=\"fl-inline\">1/4</span>. Add their squared magnitudes,</p><span class=\"fl-display\">P(+z\\text{ and passes})=\\left|\\tfrac14\\right|^2+\\left|\\tfrac14\\right|^2=\\tfrac18.</span><p>The blocker still passes <span class=\"fl-inline\">1/2</span> of all atoms. Among transmitted atoms the positive fraction is <span class=\"fl-inline\">(1/8)/(1/2)=1/4</span>. The changed probability comes from the lost cross term.</p>"
    },
    {
     "heading": "Self-check · Why a ratio can fail",
@@ -272,7 +272,7 @@ Feynman.add('3-05', 'lessons', [
     "heading": "Self-check · Reversing a cyclic device",
     "kind": "check",
     "body": "<p>A device sends <span class=\"fl-inline\">|+\\rangle</span> to <span class=\"fl-inline\">|0\\rangle</span>, <span class=\"fl-inline\">|0\\rangle</span> to <span class=\"fl-inline\">|-\\rangle</span> and <span class=\"fl-inline\">|-\\rangle</span> to <span class=\"fl-inline\">|+\\rangle</span>. The amplitude <span class=\"fl-inline\">\\langle0|U|+\\rangle</span> is one. Is <span class=\"fl-inline\">\\langle+|U|0\\rangle</span> also one? Which operator gives the conjugate amplitude?</p>",
-    "answer": "<p>Feeding <span class=\"fl-inline\">|0\\rangle</span> through the device produces <span class=\"fl-inline\">|-\\rangle</span>, so <span class=\"fl-inline\">\\langle+|U|0\\rangle=0</span>. The inverse cycle sends <span class=\"fl-inline\">|0\\rangle</span> to <span class=\"fl-inline\">|+\\rangle</span>. It gives <span class=\"fl-inline\">\\langle+|U^\\dagger|0\\rangle=1</span>. In this case <span class=\"fl-inline\">U^\\dagger=U^2</span> because three applications restore the input.</p>"
+    "answer": "<p>Applying <span class=\"fl-inline\">U</span> to <span class=\"fl-inline\">|0\\rangle</span> produces <span class=\"fl-inline\">|-\\rangle</span>, orthogonal to <span class=\"fl-inline\">|+\\rangle</span>. Thus <span class=\"fl-inline\">\\langle+|U|0\\rangle=0</span>. Taking the conjugate of the given amplitude also takes the adjoint of the operator,</p><span class=\"fl-display\">\\langle0|U|+\\rangle^*=\\langle+|U^\\dagger|0\\rangle=1.</span><p>Here the inverse cycle sends <span class=\"fl-inline\">|0\\rangle</span> back to <span class=\"fl-inline\">|+\\rangle</span>. In fact <span class=\"fl-inline\">U^\\dagger=U^2</span> because three applications restore every input.</p>"
    }
   ]
  },
@@ -340,7 +340,7 @@ Feynman.add('3-05', 'lessons', [
     "heading": "Self-check · A phase on the middle path",
     "kind": "check",
     "body": "<p>With <span class=\"fl-inline\">T</span> still at right angles, leave both outer transmissions at one and insert a phase of <span class=\"fl-inline\">\\pi</span> in the middle path. What fractions reach <span class=\"fl-inline\">0S</span>, <span class=\"fl-inline\">+S</span> and <span class=\"fl-inline\">-S</span>?</p>",
-    "answer": "<p>The outer terms still cancel in <span class=\"fl-inline\">A_{0S}</span>. The return amplitude becomes <span class=\"fl-inline\">1/4-1/2+1/4=0</span>. All three transmission magnitudes equal one, so the entire beam must reach <span class=\"fl-inline\">-S</span>. Directly, its amplitude is <span class=\"fl-inline\">1/4+1/2+1/4=1</span>.</p>"
+    "answer": "<p>The transmissions in <span class=\"fl-inline\">(+T,0T,-T)</span> order are <span class=\"fl-inline\">(1,-1,1)</span>. The outer paths cancel at <span class=\"fl-inline\">0S</span>. The middle path now reverses its contribution to each of the other two amplitudes,</p><span class=\"fl-display\">A_{+S}=\\tfrac14-\\tfrac12+\\tfrac14=0,\\qquad A_{-S}=\\tfrac14+\\tfrac12+\\tfrac14=1.</span><p>The probabilities in the requested order <span class=\"fl-inline\">(0S,+S,-S)</span> are <span class=\"fl-inline\">(0,0,1)</span>. Their sum is one because the phase plate redirects the beam without absorbing it.</p>"
    }
   ]
  },
