@@ -223,8 +223,8 @@ Feynman.add('2-40', 'practice', {
    "choices": [
     "The full Euler equation is always linear.",
     "The zero-divergence and zero-curl equations are linear.",
-    "Pressure never changes.",
-    "Vorticity must be infinite."
+    "The pressure fields always add without any cross term.",
+    "The velocity potential must be singular throughout the region."
    ],
    "section": "4"
   },
@@ -245,7 +245,7 @@ Feynman.add('2-40', 'practice', {
    "page": 8,
    "prompt": "<p>For smooth inviscid barotropic flow under conservative body forces, which integral is conserved by Kelvin's theorem?</p>",
    "choices": [
-    "Circulation around a material loop under inviscid barotropic conservative conditions.",
+    "Circulation around a closed curve moving with the fluid.",
     "Circulation around every fixed loop under all conditions.",
     "Pressure at every point.",
     "The length of each vortex line."
@@ -258,8 +258,8 @@ Feynman.add('2-40', 'practice', {
    "prompt": "<p>What identity prevents a finite, nonzero flux of vorticity from simply terminating inside a smooth fluid?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\nabla\\times\\boldsymbol\\omega=0</span> in all fluid flows.",
-    "Pressure is constant.",
-    "Density is negative.",
+    "<span class=\"fl-inline\">\\nabla p=0</span> in every vortex.",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span> in every fluid.",
     "<span class=\"fl-inline\">\\nabla\\cdot\\boldsymbol\\omega=0</span>."
    ],
    "section": "5"
@@ -283,8 +283,8 @@ Feynman.add('2-40', 'practice', {
    "choices": [
     "The vorticity is normal to the plane and the velocity field is independent of that normal coordinate.",
     "Two-dimensional flow has no vorticity.",
-    "Density vanishes.",
-    "Circulation is undefined."
+    "The mass density vanishes in planar flow.",
+    "No circulation integral can be defined in two dimensions."
    ],
    "section": "5"
   },

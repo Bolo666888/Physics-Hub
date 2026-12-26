@@ -172,42 +172,82 @@ Feynman.add('2-40', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>On the circle of radius <span class=\"fl-inline\">r</span>, the velocity is tangent and constant in magnitude along the path. In the positive angular orientation the signed integral is <span class=\"fl-inline\">2\\pi r</span> times <span class=\"fl-inline\">v_\\theta</span>, giving <span class=\"fl-inline\">\\Gamma</span> at every positive radius.</p>"
+  "why": "<p>On the circle of radius <span class=\"fl-inline\">r</span>, the velocity is tangent and constant in magnitude along the path. In the positive angular orientation the signed integral is <span class=\"fl-inline\">2\\pi r</span> times <span class=\"fl-inline\">v_\\theta</span>, giving <span class=\"fl-inline\">\\Gamma</span> at every positive radius.</p>",
+  "other": {
+   "A": "<p>The tangential speed varies inversely with radius, but the circumference contributes an equal power of radius in the numerator.</p>",
+   "B": "<p>The velocity has zero curl off the core. A concentric circle surrounds the excluded axis, so a spanning disk would leave the smooth domain.</p>",
+   "C": "<p>The factor <span class=\"fl-inline\">2\\pi r</span> multiplies the tangential velocity, which is <span class=\"fl-inline\">\\Gamma/(2\\pi r)</span>. Using <span class=\"fl-inline\">\\Gamma</span> itself as that velocity gives incorrect units.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>If each velocity is divergence-free and curl-free then a linear combination is as well. Equivalently the velocity potential obeys Laplace's equation. Boundary data must be combined consistently, and pressure must be recomputed from the final velocity.</p>"
+  "why": "<p>If each velocity is divergence-free and curl-free then a linear combination is as well. Equivalently the velocity potential obeys Laplace's equation. Boundary data must be combined consistently, and pressure must be recomputed from the final velocity.</p>",
+  "other": {
+   "A": "<p>The convective acceleration is quadratic in the velocity. Adding velocity solutions creates cross terms in the momentum equation.</p>",
+   "C": "<p>Bernoulli’s kinetic term for the combined field includes a dot product of the two velocities. It generally changes the pressure.</p>",
+   "D": "<p>In a smooth potential flow the vorticity vanishes at every point of the shared domain. Singular cores are excluded from that region.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 12,
-  "why": "<p>In symmetric, noncirculating potential flow the speed and hence pressure match at corresponding front and rear positions. Streamwise pressure forces cancel in pairs and there is no viscous shear. The resulting zero drag is d'Alembert's paradox.</p>"
+  "why": "<p>In symmetric, noncirculating potential flow the speed and hence pressure match at corresponding front and rear positions. Streamwise pressure forces cancel in pairs and there is no viscous shear. The resulting zero drag is d'Alembert's paradox.</p>",
+  "other": {
+   "A": "<p>The front stagnation point supplies only one pressure value. Drag requires integration over the entire surface with its changing normal.</p>",
+   "C": "<p>A smooth potential solution recovers pressure downstream. Omitting the rear contribution introduces a pressure asymmetry absent from the model.</p>",
+   "D": "<p>The inviscid calculation fixes normal velocity at the body but permits tangential slip. There is no viscous shear traction to integrate.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Follow a closed loop made of the same particles. The time rate of change of circulation is the closed integral of the material acceleration. For a barotropic fluid, the pressure force per mass is a gradient, as is the conservative body force. Their closed integrals vanish.</p>"
+  "why": "<p>Follow a closed loop made of the same particles. The time rate of change of circulation is the closed integral of the material acceleration. For a barotropic fluid, the pressure force per mass is a gradient, as is the conservative body force. Their closed integrals vanish.</p>",
+  "other": {
+   "B": "<p>A fixed contour can be crossed by a moving vortex. Kelvin’s contour travels with the same fluid particles throughout.</p>",
+   "C": "<p>A pressure gradient can accelerate the fluid even while its integral per mass around the material loop vanishes.</p>",
+   "D": "<p>Stretching can lengthen a material vortex segment and intensify the vorticity. Conservation of circulation does not fix the segment length.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Divergence of a smooth curl is identically zero. A closed surface therefore has zero net vorticity flux. If the sides of a tube follow vortex lines, no flux crosses them, so the incoming and outgoing sections must carry equal flux.</p>"
+  "why": "<p>Divergence of a smooth curl is identically zero. A closed surface therefore has zero net vorticity flux. If the sides of a tube follow vortex lines, no flux crosses them, so the incoming and outgoing sections must carry equal flux.</p>",
+  "other": {
+   "A": "<p>Vorticity is a curl, but taking a second curl need not give zero. A shear velocity quadratic in the transverse coordinate gives a counterexample.</p>",
+   "B": "<p>A constant pressure is unnecessary for the vorticity flux identity. In steady rigid rotation the pressure varies with radius.</p>",
+   "C": "<p>Incompressibility makes the velocity divergence vanish. Vorticity flux is divergence-free even when the flow is compressible.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Curl removes the pressure gradient divided by a constant density and the conservative body force. Expanding <span class=\"fl-inline\">\\nabla\\times(\\mathbf v\\times\\boldsymbol\\omega)</span> and using zero divergence of both fields leaves advection on the left and a velocity gradient along vorticity on the right.</p>"
+  "why": "<p>Curl removes the pressure gradient divided by a constant density and the conservative body force. Expanding <span class=\"fl-inline\">\\nabla\\times(\\mathbf v\\times\\boldsymbol\\omega)</span> and using zero divergence of both fields leaves advection on the left and a velocity gradient along vorticity on the right.</p>",
+  "other": {
+   "A": "<p>A three-dimensional vortex segment can stretch or tilt when velocity varies along it. Material vorticity need not stay fixed.</p>",
+   "B": "<p>This derivative transports the vorticity pattern with the velocity. It is already included in the material derivative on the left.</p>",
+   "C": "<p>The pressure force per mass is a gradient at constant density. Taking its curl removes it from the vorticity equation.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>In a two-dimensional flow <span class=\"fl-inline\">\\mathbf v=(u,v,0)</span> independent of <span class=\"fl-inline\">z</span>, vorticity can have only a <span class=\"fl-inline\">z</span> component. Thus <span class=\"fl-inline\">(\\boldsymbol\\omega\\cdot\\nabla)\\mathbf v=\\omega_z\\partial_z\\mathbf v=0</span>. There is no velocity difference along a vortex segment normal to the plane.</p>"
+  "why": "<p>In a two-dimensional flow <span class=\"fl-inline\">\\mathbf v=(u,v,0)</span> independent of <span class=\"fl-inline\">z</span>, vorticity can have only a <span class=\"fl-inline\">z</span> component. Thus <span class=\"fl-inline\">(\\boldsymbol\\omega\\cdot\\nabla)\\mathbf v=\\omega_z\\partial_z\\mathbf v=0</span>. There is no velocity difference along a vortex segment normal to the plane.</p>",
+  "other": {
+   "B": "<p>A rotating disk of fluid has nonzero normal vorticity even in a purely planar flow. The derivative along that direction is what vanishes.</p>",
+   "C": "<p>A constant positive density is compatible with planar flow. The stretching term vanishes because of the velocity geometry.</p>",
+   "D": "<p>A contour in the plane still has a well-defined velocity line integral. Its circulation can measure a nonzero flux of normal vorticity.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "C",
   "page": 15,
-  "why": "<p>A no-slip wall supports large velocity gradients that diffuse through a viscous fluid. Separately, nonparallel density and pressure gradients give a nonzero curl of the pressure force per mass. Either mechanism can contribute vorticity even from an initially irrotational bulk.</p>"
+  "why": "<p>A no-slip wall supports large velocity gradients that diffuse through a viscous fluid. Separately, nonparallel density and pressure gradients give a nonzero curl of the pressure force per mass. Either mechanism can contribute vorticity even from an initially irrotational bulk.</p>",
+  "other": {
+   "A": "<p>A smooth potential gradient has identically zero curl. At constant density the pressure term is also curl-free.</p>",
+   "B": "<p>A spatially uniform added velocity has zero gradient. It changes the drift of an existing pattern without supplying local rotation.</p>",
+   "D": "<p>A scalar value fixed throughout space has zero gradient. It provides no rotational forcing or viscous transport.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "B",
