@@ -342,42 +342,82 @@ Feynman.add('2-31', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Alignment requires <span class=\"fl-inline\">\\mathbf I\\boldsymbol\\omega=\\lambda\\boldsymbol\\omega</span>. A combination of axes with identical moments still has this property because all its components acquire the same multiplier. A spherical body satisfies it for every direction.</p>"
+  "why": "<p>Alignment requires <span class=\"fl-inline\">\\mathbf I\\boldsymbol\\omega=\\lambda\\boldsymbol\\omega</span>. A combination of axes with identical moments still has this property because all its components acquire the same multiplier. A spherical body satisfies it for every direction.</p>",
+  "other": {
+   "A": "<p>Equal input components become unequal angular momenta if their moments differ. Their ratio changes and the two vectors point in different directions.</p>",
+   "B": "<p>Constant speed fixes the magnitude of the angular velocity. An imposed rotation about a nonprincipal axis can still require an external torque.</p>",
+   "D": "<p>With three distinct moments, three nonzero components would acquire three different multipliers. Alignment then fails.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 21,
-  "why": "<p>The dual is <span class=\"fl-inline\">c_i=\\tfrac12\\sum_{jk}\\epsilon_{ijk}A_{jk}</span>. In right-handed axes this gives <span class=\"fl-inline\">(A_{yz},A_{zx},A_{xy})</span>. The orientation factor in the Levi-Civita symbol makes this an axial vector.</p>"
+  "why": "<p>The dual is <span class=\"fl-inline\">c_i=\\tfrac12\\sum_{jk}\\epsilon_{ijk}A_{jk}</span>. In right-handed axes this gives <span class=\"fl-inline\">(A_{yz},A_{zx},A_{xy})</span>. The orientation factor in the Levi-Civita symbol makes this an axial vector.</p>",
+  "other": {
+   "A": "<p>Under inversion both indices of an ordinary rank-two tensor acquire minus signs. A polar vector would reverse sign just once.</p>",
+   "C": "<p>Every antisymmetric matrix has zero trace. This scalar discards all three independent off-diagonal entries.</p>",
+   "D": "<p>Antisymmetry forces every diagonal entry to equal its own negative. The information resides in the three independent index pairs.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Both position and momentum are polar vectors, so each changes sign. The signs cancel in <span class=\"fl-inline\">(-\\mathbf r)\\times(-\\mathbf p)</span>. Equivalently, <span class=\"fl-inline\">R=-I</span> has determinant <span class=\"fl-inline\">-1</span> in three dimensions and <span class=\"fl-inline\">\\det(R)R=I</span>.</p>"
+  "why": "<p>Both position and momentum are polar vectors, so each changes sign. The signs cancel in <span class=\"fl-inline\">(-\\mathbf r)\\times(-\\mathbf p)</span>. Equivalently, <span class=\"fl-inline\">R=-I</span> has determinant <span class=\"fl-inline\">-1</span> in three dimensions and <span class=\"fl-inline\">\\det(R)R=I</span>.</p>",
+  "other": {
+   "A": "<p>Momentum reverses too. The extra minus sign in the second factor cancels the one from the position.</p>",
+   "C": "<p>Inversion preserves distances and angles and therefore preserves the magnitude of the cross product.</p>",
+   "D": "<p>Full inversion changes all three polar coordinates together. It singles out no rotation axis and leaves all axial components unchanged.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Holding <span class=\"fl-inline\">j</span> fixed selects a plane with normal <span class=\"fl-inline\">\\mathbf e_j</span>. Reading down its column changes the direction of the force component. For example, <span class=\"fl-inline\">\\sigma_{xy}</span> is the <span class=\"fl-inline\">x</span> force per area on the <span class=\"fl-inline\">+y</span> face.</p>"
+  "why": "<p>Holding <span class=\"fl-inline\">j</span> fixed selects a plane with normal <span class=\"fl-inline\">\\mathbf e_j</span>. Reading down its column changes the direction of the force component. For example, <span class=\"fl-inline\">\\sigma_{xy}</span> is the <span class=\"fl-inline\">x</span> force per area on the <span class=\"fl-inline\">+y</span> face.</p>",
+  "other": {
+   "A": "<p>The second index contracts with the surface normal. Fixing the face still leaves three possible traction components.</p>",
+   "B": "<p>Traction is obtained by matrix multiplication with the normal. A spatial derivative appears later in the force balance.</p>",
+   "D": "<p>A restrained body can have nonzero stress with zero displacement at a support. The index labels a force direction.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The projected coordinate-face areas are the inclined area times the corresponding direction cosines, with signs set by the normals. Balance of the leading face forces gives <span class=\"fl-inline\">\\mathbf t(\\mathbf n)=\\sum_j n_j\\mathbf t(\\mathbf e_j)=\\boldsymbol\\sigma\\mathbf n</span>.</p>"
+  "why": "<p>The projected coordinate-face areas are the inclined area times the corresponding direction cosines, with signs set by the normals. Balance of the leading face forces gives <span class=\"fl-inline\">\\mathbf t(\\mathbf n)=\\sum_j n_j\\mathbf t(\\mathbf e_j)=\\boldsymbol\\sigma\\mathbf n</span>.</p>",
+  "other": {
+   "A": "<p>This would predict identical tractions on faces of opposite orientation and discard all shear components.</p>",
+   "B": "<p>A traceless pure shear can exert a nonzero traction. The sum of the diagonal entries loses that information.</p>",
+   "D": "<p>Squaring the normal components erases the reversal of traction when the normal changes sign. Projected areas enter with orientation.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 24,
-  "why": "<p>The three diagonal normal stresses are independent. The six off-diagonal shear entries occur in equal pairs, adding three more degrees of freedom. The result is <span class=\"fl-inline\">3+3=6</span>.</p>"
+  "why": "<p>The three diagonal normal stresses are independent. The six off-diagonal shear entries occur in equal pairs, adding three more degrees of freedom. The result is <span class=\"fl-inline\">3+3=6</span>.</p>",
+  "other": {
+   "A": "<p>Three principal values describe stress only if the principal directions are also known. In fixed axes shear entries matter too.</p>",
+   "B": "<p>This counts both members of each off-diagonal pair independently. Symmetry identifies three such pairs.</p>",
+   "C": "<p>Five would describe a symmetric tensor with its trace fixed. Ordinary stress still has a free mean normal stress.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Contract <span class=\"fl-inline\">\\sigma_{ij}=-p\\delta_{ij}</span> with <span class=\"fl-inline\">n_j</span>. The Kronecker delta selects <span class=\"fl-inline\">n_i</span>, giving <span class=\"fl-inline\">t_i=-pn_i</span>. The minus sign means inward compression and the tangential component is zero.</p>"
+  "why": "<p>Contract <span class=\"fl-inline\">\\sigma_{ij}=-p\\delta_{ij}</span> with <span class=\"fl-inline\">n_j</span>. The Kronecker delta selects <span class=\"fl-inline\">n_i</span>, giving <span class=\"fl-inline\">t_i=-pn_i</span>. The minus sign means inward compression and the tangential component is zero.</p>",
+  "other": {
+   "B": "<p>This sign describes an outward pull. Positive pressure compresses a surface along its inward normal.</p>",
+   "C": "<p>A tangential force per area is a shear stress. A fluid in hydrostatic equilibrium sustains only normal pressure.</p>",
+   "D": "<p>Uniform pressure gives zero resultant over a closed surface. The forces on individual patches remain finite.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Stress is force divided by area, <span class=\"fl-inline\">\\mathrm{N/m^2}</span>. A spatial derivative introduces another inverse length. The result <span class=\"fl-inline\">\\mathrm{N/m^3}</span> can be added to a body force density such as <span class=\"fl-inline\">\\rho\\mathbf g</span>.</p>"
+  "why": "<p>Stress is force divided by area, <span class=\"fl-inline\">\\mathrm{N/m^2}</span>. A spatial derivative introduces another inverse length. The result <span class=\"fl-inline\">\\mathrm{N/m^3}</span> can be added to a body force density such as <span class=\"fl-inline\">\\rho\\mathbf g</span>.</p>",
+  "other": {
+   "A": "<p>A derivative with respect to distance divides the stress by a length. Force per length would instead result from multiplying stress by a length.</p>",
+   "C": "<p>Force per area describes the stress before differentiation. The derivative contributes one additional inverse metre.</p>",
+   "D": "<p>A joule is a newton metre. Dividing by volume therefore gives pressure units and leaves out the derivative.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "C",

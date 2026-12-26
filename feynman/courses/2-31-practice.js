@@ -463,7 +463,7 @@ Feynman.add('2-31', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">t_i=\\sigma_{ii}</span> with no sum, for every plane.",
     "<span class=\"fl-inline\">t_i=n_i\\sum_j\\sigma_{jj}</span> for every stress state.",
-    "<i>t<sub>i</sub>=σ<sub>ij</sub>n<sub>j</sub></i>.",
+    "<span class=\"fl-inline\">t_i=\\sum_j\\sigma_{ij}n_j</span>",
     "<span class=\"fl-inline\">t_i=\\sum_j\\sigma_{ij}n_j^2</span>."
    ],
    "section": "6"
@@ -485,7 +485,7 @@ Feynman.add('2-31', 'practice', {
    "page": 12,
    "prompt": "<p>A fluid at rest has positive pressure <span class=\"fl-inline\">p</span>. With tension-positive stress, what is the traction on the surface with outward unit normal <span class=\"fl-inline\">\\mathbf n</span>?</p>",
    "choices": [
-    "<i>-p</i> <b><i>n</i></b>.",
+    "<span class=\"fl-inline\">-p\\mathbf n</span>",
     "<span class=\"fl-inline\">+p\\mathbf n</span>.",
     "A vector tangent to the surface with magnitude <span class=\"fl-inline\">p</span>.",
     "Zero whenever the pressure is spatially uniform."
