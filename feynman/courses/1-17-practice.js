@@ -558,7 +558,7 @@ Feynman.add('1-17', 'practice', {
    "prompt": "<p>Which statement correctly distinguishes invariance from conservation?</p>",
    "choices": [
     "Any conserved component has the same numerical value in every frame.",
-    "Invariance compares frames; conservation compares states of a closed process.",
+    "Invariance compares measurements in different frames. Conservation compares the states of a system before and after a process.",
     "Invariant mass must be conserved as a sum in every reaction.",
     "Energy is invariant but momentum is conserved."
    ],
@@ -579,11 +579,11 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Why is <i>Φ=k<sub>μ</sub> x<sup>μ</sup>=ω t-</i><b><i>k</i></b><i>·</i><b><i>x</i></b> useful?</p>",
+   "prompt": "<p>Why write the phase of a plane wave as <span class=\"fl-inline\">\\Phi=k_\\mu x^\\mu=\\omega t-\\mathbf k\\cdot\\mathbf x</span> with <span class=\"fl-inline\">x^\\mu=(ct,\\mathbf x)</span>?</p>",
    "choices": [
-    "It is invariant phase, so frequency and wave-vector components transform together.",
-    "It proves frequency is invariant.",
-    "It gives a positive Euclidean norm for light.",
+    "It is a scalar contraction, so the temporal and spatial wave components transform together to preserve phase at a given event.",
+    "It proves that all observers measure the same frequency.",
+    "It gives a positive squared Minkowski norm for light in vacuum.",
     "It makes wavelength independent of observer motion."
    ],
    "section": "5"
@@ -591,12 +591,12 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Which workflow is most reliable for a spacetime or reaction problem?</p>",
+   "prompt": "<p>A lab records the outgoing particles in a reaction. A second observer wants to check the invariant mass from the same records. Which procedure is reliable?</p>",
    "choices": [
-    "Transform first, then decide which events or particles were meant.",
-    "Use diagram angles without labeling axis scales.",
-    "Add masses and momentum magnitudes, then choose a convenient sign convention.",
-    "Define events, system, frame, and convention; use invariants and four-vectors; then check units and limits."
+    "Use each particle's energy in its own rest frame and its momentum in the lab.",
+    "Read the drawing's angles as ordinary velocities without checking its axis scales.",
+    "Add the magnitudes of all three-momenta and subtract their squared sum from the squared total energy in matching units.",
+    "Identify the same products in one frame, use consistent units and conventions, sum four-momenta, then check the norm in the other frame."
    ],
    "section": "5"
   },

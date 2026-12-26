@@ -462,11 +462,11 @@ Feynman.add('1-17', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Invariance asks how one object compares across frames; conservation asks how a closed system compares before and after.</p><p><b>Diagnostic note.</b> A quantity may be invariant without being a conserved sum, conserved without being invariant, both, or neither.</p>",
+  "why": "<p>Suppose the incoming and outgoing states of an isolated system both have energy <span class=\"fl-inline\">E</span> and zero total momentum in their common rest frame. In a frame moving at <span class=\"fl-inline\">+V</span> along <span class=\"fl-inline\">x</span> the two totals both become</p><span class=\"fl-display\">E'=\\gamma_V E,\\qquad P'_x=-\\gamma_V VE/c^2.</span><p>Each observer verifies energy conservation despite quoting a different energy. In contrast, <span class=\"fl-inline\">E^2-c^2|\\mathbf P|^2</span> is the same in both frames as well as before and after the reaction.</p>",
   "other": {
-   "A": "<p>Energy is conserved for a closed system but takes different component values in different frames.</p>",
-   "C": "<p>Rest mass can be converted to kinetic or internal energy, and subsystem invariant mass can change.</p>",
-   "D": "<p>Energy is frame-dependent; both energy and momentum participate in four-vector conservation.</p>"
+   "A": "<p>Energy is conserved for an isolated process in each inertial frame. A moving observer can assign a different value to that same total energy.</p>",
+   "C": "<p>A particle at rest can decay into two photons. Each photon's mass vanishes while their combined four-momentum still has the original positive invariant mass.</p>",
+   "D": "<p>The energy and momentum components both transform under a boost, and the four component balances hold in every inertial frame.</p>"
   }
  },
  "MCQ-48": {
@@ -474,29 +474,29 @@ Feynman.add('1-17', 'answers', {
   "page": 14,
   "why": "<p>Subtract the visible final four-momentum from the known input. In units of <span class=\"fl-inline\">\\mathrm{GeV}/c</span> the components are</p><span class=\"fl-display\">(10-7,0-3,0,0)=(3,-3,0,0).</span><p>The squared norm is <span class=\"fl-inline\">3^2-(-3)^2=0</span> in the corresponding squared units. The missing vector could be carried by a photon or several collinear photons. It cannot identify a unique particle by itself.</p>",
   "other": {
-   "A": "<p>It adds visible momentum rather than subtracting it from the initial value.</p>",
-   "C": "<p>It adds the initial and visible states instead of taking the missing balance.</p>",
-   "D": "<p>It omits the required recoil momentum.</p>"
+   "A": "<p>Adding the proposed recoil to the visible products gives spatial momentum <span class=\"fl-inline\">(6,0,0)</span> in the listed units. The initial momentum was zero.</p>",
+   "C": "<p>This adds the visible state to the input. Conservation instead requires that the visible and missing energies sum to <span class=\"fl-inline\">10\\,\\mathrm{GeV}</span>.</p>",
+   "D": "<p>The energy deficit is correct, but a particle at rest cannot balance the visible <span class=\"fl-inline\">+3\\,\\mathrm{GeV}/c</span> momentum along <span class=\"fl-inline\">x</span>.</p>"
   }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Phase at a physical event is scalar, so <i>(ω/c,</i><b><i>k</i></b><i>)</i> transforms as a wave four-vector.</p><p><b>Diagnostic note.</b> For photons, multiplying the wave four-vector by <i>ℏ</i> yields four-momentum.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">k^\\mu=(\\omega/c,\\mathbf k)</span>. For a boost along <span class=\"fl-inline\">x</span> the components mix in exactly the way needed to leave the phase unchanged.</p><span class=\"fl-display\">\\omega'=\\gamma_V(\\omega-Vk_x)</span><span class=\"fl-display\">k'_x=\\gamma_V(k_x-V\\omega/c^2)</span><p>Substitution into <span class=\"fl-inline\">\\omega't'-\\mathbf k'\\cdot\\mathbf x'</span> recovers the original phase. Multiplying <span class=\"fl-inline\">k^\\mu</span> by <span class=\"fl-inline\">\\hbar</span> gives the photon four-momentum for light in vacuum.</p>",
   "other": {
-   "B": "<p>Frequency changes by Doppler shift.</p>",
-   "C": "<p>A vacuum light wave has null, not positive Euclidean, wave-vector norm.</p>",
-   "D": "<p>Wavelength changes with observer motion and direction.</p>"
+   "B": "<p>Observers moving differently pass through successive wave crests at different rates. A Doppler shift is compatible with equal phase at each shared event.</p>",
+   "C": "<p>For vacuum light <span class=\"fl-inline\">|\\mathbf k|=\\omega/c</span>. The two squared contributions to the wave-vector norm cancel.</p>",
+   "D": "<p>A longitudinal boost changes <span class=\"fl-inline\">k_x</span> and hence the spatial separation of neighboring crests measured at a common time in that frame.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 15,
-  "why": "<p>This sequence fixes physical meaning, exploits invariants, and ends with independent consistency checks.</p><p><b>Diagnostic note.</b> The best calculation is not merely short; it makes its system boundary, component order, boost sign, and approximation domain auditable.</p>",
+  "why": "<p>Specify which particles belong to the system. With the temporal component first, add all <span class=\"fl-inline\">p_i^\\mu=(E_i/c,\\mathbf p_i)</span> using common units. Transform the total by the stated boost and compare</p><span class=\"fl-display\">E^2-c^2|\\mathbf P|^2=E'^2-c^2|\\mathbf P'|^2=M^2c^4.</span><p>In the zero-boost limit every component must match. For a nonzero boost, also verify the sign using a particle initially at rest. The invariant alone cannot distinguish a boost from its inverse.</p>",
   "other": {
-   "A": "<p>Transforming unidentified quantities invites frame and event mismatches.</p>",
-   "B": "<p>Diagram slopes and projections depend on labels and scale.</p>",
-   "C": "<p>Masses and momentum magnitudes do not form a conserved four-vector, and conventions cannot be chosen after algebra.</p>"
+   "A": "<p>Such a tuple mixes frames. The energy and momentum of a particle must come from a single frame before it can be transformed as a four-vector.</p>",
+   "B": "<p>Even a light ray appears at <span class=\"fl-inline\">45^\\circ</span> only when the plotted <span class=\"fl-inline\">ct</span> and <span class=\"fl-inline\">x</span> coordinates use the same length scale.</p>",
+   "C": "<p>Two opposite momenta may cancel. Adding their magnitudes discards the physical directions before the invariant is formed.</p>"
   }
  },
  "FRQ-01": {
