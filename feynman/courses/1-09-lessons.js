@@ -369,6 +369,17 @@ Feynman.add('1-09', 'lessons', [
     "heading": "Concept Check 8",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Reduce the step size and monitor energy and angular momentum. A systematic spiral is often a numerical artifact, especially with forward Euler. Only after establishing numerical convergence should you attribute the change to the physical model.</p>"
+   },
+   {
+    "heading": "Worked Example · Time the return between integration steps",
+    "kind": "example",
+    "body": "<p>Repeat the dimensionless orbit of Example 14 with <span class=\"fl-inline\">\\mu=1</span>, initial position <span class=\"fl-inline\">(0.500,0)</span> and velocity <span class=\"fl-inline\">(0,1.630)</span>. Use the staggered update with step <span class=\"fl-inline\">h=0.100</span> and retain unrounded values internally. Estimate the first return to the positive <span class=\"fl-inline\">x</span> axis from below. How does it compare with recording the first sample after the crossing?</p><p><b>Solution.</b> Start the velocity a half step ahead as in Example 14. After each position update compute the new acceleration <span class=\"fl-inline\">-\\mathbf r/|\\mathbf r|^3</span>. Continue until <span class=\"fl-inline\">y</span> changes from negative to nonnegative with <span class=\"fl-inline\">x&gt;0</span>. The two neighboring positions, rounded here, are</p><span class=\"fl-display\">\\mathbf r(4.1)\\simeq(0.49349,-0.08590),\\qquad \\mathbf r(4.2)\\simeq(0.49665,0.07870).</span><p>Approximating this short segment by a line, the fraction of the step needed to reach <span class=\"fl-inline\">y=0</span> is the initial distance below the axis divided by the full rise.</p><span class=\"fl-display\">f=\\frac{-y_{41}}{y_{42}-y_{41}}\\simeq\\frac{0.08590}{0.16460}\\simeq0.522</span><span class=\"fl-display\">t_{\\rm cross}\\simeq4.1+0.100f=4.1522</span><p>Recording the first sample after crossing gives <span class=\"fl-inline\">4.20</span>. Interpolation removes part of the discrepancy with the Kepler period <span class=\"fl-inline\">4.0366</span>. The remaining discrepancy is largely the effect of the finite integration step on the orbit itself.</p>"
+   },
+   {
+    "heading": "Self-check · Test the convergence of the return time",
+    "kind": "check",
+    "body": "<p>Using the same crossing rule, step sizes <span class=\"fl-inline\">0.100</span>, <span class=\"fl-inline\">0.050</span> and <span class=\"fl-inline\">0.025</span> give return times <span class=\"fl-inline\">4.15219</span>, <span class=\"fl-inline\">4.06478</span> and <span class=\"fl-inline\">4.04361</span>. What do the successive changes suggest about the order of the error? Extrapolate from the last two values assuming a leading <span class=\"fl-inline\">Ch^2</span> error.</p>",
+    "answer": "<p>The ratio of successive differences is</p><span class=\"fl-display\">\\frac{4.15219-4.06478}{4.06478-4.04361}\\simeq4.13.</span><p>An error proportional to <span class=\"fl-inline\">h^2</span> falls by a factor of four on halving the step. The difference between the last two estimates is then about three times the error in the finer estimate.</p><span class=\"fl-display\">T_*\\simeq4.04361-\\frac{4.06478-4.04361}{3}\\simeq4.03655</span><p>This is close to <span class=\"fl-inline\">4.03662</span> from the unrounded energy. The comparison tests both integration and the rule for locating the crossing.</p>"
    }
   ]
  },
