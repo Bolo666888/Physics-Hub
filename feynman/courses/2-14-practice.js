@@ -604,7 +604,7 @@ Feynman.add('2-14', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Vector potential and gauge freedom",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why zero magnetic divergence suggests <b><i>B</i></b> <i>=</i> ∇ <i>×</i> <b><i>A</i></b>.</p><p><b>(b) (3 points)</b> Prove that <b><i>A</i></b> <i>'=</i> <b><i>A</i></b> <i>+</i> ∇ <i>ψ</i> produces the same magnetic field.</p><p><b>(c) (3 points)</b> Distinguish a gauge condition from a physical law.</p><p><b>(d) (3 points)</b> Name boundary information still needed to select a useful representative.</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf B</span> be a smooth magnetic field in a small ball.</p><p><b>(a) (3 points)</b> Explain how <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> implements the magnetic divergence law.</p><p><b>(b) (3 points)</b> Prove that <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\psi</span> gives the same magnetic field for a smooth single-valued <span class=\"fl-inline\">\\psi</span>.</p><p><b>(c) (3 points)</b> Distinguish a gauge condition from a physical law.</p><p><b>(d) (3 points)</b> Name boundary or regularity information needed when extending the description to a larger region.</p>",
    "section": "1"
   },
   {
@@ -618,7 +618,7 @@ Feynman.add('2-14', 'practice', {
    "id": "FRQ-03",
    "page": 17,
    "title": "Flux and circulation",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the relation between vector-potential circulation and magnetic flux.</p><p><b>(b) (3 points)</b> Apply it to a circular loop of radius <i>r</i> in uniform axial <i>B</i>.</p><p><b>(c) (3 points)</b> Show why a smooth single-valued gauge transformation leaves the closed-loop result unchanged.</p><p><b>(d) (3 points)</b> Contrast this law with magnetostatic Ampere's law.</p>",
+   "prompt": "<p>Let a closed oriented path bound a surface on which <span class=\"fl-inline\">\\mathbf A</span> is smooth.</p><p><b>(a) (3 points)</b> Derive the relation between vector-potential circulation and magnetic flux.</p><p><b>(b) (3 points)</b> Apply it to a circle of radius <span class=\"fl-inline\">r</span> in a uniform field <span class=\"fl-inline\">B\\hat{\\mathbf z}</span>. Take the normal along <span class=\"fl-inline\">+z</span> and find <span class=\"fl-inline\">A_\\phi</span> in a rotationally symmetric gauge regular on the axis.</p><p><b>(c) (3 points)</b> Explain why adding the gradient of a smooth single-valued function leaves the result unchanged.</p><p><b>(d) (3 points)</b> Compare with Ampère's magnetostatic circulation law.</p>",
    "section": "1"
   },
   {
@@ -639,14 +639,14 @@ Feynman.add('2-14', 'practice', {
    "id": "FRQ-06",
    "page": 17,
    "title": "Cartesian component analogy",
-   "prompt": "<p><b>(a) (3 points)</b> A current distribution has only <i>j<sub>z</sub></i>. Which vector-potential components are required in the standard gauge?</p><p><b>(b) (3 points)</b> Map the remaining equation to a fictitious electrostatic source.</p><p><b>(c) (3 points)</b> Explain why a radial-current analogy is more delicate.</p><p><b>(d) (3 points)</b> Propose two checks after obtaining the potential.</p>",
+   "prompt": "<p>A steady current has the form <span class=\"fl-inline\">\\mathbf j=j_z(x,y)\\hat{\\mathbf z}</span>. The boundaries respect translation along <span class=\"fl-inline\">z</span> and require no additional applied field.</p><p><b>(a) (3 points)</b> In Coulomb gauge, which component of the vector potential suffices? Write its equation.</p><p><b>(b) (3 points)</b> Map the equation to a fictitious electrostatic problem, making the units explicit.</p><p><b>(c) (3 points)</b> Explain why a radial-current analogy needs extra care.</p><p><b>(d) (3 points)</b> Propose two independent checks on the result.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 18,
    "title": "Straight wire by vector potential",
-   "prompt": "<p><b>(a) (3 points)</b> A radius-<i>a</i> wire carries uniform current <i>I</i> along <i>z</i>. Find <i>j<sub>z</sub></i>.</p><p><b>(b) (3 points)</b> Write the exterior logarithmic <i>A<sub>z</sub></i>, including a reference scale.</p><p><b>(c) (3 points)</b> Curl the result to obtain magnetic field magnitude and direction.</p><p><b>(d) (3 points)</b> Explain the reference-radius and near-axis limitations.</p>",
+   "prompt": "<p>A long cylindrical wire of radius <span class=\"fl-inline\">a</span> carries steady current <span class=\"fl-inline\">I</span> uniformly along <span class=\"fl-inline\">+z</span>. Take <span class=\"fl-inline\">\\mathbf A=A_z(r)\\hat{\\mathbf z}</span> and use an exterior reference radius <span class=\"fl-inline\">r_0</span>.</p><p><b>(a) (3 points)</b> Find <span class=\"fl-inline\">j_z</span> inside and outside the wire.</p><p><b>(b) (3 points)</b> Derive the exterior logarithmic potential with <span class=\"fl-inline\">A_z(r_0)=0</span>.</p><p><b>(c) (3 points)</b> Take its curl and give the field magnitude and direction.</p><p><b>(d) (3 points)</b> Explain the effect of changing <span class=\"fl-inline\">r_0</span> and why the exterior solution fails near the axis.</p>",
    "section": "3"
   },
   {
