@@ -198,7 +198,7 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Element factor versus array factor"
    },
    {
-    "body": "<p>Suppose a linear array factor predicts a maximum along a direction parallel to the axis of each short dipole. The array phasors may all align, so the array factor equals <i>N</i>. Yet a short dipole's field amplitude contains <i>sinϑ</i>, and <i>ϑ=0</i> on its axis. Therefore the total field is zero. \"All array phases match\" is necessary for an array-factor maximum, but it does not override an individual radiator's null.</p>",
+    "body": "<p>All <span class=\"fl-inline\">N</span> short dipoles are parallel and equally driven. Their far-field phasors line up along the dipole axis. Must that direction be bright?</p><p><b>Solution.</b> Let <span class=\"fl-inline\">\\vartheta</span> be the angle from the common dipole axis. For identical elements and negligible mutual coupling, multiply the element pattern by the array sum.</p><span class=\"fl-display\">E(\\vartheta)=E_0\\sin\\vartheta\\sum_{j=1}^{N}e^{i\\phi_j(\\vartheta)}.</span><p>Aligned phases give the largest possible magnitude <span class=\"fl-inline\">N</span> for the sum, but the element factor is zero on the axis. Thus <span class=\"fl-inline\">E(0)=0</span> even at this array maximum.</p><p>At <span class=\"fl-inline\">30^\\circ</span> the field magnitude cannot exceed <span class=\"fl-inline\">N|E_0|/2</span>. Squaring shows that even perfect phase alignment there gives only one quarter of the intensity possible with the same alignment at <span class=\"fl-inline\">90^\\circ</span>.</p>",
     "heading": "Worked Example 15 - A grating lobe that an element can suppress",
     "kind": "example"
    },
