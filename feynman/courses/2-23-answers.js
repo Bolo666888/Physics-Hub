@@ -162,47 +162,92 @@ Feynman.add('2-23', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 12,
-  "why": "<p>In a single standing mode the electric and magnetic fields are a quarter period apart. Their integrated energies vary as <span class=\"fl-inline\">\\cos^2\\omega t</span> and <span class=\"fl-inline\">\\sin^2\\omega t</span> with the same scale. Their sum stays constant in a closed lossless cavity.</p>"
+  "why": "<p>In a single standing mode the electric and magnetic fields are a quarter period apart. Their integrated energies vary as <span class=\"fl-inline\">\\cos^2\\omega t</span> and <span class=\"fl-inline\">\\sin^2\\omega t</span> with the same scale. Their sum stays constant in a closed lossless cavity.</p>",
+  "other": {
+   "A": "<p>If both energies vanished, the field would be zero. A nontrivial undriven mode starts with stored energy.</p>",
+   "B": "<p>A time-varying electric field is accompanied by a magnetic field. A quarter period after peak electric energy the energy is magnetic.</p>",
+   "D": "<p>With no input through the walls or internal sources, the integrated energy balance has no term that can increase the total.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 12,
-  "why": "<p>In a period <span class=\"fl-inline\">T=2\\pi/\\omega_0</span>, the mode loses approximately <span class=\"fl-inline\">P_{\\rm loss}T</span>. The quality factor is <span class=\"fl-inline\">2\\pi</span> times the ratio of stored energy to that loss. Substitution gives <span class=\"fl-inline\">Q=\\omega_0 U/P_{\\rm loss}</span>, a dimensionless number.</p>"
+  "why": "<p>In a period <span class=\"fl-inline\">T=2\\pi/\\omega_0</span>, the mode loses approximately <span class=\"fl-inline\">P_{\\rm loss}T</span>. The quality factor is <span class=\"fl-inline\">2\\pi</span> times the ratio of stored energy to that loss. Substitution gives <span class=\"fl-inline\">Q=\\omega_0 U/P_{\\rm loss}</span>, a dimensionless number.</p>",
+  "other": {
+   "A": "<p>This is the fractional loss rate per radian. It becomes smaller as the quality of the resonator improves.</p>",
+   "C": "<p><span class=\"fl-inline\">U/P_{\\rm loss}</span> has units of time. Multiplication by angular frequency makes the quality factor dimensionless.</p>",
+   "D": "<p>Using ordinary frequency instead of angular frequency misses a factor of <span class=\"fl-inline\">2\\pi</span> in the energy definition.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Near an isolated high-<span class=\"fl-inline\">Q</span> resonance the normalized power response is approximately <span class=\"fl-inline\">1/[1+(2Q\\delta\\omega/\\omega_0)^2]</span>. Half power occurs at <span class=\"fl-inline\">|\\delta\\omega|=\\omega_0/(2Q)</span>. The full width spans both sides, giving <span class=\"fl-inline\">\\omega_0/Q</span>.</p>"
+  "why": "<p>Near an isolated high-<span class=\"fl-inline\">Q</span> resonance the normalized power response is approximately <span class=\"fl-inline\">1/[1+(2Q\\delta\\omega/\\omega_0)^2]</span>. Half power occurs at <span class=\"fl-inline\">|\\delta\\omega|=\\omega_0/(2Q)</span>. The full width spans both sides, giving <span class=\"fl-inline\">\\omega_0/Q</span>.</p>",
+  "other": {
+   "B": "<p>Greater <span class=\"fl-inline\">Q</span> means a narrower resonance relative to its center frequency. This expression predicts a broader one.</p>",
+   "C": "<p>This is the detuning of <b>one</b> half-power point from the peak. The full width includes both sides.</p>",
+   "D": "<p><span class=\"fl-inline\">Q/\\omega_0</span> has units of time. It gives the energy decay time, whose reciprocal is the angular linewidth in this limit.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 14,
-  "why": "<p>After removing the drive, <span class=\"fl-inline\">dU/dt=-P_{\\rm loss}=-\\omega_0U/Q</span>. With a constant loss fraction per cycle, integration gives <span class=\"fl-inline\">\\ln(U/U_0)=-\\omega_0 t/Q</span>. The energy decay time is <span class=\"fl-inline\">Q/\\omega_0</span>.</p>"
+  "why": "<p>After removing the drive, <span class=\"fl-inline\">dU/dt=-P_{\\rm loss}=-\\omega_0U/Q</span>. With a constant loss fraction per cycle, integration gives <span class=\"fl-inline\">\\ln(U/U_0)=-\\omega_0 t/Q</span>. The energy decay time is <span class=\"fl-inline\">Q/\\omega_0</span>.</p>",
+  "other": {
+   "A": "<p>A positive exponent would increase stored energy in an undriven lossy cavity.</p>",
+   "B": "<p>This is a first-order approximation near <span class=\"fl-inline\">t=0</span>. Extended to longer times it would predict negative energy.</p>",
+   "D": "<p>This exponent describes the <b>field amplitude</b> envelope. The energy depends on its square and decays twice as rapidly in the exponent.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Wall loss and outgoing power at the port drain the same stored energy. Adding the powers and dividing by <span class=\"fl-inline\">\\omega_0U</span> gives <span class=\"fl-inline\">1/Q_L=1/Q_0+1/Q_e</span>. The loaded quality factor is smaller than either separate value.</p>"
+  "why": "<p>Wall loss and outgoing power at the port drain the same stored energy. Adding the powers and dividing by <span class=\"fl-inline\">\\omega_0U</span> gives <span class=\"fl-inline\">1/Q_L=1/Q_0+1/Q_e</span>. The loaded quality factor is smaller than either separate value.</p>",
+  "other": {
+   "A": "<p>Adding a port provides an extra way to lose energy. The loaded quality factor must fall below the internal value.</p>",
+   "C": "<p>A very weak port coupling makes <span class=\"fl-inline\">Q_e</span> large. This product would then predict increasing loss instead of the internal loss alone.</p>",
+   "D": "<p>Equal internal and external losses would give zero in this formula. They actually double the loss rate and halve the quality factor.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The signal from a small electric probe depends on the component of the local field along its axis. At a node that component vanishes. A perpendicular probe can also read zero in a strong field.</p>"
+  "why": "<p>The signal from a small electric probe depends on the component of the local field along its axis. At a node that component vanishes. A perpendicular probe can also read zero in a strong field.</p>",
+  "other": {
+   "A": "<p>A local zero of one field component can coexist with large stored energy elsewhere in the cavity.</p>",
+   "B": "<p>Two probes with different orientations measure different projections of the same local field.</p>",
+   "C": "<p>Frequency tuning selects a mode. It does not remove the spatial nodes and polarization of that mode.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 15,
-  "why": "<p>A single isolated mode exchanges energy between electric and magnetic fields. A capacitor and inductor can reproduce that exchange and the relation between modal amplitude and terminal response near one resonance. The circuit parameters depend on how the port is defined.</p>"
+  "why": "<p>A single isolated mode exchanges energy between electric and magnetic fields. A capacitor and inductor can reproduce that exchange and the relation between modal amplitude and terminal response near one resonance. The circuit parameters depend on how the port is defined.</p>",
+  "other": {
+   "A": "<p>The circuit elements stand for integrated electric and magnetic energy. They do not locate separate physical components inside the walls.</p>",
+   "C": "<p>One ideal LC pair has one natural frequency. Multiple distinct resonances generally need multiple degrees of freedom.</p>",
+   "D": "<p>The inductive part of the equivalent circuit represents energy stored in the cavity's magnetic field.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The peak seen at a port depends on how efficiently the source excites the mode and how efficiently the detector samples it. Moving the detector changes the peak height even at the same internal loss. Width or decay time provides a complementary measurement.</p>"
+  "why": "<p>The peak seen at a port depends on how efficiently the source excites the mode and how efficiently the detector samples it. Moving the detector changes the peak height even at the same internal loss. Width or decay time provides a complementary measurement.</p>",
+  "other": {
+   "A": "<p>Increasing the drive can increase a measured output voltage without changing the linear cavity's quality factor.</p>",
+   "C": "<p>Loss affects the steady amplitude reached when the injected power balances the lost power.</p>",
+   "D": "<p>A large local peak can occur at an antinode even if the field is zero elsewhere in the same mode.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 16,
-  "why": "<p>A small increase in permittivity at an electric antinode increases electric energy storage for a given field. This acts like a positive change in modal capacitance. In the weak-perturbation limit the resonant frequency falls.</p>"
+  "why": "<p>A small increase in permittivity at an electric antinode increases electric energy storage for a given field. This acts like a positive change in modal capacitance. In the weak-perturbation limit the resonant frequency falls.</p>",
+  "other": {
+   "A": "<p>The extra electric storage acts like a larger capacitance at fixed inductance. The resonance varies as <span class=\"fl-inline\">1/\\sqrt{LC}</span>, so the shift is downward.</p>",
+   "B": "<p>The magnetic permeability stays fixed, but the electric energy changes. Both enter the mode frequency.</p>",
+   "C": "<p>The shift depends on the overlap of the sample with the electric field. A sample at a node has much less effect than one at an antinode.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "A",

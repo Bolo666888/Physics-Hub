@@ -207,12 +207,12 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For one isolated weakly damped mode, what is quality factor?</p>",
+   "prompt": "<p>For one weakly damped mode with stored energy <span class=\"fl-inline\">U</span>, angular frequency <span class=\"fl-inline\">\\omega_0</span> and cycle-average power loss <span class=\"fl-inline\">P_{\\rm loss}</span>, what is the quality factor?</p>",
    "choices": [
-    "<i>Q=P<sub>loss</sub>/(ω<sub>0</sub>U)</i>.",
-    "<i>Q=ω<sub>0</sub>U/P<sub>loss</sub></i>.",
-    "<i>Q=U+ω<sub>0</sub>P<sub>loss</sub></i>.",
-    "<i>Q=ω<sub>0</sub>/P<sub>loss</sub></i> without energy."
+    "<span class=\"fl-inline\">Q=P_{\\rm loss}/(\\omega_0 U)</span>",
+    "<span class=\"fl-inline\">Q=\\omega_0 U/P_{\\rm loss}</span>",
+    "<span class=\"fl-inline\">Q=U/P_{\\rm loss}</span>",
+    "<span class=\"fl-inline\">Q=\\omega_0 U/(2\\pi P_{\\rm loss})</span>"
    ],
    "section": "5"
   },
@@ -221,22 +221,22 @@ Feynman.add('2-23', 'practice', {
    "page": 7,
    "prompt": "<p>For an isolated high-<span class=\"fl-inline\">Q</span> mode, how is the full angular-frequency width <span class=\"fl-inline\">\\Delta\\omega</span> between half-power points related to <span class=\"fl-inline\">Q</span> and <span class=\"fl-inline\">\\omega_0</span>?</p>",
    "choices": [
-    "<i>Δω ≈ ω<sub>0</sub>/Q</i>.",
-    "<i>Δω ≈ Qω<sub>0</sub></i>.",
-    "<i>Δω=0</i> for every real cavity.",
-    "<i>Δω ≈ Q/ω<sub>0</sub></i>."
+    "<span class=\"fl-inline\">\\Delta\\omega\\simeq\\omega_0/Q</span>",
+    "<span class=\"fl-inline\">\\Delta\\omega\\simeq Q\\omega_0</span>",
+    "<span class=\"fl-inline\">\\Delta\\omega\\simeq\\omega_0/(2Q)</span>",
+    "<span class=\"fl-inline\">\\Delta\\omega\\simeq Q/\\omega_0</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>How does energy in a single weakly damped cavity mode of constant <span class=\"fl-inline\">Q</span> decay after its drive is removed?</p>",
+   "prompt": "<p>After the drive is removed, how does the stored energy of a single weakly damped mode with constant <span class=\"fl-inline\">Q</span> decay from <span class=\"fl-inline\">U_0</span>?</p>",
    "choices": [
-    "<i>U(t)=U<sub>0</sub></i><span class=\"fl-inline\">e^{+\\omega_0 t/Q}</span>.",
-    "<i>U(t)=U<sub>0</sub>ω<sub>0</sub>t</i>.",
-    "<i>U(t)=U<sub>0</sub></i><span class=\"fl-inline\">e^{-\\omega_0 t/Q}</span>.",
-    "<i>U(t)=0</i> instantly."
+    "<span class=\"fl-inline\">U_0e^{+\\omega_0 t/Q}</span>",
+    "<span class=\"fl-inline\">U_0(1-\\omega_0 t/Q)</span>",
+    "<span class=\"fl-inline\">U_0e^{-\\omega_0 t/Q}</span>",
+    "<span class=\"fl-inline\">U_0e^{-\\omega_0 t/(2Q)}</span>"
    ],
    "section": "5"
   },
@@ -245,21 +245,21 @@ Feynman.add('2-23', 'practice', {
    "page": 8,
    "prompt": "<p>What is the relation among loaded, internal, and external Q for independent loss channels?</p>",
    "choices": [
-    "<i>Q<sub>L</sub>=Q<sub>0</sub>+Q<sub>e</sub></i>.",
-    "<i>1/Q<sub>L</sub>=1/Q<sub>0</sub>+1/Q<sub>e</sub></i>.",
-    "<i>1/Q<sub>L</sub>=Q<sub>0</sub>Q<sub>e</sub></i>.",
-    "<i>Q<sub>L</sub>=Q<sub>0</sub>-Q<sub>e</sub></i>."
+    "<span class=\"fl-inline\">Q_L=Q_0+Q_e</span>",
+    "<span class=\"fl-inline\">1/Q_L=1/Q_0+1/Q_e</span>",
+    "<span class=\"fl-inline\">1/Q_L=Q_0 Q_e</span>",
+    "<span class=\"fl-inline\">Q_L=Q_0-Q_e</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Why might a probe miss a mode?</p>",
+   "prompt": "<p>A weak electric probe is tuned to an excited cavity mode. Why might its output still be zero?</p>",
    "choices": [
-    "The mode has no energy anywhere.",
-    "Every probe measures every mode equally.",
-    "Frequency removes spatial structure.",
+    "A zero local reading implies zero stored energy in the whole cavity.",
+    "All probe axes couple equally, so only a frequency error could explain it.",
+    "Tuning to resonance removes the spatial variation of the field.",
     "It can sit at a node or have the wrong orientation for the local field."
    ],
    "section": "4"
@@ -293,9 +293,9 @@ Feynman.add('2-23', 'practice', {
    "page": 8,
    "prompt": "<p>A small nonmagnetic sample with permittivity greater than vacuum replaces vacuum at an electric-field antinode. What first-order frequency trend is expected?</p>",
    "choices": [
-    "Frequency becomes infinite.",
-    "All magnetic field vanishes.",
-    "The mode ignores permittivity.",
+    "The frequency rises as the effective capacitance increases.",
+    "It stays fixed because the permeability is unchanged.",
+    "It shifts by the same amount as for a sample at an electric node.",
     "Resonant frequency generally decreases."
    ],
    "section": "4"
