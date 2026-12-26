@@ -162,47 +162,92 @@ Feynman.add('2-32', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 11,
-  "why": "<p>In a harmonic field the velocity equation becomes <span class=\"fl-inline\">m(1/\\tau-i\\omega)\\mathbf v=q\\mathbf E</span>. Multiply by <span class=\"fl-inline\">Nq</span> and divide by the coefficient of velocity. Factoring out <span class=\"fl-inline\">1/\\tau</span> gives <span class=\"fl-inline\">\\sigma(\\omega)=\\sigma_0/(1-i\\omega\\tau)</span>.</p>"
+  "why": "<p>In a harmonic field the velocity equation becomes <span class=\"fl-inline\">m(1/\\tau-i\\omega)\\mathbf v=q\\mathbf E</span>. Multiply by <span class=\"fl-inline\">Nq</span> and divide by the coefficient of velocity. Factoring out <span class=\"fl-inline\">1/\\tau</span> gives <span class=\"fl-inline\">\\sigma(\\omega)=\\sigma_0/(1-i\\omega\\tau)</span>.</p>",
+  "other": {
+   "A": "<p>Multiplication would predict a current that grows without bound at high frequency. Carrier inertia instead limits the motion during each half cycle.</p>",
+   "B": "<p>The reciprocal of the dc conductivity has the units of resistivity and gives no account of the response time.</p>",
+   "D": "<p>A carrier with inertia needs time to change its drift velocity. The phase lag gives a quadrature component at finite frequency.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The current in Ampère's law includes <span class=\"fl-inline\">\\sigma\\mathbf E-i\\omega\\epsilon_0\\mathbf E</span>. To represent this by <span class=\"fl-inline\">-i\\omega\\epsilon_0\\epsilon_r\\mathbf E</span>, divide the coefficient by <span class=\"fl-inline\">-i\\omega\\epsilon_0</span>. The result is <span class=\"fl-inline\">\\epsilon_r=1+i\\sigma/(\\epsilon_0\\omega)</span>.</p>"
+  "why": "<p>The current in Ampère's law includes <span class=\"fl-inline\">\\sigma\\mathbf E-i\\omega\\epsilon_0\\mathbf E</span>. To represent this by <span class=\"fl-inline\">-i\\omega\\epsilon_0\\epsilon_r\\mathbf E</span>, divide the coefficient by <span class=\"fl-inline\">-i\\omega\\epsilon_0</span>. The result is <span class=\"fl-inline\">\\epsilon_r=1+i\\sigma/(\\epsilon_0\\omega)</span>.</p>",
+  "other": {
+   "A": "<p>The correction must vanish when the conductivity vanishes. This inverse dependence would diverge in that limit.</p>",
+   "B": "<p>Conductivity and angular frequency have different dimensions. The ratio <span class=\"fl-inline\">\\sigma/(\\epsilon_0\\omega)</span> makes the correction dimensionless.</p>",
+   "C": "<p>A zero effective permittivity would require exact cancellation of both currents. Ordinary resistive current and vacuum displacement current are in quadrature.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Displacing an electron cloud relative to a fixed positive background creates a restoring electric field proportional to <span class=\"fl-inline\">Ne x/\\epsilon_0</span>. The force per electron is <span class=\"fl-inline\">-Ne^2x/\\epsilon_0</span>. Comparing its acceleration with <span class=\"fl-inline\">-\\omega_p^2x</span> gives <span class=\"fl-inline\">\\omega_p^2=Ne^2/(m\\epsilon_0)</span>.</p>"
+  "why": "<p>Displacing an electron cloud relative to a fixed positive background creates a restoring electric field proportional to <span class=\"fl-inline\">Ne x/\\epsilon_0</span>. The force per electron is <span class=\"fl-inline\">-Ne^2x/\\epsilon_0</span>. Comparing its acceleration with <span class=\"fl-inline\">-\\omega_p^2x</span> gives <span class=\"fl-inline\">\\omega_p^2=Ne^2/(m\\epsilon_0)</span>.</p>",
+  "other": {
+   "A": "<p>One charge enters the field from the separated charges and a second enters the force. The resulting restoring coefficient divided by mass is a squared frequency.</p>",
+   "C": "<p>This is the inverse plasma angular frequency. Increasing the electron density strengthens the restoring force and makes the oscillation faster.</p>",
+   "D": "<p>The collision rate sets the damping. Collective restoring forces persist even when the mean time between collisions tends to infinity.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 12,
-  "why": "<p>For a nonmagnetic good conductor with nearly real conductivity, neglect displacement current. With <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span> this gives <span class=\"fl-inline\">k^2\\simeq i\\mu_0\\sigma\\omega</span>. The decaying root is <span class=\"fl-inline\">(1+i)\\sqrt{\\mu_0\\sigma\\omega/2}</span>. Its imaginary part is <span class=\"fl-inline\">1/\\delta</span>.</p>"
+  "why": "<p>For a nonmagnetic good conductor with nearly real conductivity, neglect displacement current. With <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span> this gives <span class=\"fl-inline\">k^2\\simeq i\\mu_0\\sigma\\omega</span>. The decaying root is <span class=\"fl-inline\">(1+i)\\sqrt{\\mu_0\\sigma\\omega/2}</span>. Its imaginary part is <span class=\"fl-inline\">1/\\delta</span>.</p>",
+  "other": {
+   "B": "<p>This product has inverse square length units. The wave equation gives a squared wave number before taking a root.</p>",
+   "C": "<p>This quantity is the attenuation coefficient. To find the depth for a factor <span class=\"fl-inline\">e^{-1}</span> in amplitude, take its reciprocal.</p>",
+   "D": "<p>The length <span class=\"fl-inline\">c/\\omega_p</span> is a limiting scale for collisionless evanescence far below the plasma edge. The resistive regime depends on collisions and frequency.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "A",
   "page": 13,
-  "why": "<p>A wave with <span class=\"fl-inline\">k=(1+i)/\\delta</span> has spatial factor <span class=\"fl-inline\">e^{iz/\\delta}e^{-z/\\delta}</span>. The first factor has magnitude one. At one skin depth the field magnitude falls to <span class=\"fl-inline\">1/e</span> of its value just inside the conductor.</p>"
+  "why": "<p>A wave with <span class=\"fl-inline\">k=(1+i)/\\delta</span> has spatial factor <span class=\"fl-inline\">e^{iz/\\delta}e^{-z/\\delta}</span>. The first factor has magnitude one. At one skin depth the field magnitude falls to <span class=\"fl-inline\">1/e</span> of its value just inside the conductor.</p>",
+  "other": {
+   "B": "<p>The growing root would give an unbounded field deep in a passive half-space with excitation only from the surface.</p>",
+   "C": "<p>At <span class=\"fl-inline\">z=0</span> this factor would be zero. The amplitude relative to its surface value must begin at one.</p>",
+   "D": "<p>A finite resistive current absorbs energy. The field decreases over a finite penetration distance into the material.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 13,
-  "why": "<p>For <span class=\"fl-inline\">\\omega\\tau\\ll1</span> the Drude current is nearly in phase with the field and <span class=\"fl-inline\">\\sigma\\simeq\\sigma_0</span>. For <span class=\"fl-inline\">\\sigma\\gg\\epsilon_0\\omega</span> this current greatly exceeds vacuum displacement current. Both assumptions enter the simple nonmagnetic skin-depth formula.</p>"
+  "why": "<p>For <span class=\"fl-inline\">\\omega\\tau\\ll1</span> the Drude current is nearly in phase with the field and <span class=\"fl-inline\">\\sigma\\simeq\\sigma_0</span>. For <span class=\"fl-inline\">\\sigma\\gg\\epsilon_0\\omega</span> this current greatly exceeds vacuum displacement current. Both assumptions enter the simple nonmagnetic skin-depth formula.</p>",
+  "other": {
+   "A": "<p>In this limit the carriers respond largely out of phase. A real dc conductivity no longer describes the wave.</p>",
+   "C": "<p>Without conduction current the balance underlying this approximation disappears. Displacement current then matters.</p>",
+   "D": "<p>The plasma edge is a region of strong dispersion. The resistive skin-depth formula needs two scale separations instead.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 14,
-  "why": "<p>For <span class=\"fl-inline\">\\omega\\tau\\gg1</span> the Drude conductivity approaches <span class=\"fl-inline\">iNe^2/(m\\omega)</span>. Substitution into <span class=\"fl-inline\">\\epsilon_r=1+i\\sigma/(\\epsilon_0\\omega)</span> gives two factors of <span class=\"fl-inline\">i</span>. The free carriers contribute <span class=\"fl-inline\">-\\omega_p^2/\\omega^2</span> to the relative permittivity.</p>"
+  "why": "<p>For <span class=\"fl-inline\">\\omega\\tau\\gg1</span> the Drude conductivity approaches <span class=\"fl-inline\">iNe^2/(m\\omega)</span>. Substitution into <span class=\"fl-inline\">\\epsilon_r=1+i\\sigma/(\\epsilon_0\\omega)</span> gives two factors of <span class=\"fl-inline\">i</span>. The free carriers contribute <span class=\"fl-inline\">-\\omega_p^2/\\omega^2</span> to the relative permittivity.</p>",
+  "other": {
+   "B": "<p>In the collisionless regime the conductivity is positive imaginary in this convention. Multiplication by the additional <span class=\"fl-inline\">i</span> in the permittivity makes the correction negative.</p>",
+   "C": "<p>Relative permittivity is dimensionless. A product of conductivity and angular frequency has the wrong units and misses the vacuum term.</p>",
+   "D": "<p>This value occurs at <span class=\"fl-inline\">\\omega_p/\\sqrt2</span> in the ideal model. The high-frequency limit is one.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Below the plasma frequency, <span class=\"fl-inline\">1-\\omega_p^2/\\omega^2&lt;0</span>. The transverse dispersion <span class=\"fl-inline\">k^2=(\\omega^2-\\omega_p^2)/c^2</span> then gives imaginary <span class=\"fl-inline\">k</span>. The physical solution in the half-space decays away from the surface despite the absence of dissipative heating.</p>"
+  "why": "<p>Below the plasma frequency, <span class=\"fl-inline\">1-\\omega_p^2/\\omega^2&lt;0</span>. The transverse dispersion <span class=\"fl-inline\">k^2=(\\omega^2-\\omega_p^2)/c^2</span> then gives imaginary <span class=\"fl-inline\">k</span>. The physical solution in the half-space decays away from the surface despite the absence of dissipative heating.</p>",
+  "other": {
+   "A": "<p>A vacuum wave has real wave number. Here the free-electron polarization makes the squared wave number negative.</p>",
+   "B": "<p>An evanescent field is compatible with lossless reflection. Its decay into the medium does not require the creation of energy.</p>",
+   "C": "<p>The penetration length <span class=\"fl-inline\">c/\\sqrt{\\omega_p^2-\\omega^2}</span> is finite at every frequency strictly inside the specified range.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>In the ideal collisionless model the permittivity switches sign at a well-defined frequency. Collisions introduce an imaginary part, and bound-electron transitions contribute additional dispersion and loss. The measured reflectance then need not change abruptly at the bare plasma frequency.</p>"
+  "why": "<p>In the ideal collisionless model the permittivity switches sign at a well-defined frequency. Collisions introduce an imaginary part, and bound-electron transitions contribute additional dispersion and loss. The measured reflectance then need not change abruptly at the bare plasma frequency.</p>",
+  "other": {
+   "A": "<p>For a uniform ideal plasma, varying the density shifts the zero of the permittivity. It need not introduce loss or a finite transition width.</p>",
+   "B": "<p>A real frequency-independent background changes the location of the zero but adds no dissipative part to the response.</p>",
+   "C": "<p>Even the lossless model has a finite penetration length below the edge. A purely imaginary wave number there can coexist with unit reflectance.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "B",

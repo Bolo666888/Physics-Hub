@@ -195,11 +195,11 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>What is Drude conductivity for <i>e<sup>−iω t</sup></i>?</p>",
+   "prompt": "<p>With phasors <span class=\"fl-inline\">e^{-i\\omega t}</span>, relaxation time <span class=\"fl-inline\">\\tau</span> and dc conductivity <span class=\"fl-inline\">\\sigma_0</span>, what is the Drude conductivity?</p>",
    "choices": [
-    "<i>σ(ω)=σ<sub>0</sub>(1-iωτ)</i>.",
-    "<i>σ(ω)=1/σ<sub>0</sub></i> always.",
-    "<i>σ(ω)=σ<sub>0</sub>/(1-iωτ)</i>.",
+    "<span class=\"fl-inline\">\\sigma(\\omega)=\\sigma_0(1-i\\omega\\tau)</span>",
+    "<span class=\"fl-inline\">\\sigma(\\omega)=1/\\sigma_0</span> always.",
+    "<span class=\"fl-inline\">\\sigma(\\omega)=\\sigma_0/(1-i\\omega\\tau)</span>",
     "It must be real at every frequency."
    ],
    "section": "6"
@@ -209,10 +209,10 @@ Feynman.add('2-32', 'practice', {
    "page": 7,
    "prompt": "<p>Under <span class=\"fl-inline\">e^{-i\\omega t}</span>, how is the conduction current <span class=\"fl-inline\">\\mathbf J=\\sigma\\mathbf E</span> grouped with vacuum displacement current into an effective relative permittivity?</p>",
    "choices": [
-    "<i>ε<sub>r</sub>=1-iε<sub>0</sub>ω/σ</i>.",
-    "<i>ε<sub>r</sub>=σ+ω</i>.",
-    "<i>ε<sub>r</sub>=0</i> for every conductor.",
-    "<i>ε<sub>r</sub>=1+iσ/(ε<sub>0</sub>ω)</i>."
+    "<span class=\"fl-inline\">\\epsilon_r=1-i\\epsilon_0\\omega/\\sigma</span>",
+    "<span class=\"fl-inline\">\\epsilon_r=\\sigma+\\omega</span>",
+    "<span class=\"fl-inline\">\\epsilon_r=0</span> for every conductor.",
+    "<span class=\"fl-inline\">\\epsilon_r=1+i\\sigma/(\\epsilon_0\\omega)</span>"
    ],
    "section": "6"
   },
@@ -221,10 +221,10 @@ Feynman.add('2-32', 'practice', {
    "page": 7,
    "prompt": "<p>For free electrons of density <span class=\"fl-inline\">N</span>, mass <span class=\"fl-inline\">m</span> and charge <span class=\"fl-inline\">-e</span> with a fixed positive background, what is the unscreened Drude plasma angular frequency?</p>",
    "choices": [
-    "<i>ω<sub>p</sub>=Ne/(mε<sub>0</sub>)</i>.",
-    "<i>ω<sub>p</sub>=√(Ne<sup>2</sup>/(mε<sub>0</sub>))</i>.",
-    "<i>ω<sub>p</sub>=√(mε<sub>0</sub>/(Ne<sup>2</sup>))</i>.",
-    "<i>ω<sub>p</sub>=1/τ</i> always."
+    "<span class=\"fl-inline\">\\omega_p=Ne/(m\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">\\omega_p=\\sqrt{Ne^2/(m\\epsilon_0)}</span>",
+    "<span class=\"fl-inline\">\\omega_p=\\sqrt{m\\epsilon_0/(Ne^2)}</span>",
+    "<span class=\"fl-inline\">\\omega_p=1/\\tau</span> always."
    ],
    "section": "6"
   },
@@ -233,21 +233,21 @@ Feynman.add('2-32', 'practice', {
    "page": 7,
    "prompt": "<p>In a nonmagnetic good conductor at low enough frequency for real, nearly constant conductivity <span class=\"fl-inline\">\\sigma</span>, what is the field skin depth?</p>",
    "choices": [
-    "<i>δ=√(2/(μ<sub>0</sub>σω))</i>.",
-    "<i>δ=μ<sub>0</sub>σω</i>.",
-    "<i>δ=√(μ<sub>0</sub>σω/2)</i>.",
-    "<i>δ=c/ω<sub>p</sub></i> in every regime."
+    "<span class=\"fl-inline\">\\delta=\\sqrt{2/(\\mu_0\\sigma\\omega)}</span>",
+    "<span class=\"fl-inline\">\\delta=\\mu_0\\sigma\\omega</span>",
+    "<span class=\"fl-inline\">\\delta=\\sqrt{\\mu_0\\sigma\\omega/2}</span>",
+    "<span class=\"fl-inline\">\\delta=c/\\omega_p</span> in every regime."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>How does field amplitude vary with depth in a good conductor?</p>",
+   "prompt": "<p>For a wave incident from outside a passive conducting half-space <span class=\"fl-inline\">z&gt;0</span>, how does the field amplitude relative to its surface value vary with depth in the good-conductor regime?</p>",
    "choices": [
-    "<i>e<sup>−z/δ</sup></i>.",
-    "<i>e<sup>+z/δ</sup></i> in a passive half-space.",
-    "<i>z/δ</i> without an exponential.",
+    "<span class=\"fl-inline\">e^{-z/\\delta}</span>",
+    "<span class=\"fl-inline\">e^{+z/\\delta}</span>",
+    "<span class=\"fl-inline\">z/\\delta</span> without an exponential.",
     "It remains constant."
    ],
    "section": "7"
@@ -255,12 +255,12 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Which inequalities support the simple skin-depth approximation?</p>",
+   "prompt": "<p>For a nonmagnetic Drude metal with only free carriers, which inequalities justify using <span class=\"fl-inline\">\\delta=\\sqrt{2/(\\mu_0\\sigma\\omega)}</span> with the real dc conductivity <span class=\"fl-inline\">\\sigma</span>?</p>",
    "choices": [
-    "<i>ωτ&gt;&gt;1</i> only.",
-    "<i>ωτ&lt;&lt;1</i> and <i>σ&gt;&gt;ε<sub>0</sub>ω</i>.",
-    "<i>σ=0</i>.",
-    "<i>ω=ω<sub>p</sub></i> exactly."
+    "<span class=\"fl-inline\">\\omega\\tau\\gg1</span> only.",
+    "<span class=\"fl-inline\">\\omega\\tau\\ll1</span> and <span class=\"fl-inline\">\\sigma\\gg\\epsilon_0\\omega</span>.",
+    "<span class=\"fl-inline\">\\sigma=0</span>",
+    "<span class=\"fl-inline\">\\omega=\\omega_p</span> exactly."
    ],
    "section": "7"
   },
@@ -269,10 +269,10 @@ Feynman.add('2-32', 'practice', {
    "page": 8,
    "prompt": "<p>Ignoring bound electrons, what is the collisionless Drude permittivity at positive angular frequency?</p>",
    "choices": [
-    "<i>ε<sub>r</sub> ≈ 1-ω<sub>p</sub><sup>2</sup>/ω<sup>2</sup></i>.",
-    "<i>ε<sub>r</sub> ≈ 1+ω<sub>p</sub><sup>2</sup>/ω<sup>2</sup></i>.",
-    "<i>ε<sub>r</sub>=σω</i>.",
-    "<i>ε<sub>r</sub>=-1</i> at every frequency."
+    "<span class=\"fl-inline\">\\epsilon_r\\simeq1-\\omega_p^2/\\omega^2</span>",
+    "<span class=\"fl-inline\">\\epsilon_r\\simeq1+\\omega_p^2/\\omega^2</span>",
+    "<span class=\"fl-inline\">\\epsilon_r=\\sigma\\omega</span>",
+    "<span class=\"fl-inline\">\\epsilon_r=-1</span> at every frequency."
    ],
    "section": "7"
   },
@@ -291,11 +291,11 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Why is a real metal's plasma edge not perfectly sharp?</p>",
+   "prompt": "<p>Which mechanism introduces intrinsic loss and rounds the optical plasma edge of a uniform real metal?</p>",
    "choices": [
-    "Angular frequency has no units.",
-    "Maxwell equations stop applying.",
-    "Carrier density is always zero.",
+    "Changing the carrier density in an otherwise collisionless, uniform model.",
+    "Adding only a constant real background permittivity.",
+    "Evanescence below the threshold in a lossless model.",
     "Damping and bound-electron or interband response make permittivity complex."
    ],
    "section": "7"
