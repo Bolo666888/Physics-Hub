@@ -422,42 +422,82 @@ Feynman.add('2-32', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The phasors are conjugated. Both <span class=\"fl-inline\">\\sigma</span> and <span class=\"fl-inline\">\\epsilon_r</span> change the sign of their imaginary parts, and the explicit factor <span class=\"fl-inline\">+i</span> in the conversion formula becomes <span class=\"fl-inline\">-i</span>. The cycle-averaged heat production is unchanged.</p>"
+  "why": "<p>The phasors are conjugated. Both <span class=\"fl-inline\">\\sigma</span> and <span class=\"fl-inline\">\\epsilon_r</span> change the sign of their imaginary parts, and the explicit factor <span class=\"fl-inline\">+i</span> in the conversion formula becomes <span class=\"fl-inline\">-i</span>. The cycle-averaged heat production is unchanged.</p>",
+  "other": {
+   "B": "<p>Average power involves the real part of conductivity, which conjugation preserves. Changing the phasor convention leaves measured heat production unchanged.</p>",
+   "C": "<p>A consistent convention change conjugates every complex response entering the real fields, including the electric response of the metal.</p>",
+   "D": "<p>Charge and relaxation time are real material parameters. Changing the representation of a sinusoid leaves both untouched.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "D",
   "page": 26,
-  "why": "<p>The restoring force per electron at a given displacement scales with <span class=\"fl-inline\">N</span>, hence the square of the frequency scales with <span class=\"fl-inline\">N</span>. Taking the square root of four gives a factor of two.</p>"
+  "why": "<p>The restoring force per electron at a given displacement scales with <span class=\"fl-inline\">N</span>, hence the square of the frequency scales with <span class=\"fl-inline\">N</span>. Taking the square root of four gives a factor of two.</p>",
+  "other": {
+   "A": "<p>Quadrupling the density quadruples the restoring coefficient and the squared angular frequency. Take a square root to get the frequency.</p>",
+   "B": "<p>A shorter period follows from the stronger restoring field. The frequency therefore increases as density rises.</p>",
+   "C": "<p>The mass fixes the inertia per electron. The restoring field still depends on how much charge each displacement exposes.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Skin depth varies as <span class=\"fl-inline\">\\omega^{-1/2}</span>. Multiplying ordinary frequency by four also multiplies angular frequency by four, so the field falls to <span class=\"fl-inline\">1/e</span> in half the original distance.</p>"
+  "why": "<p>Skin depth varies as <span class=\"fl-inline\">\\omega^{-1/2}</span>. Multiplying ordinary frequency by four also multiplies angular frequency by four, so the field falls to <span class=\"fl-inline\">1/e</span> in half the original distance.</p>",
+  "other": {
+   "A": "<p>This would follow from an inverse first power. The wave equation relates frequency to the square of the attenuation coefficient.</p>",
+   "C": "<p>The attenuation coefficient doubles. Its reciprocal, the field penetration depth, must decrease.</p>",
+   "D": "<p>Conductivity controls the size of the conduction current. Faraday induction also depends explicitly on how rapidly the field changes.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Electric and magnetic field amplitudes both acquire the same decay factor. Their product in the time-averaged Poynting flux falls as <span class=\"fl-inline\">e^{-2z/\\delta}</span>. At <span class=\"fl-inline\">z=\\delta</span> the intensity fraction is about <span class=\"fl-inline\">0.135</span>.</p>"
+  "why": "<p>Electric and magnetic field amplitudes both acquire the same decay factor. Their product in the time-averaged Poynting flux falls as <span class=\"fl-inline\">e^{-2z/\\delta}</span>. At <span class=\"fl-inline\">z=\\delta</span> the intensity fraction is about <span class=\"fl-inline\">0.135</span>.</p>",
+  "other": {
+   "A": "<p>This is the decay of either field alone. Both factors in the Poynting vector decay with depth.</p>",
+   "C": "<p>Halving the exponent would make intensity decay more slowly than amplitude. Multiplying the two fields adds their decay exponents.</p>",
+   "D": "<p>Even a near-surface expansion of intensity starts with <span class=\"fl-inline\">1-2z/\\delta</span>. Extrapolating a straight line would eventually give negative intensity.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The conduction amplitude is <span class=\"fl-inline\">\\sigma|E|</span> and the displacement amplitude is <span class=\"fl-inline\">\\omega\\epsilon_0|E|</span>. Their ratio is <span class=\"fl-inline\">\\sigma/(\\epsilon_0\\omega)\\gg1</span>. This is a relative estimate, so displacement current need not vanish exactly.</p>"
+  "why": "<p>The conduction amplitude is <span class=\"fl-inline\">\\sigma|E|</span> and the displacement amplitude is <span class=\"fl-inline\">\\omega\\epsilon_0|E|</span>. Their ratio is <span class=\"fl-inline\">\\sigma/(\\epsilon_0\\omega)\\gg1</span>. This is a relative estimate, so displacement current need not vanish exactly.</p>",
+  "other": {
+   "A": "<p>The displacement amplitude is proportional to frequency. With the specified scales it is much smaller than the conduction amplitude.</p>",
+   "B": "<p>Equal magnitudes would require <span class=\"fl-inline\">\\sigma=\\epsilon_0\\omega</span> at nonzero field. The stated inequality puts the conductor well away from this crossover.</p>",
+   "C": "<p>A varying magnetic field can accompany a nonzero total current. The two contributions also differ in phase in this regime.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The field changes so rapidly that the displacement of a free carrier at fixed field shrinks as <span class=\"fl-inline\">\\omega^{-2}</span>. The correction <span class=\"fl-inline\">-\\omega_p^2/\\omega^2</span> becomes small. Thus <span class=\"fl-inline\">\\epsilon_r</span> approaches one from below.</p>"
+  "why": "<p>The field changes so rapidly that the displacement of a free carrier at fixed field shrinks as <span class=\"fl-inline\">\\omega^{-2}</span>. The correction <span class=\"fl-inline\">-\\omega_p^2/\\omega^2</span> becomes small. Thus <span class=\"fl-inline\">\\epsilon_r</span> approaches one from below.</p>",
+  "other": {
+   "A": "<p>The ideal response crosses zero at <span class=\"fl-inline\">\\omega_p</span>. At much higher frequency the correction becomes small compared with the vacuum term.</p>",
+   "B": "<p>Large negative values occur below the plasma edge in the collisionless model. Increasing frequency reduces the magnitude of the carrier term.</p>",
+   "C": "<p>Setting the ideal permittivity to <span class=\"fl-inline\">-1</span> gives a frequency below the plasma edge, <span class=\"fl-inline\">\\omega_p/\\sqrt2</span>.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 29,
-  "why": "<p>For <span class=\"fl-inline\">\\omega&gt;\\omega_p</span>, <span class=\"fl-inline\">k^2</span> is positive, so the bulk supports traveling waves. Far above the edge the index approaches one, which also reduces reflection at a vacuum interface. Real materials can have additional absorption bands.</p>"
+  "why": "<p>For <span class=\"fl-inline\">\\omega&gt;\\omega_p</span>, <span class=\"fl-inline\">k^2</span> is positive, so the bulk supports traveling waves. Far above the edge the index approaches one, which also reduces reflection at a vacuum interface. Real materials can have additional absorption bands.</p>",
+  "other": {
+   "A": "<p>Beyond the plasma edge the squared transverse wave number is positive, so the bulk admits an oscillating wave with real wave number.</p>",
+   "B": "<p>The negative carrier contribution falls as the inverse frequency squared. Once above the edge it is smaller than the positive vacuum term.</p>",
+   "D": "<p>The ideal model has no dissipative channel. At a boundary the incoming power is shared between reflection and transmission.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Use the complex <span class=\"fl-inline\">\\epsilon_r(\\omega)</span> including damping and relevant bound transitions. Choose the passive root for <span class=\"fl-inline\">\\widetilde n</span> and apply the boundary conditions. At normal incidence from vacuum for a nonmagnetic half-space this gives</p><span class=\"fl-display\">\\mathcal R=\\left|\\frac{1-\\widetilde n}{1+\\widetilde n}\\right|^2.</span>"
+  "why": "<p>Use the complex <span class=\"fl-inline\">\\epsilon_r(\\omega)</span> including damping and relevant bound transitions. Choose the passive root for <span class=\"fl-inline\">\\widetilde n</span> and apply the boundary conditions. At normal incidence from vacuum for a nonmagnetic half-space this gives</p><span class=\"fl-display\">\\mathcal R=\\left|\\frac{1-\\widetilde n}{1+\\widetilde n}\\right|^2.</span>",
+  "other": {
+   "B": "<p>The dc value samples only slow driving. At optical frequencies the carrier inertia affects the phase and magnitude of the current.</p>",
+   "C": "<p>The extinction coefficient also enters the magnitude of the reflected field through the complex boundary conditions.</p>",
+   "D": "<p>The skin-depth approximation assumes a nearly real conductivity and dominant conduction current. These assumptions generally fail near the plasma edge.</p>"
+  }
  },
  "FRQ-01": {
   "page": 31,

@@ -546,7 +546,7 @@ Feynman.add('2-32', 'practice', {
    "prompt": "<p>In a uniform good conductor the field amplitude varies as <span class=\"fl-inline\">e^{-z/\\delta}</span>. Which factor describes the time-averaged inward intensity relative to its surface value?</p>",
    "choices": [
     "<span class=\"fl-inline\">e^{-z/\\delta}</span>.",
-    "<i>e<sup>−2z/δ</sup></i>.",
+    "<span class=\"fl-inline\">e^{-2z/\\delta}</span>",
     "<span class=\"fl-inline\">e^{-z/(2\\delta)}</span>.",
     "<span class=\"fl-inline\">1-z/\\delta</span> at all depths."
    ],
@@ -572,7 +572,7 @@ Feynman.add('2-32', 'practice', {
     "It approaches zero from below.",
     "It becomes increasingly large and negative.",
     "It tends to <span class=\"fl-inline\">-1</span>.",
-    "<i>ε<sub>r</sub></i> tends to one."
+    "<span class=\"fl-inline\">\\epsilon_r</span> tends to one."
    ],
    "section": "7"
   },
@@ -591,9 +591,9 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>What response should be used to calculate the reflectance of an actual metal near its plasma edge?</p>",
+   "prompt": "<p>For a uniform nonmagnetic metal at normal incidence from vacuum, which material response should enter the reflectance calculation near the plasma edge?</p>",
    "choices": [
-    "The full complex permittivity rather than only the collisionless formula.",
+    "The full complex permittivity at the optical frequency.",
     "The dc conductivity alone, independent of frequency.",
     "Only the real part of the collisionless index even in the presence of absorption.",
     "The low-frequency skin depth with the dc value of the conductivity."
