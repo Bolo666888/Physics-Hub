@@ -342,42 +342,82 @@ Feynman.add('2-32', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 21,
-  "why": "<p>To first order <span class=\"fl-inline\">\\chi\\simeq N\\alpha</span>. The index is the positive square root of <span class=\"fl-inline\">1+\\chi</span>. Expanding the square root gives <span class=\"fl-inline\">n\\simeq1+N\\alpha/2</span>, which approaches the vacuum value at zero density.</p>"
+  "why": "<p>To first order <span class=\"fl-inline\">\\chi\\simeq N\\alpha</span>. The index is the positive square root of <span class=\"fl-inline\">1+\\chi</span>. Expanding the square root gives <span class=\"fl-inline\">n\\simeq1+N\\alpha/2</span>, which approaches the vacuum value at zero density.</p>",
+  "other": {
+   "B": "<p>This is the leading susceptibility. The refractive index must approach one when the gas is removed.</p>",
+   "C": "<p>This gives the leading squared index. Taking the positive square root halves its small departure from unity.</p>",
+   "D": "<p>The expression resembles the denominator of the local-field correction. That correction first changes the susceptibility at second order.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Factor the wave into <span class=\"fl-inline\">e^{-\\kappa\\omega z/c}</span> times an oscillatory term of unit modulus. The real part <span class=\"fl-inline\">n</span> determines phase accumulation. Squaring this amplitude factor would give an intensity ratio.</p>"
+  "why": "<p>Factor the wave into <span class=\"fl-inline\">e^{-\\kappa\\omega z/c}</span> times an oscillatory term of unit modulus. The real part <span class=\"fl-inline\">n</span> determines phase accumulation. Squaring this amplitude factor would give an intensity ratio.</p>",
+  "other": {
+   "A": "<p>With a positive extinction coefficient this factor predicts growth. The two factors of <span class=\"fl-inline\">i</span> in the exponent give a negative real part.</p>",
+   "C": "<p>This is the ratio of intensities for one traveling wave. The field magnitude contains only one factor of the exponential.</p>",
+   "D": "<p>The real part of the index multiplies <span class=\"fl-inline\">i</span> in the exponent and changes phase. Transparent glass has a real index without this decay.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Set <span class=\"fl-inline\">2\\kappa\\omega z/c=1</span> in the intensity exponent. This distance is half the field-amplitude decay length. It diverges as absorption goes to zero.</p>"
+  "why": "<p>Set <span class=\"fl-inline\">2\\kappa\\omega z/c=1</span> in the intensity exponent. This distance is half the field-amplitude decay length. It diverges as absorption goes to zero.</p>",
+  "other": {
+   "B": "<p>At this depth the amplitude falls to <span class=\"fl-inline\">1/e</span>. Squaring gives an intensity ratio <span class=\"fl-inline\">1/e^2</span>, already below the target.</p>",
+   "C": "<p>This is the coefficient of distance in the intensity exponent. Its units are inverse length.</p>",
+   "D": "<p>Even when extinction vanishes, the real refractive index may remain finite. This expression misses the infinite transparent limit.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The pure imaginary term contributes a real negative square because <span class=\"fl-inline\">i^2=-1</span>. Hence <span class=\"fl-inline\">\\operatorname{Re}\\epsilon_r=n^2-\\kappa^2</span>. The sum <span class=\"fl-inline\">n^2+\\kappa^2</span> would result from multiplying by the complex conjugate.</p>"
+  "why": "<p>The pure imaginary term contributes a real negative square because <span class=\"fl-inline\">i^2=-1</span>. Hence <span class=\"fl-inline\">\\operatorname{Re}\\epsilon_r=n^2-\\kappa^2</span>. The sum <span class=\"fl-inline\">n^2+\\kappa^2</span> would result from multiplying by the complex conjugate.</p>",
+  "other": {
+   "A": "<p>Multiplying by the complex conjugate yields the squared modulus. The dispersion relation uses an ordinary complex square.</p>",
+   "B": "<p>The cross terms contain one factor of <span class=\"fl-inline\">i</span> each and give the imaginary part of permittivity.</p>",
+   "C": "<p>The real part has no mixed term. In addition, the pure extinction term has a minus sign because <span class=\"fl-inline\">i^2=-1</span>.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Write <span class=\"fl-inline\">A=\\sum_sN_s\\alpha_s</span>. The local-field equation gives <span class=\"fl-inline\">\\chi=A/(1-A/3)</span>. Insert <span class=\"fl-inline\">\\chi=\\widetilde n^2-1</span> and solve for <span class=\"fl-inline\">A/3</span>. The additive index function follows even when the individual indices do not add.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">A=\\sum_sN_s\\alpha_s</span>. The local-field equation gives <span class=\"fl-inline\">\\chi=A/(1-A/3)</span>. Insert <span class=\"fl-inline\">\\chi=\\widetilde n^2-1</span> and solve for <span class=\"fl-inline\">A/3</span>. The additive index function follows even when the individual indices do not add.</p>",
+  "other": {
+   "A": "<p>The index tends to one when the species densities vanish. The density-weighted sum tends to zero.</p>",
+   "B": "<p>This is the reciprocal of the additive function. It diverges as the mixture becomes arbitrarily dilute.</p>",
+   "D": "<p>At zero density this would approach two. Subtracting the vacuum contribution and including the cavity denominator are both necessary.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Use the measured index to infer <span class=\"fl-inline\">3(\\widetilde n^2-1)/(\\widetilde n^2+2)</span> at several compositions. After subtracting the known component's contribution and dividing by the other density, a significant systematic trend in the inferred polarizability contradicts the model.</p>"
+  "why": "<p>Use the measured index to infer <span class=\"fl-inline\">3(\\widetilde n^2-1)/(\\widetilde n^2+2)</span> at several compositions. After subtracting the known component's contribution and dividing by the other density, a significant systematic trend in the inferred polarizability contradicts the model.</p>",
+  "other": {
+   "B": "<p>Any nonzero net polarization can shift the index away from one. The test concerns how the inferred response changes with composition.</p>",
+   "C": "<p>Agreement within measurement uncertainty supports using constant molecular contributions over the tested range.</p>",
+   "D": "<p>Inverting the Lorentz–Lorenz function is nonlinear. A curved plot of index against concentration is compatible with a linear sum of polarizabilities.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 24,
-  "why": "<p>The field accelerates carriers for a longer average time before their directed momentum relaxes. Since <span class=\"fl-inline\">\\sigma_0=Ne^2\\tau/m</span>, doubling <span class=\"fl-inline\">\\tau</span> doubles the dc conductivity and halves the resistivity.</p>"
+  "why": "<p>The field accelerates carriers for a longer average time before their directed momentum relaxes. Since <span class=\"fl-inline\">\\sigma_0=Ne^2\\tau/m</span>, doubling <span class=\"fl-inline\">\\tau</span> doubles the dc conductivity and halves the resistivity.</p>",
+  "other": {
+   "A": "<p>Resistivity has the inverse dependence on relaxation time. Conductivity measures current produced by a given field.</p>",
+   "B": "<p>Drift also depends on how long acceleration persists between momentum-relaxing events. Charge and mass alone do not specify it.</p>",
+   "C": "<p>Collisions impede the buildup of drift. Making them rarer allows the same electric field to produce a larger dc current.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 25,
-  "why": "<p>The expansion is <span class=\"fl-inline\">\\sigma_0(1+i\\omega\\tau+\\cdots)</span>. Collisions relax momentum on a time short compared with the field cycle. The current therefore follows the field closely and the leading conductivity is real.</p>"
+  "why": "<p>The expansion is <span class=\"fl-inline\">\\sigma_0(1+i\\omega\\tau+\\cdots)</span>. Collisions relax momentum on a time short compared with the field cycle. The current therefore follows the field closely and the leading conductivity is real.</p>",
+  "other": {
+   "A": "<p>This follows by dropping the one in the denominator and requires large <span class=\"fl-inline\">\\omega\\tau</span>. The opposite ordering applies here.</p>",
+   "B": "<p>The response retains the real dc term. In this convention the first imaginary correction is positive for positive frequency.</p>",
+   "D": "<p>The zero-frequency limit describes conduction in a steady field. Mobile carriers still acquire a nonzero drift in that limit.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "A",

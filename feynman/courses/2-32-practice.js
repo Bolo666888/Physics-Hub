@@ -413,7 +413,7 @@ Feynman.add('2-32', 'practice', {
    "page": 10,
    "prompt": "<p>In a transparent dilute gas, with <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span> and <span class=\"fl-inline\">|N\\alpha|\\ll1</span>, what is the leading approximation to the ordinary positive index?</p>",
    "choices": [
-    "<i>n ≈ 1+Nα/2</i>.",
+    "<span class=\"fl-inline\">n\\simeq1+N\\alpha/2</span>",
     "<span class=\"fl-inline\">n\\simeq N\\alpha</span>.",
     "<span class=\"fl-inline\">n\\simeq1+N\\alpha</span>.",
     "<span class=\"fl-inline\">n\\simeq1-N\\alpha/3</span>."
@@ -426,7 +426,7 @@ Feynman.add('2-32', 'practice', {
    "prompt": "<p>For <span class=\"fl-inline\">\\widetilde n=n+i\\kappa</span> and fields varying as <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span> with <span class=\"fl-inline\">k=\\widetilde n\\omega/c</span>, which factor gives the field amplitude at depth <span class=\"fl-inline\">z</span> relative to its initial value?</p>",
    "choices": [
     "<span class=\"fl-inline\">e^{+\\kappa\\omega z/c}</span>.",
-    "<i>e<sup>−κω z/c</sup></i>.",
+    "<span class=\"fl-inline\">e^{-\\kappa\\omega z/c}</span>",
     "<span class=\"fl-inline\">e^{-2\\kappa\\omega z/c}</span>.",
     "<span class=\"fl-inline\">e^{-n\\omega z/c}</span>."
    ],
@@ -437,7 +437,7 @@ Feynman.add('2-32', 'practice', {
    "page": 11,
    "prompt": "<p>For a wave with extinction coefficient <span class=\"fl-inline\">\\kappa&gt;0</span> and angular frequency <span class=\"fl-inline\">\\omega</span>, what distance reduces the intensity to <span class=\"fl-inline\">1/e</span> of its initial value?</p>",
    "choices": [
-    "<i>c/(2κω)</i>.",
+    "<span class=\"fl-inline\">c/(2\\kappa\\omega)</span>",
     "<span class=\"fl-inline\">c/(\\kappa\\omega)</span>.",
     "<span class=\"fl-inline\">2\\kappa\\omega/c</span>.",
     "<span class=\"fl-inline\">c/(2n\\omega)</span> with <span class=\"fl-inline\">n</span> the real refractive index."
@@ -452,7 +452,7 @@ Feynman.add('2-32', 'practice', {
     "<span class=\"fl-inline\">n^2+\\kappa^2</span>.",
     "<span class=\"fl-inline\">2n\\kappa</span>.",
     "<span class=\"fl-inline\">(n-\\kappa)^2</span>.",
-    "<i>n<sup>2</sup>-κ<sup>2</sup></i>."
+    "<span class=\"fl-inline\">n^2-\\kappa^2</span>"
    ],
    "section": "4"
   },
@@ -463,7 +463,7 @@ Feynman.add('2-32', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">\\widetilde n</span> itself.",
     "<span class=\"fl-inline\">(\\widetilde n^2+2)/(\\widetilde n^2-1)</span>.",
-    "<i>(ñ<sup>2</sup>-1)/(ñ<sup>2</sup>+2)</i>.",
+    "<span class=\"fl-inline\">\\dfrac{\\widetilde n^2-1}{\\widetilde n^2+2}</span>",
     "<span class=\"fl-inline\">\\widetilde n^2+1</span>."
    ],
    "section": "5"
@@ -471,7 +471,7 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>For known number densities at a fixed temperature and optical frequency, what observation would challenge the hypothesis of concentration-independent molecular polarizabilities?</p>",
+   "prompt": "<p>In a two-species mixture at fixed temperature and frequency, assume a common Lorentz local field. Both densities and one component's polarizability are known. Which reproducible observation beyond experimental uncertainty would challenge concentration-independent polarizabilities?</p>",
    "choices": [
     "Inferred component polarizability changes systematically with concentration.",
     "The refractive index differs from the vacuum value at finite density.",
@@ -499,7 +499,7 @@ Feynman.add('2-32', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">\\sigma\\simeq i\\sigma_0/(\\omega\\tau)</span>.",
     "<span class=\"fl-inline\">\\sigma\\simeq-i\\sigma_0\\omega\\tau</span> with zero real part.",
-    "<i>σ(ω) ≈ σ<sub>0</sub></i>.",
+    "<span class=\"fl-inline\">\\sigma(\\omega)\\simeq\\sigma_0</span>",
     "<span class=\"fl-inline\">\\sigma\\simeq0</span> because the driving frequency is small."
    ],
    "section": "6"
