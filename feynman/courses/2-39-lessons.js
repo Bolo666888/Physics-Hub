@@ -158,12 +158,12 @@ Feynman.add('2-39', 'lessons', [
     "body": "<p>What observable departures from reversible proportional stress-strain behavior reveal yielding, fracture, hysteresis, creep, and delayed recovery?</p>"
    },
    {
-    "body": "<p>A loading test traces stress against strain and time. The initial slope may be elastic, but real materials can yield, harden, soften, relax, creep, fracture, or remember deformation. A minimal viscoelastic picture combines springs that store energy with dashpots that dissipate it. Failure can be governed by tensile stress, shear stress, defects, loading rate, temperature, and stress concentration.</p><span class=\"fl-display\">\\sigma +\\tau _R\\frac{d\\sigma }{dt}=\\eta \\frac{de}{dt},\\quad E_\\mathrm{diss}=\\oint\\sigma \\,de\\ge0</span>",
+    "body": "<p>A loading test traces stress against strain and time. The initial slope may be elastic, but real materials can yield, harden, soften, relax, creep, fracture, or remember deformation. A minimal viscoelastic picture combines springs that store energy with dashpots that dissipate it. Failure can be governed by tensile stress, shear stress, defects, loading rate, temperature, and stress concentration.</p><p>Let <span class=\"fl-inline\">e</span> be the axial strain, <span class=\"fl-inline\">Y</span> the spring modulus and <span class=\"fl-inline\">\\eta</span> the dashpot viscosity. The first equation below describes the Maxwell model. The second gives the mechanical energy dissipated per volume for a passive specimen in a cycle that returns all internal variables to their initial values.</p><span class=\"fl-display\">\\sigma +\\tau _R\\frac{d\\sigma }{dt}=\\eta \\frac{de}{dt},\\quad E_\\mathrm{diss}=\\oint\\sigma \\,de\\ge0</span><p>If some energy remains stored in a changed internal state, the net mechanical work also includes that change.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>A Maxwell spring-dashpot series model has common stress and additive strain rate, yielding the displayed stress-relaxation equation with <i>τ<sub>R</sub>=η/Y</i>. Holding total strain fixed makes stress decay exponentially. A Kelvin-Voigt parallel model instead has additive stresses and predicts delayed creep toward a finite strain. A closed loading-unloading loop has area equal to energy dissipated per unit volume. Plastic strain remains after unloading because the material state has changed, whereas ideal elasticity retraces its path.</p>",
-    "heading": "Derivation"
+    "body": "<p><b>In series</b>, the Maxwell spring and dashpot carry the same stress. Their extensions add. The spring strain is <span class=\"fl-inline\">\\sigma/Y</span> and the rate of viscous strain is <span class=\"fl-inline\">\\sigma/\\eta</span>, so</p><span class=\"fl-display\">\\dot e=\\frac{\\dot\\sigma}{Y}+\\frac{\\sigma}{\\eta},\\qquad \\tau_R=\\frac{\\eta}{Y}.</span><p>During a hold at fixed total strain, the dashpot can keep extending while the spring shortens. Setting <span class=\"fl-inline\">\\dot e=0</span> gives stress relaxation, <span class=\"fl-inline\">\\sigma(t)=\\sigma(0^+)e^{-t/\\tau_R}</span>.</p><p><b>In parallel</b>, both parts of a Kelvin–Voigt element have the same strain and their stresses add.</p><span class=\"fl-display\">\\sigma=Y e+\\eta\\dot e.</span><p>After a constant stress is applied, subtract the equilibrium strain <span class=\"fl-inline\">\\sigma/Y</span>. The difference decays with time constant <span class=\"fl-inline\">\\eta/Y</span>, so creep approaches a finite extension. On unloading the same mechanism returns the strain to zero. Plastic strain, by contrast, remains after all recoverable deformation has ended.</p>",
+    "heading": "How the connections set the time response"
    },
    {
     "body": "<p>Brittle materials can fail with little plastic strain; ductile materials can absorb energy through substantial irreversible deformation. A twisted brittle rod experiences principal tensile directions near forty-five degrees to the axis, helping explain a helical fracture surface. Time dependence is not inertia by default: molecular rearrangement and internal viscous flow can delay recovery for seconds or hours. Heating often changes these rates dramatically.</p>",
@@ -178,7 +178,7 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "body": "<p>Nonlinear stress-strain response is not synonymous with permanent deformation: a nonlinear elastic material may recover fully. Likewise, a delayed response is not necessarily plastic; viscoelastic deformation can be partly or wholly recoverable.</p>",
+    "body": "<p>A curved stress–strain relation can describe a fully recoverable nonlinear spring. A delay can also be reversible in the sense of eventual shape recovery, even though the dashpot dissipates energy. To test for a permanent set, follow the unloaded strain long enough to distinguish a persistent offset from slow recovery.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
@@ -196,6 +196,17 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The triangular unloading area is <span class=\"fl-inline\">\\tfrac12(240\\,\\mathrm{MPa})(0.0012)=144\\,\\mathrm{kJ/m^3}</span>. The loading curve is needed to determine the work supplied. Separating dissipation from changes of internal stored energy may require additional measurements after plastic deformation.</p>"
+   },
+   {
+    "heading": "Worked example · Releasing a finite stress pulse",
+    "kind": "example",
+    "body": "<p>Two initially relaxed elements have <span class=\"fl-inline\">Y=1.00\\,\\mathrm{GPa}</span> and <span class=\"fl-inline\">\\eta=2.00\\,\\mathrm{GPa\\,s}</span>. One has a spring and dashpot in series and the other has them in parallel. Apply <span class=\"fl-inline\">\\sigma_0=2.00\\,\\mathrm{MPa}</span> for <span class=\"fl-inline\">T=(\\eta/Y)\\ln2</span> and release it. Which element has the larger strain just after release, and which eventually recovers? Ignore inertia.</p><p><b>Solution.</b> The elastic strain scale is <span class=\"fl-inline\">e_0=\\sigma_0/Y=0.00200</span>. The duration is about <span class=\"fl-inline\">1.39\\,\\mathrm s</span>, chosen so the decay factor over the pulse is exactly one half.</p><p><b>Series connection.</b> The spring takes an immediate strain <span class=\"fl-inline\">e_0</span>. While the stress is held the dashpot adds strain at <span class=\"fl-inline\">0.00100\\,\\mathrm{s^{-1}}</span>. Removing the stress releases only the spring strain.</p><span class=\"fl-display\">\\begin{aligned}e_M(T^-)&amp;=e_0(1+\\ln2),\\\\e_M(T^+)&amp;=e_0\\ln2\\simeq0.00139.\\end{aligned}</span><p>The unloaded dashpot now has zero strain rate. Its accumulated extension remains.</p><p><b>Parallel connection.</b> The dashpot prevents a jump in strain under either finite stress step. The strain at release is half the static value. Afterward the spring drives the return through the dashpot.</p><span class=\"fl-display\">\\begin{aligned}e_V(T^\\pm)&amp;=e_0(1-e^{-TY/\\eta})=0.00100,\\\\e_V(2T)&amp;=\\tfrac12e_V(T)=0.00050.\\end{aligned}</span><p>The series element has the larger residual strain just after release. The parallel element eventually recovers its whole length. Both have dissipated energy.</p>"
+   },
+   {
+    "heading": "Self-check · Can a fully recovered specimen have dissipated work?",
+    "kind": "check",
+    "body": "<p>For the parallel element in the pulse example, how much work per volume has the source supplied by the release time? How much is still stored in the spring then, and where does it go during recovery?</p>",
+    "answer": "<p>At fixed stress the work per volume is <span class=\"fl-inline\">\\sigma_0 e_V(T)=2.00\\,\\mathrm{kJ/m^3}</span>. The spring holds <span class=\"fl-inline\">Ye_V(T)^2/2=0.50\\,\\mathrm{kJ/m^3}</span>. The dashpot has already dissipated the remaining <span class=\"fl-inline\">1.50\\,\\mathrm{kJ/m^3}</span>. After release the external stress is zero, so the returning spring does no work on the source. Its remaining energy is dissipated in the dashpot as the strain tends to zero.</p>"
    }
   ]
  },
