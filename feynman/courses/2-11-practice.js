@@ -111,7 +111,7 @@ Feynman.add('2-11', 'practice', {
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>A dilute nonpolar gas doubles its number density without changing molecular structure. What happens to <i>κ-1</i>?</p>",
+   "prompt": "<p>A dilute nonpolar gas doubles its number density without changing its molecular structure. With independent molecular responses, what happens to <span class=\"fl-inline\">\\kappa-1</span>?</p>",
    "choices": [
     "It doubles.",
     "It remains unchanged.",
@@ -207,7 +207,7 @@ Feynman.add('2-11', 'practice', {
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>At fixed number density and weak field, temperature rises from <i>T</i> to <i>4T</i>. What happens to orientation susceptibility?</p>",
+   "prompt": "<p>At fixed number density and weak field, temperature rises from <span class=\"fl-inline\">T</span> to <span class=\"fl-inline\">4T</span>. What happens to the orientation susceptibility?</p>",
    "choices": [
     "It becomes one sixteenth as large.",
     "It becomes one quarter as large.",
@@ -221,10 +221,10 @@ Feynman.add('2-11', 'practice', {
    "page": 10,
    "prompt": "<p>At fixed pressure in an ideal polar gas, what is the approximate temperature dependence of the weak-field orientation contribution?</p>",
    "choices": [
-    "It scales as <i>1/T<sup>2</sup></i>.",
+    "It scales as <span class=\"fl-inline\">1/T^2</span>.",
     "It is independent of temperature.",
-    "It scales as <i>1/T</i>.",
-    "It scales as <i>T<sup>2</sup></i>."
+    "It scales as <span class=\"fl-inline\">1/T</span>.",
+    "It scales as <span class=\"fl-inline\">T^2</span>."
    ],
    "section": "3"
   },

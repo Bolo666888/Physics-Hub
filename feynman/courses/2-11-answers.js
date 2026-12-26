@@ -4,9 +4,9 @@ Feynman.add('2-11', 'answers', {
   "page": 4,
   "why": "<p>Add molecular dipole moments as vectors before dividing by the sample volume. Choose a region containing many molecules but small enough to resolve variations across the material.</p><span class=\"fl-display\">\\mathbf P=\\frac{1}{\\Delta V}\\sum_{i\\in\\Delta V}\\mathbf p_i.</span><p>The units reduce from <span class=\"fl-inline\">\\mathrm{C\\,m}/\\mathrm{m^3}</span> to <span class=\"fl-inline\">\\mathrm{C/m^2}</span>.</p>",
   "other": {
-   "B": "<p>That quantity is free-charge density, not dipole density.</p>",
-   "C": "<p>That is an energy density, with different units and meaning.</p>",
-   "D": "<p>That defines electric field.</p>"
+   "B": "<p>Separate equal and opposite charges slightly in a neutral cell. Its net free charge can remain zero while its dipole moment per volume grows.</p>",
+   "C": "<p>Stored energy per volume is a scalar in <span class=\"fl-inline\">\\mathrm{J/m^3}</span>. Polarization has the direction of the vector sum of moments and units <span class=\"fl-inline\">\\mathrm{C/m^2}</span>.</p>",
+   "D": "<p>Force per charge gives the electric field. An electric field can be present in empty space where there are no molecular dipoles to contribute to <span class=\"fl-inline\">\\mathbf P</span>.</p>"
   }
  },
  "MCQ-02": {
@@ -94,9 +94,9 @@ Feynman.add('2-11', 'answers', {
   "page": 9,
   "why": "<p>In a dilute gas the local field is approximately the applied macroscopic field. The moment per molecule stays fixed and twice as many moments contribute per unit volume.</p><span class=\"fl-display\">\\kappa'-1\\simeq (2N)\\alpha\\simeq2(\\kappa-1).</span><p>For example, a relative permittivity of <span class=\"fl-inline\">1.001</span> would become about <span class=\"fl-inline\">1.002</span>.</p>",
   "other": {
-   "B": "<p>That would ignore the additional polarizable molecules per volume.</p>",
-   "C": "<p>The density appears to the first power, not squared.</p>",
-   "D": "<p>That reverses the density scaling.</p>"
+   "B": "<p>The moment of each molecule is unchanged at a given field. The number contributing per unit volume has doubled.</p>",
+   "C": "<p>The expression <span class=\"fl-inline\">N\\alpha</span> contains one factor of density. A second factor would require the molecular polarizability itself to double, contrary to the assumptions.</p>",
+   "D": "<p>This is the scaling of volume per molecule. Susceptibility counts molecules per volume, which changes in the opposite direction.</p>"
   }
  },
  "MCQ-11": {
@@ -124,9 +124,9 @@ Feynman.add('2-11', 'answers', {
   "page": 11,
   "why": "<p>A mechanism contributes its nearly static response when its characteristic time is short compared with the drive period. Displacing an electron cloud requires much less inertia than rotating a whole molecule or moving a domain wall. Electronic polarization can persist into the optical range.</p>",
   "other": {
-   "A": "<p>Domain walls respond on much longer time scales than electronic clouds.</p>",
-   "B": "<p>Defect motion is generally slow.</p>",
-   "C": "<p>Whole-molecule orientation becomes ineffective at much lower frequencies.</p>"
+   "A": "<p>Moving a wall requires collective rearrangement of domains. A field can alternate much too rapidly for that displacement while the electron clouds still respond.</p>",
+   "B": "<p>Defect motion requires migration between sites. The redistribution can stop following a rapid field long before the bound electrons cease responding.</p>",
+   "C": "<p>Whole-molecule rotation involves much greater inertia than electronic distortion. Above the rotational relaxation range the average orientation lags and its contribution falls.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('2-11', 'answers', {
   "page": 11,
   "why": "<p>The applied force stays fixed. Tripling <span class=\"fl-inline\">\\omega_0</span> multiplies the spring constant <span class=\"fl-inline\">m\\omega_0^2</span> by nine. The displacement and induced moment therefore fall in the same ratio.</p><span class=\"fl-display\">\\frac{p'}p=\\frac{m\\omega_0^2}{m(3\\omega_0)^2}=\\frac19.</span>",
   "other": {
-   "A": "<p>Higher binding frequency reduces rather than enhances distortion.</p>",
-   "C": "<p>This reverses the stiffness trend.</p>",
-   "D": "<p>Inverse linear scaling would apply if the spring constant itself tripled. Here the frequency triples.</p>"
+   "A": "<p>Tripling <span class=\"fl-inline\">\\omega_0</span> multiplies the restoring constant <span class=\"fl-inline\">m\\omega_0^2</span> by nine. At a fixed electric force the displacement decreases as that constant rises.</p>",
+   "C": "<p>A larger binding frequency means a stiffer restoring force. The induced moment measures the separation of the two charge centers, which becomes smaller at the given field.</p>",
+   "D": "<p>The stiffness depends on the frequency squared, so tripling the frequency divides the static displacement by <span class=\"fl-inline\">3^2</span>.</p>"
   }
  },
  "MCQ-15": {
@@ -174,9 +174,9 @@ Feynman.add('2-11', 'answers', {
   "page": 14,
   "why": "<p>For freely rotating independent dipoles in weak fields, <span class=\"fl-inline\">\\chi_{\\rm or}=Np_0^2/(3\\epsilon_0 k_BT)</span>. With the number density and permanent moment unchanged, the ratio is</p><span class=\"fl-display\">\\frac{\\chi_{\\rm or}(4T)}{\\chi_{\\rm or}(T)}=\\frac{T}{4T}=\\frac14.</span><p>Thermal agitation makes alignment less effective.</p>",
   "other": {
-   "A": "<p>Only one explicit temperature factor occurs at fixed density.</p>",
-   "C": "<p>That would omit thermal competition with alignment.</p>",
-   "D": "<p>That reverses thermal disordering.</p>"
+   "A": "<p>This would occur at fixed ideal-gas pressure, where expansion also reduces the number density by four. Here the number of dipoles per volume stays fixed.</p>",
+   "C": "<p>A permanent molecular moment keeps its magnitude as <span class=\"fl-inline\">T</span> changes. Its mean projection onto the field falls because the distribution of orientations becomes less biased.</p>",
+   "D": "<p>A larger thermal energy decreases the ratio <span class=\"fl-inline\">p_0E/(k_BT)</span>. The dipoles align less efficiently, reducing the susceptibility.</p>"
   }
  },
  "MCQ-19": {
@@ -184,9 +184,9 @@ Feynman.add('2-11', 'answers', {
   "page": 14,
   "why": "<p>Write the gas pressure as <span class=\"fl-inline\">p_{\\rm gas}</span>. The ideal-gas equation gives <span class=\"fl-inline\">N=p_{\\rm gas}/(k_BT)</span>. Substituting into the fixed-density expression gives</p><span class=\"fl-display\">\\chi_{\\rm or}=\\frac{p_{\\rm gas}p_0^2}{3\\epsilon_0(k_BT)^2}.</span><p>At constant pressure a hotter gas has fewer dipoles per unit volume and a weaker bias per dipole.</p>",
   "other": {
-   "B": "<p>That ignores both thermal bias and density change.</p>",
-   "C": "<p>That is the fixed-density result.</p>",
-   "D": "<p>Both actual factors decrease rather than increase with temperature.</p>"
+   "B": "<p>As the gas heats at fixed pressure, the average alignment and the number of dipoles in each unit volume both decrease.</p>",
+   "C": "<p>This accounts for the orientational bias at fixed number density. The ideal-gas relation <span class=\"fl-inline\">N=p/(k_BT)</span> contributes a second inverse power at fixed pressure.</p>",
+   "D": "<p>Doubling the temperature halves the density and halves the weak-field bias. Their product becomes one quarter of its original value.</p>"
   }
  },
  "MCQ-20": {
