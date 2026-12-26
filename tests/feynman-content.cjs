@@ -75,7 +75,11 @@ function inspect(value, where) {
       assert.doesNotMatch(svg, /NaN|undefined|Infinity|<script|<image|(?:xlink:)?href=/, url);
     }
     if (where.endsWith('/why')) {
-      assert.match(url, /^feynman\/figures\/answer-[\w-]+\.svg$/, where);
+      const [chapter, question] = where.split('/');
+      assert.match(question, /^FRQ-\d{2}$/, where);
+      assert.equal(url, 'feynman/figures/answer-' + chapter + '-' + question.slice(4) + '.svg',
+        where + ' diagram belongs to a different problem');
+      assert(!answerFigures.has(url), where + ' duplicated answer diagram');
       answerFigures.add(url);
     } else {
       figures.add(url);
@@ -293,6 +297,11 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         assert.equal(new Set(reasons).size, wrong.length, id + ' duplicate choice feedback');
       } else {
         assert(!q.choices && !solution.answer, id);
+        // Keep solutions to the explicit drawing tasks visual, including
+        // those that also allow a written description from the student.
+        if (/\b(?:draw|sketch)\b/i.test(prompt.replace(/<[^>]*>/g, ' '))) {
+          assert.match(solution.why, /<figure\b/, id + ' drawing task needs a solution diagram');
+        }
         assert(solution.review?.trim(), id + ' missing scoring guide');
         const guide = solution.review.trim().replace(/\s+/g, ' ');
         assert(!scoringGuides.has(guide), id + ' repeats the scoring guide from ' + scoringGuides.get(guide));
