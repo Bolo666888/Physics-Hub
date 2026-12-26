@@ -111,24 +111,24 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>If a light ray has <i>u<sub>x</sub>=c</i> in <i>S</i>, the relativistic velocity transformation gives</p>",
+   "prompt": "<p>Frame <span class=\"fl-inline\">S'</span> moves along <span class=\"fl-inline\">+x</span> at speed <span class=\"fl-inline\">0&lt;v&lt;c</span> relative to <span class=\"fl-inline\">S</span>. If a light ray has <span class=\"fl-inline\">u_x=c</span> in <span class=\"fl-inline\">S</span>, what is <span class=\"fl-inline\">u'_x</span>?</p>",
    "choices": [
-    "<i>u'<sub>x</sub>=c-v</i>.",
-    "<i>u'<sub>x</sub>=c</i>.",
-    "<i>u'<sub>x</sub>=c/γ</i>.",
-    "<i>u'<sub>x</sub>=γ c</i>."
+    "<span class=\"fl-inline\">c-v</span>",
+    "<span class=\"fl-inline\">c</span>",
+    "<span class=\"fl-inline\">c/\\gamma</span>",
+    "<span class=\"fl-inline\">\\gamma c</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>For a boost at speed <i>v</i> along <i>x</i>, which transverse-velocity transformation is correct?</p>",
+   "prompt": "<p>A particle has components <span class=\"fl-inline\">u_x,u_y</span> in <span class=\"fl-inline\">S</span>. For <span class=\"fl-inline\">S'</span> moving at <span class=\"fl-inline\">v</span> along <span class=\"fl-inline\">+x</span>, which formula gives its transverse velocity in <span class=\"fl-inline\">S'</span>?</p>",
    "choices": [
-    "<i>u'<sub>y</sub>=u<sub>y</sub>/[γ<sub>v</sub>(1-u<sub>x</sub>v/c<sup>2</sup>)]</i>",
-    "<i>u'<sub>y</sub>=u<sub>y</sub>-v</i>",
-    "<i>u'<sub>y</sub>=γ<sub>v</sub>u<sub>y</sub>(1-u<sub>x</sub>v/c<sup>2</sup>)</i>",
-    "<i>u'<sub>y</sub>=u<sub>y</sub>/(1-u<sub>y</sub>v/c<sup>2</sup>)</i>"
+    "<span class=\"fl-inline\">u'_y=\\dfrac{u_y}{\\gamma_v(1-u_xv/c^2)}</span>",
+    "<span class=\"fl-inline\">u'_y=u_y-v</span>",
+    "<span class=\"fl-inline\">u'_y=\\gamma_v u_y(1-u_xv/c^2)</span>",
+    "<span class=\"fl-inline\">u'_y=\\dfrac{u_y}{1-u_yv/c^2}</span>"
    ],
    "section": "3"
   },
@@ -159,7 +159,7 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Rapidity <i>η</i> is defined by <i>β=tanhη</i>. Why is it useful for collinear boosts?</p>",
+   "prompt": "<p>Rapidity <span class=\"fl-inline\">\\eta</span> is defined by <span class=\"fl-inline\">\\beta=\\tanh\\eta</span>. Why is it useful for collinear boosts?</p>",
    "choices": [
     "It equals kinetic energy divided by rest energy.",
     "It is invariant for all observers.",

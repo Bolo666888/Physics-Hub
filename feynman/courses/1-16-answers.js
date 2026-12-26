@@ -2,9 +2,9 @@ Feynman.add('1-16', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Relativity separates invariant laws and scalar relations from frame-dependent coordinate components. Different component values can describe the same physical situation.</p><p><b>Diagnostic note.</b> \"Relative\" does not mean arbitrary. Lorentz transformations, conservation laws, and invariant norms tightly constrain how valid descriptions differ.</p>",
+  "why": "<p>Take a particle at rest in one laboratory. Its energy is <span class=\"fl-inline\">mc^2</span> and its momentum is zero. A passing observer at <span class=\"fl-inline\">0.60c</span> assigns it energy <span class=\"fl-inline\">1.25mc^2</span> and momentum magnitude <span class=\"fl-inline\">0.75mc</span>. Combining the measured components gives</p><span class=\"fl-display\">\\frac{E^2-p^2c^2}{m^2c^4}=1.25^2-0.75^2=1.</span><p>The numerical components change together in just the way needed to preserve the mass inferred from them.</p>",
   "other": {
-   "A": "<p>Energy is the time component of four-momentum and changes under a boost; agreement is required only after transforming it correctly.</p>",
+   "A": "<p>In time-first coordinates the temporal component is <span class=\"fl-inline\">E/c</span>. Boosting mixes it with spatial momentum, so energy alone generally changes.</p>",
    "B": "<p>No inertial laboratory receives privileged status. Measurements in any specified frame are meaningful.</p>",
    "D": "<p>Coordinates, energies, and momenta remain indispensable; their transformation rules connect observers.</p>"
   }
@@ -12,11 +12,11 @@ Feynman.add('1-16', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Seeing the flash is a local reception event; emission occurred earlier on the source's worldline and is connected to reception by light.</p><p><b>Diagnostic note.</b> Keep emission, reception, and any assigned simultaneous event distinct. Many apparent paradoxes start by collapsing these three events into one.</p>",
+  "why": "<p>Imagine a stationary source three light-years from a stationary receiver in flat spacetime. In their common rest frame the reception and emission times satisfy</p><span class=\"fl-display\">t_{\\rm rec}-t_{\\rm em}=D/c=3\\,\\mathrm{yr}.</span><p>The light carries information about the emission event. Describing the source at the coordinate time of reception requires choosing a frame and modeling what happened during those three years.</p>",
   "other": {
    "B": "<p>\"Today\" at a distant place depends on a simultaneity convention and is not fixed by reception.</p>",
    "C": "<p>Light travel delay is present in inertial as well as accelerated frames.</p>",
-   "D": "<p>A telescope receives past-directed information. Inferring a current source state requires a model and a frame.</p>"
+   "D": "<p>A telescope records radiation at the receiver. A source event simultaneous with reception in the chosen frame is outside the receiver's past light cone.</p>"
   }
  },
  "MCQ-03": {
@@ -32,7 +32,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>The traveler occupies different outbound and inbound inertial frames. Earth can remain in one inertial frame throughout the idealized comparison.</p><p><b>Diagnostic note.</b> Acceleration marks the frame change, but the elapsed-age difference is the invariant difference between proper-time integrals along two worldlines.</p>",
+  "why": "<p>Take the elapsed Earth time to be <span class=\"fl-inline\">T</span> and the traveler's speed on each coasting leg to be <span class=\"fl-inline\">v</span>. Ignore the duration of the turnaround. Adding the proper times of the two halves gives</p><span class=\"fl-display\">\\tau_{\\rm trip}=2\\,\\frac{T}{2}\\sqrt{1-v^2/c^2}=\\frac T\\gamma.</span><p>Earth records <span class=\"fl-inline\">T</span>. One inertial frame describes Earth throughout. The traveler switches from the outgoing to the incoming frame, so the two coasting comparisons cannot simply be treated as a single reciprocal clock comparison.</p>",
   "other": {
    "B": "<p>Earth clocks remain physical and continuously record proper time.</p>",
    "C": "<p>Every local inertial observer measures light at <i>c</i>, in either direction.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-08": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Mirror-image speed histories have identical <i>dτ=dt√(1-v<sup>2</sup>/c<sup>2</sup>)</i> at corresponding laboratory times, so their integrals agree.</p><p><b>Diagnostic note.</b> Acceleration by itself is not a magical aging penalty. The entire spacetime path determines proper time, and symmetric paths yield equal ages.</p>",
+  "why": "<p>In Earth coordinates the two velocities satisfy <span class=\"fl-inline\">\\mathbf v_2(t)=-\\mathbf v_1(t)</span>. Reversing the velocity leaves the integrand for proper time unchanged at every instant.</p><span class=\"fl-display\">\\tau_i=\\int_{\\rm departure}^{\\rm reunion}\\sqrt{1-|\\mathbf v_i(t)|^2/c^2}\\,dt.</span><p>Equal integrands and common endpoints give equal clock readings. This remains true for smooth, finite turnarounds as long as the speed histories match.</p>",
   "other": {
    "B": "<p>Left and right directions do not create an age preference in isotropic flat spacetime.</p>",
    "C": "<p>The routes were specified as mirror images, so turnaround distances match.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-10": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Substitution gives <i>(c-v)/(1-v/c)=c</i>, so <i>c</i> is a fixed point of the transformation.</p><p><b>Diagnostic note.</b> Checking <i>u=c</i> is an efficient algebraic and conceptual test of any proposed velocity-addition formula.</p>",
+  "why": "<p>Substitute <span class=\"fl-inline\">u_x=c</span> into the longitudinal transformation. For a boost with <span class=\"fl-inline\">|v|&lt;c</span> the denominator is nonzero, so the common factor cancels.</p><span class=\"fl-display\">u'_x=\\frac{c-v}{1-v/c}=\\frac{c(1-v/c)}{1-v/c}=c.</span><p>For the other direction, <span class=\"fl-inline\">u_x=-c</span> gives <span class=\"fl-inline\">u'_x=-c</span> as well. Both light rays retain their speeds and directions under this collinear boost.</p>",
   "other": {
    "A": "<p>This is the Galilean rule and would select a preferred inertial frame.</p>",
    "C": "<p>Time dilation alone is not the full velocity transformation.</p>",
@@ -102,10 +102,10 @@ Feynman.add('1-16', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The transverse component contains both the Lorentz factor and the same relativity-of-simultaneity denominator that appears longitudinally.</p><p><b>Diagnostic note.</b> Even an unchanged transverse coordinate has a changed velocity because the time differential transforms.</p>",
+  "why": "<p>A boost along <span class=\"fl-inline\">x</span> leaves <span class=\"fl-inline\">dy'=dy</span>. The interval of coordinate time in the denominator changes, because the particle also moves along <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">dt'=\\gamma_v(dt-v\\,dx/c^2)</span><span class=\"fl-display\">=\\gamma_v(1-u_xv/c^2)\\,dt.</span><p>Divide the unchanged transverse displacement by this new elapsed time. Even for <span class=\"fl-inline\">u_x=0</span> the result is <span class=\"fl-inline\">u'_y=u_y/\\gamma_v</span>.</p>",
   "other": {
    "B": "<p>A boost along <i>x</i> is not represented by subtracting <i>v</i> from a <i>y</i>-component.</p>",
-   "C": "<p>The correct factors divide <i>u<sub>y</sub></i>; multiplying would generally violate the speed limit.</p>",
+   "C": "<p>With <span class=\"fl-inline\">u_x=0</span> this would enlarge a purely transverse velocity by <span class=\"fl-inline\">\\gamma_v</span>. The same displacement instead takes a longer coordinate time.</p>",
    "D": "<p>The denominator depends on the longitudinal component <i>u<sub>x</sub></i>, because transformed time mixes <i>t</i> and <i>x</i>.</p>"
   }
  },
@@ -132,9 +132,9 @@ Feynman.add('1-16', 'answers', {
  "MCQ-14": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The hyperbolic-angle identity converts the nonlinear collinear velocity rule into <i>η<sub>total</sub>=η<sub>1</sub>+η<sub>2</sub></i>.</p><p><b>Diagnostic note.</b> Rapidity is to Lorentz boosts what an ordinary angle is to rotations, with hyperbolic rather than circular functions.</p>",
+  "why": "<p>Write the signed ratios <span class=\"fl-inline\">\\beta_i=v_i/c</span> as <span class=\"fl-inline\">\\tanh\\eta_i</span>. The collinear composition rule becomes the hyperbolic tangent addition identity.</p><span class=\"fl-display\">\\beta_{\\rm total}=\\frac{\\beta_1+\\beta_2}{1+\\beta_1\\beta_2}</span><span class=\"fl-display\">=\\tanh(\\eta_1+\\eta_2).</span><p>Taking the inverse hyperbolic tangent gives <span class=\"fl-inline\">\\eta_{\\rm total}=\\eta_1+\\eta_2</span>. Opposite rapidities cancel exactly, as required for inverse boosts.</p>",
   "other": {
-   "A": "<p>Kinetic energy is <i>(γ-1)mc<sup>2</sup></i>, not rapidity.</p>",
+   "A": "<p>The kinetic-to-rest energy ratio is <span class=\"fl-inline\">\\gamma-1=\\cosh\\eta-1</span>, which stays positive when the signed rapidity reverses.</p>",
    "B": "<p>Rapidity changes with the chosen relative frame; it is a boost parameter, not a particle invariant.</p>",
    "D": "<p>Signed rapidity encodes a collinear direction; general non-collinear boosts require more structure.</p>"
   }
