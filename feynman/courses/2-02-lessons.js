@@ -45,6 +45,12 @@ Feynman.add('2-02', 'lessons', [
     "body": "<p>A sign or scale prediction is useful because an experiment can contradict it. When a calculation disagrees with the prediction, test the algebra, the assumed boundary conditions and the physical picture separately. An exact solution for a clamped rod still describes the wrong experiment if the ends are insulated.</p>",
     "heading": "Checking an approximation",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · Which data select the temperature?",
+    "kind": "check",
+    "body": "<p>A source-free rod of length <span class=\"fl-inline\">L</span> and uniform conductivity is in steady state. Its left end is at <span class=\"fl-inline\">300\\,\\mathrm K</span>. Compare the right-end conditions of a fixed <span class=\"fl-inline\">340\\,\\mathrm K</span> and perfect insulation. How can the same equation admit both profiles?</p>",
+    "answer": "<p>The equation <span class=\"fl-inline\">T''=0</span> integrates to <span class=\"fl-inline\">T(x)=300\\,\\mathrm K+bx</span>. A fixed right endpoint sets <span class=\"fl-inline\">b=40\\,\\mathrm K/L</span>. Insulation instead sets <span class=\"fl-inline\">-\\kappa T'(L)=0</span>, so <span class=\"fl-inline\">b=0</span>.</p><span class=\"fl-display\">T_{\\rm fixed}(L/2)=320\\,\\mathrm K,\\qquad T_{\\rm insulated}(L/2)=300\\,\\mathrm K.</span><p>Both satisfy the local equation. The boundary selects the integration constant and hence the heat current.</p>"
    }
   ]
  },
@@ -94,6 +100,12 @@ Feynman.add('2-02', 'lessons', [
     "body": "<p>A negative <span class=\"fl-inline\">h_x</span> tells you the direction of energy transport through a face whose positive normal is <span class=\"fl-inline\">+\\hat{\\mathbf x}</span>. A plane with a different orientation can have a positive or zero reading in the very same field. The normal belongs to the measurement you choose.</p>",
     "heading": "Interpreting a component",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · Reconstruct a heat flow from two measurements",
+    "kind": "check",
+    "body": "<p>In a thin plate the heat flux lies in the <span class=\"fl-inline\">xy</span> plane. A probe with normal <span class=\"fl-inline\">\\hat{\\mathbf x}</span> measures <span class=\"fl-inline\">300\\,\\mathrm{W/m^2}</span>. With normal <span class=\"fl-inline\">(\\hat{\\mathbf x}+\\hat{\\mathbf y})/\\sqrt2</span>, it measures <span class=\"fl-inline\">50\\sqrt2\\,\\mathrm{W/m^2}</span>. Find the two components and the signed power through a <span class=\"fl-inline\">0.020\\,\\mathrm{m^2}</span> patch with normal <span class=\"fl-inline\">+\\hat{\\mathbf y}</span>.</p>",
+    "answer": "<p>The first measurement gives <span class=\"fl-inline\">h_x=300\\,\\mathrm{W/m^2}</span>. The second is a projection, so</p><span class=\"fl-display\">\\frac{h_x+h_y}{\\sqrt2}=50\\sqrt2\\,\\mathrm{W/m^2}.</span><p>Thus <span class=\"fl-inline\">h_x+h_y=100\\,\\mathrm{W/m^2}</span> and <span class=\"fl-inline\">h_y=-200\\,\\mathrm{W/m^2}</span>. The power is <span class=\"fl-inline\">(-200)(0.020)=-4.0\\,\\mathrm W</span>. The negative sign means heat crosses opposite the chosen normal. Both original readings were positive.</p>"
    }
   ]
  },
@@ -143,6 +155,17 @@ Feynman.add('2-02', 'lessons', [
     "body": "<p>The gradient belongs to the temperature map and points toward larger <span class=\"fl-inline\">T</span>. The conductivity is a positive material property. The minus sign in Fourier’s law describes the observed transfer of heat toward lower temperatures. It comes from the material law, independently of how the gradient was calculated.</p>",
     "heading": "What the minus sign means",
     "kind": "alert"
+   },
+   {
+    "heading": "Worked Example · Following a tangent or a contour",
+    "kind": "example",
+    "body": "<p>In dimensionless coordinates let <span class=\"fl-inline\">T=x^2+y^2</span>. Start at <span class=\"fl-inline\">(3,4)</span> and move a distance <span class=\"fl-inline\">h</span> along the straight direction <span class=\"fl-inline\">(-4,3)</span>. Compare that with walking an arc of the same length along the contour through the point.</p><p><b>Solution.</b> The gradient is <span class=\"fl-inline\">(6,8)</span>. Normalize the direction and take the projection.</p><span class=\"fl-display\">\\hat{\\mathbf t}=(-4/5,3/5),\\qquad \\nabla T\\cdot\\hat{\\mathbf t}=0</span><p>The first-order change is zero. A finite straight step gives</p><span class=\"fl-display\">T_{\\rm line}=(3-4h/5)^2+(4+3h/5)^2</span><span class=\"fl-display\">=25+h^2.</span><p>The contour is the circle of radius <span class=\"fl-inline\">5</span>. A turn through <span class=\"fl-inline\">h/5</span> radians around the origin leaves <span class=\"fl-inline\">x^2+y^2=25</span> exactly. The two paths start with the same tangent but separate at second order.</p>"
+   },
+   {
+    "heading": "Self-check · Correct the straight step",
+    "kind": "check",
+    "body": "<p>After the tangent step in the example, what shortest distance must you move to return to the original contour? Estimate it for <span class=\"fl-inline\">h=0.10</span>. How does the correction scale if the step is halved?</p>",
+    "answer": "<p>The new radius is <span class=\"fl-inline\">\\sqrt{25+h^2}</span>. The shortest return to a circle goes radially inward. Rationalize the small difference to evaluate it accurately.</p><span class=\"fl-display\">\\delta=\\sqrt{25+h^2}-5=\\frac{h^2}{\\sqrt{25+h^2}+5}</span><p>For <span class=\"fl-inline\">h=0.10</span> the correction is about <span class=\"fl-inline\">0.00100</span>. For small steps <span class=\"fl-inline\">\\delta\\simeq h^2/10</span>, so halving <span class=\"fl-inline\">h</span> leaves about one quarter of the correction.</p>"
    }
   ]
  },
@@ -183,10 +206,10 @@ Feynman.add('2-02', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why does <i>T</i> ∇ not mean the same thing as ∇ <i>T</i>?</p>",
+    "body": "<p>Why do <span class=\"fl-inline\">T\\nabla</span> and <span class=\"fl-inline\">\\nabla T</span> mean different things? Apply the first to a constant scalar <span class=\"fl-inline\">f=1</span>, and compare it with <span class=\"fl-inline\">(\\nabla T)f</span> for a varying <span class=\"fl-inline\">T</span>.</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The first is a scalar times an unsatisfied differential operator; the second is the result of differentiating (T). If another field follows, product rules make the ordering difference observable.</p>"
+    "answer": "<p>The operator <span class=\"fl-inline\">T\\nabla</span> waits for a field to its right. Acting on a constant gives <span class=\"fl-inline\">T\\nabla 1=\\mathbf0</span>. The expression <span class=\"fl-inline\">\\nabla T</span> already gives a vector field, so multiplying by one leaves <span class=\"fl-inline\">\\nabla T</span>. For example, if <span class=\"fl-inline\">T=x^2</span> the second result is <span class=\"fl-inline\">2x\\hat{\\mathbf x}</span>. Differentiating a full product would include both contributions.</p><span class=\"fl-display\">\\nabla(Tf)=T\\nabla f+f\\nabla T</span>"
    },
    {
     "body": "<p>The resemblance of ∇ to a vector licenses useful notation, not every step of ordinary vector algebra. It cannot be canceled like a number, and its placement relative to variable coefficients cannot be changed without tracking what it differentiates.</p>",
