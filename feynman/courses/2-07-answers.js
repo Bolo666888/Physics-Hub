@@ -144,7 +144,7 @@ Feynman.add('2-07', 'answers', {
   "page": 12,
   "why": "<p>The restoring force per unit displacement is proportional to the equilibrium electron density. It sets the squared frequency. Taking a ratio cancels the electron mass and charge.</p><span class=\"fl-display\">\\frac{\\omega'_p}{\\omega_p}=\\sqrt{\\frac{16n_0}{n_0}}=4</span><p>The oscillation period consequently falls to one quarter of its former value.</p>",
   "other": {
-   "B": "<p>That reverses the density dependence.</p>",
+   "B": "<p>A greater density produces a stronger electric restoring field at a fixed displacement. The period shrinks to a quarter while the angular frequency grows.</p>",
    "C": "<p>Density sets the restoring field and therefore changes the natural rate.</p>",
    "D": "<p>This treats frequency as linear in density rather than its square root.</p>"
   }
@@ -255,7 +255,7 @@ Feynman.add('2-07', 'answers', {
   "why": "<p>Try <span class=\"fl-inline\">e^{kx}</span> in the differential equation. Matching coefficients gives <span class=\"fl-inline\">k^2=1/\\lambda_D^2</span>, with two real roots. For <span class=\"fl-inline\">x&gt;0</span> the positive root makes the potential grow. The boundary condition at infinity leaves</p><span class=\"fl-display\">\\phi(x)=\\phi(0)e^{-x/\\lambda_D}.</span>",
   "other": {
    "A": "<p>Cosines solve the equation with the opposite sign.</p>",
-   "B": "<p>This diverges as distance grows.</p>",
+   "B": "<p>This solves the differential equation but violates the boundary condition. At <span class=\"fl-inline\">x=3\\lambda_D</span> its magnitude is already <span class=\"fl-inline\">e^3</span> times its surface value and keeps growing.</p>",
    "C": "<p>A quadratic has constant second derivative, not one proportional to itself.</p>"
   }
  },
@@ -276,7 +276,7 @@ Feynman.add('2-07', 'answers', {
   "other": {
    "A": "<p>Each nonzero mode decays with height, at a rate increasing with its index.</p>",
    "B": "<p>The mean field need not vanish even when corrugations do.</p>",
-   "D": "<p>High spatial harmonics decay fastest.</p>"
+   "D": "<p>A harmonic of positive order <span class=\"fl-inline\">n</span> has factor <span class=\"fl-inline\">e^{-2\\pi nz/a}</span> at height <span class=\"fl-inline\">z</span> for spacing <span class=\"fl-inline\">a</span>. Increasing <span class=\"fl-inline\">n</span> makes that term disappear more rapidly with height.</p>"
   }
  },
  "MCQ-29": {
@@ -315,7 +315,7 @@ Feynman.add('2-07', 'answers', {
   "why": "<p>Try <span class=\"fl-inline\">s(t)=s_0\\cos(\\omega_p t)</span> and differentiate twice. The second derivative equals <span class=\"fl-inline\">-\\omega_p^2s</span>, so the original displacement supplies a restoring acceleration. The opposite sign in the screening and grid equations instead produces real exponential factors.</p>",
   "other": {
    "A": "<p>A constant solution is not an oscillator.</p>",
-   "C": "<p>Positive proportional curvature gives exponentials.</p>",
+   "C": "<p>Substituting <span class=\"fl-inline\">e^{kx}</span> gives <span class=\"fl-inline\">k^2=1/\\lambda_D^2&gt;0</span>. Both characteristic roots are real, giving growing or decaying exponentials in space.</p>",
    "D": "<p>This grid separation equation also gives exponentials.</p>"
   }
  },
@@ -336,7 +336,7 @@ Feynman.add('2-07', 'answers', {
   "other": {
    "B": "<p>This divides rather than multiplies by three.</p>",
    "C": "<p>At <span class=\"fl-inline\">25\\,\\mathrm{nm}</span> the potential ratio would be <span class=\"fl-inline\">e^{-5}</span>, smaller than the requested value.</p>",
-   "D": "<p>One length gives only <i>e<sup>−1</sup></i>.</p>"
+   "D": "<p>At one Debye length the potential is still about <span class=\"fl-inline\">36.8\\%</span> of its surface value. The target <span class=\"fl-inline\">e^{-3}</span> is only about <span class=\"fl-inline\">5.0\\%</span>.</p>"
   }
  },
  "MCQ-35": {
@@ -345,8 +345,8 @@ Feynman.add('2-07', 'answers', {
   "why": "<p>With concentration and permittivity held fixed, compare the squared Debye lengths directly. Only the absolute temperature changes in <span class=\"fl-inline\">\\lambda_D^2=\\epsilon k_BT/(2n_0e^2)</span>, giving</p><span class=\"fl-display\">\\frac{\\lambda_D(4T)}{\\lambda_D(T)}=\\sqrt4=2.</span>",
   "other": {
    "A": "<p>This both reverses the trend and misses the square root.</p>",
-   "B": "<p>This reverses the temperature trend.</p>",
-   "C": "<p>This ignores the square root.</p>"
+   "B": "<p>Increasing the thermal energy weakens the ability of a given potential to organize the ions. The field penetrates farther at fixed ion density and permittivity.</p>",
+   "C": "<p>Quadrupling the temperature quadruples <span class=\"fl-inline\">\\lambda_D^2</span>. A fourfold increase in <span class=\"fl-inline\">\\lambda_D</span> itself would require sixteen times the initial absolute temperature.</p>"
   }
  },
  "MCQ-36": {
@@ -355,8 +355,8 @@ Feynman.add('2-07', 'answers', {
   "why": "<p>The <span class=\"fl-inline\">n</span>th periodic mode has exponential factor <span class=\"fl-inline\">e^{-2\\pi n z/a}</span>. Replacing <span class=\"fl-inline\">a</span> by <span class=\"fl-inline\">a/2</span> gives exponent <span class=\"fl-inline\">-4\\pi n z/a</span>, twice the original magnitude. The new attenuation factor is the square of the old one.</p>",
   "other": {
    "A": "<p>A finite positive spacing never makes the exponent zero at nonzero height.</p>",
-   "B": "<p>Spacing sets the lateral wavenumber.</p>",
-   "D": "<p>This reverses the spacing dependence.</p>"
+   "B": "<p>The spatial wave number <span class=\"fl-inline\">2\\pi n/a</span> changes even though the index <span class=\"fl-inline\">n</span> stays fixed. It multiplies the observation height in the exponent.</p>",
+   "D": "<p>Halving the spacing halves the decay length <span class=\"fl-inline\">a/(2\\pi n)</span>. At a fixed height that means twice as many decay lengths and a larger exponent magnitude.</p>"
   }
  },
  "MCQ-37": {
