@@ -267,7 +267,7 @@ Feynman.add('1-33', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> An analyzer shows two emerging beams polarized at right angles. What happens if input is aligned with one crystal eigenpolarization?</p><p><b>Solution.</b> Only that eigenmode is launched ideally, so one emerging beam remains. Rotating input by <i>90°</i> selects the other. Intermediate input excites both with amplitudes set by projection.</p><p><b>Reasonableness check.</b> Orthogonal eigenvectors form a complete basis for the transverse input.</p>",
+    "body": "<p><b>Problem.</b> A crystal separates two orthogonally polarized rays. How much light goes into each if the linear input polarization is aligned with one eigenpolarization? What if it is rotated by <span class=\"fl-inline\">30^\\circ</span>?</p><p><b>Solution.</b> In the ideal lossless case, use an orthogonal pair of input modes normalized to carry the same power for unit amplitude. Project a unit input at angle <span class=\"fl-inline\">\\theta</span> onto the two modes. Their amplitudes are <span class=\"fl-inline\">\\cos\\theta</span> and <span class=\"fl-inline\">\\sin\\theta</span>, so</p><span class=\"fl-display\">\\frac{P_1}{P_{\\rm in}}=\\cos^2\\theta,\\qquad \\frac{P_2}{P_{\\rm in}}=\\sin^2\\theta.</span><p>At <span class=\"fl-inline\">0^\\circ</span> the input selects the first ray alone. At <span class=\"fl-inline\">30^\\circ</span> the powers split <span class=\"fl-inline\">3:1</span>, and at <span class=\"fl-inline\">90^\\circ</span> only the second ray remains. The two fractions add to one. Differential reflection or absorption would require separate transmission factors.</p>",
     "heading": "Worked Example 18 - Selecting a double-refracting ray",
     "kind": "example"
    },
