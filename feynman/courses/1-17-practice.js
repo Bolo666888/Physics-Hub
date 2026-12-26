@@ -147,19 +147,19 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>For a timelike inertial separation, what is the proper time?</p>",
+   "prompt": "<p>Use <span class=\"fl-inline\">\\Delta s^2=c^2\\Delta t^2-|\\Delta\\mathbf r|^2</span>. What time does a clock moving inertially between two future-directed timelike events record?</p>",
    "choices": [
-    "<i>Δτ=√(Δ s<sup>2</sup>)/c</i>",
-    "<i>Δτ=√(-Δ s<sup>2</sup>)/c</i>",
-    "<i>Δτ=γΔ t</i>",
-    "<i>Δτ=|Δ</i><b><i>x</i></b><i>|/c</i>"
+    "<span class=\"fl-inline\">\\Delta\\tau=\\sqrt{\\Delta s^2}/c</span>",
+    "<span class=\"fl-inline\">\\Delta\\tau=\\sqrt{-\\Delta s^2}/c</span>",
+    "<span class=\"fl-inline\">\\Delta\\tau=\\gamma\\Delta t</span> for every lab frame.",
+    "<span class=\"fl-inline\">\\Delta\\tau=|\\Delta\\mathbf r|/c</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Which special inertial frame exists for any two timelike-separated events?</p>",
+   "prompt": "<p>For two timelike-separated events, which choice of inertial frame is always possible?</p>",
    "choices": [
     "A frame in which the events occur at the same spatial position",
     "A frame in which the events are simultaneous",
@@ -195,12 +195,12 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>Two events differ by <i>600 m</i> in space and <i>1.00 μs</i> in time. What is their interval class?</p>",
+   "prompt": "<p>Two events are <span class=\"fl-inline\">600\\,\\mathrm m</span> apart and separated by <span class=\"fl-inline\">1.00\\,\\mu\\mathrm s</span> in the same frame. Take <span class=\"fl-inline\">c\\simeq3.00\\times10^8\\,\\mathrm{m/s}</span>. Which classification follows?</p>",
    "choices": [
-    "Timelike because <i>Δ t&gt;0</i>",
-    "Null because light travels <i>300 m</i> in <i>1.00 μs</i>",
-    "Coincident because the units differ",
-    "Spacelike because <i>600 m&gt;cΔ t=300 m</i>"
+    "Timelike because <span class=\"fl-inline\">\\Delta t&gt;0</span>.",
+    "Null because light travels <span class=\"fl-inline\">300\\,\\mathrm m</span> in the stated time.",
+    "Timelike because a change of frame can bring both events to the same place.",
+    "Spacelike because <span class=\"fl-inline\">600\\,\\mathrm m&gt;c\\Delta t\\simeq300\\,\\mathrm m</span>."
    ],
    "section": "2"
   },

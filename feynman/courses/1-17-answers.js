@@ -114,49 +114,49 @@ Feynman.add('1-17', 'answers', {
   "page": 6,
   "why": "<p>The interval is the difference between a time contribution and the full spatial separation squared.</p><span class=\"fl-display\">\\Delta s^2=c^2\\Delta t^2-|\\Delta\\mathbf r|^2.</span><p>The given inequality makes this positive for the chapter's signature. In any other inertial frame the interval has the same value and remains timelike.</p>",
   "other": {
-   "B": "<p>Spacelike separation requires spatial distance to dominate.</p>",
-   "C": "<p>Null separation requires equality.</p>",
-   "D": "<p>Coincident events require every coordinate difference to vanish.</p>"
+   "B": "<p>A spacelike separation requires the full spatial displacement to exceed the distance light could travel in the time interval.</p>",
+   "C": "<p>A null separation has <span class=\"fl-inline\">c|\\Delta t|=|\\Delta\\mathbf r|</span>. The strict inequality leaves time for a signal traveling more slowly than light.</p>",
+   "D": "<p>Coincident events would give zero on both sides of the inequality. Here the temporal separation has nonzero magnitude.</p>"
   }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 6,
-  "why": "<p>In the same-place frame <i>Δ s<sup>2</sup>=c<sup>2</sup>Δτ<sup>2</sup></i>, giving the stated relation.</p><p><b>Diagnostic note.</b> The formula applies directly to a straight timelike interval; an accelerated clock requires integrating along its actual worldline.</p>",
+  "why": "<p>In the clock's rest frame both events are at the same place. The interval then contains only the temporal term.</p><span class=\"fl-display\">\\Delta s^2=c^2\\Delta\\tau^2</span><p>Taking the positive root for a future-directed path gives the clock reading. For a clock whose speed changes, sum the proper times along the actual path by integrating <span class=\"fl-inline\">d\\tau=dt\\sqrt{1-v(t)^2/c^2}</span>.</p>",
   "other": {
-   "B": "<p>This defines proper distance for a spacelike pair.</p>",
-   "C": "<p>For a moving clock <i>Δτ=Δ t/γ</i>, not <i>γΔ t</i>.</p>",
-   "D": "<p>Spatial distance divided by <i>c</i> is not general proper time.</p>"
+   "B": "<p>The interval is positive for a timelike pair in this signature. Reversing the sign makes the radicand negative.</p>",
+   "C": "<p>The lab assigns a larger interval between ticks of a moving clock, <span class=\"fl-inline\">\\Delta t=\\gamma\\Delta\\tau</span>. Solve this relation for the moving clock's elapsed time.</p>",
+   "D": "<p>In the rest frame of the clock the spatial difference is zero, although the clock advances between the events.</p>"
   }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Choosing <i>V=Δ x/Δ t</i> makes <i>Δ x'=0</i>, and timelike separation ensures <i>|V|&lt;c</i>.</p><p><b>Diagnostic note.</b> The same-place frame measures the invariant proper-time separation.</p>",
+  "why": "<p>Align <span class=\"fl-inline\">x</span> with the displacement so that the transverse differences vanish. In a frame moving at speed <span class=\"fl-inline\">V</span> along that direction,</p><span class=\"fl-display\">\\Delta x'=\\gamma_V(\\Delta x-V\\Delta t).</span><p>Choose <span class=\"fl-inline\">V=\\Delta x/\\Delta t</span> to set <span class=\"fl-inline\">\\Delta x'=0</span>. Timelike separation ensures <span class=\"fl-inline\">|V|&lt;c</span>. A clock at this common position records the proper time between the events.</p>",
   "other": {
-   "B": "<p>A simultaneous frame exists for spacelike separation.</p>",
-   "C": "<p>A speed-<i>c</i> frame is not inertial.</p>",
-   "D": "<p>Distinct events cannot be transformed into one event by an invertible Lorentz transformation.</p>"
+   "B": "<p>A simultaneous pair with distinct locations has negative squared interval. No boost can give that value to a timelike pair.</p>",
+   "C": "<p>An inertial frame must have a speed below <span class=\"fl-inline\">c</span>. Timelike separation already allows a slower observer to pass through both events.</p>",
+   "D": "<p>Coincidence would make both coordinate differences vanish and hence make the interval zero, contradicting the positive invariant.</p>"
   }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Setting <i>Δ t'=0</i> requires <i>|V|&lt;c</i> exactly when the separation is spacelike.</p><p><b>Diagnostic note.</b> In the simultaneous frame, spatial separation equals the invariant proper distance <i>√(-Δ s<sup>2</sup>)</i>.</p>",
+  "why": "<p>Choose <span class=\"fl-inline\">x</span> parallel to the separation. Constrain the time difference to vanish and solve for the boost.</p><span class=\"fl-display\">0=\\gamma_V\\left(\\Delta t-\\frac{V\\Delta x}{c^2}\\right)</span><span class=\"fl-display\">V=\\frac{c^2\\Delta t}{\\Delta x}</span><p>Because <span class=\"fl-inline\">|\\Delta x|&gt;c|\\Delta t|</span>, the speed is subluminal. In this frame <span class=\"fl-inline\">|\\Delta x'|=\\sqrt{-\\Delta s^2}</span> is the proper distance between the events.</p>",
   "other": {
-   "A": "<p>No subluminal worldline can pass through both spacelike events.</p>",
-   "B": "<p>Interval value and sign are invariant.</p>",
-   "D": "<p>A light signal requires a null interval.</p>"
+   "A": "<p>A clock reaching both locations in the available time would need speed greater than <span class=\"fl-inline\">c</span>. No massive clock has such a rest frame.</p>",
+   "B": "<p>A squared interval is invariant. Its negative spacelike value cannot become zero under a boost.</p>",
+   "D": "<p>A light ray between the events would require a null interval. Boosting a spacelike pair keeps the interval negative.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Making either difference zero would make a distinct null interval impossible; the required transformation would approach light speed.</p><p><b>Diagnostic note.</b> \"Zero norm\" and \"zero vector\" are equivalent in Euclidean geometry but not in Minkowski geometry.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\Delta s^2=0</span> and the fact that a finite Lorentz boost is invertible. If <span class=\"fl-inline\">\\Delta t'</span> vanished, the null condition would force the entire spatial difference to vanish too.</p><span class=\"fl-display\">|\\Delta\\mathbf r'|^2=c^2\\Delta t'^2</span><p>The converse also holds. Either change would turn distinct events into one event, impossible for an invertible transformation.</p>",
   "other": {
-   "B": "<p>Its norm is zero, but the separation vector is nonzero.</p>",
-   "C": "<p>A massive clock follows a timelike worldline.</p>",
-   "D": "<p>Proper orthochronous boosts preserve future-directed null order.</p>"
+   "B": "<p>A nonzero vector such as <span class=\"fl-inline\">(c\\Delta t,c\\Delta t,0,0)</span> can have zero Minkowski norm. The time and space terms cancel.</p>",
+   "C": "<p>A massive clock covers less than <span class=\"fl-inline\">c\\Delta t</span> in a positive time interval. The null pair is separated by exactly that distance.</p>",
+   "D": "<p>For light along <span class=\"fl-inline\">+x</span>, a boost multiplies the time difference by <span class=\"fl-inline\">\\gamma_V(1-V/c)</span>, which is positive for every allowed <span class=\"fl-inline\">V</span>.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('1-17', 'answers', {
   "page": 7,
   "why": "<p>Light travels <span class=\"fl-inline\">300\\,\\mathrm m</span> in <span class=\"fl-inline\">1.00\\,\\mu\\mathrm s</span>. Compare this length with the separation using the signed squared interval.</p><span class=\"fl-display\">\\Delta s^2=(300^2-600^2)\\,\\mathrm{m^2}</span><span class=\"fl-display\">=-2.70\\times10^5\\,\\mathrm{m^2}.</span><p>The interval is spacelike. A direct signal between the events would need speed <span class=\"fl-inline\">2c</span>.</p>",
   "other": {
-   "A": "<p>A positive time coordinate does not determine interval class.</p>",
-   "B": "<p>Light covers only <i>300 m</i> during the interval, not <i>600 m</i>.</p>",
-   "C": "<p>Converting <i>cΔ t</i> places both contributions in meters.</p>"
+   "A": "<p>Positive coordinate time alone does not compare the separation with the reach of a light signal during that time.</p>",
+   "B": "<p>This calculation describes only half the required spatial separation. A null pair at <span class=\"fl-inline\">600\\,\\mathrm m</span> would need <span class=\"fl-inline\">2.00\\,\\mu\\mathrm s</span>.</p>",
+   "C": "<p>That boost would require <span class=\"fl-inline\">V=\\Delta x/\\Delta t\\simeq2c</span>, outside the range of inertial frames.</p>"
   }
  },
  "MCQ-18": {
