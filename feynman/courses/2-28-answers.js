@@ -2,42 +2,82 @@ Feynman.add('2-28', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>A Coulomb field scales as <span class=\"fl-inline\">1/r^2</span>. Its energy density scales as <span class=\"fl-inline\">1/r^4</span>, while a spherical layer has volume <span class=\"fl-inline\">4\\pi r^2dr</span>. Thus the energy integral contains <span class=\"fl-inline\">dr/r^2</span>. It converges at infinity and diverges as the inner radius approaches zero.</p>"
+  "why": "<p>A Coulomb field scales as <span class=\"fl-inline\">1/r^2</span>. Its energy density scales as <span class=\"fl-inline\">1/r^4</span>, while a spherical layer has volume <span class=\"fl-inline\">4\\pi r^2dr</span>. Thus the energy integral contains <span class=\"fl-inline\">dr/r^2</span>. It converges at infinity and diverges as the inner radius approaches zero.</p>",
+  "other": {
+   "B": "<p>The energy outside radius <span class=\"fl-inline\">R</span> is proportional to <span class=\"fl-inline\">1/R</span>, which tends to zero as <span class=\"fl-inline\">R</span> grows.</p>",
+   "C": "<p>Between two strictly positive finite radii the energy integral is proportional to <span class=\"fl-inline\">1/r_1-1/r_2</span> and stays finite.</p>",
+   "D": "<p>The divergence exists for a stationary charge in a static field. It requires no propagating wavefront.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>To assemble the shell, bring in charge <span class=\"fl-inline\">dq'</span> against the potential <span class=\"fl-inline\">q'/(4\\pi\\epsilon_0a)</span> created by charge already present. Integrating from zero to <span class=\"fl-inline\">q</span> gives <span class=\"fl-inline\">U=q^2/(8\\pi\\epsilon_0a)</span>. The radius appears in the denominator.</p>"
+  "why": "<p>To assemble the shell, bring in charge <span class=\"fl-inline\">dq'</span> against the potential <span class=\"fl-inline\">q'/(4\\pi\\epsilon_0a)</span> created by charge already present. Integrating from zero to <span class=\"fl-inline\">q</span> gives <span class=\"fl-inline\">U=q^2/(8\\pi\\epsilon_0a)</span>. The radius appears in the denominator.</p>",
+  "other": {
+   "A": "<p>For a larger shell the charge is assembled at a lower surface potential. Less work is required at fixed charge.</p>",
+   "B": "<p>The same total charge gives the same exterior field at a fixed exterior point, but changing the shell radius changes the inner limit of the energy integral.</p>",
+   "C": "<p>The field-energy density scales as <span class=\"fl-inline\">r^{-4}</span>. Each spherical layer contributes an extra factor <span class=\"fl-inline\">r^2</span> before radial integration.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>To lowest order <span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c^2</span>. The field momentum density <span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span> has a nonnegative projection along <span class=\"fl-inline\">\\mathbf v</span>. Transverse contributions cancel by spherical symmetry, leaving net momentum along the motion.</p>"
+  "why": "<p>To lowest order <span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c^2</span>. The field momentum density <span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span> has a nonnegative projection along <span class=\"fl-inline\">\\mathbf v</span>. Transverse contributions cancel by spherical symmetry, leaving net momentum along the motion.</p>",
+  "other": {
+   "A": "<p>Reversing the charge reverses both <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span>. Their cross product keeps its sign.</p>",
+   "C": "<p>A radial electric field does not imply radial momentum. The cross product of the local fields is perpendicular to the electric field.</p>",
+   "D": "<p>The magnetic field circulates around the velocity axis. Momentum density is perpendicular to that magnetic field.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Take the velocity along <span class=\"fl-inline\">z</span>. The momentum density along <span class=\"fl-inline\">z</span> is <span class=\"fl-inline\">\\epsilon_0v E^2\\sin^2\\theta/c^2</span>. The spherical average of <span class=\"fl-inline\">\\sin^2\\theta</span> is <span class=\"fl-inline\">2/3</span>. Since <span class=\"fl-inline\">U_{\\rm em}=\\int\\epsilon_0 E^2\\,dV/2</span>, integration gives the factor <span class=\"fl-inline\">4/3</span>.</p>"
+  "why": "<p>Take the velocity along <span class=\"fl-inline\">z</span>. The momentum density along <span class=\"fl-inline\">z</span> is <span class=\"fl-inline\">\\epsilon_0v E^2\\sin^2\\theta/c^2</span>. The spherical average of <span class=\"fl-inline\">\\sin^2\\theta</span> is <span class=\"fl-inline\">2/3</span>. Since <span class=\"fl-inline\">U_{\\rm em}=\\int\\epsilon_0 E^2\\,dV/2</span>, integration gives the factor <span class=\"fl-inline\">4/3</span>.</p>",
+  "other": {
+   "A": "<p>Symmetry cancels the integrated transverse components. The component along the motion has a positive contribution from both hemispheres.</p>",
+   "B": "<p>The angular average of <span class=\"fl-inline\">\\sin^2\\theta</span> is <span class=\"fl-inline\">2/3</span>. Comparing the momentum integral with the energy integral introduces another factor of two.</p>",
+   "C": "<p>Energy times <span class=\"fl-inline\">c</span> times velocity has the wrong dimensions for momentum. The coefficient of velocity must have units of mass.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>At low speed a momentum proportional to velocity has a coefficient with units of mass. Writing <span class=\"fl-inline\">\\mathbf P_{\\rm em}=m_{\\rm em}\\mathbf v</span> defines the electromagnetic contribution in this model. The measured inertia involves every part of the supported system.</p>"
+  "why": "<p>At low speed a momentum proportional to velocity has a coefficient with units of mass. Writing <span class=\"fl-inline\">\\mathbf P_{\\rm em}=m_{\\rm em}\\mathbf v</span> defines the electromagnetic contribution in this model. The measured inertia involves every part of the supported system.</p>",
+  "other": {
+   "A": "<p>The field momentum scales with charge squared. The inferred mass contribution therefore has the same sign for either charge sign.</p>",
+   "B": "<p>The electromagnetic contribution has dimensions of momentum divided by speed. A volume cannot serve as this coefficient.</p>",
+   "D": "<p>A uniformly moving shell can carry field momentum without radiating. Energy lost per cycle measures a different process.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The electric pressure would drive the shell apart without a binding mechanism. The field subsystem therefore exchanges momentum with the supports. Relativity constrains the integrated energy and momentum of the entire isolated system, including the stresses that hold it together.</p>"
+  "why": "<p>The electric pressure would drive the shell apart without a binding mechanism. The field subsystem therefore exchanges momentum with the supports. Relativity constrains the integrated energy and momentum of the entire isolated system, including the stresses that hold it together.</p>",
+  "other": {
+   "B": "<p>For a complete stationary isolated system, the low-speed total momentum is fixed by its rest energy and velocity. The coefficient is constrained.</p>",
+   "C": "<p>Field energy contributes to the inertia of the full system. One must also include momentum associated with the stresses holding the charge together.</p>",
+   "D": "<p>Momentum transferred between field and supports is internal to the closed system. Including both restores the complete balance.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Combining the electrostatic scale <span class=\"fl-inline\">e^2/(4\\pi\\epsilon_0)</span> with the rest energy <span class=\"fl-inline\">m_ec^2</span> gives <span class=\"fl-inline\">r_e=e^2/(4\\pi\\epsilon_0m_ec^2)</span>. The units are length. A measured size would require separate experimental evidence about spatial structure.</p>"
+  "why": "<p>Combining the electrostatic scale <span class=\"fl-inline\">e^2/(4\\pi\\epsilon_0)</span> with the rest energy <span class=\"fl-inline\">m_ec^2</span> gives <span class=\"fl-inline\">r_e=e^2/(4\\pi\\epsilon_0m_ec^2)</span>. The units are length. A measured size would require separate experimental evidence about spatial structure.</p>",
+  "other": {
+   "B": "<p>Equating an electrostatic energy scale to rest energy sets a length by definition. That procedure does not locate a physical surface.</p>",
+   "C": "<p>A de Broglie wavelength varies with momentum. The classical radius is formed from constants and has no dependence on the electron's state of motion.</p>",
+   "D": "<p>An orbital radius depends on the applied fields and initial motion. The classical radius can be defined without specifying an orbit.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The field outside the shell exerts an outward pressure <span class=\"fl-inline\">\\epsilon_0 E_{\\rm out}^2/2</span>. A static shell requires an equal inward mechanical traction. Specifying that stabilizing stress is part of building a consistent extended-charge model.</p>"
+  "why": "<p>The field outside the shell exerts an outward pressure <span class=\"fl-inline\">\\epsilon_0 E_{\\rm out}^2/2</span>. A static shell requires an equal inward mechanical traction. Specifying that stabilizing stress is part of building a consistent extended-charge model.</p>",
+  "other": {
+   "A": "<p>The Coulomb repulsion produces the very pressure that needs balancing. Its direction is outward on a uniformly charged shell.</p>",
+   "C": "<p>The shell also has a rest frame. Changing its constant velocity cannot supply a missing inward force in that frame.</p>",
+   "D": "<p>A gauge change preserves the electric and magnetic fields and hence the physical stress on the shell.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",

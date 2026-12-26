@@ -5,29 +5,29 @@ Feynman.add('2-28', 'practice', {
    "page": 4,
    "prompt": "<p>Which radial limit causes the classical point-charge field energy to diverge?</p>",
    "choices": [
-    "The lower limit <i>r→0</i>.",
-    "The upper limit <i>r→∞</i>.",
+    "The lower limit <span class=\"fl-inline\">r\\to0</span>.",
+    "The upper limit <span class=\"fl-inline\">r\\to\\infty</span>.",
     "Every finite radius equally.",
-    "Only the light cone."
+    "Only the moving front of a radiated field."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>At fixed total charge, how does the electrostatic field energy of a uniformly charged spherical shell scale with its radius?</p>",
+   "prompt": "<p>At fixed total charge, how does the electrostatic energy of a uniformly charged thin spherical shell depend on its radius <span class=\"fl-inline\">a</span>?</p>",
    "choices": [
-    "It is proportional to <i>a</i>.",
-    "It is independent of <i>a</i>.",
-    "It is proportional to <i>1/a<sup>3</sup></i>.",
-    "It is proportional to <i>1/a</i>."
+    "Proportional to <span class=\"fl-inline\">a</span>.",
+    "Independent of <span class=\"fl-inline\">a</span>.",
+    "Proportional to <span class=\"fl-inline\">1/a^3</span>.",
+    "Proportional to <span class=\"fl-inline\">1/a</span>."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>What is the low-speed direction of total field momentum of a moving spherical charge?</p>",
+   "prompt": "<p>A nonzero spherical charge distribution moves uniformly at low speed. In what direction is its integrated electromagnetic field momentum?</p>",
    "choices": [
     "Antiparallel for positive charge.",
     "Parallel to its velocity.",
@@ -39,12 +39,12 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>For the charged shell model, how is field momentum related to electrostatic energy at low speed?</p>",
+   "prompt": "<p>A uniformly charged thin spherical shell moves at speed <span class=\"fl-inline\">v\\ll c</span>. What is its field momentum to first order in velocity in terms of the rest-frame electrostatic energy <span class=\"fl-inline\">U_{\\rm em}</span>?</p>",
    "choices": [
-    "<b><i>P</i></b><i><sub>em</sub>=0</i>.",
-    "<b><i>P</i></b><i><sub>em</sub>=(U<sub>em</sub>/4c<sup>2</sup>)</i> <b><i>v</i></b>.",
-    "<b><i>P</i></b><i><sub>em</sub>=U<sub>em</sub>c</i> <b><i>v</i></b>.",
-    "<b><i>P</i></b><i><sub>em</sub>=(4/3)(U<sub>em</sub>/c<sup>2</sup>)</i> <b><i>v</i></b>."
+    "<span class=\"fl-inline\">\\mathbf P_{\\rm em}=\\mathbf 0</span>",
+    "<span class=\"fl-inline\">\\mathbf P_{\\rm em}=U_{\\rm em}\\mathbf v/(4c^2)</span>",
+    "<span class=\"fl-inline\">\\mathbf P_{\\rm em}=U_{\\rm em}c\\mathbf v</span>",
+    "<span class=\"fl-inline\">\\mathbf P_{\\rm em}=4U_{\\rm em}\\mathbf v/(3c^2)</span>"
    ],
    "section": "2"
   },
@@ -63,12 +63,12 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Why does <i>m<sub>em</sub>=4U<sub>em</sub>/(3c<sup>2</sup>)</i> not contradict relativity by itself?</p>",
+   "prompt": "<p>Why does the shell result <span class=\"fl-inline\">m_{\\rm em}=4U_{\\rm em}/(3c^2)</span> for field momentum alone pose no contradiction with relativity?</p>",
    "choices": [
-    "The electromagnetic field of the unsupported shell is not the complete closed system.",
-    "Relativity allows any factor.",
-    "Energy has no inertia.",
-    "Momentum is not conserved."
+    "The field omits the stresses needed to hold the shell together.",
+    "Relativity leaves the total momentum coefficient arbitrary.",
+    "Stored field energy has no inertia.",
+    "Momentum conservation fails for a bound charge."
    ],
    "section": "3"
   },
