@@ -495,22 +495,22 @@ Feynman.add('1-11', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>For speed <i>v</i> on a curve of local radius <i>R</i>, which pair is correct?</p>",
+   "prompt": "<p>A particle moves at speed <span class=\"fl-inline\">v&gt;0</span> along a curve of local radius <span class=\"fl-inline\">R</span>. Let <span class=\"fl-inline\">a_\\perp</span> be its inward normal acceleration and <span class=\"fl-inline\">a_\\parallel</span> its signed acceleration along the velocity. Which pair is correct in general?</p>",
    "choices": [
-    "<i>a<sub>⊥</sub>=R/v</i>, <i>a<sub>∥</sub>=vR</i>",
-    "<i>a<sub>⊥</sub>=v<sup>2</sup>/R</i>, <i>a<sub>∥</sub>=dv/dt</i>",
-    "<i>a<sub>⊥</sub>=0</i> in all curved motion, <i>a<sub>∥</sub>=v/R</i>",
-    "<i>a<sub>⊥</sub>=dv/dt</i>, <i>a<sub>∥</sub>=v<sup>2</sup>/R</i>"
+    "<span class=\"fl-inline\">a_\\perp=R/v</span>, <span class=\"fl-inline\">a_\\parallel=vR</span>",
+    "<span class=\"fl-inline\">a_\\perp=dv/dt</span>, <span class=\"fl-inline\">a_\\parallel=v^2/R</span>",
+    "<span class=\"fl-inline\">a_\\perp=0</span>, <span class=\"fl-inline\">a_\\parallel=v/R</span>",
+    "<span class=\"fl-inline\">a_\\perp=v^2/R</span>, <span class=\"fl-inline\">a_\\parallel=dv/dt</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Why should two velocity vectors be redrawn with common tails before geometrically finding <i>Δ</i><b><i>v</i></b>?</p>",
+   "prompt": "<p>Why draw the initial and final velocity vectors with a common tail when constructing the velocity change <span class=\"fl-inline\">\\Delta\\mathbf v</span> graphically?</p>",
    "choices": [
     "Velocity vectors may not be translated on a page.",
-    "Their arrow locations on the trajectory are not part of the free vectors; common tails make subtraction direction meaningful.",
+    "The vector from the initial tip to the final tip then represents <span class=\"fl-inline\">\\mathbf v_2-\\mathbf v_1</span>.",
     "Common tails force their magnitudes to be equal.",
     "Acceleration is the sum rather than the difference of velocities."
    ],

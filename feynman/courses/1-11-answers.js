@@ -402,7 +402,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Constant speed makes <i>a<sub>∥</sub>=dv/dt=0</i>, while bending the trajectory requires inward <i>a<sub>⊥</sub>=v<sup>2</sup>/R</i>.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\mathbf v=v\\hat{\\mathbf t}</span> with <span class=\"fl-inline\">\\hat{\\mathbf t}</span> tangent to the circle. Constant speed makes <span class=\"fl-inline\">dv/dt=0</span>. In time <span class=\"fl-inline\">dt</span> the tangent turns through <span class=\"fl-inline\">v\\,dt/R</span> radians, so a nonzero velocity change remains.</p><span class=\"fl-display\">a_\\parallel=0,\\qquad a_\\perp=\\frac{v^2}{R}.</span><p>The acceleration points toward the center. It has zero dot product with velocity, consistent with the constant kinetic energy.</p>",
   "other": {
    "A": "<p>Velocity direction changes around the circle, so velocity is not constant.</p>",
    "C": "<p>If both components vanished, the velocity vector would be constant and the path would be straight rather than circular.</p>",
@@ -412,17 +412,17 @@ Feynman.add('1-11', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Tangential acceleration measures speed change, <i>dv/dt</i>. Normal acceleration measures direction change on a local curve, <i>v<sup>2</sup>/R</i>.</p>",
+  "why": "<p>A change of speed acts along the tangent <span class=\"fl-inline\">\\hat{\\mathbf t}</span>. A change in the direction of that tangent acts along the inward normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>. Locally the direction turns at rate <span class=\"fl-inline\">v/R</span>, so the product rule gives</p><span class=\"fl-display\">\\mathbf a=\\frac{d}{dt}(v\\hat{\\mathbf t})</span><span class=\"fl-display\">=\\frac{dv}{dt}\\hat{\\mathbf t}+\\frac{v^2}{R}\\hat{\\mathbf n}.</span><p>Slowing down makes the tangential component negative while the inward component stays positive.</p>",
   "other": {
-   "A": "<p>These expressions have incorrect dimensions: <i>R/v</i> is time, and <i>vR</i> is area per time.</p>",
-   "B": "<p>The formulas are interchanged.</p>",
-   "C": "<p>Tangential acceleration can be nonzero on a curve if speed changes, and normal acceleration requires <i>v<sup>2</sup>/R</i>, not <i>v/R</i>.</p>"
+   "A": "<p>The two expressions have dimensions of time and area per time. Each acceleration component must have units of length per time squared.</p>",
+   "B": "<p>At constant speed this pair would give zero inward acceleration and a positive tangential acceleration. Circular motion at constant speed requires exactly the opposite.</p>",
+   "C": "<p>The tangent rotates at angular rate <span class=\"fl-inline\">v/R</span>. Multiplying this rate by speed gives the inward acceleration, which cannot vanish for finite <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">v&gt;0</span>.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Velocity arrows are free vectors. Their attachment points in a trajectory sketch should not be used as tails for subtraction. Translating them to a common tail makes the arrow from <b><i>v</i></b><i><sub>1</sub></i>'s head to <b><i>v</i></b><i><sub>2</sub></i>'s head equal to <b><i>v</i></b><i><sub>2</sub>−</i><b><i>v</i></b><i><sub>1</sub></i>.</p>",
+  "why": "<p>Translate both arrows without rotating or rescaling them. With tails at a common point, the arrow from the initial tip to the final tip completes the vector triangle,</p><span class=\"fl-display\">\\mathbf v_1+\\Delta\\mathbf v=\\mathbf v_2.</span><p>The two tip positions now differ only because of the velocities. Leaving the tails at different positions on the orbit would introduce an unrelated displacement.</p>",
   "other": {
    "A": "<p>Free vectors may be translated parallel to themselves specifically to perform this construction.</p>",
    "C": "<p>Common placement does not alter magnitude.</p>",
