@@ -112,15 +112,15 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A monochromatic yellow test is matched by a red-plus-green mixture. After the match, add the same weak blue beam to both halves. Additivity predicts that the modified halves still match even though each spectrum has changed. A spectrometer continues to distinguish the halves. The observer's null result and the spectrometer's difference are simultaneously correct because they answer different questions.</p>",
+    "body": "<p>A monochromatic yellow test matches a red-plus-green mixture for a particular observer. Add the same weak blue beam to both halves. Should the match survive?</p><p><b>Solution.</b> Write <span class=\"fl-inline\">\\mathbf T(S)</span> for the three matching coordinates of a spectrum <span class=\"fl-inline\">S</span>. The original match means <span class=\"fl-inline\">\\mathbf T(Y)=\\mathbf T(R+G)</span>. Under the same viewing conditions, additivity gives</p><span class=\"fl-display\">\\mathbf T(Y+B)=\\mathbf T(Y)+\\mathbf T(B)</span><span class=\"fl-display\">=\\mathbf T(R+G)+\\mathbf T(B)=\\mathbf T(R+G+B).</span><p>The two fields can change appearance together while remaining matched. An instrument that resolves wavelength still distinguishes them. Subtracting the two spectra cancels the common blue contribution, leaving their original spectral difference.</p>",
     "heading": "Worked Example 6 - A metameric replacement",
     "kind": "example"
    },
    {
-    "body": "<p>Why does adaptation often change how both matched patches look without breaking their match?</p>",
+    "body": "<p>Why can common adaptation change how both fields look while preserving their match? Would the same argument work if the surrounds differed?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p>Both patches drive the same three matching coordinates for that observer, and a common subsequent transformation acts on equal inputs. The appearance label may move while equality remains.</p>"
+    "answer": "<p>Suppose both fields give the same response vector <span class=\"fl-inline\">\\mathbf t</span>. A common adaptation rule gives <span class=\"fl-inline\">f(\\mathbf t)</span> on both sides, even when <span class=\"fl-inline\">f</span> changes the appearance. With different surrounds the rules can differ, so equality of the local vectors alone no longer guarantees a match.</p>"
    }
   ]
  },
@@ -155,15 +155,15 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A desired point lies outside a display's primary triangle but inside the standard visible region. No nonnegative triplet of that display's drives can reproduce it exactly. A color-management system must clip it, compress the source gamut, or use a different device. Allowing a negative algebraic coefficient could represent the point for matching calculations, but the display cannot implement a negative channel.</p>",
+    "body": "<p>A target lies inside the visible region but has <span class=\"fl-inline\">y=0.62</span>. A display has three primaries with <span class=\"fl-inline\">y</span> coordinates <span class=\"fl-inline\">0.30</span>, <span class=\"fl-inline\">0.60</span> and <span class=\"fl-inline\">0.10</span>. Can a change of drive levels reproduce this target exactly?</p><p><b>Solution.</b> After normalizing the total tristimulus sum, the three effective weights are nonnegative and add to one. Therefore</p><span class=\"fl-display\">y=0.30w_1+0.60w_2+0.10w_3</span><span class=\"fl-display\">\\le0.60(w_1+w_2+w_3)=0.60.</span><p>The target lies outside the primary triangle. Even a pure second primary falls short. An algebraic solution would need a negative weight, which a light emitter cannot supply. One can map the target into the available gamut or choose a device with different primaries.</p>",
     "heading": "Worked Example 9 - Testing a gamut",
     "kind": "example"
    },
    {
-    "body": "<p>Can two lights with the same chromaticity coordinates <span class=\"fl-inline\">(x,y)</span> have different perceived brightness?</p>",
+    "body": "<p>Can two lights at the same chromaticity have different luminances and look different in brightness?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p>Yes. Multiply the three tristimulus values <span class=\"fl-inline\">X,Y,Z</span> by two. Both <span class=\"fl-inline\">x=X/(X+Y+Z)</span> and <span class=\"fl-inline\">y=Y/(X+Y+Z)</span> stay the same, but luminance <span class=\"fl-inline\">Y</span> doubles. Perceived brightness also depends on the surroundings and the observer’s state of adaptation.</p>"
+    "answer": "<p>Double the tristimulus values from <span class=\"fl-inline\">(2,3,5)</span> to <span class=\"fl-inline\">(4,6,10)</span>. The normalization cancels the scale factor in both coordinates.</p><span class=\"fl-display\">(x,y)=\\left(\\frac{2}{10},\\frac{3}{10}\\right)=\\left(\\frac{4}{20},\\frac{6}{20}\\right).</span><p>The luminance coordinate <span class=\"fl-inline\">Y</span> still doubles from <span class=\"fl-inline\">3</span> to <span class=\"fl-inline\">6</span>. Perceived brightness also depends on the surround and adaptation.</p>"
    }
   ]
  },
@@ -188,7 +188,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A <i>540 nm</i> reference alternates with a <i>650 nm</i> test. Strong flicker remains until the red test power is raised. At the minimum-flicker setting the two lights are assigned equal photopic luminance for that observer and apparatus. This does not mean equal radiometric power, identical spectra, or identical hue.</p>",
+    "body": "<p>A <span class=\"fl-inline\">540\\,\\mathrm{nm}</span> reference alternates with a <span class=\"fl-inline\">650\\,\\mathrm{nm}</span> test. The observer raises the red power to reduce flicker. What does the minimum measure?</p><p><b>Solution.</b> In the photometric model each narrow beam contributes a luminance proportional to its power times the observer’s weighting <span class=\"fl-inline\">V</span> in the same apparatus. A luminance null gives</p><span class=\"fl-display\">P_{540}V(540)=P_{650}V(650),</span><span class=\"fl-display\">\\frac{P_{650}}{P_{540}}=\\frac{V(540)}{V(650)}.</span><p>A smaller weight at <span class=\"fl-inline\">650\\,\\mathrm{nm}</span> means the test needs more power. The observer can still distinguish the hues under steady viewing. This procedure equates the luminance signals under the test conditions.</p>",
     "heading": "Worked Example 10 - A flicker null",
     "kind": "example"
    },
