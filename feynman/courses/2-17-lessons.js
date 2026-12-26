@@ -35,7 +35,7 @@ Feynman.add('2-17', 'lessons', [
     "answer": "<p><b>Answer.</b> No. Motion through a field gives a magnetic Lorentz term, while changing magnetic field produces a circulating electric field. The flux rule can combine their loop effects.</p>"
    },
    {
-    "heading": "Worked Example · A growing area in a weakening field",
+    "heading": "Worked Example 1A · A growing area in a weakening field",
     "kind": "example",
     "body": "<p>A rectangular material loop has area <span class=\"fl-inline\">A(t)=A_0(1+t/T)</span> in a uniform perpendicular field <span class=\"fl-inline\">B(t)=B_0(1-t/T)</span> for <span class=\"fl-inline\">0\\le t\\le T</span>. The chosen normal points along the initial field. Find the electric and motional contributions to the emf.</p><p><b>Solution.</b> Hold the current area fixed when computing the electric circulation. For the motional part use the field at that instant and the rate of area change.</p><span class=\"fl-display\">\\mathcal E_E=-A\\dot B=\\frac{A_0B_0}{T}(1+t/T)</span><span class=\"fl-display\">\\mathcal E_{\\rm mot}=-B\\dot A=-\\frac{A_0B_0}{T}(1-t/T)</span><p>At the start the two nonzero contributions cancel. Their sum at later times is <span class=\"fl-inline\">2A_0B_0t/T^2</span>. Differentiating the complete flux <span class=\"fl-inline\">\\Phi_B=A_0B_0[1-(t/T)^2]</span> with a minus sign gives the same result.</p>"
    },
@@ -295,7 +295,7 @@ Feynman.add('2-17', 'lessons', [
     "answer": "<p>The slope is <span class=\"fl-inline\">4\\,\\mathrm{A/s}</span>, so the terminal voltage <span class=\"fl-inline\">L\\,dI/dt</span> is <span class=\"fl-inline\">+8\\,\\mathrm V</span> where current enters. The induced emf opposing the rise is <span class=\"fl-inline\">-8\\,\\mathrm V</span>. The mean current during the ramp is 2 A, giving <span class=\"fl-inline\">8\\times2\\times0.50=8\\,\\mathrm J</span> delivered. The stored energy check gives the same change.</p><span class=\"fl-display\">\\Delta U=\\tfrac12 L(3^2-1^2)=8\\,\\mathrm J.</span>"
    },
    {
-    "heading": "Worked Example · Infer coupling by reversing one winding",
+    "heading": "Worked Example 10A · Infer coupling by reversing one winding",
     "kind": "example",
     "body": "<p>Two inductors with <span class=\"fl-inline\">L_1=9\\,\\mathrm{mH}</span> and <span class=\"fl-inline\">L_2=4\\,\\mathrm{mH}</span> are connected in series. An inductance measurement gives <span class=\"fl-inline\">19\\,\\mathrm{mH}</span> in one orientation and <span class=\"fl-inline\">7\\,\\mathrm{mH}</span> when one winding is reversed. Find <span class=\"fl-inline\">|M|</span> and the coupling coefficient.</p><p><b>Solution.</b> Both coils carry the same current magnitude. Substituting <span class=\"fl-inline\">I_1=I</span> and <span class=\"fl-inline\">I_2=\\pm I</span> into the energy expression gives</p><span class=\"fl-display\">U=\\tfrac12(L_1+L_2\\pm2M)I^2.</span><p>Subtract the smaller measured inductance from the larger. The self terms cancel and the difference is <span class=\"fl-inline\">4|M|</span>.</p><span class=\"fl-display\">|M|=\\frac{19-7}{4}\\,\\mathrm{mH}=3\\,\\mathrm{mH}</span><span class=\"fl-display\">k=\\frac{|M|}{\\sqrt{L_1L_2}}=\\frac{3}{\\sqrt{9\\cdot4}}=0.50</span><p>The average reading <span class=\"fl-inline\">13\\,\\mathrm{mH}</span> agrees with the sum of self-inductances. Both measurements are needed if the self values are unknown.</p>"
    },

@@ -217,7 +217,7 @@ Feynman.add('2-19', 'lessons', [
     "heading": "Improving the coaxial estimate with a quadratic"
    },
    {
-    "heading": "Worked example - How much does the extra parameter buy?",
+    "heading": "Worked example 13A - How much does the extra parameter buy?",
     "kind": "example",
     "body": "<p>Let <span class=\"fl-inline\">b=3a</span>. Compare the two trial capacitances with the exact result without specifying the length or voltage.</p><p><b>Solution.</b> Measure each capacitance in units of <span class=\"fl-inline\">2\\pi\\epsilon_0\\ell</span>. The linear estimate is <span class=\"fl-inline\">(1+3)/[2(3-1)]=1</span>. The quadratic family has <span class=\"fl-inline\">\\alpha_*=-3/2</span>, giving</p><span class=\"fl-display\">c_2=\\frac{9+12+1}{3(9-1)}=\\frac{11}{12}\\simeq0.91667.</span><p>The exact value <span class=\"fl-inline\">c_*=1/\\ln3\\simeq0.91024</span> lies below both. Using <span class=\"fl-inline\">100(c/c_*-1)</span> for the percentage excess gives <span class=\"fl-inline\">9.86\\%</span> for the straight line and <span class=\"fl-inline\">0.706\\%</span> for the quadratic. A single adjustable parameter reduces the error by a factor of about fourteen.</p>"
    },
@@ -254,7 +254,7 @@ Feynman.add('2-19', 'lessons', [
     "answer": "<p><b>Answer.</b> No. Consider two equal Ohmic resistors in parallel with a fixed total current <span class=\"fl-inline\">I</span>. Sending <span class=\"fl-inline\">I/2+x</span> through one and <span class=\"fl-inline\">I/2-x</span> through the other preserves charge balance. Their total power is</p><span class=\"fl-display\">P=R(I/2+x)^2+R(I/2-x)^2</span><span class=\"fl-display\">=RI^2/2+2Rx^2.</span><p>The steady equal split minimizes heating among those allowed currents. If the current constraint is dropped, zero current trivially wins. Nonlinear materials or time-dependent driving require a separate argument.</p>"
    },
    {
-    "heading": "Worked example - Two conducting strips sharing the same terminals",
+    "heading": "Worked example 14A - Two conducting strips sharing the same terminals",
     "kind": "example",
     "body": "<p>Two parallel strips have resistances <span class=\"fl-inline\">2\\,\\Omega</span> and <span class=\"fl-inline\">6\\,\\Omega</span>. A source forces a total of <span class=\"fl-inline\">4\\,\\mathrm A</span> through the pair. Find the current division by minimizing heat production, then check the two terminal voltages.</p><p><b>Solution.</b> Let <span class=\"fl-inline\">x</span> be the numerical current in amperes through the lower resistance. Conservation fixes the second current to <span class=\"fl-inline\">4-x</span>. Completing the square gives</p><span class=\"fl-display\">\\frac{P}{\\mathrm W}=2x^2+6(4-x)^2=24+8(x-3)^2.</span><p>The minimum is <span class=\"fl-inline\">24\\,\\mathrm W</span> at currents <span class=\"fl-inline\">3\\,\\mathrm A</span> and <span class=\"fl-inline\">1\\,\\mathrm A</span>. Both voltage drops are <span class=\"fl-inline\">6\\,\\mathrm V</span>, exactly the condition for two branches joined to the same terminals. The equivalent resistance is <span class=\"fl-inline\">24/4^2=1.5\\,\\Omega</span>.</p>"
    },
