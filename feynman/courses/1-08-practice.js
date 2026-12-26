@@ -27,7 +27,7 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>A table gives <i>x(3 s)=10 m</i> and <i>x(4 s)=10 m</i>. Which conclusion is guaranteed?</p>",
+   "prompt": "<p>A table gives <span class=\"fl-inline\">x(3\\,\\mathrm s)=10\\,\\mathrm m</span> and <span class=\"fl-inline\">x(4\\,\\mathrm s)=10\\,\\mathrm m</span>. Which conclusion is guaranteed?</p>",
    "choices": [
     "Distance traveled was zero.",
     "Acceleration was zero throughout.",
@@ -87,12 +87,12 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Which speed is equivalent to <i>60 mi h<sup>−1</sup></i>? Use <i>1 mi=5280 ft</i> and <i>1 h=3600 s</i>.</p>",
+   "prompt": "<p>Which speed is equivalent to <span class=\"fl-inline\">60\\,\\mathrm{mi/h}</span>? Use <span class=\"fl-inline\">1\\,\\mathrm{mi}=5280\\,\\mathrm{ft}</span> and <span class=\"fl-inline\">1\\,\\mathrm h=3600\\,\\mathrm s</span>.</p>",
    "choices": [
-    "<i>60 ft s<sup>−1</sup></i>",
-    "<i>88 ft s<sup>−1</sup></i>",
-    "<i>72 ft s<sup>−1</sup></i>",
-    "<i>100 ft s<sup>−1</sup></i>"
+    "<span class=\"fl-inline\">60\\,\\mathrm{ft/s}</span>",
+    "<span class=\"fl-inline\">88\\,\\mathrm{ft/s}</span>",
+    "<span class=\"fl-inline\">72\\,\\mathrm{ft/s}</span>",
+    "<span class=\"fl-inline\">100\\,\\mathrm{ft/s}</span>"
    ],
    "section": "2"
   },
@@ -123,12 +123,12 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>On an <i>x</i>-versus-<i>t</i> graph, the instantaneous velocity at <i>t<sub>0</sub></i> is</p>",
+   "prompt": "<p>On a smooth graph of <span class=\"fl-inline\">x</span> vertically against <span class=\"fl-inline\">t</span> horizontally, what represents the instantaneous velocity at <span class=\"fl-inline\">t_0</span>?</p>",
    "choices": [
-    "the area under the position curve up to <i>t<sub>0</sub></i>.",
-    "the vertical coordinate <i>x(t<sub>0</sub>)</i>.",
-    "the tangent-line slope at <i>t<sub>0</sub></i>.",
-    "the curvature alone, independent of slope."
+    "The area under the position curve up to <span class=\"fl-inline\">t_0</span>.",
+    "The height <span class=\"fl-inline\">x(t_0)</span> of the graph.",
+    "The tangent slope at <span class=\"fl-inline\">t_0</span>.",
+    "The curvature alone, independent of slope."
    ],
    "section": "3"
   },
@@ -147,7 +147,7 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>For <i>s=16t<sup>2</sup></i>, the body falls <i>144 ft</i> from <i>t=4</i> to <i>t=5 s</i>. What does <i>144 ft s<sup>−1</sup></i> represent?</p>",
+   "prompt": "<p>A fall follows <span class=\"fl-inline\">s=16t^2</span> with <span class=\"fl-inline\">s</span> in feet measured downward and <span class=\"fl-inline\">t</span> in seconds. Dividing the change of <span class=\"fl-inline\">144\\,\\mathrm{ft}</span> between <span class=\"fl-inline\">t=4</span> and <span class=\"fl-inline\">t=5</span> by the elapsed second gives <span class=\"fl-inline\">144\\,\\mathrm{ft/s}</span>. What does this calculation measure?</p>",
    "choices": [
     "Instantaneous velocity at every time in the interval",
     "Average velocity over the interval <i>4</i> to <i>5 s</i>",
@@ -195,12 +195,12 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>If <i>x(t)=At<sup>3</sup>+Bt+C</i>, what is <i>v<sub>x</sub>(t)</i>?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">x(t)=At^3+Bt+C</span> for constant <span class=\"fl-inline\">A,B,C</span>. What is <span class=\"fl-inline\">v_x(t)</span>?</p>",
    "choices": [
-    "<i>At<sup>2</sup>+B</i>",
-    "<i>3At<sup>2</sup>+B</i>",
-    "<i>3At+B+C</i>",
-    "<i>3At<sup>2</sup>+Bt</i>"
+    "<span class=\"fl-inline\">At^2+B</span>",
+    "<span class=\"fl-inline\">3At^2+B</span>",
+    "<span class=\"fl-inline\">3At+B+C</span>",
+    "<span class=\"fl-inline\">3At^2+Bt</span>"
    ],
    "section": "3"
   },
@@ -279,12 +279,12 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>If <i>x(t)=X<sub>0</sub> cos(ω t)</i>, what is <i>v<sub>x</sub>(t)</i>?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">x(t)=X_0\\cos(\\omega t)</span> for positive constants <span class=\"fl-inline\">X_0,\\omega</span>, what is <span class=\"fl-inline\">v_x(t)</span>?</p>",
    "choices": [
-    "<i>-X<sub>0</sub> sin t</i>",
-    "<i>X<sub>0</sub> sin(ω t)</i>",
-    "<i>-ω X<sub>0</sub> sin(ω t)</i>",
-    "<i>ω X<sub>0</sub> cos(ω t)</i>"
+    "<span class=\"fl-inline\">-X_0\\sin t</span>",
+    "<span class=\"fl-inline\">X_0\\sin(\\omega t)</span>",
+    "<span class=\"fl-inline\">-\\omega X_0\\sin(\\omega t)</span>",
+    "<span class=\"fl-inline\">\\omega X_0\\cos(\\omega t)</span>"
    ],
    "section": "3"
   },
@@ -303,7 +303,7 @@ Feynman.add('1-08', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>Which expression gives one-dimensional displacement from <i>t<sub>0</sub></i> to <i>t<sub>1</sub></i>?</p>",
+   "prompt": "<p>Which expression gives the signed displacement in one dimension between <span class=\"fl-inline\">t_0</span> and <span class=\"fl-inline\">t_1</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\int_{t_0}^{t_1} x\\,dt</span>",
     "<span class=\"fl-inline\">v_x(t_1)-v_x(t_0)</span>",

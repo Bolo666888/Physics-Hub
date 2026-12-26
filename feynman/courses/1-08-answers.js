@@ -22,7 +22,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-03": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Equal endpoint positions guarantee <i>Δ x=x(4)-x(3)=0</i>. This is the only conclusion requiring no interpolation assumption.</p>",
+  "why": "<p>Subtract the initial position from the final position. The two readings give</p><span class=\"fl-display\">\\Delta x=10\\,\\mathrm m-10\\,\\mathrm m=0.</span><p>The object could have traveled one meter forward and one meter back between readings. That path has two meters of travel and exactly the same endpoints as staying still.</p>",
   "other": {
    "A": "<p>Distance traveled is at least zero but may be positive if motion occurred between samples.</p>",
    "B": "<p>Acceleration could be nonzero during an excursion or reversal. The table supplies two positions, not the complete velocity or acceleration history.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Dimensional conversion gives</p><span class=\"fl-display\">60\\frac{\\mathrm{mi}}{\\mathrm h}\\left(\\frac{5280\\,\\mathrm{ft}}{1\\,\\mathrm{mi}}\\right)\\left(\\frac{1\\,\\mathrm h}{3600\\,\\mathrm{s}}\\right)=88\\,\\mathrm{ft/s}</span><p>The canceled units verify the setup.</p>",
+  "why": "<p>The trip covers <span class=\"fl-inline\">60</span> miles in one hour. Multiply by the number of feet per mile and divide by the seconds in that hour, arranging both factors so miles and hours cancel.</p><span class=\"fl-display\">60\\frac{\\mathrm{mi}}{\\mathrm h}\\left(\\frac{5280\\,\\mathrm{ft}}{1\\,\\mathrm{mi}}\\right)\\left(\\frac{1\\,\\mathrm h}{3600\\,\\mathrm{s}}\\right)=88\\,\\mathrm{ft/s}</span><p>As a reverse check, <span class=\"fl-inline\">88</span> feet each second for a minute gives <span class=\"fl-inline\">5280</span> feet, or one mile per minute.</p>",
   "other": {
    "A": "<p><i>60 ft s<sup>−1</sup></i> copies the number while ignoring unit conversion.</p>",
    "C": "<p><i>72 ft s<sup>−1</sup></i> can arise from using an incorrect mile length or time conversion.</p>",
@@ -102,7 +102,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 5,
-  "why": "<p>A secant slope is <i>Δ x/Δ t</i>; its limiting tangent slope is the instantaneous derivative <i>dx/dt</i>.</p>",
+  "why": "<p>Join the point at <span class=\"fl-inline\">t_0</span> on the position graph to a neighboring point at <span class=\"fl-inline\">t_0+h</span>. The secant slope gives the average velocity between them. When the derivative exists, shrinking the interval gives</p><span class=\"fl-display\">v_x(t_0)=\\lim_{h\\to0}\\frac{x(t_0+h)-x(t_0)}{h}.</span><p>This is the slope of the tangent at the requested time. It can be negative even where the position is positive.</p>",
   "other": {
    "A": "<p>Area under a position curve has units <i>m s</i>, not velocity. Area has kinematic meaning when the vertical axis is velocity or acceleration.</p>",
    "B": "<p>The coordinate tells location, not rate of change.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The quotient <i>[s(5)-s(4)]/(5-4)=144 ft s<sup>−1</sup></i> uses endpoints of a one-second interval, so it is an average velocity.</p>",
+  "why": "<p>Use the two endpoint positions, measured downward in feet. Dividing the change of position by the elapsed second gives</p><span class=\"fl-display\">\\bar v=\\frac{16(5^2-4^2)}{5-4}\\,\\mathrm{ft/s}</span><span class=\"fl-display\">=144\\,\\mathrm{ft/s}.</span><p>The instantaneous value at <span class=\"fl-inline\">5\\,\\mathrm s</span> would instead come from the derivative <span class=\"fl-inline\">32t</span> and is <span class=\"fl-inline\">160\\,\\mathrm{ft/s}</span>.</p>",
   "other": {
    "A": "<p>Velocity changes continuously from <i>128</i> to <i>160 ft s<sup>−1</sup></i>, so it cannot equal <i>144</i> throughout. For this linear velocity, <i>144</i> is the midpoint-time value, but that special fact is not the definition.</p>",
    "C": "<p>Instantaneous velocity at <i>5 s</i> is <i>32(5)=160 ft s<sup>−1</sup></i>.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The power rule and linearity give</p><span class=\"fl-display\">\\frac d{dt}(At^3+Bt+C)=3At^2+B</span><p>The constant <i>C</i> vanishes.</p>",
+  "why": "<p>Differentiate the three terms independently. The power rule supplies the factor three on the cubic term. The linear term has constant slope <span class=\"fl-inline\">B</span>, and shifting a graph by the constant <span class=\"fl-inline\">C</span> leaves the slope unchanged.</p><span class=\"fl-display\">\\frac d{dt}(At^3+Bt+C)=3At^2+B</span><p>At <span class=\"fl-inline\">t=0</span> only <span class=\"fl-inline\">B</span> contributes to the velocity.</p>",
   "other": {
    "A": "<p>Differentiating <i>t<sup>3</sup></i> produces <i>3t<sup>2</sup></i>, so this option misses the factor <i>3</i>.</p>",
    "C": "<p>It lowers the cubic power too far, retains the constant, and does not follow any valid derivative rule.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-08', 'answers', {
  "MCQ-24": {
   "answer": "C",
   "page": 9,
-  "why": "<p>With <i>u=ω t</i>, the chain rule gives</p><span class=\"fl-display\">v_x=-X_0\\sin(\\omega t)\\frac{d(\\omega t)}{dt}=-\\omega X_0\\sin(\\omega t)</span><p>Units are length per time.</p>",
+  "why": "<p>The cosine depends on time through its phase <span class=\"fl-inline\">\\omega t</span>. Differentiate the cosine with respect to that phase, then multiply by the phase rate.</p><span class=\"fl-display\">v_x=-X_0\\sin(\\omega t)\\frac{d(\\omega t)}{dt}=-\\omega X_0\\sin(\\omega t)</span><p>At <span class=\"fl-inline\">t=0</span> the particle is at an extremum with zero velocity. The minus sign makes its velocity negative just afterward for positive <span class=\"fl-inline\">X_0</span> and <span class=\"fl-inline\">\\omega</span>.</p>",
   "other": {
    "A": "<p>It drops <i>ω</i> from the argument and still omits the chain factor.</p>",
    "B": "<p>It misses both the minus sign from <i>d(cos u)/du=-sin u</i> and the chain factor.</p>",
@@ -252,9 +252,9 @@ Feynman.add('1-08', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The Fundamental Theorem gives</p><span class=\"fl-display\">x(t_1)-x(t_0)=\\int_{t_0}^{t_1}v_x(t)\\,dt</span><p>Negative velocity contributes negative area, correctly accounting for direction.</p>",
+  "why": "<p>Each short interval contributes the signed change <span class=\"fl-inline\">v_x\\,dt</span> to position. Summing and taking the limit gives the net displacement by the fundamental theorem of calculus.</p><span class=\"fl-display\">x(t_1)-x(t_0)=\\int_{t_0}^{t_1}v_x(t)\\,dt</span><p>For example, equal intervals at velocities <span class=\"fl-inline\">+u</span> and <span class=\"fl-inline\">-u</span> contribute opposite signed areas and give zero total displacement.</p>",
   "other": {
-   "A": "<p><i>∫ x dt</i> has units <i>m s</i> and is not displacement.</p>",
+   "A": "<p>Integrating position against time produces units of length times time. Displacement has units of length alone.</p>",
    "B": "<p>Final minus initial velocity is a velocity change and equals <i>∫ a dt</i>.</p>",
    "D": "<p>Integrating <i>|v<sub>x</sub>|</i> gives path length, not signed displacement when reversal occurs.</p>"
   }
