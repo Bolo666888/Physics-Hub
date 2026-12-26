@@ -118,7 +118,7 @@ Feynman.add('2-10', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Polarization is equivalent, for macroscopic electrostatics, to bound charge densities</p><span class=\"fl-display\">\\rho _\\mathrm b=-\\nabla \\cdot \\mathbf P,\\quad\\sigma _\\mathrm b=\\mathbf P\\cdot \\hat{\\mathbf n}</span><p>where <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span> points outward from the dielectric. Total source charge is <i>ρ<sub>tot</sub>=ρ<sub>free</sub>+ρ<sub>b</sub></i>.</p><p>Represent each tiny volume as a dipole. Charges on adjacent faces cancel when their dipole densities match. At an outer surface the uncanceled normal component gives <i>σ<sub>b</sub></i>. If polarization changes with position, unequal internal cancellation leaves <i>-</i> ∇ <i>·</i> <b><i>P</i></b>. Applying the divergence theorem confirms that total bound volume plus surface charge of a finite polarized body is zero when polarization simply terminates at its boundary.</p>",
+    "body": "<p>A small uniformly polarized block has opposite bound charges on its end faces. Putting two blocks together cancels their facing charges when the normal polarizations agree. If <span class=\"fl-inline\">P_x</span> increases across a thin slice of thickness <span class=\"fl-inline\">dx</span>, the internal imbalance contributes <span class=\"fl-inline\">-dP_x</span> per unit area. Adding the contributions in three directions gives the bulk density. At an outer surface the last face is unpaired.</p><span class=\"fl-display\">\\rho _\\mathrm b=-\\nabla \\cdot \\mathbf P,\\quad\\sigma _\\mathrm b=\\mathbf P\\cdot \\hat{\\mathbf n}</span><p>Here <span class=\"fl-inline\">\\hat{\\mathbf n}</span> points out of the dielectric. In the bulk the electric field sees <span class=\"fl-inline\">\\rho_{\\rm tot}=\\rho_{\\rm free}+\\rho_{\\rm b}</span>. For a finite body with smooth polarization in its interior, the divergence theorem checks the sum of the volume and surface contributions.</p><span class=\"fl-display\">Q_{\\rm b}=-\\int_V\\nabla\\cdot\\mathbf P\\,dV+\\oint_{\\partial V}\\mathbf P\\cdot\\hat{\\mathbf n}\\,dA=0</span><p>This accounting uses the interior divergence and adds the terminating surface explicitly. If <span class=\"fl-inline\">\\mathbf P</span> is instead extended by zero outside and its jump is included in the divergence, the surface term is already counted.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -142,6 +142,12 @@ Feynman.add('2-10', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The divergence is <span class=\"fl-inline\">a</span>, so the volume density is <span class=\"fl-inline\">-a</span>. Its integral per unit area is <span class=\"fl-inline\">-ad</span>. The lower surface has zero polarization and the upper surface has outward normal <span class=\"fl-inline\">+\\hat{\\mathbf z}</span>, giving densities zero and <span class=\"fl-inline\">+ad</span> respectively. The volume and surface charges sum to zero.</p>"
+   },
+   {
+    "heading": "Self-check · A radial polarization with no free charge",
+    "kind": "check",
+    "body": "<p>Inside a sphere of radius <span class=\"fl-inline\">R</span>, a prescribed polarization is <span class=\"fl-inline\">\\mathbf P=\\gamma\\mathbf r</span>, with constant <span class=\"fl-inline\">\\gamma&gt;0</span>. It vanishes outside. Find the bound charges and the field in the absence of free charges and applied fields.</p>",
+    "answer": "<p>Each Cartesian derivative contributes <span class=\"fl-inline\">\\gamma</span>, so <span class=\"fl-inline\">\\rho_{\\rm b}=-3\\gamma</span> in the volume. The surface density is <span class=\"fl-inline\">\\gamma R</span>. Their integrals are <span class=\"fl-inline\">-4\\pi\\gamma R^3</span> and <span class=\"fl-inline\">+4\\pi\\gamma R^3</span>. A centered Gaussian sphere of radius <span class=\"fl-inline\">r&lt;R</span> encloses only the volume charge out to <span class=\"fl-inline\">r</span>.</p><span class=\"fl-display\">E_r(r)=\\begin{cases}-\\gamma r/\\epsilon_0,&amp;r&lt;R,\\\\0,&amp;r&gt;R.\\end{cases}</span><p>The jump is <span class=\"fl-inline\">\\gamma R/\\epsilon_0</span>, as the surface charge requires. Inside, <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P=0</span> even though <span class=\"fl-inline\">\\mathbf E</span> is nonzero.</p>"
    }
   ]
  },
@@ -215,7 +221,7 @@ Feynman.add('2-10', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>In an infinite homogeneous linear dielectric, Coulomb interactions are reduced by <i>κ</i>:</p><span class=\"fl-display\">E=\\frac{q}{4\\pi\\varepsilon r^2}</span><p>For an induced dipole with scalar polarizability <i>α</i>,</p><span class=\"fl-display\">U=-\\frac12\\alpha  E^2,\\quad \\mathbf F=\\frac12\\alpha \\nabla (E^2)</span><p>so a neutral polarizable particle is attracted toward stronger field under the stated quasistatic assumptions.</p><p>Force follows from how the appropriate total energy changes under a mechanical displacement. At fixed free charge, capacitor field energy is <i>Q<sup>2</sup>/(2C)</i>. At fixed voltage, the capacitor term <i>½CV<sup>2</sup></i> is not the whole ledger because the voltage source exchanges charge and energy; using the source-inclusive potential yields attraction toward larger capacitance in both cases.</p>",
+    "body": "<p>In an infinite homogeneous linear isotropic dielectric, the displacement due to a free point charge obeys <span class=\"fl-inline\">4\\pi r^2D_r=q</span>. Dividing by <span class=\"fl-inline\">\\varepsilon</span> gives the signed radial field, reduced from its vacuum value by <span class=\"fl-inline\">1/\\kappa</span>.</p><span class=\"fl-display\">E=\\frac{q}{4\\pi\\varepsilon r^2}</span><p>A small induced dipole with scalar polarizability <span class=\"fl-inline\">\\alpha&gt;0</span> has moment <span class=\"fl-inline\">p=\\alpha E</span> along the local applied field. Its effective potential energy changes by <span class=\"fl-inline\">dU=-p\\,dE</span>. Integrating from zero gives <span class=\"fl-inline\">U=-\\int_0^E\\alpha E'\\,dE'</span>. A slow displacement through a nonuniform field then gives <span class=\"fl-inline\">\\mathbf F=-\\nabla U</span>.</p><span class=\"fl-display\">U=-\\frac12\\alpha  E^2,\\quad \\mathbf F=\\frac12\\alpha \\nabla (E^2)</span><p>The dipole is drawn toward increasing field strength. Treating it as a permanent dipole of moment <span class=\"fl-inline\">\\alpha E</span> throughout the buildup would double the energy change.</p><p>For a movable dielectric in a capacitor, the energy to differentiate depends on what is held fixed. At constant charge use <span class=\"fl-inline\">Q^2/(2C)</span>. At constant voltage include the source, which supplies work <span class=\"fl-inline\">V\\,dQ</span>. For a change of capacitance at fixed <span class=\"fl-inline\">V</span>, the field energy rises by <span class=\"fl-inline\">\\tfrac12V^2\\,dC</span> while the source supplies <span class=\"fl-inline\">V^2\\,dC</span>.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -239,6 +245,17 @@ Feynman.add('2-10', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Convert the slope to <span class=\"fl-inline\">2.0\\times10^{-9}\\,\\mathrm{F/m}</span>. Then</p><span class=\"fl-display\">F_x=\\tfrac12(100)^2(2.0\\times10^{-9})=1.0\\times10^{-5}\\,\\mathrm N.</span><p>Reversing the polarity leaves <span class=\"fl-inline\">V^2</span> unchanged. The slab still moves toward greater capacitance, provided its response is linear and independent of field direction.</p>"
+   },
+   {
+    "heading": "Worked Example · Attraction on both sides of a field zero",
+    "kind": "example",
+    "body": "<p>In a vacuum quadrupole field <span class=\"fl-inline\">\\mathbf E=G(x\\hat{\\mathbf x}-y\\hat{\\mathbf y})</span>, a small neutral particle acquires an induced dipole with positive polarizability <span class=\"fl-inline\">\\alpha</span>. Find the force and test whether the field zero confines it transversely.</p><p><b>Solution.</b> Squaring the field removes the opposite signs of its two components. The energy and force are</p><span class=\"fl-display\">U=-\\tfrac12\\alpha G^2(x^2+y^2)</span><span class=\"fl-display\">\\mathbf F=\\alpha G^2(x\\hat{\\mathbf x}+y\\hat{\\mathbf y}).</span><p>The force vanishes on the axis but points away from it at every nearby point. At <span class=\"fl-inline\">y&gt;0</span> with <span class=\"fl-inline\">x=0</span> the applied field points down and the force points up. In that direction the induced moment and the spatial derivative of the field are both negative, so their product is positive.</p>"
+   },
+   {
+    "heading": "Self-check · Reverse the electrodes",
+    "kind": "check",
+    "body": "<p>At a given location off the axis, the field gradient parameter in this example changes from <span class=\"fl-inline\">G</span> to <span class=\"fl-inline\">-2G</span>. What happens to the particle’s dipole moment and force?</p>",
+    "answer": "<p>At a fixed position <span class=\"fl-inline\">\\mathbf E</span> reverses and doubles, so <span class=\"fl-inline\">\\mathbf p=\\alpha\\mathbf E</span> reverses and doubles as well. The force is proportional to <span class=\"fl-inline\">G^2</span> and therefore quadruples without reversing. This conclusion assumes the particle stays in the linear response regime.</p>"
    }
   ]
  },
