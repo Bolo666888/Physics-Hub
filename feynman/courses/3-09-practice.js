@@ -329,10 +329,10 @@ Feynman.add('3-09', 'practice', {
    "page": 9,
    "prompt": "<p>Both zero-field ammonia parity states have zero mean dipole. Why can an oscillating electric field still drive the inversion transition?</p>",
    "choices": [
-    "Because each parity state has diagonal dipole <i>+μ</i>.",
+    "The two mean dipoles cancel only when averaged over an equal mixture.",
     "The off-diagonal dipole matrix element between the parity states is nonzero.",
-    "Because a global phase supplies the missing energy.",
-    "Because the electric field removes Hermiticity."
+    "The field adds the same time-dependent energy to both states.",
+    "The interaction changes the level spacing without mixing the parity states."
    ],
    "section": "3"
   },
@@ -341,10 +341,10 @@ Feynman.add('3-09', 'practice', {
    "page": 9,
    "prompt": "<p>As the static field on an ammonia inversion doublet is reduced to zero, which energies remain for nonzero coupling <span class=\"fl-inline\">-A</span> with <span class=\"fl-inline\">A&gt;0</span>?</p>",
    "choices": [
-    "<i>E<sub>0</sub>±μE</i>.",
-    "<i>E<sub>0</sub>±2A</i>.",
+    "<span class=\"fl-inline\">E_0-A</span> and <span class=\"fl-inline\">E_0</span>",
+    "<span class=\"fl-inline\">E_0\\pm 2A</span>",
     "Two degenerate values <i>E<sub>0</sub></i>.",
-    "<i>E<sub>0</sub>± A</i>"
+    "<span class=\"fl-inline\">E_0\\pm A</span>"
    ],
    "section": "2"
   },
@@ -356,14 +356,14 @@ Feynman.add('3-09', 'practice', {
     "The two weak shifts exchange signs.",
     "It remains unchanged.",
     "Both shifts become linear in <i>E</i>.",
-    "The lower branch disappears."
+    "Both shifts vanish as the molecule realigns."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>The field is uniform but switched suddenly. Which effect can still occur?</p>",
+   "prompt": "<p>A spatially uniform bias is switched suddenly on a molecule initially in a zero-field parity eigenstate. In the electric dipole model, what can happen?</p>",
    "choices": [
     "A constant center-of-mass acceleration despite zero gradient.",
     "No internal effect because the field is uniform.",
@@ -389,17 +389,17 @@ Feynman.add('3-09', 'practice', {
    "page": 10,
    "prompt": "<p>A resonant field written as <span class=\"fl-inline\">2E_d\\cos\\omega t</span> is instead denoted <span class=\"fl-inline\">E_{\\rm peak}\\cos\\omega t</span>. What is the Rabi angular frequency <span class=\"fl-inline\">\\Omega</span> in the peak convention?</p>",
    "choices": [
-    "<i>Ω=2μE<sub>peak</sub>/</i>ℏ.",
-    "<i>Ω=μE<sub>peak</sub>/(2</i>ℏ<i>)</i>.",
-    "<i>Ω=2A/</i>ℏ.",
-    "<i>Ω=μE<sub>peak</sub>/</i>ℏ"
+    "<span class=\"fl-inline\">\\Omega=2\\mu E_{\\rm peak}/\\hbar</span>",
+    "<span class=\"fl-inline\">\\Omega=\\mu E_{\\rm peak}/(2\\hbar)</span>",
+    "<span class=\"fl-inline\">\\Omega=2A/\\hbar</span> independent of the peak field",
+    "<span class=\"fl-inline\">\\Omega=\\mu E_{\\rm peak}/\\hbar</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>The drive frequency is swept from below to above resonance. What happens to <i>Δ</i>?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">\\Delta=\\omega-\\omega_0</span>, the drive is swept continuously from <span class=\"fl-inline\">0.98\\omega_0</span> to <span class=\"fl-inline\">1.02\\omega_0</span> at fixed <span class=\"fl-inline\">\\omega_0</span>. How does the signed detuning change?</p>",
    "choices": [
     "It crosses from negative through zero to positive.",
     "It stays positive on both sides of resonance.",
@@ -414,9 +414,9 @@ Feynman.add('3-09', 'practice', {
    "prompt": "<p>Near resonance, the Rabi angular frequency <span class=\"fl-inline\">\\Omega</span> becomes comparable to the bare transition frequency <span class=\"fl-inline\">\\omega_0</span>. What concern arises?</p>",
    "choices": [
     "Counter-rotating effects and frequency shifts can no longer be neglected.",
-    "The counter-rotating terms become exactly zero.",
-    "The molecular inversion gap ceases to exist.",
-    "The drive can no longer transfer any amplitude."
+    "The counter-rotating term cancels more accurately because the Rabi period gets shorter.",
+    "The bare molecular splitting must fall to zero.",
+    "The resonant interaction can be treated to first order for arbitrarily long pulses."
    ],
    "section": "3"
   },

@@ -274,9 +274,9 @@ Feynman.add('3-09', 'answers', {
   "page": 12,
   "why": "<p>In the chapter convention the field interaction is <span class=\"fl-inline\">\\mu E(t)D</span>, where <span class=\"fl-inline\">D=\\operatorname{diag}(1,-1)</span> in the localized basis. Acting on the symmetric ket gives</p><span class=\"fl-display\">D|II\\rangle=|I\\rangle,\\quad\\langle I|D|II\\rangle=1.</span><p>A time-varying field can transfer amplitude between the two parity states through this matrix element.</p>",
   "other": {
-   "A": "<p>Parity-state diagonal dipoles vanish.</p>",
-   "C": "<p>Energy comes from the driven field, not a global phase.</p>",
-   "D": "<p>The interaction Hamiltonian remains Hermitian.</p>"
+   "A": "<p>Each parity eigenstate separately contains equal localized probabilities and has zero dipole expectation. No statistical averaging is required.</p>",
+   "C": "<p>A term proportional to the identity changes only the common phase, leaving energy populations fixed.</p>",
+   "D": "<p>A Hamiltonian diagonal at all times in the same basis can change a relative phase. Transferring population requires a coupling between the two levels.</p>"
   }
  },
  "MCQ-29": {
@@ -284,9 +284,9 @@ Feynman.add('3-09', 'answers', {
   "page": 13,
   "why": "<p>Substituting zero field into <span class=\"fl-inline\">E_\\pm=E_0\\pm\\sqrt{A^2+\\mu^2E^2}</span> leaves the two levels <span class=\"fl-inline\">E_0\\pm A</span> for <span class=\"fl-inline\">A&gt;0</span>. Removing the external bias leaves tunneling intact.</p>",
   "other": {
-   "A": "<p>The bias vanishes at zero field.</p>",
-   "B": "<p>The unperturbed eigenvalues differ by <i>2A</i>, not <i>4A</i>.</p>",
-   "C": "<p>Tunneling removes degeneracy.</p>"
+   "A": "<p>The trace of the Hamiltonian is <span class=\"fl-inline\">2E_0</span>. Lowering one level by <span class=\"fl-inline\">A</span> requires raising the other by the same amount.</p>",
+   "B": "<p>The quantity <span class=\"fl-inline\">2A</span> is the full gap between the branches. The shift from the midpoint is half the gap.</p>",
+   "C": "<p>Setting the field to zero cancels the localized energy bias. The coupling <span class=\"fl-inline\">-A</span> still splits the parity states.</p>"
   }
  },
  "MCQ-30": {
@@ -294,9 +294,9 @@ Feynman.add('3-09', 'answers', {
   "page": 13,
   "why": "<p>Replacing <span class=\"fl-inline\">E</span> by <span class=\"fl-inline\">-E</span> preserves <span class=\"fl-inline\">(\\mu E)^2</span>. Each branch therefore retains its quadratic energy shift. Reversal exchanges the favored localized side, even though both energies stay fixed.</p>",
   "other": {
-   "A": "<p>The quadratic branch shift is even.</p>",
-   "C": "<p>Weak parity-state shift has no linear term.</p>",
-   "D": "<p>Both branches persist.</p>"
+   "A": "<p>The term that changes sign is the bias of a localized configuration. The leading energy shift of either parity branch is proportional to <span class=\"fl-inline\">E^2</span>.</p>",
+   "C": "<p>The field reversal preserves the small ratio <span class=\"fl-inline\">|\\mu E|/A</span>. The weak-field expansion still starts at second order.</p>",
+   "D": "<p>Reversal swaps the weights of the orientations. The eigenvalues still depend on the same nonzero field magnitude.</p>"
   }
  },
  "MCQ-31": {
@@ -304,9 +304,9 @@ Feynman.add('3-09', 'answers', {
   "page": 14,
   "why": "<p>A sudden change leaves the ket continuous at the switch, but can change its components in the new energy basis. The phases of those components then evolve differently. A spatially uniform internal Hamiltonian has zero spatial derivative throughout the pulse.</p>",
   "other": {
-   "A": "<p>Force needs a gradient.</p>",
-   "B": "<p>A switched field can change internal amplitudes.</p>",
-   "D": "<p>Coherent dynamics is not an automatic projection.</p>"
+   "A": "<p>The force operator contains the spatial derivative of the Hamiltonian. A time-dependent but spatially uniform bias gives zero gradient.</p>",
+   "B": "<p>Uniformity removes a force, yet the bias changes the internal Hamiltonian and its eigenvectors.</p>",
+   "D": "<p>The sudden switch changes the Hamiltonian while leaving the state continuous at that instant. Coherent evolution can then change the localized populations.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('3-09', 'answers', {
   "page": 14,
   "why": "<p>At fixed local field magnitude <span class=\"fl-inline\">F_j=-(dU_j/d|E|)\\,\\partial_x|E|</span>. Reversing the spatial slope alone reverses the force on each branch while keeping its magnitude fixed.</p>",
   "other": {
-   "B": "<p>Force follows the signed spatial gradient.</p>",
-   "C": "<p>Both energy gradients reverse.</p>",
-   "D": "<p>Each branch still has a nonzero energy slope and the gradient has the same magnitude.</p>"
+   "B": "<p>The energy at the point is fixed. The force depends on its spatial slope, which changes sign when the field gradient reverses.</p>",
+   "C": "<p>Both energy derivatives with respect to field strength remain fixed. The same reversed spatial gradient multiplies each derivative.</p>",
+   "D": "<p>The magnitude of the field gradient remains nonzero, as do the assumed branch slopes. Only the sign of each product changes.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('3-09', 'answers', {
   "page": 14,
   "why": "<p>The physical field has peak amplitude <span class=\"fl-inline\">E_{\\rm peak}=2E_d</span>. Substitution in <span class=\"fl-inline\">\\Omega=2\\mu E_d/\\hbar</span> gives <span class=\"fl-inline\">\\Omega=\\mu E_{\\rm peak}/\\hbar</span>. Relabeling the same pulse cannot change its observed oscillation period.</p>",
   "other": {
-   "A": "<p>This double-counts the peak convention.</p>",
-   "B": "<p>This is too small by a factor of two.</p>",
-   "C": "<p>That is the bare transition frequency.</p>"
+   "A": "<p>The peak field already includes the factor of two from <span class=\"fl-inline\">2E_d</span>. Doubling it again predicts twice the observed oscillation rate.</p>",
+   "B": "<p>This equals the rotating matrix element divided by <span class=\"fl-inline\">\\hbar</span>. In the stated convention it is <span class=\"fl-inline\">\\Omega/2</span>.</p>",
+   "C": "<p>This is the bare transition frequency. It fixes the resonant carrier while the pulse amplitude determines the Rabi rate.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('3-09', 'answers', {
   "page": 15,
   "why": "<p>With <span class=\"fl-inline\">\\Delta=\\omega-\\omega_0</span>, the three drive frequencies <span class=\"fl-inline\">\\omega_0-\\delta</span>, <span class=\"fl-inline\">\\omega_0</span> and <span class=\"fl-inline\">\\omega_0+\\delta</span> give detunings <span class=\"fl-inline\">-\\delta</span>, <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">+\\delta</span> for <span class=\"fl-inline\">\\delta&gt;0</span>. The sign keeps track of the side of resonance.</p>",
   "other": {
-   "B": "<p>The definition changes sign at resonance.</p>",
-   "C": "<p>That ordering would follow for the opposite convention <span class=\"fl-inline\">\\omega_0-\\omega</span>.</p>",
-   "D": "<p>Only one point has zero detuning.</p>"
+   "B": "<p>Taking an absolute value gives the distance from resonance. The signed difference is negative for the starting frequency.</p>",
+   "C": "<p>That sign sequence would describe the alternative convention <span class=\"fl-inline\">\\omega_0-\\omega</span>, which has the opposite sign.</p>",
+   "D": "<p>Zero detuning requires the drive to match the fixed transition. This occurs at the crossing only.</p>"
   }
  },
  "MCQ-35": {
@@ -344,9 +344,9 @@ Feynman.add('3-09', 'answers', {
   "page": 15,
   "why": "<p>The rotating-wave approximation needs the envelope to evolve slowly compared with the sum-frequency oscillation. If <span class=\"fl-inline\">\\Omega</span> becomes comparable to <span class=\"fl-inline\">\\omega_0</span>, the rapidly rotating component can appreciably change the dynamics and shift the apparent resonance.</p>",
   "other": {
-   "B": "<p>They become more important, not zero.</p>",
-   "C": "<p>The molecular gap remains.</p>",
-   "D": "<p>Strong drive still couples states.</p>"
+   "B": "<p>Averaging works best when many sum-frequency cycles fit inside one Rabi period. Raising <span class=\"fl-inline\">\\Omega</span> reduces the available number.</p>",
+   "C": "<p>Raising the microwave amplitude changes the drive strength. The parameter <span class=\"fl-inline\">2A</span> of the field-free Hamiltonian remains finite.</p>",
+   "D": "<p>The response can be appreciable within one drive cycle. The small transfer required by a first-order expansion then fails.</p>"
   }
  },
  "MCQ-36": {
