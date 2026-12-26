@@ -162,42 +162,82 @@ Feynman.add('2-06', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 12,
-  "why": "<p>On the axis the projection term is <span class=\"fl-inline\">3\\mathbf p</span> on either side, and subtracting <span class=\"fl-inline\">\\mathbf p</span> leaves <span class=\"fl-inline\">2\\mathbf p</span>. On the equator the projection vanishes, leaving <span class=\"fl-inline\">-\\mathbf p</span>. The common factor <span class=\"fl-inline\">k/r^3</span> cancels from the ratio of magnitudes.</p>"
+  "why": "<p>On the axis the projection term is <span class=\"fl-inline\">3\\mathbf p</span> on either side, and subtracting <span class=\"fl-inline\">\\mathbf p</span> leaves <span class=\"fl-inline\">2\\mathbf p</span>. On the equator the projection vanishes, leaving <span class=\"fl-inline\">-\\mathbf p</span>. The common factor <span class=\"fl-inline\">k/r^3</span> cancels from the ratio of magnitudes.</p>",
+  "other": {
+   "A": "<p>This reverses the ratio. On the axis the two terms in <span class=\"fl-inline\">3(\\mathbf p\\cdot\\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p</span> leave <span class=\"fl-inline\">2\\mathbf p</span>.</p>",
+   "B": "<p>Equal radii cancel the common radial factor in the ratio. The angular factors remain different.</p>",
+   "D": "<p>On either half-axis the projection term has magnitude <span class=\"fl-inline\">3p</span>, so subtracting a vector of magnitude <span class=\"fl-inline\">p</span> cannot give zero.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 13,
-  "why": "<p>On the axis the magnitude is <span class=\"fl-inline\">2kp/r^3</span>. On the equator it is <span class=\"fl-inline\">kp/r^3</span>. To match the same reading on the axis, the factor of two must be compensated by a larger cube of distance. Solve <span class=\"fl-inline\">2/r_a^3=1/r_e^3</span>.</p>"
+  "why": "<p>On the axis the magnitude is <span class=\"fl-inline\">2kp/r^3</span>. On the equator it is <span class=\"fl-inline\">kp/r^3</span>. To match the same reading on the axis, the factor of two must be compensated by a larger cube of distance. Solve <span class=\"fl-inline\">2/r_a^3=1/r_e^3</span>.</p>",
+  "other": {
+   "B": "<p>The axial field is stronger at a given radius. Moving closer on the axis would increase the mismatch.</p>",
+   "C": "<p>At twice the radius the axial field is reduced by eight. This gives only a quarter of the equatorial magnitude at <span class=\"fl-inline\">r_e</span>.</p>",
+   "D": "<p>This quotient would give <span class=\"fl-inline\">r_e/r_a</span>. The axial point must be farther from the origin.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 13,
-  "why": "<p>The dot product <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}=p\\cos\\theta</span> is a signed scalar. It selects the part of the dipole moment along the observation direction. To obtain the vector projection, multiply this scalar by <span class=\"fl-inline\">\\hat{\\mathbf r}</span>. A cross product would give a perpendicular vector.</p>"
+  "why": "<p>The dot product <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}=p\\cos\\theta</span> is a signed scalar. It selects the part of the dipole moment along the observation direction. To obtain the vector projection, multiply this scalar by <span class=\"fl-inline\">\\hat{\\mathbf r}</span>. A cross product would give a perpendicular vector.</p>",
+  "other": {
+   "A": "<p>A perpendicular vector can be constructed with a cross product. The dot here gives a single signed number.</p>",
+   "B": "<p>The hat indicates a unit vector. The dot pairs corresponding components of that vector and the dipole moment.</p>",
+   "C": "<p>The charge distribution is fixed. Only the orientation of the observation direction enters the projection.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The projection is <span class=\"fl-inline\">p\\cos120^\\circ=-p/2</span>. It is negative because the angle is obtuse. This sign also makes the potential relative to infinity negative at that point. The cross product magnitude <span class=\"fl-inline\">p\\sin120^\\circ</span> answers a different question.</p>"
+  "why": "<p>The projection is <span class=\"fl-inline\">p\\cos120^\\circ=-p/2</span>. It is negative because the angle is obtuse. This sign also makes the potential relative to infinity negative at that point. The cross product magnitude <span class=\"fl-inline\">p\\sin120^\\circ</span> answers a different question.</p>",
+  "other": {
+   "A": "<p>A positive half would correspond to an angle of <span class=\"fl-inline\">60^\\circ</span>. The specified direction has a negative projection.</p>",
+   "C": "<p>This uses <span class=\"fl-inline\">\\sin120^\\circ</span>, which gives the magnitude of the transverse component as a fraction of <span class=\"fl-inline\">p</span>.</p>",
+   "D": "<p>The projection reaches <span class=\"fl-inline\">-p</span> only for antiparallel vectors at <span class=\"fl-inline\">180^\\circ</span>.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Put <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">\\mathbf d/2</span> and <span class=\"fl-inline\">-q</span> at <span class=\"fl-inline\">-\\mathbf d/2</span>. Their potential is the difference of two shifted functions multiplied by <span class=\"fl-inline\">q</span>. To first order in <span class=\"fl-inline\">\\mathbf d</span>, the shifts contribute with the same sign.</p><span class=\"fl-display\">\\phi\\simeq-q\\,\\mathbf d\\cdot\\nabla G=-\\mathbf p\\cdot\\nabla G.</span><p>Here <span class=\"fl-inline\">\\nabla</span> differentiates with respect to the observation position. A source-coordinate derivative has the opposite sign.</p>"
+  "why": "<p>Put <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">\\mathbf d/2</span> and <span class=\"fl-inline\">-q</span> at <span class=\"fl-inline\">-\\mathbf d/2</span>. Their potential is the difference of two shifted functions multiplied by <span class=\"fl-inline\">q</span>. To first order in <span class=\"fl-inline\">\\mathbf d</span>, the shifts contribute with the same sign.</p><span class=\"fl-display\">\\phi\\simeq-q\\,\\mathbf d\\cdot\\nabla G=-\\mathbf p\\cdot\\nabla G.</span><p>Here <span class=\"fl-inline\">\\nabla</span> differentiates with respect to the observation position. A source-coordinate derivative has the opposite sign.</p>",
+  "other": {
+   "A": "<p>The cross product gives a vector perpendicular to the gradient. The electrostatic potential must be a scalar.</p>",
+   "B": "<p>This loses the orientation of the dipole and would make its potential smaller as the moment grows.</p>",
+   "D": "<p>Differentiating the constant moment gives zero. The spatial dependence is carried by <span class=\"fl-inline\">G</span>.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Since <span class=\"fl-inline\">\\nabla(1/r)=-\\mathbf r/r^3</span>, taking <span class=\"fl-inline\">-p\\partial_z(k/r)</span> gives <span class=\"fl-inline\">kpz/r^3</span>. This is a scalar and is positive on the positive axis. A cross product would yield a vector and vanish on that axis.</p>"
+  "why": "<p>Since <span class=\"fl-inline\">\\nabla(1/r)=-\\mathbf r/r^3</span>, taking <span class=\"fl-inline\">-p\\partial_z(k/r)</span> gives <span class=\"fl-inline\">kpz/r^3</span>. This is a scalar and is positive on the positive axis. A cross product would yield a vector and vanish on that axis.</p>",
+  "other": {
+   "A": "<p>The derivative of <span class=\"fl-inline\">1/r</span> already contributes a minus sign, which cancels the one in the dipole operator.</p>",
+   "C": "<p>This expression stays the same under <span class=\"fl-inline\">z\\mapsto-z</span>. The potential must reverse sign when the two poles are interchanged.</p>",
+   "D": "<p>At fixed angle <span class=\"fl-inline\">z</span> grows with <span class=\"fl-inline\">r</span>, so this expression would decay as <span class=\"fl-inline\">1/r</span>, like a monopole potential.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Far outside a localized distribution each source contributes <span class=\"fl-inline\">kq_i/r</span> at leading order because all distances are approximately <span class=\"fl-inline\">r</span>. The coefficient of <span class=\"fl-inline\">1/r</span> is therefore <span class=\"fl-inline\">k\\sum_iq_i=kQ</span>. A dipole correction falls as <span class=\"fl-inline\">1/r^2</span>, so even a small nonzero total charge dominates sufficiently far away.</p>"
+  "why": "<p>Far outside a localized distribution each source contributes <span class=\"fl-inline\">kq_i/r</span> at leading order because all distances are approximately <span class=\"fl-inline\">r</span>. The coefficient of <span class=\"fl-inline\">1/r</span> is therefore <span class=\"fl-inline\">k\\sum_iq_i=kQ</span>. A dipole correction falls as <span class=\"fl-inline\">1/r^2</span>, so even a small nonzero total charge dominates sufficiently far away.</p>",
+  "other": {
+   "A": "<p>The dipole term decays as <span class=\"fl-inline\">1/r^2</span>. Even a small net charge eventually dominates at large enough distance.</p>",
+   "C": "<p>A quadrupole potential scales as <span class=\"fl-inline\">1/r^3</span>. Its ratio to a nonzero monopole contribution falls as <span class=\"fl-inline\">1/r^2</span>.</p>",
+   "D": "<p>A sphere enclosing the distribution has flux <span class=\"fl-inline\">Q/\\epsilon_0</span> however large its radius. The field cannot vanish everywhere outside.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "C",
   "page": 16,
-  "why": "<p>With <span class=\"fl-inline\">Q\\ne0</span> the potential begins with <span class=\"fl-inline\">kQ/r</span> and the dipole term adds <span class=\"fl-inline\">k(\\mathbf p\\cdot\\hat{\\mathbf r})/r^2</span>. Multiplying by <span class=\"fl-inline\">r</span> leaves a constant plus a correction that falls to zero. The chosen reference at infinity removes an arbitrary constant potential.</p>"
+  "why": "<p>With <span class=\"fl-inline\">Q\\ne0</span> the potential begins with <span class=\"fl-inline\">kQ/r</span> and the dipole term adds <span class=\"fl-inline\">k(\\mathbf p\\cdot\\hat{\\mathbf r})/r^2</span>. Multiplying by <span class=\"fl-inline\">r</span> leaves a constant plus a correction that falls to zero. The chosen reference at infinity removes an arbitrary constant potential.</p>",
+  "other": {
+   "A": "<p>The potential approaches zero, but multiplication by <span class=\"fl-inline\">r</span> cancels the leading inverse distance.</p>",
+   "B": "<p>After multiplication by <span class=\"fl-inline\">r</span> the dipole term still contains one inverse power of distance. Its limit is zero.</p>",
+   "D": "<p>Shifting the origin can change the dipole moment of a charged source, but the leading coefficient depends only on total charge.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "C",
