@@ -422,7 +422,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Write the single-slit bin probabilities as <span class=\"fl-inline\">p_1,p_2&gt;0</span>. Any mixture <span class=\"fl-inline\">wp_1+(1-w)p_2</span> with <span class=\"fl-inline\">0\\le w\\le1</span> is at least <span class=\"fl-inline\">\\min(p_1,p_2)&gt;0</span>. A coherent sum of amplitudes, by contrast, can be zero. The observation therefore excludes the unchanged-mixture prediction.</p>",
+  "why": "<p>Write the single-slit bin probabilities as <span class=\"fl-inline\">p_1,p_2&gt;0</span>. Any mixture <span class=\"fl-inline\">wp_1+(1-w)p_2</span> with <span class=\"fl-inline\">0\\le w\\le1</span> is at least <span class=\"fl-inline\">\\min(p_1,p_2)&gt;0</span>. A coherent sum can vanish when the two complex amplitudes are equal and opposite. The dark bin therefore excludes the unchanged-mixture prediction.</p>",
   "other": {
    "A": "<p>The comparison tests a specific prediction with fixed conditional distributions. It does not cover models that change the dynamics when the apparatus changes.</p>",
    "C": "<p>Both are measured positive. A negative interference term can cancel their sum while every observed probability remains nonnegative.</p>",
@@ -435,7 +435,7 @@ Feynman.add('1-37', 'answers', {
   "why": "<p>Selecting the marker result defines a conditional distribution.</p><span class=\"fl-display\">P(x\\mid m)=\\frac{P(x,m)}{P(m)}.</span><p>Different selected groups may show complementary fringes that cancel in the pooled counts. Weighting each conditional distribution by its group fraction restores <span class=\"fl-inline\">P(x)</span>.</p>",
   "other": {
    "B": "<p>The selection filters the sample being analyzed. Sorting the saved records leaves the original histogram unchanged.</p>",
-   "C": "<p>Postselection changes how many trials enter the subset, without changing the particles that reached the screen.</p>",
+   "C": "<p>A filter on recorded data changes the conditional distribution being examined. The earlier interaction that set the marker overlap is already complete.</p>",
    "D": "<p>Conditional probabilities must be normalized within the selected sample. The relevant denominator becomes the number of trials with that marker outcome.</p>"
   }
  },
@@ -452,11 +452,11 @@ Feynman.add('1-37', 'answers', {
  "MCQ-46": {
   "answer": "D",
   "page": 19,
-  "why": "<p>For standard deviations of position and the corresponding momentum component,</p><span class=\"fl-display\">\\Delta x\\Delta p_x\\ge\\hbar/2.</span><p>It is Heisenberg's position-momentum bound.</p>",
+  "why": "<p>For position and momentum along a common axis, the product of the two standard deviations has a lower bound with units of action.</p><span class=\"fl-display\">\\Delta x\\Delta p_x\\ge\\hbar/2.</span><p>The same preparation can yield a very sharp position distribution and a broad momentum distribution. A minimum-uncertainty Gaussian attains equality. States with additional phase variations can have larger products.</p>",
   "other": {
-   "A": "<p>Adding quantities with different units is meaningless.</p>",
-   "B": "<p>The ratio has inappropriate dimensions.</p>",
-   "C": "<p>Simultaneously zero spreads are forbidden.</p>"
+   "A": "<p>Planck's constant is <span class=\"fl-inline\">h=2\\pi\\hbar</span>. The proposed bound is too large by <span class=\"fl-inline\">2\\pi</span> and excludes a minimum-uncertainty Gaussian.</p>",
+   "B": "<p>Dividing a length by momentum gives time per mass. The bound has units of action, which come from multiplying position and momentum.</p>",
+   "C": "<p>A normalized Gaussian can attain <span class=\"fl-inline\">\\hbar/2</span>. It would violate this proposed bound, which is twice as large.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('1-37', 'answers', {
   "page": 19,
   "why": "<p>The uncertainty relation implies <span class=\"fl-inline\">\\Delta p_x\\ge\\hbar/(2\\Delta x)</span>. Halving the position spread doubles the <b>minimum</b> momentum spread. A minimum-uncertainty Gaussian attains this bound, so squeezing it in position broadens its momentum distribution. For arbitrary states the bound alone does not compare their actual momentum widths.</p>",
   "other": {
-   "B": "<p>Planck's constant is not adjustable.</p>",
-   "C": "<p>A single wave number would describe a delocalized plane wave. Localizing the packet requires a superposition over a range of wave numbers.</p>",
-   "D": "<p>A trajectory does not remove the quantum width relation.</p>"
+   "B": "<p>Halving both widths would make their product one quarter of the minimum. The widths vary inversely within this family.</p>",
+   "C": "<p>Keeping <span class=\"fl-inline\">\\Delta p_x</span> fixed would lower the product below <span class=\"fl-inline\">\\hbar/2</span> after the change.</p>",
+   "D": "<p>The constraint involves the spread about the mean. A packet centered at zero momentum can broaden while staying centered at zero.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('1-37', 'answers', {
   "page": 19,
   "why": "<p>Use the state’s position standard deviation in the lower bound <span class=\"fl-inline\">\\hbar/(2\\Delta x)</span>. Dividing action by length leaves momentum units.</p><span class=\"fl-display\">\\Delta p_x\\ge\\frac{1.055\\times10^{-34}}{2(1.0\\times10^{-9})}=5.28\\times10^{-26}\\,\\mathrm{kg\\,m/s}.</span><p>The closest choice is <span class=\"fl-inline\">5.3\\times10^{-26}\\,\\mathrm{kg\\,m/s}</span>. This value is attainable for a minimum-uncertainty state.</p>",
   "other": {
-   "A": "<p>It divides by the position incorrectly by another <i>10<sup>18</sup></i>.</p>",
-   "C": "<p>It repeats the scale of ℏ without dividing by length.</p>",
-   "D": "<p>It has the wrong exponent and dimensional reasoning.</p>"
+   "A": "<p>This numerical scale comes from multiplying <span class=\"fl-inline\">\\hbar/2</span> by <span class=\"fl-inline\">10^{-9}</span>. To obtain momentum, divide the action by the position spread.</p>",
+   "C": "<p>This is close to <span class=\"fl-inline\">\\hbar/\\Delta x</span>. The lower bound contains a factor of one half, so a narrower momentum spread is possible.</p>",
+   "D": "<p>Using <span class=\"fl-inline\">h</span> in place of <span class=\"fl-inline\">\\hbar</span> makes the result too large by <span class=\"fl-inline\">2\\pi</span>. The relation in terms of <span class=\"fl-inline\">h</span> is <span class=\"fl-inline\">\\Delta p_x\\ge h/(4\\pi\\Delta x)</span>.</p>"
   }
  },
  "MCQ-49": {
@@ -484,19 +484,19 @@ Feynman.add('1-37', 'answers', {
   "page": 19,
   "why": "<p>Let <span class=\"fl-inline\">q</span> be the separation of the possible plate recoil momenta. Distinguishing them well requires <span class=\"fl-inline\">\\Delta P\\ll |q|</span>. The uncertainty relation then forces <span class=\"fl-inline\">\\Delta X\\ge\\hbar/(2\\Delta P)</span>. For a Gaussian plate state the phase spread <span class=\"fl-inline\">|q|\\Delta X/\\hbar</span> is large, so averaging over the unobserved plate coordinate suppresses the fringe modulation.</p>",
   "other": {
-   "A": "<p>Narrow momentum and exact position would violate the uncertainty bound.</p>",
-   "B": "<p>The proposal relies on momentum conservation.</p>",
-   "D": "<p>Electron wavelength is set by its momentum, not made infinite by plate uncertainty.</p>"
+   "A": "<p>The uncertainty relation imposes a larger minimum position spread as the momentum spread decreases. Precise momentum preparation does not pin down the slit locations.</p>",
+   "B": "<p>The two recoil distributions are displaced by much more than their width. They can therefore provide a distinguishable record of the route.</p>",
+   "D": "<p>The impulses differ by <span class=\"fl-inline\">q</span>. A displacement <span class=\"fl-inline\">X</span> of the plate gives a relative phase <span class=\"fl-inline\">qX/\\hbar</span> up to sign, so the phase is path dependent.</p>"
   }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Macroscopic momentum makes <i>h/p</i> extraordinarily small. Finite detectors average over fine fringes, while thermal and environmental interactions rapidly carry path information.</p><p>It combines scale, resolution, and decoherence into the observed classical limit.</p>",
+  "why": "<p>At fixed geometry the fringe separation scales as <span class=\"fl-inline\">hL/(pd)</span>, so an ordinary macroscopic momentum gives extremely fine structure. Each detector bin can then average over many oscillations. Scattering from the surroundings can also leave distinguishable records of the path, reducing coherence even before detector averaging.</p>",
   "other": {
-   "A": "<p>Quantum theory applies universally; classical mechanics is an effective limit.</p>",
-   "B": "<p>Every finite-momentum object has a de Broglie wavelength.</p>",
-   "C": "<p>Optical brightness of a click is irrelevant to matter-wave coherence.</p>"
+   "A": "<p>The wavelength decreases continuously as momentum grows. For every finite positive momentum, <span class=\"fl-inline\">h/p</span> is still positive.</p>",
+   "B": "<p>Near the axis the screen spacing scales as <span class=\"fl-inline\">\\lambda L/d</span>. A shorter wavelength produces more closely spaced bands.</p>",
+   "C": "<p>Scattered photons and collisions can leave different states of the surroundings for different trajectories. These correlations can make the interference term negligible.</p>"
   }
  },
  "FRQ-01": {

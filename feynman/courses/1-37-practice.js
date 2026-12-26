@@ -523,7 +523,7 @@ Feynman.add('1-37', 'practice', {
    "choices": [
     "The normalized distribution of screen positions in the selected subset.",
     "The original unsorted counts recorded at the screen.",
-    "The number of electrons that had reached the screen before sorting.",
+    "The physical overlap of the marker states during the experiment.",
     "The rule that the selected probabilities sum to one."
    ],
    "section": "7"
@@ -543,60 +543,60 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>The position-momentum uncertainty relation is</p>",
+   "prompt": "<p>For states with finite standard deviations, which inequality gives the sharp universal lower bound for position <span class=\"fl-inline\">x</span> and its conjugate momentum <span class=\"fl-inline\">p_x</span>?</p>",
    "choices": [
-    "<i>Δ x+Δ p<sub>x</sub>≥</i>ℏ",
-    "<i>Δ x/Δ p<sub>x</sub>≥</i>ℏ<i>/2</i>",
-    "<i>Δ xΔ p<sub>x</sub>=0</i>",
-    "<i>Δ xΔ p<sub>x</sub>≥</i>ℏ<i>/2</i>"
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge h/2</span>",
+    "<span class=\"fl-inline\">\\Delta x/\\Delta p_x\\ge\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar</span>",
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span>"
    ],
    "section": "8"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>For a family of minimum-uncertainty Gaussian packets with <span class=\"fl-inline\">\\Delta x\\,\\Delta p_x=\\hbar/2</span>, reducing the position spread requires</p>",
+   "prompt": "<p>In a family of Gaussian packets satisfying <span class=\"fl-inline\">\\Delta x\\,\\Delta p_x=\\hbar/2</span>, what happens if the position standard deviation is halved?</p>",
    "choices": [
-    "a broader momentum distribution along the same axis.",
-    "a smaller value of Planck's constant.",
-    "a single wave-number component.",
-    "a definite classical trajectory."
+    "The momentum standard deviation doubles.",
+    "The momentum standard deviation falls by half.",
+    "The momentum standard deviation remains fixed.",
+    "The mean momentum must double."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>If <i>Δ x=1.0×10<sup>−9</sup> m</i>, the minimum <i>Δ p<sub>x</sub></i> is closest to</p>",
+   "prompt": "<p>A particle has position standard deviation <span class=\"fl-inline\">\\Delta x=1.0\\times10^{-9}\\,\\mathrm m</span>. Which momentum standard deviation is closest to the minimum allowed along the same axis?</p>",
    "choices": [
-    "<i>5.3×10<sup>−44</sup> kg m s<sup>−1</sup></i>",
-    "<i>5.3×10<sup>−26</sup> kg m s<sup>−1</sup></i>",
-    "<i>1.1×10<sup>−34</sup> kg m s<sup>−1</sup></i>",
-    "<i>2.1×10<sup>−43</sup> kg m s<sup>−1</sup></i>"
+    "<span class=\"fl-inline\">5.3\\times10^{-44}\\,\\mathrm{kg\\,m/s}</span>",
+    "<span class=\"fl-inline\">5.3\\times10^{-26}\\,\\mathrm{kg\\,m/s}</span>",
+    "<span class=\"fl-inline\">1.1\\times10^{-25}\\,\\mathrm{kg\\,m/s}</span>",
+    "<span class=\"fl-inline\">3.3\\times10^{-25}\\,\\mathrm{kg\\,m/s}</span>"
    ],
    "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>In the movable-slit recoil thought experiment, precise plate momentum needed for path discrimination implies</p>",
+   "prompt": "<p>Two routes give a freely suspended slit plate momentum kicks separated by <span class=\"fl-inline\">|q|</span>. For a Gaussian plate state with initial <span class=\"fl-inline\">\\Delta P\\ll |q|</span>, how does this affect interference when plate readings are ignored?</p>",
    "choices": [
-    "exact plate position as well.",
-    "no momentum conservation.",
-    "a broad plate-position uncertainty that washes out fringe phase.",
-    "infinite electron wavelength."
+    "A narrow momentum spread fixes the plate position sharply enough to stabilize the fringes.",
+    "The recoil distributions then overlap almost completely.",
+    "The plate position spread gives a large relative phase spread, suppressing the fringes.",
+    "Each path acquires the same extra phase, preserving full visibility."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>Why do ordinary bullets not show resolvable interference?</p>",
+   "prompt": "<p>A macroscopic projectile obeys <span class=\"fl-inline\">\\lambda=h/p</span>. Why are two-slit fringes ordinarily unobservable for such an object?</p>",
    "choices": [
-    "Quantum mechanics stops applying to matter above atomic size.",
-    "Bullets have no de Broglie wavelength.",
-    "Their detector clicks are too bright.",
-    "Their wavelengths are tiny, fringes are extremely fine, and environmental decoherence and coarse resolution suppress observation."
+    "A finite momentum above a threshold makes the wavelength exactly zero.",
+    "A smaller wavelength increases the spacing at fixed slit geometry.",
+    "All environmental interactions give the two routes an identical phase.",
+    "The predicted fringes are extremely fine, and environmental records can also suppress coherence."
    ],
    "section": "8"
   },
