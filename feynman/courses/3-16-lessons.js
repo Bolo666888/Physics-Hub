@@ -274,6 +274,17 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The two traveling contributions now carry equal and opposite currents. The net is zero. At a constructive maximum the density rises from <span class=\"fl-inline\">|3A/2|^2</span> to <span class=\"fl-inline\">|2A|^2=4|A|^2</span>. A large local density alone does not indicate a large flow.</p>"
+   },
+   {
+    "heading": "Worked Example · A phase that position counts cannot see",
+    "kind": "example",
+    "body": "<p>Two distinguishable particles each have two orthonormal, well-separated position packets <span class=\"fl-inline\">L,R</span>. The rows of a joint amplitude matrix label particle 1 and the columns label particle 2. Compare the two normalized pure states</p><span class=\"fl-display\">A=\\frac12\\begin{pmatrix}1&amp;1\\\\1&amp;1\\end{pmatrix},\\qquad B=\\frac12\\begin{pmatrix}1&amp;1\\\\1&amp;-1\\end{pmatrix}.</span><p>Can either state be written as a product of one-particle amplitudes? What do position measurements of the two particles reveal?</p><p><b>Solution.</b> Every entry of either matrix has squared magnitude <span class=\"fl-inline\">1/4</span>. Each particle therefore has left and right probabilities <span class=\"fl-inline\">1/2</span>, and even the joint position probabilities coincide.</p><p>For a product state the entries have the form <span class=\"fl-inline\">a_{ij}=u_i v_j</span>. Both rows would then be multiples of the same row vector. Test this by taking the determinant.</p><span class=\"fl-display\">\\det A=0,\\qquad \\det B=-\\tfrac12</span><p>State A is a product of two copies of <span class=\"fl-inline\">(|L\\rangle+|R\\rangle)/\\sqrt2</span>. The two rows of B are independent, so its joint amplitude cannot factor. A phase change of one entry has created entanglement without changing these position probabilities.</p>"
+   },
+   {
+    "heading": "Self-check · Recombine the first particle’s two packets",
+    "kind": "check",
+    "body": "<p>A coherent analyzer on particle 1 now tests for <span class=\"fl-inline\">|+\\rangle=(|L\\rangle+|R\\rangle)/\\sqrt2</span>. Particle 2 is left unmeasured. Calculate <span class=\"fl-inline\">P_1(+)</span> for each state by using the amplitude matrix. For B, where would particle 2 be found conditional on the positive result?</p>",
+    "answer": "<p>Add the two rows and divide by <span class=\"fl-inline\">\\sqrt2</span>. The resulting vector contains the joint amplitudes for the positive result and either of the two orthogonal positions of particle 2.</p><span class=\"fl-display\">\\langle +|A\\rangle=\\frac{1}{\\sqrt2}(1,1),\\qquad \\langle +|B\\rangle=\\frac{1}{\\sqrt2}(1,0)</span><p>Summing squared magnitudes across the columns gives <span class=\"fl-inline\">P_1(+)=1</span> for A and <span class=\"fl-inline\">1/2</span> for B. In B the positive result occurs only with particle 2 on the left. A basis change on the first particle reveals information absent from the original position counts.</p>"
    }
   ]
  },
