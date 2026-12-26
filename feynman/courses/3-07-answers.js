@@ -354,9 +354,9 @@ Feynman.add('3-07', 'answers', {
   "page": 16,
   "why": "<p>A potential offset affecting just one branch for duration <span class=\"fl-inline\">T</span> supplies a phase difference</p><span class=\"fl-display\">\\Delta\\phi=-V_0T/\\hbar.</span><p>The branch magnitude is unchanged. Recombination compares this shifted phase with the untouched reference. For <span class=\"fl-inline\">V_0T=\\pi\\hbar</span>, equal contributions that once reinforced can cancel.</p>",
   "other": {
-   "A": "<p>A path-limited constant phase is relative and observable.</p>",
-   "C": "<p>Force needs spatial gradient.</p>",
-   "D": "<p>A unitary phase shifter preserves norm.</p>"
+   "A": "<p>The two extra phases are equal, so subtracting them gives zero additional phase at recombination.</p>",
+   "C": "<p>A shared time-dependent phase cancels too. It is the difference between the two time integrals that matters.</p>",
+   "D": "<p>The extra factor is <span class=\"fl-inline\">e^{-2\\pi i}=1</span>. A full phase turn returns the pattern to its original position modulo a fringe period.</p>"
   }
  },
  "MCQ-37": {
@@ -364,9 +364,9 @@ Feynman.add('3-07', 'answers', {
   "page": 16,
   "why": "<p>At fixed total energy in an allowed region,</p><span class=\"fl-display\">|p|=\\sqrt{2M(E-V)}.</span><p>Reducing <span class=\"fl-inline\">V</span> raises <span class=\"fl-inline\">E-V</span> and thus increases the momentum magnitude. For instance, doubling this kinetic energy increases <span class=\"fl-inline\">|p|</span> by a factor of <span class=\"fl-inline\">\\sqrt2</span>.</p>",
   "other": {
-   "A": "<p>Lower potential leaves more kinetic energy.</p>",
-   "B": "<p>Energy conservation requires momentum adjustment.</p>",
-   "D": "<p>Imaginary momentum occurs only when <i>E&lt;V</i>.</p>"
+   "A": "<p>This gives the change in wavelength. Momentum increases when the potential energy falls at fixed total energy.</p>",
+   "B": "<p>Energy conservation fixes the sum of kinetic and potential energies. The change of potential requires the kinetic term <span class=\"fl-inline\">p^2/(2M)</span> to change.</p>",
+   "D": "<p>Doubling momentum would quadruple the kinetic energy. The step in this experiment supplies only a factor of two.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('3-07', 'answers', {
   "page": 16,
   "why": "<p>For the positive imaginary branch <span class=\"fl-inline\">k=i\\kappa</span>, the plane-wave factor becomes</p><span class=\"fl-display\">e^{ikx}=e^{i(i\\kappa)x}=e^{-\\kappa x}.</span><p>The other root gives <span class=\"fl-inline\">e^{\\kappa x}</span>. A semi-infinite barrier extending to the right excludes the growing branch. A finite barrier generally needs both terms to match its two edges.</p>",
   "other": {
-   "A": "<p>Negative kinetic term gives evanescence, not faster oscillation.</p>",
-   "B": "<p>The stationary equation imposes spatial variation.</p>",
-   "C": "<p>Boundary conditions do not create a delta solution.</p>"
+   "A": "<p>A real wave number would give oscillations with unit magnitude. Here the exponent contains two factors of <span class=\"fl-inline\">i</span>.</p>",
+   "B": "<p>This growing term comes from the other root, <span class=\"fl-inline\">k=-i\\kappa</span>. Both roots can occur in a finite barrier.</p>",
+   "C": "<p>This factor describes the squared magnitude of the decaying wave. The amplitude has half that exponent.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('3-07', 'answers', {
   "page": 17,
   "why": "<p>The distance for the decaying amplitude to fall by a factor of <span class=\"fl-inline\">e</span> is</p><span class=\"fl-display\">\\ell=\\frac1\\kappa=\\frac{\\hbar}{\\sqrt{2M(V-E)}}.</span><p>At fixed mass, quadrupling the energy shortfall halves this length. The probability density falls by <span class=\"fl-inline\">e</span> in the shorter distance <span class=\"fl-inline\">1/(2\\kappa)</span>.</p>",
   "other": {
-   "A": "<p>The decay coefficient increases with the square root of the energy gap. Its reciprocal therefore shrinks.</p>",
-   "C": "<p>It depends on <i>V-E</i>.</p>",
-   "D": "<p>A physical decay length is positive.</p>"
+   "A": "<p>The decay constant grows by two, so less distance is needed for the same fractional decrease.</p>",
+   "C": "<p>The energy gap enters the spatial equation even though the temporal frequency of a stationary scattering state is conserved.</p>",
+   "D": "<p>The length varies inversely with the square root of the gap. Dividing it by four would require a sixteenfold increase of the gap.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('3-07', 'answers', {
   "page": 17,
   "why": "<p>Match the wavefunction and its derivative at both edges of a finite rectangular barrier. For <span class=\"fl-inline\">0&lt;E&lt;V</span> the interior solution can connect to an outgoing oscillation beyond the barrier. In the thick-barrier limit the transmitted probability has leading dependence</p><span class=\"fl-display\">T\\propto e^{-2\\kappa L}.</span><p>The two in the exponent comes from squaring the amplitude. Increasing the width strongly suppresses transmission while keeping it finite for finite <span class=\"fl-inline\">L</span>.</p>",
   "other": {
-   "A": "<p>The stationary energy remains conserved.</p>",
-   "B": "<p>The barrier is still present.</p>",
-   "D": "<p>No classical forbidden path is inserted.</p>"
+   "A": "<p>An incident stationary energy fixes the time factor throughout. The barrier changes the spatial solution without supplying energy.</p>",
+   "B": "<p>For a finite potential and constant mass both the wavefunction and its first derivative are continuous. Their matching determines the outgoing wave.</p>",
+   "D": "<p>An outgoing oscillatory wave has a complex derivative-to-value ratio. A single real exponential cannot match that ratio at the exit. The two independent interior solutions are generally both needed.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('3-07', 'answers', {
   "page": 17,
   "why": "<p>In one dimension put <span class=\"fl-inline\">X=\\langle x\\rangle</span> and <span class=\"fl-inline\">\\sigma_x^2=\\langle(x-X)^2\\rangle</span>. Taylor-expand a smooth force about <span class=\"fl-inline\">X</span>. The first-order correction averages to zero, leaving</p><span class=\"fl-display\">\\langle F\\rangle\\simeq F(X)+\\tfrac12 F''(X)\\sigma_x^2.</span><p>If this and higher corrections are negligible, the force at the packet center is a good approximation.</p>",
   "other": {
-   "B": "<p>A normalized state can have very large variance, so curvature of the force can matter.</p>",
-   "C": "<p>A broad packet generally samples more nonlinear variation. A strictly linear force is a special case in which the width drops out.</p>",
-   "D": "<p>Smoothness, not discontinuity, is required.</p>"
+   "B": "<p>A packet can have zero mean momentum and still extend over positions with very different forces.</p>",
+   "C": "<p>A large curvature multiplied by the position variance can give a substantial correction even for a symmetric packet.</p>",
+   "D": "<p>The linear correction already averages to zero about the mean. A vanishing slope does not remove the term from <span class=\"fl-inline\">F''(X)</span>.</p>"
   }
  },
  "MCQ-42": {
@@ -414,9 +414,9 @@ Feynman.add('3-07', 'answers', {
   "page": 18,
   "why": "<p>If two packet branches become correlated with environmental states <span class=\"fl-inline\">|\\epsilon_1\\rangle</span> and <span class=\"fl-inline\">|\\epsilon_2\\rangle</span>, their interference contribution acquires the overlap <span class=\"fl-inline\">\\langle\\epsilon_1|\\epsilon_2\\rangle</span>. A small overlap suppresses interference in the reduced state. Both branches can still be extended or widely separated.</p>",
   "other": {
-   "A": "<p>Decoherence and localization are distinct.</p>",
-   "B": "<p>The enlarged system remains unitary.</p>",
-   "D": "<p>A record suppresses rather than enhances cross terms.</p>"
+   "A": "<p>Environment records can make two branches distinguishable while both branches retain substantial spatial width.</p>",
+   "B": "<p>Unitary evolution of the larger system can entangle the packet with its surroundings. Ignoring the record suppresses interference in the packet alone.</p>",
+   "D": "<p>Distinguishable records mean a smaller environmental overlap, which reduces the magnitude of the interference term.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('3-07', 'answers', {
   "page": 18,
   "why": "<p>A uniform potential <span class=\"fl-inline\">V(\\mathbf r)=V_0</span> has no spatial variation, so</p><span class=\"fl-display\">\\mathbf F=-\\nabla V_0=\\mathbf0.</span><p>Its numerical value can shift the energy and the dynamical phase. The vanishing force means no change of mean momentum from this term.</p>",
   "other": {
-   "B": "<p>A constant has zero derivative.</p>",
-   "C": "<p>No divergence follows.</p>",
-   "D": "<p>A real scalar potential gives a real zero force.</p>"
+   "B": "<p>The sign of a constant energy depends on the reference level. A force needs a spatial slope.</p>",
+   "C": "<p>A change of momentum can occur where the potential changes at the entry. In the flat interior its derivative vanishes.</p>",
+   "D": "<p>The constant potential contributes a quantum phase at that angular rate. Phase rotation alone does not create a momentum change.</p>"
   }
  },
  "MCQ-44": {

@@ -423,48 +423,48 @@ Feynman.add('3-07', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>When can a constant potential produce an observable interferometric effect?</p>",
+   "prompt": "<p>An interferometer has two coherent arms occupied for equal times <span class=\"fl-inline\">T</span>. Which operation can shift their fringe pattern when each applied potential is spatially uniform over its arm?</p>",
    "choices": [
-    "It remains unobservable because constant potentials can never create relative phase.",
-    "When applied to only one coherent path or component.",
-    "It accelerates that arm despite zero spatial gradient.",
-    "It removes probability from the affected arm."
+    "Adding <span class=\"fl-inline\">V_0</span> for time <span class=\"fl-inline\">T</span> to both arms.",
+    "Adding <span class=\"fl-inline\">V_0</span> to just one arm with <span class=\"fl-inline\">V_0T=\\pi\\hbar</span>.",
+    "Changing the common potential in both arms while the two packets remain separated.",
+    "Adding <span class=\"fl-inline\">V_0</span> to just one arm with <span class=\"fl-inline\">V_0T=2\\pi\\hbar</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>At fixed total energy, a nonrelativistic particle enters a region of lower potential energy. Both regions are classically allowed. What happens to its momentum magnitude?</p>",
+   "prompt": "<p>A nonrelativistic particle of fixed total energy <span class=\"fl-inline\">E</span> enters a region where <span class=\"fl-inline\">E-V</span> doubles from its positive initial value. If its incident momentum magnitude was <span class=\"fl-inline\">p</span>, what is the new magnitude?</p>",
    "choices": [
-    "It decreases.",
-    "It is unchanged.",
-    "It increases.",
-    "It must become imaginary."
+    "<span class=\"fl-inline\">p/\\sqrt2</span>",
+    "<span class=\"fl-inline\">p</span>",
+    "<span class=\"fl-inline\">\\sqrt2\\,p</span>",
+    "<span class=\"fl-inline\">2p</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>In a constant classically forbidden region with <i>E&lt;V</i>, the stationary wave number is <i>k=iκ</i>. What spatial behavior follows?</p>",
+   "prompt": "<p>Inside a constant barrier with <span class=\"fl-inline\">E&lt;V</span>, take the branch <span class=\"fl-inline\">k=i\\kappa</span> with <span class=\"fl-inline\">\\kappa&gt;0</span>. How does its amplitude <span class=\"fl-inline\">e^{ikx}</span> vary as <span class=\"fl-inline\">x</span> increases?</p>",
    "choices": [
-    "A faster spatial oscillation.",
-    "A uniform nonzero amplitude with no spatial change.",
-    "A delta function at the boundary.",
-    "An exponential evanescent amplitude."
+    "<span class=\"fl-inline\">e^{+i\\kappa x}</span>",
+    "<span class=\"fl-inline\">e^{+\\kappa x}</span>",
+    "<span class=\"fl-inline\">e^{-2\\kappa x}</span>",
+    "<span class=\"fl-inline\">e^{-\\kappa x}</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>For a fixed particle mass, how does the amplitude penetration length change as the positive gap <span class=\"fl-inline\">V-E</span> grows?</p>",
+   "prompt": "<p>A decaying amplitude inside a barrier falls by a factor of <span class=\"fl-inline\">e</span> over a length <span class=\"fl-inline\">\\ell</span>. At fixed mass, what is that length if the gap <span class=\"fl-inline\">V-E</span> is quadrupled?</p>",
    "choices": [
-    "It increases.",
-    "It decreases.",
-    "It is unchanged.",
-    "It becomes a negative length."
+    "<span class=\"fl-inline\">2\\ell</span>",
+    "<span class=\"fl-inline\">\\ell/2</span>",
+    "<span class=\"fl-inline\">\\ell</span>",
+    "<span class=\"fl-inline\">\\ell/4</span>"
    ],
    "section": "3"
   },
@@ -473,22 +473,22 @@ Feynman.add('3-07', 'practice', {
    "page": 12,
    "prompt": "<p>In one dimension a finite rectangular barrier separates two propagating regions. At a positive incident energy below the barrier top, what permits nonzero transmission?</p>",
    "choices": [
-    "The particle temporarily borrows the missing energy.",
-    "The finite barrier is mathematically equivalent to zero potential.",
+    "The particle gains enough total energy from a time-independent barrier to pass over the top.",
+    "The wavefunction jumps at the two faces of the finite barrier.",
     "The evanescent tail reaches and matches to a propagating solution on the far side.",
-    "A hidden classical path crosses the forbidden region."
+    "The decaying exponential alone always satisfies both boundary conditions."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Under what localization and smooth-force conditions can <i>-</i> ∇ <i>V(</i>⟨ <b><i>r</i></b> ⟩<i>)</i> approximate the exact Ehrenfest mean force?</p>",
+   "prompt": "<p>For a packet of mean position <span class=\"fl-inline\">X</span> under a smooth nonlinear force <span class=\"fl-inline\">F(x)</span>, which information helps justify replacing <span class=\"fl-inline\">\\langle F(x)\\rangle</span> by <span class=\"fl-inline\">F(X)</span>?</p>",
    "choices": [
-    "When the packet is narrow across a smoothly varying force.",
-    "For every normalized state.",
-    "Only for an extremely broad packet.",
-    "Only for a potential discontinuous within one wavelength."
+    "The packet is narrow enough that the averaged curvature and higher-order corrections are negligible.",
+    "The state is normalized and its mean momentum is zero.",
+    "The force has a large second derivative across a broad packet.",
+    "The slope <span class=\"fl-inline\">F'(X)</span> is zero at the center."
    ],
    "section": "4"
   },
@@ -499,7 +499,7 @@ Feynman.add('3-07', 'practice', {
    "choices": [
     "It guarantees the packet becomes narrow.",
     "It violates unitarity of the full system.",
-    "It can suppress interference between robust branches, though it does not by itself guarantee a narrow packet.",
+    "It can suppress interference between branches without guaranteeing a narrow packet.",
     "It increases interference between recorded branches."
    ],
    "section": "4"
@@ -507,12 +507,12 @@ Feynman.add('3-07', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>What is the force for a constant potential?</p>",
+   "prompt": "<p>A particle enters a region where <span class=\"fl-inline\">V(x)=V_0</span> is spatially constant. Away from all interfaces, what does this term contribute to the force?</p>",
    "choices": [
     "Zero.",
-    "It equals <i>-V<sub>0</sub></i>.",
-    "It is infinite at every point.",
-    "It is purely imaginary."
+    "A force along the motion if <span class=\"fl-inline\">V_0</span> is positive.",
+    "A force opposing the motion because the local kinetic energy differs from its value outside.",
+    "A force that oscillates at <span class=\"fl-inline\">V_0/\\hbar</span>."
    ],
    "section": "4"
   },
