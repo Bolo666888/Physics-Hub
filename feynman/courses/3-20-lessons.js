@@ -45,7 +45,7 @@ Feynman.add('3-20', 'lessons', [
     "body": "<p>An operator for the rejected channel has diagonal entries <span class=\"fl-inline\">0,\\sqrt3/2</span>. Show that the probabilities of transmission and rejection add to one for every normalized input.</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>For the rejected channel <span class=\"fl-inline\">B^\\dagger B=\\operatorname{diag}(0,3/4)</span>. Adding <span class=\"fl-inline\">A^\\dagger A=\\operatorname{diag}(1,1/4)</span> gives the identity. Taking its expectation in any normalized state yields one. The specified input therefore has rejection probability <span class=\"fl-inline\">3/8</span>.</p>"
+    "answer": "<p>The channel probabilities are the squared norms of <span class=\"fl-inline\">A|\\psi\\rangle</span> and <span class=\"fl-inline\">B|\\psi\\rangle</span>. For these diagonal operators the squared magnitudes add separately in the horizontal and vertical entries.</p><span class=\"fl-display\">A^\\dagger A+B^\\dagger B=\\begin{pmatrix}1&amp;0\\\\0&amp;1/4\\end{pmatrix}+\\begin{pmatrix}0&amp;0\\\\0&amp;3/4\\end{pmatrix}=I.</span><p>Taking the expectation in any normalized input gives <span class=\"fl-inline\">P_{\\rm pass}+P_{\\rm reject}=1</span>. For the equal input the rejection probability is <span class=\"fl-inline\">(1/2)(3/4)=3/8</span>, complementing the transmission probability <span class=\"fl-inline\">5/8</span>.</p>"
    },
    {
     "heading": "Self-check - Testing the phase after transmission",
@@ -107,7 +107,7 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check - Same mean, different spreads",
     "kind": "check",
     "body": "<p>Compare the two ways of obtaining a <span class=\"fl-inline\">0.60\\,\\mathrm{eV}</span> mean with ground energy zero. One preparation has 20% at <span class=\"fl-inline\">3.0\\,\\mathrm{eV}</span>, the other has 10% at <span class=\"fl-inline\">6.0\\,\\mathrm{eV}</span>. Each puts its remaining probability at zero. Which has the greater variance?</p>",
-    "answer": "<p>The second moments in <span class=\"fl-inline\">\\mathrm{eV}^2</span> are <span class=\"fl-inline\">0.20(3)^2=1.80</span> and <span class=\"fl-inline\">0.10(6)^2=3.60</span>. Subtract <span class=\"fl-inline\">0.60^2=0.36</span> from each. The variances are <span class=\"fl-inline\">1.44</span> and <span class=\"fl-inline\">3.24\\,\\mathrm{eV}^2</span>. Rarer but larger excitations give the second preparation a wider spread.</p>"
+    "answer": "<p>For excitation energy <span class=\"fl-inline\">E_1</span> with probability <span class=\"fl-inline\">p</span> and zero energy otherwise, the two moments are <span class=\"fl-inline\">pE_1</span> and <span class=\"fl-inline\">pE_1^2</span>. The variance is therefore</p><span class=\"fl-display\">(\\Delta E)^2=pE_1^2-(pE_1)^2=p(1-p)E_1^2.</span><p>The second moments are <span class=\"fl-inline\">1.80</span> and <span class=\"fl-inline\">3.60\\,\\mathrm{eV}^2</span>. Subtracting the common squared mean <span class=\"fl-inline\">0.36\\,\\mathrm{eV}^2</span> gives variances <span class=\"fl-inline\">1.44</span> and <span class=\"fl-inline\">3.24\\,\\mathrm{eV}^2</span>. The second preparation has a greater spread because its rarer excitations reach twice the energy.</p>"
    }
   ]
  },
@@ -168,7 +168,7 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check - Checking an easy trial value",
     "kind": "check",
     "body": "<p>Set <span class=\"fl-inline\">a=1</span> instead of using the optimal value. Does this already improve on the original trial function? Can this value be lower than the exact ground coefficient?</p>",
-    "answer": "<p>Substitution gives <span class=\"fl-inline\">Q(1)=306/31\\simeq9.87097</span>, so <span class=\"fl-inline\">\\pi^2&lt;Q(1)&lt;10</span>. This trial function meets both boundary conditions and has finite kinetic energy, so its expectation must be at least the exact ground energy.</p>"
+    "answer": "<p>The original trial function corresponds to <span class=\"fl-inline\">a=0</span> and gives <span class=\"fl-inline\">Q(0)=10</span>. Insert <span class=\"fl-inline\">a=1</span> into the quotient before rounding.</p><span class=\"fl-display\">Q(1)=\\frac{12+84+210}{1+9+21}=\\frac{306}{31}\\simeq9.87097.</span><p>Thus <span class=\"fl-inline\">\\pi^2&lt;Q(1)&lt;10</span>. This already improves the upper bound without optimization. The trial function obeys both wall conditions and has finite kinetic energy, so its expectation cannot lie below the exact ground energy.</p>"
    }
   ]
  },
@@ -218,7 +218,7 @@ Feynman.add('3-20', 'lessons', [
     "body": "<p>Shift the coordinate origin by <span class=\"fl-inline\">R/3</span> toward positive <span class=\"fl-inline\">x</span>. What are the new first and second moments, and how does the spread change?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>For <span class=\"fl-inline\">x'=x-R/3</span> the mean is <span class=\"fl-inline\">-R/3</span>. The second moment is <span class=\"fl-inline\">R^2/2+R^2/9=11R^2/18</span> because the original mean vanished. Subtracting the new mean squared restores variance <span class=\"fl-inline\">R^2/2</span>. An origin shift cannot change the spread.</p>"
+    "answer": "<p>The new coordinate is <span class=\"fl-inline\">x'=x-R/3</span>. Since <span class=\"fl-inline\">\\langle x\\rangle=0</span>, the new mean is <span class=\"fl-inline\">-R/3</span>. The cross term vanishes in the second moment.</p><span class=\"fl-display\">\\langle x'^2\\rangle=\\langle x^2\\rangle-\\frac{2R}{3}\\langle x\\rangle+\\frac{R^2}{9}=\\frac{11R^2}{18}.</span><p>Subtract <span class=\"fl-inline\">\\langle x'\\rangle^2=R^2/9</span> to get the original variance <span class=\"fl-inline\">R^2/2</span>. The spread remains <span class=\"fl-inline\">R/\\sqrt2</span> because every position and its mean shift by the same amount.</p>"
    },
    {
     "heading": "Self-check - A narrow window on the ring",
@@ -280,7 +280,7 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check - Energy after the phase shift",
     "kind": "check",
     "body": "<p>Let <span class=\"fl-inline\">p_0=2\\pi\\hbar/L</span>. Compare the momentum spread and mean kinetic energy before and after multiplying the standing wave by <span class=\"fl-inline\">e^{i2\\pi x/L}</span>.</p>",
-    "answer": "<p>Initially the readings are <span class=\"fl-inline\">\\pm p_0</span> with equal weights. After the shift the two readings are <span class=\"fl-inline\">0,2p_0</span> and their mean is <span class=\"fl-inline\">p_0</span>. The deviations from that mean are again <span class=\"fl-inline\">\\pm p_0</span>, so the spread is unchanged. The mean square rises from <span class=\"fl-inline\">p_0^2</span> to <span class=\"fl-inline\">2p_0^2</span>, doubling the kinetic energy expectation.</p>"
+    "answer": "<p>The phase factor adds <span class=\"fl-inline\">p_0</span> to each momentum. The equally weighted readings change from <span class=\"fl-inline\">(-p_0,p_0)</span> to <span class=\"fl-inline\">(0,2p_0)</span> and their mean rises from zero to <span class=\"fl-inline\">p_0</span>. The deviations stay at <span class=\"fl-inline\">\\pm p_0</span>, so <span class=\"fl-inline\">\\Delta p=p_0</span> in both states.</p><span class=\"fl-display\">\\langle K\\rangle_{\\rm before}=\\frac{p_0^2}{2m},\\qquad \\langle K\\rangle_{\\rm after}=\\frac{0^2+(2p_0)^2}{4m}=\\frac{p_0^2}{m}.</span><p>The mean kinetic energy doubles. The increase comes from the motion of the mean momentum, with no increase in its spread.</p>"
    }
   ]
  },
@@ -336,7 +336,7 @@ Feynman.add('3-20', 'lessons', [
     "heading": "Self-check - When is the commutator bound saturated?",
     "kind": "check",
     "body": "<p>Keep <span class=\"fl-inline\">\\ell=2</span> but now prepare <span class=\"fl-inline\">m=1</span>. Calculate the transverse uncertainty product and compare it with the commutator bound. Is the equality found for <span class=\"fl-inline\">m=2</span> automatic?</p>",
-    "answer": "<p>Subtract <span class=\"fl-inline\">\\langle L_z^2\\rangle=\\hbar^2</span> from <span class=\"fl-inline\">6\\hbar^2</span> and divide equally between the transverse directions. Their means are zero, so <span class=\"fl-inline\">\\Delta L_x\\Delta L_y=5\\hbar^2/2</span>. The bound is <span class=\"fl-inline\">\\hbar|\\langle L_z\\rangle|/2=\\hbar^2/2</span>. The product is five times the lower limit in this state.</p>"
+    "answer": "<p>In the state <span class=\"fl-inline\">\\ell=2,m=1</span> the transverse means vanish. Axial symmetry divides the transverse squared angular momentum equally between the two directions.</p><span class=\"fl-display\">(\\Delta L_x)^2=(\\Delta L_y)^2=\\frac{\\ell(\\ell+1)-m^2}{2}\\hbar^2=\\frac52\\hbar^2.</span><p>Their uncertainty product is <span class=\"fl-inline\">5\\hbar^2/2</span>. The commutator gives the bound <span class=\"fl-inline\">\\hbar|\\langle L_z\\rangle|/2=\\hbar^2/2</span>. The product is five times the lower limit, so the equality for the stretched state does not persist.</p>"
    }
   ]
  },
