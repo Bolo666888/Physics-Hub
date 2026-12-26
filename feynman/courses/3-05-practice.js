@@ -495,108 +495,108 @@ Feynman.add('3-05', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>What does <i>AB≠ BA</i> mean operationally for two noncommuting filters?</p>",
+   "prompt": "<p>Two ideal single-channel filters have projectors <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span> with <span class=\"fl-inline\">AB\\ne BA</span>. What does this imply for experiments that interchange the filters?</p>",
    "choices": [
-    "Their determinants must have different physical units.",
-    "One order violates probability conservation while the other always preserves it.",
-    "Reversing their physical order can change the prepared state and the final counts.",
-    "The two matrices cannot be represented in the same three-state basis."
+    "The two orders transmit different fractions for every possible input.",
+    "One order of the filters can amplify the incident beam.",
+    "Reversing the order can change the output spin state and the transmitted fraction.",
+    "The two filters cannot be described in the same basis."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Why must the overlap matrix between two orthonormal complete bases be unitary?</p>",
+   "prompt": "<p>Why must the overlap matrix <span class=\"fl-inline\">U</span> between two complete orthonormal bases be unitary?</p>",
    "choices": [
-    "Its columns and rows are orthonormal, so it preserves every state norm and inner product.",
-    "Every entry has magnitude one, so all nine probabilities equal one.",
-    "It is diagonal for every relative analyzer orientation.",
-    "It preserves only the sum of component amplitudes, not squared norm."
+    "Completeness in each basis makes both the rows and the columns orthonormal.",
+    "Every entry of <span class=\"fl-inline\">U</span> must have modulus one.",
+    "The same spin projection must have the same label in either basis.",
+    "The components of a normalized state must sum to the same amplitude in either basis."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Which quick test most directly reveals a missing relative sign in the full rotation matrix?</p>",
+   "prompt": "<p>An isolated sign error in a spin-one rotation matrix leaves all entry magnitudes intact. Which check can still expose the error?</p>",
    "choices": [
-    "Take the inner product of two distinct rows or columns and verify that it is zero.",
-    "Add all nine entries and demand that the sum equal one.",
-    "Square every entry and demand that each individual entry equal one.",
-    "Ignore signs and check only the first column's three probabilities."
+    "Compute the inner products of distinct columns.",
+    "Check that each row has norm one.",
+    "Sum the nine squared magnitudes and compare with three.",
+    "Compare the three probabilities in each column with the measured populations."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>A device multiplies the <span class=\"fl-inline\">S</span> components of a superposition by different phases. Why can a direct <span class=\"fl-inline\">S</span> analyzer show the same populations even when the new ket represents a different physical state?</p>",
+   "prompt": "<p>A device gives the populated components of a superposition different phase shifts in the <span class=\"fl-inline\">S</span> basis. Why can a direct <span class=\"fl-inline\">S</span> analyzer miss the change?</p>",
    "choices": [
-    "The state has not changed in any physically meaningful experiment.",
-    "The diagonal phases preserve component magnitudes but alter relative phases visible after basis mixing.",
-    "The analyzer secretly averages the three populations to one third.",
-    "Relative phase can never affect a later measurement probability."
+    "A normalized state can acquire only a common phase.",
+    "The <span class=\"fl-inline\">S</span> populations stay fixed, while a test that mixes components can detect relative phases.",
+    "The analyzer averages all three populations to <span class=\"fl-inline\">1/3</span>.",
+    "Each component's new phase cancels in every possible test basis."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Why is spin one sometimes called a vector-particle representation?</p>",
+   "prompt": "<p>What property of the spin-one amplitudes gives the vector representation its name?</p>",
    "choices": [
-    "The particle is literally an extended classical arrow with a measured direction on every trial.",
-    "A particular linear combination of its three amplitudes transforms like a three-dimensional vector.",
-    "Every qutrit automatically carries spatial-vector rotation laws regardless of implementation.",
-    "Its three Stern-Gerlach probabilities are the three Cartesian coordinates of position."
+    "The three measured channel populations transform as Cartesian vector components.",
+    "A change of basis makes the three complex amplitudes transform under ordinary spatial rotation matrices.",
+    "Any set of three orthogonal quantum states must rotate in the same way.",
+    "Each of the three spin components has a definite value before a measurement."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Can the number of base states in the general theory be infinite?</p>",
+   "prompt": "<p>An ideal particle is confined to a one-dimensional box. What does its stationary-state basis illustrate?</p>",
    "choices": [
-    "Yes. A complete quantum basis can contain infinitely many states.",
-    "No; quantum mechanics permits at most three states because space has three dimensions.",
-    "Only if every amplitude is equal and real.",
-    "Only for classical probability distributions, never for quantum states."
+    "A quantum state space can have infinitely many orthogonal basis states.",
+    "A single spatial coordinate allows only one independent stationary state.",
+    "Normalization requires that only finitely many coefficients be nonzero.",
+    "Infinitely many basis states require a continuous energy spectrum."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Why is the equally weighted unpolarized mixture independent of which orthonormal input basis is used?</p>",
+   "prompt": "<p>Why does an equally weighted mixture of three orthonormal spin-one states give the same statistics in any rotated basis?</p>",
    "choices": [
-    "Every pure state has equal amplitudes in every basis.",
-    "Changing basis physically randomizes any incoming pure state.",
-    "The three transformation amplitudes are all identical numbers.",
-    "Unitarity makes the complete sum of squared overlaps invariant, corresponding to the state <i>I/3</i>."
+    "Every member of the mixture has uniform populations in all bases.",
+    "Changing the basis converts each pure state into an unpolarized ensemble.",
+    "Every entry of the basis transformation has magnitude <span class=\"fl-inline\">1/\\sqrt3</span>.",
+    "The density operator is <span class=\"fl-inline\">I/3</span> and unitary conjugation leaves it unchanged."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What physical resource distinguishes the coherent equal superposition from the equal mixture?</p>",
+   "prompt": "<p>A pure equal superposition and an equal mixture both give three equal <span class=\"fl-inline\">S</span> counts. What distinguishes these preparations?</p>",
    "choices": [
-    "A larger total particle number in the coherent beam.",
-    "A stable relative phase among the three preparation amplitudes.",
-    "A different set of direct <i>S</i>-basis populations.",
-    "A detector that permanently records which initial state occurred before all tests."
+    "A different total flux is required to make the pure state.",
+    "The pure preparation fixes the relative phases of its three amplitudes.",
+    "The mixture has smaller probability in each of the three <span class=\"fl-inline\">S</span> channels.",
+    "Only the pure state retains an orthogonal record of the initial channel."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Which map describes a three-channel analyzer whose paths leave mutually orthogonal physical records when the record is ignored at prediction time?</p>",
+   "prompt": "<p>A spin-one analyzer correlates its three projectors <span class=\"fl-inline\">P_j</span> with orthogonal records. If the records are ignored, which map acts on the spin density operator <span class=\"fl-inline\">\\rho</span>?</p>",
    "choices": [
-    "The coherent identity sum with every cross term preserved.",
-    "The same one-channel projector regardless of which record occurred.",
-    "A common global phase multiplying the original pure state.",
-    "An incoherent sum <span class=\"fl-inline\">\\rho\\mapsto\\sum_j P_j\\rho P_j</span> of the three projected branches."
+    "<span class=\"fl-inline\">\\rho\\mapsto(\\sum_jP_j)\\rho(\\sum_kP_k)</span>",
+    "<span class=\"fl-inline\">\\rho\\mapsto P_0\\rho P_0</span>",
+    "<span class=\"fl-inline\">\\rho\\mapsto I/3</span>",
+    "<span class=\"fl-inline\">\\rho\\mapsto\\sum_j P_j\\rho P_j</span>"
    ],
    "section": "8"
   },

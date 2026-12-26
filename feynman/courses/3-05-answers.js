@@ -414,9 +414,9 @@ Feynman.add('3-05', 'answers', {
   "page": 19,
   "why": "<p>Consider projectors <span class=\"fl-inline\">A</span> onto <span class=\"fl-inline\">|0\\rangle</span> and <span class=\"fl-inline\">B</span> onto <span class=\"fl-inline\">(|0\\rangle+|1\\rangle)/\\sqrt2</span>. Starting with <span class=\"fl-inline\">|0\\rangle</span>, passing <span class=\"fl-inline\">A</span> first costs no intensity, then <span class=\"fl-inline\">B</span> passes half. In reverse order the fraction is <span class=\"fl-inline\">(1/2)(1/2)=1/4</span>. This illustrates the effect of filter order. Some inputs or measurements can still give equal counts.</p>",
   "other": {
-   "A": "<p>Determinants are not the relevant operational claim.</p>",
-   "B": "<p>Either order can be physical.</p>",
-   "D": "<p>Both can use one common coordinate basis.</p>"
+   "A": "<p>Some inputs give equal throughputs. For example, a state orthogonal to both selected spin-one states is blocked in either order.</p>",
+   "B": "<p>Each projector preserves or decreases the norm. Applying two projections in either order cannot amplify a beam.</p>",
+   "D": "<p>Both products compare operators in one common space. The issue is whether the products agree when the order is reversed.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('3-05', 'answers', {
   "page": 20,
   "why": "<p>Use <span class=\"fl-inline\">U_{ji}=\\langle jT|iS\\rangle</span> and sum the overlaps of columns <span class=\"fl-inline\">a,b</span>,</p><span class=\"fl-display\">(U^\\dagger U)_{ab}</span><span class=\"fl-display\">=\\sum_j\\langle aS|jT\\rangle\\langle jT|bS\\rangle</span><span class=\"fl-display\">=\\langle aS|bS\\rangle=\\delta_{ab}.</span><p>Completeness in the other basis gives <span class=\"fl-inline\">UU^\\dagger=I</span> as well. The transformation therefore preserves both norms and inner products.</p>",
   "other": {
-   "B": "<p>Most entries need not have unit magnitude.</p>",
-   "C": "<p>A rotated basis is generally nondiagonal.</p>",
-   "D": "<p>Unitarity preserves inner products.</p>"
+   "B": "<p>In three dimensions three unit magnitudes in a column would give total probability three. It is the column norm that equals one.</p>",
+   "C": "<p>A rotation generally spreads a projection eigenstate over several new channels. A unitary matrix can have nonzero off-diagonal entries.</p>",
+   "D": "<p>Rephasing one basis vector changes the sum of the components. Unitarity preserves the inner product, including the squared norm.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('3-05', 'answers', {
   "page": 20,
   "why": "<p>For instance, the first and last columns of the right-angle rotation have inner product</p><span class=\"fl-display\">\\tfrac14-\\tfrac12+\\tfrac14=0.</span><p>An incorrect sign in one middle entry can change this sum to one while leaving every individual outcome probability unchanged. A consistent phase on a whole row or column preserves orthogonality.</p>",
   "other": {
-   "B": "<p>No fixed sum of all entries is required.</p>",
-   "C": "<p>Individual entries are generally smaller than one.</p>",
-   "D": "<p>One probability column cannot test all phase relations.</p>"
+   "B": "<p>A row norm depends on squared magnitudes. Flipping one entry's sign leaves that check unchanged.</p>",
+   "C": "<p>The total tests the sum of the three column norms squared. It cannot see the relative signs between columns.</p>",
+   "D": "<p>A population measurement squares each entry separately. A test of relative phase needs terms containing products of different entries.</p>"
   }
  },
  "MCQ-45": {
@@ -444,9 +444,9 @@ Feynman.add('3-05', 'answers', {
   "page": 21,
   "why": "<p>Take <span class=\"fl-inline\">(|{+}S\\rangle+|{-}S\\rangle)/\\sqrt2</span> and reverse the sign of its second component. Both states have <span class=\"fl-inline\">S</span> populations <span class=\"fl-inline\">(1/2,0,1/2)</span>. Yet their inner product is <span class=\"fl-inline\">(1-1)/2=0</span>. A coherent projection onto the initial superposition accepts it with certainty and rejects the phase-shifted state.</p>",
   "other": {
-   "A": "<p>Other analyzers can reveal the evolution.</p>",
-   "C": "<p>No averaging is implied.</p>",
-   "D": "<p>Interference is precisely phase-sensitive.</p>"
+   "A": "<p>Normalization constrains the sum of squared magnitudes. Independent phase factors can obey that constraint while altering the state.</p>",
+   "C": "<p>For an input with two equally populated components the direct counts remain <span class=\"fl-inline\">1/2,0,1/2</span>, even after a phase shift.</p>",
+   "D": "<p>A mixed-basis test adds contributions before squaring. Reversing one relative sign can turn complete transmission into complete rejection.</p>"
   }
  },
  "MCQ-46": {
@@ -454,9 +454,9 @@ Feynman.add('3-05', 'answers', {
   "page": 21,
   "why": "<p>A spin-one system has a basis in which its three complex amplitudes transform with the ordinary three-dimensional rotation matrices. For instance, rotation about <span class=\"fl-inline\">z</span> mixes the Cartesian <span class=\"fl-inline\">x,y</span> amplitudes while preserving the <span class=\"fl-inline\">z</span> component. This transformation property does not assign a definite classical spin direction to every atom.</p>",
   "other": {
-   "A": "<p>Quantum spin is not an ordinary arrow.</p>",
-   "C": "<p>Generic qutrits need not realize spatial rotations.</p>",
-   "D": "<p>Probabilities are not position coordinates.</p>"
+   "A": "<p>Populations are nonnegative and sum to one. A spatial rotation can make a Cartesian vector component negative.</p>",
+   "C": "<p>Three states specify a dimension. How rotations act on them depends on the physical angular momentum representation.</p>",
+   "D": "<p>The vector transformation law concerns how the amplitudes transform. Spin projections on different axes generally have no simultaneous eigenstate.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('3-05', 'answers', {
   "page": 21,
   "why": "<p>Consider an ideal particle in a one-dimensional box. There is a different orthogonal stationary state for every positive integer <span class=\"fl-inline\">n</span>. A normalized superposition can have infinitely many coefficients provided</p><span class=\"fl-display\">\\sum_{n=1}^\\infty |c_n|^2=1.</span><p>The number of spatial coordinates alone cannot bound the dimension of the state space.</p>",
   "other": {
-   "B": "<p>Hilbert-space dimension is not limited by spatial dimension.</p>",
-   "C": "<p>No equal-amplitude condition is required.</p>",
-   "D": "<p>Infinite quantum bases are standard.</p>"
+   "B": "<p>The coordinate labels position within the box. Different standing-wave patterns along that same coordinate are orthogonal states.</p>",
+   "C": "<p>For example, <span class=\"fl-inline\">|c_n|^2=2^{-n}</span> is positive for every <span class=\"fl-inline\">n\\ge1</span> and sums to one.</p>",
+   "D": "<p>Each integer labels a separate allowed energy in a finite box. A discrete set can still have infinitely many members.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('3-05', 'answers', {
   "page": 22,
   "why": "<p>The density operator of the unpolarized spin-one mixture is</p><span class=\"fl-display\">\\rho=\\frac13\\sum_i |iS\\rangle\\langle iS|=\\frac I3.</span><p>A unitary change of basis produces <span class=\"fl-inline\">U\\rho U^\\dagger=UU^\\dagger/3=I/3</span>. Thus the same physical mixture is obtained by equally weighting any orthonormal triple.</p>",
   "other": {
-   "A": "<p>The same pure ket generally has different component magnitudes in different bases. One basis can include that ket as its first vector.</p>",
-   "B": "<p>A passive basis change does not randomize.</p>",
-   "C": "<p>Unitary matrices need not have equal entries.</p>"
+   "A": "<p>In its own preparation basis each member gives a single certain result. The uniform probabilities emerge from averaging over members.</p>",
+   "B": "<p>A unitary transformation of a ket leaves it pure. Mixing arises here from the preparation probabilities.</p>",
+   "C": "<p>Coincident bases give the identity matrix with six zero entries and still yield the same mixture.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('3-05', 'answers', {
   "page": 22,
   "why": "<p>Both preparations can show <span class=\"fl-inline\">1/3</span> in each direct channel. For the coherent equal superposition, a projection back onto that same superposition has probability one. For the equal mixture it is <span class=\"fl-inline\">1/3</span>. Stable relative phases preserve the extra cross terms in the first experiment.</p>",
   "other": {
-   "A": "<p>Particle count does not define coherence.</p>",
-   "C": "<p>Both have one-third populations.</p>",
-   "D": "<p>A which-state record destroys rather than supplies unconditioned interference.</p>"
+   "A": "<p>Beams of identical flux can have different normalized spin states. A second analyzer can distinguish them without changing the incident count.</p>",
+   "C": "<p>The direct probabilities already sum to one in both cases. Each beam sends one third of its atoms into each channel.</p>",
+   "D": "<p>An orthogonal marker correlated with each path removes spin interference when its record is ignored. The pure superposition retains interference.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('3-05', 'answers', {
   "page": 23,
   "why": "<p>For orthogonal path records and channel projectors <span class=\"fl-inline\">P_j</span>, discarding the record gives the spin density operator</p><span class=\"fl-display\">\\rho_{\\rm out}=\\sum_jP_j\\rho P_j.</span><p>Terms <span class=\"fl-inline\">P_i\\rho P_j</span> with <span class=\"fl-inline\">i\\ne j</span> drop out because the marker overlap is zero. The populations survive and their sum is conserved. A subsequent test therefore adds probabilities from the three recorded branches.</p>",
   "other": {
-   "A": "<p>Identity requires erased, balanced records.</p>",
-   "B": "<p>All three branches remain, not one fixed branch.</p>",
-   "C": "<p>A record changes coherence rather than adding only a common phase.</p>"
+   "A": "<p>The two complete sums each give the identity. This would preserve even the off-diagonal terms removed by the records.</p>",
+   "B": "<p>This describes selecting the central branch alone. Ignoring the record retains all the branches with their original probabilities.</p>",
+   "C": "<p>A beam entering in one projection eigenstate still has that same projection. The detector erases spin coherences without forcing equal populations.</p>"
   }
  },
  "FRQ-01": {
