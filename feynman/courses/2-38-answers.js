@@ -172,42 +172,82 @@ Feynman.add('2-38', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>A fiber on the neutral axis has its original length even when fibers on opposite sides shorten and lengthen. Its strain is zero, so Hooke's law gives zero axial bending stress there in pure bending.</p>"
+  "why": "<p>A fiber on the neutral axis has its original length even when fibers on opposite sides shorten and lengthen. Its strain is zero, so Hooke's law gives zero axial bending stress there in pure bending.</p>",
+  "other": {
+   "A": "<p>The largest tensile stress occurs at a fiber farthest from the neutral axis on the stretched side.</p>",
+   "B": "<p>The most compressed fibers are on the opposite outer surface. Their shortening decreases toward the neutral axis.</p>",
+   "C": "<p>The elastic bending stress is proportional to distance from the axis. There is no inverse distance that would diverge at the center.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>With <span class=\"fl-inline\">x</span> measured from the clamp and deflection positive toward the load, <span class=\"fl-inline\">YI w''=P(L-x)</span>. Integrate twice with <span class=\"fl-inline\">w(0)=w'(0)=0</span>. This gives <span class=\"fl-inline\">YI w=P(Lx^2/2-x^3/6)</span>. Evaluating at <span class=\"fl-inline\">x=L</span> gives <span class=\"fl-inline\">PL^3/(3YI)</span>.</p>"
+  "why": "<p>With <span class=\"fl-inline\">x</span> measured from the clamp and deflection positive toward the load, <span class=\"fl-inline\">YI w''=P(L-x)</span>. Integrate twice with <span class=\"fl-inline\">w(0)=w'(0)=0</span>. This gives <span class=\"fl-inline\">YI w=P(Lx^2/2-x^3/6)</span>. Evaluating at <span class=\"fl-inline\">x=L</span> gives <span class=\"fl-inline\">PL^3/(3YI)</span>.</p>",
+  "other": {
+   "A": "<p>This expression has units of inverse length and gives the magnitude of the curvature at the clamp. Two integrations are still required.</p>",
+   "C": "<p>The factor <span class=\"fl-inline\">YI/L^3</span> measures stiffness. Multiplying the load by stiffness would make a stiffer beam deflect more.</p>",
+   "D": "<p>Small-deflection theory is linear in the applied load and depends on the distribution of material in the cross section. Both conditions fail here.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "D",
   "page": 12,
-  "why": "<p>A slender beam mainly deforms by bending. In Euler–Bernoulli theory each cross section stays plane and perpendicular to the deflected centerline. There is no independent shear angle, so axial strain varies linearly through the thickness.</p>"
+  "why": "<p>A slender beam mainly deforms by bending. In Euler–Bernoulli theory each cross section stays plane and perpendicular to the deflected centerline. There is no independent shear angle, so axial strain varies linearly through the thickness.</p>",
+  "other": {
+   "A": "<p>In short deep beams transverse shear can add significant deflection. The approximation is usually better for slender beams.</p>",
+   "B": "<p>A linear elastic beam can bend well below yield. Permanent strain is unnecessary for the assumed kinematics.</p>",
+   "C": "<p>In static equilibrium there is no angular acceleration. Rotary inertia cannot supply the bending moment required to balance a static load.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "A",
   "page": 13,
-  "why": "<p>A pinned column can deflect as <span class=\"fl-inline\">w=C\\sin(\\pi x/L)</span> with zero deflection and end moment at both pins. Substituting <span class=\"fl-inline\">w''=-(\\pi/L)^2w</span> into <span class=\"fl-inline\">YIw''+Pw=0</span> gives <span class=\"fl-inline\">P_{\\rm cr}=\\pi^2YI/L^2</span>. Additional half-waves require higher loads.</p>"
+  "why": "<p>A pinned column can deflect as <span class=\"fl-inline\">w=C\\sin(\\pi x/L)</span> with zero deflection and end moment at both pins. Substituting <span class=\"fl-inline\">w''=-(\\pi/L)^2w</span> into <span class=\"fl-inline\">YIw''+Pw=0</span> gives <span class=\"fl-inline\">P_{\\rm cr}=\\pi^2YI/L^2</span>. Additional half-waves require higher loads.</p>",
+  "other": {
+   "B": "<p>This has units of a moment. Balancing the curvature term against the axial load requires two powers of inverse length.</p>",
+   "C": "<p>Stiffening the section against bending raises the load needed for instability. Putting the second moment in the denominator predicts the reverse.</p>",
+   "D": "<p>Axial rigidity sets force per axial strain. Columns of identical area but different lengths can have very different buckling loads.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>In the first fixed-free buckling mode the distance from the rotation restraint to the free end corresponds to half the equivalent pinned span. The effective length is <span class=\"fl-inline\">2L</span>, so the factor <span class=\"fl-inline\">K_e</span> in the Euler formula is 2.</p>"
+  "why": "<p>In the first fixed-free buckling mode the distance from the rotation restraint to the free end corresponds to half the equivalent pinned span. The effective length is <span class=\"fl-inline\">2L</span>, so the factor <span class=\"fl-inline\">K_e</span> in the Euler formula is 2.</p>",
+  "other": {
+   "A": "<p>This value corresponds to a column pinned at both ends. A free tip lacks the lateral restraint supplied by the second pin.</p>",
+   "B": "<p>A half-length effective span would give four times the pinned load. The free end instead reduces the critical load.</p>",
+   "C": "<p>Zero effective length would predict an unbounded critical load. A cantilever can deflect laterally at a finite compressive load.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 14,
-  "why": "<p>For the first mode of an ideal fixed-fixed column the two internal inflection points lie a quarter of the length from either end. They are separated by <span class=\"fl-inline\">L/2</span>, giving that effective pinned span and <span class=\"fl-inline\">K_e=1/2</span>.</p>"
+  "why": "<p>For the first mode of an ideal fixed-fixed column the two internal inflection points lie a quarter of the length from either end. They are separated by <span class=\"fl-inline\">L/2</span>, giving that effective pinned span and <span class=\"fl-inline\">K_e=1/2</span>.</p>",
+  "other": {
+   "B": "<p>An effective length twice the actual length describes a fixed-free member. Restraining both end rotations raises the critical load.</p>",
+   "C": "<p>A unit factor applies to a pinned span. A clamp can also exert an end moment, changing the allowed mode.</p>",
+   "D": "<p>A fourfold span would lower the Euler load to one sixteenth of the pinned value. The factor of four for two clamps applies to the increase in load.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Compare the potential buckling modes about the two principal axes. For the same material and end conditions, <span class=\"fl-inline\">P_{\\rm cr}</span> is proportional to the bending second moment <span class=\"fl-inline\">I</span>. The mode with smaller <span class=\"fl-inline\">I</span> becomes unstable first.</p>"
+  "why": "<p>Compare the potential buckling modes about the two principal axes. For the same material and end conditions, <span class=\"fl-inline\">P_{\\rm cr}</span> is proportional to the bending second moment <span class=\"fl-inline\">I</span>. The mode with smaller <span class=\"fl-inline\">I</span> becomes unstable first.</p>",
+  "other": {
+   "A": "<p>The same area enters both bending directions. Its distribution about each principal axis distinguishes the two stiffnesses.</p>",
+   "B": "<p>The polar moment adds the two bending moments of area. Their sum loses the information about which one is smaller.</p>",
+   "C": "<p>The onset in this static model follows from bending stiffness and compression. An inertial mass enters the subsequent dynamics.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Real loads can be slightly eccentric, and a real column may already be crooked. An offset <span class=\"fl-inline\">e</span> gives a bending moment <span class=\"fl-inline\">Pe</span> even before the ideal critical load. Deflection then increases the moment arm, amplifying the initial bend.</p>"
+  "why": "<p>Real loads can be slightly eccentric, and a real column may already be crooked. An offset <span class=\"fl-inline\">e</span> gives a bending moment <span class=\"fl-inline\">Pe</span> even before the ideal critical load. Deflection then increases the moment arm, amplifying the initial bend.</p>",
+  "other": {
+   "B": "<p>A crooked column is already bent at zero applied force. A small additional load acts through that displaced geometry immediately.</p>",
+   "C": "<p>Ideal pins release end moments but cannot remove a moment arm introduced by an off-center load.</p>",
+   "D": "<p>The bending moment depends on the instantaneous offset. With an eccentric load the line of action has a nonzero lever arm even before further deflection.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "C",

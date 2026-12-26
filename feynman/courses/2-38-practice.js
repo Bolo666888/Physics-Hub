@@ -219,69 +219,69 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>For an end-loaded ideal cantilever, tip deflection scales as</p>",
+   "prompt": "<p>A slender uniform cantilever of length <span class=\"fl-inline\">L</span> and flexural rigidity <span class=\"fl-inline\">YI</span> carries a small transverse tip load <span class=\"fl-inline\">P</span>. What is the magnitude of its tip deflection?</p>",
    "choices": [
-    "<i>PL/(YI)</i>.",
-    "<i>PL<sup>3</sup>/(3YI)</i>.",
-    "<i>PYI/L<sup>3</sup></i>.",
-    "<i>P<sup>2</sup>L/Y</i>."
+    "<span class=\"fl-inline\">PL/(YI)</span>",
+    "<span class=\"fl-inline\">PL^3/(3YI)</span>",
+    "<span class=\"fl-inline\">PYI/L^3</span>",
+    "<span class=\"fl-inline\">P^2L/Y</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>Euler-Bernoulli theory assumes</p>",
+   "prompt": "<p>Which assumption about cross sections underlies the elementary Euler–Bernoulli beam model?</p>",
    "choices": [
     "Every beam is short and deep.",
     "Material has yielded.",
     "Rotary inertia dominates statics.",
-    "Plane sections remain plane and transverse shear deformation is negligible."
+    "Plane sections stay plane and perpendicular to the deflected centerline."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Pinned-pinned Euler load is</p>",
+   "prompt": "<p>A straight, uniform, slender elastic column is pinned at both ends. What is its lowest Euler buckling load in a plane with bending rigidity <span class=\"fl-inline\">YI</span>?</p>",
    "choices": [
-    "<i>P<sub>cr</sub>=π<sup>2</sup>YI/L<sup>2</sup></i>.",
-    "<i>P<sub>cr</sub>=YI/L</i>.",
-    "<i>P<sub>cr</sub>=π YL<sup>2</sup>/I</i>.",
-    "<i>P<sub>cr</sub>=YA</i>."
+    "<span class=\"fl-inline\">P_{\\rm cr}=\\pi^2YI/L^2</span>",
+    "<span class=\"fl-inline\">P_{\\rm cr}=YI/L</span>",
+    "<span class=\"fl-inline\">P_{\\rm cr}=\\pi YL^2/I</span>",
+    "<span class=\"fl-inline\">P_{\\rm cr}=YA</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>The effective length factor for an ideal cantilever is</p>",
+   "prompt": "<p>In the Euler formula with effective length <span class=\"fl-inline\">K_eL</span>, what is <span class=\"fl-inline\">K_e</span> for a column clamped at one end and free at the other under an axial dead load?</p>",
    "choices": [
-    "<i>K<sub>e</sub>=1</i>.",
-    "<i>K<sub>e</sub>=1/2</i>.",
-    "<i>K<sub>e</sub>=0</i>.",
-    "<i>K<sub>e</sub>=2</i>."
+    "<span class=\"fl-inline\">K_e=1</span>",
+    "<span class=\"fl-inline\">K_e=1/2</span>",
+    "<span class=\"fl-inline\">K_e=0</span>",
+    "<span class=\"fl-inline\">K_e=2</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>The ideal fixed-fixed effective length factor is</p>",
+   "prompt": "<p>For an ideal elastic column clamped against translation and rotation laterally at both ends, what is the effective length factor in Euler buckling?</p>",
    "choices": [
-    "<i>K<sub>e</sub>=1/2</i>.",
-    "<i>K<sub>e</sub>=2</i>.",
-    "<i>K<sub>e</sub>=1</i>.",
-    "<i>K<sub>e</sub>=4</i>."
+    "<span class=\"fl-inline\">K_e=1/2</span>",
+    "<span class=\"fl-inline\">K_e=2</span>",
+    "<span class=\"fl-inline\">K_e=1</span>",
+    "<span class=\"fl-inline\">K_e=4</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Which section property governs the likely buckling plane?</p>",
+   "prompt": "<p>A uniform column has equal end restraints in both principal planes and two distinct bending stiffnesses. Which section property identifies the first elastic flexural buckling mode?</p>",
    "choices": [
-    "The larger area alone.",
+    "Total cross-sectional area alone.",
     "The polar moment regardless of axis.",
     "Mass only.",
     "The smaller bending second moment."
@@ -291,12 +291,12 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Why do real columns deviate from ideal Euler onset?</p>",
+   "prompt": "<p>Why can lateral bending appear before the critical load of the corresponding perfect pinned column?</p>",
    "choices": [
-    "Imperfections and eccentricity create bending before the eigenvalue.",
-    "Stress and strain cease to have units.",
-    "All supports are perfectly pinned.",
-    "Gravity eliminates moments."
+    "Initial crookedness or eccentric loading supplies a bending moment.",
+    "Any initial curvature disappears when a small compressive force is applied.",
+    "Ideal pins cancel the effect of load eccentricity throughout the span.",
+    "The axial force has no moment arm until the Euler load is reached."
    ],
    "section": "5"
   },
