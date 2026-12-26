@@ -47,12 +47,12 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Suppose <i>60%</i> of transmitted bullets use hole 1 and <i>40%</i> use hole 2. At a particular bin, the conditional probabilities are <i>p(x|1)=0.08</i> and <i>p(x|2)=0.03</i>. Then</p><span class=\"fl-display\">p(x)=0.60(0.08)+0.40(0.03)=0.060</span><p>Adding <i>0.08+0.03</i> would double-count normalization because those were conditional distributions.</p>",
+    "body": "<p>Suppose <span class=\"fl-inline\">60\\%</span> of transmitted bullets use hole 1 and <span class=\"fl-inline\">40\\%</span> use hole 2. In one detector bin the conditional probabilities are <span class=\"fl-inline\">p(x|1)=0.08</span> and <span class=\"fl-inline\">p(x|2)=0.03</span>. For a sample of <span class=\"fl-inline\">1000</span> transmitted bullets, expect <span class=\"fl-inline\">600</span> in route 1 and <span class=\"fl-inline\">400</span> in route 2. Their expected contributions to the chosen bin are <span class=\"fl-inline\">48</span> and <span class=\"fl-inline\">12</span>.</p><span class=\"fl-display\">p(x)=0.60(0.08)+0.40(0.03)=0.060</span><p>The total is <span class=\"fl-inline\">60</span> out of <span class=\"fl-inline\">1000</span>. The two conditional distributions would each integrate to one over the detector, so adding them without their route weights would give a total probability of two.</p>",
     "heading": "Worked Example 2 - Weighted routes",
     "kind": "example"
    },
    {
-    "body": "<p>A model predicts <i>N=400</i> counts in a bin. Poisson scale is <i>√(400)=20</i>. An observed <i>410</i> is only <i>0.5</i> standard deviations above expectation; an observed <i>500</i> is about <i>5</i> standard deviations above. A wavy histogram must exceed counting noise before it is called interference.</p>",
+    "body": "<p>A model predicts a mean of <span class=\"fl-inline\">400</span> independent Poisson counts in a detector bin chosen in advance. How unusual are readings of <span class=\"fl-inline\">410</span> or <span class=\"fl-inline\">500</span>?</p><p><b>Solution.</b> The Poisson variance equals the mean, so the standard deviation is <span class=\"fl-inline\">\\sqrt{400}=20</span>. Measure each excess relative to this scale.</p><span class=\"fl-display\">\\frac{410-400}{20}=0.50,\\qquad \\frac{500-400}{20}=5.00.</span><p>The second reading is five counting standard deviations above the mean. To obtain its upper-tail probability, sum the Poisson probabilities rather than assuming a perfectly symmetric distribution.</p><span class=\"fl-display\">\\Pr(N\\ge500)=\\sum_{j=500}^\\infty e^{-400}\\frac{400^j}{j!}</span><span class=\"fl-display\">\\approx8.11\\times10^{-7}.</span><p>The result depends on the specified model and the preselected bin. Searching many bins for the largest excess changes this probability. Establishing interference would also require a reproducible pattern inconsistent with the measured single-hole contributions.</p>",
     "heading": "Worked Example 3 - Statistical significance",
     "kind": "example"
    },
@@ -61,6 +61,12 @@ Feynman.add('1-37', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p>Because the probability at each position is accounted for by an ordinary mixture of exclusive route probabilities; there is no phase-dependent cross term.</p>"
+   },
+   {
+    "heading": "Self-check · Inferring the route after a hit",
+    "kind": "check",
+    "body": "<p>A bullet is known to have landed in the bin of Worked Example 2. What fraction of the bullets in this bin came through hole 1? Was that fraction fixed by the original <span class=\"fl-inline\">60\\%</span> split?</p>",
+    "answer": "<p>The expected bin counts are <span class=\"fl-inline\">48</span> from hole 1 and <span class=\"fl-inline\">12</span> from hole 2. Condition on the bin by dividing by their sum.</p><span class=\"fl-display\">p(1|x)=\\frac{0.60(0.08)}{0.060}=0.80.</span><p>The bin captures a larger fraction of route 1 than of route 2. Its route distribution therefore differs from the distribution among all transmitted bullets.</p>"
    }
   ]
  },
@@ -89,7 +95,7 @@ Feynman.add('1-37', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>A path difference <i>Δ r</i> produces phase</p><span class=\"fl-display\">\\delta =\\frac{2\\pi\\Delta r}{\\lambda }</span><p>If <i>Δ r=3λ/2</i>, then <i>δ=3π</i>, equivalent to <i>π</i> modulo <i>2π</i>, so equal amplitudes cancel.</p>",
+    "body": "<p>Two coherent, in-phase sources of the same wavelength produce equal field amplitudes <span class=\"fl-inline\">A</span> at a detector. What happens when the path difference is <span class=\"fl-inline\">\\Delta r=3\\lambda/2</span>? A path change of one wavelength adds a full turn of phase, so</p><span class=\"fl-display\">\\delta =\\frac{2\\pi\\Delta r}{\\lambda }</span><p>Substituting gives <span class=\"fl-inline\">\\delta=3\\pi</span>, equivalent to <span class=\"fl-inline\">\\pi</span> modulo <span class=\"fl-inline\">2\\pi</span>. The resultant is <span class=\"fl-inline\">A(1+e^{3\\pi i})=0</span>. If the second amplitude were instead <span class=\"fl-inline\">0.8A</span>, the residual amplitude would be <span class=\"fl-inline\">0.2A</span> and its intensity <span class=\"fl-inline\">0.04</span> times that of the first source alone. Exact cancellation needs both the phase difference and the amplitude match.</p>",
     "heading": "Worked Example 5 - Path difference",
     "kind": "example"
    },
