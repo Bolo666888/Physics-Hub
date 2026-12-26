@@ -264,6 +264,12 @@ Feynman.add('2-02', 'lessons', [
     "body": "<p>A circular flow with speed proportional to <span class=\"fl-inline\">1/r</span> has zero local curl away from its central axis, even though its streamlines are circles. A rigid rotation has circular streamlines too, but its speed grows with <span class=\"fl-inline\">r</span> and its curl is nonzero. The velocity differences across a small patch decide whether it spins. Similarly, a radial inverse-square field has zero divergence away from its singular source despite changing magnitude with radius.</p>",
     "heading": "Curved streamlines can have zero curl",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · Stretching without local spin",
+    "kind": "check",
+    "body": "<p>Consider the planar velocity <span class=\"fl-inline\">\\mathbf v=(ax,-ay,0)</span> with constant <span class=\"fl-inline\">a&gt;0</span> in inverse seconds. Can both divergence and curl vanish while a tiny square of fluid changes shape? What happens to its area?</p>",
+    "answer": "<p>The divergence is <span class=\"fl-inline\">a-a=0</span>. Each component depends only on its own coordinate, so every term in the curl vanishes. Yet opposite sides can separate. Solve <span class=\"fl-inline\">\\dot x=ax</span> and <span class=\"fl-inline\">\\dot y=-ay</span> for each material point.</p><span class=\"fl-display\">x=x_0e^{at},\\qquad y=y_0e^{-at}.</span><p>A square initially aligned with the axes becomes a rectangle whose sides scale by reciprocal factors. Its area stays fixed even as its aspect ratio grows by <span class=\"fl-inline\">e^{2at}</span>. Divergence and curl alone at a point do not measure this stretch.</p>"
    }
   ]
  },
@@ -285,7 +291,7 @@ Feynman.add('2-02', 'lessons', [
     "heading": "How a flux difference changes temperature"
    },
    {
-    "body": "<p>In one dimension a straight temperature profile has constant slope and zero second derivative. Heat passes through with no local storage. At a rounded maximum the slope vanishes at the center, yet heat leaves on both sides and the peak cools. At a rounded minimum the opposite happens. A perfectly flat maximum can have zero second derivative at the peak, so its instantaneous cooling rate there can be zero.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii02-curvature.svg\" width=\"760\" height=\"360\" alt=\"On the left, a straight temperature profile carries equal heat into and out of a region. At a rounded peak heat flows away on both sides and the peak cools.\"></button><figcaption>The green arrows show heat flow. The blue arrow marks the decrease in peak temperature. At a rounded maximum the slope vanishes, yet the peak cools.</figcaption></figure>",
+    "body": "<p>In a source-free rod of uniform conductivity, a straight temperature profile has constant slope, so equal heat enters and leaves each small interval. At a rounded maximum the slope vanishes at the center, yet heat leaves on both sides and the peak cools. At a rounded minimum the opposite happens. A flat maximum such as <span class=\"fl-inline\">T_0-Ax^4</span> has zero second derivative at the peak and can have zero instantaneous cooling rate there.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/ii02-curvature.svg\" width=\"760\" height=\"360\" alt=\"On the left, a straight temperature profile carries equal heat into and out of a region. At a rounded peak heat flows away on both sides and the peak cools.\"></button><figcaption>The green arrows show heat flow. The blue arrow marks the decrease in peak temperature. At a rounded maximum the slope vanishes, yet the peak cools.</figcaption></figure><p>For a rod with varying conductivity we must check the spatial derivative of the flux itself. Identical temperature slopes at two points need not imply identical heat fluxes.</p>",
     "heading": "Curvature and temperature change"
    },
    {
@@ -313,6 +319,17 @@ Feynman.add('2-02', 'lessons', [
     "body": "<p>The gradient controls flux; the Laplacian controls the local rate of temperature change. Confusing them predicts that every sloped temperature profile evolves, even when the same heat current simply passes through each small volume.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Worked Example · A straight temperature profile that cools",
+    "kind": "example",
+    "body": "<p>A rod of length <span class=\"fl-inline\">L</span> has conductivity <span class=\"fl-inline\">\\kappa(x)=\\kappa_0(1+x/L)</span> and constant heat capacity per volume <span class=\"fl-inline\">c_V</span>. Its initial temperature decreases linearly from <span class=\"fl-inline\">T_h</span> to <span class=\"fl-inline\">T_c</span>, with <span class=\"fl-inline\">\\Delta T=T_h-T_c&gt;0</span>. With no heat sources, what is the initial temperature rate at an interior point?</p><p><b>Solution.</b> The initial slope is <span class=\"fl-inline\">-\\Delta T/L</span> everywhere. Heat flows to the right at a rate per area that grows with <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">h_x=-\\kappa T_x=\\frac{\\kappa_0\\Delta T}{L}(1+x/L)</span><p>A short interval exports more energy at its right face than enters at its left. Its temperature therefore decreases.</p><span class=\"fl-display\">c_V\\partial_tT=-\\partial_x h_x=-\\frac{\\kappa_0\\Delta T}{L^2}</span><span class=\"fl-display\">\\partial_tT(x,0)=-\\frac{\\kappa_0\\Delta T}{c_VL^2}</span><p>Using just <span class=\"fl-inline\">\\kappa T_{xx}</span> would have predicted zero. The missing term is <span class=\"fl-inline\">\\kappa'(x)T_x</span>. Fixed end temperatures can be maintained by reservoirs even though the interior initially cools.</p>"
+   },
+   {
+    "heading": "Self-check · The final steady profile",
+    "kind": "check",
+    "body": "<p>Keep the same rod between reservoirs at <span class=\"fl-inline\">T_h</span> and <span class=\"fl-inline\">T_c</span>. In the steady state, is its midpoint hotter or colder than the arithmetic mean of the endpoint temperatures? Use constant heat flux to find the profile.</p>",
+    "answer": "<p>In steady state the flux <span class=\"fl-inline\">h_x=H</span> is constant. Integrate the gradient <span class=\"fl-inline\">T_x=-H/\\kappa(x)</span> starting at the hot end.</p><span class=\"fl-display\">T(x)=T_h-\\frac{HL}{\\kappa_0}\\ln(1+x/L)</span><p>Imposing <span class=\"fl-inline\">T(L)=T_c</span> gives <span class=\"fl-inline\">H=\\kappa_0\\Delta T/(L\\ln2)</span>. Therefore</p><span class=\"fl-display\">T(L/2)=T_h-\\Delta T\\frac{\\ln(3/2)}{\\ln2}</span><span class=\"fl-display\">\\approx T_h-0.585\\,\\Delta T.</span><p>The midpoint is colder than the arithmetic mean. More of the temperature drop occurs near the hot end, where the conductivity is lower.</p>"
    }
   ]
  },
@@ -362,6 +379,12 @@ Feynman.add('2-02', 'lessons', [
     "body": "<p>Test the double curl identity on <span class=\"fl-inline\">\\mathbf A=(0,x^2,0)</span>. This field has zero divergence and its vector Laplacian is <span class=\"fl-inline\">(0,2,0)</span>. The first curl is <span class=\"fl-inline\">(0,0,2x)</span>, whose curl is <span class=\"fl-inline\">(0,-2,0)</span>. This fixes the minus sign. The symbol <span class=\"fl-inline\">\\nabla^2</span> acts on a specified field and always needs an appropriate coordinate formula.</p>",
     "heading": "A quick way to catch a sign error",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · Which term survives the double curl?",
+    "kind": "check",
+    "body": "<p>For the smooth Cartesian field <span class=\"fl-inline\">\\mathbf A=(0,x^2,0)</span>, compute <span class=\"fl-inline\">\\nabla\\times(\\nabla\\times\\mathbf A)</span> directly. Can it vanish just because <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>?</p>",
+    "answer": "<p>The first curl is <span class=\"fl-inline\">(0,0,2x)</span>. Taking its curl puts a minus sign on the <span class=\"fl-inline\">x</span> derivative of the last component.</p><span class=\"fl-display\">\\nabla\\times(\\nabla\\times\\mathbf A)=(0,-2,0).</span><p>The divergence does vanish, so <span class=\"fl-inline\">\\nabla(\\nabla\\cdot\\mathbf A)=\\mathbf0</span>. The other term in the identity is <span class=\"fl-inline\">-\\nabla^2\\mathbf A=-(0,2,0)</span>, exactly reproducing the result.</p>"
    }
   ]
  },
@@ -411,6 +434,12 @@ Feynman.add('2-02', 'lessons', [
     "body": "<p>Memorized identities are not magic erasers for singularities, boundaries, or topology. Always state where the field is smooth and which region is included. A local derivative result and a global integral can appear contradictory only when their domains or hypotheses have been mismatched.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · A constant radial component",
+    "kind": "check",
+    "body": "<p>For <span class=\"fl-inline\">r&gt;0</span> the field <span class=\"fl-inline\">\\mathbf A=A_0\\hat{\\mathbf r}</span> has a constant spherical radial component. Is its divergence zero? Use the flux through a thin spherical shell to test the answer.</p>",
+    "answer": "<p>The outer face at <span class=\"fl-inline\">r+\\delta r</span> has a larger area than the inner face at <span class=\"fl-inline\">r</span>. The outward normal of the shell points toward the origin at the inner boundary. The difference of fluxes is</p><span class=\"fl-display\">\\Delta\\Phi=4\\pi A_0[(r+\\delta r)^2-r^2].</span><p>Divide by the shell volume to first order, <span class=\"fl-inline\">4\\pi r^2\\delta r</span>, and let the thickness tend to zero. Spherical symmetry gives the same result everywhere at radius <span class=\"fl-inline\">r</span>.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf A=\\frac{2A_0}{r}.</span><p>Constancy of <span class=\"fl-inline\">A_r</span> alone misses the growing area. A radial field with zero divergence for <span class=\"fl-inline\">r&gt;0</span> instead needs <span class=\"fl-inline\">r^2 A_r</span> constant.</p>"
    }
   ]
  },
