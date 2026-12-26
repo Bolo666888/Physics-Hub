@@ -55,7 +55,7 @@ Feynman.add('1-45', 'lessons', [
     "heading": "Self-check · Where did the attraction energy go?",
     "kind": "check",
     "body": "<p>Two fluids have the same <span class=\"fl-inline\">b</span> and different positive <span class=\"fl-inline\">a</span> in <span class=\"fl-inline\">P=RT/(V-b)-a/V^2</span>. For an identical reversible isothermal expansion, they absorb the same heat. Which one does less work?</p>",
-    "answer": "<p>The larger <span class=\"fl-inline\">a</span> lowers pressure at every volume, so that fluid does less work. The difference stays in the fluid as internal energy. Indeed <span class=\"fl-inline\">\\Delta U=a(1/V_1-1/V_2)</span> is larger for larger <span class=\"fl-inline\">a</span> when <span class=\"fl-inline\">V_2&gt;V_1</span>.</p>"
+    "answer": "<p>Write <span class=\"fl-inline\">a_2&gt;a_1</span>. Fluid 2 has lower pressure throughout the isothermal expansion. Integrate the pressure difference with the convention that expansion work by the fluid is positive,</p><span class=\"fl-display\">W_2-W_1=-(a_2-a_1)\\left(\\frac1{V_1}-\\frac1{V_2}\\right)&lt;0.</span><p>The common <span class=\"fl-inline\">RT/(V-b)</span> term cancels. Since the heat absorbed is the same, the work difference stays in the fluid with the larger attraction parameter as extra internal energy. Its increase is <span class=\"fl-inline\">\\Delta U_2=a_2(1/V_1-1/V_2)</span>.</p>"
    }
   ]
  },
@@ -114,7 +114,7 @@ Feynman.add('1-45', 'lessons', [
     "heading": "Self-check · Zero voltage slope",
     "kind": "check",
     "body": "<p>An equilibrated rigid cell would deliver <span class=\"fl-inline\">1.20\\,\\mathrm J</span> per coulomb at its present state. Its open-circuit voltage is locally independent of temperature. What are the reversible heat and internal-energy changes when it delivers a small charge of <span class=\"fl-inline\">2.0\\,\\mathrm{mC}</span> isothermally?</p>",
-    "answer": "<p>The zero slope implies zero reversible heat to first order. Electrical work leaves the cell, so <span class=\"fl-inline\">\\Delta U\\simeq-E\\Delta Z=-(1.20)(0.0020)\\,\\mathrm J=-2.4\\,\\mathrm{mJ}</span>. A finite-current experiment could still generate heat internally.</p>"
+    "answer": "<p>At this state the temperature slope of the reversible voltage vanishes, so the reversible heat transfer is zero to first order. Take <span class=\"fl-inline\">\\Delta Z&gt;0</span> as charge delivered. Electrical work leaves the cell,</p><span class=\"fl-display\">\\Delta U\\simeq Q_{\\rm rev}-E\\Delta Z=-(1.20)(0.0020)\\,\\mathrm J=-2.4\\,\\mathrm{mJ}.</span><p>The negative sign describes the cell's energy change. The external circuit receives <span class=\"fl-inline\">2.4\\,\\mathrm{mJ}</span>. A finite current can still generate heat through internal dissipation.</p>"
    }
   ]
  },

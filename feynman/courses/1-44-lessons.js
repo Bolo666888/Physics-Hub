@@ -145,7 +145,7 @@ Feynman.add('1-44', 'lessons', [
     "heading": "Self-check · A proposal below the reversible limit",
     "kind": "check",
     "body": "<p>Keep the same two baths and <span class=\"fl-inline\">2.00\\ \\mathrm{kJ}</span> input. A second proposal delivers only <span class=\"fl-inline\">0.90\\ \\mathrm{kJ}</span>. If it is coupled to the same reversed engine, what must be supplied from outside, and where does that energy go?</p>",
-    "answer": "<p>The proposal rejects <span class=\"fl-inline\">1.10\\ \\mathrm{kJ}</span> to the cold bath. The reversed engine removes <span class=\"fl-inline\">1.00\\ \\mathrm{kJ}</span> from it and needs <span class=\"fl-inline\">1.00\\ \\mathrm{kJ}</span> of work. The hot exchanges cancel, and the remaining work deficit is <span class=\"fl-inline\">0.10\\ \\mathrm{kJ}</span>. Supplying this work externally leaves <span class=\"fl-inline\">0.10\\ \\mathrm{kJ}</span> in the cold bath. Ordinary work dissipation is consistent with the second law.</p>"
+    "answer": "<p>The proposed engine rejects <span class=\"fl-inline\">2.00-0.90=1.10\\,\\mathrm{kJ}</span> to the cold bath. The reversed engine removes <span class=\"fl-inline\">1.00\\,\\mathrm{kJ}</span> from that bath, consumes <span class=\"fl-inline\">1.00\\,\\mathrm{kJ}</span> of work and restores the full <span class=\"fl-inline\">2.00\\,\\mathrm{kJ}</span> to the hot bath. The net exchanges are</p><span class=\"fl-display\">W_{\\rm in}=(1.00-0.90)\\,\\mathrm{kJ}=0.10\\,\\mathrm{kJ},</span><span class=\"fl-display\">Q_{\\rm to\\,cold}=(1.10-1.00)\\,\\mathrm{kJ}=0.10\\,\\mathrm{kJ}.</span><p>An external drive must supply the shortfall. The combined device dissipates that work into the cold bath, which is compatible with the second law.</p>"
    }
   ]
  },
@@ -332,7 +332,7 @@ Feynman.add('1-44', 'lessons', [
     "heading": "Self-check · Testing a larger work claim",
     "kind": "check",
     "body": "<p>For the same two bodies, an inventor claims <span class=\"fl-inline\">3.00\\,\\mathrm{kJ}</span> of work with no other external change. What common final temperature would energy conservation require, and why is it impossible?</p>",
-    "answer": "<p>Energy balance gives <span class=\"fl-inline\">T_f=(400+225-3000/100)/2=297.5\\,\\mathrm K</span>. This is below the geometric mean of <span class=\"fl-inline\">300\\,\\mathrm K</span>, so <span class=\"fl-inline\">C\\ln[T_f^2/(T_HT_C)]&lt;0</span>. The proposed combined entropy change is negative.</p>"
+    "answer": "<p>Delivering work lowers the combined energy of the two bodies by <span class=\"fl-inline\">3000\\,\\mathrm J</span>. With identical heat capacities of <span class=\"fl-inline\">100\\,\\mathrm{J/K}</span> the common temperature required by the first law is</p><span class=\"fl-display\">T_f=\\frac{400+225-3000/100}{2}\\,\\mathrm K=297.5\\,\\mathrm K.</span><p>This falls below the geometric mean of <span class=\"fl-inline\">300\\,\\mathrm K</span>. Integrating <span class=\"fl-inline\">C\\,dT/T</span> for both bodies gives</p><span class=\"fl-display\">\\Delta S=200\\,\\mathrm{J/K}\\,\\ln\\frac{297.5}{300}\\approx-1.67\\,\\mathrm{J/K}.</span><p>The proposed cycle leaves no other entropy change. It therefore violates the second law. The reversible upper bound is <span class=\"fl-inline\">2.50\\,\\mathrm{kJ}</span>.</p>"
    }
   ]
  },
