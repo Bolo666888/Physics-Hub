@@ -331,8 +331,8 @@ Feynman.add('2-26', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">F'^{\\mu\\nu}=\\Lambda^\\mu{}_\\alpha F^{\\alpha\\nu}</span> only",
     "<span class=\"fl-inline\">F'^{\\mu\\nu}=\\Lambda^\\mu{}_\\alpha\\Lambda^\\nu{}_\\beta F^{\\alpha\\beta}</span>",
-    "<span class=\"fl-inline\">F'=F</span> component by component",
-    "<span class=\"fl-inline\">F'^\\mu=\\Lambda^\\mu{}_\\nu F^\\nu</span>"
+    "<span class=\"fl-inline\">F'=\\Lambda F\\Lambda^{-1}</span> with both indices of <span class=\"fl-inline\">F</span> raised",
+    "<span class=\"fl-inline\">F'=\\Lambda^{\\mathsf T}F\\Lambda</span> for every Lorentz transformation"
    ],
    "section": "3"
   },
@@ -366,8 +366,8 @@ Feynman.add('2-26', 'practice', {
    "prompt": "<p>At an event where <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B\\ne0</span>, what follows for all inertial observers?</p>",
    "choices": [
     "The fields must be perpendicular.",
-    "A plane-wave frame exists.",
-    "Both fields vanish in every frame.",
+    "A frame exists with the fields of a single traveling vacuum wave.",
+    "There is a frame with one field parallel to the boost and the other purely transverse to it.",
     "No inertial frame can make either field vanish."
    ],
    "section": "3"
@@ -375,23 +375,23 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>If <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B=0</span> and <span class=\"fl-inline\">E^2&gt;c^2 B^2</span> at a given event, which frame can be found?</p>",
+   "prompt": "<p>Consider perpendicular fields at one event with <span class=\"fl-inline\">E=2cB&gt;0</span>. Which field configuration can an inertial observer measure there?</p>",
    "choices": [
     "A frame where both fields vanish.",
     "A frame with <span class=\"fl-inline\">\\mathbf E'=\\mathbf0</span>.",
-    "A frame with <span class=\"fl-inline\">\\mathbf B'=\\mathbf0</span>.",
-    "Only a frame moving faster than light."
+    "A purely electric field of magnitude <span class=\"fl-inline\">\\sqrt3\\,cB</span>.",
+    "Perpendicular fields with <span class=\"fl-inline\">E'=cB'&gt;0</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>Why can no finite boost remove one field of a nonzero vacuum plane wave?</p>",
+   "prompt": "<p>Why can no finite boost remove either field at an event where a vacuum plane wave is nonzero?</p>",
    "choices": [
-    "Plane waves have no fields.",
-    "The fields are parallel.",
-    "Lorentz transformations do not apply to light.",
+    "The individual field magnitudes are invariant.",
+    "The scalar product of the fields is nonzero.",
+    "Only the propagation direction can change, since the field energy density is invariant.",
     "Both invariants are zero while the wave remains nonzero."
    ],
    "section": "3"
@@ -399,24 +399,24 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-34",
    "page": 12,
-   "prompt": "<p>In SI, what first-order contribution to the electric field is measured by an observer moving slowly with velocity <span class=\"fl-inline\">\\mathbf v</span> through a magnetic field?</p>",
+   "prompt": "<p>In SI, which first-order correction to the lab electric field is measured by an observer moving slowly with velocity <span class=\"fl-inline\">\\mathbf v</span> relative to the lab?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span>",
-    "<span class=\"fl-inline\">\\mathbf v\\cdot\\mathbf B</span>",
-    "<span class=\"fl-inline\">B/c^2</span> added as a scalar",
-    "<span class=\"fl-inline\">\\gamma^2\\mathbf E</span> alone"
+    "<span class=\"fl-inline\">\\mathbf B\\times\\mathbf v</span>",
+    "<span class=\"fl-inline\">\\mathbf v\\times\\mathbf B/c</span>",
+    "<span class=\"fl-inline\">(\\gamma-1)\\mathbf E_\\perp</span> alone"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>What should be checked after a field transformation?</p>",
+   "prompt": "<p>Which set of tests would check the signs, units and spacetime interpretation of a proposed field transformation most thoroughly?</p>",
    "choices": [
     "Both invariants, the inverse boost, units, and the same-event condition.",
-    "Only the electric magnitude.",
-    "Nothing if tensor notation was used.",
-    "Only whether gamma appears."
+    "Compare only the electric and magnetic magnitudes with their unprimed values.",
+    "Check only <span class=\"fl-inline\">E^2-c^2B^2</span> and <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B</span>.",
+    "Check that the formula becomes the identity at zero velocity."
    ],
    "section": "3"
   },

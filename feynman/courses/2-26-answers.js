@@ -274,9 +274,9 @@ Feynman.add('2-26', 'answers', {
   "page": 16,
   "why": "<p>Both indices of <span class=\"fl-inline\">F^{\\mu\\nu}</span> are raised, so each receives one Lorentz transformation. For an <span class=\"fl-inline\">x</span> boost the <span class=\"fl-inline\">y</span> index stays fixed while the <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">1</span> entries mix.</p><span class=\"fl-display\">F'^{02}=\\gamma(F^{02}-\\beta F^{12})</span><span class=\"fl-display\">F'^{12}=\\gamma(F^{12}-\\beta F^{02})</span><p>This is the pair that mixes <span class=\"fl-inline\">E_y</span> and <span class=\"fl-inline\">B_z</span>.</p>",
   "other": {
-   "A": "<p>The second index is not transformed.</p>",
-   "C": "<p>A complete contraction such as <span class=\"fl-inline\">F_{\\mu\\nu}F^{\\mu\\nu}</span> is invariant. The individual entries generally change.</p>",
-   "D": "<p>That is a vector transformation with one index.</p>"
+   "A": "<p>The second index still labels a component in the original frame. Transforming one index alone generally destroys the antisymmetry expected in the new frame.</p>",
+   "C": "<p>A similarity transformation acts on an array with one index raised and one lowered. Two upper indices require <span class=\"fl-inline\">\\Lambda F\\Lambda^{\\mathsf T}</span> in matrix notation.</p>",
+   "D": "<p>Pure boosts in standard axes have symmetric matrices and can mask this transpose error. A spatial rotation distinguishes this order from the one appropriate to two raised indices.</p>"
   }
  },
  "MCQ-29": {
@@ -284,9 +284,9 @@ Feynman.add('2-26', 'answers', {
   "page": 16,
   "why": "<p>Contract the field tensor with its lowered version. The mixed and spatial entries contribute with opposite signs.</p><span class=\"fl-display\">F_{\\mu\\nu}F^{\\mu\\nu}=2(B^2-E^2/c^2)</span><p>Multiplying by <span class=\"fl-inline\">-c^2/2</span> gives the required invariant. For a vacuum plane wave <span class=\"fl-inline\">E=cB</span>, so it vanishes at every phase.</p>",
   "other": {
-   "A": "<p>A field component is frame dependent.</p>",
-   "B": "<p>That is energy-density-like and changes under boosts.</p>",
-   "D": "<p>This is not a scalar contraction.</p>"
+   "A": "<p>This component stays fixed for an <span class=\"fl-inline\">x</span> boost. A transverse boost of a pure field initially along <span class=\"fl-inline\">x</span> changes it by a factor <span class=\"fl-inline\">\\gamma</span>.</p>",
+   "B": "<p>This sum is proportional to the standard field energy density. A transverse boost of a purely electric configuration increases the electric contribution and adds a magnetic one.</p>",
+   "D": "<p>For a plane wave propagating along a boost, both magnitudes acquire the same Doppler factor. Their sum retains the factor instead of canceling it.</p>"
   }
  },
  "MCQ-30": {
@@ -294,9 +294,9 @@ Feynman.add('2-26', 'answers', {
   "page": 17,
   "why": "<p>The contraction of the field tensor with its dual is proportional to <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B</span>. This pseudoscalar is unchanged under boosts and ordinary rotations. A nonzero value immediately rules out every frame with a purely electric or purely magnetic field.</p>",
   "other": {
-   "A": "<p>Even for a plane wave, where the sum is <span class=\"fl-inline\">2E</span>, the amplitude and this sum change under a boost along the wave.</p>",
-   "C": "<p>That is a vector related to energy flow.</p>",
-   "D": "<p>Gauss's law makes this proportional to the charge density, which can mix with current under a boost.</p>"
+   "A": "<p>A transverse boost of a pure electric field produces a magnetic field and increases the electric magnitude. Both changes raise this sum.</p>",
+   "C": "<p>A pure electric field has zero cross product. After a transverse boost the new electric and magnetic fields are perpendicular and both nonzero.</p>",
+   "D": "<p>Electric divergence measures charge density by Gauss's law. Density mixes with the longitudinal current under a boost, so it is observer dependent.</p>"
   }
  },
  "MCQ-31": {
@@ -304,19 +304,19 @@ Feynman.add('2-26', 'answers', {
   "page": 17,
   "why": "<p>If one field vanished in some frame, the scalar product there would be zero. That contradicts invariance under boosts. For example, parallel nonzero fields give <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B=EB</span> and cannot be separated into a pure field by changing observers.</p>",
   "other": {
-   "A": "<p>A nonzero dot product means they are not perpendicular.</p>",
-   "B": "<p>Plane waves have zero dot invariant.</p>",
-   "C": "<p>That contradicts the nonzero invariant.</p>"
+   "A": "<p>Perpendicular fields would have a vanishing scalar product. The nonzero value measured in the first frame survives every boost.</p>",
+   "B": "<p>In a single vacuum plane wave <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B=0</span>. A boost of these fields must retain the original nonzero product.</p>",
+   "C": "<p>One longitudinal and one purely transverse vector are orthogonal. That would erase the measured nonzero scalar product.</p>"
   }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 18,
-  "why": "<p>For perpendicular fields the velocity <span class=\"fl-inline\">\\mathbf v=c^2\\mathbf E\\times\\mathbf B/E^2</span> has speed <span class=\"fl-inline\">c^2B/E&lt;c</span> under the stated inequality. Its mixing term cancels the magnetic field. Reversing the inequality instead allows <span class=\"fl-inline\">\\mathbf v=\\mathbf E\\times\\mathbf B/B^2</span> to cancel the electric field.</p>",
+  "why": "<p>To cancel <span class=\"fl-inline\">\\mathbf B</span>, choose a boost in the direction of <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span>. Its velocity is <span class=\"fl-inline\">\\mathbf v=c^2\\mathbf E\\times\\mathbf B/E^2</span>. Perpendicularity gives <span class=\"fl-inline\">\\mathbf v\\times\\mathbf E=c^2\\mathbf B</span>, so the transverse magnetic field transforms to zero.</p><span class=\"fl-display\">\\frac{v}{c}=\\frac{cB}{E}=\\frac12</span><p>The remaining electric field follows from the first invariant.</p><span class=\"fl-display\">E'^2=E^2-c^2 B^2=3c^2 B^2</span><p>For the opposite inequality, <span class=\"fl-inline\">E&lt;cB</span> with the fields still perpendicular, a boost at <span class=\"fl-inline\">\\mathbf v=\\mathbf E\\times\\mathbf B/B^2</span> instead removes the electric field.</p>",
   "other": {
-   "A": "<p>The positive invariant forbids both zero.</p>",
-   "B": "<p>That would make the first invariant negative.</p>",
-   "D": "<p>The required speed divided by <span class=\"fl-inline\">c</span> is <span class=\"fl-inline\">cB/E</span>, less than one for these fields.</p>"
+   "A": "<p>Here <span class=\"fl-inline\">E^2-c^2B^2=3c^2B^2&gt;0</span>. If both fields vanished this invariant would be zero.</p>",
+   "B": "<p>Without an electric field the first invariant would be <span class=\"fl-inline\">-c^2B'^2\\leq0</span>. It cannot equal the positive value measured here.</p>",
+   "D": "<p>Equal electric and scaled magnetic magnitudes would give zero for the first invariant. Orthogonality alone cannot guarantee that equality.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('2-26', 'answers', {
   "page": 18,
   "why": "<p>In a vacuum plane wave <span class=\"fl-inline\">E=cB</span> and the fields are perpendicular. Removing one while preserving <span class=\"fl-inline\">E^2-c^2B^2=0</span> would force both to vanish. An invertible boost cannot erase a nonzero tensor. For a boost along propagation both amplitudes scale by the positive factor</p><span class=\"fl-display\">\\sqrt{\\frac{1-\\beta}{1+\\beta}},\\qquad |\\beta|&lt;1 .</span>",
   "other": {
-   "A": "<p>They have transverse electric and magnetic fields.</p>",
-   "B": "<p>They are perpendicular.</p>",
-   "C": "<p>They do; no rest frame moves at <i>c</i>.</p>"
+   "A": "<p>Moving along the direction of travel redshifts the wave and lowers both amplitudes. They can become very small without vanishing under a finite boost.</p>",
+   "B": "<p>Transverse plane-wave fields are perpendicular, so this product is zero. By itself a zero product would also allow a purely electric field.</p>",
+   "C": "<p>Boost along propagation and the direction stays fixed while the energy density changes by the square of the amplitude factor.</p>"
   }
  },
  "MCQ-34": {
@@ -334,19 +334,19 @@ Feynman.add('2-26', 'answers', {
   "page": 18,
   "why": "<p>At low speed <span class=\"fl-inline\">\\gamma\\simeq1</span> and the leading change of electric field is <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span>. For a rod of length <span class=\"fl-inline\">L</span> aligned with this cross product and moving perpendicular to a uniform field, the motional emf has magnitude <span class=\"fl-inline\">vBL</span>.</p>",
   "other": {
-   "B": "<p>A scalar cannot be added to electric field.</p>",
-   "C": "<p>Vector structure and velocity are missing.</p>",
-   "D": "<p>This omits mixing and is not leading order.</p>"
+   "B": "<p>Consider a charge at rest with the observer. In the lab its magnetic force is <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>, giving the opposite sign to this reversed product.</p>",
+   "C": "<p>The product of a speed and a field in teslas already has units of electric field in SI. The extra division by <span class=\"fl-inline\">c</span> changes those units.</p>",
+   "D": "<p>The factor <span class=\"fl-inline\">\\gamma-1</span> starts at order <span class=\"fl-inline\">v^2/c^2</span>. For a purely magnetic lab field this proposal would even miss the leading electric field entirely.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Transform the event along with the fields. Compare <span class=\"fl-inline\">E^2-c^2B^2</span> and <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf B</span> in both frames, then apply the inverse boost. A useful electric residual in field units is</p><span class=\"fl-display\">R_E=|\\mathbf E_{\\rm back}-\\mathbf E| .</span><p>Test the magnetic residual separately. Both should fall to rounding error for an exact transformation of consistent data.</p>",
+  "why": "<p>Match the observation events, then check the units and both invariants. Use an independently constructed inverse boost, with the primed velocity convention stated explicitly. An electric residual in field units is </p><span class=\"fl-display\">R_E=|\\mathbf E_{\\rm back}-\\mathbf E| .</span><p>Check the magnetic residual separately. For exact data both should vanish to rounding accuracy.</p><p>A consistent reversal of both boost signs could still pass a round trip. As a direction check, a frame moving along <span class=\"fl-inline\">+x</span> through a pure magnetic field along <span class=\"fl-inline\">+z</span> measures an electric field along <span class=\"fl-inline\">-y</span>.</p>",
   "other": {
-   "B": "<p>Electric magnitude can change even when both invariants are preserved. A small error in one magnitude test cannot certify the magnetic sign.</p>",
-   "C": "<p>Index and convention errors remain possible.</p>",
-   "D": "<p>Gamma can appear in an incorrect formula.</p>"
+   "B": "<p>These magnitudes can change, and they omit the orientation of the induced fields. An incorrect sign on a purely induced component can pass a magnitude test.</p>",
+   "C": "<p>Applying the inverse boost in place of the forward one also preserves both invariants. A known direction case can detect the mistake.</p>",
+   "D": "<p>Either sign of the mixing term gives the identity when <span class=\"fl-inline\">\\mathbf v=0</span>. A finite boost of a pure field exposes that sign.</p>"
   }
  },
  "MCQ-36": {
