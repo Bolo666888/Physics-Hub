@@ -246,7 +246,7 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Multiply the real sinusoidal voltage and current and use the product-to-sum identity. One term oscillates at twice the driving frequency and averages to zero; the constant term is one half the product of peak amplitudes times the cosine of their phase difference. Using rms amplitudes removes the one-half. Algebraically the same result is the real part of voltage times conjugate current.</p>",
+    "body": "<p>Let <span class=\"fl-inline\">V,I</span> be rms magnitudes. Use <span class=\"fl-inline\">v(t)=\\sqrt2V\\cos(\\omega t+\\alpha)</span> and <span class=\"fl-inline\">i(t)=\\sqrt2I\\cos(\\omega t+\\beta)</span>. Apply the product-to-sum identity before averaging the instantaneous power.</p><span class=\"fl-display\">v(t)i(t)=VI[\\cos(\\alpha-\\beta)+\\cos(2\\omega t+\\alpha+\\beta)]</span><p>The second term averages to zero over a full period. The first gives <span class=\"fl-inline\">P=VI\\cos(\\alpha-\\beta)</span>. Complex conjugation of the current phasor produces this phase <b>difference</b>.</p><span class=\"fl-display\">\\widetilde V\\widetilde I^*=VI e^{i(\\alpha-\\beta)}=|\\widetilde I|^2(R+iX)</span><p>The imaginary part <span class=\"fl-inline\">Q=I^2X</span> gives the signed reactive power. A purely reactive element has zero mean power even though its instantaneous power can be large. With peak phasors the complex product needs an extra factor of one half.</p>",
     "heading": "Derivation"
    },
    {
@@ -280,6 +280,12 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The feeder carries the source current. Its Joule loss changes from <span class=\"fl-inline\">5^2R</span> to <span class=\"fl-inline\">4^2R</span>, so <span class=\"fl-inline\">16/25=0.64</span> remains. The 36 percent saving applies to the feeder loss. The load’s own real power is unchanged.</p>"
+   },
+   {
+    "heading": "Self-check · Move the zero of time",
+    "kind": "check",
+    "body": "<p>The rms voltage phasor is <span class=\"fl-inline\">120\\,\\mathrm V</span> and the current is <span class=\"fl-inline\">(4-3i)\\,\\mathrm A</span>. Both phasors are rotated by <span class=\"fl-inline\">60^\\circ</span> when the time reference changes. What happens to the real and reactive powers? What would go wrong without the conjugate?</p>",
+    "answer": "<p>Before the shift the complex power is</p><span class=\"fl-display\">\\widetilde S=120(4+3i)\\,\\mathrm{VA}=(480+360i)\\,\\mathrm{VA}.</span><p>After the shift the voltage contributes a factor <span class=\"fl-inline\">e^{i\\pi/3}</span> and the conjugated current contributes <span class=\"fl-inline\">e^{-i\\pi/3}</span>. They cancel. The load still absorbs <span class=\"fl-inline\">480\\,\\mathrm W</span> with <span class=\"fl-inline\">360\\,\\mathrm{var}</span> of reactive power. Without conjugation the product would rotate by <span class=\"fl-inline\">120^\\circ</span> merely because the clock was reset.</p>"
    }
   ]
  },
@@ -292,15 +298,15 @@ Feynman.add('2-22', 'lessons', [
     "body": "<p>What happens when a repeating series-shunt cell is extended many times? A ladder network is a bridge between a small lumped circuit and a distributed line. Its input impedance can approach a fixed value because removing the first cell leaves a network identical to the original infinite remainder.</p>"
    },
    {
-    "body": "<p>Take an infinite periodic ladder with series impedance <i>Z<sub>1</sub></i> followed by shunt impedance <i>Z<sub>2</sub></i>, repeated indefinitely. Let <i>Z<sub>in</sub></i> be the impedance looking into a cell. The network is linear and the chosen frequency lies in a range where each cell is lumped. Select the solution branch consistent with passivity and a finite positive-real input.</p><span class=\"fl-display\">Z_\\mathrm{in}=Z_1+\\frac{Z_2Z_\\mathrm{in}}{Z_2+Z_\\mathrm{in}}</span>",
+    "body": "<p>Form a cell from a series impedance <span class=\"fl-inline\">Z_1</span> followed by a shunt <span class=\"fl-inline\">Z_2</span>. Attach an identical infinite sequence of cells to its output. Assume linear lumped elements and denote the impedance looking into this repeated structure by <span class=\"fl-inline\">Z_{\\rm in}</span>. After the first series element the shunt is in parallel with the entire remaining ladder. Its input must therefore satisfy</p><span class=\"fl-display\">Z_\\mathrm{in}=Z_1+\\frac{Z_2Z_\\mathrm{in}}{Z_2+Z_\\mathrm{in}}</span><p>An infinite ladder also needs a physical condition at the distant end. In a propagating band choose the solution carrying energy away from the source. A useful way of selecting the response is to include small positive losses and then take the lossless limit.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>After the first series element, the shunt element is in parallel with the entire remaining ladder. Self-similarity makes the remainder's impedance equal to the original input impedance. Combining the parallel pair and then the series element gives a quadratic equation. Its two mathematical roots are not always both physical; limiting behavior and positive average power select the admissible branch.</p>",
+    "body": "<p>Put <span class=\"fl-inline\">Z=Z_{\\rm in}</span> and multiply the recurrence by <span class=\"fl-inline\">Z_2+Z</span>, assumed nonzero. Expanding <span class=\"fl-inline\">(Z-Z_1)(Z_2+Z)=Z_2Z</span> cancels the equal cross terms and leaves</p><span class=\"fl-display\">Z^2-Z_1 Z-Z_1Z_2=0.</span><p>The two algebraic candidates are</p><span class=\"fl-display\">Z=\\frac{Z_1\\pm\\sqrt{Z_1^2+4Z_1Z_2}}{2}.</span><p>For two positive resistances the positive root is the only passive choice. For purely imaginary elements the real parts of both candidates may vanish. Then passivity alone at that frequency need not distinguish the two. Check the spatial behavior of the chosen wave or continue from a weakly lossy model. In every case verify the original recurrence, especially near a singular denominator.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>Energy can propagate cell by cell into an infinite lossless ladder even when the input impedance is real. From the input, energy never returns because it travels toward ever more distant cells. A finite ladder eventually reflects energy from its termination, revealing the connection between iterative circuits, characteristic impedance, and wave propagation.</p>",
+    "body": "<p>An infinite lossless ladder can present a real part of impedance to the source. In a propagating band each cell passes energy onward. With no incoming wave from infinity the input supplies real power even though no element dissipates it.</p><p>A finite ladder can return power by reflection from its termination. If the termination equals the fixed-point impedance, adding a complete cell leaves the input exactly unchanged in the model. A mismatched, lossless finite ladder need not approach the infinite input at a single frequency as cells are added.</p>",
     "heading": "Physical interpretation"
    },
    {
@@ -330,6 +336,17 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The first cell ends in just its own shunt, giving <span class=\"fl-inline\">1+1=2\\,\\mathrm{k\\Omega}</span>. The next sees that value in parallel with its shunt, giving <span class=\"fl-inline\">1+2/3=1.667\\,\\mathrm{k\\Omega}</span>. A third gives <span class=\"fl-inline\">1.625\\,\\mathrm{k\\Omega}</span>. The distant open end has progressively less influence on the input.</p>"
+   },
+   {
+    "heading": "Worked Example · A lossless ladder with real input power",
+    "kind": "example",
+    "body": "<p>Each cell has a series inductor <span class=\"fl-inline\">L</span> followed by a shunt capacitor <span class=\"fl-inline\">C</span>. With <span class=\"fl-inline\">e^{i\\omega t}</span> phasors and no wave incident from infinity, find the input impedance at <span class=\"fl-inline\">\\omega=1/\\sqrt{LC}</span>.</p><p><b>Solution.</b> Here <span class=\"fl-inline\">Z_1=i\\omega L</span>, <span class=\"fl-inline\">Z_2=1/(i\\omega C)</span> and <span class=\"fl-inline\">Z_1Z_2=L/C</span>. Below the frequency <span class=\"fl-inline\">2/\\sqrt{LC}</span> the root with positive real part is</p><span class=\"fl-display\">Z=\\sqrt{\\frac LC-\\frac{\\omega^2L^2}{4}}+\\frac{i\\omega L}{2}.</span><p>At the specified frequency <span class=\"fl-inline\">\\omega L=\\sqrt{L/C}</span>. Therefore</p><span class=\"fl-display\">Z=\\frac{\\sqrt3+i}{2}\\sqrt{\\frac LC}.</span><p>For <span class=\"fl-inline\">L=1.0\\,\\mathrm{mH}</span> and <span class=\"fl-inline\">C=0.10\\,\\mu\\mathrm F</span>, this is about <span class=\"fl-inline\">(86.6+50.0i)\\,\\Omega</span>. A <span class=\"fl-inline\">0.10\\,\\mathrm A</span> rms input carries <span class=\"fl-inline\">0.866\\,\\mathrm W</span> along the ladder. The positive real part measures the transport of energy down the chain.</p>"
+   },
+   {
+    "heading": "Self-check · Follow the wave by one cell",
+    "kind": "check",
+    "body": "<p>At <span class=\"fl-inline\">\\omega=1/\\sqrt{LC}</span> in this ladder, what is the voltage ratio from one cell entrance to the next? Does the amplitude decrease?</p>",
+    "answer": "<p>The series inductor drops <span class=\"fl-inline\">i\\omega L\\widetilde I</span>, where <span class=\"fl-inline\">\\widetilde I=\\widetilde V_{\\rm in}/Z</span>. Hence</p><span class=\"fl-display\">\\frac{\\widetilde V_{\\rm next}}{\\widetilde V_{\\rm in}}=1-\\frac{i\\omega L}{Z}=\\frac12-i\\frac{\\sqrt3}{2}.</span><p>Its magnitude is one and its phase is <span class=\"fl-inline\">-60^\\circ</span>. In this ideal traveling wave each cell has the same voltage amplitude with an additional phase delay. An absorbing termination at the far end of a finite chain can receive the power.</p>"
    }
   ]
  },
