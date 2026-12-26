@@ -180,7 +180,7 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The acceleration term represents the rate of change of near-field momentum and diverges as <i>1/a</i>. After it is combined with bare mechanical inertia, the finite derivative-of-acceleration term remains. Sign conventions differ according to whether one writes the force exerted by the charge on the pusher or the force acting on the charge; the energy balance fixes the consistent convention.</p>",
+    "body": "<p>Let <span class=\"fl-inline\">a_s</span> denote the size of the charge distribution, reserving <span class=\"fl-inline\">a(t)=\\ddot x</span> for its acceleration. A retarded contribution samples motion a time <span class=\"fl-inline\">\\Delta t</span> earlier, with <span class=\"fl-inline\">\\Delta t</span> of order <span class=\"fl-inline\">a_s/c</span>. For smooth motion one can expand</p><span class=\"fl-display\">a(t-\\Delta t)=a(t)-\\Delta t\\,\\dot a(t)+O(\\Delta t^2).</span><p>The spherical model’s near-field momentum contributes an inertial reaction <span class=\"fl-inline\">-m_{\\rm em}a</span> with <span class=\"fl-inline\">m_{\\rm em}\\propto1/a_s</span>. One extra retardation factor can therefore leave a finite coefficient multiplying <span class=\"fl-inline\">\\dot a</span>. The numerical coefficient requires the field calculation. For the shell, <span class=\"fl-inline\">m_{\\rm em}a_s/c=q^2/(6\\pi\\epsilon_0c^3)\\equiv K</span>.</p><p>Insert the displayed self-force, acting on the charge, in <span class=\"fl-inline\">m_{\\rm bare}a=F_{\\rm ext}+F_{\\rm self}</span>. Keeping terms through <span class=\"fl-inline\">\\dot a</span> gives</p><span class=\"fl-display\">(m_{\\rm bare}+m_{\\rm em})a=F_{\\rm ext}+K\\dot a.</span><p>The inertial term is combined with the measured mass. The derivative term can remain finite as the size parameter shrinks. This is a low-speed expansion for motion varying slowly over a light-crossing time.</p>",
     "heading": "Derivation"
    },
    {
@@ -214,6 +214,12 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The impulse is <span class=\"fl-inline\">K\\int_0^T\\dot a\\,dt=K[a(T)-a(0)]=0</span>. Work weights each force contribution by the instantaneous velocity. During the negative-force part of this pulse the particle’s velocity is greater, so cancellation in impulse still permits a nonzero negative work.</p>"
+   },
+   {
+    "heading": "Self-check · Does an accelerating charge always feel a finite recoil term?",
+    "kind": "check",
+    "body": "<p>During part of a smooth pulse let the nonrelativistic acceleration be constant and nonzero at <span class=\"fl-inline\">a_0</span> for a time <span class=\"fl-inline\">T</span>. After including the inertial contribution in the mass, compare the work of <span class=\"fl-inline\">K\\dot a</span> over that interval with the radiated energy.</p>",
+    "answer": "<p>In the constant portion <span class=\"fl-inline\">\\dot a=0</span>, so the finite term does no work. Yet the integrated radiated energy is <span class=\"fl-inline\">Ka_0^2T</span>. The identity for the power also contains an endpoint term.</p><span class=\"fl-display\">K[av]_{\\rm start}^{\\rm end}=Ka_0(v_{\\rm end}-v_{\\rm start})=Ka_0^2T</span><p>The endpoint term balances the radiated energy over that portion. Over a full pulse with zero acceleration at both ends the endpoint term vanishes, and the changes in acceleration must be included when computing the work.</p>"
    }
   ]
  },
@@ -230,7 +236,7 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Start from the finite self-force term and multiply by velocity. Use <span class=\"fl-inline\">\\dot a\\,v=d(av)/dt-a^2</span>. The first contribution is a total derivative of near-field energy; the second supplies radiated power. Removing all self-action removes this necessary balance. Nonlinear or advanced-field proposals must then be judged not only by finiteness but also by causality, observed linearity, and their predictions.</p>",
+    "body": "<p>Put <span class=\"fl-inline\">K=q^2/(6\\pi\\epsilon_0 c^3)</span> and use acceleration <span class=\"fl-inline\">a=\\dot v</span>. The product rule gives <span class=\"fl-inline\">d(av)/dt=\\dot a\\,v+a^2</span>. Integrating the mechanical power of the finite self-force <span class=\"fl-inline\">K\\dot a</span> over a chosen interval therefore gives</p><span class=\"fl-display\">W_{\\rm self}=K[a v]_{t_1}^{t_2}-\\int_{t_1}^{t_2}K a^2\\,dt.</span><p>The integral is the nonrelativistic energy radiated away. The endpoint term accounts for reversible exchange with the near field. Its sign can be checked by assigning the near-field contribution <span class=\"fl-inline\">U_{\\rm near}=-Kav</span> up to a constant. Then <span class=\"fl-inline\">W_{\\rm self}=-\\Delta U_{\\rm near}-U_{\\rm rad}</span>.</p><p>A model that drops the self-force but keeps the same radiation needs another mechanism for this energy balance. A nonlinear field law must also recover the observed weak-field response. Proposals involving advanced fields require a specification of boundary conditions and of which events can influence an observation.</p>",
     "heading": "Derivation"
    },
    {
@@ -264,6 +270,12 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>At fixed nonzero velocity a positive constant <span class=\"fl-inline\">b</span> would keep extracting power <span class=\"fl-inline\">bv^2</span>. Uniform motion has <span class=\"fl-inline\">a=\\dot a=0</span>, so both the classical radiation power and the derivative self-force vanish. A velocity-only drag would also require specifying a preferred rest frame.</p>"
+   },
+   {
+    "heading": "Self-check · Keep the displacement amplitude fixed",
+    "kind": "check",
+    "body": "<p>The friction test in the worked example keeps the velocity amplitude fixed. Suppose instead that <span class=\"fl-inline\">x=x_0\\cos\\omega t</span> has fixed <span class=\"fl-inline\">x_0</span> when the frequency doubles. By what factors do mean Larmor power and the mean power lost to a fixed viscous drag increase?</p>",
+    "answer": "<p>The speed amplitude is <span class=\"fl-inline\">\\omega x_0</span> and the acceleration amplitude is <span class=\"fl-inline\">\\omega^2x_0</span>. Averaging their squares gives</p><span class=\"fl-display\">\\langle P_{\\rm rad}\\rangle=\\tfrac12 K\\omega^4x_0^2,\\qquad \\langle P_{\\rm drag}\\rangle=\\tfrac12 b\\omega^2x_0^2.</span><p>The increases are factors of <span class=\"fl-inline\">16</span> and <span class=\"fl-inline\">4</span>, respectively. The choice of fixed quantity changes the scaling of both predictions while leaving a factor-of-four discrepancy after the first-frequency fit.</p>"
    }
   ]
  },
@@ -280,7 +292,7 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For <i>r&gt;0</i>, spherical symmetry reduces the modified Helmholtz equation. Writing <i>u=rφ</i> gives <i>u''-μ<sup>2</sup>u=0</i>; the solution finite at infinity is <i>u ∝ e<sup>−μ r</sup></i>. Source normalization fixes the coefficient. The exponential suppresses the field beyond a few ranges, unlike the power-law Coulomb tail.</p>",
+    "body": "<p>For <span class=\"fl-inline\">r&gt;0</span> the source term vanishes. The radial Laplacian obeys <span class=\"fl-inline\">\\nabla^2\\phi=(r\\phi)''/r</span>. With <span class=\"fl-inline\">u=r\\phi</span> and <span class=\"fl-inline\">\\mu&gt;0</span> the equation becomes</p><span class=\"fl-display\">u''-\\mu^2u=0,\\qquad u=Ae^{-\\mu r}+Be^{\\mu r}.</span><p>Decay at infinity requires <span class=\"fl-inline\">B=0</span>. To set the normalization, integrate the original equation over a small ball of radius <span class=\"fl-inline\">b</span>.</p><span class=\"fl-display\">4\\pi b^2\\phi'(b)-4\\pi\\mu^2\\int_0^b\\phi(r)r^2\\,dr=-g</span><p>The volume integral vanishes as <span class=\"fl-inline\">b^2</span> because <span class=\"fl-inline\">\\phi\\sim A/r</span> near zero. The surface term tends to <span class=\"fl-inline\">-4\\pi A</span>, fixing <span class=\"fl-inline\">A=g/(4\\pi)</span>. The exponential suppresses the long-distance tail while leaving the original short-distance singularity. The length <span class=\"fl-inline\">\\mu^{-1}=\\hbar/(m_\\pi c)</span> uses the reduced Compton wavelength.</p>",
     "heading": "Derivation"
    },
    {
@@ -314,6 +326,12 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The normalized product inside the logarithm is <span class=\"fl-inline\">\\exp[-(r-r_0)/\\ell]</span>. The plot is a straight line with slope <span class=\"fl-inline\">-1/\\ell</span>. In the massless limit <span class=\"fl-inline\">\\ell</span> tends to infinity, leaving slope zero. Curvature in accurate data would call the single-range model into question.</p>"
+   },
+   {
+    "heading": "Self-check · What does the exponential change near the origin?",
+    "kind": "check",
+    "body": "<p>For <span class=\"fl-inline\">r\\ll\\ell</span>, compare the Yukawa potential with the massless potential <span class=\"fl-inline\">\\phi_C=g/(4\\pi r)</span>. Does a finite range make the potential finite at the source? What is the limiting <b>difference</b> of the two potentials?</p>",
+    "answer": "<p>Expand <span class=\"fl-inline\">e^{-r/\\ell}=1-r/\\ell+O(r^2/\\ell^2)</span>. Then</p><span class=\"fl-display\">\\phi-\\phi_C=\\frac{g}{4\\pi r}(e^{-r/\\ell}-1)\\longrightarrow-\\frac{g}{4\\pi\\ell}.</span><p>The difference is finite. Both individual potentials still contain the same <span class=\"fl-inline\">1/r</span> singularity. Changing the long-distance behavior has left the leading short-distance term intact.</p>"
    }
   ]
  },
