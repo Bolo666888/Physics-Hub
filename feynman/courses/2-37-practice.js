@@ -414,7 +414,7 @@ Feynman.add('2-37', 'practice', {
    "prompt": "<p>Since domain walls cost energy, why might a large ferromagnetic specimen still divide into smaller domains instead of becoming one uniform domain?</p>",
    "choices": [
     "A uniform domain always has the greatest exchange-energy penalty between parallel neighbors.",
-    "Stray-field energy can then become too large.",
+    "Subdivision can reduce a large stray-field energy by more than the cost of the new walls.",
     "Dividing the crystal eliminates all wall energy at once.",
     "Small domains are required because a large domain would violate magnetic flux conservation."
    ],
@@ -425,9 +425,9 @@ Feynman.add('2-37', 'practice', {
    "page": 11,
    "prompt": "<p>What energetic costs can offset the stray-field saving of forming closure domains?</p>",
    "choices": [
-    "A required increase in the elementary electron charge.",
-    "A complete loss of magnetic order in the entire specimen.",
-    "An externally supplied current that must circulate through each domain.",
+    "The decrease in the energy of the external field.",
+    "The compulsory destruction of order in every domain.",
+    "The power needed to maintain electric current in each domain.",
     "Additional wall and magnetoelastic energy."
    ],
    "section": "3"
@@ -450,7 +450,7 @@ Feynman.add('2-37', 'practice', {
    "prompt": "<p>Once favorable domains have grown as far as they can, what often dominates the approach to saturation in a field along a hard crystal axis?</p>",
    "choices": [
     "Creation of more equal-volume domains opposed to the field.",
-    "A reversal of the electron's intrinsic magnetic moment magnitude.",
+    "A necessary increase in the magnitude of each atomic moment.",
     "Rotation of magnetization toward the field.",
     "Thermal elimination of exchange order throughout the specimen."
    ],

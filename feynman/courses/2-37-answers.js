@@ -342,42 +342,82 @@ Feynman.add('2-37', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 20,
-  "why": "<p>A uniformly magnetized specimen can create a strong magnetic field outside itself. Subdivision can reduce this magnetostatic energy. In a sufficiently large specimen the saved field energy can outweigh the cost of the added walls.</p>"
+  "why": "<p>A uniformly magnetized specimen can create a strong magnetic field outside itself. Subdivision can reduce this magnetostatic energy. In a sufficiently large specimen the saved field energy can outweigh the cost of the added walls.</p>",
+  "other": {
+   "A": "<p>Ferromagnetic exchange favors parallel neighbors. The main cost of a uniform state here comes from the field associated with the specimen boundaries.</p>",
+   "C": "<p>Subdivision creates interfaces. Their positive energy is a reason to limit the total number of walls.</p>",
+   "D": "<p>A single-domain specimen can have a perfectly continuous magnetic flux with return paths through the surrounding space.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 21,
-  "why": "<p>The closure pattern introduces extra interfaces across which spins turn. Magnetostriction can favor different strains in adjacent orientations, and elastic compatibility then costs energy. The preferred pattern minimizes the total of these contributions.</p>"
+  "why": "<p>The closure pattern introduces extra interfaces across which spins turn. Magnetostriction can favor different strains in adjacent orientations, and elastic compatibility then costs energy. The preferred pattern minimizes the total of these contributions.</p>",
+  "other": {
+   "A": "<p>The magnetostatic energy released by reducing the exterior field favors closure. This saving enters the energy balance with the opposite sign to a cost.</p>",
+   "B": "<p>Ordering can remain strong inside each closure domain. Most of the mismatch between neighbors is confined to the walls.</p>",
+   "C": "<p>A static pattern of bound magnetic moments can direct the flux through the specimen without a supply of transport current.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Stress modifies the energy differences among domain orientations. The changed energy can favor wall motion in one direction and obstruct it in another. Initial permeability and coercive field can therefore shift. The sign depends on stress direction and magnetostriction.</p>"
+  "why": "<p>Stress modifies the energy differences among domain orientations. The changed energy can favor wall motion in one direction and obstruct it in another. Initial permeability and coercive field can therefore shift. The sign depends on stress direction and magnetostriction.</p>",
+  "other": {
+   "A": "<p>A mechanical load acts on the material and its preferred orientations. It leaves the permeability of empty space unchanged.</p>",
+   "C": "<p>A stress can raise some barriers and lower others. Remaining pinning and irreversible jumps can still give a finite area.</p>",
+   "D": "<p>At the same applied field the load can favor a different domain strain. This alters the relative energies even with an unchanged coil current.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Wall displacement can favor the best available easy-axis orientation. Reaching the larger hard-axis projection then requires the local magnetization to rotate away from that easy axis against the anisotropy energy.</p>"
+  "why": "<p>Wall displacement can favor the best available easy-axis orientation. Reaching the larger hard-axis projection then requires the local magnetization to rotate away from that easy axis against the anisotropy energy.</p>",
+  "other": {
+   "A": "<p>An extra volume pointing against the field lowers the longitudinal component of the sample moment. That takes it farther from saturation.</p>",
+   "B": "<p>Even if each moment retains its size, its projection can grow as the angle to the field decreases.</p>",
+   "D": "<p>Heating past the ordering temperature would disrupt the domains. A field can bring an ordered specimen to saturation at fixed temperature.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 23,
-  "why": "<p>A defect or strained region can lower the energy of a wall sitting there. Moving away then costs energy. An applied field may have to exceed a local threshold before a jump occurs.</p>"
+  "why": "<p>A defect or strained region can lower the energy of a wall sitting there. Moving away then costs energy. An applied field may have to exceed a local threshold before a jump occurs.</p>",
+  "other": {
+   "A": "<p>Eliminating defects and strain gradients removes common causes of variations in wall energy. It generally promotes smoother motion.</p>",
+   "B": "<p>A constant wall energy has zero position derivative. A wall in such a region has no preferred site from this term.</p>",
+   "C": "<p>A uniform bulk region lacks the changes in material properties that can create a local energy well for a wall.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 23,
-  "why": "<p>One traversal of the loop loses <span class=\"fl-inline\">V|\\oint H\\,dB|</span> joules for uniform volume <span class=\"fl-inline\">V</span>. There are <span class=\"fl-inline\">f</span> such traversals each second. The product <span class=\"fl-inline\">fV|\\oint H\\,dB|</span> is the average power in watts.</p>"
+  "why": "<p>One traversal of the loop loses <span class=\"fl-inline\">V|\\oint H\\,dB|</span> joules for uniform volume <span class=\"fl-inline\">V</span>. There are <span class=\"fl-inline\">f</span> such traversals each second. The product <span class=\"fl-inline\">fV|\\oint H\\,dB|</span> is the average power in watts.</p>",
+  "other": {
+   "A": "<p>Loop area already has units of energy per volume. Dividing again by volume introduces a second inverse volume.</p>",
+   "B": "<p>Dividing by frequency multiplies the cycle energy by its duration. Doubling the rate of identical cycles must double the power.</p>",
+   "D": "<p>A cross section alone misses the length of the cycling region and how often it traverses the loop.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Transformer cores undergo repeated reversals, for which narrow loops help limit energy loss. A magnetic shield can exploit high permeability to offer a low-reluctance path for flux. Frequency and saturation level also matter when choosing a material.</p>"
+  "why": "<p>Transformer cores undergo repeated reversals, for which narrow loops help limit energy loss. A magnetic shield can exploit high permeability to offer a low-reluctance path for flux. Frequency and saturation level also matter when choosing a material.</p>",
+  "other": {
+   "B": "<p>A magnet that faces a large opposing field needs a high resistance to reversal. A soft material can be demagnetized easily.</p>",
+   "C": "<p>Long-term storage calls for a barrier high enough to protect the bit against thermal activation and stray fields.</p>",
+   "D": "<p>Retaining a strong field without a drive requires a stable remanent state. Easy reversal can let the demagnetizing field erase it.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Strong anisotropy increases the cost of rotating away from an easy axis. Carefully controlled grains or precipitates can hinder nucleation and growth of reversed regions. The useful strategy depends on which reversal mechanism dominates.</p>"
+  "why": "<p>Strong anisotropy increases the cost of rotating away from an easy axis. Carefully controlled grains or precipitates can hinder nucleation and growth of reversed regions. The useful strategy depends on which reversal mechanism dominates.</p>",
+  "other": {
+   "B": "<p>Weak anisotropy lowers the cost of rotation. Freely moving walls also let an unfavorable domain shrink under a weak field.</p>",
+   "C": "<p>Once a reversed domain exists, a free wall can let it expand. That gives the magnet an easy reversal path.</p>",
+   "D": "<p>Easy nucleation supplies many reversed regions and mobile walls let them spread. Both changes tend to reduce the switching field.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "B",
