@@ -96,7 +96,7 @@ Feynman.add('1-07', 'answers', {
   "other": {
    "A": "<p>Gravity weakens, rather than strengthens, with increased separation.</p>",
    "C": "<p>That would be an inverse-first-power law.</p>",
-   "D": "<p>That would be inverse-cube.</p>"
+   "D": "<p>The factor <span class=\"fl-inline\">1/27=1/3^3</span> would follow from an inverse cube. For point masses the force contains two inverse powers of separation.</p>"
   }
  },
  "MCQ-11": {
@@ -154,9 +154,9 @@ Feynman.add('1-07', 'answers', {
   "page": 6,
   "why": "<p>Kepler's third law gives <span class=\"fl-inline\">T^2\\propto r^3</span> for circular orbits around one dominant mass. Form the ratio before taking a square root.</p><span class=\"fl-display\">\\frac{T'}{T}=\\sqrt{\\left(\\frac{9r}{r}\\right)^3}=27.</span><p>The circumference increases ninefold while the speed drops to one third, giving the same factor.</p>",
   "other": {
-   "A": "<p>This uses <i>T∝√(r)</i>.</p>",
-   "B": "<p>This assumes <i>T∝ r</i>.</p>",
-   "C": "<p>There is no factor of <i>2</i> in the scaling ratio.</p>"
+   "A": "<p>The speed falls to one third. A threefold increase in travel time accounts for that change alone and misses the longer circumference.</p>",
+   "B": "<p>A ninefold increase accounts for the new distance at unchanged speed. Circular speed also decreases as <span class=\"fl-inline\">1/\\sqrt r</span>.</p>",
+   "C": "<p>Combining a ninefold circumference with an eighteenfold period implies half the original speed. Circular force balance gives <span class=\"fl-inline\">v'/v=\\sqrt{1/9}=1/3</span>.</p>"
   }
  },
  "MCQ-17": {
@@ -274,7 +274,7 @@ Feynman.add('1-07', 'answers', {
   "page": 8,
   "why": "<p>Suppose the readout contains a fixed offset <span class=\"fl-inline\">\\theta_0</span> and the gravitational deflection is <span class=\"fl-inline\">\\pm\\theta_g</span>. Subtract the readings for the two source configurations.</p><span class=\"fl-display\">\\theta_+-\\theta_-=(\\theta_0+\\theta_g)</span><span class=\"fl-display\">{}-(\\theta_0-\\theta_g)=2\\theta_g.</span><p>Half the difference isolates the signal if the offset stays constant through the reversal.</p>",
   "other": {
-   "A": "<p>Added charge increases electrostatic contamination.</p>",
+   "A": "<p>Added charge makes the balance respond to stray electric fields. It offers no measurement of the fixed angular offset.</p>",
    "B": "<p>A single configuration cannot reliably distinguish gravitational deflection from a fixed zero offset.</p>",
    "C": "<p>Air currents and vibration would increase noise and bias.</p>"
   }
@@ -336,7 +336,7 @@ Feynman.add('1-07', 'answers', {
   "other": {
    "A": "<p>Positive and negative electric charges exist, but ordinary negative mass has not been observed.</p>",
    "C": "<p>Electric influence can be screened through charge rearrangement; gravity cannot be conventionally shielded.</p>",
-   "D": "<p>Their elementary-particle strengths differ enormously.</p>"
+   "D": "<p>For electrons the ratio of the two force magnitudes is <span class=\"fl-inline\">k_e e^2/(Gm_e^2)</span>, about <span class=\"fl-inline\">4\\times10^{42}</span>. Only the distance dependence is shared.</p>"
   }
  },
  "MCQ-35": {
@@ -345,7 +345,7 @@ Feynman.add('1-07', 'answers', {
   "why": "<p>Write the magnitudes for the same separation <span class=\"fl-inline\">r</span>. Dividing them removes the shared geometric factor.</p><span class=\"fl-display\">\\frac{k_e e^2/r^2}{Gm_e^2/r^2}=\\frac{k_e e^2}{Gm_e^2}.</span><p>For example, doubling <span class=\"fl-inline\">r</span> reduces each force to one quarter, leaving the ratio unchanged.</p>",
   "other": {
    "B": "<p>Rest mass does not scale with separation in this comparison.</p>",
-   "C": "<p>Coulomb force depends on <i>1/r<sup>2</sup></i>.</p>",
+   "C": "<p>Doubling separation reduces the electric force to one quarter. The gravitational force falls by the same factor, leaving their ratio unchanged.</p>",
    "D": "<p>Electron gravity is nonzero in the model, merely extraordinarily small.</p>"
   }
  },
@@ -374,7 +374,7 @@ Feynman.add('1-07', 'answers', {
   "page": 10,
   "why": "<p>Outside a spherical source the local gravitational acceleration has magnitude</p><span class=\"fl-display\">g(r)=\\frac{GM}{r^2}.</span><p>At twice the distance from the center it is one quarter as large, although <span class=\"fl-inline\">G</span> is unchanged. A local measurement of apparent weight can also include the effects of rotation.</p>",
   "other": {
-   "B": "<p>It reverses the meanings.</p>",
+   "B": "<p>Changing altitude changes <span class=\"fl-inline\">r</span> in <span class=\"fl-inline\">g=GM/r^2</span>. The universal coupling <span class=\"fl-inline\">G</span> in this expression stays fixed.</p>",
    "C": "<p><i>G</i> is about <i>6.67×10<sup>−11</sup></i> in its own SI units, while local <i>g</i> varies.</p>",
    "D": "<p><i>g</i> has acceleration units; <i>G</i> has <i>m<sup>3</sup> kg<sup>−1</sup> s<sup>−2</sup></i>.</p>"
   }
@@ -396,7 +396,7 @@ Feynman.add('1-07', 'answers', {
   "other": {
    "A": "<p>Instantaneous Newtonian gravity readily permits circular orbits.</p>",
    "B": "<p>Static Newtonian systems can conserve a defined mechanical energy.</p>",
-   "C": "<p>The law predicts stellar attraction.</p>"
+   "C": "<p>The same inverse-square attraction gives bound stellar orbits. The difficulty concerns how quickly a change in the source can affect a distant star.</p>"
   }
  },
  "MCQ-41": {
@@ -465,7 +465,7 @@ Feynman.add('1-07', 'answers', {
   "why": "<p>Gravitational fields can be treated classically in many experiments involving quantum matter. A decisive test of a theory of quantum spacetime would need observations that distinguish its predictions from those of competing descriptions. The existence of candidate models alone cannot settle that comparison.</p>",
   "other": {
    "A": "<p>Coulomb's law is classical electromagnetism, not quantum gravity.</p>",
-   "C": "<p>Cavendish performed classical weak-field measurements.</p>",
+   "C": "<p>Measuring the deflection of a torsion balance probes the classical attraction between masses. That result can be obtained without quantizing gravity.</p>",
    "D": "<p>Reconciling gravity with quantum principles is a major consistency problem even though direct quantum-gravity effects are hard to access.</p>"
   }
  },
@@ -474,9 +474,9 @@ Feynman.add('1-07', 'answers', {
   "page": 12,
   "why": "<p>The product <span class=\"fl-inline\">GM</span> has dimensions of length cubed per time squared. Dividing once by a length leaves speed squared.</p><span class=\"fl-display\">[GM/r]=\\mathrm{m^2\\,s^{-2}}</span><span class=\"fl-display\">[\\sqrt{GM/r}]=\\mathrm{m\\,s^{-1}}.</span><p>Circular motion confirms the dimensional result through <span class=\"fl-inline\">v^2/r=GM/r^2</span>.</p>",
   "other": {
-   "B": "<p><i>GM/r<sup>2</sup></i> has acceleration units.</p>",
-   "C": "<p>It has units <i>s m<sup>−1</sup></i>, inverse speed.</p>",
-   "D": "<p><i>GMr</i> has units <i>m<sup>4</sup> s<sup>−2</sup></i>, not speed squared.</p>"
+   "B": "<p>Dividing <span class=\"fl-inline\">GM</span> by two powers of length leaves <span class=\"fl-inline\">\\mathrm{m/s^2}</span>. This gives the local gravitational acceleration.</p>",
+   "C": "<p>The quantity under this radical has units of <span class=\"fl-inline\">\\mathrm{s^2/m^2}</span>, so its square root is a reciprocal speed.</p>",
+   "D": "<p>Multiplication by <span class=\"fl-inline\">r</span> gives <span class=\"fl-inline\">\\mathrm{m^4/s^2}</span>. The proposed expression has two extra powers of length even for a squared speed.</p>"
   }
  },
  "MCQ-49": {

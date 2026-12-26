@@ -183,12 +183,12 @@ Feynman.add('1-07', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A circular satellite's orbital radius is increased from <i>r</i> to <i>9r</i> around the same central mass. Its period changes from <i>T</i> to</p>",
+   "prompt": "<p>Two circular satellite orbits around the same dominant mass have radii <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">9r</span>. If the first orbit takes time <span class=\"fl-inline\">T</span>, what period does the second have?</p>",
    "choices": [
-    "<i>3T</i>.",
-    "<i>9T</i>.",
-    "<i>18T</i>.",
-    "<i>27T</i>."
+    "<span class=\"fl-inline\">3T</span>",
+    "<span class=\"fl-inline\">9T</span>",
+    "<span class=\"fl-inline\">18T</span>",
+    "<span class=\"fl-inline\">27T</span>"
    ],
    "section": "2"
   },
@@ -569,10 +569,10 @@ Feynman.add('1-07', 'practice', {
    "page": 13,
    "prompt": "<p>Which expression has the dimensions of speed?</p>",
    "choices": [
-    "<i>√(GM/r)</i>",
-    "<i>GM/r<sup>2</sup></i>",
-    "<i>√(r/(GM))</i>",
-    "<i>GMr</i>"
+    "<span class=\"fl-inline\">\\sqrt{GM/r}</span>",
+    "<span class=\"fl-inline\">GM/r^2</span>",
+    "<span class=\"fl-inline\">\\sqrt{r/(GM)}</span>",
+    "<span class=\"fl-inline\">GMr</span>"
    ],
    "section": "4"
   },
