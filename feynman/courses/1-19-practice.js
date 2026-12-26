@@ -267,19 +267,19 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-23",
    "page": 9,
-   "prompt": "<p>Moment of inertia about an axis is defined by</p>",
+   "prompt": "<p>For an arbitrary mass distribution, let <span class=\"fl-inline\">r_\\perp</span> be the shortest distance of a mass element from a specified axis. Which integral gives the moment of inertia about that axis?</p>",
    "choices": [
-    "<i>∫ r<sub>⊥</sub> dm</i>.",
-    "<i>M∫ dm</i>.",
-    "<i>∫ r<sub>⊥</sub><sup>2</sup> dm</i>.",
-    "<i>∫ r<sup>2</sup> dV</i> without density."
+    "<span class=\"fl-inline\">\\int r_\\perp\\,dm</span>",
+    "<span class=\"fl-inline\">\\dfrac{1}{M}\\left(\\int r_\\perp\\,dm\\right)^2</span>",
+    "<span class=\"fl-inline\">\\int r_\\perp^2\\,dm</span>",
+    "<span class=\"fl-inline\">\\int r_\\perp^2\\,dV</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 9,
-   "prompt": "<p>If the distance of a point mass from an axis doubles, its inertia contribution</p>",
+   "prompt": "<p>A point mass initially at a nonzero perpendicular distance from a fixed axis is moved twice as far from that axis. How does its own contribution to the inertia change?</p>",
    "choices": [
     "halves.",
     "doubles.",
@@ -291,36 +291,36 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>A thin ring of mass <i>M</i> and radius <i>R</i>, about its symmetry axis, has</p>",
+   "prompt": "<p>A uniform thin ring of mass <span class=\"fl-inline\">M</span> and radius <span class=\"fl-inline\">R</span> turns about the axis normal to its plane through the center. What is its inertia?</p>",
    "choices": [
-    "<i>MR<sup>2</sup>/2</i>.",
-    "<i>2MR<sup>2</sup>/5</i>.",
-    "<i>MR<sup>2</sup></i>.",
-    "<i>ML<sup>2</sup>/12</i>."
+    "<span class=\"fl-inline\">MR^2/2</span>",
+    "<span class=\"fl-inline\">2MR^2/5</span>",
+    "<span class=\"fl-inline\">MR^2</span>",
+    "<span class=\"fl-inline\">2MR^2/3</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A uniform disk about its symmetry axis has</p>",
+   "prompt": "<p>Find the inertia of a uniform thin disk of mass <span class=\"fl-inline\">M</span> and radius <span class=\"fl-inline\">R</span> about its central normal axis.</p>",
    "choices": [
-    "<i>MR<sup>2</sup></i>.",
-    "<i>MR<sup>2</sup>/2</i>.",
-    "<i>MR<sup>2</sup>/4</i>.",
-    "<i>2MR<sup>2</sup>/3</i>."
+    "<span class=\"fl-inline\">MR^2</span>",
+    "<span class=\"fl-inline\">MR^2/2</span>",
+    "<span class=\"fl-inline\">MR^2/4</span>",
+    "<span class=\"fl-inline\">MR^2/3</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 10,
-   "prompt": "<p>A uniform thin rod of length <i>L</i>, about a perpendicular axis through its center, has</p>",
+   "prompt": "<p>A thin uniform rod has mass <span class=\"fl-inline\">M</span> and length <span class=\"fl-inline\">L</span>. What is its inertia about an axis perpendicular to the rod through its midpoint?</p>",
    "choices": [
-    "<i>ML<sup>2</sup>/12</i>.",
-    "<i>ML<sup>2</sup>/3</i>.",
-    "<i>ML<sup>2</sup></i>.",
-    "<i>MR<sup>2</sup>/2</i>."
+    "<span class=\"fl-inline\">ML^2/12</span>",
+    "<span class=\"fl-inline\">ML^2/3</span>",
+    "<span class=\"fl-inline\">ML^2/4</span>",
+    "<span class=\"fl-inline\">ML^2/24</span>"
    ],
    "section": "3"
   },

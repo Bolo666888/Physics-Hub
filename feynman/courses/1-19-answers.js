@@ -222,11 +222,11 @@ Feynman.add('1-19', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Moment of inertia is the mass-weighted squared perpendicular distance to a named axis.</p><p><b>Reasoning checkpoint:</b> The squared distance explains the unit <i>kg m<sup>2</sup></i>.</p>",
+  "why": "<p>Rotate the distribution rigidly at angular speed <span class=\"fl-inline\">\\omega</span>. An element has speed <span class=\"fl-inline\">\\omega r_\\perp</span>, so its kinetic energy is</p><span class=\"fl-display\">dK=\\tfrac12\\omega^2r_\\perp^2\\,dm.</span><p>Adding the energies and comparing with <span class=\"fl-inline\">K=I\\omega^2/2</span> identifies <span class=\"fl-inline\">I=\\int r_\\perp^2\\,dm</span> with units <span class=\"fl-inline\">\\mathrm{kg\\,m^2}</span>.</p>",
   "other": {
-   "A": "<p>First power of distance resembles a first moment, not rotational inertia.</p>",
-   "B": "<p>This is just <i>M<sup>2</sup></i> and contains no axis geometry.</p>",
-   "D": "<p>Volume integration requires density to become a mass moment.</p>"
+   "A": "<p>A single power gives units of mass times length. The energy of a rotating element depends on the square of the distance.</p>",
+   "B": "<p>This squares the mean distance. Masses at unequal radii have a larger mean square than the square of their mean.</p>",
+   "D": "<p>This integral weights by volume. For a material of density <span class=\"fl-inline\">\\rho</span> each small volume must contribute <span class=\"fl-inline\">\\rho\\,dV</span> of mass.</p>"
   }
  },
  "MCQ-24": {
@@ -234,39 +234,39 @@ Feynman.add('1-19', 'answers', {
   "page": 8,
   "why": "<p>A point mass contributes <span class=\"fl-inline\">I=mr_\\perp^2</span>, where <span class=\"fl-inline\">r_\\perp</span> is its perpendicular distance to the axis. The mass stays fixed, so doubling the distance gives</p><span class=\"fl-display\">I'=m(2r_\\perp)^2=4I.</span><p>This scaling applies to that mass alone. Other masses left in place keep their original contributions.</p>",
   "other": {
-   "A": "<p>Distance increase cannot reduce <i>mr<sup>2</sup></i>.</p>",
-   "B": "<p>Linear scaling forgets the square.</p>",
-   "C": "<p>Axis distance is essential.</p>"
+   "A": "<p>At fixed mass the squared distance increases. An inverse dependence would assign the largest inertia to material near the axis.</p>",
+   "B": "<p>Doubling distance doubles speed at a fixed spin rate. Squaring the speed for the energy multiplies the contribution by four.</p>",
+   "C": "<p>The mass is unchanged, but its location enters the inertia through the squared lever arm.</p>"
   }
  },
  "MCQ-25": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Every ring element lies at radius <i>R</i>, so <i>I=R<sup>2</sup>∫ dm=MR<sup>2</sup></i>.</p><p><b>Reasoning checkpoint:</b> Constant radius can be taken outside the inertia integral.</p>",
+  "why": "<p>Measure the distance to the axis, which is constant around this ring. Therefore the factor <span class=\"fl-inline\">R^2</span> can be taken outside the integral.</p><span class=\"fl-display\">I=\\int R^2\\,dm=R^2\\int dm=MR^2</span><p>Even redistributing mass along the same ideal rim would leave this particular moment unchanged.</p>",
   "other": {
-   "A": "<p><i>MR<sup>2</sup>/2</i> is the uniform disk value.</p>",
-   "B": "<p><i>2MR<sup>2</sup>/5</i> is the solid-sphere diameter value.</p>",
-   "D": "<p>This is a rod formula with irrelevant length <i>L</i>.</p>"
+   "A": "<p>This is the inertia of a uniform filled disk about its normal axis. It also describes the ring about a diameter, a different axis.</p>",
+   "B": "<p>This is the solid sphere coefficient about a diameter. Much of that sphere lies closer to the axis than the rim of the ring.</p>",
+   "D": "<p>On a spherical shell the polar regions have a shorter lever arm than the equator. Every element of this circular ring is at radius <span class=\"fl-inline\">R</span>.</p>"
   }
  },
  "MCQ-26": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Integrating concentric rings of a uniform disk gives <i>MR<sup>2</sup>/2</i>.</p><p><b>Reasoning checkpoint:</b> Always attach a table coefficient to both shape and axis.</p>",
+  "why": "<p>Write the surface density as <span class=\"fl-inline\">\\sigma=M/(\\pi R^2)</span>. An annulus of width <span class=\"fl-inline\">dr</span> has area <span class=\"fl-inline\">2\\pi r\\,dr</span> and contributes <span class=\"fl-inline\">r^2</span> times its mass.</p><span class=\"fl-display\">I=2\\pi\\sigma\\int_0^R r^3\\,dr</span><span class=\"fl-display\">=\\frac{\\pi\\sigma R^4}{2}=\\frac{MR^2}{2}</span><p>The factor of <span class=\"fl-inline\">r</span> from the annulus area is essential. A disk of uniform surface density has more mass per unit radius near its rim.</p>",
   "other": {
-   "A": "<p><i>MR<sup>2</sup></i> places all mass at the rim as in a thin ring.</p>",
-   "C": "<p><i>MR<sup>2</sup>/4</i> is the disk value about an in-plane diameter.</p>",
-   "D": "<p>This is the thin spherical-shell coefficient.</p>"
+   "A": "<p>A hoop with all the mass on the rim gives this value. Each interior ring of the disk contributes less per unit mass.</p>",
+   "C": "<p>This is the inertia about a diameter in the plane. Here you need the sum for two perpendicular diameters.</p>",
+   "D": "<p>This follows from weighting radial intervals equally. Annuli of the same width grow in area in proportion to their radius.</p>"
   }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Integrating <i>x<sup>2</sup>(M/L)dx</i> from <i>-L/2</i> to <i>L/2</i> gives <i>ML<sup>2</sup>/12</i>.</p><p><b>Reasoning checkpoint:</b> Center and end axes differ by a parallel shift <i>L/2</i>.</p>",
+  "why": "<p>Use a coordinate measured from the midpoint and line density <span class=\"fl-inline\">M/L</span>. Reflection symmetry lets us integrate one half and double it.</p><span class=\"fl-display\">I=2\\frac ML\\int_0^{L/2}x^2\\,dx</span><span class=\"fl-display\">=2\\frac ML\\frac{(L/2)^3}{3}=\\frac{ML^2}{12}</span><p>The answer is one quarter of the end-axis value, as expected when each half has half the original length.</p>",
   "other": {
-   "B": "<p><i>ML<sup>2</sup>/3</i> is the perpendicular end-axis value.</p>",
-   "C": "<p>This would place all mass at distance <i>L</i>.</p>",
-   "D": "<p>A rod has no radius <i>R</i> in the stated geometry.</p>"
+   "B": "<p>This would follow by integrating from zero to <span class=\"fl-inline\">L</span> with distance measured from an end, placing the pivot at that end.</p>",
+   "C": "<p>This puts all the mass at distance <span class=\"fl-inline\">L/2</span>, the largest distance reached by the ends. The inner segments contribute less.</p>",
+   "D": "<p>This is the contribution of one half of the rod. Negative coordinates on the other half give equal positive squared distances.</p>"
   }
  },
  "MCQ-28": {
