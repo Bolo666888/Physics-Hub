@@ -489,24 +489,24 @@ Feynman.add('3-05', 'lessons', [
     "body": "<p>Which parts of the spin-one analysis are special to angular momentum, and which apply to every three-state quantum system?</p>"
    },
    {
-    "body": "<p>Any three-level system can use a normalized complex state vector, orthonormal bases, Hermitian observables, unitary transformations, and projection probabilities. Spin one adds a specific rotation representation and angular-momentum commutation relations. Other qutrits may have different Hamiltonians and physical meanings for their basis labels.</p><span class=\"fl-display\">P(\\chi )=\\frac13\\sum_{i=1}^3 |\\langle \\chi |A|i\\rangle |^2,\\quad\\sum_{i=1}^n|i\\rangle \\langle  i|=I_n</span>",
+    "body": "<p>A spin-one atom, a particle in three distinct paths and a three-level atom can all have three-component state vectors. The physical meanings of the basis states differ. For an incoherent source that prepares the three orthonormal inputs with equal probabilities, the probability of passing the test for <span class=\"fl-inline\">|\\chi\\rangle</span> after a device <span class=\"fl-inline\">A</span> is the average below.</p><span class=\"fl-display\">P(\\chi )=\\frac13\\sum_{i=1}^3 |\\langle \\chi |A|i\\rangle |^2,\\quad\\sum_{i=1}^n|i\\rangle \\langle  i|=I_n</span>",
     "heading": "Apparatus, states, and notation"
    },
    {
-    "body": "<p>For spin one, total angular momentum has eigenvalue <i>j(j+1)</i>ℏ<i><sup>2</sup>=2</i>ℏ<i><sup>2</sup></i>. The component commutators generate rotations. A Hamiltonian such as <i>H=-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b> produces phase evolution and precession; diagonalizing <i>H</i> identifies stationary components. In a generic qutrit, the same linear-algebra machinery applies even if the three states are energy levels, paths, photon modes, or internal atomic states rather than magnetic projections.</p>",
+    "body": "<p>For spin one the <b>squared</b> angular momentum has eigenvalue <span class=\"fl-inline\">j(j+1)\\hbar^2=2\\hbar^2</span>. Its components satisfy <span class=\"fl-inline\">[S_x,S_y]=i\\hbar S_z</span> and cyclic permutations. For a magnetic moment proportional to spin, <span class=\"fl-inline\">H=-\\boldsymbol\\mu\\cdot\\mathbf B</span> generates precession in a uniform field. A generic three-state system need not obey this particular rotation law.</p><p>The rules for evolving amplitudes still apply. A time-independent Hermitian Hamiltonian has orthonormal energy eigenstates. In that basis each component evolves by <span class=\"fl-inline\">e^{-iE_jt/\\hbar}</span>. Transforming back can give a time-dependent distribution over the three original states.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>The three-state construction generalizes directly: an <i>n</i>-state system needs <i>n</i> preparation amplitudes, an <i>n</i>-by-<i>n</i> apparatus matrix, and sums over every member of a complete base. The number <i>n</i> can be larger than three or infinite. The spin-one rotation formulas are not universal; only the amplitude sum, orthonormality, conjugate reciprocity, and basis-transformation structure transfer automatically.</p><p>An unpolarized furnace beam illustrates classical uncertainty about the preparation. If the three spin-one base states are equally likely, the final probability is one third of the three separate output probabilities. It is not the absolute square of one coherent amplitude containing three factors <i>1/√(3)</i>. For a completely random beam the result is independent of which orthonormal base is used for the initial mixture. Modern density-matrix notation expresses this as the state <i>I/3</i>, but the lecture's probability average already contains the essential distinction between a mixture and a superposition.</p>",
-    "heading": "Official-lecture details that complete the argument"
+    "body": "<p>An ideal unpolarized furnace beam has density matrix</p><span class=\"fl-display\">\\rho=\\frac13\\sum_{i=1}^3|i\\rangle\\langle i|=\\frac I3.</span><p>Any unitary change of basis gives <span class=\"fl-inline\">U\\rho U^\\dagger=I/3</span>. Equivalently, insert completeness into the probability sum at the start of this section.</p><span class=\"fl-display\">P(\\chi)=\\frac13\\langle\\chi|AA^\\dagger|\\chi\\rangle.</span><p>If <span class=\"fl-inline\">A</span> is unitary and <span class=\"fl-inline\">\\chi</span> is normalized, the result is <span class=\"fl-inline\">1/3</span>. For a filter with loss, retain <span class=\"fl-inline\">AA^\\dagger</span> when calculating the probability per incident atom.</p>",
+    "heading": "Why the unpolarized beam looks the same in every basis"
    },
    {
-    "body": "<p>For an <i>n</i>-state problem, replace every three-term complete sum by all <i>n</i> states and every apparatus table by an <i>n</i>-by-<i>n</i> matrix. For a statistical mixture, calculate the conditional probability for each possible pure preparation and then average with classical weights. Never add their amplitudes unless the source maintains a definite relative phase.</p>",
-    "heading": "How to read the experiment"
+    "body": "<p>For a system with <span class=\"fl-inline\">n</span> orthogonal basis states, expand the pure state into <span class=\"fl-inline\">n</span> components. A linear device acting within the same space has an <span class=\"fl-inline\">n\\times n</span> matrix. A uniform incoherent mixture has density matrix <span class=\"fl-inline\">I_n/n</span>. A mixture with unequal populations <span class=\"fl-inline\">w_i</span> instead gives</p><span class=\"fl-display\">P(\\chi)=\\sum_i w_i|\\langle\\chi|A|i\\rangle|^2.</span><p>Changing coordinates still preserves physical probabilities. The numerical density matrix for unequal weights can change under that transformation.</p>",
+    "heading": "Extending to more states"
    },
    {
-    "body": "<p>Use the law of total probability only after naming the preparation alternatives. For an unpolarized beam, the source produces <i>+S</i>, <i>0S</i>, and <i>-S</i> with classical weights one third. Run the apparatus calculation separately for each input and average the three resulting probabilities. A coherent equal superposition is a single preparation with phase-locked amplitudes and must instead be propagated once before taking an absolute square. The two beams can have identical <i>S</i>-basis counts yet different counts after a mixing device. Basis independence of the maximally random mixture follows from unitarity: summing the squared transition amplitudes over a complete input row or column gives one. In <i>n</i> dimensions the same argument replaces one third by <i>1/n</i>. If the weights are unequal, the mixture is generally not basis independent, although it remains an incoherent probability average.</p>",
-    "heading": "Putting the ideas together"
+    "body": "<p>A coherent equal-weight input has amplitudes <span class=\"fl-inline\">e^{i\\phi_i}/\\sqrt3</span>. Applying the device and testing for <span class=\"fl-inline\">\\chi</span> now gives</p><span class=\"fl-display\">P_{\\rm coh}(\\chi)=\\frac13\\left|\\sum_i e^{i\\phi_i}\\langle\\chi|A|i\\rangle\\right|^2.</span><p>The extra cross terms can enhance or cancel the output. A phase-sensitive experiment can therefore distinguish two sources whose populations agree in the original basis.</p>",
+    "heading": "When equal counts hide a difference"
    },
    {
     "body": "<p>The power of quantum machinery lies in its abstraction: systems with different laboratory embodiments share the same state-space calculations. The physical interpretation returns through how devices prepare states, implement transformations, and register outcomes.</p>",
@@ -539,6 +539,12 @@ Feynman.add('3-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Each definite site has squared overlap <span class=\"fl-inline\">1/3</span> with the symmetric state. Averaging these three probabilities gives <span class=\"fl-inline\">1/3</span>. The original dark result required the phase relation among the three preparation amplitudes, which the random choice removes.</p>"
+   },
+   {
+    "heading": "Self-check · A mask in an unpolarized beam",
+    "kind": "check",
+    "body": "<p>A mask passes two of three basis states of an unpolarized beam. After the mask, a detector accepts the normalized equal sum of those two states. What fraction of the incident beam arrives, and what fraction of the transmitted beam?</p>",
+    "answer": "<p>Each passed input has weight <span class=\"fl-inline\">1/3</span> and probability <span class=\"fl-inline\">1/2</span> to pass the final test. The total is <span class=\"fl-inline\">2(1/3)(1/2)=1/3</span> per incident atom. The mask transmitted <span class=\"fl-inline\">2/3</span> of the original beam. Dividing gives <span class=\"fl-inline\">1/2</span> per transmitted atom. The mask has left a mixture of two states.</p>"
    }
   ]
  },
