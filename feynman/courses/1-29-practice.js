@@ -75,12 +75,12 @@ Feynman.add('1-29', 'practice', {
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>If far-zone electric-field amplitude decreases as <i>1/r</i>, how does intensity change with distance?</p>",
+   "prompt": "<p>In the far zone of a compact source in vacuum, the electric-field amplitude along one direction falls as <span class=\"fl-inline\">1/r</span>. How does the average intensity vary with distance?</p>",
    "choices": [
     "It remains constant.",
-    "It decreases as <i>1/r<sup>2</sup></i>.",
-    "It decreases as <i>1/r</i>.",
-    "It decreases as <i>1/r<sup>4</sup></i>."
+    "It decreases as <span class=\"fl-inline\">1/r^2</span>.",
+    "It decreases as <span class=\"fl-inline\">1/r</span>.",
+    "It decreases as <span class=\"fl-inline\">1/r^4</span>."
    ],
    "section": "2"
   },
@@ -123,12 +123,12 @@ Feynman.add('1-29', 'practice', {
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>What is the relation between angular frequency <i>ω</i> and period <i>T</i>?</p>",
+   "prompt": "<p>What is the relation between positive angular frequency <span class=\"fl-inline\">\\omega</span> and period <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
-    "<i>T=ω/(2π)</i>",
-    "<i>T=1/(2πω)</i>",
-    "<i>T=2π/ω</i>",
-    "<i>T=ω<sup>−1/2</sup></i>"
+    "<span class=\"fl-inline\">T=\\omega/(2\\pi)</span>",
+    "<span class=\"fl-inline\">T=1/(2\\pi\\omega)</span>",
+    "<span class=\"fl-inline\">T=2\\pi/\\omega</span>",
+    "<span class=\"fl-inline\">T=\\omega^{-1/2}</span>"
    ],
    "section": "3"
   },
@@ -149,17 +149,17 @@ Feynman.add('1-29', 'practice', {
    "page": 8,
    "prompt": "<p>Which equation correctly defines wave number in radians per metre?</p>",
    "choices": [
-    "<i>k=λ/(2π)</i>",
-    "<i>k=1/ω</i>",
-    "<i>k=2π/λ</i>",
-    "<i>k=cλ</i>"
+    "<span class=\"fl-inline\">k=\\lambda/(2\\pi)</span>",
+    "<span class=\"fl-inline\">k=1/\\omega</span>",
+    "<span class=\"fl-inline\">k=2\\pi/\\lambda</span>",
+    "<span class=\"fl-inline\">k=c\\lambda</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 9,
-   "prompt": "<p>The phase <i>ω t-kx</i> with positive <i>ω</i> and <i>k</i> describes phase propagation in which direction?</p>",
+   "prompt": "<p>A traveling sinusoid has phase <span class=\"fl-inline\">\\omega t-kx</span> with <span class=\"fl-inline\">\\omega,k&gt;0</span>. Which way does a point of constant phase travel?</p>",
    "choices": [
     "No propagation",
     "Negative <i>x</i>",
@@ -207,24 +207,24 @@ Feynman.add('1-29', 'practice', {
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>Two equal coherent fields arrive in phase. Relative to the intensity <i>I<sub>1</sub></i> from one field alone, the combined intensity is</p>",
+   "prompt": "<p>Two equal-amplitude fields with the same frequency and polarization arrive in phase. If each alone gives intensity <span class=\"fl-inline\">I_1</span>, what is the combined intensity at this detector?</p>",
    "choices": [
-    "<i>I<sub>1</sub></i>.",
-    "<i>2I<sub>1</sub></i>.",
-    "<i>8I<sub>1</sub></i>.",
-    "<i>4I<sub>1</sub></i>."
+    "<span class=\"fl-inline\">I_1</span>",
+    "<span class=\"fl-inline\">2I_1</span>",
+    "<span class=\"fl-inline\">8I_1</span>",
+    "<span class=\"fl-inline\">4I_1</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-19",
    "page": 10,
-   "prompt": "<p>Two equal coherent fields differ in phase by <i>π/2</i>. What is the combined intensity?</p>",
+   "prompt": "<p>Two fields of the same polarization and frequency each give intensity <span class=\"fl-inline\">I_1</span> alone. Their phase difference is fixed at <span class=\"fl-inline\">\\pi/2</span>. What is the combined intensity?</p>",
    "choices": [
-    "<i>0</i>",
-    "<i>2I<sub>1</sub></i>",
-    "<i>I<sub>1</sub></i>",
-    "<i>4I<sub>1</sub></i>"
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">2I_1</span>",
+    "<span class=\"fl-inline\">I_1</span>",
+    "<span class=\"fl-inline\">4I_1</span>"
    ],
    "section": "5"
   },
@@ -435,7 +435,7 @@ Feynman.add('1-29', 'practice', {
   {
    "id": "MCQ-37",
    "page": 14,
-   "prompt": "<p>Two equal in-phase sources have <i>d=1.60λ</i>. At an angle satisfying <i>sinθ=0.625</i>, what is <i>I/I<sub>1</sub></i>?</p>",
+   "prompt": "<p>Two equal in-phase sources with matching polarization are separated by <span class=\"fl-inline\">d=1.60\\lambda</span>. At a far-field angle from broadside with <span class=\"fl-inline\">\\sin\\theta=0.625</span>, what is <span class=\"fl-inline\">I/I_1</span> if either source alone gives <span class=\"fl-inline\">I_1</span> there?</p>",
    "choices": [
     "<i>0</i>",
     "<i>2</i>",

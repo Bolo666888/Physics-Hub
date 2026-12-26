@@ -62,7 +62,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-07": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Intensity is proportional to field amplitude squared, so <i>E ∝ 1/r</i> implies <i>I ∝ (1/r)<sup>2</sup>=1/r<sup>2</sup></i>.</p>",
+  "why": "<p>For a locally plane sinusoidal wave in the vacuum radiation zone, the average power per unit area is proportional to the squared peak field. At two distances in the same direction,</p><span class=\"fl-display\">\\frac{I(r_2)}{I(r_1)}=\\left(\\frac{E_0(r_2)}{E_0(r_1)}\\right)^2=\\left(\\frac{r_1}{r_2}\\right)^2.</span><p>Doubling the radius gives a quarter of the intensity. The same solid angle cuts out four times the area there, so the power through that patch stays fixed.</p>",
   "other": {
    "A": "<p>Constant intensity would imply increasing total power through larger spheres. It is incompatible with ordinary lossless spherical spreading from a compact source.</p>",
    "C": "<p>This confuses field amplitude with intensity. The electric and magnetic amplitudes fall as <i>1/r</i>, while their quadratic energy flux falls faster.</p>",
@@ -102,10 +102,10 @@ Feynman.add('1-29', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>One full temporal cycle advances phase by <i>2π</i>, so <i>ω T=2π</i> and <i>T=2π/ω</i>.</p>",
+  "why": "<p>At a fixed point, the phase changes by <span class=\"fl-inline\">\\omega\\Delta t</span> in a time <span class=\"fl-inline\">\\Delta t</span>. The smallest positive time for a complete cycle satisfies</p><span class=\"fl-display\">\\omega T=2\\pi,\\qquad T=\\frac{2\\pi}{\\omega}.</span><p>For example, <span class=\"fl-inline\">\\omega=10\\pi\\,\\mathrm{rad/s}</span> corresponds to <span class=\"fl-inline\">5</span> full cycles per second and a period of <span class=\"fl-inline\">0.20\\,\\mathrm s</span>.</p>",
   "other": {
    "A": "<p>This has units of inverse time rather than time because <i>ω</i> already has units of radians per second. It also reverses the intended ratio.</p>",
-   "B": "<p>Multiplying rather than dividing by <i>2π</i> in the phase condition creates an extra factor of <i>4π<sup>2</sup></i>.</p>",
+   "B": "<p>Substitution would give <span class=\"fl-inline\">\\omega T=1/(2\\pi)</span> radians. A complete cycle requires <span class=\"fl-inline\">2\\pi</span> radians.</p>",
    "D": "<p>A square-root relation is not part of the definition of angular frequency. It also gives dimensions inconsistent with a period.</p>"
   }
  },
@@ -122,7 +122,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-13": {
   "answer": "C",
   "page": 8,
-  "why": "<p>One wavelength advances the phase by <i>2π</i> radians, so <i>kλ=2π</i> and <i>k=2π/λ</i>.</p>",
+  "why": "<p>Freeze the time and move a distance <span class=\"fl-inline\">\\lambda</span> along the wave. The phase of a traveling sinusoid changes in magnitude by one full cycle.</p><span class=\"fl-display\">k\\lambda=2\\pi,\\qquad k=\\frac{2\\pi}{\\lambda}.</span><p>For instance, crests spaced <span class=\"fl-inline\">0.50\\,\\mathrm m</span> apart give <span class=\"fl-inline\">k=4\\pi\\,\\mathrm{rad/m}</span>. Dividing <span class=\"fl-inline\">k</span> by <span class=\"fl-inline\">2\\pi</span> gives cycles per meter.</p>",
   "other": {
    "A": "<p>This has units of length, not inverse length. It is the reciprocal form of the correct relationship rearranged incorrectly.</p>",
    "B": "<p><i>1/ω</i> has units of time, so it cannot be a spatial wave number. It is related to period only after a <i>2π</i> factor.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-14": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Holding <i>ω t-kx</i> constant gives <i>x=(ω/k)t+constant</i>, so the constant-phase feature moves toward increasing <i>x</i>.</p>",
+  "why": "<p>Follow one crest by requiring its phase to remain constant as time advances. The changes in time and position then obey</p><span class=\"fl-display\">\\omega\\Delta t-k\\Delta x=0,</span><span class=\"fl-display\">\\frac{\\Delta x}{\\Delta t}=\\frac{\\omega}{k}&gt;0.</span><p>The crest moves toward increasing <span class=\"fl-inline\">x</span>. Reversing the sign of the spatial term reverses the direction of travel.</p>",
   "other": {
    "A": "<p>The explicit linked time and position dependence is a signature of propagation. A fixed phase has nonzero velocity <i>ω/k</i>.</p>",
    "B": "<p>Negative-<i>x</i> propagation corresponds to a phase such as <i>ω t+kx</i> under the same positive <i>ω,k</i> convention.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-16": {
   "answer": "C",
   "page": 9,
-  "why": "<p>With <i>c=λν</i>, doubling <i>ν</i> halves <i>λ</i>. Since <i>k=2π/λ</i>, halving <i>λ</i> doubles <i>k</i>.</p>",
+  "why": "<p>In vacuum the crest speed is <span class=\"fl-inline\">c=\\lambda\\nu</span>. Doubling the number of cycles per second halves the distance between successive crests.</p><span class=\"fl-display\">\\lambda'=\\frac{c}{2\\nu}=\\frac{\\lambda}{2},</span><span class=\"fl-display\">k'=\\frac{2\\pi}{\\lambda'}=2k.</span><p>The temporal and spatial phase rates both double, so their ratio <span class=\"fl-inline\">\\omega/k</span> still equals the vacuum wave speed.</p>",
   "other": {
    "A": "<p>This reverses both consequences of <i>λν=c</i> and <i>k=2π/λ</i>. Higher frequency in fixed-speed vacuum means shorter, not longer, wavelength.</p>",
    "B": "<p>Wavelength cannot remain unchanged when frequency doubles at fixed speed. The doubled wave number part is right but the wavelength statement is not.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Fields add first: <i>E<sub>total</sub>=2E<sub>1</sub></i>. Intensity is proportional to squared amplitude, so <i>I/I<sub>1</sub>=(2E<sub>1</sub>/E<sub>1</sub>)<sup>2</sup>=4</i>.</p>",
+  "why": "<p>At the detector the two electric-field amplitudes point along the same axis and reach their maxima together. The combined peak field is <span class=\"fl-inline\">2E_1</span>, so</p><span class=\"fl-display\">\\frac{I}{I_1}=\\frac{|E_1+E_1|^2}{|E_1|^2}=4.</span><p>The extra <span class=\"fl-inline\">2I_1</span> beyond the sum of individual intensities is the positive interference term at this point.</p>",
   "other": {
    "A": "<p>One-source intensity would require a resultant amplitude equal to one field. Two equal in-phase fields have twice that amplitude.</p>",
    "B": "<p>This adds the separate intensities and discards the coherent cross term. Direct power addition applies when the average cross term vanishes, not when phases match.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The cross term is <i>2I<sub>1</sub>cos(π/2)=0</i>, leaving the two self terms: <i>I=I<sub>1</sub>+I<sub>1</sub>=2I<sub>1</sub></i>.</p>",
+  "why": "<p>Use one field as the phase reference. A quarter-cycle delay makes the second phasor perpendicular to the first in the complex plane, even with the same physical polarization.</p><span class=\"fl-display\">I=I_1|1+i|^2=I_1(1^2+1^2)=2I_1.</span><p>The cross term vanishes because <span class=\"fl-inline\">\\cos(\\pi/2)=0</span>. This value can occur for perfectly coherent waves at a fixed phase difference.</p>",
   "other": {
    "A": "<p>A null occurs at phase difference <i>π</i>, where equal phasors oppose, not at the quarter-cycle difference <i>π/2</i>.</p>",
    "C": "<p>The resultant amplitude is <i>√(2)</i> times one field, so its intensity is twice, not equal to, one-source intensity.</p>",
@@ -362,11 +362,11 @@ Feynman.add('1-29', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The path fraction is <i>(d/λ)sinθ=(1.60)(0.625)=1.00</i>, giving phase <i>2π</i>. Equal fields align, so <i>I/I<sub>1</sub>=4</i>.</p>",
+  "why": "<p>The propagation path difference is the projection of the separation onto the viewing direction. In units of wavelength it is</p><span class=\"fl-display\">\\frac{\\Delta r}{\\lambda}=\\frac d\\lambda\\sin\\theta=(1.60)(0.625)=1.</span><p>The relative phase is a full turn. The arriving phasors align, giving <span class=\"fl-inline\">I/I_1=|1+e^{2\\pi i}|^2=4</span>. The same alignment occurs at broadside even though the path difference there is zero.</p>",
   "other": {
    "A": "<p>A null requires an odd half-wavelength path difference. Here the computed path difference is one complete wavelength, so the arrivals are equivalent in phase.</p>",
    "B": "<p>A normalized value of two occurs when the cross term is zero. Here it reaches its maximum positive value.</p>",
-   "D": "<p>One is not obtained from the equal-source formula at the computed phase. The problem requires direct substitution rather than a qualitative guess.</p>"
+   "D": "<p>A ratio of one would require <span class=\"fl-inline\">2+2\\cos\\Delta\\phi=1</span>, so <span class=\"fl-inline\">\\cos\\Delta\\phi=-1/2</span>. The actual phase gives a cosine of one.</p>"
   }
  },
  "MCQ-38": {
@@ -412,7 +412,7 @@ Feynman.add('1-29', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 16,
-  "why": "<p>A shared reference fixes or controllably varies the relative source phase, allowing reproducible arrival-phase patterns.</p>",
+  "why": "<p>For matched polarizations the cross term in the time-averaged signal contains the average of the cosine of the relative phase.</p><span class=\"fl-display\">\\langle I\\rangle=I_1+I_2+2\\sqrt{I_1I_2}\\,\\langle\\cos\\Delta\\phi\\rangle.</span><p>If the phase drifts through many cycles during one exposure, this term can average away. A shared source reference helps fix the relative drive phase so stable path differences produce reproducible fringes.</p>",
   "other": {
    "A": "<p>Unrelated free-running oscillators generally drift in relative phase, washing out a stable time-averaged pattern.</p>",
    "B": "<p>Reactive near fields complicate the geometry and do not by themselves stabilize source phase.</p>",
