@@ -279,19 +279,19 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-24",
    "page": 9,
-   "prompt": "<p>Which bracket correctly locates <i>√(2)</i>?</p>",
+   "prompt": "<p>Which bracket correctly locates <span class=\"fl-inline\">\\sqrt2</span>?</p>",
    "choices": [
-    "<i>1.3&lt;√(2)&lt;1.4</i>",
-    "<i>1.40&lt;√(2)&lt;1.41</i>",
-    "<i>1.415&lt;√(2)&lt;1.416</i>",
-    "<i>1.414&lt;√(2)&lt;1.415</i>"
+    "<span class=\"fl-inline\">1.3&lt;\\sqrt2&lt;1.4</span>",
+    "<span class=\"fl-inline\">1.40&lt;\\sqrt2&lt;1.41</span>",
+    "<span class=\"fl-inline\">1.415&lt;\\sqrt2&lt;1.416</span>",
+    "<span class=\"fl-inline\">1.414&lt;\\sqrt2&lt;1.415</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>What is the guaranteed effect of one bisection step on a valid root bracket?</p>",
+   "prompt": "<p>One bisection step is applied to a sign-changing root bracket of a continuous function. If the midpoint is not a root, what happens to the retained bracket?</p>",
    "choices": [
     "It squares the interval width.",
     "It halves the interval width.",
@@ -339,12 +339,12 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-29",
    "page": 10,
-   "prompt": "<p>In the successive-root construction for base <i>10</i>, what exponent labels the third factor when the list begins with <i>10<sup>1/2</sup></i>?</p>",
+   "prompt": "<p>Starting with <span class=\"fl-inline\">10^{1/2}</span> as the first factor, take the positive square root of each factor to obtain the next. What exponent labels the third factor?</p>",
    "choices": [
-    "<i>1/3</i>",
-    "<i>1/8</i>",
-    "<i>1/6</i>",
-    "<i>3/2</i>"
+    "<span class=\"fl-inline\">1/3</span>",
+    "<span class=\"fl-inline\">1/8</span>",
+    "<span class=\"fl-inline\">1/6</span>",
+    "<span class=\"fl-inline\">3/2</span>"
    ],
    "section": "4"
   },
@@ -353,8 +353,8 @@ Feynman.add('1-22', 'practice', {
    "page": 10,
    "prompt": "<p>Why do products of selected successive-root factors add exponent weights?</p>",
    "choices": [
-    "<i>10<sup>a</sup>10<sup>b</sup>=10<sup>a+b</sup></i>",
-    "<i>10<sup>a</sup>+10<sup>b</sup>=10<sup>a+b</sup></i>",
+    "<span class=\"fl-inline\">10^a\\,10^b=10^{a+b}</span>",
+    "<span class=\"fl-inline\">10^a+10^b=10^{a+b}</span>",
     "Square roots turn products into sums directly.",
     "Every factor equals its exponent."
    ],
@@ -375,7 +375,7 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-32",
    "page": 11,
-   "prompt": "<p>At a stage in the construction, multiplying by the next factor overshoots the target. What is the appropriate binary decision?</p>",
+   "prompt": "<p>In the successive-root calculation of a base-ten logarithm, the running product is a lower approximation. What should happen if the next factor would take it above the target?</p>",
    "choices": [
     "Include it twice.",
     "Replace the target.",
@@ -387,9 +387,9 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-33",
    "page": 11,
-   "prompt": "<p>Why can binary fractional exponent sums approximate arbitrary real exponents?</p>",
+   "prompt": "<p>Once the integer part of an exponent is included, why can sums of binary fractional weights approximate the remaining part arbitrarily closely?</p>",
    "choices": [
-    "They are dense as more binary places are allowed.",
+    "The spacing of available fractions tends to zero throughout the unit interval.",
     "Every real exponent has a finite binary expansion.",
     "Irrational exponents are actually integers.",
     "Base <i>10</i> eliminates approximation error."

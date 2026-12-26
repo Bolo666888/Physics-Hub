@@ -232,17 +232,17 @@ Feynman.add('1-22', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Squaring the endpoints gives values below and above <i>2</i>.</p><p><b>Diagnostic connection:</b> A bracket is stronger than an unqualified rounded decimal because it explicitly states a guaranteed interval.</p>",
+  "why": "<p>Squaring preserves order for positive numbers. Compare the squares of the endpoints directly with <span class=\"fl-inline\">2</span>.</p><span class=\"fl-display\">1.414^2=1.999396&lt;2,</span><span class=\"fl-display\">1.415^2=2.002225&gt;2.</span><p>Thus <span class=\"fl-inline\">1.414&lt;\\sqrt2&lt;1.415</span>. Reporting the midpoint <span class=\"fl-inline\">1.4145</span> gives an absolute error less than <span class=\"fl-inline\">0.0005</span> without needing more digits of the root.</p>",
   "other": {
-   "A": "<p><i>√(2)≈1.4142</i> is larger than <i>1.4</i>.</p>",
-   "B": "<p>It is larger than <i>1.41</i>.</p>",
+   "A": "<p>The proposed upper endpoint has square <span class=\"fl-inline\">1.4^2=1.96</span>, so it is still below the root.</p>",
+   "B": "<p>Even the upper endpoint gives <span class=\"fl-inline\">1.41^2=1.9881&lt;2</span>. The entire interval lies too low.</p>",
    "C": "<p>It is smaller than <i>1.415</i>, so this lower bound fails.</p>"
   }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Choosing the half that retains the root reduces width by exactly two.</p><p><b>Diagnostic connection:</b> Robust linear convergence is slower than Newton iteration but comes with a simple guaranteed error bound.</p>",
+  "why": "<p>Given a sign-changing bracket <span class=\"fl-inline\">[a,b]</span> for a continuous function, test <span class=\"fl-inline\">m=(a+b)/2</span>. Unless this is an exact root, one of the two halves retains a sign change. Its width is</p><span class=\"fl-display\">m-a=b-m=\\frac{b-a}{2}.</span><p>After <span class=\"fl-inline\">n</span> such steps the width is <span class=\"fl-inline\">(b-a)/2^n</span>. The new midpoint is within half that width of a root in the retained interval.</p>",
   "other": {
    "A": "<p>Interval width changes linearly by a factor, not by squaring.</p>",
    "C": "<p>Decimal-digit improvement depends on how interval width aligns with base ten.</p>",
@@ -266,7 +266,7 @@ Feynman.add('1-22', 'answers', {
   "other": {
    "B": "<p>Their product is fixed at <i>N</i>, placing them on opposite sides of the root.</p>",
    "C": "<p>Positive <i>N</i> divided by a finite positive estimate is not zero.</p>",
-   "D": "<p>It is defined whenever <i>x<sub>n</sub>≠0</i>.</p>"
+   "D": "<p>The condition <span class=\"fl-inline\">x_n&gt;\\sqrt N&gt;0</span> guarantees a strictly positive denominator, so <span class=\"fl-inline\">N/x_n</span> is defined.</p>"
   }
  },
  "MCQ-28": {
@@ -282,7 +282,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The sequence is <i>1/2,1/4,1/8,..</i>, so the third factor carries <i>1/8</i>.</p><p><b>Diagnostic connection:</b> These powers form binary place weights. Their selectable sums build increasingly fine exponent approximations.</p>",
+  "why": "<p>A square root raises its argument to the power <span class=\"fl-inline\">1/2</span>. Applying it repeatedly to a power of ten therefore halves the current exponent at each step.</p><span class=\"fl-display\">10^{1/2}\\ \\longrightarrow\\ 10^{1/4}\\ \\longrightarrow\\ 10^{1/8}.</span><p>The third factor has weight <span class=\"fl-inline\">1/8</span>. Multiplying just the first and third factors gives exponent <span class=\"fl-inline\">1/2+1/8=5/8</span>.</p>",
   "other": {
    "A": "<p>Successive square roots halve exponents rather than creating thirds.</p>",
    "C": "<p><i>1/6</i> does not follow repeated halving.</p>",
@@ -292,9 +292,9 @@ Feynman.add('1-22', 'answers', {
  "MCQ-30": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Multiplying equal-base powers adds their exponents.</p><p><b>Diagnostic connection:</b> The construction turns multiplicative comparison into additive binary exponent selection, revealing the logarithm's structure.</p>",
+  "why": "<p>The factors share a base, so multiplication combines their exponent weights by addition. For example,</p><span class=\"fl-display\">10^{1/4}\\cdot10^{1/8}=10^{1/4+1/8}=10^{3/8}.</span><p>A running product of selected factors therefore equals <span class=\"fl-inline\">10^r</span>, where <span class=\"fl-inline\">r</span> is the sum of their binary weights.</p>",
   "other": {
-   "B": "<p>Adding powers does not generally combine into a single power with summed exponent.</p>",
+   "B": "<p>Taking <span class=\"fl-inline\">a=b=1</span> gives <span class=\"fl-inline\">10+10=20</span> on the left and <span class=\"fl-inline\">10^2=100</span> on the right.</p>",
    "C": "<p>Square roots generate the factor table; the exponential product law performs the bookkeeping.</p>",
    "D": "<p>A factor is a numerical power of ten, not equal to its exponent label.</p>"
   }
@@ -312,7 +312,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The decision fixes that binary place at zero and proceeds to the next finer weight.</p><p><b>Diagnostic connection:</b> Include/exclude decisions maintain a lower approximation while later smaller roots narrow the remaining gap.</p>",
+  "why": "<p>Suppose the target is <span class=\"fl-inline\">2</span>. The first candidate <span class=\"fl-inline\">10^{1/2}\\simeq3.162</span> is too large, so set the first fractional bit to zero and keep the running product at one. The next candidate <span class=\"fl-inline\">10^{1/4}\\simeq1.778</span> fits and can be accepted.</p><p>Each decision preserves a product at or below the target. Later factors bring finer corrections because their exponents keep halving.</p>",
   "other": {
    "A": "<p>Including the same factor twice changes the intended binary digit and overshoots further.</p>",
    "B": "<p>The target defines the logarithm problem and should remain fixed.</p>",
@@ -322,10 +322,10 @@ Feynman.add('1-22', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Finite binary fractions become arbitrarily fine as more powers of <i>1/2</i> are admitted.</p><p><b>Diagnostic connection:</b> Density supports approximation; convergence and a stopping rule determine how accurately a target exponent is represented.</p>",
+  "why": "<p>Separate the integer part and let <span class=\"fl-inline\">0\\le r&lt;1</span> be the fractional remainder. After <span class=\"fl-inline\">n</span> binary places one can choose <span class=\"fl-inline\">j=\\lfloor2^n r\\rfloor</span>, giving</p><span class=\"fl-display\">\\frac{j}{2^n}\\le r&lt;\\frac{j+1}{2^n}.</span><p>The error is smaller than <span class=\"fl-inline\">2^{-n}</span>, which can be made arbitrarily small. This applies even when no finite number of binary digits represents <span class=\"fl-inline\">r</span> exactly.</p>",
   "other": {
    "B": "<p>Many real numbers have infinite, not finite, binary expansions.</p>",
-   "C": "<p>Irrational exponents remain noninteger.</p>",
+   "C": "<p>Irrational numbers cannot equal integers or any finite binary fraction. A sequence of finer fractions can still converge to one.</p>",
    "D": "<p>Choosing base ten changes labels but does not remove finite-stage error.</p>"
   }
  },
