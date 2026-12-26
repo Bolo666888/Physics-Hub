@@ -251,7 +251,7 @@ Feynman.add('2-12', 'lessons', [
     "heading": "Self-check · Where does the pressure equal its upstream value?",
     "kind": "check",
     "body": "<p>On this ideal sphere, at what polar angles is <span class=\"fl-inline\">p=p_\\infty</span>? Does the fluid velocity there equal the upstream velocity as a vector?</p>",
-    "answer": "<p>Bernoulli’s equation requires the upstream <b>speed</b> <span class=\"fl-inline\">v_0</span>. On the surface this gives <span class=\"fl-inline\">\\tfrac32\\sin\\theta=1</span>, so <span class=\"fl-inline\">\\theta\\approx41.8^\\circ</span> or <span class=\"fl-inline\">138.2^\\circ</span>. At both points the surface flow is tangent to the sphere, while the upstream vector would have nonzero radial component <span class=\"fl-inline\">v_0\\cos\\theta</span> there. Equal speed and pressure leave the directions different.</p>"
+    "answer": "<p>Bernoulli's equation sets the speed equal to <span class=\"fl-inline\">v_0</span> wherever the pressure equals <span class=\"fl-inline\">p_\\infty</span>. On the sphere the speed is <span class=\"fl-inline\">\\tfrac32v_0\\sin\\theta</span>. Cancel <span class=\"fl-inline\">v_0</span> and keep both solutions in the polar range,</p><span class=\"fl-display\">\\sin\\theta=\\frac23,\\qquad \\theta\\simeq41.8^\\circ\\ \\text{or}\\ 138.2^\\circ.</span><p>The velocity on the sphere is tangent. At either angle the upstream vector would have nonzero radial component <span class=\"fl-inline\">v_0\\cos\\theta</span>. The two vectors have equal lengths and different directions.</p>"
    }
   ]
  },
@@ -295,7 +295,7 @@ Feynman.add('2-12', 'lessons', [
     "heading": "Self-check · Change the height above a fixed disk",
     "kind": "check",
     "body": "<p>For which height <span class=\"fl-inline\">z</span> does a disk of radius <span class=\"fl-inline\">R</span> collect one quarter of the lamp’s total power? If the lamp is raised, does the fraction grow?</p>",
-    "answer": "<p>The fraction is <span class=\"fl-inline\">\\tfrac12(1-z/\\sqrt{R^2+z^2})</span>. Setting it to <span class=\"fl-inline\">1/4</span> gives <span class=\"fl-inline\">2z=\\sqrt{R^2+z^2}</span> and hence <span class=\"fl-inline\">z=R/\\sqrt3</span>. Raising the lamp decreases the solid angle of the disk and the collected fraction, even though the illumination becomes more uniform across it.</p>"
+    "answer": "<p>The disk takes the fraction <span class=\"fl-inline\">\\tfrac12(1-z/\\sqrt{R^2+z^2})</span> of the isotropic output. Equating this to a quarter gives <span class=\"fl-inline\">2z=\\sqrt{R^2+z^2}</span>. Squaring and taking the positive root,</p><span class=\"fl-display\">3z^2=R^2\\quad\\Longrightarrow\\quad z=\\frac R{\\sqrt3}.</span><p>Raising the lamp increases <span class=\"fl-inline\">z/\\sqrt{R^2+z^2}</span> toward one, so the collected fraction decreases. The disk can be illuminated more uniformly while receiving less total power.</p>"
    }
   ]
  },
