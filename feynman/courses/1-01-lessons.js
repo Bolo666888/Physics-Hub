@@ -287,7 +287,7 @@ Feynman.add('1-01', 'lessons', [
     "body": "<p>Does breaking chemical bonds by itself release energy?</p>",
     "heading": "Concept check 9",
     "kind": "check",
-    "answer": "<p><b>Brief answer:</b> No. Breaking bonds requires energy. A reaction releases net energy when forming the product interactions releases more energy than is required to disrupt the reactant interactions and complete other changes.</p>"
+    "answer": "<p>Breaking a bond requires energy. Suppose, for example, that disrupting the initial bonds costs <span class=\"fl-inline\">80\\,\\mathrm{kJ}</span> and forming the final bonds releases <span class=\"fl-inline\">110\\,\\mathrm{kJ}</span> for the chosen amount. If these are the only energy changes, the reacting system's change is</p><span class=\"fl-display\">\\Delta E=80\\,\\mathrm{kJ}-110\\,\\mathrm{kJ}=-30\\,\\mathrm{kJ}.</span><p>The net release is <span class=\"fl-inline\">30\\,\\mathrm{kJ}</span>. It comes from the larger decrease in energy when the new bonds form. A full balance must also include any other changes in the system.</p>"
    },
    {
     "body": "<p>Carbon monoxide and carbon dioxide contain the same element types but in different ratios and arrangements, so they have very different properties. More generally, knowing which elements occur in a material is not enough. One must know atom counts, connectivity, three-dimensional geometry, charge distribution, and sometimes how the molecule changes shape over time.</p><p>This is why a rearrangement can transform familiar reactants into products with new color, odor, acidity, toxicity, reactivity, or phase behavior. The atoms obey the same physical laws, but organization controls the collective result.</p>",

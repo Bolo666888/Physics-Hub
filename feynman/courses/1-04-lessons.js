@@ -150,7 +150,7 @@ Feynman.add('1-04', 'lessons', [
     "heading": "Self-check · Testing the constant-weight estimate",
     "kind": "check",
     "body": "<p>Suppose an object is lifted from radius <span class=\"fl-inline\">R</span> to <span class=\"fl-inline\">1.10R</span> above a spherical planet’s center. By what percentage does <span class=\"fl-inline\">mg_0h</span> overestimate the <b>exact</b> change in gravitational potential energy?</p>",
-    "answer": "<p>Here <span class=\"fl-inline\">h/R=0.10</span>. The exact result is <span class=\"fl-inline\">mg_0h/1.10</span>, so the ratio of the estimate to the exact change is <span class=\"fl-inline\">1.10</span>. The overestimate is <b>10%</b> of the exact change. Dividing the difference by the estimate instead would give about <span class=\"fl-inline\">9.09\\%</span>, using a different reference.</p>"
+    "answer": "<p>Put <span class=\"fl-inline\">h=0.10R</span> and <span class=\"fl-inline\">g_0=GM/R^2</span>. The exact change uses the difference between the two endpoint potentials,</p><span class=\"fl-display\">\\Delta U=GMm\\left(\\frac1R-\\frac1{R+h}\\right)=\\frac{mg_0h}{1+h/R}.</span><p>Compare the excess of the constant-field prediction over this result with the exact change,</p><span class=\"fl-display\">\\frac{mg_0h-\\Delta U}{\\Delta U}=\\frac hR=0.10.</span><p>The estimate is <span class=\"fl-inline\">10\\%</span> high. Dividing the same error by the estimate would give about <span class=\"fl-inline\">9.09\\%</span>, answering a different question.</p>"
    }
   ]
  },

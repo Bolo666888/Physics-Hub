@@ -350,7 +350,7 @@ Feynman.add('1-02', 'lessons', [
     "kind": "check",
     "heading": "Comparing resonances",
     "body": "<p>Two peaks have intrinsic widths of <span class=\"fl-inline\">20\\,\\mathrm{MeV}</span> and <span class=\"fl-inline\">80\\,\\mathrm{MeV}</span>. Under the exponential decay model, which state lasts longer and by what factor?</p>",
-    "answer": "<p>The narrower peak corresponds to the longer lifetime. Since <span class=\"fl-inline\">\\Gamma\\tau=\\hbar</span> for both states, <span class=\"fl-inline\">\\tau_{20}/\\tau_{80}=80/20=4</span>. A width dominated by detector resolution would not support this inference.</p>"
+    "answer": "<p>The intrinsic energy width <span class=\"fl-inline\">\\Gamma</span> of an exponentially decaying state satisfies <span class=\"fl-inline\">\\Gamma\\tau=\\hbar</span>. In the ratio of lifetimes the same <span class=\"fl-inline\">\\hbar</span> cancels.</p><span class=\"fl-display\">\\frac{\\tau_{20}}{\\tau_{80}}=\\frac{\\hbar/(20\\,\\mathrm{MeV})}{\\hbar/(80\\,\\mathrm{MeV})}=4.</span><p>The narrower state lasts four times as long. The inverse relation requires intrinsic widths. A peak broadened mainly by detector resolution cannot be used this way without separating the instrument response.</p>"
    }
   ]
  },
