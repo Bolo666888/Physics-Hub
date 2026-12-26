@@ -192,7 +192,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The first-order variation vanishes, leaving time changes that begin at second or higher order for nearby allowed paths.</p><p><b>Diagnostic note.</b> The better name is the principle of stationary optical time or stationary optical path.</p>",
+  "why": "<p>Label nearby allowed routes by <span class=\"fl-inline\">q</span> and keep the endpoints fixed. A smooth stationary route at <span class=\"fl-inline\">q_0</span> obeys <span class=\"fl-inline\">t'(q_0)=0</span>. Taylor expansion then gives</p><span class=\"fl-display\">t(q_0+h)-t(q_0)=\\tfrac12t''(q_0)h^2+O(h^3).</span><p>The first-order change vanishes. The signs of higher-order changes for the allowed variations determine whether the route is a minimum, maximum or saddle.</p>",
   "other": {
    "A": "<p>Light travel time is finite and positive; stationarity concerns variation, not the total becoming zero.</p>",
    "B": "<p>Paths must obey the problem's constraints, and a physical ray need not be the unique global minimum.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 9,
-  "why": "<p><i>a(2Δ q)<sup>2</sup>=4a(Δ q)<sup>2</sup></i>, so the increase quadruples.</p><p><b>Diagnostic note.</b> Quadratic sensitivity is the simplest signature that the linear variation has vanished.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">h=q-q_0\\ne0</span>. Subtract the common baseline <span class=\"fl-inline\">t_0</span> before comparing the travel times.</p><span class=\"fl-display\">\\Delta t(h)=ah^2,\\qquad \\Delta t(2h)=a(2h)^2</span><span class=\"fl-display\">=4ah^2=4\\Delta t(h).</span><p>Only the excess above the stationary time quadruples. The total travel time still includes the same <span class=\"fl-inline\">t_0</span> in both cases.</p>",
   "other": {
    "A": "<p>A nonzero quadratic coefficient means time changes with displacement magnitude.</p>",
    "B": "<p>Doubling would be the behavior of a first-order linear term, which vanishes at stationarity.</p>",
@@ -212,9 +212,9 @@ Feynman.add('1-26', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Time modulation, motion, or magneto-optic bias can distinguish forward and backward propagation, invalidating naive reversal.</p><p><b>Diagnostic note.</b> Reciprocity is powerful because its assumptions are common, but it is not a logical truth independent of material response.</p>",
+  "why": "<p>In a stationary isotropic medium with a direction-independent scalar index, the optical path integral is unchanged when the path is traversed backward.</p><span class=\"fl-display\">\\int_{A\\to B}n\\,ds=\\int_{B\\to A}n\\,ds.</span><p>Changing the medium during transit can expose the returning wave to a different index. A biased nonreciprocal device can also treat the two directions differently, for example by adding another polarization rotation on the return trip.</p>",
   "other": {
-   "A": "<p>An ordinary stationary plate is a standard reciprocal device under the stated approximation.</p>",
+   "A": "<p>For the transmitted ray, an ordinary stationary plate in identical surroundings obeys the same refraction law in reverse.</p>",
    "B": "<p>Reciprocity is built into the description of a reciprocal isotropic medium.</p>",
    "C": "<p>Air under ordinary stationary conditions supports reversal of a ray path.</p>"
   }
@@ -222,7 +222,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The outgoing angle equals the incident angle in the same surrounding medium, while the finite internal segment produces lateral shift.</p><p><b>Diagnostic note.</b> \"Parallel out\" describes direction, not position or phase.</p>",
+  "why": "<p>Apply Snell's law at both faces, whose normals are parallel. Write <span class=\"fl-inline\">i</span> for the incidence angle, <span class=\"fl-inline\">r</span> for the internal angle and <span class=\"fl-inline\">e</span> for the emergence angle.</p><span class=\"fl-display\">n_a\\sin i=n_g\\sin r=n_a\\sin e.</span><p>Hence <span class=\"fl-inline\">e=i</span>. Inside a slab of normal thickness <span class=\"fl-inline\">d</span>, the ray advances sideways by <span class=\"fl-inline\">d\\tan r</span> instead of <span class=\"fl-inline\">d\\tan i</span>, so its exit point shifts even though its direction is restored.</p>",
   "other": {
    "A": "<p>Parallel interfaces make the second deflection undo the first angular deviation, not rotate it by <i>90°</i>.</p>",
    "C": "<p>Return along the incident path would require reflection or a special retroreflector.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Approximating the gradient as many layers shows successive bends toward the side with slower phase speed and higher index.</p><p><b>Diagnostic note.</b> This local rule helps predict atmospheric and gradient-index paths without invoking a reflecting surface.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\hat{\\mathbf t}</span> be the unit tangent and <span class=\"fl-inline\">s</span> the distance along the ray. Expand the ray equation and keep its part perpendicular to the tangent.</p><span class=\"fl-display\">\\frac d{ds}(n\\hat{\\mathbf t})=\\nabla n,</span><span class=\"fl-display\">n\\frac{d\\hat{\\mathbf t}}{ds}=\\nabla_\\perp n.</span><p>The direction changes toward larger index on the transverse side. A gradient exactly parallel to the ray can change phase speed without bending the ray.</p>",
   "other": {
    "A": "<p>In an ordinary graded isotropic medium, rays curve toward greater index, not smaller index.</p>",
    "B": "<p>The size and direction of curvature are controlled by the spatial index gradient.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Index generally rises toward denser lower atmosphere, curving the ray. Backward tangent extrapolation places the source higher than its geometric location.</p><p><b>Diagnostic note.</b> The often-quoted half-degree horizon correction is approximate and varies with atmospheric profile and wavelength.</p>",
+  "why": "<p>In an ordinary atmosphere the index tends to increase downward toward denser air. A grazing ray therefore curves toward Earth. On arrival its tangent points more steeply downward than the original incoming direction.</p><p>An observer traces that final tangent backward along a straight line, placing the Sun higher in the sky. Near the horizon this correction can be of order half a degree and depends on the atmospheric profile.</p>",
   "other": {
    "A": "<p>Vision results from light entering the eye; an emitted eye ray is not part of the physical explanation.</p>",
    "B": "<p>Rotation affects observation geometry over time but does not create the principal refractive displacement through a huge speed change.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Hot near-road air has slightly smaller index. Skylight can curve through the gradient and reach the eye from below, mimicking a reflected sky image.</p><p><b>Diagnostic note.</b> The observer assumes straight rays and extrapolates the curved arriving ray backward to an apparent source near the road.</p>",
+  "why": "<p>Sun-heated pavement warms the thin layer of air above it. The index there is lower than in the cooler air above. A nearly horizontal ray curves toward the higher index, so a ray initially descending from the sky can turn upward.</p><p>The upward-traveling light reaches the eye from below. Extending the final segment backward puts a patch of sky near the road, giving the appearance of reflected light from water.</p>",
   "other": {
    "B": "<p>No temporary pool is required; the appearance can occur on completely dry pavement.</p>",
    "C": "<p>Asphalt reflection may add glare, but the displaced sky image characteristic of an inferior mirage is a graded-refraction effect.</p>",
@@ -272,11 +272,11 @@ Feynman.add('1-26', 'answers', {
  "MCQ-28": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Applying Snell's law across many horizontal layers preserves <i>nsinθ</i> and approaches the continuous graded-index result.</p><p><b>Diagnostic note.</b> State the reference direction: for horizontal layers, <i>θ</i> is measured from the vertical normal.</p>",
+  "why": "<p>Divide the profile into parallel horizontal layers, with the normal vertical. Applying Snell's law at each boundary gives</p><span class=\"fl-display\">n_1\\sin\\theta_1=n_2\\sin\\theta_2=n_3\\sin\\theta_3.</span><p>In the continuous limit <span class=\"fl-inline\">n(y)\\sin\\theta(y)</span> stays constant. Equivalently, for an angle <span class=\"fl-inline\">\\alpha</span> measured above the horizontal, the same quantity is <span class=\"fl-inline\">n(y)\\cos\\alpha</span>.</p>",
   "other": {
    "A": "<p>The cosine product is neither generally zero nor the correct invariant with normal-referenced angle.</p>",
    "B": "<p>Dividing by sine reverses the Snell relation and the arbitrary value one lacks physical basis.</p>",
-   "D": "<p>Replacing sine by angle squared has no general derivation and fails outside an invented approximation.</p>"
+   "D": "<p>Replacing the sine by <span class=\"fl-inline\">\\theta</span> gives a first-order small-angle approximation. Squaring the angle would change even that limiting behavior.</p>"
   }
  },
  "MCQ-29": {

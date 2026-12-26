@@ -231,19 +231,19 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>The precise content of Fermat's principle is that the physical ray</p>",
+   "prompt": "<p>In smooth, nondispersive ray optics, what does Fermat's principle require of an interior stationary ray with fixed endpoints?</p>",
    "choices": [
-    "has zero total travel time.",
-    "is the unique global minimum among all curves, including ones that ignore required boundaries.",
-    "has no first-order travel-time change under small allowed path variations.",
-    "always corresponds to a local maximum time."
+    "The total travel time is zero.",
+    "It is the unique global minimum even among paths that ignore the required interfaces.",
+    "Small allowed path variations give no first-order change in travel time.",
+    "The travel time is always a local maximum."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Near a stationary route, <i>t(q)=t<sub>0</sub>+a(q-q<sub>0</sub>)<sup>2</sup></i> with <i>a&gt;0</i>. If the displacement from <i>q<sub>0</sub></i> doubles, the time increase</p>",
+   "prompt": "<p>Near a stationary route suppose <span class=\"fl-inline\">t(q)=t_0+a(q-q_0)^2</span> with <span class=\"fl-inline\">a&gt;0</span>. If a nonzero displacement from <span class=\"fl-inline\">q_0</span> doubles within this model, the time increase above <span class=\"fl-inline\">t_0</span></p>",
    "choices": [
     "stays unchanged.",
     "doubles.",
@@ -255,11 +255,11 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Which situation can make a simple ray-reversal argument unreliable?</p>",
+   "prompt": "<p>When can the assumption that reversing propagation undoes the forward optical transformation fail?</p>",
    "choices": [
-    "A stationary plane glass plate",
-    "A reciprocal isotropic medium",
-    "A path traversed in air in the opposite direction",
+    "A stationary plane plate of ordinary glass in the ray approximation",
+    "A lossless reciprocal isotropic medium with the same conditions in both directions",
+    "A path retraced in stationary air",
     "A time-varying or magneto-optic nonreciprocal system"
    ],
    "section": "4"
@@ -267,12 +267,12 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>After a ray crosses a plane-parallel glass slab surrounded by air, the emerging ray is ideally</p>",
+   "prompt": "<p>A ray enters a plane-parallel slab of higher-index glass obliquely from air and emerges into air. How does the transmitted ray compare with the incident ray?</p>",
    "choices": [
-    "perpendicular to the incident ray.",
-    "parallel to the incident ray but laterally displaced.",
-    "returned along the incident path.",
-    "unchanged in both position and travel time."
+    "It is perpendicular to the incident ray.",
+    "It is parallel to the incident ray but laterally displaced.",
+    "It returns along the incident path.",
+    "Its position and travel time are unchanged."
    ],
    "section": "4"
   },
@@ -291,12 +291,12 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>In a smoothly varying isotropic index, a ray generally curves</p>",
+   "prompt": "<p>In a smoothly varying, positive, isotropic refractive index, which way does a ray bend when the transverse index gradient is nonzero?</p>",
    "choices": [
-    "toward smaller index at every point.",
-    "independently of the index profile.",
-    "only if its frequency changes.",
-    "toward the region of larger index."
+    "Toward smaller index",
+    "Independently of the index profile",
+    "Only if its frequency changes",
+    "Toward larger index"
    ],
    "section": "4"
   },
@@ -327,12 +327,12 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>For horizontally stratified index <i>n(y)</i>, the layered Snell invariant is</p>",
+   "prompt": "<p>For a horizontally stratified positive index <span class=\"fl-inline\">n(y)</span>, which relation follows from Snell's law when <span class=\"fl-inline\">\\theta</span> is measured from the vertical?</p>",
    "choices": [
-    "<i>n(y)cosθ(y)=0</i>.",
-    "<i>n(y)/sinθ(y)=1</i>.",
-    "<i>n(y)sinθ(y)=constant</i>, with angle from the layer normal.",
-    "<i>n(y)θ(y)<sup>2</sup>=constant</i> at all angles."
+    "<span class=\"fl-inline\">n(y)\\cos\\theta(y)=0</span>",
+    "<span class=\"fl-inline\">n(y)/\\sin\\theta(y)=1</span>",
+    "<span class=\"fl-inline\">n(y)\\sin\\theta(y)=\\text{constant}</span>",
+    "<span class=\"fl-inline\">n(y)\\theta(y)^2=\\text{constant}</span> at all angles"
    ],
    "section": "4"
   },
