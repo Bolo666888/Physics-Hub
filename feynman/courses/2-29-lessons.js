@@ -190,7 +190,7 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Use ∇ <i>·</i> <b><i>B</i></b> <i>=0</i> to obtain the radial fringe field. The axial velocity crossed with <i>B<sub>r</sub></i> creates an azimuthal impulse whose sign depends on charge. Inside the strong axial field, the resulting azimuthal velocity crossed with <i>B<sub>z</sub></i> produces an inward radial force. Because both stages contain <i>q</i>, the leading focusing strength depends on <i>q<sup>2</sup></i>, while the beam image also rotates.</p>",
+    "body": "<p>In an axially symmetric lens let <span class=\"fl-inline\">B_z(z)</span> be the on-axis field. Substituting a radial term proportional to <span class=\"fl-inline\">r</span> into <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span> gives <span class=\"fl-inline\">B_r\\simeq-rB_z'/2</span>. With <span class=\"fl-inline\">p_\\phi</span> the mechanical azimuthal momentum component, angular momentum about the axis changes according to</p><span class=\"fl-display\">\\frac{d(rp_\\phi)}{dt}=qr(v_zB_r-v_rB_z)</span><span class=\"fl-display\">\\simeq-\\frac q2\\frac{d}{dt}(r^2B_z).</span><p>For a ray entering from zero field with no initial azimuthal motion, integration gives <span class=\"fl-inline\">p_\\phi\\simeq-qrB_z/2</span>. For nearly constant forward momentum <span class=\"fl-inline\">p_z</span> its rotation rate per unit length is <span class=\"fl-inline\">d\\phi/dz=p_\\phi/(rp_z)\\simeq-qB_z/(2p_z)</span>.</p><p>The Lorentz force along the radius is <span class=\"fl-inline\">qv_\\phi B_z</span>. The radial equation must also include the change in direction of the azimuthal basis vector. For constant <span class=\"fl-inline\">\\gamma</span>,</p><span class=\"fl-display\">\\gamma m\\ddot r=qv_\\phi B_z+\\gamma m\\frac{v_\\phi^2}{r}.</span><p>Insert <span class=\"fl-inline\">v_\\phi\\simeq-qrB_z/(2\\gamma m)</span> and use <span class=\"fl-inline\">p_z\\simeq\\gamma m v_z</span> to obtain the paraxial equation</p><span class=\"fl-display\">\\frac{d^2r}{dz^2}\\simeq-\\frac{q^2B_z^2}{4p_z^2}r.</span><p>For a thin lens take <span class=\"fl-inline\">r</span> nearly constant in the integral. Dividing the inward slope change by the entrance radius gives <span class=\"fl-inline\">1/f\\simeq(q^2/4p_z^2)\\int B_z^2\\,dz</span>. Omitting the change of basis would double this focusing strength.</p>",
     "heading": "Derivation"
    },
    {
@@ -198,7 +198,7 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>The on-axis ray remains on axis. Reversing magnet polarity reverses rotation but leaves leading focusing direction unchanged. Turning off the fringe gradient eliminates the lens action.</p>",
+    "body": "<p>A parallel ray entering on the axis remains there. Reversing the field reverses the image rotation but preserves the leading focusing power. In the field-free exit region the azimuthal velocity returns to zero for the stated entrance conditions, even though the ray has accumulated an angular displacement and an inward radial slope.</p>",
     "heading": "Independent checks"
    },
    {
@@ -206,7 +206,7 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Domain of validity"
    },
    {
-    "body": "<p>A purely uniform axial field makes off-axis helical motion but does not by itself provide the entrance-to-exit imaging action of a localized magnetic lens.</p>",
+    "body": "<p>A transverse velocity component in a uniform axial field produces circular motion superposed on axial motion. A ray exactly parallel to that field feels no force, even if it starts off the axis. The radial fringe field explains how an initially parallel, displaced ray entering from a field-free region acquires the transverse motion needed for focusing.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
@@ -224,6 +224,12 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Yes. The signed integrals of the two halves cancel, whereas the integrals of <span class=\"fl-inline\">B_z^2</span> add. If the beam stays near the axis and its momentum is essentially constant, the two halves can cancel the rotation while retaining positive focusing power.</p>"
+   },
+   {
+    "heading": "Self-check · Keep the rotation fixed while changing the focal length",
+    "kind": "check",
+    "body": "<p>The beam momentum doubles while the field strength is unchanged. You can vary only the active length of a nearly uniform weak solenoid. How long must it be to restore the original image rotation? Does that also restore the original focal length? Neglect fringe-length corrections.</p>",
+    "answer": "<p>Rotation scales as <span class=\"fl-inline\">B\\ell/p_z</span>, so doubling the length restores it. The focusing power scales as <span class=\"fl-inline\">B^2\\ell/p_z^2</span>.</p><span class=\"fl-display\">\\frac{(1/f)_{\\rm new}}{(1/f)_{\\rm old}}=\\frac{2}{2^2}=\\frac12</span><p>The focal length doubles. Restoring the original focusing power by length alone would require four times the length and would double the original rotation, assuming the thin-lens approximation still holds.</p>"
    }
   ]
  },
@@ -240,7 +246,7 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Increasing electron momentum shortens wavelength. Increasing aperture angle improves diffraction resolution, but rays far from the axis receive different focal power and increase spherical-aberration blur. Balancing terms gives an optimum angle rather than simply opening the aperture indefinitely. Energy spread adds chromatic blur because focal length depends on momentum.</p>",
+    "body": "<p>For small aperture semi-angle <span class=\"fl-inline\">\\theta</span> the diffraction scale is approximately <span class=\"fl-inline\">\\lambda/\\theta</span>. Increasing <span class=\"fl-inline\">\\theta</span> improves this term, but a positive spherical aberration coefficient <span class=\"fl-inline\">C_s</span> contributes a blur of order <span class=\"fl-inline\">C_s\\theta^3</span>. To see the competition, adopt the simple additive estimate</p><span class=\"fl-display\">D(\\theta)=\\frac{\\lambda}{\\theta}+C_s\\theta^3.</span><p>Differentiating gives <span class=\"fl-inline\">D'=-\\lambda/\\theta^2+3C_s\\theta^2</span>. At the minimum</p><span class=\"fl-display\">\\theta_*=\\left(\\frac{\\lambda}{3C_s}\\right)^{1/4},\\qquad \\frac{\\lambda}{\\theta_*}=3C_s\\theta_*^3.</span><p>The contributions have equal and opposite <b>slopes</b> there, while their values differ by a factor of three. Other rules for combining blur scales change numerical factors. A spread in kinetic energy also changes the focal length, giving a chromatic term of order <span class=\"fl-inline\">C_c\\theta\\,\\Delta K/K</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -274,6 +280,12 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The coefficient <span class=\"fl-inline\">b</span> quarters. The angle <span class=\"fl-inline\">\\sqrt{\\lambda/b}</span> doubles and the minimum sum <span class=\"fl-inline\">2\\sqrt{\\lambda b}</span> halves. At the larger angle the omitted spherical-aberration term may become important, so the two-term prediction needs to be checked again.</p>"
+   },
+   {
+    "heading": "Self-check · Include both lens imperfections",
+    "kind": "check",
+    "body": "<p>In the additive model put <span class=\"fl-inline\">D=\\lambda/\\theta+b\\theta+C_s\\theta^3</span>, with <span class=\"fl-inline\">b=C_c\\Delta K/K&gt;0</span> and <span class=\"fl-inline\">C_s&gt;0</span>. Find an equation for the optimum in terms of <span class=\"fl-inline\">y=\\theta^2</span>. Is the optimum angle larger or smaller than if you neglect spherical aberration?</p>",
+    "answer": "<p>Setting the derivative to zero and multiplying by <span class=\"fl-inline\">\\theta^2</span> gives</p><span class=\"fl-display\">3C_s y^2+by-\\lambda=0,\\qquad y=\\frac{2\\lambda}{b+\\sqrt{b^2+12C_s\\lambda}}.</span><p>The positive root was rationalized to make the <span class=\"fl-inline\">C_s\\to0</span> limit clear. The denominator exceeds <span class=\"fl-inline\">2b</span>, giving <span class=\"fl-inline\">y&lt;\\lambda/b</span>. The optimum aperture is smaller than in the chromatic-only example. The second derivative <span class=\"fl-inline\">2\\lambda/\\theta^3+6C_s\\theta</span> is positive.</p>"
    }
   ]
  },
