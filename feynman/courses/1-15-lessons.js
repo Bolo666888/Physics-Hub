@@ -236,20 +236,31 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Integrating the work without guessing the energy"
    },
    {
-    "body": "<p>A particle of invariant mass <i>m</i> moves at <i>0.80c</i>, so <i>γ=1.667</i>.</p><span class=\"fl-display\">p=\\gamma mv=\\frac53m(0.80c)\\approx1.333\\,mc</span><span class=\"fl-display\">E=\\gamma mc^2\\approx1.667\\,mc^2</span><span class=\"fl-display\">K=(\\gamma-1)mc^2\\approx0.667\\,mc^2</span><p>Check the invariant:</p><span class=\"fl-display\">\\frac{E^2}{c^2}-p^2\\approx(1.667^2-1.333^2)m^2c^2\\approx1.00\\,m^2c^2</span><p>Rounding explains the last-digit deviation.</p>",
+    "body": "<p><b>Problem.</b> A particle of invariant mass <span class=\"fl-inline\">m</span> moves at <span class=\"fl-inline\">0.80c</span>. Find its momentum, total energy and kinetic energy. Check the result independently of the rounded numbers.</p><p><b>Solution.</b> Write <span class=\"fl-inline\">\\beta=4/5</span>. Then <span class=\"fl-inline\">1-\\beta^2=9/25</span>, so <span class=\"fl-inline\">\\gamma=5/3</span>. The momentum is <span class=\"fl-inline\">m</span> times <span class=\"fl-inline\">\\gamma v</span>,</p><span class=\"fl-display\">p=\\gamma mv=\\frac53m(0.80c)\\approx1.333\\,mc</span><p>The total energy includes the rest energy,</p><span class=\"fl-display\">E=\\gamma mc^2\\approx1.667\\,mc^2</span><p>Subtracting <span class=\"fl-inline\">mc^2</span> gives the energy supplied to bring the particle from rest to this speed,</p><span class=\"fl-display\">K=(\\gamma-1)mc^2\\approx0.667\\,mc^2</span><p>The quoted decimal values give the invariant to their working precision,</p><span class=\"fl-display\">\\frac{E^2}{c^2}-p^2\\approx(1.667^2-1.333^2)m^2c^2\\approx1.00\\,m^2c^2</span><p>Keeping the fractions instead gives <span class=\"fl-inline\">E/(mc^2)=5/3</span> and <span class=\"fl-inline\">p/(mc)=4/3</span>. Their squared difference is <span class=\"fl-inline\">(25-16)/9=1</span> exactly. Using the kinetic energy in this check would give the wrong sign.</p>",
     "heading": "Worked Example 11 - Momentum and kinetic energy at 0.80c",
     "kind": "example"
    },
    {
-    "body": "<p>An electron accelerated from rest through <i>1.00 MV</i> gains <i>K=1.00 MeV</i>. Its rest energy is <i>m<sub>e</sub>c<sup>2</sup>=0.511 MeV</i>, so</p><span class=\"fl-display\">\\gamma=1+\\frac K{m_ec^2}=1+\\frac{1.00}{0.511}\\approx2.957</span><p>Then</p><span class=\"fl-display\">\\beta=\\sqrt{1-\\frac1{\\gamma^2}}\\approx0.941</span><p>Thus <i>v≈0.941c</i>, not the superluminal value a naive classical equation <span class=\"fl-inline\">K=\\tfrac12mv^2</span> would produce.</p><p><b>Reasonableness check.</b> A kinetic energy comparable to or larger than rest energy is relativistic, so the result should be a substantial fraction of <i>c</i>, but still below <i>c</i>.</p>",
+    "body": "<p><b>Problem.</b> An electron initially at rest gains energy through a potential difference of magnitude <span class=\"fl-inline\">1.00\\,\\mathrm{MV}</span>. Find its speed, using <span class=\"fl-inline\">m_ec^2=0.511\\,\\mathrm{MeV}</span> and neglecting radiation.</p><p><b>Solution.</b> The electron moves in the accelerating direction, toward higher electric potential. Since its charge is <span class=\"fl-inline\">-e</span>, the gain in kinetic energy is <span class=\"fl-inline\">-\\Delta U=e\\Delta V=1.00\\,\\mathrm{MeV}</span>. Add its rest energy before forming the Lorentz factor,</p><span class=\"fl-display\">\\gamma=1+\\frac K{m_ec^2}=1+\\frac{1.00}{0.511}\\approx2.957</span><p>Now invert <span class=\"fl-inline\">\\gamma^{-2}=1-\\beta^2</span>,</p><span class=\"fl-display\">\\beta=\\sqrt{1-\\frac1{\\gamma^2}}\\approx0.941</span><p>The speed is about <span class=\"fl-inline\">0.941c</span>. At this energy the classical estimate <span class=\"fl-inline\">v/c=\\sqrt{2K/(m_ec^2)}\\simeq1.98</span> is outside its domain. Additional work can always increase <span class=\"fl-inline\">\\gamma</span> while the speed stays below <span class=\"fl-inline\">c</span>.</p>",
     "heading": "Worked Example 12 - Electron accelerated through a potential",
     "kind": "example"
    },
    {
-    "body": "<p>Does a constant force produce constant coordinate acceleration at relativistic speed?</p>",
+    "body": "<p>A constant force acts along the direction of motion of a massive particle. Does it produce constant acceleration in the laboratory?</p>",
     "heading": "Concept check 8",
     "kind": "check",
-    "answer": "<p>No. Momentum continues to change, but the relationship between momentum and velocity is nonlinear, so coordinate acceleration decreases as <i>γ</i> grows.</p>"
+    "answer": "<p>In one dimension <span class=\"fl-inline\">dp/dv=m\\gamma^3</span>, so the chain rule gives</p><span class=\"fl-display\">F=\\frac{dp}{dt}=m\\gamma^3\\frac{dv}{dt}.</span><p>Momentum grows linearly with time. The coordinate acceleration <span class=\"fl-inline\">F/(m\\gamma^3)</span> decreases as the particle gains speed. At low speed the factor <span class=\"fl-inline\">\\gamma^3</span> approaches one.</p>"
+   },
+   {
+    "heading": "Worked example - The same impulse at two different speeds",
+    "kind": "example",
+    "body": "<p><b>Problem.</b> Two particles of the same mass receive identical forward impulses <span class=\"fl-inline\">mc</span>. One starts from rest and the other already has momentum <span class=\"fl-inline\">mc</span> in the direction of the impulse. Compare their changes of speed.</p><p><b>Solution.</b> The final momenta are <span class=\"fl-inline\">mc</span> and <span class=\"fl-inline\">2mc</span>. From <span class=\"fl-inline\">E^2=p^2c^2+m^2c^4</span> and <span class=\"fl-inline\">v=pc^2/E</span> we get</p><span class=\"fl-display\">\\frac vc=\\frac{p/(mc)}{\\sqrt{1+[p/(mc)]^2}}.</span><p>The first particle gains <span class=\"fl-inline\">c/\\sqrt2\\simeq0.707c</span>. The second starts at <span class=\"fl-inline\">c/\\sqrt2</span> and finishes at <span class=\"fl-inline\">2c/\\sqrt5</span>, so its gain is only</p><span class=\"fl-display\">\\Delta v_2=c\\left(\\frac2{\\sqrt5}-\\frac1{\\sqrt2}\\right)\\simeq0.187c.</span><p>The equal impulses give equal changes of momentum. The larger starting momentum makes the second speed less sensitive to the same impulse.</p>"
+   },
+   {
+    "heading": "Self-check · Work at equal impulse",
+    "kind": "check",
+    "body": "<p>Which particle in the example gains more kinetic energy? Express both gains in units of <span class=\"fl-inline\">mc^2</span>.</p>",
+    "answer": "<p>The total energies at <span class=\"fl-inline\">p=0,mc,2mc</span> are <span class=\"fl-inline\">mc^2</span> times <span class=\"fl-inline\">1,\\sqrt2,\\sqrt5</span>. The rest terms cancel in the differences. The first gain is <span class=\"fl-inline\">\\sqrt2-1\\simeq0.414</span> and the second is <span class=\"fl-inline\">\\sqrt5-\\sqrt2\\simeq0.822</span>. Since <span class=\"fl-inline\">dK=v\\,dp</span>, an equal momentum interval transfers more energy at the higher speeds.</p>"
    }
   ]
  },
