@@ -709,7 +709,7 @@ Feynman.add('1-35', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Double-pass pigment absorption",
-   "prompt": "<p>A pigment has one-pass optical density <i>D=0.08</i>, later reduced by bleaching to <i>D=0.03</i>.</p><p><b>(a) (3 points)</b> Calculate prebleach and postbleach double-pass optical densities.</p><p><b>(b) (3 points)</b> Calculate corresponding ideal transmittances <span class=\"fl-inline\">T=10^{-D_2}</span>.</p><p><b>(c) (3 points)</b> Calculate the change in returned fraction.</p><p><b>(d) (3 points)</b> State three reasons a real in-eye reflectometry measurement is more complicated.</p>",
+   "prompt": "<p>A pigment has one-pass optical density <span class=\"fl-inline\">D=0.08</span> before bleaching and <span class=\"fl-inline\">D=0.03</span> afterward. Model equal outward and return paths and hold the reflecting surface fixed.</p><p><b>(a) (3 points)</b> Calculate prebleach and postbleach double-pass optical densities.</p><p><b>(b) (3 points)</b> Calculate corresponding ideal transmittances <span class=\"fl-inline\">T=10^{-D_2}</span>.</p><p><b>(c) (3 points)</b> Calculate the change in returned fraction.</p><p><b>(d) (3 points)</b> State three reasons a real in-eye reflectometry measurement is more complicated.</p>",
    "section": "6"
   },
   {
@@ -730,7 +730,7 @@ Feynman.add('1-35', 'practice', {
    "id": "FRQ-19",
    "page": 18,
    "title": "Camera color management",
-   "prompt": "<p>A camera and human observer disagree about two fabrics under a narrow-band LED.</p><p><b>(a) (3 points)</b> Explain how different sensor sensitivities can create the disagreement.</p><p><b>(b) (3 points)</b> Explain why a matrix calibrated under daylight may fail under the LED.</p><p><b>(c) (3 points)</b> Propose a calibration dataset and validation protocol.</p><p><b>(d) (3 points)</b> State what successful standard-observer calibration still cannot guarantee.</p>",
+   "prompt": "<p>A camera and a human observer disagree about a color match between two nonfluorescent fabrics under an LED. Its narrow but finite emission band spans a change in the fabrics' reflectances. Compare calibrated, unsaturated linear camera responses at fixed geometry.</p><p><b>(a) (3 points)</b> Explain how different sensor sensitivities can create the disagreement.</p><p><b>(b) (3 points)</b> Explain why a matrix calibrated under daylight may fail under the LED.</p><p><b>(c) (3 points)</b> Propose a calibration dataset and validation protocol.</p><p><b>(d) (3 points)</b> State what successful standard-observer calibration still cannot guarantee.</p>",
    "section": "6"
   },
   {
