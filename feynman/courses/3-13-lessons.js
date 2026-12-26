@@ -45,7 +45,7 @@ Feynman.add('3-13', 'lessons', [
     "body": "<p>For lattice spacing <span class=\"fl-inline\">b</span>, what are the leading mean square displacement and root mean square displacement? Why can a site two steps away be neglected to this order?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The leading contributions come from <span class=\"fl-inline\">x=\\pm b</span>, giving <span class=\"fl-inline\">\\langle x^2\\rangle\\simeq2b^2(At/\\hbar)^2</span> and a root mean square distance <span class=\"fl-inline\">\\sqrt2\\,bAt/\\hbar</span> for positive <span class=\"fl-inline\">A,t</span>. Two hops require an amplitude of order <span class=\"fl-inline\">t^2</span>, whose probability begins at order <span class=\"fl-inline\">t^4</span>.</p>"
+    "answer": "<p>Each nearest neighbor has probability <span class=\"fl-inline\">(At/\\hbar)^2</span> to leading order. Both displacements contribute positively when squared, while the starting site contributes zero.</p><span class=\"fl-display\">\\langle x^2\\rangle\\simeq b^2\\left(\\frac{At}{\\hbar}\\right)^2+(-b)^2\\left(\\frac{At}{\\hbar}\\right)^2=2b^2\\left(\\frac{At}{\\hbar}\\right)^2.</span><p>For positive <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">t</span> the root mean square distance is <span class=\"fl-inline\">\\sqrt2\\,bAt/\\hbar</span>. Reaching either next-nearest site requires two hops, so its amplitude begins at order <span class=\"fl-inline\">t^2</span> and its probability at order <span class=\"fl-inline\">t^4</span>.</p>"
    },
    {
     "body": "<p>At one instant two neighboring sites have <span class=\"fl-inline\">C_n=1/\\sqrt2</span> and <span class=\"fl-inline\">C_{n+1}=i/\\sqrt2</span>, with all other amplitudes zero. Which site gains probability? What if <span class=\"fl-inline\">i</span> is replaced by <span class=\"fl-inline\">-i</span>?</p>",
@@ -107,7 +107,7 @@ Feynman.add('3-13', 'lessons', [
     "body": "<p>On a five-site ring, does the band maximum <span class=\"fl-inline\">E_0+2A</span> occur at any allowed <span class=\"fl-inline\">k</span>? How many distinct energies are there?</p>",
     "heading": "Self-check - Counting the distinct states of a ring",
     "kind": "check",
-    "answer": "<p>The five phases can be written as <span class=\"fl-inline\">kb=0,\\pm2\\pi/5,\\pm4\\pi/5</span>. None equals <span class=\"fl-inline\">\\pi</span> modulo <span class=\"fl-inline\">2\\pi</span>. The cosine gives three energies, two of them doubly degenerate. The largest is <span class=\"fl-inline\">E_0-2A\\cos(4\\pi/5)</span>, below the infinite-chain maximum.</p>"
+    "answer": "<p>Periodicity requires <span class=\"fl-inline\">e^{5ikb}=1</span>. The distinct phases are <span class=\"fl-inline\">0,\\pm2\\pi/5,\\pm4\\pi/5</span>. None reaches <span class=\"fl-inline\">\\pi</span> modulo <span class=\"fl-inline\">2\\pi</span>.</p><span class=\"fl-display\">E_{\\max}=E_0-2A\\cos(4\\pi/5)=E_0+\\frac{1+\\sqrt5}{2}A.</span><p>For <span class=\"fl-inline\">A&gt;0</span> this lies below <span class=\"fl-inline\">E_0+2A</span>. Opposite phases give the same cosine, so there are three energies with multiplicities <span class=\"fl-inline\">1,2,2</span> in increasing order.</p>"
    }
   ]
  },
@@ -163,7 +163,7 @@ Feynman.add('3-13', 'lessons', [
     "body": "<p>A normalized traveling wave on an <span class=\"fl-inline\">N</span>-site ring has probability <span class=\"fl-inline\">1/N</span> at each site and <span class=\"fl-inline\">kb=\\pi/6</span>. Relate its current through a bond to the group velocity. Does a uniform probability distribution imply zero current?</p>",
     "heading": "Self-check - Reading group velocity from a bond",
     "kind": "check",
-    "answer": "<p>The current is <span class=\"fl-inline\">J=(2A/\\hbar N)\\sin(\\pi/6)=A/(\\hbar N)</span>. The group velocity is <span class=\"fl-inline\">Ab/\\hbar</span>, so <span class=\"fl-inline\">J=v_g/(Nb)</span>. The density stays uniform because the same current enters and leaves each site.</p>"
+    "answer": "<p>The product of neighboring amplitudes <span class=\"fl-inline\">C_n^*C_{n+1}=e^{ikb}/N</span> has a nonzero imaginary part. For <span class=\"fl-inline\">kb=\\pi/6</span> the bond current is</p><span class=\"fl-display\">J=\\frac{2A}{\\hbar N}\\sin(\\pi/6)=\\frac{A}{\\hbar N}.</span><p>Differentiating <span class=\"fl-inline\">E_0-2A\\cos(kb)</span> gives <span class=\"fl-inline\">v_g=(2Ab/\\hbar)\\sin(kb)=Ab/\\hbar</span>. Hence <span class=\"fl-inline\">J=v_g/(Nb)</span>, the velocity times the probability per unit length. Equal currents enter and leave each site, so a uniform density can persist during flow.</p>"
    }
   ]
  },
@@ -213,7 +213,7 @@ Feynman.add('3-13', 'lessons', [
     "body": "<p>Keeping the hopping ratio fixed, what ratio <span class=\"fl-inline\">b_x/b_y</span> would make the small-wave-number constant-energy contours circular in the plane?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>Equal quadratic coefficients require <span class=\"fl-inline\">A_xb_x^2=A_yb_y^2</span>. Since <span class=\"fl-inline\">A_x=2A_y</span>, the needed spacing ratio is <span class=\"fl-inline\">1/\\sqrt2</span>. This equalizes the two effective masses near the band minimum.</p>"
+    "answer": "<p>Expanding the two cosines about the minimum gives the planar energy increase <span class=\"fl-inline\">A_xb_x^2 k_x^2+A_yb_y^2 k_y^2</span> to quadratic order. A circle requires the same coefficient in both directions.</p><span class=\"fl-display\">A_xb_x^2=A_yb_y^2\\quad\\Longrightarrow\\quad\\frac{b_x}{b_y}=\\sqrt{\\frac{A_y}{A_x}}=\\frac1{\\sqrt2}.</span><p>This equalizes the two effective masses near the minimum. Higher powers of the wave numbers can still distort the contour farther out.</p>"
    },
    {
     "body": "<p>Take all <span class=\"fl-inline\">A_i&gt;0</span>. At <span class=\"fl-inline\">(k_x b_x,k_y b_y,k_z b_z)=(\\pi,0,0)</span> the group velocity vanishes. Is this a band edge? What happens to energy for small displacements along <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span>?</p>",
@@ -269,7 +269,7 @@ Feynman.add('3-13', 'lessons', [
     "body": "<p>Change the upper band to <span class=\"fl-inline\">4-\\cos(kb)</span>. What happens to the edge gap and to the minimum vertical transition energy?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The upper minimum is still 3 eV but has moved to <span class=\"fl-inline\">k=0</span>. The edge gap remains 1 eV. At a common <span class=\"fl-inline\">k</span>, the separation is <span class=\"fl-inline\">4+\\cos(kb)</span> eV, with minimum 3 eV. A transition across the smaller indirect gap needs another source of crystal momentum.</p>"
+    "answer": "<p>The upper minimum moves to <span class=\"fl-inline\">kb=0</span> and remains at <span class=\"fl-inline\">3\\,\\mathrm{eV}</span>. The lower maximum is <span class=\"fl-inline\">2\\,\\mathrm{eV}</span> at <span class=\"fl-inline\">kb=\\pi</span>, so the edge gap is still <span class=\"fl-inline\">1\\,\\mathrm{eV}</span>. A vertical transition must use a common wave number.</p><span class=\"fl-display\">E_2(k)-E_1(k)=[4-\\cos(kb)+2\\cos(kb)]\\,\\mathrm{eV}=[4+\\cos(kb)]\\,\\mathrm{eV}.</span><p>The minimum vertical cost is <span class=\"fl-inline\">3\\,\\mathrm{eV}</span> at <span class=\"fl-inline\">kb=\\pi</span>. A transition across the smaller gap needs a source of crystal momentum, such as a phonon.</p>"
    },
    {
     "body": "<p>An electron with band velocity <span class=\"fl-inline\">-v\\hat{\\mathbf x}</span> is removed from a filled band. What is the direction of conventional current from the remaining states? What if the opposite-velocity state is also emptied?</p>",
@@ -325,7 +325,7 @@ Feynman.add('3-13', 'lessons', [
     "body": "<p>Combine the transmitted wave with a reference of amplitude <span class=\"fl-inline\">i</span> in the same units before a common normalization factor. Which defect gives the stronger signal and by what ratio?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The squared sums are <span class=\"fl-inline\">|(1-i)/2+i|^2=1/2</span> and <span class=\"fl-inline\">|(1+i)/2+i|^2=5/2</span>. The lowered site gives five times the intensity of the raised site in this comparison. These are relative intensities before including splitter factors.</p>"
+    "answer": "<p>Add the reference before taking the squared magnitude. For the raised site the imaginary parts partially cancel, while for the lowered site they reinforce.</p><span class=\"fl-display\">I_+=\\left|\\frac{1-i}{2}+i\\right|^2=\\frac12,\\qquad I_-=\\left|\\frac{1+i}{2}+i\\right|^2=\\frac52.</span><p>The lowered site gives <span class=\"fl-inline\">I_-/I_+=5</span> times the signal. These are relative intensities. Common splitter factors cancel in their ratio and are needed to turn the outputs into probabilities.</p>"
    },
    {
     "body": "<p>At fixed <span class=\"fl-inline\">F\\ne0</span>, how do <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">T</span> behave as <span class=\"fl-inline\">kb</span> approaches zero from above? Does taking <span class=\"fl-inline\">F</span> to zero first give the same limit?</p>",
