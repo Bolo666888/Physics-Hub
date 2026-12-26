@@ -252,47 +252,92 @@ Feynman.add('2-42', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 15,
-  "why": "<p>They can mark all points a fixed short geodesic distance from a center and measure the perimeter. Comparing the ratio of perimeter to radius at several scales with <span class=\"fl-inline\">2\\pi</span> detects local curvature. All lengths are measured on the surface.</p>"
+  "why": "<p>They can mark all points a fixed short geodesic distance from a center and measure the perimeter. Comparing the ratio of perimeter to radius at several scales with <span class=\"fl-inline\">2\\pi</span> detects local curvature. All lengths are measured on the surface.</p>",
+  "other": {
+   "B": "<p>A surface normal describes how a surface sits in its surroundings. A survey using intrinsic distances and angles does not require that normal.</p>",
+   "C": "<p>An external chord leaves the surface. Inhabitants can instead measure distance along the shortest surface paths from the center.</p>",
+   "D": "<p>At a point one can choose locally orthonormal axes. A nonzero curvature tensor prevents extending a Euclidean metric throughout an open region.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Its outward normal changes direction as one goes around the cylinder. The principal curvatures have magnitudes <span class=\"fl-inline\">1/R</span> and zero. Their product, the intrinsic Gaussian curvature, vanishes even though the surface bends in one direction.</p>"
+  "why": "<p>Its outward normal changes direction as one goes around the cylinder. The principal curvatures have magnitudes <span class=\"fl-inline\">1/R</span> and zero. Their product, the intrinsic Gaussian curvature, vanishes even though the surface bends in one direction.</p>",
+  "other": {
+   "A": "<p>Zero Gaussian curvature requires a vanishing product of principal curvatures. One principal curvature can remain nonzero as on this cylinder.</p>",
+   "B": "<p>Rolling can rotate tangent planes while preserving all lengths along the sheet. Stretching is unnecessary for that extrinsic bend.</p>",
+   "C": "<p>A circle is a closed curve whose tangent changes direction all the way around. Closure imposes no zero-bending condition.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Write <span class=\"fl-inline\">x=r/R</span>. The ratio is <span class=\"fl-inline\">\\sin x/x=1-x^2/6+\\cdots</span>. Its limit is one, approached from below. Curvature appears in the first correction to the local Euclidean result.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">x=r/R</span>. The ratio is <span class=\"fl-inline\">\\sin x/x=1-x^2/6+\\cdots</span>. Its limit is one, approached from below. Curvature appears in the first correction to the local Euclidean result.</p>",
+  "other": {
+   "A": "<p>Circumference and radius both shrink. Their leading terms are proportional, so their ratio has a finite nonzero limit.</p>",
+   "C": "<p>Circumference divided by diameter approaches <span class=\"fl-inline\">\\pi</span>. The given denominator already includes the factor <span class=\"fl-inline\">\\pi</span> multiplying the diameter.</p>",
+   "D": "<p>Although the radius tends to zero, the circumference vanishes at the same rate. The small-angle sine cancels the denominator.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 17,
-  "why": "<p>In radians the excess is <span class=\"fl-inline\">A/R^2</span>. With fixed <span class=\"fl-inline\">R</span>, shrinking a similar triangle to half its linear dimensions gives approximately a quarter of the excess. The angle sum therefore tends to <span class=\"fl-inline\">\\pi</span>.</p>"
+  "why": "<p>In radians the excess is <span class=\"fl-inline\">A/R^2</span>. With fixed <span class=\"fl-inline\">R</span>, shrinking a similar triangle to half its linear dimensions gives approximately a quarter of the excess. The angle sum therefore tends to <span class=\"fl-inline\">\\pi</span>.</p>",
+  "other": {
+   "B": "<p>Curvature stays fixed, but the excess samples it over the enclosed area. Less area gives a smaller integral.</p>",
+   "C": "<p>The formula multiplies curvature by area. There is no division by a small area in the expression for the excess.</p>",
+   "D": "<p>The angle sum approaches <span class=\"fl-inline\">\\pi</span>. Subtracting that flat value defines the excess.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Reversing the path reverses the oriented area. Equivalently, the new transport map is the inverse of the old one. To first order in area the inverse of <span class=\"fl-inline\">I+A</span> is <span class=\"fl-inline\">I-A</span>, so the change reverses sign.</p>"
+  "why": "<p>Reversing the path reverses the oriented area. Equivalently, the new transport map is the inverse of the old one. To first order in area the inverse of <span class=\"fl-inline\">I+A</span> is <span class=\"fl-inline\">I-A</span>, so the change reverses sign.</p>",
+  "other": {
+   "A": "<p>Reversal changes the orientation once. A factor of two would describe the difference between the two leading changes.</p>",
+   "C": "<p>Reversing a loop takes the inverse transport map. For a small nonzero rotation the inverse angle has the opposite sign.</p>",
+   "D": "<p>Traversal in reverse alone can give a nonzero rotation. Traversing forward and then retracing the route cancels the two rotations.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Compare neighboring geodesics starting with parallel tangents, or carry a vector around a small loop. Relative bending and the return direction test curvature. Using several starting directions matters because different planes can have different sectional curvatures.</p>"
+  "why": "<p>Compare neighboring geodesics starting with parallel tangents, or carry a vector around a small loop. Relative bending and the return direction test curvature. Using several starting directions matters because different planes can have different sectional curvatures.</p>",
+  "other": {
+   "B": "<p>A single coordinate distance can be changed by relabeling the points. A geometric comparison needs a measured length, direction or angle relative to another.</p>",
+   "C": "<p>Spherical coordinates on flat three-dimensional space already contain trigonometric functions. Their presence does not diagnose curvature.</p>",
+   "D": "<p>Distances and directions of neighboring geodesics can be compared using the three-dimensional metric alone. No external radius need be defined.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 19,
-  "why": "<p>Near a spherical body, the nearer mass falls inward slightly faster than one farther away. Side-by-side trajectories also converge toward the center. A freely falling origin removes the common acceleration but leaves these tidal differences.</p>"
+  "why": "<p>Near a spherical body, the nearer mass falls inward slightly faster than one farther away. Side-by-side trajectories also converge toward the center. A freely falling origin removes the common acceleration but leaves these tidal differences.</p>",
+  "other": {
+   "B": "<p>A support force would produce proper acceleration. The two test bodies here are freely falling.</p>",
+   "C": "<p>Coordinate acceleration can change with the choice of frame. The remaining observation uses the measured separation of distinct paths.</p>",
+   "D": "<p>Tidal acceleration involves the difference of free trajectories. It can occur for ideal bodies with fixed rest masses.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Outside a spherical, isolated, nonrotating star the ideal vacuum has zero stress-energy. Thus <span class=\"fl-inline\">R_{\\mu\\nu}=0</span> there. Nevertheless the radial and transverse tidal accelerations differ and are of order <span class=\"fl-inline\">GM/r^3</span> times separation. This is a vacuum example of Weyl curvature.</p>"
+  "why": "<p>Outside a spherical, isolated, nonrotating star the ideal vacuum has zero stress-energy. Thus <span class=\"fl-inline\">R_{\\mu\\nu}=0</span> there. Nevertheless the radial and transverse tidal accelerations differ and are of order <span class=\"fl-inline\">GM/r^3</span> times separation. This is a vacuum example of Weyl curvature.</p>",
+  "other": {
+   "A": "<p>Minkowski spacetime has zero Riemann tensor. There is no remaining tidal curvature after taking its Ricci contraction.</p>",
+   "C": "<p>Rotating coordinates introduce inertial terms in the equations of motion but leave all curvature tensors of Minkowski spacetime zero.</p>",
+   "D": "<p>A positive matter density gives a nonzero stress-energy tensor. With the specified equations it cannot describe a Ricci-flat region.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Proper time depends on the full worldline between the two meetings. In flat spacetime a traveling clock has <span class=\"fl-inline\">d\\tau=dt\\sqrt{1-v^2/c^2}</span> relative to an inertial laboratory. Integrating along different histories can give different readings. Some distinct histories also give equal readings.</p>"
+  "why": "<p>Proper time depends on the full worldline between the two meetings. In flat spacetime a traveling clock has <span class=\"fl-inline\">d\\tau=dt\\sqrt{1-v^2/c^2}</span> relative to an inertial laboratory. Integrating along different histories can give different readings. Some distinct histories also give equal readings.</p>",
+  "other": {
+   "A": "<p>A proper-time integral samples the tangents and metric along the entire path. Fixing only the two events leaves those data unspecified.</p>",
+   "B": "<p>Two ideal clocks of identical construction measure their own proper times. A difference can arise purely from their motion and gravitational environment.</p>",
+   "D": "<p>Identical motion at the same events gives the same proper-time integrand throughout. Equal initial readings will then remain equal.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "D",
