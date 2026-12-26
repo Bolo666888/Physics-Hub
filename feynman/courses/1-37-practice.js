@@ -604,35 +604,35 @@ Feynman.add('1-37', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Classical bullets",
-   "prompt": "<p>Routes 1 and 2 occur with probabilities <i>0.60</i> and <i>0.40</i>. At a detector bin, <i>p(x|1)=0.08</i> and <i>p(x|2)=0.03</i>.</p><p><b>(a) (3 points)</b> Derive the law of total probability for the bin.</p><p><b>(b) (3 points)</b> Calculate the bin probability.</p><p><b>(c) (3 points)</b> Explain whole-event detection and why source rate does not change bullet size.</p><p><b>(d) (3 points)</b> State assumptions required for identifying this with the both-open distribution.</p>",
+   "prompt": "<p>A classical source sends each bullet through route 1 or route 2 with probabilities <span class=\"fl-inline\">0.60</span> and <span class=\"fl-inline\">0.40</span>. At one detector bin <span class=\"fl-inline\">x</span>, the conditional probabilities are <span class=\"fl-inline\">p(x\\mid1)=0.08</span> and <span class=\"fl-inline\">p(x\\mid2)=0.03</span>.</p><p><b>(a) (3 points)</b> Derive the law of total probability for the bin.</p><p><b>(b) (3 points)</b> Calculate the bin probability.</p><p><b>(c) (3 points)</b> Explain whole-event detection and why source rate does not change bullet size.</p><p><b>(d) (3 points)</b> State assumptions required for identifying this with the both-open distribution.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Counts and probability density",
-   "prompt": "<p>A run records <i>5000</i> events in bins of width <i>0.20 mm</i>; one bin contains <i>125</i>.</p><p><b>(a) (3 points)</b> Calculate probability mass in that bin.</p><p><b>(b) (3 points)</b> Calculate density in <i>mm<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Estimate Poisson count and relative uncertainties.</p><p><b>(d) (3 points)</b> Explain how to test whether a fringe modulation exceeds noise.</p>",
+   "prompt": "<p>A detector records 5,000 events in bins of width <span class=\"fl-inline\">0.20\\,\\mathrm{mm}</span>. One bin contains 125 events.</p><p><b>(a) (3 points)</b> Calculate the probability mass in that bin.</p><p><b>(b) (3 points)</b> Estimate the probability density in <span class=\"fl-inline\">\\mathrm{mm}^{-1}</span>.</p><p><b>(c) (3 points)</b> Estimate the Poisson count uncertainty and the relative uncertainty. How do these affect the density?</p><p><b>(d) (3 points)</b> Describe how to test whether a fringe modulation exceeds the counting noise.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Classical wave interference",
-   "prompt": "<p>Two coherent waves have <i>I<sub>1</sub>=9</i> and <i>I<sub>2</sub>=4</i>.</p><p><b>(a) (3 points)</b> Derive the phase-dependent total intensity.</p><p><b>(b) (3 points)</b> Find maximum and minimum intensities.</p><p><b>(c) (3 points)</b> Calculate visibility.</p><p><b>(d) (3 points)</b> Explain energy conservation across the full screen.</p>",
+   "prompt": "<p>Two coherent waves of the same polarization have separate intensities <span class=\"fl-inline\">I_1=9</span> and <span class=\"fl-inline\">I_2=4</span> in a common unit. Over a complete fringe period take the separate intensities as constant and the relative phase to vary linearly with position.</p><p><b>(a) (3 points)</b> Derive the phase-dependent total intensity.</p><p><b>(b) (3 points)</b> Find maximum and minimum intensities.</p><p><b>(c) (3 points)</b> Calculate visibility.</p><p><b>(d) (3 points)</b> Explain energy conservation across the full screen.</p>",
    "section": "3"
   },
   {
    "id": "FRQ-04",
    "page": 14,
    "title": "Electron wavelength and fringes",
-   "prompt": "<p>Electrons accelerated from rest through <span class=\"fl-inline\">150\\,\\mathrm V</span> in the nonrelativistic regime encounter slits separated by <span class=\"fl-inline\">1.00\\,\\mu\\mathrm m</span>, with a screen <i>1.00 m</i> away.</p><p><b>(a) (3 points)</b> Derive <i>p=√(2m<sub>e</sub> eV)</i> and <i>λ=h/p</i>.</p><p><b>(b) (3 points)</b> Calculate the wavelength.</p><p><b>(c) (3 points)</b> Calculate paraxial fringe spacing.</p><p><b>(d) (3 points)</b> State coherence, detector, and approximation requirements.</p>",
+   "prompt": "<p>Electrons accelerated from rest through <span class=\"fl-inline\">150\\,\\mathrm V</span> encounter narrow slits separated by <span class=\"fl-inline\">1.00\\,\\mu\\mathrm m</span>. The screen is <span class=\"fl-inline\">1.00\\,\\mathrm m</span> away. Use a nonrelativistic model.</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">p=\\sqrt{2m_e eV}</span> and use the de Broglie relation to express the wavelength in terms of voltage.</p><p><b>(b) (3 points)</b> Calculate the wavelength.</p><p><b>(c) (3 points)</b> Calculate the paraxial fringe spacing.</p><p><b>(d) (3 points)</b> State the coherence, detector and approximation requirements.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-05",
    "page": 15,
    "title": "Probability amplitudes",
-   "prompt": "<p>At one bin, <i>φ<sub>1</sub>=0.30</i> and <i>φ<sub>2</sub>=0.40e<sup>iπ/3</sup></i>.</p><p><b>(a) (3 points)</b> Calculate separate path probabilities.</p><p><b>(b) (3 points)</b> Calculate coherent combined probability weight.</p><p><b>(c) (3 points)</b> Calculate the incoherent sum and compare.</p><p><b>(d) (3 points)</b> Explain what information was lost by retaining only the separate probabilities.</p>",
+   "prompt": "<p>At one screen bin, two paths contribute amplitudes <span class=\"fl-inline\">\\phi_1=0.30</span> and <span class=\"fl-inline\">\\phi_2=0.40e^{i\\pi/3}</span> in a common normalization.</p><p><b>(a) (3 points)</b> Calculate separate path probabilities.</p><p><b>(b) (3 points)</b> Calculate coherent combined probability weight.</p><p><b>(c) (3 points)</b> Calculate the incoherent sum and compare.</p><p><b>(d) (3 points)</b> Explain what information was lost by retaining only the separate probabilities.</p>",
    "section": "5"
   },
   {
