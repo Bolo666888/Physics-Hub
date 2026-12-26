@@ -251,7 +251,7 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For an axial nearest-neighbor bond, only the normal strain along the bond changes length to first order. Diagonal bonds mix normal and shear components. Expanding all quadratic bond energies and collecting coefficients of <i>e<sub>ij</sub>e<sub>kl</sub></i> identifies <i>C<sub>ijkl</sub></i>. Cubic symmetry groups equivalent bonds and leaves three independent stiffnesses. For unstressed central springs following the imposed strain without internal relaxation, each bond contributes a term proportional to <span class=\"fl-inline\">R_iR_jR_kR_l/|\\mathbf R|^2</span>. Interchanging <span class=\"fl-inline\">j</span> and <span class=\"fl-inline\">k</span> leaves the product unchanged and gives <span class=\"fl-inline\">C_{1122}=C_{1212}</span>, or <span class=\"fl-inline\">C_{12}=C_{44}</span>. Adding more distant springs of the same kind preserves this Cauchy relation. Angular or many-body forces and internal relaxation can break it.</p>",
+    "body": "<p>In a uniform affine strain the change of a bond vector is <span class=\"fl-inline\">e_{ij}R_j</span>. Taking its component along the unstrained bond direction gives <span class=\"fl-inline\">\\Delta\\ell=R_i e_{ij}R_j/R</span>. A bond on a coordinate axis samples only one normal strain. Diagonal bonds also sample shear.</p><p>For unstressed central springs, square the extension of each bond and divide the total energy by cell volume. Count each shared bond once.</p><span class=\"fl-display\">W=\\frac1{2V_c}\\sum_b\\frac{k_b}{R_b^2}R_{bi}R_{bj}R_{bk}R_{bl}\\,e_{ij}e_{kl}</span><p>The coefficient of <span class=\"fl-inline\">e_{ij}e_{kl}/2</span> is the stiffness tensor. Cubic symmetry leaves three independent constants in general. Here the four bond coordinates in each product can also be permuted freely. Interchanging <span class=\"fl-inline\">j</span> and <span class=\"fl-inline\">k</span> gives the additional Cauchy relation</p><span class=\"fl-display\">C_{1122}=C_{1212},\\qquad C_{12}=C_{44}.</span><p>Adding longer-range springs of the same type preserves the relation. Angular or many-body forces and internal relaxation can break it. The argument assumes the springs are unstressed in the reference state.</p>",
     "heading": "Derivation"
    },
    {
@@ -285,6 +285,12 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The diagonal has length <span class=\"fl-inline\">a\\sqrt{(1+\\gamma)^2+1}</span>. To first order its extension is <span class=\"fl-inline\">a\\gamma/\\sqrt2</span>, so its energy starts at <span class=\"fl-inline\">ka^2\\gamma^2/4</span>. A quadratic energy restores a finite linear shear stiffness for the imposed deformation.</p>"
+   },
+   {
+    "heading": "Self-check · Add both diagonals without double counting",
+    "kind": "check",
+    "body": "<p>In the square network, place two identical unstressed diagonal springs of stiffness <span class=\"fl-inline\">k_d</span> inside every cell, crossing without a joint. Under the imposed shear <span class=\"fl-inline\">\\gamma</span>, one elongates and one shortens. Do their energies cancel? Find the linear shear modulus per unit area, defined by <span class=\"fl-inline\">U_{\\rm cell}/a^2=\\tfrac12G_{\\rm 2D}\\gamma^2</span> to leading order.</p>",
+    "answer": "<p>The length changes are <span class=\"fl-inline\">\\pm a\\gamma/\\sqrt2</span> to first order. The signs disappear in the energy.</p><span class=\"fl-display\">U_{\\rm diag}=2\\left[\\tfrac12 k_d(a\\gamma/\\sqrt2)^2\\right]=\\tfrac12 k_d a^2\\gamma^2</span><p>The edge springs have no quadratic contribution for this shear. Both diagonals lie inside one cell, giving <span class=\"fl-inline\">G_{\\rm 2D}=k_d</span> in <span class=\"fl-inline\">\\mathrm{N/m}</span>. To quote an effective three-dimensional modulus in pascals would require a thickness.</p>"
    }
   ]
  },
