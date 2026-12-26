@@ -284,9 +284,9 @@ Feynman.add('2-27', 'answers', {
   "page": 16,
   "why": "<p>Substituting the paired changes adds <span class=\"fl-inline\">\\partial_t(\\nabla\\cdot\\mathbf C)-\\nabla\\cdot(\\partial_t\\mathbf C)=0</span>. Integrating the change in density shows where the energy assignment can differ in a finite volume.</p><span class=\"fl-display\">U'_V-U_V=\\oint_{\\partial V}\\mathbf C\\cdot d\\mathbf a</span>",
   "other": {
-   "B": "<p>A vector cannot be added to scalar density.</p>",
-   "C": "<p>Types and derivatives are mismatched.</p>",
-   "D": "<p>That would not preserve material power.</p>"
+   "B": "<p>The added divergence enters with the same sign as the new storage rate. The result has an extra <span class=\"fl-inline\">2\\partial_t(\\nabla\\cdot\\mathbf C)</span>.</p>",
+   "C": "<p>A time-independent divergence would allow this choice. In general a changing density assignment also changes the required transport.</p>",
+   "D": "<p>This cancels the new contribution but discards the original flux. Taking <span class=\"fl-inline\">\\mathbf C=0</span> makes the problem clear whenever <span class=\"fl-inline\">\\nabla\\cdot\\mathbf S\\ne0</span>.</p>"
   }
  },
  "MCQ-30": {
@@ -294,9 +294,9 @@ Feynman.add('2-27', 'answers', {
   "page": 17,
   "why": "<p>The divergence theorem turns the density change into the outward flux of <span class=\"fl-inline\">\\mathbf C</span>. If <span class=\"fl-inline\">\\mathbf C</span> is smooth and supported strictly inside the region, every boundary value is zero. The total then agrees even though the density can change inside.</p>",
   "other": {
-   "A": "<p>A nonzero surface term changes the finite-volume assignment.</p>",
-   "B": "<p>The electromagnetic fields may stay nonzero. Only the net outward integral of the auxiliary vector has to vanish.</p>",
-   "C": "<p>Localized redistributions can preserve total energy.</p>"
+   "A": "<p>On a ball centered at the origin, <span class=\"fl-inline\">\\mathbf C=\\alpha\\mathbf r</span> averages to zero by symmetry, yet its divergence is <span class=\"fl-inline\">3\\alpha</span> throughout the ball.</p>",
+   "B": "<p>This suffices but is too restrictive. A constant nonzero vector can enter one face and leave the opposite face with zero net outward flux.</p>",
+   "C": "<p>A radial field proportional to <span class=\"fl-inline\">\\mathbf r</span> has zero curl and a nonzero outward flux through a centered sphere. The relevant derivative is the divergence.</p>"
   }
  },
  "MCQ-31": {
@@ -304,9 +304,9 @@ Feynman.add('2-27', 'answers', {
   "page": 17,
   "why": "<p>The usual vacuum density is a sum of nonnegative local squares, and its accompanying flux gives a direct balance with the measured power <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span>. Together they predict results such as the energy delivered to a resistor and the energy transported by a pulse.</p>",
   "other": {
-   "A": "<p>Alternative derivative-based pairs exist.</p>",
-   "C": "<p>A traveling plane wave stores energy and transports it. Its Poynting vector has magnitude <span class=\"fl-inline\">cu</span>.</p>",
-   "D": "<p>It is built from gauge-invariant fields.</p>"
+   "A": "<p>Linked changes <span class=\"fl-inline\">\\Delta u=\\nabla\\cdot\\mathbf C</span> and <span class=\"fl-inline\">\\Delta\\mathbf S=-\\partial_t\\mathbf C</span> can leave the balance unchanged. The local square form has additional advantages.</p>",
+   "C": "<p>A charged capacitor in electrostatic equilibrium can store energy with <span class=\"fl-inline\">\\mathbf B=0</span>. The equality holds for a single traveling plane wave.</p>",
+   "D": "<p>Boost across a pure electric field and the moving observer can measure a magnetic field as well as a different electric field. Energy density is frame dependent.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('2-27', 'answers', {
   "page": 17,
   "why": "<p>Use <span class=\"fl-inline\">\\rho=\\epsilon_0\\nabla\\cdot\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span> to expand <span class=\"fl-inline\">\\nabla\\cdot(\\phi\\mathbf E)</span>. Integration by parts gives the difference of the two energy expressions as</p><span class=\"fl-display\">U_s-U_f=\\frac{\\epsilon_0}{2}\\oint\\phi\\mathbf E\\cdot d\\mathbf a .</span><p>The totals agree if this term vanishes. The local densities can still differ.</p>",
   "other": {
-   "A": "<p>It is an electrostatic identity.</p>",
-   "B": "<p>Electrostatic systems can store energy.</p>",
-   "D": "<p>Integral equivalence does not imply local dynamic equivalence.</p>"
+   "A": "<p>Integration by parts acts on <span class=\"fl-inline\">\\phi\\mathbf E</span>. Even when the net electric flux vanishes, different boundary potentials can give different weights to the incoming and outgoing flux.</p>",
+   "B": "<p>In the gap of a charged capacitor, <span class=\"fl-inline\">\\rho=0</span> and <span class=\"fl-inline\">E\\ne0</span>. The surface term accounts for the mismatch in this charge-free subvolume.</p>",
+   "D": "<p>Equal total energies can have different local integrands. A time-dependent balance also needs a compatible energy flux and a material work term.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('2-27', 'answers', {
   "page": 18,
   "why": "<p>A gauge transformation preserves the electric and magnetic fields. In particular it preserves the measured force <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span> and the standard field-based energy density and flux. An energy redistribution can change the assigned density and flux together while preserving their balance.</p>",
   "other": {
-   "A": "<p>Gauge transformations do not change fields.</p>",
-   "B": "<p>Admissible changes preserve measured transfers.</p>",
-   "C": "<p>Standard <i>u</i> is built from fields.</p>"
+   "A": "<p>The gauge transformation changes the potentials together so their contributions to the electric field cancel exactly. The full field remains fixed.</p>",
+   "B": "<p>The work rate <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span> is determined by the physical fields and sources. Neither operation supplies extra mechanical power.</p>",
+   "C": "<p>A vector potential that vanishes throughout a region has zero curl there. A nonzero magnetic field already rules out that gauge.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('2-27', 'answers', {
   "page": 18,
   "why": "<p>For a traveling vacuum wave, <span class=\"fl-inline\">\\mathbf B=\\hat{\\mathbf k}\\times\\mathbf E/c</span> with the electric field transverse to propagation. Thus <span class=\"fl-inline\">B=E/c</span>, making the two energy contributions equal.</p><span class=\"fl-display\">u=\\frac{\\epsilon_0E^2}{2}+\\frac{E^2}{2\\mu_0 c^2}=\\epsilon_0E^2</span><p>Using the electric energy alone would underestimate the total by a factor of two.</p>",
   "other": {
-   "B": "<p>The fields have different units.</p>",
-   "C": "<p>The SI factor is inverted.</p>",
-   "D": "<p>Both fields coexist.</p>"
+   "B": "<p>The SI units give <span class=\"fl-inline\">\\mathrm{(V/m)/T=m/s}</span>. A conversion with units of speed is required between these field magnitudes.</p>",
+   "C": "<p>A <span class=\"fl-inline\">1\\,\\mathrm{nT}</span> wave amplitude corresponds to about <span class=\"fl-inline\">0.30\\,\\mathrm{V/m}</span>. Multiplication by <span class=\"fl-inline\">c</span> produces the electric unit, while division gives an extra inverse speed squared.</p>",
+   "D": "<p>A factor of <span class=\"fl-inline\">\\sqrt2</span> connects peak to rms values of a sinusoid. Here the fields are compared at the same phase, so the same amplitude convention applies to both.</p>"
   }
  },
  "MCQ-35": {

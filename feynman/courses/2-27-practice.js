@@ -339,23 +339,23 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-29",
    "page": 11,
-   "prompt": "<p>For a smooth auxiliary vector <span class=\"fl-inline\">\\mathbf C</span>, which linked change preserves the same local source term in the energy balance?</p>",
+   "prompt": "<p>For any smooth auxiliary field <span class=\"fl-inline\">\\mathbf C</span>, let <span class=\"fl-inline\">u'=u+\\nabla\\cdot\\mathbf C</span>. Which flux preserves the same local source term for every such <span class=\"fl-inline\">\\mathbf C</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">u'=u+\\nabla\\cdot\\mathbf C</span>, <span class=\"fl-inline\">\\mathbf S'=\\mathbf S-\\partial_t\\mathbf C</span>",
-    "<span class=\"fl-inline\">u'=u+\\mathbf C</span>, <span class=\"fl-inline\">\\mathbf S'=\\mathbf S</span>",
-    "<span class=\"fl-inline\">u'=u+\\partial_t\\mathbf C</span>, <span class=\"fl-inline\">\\mathbf S'=\\mathbf S+\\nabla\\cdot\\mathbf C</span>",
-    "<span class=\"fl-inline\">u'=0</span>, <span class=\"fl-inline\">\\mathbf S'=\\mathbf0</span> for all fields"
+    "<span class=\"fl-inline\">\\mathbf S'=\\mathbf S-\\partial_t\\mathbf C</span>",
+    "<span class=\"fl-inline\">\\mathbf S'=\\mathbf S+\\partial_t\\mathbf C</span>",
+    "<span class=\"fl-inline\">\\mathbf S'=\\mathbf S</span>",
+    "<span class=\"fl-inline\">\\mathbf S'=-\\partial_t\\mathbf C</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>Under <span class=\"fl-inline\">u'=u+\\nabla\\cdot\\mathbf C</span>, when are the two volume integrals of density equal without a separate surface correction?</p>",
+   "prompt": "<p>Under <span class=\"fl-inline\">u'=u+\\nabla\\cdot\\mathbf C</span>, what is the necessary and sufficient condition for the two density integrals over a fixed finite volume to agree?</p>",
    "choices": [
-    "For every <span class=\"fl-inline\">\\mathbf C</span>, regardless of boundary values.",
-    "Only when fields vanish everywhere.",
-    "Never.",
+    "The integral of <span class=\"fl-inline\">\\mathbf C</span> over the volume is zero.",
+    "The normal component of <span class=\"fl-inline\">\\mathbf C</span> vanishes separately at every boundary point.",
+    "The spatial curl of <span class=\"fl-inline\">\\mathbf C</span> vanishes throughout the volume.",
     "When <span class=\"fl-inline\">\\oint_{\\partial V}\\mathbf C\\cdot d\\mathbf a=0</span>."
    ],
    "section": "4"
@@ -365,10 +365,10 @@ Feynman.add('2-27', 'practice', {
    "page": 12,
    "prompt": "<p>What makes the standard vacuum energy density <span class=\"fl-inline\">u=\\epsilon_0E^2/2+B^2/(2\\mu_0)</span> useful?</p>",
    "choices": [
-    "It is the only algebraic pair imaginable.",
+    "The balance equation alone singles it out uniquely.",
     "It is local in the fields, nonnegative and gives the observed energy balance with the Poynting flux.",
-    "It makes Poynting vector always zero.",
-    "It depends on an arbitrary gauge potential."
+    "It implies <span class=\"fl-inline\">|\\mathbf S|=cu</span> for every field configuration.",
+    "It is unchanged by any Lorentz boost."
    ],
    "section": "4"
   },
@@ -377,8 +377,8 @@ Feynman.add('2-27', 'practice', {
    "page": 12,
    "prompt": "<p>For smooth electrostatic sources, what can be said about <span class=\"fl-inline\">U_s=\\frac12\\int_V\\rho\\phi\\,dV</span>?</p>",
    "choices": [
-    "It requires a magnetic field.",
-    "It is always zero.",
+    "It differs from the field energy only by the flux of <span class=\"fl-inline\">\\mathbf E</span>, independent of potential.",
+    "It agrees with the field integral on every subvolume containing no charge.",
     "It equals <span class=\"fl-inline\">\\frac{\\epsilon_0}{2}\\int_V E^2\\,dV</span> if the appropriate surface term vanishes.",
     "It proves <span class=\"fl-inline\">\\rho\\phi/2</span> is the unique local density in time-dependent fields."
    ],
@@ -387,12 +387,12 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>Is density-flux ambiguity the same as electromagnetic gauge freedom?</p>",
+   "prompt": "<p>Which statement correctly distinguishes an electromagnetic gauge transformation from a redistribution of the terms in the energy equation?</p>",
    "choices": [
-    "No, because gauge freedom is physically observable.",
-    "Yes, and both change measured work.",
-    "Yes, because energy density is a potential.",
-    "No. Gauge transformations already preserve the standard density and flux separately."
+    "Both operations change the electric field but leave its curl fixed.",
+    "Both operations change the power delivered by the field to matter.",
+    "A gauge transformation can remove a nonzero standard Poynting flux by setting <span class=\"fl-inline\">\\mathbf A=0</span> everywhere.",
+    "Gauge changes preserve the standard field density and flux separately. A redistribution can change both while leaving their balance intact."
    ],
    "section": "4"
   },
@@ -404,7 +404,7 @@ Feynman.add('2-27', 'practice', {
     "<span class=\"fl-inline\">E=cB</span>",
     "<span class=\"fl-inline\">E=B</span>",
     "<span class=\"fl-inline\">E=B/c</span>",
-    "<span class=\"fl-inline\">E=0</span> whenever <span class=\"fl-inline\">B\\ne0</span>"
+    "<span class=\"fl-inline\">E=\\sqrt2\\,cB</span>"
    ],
    "section": "5"
   },
