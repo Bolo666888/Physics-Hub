@@ -209,7 +209,7 @@ Feynman.add('1-03', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A strong line is observed at wavelength <i>λ=500</i> nm. Its frequency is</p><span class=\"fl-display\">f=\\frac c\\lambda=\\frac{2.998\\times10^8}{500\\times10^{-9}}\\approx6.00\\times10^{14}\\,\\mathrm{Hz}</span><p>The photon energy is</p><span class=\"fl-display\">E=hf=(6.626\\times10^{-34})(6.00\\times10^{14})\\,\\mathrm J\\approx3.98\\times10^{-19}\\,\\mathrm J</span><p>or</p><span class=\"fl-display\">E=\\frac{3.98\\times10^{-19}}{1.602\\times10^{-19}}\\,\\mathrm{eV}\\approx2.48\\,\\mathrm{eV}</span><p>The calculation identifies an energy difference, not an element by itself. Identification requires a consistent family of lines and a physical model of the emitting atmosphere.</p>",
+    "body": "<p>A strong line is observed at wavelength <i>λ=500</i> nm. Its frequency is</p><span class=\"fl-display\">f=\\frac c\\lambda=\\frac{2.998\\times10^8}{500\\times10^{-9}}\\approx6.00\\times10^{14}\\,\\mathrm{Hz}</span><p>Keep the unrounded frequency when multiplying by Planck’s constant. The hertz cancels the second in its units, leaving joules.</p><span class=\"fl-display\">E=hf=(6.626\\times10^{-34})(5.996\\times10^{14})\\,\\mathrm J\\approx3.97\\times10^{-19}\\,\\mathrm J</span><p>One electronvolt is the energy an elementary charge gains across one volt. Divide by the energy in joules per electronvolt, again retaining extra digits until the end.</p><span class=\"fl-display\">E=\\frac{3.97295\\times10^{-19}}{1.602\\times10^{-19}}\\,\\mathrm{eV}\\approx2.48\\,\\mathrm{eV}</span><p>The calculation identifies an energy difference, not an element by itself. Identification requires a consistent family of lines and a physical model of the emitting atmosphere.</p>",
     "heading": "Worked example 6: from a spectral line to frequency and energy",
     "kind": "example"
    },
@@ -224,7 +224,7 @@ Feynman.add('1-03', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>The net conversion of four hydrogen nuclei to one helium-4 nucleus releases about <i>0.7\\%</i> of the starting rest mass. Four atomic mass units have rest energy</p><span class=\"fl-display\">E_0\\approx4(931.5\\,\\mathrm{MeV})=3726\\,\\mathrm{MeV}</span><p>An approximate release is</p><span class=\"fl-display\">\\Delta E\\approx0.007(3726\\,\\mathrm{MeV})\\approx26\\,\\mathrm{MeV}</span><p>The detailed proton-proton chain also produces positrons, neutrinos, and photons. The estimate nevertheless captures why nuclear fusion can power a star for billions of years.</p>",
+    "body": "<p>The net conversion of four hydrogen nuclei to one helium-4 nucleus releases about <span class=\"fl-inline\">0.7\\%</span> of the starting rest mass. Four atomic mass units have rest energy</p><span class=\"fl-display\">E_0\\approx4(931.5\\,\\mathrm{MeV})=3726\\,\\mathrm{MeV}</span><p>An approximate release is</p><span class=\"fl-display\">\\Delta E\\approx0.007(3726\\,\\mathrm{MeV})\\approx26\\,\\mathrm{MeV}</span><p>The detailed proton-proton chain also produces positrons, neutrinos, and photons. The estimate nevertheless captures why nuclear fusion can power a star for billions of years.</p>",
     "heading": "Worked example 7: the energy scale of hydrogen fusion",
     "kind": "example"
    },
