@@ -159,7 +159,7 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Which two events give the length?"
    },
    {
-    "body": "<p>A spacecraft has proper length <i>L<sub>0</sub>=120 m</i>. It passes Earth at <i>0.80c</i>, so <i>γ=1.667</i>. Earth measures</p><span class=\"fl-display\">L\\approx\\frac{120}{1.667}\\approx72.0\\ \\mathrm m</span><p>Passengers measure <i>120 m</i>, because the spacecraft is at rest for them. Neither observer sees material atoms compressed in the spacecraft rest frame.</p><p>If Earth times how long the whole spacecraft takes to pass one marker, the interval from nose arrival to tail arrival is</p><span class=\"fl-display\">\\Delta t=\\frac Lv=\\frac{72.0}{0.80c}\\approx3.00\\times10^{-7}\\ \\mathrm s</span><p><b>Reasonableness check.</b> A moving length must be smaller than the proper length, and the result approaches <i>L<sub>0</sub></i> as <i>v→0</i>.</p>",
+    "body": "<p>A spacecraft of proper length <span class=\"fl-inline\">L_0=120\\ \\mathrm m</span> moves at <span class=\"fl-inline\">0.80c</span>, so <span class=\"fl-inline\">\\gamma=5/3</span>. Earth records both ends at the <b>same Earth time</b>. Since <span class=\"fl-inline\">\\Delta t=0</span>, the position transformation gives <span class=\"fl-inline\">\\Delta x'=\\gamma\\Delta x</span>. The ends are at fixed ship positions, so <span class=\"fl-inline\">\\Delta x'=L_0</span> even though the two events occur at different ship times.</p><span class=\"fl-display\">L\\approx\\frac{120}{1.667}\\approx72.0\\ \\mathrm m</span><p>Passengers measuring the length in their own frame still obtain <span class=\"fl-inline\">120\\ \\mathrm m</span>. Earth can also use one marker and a single clock, timing the gap from nose passage to tail passage.</p><span class=\"fl-display\">\\Delta t=\\frac Lv=\\frac{72.0}{0.80c}\\approx3.00\\times10^{-7}\\ \\mathrm s</span><p>The two passage events happen at one place on Earth. The marker clock therefore records their proper time. On board, the marker moves the full <span class=\"fl-inline\">120\\ \\mathrm m</span> at <span class=\"fl-inline\">0.80c</span>, taking <span class=\"fl-inline\">0.500\\ \\mu\\mathrm s</span>, just <span class=\"fl-inline\">\\gamma</span> times the marker reading.</p>",
     "heading": "Worked Example 7 - A moving spacecraft",
     "kind": "example"
    },
@@ -172,6 +172,12 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Concept check 5",
     "kind": "check",
     "answer": "<p>No. Contraction applies only to the component parallel to the relative velocity.</p><p><b>Misconception - A photograph directly displays Lorentz-contracted length.</b> A photograph collects light emitted at different times from different points. Optical appearance includes light-travel-time effects and is not identical to a simultaneous coordinate measurement.</p>"
+   },
+   {
+    "heading": "Self-check · Simultaneous for which observer?",
+    "kind": "check",
+    "body": "<p>Earth records the nose and tail at the same instant, <span class=\"fl-inline\">72.0\\ \\mathrm m</span> apart. On synchronized ship clocks, which recording happens first and by how much? Take the ship to move in the positive direction.</p>",
+    "answer": "<p>Subtract the tail event from the nose event. Set <span class=\"fl-inline\">\\Delta t=0</span> and <span class=\"fl-inline\">\\Delta x=+72.0\\ \\mathrm m</span>.</p><span class=\"fl-display\">\\Delta t'=\\gamma\\!\\left(\\Delta t-\\frac{v\\Delta x}{c^2}\\right)</span><span class=\"fl-display\">=-\\frac{96.0\\ \\mathrm m}{c}\\approx-0.320\\ \\mu\\mathrm s.</span><p>The nose recording occurs first on the ship's clocks. These are two endpoint observations at different Earth locations, distinct from the two passages of a single marker.</p>"
    }
   ]
  },
@@ -224,7 +230,7 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Four-velocity and four-momentum"
    },
    {
-    "body": "<p>Two detector events have</p><span class=\"fl-display\">c\\Delta t=500\\ \\mathrm m,\\quad \\Delta x=300\\ \\mathrm m,\\quad \\Delta y=400\\ \\mathrm m</span><p>Then</p><span class=\"fl-display\">\\Delta s^2=(500^2-300^2-400^2)\\ \\mathrm m^2=0</span><p>The events are lightlike because the spatial separation is <i>500 m</i>. A light pulse can connect them. Every inertial observer obtains zero interval, even though the separate time and spatial components change.</p>",
+    "body": "<p>Two detector events in the <span class=\"fl-inline\">xy</span> plane have</p><span class=\"fl-display\">c\\Delta t=500\\ \\mathrm m,\\quad \\Delta x=300\\ \\mathrm m,\\quad \\Delta y=400\\ \\mathrm m</span><p>Subtract the squared spatial separation from the squared time component.</p><span class=\"fl-display\">\\Delta s^2=(500^2-300^2-400^2)\\ \\mathrm m^2=0</span><p>A light pulse can connect them. Boost along <span class=\"fl-inline\">+x</span> at <span class=\"fl-inline\">0.60c</span> and measure all three components in meters.</p><span class=\"fl-display\">c\\Delta t'=1.25(500-0.60\\cdot300)=400,</span><span class=\"fl-display\">\\Delta x'=1.25(300-0.60\\cdot500)=0.</span><p>The transverse component is still <span class=\"fl-inline\">400\\ \\mathrm m</span>. The pulse travels purely along <span class=\"fl-inline\">y'</span> in this frame, with the same speed <span class=\"fl-inline\">c</span> and zero interval.</p>",
     "heading": "Worked Example 10 - Classifying an interval",
     "kind": "example"
    },
@@ -233,6 +239,12 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Concept check 7",
     "kind": "check",
     "answer": "<p>No. Its four-velocity is defined using proper time and has norm <i>c<sup>2</sup></i>. Light follows a null path with <i>dτ=0</i>, so this massive-particle definition does not apply to photons.</p>"
+   },
+   {
+    "heading": "Self-check · A frame riding beside the flash",
+    "kind": "check",
+    "body": "<p>A boost at <span class=\"fl-inline\">0.60c</span> removed the horizontal separation of the two detector events. Could a second physical boost now remove the remaining vertical separation?</p>",
+    "answer": "<p>The new components obey <span class=\"fl-inline\">\\Delta y'=c\\Delta t'</span>. A boost along <span class=\"fl-inline\">y'</span> would give</p><span class=\"fl-display\">\\Delta y''=\\gamma_w\\Delta y'(1-w/c).</span><p>Every allowed <span class=\"fl-inline\">|w|&lt;c</span> leaves a positive separation. Approaching <span class=\"fl-inline\">c</span> can make the separation arbitrarily small, but there is no rest frame for this pulse.</p>"
    }
   ]
  },
@@ -301,7 +313,7 @@ Feynman.add('1-15', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>An electron and positron annihilate from rest with negligible initial kinetic energy. The initial total momentum is zero and energy is</p><span class=\"fl-display\">E_{\\mathrm{initial}}=2m_ec^2=1.022\\ \\mathrm{MeV}</span><p>At least two photons are needed in empty space to conserve momentum. If exactly two are produced, they move in opposite directions with equal energy:</p><span class=\"fl-display\">E_\\gamma=0.511\\ \\mathrm{MeV}</span><p>each. One photon alone cannot have zero momentum while carrying the total positive energy.</p>",
+    "body": "<p>An electron and a positron annihilate in empty space with negligible kinetic energy in their center-of-momentum frame. Their total momentum vanishes and their combined energy is</p><span class=\"fl-display\">E_{\\mathrm{initial}}=2m_ec^2=1.022\\ \\mathrm{MeV}</span><p>A single photon carrying this energy would also carry momentum of magnitude <span class=\"fl-inline\">E_{\\rm initial}/c</span>. For a two-photon final state, <span class=\"fl-inline\">\\mathbf p_1+\\mathbf p_2=0</span> requires opposite directions and equal magnitudes. Since <span class=\"fl-inline\">E_i=c|\\mathbf p_i|</span>, the photons divide the energy equally.</p><span class=\"fl-display\">E_\\gamma=0.511\\ \\mathrm{MeV}</span><p>This equality refers to the pair's rest frame. A moving observer can measure different photon energies while agreeing on the invariant mass.</p>",
     "heading": "Worked Example 14 - Electron-positron annihilation at rest",
     "kind": "example"
    },
@@ -315,6 +327,17 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Add momenta as vectors before taking their magnitude. In both arrangements the total energy is <span class=\"fl-inline\">2E</span>. The system mass obeys</p><span class=\"fl-display\">M^2c^4=(2E)^2-c^2|\\mathbf p_1+\\mathbf p_2|^2.</span><p>Opposite momenta cancel, so the pair has a rest frame and <span class=\"fl-inline\">M=2E/c^2</span>. Parallel momenta add to magnitude <span class=\"fl-inline\">2E/c</span>, so the second term cancels the first and <span class=\"fl-inline\">M=0</span>. The individual photons have zero invariant mass in both cases.</p>"
+   },
+   {
+    "heading": "Worked Example · Annihilation in a moving detector frame",
+    "kind": "example",
+    "body": "<p>In a laboratory the pair's center of momentum travels at <span class=\"fl-inline\">0.60c</span> along <span class=\"fl-inline\">+x</span>. One annihilation photon leaves along the motion and one against it. Find the laboratory energies without transforming the photon directions.</p><p><b>Solution.</b> Take <span class=\"fl-inline\">Mc^2=1.022\\ \\mathrm{MeV}</span> and <span class=\"fl-inline\">\\gamma=1.25</span>. The total laboratory energy and momentum are</p><span class=\"fl-display\">E=\\gamma Mc^2=1.2775\\ \\mathrm{MeV},</span><span class=\"fl-display\">p_xc=0.60E=0.7665\\ \\mathrm{MeV}.</span><p>Add the photon energies to obtain <span class=\"fl-inline\">E</span> and subtract them to obtain <span class=\"fl-inline\">p_xc</span>. Solving these two equations gives</p><span class=\"fl-display\">E_+=\\frac{E+p_xc}{2}=1.022\\ \\mathrm{MeV},</span><span class=\"fl-display\">E_-=\\frac{E-p_xc}{2}=0.2555\\ \\mathrm{MeV}.</span><p>The forward photon carries four times the energy of the backward one. The positive momentum difference accounts for the initial motion.</p>"
+   },
+   {
+    "heading": "Self-check · Recovering the original pair",
+    "kind": "check",
+    "body": "<p>Two photons arrive from opposite directions with energies <span class=\"fl-inline\">1.022</span> and <span class=\"fl-inline\">0.2555\\ \\mathrm{MeV}</span>. Which combination of the readings gives their invariant mass energy?</p>",
+    "answer": "<p>Use the sum for energy and the difference for momentum times <span class=\"fl-inline\">c</span>. Their squared difference leaves only a cross term.</p><span class=\"fl-display\">M^2c^4=(E_++E_-)^2-(E_+-E_-)^2=4E_+E_-.</span><p>Thus <span class=\"fl-inline\">Mc^2=2\\sqrt{E_+E_-}=1.022\\ \\mathrm{MeV}</span>. The sum alone includes kinetic energy of the moving system.</p>"
    }
   ]
  },
