@@ -2,7 +2,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The interaction is table-book contact. Reversing agent and receiver turns \"table on book\" into \"book on table,\" so these forces form the ordered pair <b><i>F</i></b><i><sub>T→ B</sub>=-</i><b><i>F</i></b><i><sub>B→ T</sub></i>.</p><p><b>Diagnostic idea:</b> Test a proposed pair by swapping the agent and receiver, not by checking whether two arrows happen to point oppositely.</p>",
+  "why": "<p>Name the object exerting each force and the object receiving it. The third-law partner of a contact force comes from the same contact with these two roles reversed.</p><span class=\"fl-display\">\\mathbf F_{\\rm table\\to book}=-\\mathbf F_{\\rm book\\to table}.</span><p>The normal force and weight on the book balance because it is at rest. Both act on the book, so they belong to different third-law pairs.</p>",
   "other": {
    "A": "<p>Weight and normal both act on the book. They may have equal magnitudes while the book is at rest, but equal-and-opposite forces on the same receiver are a force balance, not a third-law pair. The weight's partner is the book's gravitational force on Earth.</p>",
    "C": "<p>The two named forces do not even describe opposite sides of one interaction, and friction need not be present for a resting mug or book.</p>",
@@ -12,7 +12,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>With only cart 1 inside the boundary, cart 2 is an external agent. Its force contributes to <b><i>F</i></b><i><sub>ext</sub></i> and changes cart 1's momentum.</p><p><b>Diagnostic idea:</b> If the system were enlarged to include both carts, the two contact forces would become internal and cancel in the summed momentum equation.</p>",
+  "why": "<p>Draw the boundary around cart 1. The force exerted by cart 2 comes from outside and contributes an impulse</p><span class=\"fl-display\">\\mathbf J_{2\\to1}=\\int\\mathbf F_{2\\to1}\\,dt.</span><p>It changes cart 1's momentum if there is no compensating impulse. Enclosing both carts instead puts the two contact forces inside the boundary, where they cancel from the total momentum equation.</p>",
   "other": {
    "A": "<p>\"Internal\" is not a property of an object type. It depends entirely on whether both interacting participants are included inside the declared system boundary.</p>",
    "B": "<p>The reaction force acts on cart 2, not cart 1. It cannot cancel a force in cart 1's free-body equation, and it is outside the momentum inventory of a one-cart system.</p>",
@@ -22,7 +22,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Constant-force impulse is <i>J=FΔ t=(6.0)(0.25)=1.5 N s=1.5 kg m/s</i>. The momentum change points with the force.</p><p><b>Diagnostic idea:</b> Impulse is the area under a force-time graph. For a rectangle that area is height times width, and <i>N s</i> is exactly a momentum unit.</p>",
+  "why": "<p>Choose the positive axis along the net force. Integrating the force over time gives the signed momentum change. The force graph is a rectangle, so</p><span class=\"fl-display\">\\Delta p=F\\Delta t=(6.0\\,\\mathrm N)(0.25\\,\\mathrm s)</span><span class=\"fl-display\">=1.5\\,\\mathrm{N\\,s}=1.5\\,\\mathrm{kg\\,m/s}.</span><p>The positive sign confirms that the change points with the force even if the object was moving backward.</p>",
   "other": {
    "B": "<p>Adding the force magnitude and time, <i>6.0+0.25</i>, is dimensionally meaningless; newtons and seconds cannot be added to obtain momentum.</p>",
    "C": "<p>Dividing <i>6.0</i> by <i>0.25</i> produces <i>24 N/s</i>, not impulse. This reverses the required multiplication by duration.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The impulse is the triangle's area: <span class=\"fl-inline\">J=\\tfrac12(0.040\\,\\mathrm s)(200\\,\\mathrm N)=4.0\\,\\mathrm{N\\,s}</span>.</p><p><b>Diagnostic idea:</b> Peak force alone never determines impulse. Shape and duration matter; the same peak can produce different areas and therefore different momentum changes.</p>",
+  "why": "<p>Impulse equals the signed area under the force–time graph. A triangle occupies half the rectangle with the same height and duration.</p><span class=\"fl-display\">J=\\tfrac12 F_{\\rm peak}\\Delta t</span><span class=\"fl-display\">=\\tfrac12(200\\,\\mathrm N)(0.040\\,\\mathrm s)=4.0\\,\\mathrm{N\\,s}.</span><p>Equivalently, the mean force is <span class=\"fl-inline\">100\\,\\mathrm N</span>. Shifting the peak in time leaves the area unchanged as long as the two sides remain straight and the endpoints stay fixed.</p>",
   "other": {
    "A": "<p><i>(200)(0.040)=8.0 N s</i> treats the force as <i>200 N</i> throughout the interval. The triangular pulse has only half that area.</p>",
    "B": "<p>This value is smaller by another factor of five and does not follow from the base-height geometry.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-05": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The contact forces are equal in magnitude and opposite in direction. Since <i>|a|=F/m</i>, the lighter car can undergo the greater acceleration.</p><p><b>Diagnostic idea:</b> Equal force does not imply equal acceleration, velocity change, energy transfer, or damage. Those depend on mass and material response.</p>",
+  "why": "<p>The two contact forces have equal magnitude <span class=\"fl-inline\">F</span> and opposite directions throughout the impact. The acceleration caused by that interaction is <span class=\"fl-inline\">F/m</span> in magnitude, giving</p><span class=\"fl-display\">\\frac{|a_{\\rm car}|}{|a_{\\rm truck}|}=\\frac{m_{\\rm truck}}{m_{\\rm car}}.</span><p>If the truck has three times the mass, the car experiences three times the contact acceleration. Material response and deformation help determine the damage.</p>",
   "other": {
    "A": "<p>The truck's larger mass does not make its interaction force larger. Newton's third law compares forces, while the second law relates each equal force to a different acceleration.</p>",
    "B": "<p>Damage depends on structure, deformation, stress distribution, and safety design. It is not a force meter and does not overturn the action-reaction equality.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>For the combined horse-cart system, harness forces cancel internally. The ground's forward static-friction force is external and can provide a positive net force and impulse.</p><p><b>Diagnostic idea:</b> Enlarge the system until the puzzling action-reaction pair is internal; then identify what outside agent supplies the momentum change.</p>",
+  "why": "<p>Draw one boundary around the horse, harness and cart. Pulls at the two ends of each contact cancel in the sum. The ground is outside this boundary. The horse pushes the ground backward and receives a forward static-friction force. If that force exceeds all backward resistance,</p><span class=\"fl-display\">\\frac{dP_x}{dt}=F_{\\rm forward}-F_{\\rm resist}&gt;0.</span><p>The ground and Earth receive the opposite impulse.</p>",
   "other": {
    "A": "<p>The harness forces on horse and cart are a third-law pair and have equal magnitudes. Making one slightly larger would contradict the assumed Newtonian interaction model.</p>",
    "C": "<p>Internal action-reaction pairs cancel when the constituent equations are summed. Adding them as if they acted in the same direction double-counts the interaction.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Electromagnetic fields store and transport momentum. Delayed field propagation can make the two instantaneous particle forces fail to be simple negatives while particle plus field momentum stays constant.</p><p><b>Diagnostic idea:</b> A failed particle-pair cancellation usually signals an incomplete inventory, not a failure of the broader conservation law.</p>",
+  "why": "<p>The two particles can exchange momentum with the electromagnetic field. For an isolated system containing the particles and the entire field, including any radiation,</p><span class=\"fl-display\">\\frac{d}{dt}(\\mathbf p_1+\\mathbf p_2+\\mathbf P_{\\rm field})=\\mathbf0.</span><p>A nonzero sum of the two particle forces can therefore be balanced by changing field momentum. This is particularly important when a change in the source takes time to reach the other charge.</p>",
   "other": {
    "A": "<p>Total momentum remains a fundamental conserved quantity for an isolated charged-matter-plus-field system. Only the particle-only subtotal may change.</p>",
    "B": "<p>Relativistic particles have momentum <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>, and photons have momentum even with zero invariant mass.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-10": {
   "answer": "B",
   "page": 6,
-  "why": "<p><i>P=(2.0)(+4.0)+(3.0)(-2.0)=8.0-6.0=+2.0 kg m/s</i>, so the total points right.</p><p><b>Diagnostic idea:</b> Write direction into each velocity before multiplying. \"Speed first, direction later\" is a frequent source of sign errors.</p>",
+  "why": "<p>Choose right as positive before multiplying each mass by its velocity. The first cart contributes <span class=\"fl-inline\">+8.0\\,\\mathrm{kg\\,m/s}</span> and the second contributes <span class=\"fl-inline\">-6.0\\,\\mathrm{kg\\,m/s}</span>.</p><span class=\"fl-display\">P_x=(2.0)(4.0)+(3.0)(-2.0)</span><span class=\"fl-display\">=+2.0\\,\\mathrm{kg\\,m/s}.</span><p>The first cart has the larger momentum magnitude, so the small remainder points to the right.</p>",
   "other": {
    "A": "<p>Adding momentum magnitudes gives <i>8+6=14</i>, but momentum is signed; the leftward contribution must be negative.</p>",
    "C": "<p>The magnitude <i>2.0</i> is right, but the sign is wrong. The rightward cart contributes more momentum magnitude than the leftward cart.</p>",

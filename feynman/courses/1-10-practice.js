@@ -27,7 +27,7 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>A constant horizontal force of <i>6.0 N</i> acts on an object for <i>0.25 s</i>. What is the object's momentum change in the force direction?</p>",
+   "prompt": "<p>A constant net force of <span class=\"fl-inline\">6.0\\,\\mathrm N</span> acts horizontally for <span class=\"fl-inline\">0.25\\,\\mathrm s</span>. What is the object's momentum change along the direction of the force?</p>",
    "choices": [
     "<i>1.5 kg m/s</i>",
     "<i>6.25 kg m/s</i>",
@@ -39,7 +39,7 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>An external force pulse is triangular: it rises from zero to <i>200 N</i> and returns to zero over a total duration of <i>0.040 s</i>. What is the impulse magnitude?</p>",
+   "prompt": "<p>A force pulse of fixed direction rises linearly from zero to <span class=\"fl-inline\">200\\,\\mathrm N</span> and falls linearly to zero. Its total duration is <span class=\"fl-inline\">0.040\\,\\mathrm s</span>. What is the impulse magnitude?</p>",
    "choices": [
     "<i>8.0 N s</i>",
     "<i>0.80 N s</i>",
