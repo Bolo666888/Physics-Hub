@@ -639,14 +639,14 @@ Feynman.add('1-24', 'practice', {
    "id": "FRQ-06",
    "page": 17,
    "title": "Classify roots",
-   "prompt": "<p>A system has <i>m=0.200 kg</i> and <i>k=80.0 N m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate <i>ω<sub>0</sub></i> and <i>c<sub>crit</sub></i>.</p><p><b>(b) (3 points)</b> Classify <i>c=4.00</i>, <i>8.00</i>, and <i>16.0 N s m<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> For <i>c=16.0</i>, calculate both characteristic roots.</p><p><b>(d) (3 points)</b> Use the slow root to explain why overdamping can be sluggish.</p>",
+   "prompt": "<p>A mass on a spring obeys <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=0</span> with <span class=\"fl-inline\">m=0.200\\,\\mathrm{kg}</span> and <span class=\"fl-inline\">k=80.0\\,\\mathrm{N/m}</span>.</p><p><b>(a) (3 points)</b> Calculate <span class=\"fl-inline\">\\omega_0</span> and <span class=\"fl-inline\">c_{\\rm crit}</span>.</p><p><b>(b) (3 points)</b> Classify <span class=\"fl-inline\">c=4.00,8.00,16.0\\,\\mathrm{N\\,s/m}</span>.</p><p><b>(c) (3 points)</b> For <span class=\"fl-inline\">c=16.0\\,\\mathrm{N\\,s/m}</span>, calculate both characteristic roots.</p><p><b>(d) (3 points)</b> Use the slow root to explain why overdamping can make the response sluggish.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-07",
    "page": 17,
    "title": "Critical response",
-   "prompt": "<p>A critically damped oscillator has <i>ω<sub>0</sub>=5.00 s<sup>−1</sup></i>, <i>x(0)=0.100 m</i>, and <i>v(0)=0</i>.</p><p><b>(a) (3 points)</b> Derive the repeated-root solution form.</p><p><b>(b) (3 points)</b> Determine both constants.</p><p><b>(c) (3 points)</b> Find the time and value of any extremum after <i>t=0</i>.</p><p><b>(d) (3 points)</b> Compare its qualitative return with under- and overdamped cases and qualify \"fastest.\"</p>",
+   "prompt": "<p>A critically damped oscillator has <span class=\"fl-inline\">\\omega_0=5.00\\,\\mathrm{s^{-1}}</span>, <span class=\"fl-inline\">x(0)=0.100\\,\\mathrm m</span> and <span class=\"fl-inline\">v(0)=0</span>.</p><p><b>(a) (3 points)</b> Derive the solution form for the repeated root.</p><p><b>(b) (3 points)</b> Determine both constants.</p><p><b>(c) (3 points)</b> Find any extrema after <span class=\"fl-inline\">t=0</span> and give their values.</p><p><b>(d) (3 points)</b> Compare with weaker and stronger damping and specify the sense in which critical return is fastest.</p>",
    "section": "2"
   },
   {
@@ -716,7 +716,7 @@ Feynman.add('1-24', 'practice', {
    "id": "FRQ-17",
    "page": 19,
    "title": "RC extension",
-   "prompt": "<p>A <i>9.00 V</i> step charges <i>C=20.0 μF</i> through <i>R=15.0 kΩ</i>.</p><p><b>(a) (3 points)</b> Derive the charging equation and calculate <i>τ</i>.</p><p><b>(b) (3 points)</b> Find <i>v<sub>C</sub></i> and current at one time constant.</p><p><b>(c) (3 points)</b> Find time to reach <i>99.0%</i> of final voltage.</p><p><b>(d) (3 points)</b> Explain probe-loading and why this first-order trace cannot ring.</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">9.00\\,\\mathrm V</span> step charges an initially uncharged <span class=\"fl-inline\">20.0\\,\\mu\\mathrm F</span> capacitor through <span class=\"fl-inline\">15.0\\,\\mathrm{k}\\Omega</span>.</p><p><b>(a) (3 points)</b> Derive the charging equation and calculate <span class=\"fl-inline\">\\tau</span>.</p><p><b>(b) (3 points)</b> Find the capacitor voltage and current at <span class=\"fl-inline\">t=\\tau</span>.</p><p><b>(c) (3 points)</b> Find the time to reach <span class=\"fl-inline\">99.0\\%</span> of the final voltage.</p><p><b>(d) (3 points)</b> Describe the effect of a voltage probe across the capacitor. Explain why the ideal first-order trace cannot ring.</p>",
    "section": "3"
   },
   {
