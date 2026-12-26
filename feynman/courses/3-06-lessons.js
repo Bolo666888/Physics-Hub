@@ -51,7 +51,7 @@ Feynman.add('3-06', 'lessons', [
     "body": "<p>A state and the selected filter are both represented by <span class=\"fl-inline\">(1,0)^{\\mathsf T}</span>. In a new basis each becomes <span class=\"fl-inline\">(1,1)^{\\mathsf T}/\\sqrt2</span>. What is the pass probability? What answer would using the old filter column give?</p>",
     "heading": "Self-check - A filter in a different basis",
     "kind": "check",
-    "answer": "<p>Both transformed columns have inner product <span class=\"fl-inline\">1/2+1/2=1</span>, so the pass probability stays one. Using the old column against the new state would give <span class=\"fl-inline\">|1/\\sqrt2|^2=1/2</span>. That calculation selects a different physical filter.</p>"
+    "answer": "<p>The transformed filter bra and the transformed state still have unit overlap. In the new basis the pass probability is</p><span class=\"fl-display\">P=\\left|\\frac{(1,1)}{\\sqrt2}\\frac{\\binom11}{\\sqrt2}\\right|^2=\\left|\\frac{1+1}2\\right|^2=1.</span><p>Using the old row <span class=\"fl-inline\">(1,0)</span> on the new column instead gives <span class=\"fl-inline\">|1/\\sqrt2|^2=1/2</span>. Keeping the old numbers for the filter selects a different physical state in the new coordinates.</p>"
    }
   ]
  },
@@ -163,7 +163,7 @@ Feynman.add('3-06', 'lessons', [
     "body": "<p>A balanced interferometer has route amplitudes <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">1/2</span> at one output. A physical spin rotation through <span class=\"fl-inline\">2\\pi</span> is applied only to the second arm, with other phases compensated. What does that port record after one turn and after two?</p>",
     "heading": "Self-check - A spinor phase in one arm",
     "kind": "check",
-    "answer": "<p>The first turn multiplies the second route by <span class=\"fl-inline\">-1</span>, giving <span class=\"fl-inline\">|1/2-1/2|^2=0</span>. Two turns give <span class=\"fl-inline\">+1</span>, restoring <span class=\"fl-inline\">|1/2+1/2|^2=1</span>. A common change of coordinates for the whole experiment could never switch ports.</p>"
+    "answer": "<p>A physical <span class=\"fl-inline\">2\\pi</span> turn multiplies the spin-half amplitude on the second route by <span class=\"fl-inline\">-1</span>. Two such turns restore it. Thus the considered output has probabilities</p><span class=\"fl-display\">P_{2\\pi}=\\left|\\tfrac12-\\tfrac12\\right|^2=0,\\qquad P_{4\\pi}=\\left|\\tfrac12+\\tfrac12\\right|^2=1.</span><p>The unchanged first route is a phase reference. Applying the same turn to both routes would give only an overall phase. A common change of coordinates would also leave the port probabilities fixed.</p>"
    }
   ]
  },
@@ -219,7 +219,7 @@ Feynman.add('3-06', 'lessons', [
     "body": "<p>An input <span class=\"fl-inline\">|{+}z\\rangle</span> undergoes two successive passive quarter turns about <span class=\"fl-inline\">y</span>. What is the chance of a positive result along the final axis? What changes if both outcomes of the intermediate analyzer are recorded and then pooled?</p>",
     "heading": "Self-check - Two quarter turns",
     "kind": "check",
-    "answer": "<p>Without an intermediate record the positive amplitude is <span class=\"fl-inline\">1/2-1/2=0</span>. Measuring in the intermediate basis gives equal branch populations. Each branch then contributes <span class=\"fl-inline\">(1/2)(1/2)</span>, so the unsorted positive probability becomes <span class=\"fl-inline\">1/2</span>.</p>"
+    "answer": "<p>Without a record, the two intermediate alternatives contribute opposite amplitudes. Recording the intermediate spin makes the alternatives distinguishable. Even after pooling, we must add the two probabilities.</p><span class=\"fl-display\">P_{\\rm coherent}=\\left|\\tfrac12-\\tfrac12\\right|^2=0,</span><span class=\"fl-display\">P_{\\rm recorded}=\\left|\\tfrac12\\right|^2+\\left|-\\tfrac12\\right|^2=\\tfrac12.</span><p>Each recorded branch has population <span class=\"fl-inline\">1/2</span> and conditional probability <span class=\"fl-inline\">1/2</span> for a positive final result. Discarding the label does not restore the canceled cross term.</p>"
    }
   ]
  },
@@ -275,7 +275,7 @@ Feynman.add('3-06', 'lessons', [
     "body": "<p>A positive <span class=\"fl-inline\">z</span> state is expressed after a passive quarter turn about <span class=\"fl-inline\">x</span>. Both new components have equal magnitude. Which superposition filter in the new coordinates distinguishes this result from a passive turn of the opposite sign?</p>",
     "heading": "Self-check - The sign of an imaginary amplitude",
     "kind": "check",
-    "answer": "<p>The two columns are <span class=\"fl-inline\">(1,i)^{\\mathsf T}/\\sqrt2</span> and <span class=\"fl-inline\">(1,-i)^{\\mathsf T}/\\sqrt2</span>. Choose the first as the filter ket. Its bra is <span class=\"fl-inline\">(1,-i)/\\sqrt2</span>, and its overlap with the second is <span class=\"fl-inline\">(1+(-i)^2)/2=0</span>. The filter passes the first state with certainty.</p>"
+    "answer": "<p>The two columns are <span class=\"fl-inline\">(1,i)^{\\mathsf T}/\\sqrt2</span> and <span class=\"fl-inline\">(1,-i)^{\\mathsf T}/\\sqrt2</span>. Choose the first as the filter ket. Its conjugate row is <span class=\"fl-inline\">(1,-i)/\\sqrt2</span>. The overlap with the opposite-turn state is</p><span class=\"fl-display\">\\frac{1+(-i)(-i)}{2}=\\frac{1-1}{2}=0.</span><p>For the matching state the overlap is <span class=\"fl-inline\">(1+(-i)i)/2=1</span>. The filter distinguishes the two signs with certainty despite equal populations along the original test axis.</p>"
    }
   ]
  },
@@ -331,7 +331,7 @@ Feynman.add('3-06', 'lessons', [
     "body": "<p>Starting from <span class=\"fl-inline\">(1,0)^{\\mathsf T}</span>, compare passive quarter turns <span class=\"fl-inline\">R_zR_x</span> and <span class=\"fl-inline\">R_xR_z</span>, with the rightmost applied first. What probabilities does the test bra <span class=\"fl-inline\">(1,1)/\\sqrt2</span> give for the two resulting columns?</p>",
     "heading": "Self-check - Reversing the order of turns",
     "kind": "check",
-    "answer": "<p>In <span class=\"fl-inline\">R_zR_x</span> the <span class=\"fl-inline\">z</span> phases convert <span class=\"fl-inline\">(1,i)^{\\mathsf T}/\\sqrt2</span> to <span class=\"fl-inline\">(1,1)^{\\mathsf T}/\\sqrt2</span> up to a common phase, so the test passes with probability one. In <span class=\"fl-inline\">R_xR_z</span> the first turn gives the input only a common phase. The final test gives <span class=\"fl-inline\">|(1+i)/2|^2=1/2</span>.</p>"
+    "answer": "<p>In <span class=\"fl-inline\">R_zR_x</span>, the <span class=\"fl-inline\">x</span> turn gives <span class=\"fl-inline\">(1,i)^{\\mathsf T}/\\sqrt2</span>. The <span class=\"fl-inline\">z</span> turn multiplies the top and bottom entries by <span class=\"fl-inline\">e^{i\\pi/4}</span> and <span class=\"fl-inline\">e^{-i\\pi/4}</span>. The result is proportional to <span class=\"fl-inline\">(1,1)^{\\mathsf T}/\\sqrt2</span>. In <span class=\"fl-inline\">R_xR_z</span> the initial <span class=\"fl-inline\">z</span> turn changes only the overall phase.</p><p>Drop the common phase of each output and project onto the given test row,</p><span class=\"fl-display\">P_{zx}=\\left|\\frac{1+1}2\\right|^2=1,\\qquad P_{xz}=\\left|\\frac{1+i}2\\right|^2=\\frac12.</span><p>The different populations in this test show that the two rotations do not commute.</p>"
    }
   ]
  },
