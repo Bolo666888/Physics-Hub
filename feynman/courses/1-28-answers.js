@@ -242,10 +242,10 @@ Feynman.add('1-28', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Equal opposite field vectors sum to zero.</p><p>Perfect cancellation additionally requires equal amplitude, matching polarization, frequency, and phase stability.</p>",
+  "why": "<p>Take one field amplitude as <span class=\"fl-inline\">E_0</span> along a common polarization axis. A relative phase of <span class=\"fl-inline\">\\pi</span> reverses the sign of the other phasor.</p><span class=\"fl-display\">E_{\\rm total}=E_0(1+e^{i\\pi})=E_0(1-1)=0.</span><p>The fields cancel at the specified observation point at all times. Unequal magnitudes would instead leave a residual field equal in magnitude to their difference.</p>",
   "other": {
-   "B": "<p>This would occur only if one source were absent.</p>",
-   "C": "<p>Doubling occurs in phase.</p>",
+   "B": "<p>The residual would equal one field's amplitude for a relative phase of <span class=\"fl-inline\">120^\\circ</span>. At <span class=\"fl-inline\">180^\\circ</span> the opposite phasors cancel completely.</p>",
+   "C": "<p>Doubling the field requires the phasors to align, which occurs at zero relative phase modulo <span class=\"fl-inline\">2\\pi</span>.</p>",
    "D": "<p>Phase reversal of parallel fields does not rotate their common axis.</p>"
   }
  },
@@ -292,11 +292,11 @@ Feynman.add('1-28', 'answers', {
  "MCQ-30": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Equal in-phase orthogonal components sum along the fixed vector <i>x̂+ŷ</i>, at <i>45°</i>.</p><p>The resultant peak magnitude is <i>√(2)</i> times either component.</p>",
+  "why": "<p>Factor the common time dependence out of the two orthogonal components.</p><span class=\"fl-display\">\\mathbf E(t)=E_0\\cos(\\omega t)(\\hat{\\mathbf x}+\\hat{\\mathbf y}).</span><p>The tip of the field moves back and forth on the line <span class=\"fl-inline\">E_y=E_x</span>. The polarization axis lies at <span class=\"fl-inline\">45^\\circ</span> to <span class=\"fl-inline\">+x</span>, and the peak magnitude is <span class=\"fl-inline\">\\sqrt2 E_0</span>.</p>",
   "other": {
    "A": "<p>Circular polarization requires a quarter-cycle phase difference, not equal phase.</p>",
-   "B": "<p>The phase relation is deterministic.</p>",
-   "D": "<p>Perpendicular vectors do not cancel.</p>"
+   "B": "<p>The common phase fixes <span class=\"fl-inline\">E_y/E_x=1</span> whenever the field is nonzero, so its axis never wanders.</p>",
+   "D": "<p>Orthogonal components cannot cancel one another. Each has zero projection on the other axis.</p>"
   }
  },
  "MCQ-31": {
@@ -315,8 +315,8 @@ Feynman.add('1-28', 'answers', {
   "why": "<p>Express the two field amplitudes in common units as <span class=\"fl-inline\">\\sqrt9=3</span> and <span class=\"fl-inline\">\\sqrt4=2</span>. At a relative phase of <span class=\"fl-inline\">\\pi</span> their field contributions oppose each other.</p><span class=\"fl-display\">I_{\\min}=(\\sqrt9-\\sqrt4)^2=(3-2)^2=1.</span><p>There is a residual field even with perfect coherence because the two magnitudes are unequal.</p>",
   "other": {
    "A": "<p><i>I<sub>1</sub>+I<sub>2</sub>=13</i> is the random-phase average, not a coherent minimum.</p>",
-   "B": "<p>Directly subtracting intensities ignores field amplitude.</p>",
-   "D": "<p><i>25=(3+2)<sup>2</sup></i> is the maximum.</p>"
+   "B": "<p>Directly subtracting intensities would give <span class=\"fl-inline\">9-4=5</span>. Destructive interference subtracts the two amplitudes before squaring.</p>",
+   "D": "<p>The value <span class=\"fl-inline\">(3+2)^2=25</span> occurs at constructive alignment. A minimum requires the two fields to point oppositely.</p>"
   }
  },
  "MCQ-33": {
@@ -326,7 +326,7 @@ Feynman.add('1-28', 'answers', {
   "other": {
    "A": "<p>It can be negative and ignores the field-amplitude cross-term.</p>",
    "B": "<p>It has intensity units rather than being dimensionless.</p>",
-   "D": "<p>It has square-root intensity units.</p>"
+   "D": "<p>The square root of total intensity has field-amplitude units. Visibility is a dimensionless ratio and cannot grow when both sources are scaled by the same factor.</p>"
   }
  },
  "MCQ-34": {
@@ -342,11 +342,11 @@ Feynman.add('1-28', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Destructive directions coexist with constructive directions, and mutual fields can alter power drawn from the sources.</p><p>Global power requires integration over the full pattern and a specified source-drive condition.</p>",
+  "why": "<p>Consider a lossless two-output interferometer with a fixed total incident power <span class=\"fl-inline\">P</span>. For equal splitting, the two output powers can be written as</p><span class=\"fl-display\">P_1=P\\cos^2(\\delta/2),\\qquad P_2=P\\sin^2(\\delta/2).</span><p>When one port is dark, the other carries all the power. At every phase <span class=\"fl-inline\">P_1+P_2=P</span>. For separate radiators also account for any change in work done by the sources as their fields interact.</p>",
   "other": {
-   "B": "<p>Classical local energy conservation remains valid.</p>",
-   "C": "<p>Physical intensity is nonnegative.</p>",
-   "D": "<p>The Poynting vector remains defined from the total fields.</p>"
+   "B": "<p>The electromagnetic energy balance holds locally. A dark detector alone gives no measurement of the flux through the other directions.</p>",
+   "C": "<p>For the same-polarization waves here, a negative interference cross term reduces a sum of positive terms. Their combined intensity is still proportional to a squared magnitude.</p>",
+   "D": "<p>The total electric and magnetic fields still define <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span>. The cross terms in this product describe interference.</p>"
   }
  },
  "MCQ-36": {

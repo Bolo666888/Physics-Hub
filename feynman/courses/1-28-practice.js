@@ -291,7 +291,7 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Two equal, parallel coherent fields arrive <i>180°</i> out of phase. Their ideal resultant field is</p>",
+   "prompt": "<p>Two equal-amplitude monochromatic fields of the same frequency and polarization arrive at a point with a fixed phase difference of <span class=\"fl-inline\">180^\\circ</span>. Their ideal resultant electric field is</p>",
    "choices": [
     "zero.",
     "one source field.",
@@ -351,12 +351,12 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>Equal in-phase fields along <i>x</i> and <i>y</i> add to</p>",
+   "prompt": "<p>Two waves propagating together have equal in-phase electric-field components along <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">+y</span>. What is the resultant polarization?</p>",
    "choices": [
-    "circular polarization.",
-    "an unpolarized field.",
-    "linear polarization at <i>45°</i>.",
-    "zero field."
+    "Circular",
+    "Unpolarized",
+    "Linear along the <span class=\"fl-inline\">45^\\circ</span> diagonal",
+    "No polarization because the field cancels"
    ],
    "section": "4"
   },
