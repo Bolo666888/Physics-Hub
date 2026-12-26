@@ -73,7 +73,7 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The two minor symmetries follow because only symmetric stress and strain do work. The major symmetry follows from equality of mixed second derivatives of <i>W(e<sub>ij</sub>)</i>. Thus a general elastic solid has at most twenty-one independent constants, not eighty-one. Crystal symmetries reduce the count further: cubic symmetry leaves three. Complete rotational invariance leaves only two Lamé constants, giving <i>σ<sub>ij</sub>=2μ e<sub>ij</sub>+λ e<sub>kk</sub>δ<sub>ij</sub></i>. Positive energy requires <i>μ&gt;0</i> and <i>3λ+2μ&gt;0</i> for an isotropic material.</p>",
+    "body": "<p>There are nine possible ordered index pairs in three dimensions. Stress symmetry and the use of symmetric strain leave six independent components for each. In the map between them, <span class=\"fl-inline\">C_{ijkl}=C_{jikl}=C_{ijlk}</span> reduces the count from <span class=\"fl-inline\">81</span> to <span class=\"fl-inline\">36</span>.</p><p>When the stresses derive from one energy density, equality of its mixed second derivatives gives <span class=\"fl-inline\">C_{ijkl}=C_{klij}</span>. A symmetric six-by-six array has <span class=\"fl-inline\">6+15=21</span> independent entries. Cubic symmetry leaves three. Complete rotational invariance leaves just two Lamé constants.</p><span class=\"fl-display\">\\sigma_{ij}=2\\mu e_{ij}+\\lambda e_{kk}\\delta_{ij}</span><p>To test energy positivity, put <span class=\"fl-inline\">\\theta=e_{kk}</span> and subtract the isotropic expansion from the strain. Write <span class=\"fl-inline\">e'_{ij}=e_{ij}-\\theta\\delta_{ij}/3</span>. Its trace is zero, so the cross term vanishes when the energy is expanded.</p><span class=\"fl-display\">W=\\mu e_{ij}e_{ij}+\\frac{\\lambda}{2}\\theta^2</span><span class=\"fl-display\">=\\mu e'_{ij}e'_{ij}+\\frac12\\left(\\lambda+\\frac{2\\mu}{3}\\right)\\theta^2</span><p>A pure distortion tests <span class=\"fl-inline\">\\mu&gt;0</span> and a pure dilation tests <span class=\"fl-inline\">K=\\lambda+2\\mu/3&gt;0</span>. Both conditions are necessary for strictly positive energy at every nonzero strain.</p>",
     "heading": "Derivation"
    },
    {
@@ -107,6 +107,12 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The difference is <span class=\"fl-inline\">(C-B)ab=2000\\,\\mathrm{J/m^3}</span>. Check the calibration and definitions of the measured components. If the difference persists, the assumed model of a passive reversible solid with stresses determined by this strain alone needs reconsideration.</p>"
+   },
+   {
+    "heading": "Self-check · Is a negative Lamé constant fatal?",
+    "kind": "check",
+    "body": "<p>Two isotropic elastic models have <span class=\"fl-inline\">\\mu=30\\,\\mathrm{GPa}</span>. One has <span class=\"fl-inline\">\\lambda=-10\\,\\mathrm{GPa}</span> and the other <span class=\"fl-inline\">\\lambda=-24\\,\\mathrm{GPa}</span>. Test stability. Which deformation best exposes the problem?</p>",
+    "answer": "<p>The bulk moduli are <span class=\"fl-inline\">10\\,\\mathrm{GPa}</span> and <span class=\"fl-inline\">-4\\,\\mathrm{GPa}</span>. Both models resist pure shear. A uniform dilation with <span class=\"fl-inline\">\\theta=0.003</span> gives</p><span class=\"fl-display\">W=\\tfrac12K\\theta^2=\\begin{cases}45\\,000\\,\\mathrm{J/m^3}&amp;\\text{first model},\\\\-18\\,000\\,\\mathrm{J/m^3}&amp;\\text{second model}.\\end{cases}</span><p>Only the first has a stable reference state. A negative <span class=\"fl-inline\">\\lambda</span> alone does not decide the sign of the dilation energy.</p>"
    }
   ]
  },
@@ -123,7 +129,7 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Momentum balance is <span class=\"fl-inline\">\\rho\\ddot u_i=\\partial_j\\sigma_{ij}+b_i</span>. Substituting <i>σ<sub>ij</sub>=2μ e<sub>ij</sub>+λ e<sub>kk</sub>δ<sub>ij</sub></i> and commuting derivatives gives the Navier-Cauchy equation. Decompose displacement into a curl-free longitudinal part and a divergence-free transverse part. Taking the divergence isolates a compressional wave with modulus <i>λ+2μ=K+4μ/3</i>; taking the curl isolates a shear wave with modulus <i>μ</i>. Boundary conditions specify displacement or traction and are part of the problem, not optional decoration.</p>",
+    "body": "<p>Start with <span class=\"fl-inline\">\\rho\\ddot u_i=\\partial_j\\sigma_{ij}+b_i</span>. Write <span class=\"fl-inline\">2e_{ij}=\\partial_i u_j+\\partial_j u_i</span> and use constant Lamé coefficients. The divergence of the stress has two contributions.</p><span class=\"fl-display\">\\partial_j\\sigma_{ij}=\\mu(\\partial_i\\partial_j u_j+\\nabla^2u_i)+\\lambda\\partial_i\\partial_j u_j</span><p>Collecting the terms gives the Navier–Cauchy equation. In a uniform bulk region with no body force, take the divergence and curl separately. Put <span class=\"fl-inline\">\\theta=\\nabla\\cdot\\mathbf u</span> and <span class=\"fl-inline\">\\boldsymbol\\omega=\\nabla\\times\\mathbf u</span>.</p><span class=\"fl-display\">\\rho\\ddot\\theta=(\\lambda+2\\mu)\\nabla^2\\theta,\\qquad \\rho\\ddot{\\boldsymbol\\omega}=\\mu\\nabla^2\\boldsymbol\\omega</span><p>The first equation gives <span class=\"fl-inline\">c_L^2=(K+4\\mu/3)/\\rho</span> for longitudinal plane waves. The gradient term drops out of the curl, giving <span class=\"fl-inline\">c_T^2=\\mu/\\rho</span> for transverse waves. At a boundary the specified displacement or traction can couple the polarizations.</p>",
     "heading": "Derivation"
    },
    {
@@ -157,6 +163,17 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>One distance constrains the source to a sphere centered on the receiver. Independent distances from other receivers reduce that set. Three spheres can still intersect in two points, so another receiver or knowledge of which side of a plane contains the source can resolve the ambiguity.</p>"
+   },
+   {
+    "heading": "Worked Example · Recover elastic moduli from pulse speeds",
+    "kind": "example",
+    "body": "<p>Use <span class=\"fl-inline\">c_L=6.0\\,\\mathrm{km/s}</span> and <span class=\"fl-inline\">c_T=3.5\\,\\mathrm{km/s}</span> from the arrival-time example. If the uniform isotropic medium has density <span class=\"fl-inline\">2700\\,\\mathrm{kg/m^3}</span>, estimate <span class=\"fl-inline\">\\mu</span>, <span class=\"fl-inline\">\\lambda</span> and <span class=\"fl-inline\">K</span>.</p><p><b>Solution.</b> Convert the speeds to meters per second. The shear pulse isolates <span class=\"fl-inline\">\\mu</span>, while the longitudinal pulse determines a combination of moduli.</p><span class=\"fl-display\">\\mu=\\rho c_T^2=33.075\\,\\mathrm{GPa},\\qquad \\lambda+2\\mu=\\rho c_L^2=97.2\\,\\mathrm{GPa}</span><span class=\"fl-display\">\\lambda=31.05\\,\\mathrm{GPa},\\qquad K=\\rho(c_L^2-\\tfrac43c_T^2)=53.1\\,\\mathrm{GPa}</span><p>The extra digits keep the subtraction visible. At the precision of the measured speeds these are about <span class=\"fl-inline\">33</span>, <span class=\"fl-inline\">31</span> and <span class=\"fl-inline\">53\\,\\mathrm{GPa}</span>. Replacing the bulk modulus by <span class=\"fl-inline\">\\rho c_L^2</span> would include the shear stiffness as well.</p>"
+   },
+   {
+    "heading": "Self-check · Test a pair of arrival speeds before fitting",
+    "kind": "check",
+    "body": "<p>A different report gives <span class=\"fl-inline\">c_L=4.0\\,\\mathrm{km/s}</span> and <span class=\"fl-inline\">c_T=3.8\\,\\mathrm{km/s}</span>. Could a stable homogeneous isotropic elastic medium have these two bulk speeds? Is the fact that the longitudinal pulse arrives first sufficient?</p>",
+    "answer": "<p>Positive <span class=\"fl-inline\">K</span> with positive density requires</p><span class=\"fl-display\">\\frac{c_L}{c_T}&gt;\\sqrt{\\frac43}\\simeq1.155.</span><p>Here the ratio is only <span class=\"fl-inline\">4.0/3.8\\simeq1.053</span>. The inferred bulk modulus would be negative. Check whether the arrivals followed the same path and whether bulk isotropic wave speeds describe both modes.</p>"
    }
   ]
  },
