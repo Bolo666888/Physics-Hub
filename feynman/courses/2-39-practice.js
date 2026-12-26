@@ -471,11 +471,11 @@ Feynman.add('2-39', 'practice', {
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>If a loading and unloading cycle retraces the same stress–strain curve, what happens to its net dissipation?</p>",
+   "prompt": "<p>A specimen returns to the same internal state and retraces its uniaxial stress–strain curve exactly on unloading. What is the net mechanical energy dissipated per unit volume over the cycle?</p>",
    "choices": [
     "It equals the work during loading alone.",
     "It doubles because the same path is covered twice.",
-    "Ideal-cycle dissipation tends to zero.",
+    "Zero.",
     "It stays positive whenever the peak stress is nonzero."
    ],
    "section": "4"

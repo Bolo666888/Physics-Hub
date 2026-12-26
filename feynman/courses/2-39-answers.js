@@ -332,47 +332,92 @@ Feynman.add('2-39', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>A shear wave has <span class=\"fl-inline\">c_T^2=\\mu/\\rho</span>. As <span class=\"fl-inline\">\\mu\\to0^+</span> there is less restoring stress per unit shear. The speed tends to zero, consistent with the loss of a propagating elastic shear mode in the ideal fluid limit.</p>"
+  "why": "<p>A shear wave has <span class=\"fl-inline\">c_T^2=\\mu/\\rho</span>. As <span class=\"fl-inline\">\\mu\\to0^+</span> there is less restoring stress per unit shear. The speed tends to zero, consistent with the loss of a propagating elastic shear mode in the ideal fluid limit.</p>",
+  "other": {
+   "A": "<p>Pressure can restore volume changes when the shear stiffness vanishes. A transverse mode has no such volume change.</p>",
+   "C": "<p>This scaling applies to the travel time over a fixed distance. The speed decreases as the restoring force weakens.</p>",
+   "D": "<p>Density fixes the mass to be accelerated per volume. A changing shear modulus alters the force on that mass.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Static equilibrium sets the acceleration to zero. Each volume element must have cancelling surface and body forces, so <span class=\"fl-inline\">\\partial_j\\sigma_{ij}=-b_i</span>. An equilibrium stress can be both nonzero and nonuniform.</p>"
+  "why": "<p>Static equilibrium sets the acceleration to zero. Each volume element must have cancelling surface and body forces, so <span class=\"fl-inline\">\\partial_j\\sigma_{ij}=-b_i</span>. An equilibrium stress can be both nonzero and nonuniform.</p>",
+  "other": {
+   "B": "<p>A uniformly stressed bar can be at rest between its supports. Equal and opposite forces can balance even with nonzero stress.</p>",
+   "C": "<p>An element with nonzero body force needs an opposite contact force per volume. That requires a nonzero stress divergence.</p>",
+   "D": "<p>A weight suspended from an elastic member can remain at rest while the member has a steady extension. Acceleration measures change of velocity.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 21,
-  "why": "<p>With zero body force the transverse equation is <span class=\"fl-inline\">\\rho\\partial_t^2u_y=\\mu\\partial_x^2u_y</span>. Dividing by density reveals <span class=\"fl-inline\">c_T^2=\\mu/\\rho</span>. Taking the positive square root gives the speed.</p>"
+  "why": "<p>With zero body force the transverse equation is <span class=\"fl-inline\">\\rho\\partial_t^2u_y=\\mu\\partial_x^2u_y</span>. Dividing by density reveals <span class=\"fl-inline\">c_T^2=\\mu/\\rho</span>. Taking the positive square root gives the speed.</p>",
+  "other": {
+   "A": "<p>This is a slowness in seconds per metre. Multiplying it by a distance gives the shear travel time.</p>",
+   "C": "<p>Modulus divided by density has dimensions of speed squared. The wave equation needs the square root for the speed itself.</p>",
+   "D": "<p>This expression includes the response to compression. The transverse mode has zero dilation in the bulk isotropic model.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The longitudinal force density is <span class=\"fl-inline\">(\\lambda+2\\mu)\\partial_x^2u_x</span>. Equating it to <span class=\"fl-inline\">\\rho\\partial_t^2u_x</span> identifies the wave speed. The relevant modulus can also be written <span class=\"fl-inline\">K+4\\mu/3</span>.</p>"
+  "why": "<p>The longitudinal force density is <span class=\"fl-inline\">(\\lambda+2\\mu)\\partial_x^2u_x</span>. Equating it to <span class=\"fl-inline\">\\rho\\partial_t^2u_x</span> identifies the wave speed. The relevant modulus can also be written <span class=\"fl-inline\">K+4\\mu/3</span>.</p>",
+  "other": {
+   "B": "<p>This is the speed for transverse displacements, which leave the linear volume strain zero.</p>",
+   "C": "<p>The isotropic equation contains a term <span class=\"fl-inline\">\\mu\\nabla^2\\mathbf u</span> in addition to the term proportional to <span class=\"fl-inline\">\\lambda+\\mu</span>. Both contribute to a longitudinal plane wave.</p>",
+   "D": "<p>This pressure-wave formula is recovered for zero shear stiffness. At finite <span class=\"fl-inline\">\\mu</span> the constrained axial deformation also changes shape.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Setting <span class=\"fl-inline\">\\mu=0</span> gives <span class=\"fl-inline\">c_T=0</span> and <span class=\"fl-inline\">c_L=\\sqrt{K/\\rho}</span>. Pressure still supplies a restoring force when the material is compressed. A static fluid cannot hold a shear stress in this model.</p>"
+  "why": "<p>Setting <span class=\"fl-inline\">\\mu=0</span> gives <span class=\"fl-inline\">c_T=0</span> and <span class=\"fl-inline\">c_L=\\sqrt{K/\\rho}</span>. Pressure still supplies a restoring force when the material is compressed. A static fluid cannot hold a shear stress in this model.</p>",
+  "other": {
+   "B": "<p>Shear motion is transverse to propagation and creates no density perturbation to first order. Bulk pressure cannot provide its restoring force.</p>",
+   "C": "<p>The longitudinal speed retains a positive term from <span class=\"fl-inline\">K</span> while the shear speed loses its only stiffness contribution.</p>",
+   "D": "<p>Compression stores energy controlled by the given finite bulk modulus. This energy can still sustain a pressure disturbance.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The exterior exerts no contact force. Thus <span class=\"fl-inline\">\\sigma_{ij}n_j=0</span> at that surface. In-plane stresses can still be present, and the surface is free to move.</p>"
+  "why": "<p>The exterior exerts no contact force. Thus <span class=\"fl-inline\">\\sigma_{ij}n_j=0</span> at that surface. In-plane stresses can still be present, and the surface is free to move.</p>",
+  "other": {
+   "A": "<p>With surface normal along <span class=\"fl-inline\">z</span>, the condition sets the three entries <span class=\"fl-inline\">\\sigma_{iz}</span> to zero. An in-plane stress such as <span class=\"fl-inline\">\\sigma_{xx}</span> can survive.</p>",
+   "C": "<p>Fixing all components would impose a displacement constraint and allow support reactions. The free surface can move.</p>",
+   "D": "<p>Zero normal displacement describes an impenetrable support. At a free surface even the normal motion is allowed.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Each work increment is undone by the equal and opposite increment on the return path. The signed integral is zero, even if substantial elastic energy was stored at maximum strain.</p>"
+  "why": "<p>Each work increment is undone by the equal and opposite increment on the return path. The signed integral is zero, even if substantial elastic energy was stored at maximum strain.</p>",
+  "other": {
+   "A": "<p>The work done on loading is returned on unloading as the strain retraces the path in reverse.</p>",
+   "B": "<p>Reversing the integration direction changes the sign of the work. The magnitudes match but their signed sum is zero.</p>",
+   "D": "<p>Peak stress does not determine enclosed area. A reversible spring can reach a high peak and give all of its stored energy back.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Clamp the specimen at a fixed extension and record the force required to hold it. Internal changes can reduce that force with time. This decline in stress is the relaxation signal.</p>"
+  "why": "<p>Clamp the specimen at a fixed extension and record the force required to hold it. Internal changes can reduce that force with time. This decline in stress is the relaxation signal.</p>",
+  "other": {
+   "A": "<p>The controlled quantity is reversed here. Time-dependent strain at constant stress is a creep measurement.</p>",
+   "B": "<p>Holding the strain fixed in this linear elastic law also holds the stress fixed. There is no relaxation signal.</p>",
+   "D": "<p>A recovery measurement follows the strain after release. A relaxation test keeps the imposed extension in place.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>The horizontal intercept measures the residual fractional extension relative to the initial length. After all recoverable strain is gone, this remaining strain is the permanent set.</p>"
+  "why": "<p>The horizontal intercept measures the residual fractional extension relative to the initial length. After all recoverable strain is gone, this remaining strain is the permanent set.</p>",
+  "other": {
+   "A": "<p>The initial modulus is the slope of the first loading curve near the origin. An intercept gives a strain value.</p>",
+   "B": "<p>Recoverable energy is an area under an unloading curve. The residual extension alone gives no such work integral.</p>",
+   "C": "<p>The final stress has already been specified as zero. No applied tensile stress is required to maintain the remaining extension.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "A",
