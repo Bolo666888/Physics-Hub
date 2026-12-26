@@ -330,7 +330,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>Square the norm of the joint state at screen position <i>x</i>. The cross term contains the overlap of the two detector records. When <i>|D<sub>1</sub></i>⟩<i>=|D<sub>2</sub></i>⟩, the apparatus contains no path information and the original interference survives. When ⟨ <i>D<sub>1</sub>|D<sub>2</sub></i>⟩<i>=0</i>, the records are perfectly distinguishable and the cross term vanishes. Scattering light is one physical way to create such records: spatial resolution requires photon momentum, and the outgoing photon states become path-correlated. The loss of fringes is therefore an interaction and correlation effect, not a mystical consequence of human eyesight.</p>",
+    "body": "<p>At a fixed screen bin <span class=\"fl-inline\">x</span>, the two path contributions are vectors in the space of detector records. The detector states are normalized, and the screen probability is the squared length of the sum.</p><span class=\"fl-display\">P(x)=\\left\\|\\phi_1|D_1\\rangle+\\phi_2|D_2\\rangle\\right\\|^2</span><p>Put <span class=\"fl-inline\">\\langle D_1|D_2\\rangle=s e^{i\\alpha}</span> with <span class=\"fl-inline\">0\\le s\\le1</span>. If <span class=\"fl-inline\">\\delta</span> is the phase of <span class=\"fl-inline\">\\phi_2</span> relative to <span class=\"fl-inline\">\\phi_1</span>, the two mixed products combine to give</p><span class=\"fl-display\">P(x)=|\\phi_1|^2+|\\phi_2|^2+2s|\\phi_1||\\phi_2|\\cos(\\delta+\\alpha).</span><p>Equal detector states give the original pattern. A complex overlap can shift the phase as well as reduce the contrast. For equal path magnitudes the visibility is <span class=\"fl-inline\">s</span>. Orthogonal records have <span class=\"fl-inline\">s=0</span>, so their cross term vanishes even if no one reads them.</p>",
     "heading": "Derivation"
    },
    {
@@ -355,7 +355,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Application"
    },
    {
-    "body": "<p>The dim-light version of the which-slit experiment is a particularly sharp sequence of observations. With sufficiently short-wavelength light, a scattered photon flash near slit 1 or slit 2 can locate the electron's passage. Turning down the lamp does not shrink the energy, color, or spatial size of each photon flash; it reduces the rate at which photons arrive. The electron records can therefore be sorted into three physical subsets: a flash identifying slit 1, a flash identifying slit 2, and no detected flash. The two identified subsets separately lack two-slit interference. The no-flash subset can retain interference because no path-correlated photon state was produced or retained in that trial. Mixing the subsets gives a visibility determined by their weights and record-state overlaps.</p><p>Changing wavelength produces a different tradeoff. To resolve openings separated by <i>d</i>, the illuminating photon needs a wavelength no larger than the relevant separation scale. Such a photon carries transverse momentum uncertainty of order <i>h/λ</i>, so scattering can change the electron momentum enough to wash out its phase relation. Longer-wavelength photons impart less resolving recoil, but then their outgoing states overlap too strongly to say which slit was used. The loss of fringes is therefore linked to a physical information-and-momentum compromise; lowering intensity and lengthening wavelength are not the same operation.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-01T-20-14.webp\" alt=\"Which Path Detection · e · D · D · path information correlates the electron with a detector and removes cross terms\"></button><figcaption>Path-correlated record states control the interference cross term through their overlap.</figcaption></figure>",
+    "body": "<p>With sufficiently short-wavelength illumination a scattered photon can identify the electron’s slit. Dimming the lamp at fixed wavelength reduces the arrival rate of photons while leaving the energy <span class=\"fl-inline\">hc/\\lambda</span> of each photon unchanged.</p><p>Sort the electrons by a flash at slit 1, a flash at slit 2 or no detected flash. The first two subsets have distinguishable records. The third can contain both electrons that scattered no photon and electrons whose scattered photons were missed. An escaping photon can carry a path record even when the counter fails. Visibility in the retained sample depends on which physical alternatives remain coherent.</p><p>Changing wavelength has another effect. To resolve slits separated by <span class=\"fl-inline\">d</span>, the optical resolution must be at least that fine. For a wide collection angle this calls for a wavelength of order <span class=\"fl-inline\">d</span> or less. A photon momentum <span class=\"fl-inline\">h/\\lambda</span> can then give a transverse recoil comparable to a fringe spacing in momentum. Longer wavelengths reduce the resolving power, and the outgoing photon states from the two slits can overlap strongly.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-01T-20-14.webp\" alt=\"Which Path Detection · e · D · D · path information correlates the electron with a detector and removes cross terms\"></button><figcaption>Path-correlated record states control the interference cross term through their overlap.</figcaption></figure>",
     "heading": "Working through the argument"
    },
    {
@@ -368,6 +368,17 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The projections are <span class=\"fl-inline\">a(1+i)/\\sqrt2</span> and <span class=\"fl-inline\">a(1-i)/\\sqrt2</span>. Each contributes <span class=\"fl-inline\">|a|^2</span>, giving <span class=\"fl-inline\">2|a|^2</span> in total. Reading the original left and right labels gives the same total. Only a comparison with the detector records can reveal the correlations.</p>"
+   },
+   {
+    "heading": "Worked Example · What is hidden among the missing flashes?",
+    "kind": "example",
+    "body": "<p>Of 1000 electrons in a balanced interferometer, suppose 400 scatter photons that perfectly identify a path. The photon counter sees 75 percent of those records. Assume the other 600 electrons retain perfect coherence and both subsets have the same mean intensity envelope. What fringe visibility should the no-flash sample have?</p><p><b>Solution.</b> There are 300 counted flashes and 100 missed photons. Sorting leaves 700 electrons, 600 coherent and 100 marked. In units of the common mean intensity per electron,</p><span class=\"fl-display\">I_{\\rm no\\ flash}(\\delta)=600(1+\\cos\\delta)+100.</span><span class=\"fl-display\">\\mathcal V=\\frac{1300-100}{1300+100}=\\frac67\\simeq0.857</span><p>With all electrons retained the visibility would be <span class=\"fl-inline\">600/1000=0.60</span>. Selection improves contrast here because it removes some of the marked events. The missed photons still suppress interference.</p>"
+   },
+   {
+    "heading": "Self-check · Turn off the photon counter",
+    "kind": "check",
+    "body": "<p>If the counter efficiency falls to zero with the lamp unchanged, what is the visibility in the no-flash subset? Compare with turning off the lamp and removing the path-marking interaction altogether.</p>",
+    "answer": "<p>At zero efficiency every electron goes into the no-flash subset. The 400 scattered photons still distinguish the two routes, so the visibility is <span class=\"fl-inline\">0.60</span>. With the lamp off, no path-marking photon is produced and visibility reaches one under the other ideal assumptions. The electronic log is blank in both cases.</p>"
    }
   ]
  },
@@ -388,7 +399,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>Decompose a process at an intermediate stage into a complete set of alternatives <i>j</i>. The amplitude for a particular chain is the product of amplitudes for its successive stages. If no measurement distinguishes the intermediate alternatives, add the chain amplitudes and then square. If a record identifies <i>j</i>, the final event is actually one of several distinct joint events and their probabilities add. These rules reproduce interference, normalization under unitary evolution, and the dependence of a probability question on the entire experimental arrangement.</p>",
+    "body": "<p>Insert a complete set of intermediate states <span class=\"fl-inline\">|j\\rangle</span> between preparation <span class=\"fl-inline\">|i\\rangle</span> and the final outcome <span class=\"fl-inline\">|f\\rangle</span>. If <span class=\"fl-inline\">U_1</span> and <span class=\"fl-inline\">U_2</span> describe two stages of propagation, the amplitude for one chain is</p><span class=\"fl-display\">a_j=\\langle f|U_2|j\\rangle\\langle j|U_1|i\\rangle.</span><p>When all paths leave the apparatus in the same state, the identity <span class=\"fl-inline\">\\sum_j|j\\rangle\\langle j|=I</span> gives <span class=\"fl-inline\">\\sum_j a_j=\\langle f|U_2U_1|i\\rangle</span>. Square this sum for the probability.</p><p>Suppose instead that each history belongs to a group <span class=\"fl-inline\">G_r</span> leaving a common record <span class=\"fl-inline\">|r\\rangle</span>, with different records mutually orthogonal. Taking the squared norm and using <span class=\"fl-inline\">\\langle r|s\\rangle=0</span> for <span class=\"fl-inline\">r\\ne s</span> gives</p><span class=\"fl-display\">P(f)=\\sum_r\\left|\\sum_{j\\in G_r} a_j\\right|^2.</span><p>One group gives fully coherent addition. A separate record for every path gives <span class=\"fl-inline\">\\sum_j|a_j|^2</span>. When records are neither identical nor orthogonal, keep their actual overlaps.</p>",
     "heading": "Derivation"
    },
    {
@@ -426,6 +437,12 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>With the third history marked its phase still drops out, so <span class=\"fl-inline\">P=0.17</span>. With identical final records all three amplitudes can interfere, giving <span class=\"fl-inline\">|0.30-0.20+0.40|^2=0.25</span>. A relative phase can matter only where a coherent alternative exists.</p>"
+   },
+   {
+    "heading": "Self-check · Move just one history to a new group",
+    "kind": "check",
+    "body": "<p>In a redesigned version of the three-history example the amplitudes are <span class=\"fl-inline\">0.30</span>, <span class=\"fl-inline\">-0.20</span> and <span class=\"fl-inline\">0.40</span>, all real. The first and third leave the same record, while the second leaves an orthogonal one. Find the probability and compare it with the case where all records coincide.</p>",
+    "answer": "<p>Combine the first and third amplitudes before squaring. The second contributes a probability on its own.</p><span class=\"fl-display\">P=|0.30+0.40|^2+|-0.20|^2=0.53</span><p>With one common record the result is <span class=\"fl-inline\">|0.30-0.20+0.40|^2=0.25</span>. Distinguishing the second history removes a destructive cross term of <span class=\"fl-inline\">-0.28</span>. Distinguishable records can therefore increase the count in a particular bin.</p>"
    }
   ]
  },
