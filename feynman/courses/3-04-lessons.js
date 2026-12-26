@@ -340,7 +340,7 @@ Feynman.add('3-04', 'lessons', [
     "heading": "Self-check · Equal frequency bins",
     "kind": "check",
     "body": "<p>Two very narrow frequency bins have the same width. They are centered at <span class=\"fl-inline\">\\nu</span> and <span class=\"fl-inline\">2\\nu</span>. If the spectral densities per unit frequency at their centers are equal, how do their widths and heights compare on a wavelength plot?</p>",
-    "answer": "<p>The second bin is centered at half the first wavelength. Since <span class=\"fl-inline\">|d\\lambda/d\\nu|=c/\\nu^2</span>, its wavelength width is one quarter as large. The two bins contain equal energy to first order, so the second bin's density per unit wavelength is four times as large.</p>"
+    "answer": "<p>Since <span class=\"fl-inline\">\\lambda=c/\\nu</span>, the second bin is centered at half the first wavelength. For a narrow interval use the magnitude of the derivative to convert its width,</p><span class=\"fl-display\">|\\Delta\\lambda|\\simeq\\frac{c}{\\nu^2}\\Delta\\nu,\\qquad \\frac{|\\Delta\\lambda_2|}{|\\Delta\\lambda_1|}\\simeq\\frac14.</span><p>The original bins have equal areas to first order. Each area represents the same energy after changing coordinates. With one quarter the wavelength width, the second bin therefore needs four times the height per unit wavelength.</p>"
    }
   ]
  },
@@ -408,7 +408,7 @@ Feynman.add('3-04', 'lessons', [
     "heading": "Self-check · Which excitations limit the flow?",
     "kind": "check",
     "body": "<p>A model spectrum has a sound branch with <span class=\"fl-inline\">\\epsilon/p=240\\,\\mathrm{m/s}</span> and a finite-momentum branch whose smallest ratio is <span class=\"fl-inline\">60\\,\\mathrm{m/s}</span>. At <span class=\"fl-inline\">80\\,\\mathrm{m/s}</span>, which branch can lower the energy in the wall frame? What can one conclude at <span class=\"fl-inline\">40\\,\\mathrm{m/s}</span>?</p>",
-    "answer": "<p>At the minimum of the finite-momentum branch, <span class=\"fl-inline\">(\\epsilon-vp)/p=60-80=-20\\,\\mathrm{m/s}</span>. For sound the same difference is positive. At <span class=\"fl-inline\">40\\,\\mathrm{m/s}</span> both branches cost energy for every momentum direction. This model still leaves open dissipation by vortices or other processes at a boundary.</p>"
+    "answer": "<p>At any given <span class=\"fl-inline\">p</span>, choose the momentum direction that minimizes the wall-frame excitation energy. The smallest energy per unit momentum is then <span class=\"fl-inline\">\\epsilon(p)/p-v</span>. At <span class=\"fl-inline\">v=80\\,\\mathrm{m/s}</span> the best values for the two branches are</p><span class=\"fl-display\">(240-80)\\,\\mathrm{m/s}=160\\,\\mathrm{m/s},</span><span class=\"fl-display\">(60-80)\\,\\mathrm{m/s}=-20\\,\\mathrm{m/s}.</span><p>Only the finite-momentum branch can lower the energy. At <span class=\"fl-inline\">40\\,\\mathrm{m/s}</span> the respective minima are <span class=\"fl-inline\">200</span> and <span class=\"fl-inline\">20\\,\\mathrm{m/s}</span>, both positive. This excludes these excitation channels at that speed. It leaves open dissipation through vortices or other boundary processes.</p>"
    }
   ]
  },
@@ -470,7 +470,7 @@ Feynman.add('3-04', 'lessons', [
     "body": "<p>What is the cost of adding a sixth electron in each case if the well remains unchanged? Ignore any energy used to maintain the spin constraint.</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>With both spin directions available, the sixth electron takes the remaining spin state at <span class=\"fl-inline\">n=3</span> for <span class=\"fl-inline\">9E_1</span>. With all spins parallel it must use <span class=\"fl-inline\">n=6</span> for <span class=\"fl-inline\">36E_1</span>. The energy to add one particle is set by the lowest available complete state.</p>"
+    "answer": "<p>With both spins available, the third orbital has one vacant spin state. With all spins parallel, the first five orbitals are full. Since each addition costs <span class=\"fl-inline\">n^2E_1</span> for the first available state,</p><span class=\"fl-display\">\\Delta E_{\\rm both}=3^2E_1=9E_1,\\qquad \\Delta E_{\\parallel}=6^2E_1=36E_1.</span><p>The six-electron totals are <span class=\"fl-inline\">19E_1+9E_1=28E_1</span> and <span class=\"fl-inline\">55E_1+36E_1=91E_1</span>. Subtracting the five-electron totals gives the requested costs.</p>"
    },
    {
     "heading": "Worked example - Two orbitals and an exchange integral",
