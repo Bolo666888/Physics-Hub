@@ -92,42 +92,82 @@ Feynman.add('2-39', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Opposite faces of a small volume feel slightly different tractions. Their sum per volume is <span class=\"fl-inline\">\\partial_j\\sigma_{ij}</span>. Add the body force density <span class=\"fl-inline\">b_i</span> and apply Newton's law per unit volume to get <span class=\"fl-inline\">\\rho\\partial_t^2u_i=\\partial_j\\sigma_{ij}+b_i</span>.</p>"
+  "why": "<p>Opposite faces of a small volume feel slightly different tractions. Their sum per volume is <span class=\"fl-inline\">\\partial_j\\sigma_{ij}</span>. Add the body force density <span class=\"fl-inline\">b_i</span> and apply Newton's law per unit volume to get <span class=\"fl-inline\">\\rho\\partial_t^2u_i=\\partial_j\\sigma_{ij}+b_i</span>.</p>",
+  "other": {
+   "A": "<p>A spatially constant stress has zero net force on a closed element. Its trace alone cannot supply a directed acceleration.</p>",
+   "B": "<p>The stress divergence is a force per volume. The given body force is already per volume, so another density factor would give incompatible units.</p>",
+   "C": "<p>Setting total force density to zero gives the static or zero-acceleration limit. Here each material element may accelerate.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>For motion <span class=\"fl-inline\">u_y(x,t)</span> the divergence is zero. The nonzero shear stress is <span class=\"fl-inline\">\\sigma_{yx}=\\mu\\partial_xu_y</span>. Differentiating with respect to <span class=\"fl-inline\">x</span> gives a restoring force determined by <span class=\"fl-inline\">\\mu</span>. No bulk compression term appears.</p>"
+  "why": "<p>For motion <span class=\"fl-inline\">u_y(x,t)</span> the divergence is zero. The nonzero shear stress is <span class=\"fl-inline\">\\sigma_{yx}=\\mu\\partial_xu_y</span>. Differentiating with respect to <span class=\"fl-inline\">x</span> gives a restoring force determined by <span class=\"fl-inline\">\\mu</span>. No bulk compression term appears.</p>",
+  "other": {
+   "A": "<p>A longitudinal wave with zero lateral strain uses this modulus. The transverse wave has zero dilation.</p>",
+   "B": "<p>Bulk stiffness controls a volume change. The transverse displacement gradient here produces a shear stress.</p>",
+   "D": "<p>Density multiplies acceleration in the wave equation. Its product with Young’s modulus does not even have stiffness units.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 8,
-  "why": "<p>For longitudinal displacement <span class=\"fl-inline\">u_x(x,t)</span> the only direct normal strain is <span class=\"fl-inline\">e_{xx}=\\partial_xu_x</span>. The trace equals that strain as well, giving <span class=\"fl-inline\">\\sigma_{xx}=(\\lambda+2\\mu)e_{xx}</span>. The lateral strains vanish, distinguishing the bulk wave from a thin free-sided rod.</p>"
+  "why": "<p>For longitudinal displacement <span class=\"fl-inline\">u_x(x,t)</span> the only direct normal strain is <span class=\"fl-inline\">e_{xx}=\\partial_xu_x</span>. The trace equals that strain as well, giving <span class=\"fl-inline\">\\sigma_{xx}=(\\lambda+2\\mu)e_{xx}</span>. The lateral strains vanish, distinguishing the bulk wave from a thin free-sided rod.</p>",
+  "other": {
+   "A": "<p>This accounts for a transverse shear mode. A longitudinal displacement also produces a nonzero strain trace.</p>",
+   "C": "<p>The trace and direct axial terms in the stress give <span class=\"fl-inline\">\\lambda e_{xx}</span> and <span class=\"fl-inline\">2\\mu e_{xx}</span>, respectively. Their sum has a positive coefficient of <span class=\"fl-inline\">\\mu</span>.</p>",
+   "D": "<p>This ratio is an inverse speed squared. The stiffness is the density times the squared longitudinal speed.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The squared speeds differ by <span class=\"fl-inline\">(K+\\mu/3)/\\rho</span>. Stability gives <span class=\"fl-inline\">K&gt;0</span> and <span class=\"fl-inline\">\\mu&gt;0</span>. The longitudinal displacement changes both volume and shape. The transverse displacement preserves volume to first order.</p>"
+  "why": "<p>The squared speeds differ by <span class=\"fl-inline\">(K+\\mu/3)/\\rho</span>. Stability gives <span class=\"fl-inline\">K&gt;0</span> and <span class=\"fl-inline\">\\mu&gt;0</span>. The longitudinal displacement changes both volume and shape. The transverse displacement preserves volume to first order.</p>",
+  "other": {
+   "A": "<p>Without a stress gradient there would be no elastic force to propagate the longitudinal disturbance.</p>",
+   "B": "<p>Both modes move material of the same positive mass density. The restoring force differs with polarization.</p>",
+   "D": "<p>A transverse displacement has zero divergence, so the volume-change contribution actually vanishes for that wave.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The force on a surface element is <span class=\"fl-inline\">\\mathbf t\\,dA</span>. Its work for a small boundary displacement is <span class=\"fl-inline\">\\mathbf t\\cdot d\\mathbf u\\,dA</span>. This identifies traction as the force per area conjugate to the boundary displacement.</p>"
+  "why": "<p>The force on a surface element is <span class=\"fl-inline\">\\mathbf t\\,dA</span>. Its work for a small boundary displacement is <span class=\"fl-inline\">\\mathbf t\\cdot d\\mathbf u\\,dA</span>. This identifies traction as the force per area conjugate to the boundary displacement.</p>",
+  "other": {
+   "A": "<p>A local rotation rate cannot supply the force on a surface patch. It has inverse-time units.</p>",
+   "B": "<p>Temperature can affect a constitutive law, but the mechanical work still depends on the force acting across the boundary.</p>",
+   "D": "<p>In small-strain theory the antisymmetric displacement gradient describes a rotation. It has no units of force per area.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 10,
-  "why": "<p>During a strain increment <span class=\"fl-inline\">d\\epsilon</span> the applied work per volume is <span class=\"fl-inline\">\\sigma\\,d\\epsilon</span>. The area between loading and unloading paths is the cycle integral. Once the internal state repeats, that net work is the energy lost per unit volume.</p>"
+  "why": "<p>During a strain increment <span class=\"fl-inline\">d\\epsilon</span> the applied work per volume is <span class=\"fl-inline\">\\sigma\\,d\\epsilon</span>. The area between loading and unloading paths is the cycle integral. Once the internal state repeats, that net work is the energy lost per unit volume.</p>",
+  "other": {
+   "B": "<p>An elastic segment can store and return energy. Only the difference between the two work integrals contributes to the closed area.</p>",
+   "C": "<p>A stress times a dimensionless strain has energy per volume units. Mass per volume lacks the factor of speed squared.</p>",
+   "D": "<p>The strain axis is dimensionless, but the stress axis carries units. Their product cannot represent a pure angle.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 10,
-  "why": "<p>In creep the experimenter controls the load so that stress stays fixed. A changing length then records the effect of time on the strain. The deformation may include an immediate elastic part and a slower part.</p>"
+  "why": "<p>In creep the experimenter controls the load so that stress stays fixed. A changing length then records the effect of time on the strain. The deformation may include an immediate elastic part and a slower part.</p>",
+  "other": {
+   "A": "<p>Holding strain fixed and watching the stress relax defines a stress-relaxation test. In creep the stress is controlled instead.</p>",
+   "C": "<p>A rigid translation leaves the distance between material markers unchanged. A creep measurement follows their changing separation.</p>",
+   "D": "<p>A discontinuous strain at loading can arise from an elastic spring. Creep concerns the subsequent time dependence at constant stress.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 11,
-  "why": "<p>After removing stress, the ideal elastic part recovers. Any persistent change in shape once delayed recovery has ended is permanent strain. Measuring too soon can confuse slow reversible deformation with plasticity.</p>"
+  "why": "<p>After removing stress, the ideal elastic part recovers. Any persistent change in shape once delayed recovery has ended is permanent strain. Measuring too soon can confuse slow reversible deformation with plasticity.</p>",
+  "other": {
+   "B": "<p>The size of the strain does not decide reversibility. A small residual strain can be plastic even in a small-deformation analysis.</p>",
+   "C": "<p>A wholly reversible deformation could be undone along the reverse path and leave the original unloaded shape. Plastic flow can dissipate work.</p>",
+   "D": "<p>Rigid rotation preserves all distances between points. A plastic strain changes the unloaded material geometry.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",

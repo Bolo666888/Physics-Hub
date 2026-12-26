@@ -113,9 +113,9 @@ Feynman.add('2-39', 'practice', {
    "page": 5,
    "prompt": "<p>For small motion with displacement <span class=\"fl-inline\">\\mathbf u</span>, mass density <span class=\"fl-inline\">\\rho</span>, body force per volume <span class=\"fl-inline\">\\mathbf b</span> and traction <span class=\"fl-inline\">t_i=\\sigma_{ij}n_j</span>, what is local linear momentum balance?</p>",
    "choices": [
-    "<i>ρ u<sub>i</sub>=σ<sub>ii</sub></i> only.",
-    "<i>∂<sub>j</sub> u<sub>i</sub>=0</i> always.",
-    "Stress has no divergence.",
+    "<span class=\"fl-inline\">\\rho\\,\\partial_t^2 u_i=\\sigma_{kk}</span> for every <span class=\"fl-inline\">i</span>.",
+    "<span class=\"fl-inline\">\\rho\\,\\partial_t^2 u_i=\\partial_j\\sigma_{ij}+\\rho b_i</span>",
+    "<span class=\"fl-inline\">\\partial_j\\sigma_{ij}+b_i=0</span> at every instant.",
     "<span class=\"fl-inline\">\\rho\\,\\partial_t^2 u_i=\\partial_j\\sigma_{ij}+b_i</span>."
    ],
    "section": "3"
@@ -125,10 +125,10 @@ Feynman.add('2-39', 'practice', {
    "page": 6,
    "prompt": "<p>Which elastic modulus controls a transverse plane wave in a homogeneous isotropic bulk solid?</p>",
    "choices": [
-    "<i>λ+2μ</i>.",
-    "<i>K</i> alone.",
-    "<i>μ</i>.",
-    "<i>Yρ</i>."
+    "<span class=\"fl-inline\">\\lambda+2\\mu</span>",
+    "<span class=\"fl-inline\">K</span> alone.",
+    "<span class=\"fl-inline\">\\mu</span>",
+    "<span class=\"fl-inline\">Y\\rho</span>"
    ],
    "section": "3"
   },
@@ -137,10 +137,10 @@ Feynman.add('2-39', 'practice', {
    "page": 6,
    "prompt": "<p>Which combination of Lamé constants governs a longitudinal plane wave in a homogeneous isotropic bulk solid?</p>",
    "choices": [
-    "<i>μ</i> only.",
+    "<span class=\"fl-inline\">\\mu</span> alone.",
     "<span class=\"fl-inline\">\\lambda+2\\mu</span>.",
-    "<i>λ-μ</i>.",
-    "<i>ρ/μ</i>."
+    "<span class=\"fl-inline\">\\lambda-\\mu</span>",
+    "<span class=\"fl-inline\">\\rho/\\mu</span>"
    ],
    "section": "3"
   },
@@ -150,9 +150,9 @@ Feynman.add('2-39', 'practice', {
    "prompt": "<p>Why is the longitudinal plane wave faster than the transverse plane wave in a stable, isotropic elastic solid?</p>",
    "choices": [
     "Longitudinal waves have no stress.",
-    "Density has opposite sign.",
+    "Less mass per unit volume participates in longitudinal motion in a homogeneous medium.",
     "Longitudinal motion engages additional compressional stiffness.",
-    "Transverse waves travel at light speed."
+    "Only a transverse wave changes the local volume."
    ],
    "section": "3"
   },
@@ -164,7 +164,7 @@ Feynman.add('2-39', 'practice', {
     "Vorticity.",
     "Temperature only.",
     "The traction <span class=\"fl-inline\">t_i=\\sigma_{ij}n_j</span>.",
-    "The antisymmetric strain."
+    "The antisymmetric part of the displacement gradient."
    ],
    "section": "3"
   },
@@ -174,9 +174,9 @@ Feynman.add('2-39', 'practice', {
    "prompt": "<p>In a uniaxial test with a repeating internal state, what does the area enclosed by the stress–strain loop measure?</p>",
    "choices": [
     "Energy dissipated per unit volume per cycle.",
-    "Stored displacement only.",
-    "Mass density.",
-    "A dimensionless rotation."
+    "The maximum recoverable energy per unit volume.",
+    "The mass per unit volume.",
+    "The permanent strain after a single loading."
    ],
    "section": "4"
   },
@@ -188,7 +188,7 @@ Feynman.add('2-39', 'practice', {
     "Stress decays at fixed strain.",
     "Strain changes with time under fixed stress.",
     "A rigid translation occurs.",
-    "Wave speed becomes infinite."
+    "The specimen responds only with an instantaneous elastic extension."
    ],
    "section": "4"
   },
