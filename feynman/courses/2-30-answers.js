@@ -162,47 +162,92 @@ Feynman.add('2-30', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 11,
-  "why": "<p>A Bravais lattice classifies a translation array, with equivalent choices of primitive vectors identified. The compatible lattice symmetries and centerings give fourteen three-dimensional types. A motif can reduce the symmetry of the fully decorated structure.</p>"
+  "why": "<p>A Bravais lattice classifies a translation array, with equivalent choices of primitive vectors identified. The compatible lattice symmetries and centerings give fourteen three-dimensional types. A motif can reduce the symmetry of the fully decorated structure.</p>",
+  "other": {
+   "A": "<p>Seventeen counts full wallpaper symmetry groups for patterns periodic in two dimensions.</p>",
+   "B": "<p>Space groups include operations acting on the decorated structure, including screw axes and glide planes. A Bravais classification concerns the translation lattice.</p>",
+   "D": "<p>Three is the number of independent primitive directions in each spatial lattice. Different lengths, angles and centerings produce several lattice types.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 11,
-  "why": "<p>For a linear relation <span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\chi\\mathbf E</span>, rotating every vector gives <span class=\"fl-inline\">R\\mathbf P=\\epsilon_0R\\chi R^T(R\\mathbf E)</span>. If the crystal is unchanged by <span class=\"fl-inline\">R</span>, this response must equal the original law for every applied field. Thus <span class=\"fl-inline\">R\\chi R^T=\\chi</span>.</p>"
+  "why": "<p>For a linear relation <span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\chi\\mathbf E</span>, rotating every vector gives <span class=\"fl-inline\">R\\mathbf P=\\epsilon_0R\\chi R^T(R\\mathbf E)</span>. If the crystal is unchanged by <span class=\"fl-inline\">R</span>, this response must equal the original law for every applied field. Thus <span class=\"fl-inline\">R\\chi R^T=\\chi</span>.</p>",
+  "other": {
+   "A": "<p>Since <span class=\"fl-inline\">R</span> is invertible, this would force <span class=\"fl-inline\">\\chi=0</span> even for a crystal with a nonzero isotropic response.</p>",
+   "C": "<p>A scalar multiple of the identity is unchanged by every orthogonal transformation. It supplies a simple counterexample.</p>",
+   "D": "<p>A transformed field and polarization in a symmetry-related orientation must still satisfy the same constitutive law. This restricts the allowed entries.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Strain is unchanged under spatial inversion while polarization reverses. If the crystal is unchanged as well, the same strain would have to produce both <span class=\"fl-inline\">\\mathbf P</span> and <span class=\"fl-inline\">-\\mathbf P</span>. Its bulk linear piezoelectric response must vanish.</p>"
+  "why": "<p>Strain is unchanged under spatial inversion while polarization reverses. If the crystal is unchanged as well, the same strain would have to produce both <span class=\"fl-inline\">\\mathbf P</span> and <span class=\"fl-inline\">-\\mathbf P</span>. Its bulk linear piezoelectric response must vanish.</p>",
+  "other": {
+   "A": "<p>Inversion leaves mass and the magnitude of the volume element unchanged. Their ratio is even under inversion.</p>",
+   "B": "<p>Energy and temperature are scalars under inversion, so an energy change per temperature change can be nonzero.</p>",
+   "C": "<p>Both stress and strain are even under inversion. Their linear relation is compatible with a centrosymmetric crystal.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Coherent shear requires many bonds across an entire plane to pass through unfavorable configurations together. A moving dislocation advances the slipped region in steps. Only a narrow core makes the most costly rearrangement at any instant.</p>"
+  "why": "<p>Coherent shear requires many bonds across an entire plane to pass through unfavorable configurations together. A moving dislocation advances the slipped region in steps. Only a narrow core makes the most costly rearrangement at any instant.</p>",
+  "other": {
+   "B": "<p>Strong bonds can persist throughout most of the crystal while a small group of neighbors changes near a moving defect.</p>",
+   "C": "<p>Yield stress and coherent shear strength are both forces per area. The difference persists when both are expressed in the same units.</p>",
+   "D": "<p>Simultaneous motion of a whole plane is the high-barrier process assumed in the ideal estimate. A real slip front can advance locally.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Follow a circuit of lattice steps and compare it with the same steps in a perfect reference lattice. The vector required to account for the closure mismatch is the Burgers vector. Its sign depends on the chosen line sense and circuit convention.</p>"
+  "why": "<p>Follow a circuit of lattice steps and compare it with the same steps in a perfect reference lattice. The vector required to account for the closure mismatch is the Burgers vector. Its sign depends on the chosen line sense and circuit convention.</p>",
+  "other": {
+   "A": "<p>The line direction tells where a defect runs. An edge dislocation can have a Burgers vector perpendicular to that line.</p>",
+   "B": "<p>The spacing of parallel planes is a scalar. A circuit mismatch carries both a length and a direction.</p>",
+   "C": "<p>A grain misorientation describes a relative rotation. A Burgers circuit detects a translation mismatch.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Solute atoms can distort the lattice, and precipitates interrupt easy glide. The stress fields interact with the passing dislocation. Extra applied shear is needed to cut through, detach from or bow around these obstacles.</p>"
+  "why": "<p>Solute atoms can distort the lattice, and precipitates interrupt easy glide. The stress fields interact with the passing dislocation. Extra applied shear is needed to cut through, detach from or bow around these obstacles.</p>",
+  "other": {
+   "A": "<p>Adding a solute can introduce local lattice distortions. These defects can make slip more difficult.</p>",
+   "B": "<p>A vanishing shear modulus would eliminate a restoring stress. Obstacles can raise the yield stress while the elastic modulus changes little.</p>",
+   "C": "<p>Solutes can hinder glide within a grain of fixed size. Changing grain size is not required for that mechanism.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Plastic strain generates additional dislocations. Intersections, tangles and the associated stress fields restrict further motion, so more applied stress is needed for the next increment of plastic deformation.</p>"
+  "why": "<p>Plastic strain generates additional dislocations. Intersections, tangles and the associated stress fields restrict further motion, so more applied stress is needed for the next increment of plastic deformation.</p>",
+  "other": {
+   "A": "<p>Melting removes the ordered lattice. Work hardening occurs as a solid is plastically deformed.</p>",
+   "B": "<p>Plastic strain commonly generates more dislocations. Their interactions then restrict further glide.</p>",
+   "D": "<p>A purely elastic strain disappears on unloading. Work hardening changes the stress needed for subsequent plastic flow.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Following an atomic plane once around a screw dislocation changes height by a Burgers-vector step. Where the line meets the surface this creates a ledge. As atoms attach, the ledge winds around the core and provides new attachment sites.</p>"
+  "why": "<p>Following an atomic plane once around a screw dislocation changes height by a Burgers-vector step. Where the line meets the surface this creates a ledge. As atoms attach, the ledge winds around the core and provides new attachment sites.</p>",
+  "other": {
+   "B": "<p>The emergence of the defect creates a height discontinuity. The resulting ledge supplies favorable positions for further growth.</p>",
+   "C": "<p>Numerous attachment sites can exist along the spiral step. Its advance continually renews those sites.</p>",
+   "D": "<p>Atoms can still diffuse across a terrace to reach the step. The defect supplies a destination for their motion.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Individual bubbles are large enough to follow. One can identify ordered regions, follow a row ending at an edge dislocation and watch a small sequence of neighbor changes advance a slip step. This makes the microscopic mechanism of deformation visible.</p>"
+  "why": "<p>Individual bubbles are large enough to follow. One can identify ordered regions, follow a row ending at an edge dislocation and watch a small sequence of neighbor changes advance a slip step. This makes the microscopic mechanism of deformation visible.</p>",
+  "other": {
+   "B": "<p>Bubble interactions illustrate collective rearrangements. They do not include electronic wave functions or atomic energy levels.</p>",
+   "C": "<p>A similar pattern of neighbors and defects can arise from different microscopic interactions. The analogy concerns geometry and motion.</p>",
+   "D": "<p>The raft is a two-dimensional mechanical system with its own forces. It cannot directly specify the numerical elastic tensor of a three-dimensional material.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "D",

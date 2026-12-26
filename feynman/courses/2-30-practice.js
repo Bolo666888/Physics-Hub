@@ -209,9 +209,9 @@ Feynman.add('2-30', 'practice', {
    "page": 7,
    "prompt": "<p>What constraint must an ordinary second-rank dielectric susceptibility tensor satisfy under an orthogonal crystal symmetry <span class=\"fl-inline\">R</span>?</p>",
    "choices": [
-    "<i>Rχ=0</i> always.",
-    "<i>Rχ R<sup>T</sup>=χ</i>.",
-    "<i>χ</i> must change sign for every rotation.",
+    "<span class=\"fl-inline\">R\\chi=0</span>",
+    "<span class=\"fl-inline\">R\\chi R^{T}=\\chi</span>",
+    "<span class=\"fl-inline\">\\chi</span> must reverse sign for every rotation.",
     "No relation exists."
    ],
    "section": "6"
@@ -234,9 +234,9 @@ Feynman.add('2-30', 'practice', {
    "prompt": "<p>Why is the theoretical coherent shear strength much larger than typical yield stress?</p>",
    "choices": [
     "Real slip proceeds by dislocation motion.",
-    "Atoms have no bonds.",
-    "Stress has no units.",
-    "Every plane moves at once in reality."
+    "Real crystals have essentially no interatomic bonding.",
+    "Yield stress is a dimensionless strain.",
+    "All atoms across the slip plane move together in the real process."
    ],
    "section": "7"
   },
@@ -245,9 +245,9 @@ Feynman.add('2-30', 'practice', {
    "page": 8,
    "prompt": "<p>What does a Burgers vector measure?</p>",
    "choices": [
-    "Crystal temperature.",
-    "The total number of atoms.",
-    "Only grain color.",
+    "The direction of the dislocation line alone.",
+    "The spacing between parallel lattice planes.",
+    "The rotation angle between two grains.",
     "The closure failure around a dislocation."
    ],
    "section": "8"
@@ -259,7 +259,7 @@ Feynman.add('2-30', 'practice', {
    "choices": [
     "It removes every defect.",
     "It makes shear modulus zero.",
-    "It guarantees larger grains only.",
+    "It works only by increasing grain size.",
     "Solute or precipitate fields impede dislocation motion."
    ],
    "section": "7"
@@ -272,7 +272,7 @@ Feynman.add('2-30', 'practice', {
     "Melting the metal.",
     "Removing all dislocations instantly.",
     "Strengthening caused by deformation-generated dislocation interactions.",
-    "Changing charge sign."
+    "A reversible change of shape below the yield stress."
    ],
    "section": "7"
   },
@@ -294,8 +294,8 @@ Feynman.add('2-30', 'practice', {
    "prompt": "<p>What is the main value of the Bragg-Nye bubble raft?</p>",
    "choices": [
     "It makes lattice defects and collective rearrangements directly visible.",
-    "It reproduces all quantum electron physics.",
-    "It proves atoms are bubbles.",
+    "It gives the electronic energy levels in the crystal.",
+    "It establishes that atomic bonds obey the same force law as bubble contacts.",
     "It gives exact 3D elastic constants."
    ],
    "section": "9"
