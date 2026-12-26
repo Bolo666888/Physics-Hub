@@ -15,7 +15,7 @@ Feynman.add('1-05', 'answers', {
   "why": "<p>Divide two measurements of <span class=\"fl-inline\">D=kt^2</span> to cancel the unknown acceleration factor <span class=\"fl-inline\">k</span>. Tripling the time multiplies the displacement by nine.</p><span class=\"fl-display\">D_2=D_1\\left(\\frac{t_2}{t_1}\\right)^2</span><span class=\"fl-display\">=(0.50\\,\\mathrm{m})\\,3^2=4.5\\,\\mathrm{m}.</span>",
   "other": {
    "A": "<p>It corresponds to multiplying by <i>2</i>, not squaring the factor of <i>3</i>.</p>",
-   "B": "<p>It assumes <i>D∝ t</i>.</p>",
+   "B": "<p>This triples the distance when time triples. With <span class=\"fl-inline\">D\\propto t^2</span>, the time ratio must be squared, multiplying the original distance by nine.</p>",
    "C": "<p>It does not preserve the square-law ratio <i>D/t<sup>2</sup></i>.</p>"
   }
  },
@@ -94,7 +94,7 @@ Feynman.add('1-05', 'answers', {
   "page": 4,
   "why": "<p>The same elapsed time contains one cycle of A and fifty cycles of B. Equating the two ways of counting it gives</p><span class=\"fl-display\">T_A=50T_B,\\qquad T_B=T_A/50.</span><p>Taking reciprocals shows why the faster oscillator has <span class=\"fl-inline\">f_B=50f_A</span>.</p>",
   "other": {
-   "A": "<p>It reverses fast and slow.</p>",
+   "A": "<p>Fifty cycles of B fit in one period of A. Each one must take less time than A's cycle, so the equality is <span class=\"fl-inline\">50T_B=T_A</span>.</p>",
    "B": "<p>B has higher, not lower, frequency.</p>",
    "D": "<p>Simultaneous comparison does not imply equal periods.</p>"
   }
@@ -154,9 +154,9 @@ Feynman.add('1-05', 'answers', {
   "page": 5,
   "why": "<p>For the same isotope the decay constant cancels in the activity ratio, since <span class=\"fl-inline\">A=\\lambda N</span>. The measured fraction therefore counts half-lives.</p><span class=\"fl-display\">\\frac{A}{A_0}=0.250=2^{-2}</span><span class=\"fl-display\">t=2T_{1/2}=11\\,460\\,\\mathrm{yr}.</span><p>This gives the uncalibrated age under the assumed initial activity and closed-sample model.</p>",
   "other": {
-   "B": "<p>One half-life leaves <i>50%</i>.</p>",
-   "C": "<p>Three half-lives leave <i>12.5%</i>.</p>",
-   "D": "<p>Four half-lives leave <i>6.25%</i>.</p>"
+   "B": "<p>One half-life brings the activity to <span class=\"fl-inline\">50\\%</span>. The measured <span class=\"fl-inline\">25\\%</span> needs one further halving.</p>",
+   "C": "<p>At <span class=\"fl-inline\">17\\,190</span> years the sample has passed through three half-lives. Its predicted fraction <span class=\"fl-inline\">2^{-3}=1/8</span> is half the observed fraction.</p>",
+   "D": "<p>Four half-lives would leave <span class=\"fl-inline\">2^{-4}=6.25\\%</span> of the original activity. That is only one quarter of the measured activity fraction.</p>"
   }
  },
  "MCQ-17": {
@@ -165,7 +165,7 @@ Feynman.add('1-05', 'answers', {
   "why": "<p>For one isotope, the decay constant <i>λ</i> is fixed and <i>R=λ N</i>. Therefore activity and parent population have the same fractional time dependence.</p>",
   "other": {
    "A": "<p>An individual nucleus has a probability of decay, not a scheduled once-per-second event.</p>",
-   "B": "<p>Activity directly depends on <i>N</i>.</p>",
+   "B": "<p>Each parent nucleus has the same decay probability per unit time. Twice as many parents supply twice as many expected decays per second at the same <span class=\"fl-inline\">\\lambda</span>.</p>",
    "D": "<p><i>λ</i> remains constant in the model; the population halves.</p>"
   }
  },
@@ -184,7 +184,7 @@ Feynman.add('1-05', 'answers', {
   "page": 6,
   "why": "<p>Modern carbon has far more carbon-14 than a very old sample. Adding it increases <i>N/N<sub>0</sub></i>, which the decay equation interprets as fewer elapsed half-lives and hence a younger age.</p>",
   "other": {
-   "A": "<p>Modern carbon does contain carbon-14.</p>",
+   "A": "<p>Modern carbon has a greater carbon-14 fraction than the old sample. Mixing in some increases the observed fraction, making fewer half-lives appear to have elapsed.</p>",
    "B": "<p>The half-life is unchanged, but the measured mixture no longer represents the uncontaminated sample.</p>",
    "C": "<p>A finite contaminated fraction still gives a finite apparent age.</p>"
   }
@@ -234,7 +234,7 @@ Feynman.add('1-05', 'answers', {
   "page": 6,
   "why": "<p>The metre follows from an exact fixed value of <i>c</i> expressed in metres per second, with the second defined through caesium frequency.</p>",
   "other": {
-   "A": "<p>The artifact definition is historical.</p>",
+   "A": "<p>A bar can be checked against a length standard and can change length with temperature. In the given SI definition the fixed speed and the time unit set the length.</p>",
    "B": "<p>The meridian idea motivated the original metre but is not current.</p>",
    "C": "<p>A krypton wavelength definition was an intermediate historical standard.</p>"
   }
@@ -245,7 +245,7 @@ Feynman.add('1-05', 'answers', {
   "why": "<p>A definition specifies the unit through an exact relation. A physical realization implements it and must evaluate practical shifts and uncertainty.</p>",
   "other": {
    "B": "<p>The logical status is reversed: the fixed relation is exact, while realization is experimental.</p>",
-   "C": "<p>Synchronization is a distinct task.</p>",
+   "C": "<p>Synchronizing clocks makes their readings agree at a chosen instant. Realizing a second requires producing the stipulated duration, even on a clock with a different time origin.</p>",
    "D": "<p>Atomic apparatus still requires careful realization and comparison.</p>"
   }
  },
