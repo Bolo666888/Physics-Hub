@@ -139,7 +139,7 @@ Feynman.add('1-26', 'lessons', [
     "answer": "<p><b>Answer.</b> Distance is not the quantity being optimized when speed differs between regions. A longer segment in a faster medium can reduce total time. The stationary quantity is <i>∫ ds/v</i>, or equivalently <i>∫ n ds</i> for the stated assumptions.</p>"
    },
    {
-    "heading": "Worked Example · Width of the stationary region",
+    "heading": "Worked Example 8A · Width of the stationary region",
     "kind": "example",
     "body": "<p>How far from the true stationary crossing can the path move before the phase changes by <span class=\"fl-inline\">\\pi/2</span> at <span class=\"fl-inline\">600\\ \\mathrm{nm}</span>? Treat the dimensions of Worked Example 7 as exact model parameters.</p><p><b>Solution.</b> The stationary point is <span class=\"fl-inline\">x_*\\approx3.6108684\\ \\mathrm m</span>. With all lengths in meters, differentiate the two weighted distances twice.</p><span class=\"fl-display\">\\mathcal L''(x)=\\frac{9}{(x^2+9)^{3/2}}</span><span class=\"fl-display\">\\quad+\\frac{24}{[(6-x)^2+16]^{3/2}}.</span><p>At the stationary point the curvature is about <span class=\"fl-inline\">0.3243\\ \\mathrm{m^{-1}}</span>. Since <span class=\"fl-inline\">\\mathcal L'(x_*)=0</span>, the leading change is <span class=\"fl-inline\">\\mathcal L''(x_*)h^2/2</span>. A quarter cycle requires an optical path change <span class=\"fl-inline\">\\lambda_0/4</span>, so</p><span class=\"fl-display\">|h|\\approx\\sqrt{\\frac{\\lambda_0}{2\\mathcal L''(x_*)}}\\approx0.962\\ \\mathrm{mm}.</span><p>The two sides are symmetric to this order. A one-millimeter shift already matters for visible light in this geometry.</p>"
    },
@@ -263,7 +263,7 @@ Feynman.add('1-26', 'lessons', [
     "major": true
    },
    {
-    "heading": "Worked example - A reflected ray at a saddle",
+    "heading": "Worked example 15A - A reflected ray at a saddle",
     "kind": "example",
     "body": "<p>A source and receiver share the point <span class=\"fl-inline\">(0,h,0)</span> in air above a small concave mirror patch <span class=\"fl-inline\">y=x^2/(2R)</span>, with <span class=\"fl-inline\">R&gt;0</span>. The mirror is flat along <span class=\"fl-inline\">z</span>. A ray goes straight down to the vertex and returns along the normal. Must it be the shortest of the nearby reflected paths?</p><p><b>Solution.</b> Allow the reflection point to move to <span class=\"fl-inline\">(x,x^2/(2R),z)</span>. The two legs have equal length, so the round-trip path length <span class=\"fl-inline\">\\ell</span> satisfies</p><span class=\"fl-display\">\\frac{\\ell^2}{4}=x^2+z^2+\\left(h-\\frac{x^2}{2R}\\right)^2</span><span class=\"fl-display\">=h^2+(1-h/R)x^2+z^2+\\frac{x^4}{4R^2}.</span><p>There are no linear terms. Since <span class=\"fl-inline\">\\ell(0,0)=2h&gt;0</span>, both first derivatives of <span class=\"fl-inline\">\\ell</span> vanish at the vertex. This agrees with the law of reflection there.</p><p>Set <span class=\"fl-inline\">h=2R</span>. Small shifts in <span class=\"fl-inline\">x</span> shorten the path because the coefficient of <span class=\"fl-inline\">x^2</span> is negative. Shifts along <span class=\"fl-inline\">z</span> lengthen it. With a uniform light speed, the travel time has a saddle among these broken-line paths. The returning ray is stationary even though some neighboring trial paths take less time.</p>"
    },

@@ -300,7 +300,7 @@ Feynman.add('1-27', 'lessons', [
     "answer": "<p><b>Answer.</b> A smaller stop removes high-angle rays that carry large geometrical aberration, but the reduced aperture increases diffraction spreading. The best stop balances the two effects for the task.</p>"
    },
    {
-    "heading": "Worked Example · Two halves of an aperture",
+    "heading": "Worked Example 18A · Two halves of an aperture",
     "kind": "example",
     "body": "<p>At the center of the image of an on-axis point source, two parts of a pupil would each contribute the same amplitude <span class=\"fl-inline\">A</span>. One part introduces a uniform extra optical path of <span class=\"fl-inline\">110\\ \\mathrm{nm}</span> at <span class=\"fl-inline\">550\\ \\mathrm{nm}</span>. What fraction of the ideal central intensity remains? Ignore reflection and absorption.</p><p><b>Solution.</b> The undisturbed field is <span class=\"fl-inline\">2A</span>, and the shifted field is <span class=\"fl-inline\">A(1+e^{i\\phi})</span> with <span class=\"fl-inline\">\\phi=0.4\\pi</span>. Divide the squared magnitudes.</p><span class=\"fl-display\">\\frac{I}{I_{\\rm ideal}}=\\frac{|1+e^{i\\phi}|^2}{4}</span><span class=\"fl-display\">=\\cos^2(\\phi/2)\\approx0.655.</span><p>The central intensity falls by about <span class=\"fl-inline\">35\\%</span>. A lossless phase change redistributes energy in the image. This calculation uses two uniform phase regions. An edge error by itself would not specify a general lens's full pupil phase.</p>"
    },

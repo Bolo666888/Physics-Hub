@@ -107,7 +107,7 @@ Feynman.add('1-25', 'lessons', [
     "answer": "<p>Viscous loss is <span class=\"fl-inline\">b\\dot x^2</span>. With displacement amplitude <span class=\"fl-inline\">A</span>, the velocity amplitude is <span class=\"fl-inline\">\\omega A</span> and the mean of a squared sinusoid is <span class=\"fl-inline\">1/2</span>. Hence</p><span class=\"fl-display\">\\frac{\\overline P_a}{\\overline P_b}=\\left(\\frac{\\omega_a A_a}{\\omega_b A_b}\\right)^2=\\left(\\frac{1000}{1100}\\,10.55746\\right)^2\\simeq92.1.</span><p>Squaring the displacement ratio alone would miss the different rates at which the two displacements change.</p>"
    },
    {
-    "heading": "Worked example - Two pulses with the same area",
+    "heading": "Worked example 7A - Two pulses with the same area",
     "kind": "example",
     "body": "<p><b>Problem.</b> A relaxed first-order system receives a pulse of height <span class=\"fl-inline\">F_0</span> for time <span class=\"fl-inline\">\\tau</span>. A second trial starts from rest with height <span class=\"fl-inline\">2F_0</span> for time <span class=\"fl-inline\">\\tau/2</span>. Both inputs have the same area. Are their peak outputs equal?</p><p><b>Solution.</b> Each positive rectangular pulse gives its peak just as the drive ends. Use the rise formula from Example 6,</p><span class=\"fl-display\">\\begin{aligned}x_1&amp;=F_0(1-e^{-1})\\simeq0.632F_0,\\\\x_2&amp;=2F_0(1-e^{-1/2})\\simeq0.787F_0.\\end{aligned}</span><p>The shorter pulse gives a larger peak. Its earliest contributions have had less time to decay when the pulse ends. The peaks approach equality only in the limit in which both pulse durations are short compared with <span class=\"fl-inline\">\\tau</span>.</p>"
    },
@@ -202,7 +202,7 @@ Feynman.add('1-25', 'lessons', [
     "answer": "<p><b>Answer:</b> It reproduces that parameter change only within the chosen equation mapping and scaling. Initial conditions, forcing scale, other mapped elements, and nonideal circuit effects must also be handled consistently. The physical objects are analogous, not identical.</p>"
    },
    {
-    "heading": "Worked Example · Changing components without changing the time scale",
+    "heading": "Worked Example 11A · Changing components without changing the time scale",
     "kind": "example",
     "body": "<p>The electrical analogue in Worked Example 11 has <span class=\"fl-inline\">L=2.00\\ \\mathrm H</span>, <span class=\"fl-inline\">R=6.00\\ \\Omega</span> and <span class=\"fl-inline\">C=0.0200\\ \\mathrm F</span>. Reduce the capacitance by a factor of ten while preserving the free charge motion for the same initial charge and current.</p><p><b>Solution.</b> Divide the loop equation by <span class=\"fl-inline\">L</span>.</p><span class=\"fl-display\">\\ddot q+\\frac{R}{L}\\dot q+\\frac{q}{LC}=0.</span><p>Keeping <span class=\"fl-inline\">LC</span> fixed requires <span class=\"fl-inline\">L'=20.0\\ \\mathrm H</span> when <span class=\"fl-inline\">C'=0.00200\\ \\mathrm F</span>. Keeping <span class=\"fl-inline\">R/L</span> fixed then requires <span class=\"fl-inline\">R'=60.0\\ \\Omega</span>. Both equations still have coefficients <span class=\"fl-inline\">3.00\\ \\mathrm{s^{-1}}</span> and <span class=\"fl-inline\">25.0\\ \\mathrm{s^{-2}}</span>. The two circuits have the same natural frequency, decay rate and free charge history, despite different voltage scales.</p>"
    },
