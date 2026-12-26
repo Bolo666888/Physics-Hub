@@ -442,17 +442,17 @@ Feynman.add('1-26', 'answers', {
  "MCQ-45": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Monochromatic phase accumulation uses phase index, while a narrow pulse envelope is commonly tracked using group velocity under suitable conditions.</p><p><b>Diagnostic note.</b> Never infer information speed merely by inserting a phase index into <i>c/n</i> in an arbitrary dispersive region.</p>",
+  "why": "<p>The phase of a monochromatic component depends on <span class=\"fl-inline\">k=n(\\omega)\\omega/c</span>. Two close frequencies create a slowly varying envelope. In a transparent band with little pulse reshaping, the phase and envelope speeds are</p><span class=\"fl-display\">v_p=\\frac{\\omega}{k}=\\frac c{n(\\omega)},</span><span class=\"fl-display\">v_g=\\left(\\frac{dk}{d\\omega}\\right)^{-1}=\\frac{c}{n+\\omega\\,dn/d\\omega}.</span><p>The slope term explains why a single phase index may give the wrong delay for a pulse. In strong dispersion or absorption even the envelope speed may fail to describe information transfer.</p>",
   "other": {
    "A": "<p>Dispersion means index changes with frequency, and different questions may call for different velocity concepts.</p>",
-   "B": "<p>Phase and group velocities agree only in a nondispersive limit; generally <i>v<sub>g</sub>=dω/dk</i> differs from <i>v<sub>p</sub>=ω/k</i>.</p>",
+   "B": "<p>These speeds can coincide at a frequency where <span class=\"fl-inline\">dn/d\\omega=0</span>. Dispersion gives no reason for that slope to vanish throughout a band.</p>",
    "D": "<p>Strong absorption makes a real scalar travel-time extremum less complete, not more exact.</p>"
   }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The imaginary index component represents attenuation or gain, so phase, amplitude, and boundary response all matter beyond a real time integral.</p><p><b>Diagnostic note.</b> A useful approximation has a domain. Naming its limitation strengthens rather than invalidates it.</p>",
+  "why": "<p>Choose the field convention <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>. For a complex index <span class=\"fl-inline\">\\tilde n=n+i\\kappa</span> with <span class=\"fl-inline\">\\kappa&gt;0</span> and <span class=\"fl-inline\">k_0=\\omega/c</span>, propagation contributes</p><span class=\"fl-display\">e^{ik_0\\tilde n z}=e^{ink_0z}e^{-\\kappa k_0z}.</span><p>The first factor changes phase, while the second reduces the amplitude. Intensity falls as <span class=\"fl-inline\">e^{-2\\kappa k_0z}</span>. A real travel time alone cannot specify this loss or the boundary amplitudes.</p>",
   "other": {
    "B": "<p>Snell's law remains broadly useful in transparent regimes and can be generalized for complex media.</p>",
    "C": "<p>Complex material response does not imply that the vacuum source frequency becomes imaginary.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The phase gradient is perpendicular to surfaces of constant phase, and an isotropic ray follows that normal direction.</p><p><b>Diagnostic note.</b> Anisotropic media can separate phase-normal and energy-flow directions, which is why the isotropic qualification matters.</p>",
+  "why": "<p>Write the phase at a fixed time as <span class=\"fl-inline\">\\phi(\\mathbf r)</span>. Along a small tangent displacement <span class=\"fl-inline\">d\\mathbf r</span> on a wavefront the phase does not change, so</p><span class=\"fl-display\">d\\phi=\\nabla\\phi\\cdot d\\mathbf r=0.</span><p>The wave vector <span class=\"fl-inline\">\\nabla\\phi</span> is therefore normal to the surface. In an ordinary transparent isotropic medium the ray follows this normal. Anisotropy can separate the wave normal from the energy-flow direction.</p>",
   "other": {
    "B": "<p>A tangent lies within a constant-phase surface and therefore does not point along phase advance.</p>",
    "C": "<p>The ray-wavefront relation is one of the central links between geometrical and wave optics.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-48": {
   "answer": "C",
   "page": 17,
-  "why": "<p>The phrase points toward summing alternatives, but anthropomorphic \"trying\" and \"choosing\" should not be read literally.</p><p><b>Diagnostic note.</b> A metaphor is useful only when its limits are stated, especially when moving from rays to quantum mechanics.</p>",
+  "why": "<p>For two indistinguishable alternatives the calculation first adds amplitudes, then squares the magnitude.</p><span class=\"fl-display\">|A+B|^2=|A|^2+|B|^2+2\\operatorname{Re}(A^* B).</span><p>The last term depends on relative phase. Assigning the photon a known route and adding route probabilities would discard that term. The phrase describes a sum over alternatives, with weights and phases set by the physical setup.</p>",
   "other": {
    "A": "<p>Standard amplitude calculations do not require a photon to possess one hidden classical route while surveying others.</p>",
    "B": "<p>Full amplitudes carry path-dependent propagation, interaction, polarization, and normalization factors; identical arrows are only a qualitative simplification.</p>",
@@ -492,11 +492,11 @@ Feynman.add('1-26', 'answers', {
  "MCQ-50": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Measured ray rules are unified by stationary optical time; wave phase explains that principle's limit; quantum amplitudes extend the description to discrete outcomes.</p><p><b>Diagnostic note.</b> Deeper does not mean the simpler description becomes useless. Each level remains efficient inside its controlled domain.</p>",
+  "why": "<p>Consider reflection at a mirror. The measured rule is equality of the angles. Varying the reflection point shows why the optical time is stationary there. At short wavelength, nearby contributions remain nearly in phase and reinforce along the ray.</p><p>A detector at very low light levels records individual clicks. The squared magnitude of the summed amplitudes predicts how those clicks are distributed. Each description answers a different question about the same experiment.</p>",
   "other": {
-   "B": "<p>Eye-emission theory is historically rejected, and the list does not form a coherent hierarchy of optical explanation.</p>",
-   "C": "<p>It moves backward inconsistently and inserts denial of the wave evidence supplied by diffraction.</p>",
-   "D": "<p>The first entry is only vocabulary, while the remaining topics do not develop the chapter's optical theory.</p>"
+   "B": "<p>A refracted route can be longer in distance while taking less time. Also, adding probabilities separately would miss interference between indistinguishable paths.</p>",
+   "C": "<p>Narrow apertures spread a wave over many angles. The phase differences across the opening determine a nonuniform pattern.</p>",
+   "D": "<p>A stationary ideal mirror can redirect light while preserving frequency. Neither a frequency shift nor energy loss is required by the reflection law.</p>"
   }
  },
  "FRQ-01": {

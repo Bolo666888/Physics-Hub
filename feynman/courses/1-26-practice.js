@@ -571,7 +571,7 @@ Feynman.add('1-26', 'practice', {
    "choices": [
     "It proves a photon secretly travels one classical path and measures the others.",
     "It is a complete calculation rule with identical weights for every curve.",
-    "It is an intuition for summing quantum amplitudes, not a literal movie of a deciding particle.",
+    "It suggests adding amplitudes for alternative histories without assigning the photon a decision process.",
     "It means path phase is irrelevant."
    ],
    "section": "6"
@@ -594,9 +594,9 @@ Feynman.add('1-26', 'practice', {
    "prompt": "<p>Which sequence best represents increasing theoretical depth for this chapter?</p>",
    "choices": [
     "Empirical ray laws, stationary optical time, wave phase, quantum amplitudes",
-    "Quantum amplitudes, eye-emission theory, color names, flat-Earth geometry",
-    "Diffraction, denial of waves, global shortest distance, empirical ray laws",
-    "Spectrum labels, heat transfer, Newtonian gravity, chemical bonding"
+    "Empirical ray laws, universal shortest geometric distance, wave phase, independent path probabilities",
+    "Diffraction, straight rays at every aperture size, uniform phase, equal probabilities for all directions",
+    "Equal travel distances, frequency change at each mirror, ray bending, photon energy loss"
    ],
    "section": "6"
   },
