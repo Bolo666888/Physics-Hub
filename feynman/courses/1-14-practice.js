@@ -77,10 +77,10 @@ Feynman.add('1-14', 'practice', {
    "page": 5,
    "prompt": "<p>Which expression gives instantaneous mechanical power delivered to a particle?</p>",
    "choices": [
-    "<i>P=F/v</i>",
-    "<i>P=Δ K Δ t</i>",
-    "<i>P=</i><b><i>F</i></b><i>·</i><b><i>v</i></b>",
-    "<i>P=</i><b><i>F</i></b><i>·</i><b><i>a</i></b>"
+    "<span class=\"fl-inline\">P=F/v</span>",
+    "<span class=\"fl-inline\">P=\\Delta K\\,\\Delta t</span>",
+    "<span class=\"fl-inline\">P=\\mathbf F\\cdot\\mathbf v</span>",
+    "<span class=\"fl-inline\">P=\\mathbf F\\cdot\\mathbf a</span>"
    ],
    "section": "1"
   },
@@ -267,7 +267,7 @@ Feynman.add('1-14', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>A conservative force does <i>+12 J</i> of work from A to B. What is <i>U<sub>B</sub>−U<sub>A</sub></i>?</p>",
+   "prompt": "<p>A conservative force does <span class=\"fl-inline\">+12\\,\\mathrm J</span> of work on a particle moving from A to B. What is <span class=\"fl-inline\">U_B-U_A</span> for this force?</p>",
    "choices": [
     "<i>0 J</i>",
     "It depends on the arbitrary zero of <i>U</i>.",
@@ -363,12 +363,12 @@ Feynman.add('1-14', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>At a fixed radius about a spherical mass, how does escape speed compare with circular-orbit speed?</p>",
+   "prompt": "<p>At the same radius outside a spherically symmetric mass, how does Newtonian escape speed compare with circular-orbit speed? Neglect other forces.</p>",
    "choices": [
-    "<i>v<sub>esc</sub>=2v<sub>orbit</sub></i>",
-    "<i>v<sub>esc</sub>=v<sub>orbit</sub>/√(2)</i>",
+    "<span class=\"fl-inline\">v_{\\rm esc}=2v_{\\rm orbit}</span>",
+    "<span class=\"fl-inline\">v_{\\rm esc}=v_{\\rm orbit}/\\sqrt2</span>",
     "They are equal.",
-    "<i>v<sub>esc</sub>=√(2) v<sub>orbit</sub></i>"
+    "<span class=\"fl-inline\">v_{\\rm esc}=\\sqrt2\\,v_{\\rm orbit}</span>"
    ],
    "section": "3"
   },
@@ -509,10 +509,10 @@ Feynman.add('1-14', 'practice', {
    "page": 12,
    "prompt": "<p>Which vector relation recovers conservative force from potential energy?</p>",
    "choices": [
-    "<b><i>F</i></b><i>=</i><b><i>∇</i></b><i>× U</i>",
-    "<b><i>F</i></b><i>=-U</i>",
-    "<b><i>F</i></b><i>=-</i><b><i>∇</i></b> <i>U</i>",
-    "<b><i>F</i></b><i>=U</i><b><i>r</i></b>"
+    "<span class=\"fl-inline\">\\mathbf F=\\nabla\\times U</span>",
+    "<span class=\"fl-inline\">\\mathbf F=-U</span>",
+    "<span class=\"fl-inline\">\\mathbf F=-\\nabla U</span>",
+    "<span class=\"fl-inline\">\\mathbf F=U\\mathbf r</span>"
    ],
    "section": "5"
   },

@@ -12,7 +12,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The constant-force formula gives</p><span class=\"fl-display\">W=F\\Delta r\\cos\\theta=(50.0)(6.00)\\cos60^\\circ\\,\\mathrm{J}=150\\,\\mathrm{J}</span><p>The positive sign agrees with the force having a forward component.</p>",
+  "why": "<p>Project the force onto the displacement first. The pull has a forward component <span class=\"fl-inline\">50.0\\cos60^\\circ=25.0\\,\\mathrm N</span>. Its vertical component has no displacement along which to do work.</p><span class=\"fl-display\">W=F\\Delta r\\cos\\theta=(50.0)(6.00)\\cos60^\\circ\\,\\mathrm{J}=150\\,\\mathrm{J}</span><p>The forward component makes the work positive. Reversing the displacement while keeping the force fixed would change the sign.</p>",
   "other": {
    "B": "<p>Work would be zero if force and displacement were perpendicular. Here the angle is <i>60°</i>, whose cosine is <i>1/2</i>, not zero.</p>",
    "C": "<p><i>75.0 J</i> results from applying an extra factor of <i>1/2</i>. There is no kinetic-energy factor in constant-force work.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Work is additive over forces:</p><span class=\"fl-display\">W_\\mathrm{net}=(200-80+0+0)\\,\\mathrm{J}=120\\,\\mathrm{J}</span><p>The cart's kinetic energy therefore increases by <i>120 J</i>.</p>",
+  "why": "<p>Count the work supplied by the pull as positive and the work removed by friction as negative. Gravity and the supporting force are perpendicular to the motion here.</p><span class=\"fl-display\">W_\\mathrm{net}=(200-80+0+0)\\,\\mathrm{J}=120\\,\\mathrm{J}</span><p>The work–energy theorem gives <span class=\"fl-inline\">\\Delta K=W_{\\rm net}</span>, so the cart gains <span class=\"fl-inline\">120\\,\\mathrm J</span> of kinetic energy. The pull alone supplied more than the cart retained.</p>",
   "other": {
    "B": "<p><i>-120 J</i> reverses the sign after correctly finding the magnitude. The forward pull's positive work is larger than friction's negative work.</p>",
    "C": "<p><i>-280 J</i> assigns both contributions a negative sign. That is inconsistent with the pull being specified to do positive work.</p>",
@@ -62,11 +62,11 @@ Feynman.add('1-14', 'answers', {
  "MCQ-07": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Since <i>dW=</i><b><i>F</i></b><i>· d</i><b><i>r</i></b>, division by <i>dt</i> gives <i>P=dW/dt=</i><b><i>F</i></b><i>·</i><b><i>v</i></b>. The result has units <i>N m s<sup>−1</sup>=W</i>.</p>",
+  "why": "<p>During a short time <span class=\"fl-inline\">dt</span> the particle moves by <span class=\"fl-inline\">d\\mathbf r=\\mathbf v\\,dt</span>. Insert this displacement into the work done by the specified force.</p><span class=\"fl-display\">dW=\\mathbf F\\cdot d\\mathbf r=(\\mathbf F\\cdot\\mathbf v)\\,dt.</span><span class=\"fl-display\">P=\\frac{dW}{dt}=\\mathbf F\\cdot\\mathbf v.</span><p>The units are <span class=\"fl-inline\">\\mathrm{N\\,m/s}=\\mathrm W</span>. A transverse force can turn the particle while supplying zero power at that instant.</p>",
   "other": {
    "A": "<p><i>F/v</i> has the wrong dimensions and ignores the angle between force and velocity.</p>",
-   "B": "<p>Power is energy change divided by time, not multiplied by time. For finite averages, <i>P<sub>avg</sub>=Δ W/Δ t</i>.</p>",
-   "D": "<p><b><i>F</i></b><i>·</i><b><i>a</i></b> does not have power units; it has <i>N m s<sup>−2</sup></i>. It is not the time rate of work.</p>"
+   "B": "<p>Multiplying energy by a duration gives joule-seconds. Average power is the work divided by the elapsed time.</p>",
+   "D": "<p>This product gives <span class=\"fl-inline\">\\mathrm{N\\,m/s^2}</span>. At a turning point with zero velocity, force and acceleration can both be large while the instantaneous power is zero.</p>"
   }
  },
  "MCQ-08": {
@@ -222,7 +222,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-23": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The sign relation is</p><span class=\"fl-display\">W_{\\mathrm{cons},A\\to B}=U_A-U_B=-(U_B-U_A)</span><p>Thus <i>+12 J=-(U<sub>B</sub>−U<sub>A</sub>)</i>, giving <i>U<sub>B</sub>−U<sub>A</sub>=-12 J</i>.</p>",
+  "why": "<p>Work done by a conservative force transfers energy out of its potential when the work is positive. Write the change using final minus initial potential energy.</p><span class=\"fl-display\">W_{\\mathrm{cons},A\\to B}=U_A-U_B=-(U_B-U_A)</span><p>Here <span class=\"fl-inline\">\\Delta U=-W_{\\rm cons}=-12\\,\\mathrm J</span>. Returning along any path would restore the original potential energy and give <span class=\"fl-inline\">-12\\,\\mathrm J</span> of work by the force.</p>",
   "other": {
    "A": "<p>Zero would apply only if the force did zero work or the endpoints had equal potential.</p>",
    "B": "<p>Adding a constant changes both <i>U<sub>A</sub></i> and <i>U<sub>B</sub></i> equally, so their difference remains fixed at <i>-12 J</i>.</p>",
@@ -302,9 +302,9 @@ Feynman.add('1-14', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Circular motion requires <i>v<sub>orbit</sub><sup>2</sup>=GM/R</i>, while escape requires <i>v<sub>esc</sub><sup>2</sup>=2GM/R</i>. Taking the positive square roots gives <i>v<sub>esc</sub>=√(2) v<sub>orbit</sub></i>.</p>",
+  "why": "<p>At radius <span class=\"fl-inline\">R</span> a circular orbit requires gravity to supply the centripetal acceleration. A marginal escape trajectory instead arrives at infinity with zero speed.</p><span class=\"fl-display\">\\frac{v_{\\rm orbit}^2}{R}=\\frac{GM}{R^2},</span><span class=\"fl-display\">\\frac12v_{\\rm esc}^2-\\frac{GM}{R}=0.</span><p>Eliminate <span class=\"fl-inline\">GM/R</span> to obtain <span class=\"fl-inline\">v_{\\rm esc}^2=2v_{\\rm orbit}^2</span>. Taking the positive square root gives <span class=\"fl-inline\">v_{\\rm esc}=\\sqrt2\\,v_{\\rm orbit}</span>.</p>",
   "other": {
-   "A": "<p>The energies differ by a factor of two in <i>v<sup>2</sup></i>, so the speeds differ by <i>√(2)</i>, not <i>2</i>.</p>",
+   "A": "<p>Doubling the speed would quadruple the kinetic energy. Only twice the circular kinetic energy is required for marginal escape.</p>",
    "B": "<p>This reverses the relationship. An escape trajectory needs more speed than a circular orbit at the same radius.</p>",
    "C": "<p>Equal speeds would give the circular orbit negative total energy, so it would remain bound rather than reach infinity.</p>"
   }
@@ -422,7 +422,7 @@ Feynman.add('1-14', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The total differential satisfies <i>dU=-</i><b><i>F</i></b><i>· d</i><b><i>r</i></b>, so component comparison gives <b><i>F</i></b><i>=-</i><b><i>∇</i></b> <i>U</i>. Units are <i>J m<sup>−1</sup>=N</i>.</p>",
+  "why": "<p>Move the particle a short distance along <span class=\"fl-inline\">x</span> with <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> fixed. Comparing <span class=\"fl-inline\">dU=-F_x\\,dx</span> with <span class=\"fl-inline\">dU=(\\partial U/\\partial x)\\,dx</span> gives the first component. Repeating along the other two axes yields</p><span class=\"fl-display\">\\mathbf F=-\\nabla U.</span><p>For <span class=\"fl-inline\">U=kx^2/2</span>, this gives <span class=\"fl-inline\">F_x=-kx</span>. The derivative has units <span class=\"fl-inline\">\\mathrm{J/m}=\\mathrm N</span> and points the force down the potential slope.</p>",
   "other": {
    "A": "<p>Curl is defined for a vector field, not for the scalar <i>U</i> in this way. The appropriate scalar-to-vector operation is gradient.</p>",
    "B": "<p>A scalar cannot equal a vector force merely by adding a minus sign, and <i>U</i> lacks force units.</p>",
