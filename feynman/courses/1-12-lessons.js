@@ -119,7 +119,7 @@ Feynman.add('1-12', 'lessons', [
   "page": 13,
   "groups": [
    {
-    "body": "<p>Atoms and molecules can attract at moderate separation and repel very strongly when electron clouds overlap at short separation. A stable separation <i>d</i> occurs where the net force vanishes and small displacements are restored.</p><p>It is often clearer to use interaction potential energy <i>U(r)</i>:</p><span class=\"fl-display\">F_r(r)=-\\frac{dU}{dr}</span><p>A stable equilibrium satisfies</p><span class=\"fl-display\">U'(d)=0,\\quad U''(d)&gt;0</span><p>Equivalently, the force crosses zero with negative slope:</p><span class=\"fl-display\">F(d)=0,\\quad F'(d)&lt;0</span><p>For <i>r&lt;d</i>, the force is outward or repulsive; for <i>r&gt;d</i> but within the attractive region, it is inward.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-12T-14-18.webp\" alt=\"separation r · potential U · strong repulsion · attractive well\"></button><figcaption>Near a potential minimum, restoring force is approximately linear; farther away, the interaction becomes nonlinear.</figcaption></figure>",
+    "body": "<p>At short separation, overlapping electron clouds can produce strong repulsion. At somewhat larger separation the same pair can attract. A stable separation <span class=\"fl-inline\">d</span> lies between the two regimes if a small displacement to either side produces a restoring force.</p><p>Use the interaction energy <span class=\"fl-inline\">U(r)</span> to find the radial force.</p><span class=\"fl-display\">F_r(r)=-\\frac{dU}{dr}</span><p>At an ordinary minimum the following two conditions establish stability and a nonzero linear stiffness.</p><span class=\"fl-display\">U'(d)=0,\\quad U''(d)&gt;0</span><p>The equivalent force test looks for a zero with negative slope.</p><span class=\"fl-display\">F(d)=0,\\quad F'(d)&lt;0</span><p>For <span class=\"fl-inline\">r</span> just below <span class=\"fl-inline\">d</span> this force points outward, increasing <span class=\"fl-inline\">r</span>. Just above <span class=\"fl-inline\">d</span> it points inward. A zero slope at the crossing requires a closer look. For example, <span class=\"fl-inline\">U=U(d)+a(r-d)^4</span> with <span class=\"fl-inline\">a&gt;0</span> still produces a restoring force, but it is cubic in the displacement.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-12T-14-18.webp\" alt=\"separation r · potential U · strong repulsion · attractive well\"></button><figcaption>Near a potential minimum, restoring force is approximately linear; farther away, the interaction becomes nonlinear.</figcaption></figure>",
     "heading": "Attraction, repulsion, and equilibrium"
    },
    {
@@ -154,10 +154,10 @@ Feynman.add('1-12', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>At a stable molecular equilibrium, force is zero. Does that mean interaction energy is zero?</p>",
+    "body": "<p>A bound pair sits at a stable equilibrium with zero force. If the zero of energy is chosen at infinite separation, must the interaction energy also vanish at equilibrium?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Stable equilibrium corresponds to a local minimum of potential, whose numerical zero is conventional. The force depends on the slope <i>dU/dr</i>, not the absolute value of <i>U</i>.</p>"
+    "answer": "<p>No. A bound minimum below the separated state has <span class=\"fl-inline\">U(d)&lt;0</span> while <span class=\"fl-inline\">U'(d)=0</span>. Work done slowly against the attraction can separate the pair. With <span class=\"fl-inline\">U(\\infty)=0</span>, the energy increase is <span class=\"fl-inline\">-U(d)&gt;0</span>. Shifting the reference adds a constant to both endpoint energies, leaving this difference and the force unchanged.</p>"
    },
    {
     "heading": "Worked example 7A - Equal displacements on opposite sides of the well",
@@ -363,7 +363,7 @@ Feynman.add('1-12', 'lessons', [
     "heading": "Step 2: list interactions independently"
    },
    {
-    "body": "<p>Examples:</p><span class=\"fl-display\">\\mathbf F_D=-b\\mathbf v\\quad\\text{for an appropriate low-speed viscous regime}</span><span class=\"fl-display\">\\mathbf F_D=-c|\\mathbf v|\\mathbf v\\quad\\text{for an appropriate higher-speed regime}</span><span class=\"fl-display\">f_k\\approx\\mu_kN\\quad\\text{for specified sliding surfaces and conditions}</span><span class=\"fl-display\">\\mathbf F_s\\approx-k\\mathbf x\\quad\\text{near stable equilibrium}</span><p>State what would make each fail.</p>",
+    "body": "<p>These force laws summarize different ranges of motion. Compare their dependence on speed, direction and displacement.</p><span class=\"fl-display\">\\mathbf F_D=-b\\mathbf v\\quad\\text{for an appropriate low-speed viscous regime}</span><span class=\"fl-display\">\\mathbf F_D=-c|\\mathbf v|\\mathbf v\\quad\\text{for an appropriate higher-speed regime}</span><span class=\"fl-display\">f_k\\approx\\mu_kN\\quad\\text{for specified sliding surfaces and conditions}</span><span class=\"fl-display\">\\mathbf F_s\\approx-k\\mathbf x\\quad\\text{near stable equilibrium}</span><p>Check the range before extrapolating. Drag can change its speed dependence as the flow changes. Sliding friction assumes the surfaces are already moving relative to each other. The spring law assumes a positive linear stiffness and small enough displacements for higher powers to be negligible.</p>",
     "heading": "Step 3: choose models and validity conditions"
    },
    {
@@ -416,7 +416,7 @@ Feynman.add('1-12', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p>It is the leading linear term near stable equilibrium and fails when higher-order deformation or structural change matters.</p>",
+    "body": "<p>Hooke’s law gives the leading force near a minimum with positive curvature. If the curvature vanishes, a higher power can dominate even for tiny displacements. At large strain the force can also depart from linearity as bonds stretch or the material rearranges.</p>",
     "heading": "Misconception 7: \"Hooke's law is a fundamental exact law.\"",
     "kind": "alert"
    },
