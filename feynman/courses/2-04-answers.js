@@ -422,42 +422,82 @@ Feynman.add('2-04', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Shrink the height of a Gaussian pillbox straddling the boundary. The flux through the rim vanishes, and any bounded volume density contributes charge proportional to the height. With no sheet charge left, the two flat faces must have equal and opposite fluxes, so <span class=\"fl-inline\">E_{\\rm out,n}=E_{\\rm in,n}</span> using one common normal.</p>"
+  "why": "<p>Shrink the height of a Gaussian pillbox straddling the boundary. The flux through the rim vanishes, and any bounded volume density contributes charge proportional to the height. With no sheet charge left, the two flat faces must have equal and opposite fluxes, so <span class=\"fl-inline\">E_{\\rm out,n}=E_{\\rm in,n}</span> using one common normal.</p>",
+  "other": {
+   "B": "<p>Total charge divided by total area is an average with units of surface charge density. A jump in normal field would require an actual sheet of charge at the boundary and a factor <span class=\"fl-inline\">1/\\epsilon_0</span>.</p>",
+   "C": "<p>Crossing the geometric boundary does not flip the electric field. Compare the two sides using the same normal direction.</p>",
+   "D": "<p>A uniformly charged solid sphere has a finite nonzero field at its surface. Continuity equates the two limiting values without forcing zero.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 28,
-  "why": "<p>The normal jump obeys <span class=\"fl-inline\">E_{\\rm out,n}-E_{\\rm in,n}=\\sigma/\\epsilon_0</span> with the normal directed outward. The thin uniform shell carries <span class=\"fl-inline\">\\sigma=Q/(4\\pi R^2)</span>. The solid sphere has no sheet charge, so its jump is zero. Both still have the same field outside.</p>"
+  "why": "<p>The normal jump obeys <span class=\"fl-inline\">E_{\\rm out,n}-E_{\\rm in,n}=\\sigma/\\epsilon_0</span> with the normal directed outward. The thin uniform shell carries <span class=\"fl-inline\">\\sigma=Q/(4\\pi R^2)</span>. The solid sphere has no sheet charge, so its jump is zero. Both still have the same field outside.</p>",
+  "other": {
+   "A": "<p>The two objects have the same exterior field, but a jump is the exterior value minus the interior limit. The solid has matching limits.</p>",
+   "B": "<p>Zero jump holds for the solid. The shell carries surface density <span class=\"fl-inline\">Q/(4\\pi R^2)</span> and contributes a discontinuity.</p>",
+   "D": "<p>The singular charge layer is on the shell. Reversing the two objects puts the jump on the wrong one.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 29,
-  "why": "<p>At each point where the field is smooth and nonzero, its direction fixes the tangent to the field line. A crossing with two distinct tangents would assign two directions to one vector. At a field zero, the unit tangent rule itself is undefined.</p>"
+  "why": "<p>At each point where the field is smooth and nonzero, its direction fixes the tangent to the field line. A crossing with two distinct tangents would assign two directions to one vector. At a field zero, the unit tangent rule itself is undefined.</p>",
+  "other": {
+   "A": "<p>The drawn curves represent directions of a field. Only physical charges exert Coulomb forces on one another in this picture.</p>",
+   "C": "<p>Gauss's law constrains flux, allowing curved field lines such as those around a dipole.</p>",
+   "D": "<p>An additive shift in potential changes where zero is assigned while leaving the entire field-line drawing unchanged.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Draw the vector sum first. At the midpoint the equal and opposite contributions give <span class=\"fl-inline\">\\mathbf E=\\mathbf0</span>. The direction <span class=\"fl-inline\">\\mathbf E/|\\mathbf E|</span> is undefined there. No mechanical force between drawn curves is needed to explain the pattern.</p>"
+  "why": "<p>Draw the vector sum first. At the midpoint the equal and opposite contributions give <span class=\"fl-inline\">\\mathbf E=\\mathbf0</span>. The direction <span class=\"fl-inline\">\\mathbf E/|\\mathbf E|</span> is undefined there. No mechanical force between drawn curves is needed to explain the pattern.</p>",
+  "other": {
+   "B": "<p>Coulomb forces act on charges. The lines are drawn after the two source contributions have been added.</p>",
+   "C": "<p>With zero potential at infinity, the two positive potentials add at the midpoint. The field vanishes because the slopes cancel.</p>",
+   "D": "<p>The two source fields are individually defined, but a field line uses their vector sum. That sum has no direction at this point.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 30,
-  "why": "<p>In a drawing where each line represents the same flux, compare line counts per area perpendicular to the field. More lines through a fixed normal area represent a larger field magnitude. The absolute number depends on the drawing scale and does not count physical filaments.</p>"
+  "why": "<p>In a drawing where each line represents the same flux, compare line counts per area perpendicular to the field. More lines through a fixed normal area represent a larger field magnitude. The absolute number depends on the drawing scale and does not count physical filaments.</p>",
+  "other": {
+   "A": "<p>Redrawing a field with more lines leaves the physical field unchanged. The number of lines is a plotting choice.</p>",
+   "B": "<p>A field map can be drawn before introducing any probe, so its spacing cannot encode the probe charge.</p>",
+   "C": "<p>A constant offset in potential does not change line density. Strength is determined by the spatial slope of the potential.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 31,
-  "why": "<p>Flux per line depends on the chosen convention. Doubling every line count and halving the represented flux per line keeps the flux through each patch fixed. The field strength inferred from the map is unchanged.</p>"
+  "why": "<p>Flux per line depends on the chosen convention. Doubling every line count and halving the represented flux per line keeps the flux through each patch fixed. The field strength inferred from the map is unchanged.</p>",
+  "other": {
+   "A": "<p>Doubling both line count and flux per line would quadruple the flux represented by the drawing.</p>",
+   "C": "<p>With the old weighting and twice the line count, the diagram would indicate twice the original flux.</p>",
+   "D": "<p>The arrows and the surface orientation are unchanged. There is no reason to reverse the flux sign.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 31,
-  "why": "<p>The force on a positive charge points along <span class=\"fl-inline\">\\mathbf E</span> and determines its acceleration. The velocity also depends on earlier motion. Even when a particle starts from rest, it can leave a curved field line because its acquired velocity need not follow the changing field direction.</p>"
+  "why": "<p>The force on a positive charge points along <span class=\"fl-inline\">\\mathbf E</span> and determines its acceleration. The velocity also depends on earlier motion. Even when a particle starts from rest, it can leave a curved field line because its acquired velocity need not follow the changing field direction.</p>",
+  "other": {
+   "A": "<p>An initial velocity across a uniform field persists as a transverse component while the field accelerates the charge along its own axis.</p>",
+   "B": "<p>A step along a nonzero electric field gives <span class=\"fl-inline\">d\\phi=-|\\mathbf E|\\,ds</span> and lowers the potential. A constant-potential curve is perpendicular to the field there.</p>",
+   "D": "<p>Electric force is <span class=\"fl-inline\">q\\mathbf E</span>. It determines the rate of change of momentum, leaving the present velocity dependent on earlier motion.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 32,
-  "why": "<p>The field accelerates the particle along <span class=\"fl-inline\">y</span> while its initial horizontal speed stays constant. In the nonrelativistic limit,</p><span class=\"fl-display\">x=v_0t,\\qquad y=\\frac{qE}{2m}t^2.</span><p>Eliminating time gives <span class=\"fl-inline\">y=qEx^2/(2mv_0^2)</span>. The field lines are straight but the trajectory is a parabola.</p>"
+  "why": "<p>The field accelerates the particle along <span class=\"fl-inline\">y</span> while its initial horizontal speed stays constant. In the nonrelativistic limit,</p><span class=\"fl-display\">x=v_0t,\\qquad y=\\frac{qE}{2m}t^2.</span><p>Eliminating time gives <span class=\"fl-inline\">y=qEx^2/(2mv_0^2)</span>. The field lines are straight but the trajectory is a parabola.</p>",
+  "other": {
+   "B": "<p>The particle retains its initial positive <span class=\"fl-inline\">x</span> velocity because there is no force along <span class=\"fl-inline\">x</span>.</p>",
+   "C": "<p>The electric force gives a positive <span class=\"fl-inline\">y</span> acceleration from the start, so the path departs from the <span class=\"fl-inline\">x</span> axis.</p>",
+   "D": "<p>A steady circular orbit needs an acceleration that continually turns. Here acceleration stays parallel to <span class=\"fl-inline\">+y</span> and the speed increases.</p>"
+  }
  },
  "FRQ-01": {
   "page": 33,

@@ -507,7 +507,7 @@ Feynman.add('2-04', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>With finite volume density and no singular surface layer, how does the normal field behave at the sphere's boundary?</p>",
+   "prompt": "<p>A solid sphere in vacuum has a bounded volume charge density and no sheet of surface charge. How does the normal electric field behave across its boundary when measured along the same outward normal?</p>",
    "choices": [
     "It is continuous across the boundary.",
     "It jumps by the total charge divided by the surface area.",
