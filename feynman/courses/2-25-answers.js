@@ -104,9 +104,9 @@ Feynman.add('2-25', 'answers', {
   "page": 10,
   "why": "<p>A vacuum light signal travels distance <span class=\"fl-inline\">c|\\Delta t|</span> between the events. Squaring this relation makes the time and spatial contributions equal, so the interval vanishes.</p><span class=\"fl-display\">c^2\\Delta t^2-|\\Delta\\mathbf x|^2=0</span>",
   "other": {
-   "A": "<p>That interval is spacelike.</p>",
-   "B": "<p>That interval is timelike.</p>",
-   "C": "<p>A nonzero spatial simultaneous separation is spacelike.</p>"
+   "A": "<p>The spatial separation then exceeds the distance light could cover in the elapsed time. Such events lie outside one another's light cone.</p>",
+   "B": "<p>Light has time to cover more than the separation. A slower massive particle could connect the events, which makes the interval timelike.</p>",
+   "C": "<p>Distinct simultaneous events have a negative interval in this signature. Their time separation can change sign under boosts, whereas a light signal always advances in time under ordinary boosts.</p>"
   }
  },
  "MCQ-12": {
@@ -114,9 +114,9 @@ Feynman.add('2-25', 'answers', {
   "page": 10,
   "why": "<p>In a frame where these events are simultaneous, their interval is <span class=\"fl-inline\">-|\\Delta\\mathbf x|^2&lt;0</span> in the time-positive convention. A boost can reverse their temporal order while preserving this negative value.</p>",
   "other": {
-   "A": "<p>No physical boost changes the invariant sign.</p>",
-   "B": "<p>A lightlike interval remains lightlike.</p>",
-   "C": "<p>Simultaneity is frame dependent but interval class is not.</p>"
+   "A": "<p>Even a boost arbitrarily close to <span class=\"fl-inline\">c</span> preserves the difference <span class=\"fl-inline\">c^2\\Delta t^2-|\\Delta\\mathbf x|^2</span>. The individual terms may grow very large together.</p>",
+   "B": "<p>A reversal of order is possible precisely because the separation is spacelike. It changes <span class=\"fl-inline\">\\Delta t</span> through zero while leaving the negative interval fixed.</p>",
+   "C": "<p>In that frame the interval reduces to <span class=\"fl-inline\">-|\\Delta\\mathbf x'|^2</span>. The events are still separated in space, so the result is strictly negative.</p>"
   }
  },
  "MCQ-13": {
@@ -124,29 +124,29 @@ Feynman.add('2-25', 'answers', {
   "page": 11,
   "why": "<p>In the center-of-momentum frame the total momentum vanishes. For massive products each energy <span class=\"fl-inline\">\\sqrt{m_i^2c^4+p_i^2c^2}</span> is smallest at zero momentum. All these minima can occur together at threshold, leaving no relative kinetic energy.</p>",
   "other": {
-   "A": "<p>Four-momentum remains conserved.</p>",
-   "B": "<p>The center of momentum generally moves in the lab.</p>",
-   "D": "<p>Production thresholds depend on rest masses.</p>"
+   "A": "<p>A pair with opposite nonzero momenta leaves the vector sum zero but adds kinetic energy to both particles. Threshold requires the minimum energy as well.</p>",
+   "B": "<p>The laboratory may have nonzero total incoming momentum. In that case the products share the center-of-momentum velocity in the lab even when their relative velocities vanish.</p>",
+   "D": "<p>Giving it momentum requires other products to recoil in this frame. Both contributions increase the final energy above the minimum.</p>"
   }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 11,
-  "why": "<p>For a system with a rest frame, sum the energies there. The result <span class=\"fl-inline\">Mc^2</span> includes internal motion and interaction energy. Binding can reduce the mass below the free-particle sum, while relative motion can raise it.</p>",
+  "why": "<p>In the given frame <span class=\"fl-inline\">\\mathbf p_1+\\mathbf p_2=0</span>, so the total energy is <span class=\"fl-inline\">Mc^2</span>. For equal rest masses <span class=\"fl-inline\">m</span> and individual momentum magnitudes <span class=\"fl-inline\">p</span>, it is</p><span class=\"fl-display\">Mc^2=2\\sqrt{m^2c^4+p^2c^2}.</span><p>For <span class=\"fl-inline\">p=mc</span> this gives <span class=\"fl-inline\">M=2\\sqrt2\\,m</span>. More generally the center-of-momentum energy includes both internal motion and interactions. Binding can lower a system's mass below the sum of its free-particle masses.</p>",
   "other": {
-   "B": "<p>Four-momenta add componentwise.</p>",
-   "C": "<p>A timelike isolated system does have one.</p>",
-   "D": "<p>Each particle rest mass is invariant.</p>"
+   "B": "<p>The momenta cancel as vectors. Each particle's energy still contains the square of its individual momentum and exceeds its rest energy.</p>",
+   "C": "<p>Equal and opposite momenta identify exactly that frame. In it the total energy divided by <span class=\"fl-inline\">c^2</span> gives the mass of the pair.</p>",
+   "D": "<p>Boosting one free particle changes its energy and momentum together while leaving its rest mass fixed. The extra energy here belongs to motion inside the pair.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 12,
-  "why": "<p>In the lab a stationary target contributes one rest energy and no momentum. The four final particles have minimum combined rest energy <span class=\"fl-inline\">4m_pc^2</span> in their center-of-momentum frame. Equating invariant squares gives</p><span class=\"fl-display\">2m_p^2c^4+2m_pc^2E_{\\rm beam}=16m_p^2c^4.</span><p>Thus <span class=\"fl-inline\">E_{\\rm beam}=7m_pc^2</span>. Removing the incident proton's rest energy leaves <span class=\"fl-inline\">6m_pc^2</span> of kinetic energy.</p>",
+  "why": "<p>In the lab the stationary target contributes one rest energy and zero momentum. The initial invariant is <span class=\"fl-inline\">(E_{\\rm beam}+m_pc^2)^2-p_{\\rm beam}^2c^2</span>. Insert <span class=\"fl-inline\">E_{\\rm beam}^2-p_{\\rm beam}^2c^2=m_p^2c^4</span>. At threshold the four final particles have minimum combined energy <span class=\"fl-inline\">4m_pc^2</span> in their center-of-momentum frame. Equating squared energies gives</p><span class=\"fl-display\">2m_p^2c^4+2m_pc^2E_{\\rm beam}=16m_p^2c^4.</span><p>Thus <span class=\"fl-inline\">E_{\\rm beam}=7m_pc^2</span>. Removing the incident proton's rest energy leaves <span class=\"fl-inline\">6m_pc^2</span> of kinetic energy.</p><p>Check the lab motion. The total energy is <span class=\"fl-inline\">8m_pc^2</span> and the final invariant mass is <span class=\"fl-inline\">4m_p</span>, so the products move together with <span class=\"fl-inline\">\\gamma=2</span>. Their combined kinetic energy of <span class=\"fl-inline\">4m_pc^2</span> accounts for the rest of the incident energy after the pair is created.</p>",
   "other": {
-   "B": "<p>That is the total beam energy, not its kinetic part.</p>",
-   "C": "<p>That ignores momentum conservation in a fixed-target experiment.</p>",
-   "D": "<p>That confuses final rest energy with beam kinetic energy.</p>"
+   "B": "<p>This is <span class=\"fl-inline\">E_{\\rm beam}</span> including the incident proton's own rest energy. Subtracting <span class=\"fl-inline\">m_pc^2</span> converts from the total to the requested kinetic energy.</p>",
+   "C": "<p>This supplies just the new pair's rest energy. In the fixed-target lab the four products must also carry the initial beam momentum, so some energy remains in collective motion.</p>",
+   "D": "<p>This is the minimum total energy of the four final particles in their center-of-momentum frame. The incident kinetic energy is specified in the lab, which moves relative to that frame.</p>"
   }
  },
  "MCQ-16": {
@@ -154,9 +154,9 @@ Feynman.add('2-25', 'answers', {
   "page": 12,
   "why": "<p>Expand one contraction in each convention. For example <span class=\"fl-inline\">P^\\mu P_\\mu</span> becomes <span class=\"fl-inline\">m^2c^2</span> with time positive and <span class=\"fl-inline\">-m^2c^2</span> with time negative. Expanding both gives the same measured relation <span class=\"fl-inline\">E^2=p^2c^2+m^2c^4</span>.</p>",
   "other": {
-   "A": "<p>Intermediate invariant signs carry physical classification.</p>",
-   "C": "<p>Partial convention changes create contradictions.</p>",
-   "D": "<p>Derivative contractions use the same metric structure.</p>"
+   "A": "<p>A massive particle's momentum has a positive square in the time-positive convention and a negative square in the time-negative one. Treating either sign as a magnitude can obscure the difference from a spacelike vector.</p>",
+   "C": "<p>Both contractions use the same metric in a given convention. Changing only the interval breaks the connection <span class=\"fl-inline\">P^\\mu=m\\,dx^\\mu/d\\tau</span> between the two squares.</p>",
+   "D": "<p>Contracting two four-gradients with a Euclidean metric produces a plus sign between time and space derivatives. A traveling vacuum wave would then fail the wave equation.</p>"
   }
  },
  "MCQ-17": {

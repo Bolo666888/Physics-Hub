@@ -127,7 +127,7 @@ Feynman.add('2-25', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">c^2\\Delta t^2&lt;|\\Delta\\mathbf x|^2</span>",
     "<span class=\"fl-inline\">c^2\\Delta t^2&gt;|\\Delta\\mathbf x|^2</span>",
-    "<span class=\"fl-inline\">\\Delta t=0</span> for every spatial separation.",
+    "<span class=\"fl-inline\">\\Delta t=0</span> and <span class=\"fl-inline\">|\\Delta\\mathbf x|\\ne0</span> in some frame.",
     "<span class=\"fl-inline\">c^2\\Delta t^2=|\\Delta\\mathbf x|^2</span>"
    ],
    "section": "2"
@@ -138,8 +138,8 @@ Feynman.add('2-25', 'practice', {
    "prompt": "<p>Can a Lorentz boost change a spacelike interval into a timelike interval?</p>",
    "choices": [
     "Yes, for a sufficiently large subluminal boost.",
-    "Only if the events are lightlike.",
-    "Yes, whenever the events are simultaneous.",
+    "Yes, if the boost reverses the order of the events.",
+    "Yes, in the frame where the events are simultaneous.",
     "No, because the interval's sign is invariant."
    ],
    "section": "2"
@@ -147,24 +147,24 @@ Feynman.add('2-25', 'practice', {
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>At the production threshold for a set of massive particles, what is special in the center-of-momentum frame?</p>",
+   "prompt": "<p>At the kinematic threshold for producing a specified set of free massive particles, which condition minimizes the total final energy in the center-of-momentum frame?</p>",
    "choices": [
-    "Initial momentum is not conserved.",
+    "The products have zero total momentum but can retain arbitrary equal and opposite momenta at threshold.",
     "Every final particle is at rest in the laboratory.",
     "Final products have no relative kinetic energy.",
-    "All rest masses vanish."
+    "The lightest product must carry all of the incident kinetic energy."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Why is invariant mass of a system not always the sum of individual rest masses?</p>",
+   "prompt": "<p>A pair of free particles has equal and opposite momenta. Why can the invariant mass of the pair exceed the sum of their rest masses?</p>",
    "choices": [
-    "It also includes internal kinetic and interaction energy.",
-    "Momentum cannot be added.",
-    "The system has no center-of-momentum frame.",
-    "Rest mass is never invariant."
+    "Relative motion contributes internal energy in the pair's center-of-momentum frame.",
+    "The two momenta add in magnitude when forming the total four-momentum.",
+    "The center-of-momentum frame no longer exists for two moving particles.",
+    "Each individual rest mass must change when the particle moves."
    ],
    "section": "2"
   },
