@@ -507,7 +507,7 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>If acceleration amplitude doubles in periodic motion, how does average radiated power change?</p>",
+   "prompt": "<p>At fixed charge in nonrelativistic periodic motion, replace the acceleration waveform <span class=\"fl-inline\">\\mathbf a(t)</span> by <span class=\"fl-inline\">2\\mathbf a(t)</span> at the same period. How does the average radiated power change?</p>",
    "choices": [
     "It increases by a factor of four.",
     "It doubles.",
@@ -523,7 +523,7 @@ Feynman.add('2-28', 'practice', {
    "choices": [
     "A form factor or magnetic moment measurement.",
     "Only the total electric flux through a distant closed surface.",
-    "The speed of light in an unrelated empty cavity.",
+    "Only the coefficient of the distant <span class=\"fl-inline\">1/r</span> electrostatic potential.",
     "The object’s center-of-mass velocity in an arbitrary frame."
    ],
    "section": "6"
@@ -531,19 +531,19 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>At fixed source strength and fixed nonzero separation, what happens to the Yukawa potential as the mediator mass tends to zero?</p>",
+   "prompt": "<p>For a Yukawa point source with fixed nonzero coupling in three dimensions, which radial law is recovered as the mediator mass tends to zero at fixed <span class=\"fl-inline\">r&gt;0</span>?</p>",
    "choices": [
     "It becomes independent of distance.",
     "It vanishes because the mediator rest energy vanishes.",
-    "The potential approaches a Coulomb-like <i>1/r</i> form.",
-    "It becomes a potential proportional to <span class=\"fl-inline\">r^2</span>."
+    "A Coulomb-like <span class=\"fl-inline\">1/r</span> form.",
+    "A potential proportional to <span class=\"fl-inline\">r^2</span>."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>A mediator twice as heavy is proposed. What happens to range?</p>",
+   "prompt": "<p>In the static Yukawa model, the mediator mass doubles with all other parameters fixed. How does the characteristic interaction range change?</p>",
    "choices": [
     "It is approximately halved.",
     "It doubles.",
@@ -555,19 +555,19 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>At shorter nucleon separations, what physics can a description based only on single-pion exchange miss?</p>",
+   "prompt": "<p>Which additional dynamics can be missed when the nucleon interaction is modeled solely by single-pion exchange at short range?</p>",
    "choices": [
-    "Only a change in Earth’s gravitational field.",
-    "Only a correction to the charge unit used for the pion.",
+    "Only the finite range set by the pion mass.",
+    "Only an angular factor in the one-pion contribution.",
     "Quark-gluon and multi-hadron dynamics.",
-    "Only the geometric dilution of a massless scalar field."
+    "Only the inverse-distance factor of a radial Green function."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>At fixed <i>r</i>, what happens to <i>e<sup>−μ r</sup></i> as <i>μ→0</i>?</p>",
+   "prompt": "<p>At a fixed finite distance <span class=\"fl-inline\">r&gt;0</span>, what is the limit of <span class=\"fl-inline\">e^{-\\mu r}</span> as <span class=\"fl-inline\">\\mu\\to0^+</span>?</p>",
    "choices": [
     "It tends to zero.",
     "It grows without bound.",

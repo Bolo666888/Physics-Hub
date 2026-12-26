@@ -412,47 +412,92 @@ Feynman.add('2-28', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 25,
-  "why": "<p>The coefficient of <span class=\"fl-inline\">\\dot{\\mathbf a}</span> remains finite as the radius decreases. The equation still requires a prescription for choosing its physical solutions. Fixing inertial mass therefore leaves the radiation and stability questions to be addressed separately.</p>"
+  "why": "<p>The coefficient of <span class=\"fl-inline\">\\dot{\\mathbf a}</span> remains finite as the radius decreases. The equation still requires a prescription for choosing its physical solutions. Fixing inertial mass therefore leaves the radiation and stability questions to be addressed separately.</p>",
+  "other": {
+   "A": "<p>The mass redefinition combines terms proportional to acceleration. It leaves the derivative of acceleration and the need to select the physical solution.</p>",
+   "B": "<p>A finite self-force remains for time-dependent motion. A static force alone cannot account for radiation in periodic motion.</p>",
+   "D": "<p>The adjustment is made to keep a specified measured mass finite. Its value need not be zero.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "A",
   "page": 26,
-  "why": "<p>At each time replacing <span class=\"fl-inline\">\\mathbf a(t)</span> by <span class=\"fl-inline\">2\\mathbf a(t)</span> multiplies <span class=\"fl-inline\">|\\mathbf a|^2</span> by four. Averaging over the same period leaves this factor unchanged. The radiated energy per period also quadruples.</p>"
+  "why": "<p>At each time replacing <span class=\"fl-inline\">\\mathbf a(t)</span> by <span class=\"fl-inline\">2\\mathbf a(t)</span> multiplies <span class=\"fl-inline\">|\\mathbf a|^2</span> by four. Averaging over the same period leaves this factor unchanged. The radiated energy per period also quadruples.</p>",
+  "other": {
+   "B": "<p>The radiation field amplitude doubles, but the energy flux depends on the square of that amplitude.</p>",
+   "C": "<p>A sinusoid has zero mean and a nonzero mean square. Larmor power depends on the latter.</p>",
+   "D": "<p>An eightfold increase would require cubic scaling. Only two factors of acceleration appear in the power.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Scattering at different momentum transfers samples a form factor, which can reveal spatial structure even when the zero-momentum charge sum vanishes. A magnetic moment also probes the response of internal currents or spins to a magnetic field.</p>"
+  "why": "<p>Scattering at different momentum transfers samples a form factor, which can reveal spatial structure even when the zero-momentum charge sum vanishes. A magnetic moment also probes the response of internal currents or spins to a magnetic field.</p>",
+  "other": {
+   "B": "<p>A distant Gaussian surface measures total charge. Every neutral distribution gives zero net flux through it, whatever its internal pattern.</p>",
+   "C": "<p>The absence of a leading Coulomb term confirms the zero net charge. It cannot resolve a distribution of compensating charges.</p>",
+   "D": "<p>A change of observer can change the measured velocity without altering any internal structure of the particle.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 27,
-  "why": "<p>The inverse range is <span class=\"fl-inline\">\\mu=mc/\\hbar</span>. At fixed <span class=\"fl-inline\">r</span>, letting <span class=\"fl-inline\">m</span> vanish sends <span class=\"fl-inline\">e^{-\\mu r}</span> to one, leaving the inverse-distance law. This limit concerns spatial dependence. The coupling determines sign and strength.</p>"
+  "why": "<p>The inverse range is <span class=\"fl-inline\">\\mu=mc/\\hbar</span>. At fixed <span class=\"fl-inline\">r</span>, letting <span class=\"fl-inline\">m</span> vanish sends <span class=\"fl-inline\">e^{-\\mu r}</span> to one, leaving the inverse-distance law. This limit concerns spatial dependence. The coupling determines sign and strength.</p>",
+  "other": {
+   "A": "<p>The exponential tends to a constant while the geometric factor <span class=\"fl-inline\">1/r</span> remains.</p>",
+   "B": "<p>The source coupling stays fixed. Removing the mediator mass removes the exponential suppression.</p>",
+   "D": "<p>In the massless limit the exterior equation is Laplace's equation. In three dimensions <span class=\"fl-inline\">\\nabla^2 r^2=6</span> away from the origin.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 27,
-  "why": "<p>At fixed <span class=\"fl-inline\">\\hbar</span> and <span class=\"fl-inline\">c</span>, the product <span class=\"fl-inline\">m\\ell=\\hbar/c</span> is constant. A mediator of twice the mass has half the range. The exponential now decays twice as quickly with distance.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">\\hbar</span> and <span class=\"fl-inline\">c</span>, the product <span class=\"fl-inline\">m\\ell=\\hbar/c</span> is constant. A mediator of twice the mass has half the range. The exponential now decays twice as quickly with distance.</p>",
+  "other": {
+   "B": "<p>A heavier mediator increases the inverse range. The distance to the same exponential attenuation must shrink.</p>",
+   "C": "<p>Mass appears squared in the field equation. The exponential decay constant depends on its square root and is linear in mass.</p>",
+   "D": "<p>The coupling sets the strength of the source. The mass in the exponential sets the range.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 28,
-  "why": "<p>At short distances the simple long-range contribution no longer dominates. Multi-pion processes, short-range interactions and the quark and gluon structure of nucleons all matter for a fuller description. Their effects can be represented by extra terms in a low-energy model.</p>"
+  "why": "<p>At short distances the simple long-range contribution no longer dominates. Multi-pion processes, short-range interactions and the quark and gluon structure of nucleons all matter for a fuller description. Their effects can be represented by extra terms in a low-energy model.</p>",
+  "other": {
+   "A": "<p>The single-pion term already includes finite range through the mediator mass. Shorter separations can bring in new processes.</p>",
+   "B": "<p>Angular dependence of a one-pion contribution can already appear in a spin-dependent exchange model. It cannot represent every additional channel.</p>",
+   "D": "<p>The single massive exchange already includes radial decay. Restoring only the geometric <span class=\"fl-inline\">1/r</span> factor cannot supply the omitted short-distance dynamics.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 29,
-  "why": "<p>At fixed <span class=\"fl-inline\">r</span>, the expansion <span class=\"fl-inline\">e^{-\\mu r}=1-\\mu r+\\cdots</span> makes the limit explicit. The leading term is one. A limit in which <span class=\"fl-inline\">r</span> increases along with the range needs separate analysis.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">r</span>, the expansion <span class=\"fl-inline\">e^{-\\mu r}=1-\\mu r+\\cdots</span> makes the limit explicit. The leading term is one. A limit in which <span class=\"fl-inline\">r</span> increases along with the range needs separate analysis.</p>",
+  "other": {
+   "A": "<p>Exponential suppression to zero requires <span class=\"fl-inline\">\\mu r</span> to grow large and positive. Here the product tends to zero.</p>",
+   "B": "<p>For nonnegative <span class=\"fl-inline\">\\mu</span> and distance <span class=\"fl-inline\">r</span>, this factor is bounded above by one.</p>",
+   "C": "<p>The inverse distance is a separate multiplier in the full potential. The exponential factor by itself is dimensionless.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 29,
-  "why": "<p>Set a boundary enclosing the complete isolated system and sum all field, matter and binding contributions. Check local conservation and the transformation of their total. An unaccounted stress or external support can exchange momentum with the chosen subsystem.</p>"
+  "why": "<p>Set a boundary enclosing the complete isolated system and sum all field, matter and binding contributions. Check local conservation and the transformation of their total. An unaccounted stress or external support can exchange momentum with the chosen subsystem.</p>",
+  "other": {
+   "A": "<p>A term that contributes little or no rest-frame momentum can matter after a boost. Size in one frame is an unreliable selection rule.</p>",
+   "B": "<p>A supported shell at rest can have nonzero local stress while its total momentum is zero.</p>",
+   "D": "<p>Fields can exchange energy and momentum with the material sources. Their separate integral need not transform as the complete particle's four-momentum.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Since <span class=\"fl-inline\">v/c</span> is dimensionless, <span class=\"fl-inline\">Uv/c</span> still has energy units. Momentum has units of energy divided by speed. A linear low-speed expression must scale as <span class=\"fl-inline\">U\\mathbf v/c^2</span> times a dimensionless coefficient. Units alone cannot fix that coefficient.</p>"
+  "why": "<p>Since <span class=\"fl-inline\">v/c</span> is dimensionless, <span class=\"fl-inline\">Uv/c</span> still has energy units. Momentum has units of energy divided by speed. A linear low-speed expression must scale as <span class=\"fl-inline\">U\\mathbf v/c^2</span> times a dimensionless coefficient. Units alone cannot fix that coefficient.</p>",
+  "other": {
+   "A": "<p>The proposed expression changes sign under velocity reversal even though it has incorrect dimensions.</p>",
+   "C": "<p>Both the proposed expression and the corrected one are proportional to <span class=\"fl-inline\">\\mathbf v</span>, so both vanish at rest.</p>",
+   "D": "<p>Both scale linearly with <span class=\"fl-inline\">U</span>. This test cannot reveal a missing inverse power of speed.</p>"
+  }
  },
  "FRQ-01": {
   "page": 31,
