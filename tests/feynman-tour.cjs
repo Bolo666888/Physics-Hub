@@ -93,7 +93,7 @@ async function visit({key, lessons, answers, mode}) {
       const heading = example.querySelector('h3')?.textContent;
       const number = exampleNumbers[i] || String(i + 1);
       requireTrue(label === 'Worked example ' + number, 'example identifier ' + number + ' rendered as ' + label);
-      requireTrue(heading && !/^(?:[A-Z] )?[-.:–—]/.test(heading), 'stray punctuation in example heading ' + heading);
+      requireTrue(heading && !/^(?:[A-Z] )?[-.:·–—]/.test(heading), 'stray punctuation in example heading ' + heading);
       count.examples++;
     }
     for (const toggle of root.querySelectorAll('.fl-toggle')) {
