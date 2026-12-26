@@ -96,7 +96,7 @@ Feynman.add('1-12', 'answers', {
   "other": {
    "B": "<p>It omits the normal-force cosine factor.</p>",
    "C": "<p>It omits the downslope sine factor.</p>",
-   "D": "<p>It reverses the force ratio.</p>"
+   "D": "<p>The normal component is <span class=\"fl-inline\">mg\\cos\\theta_c</span>. Divide the required uphill friction <span class=\"fl-inline\">mg\\sin\\theta_c</span> by that load. The reciprocal would predict very large friction for a block that slips on a nearly flat slope.</p>"
   }
  },
  "MCQ-11": {
@@ -305,7 +305,7 @@ Feynman.add('1-12', 'answers', {
   "why": "<p>Differentiate the relative position <span class=\"fl-inline\">\\mathbf r'=\\mathbf r-\\mathbf R(t)</span> twice in nonrotating axes. With <span class=\"fl-inline\">\\ddot{\\mathbf R}=\\mathbf A</span> the acceleration changes by <span class=\"fl-inline\">-\\mathbf A</span>.</p><span class=\"fl-display\">m\\mathbf a'=m\\mathbf a-m\\mathbf A</span><span class=\"fl-display\">=\\mathbf F_{\\rm real}-m\\mathbf A.</span><p>The extra term points opposite to the frame acceleration and vanishes for uniform translation.</p>",
   "other": {
    "A": "<p>The sign would reinforce rather than correct the frame acceleration.</p>",
-   "C": "<p>It has wrong dimensions.</p>",
+   "C": "<p>The acceleration that must be subtracted is the same for every mass. To represent it as a force, multiply by the mass. Dividing by mass gives <span class=\"fl-inline\">\\mathrm{m\\,s^{-2}\\,kg^{-1}}</span>, which cannot be added to the real forces.</p>",
    "D": "<p>Translational pseudo force does not use a cross product with velocity.</p>"
   }
  },
@@ -322,10 +322,10 @@ Feynman.add('1-12', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The train frame accelerates east, so <i>-m</i><b><i>A</i></b> points west and balances eastward real friction for relative rest.</p><p>In the ground frame only eastward friction acts horizontally and the suitcase accelerates east.</p>",
+  "why": "<p>Take east as positive. The suitcase shares the train's acceleration <span class=\"fl-inline\">A</span> in the ground frame, so static friction supplies <span class=\"fl-inline\">f=mA</span> east. In the train the suitcase is at rest and the force balance must read</p><span class=\"fl-display\">0=f+F_{\\rm pseudo},\\qquad F_{\\rm pseudo}=-mA.</span><p>The extra westward term accounts for the acceleration of the coordinates. A ground observer needs only the actual eastward friction in the horizontal equation.</p>",
   "other": {
    "B": "<p>It would add to friction rather than balance.</p>",
-   "C": "<p>Frame acceleration is horizontal.</p>",
+   "C": "<p>The frame has no upward acceleration. An upward term would change the vertical balance while leaving the eastward friction unbalanced.</p>",
    "D": "<p>An accelerating frame requires the pseudo term for a Newton-like equilibrium equation.</p>"
   }
  },
@@ -392,11 +392,11 @@ Feynman.add('1-12', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Since <i>1 cm=10<sup>−2</sup> m</i>, <i>10<sup>−13</sup> cm=10<sup>−15</sup> m=1 fm</i>.</p><p>The result is a nuclear rather than atomic length scale.</p>",
+  "why": "<p>Apply the length conversion once. The factor of centimeters cancels between numerator and denominator, leaving the exponent sum <span class=\"fl-inline\">-13-2</span> on the meter value.</p><span class=\"fl-display\">10^{-13}\\,\\mathrm{cm}\\left(\\frac{10^{-2}\\,\\mathrm m}{1\\,\\mathrm{cm}}\\right)=10^{-15}\\,\\mathrm m</span><p>This is one femtometer, a useful unit for nuclear distances.</p>",
   "other": {
-   "B": "<p>It forgets the centimetre-to-metre factor.</p>",
+   "B": "<p>Keeping <span class=\"fl-inline\">10^{-13}</span> fixed while replacing centimeters by meters would make the length a hundred times larger.</p>",
    "C": "<p>It converts in the wrong direction.</p>",
-   "D": "<p>It applies the factor twice.</p>"
+   "D": "<p>Two factors of <span class=\"fl-inline\">10^{-2}</span> would convert square centimeters to square meters. Here only one power of length is being converted.</p>"
   }
  },
  "MCQ-41": {
@@ -442,10 +442,10 @@ Feynman.add('1-12', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Quantum theory predicts observable probabilities, amplitudes, spectra, and scattering quantities rather than unique classical paths with instantaneous forces.</p><p>A potential can still be useful, but it is an effective representation rather than a unique directly observed force curve.</p>",
+  "why": "<p>A scattering experiment records how often nucleons emerge in each angular range. Quantum mechanics connects those statistics to scattering amplitudes. The measured cross sections can constrain an effective interaction without supplying a unique classical path or an instantaneous force at every point on it.</p>",
   "other": {
    "B": "<p>Nucleons have momentum operators and measurable momentum distributions.</p>",
-   "C": "<p>Nuclear residual interactions are short-range.</p>",
+   "C": "<p>The residual strong interaction between nucleons is short-ranged. A question about whether a trajectory is well defined cannot be settled by assigning the interaction a range.</p>",
    "D": "<p>QCD is a quantum field theory.</p>"
   }
  },
@@ -462,10 +462,10 @@ Feynman.add('1-12', 'answers', {
  "MCQ-47": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The implemented quadratic law is invalid over a regime where observations support linear drag.</p><p>Verification of computation and validation of physics answer different questions.</p>",
+  "why": "<p>Suppose speed doubles. The quadratic law predicts four times the drag magnitude, while the stated measurements imply twice the magnitude.</p><span class=\"fl-display\">\\frac{F_{\\rm quad}(2v)}{F_{\\rm quad}(v)}=4,\\qquad\\frac{F_{\\rm lin}(2v)}{F_{\\rm lin}(v)}=2</span><p>A smaller integration step can make the computed motion converge to the quadratic model's prediction. That leaves the disagreement with the measured speed dependence unresolved.</p>",
   "other": {
    "A": "<p>Convergence controls numerical error, not mismatch of functional law.</p>",
-   "B": "<p>No frame inconsistency is described.</p>",
+   "B": "<p>A coordinate inconsistency could change the inferred relative speed. The stated mismatch concerns two different powers of the same measured speed in the same regime.</p>",
    "C": "<p>Solving the wrong physical model accurately does not solve the experimental problem.</p>"
   }
  },
@@ -484,9 +484,9 @@ Feynman.add('1-12', 'answers', {
   "page": 15,
   "why": "<p>A point fixed to the platform has zero relative velocity, eliminating the Coriolis term. Its perpendicular distance <span class=\"fl-inline\">r_\\perp</span> from the axis can still be nonzero.</p><span class=\"fl-display\">F_{\\rm cf}=m\\Omega^2r_\\perp.</span><p>This outward term balances a real inward force for a point co-rotating at a constant angular velocity about a fixed axis.</p>",
   "other": {
-   "A": "<p>Coriolis force vanishes when <b><i>v</i></b><i>'=0</i>.</p>",
+   "A": "<p>The Coriolis term is proportional to <span class=\"fl-inline\">\\boldsymbol\\Omega\\times\\mathbf v'</span>. A point fixed to the platform has <span class=\"fl-inline\">\\mathbf v'=\\mathbf0</span> even though its inertial velocity is nonzero.</p>",
    "B": "<p>Magnetic force is a real electromagnetic interaction, not a rotating-frame pseudo term.</p>",
-   "C": "<p>Linear drag requires relative velocity.</p>"
+   "C": "<p>Drag depends on motion relative to a medium. A centrifugal term exists for this co-rotating object even in vacuum.</p>"
   }
  },
  "MCQ-50": {

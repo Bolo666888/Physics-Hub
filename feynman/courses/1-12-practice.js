@@ -531,9 +531,9 @@ Feynman.add('1-12', 'practice', {
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>Why can \"the exact instantaneous force between two nucleons\" be an ill-posed classical request?</p>",
+   "prompt": "<p>Why can a request for the exact classical force at every point of a nucleon collision be ill-posed?</p>",
    "choices": [
-    "Nuclear systems are quantum, and observables are often amplitudes, energies, and cross sections rather than trajectories.",
+    "Scattering data constrain quantum predictions such as cross sections without specifying unique classical trajectories.",
     "Nucleons have no momentum.",
     "Nuclear interactions have infinite range.",
     "QCD contains no fields."
