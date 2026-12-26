@@ -28,7 +28,7 @@ Feynman.add('1-50', 'lessons', [
     "body": "<p>Does every periodic waveform have to be sinusoidal?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p>A waveform is periodic if a single shift <span class=\"fl-inline\">T&gt;0</span> reproduces it at all times. A rectangular pulse repeated every <span class=\"fl-inline\">T</span> is periodic even though each pulse has flat parts and jumps. Its Fourier representation uses many harmonics, each of which gains an integer multiple of <span class=\"fl-inline\">2\\pi</span> in phase over <span class=\"fl-inline\">T</span>.</p>"
+    "answer": "<p>A single shift <span class=\"fl-inline\">T&gt;0</span> must reproduce a periodic signal at all times. For example, take <span class=\"fl-inline\">f(t)=\\cos\\omega t+0.4\\cos 3\\omega t</span> with <span class=\"fl-inline\">\\omega=2\\pi/T</span>. After a shift of <span class=\"fl-inline\">T</span>,</p><span class=\"fl-display\">f(t+T)=\\cos(\\omega t+2\\pi)+0.4\\cos(3\\omega t+6\\pi)=f(t).</span><p>Both terms repeat, but the sum has two frequencies. Even a rectangular pulse train with flat portions and jumps is periodic. Its Fourier representation uses many such harmonics.</p>"
    },
    {
     "body": "<p>For equal strings under equal tension and density, frequency is inversely proportional to length. Length ratio <i>2:1</i> gives frequency ratio <i>1:2</i>, an octave. Length ratio <i>3:2</i> gives frequency ratio <i>2:3</i>, corresponding inversely to a musical fifth when ordered from lower to higher as <i>3:2</i>.</p><p>Pythagoras' discovery connected experiment, numerical relationship, and aesthetic response. Physics explains the vibrations and frequency coincidences; it does not deduce a universal theory of beauty from them.</p>",
@@ -229,7 +229,7 @@ Feynman.add('1-50', 'lessons', [
     "heading": "Self-check · A missing line or a phase shift?",
     "kind": "check",
     "body": "<p>A measured first harmonic has <span class=\"fl-inline\">a'_1=0</span> and <span class=\"fl-inline\">b'_1=\\sqrt3A/\\pi</span>, with <span class=\"fl-inline\">A&gt;0</span>. Does the zero cosine projection mean the fundamental is missing? Could a time shift make both projections zero?</p>",
-    "answer": "<p>The harmonic amplitude is <span class=\"fl-inline\">\\sqrt{(a'_1)^2+(b'_1)^2}=\\sqrt3A/\\pi</span>. Its energy is entirely in the sine projection for this time origin. A shift rotates the coefficient pair without changing its length. Both entries could vanish only if the line were already absent.</p>"
+    "answer": "<p>The cosine projection vanishes, but the sine projection is nonzero. Combine both to find the harmonic amplitude,</p><span class=\"fl-display\">A_1=\\sqrt{(a'_1)^2+(b'_1)^2}=\\frac{\\sqrt3 A}{\\pi}.</span><p>Changing the time origin rotates the coefficient pair and preserves its length. A quarter-period shift can put the fundamental entirely into the cosine projection. No shift can make both projections zero while this length is positive.</p>"
    }
   ]
  },

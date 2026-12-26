@@ -55,7 +55,7 @@ Feynman.add('1-51', 'lessons', [
     "heading": "Self-check · The overhead signal",
     "kind": "check",
     "body": "<p>A short pulse is emitted exactly as the aircraft in the example passes overhead. Does it arrive before or after the cone, and by how much?</p>",
-    "answer": "<p>The overhead pulse follows the shortest path, but it starts later. It arrives at <span class=\"fl-inline\">2200/330=6.67\\,\\mathrm s</span>. Subtracting the cone arrival time using unrounded values gives a delay of <span class=\"fl-inline\">4/3\\,\\mathrm s</span>, about <span class=\"fl-inline\">1.33\\,\\mathrm s</span>.</p>"
+    "answer": "<p>The pulse emitted overhead follows the shortest path, yet starts later. Its arrival time after the crossing is <span class=\"fl-inline\">2200/330=20/3\\,\\mathrm s</span>. The cone arrives at <span class=\"fl-inline\">2200/[(3/4)550]=16/3\\,\\mathrm s</span>. Subtract the unrounded times,</p><span class=\"fl-display\">\\Delta t=\\frac{20-16}{3}\\,\\mathrm s=\\frac43\\,\\mathrm s\\approx1.33\\,\\mathrm s.</span><p>The overhead pulse arrives <b>after</b> the cone. The earlier emission of the cone disturbance more than compensates for its longer path.</p>"
    }
   ]
  },
@@ -194,7 +194,7 @@ Feynman.add('1-51', 'lessons', [
     "heading": "Self-check · More samples or more time?",
     "kind": "check",
     "body": "<p>You have 12 hours of seismic data sampled once per second. Will doubling the sample rate or extending the record to 48 hours better resolve the two modes separated by <span class=\"fl-inline\">0.0092\\,\\mathrm{mHz}</span>?</p>",
-    "answer": "<p>Extend the record. With 12 hours, the spacing of Fourier bins is <span class=\"fl-inline\">1/43200\\,\\mathrm{Hz}\\simeq0.0231\\,\\mathrm{mHz}</span>. At 48 hours it decreases to <span class=\"fl-inline\">0.00579\\,\\mathrm{mHz}</span>, smaller than the separation. Sampling twice as fast raises the highest frequency accessible without aliasing but leaves the spacing <span class=\"fl-inline\">1/T_{\\rm obs}</span> unchanged. Both modes are already far below the original Nyquist frequency of <span class=\"fl-inline\">0.5\\,\\mathrm{Hz}</span>.</p>"
+    "answer": "<p>Extend the record. The Fourier bin spacing is <span class=\"fl-inline\">1/T_{\\rm obs}</span>. At the two record lengths it is</p><span class=\"fl-display\">\\Delta f_{12}=\\frac{1}{43{,}200\\,\\mathrm s}\\approx0.0231\\,\\mathrm{mHz},</span><span class=\"fl-display\">\\Delta f_{48}=\\frac{1}{172{,}800\\,\\mathrm s}\\approx0.00579\\,\\mathrm{mHz}.</span><p>Only the second spacing is smaller than <span class=\"fl-inline\">0.0092\\,\\mathrm{mHz}</span>. Both modes are already well below the original Nyquist frequency of <span class=\"fl-inline\">0.5\\,\\mathrm{Hz}</span>. Doubling the sampling rate leaves the bin spacing unchanged. Noise and the choice of window can still affect whether two peaks are distinguishable.</p>"
    }
   ]
  },
