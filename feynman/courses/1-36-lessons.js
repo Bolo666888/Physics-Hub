@@ -219,6 +219,12 @@ Feynman.add('1-36', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p>No. The same optical requirement of focusing rays from a point can favor a similar lens shape in different eyes. That constraint does not specify how receptors and nerve fibers must be arranged or how the resulting signals are combined.</p>"
+   },
+   {
+    "heading": "Self-check · Which limit matters?",
+    "kind": "check",
+    "body": "<p>An ideal circular pupil of diameter <span class=\"fl-inline\">10\\,\\mathrm{mm}</span> receives <span class=\"fl-inline\">500\\,\\mathrm{nm}</span> light. A receptor array can distinguish angular separations down to <span class=\"fl-inline\">1.0\\times10^{-4}\\,\\mathrm{rad}</span>. Would doubling the pupil diameter halve the smallest separation resolved by the whole eye?</p>",
+    "answer": "<p>Use the larger of the optical and sampling limits in this model. The diffraction angles before and after the change are</p><span class=\"fl-display\">\\theta_1=1.22\\frac{\\lambda}{D}=6.10\\times10^{-5}\\,\\mathrm{rad},</span><span class=\"fl-display\">\\theta_2=\\theta_1/2=3.05\\times10^{-5}\\,\\mathrm{rad}.</span><p>Both are finer than the receptor limit, so the predicted separation stays at <span class=\"fl-inline\">1.0\\times10^{-4}\\,\\mathrm{rad}</span>. The aperture still changes light collection.</p>"
    }
   ]
  },
@@ -272,6 +278,12 @@ Feynman.add('1-36', 'lessons', [
     "heading": "Concept Check 7",
     "kind": "check",
     "answer": "<p>At an object boundary the light reaching the eye often changes abruptly. A drawn line creates strong local contrast at the corresponding position. Its geometry preserves information such as junctions and occlusion, which can be enough to recognize the shape even when most shading is absent.</p>"
+   },
+   {
+    "heading": "Self-check · Recovering inhibition from an edge",
+    "kind": "check",
+    "body": "<p>A center with excitation <span class=\"fl-inline\">10</span> is surrounded by four identical neighbors. Each bright neighbor supplies excitation <span class=\"fl-inline\">10</span> and a dark one supplies zero. The center output rises from <span class=\"fl-inline\">4</span> to <span class=\"fl-inline\">7</span> when two bright neighbors turn dark. Infer the weight per neighbor and predict the output with only one bright neighbor.</p>",
+    "answer": "<p>Removing two inhibitory contributions restores <span class=\"fl-inline\">7-4=3</span> units. The two changed neighbors together lost <span class=\"fl-inline\">20</span> units of excitation, so the weight is</p><span class=\"fl-display\">w=\\frac{7-4}{2(10)}=0.15.</span><p>With one bright neighbor the output is <span class=\"fl-inline\">10-0.15(10)=8.5</span>. Restoring all four gives <span class=\"fl-inline\">10-4(0.15)(10)=4</span>, a check on the inferred weight.</p>"
    }
   ]
  },
