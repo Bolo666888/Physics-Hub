@@ -475,8 +475,8 @@ Feynman.add('1-49', 'answers', {
   "why": "<p>For a point force <span class=\"fl-inline\">F(t)</span> along the string's transverse displacement at <span class=\"fl-inline\">x_d</span>, the generalized force for shape <span class=\"fl-inline\">X_n</span> is</p><span class=\"fl-display\">Q_n(t)=F(t)X_n(x_d).</span><p>At a node this vanishes even if the drive frequency equals the resonance frequency. A small placement error can produce weak coupling near that node.</p>",
   "other": {
    "A": "<p>An antinode maximizes the magnitude of the mode displacement and hence the coupling to a point force.</p>",
-   "B": "<p>For a fixed-end sinusoidal string mode, the steepest points actually coincide with nodes. A condition involving slope would therefore make the options ambiguous.</p>",
-   "C": "<p>Frequency matching alone cannot overcome zero spatial overlap.</p>"
+   "B": "<p>At this offset the spatial phase differs from a node by <span class=\"fl-inline\">\\pi/4</span>. The displacement factor has magnitude <span class=\"fl-inline\">|\\sin(\\pi/4)|=1/\\sqrt2</span> of its maximum, so the force still drives the mode.</p>",
+   "C": "<p>Matching the drive frequency changes how a mode responds to a nonzero force. Only a placement with zero mode displacement eliminates the spatial coupling.</p>"
   }
  },
  "MCQ-49": {

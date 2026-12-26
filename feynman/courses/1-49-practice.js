@@ -567,10 +567,10 @@ Feynman.add('1-49', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A point force drives a string transversely. Where should it be applied to give zero direct coupling to a particular ideal mode?</p>",
+   "prompt": "<p>A transverse point force drives a uniform string fixed at both ends. For a sinusoidal mode with an interior node, which placement makes its direct coupling vanish?</p>",
    "choices": [
     "at an antinode of that mode",
-    "at a point where the mode has its largest spatial slope",
+    "one eighth of that mode's wavelength from a node",
     "anywhere if the drive frequency matches the mode",
     "at a node of that mode"
    ],
