@@ -211,7 +211,7 @@ Feynman.add('2-42', 'practice', {
    "choices": [
     "Yes, because they have three indices.",
     "Only in flat space.",
-    "They are stress-energy.",
+    "Yes, because the two lower indices are symmetric.",
     "No. Their coordinate transformation contains an extra derivative term."
    ],
    "section": "7"
@@ -255,7 +255,7 @@ Feynman.add('2-42', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>In a weak static gravitational field with Newtonian potential <span class=\"fl-inline\">\\Phi</span>, what is the leading coordinate acceleration of a slowly moving free test mass?</p>",
+   "prompt": "<p>In standard weak-field coordinates with <span class=\"fl-inline\">g_{00}\\simeq1+2\\Phi/c^2</span> and a static potential, what is the leading coordinate acceleration of a slowly moving free test mass?</p>",
    "choices": [
     "<span class=\"fl-inline\">d^2\\mathbf x/dt^2=+\\nabla\\Phi</span>.",
     "<span class=\"fl-inline\">d\\mathbf x/dt=0</span> at every point.",
@@ -270,8 +270,8 @@ Feynman.add('2-42', 'practice', {
    "prompt": "<p>Which local matter and radiation quantity appears on the source side of Einstein's field equation?</p>",
    "choices": [
     "Rest-mass density alone in every regime.",
-    "The Christoffel symbols as matter.",
-    "Coordinate labels.",
+    "The Christoffel symbols of a chosen coordinate system.",
+    "Scalar pressure alone, in every frame.",
     "The stress-energy tensor."
    ],
    "section": "9"

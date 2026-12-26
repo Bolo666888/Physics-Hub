@@ -162,47 +162,92 @@ Feynman.add('2-42', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Local inertial coordinates can put the metric into Minkowski form at a chosen event and make its first derivatives vanish there. The Levi-Civita connection is built from those first derivatives, so its coefficients vanish at that event too.</p>"
+  "why": "<p>Local inertial coordinates can put the metric into Minkowski form at a chosen event and make its first derivatives vanish there. The Levi-Civita connection is built from those first derivatives, so its coefficients vanish at that event too.</p>",
+  "other": {
+   "A": "<p>A tensor that is nonzero at an event cannot have all its components made zero by an invertible coordinate change there.</p>",
+   "B": "<p>A coordinate choice at one event cannot remove relative accelerations across a finite region. Those sample the curvature over a separation.</p>",
+   "C": "<p>The energy and momentum components depend on the observer. A genuine nonzero stress-energy tensor persists in every basis.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The connection coefficients acquire terms containing second derivatives of the coordinate change. That extra term is necessary to turn derivatives of vector components into covariant derivatives. A tensor that vanished in one frame at a point would vanish there in every frame.</p>"
+  "why": "<p>The connection coefficients acquire terms containing second derivatives of the coordinate change. That extra term is necessary to turn derivatives of vector components into covariant derivatives. A tensor that vanished in one frame at a point would vanish there in every frame.</p>",
+  "other": {
+   "A": "<p>The number of indices says what the array looks like. Tensor status is decided by the transformation law.</p>",
+   "B": "<p>In a flat plane the Cartesian connection vanishes, yet polar coordinates give <span class=\"fl-inline\">\\Gamma^r_{\\theta\\theta}=-r</span>. Curvature is zero in both descriptions.</p>",
+   "C": "<p>Symmetry of the two lower indices follows from zero torsion in a coordinate basis. It leaves the extra coordinate-derivative term intact.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>A massive test body has a timelike tangent. When no nongravitational force acts, the four-velocity is parallel transported along its own worldline. Its covariant derivative along the path vanishes, which is the geodesic equation.</p>"
+  "why": "<p>A massive test body has a timelike tangent. When no nongravitational force acts, the four-velocity is parallel transported along its own worldline. Its covariant derivative along the path vanishes, which is the geodesic equation.</p>",
+  "other": {
+   "A": "<p>A massive body carries a clock with positive elapsed time. A null tangent is the limiting case for a vacuum light ray.</p>",
+   "C": "<p>A straight coordinate trace can be an artifact of the chosen labels. The connection is needed to test parallel transport along the path.</p>",
+   "D": "<p>Initial position and velocity are needed even in flat spacetime. Within the test-particle approximation the mass cancels from the equation of motion.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The first variation of proper time vanishes on a geodesic between fixed endpoints. This is a local condition. A long geodesic can pass conjugate points or compete with a different path joining the same events. A global maximum needs additional information.</p>"
+  "why": "<p>The first variation of proper time vanishes on a geodesic between fixed endpoints. This is a local condition. A long geodesic can pass conjugate points or compete with a different path joining the same events. A global maximum needs additional information.</p>",
+  "other": {
+   "A": "<p>A geodesic can be stationary for nearby endpoint-preserving variations while another route between the same events gives more elapsed time.</p>",
+   "B": "<p>The first variation of proper time does vanish for a timelike geodesic. That stationarity is precisely the starting point for a local extremum test.</p>",
+   "D": "<p>An ideal clock follows a timelike path and measures its proper time. Along a vacuum light ray the proper interval is zero.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>In vacuum and in the short-wavelength limit, the wave vector is null. As a gradient of the phase it has symmetric covariant derivatives. Its derivative along the ray is then proportional to the gradient of its vanishing squared norm. The ray is a null geodesic.</p>"
+  "why": "<p>In vacuum and in the short-wavelength limit, the wave vector is null. As a gradient of the phase it has symmetric covariant derivatives. Its derivative along the ray is then proportional to the gradient of its vanishing squared norm. The ray is a null geodesic.</p>",
+  "other": {
+   "A": "<p>A timelike path has positive proper duration and can represent a massive observer. Light in vacuum has a null tangent.</p>",
+   "C": "<p>In a local inertial frame a spacelike increment would require a speed above <span class=\"fl-inline\">c</span>. A light ray travels at <span class=\"fl-inline\">c</span>.</p>",
+   "D": "<p>The null condition and the rule for parallel transport both involve the metric. A ray can be deflected by a curved geometry.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>For a weak static field and <span class=\"fl-inline\">x^0=ct</span>, write <span class=\"fl-inline\">g_{00}\\simeq1+2\\Phi/c^2</span>. The dominant spatial connection term is <span class=\"fl-inline\">\\Gamma^i_{00}\\simeq\\partial_i\\Phi/c^2</span>. Multiplying by <span class=\"fl-inline\">-c^2</span> in the slow-motion geodesic equation gives the Newtonian acceleration.</p>"
+  "why": "<p>For a weak static field and <span class=\"fl-inline\">x^0=ct</span>, write <span class=\"fl-inline\">g_{00}\\simeq1+2\\Phi/c^2</span>. The dominant spatial connection term is <span class=\"fl-inline\">\\Gamma^i_{00}\\simeq\\partial_i\\Phi/c^2</span>. Multiplying by <span class=\"fl-inline\">-c^2</span> in the slow-motion geodesic equation gives the Newtonian acceleration.</p>",
+  "other": {
+   "A": "<p>For <span class=\"fl-inline\">\\Phi=-GM/r</span>, the gradient points outward. The gravitational acceleration of a slowly moving test body points inward.</p>",
+   "B": "<p>Even a body released at rest can start acquiring velocity. Free fall constrains its acceleration through the metric and initial data.</p>",
+   "C": "<p>The factor two in <span class=\"fl-inline\">g_{00}</span> cancels the half in the connection formula. No extra factor remains in the Newtonian acceleration.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The source <span class=\"fl-inline\">T_{\\mu\\nu}</span> contains energy density, momentum density, stresses and energy flux. Rest mass is one contribution. The field equation relates this source to a geometric tensor while leaving room for curvature in vacuum as well.</p>"
+  "why": "<p>The source <span class=\"fl-inline\">T_{\\mu\\nu}</span> contains energy density, momentum density, stresses and energy flux. Rest mass is one contribution. The field equation relates this source to a geometric tensor while leaving room for curvature in vacuum as well.</p>",
+  "other": {
+   "A": "<p>A beam of light can carry energy and momentum even though its quanta have zero rest mass. Mass density alone omits this source.</p>",
+   "B": "<p>Connection coefficients describe the coordinate expression for transport. They can vanish in a local inertial frame even where matter is present.</p>",
+   "C": "<p>A scalar pressure gives only the isotropic part of the spatial stress in the matter rest frame. Energy flow and momentum remain to be specified.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The differential Bianchi identity for the Riemann tensor implies, after contraction, <span class=\"fl-inline\">\\nabla_\\mu G^{\\mu\\nu}=0</span>. With constant gravitational coupling, Einstein's equation then requires the same vanishing covariant divergence of the stress-energy tensor.</p>"
+  "why": "<p>The differential Bianchi identity for the Riemann tensor implies, after contraction, <span class=\"fl-inline\">\\nabla_\\mu G^{\\mu\\nu}=0</span>. With constant gravitational coupling, Einstein's equation then requires the same vanishing covariant divergence of the stress-energy tensor.</p>",
+  "other": {
+   "A": "<p>Symmetry of the metric is an algebraic condition. A statement about derivatives of curvature needs an additional differential identity.</p>",
+   "B": "<p>The divergence identity holds locally independent of a pressure condition imposed on a material surface.</p>",
+   "D": "<p>Proper time defines the reading of a clock along a path. That path definition alone gives no differential constraint on a contraction of the curvature.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>At low speeds and weak fields with negligible pressure relative to rest-energy density, the time component of the field equation reduces to Poisson's equation. The factor <span class=\"fl-inline\">4\\pi G</span> makes the flux of <span class=\"fl-inline\">-\\nabla\\Phi</span> through a sphere equal to <span class=\"fl-inline\">-4\\pi G</span> times its enclosed mass.</p>"
+  "why": "<p>At low speeds and weak fields with negligible pressure relative to rest-energy density, the time component of the field equation reduces to Poisson's equation. The factor <span class=\"fl-inline\">4\\pi G</span> makes the flux of <span class=\"fl-inline\">-\\nabla\\Phi</span> through a sphere equal to <span class=\"fl-inline\">-4\\pi G</span> times its enclosed mass.</p>",
+  "other": {
+   "A": "<p>For the convention <span class=\"fl-inline\">\\mathbf g=-\\nabla\\Phi</span>, a positive mass has inward gravitational flux. A negative potential Laplacian would produce outward flux.</p>",
+   "B": "<p>The relativistic coupling contains an eight, but the trace adjustment in the slow-matter limit supplies a factor of one half.</p>",
+   "C": "<p>The homogeneous equation applies in a source-free region in this limit. A region containing mass requires a nonzero source term.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "A",
