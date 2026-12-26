@@ -34,6 +34,12 @@ Feynman.add('1-26', 'lessons', [
     "body": "<p><b>Problem.</b> Light has vacuum wavelength <i>520 nm</i> and enters glass with <i>n=1.50</i>. Find its frequency, phase speed, and wavelength in the glass. Use <i>c=3.00×10<sup>8</sup> m s<sup>−1</sup></i>.</p><p><b>Calculation.</b> The frequency is</p><span class=\"fl-display\">f=\\frac c{\\lambda _0}=\\frac{3.00\\times10^8}{520\\times10^{-9}}=5.77\\times10^{14}\\ \\mathrm{Hz}</span><p>The speed and wavelength in glass are</p><span class=\"fl-display\">v=\\frac cn=2.00\\times10^8\\ \\mathrm{m\\,s^{-1}}</span><span class=\"fl-display\">\\lambda =\\frac{\\lambda _0}n=347\\ \\mathrm{nm}</span><p><b>Interpretation.</b> Frequency stays fixed while phase speed and wavelength fall by the factor <i>n</i>.</p><p><b>Reasonableness check.</b> The product <i>fλ</i> gives <i>2.00×10<sup>8</sup> m s<sup>−1</sup></i>, the calculated glass speed.</p>",
     "heading": "Worked Example 2 - Frequency and wavelength in glass",
     "kind": "example"
+   },
+   {
+    "heading": "Self-check · Wavelength and angular spread",
+    "kind": "check",
+    "body": "<p>Replace the <span class=\"fl-inline\">600\\ \\mathrm{nm}</span> laser in Worked Example 1 with a <span class=\"fl-inline\">400\\ \\mathrm{nm}</span> laser. For the same <span class=\"fl-inline\">2.0\\ \\mu\\mathrm m</span> slit, compare the angles to the first diffraction minimum. Assume normal incidence and observe the far field in air.</p>",
+    "answer": "<p>Opposite halves of a uniform slit cancel in pairs at <span class=\"fl-inline\">a\\sin\\theta=\\lambda</span>. The original first minimum is at <span class=\"fl-inline\">\\sin^{-1}(0.30)\\approx17.5^\\circ</span>. With the shorter wavelength it moves to <span class=\"fl-inline\">\\sin^{-1}(0.20)\\approx11.5^\\circ</span>. It is the <b>sine</b> of the angle that decreases by exactly one third. Both beams still spread appreciably.</p>"
    }
   ]
  },
@@ -74,9 +80,15 @@ Feynman.add('1-26', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Find the glass-to-air critical angle for <i>n<sub>glass</sub>=1.50</i> and <i>n<sub>air</sub>=1.00</i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\theta _c=\\sin ^{-1}\\left(\\frac{1.00}{1.50}\\right)=41.8^\\circ</span><p><b>Interpretation.</b> Incidence within glass above <i>41.8°</i> has no ordinary propagating refracted ray in air.</p><p><b>Reasonableness check.</b> The ratio is less than one and the angle is below <i>90°</i>. Reversing the media would not permit total internal reflection.</p>",
+    "body": "<p><b>Problem.</b> Find the critical angle for light leaving glass of index <span class=\"fl-inline\">1.50</span> for air of index <span class=\"fl-inline\">1.00</span>.</p><p><b>Solution.</b> Increase the angle from the normal until the transmitted ray would run along the interface. Its sine is then one, so Snell's law reduces to <span class=\"fl-inline\">n_{\\rm glass}\\sin\\theta_c=n_{\\rm air}</span>.</p><span class=\"fl-display\">\\theta _c=\\sin ^{-1}\\left(\\frac{1.00}{1.50}\\right)=41.8^\\circ</span><p>Above this angle Snell's law would require <span class=\"fl-inline\">\\sin\\theta_{\\rm air}&gt;1</span>. A lossless semi-infinite air region supports a decaying field there, with no propagating refracted ray carrying power away from the surface. Reversing the media makes the required critical-angle sine exceed one, ruling out this effect for incidence from air.</p>",
     "heading": "Worked Example 5 - Critical angle",
     "kind": "example"
+   },
+   {
+    "heading": "Self-check · Immersing the glass",
+    "kind": "check",
+    "body": "<p>A ray meets the glass surface from inside at <span class=\"fl-inline\">50.0^\\circ</span>. Will it still undergo total internal reflection if the air is replaced by water with <span class=\"fl-inline\">n=1.333</span>?</p>",
+    "answer": "<p>The component parallel to the surface is fixed by <span class=\"fl-inline\">1.50\\sin50.0^\\circ\\approx1.149</span>. This exceeds the air index but lies below the water index. In water the transmitted angle is</p><span class=\"fl-display\">\\theta_w=\\sin^{-1}\\!\\left(\\frac{1.50\\sin50^\\circ}{1.333}\\right)\\approx59.5^\\circ.</span><p>Replacing air with water opens a propagating direction. Some light may still reflect.</p>"
    }
   ]
  },
@@ -116,7 +128,7 @@ Feynman.add('1-26', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Use the geometry of Worked Example 7 to compare optical path lengths at <i>x=3.61 m</i> and <i>x=3.71 m</i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\mathcal L(3.61)=1.00\\sqrt{3.61^2+3.00^2}+1.50\\sqrt{(6.00-3.61)^2+4.00^2}\\approx 11.6833\\ \\mathrm m</span><p>At <i>x=3.71 m</i>,</p><span class=\"fl-display\">\\mathcal L(3.71)=1.00\\sqrt{3.71^2+3.00^2}+1.50\\sqrt{2.29^2+4.00^2}\\approx 11.6849\\ \\mathrm m</span><p>The displayed values are nearly identical; more digits reveal only a small second-order difference.</p><p><b>Interpretation.</b> Nearby paths near the optimum accumulate almost the same phase and can add coherently.</p><p><b>Reasonableness check.</b> A much larger move, such as to <i>x=1.0 m</i>, gives a visibly larger optical path. Local flatness does not mean every path has equal time.</p>",
+    "body": "<p><b>Problem.</b> For the geometry of Worked Example 7 compare the optical path lengths at <span class=\"fl-inline\">x=3.61\\ \\mathrm m</span> and <span class=\"fl-inline\">x=3.71\\ \\mathrm m</span>. Would a small fractional change of path length guarantee a small phase change?</p><p><b>Solution.</b> Multiply each geometric segment length by the index of the medium in which it lies. The first crossing gives</p><span class=\"fl-display\">\\mathcal L(3.61)=1.00\\sqrt{3.61^2+3.00^2}+1.50\\sqrt{(6.00-3.61)^2+4.00^2}\\approx 11.6833\\ \\mathrm m</span><p>Moving the crossing <span class=\"fl-inline\">0.10\\ \\mathrm m</span> to the right shortens the lower segment's horizontal run from <span class=\"fl-inline\">2.39</span> to <span class=\"fl-inline\">2.29\\ \\mathrm m</span>.</p><span class=\"fl-display\">\\mathcal L(3.71)=1.00\\sqrt{3.71^2+3.00^2}+1.50\\sqrt{2.29^2+4.00^2}\\approx 11.6849\\ \\mathrm m</span><p>Subtract <b>before</b> rounding. The change is about <span class=\"fl-inline\">1.59916\\ \\mathrm{mm}</span>, or <span class=\"fl-inline\">5.33\\ \\mathrm{ps}</span> in travel time. That is small compared with the full trip, yet at vacuum wavelength <span class=\"fl-inline\">600\\ \\mathrm{nm}</span> the idealized geometry gives</p><span class=\"fl-display\">\\frac{\\Delta\\phi}{2\\pi}=\\frac{\\Delta\\mathcal L}{\\lambda_0}\\approx2665.27.</span><p>The fractional cycle matters for interference. The dimensions given to centimeters could never fix that fraction experimentally. Stationarity suppresses the first-order path change, but the remaining change still needs to be compared with a wavelength. A larger excursion to <span class=\"fl-inline\">x=1.0\\ \\mathrm m</span> gives an optical path of about <span class=\"fl-inline\">12.77\\ \\mathrm m</span>.</p>",
     "heading": "Worked Example 8 - Comparing nearby travel times",
     "kind": "example"
    },
@@ -125,6 +137,17 @@ Feynman.add('1-26', 'lessons', [
     "heading": "Concept Check 3",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Distance is not the quantity being optimized when speed differs between regions. A longer segment in a faster medium can reduce total time. The stationary quantity is <i>∫ ds/v</i>, or equivalently <i>∫ n ds</i> for the stated assumptions.</p>"
+   },
+   {
+    "heading": "Worked Example · Width of the stationary region",
+    "kind": "example",
+    "body": "<p>How far from the true stationary crossing can the path move before the phase changes by <span class=\"fl-inline\">\\pi/2</span> at <span class=\"fl-inline\">600\\ \\mathrm{nm}</span>? Treat the dimensions of Worked Example 7 as exact model parameters.</p><p><b>Solution.</b> The stationary point is <span class=\"fl-inline\">x_*\\approx3.6108684\\ \\mathrm m</span>. With all lengths in meters, differentiate the two weighted distances twice.</p><span class=\"fl-display\">\\mathcal L''(x)=\\frac{9}{(x^2+9)^{3/2}}</span><span class=\"fl-display\">\\quad+\\frac{24}{[(6-x)^2+16]^{3/2}}.</span><p>At the stationary point the curvature is about <span class=\"fl-inline\">0.3243\\ \\mathrm{m^{-1}}</span>. Since <span class=\"fl-inline\">\\mathcal L'(x_*)=0</span>, the leading change is <span class=\"fl-inline\">\\mathcal L''(x_*)h^2/2</span>. A quarter cycle requires an optical path change <span class=\"fl-inline\">\\lambda_0/4</span>, so</p><span class=\"fl-display\">|h|\\approx\\sqrt{\\frac{\\lambda_0}{2\\mathcal L''(x_*)}}\\approx0.962\\ \\mathrm{mm}.</span><p>The two sides are symmetric to this order. A one-millimeter shift already matters for visible light in this geometry.</p>"
+   },
+   {
+    "heading": "Self-check · Halving the wavelength",
+    "kind": "check",
+    "body": "<p>Keep the indices and geometry fixed. If the vacuum wavelength is halved, does the width for a quarter-cycle phase change also halve?</p>",
+    "answer": "<p>The permitted optical path change halves. Near the stationary ray this change is proportional to the <b>square</b> of the shift, so the permitted shift on either side falls by a factor <span class=\"fl-inline\">1/\\sqrt2</span>, from about <span class=\"fl-inline\">0.962</span> to <span class=\"fl-inline\">0.680\\ \\mathrm{mm}</span>. The same ratio applies to the full width.</p>"
    }
   ]
  },
