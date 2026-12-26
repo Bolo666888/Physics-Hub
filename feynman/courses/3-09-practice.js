@@ -524,7 +524,7 @@ Feynman.add('3-09', 'practice', {
     "It quadruples.",
     "It is unchanged.",
     "The absorption rate doubles.",
-    "It is halved because field amplitude grows."
+    "It increases by <span class=\"fl-inline\">\\sqrt2</span>."
    ],
    "section": "6"
   },
@@ -543,36 +543,36 @@ Feynman.add('3-09', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>A maser's cavity loss increases while the gain per unit population inversion stays fixed. What must the pump accomplish to reach the new threshold?</p>",
+   "prompt": "<p>A maser reaches threshold at an inversion of <span class=\"fl-inline\">4.0\\times10^5</span> molecules. Its cavity loss rate increases by <span class=\"fl-inline\">25\\%</span> at fixed gain per unit inversion. What inversion now gives threshold?</p>",
    "choices": [
-    "Nothing; threshold is independent of cavity loss.",
-    "A smaller upper-state population is sufficient.",
-    "A larger inversion or gain is needed to reach threshold.",
-    "The transition dipole must be forced to zero."
+    "<span class=\"fl-inline\">4.0\\times10^5</span> molecules",
+    "<span class=\"fl-inline\">3.2\\times10^5</span> molecules",
+    "<span class=\"fl-inline\">5.0\\times10^5</span> molecules",
+    "<span class=\"fl-inline\">1.0\\times10^5</span> molecules"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>A resonant cavity mode is quantized. What new dependence appears?</p>",
+   "prompt": "<p>Quantize a single cavity mode with interaction proportional to <span class=\"fl-inline\">a^\\dagger|l\\rangle\\langle u|+a|u\\rangle\\langle l|</span>. What factor multiplies the coupling from <span class=\"fl-inline\">|u,n\\rangle</span> to <span class=\"fl-inline\">|l,n+1\\rangle</span> relative to the same emission at <span class=\"fl-inline\">n=0</span>?</p>",
    "choices": [
-    "All Rabi frequencies become independent of field state.",
-    "Coupling and oscillation can depend on photon number, including vacuum coupling.",
-    "Spontaneous emission becomes impossible.",
-    "The molecular gap changes with no change of molecule."
+    "<span class=\"fl-inline\">\\sqrt n</span>",
+    "<span class=\"fl-inline\">\\sqrt{n+1}</span>",
+    "<span class=\"fl-inline\">n+1</span>",
+    "<span class=\"fl-inline\">1</span> for every <span class=\"fl-inline\">n</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Which joint condition justifies the finite-pulse first-order formula on resonance?</p>",
+   "prompt": "<p>Which condition justifies the first-order resonant transfer amplitude throughout a square pulse of duration <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
-    "<i>Ω T&lt;&lt;1</i>, equivalently <i>P ≈ (Ω T/2)<sup>2</sup>&lt;&lt;1</i>.",
-    "<i>Ω T&gt;&gt;1</i> while <i>P&lt;&lt;1</i>.",
-    "A small <i>Ω</i> alone, with arbitrary <i>T</i>.",
-    "A long pulse alone, with arbitrary population transfer."
+    "<span class=\"fl-inline\">|\\Omega|T\\ll1</span>, giving <span class=\"fl-inline\">P\\simeq(\\Omega T/2)^2\\ll1</span>.",
+    "A small final transfer probability even when <span class=\"fl-inline\">|\\Omega|T</span> is large.",
+    "<span class=\"fl-inline\">|\\Omega|\\ll\\omega_0</span> with arbitrary duration.",
+    "Many microwave periods within the pulse, regardless of its area."
    ],
    "section": "4"
   },
@@ -581,10 +581,10 @@ Feynman.add('3-09', 'practice', {
    "page": 13,
    "prompt": "<p>The static bias on a molecule is swept through the avoided crossing to a large final value. What must be checked to predict whether a molecule follows its initial energy branch?</p>",
    "choices": [
-    "Only the final static field value; ramp speed cannot matter.",
-    "Whether the common energy <i>E<sub>0</sub></i> is set to zero.",
+    "Only the magnitude of the bias after the sweep.",
+    "Whether the common energy <span class=\"fl-inline\">E_0</span> is set to zero.",
     "Whether the ramp is adiabatic relative to the changing level gap.",
-    "Whether the field gradient points upward."
+    "Whether the final field points along the initial dipole expectation."
    ],
    "section": "2"
   },
@@ -593,10 +593,10 @@ Feynman.add('3-09', 'practice', {
    "page": 14,
    "prompt": "<p>Increase <span class=\"fl-inline\">T</span> while maintaining coherence and reducing <span class=\"fl-inline\">\\Omega</span> so that <span class=\"fl-inline\">\\Omega T\\ll1</span>. What happens to the full rectangular-pulse line shape normalized to unit peak height, including its sidelobes, as a function of angular detuning?</p>",
    "choices": [
-    "Its width remains fixed while the area grows as <i>T</i>.",
-    "It broadens in proportion to <i>T</i>.",
+    "The central width shrinks as <span class=\"fl-inline\">1/T</span> and the full area grows as <span class=\"fl-inline\">T</span>.",
+    "Its width grows as <span class=\"fl-inline\">T</span> and its full area grows as <span class=\"fl-inline\">T</span>.",
     "Its width decreases as <span class=\"fl-inline\">1/T</span> and its full area is <span class=\"fl-inline\">2\\pi/T</span>. Rescaling it to unit area gives a delta-like selector.",
-    "It becomes delta-like even if fixed drive saturates the transition."
+    "The width shrinks as <span class=\"fl-inline\">1/T</span> and the full area stays equal to one."
    ],
    "section": "5"
   },

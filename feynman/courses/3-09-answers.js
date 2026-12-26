@@ -434,9 +434,9 @@ Feynman.add('3-09', 'answers', {
   "page": 18,
   "why": "<p>Holding the transition dipole and populations fixed, <span class=\"fl-inline\">W_{\\rm abs}\\propto I_\\omega(\\omega_0)</span>. Doubling the intensity doubles the weak-field rate. Quadrupling would correspond to doubling the field amplitude under the same conditions.</p>",
   "other": {
-   "A": "<p>Rate is linear in intensity.</p>",
-   "B": "<p>Spectral intensity enters directly.</p>",
-   "D": "<p>A doubled intensity does not mean a halved rate.</p>"
+   "A": "<p>A factor of four would follow from doubling the field amplitude, which quadruples intensity. Here the intensity itself is doubled.</p>",
+   "B": "<p>The populations stay fixed, but each available molecule experiences twice the spectral intensity at the transition.</p>",
+   "D": "<p>The field amplitude grows by this factor. The weak absorption rate depends on its square.</p>"
   }
  },
  "MCQ-45": {
@@ -444,19 +444,19 @@ Feynman.add('3-09', 'answers', {
   "page": 19,
   "why": "<p>With equal nonzero stimulated rates <span class=\"fl-inline\">W</span> per molecule, the net number of photons added per time is <span class=\"fl-inline\">W(N_u-N_l)</span>. Equal populations give zero net gain even though both individual rates are nonzero. This balance excludes spontaneous emission.</p>",
   "other": {
-   "B": "<p>Equal opposite rates cancel in the net.</p>",
-   "C": "<p>Gain needs upper excess.</p>",
-   "D": "<p>Microscopic stimulated transitions still occur.</p>"
+   "B": "<p>Maximum net absorption requires an excess in the lower state. With equal occupations, stimulated emission replaces the photons removed by absorption.</p>",
+   "C": "<p>Positive gain requires an excess in the upper state. Equal populations give equal rates in opposite directions.</p>",
+   "D": "<p>The rates are <span class=\"fl-inline\">WN_l</span> upward and <span class=\"fl-inline\">WN_u</span> downward. Each is positive when the populations and coupling are nonzero.</p>"
   }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 19,
-  "why": "<p>At threshold the stimulated gain rate balances the cavity loss rate. In a linear model <span class=\"fl-inline\">g(N_u-N_l)=\\kappa</span> with fixed <span class=\"fl-inline\">g&gt;0</span>, so the required population difference rises proportionally with <span class=\"fl-inline\">\\kappa</span>.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">D=N_u-N_l</span> for the inversion. At threshold the stimulated gain <span class=\"fl-inline\">gD</span> balances the cavity loss rate <span class=\"fl-inline\">\\kappa</span>. Dividing the new balance by the old one removes the unknown gain coefficient.</p><span class=\"fl-display\">D'=\\frac{\\kappa'}{\\kappa}D=1.25(4.0\\times10^5)=5.0\\times10^5.</span><p>The pump must supply an additional inversion of <span class=\"fl-inline\">10^5</span> molecules.</p>",
   "other": {
-   "A": "<p>Loss directly raises threshold.</p>",
-   "B": "<p>A smaller upper-state population at fixed lower population would decrease gain.</p>",
-   "D": "<p>A zero dipole would eliminate gain.</p>"
+   "A": "<p>This supplies the old gain, which falls short of the larger loss rate. The signal would decay.</p>",
+   "B": "<p>Dividing by <span class=\"fl-inline\">1.25</span> would apply if the gain per unit inversion increased by <span class=\"fl-inline\">25\\%</span> at fixed loss.</p>",
+   "D": "<p>This is the additional inversion needed to offset the loss increase. The original inversion is still needed to balance the original loss.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('3-09', 'answers', {
   "page": 19,
   "why": "<p>In a quantized mode the photon creation operator acts as</p><span class=\"fl-display\">a^\\dagger|n\\rangle=\\sqrt{n+1}\\,|n+1\\rangle.</span><p>Emission from <span class=\"fl-inline\">|u,n\\rangle</span> therefore couples to <span class=\"fl-inline\">|l,n+1\\rangle</span> with a photon-number-dependent amplitude. At <span class=\"fl-inline\">n=0</span> the matrix element remains nonzero.</p>",
   "other": {
-   "A": "<p>Quantization introduces photon-number matrix elements.</p>",
-   "C": "<p>An empty mode can receive a photon. In an ideal single mode the emitted excitation can also return coherently to the molecule.</p>",
-   "D": "<p>Field quantization does not alter the isolated molecular gap.</p>"
+   "A": "<p>This factor belongs to annihilating a photon from a mode containing <span class=\"fl-inline\">n</span>. Emission raises the photon number and can occur even from vacuum.</p>",
+   "C": "<p>This factor appears in the squared magnitude of the matrix element. The question asks for the amplitude coupling the states.</p>",
+   "D": "<p>The molecular matrix element is fixed. The field creation operator has a different matrix element on each photon-number state.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('3-09', 'answers', {
   "page": 20,
   "why": "<p>On resonance the exact rotating-wave probability is <span class=\"fl-inline\">\\sin^2(\\Omega T/2)</span>. Replacing the sine by its argument requires small pulse area. A large-area pulse can give a small final probability by returning to the start after substantial intermediate transfer.</p>",
   "other": {
-   "B": "<p>A small final value after many coherent oscillations does not justify expanding about zero pulse area.</p>",
-   "C": "<p>The product <i>Ω T</i> controls depletion.</p>",
-   "D": "<p>Long duration can invalidate perturbation theory.</p>"
+   "B": "<p>A <span class=\"fl-inline\">2\\pi</span> pulse has zero final transfer but takes all the population out of the initial level halfway through.</p>",
+   "C": "<p>A small ratio to the carrier frequency helps justify the rotating-wave approximation. A long weak resonant pulse can still invert the molecule.</p>",
+   "D": "<p>Counting carrier cycles constrains the rapid phase. It does not limit the accumulated resonant amplitude <span class=\"fl-inline\">|\\Omega|T/2</span>.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('3-09', 'answers', {
   "page": 20,
   "why": "<p>As the bias varies, the instantaneous eigenvectors rotate. Adiabatic following requires their mixing rate <span class=\"fl-inline\">|\\langle +|\\dot -\\rangle|</span> to be small compared with <span class=\"fl-inline\">(E_+-E_-)/\\hbar</span>. The smallest avoided-crossing gap often gives the most demanding part of the ramp.</p>",
   "other": {
-   "A": "<p>Adiabaticity compares ramp rate with level-gap dynamics.</p>",
-   "B": "<p>Energy origin is irrelevant.</p>",
-   "D": "<p>Gradient direction is a separate force question.</p>"
+   "A": "<p>Two sweeps with identical endpoints can rotate the eigenvectors at very different rates near the minimum gap. The final projection then differs.</p>",
+   "B": "<p>Adding a multiple of the identity changes neither the instantaneous eigenvectors nor their energy difference. Its common phase cannot affect branch populations.</p>",
+   "D": "<p>The final direction sets the new energy basis. The probability of following it depends on how rapidly the basis rotated during the passage.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('3-09', 'answers', {
   "page": 20,
   "why": "<p>For unit peak height the weak-pulse kernel is <span class=\"fl-inline\">K_T=(\\sin x/x)^2</span> with <span class=\"fl-inline\">x=\\Delta T/2</span>. Its area over all angular detunings is</p><span class=\"fl-display\">\\int_{-\\infty}^{\\infty}K_T\\,d\\Delta=\\frac2T\\int_{-\\infty}^{\\infty}\\frac{\\sin^2 x}{x^2}\\,dx=\\frac{2\\pi}{T}.</span><p>Thus <span class=\"fl-inline\">T K_T/(2\\pi)</span> has unit area and narrows toward a delta distribution. Reducing <span class=\"fl-inline\">\\Omega</span> keeps the weak-pulse derivation valid.</p>",
   "other": {
-   "A": "<p>The dimensionless sinc area decreases as <i>1/T</i>.</p>",
-   "B": "<p>The central response narrows.</p>",
-   "D": "<p>The line-shape limit requires weak transfer as <i>T</i> grows.</p>"
+   "A": "<p>The unnormalized weak-response kernel contains a factor <span class=\"fl-inline\">T^2</span>. Dividing by its peak removes that factor, changing the area scaling.</p>",
+   "B": "<p>The first zeros lie at <span class=\"fl-inline\">\\pm2\\pi/T</span>. They move toward the origin as the pulse length increases.</p>",
+   "D": "<p>A unit-area peak must grow in height as it narrows. The normalization in the question keeps its height fixed at one.</p>"
   }
  },
  "FRQ-01": {
