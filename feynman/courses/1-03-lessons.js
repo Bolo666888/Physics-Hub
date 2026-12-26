@@ -363,6 +363,12 @@ Feynman.add('1-03', 'lessons', [
    {
     "body": "<p><b>Misconception: If thought is physical, subjective experience is already explained.</b> Physical dependence does not by itself provide a complete theory of representation, experience, or behavior.</p><p><b>Misconception: A brain-computer analogy means neurons are ordinary transistors.</b> The analogy highlights networks and adjustable connections; the biological elements and dynamics differ profoundly.</p><p><b>Misconception: Scientific criticism is strongest when phrased most harshly.</b> Strength comes from explicit predictions, fair tests, transparent data, and reproducible analysis.</p>",
     "heading": "Common misconceptions"
+   },
+   {
+    "heading": "Self-check · Choose the best of twenty runs",
+    "kind": "check",
+    "body": "<p>In the listening experiment, suppose a person guessing at random performs twenty independent ten-trial runs. The experimenter reports only the best run. What is the chance of at least one score of nine or ten?</p>",
+    "answer": "<p>A particular run reaches the threshold with probability <span class=\"fl-inline\">11/1024</span>. The complement, a score below nine, has probability <span class=\"fl-inline\">1013/1024</span>. Independent runs let us multiply those failure probabilities.</p><span class=\"fl-display\">P(\\text{at least one high score})=1-\\left(\\frac{1013}{1024}\\right)^{20}\\simeq0.194</span><p>The chance is about 19 percent when the best of twenty is chosen, compared with about 1.1 percent for one prespecified run. Reporting how the run was selected changes the interpretation of the result.</p>"
    }
   ]
  },
@@ -405,6 +411,17 @@ Feynman.add('1-03', 'lessons', [
    {
     "body": "<p><b>Misconception: If a problem is historical, it is not scientific.</b> Historical sciences test causal reconstructions against physical mechanisms and independent records.</p><p><b>Misconception: Turbulence means the equations are unknown.</b> The governing equations may be known while their nonlinear solutions and relevant initial conditions remain hard to obtain.</p><p><b>Misconception: A cross-disciplinary explanation must reduce everything to particle names.</b> Good synthesis preserves the useful variables and evidence at each level while keeping the accounts mutually consistent.</p>",
     "heading": "Common misconceptions"
+   },
+   {
+    "heading": "Worked Example · Relate pressure loss to pumping power",
+    "kind": "example",
+    "body": "<p>For the thick liquid above, take <span class=\"fl-inline\">\\mu=1.0\\,\\mathrm{Pa\\,s}</span> and mean speed <span class=\"fl-inline\">v=1.0\\,\\mathrm{m/s}</span> in a horizontal pipe of diameter <span class=\"fl-inline\">D=0.010\\,\\mathrm m</span>. Use the fully developed laminar relation <span class=\"fl-inline\">\\Delta p=32\\mu v l/D^2</span> over length <span class=\"fl-inline\">l=1.0\\,\\mathrm m</span>. What mechanical power must reach the liquid to overcome the pressure drop?</p><p><b>Solution.</b> The Reynolds number of 10 is consistent with laminar flow. Neglect entrance effects. The pressure drop and volume flow are</p><span class=\"fl-display\">\\Delta p=\\frac{32(1.0)(1.0)(1.0)}{(0.010)^2}\\,\\mathrm{Pa}=3.2\\times10^5\\,\\mathrm{Pa}</span><span class=\"fl-display\">Q=v\\frac{\\pi D^2}{4}\\simeq7.85\\times10^{-5}\\,\\mathrm{m^3/s}.</span><p>The pump does work <span class=\"fl-inline\">\\Delta p</span> per volume displaced, so <span class=\"fl-inline\">P=\\Delta p\\,Q\\simeq25\\,\\mathrm W</span>. A real drive would also need to supply its own losses. The water example has a very different Reynolds number, so applying the same laminar law to it would require separate justification.</p>"
+   },
+   {
+    "heading": "Self-check · Hold flow rate fixed",
+    "kind": "check",
+    "body": "<p>Double the pipe diameter for the thick liquid and keep the same volume flow, length and viscosity. What happens to the mean speed, Reynolds number, pressure drop and pumping power?</p>",
+    "answer": "<p>The area grows fourfold, so the speed falls to a quarter. The product <span class=\"fl-inline\">vD</span> halves, giving <span class=\"fl-inline\">\\mathrm{Re}=5</span>. The flow remains in the laminar regime.</p><span class=\"fl-display\">\\frac{\\Delta p'}{\\Delta p}=\\frac{v'}{v}\\left(\\frac{D}{D'}\\right)^2=\\frac14\\cdot\\frac14=\\frac1{16}</span><p>At unchanged <span class=\"fl-inline\">Q</span>, pumping power also falls to <span class=\"fl-inline\">1/16</span> of its former value, about <span class=\"fl-inline\">1.6\\,\\mathrm W</span>.</p>"
    }
   ]
  },
