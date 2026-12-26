@@ -2,42 +2,82 @@ Feynman.add('2-30', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Once a lattice point is chosen as the origin, any other one can be reached by whole steps along the three independent primitive vectors. Allowing arbitrary real step counts would fill the space continuously.</p><span class=\"fl-display\">\\mathbf R=n_1\\mathbf a_1+n_2\\mathbf a_2+n_3\\mathbf a_3,\\quad n_i\\in\\mathbb Z</span>"
+  "why": "<p>Once a lattice point is chosen as the origin, any other one can be reached by whole steps along the three independent primitive vectors. Allowing arbitrary real step counts would fill the space continuously.</p><span class=\"fl-display\">\\mathbf R=n_1\\mathbf a_1+n_2\\mathbf a_2+n_3\\mathbf a_3,\\quad n_i\\in\\mathbb Z</span>",
+  "other": {
+   "B": "<p>Three independent vectors with arbitrary real coefficients span every point in space, including the gaps between lattice sites.</p>",
+   "C": "<p>Repeated rotation about a fixed axis preserves distance to that axis. It cannot generate the unbounded translations of a three-dimensional lattice.</p>",
+   "D": "<p>A motif describes what is placed at a lattice point. Without translation vectors it cannot specify the other lattice points.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>The lattice specifies equivalent origins. At each origin place an identical motif of atoms with specified species and relative positions. Translating the whole motif by any lattice vector then reproduces the crystal.</p>"
+  "why": "<p>The lattice specifies equivalent origins. At each origin place an identical motif of atoms with specified species and relative positions. Translating the whole motif by any lattice vector then reproduces the crystal.</p>",
+  "other": {
+   "A": "<p>A cell boundary defines a repeating volume. Different species and arrangements can occupy that same cell.</p>",
+   "B": "<p>A single bond gives one local relation. It cannot identify which pattern repeats at all equivalent sites.</p>",
+   "D": "<p>Positions unrelated by the lattice translations do not reproduce the same basis throughout the solid.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Two vectors span a base of area <span class=\"fl-inline\">|\\mathbf a_2\\times\\mathbf a_3|</span>. Dotting the cross product with the first vector supplies the perpendicular height and a sign for orientation. The absolute value gives volume, with units of length cubed.</p>"
+  "why": "<p>Two vectors span a base of area <span class=\"fl-inline\">|\\mathbf a_2\\times\\mathbf a_3|</span>. Dotting the cross product with the first vector supplies the perpendicular height and a sign for orientation. The absolute value gives volume, with units of length cubed.</p>",
+  "other": {
+   "B": "<p>The vector sum is a body diagonal, and its magnitude has dimensions of length.</p>",
+   "C": "<p>A dot product of two primitive vectors has dimensions of area. It contains no information about the third direction.</p>",
+   "D": "<p>This product gives the correct volume for orthogonal axes. Tilting one of them at fixed length changes the perpendicular height.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>A stationary pair has <span class=\"fl-inline\">F=-U'(r_0)=0</span>. For a displacement <span class=\"fl-inline\">x</span>, the leading force is <span class=\"fl-inline\">-U''(r_0)x</span>. Positive curvature pulls both signs of <span class=\"fl-inline\">x</span> back toward equilibrium. A flat minimum can require higher terms, so the curvature test assumes a nonzero quadratic term.</p>"
+  "why": "<p>A stationary pair has <span class=\"fl-inline\">F=-U'(r_0)=0</span>. For a displacement <span class=\"fl-inline\">x</span>, the leading force is <span class=\"fl-inline\">-U''(r_0)x</span>. Positive curvature pulls both signs of <span class=\"fl-inline\">x</span> back toward equilibrium. A flat minimum can require higher terms, so the curvature test assumes a nonzero quadratic term.</p>",
+  "other": {
+   "A": "<p>A positive slope gives a nonzero force toward smaller separation. An unconstrained equilibrium requires zero force.</p>",
+   "B": "<p>Constant energy gives no restoring force or stiffness for any displacement.</p>",
+   "C": "<p>At a stationary point with negative curvature, a small displacement produces a force in the same direction as that displacement.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Overlap of occupied bonding orbitals depends on the directions in which their lobes point. Bending the angle between neighbors can raise the energy even at fixed bond lengths. This can favor open structures with specific bond angles.</p>"
+  "why": "<p>Overlap of occupied bonding orbitals depends on the directions in which their lobes point. Bending the angle between neighbors can raise the energy even at fixed bond lengths. This can favor open structures with specific bond angles.</p>",
+  "other": {
+   "B": "<p>A hard-sphere exclusion specifies a minimum distance. It supplies no preference among allowed bond angles at the same separation.</p>",
+   "C": "<p>Electrostatic interactions remain present. The angular dependence follows from the spatial distribution of the bonding electrons.</p>",
+   "D": "<p>Changing temperature affects fluctuations around a structure. It does not explain why different bond angles have different energies at fixed temperature.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Close packing ranks arrangements by geometry alone. It even gives the same density for two different ideal stackings. The energies of occupied electron states and vibration spectra can still differ. A lower free energy can favor a less densely packed lattice.</p>"
+  "why": "<p>Close packing ranks arrangements by geometry alone. It even gives the same density for two different ideal stackings. The energies of occupied electron states and vibration spectra can still differ. A lower free energy can favor a less densely packed lattice.</p>",
+  "other": {
+   "A": "<p>A hard-sphere packing fraction can be computed for a candidate geometry. Knowing that number alone does not rank all its energy contributions.</p>",
+   "C": "<p>A smaller nearest-neighbor spacing can increase repulsion or change electronic energies. It need not minimize the free energy.</p>",
+   "D": "<p>Face-centered cubic and hexagonal close packing have equal ideal filling fractions with different stacking sequences and symmetries.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Thermal motion samples many landing sites. An atom making several favorable bonds is less likely to escape promptly. When the environment favors crystallization, this difference in lifetimes helps correctly registered atoms accumulate. Heat release also changes the entropy of the surroundings.</p>"
+  "why": "<p>Thermal motion samples many landing sites. An atom making several favorable bonds is less likely to escape promptly. When the environment favors crystallization, this difference in lifetimes helps correctly registered atoms accumulate. Heat release also changes the entropy of the surroundings.</p>",
+  "other": {
+   "A": "<p>Attachment occurs through local interactions with neighbors. An atom can settle into an ordered site without sensing the final macroscopic shape.</p>",
+   "B": "<p>Irreversible sticking at every encounter would freeze many misaligned atoms in place. Detachment permits unsuitable placements to be corrected.</p>",
+   "C": "<p>The solid can become more ordered while releasing heat to the surroundings. Neither the solid nor its surroundings need have zero entropy.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 6,
-  "why": "<p>At a kink an incoming atom can make bonds to the terrace and to neighbors along the step. More satisfied bonds usually lower its energy and raise the barrier to leaving. The atom is more likely to stay long enough for another to join it.</p>"
+  "why": "<p>At a kink an incoming atom can make bonds to the terrace and to neighbors along the step. More satisfied bonds usually lower its energy and raise the barrier to leaving. The atom is more likely to stay long enough for another to join it.</p>",
+  "other": {
+   "A": "<p>An isolated terrace attachment has fewer satisfied bonds. In this model less energy is required for it to leave.</p>",
+   "B": "<p>At large separation the atom loses the attraction of the surface. It has no neighboring bonds there.</p>",
+   "C": "<p>The unit-cell origin and center depend on how the cell is chosen. Actual neighboring bonds determine the binding.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",

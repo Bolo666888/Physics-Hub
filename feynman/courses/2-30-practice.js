@@ -27,12 +27,12 @@ Feynman.add('2-30', 'practice', {
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>How is primitive-cell volume computed?</p>",
+   "prompt": "<p>How is the volume of a primitive cell computed from three independent, possibly oblique primitive vectors?</p>",
    "choices": [
-    "<i>|</i> <b><i>a</i></b><i><sub>1</sub>·(</i> <b><i>a</i></b><i><sub>2</sub>×</i> <b><i>a</i></b><i><sub>3</sub>)|</i>.",
-    "<i>|</i> <b><i>a</i></b><i><sub>1</sub>+</i> <b><i>a</i></b><i><sub>2</sub>+</i> <b><i>a</i></b><i><sub>3</sub>|</i>.",
-    "<b><i>a</i></b><i><sub>1</sub>·</i> <b><i>a</i></b><i><sub>2</sub></i>.",
-    "By counting colors only."
+    "<span class=\"fl-inline\">|\\mathbf a_1\\cdot(\\mathbf a_2\\times\\mathbf a_3)|</span>",
+    "<span class=\"fl-inline\">|\\mathbf a_1+\\mathbf a_2+\\mathbf a_3|</span>",
+    "<span class=\"fl-inline\">\\mathbf a_1\\cdot\\mathbf a_2</span>",
+    "<span class=\"fl-inline\">|\\mathbf a_1|\\,|\\mathbf a_2|\\,|\\mathbf a_3|</span>"
    ],
    "section": "4"
   },
@@ -65,10 +65,10 @@ Feynman.add('2-30', 'practice', {
    "page": 5,
    "prompt": "<p>Why is close packing alone insufficient to predict a metal structure?</p>",
    "choices": [
-    "Packing fraction is undefined.",
+    "Packing fraction cannot be defined in a sphere model.",
     "Electronic and residual angular energy differences also matter.",
-    "Metals have no atoms.",
-    "All structures have identical symmetry."
+    "The shortest possible bond length always gives the lowest free energy.",
+    "All close-packed arrangements have identical symmetry."
    ],
    "section": "2"
   },
@@ -77,9 +77,9 @@ Feynman.add('2-30', 'practice', {
    "page": 5,
    "prompt": "<p>How can thermal randomness build an ordered crystal?</p>",
    "choices": [
-    "Atoms know the final blueprint.",
+    "Each arriving atom must sense the final crystal shape.",
     "Every collision sticks permanently.",
-    "Entropy is always zero.",
+    "Crystallization requires the entropy of the material and surroundings to vanish.",
     "Favorable attachments persist longer than unfavorable ones."
    ],
    "section": "3"
@@ -87,7 +87,7 @@ Feynman.add('2-30', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Where does an atom usually bind most strongly on a growing faceted surface?</p>",
+   "prompt": "<p>In a simple crystal-growth model with the same energy gain for each new nearest-neighbor bond, where does an incoming atom bind most strongly?</p>",
    "choices": [
     "At an isolated flat-site position with one bond.",
     "Infinitely far from the surface.",
