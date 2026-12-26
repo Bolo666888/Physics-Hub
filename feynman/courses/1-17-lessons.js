@@ -35,6 +35,12 @@ Feynman.add('1-17', 'lessons', [
     "heading": "Concept check 1",
     "kind": "check",
     "answer": "<p><b>Answer.</b> It is speeding up because the slope is <i>c/u</i>. Less steep means larger <i>|u|</i>. A graph with <i>x</i> vertical and <i>t</i> horizontal would reverse this visual intuition, so axes must always be read first.</p>"
+   },
+   {
+    "heading": "Self-check · Marking the horizontal axis",
+    "kind": "check",
+    "body": "<p>In the diagram of Worked Example 2 the moving origin passes through <span class=\"fl-inline\">(x,ct)=(600,1000)\\ \\mathrm m</span>. Which event on the <span class=\"fl-inline\">x'</span> axis is marked <span class=\"fl-inline\">x'=800\\ \\mathrm m</span>? Why would a perpendicular projection give the wrong point?</p>",
+    "answer": "<p>A point on the <span class=\"fl-inline\">x'</span> axis has <span class=\"fl-inline\">ct'=0</span>. For this frame <span class=\"fl-inline\">ct=0.60x</span> there. Substitute into the spatial transformation.</p><span class=\"fl-display\">x'=1.25(x-0.60ct)=0.80x.</span><p>The required coordinates are <span class=\"fl-inline\">(1000,600)\\ \\mathrm m</span>. The two axes tilt toward the same light ray. Their scale comes from the invariant interval, here <span class=\"fl-inline\">x^2-(ct)^2=(800\\ \\mathrm m)^2</span>. A Euclidean perpendicular would tilt the other way.</p>"
    }
   ]
  },
@@ -65,7 +71,7 @@ Feynman.add('1-17', 'lessons', [
     "heading": "Proper time for timelike intervals"
    },
    {
-    "body": "<p>In a laboratory, a probe travels for <i>4.00 h</i> at <i>0.60c</i> and then <i>3.00 h</i> at <i>0.80c</i>. Neglect the short acceleration.</p><span class=\"fl-display\">\\Delta\\tau_1=4.00(0.80)=3.20\\ \\mathrm h</span><span class=\"fl-display\">\\Delta\\tau_2=3.00(0.60)=1.80\\ \\mathrm h</span><p>The clock records <i>5.00 h</i> while the laboratory records <i>7.00 h</i>. It would be wrong to form one endpoint interval if the worldline bends and then call its square root the probe time; the integral follows the actual path.</p>",
+    "body": "<p>In a laboratory a probe travels along <span class=\"fl-inline\">+x</span> for <span class=\"fl-inline\">4.00\\ \\mathrm h</span> at <span class=\"fl-inline\">0.60c</span> and then for <span class=\"fl-inline\">3.00\\ \\mathrm h</span> at <span class=\"fl-inline\">0.80c</span>. Neglect the brief acceleration. On each straight segment <span class=\"fl-inline\">\\Delta\\tau=\\Delta t\\sqrt{1-v^2/c^2}</span>.</p><span class=\"fl-display\">\\Delta\\tau_1=4.00(0.80)=3.20\\ \\mathrm h</span><span class=\"fl-display\">\\Delta\\tau_2=3.00(0.60)=1.80\\ \\mathrm h</span><p>The probe clock advances <span class=\"fl-inline\">5.00\\ \\mathrm h</span> in <span class=\"fl-inline\">7.00\\ \\mathrm h</span> of laboratory time. To see what an endpoint calculation would measure, first find the total displacement divided by <span class=\"fl-inline\">c</span>.</p><span class=\"fl-display\">\\frac{\\Delta x}{c}=(4\\cdot0.60+3\\cdot0.80)\\ \\mathrm h=4.80\\ \\mathrm h.</span><p>A second clock traveling uniformly between exactly those endpoints would record</p><span class=\"fl-display\">\\tau_{\\rm straight}=\\sqrt{7^2-4.8^2}\\ \\mathrm h\\approx5.095\\ \\mathrm h.</span><p>The extra <span class=\"fl-inline\">5.7</span> minutes belong to the straight path. The original probe must add the proper times along its two actual segments.</p>",
     "heading": "Worked Example 4 - A piecewise worldline",
     "kind": "example"
    },
@@ -87,6 +93,12 @@ Feynman.add('1-17', 'lessons', [
     "heading": "Concept check 2",
     "kind": "check",
     "answer": "<p><b>Answer.</b> No. The required speed <i>V=c<sup>2</sup>Δ t/Δ x</i> would have magnitude greater than <i>c</i> for a timelike pair. A timelike pair instead has a frame in which the events occur at the same place.</p>"
+   },
+   {
+    "heading": "Self-check · Turning back at the speed change",
+    "kind": "check",
+    "body": "<p>Suppose the second leg of Worked Example 4 is at <span class=\"fl-inline\">-0.80c</span>. Where does the probe finish, and how far apart are the readings on departure and return if the probe and station clocks started together?</p>",
+    "answer": "<p>The signed displacements cancel because <span class=\"fl-inline\">4(0.60)=3(0.80)</span>. Reversing a velocity leaves its square unchanged, so the probe still accumulates <span class=\"fl-inline\">3.20+1.80=5.00\\ \\mathrm h</span>. It reunites with the stationary clock, which has advanced <span class=\"fl-inline\">7.00\\ \\mathrm h</span>. Their final difference is <span class=\"fl-inline\">2.00\\ \\mathrm h</span>, and they can compare directly at the same event.</p>"
    }
   ]
  },
@@ -109,7 +121,7 @@ Feynman.add('1-17', 'lessons', [
     "heading": "The distant present is frame-dependent"
    },
    {
-    "body": "<p>A star is <i>4.00 ly</i> away and momentarily at rest in Earth's frame. Light received on Earth at Earth year <i>10.0</i> was emitted at star year <i>6.0</i>, assuming synchronized Earth-frame clocks and negligible motion. Earth assigns the star event at year <i>10.0</i> as simultaneous with reception, but information about that event will not arrive until year <i>14.0</i>.</p><p>An observer moving at <i>0.60c</i> along the Earth-star direction uses a different simultaneity slice. For events separated by <i>Δ x=4.00 ly</i> at equal Earth time,</p><span class=\"fl-display\">\\Delta t'=-\\gamma\\frac{V\\Delta x}{c^2}=-1.25(0.60)(4.00)\\ \\mathrm{yr}=-3.00\\ \\mathrm{yr}</span><p>This is a coordinate comparison, not a change to what the telescope has already received.</p>",
+    "body": "<p>A star remains <span class=\"fl-inline\">4.00</span> light-years from Earth. Use synchronized clocks at rest in their common frame. At Earth year <span class=\"fl-inline\">10.0</span> a telescope sees the star's clock reading <span class=\"fl-inline\">6.0</span>. Light from star year <span class=\"fl-inline\">10.0</span>, simultaneous in this frame with the reception, will reach Earth in year <span class=\"fl-inline\">14.0</span>.</p><p>An observer passes the telescope heading toward the star at <span class=\"fl-inline\">0.60c</span>. For the star and Earth events both labeled year <span class=\"fl-inline\">10.0</span>, subtract the Earth coordinates from the star coordinates. Then <span class=\"fl-inline\">\\Delta t=0</span> but <span class=\"fl-inline\">\\Delta x=4.00\\ \\mathrm{ly}</span>, so</p><span class=\"fl-display\">\\Delta t'=-\\gamma\\frac{V\\Delta x}{c^2}=-1.25(0.60)(4.00)\\ \\mathrm{yr}=-3.00\\ \\mathrm{yr}</span><p>Which <b>other</b> star event does the traveler assign to the instant of reception? Now require <span class=\"fl-inline\">\\Delta t'=0</span> and solve for the Earth-frame time gap.</p><span class=\"fl-display\">\\Delta t=\\frac{V\\Delta x}{c^2}=2.40\\ \\mathrm{yr}.</span><p>The star clock at this event reads <span class=\"fl-inline\">12.4</span>. Both observers at the telescope receive the same image of year <span class=\"fl-inline\">6.0</span> even though they assign different distant events to their present.</p>",
     "heading": "Worked Example 7 - Observation versus assigned present",
     "kind": "example"
    },
@@ -131,6 +143,12 @@ Feynman.add('1-17', 'lessons', [
    {
     "body": "<p>Before solving a signal problem, mark emissions and receptions and draw null lines. A received message must lie on or inside the sender event's future cone. A proposed massive trajectory must stay strictly inside. A simultaneity line may cross the spacelike exterior but should never be mistaken for a light signal.</p><p>In three spatial dimensions, a light ray from a point forms an expanding sphere at each later time; stacking those spheres creates a cone in spacetime. The familiar two-dimensional \"V\" is a slice. Causal classification depends on the full spatial separation</p><span class=\"fl-display\">\\Delta r=\\sqrt{\\Delta x^2+\\Delta y^2+\\Delta z^2}</span><p>not only the plotted component.</p>",
     "heading": "Causal diagrams as error detectors"
+   },
+   {
+    "heading": "Self-check · Passing the telescope on the way back",
+    "kind": "check",
+    "body": "<p>A second traveler passes Earth at the same reception event but heads away from the star at <span class=\"fl-inline\">0.60c</span>. What star-clock reading is simultaneous for this traveler, and when does Earth receive its light?</p>",
+    "answer": "<p>Keep the star on the positive <span class=\"fl-inline\">x</span> side and change the sign of <span class=\"fl-inline\">V</span>. The simultaneous star reading becomes <span class=\"fl-inline\">10.0-0.60(4.00)=7.60\\ \\mathrm{yr}</span>. A four-year light travel time puts its reception on Earth at year <span class=\"fl-inline\">11.6</span>. The traveler passing Earth in year <span class=\"fl-inline\">10.0</span> still sees the image of year <span class=\"fl-inline\">6.0</span>.</p>"
    }
   ]
  },
@@ -174,6 +192,12 @@ Feynman.add('1-17', 'lessons', [
     "heading": "Concept check 4",
     "kind": "check",
     "answer": "<p><b>Answer.</b> No. Transverse momentum may remain, as Worked Example 9 shows. A rest frame requires all three spatial momentum components to vanish.</p>"
+   },
+   {
+    "heading": "Self-check · A second boost to rest",
+    "kind": "check",
+    "body": "<p>After the first boost in Worked Example 9, the particle has <span class=\"fl-inline\">E'=4.00\\ \\mathrm{GeV}</span> and only <span class=\"fl-inline\">p'_y=2.00\\ \\mathrm{GeV}/c</span> remains. What second boost in this frame brings it to rest? What energy does the final observer measure?</p>",
+    "answer": "<p>Set <span class=\"fl-inline\">p''_yc=\\gamma_w(p'_yc-\\beta_w E')=0</span>. A boost along <span class=\"fl-inline\">+y'</span> at <span class=\"fl-inline\">w=0.50c</span> cancels the remaining momentum and leaves <span class=\"fl-inline\">p''_x=0</span>.</p><span class=\"fl-display\">E''=\\frac{4.00-0.50(2.00)}{\\sqrt{1-0.50^2}}\\ \\mathrm{GeV}</span><span class=\"fl-display\">=\\sqrt{12}\\ \\mathrm{GeV}.</span><p>The final energy equals the invariant mass times <span class=\"fl-inline\">c^2</span> computed from the original three components.</p>"
    }
   ]
  },
