@@ -40,16 +40,16 @@ Feynman.add('1-31', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>A student says, \"The frequency drops when light slows in glass, because speed equals frequency times wavelength.\" What is wrong?</p>",
+    "body": "<p>A student says the frequency of light must drop as it slows in glass because <span class=\"fl-inline\">v_p=f\\lambda</span>. Test that claim for vacuum wavelength <span class=\"fl-inline\">600\\,\\mathrm{nm}</span> and glass index <span class=\"fl-inline\">1.50</span> at a stationary boundary.</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> The boundary is driven at the incident frequency, so the transmitted steady wave has the same frequency. The spatial wave number changes, giving <i>λ=λ<sub>0</sub>/n</i>. The equation <i>v<sub>p</sub>=fλ</i> remains valid because wavelength, not frequency, adjusts.</p>"
+    "answer": "<p>The field on either side of a stationary, linear interface oscillates at the driving frequency. With <span class=\"fl-inline\">f=c/\\lambda_0</span> and <span class=\"fl-inline\">v_p=c/n</span>,</p><span class=\"fl-display\">\\lambda=\\frac{v_p}{f}=\\frac{\\lambda_0}{n}=\\frac{600\\,\\mathrm{nm}}{1.50}=400\\,\\mathrm{nm}.</span><p>Both speed and wavelength fall by the same factor. Their ratio stays near <span class=\"fl-inline\">5.00\\times10^{14}\\,\\mathrm{Hz}</span>.</p>"
    },
    {
-    "body": "<p>Why can a thin transparent sheet make a first-order phase change while producing no first-order intensity loss?</p>",
+    "body": "<p>A thin sheet adds a forward-scattered field <span class=\"fl-inline\">i\\epsilon E_0</span> to the incident phasor <span class=\"fl-inline\">E_0</span>, with <span class=\"fl-inline\">\\epsilon</span> real and small. To first order, how do the phase and intensity change?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> Its forward-scattered field is approximately in quadrature with the incident field. The cross term that would change intensity vanishes for a perfect quadrature correction, while the phasor direction changes at first order. Any magnitude increase from the small added vector is second order.</p>"
+    "answer": "<p>Factor out <span class=\"fl-inline\">E_0</span> and take the argument of the remaining complex number. Its phase is <span class=\"fl-inline\">\\arctan\\epsilon\\simeq\\epsilon</span>. For the intensity, the two first-order terms cancel,</p><span class=\"fl-display\">|1+i\\epsilon|^2=(1+i\\epsilon)(1-i\\epsilon)=1+\\epsilon^2.</span><p>There is no first-order intensity change. The positive quadratic term from this truncated field alone cannot establish a power gain. A second-order calculation also needs the field correction of that order.</p>"
    }
   ]
  },
@@ -94,10 +94,10 @@ Feynman.add('1-31', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If the density <i>N</i> is doubled in the dilute, far-from-resonance regime, what happens to <i>n-1</i>?</p>",
+    "body": "<p>A dilute gas has <span class=\"fl-inline\">n=1.00030</span> far from resonance. If its number density doubles without changing the molecular response, what index does the first-order model predict?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> It doubles to leading order because <i>n-1</i> is proportional to <i>N</i>. This does not mean the exact index of every dense medium is linear in density; local-field and interaction corrections eventually matter.</p>"
+    "answer": "<p>At fixed frequency, <span class=\"fl-inline\">n-1</span> is proportional to the number density in this limit. Double the excess above vacuum,</p><span class=\"fl-display\">n'=1+2(1.00030-1)=1.00060.</span><p>Doubling the whole index would double the vacuum contribution as well. Local-field and interaction effects can change the relation at high density.</p>"
    }
   ]
  },
@@ -143,10 +143,10 @@ Feynman.add('1-31', 'lessons', [
     "answer": "<p><b>Resolution.</b> No. Resonances outside the visible band still contribute frequency-dependent real response in the visible window. A nearby ultraviolet resonance commonly makes visible <i>n</i> rise toward blue even if visible absorption is weak.</p>"
    },
    {
-    "body": "<p>If a calculation gives <i>n=0.97</i>, has relativity been disproved?</p>",
+    "body": "<p>A calculation gives a real index <span class=\"fl-inline\">n=0.97</span> at one frequency. What phase speed does that imply, and has relativity been disproved?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> No. The monochromatic phase velocity is <i>c/n&gt;c</i>, but a phase crest is not a causal signal. One must examine the dispersive response of a bandwidth-limited pulse and the propagation of a new front. Causal electromagnetic response preserves the relativistic signal limit.</p>"
+    "answer": "<p>The phase speed is <span class=\"fl-inline\">v_p=c/n\\approx1.031c</span>. This is the speed of a crest in a monochromatic wave. A crest in an established pattern does not mark the arrival of new information.</p><p>Even the group speed in a transparent dispersive window requires the variation of the index with frequency,</p><span class=\"fl-display\">v_g=\\frac{c}{n+\\omega\\,dn/d\\omega}.</span><p>A single index value cannot give this derivative. The speed of a new signal front depends on the causal response over the spectrum and remains subject to the relativistic limit.</p>"
    }
   ]
  },
