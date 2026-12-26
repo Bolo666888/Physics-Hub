@@ -104,9 +104,9 @@ Feynman.add('3-05', 'answers', {
   "page": 7,
   "why": "<p>For the lesson's right-angle rotation the <span class=\"fl-inline\">+S</span> column is <span class=\"fl-inline\">(1/2,-1/\\sqrt2,1/2)</span> and the <span class=\"fl-inline\">0S</span> column is <span class=\"fl-inline\">(1/\\sqrt2,0,-1/\\sqrt2)</span>. Multiply matching entries and add,</p><span class=\"fl-display\">\\mathcal A_{0S}=\\frac1{2\\sqrt2}+0-\\frac1{2\\sqrt2}=0.</span><p>The balanced intermediate apparatus restores the input, so this orthogonal output is dark.</p>",
   "other": {
-   "A": "<p>The two outer contributions have opposite signs. Adding their magnitudes loses the relative phase.</p>",
-   "B": "<p>Each outer history has squared magnitude <span class=\"fl-inline\">1/8</span>. Their probability sum describes recorded paths, while this apparatus recombines them coherently.</p>",
-   "D": "<p>Identity restores the input, so an orthogonal final state has zero amplitude.</p>"
+   "A": "<p>Summing the magnitudes of the two outer contributions misses their opposite signs. Each has magnitude <span class=\"fl-inline\">1/(2\\sqrt2)</span>.</p>",
+   "B": "<p>The two outer contributions have individual squared magnitudes <span class=\"fl-inline\">1/8</span>. Adding those gives the probability for distinguishable paths, while this experiment recombines them coherently.</p>",
+   "D": "<p>The balanced device returns the atom to <span class=\"fl-inline\">+S</span>. A unit return amplitude belongs to that channel, which is orthogonal to <span class=\"fl-inline\">0S</span>.</p>"
   }
  },
  "MCQ-12": {
@@ -114,9 +114,9 @@ Feynman.add('3-05', 'answers', {
   "page": 7,
   "why": "<p>Orthonormality and completeness give <span class=\"fl-inline\">\\sum_i|i\\rangle\\langle i|=I</span>. Insert that operator between the final bra and prepared ket,</p><span class=\"fl-display\">\\langle\\chi|\\phi\\rangle=\\sum_i\\langle\\chi|i\\rangle\\langle i|\\phi\\rangle.</span><p>The product is the amplitude for one route. The coherent sum accounts for every intermediate channel exactly once.</p>",
   "other": {
-   "A": "<p>That expression is an incoherent probability sum.</p>",
-   "C": "<p>One arbitrary state is not a complete resolution.</p>",
-   "D": "<p>The final-state bra has the opposite overlap orientation.</p>"
+   "A": "<p>This is real and nonnegative for every input. An amplitude can be complex and requires the relative phases of the different terms.</p>",
+   "C": "<p>An intermediate route requires passing both transitions. The route vanishes when either transition vanishes, a property a sum of the two factors lacks.</p>",
+   "D": "<p>The test state enters as a bra. Conjugate <span class=\"fl-inline\">\\langle i|\\chi\\rangle</span> to obtain the factor <span class=\"fl-inline\">\\langle\\chi|i\\rangle</span>.</p>"
   }
  },
  "MCQ-13": {
@@ -124,9 +124,9 @@ Feynman.add('3-05', 'answers', {
   "page": 8,
   "why": "<p>The Kronecker delta distinguishes equal indices from unequal ones,</p><span class=\"fl-display\">\\langle j|i\\rangle=\\begin{cases}1&amp;j=i,\\\\0&amp;j\\ne i.\\end{cases}</span><p>Squaring the modulus gives the same two numbers. The selected channel is certain in an immediate retest and all other channels are excluded.</p>",
   "other": {
-   "B": "<p>Equal overlaps would not define an orthonormal basis.</p>",
-   "C": "<p>The overlap is an amplitude, but its stated values already fix probabilities.</p>",
-   "D": "<p>Every distinct pair is orthogonal.</p>"
+   "B": "<p>Three channels determine the number of entries. Repeating the same filter on a selected eigenstate gives a definite outcome, not an equal spread.</p>",
+   "C": "<p>A normalized state has overlap one with itself. A zero diagonal entry would imply that state has zero norm.</p>",
+   "D": "<p>The labels <span class=\"fl-inline\">+</span> and <span class=\"fl-inline\">-</span> are distinct just as <span class=\"fl-inline\">+</span> and <span class=\"fl-inline\">0</span> are. Both different-label overlaps vanish.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('3-05', 'answers', {
   "page": 8,
   "why": "<p>Project the normalized input onto <span class=\"fl-inline\">\\langle0S|</span>. The positive and negative components vanish by orthogonality, leaving <span class=\"fl-inline\">\\langle0S|\\psi\\rangle=c_0</span>. The Born rule gives</p><span class=\"fl-display\">P(0S)=c_0^*c_0=|c_0|^2.</span><p>For example, <span class=\"fl-inline\">c_0=i/2</span> gives <span class=\"fl-inline\">1/4</span> even though the amplitude itself is imaginary.</p>",
   "other": {
-   "A": "<p>Probabilities must be real and nonnegative.</p>",
-   "B": "<p>That is one minus the requested probability.</p>",
-   "D": "<p>Resolved output channels are different events.</p>"
+   "A": "<p>A component can be negative or complex, while a probability must be a real number between zero and one.</p>",
+   "B": "<p>These are the two other outcomes. For a normalized input their sum is the probability of missing <span class=\"fl-inline\">0S</span>.</p>",
+   "D": "<p>The three entries correspond to different output labels. The central-channel projector selects <span class=\"fl-inline\">c_0</span> alone.</p>"
   }
  },
  "MCQ-15": {
@@ -154,9 +154,9 @@ Feynman.add('3-05', 'answers', {
   "page": 9,
   "why": "<p>Feed <span class=\"fl-inline\">|i\\rangle</span> into the apparatus. Its output in the chosen basis is</p><span class=\"fl-display\">A|i\\rangle=\\sum_j|j\\rangle A_{ji}.</span><p>The <span class=\"fl-inline\">i</span>th column contains three complex output amplitudes. Repeating for all three input states gives the nine entries needed to propagate any coherent superposition by linearity.</p>",
   "other": {
-   "A": "<p>The matrix concerns one system's alternatives.</p>",
-   "B": "<p>A general apparatus matrix need not be diagonal or Hermitian.</p>",
-   "C": "<p>Geometry alone does not determine all transition amplitudes.</p>"
+   "A": "<p>Squaring entry magnitudes gives conditional channel weights. The complex entries also retain the phases needed for a subsequent apparatus.</p>",
+   "B": "<p>Most bases do not diagonalize <span class=\"fl-inline\">A</span>. Off-diagonal entries can transfer amplitude between different basis labels.</p>",
+   "C": "<p>An orthonormal basis has the identity overlap matrix. The insertion of <span class=\"fl-inline\">A</span> allows the outgoing state to differ from its input.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('3-05', 'answers', {
   "page": 9,
   "why": "<p>For input column <span class=\"fl-inline\">c</span>, the first output is <span class=\"fl-inline\">Ac</span>. Feeding it to the second apparatus gives <span class=\"fl-inline\">B(Ac)=(BA)c</span>. In components,</p><span class=\"fl-display\">(BA)_{ji}=\\sum_k B_{jk}A_{ki}.</span><p>Here the intermediate index <span class=\"fl-inline\">k</span> labels the output of <span class=\"fl-inline\">A</span> and the input of <span class=\"fl-inline\">B</span>. Its contributions add coherently.</p>",
   "other": {
-   "A": "<p>Matrix action is read from right to left.</p>",
-   "C": "<p>Successive transformations multiply.</p>",
-   "D": "<p>Early absolute squaring destroys phase information.</p>"
+   "A": "<p>Applying <span class=\"fl-inline\">AB</span> to a column gives <span class=\"fl-inline\">A(Bc)</span>, with <span class=\"fl-inline\">B</span> acting first. Exchanging the devices can change the result.</p>",
+   "C": "<p>Acting with <span class=\"fl-inline\">A+B</span> gives <span class=\"fl-inline\">Ac+Bc</span>. This combines two outputs from the same input instead of sending <span class=\"fl-inline\">Ac</span> through the next device.</p>",
+   "D": "<p>The second apparatus is specified by <span class=\"fl-inline\">B</span>. For a unitary device the adjoint would undo its action, which is a different sequence in general.</p>"
   }
  },
  "MCQ-18": {
@@ -174,9 +174,9 @@ Feynman.add('3-05', 'answers', {
   "page": 10,
   "why": "<p>Expand the physical ket as <span class=\"fl-inline\">|\\psi\\rangle=\\sum_i |iS\\rangle c_i</span>. Taking its overlap with the new basis state gives</p><span class=\"fl-display\">c'_j=\\langle jT|\\psi\\rangle</span><span class=\"fl-display\">=\\sum_i\\langle jT|iS\\rangle c_i=\\sum_i U_{ji}c_i.</span><p>The chosen definition puts the new output label on the row. The physical state is unchanged by expressing it in different coordinates.</p>",
   "other": {
-   "A": "<p>A coherent component transformation uses amplitudes.</p>",
-   "B": "<p>Coordinates generally change with basis.</p>",
-   "D": "<p>Transposition changes the declared overlap mapping.</p>"
+   "A": "<p>Squaring the overlaps discards relative phase. A component transformation must preserve the phase information that allows cancellation.</p>",
+   "B": "<p>A ket can stay fixed while its projections on new basis vectors change. A single nonzero input component may spread across several output labels.</p>",
+   "D": "<p>This interchanges row and column. In the given definition the <span class=\"fl-inline\">T</span> test is the row and the <span class=\"fl-inline\">S</span> input is the column.</p>"
   }
  },
  "MCQ-19": {
@@ -184,9 +184,9 @@ Feynman.add('3-05', 'answers', {
   "page": 10,
   "why": "<p>The lesson's first row is <span class=\"fl-inline\">(\\cos^2(\\alpha/2),\\sin\\alpha/\\sqrt2,\\sin^2(\\alpha/2))</span>. At <span class=\"fl-inline\">\\alpha=\\pi/2</span> it reduces to</p><span class=\"fl-display\">\\left(\\frac12,\\frac1{\\sqrt2},\\frac12\\right).</span><p>The middle sign is positive. Interchanging the input and output roles would read the first column, which has the opposite middle sign.</p>",
   "other": {
-   "A": "<p>The negative sign belongs to a different row entry.</p>",
-   "C": "<p>Those entries do not match the spin-one rotation table.</p>",
-   "D": "<p>A matrix transformation uses amplitudes.</p>"
+   "A": "<p>These are the entries down the <span class=\"fl-inline\">+S</span> column. The <span class=\"fl-inline\">+T</span> row uses <span class=\"fl-inline\">d_{+0}=+\\sin\\alpha/\\sqrt2</span>.</p>",
+   "C": "<p>A vanishing middle entry would forbid the transition from <span class=\"fl-inline\">0S</span> to <span class=\"fl-inline\">+T</span>. At this angle its probability is <span class=\"fl-inline\">1/2</span>.</p>",
+   "D": "<p>These are the squared magnitudes. Squaring them again gives a row norm squared of <span class=\"fl-inline\">3/8</span>, in conflict with unitarity.</p>"
   }
  },
  "MCQ-20": {

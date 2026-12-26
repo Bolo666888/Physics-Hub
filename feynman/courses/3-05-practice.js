@@ -123,48 +123,48 @@ Feynman.add('3-05', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>At <i>α=π/2</i>, what is the coherent amplitude from <i>+S</i> through all <i>T</i> channels to final <i>0S</i> in the ideal balanced apparatus?</p>",
+   "prompt": "<p>At <span class=\"fl-inline\">\\alpha=\\pi/2</span>, what coherent amplitude reaches <span class=\"fl-inline\">0S</span> from <span class=\"fl-inline\">+S</span> through all three <span class=\"fl-inline\">T</span> paths in an ideal balanced apparatus?</p>",
    "choices": [
-    "<span class=\"fl-inline\">1/\\sqrt2</span>, adding the two outer path magnitudes.",
-    "<span class=\"fl-inline\">1/4</span>, adding the two outer path probabilities.",
-    "Zero.",
-    "One, because every wide-open apparatus sends every final channel all incident atoms."
+    "<span class=\"fl-inline\">1/\\sqrt2</span>",
+    "<span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Which identity inserts a complete orthonormal intermediate basis <span class=\"fl-inline\">\\{|i\\rangle\\}</span> into a transition amplitude?</p>",
+   "prompt": "<p>For arbitrary complex states and a complete orthonormal basis <span class=\"fl-inline\">\\{|i\\rangle\\}</span>, which expression equals the amplitude <span class=\"fl-inline\">\\langle\\chi|\\phi\\rangle</span>?</p>",
    "choices": [
-    "⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub>|</i>⟨<i>χ|i</i>⟩<i>|<sup>2</sup>|</i>⟨ <i>i|φ</i>⟩<i>|<sup>2</sup></i>.",
-    "⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub></i>⟨<i>χ|i</i>⟩⟨ <i>i|φ</i>⟩.",
-    "⟨<i>χ|φ</i>⟩<i>=</i>⟨<i>χ|i</i>⟩<i>+</i>⟨ <i>i|φ</i>⟩ for one arbitrary <i>i</i>.",
-    "⟨<i>χ|φ</i>⟩<i>=Σ<sub>i</sub></i>⟨ <i>i|χ</i>⟩⟨ <i>i|φ</i>⟩ without conjugating the first factor."
+    "<span class=\"fl-inline\">\\sum_i|\\langle\\chi|i\\rangle|^2|\\langle i|\\phi\\rangle|^2</span>",
+    "<span class=\"fl-inline\">\\sum_i\\langle\\chi|i\\rangle\\langle i|\\phi\\rangle</span>",
+    "<span class=\"fl-inline\">\\sum_i(\\langle\\chi|i\\rangle+\\langle i|\\phi\\rangle)</span>",
+    "<span class=\"fl-inline\">\\sum_i\\langle i|\\chi\\rangle\\langle i|\\phi\\rangle</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>For base states <i>|i</i>⟩ and <i>|j</i>⟩ of one ideal filter, what does ⟨ <i>j|i</i>⟩<i>=δ<sub>ji</sub></i> mean?</p>",
+   "prompt": "<p>For two labels of one ideal filter, what does <span class=\"fl-inline\">\\langle j|i\\rangle=\\delta_{ji}</span> imply?</p>",
    "choices": [
     "The amplitude is one for the same state and zero for distinct base states.",
     "Every pair has equal magnitude <i>1/√(3)</i> because the basis has three members.",
-    "The amplitude is a classical conditional probability that must be squared again.",
-    "Only neighboring channel labels are orthogonal; the two outer channels overlap."
+    "The overlap vanishes even when the labels coincide.",
+    "Only neighboring channels are orthogonal. The two outer channels overlap."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>A spin-one pure state has <i>S</i>-basis components <i>c<sub>+</sub>,c<sub>0</sub>,c<sub>-</sub></i>. What is the probability of the <i>0S</i> outcome?</p>",
+   "prompt": "<p>A normalized spin-one state has components <span class=\"fl-inline\">c_+,c_0,c_-</span> in the <span class=\"fl-inline\">S</span> basis. What is the probability of the <span class=\"fl-inline\">0S</span> outcome?</p>",
    "choices": [
-    "<i>c<sub>0</sub></i>, even when that amplitude is complex.",
-    "<i>|c<sub>+</sub>|<sup>2</sup>+|c<sub>-</sub>|<sup>2</sup></i>, the probability of the other channels.",
-    "<i>|c<sub>0</sub>|<sup>2</sup></i>.",
-    "<i>|c<sub>+</sub>+c<sub>0</sub>+c<sub>-</sub>|<sup>2</sup></i>, adding distinct final outcomes coherently."
+    "<span class=\"fl-inline\">c_0</span>",
+    "<span class=\"fl-inline\">|c_+|^2+|c_-|^2</span>",
+    "<span class=\"fl-inline\">|c_0|^2</span>",
+    "<span class=\"fl-inline\">|c_++c_0+c_-|^2</span>"
    ],
    "section": "4"
   },
@@ -183,36 +183,36 @@ Feynman.add('3-05', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>In one chosen basis, what do the nine numbers <i>A<sub>ji</sub>=</i>⟨ <i>j|A|i</i>⟩ describe?</p>",
+   "prompt": "<p>For a spin-one apparatus represented by <span class=\"fl-inline\">A</span>, what do the nine entries <span class=\"fl-inline\">A_{ji}=\\langle j|A|i\\rangle</span> specify in a chosen basis?</p>",
    "choices": [
-    "The nine classical probabilities of three independent atoms moving through the apparatus together.",
-    "Only the eigenvalues of one Hermitian observable, repeated three times in each row.",
-    "The spatial coordinates of three magnets, with no information about state transformation.",
-    "The amplitudes for apparatus <i>A</i> to map every base-state input <i>i</i> to every output <i>j</i>."
+    "The probabilities for the three outcomes at each input",
+    "The three eigenvalues written in each of three rows",
+    "The overlaps of the input basis states with one another",
+    "The complex transition amplitudes from each basis input <span class=\"fl-inline\">i</span> to each output <span class=\"fl-inline\">j</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>Apparatus <i>A</i> acts first and apparatus <i>B</i> acts second. Which matrix represents the series?</p>",
+   "prompt": "<p>With state components written as columns, apparatus <span class=\"fl-inline\">A</span> acts first and <span class=\"fl-inline\">B</span> acts second. Which matrix represents this sequence for general <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span>?</p>",
    "choices": [
-    "<i>AB</i>, placing the first physical device on the left.",
-    "<i>BA</i>.",
-    "<i>A+B</i>, treating successive devices as alternative routes.",
-    "<i>|B|<sup>2</sup>|A|<sup>2</sup></i>, converting each device to probabilities first."
+    "<span class=\"fl-inline\">AB</span>",
+    "<span class=\"fl-inline\">BA</span>",
+    "<span class=\"fl-inline\">A+B</span>",
+    "<span class=\"fl-inline\">B^\\dagger A</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>If <i>U<sub>ji</sub>=</i>⟨ <i>jT|iS</i>⟩, how are the <i>T</i>-basis components <i>c'<sub>j</sub></i> related to the <i>S</i>-basis components <i>c<sub>i</sub></i>?</p>",
+   "prompt": "<p>Given <span class=\"fl-inline\">U_{ji}=\\langle jT|iS\\rangle</span>, which relation transforms the components <span class=\"fl-inline\">c_i</span> in the <span class=\"fl-inline\">S</span> basis to the components <span class=\"fl-inline\">c'_j</span> of the same ket in the <span class=\"fl-inline\">T</span> basis?</p>",
    "choices": [
-    "<i>c'<sub>j</sub>=Σ<sub>i</sub>|U<sub>ji</sub>|<sup>2</sup>c<sub>i</sub></i>, replacing amplitudes by probabilities.",
-    "<i>c'<sub>j</sub>=c<sub>j</sub></i> for every pair of analyzer orientations.",
-    "<i>c'<sub>j</sub>=Σ<sub>i</sub>U<sub>ji</sub>c<sub>i</sub></i>.",
-    "<i>c'<sub>j</sub>=Σ<sub>i</sub>U<sub>ij</sub>c<sub>i</sub></i> without checking the row-column convention."
+    "<span class=\"fl-inline\">c'_j=\\sum_i|U_{ji}|^2c_i</span>",
+    "<span class=\"fl-inline\">c'_j=c_j</span>",
+    "<span class=\"fl-inline\">c'_j=\\sum_i U_{ji}c_i</span>",
+    "<span class=\"fl-inline\">c'_j=\\sum_i U_{ij}c_i</span>"
    ],
    "section": "7"
   },
@@ -221,10 +221,10 @@ Feynman.add('3-05', 'practice', {
    "page": 7,
    "prompt": "<p>In the chapter's real <span class=\"fl-inline\">y</span>-rotation convention at <span class=\"fl-inline\">\\alpha=\\pi/2</span>, which row gives the <span class=\"fl-inline\">+T</span> amplitudes for inputs <span class=\"fl-inline\">+S,0S,-S</span> in that order?</p>",
    "choices": [
-    "<i>(1/2, -1/√(2), 1/2)</i>, using the sign of the <i>0T</i> row.",
-    "<i>(1/2, 1/√(2), 1/2)</i>.",
-    "<i>(1/√(2), 0, -1/√(2))</i>, which has the wrong endpoint magnitudes.",
-    "<i>(1/4, 1/2, 1/4)</i>, substituting probabilities for amplitudes."
+    "<span class=\"fl-inline\">(1/2,-1/\\sqrt2,1/2)</span>",
+    "<span class=\"fl-inline\">(1/2,1/\\sqrt2,1/2)</span>",
+    "<span class=\"fl-inline\">(1/\\sqrt2,0,-1/\\sqrt2)</span>",
+    "<span class=\"fl-inline\">(1/4,1/2,1/4)</span>"
    ],
    "section": "7"
   },
