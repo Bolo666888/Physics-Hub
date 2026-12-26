@@ -111,7 +111,7 @@ Feynman.add('1-01', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>When a bicycle pump is operated rapidly, its barrel warms. The primary explanation is not merely rubbing. Mechanical work compresses the air; frequent collisions with an inward-moving piston increase molecular kinetic energy. Some of that energy then flows as heat into the pump wall and your hand.</p><p>If the pump is allowed to sit, its temperature returns toward the surroundings. The air can remain compressed while losing the extra thermal energy, showing that pressure, temperature, and density are related but not identical.</p>",
+    "body": "<p>Why does a bicycle pump warm during a rapid stroke? As a simple model, trap the air before the outlet valve opens. The moving piston does work on the gas. Collisions with the inward-moving piston increase molecular kinetic energy.</p><p><b>Solution.</b> Suppose the average force exerted on the trapped gas is <span class=\"fl-inline\">40\\,\\mathrm N</span> over a stroke of <span class=\"fl-inline\">0.10\\,\\mathrm m</span>. If little heat escapes during the stroke, the gas gains about</p><span class=\"fl-display\">W_{\\rm on}=(40\\,\\mathrm N)(0.10\\,\\mathrm m)=4.0\\,\\mathrm J.</span><p>The warmer gas then transfers energy to the barrel and your hand. Rubbing can also warm the barrel, but compression alone supplies energy. Hold the piston in place and allow the trapped gas to cool. The air remains dense while its temperature and pressure fall.</p>",
     "heading": "Worked example 5: A bicycle pump",
     "kind": "example"
    },
@@ -227,7 +227,7 @@ Feynman.add('1-01', 'lessons', [
     "heading": "Temperature and solubility"
    },
    {
-    "body": "<p>Imagine a saturated salt solution in contact with a crystal. Mark a small set of ions in the crystal with an imaginary label. Hours later, some labeled ions would be found in solution even though the crystal's visible size had not changed. Unlabeled ions from solution would have taken their places. No macroscopic change does not imply no molecular exchange.</p>",
+    "body": "<p>A crystal in a saturated salt solution shows no visible growth. Imagine labeling a few ions in the solid without changing their behavior. Could some labels appear in the liquid?</p><p><b>Solution.</b> Count exchanges of one ion species. Suppose <span class=\"fl-inline\">1000</span> ions leave the crystal and <span class=\"fl-inline\">1000</span> enter it during an interval. If <span class=\"fl-inline\">12</span> departures and <span class=\"fl-inline\">3</span> arrivals carry labels, the two changes in the crystal are</p><span class=\"fl-display\">\\Delta N=1000-1000=0,\\qquad \\Delta N_{\\rm label}=3-12=-9.</span><p>The solution gains nine labeled ions even though the crystal keeps the same total number of that species. At equilibrium the average rates balance. Exact equality of counts in each short interval is unnecessary.</p>",
     "heading": "Worked example 8: Equilibrium after adding labeled ions",
     "kind": "example"
    },
@@ -300,7 +300,7 @@ Feynman.add('1-01', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If an odor molecule moves at hundreds of metres per second, why can a scent take seconds to cross a room? The molecule collides with air molecules extremely frequently. Its path is a jagged random walk, not a straight line from source to nose. Net displacement grows much more slowly than total distance traveled. Room currents may dominate long-distance transport even though molecular collisions remain responsible for diffusion and mixing at smaller scales.</p>",
+    "body": "<p>If a molecule travels at hundreds of metres per second, why can a scent take seconds or longer to cross a room?</p><p><b>Solution.</b> Model collisions by independent steps of fixed length <span class=\"fl-inline\">\\ell</span> in random directions. The molecule travels <span class=\"fl-inline\">N\\ell</span> in <span class=\"fl-inline\">N</span> steps. On squaring its displacement, cross terms between different steps average to zero because no direction is preferred.</p><span class=\"fl-display\">\\langle r^2\\rangle=N\\ell^2,\\qquad r_{\\rm rms}=\\sqrt N\\,\\ell.</span><p>After <span class=\"fl-inline\">10{,}000</span> steps the path length is <span class=\"fl-inline\">10{,}000\\ell</span> but the typical displacement is only <span class=\"fl-inline\">100\\ell</span>. Doubling this displacement takes four times as many steps. A current of air can carry a scent across a room much faster than this random motion alone.</p>",
     "heading": "Worked example 11: Diffusion is not a straight flight",
     "kind": "example"
    },
