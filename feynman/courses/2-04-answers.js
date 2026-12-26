@@ -2,42 +2,82 @@ Feynman.add('2-04', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>A single-valued potential gives <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>. Taking its curl gives zero wherever the potential is smooth. Conversely, in a simply connected region this curl condition makes the integral around every closed loop vanish. A nonzero divergence is allowed where charge is present.</p>"
+  "why": "<p>A single-valued potential gives <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>. Taking its curl gives zero wherever the potential is smooth. Conversely, in a simply connected region this curl condition makes the integral around every closed loop vanish. A nonzero divergence is allowed where charge is present.</p>",
+  "other": {
+   "A": "<p>A smooth region containing a nonzero charge density can have a well-defined potential with <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0\\ne0</span>.</p>",
+   "B": "<p>A potential that varies linearly in <span class=\"fl-inline\">x</span> produces a nonzero uniform field and still has one value at each point.</p>",
+   "D": "<p>Supports can keep source charges at rest. The mathematical test concerns the field along closed paths, independent of how the charges are held.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Divergence measures sources. A source-free field can circulate. For this field, the two derivatives entering the divergence vanish. The curl in the <span class=\"fl-inline\">z</span> direction is <span class=\"fl-inline\">\\partial_xE_y-\\partial_yE_x=2a</span>. A rectangular loop in the plane therefore has nonzero circulation, excluding a static scalar potential.</p>"
+  "why": "<p>Divergence measures sources. A source-free field can circulate. For this field, the two derivatives entering the divergence vanish. The curl in the <span class=\"fl-inline\">z</span> direction is <span class=\"fl-inline\">\\partial_xE_y-\\partial_yE_x=2a</span>. A rectangular loop in the plane therefore has nonzero circulation, excluding a static scalar potential.</p>",
+  "other": {
+   "B": "<p>The diagonal derivatives vanish, but <span class=\"fl-inline\">\\partial_xE_y=a</span> and <span class=\"fl-inline\">\\partial_yE_x=-a</span> enter the curl with opposite signs.</p>",
+   "C": "<p>This uses cross derivatives for the divergence. Its terms are <span class=\"fl-inline\">\\partial_x E_x</span> and <span class=\"fl-inline\">\\partial_y E_y</span>, both zero here.</p>",
+   "D": "<p>At positive <span class=\"fl-inline\">x</span> on the <span class=\"fl-inline\">x</span> axis the field points toward <span class=\"fl-inline\">+y</span>, consistent with positive circulation about <span class=\"fl-inline\">z</span>. There is no radial contraction.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The field is defined by the sources. For a sufficiently small probe the sources stay fixed, so changing the sign of the probe changes the force <span class=\"fl-inline\">\\mathbf F=q\\mathbf E</span> without changing the field. A negative charge is pushed toward increasing potential.</p>"
+  "why": "<p>The field is defined by the sources. For a sufficiently small probe the sources stay fixed, so changing the sign of the probe changes the force <span class=\"fl-inline\">\\mathbf F=q\\mathbf E</span> without changing the field. A negative charge is pushed toward increasing potential.</p>",
+  "other": {
+   "A": "<p>For fixed sources the electric field keeps its direction. The test charge determines the direction of the resulting force relative to that field.</p>",
+   "B": "<p>Dividing the force by the known negative probe charge recovers the same source field as a positive probe would give.</p>",
+   "C": "<p>Since <span class=\"fl-inline\">U=q\\phi</span>, a negative charge lowers its potential energy by moving toward higher electric potential.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Divide the original force by the positive charge to recover the field.</p><span class=\"fl-display\">E_x=\\frac{6.0\\times10^{-6}\\,\\mathrm N}{2.0\\times10^{-9}\\,\\mathrm C}</span><span class=\"fl-display\">=3.0\\times10^3\\,\\mathrm{N/C}.</span><p>The replacement probe feels <span class=\"fl-inline\">F_x=(-1.0\\times10^{-9})E_x=-3.0\\,\\mu\\mathrm N</span>. Reversing the field as well as the probe charge would predict the wrong force direction.</p>"
+  "why": "<p>Divide the original force by the positive charge to recover the field.</p><span class=\"fl-display\">E_x=\\frac{6.0\\times10^{-6}\\,\\mathrm N}{2.0\\times10^{-9}\\,\\mathrm C}</span><span class=\"fl-display\">=3.0\\times10^3\\,\\mathrm{N/C}.</span><p>The replacement probe feels <span class=\"fl-inline\">F_x=(-1.0\\times10^{-9})E_x=-3.0\\,\\mu\\mathrm N</span>. Reversing the field as well as the probe charge would predict the wrong force direction.</p>",
+  "other": {
+   "A": "<p>The original positive probe feels a force to the right, fixing the source field to the right. A negative probe feels the opposite force.</p>",
+   "C": "<p>The charge magnitude is halved. In the unchanged field the force magnitude must also halve to <span class=\"fl-inline\">3.0\\,\\mu\\mathrm N</span>.</p>",
+   "D": "<p>This reverses the known field and retains the old force magnitude despite halving the charge magnitude.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Define <span class=\"fl-inline\">\\mathbf R=\\mathbf r-\\mathbf r'</span> from source to observation point. The unit vector <span class=\"fl-inline\">\\hat{\\mathbf R}=\\mathbf R/R</span> supplies direction. Multiplication by <span class=\"fl-inline\">1/R^2</span> gives <span class=\"fl-inline\">\\mathbf R/R^3</span> with inverse-square magnitude. The charge sign enters separately through <span class=\"fl-inline\">kq</span>.</p>"
+  "why": "<p>Define <span class=\"fl-inline\">\\mathbf R=\\mathbf r-\\mathbf r'</span> from source to observation point. The unit vector <span class=\"fl-inline\">\\hat{\\mathbf R}=\\mathbf R/R</span> supplies direction. Multiplication by <span class=\"fl-inline\">1/R^2</span> gives <span class=\"fl-inline\">\\mathbf R/R^3</span> with inverse-square magnitude. The charge sign enters separately through <span class=\"fl-inline\">kq</span>.</p>",
+  "other": {
+   "A": "<p>The numerator points from observation to source. Its length cancels one power of distance, so the magnitude also decays too slowly.</p>",
+   "C": "<p>A sum of positions depends on the choice of origin. Translating the entire source and observation point leaves their separation unchanged.</p>",
+   "D": "<p>This is just the unit vector along the displacement. It lacks the inverse-square dependence of the magnitude.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The observation point lies to the right of a positive source, so the field is positive along <span class=\"fl-inline\">x</span>. The separation is <span class=\"fl-inline\">3a</span> and the field falls as its inverse square. Using the reversed displacement over the squared distance would give both the wrong direction and the wrong units.</p>"
+  "why": "<p>The observation point lies to the right of a positive source, so the field is positive along <span class=\"fl-inline\">x</span>. The separation is <span class=\"fl-inline\">3a</span> and the field falls as its inverse square. Using the reversed displacement over the squared distance would give both the wrong direction and the wrong units.</p>",
+  "other": {
+   "B": "<p>With positive <span class=\"fl-inline\">q</span> and <span class=\"fl-inline\">4a&gt;a</span>, the field points to the right. The magnitude is correct but the sign is reversed.</p>",
+   "C": "<p>This uses the observation coordinate as the distance. The source is at <span class=\"fl-inline\">a</span>, leaving a separation of <span class=\"fl-inline\">3a</span>.</p>",
+   "D": "<p>The field points toward increasing <span class=\"fl-inline\">x</span>, and the entire separation <span class=\"fl-inline\">3a</span> must be squared in the denominator.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Evaluate every source field at the same observation point. Add the signed <span class=\"fl-inline\">x</span>, <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> components separately, then take the magnitude if needed. For example, two opposite contributions of equal magnitude give zero even though their individual magnitudes are positive.</p>"
+  "why": "<p>Evaluate every source field at the same observation point. Add the signed <span class=\"fl-inline\">x</span>, <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> components separately, then take the magnitude if needed. For example, two opposite contributions of equal magnitude give zero even though their individual magnitudes are positive.</p>",
+  "other": {
+   "A": "<p>Equal fields pointing in opposite directions should cancel. Summing positive magnitudes would turn cancellation into reinforcement.</p>",
+   "B": "<p>Dividing by the number of sources would give a mean contribution. Each source supplies its full field in the superposition.</p>",
+   "D": "<p>Pair forces describe interactions of the source particles with one another. The required quantity is force per test charge at the specified observation point.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The eastward components leave <span class=\"fl-inline\">8-5=3\\,\\mathrm{N/C}</span>. The northward component is <span class=\"fl-inline\">4\\,\\mathrm{N/C}</span>. These components are perpendicular, giving magnitude <span class=\"fl-inline\">\\sqrt{3^2+4^2}=5\\,\\mathrm{N/C}</span>. Summing positive magnitudes would miss both cancellation and direction.</p>"
+  "why": "<p>The eastward components leave <span class=\"fl-inline\">8-5=3\\,\\mathrm{N/C}</span>. The northward component is <span class=\"fl-inline\">4\\,\\mathrm{N/C}</span>. These components are perpendicular, giving magnitude <span class=\"fl-inline\">\\sqrt{3^2+4^2}=5\\,\\mathrm{N/C}</span>. Summing positive magnitudes would miss both cancellation and direction.</p>",
+  "other": {
+   "A": "<p>This adds all three magnitudes, including the westward component that opposes the eastward one.</p>",
+   "B": "<p>This adds the remaining eastward and northward components as if they pointed along the same line.</p>",
+   "C": "<p>The eastward component is indeed <span class=\"fl-inline\">3\\,\\mathrm{N/C}</span>, but the northward component also contributes to the magnitude.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "A",
