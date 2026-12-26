@@ -151,12 +151,12 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For <i>(X,Y,Z)=(0.30,0.50,0.20)</i>, the sum is <i>1.00</i>, so <i>(x,y)=(0.30,0.50)</i>. Doubling the light yields <span class=\"fl-inline\">(0.60,1.00,0.40)</span>; the sum is <i>2.00</i> and the chromaticity remains <span class=\"fl-inline\">(0.30,0.50)</span>. The colorimetric level changed, but the normalized point did not.</p>",
+    "body": "<p>A source has <span class=\"fl-inline\">(X,Y,Z)=(0.30,0.50,0.20)</span>. Does doubling its output at every wavelength move its chromaticity point?</p><p><b>Solution.</b> The initial sum <span class=\"fl-inline\">S=X+Y+Z</span> is <span class=\"fl-inline\">1.00</span>, so <span class=\"fl-inline\">(x,y)=(0.30,0.50)</span>. Doubling the output gives <span class=\"fl-inline\">(0.60,1.00,0.40)</span> with sum <span class=\"fl-inline\">2.00</span>. Divide by that new sum.</p><span class=\"fl-display\">(x',y')=\\left(\\frac{0.60}{2.00},\\frac{1.00}{2.00}\\right)=(0.30,0.50).</span><p>The luminance coordinate <span class=\"fl-inline\">Y</span> doubles. Each normalized coordinate keeps its original value because numerator and denominator have the same scale factor.</p>",
     "heading": "Worked Example 7 - Normalizing a tristimulus vector",
     "kind": "example"
    },
    {
-    "body": "<p>Light 1 has tristimulus vector <span class=\"fl-inline\">(0.60,0.30,0.10)</span> and Light 2 has <span class=\"fl-inline\">(0.10,0.20,0.70)</span>. Adding one unit of each gives <span class=\"fl-inline\">(0.70,0.50,0.80)</span>. The sum is <i>2.00</i>, hence</p><span class=\"fl-display\">(x,y,z)=(0.35,0.25,0.40)</span><p>The result is a convex combination in normalized space, but not the simple arithmetic average of endpoint chromaticities unless their original tristimulus sums were equal.</p>",
+    "body": "<p>Light 1 has tristimulus vector <span class=\"fl-inline\">(0.60,0.30,0.10)</span> and Light 2 has <span class=\"fl-inline\">(0.10,0.20,0.70)</span>. Compare a mixture of one unit each with a mixture of two units of the first and one of the second.</p><p><b>Solution.</b> Add the original vectors before normalizing. One unit each gives <span class=\"fl-inline\">(0.70,0.50,0.80)</span> with sum <span class=\"fl-inline\">2.00</span>, hence</p><span class=\"fl-display\">(x,y,z)=(0.35,0.25,0.40)</span><p>Now double only the first contribution. The new sum of vectors is <span class=\"fl-inline\">(1.30,0.80,0.90)</span> and its components add to <span class=\"fl-inline\">3.00</span>.</p><span class=\"fl-display\">(x,y,z)=\\frac{(1.30,0.80,0.90)}{3.00}\\simeq(0.433,0.267,0.300).</span><p>The point lies two thirds of the way from the second light toward the first. An arithmetic midpoint is correct for the first mixture because the two contributions had equal tristimulus sums.</p>",
     "heading": "Worked Example 8 - Mixing unequal levels",
     "kind": "example"
    },
@@ -448,7 +448,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A patch produces camera triplet <span class=\"fl-inline\">(0.60,0.30,0.15)</span> under an estimated illuminant <span class=\"fl-inline\">(1.20,0.60,0.30)</span>. Componentwise normalization gives <span class=\"fl-inline\">(0.50,0.50,0.50)</span>, suggesting a neutral surface. If the illuminant estimate were wrongly <span class=\"fl-inline\">(1.00,0.60,0.50)</span>, the normalized result <span class=\"fl-inline\">(0.60,0.50,0.30)</span> would appear warm. The computation exposes both the purpose and vulnerability of illuminant estimation.</p>",
+    "body": "<p>A patch produces a linear camera response <span class=\"fl-inline\">(0.60,0.30,0.15)</span> under an estimated illuminant <span class=\"fl-inline\">(1.20,0.60,0.30)</span>. How would a mistaken estimate affect a diagonal correction?</p><p><b>Solution.</b> Divide each channel by its own estimated illuminant response.</p><span class=\"fl-display\">\\left(\\frac{0.60}{1.20},\\frac{0.30}{0.60},\\frac{0.15}{0.30}\\right)=(0.50,0.50,0.50).</span><p>The corrected triplet is neutral in this model. Using <span class=\"fl-inline\">(1.00,0.60,0.50)</span> instead gives <span class=\"fl-inline\">(0.60,0.50,0.30)</span>. In red, green, blue order the red-to-blue ratio has changed from one to two even though the recorded patch is the same.</p>",
     "heading": "Worked Example 22 - Channel normalization",
     "kind": "example"
    },
@@ -479,7 +479,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A patch gives <span class=\"fl-inline\">(0.40,0.30,0.10)</span> and the local white gives <span class=\"fl-inline\">(0.80,0.60,0.20)</span>. Rescaling yields <span class=\"fl-inline\">(0.50,0.50,0.50)</span>, a neutral relative response. If a second illuminant changes only the patch without changing the assumed white, constancy fails-as it should.</p>",
+    "body": "<p>A patch gives cone responses <span class=\"fl-inline\">(0.40,0.30,0.10)</span> and a local white gives <span class=\"fl-inline\">(0.80,0.60,0.20)</span>. Suppose a second illuminant doubles the short-wave channel in this simplified model. When will the adapted patch stay neutral?</p><p><b>Solution.</b> Initially each patch response is one half of the corresponding white response. If patch and white change together, the new short-wave ratio is <span class=\"fl-inline\">0.20/0.40=0.50</span>, leaving the whole normalized triplet unchanged. If only the patch receives the second illuminant, the original white gives</p><span class=\"fl-display\">\\left(\\frac{0.40}{0.80},\\frac{0.30}{0.60},\\frac{0.20}{0.20}\\right)=(0.50,0.50,1.00).</span><p>This failure of constancy comes from applying one white reference to two lighting conditions.</p>",
     "heading": "Worked Example 24 - Adapting-white normalization",
     "kind": "example"
    },
