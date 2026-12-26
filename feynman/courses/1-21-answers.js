@@ -82,37 +82,37 @@ Feynman.add('1-21', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 5,
-  "why": "<p>If <i>L[x<sub>1</sub>]=F</i> and <i>L[x<sub>2</sub>]=F</i>, then <i>L[x<sub>1</sub>-x<sub>2</sub>]=F-F=0</i>.</p><p><b>Diagnostic connection:</b> This fact supports uniqueness. Two solutions with identical initial data have a difference satisfying the homogeneous equation with zero initial state.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">x_1</span> and <span class=\"fl-inline\">x_2</span> be responses to the same input <span class=\"fl-inline\">F(t)</span>. Apply the linear operator to their difference.</p><span class=\"fl-display\">L[x_1-x_2]=L[x_1]-L[x_2]</span><span class=\"fl-display\">=F(t)-F(t)=0.</span><p>Their difference is a free motion fixed by the differences in their initial data. For a regular linear oscillator, equal initial positions and velocities make this free motion vanish.</p>",
   "other": {
    "A": "<p>Adding the two solutions would produce twice the forcing; subtraction cancels it.</p>",
    "B": "<p>The difference remains governed by the same linear operator, so no new nonlinearity appears.</p>",
-   "C": "<p>The original time-dependent forcing cancels exactly, not merely to a constant.</p>"
+   "C": "<p>The two identical drives cancel at every time, leaving no residual forcing.</p>"
   }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Comparing with <i>x''+ω<sub>0</sub><sup>2</sup>x=0</i> gives <i>ω<sub>0</sub>=√(25)=5 rad s<sup>−1</sup></i>.</p><p><b>Diagnostic connection:</b> The natural period would be <i>2π/5 s</i>, showing why the coefficient, angular frequency, ordinary frequency, and period must remain distinct.</p>",
+  "why": "<p>Try <span class=\"fl-inline\">x=A\\cos\\omega t</span> with <span class=\"fl-inline\">A\\ne0</span>. Two derivatives give <span class=\"fl-inline\">x''=-\\omega^2x</span>. Substitution in the equation requires</p><span class=\"fl-display\">(25\\,\\mathrm{s}^{-2}-\\omega^2)x=0,</span><span class=\"fl-display\">\\omega_0=\\sqrt{25\\,\\mathrm{s}^{-2}}=5\\,\\mathrm{rad/s}.</span><p>The period is <span class=\"fl-inline\">2\\pi/\\omega_0=2\\pi/5\\,\\mathrm s</span>. The factor <span class=\"fl-inline\">2\\pi</span> enters only when converting between radians and full cycles.</p>",
   "other": {
    "A": "<p>The coefficient <i>25</i> is the square of angular frequency, not angular frequency itself.</p>",
    "C": "<p>This expression confuses the period conversion with extracting angular frequency.</p>",
-   "D": "<p><i>1/5</i> has time units if the coefficient has inverse-time-squared units; it resembles a time scale, not angular frequency.</p>"
+   "D": "<p>Taking the reciprocal of the natural angular frequency gives the time for one radian of phase advance, here <span class=\"fl-inline\">0.20\\,\\mathrm s</span>.</p>"
   }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 6,
-  "why": "<p><i>ω<sub>0</sub>=√(k/m)=√(18.0/2.00)=3.00 rad s<sup>−1</sup></i>.</p><p><b>Diagnostic connection:</b> Stiffness divided by mass has units inverse time squared. The dimensional square root is a quick safeguard against reporting <i>k/m</i> as a frequency.</p>",
+  "why": "<p>Newton's law for a spring gives <span class=\"fl-inline\">m\\ddot x=-kx</span>. Divide by the mass and compare with <span class=\"fl-inline\">\\ddot x=-\\omega_0^2x</span>.</p><span class=\"fl-display\">\\omega_0^2=\\frac{k}{m}=\\frac{18.0\\,\\mathrm{N/m}}{2.00\\,\\mathrm{kg}}=9.00\\,\\mathrm{s}^{-2}.</span><p>Taking the positive square root gives <span class=\"fl-inline\">\\omega_0=3.00\\,\\mathrm{rad/s}</span>. The units work because <span class=\"fl-inline\">\\mathrm{N/m}=\\mathrm{kg/s^2}</span>.</p>",
   "other": {
-   "A": "<p>Dividing <i>k</i> by <i>m</i> gives <i>9.00 s<sup>−2</sup></i>, which is <i>ω<sub>0</sub><sup>2</sup></i>, not <i>ω<sub>0</sub></i>.</p>",
-   "B": "<p>This value does not follow from the required square root and would imply <i>ω<sub>0</sub><sup>2</sup>=36 s<sup>−2</sup></i>.</p>",
+   "A": "<p>The number <span class=\"fl-inline\">9.00</span> appears before taking the square root. The quantity <span class=\"fl-inline\">k/m</span> has units <span class=\"fl-inline\">\\mathrm{s}^{-2}</span>.</p>",
+   "B": "<p>At this frequency a <span class=\"fl-inline\">2.00\\,\\mathrm{kg}</span> mass would require <span class=\"fl-inline\">k=m\\omega_0^2=72.0\\,\\mathrm{N/m}</span>, four times the given stiffness.</p>",
    "D": "<p>It takes a reciprocal after the square root, reversing the physical result.</p>"
   }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The signed force always tends to reduce the signed displacement in the ideal restoring regime.</p><p><b>Diagnostic connection:</b> Test the sign with cases: positive <i>x</i> must give negative force, while negative <i>x</i> must give positive force.</p>",
+  "why": "<p>Measure displacement from equilibrium. For a positive distance <span class=\"fl-inline\">d</span>, a spring with <span class=\"fl-inline\">k&gt;0</span> exerts the signed forces</p><span class=\"fl-display\">F_s(+d)=-kd,\\qquad F_s(-d)=+kd.</span><p>In each case the force points back toward <span class=\"fl-inline\">x=0</span>. While the mass is returning the force does positive work, so the minus sign alone says nothing about loss of energy.</p>",
   "other": {
    "B": "<p>Force magnitude is nonnegative. The coordinate component can be positive or negative depending on displacement.</p>",
    "C": "<p>Stable linear stiffness is positive; the explicit minus sign supplies the restoring direction.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-13": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Since <i>T<sub>0</sub>=2π√(m/k)</i>, multiplying mass by four multiplies period by <i>√(4)=2</i>.</p><p><b>Diagnostic connection:</b> Scaling arguments are often faster and safer than substituting arbitrary numbers. State which parameter is held fixed before applying them.</p>",
+  "why": "<p>Compare periods at the same stiffness using <span class=\"fl-inline\">T=2\\pi\\sqrt{m/k}</span>. The unchanged factors cancel in the ratio.</p><span class=\"fl-display\">\\frac{T(4m)}{T(m)}=\\sqrt{\\frac{4m/k}{m/k}}=2.</span><p>The same displacement still generates the same restoring force, but the acceleration is only one quarter as large. Each cycle takes twice as long.</p>",
   "other": {
    "B": "<p>Halving would correspond to multiplying stiffness, not mass, by four.</p>",
    "C": "<p>Period depends on the square root of mass rather than mass directly.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-14": {
   "answer": "C",
   "page": 7,
-  "why": "<p><i>ω<sub>0</sub>=√(k/m)</i>, so a factor of nine in <i>k</i> gives a factor of three in frequency.</p><p><b>Diagnostic connection:</b> The period changes inversely, becoming one third as large. Frequency and period must respond in opposite directions.</p>",
+  "why": "<p>Keep the mass fixed and write <span class=\"fl-inline\">\\omega_0=\\sqrt{k/m}</span>. Increasing <span class=\"fl-inline\">k</span> to <span class=\"fl-inline\">9k</span> increases the angular frequency by the ratio</p><span class=\"fl-display\">\\frac{\\omega_{\\rm new}}{\\omega_{\\rm old}}=\\sqrt{\\frac{9k/m}{k/m}}=3.</span><p>Ordinary frequency <span class=\"fl-inline\">f=\\omega_0/(2\\pi)</span> also triples. A full cycle therefore takes one third of its original time.</p>",
   "other": {
    "A": "<p>Increasing stiffness cannot make the restoring response nine times slower in this model.</p>",
    "B": "<p>Dividing by three reverses the direction of the frequency change.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 7,
-  "why": "<p>At positive maximum displacement, <i>v=0</i> and <i>a=-ω<sub>0</sub><sup>2</sup>C</i>, directed toward equilibrium.</p><p><b>Diagnostic connection:</b> A momentary stop does not imply zero net force. The nonzero acceleration reverses the velocity immediately after the turning point.</p>",
+  "why": "<p>At a positive turning point <span class=\"fl-inline\">x=C&gt;0</span>, the oscillator momentarily stops. The spring is still stretched, so Newton's law gives</p><span class=\"fl-display\">a=-\\frac{kC}{m}=-\\omega_0^2C&lt;0.</span><p>A short time <span class=\"fl-inline\">\\Delta t</span> later the velocity is approximately <span class=\"fl-inline\">-\\omega_0^2 C\\Delta t</span>. The mass has reversed direction and is moving toward equilibrium.</p>",
   "other": {
    "A": "<p>Velocity vanishes at the turning point, but acceleration has maximum magnitude there.</p>",
    "C": "<p>Speed and kinetic energy are zero at a turning point and maximal at equilibrium.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Conservation of energy puts all ideal oscillator energy into kinetic form at equilibrium, giving maximum speed.</p><p><b>Diagnostic connection:</b> The oscillator's important extrema do not occur together: displacement and acceleration peak at turning points, while speed peaks at equilibrium.</p>",
+  "why": "<p>Set the potential energy zero at equilibrium. At <span class=\"fl-inline\">x=0</span> the displacement, restoring force and acceleration vanish. All the energy stored at the turning point <span class=\"fl-inline\">x=C</span> is now kinetic.</p><span class=\"fl-display\">\\tfrac12mv^2=\\tfrac12kC^2,</span><span class=\"fl-display\">|v|=\\sqrt{k/m}\\,C=\\omega_0C.</span><p>Any nonzero displacement puts some energy back into the spring, reducing the speed.</p>",
   "other": {
    "A": "<p>With the conventional spring reference, potential energy is zero at equilibrium and maximal at the turning points.</p>",
    "B": "<p>Equilibrium is <i>x=0</i>, so displacement magnitude is smallest.</p>",

@@ -103,7 +103,7 @@ Feynman.add('1-21', 'practice', {
    "choices": [
     "The original equation with twice the forcing",
     "A nonlinear equation",
-    "An equation with constant forcing",
+    "The same operator with a nonzero constant drive",
     "The corresponding homogeneous equation"
    ],
    "section": "1"
@@ -111,31 +111,31 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>For <i>x''+25x=0</i>, what is the natural angular frequency?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">x''+25x=0</span>, with time measured in seconds, what is the natural angular frequency?</p>",
    "choices": [
-    "<i>25 rad s<sup>−1</sup></i>",
-    "<i>5 rad s<sup>−1</sup></i>",
-    "<i>2π/25 rad s<sup>−1</sup></i>",
-    "<i>1/5 rad s<sup>−1</sup></i>"
+    "<span class=\"fl-inline\">25\\,\\mathrm{rad/s}</span>",
+    "<span class=\"fl-inline\">5\\,\\mathrm{rad/s}</span>",
+    "<span class=\"fl-inline\">(2\\pi/25)\\,\\mathrm{rad/s}</span>",
+    "<span class=\"fl-inline\">(1/5)\\,\\mathrm{rad/s}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>A mass-spring system has <i>m=2.00 kg</i> and <i>k=18.0 N m<sup>−1</sup></i>. What is <i>ω<sub>0</sub></i>?</p>",
+   "prompt": "<p>An ideal spring of stiffness <span class=\"fl-inline\">18.0\\,\\mathrm{N/m}</span> carries a mass of <span class=\"fl-inline\">2.00\\,\\mathrm{kg}</span>. What is its natural angular frequency <span class=\"fl-inline\">\\omega_0</span>?</p>",
    "choices": [
-    "<i>9.00 rad s<sup>−1</sup></i>",
-    "<i>6.00 rad s<sup>−1</sup></i>",
-    "<i>3.00 rad s<sup>−1</sup></i>",
-    "<i>0.333 rad s<sup>−1</sup></i>"
+    "<span class=\"fl-inline\">9.00\\,\\mathrm{rad/s}</span>",
+    "<span class=\"fl-inline\">6.00\\,\\mathrm{rad/s}</span>",
+    "<span class=\"fl-inline\">3.00\\,\\mathrm{rad/s}</span>",
+    "<span class=\"fl-inline\">0.333\\,\\mathrm{rad/s}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>In the model <i>F<sub>s</sub>=-kx</i>, what does the minus sign mean?</p>",
+   "prompt": "<p>In the ideal spring law <span class=\"fl-inline\">F_s=-kx</span> with <span class=\"fl-inline\">k&gt;0</span>, what does the minus sign mean?</p>",
    "choices": [
     "The spring force points opposite the displacement from equilibrium.",
     "The force magnitude is negative.",
@@ -183,7 +183,7 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>At equilibrium during ideal harmonic motion, which quantity has maximum magnitude?</p>",
+   "prompt": "<p>During a nonzero ideal harmonic oscillation, which quantity reaches its maximum magnitude at equilibrium? Take the spring potential energy to be zero there.</p>",
    "choices": [
     "Spring potential energy",
     "Displacement",
