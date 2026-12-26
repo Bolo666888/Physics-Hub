@@ -667,7 +667,7 @@ Feynman.add('1-37', 'practice', {
    "id": "FRQ-10",
    "page": 16,
    "title": "Dimming the path light",
-   "prompt": "<p>At fixed wavelength, <i>70%</i> of electrons scatter a resolving photon and <i>30%</i> remain untagged.</p><p><b>(a) (3 points)</b> Explain what dimming changes and what it does not.</p><p><b>(b) (3 points)</b> Write the unconditioned mixture <span class=\"fl-inline\">P(x)</span>.</p><p><b>(c) (3 points)</b> Estimate maximum visibility if components have comparable mean levels.</p><p><b>(d) (3 points)</b> Explain what is seen after postselecting tagged and untagged subsets.</p>",
+   "prompt": "<p>With a fixed photon wavelength, <span class=\"fl-inline\">70\\%</span> of the electrons scatter a photon that identifies a slit and <span class=\"fl-inline\">30\\%</span> remain untagged. Assume the absence of a scattering event carries no slit information and that the untagged paths stay coherent.</p><p><b>(a) (3 points)</b> Explain what dimming changes and what it does not.</p><p><b>(b) (3 points)</b> Write the unconditioned mixture <span class=\"fl-inline\">P(x)</span>.</p><p><b>(c) (3 points)</b> Estimate maximum visibility if components have comparable mean levels.</p><p><b>(d) (3 points)</b> Explain what is seen after postselecting tagged and untagged subsets.</p>",
    "section": "6"
   },
   {
