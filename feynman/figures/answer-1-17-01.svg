@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="601" viewBox="0 0 720 601" role="img" aria-labelledby="title description">
+<title id="title">A massive particle, a resting object and a light ray</title>
+<desc id="description">On equal x and ct scales, the resting worldline is vertical, light follows the dashed diagonal, and the straight particle path from the origin to x 900, ct 1500 is between them. Beyond B the path smoothly bends toward a smaller velocity.</desc>
+<rect x="1" y="1" width="718" height="599" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="44" fill="#eff5ff" font-size="29" text-anchor="middle" font-weight="655">Reading a worldline</text>
+<path d="M140 523L613.76 523" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M623.36 523L608.36 530.2L611.66 523L608.36 515.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M140 523L140 88" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M140 78.4L147.2 93.4L140 90.1L132.8 93.4Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="129" y="89" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">ct (m)</text>
+<text x="632" y="530" fill="#b5c8df" font-size="23" text-anchor="start" font-weight="550">x (m)</text>
+<path d="M345.2 523L345.2 181" fill="none" stroke="#40536c" stroke-width="1.9" stroke-dasharray="5 6"/>
+<text x="345.2" y="555" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">900</text>
+<path d="M482 523L482 181" fill="none" stroke="#40536c" stroke-width="1.9" stroke-dasharray="5 6"/>
+<text x="482" y="555" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">1500</text>
+<path d="M140 181L482 181" fill="none" stroke="#40536c" stroke-width="1.9" stroke-dasharray="5 6"/>
+<text x="122" y="189" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">1500</text>
+<path d="M140 523L568.64 94.36" fill="none" stroke="#ffbe78" stroke-width="3.7" stroke-dasharray="11 9"/>
+<text x="577" y="103" fill="#ffbe78" font-size="24" text-anchor="start" font-weight="550">light</text>
+<path d="M140 523L140 137.68" fill="none" stroke="#c5acff" stroke-width="4"/>
+<text x="126" y="360" fill="#c5acff" font-size="23" text-anchor="end" font-weight="550">rest</text>
+<path d="M140 523L345.2 181" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M260.38 322.36L258.43 343.34L252.76 335.07L242.79 333.96Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M345.2 181L345.88 179.86L346.55 178.72L347.22 177.58L347.88 176.44L348.53 175.3L349.18 174.16L349.82 173.02L350.45 171.88L351.08 170.74L351.7 169.6L352.31 168.46L352.92 167.32L353.51 166.18L354.11 165.04L354.69 163.9L355.27 162.76L355.84 161.62L356.4 160.48L356.96 159.34L357.51 158.2L358.06 157.06L358.59 155.92L359.12 154.78L359.65 153.64L360.16 152.5L360.67 151.36L361.17 150.22L361.67 149.08L362.16 147.94L362.64 146.8L363.12 145.66L363.59 144.52L364.05 143.38L364.5 142.24L364.95 141.1L365.39 139.96L365.83 138.82L366.25 137.68L366.67 136.54L367.09 135.4L367.49 134.26L367.9 133.12L368.29 131.98L368.67 130.84L369.05 129.7L369.43 128.56L369.79 127.42L370.15 126.28L370.5 125.14L370.85 124L371.19 122.86L371.52 121.72L371.85 120.58L372.16 119.44L372.47 118.3L372.78 117.16L373.08 116.02L373.37 114.88L373.65 113.74L373.93 112.6L374.2 111.46L374.46 110.32L374.72 109.18L374.97 108.04L375.21 106.9L375.45 105.76L375.68 104.62L375.9 103.48L376.11 102.34L376.32 101.2L376.52 100.06L376.72 98.92L376.91 97.78L377.09 96.64L377.26 95.5L377.43 94.36L377.59 93.22L377.74 92.08L377.89 90.94L378.03 89.8" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<circle cx="140" cy="523" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="345.2" cy="181" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="482" cy="181" r="5" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="121" y="551" fill="#eff5ff" font-size="25" text-anchor="end" font-weight="650">A</text>
+<text x="317" y="173" fill="#eff5ff" font-size="25" text-anchor="end" font-weight="650">B</text>
+<text x="241" y="295" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="635" transform="rotate(-59.04 241 295)">0.60c</text>
+<text x="397" y="92" fill="#6ee3d2" font-size="22" text-anchor="start" font-weight="550">slowing</text>
+</g>
+</svg>
