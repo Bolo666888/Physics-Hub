@@ -195,12 +195,12 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>How is the physical root of a ladder quadratic chosen?</p>",
+   "prompt": "<p>A passive repeating ladder gives two roots for its input impedance. How should the physical branch be selected?</p>",
    "choices": [
-    "By choosing the largest magnitude always.",
-    "By discarding all complex roots.",
-    "By alphabetic order.",
-    "By passivity and limiting behavior."
+    "Always use the root with greater magnitude.",
+    "Discard both roots if they are complex.",
+    "Always require positive input reactance.",
+    "Check passivity and follow the branch from a known physical limit."
    ],
    "section": "6"
   },
@@ -209,34 +209,34 @@ Feynman.add('2-22', 'practice', {
    "page": 7,
    "prompt": "<p>What is the first-order transfer function for an unloaded series RC low-pass filter with output across the capacitor, using <span class=\"fl-inline\">e^{i\\omega t}</span>?</p>",
    "choices": [
-    "<i>1/(1+iω RC)</i>.",
-    "<i>iω RC/(1+iω RC)</i>.",
-    "<i>1+iω RC</i>.",
-    "<i>R+C+iω</i>."
+    "<span class=\"fl-inline\">1/(1+i\\omega RC)</span>",
+    "<span class=\"fl-inline\">i\\omega RC/(1+i\\omega RC)</span>",
+    "<span class=\"fl-inline\">1+i\\omega RC</span>",
+    "<span class=\"fl-inline\">R+C+i\\omega</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>At the simple RC low-pass half-power frequency, what is magnitude?</p>",
+   "prompt": "<p>At the half-power frequency of a first-order RC low-pass filter with unit dc gain, what is the magnitude of the voltage transfer function?</p>",
    "choices": [
-    "The reciprocal of the square root of two.",
-    "Zero.",
-    "Two.",
-    "One half of power and voltage simultaneously."
+    "<span class=\"fl-inline\">1/\\sqrt{2}</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">2</span>",
+    "<span class=\"fl-inline\">1/2</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>What is a high-pass circuit's qualitative low-frequency response?</p>",
+   "prompt": "<p>A passive RC high-pass filter has a series capacitor and an output taken across the resistor. How does it respond at frequencies well below its corner?</p>",
    "choices": [
-    "It always amplifies without energy supply.",
+    "The output magnitude grows without bound as frequency falls.",
     "It suppresses slowly varying input.",
     "It passes direct current unchanged.",
-    "It has no phase response."
+    "The output is always in phase with the input."
    ],
    "section": "7"
   },
@@ -267,12 +267,12 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>How does an ideal transformer reflect load impedance?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">n=N_p/N_s</span>, what factor multiplies a secondary load impedance to give the input impedance of an ideal transformer at its primary?</p>",
    "choices": [
-    "By the first power only.",
-    "By its reciprocal regardless of port definition.",
-    "By the square of the turns ratio.",
-    "It leaves every load unchanged."
+    "<span class=\"fl-inline\">n</span>",
+    "<span class=\"fl-inline\">1/n^2</span>",
+    "<span class=\"fl-inline\">n^2</span>",
+    "<span class=\"fl-inline\">1</span>"
    ],
    "section": "8"
   },

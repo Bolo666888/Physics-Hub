@@ -162,47 +162,92 @@ Feynman.add('2-22', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 11,
-  "why": "<p>A quadratic may offer two algebraic values. A passive input cannot supply steady power, so its real part must be nonnegative. When that test alone is inconclusive, track the solution from a known limit, such as a ladder with small positive losses.</p>"
+  "why": "<p>A quadratic may offer two algebraic values. A passive input cannot supply steady power, so its real part must be nonnegative. When that test alone is inconclusive, track the solution from a known limit, such as a ladder with small positive losses.</p>",
+  "other": {
+   "A": "<p>Size alone says nothing about whether the branch absorbs power or is approached as the loss decreases.</p>",
+   "B": "<p>Capacitors and inductors generally give a complex input impedance. Its imaginary part describes energy exchange with the ladder.</p>",
+   "C": "<p>A reactive part of either sign is possible. The allowed sign can change with frequency even in a passive network.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 11,
-  "why": "<p>With the output across the capacitor, the voltage divider gives <span class=\"fl-inline\">H=Z_C/(R+Z_C)</span>. Substitute <span class=\"fl-inline\">Z_C=1/(i\\omega C)</span> and multiply top and bottom by <span class=\"fl-inline\">i\\omega C</span> to obtain <span class=\"fl-inline\">H=1/(1+i\\omega RC)</span>.</p>"
+  "why": "<p>With the output across the capacitor, the voltage divider gives <span class=\"fl-inline\">H=Z_C/(R+Z_C)</span>. Substitute <span class=\"fl-inline\">Z_C=1/(i\\omega C)</span> and multiply top and bottom by <span class=\"fl-inline\">i\\omega C</span> to obtain <span class=\"fl-inline\">H=1/(1+i\\omega RC)</span>.</p>",
+  "other": {
+   "B": "<p>This is the complementary high-pass response obtained by measuring the voltage across the resistor.</p>",
+   "C": "<p>This inverts the requested voltage ratio. It predicts gain growing without limit as the capacitor's impedance falls.</p>",
+   "D": "<p>Resistance, capacitance and angular frequency have different dimensions. A voltage ratio must be dimensionless.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 12,
-  "why": "<p>For the normalized RC low-pass response, <span class=\"fl-inline\">|H|^2=1/(1+\\omega^2R^2C^2)</span>. At <span class=\"fl-inline\">\\omega RC=1</span> this is <span class=\"fl-inline\">1/2</span>. Taking the positive square root gives a voltage ratio of <span class=\"fl-inline\">1/\\sqrt2</span>.</p>"
+  "why": "<p>For the normalized RC low-pass response, <span class=\"fl-inline\">|H|^2=1/(1+\\omega^2R^2C^2)</span>. At <span class=\"fl-inline\">\\omega RC=1</span> this is <span class=\"fl-inline\">1/2</span>. Taking the positive square root gives a voltage ratio of <span class=\"fl-inline\">1/\\sqrt2</span>.</p>",
+  "other": {
+   "B": "<p>The ideal first-order response tends to zero only in the high-frequency limit. At the corner its magnitude is finite.</p>",
+   "C": "<p>This would be a gain above unity. A passive unloaded RC low-pass divider has its largest magnitude at zero frequency.</p>",
+   "D": "<p>Halving the voltage ratio would reduce its square to one quarter. The corner is defined by halving the squared ratio.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 12,
-  "why": "<p>A simple high-pass divider has a series capacitor and a resistor across the output. Slow variations see a large capacitive impedance, so the current through the resistor and the output voltage are both small.</p>"
+  "why": "<p>A simple high-pass divider has a series capacitor and a resistor across the output. Slow variations see a large capacitive impedance, so the current through the resistor and the output voltage are both small.</p>",
+  "other": {
+   "A": "<p>At small <span class=\"fl-inline\">\\omega RC</span> the high-pass voltage ratio has magnitude close to <span class=\"fl-inline\">\\omega RC</span>, which is much less than one.</p>",
+   "C": "<p>A series capacitor blocks dc once its charging transient is over. The output resistor then has zero voltage across it.</p>",
+   "D": "<p>For small positive frequencies the high-pass ratio approaches <span class=\"fl-inline\">i\\omega RC</span>. Its phase approaches a quarter-cycle lead for <span class=\"fl-inline\">e^{i\\omega t}</span>.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 13,
-  "why": "<p>In a first-order filter the gain varies smoothly. One common reference is where the magnitude falls to <span class=\"fl-inline\">1/\\sqrt2</span> of its passband value. The source, load and chosen reference all matter when quoting a cutoff.</p>"
+  "why": "<p>In a first-order filter the gain varies smoothly. One common reference is where the magnitude falls to <span class=\"fl-inline\">1/\\sqrt2</span> of its passband value. The source, load and chosen reference all matter when quoting a cutoff.</p>",
+  "other": {
+   "A": "<p>At twice the corner frequency a first-order low-pass still has a voltage ratio of <span class=\"fl-inline\">1/\\sqrt5</span>.</p>",
+   "B": "<p>The resistor can dissipate power at the corner. The reference concerns the transfer function, not a lossless state.</p>",
+   "D": "<p>Source and load impedances can change the effective resistance seen by a capacitor, moving the corner frequency.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 14,
-  "why": "<p>For equal resistances, power varies as voltage squared. A voltage ratio of <span class=\"fl-inline\">0.1</span> gives a power ratio of <span class=\"fl-inline\">0.01</span>. Hence the level change is <span class=\"fl-inline\">10\\log_{10}(0.01)=-20\\,\\mathrm{dB}</span>. The attenuation magnitude is <span class=\"fl-inline\">20\\,\\mathrm{dB}</span>.</p>"
+  "why": "<p>For equal resistances, power varies as voltage squared. A voltage ratio of <span class=\"fl-inline\">0.1</span> gives a power ratio of <span class=\"fl-inline\">0.01</span>. Hence the level change is <span class=\"fl-inline\">10\\log_{10}(0.01)=-20\\,\\mathrm{dB}</span>. The attenuation magnitude is <span class=\"fl-inline\">20\\,\\mathrm{dB}</span>.</p>",
+  "other": {
+   "B": "<p>This applies <span class=\"fl-inline\">10\\log_{10}</span> directly to a voltage ratio. First square that ratio to get the power ratio.</p>",
+   "C": "<p>A positive change would mean a larger output. The stated voltage reduction gives a negative change.</p>",
+   "D": "<p>Decibels use a logarithmic scale. A tenfold voltage reduction at equal resistance is a hundredfold power reduction.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 14,
-  "why": "<p>If <span class=\"fl-inline\">n=N_p/N_s</span>, the primary voltage is <span class=\"fl-inline\">n</span> times the secondary voltage. For currents directed into the primary and out of the secondary, <span class=\"fl-inline\">I_p=I_s/n</span>. Dividing gives <span class=\"fl-inline\">Z_{\\rm in}=n^2 Z_L</span>.</p>"
+  "why": "<p>If <span class=\"fl-inline\">n=N_p/N_s</span>, the primary voltage is <span class=\"fl-inline\">n</span> times the secondary voltage. For currents directed into the primary and out of the secondary, <span class=\"fl-inline\">I_p=I_s/n</span>. Dividing gives <span class=\"fl-inline\">Z_{\\rm in}=n^2 Z_L</span>.</p>",
+  "other": {
+   "A": "<p>This counts the voltage transformation alone. The inverse current transformation supplies a second factor of the turns ratio.</p>",
+   "B": "<p>Exchanging the input and output reverses the turns ratio. The definition of the observed port therefore matters.</p>",
+   "D": "<p>With a two-to-one primary-to-secondary ratio the same load appears four times larger at the primary.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 15,
-  "why": "<p>With the reference arrows held fixed, reversing one winding’s dot changes the sign of the induced voltage due to the other winding. Both mutual terms change sign. The self-inductances depend on each coil’s own flux linkage and stay positive.</p>"
+  "why": "<p>With the reference arrows held fixed, reversing one winding’s dot changes the sign of the induced voltage due to the other winding. Both mutual terms change sign. The self-inductances depend on each coil’s own flux linkage and stay positive.</p>",
+  "other": {
+   "B": "<p>Reversing a coil changes the sign of its coupling to the other winding. Its own stored energy remains <span class=\"fl-inline\">Li^2/2</span>.</p>",
+   "C": "<p>A winding reversal alters induced voltage polarity without changing the period of the driving signal.</p>",
+   "D": "<p>For passive coils <span class=\"fl-inline\">|M|\\leq\\sqrt{L_1L_2}</span>. Changing the winding sense leaves this magnitude bound intact.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>A lumped node is assigned one instantaneous voltage. If the propagation time across the structure is a significant fraction of a period, different locations see different phases. Then the distributed electric and magnetic fields matter.</p>"
+  "why": "<p>A lumped node is assigned one instantaneous voltage. If the propagation time across the structure is a significant fraction of a period, different locations see different phases. Then the distributed electric and magnetic fields matter.</p>",
+  "other": {
+   "A": "<p>A compact resistor can be modeled by a single voltage and current when the delay across it is negligible.</p>",
+   "B": "<p>Propagation phase is <span class=\"fl-inline\">\\omega\\tau</span> for delay <span class=\"fl-inline\">\\tau</span>. It vanishes at zero frequency and increases as frequency rises.</p>",
+   "C": "<p>Complex numbers represent sinusoidal phase in both lumped and distributed models. Physical size relative to wavelength is the relevant test.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "D",
