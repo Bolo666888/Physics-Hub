@@ -39,12 +39,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Why do three cone pigments not imply three separately felt component colors?</p>",
+   "prompt": "<p>Why does the presence of three cone classes leave open how many color qualities a person can distinguish?</p>",
    "choices": [
-    "Pigments never absorb light.",
-    "Every cone has the same spectrum.",
-    "Perception occurs before receptors respond.",
-    "Later circuits transform and compare cone signals."
+    "Each wavelength excites only one cone class.",
+    "The number of individual cones sets the number of possible hues.",
+    "The cones measure only the total radiant power after all wavelengths have been combined equally.",
+    "Later circuits can combine and compare graded signals from the three classes."
    ],
    "section": "1"
   },
@@ -75,12 +75,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>In a toy transform, <i>L=0.7</i>, <i>M=0.4</i>. The signal <i>L-M</i> equals</p>",
+   "prompt": "<p>A model uses <span class=\"fl-inline\">L=0.7</span> and <span class=\"fl-inline\">M=0.4</span>. What value does its opponent channel <span class=\"fl-inline\">L-M</span> report?</p>",
    "choices": [
-    "<i>1.1</i>",
-    "<i>-0.3</i>",
-    "<i>0.28</i>",
-    "<i>0.3</i>"
+    "<span class=\"fl-inline\">1.1</span>",
+    "<span class=\"fl-inline\">-0.3</span>",
+    "<span class=\"fl-inline\">0.28</span>",
+    "<span class=\"fl-inline\">0.3</span>"
    ],
    "section": "1"
   },
@@ -111,12 +111,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>Accommodation principally changes</p>",
+   "prompt": "<p>During accommodation from a far object to a nearby one, what adjustment directly brings the retinal image back into focus?</p>",
    "choices": [
-    "optic-nerve routing.",
-    "photopigment class.",
-    "crystalline-lens optical power.",
-    "corneal chemical composition."
+    "A reduction in pupil diameter alone.",
+    "A change in the spectral sensitivity of the photopigments.",
+    "An increase in crystalline-lens optical power.",
+    "A change in the angle between the two visual axes alone."
    ],
    "section": "2"
   },
@@ -147,12 +147,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>Retinal signals sent to midbrain control circuits contribute directly to</p>",
+   "prompt": "<p>Which example illustrates retinal input to a midbrain feedback pathway controlling the eye?</p>",
    "choices": [
-    "molecular wavelength creation.",
-    "every conscious color name.",
-    "only auditory reflexes.",
-    "pupil, accommodation, and eye-alignment feedback."
+    "Corneal refraction at the instant light crosses its front surface.",
+    "A spoken judgment about the name of a color.",
+    "Diffraction of a plane wave at a stationary pupil.",
+    "Pupil constriction that reduces retinal illuminance after an increase in light."
    ],
    "section": "2"
   },
@@ -195,12 +195,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>Classic rotated-eye regeneration experiments most strongly support</p>",
+   "prompt": "<p>In the chapter's rotated-eye example, ordered visual responses return after regeneration but the directional reversal persists. What is the best-supported inference?</p>",
    "choices": [
-    "complete behavioral remapping by practice.",
-    "specific developmental targeting with limited remapping in that preparation.",
-    "absence of biochemical guidance.",
-    "identical anatomy in all species."
+    "Practice completely reassigned the retinal directions to the new orientation.",
+    "The result supports specific connection targeting and limited remapping in this preparation.",
+    "The re-established spatial connections must have been entirely random.",
+    "Every aspect of vision in every species must be fixed by development."
    ],
    "section": "2"
   },
@@ -219,12 +219,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Vergence is useful for</p>",
+   "prompt": "<p>A target moves closer along the midline. What is the main role of vergence in maintaining fixation?</p>",
    "choices": [
-    "detecting ultraviolet with rods.",
-    "producing optic-disc filling-in.",
-    "aligning both eyes on targets at different depths.",
-    "generating action potentials in the cornea."
+    "Adjusting the amount of light admitted through the pupils.",
+    "Changing lens curvature to keep a sharp image on each retina.",
+    "Turning the eyes toward one another to align both visual axes on the target.",
+    "Rotating both visual axes through the same angle in the same direction."
    ],
    "section": "2"
   },

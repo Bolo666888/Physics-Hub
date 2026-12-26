@@ -32,11 +32,11 @@ Feynman.add('1-36', 'answers', {
  "MCQ-04": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Receptor number constrains matching dimensionality, not the final phenomenology. Retinal and cortical pathways recode cone responses into opponent, luminance, spatial, and contextual signals.</p><p>Signal transformation explains why yellow is not felt as two separable cone sensations.</p>",
+  "why": "<p>A receptor class gives a response that can vary continuously over a range. Comparing two such responses by a sum and a difference already gives more than two possible outputs. The number of receptor classes constrains the inputs to color coding without setting the number of discriminable colors.</p>",
   "other": {
-   "A": "<p>Cone pigments absorb photons and initiate transduction.</p>",
-   "B": "<p>The three cone sensitivities differ while overlapping.</p>",
-   "C": "<p>Receptor transduction precedes higher perception.</p>"
+   "A": "<p>Overlapping sensitivities let a single wavelength affect more than one class. There is no general one-to-one wavelength label on a cone.</p>",
+   "B": "<p>Different response patterns can occur in the same cells. Counting receptors alone gives no count of perceptual categories.</p>",
+   "C": "<p>The three classes weight the spectrum differently. A redistribution of power among wavelengths can change the response ratios.</p>"
   }
  },
  "MCQ-05": {
@@ -64,9 +64,9 @@ Feynman.add('1-36', 'answers', {
   "page": 8,
   "why": "<p>The model assigns opposite signs to the two inputs. Subtract the middle-wave signal from the long-wave signal in that order.</p><span class=\"fl-display\">L-M=0.7-0.4=0.3.</span><p>Changing both inputs by the same amount leaves this difference unchanged, even though their sum changes.</p>",
   "other": {
-   "A": "<p><i>1.1</i> is the sum <i>L+M</i>.</p>",
-   "B": "<p>The sign is reversed relative to the defined expression.</p>",
-   "C": "<p><i>0.28</i> is the product.</p>"
+   "A": "<p>This is <span class=\"fl-inline\">L+M</span>, a channel to which both inputs contribute with the same sign.</p>",
+   "B": "<p>This is <span class=\"fl-inline\">M-L</span>. The question defines the larger input as the positive contribution.</p>",
+   "C": "<p>The arithmetic product <span class=\"fl-inline\">LM</span> is <span class=\"fl-inline\">0.28</span>. The model assigns a negative contribution to <span class=\"fl-inline\">M</span> through subtraction.</p>"
   }
  },
  "MCQ-08": {
@@ -92,11 +92,11 @@ Feynman.add('1-36', 'answers', {
  "MCQ-10": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Accommodation changes crystalline-lens shape and effective optical power so near and far objects can be focused onto a nearly fixed retinal plane.</p><p>Adjustable lens power is the definition of accommodation.</p>",
+  "why": "<p>In a simple thin-lens model the image distance <span class=\"fl-inline\">s'</span> is fixed by the retina. The required optical power is</p><span class=\"fl-display\">\\Phi=\\frac1s+\\frac1{s'}.</span><p>As object distance <span class=\"fl-inline\">s</span> decreases, the first term increases. Accommodation adjusts the lens to supply the extra power.</p>",
   "other": {
-   "A": "<p>Optic-nerve routing does not change for target distance.</p>",
-   "B": "<p>Photopigment classes remain the same.</p>",
-   "D": "<p>Ordinary accommodation does not alter corneal chemistry.</p>"
+   "A": "<p>Constriction can increase the depth of field. It does not supply the required change in lens power for accommodation.</p>",
+   "B": "<p>Receptor sensitivity affects the signals generated after light arrives. Focusing requires changing the optical action on the incoming rays.</p>",
+   "D": "<p>Vergence aligns the eyes on the object. The image in each eye must still be brought into focus.</p>"
   }
  },
  "MCQ-11": {
@@ -122,11 +122,11 @@ Feynman.add('1-36', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Some retinal fibers feed pretectal and other control pathways rather than contributing only to conscious visual cortex. These pathways drive automatic adjustments of optics and alignment.</p><p>It lists the relevant closed-loop functions.</p>",
+  "why": "<p>Retinal signals can feed control circuits that change the pupil, lens focus or alignment. In the pupil example a smaller aperture admits less light. This closes a negative feedback loop because the output acts to reduce the original change in retinal input.</p>",
   "other": {
-   "A": "<p>Neural feedback cannot create optical wavelengths.</p>",
-   "B": "<p>Conscious naming involves wider networks.</p>",
-   "C": "<p>The pathways discussed are visual and oculomotor.</p>"
+   "A": "<p>Refraction follows the local refractive indices and surface geometry. The incident ray bends before it reaches the retina.</p>",
+   "B": "<p>A reported color name is a perceptual and language response. It does not identify a feedback action on the eye's optics.</p>",
+   "C": "<p>The aperture determines the diffraction pattern without requiring any signal from the retina.</p>"
   }
  },
  "MCQ-14": {
@@ -162,11 +162,11 @@ Feynman.add('1-36', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Regrown axons recovered ordered connections, yet systematic reversed behavior after eye rotation persisted. This indicates strong positional guidance and incomplete behavioral compensation in that experimental system.</p><p>It gives the appropriately limited developmental conclusion.</p>",
+  "why": "<p>The recovery of ordered responses and the persistence of inversion answer different questions. The first suggests that connections were restored in an organized way. The second shows that behavior did not fully compensate for the changed orientation under the stated conditions.</p>",
   "other": {
-   "A": "<p>Persistent reversal contradicts complete remapping.</p>",
-   "C": "<p>Ordered regrowth supports rather than excludes biochemical cues.</p>",
-   "D": "<p>One species and preparation cannot establish universal anatomy.</p>"
+   "A": "<p>Complete compensation would give correctly directed behavior. Persistent reversal is the key observation against that prediction.</p>",
+   "C": "<p>A reproducible reversal still preserves an ordered relation between target and response. Random targeting would not naturally explain that order.</p>",
+   "D": "<p>This result concerns one response in one preparation. It leaves open learning in other tasks or in other species.</p>"
   }
  },
  "MCQ-18": {
@@ -182,11 +182,11 @@ Feynman.add('1-36', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Vergence changes the angle between the two visual axes, typically converging for near targets and becoming more parallel for distant targets.</p><p>Depth-dependent binocular alignment is vergence's central role.</p>",
+  "why": "<p>In a simple symmetric geometry let <span class=\"fl-inline\">b</span> be the eye separation and <span class=\"fl-inline\">s</span> the distance to the target ahead of their midpoint. Each axis turns inward through <span class=\"fl-inline\">\\tan^{-1}(b/2s)</span>, giving a convergence angle</p><span class=\"fl-display\">\\theta=2\\tan^{-1}\\left(\\frac{b}{2s}\\right).</span><p>As <span class=\"fl-inline\">s</span> decreases the angle increases.</p>",
   "other": {
-   "A": "<p>Ultraviolet sensitivity depends on photopigments.</p>",
-   "B": "<p>Blind-spot filling is perceptual inference.</p>",
-   "D": "<p>Corneal tissue does not generate optic-nerve spikes in this way.</p>"
+   "A": "<p>Changing pupil area regulates light collection. A pair of eyes may change alignment even if the aperture stays fixed.</p>",
+   "B": "<p>The lens change is accommodation. Tracking an approaching target also requires a separate change of viewing direction.</p>",
+   "D": "<p>Equal turns preserve the angle between the axes. A closer point on the midline requires a larger convergence angle.</p>"
   }
  },
  "MCQ-20": {
