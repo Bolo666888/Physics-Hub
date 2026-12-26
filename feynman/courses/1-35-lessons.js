@@ -236,12 +236,12 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Two identical gray patches display the same emitted spectrum. One is surrounded by a reddish field and the other by a bluish field. If they appear different, a spectrometer aimed only at the patches still reports equality. The proper conclusion is not that the instrument failed; the display created equal local inputs embedded in different relational signals.</p>",
+    "body": "<p>Two identical gray patches emit the same spectrum. A reddish surround borders one and a bluish surround borders the other. How could a spectrometer find equality when an observer reports a difference?</p><p><b>Solution.</b> The spectrometer samples each patch alone. A simple comparison model also uses the surround. Let a local color signal be <span class=\"fl-inline\">c=0</span> for both grays and let the surrounds have opposite signals <span class=\"fl-inline\">s=\\pm1</span>. If the comparison subtracts a fraction of the surrounding signal, then</p><span class=\"fl-display\">r=c-0.2s,\\qquad r_1=-0.2,\\quad r_2=+0.2.</span><p>Identical local measurements can therefore give opposite comparison signals. The coefficient illustrates the mechanism. To test the role of context, swap the surrounds while keeping both patch spectra fixed.</p>",
     "heading": "Worked Example 13 - Local spectrum, different appearance",
     "kind": "example"
    },
    {
-    "body": "<p>A camera records sensor channels through fixed spectral filters and applies a white-balance algorithm. A human observer adapts continuously and uses scene context. Under a narrow-band lamp, both may map the scene differently. Calibrating a camera to a standard observer requires color-matching functions and a defined illuminant; it does not reproduce every observer's appearance or constancy.</p>",
+    "body": "<p>A camera reproduces a neutral calibration card accurately. Should two lights matched by an observer then give the same camera readings?</p><p><b>Solution.</b> Consider four spectral bands and two mixtures. Their difference is <span class=\"fl-inline\">\\Delta\\mathbf p=(1,-1,1,-1)</span>. Suppose the observer's three channels sum adjacent pairs of bands. All three sums of this difference vanish, so the observer sees a match. A camera channel with unequal sensitivity in the first pair can distinguish them.</p><span class=\"fl-display\">(1,0.8,0,0)\\cdot\\Delta\\mathbf p=0.2.</span><p>A fixed positive white-balance gain scales this difference without removing it. Real calibration needs the camera sensitivities, the reference observer and the illuminant. Appearance also depends on adaptation and context.</p>",
     "heading": "Worked Example 14 - Why a camera and observer can disagree",
     "kind": "example"
    },
@@ -471,7 +471,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Let photopic response difference <i>R<sub>B</sub>-R<sub>R</sub>=-0.20</i> and scotopic difference be <i>+0.80</i>. A toy interpolation <i>D(α)=(1-α)(-0.20)+α(0.80)</i> crosses zero at <i>α=0.20</i>. This demonstrates a possible reversal but is not a standard mesopic model.</p>",
+    "body": "<p>Let the blue-minus-red response <span class=\"fl-inline\">R_B-R_R</span> be <span class=\"fl-inline\">-0.20</span> under photopic weighting and <span class=\"fl-inline\">+0.80</span> under scotopic weighting. Where does a linear interpolation reverse the ordering?</p><p><b>Solution.</b> Give the second response weight <span class=\"fl-inline\">\\alpha</span> and the first weight <span class=\"fl-inline\">1-\\alpha</span>. Equality requires zero difference.</p><span class=\"fl-display\">D(\\alpha)=(1-\\alpha)(-0.20)+0.80\\alpha</span><span class=\"fl-display\">=-0.20+\\alpha,\\qquad D(0.20)=0.</span><p>At <span class=\"fl-inline\">\\alpha=0.10</span> the red response still leads by <span class=\"fl-inline\">0.10</span>. At <span class=\"fl-inline\">\\alpha=0.30</span> blue leads by <span class=\"fl-inline\">0.10</span>. This illustrative interpolation demonstrates a reversal. It does not determine a physiological light level for that reversal.</p>",
     "heading": "Worked Example 25 - Linear interpolation as a toy only",
     "kind": "example"
    },
@@ -486,7 +486,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A target's shortest geometric distance to a gamut edge is <i>0.003</i> chromaticity unit, while combined standard uncertainty projected normal to the edge is <i>0.004</i>. The nominal point is inside, but the result does not establish in-gamut status confidently. More precise measurement or an explicit risk rule is needed.</p>",
+    "body": "<p>A target lies <span class=\"fl-inline\">0.003</span> chromaticity unit inside a straight gamut edge. The combined standard uncertainty along the inward normal is <span class=\"fl-inline\">0.004</span>. How well does this establish whether the target can be displayed?</p><p><b>Solution.</b> Use signed distance, positive inside. The measured margin in standard uncertainty units is</p><span class=\"fl-display\">\\frac{d}{u_d}=\\frac{0.003}{0.004}=0.75.</span><p>The interval <span class=\"fl-inline\">d\\pm u_d</span> runs from <span class=\"fl-inline\">-0.001</span> to <span class=\"fl-inline\">0.007</span>, crossing the edge. The nominal point is inside, but even this narrow interval admits positions outside. A firm decision requires a specified tolerance or a smaller uncertainty. A probability of being inside would also require a statistical model.</p>",
     "heading": "Worked Example 26 - A boundary decision",
     "kind": "example"
    },
