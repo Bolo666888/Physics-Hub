@@ -459,72 +459,72 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>Far from a small steady current loop, what is the dipole term of the free-space vector potential?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf R</span> point from a small steady current loop to a distant observation point and define <span class=\"fl-inline\">C=\\mu_0/(4\\pi)</span>. Which is the leading dipole term of the vector potential in the usual free-space gauge?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\displaystyle\\mathbf A_{\\rm dip}=\\frac{\\mu_0}{4\\pi}\\frac{\\boldsymbol\\mu\\times\\mathbf R}{R^3}</span>.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "It falls as <i>1/R</i> with a nonzero monopole term.",
-    "The result is zero for every current and observation point."
+    "<span class=\"fl-inline\">\\displaystyle C\\frac{\\boldsymbol\\mu\\times\\mathbf R}{R^3}</span>",
+    "<span class=\"fl-inline\">\\displaystyle C\\frac{\\mathbf R\\times\\boldsymbol\\mu}{R^3}</span>",
+    "<span class=\"fl-inline\">\\displaystyle C\\frac{\\boldsymbol\\mu}{R^2}</span>",
+    "<span class=\"fl-inline\">\\displaystyle C\\frac{\\boldsymbol\\mu\\times\\hat{\\mathbf R}}{R^3}</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p><span class=\"fl-inline\">\\displaystyle\\mathbf A_{\\rm dip}=\\frac{\\mu_0}{4\\pi}\\frac{\\boldsymbol\\mu\\times\\mathbf R}{R^3}</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A magnetic dipole produces vector potential magnitude <span class=\"fl-inline\">A_0</span> in the equatorial plane at a large distance <span class=\"fl-inline\">R</span> in the standard free-space gauge. What is its magnitude at <span class=\"fl-inline\">2R</span> and polar angle <span class=\"fl-inline\">30^\\circ</span> from the moment?</p>",
    "choices": [
-    "The conclusion requires electric charge to be destroyed.",
-    "The result must be independent of current, distance, and source geometry.",
-    "It falls as <i>1/R</i> with a nonzero monopole term.",
-    "Its magnitude falls as <span class=\"fl-inline\">1/R^2</span> at a fixed nonaxial angle."
+    "<span class=\"fl-inline\">A_0/2</span>",
+    "<span class=\"fl-inline\">A_0/4</span>",
+    "<span class=\"fl-inline\">A_0/16</span>",
+    "<span class=\"fl-inline\">A_0/8</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>How does the magnetic field of a localized dipole vary with distance at fixed angle in the far zone of a static source?</p>",
+   "prompt": "<p>A detector is far from a steady localized magnetic dipole. At the same polar angle, what happens to the field magnitude <span class=\"fl-inline\">B</span> when the distance triples?</p>",
    "choices": [
-    "The result is zero for every current and observation point.",
-    "The static dipole magnetic field falls as <span class=\"fl-inline\">1/R^3</span> at fixed angle.",
-    "It is zero on the moment axis.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed."
+    "It becomes <span class=\"fl-inline\">B/9</span>.",
+    "It becomes <span class=\"fl-inline\">B/27</span>.",
+    "It becomes <span class=\"fl-inline\">B/3</span>.",
+    "It becomes <span class=\"fl-inline\">B/81</span>."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>At the same large radius from a steady magnetic dipole, how do the field magnitudes on the moment axis and in the equatorial plane compare?</p>",
+   "prompt": "<p>At the same large radius, compare the magnetic field of a steady dipole on its positive axis with the field in its equatorial plane. Let <span class=\"fl-inline\">\\hat{\\boldsymbol\\mu}</span> denote the moment direction.</p>",
    "choices": [
-    "The result must be independent of current, distance, and source geometry.",
-    "The same-radius axial magnitude is twice the equatorial magnitude.",
-    "It is zero on the moment axis.",
-    "The conclusion requires electric charge to be destroyed."
+    "Equal magnitudes, both along <span class=\"fl-inline\">\\hat{\\boldsymbol\\mu}</span>.",
+    "The axial field is twice as strong and points along <span class=\"fl-inline\">\\hat{\\boldsymbol\\mu}</span>. The equatorial field points oppositely.",
+    "The axial field vanishes while the equatorial field is nonzero.",
+    "The equatorial field is twice as strong as the axial field."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 14,
-   "prompt": "<p>How do the far fields of a static electric dipole and a magnetic dipole compare?</p>",
+   "prompt": "<p>Far outside their sources, how do the fields of a static electric dipole and a steady magnetic dipole compare at corresponding polar angles measured from each moment?</p>",
    "choices": [
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "The result is zero for every current and observation point.",
-    "Far from sources, electric and magnetic dipole fields share an angular form.",
-    "The analogy proves magnetic monopoles make an ordinary loop."
+    "Both point radially at every angle.",
+    "The magnetic field has the opposite axial-to-equatorial magnitude ratio.",
+    "Both have the same normalized angular dependence and <span class=\"fl-inline\">1/R^3</span> radial decay.",
+    "Only the electric field decays as <span class=\"fl-inline\">1/R^3</span>. The magnetic field decays as <span class=\"fl-inline\">1/R^2</span>."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>The static electric and magnetic dipole fields share their angular form far from the source. What can we infer about their physical origins?</p>",
+   "prompt": "<p>A distant measurement of the angular pattern of a dipole field is consistent with either the electric or the magnetic dipole formula after rescaling. Which pair of ordinary sources can produce these patterns?</p>",
    "choices": [
-    "The result must be independent of current, distance, and source geometry.",
-    "Their source mechanisms remain charge separation and current circulation respectively.",
-    "The conclusion requires electric charge to be destroyed.",
-    "The analogy proves magnetic monopoles make an ordinary loop."
+    "An isolated electric charge and a straight infinite current-carrying wire.",
+    "A separated pair of equal and opposite charges and a small closed steady current loop.",
+    "Two stationary electric charges of the same sign and an uncharged stationary ring with no current or magnetization.",
+    "An electric field between ideal infinite plates and a magnetic field inside an ideal infinite solenoid."
    ],
    "section": "5"
   },

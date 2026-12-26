@@ -382,31 +382,31 @@ Feynman.add('2-14', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The common <span class=\"fl-inline\">1/R</span> contribution from a closed circuit cancels. The next term retains the enclosed oriented area through <span class=\"fl-inline\">\\boldsymbol\\mu=I\\mathbf S</span>. In the free-space gauge its direction is perpendicular to both the moment and the observation vector.</p>",
+  "why": "<p>In the expansion of the free-space loop integral, the common <span class=\"fl-inline\">1/R</span> term vanishes because the path closes. The next term retains the loop's oriented area through <span class=\"fl-inline\">\\boldsymbol\\mu=I\\mathbf S</span>. It gives</p><span class=\"fl-display\">\\mathbf A_{\\rm dip}=\\frac{\\mu_0}{4\\pi}\\frac{\\boldsymbol\\mu\\times\\hat{\\mathbf R}}{R^2}.</span><p>Writing <span class=\"fl-inline\">\\hat{\\mathbf R}=\\mathbf R/R</span> gives the requested form and fixes its orientation relative to the current.</p>",
   "other": {
-   "B": "<p>This is the far-zone term of a particular source integral, with the observation distance large compared with loop size.</p>",
-   "C": "<p>The would-be inverse-distance term is proportional to the directed displacement around a closed loop and vanishes.</p>",
-   "D": "<p>At points off the moment axis the cross product is generally nonzero.</p>"
+   "B": "<p>The observation vector points away from the source. With that orientation, swapping the factors reverses the required azimuthal direction.</p>",
+   "C": "<p>This has the right distance scale but points along the moment. The potential in the stated gauge is azimuthal and vanishes on the dipole axis.</p>",
+   "D": "<p>Using a unit vector in the numerator removes one power of length. The denominator must then be <span class=\"fl-inline\">R^2</span> for a dipole potential.</p>"
   }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 27,
-  "why": "<p>In the expression <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf R/R^3</span> the numerator has magnitude <span class=\"fl-inline\">\\mu R\\sin\\theta</span>. One power of distance cancels, giving a magnitude proportional to <span class=\"fl-inline\">\\sin\\theta/R^2</span>. At a fixed nonaxial angle, doubling distance divides this term by four.</p>",
+  "why": "<p>The numerator <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf R</span> has magnitude <span class=\"fl-inline\">\\mu R\\sin\\theta</span>. Its factor of <span class=\"fl-inline\">R</span> cancels one power in the denominator, giving <span class=\"fl-inline\">A\\propto\\sin\\theta/R^2</span>. Thus</p><span class=\"fl-display\">\\frac{A'}{A_0}=\\frac{\\sin30^\\circ}{\\sin90^\\circ}\\left(\\frac R{2R}\\right)^2</span><span class=\"fl-display\">=\\frac12\\frac14=\\frac18.</span>",
   "other": {
-   "A": "<p>The dipole term arises from a closed circulating current consistent with steady charge conservation.</p>",
-   "B": "<p>The moment contains current and loop area, and the potential also varies with observation distance and angle.</p>",
-   "C": "<p>The would-be inverse-distance term is proportional to the directed displacement around a closed loop and vanishes.</p>"
+   "A": "<p>This accounts for the new sine factor only. The observation point is also twice as far away.</p>",
+   "B": "<p>The inverse-square change alone gives this factor. The angle has changed from <span class=\"fl-inline\">90^\\circ</span> to <span class=\"fl-inline\">30^\\circ</span>.</p>",
+   "C": "<p>This uses an inverse-cube radial dependence before applying the angle factor. The vector potential uses inverse square.</p>"
   }
  },
  "MCQ-41": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Away from the source the magnetic dipole term of the vector potential scales as <span class=\"fl-inline\">1/R^2</span>. Taking a curl introduces one more inverse length. At fixed angle the resulting magnetic field therefore scales as <span class=\"fl-inline\">1/R^3</span>.</p>",
+  "why": "<p>The static dipole potential scales as <span class=\"fl-inline\">R^{-2}</span>. Its curl gives a field proportional to <span class=\"fl-inline\">R^{-3}</span> times an angular factor. At a fixed angle that factor is unchanged, so <span class=\"fl-inline\">B(3R)/B(R)=3^{-3}=1/27</span>.</p>",
   "other": {
-   "A": "<p>The axial and equatorial fields are both nonzero for a dipole of nonzero moment.</p>",
-   "C": "<p>The potential can vanish on the axis while its spatial derivatives there produce a finite axial field.</p>",
-   "D": "<p>The dipole approximation requires a localized source and observation well beyond its size.</p>"
+   "A": "<p>This is the change in the dipole vector potential at a fixed nonaxial angle. Taking its curl introduces another inverse length.</p>",
+   "C": "<p>A <span class=\"fl-inline\">1/R</span> law would describe a different source, such as an ideal infinite wire. The finite closed loop has no such leading magnetic field.</p>",
+   "D": "<p>That would apply four inverse powers of distance. The vector potential has two and the curl adds one.</p>"
   }
  },
  "MCQ-42": {
@@ -414,9 +414,9 @@ Feynman.add('2-14', 'answers', {
   "page": 28,
   "why": "<p>Use the dipole angular factor <span class=\"fl-inline\">3(\\boldsymbol\\mu\\cdot\\hat{\\mathbf R})\\hat{\\mathbf R}-\\boldsymbol\\mu</span>. On the axis it reduces to <span class=\"fl-inline\">2\\boldsymbol\\mu</span>. On the equator it is <span class=\"fl-inline\">-\\boldsymbol\\mu</span>. The radial factor is common at equal distances, giving a two-to-one magnitude ratio.</p>",
   "other": {
-   "A": "<p>The field scales linearly with the dipole moment and falls as the inverse cube of distance.</p>",
-   "C": "<p>The potential can vanish on the axis while its spatial derivatives there produce a finite axial field.</p>",
-   "D": "<p>A steady circuit of conserved charge supplies the dipole moment and produces this spatial variation.</p>"
+   "A": "<p>In the equatorial plane the projection of the moment on the radius vanishes. The remaining field term points against the moment.</p>",
+   "C": "<p>It is the symmetric dipole potential that vanishes on axis. Its spatial derivatives produce a finite axial field there.</p>",
+   "D": "<p>The axial angular factor is <span class=\"fl-inline\">3-1=2</span> in magnitude and the equatorial factor is <span class=\"fl-inline\">1</span>. The stated ordering is reversed.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('2-14', 'answers', {
   "page": 29,
   "why": "<p>Both static fields contain the same direction factor <span class=\"fl-inline\">3(\\mathbf m\\cdot\\hat{\\mathbf R})\\hat{\\mathbf R}-\\mathbf m</span> divided by <span class=\"fl-inline\">R^3</span>, with the appropriate moment and physical constant. Both have twice the axial magnitude at the same radius as on the equator.</p>",
   "other": {
-   "A": "<p>The comparison concerns the leading dipole fields outside localized sources in the static limit.</p>",
-   "B": "<p>The two fields can have matching angular dependence while both are nonzero.</p>",
-   "D": "<p>A current loop supplies the observed dipole field with no need for magnetic monopoles.</p>"
+   "A": "<p>A dipole field has a polar component away from the axis. In the equatorial plane the field is perpendicular to the radius.</p>",
+   "B": "<p>Both angular factors give magnitude <span class=\"fl-inline\">2</span> on the axis and <span class=\"fl-inline\">1</span> on the equator at a common radius after normalization.</p>",
+   "D": "<p>The inverse-square dependence is that of the dipole vector potential. Its curl gives the magnetic field an extra inverse distance.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('2-14', 'answers', {
   "page": 30,
   "why": "<p>An electric dipole can consist of two opposite charges separated by a displacement. An ordinary magnetic dipole can be a closed current loop with an oriented area. Matching external angular patterns does not determine the internal sources uniquely.</p>",
   "other": {
-   "A": "<p>The shape of the angular dependence is shared, but field strength depends on distance and moment magnitude.</p>",
-   "C": "<p>Separated electric charges and circulating electric current can both exist with conserved total charge.</p>",
-   "D": "<p>A current loop supplies the observed dipole field with no need for magnetic monopoles.</p>"
+   "A": "<p>These sources give a radial inverse-square electric field and a circular inverse-distance magnetic field. Neither is the stated dipole pattern.</p>",
+   "C": "<p>The two like charges have a leading net-charge field, and the specified ring has no magnetic moment source.</p>",
+   "D": "<p>Those ideal interiors have uniform fields. Their geometry removes the localized far-field regime used in the comparison.</p>"
   }
  },
  "MCQ-45": {
