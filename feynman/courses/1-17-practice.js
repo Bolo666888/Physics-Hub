@@ -681,7 +681,7 @@ Feynman.add('1-17', 'practice', {
    "id": "FRQ-12",
    "page": 18,
    "title": "Transforming and auditing a particle",
-   "prompt": "<p>In <i>S</i>, a particle has <i>E=5.00 GeV</i>, <i>p<sub>x</sub>=3.00 GeV/c</i>, <i>p<sub>y</sub>=2.00 GeV/c</i>, and <i>p<sub>z</sub>=0</i>. Let <i>S'</i> move at <i>0.60c</i>.</p><p><b>(a) [3 points]</b> Calculate all four transformed components.</p><p><b>(b) [3 points]</b> Calculate invariant mass in both frames.</p><p><b>(c) [3 points]</b> Explain why <i>p'<sub>x</sub>=0</i> does not mean the particle is at rest and find its primed speed.</p><p><b>(d) [3 points]</b> Apply an independent inverse or observer-energy check and identify one plausible sign error it detects.</p>",
+   "prompt": "<p>A particle in <span class=\"fl-inline\">S</span> has total energy <span class=\"fl-inline\">E=5.00\\,\\mathrm{GeV}</span> and momentum components <span class=\"fl-inline\">(p_x,p_y,p_z)=(3.00,2.00,0)\\,\\mathrm{GeV}/c</span>. Let <span class=\"fl-inline\">S'</span> move along <span class=\"fl-inline\">+x</span> at <span class=\"fl-inline\">0.60c</span> relative to <span class=\"fl-inline\">S</span>.</p><p><b>(a) [3 points]</b> Calculate all four transformed components.</p><p><b>(b) [3 points]</b> Calculate invariant mass in both frames.</p><p><b>(c) [3 points]</b> Use the transformed momentum to decide if <span class=\"fl-inline\">S'</span> is the rest frame. Find the particle’s speed and direction in <span class=\"fl-inline\">S'</span>.</p><p><b>(d) [3 points]</b> Apply an independent inverse or observer-energy check and identify one plausible sign error it detects.</p>",
    "section": "4"
   },
   {
@@ -716,7 +716,7 @@ Feynman.add('1-17', 'practice', {
    "id": "FRQ-17",
    "page": 19,
    "title": "Two-photon systems",
-   "prompt": "<p>Two photons have energies <i>E<sub>1</sub></i> and <i>E<sub>2</sub></i> and meet at angle <i>θ</i>.</p><p><b>(a) [3 points]</b> Derive <i>M<sup>2</sup>c<sup>4</sup>=2E<sub>1</sub>E<sub>2</sub>(1-cosθ)</i> using four-vector scalar products.</p><p><b>(b) [3 points]</b> Evaluate <i>M</i> for two <i>2.00 MeV</i> photons moving oppositely.</p><p><b>(c) [3 points]</b> Evaluate the system norm for the same photons moving parallel and discuss the center-of-momentum frame.</p><p><b>(d) [3 points]</b> For two <i>1.00 GeV</i> photons at <i>60°</i>, calculate <i>M</i> and estimate the effect of reconstructing <i>55°</i> instead.</p>",
+   "prompt": "<p>Two photons of energies <span class=\"fl-inline\">E_1</span> and <span class=\"fl-inline\">E_2</span> have a mutual angle <span class=\"fl-inline\">\\theta</span> between their propagation directions.</p><p><b>(a) [3 points]</b> Derive <span class=\"fl-inline\">M^2c^4=2E_1E_2(1-\\cos\\theta)</span> from the scalar product of the two photon four-momenta.</p><p><b>(b) [3 points]</b> Evaluate <i>M</i> for two <i>2.00 MeV</i> photons moving oppositely.</p><p><b>(c) [3 points]</b> Evaluate the system norm for the same photons moving parallel and discuss the center-of-momentum frame.</p><p><b>(d) [3 points]</b> For two <i>1.00 GeV</i> photons at <i>60°</i>, calculate <i>M</i> and estimate the effect of reconstructing <i>55°</i> instead.</p>",
    "section": "5"
   },
   {
