@@ -432,31 +432,31 @@ Feynman.add('1-18', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The pivot force acts through the pivot, so its moment about that point vanishes despite its magnitude.</p><p><b>Reasoning checkpoint:</b> Choose an origin that removes unknown external torques, not one that hides real ones.</p>",
+  "why": "<p>The pin force can be hard to measure over a short collision. At the pin its position relative to the chosen origin is zero at every instant.</p><span class=\"fl-display\">\\int\\mathbf r_{\\rm pin}\\times\\mathbf F_{\\rm pin}\\,dt=\\mathbf0</span><p>This removes one unknown angular impulse. For the bar and projectile together, still check for other external moments, such as gravity or a bearing couple.</p>",
   "other": {
-   "A": "<p>Other forces such as gravity may remain nonzero.</p>",
-   "B": "<p>Origin choice cannot make an inelastic impact conserve mechanical energy.</p>",
-   "D": "<p>Moment of inertia still depends on mass distribution about the selected axis.</p>"
+   "A": "<p>The pin can deliver a large impulse to prevent translation of the attachment point. Changing the origin leaves the forces intact.</p>",
+   "B": "<p>A projectile can stick or deform the bar. Moving the reference point cannot reverse those internal energy transfers.</p>",
+   "D": "<p>Every mass element away from the pin contributes <span class=\"fl-inline\">r^2\\,dm</span> to the moment of inertia about that pin.</p>"
   }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The force can determine translational reaction while contributing no torque about its own point of application.</p><p><b>Reasoning checkpoint:</b> \"Zero torque about one point\" is not equivalent to \"physically irrelevant force.\"</p>",
+  "why": "<p>Use the position of the application point relative to each origin. The radius from the pin vanishes, while the radius from the center is perpendicular to the force.</p><span class=\"fl-display\">\\tau_{\\rm pin}=0,\\qquad |\\tau_{\\rm CM}|=dF.</span><p>The force itself enters the linear momentum equation in either description. Changing the origin changes only how its moment is calculated.</p>",
   "other": {
-   "A": "<p>Torque is force times lever arm; at the pivot the lever arm is zero.</p>",
-   "C": "<p>It remains necessary in force balance and stress analysis.</p>",
-   "D": "<p>Static equilibrium also requires the other force and torque sums to vanish.</p>"
+   "A": "<p>The distance <span class=\"fl-inline\">d</span> is measured from the center of mass. The lever arm about the pin itself is zero.</p>",
+   "C": "<p>Every external force enters <span class=\"fl-inline\">M\\mathbf a_{\\rm CM}=\\sum\\mathbf F</span>, including the pin reaction.</p>",
+   "D": "<p>Here the force is horizontal and the center-to-pin radius is vertical. The lever arm about the center is the full distance <span class=\"fl-inline\">d</span>.</p>"
   }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 14,
-  "why": "<p>From <i>I<sub>1</sub>ω<sub>1</sub>=I<sub>2</sub>ω<sub>2</sub></i>, setting <i>I<sub>2</sub>=2I<sub>1</sub></i> gives <i>ω<sub>2</sub>=ω<sub>1</sub>/2</i>.</p><p><b>Reasoning checkpoint:</b> Inverse proportionality applies only while external angular impulse is negligible.</p>",
+  "why": "<p>Compare the endpoints using the conserved component <span class=\"fl-inline\">L=I\\omega</span> for each rigid configuration.</p><span class=\"fl-display\">I_1\\omega_1=2I_1\\omega_2,\\qquad \\omega_2=\\frac{\\omega_1}{2}</span><p>The rotational energy <span class=\"fl-inline\">L^2/(2I)</span> then falls to half its initial value. This gives a separate check on the change in angular speed.</p>",
   "other": {
-   "A": "<p>Doubling speed as inertia doubles would quadruple <i>Iω</i>.</p>",
-   "B": "<p>A fourfold increase would violate conservation even more strongly.</p>",
-   "C": "<p>Unchanged speed would double angular momentum.</p>"
+   "A": "<p>Doubling both inertia and spin rate would quadruple angular momentum.</p>",
+   "B": "<p>This would conserve rotational kinetic energy. Shape changes can exchange that energy with internal energy.</p>",
+   "C": "<p>Keeping the spin rate unchanged when inertia doubles would require twice the angular momentum.</p>"
   }
  },
  "MCQ-47": {
@@ -464,39 +464,39 @@ Feynman.add('1-18', 'answers', {
   "page": 14,
   "why": "<p>For rigid rotation about a fixed axis, every marker sweeps the same angle during the same time. Each off-axis marker should therefore satisfy</p><span class=\"fl-display\">\\frac{v_i}{r_i}=|\\omega|.</span><p>A reproducible disagreement beyond measurement uncertainty rules out the common rotation model. Larger linear speed at larger radius is expected.</p>",
   "other": {
-   "B": "<p>Greater outer speed is the expected <i>v=rω</i> behavior.</p>",
-   "C": "<p>Common angular velocity is the defining rigid-rotation prediction.</p>",
-   "D": "<p>Inward acceleration is required for circular paths and does not imply deformation.</p>"
+   "B": "<p>The rigid-disk relation <span class=\"fl-inline\">v=r|\\omega|</span> predicts a larger linear speed for an outer marker.</p>",
+   "C": "<p>Equal angular velocities keep the angles between the radii fixed, as required for rigid rotation.</p>",
+   "D": "<p>Their directions of motion turn continuously. Inward acceleration <span class=\"fl-inline\">r\\omega^2</span> is expected even for a perfectly rigid disk.</p>"
   }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 14,
-  "why": "<p>For the wheel-only system, bearing friction crosses the boundary and provides an external angular impulse.</p><p><b>Reasoning checkpoint:</b> Conservation depends on the selected system and external interactions during the interval.</p>",
+  "why": "<p>For the wheel alone, a resisting bearing torque is external. With positive initial spin and a constant opposing torque of magnitude <span class=\"fl-inline\">b</span>,</p><span class=\"fl-display\">\\Delta L_z=-b\\,\\Delta t</span><p>until the wheel stops. Including the support moves that interaction inside the system. Any torque from the ground on the enlarged system then needs its own accounting.</p>",
   "other": {
-   "A": "<p>Friction changes momentum without changing the wheel's mass appreciably.</p>",
-   "C": "<p>Wheels are standard systems for angular-momentum analysis.</p>",
-   "D": "<p>Friction does not make mass distribution or moment of inertia vanish.</p>"
+   "A": "<p>Even with constant <span class=\"fl-inline\">I</span> the product <span class=\"fl-inline\">I\\omega</span> falls as the bearing torque slows the wheel.</p>",
+   "C": "<p>One torque acts on the wheel, the other on the bearing. Only the first belongs in the wheel's balance.</p>",
+   "D": "<p>Energy loss integrates power <span class=\"fl-inline\">\\tau\\omega</span>. Angular momentum change integrates torque <span class=\"fl-inline\">\\tau</span>, so the spin rate matters to their relation.</p>"
   }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 14,
-  "why": "<p>A torque sweep and measured <i>α</i> test linearity; slope estimates <i>1/I</i> or its reciprocal depending on plotted axes.</p><p><b>Reasoning checkpoint:</b> Strong tests vary an input, predict a relationship, and examine residuals and systematic offsets.</p>",
+  "why": "<p>Keep the spin direction fixed, vary the applied torque, and measure acceleration at comparable speeds. The net torque is the applied torque minus the resistance.</p><span class=\"fl-display\">I\\alpha=\\tau_{\\rm app}-b,\\qquad \\alpha=\\frac{\\tau_{\\rm app}}{I}-\\frac bI</span><p>The slope determines inertia. The horizontal crossing at zero acceleration gives <span class=\"fl-inline\">b</span>. Curved residuals or a drift with speed would call the constant-resistance model into question.</p>",
   "other": {
-   "A": "<p>One position provides neither angular acceleration nor a torque-response relationship.</p>",
-   "B": "<p>Unmeasured friction can create a biased slope or intercept and should be diagnosed.</p>",
-   "D": "<p>Dimensional agreement is necessary but cannot validate the dynamical law experimentally.</p>"
+   "A": "<p>This describes the inverse plot of applied torque against acceleration, since <span class=\"fl-inline\">\\tau_{\\rm app}=I\\alpha+b</span>.</p>",
+   "B": "<p>A coasting rotor at zero applied torque still decelerates at <span class=\"fl-inline\">-b/I</span>. A zero intercept ignores the bearing losses.</p>",
+   "D": "<p>The positive intercept would predict that the bearing speeds up a freely coasting rotor. The resisting torque enters with a minus sign.</p>"
   }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Center-of-mass and angular-momentum theorems reorganize summed Newtonian particle mechanics into tractable extended-body laws.</p><p><b>Reasoning checkpoint:</b> The chapter's power lies in choosing collective variables that ignore irrelevant internal detail without denying it.</p>",
+  "why": "<p>Add the particle equations. For paired central internal forces, their sum and their total moment both vanish. The remaining balances are</p><span class=\"fl-display\">M\\mathbf a_{\\rm CM}=\\sum\\mathbf F_{\\rm ext}</span><span class=\"fl-display\">\\frac{d\\mathbf L_{\\rm CM}}{dt}=\\sum\\boldsymbol\\tau_{\\rm ext,CM}.</span><p>A force applied through the center illustrates translation with zero moment. A couple illustrates a moment with zero resultant force.</p>",
   "other": {
-   "B": "<p>The rotational laws were derived from Newton's second and third laws rather than introduced as unrelated principles.</p>",
-   "C": "<p>Internal forces redistribute motion but cannot change total momentum of a closed fixed-particle system.</p>",
-   "D": "<p>Conserved angular momentum permits changing <i>I</i>, <i>ω</i>, and mechanical energy.</p>"
+   "B": "<p>A pure couple has zero net force but a nonzero moment. Moving every force to the center erases that information.</p>",
+   "C": "<p>Newtonian internal force pairs cancel in the vector sum. Summing magnitudes instead would turn internal stresses into a spurious resultant.</p>",
+   "D": "<p>Energy supplies one scalar. It cannot determine the directions of either the resultant force or its moment.</p>"
   }
  },
  "FRQ-01": {

@@ -519,84 +519,84 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Why is choosing the pivot as origin often useful in an impact problem?</p>",
+   "prompt": "<p>A projectile strikes a bar on an ideal fixed pin. Why is it useful to take angular moments about the pin during the impact?</p>",
    "choices": [
-    "It makes every external force vanish.",
-    "It guarantees energy conservation.",
-    "Pivot force has zero lever arm and therefore zero torque about that point.",
-    "It makes moment of inertia independent of mass."
+    "It makes the external impulse on the bar vanish.",
+    "It guarantees that kinetic energy is conserved.",
+    "The pin reaction acts through the chosen origin and has zero moment about it.",
+    "It eliminates the inertia of the bar."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>Which statement about a large pivot force is correct?</p>",
+   "prompt": "<p>A pin exerts a large horizontal force <span class=\"fl-inline\">F</span> at one end of a bar. The bar is vertical and the center of mass is a distance <span class=\"fl-inline\">d</span> from the pin. Which statement is correct?</p>",
    "choices": [
-    "It must always cause a large angular impulse about the pivot.",
-    "It can have zero torque about the pivot despite being important for force balance.",
-    "It may be omitted from all equations.",
-    "It proves the body is in static equilibrium."
+    "The force produces torque of magnitude <span class=\"fl-inline\">Fd</span> about the pin.",
+    "The force contributes to the linear force balance and has zero torque about the pin.",
+    "The force can be omitted from the center-of-mass equation.",
+    "The force has zero torque about the center of mass as well."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>If a rotating system's angular momentum is conserved while <i>I</i> doubles, <i>ω</i> becomes</p>",
+   "prompt": "<p>An isolated rotor changes from one rigid configuration to another about the same axis. Its axial angular momentum is conserved and its moment of inertia doubles. What is the new angular speed for initial speed <span class=\"fl-inline\">\\omega_1&gt;0</span>?</p>",
    "choices": [
-    "twice as large.",
-    "four times as large.",
-    "unchanged.",
-    "half as large."
+    "<span class=\"fl-inline\">2\\omega_1</span>",
+    "<span class=\"fl-inline\">\\omega_1/\\sqrt2</span>",
+    "<span class=\"fl-inline\">\\omega_1</span>",
+    "<span class=\"fl-inline\">\\omega_1/2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>A disk is modeled as rotating rigidly about a fixed axis. Speeds and distances from the axis are measured for multiple off-axis markers. Which observation most directly challenges the model?</p>",
+   "prompt": "<p>Marker speeds and distances from a fixed axis are measured simultaneously on a disk. Which reproducible result beyond measurement uncertainty contradicts rigid rotation about that axis?</p>",
    "choices": [
-    "Different marked points have different <i>v/r</i> at the same instant.",
+    "Different off-axis markers have different values of <span class=\"fl-inline\">v/r</span> at the same instant.",
     "Outer points have greater linear speed.",
     "Every point has the same angular velocity.",
-    "The body has nonzero inward acceleration."
+    "Off-axis markers have nonzero inward accelerations."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Why can bearing friction spoil angular-momentum conservation for a wheel-only system?</p>",
+   "prompt": "<p>A flywheel slows in its bearings after the motor is disconnected. Why can the wheel's angular momentum about its axis change if the wheel alone is the system?</p>",
    "choices": [
-    "Friction changes the wheel's mass instantaneously.",
-    "Friction is an external torque crossing the chosen system boundary.",
-    "Angular momentum never applies to wheels.",
-    "Friction guarantees <i>I=0</i>."
+    "Friction must remove mass from the wheel to change angular momentum.",
+    "The bearing supplies an external torque on the wheel.",
+    "The wheel and bearing exert opposite torques that both act on the wheel.",
+    "All energy converted to heat removes the same numerical amount of angular momentum."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>Which procedure best tests <i>τ=Iα</i> experimentally for a fixed rotor?</p>",
+   "prompt": "<p>A rotor turns in one sense with constant <span class=\"fl-inline\">I</span> and an approximately constant resisting torque <span class=\"fl-inline\">b</span>. You plot angular acceleration <span class=\"fl-inline\">\\alpha</span> vertically against applied torque <span class=\"fl-inline\">\\tau_{\\rm app}</span> horizontally. What should a fit to several calibrated torques give?</p>",
    "choices": [
-    "Measure only one angular position.",
-    "Assume friction is zero without checking.",
-    "Vary calibrated applied torque, measure angular acceleration, and examine slope and intercept.",
-    "Compare torque units with energy units only."
+    "Slope <span class=\"fl-inline\">I</span> and intercept <span class=\"fl-inline\">b</span>.",
+    "Slope <span class=\"fl-inline\">1/I</span> and zero intercept even for <span class=\"fl-inline\">b&gt;0</span>.",
+    "Slope <span class=\"fl-inline\">1/I</span> and intercept <span class=\"fl-inline\">-b/I</span>.",
+    "Slope <span class=\"fl-inline\">1/I</span> and intercept <span class=\"fl-inline\">+b/I</span>."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>Which statement best unifies this chapter?</p>",
+   "prompt": "<p>An extended body tumbles and translates under external forces. Which strategy gives its center-of-mass acceleration and the rate of change of its angular momentum about the center?</p>",
    "choices": [
-    "Extended-body motion becomes tractable by separating center-of-mass translation and using torque-angular-momentum relations for rotation.",
-    "Rotation requires laws unrelated to Newtonian mechanics.",
-    "Internal forces can change total momentum without external influence.",
-    "Conservation of angular momentum guarantees conservation of angular speed and kinetic energy."
+    "Sum external forces for the translation and sum their moments about the center for the angular-momentum change.",
+    "Apply the net force at the center and discard the original lines of action.",
+    "Add the magnitudes of the internal forces to find the center-of-mass acceleration.",
+    "Infer both rates from the kinetic energy alone."
    ],
    "section": "4"
   },
