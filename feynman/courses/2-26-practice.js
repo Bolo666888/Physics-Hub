@@ -185,21 +185,21 @@ Feynman.add('2-26', 'practice', {
    "page": 9,
    "prompt": "<p>What is the net outward electric flux through a closed surface containing only a uniformly moving nonzero charge <span class=\"fl-inline\">q</span> strictly inside it?</p>",
    "choices": [
-    "It becomes zero.",
+    "It decreases to <span class=\"fl-inline\">(1-\\beta^2)q/\\epsilon_0</span>.",
     "It equals <span class=\"fl-inline\">\\gamma q/\\epsilon_0</span>.",
     "It equals <span class=\"fl-inline\">q/\\epsilon_0</span>.",
-    "It depends on the boost direction of the surface."
+    "It depends on whether the surrounding box's longest side lies along the motion."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which magnetic field belongs to a uniformly moving point charge?</p>",
+   "prompt": "<p>Which relation gives the magnetic field of a point charge moving uniformly with velocity <span class=\"fl-inline\">\\mathbf v</span>, in terms of its electric field at the same lab event?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf B=c^2\\mathbf v\\times\\mathbf E</span>",
-    "<span class=\"fl-inline\">\\mathbf B=\\mathbf v\\cdot\\mathbf E</span>",
-    "<span class=\"fl-inline\">\\mathbf B=\\mathbf E\\times\\mathbf v</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\gamma\\,\\mathbf v\\times\\mathbf E/c^2</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf E\\times\\mathbf v/c^2</span>",
     "<span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c^2</span>"
    ],
    "section": "2"
@@ -210,8 +210,8 @@ Feynman.add('2-26', 'practice', {
    "prompt": "<p>Away from the source itself, what magnetic field does a uniformly moving point charge produce on its line of motion?</p>",
    "choices": [
     "Its magnitude is <span class=\"fl-inline\">E/c</span> for every speed.",
-    "Undefined everywhere on the axis.",
-    "Maximum and parallel to velocity.",
+    "Its magnitude is <span class=\"fl-inline\">vE/c^2</span> on both sides of the charge.",
+    "The field is along the axis and reverses on crossing the charge.",
     "Zero."
    ],
    "section": "2"
@@ -219,11 +219,11 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>Why is the contracted field-line picture not a general transformation method?</p>",
+   "prompt": "<p>Why can squeezing a static drawing of electric field lines along the boost direction fail to predict the transformed electric field?</p>",
    "choices": [
-    "Electric fields never transform.",
-    "Lorentz contraction is false.",
-    "Field lines are directly measurable strings.",
+    "The boost scales the same electric components by different amounts for different source charges.",
+    "The only missing operation is a uniform change of the electric line density.",
+    "One must rotate all electric lines into the boost direction.",
     "Field lines are representations, and superposed fields need the tensor law."
    ],
    "section": "2"
@@ -231,12 +231,12 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Why can particle forces fail to be equal and opposite at one lab time?</p>",
+   "prompt": "<p>In a two-charge system why can the mechanical forces on the charges fail to cancel at a given lab time?</p>",
    "choices": [
     "The electromagnetic field can carry the missing momentum.",
-    "Magnetic force has no direction.",
-    "Charges have no inertia.",
-    "Momentum is not conserved in relativity."
+    "The electric charge of each particle acquires a speed-dependent factor.",
+    "The magnetic part of the force does no work, so it cannot transport momentum.",
+    "Evaluating both forces at a common retarded time always restores a mechanical action-reaction pair."
    ],
    "section": "2"
   },

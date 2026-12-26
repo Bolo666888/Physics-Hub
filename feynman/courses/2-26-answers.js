@@ -154,9 +154,9 @@ Feynman.add('2-26', 'answers', {
   "page": 11,
   "why": "<p>Sum the radial flux through spherical rings at one lab time. The rings near the equator carry enhanced flux, while the polar regions carry less. Their sum is fixed by the charge inside.</p><span class=\"fl-display\">\\oint\\mathbf E\\cdot d\\mathbf a=\\frac q{\\epsilon_0}</span><p>The same law holds for any closed surface that contains the source strictly inside.</p>",
   "other": {
-   "A": "<p>A nonzero enclosed charge remains.</p>",
-   "B": "<p>Local enhancement is balanced by suppression elsewhere.</p>",
-   "D": "<p>A closed surface enclosing the charge gives the same flux at that lab time.</p>"
+   "A": "<p>This uses the weakest, axial field at all points of a sphere. The larger flux per area near its equator compensates for the weaker polar field.</p>",
+   "B": "<p>The transverse enhancement by <span class=\"fl-inline\">\\gamma</span> applies only to the equatorial field. It does not multiply the charge or the flux through the entire closed surface.</p>",
+   "D": "<p>A deformation of the closed surface changes local angles and areas. With no charge crossing it, Gauss's law gives the same total flux.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('2-26', 'answers', {
   "page": 11,
   "why": "<p>Take the curl of <span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2</span> for constant source velocity. Because <span class=\"fl-inline\">\\partial_t\\mathbf A</span> is parallel to <span class=\"fl-inline\">\\mathbf v</span>, it makes no contribution to <span class=\"fl-inline\">\\mathbf v\\times\\mathbf E</span>.</p><span class=\"fl-display\">\\mathbf B=\\frac{\\nabla\\phi\\times\\mathbf v}{c^2}=\\frac{\\mathbf v\\times\\mathbf E}{c^2}</span><p>On either side along the motion axis, the radial field is collinear with velocity and <span class=\"fl-inline\">\\mathbf B=0</span>.</p>",
   "other": {
-   "A": "<p>The SI factor is inverted.</p>",
-   "B": "<p>A dot product is scalar.</p>",
-   "C": "<p>This reverses the cross product and omits <span class=\"fl-inline\">1/c^2</span>. Both the direction and SI units would be wrong.</p>"
+   "A": "<p>The factor <span class=\"fl-inline\">v/c</span> is dimensionless. The resulting units would still be electric-field units, whereas <span class=\"fl-inline\">B</span> has the units of <span class=\"fl-inline\">E/c</span>.</p>",
+   "B": "<p>The boosted electric field already includes the factor for the transverse transformation. Forming the ratio of the two lab fields cancels that factor.</p>",
+   "C": "<p>Take a positive charge moving along <span class=\"fl-inline\">+x</span> and an observation point directly above it along <span class=\"fl-inline\">+y</span>. The circulation is along <span class=\"fl-inline\">+z</span> there. This reversed order would give <span class=\"fl-inline\">-z</span>.</p>"
   }
  },
  "MCQ-18": {
@@ -174,9 +174,9 @@ Feynman.add('2-26', 'answers', {
   "page": 12,
   "why": "<p>On the axis the electric field of a uniformly moving point charge is collinear with its velocity. Their cross product vanishes.</p><span class=\"fl-display\">B=\\frac{vE}{c^2}|\\sin\\theta|</span><p>At fixed nonzero distance, moving slightly off the axis introduces a small transverse electric component and a magnetic field circulating around the axis.</p>",
   "other": {
-   "A": "<p>That relation applies to radiation, not the axis here.</p>",
-   "B": "<p>It is defined away from the point charge and equals zero.</p>",
-   "C": "<p>A magnetic field cannot result from a parallel cross product.</p>"
+   "A": "<p>The wave relation applies to transverse fields traveling at <span class=\"fl-inline\">c</span>. The electric field here is longitudinal on the motion axis.</p>",
+   "B": "<p>This is the magnitude when <span class=\"fl-inline\">\\mathbf v</span> and <span class=\"fl-inline\">\\mathbf E</span> make a right angle. On the axis their angle is either zero or <span class=\"fl-inline\">\\pi</span>.</p>",
+   "C": "<p>That describes the electric field of the moving charge. Its magnetic field circulates about the axis and cannot have a longitudinal component.</p>"
   }
  },
  "MCQ-19": {
@@ -184,9 +184,9 @@ Feynman.add('2-26', 'answers', {
   "page": 12,
   "why": "<p>A compressed Coulomb pattern can depict one uniformly moving source. Superpose a magnetic background and a boost now adds a transverse electric contribution <span class=\"fl-inline\">\\gamma\\,\\mathbf v\\times\\mathbf B_{\\rm bg}</span>. Deforming the old electric lines alone would miss that contribution entirely.</p>",
   "other": {
-   "A": "<p>They do transform and mix with magnetic fields.</p>",
-   "B": "<p>Lorentz contraction is valid for suitable spatial measurements.</p>",
-   "C": "<p>They are visualization conventions.</p>"
+   "A": "<p>The transformation at an event is linear and acts on the total field. All source contributions undergo the same boost.</p>",
+   "B": "<p>A pure magnetic field starts with no electric lines at all, yet a transverse boost can produce a nonzero electric field. Rescaling the original line density could never produce it.</p>",
+   "C": "<p>The parallel electric component remains unchanged. The transverse components can still be nonzero and depend on the original magnetic field.</p>"
   }
  },
  "MCQ-20": {
@@ -194,9 +194,9 @@ Feynman.add('2-26', 'answers', {
   "page": 13,
   "why": "<p>The Lorentz forces act on particles while the fields also store and transport momentum. In Chapter 27 the vacuum field momentum density is</p><span class=\"fl-display\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B .</span><p>A complete momentum balance includes its rate of change and stresses on the surrounding surface. The two particle forces by themselves can have a nonzero sum.</p>",
   "other": {
-   "B": "<p>It is a definite cross product.</p>",
-   "C": "<p>Charged particles have relativistic momentum.</p>",
-   "D": "<p>Total local momentum is conserved.</p>"
+   "B": "<p>The electric charge carried by each particle is invariant. The fields and currents used to compute its force transform between frames.</p>",
+   "C": "<p>A transverse force changes the direction of a particle's momentum without changing its kinetic energy. A zero power contribution alone says nothing about the momentum balance.</p>",
+   "D": "<p>The two observation events generally have different retarded source events. An earlier force pair cannot account for the momentum presently stored in the fields.</p>"
   }
  },
  "MCQ-21": {
