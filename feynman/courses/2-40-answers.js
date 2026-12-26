@@ -332,47 +332,92 @@ Feynman.add('2-40', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>For rotation about <span class=\"fl-inline\">z</span> with rate <span class=\"fl-inline\">\\Omega</span>, the components are <span class=\"fl-inline\">v_x=-\\Omega y</span> and <span class=\"fl-inline\">v_y=\\Omega x</span>. The curl has <span class=\"fl-inline\">z</span> component <span class=\"fl-inline\">\\Omega-(-\\Omega)=2\\Omega</span>. The marker therefore spins at half the vorticity.</p>"
+  "why": "<p>For rotation about <span class=\"fl-inline\">z</span> with rate <span class=\"fl-inline\">\\Omega</span>, the components are <span class=\"fl-inline\">v_x=-\\Omega y</span> and <span class=\"fl-inline\">v_y=\\Omega x</span>. The curl has <span class=\"fl-inline\">z</span> component <span class=\"fl-inline\">\\Omega-(-\\Omega)=2\\Omega</span>. The marker therefore spins at half the vorticity.</p>",
+  "other": {
+   "A": "<p>The two perpendicular velocity gradients each contribute one copy of the angular speed to the curl. Identifying the curl itself with the spin counts both.</p>",
+   "C": "<p>The curl is already twice the rotation vector. Doubling the curl would give four times the marker’s angular velocity.</p>",
+   "D": "<p>Rigid rotation preserves every distance while changing the direction of a material line. Two marks on the fluid can rotate together at fixed separation.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Zero vorticity eliminates the cross product. A spatial change in speed still gives the gradient of kinetic energy per mass, <span class=\"fl-inline\">\\nabla(v^2/2)</span>. Irrotational flow can accelerate through a constriction.</p>"
+  "why": "<p>Zero vorticity eliminates the cross product. A spatial change in speed still gives the gradient of kinetic energy per mass, <span class=\"fl-inline\">\\nabla(v^2/2)</span>. Irrotational flow can accelerate through a constriction.</p>",
+  "other": {
+   "A": "<p>For <span class=\"fl-inline\">v_x=ax</span> the convective acceleration is <span class=\"fl-inline\">a^2x</span> in the axial direction. Reversing the gradient would predict the opposite sign.</p>",
+   "B": "<p>The derivative of a square produces a factor of two. The dot product of velocity with a component derivative needs only one copy.</p>",
+   "D": "<p>A vanishing curl removes the rotational term but leaves the gradient of kinetic energy. In a potential flow this gradient can be large.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 21,
-  "why": "<p>A streamline is tangent everywhere to the instantaneous velocity field. A particle moving with that field has just this tangent. Since the field stays fixed, the particle follows the streamline passing through its initial position.</p>"
+  "why": "<p>A streamline is tangent everywhere to the instantaneous velocity field. A particle moving with that field has just this tangent. Since the field stays fixed, the particle follows the streamline passing through its initial position.</p>",
+  "other": {
+   "B": "<p>Both curves have the local velocity as their tangent. A perpendicular crossing would require a different velocity for the particle.</p>",
+   "C": "<p>A parcel can change speed along a curved or converging streamline. Only the direction at each point fixes the path geometry.</p>",
+   "D": "<p>Streamlines are constructed from the velocity field at a given instant. In a steady field their shapes and locations are fixed.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Euler's equation gives <span class=\"fl-inline\">\\nabla B=\\mathbf v\\times\\boldsymbol\\omega</span>. If <span class=\"fl-inline\">\\boldsymbol\\omega=0</span>, all components of this gradient vanish. Irrotationality is sufficient, although special vortical flows can also have uniform <span class=\"fl-inline\">B</span>.</p>"
+  "why": "<p>Euler's equation gives <span class=\"fl-inline\">\\nabla B=\\mathbf v\\times\\boldsymbol\\omega</span>. If <span class=\"fl-inline\">\\boldsymbol\\omega=0</span>, all components of this gradient vanish. Irrotationality is sufficient, although special vortical flows can also have uniform <span class=\"fl-inline\">B</span>.</p>",
+  "other": {
+   "A": "<p>A cross section constrains flux within one tube. It gives no relation between the Bernoulli values on separate tubes.</p>",
+   "B": "<p>Steady rotation gives closed circular streamlines with different pressure and speed at different radii.</p>",
+   "C": "<p>A parallel shear flow <span class=\"fl-inline\">v_x=ay</span> at constant height can have uniform pressure yet different kinetic energies on different streamlines.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 22,
-  "why": "<p>The potential term cancels in the difference. Bernoulli's equation gives <span class=\"fl-inline\">p_2-p_1=\\rho(v_1^2-v_2^2)/2</span>. The right side is negative for a speed increase, so the downstream pressure is smaller.</p>"
+  "why": "<p>The potential term cancels in the difference. Bernoulli's equation gives <span class=\"fl-inline\">p_2-p_1=\\rho(v_1^2-v_2^2)/2</span>. The right side is negative for a speed increase, so the downstream pressure is smaller.</p>",
+  "other": {
+   "A": "<p>Increasing the static pressure as well as the kinetic energy would increase the total mechanical energy per mass at the same height.</p>",
+   "B": "<p>Equal elevations remove the gravitational difference. The pressure difference must still balance the change of kinetic energy.</p>",
+   "C": "<p>The change is fixed by the two speeds, but the starting pressure has not been supplied. A finite drop need not exhaust it.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The stream converges near the edge so the narrowest jet can have area below the geometric hole area. Viscous dissipation can also reduce speed. Both effects enter a discharge coefficient <span class=\"fl-inline\">C_d</span> in <span class=\"fl-inline\">Q=C_d A\\sqrt{2gh}</span>.</p>"
+  "why": "<p>The stream converges near the edge so the narrowest jet can have area below the geometric hole area. Viscous dissipation can also reduce speed. Both effects enter a discharge coefficient <span class=\"fl-inline\">C_d</span> in <span class=\"fl-inline\">Q=C_d A\\sqrt{2gh}</span>.</p>",
+  "other": {
+   "A": "<p>A free jet in air has pressure near the surrounding atmospheric value. An absolute vacuum is unnecessary for a contraction.</p>",
+   "B": "<p>For an approximately incompressible liquid the density stays essentially unchanged. The jet area and speed can differ from the ideal estimate.</p>",
+   "D": "<p>Continuity requires the same nonzero flow through successive sections of the jet during steady discharge. It permits an area smaller than the opening.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The kinetic and gravitational terms are equal at the two stations. A positive loss per mass <span class=\"fl-inline\">h_{\\rm loss}</span> therefore gives <span class=\"fl-inline\">p_{\\rm out}=p_{\\rm in}-\\rho h_{\\rm loss}</span>. Both static and stagnation pressures are lower downstream.</p>"
+  "why": "<p>The kinetic and gravitational terms are equal at the two stations. A positive loss per mass <span class=\"fl-inline\">h_{\\rm loss}</span> therefore gives <span class=\"fl-inline\">p_{\\rm out}=p_{\\rm in}-\\rho h_{\\rm loss}</span>. Both static and stagnation pressures are lower downstream.</p>",
+  "other": {
+   "A": "<p>Equal speeds cancel the kinetic-energy difference. A positive loss term remains to be supplied by a pressure decrease.</p>",
+   "C": "<p>Conservation of mass constrains flow rates. It does not prevent the conversion of organized mechanical energy into heat.</p>",
+   "D": "<p>Widening can recover some pressure relative to the throat. With dissipation and no pump the recovery falls short of the inlet value.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 24,
-  "why": "<p>Each oriented line element changes sign, while the velocity sampled at each point is the same. The integrand therefore changes sign with the reversed traversal, giving <span class=\"fl-inline\">-\\Gamma</span>.</p>"
+  "why": "<p>Each oriented line element changes sign, while the velocity sampled at each point is the same. The integrand therefore changes sign with the reversed traversal, giving <span class=\"fl-inline\">-\\Gamma</span>.</p>",
+  "other": {
+   "A": "<p>The contour length and speed field are unchanged. Each contribution has the same magnitude as before.</p>",
+   "B": "<p>The directed line element reverses even though the velocity does not. Their dot product therefore changes sign.</p>",
+   "C": "<p>The two opposite traversals would cancel if added together. Traversing the loop just once in reverse gives the negative of the original integral.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 25,
-  "why": "<p>A spanning disk would cross the excluded core, so one cannot set the integral of vorticity over that disk to zero using exterior data. For example, speed proportional to <span class=\"fl-inline\">1/r</span> around the core gives a finite radius-independent circulation.</p>"
+  "why": "<p>A spanning disk would cross the excluded core, so one cannot set the integral of vorticity over that disk to zero using exterior data. For example, speed proportional to <span class=\"fl-inline\">1/r</span> around the core gives a finite radius-independent circulation.</p>",
+  "other": {
+   "A": "<p>Stokes’ theorem requires knowledge of the curl over a spanning surface. Values on the boundary alone cannot justify a zero surface integral.</p>",
+   "C": "<p>An azimuthal velocity proportional to <span class=\"fl-inline\">1/r</span> can have both zero divergence and zero curl in the exterior while retaining circulation.</p>",
+   "D": "<p>A closed integral vanishes for the gradient of a single-valued potential. A winding path in the punctured region need not admit that description.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "D",

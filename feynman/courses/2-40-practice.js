@@ -471,7 +471,7 @@ Feynman.add('2-40', 'practice', {
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>A horizontal pipe recovers its original area after a constriction. The inlet and outlet have the same uniform speed, and some mechanical energy is dissipated. With no pump, does the original static pressure return?</p>",
+   "prompt": "<p>A steady flow of uniform density passes through a horizontal constriction. The downstream section returns to the inlet area and the same uniform speed. Mechanical energy is lost and there is no pump. Does the static pressure return to the inlet value?</p>",
    "choices": [
     "Yes, equal speeds force equal pressures even with losses.",
     "No. Dissipation leaves a pressure deficit even after the speed returns to its initial value.",
@@ -495,7 +495,7 @@ Feynman.add('2-40', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A velocity field has zero curl everywhere outside an excluded straight vortex core. Can a loop that winds once around the core have nonzero circulation?</p>",
+   "prompt": "<p>The velocity field is smooth and curl-free outside an excluded straight vortex core extending to infinity in both directions. Can a loop winding once around the core have nonzero circulation?</p>",
    "choices": [
     "No. Zero curl on the loop alone enforces zero circulation.",
     "Yes. Every surface spanning such a loop intersects the excluded core.",
