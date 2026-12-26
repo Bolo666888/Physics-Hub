@@ -229,7 +229,7 @@ Feynman.add('2-23', 'lessons', [
     "heading": "Self-check · Two polarizations at one index triple",
     "kind": "check",
     "body": "<p>For the cube’s <span class=\"fl-inline\">(1,1,1)</span> mode, can the amplitudes be proportional to <span class=\"fl-inline\">(1,1,1)</span>? Give two independent allowed amplitude triples.</p>",
-    "answer": "<p>All three wave numbers are equal and nonzero, so Gauss’s law requires <span class=\"fl-inline\">A_x+A_y+A_z=0</span>. The proposed amplitudes have nonzero sum. Two allowed triples are</p><span class=\"fl-display\">(1,-1,0),\\qquad(1,1,-2).</span><p>Each has zero sum and they are orthogonal. Both use the same spatial indices and have frequency <span class=\"fl-inline\">c\\sqrt3/(2a)</span>.</p>"
+    "answer": "<p>The cube’s three wave numbers have a common nonzero value <span class=\"fl-inline\">k</span>. The divergence condition on the electric field therefore reduces to one constraint.</p><span class=\"fl-display\">k(A_x+A_y+A_z)=0\\quad\\Longrightarrow\\quad A_z=-(A_x+A_y).</span><p>The proposed triple <span class=\"fl-inline\">(1,1,1)</span> fails because its sum is three. Choose <span class=\"fl-inline\">(A_x,A_y)=(1,-1)</span> and <span class=\"fl-inline\">(1,1)</span> in turn. The complete triples are</p><span class=\"fl-display\">(1,-1,0),\\qquad(1,1,-2).</span><p>Their dot product is <span class=\"fl-inline\">1-1+0=0</span>, so they are independent. Both modes have the same spatial indices and frequency <span class=\"fl-inline\">c\\sqrt3/(2a)</span>.</p>"
    }
   ]
  },
