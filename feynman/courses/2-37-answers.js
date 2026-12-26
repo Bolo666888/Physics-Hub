@@ -82,42 +82,82 @@ Feynman.add('2-37', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Below <span class=\"fl-inline\">T_C</span> the moments within a domain can align strongly. Different domains can point along opposing directions, giving a small volume average and a reduced external field. An almost zero magnetometer reading alone cannot determine local order.</p>"
+  "why": "<p>Below <span class=\"fl-inline\">T_C</span> the moments within a domain can align strongly. Different domains can point along opposing directions, giving a small volume average and a reduced external field. An almost zero magnetometer reading alone cannot determine local order.</p>",
+  "other": {
+   "A": "<p>At low temperature neighboring moments can remain strongly correlated. Cancellation can take place between whole domains.</p>",
+   "B": "<p>Each domain can have a sizable magnetization. A near-zero average over the full specimen does not impose a zero value in each region.</p>",
+   "C": "<p>A single uniformly saturated state has a large net moment. It would contradict the specified macroscopic preparation.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Inside a wall neighboring moments are not quite parallel and some lie away from easy directions. Exchange penalizes abrupt spatial rotation, while anisotropy penalizes the region of unfavorable orientations. Their competition gives a finite wall width and energy per area.</p>"
+  "why": "<p>Inside a wall neighboring moments are not quite parallel and some lie away from easy directions. Exchange penalizes abrupt spatial rotation, while anisotropy penalizes the region of unfavorable orientations. Their competition gives a finite wall width and energy per area.</p>",
+  "other": {
+   "B": "<p>A wall can exist in a magnetically ordered insulator without any free electric charge. Its cost follows from the spatial magnetization pattern.</p>",
+   "C": "<p>A gradual wall can rotate fixed-length local moments while keeping their magnitudes large. The energy depends on their directions.</p>",
+   "D": "<p>Exchange favors spreading the turn, but a broad wall places many moments away from easy directions. Anisotropy can limit the width.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>In closure domains the magnetization turns so that more of the flux returns inside the sample. This reduces surface-normal magnetization and the field outside. The energy saved comes primarily from the magnetostatic stray field.</p>"
+  "why": "<p>In closure domains the magnetization turns so that more of the flux returns inside the sample. This reduces surface-normal magnetization and the field outside. The energy saved comes primarily from the magnetostatic stray field.</p>",
+  "other": {
+   "A": "<p>A closure pattern often introduces extra walls. Each new wall can add exchange energy through local misalignment.</p>",
+   "B": "<p>Turning the magnetization near a surface can require rotation away from an easy axis. The anisotropy contribution can increase.</p>",
+   "D": "<p>New interfaces between domains generally cost energy. They become favorable when reducing the stray field saves enough to offset that cost.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The preferred dimensions of a magnetostrictive crystal depend on the magnetization orientation. Rotating domains can produce strain, and applied stress can reciprocally favor one orientation over another. This couples magnetic configurations to elastic energy.</p>"
+  "why": "<p>The preferred dimensions of a magnetostrictive crystal depend on the magnetization orientation. Rotating domains can produce strain, and applied stress can reciprocally favor one orientation over another. This couples magnetic configurations to elastic energy.</p>",
+  "other": {
+   "B": "<p>Uniform translation moves the entire specimen without changing its dimensions. Magnetostriction concerns changes in length and shape.</p>",
+   "C": "<p>Rotation of the entire sample can result from magnetic torque. A magnetostrictive strain instead changes relative positions inside the material.</p>",
+   "D": "<p>Anisotropic magnetostriction can lengthen one axis and shorten another even with almost no net volume change.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Moving an existing wall can enlarge the volume already pointing toward the applied field. This often costs less energy at first than rotating moments in every domain away from an easy direction. Pinning and sample history determine how readily the wall moves.</p>"
+  "why": "<p>Moving an existing wall can enlarge the volume already pointing toward the applied field. This often costs less energy at first than rotating moments in every domain away from an easy direction. Pinning and sample history determine how readily the wall moves.</p>",
+  "other": {
+   "A": "<p>Local moment magnitudes within ordered domains can already be close to saturation. Enlarging favorably oriented regions still changes the sample average.</p>",
+   "C": "<p>Destroying exchange order would undermine the local alignment. Small applied fields can move boundaries while retaining order inside each domain.</p>",
+   "D": "<p>Coherent rotation of all moments can cost more anisotropy energy than moving an existing wall. Rotation often matters more after favorable domains have grown.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 9,
-  "why": "<p>A slowly varying applied field can leave a wall pinned until a local barrier is overcome. The wall can then move abruptly, changing the flux through a pickup coil. The resulting voltage pulses reveal discrete events in what may look like a smooth macroscopic curve.</p>"
+  "why": "<p>A slowly varying applied field can leave a wall pinned until a local barrier is overcome. The wall can then move abruptly, changing the flux through a pickup coil. The resulting voltage pulses reveal discrete events in what may look like a smooth macroscopic curve.</p>",
+  "other": {
+   "B": "<p>A smooth reversible law would give a smoothly varying magnetic response to a slow smooth ramp. The individual pulses record sudden changes.</p>",
+   "C": "<p>A small external signal can mask moving internal domains. Pinning and sudden wall motion provide a direct source of flux steps.</p>",
+   "D": "<p>Ordinary induction in a fixed coil tracks the applied ramp continuously. A steady ramp alone does not predict isolated bursts of varying size.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>In a complete magnetic cycle the net energy supplied per volume is the magnitude of <span class=\"fl-inline\">\\oint H\\,dB</span>. Its units are <span class=\"fl-inline\">\\mathrm{J/m^3}</span>. A material returning to the same state stores no net extra energy after that cycle, so the loop measures dissipation.</p>"
+  "why": "<p>In a complete magnetic cycle the net energy supplied per volume is the magnitude of <span class=\"fl-inline\">\\oint H\\,dB</span>. Its units are <span class=\"fl-inline\">\\mathrm{J/m^3}</span>. A material returning to the same state stores no net extra energy after that cycle, so the loop measures dissipation.</p>",
+  "other": {
+   "A": "<p>A coercive field is a horizontal intercept of a chosen reversal curve. The area combines a field strength and a change of induction.</p>",
+   "C": "<p>A single-site moment requires the number of contributing atoms and a magnetization. Loop area instead measures loss for the cycled volume.</p>",
+   "D": "<p>Multiplication by cycles per second converts energy density per cycle to power density. The total power also requires the specimen volume.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A magnetically soft material responds strongly to a small drive and is easy to reverse. Weak pinning and modest anisotropy can permit easy wall motion and a small coercive field. Magnetic softness refers to reversal behavior and need not imply low mechanical hardness.</p>"
+  "why": "<p>A magnetically soft material responds strongly to a small drive and is easy to reverse. Weak pinning and modest anisotropy can permit easy wall motion and a small coercive field. Magnetic softness refers to reversal behavior and need not imply low mechanical hardness.</p>",
+  "other": {
+   "A": "<p>A wide loop indicates a large field range over which reversal is resisted. A soft material is chosen for easy reversal.</p>",
+   "B": "<p>Exchange can be strong within each domain even when moving the walls requires little applied field.</p>",
+   "C": "<p>A material can have a large available moment and still reverse under a small opposing field. Saturation and coercivity measure different properties.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "B",

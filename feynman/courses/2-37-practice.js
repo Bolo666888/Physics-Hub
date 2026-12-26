@@ -99,11 +99,11 @@ Feynman.add('2-37', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What can an initially unmagnetized ferromagnet contain at a temperature well below <span class=\"fl-inline\">T_C</span>?</p>",
+   "prompt": "<p>Which configuration explains why a ferromagnet far below <span class=\"fl-inline\">T_C</span> can have almost no measured net moment?</p>",
    "choices": [
-    "No local magnetic order.",
-    "Only electric polarization.",
-    "A uniform saturated moment necessarily.",
+    "Every neighboring pair of atomic moments is uncorrelated.",
+    "Each domain individually has zero magnetization.",
+    "A uniform saturated moment throughout the specimen.",
     "Strongly magnetized domains whose vector sum is small."
    ],
    "section": "3"
@@ -113,10 +113,10 @@ Feynman.add('2-37', 'practice', {
    "page": 5,
    "prompt": "<p>Why does a domain wall separating two favorable magnetization directions usually cost energy?</p>",
    "choices": [
-    "Magnetization varies through exchange- and anisotropy-opposed directions.",
+    "Neighboring spins turn relative to one another and some leave the easy directions.",
     "It contains free electric charge by definition.",
-    "It eliminates every spin.",
-    "It has infinite thickness."
+    "The local moment of every atom in the wall must vanish.",
+    "Its width must grow without bound, independent of material properties."
    ],
    "section": "3"
   },
@@ -125,10 +125,10 @@ Feynman.add('2-37', 'practice', {
    "page": 6,
    "prompt": "<p>What energy contribution is primarily reduced by flux-closure domains near a ferromagnet's surface?</p>",
    "choices": [
-    "The electron charge.",
-    "The Curie temperature to zero.",
+    "Exchange energy in the newly formed walls.",
+    "Anisotropy energy of every surface spin.",
     "External stray-field energy.",
-    "All wall energy."
+    "All domain-wall energy."
    ],
    "section": "3"
   },
@@ -138,9 +138,9 @@ Feynman.add('2-37', 'practice', {
    "prompt": "<p>Which mechanical quantities are coupled to magnetization by magnetostriction?</p>",
    "choices": [
     "Elastic strain and stress.",
-    "Nuclear charge only.",
-    "Vacuum permeability only.",
-    "The speed of light only."
+    "Only the center-of-mass displacement of a rigid crystal.",
+    "Only the rotation angle of a perfectly rigid specimen.",
+    "Only a change in total volume with no directional strain."
    ],
    "section": "3"
   },
@@ -149,10 +149,10 @@ Feynman.add('2-37', 'practice', {
    "page": 6,
    "prompt": "<p>In many multidomain crystals, what often dominates the initial magnetization of a nearly demagnetized specimen?</p>",
    "choices": [
-    "Growth of each electron moment without bound.",
+    "A large increase in the magnitude of every local moment.",
     "Domain-wall motion.",
     "Loss of exchange order.",
-    "Nuclear fission."
+    "Simultaneous coherent rotation of the entire sample in every material."
    ],
    "section": "3"
   },
@@ -163,15 +163,15 @@ Feynman.add('2-37', 'practice', {
    "choices": [
     "Discrete irreversible wall events and pinning release.",
     "Perfectly smooth reversible response.",
-    "No domains.",
-    "Only eddy currents in vacuum."
+    "The complete absence of domain structure.",
+    "Pickup from the uniform applied ramp alone in an empty coil."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>What does the area of a closed quasistatic <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> hysteresis loop represent?</p>",
+   "prompt": "<p>What does the enclosed area of a quasistatic <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> hysteresis loop represent?</p>",
    "choices": [
     "Coercivity in amperes per meter.",
     "Energy dissipated per unit volume per cycle.",
