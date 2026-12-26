@@ -237,11 +237,11 @@ Feynman.add('2-24', 'lessons', [
     "body": "<p>How can an invisible guide mode be measured without confusing field pattern, reflection, and instrument loading? Small electric or magnetic probes sample a selected local component. A movable probe reveals guide wavelength and standing-wave ratio, while phase-sensitive measurements separate forward and reflected waves. The probe itself must remain a controlled perturbation.</p>"
    },
    {
-    "body": "<p>Let a single propagating mode have forward amplitude <i>A</i> and reflected amplitude <i>Γ A</i>. Along the guide a sampled field component is proportional to <i>e<sup>−iβ z</sup>+Γ e<sup>iβ z</sup></i>. A weak, oriented probe couples to that component. Consecutive standing-wave maxima are separated by one half of the guide wavelength <i>λ<sub>g</sub>=2π/β</i>.</p><span class=\"fl-display\">\\Gamma=\\frac{Z_L-Z_g}{Z_L+Z_g},\\quad\\mathrm{SWR}=\\frac{1+|\\Gamma|}{1-|\\Gamma|}</span>",
+    "body": "<p>Take the load at <span class=\"fl-inline\">z=0</span> and the input region at <span class=\"fl-inline\">z&lt;0</span>. For the probe calculation use time factor <span class=\"fl-inline\">e^{i\\omega t}</span>, so a wave traveling toward the load has spatial factor <span class=\"fl-inline\">e^{-i\\beta z}</span>. This choice conjugates the phasors used with <span class=\"fl-inline\">e^{-i\\omega t}</span> earlier. Measurable positions of maxima and minima are unchanged.</p><p>Let <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">\\Gamma A</span> be the incident and reflected amplitudes of the same propagating mode at the load. With modal impedance <span class=\"fl-inline\">Z_g</span> and load impedance <span class=\"fl-inline\">Z_L</span>, the voltage reflection coefficient and standing-wave ratio are</p><span class=\"fl-display\">\\Gamma=\\frac{Z_L-Z_g}{Z_L+Z_g},\\quad\\mathrm{SWR}=\\frac{1+|\\Gamma|}{1-|\\Gamma|}</span><p>A weak electric probe must be oriented along a nonzero electric component. The ratio uses field amplitudes. A square-law instrument requires taking the square root of its maximum-to-minimum reading ratio.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>At a termination, continuity of the relevant modal voltage and current defines a guide impedance <i>Z<sub>g</sub></i> and yields the same algebraic reflection coefficient as a transmission line. Superpose forward and backward spatial factors. Their interference creates maxima and minima. Taking the ratio of maximum to minimum field magnitude produces the standing-wave ratio. Phase of the reflection coefficient shifts the node positions.</p>",
+    "body": "<p>At the termination the modal voltages add and the backward current carries the opposite sign. Thus <span class=\"fl-inline\">Z_L=Z_g(1+\\Gamma)/(1-\\Gamma)</span>, which gives the reflection coefficient above. At a probe position <span class=\"fl-inline\">z</span>, factor the incident wave out of the field.</p><span class=\"fl-display\">E(z)=Ae^{-i\\beta z}(1+\\Gamma e^{2i\\beta z})</span><p>The phase difference is <span class=\"fl-inline\">\\arg\\Gamma+2\\beta z</span>. At a maximum the two contributions are in phase, and at a minimum they differ by <span class=\"fl-inline\">\\pi</span>. For <span class=\"fl-inline\">0&lt;|\\Gamma|\\le1</span> the extrema are</p><span class=\"fl-display\">|E|_{\\max}=|A|(1+|\\Gamma|),\\qquad |E|_{\\min}=|A|(1-|\\Gamma|).</span><p>Consecutive maxima require a phase change of <span class=\"fl-inline\">2\\pi</span>, hence <span class=\"fl-inline\">\\Delta z=\\pi/\\beta=\\lambda_g/2</span>. The amplitude ratio supplies <span class=\"fl-inline\">|\\Gamma|</span>, and the location of a minimum supplies its phase modulo <span class=\"fl-inline\">2\\pi</span>. A matched load has no ripple from which to infer a phase.</p>",
     "heading": "Derivation"
    },
    {
@@ -275,6 +275,12 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Write the extrema as <span class=\"fl-inline\">|A|(1+|\\Gamma|)</span> and <span class=\"fl-inline\">|A|(1-|\\Gamma|)</span>. Their ratio is 3, so <span class=\"fl-inline\">|\\Gamma|=(3-1)/(3+1)=1/2</span>. The reflected power fraction is <span class=\"fl-inline\">|\\Gamma|^2=1/4</span>. Both waves are in the same mode, so their common power normalization cancels.</p>"
+   },
+   {
+    "heading": "Self-check · Recover the complex load",
+    "kind": "check",
+    "body": "<p>The worked probe measurement gives <span class=\"fl-inline\">\\arg\\Gamma=-90^\\circ</span>. For the same load the field-amplitude ratio is <span class=\"fl-inline\">3</span>, giving <span class=\"fl-inline\">|\\Gamma|=1/2</span>. What is <span class=\"fl-inline\">Z_L/Z_g</span> with the stated time convention? Does the load absorb power?</p>",
+    "answer": "<p>Insert <span class=\"fl-inline\">\\Gamma=-i/2</span> into the ratio of the modal voltage and current factors.</p><span class=\"fl-display\">\\frac{Z_L}{Z_g}=\\frac{1-i/2}{1+i/2}=\\frac{3-4i}{5}.</span><p>The positive real part is consistent with absorption for real positive <span class=\"fl-inline\">Z_g</span>. In the single-mode model <span class=\"fl-inline\">1-|\\Gamma|^2=0.75</span> of the incident power enters the load. The standing pattern still has both maxima and minima.</p>"
    }
   ]
  },
@@ -291,7 +297,7 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Poynting's theorem over a volume enclosing the fitting gives the power balance. Mode matching expresses the fields as sums whose amplitudes are chosen to satisfy interface conditions. An iris can behave like a shunt susceptance because its nearby evanescent fields store energy. A quarter-wave transformer or multi-step taper arranges reflections from different interfaces to cancel at a design frequency.</p>",
+    "body": "<p>Enclose a bend or junction by a surface cutting the uniform guides. The time average of the stored-energy derivative vanishes in periodic steady state. Poynting’s theorem then equates incoming power to all outgoing power plus dissipation. Include power leaving through any radiation aperture in the outward balance.</p><p>Fields at a discontinuity must also satisfy pointwise boundary conditions. Expand the fields on both sides in modes and match their tangential components over the opening. Evanescent terms can be needed to fit the field at an edge even when only one mode propagates far away. Their stored energy helps explain why a narrow iris can act as a reactive circuit element.</p><p>A matching section uses a different effect. The reflected waves from its two ends can cancel at its entrance when their phases and magnitudes are chosen together. A quarter guided wavelength gives a round-trip phase change of <span class=\"fl-inline\">\\pi</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -325,6 +331,17 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Power balance leaves <span class=\"fl-inline\">10.0-0.30=9.70\\,\\mathrm W</span> in the intended mode. Local evanescent fields can still be required to satisfy the wall conditions. Their amplitudes fall away from the transition, so complicated fields close to the bend can coexist with a clean outgoing mode far away.</p>"
+   },
+   {
+    "heading": "Worked Example · Match a real load with a quarter-wave section",
+    "kind": "example",
+    "body": "<p>In a single-mode lossless model a line of impedance <span class=\"fl-inline\">Z_g=100\\,\\Omega</span> feeds a real <span class=\"fl-inline\">400\\,\\Omega</span> load. Insert a uniform section one quarter of its own guided wavelength long. Which characteristic impedance <span class=\"fl-inline\">Z_t</span> removes the input reflection at the design frequency?</p><p><b>Solution.</b> With time factor <span class=\"fl-inline\">e^{i\\omega t}</span> the forward and backward phase factors from the load back to the section entrance are <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">-i</span>. If the load wave amplitudes are <span class=\"fl-inline\">V^+</span> and <span class=\"fl-inline\">V^-</span>, adding the voltages and subtracting the backward current gives</p><span class=\"fl-display\">V_{\\rm in}=i(V^+-V^-)=i Z_t I_L</span><span class=\"fl-display\">I_{\\rm in}=\\frac{i}{Z_t}(V^++V^-)=\\frac{i}{Z_t}V_L.</span><p>Their ratio gives <span class=\"fl-inline\">Z_{\\rm in}=Z_t^2/Z_L</span>. Set this equal to <span class=\"fl-inline\">Z_g</span>.</p><span class=\"fl-display\">Z_t=\\sqrt{Z_g Z_L}=200\\,\\Omega</span><p>The load is still mismatched to the intermediate section. The net reflection vanishes as viewed from the input guide. This calculation neglects losses, higher modes and reactances at the junctions.</p>"
+   },
+   {
+    "heading": "Self-check · Make the intermediate section twice as long",
+    "kind": "check",
+    "body": "<p>At the same frequency, double the length of this section from <span class=\"fl-inline\">\\lambda_t/4</span> to <span class=\"fl-inline\">\\lambda_t/2</span>. What impedance and voltage reflection coefficient now appear at the input guide?</p>",
+    "answer": "<p>Each traveling component acquires a factor of <span class=\"fl-inline\">-1</span> between the load and the entrance. Both net voltage and net current therefore reverse, preserving their ratio. The input sees <span class=\"fl-inline\">400\\,\\Omega</span> and</p><span class=\"fl-display\">\\Gamma_{\\rm in}=\\frac{400-100}{400+100}=0.60.</span><p>The reflected power fraction is <span class=\"fl-inline\">0.60^2=0.36</span>. The quarter-wave cancellation was tied to the length as well as the intermediate impedance.</p>"
    }
   ]
  },
