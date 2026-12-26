@@ -332,7 +332,7 @@ Feynman.add('2-30', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Eight shared corners contribute one. Each of the six face centers is shared by two cells, giving three more. The result <span class=\"fl-inline\">8(1/8)+6(1/2)=4</span> counts lattice points. A multi-atom basis multiplies the atom count.</p>",
+  "why": "<p>The cube has eight corners, each shared by eight cells. A face center belongs to the two cells on either side of that face. The effective count is</p><span class=\"fl-display\">N=8\\left(\\frac18\\right)+6\\left(\\frac12\\right)=4.</span><p>The four are lattice points per conventional cell. A basis with <span class=\"fl-inline\">b</span> atoms per lattice point would give <span class=\"fl-inline\">4b</span> atoms per cell.</p>",
   "other": {
    "A": "<p>One point at the body center describes the body-centered cell. The extra points in FCC lie at face centers.</p>",
    "C": "<p>Each face center belongs to two cells. Counting each one in full also leaves out the corner contribution.</p>",
@@ -342,10 +342,10 @@ Feynman.add('2-30', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 21,
-  "why": "<p>In HCP the next layer lies directly above the first. The two-layer repeat <span class=\"fl-inline\">ABAB</span> differs from the three-layer repeat of FCC even though each sphere touches six in its own plane and three on either adjacent plane.</p>",
+  "why": "<p>The third close-packed layer can use either of two sets of hollows in the second layer. Returning to the positions of the first layer gives <span class=\"fl-inline\">ABAB\\ldots</span>, the hexagonal sequence. Using a third offset gives the cubic sequence <span class=\"fl-inline\">ABCABC\\ldots</span> if that three-layer motif repeats.</p>",
   "other": {
    "A": "<p>The third layer in this sequence occupies a third offset. That three-layer repeat gives cubic close packing.</p>",
-   "B": "<p>Vertically aligned layers place spheres over other spheres. Close packing requires the second layer to sit in triangular hollows.</p>",
+   "B": "<p>The fourth layer is at <span class=\"fl-inline\">C</span> instead of repeating <span class=\"fl-inline\">B</span>. In the hexagonal stack both the first and second offsets repeat after exactly two layers.</p>",
    "D": "<p>The third layer here is C. In hexagonal close packing every second layer returns to its original offset.</p>"
   }
  },
@@ -362,7 +362,7 @@ Feynman.add('2-30', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 22,
-  "why": "<p>The numerator is the volume occupied in the cell, counting each sphere share once. It cannot exceed the cell volume for nonoverlapping spheres. The FCC value is about <span class=\"fl-inline\">0.7405</span>, leaving about <span class=\"fl-inline\">26\\%</span> of the volume empty.</p>",
+  "why": "<p>For nonoverlapping spheres the occupied volume in a cell is nonnegative and cannot exceed the cell volume. For a check, an FCC cube of side <span class=\"fl-inline\">a</span> contains four sphere equivalents, and contact across a face diagonal gives <span class=\"fl-inline\">4r=\\sqrt2\\,a</span>. The occupied fraction is</p><span class=\"fl-display\">f=\\frac{4(4\\pi r^3/3)}{a^3}</span><span class=\"fl-display\">=\\frac{\\pi}{3\\sqrt2}\\simeq0.7405.</span><p>The remaining <span class=\"fl-inline\">1-f\\simeq0.2595</span> is empty. Sharing spheres across the boundary changes how their pieces are counted, while the bound <span class=\"fl-inline\">0\\le f\\le1</span> stays the same.</p>",
   "other": {
    "A": "<p>Sharing distributes one sphere's volume among cells. Counting each piece exactly once keeps the occupied volume within the cell.</p>",
    "C": "<p>An integer number of spheres times one sphere's volume need not be an integer fraction of the cell volume.</p>",

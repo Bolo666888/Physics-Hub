@@ -401,10 +401,10 @@ Feynman.add('2-30', 'practice', {
    "page": 10,
    "prompt": "<p>How many lattice points does the conventional face-centered cubic cell contain after sharing boundary points among cells?</p>",
    "choices": [
-    "Two, from a corner contribution and a body center.",
-    "Four.",
-    "Six, by counting only whole face centers.",
-    "Fourteen, by counting every boundary point in full."
+    "<span class=\"fl-inline\">2</span>",
+    "<span class=\"fl-inline\">4</span>",
+    "<span class=\"fl-inline\">6</span>",
+    "<span class=\"fl-inline\">14</span>"
    ],
    "section": "4"
   },
@@ -413,10 +413,10 @@ Feynman.add('2-30', 'practice', {
    "page": 10,
    "prompt": "<p>Label the first two close-packed layers A and B. Which stacking sequence forms ideal hexagonal close packing?</p>",
    "choices": [
-    "ABCABC.",
-    "AAAA.",
-    "ABAB.",
-    "ABCACB."
+    "<span class=\"fl-inline\">ABCABC</span>",
+    "<span class=\"fl-inline\">ABACAB</span>",
+    "<span class=\"fl-inline\">ABABAB</span>",
+    "<span class=\"fl-inline\">ABCACB</span>"
    ],
    "section": "4"
   },
@@ -435,7 +435,7 @@ Feynman.add('2-30', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Which bound must any calculated sphere packing fraction pass, even without knowing the lattice type?</p>",
+   "prompt": "<p>Which bound must the volume fraction occupied by nonoverlapping spheres obey for any lattice type?</p>",
    "choices": [
     "It must exceed one if any spheres are shared across boundaries.",
     "It must lie between zero and one.",
