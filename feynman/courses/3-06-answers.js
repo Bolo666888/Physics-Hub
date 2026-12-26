@@ -324,9 +324,9 @@ Feynman.add('3-06', 'answers', {
   "page": 14,
   "why": "<p>At the same physical angle the active state rotation is the inverse of the passive coordinate rotation. For the upper component take the reciprocal of its unit-modulus phase,</p><span class=\"fl-display\">(e^{i\\phi/2})^{-1}=e^{-i\\phi/2}.</span><p>Applying the two transformations in succession recovers the initial column.</p>",
   "other": {
-   "B": "<p>Using the same sign twice would double the phase of the upper component instead of undoing the change of axes.</p>",
-   "C": "<p>Spin one-half uses the half angle.</p>",
-   "D": "<p>A rotation factor must retain its unit-modulus phase.</p>"
+   "B": "<p>Applying this factor again would leave a net <span class=\"fl-inline\">e^{i\\phi}</span>. The active operation must undo the passive change of coordinates.</p>",
+   "C": "<p>The upper component has spin projection <span class=\"fl-inline\">+\\hbar/2</span>. Dividing that projection by <span class=\"fl-inline\">\\hbar</span> gives the half-angle in the exponent.</p>",
+   "D": "<p>This retains only the real part of the phase and generally changes the component magnitude. A rotation about <span class=\"fl-inline\">z</span> preserves the two <span class=\"fl-inline\">z</span> populations.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('3-06', 'answers', {
   "page": 15,
   "why": "<p>The active unitary is <span class=\"fl-inline\">U_z=e^{-i\\phi S_z/\\hbar}</span>. Substitute the lower eigenvalue <span class=\"fl-inline\">S_z=-\\hbar/2</span> to obtain</p><span class=\"fl-display\">C'_-=\\exp[-i\\phi(-1/2)]C_-=e^{i\\phi/2}C_-.</span><p>The minus in the generator and the negative eigenvalue cancel.</p>",
   "other": {
-   "A": "<p>The negative half-angle is the passive, not active, lower-component phase.</p>",
-   "B": "<p>A <i>z</i>-axis rotation changes phase without attenuating a component.</p>",
-   "D": "<p>Off-diagonal mixing belongs to transverse-axis rotations.</p>"
+   "A": "<p>This is the upper component's active phase. The lower component has the opposite spin eigenvalue.</p>",
+   "B": "<p>The lower diagonal entry also contains <span class=\"fl-inline\">+i\\sin(\\phi/2)</span>. Its modulus remains one even for a half-turn.</p>",
+   "D": "<p>A <span class=\"fl-inline\">z</span> rotation is diagonal in this basis. This factor alone would even erase the lower component at zero angle.</p>"
   }
  },
  "MCQ-35": {
@@ -344,9 +344,9 @@ Feynman.add('3-06', 'answers', {
   "page": 15,
   "why": "<p>A full turn sends the spinor to <span class=\"fl-inline\">-|\\psi\\rangle</span>. Any isolated analyzer then sees</p><span class=\"fl-display\">|\\langle\\chi|(-\\psi)\\rangle|^2=|\\langle\\chi|\\psi\\rangle|^2.</span><p>Both outcomes have the original probabilities. If just one arm of a coherent interferometer receives the rotation, the same minus sign becomes relative to the unrotated arm.</p>",
   "other": {
-   "A": "<p>Probabilities cannot be negative.</p>",
-   "B": "<p>A <i>2π</i> rotation returns every analyzer direction.</p>",
-   "D": "<p>A unitary never annihilates a normalized state.</p>"
+   "A": "<p>The rotation negates both components together. It leaves the ratio of their amplitudes unchanged in any analyzer basis.</p>",
+   "B": "<p>An initial eigenstate is still an eigenstate after a full turn. A change of overall sign creates no mixing.</p>",
+   "D": "<p>There is no second arm carrying the original phase in this test. A relative sign would require a coherent reference.</p>"
   }
  },
  "MCQ-36": {
@@ -364,9 +364,9 @@ Feynman.add('3-06', 'answers', {
   "page": 16,
   "why": "<p>If one branch acquires a minus sign, a balanced output changes from the plus to the minus interference law,</p><span class=\"fl-display\">\\left|\\frac{1\\pm e^{i\\delta}}2\\right|^2=\\frac{1\\pm\\cos\\delta}{2}.</span><p>Since <span class=\"fl-inline\">-\\cos\\delta=\\cos(\\delta+\\pi)</span>, the peaks shift by half a fringe period and the ideal contrast stays unchanged.</p>",
   "other": {
-   "A": "<p>A controlled minus sign is a relative <i>π</i> phase.</p>",
-   "C": "<p>A minus sign corresponds to <i>π</i>, not <i>π/2</i>.</p>",
-   "D": "<p>Ideal coherent evolution shifts the fringe rather than erasing it.</p>"
+   "A": "<p>Multiplying only one contribution by <span class=\"fl-inline\">-1</span> reverses the cross term. Only a common sign on both arms would leave it unchanged.</p>",
+   "C": "<p>A quarter period corresponds to a factor of <span class=\"fl-inline\">i</span> or <span class=\"fl-inline\">-i</span>. The factor <span class=\"fl-inline\">-1</span> adds a phase of <span class=\"fl-inline\">\\pi</span>.</p>",
+   "D": "<p>A fixed relative phase leaves coherence intact. A uniformly random phase across trials could remove the fringes.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('3-06', 'answers', {
   "page": 16,
   "why": "<p>Apply the signed exchange of components twice. The first step takes <span class=\"fl-inline\">(C_+,C_-)</span> to <span class=\"fl-inline\">(C_-,-C_+)</span>. Repeating on those new entries gives</p><span class=\"fl-display\">(C'_-, -C'_+)=(-C_+,-C_-).</span><p>Both signs reverse together, so the norm is preserved and every single-arm probability returns.</p>",
   "other": {
-   "A": "<p>Two standard <i>y</i> half turns give <i>-I</i>.</p>",
-   "B": "<p>This is the result of the first half-turn. The second uses the already transformed components as its input.</p>",
-   "C": "<p>Unitarity preserves a nonzero norm.</p>"
+   "A": "<p>The spatial orientation returns after this sequence. The spinor column requires a second full turn for an exact return.</p>",
+   "B": "<p>This pair is the result after just the first half-turn. The second applies the signed interchange again.</p>",
+   "C": "<p>One component changes sign at each interchange. After two steps each original entry has acquired one minus sign.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('3-06', 'answers', {
   "page": 17,
   "why": "<p>For a <span class=\"fl-inline\">+z</span> input the initial column is <span class=\"fl-inline\">(1,0)^T</span>. The positive row of the <span class=\"fl-inline\">90^\\circ</span> analyzer is <span class=\"fl-inline\">(1,1)/\\sqrt2</span>, so</p><span class=\"fl-display\">\\langle{+}x|{+}z\\rangle=\\frac1{\\sqrt2},</span><span class=\"fl-display\">P({+}x\\mid{+}z)=\\left|\\frac1{\\sqrt2}\\right|^2=\\frac12.</span><p>The negative output takes the remaining half. Perpendicular spatial axes do not imply orthogonal positive-spin kets.</p>",
   "other": {
-   "A": "<p>A perpendicular analyzer does not retain certainty.</p>",
-   "C": "<p>Perpendicular spin outcomes are equiprobable.</p>",
-   "D": "<p>The absolute square of <i>1/√(2)</i> is <i>1/2</i>.</p>"
+   "A": "<p>Preparation along <span class=\"fl-inline\">+z</span> guarantees transmission through a matching <span class=\"fl-inline\">+z</span> filter. The <span class=\"fl-inline\">x</span> analyzer uses a different pair of eigenstates.</p>",
+   "C": "<p>The spinor orthogonal to <span class=\"fl-inline\">|{+}z\\rangle</span> is <span class=\"fl-inline\">|{-}z\\rangle</span>. Spatially perpendicular <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">z</span> axes give nonzero overlaps.</p>",
+   "D": "<p>This is the magnitude of the spinor overlap at a right angle. The transmitted fraction is its square.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('3-06', 'answers', {
   "page": 17,
   "why": "<p>Write <span class=\"fl-inline\">s=\\sin(\\theta/2)</span> and <span class=\"fl-inline\">c=\\cos(\\theta/2)</span>. In the product of the two matrices the diagonal entries are <span class=\"fl-inline\">c^2+s^2</span> and the off-diagonal entries cancel,</p><span class=\"fl-display\">R_y(-\\theta)R_y(\\theta)=\\begin{pmatrix}1&amp;0\\\\0&amp;1\\end{pmatrix}.</span><p>These rotations undo one another. Two half-turns with the <b>same</b> sign would instead produce a full turn.</p>",
   "other": {
-   "A": "<p>A rotation followed by its inverse gives <i>I</i>, with no unavoidable sign.</p>",
-   "B": "<p>The angles are opposite and cancel.</p>",
-   "C": "<p>The product cannot be one fixed Pauli matrix for every angle.</p>"
+   "A": "<p>A full turn from two equal, same-sense half-turns gives this sign. Opposite turns retrace the rotation with zero net angle.</p>",
+   "B": "<p>This is the result of two turns through the same signed angle. The first argument in the given product is negative.</p>",
+   "C": "<p>At <span class=\"fl-inline\">\\theta=0</span> each rotation is the identity. Their product cannot be a fixed matrix that exchanges the two components.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('3-06', 'answers', {
   "page": 17,
   "why": "<p>Cosine is even and sine is odd. Reversing the angle sends the common off-diagonal entry <span class=\"fl-inline\">i\\sin(\\alpha/2)</span> to <span class=\"fl-inline\">-i\\sin(\\alpha/2)</span>, giving</p><span class=\"fl-display\">R_x(-\\alpha)=R_x(\\alpha)^\\dagger.</span><p>Thus angle reversal preserves all entry magnitudes and yields the inverse unitary, as expected.</p>",
   "other": {
-   "A": "<p>Odd sine terms reverse under angle reversal.</p>",
-   "B": "<p>They are required for the inverse rotation.</p>",
-   "D": "<p>Angle reversal changes sign, not magnitude.</p>"
+   "A": "<p>The diagonal cosine is even. The sine in each off-diagonal term is odd and changes sign under this reversal.</p>",
+   "B": "<p>The two off-diagonal entries of <span class=\"fl-inline\">\\sigma_x</span> are equal. Their common coefficient must transform in the same way.</p>",
+   "D": "<p>Both entries contain the same imaginary factor. Taking the adjoint conjugates that factor in both positions.</p>"
   }
  },
  "MCQ-42": {

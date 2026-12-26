@@ -387,36 +387,36 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>If the passive <i>z</i> rule contains <i>e<sup>+iφ/2</sup></i> for <i>C<sub>+</sub></i>, what does the active rule contain?</p>",
+   "prompt": "<p>In the chapter's convention a passive rotation about <span class=\"fl-inline\">z</span> multiplies <span class=\"fl-inline\">C_+</span> by <span class=\"fl-inline\">e^{i\\phi/2}</span>. What multiplies <span class=\"fl-inline\">C_+</span> in an active turn about the same axis through the same angle?</p>",
    "choices": [
-    "<i>e<sup>−iφ/2</sup></i>.",
-    "<i>e<sup>+iφ/2</sup></i>, because active and passive signs coincide.",
-    "<i>e<sup>−iφ</sup></i>, using a full angle.",
-    "<i>cos(φ/2)</i>, with the phase discarded."
+    "<span class=\"fl-inline\">e^{-i\\phi/2}</span>",
+    "<span class=\"fl-inline\">e^{i\\phi/2}</span>",
+    "<span class=\"fl-inline\">e^{-i\\phi}</span>",
+    "<span class=\"fl-inline\">\\cos(\\phi/2)</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>For an active right-handed physical rotation through <i>φ</i> about <i>z</i> in a fixed <i>z</i> basis, what phase factor multiplies <i>C<sub>-</sub></i>?</p>",
+   "prompt": "<p>A spinor makes a right-handed active rotation through <span class=\"fl-inline\">\\phi</span> about <span class=\"fl-inline\">z</span>. What factor multiplies the lower component <span class=\"fl-inline\">C_-</span> in the fixed <span class=\"fl-inline\">z</span> basis?</p>",
    "choices": [
-    "<i>e<sup>−iφ/2</sup></i>, which is the passive lower-component factor.",
-    "<i>cos(φ/2)</i>, a real attenuation.",
-    "<i>e<sup>+iφ/2</sup></i>.",
-    "<i>-isin(φ/2)</i>, an off-diagonal mixing factor."
+    "<span class=\"fl-inline\">e^{-i\\phi/2}</span>",
+    "<span class=\"fl-inline\">\\cos(\\phi/2)</span>",
+    "<span class=\"fl-inline\">e^{i\\phi/2}</span>",
+    "<span class=\"fl-inline\">-i\\sin(\\phi/2)</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>After a coherent spinor undergoes a physical <i>2π</i> rotation, what happens to every isolated spin-analyzer probability?</p>",
+   "prompt": "<p>A coherent spin-<span class=\"fl-inline\">1/2</span> state undergoes a physical <span class=\"fl-inline\">2\\pi</span> rotation. What happens to the probabilities at an isolated spin analyzer?</p>",
    "choices": [
-    "Each detector probability changes sign with the spinor amplitude.",
-    "The two analyzer outcomes exchange for every axis.",
-    "The probabilities are unchanged.",
-    "Every probability becomes zero because the spinor matrix is negative."
+    "The two output probabilities exchange places for every axis.",
+    "Both probabilities become <span class=\"fl-inline\">1/2</span> for every axis.",
+    "Each outcome has the same probability as before.",
+    "The initially more probable outcome is suppressed by destructive interference."
    ],
    "section": "3"
   },
@@ -435,60 +435,60 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What fringe change is expected from a relative minus sign?</p>",
+   "prompt": "<p>In a balanced two-arm interferometer, a spin rotation gives just one arm a fixed minus sign. What happens to the fringe pattern as the relative path phase is scanned?</p>",
    "choices": [
-    "No fringe displacement occurs because minus signs are never observable.",
-    "A phase shift of <i>π</i>, interchanging constructive and destructive interference.",
-    "A quarter-period shift of <i>π/2</i>.",
-    "Complete loss of contrast with no port interchange."
+    "The fringes stay in place at full contrast.",
+    "The fringes shift by half a period and retain their contrast.",
+    "The fringes shift by a quarter period and retain their contrast.",
+    "The fringes disappear and both ports have constant intensity."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Applying the standard passive <i>180<sup>°</sup> y</i>-axis spinor transformation twice produces which final component column?</p>",
+   "prompt": "<p>Apply the chapter's passive <span class=\"fl-inline\">+\\pi</span> rotation about <span class=\"fl-inline\">y</span> twice, tracking the phase continuously. What is the final component pair?</p>",
    "choices": [
-    "<i>(C<sub>+</sub>,C<sub>-</sub>)</i>, exact spinor identity after <i>2π</i>.",
-    "<i>(C<sub>-</sub>,-C<sub>+</sub>)</i>, another half-turn.",
-    "<i>(0,0)</i>, cancellation of both channels.",
-    "<i>(-C<sub>+</sub>,-C<sub>-</sub>)</i>."
+    "<span class=\"fl-inline\">(C_+,C_-)</span>",
+    "<span class=\"fl-inline\">(C_-,-C_+)</span>",
+    "<span class=\"fl-inline\">(-C_+,C_-)</span>",
+    "<span class=\"fl-inline\">(-C_+,-C_-)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What probability does a <i>+z</i> state have for <i>+x</i>?</p>",
+   "prompt": "<p>A spin-<span class=\"fl-inline\">1/2</span> beam is prepared in <span class=\"fl-inline\">|{+}z\\rangle</span>. What fraction passes an ideal <span class=\"fl-inline\">+x</span> filter?</p>",
    "choices": [
-    "<i>1</i>, because the original <i>+z</i> result is certain.",
-    "<i>1/2</i>.",
-    "<i>0</i>, because the analyzer axes are perpendicular.",
-    "<i>1/√(2)</i>, confusing amplitude with probability."
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1/\\sqrt2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>What must <i>R<sub>y</sub>(-θ)R<sub>y</sub>(θ)</i> equal?</p>",
+   "prompt": "<p>Which product results for all real <span class=\"fl-inline\">\\theta</span> when a <span class=\"fl-inline\">y</span> rotation is followed by one through the opposite angle, <span class=\"fl-inline\">R_y(-\\theta)R_y(\\theta)</span>?</p>",
    "choices": [
-    "<i>-I</i>, because every inverse adds a spinor sign.",
-    "<i>R<sub>y</sub>(2θ)</i>, because the angles add instead of cancel.",
-    "<i>σ<sub>y</sub></i>, independent of the value of <i>θ</i>.",
-    "<i>I</i>."
+    "<span class=\"fl-inline\">-I</span>",
+    "<span class=\"fl-inline\">R_y(2\\theta)</span>",
+    "<span class=\"fl-inline\">\\sigma_y</span>",
+    "<span class=\"fl-inline\">I</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>In <i>R<sub>x</sub>(α)=cos(α/2)I+isin(α/2)σ<sub>x</sub></i>, what happens to both off-diagonal <i>i</i>-terms when <i>α</i> is replaced by <i>-α</i>?</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">R_x(\\alpha)=\\cos(\\alpha/2)I+i\\sin(\\alpha/2)\\sigma_x</span>, how do the two off-diagonal terms transform when <span class=\"fl-inline\">\\alpha</span> is replaced by <span class=\"fl-inline\">-\\alpha</span>?</p>",
    "choices": [
-    "They remain unchanged even though sine is odd.",
-    "They vanish from both off-diagonal entries.",
-    "Their signs reverse.",
-    "Their magnitudes double while diagonal entries stay fixed."
+    "Neither changes sign.",
+    "Only the upper right term changes sign.",
+    "Both change sign.",
+    "Only the lower left term changes sign."
    ],
    "section": "5"
   },
