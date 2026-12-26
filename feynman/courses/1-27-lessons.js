@@ -289,7 +289,7 @@ Feynman.add('1-27', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> At wavelength <i>550 nm</i>, an edge ray has optical path <i>110 nm</i> longer than a reference ray. Find its phase difference in cycles and radians.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\frac W{\\lambda }=\\frac{110}{550}=0.200\\ \\text{cycle}</span><p>Thus</p><span class=\"fl-display\">\\Delta\\phi =2\\pi(0.200)=0.400\\pi=1.26\\ \\mathrm{rad}</span><p><b>Interpretation.</b> The rays differ by one fifth of a period. This is small compared with a full cycle but not automatically negligible for high-quality imaging.</p><p><b>Reasonableness check.</b> A full <i>550 nm</i> optical-path difference would give <i>2π</i>; one fifth gives <i>0.4π</i>.</p>",
+    "body": "<p><b>Problem.</b> At wavelength <i>550 nm</i>, an edge ray has optical path <i>110 nm</i> longer than a reference ray. Find its phase difference in cycles and radians.</p><p><b>Solution.</b> An optical path difference <span class=\"fl-inline\">W</span> corresponds to a time delay <span class=\"fl-inline\">W/c</span> for the phase. Divide this delay by the vacuum period <span class=\"fl-inline\">\\lambda/c</span> to obtain the phase difference in cycles.</p><span class=\"fl-display\">\\frac W{\\lambda }=\\frac{110}{550}=0.200\\ \\text{cycle}</span><p>Multiplying by <span class=\"fl-inline\">2\\pi</span> converts cycles to radians.</p><span class=\"fl-display\">\\Delta\\phi =2\\pi(0.200)=0.400\\pi=1.26\\ \\mathrm{rad}</span><p>A full wavelength of optical path would give a complete turn. Here the two contributions differ by a fifth of a turn, enough to change their sum appreciably.</p>",
     "heading": "Worked Example 18 - Optical-path error as phase",
     "kind": "example"
    },
@@ -298,6 +298,17 @@ Feynman.add('1-27', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p><b>Answer.</b> A smaller stop removes high-angle rays that carry large geometrical aberration, but the reduced aperture increases diffraction spreading. The best stop balances the two effects for the task.</p>"
+   },
+   {
+    "heading": "Worked Example · Two halves of an aperture",
+    "kind": "example",
+    "body": "<p>At the center of the image of an on-axis point source, two parts of a pupil would each contribute the same amplitude <span class=\"fl-inline\">A</span>. One part introduces a uniform extra optical path of <span class=\"fl-inline\">110\\ \\mathrm{nm}</span> at <span class=\"fl-inline\">550\\ \\mathrm{nm}</span>. What fraction of the ideal central intensity remains? Ignore reflection and absorption.</p><p><b>Solution.</b> The undisturbed field is <span class=\"fl-inline\">2A</span>, and the shifted field is <span class=\"fl-inline\">A(1+e^{i\\phi})</span> with <span class=\"fl-inline\">\\phi=0.4\\pi</span>. Divide the squared magnitudes.</p><span class=\"fl-display\">\\frac{I}{I_{\\rm ideal}}=\\frac{|1+e^{i\\phi}|^2}{4}</span><span class=\"fl-display\">=\\cos^2(\\phi/2)\\approx0.655.</span><p>The central intensity falls by about <span class=\"fl-inline\">35\\%</span>. A lossless phase change redistributes energy in the image. This calculation uses two uniform phase regions. An edge error by itself would not specify a general lens's full pupil phase.</p>"
+   },
+   {
+    "heading": "Self-check · The same delay everywhere",
+    "kind": "check",
+    "body": "<p>Suppose both halves acquire the same <span class=\"fl-inline\">110\\ \\mathrm{nm}</span> extra optical path. What fraction of the ideal central intensity remains?</p>",
+    "answer": "<p>The combined field is now <span class=\"fl-inline\">2Ae^{i\\phi}</span>. Taking the squared magnitude removes the common phase and gives <span class=\"fl-inline\">4|A|^2</span>, so the fraction is one. The difference across the pupil controls interference within the image.</p>"
    }
   ]
  },
@@ -317,7 +328,7 @@ Feynman.add('1-27', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Estimate Abbe-scale resolution at <i>λ<sub>0</sub>=550 nm</i> for objectives with <i>NA=0.65</i> and <i>NA=1.30</i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">d_{0.65}=\\frac{550\\ \\mathrm{nm}}{2(0.65)}=423\\ \\mathrm{nm}</span><span class=\"fl-display\">d_{1.30}=\\frac{550\\ \\mathrm{nm}}{2(1.30)}=212\\ \\mathrm{nm}</span><p><b>Interpretation.</b> Doubling numerical aperture halves this resolution scale.</p><p><b>Reasonableness check.</b> Both values are comparable to the wavelength, and the higher-NA system gives the smaller number.</p>",
+    "body": "<p><b>Problem.</b> Estimate Abbe-scale resolution at <i>λ<sub>0</sub>=550 nm</i> for objectives with <i>NA=0.65</i> and <i>NA=1.30</i>.</p><p><b>Solution.</b> At the Abbe scale <span class=\"fl-inline\">d=\\lambda_0/(2\\,\\mathrm{NA})</span>, the vacuum wavelength is used because the refractive index is already included in <span class=\"fl-inline\">\\mathrm{NA}=n\\sin\\alpha</span>. Substituting the dry objective's aperture gives</p><span class=\"fl-display\">d_{0.65}=\\frac{550\\ \\mathrm{nm}}{2(0.65)}=423\\ \\mathrm{nm}</span><p>For the oil-immersion objective, the larger numerical aperture admits twice the transverse wave-number range under the same illumination convention.</p><span class=\"fl-display\">d_{1.30}=\\frac{550\\ \\mathrm{nm}}{2(1.30)}=212\\ \\mathrm{nm}</span><p>Doubling the aperture halves the limiting period in this estimate. Dividing the wavelength by the oil index a second time would count the immersion medium twice.</p>",
     "heading": "Worked Example 19 - Dry versus oil-immersion objective",
     "kind": "example"
    },
@@ -327,12 +338,12 @@ Feynman.add('1-27', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Find the Rayleigh angular resolution of a <i>0.250 m</i> circular aperture at <i>500 nm</i>, in radians and arcseconds.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\theta _R=1.22\\frac{500\\times10^{-9}}{0.250}=2.44\\times10^{-6}\\ \\mathrm{rad}</span><p>Using <i>1 rad=206265 arcsec</i>,</p><span class=\"fl-display\">\\theta _R=(2.44\\times10^{-6})(206265)=0.503\\ \\mathrm{arcsec}</span><p><b>Interpretation.</b> Two equal bright point sources separated by roughly half an arcsecond meet the ideal Rayleigh condition.</p><p><b>Reasonableness check.</b> A <i>1 m</i> aperture at this wavelength would give about <i>0.126</i> arcsecond, four times finer, consistent with inverse diameter scaling.</p>",
+    "body": "<p><b>Problem.</b> Find the Rayleigh angular resolution of a <i>0.250 m</i> circular aperture at <i>500 nm</i>, in radians and arcseconds.</p><p><b>Solution.</b> For two equally bright incoherent point sources, the Rayleigh criterion places the center of one diffraction pattern at the first dark ring of the other. For a clear circular aperture at small angles, convert nanometers to meters before taking the ratio <span class=\"fl-inline\">\\lambda/D</span>.</p><span class=\"fl-display\">\\theta _R=1.22\\frac{500\\times10^{-9}}{0.250}=2.44\\times10^{-6}\\ \\mathrm{rad}</span><p>One radian is <span class=\"fl-inline\">180/\\pi</span> degrees, each with <span class=\"fl-inline\">3600</span> arcseconds.</p><span class=\"fl-display\">\\theta _R=(2.44\\times10^{-6})(206265)=0.503\\ \\mathrm{arcsec}</span><p>The ideal separation is roughly half an arcsecond. Quadrupling the diameter to <span class=\"fl-inline\">1\\ \\mathrm m</span> would reduce this to about <span class=\"fl-inline\">0.126</span> arcsecond at the same wavelength.</p>",
     "heading": "Worked Example 20 - Telescope angular resolution",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An ideal camera has aperture diameter <i>D=40.0 mm</i> and operates at <i>λ=600 nm</i>. Two lights are <i>2.00 km</i> away. Estimate their minimum Rayleigh lateral separation.</p><p><b>Assumptions.</b> Small angles, circular clear aperture, equal monochromatic point sources, no atmospheric blur.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\theta _R=1.22\\frac{600\\times10^{-9}}{0.0400}=1.83\\times10^{-5}\\ \\mathrm{rad}</span><p>At range <i>L=2000 m</i>,</p><span class=\"fl-display\">D_{\\min}\\approx  L\\theta _R=(2000)(1.83\\times10^{-5})=0.0366\\ \\mathrm m</span><p><b>Interpretation.</b> The ideal diffraction scale is <i>3.66 cm</i> at that range.</p><p><b>Reasonableness check.</b> Doubling aperture would halve the required separation. Real atmospheric turbulence, defocus, motion, pixel sampling, and contrast may impose larger limits.</p>",
+    "body": "<p><b>Problem.</b> An ideal camera has aperture diameter <i>D=40.0 mm</i> and operates at <i>λ=600 nm</i>. Two lights are <i>2.00 km</i> away. Estimate their minimum Rayleigh lateral separation.</p><p>Assume a clear circular aperture, equally bright mutually incoherent monochromatic point sources and no atmospheric blur.</p><p><b>Solution.</b> First find the angle subtended by a pair at the Rayleigh limit. The aperture diameter is <span class=\"fl-inline\">0.0400\\ \\mathrm m</span>.</p><span class=\"fl-display\">\\theta _R=1.22\\frac{600\\times10^{-9}}{0.0400}=1.83\\times10^{-5}\\ \\mathrm{rad}</span><p>For a small angle in radians the transverse separation is <span class=\"fl-inline\">L\\tan\\theta_R\\approx L\\theta_R</span>. Substitute the range <span class=\"fl-inline\">L=2000\\ \\mathrm m</span>.</p><span class=\"fl-display\">D_{\\min}\\approx  L\\theta _R=(2000)(1.83\\times10^{-5})=0.0366\\ \\mathrm m</span><p>The ideal resolution scale is <span class=\"fl-inline\">3.66\\ \\mathrm{cm}</span> at this range. Doubling the aperture would halve the required separation. Turbulence, defocus, motion, detector sampling and contrast can all make a wider gap necessary.</p>",
     "heading": "Worked Example 21 - Linear separation at a distance",
     "kind": "example"
    },
@@ -357,6 +368,12 @@ Feynman.add('1-27', 'lessons', [
     "heading": "Concept Check 8",
     "kind": "check",
     "answer": "<p><b>Answer.</b> The exact trace better represents geometrical propagation if its prescription and implementation are correct, but it still omits diffraction unless coupled to wave propagation. Shrinking the traced aperture should make the exact result approach the paraxial result; that convergence is an important diagnostic.</p>"
+   },
+   {
+    "heading": "Self-check · Two lamps at twice the range",
+    "kind": "check",
+    "body": "<p>The two lights from Worked Example 21 move out to <span class=\"fl-inline\">4.00\\ \\mathrm{km}</span>, and the wavelength changes from <span class=\"fl-inline\">600</span> to <span class=\"fl-inline\">450\\ \\mathrm{nm}</span>. What aperture maintains the same <span class=\"fl-inline\">3.66\\ \\mathrm{cm}</span> Rayleigh separation?</p>",
+    "answer": "<p>At fixed linear separation the aperture diameter must scale with <span class=\"fl-inline\">L\\lambda</span>.</p><span class=\"fl-display\">D_{\\rm new}=40.0\\ \\mathrm{mm}\\cdot\\frac{4.00}{2.00}\\frac{450}{600}=60.0\\ \\mathrm{mm}.</span><p>The shorter wavelength helps, but it compensates for only part of the increased range.</p>"
    }
   ]
  },
@@ -391,7 +408,7 @@ Feynman.add('1-27', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A lens is labeled <i>f=100.0 mm</i>. Measurements give <i>s=250.0±1.0 mm</i> and <i>s'=166.0±1.0 mm</i>. Treat the label uncertainty as negligible for this test. Find <i>r</i>, <i>σ<sub>r</sub></i>, and whether the discrepancy is notable.</p><p><b>Calculation.</b></p><span class=\"fl-display\">r=\\frac1{250.0}+\\frac1{166.0}-\\frac1{100.0}=2.41\\times10^{-5}\\ \\mathrm{mm}^{-1}</span><p>The uncertainty is</p><span class=\"fl-display\">\\sigma _r=\\sqrt{\\left(\\frac{1.0}{250.0^2}\\right)^2+\\left(\\frac{1.0}{166.0^2}\\right)^2}=3.96\\times10^{-5}\\ \\mathrm{mm}^{-1}</span><p>Thus <i>r/σ<sub>r</sub>=0.61</i>.</p><p><b>Interpretation.</b> The residual is statistically compatible with zero under the stated uncertainties. This supports, but does not prove, the thin-lens model for this trial.</p><p><b>Reasonableness check.</b> The ideal image for <i>s=250 mm</i> is <i>166.7 mm</i>, within the quoted <i>1 mm</i> measurement scale.</p>",
+    "body": "<p><b>Problem.</b> A lens is labeled <i>f=100.0 mm</i>. Measurements give <i>s=250.0±1.0 mm</i> and <i>s'=166.0±1.0 mm</i>. Treat the label uncertainty as negligible for this test. Find <i>r</i>, <i>σ<sub>r</sub></i>, and whether the discrepancy is notable.</p><p><b>Solution.</b> Treat the two distance errors as independent and interpret the quoted uncertainties as standard uncertainties. Evaluate the difference between the measured sum of reciprocal distances and the labeled optical power.</p><span class=\"fl-display\">r=\\frac1{250.0}+\\frac1{166.0}-\\frac1{100.0}=2.41\\times10^{-5}\\ \\mathrm{mm}^{-1}</span><p>A small distance change <span class=\"fl-inline\">ds</span> alters <span class=\"fl-inline\">1/s</span> by <span class=\"fl-inline\">-ds/s^2</span>. Apply this derivative to both distances, then combine the independent contributions in quadrature.</p><span class=\"fl-display\">\\sigma _r=\\sqrt{\\left(\\frac{1.0}{250.0^2}\\right)^2+\\left(\\frac{1.0}{166.0^2}\\right)^2}=3.97\\times10^{-5}\\ \\mathrm{mm}^{-1}</span><p>The standardized residual is <span class=\"fl-inline\">r/\\sigma_r\\approx0.61</span>. The measured point is compatible with the thin-lens prediction within the stated uncertainties. For a direct distance check the predicted image is at <span class=\"fl-inline\">166.7\\ \\mathrm{mm}</span>, within the quoted <span class=\"fl-inline\">1\\ \\mathrm{mm}</span> scale. A displacement of a shared lens reference could correlate the two measured distances and would require a different uncertainty calculation.</p>",
     "heading": "Worked Example 22 - Testing a focal-length measurement",
     "kind": "example"
    }
