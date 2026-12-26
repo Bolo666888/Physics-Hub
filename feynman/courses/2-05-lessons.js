@@ -324,7 +324,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A thin spherical shell of total charge <i>Q</i> has</p><span class=\"fl-display\">\\mathbf E=\\mathbf 0\\ (r&lt;R),\\quad \\mathbf E=\\frac Q{4\\pi\\epsilon_0r^2}\\hat{\\mathbf r}\\ (r&gt;R)</span><p>With zero potential at infinity, <i>φ=Q/(4πε<sub>0</sub>R)</i> throughout the interior.</p><p>A centered Gaussian sphere inside encloses zero charge; rotational symmetry makes the field uniform on that surface, so it vanishes. Outside, the Gaussian surface encloses all <i>Q</i>. Integrating the exterior field and enforcing potential continuity gives the constant interior potential.</p>",
+    "body": "<p>A uniform spherical shell of radius <span class=\"fl-inline\">R</span> carries fixed total charge <span class=\"fl-inline\">Q</span>. By rotational symmetry the field is radial, with one signed normal component at each radius. For a centered Gaussian sphere strictly inside, the enclosed charge vanishes. Outside it is <span class=\"fl-inline\">Q</span>. Applying Gauss's law on the two sides gives</p><span class=\"fl-display\">\\mathbf E=\\mathbf 0\\ (r&lt;R),\\quad \\mathbf E=\\frac Q{4\\pi\\epsilon_0r^2}\\hat{\\mathbf r}\\ (r&gt;R)</span><p>The limiting normal field has a jump <span class=\"fl-inline\">Q/(4\\pi\\epsilon_0R^2)</span>, consistent with <span class=\"fl-inline\">\\sigma/\\epsilon_0</span> for <span class=\"fl-inline\">\\sigma=Q/(4\\pi R^2)</span>. Choose the potential to vanish at infinity and integrate inward.</p><span class=\"fl-display\">\\phi(r)=\\frac{Q}{4\\pi\\epsilon_0}\\begin{cases}1/R &amp; r\\le R,\\\\1/r &amp; r\\ge R.\\end{cases}</span><p>The potential is continuous. Its slope changes abruptly at the ideal sheet. The interior has a constant potential set by all the charges outside the observation point.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -348,6 +348,17 @@ Feynman.add('2-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Both have the same exterior field and surface potential. Inside the shell the potential stays constant. Inside the solid sphere an inward step goes against the outward field, so the potential rises. Its extra rise is</p><span class=\"fl-display\">\\phi(0)-\\phi(R)=\\int_0^R\\frac{Qr}{4\\pi\\epsilon_0R^3}\\,dr=\\frac{Q}{8\\pi\\epsilon_0R}.</span><p>The solid sphere’s central potential is therefore 1.5 times the shell’s.</p>"
+   },
+   {
+    "heading": "Worked Example · Zero exterior field, finite interior voltage",
+    "kind": "example",
+    "body": "<p>A shell of radius <span class=\"fl-inline\">a</span> carries uniform charge <span class=\"fl-inline\">+Q</span>. A concentric shell of radius <span class=\"fl-inline\">2a</span> carries <span class=\"fl-inline\">-Q</span>. Find the field and potential in all three regions, with zero potential at infinity.</p><p><b>Solution.</b> A Gaussian sphere encloses zero charge for <span class=\"fl-inline\">r&lt;a</span>, <span class=\"fl-inline\">+Q</span> for <span class=\"fl-inline\">a&lt;r&lt;2a</span> and zero for <span class=\"fl-inline\">r&gt;2a</span>. With <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span> the only nonzero field is in the gap, where <span class=\"fl-inline\">E_r=kQ/r^2</span>. The exterior potential stays zero down to <span class=\"fl-inline\">r=2a</span>.</p><p>In the gap integrate inward from that boundary.</p><span class=\"fl-display\">\\phi(r)=\\int_r^{2a}\\frac{kQ}{s^2}\\,ds=kQ\\left(\\frac1r-\\frac1{2a}\\right)</span><p>At the inner shell this reaches <span class=\"fl-inline\">kQ/(2a)</span>. With zero slope inside, the same value holds all the way to the center. Adding the two constant interior shell potentials, <span class=\"fl-inline\">kQ/a</span> and <span class=\"fl-inline\">-kQ/(2a)</span>, gives the same result.</p>"
+   },
+   {
+    "heading": "Self-check · Moving only the outer shell",
+    "kind": "check",
+    "body": "<p>Keep both charges fixed and increase the radius of the outer shell to <span class=\"fl-inline\">3a</span>. Does the field at <span class=\"fl-inline\">r=1.5a</span> change? How much does the potential at the center change?</p>",
+    "answer": "<p>The same charge <span class=\"fl-inline\">+Q</span> lies inside the observation radius, so its field stays <span class=\"fl-inline\">kQ/(1.5a)^2</span> outward. The negative shell contributes a less negative constant throughout its interior.</p><span class=\"fl-display\">\\Delta\\phi(0)=-\\frac{kQ}{3a}+\\frac{kQ}{2a}=\\frac{kQ}{6a}.</span><p>The potential at the observation point rises by that same amount. Potential differences between any two fixed points inside the old outer shell remain unchanged.</p>"
    }
   ]
  },
@@ -367,7 +378,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A common deviation model writes <i>E(r) ∝ r<sup>−(2+δ)</sup></i> or a screened form <i>φ(r) ∝ e<sup>−r/ℓ</sup>/r</i>. For a pure power, spherical flux scales as <i>r<sup>2</sup>E(r) ∝ r<sup>−δ</sup></i>, so nonzero <i>δ</i> would make flux depend on sphere radius in empty space.</p><p>Gauss' law in three spatial dimensions predicts constant flux through concentric empty spheres. Because area grows as <i>r<sup>2</sup></i>, an isolated point source then has <i>E ∝ 1/r<sup>2</sup></i>. A measured residual field inside a carefully shielded conductor can constrain departures from the inverse-square law or a finite photon range.</p>",
+    "body": "<p>For a radial field due to one isolated point source the flux is <span class=\"fl-inline\">\\Phi(r)=4\\pi r^2 E_r(r)</span>. In charge-free space between two spheres Gauss's law makes this flux independent of radius. Solving for <span class=\"fl-inline\">E_r</span> then gives the inverse-square law.</p><p>One test model replaces the power by <span class=\"fl-inline\">2+\\delta</span>. A different model gives the potential a length scale <span class=\"fl-inline\">\\ell</span>. To compare them at a reference radius <span class=\"fl-inline\">r_0</span>, write</p><span class=\"fl-display\">E_{\\rm power}(r)=E_0\\left(\\frac{r_0}{r}\\right)^{2+\\delta},\\qquad</span><span class=\"fl-display\">\\phi_{\\rm screen}(r)=\\frac{K}{r}e^{-r/\\ell}.</span><p>In the power model <span class=\"fl-inline\">E_0=E_{\\rm power}(r_0)</span> and the flux ratio depends only on the ratio of radii. In the screened model <span class=\"fl-inline\">K</span> sets the strength and the absolute scale <span class=\"fl-inline\">r/\\ell</span> matters. Differentiate the <b>potential</b> before predicting a flux measurement.</p><p>Small residual signals in shielding experiments can test specified models of departures from the inverse-square law. The geometry, stray charges and instrument response must be included before inferring a change in the field law.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -382,8 +393,8 @@ Feynman.add('2-05', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Suppose <i>E(r)=Cr<sup>−(2+δ)</sup></i>. Derive the ratio of fluxes through spheres of radii <i>2R</i> and <i>R</i>, and expand for small <i>δ</i>.</p><p><b>Solution.</b> Each spherical flux is the field strength times the area. Taking a ratio removes the unknown constant <span class=\"fl-inline\">C</span> and any shared calibration factor.</p><span class=\"fl-display\">\\frac{\\Phi(2R)}{\\Phi(R)}=\\frac{4\\pi(2R)^2E(2R)}{4\\pi R^2E(R)}=2^{-\\delta}.</span><p>Use <span class=\"fl-inline\">2^{-\\delta}=\\exp(-\\delta\\ln2)</span>. For <span class=\"fl-inline\">|\\delta|\\ll1</span> the ratio is approximately <span class=\"fl-inline\">1-\\delta\\ln2</span>. A positive <span class=\"fl-inline\">\\delta</span> makes the outer flux smaller. A measurement consistent with one within tolerance <span class=\"fl-inline\">\\eta</span> constrains <span class=\"fl-inline\">|\\delta|</span> to about <span class=\"fl-inline\">\\eta/\\ln2</span> under this model.</p>",
-    "heading": "Worked Example 8 - Is the field of a point charge exactly 1/r2?",
+    "body": "<p><b>Problem.</b> Suppose <span class=\"fl-inline\">E_r(r)=Cr^{-(2+\\delta)}</span> for a point source. Derive the ratio of fluxes through spheres of radii <span class=\"fl-inline\">2R</span> and <span class=\"fl-inline\">R</span>, then expand for small <span class=\"fl-inline\">\\delta</span>.</p><p><b>Solution.</b> Each spherical flux is the field strength times the area. Taking a ratio removes the unknown constant <span class=\"fl-inline\">C</span> and any shared calibration factor.</p><span class=\"fl-display\">\\frac{\\Phi(2R)}{\\Phi(R)}=\\frac{4\\pi(2R)^2E(2R)}{4\\pi R^2E(R)}=2^{-\\delta}.</span><p>Use <span class=\"fl-inline\">2^{-\\delta}=\\exp(-\\delta\\ln2)</span>. For <span class=\"fl-inline\">|\\delta|\\ll1</span> the ratio is approximately <span class=\"fl-inline\">1-\\delta\\ln2</span>. A positive <span class=\"fl-inline\">\\delta</span> makes the outer flux smaller. A measurement consistent with one within tolerance <span class=\"fl-inline\">\\eta</span> constrains <span class=\"fl-inline\">|\\delta|</span> to about <span class=\"fl-inline\">\\eta/\\ln2</span> under this model.</p>",
+    "heading": "Worked Example 8 - Using a flux ratio to test the exponent",
     "kind": "example"
    },
    {
@@ -391,6 +402,17 @@ Feynman.add('2-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The flux decreases outward, so the field falls slightly faster than inverse square. The first-order estimate gives <span class=\"fl-inline\">\\delta\\simeq0.0007/\\ln2\\approx0.0010</span>. Stray charge between the spheres, radius errors and unequal calibration can also cause a discrepancy. The model inference depends on controlling those effects and estimating measurement uncertainty.</p>"
+   },
+   {
+    "heading": "Worked Example · Does a screened potential give the same flux ratio?",
+    "kind": "example",
+    "body": "<p>For <span class=\"fl-inline\">\\phi(r)=K e^{-r/\\ell}/r</span> with <span class=\"fl-inline\">K,\\ell&gt;0</span>, find the electric field and flux. When <span class=\"fl-inline\">r\\ll\\ell</span>, does the fractional loss of flux start at first or second order in <span class=\"fl-inline\">r/\\ell</span>?</p><p><b>Solution.</b> Differentiate both factors. The derivative of the exponential supplies a term in addition to the usual inverse square.</p><span class=\"fl-display\">E_r=-\\frac{d\\phi}{dr}=\\frac{K}{r^2}e^{-r/\\ell}\\left(1+\\frac r\\ell\\right)</span><p>With <span class=\"fl-inline\">x=r/\\ell</span> the flux is <span class=\"fl-inline\">\\Phi=4\\pi K(1+x)e^{-x}</span>. Expand at small <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">\\frac{\\Phi}{4\\pi K}=(1+x)\\left(1-x+\\frac{x^2}{2}+\\cdots\\right)</span><span class=\"fl-display\">=1-\\frac{x^2}{2}+O(x^3)</span><p>The linear terms cancel. Multiplying a Coulomb field by the exponential alone would predict the wrong leading dependence.</p>"
+   },
+   {
+    "heading": "Self-check · Repeat the doubling at a larger radius",
+    "kind": "check",
+    "body": "<p>Compare <span class=\"fl-inline\">\\Phi(2R)/\\Phi(R)</span> with <span class=\"fl-inline\">\\Phi(4R)/\\Phi(2R)</span> when <span class=\"fl-inline\">R=0.10\\ell</span> in the screened model. Would a single constant power correction <span class=\"fl-inline\">\\delta</span> reproduce both ratios exactly?</p>",
+    "answer": "<p>Insert <span class=\"fl-inline\">x=0.10</span> and then <span class=\"fl-inline\">x=0.20</span> in the ratio <span class=\"fl-inline\">(1+2x)e^{-x}/(1+x)</span>.</p><span class=\"fl-display\">\\frac{\\Phi(2R)}{\\Phi(R)}=\\frac{1.20}{1.10}e^{-0.10}\\approx0.9871</span><span class=\"fl-display\">\\frac{\\Phi(4R)}{\\Phi(2R)}=\\frac{1.40}{1.20}e^{-0.20}\\approx0.9552</span><p>A constant exponent predicts <span class=\"fl-inline\">2^{-\\delta}</span> for both doublings. Fitting one ratio would miss the other. Distinguishing the models in data would require uncertainties smaller than the change being tested.</p>"
    }
   ]
  },
