@@ -304,9 +304,9 @@ Feynman.add('3-10', 'answers', {
   "page": 14,
   "why": "<p>Fitting a long-range decay length leaves short-range matrix elements undetermined. Within a low-energy effective theory one includes regulated contact terms appropriate to the channel, fits coefficients to data and checks dependence on resolution. Many-body interactions enter where the system and order require them.</p>",
   "other": {
-   "B": "<p>Short-range physics needs modern regulated operators.</p>",
-   "C": "<p>Virtual exchange is not a classical orbit.</p>",
-   "D": "<p>Declaring two channels exact offers no account of the omitted short-range terms or a way to check resolution dependence.</p>"
+   "B": "<p>The mass also controls the measured long-distance falloff. Altering it to mimic an independent short-range effect can spoil that fit.</p>",
+   "C": "<p>A finer grid solves the given equation more accurately. It cannot supply omitted interactions.</p>",
+   "D": "<p>Varying resolution can require adjusting the coefficients to the same data. The remaining variation is a check on the approximation.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('3-10', 'answers', {
   "page": 14,
   "why": "<p>The spin triplet is symmetric under electron exchange. The required minus sign must therefore come from space, for instance through <span class=\"fl-inline\">a(1)b(2)-b(1)a(2)</span> for distinct independent orbitals <span class=\"fl-inline\">a,b</span>.</p>",
   "other": {
-   "A": "<p>Triplet spin is symmetric, so space must be antisymmetric.</p>",
-   "B": "<p>Triplets are allowed with the proper spatial factor.</p>",
-   "D": "<p>An antisymmetric wavefunction need not vanish everywhere.</p>"
+   "A": "<p>Exchanging the coordinates leaves this sum unchanged. With symmetric triplet spin it would give a symmetric total state.</p>",
+   "B": "<p>Exchanging the coordinates gives the other assignment. A single assignment lacks the required exchange sign.</p>",
+   "D": "<p>Each term is symmetric by itself. The minus sign between different double occupancies does not make the result odd under exchange.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('3-10', 'answers', {
   "page": 15,
   "why": "<p>The shared spatial orbital gives <span class=\"fl-inline\">\\varphi(\\mathbf r_1)\\varphi(\\mathbf r_2)</span>, unchanged by exchange. The spin state must then change sign, selecting</p><span class=\"fl-display\">\\frac{|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle}{\\sqrt2}.</span>",
   "other": {
-   "A": "<p>Same-orbital space is symmetric, requiring singlet spin.</p>",
-   "C": "<p>Only the antisymmetric spin combination works.</p>",
-   "D": "<p>Opposite-spin singlet occupancy is allowed.</p>"
+   "A": "<p>The plus sign gives the symmetric zero-projection triplet. Combining it with a shared orbital would leave the total state symmetric.</p>",
+   "C": "<p>A single ordered product contains both singlet and triplet components. Exchanging the particle labels fails to give the required overall minus sign.</p>",
+   "D": "<p>Equal magnitudes are insufficient. The exchanged coefficients must equal the negatives of the original coefficients, which requires a relative phase of <span class=\"fl-inline\">\\pi</span>.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('3-10', 'answers', {
   "page": 15,
   "why": "<p>In the separated-atom limit the two assignments occupy almost disjoint regions of electron configuration space. Their overlap and exchange matrix element go to zero, leaving the symmetric and antisymmetric combinations degenerate in this model.</p>",
   "other": {
-   "A": "<p>Exchange overlap vanishes at large separation.</p>",
-   "B": "<p>Separated atoms lose exchange splitting.</p>",
-   "D": "<p>No undamped oscillatory separation law applies.</p>"
+   "A": "<p>Atomic binding contributes to both separated assignments, so this common energy disappears from their difference.</p>",
+   "B": "<p>Distinct supports reduce the interference term that distinguishes symmetric and antisymmetric combinations.</p>",
+   "D": "<p>Distinct symmetry sectors can be degenerate. Different labels alone do not guarantee different energies.</p>"
   }
  },
  "MCQ-35": {
@@ -344,9 +344,9 @@ Feynman.add('3-10', 'answers', {
   "page": 15,
   "why": "<p>A rotation by one bond takes any carbon-carbon link into the next. A symmetry-adapted stationary state gives the same bond expectation on every link. Equal lengths support this description without requiring a switching rate between drawings.</p>",
   "other": {
-   "A": "<p>Equal bonds indicate delocalized symmetry.</p>",
-   "B": "<p>An oscillating classical arrangement would require additional evidence for time dependence. The stationary quantum prediction already gives equal bonds.</p>",
-   "D": "<p>Coupling is responsible for delocalization.</p>"
+   "A": "<p>A one-bond rotation would swap the larger and smaller values. That contradicts invariance of the expectation.</p>",
+   "B": "<p>The symmetry of the stationary state relates adjacent expectations at each time. No switching frequency enters.</p>",
+   "D": "<p>Nonzero equal couplings on each link respect the same rotational symmetry and can produce a delocalized ground state.</p>"
   }
  },
  "MCQ-36": {
@@ -364,9 +364,9 @@ Feynman.add('3-10', 'answers', {
   "page": 16,
   "why": "<p>Within the two-configuration model the electric-dipole strength is proportional to the squared transition matrix element. Its zero predicts a dark line in that model. If the band is observed, test additional electronic configurations or vibrational coupling.</p>",
   "other": {
-   "A": "<p>Zero transition dipole makes that toy line dark.</p>",
-   "B": "<p>Other benzene states can absorb.</p>",
-   "C": "<p>Intensity requires an off-diagonal matrix element.</p>"
+   "A": "<p>Matching the photon energy gives a resonance condition. A vanishing matrix element still removes this contribution.</p>",
+   "B": "<p>The zero refers to one pair of model states and one mechanism. Another final state may have a nonzero dipole coupling.</p>",
+   "C": "<p>The ground-state expectation is a diagonal element. Absorption into another state depends on an off-diagonal matrix element.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('3-10', 'answers', {
   "page": 17,
   "why": "<p>Twisting reduces overlap across a link and can divide a chromophore into shorter conjugated segments. A larger optical gap then often shifts the band toward shorter wavelength. A single isolated two-site splitting <span class=\"fl-inline\">2|J|</span> instead shrinks as its coupling weakens, so the many-site assumption matters.</p>",
   "other": {
-   "A": "<p>Breaking the conjugated path can raise the optical gap of a delocalized chain. A red shift would require a decreased gap.</p>",
-   "C": "<p>Geometry changes coupling and spectrum.</p>",
-   "D": "<p>Selection rules need not all become forbidden.</p>"
+   "A": "<p>A single pair can have a smaller splitting when its coupling decreases. A long chain also has a confinement length that changes when the link is broken.</p>",
+   "C": "<p>Holding the electron count fixed allows the spatial extent and energies of the occupied and empty orbitals to change.</p>",
+   "D": "<p>The shorter fragments still have electronic states. Whether they absorb visible light depends on their gaps and dipoles.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('3-10', 'answers', {
   "page": 17,
   "why": "<p>Blue to red means increasing wavelength. For the same spectral feature, <span class=\"fl-inline\">\\nu=c/\\lambda</span> and the photon energy both decrease. This displacement of the band is called a red shift.</p>",
   "other": {
-   "A": "<p>Longer wavelength is a red shift.</p>",
-   "B": "<p>The stated change concerns wavelength.</p>",
-   "C": "<p>Upward absorption energy stays positive.</p>"
+   "A": "<p>A blue shift moves to shorter wavelengths. Here the peak travels in the other direction.</p>",
+   "B": "<p>Multiplying the longer wavelength by a larger frequency would exceed <span class=\"fl-inline\">c</span>. The product stays fixed in vacuum.</p>",
+   "C": "<p>The peak position is specified, but no peak height or integrated strength has been supplied.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('3-10', 'answers', {
   "page": 17,
   "why": "<p>Let <span class=\"fl-inline\">Q</span> be a vibrational coordinate that breaks the symmetry. If the unperturbed transition dipole is zero, the leading allowed term may be</p><span class=\"fl-display\">d_{fi}(Q)\\simeq Q\\,d'_{fi}(0).</span><p>A vibrational transition with a nonzero matrix element of <span class=\"fl-inline\">Q</span> can then give the electronic band measurable intensity.</p>",
   "other": {
-   "A": "<p>Symmetry breaking can activate the line.</p>",
-   "B": "<p>A gap does not force unit intensity.</p>",
-   "C": "<p>Stationary states remain.</p>"
+   "A": "<p>The gap fixes the resonant photon energy. The transition still needs a nonzero matrix element.</p>",
+   "B": "<p>This changes neither the gap nor the symmetry of the dipole operator.</p>",
+   "C": "<p>For an even state the diagonal expectation of the odd coordinate <span class=\"fl-inline\">Q</span> vanishes. The linear term then integrates to zero.</p>"
   }
  },
  "MCQ-41": {

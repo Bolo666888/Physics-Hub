@@ -366,57 +366,57 @@ Feynman.add('3-10', 'practice', {
    "prompt": "<p>A low-energy calculation of a many-nucleon system needs sensitivity to shorter distances within the effective theory's domain. What should supplement the long-range scalar tail?</p>",
    "choices": [
     "A regulated interaction with short-range operators and any required many-body terms, constrained by symmetries and data.",
-    "The same scalar tail extrapolated without change.",
-    "A purely classical pion orbit.",
-    "An exact two-state nucleon Hamiltonian with no regulator."
+    "Changing only the mediator mass until the short-range data agree.",
+    "Taking a smaller numerical grid spacing while keeping only the scalar tail.",
+    "Adding an arbitrary short-range term and assuming predictions must be independent of the regulator without refitting."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Two electrons are in a spin triplet. Which spatial exchange symmetry is required?</p>",
+   "prompt": "<p>Two electrons form a triplet and occupy distinct orthonormal orbitals <span class=\"fl-inline\">a,b</span>. Which spatial factor is compatible with their spin symmetry?</p>",
    "choices": [
-    "Symmetric.",
-    "Undefined because triplets violate Pauli exclusion.",
-    "Antisymmetric.",
-    "Zero at all electron coordinates."
+    "<span class=\"fl-inline\">[a(1)b(2)+b(1)a(2)]/\\sqrt2</span>",
+    "<span class=\"fl-inline\">a(1)b(2)</span>",
+    "<span class=\"fl-inline\">[a(1)b(2)-b(1)a(2)]/\\sqrt2</span>",
+    "<span class=\"fl-inline\">[a(1)a(2)-b(1)b(2)]/\\sqrt2</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Two electrons occupy the same spatial orbital. Which spin state is allowed?</p>",
+   "prompt": "<p>Two electrons occupy one spatial orbital. With one up and one down result along <span class=\"fl-inline\">z</span>, which normalized spin factor is allowed?</p>",
    "choices": [
-    "A symmetric triplet.",
-    "The antisymmetric singlet.",
-    "Any of the four two-spin states.",
-    "No spin state can accompany same-orbital occupancy."
+    "<span class=\"fl-inline\">(\\lvert\\uparrow\\downarrow\\rangle+\\lvert\\downarrow\\uparrow\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(\\lvert\\uparrow\\downarrow\\rangle-\\lvert\\downarrow\\uparrow\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">\\lvert\\uparrow\\downarrow\\rangle</span>",
+    "<span class=\"fl-inline\">(\\lvert\\uparrow\\downarrow\\rangle+i\\lvert\\downarrow\\uparrow\\rangle)/\\sqrt2</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>In the two-assignment model of hydrogen, what happens to the electronic exchange splitting as the protons are pulled far apart?</p>",
+   "prompt": "<p>In the two-assignment model of hydrogen, the diagonal energies are equal and both the overlap and the exchange matrix element tend to zero as the protons separate. What happens to the exchange splitting?</p>",
    "choices": [
-    "It approaches a nonzero universal constant.",
-    "It grows with proton separation.",
-    "It vanishes with orbital overlap.",
-    "It changes sign periodically with no decay."
+    "It tends to the binding energy of one hydrogen atom.",
+    "It grows because the two spatial assignments become easier to distinguish.",
+    "It tends to zero.",
+    "It stays fixed because the two spin symmetries remain distinct."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>In the benzene resonance model, which interpretation is consistent with six equivalent carbon-carbon bonds in the stationary ground state?</p>",
+   "prompt": "<p>In a stationary benzene model, a rotation by one bond leaves the ground state unchanged up to a phase and maps each bond to the next. What follows for bond expectations?</p>",
    "choices": [
-    "One fixed Kekulé drawing has become exact.",
-    "The ring is classically switching faster than measurement.",
-    "The stationary electronic state is delocalized rather than one fixed Kekulé drawing.",
-    "All pi-electron coupling has vanished."
+    "They alternate between two different values as in a single fixed Kekulé drawing.",
+    "Time averaging over repeated switches is needed for equality.",
+    "All six are equal in the stationary electronic state.",
+    "Their equality requires zero electronic coupling around the ring."
    ],
    "section": "4"
   },
@@ -435,48 +435,48 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>The naive two-Kekulé model gives a zero dipole for a proposed ultraviolet line. What follows?</p>",
+   "prompt": "<p>The two-Kekulé model predicts a zero electric-dipole matrix element for an observed ultraviolet band. What follows?</p>",
    "choices": [
-    "The line must still be bright because the gap matches.",
-    "All benzene absorption is impossible.",
-    "The permanent ground-state dipole alone fixes intensity.",
-    "That transition is dark within the toy model; richer electronic states or vibronic symmetry breaking are needed."
+    "Resonance alone makes the calculated electric-dipole intensity nonzero.",
+    "The molecule cannot absorb at any ultraviolet wavelength.",
+    "A permanent ground-state dipole would by itself explain the band.",
+    "This transition is dark in the model. Additional electronic configurations or vibrational coupling may account for the band."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Conjugation is interrupted by twisting adjacent orbitals out of overlap. What trend is expected?</p>",
+   "prompt": "<p>Twisting a link divides a long conjugated dye into shorter segments. Within a confinement model for a delocalized optical excitation, what shift is often expected?</p>",
    "choices": [
-    "Absorption red-shifts because the gap necessarily shrinks.",
-    "Effective delocalization shortens and absorption often blue-shifts.",
-    "No spectral change can occur.",
-    "Every transition becomes exactly forbidden."
+    "A red shift because every optical gap must follow the two-site splitting <span class=\"fl-inline\">2\\lvert J\\rvert</span>.",
+    "A blue shift as the shorter effective length raises the optical gap.",
+    "No shift because the total number of electrons is unchanged.",
+    "No visible transitions can survive because one link loses overlap."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>When the strongest absorbed band moves from blue toward red, which spectral term names the wavelength shift?</p>",
+   "prompt": "<p>An absorption peak moves from <span class=\"fl-inline\">450\\,\\mathrm{nm}</span> to <span class=\"fl-inline\">650\\,\\mathrm{nm}</span> in vacuum. Which description of the same band is correct?</p>",
    "choices": [
-    "A blue shift.",
-    "A change only in intensity with no wavelength shift.",
-    "A negative absorption energy.",
-    "A red shift."
+    "A blue shift with higher photon frequency.",
+    "A red shift with higher photon frequency.",
+    "A decrease in intensity alone.",
+    "A red shift with lower photon frequency."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>A molecular line has zero electric-dipole strength at the equilibrium geometry. A vibration breaks the forbidding symmetry. What can happen?</p>",
+   "prompt": "<p>At equilibrium <span class=\"fl-inline\">d_{fi}(0)=0</span>, but a vibration gives <span class=\"fl-inline\">d_{fi}(Q)\\simeq Qd'_{fi}(0)</span> with nonzero slope. What can make the electric-dipole transition visible?</p>",
    "choices": [
-    "The line must remain exactly dark.",
-    "The gap alone forces unit oscillator strength.",
-    "The molecule loses all stationary states.",
-    "The line can borrow intensity through vibronic coupling."
+    "A large nonzero electronic gap by itself.",
+    "A constant shift of both electronic energy levels.",
+    "A transition between identical even vibrational states about <span class=\"fl-inline\">Q=0</span> through this linear term.",
+    "A vibrational transition with nonzero <span class=\"fl-inline\">\\langle v'\\vert Q\\vert v\\rangle</span>, which supplies intensity through the linear term."
    ],
    "section": "5"
   },
