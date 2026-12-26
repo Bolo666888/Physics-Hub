@@ -107,7 +107,7 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Self-check - Turning the incident polarization",
     "kind": "check",
     "body": "<p>At <span class=\"fl-inline\">\\theta=60^\\circ</span>, rotate the incident linear polarization from <span class=\"fl-inline\">x</span> toward <span class=\"fl-inline\">y</span> by <span class=\"fl-inline\">45^\\circ</span>. What are the parallel and perpendicular intensities in units of <span class=\"fl-inline\">|ac|^2</span>? What if the perpendicular output is blocked?</p>",
-    "answer": "<p>The incident vector is <span class=\"fl-inline\">(\\hat{\\mathbf x}+\\hat{\\mathbf y})/\\sqrt2</span>. The two analyzer projections are <span class=\"fl-inline\">\\cos60^\\circ/\\sqrt2</span> and <span class=\"fl-inline\">1/\\sqrt2</span>. Squaring gives <span class=\"fl-inline\">1/8</span> and <span class=\"fl-inline\">1/2</span>. The total is <span class=\"fl-inline\">5/8</span>. Blocking the perpendicular output leaves <span class=\"fl-inline\">1/8</span>, one-fifth of that total.</p>"
+    "answer": "<p>The incident unit vector is <span class=\"fl-inline\">(\\hat{\\mathbf x}+\\hat{\\mathbf y})/\\sqrt2</span>. The in-plane analyzer picks up the extra projection <span class=\"fl-inline\">\\cos60^\\circ</span>, while the perpendicular analyzer keeps the full <span class=\"fl-inline\">y</span> component.</p><span class=\"fl-display\">\\frac{I_\\parallel}{|ac|^2}=\\frac{\\cos^2 60^\\circ}{2}=\\frac18,\\qquad \\frac{I_\\perp}{|ac|^2}=\\frac12.</span><p>The orthogonal outputs contribute <span class=\"fl-inline\">5/8</span> in total in these units. Blocking the perpendicular output leaves <span class=\"fl-inline\">1/8</span>, one-fifth of the previously collected intensity.</p>"
    }
   ]
  },
@@ -163,7 +163,7 @@ Feynman.add('3-18', 'lessons', [
     "heading": "Self-check - Losing coherence in some pairs",
     "kind": "check",
     "body": "<p>Suppose three-quarters of the pairs retain the singlet correlation and the rest form an equal incoherent mixture of <span class=\"fl-inline\">RR</span> and <span class=\"fl-inline\">LL</span>. What fraction gives matching labels at equal linear analyzer angles? Do the single counts change?</p>",
-    "answer": "<p>At equal angles the pure state contributes no matching pairs. Each circular product in the mixture gives two independent fair linear outcomes, so half the mixed pairs match. The overall probability is <span class=\"fl-inline\">(1/4)(1/2)=1/8</span>. Each local port still receives half the photons.</p>"
+    "answer": "<p>At equal angles the singlet always gives opposite labels. For either circular product state, the two linear outcomes are independent and equally likely. The two possibilities for matching therefore contribute <span class=\"fl-inline\">1/4+1/4=1/2</span> in that part of the ensemble.</p><span class=\"fl-display\">P_{\\rm match}=\\frac34(0)+\\frac14\\left(\\frac12\\right)=\\frac18.</span><p>Each local port still receives half the photons in either preparation. Only the coincidence counts reveal this change.</p>"
    }
   ]
  },
@@ -336,7 +336,7 @@ Feynman.add('3-18', 'lessons', [
     "body": "<p>Construct the orthogonal combination with the same total projection. Which total angular momentum must it have?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>One choice is <span class=\"fl-inline\">\\sqrt{1/3}|0,1/2\\rangle-\\sqrt{2/3}|1,-1/2\\rangle</span>. The coefficients give zero overlap with the lowered state and unit norm. Only <span class=\"fl-inline\">J=3/2</span> and <span class=\"fl-inline\">1/2</span> are allowed, so this remaining state has <span class=\"fl-inline\">J=1/2</span>.</p>"
+    "answer": "<p>Exchange the two real coefficients of the lowered state and reverse one sign. In the product basis this gives the normalized combination</p><span class=\"fl-display\">|\\psi\\rangle=\\sqrt{\\frac13}|0,1/2\\rangle-\\sqrt{\\frac23}|1,-1/2\\rangle.</span><p>The squared norm is <span class=\"fl-inline\">1/3+2/3=1</span> and the overlap with the <span class=\"fl-inline\">J=3/2</span> state is <span class=\"fl-inline\">\\sqrt2/3-\\sqrt2/3=0</span>. Both products have <span class=\"fl-inline\">M=1/2</span>. Since <span class=\"fl-inline\">1\\otimes1/2</span> permits only <span class=\"fl-inline\">J=3/2</span> and <span class=\"fl-inline\">J=1/2</span>, this orthogonal state has <span class=\"fl-inline\">J=1/2</span>.</p>"
    },
    {
     "heading": "Self-check - Separating projection and total spin",
@@ -448,7 +448,7 @@ Feynman.add('3-18', 'lessons', [
     "body": "<p>Keep the same angular momenta but make the initial parity even. What channel survives these two tests? Does permission guarantee an observable rate?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The parity product now requires an even radiation mode. With <span class=\"fl-inline\">L=1</span>, the magnetic dipole channel meets that condition. Additional selection rules or a small transition matrix element may still suppress the rate.</p>"
+    "answer": "<p>The angular momenta <span class=\"fl-inline\">J_i=1</span> and <span class=\"fl-inline\">J_f=0</span> still require <span class=\"fl-inline\">L=1</span>. Both atomic parities are now even, so the radiation must have parity <span class=\"fl-inline\">\\pi_\\gamma=\\pi_i/\\pi_f=+1</span>.</p><span class=\"fl-display\">\\pi(E1)=(-1)^1=-1,\\qquad \\pi(M1)=(-1)^2=+1.</span><p>The magnetic dipole channel survives both tests. An observable rate also requires a sufficiently large transition matrix element, which other selection rules may force to vanish.</p>"
    },
    {
     "heading": "Self-check - Equal populations with a phase delay",
