@@ -82,42 +82,82 @@ Feynman.add('2-28', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The signal from one part of an extended charge takes time to reach another. During acceleration the source velocity changes during that travel time. Simultaneous forces on the matter need not balance in pairs because electromagnetic fields also carry momentum.</p>"
+  "why": "<p>The signal from one part of an extended charge takes time to reach another. During acceleration the source velocity changes during that travel time. Simultaneous forces on the matter need not balance in pairs because electromagnetic fields also carry momentum.</p>",
+  "other": {
+   "A": "<p>The continuity equation for charge remains valid. Pairwise balance of simultaneous mechanical forces is a separate question about momentum.</p>",
+   "C": "<p>Infinite propagation speed would remove the difference between the emission and reception times. The delay is essential here.</p>",
+   "D": "<p>Changing the time at which a field samples a source does not require a reversal of the electrostatic force between like charges.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 7,
-  "why": "<p>For a small charged shell the force contains <span class=\"fl-inline\">-m_{\\rm em}\\mathbf a</span> with <span class=\"fl-inline\">m_{\\rm em}=q^2/(6\\pi\\epsilon_0ac^2)</span> when <span class=\"fl-inline\">a</span> denotes the radius. This inertia grows as <span class=\"fl-inline\">1/a</span> at fixed charge. The coefficient of the next derivative stays finite.</p>"
+  "why": "<p>For a small charged shell the force contains <span class=\"fl-inline\">-m_{\\rm em}\\mathbf a</span> with <span class=\"fl-inline\">m_{\\rm em}=q^2/(6\\pi\\epsilon_0ac^2)</span> when <span class=\"fl-inline\">a</span> denotes the radius. This inertia grows as <span class=\"fl-inline\">1/a</span> at fixed charge. The coefficient of the next derivative stays finite.</p>",
+  "other": {
+   "A": "<p>The coefficient of <span class=\"fl-inline\">\\dot{\\mathbf a}</span> is <span class=\"fl-inline\">q^2/(6\\pi\\epsilon_0 c^3)</span>, independent of the shell radius in this approximation.</p>",
+   "B": "<p>The total charge is held fixed. Its density increases when the sphere shrinks, but the total charge does not.</p>",
+   "D": "<p>The crossing time of the shell is proportional to its radius. It tends to zero as the shell shrinks.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The leading finite nonrelativistic reaction force is <span class=\"fl-inline\">\\mathbf F_r=K\\dot{\\mathbf a}</span>, with <span class=\"fl-inline\">K=q^2/(6\\pi\\epsilon_0c^3)</span>. Changes in acceleration matter. For sinusoidal motion, <span class=\"fl-inline\">\\dot{\\mathbf a}=-\\omega^2\\mathbf v</span>, so the force opposes the velocity.</p>"
+  "why": "<p>The leading finite nonrelativistic reaction force is <span class=\"fl-inline\">\\mathbf F_r=K\\dot{\\mathbf a}</span>, with <span class=\"fl-inline\">K=q^2/(6\\pi\\epsilon_0c^3)</span>. Changes in acceleration matter. For sinusoidal motion, <span class=\"fl-inline\">\\dot{\\mathbf a}=-\\omega^2\\mathbf v</span>, so the force opposes the velocity.</p>",
+  "other": {
+   "A": "<p>In harmonic motion the force can be written as a term proportional to velocity, but its coefficient depends on the frequency of that motion.</p>",
+   "B": "<p>A force proportional to displacement is a restoring force in a harmonic oscillator. It has zero cycle-average work.</p>",
+   "C": "<p>The time integral gives a velocity change and depends on the endpoint data. The local reaction term involves another differentiation.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The charge can exchange energy with the nearby field as well as send energy outward. The instantaneous mechanical reaction power includes <span class=\"fl-inline\">K\\,d(\\mathbf a\\cdot\\mathbf v)/dt</span> in addition to <span class=\"fl-inline\">-P_{\\rm rad}</span>. The extra term accounts for reversible near-field storage.</p>"
+  "why": "<p>The charge can exchange energy with the nearby field as well as send energy outward. The instantaneous mechanical reaction power includes <span class=\"fl-inline\">K\\,d(\\mathbf a\\cdot\\mathbf v)/dt</span> in addition to <span class=\"fl-inline\">-P_{\\rm rad}</span>. The extra term accounts for reversible near-field storage.</p>",
+  "other": {
+   "A": "<p>The full energy balance includes the change of energy in the field near the charge as well as flux to large distances.</p>",
+   "C": "<p>The radiation field has a nonzero Poynting flux. Its contribution to the mechanical energy budget survives averaging over a cycle.</p>",
+   "D": "<p>Comparing corresponding retarded times accounts for travel delay, but the near-field energy can still change during that interval.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 9,
-  "why": "<p>In the absence of an external force the point equation becomes <span class=\"fl-inline\">\\mathbf a=\\tau\\dot{\\mathbf a}</span> with <span class=\"fl-inline\">\\tau&gt;0</span>. This admits a growing exponential even in free motion. Removing it by a future boundary condition can make acceleration depend on a later applied force.</p>"
+  "why": "<p>In the absence of an external force the point equation becomes <span class=\"fl-inline\">\\mathbf a=\\tau\\dot{\\mathbf a}</span> with <span class=\"fl-inline\">\\tau&gt;0</span>. This admits a growing exponential even in free motion. Removing it by a future boundary condition can make acceleration depend on a later applied force.</p>",
+  "other": {
+   "B": "<p>The free equation admits a constant <b>velocity</b> solution. A nonzero constant acceleration would violate <span class=\"fl-inline\">\\mathbf a=\\tau\\dot{\\mathbf a}</span> in the absence of a force.</p>",
+   "C": "<p>With <span class=\"fl-inline\">\\tau&gt;0</span> the free acceleration equation has a positive growth rate <span class=\"fl-inline\">1/\\tau</span>. An ordinary damping transient would require a negative rate.</p>",
+   "D": "<p>A nonzero initial acceleration supplies the coefficient of a growing exponential. Position and velocity alone do not specify it.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Accelerated charges produce outward electromagnetic power. In periodic motion the near field returns to its initial state each cycle. The external agent must supply the radiated energy. Deleting every self-interaction would remove the mechanism accounting for this mechanical work.</p>"
+  "why": "<p>Accelerated charges produce outward electromagnetic power. In periodic motion the near field returns to its initial state each cycle. The external agent must supply the radiated energy. Deleting every self-interaction would remove the mechanism accounting for this mechanical work.</p>",
+  "other": {
+   "A": "<p>Discarding the force on the source does not by itself change the Coulomb integral that produces the divergent energy.</p>",
+   "B": "<p>A finite jerk coefficient survives the shrinking-shell limit. The divergent inertia is only one part of the expansion.</p>",
+   "C": "<p>During a complete period the near field returns to its initial state. It cannot provide the net energy radiated on every cycle.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Ordinary Maxwell theory in vacuum has a linear constitutive relation and admits superposition. Born–Infeld theory changes the strong-field constitutive response so that field contributions no longer superpose linearly. This can alter the near-source energy integral.</p>"
+  "why": "<p>Ordinary Maxwell theory in vacuum has a linear constitutive relation and admits superposition. Born–Infeld theory changes the strong-field constitutive response so that field contributions no longer superpose linearly. This can alter the near-source energy integral.</p>",
+  "other": {
+   "A": "<p>A finite charge distribution modifies the source. The strong-field strategy here modifies how the vacuum fields respond even for a specified source.</p>",
+   "B": "<p>The change is in the local field law. Choosing propagation conditions in time is a separate issue.</p>",
+   "C": "<p>A mass adjustment changes how mechanical inertia is assigned. It cannot by itself change superposition of electromagnetic fields.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 10,
-  "why": "<p>For separation <span class=\"fl-inline\">R</span>, a retarded field samples the source at <span class=\"fl-inline\">t-R/c</span>, while an advanced field samples it at <span class=\"fl-inline\">t+R/c</span>. Both solve the local wave equation. The boundary and initial data determine which solution describes the physical situation.</p>"
+  "why": "<p>For separation <span class=\"fl-inline\">R</span>, a retarded field samples the source at <span class=\"fl-inline\">t-R/c</span>, while an advanced field samples it at <span class=\"fl-inline\">t+R/c</span>. Both solve the local wave equation. The boundary and initial data determine which solution describes the physical situation.</p>",
+  "other": {
+   "A": "<p>The same source strength appears in either solution. Changing the sign of a charge reverses its field without exchanging the two time conditions.</p>",
+   "C": "<p>Both Green functions can be defined in the same space. They differ in whether they sample earlier or later source times.</p>",
+   "D": "<p>Inward and outward waves can both have positive energy density. The direction of energy flux is distinct from the sign of the stored energy.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "C",

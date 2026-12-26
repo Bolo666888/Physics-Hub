@@ -101,29 +101,29 @@ Feynman.add('2-28', 'practice', {
    "page": 5,
    "prompt": "<p>Why can retarded internal forces fail to cancel during acceleration?</p>",
    "choices": [
-    "Charge conservation stops.",
+    "The continuity equation ceases to hold.",
     "Different elements respond to earlier states of other elements.",
-    "The speed of light becomes infinite.",
-    "Every pair force becomes attractive."
+    "The field propagates instantaneously during acceleration.",
+    "Every internal force reverses its sign."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>Which self-force coefficient diverges as shell radius tends to zero?</p>",
+   "prompt": "<p>A thin charged shell shrinks at fixed total charge with its prescribed motion unchanged. Which quantity diverges in the low-speed self-force expansion?</p>",
    "choices": [
-    "The finite derivative-of-acceleration coefficient.",
-    "The particle charge.",
-    "The acceleration-proportional electromagnetic inertia.",
-    "The Yukawa range."
+    "The coefficient multiplying the time derivative of acceleration.",
+    "The total charge.",
+    "The electromagnetic inertia multiplying acceleration.",
+    "The light travel time across the shell."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What derivative appears in the nonrelativistic radiation-reaction force?</p>",
+   "prompt": "<p>After absorbing the acceleration term into the mass, which time dependence enters the leading nonrelativistic radiation-reaction force for general smooth motion?</p>",
    "choices": [
     "Velocity only.",
     "Position only.",
@@ -135,48 +135,48 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Why need instantaneous self-force power not equal far-zone radiated power?</p>",
+   "prompt": "<p>Why can the instantaneous mechanical power lost to radiation reaction differ from the outgoing power evaluated for the corresponding emission time?</p>",
    "choices": [
-    "Energy conservation fails.",
+    "Energy conservation holds only after cycle averaging.",
     "Near-field energy can be stored and returned.",
-    "Radiation has no energy.",
-    "Acceleration is dimensionless."
+    "The radiation field transports momentum but no energy.",
+    "Light travel time alone accounts for every difference."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What pathology appears if the Abraham-Lorentz point equation is treated naively as exact?</p>",
+   "prompt": "<p>What difficulty appears when the Abraham–Lorentz point-particle equation is treated as an exact equation of motion?</p>",
    "choices": [
-    "Runaway and preaccelerating solutions.",
-    "Loss of electric charge quantization.",
-    "A finite hard electron radius.",
-    "A static Yukawa tail."
+    "Runaway solutions and, with a future condition, preacceleration.",
+    "It forces constant nonzero acceleration for all free particles.",
+    "It makes all free accelerations decay exponentially.",
+    "It fixes every trajectory from position and velocity alone."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Why is deleting all self-action unacceptable?</p>",
+   "prompt": "<p>Why does removing <b>all</b> self-force terms cause a problem if the charge still emits ordinary electromagnetic radiation?</p>",
    "choices": [
-    "It makes field energy larger.",
-    "It creates a massive photon automatically.",
-    "It enforces Poincaré stresses.",
-    "It also deletes the finite reaction needed for radiative energy balance."
+    "Removing the force necessarily doubles the static field energy.",
+    "The entire self-force diverges with the same inverse radius.",
+    "Near-field storage alone must supply the energy radiated indefinitely.",
+    "It removes the finite reaction that accounts for radiative energy loss."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>What changes in a Born-Infeld-type strategy?</p>",
+   "prompt": "<p>Which feature distinguishes a Born–Infeld approach to the point-charge energy problem from ordinary linear Maxwell theory?</p>",
    "choices": [
-    "Charge becomes unobservable.",
-    "The speed of light is set to zero.",
-    "All sources are forbidden.",
-    "The field equations become nonlinear."
+    "Only spreading the source over a shell while retaining Maxwell's equations.",
+    "Choosing advanced waves in place of retarded waves.",
+    "Subtracting a constant from the mechanical mass.",
+    "A nonlinear strong-field constitutive law."
    ],
    "section": "5"
   },
@@ -185,10 +185,10 @@ Feynman.add('2-28', 'practice', {
    "page": 7,
    "prompt": "<p>What distinguishes retarded from advanced field solutions?</p>",
    "choices": [
-    "Their charge unit.",
+    "The sign of the electric charge.",
     "Their temporal boundary condition.",
     "Their spatial dimension.",
-    "Their gauge-invariant energy sign alone."
+    "The sign of the electromagnetic energy density."
    ],
    "section": "5"
   },
