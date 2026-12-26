@@ -219,24 +219,24 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>For a thick opaque metal, what is absorbed fraction?</p>",
+   "prompt": "<p>A metal is thick enough to have negligible transmission. If <span class=\"fl-inline\">R</span> includes all reflected power as a fraction of incident power, what is the absorbed fraction <span class=\"fl-inline\">A</span>?</p>",
    "choices": [
-    "<i>A=1+R</i>.",
-    "<i>A=1-R</i>.",
-    "<i>A=R<sup>2</sup></i> always.",
-    "<i>A=0</i> for every conductor."
+    "<span class=\"fl-inline\">A=1+R</span>",
+    "<span class=\"fl-inline\">A=1-R</span>",
+    "<span class=\"fl-inline\">A=R^2</span> always.",
+    "<span class=\"fl-inline\">A=0</span> for every conductor."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>What is the critical-angle condition for <i>n<sub>1</sub>&gt;n<sub>2</sub></i>?</p>",
+   "prompt": "<p>Light travels from a transparent dielectric of index <span class=\"fl-inline\">n_1</span> toward another of lower positive index <span class=\"fl-inline\">n_2</span>. What determines the critical incidence angle measured from the normal?</p>",
    "choices": [
-    "<i>sinθ<sub>c</sub>=n<sub>2</sub>/n<sub>1</sub></i>.",
-    "<i>sinθ<sub>c</sub>=n<sub>1</sub>/n<sub>2</sub></i>.",
-    "<i>cosθ<sub>c</sub>=n<sub>2</sub>/n<sub>1</sub></i> always.",
-    "<i>θ<sub>c</sub>=90<sup>°</sup></i> for every pair."
+    "<span class=\"fl-inline\">\\sin\\theta_c=n_2/n_1</span>",
+    "<span class=\"fl-inline\">\\sin\\theta_c=n_1/n_2</span>",
+    "<span class=\"fl-inline\">\\cos\\theta_c=n_2/n_1</span> always.",
+    "<span class=\"fl-inline\">\\theta_c=90^\\circ</span> for every pair."
    ],
    "section": "6"
   },
@@ -255,7 +255,7 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Does the ideal evanescent field carry average power normal to one lossless interface?</p>",
+   "prompt": "<p>A single decaying evanescent wave occupies a lossless half-space after total internal reflection. Does it carry time-averaged power normal to the interface?</p>",
    "choices": [
     "No, although it can carry energy parallel to the interface.",
     "Yes, the same power as a propagating transmitted wave.",
@@ -291,7 +291,7 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Why can a coating change reflection without changing bulk indexes?</p>",
+   "prompt": "<p>Why can a transparent thin film alter reflectance without changing the bulk indices of the incident medium or substrate?</p>",
    "choices": [
     "Frequency conservation fails.",
     "The speed of light in vacuum changes.",

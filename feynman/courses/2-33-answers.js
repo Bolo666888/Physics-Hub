@@ -172,42 +172,82 @@ Feynman.add('2-33', 'answers', {
  "MCQ-18": {
   "answer": "B",
   "page": 11,
-  "why": "<p>At a nonmagnetic metal surface with <span class=\"fl-inline\">\\widetilde n_2=n+i\\kappa</span>, the same <span class=\"fl-inline\">\\kappa^2</span> term appears above and below the line.</p><span class=\"fl-display\">R=\\frac{(n_1-n)^2+\\kappa^2}{(n_1+n)^2+\\kappa^2}</span><p>At fixed <span class=\"fl-inline\">n_1,n</span> the two terms dominate equally as <span class=\"fl-inline\">\\kappa</span> becomes large, so <span class=\"fl-inline\">R</span> tends to one.</p>"
+  "why": "<p>At a nonmagnetic metal surface with <span class=\"fl-inline\">\\widetilde n_2=n+i\\kappa</span>, the same <span class=\"fl-inline\">\\kappa^2</span> term appears above and below the line.</p><span class=\"fl-display\">R=\\frac{(n_1-n)^2+\\kappa^2}{(n_1+n)^2+\\kappa^2}</span><p>At fixed <span class=\"fl-inline\">n_1,n</span> the two terms dominate equally as <span class=\"fl-inline\">\\kappa</span> becomes large, so <span class=\"fl-inline\">R</span> tends to one.</p>",
+  "other": {
+   "A": "<p>Reflectance is the squared magnitude of a complex amplitude. Its sign cannot follow the sign of the reflected electric field.</p>",
+   "C": "<p>Strong extinction describes attenuation of the wave that enters. The same optical properties can keep nearly all incident power outside the metal.</p>",
+   "D": "<p>The boundary becomes highly mismatched as the imaginary part increases. Matching with a real incident index would require the imaginary part to vanish.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Normalize incident power to one. A thick opaque sample has negligible outgoing transmission. With all reflection included, conservation gives <span class=\"fl-inline\">A=1-R</span>. The absorption of a good mirror can therefore be small despite a large local extinction coefficient.</p>"
+  "why": "<p>Normalize incident power to one. A thick opaque sample has negligible outgoing transmission. With all reflection included, conservation gives <span class=\"fl-inline\">A=1-R</span>. The absorption of a good mirror can therefore be small despite a large local extinction coefficient.</p>",
+  "other": {
+   "A": "<p>Reflected energy leaves the sample. Adding it to the incident energy would imply absorption greater than one whenever any light is reflected.</p>",
+   "C": "<p>Reflectance already measures a ratio of powers. Squaring it a second time gives no account of how much energy is left inside.</p>",
+   "D": "<p>A real metal with finite resistivity can heat when illuminated. Zero absorption in this geometry would require unit total reflectance.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The critical direction is reached when the transmitted ray is grazing, <span class=\"fl-inline\">\\theta_t=90^\\circ</span>. Snell's law then gives <span class=\"fl-inline\">n_1\\sin\\theta_c=n_2</span>. A critical angle below <span class=\"fl-inline\">90^\\circ</span> requires <span class=\"fl-inline\">n_2/n_1&lt;1</span>.</p>"
+  "why": "<p>The critical direction is reached when the transmitted ray is grazing, <span class=\"fl-inline\">\\theta_t=90^\\circ</span>. Snell's law then gives <span class=\"fl-inline\">n_1\\sin\\theta_c=n_2</span>. A critical angle below <span class=\"fl-inline\">90^\\circ</span> requires <span class=\"fl-inline\">n_2/n_1&lt;1</span>.</p>",
+  "other": {
+   "B": "<p>The incident index is larger, so this ratio exceeds one. A real incidence angle cannot have that sine.</p>",
+   "C": "<p>The tangential component is proportional to the sine of the angle from the normal. A cosine would correspond to the complementary angle from the surface.</p>",
+   "D": "<p>A critical angle approaching grazing incidence is the limit as the two positive indices approach equality. Finite contrast gives a smaller angle.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Let <span class=\"fl-inline\">k_0=\\omega/c</span>. The transmitted normal component obeys <span class=\"fl-inline\">k_{2z}^2=k_0^2(n_2^2-n_1^2\\sin^2\\theta_i)</span>. Above critical incidence the expression in parentheses is negative. The physical root in <span class=\"fl-inline\">z&gt;0</span> for <span class=\"fl-inline\">e^{ik_{2z}z}</span> is positive imaginary.</p>"
+  "why": "<p>Let <span class=\"fl-inline\">k_0=\\omega/c</span>. The transmitted normal component obeys <span class=\"fl-inline\">k_{2z}^2=k_0^2(n_2^2-n_1^2\\sin^2\\theta_i)</span>. Above critical incidence the expression in parentheses is negative. The physical root in <span class=\"fl-inline\">z&gt;0</span> for <span class=\"fl-inline\">e^{ik_{2z}z}</span> is positive imaginary.</p>",
+  "other": {
+   "A": "<p>Only the component parallel to a uniform interface is matched. The normal component changes to satisfy the second medium's dispersion relation.</p>",
+   "C": "<p>The normal component vanishes right at the critical angle. Farther above threshold the square of that component is strictly negative.</p>",
+   "D": "<p>A negative real component would still give a positive square and propagating phase in the reverse direction. The transmitted field must decay in depth.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The tangential electric and magnetic factors that enter the normal Poynting flux are in quadrature for a single decaying evanescent wave in a lossless medium. Their cycle average in that direction vanishes. A real tangential wave number still allows energy flow parallel to the surface.</p>"
+  "why": "<p>The tangential electric and magnetic factors that enter the normal Poynting flux are in quadrature for a single decaying evanescent wave in a lossless medium. Their cycle average in that direction vanishes. A real tangential wave number still allows energy flow parallel to the surface.</p>",
+  "other": {
+   "B": "<p>A traveling wave carries normal power because the relevant electric and magnetic components have a nonzero in-phase product. Here the product is in quadrature before averaging.</p>",
+   "C": "<p>The electric and magnetic fields are finite near the interface. Energy density can be positive even with zero mean normal transport.</p>",
+   "D": "<p>Both media are lossless and passive. The field exchanges energy locally during each cycle without providing net amplification.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The field penetration length is <span class=\"fl-inline\">1/\\kappa_e</span> with <span class=\"fl-inline\">\\kappa_e=(\\omega/c)\\sqrt{n_1^2\\sin^2\\theta_i-n_2^2}</span>. Approaching critical incidence from above makes the square root tend to zero. The ideal plane-wave decay length grows without bound.</p>"
+  "why": "<p>The field penetration length is <span class=\"fl-inline\">1/\\kappa_e</span> with <span class=\"fl-inline\">\\kappa_e=(\\omega/c)\\sqrt{n_1^2\\sin^2\\theta_i-n_2^2}</span>. Approaching critical incidence from above makes the square root tend to zero. The ideal plane-wave decay length grows without bound.</p>",
+  "other": {
+   "A": "<p>At threshold the decay coefficient vanishes. Its reciprocal grows indefinitely in the plane-wave model.</p>",
+   "B": "<p>The tangential wave number varies with incidence angle. Its excess above the second medium's propagating limit sets the decay rate.</p>",
+   "D": "<p>The physical branch decreases away from the surface, giving a positive decay length throughout the evanescent regime.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>A second high-index body within the evanescent tail changes the boundary conditions. Both decaying and returning gap fields are then present. Together they can transport real normal power through the gap into a propagating wave in the second body.</p>"
+  "why": "<p>A second high-index body within the evanescent tail changes the boundary conditions. Both decaying and returning gap fields are then present. Together they can transport real normal power through the gap into a propagating wave in the second body.</p>",
+  "other": {
+   "B": "<p>Maxwell boundary conditions at both surfaces predict the transfer. There is an additional interface within the range of the field.</p>",
+   "C": "<p>At an isolated interface with a lossless half-space the lone evanescent field carries no average normal power.</p>",
+   "D": "<p>The nearby medium opens a propagating transmission channel. The effect can occur with no absorption in either body or the gap.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Each film interface produces a reflected amplitude. The wave returning from the lower boundary accumulates a round-trip phase through the coating. Varying the layer index or thickness changes both the amplitude matching and the phase of the sum.</p>"
+  "why": "<p>Each film interface produces a reflected amplitude. The wave returning from the lower boundary accumulates a round-trip phase through the coating. Varying the layer index or thickness changes both the amplitude matching and the phase of the sum.</p>",
+  "other": {
+   "A": "<p>A stationary linear film preserves frequency at both faces. The reflected amplitudes can therefore interfere coherently.</p>",
+   "B": "<p>The round trip adds a phase set by the film's index and thickness. The vacuum light speed stays fixed.</p>",
+   "C": "<p>Continuity at both interfaces determines the returning amplitudes. Omitting either boundary misses the thickness dependence.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "B",
