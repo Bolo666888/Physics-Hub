@@ -604,7 +604,7 @@ Feynman.add('1-23', 'practice', {
    "id": "FRQ-01",
    "page": 15,
    "title": "Phasor addition",
-   "prompt": "<p>Two same-frequency displacements are <i>x<sub>1</sub>=(4.00 mm)cosω t</i> and <i>x<sub>2</sub>=(3.00 mm)cos(ω t-π/2)</i>.</p><p><b>(a) (3 points)</b> Write the two complex amplitudes using <i>e<sup>iω t</sup></i>.</p><p><b>(b) (3 points)</b> Add them in rectangular form and find the resultant amplitude.</p><p><b>(c) (3 points)</b> Find the lag <i>δ</i> in <i>x=Acos(ω t-δ)</i>.</p><p><b>(d) (3 points)</b> Check the result by a triangle bound and explain why taking the modulus is not the same as the time-dependent readout.</p>",
+   "prompt": "<p>Two displacements at the same frequency are <span class=\"fl-inline\">x_1=(4.00\\,\\mathrm{mm})\\cos\\omega t</span> and <span class=\"fl-inline\">x_2=(3.00\\,\\mathrm{mm})\\cos(\\omega t-\\pi/2)</span>.</p><p><b>(a) (3 points)</b> Write their complex amplitudes using <span class=\"fl-inline\">e^{i\\omega t}</span>.</p><p><b>(b) (3 points)</b> Add them in rectangular form and find the resultant amplitude.</p><p><b>(c) (3 points)</b> Find the lag <span class=\"fl-inline\">\\delta</span> in <span class=\"fl-inline\">x=A\\cos(\\omega t-\\delta)</span>.</p><p><b>(d) (3 points)</b> Check the result by a triangle bound and explain why taking the modulus is not the same as the time-dependent readout.</p>",
    "section": "1"
   },
   {
@@ -632,7 +632,7 @@ Feynman.add('1-23', 'practice', {
    "id": "FRQ-05",
    "page": 16,
    "title": "Displacement peak",
-   "prompt": "<p>Take <i>m=1.00 kg</i>, <i>k=100 N m<sup>−1</sup></i>, and <i>c=4.00 N s m<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Minimize the squared response denominator to derive the nonzero displacement-peak frequency.</p><p><b>(b) (3 points)</b> Calculate <i>ω<sub>0</sub></i>, <i>β</i>, and <i>ω<sub>peak</sub></i>.</p><p><b>(c) (3 points)</b> Calculate the percentage shift of the displacement peak below <i>ω<sub>0</sub></i>.</p><p><b>(d) (3 points)</b> Explain why absorbed power can still peak at <i>ω<sub>0</sub></i> and why \"the resonance frequency\" is incomplete language.</p>",
+   "prompt": "<p>A viscously damped oscillator obeys <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=F_0\\cos\\omega t</span>. Hold the nonzero drive amplitude <span class=\"fl-inline\">F_0</span> fixed as the frequency varies and consider the steady response. Use <span class=\"fl-inline\">m=1.00\\,\\mathrm{kg}</span>, <span class=\"fl-inline\">k=100\\,\\mathrm{N/m}</span> and <span class=\"fl-inline\">c=4.00\\,\\mathrm{N\\,s/m}</span>.</p><p><b>(a) (3 points)</b> Minimize the squared response denominator to derive the nonzero displacement-peak frequency.</p><p><b>(b) (3 points)</b> Calculate <span class=\"fl-inline\">\\omega_0</span>, <span class=\"fl-inline\">\\beta</span> and <span class=\"fl-inline\">\\omega_{\\rm peak}</span>.</p><p><b>(c) (3 points)</b> Calculate the percentage shift of the displacement peak below <span class=\"fl-inline\">\\omega_0</span>.</p><p><b>(d) (3 points)</b> Show where the absorbed power peaks and explain why the phrase “resonance frequency” needs a specified observable.</p>",
    "section": "2"
   },
   {
