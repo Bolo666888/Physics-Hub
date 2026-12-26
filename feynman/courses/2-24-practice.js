@@ -531,7 +531,7 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>A closed waveguide junction acquires a small resistive wall loss. Which extra term belongs in its time-averaged power balance?</p>",
+   "prompt": "<p>In sinusoidal steady state a waveguide junction with no radiation leakage develops a small resistive wall loss. Which extra term belongs in its time-averaged power balance?</p>",
    "choices": [
     "A permanent increase of stored energy every cycle.",
     "Dissipated power.",

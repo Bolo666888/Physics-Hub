@@ -412,47 +412,92 @@ Feynman.add('2-24', 'answers', {
  "MCQ-42": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Let the measured separation be <span class=\"fl-inline\">d</span>. Then <span class=\"fl-inline\">\\lambda_g=2d</span>, giving <span class=\"fl-inline\">|\\beta|=2\\pi/(2d)=\\pi/d</span>. A translation of the entire pattern changes the reflection phase while leaving the spacing unchanged.</p>"
+  "why": "<p>Let the measured separation be <span class=\"fl-inline\">d</span>. Then <span class=\"fl-inline\">\\lambda_g=2d</span>, giving <span class=\"fl-inline\">|\\beta|=2\\pi/(2d)=\\pi/d</span>. A translation of the entire pattern changes the reflection phase while leaving the spacing unchanged.</p>",
+  "other": {
+   "A": "<p>Reflection magnitude controls the contrast between the largest and smallest amplitudes. Their spatial period is independent of that contrast.</p>",
+   "C": "<p>A change in phase shifts both maxima by the same amount. Subtracting their positions removes that shift.</p>",
+   "D": "<p>Scaling both waves by a common factor changes the power without changing the spacing.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "A",
   "page": 28,
-  "why": "<p>A minimum occurs where the incident and reflected fields are in phase opposition. Its location fixes the relative propagation phase <span class=\"fl-inline\">2\\beta z</span>. With a calibrated origin and a declared positive direction you can subtract that contribution to recover the load phase.</p>"
+  "why": "<p>A minimum occurs where the incident and reflected fields are in phase opposition. Its location fixes the relative propagation phase <span class=\"fl-inline\">2\\beta z</span>. With a calibrated origin and a declared positive direction you can subtract that contribution to recover the load phase.</p>",
+  "other": {
+   "B": "<p>The ratio determines <span class=\"fl-inline\">|\\Gamma|</span>. A second measurement of the same ratio gives no information about the position of the pattern.</p>",
+   "C": "<p>Increasing the drive in a linear guide scales the pattern without locating any of its nodes relative to the load.</p>",
+   "D": "<p>The spacing gives half the guide wavelength, which is already known. Absolute position relative to the chosen plane is still missing.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Faraday’s law gives the loop emf as <span class=\"fl-inline\">-d\\Phi_B/dt</span>, where <span class=\"fl-inline\">\\Phi_B</span> is magnetic flux through the loop. Rotating the loop changes the projected area. Its largest signal occurs when the local field is parallel to the loop normal.</p>"
+  "why": "<p>Faraday’s law gives the loop emf as <span class=\"fl-inline\">-d\\Phi_B/dt</span>, where <span class=\"fl-inline\">\\Phi_B</span> is magnetic flux through the loop. Rotating the loop changes the projected area. Its largest signal occurs when the local field is parallel to the loop normal.</p>",
+  "other": {
+   "B": "<p>A common shift of electric potential changes no loop emf. The observable is the closed-path integral of the electric field.</p>",
+   "C": "<p>The electric circulation uses the field tangent to the loop wire. Faraday's law relates this to the changing <b>magnetic</b> flux through the loop.</p>",
+   "D": "<p>Rotating the loop can reduce its flux to zero even at unchanged guided power.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The incident power now feeds the reflected and transmitted waves as well as wall heating. In steady state <span class=\"fl-inline\">P_{\\rm in}=P_r+P_t+P_{\\rm loss}</span>. A positive deficit in measured outgoing power is consistent with dissipation once all channels are included.</p>"
+  "why": "<p>The incident power now feeds the reflected and transmitted waves as well as wall heating. In steady state <span class=\"fl-inline\">P_{\\rm in}=P_r+P_t+P_{\\rm loss}</span>. A positive deficit in measured outgoing power is consistent with dissipation once all channels are included.</p>",
+  "other": {
+   "A": "<p>In a periodic steady state the stored energy returns to its initial value each cycle. A steady power deficit must go somewhere else.</p>",
+   "C": "<p>Energy in joules cannot be added to terms in watts. A time derivative of stored energy would have the right units and zero cycle average here.</p>",
+   "D": "<p>Ordinary resistive walls absorb power and heat up. They add a positive outgoing loss term to the balance.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 30,
-  "why": "<p>Each below-cutoff contribution decreases as <span class=\"fl-inline\">e^{-\\alpha z}</span> away from the disturbance. After several decay lengths <span class=\"fl-inline\">1/\\alpha</span> the local correction is small. A mode close to cutoff can require a longer settling distance.</p>"
+  "why": "<p>Each below-cutoff contribution decreases as <span class=\"fl-inline\">e^{-\\alpha z}</span> away from the disturbance. After several decay lengths <span class=\"fl-inline\">1/\\alpha</span> the local correction is small. A mode close to cutoff can require a longer settling distance.</p>",
+  "other": {
+   "A": "<p>Growth at infinity is incompatible with a bounded response to a local excitation in the uniform outgoing guide.</p>",
+   "B": "<p>The frequency and guide cross section stay fixed. Increasing distance from the iris cannot move a mode above its cutoff.</p>",
+   "C": "<p>A decaying field makes a vanishing contribution to the power through a sufficiently distant cross section.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 30,
-  "why": "<p>When <span class=\"fl-inline\">\\beta_1-\\beta_2</span> is small, the two modes slip in phase slowly. Conversion from successive parts of the taper can accumulate. Keeping the field in one local mode may require a longer transition or symmetry that suppresses coupling.</p>"
+  "why": "<p>When <span class=\"fl-inline\">\\beta_1-\\beta_2</span> is small, the two modes slip in phase slowly. Conversion from successive parts of the taper can accumulate. Keeping the field in one local mode may require a longer transition or symmetry that suppresses coupling.</p>",
+  "other": {
+   "A": "<p>Similar propagation constants mean that phase mismatch does little to cancel successive contributions to conversion.</p>",
+   "B": "<p>A small difference <span class=\"fl-inline\">|\\beta_1-\\beta_2|</span> means a large beat length. A taper that was gradual on the old scale may become too short.</p>",
+   "C": "<p>Matching the input can suppress return power while still sending forward power into a different mode.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 31,
-  "why": "<p>For TE modes the longitudinal magnetic field has cosine factors. One can be constant while the other varies. For example <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> is allowed. A pair of zero indices cannot produce the required oscillating field in a hollow rectangular guide.</p>"
+  "why": "<p>For TE modes the longitudinal magnetic field has cosine factors. One can be constant while the other varies. For example <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> is allowed. A pair of zero indices cannot produce the required oscillating field in a hollow rectangular guide.</p>",
+  "other": {
+   "A": "<p>Both positive indices are required for TM patterns. A TE pattern can have one constant cosine factor.</p>",
+   "B": "<p>The pair <span class=\"fl-inline\">(0,0)</span> leaves no transverse variation and cannot provide a nontrivial oscillating TE field in a hollow rectangular guide.</p>",
+   "D": "<p>The <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> mode is allowed even in a rectangle much wider than it is high.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 32,
-  "why": "<p>The next mode now has real axial wave number and can transport energy along the guide. Whether it is excited depends on the source and symmetry. If both modes are excited, their different phases can change the transverse pattern with distance.</p>"
+  "why": "<p>The next mode now has real axial wave number and can transport energy along the guide. Whether it is excited depends on the source and symmetry. If both modes are excited, their different phases can change the transverse pattern with distance.</p>",
+  "other": {
+   "B": "<p>The first mode is still above its own cutoff. A new open channel does not eliminate it.</p>",
+   "C": "<p>The source overlap with each mode sets the excitation amplitudes. Symmetry can even suppress the new mode completely.</p>",
+   "D": "<p>Above the second cutoff the corresponding axial wave number is real. Failing to excite a propagating mode is different from exciting a decaying one.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 32,
-  "why": "<p>As <span class=\"fl-inline\">\\theta\\to90^\\circ</span>, the axial wave number <span class=\"fl-inline\">k\\cos\\theta</span> becomes tiny. The phase speed <span class=\"fl-inline\">c/\\cos\\theta</span> grows while the axial energy speed <span class=\"fl-inline\">c\\cos\\theta</span> falls toward zero. Their product stays <span class=\"fl-inline\">c^2</span>.</p>"
+  "why": "<p>As <span class=\"fl-inline\">\\theta\\to90^\\circ</span>, the axial wave number <span class=\"fl-inline\">k\\cos\\theta</span> becomes tiny. The phase speed <span class=\"fl-inline\">c/\\cos\\theta</span> grows while the axial energy speed <span class=\"fl-inline\">c\\cos\\theta</span> falls toward zero. Their product stays <span class=\"fl-inline\">c^2</span>.</p>",
+  "other": {
+   "A": "<p>Only the phase speed contains the reciprocal of the small axial projection factor. Energy advances more slowly along the guide.</p>",
+   "C": "<p>The axial component of energy velocity is <span class=\"fl-inline\">c\\cos\\theta</span>. The phase speed contains the reciprocal cosine.</p>",
+   "D": "<p>Both speeds approach <span class=\"fl-inline\">c</span> for nearly axial constituent waves far above cutoff. Near cutoff the angle is nearly a right angle.</p>"
+  }
  },
  "FRQ-01": {
   "page": 33,
