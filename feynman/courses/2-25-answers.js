@@ -334,9 +334,9 @@ Feynman.add('2-25', 'answers', {
   "page": 21,
   "why": "<p>In the rest frame there is no source current. With no free radiation, the standard static Coulomb solution is <span class=\"fl-inline\">\\phi'=q/(4\\pi\\epsilon_0r')</span> and <span class=\"fl-inline\">\\mathbf A'=\\mathbf0</span>. A boost to the lab mixes part of the time component into the spatial components.</p>",
   "other": {
-   "A": "<p>The Coulomb scalar potential diverges at the location of an ideal point source. Away from the source the zero vector potential is regular.</p>",
-   "C": "<p>That has incorrect dimensions and is not the static vector potential.</p>",
-   "D": "<p>This imports a nonzero lab velocity into the charge frame. The moving-source relation uses the velocity and potentials measured in the same frame.</p>"
+   "A": "<p>That would treat the source as moving at <span class=\"fl-inline\">-\\mathbf v</span> in its own frame. It is the lab origin that moves with this velocity in <span class=\"fl-inline\">S'</span>.</p>",
+   "C": "<p>Removing one boost factor from a lab component ignores the mixing with the scalar potential. The full inverse transformation cancels the spatial component.</p>",
+   "D": "<p>The relation uses the velocity of the source measured in the same frame as the potentials. That velocity is zero in <span class=\"fl-inline\">S'</span>.</p>"
   }
  },
  "MCQ-35": {
@@ -344,19 +344,19 @@ Feynman.add('2-25', 'answers', {
   "page": 22,
   "why": "<p>The static charge has <span class=\"fl-inline\">A'^\\mu=(\\phi'/c,\\mathbf0)</span>. The inverse boost gives <span class=\"fl-inline\">\\phi=\\gamma\\phi'</span> and <span class=\"fl-inline\">A_\\parallel=\\gamma\\beta\\phi'/c</span>. Eliminating <span class=\"fl-inline\">\\phi'</span> yields the vector relation in the lab.</p><span class=\"fl-display\">\\mathbf A=\\frac{\\mathbf v}{c^2}\\phi</span>",
   "other": {
-   "B": "<p>The direction and dimensions are wrong.</p>",
-   "C": "<p>A boost mixes scalar and vector components.</p>",
-   "D": "<p>The factor is inverted dimensionally.</p>"
+   "B": "<p>Both <span class=\"fl-inline\">\\phi</span> and the parallel vector component contain the same factor <span class=\"fl-inline\">\\gamma</span>. Retaining one more after taking the ratio counts the boost twice.</p>",
+   "C": "<p>The boost mixes the nonzero time entry <span class=\"fl-inline\">\\phi'/c</span> into the longitudinal component. For nonzero speed, keeping the spatial part zero would also miss the lab magnetic field.</p>",
+   "D": "<p>The source moves at <span class=\"fl-inline\">+\\mathbf v</span> in the lab. For positive charge and the usual zero at infinity, the boosted vector potential points in that same direction.</p>"
   }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 22,
-  "why": "<p>To evaluate the rest potential at the lab event, transform the event to the charge frame. Since <span class=\"fl-inline\">x'=\\gamma(x-vt)</span>, <span class=\"fl-inline\">y'=y</span> and <span class=\"fl-inline\">z'=z</span>, squaring and adding the spatial coordinates gives</p><span class=\"fl-display\">r'^2=\\gamma^2(x-vt)^2+y^2+z^2 .</span>",
+  "why": "<p>Transform the event before evaluating the rest-frame potential. The longitudinal coordinate is <span class=\"fl-inline\">x'=\\gamma(x-vt)</span>, while <span class=\"fl-inline\">y'=y</span> and <span class=\"fl-inline\">z'=z</span>.</p><span class=\"fl-display\">r'^2=\\gamma^2(x-vt)^2+y^2+z^2 .</span><p>Here <span class=\"fl-inline\">vt=0.6ct=3\\,\\mathrm m</span> and <span class=\"fl-inline\">\\gamma=1.25</span>. Hence <span class=\"fl-inline\">x'=1.25(7-3)\\,\\mathrm m=5\\,\\mathrm m</span> and <span class=\"fl-inline\">r'^2=(5^2+3^2)\\,\\mathrm{m^2}=34\\,\\mathrm{m^2}</span>.</p>",
   "other": {
-   "A": "<p>Expanding the transformed square produces a term proportional to <span class=\"fl-inline\">-2vtx</span>. This expression leaves it out.</p>",
-   "C": "<p>The gamma factor is placed on transverse coordinates.</p>",
-   "D": "<p>The charge position and directional distinction are missing.</p>"
+   "A": "<p>This uses the simultaneous lab displacement <span class=\"fl-inline\">(4,3,0)\\,\\mathrm m</span> directly. The rest-frame longitudinal coordinate includes a factor of <span class=\"fl-inline\">\\gamma</span>.</p>",
+   "C": "<p>This multiplies the transverse coordinate by <span class=\"fl-inline\">1.25</span> while leaving the longitudinal separation unchanged. For an <span class=\"fl-inline\">x</span> boost, <span class=\"fl-inline\">y</span> is unchanged.</p>",
+   "D": "<p>Scaling the complete lab distance by <span class=\"fl-inline\">1.25</span> would stretch both components. Only the longitudinal coordinate mixes with time.</p>"
   }
  },
  "MCQ-37": {
@@ -364,9 +364,9 @@ Feynman.add('2-25', 'answers', {
   "page": 23,
   "why": "<p>Faraday's law requires <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>. The scalar gradient has zero curl, so <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> calls for the additional term <span class=\"fl-inline\">-\\partial_t\\mathbf A</span> in the electric field. For uniform motion it corrects the longitudinal component.</p>",
   "other": {
-   "B": "<p>A dimensionless velocity cannot be added to electric field.</p>",
-   "C": "<p>Source derivative is not directly added to the field definition.</p>",
-   "D": "<p>That produces magnetic field, not the missing electric term.</p>"
+   "B": "<p>In a changing field the curl of this term would be <span class=\"fl-inline\">+\\partial_t\\mathbf B</span>. Faraday's law requires the opposite circulation.</p>",
+   "C": "<p>The time derivative of the boosted Coulomb vector potential is along <span class=\"fl-inline\">\\mathbf v</span>. A cross product with <span class=\"fl-inline\">\\mathbf v</span> cannot supply that longitudinal correction.</p>",
+   "D": "<p>The charge can move uniformly while the field varies at a fixed observation point. Differentiating <span class=\"fl-inline\">A_x\\propto\\phi(x-vt,y,z)</span> there generally gives a nonzero result.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('2-25', 'answers', {
   "page": 23,
   "why": "<p>For uniform velocity the present position is exactly <span class=\"fl-inline\">\\mathbf x_q(t_r)+\\mathbf v(t-t_r)</span>, where <span class=\"fl-inline\">t_r</span> is the retarded time. Replacing the two earlier quantities by this combination is an algebraic change of variables. A later acceleration cannot be inferred from that earlier tangent.</p>",
   "other": {
-   "A": "<p>Retardation is physical and gauge-consistent.</p>",
-   "C": "<p>The light-travel delay is already encoded in the solution. The present-position formula does not send a new disturbance ahead of the light cone.</p>",
-   "D": "<p>The charge has a well-defined history.</p>"
+   "A": "<p>Constant velocity still gives a displacement <span class=\"fl-inline\">\\mathbf v(t-t_r)</span> between emission and observation. Only a stationary source keeps the same position throughout.</p>",
+   "C": "<p>A gauge change leaves the field tensor unchanged. A change in the source trajectory after emission still has to reach the observation point at finite speed.</p>",
+   "D": "<p>The direction and the intervening history matter. Motion along a curved path can have constant speed while the tangent from the retarded point misses the actual present position.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('2-25', 'answers', {
   "page": 24,
   "why": "<p>As <span class=\"fl-inline\">v\\to0</span> at fixed observation distance, <span class=\"fl-inline\">\\gamma\\to1</span>, <span class=\"fl-inline\">\\phi\\to q/(4\\pi\\epsilon_0r)</span> and <span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2\\to\\mathbf0</span>. This recovers the static field in the original Coulomb gauge choice.</p>",
   "other": {
-   "B": "<p>There is no low-speed divergence.</p>",
-   "C": "<p>The boost-induced spatial potential is proportional to <span class=\"fl-inline\">v\\phi/c^2</span>. The scalar potential remains finite here, so the product tends to zero.</p>",
-   "D": "<p>The static Coulomb field remains.</p>"
+   "B": "<p>The spatial current vanishes in the rest limit. The charge density remains and continues to source the scalar potential.</p>",
+   "C": "<p>The finite rest potential is multiplied by the vanishing velocity in <span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2</span>. The old direction of travel cannot leave a finite vector component.</p>",
+   "D": "<p>With <span class=\"fl-inline\">\\gamma\\to1</span> the time component returns to its Coulomb value. The scalar potential vanishes at infinity in this convention, independently of taking the speed to zero.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('2-25', 'answers', {
   "page": 24,
   "why": "<p>Add a smooth gradient to <span class=\"fl-inline\">\\mathbf A</span> and subtract the corresponding time derivative from <span class=\"fl-inline\">\\phi</span>. The curl of the gradient is zero and the two changes in <span class=\"fl-inline\">\\mathbf E</span> cancel. Therefore a test charge at the same event and velocity feels the same force.</p>",
   "other": {
-   "A": "<p>Geometry is independent of electromagnetic gauge.</p>",
-   "B": "<p>Gauge-invariant fields preserve the force.</p>",
-   "D": "<p>Gauge choice does not move the source.</p>"
+   "A": "<p>The added vector potential is a gradient. Its curl vanishes, so every magnetic component stays fixed.</p>",
+   "B": "<p>For a specified test-particle velocity the Lorentz force depends only on the two physical fields, which are preserved by the paired potential changes.</p>",
+   "D": "<p>The changes in <span class=\"fl-inline\">-\\nabla\\phi</span> and <span class=\"fl-inline\">-\\partial_t\\mathbf A</span> cancel. With <span class=\"fl-inline\">\\mathbf E</span> unchanged, the power <span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf u</span> stays the same.</p>"
   }
  },
  "MCQ-41": {

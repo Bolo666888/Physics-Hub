@@ -399,11 +399,11 @@ Feynman.add('2-25', 'practice', {
   {
    "id": "MCQ-34",
    "page": 12,
-   "prompt": "<p>A charge is stationary in <span class=\"fl-inline\">S'</span> and moves at nonzero velocity <span class=\"fl-inline\">\\mathbf v</span> in the lab. What is its rest-frame vector potential in the usual static Coulomb solution away from the charge?</p>",
+   "prompt": "<p>A charge is stationary in <span class=\"fl-inline\">S'</span> and moves at nonzero velocity <span class=\"fl-inline\">\\mathbf v</span> in the lab. In the usual static Coulomb solution with no free radiation, which vector potential does <span class=\"fl-inline\">S'</span> assign away from the charge?</p>",
    "choices": [
-    "It is infinite everywhere.",
+    "<span class=\"fl-inline\">\\mathbf A'=-\\mathbf v\\phi'/c^2</span>",
     "<span class=\"fl-inline\">\\mathbf A'=\\mathbf0</span>",
-    "<span class=\"fl-inline\">\\mathbf A'=\\nabla'\\phi'</span>",
+    "<span class=\"fl-inline\">\\mathbf A'=\\mathbf v\\phi'/(\\gamma c^2)</span>",
     "<span class=\"fl-inline\">\\mathbf A'=\\mathbf v\\phi'/c^2</span> using the lab velocity."
    ],
    "section": "5"
@@ -414,21 +414,21 @@ Feynman.add('2-25', 'practice', {
    "prompt": "<p>A point charge moves uniformly with velocity <span class=\"fl-inline\">\\mathbf v</span>. Which lab relation follows by boosting its static Coulomb potentials without a further gauge change?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2</span>",
-    "<span class=\"fl-inline\">\\mathbf A=\\mathbf v\\times\\nabla\\phi</span>",
+    "<span class=\"fl-inline\">\\mathbf A=\\gamma\\mathbf v\\phi/c^2</span>",
     "<span class=\"fl-inline\">\\mathbf A=\\mathbf0</span> in every frame",
-    "<span class=\"fl-inline\">\\mathbf A=c^2\\mathbf v\\phi</span>"
+    "<span class=\"fl-inline\">\\mathbf A=-\\mathbf v\\phi/c^2</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>A charge passes the lab origin at <span class=\"fl-inline\">t=0</span> and moves at speed <span class=\"fl-inline\">v</span> along <span class=\"fl-inline\">+x</span>. What is the squared distance <span class=\"fl-inline\">r'^2</span> from the charge in its rest frame at the event <span class=\"fl-inline\">(ct,x,y,z)</span>?</p>",
+   "prompt": "<p>A charge moving along <span class=\"fl-inline\">+x</span> at <span class=\"fl-inline\">0.6c</span> passes the lab origin at <span class=\"fl-inline\">t=0</span>. At a field event, <span class=\"fl-inline\">ct=5\\,\\mathrm m</span>, <span class=\"fl-inline\">x=7\\,\\mathrm m</span>, <span class=\"fl-inline\">y=3\\,\\mathrm m</span> and <span class=\"fl-inline\">z=0</span>. What is the squared distance from the charge in its rest frame at that event?</p>",
    "choices": [
-    "<span class=\"fl-inline\">x^2+y^2+z^2-v^2t^2</span>",
-    "<span class=\"fl-inline\">\\gamma^2(x-vt)^2+y^2+z^2</span>",
-    "<span class=\"fl-inline\">(x-vt)^2+\\gamma^2(y^2+z^2)</span>",
-    "<span class=\"fl-inline\">\\gamma^2(x^2+y^2+z^2)</span>"
+    "<span class=\"fl-inline\">25\\,\\mathrm{m^2}</span>",
+    "<span class=\"fl-inline\">34\\,\\mathrm{m^2}</span>",
+    "<span class=\"fl-inline\">30.0625\\,\\mathrm{m^2}</span>",
+    "<span class=\"fl-inline\">39.0625\\,\\mathrm{m^2}</span>"
    ],
    "section": "5"
   },
@@ -438,9 +438,9 @@ Feynman.add('2-25', 'practice', {
    "prompt": "<p>Which term accompanies <span class=\"fl-inline\">-\\nabla\\phi</span> in the electric field of a moving charge?</p>",
    "choices": [
     "<span class=\"fl-inline\">-\\partial_t\\mathbf A</span>",
-    "<span class=\"fl-inline\">\\mathbf v/c</span>",
-    "<span class=\"fl-inline\">\\partial_t\\rho</span>",
-    "<span class=\"fl-inline\">+\\nabla\\times\\mathbf A</span>"
+    "<span class=\"fl-inline\">+\\partial_t\\mathbf A</span>",
+    "<span class=\"fl-inline\">-\\mathbf v\\times\\mathbf B</span> for source velocity <span class=\"fl-inline\">\\mathbf v</span>",
+    "No additional term for constant source velocity."
    ],
    "section": "5"
   },
@@ -449,10 +449,10 @@ Feynman.add('2-25', 'practice', {
    "page": 13,
    "prompt": "<p>Why can the uniform-motion field be written relative to the present charge position?</p>",
    "choices": [
-    "Because retarded potentials are a gauge error.",
+    "The present and retarded positions are the same for motion without acceleration.",
     "The fixed straight trajectory lets retarded variables be eliminated exactly.",
-    "Because relativity permits infinite signal speed.",
-    "Because the charge has no past position."
+    "A gauge choice changes the physical propagation speed to infinity.",
+    "Retardation can always be ignored once the instantaneous speed is known."
    ],
    "section": "5"
   },
@@ -462,7 +462,7 @@ Feynman.add('2-25', 'practice', {
    "prompt": "<p>As <span class=\"fl-inline\">v\\to0</span> away from the source, what happens to the lab potentials obtained by boosting the static Coulomb solution?</p>",
    "choices": [
     "They reduce to Coulomb scalar potential with vanishing vector potential.",
-    "Both potentials diverge.",
+    "Both tend to zero because the source current vanishes.",
     "The vector potential approaches a finite nonzero value along the former direction of motion.",
     "The scalar potential vanishes."
    ],
@@ -471,12 +471,12 @@ Feynman.add('2-25', 'practice', {
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>What changes under a gauge transformation of the moving-charge potentials?</p>",
+   "prompt": "<p>Under a smooth gauge transformation of the moving-charge potentials, which quantities can change at the same observation event?</p>",
    "choices": [
-    "The spacetime interval.",
+    "The magnetic field components, even for the same observer.",
     "The measured Lorentz force.",
-    "Their displayed values, while the derived fields remain fixed.",
-    "The charge trajectory."
+    "The displayed scalar and vector potentials.",
+    "The measured power delivered to a test charge with fixed velocity."
    ],
    "section": "5"
   },
