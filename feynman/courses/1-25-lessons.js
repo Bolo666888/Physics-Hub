@@ -129,7 +129,7 @@ Feynman.add('1-25', 'lessons', [
     "heading": "Inertia, restoring force, and oscillation"
    },
    {
-    "body": "<p>Like-signed peaks of a lightly damped oscillator are <i>20.0 mm</i> and <i>14.0 mm</i>, separated by one damped period of <i>0.500 s</i>. Then</p><span class=\"fl-display\">\\delta =\\ln(20.0/14.0)=0.3567</span><span class=\"fl-display\">\\beta =\\frac{\\delta }{T_d}=0.713\\ \\mathrm s^{-1},\\quad \\omega _d=\\frac{2\\pi}{0.500}=12.57\\ \\mathrm{rad\\,s^{-1}}</span><p>The undamped natural frequency is</p><span class=\"fl-display\">\\omega_0 =\\sqrt{\\omega _d^2+\\beta ^2}=12.59\\ \\mathrm{rad\\,s^{-1}}</span><p>The weak-damping quality factor is approximately</p><span class=\"fl-display\">Q=\\frac{\\omega_0 }{2\\beta }\\approx 8.83</span><p>Checking, <span class=\"fl-inline\">e^{-\\beta T_d}</span><i>=e<sup>−0.3567</sup>=0.700</i>, matching <i>14/20</i>. The small difference between <i>ω<sub>d</sub></i> and <i>ω<sub>0</sub></i> is consistent with moderate-to-light damping.</p>",
+    "body": "<p>Like-signed peaks of a freely decaying oscillator are <span class=\"fl-inline\">20.0</span> and <span class=\"fl-inline\">14.0\\ \\mathrm{mm}</span>, separated by <span class=\"fl-inline\">T_d=0.500\\ \\mathrm s</span>. At successive positive maxima the phase repeats, so the only change is the exponential factor <span class=\"fl-inline\">e^{-\\beta T_d}</span>. Taking the logarithm of the earlier amplitude divided by the later one gives</p><span class=\"fl-display\">\\delta =\\ln(20.0/14.0)=0.3567</span><p>This determines the decay rate, while one full turn of phase fixes the damped frequency.</p><span class=\"fl-display\">\\beta =\\frac{\\delta }{T_d}=0.713\\ \\mathrm s^{-1},\\quad \\omega _d=\\frac{2\\pi}{0.500}=12.57\\ \\mathrm{rad\\,s^{-1}}</span><p>Use <span class=\"fl-inline\">\\omega_d^2=\\omega_0^2-\\beta^2</span> to recover the undamped frequency.</p><span class=\"fl-display\">\\omega_0 =\\sqrt{\\omega _d^2+\\beta ^2}=12.59\\ \\mathrm{rad\\,s^{-1}}</span><p>Keep the unrounded logarithm and period in the quality factor.</p><span class=\"fl-display\">Q=\\frac{\\omega_0 }{2\\beta }\\approx 8.82</span><p>As a check, <span class=\"fl-inline\">e^{-\\beta T_d}=0.700</span> reproduces <span class=\"fl-inline\">14/20</span>. The small frequency shift is consistent with a decay rate much smaller than <span class=\"fl-inline\">\\omega_0</span>.</p>",
     "heading": "Worked Example 8 - Infer damping from successive peaks",
     "kind": "example"
    },
@@ -138,7 +138,7 @@ Feynman.add('1-25', 'lessons', [
     "heading": "Resonance as coherent energy transfer"
    },
    {
-    "body": "<p>A system has <i>m=0.500 kg</i>, <i>k=200 N m<sup>−1</sup></i>, and <i>b=4.00 N s m<sup>−1</sup></i>. Then</p><span class=\"fl-display\">\\omega_0 =\\sqrt{200/0.500}=20.0\\ \\mathrm{rad\\,s^{-1}}</span><span class=\"fl-display\">\\beta =\\frac{4.00}{2(0.500)}=4.00\\ \\mathrm s^{-1}</span><span class=\"fl-display\">\\omega _d=\\sqrt{20.0^2-4.00^2}=19.60\\ \\mathrm{rad\\,s^{-1}}</span><p>The critical coefficient is</p><span class=\"fl-display\">b_c=2\\sqrt{(0.500)(200)}=20.0\\ \\mathrm{N\\,s\\,m^{-1}}</span><p>so the system is underdamped. The weak-damping estimate gives</p><span class=\"fl-display\">Q=\\frac{m\\omega_0 }b=2.50,\\quad \\Delta\\omega \\approx \\frac{\\omega_0 }Q=8.00\\ \\mathrm{rad\\,s^{-1}}</span><p>Because <i>Q=2.5</i> is not extremely large, the bandwidth approximation is only a guide. The exact response curve should be used for precision. The dimensions of <i>b<sub>c</sub></i> are <i>kg s<sup>−1</sup>=N s m<sup>−1</sup></i>, as required.</p>",
+    "body": "<p>An oscillator has <span class=\"fl-inline\">m=0.500\\ \\mathrm{kg}</span>, <span class=\"fl-inline\">k=200\\ \\mathrm{N/m}</span> and viscous coefficient <span class=\"fl-inline\">b=4.00\\ \\mathrm{N\\,s/m}</span>. Divide <span class=\"fl-inline\">m\\ddot x+b\\dot x+kx=0</span> by the mass and identify its natural frequency and decay rate.</p><span class=\"fl-display\">\\omega_0 =\\sqrt{200/0.500}=20.0\\ \\mathrm{rad\\,s^{-1}}</span><span class=\"fl-display\">\\beta =\\frac{4.00}{2(0.500)}=4.00\\ \\mathrm s^{-1}</span><p>The characteristic roots are <span class=\"fl-inline\">-\\beta\\pm i\\omega_d</span>, with</p><span class=\"fl-display\">\\omega _d=\\sqrt{20.0^2-4.00^2}=19.60\\ \\mathrm{rad\\,s^{-1}}</span><p>At critical damping these roots coincide, so <span class=\"fl-inline\">\\beta=\\omega_0</span> and</p><span class=\"fl-display\">b_c=2\\sqrt{(0.500)(200)}=20.0\\ \\mathrm{N\\,s\\,m^{-1}}</span><p>The actual coefficient is only a fifth of this value. The oscillator is underdamped. The usual narrow-peak estimate gives</p><span class=\"fl-display\">Q=\\frac{m\\omega_0 }b=2.50,\\quad \\Delta\\omega \\approx \\frac{\\omega_0 }Q=8.00\\ \\mathrm{rad\\,s^{-1}}</span><p>For the <b>absorbed power</b> at fixed force amplitude we can verify this width exactly even at <span class=\"fl-inline\">Q=2.50</span>. The half-power condition <span class=\"fl-inline\">|m\\omega-k/\\omega|=b</span> gives</p><span class=\"fl-display\">\\omega_\\pm=\\sqrt{20^2+4^2}\\pm4\\ \\mathrm{rad/s},</span><p>with numerical values <span class=\"fl-inline\">16.40</span> and <span class=\"fl-inline\">24.40\\ \\mathrm{rad/s}</span>. The width remains <span class=\"fl-inline\">8.00\\ \\mathrm{rad/s}</span>, but the endpoints are asymmetric about <span class=\"fl-inline\">20.0\\ \\mathrm{rad/s}</span>. A displacement measurement has a different response curve.</p>",
     "heading": "Worked Example 9 - Damping regime and resonance scale",
     "kind": "example"
    },
@@ -147,6 +147,12 @@ Feynman.add('1-25', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Lower damping allows a much larger response only in a small frequency neighborhood of resonance. The same damping parameter that limits the peak sets the frequency interval over which the response is large. Normalizing every peak to the same height can hide the absolute suppression and emphasize width alone.</p>"
+   },
+   {
+    "heading": "Self-check · Energy missing between peaks",
+    "kind": "check",
+    "body": "<p>At successive positive turning points in Worked Example 8, the displacements are <span class=\"fl-inline\">20.0</span> and <span class=\"fl-inline\">14.0\\ \\mathrm{mm}</span>. How much of the initial mechanical energy has been lost after two full periods if the decay rate stays fixed?</p>",
+    "answer": "<p>At each turning point the kinetic energy vanishes, so the energy is <span class=\"fl-inline\">kx^2/2</span>. Each period multiplies the amplitude by <span class=\"fl-inline\">0.700</span> and the energy by <span class=\"fl-inline\">0.490</span>. After two periods the fraction lost is <span class=\"fl-inline\">1-0.700^4=0.7599</span>, about <span class=\"fl-inline\">76\\%</span>. This turning-point comparison requires no cycle averaging.</p>"
    }
   ]
  },
@@ -194,6 +200,17 @@ Feynman.add('1-25', 'lessons', [
     "heading": "Concept Check 5",
     "kind": "check",
     "answer": "<p><b>Answer:</b> It reproduces that parameter change only within the chosen equation mapping and scaling. Initial conditions, forcing scale, other mapped elements, and nonideal circuit effects must also be handled consistently. The physical objects are analogous, not identical.</p>"
+   },
+   {
+    "heading": "Worked Example · Changing components without changing the time scale",
+    "kind": "example",
+    "body": "<p>The electrical analogue in Worked Example 11 has <span class=\"fl-inline\">L=2.00\\ \\mathrm H</span>, <span class=\"fl-inline\">R=6.00\\ \\Omega</span> and <span class=\"fl-inline\">C=0.0200\\ \\mathrm F</span>. Reduce the capacitance by a factor of ten while preserving the free charge motion for the same initial charge and current.</p><p><b>Solution.</b> Divide the loop equation by <span class=\"fl-inline\">L</span>.</p><span class=\"fl-display\">\\ddot q+\\frac{R}{L}\\dot q+\\frac{q}{LC}=0.</span><p>Keeping <span class=\"fl-inline\">LC</span> fixed requires <span class=\"fl-inline\">L'=20.0\\ \\mathrm H</span> when <span class=\"fl-inline\">C'=0.00200\\ \\mathrm F</span>. Keeping <span class=\"fl-inline\">R/L</span> fixed then requires <span class=\"fl-inline\">R'=60.0\\ \\Omega</span>. Both equations still have coefficients <span class=\"fl-inline\">3.00\\ \\mathrm{s^{-1}}</span> and <span class=\"fl-inline\">25.0\\ \\mathrm{s^{-2}}</span>. The two circuits have the same natural frequency, decay rate and free charge history, despite different voltage scales.</p>"
+   },
+   {
+    "heading": "Self-check · Driving the rescaled circuit",
+    "kind": "check",
+    "body": "<p>The original circuit is now driven by a voltage <span class=\"fl-inline\">V(t)</span>. Which voltage makes the rescaled circuit reproduce the same charge history from matching initial data? What happens with the original drive if both start uncharged and at rest?</p>",
+    "answer": "<p>The normalized drive is <span class=\"fl-inline\">V(t)/L</span>. The tenfold inductance requires <span class=\"fl-inline\">V'(t)=10V(t)</span> to keep that term unchanged. With the original voltage the normalized forcing is one tenth as large. From zero initial data linearity gives one tenth the charge and current at each time.</p>"
    }
   ]
  },
@@ -229,7 +246,7 @@ Feynman.add('1-25', 'lessons', [
     "heading": "Kirchhoff's laws"
    },
    {
-    "body": "<p>A phasor source drives a node through <i>Z<sub>s</sub>=20.0 Ω</i>. From the node to ground are <i>Z<sub>1</sub>=40.0 Ω</i> and <i>Z<sub>2</sub>=-i40.0 Ω</i> in parallel. Let <i>V̂<sub>s</sub>=12.0 at phase 0° V</i> and node voltage be <i>V̂</i>. Kirchhoff's current law gives</p><span class=\"fl-display\">\\frac{\\hat V_s-\\hat V}{20}=\\frac{\\hat V}{40}+\\frac{\\hat V}{-i40}</span><p>Since <i>1/(-i40)=i/40</i>, multiply by <i>40</i>:</p><span class=\"fl-display\">2(\\hat V_s-\\hat V)=\\hat V+i\\hat V</span><p>so</p><span class=\"fl-display\">\\hat V=\\frac{2\\hat V_s}{3+i}=\\frac{24(3-i)}{10}=(7.20-i2.40)\\ \\mathrm V</span><p>Thus <i>|V̂|=7.59 V</i> at <i>-18.4°</i>. Substitution into all three branch currents verifies that the source current equals their phasor sum. The node voltage magnitude is below the source magnitude, consistent with a passive voltage divider.</p>",
+    "body": "<p>A source with peak phasor <span class=\"fl-inline\">\\hat V_s=12.0\\ \\mathrm V</span> at zero phase feeds a node through <span class=\"fl-inline\">20.0\\ \\Omega</span>. The branches to ground have impedances <span class=\"fl-inline\">40.0\\ \\Omega</span> and <span class=\"fl-inline\">-i40.0\\ \\Omega</span>. Let <span class=\"fl-inline\">\\hat V</span> be the node voltage. Current entering through the source resistor equals the sum of outgoing branch currents.</p><span class=\"fl-display\">\\frac{\\hat V_s-\\hat V}{20}=\\frac{\\hat V}{40}+\\frac{\\hat V}{-i40}</span><p>Since <span class=\"fl-inline\">1/(-i40)=i/40</span>, multiplication by <span class=\"fl-inline\">40</span> gives</p><span class=\"fl-display\">2(\\hat V_s-\\hat V)=\\hat V+i\\hat V</span><p>Collect the node terms and multiply by the complex conjugate of the denominator.</p><span class=\"fl-display\">\\hat V=\\frac{2\\hat V_s}{3+i}=\\frac{24(3-i)}{10}=(7.20-i2.40)\\ \\mathrm V</span><p>The magnitude is <span class=\"fl-inline\">7.59\\ \\mathrm V</span> and the phase is <span class=\"fl-inline\">-18.4^\\circ</span>. Compute the two outgoing peak currents explicitly.</p><span class=\"fl-display\">\\hat I_R=(0.180-i0.060)\\ \\mathrm A,</span><span class=\"fl-display\">\\hat I_C=(0.060+i0.180)\\ \\mathrm A.</span><p>Their sum <span class=\"fl-inline\">(0.240+i0.120)\\ \\mathrm A</span> agrees with <span class=\"fl-inline\">(\\hat V_s-\\hat V)/20</span> in amperes. The imaginary part of the capacitive current is positive with this phase convention.</p>",
     "heading": "Worked Example 14 - Kirchhoff node with complex branches",
     "kind": "example"
    },
@@ -244,6 +261,12 @@ Feynman.add('1-25', 'lessons', [
     "heading": "Concept Check 7",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. Their phasors are equal in magnitude and opposite in direction, so their sum is zero. Each can be large, especially in a high-<i>Q</i> circuit.</p>"
+   },
+   {
+    "heading": "Self-check · Where the source power goes",
+    "kind": "check",
+    "body": "<p>Use the peak phasors of Worked Example 14 to compare the source's average delivered power with dissipation in the two resistors.</p>",
+    "answer": "<p>The voltage reference is real. Only the in-phase source current contributes, giving <span class=\"fl-inline\">P_s=(12.0)(0.240)/2=1.44\\ \\mathrm W</span>. Each resistor dissipates half its resistance times the squared magnitude of its peak current.</p><span class=\"fl-display\">P_{20}=10(0.240^2+0.120^2)=0.720\\ \\mathrm W,</span><span class=\"fl-display\">P_{40}=20(0.180^2+0.060^2)=0.720\\ \\mathrm W.</span><p>Together these equal the input power. The ideal capacitor exchanges energy each cycle with zero mean absorption.</p>"
    }
   ]
  },
