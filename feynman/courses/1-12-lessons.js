@@ -222,10 +222,16 @@ Feynman.add('1-12', 'lessons', [
     "heading": "Historical and modern meaning of \"fundamental\""
    },
    {
-    "body": "<p>At a point where <b><i>E</i></b><i>=</i><b><i>0</i></b>, must the electric potential be zero?</p>",
+    "body": "<p>At a point in an electrostatic field where <span class=\"fl-inline\">\\mathbf E=0</span>, must the electric potential be zero?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Zero field means zero spatial gradient of potential at that point, not a particular potential value. Potential zero is also chosen by convention.</p>"
+    "answer": "<p>No. In electrostatics <span class=\"fl-inline\">\\mathbf E=-\\nabla V</span>, so the information fixes the gradient at that point. Adding a constant to <span class=\"fl-inline\">V</span> leaves every electric field unchanged. Even after choosing zero at infinity, the field can vanish where <span class=\"fl-inline\">V</span> is nonzero. Equal positive charges at equal distances on opposite sides of a midpoint provide one example.</p>"
+   },
+   {
+    "heading": "Self-check · Reverse the test velocity",
+    "kind": "check",
+    "body": "<p>The velocity selector has <span class=\"fl-inline\">\\mathbf E=(3.00\\times10^4\\,\\mathrm{N/C})\\hat{\\mathbf y}</span> and <span class=\"fl-inline\">\\mathbf B=(0.0200\\,\\mathrm T)\\hat{\\mathbf z}</span>. A positive charge moving at <span class=\"fl-inline\">1.50\\times10^6\\,\\mathrm{m/s}</span> along <span class=\"fl-inline\">+x</span> passes straight through. What is the force per charge when the motion reverses? Can reversing the charge as well restore the cancellation?</p>",
+    "answer": "<p>For motion along <span class=\"fl-inline\">-x</span> the magnetic contribution points along <span class=\"fl-inline\">+y</span>, since <span class=\"fl-inline\">(-\\hat{\\mathbf x})\\times\\hat{\\mathbf z}=+\\hat{\\mathbf y}</span>. Its magnitude is <span class=\"fl-inline\">vB=3.00\\times10^4\\,\\mathrm{N/C}</span>.</p><span class=\"fl-display\">\\frac{\\mathbf F}{q}=\\mathbf E+\\mathbf v\\times\\mathbf B=(6.00\\times10^4\\,\\mathrm{N/C})\\hat{\\mathbf y}</span><p>Reversing <span class=\"fl-inline\">q</span> reverses both forces together. They still reinforce one another. A selected speed also requires the appropriate direction.</p>"
    }
   ]
  },
@@ -248,7 +254,7 @@ Feynman.add('1-12', 'lessons', [
     "heading": "Tilted liquid in an accelerating container"
    },
    {
-    "body": "<p>A tank accelerates right at <i>A=2.50 m s<sup>−2</sup></i>.</p><span class=\"fl-display\">\\theta=\\tan^{-1}\\left(\\frac{2.50}{9.81}\\right)\\approx14.3^\\circ</span><p>The water is higher at the rear, so its surface slopes downward toward the right.</p><p><b>Reasonableness check.</b> If <i>A→0</i>, then <i>θ→0</i>, restoring a horizontal surface. If <i>A</i> increases, the tilt increases.</p>",
+    "body": "<p>A tank accelerates to the right at <span class=\"fl-inline\">A=2.50\\,\\mathrm{m/s^2}</span>. Once the water is steady in the tank frame, which end is higher? Find the surface angle. Take <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span>.</p><p><b>Solution.</b> With <span class=\"fl-inline\">x</span> rightward and <span class=\"fl-inline\">z</span> upward, effective gravity has components <span class=\"fl-inline\">(-A,-g)</span>. In the liquid, the pressure gradients are <span class=\"fl-inline\">\\partial_x p=-\\rho A</span> and <span class=\"fl-inline\">\\partial_z p=-\\rho g</span>. Along the free surface the pressure is constant, so</p><span class=\"fl-display\">0=dp=-\\rho A\\,dx-\\rho g\\,dz,\\qquad \\frac{dz}{dx}=-\\frac A g.</span><p>The negative slope makes the rear higher. The angle below horizontal toward the right is</p><span class=\"fl-display\">\\theta=\\tan^{-1}\\left(\\frac{2.50}{9.81}\\right)\\approx14.3^\\circ</span><p>The surface becomes horizontal when <span class=\"fl-inline\">A</span> goes to zero. The density canceled because it multiplies both components of the pressure gradient.</p>",
     "heading": "Worked Example 12 - Water-surface angle",
     "kind": "example"
    },
@@ -284,6 +290,12 @@ Feynman.add('1-12', 'lessons', [
     "heading": "Concept Check 5",
     "kind": "check",
     "answer": "<p><b>Answer.</b> A forward contact force from the seat or floor accelerates you. The backward pseudo force appears only if the analysis is performed in the accelerating bus frame.</p>"
+   },
+   {
+    "heading": "Self-check · Reverse the acceleration while still moving right",
+    "kind": "check",
+    "body": "<p>The tank is <span class=\"fl-inline\">1.20\\,\\mathrm m</span> long and starts braking at <span class=\"fl-inline\">2.50\\,\\mathrm{m/s^2}</span> while still traveling right. If the water settles to a steady slope during the braking interval, which end is higher and by how much?</p>",
+    "answer": "<p>Now <span class=\"fl-inline\">A=-2.50\\,\\mathrm{m/s^2}</span> along the chosen <span class=\"fl-inline\">x</span> axis. The surface rises toward the right.</p><span class=\"fl-display\">z_{\\rm right}-z_{\\rm left}=-\\frac{A L}{g}=\\frac{2.50(1.20)}{9.81}\\,\\mathrm m\\simeq0.306\\,\\mathrm m</span><p>The direction of the slope follows the acceleration. The result assumes no spilling and that the liquid still covers the floor.</p>"
    }
   ]
  },
@@ -323,6 +335,12 @@ Feynman.add('1-12', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p><b>Answer.</b> No. Nuclei are composite quantum many-body systems. Effective interactions can depend on internal state, spin, isospin, momentum, orientation, and additional nucleons; solving QCD at low energy is also nonperturbative and computationally difficult.</p>"
+   },
+   {
+    "heading": "Self-check · Use the derivative of the entire potential",
+    "kind": "check",
+    "body": "<p>Take the model <span class=\"fl-inline\">U(r)=-A e^{-r/r_0}/r</span> with <span class=\"fl-inline\">A&gt;0</span>. Calculate the force magnitude ratio at <span class=\"fl-inline\">3r_0</span> and <span class=\"fl-inline\">r_0</span> including both derivative terms. How does it compare with the estimate that used the exponential times <span class=\"fl-inline\">1/r^2</span> alone?</p>",
+    "answer": "<p>Differentiating both factors gives <span class=\"fl-inline\">|F(r)|=Ae^{-r/r_0}(1+r/r_0)/r^2</span>. The extra bracket is four at <span class=\"fl-inline\">3r_0</span> and two at <span class=\"fl-inline\">r_0</span>.</p><span class=\"fl-display\">\\frac{|F(3r_0)|}{|F(r_0)|}=\\frac{e^{-2}}{9}\\frac42\\simeq0.0301</span><p>The full ratio is twice the simplified estimate. Both calculations predict rapid attenuation, but the extra term becomes relatively more important as <span class=\"fl-inline\">r/r_0</span> grows.</p>"
    }
   ]
  },
