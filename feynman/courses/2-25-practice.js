@@ -545,9 +545,9 @@ Feynman.add('2-25', 'practice', {
    "page": 15,
    "prompt": "<p>After writing Maxwell's equations covariantly, what must still be supplied or checked for a particular experiment?</p>",
    "choices": [
-    "A preferred ether frame.",
-    "The notation alone uniquely fixes the solution.",
-    "Dropping all gauge conditions.",
+    "Only a conserved four-current.",
+    "Only the fields on the initial time slice, regardless of the source history or boundary motion.",
+    "Only a gauge choice that makes the potentials satisfy wave equations.",
     "Consistent sources, initial data, boundary conditions, and observable checks."
    ],
    "section": "6"
@@ -569,8 +569,8 @@ Feynman.add('2-25', 'practice', {
    "page": 15,
    "prompt": "<p>What is true for the total charge and local four-current of an isolated, localized distribution with conserved charge?</p>",
    "choices": [
-    "Charge changes sign under every boost.",
-    "Current density is always zero.",
+    "The total charge grows by <span class=\"fl-inline\">\\gamma</span> because the density increases for a distribution initially at rest.",
+    "The local three-current remains zero in every frame if the charges are initially at rest.",
     "Charge density is invariant point by point.",
     "Total electric charge is invariant while density and current components mix."
    ],
@@ -591,12 +591,12 @@ Feynman.add('2-25', 'practice', {
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>When a relation written with <span class=\"fl-inline\">c=1</span> appears dimensionally ambiguous, how should it be translated into SI?</p>",
+   "prompt": "<p>In units with <span class=\"fl-inline\">c=1</span> a textbook writes <span class=\"fl-inline\">E^2=p^2+m^2</span> for a free particle. Which SI formula gives consistent units and the correct rest energy?</p>",
    "choices": [
-    "Assume all physical quantities are dimensionless.",
-    "Restore factors of <span class=\"fl-inline\">c</span> so sums and the components in the <span class=\"fl-inline\">x^0=ct</span> convention have consistent units.",
-    "Insert <span class=\"fl-inline\">c</span> until a numerical value looks plausible.",
-    "Discard relativity for SI problems."
+    "<span class=\"fl-inline\">E^2=p^2/c^2+m^2c^4</span>",
+    "<span class=\"fl-inline\">E^2=p^2c^2+m^2c^4</span>",
+    "<span class=\"fl-inline\">E^2=p^2c^2+m^2c^2</span>",
+    "<span class=\"fl-inline\">E^2=(pc+mc^2)^2</span>"
    ],
    "section": "1"
   },

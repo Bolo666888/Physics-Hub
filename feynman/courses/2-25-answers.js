@@ -454,9 +454,9 @@ Feynman.add('2-25', 'answers', {
   "page": 27,
   "why": "<p>A free radiation field can be added to a particular solution without altering the prescribed sources. Specify initial and boundary data, check source continuity and compare the resulting field with a measurable force or flux.</p>",
   "other": {
-   "A": "<p>Lorentz covariance rejects a preferred inertial frame.</p>",
-   "B": "<p>Many solutions share the same local equation.</p>",
-   "C": "<p>Potential solutions still require a gauge or equivalent handling.</p>"
+   "A": "<p>A given conserved source can coexist with different free waves. It leaves the initial radiation field and the response of boundaries unspecified.</p>",
+   "B": "<p>Incoming radiation or a current switched on later can alter subsequent fields. A finite region also needs suitable boundary data.</p>",
+   "C": "<p>Gauge fixing organizes the representation. It cannot specify whether a physical pulse enters the apparatus or whether a wall reflects it.</p>"
   }
  },
  "MCQ-47": {
@@ -464,19 +464,19 @@ Feynman.add('2-25', 'answers', {
   "page": 28,
   "why": "<p>For a source at rest with a purely electric field, an observer moving across the field generally also measures a magnetic component. The observed split depends on the frame while the tensor transformation links the two descriptions.</p>",
   "other": {
-   "A": "<p>Rest mass is invariant.</p>",
-   "B": "<p>The interval is invariant.</p>",
-   "D": "<p>The scalar equation holds in every inertial frame.</p>"
+   "A": "<p>The contraction <span class=\"fl-inline\">P^\\mu P_\\mu=m^2c^2</span> gives the same mass even though boosting changes both the energy and the momentum.</p>",
+   "B": "<p>Lorentz transformations preserve <span class=\"fl-inline\">c^2\\Delta t^2-|\\Delta\\mathbf x|^2</span> for the same two events. The numerical time and distance can each change.</p>",
+   "D": "<p>The four-divergence <span class=\"fl-inline\">\\partial_\\mu J^\\mu</span> is a scalar. If the time and spatial terms cancel for one observer, the transformed terms cancel for all.</p>"
   }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The time entry <span class=\"fl-inline\">c\\rho</span> mixes with the parallel current under a boost. For a compact body at rest, a boost multiplies its density by <span class=\"fl-inline\">\\gamma</span> while reducing its simultaneous volume by <span class=\"fl-inline\">1/\\gamma</span>. These factors cancel in the total charge.</p>",
+  "why": "<p>The time entry <span class=\"fl-inline\">c\\rho</span> mixes with the current along the boost. For material at rest in the original frame, <span class=\"fl-inline\">J_x=0</span>. Under an <span class=\"fl-inline\">x</span> boost,</p><span class=\"fl-display\">\\rho'=\\gamma\\rho,\\qquad J'_x=-\\gamma v\\rho .</span><p>On the new simultaneity slice the moving body's volume element is <span class=\"fl-inline\">dV'=dV/\\gamma</span>. Thus <span class=\"fl-inline\">\\rho'dV'=\\rho\\,dV</span> for this static example.</p><p>For a general localized conserved current, compare two spacelike slices using the four-dimensional divergence theorem. No charge crosses the outer boundary at infinity, so the charge integrals on the two slices agree even if the density changes in time.</p>",
   "other": {
-   "A": "<p>Lorentz boosts do not reverse electric charge.</p>",
-   "B": "<p>A stream of moving charges carries a current. A distribution with several moving populations need not have a frame where their net current vanishes.</p>",
-   "C": "<p>Boosts mix density with parallel current.</p>"
+   "A": "<p>The volume at one boosted time is smaller than the rest volume. Its change compensates the density increase in the integral.</p>",
+   "B": "<p>An observer passing a charged body sees a moving charge distribution. The density term in the boosted four-current then contributes to the spatial current.</p>",
+   "C": "<p>Boost a static charged body. Its simultaneous volume contracts, so its charge per unit volume changes even though the body carries the same total charge.</p>"
   }
  },
  "MCQ-49": {
@@ -484,19 +484,19 @@ Feynman.add('2-25', 'answers', {
   "page": 29,
   "why": "<p>For a massive particle at rest, <span class=\"fl-inline\">\\mathbf p=0</span> and <span class=\"fl-inline\">E=mc^2</span>. Its four-momentum therefore has square <span class=\"fl-inline\">m^2c^2</span>, a value every boosted version must reproduce. This exposes missing factors of <span class=\"fl-inline\">c</span> or incorrect signs.</p>",
   "other": {
-   "B": "<p>Spatial components still depend on frame.</p>",
-   "C": "<p>Photons and some systems have no rest frame.</p>",
-   "D": "<p>A check complements rather than replaces them.</p>"
+   "B": "<p>Spatial momentum vanishes for a massive particle at rest but becomes nonzero after a boost. Its rest-frame value helps determine the invariant square.</p>",
+   "C": "<p>A single photon has no inertial rest frame. A rest-frame check applies to a particle or system with timelike total four-momentum.</p>",
+   "D": "<p>Agreement at rest alone can miss an omitted velocity term. Checking a second frame tests whether the transformed components really give the same invariant.</p>"
   }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Recover the dimensions of one component at a time. For example, <span class=\"fl-inline\">P^\\mu=(E,\\mathbf p)</span> in units with <span class=\"fl-inline\">c=1</span> becomes <span class=\"fl-inline\">(E/c,\\mathbf p)</span> in SI because energy divided by speed has momentum units. Check the restored relation at rest.</p>",
+  "why": "<p>Restore the dimensions of each term before adding. Momentum times speed has energy units, and mass times speed squared has energy units. Squaring these quantities in the original sum gives</p><span class=\"fl-display\">E^2=(pc)^2+(mc^2)^2 .</span><p>At rest this yields <span class=\"fl-inline\">E=mc^2</span> for the positive-energy branch. In the massless limit it gives <span class=\"fl-inline\">E=pc</span> when <span class=\"fl-inline\">p</span> denotes the momentum magnitude.</p><p>The same conversion restores <span class=\"fl-inline\">P^\\mu=(E,\\mathbf p)</span> in natural units to <span class=\"fl-inline\">(E/c,\\mathbf p)</span> with <span class=\"fl-inline\">x^0=ct</span> in SI.</p>",
   "other": {
-   "A": "<p>Natural units identify units but quantities retain dimensions.</p>",
-   "C": "<p>Factors must follow component units and limits.</p>",
-   "D": "<p>The same theory is expressible in SI.</p>"
+   "A": "<p>Dividing momentum by <span class=\"fl-inline\">c</span> gives mass units. Its square cannot be added to a squared energy in SI.</p>",
+   "C": "<p>The mass term is missing two powers of speed. At zero momentum this predicts <span class=\"fl-inline\">E=mc</span>, which has momentum units.</p>",
+   "D": "<p>Both terms inside the square have energy units, but expanding the square introduces a cross term absent in the original relation. With <span class=\"fl-inline\">c=1</span> it would give <span class=\"fl-inline\">(p+m)^2</span>.</p>"
   }
  },
  "FRQ-01": {
