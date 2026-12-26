@@ -206,10 +206,10 @@ Feynman.add('1-33', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Is every polarization rotation evidence of chiral molecules?</p>",
+    "body": "<p>A linear polarization turns by <span class=\"fl-inline\">+7^\\circ</span> with an applied magnetic field and <span class=\"fl-inline\">+3^\\circ</span> after the field is reversed. Can the entire rotation be attributed to chiral molecules? Separate the parts that are even and odd under field reversal.</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Linear birefringence plus misaligned axes can change analyzer angle, stress can induce anisotropy, and a magnetic field can cause Faraday rotation. The reversal behavior and wavelength dependence help distinguish mechanisms.</p>"
+    "answer": "<p>Assume the other conditions stay fixed and follow the same continuous branch of the measured angle. Writing <span class=\"fl-inline\">\\theta_\\pm=\\theta_{\\rm even}\\pm\\theta_{\\rm odd}</span> gives</p><span class=\"fl-display\">\\theta_{\\rm even}=\\frac{7^\\circ+3^\\circ}{2}=5^\\circ,</span><span class=\"fl-display\">\\theta_{\\rm odd}=\\frac{7^\\circ-3^\\circ}{2}=2^\\circ.</span><p>The odd part is consistent with a Faraday contribution. The even part could include natural optical activity, stress-induced birefringence or an analyzer offset. A rotation measurement alone does not identify the molecules.</p>"
    }
   ]
  },
@@ -249,10 +249,10 @@ Feynman.add('1-33', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Light is incident from air onto ordinary clear glass at Brewster’s angle. You rotate a linear analyzer in the reflected beam and find an orientation that extinguishes it. What is the pass direction at extinction, and where does the incident p component go?</p>",
+    "body": "<p>Light with both linear components falls from air onto glass of index <span class=\"fl-inline\">1.50</span> at Brewster's angle. What is that angle? Which way should a linear analyzer in the reflected beam point for extinction, and where does the incident <span class=\"fl-inline\">p</span> power go?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>For an ideal, lossless interface the p reflection coefficient vanishes at this angle. Only s light remains in the reflected beam, with its electric field perpendicular to the plane of incidence. The analyzer must pass p to block s. All incident p power crosses the interface into the refracted beam. Energy conservation concerns the power normal to the surface, so the transmitted electric amplitude need not equal the incident amplitude.</p>"
+    "answer": "<p>For a transparent dielectric interface,</p><span class=\"fl-display\">\\theta_B=\\arctan(n_2/n_1)=\\arctan1.50\\approx56.3^\\circ</span><p>from the normal. The <span class=\"fl-inline\">p</span> reflection coefficient vanishes there. The reflected field is <span class=\"fl-inline\">s</span> polarized, perpendicular to the plane of incidence. To block it, set the analyzer pass axis in the plane of incidence, transverse to the reflected ray.</p><p>All incident <span class=\"fl-inline\">p</span> power crosses the ideal lossless interface. Conservation applies to the normal energy flux, so the transmitted field amplitude need not equal the incident amplitude.</p>"
    }
   ]
  },
@@ -292,10 +292,10 @@ Feynman.add('1-33', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Do two spatially separated rays in a birefringent crystal prove that photons split in half?</p>",
+    "body": "<p>A lossless birefringent splitter receives <span class=\"fl-inline\">400</span> independent single photons, each linearly polarized at <span class=\"fl-inline\">30^\\circ</span> to the first input eigenaxis. With ideal detection, how many counts do you expect in each channel? Do photons split into fractional detections?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The field decomposes into eigenmodes. Individual detection events occur in one output channel, while probabilities follow mode amplitudes. Classical field splitting and quantum event statistics are compatible descriptions.</p>"
+    "answer": "<p>The two amplitude projections must be squared to get probabilities.</p><span class=\"fl-display\">p_1=\\cos^2 30^\\circ=\\tfrac34,\\qquad p_2=\\sin^2 30^\\circ=\\tfrac14.</span><p>The expected counts are <span class=\"fl-inline\">300</span> and <span class=\"fl-inline\">100</span>. Each detection is a whole event in one output. The standard deviation of the first count is <span class=\"fl-inline\">\\sqrt{400p_1p_2}\\approx8.66</span>, so the exact split varies between runs.</p>"
    }
   ]
  },
