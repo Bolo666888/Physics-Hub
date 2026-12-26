@@ -702,42 +702,42 @@ Feynman.add('2-08', 'practice', {
    "id": "FRQ-15",
    "page": 19,
    "title": "Local energy",
-   "prompt": "<p><b>(a) (3 points)</b> Distinguish global and local conservation.</p><p><b>(b) (3 points)</b> Explain why field location is useful.</p><p><b>(c) (3 points)</b> Connect energy density to gravitational sourcing conceptually.</p><p><b>(d) (3 points)</b> State what electrostatics cannot supply.</p>",
+   "prompt": "<p>Consider a fixed volume that can exchange energy with its surroundings.</p><p><b>(a) (3 points)</b> Distinguish global conservation from local conservation. Include work on matter and transport through the boundary.</p><p><b>(b) (3 points)</b> Explain why it is useful to assign energy to fields in a charge-free region.</p><p><b>(c) (3 points)</b> What does the gravitational effect of energy imply about its location?</p><p><b>(d) (3 points)</b> What does electrostatics tell us about storage, and what additional information is needed to calculate transport?</p>",
    "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Point self-energy",
-   "prompt": "<p><b>(a) (3 points)</b> Insert the Coulomb field into energy density.</p><p><b>(b) (3 points)</b> Integrate spherical shells with cutoff.</p><p><b>(c) (3 points)</b> Identify which limit diverges.</p><p><b>(d) (3 points)</b> Compare with a finite shell.</p>",
+   "prompt": "<p>A point charge <span class=\"fl-inline\">q</span> is at rest in vacuum. Use concentric spheres of radii <span class=\"fl-inline\">r_c</span> and <span class=\"fl-inline\">R&gt;r_c</span> as temporary boundaries.</p><p><b>(a) (3 points)</b> Find the electric energy per unit volume at radius <span class=\"fl-inline\">r</span>.</p><p><b>(b) (3 points)</b> Integrate between the spheres.</p><p><b>(c) (3 points)</b> Take the two limits separately and identify the divergence.</p><p><b>(d) (3 points)</b> Compare your result with the energy of the same charge spread uniformly on a thin sphere of radius <span class=\"fl-inline\">a</span>.</p>",
    "section": "6"
   },
   {
    "id": "FRQ-17",
    "page": 20,
    "title": "Regularized distributions",
-   "prompt": "<p><b>(a) (3 points)</b> Compare shell and uniform-sphere coefficients.</p><p><b>(b) (3 points)</b> Explain profile dependence.</p><p><b>(c) (3 points)</b> Analyze the zero-radius limit.</p><p><b>(d) (3 points)</b> Discuss what regularization establishes.</p>",
+   "prompt": "<p>A thin shell and a solid ball each have radius <span class=\"fl-inline\">a</span> and charge <span class=\"fl-inline\">Q</span>, distributed uniformly over the surface and volume respectively.</p><p><b>(a) (3 points)</b> Compare the coefficients of their electrostatic energies.</p><p><b>(b) (3 points)</b> Account for the difference by calculating the contribution from <span class=\"fl-inline\">r&lt;a</span>.</p><p><b>(c) (3 points)</b> Take the limit <span class=\"fl-inline\">a\\to0</span> at fixed <span class=\"fl-inline\">Q</span>.</p><p><b>(d) (3 points)</b> Explain what this regularization establishes about the energy and what it leaves undetermined.</p>",
    "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 20,
    "title": "Energy-method experiment",
-   "prompt": "<p><b>(a) (3 points)</b> Design a variable-capacitance force experiment.</p><p><b>(b) (3 points)</b> Specify fixed-charge and fixed-voltage runs.</p><p><b>(c) (3 points)</b> Measure the source ledger.</p><p><b>(d) (3 points)</b> List uncertainty controls.</p>",
+   "prompt": "<p>Two wide conducting plates form a capacitor with an adjustable gap.</p><p><b>(a) (3 points)</b> Design a force measurement and define the positive direction.</p><p><b>(b) (3 points)</b> Describe fixed-charge and fixed-voltage runs and predict how the forces vary with gap.</p><p><b>(c) (3 points)</b> Explain how you would measure the energy exchanged with the source and check conservation.</p><p><b>(d) (3 points)</b> Identify sources of uncertainty and ways to detect them.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Lattice-to-nucleus comparison",
-   "prompt": "<p><b>(a) (3 points)</b> Identify the shared Coulomb scale.</p><p><b>(b) (3 points)</b> Explain why signs and corrections differ.</p><p><b>(c) (3 points)</b> Compare useful experimental inputs.</p><p><b>(d) (3 points)</b> State a model-selection lesson.</p>",
+   "prompt": "<p>Compare a crystal of singly charged ions with a nucleus modeled as a uniform sphere containing <span class=\"fl-inline\">Z</span> protons.</p><p><b>(a) (3 points)</b> Identify the Coulomb scale, geometric factor and particle count in each energy estimate.</p><p><b>(b) (3 points)</b> Explain the signs and the need for additional interactions.</p><p><b>(c) (3 points)</b> Name experimental inputs that could test each model independently.</p><p><b>(d) (3 points)</b> Explain which ingredients can be transferred between the two calculations.</p>",
    "section": "3"
   },
   {
    "id": "FRQ-20",
    "page": 20,
    "title": "Capstone energy audit",
-   "prompt": "<p><b>(a) (3 points)</b> Choose the most efficient energy representation for four scenarios.</p><p><b>(b) (3 points)</b> Explain one factor-of-two trap.</p><p><b>(c) (3 points)</b> Explain one omitted-reservoir trap.</p><p><b>(d) (3 points)</b> Explain one divergence trap.</p>",
+   "prompt": "<p>Consider three separated point charges, a charged conductor of known capacitance, an alternating ionic crystal and a specified subvolume of an empty capacitor gap.</p><p><b>(a) (3 points)</b> For each case choose an efficient way to calculate the interaction or stored energy and justify it.</p><p><b>(b) (3 points)</b> Explain how a factor of two can arise from double counting.</p><p><b>(c) (3 points)</b> Show how omitting an energy reservoir can reverse a force prediction.</p><p><b>(d) (3 points)</b> Identify a divergent energy and explain how to isolate its origin.</p>",
    "section": "5"
   }
  ]
