@@ -531,11 +531,11 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>For a spherically symmetric mass distribution, what determines gravitational field at interior radius <i>r</i>?</p>",
+   "prompt": "<p>For a continuous spherically symmetric mass distribution, what determines the gravitational field magnitude at an interior radius <span class=\"fl-inline\">r&gt;0</span>?</p>",
    "choices": [
-    "Only mass exterior to <i>r</i>",
-    "The mass enclosed within <i>r</i>, through <i>GM(&lt;r)/r<sup>2</sup></i>",
-    "Total mass divided by the body's outer radius squared",
+    "Only mass exterior to <span class=\"fl-inline\">r</span>",
+    "The enclosed mass, through <span class=\"fl-inline\">GM_{\\rm enc}(r)/r^2</span>",
+    "<span class=\"fl-inline\">GM/R^2</span> using total mass <span class=\"fl-inline\">M</span> and outer radius <span class=\"fl-inline\">R</span>",
     "Surface area alone"
    ],
    "section": "4"
@@ -543,46 +543,46 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Inside a uniform solid sphere, what is the field magnitude at <i>r=R/2</i> compared with the surface value <i>g<sub>s</sub></i>?</p>",
+   "prompt": "<p>A uniform solid sphere has radius <span class=\"fl-inline\">R</span> and surface gravity <span class=\"fl-inline\">g_s</span>. What is the field magnitude at <span class=\"fl-inline\">r=R/2</span>?</p>",
    "choices": [
-    "<i>2g<sub>s</sub></i>",
-    "<i>g<sub>s</sub>/4</i>",
-    "<i>g<sub>s</sub></i>",
-    "<i>g<sub>s</sub>/2</i>"
+    "<span class=\"fl-inline\">2g_s</span>",
+    "<span class=\"fl-inline\">g_s/4</span>",
+    "<span class=\"fl-inline\">g_s</span>",
+    "<span class=\"fl-inline\">g_s/2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>With zero potential at infinity, the potential at the center of a uniform solid sphere is</p>",
+   "prompt": "<p>With zero potential at infinity, what is the gravitational potential per unit mass at the center of a uniform solid sphere of mass <span class=\"fl-inline\">M</span> and radius <span class=\"fl-inline\">R</span>?</p>",
    "choices": [
-    "<i>-3GM/(2R)</i>",
-    "<i>-GM/(2R)</i>",
+    "<span class=\"fl-inline\">-3GM/(2R)</span>",
+    "<span class=\"fl-inline\">-GM/(2R)</span>",
     "Zero",
-    "<i>-GM/R</i>"
+    "<span class=\"fl-inline\">-GM/R</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>The Newtonian gravitational self-binding energy of a uniform solid sphere is</p>",
+   "prompt": "<p>What is the signed Newtonian gravitational potential energy of a uniform solid sphere of mass <span class=\"fl-inline\">M</span> and radius <span class=\"fl-inline\">R</span>, relative to its constituents at infinite separation?</p>",
    "choices": [
-    "<i>-GM<sup>2</sup>/R</i>",
-    "<i>+3GM<sup>2</sup>/(5R)</i>",
-    "<i>-3GM<sup>2</sup>/(5R)</i>",
-    "<i>-GM<sup>2</sup>/(2R)</i>"
+    "<span class=\"fl-inline\">-GM^2/R</span>",
+    "<span class=\"fl-inline\">+3GM^2/(5R)</span>",
+    "<span class=\"fl-inline\">-3GM^2/(5R)</span>",
+    "<span class=\"fl-inline\">-GM^2/(2R)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-49",
    "page": 14,
-   "prompt": "<p>In the ideal uniform-sphere tunnel model, why is the motion simple harmonic?</p>",
+   "prompt": "<p>A narrow, frictionless tunnel follows a diameter of a nonrotating uniform sphere. Neglect the removed mass. Why does a particle released at one end execute simple harmonic motion?</p>",
    "choices": [
     "Gravity has constant magnitude inside.",
-    "The interior acceleration is proportional to <i>-r</i>.",
+    "The signed acceleration is proportional to <span class=\"fl-inline\">-x</span>, where <span class=\"fl-inline\">x</span> is displacement from the center.",
     "Potential is constant inside a solid sphere.",
     "The object travels at constant speed."
    ],
@@ -591,7 +591,7 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Which claim about an irregular extended body is correct?</p>",
+   "prompt": "<p>Which statement applies to the Newtonian gravitational field of a finite irregular body with positive mass?</p>",
    "choices": [
     "It always acts exactly like a point mass at its center.",
     "It produces zero field inside every cavity.",

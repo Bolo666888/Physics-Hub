@@ -442,59 +442,59 @@ Feynman.add('1-13', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Spherical symmetry yields <i>g(r)=GM(&lt;r)/r<sup>2</sup></i> inward.</p><p><b>Diagnostic idea:</b> Enclosed mass grows with radius while exterior shells cancel.</p>",
+  "why": "<p>Split the source into concentric thin shells. A shell outside the observation radius contributes no net field there. Each interior shell pulls as if its mass were at the center. Adding those contributions gives</p><span class=\"fl-display\">M_{\\rm enc}(r)=4\\pi\\int_0^r \\rho(s)s^2\\,ds,</span><span class=\"fl-display\">\\mathbf g(r)=-\\frac{GM_{\\rm enc}(r)}{r^2}\\hat{\\mathbf r}.</span><p>Two bodies can have equal total masses and equal outer radii but different fields at the same interior radius.</p>",
   "other": {
    "A": "<p>Exterior shells give zero net field at an interior point.</p>",
-   "C": "<p>Using total mass overstates the interior field unless <i>r</i> is at or outside the surface.</p>",
+   "C": "<p>This gives the surface field. For instance, the interior field of a uniform solid sphere tends to zero at its center even though <span class=\"fl-inline\">GM/R^2</span> stays finite.</p>",
    "D": "<p>Surface area alone contains no mass information.</p>"
   }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Uniform density gives <i>g(r)=g<sub>s</sub>(r/R)</i>, so <i>g(R/2)=g<sub>s</sub>/2</i>.</p><p><b>Diagnostic idea:</b> Enclosed mass scales as <i>r<sup>3</sup></i>, and dividing by <i>r<sup>2</sup></i> leaves linear <i>r</i>.</p>",
+  "why": "<p>Halving the radius leaves one eighth of the original volume, hence one eighth of the mass. The distance squared in the denominator also falls, to one quarter of its surface value.</p><span class=\"fl-display\">\\frac{g(R/2)}{g_s}=\\frac{G(M/8)}{(R/2)^2}\\frac{R^2}{GM}</span><span class=\"fl-display\">=\\frac{1/8}{1/4}=\\frac12.</span><p>More generally, the cubic dependence of enclosed mass leaves one power of radius in the field.</p>",
   "other": {
    "A": "<p>Interior field decreases toward the center rather than doubling.</p>",
-   "B": "<p>A quadratic ratio would apply if field scaled as <i>r<sup>2</sup></i>.</p>",
+   "B": "<p>The area drops by a factor of four, while the mass producing the field drops by a factor of eight. Both factors enter their ratio.</p>",
    "C": "<p>Surface magnitude occurs only at <i>r=R</i>.</p>"
   }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The uniform-sphere interior potential is <i>-GM(3-r<sup>2</sup>/R<sup>2</sup>)/(2R)</i>; at <i>r=0</i> it is <i>-3GM/(2R)</i>.</p><p><b>Diagnostic idea:</b> Center potential includes contributions from every surrounding shell.</p>",
+  "why": "<p>Start at the surface, where <span class=\"fl-inline\">\\Phi(R)=-GM/R</span>. The interior radial field is <span class=\"fl-inline\">g_r=-GMr/R^3</span>. The extra change on moving inward to the center is</p><span class=\"fl-display\">\\Phi(0)-\\Phi(R)=\\int_R^0\\frac{GMr}{R^3}\\,dr</span><span class=\"fl-display\">=-\\frac{GM}{2R}.</span><p>Include the change from infinity to the surface as well.</p><span class=\"fl-display\">\\Phi(0)=-\\frac{GM}{R}-\\frac{GM}{2R}=-\\frac{3GM}{2R}.</span>",
   "other": {
-   "B": "<p>This is too shallow and does not match the surface or integrated field.</p>",
+   "B": "<p>This is the extra potential drop from the surface to the center. The potential at the surface is already negative.</p>",
    "C": "<p>Field is zero at the center, but potential is at its most negative value.</p>",
-   "D": "<p><i>-GM/R</i> is the surface potential.</p>"
+   "D": "<p>At the surface the potential has this value. Moving inward along the field lowers it further until the center is reached.</p>"
   }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Shell-by-shell assembly gives <i>U<sub>self</sub>=-3GM<sup>2</sup>/(5R)</i>.</p><p><b>Diagnostic idea:</b> Self-energy counts every pair of mass elements once.</p>",
+  "why": "<p>Assemble a sphere of fixed density from the inside out. At radius <span class=\"fl-inline\">r</span> the mass in place is <span class=\"fl-inline\">m(r)=Mr^3/R^3</span>. Bringing in the next shell from infinity counts its interaction with that mass exactly once.</p><span class=\"fl-display\">dU=-\\frac{Gm(r)}{r}\\,dm,\\quad dm=\\frac{3Mr^2}{R^3}\\,dr.</span><span class=\"fl-display\">U=-\\frac{3GM^2}{R^6}\\int_0^R r^4\\,dr</span><span class=\"fl-display\">=-\\frac{3GM^2}{5R}.</span><p>Separating the sphere completely would require supplying the positive magnitude of this energy.</p>",
   "other": {
    "A": "<p>This has the correct scale but omits the uniform-sphere coefficient.</p>",
-   "B": "<p>Assembly of attractive matter releases energy, so the sign must be negative.</p>",
-   "D": "<p>The coefficient <i>1/2</i> is not the result of the radial density integration.</p>"
+   "B": "<p>This is the positive work needed to disperse the sphere. The energy change during assembly has the opposite sign.</p>",
+   "D": "<p>This coefficient describes a thin shell assembled at fixed radius. A solid sphere also has pairs at smaller separations.</p>"
   }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Inside a uniform sphere, <i>a<sub>r</sub>=-(GM/R<sup>3</sup>)r=-ω<sup>2</sup>r</i>.</p><p><b>Diagnostic idea:</b> Linear restoring acceleration is the defining differential equation of simple harmonic motion.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">x</span> be signed distance along a diameter. Inside a uniform sphere, enclosed mass scales as <span class=\"fl-inline\">|x|^3</span>. Dividing by distance squared and directing the acceleration toward the center gives</p><span class=\"fl-display\">\\ddot x=-\\frac{GM}{R^3}x=-\\omega^2 x.</span><p>Release from rest at the surface gives <span class=\"fl-inline\">x(t)=R\\cos(\\omega t)</span> with <span class=\"fl-inline\">\\omega=\\sqrt{GM/R^3}</span>. The acceleration reverses smoothly as the particle crosses the center.</p>",
   "other": {
-   "A": "<p>A constant acceleration would produce parabolic motion, not simple harmonic motion.</p>",
-   "C": "<p>Constant potential occurs inside a hollow shell, not a solid sphere.</p>",
+   "A": "<p>Constant inward magnitude would give a parabola on each side and a sudden reversal of acceleration at the center.</p>",
+   "C": "<p>In the solid sphere the interior potential rises quadratically from its central minimum. A flat potential would supply no restoring force.</p>",
    "D": "<p>Speed changes from zero at a surface turning point to maximum at the center.</p>"
   }
  },
  "MCQ-50": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Far away, size details become small and the leading monopole field is point-mass-like; nearby multipole structure matters.</p><p><b>Diagnostic idea:</b> Symmetry determines when extended-source simplifications are exact.</p>",
+  "why": "<p>Measure <span class=\"fl-inline\">r</span> from the center of mass and denote a source point by <span class=\"fl-inline\">\\mathbf s</span>. Each element contributes <span class=\"fl-inline\">-G\\,dm/|\\mathbf r-\\mathbf s|</span>. Far away, every denominator is nearly <span class=\"fl-inline\">r</span>, and the first correction linear in <span class=\"fl-inline\">\\mathbf s</span> integrates to zero because <span class=\"fl-inline\">\\int\\mathbf s\\,dm=\\mathbf0</span>.</p><span class=\"fl-display\">\\Phi\\simeq-\\frac{G}{r}\\int dm=-\\frac{GM}{r}.</span><p>The leading field is consequently <span class=\"fl-inline\">-GM\\hat{\\mathbf r}/r^2</span>. Near the body, unequal distances and directions can make shape effects substantial.</p>",
   "other": {
-   "A": "<p>Exact center-point replacement requires spherical symmetry for exterior points.</p>",
+   "A": "<p>Spherical symmetry guarantees the point-mass result outside a sphere. For an elongated body, the nearer end can pull much more strongly than the farther end.</p>",
    "B": "<p>Zero cavity field holds for a centered spherical shell, not every cavity in an irregular body.</p>",
    "D": "<p>The potential can be integrated over the body's mass density, although the integral may require numerical methods.</p>"
   }
