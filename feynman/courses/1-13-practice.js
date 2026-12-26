@@ -618,7 +618,7 @@ Feynman.add('1-13', 'practice', {
    "id": "FRQ-03",
    "page": 15,
    "title": "Work, power, and graphs",
-   "prompt": "<p>A net force along <i>x</i> rises linearly from <i>0</i> at <i>x=0</i> to <i>16 N</i> at <i>x=2.0 m</i>, remains <i>16 N</i> through <i>x=5.0 m</i>, and then decreases linearly to zero at <i>x=6.0 m</i>. A <i>2.0 kg</i> cart enters at <i>3.0 m/s</i>.</p><p><b>(a)</b> Sketch the force-position graph and label its segments. [2 points]</p><p><b>(b)</b> Calculate the net work from <i>x=0</i> to <i>6.0 m</i>. [3 points]</p><p><b>(c)</b> Find the cart's final speed. [3 points]</p><p><b>(d)</b> At <i>x=4.0 m</i>, the cart's speed is <i>6.0 m/s</i>. Find instantaneous power, distinguish it from average power over the full path, and explain why area under a force-time graph would answer a different question. [4 points]</p>",
+   "prompt": "<p>A net force along <i>x</i> rises linearly from <i>0</i> at <i>x=0</i> to <i>16 N</i> at <i>x=2.0 m</i>, remains <i>16 N</i> through <i>x=5.0 m</i>, and then decreases linearly to zero at <i>x=6.0 m</i>. A <i>2.0 kg</i> cart enters at <i>3.0 m/s</i>.</p><p><b>(a)</b> Sketch the force-position graph and label its segments. [2 points]</p><p><b>(b)</b> Calculate the net work from <i>x=0</i> to <i>6.0 m</i>. [3 points]</p><p><b>(c)</b> Find the cart's final speed. [3 points]</p><p><b>(d)</b> A sensor reports <span class=\"fl-inline\">6.0\\,\\mathrm{m/s}</span> at <span class=\"fl-inline\">x=4.0\\,\\mathrm m</span>. What instantaneous power would this imply? Check the speed against the stated run. Explain how to find average power over the full path and what the area under a force-time graph measures. [4 points]</p>",
    "section": "1"
   },
   {
