@@ -171,72 +171,72 @@ Feynman.add('2-08', 'practice', {
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>How do we obtain the electric force from the energy when the conductor’s charge is fixed?</p>",
+   "prompt": "<p>An isolated conductor system has energy <span class=\"fl-inline\">U(Q,x)</span>, where <span class=\"fl-inline\">x</span> is a mechanical displacement. The charges are fixed. Which expression gives the electric force component along increasing <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
-    "At fixed isolated charge, electric force is minus the energy gradient.",
-    "The result is zero for every geometry and charge choice.",
-    "No boundary condition or constraint is ever needed.",
-    "The force is plus the gradient by definition in every convention."
+    "<span class=\"fl-inline\">-(\\partial U/\\partial x)_Q</span>",
+    "<span class=\"fl-inline\">+(\\partial U/\\partial x)_Q</span>",
+    "<span class=\"fl-inline\">-(\\partial U/\\partial Q)_x</span>",
+    "<span class=\"fl-inline\">-(\\partial U/\\partial x)_V</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>At fixed isolated charge, electric force is minus the energy gradient. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A parallel-plate vacuum capacitor with plate area <span class=\"fl-inline\">A</span> and gap <span class=\"fl-inline\">x</span> is disconnected from its supply. It carries fixed charges <span class=\"fl-inline\">\\pm Q</span>. Neglect fringing. What is the signed electric force along the coordinate that increases the gap?</p>",
    "choices": [
-    "The system moves toward lower stored energy.",
-    "The force is plus the gradient by definition in every convention.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "The result must be independent of charge, distance, and geometry."
+    "<span class=\"fl-inline\">-Q^2/(2\\epsilon_0 A)</span>",
+    "<span class=\"fl-inline\">+Q^2/(2\\epsilon_0 A)</span>",
+    "<span class=\"fl-inline\">-Q^2/(\\epsilon_0 A)</span>",
+    "Zero, because the gap field is independent of <span class=\"fl-inline\">x</span>."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>What must we account for if we change the plate spacing while a battery holds the voltage fixed?</p>",
+   "prompt": "<p>An ideal battery holds a capacitor at voltage <span class=\"fl-inline\">V&gt;0</span> while its capacitance increases by <span class=\"fl-inline\">dC&gt;0</span>. How much work does the battery supply during the change?</p>",
    "choices": [
-    "A battery exchanges energy when capacitance changes at fixed voltage.",
-    "Connecting a battery reverses capacitor attraction.",
-    "No boundary condition or constraint is ever needed.",
-    "The result is zero for every geometry and charge choice."
+    "<span class=\"fl-inline\">V^2\\,dC</span>",
+    "<span class=\"fl-inline\">\\tfrac12 V^2\\,dC</span>",
+    "Zero, since <span class=\"fl-inline\">dV=0</span>.",
+    "<span class=\"fl-inline\">-V^2\\,dC</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>A battery exchanges energy when capacitance changes at fixed voltage. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>At constant voltage, the capacitance of an ideal parallel-plate capacitor rises as its plates approach. The source delivers <span class=\"fl-inline\">12\\,\\mathrm{mJ}</span> during this quasistatic motion. How much mechanical work is done by the electric force?</p>",
    "choices": [
-    "The result must be independent of charge, distance, and geometry.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "Battery work must be included in mechanical balance.",
-    "Connecting a battery reverses capacitor attraction."
+    "<span class=\"fl-inline\">-6\\,\\mathrm{mJ}</span>",
+    "Zero",
+    "<span class=\"fl-inline\">+6\\,\\mathrm{mJ}</span>",
+    "<span class=\"fl-inline\">+12\\,\\mathrm{mJ}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 10,
-   "prompt": "<p>What is the outward electric pressure on a conducting surface in vacuum?</p>",
+   "prompt": "<p>The electric field just outside a smooth conducting surface in vacuum has magnitude <span class=\"fl-inline\">E</span>. Which expression gives the magnitude of the outward electrostatic pressure?</p>",
    "choices": [
-    "No boundary condition or constraint is ever needed.",
-    "It is <i>ε<sub>0</sub>E<sup>2</sup></i> without one half.",
-    "Vacuum electrostatic pressure is <i>ε<sub>0</sub>E<sup>2</sup>/2</i>.",
-    "The result is zero for every geometry and charge choice."
+    "<span class=\"fl-inline\">\\epsilon_0 E^2</span>",
+    "<span class=\"fl-inline\">\\epsilon_0 E^2/4</span>",
+    "<span class=\"fl-inline\">\\epsilon_0 E^2/2</span>",
+    "<span class=\"fl-inline\">E^2/(2\\epsilon_0)</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Vacuum electrostatic pressure is <i>ε<sub>0</sub>E<sup>2</sup>/2</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Pull two isolated oppositely charged plates slightly farther apart at fixed charge. In the parallel-plate limit, which relation connects the attractive pressure magnitude <span class=\"fl-inline\">p</span> to the vacuum energy density <span class=\"fl-inline\">u</span> in the gap?</p>",
    "choices": [
-    "It equals the local vacuum field-energy density.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "The result must be independent of charge, distance, and geometry.",
-    "It is <i>ε<sub>0</sub>E<sup>2</sup></i> without one half."
+    "<span class=\"fl-inline\">p=u</span>",
+    "<span class=\"fl-inline\">p=2u</span>",
+    "<span class=\"fl-inline\">p=u/2</span>",
+    "<span class=\"fl-inline\">p=0</span>"
    ],
    "section": "2"
   },

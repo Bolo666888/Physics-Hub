@@ -144,19 +144,19 @@ Feynman.add('2-08', 'answers', {
   "page": 12,
   "why": "<p>Let <span class=\"fl-inline\">x</span> increase in the chosen positive direction. With no charge supplied from outside, electric work <span class=\"fl-inline\">F_x\\,dx</span> comes out of stored energy. Therefore <span class=\"fl-inline\">F_x=-(\\partial U/\\partial x)_Q</span>. The sign follows from energy balance.</p>",
   "other": {
-   "B": "<p>For parallel plates the slope of energy versus gap is finite at nonzero charge.</p>",
-   "C": "<p>If a source supplies charge during the motion, it also contributes work to the balance.</p>",
-   "D": "<p>The positive energy slope gives the external holding force in a slow displacement.</p>"
+   "B": "<p>This is the force an external agent would apply to hold the system in quasistatic balance against the electric force.</p>",
+   "C": "<p>A derivative with respect to charge gives a potential difference in volts. A force requires a derivative with respect to length.</p>",
+   "D": "<p>Keeping the voltage fixed generally requires charge transfer. The isolated system follows a different change in energy with displacement.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 12,
-  "why": "<p>A small displacement in the force direction gives positive electric work and a decrease in stored energy. For parallel plates <span class=\"fl-inline\">C=\\epsilon_0 A/x</span> with gap <span class=\"fl-inline\">x</span>. Then <span class=\"fl-inline\">U=Q^2x/(2\\epsilon_0 A)</span> increases with gap, so the electric force closes the gap.</p>",
+  "why": "<p>The capacitance is <span class=\"fl-inline\">C=\\epsilon_0 A/x</span>. At fixed charge the energy increases linearly with <span class=\"fl-inline\">x</span>. Differentiate while holding <span class=\"fl-inline\">Q</span> constant.</p><span class=\"fl-display\">U=\\frac{Q^2x}{2\\epsilon_0 A},\\qquad</span><span class=\"fl-display\">F_x=-\\left(\\frac{\\partial U}{\\partial x}\\right)_Q=-\\frac{Q^2}{2\\epsilon_0 A}.</span><p>The negative sign means attraction. In this approximation the magnitude is independent of the gap.</p>",
   "other": {
-   "B": "<p>The positive energy slope gives the external holding force in a slow displacement.</p>",
-   "C": "<p>Mechanical energy gained by the plates accounts for the drop in stored electric energy.</p>",
-   "D": "<p>The fixed-charge force for large parallel plates scales as <span class=\"fl-inline\">Q^2/A</span> even where it is gap-independent.</p>"
+   "B": "<p>The stored energy increases with separation at fixed charge. The electric force opposes that increase and closes the gap.</p>",
+   "C": "<p>This multiplies the charge by the entire gap field. Each plate feels only the field due to the opposite plate.</p>",
+   "D": "<p>The energy density is fixed but the volume <span class=\"fl-inline\">Ax</span> increases. Differentiating the total energy gives a finite force.</p>"
   }
  },
  "MCQ-17": {
@@ -164,19 +164,19 @@ Feynman.add('2-08', 'answers', {
   "page": 13,
   "why": "<p>Since <span class=\"fl-inline\">Q=CV</span>, an increase <span class=\"fl-inline\">dC</span> at fixed voltage requires a charge transfer <span class=\"fl-inline\">dQ=V\\,dC</span>. The battery supplies <span class=\"fl-inline\">V\\,dQ=V^2\\,dC</span>, while the increase in field energy is only <span class=\"fl-inline\">V^2\\,dC/2</span>.</p>",
   "other": {
-   "B": "<p>The battery supplies charge as the gap closes. The opposite charges on the plates still attract.</p>",
-   "C": "<p>Fixed voltage is maintained by an external source, and that condition determines its work.</p>",
-   "D": "<p>A change in capacitance at nonzero fixed voltage generally requires nonzero charge transfer.</p>"
+   "B": "<p>This is the increase of stored field energy. The source must also supply the energy released as mechanical work.</p>",
+   "C": "<p>A fixed voltage can still drive a charge increment <span class=\"fl-inline\">dQ=V\\,dC</span>. The source work depends on <span class=\"fl-inline\">dQ</span>.</p>",
+   "D": "<p>This is the battery's own energy change. Its work delivered to the rest of the system is positive.</p>"
   }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Subtract the field energy increase from the battery work. The balance <span class=\"fl-inline\">V^2\\,dC/2</span> is positive mechanical work when the capacitance grows. Since bringing parallel plates closer increases capacitance, the force remains attractive.</p>",
+  "why": "<p>At fixed voltage the source delivers <span class=\"fl-inline\">W_{\\rm src}=V\\Delta Q=V^2\\Delta C</span>. The field stores only <span class=\"fl-inline\">\\Delta U=V^2\\Delta C/2</span>, or <span class=\"fl-inline\">6\\,\\mathrm{mJ}</span>. With no losses the difference is</p><span class=\"fl-display\">W_{\\rm electric}=W_{\\rm src}-\\Delta U=+6\\,\\mathrm{mJ}.</span><p>Because the electric force does positive work as the gap closes, the plates attract.</p>",
   "other": {
-   "A": "<p>For a given capacitance change the mechanical work is proportional to the square of voltage.</p>",
-   "B": "<p>Battery work equals the sum of the increase in stored energy and the mechanical output.</p>",
-   "D": "<p>The battery supplies charge as the gap closes. The opposite charges on the plates still attract.</p>"
+   "A": "<p>The plates move in the direction of attraction. A restraining external force, if present, would do negative work.</p>",
+   "B": "<p>A fixed voltage does not fix the stored energy. The battery supplies twice the increase in that energy, leaving work for the moving plates.</p>",
+   "D": "<p>Assigning all the battery work to motion neglects the additional field energy in the capacitor.</p>"
   }
  },
  "MCQ-19": {
@@ -184,9 +184,9 @@ Feynman.add('2-08', 'answers', {
   "page": 14,
   "why": "<p>A charged surface element feels the field from all other charges. Remove its own sheet field by averaging the fields just inside and outside. The interior field is zero, so the effective field is <span class=\"fl-inline\">E/2</span>. Multiplying by <span class=\"fl-inline\">\\sigma=\\epsilon_0 E</span> gives the outward pressure.</p>",
   "other": {
-   "A": "<p>The zero interior field and the surface jump condition are essential to the average-field argument.</p>",
-   "B": "<p>Using the full outside field makes the surface element act on itself and doubles the force.</p>",
-   "D": "<p>A nonzero field immediately outside the conductor exerts a finite normal stress.</p>"
+   "A": "<p>Multiplying <span class=\"fl-inline\">|\\sigma|</span> by the full exterior field includes the surface element's own field. Use the average field across the surface.</p>",
+   "B": "<p>The force uses <span class=\"fl-inline\">E/2</span> but the surface charge magnitude is <span class=\"fl-inline\">\\epsilon_0 E</span>. Halving both factors undercounts the pressure.</p>",
+   "D": "<p>The expression with permittivity in the denominator is <span class=\"fl-inline\">\\sigma^2/(2\\epsilon_0)</span>. Replacing <span class=\"fl-inline\">\\sigma</span> by <span class=\"fl-inline\">\\epsilon_0 E</span> restores one factor of permittivity in the numerator.</p>"
   }
  },
  "MCQ-20": {
@@ -194,9 +194,9 @@ Feynman.add('2-08', 'answers', {
   "page": 14,
   "why": "<p>Moving a large plate by a small distance sweeps out a volume equal to area times displacement. At fixed charge the field stays constant. The energy change per swept volume is <span class=\"fl-inline\">\\epsilon_0 E^2/2</span>, just the force per area in magnitude.</p>",
   "other": {
-   "B": "<p>Equating work per swept volume to field energy density is a direct use of energy conservation.</p>",
-   "C": "<p>The pressure quadruples when the local electric field doubles.</p>",
-   "D": "<p>Using the full outside field makes the surface element act on itself and doubles the force.</p>"
+   "B": "<p>The field density already includes the factor of one half. The work to add a slice of gap creates only that slice's energy.</p>",
+   "C": "<p>There is one change in gap volume. Dividing the stored energy change between the two plates once more introduces a spurious half.</p>",
+   "D": "<p>The density stays fixed as the gap widens, but more volume contains that density. Work is required to create the extra volume.</p>"
   }
  },
  "MCQ-21": {
