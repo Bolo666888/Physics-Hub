@@ -157,7 +157,7 @@ Feynman.add('2-02', 'lessons', [
     "kind": "alert"
    },
    {
-    "heading": "Worked Example · Following a tangent or a contour",
+    "heading": "Worked Example 6A · Following a tangent or a contour",
     "kind": "example",
     "body": "<p>In dimensionless coordinates let <span class=\"fl-inline\">T=x^2+y^2</span>. Start at <span class=\"fl-inline\">(3,4)</span> and move a distance <span class=\"fl-inline\">h</span> along the straight direction <span class=\"fl-inline\">(-4,3)</span>. Compare that with walking an arc of the same length along the contour through the point.</p><p><b>Solution.</b> The gradient is <span class=\"fl-inline\">(6,8)</span>. Normalize the direction and take the projection.</p><span class=\"fl-display\">\\hat{\\mathbf t}=(-4/5,3/5),\\qquad \\nabla T\\cdot\\hat{\\mathbf t}=0</span><p>The first-order change is zero. A finite straight step gives</p><span class=\"fl-display\">T_{\\rm line}=(3-4h/5)^2+(4+3h/5)^2</span><span class=\"fl-display\">=25+h^2.</span><p>The contour is the circle of radius <span class=\"fl-inline\">5</span>. A turn through <span class=\"fl-inline\">h/5</span> radians around the origin leaves <span class=\"fl-inline\">x^2+y^2=25</span> exactly. The two paths start with the same tangent but separate at second order.</p>"
    },
@@ -321,7 +321,7 @@ Feynman.add('2-02', 'lessons', [
     "kind": "alert"
    },
    {
-    "heading": "Worked Example · A straight temperature profile that cools",
+    "heading": "Worked Example 12A · A straight temperature profile that cools",
     "kind": "example",
     "body": "<p>A rod of length <span class=\"fl-inline\">L</span> has conductivity <span class=\"fl-inline\">\\kappa(x)=\\kappa_0(1+x/L)</span> and constant heat capacity per volume <span class=\"fl-inline\">c_V</span>. Its initial temperature decreases linearly from <span class=\"fl-inline\">T_h</span> to <span class=\"fl-inline\">T_c</span>, with <span class=\"fl-inline\">\\Delta T=T_h-T_c&gt;0</span>. With no heat sources, what is the initial temperature rate at an interior point?</p><p><b>Solution.</b> The initial slope is <span class=\"fl-inline\">-\\Delta T/L</span> everywhere. Heat flows to the right at a rate per area that grows with <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">h_x=-\\kappa T_x=\\frac{\\kappa_0\\Delta T}{L}(1+x/L)</span><p>A short interval exports more energy at its right face than enters at its left. Its temperature therefore decreases.</p><span class=\"fl-display\">c_V\\partial_tT=-\\partial_x h_x=-\\frac{\\kappa_0\\Delta T}{L^2}</span><span class=\"fl-display\">\\partial_tT(x,0)=-\\frac{\\kappa_0\\Delta T}{c_VL^2}</span><p>Using just <span class=\"fl-inline\">\\kappa T_{xx}</span> would have predicted zero. The missing term is <span class=\"fl-inline\">\\kappa'(x)T_x</span>. Fixed end temperatures can be maintained by reservoirs even though the interior initially cools.</p>"
    },

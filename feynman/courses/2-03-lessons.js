@@ -47,7 +47,7 @@ Feynman.add('2-03', 'lessons', [
     "kind": "alert"
    },
    {
-    "heading": "Worked Example · Change one coefficient and compare paths",
+    "heading": "Worked Example 2A · Change one coefficient and compare paths",
     "kind": "example",
     "body": "<p>Replace the field in Example 1 by <span class=\"fl-inline\">\\mathbf A=(y,2x)</span>. Compare the line integral from <span class=\"fl-inline\">(0,0)</span> to <span class=\"fl-inline\">(1,1)</span> on the parabola <span class=\"fl-inline\">y=x^2</span> and the chord <span class=\"fl-inline\">y=x</span>. Could this field be the gradient of a single-valued scalar on the whole plane?</p><p><b>Solution.</b> The differential to integrate is <span class=\"fl-inline\">y\\,dx+2x\\,dy</span>. On the parabola <span class=\"fl-inline\">dy=2x\\,dx</span>, so</p><span class=\"fl-display\">I_{\\rm parabola}=\\int_0^1(x^2+4x^2)\\,dx=\\frac53.</span><p>On the chord <span class=\"fl-inline\">dy=dx</span> and both coordinates equal <span class=\"fl-inline\">x</span>, giving</p><span class=\"fl-display\">I_{\\rm chord}=\\int_0^1(x+2x)\\,dx=\\frac32.</span><p>Returning by the chord reverses its contribution. The closed integral is <span class=\"fl-inline\">5/3-3/2=1/6</span>, so the field fails the path-independence test. In the original field the coefficient of <span class=\"fl-inline\">x\\,dy</span> was one and the differential was exactly <span class=\"fl-inline\">d(xy)</span>.</p>"
    },
@@ -217,7 +217,7 @@ Feynman.add('2-03', 'lessons', [
     "kind": "alert"
    },
    {
-    "heading": "Worked Example · Two slabs carrying one heat current",
+    "heading": "Worked Example 8A · Two slabs carrying one heat current",
     "kind": "example",
     "body": "<p>Two slabs of equal area are in perfect thermal contact. Each is <span class=\"fl-inline\">0.020\\,\\mathrm m</span> thick. Their conductivities from left to right are <span class=\"fl-inline\">2.0</span> and <span class=\"fl-inline\">6.0\\,\\mathrm{W/(m\\,K)}</span>. The outer faces stay at <span class=\"fl-inline\">360</span> and <span class=\"fl-inline\">300\\,\\mathrm K</span>, respectively. In steady one-dimensional conduction with no internal heating, find the interface temperature and both slopes.</p><p><b>Solution.</b> Balance a thin pillbox around the junction. No energy is stored or created, so the rightward heat flux <span class=\"fl-inline\">H</span> must be the same on both sides. Perfect contact also gives one interface temperature <span class=\"fl-inline\">T_i</span>.</p><span class=\"fl-display\">H=\\kappa_1\\frac{360-T_i}{0.020}=\\kappa_2\\frac{T_i-300}{0.020}</span><p>Here the temperatures and thicknesses are inserted in SI units. Rearranging gives</p><span class=\"fl-display\">T_i=\\frac{2(360)+6(300)}{2+6}\\,\\mathrm K=315\\,\\mathrm K.</span><p>The two temperature drops are <span class=\"fl-inline\">45</span> and <span class=\"fl-inline\">15\\,\\mathrm K</span>. Dividing the signed changes by the thickness gives slopes <span class=\"fl-inline\">-2250</span> and <span class=\"fl-inline\">-750\\,\\mathrm{K/m}</span>. Either side gives <span class=\"fl-inline\">H=-\\kappa T_x=4500\\,\\mathrm{W/m^2}</span>. The slope jumps but the flux is continuous.</p>"
    },

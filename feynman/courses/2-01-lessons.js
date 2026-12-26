@@ -110,7 +110,7 @@ Feynman.add('2-01', 'lessons', [
     "kind": "alert"
    },
    {
-    "heading": "Worked Example · Measuring two fields by reversing the probe",
+    "heading": "Worked Example 4A · Measuring two fields by reversing the probe",
     "kind": "example",
     "body": "<p>A positive probe has charge <span class=\"fl-inline\">2.0\\,\\mathrm{nC}</span>. At the same point in steady fields its measured forces for opposite speeds <span class=\"fl-inline\">v=1000\\,\\mathrm{m/s}</span> along <span class=\"fl-inline\">x</span> are</p><span class=\"fl-display\">\\mathbf F_+=(6,-2,4)\\,\\mathrm{nN},\\qquad \\mathbf F_-=(6,10,4)\\,\\mathrm{nN}.</span><p>Find <span class=\"fl-inline\">\\mathbf E</span> and as much of <span class=\"fl-inline\">\\mathbf B</span> as these data determine.</p><p><b>Solution.</b> Adding the trials cancels the magnetic term. Subtracting them cancels the electric term. Since a nanonewton divided by a nanocoulomb is a newton per coulomb,</p><span class=\"fl-display\">\\mathbf E=\\frac{\\mathbf F_++\\mathbf F_-}{2q}=(3,2,2)\\,\\mathrm{N/C},</span><span class=\"fl-display\">v\\hat{\\mathbf x}\\times\\mathbf B=\\frac{\\mathbf F_+-\\mathbf F_-}{2q}</span><span class=\"fl-display\">=(0,-3,0)\\,\\mathrm{N/C}.</span><p>The components of <span class=\"fl-inline\">v\\hat{\\mathbf x}\\times\\mathbf B</span> are <span class=\"fl-inline\">(0,-vB_z,vB_y)</span>. Thus <span class=\"fl-inline\">B_z=3.0\\,\\mathrm{mT}</span> and <span class=\"fl-inline\">B_y=0</span>. Both trials are blind to <span class=\"fl-inline\">B_x</span> because that component is parallel to the velocity. The average force <span class=\"fl-inline\">(6,4,4)\\,\\mathrm{nN}</span> is what a stationary probe of this charge would feel.</p>"
    },
@@ -292,7 +292,7 @@ Feynman.add('2-01', 'lessons', [
     "kind": "alert"
    },
    {
-    "heading": "Worked Example · Where a reflected pulse sends momentum",
+    "heading": "Worked Example 10A · Where a reflected pulse sends momentum",
     "kind": "example",
     "body": "<p>A light pulse in vacuum carries energy <span class=\"fl-inline\">U=3.0\\,\\mathrm{mJ}</span> and hits a stationary surface at normal incidence along <span class=\"fl-inline\">+x</span>. The surface reflects <span class=\"fl-inline\">60\\%</span> of the energy directly backward and absorbs the rest. Find the energy absorbed and the impulse delivered during the pulse. Neglect recoil energy and later thermal emission.</p><p><b>Solution.</b> The reflected energy is <span class=\"fl-inline\">0.60U</span>, leaving <span class=\"fl-inline\">0.40U=1.2\\,\\mathrm{mJ}</span> in the surface. For the impulse, keep the direction of the reflected momentum.</p><span class=\"fl-display\">p_{\\rm in}=\\frac Uc,\\qquad p_{\\rm out}=-\\frac{0.60U}{c}</span><p>The momentum gained by the surface is what the light loses.</p><span class=\"fl-display\">J_x=p_{\\rm in}-p_{\\rm out}=\\frac{1.60U}{c}</span><span class=\"fl-display\">=\\frac{1.60(3.0\\times10^{-3})}{3.0\\times10^8}\\,\\mathrm{N\\,s}</span><span class=\"fl-display\">=1.6\\times10^{-11}\\,\\mathrm{N\\,s}</span><p>Complete absorption would transfer <span class=\"fl-inline\">U/c</span> and perfect reflection <span class=\"fl-inline\">2U/c</span>. The calculated impulse lies between those limits even though the surface absorbed less than half the energy.</p>"
    },
