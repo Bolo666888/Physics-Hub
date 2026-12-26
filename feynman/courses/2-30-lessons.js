@@ -129,7 +129,7 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Microscopic collisions provide repeated trials. An incorrectly placed or weakly bonded particle is more likely to leave; a particle at a kink or step gains more neighbors and is retained longer. Repetition biases the interface toward the low-free-energy ordered state. Nucleation introduces an initial competition between bulk free-energy gain and surface-energy cost.</p>",
+    "body": "<p>Treat a small patch of an existing interface as moving forward or backward by <span class=\"fl-inline\">a_0</span> when an attachment or detachment event occurs. If the effective event rates are <span class=\"fl-inline\">k_+</span> and <span class=\"fl-inline\">k_-</span> per patch, then in a short time <span class=\"fl-inline\">dt</span> the expected change in position is</p><span class=\"fl-display\">\\langle dx\\rangle=a_0 k_+dt-a_0 k_-dt.</span><p>Equal rates give zero mean velocity even with many events. For a reversible elementary step, the forward and reverse rate ratio reflects the free-energy change of that step, including the material reservoir. An atom at a ledge or kink can form additional bonds, changing its probability of detaching.</p><p>Starting a new crystal also creates an interface. For a spherical region, increasing the radius by <span class=\"fl-inline\">dr</span> creates area <span class=\"fl-inline\">8\\pi r\\,dr</span> and converts volume <span class=\"fl-inline\">4\\pi r^2\\,dr</span>. If surface energy costs <span class=\"fl-inline\">\\gamma</span> per area and the bulk solid gains <span class=\"fl-inline\">\\Delta g</span> per volume, the incremental free-energy change is</p><span class=\"fl-display\">d(\\Delta G)=(8\\pi r\\gamma-4\\pi r^2\\Delta g)\\,dr.</span><p>For a small radius the surface cost dominates. For a large one the volume term wins. The sign of this increment decides which change lowers the free energy locally.</p>",
     "heading": "Derivation"
    },
    {
@@ -163,6 +163,12 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The radius halves. Inserting <span class=\"fl-inline\">r_*</span> into the original free energy gives</p><span class=\"fl-display\">\\Delta G_*=\\frac{16\\pi\\gamma^3}{3(\\Delta g)^2}.</span><p>The barrier drops by a factor of four. This strong dependence helps explain how a modest change in conditions can greatly change the rate of appearance of stable nuclei.</p>"
+   },
+   {
+    "heading": "Self-check · Lowering the energy of an embryo",
+    "kind": "check",
+    "body": "<p>A spherical embryo has reached the critical radius <span class=\"fl-inline\">r_*=2\\gamma/\\Delta g</span> in the worked example. At what <b>larger</b> radius does its total formation free energy first return to zero? Between the two radii, would adding a layer lower the free energy?</p>",
+    "answer": "<p>Factor the expression for the total change and exclude <span class=\"fl-inline\">r=0</span>.</p><span class=\"fl-display\">\\Delta G=4\\pi r^2\\left(\\gamma-\\frac{r\\Delta g}{3}\\right)</span><span class=\"fl-display\">r_{\\rm zero}=\\frac{3\\gamma}{\\Delta g}=\\tfrac32 r_*</span><p>For <span class=\"fl-inline\">r_*=10\\,\\mathrm{nm}</span> this gives <span class=\"fl-inline\">15\\,\\mathrm{nm}</span>. Between those radii the energy is positive relative to the initial fluid but its slope is negative. Further growth already lowers the energy.</p>"
    }
   ]
  },
@@ -179,7 +185,7 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Count each corner as one eighth and each face center as one half of a conventional cell. In close packing, a third layer can occupy sites aligned with the first layer or the complementary hollows. Both choices give coordination number twelve and the same ideal packing fraction, but their translational symmetry differs. Body-centered cubic has coordination eight and a lower hard-sphere packing fraction.</p>",
+    "body": "<p>Count a corner site as one eighth of a conventional cube and a face site as one half. For equal touching spheres of radius <span class=\"fl-inline\">R</span>, the contact direction then sets the cell edge <span class=\"fl-inline\">a</span>. In a body-centered cube, two corners and the center lie along a body diagonal, so <span class=\"fl-inline\">\\sqrt3\\,a=4R</span>. Two spheres per volume <span class=\"fl-inline\">a^3</span> give</p><span class=\"fl-display\">\\eta_{\\rm bcc}=\\frac{2(4\\pi R^3/3)}{a^3}=\\frac{\\pi\\sqrt3}{8}\\approx0.680.</span><p>In a face-centered cube contact is along a face diagonal, giving <span class=\"fl-inline\">\\sqrt2\\,a=4R</span>. Four spheres per conventional cube now yield</p><span class=\"fl-display\">\\eta_{\\rm fcc}=\\frac{4(4\\pi R^3/3)}{a^3}=\\frac{\\pi}{3\\sqrt2}\\approx0.740.</span><p>A body-centered site has eight nearest neighbors. A close-packed site has six in its layer, three above and three below. Placing the third layer over the first gives an <span class=\"fl-inline\">ABA</span> sequence. Choosing the remaining hollows gives <span class=\"fl-inline\">ABC</span>. The vertical spacing and area per atom in a layer are identical for the two close packings.</p>",
     "heading": "Derivation"
    },
    {
@@ -213,6 +219,17 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. The mass and cell volume determine how many atoms there are under the stated composition assumption. Several arrangements can put four atoms in the same cell. Distinguishing them requires position-sensitive evidence such as diffraction intensities and systematic missing reflections.</p>"
+   },
+   {
+    "heading": "Worked Example · Derive the ideal height of a hexagonal cell",
+    "kind": "example",
+    "body": "<p>In a close-packed layer the center spacing is <span class=\"fl-inline\">a=2R</span>. A sphere in the next layer touches three spheres whose centers form an equilateral triangle. Find the height <span class=\"fl-inline\">h</span> between the layers and the axial repeat <span class=\"fl-inline\">c</span> for <span class=\"fl-inline\">ABAB</span> stacking.</p><p><b>Solution.</b> The upper center projects onto the centroid of the triangle. Its projected distance to a lower vertex is two thirds of the median, <span class=\"fl-inline\">a/\\sqrt3</span>. The full center-to-center separation is <span class=\"fl-inline\">a</span>. Use the right triangle.</p><span class=\"fl-display\">h^2+\\frac{a^2}{3}=a^2,\\qquad h=a\\sqrt{\\frac23}</span><p>Returning from an <span class=\"fl-inline\">A</span> layer to the next <span class=\"fl-inline\">A</span> layer takes two such steps.</p><span class=\"fl-display\">\\frac ca=\\frac{2h}{a}=\\sqrt{\\frac83}\\approx1.633</span><p>This is the hard-sphere value. Crystal symmetry alone allows other axial ratios.</p>"
+   },
+   {
+    "heading": "Self-check · Recover the packing fraction from one layer",
+    "kind": "check",
+    "body": "<p>A triangular layer assigns area <span class=\"fl-inline\">a^2\\sin60^\\circ</span> to each center. Use the layer separation from the worked example to compute volume per sphere and the packing fraction. Does switching from <span class=\"fl-inline\">ABAB</span> to <span class=\"fl-inline\">ABCABC</span> alter either number?</p>",
+    "answer": "<p>Multiply the area per center by one layer spacing.</p><span class=\"fl-display\">V_{\\rm per\\ site}=\\frac{\\sqrt3}{2}a^2\\,a\\sqrt{2/3}=\\frac{a^3}{\\sqrt2}</span><p>A sphere has volume <span class=\"fl-inline\">(4\\pi/3)(a/2)^3=\\pi a^3/6</span>. The ratio is <span class=\"fl-inline\">\\pi/(3\\sqrt2)</span>. The registration of the third layer changes the repeat sequence while preserving the spacing, area and fraction.</p>"
    }
   ]
  },
