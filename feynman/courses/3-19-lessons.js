@@ -51,7 +51,7 @@ Feynman.add('3-19', 'lessons', [
     "heading": "Self-check - A deliberately light nucleus",
     "kind": "check",
     "body": "<p>Keep the Coulomb strength fixed but choose a hypothetical nucleus with mass <span class=\"fl-inline\">M=9m_e</span>. Compared with a fixed nucleus, what factors multiply the radius scale and the frequency of the same spectral line?</p>",
-    "answer": "<p>The reduced mass is <span class=\"fl-inline\">\\mu=9m_e/10</span>. The radius scale grows by <span class=\"fl-inline\">m_e/\\mu=10/9</span>. Every Coulomb energy difference, and hence the transition frequency, is multiplied by <span class=\"fl-inline\">\\mu/m_e=9/10</span>. Their product remains unchanged. This comparison uses internal energies and ignores recoil from emission of the photon itself.</p>"
+    "answer": "<p>Separating the center of mass replaces <span class=\"fl-inline\">m_e</span> in the internal problem by the reduced mass <span class=\"fl-inline\">\\mu=m_e M/(m_e+M)=9m_e/10</span>. For fixed Coulomb strength the radius scale varies inversely with <span class=\"fl-inline\">\\mu</span>, while every energy difference is proportional to <span class=\"fl-inline\">\\mu</span>.</p><span class=\"fl-display\">\\frac{a}{a_\\infty}=\\frac{m_e}{\\mu}=\\frac{10}{9},\\qquad \\frac{\\nu}{\\nu_\\infty}=\\frac{\\mu}{m_e}=\\frac9{10}.</span><p>Here the subscript <span class=\"fl-inline\">\\infty</span> denotes a fixed nucleus. The product <span class=\"fl-inline\">a\\nu</span> is unchanged in this comparison of internal levels, which omits recoil from emission of the photon itself.</p>"
    }
   ]
  },
@@ -163,7 +163,7 @@ Feynman.add('3-19', 'lessons', [
     "heading": "Self-check - Is the stretched state parallel to the axis?",
     "kind": "check",
     "body": "<p>Prepare the largest positive projection of a <span class=\"fl-inline\">4f</span> orbital. What fraction of its squared angular momentum lies in <span class=\"fl-inline\">L_z^2</span>? How does this fraction change for a general stretched state with <span class=\"fl-inline\">\\ell&gt;0</span>?</p>",
-    "answer": "<p>An <span class=\"fl-inline\">f</span> orbital has <span class=\"fl-inline\">\\ell=3</span> and the stretched state has <span class=\"fl-inline\">m=3</span>. The two eigenvalues are <span class=\"fl-inline\">L^2=12\\hbar^2</span> and <span class=\"fl-inline\">L_z^2=9\\hbar^2</span>, so the fraction is <span class=\"fl-inline\">3/4</span>. In general it is <span class=\"fl-inline\">\\ell^2/[\\ell(\\ell+1)]=\\ell/(\\ell+1)</span>. It approaches one for large <span class=\"fl-inline\">\\ell</span> but leaves transverse spread at every finite <span class=\"fl-inline\">\\ell&gt;0</span>.</p>"
+    "answer": "<p>A <span class=\"fl-inline\">4f</span> orbital has <span class=\"fl-inline\">\\ell=3</span>. At maximum positive projection <span class=\"fl-inline\">m=3</span>, so <span class=\"fl-inline\">L_z^2</span> has eigenvalue <span class=\"fl-inline\">9\\hbar^2</span> and <span class=\"fl-inline\">L^2</span> has eigenvalue <span class=\"fl-inline\">12\\hbar^2</span>. The fraction is <span class=\"fl-inline\">3/4</span>. For any stretched state with <span class=\"fl-inline\">\\ell&gt;0</span>,</p><span class=\"fl-display\">\\frac{\\langle L_z^2\\rangle}{\\langle L^2\\rangle}=\\frac{\\ell^2}{\\ell(\\ell+1)}=\\frac{\\ell}{\\ell+1}.</span><p>The fraction approaches one as <span class=\"fl-inline\">\\ell</span> grows. The remaining transverse contribution <span class=\"fl-inline\">\\langle L_x^2+L_y^2\\rangle=\\ell\\hbar^2</span> is positive for every such state.</p>"
    }
   ]
  },
@@ -269,7 +269,7 @@ Feynman.add('3-19', 'lessons', [
     "body": "<p>Does a sphere of radius <span class=\"fl-inline\">a_0</span> contain most of the probability? Reuse the integral with its new lower limit.</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>At <span class=\"fl-inline\">r=a_0</span> the variable <span class=\"fl-inline\">u</span> equals 2. The outside probability is <span class=\"fl-inline\">(1+2+2)e^{-2}\\simeq0.677</span>. Only about 32.3 percent lies inside. The most probable radial distance and the radius containing half of all observations are different statistics.</p>"
+    "answer": "<p>No. For the boundary <span class=\"fl-inline\">r=a_0</span>, the variable <span class=\"fl-inline\">u=2r/a_0</span> starts at <span class=\"fl-inline\">2</span> in the outside integral.</p><span class=\"fl-display\">P(r&gt;a_0)=\\frac12\\int_2^\\infty u^2e^{-u}\\,du=\\frac{2^2+2(2)+2}{2}e^{-2}=5e^{-2}.</span><p>The outside probability is about <span class=\"fl-inline\">0.677</span>, leaving only <span class=\"fl-inline\">32.3\\%</span> inside. The radial probability density peaks at <span class=\"fl-inline\">a_0</span>, but the radius enclosing half the probability is larger.</p>"
    },
    {
     "heading": "Self-check - Stationary but without definite parity",
@@ -325,7 +325,7 @@ Feynman.add('3-19', 'lessons', [
     "body": "<p>A p subshell now has four electrons. How many occupation patterns does it have? Can all four spins point up?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>Choose the two unoccupied states out of six, giving <span class=\"fl-inline\">\\binom62=15</span> patterns again. Only three spin-up states exist, one for each <span class=\"fl-inline\">m</span>. At least one electron must therefore carry the down projection for this chosen axis.</p>"
+    "answer": "<p>The three possible <span class=\"fl-inline\">m</span> values each admit two spin directions. Choosing four occupied states from these six is equivalent to specifying the two holes.</p><span class=\"fl-display\">\\binom64=\\binom62=\\frac{6\\cdot5}{2}=15.</span><p>Only three states have spin up along the chosen axis. Four electrons therefore require at least one down projection and at least one doubly occupied spatial orbital.</p>"
    },
    {
     "heading": "Self-check - Counting pair energies",
