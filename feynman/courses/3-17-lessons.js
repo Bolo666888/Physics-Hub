@@ -51,7 +51,7 @@ Feynman.add('3-17', 'lessons', [
     "heading": "Self-check - A swap label and its energy",
     "kind": "check",
     "body": "<p>Return to the two equivalent sites with <span class=\"fl-inline\">\\delta=0</span> and <span class=\"fl-inline\">J&gt;0</span>. Which energies belong to the symmetric and antisymmetric combinations of site kets? Can a state prepared with one swap label evolve into the other?</p>",
-    "answer": "<p>On the symmetric combination <span class=\"fl-inline\">Q=+1</span> and on the antisymmetric combination <span class=\"fl-inline\">Q=-1</span>. Here <span class=\"fl-inline\">H=E_0I-JQ</span>, so their energies are <span class=\"fl-inline\">E_0-J</span> and <span class=\"fl-inline\">E_0+J</span> respectively. Since <span class=\"fl-inline\">H</span> commutes with <span class=\"fl-inline\">Q</span>, evolution preserves the swap label. A localized input can move because it initially contains both labels.</p>"
+    "answer": "<p>The symmetric and antisymmetric kets have swap eigenvalues <span class=\"fl-inline\">q=+1</span> and <span class=\"fl-inline\">q=-1</span>. Apply <span class=\"fl-inline\">H=E_0I-JQ</span> to either one.</p><span class=\"fl-display\">H|q\\rangle=(E_0-Jq)|q\\rangle,\\qquad E_{\\rm s}=E_0-J,\\quad E_{\\rm a}=E_0+J.</span><p>Each acquires only its own phase. Since <span class=\"fl-inline\">[H,Q]=0</span>, neither evolves into the other. A localized input can move between sites because it contains both swap labels and their phases evolve at different rates.</p>"
    }
   ]
  },
@@ -107,7 +107,7 @@ Feynman.add('3-17', 'lessons', [
     "heading": "Self-check - Parity of a traveling wave",
     "kind": "check",
     "body": "<p>On a symmetric periodic interval take the normalized wave <span class=\"fl-inline\">e^{ikx}/\\sqrt L</span> with <span class=\"fl-inline\">k=2\\pi/L</span>. Its density is even. Does the wave have a definite parity? What are its probabilities for the even and odd outcomes?</p>",
-    "answer": "<p>Inversion maps <span class=\"fl-inline\">k</span> to <span class=\"fl-inline\">-k</span>, an orthogonal mode here. The original wave contains <span class=\"fl-inline\">\\cos(kx)/\\sqrt L</span> and <span class=\"fl-inline\">i\\sin(kx)/\\sqrt L</span> with equal integrated weights <span class=\"fl-inline\">1/2</span>. It has no definite parity despite its constant density.</p>"
+    "answer": "<p>Inversion changes <span class=\"fl-inline\">e^{ikx}</span> into the orthogonal periodic mode <span class=\"fl-inline\">e^{-ikx}</span>. The original wave is therefore not a parity eigenstate. Add and subtract the two modes to form its parity components.</p><span class=\"fl-display\">\\psi_{\\rm even}=\\frac{\\cos(kx)}{\\sqrt L},\\qquad \\psi_{\\rm odd}=\\frac{i\\sin(kx)}{\\sqrt L}.</span><p>Over one period both <span class=\"fl-inline\">\\cos^2(kx)</span> and <span class=\"fl-inline\">\\sin^2(kx)</span> integrate to <span class=\"fl-inline\">L/2</span>. The outcome probabilities are consequently <span class=\"fl-inline\">1/2</span> each. The constant density hides the phase change under inversion.</p>"
    }
   ]
  },
@@ -163,7 +163,7 @@ Feynman.add('3-17', 'lessons', [
     "heading": "Self-check - Moving a wave by half a wavelength",
     "kind": "check",
     "body": "<p>A superposition contains a uniform component and a component <span class=\"fl-inline\">e^{ikx}</span> with <span class=\"fl-inline\">k&gt;0</span>. Actively translate the packet by <span class=\"fl-inline\">\\pi/k</span>. Which amplitude changes sign, and what happens to the positions of the interference maxima?</p>",
-    "answer": "<p>The uniform component has zero momentum and gains no phase. The other component gains <span class=\"fl-inline\">e^{-ik(\\pi/k)}=-1</span>. Their relative phase changes by <span class=\"fl-inline\">\\pi</span>. Maxima move by half a wavelength into the former minima, even though the two momentum probabilities stay fixed.</p>"
+    "answer": "<p>An active displacement <span class=\"fl-inline\">a</span> sends <span class=\"fl-inline\">\\psi(x)</span> to <span class=\"fl-inline\">\\psi(x-a)</span>. For <span class=\"fl-inline\">a=\\pi/k</span> the zero-momentum coefficient stays fixed while the second term acquires the phase <span class=\"fl-inline\">e^{-ika}=-1</span>.</p><span class=\"fl-display\">C_0+C_ke^{ikx}\\quad\\longrightarrow\\quad C_0-C_ke^{ikx}.</span><p>The interference term in the density changes sign. Maxima shift by half a wavelength into the former minima while the two momentum probabilities stay fixed.</p>"
    }
   ]
  },
@@ -219,7 +219,7 @@ Feynman.add('3-17', 'lessons', [
     "heading": "Self-check - Inferring polarization from torque",
     "kind": "check",
     "body": "<p>A circular analyzer passes three times as much power into its right port as its left. What torque would the whole beam give a perfect absorber? Could that measurement alone establish a definite relative phase?</p>",
-    "answer": "<p>The two fractions are <span class=\"fl-inline\">3/4</span> and <span class=\"fl-inline\">1/4</span>. The absorber receives <span class=\"fl-inline\">(3/4-1/4)P/\\omega=P/(2\\omega)</span>. The torque depends only on those fractions. Changing the phase or randomizing it leaves this result unchanged.</p>"
+    "answer": "<p>A power ratio <span class=\"fl-inline\">3:1</span> gives <span class=\"fl-inline\">P_R=3P/4</span> and <span class=\"fl-inline\">P_L=P/4</span>. With the lesson’s sign convention, right and left photons deliver opposite angular momenta to the absorber.</p><span class=\"fl-display\">\\mathcal T_z=\\hbar\\left(\\frac{P_R}{\\hbar\\omega}-\\frac{P_L}{\\hbar\\omega}\\right)=\\frac{P}{2\\omega}.</span><p>The torque measures the difference of the two powers. A fixed relative phase and a random phase give the same torque for these powers, so this measurement alone cannot establish coherence.</p>"
    }
   ]
  },
@@ -275,7 +275,7 @@ Feynman.add('3-17', 'lessons', [
     "heading": "Self-check - Unequal detector efficiencies",
     "kind": "check",
     "body": "<p>A fully polarized sample gives 480 events in a narrow bin around <span class=\"fl-inline\">\\theta=0</span> and 300 in a matching bin around <span class=\"fl-inline\">\\pi</span>. The efficiencies are 80% and 50% respectively. Neglect the bin widths. What do these data imply for <span class=\"fl-inline\">\\alpha</span>?</p>",
-    "answer": "<p>Divide each count by its own efficiency before comparing the directions. Both corrected yields are 600, so <span class=\"fl-inline\">\\alpha=(600-600)/(600+600)=0</span> at this precision. These data alone cannot establish parity conservation. A zero value for one angular correlation leaves other tests open.</p>"
+    "answer": "<p>Correct the yields separately. The forward bin gives <span class=\"fl-inline\">480/0.80=600</span> and the backward bin gives <span class=\"fl-inline\">300/0.50=600</span>. The narrow bins sample <span class=\"fl-inline\">\\cos\\theta=+1</span> and <span class=\"fl-inline\">-1</span>, so their yields are proportional to <span class=\"fl-inline\">1+\\alpha</span> and <span class=\"fl-inline\">1-\\alpha</span>.</p><span class=\"fl-display\">\\widehat\\alpha=\\frac{N_F-N_B}{N_F+N_B}=\\frac{600-600}{600+600}=0.</span><p>There is no hemisphere averaging factor here. The estimate is consistent with zero asymmetry in this correlation, which by itself cannot establish parity conservation.</p>"
    }
   ]
  },
