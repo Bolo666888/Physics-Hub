@@ -255,48 +255,48 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Which is the spacetime position four-vector in the convention used here?</p>",
+   "prompt": "<p>Which spacetime position four-vector and metric match the time-first, time-positive convention used here?</p>",
    "choices": [
-    "<i>(t/c,x,y,z)</i>",
-    "<i>(ct<sup>2</sup>,x<sup>2</sup>,y<sup>2</sup>,z<sup>2</sup>)</i>",
-    "<i>(x,y,z,ct)</i> with Euclidean norm",
-    "<i>(ct,x,y,z)</i> with a Minkowski norm"
+    "<span class=\"fl-inline\">(t/c,x,y,z)</span>",
+    "<span class=\"fl-inline\">(ct^2,x^2,y^2,z^2)</span>",
+    "<span class=\"fl-inline\">(x,y,z,ct)</span> with a Euclidean metric",
+    "<span class=\"fl-inline\">(ct,x,y,z)</span> with a Minkowski metric"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>For a massive particle, four-velocity is</p>",
+   "prompt": "<p>For a particle of positive rest mass with velocity <span class=\"fl-inline\">\\mathbf v</span>, which expression is its four-velocity in time-first coordinates?</p>",
    "choices": [
-    "<i>(c,</i><b><i>v</i></b><i>)</i>.",
-    "<i>γ(c,</i><b><i>v</i></b><i>)</i>.",
-    "<i>(γ c,</i><b><i>v</i></b><i>)</i>.",
-    "<i>(c/γ,γ</i><b><i>v</i></b><i>)</i>."
+    "<span class=\"fl-inline\">(c,\\mathbf v)</span>",
+    "<span class=\"fl-inline\">\\gamma(c,\\mathbf v)</span>",
+    "<span class=\"fl-inline\">(\\gamma c,\\mathbf v)</span>",
+    "<span class=\"fl-inline\">(c/\\gamma,\\gamma\\mathbf v)</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Which relation is satisfied by a particle's four-momentum?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">p=|\\mathbf p|</span>, which relation between total energy, momentum and invariant mass holds for a free particle at any allowed momentum?</p>",
    "choices": [
-    "<i>E<sup>2</sup>+p<sup>2</sup>c<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i>",
-    "<i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i>",
-    "<i>E-pc=mc<sup>2</sup></i>",
-    "<i>E=pc</i> for every particle"
+    "<span class=\"fl-inline\">E^2+p^2c^2=m^2c^4</span>",
+    "<span class=\"fl-inline\">E^2-p^2c^2=m^2c^4</span>",
+    "<span class=\"fl-inline\">E-pc=mc^2</span>",
+    "<span class=\"fl-inline\">E=pc</span> for every particle"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>The relativistic momentum of a particle with invariant mass <i>m</i> is</p>",
+   "prompt": "<p>What is the three-momentum of a particle with positive invariant mass <span class=\"fl-inline\">m</span> and velocity <span class=\"fl-inline\">\\mathbf v</span>?</p>",
    "choices": [
-    "<i>m</i><b><i>v</i></b><i>/γ</i>.",
-    "<i>m</i><b><i>v</i></b>.",
-    "<i>γ m</i><b><i>v</i></b>.",
-    "<i>γ mc<sup>2</sup></i>."
+    "<span class=\"fl-inline\">m\\mathbf v/\\gamma</span>",
+    "<span class=\"fl-inline\">m\\mathbf v</span>",
+    "<span class=\"fl-inline\">\\gamma m\\mathbf v</span>",
+    "<span class=\"fl-inline\">\\gamma mc^2</span>"
    ],
    "section": "8"
   },
@@ -306,7 +306,7 @@ Feynman.add('1-15', 'practice', {
    "prompt": "<p>Why does relativistic momentum reduce to classical momentum at low speed?</p>",
    "choices": [
     "<i>c</i> becomes infinite experimentally.",
-    "<i>γ→1</i> as <i>v/c→0</i>.",
+    "<span class=\"fl-inline\">\\gamma\\to1</span> as <span class=\"fl-inline\">v/c\\to0</span>.",
     "Invariant mass approaches zero.",
     "Time dilation cancels velocity."
    ],
@@ -315,11 +315,11 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Which expression is total relativistic energy?</p>",
+   "prompt": "<p>Which formula gives the total energy of a free particle of positive invariant mass <span class=\"fl-inline\">m</span>?</p>",
    "choices": [
-    "<i>E=γ mc<sup>2</sup></i>",
-    "<i>E=(γ-1)mc<sup>2</sup></i>",
-    "<i>E=pc</i> for a massive particle at rest",
+    "<span class=\"fl-inline\">E=\\gamma mc^2</span>",
+    "<span class=\"fl-inline\">E=(\\gamma-1)mc^2</span>",
+    "<span class=\"fl-inline\">E=pc</span> for a massive particle at rest",
     "<span class=\"fl-inline\">E=\\tfrac12mv^2</span> at all speeds"
    ],
    "section": "8"
@@ -327,9 +327,9 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>An electron gains kinetic energy equal to its rest energy. What is <i>γ</i>?</p>",
+   "prompt": "<p>An electron starts at rest and gains kinetic energy equal to its rest energy. What is its final Lorentz factor <span class=\"fl-inline\">\\gamma</span>?</p>",
    "choices": [
-    "<i>1/√(2)</i>",
+    "<span class=\"fl-inline\">1/\\sqrt2</span>",
     "<i>1</i>",
     "<i>2</i>",
     "<i>3</i>"

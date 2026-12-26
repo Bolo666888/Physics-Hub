@@ -212,9 +212,9 @@ Feynman.add('1-15', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 8,
-  "why": "<p><i>x<sup>μ</sup>=(ct,x,y,z)</i> and the Minkowski metric supplies the invariant norm.</p><p><b>Diagnostic note.</b> All four components must have common dimensions, and the metric sign distinguishes spacetime geometry from ordinary four-dimensional Euclidean space.</p>",
+  "why": "<p>Multiplying the time coordinate by <span class=\"fl-inline\">c</span> makes each component a length. Under a boost the time component and the longitudinal coordinate mix linearly. Their squares enter with opposite signs.</p><span class=\"fl-display\">x^\\mu=(ct,x,y,z),</span><span class=\"fl-display\">x^\\mu x_\\mu=c^2t^2-x^2-y^2-z^2.</span><p>A light pulse leaving the origin has zero value of this quadratic form even when its coordinates are nonzero.</p>",
   "other": {
-   "A": "<p><i>t/c</i> has the wrong dimensions to join spatial components.</p>",
+   "A": "<p>Dividing a time by a speed gives units of time squared per length. To express time in length units, multiply by <span class=\"fl-inline\">c</span>.</p>",
    "B": "<p>Squared coordinates are not components of a linear four-vector.</p>",
    "C": "<p>Component ordering can vary by convention, but the norm is not Euclidean.</p>"
   }
@@ -222,47 +222,47 @@ Feynman.add('1-15', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 9,
-  "why": "<p><i>U<sup>μ</sup>=dx<sup>μ</sup>/dτ=γ(c,</i><b><i>v</i></b><i>)</i>.</p><p><b>Diagnostic note.</b> Four-velocity is defined only for timelike paths because a massive particle has nonzero proper time.</p>",
+  "why": "<p>Differentiate the spacetime position with respect to the massive particle's proper time. The chain rule multiplies every coordinate-time derivative by the same factor.</p><span class=\"fl-display\">U^\\mu=\\frac{dx^\\mu}{dt}\\frac{dt}{d\\tau}=\\gamma(c,\\mathbf v).</span><p>Its squared norm is <span class=\"fl-inline\">\\gamma^2(c^2-v^2)=c^2</span> in every frame. A light ray has <span class=\"fl-inline\">d\\tau=0</span>, so this definition cannot assign it a four-velocity.</p>",
   "other": {
    "A": "<p>Differentiation with respect to coordinate time would miss the factor <i>dt/dτ=γ</i>.</p>",
    "C": "<p>Only multiplying the temporal component breaks four-vector transformation.</p>",
-   "D": "<p>The factors are reversed and do not give invariant norm <i>c<sup>2</sup></i>.</p>"
+   "D": "<p>The temporal derivative is <span class=\"fl-inline\">d(ct)/d\\tau=\\gamma c</span>. Replacing it by <span class=\"fl-inline\">c/\\gamma</span> spoils the invariant norm as soon as <span class=\"fl-inline\">v</span> is nonzero.</p>"
   }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The four-momentum norm gives <i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=m<sup>2</sup>c<sup>4</sup></i>.</p><p><b>Diagnostic note.</b> Set <i>p=0</i> to recover <i>E=mc<sup>2</sup></i>, or set <i>m=0</i> to recover <i>E=pc</i>.</p>",
+  "why": "<p>The four-momentum is <span class=\"fl-inline\">P^\\mu=(E/c,\\mathbf p)</span>. Its invariant squared norm equals <span class=\"fl-inline\">m^2c^2</span>, as seen by evaluating it in the rest frame of a massive particle.</p><span class=\"fl-display\">\\frac{E^2}{c^2}-p^2=m^2c^2,</span><span class=\"fl-display\">E^2-p^2c^2=m^2c^4.</span><p>The massless limit gives <span class=\"fl-inline\">E=pc</span> for positive energy. For a massive particle with <span class=\"fl-inline\">p=mc</span> the energy is <span class=\"fl-inline\">\\sqrt2\\,mc^2</span>.</p>",
   "other": {
    "A": "<p>The plus sign is Euclidean and does not match the chosen Minkowski signature.</p>",
-   "C": "<p>This linear expression is neither the invariant norm nor dimensionally a general rest-energy relation.</p>",
+   "C": "<p>The units agree, and the expression even fits the rest and massless limits. At <span class=\"fl-inline\">p=mc</span> with <span class=\"fl-inline\">m&gt;0</span>, it predicts <span class=\"fl-inline\">2mc^2</span> instead of <span class=\"fl-inline\">\\sqrt2\\,mc^2</span>.</p>",
    "D": "<p><i>E=pc</i> applies to a massless particle, not every particle.</p>"
   }
  },
  "MCQ-25": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Lorentz-compatible momentum is <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>.</p><p><b>Diagnostic note.</b> Units distinguish energy from momentum: energy divided by <i>c</i> has momentum units and forms the temporal four-momentum component.</p>",
+  "why": "<p>Multiply the four-velocity by the invariant mass. Identify the time component with <span class=\"fl-inline\">E/c</span> and the three spatial components with the ordinary momentum vector.</p><span class=\"fl-display\">(E/c,\\mathbf p)=m\\gamma(c,\\mathbf v).</span><p>Thus <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v</span>. At fixed positive mass the momentum grows without bound as <span class=\"fl-inline\">v</span> approaches <span class=\"fl-inline\">c</span>.</p>",
   "other": {
-   "A": "<p>Dividing by <i>γ</i> moves momentum farther from high-speed collision evidence.</p>",
-   "B": "<p><i>m</i><b><i>v</i></b> is only the low-speed approximation.</p>",
-   "D": "<p><i>γ mc<sup>2</sup></i> is total energy, a scalar component of four-momentum, not the spatial momentum vector.</p>"
+   "A": "<p>This expression would fall back to zero as <span class=\"fl-inline\">v\\to c</span>, even though the particle's energy and momentum increase without bound.</p>",
+   "B": "<p>At <span class=\"fl-inline\">0.60c</span> the Lorentz factor is <span class=\"fl-inline\">1.25</span>. The classical expression already underestimates the actual momentum by 20% of its value.</p>",
+   "D": "<p>The expression <span class=\"fl-inline\">\\gamma mc^2</span> gives energy. Dividing it by <span class=\"fl-inline\">c</span> gives the temporal component of four-momentum.</p>"
   }
  },
  "MCQ-26": {
   "answer": "B",
   "page": 9,
-  "why": "<p>For <span class=\"fl-inline\">\\beta=v/c\\ll1</span> the expansion <span class=\"fl-inline\">\\gamma=1+\\tfrac12\\beta^2+\\cdots</span> gives <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v\\simeq m\\mathbf v</span>. The fractional correction is of order <span class=\"fl-inline\">v^2/c^2</span>.</p><p><b>Diagnostic note.</b> A successful deeper theory reproduces an older theory in its tested domain rather than making unrelated low-speed predictions.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\beta=v/c</span> and expand the factor multiplying <span class=\"fl-inline\">m\\mathbf v</span> about zero speed.</p><span class=\"fl-display\">\\gamma=(1-\\beta^2)^{-1/2}=1+\\tfrac12\\beta^2+O(\\beta^4).</span><p>Thus <span class=\"fl-inline\">\\mathbf p\\simeq m\\mathbf v</span> when <span class=\"fl-inline\">\\beta\\ll1</span>. At <span class=\"fl-inline\">v=0.01c</span> the leading correction relative to classical momentum is about <span class=\"fl-inline\">0.00005</span>, or <span class=\"fl-inline\">0.005\\%</span>.</p>",
   "other": {
    "A": "<p>The measured value of <i>c</i> does not change between classical and relativistic approximations.</p>",
    "C": "<p>Invariant mass does not decrease merely because speed is small.</p>",
-   "D": "<p>No cancellation with time dilation is needed; the limiting factor follows directly from <i>γ</i>.</p>"
+   "D": "<p>Time dilation contributes the factor <span class=\"fl-inline\">dt/d\\tau=\\gamma</span>. That factor tends to one while the velocity remains in the expression for momentum.</p>"
   }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Total particle energy is <i>E=γ mc<sup>2</sup></i>, including rest and kinetic contributions.</p><p><b>Diagnostic note.</b> At rest, a correct total-energy expression must reduce to <i>mc<sup>2</sup></i>; this simple limit rejects three common confusions.</p>",
+  "why": "<p>For a massive particle the temporal component of <span class=\"fl-inline\">mU^\\mu</span> is <span class=\"fl-inline\">m\\gamma c</span>. It equals <span class=\"fl-inline\">E/c</span>, so the total energy separates into two terms.</p><span class=\"fl-display\">E=\\gamma mc^2=mc^2+(\\gamma-1)mc^2.</span><p>At rest <span class=\"fl-inline\">\\gamma=1</span>. The second term, the kinetic energy, vanishes and the rest energy remains.</p>",
   "other": {
    "B": "<p><i>(γ-1)mc<sup>2</sup></i> is kinetic energy <i>K</i>, not total energy.</p>",
    "C": "<p>A massive particle at rest has <i>p=0</i> but positive energy <i>mc<sup>2</sup></i>.</p>",
@@ -275,8 +275,8 @@ Feynman.add('1-15', 'answers', {
   "why": "<p>The gained kinetic energy equals the original rest energy. Add those two contributions before extracting the Lorentz factor.</p><span class=\"fl-display\">E=mc^2+K=2mc^2</span><span class=\"fl-display\">\\gamma=\\frac{E}{mc^2}=2.</span><p>The associated speed is <span class=\"fl-inline\">\\sqrt{1-\\gamma^{-2}}\\,c=\\sqrt{3}\\,c/2</span>, still below <span class=\"fl-inline\">c</span>.</p>",
   "other": {
    "A": "<p>A Lorentz factor cannot be below one for a massive particle.</p>",
-   "B": "<p><i>γ=1</i> means zero kinetic energy.</p>",
-   "D": "<p><i>γ=3</i> would give <i>K=2mc<sup>2</sup></i>.</p>"
+   "B": "<p>For <span class=\"fl-inline\">\\gamma=1</span>, the electron would still be at rest with no kinetic energy.</p>",
+   "D": "<p>This would require <span class=\"fl-inline\">K=(3-1)mc^2</span>, twice the stated gain.</p>"
   }
  },
  "MCQ-29": {
