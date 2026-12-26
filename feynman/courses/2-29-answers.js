@@ -252,42 +252,82 @@ Feynman.add('2-29', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The transverse turning rate of momentum requires <span class=\"fl-inline\">pv/R=|q|vB</span>. Canceling <span class=\"fl-inline\">v</span> gives <span class=\"fl-inline\">R=p/(|q|B)</span>. A particle with twice the entry momentum follows an arc with twice the radius.</p>"
+  "why": "<p>The transverse turning rate of momentum requires <span class=\"fl-inline\">pv/R=|q|vB</span>. Canceling <span class=\"fl-inline\">v</span> gives <span class=\"fl-inline\">R=p/(|q|B)</span>. A particle with twice the entry momentum follows an arc with twice the radius.</p>",
+  "other": {
+   "A": "<p>A larger momentum makes the track less sharply curved. It is the curvature <span class=\"fl-inline\">1/R</span> that halves.</p>",
+   "B": "<p>A fixed field gives a fixed ratio <span class=\"fl-inline\">p/R</span> for the specified charge. A change in momentum must be accompanied by a change in radius.</p>",
+   "D": "<p>A square-law dependence would quadruple the radius. The factor of velocity in the magnetic force cancels the one in the rate of turning.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The Lorentz force changes relativistic momentum. The transverse component is <span class=\"fl-inline\">p_\\perp=\\gamma m v_\\perp</span>, where <span class=\"fl-inline\">\\gamma</span> depends on the full speed. This is the part whose direction turns in the plane normal to the field.</p>"
+  "why": "<p>The Lorentz force changes relativistic momentum. The transverse component is <span class=\"fl-inline\">p_\\perp=\\gamma m v_\\perp</span>, where <span class=\"fl-inline\">\\gamma</span> depends on the full speed. This is the part whose direction turns in the plane normal to the field.</p>",
+  "other": {
+   "B": "<p>Only at perpendicular incidence does <span class=\"fl-inline\">p_\\perp=p</span>. An oblique orbit has part of its momentum along the field.</p>",
+   "C": "<p>Parallel momentum advances the particle along the helix axis. Its cross product with the magnetic field vanishes.</p>",
+   "D": "<p>The transverse momentum includes a Lorentz factor determined by the particle's full speed. Omitting it is accurate only in the nonrelativistic limit.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The distance advanced along the field per revolution becomes zero. The perpendicular speed is still nonzero, so the magnetic force keeps turning the velocity in one plane. The helix reduces to a circle.</p>"
+  "why": "<p>The distance advanced along the field per revolution becomes zero. The perpendicular speed is still nonzero, so the magnetic force keeps turning the velocity in one plane. The helix reduces to a circle.</p>",
+  "other": {
+   "A": "<p>Straight motion along the field would require zero <b>perpendicular</b> velocity. It is the parallel component that was removed.</p>",
+   "C": "<p>The pitch is <span class=\"fl-inline\">v_\\parallel T</span>. The new pitch vanishes regardless of the new orbital period.</p>",
+   "D": "<p>The magnetic force continually changes direction but does no work. There is no energy loss in the specified force model to shrink the circle.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The absolute charge sets the size <span class=\"fl-inline\">R=p/(|q|B)</span>, so both radii agree. The signed charge sets the direction of the force. The trajectories are mirror arcs on opposite sides of the initial tangent.</p>"
+  "why": "<p>The absolute charge sets the size <span class=\"fl-inline\">R=p/(|q|B)</span>, so both radii agree. The signed charge sets the direction of the force. The trajectories are mirror arcs on opposite sides of the initial tangent.</p>",
+  "other": {
+   "B": "<p>Equal incident momentum and charge magnitude fix the radius, but the two Lorentz forces initially point to opposite sides.</p>",
+   "C": "<p>The ratio <span class=\"fl-inline\">p/(|q|B)</span> is common to both. Even unequal particle masses would not change the radius at fixed momentum.</p>",
+   "D": "<p>A negative charge also experiences magnetic force at perpendicular incidence. Its force has the opposite direction.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Magnetic bending gives <span class=\"fl-inline\">p=|q|BR</span>. The displacement is the diameter, so <span class=\"fl-inline\">R=x/2</span> and <span class=\"fl-inline\">p=|q|Bx/2</span>. The sign of the bend can identify the sign of charge separately.</p>"
+  "why": "<p>Magnetic bending gives <span class=\"fl-inline\">p=|q|BR</span>. The displacement is the diameter, so <span class=\"fl-inline\">R=x/2</span> and <span class=\"fl-inline\">p=|q|Bx/2</span>. The sign of the bend can identify the sign of charge separately.</p>",
+  "other": {
+   "A": "<p>Substituting <span class=\"fl-inline\">R=2x</span> doubles the diameter instead of halving it to recover the radius.</p>",
+   "B": "<p>This sets the measured separation equal to one radius. The two endpoints are on opposite sides of the circle.</p>",
+   "D": "<p>Division by <span class=\"fl-inline\">\\pi</span> would be appropriate if <span class=\"fl-inline\">x</span> were the path length along the arc. The measured displacement is a straight chord.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "D",
   "page": 18,
-  "why": "<p>With all other sources of blur held fixed, the detector contribution scales linearly with its width. Halving that width halves <span class=\"fl-inline\">\\Delta x/x</span>. The total resolution can improve by less if the source or field also contributes appreciably.</p>"
+  "why": "<p>With all other sources of blur held fixed, the detector contribution scales linearly with its width. Halving that width halves <span class=\"fl-inline\">\\Delta x/x</span>. The total resolution can improve by less if the source or field also contributes appreciably.</p>",
+  "other": {
+   "A": "<p>Squaring a width would be appropriate for a variance. The question asks about the width itself.</p>",
+   "B": "<p>The reciprocal resolving power relation can cause a sign error here. It is <span class=\"fl-inline\">p/\\Delta p</span> that doubles when the detector width halves.</p>",
+   "C": "<p>The denominator <span class=\"fl-inline\">x</span> stays fixed, but the numerator <span class=\"fl-inline\">\\Delta x</span> in the fractional width decreases.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 19,
-  "why": "<p>A displacement of the starting point translates the whole circular orbit along the entrance line. For a starting position <span class=\"fl-inline\">x_0</span>, the image is at <span class=\"fl-inline\">x_0+2R\\cos\\alpha</span>. The linear dependence on <span class=\"fl-inline\">x_0</span> remains even though the linear angle term vanishes.</p>"
+  "why": "<p>A displacement of the starting point translates the whole circular orbit along the entrance line. For a starting position <span class=\"fl-inline\">x_0</span>, the image is at <span class=\"fl-inline\">x_0+2R\\cos\\alpha</span>. The linear dependence on <span class=\"fl-inline\">x_0</span> remains even though the linear angle term vanishes.</p>",
+  "other": {
+   "A": "<p>Independence from angle holds to first order. The image coordinate still changes one for one with the entrance coordinate.</p>",
+   "B": "<p>Shifting the initial position along the line shifts the entire orbit. At fixed momentum and angle the arc length can remain unchanged.</p>",
+   "D": "<p>Translating a trajectory through a uniform magnetic field changes no kinetic energy. The broadening is geometric.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Near the axis write <span class=\"fl-inline\">E_r=A(z)r</span>. The divergence equation gives <span class=\"fl-inline\">2A=-dE_z/dz</span>. If the derivative vanishes the first-order radial field vanishes. Higher powers of <span class=\"fl-inline\">r</span> can still matter away from the axis.</p>"
+  "why": "<p>Near the axis write <span class=\"fl-inline\">E_r=A(z)r</span>. The divergence equation gives <span class=\"fl-inline\">2A=-dE_z/dz</span>. If the derivative vanishes the first-order radial field vanishes. Higher powers of <span class=\"fl-inline\">r</span> can still matter away from the axis.</p>",
+  "other": {
+   "A": "<p>A nonzero uniform axial field is compatible with zero radial field. The derivative determines the linear radial coefficient.</p>",
+   "B": "<p>An inverse-radius field would be singular on the axis and would require a line source.</p>",
+   "C": "<p>The test charge sets the direction of the force for a given field. The external lens field is independent of the sign of the test particle.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",
