@@ -495,24 +495,24 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>In the localized ammonia model, add a nonzero static bias with opposite energy shifts on the two sides. What necessarily changes?</p>",
+   "prompt": "<p>A static field shifts the two localized configurations of unbiased ammonia by <span class=\"fl-inline\">+\\delta</span> and <span class=\"fl-inline\">-\\delta</span>, where <span class=\"fl-inline\">\\delta\\ne0</span>. What is the new diagonal difference <span class=\"fl-inline\">H_{11}-H_{22}</span>?</p>",
    "choices": [
-    "The off-diagonal coupling becomes zero.",
-    "The two diagonal energies remain equal by normalization.",
-    "The two diagonal energies become unequal.",
-    "The Hamiltonian ceases to be Hermitian."
+    "<span class=\"fl-inline\">\\delta</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">2\\delta</span>",
+    "<span class=\"fl-inline\">2\\sqrt{A^2+\\delta^2}</span>, where <span class=\"fl-inline\">-A</span> is the tunneling element."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>In the ammonia model rephase <span class=\"fl-inline\">|2\\rangle\\to-|2\\rangle</span> and update all coordinates consistently. What remains invariant?</p>",
+   "prompt": "<p>In the ammonia model replace <span class=\"fl-inline\">\\lvert2\\rangle</span> by <span class=\"fl-inline\">-\\lvert2\\rangle</span> and update all coordinates consistently. What happens?</p>",
    "choices": [
-    "The energy eigenvalues and all probabilities remain invariant, although displayed coupling and eigenvector signs change.",
-    "The symmetric and antisymmetric labels exchange physical energies.",
-    "The gap changes sign and becomes observable as a negative probability.",
-    "The localized probabilities change despite consistent rephasing."
+    "The off-diagonal signs reverse and the energy gap and probabilities stay fixed.",
+    "The two physical parity eigenstates exchange energies.",
+    "Both diagonal energies change sign.",
+    "The localized probabilities exchange places."
    ],
    "section": "6"
   },
@@ -521,82 +521,82 @@ Feynman.add('3-08', 'practice', {
    "page": 12,
    "prompt": "<p>For an ammonia doublet with energies <span class=\"fl-inline\">E_0\\pm A</span> and <span class=\"fl-inline\">A&gt;0</span>, what is the magnitude of the relative phase angular rate?</p>",
    "choices": [
-    "<i>2A/</i>ℏ",
-    "<i>A/</i>ℏ.",
-    "<i>E<sub>0</sub>/</i>ℏ.",
-    "<i>2E<sub>0</sub>/</i>ℏ."
+    "<span class=\"fl-inline\">2A/\\hbar</span>",
+    "<span class=\"fl-inline\">A/\\hbar</span>",
+    "<span class=\"fl-inline\">E_0/\\hbar</span>",
+    "<span class=\"fl-inline\">2A/h</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>An isolated ammonia molecule starts in <span class=\"fl-inline\">|1\\rangle</span> in the unbiased two-state model. Set the tunneling parameter <span class=\"fl-inline\">A=0</span>. What follows?</p>",
+   "prompt": "<p>An isolated molecule starts in <span class=\"fl-inline\">\\lvert1\\rangle</span> in the unbiased ammonia model. Set <span class=\"fl-inline\">A=0</span> before evolution begins. Which result holds at all times?</p>",
    "choices": [
-    "It continues to oscillate at the original rate.",
-    "The molecule remains in its initial localized basis state.",
-    "It transfers completely at every nonzero time.",
-    "It decays exponentially from state 1."
+    "The two localized populations oscillate at angular frequency <span class=\"fl-inline\">2E_0/\\hbar</span>.",
+    "The initial configuration retains probability one.",
+    "Each localized configuration has probability one half because their energies coincide.",
+    "The initially occupied configuration decays with a nonzero constant rate."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For ammonia inversion with first complete transfer at <i>t=π</i>ℏ<i>/(2A)</i>, where is the population after twice the transfer time?</p>",
+   "prompt": "<p>Starting from configuration 1, unbiased ammonia first transfers completely at <span class=\"fl-inline\">t_*=\\pi\\hbar/(2A)</span>. Which statement holds at <span class=\"fl-inline\">2t_*</span>?</p>",
    "choices": [
-    "Back in the initial localized state.",
-    "It remains entirely in the opposite state.",
-    "It becomes an incoherent equal mixture.",
-    "Its norm becomes two."
+    "Configuration 1 has probability one, possibly with a new global phase.",
+    "Configuration 2 still has probability one.",
+    "The state has become an incoherent mixture with equal probabilities.",
+    "The original column returns with exactly the same overall phase for any <span class=\"fl-inline\">E_0</span>."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>A static field adds opposite diagonal shifts to the unbiased ammonia Hamiltonian with coupling <span class=\"fl-inline\">-A</span>, <span class=\"fl-inline\">A&gt;0</span>. What change can be observed?</p>",
+   "prompt": "<p>A static field adds diagonal shifts <span class=\"fl-inline\">+A</span> and <span class=\"fl-inline\">-A</span> to an unbiased ammonia doublet with tunneling element <span class=\"fl-inline\">-A</span> and <span class=\"fl-inline\">A&gt;0</span>. Starting in configuration 1, what are the new energy gap and maximum probability of reaching configuration 2?</p>",
    "choices": [
-    "Only the common <i>E<sub>0</sub></i> phase becomes observable.",
-    "No relative phase changes.",
-    "The relative energy shift and the resulting changed mixing and phases.",
-    "The two localized states remain exactly degenerate."
+    "<span class=\"fl-inline\">2A</span> and <span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">2\\sqrt2 A</span> and <span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">2\\sqrt2 A</span> and <span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">4A</span> and <span class=\"fl-inline\">1/4</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A time-independent Hermitian Hamiltonian has nonzero couplings in the original basis. What becomes of them when the basis is changed to diagonalize <span class=\"fl-inline\">H</span>?</p>",
+   "prompt": "<p>A localized ammonia state oscillates between two configurations. Which description accounts for this after a time-independent change to an energy eigenbasis?</p>",
    "choices": [
-    "They remain as physical forces even though the matrix is diagonal.",
-    "The eigenvalues become zero.",
-    "They vanish in that energy eigenbasis, while their physical effect appears in the relation between energy and original basis states.",
-    "The localized basis and energy basis become the same without changing coordinates."
+    "The off-diagonal terms move unchanged into the new Hamiltonian.",
+    "The population now stays in the initial configuration because both energy populations are constant.",
+    "The Hamiltonian is diagonal and the localized test recombines the two evolving energy amplitudes.",
+    "The energy eigenvalues must coincide because there is no off-diagonal entry."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>The parent and all decay products are included in an enlarged, isolated quantum system. What should hold for its full Hamiltonian?</p>",
+   "prompt": "<p>A parent particle and all its decay products are treated as one closed system in a fixed orthonormal basis. How can the parent probability fall?</p>",
    "choices": [
-    "It remains non-Hermitian but total probability is somehow conserved.",
-    "All decay products lose their norms too.",
-    "The full Hamiltonian must have complex diagonal energies.",
-    "It should be Hermitian and conserve total probability."
+    "The full Hamiltonian must decrease the total squared norm.",
+    "Every basis probability must be constant under unitary evolution.",
+    "The diagonal element of the full Hamiltonian for the parent must be complex.",
+    "A Hermitian Hamiltonian transfers probability from the parent to the products."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A drive approaches another molecular transition. What concern arises?</p>",
+   "prompt": "<p>The drive of an ammonia doublet approaches a transition to a third coupled molecular level. Which observation directly signals that the closed two-state model is missing population?</p>",
    "choices": [
-    "The original two-state model becomes more exact.",
-    "The drive can couple only the retained states by definition.",
-    "Leakage is forbidden by normalization.",
-    "Population can leak outside the inversion doublet, requiring a larger basis."
+    "A shift in the fitted transition frequency by itself.",
+    "A drop in the population of state 1 while state 2 gains the same amount.",
+    "A changing relative phase of the two retained amplitudes.",
+    "A measured <span class=\"fl-inline\">P_1+P_2</span> significantly below one in a loss-free experiment."
    ],
    "section": "6"
   },

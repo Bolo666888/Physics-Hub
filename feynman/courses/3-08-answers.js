@@ -414,9 +414,9 @@ Feynman.add('3-08', 'answers', {
   "page": 17,
   "why": "<p>A field coupling with opposite signs to the two localized dipoles changes the diagonal entries to <span class=\"fl-inline\">E_0+\\delta</span> and <span class=\"fl-inline\">E_0-\\delta</span>. The diagonal difference is <span class=\"fl-inline\">2\\delta</span> even if the tunneling matrix element is unchanged.</p>",
   "other": {
-   "A": "<p>The bias supplies a diagonal difference. A molecule can still tunnel under bias.</p>",
-   "B": "<p>Symmetry has been broken.</p>",
-   "D": "<p>A real opposite bias preserves Hermiticity.</p>"
+   "A": "<p>This counts only the shift of the first configuration. The second energy moves by the same amount in the opposite direction.</p>",
+   "B": "<p>The sum of the two shifts vanishes. Their difference gives the energy bias between the two equally normalized configurations.</p>",
+   "D": "<p>This is the gap after diagonalization. It includes tunneling and stays positive when the bias is reversed.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('3-08', 'answers', {
   "page": 18,
   "why": "<p>Use <span class=\"fl-inline\">S=\\operatorname{diag}(1,-1)</span>. The new Hamiltonian <span class=\"fl-inline\">S^\\dagger H S</span> reverses the off-diagonal signs but has the same spectrum. Applying <span class=\"fl-inline\">S^\\dagger</span> to both preparation and test columns leaves their overlap unchanged.</p>",
   "other": {
-   "B": "<p>The displayed components swap their equal-sign and opposite-sign patterns, while the physical energy of each state stays fixed.</p>",
-   "C": "<p>Probabilities cannot be negative.</p>",
-   "D": "<p>All observables are invariant.</p>"
+   "B": "<p>The columns for symmetric and antisymmetric combinations change appearance. The parity operator also transforms, keeping each physical parity paired with its original energy.</p>",
+   "C": "<p>The sign of the second ket also appears on its bra. The two signs cancel in <span class=\"fl-inline\">H_{22}</span>, and <span class=\"fl-inline\">H_{11}</span> is untouched.</p>",
+   "D": "<p>The second coefficient changes sign while its modulus stays fixed. A rephasing does not exchange the labels.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('3-08', 'answers', {
   "page": 18,
   "why": "<p>Dividing the upper-state phase by the lower-state phase gives</p><span class=\"fl-display\">\\frac{e^{-i(E_0+A)t/\\hbar}}{e^{-i(E_0-A)t/\\hbar}}=e^{-2iAt/\\hbar}.</span><p>Its angular rate has magnitude <span class=\"fl-inline\">2A/\\hbar</span>, the beat frequency expressed in radians per unit time.</p>",
   "other": {
-   "B": "<p>The gap is <i>2A</i>.</p>",
-   "C": "<p>The common energy cancels.</p>",
-   "D": "<p>Absolute energy does not set the beat.</p>"
+   "B": "<p>In a frame rotating with the midpoint energy, each phase moves at this rate. The two move in opposite directions.</p>",
+   "C": "<p>Both phases contain the same contribution from <span class=\"fl-inline\">E_0</span>. It divides out of the ratio of their phase factors.</p>",
+   "D": "<p>This is the beat frequency in cycles per second. Multiply by <span class=\"fl-inline\">2\\pi</span> to obtain radians per second.</p>"
   }
  },
  "MCQ-45": {
@@ -444,9 +444,9 @@ Feynman.add('3-08', 'answers', {
   "page": 18,
   "why": "<p>When <span class=\"fl-inline\">A=0</span> the Hamiltonian becomes <span class=\"fl-inline\">E_0 I</span>. The state <span class=\"fl-inline\">e^{-iE_0t/\\hbar}|1\\rangle</span> has zero overlap with <span class=\"fl-inline\">|2\\rangle</span> for every time, so the localized population stays put.</p>",
   "other": {
-   "A": "<p>Without coupling, localized states are eigenstates.</p>",
-   "C": "<p>No transfer occurs.</p>",
-   "D": "<p>Closed evolution does not decay.</p>"
+   "A": "<p>The common energy rotates both configurations by the same phase. The relative angular frequency is zero.</p>",
+   "C": "<p>Equal energies do not impose equal populations. Any initial superposition is stationary in this degenerate pair.</p>",
+   "D": "<p>The effective Hamiltonian is a real multiple of the identity. There is no amplitude transfer to any decay channel.</p>"
   }
  },
  "MCQ-46": {
@@ -454,19 +454,19 @@ Feynman.add('3-08', 'answers', {
   "page": 19,
   "why": "<p>Twice the first transfer time is <span class=\"fl-inline\">\\pi\\hbar/A</span>. Substitution gives <span class=\"fl-inline\">P_2=\\sin^2\\pi=0</span> and <span class=\"fl-inline\">P_1=1</span>. The state can differ from the initial ket by a global phase.</p>",
   "other": {
-   "B": "<p>At twice the transfer time the sine-squared probability returns.</p>",
-   "C": "<p>Unitary evolution preserves coherence.</p>",
-   "D": "<p>The two probabilities continue to sum to one throughout the oscillation.</p>"
+   "B": "<p>Coherent tunneling continues after the first maximum. The second interval transfers the population back.</p>",
+   "C": "<p>Evolution in the isolated doublet preserves purity. Even the equal populations seen halfway to a transfer have a definite relative phase.</p>",
+   "D": "<p>At <span class=\"fl-inline\">2t_*</span> the column acquires a factor <span class=\"fl-inline\">-e^{-iE_0(2t_*)/\\hbar}</span>. For <span class=\"fl-inline\">E_0=0</span> it returns with a minus sign.</p>"
   }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 19,
-  "why": "<p>With opposite shifts <span class=\"fl-inline\">\\pm\\delta</span>, the characteristic equation is <span class=\"fl-inline\">(E-E_0)^2=A^2+\\delta^2</span>. The new splitting and maximum transfer are</p><span class=\"fl-display\">\\Delta E=2\\sqrt{A^2+\\delta^2},\\quad P_{2,\\max}=\\frac{A^2}{A^2+\\delta^2}.</span><p>The changed frequency and reduced transfer can both be measured for a nonzero initial coupling.</p>",
+  "why": "<p>With shifts <span class=\"fl-inline\">\\pm\\delta</span>, the characteristic equation is <span class=\"fl-inline\">(E-E_0)^2=A^2+\\delta^2</span>. Writing <span class=\"fl-inline\">R=\\sqrt{A^2+\\delta^2}</span>, the traceless part of <span class=\"fl-inline\">H</span> squares to <span class=\"fl-inline\">R^2 I</span>. Its exponential gives</p><span class=\"fl-display\">P_2(t)=\\frac{A^2}{R^2}\\sin^2\\!\\left(\\frac{Rt}{\\hbar}\\right).</span><p>The splitting and maximum transfer are therefore</p><span class=\"fl-display\">\\Delta E=2\\sqrt{A^2+\\delta^2},\\quad P_{2,\\max}=\\frac{A^2}{A^2+\\delta^2}.</span><p>Here <span class=\"fl-inline\">\\delta=A</span> gives <span class=\"fl-inline\">R=\\sqrt2 A</span>. The splitting increases by a factor of <span class=\"fl-inline\">\\sqrt2</span>, and at most half of the population transfers.</p>",
   "other": {
-   "A": "<p>Opposite shifts create detuning.</p>",
-   "B": "<p>A relative energy changes phase and mixing.</p>",
-   "D": "<p>The two localized diagonal energies differ by <span class=\"fl-inline\">2\\delta</span>. The energy eigenstates were already split by tunneling before the field was applied.</p>"
+   "A": "<p>The bias changes the diagonal difference. The new gap includes the bias and the coupling in quadrature.</p>",
+   "B": "<p>The level spacing is correct, but a biased starting configuration now has unequal weights in the two eigenstates. Transfer is incomplete.</p>",
+   "D": "<p>The two contributions enter the squared gap as a sum of squares. Adding their magnitudes overestimates the splitting.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('3-08', 'answers', {
   "page": 20,
   "why": "<p>In an energy basis <span class=\"fl-inline\">H_{ij}=E_j\\delta_{ij}</span>. For ammonia a localized input still has two energy components. After they take different phases, projecting back onto the localized basis recovers the oscillation.</p>",
   "other": {
-   "A": "<p>Diagonalization moves the coupling into basis relations.</p>",
-   "B": "<p>Eigenvalues remain physical.</p>",
-   "D": "<p>The basis change is not identity.</p>"
+   "A": "<p>In an eigenbasis <span class=\"fl-inline\">H</span> multiplies each basis ket by its eigenvalue. Matrix elements between distinct orthogonal eigenstates vanish.</p>",
+   "B": "<p>A localized test combines amplitudes from two energy levels, so it can see their changing phase difference.</p>",
+   "D": "<p>A diagonal matrix can have unequal entries. The energy gap is invariant under the basis change.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('3-08', 'answers', {
   "page": 20,
   "why": "<p>Resolving all decay channels turns survival loss into population transfer. For an initially normalized closed state, the Hermitian evolution satisfies</p><span class=\"fl-display\">P_{\\rm parent}+\\sum_f P_{{\\rm products},f}=1</span><p>when the listed orthogonal alternatives exhaust the space. The parent probability alone can decrease.</p>",
   "other": {
-   "A": "<p>Restoring channels restores a Hermitian closed generator.</p>",
-   "B": "<p>Probability moves into products rather than disappearing.</p>",
-   "C": "<p>Closed diagonal energies are real.</p>"
+   "A": "<p>Loss from the parent is balanced by population appearing in the product channels.</p>",
+   "B": "<p>Unitarity preserves the sum of probabilities. Off-diagonal couplings can move amplitude from one channel to another.</p>",
+   "C": "<p>A Hermitian Hamiltonian has real diagonal entries. A complex decay energy can arise in an effective model that omits the products.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('3-08', 'answers', {
   "page": 20,
   "why": "<p>The two-level truncation assumes weak excitation of every other state. Near a transition with a nonzero coupling, the drive can build amplitude in an omitted level. A useful check is whether <span class=\"fl-inline\">P_1+P_2</span> stays close to one during the experiment.</p>",
   "other": {
-   "A": "<p>Near-resonant omitted states worsen truncation.</p>",
-   "B": "<p>A model definition cannot forbid physical coupling.</p>",
-   "C": "<p>Normalization of an incomplete subspace does not prevent leakage.</p>"
+   "A": "<p>A virtual shift can change the effective splitting even when little population ever reaches another level.</p>",
+   "B": "<p>That balance is consistent with a closed pair and can occur during ordinary inversion.</p>",
+   "C": "<p>A nonzero energy gap produces phase evolution within the two-state model itself.</p>"
   }
  },
  "FRQ-01": {
