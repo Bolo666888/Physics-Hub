@@ -355,7 +355,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>An observer says a comparison is too green at primary setting <i>g=0.48</i> and too red at <i>g=0.44</i>. Repeated alternation narrows the reversal interval to <i>0.456≤ g≤0.460</i>. A sensible report is <i>g=0.458±0.002</i> in apparatus units, plus repeatability across sessions. Reporting <i>0.458000</i> would invent precision the judgment does not contain.</p>",
+    "body": "<p>An observer finds a comparison too green at <span class=\"fl-inline\">g=0.48</span> and too red at <span class=\"fl-inline\">g=0.44</span>. Repeated trials narrow the reversal interval to <span class=\"fl-inline\">0.456\\le g\\le0.460</span>. What precision does this support?</p><p><b>Solution.</b> Use the center of the bracket as the estimate and half of its width to describe the resolution of this search.</p><span class=\"fl-display\">g_{\\rm mid}=\\frac{0.456+0.460}{2}=0.458,</span><span class=\"fl-display\">h=\\frac{0.460-0.456}{2}=0.002.</span><p>Report <span class=\"fl-inline\">0.458\\pm0.002</span> in apparatus units, explicitly identifying the interval as a bracket. It gives no estimate of variation between sessions. To measure repeatability, repeat the whole search from different starting values.</p>",
     "heading": "Worked Example 15 - Bracketing a match",
     "kind": "example"
    },
@@ -385,7 +385,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Suppose <i>a=b=1</i>, but endpoint tristimulus sums are <i>s<sub>1</sub>=3</i> and <i>s<sub>2</sub>=1</i>. Then <i>w=3/4</i>. The equal physical-unit mixture lies three quarters of the way toward chromaticity 1, not halfway.</p>",
+    "body": "<p>Equal amounts <span class=\"fl-inline\">a=b=1</span> of two sources have endpoint tristimulus sums <span class=\"fl-inline\">s_1=3</span> and <span class=\"fl-inline\">s_2=1</span>. Does the mixture lie halfway along the line between their chromaticities?</p><p><b>Solution.</b> Normalize after adding the two tristimulus vectors. The first source contributes three of the four units in the denominator.</p><span class=\"fl-display\">w=\\frac{as_1}{as_1+bs_2}=\\frac{3}{3+1}=\\frac34,</span><span class=\"fl-display\">\\mathbf c_{\\rm mix}=\\tfrac34\\mathbf c_1+\\tfrac14\\mathbf c_2.</span><p>Starting at the second chromaticity, move three quarters of the way to the first. For a true midpoint the contributions must be equal. Keeping <span class=\"fl-inline\">a=1</span> therefore requires <span class=\"fl-inline\">b=3</span>.</p>",
     "heading": "Worked Example 18 - Finding the effective weight",
     "kind": "example"
    },
@@ -405,7 +405,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If toy weights at two wavelengths are <i>V<sub>1</sub>=1.0</i> and <i>V<sub>2</sub>=0.10</i>, equal luminance requires ten times as much radiometric power at wavelength 2. Equal-watt comparison would instead make wavelength 1 ten times stronger in the weighted response.</p>",
+    "body": "<p>Two narrow beams in the same geometry have illustrative photometric weights <span class=\"fl-inline\">V_1=1.0</span> and <span class=\"fl-inline\">V_2=0.10</span>. If the first beam carries <span class=\"fl-inline\">2.0\\,\\mathrm{mW}</span>, what power gives equal luminance in the second beam?</p><p><b>Solution.</b> The common conversion factor cancels. Equate the weighted powers.</p><span class=\"fl-display\">P_2V_2=P_1V_1,\\qquad P_2=2.0\\,\\mathrm{mW}\\frac{1.0}{0.10}=20\\,\\mathrm{mW}.</span><p>The second beam needs ten times the radiometric power. At equal powers, the first would give ten times the weighted response.</p>",
     "heading": "Worked Example 20 - Equal luminance, unequal power",
     "kind": "example"
    },
@@ -446,7 +446,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Sensor and standard weights both equal <i>0.5</i> at a broad calibration band, but at a narrow LED line the sensor weight is <i>0.40</i> and the standard weight <i>0.50</i>. A calibration scalar fitted on the broad band leaves the LED response <i>20%</i> low. The error comes from spectral-shape mismatch, not source instability.</p>",
+    "body": "<p>A sensor and the reference both give an effective weight of <span class=\"fl-inline\">0.50</span> for a broad calibration source. At a narrow LED line the sensor weight is <span class=\"fl-inline\">0.40</span> and the reference weight is <span class=\"fl-inline\">0.50</span>. How much error survives calibration?</p><p><b>Solution.</b> The gain set by the first source is <span class=\"fl-inline\">G=0.50/0.50=1</span>. For LED power <span class=\"fl-inline\">P</span>, compare the indicated signal with the reference signal.</p><span class=\"fl-display\">\\frac{G(0.40P)-0.50P}{0.50P}=-0.20.</span><p>The meter reads <span class=\"fl-inline\">20\\%</span> low. At this one wavelength a correction factor of <span class=\"fl-inline\">0.50/0.40=1.25</span> restores the reference reading. Applying that factor to the broad source would spoil the original calibration.</p>",
     "heading": "Worked Example 23 - Spectral mismatch error",
     "kind": "example"
    },
