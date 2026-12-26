@@ -12,7 +12,7 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Choose three independent translations whose integer combinations reach every lattice point. The magnitude of their scalar triple product gives the primitive-cell volume. A set that misses some sites generates a larger repeating cell. A motif placed identically at each point produces the crystal structure. Macroscopic faces often reflect low-index planes, but surface energy and growth history also shape the visible crystal.</p>",
+    "body": "<p>Start from primitive lattice translations <span class=\"fl-inline\">\\mathbf a_1,\\mathbf a_2,\\mathbf a_3</span>. A second choice of cell edges made from these translations can be written <span class=\"fl-inline\">\\mathbf b_j=\\sum_i M_{ij}\\mathbf a_i</span>, where the entries of <span class=\"fl-inline\">M</span> are integers. Taking determinants relates the two cell volumes.</p><span class=\"fl-display\">V_b=|\\det M|V_a</span><p>Independent edges with <span class=\"fl-inline\">|\\det M|=1</span> give another primitive cell. For <span class=\"fl-inline\">|\\det M|&gt;1</span> the cell repeats but contains several primitive cells. A determinant of zero means the proposed edges do not span a volume.</p><p>The lattice describes translations. The crystal structure also specifies the motif of atoms attached to each lattice point. A valid translation must reproduce the entire motif, including species. Low-index planes often appear in macroscopic faces, while surface energy and growth conditions influence which faces actually develop.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,17 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The diagonal step swaps the species. A translation of the crystal must reproduce the chemical labels as well as the positions. The horizontal and vertical steps of length <span class=\"fl-inline\">a</span> give a primitive area <span class=\"fl-inline\">a^2</span> with two different atoms in the basis.</p>"
+   },
+   {
+    "heading": "Worked Example · A primitive cell for a body-centered cube",
+    "kind": "example",
+    "body": "<p>A monatomic body-centered cubic crystal has conventional edge <span class=\"fl-inline\">a</span>. Consider the vectors <span class=\"fl-inline\">\\mathbf b_1=(a/2)(-1,1,1)</span>, <span class=\"fl-inline\">\\mathbf b_2=(a/2)(1,-1,1)</span> and <span class=\"fl-inline\">\\mathbf b_3=(a/2)(1,1,-1)</span>. Do they reach every site?</p><p><b>Solution.</b> Adding <span class=\"fl-inline\">\\mathbf b_2+\\mathbf b_3</span> gives <span class=\"fl-inline\">(a,0,0)</span>, and the other pair sums give the full steps along <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span>. The sum of all three vectors is <span class=\"fl-inline\">(a/2,a/2,a/2)</span>, the body-center shift. Thus the vectors reach every corner and every center. Check the volume.</p><span class=\"fl-display\">V_b=\\left(\\frac a2\\right)^3\\left|\\det\\begin{pmatrix}-1&amp;1&amp;1\\\\1&amp;-1&amp;1\\\\1&amp;1&amp;-1\\end{pmatrix}\\right|</span><span class=\"fl-display\">=\\frac{a^3}{8}\\,4=\\frac{a^3}{2}</span><p>There are two lattice points per conventional cube and one per primitive cell. The factor of one half compares the primitive volume with a conventional cell that was itself larger than necessary.</p>"
+   },
+   {
+    "heading": "Self-check · Replace one edge by a sum",
+    "kind": "check",
+    "body": "<p>Starting from those primitive vectors, keep <span class=\"fl-inline\">\\mathbf b_1,\\mathbf b_2</span> and replace <span class=\"fl-inline\">\\mathbf b_3</span> by <span class=\"fl-inline\">\\mathbf b_1+2\\mathbf b_3</span>. Is the resulting cell still primitive?</p>",
+    "answer": "<p>The component along <span class=\"fl-inline\">\\mathbf b_1</span> adds no volume in the triple product, while the coefficient of <span class=\"fl-inline\">\\mathbf b_3</span> doubles it.</p><span class=\"fl-display\">V'=2V_b=a^3</span><p>Every integer combination now has an even coefficient of the old <span class=\"fl-inline\">\\mathbf b_3</span>. A site reached by one <span class=\"fl-inline\">\\mathbf b_3</span> step is missed. The cell contains two primitive volumes.</p>"
    }
   ]
  },
@@ -62,7 +73,7 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>A stable separation occurs at a local energy minimum, but a crystal selects an entire many-body arrangement, not merely an isolated pair distance. Directional orbitals constrain bond angles and coordination. Ionic charge balance and Madelung geometry matter collectively. Metallic structures often approach efficient sphere packing, yet electronic energy can favor body-centered, face-centered, or more complicated phases.</p>",
+    "body": "<p>A stable pair spacing <span class=\"fl-inline\">r_0</span> makes the force <span class=\"fl-inline\">-U'(r_0)</span> vanish. For a small stretch <span class=\"fl-inline\">s=r-r_0</span>, expand the energy about that point.</p><span class=\"fl-display\">U(r_0+s)\\simeq U(r_0)+\\tfrac12U''(r_0)s^2</span><p>The local restoring force is <span class=\"fl-inline\">-U''(r_0)s</span>. For two mobile atoms the relative displacement has reduced mass <span class=\"fl-inline\">\\mu=m_1m_2/(m_1+m_2)</span>, so the harmonic frequency satisfies <span class=\"fl-inline\">\\omega^2=U''(r_0)/\\mu</span>.</p><p>A pair model relates stiffness to curvature, but a crystal must also choose bond angles and neighbors. Directional orbitals, the electrostatic energy of the whole lattice and the electronic structure of a metal can favor different arrangements at similar nearest-neighbor distances.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +107,12 @@ Feynman.add('2-30', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The minimum is fixed by <span class=\"fl-inline\">A,B,n</span>, so the spacing stays fixed in this model. The reduced mass <span class=\"fl-inline\">\\mu=m_1m_2/(m_1+m_2)</span> doubles. The angular frequency <span class=\"fl-inline\">\\sqrt{U''(r_0)/\\mu}</span> falls by <span class=\"fl-inline\">1/\\sqrt2</span>. This is the mass dependence of a harmonic bond vibration.</p>"
+   },
+   {
+    "heading": "Self-check · Infer the bond depth from the equilibrium condition",
+    "kind": "check",
+    "body": "<p>Take <span class=\"fl-inline\">U(\\infty)=0</span> and <span class=\"fl-inline\">U(r)=-A/r+B/r^n</span> from the worked example. Use the equilibrium condition to find the energy needed to separate the pair from <span class=\"fl-inline\">r_0</span> to infinity. Does the answer depend on the atomic masses in this model?</p>",
+    "answer": "<p>The balance <span class=\"fl-inline\">nB=Ar_0^{n-1}</span> gives <span class=\"fl-inline\">B/r_0^n=A/(nr_0)</span>. Thus</p><span class=\"fl-display\">U(\\infty)-U(r_0)=\\left(1-\\frac1n\\right)\\frac{A}{r_0}.</span><p>This is positive for <span class=\"fl-inline\">n&gt;1</span>. Mass affects the vibration frequency, while the depth of the specified potential depends only on <span class=\"fl-inline\">A,B,n</span>. This classical comparison leaves out vibrational zero-point energy.</p>"
    }
   ]
  },
