@@ -42,7 +42,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For detector bins of width <i>Δ x</i>, counts <i>N<sub>i</sub></i> from <i>N<sub>tot</sub></i> events estimate a probability mass <i>N<sub>i</sub>/N<sub>tot</sub></i>. A density estimate is</p><span class=\"fl-display\">\\hat p(x_i)=\\frac{N_i}{N_{\\mathrm{tot}}\\Delta x}</span><p>Summing <i>p̂(x<sub>i</sub>)Δ x</i> over bins gives approximately one. Count fluctuations scale roughly as <i>√(N<sub>i</sub>)</i> for independent rare events, so relative noise <i>√(N<sub>i</sub>)/N<sub>i</sub>=1/√(N<sub>i</sub>)</i> shrinks with more data.</p>",
+    "body": "<p>If <span class=\"fl-inline\">N_i</span> of the <span class=\"fl-inline\">N_{\\rm tot}</span> accepted events fall in bin <span class=\"fl-inline\">i</span>, its estimated probability is <span class=\"fl-inline\">N_i/N_{\\rm tot}</span>. Divide by the bin width <span class=\"fl-inline\">\\Delta x</span> for a density estimate,</p><span class=\"fl-display\">\\hat p(x_i)=\\frac{N_i}{N_{\\mathrm{tot}}\\Delta x}</span><p>For bins that partition all accepted events, <span class=\"fl-inline\">\\sum_i\\hat p(x_i)\\Delta x=1</span> exactly. The histogram still fluctuates from run to run. For independent rare arrivals the standard deviation of a large count is about <span class=\"fl-inline\">\\sqrt{N_i}</span>, so the estimated relative counting uncertainty is <span class=\"fl-inline\">1/\\sqrt{N_i}</span>.</p>",
     "heading": "Counting and normalization",
     "major": true
    },
@@ -623,7 +623,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A path-length change of <i>λ/20</i> adds phase <i>2π/20=0.314 rad</i>. In an equal-path bright bin, intensity factor changes from <i>4a<sup>2</sup></i> to <i>4a<sup>2</sup>cos<sup>2</sup>(0.157)</i>, about <i>0.976</i> of maximum. Repeated small drifts can still reduce visibility when their signs vary.</p>",
+    "body": "<p>One path lengthens by <span class=\"fl-inline\">\\lambda/20</span> at a nominally bright bin. How much signal is lost? Does such a shift always reduce fringe visibility?</p><p><b>Solution.</b> The extra phase is <span class=\"fl-inline\">\\epsilon=2\\pi/20\\approx0.314</span> radian. With equal amplitudes of magnitude <span class=\"fl-inline\">a</span>, divide the new intensity by the initial peak <span class=\"fl-inline\">4a^2</span>.</p><span class=\"fl-display\">\\frac{|a+ae^{i\\epsilon}|^2}{4a^2}=\\cos^2\\frac{\\epsilon}{2}\\approx0.976.</span><p>This bin loses about <span class=\"fl-inline\">2.45\\%</span>. A fixed shift moves the fringes and leaves their visibility unchanged. Randomly alternating between equal positive and negative shifts instead multiplies the modulation by <span class=\"fl-inline\">\\cos\\epsilon\\approx0.951</span>.</p>",
     "heading": "Worked Example 32 - Phase sensitivity",
     "kind": "example"
    },
@@ -633,7 +633,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Equal source fractions with wavelengths <i>λ</i> and <i>1.05λ</i> have slightly different fringe periods. Near the center they align; far away their phases drift apart and averaged visibility falls. The envelope reveals coherence length and bandwidth.</p>",
+    "body": "<p>An incoherent mixture contains equal contributions of wavelengths <span class=\"fl-inline\">\\lambda</span> and <span class=\"fl-inline\">1.05\\lambda</span>, each producing unit-visibility fringes with the same mean. At what path difference <span class=\"fl-inline\">L</span> does the modulation first disappear?</p><p><b>Solution.</b> Write the two phases as <span class=\"fl-inline\">u=2\\pi L/\\lambda</span> and <span class=\"fl-inline\">v=2\\pi L/(1.05\\lambda)</span>. Averaging the two cosines gives</p><span class=\"fl-display\">\\tfrac12(\\cos u+\\cos v)=\\cos\\frac{u+v}{2}\\cos\\frac{u-v}{2}.</span><p>Since <span class=\"fl-inline\">1-1/1.05=1/21</span>, the envelope is <span class=\"fl-inline\">|\\cos(\\pi L/(21\\lambda))|</span>. It first vanishes at <span class=\"fl-inline\">L=10.5\\lambda</span> and returns to unity at <span class=\"fl-inline\">21\\lambda</span>. Two discrete wavelengths can give revivals. A broad continuous spectrum need not show this periodic return.</p>",
     "heading": "Worked Example 33 - Two wavelengths",
     "kind": "example"
    },
@@ -653,7 +653,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>To measure a bin probability near <i>0.10</i> with relative counting uncertainty about <i>2%</i>, the bin needs roughly <i>N<sub>i</sub>≈1/(0.02)<sup>2</sup>=2500</i> counts. If only one tenth of accepted events enter that bin, total accepted exposure should be about 25,000, before adding margin for background and model fitting.</p>",
+    "body": "<p>How many accepted events are needed to estimate a bin probability <span class=\"fl-inline\">p=0.10</span> with about <span class=\"fl-inline\">2\\%</span> relative counting uncertainty?</p><p><b>Solution.</b> Estimate a count's relative Poisson error as <span class=\"fl-inline\">1/\\sqrt{N_i}</span>. Setting this to <span class=\"fl-inline\">0.02</span> requires about <span class=\"fl-inline\">2500</span> bin events, so the planned total is <span class=\"fl-inline\">2500/0.10=25{,}000</span>.</p><p>If the total <span class=\"fl-inline\">N</span> is fixed and each event independently hits the bin with probability <span class=\"fl-inline\">p</span>, use the binomial variance instead.</p><span class=\"fl-display\">\\frac{\\sigma_{\\hat p}}{p}=\\sqrt{\\frac{1-p}{Np}},\\qquad N=\\frac{0.90}{0.10(0.02)^2}=22{,}500.</span><p>The Poisson plan is slightly conservative for a fixed sample. Both estimates describe one standard deviation and leave out extra uncertainty from background subtraction and fitted parameters.</p>",
     "heading": "Worked Example 34 - Exposure planning",
     "kind": "example"
    },
