@@ -255,7 +255,7 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>When can the assumption that reversing propagation undoes the forward optical transformation fail?</p>",
+   "prompt": "<p>Which system can violate optical reciprocity, making exchange of source and receiver unreliable even with the corresponding input and output modes?</p>",
    "choices": [
     "A stationary plane plate of ordinary glass in the ray approximation",
     "A lossless reciprocal isotropic medium with the same conditions in both directions",
@@ -459,24 +459,24 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>For monochromatic light, a path-time difference <i>Δ t</i> produces phase difference</p>",
+   "prompt": "<p>For monochromatic light of angular frequency <span class=\"fl-inline\">\\omega</span>, what is the magnitude of the accumulated phase lag for a nonnegative delay <span class=\"fl-inline\">\\Delta t</span>, before reduction modulo <span class=\"fl-inline\">2\\pi</span>?</p>",
    "choices": [
-    "<i>Δφ=Δ t/ω</i>.",
-    "<i>Δφ=cΔ t</i>.",
-    "<i>Δφ=ω/Δ t</i>.",
-    "<i>Δφ=ωΔ t</i>."
+    "<span class=\"fl-inline\">\\Delta t/\\omega</span>",
+    "<span class=\"fl-inline\">c\\Delta t</span>",
+    "<span class=\"fl-inline\">\\omega/\\Delta t</span>",
+    "<span class=\"fl-inline\">\\omega\\Delta t</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>Two equal complex amplitudes have a phase difference of <i>π</i>. Their sum</p>",
+   "prompt": "<p>Two coherent contributions to the same detected mode have equal nonzero magnitudes and phase difference <span class=\"fl-inline\">\\pi</span>. What happens when their complex amplitudes are added?</p>",
    "choices": [
-    "cancels to zero.",
-    "has twice either magnitude.",
-    "is rotated by <i>π/4</i> with unchanged magnitude.",
-    "becomes a classical probability of two."
+    "They cancel to zero.",
+    "The magnitude becomes twice either individual magnitude.",
+    "The sum has the original magnitude and rotates by <span class=\"fl-inline\">\\pi/4</span>.",
+    "The result is a probability of two."
    ],
    "section": "6"
   },
@@ -485,7 +485,7 @@ Feynman.add('1-26', 'practice', {
    "page": 12,
    "prompt": "<p>Why do neighboring paths near a stationary optical route reinforce?</p>",
    "choices": [
-    "Their travel times and phases change only slowly to first order.",
+    "The first-order phase change vanishes, so sufficiently close paths have nearly the same phase.",
     "They all have exactly zero length.",
     "Only the stationary path carries energy.",
     "Their photon frequencies are different enough to average."

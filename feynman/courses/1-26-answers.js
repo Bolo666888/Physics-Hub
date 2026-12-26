@@ -372,7 +372,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-38": {
   "answer": "C",
   "page": 14,
-  "why": "<p>At one detector, portions of a wide aperture may have contributed out-of-phase amplitude. Blocking those portions can reduce cancellation locally.</p><p><b>Diagnostic note.</b> Local intensity can rise even while total transmitted power falls; those are different measurements.</p>",
+  "why": "<p>Choose a far-field angle satisfying <span class=\"fl-inline\">a\\sin\\theta=\\lambda</span> for a uniformly illuminated slit of width <span class=\"fl-inline\">a</span>. At this angle every point in one half has a partner in the other half with a phase offset <span class=\"fl-inline\">\\pi</span>.</p><span class=\"fl-display\">E_{\\rm full}=E_1+E_2=E_1-E_1=0.</span><p>Cover one half. The remaining field <span class=\"fl-inline\">E_1</span> is nonzero, so the intensity at this detector increases from zero even though less power gets through the slit overall.</p>",
   "other": {
    "A": "<p>Passive aperture changes redistribute and reduce transmitted energy; they do not create energy.</p>",
    "B": "<p>Path amplitudes and phases depend on geometry, and closing the aperture removes alternatives rather than raising each one.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Phase advances at angular rate <i>ω</i>, so a delay <i>Δ t</i> changes phase by <i>ωΔ t</i>.</p><p><b>Diagnostic note.</b> One period <i>T</i> produces <i>ω T=2π</i>, the essential cycle check.</p>",
+  "why": "<p>A time lag equal to a fraction <span class=\"fl-inline\">\\Delta t/T</span> of a period corresponds to that same fraction of one full phase cycle. Thus the accumulated phase lag has magnitude</p><span class=\"fl-display\">\\Delta\\phi=2\\pi\\frac{\\Delta t}{T}=\\omega\\Delta t.</span><p>For a quarter-period delay the lag is <span class=\"fl-inline\">\\pi/2</span>. With an <span class=\"fl-inline\">e^{i\\omega t}</span> convention the delayed field is multiplied by <span class=\"fl-inline\">e^{-i\\omega\\Delta t}</span>, fixing the sign in a field calculation.</p>",
   "other": {
    "A": "<p>Dividing time by angular frequency has units of time squared, not a dimensionless phase.</p>",
    "B": "<p>This gives a length, the path traveled in the delay, rather than an angle.</p>",
@@ -392,17 +392,17 @@ Feynman.add('1-26', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Equal vectors separated by <i>π</i> point oppositely and sum to zero, giving complete destructive interference in the ideal model.</p><p><b>Diagnostic note.</b> Cancellation of amplitude gives zero probability even though each alternative alone would have a nonzero probability.</p>",
+  "why": "<p>Choose the first contribution as a phase reference and let its magnitude be <span class=\"fl-inline\">A</span>. The second has the same magnitude with the opposite direction in the complex plane.</p><span class=\"fl-display\">A_{\\rm net}=A+Ae^{i\\pi}=A-A=0.</span><p>The corresponding probability is proportional to <span class=\"fl-inline\">|A_{\\rm net}|^2</span>, which vanishes even though each contribution in isolation would give a positive probability.</p>",
   "other": {
    "B": "<p>Doubling occurs for zero phase difference, when the vectors align.</p>",
-   "C": "<p>A quarter-cycle phase separation, not a half-cycle one, produces perpendicular arrows.</p>",
+   "C": "<p>A resultant rotated by <span class=\"fl-inline\">\\pi/4</span> occurs for equal perpendicular phasors and has magnitude <span class=\"fl-inline\">\\sqrt2 A</span>. The specified phasors are antiparallel.</p>",
    "D": "<p>Amplitudes are added before squaring; they cannot be relabeled as independent classical probabilities.</p>"
   }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Stationarity removes the linear time change, so nearby routes retain similar phase and their amplitude vectors align.</p><p><b>Diagnostic note.</b> The stationary region has finite width set by wavelength and geometry, not a mathematically isolated point carrying all light.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\phi(q)=\\omega t(q)</span> at fixed frequency. At a stationary route <span class=\"fl-inline\">q_0</span> the first derivative vanishes, so a small path variation <span class=\"fl-inline\">h</span> causes the phase change</p><span class=\"fl-display\">\\Delta\\phi\\simeq\\tfrac12\\omega t''(q_0)h^2.</span><p>Where this is much smaller than one radian, nearby smoothly weighted amplitudes point in nearly the same direction. They reinforce over a finite range. For nonzero curvature the range shrinks as <span class=\"fl-inline\">\\omega^{-1/2}</span> at fixed geometry.</p>",
   "other": {
    "B": "<p>Source and detector separation makes path length nonzero; zero variation is not zero length.</p>",
    "C": "<p>Neighboring alternatives contribute too. Their coherent sum creates the ray-like result.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Rapid phase rotation makes neighboring complex arrows point around the circle, leaving a small resultant after addition.</p><p><b>Diagnostic note.</b> \"Small net contribution\" must not be confused with \"each contribution is zero.\"</p>",
+  "why": "<p>Suppose contributions of almost constant weight have phases increasing nearly linearly as <span class=\"fl-inline\">\\phi(q)=\\phi_0+bq</span>. Apart from the common phase and weight, the sum over a segment of width <span class=\"fl-inline\">L</span> is</p><span class=\"fl-display\">\\int_0^L e^{ibq}\\,dq=\\frac{e^{ibL}-1}{ib}.</span><p>Its magnitude is at most <span class=\"fl-inline\">2/|b|</span>. For <span class=\"fl-inline\">|b|L\\gg1</span> this is small compared with the aligned value <span class=\"fl-inline\">L</span>. The suppression comes from cancellation of many nonzero terms.</p>",
   "other": {
    "A": "<p>Nonstationary alternatives are not individually forbidden in the amplitude sum.</p>",
    "B": "<p>They can have ordinary finite lengths; the important feature is phase sensitivity to path variation.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-44": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Quantum amplitudes set event probabilities, and repeated discrete detections sample the smooth interference distribution.</p><p><b>Diagnostic note.</b> Event discreteness and wave-like probability are complementary parts of one quantum description.</p>",
+  "why": "<p>For indistinguishable alternatives, the probability of a click at a detector depends on the squared magnitude of their summed amplitudes.</p><span class=\"fl-display\">P\\propto|A_1+A_2|^2.</span><p>For example, equal in-phase amplitudes give four times the single-path intensity, while opposite amplitudes cancel. At low flux the clicks arrive one by one. Accumulating them over many trials reveals the relative frequencies of clicks across the bright and dark regions.</p>",
   "other": {
    "A": "<p>A detector event is localized and whole; a field amplitude is not a fraction of a recorded click.</p>",
    "C": "<p>Single-photon interference can occur with events separated in time; photon collisions are unnecessary.</p>",
