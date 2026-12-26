@@ -240,7 +240,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>To distinguish an edge detector from a mean-brightness detector, present fields with equal average luminance but different edge positions, then translate the edge while recording timing. Add uniform flashes, small moving spots, and contrast reversals as controls. A true edge-selective response should track boundary placement or motion more strongly than global mean.</p>",
+    "body": "<p>Can a translating edge reveal a receptive field if a cell also responds to changes in overall brightness?</p><p><b>Solution.</b> Use a periodic pattern of equal-width bright and dark bars. Move it across a window containing an integer number of periods. A bright bar leaving one side reenters at the other. At every position the mean luminance is</p><span class=\"fl-display\">\\bar L=\\tfrac12 L_{\\rm bright}+\\tfrac12 L_{\\rm dark}.</span><p>With bar luminances of <span class=\"fl-inline\">80</span> and <span class=\"fl-inline\">20\\,\\mathrm{cd/m^2}</span> the mean stays at <span class=\"fl-inline\">50\\,\\mathrm{cd/m^2}</span>. Record spikes against edge position, including stationary presentations in random order. Compare with a uniform field at the same mean.</p><p>A reproducible response at particular boundary positions rules out a detector of the global mean alone. Also test small spots, uniform flashes and reversed contrast. A cell responding only to local brightness could otherwise look edge selective as the bars pass.</p>",
     "heading": "Worked Example 14 - Designing a receptive-field test",
     "kind": "example"
    },
@@ -369,7 +369,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Use two surrounds, red and neutral, and two presentation histories, adapted and unadapted. Four randomized conditions separate a main effect of current surround, a main effect of adaptation history, and their interaction. If only the adapted red-surround condition shifts the match, neither surround spectrum nor adaptation alone is sufficient.</p>",
+    "body": "<p>A subject matches a test patch against a comparison patch. Does a red surround have a different effect after adaptation? Measure the comparison setting in four conditions, using randomized blocks with enough time to reset adaptation.</p><p><b>Solution.</b> Suppose the settings on a common scale are <span class=\"fl-inline\">10,10</span> for neutral and red surrounds before adaptation and <span class=\"fl-inline\">10,14</span> afterward. Subtract the neutral setting within each history. The change in this surround effect is</p><span class=\"fl-display\">(14-10)-(10-10)=4.</span><p>An additive model predicts zero for this difference. The surround changes the match only after adaptation in these data. Averaged over the two histories it still has a main effect of <span class=\"fl-inline\">2</span> units. Likewise, the average effect of adaptation is <span class=\"fl-inline\">2</span> units. Repeat the measurements to estimate the uncertainty of all three contrasts.</p>",
     "heading": "Worked Example 15 - Factorial context design",
     "kind": "example"
    },
@@ -439,7 +439,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Compare a dark dot moving across adjacent positions with dots flashed at the same positions in random order and identical timing. Equal total luminance and local onsets control simple flicker. Extra response to ordered translation supports direction or motion sequence sensitivity.</p>",
+    "body": "<p>A dot flashes once at each of four positions, spaced by <span class=\"fl-inline\">1^\\circ</span>, at intervals of <span class=\"fl-inline\">50\\,\\mathrm{ms}</span>. How could you test whether a cell prefers rightward motion?</p><p><b>Solution.</b> Present the same four flashes in forward, reverse and shuffled orders. Keep the background, flash duration, brightness and onset spacing fixed. For the two ordered sequences the first-to-last displacement and time give</p><span class=\"fl-display\">v=\\frac{\\pm3^\\circ}{3(0.050\\,\\mathrm s)}=\\pm20^\\circ/\\mathrm s.</span><p>All three conditions have the same total light exposure at each point. Vary the starting position across trials so that an onset near one particular location cannot consistently favor one order. Compare spike counts in equal time windows. Stronger responses to both ordered sequences than to shuffles suggest sensitivity to the sequence. A repeatable forward–reverse difference tests direction preference.</p>",
     "heading": "Worked Example 22 - Separating motion from flicker",
     "kind": "example"
    },
