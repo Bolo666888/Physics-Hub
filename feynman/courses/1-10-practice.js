@@ -207,19 +207,19 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>A single cart travels at <i>0.90 m/s</i>, while a stuck pair of equal carts travels at <i>0.45 m/s</i>. To arrive simultaneously, what path-length ratio should be used?</p>",
+   "prompt": "<p>A single cart and a stuck pair of carts start simultaneously, moving at constant speeds <span class=\"fl-inline\">0.90</span> and <span class=\"fl-inline\">0.45\\,\\mathrm{m/s}</span> respectively. Which ratio of single-cart path length to pair path length gives the same arrival time?</p>",
    "choices": [
-    "<i>d<sub>single</sub>:d<sub>pair</sub>=2:1</i>",
-    "<i>1:2</i>",
-    "<i>1:1</i>",
-    "<i>4:1</i>"
+    "<span class=\"fl-inline\">2:1</span>",
+    "<span class=\"fl-inline\">1:2</span>",
+    "<span class=\"fl-inline\">1:1</span>",
+    "<span class=\"fl-inline\">4:1</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>An experiment gives <i>P<sub>f</sub>−P<sub>i</sub>=(0.0020±0.0030) kg m/s</i>. Which conclusion is best?</p>",
+   "prompt": "<p>In a collision with negligible external impulse, the measured difference is <span class=\"fl-inline\">P_f-P_i=(0.0020\\pm0.0030)\\,\\mathrm{kg\\,m/s}</span>. Which conclusion is best?</p>",
    "choices": [
     "Momentum conservation is disproved because the central value is nonzero.",
     "Momentum is exactly conserved because every experiment must agree.",
@@ -243,7 +243,7 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>In an isolated inelastic collision, which statement is correct?</p>",
+   "prompt": "<p>Two isolated bodies collide with a nonzero relative speed, stick without rotating, and emit no radiation. Which statement is correct?</p>",
    "choices": [
     "Both momentum and total energy are destroyed.",
     "Momentum decreases by the lost kinetic energy.",
@@ -255,11 +255,11 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>For fixed initial momenta and masses, which interaction removes the greatest possible amount of translational kinetic energy while leaving the bodies with a common final motion?</p>",
+   "prompt": "<p>Two isolated masses approach head-on with nonzero relative speed. At fixed initial velocities, which type of collision gives the largest possible decrease of their total translational kinetic energy?</p>",
    "choices": [
     "A superelastic separation",
     "An ideal elastic collision",
-    "A glancing collision",
+    "A partially inelastic rebound",
     "A perfectly inelastic collision"
    ],
    "section": "4"

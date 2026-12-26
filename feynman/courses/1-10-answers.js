@@ -102,7 +102,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 6,
-  "why": "<p><i>V<sub>cm</sub>=P/M=(2.0 kg m/s)/(5.0 kg)=+0.40 m/s</i>.</p><p><b>Diagnostic idea:</b> Center-of-mass velocity has the total system momentum divided by total mass. Its value must lie between the individual velocities and nearer the heavier body's velocity.</p>",
+  "why": "<p>Take right as positive. Adding the signed momenta gives <span class=\"fl-inline\">P_x=(8.0-6.0)\\,\\mathrm{kg\\,m/s}</span>. Divide by the total mass to find the velocity of the center of mass.</p><span class=\"fl-display\">V_{\\rm cm}=\\frac{P_x}{m_1+m_2}</span><span class=\"fl-display\">=\\frac{2.0\\,\\mathrm{kg\\,m/s}}{5.0\\,\\mathrm{kg}}=+0.40\\,\\mathrm{m/s}.</span><p>The result lies between <span class=\"fl-inline\">-2.0</span> and <span class=\"fl-inline\">+4.0\\,\\mathrm{m/s}</span>, slightly closer to the heavier cart's velocity.</p>",
   "other": {
    "A": "<p><i>2.0 m/s</i> is the total momentum's numerical magnitude, not a velocity; dividing by total mass is still required.</p>",
    "B": "<p>The center moves right because the signed total momentum of the stated two-cart system is positive, not left.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-14": {
   "answer": "C",
   "page": 7,
-  "why": "<p>A usable physical quantity requires recoil equality to be transitive and stable under changes in release strength, orientation, and material composition. Experiments establish these properties.</p><p><b>Diagnostic idea:</b> A definition names a procedure, while empirical regularities show that different applications of the procedure yield one consistent quantity.</p>",
+  "why": "<p>Suppose samples A and B recoil equally from rest, as do B and C. A useful mass comparison predicts that A and C will also recoil equally. This third experiment tests transitivity. Repeating each comparison with a stronger release or a different orientation tests whether the result belongs to the samples or to the details of the apparatus.</p>",
   "other": {
    "A": "<p>Equal mass does not require equal volume; materials can have different densities. A volume rule would confuse geometry with inertial response.</p>",
    "B": "<p>Gravity need not vanish. The relevant external impulse must merely cancel or be negligible in the measured direction during the comparison.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 8,
-  "why": "<p><span class=\"fl-inline\">v_f=\\frac{m_1v_1+m_2v_2}{m_1+m_2}</span> uses positive weights that sum to one, so it lies between <i>v<sub>1</sub></i> and <i>v<sub>2</sub></i>.</p><p><b>Diagnostic idea:</b> The \"between\" test is a fast reasonableness check for every one-dimensional perfectly inelastic answer.</p>",
+  "why": "<p>For a sticking collision, conserve momentum and divide by the combined mass. Subtract the first incoming velocity to see where the result lies.</p><span class=\"fl-display\">v_f=\\frac{m_1v_1+m_2v_2}{m_1+m_2}</span><span class=\"fl-display\">v_f-v_1=\\frac{m_2}{m_1+m_2}(v_2-v_1).</span><p>The fraction lies strictly between zero and one for positive masses. Starting at <span class=\"fl-inline\">v_1</span>, the final velocity therefore moves only partway toward <span class=\"fl-inline\">v_2</span> if the two differ.</p>",
   "other": {
    "A": "<p>An arithmetic mean applies only to equal masses. The general result is the mass-weighted average.</p>",
    "C": "<p>The shared velocity is zero only in the center-of-momentum frame. A laboratory frame can assign the whole stuck system a nonzero velocity.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Equal arrival time requires <i>d<sub>single</sub>/0.90=d<sub>pair</sub>/0.45</i>, hence <i>d<sub>single</sub>:d<sub>pair</sub>=0.90:0.45=2:1</i>.</p><p><b>Diagnostic idea:</b> Distance equals speed times the shared travel time. The faster cart must receive the proportionally longer course.</p>",
+  "why": "<p>Both trips last the same time <span class=\"fl-inline\">t</span>, so each path length is its speed times <span class=\"fl-inline\">t</span>. The time cancels when we divide.</p><span class=\"fl-display\">\\frac{d_{\\rm single}}{d_{\\rm pair}}=\\frac{0.90t}{0.45t}=2.</span><p>For a two-second trip the paths would be <span class=\"fl-inline\">1.80\\,\\mathrm m</span> and <span class=\"fl-inline\">0.90\\,\\mathrm m</span>. The faster cart must travel the longer path.</p>",
   "other": {
    "B": "<p>This sends the slower stuck pair along the longer path, so its arrival would be later rather than simultaneous.</p>",
    "C": "<p>Equal distances require equal speeds for simultaneous arrival, which the stated speeds do not have.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Zero lies within the interval from <i>-0.0010</i> to <i>+0.0050 kg m/s</i>, so the discrepancy is compatible with zero at the stated uncertainty.</p><p><b>Diagnostic idea:</b> Compare residuals with uncertainty and estimated external impulse, not with an impossible demand for perfectly rounded equality.</p>",
+  "why": "<p>Compare the measured momentum residual with the stated uncertainty. The lower and upper ends of the quoted interval are</p><span class=\"fl-display\">0.0020-0.0030=-0.0010</span><span class=\"fl-display\">0.0020+0.0030=+0.0050</span><p>in <span class=\"fl-inline\">\\mathrm{kg\\,m/s}</span>. The interval includes zero and the residual is about <span class=\"fl-inline\">0.67</span> uncertainty units. With negligible external impulse the result is consistent with conservation. It cannot establish exact equality.</p>",
   "other": {
    "A": "<p>Experimental central values almost never equal the theoretical value exactly. A deviation smaller than its uncertainty is not statistically persuasive evidence of failure.</p>",
    "B": "<p>Conservation does not license declaring exact agreement regardless of data. Measurements, calibrations, and external impulses must be evaluated honestly.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-20": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Combining nominally equal units creates rational mass ratios. Symmetry, Galilean transformations, and endpoint tests then support the general mass-weighted momentum sum.</p><p><b>Diagnostic idea:</b> The lecture's route shows how composition and symmetry can expose a conserved quantity before one relies on a detailed microscopic force calculation.</p>",
+  "why": "<p>Join identical mass units into groups and release the two groups from rest with negligible external impulse. For two units recoiling against three, the predicted balance is</p><span class=\"fl-display\">2m v_1+3m v_2=0,\\qquad v_1=-\\tfrac32v_2.</span><p>Testing many such groups checks that a contribution proportional to mass times velocity adds consistently. Composition and symmetry then motivate the general rule without specifying the release force in detail.</p>",
   "other": {
    "A": "<p>Mass and momentum are not restricted to integers. Rational constructions are stepping stones that can approximate general positive ratios.</p>",
    "B": "<p>The argument still depends on measuring velocities or simultaneous travel, not replacing them with direct force readings.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Internal deformation, heat, sound, rotation, and excitation can receive energy while equal-and-opposite internal impulses preserve the total momentum vector.</p><p><b>Diagnostic idea:</b> \"Inelastic\" classifies kinetic-energy change, not momentum conservation. Always distinguish total energy from translational kinetic energy.</p>",
+  "why": "<p>In an isolated collision the internal impulses cancel in the total momentum sum. A reduction in relative motion can still increase internal energy. For example, equal masses approaching at opposite speeds of magnitude <span class=\"fl-inline\">u</span> and sticking at rest have</p><span class=\"fl-display\">P_i=P_f=0,\\qquad K_i=mu^2,\\qquad K_f=0.</span><p>Deformation, vibration and warming can account for the entire change in translational energy. Total energy stays constant.</p>",
   "other": {
    "A": "<p>An isolated interaction conserves total energy and total momentum. Only a selected macroscopic form, translational kinetic energy, may decrease.</p>",
    "B": "<p>Energy in joules cannot be subtracted from momentum in <i>kg m/s</i>. The momentum balance and energy inventory are separate equations.</p>",
@@ -212,11 +212,11 @@ Feynman.add('1-10', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Sticking sets final relative velocity to zero. For given masses and initial momenta, it removes all center-of-momentum-frame relative kinetic energy, the largest loss compatible with one shared final motion.</p><p><b>Diagnostic idea:</b> The center-of-mass kinetic term is fixed by total momentum; only relative-motion energy is available for conversion during an isolated collision.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">M=m_1+m_2</span> and let <span class=\"fl-inline\">\\mu=m_1m_2/M</span> be the reduced mass. Split the kinetic energy into center-of-mass motion and relative motion.</p><span class=\"fl-display\">K=\\frac{|\\mathbf P|^2}{2M}+\\frac{\\mu}{2}|\\mathbf v_1-\\mathbf v_2|^2.</span><p>The first term is fixed by momentum conservation. The second cannot be negative and falls to zero when the two final velocities coincide. A perfectly inelastic collision reaches that lower bound.</p>",
   "other": {
    "A": "<p>A superelastic interaction converts stored internal energy into additional translational kinetic energy rather than removing the maximum amount.</p>",
    "B": "<p>An elastic collision preserves relative-motion kinetic energy, so it does not remove translational kinetic energy.</p>",
-   "C": "<p>\"Glancing\" describes geometry, not a unique kinetic-energy loss. The bodies also need not finish with a common velocity.</p>"
+   "C": "<p>A rebound leaves nonzero relative speed. Some kinetic energy therefore remains above the minimum fixed by total momentum.</p>"
   }
  },
  "MCQ-23": {
