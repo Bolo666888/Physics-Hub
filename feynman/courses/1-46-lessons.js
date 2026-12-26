@@ -50,7 +50,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Self-check · A two-step interval",
     "kind": "check",
     "body": "<p>An independent counter confirms exactly two clicks occurred in one sampling interval. For equal independent forward and reverse rates, what is the probability of returning to the original angle? Which other displacements are possible?</p>",
-    "answer": "<p>The four ordered sign pairs <span class=\"fl-inline\">++</span>, <span class=\"fl-inline\">+-</span>, <span class=\"fl-inline\">-+</span> and <span class=\"fl-inline\">--</span> are equally likely when conditioned on two steps. Two pairs cancel, giving probability <span class=\"fl-inline\">1/2</span> for zero displacement. The remaining pairs give <span class=\"fl-inline\">+0.040</span> or <span class=\"fl-inline\">-0.040\\ \\mathrm{rad}</span>, each with probability <span class=\"fl-inline\">1/4</span>. The mean displacement is still zero.</p>"
+    "answer": "<p>Condition on two clicks. Equal forward and reverse rates make the four ordered sign pairs <span class=\"fl-inline\">++</span>, <span class=\"fl-inline\">+-</span>, <span class=\"fl-inline\">-+</span> and <span class=\"fl-inline\">--</span> equally likely. With step angle <span class=\"fl-inline\">\\theta=0.020\\,\\mathrm{rad}</span> the distribution is</p><span class=\"fl-display\">P(0)=\\frac24,\\qquad P(+2\\theta)=P(-2\\theta)=\\frac14.</span><p>The ratchet returns to its initial angle half the time. The two nonzero displacements are <span class=\"fl-inline\">+0.040</span> and <span class=\"fl-inline\">-0.040\\,\\mathrm{rad}</span>. Their contributions to the mean cancel.</p>"
    }
   ]
  },
@@ -153,7 +153,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Self-check · Two identical records",
     "kind": "check",
     "body": "<p>Two registers contain identical copies of one unbiased bit. Each register separately looks random. If the reset mechanism can use both registers together, what is the ideal minimum heat for resetting the pair in a single bath at temperature <span class=\"fl-inline\">T</span>? Assume symmetric memory states and no other records.</p>",
-    "answer": "<p>The pair occupies only <span class=\"fl-inline\">00</span> or <span class=\"fl-inline\">11</span> with equal probabilities, so its joint entropy is <span class=\"fl-inline\">k\\ln 2</span>. A reversible controlled flip maps <span class=\"fl-inline\">11</span> to <span class=\"fl-inline\">10</span> while leaving <span class=\"fl-inline\">00</span> unchanged. The second register is then blank, and only the first requires erasure. The ideal joint heat cost is <span class=\"fl-inline\">kT\\ln2</span>.</p>"
+    "answer": "<p>Only <span class=\"fl-inline\">00</span> and <span class=\"fl-inline\">11</span> occur, each with probability <span class=\"fl-inline\">1/2</span>. The joint entropy counts two possible pairs, even though each register viewed separately appears random.</p><span class=\"fl-display\">S_{\\rm pair}=-2k\\left(\\tfrac12\\ln\\tfrac12\\right)=k\\ln2.</span><p>A reversible controlled flip maps <span class=\"fl-inline\">11</span> to <span class=\"fl-inline\">10</span> and leaves <span class=\"fl-inline\">00</span> unchanged. The second register is now blank. Resetting the remaining unbiased bit ideally releases <span class=\"fl-inline\">Q_{\\rm bath,min}=T S_{\\rm pair}=kT\\ln2</span> to the bath. Counting the copies as independent would double the estimate.</p>"
    }
   ]
  },
@@ -265,7 +265,7 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Self-check · Stationary but circulating",
     "kind": "check",
     "body": "<p>A three-state ring has equal state probabilities. From each state, the clockwise jump rate is <span class=\"fl-inline\">6\\,\\mathrm{s^{-1}}</span> and the counterclockwise rate is <span class=\"fl-inline\">3\\,\\mathrm{s^{-1}}</span>. Can the probabilities stay constant? Is this detailed balance?</p>",
-    "answer": "<p>Each state receives and loses <span class=\"fl-inline\">(6+3)/3=3</span> units of probability per second, so its probability can stay constant. On each edge, however, the clockwise current exceeds its reverse by <span class=\"fl-inline\">(6-3)/3=1\\,\\mathrm{s^{-1}}</span>. A sustained circulation violates detailed balance in this jump model.</p>"
+    "answer": "<p>Each state sends out probability at rate <span class=\"fl-inline\">(6+3)/3=3\\,\\mathrm{s^{-1}}</span> and receives the same total. Its probability can remain steady. Now compare opposite flows on just one edge,</p><span class=\"fl-display\">J_{\\circlearrowright}=\\frac13(6\\,\\mathrm{s^{-1}})-\\frac13(3\\,\\mathrm{s^{-1}})=1\\,\\mathrm{s^{-1}}.</span><p>The net current circulates without changing the populations. Detailed balance would require zero current on each edge, so this stationary state fails that stronger condition.</p>"
    }
   ]
  },
