@@ -342,42 +342,82 @@ Feynman.add('2-05', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The exterior field integrates to <span class=\"fl-inline\">\\phi(R)=Q/(4\\pi\\epsilon_0R)</span> at the surface. In the interior <span class=\"fl-inline\">\\mathbf E=\\mathbf0</span>, so there is no additional change in potential on the way to the center. The potential retains the surface value throughout.</p>"
+  "why": "<p>The exterior field integrates to <span class=\"fl-inline\">\\phi(R)=Q/(4\\pi\\epsilon_0R)</span> at the surface. In the interior <span class=\"fl-inline\">\\mathbf E=\\mathbf0</span>, so there is no additional change in potential on the way to the center. The potential retains the surface value throughout.</p>",
+  "other": {
+   "A": "<p>Zero field fixes the slope of the potential. The reference at infinity and the exterior field fix the constant inside.</p>",
+   "B": "<p>A <span class=\"fl-inline\">1/r</span> potential has a nonzero gradient inside the shell. It would require a point charge at the center.</p>",
+   "D": "<p>The shell lies a finite distance from every strictly interior point. Integrating over the shell gives a finite potential.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Zero interior field means zero potential difference between any two interior points. Since potential is continuous through an ordinary surface charge layer, the center and surface have the same potential relative to infinity.</p>"
+  "why": "<p>Zero interior field means zero potential difference between any two interior points. Since potential is continuous through an ordinary surface charge layer, the center and surface have the same potential relative to infinity.</p>",
+  "other": {
+   "B": "<p>The zero of potential is already assigned to infinity. The center shares the potential of the surface.</p>",
+   "C": "<p>No part of the exterior voltage drop occurs in the cavity. The probe experiences no electric force along the interior path.</p>",
+   "D": "<p>Work depends on the potential <b>difference</b> along the path. Both endpoints are at the same voltage.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 24,
-  "why": "<p>The radial field is constant in magnitude on a sphere of radius <span class=\"fl-inline\">r</span>. The surface area contributes a factor <span class=\"fl-inline\">r^2</span>, so the powers combine as</p><span class=\"fl-display\">\\Phi_E\\propto r^2r^{-(2+\\delta)}=r^{-\\delta}.</span><p>Only <span class=\"fl-inline\">\\delta=0</span> makes the nonzero flux independent of radius in this trial model.</p>"
+  "why": "<p>The radial field is constant in magnitude on a sphere of radius <span class=\"fl-inline\">r</span>. The surface area contributes a factor <span class=\"fl-inline\">r^2</span>, so the powers combine as</p><span class=\"fl-display\">\\Phi_E\\propto r^2r^{-(2+\\delta)}=r^{-\\delta}.</span><p>Only <span class=\"fl-inline\">\\delta=0</span> makes the nonzero flux independent of radius in this trial model.</p>",
+  "other": {
+   "A": "<p>This reverses the sign of the field exponent and leaves out the spherical area.</p>",
+   "B": "<p>A flux requires multiplication by <span class=\"fl-inline\">4\\pi r^2</span>. Even for <span class=\"fl-inline\">\\delta=0</span> the inverse square in the field disappears from the flux.</p>",
+   "C": "<p>Geometry supplies <span class=\"fl-inline\">r^2</span> in the area. Only a matching <span class=\"fl-inline\">r^{-2}</span> field makes the product constant.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 24,
-  "why": "<p>For two radii the common normalization cancels. The flux ratio is <span class=\"fl-inline\">(r_2/r_1)^{-\\delta}=10^{-0.01}\\simeq0.977</span>. A slightly steeper field decay than inverse square leaves slightly less flux at larger radius.</p>"
+  "why": "<p>For two radii the common normalization cancels. The flux ratio is <span class=\"fl-inline\">(r_2/r_1)^{-\\delta}=10^{-0.01}\\simeq0.977</span>. A slightly steeper field decay than inverse square leaves slightly less flux at larger radius.</p>",
+  "other": {
+   "A": "<p>A positive exponent here would mean the area grows faster than the field falls. The assumed field falls slightly faster than inverse square.</p>",
+   "C": "<p>This is the field ratio alone. The larger sphere has one hundred times the area.</p>",
+   "D": "<p>Exact cancellation would require an exponent of <span class=\"fl-inline\">-2</span>. The additional <span class=\"fl-inline\">-0.01</span> produces a small measurable decrease.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 25,
-  "why": "<p>A measured ratio agrees with a prediction only to the precision allowed by calibration, geometry and repeatability. Translate the uncertainty into a permitted range of exponents or other model parameters over the tested distances. Agreement still rules out some alternatives.</p>"
+  "why": "<p>A measured ratio agrees with a prediction only to the precision allowed by calibration, geometry and repeatability. Translate the uncertainty into a permitted range of exponents or other model parameters over the tested distances. Agreement still rules out some alternatives.</p>",
+  "other": {
+   "B": "<p>A nonzero experimental error allows a range of exponents arbitrarily close to two.</p>",
+   "C": "<p>Even a null result excludes departures large enough to have been detected at the tested distances.</p>",
+   "D": "<p>The factor <span class=\"fl-inline\">4\\pi r^2</span> is specific to spheres in three spatial dimensions. It enters directly into the flux prediction.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Taking logarithms of <span class=\"fl-inline\">\\Phi_E(10r)/\\Phi_E(r)=10^{-\\delta}</span> gives <span class=\"fl-inline\">\\delta=-\\ln[\\Phi_E(10r)/\\Phi_E(r)]/\\ln10</span>. A small fractional tolerance of <span class=\"fl-inline\">0.002</span> corresponds approximately to</p><span class=\"fl-display\">|\\delta|\\lesssim\\frac{0.002}{\\ln10}\\simeq8.7\\times10^{-4}.</span><p>This is a constraint within the assumed power law and distance range. A null result has finite resolving power.</p>"
+  "why": "<p>Taking logarithms of <span class=\"fl-inline\">\\Phi_E(10r)/\\Phi_E(r)=10^{-\\delta}</span> gives <span class=\"fl-inline\">\\delta=-\\ln[\\Phi_E(10r)/\\Phi_E(r)]/\\ln10</span>. A small fractional tolerance of <span class=\"fl-inline\">0.002</span> corresponds approximately to</p><span class=\"fl-display\">|\\delta|\\lesssim\\frac{0.002}{\\ln10}\\simeq8.7\\times10^{-4}.</span><p>This is a constraint within the assumed power law and distance range. A null result has finite resolving power.</p>",
+  "other": {
+   "A": "<p>Ratios slightly above or below one are still allowed by the stated uncertainty.</p>",
+   "B": "<p>For example, <span class=\"fl-inline\">\\delta=0.0005</span> shifts the ratio by about <span class=\"fl-inline\">0.115\\%</span>, small enough to pass this test.</p>",
+   "C": "<p>A sufficiently steep power gives a ratio outside <span class=\"fl-inline\">0.998</span> to <span class=\"fl-inline\">1.002</span>. The radius ratio provides a finite constraint.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The field acting on a small surface patch excludes the field it creates itself. In the smooth-surface limit, average the limiting fields just outside and inside to remove the patch's opposing self-fields.</p><span class=\"fl-display\">E_{\\rm other}=\\frac12\\left(\\frac{\\sigma}{\\epsilon_0}+0\\right).</span><p>The outward force per area is <span class=\"fl-inline\">\\sigma E_{\\rm other}=\\sigma^2/(2\\epsilon_0)</span>. Reversing the sign of the surface charge leaves the pressure outward.</p>"
+  "why": "<p>The field acting on a small surface patch excludes the field it creates itself. In the smooth-surface limit, average the limiting fields just outside and inside to remove the patch's opposing self-fields.</p><span class=\"fl-display\">E_{\\rm other}=\\frac12\\left(\\frac{\\sigma}{\\epsilon_0}+0\\right).</span><p>The outward force per area is <span class=\"fl-inline\">\\sigma E_{\\rm other}=\\sigma^2/(2\\epsilon_0)</span>. Reversing the sign of the surface charge leaves the pressure outward.</p>",
+  "other": {
+   "A": "<p>Multiplying by the full exterior field includes the patch's own field. The other charges supply only half that field at the patch.</p>",
+   "C": "<p>This has units of electric field. Multiplication by the surface charge per unit area gives force per area.</p>",
+   "D": "<p>This scales as inverse pressure and would diverge as the surface charge disappears.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Use <span class=\"fl-inline\">p=\\sigma^2/(2\\epsilon_0)</span>. Doubling <span class=\"fl-inline\">\\sigma</span> multiplies the pressure by four, giving <span class=\"fl-inline\">8.0\\,\\mathrm{Pa}</span>. The factor of one half accounts for removing the field of the surface patch from its own force. Multiplying the new surface charge by the entire exterior field would double the correct result.</p>"
+  "why": "<p>Use <span class=\"fl-inline\">p=\\sigma^2/(2\\epsilon_0)</span>. Doubling <span class=\"fl-inline\">\\sigma</span> multiplies the pressure by four, giving <span class=\"fl-inline\">8.0\\,\\mathrm{Pa}</span>. The factor of one half accounts for removing the field of the surface patch from its own force. Multiplying the new surface charge by the entire exterior field would double the correct result.</p>",
+  "other": {
+   "B": "<p>This would follow from using the full exterior field on the patch. Its own contribution must be removed.</p>",
+   "C": "<p>This scales the original <span class=\"fl-inline\">2.0\\,\\mathrm{Pa}</span> linearly. Both the charge per area and the field from the other charges double.</p>",
+   "D": "<p>This is the pressure at the original density. The new pressure grows as the square of the density.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "A",
