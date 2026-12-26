@@ -64,19 +64,19 @@ Feynman.add('2-09', 'answers', {
   "page": 7,
   "why": "<p>A field mill periodically exposes and shields a conducting sensing plate. The induced surface charge changes as the exposed area changes. Charge flowing to and from the plate gives an alternating signal even in a steady external field.</p>",
   "other": {
-   "A": "<p>An exposed plate in a nonzero normal field has a nonzero induced surface charge.</p>",
-   "B": "<p>Conducting probes redistribute charge and can distort the air field. Their geometry and shielding must be calibrated.</p>",
-   "C": "<p>The inferred field needs a measured charge change and a known effective area.</p>"
+   "A": "<p>The external field can remain constant through many cycles. The rotating shield supplies the periodic change.</p>",
+   "B": "<p>The modulation works even with constant permittivity. It changes which part of the electrode is exposed.</p>",
+   "C": "<p>A field mill responds to electrostatic induction and can work in the absence of a conduction current in the air.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 8,
-  "why": "<p>For a calibrated planar sensor, a normal field induces surface charge density <span class=\"fl-inline\">\\epsilon_0 E_n</span>. Switching an area <span class=\"fl-inline\">A</span> from fully shielded to exposed changes the charge by <span class=\"fl-inline\">\\Delta Q\\simeq\\epsilon_0 E_n A</span>. Dividing by <span class=\"fl-inline\">\\epsilon_0 A</span> gives the field component.</p>",
+  "why": "<p>In the calibrated geometry, <span class=\"fl-inline\">\\Delta Q=\\epsilon_0 E_n A</span>. Use the change in exposed area and convert picocoulombs to coulombs.</p><span class=\"fl-display\">E_n=\\frac{-17.7\\times10^{-12}}{(8.85\\times10^{-12})(0.020)}</span><span class=\"fl-display\">=-100\\,\\mathrm{V/m}.</span><p>The minus sign means the field points into the sensing surface.</p>",
   "other": {
-   "A": "<p>A field mill samples its own surroundings. The local value can differ greatly from a worldwide mean.</p>",
-   "B": "<p>Conducting probes redistribute charge and can distort the air field. Their geometry and shielding must be calibrated.</p>",
-   "D": "<p>The sign comes from the direction of charge transfer. The area and shielding determine the conversion factor.</p>"
+   "A": "<p>The observed charge change is negative, which makes the field component negative for the specified outward normal.</p>",
+   "B": "<p>Dividing the charge by permittivity alone gives <span class=\"fl-inline\">-2.00\\,\\mathrm{V\\,m}</span>. The exposed area still has to divide that result.</p>",
+   "D": "<p>The switch is from shielded to fully exposed. There is no second equal change of opposite polarity to divide out.</p>"
   }
  },
  "MCQ-09": {
@@ -84,19 +84,19 @@ Feynman.add('2-09', 'answers', {
   "page": 8,
   "why": "<p>Potential difference is accumulated work per unit charge with a minus sign. Along a vertical column, <span class=\"fl-inline\">V(h)-V(0)=-\\int_0^h E_z(z)\\,dz</span>. The field may change rapidly with altitude even on a clear day.</p>",
   "other": {
-   "A": "<p>A single field measurement at the ground leaves the rest of the profile undetermined.</p>",
-   "B": "<p>The integral of a downward field over a nonzero height gives a positive potential increase in this convention.</p>",
-   "D": "<p>Using the ground field over the entire column assumes it is independent of height. Conductivity and field generally vary with altitude.</p>"
+   "A": "<p>This uses only the final reading and gives the wrong sign even for a uniform nonzero field.</p>",
+   "B": "<p>This integral gives the work done by the field per unit positive charge. The potential change is its negative.</p>",
+   "D": "<p>Extending the ground reading throughout the column assumes a constant field. Altitude dependence generally changes the result.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 9,
-  "why": "<p>For a measured profile, divide the column into thin layers and sum <span class=\"fl-inline\">-E_z\\Delta z</span>. The limit is the signed area under the downward-field versus height curve. Its units are <span class=\"fl-inline\">(\\mathrm{V/m})\\mathrm m=\\mathrm V</span>.</p>",
+  "why": "<p>A linear profile has height average equal to the mean of its endpoint values. Hence <span class=\"fl-inline\">\\overline{E_z}=(-120-20)/2=-70\\,\\mathrm{V/m}</span>. The potential rise is the negative signed area under the profile.</p><span class=\"fl-display\">\\Delta V=-\\overline{E_z}\\,\\Delta z</span><span class=\"fl-display\">=-(-70)(100)\\,\\mathrm V=+7.0\\,\\mathrm{kV}.</span>",
   "other": {
-   "B": "<p>The integral needs the vertical profile in this column. A global average over surface locations loses the height dependence.</p>",
-   "C": "<p>Using an unsigned area can miss cancellation if a layer reverses the field.</p>",
-   "D": "<p>Using the ground field over the entire column assumes it is independent of height. Conductivity and field generally vary with altitude.</p>"
+   "B": "<p>The average field is negative. The potential change for upward displacement therefore has positive sign.</p>",
+   "C": "<p>This extends the strong ground field across the entire height. The field weakens linearly with altitude.</p>",
+   "D": "<p>This is the triangular part of the area only. The <span class=\"fl-inline\">20\\,\\mathrm{V/m}</span> baseline across <span class=\"fl-inline\">100\\,\\mathrm m</span> adds <span class=\"fl-inline\">2.0\\,\\mathrm{kV}</span>.</p>"
   }
  },
  "MCQ-11": {
@@ -104,19 +104,19 @@ Feynman.add('2-09', 'answers', {
   "page": 9,
   "why": "<p>A positive ion drifts with the electric field and a negative ion drifts against it. Conventional current is charge times directed particle flux. The negative ion's opposite charge and opposite drift multiply to give the same current direction as the positive ion.</p>",
   "other": {
-   "A": "<p>In a weak nonzero field, mobile ions make a finite conduction current possible.</p>",
-   "C": "<p>Equal numbers of opposite charges can cancel charge density. Their drift currents add because the drift directions reverse too.</p>",
-   "D": "<p>The size of the ion current depends on the field, the available densities and the mobilities.</p>"
+   "A": "<p>Charge and drift direction both reverse between species. The two sign changes cancel in the current.</p>",
+   "C": "<p>Positive charge drifting downward defines a downward contribution. Negative charge drifting up adds to it.</p>",
+   "D": "<p>Each moving species supplies a term <span class=\"fl-inline\">n_s q_s\\mathbf v_s</span>. Both terms count even at equal densities.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Write the contributions as <span class=\"fl-inline\">n_+e\\mu_+\\mathbf E</span> and <span class=\"fl-inline\">n_-(-e)(-\\mu_-\\mathbf E)</span> for positive mobilities. They add to <span class=\"fl-inline\">e(n_+\\mu_++n_-\\mu_-)\\mathbf E</span>. Even an electrically neutral sample can conduct.</p>",
+  "why": "<p>With drift velocities <span class=\"fl-inline\">\\pm\\mu\\mathbf E</span> and charges <span class=\"fl-inline\">\\pm e</span>, the two current contributions are</p><span class=\"fl-display\">\\mathbf J_+=ne\\mu\\mathbf E,</span><span class=\"fl-display\">\\mathbf J_-=n(-e)(-\\mu\\mathbf E)=ne\\mu\\mathbf E.</span><p>They add to <span class=\"fl-inline\">2ne\\mu\\mathbf E</span> even though the local charge density <span class=\"fl-inline\">ne-ne</span> vanishes.</p>",
   "other": {
-   "A": "<p>Ion density and drift speed vary locally, so a global average cannot test the direction of each species' contribution.</p>",
-   "C": "<p>Ignoring the charge sign would incorrectly turn the two conventional currents into opposite contributions.</p>",
-   "D": "<p>Equal numbers of opposite charges can cancel charge density. Their drift currents add because the drift directions reverse too.</p>"
+   "A": "<p>The charge densities cancel, but the two carrier velocities have opposite signs. Neutrality does not require the current to vanish.</p>",
+   "C": "<p>This is the magnitude from one ion species. The other carries an equal current in the same direction.</p>",
+   "D": "<p>The density <span class=\"fl-inline\">n</span> already refers to each species. Using <span class=\"fl-inline\">2n</span> for each one would double the actual carrier population.</p>"
   }
  },
  "MCQ-13": {
@@ -124,9 +124,9 @@ Feynman.add('2-09', 'answers', {
   "page": 10,
   "why": "<p>In a weak field the average drift of each ion species is proportional to the field because collisions limit its acceleration. Multiplying each drift velocity by the corresponding charge density and summing gives <span class=\"fl-inline\">\\mathbf J=\\kappa\\mathbf E</span>.</p>",
   "other": {
-   "A": "<p>Ionization supplies mobile carriers, so atmospheric conductivity need not be zero.</p>",
-   "B": "<p>At fixed conductivity, doubling a weak applied field doubles the drift current.</p>",
-   "C": "<p>A current prediction requires the field and either the conductivity or the underlying carrier data.</p>"
+   "A": "<p>The drift speed of each carrier also enters the current. At fixed mobility that speed increases with field.</p>",
+   "B": "<p>An inverse dependence on conductivity arises for the field at fixed current. Here the field is varied and the conductivity stays fixed.</p>",
+   "C": "<p>The dissipated power density <span class=\"fl-inline\">\\kappa E^2</span> quadruples. The current density itself is linear in the field.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('2-09', 'answers', {
   "page": 11,
   "why": "<p>Define mobility as the magnitude of drift speed per unit field. Each species contributes <span class=\"fl-inline\">n_s|q_s|\\mu_s</span> to <span class=\"fl-inline\">\\kappa</span>. This separates how many carriers exist, how much charge each carries and how readily each moves.</p>",
   "other": {
-   "A": "<p>At fixed conductivity, doubling a weak applied field doubles the drift current.</p>",
-   "B": "<p>Conductivity varies with local ionization and aerosol concentration. Averaging hides those dependencies.</p>",
-   "D": "<p>The proportional law assumes weak fields. A strong field can change both the carrier population and the response.</p>"
+   "A": "<p>Signed charges alone would make equal positive and negative populations cancel. Negative ions also drift oppositely.</p>",
+   "B": "<p>Mobility is drift speed divided by field strength. Faster drift at fixed field increases the conductivity.</p>",
+   "D": "<p>This omits the number of carriers per volume. A more dilute sample conducts less if single-particle mobilities stay fixed.</p>"
   }
  },
  "MCQ-15": {

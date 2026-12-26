@@ -75,96 +75,96 @@ Feynman.add('2-09', 'practice', {
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>Which statement about field measurement is best?</p>",
+   "prompt": "<p>A field mill produces an alternating current signal even in a steady atmospheric electric field. What varies periodically?</p>",
    "choices": [
-    "The quantity is zero under every atmospheric condition.",
-    "Two passive probes never disturb the field.",
-    "No measurement or boundary condition is needed.",
-    "Periodic shielding converts induced surface charge into a measurable signal."
+    "The polarity of the external atmospheric field.",
+    "The permittivity of the air around the sensing plate.",
+    "The rate of radioactive ion production immediately above the plate.",
+    "The exposed sensing area and hence the induced charge on the plate."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>Which reasoning test best follows from this claim: Periodic shielding converts induced surface charge into a measurable signal.</p>",
+   "prompt": "<p>A calibrated field mill exposes <span class=\"fl-inline\">0.020\\,\\mathrm{m^2}</span> of a planar electrode. Its induced charge changes by <span class=\"fl-inline\">-17.7\\,\\mathrm{pC}</span> from the fully shielded state. With <span class=\"fl-inline\">\\epsilon_0=8.85\\times10^{-12}\\,\\mathrm{F/m}</span>, what is the outward field component?</p>",
    "choices": [
-    "Replace every local value by the same global average.",
-    "Two passive probes never disturb the field.",
-    "Use <i>E<sub>n</sub>=Δ Q/(ε<sub>0</sub>A)</i>.",
-    "Ignore sign, scale, and instrument disturbance."
+    "<span class=\"fl-inline\">+100\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">-2.00\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">-100\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">-50.0\\,\\mathrm{V/m}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Which statement about column potential is best?</p>",
+   "prompt": "<p>Take <span class=\"fl-inline\">z</span> vertically upward and let <span class=\"fl-inline\">E_z(z)</span> be the signed electrostatic field component. How should a measured altitude profile be converted to <span class=\"fl-inline\">V(h)-V(0)</span>?</p>",
    "choices": [
-    "No measurement or boundary condition is needed.",
-    "The quantity is zero under every atmospheric condition.",
-    "Potential change is the height integral of field.",
-    "Multiply the ground field by every atmospheric height."
+    "<span class=\"fl-inline\">hE_z(h)</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\int_0^h E_z\\,dz</span>",
+    "<span class=\"fl-inline\">\\displaystyle-\\int_0^h E_z\\,dz</span>",
+    "<span class=\"fl-inline\">-hE_z(0)</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>Which reasoning test best follows from this claim: Potential change is the height integral of field.</p>",
+   "prompt": "<p>In an idealized profile, <span class=\"fl-inline\">E_z</span> varies linearly from <span class=\"fl-inline\">-120\\,\\mathrm{V/m}</span> at the ground to <span class=\"fl-inline\">-20\\,\\mathrm{V/m}</span> at <span class=\"fl-inline\">100\\,\\mathrm m</span>. With <span class=\"fl-inline\">z</span> upward, find the potential change on ascending those <span class=\"fl-inline\">100\\,\\mathrm m</span>.</p>",
    "choices": [
-    "Use the area under the field-height curve.",
-    "Replace every local value by the same global average.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Multiply the ground field by every atmospheric height."
+    "<span class=\"fl-inline\">+7.0\\,\\mathrm{kV}</span>",
+    "<span class=\"fl-inline\">-7.0\\,\\mathrm{kV}</span>",
+    "<span class=\"fl-inline\">+12\\,\\mathrm{kV}</span>",
+    "<span class=\"fl-inline\">+5.0\\,\\mathrm{kV}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>Which statement about ion current is best?</p>",
+   "prompt": "<p>Positive ions drift downward in a weak downward field while negative ions drift upward. Which way does each species contribute to conventional current?</p>",
    "choices": [
-    "The quantity is zero under every atmospheric condition.",
-    "Positive and negative ion species can add to conventional current.",
-    "Their currents always cancel.",
-    "No measurement or boundary condition is needed."
+    "The two currents oppose each other because the drifts oppose each other.",
+    "Both species contribute downward current.",
+    "Both species contribute upward current.",
+    "Only the more numerous species contributes."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Which reasoning test best follows from this claim: Positive and negative ion species can add to conventional current.</p>",
+   "prompt": "<p>Air contains number density <span class=\"fl-inline\">n</span> of each of two singly charged ion species, with equal positive mobility <span class=\"fl-inline\">\\mu</span>. In a weak field of magnitude <span class=\"fl-inline\">E</span>, what is the conventional current density magnitude?</p>",
    "choices": [
-    "Replace every local value by the same global average.",
-    "Charge and drift direction reverse together.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Their currents always cancel."
+    "Zero",
+    "<span class=\"fl-inline\">2ne\\mu E</span>",
+    "<span class=\"fl-inline\">ne\\mu E</span>",
+    "<span class=\"fl-inline\">4ne\\mu E</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>Which statement about conductivity is best?</p>",
+   "prompt": "<p>A weak atmospheric field is doubled without changing the ion densities or mobilities. How does the drift current density respond in the linear conduction regime?</p>",
    "choices": [
-    "The quantity is zero under every atmospheric condition.",
-    "Current is independent of field.",
-    "No measurement or boundary condition is needed.",
-    "Weak-field ion conduction obeys <b><i>J</i></b> <i>=κ</i> <b><i>E</i></b>."
+    "It stays fixed because the carrier density is fixed.",
+    "It falls to half its original magnitude.",
+    "It becomes four times as large.",
+    "It doubles along the same direction."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 9,
-   "prompt": "<p>Which reasoning test best follows from this claim: Weak-field ion conduction obeys <b><i>J</i></b> <i>=κ</i> <b><i>E</i></b>.</p>",
+   "prompt": "<p>For ion species <span class=\"fl-inline\">s</span> with density <span class=\"fl-inline\">n_s</span>, signed charge <span class=\"fl-inline\">q_s</span> and positive drift mobility <span class=\"fl-inline\">\\mu_s</span>, which sum gives the weak-field conductivity?</p>",
    "choices": [
-    "Current is independent of field.",
-    "Replace every local value by the same global average.",
-    "Conductivity includes density, charge, and mobility.",
-    "Ignore sign, scale, and instrument disturbance."
+    "<span class=\"fl-inline\">\\sum_s n_s q_s\\mu_s</span>",
+    "<span class=\"fl-inline\">\\sum_s n_s|q_s|/\\mu_s</span>",
+    "<span class=\"fl-inline\">\\sum_s n_s|q_s|\\mu_s</span>",
+    "<span class=\"fl-inline\">\\sum_s |q_s|\\mu_s</span>"
    ],
    "section": "2"
   },
