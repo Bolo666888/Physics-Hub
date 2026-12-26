@@ -272,21 +272,21 @@ Feynman.add('1-23', 'answers', {
  "MCQ-28": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Inductance multiplies the second derivative of charge just as mass multiplies acceleration.</p><p>The analogy maps equation structure and energy roles, not literal material identity.</p>",
+  "why": "<p>Express the loop voltage in terms of charge <span class=\"fl-inline\">q</span> and the mechanical force in terms of displacement <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">L\\ddot q+R\\dot q+q/C=V,</span><span class=\"fl-display\">m\\ddot x+c\\dot x+kx=F.</span><p>The second derivatives identify inductance with mass in this mapping. The stored energies <span class=\"fl-inline\">LI^2/2</span> and <span class=\"fl-inline\">m\\dot x^2/2</span> confirm the same correspondence because <span class=\"fl-inline\">I=\\dot q</span>.</p>",
   "other": {
-   "A": "<p>Resistance corresponds to mechanical damping.</p>",
+   "A": "<p>Resistance multiplies current, the first derivative of charge. Its mechanical counterpart is the coefficient of viscous drag.</p>",
    "B": "<p>Inverse capacitance corresponds to stiffness in the charge equation.</p>",
-   "C": "<p>Charge corresponds to displacement.</p>"
+   "C": "<p>Charge is the variable differentiated twice. Mass corresponds to the coefficient of that second derivative.</p>"
   }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Resistance is real, inductive reactance positive imaginary, and capacitive reactance negative imaginary.</p><p>Units of every term are ohms.</p>",
+  "why": "<p>The series current is common to all three elements. For the stated time factor the inductor contributes <span class=\"fl-inline\">i\\omega L</span> to the voltage divided by current, and the capacitor contributes <span class=\"fl-inline\">1/(i\\omega C)=-i/(\\omega C)</span>. The loop voltages add, giving</p><span class=\"fl-display\">Z=R+i\\left(\\omega L-\\frac1{\\omega C}\\right).</span><p>Only the resistance contributes to the real part of the ideal impedance. At resonance the two imaginary terms cancel.</p>",
   "other": {
-   "A": "<p>Reactances are signed quadrature contributions, not positive real additions.</p>",
-   "C": "<p>It incorrectly makes resistance imaginary.</p>",
-   "D": "<p>It is not the series sum of the component impedances.</p>"
+   "A": "<p>The derivative and integral of the common current produce opposite phase shifts. Adding the two reactance magnitudes would remove the resonance cancellation.</p>",
+   "C": "<p>The resistor voltage is in phase with current. A term <span class=\"fl-inline\">iR</span> would make it a quarter-cycle out of phase.</p>",
+   "D": "<p>This is the conjugate impedance used with <span class=\"fl-inline\">e^{-i\\omega t}</span>. For the specified time factor, differentiating the current gives <span class=\"fl-inline\">+i\\omega I</span>.</p>"
   }
  },
  "MCQ-30": {
@@ -312,11 +312,11 @@ Feynman.add('1-23', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 10,
-  "why": "<p><i>ω L&gt;1/(ω C)</i>, so net reactance is positive.</p><p>Consequently the current lags the source voltage.</p>",
+  "why": "<p>Resonance occurs when <span class=\"fl-inline\">\\omega_0L=1/(\\omega_0C)</span>. As frequency increases, the first term grows and the second shrinks. Thus <span class=\"fl-inline\">X=\\omega L-1/(\\omega C)&gt;0</span> above resonance with the stated convention. A positive impedance angle means current lags the applied voltage.</p>",
   "other": {
    "A": "<p>Exact cancellation occurs only at resonance.</p>",
-   "B": "<p>Capacitive dominance belongs below resonance.</p>",
-   "C": "<p>Resistance remains, but the net impedance is not purely resistive above resonance.</p>"
+   "B": "<p>At lower frequencies <span class=\"fl-inline\">1/(\\omega C)</span> is larger. Above resonance it is the smaller term, so the signed difference is positive.</p>",
+   "C": "<p>The derivative <span class=\"fl-inline\">dX/d\\omega=L+1/(\\omega^2 C)</span> is positive. The net reactance grows as frequency increases.</p>"
   }
  },
  "MCQ-33": {
@@ -362,11 +362,11 @@ Feynman.add('1-23', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Equal, opposite reactive voltages can each be large while their sum is small.</p><p>Component ratings must account for this voltage magnification.</p>",
+  "why": "<p>At series resonance the peak current is <span class=\"fl-inline\">V_s/R</span>. Multiply it by the inductive reactance to find</p><span class=\"fl-display\">\\frac{V_L}{V_s}=\\frac{\\omega_0L}{R}=Q.</span><p>The capacitor has the same voltage magnitude with opposite phase. In the loop sum these two voltages cancel while the resistive drop equals the supply voltage. Large internal voltages therefore coexist with finite current and positive resistance.</p>",
   "other": {
    "A": "<p>Kirchhoff's rule remains valid for phasor voltages.</p>",
-   "C": "<p>A passive resistor remains positive.</p>",
-   "D": "<p>Finite resistance limits current.</p>"
+   "C": "<p>The large ratio follows from <span class=\"fl-inline\">\\omega_0L</span> being large compared with a positive <span class=\"fl-inline\">R</span>. Negative resistance is unnecessary.</p>",
+   "D": "<p>At resonance the impedance magnitude reaches <span class=\"fl-inline\">R</span>, so a finite source and <span class=\"fl-inline\">R&gt;0</span> give a finite maximum current.</p>"
   }
  },
  "MCQ-38": {
@@ -392,11 +392,11 @@ Feynman.add('1-23', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Finite intrinsic lifetime or coherence produces a homogeneous natural width.</p><p>A lifetime inference requires the correct line model and width convention.</p>",
+  "why": "<p>A decaying oscillation has a limited time over which its phase can contribute coherently. Even with a perfect analyzer this finite duration gives a line of nonzero width. For an exponential energy lifetime <span class=\"fl-inline\">\\tau</span> with no other dephasing, the Lorentzian full width in hertz is <span class=\"fl-inline\">\\Delta f=1/(2\\pi\\tau)</span>.</p>",
   "other": {
    "A": "<p>A label error changes interpretation, not the physical line.</p>",
    "B": "<p>A distribution of centers produces inhomogeneous broadening.</p>",
-   "C": "<p>Analyzer resolution is instrumental.</p>"
+   "C": "<p>Finite analyzer bandwidth broadens the recorded spectrum even for a much narrower source. Changing that bandwidth tests the instrument contribution.</p>"
   }
  },
  "MCQ-41": {
@@ -406,7 +406,7 @@ Feynman.add('1-23', 'answers', {
   "other": {
    "A": "<p>One finite-lived oscillator illustrates homogeneous natural broadening.</p>",
    "B": "<p>Identical centers eliminate the defining ensemble distribution.</p>",
-   "D": "<p>Finite observation time is instrumental.</p>"
+   "D": "<p>A short observation window affects the measured line even for one oscillator. Inhomogeneous broadening needs a spread among the oscillators themselves.</p>"
   }
  },
  "MCQ-42": {
@@ -422,9 +422,9 @@ Feynman.add('1-23', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Lorentzian and Gaussian-like mechanisms convolve differently, so width algebra depends on line shape and convention.</p><p>A physically motivated line-shape fit is safer than arbitrary subtraction.</p>",
+  "why": "<p>Independent broadening mechanisms often combine by convolution. For two Gaussian profiles, variances add and the full widths obey <span class=\"fl-inline\">W^2=W_1^2+W_2^2</span>. For two Lorentzian profiles, full widths add directly. Widths of <span class=\"fl-inline\">3</span> and <span class=\"fl-inline\">4\\ \\mathrm{Hz}</span> therefore give <span class=\"fl-inline\">5\\ \\mathrm{Hz}</span> or <span class=\"fl-inline\">7\\ \\mathrm{Hz}</span> for those two models. Identify the profiles and the width convention before removing the instrumental contribution.</p>",
   "other": {
-   "B": "<p>Widths carry frequency units.</p>",
+   "B": "<p>Linewidths reported in hertz carry units of frequency. Converting to common units is necessary, but it does not specify how two profiles combine.</p>",
    "C": "<p>Finite lifetime can give nonzero natural width.</p>",
    "D": "<p>Finite resolution and observation time can broaden measured spectra.</p>"
   }
@@ -455,18 +455,18 @@ Feynman.add('1-23', 'answers', {
   "why": "<p>A narrow resonance rejects nearby frequencies but responds and settles slowly.</p><p>Sensors, filters, and control systems choose <i>Q</i> by balancing these tradeoffs.</p>",
   "other": {
    "B": "<p>High <i>Q</i> increases, not reduces, ideal selectivity.</p>",
-   "C": "<p>Quality factor is dimensionless.</p>",
+   "C": "<p>The quality factor is the ratio of a resonance frequency to a bandwidth in the same units. The design question is how much settling time can be tolerated for the desired selectivity.</p>",
    "D": "<p>High <i>Q</i> indicates low fractional loss, not absence of stored energy.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 13,
-  "why": "<p><i>Δ f=f<sub>0</sub>/Q=(2000 Hz)/200=10.0 Hz</i>.</p><p>The same ratio works in angular or ordinary frequency if units are not mixed.</p>",
+  "why": "<p>Convert the center frequency to hertz before using <span class=\"fl-inline\">Q=f_0/\\Delta f</span>. Solving for the full width gives</p><span class=\"fl-display\">\\Delta f=\\frac{2000\\ \\mathrm{Hz}}{200}=10.0\\ \\mathrm{Hz}.</span><p>If the response is nearly symmetric, each half-power point lies about <span class=\"fl-inline\">5\\ \\mathrm{Hz}</span> from the peak. The ratio is unchanged if both frequencies are converted to angular units.</p>",
   "other": {
-   "A": "<p>It divides by the frequency twice.</p>",
-   "C": "<p>This corresponds to <i>Q=10</i>.</p>",
-   "D": "<p>Multiplication rather than division gives an enormous wrong scale.</p>"
+   "A": "<p>The quotient <span class=\"fl-inline\">2.00/200=0.0100</span> is in kilohertz. Restoring the factor of <span class=\"fl-inline\">1000</span> gives the required width in hertz.</p>",
+   "C": "<p>A width of <span class=\"fl-inline\">200\\ \\mathrm{Hz}</span> at <span class=\"fl-inline\">2000\\ \\mathrm{Hz}</span> corresponds to <span class=\"fl-inline\">Q=10</span>. That resonance is twenty times broader than the one specified.</p>",
+   "D": "<p>Multiplying the center frequency by <span class=\"fl-inline\">Q</span> increases the width as loss falls. The definition instead makes width inversely proportional to <span class=\"fl-inline\">Q</span> for fixed center frequency.</p>"
   }
  },
  "MCQ-48": {

@@ -327,7 +327,7 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-28",
    "page": 10,
-   "prompt": "<p>In the mechanical-electrical analogy for a series RLC circuit, mass corresponds to</p>",
+   "prompt": "<p>In the analogy between a series RLC circuit and a mechanical oscillator that pairs voltage with force, what plays the role of mass?</p>",
    "choices": [
     "resistance.",
     "capacitance.",
@@ -339,12 +339,12 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-29",
    "page": 10,
-   "prompt": "<p>What is the impedance of a series RLC circuit?</p>",
+   "prompt": "<p>With phasors proportional to <span class=\"fl-inline\">e^{i\\omega t}</span>, what is the impedance of a series RLC circuit?</p>",
    "choices": [
-    "<i>R+ω L+1/(ω C)</i>",
-    "<i>R+i[ω L-1/(ω C)]</i>",
-    "<i>iR+ω L-1/(ω C)</i>",
-    "<i>R/[iω L+1/(iω C)]</i>"
+    "<span class=\"fl-inline\">R+i[\\omega L+1/(\\omega C)]</span>",
+    "<span class=\"fl-inline\">R+i[\\omega L-1/(\\omega C)]</span>",
+    "<span class=\"fl-inline\">iR+\\omega L-1/(\\omega C)</span>",
+    "<span class=\"fl-inline\">R-i[\\omega L-1/(\\omega C)]</span>"
    ],
    "section": "3"
   },
@@ -375,11 +375,11 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-32",
    "page": 11,
-   "prompt": "<p>Above series resonance, the net reactance is</p>",
+   "prompt": "<p>In a series RLC circuit with <span class=\"fl-inline\">e^{i\\omega t}</span> phasors, what happens to the net reactance above resonance?</p>",
    "choices": [
     "zero.",
     "negative and capacitive.",
-    "purely resistive.",
+    "positive but decreasing toward zero as frequency increases",
     "positive and inductive."
    ],
    "section": "3"
