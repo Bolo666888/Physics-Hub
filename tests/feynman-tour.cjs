@@ -42,7 +42,10 @@ async function visit({key, lessons, answers, mode}) {
       const reserved = image.clientHeight;
       image.loading = 'eager';
       await image.decode();
-      requireTrue(image.alt && image.naturalWidth, 'missing diagram or description');
+      requireTrue(image.alt.trim() && image.naturalWidth, 'missing diagram or description');
+      requireTrue(image.closest('button.fl-enlarge'), 'diagram cannot be enlarged');
+      const captions = image.closest('figure')?.querySelectorAll('figcaption');
+      requireTrue(captions?.length === 1 && captions[0].textContent.trim(), 'wrong or missing diagram caption');
       requireTrue(reserved && Math.abs(image.clientHeight - reserved) <= 1, 'diagram shifts the page ' + image.src);
     }));
   };
@@ -134,8 +137,7 @@ async function visit({key, lessons, answers, mode}) {
     const hide = await reveal(toggle, letter ? 'Answer '+letter : 'Worked solution');
     const images = [...root.querySelectorAll('.fl-solution img')];
     requireTrue(images.length === sketches.length && images.every((img, i) =>
-      img.getAttribute('src') === sketches[i] && img.closest('button.fl-enlarge') &&
-      img.closest('figure')?.querySelector('figcaption')?.textContent.trim()), 'wrong or incomplete answer diagram');
+      img.getAttribute('src') === sketches[i]), 'wrong answer diagram');
     if (images.length) {
       await verifyImages(images);
       count.answerImages += images.length;

@@ -53,7 +53,16 @@ function inspect(value, where) {
   }
   if (typeof value !== 'string') return;
   assert(!value.includes('\u0000') && !value.includes('\ufffd'), where);
+  // Escaping both caption tags leaves a balanced document but prints the
+  // markup on the page and loses the caption in the enlarged viewer.
+  for (const [, figure] of value.matchAll(/<figure\b[^>]*>(.*?)<\/figure>/gs)) {
+    if (!figure.includes('<img ')) continue;
+    const captions = [...figure.matchAll(/<figcaption\b[^>]*>(.*?)<\/figcaption>/gs)];
+    assert.equal(captions.length, 1, where + ' missing or repeated diagram caption');
+    assert(captions[0][1].replace(/<[^>]*>/g, '').trim(), where + ' empty diagram caption');
+  }
   for (const [image, url] of value.matchAll(/<img [^>]*src="([^"]+)"[^>]*>/g)) {
+    assert.match(image, /\salt="[^"]*[^\s"][^"]*"/, where + ' missing diagram description');
     assert.match(url, /^feynman\/figures\/[\w-]+\.(webp|svg)$/, where);
     assert(fs.statSync(url).size > 0, where);
     if (url.endsWith('.svg')) {
