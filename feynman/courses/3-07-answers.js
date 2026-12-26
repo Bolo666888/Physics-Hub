@@ -434,9 +434,9 @@ Feynman.add('3-07', 'answers', {
   "page": 18,
   "why": "<p>The subtraction must include both signed energies,</p><span class=\"fl-display\">E_--E_+=(+\\mu B)-(-\\mu B)=2\\mu B.</span><p>For positive <span class=\"fl-inline\">\\mu B</span> this is the positive energy gap. For either sign the magnitude of the precession frequency is <span class=\"fl-inline\">2|\\mu B|/\\hbar</span> in angular units.</p>",
   "other": {
-   "A": "<p>This is one level magnitude, not the gap.</p>",
-   "C": "<p>The levels are split.</p>",
-   "D": "<p>The magnetic energy is linear in weak field.</p>"
+   "A": "<p>This measures the distance from the midpoint to one level. The lower level lies just as far below the midpoint.</p>",
+   "C": "<p>Adding the signed energies gives zero. The difference measures how far apart the levels lie.</p>",
+   "D": "<p>This is <span class=\"fl-inline\">E_+-E_-</span>. The question subtracts the lower energy from the higher one.</p>"
   }
  },
  "MCQ-45": {
@@ -444,9 +444,9 @@ Feynman.add('3-07', 'answers', {
   "page": 19,
   "why": "<p>The direct populations discard the relative phase. A positive <span class=\"fl-inline\">x</span> analyzer instead measures</p><span class=\"fl-display\">P_{+x}=\\tfrac12|C_++C_-|^2</span><span class=\"fl-display\">=\\tfrac12+\\operatorname{Re}(C_+^*C_-).</span><p>The corresponding <span class=\"fl-inline\">+y</span> measurement supplies the imaginary part of that cross term. Together they resolve the transverse phase when both components are present.</p>",
   "other": {
-   "A": "<p>Field-axis populations do not reveal their relative phase.</p>",
-   "B": "<p>Norm carries no azimuthal information.</p>",
-   "D": "<p>An isolated global phase is not observable.</p>"
+   "A": "<p>Changing the phase of either component leaves both squared moduli unchanged.</p>",
+   "B": "<p>Both <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">H^2</span> are diagonal in the <span class=\"fl-inline\">z</span> basis. Their averages depend only on the populations.</p>",
+   "D": "<p>The two probabilities sum to one. They give only the real part of the cross term, leaving opposite phases indistinguishable.</p>"
   }
  },
  "MCQ-46": {
@@ -454,9 +454,9 @@ Feynman.add('3-07', 'answers', {
   "page": 19,
   "why": "<p>Let <span class=\"fl-inline\">a=\\mu Bt/\\hbar</span>. A zero requires <span class=\"fl-inline\">\\cos a=0</span> and the first positive solution for <span class=\"fl-inline\">\\mu B&gt;0</span> is <span class=\"fl-inline\">a=\\pi/2</span>. Thus</p><span class=\"fl-display\">t_0=\\frac{\\pi\\hbar}{2\\mu B}.</span><p>At this instant the two spin components differ in phase by <span class=\"fl-inline\">\\pi</span>, so the spin points along <span class=\"fl-inline\">-x</span>.</p>",
   "other": {
-   "A": "<p>That is the quarter-direction time, when the state points along <i>-y</i>.</p>",
-   "B": "<p>At this later time the <i>+x</i> probability has returned.</p>",
-   "D": "<p>The cosine-squared signal reaches zero.</p>"
+   "A": "<p>The two components are a quarter cycle apart in phase. They give equal probabilities for the two <span class=\"fl-inline\">x</span> outcomes.</p>",
+   "B": "<p>The cosine is <span class=\"fl-inline\">-1</span> and its square is one. The spin has completed a full precession cycle.</p>",
+   "D": "<p>This gives the next zero, a full probability period after the first one.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('3-07', 'answers', {
   "page": 19,
   "why": "<p>Hold <span class=\"fl-inline\">\\mu</span> fixed and compare the energy spacings in the two fields,</p><span class=\"fl-display\">\\frac{|\\omega_L(2B)|}{|\\omega_L(B)|}=\\frac{2|\\mu(2B)|}{2|\\mu B|}=2.</span><p>Doubling the field doubles the angular frequency. The period and the first zero time of the return signal are both halved.</p>",
   "other": {
-   "A": "<p>The rate is directly proportional to field.</p>",
-   "C": "<p>No square-law appears in the ideal splitting.</p>",
-   "D": "<p>The energy gap changes with field.</p>"
+   "A": "<p>The level spacing grows in the stronger field. A given phase difference accumulates faster.</p>",
+   "C": "<p>Each energy is linear in the field. Squaring a probability amplitude does not square its frequency dependence on <span class=\"fl-inline\">B</span>.</p>",
+   "D": "<p>One cycle accumulates <span class=\"fl-inline\">2\\pi</span> radians, so <span class=\"fl-inline\">|\\omega_L|T</span> must remain fixed.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('3-07', 'answers', {
   "page": 20,
   "why": "<p>Starting from <span class=\"fl-inline\">+x</span>, reversal changes <span class=\"fl-inline\">a=\\mu Bt/\\hbar</span> to <span class=\"fl-inline\">-a</span>. The return signal is even, <span class=\"fl-inline\">\\cos^2(-a)=\\cos^2a</span>. A positive <span class=\"fl-inline\">y</span> test gives</p><span class=\"fl-display\">P_{+y}(B)=\\tfrac12[1-\\sin(2a)].</span><p>Its deviation from half reverses sign, revealing which way the spin turns.</p>",
   "other": {
-   "A": "<p>Cosine squared is even rather than complementary.</p>",
-   "B": "<p>Probabilities remain real.</p>",
-   "D": "<p>Reversal changes sense but not the ongoing oscillation.</p>"
+   "A": "<p>Both runs start with <span class=\"fl-inline\">P_{+x}=1</span>. Complementing this trace would already fail at preparation.</p>",
+   "B": "<p>The <span class=\"fl-inline\">y</span> measurement detects the sense of rotation. Its initial slope changes sign when <span class=\"fl-inline\">B</span> reverses.</p>",
+   "D": "<p>Reversing the phase leaves its cosine fixed and reverses its sine. The cosine sets the <span class=\"fl-inline\">x</span> asymmetry.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('3-07', 'answers', {
   "page": 20,
   "why": "<p>With an initially transverse polarized beam, sort counts by time in the two <span class=\"fl-inline\">x</span> ports. For an initial <span class=\"fl-inline\">+x</span> spin, the ideal asymmetry is</p><span class=\"fl-display\">\\frac{N_+-N_-}{N_++N_-}\\simeq\\cos(2\\mu Bt/\\hbar).</span><p>Fit the time dependence to obtain the precession frequency. A common time-dependent loss cancels if it affects both channels equally.</p>",
   "other": {
-   "B": "<p>Spin-insensitive totals contain no phase-to-direction conversion.</p>",
-   "C": "<p>Global phase cannot be read alone.</p>",
-   "D": "<p>A spin-sensitive preparation or analyzer is required.</p>"
+   "B": "<p>Adding the complementary probabilities removes the oscillation and leaves the number of survivors.</p>",
+   "C": "<p>The difference oscillates, but a common loss multiplies its amplitude. A second measurement of the total is needed to cancel that factor.</p>",
+   "D": "<p>The populations along the field stay equal for this preparation. Their asymmetry remains zero.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('3-07', 'answers', {
   "page": 21,
   "why": "<p>Imagine two equal localized branches centered near <span class=\"fl-inline\">x=\\pm d</span> with negligible overlap. Their mean is zero, even though almost no particles are detected there. A single trajectory following the mean misses both branches and cannot predict later interference on recombination.</p>",
   "other": {
-   "B": "<p>Normalization alone does not guarantee a trajectory.</p>",
-   "C": "<p>Large mass helps but does not eliminate coherent branches by itself.</p>",
-   "D": "<p>This is a regime where a single classical path can remain accurate.</p>"
+   "B": "<p>Conservation of total probability holds both for a single moving peak and for a split distribution.</p>",
+   "C": "<p>For a constant force the mean obeys the classical equation even when the position distribution is broad. This observation alone gives no width information.</p>",
+   "D": "<p>In this case the peak stays close to the mean. A trajectory locates the arrivals to within the packet width.</p>"
   }
  },
  "FRQ-01": {

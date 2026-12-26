@@ -521,82 +521,82 @@ Feynman.add('3-07', 'practice', {
    "page": 12,
    "prompt": "<p>For <span class=\"fl-inline\">H=-\\mu B\\sigma_z</span> with <span class=\"fl-inline\">\\mu B&gt;0</span>, the <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">-z</span> energies are <span class=\"fl-inline\">-\\mu B</span> and <span class=\"fl-inline\">+\\mu B</span>. What is <span class=\"fl-inline\">E_--E_+</span>?</p>",
    "choices": [
-    "<i>μ B</i>.",
-    "<i>2μ B</i>.",
-    "Zero.",
-    "<i>2μ B<sup>2</sup></i>."
+    "<span class=\"fl-inline\">\\mu B</span>",
+    "<span class=\"fl-inline\">2\\mu B</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-2\\mu B</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>A coherent spinor in a uniform <i>z</i>-directed field keeps its <i>z</i>-basis populations fixed while the relative <i>+z/-z</i> phase evolves. Which measurements reveal that relative phase?</p>",
+   "prompt": "<p>A normalized pure spin state has two nonzero components in the <span class=\"fl-inline\">z</span> basis. They evolve under <span class=\"fl-inline\">H=-\\mu B\\sigma_z</span>. Which measurements on identically prepared spins at a given time can determine their relative phase modulo <span class=\"fl-inline\">2\\pi</span>?</p>",
    "choices": [
-    "Repeated measurements in the <i>z</i> basis alone.",
-    "Monitoring only the conserved total norm.",
-    "Transverse spin measurements.",
-    "Measuring the absolute global phase of one component."
+    "Both <span class=\"fl-inline\">z</span> populations.",
+    "The mean energy and its variance.",
+    "The <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">+y</span> probabilities.",
+    "The <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">-x</span> probabilities."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For <span class=\"fl-inline\">P({+}x,t)=\\cos^2(\\mu Bt/\\hbar)</span> with <span class=\"fl-inline\">\\mu B&gt;0</span>, what is the earliest positive time at which this probability vanishes?</p>",
+   "prompt": "<p>For a spin prepared along <span class=\"fl-inline\">+x</span> with <span class=\"fl-inline\">P({+}x,t)=\\cos^2(\\mu Bt/\\hbar)</span> and <span class=\"fl-inline\">\\mu B&gt;0</span>, when does the probability first vanish?</p>",
    "choices": [
-    "<i>π</i>ℏ<i>/(4μ B)</i>.",
-    "<i>π</i>ℏ<i>/(μ B)</i>.",
-    "<i>t=π</i>ℏ<i>/(2μ B)</i>.",
-    "It never vanishes in a closed field."
+    "<span class=\"fl-inline\">\\pi\\hbar/(4\\mu B)</span>",
+    "<span class=\"fl-inline\">\\pi\\hbar/(\\mu B)</span>",
+    "<span class=\"fl-inline\">\\pi\\hbar/(2\\mu B)</span>",
+    "<span class=\"fl-inline\">3\\pi\\hbar/(2\\mu B)</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>For fixed <i>μ</i>, the precession angular frequency is <i>ω<sub>L</sub>=2μ B/</i>ℏ. What happens to this frequency when <i>B</i> doubles?</p>",
+   "prompt": "<p>A spin precesses under <span class=\"fl-inline\">H=-\\mu B\\sigma_z</span>. The nonzero field is doubled with <span class=\"fl-inline\">\\mu</span> fixed. How do the magnitude of the angular frequency and the precession period change?</p>",
    "choices": [
-    "It is halved.",
-    "The precession frequency doubles.",
-    "It is quadrupled.",
-    "It remains unchanged."
+    "The frequency halves and the period doubles.",
+    "The frequency doubles and the period halves.",
+    "The frequency quadruples and the period falls to one quarter.",
+    "The frequency doubles and the period doubles."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>For an initially <span class=\"fl-inline\">+x</span> spin evolving under <span class=\"fl-inline\">H=-\\mu B\\sigma_z</span>, how does the <span class=\"fl-inline\">+x</span> return probability compare in separate runs at <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">-B</span>?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">+x</span> spin evolves under <span class=\"fl-inline\">H=-\\mu B\\sigma_z</span>. In a second run the field is reversed from the start. How do the full time traces of <span class=\"fl-inline\">P_{+x}</span> and <span class=\"fl-inline\">P_{+y}</span> change?</p>",
    "choices": [
-    "It becomes the complementary probability.",
-    "It becomes complex.",
-    "It is unchanged.",
-    "It freezes at its initial value for every time."
+    "Both traces become their complements.",
+    "Both traces stay unchanged.",
+    "<span class=\"fl-inline\">P_{+x}</span> stays unchanged and <span class=\"fl-inline\">P_{+y}</span> becomes <span class=\"fl-inline\">1-P_{+y}</span>.",
+    "<span class=\"fl-inline\">P_{+x}</span> becomes <span class=\"fl-inline\">1-P_{+x}</span> and <span class=\"fl-inline\">P_{+y}</span> stays unchanged."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>What experimental quantity can measure the precession?</p>",
+   "prompt": "<p>A beam prepared along <span class=\"fl-inline\">+x</span> precesses about <span class=\"fl-inline\">z</span>. Its intensity decays at an unknown rate common to both ports of an ideal analyzer. Which time record isolates the precession and cancels the loss?</p>",
    "choices": [
-    "Oscillating directional count rates or decay asymmetries.",
-    "A total-particle counter insensitive to spin direction.",
-    "A detector of one isolated global phase.",
-    "A position screen with no spin-dependent preparation or analysis."
+    "The difference in the <span class=\"fl-inline\">x</span> counts divided by their sum in each time bin.",
+    "The sum of the two <span class=\"fl-inline\">x</span> counts.",
+    "The difference in the <span class=\"fl-inline\">x</span> counts alone.",
+    "The difference in the <span class=\"fl-inline\">z</span> counts divided by their sum."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>What phenomenon signals failure of a single classical path?</p>",
+   "prompt": "<p>A narrow wave packet is launched toward a device. Which observation shows that following only the trajectory of its mean position misses essential information about where particles arrive?</p>",
    "choices": [
-    "Wave-packet splitting or interference between separated branches.",
-    "Simple normalization of a localized packet.",
-    "Large mass alone with no branching or interference.",
-    "Motion in a smooth linear potential while the packet remains narrow."
+    "Two separated peaks of equal weight with almost no counts at the mean.",
+    "The integrated position probability stays at one.",
+    "The centroid follows Newton’s equation in a uniform field.",
+    "A single narrow peak translates without appreciable change of shape."
    ],
    "section": "4"
   },
