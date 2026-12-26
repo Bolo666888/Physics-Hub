@@ -13,7 +13,7 @@ Feynman.add('1-15', 'lessons', [
     "heading": "What the principle does not say"
    },
    {
-    "body": "<p>A spacecraft moves away from Earth at <i>0.60c</i>. Earth sends a light pulse in the same direction.</p><p>Galilean addition would predict</p><span class=\"fl-display\">u'_{\\mathrm{Galilean}}=c-0.60c=0.40c</span><p>Special relativity instead requires <i>u'=c</i>. This is not an arbitrary exception for light; it follows from the Lorentz transformation. The Galilean answer becomes acceptable only when all relevant speeds are much smaller than <i>c</i>. Here <i>0.60c</i> is not small, so the discrepancy is decisive.</p><p><b>Reasonableness check.</b> A fundamental invariant speed must transform to itself. Any proposed relativistic velocity law should return <i>c</i> when its input is <i>c</i>.</p>",
+    "body": "<p>A spacecraft recedes from Earth at <span class=\"fl-inline\">v=0.60c</span>. Earth sends a light pulse after it. In Earth coordinates the distance between pulse and craft shrinks at the Galilean difference</p><span class=\"fl-display\">u'_{\\mathrm{Galilean}}=c-0.60c=0.40c</span><p>A speed measured on board uses the ship's rulers <b>and</b> synchronized clocks. For two events on the pulse, <span class=\"fl-inline\">\\Delta x=c\\Delta t</span>. Their transformed separations obey</p><span class=\"fl-display\">\\Delta x'=\\gamma(c-v)\\Delta t,</span><span class=\"fl-display\">\\Delta t'=\\gamma(1-v/c)\\Delta t.</span><p>For this speed <span class=\"fl-inline\">\\gamma=1.25</span>. Both <span class=\"fl-inline\">c\\Delta t</span> and <span class=\"fl-inline\">\\Delta x</span> shrink by the same factor <span class=\"fl-inline\">0.50</span>, leaving <span class=\"fl-inline\">\\Delta x'/\\Delta t'=c</span>. In the low-speed limit for two slow objects, the clock correction <span class=\"fl-inline\">v u/c^2</span> is small and ordinary subtraction is a useful approximation.</p>",
     "heading": "Worked Example 1 - Galilean prediction versus invariant light speed",
     "kind": "example"
    },
@@ -22,6 +22,12 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Concept check 1",
     "kind": "check",
     "answer": "<p>No. Each sees ordinary inertial motion in its own frame. They can measure relative motion between laboratories, but neither obtains a privileged absolute velocity.</p><p><b>Misconception - Relativity says motion is unreal.</b> Relative motion is measurable and physically consequential. What is rejected is a preferred inertial frame with different fundamental laws.</p>"
+   },
+   {
+    "heading": "Self-check · A slower messenger",
+    "kind": "check",
+    "body": "<p>Replace the light pulse by a probe traveling at <span class=\"fl-inline\">0.80c</span> in the Earth frame. At what speed does it pass the <span class=\"fl-inline\">0.60c</span> spacecraft in the ship's frame?</p>",
+    "answer": "<p>Divide the transformed distance by the transformed time for two events on the probe. Keeping the clock correction gives</p><span class=\"fl-display\">\\frac{u'}c=\\frac{0.80-0.60}{1-0.60(0.80)}=\\frac5{13}.</span><p>Earth sees the gap closing at <span class=\"fl-inline\">0.20c</span>. The ship measures a different interval between those events, so it finds <span class=\"fl-inline\">u'\\approx0.385c</span>.</p>"
    }
   ]
  },
@@ -84,7 +90,7 @@ Feynman.add('1-15', 'lessons', [
     "heading": "What the null result means"
    },
    {
-    "body": "<p>Suppose <i>L=11.0 m</i>, effective optical path is doubled by a round trip, <i>v=3.00×10<sup>4</sup> m s<sup>−1</sup></i>, and wavelength is <i>500 nm</i>. A rough rotation-induced path-difference scale is</p><span class=\"fl-display\">\\Delta\\ell\\sim\\frac{2Lv^2}{c^2}</span><p>Then</p><span class=\"fl-display\">\\Delta\\ell\\sim\\frac{2(11.0)(3.00\\times10^4)^2}{(3.00\\times10^8)^2}=2.20\\times10^{-7}\\ \\mathrm m</span><p>The corresponding fringe scale is</p><span class=\"fl-display\">N\\sim\\frac{\\Delta\\ell}\\lambda=\\frac{2.20\\times10^{-7}}{5.00\\times10^{-7}}=0.44</span><p>The precise historical prediction depends on effective path length and rotation convention, but the order of magnitude is experimentally accessible. The absence of the expected periodic shift was therefore meaningful.</p><p><b>Reasonableness check.</b> The effect is second order in <i>v/c</i>, so it is small but not zero in the classical ether model.</p>",
+    "body": "<p>In a stationary-ether model take each one-way arm length to be <span class=\"fl-inline\">L=11.0\\ \\mathrm m</span>, Earth's speed <span class=\"fl-inline\">v=3.00\\times10^4\\ \\mathrm{m/s}</span> and the wavelength <span class=\"fl-inline\">500\\ \\mathrm{nm}</span>. Write <span class=\"fl-inline\">\\beta=v/c</span>. A longitudinal round trip uses speeds <span class=\"fl-inline\">c-v</span> and <span class=\"fl-inline\">c+v</span>. A transverse trip requires the light to keep up with the sideways motion of its mirror.</p><span class=\"fl-display\">t_\\parallel=\\frac{2L/c}{1-\\beta^2},\\qquad t_\\perp=\\frac{2L/c}{\\sqrt{1-\\beta^2}}.</span><p>To order <span class=\"fl-inline\">\\beta^2</span>, the two factors are <span class=\"fl-inline\">1+\\beta^2</span> and <span class=\"fl-inline\">1+\\beta^2/2</span>. Rotating by <span class=\"fl-inline\">90^\\circ</span> exchanges the arms, so the measured change in path difference is twice <span class=\"fl-inline\">c(t_\\parallel-t_\\perp)</span> in magnitude.</p><span class=\"fl-display\">\\Delta\\ell\\sim\\frac{2Lv^2}{c^2}</span><p>Substituting the trial values gives</p><span class=\"fl-display\">\\Delta\\ell\\sim\\frac{2(11.0)(3.00\\times10^4)^2}{(3.00\\times10^8)^2}=2.20\\times10^{-7}\\ \\mathrm m</span><p>One full fringe corresponds to one wavelength of path change.</p><span class=\"fl-display\">N\\sim\\frac{\\Delta\\ell}\\lambda=\\frac{2.20\\times10^{-7}}{5.00\\times10^{-7}}=0.44</span><p>This estimates a change between orientations. A fixed arm-length mismatch shifts the starting fringe and drops out of that difference. The predicted periodic motion therefore gives the null result its significance for this model.</p>",
     "heading": "Worked Example 4 - Estimated classical fringe shift",
     "kind": "example"
    },
@@ -93,6 +99,12 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Concept check 3",
     "kind": "check",
     "answer": "<p>Because a quantitative theory predicted a signal above the apparatus sensitivity with a definite dependence on orientation. Failure to observe that signature excludes or restricts the theory.</p><p><b>Misconception - Michelson-Morley measured the one-way speed of light without clocks.</b> The interferometer compares round-trip phases. One-way speed measurements also require a clock-synchronization convention.</p>"
+   },
+   {
+    "heading": "Self-check · A sensitivity bound",
+    "kind": "check",
+    "body": "<p>Under the same classical assumptions, suppose rotation could have detected a shift of <span class=\"fl-inline\">0.011</span> fringe. What speed would just reach that threshold?</p>",
+    "answer": "<p>At fixed length and wavelength the predicted shift is quadratic in speed. Compare with the <span class=\"fl-inline\">0.44</span>-fringe estimate.</p><span class=\"fl-display\">v_{\\rm lim}=(30\\ \\mathrm{km/s})\\sqrt{\\frac{0.011}{0.44}}\\approx4.74\\ \\mathrm{km/s}.</span><p>The sensitivity improves as the square root of the fringe precision. This bound assumes a wind in the plane of the arms and the stated rotation.</p>"
    }
   ]
  },
@@ -110,7 +122,7 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Reciprocal observations without contradiction"
    },
    {
-    "body": "<p>A muon's mean proper lifetime is approximately <i>2.20 μs</i>. Suppose muons move at <i>0.995c</i>, for which</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-0.995^2}}\\approx10.0</span><p>In the laboratory, the mean lifetime is</p><span class=\"fl-display\">\\Delta t=\\gamma\\Delta\\tau\\approx22.0\\ \\mu\\mathrm s</span><p>The mean travel distance is</p><span class=\"fl-display\">d=v\\Delta t\\approx(0.995c)(22.0\\times10^{-6}\\ \\mathrm s)\\approx6.56\\ \\mathrm{km}</span><p>Without time dilation, the corresponding distance would be only about <i>657 m</i>. The actual survival is statistical, not an abrupt decay at one lifetime, but the extended distribution agrees with relativistic proper time.</p>",
+    "body": "<p>A muon's mean proper lifetime is approximately <span class=\"fl-inline\">2.20\\ \\mu\\mathrm s</span>. Suppose a beam moves at <span class=\"fl-inline\">0.995c</span>. The production and decay events occur at the same point in each muon's rest frame, so that frame supplies the proper time.</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-0.995^2}}\\approx10.0</span><p>The laboratory lifetime is longer by the factor <span class=\"fl-inline\">\\gamma</span>.</p><span class=\"fl-display\">\\Delta t=\\gamma\\Delta\\tau\\approx22.0\\ \\mu\\mathrm s</span><p>Using this rounded lifetime gives the mean travel distance</p><span class=\"fl-display\">d=v\\Delta t\\approx(0.995c)(22.0\\times10^{-6}\\ \\mathrm s)\\approx6.56\\ \\mathrm{km}</span><p>Retaining the unrounded factor gives about <span class=\"fl-inline\">6.57\\ \\mathrm{km}</span>, compared with <span class=\"fl-inline\">657\\ \\mathrm m</span> if the laboratory lifetime were just <span class=\"fl-inline\">2.20\\ \\mu\\mathrm s</span>. To predict a count at a given depth <span class=\"fl-inline\">D</span>, apply the decay law to the elapsed proper time.</p><span class=\"fl-display\">\\frac{N(D)}{N(0)}=\\exp\\!\\left(-\\frac{D}{\\gamma v\\tau_0}\\right).</span><p>At one mean distance, about <span class=\"fl-inline\">37\\%</span> of the muons remain. The mean is a scale for decay, not a cutoff.</p>",
     "heading": "Worked Example 5 - Muon survival",
     "kind": "example"
    },
@@ -124,6 +136,12 @@ Feynman.add('1-15', 'lessons', [
     "heading": "Concept check 4",
     "kind": "check",
     "answer": "<p>No. Atomic, optical, biological, and light clocks all accumulate the same proper time along the same path. Time dilation is a spacetime relation, not an apparatus malfunction.</p>"
+   },
+   {
+    "heading": "Self-check · The same survivors from the beam frame",
+    "kind": "check",
+    "body": "<p>A detector is two mean decay distances downstream in the lab. What fraction of the beam reaches it? Explain why a beam-frame calculation gives the same fraction.</p>",
+    "answer": "<p>In the laboratory <span class=\"fl-inline\">D=2\\gamma v\\tau_0</span>. In the beam frame the initial detector distance is <span class=\"fl-inline\">D/\\gamma</span> and the detector approaches at <span class=\"fl-inline\">v</span>. The wait is <span class=\"fl-inline\">D/(\\gamma v)=2\\tau_0</span>, giving</p><span class=\"fl-display\">P=e^{-2}\\approx0.135.</span><p>This assumes one common speed, negligible energy loss and no removal of particles except by decay.</p>"
    }
   ]
  },
