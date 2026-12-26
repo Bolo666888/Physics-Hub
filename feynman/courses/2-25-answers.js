@@ -244,9 +244,9 @@ Feynman.add('2-25', 'answers', {
   "page": 17,
   "why": "<p>The two terms in <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span> have equal units. Thus <span class=\"fl-inline\">\\mathbf A</span> has units of volt-seconds per meter, which are also the units of <span class=\"fl-inline\">\\phi/c</span>.</p>",
   "other": {
-   "B": "<p>The scaling is inverted.</p>",
-   "C": "<p>The components then have different units.</p>",
-   "D": "<p>Electric field is not the spatial potential component.</p>"
+   "B": "<p>From <span class=\"fl-inline\">\\partial_t\\mathbf A</span> in the electric field, <span class=\"fl-inline\">[\\mathbf A]=\\mathrm{V\\,s/m}</span>. Multiplying volts by speed puts the time and length factors on the wrong sides.</p>",
+   "C": "<p>The two types of potential have different SI units. The shorthand with <span class=\"fl-inline\">c=1</span> hides the speed conversion in the time component.</p>",
+   "D": "<p>The Lorenz condition contains two inverse powers of <span class=\"fl-inline\">c</span>, but one comes from the time derivative <span class=\"fl-inline\">\\partial_0</span>. Only the other belongs in the potential.</p>"
   }
  },
  "MCQ-26": {
@@ -254,9 +254,9 @@ Feynman.add('2-25', 'answers', {
   "page": 17,
   "why": "<p>Defining the magnetic field as a curl makes its divergence vanish. For the electric field the scalar gradient has zero curl, while the vector-potential derivative supplies Faraday's law.</p><span class=\"fl-display\">\\nabla\\times\\mathbf E=-\\partial_t(\\nabla\\times\\mathbf A)=-\\partial_t\\mathbf B</span>",
   "other": {
-   "A": "<p>The time derivative of a scalar is a scalar, so it cannot supply the three components of the electric field.</p>",
-   "C": "<p>Fields and potentials have different dimensions and transformation roles.</p>",
-   "D": "<p>Divergence of a vector gives a scalar. The magnetic field requires a curl, and the electric field also needs the vector-potential derivative.</p>"
+   "A": "<p>The curl of this electric field is <span class=\"fl-inline\">+\\partial_t\\mathbf B</span>. The sign of the induced circulation must oppose the increasing magnetic flux.</p>",
+   "C": "<p>A gradient has zero curl. This retains the electrostatic expression even when a changing magnetic field requires a nonzero electric curl.</p>",
+   "D": "<p>Taking the curl would miss this sign error. In the static limit a positive charge would be pushed toward higher electric potential.</p>"
   }
  },
  "MCQ-27": {
@@ -264,9 +264,9 @@ Feynman.add('2-25', 'answers', {
   "page": 18,
   "why": "<p>For a smooth function <span class=\"fl-inline\">\\chi</span>, add <span class=\"fl-inline\">\\nabla\\chi</span> to <span class=\"fl-inline\">\\mathbf A</span> and subtract <span class=\"fl-inline\">\\partial_t\\chi</span> from <span class=\"fl-inline\">\\phi</span>. The curl of the added gradient vanishes, and the two electric contributions cancel because spatial and time derivatives commute.</p>",
   "other": {
-   "A": "<p>Nonzero fields cannot generally be represented by zero potentials.</p>",
-   "B": "<p>Charge is not a gauge artifact.</p>",
-   "D": "<p>Spacetime geometry is unaffected.</p>"
+   "A": "<p>If <span class=\"fl-inline\">\\mathbf A</span> vanishes throughout an open region then its curl must vanish there too. A gauge choice cannot remove an existing magnetic field.</p>",
+   "B": "<p>The scalar potential changes together with the vector potential. The two additional electric gradient terms have opposite signs and cancel.</p>",
+   "D": "<p>A transverse boost of a purely electric field can give a nonzero magnetic field. A gauge change leaves both measured fields the same for a given observer.</p>"
   }
  },
  "MCQ-28": {
@@ -274,9 +274,9 @@ Feynman.add('2-25', 'answers', {
   "page": 18,
   "why": "<p>Contract <span class=\"fl-inline\">\\partial_\\mu=(c^{-1}\\partial_t,\\nabla)</span> with <span class=\"fl-inline\">A^\\mu=(\\phi/c,\\mathbf A)</span>. One inverse power of <span class=\"fl-inline\">c</span> comes from each temporal component. Setting the contraction to zero gives</p><span class=\"fl-display\">\\frac{1}{c^2}\\partial_t\\phi+\\nabla\\cdot\\mathbf A=0.</span>",
   "other": {
-   "A": "<p>Multiplying the Lorenz condition by <span class=\"fl-inline\">c^2</span> gives a plus sign between these terms. The minus sign would produce the wrong mixed derivative in the scalar wave equation.</p>",
-   "C": "<p>The gauge condition acts on potentials. Even as a source equation, this expression needs a time derivative on <span class=\"fl-inline\">\\rho</span> to match units.</p>",
-   "D": "<p>That would force magnetic field to vanish.</p>"
+   "A": "<p>Multiply the four-divergence condition by <span class=\"fl-inline\">c^2</span>. The two terms then have the same relative sign, since <span class=\"fl-inline\">\\partial_\\mu</span> here has positive spatial derivatives contracted with <span class=\"fl-inline\">A^\\mu</span>.</p>",
+   "C": "<p>This is the Coulomb gauge. It agrees with the Lorenz condition in the special case of a time-independent scalar potential.</p>",
+   "D": "<p>This forces the magnetic field to vanish. The Lorenz gauge can be used with a nonzero magnetic field.</p>"
   }
  },
  "MCQ-29": {
@@ -284,9 +284,9 @@ Feynman.add('2-25', 'answers', {
   "page": 19,
   "why": "<p>The condition <span class=\"fl-inline\">\\partial_\\mu A^\\mu=0</span> sets a Lorentz scalar to zero. It removes the coupling through the four-divergence, leaving each potential component to obey its own wave equation with the corresponding current component as source.</p>",
   "other": {
-   "A": "<p>Residual gauge and physical homogeneous fields remain.</p>",
-   "B": "<p>Gauge-dependent potentials remain representation-dependent.</p>",
-   "C": "<p>Source continuity is still required.</p>"
+   "A": "<p>A sourceless transverse plane wave can obey this gauge. Initial conditions are still needed to decide whether that free wave is present.</p>",
+   "B": "<p>A gauge function obeying the homogeneous wave equation can still change the displayed potentials. The same physical fields can therefore have multiple representatives in Lorenz gauge.</p>",
+   "C": "<p>Taking the divergence of the potential wave equation and imposing the gauge gives <span class=\"fl-inline\">\\partial_\\mu J^\\mu=0</span>. Charge conservation is a compatibility requirement.</p>"
   }
  },
  "MCQ-30": {
@@ -294,9 +294,9 @@ Feynman.add('2-25', 'answers', {
   "page": 19,
   "why": "<p>Check the time component. Substituting <span class=\"fl-inline\">A^0=\\phi/c</span> and <span class=\"fl-inline\">J^0=c\\rho</span> gives <span class=\"fl-inline\">\\mathcal D\\phi=\\rho/\\epsilon_0</span>. For static charge this reduces to Poisson's equation with the required negative Laplacian.</p>",
   "other": {
-   "A": "<p>The operator is applied to the wrong quantity.</p>",
-   "B": "<p>The current supplies the source term.</p>",
-   "C": "<p>This mixes three- and four-dimensional operations.</p>"
+   "A": "<p>Set all time derivatives to zero. This sign gives <span class=\"fl-inline\">\\nabla^2\\phi=+\\rho/\\epsilon_0</span>, reversing the sign of Poisson's equation.</p>",
+   "B": "<p>A free wave obeys this homogeneous equation. The source terms inside a charge or current distribution require a nonzero right side.</p>",
+   "C": "<p>The two sides carry differently placed indices. Lowering the current changes its spatial signs in the time-positive convention and reverses the response to a steady current.</p>"
   }
  },
  "MCQ-31": {
@@ -304,9 +304,9 @@ Feynman.add('2-25', 'answers', {
   "page": 20,
   "why": "<p>Apply <span class=\"fl-inline\">\\partial_\\mu</span> to <span class=\"fl-inline\">\\mathcal D A^\\mu=\\mu_0J^\\mu</span>. For smooth potentials the derivatives commute, and the Lorenz condition makes the result zero.</p><span class=\"fl-display\">\\mu_0\\partial_\\mu J^\\mu=\\mathcal D(\\partial_\\mu A^\\mu)=0</span><p>The physical requirement is local conservation of charge.</p>",
   "other": {
-   "B": "<p>The operator does not vanish identically.</p>",
-   "C": "<p>Only the four-divergence must vanish.</p>",
-   "D": "<p>Gauge compatibility does not remove scalar potential.</p>"
+   "B": "<p>The divergence of the left side is the wave operator applied to zero. An arbitrary nonzero constant would already violate this equality.</p>",
+   "C": "<p>A steady closed circuit has nonzero current and can satisfy <span class=\"fl-inline\">\\nabla\\cdot\\mathbf J=0</span>. Conservation constrains derivatives of the components, leaving room for that flow.</p>",
+   "D": "<p>During charging a nonzero current divergence can balance the time derivative of charge density. The contraction requires their sum to vanish.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('2-25', 'answers', {
   "page": 20,
   "why": "<p>In the convention <span class=\"fl-inline\">A'^\\mu=A^\\mu-\\partial^\\mu\\chi</span>, the change of the Lorenz condition is the negative wave operator on <span class=\"fl-inline\">\\chi</span>.</p><span class=\"fl-display\">\\partial_\\mu A'^\\mu=\\partial_\\mu A^\\mu-\\mathcal D\\chi</span><p>For both divergences to vanish, <span class=\"fl-inline\">\\chi</span> must obey the homogeneous wave equation with any required boundary constraints.</p>",
   "other": {
-   "A": "<p>That does not express residual gauge freedom.</p>",
-   "B": "<p>Nontrivial homogeneous gauge functions exist.</p>",
-   "D": "<p>The gauge function is not set by charge density this way.</p>"
+   "A": "<p>This omits the second time derivative. A spatially uniform <span class=\"fl-inline\">\\chi</span> proportional to <span class=\"fl-inline\">t^2</span> passes this test and changes the Lorenz condition.</p>",
+   "B": "<p>A static choice still contributes <span class=\"fl-inline\">-\\nabla^2\\chi</span> to <span class=\"fl-inline\">\\mathcal D\\chi</span>. Conversely, a traveling wave can obey the homogeneous equation while changing with time.</p>",
+   "D": "<p>For <span class=\"fl-inline\">\\chi=f(x-ct)</span> the two terms here add to <span class=\"fl-inline\">2f''</span>. A traveling gauge wave should instead make them cancel in the Lorenz condition.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('2-25', 'answers', {
   "page": 21,
   "why": "<p>The retarded and advanced Green functions solve the same local wave equation. Their difference solves the homogeneous equation. For an isolated emitter, causal preparation and the absence of incoming radiation select the retarded response.</p>",
   "other": {
-   "A": "<p>Time-symmetric differential equations do not select an arrow by themselves.</p>",
-   "B": "<p>Source sign does not choose retarded behavior.</p>",
-   "D": "<p>Retarded solutions are causal when selected by physical conditions.</p>"
+   "A": "<p>The second time derivative permits waves in both time directions. A local differential equation leaves freedom to add a homogeneous field.</p>",
+   "B": "<p>A conserved source admits both advanced and retarded solutions. The divergence constraint alone makes no choice between them.</p>",
+   "D": "<p>Retarded potentials of a localized conserved source can obey the Lorenz condition. Selecting them depends on the radiation and initial data.</p>"
   }
  },
  "MCQ-34": {

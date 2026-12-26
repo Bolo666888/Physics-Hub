@@ -291,24 +291,24 @@ Feynman.add('2-25', 'practice', {
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>In SI with <span class=\"fl-inline\">x^0=ct</span>, which four-potential uses the scalar potential <span class=\"fl-inline\">\\phi</span> and vector potential <span class=\"fl-inline\">\\mathbf A</span> with common component units?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">x^0=ct</span> in SI, which four-potential has <span class=\"fl-inline\">\\mathbf A</span> as its spatial part and a time component with the same units?</p>",
    "choices": [
     "<span class=\"fl-inline\">A^\\mu=(\\phi/c,\\mathbf A)</span>",
-    "<span class=\"fl-inline\">A^\\mu=(c\\phi,\\mathbf A/c)</span>",
+    "<span class=\"fl-inline\">A^\\mu=(c\\phi,\\mathbf A)</span>",
     "<span class=\"fl-inline\">A^\\mu=(\\phi,\\mathbf A)</span>",
-    "<span class=\"fl-inline\">A^\\mu=(\\phi,\\mathbf E)</span>"
+    "<span class=\"fl-inline\">A^\\mu=(\\phi/c^2,\\mathbf A)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Which field definitions follow from the potentials?</p>",
+   "prompt": "<p>Which definitions of the fields are consistent with static <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span> and with Faraday's law when the potentials vary with time, using the usual sign of <span class=\"fl-inline\">\\mathbf A</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf E=-\\partial_t\\phi</span>, <span class=\"fl-inline\">\\mathbf B=\\partial_t\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi+\\partial_t\\mathbf A</span>, <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>",
     "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span>, <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>",
-    "<span class=\"fl-inline\">\\mathbf E=\\mathbf A</span>, <span class=\"fl-inline\">\\mathbf B=\\phi</span>",
-    "<span class=\"fl-inline\">\\mathbf E=\\nabla\\phi</span>, <span class=\"fl-inline\">\\mathbf B=\\nabla\\cdot\\mathbf A</span>"
+    "<span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>, <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf E=\\nabla\\phi-\\partial_t\\mathbf A</span>, <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>"
    ],
    "section": "4"
   },
@@ -317,10 +317,10 @@ Feynman.add('2-25', 'practice', {
    "page": 11,
    "prompt": "<p>What does a gauge transformation change?</p>",
    "choices": [
-    "It always sets every potential component to zero.",
-    "It changes measured charge.",
+    "It can set both potentials to zero throughout a region with a nonzero magnetic field.",
+    "It preserves the magnetic field but adds an arbitrary gradient to the electric field.",
     "It can change both potentials while leaving the electric and magnetic fields unchanged.",
-    "It changes the Lorentz interval."
+    "It is equivalent to a Lorentz boost of the observed fields."
    ],
    "section": "4"
   },
@@ -331,7 +331,7 @@ Feynman.add('2-25', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">\\partial_t\\phi-c^2\\nabla\\cdot\\mathbf A=0</span>",
     "<span class=\"fl-inline\">c^{-2}\\partial_t\\phi+\\nabla\\cdot\\mathbf A=0</span>",
-    "<span class=\"fl-inline\">\\rho+\\nabla\\cdot\\mathbf J=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>",
     "<span class=\"fl-inline\">\\nabla\\times\\mathbf A=\\mathbf0</span>"
    ],
    "section": "4"
@@ -353,9 +353,9 @@ Feynman.add('2-25', 'practice', {
    "page": 12,
    "prompt": "<p>With <span class=\"fl-inline\">\\mathcal D=c^{-2}\\partial_t^2-\\nabla^2</span>, what is the Lorenz-gauge potential equation in SI?</p>",
    "choices": [
-    "<span class=\"fl-inline\">A^\\mu=\\mu_0\\mathcal D J^\\mu</span>",
+    "<span class=\"fl-inline\">\\mathcal D A^\\mu=-\\mu_0J^\\mu</span>",
     "<span class=\"fl-inline\">\\mathcal D A^\\mu=0</span> everywhere, including inside sources",
-    "<span class=\"fl-inline\">\\nabla\\cdot A^\\mu=\\rho</span>",
+    "<span class=\"fl-inline\">\\mathcal D A^\\mu=\\mu_0J_\\mu</span>",
     "<span class=\"fl-inline\">\\mathcal D A^\\mu=\\mu_0J^\\mu</span>"
    ],
    "section": "4"
@@ -366,21 +366,21 @@ Feynman.add('2-25', 'practice', {
    "prompt": "<p>What compatibility condition follows by taking the divergence of the potential equation in Lorenz gauge?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\partial_\\mu J^\\mu=0</span>",
-    "<span class=\"fl-inline\">\\mathcal D=0</span> as an operator",
+    "<span class=\"fl-inline\">\\partial_\\mu J^\\mu</span> is allowed to be any spacetime constant.",
     "<span class=\"fl-inline\">J^\\mu=0</span> component by component",
-    "<span class=\"fl-inline\">\\phi=0</span> in every frame"
+    "<span class=\"fl-inline\">\\partial_t\\rho=0</span> for every allowed source."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>What condition must a residual gauge function <span class=\"fl-inline\">\\chi</span> satisfy to preserve Lorenz gauge?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">\\mathcal D=c^{-2}\\partial_t^2-\\nabla^2</span>, which local differential equation is necessary and sufficient for a smooth gauge function <span class=\"fl-inline\">\\chi</span> to preserve the Lorenz condition?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\nabla\\chi=\\mathbf E</span>",
-    "Only <span class=\"fl-inline\">\\chi=0</span> is allowed.",
+    "<span class=\"fl-inline\">\\nabla^2\\chi=0</span> at each instant",
+    "<span class=\"fl-inline\">\\partial_t\\chi=0</span>",
     "<span class=\"fl-inline\">\\mathcal D\\chi=0</span>",
-    "<span class=\"fl-inline\">\\partial_t\\chi=\\rho</span>"
+    "<span class=\"fl-inline\">c^{-2}\\partial_t^2\\chi+\\nabla^2\\chi=0</span>"
    ],
    "section": "4"
   },
@@ -390,9 +390,9 @@ Feynman.add('2-25', 'practice', {
    "prompt": "<p>Does the sourced wave equation alone select retarded potentials?</p>",
    "choices": [
     "Yes, because <span class=\"fl-inline\">\\mathcal D</span> contains time derivatives.",
-    "Yes, because charge is positive.",
+    "Yes, because the current satisfies charge conservation.",
     "No. Initial data and radiation boundary conditions select it.",
-    "No, because Maxwell theory has no causal solutions."
+    "No, because the retarded solution is incompatible with Lorenz gauge."
    ],
    "section": "4"
   },
