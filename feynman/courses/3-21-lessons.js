@@ -275,7 +275,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check - Which way do the pairs move?",
     "kind": "check",
     "body": "<p>At a point where <span class=\"fl-inline\">\\mathbf A=0</span>, the phase increases toward positive <span class=\"fl-inline\">x</span> with slope <span class=\"fl-inline\">k&gt;0</span>. What are the directions of pair motion and conventional current? If the slope doubles below the critical limit, how do the current and flow energy density change at fixed pair density?</p>",
-    "answer": "<p>The velocity <span class=\"fl-inline\">v_x=\\hbar k/m</span> points toward positive <span class=\"fl-inline\">x</span>. With pair charge <span class=\"fl-inline\">-2e</span>, <span class=\"fl-inline\">J_x=-2e\\rho_s v_x</span> points toward negative <span class=\"fl-inline\">x</span>. Doubling <span class=\"fl-inline\">k</span> doubles the current magnitude but quadruples the energy density <span class=\"fl-inline\">m\\rho_s v_x^2/2</span>.</p>"
+    "answer": "<p>With <span class=\"fl-inline\">\\mathbf A=0</span> and pair mass <span class=\"fl-inline\">m</span>, the positive phase slope gives <span class=\"fl-inline\">v_x=\\hbar k/m&gt;0</span>. The pairs have negative charge, so the conventional current points toward negative <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">J_x=-2e\\rho_s\\frac{\\hbar k}{m},\\qquad u_{\\rm flow}=\\frac{m\\rho_s v_x^2}{2}=\\frac{\\rho_s\\hbar^2 k^2}{2m}.</span><p>At fixed pair density below the critical limit, replacing <span class=\"fl-inline\">k</span> by <span class=\"fl-inline\">2k</span> doubles the current magnitude and quadruples the flow energy density.</p>"
    }
   ]
  },
@@ -331,7 +331,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check - Finding a penetration depth",
     "kind": "check",
     "body": "<p>In a thick half-space the field at <span class=\"fl-inline\">x=90\\,\\mathrm{nm}</span> is one-eighth of its surface value. Infer <span class=\"fl-inline\">\\lambda_L</span> and the field fraction at <span class=\"fl-inline\">180\\,\\mathrm{nm}</span> under the same conditions.</p>",
-    "answer": "<p>The profile gives <span class=\"fl-inline\">e^{-90\\,\\mathrm{nm}/\\lambda_L}=1/8</span>. Taking logarithms yields <span class=\"fl-inline\">\\lambda_L=(90\\,\\mathrm{nm})/\\ln8\\simeq43.3\\,\\mathrm{nm}</span>. Doubling the depth squares the original fraction, giving <span class=\"fl-inline\">1/64</span>.</p>"
+    "answer": "<p>In a thick half-space the field ratio is <span class=\"fl-inline\">B(x)/B(0)=e^{-x/\\lambda_L}</span>. Take the logarithm of the measured ratio to solve for the penetration depth.</p><span class=\"fl-display\">-\\frac{90\\,\\mathrm{nm}}{\\lambda_L}=\\ln(1/8)=-\\ln 8,\\qquad \\lambda_L=\\frac{90\\,\\mathrm{nm}}{\\ln8}\\simeq43.3\\,\\mathrm{nm}.</span><p>Another <span class=\"fl-inline\">90\\,\\mathrm{nm}</span> multiplies the remaining field by the same factor. At <span class=\"fl-inline\">180\\,\\mathrm{nm}</span> the ratio is <span class=\"fl-inline\">(1/8)^2=1/64</span>.</p>"
    }
   ]
  },
@@ -387,7 +387,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check - Equal energy, opposite currents",
     "kind": "check",
     "body": "<p>A ring of total inductance <span class=\"fl-inline\">L</span> obeys <span class=\"fl-inline\">I_N=(N\\Phi_0-\\Phi_{\\rm ext})/L</span>. Use the positive flux label <span class=\"fl-inline\">N</span>. At <span class=\"fl-inline\">\\Phi_{\\rm ext}=\\Phi_0/2</span>, compare the <span class=\"fl-inline\">N=0</span> and <span class=\"fl-inline\">N=1</span> currents and their stored energies. Which branch becomes lower if the applied flux increases slightly?</p>",
-    "answer": "<p>The currents are <span class=\"fl-inline\">-\\Phi_0/(2L)</span> and <span class=\"fl-inline\">+\\Phi_0/(2L)</span>. Both give <span class=\"fl-inline\">LI_N^2/2=\\Phi_0^2/(8L)</span>. On increasing the applied flux, the magnitude decreases for <span class=\"fl-inline\">N=1</span> and increases for <span class=\"fl-inline\">N=0</span>. The <span class=\"fl-inline\">N=1</span> branch becomes lower in energy, though switching can still require crossing a barrier.</p>"
+    "answer": "<p>At half a flux quantum, substitution gives <span class=\"fl-inline\">I_0=-\\Phi_0/(2L)</span> and <span class=\"fl-inline\">I_1=+\\Phi_0/(2L)</span>. The opposite currents have equal stored energies <span class=\"fl-inline\">LI_N^2/2=\\Phi_0^2/(8L)</span>. Compare the branches for a general applied flux.</p><span class=\"fl-display\">U_1-U_0=\\frac{(\\Phi_0-\\Phi_{\\rm ext})^2-\\Phi_{\\rm ext}^2}{2L}=\\frac{\\Phi_0}{L}\\left(\\frac{\\Phi_0}{2}-\\Phi_{\\rm ext}\\right).</span><p>Just above half a quantum this difference is negative, so <span class=\"fl-inline\">N=1</span> is lower. A barrier can still delay switching between the two branches.</p>"
    }
   ]
  },
@@ -447,7 +447,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check - A flow that speeds up without changing in time",
     "kind": "check",
     "body": "<p>In a one-dimensional steady channel let <span class=\"fl-inline\">v(x)=v_0(1+x/L)</span> for <span class=\"fl-inline\">x\\ge0</span>, with <span class=\"fl-inline\">v_0,L&gt;0</span> and entrance density <span class=\"fl-inline\">\\rho_0</span>. Use continuity to find the density and the convective derivative to find the acceleration at <span class=\"fl-inline\">x=L</span>.</p>",
-    "answer": "<p>Steady continuity makes <span class=\"fl-inline\">\\rho v=\\rho_0v_0</span>, so <span class=\"fl-inline\">\\rho(x)=\\rho_0/(1+x/L)</span> and the density at <span class=\"fl-inline\">L</span> is <span class=\"fl-inline\">\\rho_0/2</span>. Although <span class=\"fl-inline\">\\partial_t v=0</span>, a moving element samples different speeds. At <span class=\"fl-inline\">L</span> the acceleration is <span class=\"fl-inline\">v\\,dv/dx=2v_0^2/L</span>.</p>"
+    "answer": "<p>Steady continuity in the channel fixes <span class=\"fl-inline\">\\rho v=\\rho_0v_0</span>. Thus <span class=\"fl-inline\">\\rho(x)=\\rho_0/(1+x/L)</span> and <span class=\"fl-inline\">\\rho(L)=\\rho_0/2</span>. A moving fluid element samples the spatial gradient even though <span class=\"fl-inline\">\\partial_t v=0</span>.</p><span class=\"fl-display\">\\left.\\frac{Dv}{Dt}\\right|_{x=L}=v(L)\\left.\\frac{dv}{dx}\\right|_{x=L}=2v_0\\frac{v_0}{L}=\\frac{2v_0^2}{L}.</span><p>The positive sign follows from the speed increasing along the flow.</p>"
    }
   ]
  },
@@ -503,7 +503,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check - Voltage reversal at a junction",
     "kind": "check",
     "body": "<p>Two ideal junctions start at <span class=\"fl-inline\">\\delta_0=\\pi/2</span>. Apply constant voltages of equal magnitude and opposite sign. At what fraction of a period does the first current zero occur in each junction?</p>",
-    "answer": "<p>The phases move in opposite directions at speed <span class=\"fl-inline\">\\omega=|qV|/\\hbar</span>. Both currents follow <span class=\"fl-inline\">J_c\\sin(\\pi/2\\pm\\omega t)=J_c\\cos(\\omega t)</span>. The first zeros occur at <span class=\"fl-inline\">\\omega t=\\pi/2</span>, one quarter of a period, when one phase reaches <span class=\"fl-inline\">0</span> and the other reaches <span class=\"fl-inline\">\\pi</span>.</p>"
+    "answer": "<p>The phases advance at opposite signed rates, with the same angular speed <span class=\"fl-inline\">\\omega=|qV|/\\hbar</span>. Starting at <span class=\"fl-inline\">\\pi/2</span> makes their current histories identical.</p><span class=\"fl-display\">J_\\pm(t)=J_c\\sin\\left(\\frac{\\pi}{2}\\pm\\omega t\\right)=J_c\\cos(\\omega t).</span><p>The first zero occurs at <span class=\"fl-inline\">\\omega t=\\pi/2</span>, giving <span class=\"fl-inline\">t=\\pi/(2\\omega)=T/4</span> for both junctions. One phase has reached <span class=\"fl-inline\">0</span> and the other <span class=\"fl-inline\">\\pi</span>.</p>"
    }
   ]
  },
