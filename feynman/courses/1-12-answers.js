@@ -182,11 +182,11 @@ Feynman.add('1-12', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 8,
-  "why": "<p>At a smooth minimum the linear Taylor term vanishes; the quadratic energy term yields <i>F≈-kx</i>.</p><p>Hooke's law is therefore local and its failure at large deformation is expected.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">x=r-d</span> measure the displacement from a smooth minimum. The first derivative vanishes. If <span class=\"fl-inline\">k=U''(d)&gt;0</span>, the leading energy change is quadratic.</p><span class=\"fl-display\">U(d+x)-U(d)\\simeq\\frac12 kx^2,\\qquad F_r\\simeq-kx.</span><p>A flat minimum such as <span class=\"fl-inline\">U(d+x)=U(d)+ax^4</span> with <span class=\"fl-inline\">a&gt;0</span> has no linear restoring term. Its force <span class=\"fl-inline\">-4ax^3</span> still points back toward equilibrium.</p>",
   "other": {
-   "A": "<p>Real potentials are not globally quadratic and become strongly asymmetric away from equilibrium.</p>",
-   "C": "<p>Short-range repulsion is not universally inverse square.</p>",
-   "D": "<p>Near equilibrium potential changes as displacement squared, not displacement.</p>"
+   "A": "<p>A potential can have a steep repulsive wall and a shallow attractive tail. A single parabola cannot reproduce both.</p>",
+   "C": "<p>The local spring stiffness follows from the slope of the force at the equilibrium separation. No inverse-square interaction is required.</p>",
+   "D": "<p>An energy term proportional to signed displacement has a constant slope. It would produce a nonzero force at the proposed equilibrium.</p>"
   }
  },
  "MCQ-20": {

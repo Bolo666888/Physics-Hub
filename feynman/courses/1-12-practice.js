@@ -222,7 +222,7 @@ Feynman.add('1-12', 'practice', {
    "prompt": "<p>Why does Hooke's law arise near many stable equilibria?</p>",
    "choices": [
     "Every potential is exactly quadratic everywhere.",
-    "The leading nonconstant Taylor term near a smooth minimum is quadratic, giving a linear restoring force.",
+    "A minimum with positive curvature gives a quadratic energy change to leading order and a linear restoring force.",
     "Molecular repulsion is always inverse square.",
     "Potential energy must be proportional to displacement."
    ],
