@@ -248,7 +248,7 @@ Feynman.add('1-52', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> One proposes: \"Wind a coil in the right-hand sense relative to its current; the end from which field lines emerge is north.\" Explain why this does not independently define right.</p><p><b>Solution.</b> The recipe already uses a right-hand winding convention. Replacing every right-hand rule by its left-hand counterpart and swapping the corresponding pole label gives a self-consistent mirror description. The relation among current, coil geometry, field, and force remains parity-even because the magnetic field is axial.</p><p><b>Interpretation.</b> A chain of conventions cannot create an absolute handedness. One needs a physically asymmetric law or a shared chiral sample.</p><p><b>Check.</b> The same conclusion follows if \"north\" is defined geographically; a local direction is not a universal handedness standard.</p>",
+    "body": "<p><b>Problem.</b> A proposed instruction says to wind a coil in a right-handed sense relative to its current, then label the end from which field lines emerge as north. Can this teach a distant laboratory which hand is right?</p><p><b>Solution.</b> The instruction already requires a choice of handedness. One can see why the magnetic force supplies no extra test by following a complete spatial inversion. The velocity is a polar vector, the magnetic field is axial and electric charge is unchanged. Thus</p><span class=\"fl-display\">\\mathbf v\\to-\\mathbf v,\\qquad \\mathbf B\\to\\mathbf B,</span><span class=\"fl-display\">q\\mathbf v\\times\\mathbf B\\to-q\\mathbf v\\times\\mathbf B.</span><p>The force reverses exactly as a polar force should. The inverted apparatus follows the same law. A geographical pole can supply a shared direction to observers on Earth, but naming a direction alone cannot define a universal orientation. A shared chiral sample or a specified parity-violating experiment supplies the missing physical reference.</p>",
     "heading": "Worked Example 12 - Why a magnetic recipe is insufficient",
     "kind": "example"
    },
@@ -262,6 +262,12 @@ Feynman.add('1-52', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>There are two unit normals to the plane of the agreed directions. Reflection in that plane leaves both instructions unchanged and swaps the normals. Writing a cross product assumes that the laboratories already agree on its handedness. They could settle the choice by sharing a physical chiral standard or a reproducible parity-violating experiment with the same particle species.</p>"
+   },
+   {
+    "heading": "Self-check · One mirror instead of full inversion",
+    "kind": "check",
+    "body": "<p>A positive charge moves along <span class=\"fl-inline\">+y</span> in a magnetic field along <span class=\"fl-inline\">+z</span>. Reflect the entire apparatus in the <span class=\"fl-inline\">yz</span> plane. Which way do the velocity, the magnetic field and the magnetic force point in the reflected apparatus?</p>",
+    "answer": "<p>The mirror reverses <span class=\"fl-inline\">x</span> only. The polar velocity remains along <span class=\"fl-inline\">+y</span>. The axial field gains the extra determinant sign of the reflection, so it points along <span class=\"fl-inline\">-z</span>. Consequently</p><span class=\"fl-display\">\\hat{\\mathbf y}\\times(-\\hat{\\mathbf z})=-\\hat{\\mathbf x}.</span><p>The original force pointed along <span class=\"fl-inline\">+x</span>. The reflected force is its mirror image, as required. Treating the field as a polar arrow would have predicted the wrong force.</p>"
    }
   ]
  },
@@ -330,7 +336,7 @@ Feynman.add('1-52', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Evaluate four statements: (i) parity violation implies CPT violation; (ii) equal particle-antiparticle masses are consistent with CPT; (iii) CP is known to be exact; (iv) an antineutron is identical to a neutron because both have zero charge.</p><p><b>Solution.</b> (i) False: a theory can violate <i>P</i> while preserving CPT. (ii) True: mass equality is a central CPT consequence. (iii) False: CP violation is experimentally established. (iv) False: electric charge is only one quantum number; baryon number and internal content distinguish neutron from antineutron.</p><p><b>Interpretation.</b> Combined operations must be tested as distinct propositions. No inference from one letter to the entire product is automatic.</p><p><b>Check.</b> The statements remain meaningful without assigning a pictorial orbit to an antiparticle.</p>",
+    "body": "<p><b>Problem.</b> Evaluate four claims about discrete symmetries and antiparticles.</p><p><b>(i) Does violation of parity imply violation of CPT?</b> No. Testing the reversed spatial arrangement alone tests <span class=\"fl-inline\">P</span>. A combined <span class=\"fl-inline\">CPT</span> comparison also exchanges particles and antiparticles and reverses time. A law can fail the first test and satisfy the combined one.</p><p><b>(ii) Are equal particle and antiparticle masses consistent with CPT?</b> Yes. Under the standard assumptions of the CPT theorem, <span class=\"fl-inline\">m_{\\bar a}=m_a</span>. Observing equal masses checks one consequence of the theorem.</p><p><b>(iii) Is CP known to be exact?</b> No. The preceding discussion gives the neutral-kaon example, where the combined charge and parity symmetry fails.</p><p><b>(iv) Does electrical neutrality make the antineutron identical to the neutron?</b> No. Both have <span class=\"fl-inline\">Q=0</span>, yet <span class=\"fl-inline\">B(n)=+1</span> and <span class=\"fl-inline\">B(\\bar n)=-1</span> for baryon number. Charge conjugation changes the internal particle content as well.</p>",
     "heading": "Worked Example 14 - Sorting C, P, CP, and CPT claims",
     "kind": "example"
    },
@@ -344,6 +350,17 @@ Feynman.add('1-52', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The initial momentum is zero and the energy is positive. A single real photon with energy <span class=\"fl-inline\">E</span> must carry momentum of magnitude <span class=\"fl-inline\">E/c</span>. It cannot satisfy both conservation laws. Two back-to-back photons of equal energy can do so. A nearby body that participates in the process can absorb recoil momentum and some energy, removing the single-photon kinematic obstruction. Its final state must be included in the balance.</p>"
+   },
+   {
+    "heading": "Worked Example · Total lifetime and individual channels",
+    "kind": "example",
+    "body": "<p>A hypothetical unstable particle has exactly two decay channels with partial rates <span class=\"fl-inline\">6.0</span> and <span class=\"fl-inline\">4.0\\ \\mathrm{s^{-1}}</span>. Its antiparticle has corresponding rates <span class=\"fl-inline\">5.5</span> and <span class=\"fl-inline\">4.5\\ \\mathrm{s^{-1}}</span>. Compare the lifetimes and the branching fractions into the first pair of channels. Does the difference contradict equal lifetimes?</p><p><b>Solution.</b> Either channel removes the particle, so add the rates before taking a reciprocal.</p><span class=\"fl-display\">\\lambda_a=6.0+4.0=10.0\\ \\mathrm{s^{-1}},</span><span class=\"fl-display\">\\lambda_{\\bar a}=5.5+4.5=10.0\\ \\mathrm{s^{-1}}.</span><p>Both mean lifetimes are <span class=\"fl-inline\">0.100\\ \\mathrm s</span>. The first branching fractions are <span class=\"fl-inline\">6.0/10.0=0.60</span> and <span class=\"fl-inline\">5.5/10.0=0.55</span>. The difference in the first pair is compensated by the second pair. Equality of total lifetimes alone leaves room for different distributions among channels.</p>"
+   },
+   {
+    "heading": "Self-check · A missing decay channel",
+    "kind": "check",
+    "body": "<p>In the same hypothetical model, an experiment measures an antiparticle lifetime of <span class=\"fl-inline\">0.100\\ \\mathrm s</span> but sees only a channel with partial rate <span class=\"fl-inline\">5.5\\ \\mathrm{s^{-1}}</span>. If the two-channel assumption holds, what rate is missing? Would the reciprocal of the observed partial rate give the lifetime?</p>",
+    "answer": "<p>The total decay rate is <span class=\"fl-inline\">1/\\tau=10.0\\ \\mathrm{s^{-1}}</span>. The unobserved channel must account for <span class=\"fl-inline\">10.0-5.5=4.5\\ \\mathrm{s^{-1}}</span>. The reciprocal of the observed partial rate would give <span class=\"fl-inline\">0.182\\ \\mathrm s</span>, too long because either channel can end the particle's lifetime.</p>"
    }
   ]
  },
