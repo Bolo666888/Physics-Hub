@@ -302,7 +302,7 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>A displaced orbit sees a changed field and changed required curvature. Linearizing shows radial restoration for <i>n&gt;-1</i>. In the aperture, <i>∂ B<sub>x</sub>/∂ z=∂ B<sub>z</sub>/∂ x</i> makes a decreasing field with radius produce a horizontal component above and below the median plane; the Lorentz force then restores vertical displacement when <i>n&lt;0</i>. Both requirements give the interval. Many modern texts define field index with the opposite sign; the definition must accompany every inequality.</p>",
+    "body": "<p>Take <span class=\"fl-inline\">B_0&gt;0</span> along <span class=\"fl-inline\">+z</span> on a circular orbit of radius <span class=\"fl-inline\">r_0</span>. Choose the circulation so that <span class=\"fl-inline\">qv_\\phi B_0</span> points inward in the radial force equation. Write <span class=\"fl-inline\">x=r-r_0</span> and use <span class=\"fl-inline\">B_z\\simeq B_0(1+n x/r_0)</span>. With fixed momentum the radial force required for a circular arc scales as <span class=\"fl-inline\">1/r</span>.</p><span class=\"fl-display\">\\frac{rB_z(r)}{r_0B_0}\\simeq1+(1+n)\\frac{x}{r_0}</span><p>For <span class=\"fl-inline\">x&gt;0</span> the magnetic force exceeds the newly required bending force if <span class=\"fl-inline\">1+n&gt;0</span>. In that case the radial deviation is restored. Vertically, symmetry gives <span class=\"fl-inline\">B_r=0</span> in the median plane. In the current-free gap <span class=\"fl-inline\">\\partial_z B_r=\\partial_r B_z</span>, so <span class=\"fl-inline\">B_r\\simeq z nB_0/r_0</span>. The vertical force <span class=\"fl-inline\">-qv_\\phi B_r</span> is restoring for <span class=\"fl-inline\">n&lt;0</span>.</p><p>Let <span class=\"fl-inline\">\\Omega=|v_\\phi|/r_0</span> on the reference orbit. To first order in small displacements and slopes at the design momentum, these balances give</p><span class=\"fl-display\">\\ddot x+(1+n)\\Omega^2x=0,\\qquad \\ddot z-n\\Omega^2z=0.</span><p>Both restoring coefficients are positive for <span class=\"fl-inline\">-1&lt;n&lt;0</span>. A text using the opposite index <span class=\"fl-inline\">-rB'/B</span> writes the same interval as <span class=\"fl-inline\">0&lt;-n&lt;1</span>. Define the sign before translating a measured gradient.</p>",
     "heading": "Derivation"
    },
    {
@@ -336,6 +336,12 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The index becomes <span class=\"fl-inline\">-1.2</span>. The negative gradient still favors vertical restoration, but <span class=\"fl-inline\">1+n</span> is now negative. At larger radius the product <span class=\"fl-inline\">rB</span> decreases, so a particle with unchanged momentum bends too weakly to return toward the design orbit. Radial stability is lost.</p>"
+   },
+   {
+    "heading": "Self-check · Count oscillations in one revolution",
+    "kind": "check",
+    "body": "<p>With the signed index <span class=\"fl-inline\">n=-0.30</span> in the worked field map, how many radial and vertical oscillations occur per turn of the design orbit in the linear approximation? Which index would make the two rates equal?</p>",
+    "answer": "<p>Divide each oscillation frequency by <span class=\"fl-inline\">\\Omega</span>. This gives the cycle counts per turn.</p><span class=\"fl-display\">\\nu_r=\\sqrt{1+n}=\\sqrt{0.70}\\approx0.837</span><span class=\"fl-display\">\\nu_z=\\sqrt{-n}=\\sqrt{0.30}\\approx0.548</span><p>Their squared values sum to one. Equal rates require <span class=\"fl-inline\">1+n=-n</span>, hence <span class=\"fl-inline\">n=-1/2</span>. At either endpoint of the stability interval one restoring frequency would vanish.</p>"
    }
   ]
  },
@@ -413,7 +419,7 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert the decomposition into the Lorentz equation. Setting <b><i>E</i></b> <i>+</i> <b><i>v</i></b><i><sub>d</sub>×</i> <b><i>B</i></b> <i>=0</i> gives the cross-field drift. The remaining equation is ordinary cyclotron motion about a guiding center translating at <b><i>v</i></b><i><sub>d</sub></i>. Depending on initial velocity, the laboratory path is cycloidal, trochoidal, or a drifting circle.</p>",
+    "body": "<p>Assume nonrelativistic motion with uniform, perpendicular fields. The identity <span class=\"fl-inline\">(\\mathbf E\\times\\mathbf B)\\times\\mathbf B=\\mathbf B(\\mathbf E\\cdot\\mathbf B)-B^2\\mathbf E</span> gives</p><span class=\"fl-display\">\\mathbf v_d\\times\\mathbf B=-\\mathbf E,\\qquad \\mathbf v_d=\\frac{\\mathbf E\\times\\mathbf B}{B^2}.</span><p>Insert <span class=\"fl-inline\">\\mathbf v=\\mathbf v_d+\\mathbf u</span> in the Lorentz equation. The constant terms cancel, leaving <span class=\"fl-inline\">m\\dot{\\mathbf u}=q\\mathbf u\\times\\mathbf B</span>. Consequently <span class=\"fl-inline\">|\\mathbf u|</span> is constant. Its transverse part rotates while any parallel component remains unchanged. A trajectory in the laboratory combines that motion with uniform drift.</p><p>A velocity component along <span class=\"fl-inline\">\\mathbf B</span> does not change the cancellation. If the electric field itself has a parallel component, only its perpendicular part can be canceled this way. The remaining parallel force accelerates the charge.</p>",
     "heading": "Derivation"
    },
    {
@@ -447,6 +453,17 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Its initial velocity relative to the drifting frame is zero, so there is no circular motion. In the laboratory <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> points along negative <span class=\"fl-inline\">x</span> with magnitude <span class=\"fl-inline\">600\\,\\mathrm{V/m}</span> and cancels <span class=\"fl-inline\">\\mathbf E</span>. The ion travels straight at constant speed.</p>"
+   },
+   {
+    "heading": "Worked Example · Locate the cusps of a crossed-field trajectory",
+    "kind": "example",
+    "body": "<p>Take <span class=\"fl-inline\">\\mathbf E=E\\hat{\\mathbf x}</span> and <span class=\"fl-inline\">\\mathbf B=B\\hat{\\mathbf z}</span> with <span class=\"fl-inline\">E,B&gt;0</span>. A particle starts at rest at the origin. Find its trajectory using the <b>signed</b> frequency <span class=\"fl-inline\">\\Omega=qB/m</span> and the positive drift speed <span class=\"fl-inline\">v_d=E/B</span>.</p><p><b>Solution.</b> In the drifting frame the initial velocity is <span class=\"fl-inline\">+v_d\\hat{\\mathbf y}</span>. Solve <span class=\"fl-inline\">\\dot u_x=\\Omega u_y</span> and <span class=\"fl-inline\">\\dot u_y=-\\Omega u_x</span>, then add the laboratory drift <span class=\"fl-inline\">-v_d\\hat{\\mathbf y}</span>.</p><span class=\"fl-display\">v_x=v_d\\sin\\Omega t,\\qquad v_y=v_d(\\cos\\Omega t-1)</span><p>Integrate once from the origin.</p><span class=\"fl-display\">x=\\frac{v_d}{\\Omega}(1-\\cos\\Omega t),\\qquad y=\\frac{v_d}{\\Omega}\\sin\\Omega t-v_dt</span><p>The velocity vanishes at each multiple of <span class=\"fl-inline\">T=2\\pi/|\\Omega|</span>, where <span class=\"fl-inline\">x=0</span> and successive cusps are separated by <span class=\"fl-inline\">v_dT</span> along negative <span class=\"fl-inline\">y</span>. Reversing the charge reverses <span class=\"fl-inline\">x</span> while leaving <span class=\"fl-inline\">y</span> unchanged.</p>"
+   },
+   {
+    "heading": "Self-check · Check the work at half a turn",
+    "kind": "check",
+    "body": "<p>For the particle released from rest, use the trajectory at <span class=\"fl-inline\">T/2</span> to compare electric work <span class=\"fl-inline\">qEx</span> with the kinetic energy. Does the result change when the charge reverses?</p>",
+    "answer": "<p>At half a turn <span class=\"fl-inline\">x=2v_d/\\Omega</span>, <span class=\"fl-inline\">v_x=0</span> and <span class=\"fl-inline\">v_y=-2v_d</span>. The work and kinetic energy agree.</p><span class=\"fl-display\">qEx=\\frac{2qEv_d}{qB/m}=2mv_d^2=\\tfrac12m(2v_d)^2</span><p>Reversing the charge reverses the transverse displacement, so <span class=\"fl-inline\">qEx</span> is still positive. By a full turn the charge is back at <span class=\"fl-inline\">x=0</span> and the electric field has recovered this energy.</p>"
    }
   ]
  },
