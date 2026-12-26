@@ -131,7 +131,7 @@ Feynman.add('1-34', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> In an optically thin region at a wavelength where Faraday rotation is negligible, the measured synchrotron electric vector is oriented east-west. What simple projected magnetic-field direction is inferred, and what caveat should accompany it?</p><p><b>Solution.</b> The simple synchrotron relation places the projected magnetic field north-south, perpendicular to the electric vector. The inference is local only if one emitting region dominates. Multiple field orientations along the line of sight can depolarize or rotate the net signal, and propagation effects can change the observed angle.</p><p><b>Reasonableness check.</b> Rotating a linear analyzer by <i>90°</i> should interchange bright and dim regions for a strongly ordered polarization field.</p>",
+    "body": "<p><b>Problem.</b> In an optically thin region at a wavelength where Faraday rotation is negligible, the measured synchrotron electric vector is oriented east-west. What simple projected magnetic-field direction is inferred, and what caveat should accompany it?</p><p><b>Solution.</b> For optically thin synchrotron emission from a region with an ordered field, the projected magnetic field is perpendicular to the observed linear polarization if propagation has not rotated it. Measure position angle from north toward east. An east-west electric vector has <span class=\"fl-inline\">\\chi_E=90^\\circ</span>, giving</p><span class=\"fl-display\">\\chi_B=\\chi_E+90^\\circ=180^\\circ\\equiv0^\\circ\\pmod{180^\\circ}.</span><p>The inferred magnetic <b>axis</b> runs north-south. Reversing the field leaves this polarization direction unchanged. The observation alone does not give the field's polarity or its component along the line of sight.</p><p>A linear analyzer aligned east-west maximizes transmission of the polarized component. Turning it by <span class=\"fl-inline\">90^\\circ</span> minimizes that contribution. Several emitting regions or rotation along the path can change the observed angle, so assigning it to one local field requires the stated assumptions.</p>",
     "heading": "Worked Example 6 - Polarization as a field diagnostic",
     "kind": "example"
    },
@@ -145,6 +145,12 @@ Feynman.add('1-34', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Resolution.</b> Thermal matter, scattering by dust, and other mechanisms can also produce continua. Polarization, spectral shape, transparency, variability, and morphology provide the combined evidence needed to distinguish mechanisms.</p>"
+   },
+   {
+    "heading": "Self-check · Two unresolved regions",
+    "kind": "check",
+    "body": "<p>Two independent synchrotron regions each contribute the same linearly polarized intensity <span class=\"fl-inline\">I_p</span>. Their electric vectors are perpendicular on the sky. What polarized signal does a rotating linear analyzer record if the regions are unresolved? Must each region have a disordered field?</p>",
+    "answer": "<p>If the analyzer makes angle <span class=\"fl-inline\">\\alpha</span> with the first axis, the two independent contributions add in intensity.</p><span class=\"fl-display\">I(\\alpha)=I_p\\cos^2\\alpha+I_p\\sin^2\\alpha=I_p.</span><p>The transmitted intensity is constant. The unresolved sum has no net linear polarization even though each region can have a strongly ordered field. Any unpolarized background adds another constant.</p>"
    }
   ]
  },
@@ -164,7 +170,7 @@ Feynman.add('1-34', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A <i>5.00 MeV</i> electron is stopped in a target. Ignoring recoil, find the shortest possible photon wavelength if all kinetic energy entered one photon.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\lambda _{\\min}=\\frac{hc}{E_{\\max}}</span><p>Using <i>hc=1.23984×10<sup>−6</sup> eV m</i>,</p><span class=\"fl-display\">\\lambda _{\\min}=\\frac{1.23984\\times10^{-6}\\ \\mathrm{eV\\,m}}{5.00\\times10^6\\ \\mathrm{eV}}=2.48\\times10^{-13}\\ \\mathrm m</span><p><b>Interpretation.</b> This is a high-energy gamma-ray wavelength. Most photons have lower energy; the result is a kinematic endpoint, not the spectrum's average.</p><p><b>Reasonableness check.</b> A <i>1 keV</i> x ray has wavelength about <i>1.24 nm</i>. Increasing energy by <i>5000</i> reduces wavelength to about <i>2.5×10<sup>−4</sup> nm</i>, consistent with the result.</p>",
+    "body": "<p><b>Problem.</b> An electron with <span class=\"fl-inline\">5.00\\ \\mathrm{MeV}</span> of kinetic energy is stopped in a target. Estimate the shortest possible bremsstrahlung wavelength, neglecting target recoil energy.</p><p><b>Solution.</b> The electron remains in the final state, so its rest energy is still present. In the limiting case a single photon takes the available kinetic energy and the heavy target accepts the momentum mismatch with negligible energy cost. Since photon energy decreases with wavelength,</p><span class=\"fl-display\">\\lambda _{\\min}=\\frac{hc}{E_{\\max}}</span><p>use <span class=\"fl-inline\">E_{\\max}=5.00\\times10^6\\ \\mathrm{eV}</span> with <span class=\"fl-inline\">hc</span> expressed in electron-volt meters.</p><span class=\"fl-display\">\\lambda _{\\min}=\\frac{1.23984\\times10^{-6}\\ \\mathrm{eV\\,m}}{5.00\\times10^6\\ \\mathrm{eV}}=2.48\\times10^{-13}\\ \\mathrm m</span><p>This is an endpoint for one photon. Other energy transfers leave less for that photon and hence a longer wavelength. As a scale check, a <span class=\"fl-inline\">1\\ \\mathrm{keV}</span> photon has wavelength about <span class=\"fl-inline\">1.24\\ \\mathrm{nm}</span>. Multiplying the energy by <span class=\"fl-inline\">5000</span> divides that wavelength by <span class=\"fl-inline\">5000</span>.</p>",
     "heading": "Worked Example 7 - Bremsstrahlung endpoint wavelength",
     "kind": "example"
    },
@@ -178,6 +184,12 @@ Feynman.add('1-34', 'lessons', [
     "body": "<p>High-energy bremsstrahlung penetrates matter and can create secondary particles or showers. A laboratory source needs shielding, interlocks, thermal design, and radiation monitoring. A worked energy endpoint is not a design prescription. The classical chapter also cannot predict discrete photon statistics, quantum screening, the exact nuclear form factor, or pair-production cascades. These are modern limits, not defects in the retarded-time lesson.</p>",
     "heading": "Safety and model limits",
     "major": true
+   },
+   {
+    "heading": "Self-check · Who takes the leftover momentum?",
+    "kind": "check",
+    "body": "<p>Why must the target participate even in the negligible-recoil-energy limit? For the same electron with kinetic energy <span class=\"fl-inline\">K=5.00\\ \\mathrm{MeV}</span>, estimate the target momentum if the photon goes straight ahead and the electron stops. Use <span class=\"fl-inline\">mc^2=0.511\\ \\mathrm{MeV}</span>.</p>",
+    "answer": "<p>The incoming electron has <span class=\"fl-inline\">E=K+mc^2</span> and hence</p><span class=\"fl-display\">p_ec=\\sqrt{K(K+2mc^2)}\\approx5.49\\ \\mathrm{MeV}.</span><p>A forward photon of energy <span class=\"fl-inline\">5.00\\ \\mathrm{MeV}</span> carries <span class=\"fl-inline\">5.00\\ \\mathrm{MeV}/c</span> of momentum. The target must take about <span class=\"fl-inline\">0.49\\ \\mathrm{MeV}/c</span> forward. For large target mass <span class=\"fl-inline\">M</span> the energy cost <span class=\"fl-inline\">p_{\\rm target}^2/(2M)</span> is small even though the momentum transfer is finite.</p>"
    }
   ]
  },
@@ -192,7 +204,7 @@ Feynman.add('1-34', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A source approaches directly at <i>v=0.600c</i> and emits a rest-frame spectral line at <i>500 nm</i>. Find the observed frequency factor and wavelength.</p><p><b>Calculation.</b></p><span class=\"fl-display\">D=\\sqrt{\\frac{1+0.600}{1-0.600}}=\\sqrt{\\frac{1.600}{0.400}}=2.000</span><p>Frequency doubles, so wavelength halves:</p><span class=\"fl-display\">\\lambda _{\\mathrm{obs}}=\\frac{500\\ \\mathrm{nm}}{2.000}=250\\ \\mathrm{nm}</span><p><b>Interpretation.</b> The visible rest-frame line is observed in the ultraviolet. The factor two includes both path compression and time dilation.</p><p><b>Reasonableness check.</b> An approaching source must blueshift, and the formula tends to unity as <i>β→0</i>.</p>",
+    "body": "<p><b>Problem.</b> A source approaches directly at <i>v=0.600c</i> and emits a rest-frame spectral line at <i>500 nm</i>. Find the observed frequency factor and wavelength.</p><p><b>Solution.</b> Let <span class=\"fl-inline\">T_0</span> be the proper emission period. Successive crests leave the source <span class=\"fl-inline\">\\gamma T_0</span> apart in the detector frame. The source moves closer during this interval, so the observed period is <span class=\"fl-inline\">\\gamma T_0(1-\\beta)</span>. Taking its reciprocal relative to the original frequency gives</p><span class=\"fl-display\">D=\\sqrt{\\frac{1+0.600}{1-0.600}}=\\sqrt{\\frac{1.600}{0.400}}=2.000</span><p>In vacuum the product of frequency and wavelength remains <span class=\"fl-inline\">c</span>. Divide the rest wavelength by this factor.</p><span class=\"fl-display\">\\lambda _{\\mathrm{obs}}=\\frac{500\\ \\mathrm{nm}}{2.000}=250\\ \\mathrm{nm}</span><p>The line moves from the visible range to the ultraviolet. As <span class=\"fl-inline\">\\beta</span> tends to zero, the frequency factor tends to one. Reversing the motion gives the reciprocal factor.</p>",
     "heading": "Worked Example 8 - A factor-of-two relativistic blueshift",
     "kind": "example"
    },
