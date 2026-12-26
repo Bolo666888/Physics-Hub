@@ -53,12 +53,12 @@ Feynman.add('1-27', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> Parallel rays in air enter glass of index <i>1.60</i> through a convex spherical surface with <i>R=+90.0 mm</i>. Find the paraxial rear focal distance from the vertex.</p><p><b>Assumptions.</b> The rays are paraxial, indices are uniform, and the quoted radius follows the stated sign convention.</p><p><b>Calculation.</b></p><span class=\"fl-display\">f'=\\frac{n_2R}{n_2-n_1}=\\frac{(1.60)(90.0\\ \\mathrm{mm})}{1.60-1.00}=240\\ \\mathrm{mm}</span><p><b>Interpretation.</b> The real focus lies <i>240 mm</i> inside the glass, to the right of the surface.</p><p><b>Reasonableness check.</b> As <i>n<sub>2</sub>→ n<sub>1</sub></i>, the focusing power should vanish and <i>f'→∞</i>. The positive result is consistent with a surface convex toward the incident air.</p>",
+    "body": "<p><b>Problem.</b> Parallel rays in air enter glass of index <span class=\"fl-inline\">1.60</span> through a convex spherical surface with <span class=\"fl-inline\">R=+90.0\\ \\mathrm{mm}</span>. Find the paraxial rear focal distance from the vertex.</p><p><b>Solution.</b> For a single spherical boundary between uniform media use</p><span class=\"fl-display\">\\frac{n_1}{s}+\\frac{n_2}{s'}=\\frac{n_2-n_1}{R}.</span><p>A parallel incident bundle corresponds to <span class=\"fl-inline\">1/s=0</span>. The outgoing rays converge at <span class=\"fl-inline\">s'=f'</span>, so the material on the image side sets the numerator.</p><span class=\"fl-display\">f'=\\frac{n_2R}{n_2-n_1}=\\frac{(1.60)(90.0\\ \\mathrm{mm})}{1.60-1.00}=240\\ \\mathrm{mm}</span><p>The positive result places a real focus inside the glass. As the two indices approach equality the power tends to zero and the focal distance grows without bound.</p>",
     "heading": "Worked Example 3 - Rear focus of a spherical air-glass surface",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An object in air is <i>s=300 mm</i> left of a spherical glass surface with <i>n<sub>2</sub>=1.50</i> and <i>R=+100 mm</i>. Locate the paraxial image.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\frac{1.00}{300}+\\frac{1.50}{s'}=\\frac{0.50}{100}</span><p>Thus</p><span class=\"fl-display\">\\frac{1.50}{s'}=0.00500-0.003333=0.001667\\ \\mathrm{mm}^{-1}</span><span class=\"fl-display\">s'=900\\ \\mathrm{mm}</span><p><b>Interpretation.</b> Positive <i>s'</i> means actual refracted rays converge to a real image <i>900 mm</i> inside the glass.</p><p><b>Reasonableness check.</b> The rear focal length is <i>300 mm</i>. A finite object beyond the front focus must image farther than the rear focal point; <i>900 mm&gt;300 mm</i>.</p>",
+    "body": "<p><b>Problem.</b> An object in air is <i>s=300 mm</i> left of a spherical glass surface with <i>n<sub>2</sub>=1.50</i> and <i>R=+100 mm</i>. Locate the paraxial image.</p><p><b>Solution.</b> Each object ray arrives diverging from the source. The surface has to cancel this divergence before it can produce a real focus. In the paraxial equation with millimeters as the length unit,</p><span class=\"fl-display\">\\frac{1.00}{300}+\\frac{1.50}{s'}=\\frac{0.50}{100}</span><p>subtract the incident term from the surface power to obtain the outgoing convergence.</p><span class=\"fl-display\">\\frac{1.50}{s'}=0.00500-0.003333=0.001667\\ \\mathrm{mm}^{-1}</span><p>Divide <span class=\"fl-inline\">1.50</span> by this positive result.</p><span class=\"fl-display\">s'=900\\ \\mathrm{mm}</span><p>The image is real. Parallel incident rays would focus <span class=\"fl-inline\">300\\ \\mathrm{mm}</span> inside the glass. Starting with a diverging bundle moves the intersection farther from the surface, consistent with the calculated <span class=\"fl-inline\">900\\ \\mathrm{mm}</span>.</p>",
     "heading": "Worked Example 4 - Finite conjugates at one refracting surface",
     "kind": "example"
    },
@@ -78,7 +78,7 @@ Feynman.add('1-27', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> An object in air is <i>40.0 mm</i> left of a glass surface with <i>n<sub>2</sub>=1.50</i> and <i>R=+80.0 mm</i>. Find the image position.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\frac{1.00}{40.0}+\\frac{1.50}{s'}=\\frac{0.50}{80.0}</span><p>Therefore,</p><span class=\"fl-display\">\\frac{1.50}{s'}=0.00625-0.0250=-0.01875\\ \\mathrm{mm}^{-1}</span><span class=\"fl-display\">s'=-80.0\\ \\mathrm{mm}</span><p><b>Interpretation.</b> The refracted rays still diverge and appear to originate <i>80.0 mm</i> left of the surface. The image is virtual.</p><p><b>Reasonableness check.</b> The front focal distance is <i>f=R/(n<sub>2</sub>-1)=160 mm</i>. The object lies inside that focal distance, so a virtual result is expected.</p>",
+    "body": "<p><b>Problem.</b> An object in air is <i>40.0 mm</i> left of a glass surface with <i>n<sub>2</sub>=1.50</i> and <i>R=+80.0 mm</i>. Find the image position.</p><p><b>Solution.</b> The front focal distance for incidence from air is <span class=\"fl-inline\">R/(1.50-1)=160\\ \\mathrm{mm}</span>. This object is much closer, so its incident divergence exceeds the power available from the surface. Substitute in the same signed equation as for a real image.</p><span class=\"fl-display\">\\frac{1.00}{40.0}+\\frac{1.50}{s'}=\\frac{0.50}{80.0}</span><p>The outgoing term must be negative.</p><span class=\"fl-display\">\\frac{1.50}{s'}=0.00625-0.0250=-0.01875\\ \\mathrm{mm}^{-1}</span><p>Solving for the distance gives</p><span class=\"fl-display\">s'=-80.0\\ \\mathrm{mm}</span><p>The actual transmitted rays diverge in the glass. Their backward extensions meet <span class=\"fl-inline\">80.0\\ \\mathrm{mm}</span> to the left of the surface. This point is a virtual image.</p>",
     "heading": "Worked Example 6 - A virtual image from a convex refracting surface",
     "kind": "example"
    },
@@ -87,6 +87,12 @@ Feynman.add('1-27', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p><b>Answer.</b> No. It encodes a virtual image on the side opposite the convention's positive image direction. The ray diagram should show diverging actual rays and converging backward extensions.</p>"
+   },
+   {
+    "heading": "Self-check · Two unequal focal distances",
+    "kind": "check",
+    "body": "<p>Use the surface of Worked Example 3, separating air and glass of index <span class=\"fl-inline\">1.60</span> with radius <span class=\"fl-inline\">+90.0\\ \\mathrm{mm}</span>. Where should a point source in air be placed to make the outgoing rays parallel? Why is that distance different from <span class=\"fl-inline\">240\\ \\mathrm{mm}</span>?</p>",
+    "answer": "<p>Set <span class=\"fl-inline\">1/s'=0</span> instead of <span class=\"fl-inline\">1/s=0</span>. The remaining numerator is now the air index.</p><span class=\"fl-display\">s=\\frac{(1.00)(90.0\\ \\mathrm{mm})}{1.60-1.00}=150\\ \\mathrm{mm}.</span><p>Place the source that far to the left. The two focal distances differ in the ratio <span class=\"fl-inline\">n_2/n_1=1.60</span> because the boundary has different media on its two sides.</p>"
    }
   ]
  },
@@ -121,12 +127,12 @@ Feynman.add('1-27', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A <i>+75.0 mm</i> thin lens images an object <i>s=125 mm</i> away. Find <i>s'</i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\frac1{s'}=\\frac1{75.0}-\\frac1{125}=0.005333\\ \\mathrm{mm}^{-1}</span><span class=\"fl-display\">s'=187.5\\ \\mathrm{mm}</span><p><b>Interpretation.</b> The positive image distance represents a real image on the outgoing side.</p><p><b>Reasonableness check.</b> The object lies between <i>f</i> and <i>2f</i>, so the image should lie beyond <i>2f=150 mm</i>. It does.</p>",
+    "body": "<p><b>Problem.</b> A <i>+75.0 mm</i> thin lens images an object <i>s=125 mm</i> away. Find <i>s'</i>.</p><p><b>Solution.</b> An object farther away than the positive focal length gives <span class=\"fl-inline\">1/s&lt;1/f</span>. In the thin-lens equation subtract <span class=\"fl-inline\">1/s</span> from <span class=\"fl-inline\">1/f</span> to find a positive outgoing convergence.</p><span class=\"fl-display\">\\frac1{s'}=\\frac1{75.0}-\\frac1{125}=0.005333\\ \\mathrm{mm}^{-1}</span><p>Invert the difference using its unrounded value.</p><span class=\"fl-display\">s'=187.5\\ \\mathrm{mm}</span><p>The positive distance places a real image on the far side of the lens. Since <span class=\"fl-inline\">f&lt;s&lt;2f</span>, the image distance should exceed <span class=\"fl-inline\">2f=150\\ \\mathrm{mm}</span>. The result satisfies this check.</p>",
     "heading": "Worked Example 9 - Real image from a converging lens",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> An object is <i>300 mm</i> in front of a thin lens with <i>f=-100 mm</i>. Find the image distance.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\frac1{s'}=\\frac1{-100}-\\frac1{300}=-0.013333\\ \\mathrm{mm}^{-1}</span><span class=\"fl-display\">s'=-75.0\\ \\mathrm{mm}</span><p><b>Interpretation.</b> The image is virtual and lies between the lens and its front focal point.</p><p><b>Reasonableness check.</b> For a distant object, the virtual image would approach <i>s'=f=-100 mm</i>. Bringing the object closer moves the virtual image toward the lens, so <i>-75.0 mm</i> is plausible.</p>",
+    "body": "<p><b>Problem.</b> An object is <i>300 mm</i> in front of a thin lens with <i>f=-100 mm</i>. Find the image distance.</p><p><b>Solution.</b> The object is real, so <span class=\"fl-inline\">s</span> is positive. The diverging lens has negative power. Subtracting the positive object term from it makes the outgoing term more negative.</p><span class=\"fl-display\">\\frac1{s'}=\\frac1{-100}-\\frac1{300}=-0.013333\\ \\mathrm{mm}^{-1}</span><p>Taking the reciprocal gives</p><span class=\"fl-display\">s'=-75.0\\ \\mathrm{mm}</span><p>The virtual image lies on the object side, between the lens and the point <span class=\"fl-inline\">100\\ \\mathrm{mm}</span> in front of it. As the object recedes to infinity, the image approaches <span class=\"fl-inline\">s'=f=-100\\ \\mathrm{mm}</span>.</p>",
     "heading": "Worked Example 10 - Diverging lens",
     "kind": "example"
    },
@@ -165,7 +171,7 @@ Feynman.add('1-27', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A <i>+80.0 mm</i> lens views an object <i>50.0 mm</i> in front of it. Find <i>s'</i> and <i>m</i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\frac1{s'}=\\frac1{80.0}-\\frac1{50.0}=-0.00750\\ \\mathrm{mm}^{-1}</span><span class=\"fl-display\">s'\\approx -133\\ \\mathrm{mm}</span><p>Then</p><span class=\"fl-display\">m=-\\frac{-133.33\\ldots}{50.0}\\approx +2.67</span><p><b>Interpretation.</b> The virtual image is upright and <i>2.67</i> times taller. Its negative distance places it on the object side.</p><p><b>Reasonableness check.</b> Since the object is inside the focal length, no real screen image is expected. As <i>s→ f</i> from below, <i>|s'|</i> and magnification grow.</p>",
+    "body": "<p><b>Problem.</b> A <i>+80.0 mm</i> lens views an object <i>50.0 mm</i> in front of it. Find <i>s'</i> and <i>m</i>.</p><p><b>Solution.</b> The object is inside the focal distance. Keeping <span class=\"fl-inline\">s=+50.0\\ \\mathrm{mm}</span> gives</p><span class=\"fl-display\">\\frac1{s'}=\\frac1{80.0}-\\frac1{50.0}=-0.00750\\ \\mathrm{mm}^{-1}</span><p>The negative outgoing term locates a virtual image.</p><span class=\"fl-display\">s'\\approx -133\\ \\mathrm{mm}</span><p>Use the signed, unrounded distance in <span class=\"fl-inline\">m=-s'/s</span>. The two minus signs cancel.</p><span class=\"fl-display\">m=-\\frac{-133.33\\ldots}{50.0}\\approx +2.67</span><p>The upright image is about <span class=\"fl-inline\">2.67</span> times taller. Moving the object toward the focal point from inside makes <span class=\"fl-inline\">1/s'</span> approach zero from below. The backward intersection recedes and the transverse magnification increases.</p>",
     "heading": "Worked Example 12 - Virtual magnifier geometry",
     "kind": "example"
    },
@@ -175,7 +181,7 @@ Feynman.add('1-27', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A thin lens has <i>f=60.0 mm</i>. An object is <i>x=30.0 mm</i> beyond the front focal point. Find <i>x'</i>, <i>s</i>, <i>s'</i>, and <i>m</i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">x'=\\frac{f^2}x=\\frac{(60.0)^2}{30.0}=120\\ \\mathrm{mm}</span><p>Therefore,</p><span class=\"fl-display\">s=x+f=90.0\\ \\mathrm{mm},\\quad  s'=x'+f=180\\ \\mathrm{mm}</span><p>The magnification is</p><span class=\"fl-display\">m=-\\frac fx=-\\frac{60.0}{30.0}=-2.00</span><p><b>Interpretation.</b> The image is real, inverted, and twice as tall.</p><p><b>Reasonableness check.</b> Direct substitution gives <i>1/90+1/180=1/60</i>. Also <i>-s'/s=-180/90=-2</i>.</p>",
+    "body": "<p><b>Problem.</b> A thin lens has <i>f=60.0 mm</i>. An object is <i>x=30.0 mm</i> beyond the front focal point. Find <i>x'</i>, <i>s</i>, <i>s'</i>, and <i>m</i>.</p><p><b>Solution.</b> Write <span class=\"fl-inline\">s=f+x</span> and <span class=\"fl-inline\">s'=f+x'</span> in <span class=\"fl-inline\">ss'=f(s+s')</span>. Expanding both sides cancels <span class=\"fl-inline\">f(x+x')</span> and leaves <span class=\"fl-inline\">xx'=f^2</span>. These distances are measured from the focal points.</p><span class=\"fl-display\">x'=\\frac{f^2}x=\\frac{(60.0)^2}{30.0}=120\\ \\mathrm{mm}</span><p>Add the focal length to each to locate the object and image relative to the lens.</p><span class=\"fl-display\">s=x+f=90.0\\ \\mathrm{mm},\\quad  s'=x'+f=180\\ \\mathrm{mm}</span><p>Substituting <span class=\"fl-inline\">x'=f^2/x</span> into <span class=\"fl-inline\">m=-(f+x')/(f+x)</span> reduces the ratio to</p><span class=\"fl-display\">m=-\\frac fx=-\\frac{60.0}{30.0}=-2.00</span><p>The image is real, inverted and twice as tall. Direct substitution confirms both <span class=\"fl-inline\">1/90+1/180=1/60</span> and <span class=\"fl-inline\">-180/90=-2</span>.</p>",
     "heading": "Worked Example 13 - Newtonian conjugates",
     "kind": "example"
    },
@@ -184,6 +190,12 @@ Feynman.add('1-27', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Answer.</b> It is upright relative to the object and <i>40%</i> as tall under the stated sign convention. Magnification alone does not reveal the lens type or every distance, though a single real object and thin lens strongly constrain the possibilities.</p>"
+   },
+   {
+    "heading": "Self-check · Swapping screen and source",
+    "kind": "check",
+    "body": "<p>For the <span class=\"fl-inline\">60.0\\ \\mathrm{mm}</span> lens, put the object <span class=\"fl-inline\">180\\ \\mathrm{mm}</span> away and the screen <span class=\"fl-inline\">90.0\\ \\mathrm{mm}</span> away on the other side. Is the image sharp? What is the magnification?</p>",
+    "answer": "<p>The thin-lens equation is symmetric in the two distances. Their reciprocals still add to <span class=\"fl-inline\">1/f</span>, so the image is sharp. The ratio changes to <span class=\"fl-inline\">m=-90/180=-0.500</span>. The reversed setup also inverts the image, with half the object height. The two signed magnifications multiply to one.</p>"
    }
   ]
  },
