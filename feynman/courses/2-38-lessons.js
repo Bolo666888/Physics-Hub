@@ -12,7 +12,7 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Divide force by cross-sectional area and extension by original length so two geometrically similar specimens share the same material relation. Linearity follows from expanding the stress response about an undeformed stable state and keeping first-order terms. Superposition is valid only within that regime. Torque balance makes the Cauchy stress tensor symmetric in an ordinary nonpolar continuum. For an isotropic material, symmetry reduces the many elastic coefficients to two independent constants, often chosen as <i>Y</i> and <i>ν</i>.</p>",
+    "body": "<p>Use the original length <span class=\"fl-inline\">L</span> and area <span class=\"fl-inline\">A</span> in the small-strain approximation. About an unstressed stable reference state the first nonzero term of the axial stress is linear.</p><span class=\"fl-display\">\\sigma(0)=0,\\qquad \\sigma(\\varepsilon)=Y\\varepsilon+O(\\varepsilon^2)</span><span class=\"fl-display\">\\frac{F}{A}\\simeq Y\\frac{\\Delta L}{L},\\qquad \\frac{F}{\\Delta L}\\simeq\\frac{YA}{L}</span><p>The stress–strain relation belongs to the material, while the force–extension slope also includes geometry. Superposition is valid to the accuracy of the linear term.</p><p>For a short line element <span class=\"fl-inline\">d\\mathbf r</span>, the displacement difference is <span class=\"fl-inline\">(\\nabla\\mathbf u)d\\mathbf r</span>. To first order the change in squared length is</p><span class=\"fl-display\">d\\ell_{\\rm new}^2-d\\ell^2\\simeq2\\,d\\mathbf r\\cdot(\\nabla\\mathbf u)d\\mathbf r.</span><p>An antisymmetric matrix gives zero in this quadratic form. Only the symmetric strain changes distances at first order. Torque balance likewise makes ordinary Cauchy stress symmetric in the absence of couple stresses. Isotropy reduces the linear constitutive relation to two constants, often <span class=\"fl-inline\">Y</span> and <span class=\"fl-inline\">\\nu</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>With sides remaining perpendicular, both diagonals have the same length. A small shear changes the corner angle, lengthening one diagonal and shortening the other. In tensor notation the two readings then differ by <span class=\"fl-inline\">2\\varepsilon_{xy}</span> in magnitude if <span class=\"fl-inline\">\\varepsilon_{xy}</span> is taken positive.</p>"
+   },
+   {
+    "heading": "Self-check · Distinguish shear from rotation",
+    "kind": "check",
+    "body": "<p>In a plane compare the fields <span class=\"fl-inline\">(u_x,u_y)=(\\eta y,0)</span> and <span class=\"fl-inline\">(\\eta y,-\\eta x)</span> for small <span class=\"fl-inline\">\\eta</span>. Which one changes the length of a line originally along <span class=\"fl-inline\">(1,1)/\\sqrt2</span> at first order?</p>",
+    "answer": "<p>Both have <span class=\"fl-inline\">\\partial_y u_x=\\eta</span>. The second has <span class=\"fl-inline\">\\partial_x u_y=-\\eta</span> as well. Their symmetric shear strains are therefore <span class=\"fl-inline\">\\eta/2</span> and zero. The diagonal gauge reads</p><span class=\"fl-display\">\\varepsilon_{\\rm diag}=\\tfrac12(\\varepsilon_{xx}+\\varepsilon_{yy})+\\varepsilon_{xy}.</span><p>Only the first gives <span class=\"fl-inline\">\\eta/2</span>. The second is an infinitesimal rigid rotation. Its displacement grows with distance from the origin even though the first-order length change vanishes.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Apply three mutually perpendicular compressive stresses <i>-p</i>. Each contributes direct strain <i>-p/Y</i> and transverse strains <i>+ν p/Y</i>, so every normal strain is <i>-(1-2ν)p/Y</i>. Summing the three directions gives volumetric strain <i>-3(1-2ν)p/Y=-p/K</i>. A pure shear state can be rotated into equal tension and compression on diagonal axes; combining their strains gives <i>G=Y/[2(1+ν)]</i>. Setting both transverse strains to zero and solving for the required transverse stresses gives the constrained modulus <i>M<sub>L</sub></i>.</p>",
+    "body": "<p>Superpose three uniaxial stresses. For an isotropic solid the strain along <span class=\"fl-inline\">x</span> is</p><span class=\"fl-display\">Y\\varepsilon_x=\\sigma_x-\\nu(\\sigma_y+\\sigma_z).</span><p>Set each stress to <span class=\"fl-inline\">-p</span>. Every normal strain is <span class=\"fl-inline\">-(1-2\\nu)p/Y</span>. Their sum gives the volume change and hence the bulk modulus.</p><span class=\"fl-display\">\\frac{\\Delta V}{V}\\simeq-\\frac{3(1-2\\nu)p}{Y}=-\\frac{p}{K}</span><p>A shear stress <span class=\"fl-inline\">\\tau</span> in the <span class=\"fl-inline\">xy</span> plane has principal stresses <span class=\"fl-inline\">\\tau,-\\tau</span> along diagonals. Their strains are <span class=\"fl-inline\">\\pm(1+\\nu)\\tau/Y</span>. The difference equals the engineering shear strain <span class=\"fl-inline\">\\gamma</span>, yielding <span class=\"fl-inline\">G=\\tau/\\gamma=Y/[2(1+\\nu)]</span>.</p><p>For constrained loading along <span class=\"fl-inline\">z</span>, set <span class=\"fl-inline\">\\sigma_x=\\sigma_y=s</span> and both lateral strains to zero. Solve for the reaction before calculating the axial strain.</p><span class=\"fl-display\">0=(1-\\nu)s-\\nu\\sigma_z,\\qquad Y\\varepsilon_z=\\sigma_z-2\\nu s</span><span class=\"fl-display\">M_L=\\frac{\\sigma_z}{\\varepsilon_z}=\\frac{Y(1-\\nu)}{(1+\\nu)(1-2\\nu)}=K+\\frac43G</span>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,17 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>With <span class=\"fl-inline\">s=0</span>, the axial strain is <span class=\"fl-inline\">-70/200000=-0.00035</span>. Both transverse strains become <span class=\"fl-inline\">-\\nu\\varepsilon_z=+0.000105</span>. The outward motion is the Poisson response that the sleeve had suppressed.</p>"
+   },
+   {
+    "heading": "Worked Example · Recover two constants from two tests",
+    "kind": "example",
+    "body": "<p>An isotropic specimen has measured bulk modulus <span class=\"fl-inline\">K=100\\,\\mathrm{GPa}</span> and shear modulus <span class=\"fl-inline\">G=60\\,\\mathrm{GPa}</span>. Predict the axial moduli with free sides and with both lateral strains suppressed.</p><p><b>Solution.</b> Equate the two expressions for Young’s modulus, <span class=\"fl-inline\">3K(1-2\\nu)=2G(1+\\nu)</span>, and solve for <span class=\"fl-inline\">\\nu</span>.</p><span class=\"fl-display\">\\nu=\\frac{3K-2G}{2(3K+G)}=\\frac14</span><span class=\"fl-display\">Y=2G(1+\\nu)=150\\,\\mathrm{GPa},\\qquad M_L=K+\\tfrac43G=180\\,\\mathrm{GPa}</span><p>At the same axial strain the sleeve therefore increases the required axial stress by 20 percent. It supplies lateral reactions that keep the specimen from contracting under tension.</p>"
+   },
+   {
+    "heading": "Self-check · When is the sleeve irrelevant?",
+    "kind": "check",
+    "body": "<p>For an isotropic solid with <span class=\"fl-inline\">Y&gt;0</span> and <span class=\"fl-inline\">-1&lt;\\nu&lt;1/2</span>, can constraining the sides ever lower the axial modulus? What if the solid expands laterally when pulled?</p>",
+    "answer": "<p>Subtract one from the modulus ratio and collect terms.</p><span class=\"fl-display\">\\frac{M_L}{Y}-1=\\frac{2\\nu^2}{(1+\\nu)(1-2\\nu)}</span><p>The denominator is positive and the numerator is a square times two. Only <span class=\"fl-inline\">\\nu=0</span> makes the sleeve irrelevant. For negative <span class=\"fl-inline\">\\nu</span> the required lateral reaction changes sign but the constrained modulus still increases.</p>"
    }
   ]
  },
