@@ -64,7 +64,7 @@ Feynman.add('3-03', 'lessons', [
     "heading": "Self-check · What the counters cannot tell you",
     "kind": "check",
     "body": "<p>Replace the <span class=\"fl-inline\">RR</span> amplitude by <span class=\"fl-inline\">-1/\\sqrt2</span>. Does a left-right coincidence measurement see the change? What if both detectors instead project onto <span class=\"fl-inline\">|+\\rangle=(|L\\rangle+|R\\rangle)/\\sqrt2</span>?</p>",
-    "answer": "<p>The original four counts depend only on the squared magnitudes and remain unchanged. In the new basis each of <span class=\"fl-inline\">LL</span> and <span class=\"fl-inline\">RR</span> contributes a projection factor of <span class=\"fl-inline\">1/2</span>. The amplitude for <span class=\"fl-inline\">++</span> becomes <span class=\"fl-inline\">(1\\pm1)/(2\\sqrt2)</span>, so its probability changes from <span class=\"fl-inline\">1/2</span> to zero. This measurement brings the alternatives back into the same final event.</p>"
+    "answer": "<p>In the left–right basis the sign of the <span class=\"fl-inline\">RR</span> coefficient disappears when the magnitudes are squared. In the new basis each detector contributes a projection <span class=\"fl-inline\">1/\\sqrt2</span> for either path. Thus both <span class=\"fl-inline\">LL</span> and <span class=\"fl-inline\">RR</span> contribute to the <b>same</b> coincidence,</p><span class=\"fl-display\">P_{++}=\\left|\\frac{1\\pm1}{2\\sqrt2}\\right|^2.</span><p>The original plus sign gives <span class=\"fl-inline\">1/2</span>. The changed sign gives zero. Mixing the paths before detection converts a relative sign into a count difference.</p>"
    }
   ]
  },
@@ -133,7 +133,7 @@ Feynman.add('3-03', 'lessons', [
     "heading": "Self-check · Recovering path information",
     "kind": "check",
     "body": "<p>In the previous example, a different photon analyzer projects onto the normalized states <span class=\"fl-inline\">(1,i)/\\sqrt2</span> and <span class=\"fl-inline\">(i,1)/\\sqrt2</span>. What information does this reveal? Does the unsorted electron pattern change?</p>",
-    "answer": "<p>The two vectors have inner product <span class=\"fl-inline\">(i-i)/2=0</span>. They are exactly the records correlated with slits 1 and 2, so the new analyzer can identify the path. The projections onto the two analyzer outputs now give joint densities <span class=\"fl-inline\">|\\phi_1|^2</span> and <span class=\"fl-inline\">|\\phi_2|^2</span>. Their sum remains unchanged.</p>"
+    "answer": "<p>These are the two photon records correlated with slits 1 and 2. Conjugate the first vector when taking the inner product,</p><span class=\"fl-display\">\\frac12(1,-i)\\binom{i}{1}=\\frac{i-i}{2}=0.</span><p>The records are orthogonal, so this analyzer identifies the path. Its output channels have joint densities <span class=\"fl-inline\">|\\phi_1|^2</span> and <span class=\"fl-inline\">|\\phi_2|^2</span>. Their sum is unchanged. The analyzer changes which correlations one can read from the joint data.</p>"
    }
   ]
  },
@@ -197,7 +197,7 @@ Feynman.add('3-03', 'lessons', [
     "heading": "Self-check · Four domains",
     "kind": "check",
     "body": "<p>A peak would have intensity proportional to <span class=\"fl-inline\">100^2|A|^2</span> from 100 identical scatterers in phase. They form four groups of 25. All phases agree within each group, but the four group phases vary independently and uniformly between trials. What is the mean intensity at this angle?</p>",
-    "answer": "<p>Each group contributes an amplitude of magnitude <span class=\"fl-inline\">25|A|</span>. Averaging over independent phases removes terms involving different groups. Thus the peak has mean intensity proportional to <span class=\"fl-inline\">4(25)^2|A|^2=2500|A|^2</span>. This is one quarter of the fully coherent peak and still 25 times the result for independent sites.</p>"
+    "answer": "<p>First add the amplitudes <b>within</b> each group. Each group gives <span class=\"fl-inline\">25Ae^{i\\phi_j}</span>. Independent uniform phases make every cross term between different groups average to zero,</p><span class=\"fl-display\">\\left\\langle\\left|\\sum_{j=1}^4 25Ae^{i\\phi_j}\\right|^2\\right\\rangle=4(25)^2|A|^2=2500|A|^2.</span><p>This is one quarter of the fully coherent peak <span class=\"fl-inline\">10{,}000|A|^2</span> and <span class=\"fl-inline\">25</span> times the uncorrelated-site result <span class=\"fl-inline\">100|A|^2</span>.</p>"
    }
   ]
  },
@@ -266,7 +266,7 @@ Feynman.add('3-03', 'lessons', [
     "heading": "Self-check · Recover a single-particle overlap",
     "kind": "check",
     "body": "<p>In that balanced experiment a bosonic coincidence probability of <span class=\"fl-inline\">0.18</span> is measured. If internal-state mismatch is the only source of distinguishability, what overlap magnitude does it imply? Can the coincidence probability determine the phase of the overlap?</p>",
-    "answer": "<p>Rearranging gives <span class=\"fl-inline\">|\\langle u|v\\rangle|^2=1-2P_{cd}=0.64</span>, so the single-particle overlap magnitude is <span class=\"fl-inline\">0.80</span>. Its phase cancels between the two output factors. A common phase change of either incident packet cannot alter the count probability.</p>"
+    "answer": "<p>At a balanced splitter the bosonic coincidence rate is suppressed by the product of the two internal-state overlaps. Rearranging gives</p><span class=\"fl-display\">|\\langle u|v\\rangle|^2=1-2P_{cd}=1-2(0.18)=0.64.</span><p>The magnitude is <span class=\"fl-inline\">\\sqrt{0.64}=0.80</span>. The product <span class=\"fl-inline\">\\langle u|v\\rangle\\langle v|u\\rangle</span> cancels the phase. Multiplying one input state by an overall phase leaves this coincidence probability unchanged.</p>"
    }
   ]
  },
