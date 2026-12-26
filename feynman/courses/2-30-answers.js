@@ -82,42 +82,82 @@ Feynman.add('2-30', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>A corner belongs to eight adjoining cells. The eight corners together contribute one lattice point. The body center belongs entirely to this cell. Therefore a conventional body-centered cubic cell contains <span class=\"fl-inline\">8/8+1=2</span> points.</p>"
+  "why": "<p>A corner belongs to eight adjoining cells. The eight corners together contribute one lattice point. The body center belongs entirely to this cell. Therefore a conventional body-centered cubic cell contains <span class=\"fl-inline\">8/8+1=2</span> points.</p>",
+  "other": {
+   "A": "<p>The corners contribute one point in total. The interior body center adds one more.</p>",
+   "C": "<p>Four points belong to the conventional face-centered cell. The body-centered cell has no extra face sites.</p>",
+   "D": "<p>Neighboring cubes share each corner eight ways. Counting it in full in every cube would overcount the lattice.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The second triangular layer occupies one set of hollows above A. The third chooses sites above the remaining hollows rather than directly above A. Repeating these three offsets produces the cubic close-packed sequence along a body diagonal.</p>"
+  "why": "<p>The second triangular layer occupies one set of hollows above A. The third chooses sites above the remaining hollows rather than directly above A. Repeating these three offsets produces the cubic close-packed sequence along a body diagonal.</p>",
+  "other": {
+   "B": "<p>Repeating after two layers gives hexagonal close packing. The third layer lies directly over the first.</p>",
+   "C": "<p>Stacking directly above each previous layer leaves the triangular hollows empty. The separation must be greater to avoid overlap.</p>",
+   "D": "<p>An irregular stack can preserve close local packing. The FCC lattice requires a definite three-layer period.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Each layer has the same area per sphere. The height between successive close-packed layers also stays fixed because every sphere sits in a triangular hollow. Changing which hollows are occupied beyond the second layer leaves the volume per sphere unchanged.</p>"
+  "why": "<p>Each layer has the same area per sphere. The height between successive close-packed layers also stays fixed because every sphere sits in a triangular hollow. Changing which hollows are occupied beyond the second layer leaves the volume per sphere unchanged.</p>",
+  "other": {
+   "A": "<p>A larger number of spheres in one chosen cell also changes the volume of that cell. The volume fraction depends on their ratio.</p>",
+   "B": "<p>Hexagonal layers contain touching spheres at finite number density. The space occupied by those spheres is positive.</p>",
+   "D": "<p>Both fractions are defined as the total occupied sphere volume divided by a representative cell volume. They are comparable even for different cell shapes.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Four spheres of radius <span class=\"fl-inline\">r</span> belong to one conventional cell. Nearest neighbors touch along a face diagonal, so <span class=\"fl-inline\">\\sqrt2\\,a=4r</span>. Dividing the sphere volume by <span class=\"fl-inline\">a^3</span> yields</p><span class=\"fl-display\">\\eta=\\frac{4(4\\pi r^3/3)}{(2\\sqrt2\\,r)^3}=\\frac{\\pi}{3\\sqrt2}.</span>"
+  "why": "<p>Four spheres of radius <span class=\"fl-inline\">r</span> belong to one conventional cell. Nearest neighbors touch along a face diagonal, so <span class=\"fl-inline\">\\sqrt2\\,a=4r</span>. Dividing the sphere volume by <span class=\"fl-inline\">a^3</span> yields</p><span class=\"fl-display\">\\eta=\\frac{4(4\\pi r^3/3)}{(2\\sqrt2\\,r)^3}=\\frac{\\pi}{3\\sqrt2}.</span>",
+  "other": {
+   "A": "<p>A fraction exceeding one would require overlapping spheres. The FCC face-contact geometry leaves some open volume.</p>",
+   "B": "<p>One eighth counts the share of <b>one</b> corner sphere in a cell. The six faces also contribute shared spheres.</p>",
+   "D": "<p>The sphere volume contains a factor of <span class=\"fl-inline\">\\pi</span> in the numerator. The cubic edge fixed by contact has no factor of <span class=\"fl-inline\">\\pi</span>.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 9,
-  "why": "<p>In a primitive lattice basis the matrix for a rotation symmetry has integer entries, since the images of both primitive vectors are lattice vectors. Its trace <span class=\"fl-inline\">2\\cos\\theta</span> must be an integer between <span class=\"fl-inline\">-2</span> and <span class=\"fl-inline\">2</span>. These five possibilities permit orders <span class=\"fl-inline\">1,2,3,4,6</span>.</p>"
+  "why": "<p>In a primitive lattice basis the matrix for a rotation symmetry has integer entries, since the images of both primitive vectors are lattice vectors. Its trace <span class=\"fl-inline\">2\\cos\\theta</span> must be an integer between <span class=\"fl-inline\">-2</span> and <span class=\"fl-inline\">2</span>. These five possibilities permit orders <span class=\"fl-inline\">1,2,3,4,6</span>.</p>",
+  "other": {
+   "A": "<p>A regular pentagon or heptagon can have this local symmetry, but neither rotation has the integer trace required by a periodic lattice basis.</p>",
+   "B": "<p>Rotating the plane is always possible. Preserving all lattice points is more restrictive, since the rotated primitive vectors need integer coordinates in the original basis.</p>",
+   "C": "<p>A square lattice admits a quarter turn and a triangular lattice admits a sixth turn. Both supply counterexamples.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Reflection flips one coordinate. Translation along the mirror then slides the reflected motif to its partner. For a mirror along <span class=\"fl-inline\">x</span>, a glide by <span class=\"fl-inline\">d</span> takes <span class=\"fl-inline\">(x,y)</span> to <span class=\"fl-inline\">(x+d,-y)</span>.</p>"
+  "why": "<p>Reflection flips one coordinate. Translation along the mirror then slides the reflected motif to its partner. For a mirror along <span class=\"fl-inline\">x</span>, a glide by <span class=\"fl-inline\">d</span> takes <span class=\"fl-inline\">(x,y)</span> to <span class=\"fl-inline\">(x+d,-y)</span>.</p>",
+  "other": {
+   "A": "<p>A rotation preserves the handedness of a motif. A glide reverses it.</p>",
+   "C": "<p>A translation alone preserves orientation. The glide combines a reflection with a shift along its mirror line.</p>",
+   "D": "<p>A glide acts on spatial coordinates in a single static pattern. It leaves the time coordinate alone.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 10,
-  "why": "<p>In the plane, subtract the chosen center first. The map <span class=\"fl-inline\">(x,y)\\mapsto(-x,-y)</span> is exactly the matrix of a rotation by <span class=\"fl-inline\">\\pi</span>. Both basis directions reverse and the planar orientation is preserved.</p>"
+  "why": "<p>In the plane, subtract the chosen center first. The map <span class=\"fl-inline\">(x,y)\\mapsto(-x,-y)</span> is exactly the matrix of a rotation by <span class=\"fl-inline\">\\pi</span>. Both basis directions reverse and the planar orientation is preserved.</p>",
+  "other": {
+   "B": "<p>A quarter turn sends the first basis vector to a perpendicular one. Inversion sends it to its negative.</p>",
+   "C": "<p>A reflection in a line through the center leaves the direction along that line fixed. Point inversion reverses it.</p>",
+   "D": "<p>Every point away from the center moves to a different point on the opposite side at the same distance.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 10,
-  "why": "<p>A wallpaper group records the translations, rotations, reflections and glides of a complete repeating pattern. The permitted combinations and relative positions of these operations give 17 types. The five plane Bravais types classify translation grids alone.</p>"
+  "why": "<p>A wallpaper group records the translations, rotations, reflections and glides of a complete repeating pattern. The permitted combinations and relative positions of these operations give 17 types. The five plane Bravais types classify translation grids alone.</p>",
+  "other": {
+   "B": "<p>Seven is the number of crystal systems in three dimensions. A wallpaper group classifies the full symmetry of a pattern in the plane.</p>",
+   "C": "<p>Fourteen counts three-dimensional Bravais lattice types. The possible mirrors and glides of a decorated planar pattern require another classification.</p>",
+   "D": "<p>This is the number of three-dimensional space groups. A wallpaper pattern repeats in two independent directions.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "C",

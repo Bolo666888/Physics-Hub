@@ -137,10 +137,10 @@ Feynman.add('2-30', 'practice', {
    "page": 6,
    "prompt": "<p>What is the ideal FCC packing fraction?</p>",
    "choices": [
-    "<i>π</i>.",
-    "<i>1/8</i>.",
-    "<i>π/(3√(2))</i>.",
-    "<i>√(2)/π<sup>2</sup></i>."
+    "<span class=\"fl-inline\">\\pi</span>",
+    "<span class=\"fl-inline\">1/8</span>",
+    "<span class=\"fl-inline\">\\pi/(3\\sqrt2)</span>",
+    "<span class=\"fl-inline\">\\sqrt2/\\pi^2</span>"
    ],
    "section": "4"
   },
