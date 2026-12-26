@@ -444,9 +444,9 @@ Feynman.add('2-09', 'answers', {
   "page": 29,
   "why": "<p>In a typical negative cloud-to-ground flash, the intense field near the leader tip ionizes fresh air in short advances. This faint branching track brings a conducting channel close enough to the ground for attachment.</p>",
   "other": {
-   "A": "<p>Each advance extends the conducting path by a finite distance and transports charge.</p>",
-   "C": "<p>The bright return stroke requires a connected channel, which the leader helps form first.</p>",
-   "D": "<p>A time-resolved observation or equivalent timing information is needed to establish the sequence.</p>"
+   "A": "<p>The bright return-stroke front begins near the lower end of the connected channel after attachment.</p>",
+   "C": "<p>The active tip advances by electrical breakdown in successive regions of air. It can progress without one parcel traversing the channel.</p>",
+   "D": "<p>The first stepped leader prepares a path before the first return stroke. Cooling follows the high-current event.</p>"
   }
  },
  "MCQ-46": {
@@ -454,9 +454,9 @@ Feynman.add('2-09', 'answers', {
   "page": 29,
   "why": "<p>Use successive images to identify a faint advancing tip and then a bright pulse along the connected path. The first process ionizes new air. The second can carry a much larger current once the path reaches ground.</p>",
   "other": {
-   "A": "<p>The bright return stroke requires a connected channel, which the leader helps form first.</p>",
-   "B": "<p>An exposure longer than the interval between stages can merge the leader and return stroke.</p>",
-   "C": "<p>Spatial averaging erases the localized moving tip that distinguishes channel growth from a current pulse.</p>"
+   "A": "<p>The return stroke requires the channel prepared during the initial leader stage. This ordering reverses those roles.</p>",
+   "B": "<p>Light marks changes in the state of the channel. A moving luminous region need not follow the same individual carriers.</p>",
+   "C": "<p>Channel conductivity changes during breakdown. A completed path can carry a much larger current than the developing leader.</p>"
   }
  },
  "MCQ-47": {
@@ -464,19 +464,19 @@ Feynman.add('2-09', 'answers', {
   "page": 30,
   "why": "<p>Once a descending negative leader connects with an upward streamer, the lower channel discharges first. Successive regions higher up then brighten. This upward-moving disturbance accompanies the transfer of negative charge toward the ground.</p>",
   "other": {
-   "A": "<p>The time ordering at different heights determines the direction of propagation.</p>",
-   "B": "<p>The direction of the propagating front does not specify the direction of electron drift.</p>",
-   "C": "<p>The return stroke carries a large current even though the whole circuit conserves charge.</p>"
+   "A": "<p>The front marks successive regions responding to the connection near the ground. Its direction can differ from the motion of the charge.</p>",
+   "B": "<p>The return stroke follows the connected lightning channel. The initial brightening occurs near its lower end.</p>",
+   "C": "<p>The electrical disturbance propagates along the channel at finite speed. Successive heights respond at different times.</p>"
   }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Compare the onset of light at two known heights. If the lower point brightens first, the luminous front moves up. That timing gives a propagation speed. A charge carrier need travel only a small fraction of the channel length.</p>",
+  "why": "<p>Label height positive upward. The upper onset is later, so both <span class=\"fl-inline\">\\Delta z</span> and <span class=\"fl-inline\">\\Delta t</span> are positive. The mean propagation speed is</p><span class=\"fl-display\">v_{\\rm front}=\\frac{600\\,\\mathrm m}{6.0\\times10^{-6}\\,\\mathrm s}</span><span class=\"fl-display\">=1.0\\times10^8\\,\\mathrm{m/s}.</span><p>This tracks the onset of luminosity along the channel. Individual carriers can move through only a small part of that length.</p>",
   "other": {
-   "A": "<p>The direction of the propagating front does not specify the direction of electron drift.</p>",
-   "C": "<p>Timing errors can reverse the inferred propagation direction when the height separation is small.</p>",
-   "D": "<p>A mean brightness for the entire channel contains no information about which height lit up first.</p>"
+   "A": "<p>Timing the onset of light identifies the motion of the disturbance. It does not label the trajectory of an electron.</p>",
+   "C": "<p>The higher point brightens second. With the propagation delays to the camera removed, the onset advances upward.</p>",
+   "D": "<p>This uses <span class=\"fl-inline\">6</span> milliseconds for the delay. A microsecond is <span class=\"fl-inline\">10^{-6}</span> seconds.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('2-09', 'answers', {
   "page": 31,
   "why": "<p>A channel takes time to cool and lose its conductivity. A later supply of cloud charge may follow this easier route in a dart leader. A fresh attachment can then produce another return stroke along much of the old track.</p>",
   "other": {
-   "A": "<p>Residual conductivity can persist after the first pulse and support another discharge.</p>",
-   "B": "<p>A track records a path in space. Several pulses can travel along that path at different times.</p>",
-   "C": "<p>Distinguishing strokes requires sufficient time resolution and a way to identify the channel.</p>"
+   "A": "<p>The path is a cooling and recombining plasma. Its elevated conductivity lasts a limited time.</p>",
+   "B": "<p>Complete recovery would remove the conductivity advantage of that path over nearby air.</p>",
+   "C": "<p>Repeated strokes can involve another downward leader before the next upward bright pulse. A simple reflection omits this stage.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('2-09', 'answers', {
   "page": 32,
   "why": "<p>Look for separate downward leader events followed by upward brightening in the same channel. A time-integrated image can show a single track even when the time record contains several distinct current peaks. Some flashes have just one stroke.</p>",
   "other": {
-   "A": "<p>A slow detector may blend separate current peaks and obscure the sequence.</p>",
-   "C": "<p>A worldwide mean flash rate says nothing about successive strokes within this one flash.</p>",
-   "D": "<p>A track records a path in space. Several pulses can travel along that path at different times.</p>"
+   "A": "<p>The exposure combines different times at the same location. Reuse of a channel can leave a single visible trace.</p>",
+   "C": "<p>A leader and its following return stroke play different roles. Counting both as return strokes doubles the observed number.</p>",
+   "D": "<p>The time record resolves the peaks and the associated front motions in sequence, even though the image integrates them.</p>"
   }
  },
  "FRQ-01": {

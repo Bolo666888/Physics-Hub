@@ -531,72 +531,72 @@ Feynman.add('2-09', 'practice', {
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>Which statement about stepped leader is best?</p>",
+   "prompt": "<p>In a typical negative cloud-to-ground flash, what does the first faint branching channel descending in short advances do?</p>",
    "choices": [
-    "The quantity is zero under every atmospheric condition.",
-    "A faint stepped leader prepares an ionized path downward.",
-    "The bright return stroke occurs first.",
-    "No measurement or boundary condition is needed."
+    "It carries the main return stroke from the top of the cloud down to Earth.",
+    "It ionizes new air ahead of the advancing stepped leader.",
+    "It marks a single neutral air parcel falling the whole distance.",
+    "It traces the final cooling of a previously completed first stroke."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 16,
-   "prompt": "<p>Which reasoning test best follows from this claim: A faint stepped leader prepares an ionized path downward.</p>",
+   "prompt": "<p>High-speed images show a faint tip advancing downward in steps, followed after attachment by a bright pulse along the connected channel. Which interpretation fits this sequence?</p>",
    "choices": [
-    "The bright return stroke occurs first.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Replace every local value by the same global average.",
-    "Distinguish channel formation from the main current pulse."
+    "The faint tip is the return stroke and the bright pulse is the first stepped leader.",
+    "Both signals must trace one group of electrons completing a round trip.",
+    "The current is necessarily the same during both stages because their paths overlap.",
+    "The first stage prepares the path and the second carries the large return-current pulse."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 16,
-   "prompt": "<p>Which statement about return stroke is best?</p>",
+   "prompt": "<p>In a typical negative cloud-to-ground flash, negative charge is delivered toward Earth after attachment. In which direction does the bright return-stroke front travel?</p>",
    "choices": [
-    "No measurement or boundary condition is needed.",
-    "Negative charge is launched upward from Earth.",
-    "The quantity is zero under every atmospheric condition.",
-    "After attachment the bright return-stroke front propagates upward."
+    "Downward with the net motion of negative charge.",
+    "Horizontally from the cloud center to its edge.",
+    "All heights brighten simultaneously as soon as attachment occurs.",
+    "Upward from near the ground along the existing channel."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 16,
-   "prompt": "<p>Which reasoning test best follows from this claim: After attachment the bright return-stroke front propagates upward.</p>",
+   "prompt": "<p>On a straight vertical lightning channel, a point <span class=\"fl-inline\">600\\,\\mathrm m</span> above a reference point brightens <span class=\"fl-inline\">6.0\\,\\mu\\mathrm s</span> later. The observations are corrected for light travel to the camera. What does the timing establish?</p>",
    "choices": [
-    "Negative charge is launched upward from Earth.",
-    "Track channel luminosity rather than individual electron travel.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Replace every local value by the same global average."
+    "Electrons drift upward at <span class=\"fl-inline\">1.0\\times10^8\\,\\mathrm{m/s}</span>.",
+    "The bright front travels upward at about <span class=\"fl-inline\">1.0\\times10^8\\,\\mathrm{m/s}</span>.",
+    "The front travels downward at about <span class=\"fl-inline\">1.0\\times10^8\\,\\mathrm{m/s}</span>.",
+    "The bright front travels upward at about <span class=\"fl-inline\">1.0\\times10^5\\,\\mathrm{m/s}</span>."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>Which statement about repeated strokes is best?</p>",
+   "prompt": "<p>Why can a later leader in the same flash advance rapidly along much of an earlier channel?</p>",
    "choices": [
-    "The quantity is zero under every atmospheric condition.",
-    "One visible channel always means one pulse.",
-    "No measurement or boundary condition is needed.",
-    "Residual ionization allows dart leaders and repeated return strokes along an old path."
+    "The first stroke leaves a permanent metallic wire in the air.",
+    "The original channel has completely returned to neutral cold air.",
+    "The return stroke reflects from the cloud and immediately becomes a second return stroke.",
+    "Residual ionization can guide a dart leader when more charge becomes available."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 17,
-   "prompt": "<p>Which reasoning test best follows from this claim: Residual ionization allows dart leaders and repeated return strokes along an old path.</p>",
+   "prompt": "<p>A long exposure shows one channel, but a synchronized record shows three downward leader events, each followed by upward brightening and a separate current peak. How should this record be interpreted?</p>",
    "choices": [
-    "Ignore sign, scale, and instrument disturbance.",
-    "Treat a flash as several leader-return pairs.",
-    "Replace every local value by the same global average.",
-    "One visible channel always means one pulse."
+    "One continuous stroke, because the photograph has only one track.",
+    "The flash contains three leader and return-stroke sequences along a reused path.",
+    "Six separate return strokes, one for each moving front.",
+    "Three independent channels operating at precisely the same instant."
    ],
    "section": "6"
   },
