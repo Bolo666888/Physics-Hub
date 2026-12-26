@@ -99,7 +99,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-09",
    "page": 6,
-   "prompt": "<p>How much near-Earth gravitational potential energy does a <i>12.0 kg</i> crate gain when raised vertically by <i>2.50 m</i>?</p>",
+   "prompt": "<p>Near Earth, take <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span>. How much gravitational potential energy does a <span class=\"fl-inline\">12.0\\,\\mathrm{kg}</span> crate gain when raised vertically by <span class=\"fl-inline\">2.50\\,\\mathrm m</span>?</p>",
    "choices": [
     "<i>294 J</i>",
     "<i>47.0 J</i>",
@@ -111,7 +111,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>Why can <i>U<sub>g</sub>=mgh</i> become inaccurate for a spacecraft traveling a distance comparable with Earth's radius?</p>",
+   "prompt": "<p>Why can the near-surface formula <span class=\"fl-inline\">\\Delta U_g=mg_0h</span> become inaccurate when a spacecraft rises by a height comparable to Earth's radius?</p>",
    "choices": [
     "Mass ceases to be measurable outside a laboratory.",
     "Energy becomes a vector far from Earth.",
@@ -126,7 +126,7 @@ Feynman.add('1-04', 'practice', {
    "prompt": "<p>What central conclusion follows from comparing ideal reversible lifting machines?</p>",
    "choices": [
     "The fastest machine must always lift the greatest load.",
-    "For fixed input and specified loads, all ideal reversible machines must give the same energy-equivalent result.",
+    "For a given amount of input work, each ideal reversible machine must deliver the same lifting work.",
     "A machine may create energy once if its cycle later stops.",
     "Reversibility guarantees that input force equals output force."
    ],
@@ -183,7 +183,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>A winch takes <i>600 J</i> of work to raise a load whose gravitational potential energy increases by <i>450 J</i>. Which statement is best?</p>",
+   "prompt": "<p>A winch receives <span class=\"fl-inline\">600\\,\\mathrm J</span> of work while lifting a load that gains <span class=\"fl-inline\">450\\,\\mathrm J</span> in gravitational potential energy. The load starts and ends at rest. If lifting is the only useful output, which statement is correct?</p>",
    "choices": [
     "The winch is <i>133%</i> efficient.",
     "Exactly <i>450 J</i> has been destroyed.",

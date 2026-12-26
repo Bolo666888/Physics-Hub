@@ -82,7 +82,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The gain is <i>Δ U<sub>g</sub>=mgΔ h=(12.0)(9.80)(2.50)=294 J</i>, to three significant figures.</p><p><b>Diagnostic note.</b> The unit check is decisive: weight is about <i>118 N</i>, and <i>118 N</i> acting through <i>2.50 m</i> gives about <i>295 N m</i>, or joules.</p>",
+  "why": "<p>The gravitational energy gain equals the work needed to lift the crate slowly without losses. First find its weight and keep the unrounded value for the multiplication.</p><span class=\"fl-display\">mg=(12.0)(9.80)\\,\\mathrm N=117.6\\,\\mathrm N</span><span class=\"fl-display\">\\Delta U_g=(117.6\\,\\mathrm N)(2.50\\,\\mathrm m)</span><span class=\"fl-display\">=294\\,\\mathrm J.</span><p>The upward displacement makes the energy change positive. The product of newtons and meters gives joules.</p>",
   "other": {
    "B": "<p><i>47.0 J</i> results from dividing a weight-like quantity by the height rather than multiplying force by displacement.</p>",
    "C": "<p><i>118 J</i> is approximately the crate's weight in newtons, not the work needed through <i>2.50 m</i>.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-10": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The near-Earth expression treats <i>g</i> as uniform. Over distances comparable with Earth's radius, its magnitude varies significantly, so a variable-field potential is required.</p><p><b>Diagnostic note.</b> <i>mgh</i> is a local approximation. It is excellent when the height change is small relative to Earth's radius; the relevant limitation is variation in <i>g</i>, not a breakdown of energy conservation.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">R</span> be Earth's radius and <span class=\"fl-inline\">g_0=GM/R^2</span> the surface value. Integrating the inverse-square force from <span class=\"fl-inline\">R</span> to <span class=\"fl-inline\">R+h</span> gives</p><span class=\"fl-display\">\\Delta U_g=GMm\\left(\\frac1R-\\frac1{R+h}\\right)</span><span class=\"fl-display\">=\\frac{mg_0h}{1+h/R}.</span><p>For <span class=\"fl-inline\">h\\ll R</span> the denominator is close to one. At <span class=\"fl-inline\">h=R</span> the uniform-field formula predicts twice the actual gain because gravity weakens during the ascent.</p>",
   "other": {
    "A": "<p>A spacecraft's mass remains a meaningful property. The approximation fails because of the gravitational field model, not because mass becomes immeasurable.</p>",
    "B": "<p>Energy remains a scalar. The gravitational force has direction, but that does not make potential energy a vector.</p>",
@@ -102,7 +102,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 6,
-  "why": "<p>If two reversible devices with identical inputs produced different lifting outcomes, the better could drive the poorer backward and leave a net gain after a cycle.</p><p><b>Diagnostic note.</b> This is a no-perpetual-motion argument for the universality of energy accounting. It predicts equal ideal work, while geometry determines the corresponding force and displacement ratios.</p>",
+  "why": "<p>For an ideal machine that returns to its initial internal state, compare input and output work for a slow lift with no losses. With constant forces along the motions,</p><span class=\"fl-display\">F_{\\rm in}d_{\\rm in}=F_{\\rm out}d_{\\rm out}.</span><p>If two reversible designs gave different output work from the same input, reversing the one with smaller output would let the pair finish a cycle with energy left over. The geometry can change the force ratio, provided it changes the distance ratio inversely.</p>",
   "other": {
    "A": "<p>Speed concerns power and operating rate. An ideal machine's energy-equivalent outcome does not depend on completing the process fastest.</p>",
    "C": "<p>Stopping after one apparent gain does not rescue a violation; the reversible comparison exposes whether a complete cycle can create stored energy.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 7,
-  "why": "<p>X's greater output can run Y in reverse, restoring the input while leaving some load raised. That cyclic net gain contradicts energy conservation, so at least one ideal-reversible claim fails.</p><p><b>Diagnostic note.</b> The argument compares complete cycles, not isolated strokes. Real machines evade the paradox by dissipation: reversing them does not restore all input energy, and their useful output is below the reversible maximum.</p>",
+  "why": "<p>Call the load's weight <span class=\"fl-inline\">W</span> and the two lift heights <span class=\"fl-inline\">h_X&gt;h_Y</span>. Run X forward, then let the raised load descend through <span class=\"fl-inline\">h_Y</span> to drive Y backward. By reversibility this restores the falling input weight. The load would still have gained</p><span class=\"fl-display\">\\Delta U=W(h_X-h_Y)&gt;0.</span><p>If both machines also returned to their starting states, this would create energy on each cycle. Real dissipation prevents a machine from fully recovering its input on reversal.</p>",
   "other": {
    "A": "<p>Lifting is exactly the sort of reversible energy exchange under discussion; reversibility does not ban height changes.</p>",
    "B": "<p>Pulleys, screws, ramps, and levers can have mechanical advantage other than one by trading input distance against force.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-13": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Ideal work balance gives <i>F(5.00 m)=(500 N)(3.00 m)</i>, so <i>F=300 N</i>.</p><p><b>Diagnostic note.</b> The force is the load times rise divided by ramp length. A longer ramp lowers the ideal parallel force but increases travel so the input work remains <i>1500 J</i>.</p>",
+  "why": "<p>With no friction and constant speed, all the work applied along the ramp increases gravitational energy. The parallel force acts through five meters, while the weight acts through a vertical height of three meters.</p><span class=\"fl-display\">F(5.00\\,\\mathrm m)=(500\\,\\mathrm N)(3.00\\,\\mathrm m)</span><span class=\"fl-display\">F=\\frac{1500\\,\\mathrm J}{5.00\\,\\mathrm m}=300\\,\\mathrm N.</span><p>A longer ramp for the same rise reduces the required force but leaves the work at <span class=\"fl-inline\">1500\\,\\mathrm J</span>.</p>",
   "other": {
    "A": "<p><i>100 N</i> would do only <i>500 J</i> over the ramp, short of the <i>1500 J</i> gravitational gain.</p>",
    "B": "<p><i>167 N</i> can result from dividing the load's numerical value by the numerical rise. That operation ignores the ramp length and is dimensionally invalid: force divided by distance is not force.</p>",
@@ -132,7 +132,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-14": {
   "answer": "A",
   "page": 7,
-  "why": "<p>One turn gives <i>F(2π r)=W p</i>, hence <i>F=(8000)(0.00400)/(2π×0.250)=20.4 N</i>.</p><p><b>Diagnostic note.</b> The handle travels about <i>1.57 m</i> while the load rises only <i>0.00400 m</i>. Real screw friction greatly increases the required force, so <i>20.4 N</i> is an ideal lower bound.</p>",
+  "why": "<p>Compare the two distances traveled in one complete turn. The hand follows a circle of circumference <span class=\"fl-inline\">2\\pi r</span> while the load rises by the pitch <span class=\"fl-inline\">p=0.00400\\,\\mathrm m</span>. Setting the ideal input and output work equal gives</p><span class=\"fl-display\">F(2\\pi r)=Wp</span><span class=\"fl-display\">F=\\frac{(8000\\,\\mathrm N)(0.00400\\,\\mathrm m)}{2\\pi(0.250\\,\\mathrm m)}</span><span class=\"fl-display\">\\simeq20.4\\,\\mathrm N.</span><p>The hand moves about <span class=\"fl-inline\">1.57\\,\\mathrm m</span> to raise the load by four millimeters. Friction would require a larger applied force.</p>",
   "other": {
    "B": "<p><i>50.9 N</i> follows from an incorrect circumference or pitch conversion and does not satisfy equal input and output work.</p>",
    "C": "<p><i>128 N</i> replaces the full handle circumference <i>2π r</i> with only <i>r</i>, omitting the complete circular travel distance.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 7,
-  "why": "<p><i>η=E<sub>useful</sub>/E<sub>in</sub>=600/750=0.800=80%</i>.</p><p><b>Diagnostic note.</b> Efficiency is dimensionless and, for this ordinary real device, lies between zero and one. The remaining <i>150 J</i> must appear in other channels such as internal energy, sound, or vibration.</p>",
+  "why": "<p>Efficiency measures the fraction of the input delivered in the intended form. Use input energy in the denominator.</p><span class=\"fl-display\">\\eta=\\frac{E_{\\rm useful}}{E_{\\rm in}}</span><span class=\"fl-display\">=\\frac{600\\,\\mathrm J}{750\\,\\mathrm J}=0.800=80\\%.</span><p>The joules cancel. The other <span class=\"fl-inline\">150\\,\\mathrm J</span> accounts for <span class=\"fl-inline\">20\\%</span> of the input and can appear as warming, vibration or sound.</p>",
   "other": {
    "A": "<p>Twenty percent is the fraction not delivered as useful output, not the useful-output efficiency requested.</p>",
    "C": "<p><i>125%</i> comes from inverting the ratio. A passive real machine cannot deliver more useful energy than its total input.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The non-useful amount is <i>600-450=150 J</i>, and <i>η=450/600=0.75=75%</i>.</p><p><b>Diagnostic note.</b> \"Lost\" in an engineering efficiency statement means unavailable for the intended output, not destroyed. It usually becomes internal energy and sound in the machine and surroundings.</p>",
+  "why": "<p>The useful output is the increase of gravitational potential energy. Subtract to find how much input is left for the other channels, then divide to find the useful fraction.</p><span class=\"fl-display\">E_{\\rm other}=600\\,\\mathrm J-450\\,\\mathrm J=150\\,\\mathrm J</span><span class=\"fl-display\">\\eta=\\frac{450}{600}=0.75=75\\%.</span><p>The remaining quarter can warm the winch or its surroundings. Adding the two energy amounts recovers the full input.</p>",
   "other": {
    "A": "<p>Dividing input by useful output gives <i>600/450=1.33</i>, but efficiency uses useful output divided by input and cannot exceed one here.</p>",
    "B": "<p>The <i>450 J</i> is the useful gravitational gain, not destroyed energy. Conservation requires accounting for all <i>600 J</i>.</p>",
