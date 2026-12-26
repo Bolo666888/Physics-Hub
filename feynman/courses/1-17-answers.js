@@ -2,51 +2,51 @@ Feynman.add('1-17', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>A click localized to one position and one clock reading specifies an idealized event.</p><p><b>Diagnostic note.</b> Ask whether the description can receive one coordinate quadruple. If it requires a history or spatial extent, it is not a single event.</p>",
+  "why": "<p>Choose an inertial laboratory with synchronized clocks. The click can be assigned a single set of coordinates <span class=\"fl-inline\">(ct,x,y,z)</span>. A detector that clicks twice in the same place supplies two events because its time coordinate has changed.</p>",
   "other": {
-   "A": "<p>A spacecraft lasting ten years is an extended object with a world-tube, not one spacetime point.</p>",
-   "C": "<p>An orbit is a worldline containing many events.</p>",
-   "D": "<p>A coordinate grid labels events but is not itself one localized occurrence.</p>"
+   "A": "<p>A spacecraft persists from one clock reading to the next. Even its center traces a whole worldline during those ten years.</p>",
+   "C": "<p>An orbit is a spatial curve. To identify an event on it we need a particular position at a particular time.</p>",
+   "D": "<p>A coordinate grid labels many possible events. An individual event occupies one location on that grid.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Since <i>Δ x=uΔ t</i>, <i>u=c Δ x/Δ(ct)</i>.</p><p><b>Diagnostic note.</b> A steeper <i>ct</i>-versus-<i>x</i> worldline means a smaller coordinate speed; vertical represents rest.</p>",
+  "why": "<p>Velocity uses spatial change divided by elapsed time, which reverses the plotted slope.</p><span class=\"fl-display\">u=\\frac{\\Delta x}{\\Delta t}=c\\frac{\\Delta x}{\\Delta(ct)}=\\frac c s</span><p>A line of slope <span class=\"fl-inline\">-2</span> represents <span class=\"fl-inline\">u=-c/2</span>. In the limit of a vertical line the particle stays at rest in this frame.</p>",
   "other": {
-   "A": "<p>This multiplies by the plotted slope rather than taking its reciprocal.</p>",
-   "B": "<p>It is dimensionally a speed only if <i>ct</i> is misread as time.</p>",
-   "C": "<p>This ratio is dimensionless and equals <i>u/c</i>, not <i>u</i>.</p>"
+   "A": "<p>The diagram has time on the vertical axis. Multiplying its slope by <span class=\"fl-inline\">c</span> predicts a larger speed for a more nearly vertical line.</p>",
+   "B": "<p>Both plotted coordinates have units of length, so the slope is dimensionless. It cannot by itself be a velocity.</p>",
+   "C": "<p>The reciprocal gives the dimensionless ratio <span class=\"fl-inline\">u/c</span>. Multiplication by <span class=\"fl-inline\">c</span> restores speed units.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Light satisfies <i>Δ x=± cΔ t=±Δ(ct)</i>, giving slopes <i>±1</i> with equal axis scales.</p><p><b>Diagnostic note.</b> The <i>45°</i> appearance depends on plotting <i>ct</i> and <i>x</i> at equal scale; it is not an angle measured by a camera.</p>",
+  "why": "<p>A light signal moving along <span class=\"fl-inline\">x</span> travels a distance <span class=\"fl-inline\">c\\Delta t</span> in time <span class=\"fl-inline\">\\Delta t</span>. Its horizontal and vertical changes have equal magnitudes.</p><span class=\"fl-display\">\\frac{\\Delta(ct)}{\\Delta x}=\\pm1.</span><p>With equal scales this draws the two diagonals. Stretching the time scale of the drawing changes the angle on paper without changing the measured light speed.</p>",
   "other": {
-   "B": "<p>Massive worldlines are steeper than the light lines.</p>",
-   "C": "<p>No inertial frame places a photon at rest.</p>",
-   "D": "<p>A boost preserves light lines rather than rotating every path to them.</p>"
+   "B": "<p>A massive object at rest traces a vertical line, while one moving along <span class=\"fl-inline\">x</span> at <span class=\"fl-inline\">c/2</span> has slope two.</p>",
+   "C": "<p>A light ray has no inertial rest frame. In any inertial frame the ratio of its spatial travel to <span class=\"fl-inline\">c\\Delta t</span> is one in magnitude.</p>",
+   "D": "<p>A boost preserves the light directions. Its effect on a massive particle's slope depends on the relative velocity.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The tangent to the worldline encodes instantaneous velocity, so changing tangent means acceleration.</p><p><b>Diagnostic note.</b> Curvature in the drawing must be interpreted after confirming axis conventions; it represents changing velocity, not spatial bending alone.</p>",
+  "why": "<p>At each point take the local tangent. Its horizontal change per unit vertical change gives <span class=\"fl-inline\">dx/d(ct)=u_x/c</span>. When the tangent changes, so does <span class=\"fl-inline\">u_x</span>. In this diagram a particle moving along a straight spatial track can have a curved worldline as it speeds up or slows down.</p>",
   "other": {
-   "A": "<p>A free particle's invariant mass does not change merely because its worldline bends.</p>",
-   "C": "<p>A physical massive curve remains inside the local light cone.</p>",
-   "D": "<p>Smooth curvature is ordinary accelerated motion, not a coordinate failure.</p>"
+   "A": "<p>The relation between slope and velocity does not involve rest mass. A particle of constant rest mass can accelerate.</p>",
+   "C": "<p>A changing slope can remain everywhere inside the light cone. Acceleration need never take the speed to <span class=\"fl-inline\">c</span>.</p>",
+   "D": "<p>The coordinates here are ordinary inertial coordinates. Smooth motion can produce a curved line even on a completely regular grid.</p>"
   }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Rapidity parametrizes a hyperbolic rotation whose invariant follows from <i>cosh<sup>2</sup>η-sinh<sup>2</sup>η=1</i>.</p><p><b>Diagnostic note.</b> Treating boosts as literal paper rotations leads to wrong projections and calibration marks.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\beta=\\tanh\\eta</span>. Then <span class=\"fl-inline\">\\gamma=\\cosh\\eta</span> and <span class=\"fl-inline\">\\gamma\\beta=\\sinh\\eta</span>. The boost acts as</p><span class=\"fl-display\">ct'=ct\\cosh\\eta-x\\sinh\\eta,</span><span class=\"fl-display\">x'=x\\cosh\\eta-ct\\sinh\\eta.</span><p>Squaring and subtracting cancels the mixed terms. The remaining coefficient <span class=\"fl-inline\">\\cosh^2\\eta-\\sinh^2\\eta=1</span> preserves the signed interval. An ordinary rotation uses a sum of squares instead.</p>",
   "other": {
-   "A": "<p>A boost preserves <i>(ct)<sup>2</sup>-x<sup>2</sup></i>, not a Euclidean sum.</p>",
-   "B": "<p>The sign structure cannot be removed by merely changing measurement units.</p>",
-   "D": "<p>Component mixing, invariant norms, and additive parameters make the analogy useful when its limits are stated.</p>"
+   "A": "<p>Equal plotting scales make the units agree. They do not change the relative minus sign of the spacetime metric.</p>",
+   "B": "<p>A circular rotation preserves Euclidean length. For a boost the diagonal factor <span class=\"fl-inline\">\\gamma</span> can exceed one, unlike a real cosine.</p>",
+   "D": "<p>Each light-cone coordinate is rescaled. Their scale factors are reciprocal, so only their product is unchanged in general.</p>"
   }
  },
  "MCQ-06": {

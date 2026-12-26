@@ -3,7 +3,7 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which description is an event?</p>",
+   "prompt": "<p>Which observation specifies a single idealized event in spacetime?</p>",
    "choices": [
     "A spacecraft that exists for ten years",
     "A detector click at one specified place and clock reading",
@@ -15,31 +15,31 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>On a diagram with <i>ct</i> vertical and <i>x</i> horizontal, a straight worldline has slope <i>Δ(ct)/Δ x</i>. What is the object's velocity?</p>",
+   "prompt": "<p>A straight worldline has nonzero slope <span class=\"fl-inline\">s=\\Delta(ct)/\\Delta x</span> in a diagram with <span class=\"fl-inline\">ct</span> vertical and <span class=\"fl-inline\">x</span> horizontal. For motion along <span class=\"fl-inline\">x</span>, what is its signed velocity <span class=\"fl-inline\">u</span>?</p>",
    "choices": [
-    "<i>u=c Δ(ct)/Δ x</i>",
-    "<i>u=Δ(ct)/Δ x</i>",
-    "<i>u=Δ x/Δ(ct)</i>",
-    "<i>u=c Δ x/Δ(ct)</i>"
+    "<span class=\"fl-inline\">u=cs</span>",
+    "<span class=\"fl-inline\">u=s</span>",
+    "<span class=\"fl-inline\">u=1/s</span>",
+    "<span class=\"fl-inline\">u=c/s</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>Why does a vacuum light ray appear at <i>45°</i> on a standard <i>ct</i>-versus-<i>x</i> diagram?</p>",
+   "prompt": "<p>Why is a vacuum light ray traveling along the <span class=\"fl-inline\">x</span> axis drawn at <span class=\"fl-inline\">45^\\circ</span> to the axes in a standard spacetime diagram?</p>",
    "choices": [
-    "Its equation is <i>x=± ct+constant</i> when both axes use the same scale.",
-    "All massive and massless objects have the same diagram slope.",
-    "The light ray is stationary in a rotating coordinate system.",
-    "A Lorentz boost turns every worldline through <i>45°</i>."
+    "It obeys <span class=\"fl-inline\">x=\\pm ct+\\text{constant}</span> and the plotted lengths <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">ct</span> use the same scale.",
+    "All inertial objects give the same slope.",
+    "A frame moving with the ray makes its slope one.",
+    "Each Lorentz boost rotates every line on the page through <span class=\"fl-inline\">45^\\circ</span>."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>What does curvature of a massive particle's worldline indicate locally?</p>",
+   "prompt": "<p>A massive particle moves along <span class=\"fl-inline\">x</span>. On a diagram with linear <span class=\"fl-inline\">ct</span> and <span class=\"fl-inline\">x</span> axes in an inertial frame, what does a smoothly changing worldline tangent indicate?</p>",
    "choices": [
     "A change in invariant mass",
     "A change in velocity, hence acceleration",
@@ -51,12 +51,12 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>Which statement correctly compares a Lorentz boost with an ordinary spatial rotation?</p>",
+   "prompt": "<p>Which comparison between a Lorentz boost along <span class=\"fl-inline\">x</span> and a rotation of spatial axes is correct?</p>",
    "choices": [
-    "Both preserve <i>x<sup>2</sup>+y<sup>2</sup></i> and use circular angles.",
-    "A boost is an ordinary rotation viewed with different units.",
-    "A boost is a hyperbolic rotation preserving a signed spacetime norm.",
-    "No useful structural analogy exists."
+    "Both preserve <span class=\"fl-inline\">(ct)^2+x^2</span> if the axes have equal scales.",
+    "Both can be represented by the same circular rotation matrix after changing time units.",
+    "A boost is a hyperbolic rotation preserving <span class=\"fl-inline\">(ct)^2-x^2</span>.",
+    "A boost preserves <span class=\"fl-inline\">ct-x</span> separately from <span class=\"fl-inline\">ct+x</span>."
    ],
    "section": "1"
   },
