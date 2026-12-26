@@ -234,9 +234,9 @@ Feynman.add('3-10', 'answers', {
   "page": 11,
   "why": "<p>A spin measurement along any chosen axis gives projections <span class=\"fl-inline\">\\pm\\hbar/2</span>. The spinor and its operators describe this intrinsic angular momentum. Treating it as ordinary rotation of a charged surface adds an unsupported material radius and surface speed.</p>",
   "other": {
-   "B": "<p>This is the quantum model.</p>",
-   "C": "<p>Discrete outcomes are experimentally grounded.</p>",
-   "D": "<p>Relative phase is the correct mechanism.</p>"
+   "B": "<p>The two spin eigenvalues along any chosen axis are <span class=\"fl-inline\">\\pm\\hbar/2</span>. This requires no material surface.</p>",
+   "C": "<p>The changing relative phase of two spin amplitudes gives this motion directly.</p>",
+   "D": "<p>Projection onto either analyzer spinor gives an amplitude, whose modulus squared is the corresponding probability.</p>"
   }
  },
  "MCQ-25": {
@@ -244,9 +244,9 @@ Feynman.add('3-10', 'answers', {
   "page": 12,
   "why": "<p>A common two-component equation determines how amplitudes evolve once its matrix is specified. A molecular transition uses an electric dipole matrix element, for example, while a spin analyzer projects onto a direction. Equal gaps alone cannot equate those measurements.</p>",
   "other": {
-   "A": "<p>The microscopic mechanisms differ.</p>",
-   "B": "<p>Every truncation has a domain.</p>",
-   "C": "<p>Operator matrix elements also matter.</p>"
+   "A": "<p>An electric field couples through the electric dipole. Equal spectra put no requirement on the two dipole matrix elements.</p>",
+   "B": "<p>A nearby third state can limit the molecular model even if the spin model has no such level.</p>",
+   "C": "<p>Energy values alone do not specify how a preparation projects onto the energy eigenstates.</p>"
   }
  },
  "MCQ-26": {
@@ -254,19 +254,19 @@ Feynman.add('3-10', 'answers', {
   "page": 12,
   "why": "<p>Replacing <span class=\"fl-inline\">|R\\rangle</span> by <span class=\"fl-inline\">-|R\\rangle</span> reverses the displayed coupling sign and the right component of each column. The characteristic equation <span class=\"fl-inline\">(E-\\alpha)^2=|J|^2</span> and both physical energies are unchanged.</p>",
   "other": {
-   "A": "<p>A basis rephasing cannot change eigenvalue ordering.</p>",
-   "B": "<p>The physical coupling remains.</p>",
-   "C": "<p>Rephasing leaves both diagonal expectations unchanged. Neither center acquires a new local energy.</p>"
+   "A": "<p>That energy contains the right bra and ket. Both signs change and cancel.</p>",
+   "B": "<p>The gap depends on the modulus of the tunneling element, which the basis change preserves.</p>",
+   "C": "<p>The coefficient of the right ket must change sign as well to keep the wavefunction unchanged.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The well depth relative to dissociation is <span class=\"fl-inline\">D_e=U(\\infty)-U(R_e)</span>. A negative value puts the local minimum above the continuum threshold. A barrier might delay escape, but separation is energetically allowed.</p>",
+  "why": "<p>Set the separated-fragment energy to zero. The signed depth is</p><span class=\"fl-display\">D_e=U(\\infty)-U(R_e)=-0.18\\,\\mathrm{eV}.</span><p>The fragments have lower energy. A local restoring force can coexist with this negative depth, so the minimum can describe a metastable configuration if a barrier slows escape.</p>",
   "other": {
-   "A": "<p>A minimum above threshold is not globally bound.</p>",
-   "C": "<p>Dissociation comparison is essential.</p>",
-   "D": "<p>Nuclear repulsion is part of the complete curve.</p>"
+   "A": "<p>Curvature governs small displacements. The dissociation limit fixes the sign of the well depth.</p>",
+   "C": "<p>A barrier between the minimum and the asymptotic region can impede escape despite the favorable final energy.</p>",
+   "D": "<p>The specified total potential already includes the nuclear repulsion. Adding it again would double-count it.</p>"
   }
  },
  "MCQ-28": {
@@ -274,19 +274,19 @@ Feynman.add('3-10', 'answers', {
   "page": 13,
   "why": "<p>Initially the decaying orbital tails barely meet. Bringing the nuclei closer increases the overlap and typically increases <span class=\"fl-inline\">|J(R)|</span>, opening the gap <span class=\"fl-inline\">2|J(R)|</span>. At shorter distances nuclear repulsion must also enter the binding calculation.</p>",
   "other": {
-   "A": "<p>Closer centers increase overlap from the separated limit.</p>",
-   "B": "<p>Coupling becomes nonzero continuously.</p>",
-   "D": "<p>Overlap controls the splitting.</p>"
+   "A": "<p>Equal diagonal entries set the center of the doublet. A growing coupling pushes the two combinations apart.</p>",
+   "B": "<p>Even a small nonzero tunneling element opens a gap. The orbital tails can already overlap at large separation.</p>",
+   "D": "<p>At each fixed separation the nuclear term shifts both levels equally. It influences binding without contributing to their gap.</p>"
   }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The range is the inverse of the exponential decay constant <span class=\"fl-inline\">mc/\\hbar</span>. Doubling <span class=\"fl-inline\">m</span> doubles that constant, so <span class=\"fl-inline\">\\lambda(2m)=\\lambda(m)/2</span> at fixed <span class=\"fl-inline\">\\hbar</span> and <span class=\"fl-inline\">c</span>.</p>",
+  "why": "<p>The inverse range is <span class=\"fl-inline\">mc/\\hbar</span>. Doubling the mass gives <span class=\"fl-inline\">\\lambda'=\\lambda/2</span>. At the original distance <span class=\"fl-inline\">R=\\lambda</span>, the exponential is now</p><span class=\"fl-display\">e^{-R/\\lambda'}=e^{-2}.</span><p>The geometric factor <span class=\"fl-inline\">1/R</span> stays unchanged in this comparison.</p>",
   "other": {
-   "A": "<p>Range is inverse to mass.</p>",
-   "C": "<p>Mediator mass sets the range.</p>",
-   "D": "<p>The dependence is linear inverse, not inverse square.</p>"
+   "A": "<p>That would follow from halving the mediator mass. The coefficient of <span class=\"fl-inline\">R</span> in the exponent grows with mass.</p>",
+   "C": "<p>The old separation is now two new decay lengths. Keeping <span class=\"fl-inline\">R</span> fixed does not hold <span class=\"fl-inline\">R/\\lambda</span> fixed.</p>",
+   "D": "<p>The exponential decay constant is proportional to mass, even though its square occurs in the differential equation.</p>"
   }
  },
  "MCQ-30": {
@@ -294,9 +294,9 @@ Feynman.add('3-10', 'answers', {
   "page": 14,
   "why": "<p>At fixed nonzero separation, <span class=\"fl-inline\">R/\\lambda=mcR/\\hbar\\to0</span> as <span class=\"fl-inline\">m\\to0</span>. The exponential tends to one. For fixed coupling the potential therefore approaches an inverse-distance form.</p>",
   "other": {
-   "B": "<p>Massless exchange removes exponential screening.</p>",
-   "C": "<p>The long-range amplitude need not vanish.</p>",
-   "D": "<p>The geometric form remains inverse-distance-like.</p>"
+   "B": "<p>The radial derivative of an inverse-distance potential gives an inverse-square force. The question concerns the potential itself.</p>",
+   "C": "<p>At fixed coupling the mass enters through the exponent. That exponent tends to zero and its exponential tends to one.</p>",
+   "D": "<p>The exponential loses its distance dependence, but the geometric factor <span class=\"fl-inline\">1/R</span> remains.</p>"
   }
  },
  "MCQ-31": {

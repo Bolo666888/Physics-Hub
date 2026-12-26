@@ -279,72 +279,72 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Which classical picture of electron spin is misleading?</p>",
+   "prompt": "<p>Which additional assumption goes beyond what the electron spin model and its measured projections establish?</p>",
    "choices": [
-    "A tiny extended charged ball literally spinning to generate the intrinsic moment.",
-    "A two-component spinor evolving under a Hermitian Hamiltonian.",
-    "Discrete Stern-Gerlach outcomes.",
-    "Relative phase causing transverse precession."
+    "That the intrinsic moment comes from a material sphere of charge rotating about its axis.",
+    "That measurements of a spin component yield two possible projections.",
+    "That a transverse spin expectation can precess in a uniform magnetic field.",
+    "That a normalized two-component spinor can predict the probabilities of spin outcomes."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>Across molecular bonding, nuclear exchange, benzene, dyes, and spin, which statement correctly separates systems sharing two-state mathematics?</p>",
+   "prompt": "<p>A molecular doublet and a spin in a field have the same pair of energy eigenvalues. What follows from this information?</p>",
    "choices": [
-    "Hydrogen bonding, nuclear exchange, benzene color, and spin all have the same microscopic force.",
-    "Any two-state Hamiltonian is exact at all energies.",
-    "A matching energy spectrum guarantees matching transition strengths.",
-    "They share matrix kinematics, but their basis states, couplings, observables, and validity limits are system specific."
+    "They must respond equally strongly to the same electric field.",
+    "The two-state approximation remains accurate over the same range of driving fields.",
+    "The same physical preparation must give equal populations in the two energy bases.",
+    "Their energy components have the same relative phase rate, while observable responses require additional information."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>The right localized basis ket in a two-center molecular ion is replaced by <span class=\"fl-inline\">-|R\\rangle</span>. Which physical prediction remains invariant?</p>",
+   "prompt": "<p>Replace the right localized ket of a molecular ion by <span class=\"fl-inline\">-\\lvert R\\rangle</span> while describing the same molecule. Which statement about its two-state Hamiltonian is correct?</p>",
    "choices": [
-    "The lower and upper energies exchange.",
-    "The splitting disappears.",
-    "Only one localized-center energy stays invariant.",
-    "The bonding and antibonding energy spectrum."
+    "The right diagonal energy changes sign.",
+    "The gap closes because the tunneling term reverses sign.",
+    "An equal-component column continues to represent the same physical orbital.",
+    "The coupling changes sign while the bonding and antibonding energies stay fixed."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A local minimum of the total molecular-ion energy lies above the separated-fragment energy. What can be inferred about this minimum?</p>",
+   "prompt": "<p>The total potential has a local minimum <span class=\"fl-inline\">0.18\\,\\mathrm{eV}</span> above the separated fragments. What follows about binding at this minimum?</p>",
    "choices": [
-    "It is automatically the stable ground-state bond.",
-    "It is at best a metastable feature, not a stable bound ground state against dissociation.",
-    "The dissociation limit becomes irrelevant.",
-    "Proton repulsion may be omitted once a local minimum appears."
+    "Its dissociation energy is <span class=\"fl-inline\">+0.18\\,\\mathrm{eV}</span> because the curvature is positive.",
+    "The energy permits separation, although an intervening barrier could delay escape.",
+    "It must dissociate immediately since the fragments are energetically accessible.",
+    "The well depth is unknown until the proton repulsion is added separately."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>The nuclei are moved closer from very large separation. What first qualitative trend occurs?</p>",
+   "prompt": "<p>At very large separation the equivalent centers of a molecular ion interact only weakly. As they move closer, what is the expected initial trend for the two lowest electronic combinations?</p>",
    "choices": [
-    "The splitting initially decreases further.",
-    "It stays exactly zero until the protons coincide.",
-    "Overlap and bonding-antibonding splitting increase.",
-    "It becomes independent of orbital overlap."
+    "The splitting decreases because the isolated-center energies are equal.",
+    "The two electronic energies remain equal until the orbitals overlap completely.",
+    "Orbital overlap grows and the bonding and antibonding energies move farther apart.",
+    "The gap grows entirely because of the increasing proton repulsion."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>The mediator mass doubles. What happens to range?</p>",
+   "prompt": "<p>A Yukawa potential has range <span class=\"fl-inline\">\\lambda</span>. If the mediator mass doubles, what happens to the new range and to the exponential factor at <span class=\"fl-inline\">R=\\lambda</span>?</p>",
    "choices": [
-    "It doubles.",
-    "It halves.",
-    "It remains fixed.",
-    "It decreases by a factor of four."
+    "The range doubles and the factor becomes <span class=\"fl-inline\">e^{-1/2}</span>.",
+    "The range halves and the factor becomes <span class=\"fl-inline\">e^{-2}</span>.",
+    "The range stays fixed and the factor remains <span class=\"fl-inline\">e^{-1}</span>.",
+    "The range falls to one quarter and the factor becomes <span class=\"fl-inline\">e^{-4}</span>."
    ],
    "section": "2"
   },
@@ -353,10 +353,10 @@ Feynman.add('3-10', 'practice', {
    "page": 10,
    "prompt": "<p>At fixed coupling and separation <span class=\"fl-inline\">R&gt;0</span>, take the mediator mass to zero in a Yukawa potential. What remains?</p>",
    "choices": [
-    "The exponential suppression disappears, leaving a long-range <i>1/R</i>-type behavior.",
-    "The exponential becomes stronger and the force shorter ranged.",
-    "The potential vanishes at every nonzero distance.",
-    "The form becomes <i>R<sup>2</sup></i>."
+    "The exponential suppression disappears, leaving a potential proportional to <span class=\"fl-inline\">1/R</span>.",
+    "An inverse-square potential <span class=\"fl-inline\">V\\propto1/R^2</span>.",
+    "The potential vanishes because the mediator has zero mass.",
+    "A constant potential independent of separation."
    ],
    "section": "2"
   },
