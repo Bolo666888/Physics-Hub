@@ -31,7 +31,7 @@ Feynman.add('2-21', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A detector sees one field component fall to 0.50 of its original amplitude and another to 0.25 when its distance from a localized oscillating charge doubles. Identify the two behaviors and propose an independent check.</p><p><b>Solution.</b> For amplitude proportional to <span class=\"fl-inline\">R^{-p}</span>, doubling <span class=\"fl-inline\">R</span> gives a ratio <span class=\"fl-inline\">2^{-p}</span>. The first ratio gives <span class=\"fl-inline\">p=1</span> and the second gives <span class=\"fl-inline\">p=2</span>. The former is a candidate for radiation. The latter is consistent with a velocity field.</p><p><b>Independent check.</b> Measure the transverse electric and magnetic fields at the same angle and compare the outgoing energy flux. In the radiation zone <span class=\"fl-inline\">B\\simeq E/c</span> and the mean flux is proportional to <span class=\"fl-inline\">E^2</span>. Doubling the radius then reduces flux per area to a quarter while the sphere’s area grows fourfold. The radiated power is consistent at both radii. A field falling as <span class=\"fl-inline\">1/R^2</span> alone cannot maintain this power at large distance.</p><p>Compare corresponding phases after allowing for the additional propagation time. A superposition of terms at one frequency need not show either simple ratio close to the source.</p>",
+    "body": "<p><b>Problem.</b> A detector sees one field component fall to 0.50 of its original amplitude and another to 0.25 when its distance from a localized oscillating charge doubles. Identify the two behaviors and propose an independent check.</p><p><b>Solution.</b> Compare at a fixed angle and corresponding emission phases, allowing the extra propagation time. For a single power law <span class=\"fl-inline\">E(R)\\propto R^{-p}</span>, solve for the exponent directly.</p><span class=\"fl-display\">\\frac{|E(2R)|}{|E(R)|}=2^{-p},\\qquad p=-\\frac{\\ln[|E(2R)|/|E(R)|]}{\\ln2}</span><p>The ratios <span class=\"fl-inline\">0.50</span> and <span class=\"fl-inline\">0.25</span> give <span class=\"fl-inline\">p=1</span> and <span class=\"fl-inline\">p=2</span>, respectively. The first is a radiation candidate and the second is consistent with a velocity field. Close to the source several terms can contribute to the same measured component.</p><p><b>Independent check.</b> Measure transverse <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> together. The radiation fields satisfy <span class=\"fl-inline\">\\mathbf B\\simeq\\hat{\\mathbf R}\\times\\mathbf E/c</span> in vacuum, so the mean outward energy flux is proportional to the mean squared electric field. For a fixed solid angle the area factor grows as <span class=\"fl-inline\">R^2</span>.</p><span class=\"fl-display\">\\frac{(2R)^2\\langle S_r(2R)\\rangle}{R^2\\langle S_r(R)\\rangle}\\simeq4(0.50)^2=1</span><p>The radiated power in that cone is unchanged. A term falling as <span class=\"fl-inline\">1/R^2</span> paired with a magnetic term falling equally fast could not maintain finite outward power at infinity.</p>",
     "heading": "Worked Example 2 - Three contributions and two radial scalings in a moving-charge field",
     "kind": "example"
    },
@@ -56,6 +56,12 @@ Feynman.add('2-21', 'lessons', [
     "heading": "Self-check on signal time",
     "kind": "check",
     "answer": "<p>In <span class=\"fl-inline\">0.40\\,\\mu\\mathrm s</span> light travels about <span class=\"fl-inline\">120\\,\\mathrm m</span>. That is short of the proposed <span class=\"fl-inline\">150\\,\\mathrm m</span> separation. From a distance of <span class=\"fl-inline\">150\\,\\mathrm m</span> the travel time would be about <span class=\"fl-inline\">0.50\\,\\mu\\mathrm s</span>. To find the actual emission event solve <span class=\"fl-inline\">R(t_r)=c(t-t_r)</span> along the trajectory with <span class=\"fl-inline\">t_r&lt;t</span>.</p>"
+   },
+   {
+    "heading": "Self-check · Detect two contributions in one component",
+    "kind": "check",
+    "body": "<p>At matching emission phases a signed component has the form <span class=\"fl-inline\">E(r)=a/r+b/r^2</span>. Its values at <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">2R</span> are <span class=\"fl-inline\">6.0\\,\\mathrm{V/m}</span> and <span class=\"fl-inline\">2.5\\,\\mathrm{V/m}</span>. What are the two contributions at <span class=\"fl-inline\">R</span>? Predict the reading at <span class=\"fl-inline\">4R</span>.</p>",
+    "answer": "<p>Set <span class=\"fl-inline\">X=a/R</span> and <span class=\"fl-inline\">Y=b/R^2</span> in volts per meter. The two measurements require</p><span class=\"fl-display\">X+Y=6,\\qquad X/2+Y/4=2.5.</span><p>Multiply the second equation by four and subtract the first to obtain <span class=\"fl-inline\">X=4</span>. Then <span class=\"fl-inline\">Y=2</span>. At <span class=\"fl-inline\">4R</span> the result is <span class=\"fl-inline\">4/4+2/16=1.125\\,\\mathrm{V/m}</span>. A single exponent fitted to the first two distances would miss the change in their relative weights.</p>"
    }
   ]
  },
@@ -110,6 +116,12 @@ Feynman.add('2-21', 'lessons', [
     "heading": "Self-check on the wave operator",
     "kind": "check",
     "answer": "<p>Gauss's law contains <span class=\"fl-inline\">-\\partial_t(\\nabla\\cdot\\mathbf A)</span> from the electric field. Using the Lorenz condition turns that into <span class=\"fl-inline\">+c^{-2}\\partial_t^2\\phi</span>. After moving the overall minus sign, the wave equation reads</p><span class=\"fl-display\">\\nabla^2\\phi-c^{-2}\\partial_t^2\\phi=-\\rho/\\epsilon_0.</span><p>The purely spatial equation follows in the static limit. Dropping the time derivative in general would remove the propagation mechanism.</p>"
+   },
+   {
+    "heading": "Self-check · Determine which way a spherical pulse travels",
+    "kind": "check",
+    "body": "<p>At a point outside a scalar source define <span class=\"fl-inline\">u=r\\psi</span>. A detector measures <span class=\"fl-inline\">\\partial_tu=+6</span> in consistent units and <span class=\"fl-inline\">c\\,\\partial_ru=-6</span>. Is this compatible with a purely outgoing profile <span class=\"fl-inline\">u=f(t-r/c)</span> or a purely incoming one <span class=\"fl-inline\">u=g(t+r/c)</span>? Why use <span class=\"fl-inline\">r\\psi</span>?</p>",
+    "answer": "<p>For the outgoing profile, <span class=\"fl-inline\">\\partial_t u=f'</span> and <span class=\"fl-inline\">c\\,\\partial_r u=-f'</span>. The incoming profile gives the same sign for both derivatives. The readings therefore satisfy the outgoing condition</p><span class=\"fl-display\">(\\partial_t+c\\,\\partial_r)(r\\psi)=0.</span><p>Multiplication by <span class=\"fl-inline\">r</span> removes the spherical spreading factor. Applying the operator to <span class=\"fl-inline\">\\psi</span> alone would also differentiate <span class=\"fl-inline\">1/r</span>. Local agreement at one event cannot rule out an incoming component whose derivative happens to vanish there.</p>"
    }
   ]
  },
@@ -159,6 +171,17 @@ Feynman.add('2-21', 'lessons', [
     "heading": "Self-check on common delays",
     "kind": "check",
     "answer": "<p>The inverse-distance amplitudes can be nearly equal. But the delay difference is <span class=\"fl-inline\">\\lambda/(2c)=1/(2f)</span>, half a period. Equal contributions of the same polarization then nearly cancel. A common delay would incorrectly add them in phase. The same retarded kernel applies to each potential component, with charge or current density as its source.</p>"
+   },
+   {
+    "heading": "Worked Example · When only the delay varies across a source",
+    "kind": "example",
+    "body": "<p>A uniform line of coherent scalar emitters has length <span class=\"fl-inline\">L</span>. A distant detector lies at angle <span class=\"fl-inline\">\\theta</span> to the line, at distance <span class=\"fl-inline\">R</span> from its midpoint. Estimate the amplitude relative to a broadside detector at the same radius. Assume <span class=\"fl-inline\">R\\gg L</span> and negligible phase error from terms of order <span class=\"fl-inline\">L^2/R</span> in the distance.</p><p><b>Solution.</b> For an element at coordinate <span class=\"fl-inline\">s</span> the path length is approximately <span class=\"fl-inline\">R-s\\cos\\theta</span>. Replace the denominator by <span class=\"fl-inline\">R</span> throughout. The phase still varies by <span class=\"fl-inline\">ks\\cos\\theta</span> relative to the midpoint, with <span class=\"fl-inline\">k=2\\pi/\\lambda</span>.</p><span class=\"fl-display\">\\frac{A(\\theta)}{A(\\pi/2)}\\simeq\\frac1L\\int_{-L/2}^{L/2}e^{iks\\cos\\theta}\\,ds</span><span class=\"fl-display\">=\\frac{\\sin u}{u},\\qquad u=\\frac{\\pi L\\cos\\theta}{\\lambda}</span><p>The ratio approaches one at broadside, where the first-order delays agree. The first zero occurs for <span class=\"fl-inline\">L|\\cos\\theta|=\\lambda</span> when that angle is accessible. This factor describes spatial interference. For electromagnetic radiation each vector contribution also carries its own directional and polarization factors.</p>"
+   },
+   {
+    "heading": "Self-check · A common denominator and a false maximum",
+    "kind": "check",
+    "body": "<p>A line as in the worked example has <span class=\"fl-inline\">L=2\\lambda</span> and is viewed at <span class=\"fl-inline\">60^\\circ</span> to its axis. All distances differ from <span class=\"fl-inline\">R</span> by a tiny fraction of <span class=\"fl-inline\">R</span>. Would replacing every retarded time by <span class=\"fl-inline\">t-R/c</span> preserve the far-field prediction?</p>",
+    "answer": "<p>The end-to-end path difference is <span class=\"fl-inline\">L\\cos60^\\circ=\\lambda</span>. The source phases sampled at a fixed detector time cover a full cycle. Thus <span class=\"fl-inline\">u=\\pi</span> and <span class=\"fl-inline\">\\sin u/u=0</span>. A common delay would align all contributions and predict the maximum amplitude. The inverse-distance approximation and the common-delay approximation have different accuracy requirements.</p>"
    }
   ]
  },
