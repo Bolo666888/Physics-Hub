@@ -51,7 +51,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check - Generating potentials without a field",
     "kind": "check",
     "body": "<p>Begin with both potentials zero and choose a gauge function <span class=\"fl-inline\">\\chi(x,t)=bxt</span> for constant <span class=\"fl-inline\">b</span>. Find the new potentials, electric field and phase-gradient contribution to mechanical momentum. Does the particle accelerate because of this change?</p>",
-    "answer": "<p>The new potentials are <span class=\"fl-inline\">A_x'=bt</span> and <span class=\"fl-inline\">\\varphi'=-bx</span>. Their electric contributions give <span class=\"fl-inline\">E_x=b-b=0</span>. The extra wavefunction phase <span class=\"fl-inline\">qbxt/\\hbar</span> increases the canonical phase momentum by <span class=\"fl-inline\">qbt</span>, canceled by <span class=\"fl-inline\">-qA'_x</span>. The gauge change produces no acceleration.</p>"
+    "answer": "<p>Differentiate <span class=\"fl-inline\">\\chi=bxt</span> to get <span class=\"fl-inline\">A_x'=\\partial_x\\chi=bt</span> and <span class=\"fl-inline\">\\varphi'=-\\partial_t\\chi=-bx</span>. The scalar and vector potentials contribute opposite electric fields.</p><span class=\"fl-display\">E_x'=-\\partial_x\\varphi'-\\partial_t A_x'=b-b=0.</span><p>The added phase <span class=\"fl-inline\">qbxt/\\hbar</span> shifts the canonical momentum by <span class=\"fl-inline\">qbt</span>. The mechanical momentum includes the vector potential too.</p><span class=\"fl-display\">\\hbar\\partial_x(qbxt/\\hbar)-qA_x'=qbt-qbt=0.</span><p>There is no change in velocity or acceleration from the gauge transformation.</p>"
    }
   ]
  },
@@ -107,7 +107,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check - A current that varies in space",
     "kind": "check",
     "body": "<p>In a one-dimensional interval <span class=\"fl-inline\">0&lt;x&lt;L</span> the current at one instant is <span class=\"fl-inline\">j(x)=j_0(1-x/L)</span> with <span class=\"fl-inline\">j_0&gt;0</span>. What is the local density change? Check the total rate against the two endpoints.</p>",
-    "answer": "<p>The slope is <span class=\"fl-inline\">-j_0/L</span>, so continuity gives <span class=\"fl-inline\">\\partial_t\\rho=j_0/L</span> throughout the interval. Integrating over length <span class=\"fl-inline\">L</span> yields <span class=\"fl-inline\">dP/dt=j_0</span>. Directly, the left boundary supplies <span class=\"fl-inline\">j(0)=j_0</span> and the right removes <span class=\"fl-inline\">j(L)=0</span>, in agreement with the local calculation.</p>"
+    "answer": "<p>The current decreases with <span class=\"fl-inline\">x</span>. A short segment therefore receives more probability through its left end than it loses through its right end. The continuity equation gives</p><span class=\"fl-display\">\\partial_t\\rho=-\\partial_xj=\\frac{j_0}{L}.</span><p>Integrate the positive rate over the interval and compare it with the incoming and outgoing currents.</p><span class=\"fl-display\">\\frac{dP}{dt}=\\int_0^L\\frac{j_0}{L}\\,dx=j_0=j(0)-j(L).</span><p>The result is an instantaneous accumulation rate. The specified current need not persist as the density evolves.</p>"
    }
   ]
  },
@@ -157,7 +157,7 @@ Feynman.add('3-21', 'lessons', [
     "body": "<p>Change to <span class=\"fl-inline\">\\mathbf A=(-By,0,0)</span>. Which canonical commutator now contributes? Does the resulting bound change?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>Now <span class=\"fl-inline\">\\pi_x=p_x+qBy</span> and <span class=\"fl-inline\">\\pi_y=p_y</span>. The term <span class=\"fl-inline\">qB[y,p_y]=i\\hbar qB</span> supplies exactly the same commutator. The uncertainty bound is independent of which of these gauges represents the uniform field.</p>"
+    "answer": "<p>Now <span class=\"fl-inline\">\\pi_x=p_x+qBy</span> and <span class=\"fl-inline\">\\pi_y=p_y</span>. The two canonical momenta commute, leaving the position term from <span class=\"fl-inline\">\\pi_x</span>.</p><span class=\"fl-display\">[\\pi_x,\\pi_y]=[p_x,p_y]+qB[y,p_y]=i\\hbar qB.</span><p>The commutator has the same sign and magnitude as before. The bound <span class=\"fl-inline\">\\Delta\\pi_x\\,\\Delta\\pi_y\\ge\\hbar|qB|/2</span> is unchanged.</p>"
    },
    {
     "heading": "Self-check - Following an electron during a pulse",
@@ -219,7 +219,7 @@ Feynman.add('3-21', 'lessons', [
     "heading": "Self-check - Counting pairs and electrons",
     "kind": "check",
     "body": "<p>A condensate model normalizes its squared field to the number density of electron pairs. A region contains 1500 pairs in that description. What electron count and mobile charge does this represent? Does a uniform phase change alter these quantities?</p>",
-    "answer": "<p>Each pair contributes two electrons and charge <span class=\"fl-inline\">-2e</span>. The counts therefore correspond to 3000 electrons with mobile charge <span class=\"fl-inline\">-3000e</span>, excluding any background charge. A constant phase factor has unit magnitude and leaves both integrals unchanged.</p>"
+    "answer": "<p>The density integral counts pairs. With <span class=\"fl-inline\">N_{\\rm pair}=\\int|\\Psi|^2d^3r=1500</span>, multiply by two for the electron count and by the pair charge for the mobile charge.</p><span class=\"fl-display\">N_e=2N_{\\rm pair}=3000,\\qquad Q_{\\rm mobile}=(-2e)N_{\\rm pair}=-3000e.</span><p>This excludes any background charge. A uniform phase factor leaves <span class=\"fl-inline\">|e^{i\\alpha}\\Psi|^2=|\\Psi|^2</span>, so it changes neither result.</p>"
    }
   ]
  },
