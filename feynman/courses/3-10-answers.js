@@ -404,9 +404,9 @@ Feynman.add('3-10', 'answers', {
   "page": 18,
   "why": "<p>A purely longitudinal field gives <span class=\"fl-inline\">H=-\\mu B_z\\sigma_z</span>. Its evolution multiplies the components by <span class=\"fl-inline\">e^{\\pm i\\mu B_z t/\\hbar}</span>, both of unit magnitude. A transverse analyzer can still see the changing relative phase.</p>",
   "other": {
-   "A": "<p>A longitudinal field is diagonal.</p>",
-   "C": "<p>The isolated evolution has no decay channel. The diagonal phases leave both squared moduli fixed.</p>",
-   "D": "<p>A pure <span class=\"fl-inline\">+z</span> input remains entirely in <span class=\"fl-inline\">+z</span> and never approaches equal populations.</p>"
+   "A": "<p>A longitudinal field has zero off-diagonal matrix elements in the <span class=\"fl-inline\">z</span> basis, so neither component feeds the other.</p>",
+   "C": "<p>The stated Hamiltonian describes a closed spin. It contains no mechanism that relaxes the initial imbalance.</p>",
+   "D": "<p>A diagonal matrix still gives the two nonzero components different phase rates when their energies differ.</p>"
   }
  },
  "MCQ-42": {
@@ -414,9 +414,9 @@ Feynman.add('3-10', 'answers', {
   "page": 18,
   "why": "<p>Reversal changes <span class=\"fl-inline\">H</span> into <span class=\"fl-inline\">-H</span> for the field-only Hamiltonian. Each fixed laboratory eigenket keeps its direction and acquires the opposite eigenvalue, interchanging the upper and lower assignments. The separation stays <span class=\"fl-inline\">2\\mu B</span>.</p>",
   "other": {
-   "B": "<p>Only state labels exchange under reversal.</p>",
-   "C": "<p>The magnitude stays <i>2μ B</i>.</p>",
-   "D": "<p>Reversing <span class=\"fl-inline\">\\mathbf B</span> reverses the sign of its projection on a fixed spin direction and therefore reverses that state's energy.</p>"
+   "B": "<p>The difference for two fixed laboratory labels changes sign. Relabeling the upper and lower levels keeps the gap positive.</p>",
+   "C": "<p>Each run has the same field magnitude. The separation of the levels within one run depends on that magnitude.</p>",
+   "D": "<p>Its energy changes sign under <span class=\"fl-inline\">H\\mapsto-H</span>. The laboratory ket that used to be lower now lies above its partner.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('3-10', 'answers', {
   "page": 19,
   "why": "<p>The half polar angle is <span class=\"fl-inline\">\\pi/4</span> and <span class=\"fl-inline\">e^{i\\phi}=1</span>. Both coordinates equal <span class=\"fl-inline\">1/\\sqrt2</span>. The exchange matrix <span class=\"fl-inline\">\\sigma_x</span> leaves this column unchanged, verifying the <span class=\"fl-inline\">+x</span> assignment.</p>",
   "other": {
-   "B": "<p>This relative phase points along <i>+y</i>.</p>",
-   "C": "<p>That is the north pole.</p>",
-   "D": "<p>This is the <i>-x</i> state.</p>"
+   "B": "<p>The quarter-cycle relative phase corresponds to azimuth <span class=\"fl-inline\">\\pi/2</span> and hence the positive <span class=\"fl-inline\">y</span> direction.</p>",
+   "C": "<p>This is the north pole, where the polar angle is zero. An equatorial direction has both <span class=\"fl-inline\">z</span> outcomes equally likely.</p>",
+   "D": "<p>The minus sign adds azimuth <span class=\"fl-inline\">\\pi</span>. Applying <span class=\"fl-inline\">\\sigma_x</span> returns the negative of this column.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('3-10', 'answers', {
   "page": 19,
   "why": "<p>For a superposition of the field eigenstates, the two phase rates have opposite signs. Their difference has magnitude <span class=\"fl-inline\">2\\mu B/\\hbar</span>, the angular frequency of transverse precession. A field-axis eigenstate has no rotating transverse component.</p>",
   "other": {
-   "A": "<p>This misses the energy-gap factor.</p>",
-   "C": "<p>This has time units.</p>",
-   "D": "<p>Magnetic energy is linear in field.</p>"
+   "A": "<p>This is the magnitude of one component’s phase rate. The two phases rotate in opposite senses and separate twice as fast.</p>",
+   "C": "<p>This gives cycles per second. One full cycle corresponds to <span class=\"fl-inline\">2\\pi</span> radians.</p>",
+   "D": "<p>This has dimensions of time. It gives the period for the relative phase to advance through <span class=\"fl-inline\">2\\pi</span>.</p>"
   }
  },
  "MCQ-45": {
@@ -444,9 +444,9 @@ Feynman.add('3-10', 'answers', {
   "page": 19,
   "why": "<p>The spin obeys <span class=\"fl-inline\">d\\langle\\mathbf S\\rangle/dt=\\gamma_e\\langle\\mathbf S\\rangle\\times\\mathbf B</span>. At fixed spin the field reversal negates this derivative and hence the sense of transverse motion, while <span class=\"fl-inline\">|\\gamma_e|B</span> is unchanged.</p>",
   "other": {
-   "A": "<p>The signed phase rate reverses.</p>",
-   "B": "<p>Nonzero reversed field still produces precession.</p>",
-   "D": "<p>Precession sense is precisely the phase effect.</p>"
+   "A": "<p>The field enters the torque linearly. Reversing it reverses the initial transverse velocity.</p>",
+   "B": "<p>Each run has the same field magnitude and gyromagnetic ratio, so both have equal angular speeds.</p>",
+   "D": "<p>The reversed field remains perpendicular to the starting spin. The magnitude of their cross product is unchanged.</p>"
   }
  },
  "MCQ-46": {

@@ -483,12 +483,12 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Set <i>B<sub>x</sub>=B<sub>y</sub>=0</i>. What happens to <i>z</i>-basis populations?</p>",
+   "prompt": "<p>In a purely longitudinal spin field with <span class=\"fl-inline\">H=-\\mu B_z\\sigma_z</span>, a spinor starts with <span class=\"fl-inline\">P_{+z}=3/4</span> and <span class=\"fl-inline\">P_{-z}=1/4</span>. What happens for nonzero <span class=\"fl-inline\">\\mu B_z</span>?</p>",
    "choices": [
-    "They exchange because any nonzero <i>B<sub>z</sub></i> is off diagonal.",
-    "They remain fixed while the two components acquire opposite phases.",
-    "They both decay.",
-    "They both approach <span class=\"fl-inline\">1/2</span> for any initial state."
+    "The two populations exchange periodically.",
+    "The probabilities stay at <span class=\"fl-inline\">3/4</span> and <span class=\"fl-inline\">1/4</span> and the components acquire opposite phases.",
+    "The probabilities approach <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">1/2</span>.",
+    "The relative phase stays fixed because the Hamiltonian is diagonal."
    ],
    "section": "6"
   },
@@ -498,45 +498,45 @@ Feynman.add('3-10', 'practice', {
    "prompt": "<p>For <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span> with <span class=\"fl-inline\">\\mu&gt;0</span>, compare the energy assignments before and after reversing a nonzero field. What changes?</p>",
    "choices": [
     "The upper and lower laboratory spin assignments exchange while the gap remains <span class=\"fl-inline\">2\\mu B</span>.",
-    "The gap changes sign and becomes negative.",
-    "The gap magnitude doubles.",
-    "The lower energy remains assigned to the same laboratory spin direction."
+    "The energy gap measured as upper minus lower becomes negative.",
+    "The gap doubles because the two field vectors differ by <span class=\"fl-inline\">2\\mathbf B</span>.",
+    "The lower level stays attached to the same laboratory spin direction."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Set <i>θ=π/2,φ=0</i>. Which state results?</p>",
+   "prompt": "<p>A spin points along the direction <span class=\"fl-inline\">\\theta=\\pi/2,\\ \\phi=0</span>. Which column in the ordered <span class=\"fl-inline\">+z,-z</span> basis represents it up to an overall phase?</p>",
    "choices": [
-    "<i>(|+z</i>⟩<i>+|-z</i>⟩<i>)/√(2)</i>, the <i>+x</i> state.",
-    "<i>(|+z</i>⟩<i>+i|-z</i>⟩<i>)/√(2)</i>.",
-    "<i>|+z</i>⟩.",
-    "<i>(|+z</i>⟩<i>-|-z</i>⟩<i>)/√(2)</i>."
+    "<span class=\"fl-inline\">(1,1)^{\\mathsf T}/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(1,i)^{\\mathsf T}/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(1,0)^{\\mathsf T}</span>",
+    "<span class=\"fl-inline\">(1,-1)^{\\mathsf T}/\\sqrt2</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>For <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span>, with <span class=\"fl-inline\">\\mu&gt;0</span> and <span class=\"fl-inline\">B=|\\mathbf B|</span>, what is the Bloch precession angular frequency in magnitude?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">H=-\\mu\\,\\mathbf B\\cdot\\boldsymbol\\sigma</span> with <span class=\"fl-inline\">\\mu&gt;0</span> and <span class=\"fl-inline\">B=\\lvert\\mathbf B\\rvert&gt;0</span>, what is the magnitude of the precession angular frequency?</p>",
    "choices": [
-    "<i>μ B/</i>ℏ.",
-    "<i>2μ B/</i>ℏ",
-    "<i>2</i>ℏ<i>/(μ B)</i>.",
-    "<i>2μ B<sup>2</sup>/</i>ℏ."
+    "<span class=\"fl-inline\">\\mu B/\\hbar</span>",
+    "<span class=\"fl-inline\">2\\mu B/\\hbar</span>",
+    "<span class=\"fl-inline\">2\\mu B/h</span>",
+    "<span class=\"fl-inline\">\\pi\\hbar/(\\mu B)</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>The field direction is reversed. What happens to electron precession sense?</p>",
+   "prompt": "<p>Two runs start with the same electron spin expectation perpendicular to a nonzero field. The second run reverses the field. What changes when observed from the same laboratory direction?</p>",
    "choices": [
-    "It is unchanged because frequency magnitude is unchanged.",
-    "It stops for every reversed field.",
-    "It reverses for fixed signed gyromagnetic ratio.",
-    "Only the field-axis populations reverse while phase sense does not."
+    "Both precession sense and angular speed stay the same.",
+    "The angular speed doubles while the sense stays the same.",
+    "The precession sense reverses at the same angular speed.",
+    "The transverse spin stops moving."
    ],
    "section": "7"
   },
