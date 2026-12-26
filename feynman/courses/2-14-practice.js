@@ -653,42 +653,42 @@ Feynman.add('2-14', 'practice', {
    "id": "FRQ-08",
    "page": 18,
    "title": "Inside and outside an ideal solenoid",
-   "prompt": "<p><b>(a) (3 points)</b> Represent a long solenoid of radius <i>a</i> by a surface current.</p><p><b>(b) (3 points)</b> Use flux-circulation to find <i>A<sub>φ</sub>(r)</i> for <i>r&lt;a</i>.</p><p><b>(c) (3 points)</b> Find <i>A<sub>φ</sub>(r)</i> for <i>r&gt;a</i> and check boundary continuity.</p><p><b>(d) (3 points)</b> Explain how exterior <i>A</i> can coexist with zero exterior <i>B</i>.</p>",
+   "prompt": "<p>An ideal infinite solenoid of radius <span class=\"fl-inline\">a</span> has <span class=\"fl-inline\">n</span> turns per unit length carrying current <span class=\"fl-inline\">I</span> in the positive azimuthal sense. Use a rotationally symmetric potential regular on the axis.</p><p><b>(a) (3 points)</b> Represent the winding by a surface current and state the field on each side.</p><p><b>(b) (3 points)</b> Use the flux through an interior circle to determine <span class=\"fl-inline\">A_\\phi(r)</span> for <span class=\"fl-inline\">r&lt;a</span>.</p><p><b>(c) (3 points)</b> Find <span class=\"fl-inline\">A_\\phi(r)</span> for <span class=\"fl-inline\">r&gt;a</span> and check continuity at the surface.</p><p><b>(d) (3 points)</b> Explain how an exterior potential can coexist with zero exterior magnetic field.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Solenoid topology and gauge",
-   "prompt": "<p><b>(a) (3 points)</b> Calculate the exterior loop integral of <b><i>A</i></b> around the solenoid.</p><p><b>(b) (3 points)</b> Explain why it is independent of the loop radius.</p><p><b>(c) (3 points)</b> Can a smooth single-valued gauge set <b><i>A</i></b> <i>=0</i> on every exterior point? Justify.</p><p><b>(d) (3 points)</b> State what changes for a finite solenoid.</p>",
+   "prompt": "<p>An ideal infinite solenoid of radius <span class=\"fl-inline\">a</span> carries nonzero flux <span class=\"fl-inline\">\\Phi_B</span> in the positive axial direction. Consider coaxial circles traversed in the positive azimuthal direction at <span class=\"fl-inline\">r&gt;a</span>.</p><p><b>(a) (3 points)</b> Calculate the circulation of <span class=\"fl-inline\">\\mathbf A</span> around a circle.</p><p><b>(b) (3 points)</b> Show why it is independent of radius.</p><p><b>(c) (3 points)</b> Could a smooth single-valued gauge transformation set <span class=\"fl-inline\">\\mathbf A</span> to zero throughout the exterior?</p><p><b>(d) (3 points)</b> Explain what changes for a finite solenoid.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Rotating charged cylinder",
-   "prompt": "<p><b>(a) (3 points)</b> A shell of radius <i>a</i>, surface charge density <i>σ</i>, and angular speed <i>ω</i> rotates. Find its surface current and ideal interior field.</p><p><b>(b) (3 points)</b> Find the magnetic-force direction on positive charge in a radial co-rotating wire.</p><p><b>(c) (3 points)</b> Explain the equilibrium charge separation in that wire.</p><p><b>(d) (3 points)</b> Explain why transforming to the rotating frame does not create a relativity paradox.</p>",
+   "prompt": "<p>A very long cylindrical shell of radius <span class=\"fl-inline\">a</span> carries positive surface charge density <span class=\"fl-inline\">\\sigma</span> and rotates about <span class=\"fl-inline\">+z</span> at angular speed <span class=\"fl-inline\">\\omega</span>. A radial wire from the axis to just inside the shell rotates with it and is electrically isolated. Neglect carrier inertia, contact effects and end fields.</p><p><b>(a) (3 points)</b> Find the sheet current and interior magnetic field.</p><p><b>(b) (3 points)</b> Find the magnetic force direction on a positive charge in the wire.</p><p><b>(c) (3 points)</b> Derive the equilibrium electric field and the potential of the outer end relative to the axis in the laboratory.</p><p><b>(d) (3 points)</b> Explain why changing to rotating coordinates raises no relativity paradox.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Small-loop far expansion",
-   "prompt": "<p><b>(a) (3 points)</b> Write the thin-circuit vector-potential integral for a localized closed loop.</p><p><b>(b) (3 points)</b> Explain why the leading <i>1/R</i> term vanishes far away.</p><p><b>(c) (3 points)</b> Identify the source quantity in the next nonzero term.</p><p><b>(d) (3 points)</b> State the distance scalings and validity condition.</p>",
+   "prompt": "<p>A localized closed loop carries steady current <span class=\"fl-inline\">I</span> and has nonzero oriented area. Take the observation vector <span class=\"fl-inline\">\\mathbf R</span> from an origin near the loop.</p><p><b>(a) (3 points)</b> Write the thin-circuit vector-potential integral.</p><p><b>(b) (3 points)</b> Expand the kernel and show why the leading <span class=\"fl-inline\">1/R</span> term cancels.</p><p><b>(c) (3 points)</b> Derive the source moment in the first surviving term.</p><p><b>(d) (3 points)</b> State the distance dependence of potential and field, and give the range of validity.</p>",
    "section": "5"
   },
   {
    "id": "FRQ-12",
    "page": 19,
    "title": "Magnetic moment of loop shapes",
-   "prompt": "<p><b>(a) (3 points)</b> Define magnetic moment for a planar loop and state its direction.</p><p><b>(b) (3 points)</b> Calculate the moments of rectangular and circular loops.</p><p><b>(c) (3 points)</b> Show how the moment changes under current reversal and area scaling.</p><p><b>(d) (3 points)</b> Explain why perimeter is not the correct geometric factor.</p>",
+   "prompt": "<p>A thin planar loop carries current <span class=\"fl-inline\">I&gt;0</span>.</p><p><b>(a) (3 points)</b> Define the magnetic moment and fix its direction.</p><p><b>(b) (3 points)</b> Find the moment magnitudes for a rectangle of sides <span class=\"fl-inline\">a,b</span> and a circle of radius <span class=\"fl-inline\">a</span>. Include units.</p><p><b>(c) (3 points)</b> Compare current reversal, doubling the area at fixed current and doubling all linear dimensions.</p><p><b>(d) (3 points)</b> Explain why perimeter cannot replace area.</p>",
    "section": "5"
   },
   {
    "id": "FRQ-13",
    "page": 19,
    "title": "Dipole vector potential",
-   "prompt": "<p><b>(a) (3 points)</b> Write the far vector potential of magnetic moment <b><i>μ</i></b>.</p><p><b>(b) (3 points)</b> Find its direction and magnitude at polar angle <i>θ</i>.</p><p><b>(c) (3 points)</b> Evaluate it on the axis and explain why the magnetic field is not thereby zero.</p><p><b>(d) (3 points)</b> Compare its distance scaling with the field.</p>",
+   "prompt": "<p>A localized steady current loop has moment <span class=\"fl-inline\">\\boldsymbol\\mu=\\mu\\hat{\\mathbf z}</span> with <span class=\"fl-inline\">\\mu&gt;0</span>. Use the usual free-space dipole potential.</p><p><b>(a) (3 points)</b> Write <span class=\"fl-inline\">\\mathbf A</span> far from the source.</p><p><b>(b) (3 points)</b> Find its direction and magnitude at polar angle <span class=\"fl-inline\">\\theta</span>.</p><p><b>(c) (3 points)</b> Evaluate it on the axis and use nearby values to explain why the axial magnetic field is nonzero.</p><p><b>(d) (3 points)</b> Compare the distance scaling of potential and field.</p>",
    "section": "5"
   },
   {
