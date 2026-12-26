@@ -220,7 +220,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>The flux through an oriented surface is</p><span class=\"fl-display\">\\Phi_E=\\int_S\\mathbf E\\cdot  d\\mathbf a</span><p>For a point charge, a small area subtending solid angle <i>dΩ</i> carries <i>dΦ<sub>E</sub>=(q/4πε<sub>0</sub>)dΩ</i>, so a closed surface enclosing the charge receives <i>q/ε<sub>0</sub></i>.</p><p>For a radial point field, <b><i>E</i></b> <i>· d</i> <b><i>a</i></b> <i>=(q/4πε<sub>0</sub>R<sup>2</sup>)cosθ dA</i>. The combination <i>cosθ dA/R<sup>2</sup></i> is the signed solid angle. A closed surface seen from an interior point spans <i>4π</i> steradians regardless of shape.</p>",
+    "body": "<p>For an oriented surface <span class=\"fl-inline\">S</span> each area element contributes the component of the electric field along its chosen normal, multiplied by the area.</p><span class=\"fl-display\">\\Phi_E=\\int_S\\mathbf E\\cdot  d\\mathbf a</span><p>Put a point charge <span class=\"fl-inline\">q</span> at the origin. At a patch a distance <span class=\"fl-inline\">r</span> away, let <span class=\"fl-inline\">\\theta</span> be the angle between the outward radial direction and the patch normal. Coulomb's law gives</p><span class=\"fl-display\">d\\Phi_E=\\frac{q}{4\\pi\\epsilon_0}\\frac{\\cos\\theta\\,dA}{r^2}.</span><p>The last factor is the signed solid angle <span class=\"fl-inline\">d\\Omega</span> subtended by the patch. A closed surface enclosing the charge, oriented outward, has total signed solid angle <span class=\"fl-inline\">4\\pi</span>. Extra entries and exits through folds cancel in pairs. For a charge entirely outside the surface the signed sum is zero.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -244,6 +244,17 @@ Feynman.add('2-04', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The projected area carries a sign. With area <span class=\"fl-inline\">A</span> and fixed field magnitude <span class=\"fl-inline\">E</span>,</p><span class=\"fl-display\">\\Phi=EA\\cos120^\\circ=-\\tfrac12\\Phi_0.</span><p>The field strength is unchanged. The field now crosses the detector in the direction opposite to the chosen positive normal, and the projected area is half as large.</p>"
+   },
+   {
+    "heading": "Worked Example · What fraction of the flux reaches a disk?",
+    "kind": "example",
+    "body": "<p>A point charge <span class=\"fl-inline\">q&gt;0</span> sits on the axis of a disk of radius <span class=\"fl-inline\">a</span>, a distance <span class=\"fl-inline\">h&gt;0</span> from its center. Choose the disk normal pointing away from the charge. Find the flux through the disk, then check the limits of a tiny disk and a very large one.</p><p><b>Solution.</b> The disk fills a cone of half-angle <span class=\"fl-inline\">\\theta_0</span> with <span class=\"fl-inline\">\\cos\\theta_0=h/\\sqrt{h^2+a^2}</span>. A ring of directions at angle <span class=\"fl-inline\">\\theta</span> has solid angle <span class=\"fl-inline\">2\\pi\\sin\\theta\\,d\\theta</span>. Integrate from the axis to the rim.</p><span class=\"fl-display\">\\Omega=2\\pi\\int_0^{\\theta_0}\\sin\\theta\\,d\\theta</span><span class=\"fl-display\">=2\\pi(1-\\cos\\theta_0)</span><p>Each unit of solid angle carries <span class=\"fl-inline\">q/(4\\pi\\epsilon_0)</span> of flux, so</p><span class=\"fl-display\">\\Phi_E=\\frac{q}{2\\epsilon_0}\\left(1-\\frac{h}{\\sqrt{h^2+a^2}}\\right).</span><p>For <span class=\"fl-inline\">a\\ll h</span> the parentheses are approximately <span class=\"fl-inline\">a^2/(2h^2)</span>, giving the axial field times area <span class=\"fl-inline\">\\pi a^2</span>. For <span class=\"fl-inline\">a\\gg h</span> the disk covers nearly a hemisphere and receives half the total flux.</p>"
+   },
+   {
+    "heading": "Self-check · A quarter of the total flux",
+    "kind": "check",
+    "body": "<p>With the same normal and distance <span class=\"fl-inline\">h</span>, how large must the disk be to receive one quarter of the flux from the charge? What happens if its normal is reversed?</p>",
+    "answer": "<p>Divide the disk result by <span class=\"fl-inline\">q/\\epsilon_0</span> to find the fraction. Setting it to one quarter gives</p><span class=\"fl-display\">\\frac{h}{\\sqrt{h^2+a^2}}=\\frac12,\\qquad a=\\sqrt3\\,h.</span><p>The cone half-angle is <span class=\"fl-inline\">60^\\circ</span>. Reversing the normal gives the same intercepted field and area but a signed flux of <span class=\"fl-inline\">-q/(4\\epsilon_0)</span>.</p>"
    }
   ]
  },
@@ -263,7 +274,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Gauss' law has integral and differential forms:</p><span class=\"fl-display\">\\oint_S\\mathbf E\\cdot  d\\mathbf a=\\frac{Q_{\\mathrm{enc}}}{\\epsilon_0 },\\quad \\nabla \\cdot \\mathbf E=\\frac{\\rho }{\\epsilon_0 }</span><p>They are related by <i>∮ <sub>S</sub></i> <b><i>E</i></b> <i>· d</i> <b><i>a</i></b> <i>=∫<sub>V</sub></i> ∇ <i>·</i> <b><i>E</i></b> <i>dV</i>.</p><p>Apply the divergence theorem to every sufficiently regular volume. Equality of the two volume integrals for arbitrary volumes implies equality of their integrands where the fields are smooth. At a point charge, the familiar <i>1/r<sup>2</sup></i> field has zero ordinary divergence away from the source but a distributional divergence that integrates to <i>q/ε<sub>0</sub></i>.</p>",
+    "body": "<p>For a fixed volume <span class=\"fl-inline\">V</span> bounded by a closed surface <span class=\"fl-inline\">S</span> with outward normals, the integral and differential forms of Gauss's law are</p><span class=\"fl-display\">\\oint_S\\mathbf E\\cdot  d\\mathbf a=\\frac{Q_{\\mathrm{enc}}}{\\epsilon_0 },\\quad \\nabla \\cdot \\mathbf E=\\frac{\\rho }{\\epsilon_0 }</span><p>Use the divergence theorem on the left and the volume integral of the charge density on the right. Move the two contributions into one integral.</p><span class=\"fl-display\">\\int_V\\left(\\nabla\\cdot\\mathbf E-\\frac{\\rho}{\\epsilon_0}\\right)dV=0.</span><p>At a regular point a continuous nonzero difference would keep one sign throughout some small neighborhood. The integral over that neighborhood could not vanish. Since the law holds for every such volume, the difference vanishes pointwise wherever the fields are smooth.</p><p>For a point charge, the ordinary divergence of the inverse-square field vanishes at <span class=\"fl-inline\">r&gt;0</span>. At the source use the integral law or the distributional form <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=q\\delta^{(3)}(\\mathbf r)/\\epsilon_0</span>. Its integral over any ball enclosing the origin gives <span class=\"fl-inline\">q/\\epsilon_0</span>.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -287,6 +298,12 @@ Feynman.add('2-04', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Consider a narrow cone of rays from the charge that enters and then leaves the sphere. The field magnitude falls as <span class=\"fl-inline\">1/r^2</span>, while the projected area cut out by that solid angle grows as <span class=\"fl-inline\">r^2</span>. Each crossing therefore has the same flux magnitude. The outward normal makes the first crossing negative and the second positive. Each cone cancels separately.</p>"
+   },
+   {
+    "heading": "Self-check · A displaced charge in a sphere",
+    "kind": "check",
+    "body": "<p>A single point charge <span class=\"fl-inline\">q&gt;0</span> moves from the center of a Gaussian sphere of radius <span class=\"fl-inline\">R</span> to a point <span class=\"fl-inline\">R/2</span> from the center, then settles. Compare the final normal fields at the nearest and farthest points. Does their ratio give the ratio of the final total flux to the initial total flux?</p>",
+    "answer": "<p>At both ends of the diameter through the charge the electric field points along the outward normal. The source distances are <span class=\"fl-inline\">R/2</span> and <span class=\"fl-inline\">3R/2</span>. Thus</p><span class=\"fl-display\">\\frac{E_{\\rm near}}{E_{\\rm far}}=\\left(\\frac{3R/2}{R/2}\\right)^2=9.</span><p>Both closed-surface fluxes equal <span class=\"fl-inline\">q/\\epsilon_0</span>, so their ratio is one. The mean normal field stays <span class=\"fl-inline\">q/(4\\pi\\epsilon_0R^2)</span> even though the normal field now varies from patch to patch.</p>"
    }
   ]
  },
