@@ -241,7 +241,7 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Antisymmetry makes all diagonal entries zero and pairs <i>A<sub>ij</sub>=-A<sub>ji</sub></i>, leaving three numbers. Contracting with <i>ε<sub>ijk</sub></i> packages them as the cross product. For a proper rotation, the oriented volume element is preserved and <i>ε<sub>ijk</sub></i> behaves consistently with three factors of <i>R</i>. A reflection reverses handedness, so a polar-vector rule alone would give the wrong sign. Torque and angular momentum are axial vectors; their antisymmetric-tensor representations avoid hiding this parity behavior.</p>",
+    "body": "<p>The diagonal entries of <span class=\"fl-inline\">A_{ij}=a_i b_j-a_j b_i</span> vanish. Exchanging the indices changes the sign, leaving three independent signed areas. In a right-handed Cartesian frame the axial vector is <span class=\"fl-inline\">\\mathbf c=(A_{yz},A_{zx},A_{xy})</span>. Equivalently,</p><span class=\"fl-display\">c_i=\\frac12\\sum_{j,k}\\epsilon_{ijk}A_{jk}.</span><p>The factor of one half removes double counting. In <span class=\"fl-inline\">c_x</span>, for example, the contributions are <span class=\"fl-inline\">(A_{yz}-A_{zy})/2=A_{yz}</span>.</p><p>To check how the vector transforms, dot it with a third polar vector <span class=\"fl-inline\">\\mathbf d</span>. The result is a signed volume. An orthogonal transformation <span class=\"fl-inline\">R</span> multiplies that volume by its determinant.</p><span class=\"fl-display\">(R\\mathbf d)\\cdot[(R\\mathbf a)\\times(R\\mathbf b)]=\\det(R)\\,\\mathbf d\\cdot\\mathbf c</span><p>This holds for every <span class=\"fl-inline\">\\mathbf d</span>, so the new cross product is <span class=\"fl-inline\">\\det(R)R\\mathbf c</span>. A reflection introduces an extra sign. Torque and angular momentum inherit this transformation rule because both are cross products of polar vectors.</p>",
     "heading": "Derivation"
    },
    {
@@ -275,6 +275,12 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Every area with one <span class=\"fl-inline\">x</span> index reverses, so <span class=\"fl-inline\">A_{xy}</span> and <span class=\"fl-inline\">A_{zx}</span> reverse. The <span class=\"fl-inline\">yz</span> projection is unchanged. The axial vector becomes <span class=\"fl-inline\">(3,6,-2)</span>, retaining its <span class=\"fl-inline\">x</span> component. This is the determinant factor in the reflection law for an axial vector.</p>"
+   },
+   {
+    "heading": "Self-check · Invert the whole orbit",
+    "kind": "check",
+    "body": "<p>At one instant a particle has <span class=\"fl-inline\">\\mathbf r=(2,0,0)\\,\\mathrm m</span> and <span class=\"fl-inline\">\\mathbf p=(0,3,0)\\,\\mathrm{kg\\,m/s}</span>. Invert space through the origin, reversing both vectors. Does the sign of <span class=\"fl-inline\">L_z</span> change? What if you only reverse the momentum?</p>",
+    "answer": "<p>Initially <span class=\"fl-inline\">L_z=xp_y-yp_x=6\\,\\mathrm{kg\\,m^2/s}</span>. Full inversion changes both factors in the product. For <span class=\"fl-inline\">R=-I</span> in three dimensions,</p><span class=\"fl-display\">\\mathbf L'=\\det(-I)(-I)\\mathbf L=\\mathbf L.</span><p>Reversing momentum alone gives <span class=\"fl-inline\">\\mathbf r\\times(-\\mathbf p)=-\\mathbf L</span>. Reversing the motion at a fixed position is a different operation from a spatial inversion.</p>"
    }
   ]
  },
@@ -291,7 +297,7 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Resolve forces on three coordinate-aligned faces and an oblique face of a small tetrahedron. Force balance in the vanishing-size limit expresses oblique traction as the area-weighted combination of coordinate tractions, proving <i>t=σ n</i>. Apply momentum balance to a finite volume and the divergence theorem to obtain the local differential equation. Balance of angular momentum makes the Cauchy stress symmetric when there are no independent body couples or couple stresses. Eigenvectors identify planes carrying purely normal traction; eigenvalues are principal stresses.</p>",
+    "body": "<p>Take a small tetrahedron with an oblique face of area <span class=\"fl-inline\">A</span> and unit normal <span class=\"fl-inline\">\\mathbf n</span> in the first octant. Its projections on the coordinate planes have areas <span class=\"fl-inline\">An_j</span>. The other faces point along <span class=\"fl-inline\">-\\hat{\\mathbf e}_j</span>. Surface forces scale as the square of the size, while body forces and inertia scale as the cube. Divide by <span class=\"fl-inline\">A</span> and take the small-size limit.</p><span class=\"fl-display\">\\mathbf t(\\mathbf n)=\\sum_j n_j\\mathbf t(\\hat{\\mathbf e}_j)=\\boldsymbol\\sigma\\mathbf n</span><p>Here <span class=\"fl-inline\">\\mathbf t(-\\mathbf n)=-\\mathbf t(\\mathbf n)</span>, and column <span class=\"fl-inline\">j</span> of <span class=\"fl-inline\">\\boldsymbol\\sigma</span> gives the traction on a face normal to <span class=\"fl-inline\">\\hat{\\mathbf e}_j</span>. The same argument extends to signed components in the other octants.</p><p>For a finite volume, sum the surface force and the body force density <span class=\"fl-inline\">\\mathbf f</span>. Applying the divergence theorem to each row gives</p><span class=\"fl-display\">\\oint_{\\partial V}\\sigma_{ij}n_j\\,dA=\\int_V\\partial_j\\sigma_{ij}\\,dV.</span><p>With repeated <span class=\"fl-inline\">j</span> summed, local momentum balance is <span class=\"fl-inline\">\\rho a_i=\\partial_j\\sigma_{ij}+f_i</span>. In the absence of body couples and couple stresses, angular momentum balance also gives <span class=\"fl-inline\">\\sigma_{ij}=\\sigma_{ji}</span>. Its eigenvectors are normals to planes carrying only normal traction.</p>",
     "heading": "Derivation"
    },
    {
@@ -325,6 +331,17 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Multiply the traction magnitude by area in square meters. The force is <span class=\"fl-inline\">(30\\times10^6)(2.0\\times10^{-4})=6000\\,\\mathrm N</span>. The other face has normal <span class=\"fl-inline\">-\\mathbf n</span>, so its traction reverses and the two internal forces cancel when the pieces are considered together.</p>"
+   },
+   {
+    "heading": "Worked Example · Split a traction into normal and shear parts",
+    "kind": "example",
+    "body": "<p>A plane stress tensor has principal values <span class=\"fl-inline\">50</span> and <span class=\"fl-inline\">10\\,\\mathrm{MPa}</span> along <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span>. A cut has unit normal <span class=\"fl-inline\">\\mathbf n=(3,4)/5</span>. Find the traction, the normal stress and the signed shear along <span class=\"fl-inline\">\\mathbf s=(-4,3)/5</span>.</p><p><b>Solution.</b> Multiply the matrix by the normal and project onto the two perpendicular directions.</p><span class=\"fl-display\">\\mathbf t=\\begin{pmatrix}50&amp;0\\\\0&amp;10\\end{pmatrix}\\binom{3/5}{4/5}\\,\\mathrm{MPa}=\\binom{30}{8}\\,\\mathrm{MPa}</span><span class=\"fl-display\">\\sigma_n=\\mathbf n\\cdot\\mathbf t=\\frac{90+32}{5}\\,\\mathrm{MPa}=24.4\\,\\mathrm{MPa}</span><span class=\"fl-display\">\\tau_s=\\mathbf s\\cdot\\mathbf t=\\frac{-120+24}{5}\\,\\mathrm{MPa}=-19.2\\,\\mathrm{MPa}</span><p>Reconstruction gives <span class=\"fl-inline\">\\sigma_n\\mathbf n+\\tau_s\\mathbf s=\\mathbf t</span>. The negative shear means the tangential component points against the specified tangent.</p>"
+   },
+   {
+    "heading": "Self-check · Add a uniform pressure",
+    "kind": "check",
+    "body": "<p>Add a hydrostatic pressure of <span class=\"fl-inline\">30\\,\\mathrm{MPa}</span> to that stress state. Which of the two traction components changes? Use positive normal stress for tension.</p>",
+    "answer": "<p>Pressure adds <span class=\"fl-inline\">-pI</span> to the stress tensor, so the change of traction is <span class=\"fl-inline\">-p\\mathbf n</span>. Its dot product with <span class=\"fl-inline\">\\mathbf s</span> is zero.</p><span class=\"fl-display\">\\sigma_n'=24.4-30=-5.6\\,\\mathrm{MPa},\\qquad \\tau_s'=-19.2\\,\\mathrm{MPa}</span><p>The normal stress becomes compressive. Hydrostatic pressure leaves the signed shear unchanged on every cut.</p>"
    }
   ]
  },
