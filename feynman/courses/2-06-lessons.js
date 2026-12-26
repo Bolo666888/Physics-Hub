@@ -525,7 +525,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A carrier's energy gain between collisions is estimated by</p><span class=\"fl-display\">\\Delta K\\sim eE\\ell</span><p>where <i>ℓ</i> is its mean distance between collisions. When gained energy supports ionization, carrier multiplication can become an avalanche. In vacuum, high surface field can produce quantum field emission.</p><p>An accelerated electron can ionize a molecule and create additional carriers. Pressure changes both collision distance and target density, so breakdown voltage is not a universal constant times gap. Surface curvature enhances local field and can initiate discharge below an average <i>V/d</i> estimate.</p>",
+    "body": "<p>A carrier of charge magnitude <span class=\"fl-inline\">e</span> gains energy from the potential drop along its path. If the field is nearly uniform over a typical flight and the displacement along the force is of order <span class=\"fl-inline\">\\ell</span>, the gain scales as</p><span class=\"fl-display\">\\Delta K\\sim eE\\ell</span><p>Here <span class=\"fl-inline\">\\ell</span> is a mean free path. If a collision ionizes a molecule, more carriers can accelerate and multiply. Increasing <span class=\"fl-inline\">\\ell</span> raises the estimated gain per flight at fixed <span class=\"fl-inline\">E</span>, while decreasing the number of encounters in a given gap. Both effects matter for a sustained avalanche.</p><p>The field varies strongly near a sharp electrode. A local increase in <span class=\"fl-inline\">E</span> can initiate ionization even when <span class=\"fl-inline\">V/d</span> is small. In a vacuum the gas collision picture no longer applies. A high surface field can instead narrow the barrier for electron emission.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -549,6 +549,12 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The estimate <span class=\"fl-inline\">eE\\ell</span> doubles with the flight length. Breakdown also requires enough ionizing collisions and carrier production to sustain multiplication over the available gap. A longer free path gives more energy per flight but fewer encounters per unit distance. The single-flight energy estimate cannot settle the full threshold.</p>"
+   },
+   {
+    "heading": "Self-check · Compare local and average fields",
+    "kind": "check",
+    "body": "<p>In a one-dimensional model the field in the first <span class=\"fl-inline\">5\\%</span> of a gap is <span class=\"fl-inline\">6E_{\\rm avg}</span>, where <span class=\"fl-inline\">E_{\\rm avg}=V/d</span>. It is uniform in the rest of the gap and points the same way throughout. How much of the voltage falls in that first region? What is the field in the remainder?</p>",
+    "answer": "<p>Integrate across the first region. The drop is <span class=\"fl-inline\">6E_{\\rm avg}(0.05d)=0.30V</span>. The rest must account for the remaining <span class=\"fl-inline\">0.70V</span>.</p><span class=\"fl-display\">E_{\\rm rest}=\\frac{0.70V}{0.95d}=\\frac{14}{19}E_{\\rm avg}</span><p>A carrier that crosses the entire gap without collisions gains the same energy <span class=\"fl-inline\">eV</span> along the force as in a uniform field. A short flight confined to the first region can gain six times the uniform-field estimate for that distance.</p>"
    }
   ]
  },
@@ -568,7 +574,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For a sharp conducting tip of radius <i>R</i>, the apex field scales roughly as</p><span class=\"fl-display\">E_{\\mathrm{tip}}\\sim\\beta \\frac VR</span><p>where <i>β</i> encodes the full electrode geometry. Electrons tunnel from high-field regions and follow diverging trajectories toward a distant screen.</p><p>One conductor potential requires a steep normal gradient near a small-radius apex. The field thins the surface barrier enough for quantum tunneling. A narrow bundle of neighboring emission sites expands to a much larger separation at the fluorescent screen, creating projection magnification.</p>",
+    "body": "<p>For a conducting tip at potential difference of magnitude <span class=\"fl-inline\">V</span>, let <span class=\"fl-inline\">R</span> be the apex radius. A useful estimate of the field magnitude is</p><span class=\"fl-display\">E_{\\mathrm{tip}}\\sim\\beta \\frac VR</span><p>Here <span class=\"fl-inline\">\\beta</span> is a dimensionless factor for the electrode geometry. Its value depends on the length chosen in the denominator. A factor defined using <span class=\"fl-inline\">V/R</span> differs from a field enhancement quoted relative to the gap average <span class=\"fl-inline\">V/d</span>.</p><p>An intense surface field narrows the barrier through which electrons can tunnel. Trajectories from neighboring sites near a curved tip diverge. In a radial model an apex arc of length <span class=\"fl-inline\">s</span> subtends an angle <span class=\"fl-inline\">s/R</span>, so a screen at distance <span class=\"fl-inline\">D</span> from the center of curvature shows a separation of order <span class=\"fl-inline\">Ds/R</span>. The field controls emission and the trajectories set the magnification.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -592,6 +598,17 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The ratio <span class=\"fl-inline\">V/R</span> is unchanged, so the estimated apex fields agree. At fixed screen distance <span class=\"fl-inline\">D</span>, the ratio <span class=\"fl-inline\">D/R</span> doubles. Similar local fields can therefore accompany different projected image sizes. This estimate assumes similar trajectories and gives no guarantee that the two surfaces emit equally.</p>"
+   },
+   {
+    "heading": "Worked Example · Calibrate a radial projection",
+    "kind": "example",
+    "body": "<p>An ideal spherical tip of radius <span class=\"fl-inline\">80\\,\\mathrm{nm}</span> sends electrons along radial paths to a flat screen normal to the axis, <span class=\"fl-inline\">0.12\\,\\mathrm m</span> from the center of curvature. An emission site appears <span class=\"fl-inline\">3.0\\,\\mathrm{mm}</span> from the axis on the screen. Estimate its surface distance from the apex.</p><p><b>Solution.</b> The screen offset <span class=\"fl-inline\">x</span> is the opposite side of a right triangle with axial length <span class=\"fl-inline\">D</span>. Solve for the angle before converting to an arc.</p><span class=\"fl-display\">\\theta=\\arctan(x/D)=\\arctan(0.025)\\approx0.024995\\,\\mathrm{rad}</span><span class=\"fl-display\">s=R\\theta\\approx(80\\,\\mathrm{nm})(0.024995)\\approx2.00\\,\\mathrm{nm}</span><p>Near the axis the estimated magnification <span class=\"fl-inline\">D/R=1.50\\times10^6</span> maps <span class=\"fl-inline\">2.00\\,\\mathrm{nm}</span> back to <span class=\"fl-inline\">3.00\\,\\mathrm{mm}</span>. A real instrument needs a calibrated relation between launch position and trajectory.</p>"
+   },
+   {
+    "heading": "Self-check · Is the magnification constant?",
+    "kind": "check",
+    "body": "<p>In the same flat-screen model, two sites near <span class=\"fl-inline\">\\theta=30^\\circ</span> are separated by a small meridional arc <span class=\"fl-inline\">ds</span>. What is the ratio of their local magnification to that near the axis?</p>",
+    "answer": "<p>Use <span class=\"fl-inline\">x=D\\tan\\theta</span> and <span class=\"fl-inline\">s=R\\theta</span>. Differentiate along the meridian.</p><span class=\"fl-display\">\\frac{dx}{ds}=\\frac DR\\sec^2\\theta</span><p>At <span class=\"fl-inline\">30^\\circ</span> the ratio to <span class=\"fl-inline\">D/R</span> is <span class=\"fl-inline\">1/\\cos^2(30^\\circ)=4/3</span>. Even perfectly radial trajectories produce a larger local scale away from the center of a flat screen.</p>"
    }
   ]
  },
