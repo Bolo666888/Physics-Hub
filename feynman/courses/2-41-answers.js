@@ -92,42 +92,82 @@ Feynman.add('2-41', 'answers', {
  "MCQ-10": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Weight the speed by the area <span class=\"fl-inline\">2\\pi r\\,dr</span> of each annulus. The mean of the parabolic profile is</p><span class=\"fl-display\">\\frac{\\bar u}{u_{\\max}}=\\frac2{R^2}\\int_0^R(1-r^2/R^2)r\\,dr.</span><p>The integral equals <span class=\"fl-inline\">R^2/2-R^2/4=R^2/4</span>, giving a ratio of one half. A uniform average over radii would give too much weight to the fast central region.</p>"
+  "why": "<p>Weight the speed by the area <span class=\"fl-inline\">2\\pi r\\,dr</span> of each annulus. The mean of the parabolic profile is</p><span class=\"fl-display\">\\frac{\\bar u}{u_{\\max}}=\\frac2{R^2}\\int_0^R(1-r^2/R^2)r\\,dr.</span><p>The integral equals <span class=\"fl-inline\">R^2/2-R^2/4=R^2/4</span>, giving a ratio of one half. A uniform average over radii would give too much weight to the fast central region.</p>",
+  "other": {
+   "A": "<p>The centerline speed is the largest value. Every annulus at positive radius has a smaller velocity, so the area mean must be lower.</p>",
+   "C": "<p>A weighted mean with positive area weights cannot exceed the largest sampled speed. Twice the mean gives the centerline value.</p>",
+   "D": "<p>Only the wall is stationary. Every interior annulus contributes positive volume flow in the direction of the pressure drop.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Scale a typical advective acceleration by <span class=\"fl-inline\">V^2/L</span>. The inertial force density has order <span class=\"fl-inline\">\\rho V^2/L</span> while the viscous term has order <span class=\"fl-inline\">\\eta V/L^2</span>. Dividing the first scale by the second yields <span class=\"fl-inline\">\\mathrm{Re}=\\rho VL/\\eta</span>.</p>"
+  "why": "<p>Scale a typical advective acceleration by <span class=\"fl-inline\">V^2/L</span>. The inertial force density has order <span class=\"fl-inline\">\\rho V^2/L</span> while the viscous term has order <span class=\"fl-inline\">\\eta V/L^2</span>. Dividing the first scale by the second yields <span class=\"fl-inline\">\\mathrm{Re}=\\rho VL/\\eta</span>.</p>",
+  "other": {
+   "A": "<p>Inertial and surface tension forces compete at a free interface. Their ratio uses surface tension, which is absent from the Reynolds number.</p>",
+   "B": "<p>A gravity-to-capillary comparison involves gravity and surface tension. The Reynolds number can characterize a completely filled pipe without either effect.</p>",
+   "C": "<p>Dividing mass by volume gives a dimensional density. The Reynolds number also needs a speed, a length and a viscosity to become dimensionless.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The Reynolds number is proportional to <span class=\"fl-inline\">\\rho</span>, <span class=\"fl-inline\">V</span> and <span class=\"fl-inline\">L</span> and inversely proportional to <span class=\"fl-inline\">\\eta</span>. For the same fluid at fixed conditions, either a greater characteristic speed or a larger body raises this ratio of inertial to viscous scales.</p>"
+  "why": "<p>The Reynolds number is proportional to <span class=\"fl-inline\">\\rho</span>, <span class=\"fl-inline\">V</span> and <span class=\"fl-inline\">L</span> and inversely proportional to <span class=\"fl-inline\">\\eta</span>. For the same fluid at fixed conditions, either a greater characteristic speed or a larger body raises this ratio of inertial to viscous scales.</p>",
+  "other": {
+   "A": "<p>Higher dynamic viscosity increases the viscous force for a given velocity profile. The ratio of inertia to viscosity decreases.</p>",
+   "B": "<p>Reducing density at fixed dynamic viscosity, speed and length reduces the inertia scale.</p>",
+   "D": "<p>With zero characteristic speed the Reynolds number based on that speed is zero for finite positive viscosity.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Use <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">V</span> to scale distance and velocity and <span class=\"fl-inline\">\\rho V^2</span> to scale pressure differences. In the absence of additional force scales, viscosity enters through <span class=\"fl-inline\">1/\\mathrm{Re}</span>. Matching the equations and data supports dynamic similarity. Forces in physical units still depend on density, speed and size.</p>"
+  "why": "<p>Use <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">V</span> to scale distance and velocity and <span class=\"fl-inline\">\\rho V^2</span> to scale pressure differences. In the absence of additional force scales, viscosity enters through <span class=\"fl-inline\">1/\\mathrm{Re}</span>. Matching the equations and data supports dynamic similarity. Forces in physical units still depend on density, speed and size.</p>",
+  "other": {
+   "B": "<p>The same force coefficient can correspond to different forces when the reference scale <span class=\"fl-inline\">\\rho V^2 L^2</span> changes.</p>",
+   "C": "<p>Near sound speed compressibility introduces another independent ratio. The question restricts the similarity argument to incompressible flows.</p>",
+   "D": "<p>Specifying one ratio cannot prescribe the same response to arbitrarily different perturbations. Matching the initial and boundary data matters.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 9,
-  "why": "<p>For steady flow, scaling the momentum equation by <span class=\"fl-inline\">\\eta V/L^2</span> leaves the advective term multiplied by <span class=\"fl-inline\">\\mathrm{Re}</span>. When this is small the leading balance is between pressure, viscous forces and any body forces. Rapidly oscillating flow needs a separate check of local inertia.</p>"
+  "why": "<p>For steady flow, scaling the momentum equation by <span class=\"fl-inline\">\\eta V/L^2</span> leaves the advective term multiplied by <span class=\"fl-inline\">\\mathrm{Re}</span>. When this is small the leading balance is between pressure, viscous forces and any body forces. Rapidly oscillating flow needs a separate check of local inertia.</p>",
+  "other": {
+   "B": "<p>Viscous stresses dominate the advective term as this ratio decreases. Removing them would eliminate a leading part of the balance.</p>",
+   "C": "<p>The slow-flow solution still has to satisfy the wall velocities and far-field or pressure conditions. Small inertia does not fix those data.</p>",
+   "D": "<p>A pressure gradient can balance viscous stress even when acceleration is negligible. Force balance remains central to the approximation.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 9,
-  "why": "<p>In creeping flow the stress scale is <span class=\"fl-inline\">\\eta V/a</span>. Multiplying by an area of order <span class=\"fl-inline\">a^2</span> gives the scale <span class=\"fl-inline\">\\eta a V</span>. The no-slip sphere solution fixes the factor <span class=\"fl-inline\">6\\pi</span>. The force points opposite to the relative motion.</p>"
+  "why": "<p>In creeping flow the stress scale is <span class=\"fl-inline\">\\eta V/a</span>. Multiplying by an area of order <span class=\"fl-inline\">a^2</span> gives the scale <span class=\"fl-inline\">\\eta a V</span>. The no-slip sphere solution fixes the factor <span class=\"fl-inline\">6\\pi</span>. The force points opposite to the relative motion.</p>",
+  "other": {
+   "A": "<p>This expression scales quadratically with speed. Creeping-flow equations are linear in the imposed velocity, so doubling that speed doubles drag.</p>",
+   "B": "<p>This has force per volume units. It estimates a viscous force density before any integration over a volume.</p>",
+   "D": "<p>An impermeable sphere with no slip generates stress gradients. The integrated drag is finite whenever there is a nonzero relative velocity.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The reference force is dynamic pressure <span class=\"fl-inline\">\\rho V^2/2</span> times the projected frontal area. A cylinder broadside to the flow projects a rectangle of width <span class=\"fl-inline\">D</span> and span <span class=\"fl-inline\">\\ell</span>. Dividing the measured drag by that force gives a dimensionless coefficient.</p>"
+  "why": "<p>The reference force is dynamic pressure <span class=\"fl-inline\">\\rho V^2/2</span> times the projected frontal area. A cylinder broadside to the flow projects a rectangle of width <span class=\"fl-inline\">D</span> and span <span class=\"fl-inline\">\\ell</span>. Dividing the measured drag by that force gives a dimensionless coefficient.</p>",
+  "other": {
+   "A": "<p>The projected area is correct, but dynamic pressure is one half of <span class=\"fl-inline\">\\rho V^2</span>. This expression would give half the stated coefficient.</p>",
+   "C": "<p>The circumference times span gives the curved wetted area. The projection along the flow is only <span class=\"fl-inline\">D\\ell</span>.</p>",
+   "D": "<p>The circular area is the projection for flow parallel to the cylinder axis. Here the span is perpendicular to the incoming velocity.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "C",
   "page": 10,
-  "why": "<p>No slip fixes the surface velocity to that of the cylinder. Away from the surface the outer fluid moves. A large derivative of tangential speed in the normal direction contributes to the curl, giving intense vorticity in the near-wall layer.</p>"
+  "why": "<p>No slip fixes the surface velocity to that of the cylinder. Away from the surface the outer fluid moves. A large derivative of tangential speed in the normal direction contributes to the curl, giving intense vorticity in the near-wall layer.</p>",
+  "other": {
+   "A": "<p>For uniform density, a smooth pressure force per mass has zero curl in the interior. To explain the sharp near-wall shear one must include the boundary condition.</p>",
+   "B": "<p>Adding a uniform translation leaves the velocity derivatives unchanged. The rapid spatial variation occurs where the fluid meets the wall.</p>",
+   "D": "<p>The inviscid slip condition permits a nonzero tangential speed at the surface. A viscous no-slip layer connects the stationary wall to the moving stream.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",

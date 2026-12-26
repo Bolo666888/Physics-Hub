@@ -125,8 +125,8 @@ Feynman.add('2-41', 'practice', {
    "page": 6,
    "prompt": "<p>What does Reynolds number compare?</p>",
    "choices": [
-    "Pressure with temperature only.",
-    "Gravity with surface tension only.",
+    "Inertial forces with surface tension forces.",
+    "Gravity with surface tension.",
     "Mass with volume.",
     "Inertial effects with viscous effects."
    ],
@@ -135,9 +135,9 @@ Feynman.add('2-41', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>How can Reynolds number be increased?</p>",
+   "prompt": "<p>Which change increases the Reynolds number when all unmentioned quantities in <span class=\"fl-inline\">\\rho VL/\\eta</span> stay fixed?</p>",
    "choices": [
-    "Increase viscosity only.",
+    "Increase the dynamic viscosity.",
     "Decrease density only.",
     "Increase characteristic speed or length at fixed fluid properties.",
     "Set speed to zero."
