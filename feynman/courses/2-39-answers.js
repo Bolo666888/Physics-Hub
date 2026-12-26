@@ -252,42 +252,82 @@ Feynman.add('2-39', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 15,
-  "why": "<p>If <span class=\"fl-inline\">A=\\nabla\\mathbf u</span> and <span class=\"fl-inline\">A^T=-A</span>, then <span class=\"fl-inline\">(A+A^T)/2=0</span>. The local first-order change is a rigid rotation, possibly together with a translation. At large rotation angles the full deformation geometry must be used.</p>"
+  "why": "<p>If <span class=\"fl-inline\">A=\\nabla\\mathbf u</span> and <span class=\"fl-inline\">A^T=-A</span>, then <span class=\"fl-inline\">(A+A^T)/2=0</span>. The local first-order change is a rigid rotation, possibly together with a translation. At large rotation angles the full deformation geometry must be used.</p>",
+  "other": {
+   "A": "<p>Two equal off-diagonal entries contribute to a shear strain. Opposite entries cancel in the symmetric average.</p>",
+   "B": "<p>A skew matrix has zero diagonal and zero trace. Its small rotation preserves volume to first order.</p>",
+   "D": "<p>The full gradient contains both strain and rotation. A purely antisymmetric gradient has only the latter at first order.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Engineering shear is the total change in a right angle and equals <span class=\"fl-inline\">2e_{xy}</span> in this convention. Half of <span class=\"fl-inline\">0.020</span> is <span class=\"fl-inline\">0.010</span>. Both are dimensionless.</p>"
+  "why": "<p>Engineering shear is the total change in a right angle and equals <span class=\"fl-inline\">2e_{xy}</span> in this convention. Half of <span class=\"fl-inline\">0.020</span> is <span class=\"fl-inline\">0.010</span>. Both are dimensionless.</p>",
+  "other": {
+   "A": "<p>This is the engineering angle. It includes the two equal off-diagonal tensor entries added together.</p>",
+   "C": "<p>This doubles the measured angle instead of inverting the relation <span class=\"fl-inline\">\\gamma=2e_{xy}</span>.</p>",
+   "D": "<p>This is the square of the angle. The tensor component depends linearly on the small shear in this problem.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Add the three normal strains. A small cube with only those stretches changes volume by a factor <span class=\"fl-inline\">(1+a)(1+b)(1+c)</span>, which to first order is <span class=\"fl-inline\">1+a+b+c</span>. Off-diagonal entries contribute only at higher orders in the determinant.</p>"
+  "why": "<p>Add the three normal strains. A small cube with only those stretches changes volume by a factor <span class=\"fl-inline\">(1+a)(1+b)(1+c)</span>, which to first order is <span class=\"fl-inline\">1+a+b+c</span>. Off-diagonal entries contribute only at higher orders in the determinant.</p>",
+  "other": {
+   "A": "<p>This product is third order and would vanish in a uniaxial extension with two fixed lateral lengths, even though the volume changes.</p>",
+   "B": "<p>This is the mean normal strain. Three equal stretches each contribute to the total fractional volume change.</p>",
+   "C": "<p>These squares have no sign information. They would predict the same volume response for extension and compression.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 17,
-  "why": "<p>In this basis <span class=\"fl-inline\">e\\mathbf e_i=e_i\\mathbf e_i</span>. Each input axis maps onto itself, so the strain matrix is diagonal. Shear entries vanish even though the diagonal extensions can all differ.</p>"
+  "why": "<p>In this basis <span class=\"fl-inline\">e\\mathbf e_i=e_i\\mathbf e_i</span>. Each input axis maps onto itself, so the strain matrix is diagonal. Shear entries vanish even though the diagonal extensions can all differ.</p>",
+  "other": {
+   "A": "<p>Diagonalization does not force degeneracy. A uniaxial extension with fixed lateral lengths has one nonzero principal strain and two zeros.</p>",
+   "B": "<p>The trace is invariant under an orthogonal basis change. A positive dilation retains its positive trace in principal axes.</p>",
+   "D": "<p>The principal directions diagonalize only the symmetric part of the gradient. A local rotation can still accompany those stretches.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The symmetric input and output index pairs each have six choices. Pair interchange makes the six-by-six matrix symmetric. It has six independent diagonal entries and fifteen independent off-diagonal entries, giving twenty-one.</p>"
+  "why": "<p>The symmetric input and output index pairs each have six choices. Pair interchange makes the six-by-six matrix symmetric. It has six independent diagonal entries and fifteen independent off-diagonal entries, giving twenty-one.</p>",
+  "other": {
+   "A": "<p>This is the unrestricted count <span class=\"fl-inline\">3^4</span>. It treats both stresses and strains as if all nine ordered components were independent.</p>",
+   "B": "<p>A general map between the six-dimensional strain and stress spaces has this count. A smooth energy identifies entries reflected across the matrix diagonal.</p>",
+   "D": "<p>Six is the number of independent entries in one symmetric second-rank tensor. The stiffness relates two such tensors.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Knowing <span class=\"fl-inline\">K</span> and <span class=\"fl-inline\">\\mu</span> fixes the two Lamé constants through <span class=\"fl-inline\">\\lambda=K-2\\mu/3</span>. Alternatively measured <span class=\"fl-inline\">Y</span> and <span class=\"fl-inline\">\\nu</span> give <span class=\"fl-inline\">K=Y/[3(1-2\\nu)]</span> and <span class=\"fl-inline\">\\mu=Y/[2(1+\\nu)]</span>. Stability requires physically admissible values.</p>"
+  "why": "<p>Knowing <span class=\"fl-inline\">K</span> and <span class=\"fl-inline\">\\mu</span> fixes the two Lamé constants through <span class=\"fl-inline\">\\lambda=K-2\\mu/3</span>. Alternatively measured <span class=\"fl-inline\">Y</span> and <span class=\"fl-inline\">\\nu</span> give <span class=\"fl-inline\">K=Y/[3(1-2\\nu)]</span> and <span class=\"fl-inline\">\\mu=Y/[2(1+\\nu)]</span>. Stability requires physically admissible values.</p>",
+  "other": {
+   "A": "<p>Density governs inertia. A single static tensile modulus leaves lateral contraction and therefore the shear and bulk response undetermined.</p>",
+   "C": "<p>Knowing a quantity fixes its reciprocal, so these two numbers provide only one independent measurement.</p>",
+   "D": "<p>With known geometry the axial stiffness is <span class=\"fl-inline\">YA/L</span>. Both measurements determine the same combination of elastic properties.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Traceless means <span class=\"fl-inline\">e_{kk}=0</span>. Its product with <span class=\"fl-inline\">\\lambda\\delta_{ij}</span> is zero. The remaining stress is <span class=\"fl-inline\">2\\mu e_{ij}</span>, which can include nonzero opposing normal stresses as well as shear.</p>"
+  "why": "<p>Traceless means <span class=\"fl-inline\">e_{kk}=0</span>. Its product with <span class=\"fl-inline\">\\lambda\\delta_{ij}</span> is zero. The remaining stress is <span class=\"fl-inline\">2\\mu e_{ij}</span>, which can include nonzero opposing normal stresses as well as shear.</p>",
+  "other": {
+   "A": "<p>Opposite normal strains can sum to zero while each is finite. The stress difference from these strains survives.</p>",
+   "B": "<p>A simple shear has zero trace and nonzero shear entries. The isotropic law returns a nonzero shear stress for positive <span class=\"fl-inline\">\\mu</span>.</p>",
+   "C": "<p>A zero sum of diagonal entries does not force the tensor to vanish. A traceless extension can still store shape-change energy.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Equal strain along three orthogonal axes changes volume while leaving the shape geometrically similar. The ratio of mean normal stress to fractional volume change is <span class=\"fl-inline\">K</span>. A uniaxial experiment with constrained sides has an additional deviatoric response.</p>"
+  "why": "<p>Equal strain along three orthogonal axes changes volume while leaving the shape geometrically similar. The ratio of mean normal stress to fractional volume change is <span class=\"fl-inline\">K</span>. A uniaxial experiment with constrained sides has an additional deviatoric response.</p>",
+  "other": {
+   "A": "<p>A volume-preserving shear directly measures the response to shape change. It leaves the hydrostatic term inactive.</p>",
+   "C": "<p>A rigid turn has zero symmetric gradient at first order. It cannot probe a stiffness without straining the material.</p>",
+   "D": "<p>Twisting a circular shaft in the small-strain limit produces shear proportional to radius. The torque probes the shear rigidity.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "B",

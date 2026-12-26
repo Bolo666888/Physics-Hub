@@ -317,10 +317,10 @@ Feynman.add('2-39', 'practice', {
    "page": 9,
    "prompt": "<p>A small positive engineering shear angle in the <span class=\"fl-inline\">xy</span> plane is <span class=\"fl-inline\">0.020</span> radians. What is the corresponding tensor strain component <span class=\"fl-inline\">e_{xy}</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">0.020</span>.",
-    "0.01.",
-    "<span class=\"fl-inline\">0.040</span>.",
-    "<span class=\"fl-inline\">0.0004</span>."
+    "<span class=\"fl-inline\">0.020</span>",
+    "<span class=\"fl-inline\">0.010</span>",
+    "<span class=\"fl-inline\">0.040</span>",
+    "<span class=\"fl-inline\">0.0004</span>"
    ],
    "section": "1"
   },
@@ -329,10 +329,10 @@ Feynman.add('2-39', 'practice', {
    "page": 9,
    "prompt": "<p>A small strain tensor has diagonal components <span class=\"fl-inline\">a,b,c</span> and may also have shear entries. What is its first-order volume strain?</p>",
    "choices": [
-    "<span class=\"fl-inline\">abc</span>.",
-    "<span class=\"fl-inline\">(a+b+c)/3</span>.",
-    "<span class=\"fl-inline\">a^2+b^2+c^2</span>.",
-    "<i>a+b+c</i>."
+    "<span class=\"fl-inline\">abc</span>",
+    "<span class=\"fl-inline\">(a+b+c)/3</span>",
+    "<span class=\"fl-inline\">a^2+b^2+c^2</span>",
+    "<span class=\"fl-inline\">a+b+c</span>"
    ],
    "section": "1"
   },
@@ -390,7 +390,7 @@ Feynman.add('2-39', 'practice', {
    "prompt": "<p>Which deformation probes the bulk modulus directly without adding a shear contribution in an isotropic solid?</p>",
    "choices": [
     "A volume-preserving simple shear.",
-    "A uniform volume change.",
+    "Equal nonzero normal strains along all three axes and no shear strain.",
     "An infinitesimal rigid rotation.",
     "Twisting a circular shaft with a pure torque."
    ],
