@@ -51,7 +51,7 @@ Feynman.add('3-10', 'lessons', [
     "body": "<p>At one separation the electronic diagonal lies <span class=\"fl-inline\">0.40\\,\\mathrm{eV}</span> below the separated-atom reference, <span class=\"fl-inline\">J=0.60\\,\\mathrm{eV}</span>, and the proton repulsion is <span class=\"fl-inline\">1.10\\,\\mathrm{eV}</span>. Find the splitting and decide whether this configuration is below dissociation.</p>",
     "heading": "Self-check - Binding versus level splitting",
     "kind": "check",
-    "answer": "<p>The splitting is <span class=\"fl-inline\">2J=1.20\\,\\mathrm{eV}</span>. The lower total energy relative to dissociation is <span class=\"fl-inline\">-0.40-0.60+1.10=+0.10\\,\\mathrm{eV}</span>. This particular separation is above threshold. Other separations still have to be tested.</p>"
+    "answer": "<p>The proton repulsion shifts the two electronic levels by the same amount. Add it to the diagonal energy, then split the pair by the coupling.</p><span class=\"fl-display\">E_{\\rm low,high}=(-0.40+1.10\\mp0.60)\\,\\mathrm{eV}=\\{0.10,1.30\\}\\,\\mathrm{eV}.</span><p>Their separation is <span class=\"fl-inline\">2J=1.20\\,\\mathrm{eV}</span>. The lower level still lies <span class=\"fl-inline\">0.10\\,\\mathrm{eV}</span> above dissociation at this separation. To decide whether a binding well exists, repeat the comparison as <span class=\"fl-inline\">R</span> varies.</p>"
    }
   ]
  },
@@ -107,7 +107,7 @@ Feynman.add('3-10', 'lessons', [
     "body": "<p>Two exchange terms have equal prefactors but mediator masses <span class=\"fl-inline\">m</span> and <span class=\"fl-inline\">2m</span>. At distance <span class=\"fl-inline\">R=2\\hbar/(mc)</span>, what is the magnitude of the heavier term relative to the lighter one?</p>",
     "heading": "Self-check - Separating the range and geometric factors",
     "kind": "check",
-    "answer": "<p>The lighter range is <span class=\"fl-inline\">\\lambda=\\hbar/(mc)</span> and the heavier range is <span class=\"fl-inline\">\\lambda/2</span>. The common <span class=\"fl-inline\">1/R</span> cancels and the ratio is <span class=\"fl-inline\">e^{-4}/e^{-2}=e^{-2}\\simeq0.135</span>. The contributions become increasingly unequal with distance.</p>"
+    "answer": "<p>Doubling the mediator mass halves the range from <span class=\"fl-inline\">\\lambda=\\hbar/(mc)</span> to <span class=\"fl-inline\">\\lambda/2</span>. At the same distance the common prefactor and <span class=\"fl-inline\">1/R</span> cancel.</p><span class=\"fl-display\">\\frac{|V_{2m}(R)|}{|V_m(R)|}=\\frac{e^{-2R/\\lambda}}{e^{-R/\\lambda}}=e^{-R/\\lambda}.</span><p>At <span class=\"fl-inline\">R=2\\lambda</span> the ratio is <span class=\"fl-inline\">e^{-2}\\simeq0.135</span>. Each additional distance <span class=\"fl-inline\">\\lambda</span> reduces this ratio by another factor of <span class=\"fl-inline\">e</span>.</p>"
    }
   ]
  },
@@ -163,7 +163,7 @@ Feynman.add('3-10', 'lessons', [
     "body": "<p>Suppose <span class=\"fl-inline\">|S|=1/2</span>. What are the squared norms of the two unnormalized spatial sums? What fails if the orbitals are made identical?</p>",
     "heading": "Self-check - The effect of orbital overlap",
     "kind": "check",
-    "answer": "<p>The squared norms are <span class=\"fl-inline\">2(1+1/4)=5/2</span> and <span class=\"fl-inline\">2(1-1/4)=3/2</span>. With identical orbitals the antisymmetric numerator vanishes and its squared norm is zero. It cannot supply a triplet spatial state in that limit.</p>"
+    "answer": "<p>For normalized orbitals <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span>, the exchange overlap is <span class=\"fl-inline\">\\langle AB|BA\\rangle=\\langle A|B\\rangle\\langle B|A\\rangle=|S|^2</span>. The two cross terms therefore have the same magnitude.</p><span class=\"fl-display\">\\big\\|\\,|AB\\rangle\\pm|BA\\rangle\\,\\big\\|^2=2\\pm2|S|^2=2\\pm\\frac12.</span><p>The symmetric sum has squared norm <span class=\"fl-inline\">5/2</span> and the antisymmetric difference <span class=\"fl-inline\">3/2</span>. Identical orbitals give <span class=\"fl-inline\">|S|=1</span> and a zero antisymmetric vector. It cannot be normalized to supply the spatial part of a triplet.</p>"
    }
   ]
  },
@@ -219,7 +219,7 @@ Feynman.add('3-10', 'lessons', [
     "body": "<p>In this two-configuration model take <span class=\"fl-inline\">S=1/3</span>, <span class=\"fl-inline\">H_0=0</span> and <span class=\"fl-inline\">h=-1\\,\\mathrm{eV}</span>. Which combination is lower and what is the gap? Why would simply doubling <span class=\"fl-inline\">|h|</span> miss it?</p>",
     "heading": "Self-check - Energy with overlapping configurations",
     "kind": "check",
-    "answer": "<p>The symmetric energy is <span class=\"fl-inline\">-1/(1+1/3)=-0.75\\,\\mathrm{eV}</span> and the antisymmetric energy is <span class=\"fl-inline\">1/(1-1/3)=1.50\\,\\mathrm{eV}</span>. The gap is <span class=\"fl-inline\">2.25\\,\\mathrm{eV}</span>. Doubling <span class=\"fl-inline\">|h|</span> would assume orthogonal configurations.</p>"
+    "answer": "<p>Each combination has its own normalization because the configurations overlap. Divide the corresponding Hamiltonian expectation by the squared norm.</p><span class=\"fl-display\">E_+=\\frac{-1}{1+1/3}\\,\\mathrm{eV}=-0.75\\,\\mathrm{eV},\\qquad E_-=\\frac{1}{1-1/3}\\,\\mathrm{eV}=1.50\\,\\mathrm{eV}.</span><p>The symmetric combination is lower. Subtracting gives <span class=\"fl-inline\">E_--E_+=2.25\\,\\mathrm{eV}</span>. The estimate <span class=\"fl-inline\">2|h|=2.00\\,\\mathrm{eV}</span> sets both denominators to unity and loses the overlap correction.</p>"
    }
   ]
  },
