@@ -382,42 +382,82 @@ Feynman.add('2-03', 'answers', {
  "MCQ-39": {
   "answer": "C",
   "page": 29,
-  "why": "<p>A closed curve can be contracted within this region. Zero curl then gives zero circulation around every such loop. The integral from a fixed reference point to <span class=\"fl-inline\">P</span> has the same value on all allowed paths, so it defines a single-valued <span class=\"fl-inline\">\\psi(P)</span> with <span class=\"fl-inline\">\\mathbf A=\\nabla\\psi</span>. The reference value fixes the additive constant.</p>"
+  "why": "<p>A closed curve can be contracted within this region. Zero curl then gives zero circulation around every such loop. The integral from a fixed reference point to <span class=\"fl-inline\">P</span> has the same value on all allowed paths, so it defines a single-valued <span class=\"fl-inline\">\\psi(P)</span> with <span class=\"fl-inline\">\\mathbf A=\\nabla\\psi</span>. The reference value fixes the additive constant.</p>",
+  "other": {
+   "A": "<p>The gradient of <span class=\"fl-inline\">x</span> is a constant nonzero vector with zero curl everywhere.</p>",
+   "B": "<p>The gradient of <span class=\"fl-inline\">x^2</span> has zero curl but divergence <span class=\"fl-inline\">2</span>. These operations test different derivatives.</p>",
+   "D": "<p>A uniform field normal to a flat disk gives nonzero flux through it even though all field derivatives vanish.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Take the nonzero uniform field <span class=\"fl-inline\">\\mathbf A=\\hat{\\mathbf x}</span>. This is <span class=\"fl-inline\">\\nabla x</span>, so its line integral is <span class=\"fl-inline\">x_{\\rm end}-x_{\\rm start}</span>. That difference vanishes on every loop even though the field never vanishes. For a general curl-free field, contractible loops in the smooth region likewise have zero circulation.</p>"
+  "why": "<p>Take the nonzero uniform field <span class=\"fl-inline\">\\mathbf A=\\hat{\\mathbf x}</span>. This is <span class=\"fl-inline\">\\nabla x</span>, so its line integral is <span class=\"fl-inline\">x_{\\rm end}-x_{\\rm start}</span>. That difference vanishes on every loop even though the field never vanishes. For a general curl-free field, contractible loops in the smooth region likewise have zero circulation.</p>",
+  "other": {
+   "A": "<p>Each sufficiently small circle bounds a disk within the smooth region. Stokes' theorem then gives zero circulation if curl vanishes.</p>",
+   "C": "<p>An exact retracing negates each step of the original integral for any fixed field. The sum is always zero.</p>",
+   "D": "<p>If the curl vector is zero, every projection onto a disk normal must also be zero.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 30,
-  "why": "<p>For any volume contained in the smooth region, the divergence theorem gives</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf A\\cdot d\\mathbf a=\\int_V 0\\,dV=0.</span><p>Outflow balances inflow. A uniform stream, for example, enters one face of a box and leaves the opposite one. Locally a smooth divergence-free field can be written as the curl of a vector potential.</p>"
+  "why": "<p>For any volume contained in the smooth region, the divergence theorem gives</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf A\\cdot d\\mathbf a=\\int_V 0\\,dV=0.</span><p>Outflow balances inflow. A uniform stream, for example, enters one face of a box and leaves the opposite one. Locally a smooth divergence-free field can be written as the curl of a vector potential.</p>",
+  "other": {
+   "B": "<p>Uniform flow across the box gives nonzero entry and exit fluxes on two faces without a local source.</p>",
+   "C": "<p>Straight streamlines of a constant field can enter through one face and leave through the opposite face.</p>",
+   "D": "<p>Rigid rotation <span class=\"fl-inline\">(-y,x,0)</span> has zero divergence and nonzero curl. Such a field cannot be a gradient.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 31,
-  "why": "<p>The top face has outward normal <span class=\"fl-inline\">+\\hat{\\mathbf z}</span>, so its flux is <span class=\"fl-inline\">BS</span>. The bottom contributes <span class=\"fl-inline\">-BS</span>, and the vertical sides contribute zero. This accounts for zero net flux without imposing zero flux on the open top face.</p>"
+  "why": "<p>The top face has outward normal <span class=\"fl-inline\">+\\hat{\\mathbf z}</span>, so its flux is <span class=\"fl-inline\">BS</span>. The bottom contributes <span class=\"fl-inline\">-BS</span>, and the vertical sides contribute zero. This accounts for zero net flux without imposing zero flux on the open top face.</p>",
+  "other": {
+   "A": "<p>The top has upward normal parallel to the field. It contributes <span class=\"fl-inline\">BS</span> even though the sum over the box vanishes.</p>",
+   "C": "<p>This adds the absolute top and bottom contributions. The bottom normal points down, so its signed contribution is <span class=\"fl-inline\">-BS</span>.</p>",
+   "D": "<p>The field crosses the top in the outward direction, and an equal amount enters through the opposite face. The total drops to zero.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 31,
-  "why": "<p>On the circle the field is tangent and has magnitude <span class=\"fl-inline\">1/R</span>. Its direction follows the positive traversal. The factor of <span class=\"fl-inline\">R</span> in arc length cancels the radial dependence.</p><span class=\"fl-display\">\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell=\\int_0^{2\\pi}\\frac1R R\\,d\\phi=2\\pi.</span><p>The curl vanishes off the axis, but the disk bounded by this loop crosses the excluded axis.</p>"
+  "why": "<p>On the circle the field is tangent and has magnitude <span class=\"fl-inline\">1/R</span>. Its direction follows the positive traversal. The factor of <span class=\"fl-inline\">R</span> in arc length cancels the radial dependence.</p><span class=\"fl-display\">\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell=\\int_0^{2\\pi}\\frac1R R\\,d\\phi=2\\pi.</span><p>The curl vanishes off the axis, but the disk bounded by this loop crosses the excluded axis.</p>",
+  "other": {
+   "A": "<p>The plane disk contains an excluded point. Local zero curl away from the axis does not make the integral around this loop vanish.</p>",
+   "B": "<p>This is just the circumference. The field strength on that circle is <span class=\"fl-inline\">1/R</span>.</p>",
+   "C": "<p>This keeps the field factor <span class=\"fl-inline\">1/R</span> and integrates over angle alone. The arc element is <span class=\"fl-inline\">R\\,d\\phi</span>.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "D",
   "page": 32,
-  "why": "<p>A loop winding once around the excluded axis cannot bound a surface lying wholly in the smooth domain. Cut a small hole in the disk instead. The annulus has an inner boundary with the opposite traversal. Its circulation cancels the outer one, consistent with zero curl on the annulus.</p>"
+  "why": "<p>A loop winding once around the excluded axis cannot bound a surface lying wholly in the smooth domain. Cut a small hole in the disk instead. The annulus has an inner boundary with the opposite traversal. Its circulation cancels the outer one, consistent with zero curl on the annulus.</p>",
+  "other": {
+   "A": "<p>Stokes' theorem also permits curved surfaces and nonplanar boundary loops. The field must be regular on the spanning surface.</p>",
+   "B": "<p>Circulation integrates the tangential component. A purely azimuthal vortex has zero radial field and can still give a finite circulation.</p>",
+   "C": "<p>Reversing traversal sends a nonzero circulation to its negative, preserving the magnitude.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 33,
-  "why": "<p>A sphere of radius <span class=\"fl-inline\">R</span> has area <span class=\"fl-inline\">4\\pi R^2</span> and normal field <span class=\"fl-inline\">C/R^2</span>. The factors of <span class=\"fl-inline\">R</span> cancel, giving <span class=\"fl-inline\">4\\pi C</span>. The zero ordinary divergence at positive radius implies equal fluxes on concentric spheres. It does not tell us the flux through a sphere enclosing the undefined origin is zero.</p>"
+  "why": "<p>A sphere of radius <span class=\"fl-inline\">R</span> has area <span class=\"fl-inline\">4\\pi R^2</span> and normal field <span class=\"fl-inline\">C/R^2</span>. The factors of <span class=\"fl-inline\">R</span> cancel, giving <span class=\"fl-inline\">4\\pi C</span>. The zero ordinary divergence at positive radius implies equal fluxes on concentric spheres. It does not tell us the flux through a sphere enclosing the undefined origin is zero.</p>",
+  "other": {
+   "A": "<p>The singularity at the center prevents using zero ordinary divergence throughout the ball. The outward normal component is positive over the entire sphere.</p>",
+   "C": "<p>The missing area factor <span class=\"fl-inline\">R^2</span> cancels the radial falloff when the field is integrated over the sphere.</p>",
+   "D": "<p>Multiplying by the sphere area alone treats the normal field as <span class=\"fl-inline\">C</span> at every radius. It actually falls as <span class=\"fl-inline\">C/R^2</span>.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 33,
-  "why": "<p>Excise a smaller sphere of radius <span class=\"fl-inline\">a</span>. For the remaining material the inner normal is <span class=\"fl-inline\">-\\hat{\\mathbf r}</span>, so the inner contribution is <span class=\"fl-inline\">-(C/a^2)4\\pi a^2=-4\\pi C</span>. This cancels the outer flux. It stays finite as <span class=\"fl-inline\">a</span> shrinks because the field diverges just fast enough to offset the shrinking area.</p>"
+  "why": "<p>Excise a smaller sphere of radius <span class=\"fl-inline\">a</span>. For the remaining material the inner normal is <span class=\"fl-inline\">-\\hat{\\mathbf r}</span>, so the inner contribution is <span class=\"fl-inline\">-(C/a^2)4\\pi a^2=-4\\pi C</span>. This cancels the outer flux. It stays finite as <span class=\"fl-inline\">a</span> shrinks because the field diverges just fast enough to offset the shrinking area.</p>",
+  "other": {
+   "B": "<p>This is the outward flux for the removed ball. The shell's normal on that same interface points in the opposite direction.</p>",
+   "C": "<p>Shrinking the hole decreases its area as <span class=\"fl-inline\">a^2</span>, but the field grows as <span class=\"fl-inline\">1/a^2</span>. The product stays finite and nonzero.</p>",
+   "D": "<p>The local field diverges near the origin, while its integral over the shrinking spherical area remains bounded.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "A",
