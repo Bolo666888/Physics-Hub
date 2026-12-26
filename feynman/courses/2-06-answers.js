@@ -322,42 +322,82 @@ Feynman.add('2-06', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Every point of the plane is the same distance from the source and its reflected point. Opposite charges give equal and opposite potentials there. The image lies below the plane, so the upper half-space contains only the real charge singularity.</p>"
+  "why": "<p>Every point of the plane is the same distance from the source and its reflected point. Opposite charges give equal and opposite potentials there. The image lies below the plane, so the upper half-space contains only the real charge singularity.</p>",
+  "other": {
+   "B": "<p>Equal distances and equal signs make the potentials add at every point of the plane.</p>",
+   "C": "<p>A point charge on the boundary creates a singular potential there. The grounded plane must be at zero voltage everywhere.</p>",
+   "D": "<p>The external charge still produces a field. Grounding allows the conductor to exchange charge to maintain its specified voltage.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The two distances to the observation point are equal. With the same sign the two potentials add, giving <span class=\"fl-inline\">2kq/\\sqrt{s^2+a^2}</span>. This value varies along the plane, so even subtracting a single constant cannot make the plane an equipotential. Changing the image sign cancels the potential everywhere on it.</p>"
+  "why": "<p>The two distances to the observation point are equal. With the same sign the two potentials add, giving <span class=\"fl-inline\">2kq/\\sqrt{s^2+a^2}</span>. This value varies along the plane, so even subtracting a single constant cannot make the plane an equipotential. Changing the image sign cancels the potential everywhere on it.</p>",
+  "other": {
+   "B": "<p>Cancellation would require opposite signs. The proposed charges are both positive.</p>",
+   "C": "<p>The separation <span class=\"fl-inline\">2a</span> measures the distance from one source to the other. The observation point on the plane is at a different distance.</p>",
+   "D": "<p>This gives zero at <span class=\"fl-inline\">s=0</span>. Directly below the source the two positive contributions each equal <span class=\"fl-inline\">kq/a</span>.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The actual charge is at <span class=\"fl-inline\">z=a</span> and the image at <span class=\"fl-inline\">z=-a</span>. Subtraction gives <span class=\"fl-inline\">a-(-a)=2a</span>. The factor of two in distance becomes a factor of four in the force denominator because the Coulomb magnitude varies as inverse distance squared.</p>"
+  "why": "<p>The actual charge is at <span class=\"fl-inline\">z=a</span> and the image at <span class=\"fl-inline\">z=-a</span>. Subtraction gives <span class=\"fl-inline\">a-(-a)=2a</span>. The factor of two in distance becomes a factor of four in the force denominator because the Coulomb magnitude varies as inverse distance squared.</p>",
+  "other": {
+   "A": "<p>This is the distance to the conducting surface. The effective source of the induced field lies the same distance behind it.</p>",
+   "C": "<p>The plane bisects the line joining the real and image charges. The given height is already half the full separation.</p>",
+   "D": "<p>The reflected source coincides with the real one only in the excluded limit <span class=\"fl-inline\">a=0</span>.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The external charge feels the field of the induced charge, represented by a single opposite image. The separation is <span class=\"fl-inline\">2a</span>, so the force has magnitude <span class=\"fl-inline\">kq^2/(4a^2)</span> and points toward the plane. Reversing <span class=\"fl-inline\">q</span> reverses the induced charge as well, preserving attraction.</p>"
+  "why": "<p>The external charge feels the field of the induced charge, represented by a single opposite image. The separation is <span class=\"fl-inline\">2a</span>, so the force has magnitude <span class=\"fl-inline\">kq^2/(4a^2)</span> and points toward the plane. Reversing <span class=\"fl-inline\">q</span> reverses the induced charge as well, preserving attraction.</p>",
+  "other": {
+   "A": "<p>This places the image at the nearest point of the metal. Reflection puts it another distance <span class=\"fl-inline\">a</span> behind the plane.</p>",
+   "B": "<p>The image has the opposite sign for either choice of <span class=\"fl-inline\">q</span>. The force points downward toward the conductor.</p>",
+   "C": "<p>Doubling the separation divides the Coulomb force by four. A factor of two alone misses the square.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 24,
-  "why": "<p>A large hemisphere above the plane encloses the real charge. Far from the origin the real charge and its image have dipole behavior. Their field falls as <span class=\"fl-inline\">1/r^3</span>, so the curved-surface flux tends to zero. All the remaining outward flux crosses the flat base into the conductor, giving total induced charge <span class=\"fl-inline\">-q</span> on the plane.</p>"
+  "why": "<p>A large hemisphere above the plane encloses the real charge. Far from the origin the real charge and its image have dipole behavior. Their field falls as <span class=\"fl-inline\">1/r^3</span>, so the curved-surface flux tends to zero. All the remaining outward flux crosses the flat base into the conductor, giving total induced charge <span class=\"fl-inline\">-q</span> on the plane.</p>",
+  "other": {
+   "B": "<p>The normal field just above the plane points into it for a positive external charge. The induced surface density then has the opposite sign.</p>",
+   "C": "<p>A grounded conductor can draw charge from its reservoir. Its induced surface charge need not sum to zero.</p>",
+   "D": "<p>The field of the source and image together crosses the plane. Counting the downward flux of the real charge alone misses the image contribution.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 24,
-  "why": "<p>The sign is negative for a positive external charge. Integrating the given surface density over annuli of radius <span class=\"fl-inline\">s</span> and width <span class=\"fl-inline\">ds</span> gives</p><span class=\"fl-display\">Q(b)=-qa\\int_0^b\\frac{s\\,ds}{(s^2+a^2)^{3/2}}</span><span class=\"fl-display\">=-q\\left(1-\\frac{a}{\\sqrt{a^2+b^2}}\\right).</span><p>At <span class=\"fl-inline\">b=\\sqrt3a</span> the square root equals <span class=\"fl-inline\">2a</span>, so the disk contains half the total induced charge. As <span class=\"fl-inline\">b</span> tends to infinity the total tends to <span class=\"fl-inline\">-q</span>.</p>"
+  "why": "<p>The sign is negative for a positive external charge. Integrating the given surface density over annuli of radius <span class=\"fl-inline\">s</span> and width <span class=\"fl-inline\">ds</span> gives</p><span class=\"fl-display\">Q(b)=-qa\\int_0^b\\frac{s\\,ds}{(s^2+a^2)^{3/2}}</span><span class=\"fl-display\">=-q\\left(1-\\frac{a}{\\sqrt{a^2+b^2}}\\right).</span><p>At <span class=\"fl-inline\">b=\\sqrt3a</span> the square root equals <span class=\"fl-inline\">2a</span>, so the disk contains half the total induced charge. As <span class=\"fl-inline\">b</span> tends to infinity the total tends to <span class=\"fl-inline\">-q</span>.</p>",
+  "other": {
+   "B": "<p>The density is negative at every radius, so the disk cannot contain positive net charge.</p>",
+   "C": "<p>This includes the whole plane. The density extends outside the disk, where the remaining induced charge lies.</p>",
+   "D": "<p>The magnitude accounts for the correct fraction of the plane, but the density has a minus sign.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 25,
-  "why": "<p>For a surface point at polar angle <span class=\"fl-inline\">\\theta</span>, the real distance squared is <span class=\"fl-inline\">R^2+a^2-2Ra\\cos\\theta</span>. The image at <span class=\"fl-inline\">b=R^2/a</span> gives a squared distance exactly <span class=\"fl-inline\">R^2/a^2</span> times as large. The ratio is independent of angle and the image lies inside the metal.</p>"
+  "why": "<p>For a surface point at polar angle <span class=\"fl-inline\">\\theta</span>, the real distance squared is <span class=\"fl-inline\">R^2+a^2-2Ra\\cos\\theta</span>. The image at <span class=\"fl-inline\">b=R^2/a</span> gives a squared distance exactly <span class=\"fl-inline\">R^2/a^2</span> times as large. The ratio is independent of angle and the image lies inside the metal.</p>",
+  "other": {
+   "A": "<p>A point at <span class=\"fl-inline\">a^2/R</span> lies beyond the real source and would introduce a spurious singularity into the exterior solution.</p>",
+   "C": "<p>A central image adds the same potential everywhere on the sphere. It cannot cancel the angular variation from a nearby charge.</p>",
+   "D": "<p>A point image on the sphere would give an infinite potential at one point on a zero-voltage boundary.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 25,
-  "why": "<p>The image distance <span class=\"fl-inline\">b</span> from the center satisfies <span class=\"fl-inline\">ab=R^2</span>. Putting <span class=\"fl-inline\">a=3R</span> gives <span class=\"fl-inline\">b=R/3</span>, smaller than <span class=\"fl-inline\">R</span>. Using <span class=\"fl-inline\">a^2/R</span> would put an unphysical singularity outside the sphere.</p>"
+  "why": "<p>The image distance <span class=\"fl-inline\">b</span> from the center satisfies <span class=\"fl-inline\">ab=R^2</span>. Putting <span class=\"fl-inline\">a=3R</span> gives <span class=\"fl-inline\">b=R/3</span>, smaller than <span class=\"fl-inline\">R</span>. Using <span class=\"fl-inline\">a^2/R</span> would put an unphysical singularity outside the sphere.</p>",
+  "other": {
+   "A": "<p>This is <span class=\"fl-inline\">a^2/R</span> and lies outside the sphere. The inversion point must be inside.</p>",
+   "B": "<p>The source itself is at this distance. Its image must lie on the interior segment of the same radius.</p>",
+   "D": "<p>This squares the ratio <span class=\"fl-inline\">R/a</span>. Inversion requires only one factor of <span class=\"fl-inline\">R/a</span> multiplying <span class=\"fl-inline\">R</span>.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "B",
