@@ -107,7 +107,7 @@ Feynman.add('1-39', 'lessons', [
     "answer": "<p>Yes. Both have the same mean translational kinetic energy at equilibrium. Since <span class=\"fl-inline\">m\\langle v^2\\rangle=3kT</span>, the heavier xenon atoms have a smaller mean squared speed. Individual speeds fluctuate, so a particular xenon atom can still outrun a particular helium atom.</p>"
    },
    {
-    "heading": "Worked example - Isotropy without thermal equilibrium",
+    "heading": "Worked example 8A - Isotropy without thermal equilibrium",
     "kind": "example",
     "body": "<p>Prepare two dilute populations with masses <span class=\"fl-inline\">m</span> and <span class=\"fl-inline\">3m</span>. Every particle initially has speed <span class=\"fl-inline\">u</span>, with directions chosen independently and uniformly over the sphere. Does the absence of a preferred laboratory direction force <span class=\"fl-inline\">\\langle\\mathbf w\\cdot\\mathbf V\\rangle=0</span>?</p><p><b>Solution.</b> The cross term averages to zero by independence. Insert the fixed speeds into the expansion above.</p><span class=\"fl-display\">\\langle\\mathbf w\\cdot\\mathbf V\\rangle</span><span class=\"fl-display\">=\\frac{mu^2-3mu^2}{4m}=-\\frac{u^2}{2}.</span><p>The heavy particles start with three times the kinetic energy per particle. All laboratory directions are equivalent, yet the relative velocity tends to point against the center-of-mass motion. The ensemble fails the equilibrium test.</p>"
    },

@@ -317,7 +317,7 @@ Feynman.add('1-37', 'lessons', [
     "answer": "<p>No. Prepare many copies of the same state. Measure position on one set and momentum on another. The standard deviations of these two distributions obey the inequality even in the ideal limit of negligible instrumental error.</p>"
    },
    {
-    "heading": "Worked example - A packet spreads while its momentum width stays fixed",
+    "heading": "Worked example 16A - A packet spreads while its momentum width stays fixed",
     "kind": "example",
     "body": "<p>A free particle starts in a minimum-uncertainty Gaussian packet of position width <span class=\"fl-inline\">\\sigma</span> and momentum width <span class=\"fl-inline\">\\hbar/(2\\sigma)</span>. Initially the position and momentum fluctuations have zero symmetrized covariance, meaning their mixed term in the variance vanishes. How wide is the packet after <span class=\"fl-inline\">t_0=2m\\sigma^2/\\hbar</span>?</p><p><b>Solution.</b> Without a force each momentum component keeps its weight. The position evolves as <span class=\"fl-inline\">x(t)=x(0)+p_x(0)t/m</span>, so the two uncorrelated contributions add in variance.</p><span class=\"fl-display\">(\\Delta x(t))^2=\\sigma^2+\\frac{t^2}{m^2}(\\Delta p_x)^2</span><span class=\"fl-display\">=\\sigma^2\\left[1+\\left(\\frac{t}{t_0}\\right)^2\\right].</span><p>At <span class=\"fl-inline\">t=t_0</span> the width is <span class=\"fl-inline\">\\sqrt2\\,\\sigma</span> and the momentum spread is still <span class=\"fl-inline\">\\hbar/(2\\sigma)</span>. Their product has increased to <span class=\"fl-inline\">\\hbar/\\sqrt2</span>. The later state obeys the same inequality even though it no longer attains equality.</p>"
    },

@@ -74,7 +74,7 @@ Feynman.add('1-33', 'lessons', [
     "answer": "<p><b>Answer.</b> Electromagnetic radiation is transverse. The acceleration component perpendicular to the observation direction generates the radiative field; along the acceleration axis that component is zero.</p>"
    },
    {
-    "heading": "Worked Example · Inferring a scattering angle from an analyzer",
+    "heading": "Worked Example 4A · Inferring a scattering angle from an analyzer",
     "kind": "example",
     "body": "<p>With an unpolarized incident beam, an ideal rotating analyzer on the scattered light gives maximum and minimum readings of <span class=\"fl-inline\">9.00</span> and <span class=\"fl-inline\">3.00\\ \\mathrm{mW/m^2}</span>. What scattering angles fit a single isotropic dipole? Find the degree of linear polarization.</p><p><b>Solution.</b> The maximum selects light perpendicular to the scattering plane. The parallel component is weaker by <span class=\"fl-inline\">\\cos^2\\Theta</span>.</p><span class=\"fl-display\">\\cos^2\\Theta=\\frac{I_{\\min}}{I_{\\max}}=\\frac13.</span><p>Taking both signs of the square root gives <span class=\"fl-inline\">\\Theta\\approx54.7^\\circ</span> or <span class=\"fl-inline\">125.3^\\circ</span>. The relative intensity difference gives</p><span class=\"fl-display\">P_L=\\frac{I_{\\max}-I_{\\min}}{I_{\\max}+I_{\\min}}=\\frac{9-3}{9+3}=0.500.</span><p>The analyzer contrast alone cannot distinguish forward from backward scattering because the cosine is squared.</p>"
    },
