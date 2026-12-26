@@ -440,14 +440,14 @@ Feynman.add('2-35', 'practice', {
     "It diverges like <span class=\"fl-inline\">\\mu B/(k_BT)</span>.",
     "It approaches zero because there are two states.",
     "It approaches one half because the spin is one half.",
-    "<i>M/(Nμ)</i> approaches one."
+    "<span class=\"fl-inline\">M/(N\\mu)</span> approaches one."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>For independent magnetic moments with general angular-momentum quantum number <span class=\"fl-inline\">j</span> and a linear Zeeman ladder, what function gives their equilibrium normalized magnetization?</p>",
+   "prompt": "<p>For independent magnetic moments with finite angular momentum <span class=\"fl-inline\">j&gt;0</span> and nonzero linear Zeeman splitting, what function gives the equilibrium magnetization normalized by the saturation value?</p>",
    "choices": [
     "A Langevin function from a continuous distribution for every finite <span class=\"fl-inline\">j</span>.",
     "A single exponential with no saturation limit.",
@@ -462,7 +462,7 @@ Feynman.add('2-35', 'practice', {
    "prompt": "<p>In a simple Curie–Weiss description, how do interactions modify the temperature denominator of the paramagnetic law <span class=\"fl-inline\">\\chi=C/T</span>?</p>",
    "choices": [
     "The denominator becomes <span class=\"fl-inline\">T^2</span> for every material.",
-    "The denominator becomes <i>T-Θ</i>.",
+    "The denominator becomes <span class=\"fl-inline\">T-\\Theta</span>.",
     "The denominator becomes <span class=\"fl-inline\">1/T</span> at all temperatures.",
     "The temperature dependence disappears whenever moments interact."
    ],
@@ -486,9 +486,9 @@ Feynman.add('2-35', 'practice', {
    "prompt": "<p>Why should a quoted value of the magnetic susceptibility state whether the response is measured relative to <span class=\"fl-inline\">B</span> or to <span class=\"fl-inline\">H</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">H</span> both have units of tesla but must have opposite signs.",
-    "The convention determines whether the sample contains electrons.",
-    "Some treatments use <i>M/B</i> while SI commonly uses <i>M/H</i>, so numerical units and factors differ.",
-    "<span class=\"fl-inline\">M/B</span> is always numerically identical to <span class=\"fl-inline\">M/H</span> in SI."
+    "Only sample shape affects the conversion and it disappears for a homogeneous specimen.",
+    "The ratios <span class=\"fl-inline\">M/B</span> and <span class=\"fl-inline\">M/H</span> have different dimensions and numerical values in SI.",
+    "<span class=\"fl-inline\">M/B</span> always equals <span class=\"fl-inline\">M/H</span> numerically in SI."
    ],
    "section": "4"
   },

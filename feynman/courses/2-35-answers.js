@@ -342,42 +342,82 @@ Feynman.add('2-35', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 21,
-  "why": "<p>If an interaction mixes the projection basis, the actual levels can contain components linked by an allowed matrix element. Multiple interactions with a strong drive can also connect states through intermediate projections. These effects change the assumptions of the original rule.</p>"
+  "why": "<p>If an interaction mixes the projection basis, the actual levels can contain components linked by an allowed matrix element. Multiple interactions with a strong drive can also connect states through intermediate projections. These effects change the assumptions of the original rule.</p>",
+  "other": {
+   "A": "<p>More independent atoms give more trials. A vanishing single-atom transition matrix element stays zero for the specified drive.</p>",
+   "C": "<p>Changing units rescales numerical labels without changing a physical level or a matrix element of the interaction.</p>",
+   "D": "<p>Enlarging the detector can collect more particles from existing paths. A new transition needs a coupling between the internal states.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The total moment is unchanged while the denominator of <span class=\"fl-inline\">\\mathbf M=\\boldsymbol\\mu_{\\rm total}/V</span> halves. Magnetization doubles. Equivalently the moment number density has doubled.</p>"
+  "why": "<p>The total moment is unchanged while the denominator of <span class=\"fl-inline\">\\mathbf M=\\boldsymbol\\mu_{\\rm total}/V</span> halves. Magnetization doubles. Equivalently the moment number density has doubled.</p>",
+  "other": {
+   "B": "<p>Halving the volume at fixed total moment increases the number of aligned moments per volume. A decrease would require a different change in the numerator.</p>",
+   "C": "<p>This identifies the total moment correctly but leaves out the volume in the definition of magnetization.</p>",
+   "D": "<p>No atomic moment changes in this compression. Only the density changes, by a factor of two.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 22,
-  "why": "<p>The upper state has population smaller by the factor <span class=\"fl-inline\">e^{-2\\mu B/(k_BT)}</span>. As this ratio vanishes nearly every moment contributes <span class=\"fl-inline\">+\\mu</span>. The normalized magnetization saturates at one.</p>"
+  "why": "<p>The upper state has population smaller by the factor <span class=\"fl-inline\">e^{-2\\mu B/(k_BT)}</span>. As this ratio vanishes nearly every moment contributes <span class=\"fl-inline\">+\\mu</span>. The normalized magnetization saturates at one.</p>",
+  "other": {
+   "A": "<p>The linear approximation holds at small thermal bias. Extrapolating it to large bias would let an atom contribute more than its largest possible projection.</p>",
+   "B": "<p>Two states cancel when equally populated. At large positive field-to-temperature ratio their populations are strongly unequal.</p>",
+   "C": "<p>The projection magnitude <span class=\"fl-inline\">\\mu</span> already includes the spin-half factor. Dividing by <span class=\"fl-inline\">N\\mu</span> normalizes the fully polarized state to unity.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The partition sum now contains <span class=\"fl-inline\">2j+1</span> projection weights. Taking its logarithmic field derivative and normalizing by the saturation moment gives the Brillouin function <span class=\"fl-inline\">B_j</span>. For <span class=\"fl-inline\">j=1/2</span> this reduces to the hyperbolic tangent with the usual saturation-moment argument.</p>"
+  "why": "<p>The partition sum now contains <span class=\"fl-inline\">2j+1</span> projection weights. Taking its logarithmic field derivative and normalizing by the saturation moment gives the Brillouin function <span class=\"fl-inline\">B_j</span>. For <span class=\"fl-inline\">j=1/2</span> this reduces to the hyperbolic tangent with the usual saturation-moment argument.</p>",
+  "other": {
+   "A": "<p>The Langevin average treats orientations as continuous. For a fixed finite multiplet the allowed projections form a discrete list.</p>",
+   "B": "<p>A single Boltzmann weight can grow without bound. Dividing by the sum of all weights keeps the mean projection bounded.</p>",
+   "D": "<p>The difference of two thermal weights gives a hyperbolic sine in the doublet case. Dividing by their sum is essential even for that simplest multiplet.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 23,
-  "why": "<p>A mean field proportional to the magnetization gives <span class=\"fl-inline\">M=(C/T)(H+\\lambda M)</span>. Solving for <span class=\"fl-inline\">M/H</span> produces <span class=\"fl-inline\">C/(T-C\\lambda)</span>. The scale <span class=\"fl-inline\">\\Theta=C\\lambda</span> encodes the interaction within this approximation, valid in the paramagnetic regime.</p>"
+  "why": "<p>A mean field proportional to the magnetization gives <span class=\"fl-inline\">M=(C/T)(H+\\lambda M)</span>. Solving for <span class=\"fl-inline\">M/H</span> produces <span class=\"fl-inline\">C/(T-C\\lambda)</span>. The scale <span class=\"fl-inline\">\\Theta=C\\lambda</span> encodes the interaction within this approximation, valid in the paramagnetic regime.</p>",
+  "other": {
+   "A": "<p>A molecular field proportional to magnetization produces a linear term when solving for susceptibility. It shifts the temperature scale without squaring it.</p>",
+   "C": "<p>A reciprocal temperature in the denominator would make susceptibility grow with temperature. The Curie limit at high temperature has the opposite behavior.</p>",
+   "D": "<p>The molecular field changes the degree of alignment. Thermal redistribution of moments still enters the result.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 24,
-  "why": "<p>The relative population bias depends on the Zeeman energy compared with thermal energy. Increasing <span class=\"fl-inline\">B/T</span> reduces the probability of occupying unfavorable states. Scaling both <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">T</span> by the same factor leaves the ideal distribution unchanged.</p>"
+  "why": "<p>The relative population bias depends on the Zeeman energy compared with thermal energy. Increasing <span class=\"fl-inline\">B/T</span> reduces the probability of occupying unfavorable states. Scaling both <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">T</span> by the same factor leaves the ideal distribution unchanged.</p>",
+  "other": {
+   "A": "<p>Either change reduces the Zeeman energy relative to thermal energy, bringing the occupations closer to equality.</p>",
+   "B": "<p>The ratio of field to temperature is unchanged, so all relative projection weights remain fixed.</p>",
+   "C": "<p>This keeps the number density and the thermal bias fixed. Neither the saturation scale nor the normalized alignment changes.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 25,
-  "why": "<p>For a uniform linear sample <span class=\"fl-inline\">B=\\mu_0(1+\\chi_m)H</span>. It follows that <span class=\"fl-inline\">M/B=\\chi_m/[\\mu_0(1+\\chi_m)]</span>. The two ratios have different dimensions in SI. Even the weak-response approximation retains the factor of <span class=\"fl-inline\">\\mu_0</span>.</p>"
+  "why": "<p>For a uniform linear sample <span class=\"fl-inline\">B=\\mu_0(1+\\chi_m)H</span>. It follows that <span class=\"fl-inline\">M/B=\\chi_m/[\\mu_0(1+\\chi_m)]</span>. The two ratios have different dimensions in SI. Even the weak-response approximation retains the factor of <span class=\"fl-inline\">\\mu_0</span>.</p>",
+  "other": {
+   "A": "<p>In SI, magnetic induction is measured in tesla and field strength in amperes per metre. The ratio <span class=\"fl-inline\">B/H</span> has permeability units.</p>",
+   "B": "<p>The distinction holds even in an ideal homogeneous specimen without shape corrections. The internal induction includes the magnetization.</p>",
+   "D": "<p>For weak response <span class=\"fl-inline\">M/B</span> is approximately <span class=\"fl-inline\">(M/H)/\\mu_0</span> in SI. The conversion factor remains even then.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Lower the field slowly enough to keep spins and lattice at a common temperature. The lattice loses entropy as it cools and the spins gain it. Total entropy stays fixed in the reversible limit. Only when the lattice contribution is negligible can spin entropy itself be treated as constant.</p>"
+  "why": "<p>Lower the field slowly enough to keep spins and lattice at a common temperature. The lattice loses entropy as it cools and the spins gain it. Total entropy stays fixed in the reversible limit. Only when the lattice contribution is negligible can spin entropy itself be treated as constant.</p>",
+  "other": {
+   "A": "<p>Isolating the spins from the lattice prevents them from cooling it. Increasing field also increases the energy splitting.</p>",
+   "B": "<p>Once internally equilibrated at fixed field, an isolated sample has no path to shed energy by waiting.</p>",
+   "C": "<p>Maintaining the bath temperature makes the step isothermal. The goal is to let the sample temperature fall below that value.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "A",
