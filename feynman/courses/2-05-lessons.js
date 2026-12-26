@@ -118,7 +118,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Inside the conducting material,</p><span class=\"fl-display\">\\mathbf E=\\mathbf 0,\\quad \\phi =\\text{constant},\\quad \\rho _{\\mathrm{bulk}}=0</span><p>At a smooth surface in vacuum, <i>E <sub>⊥,out</sub>-E <sub>⊥,in</sub>=σ/ε<sub>0</sub></i> and the tangential electrostatic field is continuous, so <b><i>E</i></b><i><sub>out</sub>=(σ/ε<sub>0</sub>)</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.</p><p>If an interior field persisted, mobile charges would accelerate and the state would not be static. Zero field makes every path inside have zero potential difference. A thin Gaussian pillbox then converts the normal jump into surface charge density. A tiny rectangular loop gives tangential continuity; with zero inside tangential field, the outside field must be normal.</p>",
+    "body": "<p>A macroscopic electric field inside a homogeneous ideal conductor would keep driving its mobile charges. After electrostatic equilibrium is established, the field in the metal vanishes. Integrating along any path in one connected piece gives zero potential difference, and Gauss's law gives zero net bulk charge density.</p><span class=\"fl-display\">\\mathbf E=\\mathbf 0,\\quad \\phi =\\text{constant},\\quad \\rho _{\\mathrm{bulk}}=0</span><p>At a smooth surface facing vacuum, take the unit normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> to point from metal into vacuum. A very thin pillbox with cap area <span class=\"fl-inline\">A</span> encloses surface charge <span class=\"fl-inline\">\\sigma A</span>. A very thin loop across the same interface compares the two tangential fields.</p><span class=\"fl-display\">E_{n,\\rm out}-E_{n,\\rm in}=\\frac{\\sigma}{\\epsilon_0},\\qquad E_{t,\\rm out}=E_{t,\\rm in}</span><p>Both inner components vanish, leaving</p><span class=\"fl-display\">\\mathbf E_{\\rm out}=\\frac{\\sigma}{\\epsilon_0}\\hat{\\mathbf n}.</span><p>Negative <span class=\"fl-inline\">\\sigma</span> means the exterior field points into the metal. Two disconnected conductors can each be equipotential and still have different voltages.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -142,6 +142,17 @@ Feynman.add('2-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The field within the metal returns to zero at equilibrium. The surface remains equipotential, but its value drops. With no external sources a sphere of radius <span class=\"fl-inline\">R</span> obeys <span class=\"fl-inline\">\\phi=Q/(4\\pi\\epsilon_0R)</span>. Reducing the net charge reduces that value and the exterior normal field together.</p>"
+   },
+   {
+    "heading": "Worked Example · Charges on two connected spheres",
+    "kind": "example",
+    "body": "<p>Two isolated conducting spheres have radii <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">3a</span>. Initially all the positive charge <span class=\"fl-inline\">Q</span> is on the smaller sphere. Join them by a thin conducting wire and let the system settle. Suppose the spheres are very far apart and the wire stores negligible charge. Which sphere ends with more charge? Which has the stronger field at its surface?</p><p><b>Solution.</b> The spheres and wire form one conductor at a common potential. Neglect each sphere's contribution to the potential of the other compared with its own. For final charges <span class=\"fl-inline\">Q_s,Q_l</span>,</p><span class=\"fl-display\">\\frac{Q_s}{a}=\\frac{Q_l}{3a},\\qquad Q_s+Q_l=Q.</span><p>Thus <span class=\"fl-inline\">Q_s=Q/4</span> and <span class=\"fl-inline\">Q_l=3Q/4</span>. The large sphere holds three times as much charge. Compare the two surface fields using the squared radii.</p><span class=\"fl-display\">\\frac{E_s}{E_l}=\\frac{Q_s/a^2}{Q_l/(3a)^2}=3.</span><p>The small sphere has the stronger surface field and three times the surface charge density to this accuracy. At closer spacing the potentials are still equal, but the charge distribution on each sphere becomes nonuniform.</p>"
+   },
+   {
+    "heading": "Self-check · Disconnecting after equilibration",
+    "kind": "check",
+    "body": "<p>After disconnecting the spheres in this model, double their already large separation. Do the individual net charges remain fixed? Do their potentials have to stay equal? Which conclusion required an electrical connection?</p>",
+    "answer": "<p>Once disconnected, each isolated sphere retains its net charge. Only the connection enforced equality of potential. The leading approximation <span class=\"fl-inline\">\\phi_i\\simeq Q_i/(4\\pi\\epsilon_0R_i)</span> still gives nearly equal values at large separations. At finite distance <span class=\"fl-inline\">D</span> a contribution of order <span class=\"fl-inline\">Q_j/(4\\pi\\epsilon_0D)</span> from the other sphere changes as <span class=\"fl-inline\">D</span> changes. Since the two charges differ, these changes need not be equal.</p>"
    }
   ]
  },
@@ -176,8 +187,8 @@ Feynman.add('2-05', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Use Laplace's equation to explain why a charge-free electrostatic potential cannot have a strict isolated minimum, then state why that result does not rule out quantum bound states.</p><p><b>Solution.</b> Laplace’s equation gives the spherical-average property derived above. At a strict isolated minimum, any sufficiently small sphere would have a larger average potential than its center. This contradicts the property even when curvature vanishes.</p><p>A quantum electron occupies a spatial state. Confining that state to a size <span class=\"fl-inline\">a</span> gives a momentum scale <span class=\"fl-inline\">\\hbar/a</span>. For one proton the approximate energy balance is</p><span class=\"fl-display\">E(a)\\sim\\frac{\\hbar^2}{2ma^2}-\\frac{e^2}{4\\pi\\epsilon_0a}.</span><p>The confinement cost grows faster than the attractive energy as <span class=\"fl-inline\">a</span> shrinks. A finite-size ground state is consistent with this balance. The estimate explains the scale without treating the electron as a stationary classical point.</p>",
-    "heading": "Worked Example 4 - Stability of atoms",
+    "body": "<p><b>Problem.</b> Use Laplace's equation to explain why a charge-free electrostatic potential cannot have a strict isolated minimum, then state why that result does not rule out quantum bound states.</p><p><b>Solution.</b> Laplace’s equation gives the spherical-average property derived above. At a strict isolated minimum, any sufficiently small sphere would have a larger average potential than its center. This contradicts the property even when curvature vanishes.</p><span class=\"fl-display\">E(a)\\sim\\frac{\\hbar^2}{2ma^2}-\\frac{e^2}{4\\pi\\epsilon_0a}.</span><p>Let <span class=\"fl-inline\">C=e^2/(4\\pi\\epsilon_0)</span> and use the displayed estimate as a model function of the size <span class=\"fl-inline\">a</span>. Differentiate to locate the minimum.</p><span class=\"fl-display\">E'(a)=-\\frac{\\hbar^2}{ma^3}+\\frac C{a^2}</span><span class=\"fl-display\">a_*=\\frac{\\hbar^2}{mC},\\qquad E''(a_*)=\\frac{C}{a_*^3}&gt;0.</span><p>The attractive contribution dominates for large <span class=\"fl-inline\">a</span>, but the confinement cost grows faster when <span class=\"fl-inline\">a</span> becomes small. This estimate predicts a finite size for a bound spatial state. The coefficients of an actual ground-state calculation depend on the wavefunction and the Hamiltonian.</p>",
+    "heading": "Worked Example 4 - From the electrostatic stability test to an atomic length",
     "kind": "example"
    },
    {
@@ -185,6 +196,12 @@ Feynman.add('2-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The curvatures are <span class=\"fl-inline\">2A,2A,-4A</span>, which sum to zero. Along <span class=\"fl-inline\">z</span> the field is <span class=\"fl-inline\">E_z=4Az</span>, pointing away from the origin for either displacement sign. The energy therefore rises in the transverse plane and falls along the axis. A stable-looking slice through a saddle can conceal an unstable direction.</p>"
+   },
+   {
+    "heading": "Self-check · Compressing the estimated bound state",
+    "kind": "check",
+    "body": "<p>In the model <span class=\"fl-inline\">E(a)=\\hbar^2/(2ma^2)-C/a</span>, what happens to each contribution when you reduce the minimizing size <span class=\"fl-inline\">a_*</span> to <span class=\"fl-inline\">a_*/2</span>? Does the stronger attraction make this a more tightly bound state?</p>",
+    "answer": "<p>At the minimum <span class=\"fl-inline\">\\hbar^2/m=Ca_*</span>. The two terms there are <span class=\"fl-inline\">C/(2a_*)</span> and <span class=\"fl-inline\">-C/a_*</span>, giving <span class=\"fl-inline\">E(a_*)=-C/(2a_*)</span>. Halving the size multiplies the kinetic estimate by four and the attraction by two.</p><span class=\"fl-display\">E(a_*/2)=\\frac{2C}{a_*}-\\frac{2C}{a_*}=0.</span><p>The smaller state has higher estimated energy. The result describes the chosen energy model and does not predict a sharp ionization radius.</p>"
    }
   ]
  },
