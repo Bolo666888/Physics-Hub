@@ -604,7 +604,7 @@ Feynman.add('1-34', 'practice', {
    "id": "FRQ-01",
    "page": 15,
    "title": "Retarded time",
-   "prompt": "<p>A charge follows <i>x(τ)=acosΩτ</i> while moving toward a distant observer with constant line-of-sight speed <i>0.60c</i>.</p><p><b>(a) (3 points)</b> Derive the relation between a source interval <i>dτ</i> and detector interval <i>dt</i>.</p><p><b>(b) (3 points)</b> Express the apparent transverse motion <i>x'(t)</i>, ignoring the constant <i>R<sub>0</sub>/c</i>.</p><p><b>(c) (3 points)</b> Compare its apparent frequency with <i>Ω</i>, before applying internal time dilation.</p><p><b>(d) (3 points)</b> Explain why this geometrical result alone is not the Doppler shift of an atomic proper frequency.</p>",
+   "prompt": "<p>A source approaches a distant detector at <span class=\"fl-inline\">v=0.60c</span>. Its small transverse displacement is <span class=\"fl-inline\">x(\\tau)=a\\cos(\\Omega\\tau)</span>, where <span class=\"fl-inline\">\\tau</span> labels the laboratory time of emission. Neglect the effect of transverse motion on the path length.</p><p><b>(a) (3 points)</b> Derive the relation between an emission interval <span class=\"fl-inline\">d\\tau</span> and an arrival interval <span class=\"fl-inline\">dt</span>.</p><p><b>(b) (3 points)</b> Express the apparent displacement <span class=\"fl-inline\">x'(t)</span> after subtracting the constant travel time <span class=\"fl-inline\">R_0/c</span>.</p><p><b>(c) (3 points)</b> Compare the apparent angular frequency with <span class=\"fl-inline\">\\Omega</span> and interpret the time derivative.</p><p><b>(d) (3 points)</b> If an approaching atom emits with a specified proper frequency, what extra factor enters? Give the total frequency ratio.</p>",
    "section": "1"
   },
   {
@@ -618,7 +618,7 @@ Feynman.add('1-34', 'practice', {
    "id": "FRQ-03",
    "page": 15,
    "title": "Magnetic rigidity",
-   "prompt": "<p>A singly charged electron moves perpendicular to <i>B=1.50 T</i> on a circle of radius <i>R=2.00 m</i>.</p><p><b>(a) (3 points)</b> Derive <i>p=|q|BR</i>.</p><p><b>(b) (3 points)</b> Calculate <i>pc</i> in <i>GeV</i>.</p><p><b>(c) (3 points)</b> Calculate total energy and <i>γ</i>.</p><p><b>(d) (3 points)</b> Explain why the magnet bends but does not replenish radiated energy.</p>",
+   "prompt": "<p>An electron moves perpendicular to <span class=\"fl-inline\">B=1.50\\,\\mathrm T</span> along a circular arc of radius <span class=\"fl-inline\">R=2.00\\,\\mathrm m</span>. Treat the bending radius as a local measurement and neglect energy loss over the measurement interval.</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">p=|q|BR</span>.</p><p><b>(b) (3 points)</b> Calculate <span class=\"fl-inline\">pc</span> in <span class=\"fl-inline\">\\mathrm{GeV}</span>.</p><p><b>(c) (3 points)</b> Calculate total energy and the Lorentz factor <span class=\"fl-inline\">\\gamma</span>.</p><p><b>(d) (3 points)</b> Explain why the bending magnet cannot replenish the radiated energy.</p>",
    "section": "3"
   },
   {
@@ -660,7 +660,7 @@ Feynman.add('1-34', 'practice', {
    "id": "FRQ-09",
    "page": 17,
    "title": "Oblique Doppler shift",
-   "prompt": "<p>In <i>S</i>, a light ray propagates at <i>θ=60.0°</i> from <i>+x</i>. Frame <i>S'</i> moves at <i>+0.400c</i>.</p><p><b>(a) (3 points)</b> Derive <i>ω'=γω(1-βcosθ)</i> from phase invariance.</p><p><b>(b) (3 points)</b> Calculate <i>ω'/ω</i>.</p><p><b>(c) (3 points)</b> Decide whether the observer chases or meets the wavefronts and interpret the sign.</p><p><b>(d) (3 points)</b> Calculate the transformed wavelength using the vacuum light relation.</p>",
+   "prompt": "<p>In frame <span class=\"fl-inline\">S</span> a vacuum plane wave propagates at <span class=\"fl-inline\">\\theta=60.0^\\circ</span> to <span class=\"fl-inline\">+x</span>. Frame <span class=\"fl-inline\">S'</span> moves at <span class=\"fl-inline\">+0.400c</span> along <span class=\"fl-inline\">x</span>.</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">\\omega'=\\gamma\\omega(1-\\beta\\cos\\theta)</span> from phase invariance.</p><p><b>(b) (3 points)</b> Calculate <span class=\"fl-inline\">\\omega'/\\omega</span>.</p><p><b>(c) (3 points)</b> Explain how the observer moves relative to the wavefronts and interpret the sign of the shift.</p><p><b>(d) (3 points)</b> Find the ratio <span class=\"fl-inline\">\\lambda'/\\lambda</span> and the percentage change.</p>",
    "section": "6"
   },
   {
