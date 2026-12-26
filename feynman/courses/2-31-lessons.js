@@ -358,7 +358,7 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>A general three-dimensional rank-four array starts with <i>3<sup>4</sup>=81</i> entries. Symmetry of stress and strain gives minor symmetries within the first and second index pairs. If an elastic energy exists, exchanging the two pairs leaves the energy unchanged, producing a major symmetry and at most twenty-one independent constants for the lowest-symmetry linear elastic solid. Crystal point-group symmetries reduce the count further; an isotropic elastic tensor can be built from two independent combinations of Kronecker deltas. Under spatial inversion, stress is even while electric field is odd, so an inversion-symmetric bulk crystal must have zero ordinary piezoelectric tensor.</p>",
+    "body": "<p>An unrestricted fourth-rank tensor in three dimensions has <span class=\"fl-inline\">3^4=81</span> entries. The output strain is symmetric. The input stress is symmetric too, so any antisymmetric part of its coefficient cancels in the sum. We can choose</p><span class=\"fl-display\">s_{ijkl}=s_{jikl}=s_{ijlk}.</span><p>Each index pair then has three diagonal and three distinct off-diagonal choices. This leaves <span class=\"fl-inline\">6\\times6=36</span> coefficients. For a reversible linear solid, the compliance comes from second derivatives of a complementary elastic energy using work-conjugate stress and strain coordinates. Equality of mixed derivatives gives <span class=\"fl-inline\">s_{ijkl}=s_{klij}</span>. Now the six pairs of labels form a symmetric matrix.</p><span class=\"fl-display\">6+\\binom{6}{2}=6+15=21</span><p>This is the upper limit for a solid with no further restrictions. Crystal rotations and reflections may reduce it. For an isotropic solid, the only two terms needed are</p><span class=\"fl-display\">s_{ijkl}=a\\delta_{ij}\\delta_{kl}+b(\\delta_{ik}\\delta_{jl}+\\delta_{il}\\delta_{jk}).</span><p>Contracting with stress gives an isotropic contribution <span class=\"fl-inline\">a\\,\\mathrm{tr}(\\sigma)I</span> plus <span class=\"fl-inline\">2b\\boldsymbol\\sigma</span>.</p><p>For the piezoelectric law the output has one index. Only the input pair can be symmetrized, leaving up to <span class=\"fl-inline\">3\\times6=18</span> entries. Inverting space leaves the stress unchanged and reverses the polar electric field. If inversion also leaves the material unchanged, the same stress would have to produce opposing fields. Its linear bulk piezoelectric response must vanish.</p>",
     "heading": "Derivation"
    },
    {
@@ -392,6 +392,12 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. Expand the table’s definition back into the two ordered index pairs. Its single coefficient already equals <span class=\"fl-inline\">d_{312}+d_{321}</span>. Multiplying directly by <span class=\"fl-inline\">2.0\\times10^6\\,\\mathrm{N/m^2}</span> reproduces <span class=\"fl-inline\">1.2\\times10^4\\,\\mathrm{V/m}</span>. Always check which quantities and shear convention the table uses.</p>"
+   },
+   {
+    "heading": "Self-check · What survives a mirror plane?",
+    "kind": "check",
+    "body": "<p>A crystal has a mirror plane <span class=\"fl-inline\">z=0</span>. Compare the two possible terms <span class=\"fl-inline\">d_{311}\\sigma_{11}</span> and <span class=\"fl-inline\">2d_{313}\\sigma_{13}</span> in <span class=\"fl-inline\">E_3</span>. Which coefficient must vanish by this symmetry alone? Would the same term survive full inversion?</p>",
+    "answer": "<p>Reflection changes the sign of <span class=\"fl-inline\">E_3</span> and of <span class=\"fl-inline\">\\sigma_{13}</span>, while <span class=\"fl-inline\">\\sigma_{11}</span> stays fixed. For the same material law on the reflected state we need</p><span class=\"fl-display\">-E_3=d_{311}\\sigma_{11}-2d_{313}\\sigma_{13}.</span><p>Comparing with the negative of the original equation for arbitrary applied stresses forces <span class=\"fl-inline\">d_{311}=0</span>. The mirror allows <span class=\"fl-inline\">d_{313}</span>, though another symmetry might forbid it. Full inversion reverses both indices of <span class=\"fl-inline\">\\sigma_{13}</span> and leaves it even, so it also forces <span class=\"fl-inline\">d_{313}=0</span>.</p>"
    }
   ]
  },
