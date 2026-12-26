@@ -15,9 +15,9 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Which observation can a sealed laboratory use to detect that it is not inertial?</p>",
+   "prompt": "<p>In flat spacetime, which observation in a sealed laboratory reveals that the laboratory is accelerating?</p>",
    "choices": [
-    "A freely suspended accelerometer has a persistent nonzero reading.",
+    "An accelerometer fixed to the laboratory has a persistent nonzero reading.",
     "A ball released from rest remains beside the experimenter.",
     "Light in vacuum is measured to move at <i>c</i>.",
     "Identical atomic transitions have identical local frequencies."
@@ -27,10 +27,10 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>Why is the Galilean rule <i>u'=u-v</i> incompatible with invariant light speed?</p>",
+   "prompt": "<p>Why does the Galilean velocity rule <span class=\"fl-inline\">u'=u-v</span> fail for a light pulse traveling in the same direction as a frame moving at speed <span class=\"fl-inline\">0&lt;v&lt;c</span>?</p>",
    "choices": [
     "It predicts that all massive objects move at <i>c</i>.",
-    "It predicts <i>u'=c-v</i> for a light ray moving with the frame.",
+    "It predicts <span class=\"fl-inline\">u'=c-v</span> for the pulse.",
     "It makes space coordinates independent of time.",
     "It requires clocks to be synchronized by light."
    ],
@@ -39,7 +39,7 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>What is <i>γ</i> for <i>v=0.60c</i>?</p>",
+   "prompt": "<p>What is the Lorentz factor <span class=\"fl-inline\">\\gamma</span> for <span class=\"fl-inline\">v=0.60c</span>?</p>",
    "choices": [
     "<i>1.25</i>",
     "<i>1.60</i>",
@@ -63,24 +63,24 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Which equation is the inverse of <i>x'=γ(x-vt)</i>?</p>",
+   "prompt": "<p>For a boost <span class=\"fl-inline\">x'=\\gamma(x-vt)</span> and <span class=\"fl-inline\">t'=\\gamma(t-vx/c^2)</span>, which expression recovers <span class=\"fl-inline\">x</span> from primed coordinates alone?</p>",
    "choices": [
-    "<i>x=γ(x'-vt')</i>",
-    "<i>x=x'/γ-vt'</i>",
-    "<i>x=γ(x'+vt)</i>",
-    "<i>x=γ(x'+vt')</i>"
+    "<span class=\"fl-inline\">x=\\gamma(x'-vt')</span>",
+    "<span class=\"fl-inline\">x=x'/\\gamma-vt'</span>",
+    "<span class=\"fl-inline\">x=\\gamma(x'+vt)</span>",
+    "<span class=\"fl-inline\">x=\\gamma(x'+vt')</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which quantity is invariant under Lorentz transformations?</p>",
+   "prompt": "<p>Which expression for two events is invariant under arbitrary Lorentz boosts?</p>",
    "choices": [
-    "<i>Δ t</i>",
-    "<i>Δ x</i>",
-    "<i>c<sup>2</sup>Δ t<sup>2</sup>-Δ x<sup>2</sup>-Δ y<sup>2</sup>-Δ z<sup>2</sup></i>",
-    "<i>cΔ t+Δ x</i>"
+    "<span class=\"fl-inline\">\\Delta t</span>",
+    "<span class=\"fl-inline\">\\Delta x</span>",
+    "<span class=\"fl-inline\">c^2\\Delta t^2-\\Delta x^2-\\Delta y^2-\\Delta z^2</span>",
+    "<span class=\"fl-inline\">c\\Delta t+\\Delta x</span>"
    ],
    "section": "2"
   },
@@ -99,7 +99,7 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What signal did a simple stationary-ether model predict for a Michelson interferometer?</p>",
+   "prompt": "<p>What signal did a stationary-ether model with Galilean velocities and unchanged arm lengths predict when an equal-arm Michelson interferometer rotated in an in-plane ether wind?</p>",
    "choices": [
     "A permanent electric charge on the mirrors",
     "A one-way clock desynchronization with no optical effect",

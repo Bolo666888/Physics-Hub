@@ -2,7 +2,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The relativity principle asserts identical fundamental law form in all inertial frames; it does not demand identical coordinates.</p><p><b>Diagnostic note.</b> Relativity preserves lawful structure and invariants while transforming coordinates. The word \"relative\" does not erase objective comparisons.</p>",
+  "why": "<p>Drop a ball in a sealed laboratory drifting without acceleration. Observers in the laboratory and on a passing ship may assign different horizontal velocities to the ball. Both can use the same free-particle law, <span class=\"fl-inline\">d\\mathbf p/dt=\\mathbf0</span>, in their own frames when no force acts. The measured motion relative to another ship is compatible with the absence of a preferred inertial frame.</p>",
   "other": {
    "B": "<p>Lorentz-related observers generally assign different space and time coordinates to the same event.</p>",
    "C": "<p>Proper acceleration is locally detectable, so arbitrary accelerating frames are not globally equivalent to inertial ones in special relativity.</p>",
@@ -12,7 +12,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>A persistent accelerometer reading detects proper acceleration and therefore departure from an inertial frame.</p><p><b>Diagnostic note.</b> Uniform relative motion is not locally self-revealing, but acceleration is. Do not extend inertial-frame equivalence beyond its domain.</p>",
+  "why": "<p>Fix the accelerometer housing to the laboratory. A freely moving proof mass tends to continue on its inertial path. If the housing accelerates, a spring or similar mechanism must exert a force to keep the mass alongside it. That force produces a reading even in a sealed room. Coasting at any constant speed produces no such reading.</p>",
   "other": {
    "B": "<p>A nearby released ball remaining at rest is compatible with an inertial laboratory and supplies no absolute-velocity test.</p>",
    "C": "<p>Every inertial laboratory measures vacuum light speed <i>c</i>; this does not select one as moving.</p>",
@@ -22,10 +22,10 @@ Feynman.add('1-15', 'answers', {
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Substituting <i>u=c</i> gives <i>u'=c-v</i>, contradicting the experimentally supported invariant value <i>c</i>.</p><p><b>Diagnostic note.</b> A viable transformation must map <i>u=c</i> to <i>u'=c</i>. This fixed-point test quickly distinguishes relativistic velocity addition.</p>",
+  "why": "<p>Let a light pulse and the primed frame move along <span class=\"fl-inline\">+x</span>, with <span class=\"fl-inline\">0&lt;v&lt;c</span>. The Galilean rule leaves time unchanged and gives <span class=\"fl-inline\">u'=c-v</span>. A Lorentz boost transforms the elapsed time as well.</p><span class=\"fl-display\">u'=\\frac{u-v}{1-uv/c^2}</span><span class=\"fl-display\">=\\frac{c-v}{1-v/c}=c.</span><p>The denominator cancels the apparent decrease in light speed.</p>",
   "other": {
    "A": "<p>Galilean kinematics does not force massive bodies to move at light speed.</p>",
-   "C": "<p>The Galilean position transformation explicitly contains time through <i>x'=x-vt</i>.</p>",
+   "C": "<p>The Galilean transformation <span class=\"fl-inline\">x'=x-vt</span> explicitly mixes position with time. Keeping <span class=\"fl-inline\">t'=t</span> is what prevents the light-speed cancellation.</p>",
    "D": "<p>Light synchronization is a relativistic coordinate procedure, not the source of the Galilean contradiction.</p>"
   }
  },
@@ -34,9 +34,9 @@ Feynman.add('1-15', 'answers', {
   "page": 4,
   "why": "<p>Use the ratio <span class=\"fl-inline\">\\beta=v/c</span> so that the expression inside the square root is dimensionless.</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-\\beta^2}}</span><span class=\"fl-display\">=\\frac1{\\sqrt{1-0.36}}=\\frac1{0.80}=1.25.</span><p>The value <span class=\"fl-inline\">0.80</span> is the reciprocal of the Lorentz factor.</p>",
   "other": {
-   "B": "<p><i>1.60</i> is <i>1+β</i>, not the Lorentz factor.</p>",
-   "C": "<p><i>0.80</i> is <i>√(1-β<sup>2</sup>)=1/γ</i>.</p>",
-   "D": "<p><i>γ=2</i> corresponds to <i>β=√(3)/2≈0.866</i>.</p>"
+   "B": "<p>The factor <span class=\"fl-inline\">1+\\beta</span> increases linearly with speed. The Lorentz factor depends on <span class=\"fl-inline\">\\beta^2</span> and is unchanged when the direction reverses.</p>",
+   "C": "<p>The square root <span class=\"fl-inline\">\\sqrt{1-\\beta^2}=0.80</span> belongs in the denominator of <span class=\"fl-inline\">\\gamma</span>.</p>",
+   "D": "<p>Setting <span class=\"fl-inline\">\\gamma=2</span> would require <span class=\"fl-inline\">\\beta^2=3/4</span>, corresponding to a speed near <span class=\"fl-inline\">0.866c</span>.</p>"
   }
  },
  "MCQ-05": {
@@ -52,21 +52,21 @@ Feynman.add('1-15', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Frame reciprocity gives <i>x=γ(x'+vt')</i> when the inverse uses <i>-v</i>.</p><p><b>Diagnostic note.</b> Verify the inverse by substituting the forward equations or by checking that <i>S</i> moves at <i>-v</i> in <i>S'</i>.</p>",
+  "why": "<p>In the primed frame the unprimed origin moves with velocity <span class=\"fl-inline\">-v</span>. Reverse the velocity in the forward transformation and exchange the coordinate labels. The factor <span class=\"fl-inline\">\\gamma</span> is unchanged. Substitution of both forward equations verifies the result.</p><span class=\"fl-display\">\\gamma(x'+vt')=\\gamma^2\\big[x-vt+v(t-vx/c^2)\\big]</span><span class=\"fl-display\">=\\gamma^2(1-v^2/c^2)x=x.</span>",
   "other": {
    "A": "<p>It repeats the forward minus sign rather than reversing the relative velocity.</p>",
-   "B": "<p>Lorentz inversion is not obtained by simply dividing one coordinate by <i>γ</i>.</p>",
+   "B": "<p>Putting <span class=\"fl-inline\">x'=0</span> in this expression would send the moving origin toward negative <span class=\"fl-inline\">x</span>. Its unprimed motion is toward positive <span class=\"fl-inline\">x</span>.</p>",
    "C": "<p>It mixes unprimed <i>t</i> with primed <i>x'</i>, so it is not a coordinate transformation between complete descriptions.</p>"
   }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Lorentz transformations preserve the Minkowski interval with the stated <i>(+,-,-,-)</i> signature.</p><p><b>Diagnostic note.</b> Invariants are not quantities on which all observers merely agree by convention; they are preserved algebraically by the transformation.</p>",
+  "why": "<p>For a boost along <span class=\"fl-inline\">x</span>, abbreviate <span class=\"fl-inline\">T=c\\Delta t</span>, <span class=\"fl-inline\">X=\\Delta x</span> and <span class=\"fl-inline\">\\beta=v/c</span>. The two mixed terms cancel upon subtraction.</p><span class=\"fl-display\">T'^2-X'^2=\\gamma^2[(T-\\beta X)^2-(X-\\beta T)^2]</span><span class=\"fl-display\">=\\gamma^2(1-\\beta^2)(T^2-X^2)=T^2-X^2.</span><p>The transverse separations stay fixed. Subtracting their squares gives the full invariant interval in the time-positive convention.</p>",
   "other": {
    "A": "<p>Coordinate time separation changes under boosts unless special conditions apply.</p>",
    "B": "<p>Longitudinal spatial separation mixes with time and is not invariant.</p>",
-   "D": "<p>A simple sum of temporal and spatial terms is not the invariant quadratic form.</p>"
+   "D": "<p>An <span class=\"fl-inline\">x</span> boost multiplies <span class=\"fl-inline\">c\\Delta t+\\Delta x</span> by <span class=\"fl-inline\">\\gamma(1-\\beta)</span>. The other factor, <span class=\"fl-inline\">c\\Delta t-\\Delta x</span>, changes reciprocally.</p>"
   }
  },
  "MCQ-08": {
@@ -82,7 +82,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Unequal classical round-trip times in differently oriented arms predicted a rotation-dependent fringe shift.</p><p><b>Diagnostic note.</b> The crucial experimental signature was modulation with orientation, which separates a proposed signal from many fixed offsets.</p>",
+  "why": "<p>In the stationary-ether calculation, an arm of length <span class=\"fl-inline\">L</span> parallel to a wind of speed <span class=\"fl-inline\">v</span> has opposite outbound and return speeds. A transverse beam must follow a diagonal path in the ether frame.</p><span class=\"fl-display\">t_\\parallel=\\frac L{c-v}+\\frac L{c+v}=\\frac{2L/c}{1-\\beta^2},</span><span class=\"fl-display\">t_\\perp=\\frac{2L/c}{\\sqrt{1-\\beta^2}},\\qquad \\beta=v/c.</span><p>Rotating the equal arms through a quarter turn exchanges these times. The predicted phase difference changes sign, shifting the fringes.</p>",
   "other": {
    "A": "<p>Mirror charging is an instrumental contamination, not an ether-wind prediction.</p>",
    "B": "<p>The historical experiment sought an optical phase effect, not an isolated synchronization statement.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-10": {
   "answer": "C",
   "page": 5,
-  "why": "<p>It sharply constrained the simplest stationary-ether wind picture and became part of the evidence for Lorentz symmetry.</p><p><b>Diagnostic note.</b> Scientific inference should match the scope of the prediction tested. Strong evidence need not be described as a logically isolated proof.</p>",
+  "why": "<p>A quarter turn should interchange the fast and slow arms in the simple ether-wind model. That would reverse the travel-time difference and produce a measurable fringe displacement. The observed shift fell well below this prediction. This tests the specific direction dependence assumed in that calculation. Other models that also predict a null shift require further tests.</p>",
   "other": {
    "A": "<p>A null fringe shift does not by itself derive Lorentz transformations, dynamics, or mass-energy equivalence.</p>",
    "B": "<p>The result targets models with specific observable consequences, not every possible use of the word \"medium.\"</p>",
