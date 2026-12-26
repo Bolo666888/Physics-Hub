@@ -342,42 +342,82 @@ Feynman.add('2-04', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The flux integral fixes one number for a whole surface. To extract a local field magnitude, choose a surface on which symmetry makes the normal component either zero or a known multiple of one constant magnitude. A concentric sphere around a point charge works. An arbitrary closed surface usually leaves the integrand unknown.</p>"
+  "why": "<p>The flux integral fixes one number for a whole surface. To extract a local field magnitude, choose a surface on which symmetry makes the normal component either zero or a known multiple of one constant magnitude. A concentric sphere around a point charge works. An arbitrary closed surface usually leaves the integrand unknown.</p>",
+  "other": {
+   "A": "<p>A closed surface always gives a flux equation. With an unknown field varying over it, this single integral cannot recover every local value.</p>",
+   "C": "<p>An enclosed point charge at the center of a sphere gives a direct field calculation for any charge magnitude.</p>",
+   "D": "<p>Symmetry is also available for ideal insulating distributions, such as a uniformly charged solid sphere.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The sphere encloses <span class=\"fl-inline\">q</span>, so its flux remains <span class=\"fl-inline\">q/\\epsilon_0</span>. Displacing the charge changes the distance and the angle to the normal from patch to patch. Dividing the flux by the area gives the mean normal field, which need not equal any specified local value.</p>"
+  "why": "<p>The sphere encloses <span class=\"fl-inline\">q</span>, so its flux remains <span class=\"fl-inline\">q/\\epsilon_0</span>. Displacing the charge changes the distance and the angle to the normal from patch to patch. Dividing the flux by the area gives the mean normal field, which need not equal any specified local value.</p>",
+  "other": {
+   "A": "<p>The field is radial about the charge. Away from the line through the two centers that direction differs from the sphere's normal.</p>",
+   "B": "<p>For displacement <span class=\"fl-inline\">d</span>, the nearest and farthest points are at distances <span class=\"fl-inline\">R-d</span> and <span class=\"fl-inline\">R+d</span> from the charge. Their inverse-square fields differ.</p>",
+   "C": "<p>Moving an enclosed source closer to one side concentrates flux there. The same net charge remains inside.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 24,
-  "why": "<p>For <span class=\"fl-inline\">r&gt;0</span>, spherical symmetry gives a simple derivative.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf E=\\frac{1}{r^2}\\frac{d}{dr}(r^2E_r).</span><p>The quantity <span class=\"fl-inline\">r^2E_r</span> is constant for the inverse-square field, so the derivative is zero. This calculation excludes the origin, where a point charge is a singular source.</p>"
+  "why": "<p>For <span class=\"fl-inline\">r&gt;0</span>, spherical symmetry gives a simple derivative.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf E=\\frac{1}{r^2}\\frac{d}{dr}(r^2E_r).</span><p>The quantity <span class=\"fl-inline\">r^2E_r</span> is constant for the inverse-square field, so the derivative is zero. This calculation excludes the origin, where a point charge is a singular source.</p>",
+  "other": {
+   "A": "<p>The expression <span class=\"fl-inline\">q/\\epsilon_0</span> is the total flux through an enclosing surface. Divergence measures local flux per unit volume.</p>",
+   "B": "<p>Only the source point is singular. At each nonzero radius the field components and their first derivatives are finite.</p>",
+   "D": "<p>A point away from the source can have a nonzero field and zero divergence. The two also have different units.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 25,
-  "why": "<p>A tiny ball away from the charge has zero net flux. A ball centered on it has outward flux <span class=\"fl-inline\">q/\\epsilon_0</span> for every positive radius because the growing field on a smaller sphere exactly compensates for its shrinking area. This is how a singular source can coexist with zero ordinary divergence elsewhere.</p>"
+  "why": "<p>A tiny ball away from the charge has zero net flux. A ball centered on it has outward flux <span class=\"fl-inline\">q/\\epsilon_0</span> for every positive radius because the growing field on a smaller sphere exactly compensates for its shrinking area. This is how a singular source can coexist with zero ordinary divergence elsewhere.</p>",
+  "other": {
+   "B": "<p>The first ball contains no charge even though the source field crosses its boundary. Entry and exit contributions cancel.</p>",
+   "C": "<p>The centered ball encloses the charge for any positive radius. Its shrinking area is compensated by the growing field.</p>",
+   "D": "<p>This assigns the charge to the wrong ball. Only the second volume contains the source.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 25,
-  "why": "<p>A concentric Gaussian surface of radius <span class=\"fl-inline\">r&lt;R</span> encloses charge <span class=\"fl-inline\">\\rho\\,4\\pi r^3/3</span>. Divide the enclosed charge by <span class=\"fl-inline\">\\epsilon_0</span> and by the area <span class=\"fl-inline\">4\\pi r^2</span> to find the signed radial field.</p><span class=\"fl-display\">E_r=\\frac{\\rho r}{3\\epsilon_0}.</span><p>The field goes smoothly to zero at the center. Replacing the enclosed charge by the total sphere charge would incorrectly continue the exterior law into the interior.</p>"
+  "why": "<p>A concentric Gaussian surface of radius <span class=\"fl-inline\">r&lt;R</span> encloses charge <span class=\"fl-inline\">\\rho\\,4\\pi r^3/3</span>. Divide the enclosed charge by <span class=\"fl-inline\">\\epsilon_0</span> and by the area <span class=\"fl-inline\">4\\pi r^2</span> to find the signed radial field.</p><span class=\"fl-display\">E_r=\\frac{\\rho r}{3\\epsilon_0}.</span><p>The field goes smoothly to zero at the center. Replacing the enclosed charge by the total sphere charge would incorrectly continue the exterior law into the interior.</p>",
+  "other": {
+   "A": "<p>This keeps the total charge in the numerator as the radius decreases. In the interior the enclosed charge decreases as <span class=\"fl-inline\">r^3</span>.</p>",
+   "B": "<p>A constant field magnitude would make flux scale with <span class=\"fl-inline\">r^2</span> rather than the enclosed volume.</p>",
+   "C": "<p>An outer shell contributes zero at interior points, but shells at smaller radii enclose charge that contributes to the field at the observation radius.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 26,
-  "why": "<p>At half the radius the enclosed volume contains one eighth of the total charge. The Gaussian surface has one quarter of the outer area. Their ratio gives <span class=\"fl-inline\">(1/8)/(1/4)=1/2</span>. The exterior inverse-square rule would give four only if all the charge remained enclosed.</p>"
+  "why": "<p>At half the radius the enclosed volume contains one eighth of the total charge. The Gaussian surface has one quarter of the outer area. Their ratio gives <span class=\"fl-inline\">(1/8)/(1/4)=1/2</span>. The exterior inverse-square rule would give four only if all the charge remained enclosed.</p>",
+  "other": {
+   "A": "<p>This applies a fixed-charge inverse-square formula inside a region where the enclosed charge decreases.</p>",
+   "C": "<p>The fraction <span class=\"fl-inline\">1/8</span> describes the charge inside the smaller sphere. The flux is spread over only one quarter of the original area.</p>",
+   "D": "<p>This is the surface-area ratio. The field ratio is the charge ratio divided by that area ratio, <span class=\"fl-inline\">(1/8)/(1/4)</span>.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 26,
-  "why": "<p>A sphere outside the entire distribution encloses all its charge <span class=\"fl-inline\">Q</span>. Rotational symmetry fixes the field to be radial and constant in magnitude over that sphere.</p><span class=\"fl-display\">4\\pi r^2 E_r=\\frac{Q}{\\epsilon_0}.</span><p>Solving gives the same exterior field as a point charge <span class=\"fl-inline\">Q</span> at the center. It depends on the sum of all shells, including their signs.</p>"
+  "why": "<p>A sphere outside the entire distribution encloses all its charge <span class=\"fl-inline\">Q</span>. Rotational symmetry fixes the field to be radial and constant in magnitude over that sphere.</p><span class=\"fl-display\">4\\pi r^2 E_r=\\frac{Q}{\\epsilon_0}.</span><p>Solving gives the same exterior field as a point charge <span class=\"fl-inline\">Q</span> at the center. It depends on the sum of all shells, including their signs.</p>",
+  "other": {
+   "A": "<p>Every charged layer lies inside a sufficiently large Gaussian sphere. Gauss's law counts all of their signed contributions.</p>",
+   "B": "<p>For nonzero total charge the same flux spreads over increasingly large spheres. The radial field then falls as <span class=\"fl-inline\">1/r^2</span>.</p>",
+   "D": "<p>A uniform shell's field cancels at points inside that shell. At an external point it acts like its charge at the center.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 27,
-  "why": "<p>A point outside both shells sees their combined charge <span class=\"fl-inline\">4q-q=3q</span>. Divide <span class=\"fl-inline\">k(3q)</span> by <span class=\"fl-inline\">(2R)^2</span> to obtain the outward field. Keeping only the outer shell would predict the wrong sign as well as the wrong magnitude.</p>"
+  "why": "<p>A point outside both shells sees their combined charge <span class=\"fl-inline\">4q-q=3q</span>. Divide <span class=\"fl-inline\">k(3q)</span> by <span class=\"fl-inline\">(2R)^2</span> to obtain the outward field. Keeping only the outer shell would predict the wrong sign as well as the wrong magnitude.</p>",
+  "other": {
+   "A": "<p>This counts just the outer negative shell. The positive inner shell also contributes at <span class=\"fl-inline\">2R</span>.</p>",
+   "B": "<p>The total charge is correct. Evaluating at <span class=\"fl-inline\">2R</span> requires dividing by <span class=\"fl-inline\">(2R)^2</span> instead of <span class=\"fl-inline\">R^2</span>.</p>",
+   "C": "<p>Adding the magnitudes gives <span class=\"fl-inline\">5q</span>. Outside the shells the field from the negative one points inward, so the signed sum is <span class=\"fl-inline\">3q</span>.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "A",
