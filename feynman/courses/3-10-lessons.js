@@ -201,7 +201,7 @@ Feynman.add('3-10', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p>Benzene motivates aromaticity, delocalization, selection rules, cyclic tight-binding bands, valence-bond resonance, and the need to distinguish energy splitting from optical intensity.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-10T-11-20.webp\" alt=\"Benzene Ring States · C · C · C · C · C · C · cyclic coupling creates delocalized ring states and characteristic level degeneracies\"></button><figcaption>Kekulé configurations feed a larger delocalized six-orbital pi system rather than classically alternating.</figcaption></figure>",
+    "body": "<p>Benzene motivates aromaticity, delocalization, selection rules, cyclic tight-binding bands, valence-bond resonance, and the need to distinguish energy splitting from optical intensity.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-10T-11-20.webp\" alt=\"Six carbon sites sit at the vertices of a hexagon surrounding a circle.\"></button><figcaption>Each carbon contributes one orbital to the delocalized <span class=\"fl-inline\">\\pi</span> system. The circle marks the equivalence of the six bonds in the symmetric ring.</figcaption></figure>",
     "heading": "Applications"
    },
    {

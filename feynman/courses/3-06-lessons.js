@@ -145,7 +145,7 @@ Feynman.add('3-06', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p>Half-angle phase shifts appear in neutron interferometry, spin echo, qubit phase gates, geometric phases, and the topology of rotations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-09-15.webp\" alt=\"Z Rotation Phase · up phase · down phase · a z rotation gives opposite phases to the two z-basis amplitudes\"></button><figcaption>A z-axis frame rotation gives opposite half-angle phases and the two-pi spinor sign.</figcaption></figure>",
+    "body": "<p>Half-angle phase shifts appear in neutron interferometry, spin echo, qubit phase gates, geometric phases, and the topology of rotations.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-06T-09-15.webp\" alt=\"Two phase arrows tilt to opposite sides of a vertical reference on a circle.\"></button><figcaption>Rotating the frame about <span class=\"fl-inline\">z</span> through <span class=\"fl-inline\">\\phi</span> shifts the phases by <span class=\"fl-inline\">+\\phi/2</span> and <span class=\"fl-inline\">-\\phi/2</span>. At <span class=\"fl-inline\">\\phi=2\\pi</span> both amplitudes change sign.</figcaption></figure>",
     "heading": "Applications"
    },
    {

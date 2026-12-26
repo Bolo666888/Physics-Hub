@@ -201,7 +201,7 @@ Feynman.add('3-15', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p>Use the level diagram to predict shell closure, excitation destinations, and how bond alternation or a substituted site splits degeneracies.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-09-27.webp\" alt=\"Benzene Energy Ring · 1 · 2 · 3 · 4 · 5 · 6 · bonding · antibonding · pair · pair · six pi electrons fill the three lowest delocalized ring orbitals\"></button><figcaption>Six allowed ring phases and the filled benzene pi-energy diagram.</figcaption></figure>",
+    "body": "<p>Use the level diagram to predict shell closure, excitation destinations, and how bond alternation or a substituted site splits degeneracies.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-15T-09-27.webp\" alt=\"Six sites form a ring. The four energy levels at left have one, two, two and one spatial orbitals from bottom to top.\"></button><figcaption>The six <span class=\"fl-inline\">\\pi</span> electrons fill three orbitals. Two occupy the lowest level and four share the next pair of equal-energy orbitals.</figcaption></figure>",
     "heading": "Applications"
    },
    {
