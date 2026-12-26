@@ -171,72 +171,72 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>What happens when <i>E<sub>c</sub>I</i> is added to a closed Hamiltonian?</p>",
+   "prompt": "<p>A real constant <span class=\"fl-inline\">E_c</span> is added to every diagonal entry of a closed system’s Hamiltonian. What changes in evolution from time zero?</p>",
    "choices": [
-    "All transition probabilities double.",
-    "Every state gains the same global dynamical phase.",
-    "Every energy gap increases by <i>E<sub>c</sub></i>.",
-    "The Hamiltonian ceases to be Hermitian."
+    "Each transition amplitude gains an additive term <span class=\"fl-inline\">-iE_c t/\\hbar</span> at all times.",
+    "Every evolved ket acquires the same factor <span class=\"fl-inline\">e^{-iE_ct/\\hbar}</span>.",
+    "Every energy gap increases by <span class=\"fl-inline\">E_c</span>.",
+    "Probabilities oscillate at an additional angular frequency <span class=\"fl-inline\">E_c/\\hbar</span>."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>What is the physical significance of a normalized eigenvector of a time-independent Hamiltonian?</p>",
+   "prompt": "<p>What is guaranteed for a normalized eigenvector of a time-independent Hamiltonian?</p>",
    "choices": [
-    "Always localized detector paths.",
-    "Stationary directions that acquire only dynamical phase under time-independent evolution.",
-    "Matrices with zero norm.",
-    "Probabilities rather than state vectors."
+    "Every component in any fixed basis is constant in time.",
+    "Its evolution multiplies it by a phase, leaving the probabilities of fixed measurements constant.",
+    "It yields a definite result for every observable.",
+    "It must have zero energy to remain stationary."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>For an ammonia molecule with reflection symmetry interchanging its localized configurations, which equality follows in that basis?</p>",
+   "prompt": "<p>Reflection interchanges two localized configurations of ammonia and leaves the Hamiltonian invariant. Which relation must hold in that basis?</p>",
    "choices": [
-    "<i>H<sub>11</sub>=-H<sub>22</sub></i> necessarily",
-    "<i>H<sub>12</sub>=0</i> because the configurations are distinct",
-    "<i>H<sub>11</sub>=H<sub>12</sub></i> by normalization",
-    "<i>H<sub>11</sub>=H<sub>22</sub>=E<sub>0</sub></i>"
+    "<span class=\"fl-inline\">H_{11}=-H_{22}</span>",
+    "<span class=\"fl-inline\">H_{12}=0</span>",
+    "<span class=\"fl-inline\">H_{11}=H_{12}</span>",
+    "<span class=\"fl-inline\">H_{11}=H_{22}</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For ammonia with both diagonal energies <span class=\"fl-inline\">E_0</span> and both couplings <span class=\"fl-inline\">-A</span> where <span class=\"fl-inline\">A&gt;0</span>, which normalized combination lies lower in energy?</p>",
+   "prompt": "<p>The two diagonal energies of ammonia are <span class=\"fl-inline\">E_0</span> and both off-diagonal elements are <span class=\"fl-inline\">-A</span>, with <span class=\"fl-inline\">A&gt;0</span>. Which column is a normalized ground state, and what is its energy?</p>",
    "choices": [
-    "The antisymmetric state, with <i>E<sub>0</sub>-A</i>.",
-    "The symmetric state, with <i>E<sub>0</sub>-A</i>.",
-    "Both localized states separately remain exact eigenstates.",
-    "The symmetric state, with <i>E<sub>0</sub>+A</i>."
+    "<span class=\"fl-inline\">(1,-1)^{\\mathsf T}/\\sqrt2</span>, <span class=\"fl-inline\">E_0-A</span>",
+    "<span class=\"fl-inline\">(1,1)^{\\mathsf T}/\\sqrt2</span>, <span class=\"fl-inline\">E_0-A</span>",
+    "<span class=\"fl-inline\">(1,0)^{\\mathsf T}</span>, <span class=\"fl-inline\">E_0</span>",
+    "<span class=\"fl-inline\">(1,1)^{\\mathsf T}/\\sqrt2</span>, <span class=\"fl-inline\">E_0+A</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>What is the energy gap of an unbiased ammonia inversion doublet with coupling <span class=\"fl-inline\">-A</span> and <span class=\"fl-inline\">A&gt;0</span>?</p>",
+   "prompt": "<p>In the unbiased ammonia model with diagonal energy <span class=\"fl-inline\">E_0</span> and coupling <span class=\"fl-inline\">-A</span> for <span class=\"fl-inline\">A&gt;0</span>, which expression gives the inversion gap for every choice of energy zero?</p>",
    "choices": [
-    "<i>A</i>",
-    "<i>E<sub>0</sub></i>",
-    "<i>2E<sub>0</sub></i>",
-    "<i>2A</i>"
+    "<span class=\"fl-inline\">A</span>",
+    "<span class=\"fl-inline\">E_0</span>",
+    "<span class=\"fl-inline\">2E_0</span>",
+    "<span class=\"fl-inline\">2A</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>In the unbiased ammonia inversion model, both diagonal energies are <span class=\"fl-inline\">E_0</span> and the coupling is <span class=\"fl-inline\">-A</span>. If the molecule starts in <span class=\"fl-inline\">|1\\rangle</span>, what is <span class=\"fl-inline\">P_2(t)</span>?</p>",
+   "prompt": "<p>In the unbiased ammonia model the diagonal energies are <span class=\"fl-inline\">E_0</span> and the two couplings are <span class=\"fl-inline\">-A</span> with <span class=\"fl-inline\">A&gt;0</span>. If the molecule starts in <span class=\"fl-inline\">\\lvert1\\rangle</span>, what is the probability <span class=\"fl-inline\">P_2(t)</span> of the other configuration?</p>",
    "choices": [
-    "<i>sin<sup>2</sup>(At/</i>ℏ<i>)</i>",
-    "<i>sin<sup>2</sup>(2At/</i>ℏ<i>)</i>",
-    "<span class=\"fl-inline\">e^{-2At/\\hbar}</span>",
-    "Zero at every time."
+    "<span class=\"fl-inline\">\\sin^2(At/\\hbar)</span>",
+    "<span class=\"fl-inline\">\\sin^2(2At/\\hbar)</span>",
+    "<span class=\"fl-inline\">\\cos^2(At/\\hbar)</span>",
+    "<span class=\"fl-inline\">\\tfrac12\\sin^2(At/\\hbar)</span>"
    ],
    "section": "6"
   },

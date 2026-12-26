@@ -144,9 +144,9 @@ Feynman.add('3-08', 'answers', {
   "page": 7,
   "why": "<p>The same real energy offset multiplies every component by a phase of unit modulus. Since <span class=\"fl-inline\">I</span> commutes with <span class=\"fl-inline\">H</span>,</p><span class=\"fl-display\">U'(t)=e^{-iE_c t/\\hbar}U(t).</span><p>The phase cancels when the transition amplitude is multiplied by its conjugate.</p>",
   "other": {
-   "A": "<p>The common factor has modulus one, so all absolute squares retain their original values.</p>",
-   "C": "<p>The offset cancels from every gap.</p>",
-   "D": "<p>A real identity offset preserves Hermiticity.</p>"
+   "A": "<p>The first-order change to a propagator initially at <span class=\"fl-inline\">I</span> is diagonal. At finite times the exact change is a multiplicative phase.</p>",
+   "C": "<p>The two levels in any difference both shift. Subtracting <span class=\"fl-inline\">E_n+E_c</span> from <span class=\"fl-inline\">E_m+E_c</span> removes the offset.</p>",
+   "D": "<p>An observable beat requires a relative phase. Multiplying all components by one common phase leaves every cross term unchanged.</p>"
   }
  },
  "MCQ-16": {
@@ -154,9 +154,9 @@ Feynman.add('3-08', 'answers', {
   "page": 8,
   "why": "<p>When <span class=\"fl-inline\">H|n\\rangle=E_n|n\\rangle</span>, each power <span class=\"fl-inline\">H^k</span> in the exponential acts by <span class=\"fl-inline\">E_n^k</span>. Thus</p><span class=\"fl-display\">U(t)|n\\rangle=e^{-iE_nt/\\hbar}|n\\rangle.</span><p>All probabilities for fixed measurements are unchanged in this state.</p>",
   "other": {
-   "A": "<p>Energy states need not be localized.</p>",
-   "C": "<p>An eigenvector must be nonzero. A normalized quantum state has unit norm.</p>",
-   "D": "<p>Its components give probability amplitudes in a chosen basis. Probabilities require absolute squares.</p>"
+   "A": "<p>A nonzero energy rotates all nonzero components through a common phase. Their moduli stay fixed.</p>",
+   "C": "<p>A spin in a definite energy state along <span class=\"fl-inline\">z</span> can still have equally probable <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">-x</span> results.</p>",
+   "D": "<p>The zero of energy is adjustable. Stationarity concerns the absence of a changing relative phase.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('3-08', 'answers', {
   "page": 8,
   "why": "<p>In the unbiased molecule, the reflection <span class=\"fl-inline\">R</span> interchanges <span class=\"fl-inline\">|1\\rangle</span> and <span class=\"fl-inline\">|2\\rangle</span> and leaves <span class=\"fl-inline\">H</span> invariant. This gives a common diagonal energy,</p><span class=\"fl-display\">H_{22}=\\langle1|R^\\dagger H R|1\\rangle=H_{11}=E_0.</span><p>The symmetry still permits tunneling between the two configurations.</p>",
   "other": {
-   "A": "<p>Opposite diagonal signs are not imposed by reflection.</p>",
-   "B": "<p>Tunneling supplies nonzero coupling.</p>",
-   "C": "<p>Normalization does not equate diagonal and off-diagonal entries.</p>"
+   "A": "<p>Reflection takes the expectation in one configuration into the expectation in the other. The energy is a scalar under reflection.</p>",
+   "B": "<p>Orthogonal states can be coupled by the Hamiltonian. A real symmetric tunneling term is unchanged by exchanging the two labels.</p>",
+   "C": "<p>Reflection relates the two diagonal entries to each other. The tunneling matrix element is an independent energy scale.</p>"
   }
  },
  "MCQ-18": {
@@ -174,9 +174,9 @@ Feynman.add('3-08', 'answers', {
   "page": 9,
   "why": "<p>Apply the matrix to the equal-component vector. Each row contributes the row sum <span class=\"fl-inline\">E_0-A</span>.</p><span class=\"fl-display\">\\begin{pmatrix}E_0&amp;-A\\\\-A&amp;E_0\\end{pmatrix}\\binom11=(E_0-A)\\binom11.</span><p>The opposite-component state has energy <span class=\"fl-inline\">E_0+A</span>, which is higher for <span class=\"fl-inline\">A&gt;0</span>.</p>",
   "other": {
-   "A": "<p>The antisymmetric combination has the upper eigenvalue for this convention.</p>",
-   "C": "<p>Coupling means localized states are not stationary.</p>",
-   "D": "<p>The sign of the energy shift is reversed here.</p>"
+   "A": "<p>Acting on the opposite signs changes the off-diagonal contribution to <span class=\"fl-inline\">+A</span> times the original column.</p>",
+   "C": "<p>Acting with <span class=\"fl-inline\">H</span> gives a second component <span class=\"fl-inline\">-A</span>, so the localized column fails the eigenvector test.</p>",
+   "D": "<p>With equal signs the two terms in the first row give <span class=\"fl-inline\">E_0-A</span> before the common normalization factor.</p>"
   }
  },
  "MCQ-19": {
@@ -184,9 +184,9 @@ Feynman.add('3-08', 'answers', {
   "page": 9,
   "why": "<p>The two eigenvalues lie symmetrically about <span class=\"fl-inline\">E_0</span>. Their separation is the sum of their distances from that midpoint.</p><span class=\"fl-display\">\\Delta E=(E_0+A)-(E_0-A)=2A.</span>",
   "other": {
-   "A": "<p>This is half the gap.</p>",
-   "B": "<p>The common energy cancels.</p>",
-   "C": "<p>The gap is independent of the energy origin.</p>"
+   "A": "<p>Each level lies <span class=\"fl-inline\">A</span> from the midpoint. Crossing from the lower level to the upper covers that distance twice.</p>",
+   "B": "<p>Choose the midpoint as energy zero. Then <span class=\"fl-inline\">E_0=0</span> while the two levels still lie on opposite sides of zero.</p>",
+   "C": "<p>This is the trace, the sum of the two eigenvalues. The gap follows from their difference.</p>"
   }
  },
  "MCQ-20": {
@@ -194,9 +194,9 @@ Feynman.add('3-08', 'answers', {
   "page": 9,
   "why": "<p>The localized input has equal components in the lower and upper energy states. They enter the other localized output with opposite signs. For <span class=\"fl-inline\">u=At/\\hbar</span>,</p><span class=\"fl-display\">C_2=e^{-iE_0t/\\hbar}\\frac{e^{iu}-e^{-iu}}{2}=i e^{-iE_0t/\\hbar}\\sin u.</span><p>Consequently <span class=\"fl-inline\">P_2=\\sin^2 u</span>, which starts at zero as required.</p>",
   "other": {
-   "B": "<p>This doubles the amplitude argument and gives the wrong transfer time.</p>",
-   "C": "<p>Closed coherent evolution is oscillatory, not exponential decay.</p>",
-   "D": "<p>Nonzero coupling makes the localized state nonstationary.</p>"
+   "B": "<p>The phase difference is <span class=\"fl-inline\">2At/\\hbar</span>. Subtracting the two phase factors gives a sine of half their phase difference.</p>",
+   "C": "<p>This starts at one, as required for the probability of remaining in the original configuration.</p>",
+   "D": "<p>At relative phase <span class=\"fl-inline\">\\pi</span> the two contributions to configuration 2 add fully. Half is the time average of the probability, not its peak.</p>"
   }
  },
  "MCQ-21": {
