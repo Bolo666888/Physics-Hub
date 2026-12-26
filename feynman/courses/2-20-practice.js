@@ -3,11 +3,11 @@ Feynman.add('2-20', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>What does source-free vacuum mean in a wave problem?</p>",
+   "prompt": "<p>What does it mean to treat a region of vacuum as source-free during a wave experiment?</p>",
    "choices": [
     "The fields must be static.",
-    "All electric and magnetic fields must vanish everywhere.",
-    "No source has ever existed anywhere.",
+    "The field energy in the region must stay fixed.",
+    "No incident wave may cross the boundary of the region.",
     "The local region has zero charge and current, but nonzero fields may enter from earlier sources or boundaries."
    ],
    "section": "1"
@@ -15,24 +15,24 @@ Feynman.add('2-20', 'practice', {
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Which is a source-free Maxwell equation in vacuum?</p>",
+   "prompt": "<p>Which equation holds throughout a source-free vacuum region for arbitrary time-dependent electromagnetic waves?</p>",
    "choices": [
-    "∇ <i>·</i> <b><i>B</i></b> <i>=1</i>",
-    "∇ <i>×</i> <b><i>E</i></b> <i>=∂</i> <b><i>B</i></b> <i>/∂ t</i>",
-    "∇ <i>·</i> <b><i>E</i></b> <i>=ρ/ε<sub>0</sub></i> with nonzero <i>ρ</i>",
-    "∇ <i>×</i> <b><i>B</i></b> <i>=c<sup>−2</sup>∂</i> <b><i>E</i></b> <i>/∂ t</i>"
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=+\\partial_t\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=-c^{-2}\\partial_t\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=c^{-2}\\partial_t\\mathbf E</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>Which identity is central to deriving the electric-field wave equation?</p>",
+   "prompt": "<p>For any smooth electric field, which expression equals <span class=\"fl-inline\">\\nabla\\times(\\nabla\\times\\mathbf E)</span> before using Gauss's law?</p>",
    "choices": [
-    "∇ <i>(</i> ∇ <i>·</i> <b><i>E</i></b> <i>)=</i> <b><i>E</i></b>",
-    "∇ <i>·(</i> ∇ <i>×</i> <b><i>E</i></b> <i>)=</i> ∇ <i><sup>2</sup></i> <b><i>E</i></b>",
-    "∇ <i>×(</i> ∇ <i>×</i> <b><i>E</i></b> <i>)=</i> ∇ <i><sup>2</sup></i> <b><i>E</i></b> always.",
-    "∇ <i>×(</i> ∇ <i>×</i> <b><i>E</i></b> <i>)=</i> ∇ <i>(</i> ∇ <i>·</i> <b><i>E</i></b> <i>)-</i> ∇ <i><sup>2</sup></i> <b><i>E</i></b>"
+    "<span class=\"fl-inline\">\\nabla(\\nabla\\cdot\\mathbf E)+\\nabla^2\\mathbf E</span>",
+    "<span class=\"fl-inline\">-\\nabla^2\\mathbf E</span> for every field",
+    "<span class=\"fl-inline\">\\nabla^2\\mathbf E-\\nabla(\\nabla\\cdot\\mathbf E)</span>",
+    "<span class=\"fl-inline\">\\nabla(\\nabla\\cdot\\mathbf E)-\\nabla^2\\mathbf E</span>"
    ],
    "section": "1"
   },
@@ -41,10 +41,10 @@ Feynman.add('2-20', 'practice', {
    "page": 6,
    "prompt": "<p>Why is satisfying the vector wave equation not sufficient to make a candidate a Maxwell field?</p>",
    "choices": [
-    "Only scalar fields can be waves.",
+    "Each component must be a single-frequency sinusoid.",
     "Divergence and first-order electric-magnetic curl constraints must also hold.",
-    "Maxwell fields cannot satisfy wave equations.",
-    "The wave equation has no time derivative."
+    "The electric and magnetic waves must have equal numerical amplitudes in SI.",
+    "The second-order equation admits only a single propagation direction."
    ],
    "section": "1"
   },
@@ -53,58 +53,58 @@ Feynman.add('2-20', 'practice', {
    "page": 7,
    "prompt": "<p>In a source-free vacuum plane-wave solution depending only on <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">t</span>, what can be said about <span class=\"fl-inline\">E_x</span>?</p>",
    "choices": [
-    "It may be any function of <i>x-ct</i>.",
-    "Its wave part is zero; only a uniform static longitudinal background may remain.",
-    "It grows linearly with <i>x</i>.",
-    "It must equal <i>cB<sub>x</sub></i>."
+    "It may be any function of <span class=\"fl-inline\">x-ct</span>.",
+    "The wave part vanishes, although a uniform static longitudinal field may remain.",
+    "It may oscillate uniformly in time if it is independent of <span class=\"fl-inline\">x</span>.",
+    "It must equal <span class=\"fl-inline\">cB_x</span>."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>If a positive-<i>x</i> plane wave has only <i>E<sub>y</sub></i>, which dynamic magnetic component accompanies it?</p>",
+   "prompt": "<p>In a single vacuum wave traveling along <span class=\"fl-inline\">+x</span>, the wave electric field is <span class=\"fl-inline\">E_y\\hat{\\mathbf y}</span>. Which dynamic magnetic field accompanies it?</p>",
    "choices": [
-    "<i>B<sub>x</sub></i>",
-    "<i>B<sub>z</sub></i>",
-    "No magnetic field.",
-    "<i>B<sub>y</sub></i>"
+    "<span class=\"fl-inline\">-(E_y/c)\\hat{\\mathbf z}</span>",
+    "<span class=\"fl-inline\">(E_y/c)\\hat{\\mathbf z}</span>",
+    "<span class=\"fl-inline\">(E_y/c)\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">(E_y/c)\\hat{\\mathbf y}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>Which way does a localized profile <span class=\"fl-inline\">f(x-ct)</span> move for <span class=\"fl-inline\">c&gt;0</span>?</p>",
+   "prompt": "<p>A localized profile <span class=\"fl-inline\">f(x-ct)</span> with <span class=\"fl-inline\">c&gt;0</span> has a single crest at <span class=\"fl-inline\">x=-a</span> at <span class=\"fl-inline\">t=0</span>, with <span class=\"fl-inline\">a&gt;0</span>. Where is the crest at <span class=\"fl-inline\">t=2a/c</span>?</p>",
    "choices": [
-    "Toward negative <i>x</i> at speed <i>c</i>.",
-    "Toward positive <i>x</i> at speed <i>c</i>.",
-    "It is stationary.",
-    "Toward positive <i>x</i> at speed <i>1/c</i>."
+    "<span class=\"fl-inline\">x=-3a</span>",
+    "<span class=\"fl-inline\">x=+a</span>",
+    "<span class=\"fl-inline\">x=-a</span>",
+    "<span class=\"fl-inline\">x=+2a</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>Which way does a localized profile <span class=\"fl-inline\">g(x+ct)</span> move for <span class=\"fl-inline\">c&gt;0</span>?</p>",
+   "prompt": "<p>A single localized pulse <span class=\"fl-inline\">g(x+ct)</span> moves past detectors at <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=d&gt;0</span>. A particular peak passes the origin at <span class=\"fl-inline\">t=0</span>. When does that peak pass <span class=\"fl-inline\">x=d</span>?</p>",
    "choices": [
-    "Toward negative <i>x</i> at speed <i>c</i>.",
-    "It has no propagation direction.",
-    "It expands spherically.",
-    "Toward positive <i>x</i>."
+    "<span class=\"fl-inline\">t=-d/c</span>",
+    "<span class=\"fl-inline\">t=d/c</span>",
+    "<span class=\"fl-inline\">t=0</span>",
+    "<span class=\"fl-inline\">t=-2d/c</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>What is the general one-dimensional solution of the ideal wave equation?</p>",
+   "prompt": "<p>Which family gives the general solution of <span class=\"fl-inline\">\\partial_t^2\\psi=c^2\\partial_x^2\\psi</span> on the full line for arbitrary smooth initial displacement and velocity?</p>",
    "choices": [
-    "<i>ψ=f(x)+g(t)</i> always.",
-    "<i>ψ=0</i> only.",
-    "<i>ψ=f(x-ct)+g(x+ct)</i>",
-    "<i>ψ=f(x<sup>2</sup>-c<sup>2</sup>t<sup>2</sup>)</i> only."
+    "<span class=\"fl-inline\">\\psi=f(x)+g(t)</span>",
+    "<span class=\"fl-inline\">\\psi=f(x-ct)</span>",
+    "<span class=\"fl-inline\">\\psi=f(x-ct)+g(x+ct)</span>",
+    "<span class=\"fl-inline\">\\psi=f(x-ct)g(x+ct)</span>"
    ],
    "section": "1"
   },
@@ -114,9 +114,9 @@ Feynman.add('2-20', 'practice', {
    "prompt": "<p>How can <span class=\"fl-inline\">2\\cos(kx)\\cos(\\omega t)</span> satisfy the one-dimensional wave equation when <span class=\"fl-inline\">\\omega=ck</span> with <span class=\"fl-inline\">k&gt;0</span>?</p>",
    "choices": [
     "It is the sum of equal waves traveling in opposite directions.",
-    "The speed must be infinite.",
-    "It secretly has zero frequency.",
-    "Standing waves violate the general solution."
+    "Its nodes move along <span class=\"fl-inline\">+x</span> at speed <span class=\"fl-inline\">c</span>.",
+    "It solves the equation only in the time average.",
+    "At each point the factor <span class=\"fl-inline\">\\cos\\omega t</span> makes it a single wave traveling along <span class=\"fl-inline\">+x</span>."
    ],
    "section": "1"
   },

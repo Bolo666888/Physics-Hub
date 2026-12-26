@@ -4,9 +4,9 @@ Feynman.add('2-20', 'answers', {
   "page": 5,
   "why": "<p>In the region of interest set <span class=\"fl-inline\">\\rho=0</span> and <span class=\"fl-inline\">\\mathbf j=\\mathbf0</span>. The curl laws still allow changing fields. For instance, a pulse launched earlier can cross the region after its source has switched off. Its history enters through the initial or boundary data.</p>",
   "other": {
-   "A": "<p>Traveling vacuum fields are allowed.</p>",
-   "B": "<p>Zero is only one homogeneous solution.</p>",
-   "C": "<p>The term describes the local domain, not all history.</p>"
+   "A": "<p>A wave can have nonzero curls of both fields even where the charge and current vanish. The time derivatives couple those two curls.</p>",
+   "B": "<p>Energy can enter or leave through a boundary. With no current doing work, the change in field energy is exactly the negative of the outward electromagnetic flux.</p>",
+   "C": "<p>A pulse produced elsewhere can enter source-free space. Excluding incoming waves would impose an extra boundary condition.</p>"
   }
  },
  "MCQ-02": {
@@ -14,9 +14,9 @@ Feynman.add('2-20', 'answers', {
   "page": 5,
   "why": "<p>With <span class=\"fl-inline\">\\mathbf j=0</span>, the magnetic curl law in vacuum becomes</p><span class=\"fl-display\">\\nabla\\times\\mathbf B=\\mu_0\\epsilon_0\\partial_t\\mathbf E</span><span class=\"fl-display\">=c^{-2}\\partial_t\\mathbf E.</span><p>The displacement term remains. Dropping it would remove the coupling that sustains a moving wave.</p>",
   "other": {
-   "A": "<p>Magnetic divergence is zero.</p>",
-   "B": "<p>Faraday's law has a minus sign.</p>",
-   "C": "<p>That explicitly includes a charge source.</p>"
+   "A": "<p>This drops the displacement current. A changing electric field can give a magnetic curl even in empty space.</p>",
+   "B": "<p>Faraday's law has a minus sign. This sign would give the wrong relative orientation of the fields in a traveling wave.</p>",
+   "C": "<p>The magnetic curl has the positive displacement term. With the negative sign in Faraday's law, that positive sign is needed for a propagating wave equation.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('2-20', 'answers', {
   "page": 6,
   "why": "<p>Faraday's law already contains one curl. Applying a second curl produces</p><span class=\"fl-display\">\\nabla\\times(\\nabla\\times\\mathbf E)</span><span class=\"fl-display\">=\\nabla(\\nabla\\cdot\\mathbf E)-\\nabla^2\\mathbf E.</span><p>In vacuum without charge the first term on the right vanishes. The minus sign in front of the Laplacian then cancels the minus sign in Faraday's law.</p>",
   "other": {
-   "A": "<p>The operations and dimensions do not match.</p>",
-   "B": "<p>Divergence of a curl is zero.</p>",
-   "C": "<p>The sign and divergence term are missing.</p>"
+   "A": "<p>Try a gradient field with a spatially varying divergence. Its curl vanishes, while the two terms here generally add instead of canceling.</p>",
+   "B": "<p>This holds if the gradient of the divergence vanishes. An arbitrary field can have nonuniform charge density, so that term must first be retained.</p>",
+   "C": "<p>For <span class=\"fl-inline\">\\mathbf E=x^2\\hat{\\mathbf y}</span>, the first curl is <span class=\"fl-inline\">2x\\hat{\\mathbf z}</span> and the second is <span class=\"fl-inline\">-2\\hat{\\mathbf y}</span>. This order would give <span class=\"fl-inline\">+2\\hat{\\mathbf y}</span>.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('2-20', 'answers', {
   "page": 6,
   "why": "<p>Consider <span class=\"fl-inline\">\\mathbf E=\\hat{\\mathbf x}F(x-ct)</span> for a smooth nonconstant <span class=\"fl-inline\">F</span>. Every component solves the wave equation, yet <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=F'(x-ct)</span> violates vacuum Gauss's law somewhere. A candidate field pair must satisfy both first-order curl relations as well as both divergence conditions.</p>",
   "other": {
-   "A": "<p>Electric and magnetic fields are vector waves.</p>",
-   "C": "<p>They do in source-free vacuum.</p>",
-   "D": "<p>It contains a second time derivative.</p>"
+   "A": "<p>A smooth traveling pulse can satisfy Maxwell's equations with a matching magnetic field. Sinusoidal components are a way to represent the pulse, with no need to restrict it to one frequency.</p>",
+   "C": "<p>Their units differ. Even a single vacuum plane wave has <span class=\"fl-inline\">E=cB</span> and the total fields in a superposition need not have that ratio.</p>",
+   "D": "<p>Both <span class=\"fl-inline\">f(x-ct)</span> and <span class=\"fl-inline\">g(x+ct)</span> solve that equation. The missing information includes which magnetic sign accompanies each electric profile.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('2-20', 'answers', {
   "page": 7,
   "why": "<p>With no <span class=\"fl-inline\">y</span> or <span class=\"fl-inline\">z</span> dependence, the divergence and longitudinal magnetic curl relations reduce to</p><span class=\"fl-display\">\\partial_x E_x=0,\\qquad \\partial_t E_x=c^2(\\nabla\\times\\mathbf B)_x=0.</span><p>Both derivatives vanish. Any longitudinal electric field is a constant background. The oscillating wave is transverse.</p>",
   "other": {
-   "A": "<p>That would generally violate zero divergence.</p>",
-   "C": "<p>Zero spatial derivative forbids this.</p>",
-   "D": "<p>The two dynamic longitudinal components vanish independently. Maxwell's equations do not tie the constant longitudinal backgrounds to each other.</p>"
+   "A": "<p>A nonconstant longitudinal profile generally has <span class=\"fl-inline\">\\partial_xE_x\\ne0</span>. With no transverse variation to cancel it, the charge-free divergence condition fails.</p>",
+   "C": "<p>With dependence only on <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">t</span>, the <span class=\"fl-inline\">x</span> component of <span class=\"fl-inline\">\\nabla\\times\\mathbf B</span> vanishes. The Ampère–Maxwell law then requires <span class=\"fl-inline\">\\partial_t E_x=0</span>.</p>",
+   "D": "<p>The field-ratio rule belongs to the transverse traveling wave. Constant longitudinal background fields can be specified independently of each other.</p>"
   }
  },
  "MCQ-06": {
@@ -54,29 +54,29 @@ Feynman.add('2-20', 'answers', {
   "page": 7,
   "why": "<p>Use the right-handed coordinate axes. For a single vacuum wave traveling along <span class=\"fl-inline\">+x</span>,</p><span class=\"fl-display\">\\mathbf B=\\frac{1}{c}\\hat{\\mathbf x}\\times(E_y\\hat{\\mathbf y})</span><span class=\"fl-display\">=\\frac{E_y}{c}\\hat{\\mathbf z}.</span><p>The magnetic component reverses when <span class=\"fl-inline\">E_y</span> changes sign. Their cross product always sends energy along <span class=\"fl-inline\">+x</span> when the fields are nonzero.</p>",
   "other": {
-   "A": "<p>The longitudinal dynamic component vanishes.</p>",
-   "C": "<p>A time-varying electric plane wave requires a magnetic field.</p>",
-   "D": "<p>That would be parallel to the electric field.</p>"
+   "A": "<p>This sign makes <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> point along <span class=\"fl-inline\">-x</span>. It belongs to a wave traveling in the opposite direction.</p>",
+   "C": "<p>The proposed magnetic component is longitudinal. If it varied with the traveling profile it would give a nonzero magnetic divergence.</p>",
+   "D": "<p>Parallel electric and magnetic fields would have a zero cross product. The curl of the varying <span class=\"fl-inline\">y</span> component of the electric field requires a magnetic component along <span class=\"fl-inline\">z</span>.</p>"
   }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Take a recognizable feature of <span class=\"fl-inline\">f</span> at argument <span class=\"fl-inline\">\\xi_0</span>. At later times that feature satisfies <span class=\"fl-inline\">x-ct=\\xi_0</span>, hence</p><span class=\"fl-display\">x(t)=\\xi_0+ct.</span><p>Its slope in a plot of position versus time is <span class=\"fl-inline\">+c</span>. The shape translates without stretching.</p>",
+  "why": "<p>Follow a fixed argument <span class=\"fl-inline\">\\xi_0</span> of the profile, so <span class=\"fl-inline\">x-ct=\\xi_0</span>. Its position satisfies</p><span class=\"fl-display\">x(t)=\\xi_0+ct.</span><p>The crest at <span class=\"fl-inline\">\\xi_0=-a</span> travels toward increasing <span class=\"fl-inline\">x</span> at speed <span class=\"fl-inline\">c</span> without stretching the profile.</p><span class=\"fl-display\">x(t)=-a+ct,\\qquad x(2a/c)=-a+2a=+a.</span><p>The crest crosses the origin halfway through this interval.</p>",
   "other": {
-   "A": "<p>That corresponds to <i>x+ct</i>.</p>",
-   "C": "<p>Its features change position with time.</p>",
-   "D": "<p>The dimensions and fixed-phase condition give speed <i>c</i>.</p>"
+   "A": "<p>This moves the crest a distance <span class=\"fl-inline\">2a</span> toward decreasing <span class=\"fl-inline\">x</span>. Holding <span class=\"fl-inline\">x-ct</span> fixed requires <span class=\"fl-inline\">x</span> to increase with <span class=\"fl-inline\">t</span>.</p>",
+   "C": "<p>A fixed value of the argument identifies a feature of the wave. At fixed position the argument changes by <span class=\"fl-inline\">-2a</span> during the stated interval.</p>",
+   "D": "<p>The distance traveled is <span class=\"fl-inline\">2a</span>, but the starting point was <span class=\"fl-inline\">-a</span>. Add the signed initial position to that displacement.</p>"
   }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Follow the crest initially at <span class=\"fl-inline\">x_0</span>. Since the argument <span class=\"fl-inline\">x+ct</span> must stay equal to <span class=\"fl-inline\">x_0</span>, its new position is <span class=\"fl-inline\">x_0-ct</span>. After a time <span class=\"fl-inline\">\\Delta t</span> the crest has moved <span class=\"fl-inline\">c\\Delta t</span> toward negative <span class=\"fl-inline\">x</span>.</p>",
+  "why": "<p>At the origin at time zero the peak has argument zero. Holding that argument fixed gives <span class=\"fl-inline\">x+ct=0</span>, or <span class=\"fl-inline\">x=-ct</span>. The peak travels in the negative <span class=\"fl-inline\">x</span> direction. Setting <span class=\"fl-inline\">x=d</span> gives <span class=\"fl-inline\">t=-d/c</span>, one transit time <b>before</b> the origin records it.</p>",
   "other": {
-   "B": "<p>The fixed-feature motion is definite.</p>",
-   "C": "<p>This is a one-dimensional profile.</p>",
-   "D": "<p>That requires <i>x-ct</i>.</p>"
+   "B": "<p>A positive delay at the right-hand detector describes a right-moving pulse. Here the peak reaches the right-hand detector first.</p>",
+   "C": "<p>At that instant the two detectors sample arguments separated by <span class=\"fl-inline\">d</span>. They cannot both see the same unique peak.</p>",
+   "D": "<p>That magnitude would represent a trip over twice the detector separation. Only the one-way delay over <span class=\"fl-inline\">d</span> enters here.</p>"
   }
  },
  "MCQ-09": {
@@ -84,9 +84,9 @@ Feynman.add('2-20', 'answers', {
   "page": 9,
   "why": "<p>Use the coordinates <span class=\"fl-inline\">u=x-ct</span> and <span class=\"fl-inline\">v=x+ct</span>. The one-dimensional wave equation becomes <span class=\"fl-inline\">4\\partial_u\\partial_v\\psi=0</span>. Integrate first in <span class=\"fl-inline\">v</span> and then in <span class=\"fl-inline\">u</span> to obtain</p><span class=\"fl-display\">\\psi(x,t)=f(x-ct)+g(x+ct).</span><p>Two independent functions allow the initial displacement and initial velocity to be specified.</p>",
   "other": {
-   "A": "<p>Separate arbitrary functions do not generally satisfy the equation.</p>",
-   "B": "<p>Many nonzero solutions exist.</p>",
-   "D": "<p>A function of <span class=\"fl-inline\">x^2-c^2t^2=uv</span> alone ties the two traveling coordinates together. Even the simple choice <span class=\"fl-inline\">\\psi=uv</span> has a nonzero mixed derivative.</p>"
+   "A": "<p>This requires <span class=\"fl-inline\">g''(t)=c^2 f''(x)</span> for every <span class=\"fl-inline\">x,t</span>. Both sides would have to be the same constant, excluding almost all pulse shapes.</p>",
+   "B": "<p>A single right-moving function forces <span class=\"fl-inline\">\\partial_t\\psi=-c\\partial_x\\psi</span> initially. Independent initial velocity data require a second function.</p>",
+   "D": "<p>A product has a mixed derivative <span class=\"fl-inline\">f'g'</span> in the characteristic coordinates. That derivative need not vanish, so generic products fail the linear equation.</p>"
   }
  },
  "MCQ-10": {
@@ -94,9 +94,9 @@ Feynman.add('2-20', 'answers', {
   "page": 9,
   "why": "<p>The cosine addition formula gives</p><span class=\"fl-display\">2\\cos(kx)\\cos(\\omega t)</span><span class=\"fl-display\">=\\cos(kx-\\omega t)+\\cos(kx+\\omega t).</span><p>With <span class=\"fl-inline\">\\omega=ck</span>, the first term travels right and the second left. Their sum has fixed nodes wherever <span class=\"fl-inline\">\\cos(kx)=0</span>. Each term solves the linear equation, so their sum does too.</p>",
   "other": {
-   "B": "<p>Each constituent travels at <i>c</i>.</p>",
-   "C": "<p>Its time dependence is nonzero.</p>",
-   "D": "<p>They are superpositions within it.</p>"
+   "B": "<p>The nodes occur wherever <span class=\"fl-inline\">\\cos kx=0</span> throughout the cycle. Each traveling contribution moves, but the nodes of their sum stay fixed.</p>",
+   "C": "<p>The spatial and temporal second derivatives are <span class=\"fl-inline\">-k^2</span> and <span class=\"fl-inline\">-\\omega^2</span> times the same field. The equation holds instant by instant when <span class=\"fl-inline\">\\omega=ck</span>.</p>",
+   "D": "<p>A local oscillation reveals frequency alone. A single forward wave has constant phase along <span class=\"fl-inline\">x-ct=\\mathrm{constant}</span>, whereas the product generally varies on such a path.</p>"
   }
  },
  "MCQ-11": {
