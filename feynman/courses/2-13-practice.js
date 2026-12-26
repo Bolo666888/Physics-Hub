@@ -171,72 +171,72 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>What is the magnetic force per unit volume on a current distribution?</p>",
+   "prompt": "<p>A small region carries conventional current density <span class=\"fl-inline\">\\mathbf j</span> in an imposed magnetic field <span class=\"fl-inline\">\\mathbf B</span>. Which expression gives the magnetic force per unit volume?</p>",
    "choices": [
-    "Magnetic force density is <b><i>j</i></b> <i>×</i> <b><i>B</i></b>.",
-    "It is <b><i>B</i></b> <i>×</i> <b><i>j</i></b> with the same sign.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "The result is zero for every source, geometry, and reference frame."
+    "<span class=\"fl-inline\">\\mathbf j\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf B\\times\\mathbf j</span>",
+    "<span class=\"fl-inline\">\\mathbf j\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf j\\times\\mathbf B/\\mu_0</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>Magnetic force density is <b><i>j</i></b> <i>×</i> <b><i>B</i></b>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A uniform current density <span class=\"fl-inline\">4\\,\\hat{\\mathbf x}\\,\\mathrm{A/m^2}</span> lies in a field <span class=\"fl-inline\">0.50\\,\\hat{\\mathbf y}\\,\\mathrm T</span>. If both current and field reverse, what is the new force density?</p>",
    "choices": [
-    "Reversing either current or field reverses the force density.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "It is <b><i>B</i></b> <i>×</i> <b><i>j</i></b> with the same sign.",
-    "The prediction must be independent of charge, current, distance, and reference frame."
+    "<span class=\"fl-inline\">+2.0\\,\\hat{\\mathbf z}\\,\\mathrm{N/m^3}</span>",
+    "<span class=\"fl-inline\">-2.0\\,\\hat{\\mathbf z}\\,\\mathrm{N/m^3}</span>",
+    "Zero",
+    "<span class=\"fl-inline\">+8.0\\,\\hat{\\mathbf z}\\,\\mathrm{N/m^3}</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which expression gives the magnetic force on a thin wire element carrying conventional current?</p>",
+   "prompt": "<p>A thin wire carries conventional current <span class=\"fl-inline\">I&gt;0</span> along the directed element <span class=\"fl-inline\">d\\boldsymbol\\ell</span>. The external magnetic field is nearly uniform across its section. What force acts on this element?</p>",
    "choices": [
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "A thin current element feels <i>d</i> <b><i>F</i></b> <i>=I d</i> <b><i>ℓ</i></b> <i>×</i> <b><i>B</i></b>.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "An additional electron-charge sign must always be inserted."
+    "<span class=\"fl-inline\">I\\mathbf B\\times d\\boldsymbol\\ell</span>",
+    "<span class=\"fl-inline\">I\\,d\\boldsymbol\\ell\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">I\\,d\\boldsymbol\\ell\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">I\\,d\\ell\\,\\mathbf B</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>A thin current element feels <i>d</i> <b><i>F</i></b> <i>=I d</i> <b><i>ℓ</i></b> <i>×</i> <b><i>B</i></b>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Two straight wires of equal length carry the same conventional current along <span class=\"fl-inline\">+x</span> in the same external field along <span class=\"fl-inline\">+z</span>. Electrons carry the current in one and positive carriers in the other. Compare their magnetic forces.</p>",
    "choices": [
-    "An additional electron-charge sign must always be inserted.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "The carrier sign and drift details enter through conventional current.",
-    "The prediction must be independent of charge, current, distance, and reference frame."
+    "The electron wire is pushed toward <span class=\"fl-inline\">+y</span>, the other toward <span class=\"fl-inline\">-y</span>.",
+    "The positive-carrier wire feels a larger force because its carriers are heavier.",
+    "Both feel equal forces toward <span class=\"fl-inline\">-y</span>.",
+    "Both feel equal forces toward <span class=\"fl-inline\">+y</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-19",
    "page": 10,
-   "prompt": "<p>What force does a closed steady current loop experience in a spatially uniform external magnetic field?</p>",
+   "prompt": "<p>A closed wire loop of arbitrary shape carries a steady current in a spatially uniform external magnetic field. Which statement about its net magnetic force holds?</p>",
    "choices": [
-    "Every segment has zero magnetic force.",
-    "A closed loop has zero net magnetic force even in every spatially varying field.",
-    "A closed current loop in a uniform magnetic field has zero net force.",
-    "The net force is proportional to the loop perimeter times the field strength."
+    "It equals the current times the perimeter times the field magnitude.",
+    "It points along the loop's magnetic moment.",
+    "It vanishes at every orientation of the loop.",
+    "It vanishes only when the loop's plane is perpendicular to the field."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>A closed current loop in a uniform magnetic field has zero net force. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A rectangular current loop has magnetic moment <span class=\"fl-inline\">\\boldsymbol\\mu</span> perpendicular to a uniform, nonzero external field <span class=\"fl-inline\">\\mathbf B</span>. Which combination of resultant force and torque magnitudes is correct?</p>",
    "choices": [
-    "Separated forces may still produce a torque.",
-    "Every segment has zero magnetic force.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "The conclusion violates charge conservation in every possible circuit."
+    "Zero force and torque <span class=\"fl-inline\">\\mu B</span>.",
+    "Zero force and zero torque.",
+    "Nonzero force and zero torque.",
+    "Nonzero force and torque <span class=\"fl-inline\">\\mu B</span>."
    ],
    "section": "3"
   },

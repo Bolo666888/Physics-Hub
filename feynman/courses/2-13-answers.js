@@ -144,19 +144,19 @@ Feynman.add('2-13', 'answers', {
   "page": 13,
   "why": "<p>Sum the magnetic forces <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> on all carriers per unit volume. Since their signed charge fluxes add to <span class=\"fl-inline\">\\mathbf j</span>, the magnetic force density is <span class=\"fl-inline\">\\mathbf f=\\mathbf j\\times\\mathbf B</span>. Its units are newtons per cubic meter.</p>",
   "other": {
-   "B": "<p>Swapping the two vectors changes the sign because the cross product is antisymmetric.</p>",
-   "C": "<p>The relative orientation of current and field fixes the force direction and its sine factor.</p>",
-   "D": "<p>A transverse field acting on a nonzero current produces a finite force density.</p>"
+   "B": "<p>The magnetic term on each carrier is <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>. Interchanging the two factors after summing would reverse every contribution.</p>",
+   "C": "<p>This would give a scalar largest for parallel current and field. A parallel drift has zero magnetic force.</p>",
+   "D": "<p>The factor <span class=\"fl-inline\">1/\\mu_0</span> occurs when replacing the current by the curl of the magnetic field. Here <span class=\"fl-inline\">\\mathbf j</span> is already specified.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The cross product is linear in each input. Replacing <span class=\"fl-inline\">\\mathbf j</span> by <span class=\"fl-inline\">-\\mathbf j</span> reverses the force, as does reversing just <span class=\"fl-inline\">\\mathbf B</span>. Reversing both leaves the product unchanged.</p>",
+  "why": "<p>The original force density points along <span class=\"fl-inline\">\\hat{\\mathbf x}\\times\\hat{\\mathbf y}=\\hat{\\mathbf z}</span>. Linearity in each factor gives</p><span class=\"fl-display\">(-\\mathbf j)\\times(-\\mathbf B)=\\mathbf j\\times\\mathbf B</span><span class=\"fl-display\">=(4)(0.50)\\,\\hat{\\mathbf z}\\,\\mathrm{N/m^3}.</span><p>The two signs cancel. Reversing either factor by itself would reverse the force density.</p>",
   "other": {
-   "B": "<p>Reversing a current or field changes force direction without creating or destroying charge.</p>",
-   "C": "<p>Swapping the two vectors changes the sign because the cross product is antisymmetric.</p>",
-   "D": "<p>Doubling the current density at fixed external field doubles the force density.</p>"
+   "B": "<p>A single reversal would negate the force. Reversing the second factor restores the original direction.</p>",
+   "C": "<p>The reversed current and field are still perpendicular. Both are present together after the reversal.</p>",
+   "D": "<p>The magnitude is the product of current density and perpendicular field, so multiply by <span class=\"fl-inline\">0.50</span> instead of dividing.</p>"
   }
  },
  "MCQ-17": {
@@ -164,19 +164,19 @@ Feynman.add('2-13', 'answers', {
   "page": 14,
   "why": "<p>For a narrow wire with area <span class=\"fl-inline\">A</span>, integrate <span class=\"fl-inline\">\\mathbf j\\times\\mathbf B</span> over volume <span class=\"fl-inline\">A\\,d\\ell</span>. With the field nearly uniform across the wire, <span class=\"fl-inline\">jA=I</span> and the length vector points along conventional current. This gives <span class=\"fl-inline\">d\\mathbf F=I\\,d\\boldsymbol\\ell\\times\\mathbf B</span>.</p>",
   "other": {
-   "A": "<p>The directed wire element must follow the stated current convention and the field must be known.</p>",
-   "C": "<p>A straight wire perpendicular to a uniform field has force magnitude <span class=\"fl-inline\">ILB</span>.</p>",
-   "D": "<p>Adding another minus sign for electrons counts their negative charge twice.</p>"
+   "A": "<p>With the length element already pointing along conventional current, reversing the order of the cross product gives the opposite force.</p>",
+   "C": "<p>The dot product measures the field parallel to the wire. That component produces no transverse magnetic force.</p>",
+   "D": "<p>This points along the field and would predict a force for a parallel wire. The actual force is perpendicular to the field.</p>"
   }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Electron drift and charge are both opposite in sign to the corresponding positive-carrier description. Their product is already included in conventional current. Once <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell</span> is specified, the external field gives the same force for either description.</p>",
+  "why": "<p>Conventional current already includes the sign of the mobile charge. Electrons drifting toward <span class=\"fl-inline\">-x</span> and positive carriers drifting toward <span class=\"fl-inline\">+x</span> can have the same <span class=\"fl-inline\">I</span>. Each segment then experiences</p><span class=\"fl-display\">\\mathbf F=I\\ell B(\\hat{\\mathbf x}\\times\\hat{\\mathbf z})</span><span class=\"fl-display\">=-I\\ell B\\hat{\\mathbf y}.</span><p>The carrier description changes neither the magnitude nor the direction at fixed current.</p>",
   "other": {
-   "A": "<p>Adding another minus sign for electrons counts their negative charge twice.</p>",
-   "B": "<p>A force transferred to the conductor by its carriers changes momentum while conserving charge.</p>",
-   "D": "<p>The force scales directly with the conventional current and the local magnetic field.</p>"
+   "A": "<p>Reversing both the carrier charge and the drift leaves their product unchanged. Reversing just one would reverse the current.</p>",
+   "B": "<p>At fixed conventional current, the magnetic force formula contains the directed length and field. Carrier mass does not enter.</p>",
+   "D": "<p>The order is current direction crossed into field direction. <span class=\"fl-inline\">\\hat{\\mathbf x}\\times\\hat{\\mathbf z}=-\\hat{\\mathbf y}</span>.</p>"
   }
  },
  "MCQ-19": {
@@ -184,19 +184,19 @@ Feynman.add('2-13', 'answers', {
   "page": 16,
   "why": "<p>With one uniform external field, it can be taken outside the loop integral. The directed length elements sum to zero because the path closes. Thus the net force is <span class=\"fl-inline\">I(\\oint d\\boldsymbol\\ell)\\times\\mathbf B=0</span>.</p>",
   "other": {
-   "A": "<p>A segment at right angles to the field has the largest force for its length.</p>",
-   "B": "<p>In a gradient the fields on opposite sides differ, so the segment forces may fail to cancel.</p>",
-   "D": "<p>The integral adds directed lengths. Oppositely directed parts cancel in a uniform field.</p>"
+   "A": "<p>Perimeter adds positive lengths. Forces use directed length elements, which cancel around a closed path in a uniform field.</p>",
+   "B": "<p>The moment can set the torque, but it supplies no net translational force in a uniform imposed field.</p>",
+   "D": "<p>That orientation is special for torque. The integral of the directed lengths is zero for any closed orientation.</p>"
   }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Opposite sides of a rectangular loop can feel equal and opposite forces along different lines of action. Their vector sum vanishes, but their moments can add. The torque is <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf B</span> for magnetic moment <span class=\"fl-inline\">\\boldsymbol\\mu</span>.</p>",
+  "why": "<p>Opposite sides have equal and opposite magnetic forces. Their lines of action can differ, giving a couple. For a moment making angle <span class=\"fl-inline\">\\theta</span> with the field,</p><span class=\"fl-display\">\\mathbf F_{\\rm net}=\\mathbf0,\\qquad</span><span class=\"fl-display\">|\\boldsymbol\\tau|=\\mu B\\sin\\theta.</span><p>At <span class=\"fl-inline\">\\theta=\\pi/2</span> the torque has its maximum magnitude <span class=\"fl-inline\">\\mu B</span>.</p>",
   "other": {
-   "B": "<p>A segment at right angles to the field has the largest force for its length.</p>",
-   "C": "<p>The torque generally depends on current, loop area and orientation relative to the field.</p>",
-   "D": "<p>A steady closed current can exert a turning moment without any accumulation of charge.</p>"
+   "B": "<p>Equal opposing forces can act on different sides of the loop. Their lever arms allow their moments to add.</p>",
+   "C": "<p>The loop closes, so the vector force sum vanishes. The perpendicular moment gives the largest torque.</p>",
+   "D": "<p>The torque value is correct, but translating the whole loop through a uniform field leaves its interaction energy unchanged.</p>"
   }
  },
  "MCQ-21": {
