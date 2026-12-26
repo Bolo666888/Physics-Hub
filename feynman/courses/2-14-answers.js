@@ -25,8 +25,8 @@ Feynman.add('2-14', 'answers', {
   "why": "<p>Replace <span class=\"fl-inline\">\\mathbf A</span> by <span class=\"fl-inline\">\\mathbf A+\\nabla\\psi</span>. The additional curl vanishes because the second mixed derivatives of smooth <span class=\"fl-inline\">\\psi</span> commute. The magnetic field and the magnetic force on a test charge at given velocity stay the same.</p>",
   "other": {
    "A": "<p>The curl is linear. Doubling the potential doubles a nonzero magnetic field.</p>",
-   "B": "<p>The curl becomes <span class=\"fl-inline\">\\nabla\\psi\\times\\mathbf A+\\psi\\mathbf B</span>. Both terms can alter the result.</p>",
-   "D": "<p>The added curl is <span class=\"fl-inline\">\\nabla\\psi\\times\\mathbf r</span>, which is generally nonzero when the gradient has a tangential component.</p>"
+   "B": "<p>Rotating a gradient generally gives it a curl. For <span class=\"fl-inline\">\\psi</span> proportional to <span class=\"fl-inline\">x^2</span>, the added vector points along <span class=\"fl-inline\">y</span> and varies with <span class=\"fl-inline\">x</span>.</p>",
+   "D": "<p>Keeping only one component of a gradient can destroy the mixed-derivative cancellation. For <span class=\"fl-inline\">\\psi</span> proportional to <span class=\"fl-inline\">xz</span>, the added <span class=\"fl-inline\">z</span> component varies with <span class=\"fl-inline\">x</span>.</p>"
   }
  },
  "MCQ-04": {
@@ -84,19 +84,19 @@ Feynman.add('2-14', 'answers', {
   "page": 8,
   "why": "<p>Stokes’s theorem converts circulation of <span class=\"fl-inline\">\\mathbf A</span> into the surface integral of <span class=\"fl-inline\">\\nabla\\times\\mathbf A</span>. Since the curl is <span class=\"fl-inline\">\\mathbf B</span>, the integral is the magnetic flux through a spanning surface with the corresponding orientation.</p>",
   "other": {
-   "B": "<p>Reversing the loop traversal reverses the paired surface normal and the sign of the flux.</p>",
-   "C": "<p>Ampère’s law relates circulation of the magnetic field to current. Here the integrand is the vector potential.</p>",
-   "D": "<p>A loop enclosing nonzero magnetic flux has nonzero circulation of the potential.</p>"
+   "B": "<p>Circulation of the magnetic field uses <span class=\"fl-inline\">\\mathbf B</span> in the line integral. Here <span class=\"fl-inline\">\\mathbf B</span> appears as the curl in the surface integral.</p>",
+   "C": "<p>The surface must have <span class=\"fl-inline\">C</span> as its boundary. A closed surface has no boundary and has zero net magnetic flux.</p>",
+   "D": "<p>An integral of a scalar gradient reduces to an endpoint difference. A vector potential can have nonzero curl and nonzero closed circulation.</p>"
   }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 9,
-  "why": "<p>A circle outside a long ideal solenoid lies where the magnetic field vanishes. Its spanning disk still crosses the field inside. The circulation of <span class=\"fl-inline\">\\mathbf A</span> around the circle equals that interior flux and can therefore be nonzero.</p>",
+  "why": "<p>Stokes's theorem relates the circulation to the flux through the full disk. The ideal field is <span class=\"fl-inline\">B_0</span> only out to <span class=\"fl-inline\">a</span> and vanishes in the outer annulus. Thus</p><span class=\"fl-display\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell</span><span class=\"fl-display\">=\\int_0^a B_0\\,2\\pi r\\,dr=\\pi a^2B_0.</span><p>The field is zero at every point of the path even though the circulation is finite.</p>",
   "other": {
-   "A": "<p>Steady currents can maintain linked magnetic flux while electric charge is conserved.</p>",
-   "B": "<p>Ampère’s law relates circulation of the magnetic field to current. Here the integrand is the vector potential.</p>",
-   "D": "<p>The amount of linked flux depends on the source and on which part of the field the loop encloses.</p>"
+   "A": "<p>The surface spanned by the path still crosses the interior field. The field on the rim alone cannot determine that flux.</p>",
+   "B": "<p>This assumes a uniform field all the way out to the path. The region between radii <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">2a</span> adds no magnetic flux.</p>",
+   "D": "<p>Doubling the loop radius doubles its circumference, but the average tangential potential falls inversely with radius.</p>"
   }
  },
  "MCQ-11": {
@@ -104,19 +104,19 @@ Feynman.add('2-14', 'answers', {
   "page": 10,
   "why": "<p>Use <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> in the steady curl law and expand the double curl. In the Coulomb gauge <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>, so the only remaining term on the left is <span class=\"fl-inline\">-\\nabla^2\\mathbf A</span>. This fixes the source sign.</p>",
   "other": {
-   "A": "<p>A nonzero current density gives a nonzero vector Laplacian in the stated gauge.</p>",
-   "C": "<p>Without the gauge choice the gradient of the divergence must be retained.</p>",
-   "D": "<p>Charge density sources the electrostatic scalar potential. The magnetic vector potential uses current density.</p>"
+   "A": "<p>The curl law gives <span class=\"fl-inline\">-\\nabla^2\\mathbf A=\\mu_0\\mathbf j</span> after the divergence term vanishes. Isolating the Laplacian introduces a minus sign.</p>",
+   "C": "<p>This is the source-free equation. Where steady current flows, each nonzero current component supplies its own source.</p>",
+   "D": "<p>The first curl gives the field. Ampère's law acts on that field, so the source emerges after a second curl.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 10,
-  "why": "<p>In fixed Cartesian axes the unit vectors are constants. For example, the <span class=\"fl-inline\">x</span> equation reads <span class=\"fl-inline\">\\nabla^2 A_x=-\\mu_0 j_x</span>. The same scalar solution method applies separately to <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span>, with the gauge and boundary conditions checked for the combined vector.</p>",
+  "why": "<p>In fixed Cartesian axes the unit vectors are constant. The <span class=\"fl-inline\">x</span> component obeys</p><span class=\"fl-display\">\\nabla^2 A_x=-\\mu_0 j_x=0.</span><p>The harmonic function regular throughout space and vanishing at infinity is zero. The other two components have their own source equations. Nonzero boundary data on a finite region would change the uniqueness argument.</p>",
   "other": {
-   "A": "<p>Charge density sources the electrostatic scalar potential. The magnetic vector potential uses current density.</p>",
-   "C": "<p>Each Cartesian source component affects its corresponding potential through the Poisson equation.</p>",
-   "D": "<p>Steady divergence-free currents satisfy charge conservation while producing the magnetic potential.</p>"
+   "A": "<p>A nonzero constant would violate the specified behavior at infinity even though it has zero Laplacian.</p>",
+   "C": "<p>The divergence condition constrains a sum of derivatives. It is not an algebraic relation among the component values.</p>",
+   "D": "<p>The Cartesian Poisson equation pairs like indices. A cross-component derivative occurs later when forming the curl.</p>"
   }
  },
  "MCQ-13": {
@@ -124,19 +124,19 @@ Feynman.add('2-14', 'answers', {
   "page": 11,
   "why": "<p>In free space the solution kernel for a three-dimensional Poisson equation is <span class=\"fl-inline\">1/(4\\pi R)</span>, where <span class=\"fl-inline\">R=|\\mathbf r-\\mathbf r'|</span>. Multiply each source element by <span class=\"fl-inline\">\\mu_0\\mathbf j(\\mathbf r')\\,dV'</span> and add the vector contributions, with the potential vanishing at infinity.</p>",
   "other": {
-   "A": "<p>Some components can cancel by symmetry, but the potential of a current distribution is generally nonzero.</p>",
-   "B": "<p>A spatial derivative of the inverse-distance kernel supplies the inverse-square factor in the field calculation.</p>",
-   "C": "<p>This integral assumes localized steady currents, the stated gauge and the free-space boundary condition.</p>"
+   "A": "<p>The Laplacian of <span class=\"fl-inline\">1/R</span> has a negative point source. The potential integral therefore needs a positive coefficient to produce <span class=\"fl-inline\">-\\mu_0\\mathbf j</span>.</p>",
+   "B": "<p>The inverse-square weighting appears after differentiating <span class=\"fl-inline\">1/R</span> to find the field. The potential uses the undifferentiated Poisson kernel.</p>",
+   "C": "<p>Taking the magnitude gives a scalar integral and prevents cancellation of oppositely directed current elements.</p>"
   }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Each current element contributes a vector parallel to its local current density and weighted by <span class=\"fl-inline\">1/R</span>. Two equal elements with opposite currents and equal distances therefore cancel at the observation point. The curl later produces the magnetic field.</p>",
+  "why": "<p>Each contribution follows the local current and scales as <span class=\"fl-inline\">dV'/R</span>. Let <span class=\"fl-inline\">A_1</span> be the nearer contribution's magnitude. Doubling the distance halves the second contribution, and reversing the current changes its sign.</p><span class=\"fl-display\">\\mathbf A_1+\\mathbf A_2</span><span class=\"fl-display\">=A_1\\hat{\\mathbf x}-\\tfrac12 A_1\\hat{\\mathbf x}=\\tfrac12 A_1\\hat{\\mathbf x}.</span><p>These are contributions from parts of the full steady circuit. Its other elements must be included to obtain the total potential.</p>",
   "other": {
-   "A": "<p>Both source strength and distance enter the integrand, and current directions affect cancellation.</p>",
-   "B": "<p>A spatial derivative of the inverse-distance kernel supplies the inverse-square factor in the field calculation.</p>",
-   "C": "<p>A closed current distribution can generate this potential while maintaining constant charge density.</p>"
+   "A": "<p>The current densities cancel as vectors before weighting, but the two elements are at different distances.</p>",
+   "B": "<p>This applies an inverse-square weight to the farther element. The vector potential has an inverse-distance kernel.</p>",
+   "C": "<p>This adds magnitudes. The farther current points toward negative <span class=\"fl-inline\">x</span>, so its vector contribution subtracts.</p>"
   }
  },
  "MCQ-15": {
@@ -144,19 +144,19 @@ Feynman.add('2-14', 'answers', {
   "page": 12,
   "why": "<p>In a Cartesian basis the Laplacian passes through each constant unit vector. This reduces the magnetic vector equation to three scalar Poisson equations with sources proportional to <span class=\"fl-inline\">j_x</span>, <span class=\"fl-inline\">j_y</span> and <span class=\"fl-inline\">j_z</span>. Each component can be found by electrostatic methods.</p>",
   "other": {
-   "B": "<p>A radial unit vector rotates around the axis, so its angular derivative is nonzero.</p>",
-   "C": "<p>The fixed-basis condition justifies using the simple component analogy.</p>",
-   "D": "<p>A scalar Poisson problem with a nonzero component source generally has a nonzero solution.</p>"
+   "B": "<p>The correspondence equates differential equations after rescaling sources. A current density and a charge density have different physical units.</p>",
+   "C": "<p>The potential sums the directed current elements. A straight axial current can have axial potential even at a point displaced radially.</p>",
+   "D": "<p>The field uses the curl of the full potential. Solving the component equations is an intermediate step.</p>"
   }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The cylindrical vectors <span class=\"fl-inline\">\\hat{\\mathbf r}</span> and <span class=\"fl-inline\">\\hat{\\boldsymbol\\phi}</span> turn as the azimuth changes. Differentiating a vector field in that basis acts on the basis itself as well as the coefficients. Ignoring this can omit terms even in an axially symmetric problem.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\hat{\\boldsymbol\\phi}=(-\\sin\\phi,\\cos\\phi,0)</span> in fixed axes. Every Cartesian component is independent of <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">z</span>, so only the angular second derivative survives.</p><span class=\"fl-display\">\\nabla^2\\mathbf A=\\frac{A_0}{r^2}\\,\\partial_\\phi^2\\hat{\\boldsymbol\\phi}</span><span class=\"fl-display\">=-\\frac{A_0}{r^2}\\hat{\\boldsymbol\\phi}.</span><p>This example illustrates why the changing cylindrical basis must be differentiated as well as its coefficient.</p>",
   "other": {
-   "A": "<p>Changing coordinates or splitting a vector equation into components leaves the charge balance intact.</p>",
-   "B": "<p>A radial unit vector rotates around the axis, so its angular derivative is nonzero.</p>",
-   "D": "<p>The component source functions carry the current magnitude and the spatial geometry into the solution.</p>"
+   "A": "<p>The basis vector changes with azimuth. Differentiating just its coefficient loses the contribution from that rotation.</p>",
+   "B": "<p>A second derivative with respect to the azimuth reverses the unit vector, producing a minus sign.</p>",
+   "D": "<p>The first angular derivative of the azimuthal unit vector points inward. A second angular derivative points opposite the original azimuthal vector.</p>"
   }
  },
  "MCQ-17": {

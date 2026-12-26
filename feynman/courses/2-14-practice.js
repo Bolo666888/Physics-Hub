@@ -27,12 +27,12 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>Which modification preserves <span class=\"fl-inline\">\\mathbf B</span> for every smooth <span class=\"fl-inline\">\\mathbf A</span> and every smooth single-valued scalar <span class=\"fl-inline\">\\psi</span>? Here <span class=\"fl-inline\">\\mathbf r</span> is the position vector.</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\psi</span> be a smooth single-valued scalar with units of magnetic flux and let <span class=\"fl-inline\">\\hat{\\mathbf z}</span> be fixed. Which replacement leaves <span class=\"fl-inline\">\\mathbf B</span> unchanged for every <span class=\"fl-inline\">\\mathbf A</span> and <span class=\"fl-inline\">\\psi</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mathbf A\\mapsto2\\mathbf A</span>",
-    "<span class=\"fl-inline\">\\mathbf A\\mapsto\\psi\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf A\\mapsto\\mathbf A+\\hat{\\mathbf z}\\times\\nabla\\psi</span>",
     "<span class=\"fl-inline\">\\mathbf A\\mapsto\\mathbf A+\\nabla\\psi</span>",
-    "<span class=\"fl-inline\">\\mathbf A\\mapsto\\mathbf A+\\psi\\mathbf r</span>"
+    "<span class=\"fl-inline\">\\mathbf A\\mapsto\\mathbf A+\\hat{\\mathbf z}\\,\\partial_z\\psi</span>"
    ],
    "section": "1"
   },
@@ -99,96 +99,96 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>What does the circulation of the vector potential around an oriented loop measure?</p>",
+   "prompt": "<p>Let a smooth vector potential <span class=\"fl-inline\">\\mathbf A</span> be defined across an oriented surface and its boundary <span class=\"fl-inline\">C</span>. What does <span class=\"fl-inline\">\\oint_C\\mathbf A\\cdot d\\boldsymbol\\ell</span> measure?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell=\\Phi_B</span>.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "It equals enclosed electric current rather than magnetic flux.",
-    "The result is zero for every current and observation point."
+    "The signed magnetic flux through the surface.",
+    "The magnetic field circulation around <span class=\"fl-inline\">C</span>.",
+    "The magnetic flux through a closed surface surrounding <span class=\"fl-inline\">C</span>.",
+    "The potential difference between the start and end of <span class=\"fl-inline\">C</span>."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p><span class=\"fl-inline\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell=\\Phi_B</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A circular path of radius <span class=\"fl-inline\">2a</span> surrounds an ideal infinite solenoid of radius <span class=\"fl-inline\">a</span> with uniform axial field <span class=\"fl-inline\">B_0</span>. Orient the disk normal along the interior field. What is <span class=\"fl-inline\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell</span>?</p>",
    "choices": [
-    "The conclusion requires electric charge to be destroyed.",
-    "It equals enclosed electric current rather than magnetic flux.",
-    "A nonzero loop integral may surround zero local exterior field.",
-    "The result must be independent of current, distance, and source geometry."
+    "Zero, since the path lies in a field-free region.",
+    "<span class=\"fl-inline\">4\\pi a^2 B_0</span>",
+    "<span class=\"fl-inline\">\\pi a^2 B_0</span>",
+    "<span class=\"fl-inline\">2\\pi a^2 B_0</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>What equation does the steady vector potential obey in the Coulomb gauge?</p>",
+   "prompt": "<p>A steady current density <span class=\"fl-inline\">\\mathbf j</span> produces a magnetic vector potential in the Coulomb gauge in vacuum. Which differential equation determines the source term?</p>",
    "choices": [
-    "The result is zero for every current and observation point.",
-    "In the Coulomb gauge, <span class=\"fl-inline\">\\nabla^2\\mathbf A=-\\mu_0\\mathbf j</span> for steady currents.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "The source is charge density <i>ρ</i> rather than current."
+    "<span class=\"fl-inline\">\\nabla^2\\mathbf A=+\\mu_0\\mathbf j</span>",
+    "<span class=\"fl-inline\">\\nabla^2\\mathbf A=-\\mu_0\\mathbf j</span>",
+    "<span class=\"fl-inline\">\\nabla^2\\mathbf A=\\mathbf0</span> even inside the wire.",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf A=\\mu_0\\mathbf j</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>In the Coulomb gauge, <span class=\"fl-inline\">\\nabla^2\\mathbf A=-\\mu_0\\mathbf j</span> for steady currents. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>In fixed Cartesian axes, a localized steady current has <span class=\"fl-inline\">j_x=0</span> throughout space but may have nonzero <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> components. For a Coulomb-gauge potential regular everywhere and vanishing at infinity, what follows for <span class=\"fl-inline\">A_x</span>?</p>",
    "choices": [
-    "The source is charge density <i>ρ</i> rather than current.",
-    "Each fixed Cartesian component resembles a scalar Poisson problem.",
-    "The result must be independent of current, distance, and source geometry.",
-    "The conclusion requires electric charge to be destroyed."
+    "It must be a nonzero constant.",
+    "It vanishes by the source-free scalar equation and the boundary condition.",
+    "It equals <span class=\"fl-inline\">A_y+A_z</span> because the potential is divergence-free.",
+    "It is determined by <span class=\"fl-inline\">j_y</span> through <span class=\"fl-inline\">\\nabla^2 A_x=-\\mu_0 j_y</span>."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>What is the free-space vector potential of a localized steady current density in the Coulomb gauge?</p>",
+   "prompt": "<p>For a localized steady current in free space, choose the Coulomb gauge with <span class=\"fl-inline\">\\mathbf A\\to0</span> at infinity and let <span class=\"fl-inline\">R=|\\mathbf r-\\mathbf r'|</span>. Which volume integral gives <span class=\"fl-inline\">\\mathbf A(\\mathbf r)</span>?</p>",
    "choices": [
-    "The result is zero for every current and observation point.",
-    "The kernel is <i>R<sup>2</sup></i> in the denominator.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "<span class=\"fl-inline\">\\displaystyle\\mathbf A=\\frac{\\mu_0}{4\\pi}\\int\\frac{\\mathbf j(\\mathbf r')}{R}\\,dV'</span>, where <span class=\"fl-inline\">R=|\\mathbf r-\\mathbf r'|</span>."
+    "<span class=\"fl-inline\">\\displaystyle-\\frac{\\mu_0}{4\\pi}\\int \\frac{\\mathbf j(\\mathbf r')}{R}\\,dV'</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\frac{\\mu_0}{4\\pi}\\int \\frac{\\mathbf j(\\mathbf r')}{R^2}\\,dV'</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\frac{\\mu_0}{4\\pi}\\int \\frac{|\\mathbf j(\\mathbf r')|}{R}\\,dV'</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\frac{\\mu_0}{4\\pi}\\int \\frac{\\mathbf j(\\mathbf r')}{R}\\,dV'</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p><span class=\"fl-inline\">\\displaystyle\\mathbf A=\\frac{\\mu_0}{4\\pi}\\int\\frac{\\mathbf j(\\mathbf r')}{R}\\,dV'</span>, where <span class=\"fl-inline\">R=|\\mathbf r-\\mathbf r'|</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>In the free-space source integral for <span class=\"fl-inline\">\\mathbf A</span>, two equal volume elements at distances <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">2R</span> carry current densities <span class=\"fl-inline\">+j\\hat{\\mathbf x}</span> and <span class=\"fl-inline\">-j\\hat{\\mathbf x}</span>. What do their contributions add to, in units of the nearer element's magnitude?</p>",
    "choices": [
-    "The result must be independent of current, distance, and source geometry.",
-    "The kernel is <i>R<sup>2</sup></i> in the denominator.",
-    "The conclusion requires electric charge to be destroyed.",
-    "Current direction is retained while distance supplies scalar weighting."
+    "Zero",
+    "<span class=\"fl-inline\">\\tfrac34\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">\\tfrac32\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">\\tfrac12\\hat{\\mathbf x}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>How can the electrostatic Poisson equation help us solve a vector-potential problem?</p>",
+   "prompt": "<p>Why can the electrostatic scalar Poisson solution be reused for the Cartesian components of a magnetostatic Coulomb-gauge potential?</p>",
    "choices": [
-    "The electrostatic analogy works directly for fixed Cartesian components.",
-    "Every radial component can be copied as though its basis were constant.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "The result is zero for every current and observation point."
+    "Each fixed Cartesian basis vector has zero spatial derivative.",
+    "Each component of current is physically a static electric charge density.",
+    "The vector potential must be parallel to the observation direction.",
+    "The magnetic field is the negative gradient of each component of the potential."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>The electrostatic analogy works directly for fixed Cartesian components. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Consider <span class=\"fl-inline\">\\mathbf A=A_0\\hat{\\boldsymbol\\phi}</span> in an annulus <span class=\"fl-inline\">r&gt;0</span> around the <span class=\"fl-inline\">z</span> axis, with constant <span class=\"fl-inline\">A_0</span>. What is its vector Laplacian?</p>",
    "choices": [
-    "The conclusion requires electric charge to be destroyed.",
-    "Every radial component can be copied as though its basis were constant.",
-    "A changing cylindrical basis requires additional derivative care.",
-    "The result must be independent of current, distance, and source geometry."
+    "<span class=\"fl-inline\">\\mathbf0</span>, since the coefficient is constant.",
+    "<span class=\"fl-inline\">+(A_0/r^2)\\hat{\\boldsymbol\\phi}</span>",
+    "<span class=\"fl-inline\">-(A_0/r^2)\\hat{\\boldsymbol\\phi}</span>",
+    "<span class=\"fl-inline\">-(A_0/r^2)\\hat{\\mathbf r}</span>"
    ],
    "section": "2"
   },
