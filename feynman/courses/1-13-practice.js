@@ -351,9 +351,9 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>Which expression correctly writes the gravitational potential energy of <i>N</i> particles without double counting?</p>",
+   "prompt": "<p>Which expression gives the Newtonian gravitational potential energy of <span class=\"fl-inline\">N</span> distinct point masses, taking all pair energies to vanish at infinite separation?</p>",
    "choices": [
-    "<i>-Σ<sub>i</sub> Gm<sub>i</sub><sup>2</sup>/r<sub>i</sub></i>",
+    "<span class=\"fl-inline\">-\\sum_i Gm_i^2/r_i</span>",
     "<span class=\"fl-inline\">-\\sum_i\\sum_{j\\ne i}Gm_i m_j/r_{ij}</span>",
     "<span class=\"fl-inline\">-\\sum_{i&lt;j}Gm_i m_j/r_{ij}</span>",
     "<span class=\"fl-inline\">+\\sum_{i&lt;j}Gm_i m_j/r_{ij}^2</span>"
@@ -363,12 +363,12 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Three identical masses <i>m</i> occupy an equilateral triangle of side <i>a</i>. Their gravitational potential energy is</p>",
+   "prompt": "<p>Three identical point masses <span class=\"fl-inline\">m</span> occupy an equilateral triangle of side <span class=\"fl-inline\">a</span>. What is their gravitational potential energy relative to infinite separation?</p>",
    "choices": [
-    "<i>-Gm<sup>2</sup>/a</i>",
-    "<i>-6Gm<sup>2</sup>/a</i>",
-    "<i>+3Gm<sup>2</sup>/a</i>",
-    "<i>-3Gm<sup>2</sup>/a</i>"
+    "<span class=\"fl-inline\">-Gm^2/a</span>",
+    "<span class=\"fl-inline\">-6Gm^2/a</span>",
+    "<span class=\"fl-inline\">+3Gm^2/a</span>",
+    "<span class=\"fl-inline\">-3Gm^2/a</span>"
    ],
    "section": "3"
   },

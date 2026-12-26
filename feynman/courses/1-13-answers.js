@@ -166,7 +166,7 @@ Feynman.add('1-13', 'answers', {
   "other": {
    "A": "<p>A fixed positive circulation would allow net energy gain per cycle and is incompatible with a conservative force.</p>",
    "B": "<p>Reversing the loop would change a negative value to positive, again contradicting conservativeness.</p>",
-   "C": "<p>Work by a position-dependent conservative force depends on the path geometry, not traversal speed, and vanishes for a closed loop.</p>"
+   "C": "<p>For this force the endpoints determine the work. Neither traversal speed nor the shape of the return path can change the zero result for a closed loop.</p>"
   }
  },
  "MCQ-18": {
@@ -176,7 +176,7 @@ Feynman.add('1-13', 'answers', {
   "other": {
    "A": "<p>A positive gradient points toward increasing potential, opposite a conservative force.</p>",
    "B": "<p>Multiplying potential by position does not generally have force units or direction.</p>",
-   "D": "<p>Division by a vector is not the gradient operation and is not generally defined.</p>"
+   "D": "<p>Dividing a scalar energy by the distance <span class=\"fl-inline\">r</span> can produce force units, but it supplies no vector direction. It would also change when a constant is added to <span class=\"fl-inline\">U</span>.</p>"
   }
  },
  "MCQ-19": {
@@ -192,17 +192,17 @@ Feynman.add('1-13', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Initially the energy is entirely elastic. At equilibrium the extension vanishes and the cart's energy is entirely kinetic. With initial amplitude <span class=\"fl-inline\">A=0.20\\,\\mathrm m</span>,</p><span class=\"fl-display\">\\tfrac12kA^2=\\tfrac12mv^2</span><span class=\"fl-display\">v=A\\sqrt{k/m}</span><span class=\"fl-display\">=(0.20\\,\\mathrm m)(10\\,\\mathrm{s^{-1}})=2.0\\,\\mathrm{m/s}.</span><p>Both expressions for energy give <span class=\"fl-inline\">2.0\\,\\mathrm J</span>. The speed is maximal here even though the instantaneous spring force vanishes.</p>",
+  "why": "<p>Initially the energy is entirely elastic. At equilibrium the extension vanishes and the block's energy is entirely kinetic. With initial amplitude <span class=\"fl-inline\">A=0.20\\,\\mathrm m</span>,</p><span class=\"fl-display\">\\tfrac12kA^2=\\tfrac12mv^2</span><span class=\"fl-display\">v=A\\sqrt{k/m}</span><span class=\"fl-display\">=(0.20\\,\\mathrm m)(10\\,\\mathrm{s^{-1}})=2.0\\,\\mathrm{m/s}.</span><p>Both expressions for energy give <span class=\"fl-inline\">2.0\\,\\mathrm J</span>. The speed is maximal here even though the instantaneous spring force vanishes.</p>",
   "other": {
    "A": "<p>It corresponds to only <i>0.50 J</i>, less than the stored <i>2.0 J</i>.</p>",
    "C": "<p>This doubles the speed and quadruples the required energy.</p>",
-   "D": "<p>This omits the extension factor after taking <i>√(k/m)</i>.</p>"
+   "D": "<p>The number <span class=\"fl-inline\">20</span> comes from the initial force magnitude <span class=\"fl-inline\">kx=20\\,\\mathrm N</span>. The speed at equilibrium depends on the stored energy and the mass.</p>"
   }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 7,
-  "why": "<p><span class=\"fl-inline\">T=\\tfrac12mv^2</span> matches because speeds match, and <i>U=-GMm/r</i> matches because radii match.</p><p><b>Diagnostic idea:</b> Energy is scalar and discards information about velocity direction.</p>",
+  "why": "<p>Take the source to have mass <span class=\"fl-inline\">M</span> and both test particles to be outside it. Each has mechanical energy</p><span class=\"fl-display\">E=\\tfrac12mv^2-\\frac{GMm}{r}.</span><p>The two terms match separately because <span class=\"fl-inline\">m</span>, <span class=\"fl-inline\">v</span> and <span class=\"fl-inline\">r</span> match. A radial trajectory and a tangential one can nevertheless have different angular momenta, since <span class=\"fl-inline\">\\mathbf r\\times m\\mathbf v</span> retains direction information.</p>",
   "other": {
    "A": "<p>Direction affects angular momentum but kinetic energy uses speed squared, not velocity direction.</p>",
    "B": "<p>Radial motion is unnecessary; any direction with the same speed at the same radius gives the same <i>T+U</i>.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-24": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Large systematic drift is a numerical or implementation diagnostic: step size, integrator, force formula, or arithmetic deserves inspection.</p><p><b>Diagnostic idea:</b> A conserved quantity is an excellent independent simulation check.</p>",
+  "why": "<p>Independently calculate the specific orbital energy from the positions and speeds saved by the integrator. For an inverse-square orbit about a fixed mass,</p><span class=\"fl-display\">\\varepsilon(t)=\\tfrac12v(t)^2-\\frac{GM}{r(t)}.</span><p>Repeat with half the time step over the same physical duration and compare the drift. If it shrinks, discretization error is a plausible cause. If it persists, check the force, units, energy calculation and arithmetic before drawing physical conclusions.</p>",
   "other": {
    "A": "<p>Ideal Newtonian gravity is conservative; real energy transfer must be modeled rather than assumed from numerical drift.</p>",
    "B": "<p>Circularity does not follow from an energy error.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The numerical zero shifts, while <i>Δ U</i>, work, forces, speeds, and turning locations remain unchanged.</p><p><b>Diagnostic idea:</b> Potential reference is a gauge choice; observable mechanics uses differences.</p>",
+  "why": "<p>Take <span class=\"fl-inline\">U'=U+C</span> with constant <span class=\"fl-inline\">C</span>. The two endpoints acquire identical shifts, and the derivative of the shift vanishes.</p><span class=\"fl-display\">U'_f-U'_i=U_f-U_i</span><span class=\"fl-display\">-\\nabla U'=-\\nabla U.</span><p>The total energy changes from <span class=\"fl-inline\">E</span> to <span class=\"fl-inline\">E+C</span>. The kinetic energy <span class=\"fl-inline\">E-U</span> therefore remains unchanged, as do the speeds and turning locations.</p>",
   "other": {
    "A": "<p><i>-∇(U+C)=-∇ U</i> because a constant has zero gradient.</p>",
    "C": "<p>Turning points solve <i>E-U=0</i>; both <i>E</i> and <i>U</i> shift consistently.</p>",
@@ -292,17 +292,17 @@ Feynman.add('1-13', 'answers', {
  "MCQ-30": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Restricting <i>i&lt;j</i> lists each attractive pair once with <span class=\"fl-inline\">-Gm_i m_j/r_{ij}</span>.</p><p><b>Diagnostic idea:</b> Potential is one configuration energy per unordered interaction pair.</p>",
+  "why": "<p>List three masses first. Their distinct interactions are <span class=\"fl-inline\">(1,2)</span>, <span class=\"fl-inline\">(1,3)</span> and <span class=\"fl-inline\">(2,3)</span>. The same rule for <span class=\"fl-inline\">N</span> masses is to select a pair only when its first index is smaller than its second.</p><span class=\"fl-display\">U=-\\sum_{i&lt;j}\\frac{Gm_i m_j}{r_{ij}}.</span><p>This gives <span class=\"fl-inline\">N(N-1)/2</span> contributions, excludes self-pairs and assigns each interaction its attractive sign when the zero is at infinite separation.</p>",
   "other": {
    "A": "<p>It invents self-energy terms and lacks pair separations.</p>",
-   "B": "<p>The unrestricted <i>ine j</i> double sum counts each pair twice unless multiplied by one-half.</p>",
+   "B": "<p>Including every ordered pair with <span class=\"fl-inline\">i\\ne j</span> counts <span class=\"fl-inline\">(i,j)</span> and <span class=\"fl-inline\">(j,i)</span> separately. The unrestricted sum would require a factor of <span class=\"fl-inline\">1/2</span>.</p>",
    "D": "<p>It has the wrong sign and a force-like <i>1/r<sup>2</sup></i> dependence.</p>"
   }
  },
  "MCQ-31": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Three equal-separation pairs each contribute <i>-Gm<sup>2</sup>/a</i>, totaling <i>-3Gm<sup>2</sup>/a</i>.</p><p><b>Diagnostic idea:</b> Draw the three edges and assign one energy term to each.</p>",
+  "why": "<p>Each edge of the triangle joins one pair of masses. All three edges have length <span class=\"fl-inline\">a</span> and all three products of masses equal <span class=\"fl-inline\">m^2</span>.</p><span class=\"fl-display\">U=U_{12}+U_{13}+U_{23}</span><span class=\"fl-display\">=3\\left(-\\frac{Gm^2}{a}\\right)=-\\frac{3Gm^2}{a}.</span><p>A separate count from each vertex would give six entries by including every edge twice.</p>",
   "other": {
    "A": "<p>It includes only one of the three triangle edges.</p>",
    "B": "<p>Six counts both directions for each of three unordered pairs.</p>",
