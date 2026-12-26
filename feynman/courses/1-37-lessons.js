@@ -531,7 +531,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Prepare the plate narrowly in position: fringes have a stable origin, but plate momentum is broad and recoil routes overlap. Prepare it narrowly in momentum: route kicks can separate, but position varies and fringes shift across trials. The two setups answer different questions; neither supplies simultaneous ideal records.</p>",
+    "body": "<p>A movable plate receives one of two momentum kicks separated by <span class=\"fl-inline\">q&gt;0</span>. In a simple translation model a plate offset <span class=\"fl-inline\">X</span> adds relative phase <span class=\"fl-inline\">qX/\\hbar</span>. Can a narrow momentum distribution resolve the kicks while keeping a stable phase reference?</p><p><b>Solution.</b> The initial plate spreads obey <span class=\"fl-inline\">\\Delta X\\,\\Delta P\\ge\\hbar/2</span>. The RMS spread of the unwrapped phase is therefore bounded by</p><span class=\"fl-display\">\\Delta\\phi=\\frac{q\\Delta X}{\\hbar}\\ge\\frac{q}{2\\Delta P}.</span><p>For a minimum-uncertainty Gaussian prepared with <span class=\"fl-inline\">\\Delta P=q/10</span>, the kicks are ten standard deviations apart but the phase spread is <span class=\"fl-inline\">5</span> radians. To keep that spread at <span class=\"fl-inline\">0.10</span> radian requires <span class=\"fl-inline\">\\Delta P\\ge5q</span>. The two kicked Gaussian momentum distributions then overlap strongly.</p>",
     "heading": "Worked Example 26 - Forward and reverse design choices",
     "kind": "example"
    },
@@ -541,7 +541,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A vibrating mirror with logged displacement permits phase correction during analysis, restoring visibility. Scattered thermal photons whose full states are unrecorded generally cannot be corrected from mirror data. The first is monitored classical noise; the second is environmental path marking.</p>",
+    "body": "<p>A vibration gives each trial a phase offset of <span class=\"fl-inline\">+\\pi/2</span> or <span class=\"fl-inline\">-\\pi/2</span> with equal probability. Can the fringes be recovered if the displacement is logged?</p><p><b>Solution.</b> Without the log, the modulation at phase <span class=\"fl-inline\">\\delta</span> averages to</p><span class=\"fl-display\">\\tfrac12[\\cos(\\delta+\\pi/2)+\\cos(\\delta-\\pi/2)]=0.</span><p>Sort by the logged sign. Each group has a full fringe pattern shifted by a known amount, so the two patterns can be aligned. This requires a reliable phase calibration and enough data in each group.</p><p>If scattered photons also carry orthogonal path records, the interference term within each group is already zero after those photons are ignored. Correcting the mirror motion alone cannot restore it.</p>",
     "heading": "Worked Example 27 - Two averaging mechanisms",
     "kind": "example"
    },
@@ -582,7 +582,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If phase is equally likely <i>0</i> or <i>π</i>, an equal-path bright-bin prediction alternates between maximum and minimum. Averaging the two model probabilities gives the incoherent mean. Learning the phase from a monitor lets the researcher sort trials and recover the two conditional patterns.</p>",
+    "body": "<p>A phase shifter is equally likely to be at <span class=\"fl-inline\">0</span> or <span class=\"fl-inline\">\\pi</span>. At one output of an ideal balanced interferometer the click probabilities are then <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">0</span>. What will an imperfect phase monitor tell us?</p><p><b>Solution.</b> Before reading the monitor the click probability is <span class=\"fl-inline\">\\tfrac12(1)+\\tfrac12(0)=1/2</span>. Suppose the monitor labels either setting correctly with probability <span class=\"fl-inline\">0.90</span>. Bayes' rule gives</p><span class=\"fl-display\">P(0\\mid\\text{label }0)=\\frac{0.90(0.50)}{0.90(0.50)+0.10(0.50)}=0.90.</span><p>The predicted click probabilities are now <span class=\"fl-inline\">0.90</span> and <span class=\"fl-inline\">0.10</span> in the two labeled subsets. A perfect monitor recovers the full complementary patterns. Sorting the trials never changes the unsorted count.</p>",
     "heading": "Worked Example 30 - Unknown phase",
     "kind": "example"
    },
@@ -597,7 +597,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If a detector misses closely spaced events, high-rate bright fringes are suppressed more than dark fringes, reducing visibility. Repeating at half flux while preserving single-particle coherence tests this detector nonlinearity: true normalized visibility should remain stable after correction.</p>",
+    "body": "<p>After each accepted event a detector is blind for <span class=\"fl-inline\">\\tau=1\\,\\mathrm{ms}</span>. Events arriving in that interval do not prolong it. Poisson arrival rates at bright and dark positions are <span class=\"fl-inline\">1000</span> and <span class=\"fl-inline\">200\\,\\mathrm{s^{-1}}</span>. What visibility does the instrument report?</p><p><b>Solution.</b> At true rate <span class=\"fl-inline\">r</span> the mean time between accepted events is the blind interval plus a mean wait <span class=\"fl-inline\">1/r</span> for the next arrival.</p><span class=\"fl-display\">r_{\\rm obs}=\\frac1{\\tau+1/r}=\\frac r{1+r\\tau}.</span><p>The observed rates are <span class=\"fl-inline\">500</span> and about <span class=\"fl-inline\">167\\,\\mathrm{s^{-1}}</span>. Their difference divided by their sum gives visibility <span class=\"fl-inline\">0.50</span>, down from <span class=\"fl-inline\">2/3</span>.</p><p>Halving the incident rates gives about <span class=\"fl-inline\">333</span> and <span class=\"fl-inline\">91\\,\\mathrm{s^{-1}}</span>, so the apparent visibility rises to <span class=\"fl-inline\">4/7</span>. Inverting the rate formula below saturation should recover the same true visibility in both runs.</p>",
     "heading": "Worked Example 31 - Dead-time bias",
     "kind": "example"
    },
