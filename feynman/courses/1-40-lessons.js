@@ -78,10 +78,10 @@ Feynman.add('1-40', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why can evaporation continue when only a tiny fraction exceeds the escape scale?</p>",
+    "body": "<p>Why can evaporation continue if few molecules exceed the escape energy? In a simple activation model, by what factor does the escape weight change when cooling raises <span class=\"fl-inline\">E_b/(k_BT)</span> from <span class=\"fl-inline\">8</span> to <span class=\"fl-inline\">10</span>?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p>Collisions continually redistribute molecular energy. An escaping molecule leaves the liquid, and another can later acquire enough energy to escape. If no heat is supplied, loss of especially energetic molecules cools the liquid and reduces the high-energy population. In a closed vessel returning molecules can eventually balance the outgoing flux.</p>"
+    "answer": "<p>Collisions continually redistribute energy. Other molecules can acquire enough energy to leave after the first energetic molecules have escaped. In the stated model the ratio of the new Boltzmann factor to the old one is</p><span class=\"fl-display\">\\frac{e^{-10}}{e^{-8}}=e^{-2}\\approx0.135.</span><p>The escape weight falls to about <span class=\"fl-inline\">14\\%</span> of its initial value. The rate also depends on the supply of molecules at the surface and on other kinetic factors. Without added heat the liquid tends to cool. In a closed vessel the returning vapor can eventually balance the outgoing flux.</p>"
    }
   ]
  },

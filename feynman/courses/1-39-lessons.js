@@ -44,10 +44,10 @@ Feynman.add('1-39', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why does adiabatic compression usually heat an ideal gas?</p>",
+    "body": "<p>An insulated piston does <span class=\"fl-inline\">90\\,\\mathrm J</span> of work on an ideal gas with constant total heat capacity <span class=\"fl-inline\">C_V=30\\,\\mathrm{J/K}</span>. If the gas is at rest at both endpoints, how much does it warm? Why does the energy increase?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p>During compression the piston moves inward. Molecules bouncing from the moving face gain energy on average. With no heat exchange, the work stays in the gas. For an ideal gas with positive heat capacity, increasing its internal energy raises its temperature.</p>"
+    "answer": "<p>Compression transfers energy to the gas as molecules rebound from the inward-moving piston. Insulation gives <span class=\"fl-inline\">Q=0</span>, and work done on the gas is positive. With no other energy transfers,</p><span class=\"fl-display\">\\Delta U=Q+W_{\\rm on}=90\\,\\mathrm J,\\qquad \\Delta T=\\frac{\\Delta U}{C_V}=3\\,\\mathrm K.</span><p>For this ideal gas, internal energy depends only on temperature. We can use <span class=\"fl-inline\">C_V</span> to calculate the change between equilibrium states even though the volume changed.</p>"
    }
   ]
  },

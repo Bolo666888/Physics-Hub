@@ -61,10 +61,10 @@ Feynman.add('1-43', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p>If density doubles while cross section and speed stay fixed, what happens to <i>l</i> and <i>τ</i>?</p>",
+    "body": "<p>The mean free path is <span class=\"fl-inline\">60\\,\\mathrm{nm}</span> and the mean speed is <span class=\"fl-inline\">500\\,\\mathrm{m/s}</span>. What happens to the mean free path and mean time between collisions if the number density doubles at fixed cross section and speed distribution?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> Both halve. More targets per volume shorten the flight distance and therefore the flight time at the same speed.</p>"
+    "answer": "<p>With the same collision model the mean free path obeys <span class=\"fl-inline\">\\ell\\propto1/(n\\sigma)</span>, so it falls to <span class=\"fl-inline\">30\\,\\mathrm{nm}</span>. Using the mean path length per collision and the time-averaged speed,</p><span class=\"fl-display\">\\tau_1=\\frac{60\\times10^{-9}\\,\\mathrm m}{500\\,\\mathrm{m/s}}=120\\,\\mathrm{ps},\\qquad \\tau_2=60\\,\\mathrm{ps}.</span><p>The collision frequency doubles. The path and time both halve because the speed scale is unchanged.</p>"
    }
   ]
  },
