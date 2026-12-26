@@ -245,8 +245,8 @@ Feynman.add('1-48', 'answers', {
   "why": "<p>The sum of two equal-amplitude waves contains the slow factor <span class=\"fl-inline\">\\cos[(\\Delta k\\,x-\\Delta\\omega\\,t)/2]</span>. Along any particular envelope maximum,</p><span class=\"fl-display\">\\Delta k\\,dx-\\Delta\\omega\\,dt=0.</span><p>The common half cancels and the speed with sign is <span class=\"fl-inline\">\\Delta\\omega/\\Delta k</span>. Reversing the component labels changes both signs, leaving this ratio fixed.</p>",
   "other": {
    "B": "<p>This is the reciprocal and has inverse-speed units.</p>",
-   "C": "<p>This estimates carrier phase speed.</p>",
-   "D": "<p>The product has the wrong units.</p>"
+   "C": "<p>This ratio describes a crest of the fast carrier. A crest of the slow modulation instead keeps the phase difference <span class=\"fl-inline\">\\Delta k\\,x-\\Delta\\omega\\,t</span> fixed.</p>",
+   "D": "<p>Multiplying a frequency by a wave number gives inverse length per time. An envelope speed must have length per time units.</p>"
   }
  },
  "MCQ-26": {
@@ -254,8 +254,8 @@ Feynman.add('1-48', 'answers', {
   "page": 9,
   "why": "<p>Two nearby components have envelope velocity <span class=\"fl-inline\">\\Delta\\omega/\\Delta k</span>. Bring them together at <span class=\"fl-inline\">k_0</span> on a differentiable dispersion curve,</p><span class=\"fl-display\">v_g=\\lim_{\\Delta k\\to0}\\frac{\\omega(k_0+\\Delta k)-\\omega(k_0)}{\\Delta k}</span><span class=\"fl-display\">=\\omega'(k_0).</span><p>For a narrow band this slope sets the translation speed to first order in bandwidth.</p>",
   "other": {
-   "A": "<p>This is the reciprocal slope.</p>",
-   "B": "<p>That is phase velocity.</p>",
+   "A": "<p>When the slope is finite and nonzero, <span class=\"fl-inline\">dk/d\\omega</span> measures travel time per unit length. Its reciprocal is a speed.</p>",
+   "B": "<p>The ratio <span class=\"fl-inline\">\\omega/k</span> follows one crest. In a dispersive medium the packet envelope can advance more slowly or more quickly than a crest.</p>",
    "C": "<p>Curvature governs leading packet distortion, not center speed.</p>"
   }
  },
@@ -264,7 +264,7 @@ Feynman.add('1-48', 'answers', {
   "page": 10,
   "why": "<p>A straight line <span class=\"fl-inline\">\\omega=ck</span> through the origin has the same slope from the origin and along its tangent,</p><span class=\"fl-display\">\\frac{\\omega}{k}=c,\\qquad \\frac{d\\omega}{dk}=c.</span><p>Every phase is <span class=\"fl-inline\">k(x-ct)</span>. A superposition on this branch translates unchanged because every component shares the same speed.</p>",
   "other": {
-   "A": "<p>Nonzero frequencies are allowed.</p>",
+   "A": "<p>For every positive wave number on this branch the frequency is positive. The fixed quantity is the ratio <span class=\"fl-inline\">\\omega/k</span>.</p>",
    "B": "<p>The derivative is finite and equals <i>c</i>.</p>",
    "D": "<p>The relation supports a continuum of wave numbers.</p>"
   }
@@ -284,7 +284,7 @@ Feynman.add('1-48', 'answers', {
   "page": 10,
   "why": "<p>Square the dispersion law to get <span class=\"fl-inline\">\\omega^2=gk</span>. Differentiating gives <span class=\"fl-inline\">2\\omega v_g=g</span>. Substitute <span class=\"fl-inline\">g=\\omega^2/k</span> to obtain</p><span class=\"fl-display\">v_g=\\frac{g}{2\\omega}=\\frac{\\omega}{2k}=\\frac{v_p}{2}.</span><p>The crests advance through a narrow group in this model.</p>",
   "other": {
-   "A": "<p>The factor is inverted.</p>",
+   "A": "<p>A square-root dispersion law has a shallower tangent than the line joining the origin to the selected point. The crests move twice as fast as the group.</p>",
    "C": "<p>A square-root curve has a smaller tangent slope than its slope from the origin at every positive <span class=\"fl-inline\">k</span>.</p>",
    "D": "<p>The dispersion curve has a positive slope.</p>"
   }
@@ -314,7 +314,7 @@ Feynman.add('1-48', 'answers', {
   "page": 11,
   "why": "<p>With horizontal coordinate <span class=\"fl-inline\">k</span> and vertical coordinate <span class=\"fl-inline\">\\omega</span>, draw a straight line from <span class=\"fl-inline\">(0,0)</span> to the chosen point. Its rise over run is</p><span class=\"fl-display\">\\frac{\\omega-0}{k-0}=\\frac{\\omega}{k}=v_p.</span><p>For example, <span class=\"fl-inline\">(k,\\omega)=(5\\,\\mathrm{m^{-1}},20\\,\\mathrm{s^{-1}})</span> gives <span class=\"fl-inline\">4\\,\\mathrm{m/s}</span> regardless of the local curvature.</p>",
   "other": {
-   "A": "<p>That slope is group velocity.</p>",
+   "A": "<p>The tangent is a local derivative. For <span class=\"fl-inline\">\\omega=ak^2</span> it gives <span class=\"fl-inline\">2ak</span>, twice the phase speed <span class=\"fl-inline\">ak</span>.</p>",
    "B": "<p>A vertical line has undefined slope and no velocity meaning here.</p>",
    "D": "<p>Its slope is zero regardless of the wave.</p>"
   }
@@ -324,8 +324,8 @@ Feynman.add('1-48', 'answers', {
   "page": 11,
   "why": "<p>The envelope velocity for two nearby points is the slope joining them. As their separation shrinks, this line approaches the tangent,</p><span class=\"fl-display\">v_g=\\lim_{\\Delta k\\to0}\\frac{\\Delta\\omega}{\\Delta k}=\\frac{d\\omega}{dk}.</span><p>For <span class=\"fl-inline\">\\omega=ak^2</span> the tangent slope is <span class=\"fl-inline\">2ak</span>, while the slope from the origin is <span class=\"fl-inline\">ak</span>.</p>",
   "other": {
-   "A": "<p>That gives phase velocity.</p>",
-   "B": "<p>No such construction is the group velocity.</p>",
+   "A": "<p>The origin-to-point line has slope <span class=\"fl-inline\">\\omega/k</span>. It can match the local slope for a straight branch through the origin, but fails in general.</p>",
+   "B": "<p>Interchanging the axes would invert a nonzero slope. An intercept on either graph cannot supply the required change in frequency per change in wave number.</p>",
    "D": "<p>An integral of the curve does not give the local packet speed.</p>"
   }
  },
@@ -356,7 +356,7 @@ Feynman.add('1-48', 'answers', {
   "other": {
    "A": "<p>Spectral loss and strongly varying slopes can shift the observed peak by reshaping the pulse.</p>",
    "C": "<p>An exact monochromatic wave has no localized message envelope.</p>",
-   "D": "<p>Velocity measurement requires temporal comparison.</p>"
+   "D": "<p>A spatial intensity profile at one instant can locate a pulse. Finding its travel time requires a second timing reference, such as the emission time or arrival at another detector.</p>"
   }
  },
  "MCQ-37": {
@@ -375,7 +375,7 @@ Feynman.add('1-48', 'answers', {
   "why": "<p>If <span class=\"fl-inline\">\\omega''(k)=0</span> throughout the band, write <span class=\"fl-inline\">\\omega(k)=a+bk</span> there. Each component then contains</p><span class=\"fl-display\">e^{i(kx-\\omega t)}=e^{-iat}e^{ik(x-bt)}.</span><p>The common phase factor leaves the envelope magnitude unchanged. The whole envelope translates at speed <span class=\"fl-inline\">b</span> without curvature-induced spreading.</p>",
   "other": {
    "A": "<p>The first derivative can be nonzero even when curvature is zero.</p>",
-   "B": "<p>Phase remains well defined.</p>",
+   "B": "<p>A linear dispersion relation can still give a nonzero phase <span class=\"fl-inline\">kx-(a+bk)t</span>. Zero curvature only removes the quadratic phase variation with wave number.</p>",
    "D": "<p>A band can lie on a linear segment.</p>"
   }
  },
@@ -455,7 +455,7 @@ Feynman.add('1-48', 'answers', {
   "why": "<p>With total relativistic energy, the monochromatic phase velocity is <span class=\"fl-inline\">\\omega/k=E/p</span>. The packet travels at <span class=\"fl-inline\">dE/dp=pc^2/E</span>. Multiplication gives</p><span class=\"fl-display\">v_pv_g=\\frac Ep\\,\\frac{pc^2}{E}=c^2.</span><p>For a massive particle <span class=\"fl-inline\">|v_g|&lt;c</span>, so <span class=\"fl-inline\">|v_p|&gt;c</span> at nonzero momentum. The crest alone carries no localized message.</p>",
   "other": {
    "A": "<p>Massive-particle dispersion is nonlinear, so the two generally differ.</p>",
-   "B": "<p>No such sum rule follows.</p>",
+   "B": "<p>For a particle with <span class=\"fl-inline\">v_g=0.5c</span>, the phase speed is <span class=\"fl-inline\">2c</span> using total energy. The sum is then <span class=\"fl-inline\">2.5c</span>, and the product is <span class=\"fl-inline\">c^2</span>.</p>",
    "C": "<p>The group velocity equals the subluminal particle speed.</p>"
   }
  },

@@ -303,7 +303,7 @@ Feynman.add('1-48', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>The narrow-band group velocity is</p>",
+   "prompt": "<p>For a narrow packet on a differentiable dispersion branch <span class=\"fl-inline\">\\omega(k)</span>, what is the group velocity at its central wave number?</p>",
    "choices": [
     "<span class=\"fl-inline\">dk/d\\omega</span>",
     "<span class=\"fl-inline\">\\omega/k</span>",
@@ -315,11 +315,11 @@ Feynman.add('1-48', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A medium with <i>ω=ck</i> is nondispersive because</p>",
+   "prompt": "<p>On a branch with <span class=\"fl-inline\">\\omega=ck</span>, constant <span class=\"fl-inline\">c&gt;0</span> and <span class=\"fl-inline\">k&gt;0</span>, why is propagation nondispersive?</p>",
    "choices": [
     "its frequency is zero",
     "its group velocity is infinite",
-    "all components have <i>v<sub>p</sub>=v<sub>g</sub>=c</i>",
+    "All components have <span class=\"fl-inline\">v_p=v_g=c</span>.",
     "only one wave number can propagate"
    ],
    "section": "4"
@@ -375,7 +375,7 @@ Feynman.add('1-48', 'practice', {
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>On an <i>ω</i>-versus-<i>k</i> graph, phase velocity at a point is the slope of</p>",
+   "prompt": "<p>On a graph of <span class=\"fl-inline\">\\omega</span> versus <span class=\"fl-inline\">k</span>, which slope gives phase velocity at a point with <span class=\"fl-inline\">k\\ne0</span> for a general dispersion relation?</p>",
    "choices": [
     "the tangent at that point",
     "a vertical line through the point",
