@@ -111,35 +111,35 @@ Feynman.add('3-07', 'practice', {
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>Two nearby wave numbers form a narrow packet in a dispersive medium. Which feature moves approximately at <span class=\"fl-inline\">d\\omega/dk</span> before appreciable spreading?</p>",
+   "prompt": "<p>The dispersion law <span class=\"fl-inline\">\\omega(k)</span> is smooth near the center of a narrow wave packet. What does its slope <span class=\"fl-inline\">d\\omega/dk</span> predict before appreciable spreading?</p>",
    "choices": [
     "The slowly varying envelope of the packet.",
     "Every individual phase crest inside the envelope.",
-    "A surface of fixed phase of either component separately.",
-    "A location determined by the absolute time phase of the state."
+    "The rate at which the packet width increases.",
+    "The frequency of oscillation at the packet center."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What does a universal constant potential <i>V<sub>0</sub></i> do?</p>",
+   "prompt": "<p>A real constant <span class=\"fl-inline\">V_0</span> is added to the potential everywhere for the same interval <span class=\"fl-inline\">t</span> on every path. What changes?</p>",
    "choices": [
     "It adds the common phase <span class=\"fl-inline\">e^{-iV_0 t/\\hbar}</span> and no force.",
-    "It accelerates the particle because <i>V<sub>0</sub>≠0</i>.",
-    "It changes every relative energy spacing.",
-    "It destroys normalization."
+    "The average acceleration changes in proportion to <span class=\"fl-inline\">V_0</span>.",
+    "Each pair of levels acquires an extra relative phase <span class=\"fl-inline\">-V_0t/\\hbar</span>.",
+    "The phase and probability density both remain exactly the same."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>For a nonrelativistic scattering state of definite energy in a static potential, what remains the same on opposite sides of a potential step?</p>",
+   "prompt": "<p>A nonrelativistic stationary scattering state crosses a nonzero static potential step. Both sides permit propagation. What stays the same across the step?</p>",
    "choices": [
-    "The local momentum in every region.",
-    "The de Broglie wavelength in every region.",
-    "The potential energy alone.",
+    "The momentum magnitude of each propagating component.",
+    "The spatial wavelength of each traveling wave.",
+    "The kinetic energy, with the step supplied by a change in total energy.",
     "The total energy and temporal frequency."
    ],
    "section": "3"
@@ -149,22 +149,22 @@ Feynman.add('3-07', 'practice', {
    "page": 6,
    "prompt": "<p>For <span class=\"fl-inline\">E&lt;V</span> in a constant one-dimensional barrier, what happens to the local propagation parameter <span class=\"fl-inline\">p=\\hbar k</span> in the stationary solution?</p>",
    "choices": [
-    "It becomes an arbitrarily large real number.",
+    "It is a nonzero real value directed back toward the incident region.",
     "It becomes imaginary in the stationary solution.",
-    "It is exactly unchanged.",
-    "Energy conservation ceases."
+    "It is zero throughout the barrier.",
+    "It is a real number of magnitude <span class=\"fl-inline\">\\sqrt{2M(V-E)}</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Which expression is the forbidden-region decay constant?</p>",
+   "prompt": "<p>For a barrier of constant potential <span class=\"fl-inline\">V&gt;E</span>, write its decaying stationary amplitude as <span class=\"fl-inline\">u(x)\\propto e^{-\\kappa x}</span>. What is <span class=\"fl-inline\">\\kappa</span>?</p>",
    "choices": [
-    "<i>κ=√(2M(V-E))/</i>ℏ.",
-    "<i>κ=</i>ℏ<i>/√(2M(V-E))</i>.",
-    "<i>κ=2M(V+E)</i>ℏ.",
-    "<i>κ=V-E</i> with energy units."
+    "<span class=\"fl-inline\">\\sqrt{2M(V-E)}/\\hbar</span>",
+    "<span class=\"fl-inline\">\\hbar/\\sqrt{2M(V-E)}</span>",
+    "<span class=\"fl-inline\">2\\sqrt{2M(V-E)}/\\hbar</span>",
+    "<span class=\"fl-inline\">\\sqrt{2M(V+E)}/\\hbar</span>"
    ],
    "section": "3"
   },
@@ -173,9 +173,9 @@ Feynman.add('3-07', 'practice', {
    "page": 7,
    "prompt": "<p>Which statement describes energy in stationary tunneling through a static barrier?</p>",
    "choices": [
-    "The particle borrows exactly <span class=\"fl-inline\">V-E</span> for a fixed time.",
-    "Energy must be undefined inside every barrier.",
-    "The potential actually vanishes within the barrier.",
+    "The total energy temporarily reaches the top of the barrier.",
+    "An incoming definite energy must broaden into a range of energies inside the barrier.",
+    "The transmitted wave leaves with lower total energy because its amplitude is smaller.",
     "A stationary tunneling state has the same conserved energy throughout."
    ],
    "section": "3"
@@ -185,34 +185,34 @@ Feynman.add('3-07', 'practice', {
    "page": 7,
    "prompt": "<p>For a particle with kinetic energy <span class=\"fl-inline\">\\mathbf p^2/(2M)</span> in a smooth real scalar potential <span class=\"fl-inline\">V(\\mathbf r)</span>, which exact Ehrenfest relation governs mean momentum?</p>",
    "choices": [
-    "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=-</i>⟨ ∇ <i>V</i>⟩.",
-    "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=-</i> ∇ <i>V(</i>⟨ <b><i>r</i></b> ⟩<i>)</i> always exactly.",
-    "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=0</i> for every potential.",
-    "<i>d</i>⟨ <b><i>p</i></b> ⟩<i>/dt=</i>⟨ <i>V</i>⟩."
+    "<span class=\"fl-inline\">\\dfrac{d\\langle\\mathbf p\\rangle}{dt}=-\\langle\\nabla V\\rangle</span>",
+    "<span class=\"fl-inline\">\\dfrac{d\\langle\\mathbf p\\rangle}{dt}=-\\nabla V(\\langle\\mathbf r\\rangle)</span> for every state",
+    "<span class=\"fl-inline\">\\dfrac{d\\langle\\mathbf p\\rangle}{dt}=+\\langle\\nabla V\\rangle</span>",
+    "<span class=\"fl-inline\">\\dfrac{d\\langle\\mathbf p\\rangle}{dt}=-\\langle V\\rangle</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>In a general smooth nonlinear potential, what condition helps justify treating a packet as one localized Newtonian trajectory over the time of interest?</p>",
+   "prompt": "<p>For a smooth nonlinear force, what helps justify using one Newtonian path for a wave packet over a specified interval?</p>",
    "choices": [
-    "Only normalization is needed.",
-    "The packet must be infinitely broad.",
-    "The potential must be discontinuous on subwavelength scales.",
-    "The state must remain sufficiently localized in a smooth potential."
+    "The state has unit norm at the beginning of the interval.",
+    "The packet has a very small momentum spread even if it extends across the entire force profile.",
+    "The mean position initially equals a point where the force is zero.",
+    "The packet stays concentrated on a scale over which the force is nearly constant."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For which potentials do Ehrenfest equations often close exactly at the level of first moments?</p>",
+   "prompt": "<p>Which class of one-dimensional potentials makes <span class=\"fl-inline\">\\langle -V'(x)\\rangle=-V'(\\langle x\\rangle)</span> exact for every state with the required finite moments?</p>",
    "choices": [
-    "Linear or quadratic potentials.",
-    "Only infinitely jagged potentials.",
-    "No potential ever.",
-    "Only constant complex potentials with gain."
+    "Polynomials through degree two.",
+    "All polynomials through degree three.",
+    "All even functions of position.",
+    "All differentiable potentials when the state is pure."
    ],
    "section": "4"
   },

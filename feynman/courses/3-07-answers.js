@@ -94,9 +94,9 @@ Feynman.add('3-07', 'answers', {
   "page": 6,
   "why": "<p>Two close wave numbers interfere to give a slow envelope with phase <span class=\"fl-inline\">(\\Delta k\\,x-\\Delta\\omega\\,t)/2</span>. A fixed feature therefore travels at <span class=\"fl-inline\">\\Delta\\omega/\\Delta k</span>. In the narrow-band limit,</p><span class=\"fl-display\">v_g=\\frac{d\\omega}{dk}.</span><p>Individual carrier crests generally travel at the different speed <span class=\"fl-inline\">\\omega/k</span>.</p>",
   "other": {
-   "B": "<p>A crest follows <span class=\"fl-inline\">kx-\\omega t=\\mathrm{constant}</span>, so it moves at <span class=\"fl-inline\">\\omega/k</span>. In a dispersive medium it can cross the envelope.</p>",
-   "C": "<p>Each isolated component has its own phase velocity. The group speed comes from the difference in their phases.</p>",
-   "D": "<p>A common change of phase leaves the envelope unchanged. Its peak is set by the relative phase of the spatial components.</p>"
+   "B": "<p>A crest is determined by constant <span class=\"fl-inline\">kx-\\omega t</span> and follows <span class=\"fl-inline\">\\omega/k</span>. The envelope is determined by phase differences between components.</p>",
+   "C": "<p>The central slope gives a translation. Variation of that slope over the occupied wave numbers makes different parts spread.</p>",
+   "D": "<p>The slope has dimensions of a speed. The temporal oscillation at a fixed point comes from the frequency itself.</p>"
   }
  },
  "MCQ-11": {
@@ -104,9 +104,9 @@ Feynman.add('3-07', 'answers', {
   "page": 6,
   "why": "<p>If <span class=\"fl-inline\">V_0</span> is added everywhere, <span class=\"fl-inline\">\\nabla V_0=0</span>, so the additional force vanishes. The change in the time evolution is</p><span class=\"fl-display\">\\psi'(\\mathbf r,t)=e^{-iV_0t/\\hbar}\\psi(\\mathbf r,t).</span><p>This factor has unit magnitude and is common to every part of the state. In particular it cancels from all relative phases.</p>",
   "other": {
-   "B": "<p>A nonzero constant has zero gradient.</p>",
-   "C": "<p>All levels shift together.</p>",
-   "D": "<p>The phase has unit modulus.</p>"
+   "B": "<p>A uniform offset contributes no spatial derivative to <span class=\"fl-inline\">-\\nabla V</span>, so no additional force acts on the particle.</p>",
+   "C": "<p>Every component receives the same extra phase. The difference of any two phases is unchanged.</p>",
+   "D": "<p>The density is unchanged, but the amplitude acquires a common factor that can differ from one.</p>"
   }
  },
  "MCQ-12": {
@@ -114,9 +114,9 @@ Feynman.add('3-07', 'answers', {
   "page": 7,
   "why": "<p>For a stationary scattering state write <span class=\"fl-inline\">\\psi(x,t)=u(x)e^{-iEt/\\hbar}</span>. Matching across a static interface keeps the same time factor on both sides. In allowed regions,</p><span class=\"fl-display\">p_j^2=2M(E-V_j),\\qquad \\omega=E/\\hbar.</span><p>The momentum magnitude and wavelength can change while the conserved energy fixes one temporal frequency.</p>",
   "other": {
-   "A": "<p>Momentum changes when <i>E-V</i> changes.</p>",
-   "B": "<p>Wavelength follows momentum.</p>",
-   "C": "<p>Potential and kinetic contributions trade.</p>"
+   "A": "<p>The local kinetic energy is <span class=\"fl-inline\">E-V</span>. Its change requires the magnitude <span class=\"fl-inline\">\\sqrt{2M(E-V)}</span> to change.</p>",
+   "B": "<p>The wavelength <span class=\"fl-inline\">h/\\sqrt{2M(E-V)}</span> depends on the potential in that region. Only the temporal frequency is shared.</p>",
+   "C": "<p>A time-independent step cannot supply a new temporal frequency. Kinetic energy adjusts to the change in potential while the total remains fixed.</p>"
   }
  },
  "MCQ-13": {
@@ -124,9 +124,9 @@ Feynman.add('3-07', 'answers', {
   "page": 7,
   "why": "<p>In a region of constant <span class=\"fl-inline\">V</span>, substitute <span class=\"fl-inline\">e^{ikx}</span> into the stationary equation. When <span class=\"fl-inline\">E&lt;V</span>,</p><span class=\"fl-display\">(\\hbar k)^2=-2M(V-E),\\qquad \\hbar k=\\pm i\\hbar\\kappa.</span><p>The imaginary propagation parameter describes exponential spatial behavior. A measurement of the Hermitian momentum operator still returns a real value.</p>",
   "other": {
-   "A": "<p>The square is negative, not large positive.</p>",
-   "C": "<p>The potential changes the dispersion.</p>",
-   "D": "<p>The total energy remains fixed.</p>"
+   "A": "<p>Reflection reverses a real propagation direction in the allowed region. Inside the barrier the dispersion equation requires <span class=\"fl-inline\">p^2&lt;0</span>.</p>",
+   "C": "<p>Zero wave number occurs at the threshold <span class=\"fl-inline\">E=V</span>. A strictly positive gap <span class=\"fl-inline\">V-E</span> gives exponential spatial variation.</p>",
+   "D": "<p>This real scale is the magnitude of the imaginary propagation parameter. Dropping the factor <span class=\"fl-inline\">i</span> would replace the exponential solution with an oscillatory one.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('3-07', 'answers', {
   "page": 7,
   "why": "<p>For constant <span class=\"fl-inline\">V&gt;E</span> rearrange the stationary Schrödinger equation,</p><span class=\"fl-display\">u''=\\frac{2M(V-E)}{\\hbar^2}u.</span><p>A decaying exponential has <span class=\"fl-inline\">u''=\\kappa^2u</span>. Choosing the positive root gives <span class=\"fl-inline\">\\kappa=\\sqrt{2M(V-E)}/\\hbar</span>. The numerator has momentum units, so the result is an inverse length.</p>",
   "other": {
-   "B": "<p>This is the penetration length, not its inverse.</p>",
-   "C": "<p>The dimensions and sign are wrong.</p>",
-   "D": "<p>A decay constant must have inverse-length units.</p>"
+   "B": "<p>This has units of length and equals the distance over which the amplitude falls by a factor of <span class=\"fl-inline\">e</span>. The exponent requires its reciprocal.</p>",
+   "C": "<p>Squaring the amplitude gives a density proportional to <span class=\"fl-inline\">e^{-2\\kappa x}</span>. The doubled coefficient applies to that density.</p>",
+   "D": "<p>The inverse penetration length approaches zero at the top of the barrier. Adding the two energies misses this limit and changes under a shift in energy origin.</p>"
   }
  },
  "MCQ-15": {
@@ -144,9 +144,9 @@ Feynman.add('3-07', 'answers', {
   "page": 8,
   "why": "<p>The time derivative acting on <span class=\"fl-inline\">u(x)e^{-iEt/\\hbar}</span> returns the same energy after multiplication by <span class=\"fl-inline\">i\\hbar</span> in each region. Inside the barrier the <b>spatial</b> equation becomes <span class=\"fl-inline\">u''=\\kappa^2u</span>. Matching its solutions to propagating waves across the interfaces preserves the common temporal frequency.</p>",
   "other": {
-   "A": "<p>Borrowing language is not the stationary derivation.</p>",
-   "B": "<p>Energy can remain well defined.</p>",
-   "C": "<p>The barrier remains present.</p>"
+   "A": "<p>Reaching <span class=\"fl-inline\">E=V</span> would remove the exponential curvature of the stationary solution. At fixed incident energy below the top, the interior wave remains evanescent.</p>",
+   "B": "<p>A static interface matches spatial functions at one temporal frequency. There is no time-dependent term to mix different energies.</p>",
+   "C": "<p>The reduced outgoing flux reflects a smaller probability of transmission. With no inelastic process, the energy of each transmitted component is unchanged.</p>"
   }
  },
  "MCQ-16": {
@@ -154,9 +154,9 @@ Feynman.add('3-07', 'answers', {
   "page": 8,
   "why": "<p>For <span class=\"fl-inline\">H=\\mathbf p^2/(2M)+V(\\mathbf r)</span> the kinetic term commutes with momentum. The commutator <span class=\"fl-inline\">[V,p_j]=i\\hbar\\,\\partial_j V</span> therefore gives</p><span class=\"fl-display\">\\frac{d\\langle p_j\\rangle}{dt}=\\frac{i}{\\hbar}\\langle[H,p_j]\\rangle</span><span class=\"fl-display\">=-\\langle\\partial_j V\\rangle.</span><p>This is the force averaged over the entire state, including the negative sign from the two factors of <span class=\"fl-inline\">i</span>.</p>",
   "other": {
-   "B": "<p>Evaluating the force at the mean position is exact for an affine force. A general nonlinear force can also depend on the width and shape of the packet.</p>",
-   "C": "<p>A uniform nonzero force changes the mean momentum at a constant rate even though the particle evolves unitarily.</p>",
-   "D": "<p>Potential energy does not have force units.</p>"
+   "B": "<p>Applying a nonlinear force to the mean position generally differs from averaging that force over the distribution.</p>",
+   "C": "<p>Two factors of <span class=\"fl-inline\">i</span> enter the commutator calculation. Their product gives the sign of the force down the potential gradient.</p>",
+   "D": "<p>The right side here is a scalar energy. A spatial gradient supplies both the direction and the force units needed for a momentum change per unit time.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('3-07', 'answers', {
   "page": 8,
   "why": "<p>A packet concentrated around its mean position <span class=\"fl-inline\">X</span> samples a limited range of forces. If the force varies little over that range and the packet stays concentrated, then</p><span class=\"fl-display\">M\\ddot X=\\langle F(x)\\rangle\\simeq F(X).</span><p>A split packet can have a mean between its two peaks, where little probability is present.</p>",
   "other": {
-   "A": "<p>Normalization only fixes the total probability. It leaves the width and number of separated peaks unspecified.</p>",
-   "B": "<p>Broadness undermines one-position approximation.</p>",
-   "C": "<p>Sharp structure enhances quantum diffraction.</p>"
+   "A": "<p>A normalized packet can have widely separated peaks that sample different forces. Its norm gives no bound on its spatial spread.</p>",
+   "B": "<p>A narrow momentum distribution can accompany a broad spatial distribution. Different regions can then experience very different accelerations.</p>",
+   "C": "<p>A force can vanish at the mean yet have a nonzero average over the packet. Its subsequent spread matters too.</p>"
   }
  },
  "MCQ-18": {
@@ -174,9 +174,9 @@ Feynman.add('3-07', 'answers', {
   "page": 9,
   "why": "<p>For <span class=\"fl-inline\">V(x)=a+bx+cx^2</span> the force is affine, so</p><span class=\"fl-display\">\\langle F\\rangle=-b-2c\\langle x\\rangle=F(\\langle x\\rangle).</span><p>The first moments evolve without the variance or higher moments, even for a broad packet. This does not guarantee that the packet itself stays narrow.</p>",
   "other": {
-   "B": "<p>Jagged potentials generate higher-moment sensitivity.</p>",
-   "C": "<p>The theorem has exact useful cases.</p>",
-   "D": "<p>Gain is outside the closed Hermitian model.</p>"
+   "B": "<p>A cubic term in the potential contributes a force proportional to <span class=\"fl-inline\">x^2</span>. Its expectation contains the variance as well as the square of the mean.</p>",
+   "C": "<p>For <span class=\"fl-inline\">V=x^4</span> the mean force involves <span class=\"fl-inline\">\\langle x^3\\rangle</span>. An asymmetric state can have zero mean position but nonzero third moment.</p>",
+   "D": "<p>Purity does not determine the spatial variance or higher moments. A pure packet can sample a broad range of nonlinear forces.</p>"
   }
  },
  "MCQ-19": {
