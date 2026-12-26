@@ -632,7 +632,7 @@ Feynman.add('1-27', 'practice', {
    "id": "FRQ-05",
    "page": 19,
    "title": "Plane-interface apparent depth",
-   "prompt": "<p>A coin is <i>2.40 m</i> beneath a plane liquid surface. The liquid index is <i>1.40</i>; the observer is in air.</p><p><b>(a)</b> Derive the plane-interface result from the spherical-surface equation. <b>[3 points]</b></p><p><b>(b)</b> Calculate the apparent depth and signed image distance. <b>[3 points]</b></p><p><b>(c)</b> Repeat for an observer immersed in glass of index <i>1.60</i> above the same plane boundary. <b>[3 points]</b></p><p><b>(d)</b> Discuss why the formula becomes inaccurate for a wide-angle view. <b>[3 points]</b></p>",
+   "prompt": "<p>A coin is <span class=\"fl-inline\">2.40\\,\\mathrm m</span> below a flat liquid surface. The liquid index is <span class=\"fl-inline\">n_1=1.40</span>. The observer first looks from air along directions close to the normal. Use a positive object distance and a negative image distance for a virtual image on the object side.</p><p><b>(a)</b> Derive the plane-interface result from the spherical-surface equation. <b>[3 points]</b></p><p><b>(b)</b> Calculate the apparent depth and signed image distance. <b>[3 points]</b></p><p><b>(c)</b> Repeat for an observer immersed in glass of index <i>1.60</i> above the same plane boundary. <b>[3 points]</b></p><p><b>(d)</b> Discuss why the formula becomes inaccurate for a wide-angle view. <b>[3 points]</b></p>",
    "section": "2"
   },
   {
