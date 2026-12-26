@@ -509,10 +509,10 @@ Feynman.add('2-41', 'practice', {
    "page": 12,
    "prompt": "<p>Which time-dependent forces can accompany alternating vortex shedding behind a symmetric cylinder?</p>",
    "choices": [
-    "Constant lift and zero drag at all times.",
-    "A hydrostatic force independent of wake motion.",
+    "Lift is zero at every instant by symmetry.",
+    "Lift and drag must both reverse sign every half period.",
     "Periodic lift and drag fluctuations.",
-    "Only a steady torque with zero streamwise and transverse forces."
+    "The only possible fluctuation is in drag."
    ],
    "section": "4"
   },
@@ -522,7 +522,7 @@ Feynman.add('2-41', 'practice', {
    "prompt": "<p>What is the sharp drop in the drag coefficient of a smooth cylinder as its boundary layer changes state near separation commonly called?</p>",
    "choices": [
     "The onset of creeping flow.",
-    "Hydrostatic equilibrium.",
+    "The first onset of periodic shedding.",
     "The disappearance of the no-slip condition.",
     "The drag crisis."
    ],
@@ -557,7 +557,7 @@ Feynman.add('2-41', 'practice', {
    "page": 13,
    "prompt": "<p>In cylindrical Couette flow <span class=\"fl-inline\">v_\\theta=Ar+B/r</span>, which case gives rigid co-rotation at angular speed <span class=\"fl-inline\">\\Omega</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">A=0</span> and <span class=\"fl-inline\">B</span> nonzero.",
+    "<span class=\"fl-inline\">A=0</span> and <span class=\"fl-inline\">B\\ne0</span>.",
     "A constant nonzero tangential speed at all radii.",
     "<span class=\"fl-inline\">B=0</span> and <span class=\"fl-inline\">A=\\Omega</span>.",
     "Any choice with <span class=\"fl-inline\">B\\ne0</span> and <span class=\"fl-inline\">A=\\Omega</span>."
@@ -584,7 +584,7 @@ Feynman.add('2-41', 'practice', {
     "Axisymmetric Taylor vortex cells.",
     "A uniform translation of the fluid along the axis.",
     "An alternating wake behind the outer cylinder in a transverse stream.",
-    "Irrotational rigid motion with zero secondary circulation for every speed."
+    "A rigidly rotating state with no secondary flow at any drive."
    ],
    "section": "6"
   },

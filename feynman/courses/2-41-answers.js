@@ -422,42 +422,82 @@ Feynman.add('2-41', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Each side takes a turn at low pressure, producing an alternating transverse force. Drag can also fluctuate. In idealized symmetric shedding the lift changes sign every half cycle while drag repeats, giving a prominent drag frequency twice the lift frequency.</p>"
+  "why": "<p>Each side takes a turn at low pressure, producing an alternating transverse force. Drag can also fluctuate. In idealized symmetric shedding the lift changes sign every half cycle while drag repeats, giving a prominent drag frequency twice the lift frequency.</p>",
+  "other": {
+   "A": "<p>Symmetry can give zero time-averaged lift. Instantaneous lift can still change sign as shedding switches sides.</p>",
+   "B": "<p>A reflection of the wake reverses the transverse force while leaving the streamwise direction unchanged. Their fluctuations need not reverse together.</p>",
+   "D": "<p>The alternating low-pressure regions can generate transverse forces even when their time average vanishes. Drag can fluctuate about a nonzero average.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Transition before separation can shift the separation point downstream. The rapid change in pressure drag over a narrow range of Reynolds numbers is called the drag crisis. Its location depends on surface roughness and incoming disturbances.</p>"
+  "why": "<p>Transition before separation can shift the separation point downstream. The rapid change in pressure drag over a narrow range of Reynolds numbers is called the drag crisis. Its location depends on surface roughness and incoming disturbances.</p>",
+  "other": {
+   "A": "<p>Creeping flow occurs at very small Reynolds number where viscous effects dominate. The abrupt reduction here involves a change of boundary-layer state in moving fluid.</p>",
+   "B": "<p>The first appearance of a periodic wake and the shift of separation caused by transition in the wall layer are distinct events.</p>",
+   "C": "<p>The surface fluid still matches the speed of the solid. What changes is the transport of momentum through the layer and the separation location.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Removing the Laplacian lowers the spatial differential order. For the ideal outer problem the normal velocity is fixed by impermeability. Imposing a prescribed tangential velocity as well can overconstrain that problem. A thin viscous layer can supply the missing adjustment in a real fluid.</p>"
+  "why": "<p>Removing the Laplacian lowers the spatial differential order. For the ideal outer problem the normal velocity is fixed by impermeability. Imposing a prescribed tangential velocity as well can overconstrain that problem. A thin viscous layer can supply the missing adjustment in a real fluid.</p>",
+  "other": {
+   "A": "<p>Setting the coefficient of the viscous Laplacian to zero removes that differential term from the equation being solved.</p>",
+   "C": "<p>The ideal fluid can move tangentially along the surface. The normal component alone excludes penetration of a stationary wall.</p>",
+   "D": "<p>Even an inviscid flow needs pressure gradients to accelerate around a curved boundary. They survive removal of the viscous stress.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 27,
-  "why": "<p>The ratio of new to old relative thickness is <span class=\"fl-inline\">4^{-1/2}=1/2</span>. If the length used to form Reynolds number changes, the dimensional thickness can change differently.</p>"
+  "why": "<p>The ratio of new to old relative thickness is <span class=\"fl-inline\">4^{-1/2}=1/2</span>. If the length used to form Reynolds number changes, the dimensional thickness can change differently.</p>",
+  "other": {
+   "A": "<p>Doubling can describe the absolute thickness at four times the downstream distance with fixed speed and fluid. The question asks for thickness relative to that distance.</p>",
+   "B": "<p>The inverse first power applies to the square of the relative thickness. Taking its square root gives a smaller reduction.</p>",
+   "D": "<p>Higher Reynolds number gives less time for transverse momentum diffusion relative to transport along the plate. The relative thickness decreases.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Rigid rotation requires one angular speed <span class=\"fl-inline\">v_\\theta/r</span> everywhere. In the general solution that speed is <span class=\"fl-inline\">A+B/r^2</span>. Therefore <span class=\"fl-inline\">B=0</span> and <span class=\"fl-inline\">A=\\Omega</span> satisfy both walls when their angular speeds are equal.</p>"
+  "why": "<p>Rigid rotation requires one angular speed <span class=\"fl-inline\">v_\\theta/r</span> everywhere. In the general solution that speed is <span class=\"fl-inline\">A+B/r^2</span>. Therefore <span class=\"fl-inline\">B=0</span> and <span class=\"fl-inline\">A=\\Omega</span> satisfy both walls when their angular speeds are equal.</p>",
+  "other": {
+   "A": "<p>Pure <span class=\"fl-inline\">B/r</span> gives angular speed <span class=\"fl-inline\">B/r^2</span>. Rings at different radii rotate at different rates.</p>",
+   "B": "<p>Rigid rotation requires a common angular speed. A constant tangential speed would make the angular speed fall in inverse proportion to radius.</p>",
+   "D": "<p>The term <span class=\"fl-inline\">B/r^2</span> would shift different rings by different angular speeds. Both boundary values cannot then equal <span class=\"fl-inline\">\\Omega</span>.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The radial slope is <span class=\"fl-inline\">\\Omega</span> and <span class=\"fl-inline\">v_\\theta/r=\\Omega</span>. The difference is zero. Distances between particles do not change in this motion, even though linear speed grows with radius.</p>"
+  "why": "<p>The radial slope is <span class=\"fl-inline\">\\Omega</span> and <span class=\"fl-inline\">v_\\theta/r=\\Omega</span>. The difference is zero. Distances between particles do not change in this motion, even though linear speed grows with radius.</p>",
+  "other": {
+   "A": "<p>Using the radial gradient alone retains the change of tangential speed due to radius. Rigid rotation must be removed from the deformation rate.</p>",
+   "B": "<p>This would add the two terms of equal magnitude. The shear rate takes their difference, while the axial curl uses their sum.</p>",
+   "C": "<p>Taking only the negative geometric contribution omits an equal and opposite radial derivative of tangential velocity.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Radial and axial motion can develop into stacked, counter-rotating toroidal cells around the inner cylinder. Each axisymmetric cell transports angular momentum between radii. These are Taylor vortices.</p>"
+  "why": "<p>Radial and axial motion can develop into stacked, counter-rotating toroidal cells around the inner cylinder. Each axisymmetric cell transports angular momentum between radii. These are Taylor vortices.</p>",
+  "other": {
+   "B": "<p>An axial throughflow alone provides no radial recirculation. Taylor cells contain both axial and radial motion and need no net axial discharge.</p>",
+   "C": "<p>The cylinders bound an annular flow. There is no imposed transverse stream passing a bluff body to form a downstream wake.</p>",
+   "D": "<p>For unequal wall speeds a single angular speed cannot satisfy no slip at both radii. The centrifugal instability permits new motions beyond the purely azimuthal state.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 29,
-  "why": "<p>Further instabilities can make the cells wavy, then introduce additional time scales and irregular fluctuations. Turbulence is possible. The precise sequence depends on both rotation rates, the gap and the end conditions.</p>"
+  "why": "<p>Further instabilities can make the cells wavy, then introduce additional time scales and irregular fluctuations. Turbulence is possible. The precise sequence depends on both rotation rates, the gap and the end conditions.</p>",
+  "other": {
+   "A": "<p>Continued rotation maintains a velocity difference across the gap. A stationary fluid cannot satisfy both moving and fixed wall data.</p>",
+   "C": "<p>A rigid rotation gives matching angular speeds everywhere. Unequal boundary angular speeds require relative motion.</p>",
+   "D": "<p>A new instability can add a second frequency or produce aperiodic motion. Regular initial cells cannot guarantee a single time scale at larger drive.</p>"
+  }
  },
  "FRQ-01": {
   "page": 30,
