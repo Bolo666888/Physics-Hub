@@ -137,10 +137,10 @@ Feynman.add('2-35', 'practice', {
    "page": 6,
    "prompt": "<p>Independent spin-half moments of density <span class=\"fl-inline\">N</span> have field projections <span class=\"fl-inline\">\\pm\\mu</span> and are in thermal equilibrium at <span class=\"fl-inline\">T</span>. What is their exact magnetization divided by <span class=\"fl-inline\">N\\mu</span>?</p>",
    "choices": [
-    "<i>M/(Nμ)=tanh(μ B/k<sub>B</sub>T)</i>.",
-    "<i>M/(Nμ)=μ B/k<sub>B</sub>T</i> at every field.",
-    "<i>M/(Nμ)=</i><span class=\"fl-inline\">e^{\\mu B/(k_B T)}</span>.",
-    "<i>M/(Nμ)=T/B</i>."
+    "<span class=\"fl-inline\">\\tanh(\\mu B/k_BT)</span>",
+    "<span class=\"fl-inline\">\\mu B/k_BT</span> at every field.",
+    "<span class=\"fl-inline\">e^{\\mu B/(k_B T)}</span>",
+    "<span class=\"fl-inline\">T/B</span>"
    ],
    "section": "4"
   },
@@ -159,11 +159,11 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>At fixed moment density in a weak field, how does Curie's law for noninteracting paramagnetic moments depend on absolute temperature?</p>",
+   "prompt": "<p>At fixed density of independent permanent moments and in a weak field, how does the Curie susceptibility depend on absolute temperature?</p>",
    "choices": [
-    "<i>1/T</i>.",
-    "<i>T</i>.",
-    "<i>T<sup>2</sup></i>.",
+    "<span class=\"fl-inline\">1/T</span>",
+    "<span class=\"fl-inline\">T</span>",
+    "<span class=\"fl-inline\">T^2</span>",
     "A temperature-independent constant in every paramagnet."
    ],
    "section": "4"
@@ -185,10 +185,10 @@ Feynman.add('2-35', 'practice', {
    "page": 7,
    "prompt": "<p>Which pair of SI relations applies to an isotropic sample in the linear magnetic regime?</p>",
    "choices": [
-    "<b><i>B</i></b> <i>=</i> <b><i>H</i></b> <i>/μ<sub>0</sub></i> always.",
-    "<b><i>B</i></b> <i>=μ<sub>0</sub>(</i> <b><i>H</i></b> <i>+</i> <b><i>M</i></b> <i>)</i> and <b><i>M</i></b> <i>=χ<sub>m</sub></i> <b><i>H</i></b>.",
-    "<b><i>M</i></b> <i>=μ<sub>0</sub></i> <b><i>B</i></b>.",
-    "<b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>+μ<sub>0</sub></i> <b><i>M</i></b>."
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf H/\\mu_0</span> always.",
+    "<span class=\"fl-inline\">\\mathbf B=\\mu_0(\\mathbf H+\\mathbf M)</span> and <span class=\"fl-inline\">\\mathbf M=\\chi_m\\mathbf H</span>",
+    "<span class=\"fl-inline\">\\mathbf M=\\mu_0\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf H=\\mathbf B+\\mu_0\\mathbf M</span>"
    ],
    "section": "4"
   },

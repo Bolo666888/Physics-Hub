@@ -82,47 +82,92 @@ Feynman.add('2-35', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 7,
-  "why": "<p>A transverse oscillation can be decomposed into two counter-rotating fields. Near resonance the co-rotating part varies slowly in the frame following the spin, allowing successive torques or transition amplitudes to build coherently. The counter-rotating contribution largely averages out for a weak drive.</p>"
+  "why": "<p>A transverse oscillation can be decomposed into two counter-rotating fields. Near resonance the co-rotating part varies slowly in the frame following the spin, allowing successive torques or transition amplitudes to build coherently. The counter-rotating contribution largely averages out for a weak drive.</p>",
+  "other": {
+   "A": "<p>The static splitting provides the transition energy that the drive must match. Removing it would remove this particular resonance.</p>",
+   "B": "<p>A uniform oscillating transverse field can turn a spin even in the absence of a force gradient.</p>",
+   "D": "<p>Away from resonance the relative phase slips. Later torques then tend to undo earlier changes instead of adding steadily.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A linear transverse magnetic drive couples through <span class=\"fl-inline\">J_x</span> or <span class=\"fl-inline\">J_y</span>. Each is a combination of <span class=\"fl-inline\">J_+</span> and <span class=\"fl-inline\">J_-</span>. These operators change <span class=\"fl-inline\">m</span> by one, giving <span class=\"fl-inline\">\\Delta m=\\pm1</span> for a single magnetic-dipole transition within the multiplet.</p>"
+  "why": "<p>A linear transverse magnetic drive couples through <span class=\"fl-inline\">J_x</span> or <span class=\"fl-inline\">J_y</span>. Each is a combination of <span class=\"fl-inline\">J_+</span> and <span class=\"fl-inline\">J_-</span>. These operators change <span class=\"fl-inline\">m</span> by one, giving <span class=\"fl-inline\">\\Delta m=\\pm1</span> for a single magnetic-dipole transition within the multiplet.</p>",
+  "other": {
+   "A": "<p>A single transverse angular momentum operator changes the projection by one step. A two-step process would require additional coupling or higher order.</p>",
+   "B": "<p>The matrix elements depend on the initial projection, and many pairs have zero first-order matrix element.</p>",
+   "C": "<p>A field along the quantization axis alone would have a diagonal interaction. The transverse drive has off-diagonal terms.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 8,
-  "why": "<p>A sample containing moments <span class=\"fl-inline\">\\boldsymbol\\mu_a</span> in volume <span class=\"fl-inline\">V</span> has <span class=\"fl-inline\">\\mathbf M=\\sum_a\\boldsymbol\\mu_a/V</span>. Since a moment has units <span class=\"fl-inline\">\\mathrm{A\\,m^2}</span>, magnetization has units <span class=\"fl-inline\">\\mathrm{A/m}</span>. Opposite projections can cancel in the vector sum.</p>"
+  "why": "<p>A sample containing moments <span class=\"fl-inline\">\\boldsymbol\\mu_a</span> in volume <span class=\"fl-inline\">V</span> has <span class=\"fl-inline\">\\mathbf M=\\sum_a\\boldsymbol\\mu_a/V</span>. Since a moment has units <span class=\"fl-inline\">\\mathrm{A\\,m^2}</span>, magnetization has units <span class=\"fl-inline\">\\mathrm{A/m}</span>. Opposite projections can cancel in the vector sum.</p>",
+  "other": {
+   "B": "<p>Flux divided by current has inductance units. A magnetic moment per volume has units of amperes per metre.</p>",
+   "C": "<p>Energy per atom depends on the interaction with the applied field. Magnetization instead combines the signed local dipoles per volume.</p>",
+   "D": "<p>Dividing a magnetic force by the relevant gradient can give a moment projection. The sample volume is still needed for magnetization.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Let the two moment projections be <span class=\"fl-inline\">+\\mu</span> and <span class=\"fl-inline\">-\\mu</span> with energies <span class=\"fl-inline\">-\\mu B</span> and <span class=\"fl-inline\">+\\mu B</span>. For <span class=\"fl-inline\">x=\\mu B/(k_BT)</span> the weights are <span class=\"fl-inline\">e^x</span> and <span class=\"fl-inline\">e^{-x}</span>. Their normalized difference gives</p><span class=\"fl-display\">\\frac M{N\\mu}=\\frac{e^x-e^{-x}}{e^x+e^{-x}}=\\tanh x .</span>"
+  "why": "<p>Let the two moment projections be <span class=\"fl-inline\">+\\mu</span> and <span class=\"fl-inline\">-\\mu</span> with energies <span class=\"fl-inline\">-\\mu B</span> and <span class=\"fl-inline\">+\\mu B</span>. For <span class=\"fl-inline\">x=\\mu B/(k_BT)</span> the weights are <span class=\"fl-inline\">e^x</span> and <span class=\"fl-inline\">e^{-x}</span>. Their normalized difference gives</p><span class=\"fl-display\">\\frac M{N\\mu}=\\frac{e^x-e^{-x}}{e^x+e^{-x}}=\\tanh x .</span>",
+  "other": {
+   "B": "<p>This is the small-argument expansion. It would exceed the maximum normalized magnetization of one at sufficiently strong positive field.</p>",
+   "C": "<p>This is an unnormalized weight of one projection. At zero field it gives one even though the two populations are equal.</p>",
+   "D": "<p>This expression carries temperature per field units and diverges at zero field. The requested ratio is dimensionless and vanishes there.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 9,
-  "why": "<p>At zero field a classical moment of fixed length <span class=\"fl-inline\">\\mu</span> has <span class=\"fl-inline\">\\langle\\mu_z^2\\rangle=\\mu^2/3</span> by isotropy. Two fixed quantum projections <span class=\"fl-inline\">\\pm\\mu</span> instead give <span class=\"fl-inline\">\\langle\\mu_z^2\\rangle=\\mu^2</span>. This variance multiplies <span class=\"fl-inline\">B/(k_BT)</span> in the weak-field mean per particle. The comparison uses the same maximum projection in both models.</p>"
+  "why": "<p>At zero field a classical moment of fixed length <span class=\"fl-inline\">\\mu</span> has <span class=\"fl-inline\">\\langle\\mu_z^2\\rangle=\\mu^2/3</span> by isotropy. Two fixed quantum projections <span class=\"fl-inline\">\\pm\\mu</span> instead give <span class=\"fl-inline\">\\langle\\mu_z^2\\rangle=\\mu^2</span>. This variance multiplies <span class=\"fl-inline\">B/(k_BT)</span> in the weak-field mean per particle. The comparison uses the same maximum projection in both models.</p>",
+  "other": {
+   "A": "<p>The comparison fixes the same maximum projection. The factor comes from the distribution of projections over allowed states.</p>",
+   "B": "<p>Both models use the same thermal weighting rule. They differ in the values of the moment projection being weighted.</p>",
+   "C": "<p>Quantum magnetization is a mean over thermally populated states. For spin half that mean includes two projection values.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 9,
-  "why": "<p>In weak fields <span class=\"fl-inline\">\\tanh x\\simeq x</span> for independent two-state moments, with <span class=\"fl-inline\">x=\\mu B/(k_BT)</span>. Then <span class=\"fl-inline\">M\\simeq N\\mu^2B/(k_BT)</span>. For weak magnetization <span class=\"fl-inline\">B\\simeq\\mu_0H</span>, so the SI susceptibility varies as <span class=\"fl-inline\">1/T</span>.</p>"
+  "why": "<p>In weak fields <span class=\"fl-inline\">\\tanh x\\simeq x</span> for independent two-state moments, with <span class=\"fl-inline\">x=\\mu B/(k_BT)</span>. Then <span class=\"fl-inline\">M\\simeq N\\mu^2B/(k_BT)</span>. For weak magnetization <span class=\"fl-inline\">B\\simeq\\mu_0H</span>, so the SI susceptibility varies as <span class=\"fl-inline\">1/T</span>.</p>",
+  "other": {
+   "B": "<p>Increasing temperature weakens the relative Boltzmann preference for the lower-energy projection. The susceptibility therefore decreases.</p>",
+   "C": "<p>The first correction to equal populations is linear in the energy gap divided by thermal energy. It yields an inverse first power of temperature.</p>",
+   "D": "<p>A temperature-independent contribution can occur in other mechanisms. Independent localized moments in Curie's regime respond to thermal disorder.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 10,
-  "why": "<p>At large positive <span class=\"fl-inline\">\\mu B/(k_BT)</span>, the Boltzmann weight of the lower-energy projection dominates. The average moment approaches the largest available field-directed component. Since there are finitely many moments per volume, their sum approaches a finite saturation magnetization.</p>"
+  "why": "<p>At large positive <span class=\"fl-inline\">\\mu B/(k_BT)</span>, the Boltzmann weight of the lower-energy projection dominates. The average moment approaches the largest available field-directed component. Since there are finitely many moments per volume, their sum approaches a finite saturation magnetization.</p>",
+  "other": {
+   "A": "<p>Increasing the field changes the populations while the individual moment scale stays fixed in the ideal model.</p>",
+   "B": "<p>Without a field the projections are equally populated for independent moments in thermal equilibrium. Their net magnetization is then zero.</p>",
+   "C": "<p>Saturation already occurs in a two-projection system. What matters is the limiting population imbalance as the field energy dominates.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 10,
-  "why": "<p>In SI the definition <span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0-\\mathbf M</span> gives <span class=\"fl-inline\">\\mathbf B=\\mu_0(\\mathbf H+\\mathbf M)</span>. For a linear isotropic response the dimensionless susceptibility is <span class=\"fl-inline\">\\chi_m=M/H</span>. The definition of <span class=\"fl-inline\">\\mathbf H</span> still applies outside that linear regime.</p>"
+  "why": "<p>In SI the definition <span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0-\\mathbf M</span> gives <span class=\"fl-inline\">\\mathbf B=\\mu_0(\\mathbf H+\\mathbf M)</span>. For a linear isotropic response the dimensionless susceptibility is <span class=\"fl-inline\">\\chi_m=M/H</span>. The definition of <span class=\"fl-inline\">\\mathbf H</span> still applies outside that linear regime.</p>",
+  "other": {
+   "A": "<p>In vacuum <span class=\"fl-inline\">\\mathbf B=\\mu_0\\mathbf H</span>. In matter the magnetization also contributes to the induction.</p>",
+   "C": "<p>This has the wrong SI units. Even in vacuum a nonzero induction need not imply any material magnetization.</p>",
+   "D": "<p>The right-hand side adds quantities measured in tesla. Magnetic field strength has units of amperes per metre and requires the magnetization to be subtracted from <span class=\"fl-inline\">\\mathbf B/\\mu_0</span>.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Raising the field while connected to a cold reservoir favors lower Zeeman states and reduces the spin entropy. The bath takes the released heat. This prepares the ordered state needed before thermal isolation and field reduction.</p>"
+  "why": "<p>Raising the field while connected to a cold reservoir favors lower Zeeman states and reduces the spin entropy. The bath takes the released heat. This prepares the ordered state needed before thermal isolation and field reduction.</p>",
+  "other": {
+   "A": "<p>Sudden removal alone does not prepare a low-entropy equilibrium state. Thermal contact during the initial magnetization is essential for rejecting heat.</p>",
+   "B": "<p>Isolation prevents the entropy reduction that the preparation stage is intended to achieve. First allow heat to flow to the cold bath.</p>",
+   "C": "<p>Resonant saturation tends to equalize populations. The preparatory step instead establishes unequal thermal populations in a strong field.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",
