@@ -194,9 +194,9 @@ Feynman.add('3-05', 'answers', {
   "page": 10,
   "why": "<p>The question rotates the analyzer axes. In this passive convention the component with projection <span class=\"fl-inline\">m</span> acquires <span class=\"fl-inline\">e^{im\\beta}</span>. For <span class=\"fl-inline\">m=+1,0,-1</span> the column becomes</p><span class=\"fl-display\">\\begin{pmatrix}e^{i\\beta}c_+\\\\c_0\\\\e^{-i\\beta}c_-\\end{pmatrix}.</span><p>Each magnitude stays fixed. An active rotation of the state through the same angle uses the inverse phases.</p>",
   "other": {
-   "A": "<p>A <i>z</i>-rotation is not the stated cyclic permutation.</p>",
-   "B": "<p>The outer phases are opposite, not common.</p>",
-   "D": "<p>The transformation is phase-only in this basis.</p>"
+   "A": "<p>This is the active state rotation. A change of the coordinate axes uses the inverse operation on the components.</p>",
+   "B": "<p>A common factor would preserve all relative phases. The three projections have different values of <span class=\"fl-inline\">m</span>, so their factors depend on <span class=\"fl-inline\">m</span>.</p>",
+   "D": "<p>Half angles apply to projections <span class=\"fl-inline\">\\pm\\hbar/2</span>. A spin-one basis has outer projections <span class=\"fl-inline\">\\pm\\hbar</span>.</p>"
   }
  },
  "MCQ-21": {
@@ -204,9 +204,9 @@ Feynman.add('3-05', 'answers', {
   "page": 11,
   "why": "<p>The chapter uses the differences and sums of the outer components with a relative factor of <span class=\"fl-inline\">i</span>,</p><span class=\"fl-display\">C_x=\\frac{C_--C_+}{\\sqrt2},\\qquad C_y=-i\\frac{C_++C_-}{\\sqrt2},</span><span class=\"fl-display\">C_z=C_0.</span><p>For example, inserting <span class=\"fl-inline\">C_\\pm'=e^{\\pm i\\beta}C_\\pm</span> gives <span class=\"fl-inline\">C_x'=C_x\\cos\\beta+C_y\\sin\\beta</span> and <span class=\"fl-inline\">C_y'=-C_x\\sin\\beta+C_y\\cos\\beta</span>. These are the passive Cartesian rotation formulas.</p>",
   "other": {
-   "B": "<p>Magnetic-basis components are not already Cartesian components.</p>",
-   "C": "<p>Probabilities do not transform as a complex vector state.</p>",
-   "D": "<p>Averaging destroys the three independent coordinates.</p>"
+   "B": "<p>In a rotation about <span class=\"fl-inline\">z</span>, <span class=\"fl-inline\">C_-</span> acquires a phase. A Cartesian <span class=\"fl-inline\">z</span> component must remain fixed under this rotation.</p>",
+   "C": "<p>Squared magnitudes discard relative phase. A rotation about <span class=\"fl-inline\">z</span> can mix Cartesian <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> components while leaving all three spin probabilities unchanged.</p>",
+   "D": "<p>Setting all outputs equal collapses three independent components to one number. A change of basis must be invertible.</p>"
   }
  },
  "MCQ-22": {
@@ -214,9 +214,9 @@ Feynman.add('3-05', 'answers', {
   "page": 11,
   "why": "<p>Each of the <span class=\"fl-inline\">n</span> basis vectors contributes one complex coefficient to a state. A linear apparatus must specify <span class=\"fl-inline\">n</span> output coefficients for each of <span class=\"fl-inline\">n</span> independent inputs,</p><span class=\"fl-display\">A|i\\rangle=\\sum_{j=1}^n A_{ji}|j\\rangle.</span><p>This gives <span class=\"fl-inline\">n</span> state entries and <span class=\"fl-inline\">n^2</span> matrix entries. Normalization or unitarity can constrain their independent values.</p>",
   "other": {
-   "A": "<p>A state is a vector, while a general map has two indices.</p>",
-   "B": "<p>Three and nine are special to this chapter's dimension.</p>",
-   "D": "<p>A general apparatus needs more than one amplitude.</p>"
+   "A": "<p>A state column has only one coefficient per basis ket. A list of <span class=\"fl-inline\">n</span> eigenvalues alone generally cannot specify an apparatus in the chosen basis.</p>",
+   "B": "<p>This would allow only one number per input for the apparatus. A general input basis ket can lead to amplitudes in every output channel.</p>",
+   "D": "<p>A density matrix has <span class=\"fl-inline\">n^2</span> entries, but the question asks for a state vector and its <span class=\"fl-inline\">n</span> expansion coefficients.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('3-05', 'answers', {
   "page": 12,
   "why": "<p>For a definite input <span class=\"fl-inline\">i</span> the test succeeds with probability <span class=\"fl-inline\">|\\langle\\chi|A|iS\\rangle|^2</span>. The unpolarized ensemble uses each input with weight <span class=\"fl-inline\">1/3</span>. Average the three conditional probabilities,</p><span class=\"fl-display\">P(\\chi)=\\frac13\\sum_i|\\langle\\chi|A|iS\\rangle|^2.</span><p>There are no fixed relative phases between the separately prepared members of the mixture.</p>",
   "other": {
-   "A": "<p>That formula describes a phase-locked pure superposition.</p>",
-   "C": "<p>Probability uses squared magnitudes of each conditional amplitude.</p>",
-   "D": "<p>Equal weights must sum to one.</p>"
+   "A": "<p>This expression includes cross terms between different initial preparations. It describes a coherent equal superposition in the stated phase convention.</p>",
+   "C": "<p>A magnitude alone scales linearly with the transmitted field. A probability must scale as its squared magnitude, with each input weighted separately.</p>",
+   "D": "<p>This gives each distinct preparation weight one. The source delivers only one atom per trial with probability <span class=\"fl-inline\">1/3</span> of each input.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('3-05', 'answers', {
   "page": 12,
   "why": "<p>Each of the three inputs has squared overlap <span class=\"fl-inline\">1/3</span> with the test. The classical input weights are also <span class=\"fl-inline\">1/3</span>, giving</p><span class=\"fl-display\">P=\\frac13\\left(\\frac13+\\frac13+\\frac13\\right)=\\frac13.</span><p>The negative sign would matter for a coherent superposition. It disappears from each separate conditional probability here.</p>",
   "other": {
-   "A": "<p>The coherent amplitudes partially cancel to give that smaller value.</p>",
-   "B": "<p>The classical weights contribute another factor one third.</p>",
-   "C": "<p>Signs do not cancel across incoherent alternatives.</p>"
+   "A": "<p>This is the square of the sum of the signed contributions for a coherent input <span class=\"fl-inline\">(1,1,1)/\\sqrt3</span>. A mixture supplies no such fixed relative phases.</p>",
+   "B": "<p>The three squared overlaps sum to one before weighting. Each prepared input occurs in only a third of the trials.</p>",
+   "C": "<p>The minus sign disappears when its own squared magnitude is formed. Each input contributes a positive probability to the mixture.</p>"
   }
  },
  "MCQ-25": {
@@ -244,9 +244,9 @@ Feynman.add('3-05', 'answers', {
   "page": 12,
   "why": "<p>The selected branch is <span class=\"fl-inline\">P_t|\\psi\\rangle=|t\\rangle\\langle t|\\psi\\rangle</span>. Its squared norm is the probability <span class=\"fl-inline\">p=|\\langle t|\\psi\\rangle|^2</span>. If <span class=\"fl-inline\">p&gt;0</span>, the normalized transmitted ket is</p><span class=\"fl-display\">|\\psi_{\\rm out}\\rangle=\\frac{P_t|\\psi\\rangle}{\\sqrt p}.</span><p>It equals <span class=\"fl-inline\">|t\\rangle</span> up to a common phase. There is no transmitted state to normalize when <span class=\"fl-inline\">p=0</span>.</p>",
   "other": {
-   "A": "<p>The selection changes a general input.</p>",
-   "B": "<p>Blocked paths are not retained in the output mixture.</p>",
-   "C": "<p>A mask changes magnitudes and is not a closed unitary.</p>"
+   "A": "<p>This would retain the blocked components unless the input was already entirely in the selected channel.</p>",
+   "B": "<p>Summing all projected branches describes an unread measurement that keeps all outcomes. Here only one outcome survives.</p>",
+   "C": "<p>A phase-only operation cannot remove a nonzero component in a blocked path.</p>"
   }
  },
  "MCQ-26": {
@@ -254,9 +254,9 @@ Feynman.add('3-05', 'answers', {
   "page": 13,
   "why": "<p>Conditional on passing the first selector, the normalized input to the second is <span class=\"fl-inline\">|{+}S\\rangle</span>. With no intervening evolution,</p><span class=\"fl-display\">P({+}S\\mid {+}S)=|\\langle{+}S|{+}S\\rangle|^2=1.</span><p>The probability refers to the selected beam. The first filter may have rejected a fraction of the original atoms.</p>",
   "other": {
-   "A": "<p>A repeated same-axis filter is deterministic after pure selection.</p>",
-   "B": "<p>Recombination does not undo a mask's state preparation.</p>",
-   "D": "<p>Field cancellation is not the abstract action of two complete filters.</p>"
+   "A": "<p>This would describe the first selection from an unpolarized ensemble. Conditioning on that selection changes the input to the next device.</p>",
+   "B": "<p>A half probability can arise in a rotated analyzer. Aligned analyzers test exactly the same projection.</p>",
+   "D": "<p>A zero result would require the second test state to be orthogonal to the prepared state. Here their overlap has magnitude one.</p>"
   }
  },
  "MCQ-27": {

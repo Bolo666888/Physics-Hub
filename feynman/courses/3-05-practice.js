@@ -231,84 +231,84 @@ Feynman.add('3-05', 'practice', {
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>Under the chapter's convention, what does a rotation of the apparatus about the common <i>z</i>-axis by <i>β</i> do to the <i>+S,0S,-S</i> components?</p>",
+   "prompt": "<p>Under the chapter's convention the analyzer axes rotate about <span class=\"fl-inline\">+z</span> by <span class=\"fl-inline\">\\beta</span> while the spin-one state stays fixed. Which factors multiply its components in the order <span class=\"fl-inline\">+S,0S,-S</span>?</p>",
    "choices": [
-    "It cyclically permutes the three components without any phases.",
-    "It multiplies every component by the same <i>e<sup>iβ</sup></i> global phase.",
-    "It multiplies them by <i>e<sup>+iβ</sup>,1,e<sup>−iβ</sup></i>, respectively.",
-    "It changes their magnitudes to <i>cos<sup>2</sup>β,sin<sup>2</sup>β,cos<sup>2</sup>β</i>."
+    "<span class=\"fl-inline\">(e^{-i\\beta},1,e^{i\\beta})</span>",
+    "<span class=\"fl-inline\">(e^{i\\beta},e^{i\\beta},e^{i\\beta})</span>",
+    "<span class=\"fl-inline\">(e^{i\\beta},1,e^{-i\\beta})</span>",
+    "<span class=\"fl-inline\">(e^{i\\beta/2},1,e^{-i\\beta/2})</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Which combinations of <i>C<sub>+</sub>,C<sub>0</sub>,C<sub>-</sub></i> transform like Cartesian vector components in the chapter?</p>",
+   "prompt": "<p>Which choice gives the chapter's Cartesian vector components <span class=\"fl-inline\">(C_x,C_y,C_z)</span> from the spin amplitudes <span class=\"fl-inline\">C_+,C_0,C_-</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">C_x=(C_--C_+)/\\sqrt2</span>, <span class=\"fl-inline\">C_y=-i(C_++C_-)/\\sqrt2</span>, <span class=\"fl-inline\">C_z=C_0</span>.",
-    "<i>C<sub>x</sub>=C<sub>+</sub>, C<sub>y</sub>=C<sub>0</sub>, C<sub>z</sub>=C<sub>-</sub></i>, merely renaming the magnetic labels.",
-    "<i>C<sub>x</sub>=|C<sub>+</sub>|<sup>2</sup>, C<sub>y</sub>=|C<sub>0</sub>|<sup>2</sup>, C<sub>z</sub>=|C<sub>-</sub>|<sup>2</sup></i>, using probabilities.",
-    "<i>C<sub>x</sub>=C<sub>y</sub>=C<sub>z</sub>=(C<sub>+</sub>+C<sub>0</sub>+C<sub>-</sub>)/3</i>, averaging all amplitudes."
+    "<span class=\"fl-inline\">C_x=C_+</span>, <span class=\"fl-inline\">C_y=C_0</span>, <span class=\"fl-inline\">C_z=C_-</span>",
+    "<span class=\"fl-inline\">C_x=|C_+|^2</span>, <span class=\"fl-inline\">C_y=|C_0|^2</span>, <span class=\"fl-inline\">C_z=|C_-|^2</span>",
+    "<span class=\"fl-inline\">C_x=C_y=C_z=(C_++C_0+C_-)/3</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>For a quantum system with <i>n</i> base states, how many amplitudes specify a pure state and how many specify a general apparatus in one basis?</p>",
+   "prompt": "<p>In an <span class=\"fl-inline\">n</span>-dimensional space with <span class=\"fl-inline\">n&gt;1</span>, count all entries in a pure-state column and in the matrix of a general linear apparatus on that space. Which pair is correct?</p>",
    "choices": [
-    "<i>n<sup>2</sup></i> state probabilities and <i>n</i> apparatus eigenvalues only.",
-    "Three state amplitudes and nine apparatus amplitudes for every possible system.",
-    "<i>n</i> state amplitudes and <i>n<sup>2</sup></i> apparatus amplitudes.",
-    "One state amplitude and <i>2n</i> real apparatus angles, independent of loss."
+    "<span class=\"fl-inline\">n^2</span> and <span class=\"fl-inline\">n</span>",
+    "<span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">n</span>",
+    "<span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">n^2</span>",
+    "<span class=\"fl-inline\">n^2</span> and <span class=\"fl-inline\">n^2</span>"
    ],
    "section": "8"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>An unpolarized spin-one beam is the equal incoherent mixture of <span class=\"fl-inline\">+S,0S,-S</span>. For one incident atom, what is the joint probability of transmission by an apparatus with amplitude map <span class=\"fl-inline\">A</span> and success at test <span class=\"fl-inline\">\\chi</span>?</p>",
+   "prompt": "<p>A spin-one source supplies an equal incoherent mixture of the three <span class=\"fl-inline\">S</span> states. Put <span class=\"fl-inline\">a_i=\\langle\\chi|A|iS\\rangle</span>. Which expression gives the probability per incident atom of passing apparatus <span class=\"fl-inline\">A</span> and the final test <span class=\"fl-inline\">\\chi</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\left|\\tfrac1{\\sqrt3}\\sum_i\\langle\\chi|A|iS\\rangle\\right|^2</span>, a coherent sum.",
-    "<span class=\"fl-inline\">\\tfrac13\\sum_{i=+,0,-}|\\langle\\chi|A|iS\\rangle|^2</span>.",
-    "<span class=\"fl-inline\">\\tfrac13\\left|\\sum_i\\langle\\chi|A|iS\\rangle\\right|</span>, without squaring.",
-    "<span class=\"fl-inline\">\\sum_i|\\langle\\chi|A|iS\\rangle|^2</span>, omitting the classical weights."
+    "<span class=\"fl-inline\">\\left|\\tfrac1{\\sqrt3}\\sum_i a_i\\right|^2</span>",
+    "<span class=\"fl-inline\">\\tfrac13\\sum_i|a_i|^2</span>",
+    "<span class=\"fl-inline\">\\tfrac13\\left|\\sum_i a_i\\right|</span>",
+    "<span class=\"fl-inline\">\\sum_i|a_i|^2</span>"
    ],
    "section": "8"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>A final state has overlaps <i>(1,1,-1)/√(3)</i> with the <i>S</i> basis. What probability does an equal incoherent mixture assign to that test?</p>",
+   "prompt": "<p>A normalized test state has overlaps <span class=\"fl-inline\">(1,1,-1)/\\sqrt3</span> with the three <span class=\"fl-inline\">S</span> basis states. What probability of passing the test does their equal incoherent mixture give?</p>",
    "choices": [
-    "<i>1/9</i>, which is the coherent equal-superposition result.",
-    "<i>1</i>, because the three squared overlaps sum to one before weighting.",
-    "<i>0</i>, because the negative overlap cancels the two positive overlaps.",
-    "<i>1/3</i>."
+    "<span class=\"fl-inline\">1/9</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1/3</span>"
    ],
    "section": "8"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>Which map correctly represents a middle filter that selects only state <i>|t</i>⟩ and then renormalizes a transmitted pure state?</p>",
+   "prompt": "<p>A filter admits only the normalized channel <span class=\"fl-inline\">|t\\rangle</span> and the transmission probability is nonzero. Which operation gives the state of a transmitted atom?</p>",
    "choices": [
-    "The identity operator, because every transmitted atom remains a quantum state.",
-    "A complete incoherent sum over all three projectors, even though two paths are blocked.",
-    "A unitary phase on each path, because selection never changes amplitude magnitude.",
-    "The projector <i>|t</i>⟩⟨ <i>t|</i>, followed by normalization conditional on transmission."
+    "Leave the incident ket unchanged.",
+    "Project onto each channel and combine all three outputs incoherently.",
+    "Give each input component a phase factor of unit magnitude.",
+    "Apply <span class=\"fl-inline\">|t\\rangle\\langle t|</span> and divide the result by its norm."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A <i>+S</i> path is selected and immediately tested by an identical <i>S</i> filter. What is the ideal transmission through its <i>+S</i> channel?</p>",
+   "prompt": "<p>An ideal <span class=\"fl-inline\">S</span> filter selects <span class=\"fl-inline\">+S</span>. What fraction of the selected atoms immediately passes the <span class=\"fl-inline\">+S</span> channel of a second identical filter with no intervening spin evolution?</p>",
    "choices": [
-    "One third, because three channels remain possible in every apparatus.",
-    "One half, because recombination erases the earlier selection.",
-    "One hundred percent.",
-    "Zero, because two identical filters cancel each other's magnetic fields."
+    "<span class=\"fl-inline\">1/3</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "1"
   },
