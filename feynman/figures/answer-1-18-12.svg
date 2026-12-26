@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="462" viewBox="0 0 720 462" role="img" aria-labelledby="title description">
+<title id="title">Angular impulse over six seconds</title>
+<desc id="description">Torque rises to 6 newton meters at 2 seconds, stays flat until 5 seconds, then drops to zero at 6 seconds. Three areas add to an angular impulse of 27 newton meter seconds.</desc>
+<rect x="1" y="1" width="718" height="460" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="36" y="49" fill="#eff5ff" font-size="26" text-anchor="start" font-weight="550">Torque (N·m)</text>
+<text x="371" y="439" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Time (s)</text>
+<path d="M95 365L95 77.6" fill="none" stroke="#b5c8df" stroke-width="2.6"/>
+<path d="M95 68L102.2 83L95 79.7L87.8 83Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M95 365L684.4 365" fill="none" stroke="#b5c8df" stroke-width="2.6"/>
+<path d="M694 365L679 372.2L682.3 365L679 357.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M88 236L647 236" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="73" y="244" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">3</text>
+<path d="M88 108L647 108" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="73" y="116" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">6</text>
+<path d="M95 364L95 364L279 108L279 364Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="0" fill-opacity=".14"/>
+<path d="M95 364L279 108" fill="none" stroke="#8ec8ff" stroke-width="5"/>
+<path d="M279 364L279 108L555 108L555 364Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="0" fill-opacity=".14"/>
+<path d="M279 108L555 108" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M279 108L279 364" fill="none" stroke="#b5c8df" stroke-width="2.4" stroke-dasharray="6 6"/>
+<path d="M555 364L555 108L647 364L647 364Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="0" fill-opacity=".14"/>
+<path d="M555 108L647 364" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M555 108L555 364" fill="none" stroke="#b5c8df" stroke-width="2.4" stroke-dasharray="6 6"/>
+<circle cx="95" cy="364" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="279" cy="108" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="555" cy="108" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="647" cy="364" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<path d="M95 365L95 373" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="95" y="398" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">0</text>
+<path d="M187 365L187 373" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="187" y="398" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">1</text>
+<path d="M279 365L279 373" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="279" y="398" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">2</text>
+<path d="M371 365L371 373" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="371" y="398" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">3</text>
+<path d="M463 365L463 373" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="463" y="398" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">4</text>
+<path d="M555 365L555 373" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="555" y="398" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">5</text>
+<path d="M647 365L647 373" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="647" y="398" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">6</text>
+<text x="218.28" y="308" fill="#8ec8ff" font-size="32" text-anchor="middle" font-weight="660">6</text>
+<text x="417" y="308" fill="#6ee3d2" font-size="32" text-anchor="middle" font-weight="660">18</text>
+<text x="591.8" y="308" fill="#ffbe78" font-size="32" text-anchor="middle" font-weight="660">3</text>
+<text x="417" y="183" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Area in N·m·s</text>
+<text x="279" y="81" fill="#8ec8ff" font-size="24" text-anchor="middle" font-weight="550">2 s</text>
+<text x="555" y="81" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">5 s</text>
+</g>
+</svg>
