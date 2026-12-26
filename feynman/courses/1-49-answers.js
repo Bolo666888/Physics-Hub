@@ -55,7 +55,7 @@ Feynman.add('1-49', 'answers', {
   "why": "<p>In a standing wave <span class=\"fl-inline\">y(x,t)=X(x)\\cos(\\omega t)</span>, a node occurs at <span class=\"fl-inline\">X(x)=0</span>. Its displacement vanishes throughout the cycle. At times when the cosine is zero every point passes through equilibrium, including points that are antinodes.</p>",
   "other": {
    "A": "<p>At a displacement node the slope can be nonzero, so the nearby string can still store elastic energy.</p>",
-   "C": "<p>Nodes are fixed in space.</p>",
+   "C": "<p>In a standing wave a node has zero amplitude for every phase. A nonzero crest can never occupy it.</p>",
    "D": "<p>All non-nodal points share the mode frequency; a node is an amplitude condition.</p>"
   }
  },
@@ -64,9 +64,9 @@ Feynman.add('1-49', 'answers', {
   "page": 5,
   "why": "<p>For the spatial factor <span class=\"fl-inline\">\\sin(kx)</span>, nodes satisfy <span class=\"fl-inline\">kx_n=n\\pi</span>. Subtract neighboring positions and use <span class=\"fl-inline\">k=2\\pi/\\lambda</span>,</p><span class=\"fl-display\">x_{n+1}-x_n=\\frac{\\pi}{k}=\\frac{\\lambda}{2}.</span><p>The nearest antinode lies halfway between them, a quarter wavelength from either node.</p>",
   "other": {
-   "A": "<p>This skips every other node.</p>",
-   "B": "<p>That is a node-to-nearest-antinode distance.</p>",
-   "C": "<p>This spans four node intervals.</p>"
+   "A": "<p>The displacement factor <span class=\"fl-inline\">\\sin(kx)</span> vanishes whenever <span class=\"fl-inline\">kx</span> increases by <span class=\"fl-inline\">\\pi</span>. Advancing a full wavelength passes two such intervals.</p>",
+   "B": "<p>Moving <span class=\"fl-inline\">\\lambda/4</span> away from a node changes the spatial phase by <span class=\"fl-inline\">\\pi/2</span> and brings you to a maximum of the envelope.</p>",
+   "C": "<p>Each node interval spans half a cycle in space. A distance of <span class=\"fl-inline\">2\\lambda</span> spans four consecutive intervals.</p>"
   }
  },
  "MCQ-08": {
@@ -85,7 +85,7 @@ Feynman.add('1-49', 'answers', {
   "why": "<p>Take equal amplitudes with opposite directions and matching frequencies. Adding the two waves gives</p><span class=\"fl-display\">A\\cos(kx-\\omega t)+A\\cos(kx+\\omega t)</span><span class=\"fl-display\">=2A\\cos(kx)\\cos(\\omega t).</span><p>The zeros of the spatial factor remain fixed, even as both component waves travel through them.</p>",
   "other": {
    "A": "<p>A lone traveling disturbance does not make fixed nodes.</p>",
-   "B": "<p>Standing-wave construction uses linear addition.</p>",
+   "B": "<p>In a linear string the two traveling displacements add at each point. A product of position and time factors emerges after applying the cosine sum identity.</p>",
    "C": "<p>Stable nodes require coherent matching components.</p>"
   }
  },
@@ -96,7 +96,7 @@ Feynman.add('1-49', 'answers', {
   "other": {
    "A": "<p>An immovable ideal support does no work.</p>",
    "C": "<p>It is returned in the reflected wave.</p>",
-   "D": "<p>Sign and magnitude are distinct.</p>"
+   "D": "<p>Changing <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">-A</span> shifts a sinusoidal wave by half a cycle. Both amplitudes have the same magnitude and give the same <span class=\"fl-inline\">A^2</span>.</p>"
   }
  },
  "MCQ-11": {
@@ -114,9 +114,9 @@ Feynman.add('1-49', 'answers', {
   "page": 6,
   "why": "<p>Mode <span class=\"fl-inline\">n</span> has <span class=\"fl-inline\">n</span> intervals between consecutive nodes. Each interval spans half a wavelength, so</p><span class=\"fl-display\">L=n\\frac{\\lambda_n}{2},\\qquad\\lambda_n=\\frac{2L}{n}.</span><p>The fundamental therefore has wavelength <span class=\"fl-inline\">2L</span> and the second harmonic has wavelength <span class=\"fl-inline\">L</span>.</p>",
   "other": {
-   "B": "<p>This misses the half-wavelength geometry.</p>",
+   "B": "<p>The condition <span class=\"fl-inline\">kL=n\\pi</span> fits <span class=\"fl-inline\">n</span> half-wavelengths between the endpoints. Fitting <span class=\"fl-inline\">n</span> whole wavelengths would skip the fundamental and all other odd modes.</p>",
    "C": "<p>That grows with mode number instead of shrinking.</p>",
-   "D": "<p>This has inverse-length units.</p>"
+   "D": "<p>The expression <span class=\"fl-inline\">n/(2L)</span> counts cycles per unit length. Its reciprocal gives the wavelength.</p>"
   }
  },
  "MCQ-13": {
@@ -144,9 +144,9 @@ Feynman.add('1-49', 'answers', {
   "page": 7,
   "why": "<p>The fourth mode fits four half-wavelengths into <span class=\"fl-inline\">L</span>. Its five nodes cut the string into four intervals, each with one antinode. Those four intervals are the four loops.</p>",
   "other": {
-   "A": "<p>This is the interior-node count.</p>",
+   "A": "<p>Mode four has three internal nodes plus two fixed endpoints. Those five nodes bound four loops.</p>",
    "C": "<p>This is total node count, not loop count.</p>",
-   "D": "<p>This double-counts half-wavelength regions.</p>"
+   "D": "<p>One loop fills the interval from a node to the next node, already half a wavelength. Counting each half of a loop separately doubles the count.</p>"
   }
  },
  "MCQ-16": {
@@ -156,7 +156,7 @@ Feynman.add('1-49', 'answers', {
   "other": {
    "B": "<p>This treats frequency as directly proportional to tension.</p>",
    "C": "<p>Increased restoring force raises, not lowers, frequency.</p>",
-   "D": "<p>Tension sets the wave speed.</p>"
+   "D": "<p>The boundary spacing fixes each mode's wavelength, but increasing the tension raises the speed <span class=\"fl-inline\">\\sqrt{T/\\mu}</span> and therefore its frequency.</p>"
   }
  },
  "MCQ-17": {
@@ -196,7 +196,7 @@ Feynman.add('1-49', 'answers', {
   "other": {
    "B": "<p>Every point in one mode shares the same frequency.</p>",
    "C": "<p>The sign reverses across a node.</p>",
-   "D": "<p>Ideal modal oscillation continues sinusoidally.</p>"
+   "D": "<p>For an ideal undamped mode the time factor is sinusoidal. The opposite signs of adjacent loops represent a phase difference of <span class=\"fl-inline\">\\pi</span> that persists every cycle.</p>"
   }
  },
  "MCQ-21": {
@@ -204,7 +204,7 @@ Feynman.add('1-49', 'answers', {
   "page": 8,
   "why": "<p>Fixed ends on a uniform string select evenly spaced wave numbers, <span class=\"fl-inline\">\\Delta k=\\pi/L</span>. Linear dispersion converts that spacing into</p><span class=\"fl-display\">\\Delta\\omega=c\\Delta k=\\frac{\\pi c}{L}.</span><p>Every frequency interval is the same. If bending stiffness changes the dispersion law, equal steps in <span class=\"fl-inline\">k</span> can correspond to unequal frequency intervals.</p>",
   "other": {
-   "B": "<p>Two-dimensional spectra are generally nonharmonic.</p>",
+   "B": "<p>A rectangular membrane generally has frequencies proportional to <span class=\"fl-inline\">\\sqrt{(n/a)^2+(m/b)^2}</span>. This second spatial index does not produce an evenly spaced harmonic ladder.</p>",
    "C": "<p>Stiffness introduces dispersion and shifts high modes.</p>",
    "D": "<p>Nonlinearity can mix and shift frequencies.</p>"
   }
