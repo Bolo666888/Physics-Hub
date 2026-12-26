@@ -422,42 +422,82 @@ Feynman.add('2-33', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 26,
-  "why": "<p>A large impedance mismatch lets little power enter. The transmitted field can still decay over a short distance and deposit that power as heat. In an opaque passive metal the net absorbed fraction is <span class=\"fl-inline\">1-R</span>, small in this limit.</p>"
+  "why": "<p>A large impedance mismatch lets little power enter. The transmitted field can still decay over a short distance and deposit that power as heat. In an opaque passive metal the net absorbed fraction is <span class=\"fl-inline\">1-R</span>, small in this limit.</p>",
+  "other": {
+   "A": "<p>A small penetrating field can drive a nonzero current in the surface layer. Near-unit reflection leaves a small energy budget for heating.</p>",
+   "C": "<p>Extinction describes attenuation inside the metal. A large complex index can increase the mismatch and make reflection stronger.</p>",
+   "D": "<p>Power that has already left in the reflected beam cannot also be deposited as heat. Only the remainder is available.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Account for power exiting the far surface. If <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">T</span> capture all outgoing light and the substrate contribution is separated, <span class=\"fl-inline\">A=1-R-T</span>. Ignoring the transmitted beam would overestimate the absorbed power by <span class=\"fl-inline\">T</span>.</p>"
+  "why": "<p>Account for power exiting the far surface. If <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">T</span> capture all outgoing light and the substrate contribution is separated, <span class=\"fl-inline\">A=1-R-T</span>. Ignoring the transmitted beam would overestimate the absorbed power by <span class=\"fl-inline\">T</span>.</p>",
+  "other": {
+   "A": "<p>This assigns every unreflected photon to absorption, including those detected on the far side of the film.</p>",
+   "B": "<p>Transmitted power is outgoing energy. Increasing it at fixed incident and reflected power leaves less energy available to heat the film.</p>",
+   "C": "<p>A transmitted field coefficient first needs conversion to a power fraction. That power leaves through the far surface and must be removed from the absorbed budget.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The transmitted sine required by phase matching is <span class=\"fl-inline\">(n_1/n_2)\\sin\\theta_i</span>. It can exceed one only if <span class=\"fl-inline\">n_1&gt;n_2</span> and incidence is sufficiently oblique. Arrival from the denser optical medium is necessary.</p>"
+  "why": "<p>The transmitted sine required by phase matching is <span class=\"fl-inline\">(n_1/n_2)\\sin\\theta_i</span>. It can exceed one only if <span class=\"fl-inline\">n_1&gt;n_2</span> and incidence is sufficiently oblique. Arrival from the denser optical medium is necessary.</p>",
+  "other": {
+   "A": "<p>At incidence from lower index, even a grazing ray requires a transmitted sine below one. A traveling wave remains available.</p>",
+   "B": "<p>The ratio of indices enters Snell's law in a specific order. Exchanging the two media can remove the critical angle entirely.</p>",
+   "C": "<p>Changing polarization affects boundary amplitudes. It does not change the permitted transverse propagation directions in isotropic media.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The exponent becomes <span class=\"fl-inline\">-\\kappa_e z</span>. The field decreases exponentially into the second medium while the unchanged tangential component still produces phase variation along the interface. The field itself need not vanish at the boundary.</p>"
+  "why": "<p>The exponent becomes <span class=\"fl-inline\">-\\kappa_e z</span>. The field decreases exponentially into the second medium while the unchanged tangential component still produces phase variation along the interface. The field itself need not vanish at the boundary.</p>",
+  "other": {
+   "A": "<p>An oscillating factor of constant magnitude would require a real normal wave number. Here the spatial phase exponent is real and negative.</p>",
+   "C": "<p>Growth would correspond to the opposite square root, <span class=\"fl-inline\">-i\\kappa_e</span>. An isolated passive half-space selects decay toward large positive depth.</p>",
+   "D": "<p>The exponential is one at the surface. A field can match a nonzero boundary value before decaying into the second medium.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 28,
-  "why": "<p>No mean energy leaves through the second half-space, so the reflected power fraction is one. Since <span class=\"fl-inline\">R=|r|^2</span>, the magnitude is one. The phase can still vary with angle and polarization.</p>"
+  "why": "<p>No mean energy leaves through the second half-space, so the reflected power fraction is one. Since <span class=\"fl-inline\">R=|r|^2</span>, the magnitude is one. The phase can still vary with angle and polarization.</p>",
+  "other": {
+   "B": "<p>Zero amplitude would leave all incident power to be transmitted or absorbed. Neither outward normal transfer nor dissipation is available here.</p>",
+   "C": "<p>An evanescent field can store energy while carrying zero average normal power. Its presence does not require a power deficit in reflection.</p>",
+   "D": "<p>Stored energy is returned over a cycle. A reflected magnitude above unity in this configuration would require an additional source of power.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The tangential wave number increases with <span class=\"fl-inline\">\\sin\\theta_i</span>. The normal decay constant then increases. Its reciprocal decreases toward the finite grazing limit <span class=\"fl-inline\">c/(\\omega\\sqrt{n_1^2-n_2^2})</span>.</p>"
+  "why": "<p>The tangential wave number increases with <span class=\"fl-inline\">\\sin\\theta_i</span>. The normal decay constant then increases. Its reciprocal decreases toward the finite grazing limit <span class=\"fl-inline\">c/(\\omega\\sqrt{n_1^2-n_2^2})</span>.</p>",
+  "other": {
+   "A": "<p>Divergence of the penetration length occurs on approaching the critical angle from above. Moving toward grazing instead increases the tangential wave number.</p>",
+   "B": "<p>Once the tangential component exceeds the second medium's wave number, it continues to increase all the way to grazing.</p>",
+   "C": "<p>Geometry matters even at fixed indices. Different tangential projections require different imaginary normal components.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The amplitude reaching the far interface scales as <span class=\"fl-inline\">e^{-\\kappa_e d}</span>. At sufficiently large separation the transmitted power therefore scales approximately as <span class=\"fl-inline\">e^{-2\\kappa_e d}</span>, with a coefficient set by angle, indices and polarization.</p>"
+  "why": "<p>The amplitude reaching the far interface scales as <span class=\"fl-inline\">e^{-\\kappa_e d}</span>. At sufficiently large separation the transmitted power therefore scales approximately as <span class=\"fl-inline\">e^{-2\\kappa_e d}</span>, with a coefficient set by angle, indices and polarization.</p>",
+  "other": {
+   "A": "<p>A wider evanescent gap reduces the amplitude reaching the far face. Exponential growth would violate the isolated-interface limit.</p>",
+   "B": "<p>The relevant dimensionless variable is the width divided by the decay length. Changing a positive width changes this ratio continuously.</p>",
+   "C": "<p>Identical outer media still have to couple across a lower-index region. At large separation the returning surface has negligible influence on the first.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>For positive real indices, choose <span class=\"fl-inline\">n_f=\\sqrt{n_1n_2}</span> and <span class=\"fl-inline\">d=\\lambda_0/(4n_f)</span>. The interface reflection coefficients match and the round-trip phase is <span class=\"fl-inline\">\\pi</span>. Their contributions cancel in the numerator of the full film reflection amplitude.</p>"
+  "why": "<p>For positive real indices, choose <span class=\"fl-inline\">n_f=\\sqrt{n_1n_2}</span> and <span class=\"fl-inline\">d=\\lambda_0/(4n_f)</span>. The interface reflection coefficients match and the round-trip phase is <span class=\"fl-inline\">\\pi</span>. Their contributions cancel in the numerator of the full film reflection amplitude.</p>",
+  "other": {
+   "A": "<p>A lossless film can transfer all of the incident power to the substrate. Destructive interference can suppress the backward wave.</p>",
+   "C": "<p>A half-wave optical thickness produces a full-cycle round-trip phase. The stack then reflects like the original unmatched interface.</p>",
+   "D": "<p>The film index controls the two interface amplitudes. After choosing the geometric mean index, its thickness can still be adjusted to obtain the phase shift.</p>"
+  }
  },
  "FRQ-01": {
   "page": 31,

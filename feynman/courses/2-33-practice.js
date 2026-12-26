@@ -582,7 +582,7 @@ Feynman.add('2-33', 'practice', {
    "prompt": "<p>For frustrated total internal reflection in the weak-coupling limit, how does the transmitted power change as the low-index gap width <span class=\"fl-inline\">d</span> increases at fixed incidence?</p>",
    "choices": [
     "It increases exponentially with gap width.",
-    "It varies only with the sign of the gap width.",
+    "It depends only on the outer indices, even for different low-index gap materials.",
     "It remains independent of separation whenever the outer materials have equal index.",
     "It decreases approximately exponentially with width."
    ],
@@ -591,7 +591,7 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>Can a lossless single-layer coating between two different transparent media eliminate normal-incidence reflection at a chosen vacuum wavelength?</p>",
+   "prompt": "<p>Can a single lossless nonmagnetic coating between transparent nonmagnetic media of different positive indices eliminate normal-incidence reflection at a chosen vacuum wavelength?</p>",
    "choices": [
     "No. Only absorption can reduce the reflected beam to zero.",
     "Yes, through amplitude and phase cancellation.",
