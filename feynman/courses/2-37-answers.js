@@ -422,42 +422,82 @@ Feynman.add('2-37', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Plastic bending often creates dislocations and residual strains that couple to magnetization. More field can then be needed to move walls through the distorted regions. The initial permeability can fall and coercivity can rise.</p>"
+  "why": "<p>Plastic bending often creates dislocations and residual strains that couple to magnetization. More field can then be needed to move walls through the distorted regions. The initial permeability can fall and coercivity can rise.</p>",
+  "other": {
+   "A": "<p>Beyond the elastic limit the specimen can retain strain after unloading. This can introduce wall obstacles where none existed before.</p>",
+   "C": "<p>Domain energy depends on the local crystal and strain pattern. The same chemical composition can have a very different defect distribution.</p>",
+   "D": "<p>Magnetoelastic coupling is one reason the retained strain can affect the magnetization after bending.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Project onto the unit measurement axis using the dot product. The result is <span class=\"fl-inline\">M_s\\cos45^\\circ=M_s/\\sqrt2</span>. Equivalently the dot product of the normalized directions <span class=\"fl-inline\">[100]</span> and <span class=\"fl-inline\">[110]</span> equals <span class=\"fl-inline\">1/\\sqrt2</span>.</p>"
+  "why": "<p>Project onto the unit measurement axis using the dot product. The result is <span class=\"fl-inline\">M_s\\cos45^\\circ=M_s/\\sqrt2</span>. Equivalently the dot product of the normalized directions <span class=\"fl-inline\">[100]</span> and <span class=\"fl-inline\">[110]</span> equals <span class=\"fl-inline\">1/\\sqrt2</span>.</p>",
+  "other": {
+   "B": "<p>A factor of one half would result from squaring the cosine. A single component requires only one projection.</p>",
+   "C": "<p>A projection onto a unit vector cannot exceed the vector magnitude. Normalize the diagonal direction before taking the dot product.</p>",
+   "D": "<p>The full magnitude is measured only for a parallel orientation. At a nonzero angle some of the vector lies transverse to the measurement axis.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Magnetic neutron scattering responds to the periodic arrangement of magnetic moments. Alternating order can produce peaks at a different set of wave vectors from the ordinary lattice pattern. A uniform magnetometer measures the sum and can miss the alternation.</p>"
+  "why": "<p>Magnetic neutron scattering responds to the periodic arrangement of magnetic moments. Alternating order can produce peaks at a different set of wave vectors from the ordinary lattice pattern. A uniform magnetometer measures the sum and can miss the alternation.</p>",
+  "other": {
+   "A": "<p>Flipping every other spin can change the magnetic periodicity even while the specimen retains the same atoms and essentially the same mass.</p>",
+   "B": "<p>A zero average is consistent both with alternating order and with randomly oriented moments. The average discards the relative positions.</p>",
+   "D": "<p>Magnetostriction may affect the dimensions, but a macroscopic strain alone does not reveal the sign of the moment at successive sites.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 27,
-  "why": "<p>At compensation <span class=\"fl-inline\">M_A=M_B</span> gives <span class=\"fl-inline\">M_A-M_B=0</span>. The two sublattices can retain large individual ordered moments. Further warming can reverse the sign of the net projection if they decrease at different rates.</p>"
+  "why": "<p>At compensation <span class=\"fl-inline\">M_A=M_B</span> gives <span class=\"fl-inline\">M_A-M_B=0</span>. The two sublattices can retain large individual ordered moments. Further warming can reverse the sign of the net projection if they decrease at different rates.</p>",
+  "other": {
+   "A": "<p>The sum of magnitudes would apply to parallel contributions. With opposite directions, the vector sum subtracts the smaller magnitude.</p>",
+   "B": "<p>There is no fixed half-saturation rule for the difference. Substitution of two equal magnitudes gives an exact zero.</p>",
+   "C": "<p>Compensation requires the two contributions to balance. Both can remain finite and have opposite directions.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 28,
-  "why": "<p>Reduced conduction current addresses eddy-current loss. Irreversible wall motion, relaxation of the magnetization and resonances can still convert work into heat. The loss depends on frequency, field excursion and material.</p>"
+  "why": "<p>Reduced conduction current addresses eddy-current loss. Irreversible wall motion, relaxation of the magnetization and resonances can still convert work into heat. The loss depends on frequency, field excursion and material.</p>",
+  "other": {
+   "A": "<p>The applied field can do irreversible work on spins and domain walls even if no current circulates through the specimen.</p>",
+   "B": "<p>Localized electronic moments can order in an insulator. The electrons need no long-range charge transport to change the direction of their moments.</p>",
+   "D": "<p>At a fixed induced electric field the current density scales as <span class=\"fl-inline\">1/\\rho</span>. Raising the resistivity reduces this conduction loss.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 28,
-  "why": "<p>The microscopic assignment predicts how selective substitution affects magnetization. Removing a moment from the minority iron sublattice can increase the net moment. Treating yttrium as a large magnetic carrier would give a different explanation of the same macroscopic observation.</p>"
+  "why": "<p>The microscopic assignment predicts how selective substitution affects magnetization. Removing a moment from the minority iron sublattice can increase the net moment. Treating yttrium as a large magnetic carrier would give a different explanation of the same macroscopic observation.</p>",
+  "other": {
+   "A": "<p>Opposing sublattices contribute with different signs. Substituting an ion on a particular site can therefore distinguish proposed assignments of those signs.</p>",
+   "B": "<p>Three contributions in one direction and two equally strong ones in the opposite direction have a nonzero sum.</p>",
+   "D": "<p>A count gives no information about which ions carry moments or which exchange couplings favor antiparallel order.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Adding a constant component along the rotation axis lifts every tip of the rotating transverse moment by the same amount. The transverse components cancel over a full turn, but the axial component survives in the spatial average.</p>"
+  "why": "<p>Adding a constant component along the rotation axis lifts every tip of the rotating transverse moment by the same amount. The transverse components cancel over a full turn, but the axial component survives in the spatial average.</p>",
+  "other": {
+   "A": "<p>A transverse offset shifts the center of the rotating pattern sideways. Its tips would still lie in the plane perpendicular to the axis.</p>",
+   "B": "<p>The moments in a uniform cone can all have identical finite magnitude. Their polar angle stays fixed as the azimuth advances.</p>",
+   "C": "<p>Alternating the sign would place successive tips on opposite sides of the transverse plane. On one cone each layer has the same axial projection.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Coherent addition over many cells relies on ordered correlations. Loss of long-range order removes the associated sharp magnetic contribution. Structural Bragg peaks can remain, and short-range magnetic correlations may produce diffuse scattering.</p>"
+  "why": "<p>Coherent addition over many cells relies on ordered correlations. Loss of long-range order removes the associated sharp magnetic contribution. Structural Bragg peaks can remain, and short-range magnetic correlations may produce diffuse scattering.</p>",
+  "other": {
+   "B": "<p>The nuclear positions can retain crystalline order even after the moments lose alignment. Their ordinary diffraction pattern can survive the transition.</p>",
+   "C": "<p>The coherent magnetic amplitude is proportional to the ordered moment for a fixed structure. Reducing that moment decreases the corresponding intensity.</p>",
+   "D": "<p>The magnetic scattering amplitude includes the directions of the moments. Keeping all the atoms leaves no guarantee that their magnetic amplitudes add in phase.</p>"
+  }
  },
  "FRQ-01": {
   "page": 30,
