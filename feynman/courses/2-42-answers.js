@@ -342,42 +342,82 @@ Feynman.add('2-42', 'answers', {
  "MCQ-35": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Its spatial displacement in that frame is zero. Thus <span class=\"fl-inline\">c^2d\\tau^2=c^2dt^2</span>. Both increments are future-directed and positive, so <span class=\"fl-inline\">d\\tau=dt</span>.</p>"
+  "why": "<p>Its spatial displacement in that frame is zero. Thus <span class=\"fl-inline\">c^2d\\tau^2=c^2dt^2</span>. Both increments are future-directed and positive, so <span class=\"fl-inline\">d\\tau=dt</span>.</p>",
+  "other": {
+   "A": "<p>Zero elapsed proper time is characteristic of a null increment. A clock at rest follows a timelike line.</p>",
+   "B": "<p>This product gives a length. It is the proper interval expressed as <span class=\"fl-inline\">c\\,d\\tau</span>, before conversion to time.</p>",
+   "C": "<p>Dividing a time by a speed does not give a time. To convert the interval to a duration, divide the length <span class=\"fl-inline\">c\\,dt</span> by <span class=\"fl-inline\">c</span>.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 21,
-  "why": "<p>The interval vanishes at every tangent to a null path, so its integrated proper-time length is zero. There is no inertial rest frame of a photon. An observer timing the flight between two stations may record a nonzero coordinate duration.</p>"
+  "why": "<p>The interval vanishes at every tangent to a null path, so its integrated proper-time length is zero. There is no inertial rest frame of a photon. An observer timing the flight between two stations may record a nonzero coordinate duration.</p>",
+  "other": {
+   "A": "<p>Flight between distinct emitters and receivers generally takes positive coordinate time. Its value depends on their frame.</p>",
+   "C": "<p>A null ray has no inertial rest frame. An observer who uses distance divided by <span class=\"fl-inline\">c</span> in an inertial frame computes a coordinate duration.</p>",
+   "D": "<p>Shifting the origin of coordinate time cannot affect an interval. The null condition makes the proper duration exactly zero.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The Riemann tensor encodes the change of a vector around small loops. Its vanishing throughout a neighborhood permits local inertial coordinates over sufficiently small patches. A vanishing Ricci tensor or scalar curvature alone leaves open the possibility of other curvature components.</p>"
+  "why": "<p>The Riemann tensor encodes the change of a vector around small loops. Its vanishing throughout a neighborhood permits local inertial coordinates over sufficiently small patches. A vanishing Ricci tensor or scalar curvature alone leaves open the possibility of other curvature components.</p>",
+  "other": {
+   "B": "<p>Ricci curvature is a contraction of the full curvature. In four dimensions it can vanish despite trace-free tidal curvature.</p>",
+   "C": "<p>A vacuum surrounding an isolated gravitating body can have measurable tidal effects at points with no matter present.</p>",
+   "D": "<p>A spacetime metric must be nondegenerate. Even the flat Minkowski metric contains nonzero entries needed to measure intervals.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Separated particles can accelerate relative to one another even when each individual accelerometer reads zero. Their tidal relative acceleration is encoded by curvature. A coordinate choice removing a common local acceleration cannot remove that tensor when it is nonzero.</p>"
+  "why": "<p>Separated particles can accelerate relative to one another even when each individual accelerometer reads zero. Their tidal relative acceleration is encoded by curvature. A coordinate choice removing a common local acceleration cannot remove that tensor when it is nonzero.</p>",
+  "other": {
+   "A": "<p>Changing units rescales the numerical values of components. An observed tidal deformation remains present in either unit system.</p>",
+   "B": "<p>A constant shift changes neither the gravitational acceleration nor its spatial variation in the Newtonian limit.</p>",
+   "D": "<p>Clocks can reveal a difference in elapsed times. The choice to use identical devices cannot create a curvature obstruction.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The ground exerts an upward force that prevents the casing from following a free-fall geodesic. The instrument records an upward proper acceleration of about <span class=\"fl-inline\">g</span>, even though its coordinates relative to the ground do not change.</p>"
+  "why": "<p>The ground exerts an upward force that prevents the casing from following a free-fall geodesic. The instrument records an upward proper acceleration of about <span class=\"fl-inline\">g</span>, even though its coordinates relative to the ground do not change.</p>",
+  "other": {
+   "A": "<p>A constant ground coordinate is compatible with a support force on the instrument. It measures the departure of its casing from free fall.</p>",
+   "B": "<p>A freely falling accelerometer would read zero. The ground supplies an upward force that prevents the instrument from falling.</p>",
+   "D": "<p>A time derivative of acceleration has different units. A steady field can require continuing support even if it never changes with time.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 23,
-  "why": "<p>The change in Newtonian potential is <span class=\"fl-inline\">\\Delta\\Phi\\simeq gH&gt;0</span>. Divide by <span class=\"fl-inline\">c^2</span> to obtain the dimensionless rate increase. This compares stationary clocks and excludes the travel period during the move.</p>"
+  "why": "<p>The change in Newtonian potential is <span class=\"fl-inline\">\\Delta\\Phi\\simeq gH&gt;0</span>. Divide by <span class=\"fl-inline\">c^2</span> to obtain the dimensionless rate increase. This compares stationary clocks and excludes the travel period during the move.</p>",
+  "other": {
+   "B": "<p>The potential increases upward. In the weak static field the rate of the raised clock changes with that same sign.</p>",
+   "C": "<p>The metric component changes by twice the fractional potential change in units of <span class=\"fl-inline\">c^2</span>. The clock rate involves its square root, restoring the factor of one half.</p>",
+   "D": "<p>The two clocks need no relative velocity for a gravitational rate difference. Their positions in the static metric differ.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 24,
-  "why": "<p>In a static field the ratio is reversed on exchanging source and receiver. To first order in a height difference <span class=\"fl-inline\">H</span>, the lower receiver measures a frequency higher by the fraction <span class=\"fl-inline\">gH/c^2</span>. The light speed remains locally <span class=\"fl-inline\">c</span> in both experiments.</p>"
+  "why": "<p>In a static field the ratio is reversed on exchanging source and receiver. To first order in a height difference <span class=\"fl-inline\">H</span>, the lower receiver measures a frequency higher by the fraction <span class=\"fl-inline\">gH/c^2</span>. The light speed remains locally <span class=\"fl-inline\">c</span> in both experiments.</p>",
+  "other": {
+   "B": "<p>Exchanging the endpoints inverts the static frequency ratio. The first-order shift changes sign when the light travels downward.</p>",
+   "C": "<p>Stationary endpoints rule out a relative-motion Doppler contribution here. Their local clocks still convert a given coordinate period to different proper times.</p>",
+   "D": "<p>The detector counts crests per unit of its own proper time. The null interval along the ray does not set the detector frequency to zero.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Curvature involves second derivatives of the metric in these coordinates. It governs the leading tidal corrections as the laboratory extends away from the origin. Setting the connection to zero at the origin does not force its derivatives to vanish.</p>"
+  "why": "<p>Curvature involves second derivatives of the metric in these coordinates. It governs the leading tidal corrections as the laboratory extends away from the origin. Setting the connection to zero at the origin does not force its derivatives to vanish.</p>",
+  "other": {
+   "A": "<p>Coordinate labels can affect individual coefficients in a series. A tidal measurement compares the physical motion of nearby particles and survives relabeling.</p>",
+   "C": "<p>A change of the time origin adds a constant to a label. It cannot create a spatial variation in the measured relative accelerations.</p>",
+   "D": "<p>The metric derivatives used to construct the connection vanish at the chosen event. Derivatives of that connection can still contribute to curvature.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "C",

@@ -483,7 +483,7 @@ Feynman.add('2-42', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>A stationary upper source instead sends the same local frequency downward to a stationary receiver at lower potential. What shift does the receiver measure?</p>",
+   "prompt": "<p>A stationary source above Earth sends light downward to a stationary receiver at lower gravitational potential. Compared with the frequency measured locally at emission, what shift does the receiver measure?</p>",
    "choices": [
     "A blueshift.",
     "A redshift of the same sign as upward propagation.",
@@ -495,7 +495,7 @@ Feynman.add('2-42', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>In freely falling coordinates with the metric and its first derivatives fixed to their flat values at one event, what invariant can still appear in the quadratic corrections to the metric?</p>",
+   "prompt": "<p>A local inertial chart puts the metric and its first derivatives at their flat values at one event. Which geometric quantity can still be detected through the quadratic terms in the metric near that event?</p>",
    "choices": [
     "An arbitrary change of coordinate labels.",
     "Curvature.",
