@@ -519,7 +519,7 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>A beam passes through one magnetic quadrupole. Its current polarity is reversed with beam direction fixed. What happens to the two transverse planes?</p>",
+   "prompt": "<p>A beam is sent through one magnetic quadrupole in two static settings with equal and opposite field gradients. The beam direction stays fixed. What happens to the two transverse planes?</p>",
    "choices": [
     "The focusing and defocusing planes swap.",
     "Both planes become focusing.",
@@ -567,7 +567,7 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Particles of opposite charge and equal mass move in the same weak crossed fields. Which aspect of their motion reverses with charge sign?</p>",
+   "prompt": "<p>Two test particles with charges <span class=\"fl-inline\">\\pm q</span> and equal mass enter the same uniform perpendicular fields with the same nonzero transverse velocity relative to the drift frame. In the nonrelativistic regime, what reverses when the charge changes sign?</p>",
    "choices": [
     "The direction of the guiding-center drift.",
     "Their cyclotron rotation senses.",
@@ -579,7 +579,7 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>In the frame moving with the guiding-center drift, what motion remains for a charge initially at rest in the laboratory in weak crossed fields?</p>",
+   "prompt": "<p>A test charge starts at rest in the laboratory in uniform perpendicular fields with <span class=\"fl-inline\">0&lt;E/B\\ll c</span>. Neglect radiation and collisions. What motion remains in the frame moving at the guiding-center drift velocity?</p>",
    "choices": [
     "Uniform rectilinear motion with zero force at every point.",
     "Ordinary magnetic cyclotron motion.",

@@ -412,47 +412,92 @@ Feynman.add('2-29', 'answers', {
  "MCQ-42": {
   "answer": "A",
   "page": 25,
-  "why": "<p>For a radial shift <span class=\"fl-inline\">x</span> the fractional change of the magnetic bending strength is <span class=\"fl-inline\">nx/r</span>, while the required curvature changes by <span class=\"fl-inline\">-x/r</span>. Their difference gives the restoring factor <span class=\"fl-inline\">1+n</span>, which is positive if <span class=\"fl-inline\">n&gt;-1</span>.</p>"
+  "why": "<p>For a radial shift <span class=\"fl-inline\">x</span> the fractional change of the magnetic bending strength is <span class=\"fl-inline\">nx/r</span>, while the required curvature changes by <span class=\"fl-inline\">-x/r</span>. Their difference gives the restoring factor <span class=\"fl-inline\">1+n</span>, which is positive if <span class=\"fl-inline\">n&gt;-1</span>.</p>",
+  "other": {
+   "B": "<p>Below <span class=\"fl-inline\">-1</span> the factor <span class=\"fl-inline\">1+n</span> is negative. A small radial displacement grows instead of oscillating.</p>",
+   "C": "<p>Exactly at <span class=\"fl-inline\">-1</span> the linear radial force coefficient is zero. A restoring coefficient must be strictly positive.</p>",
+   "D": "<p>A value such as <span class=\"fl-inline\">n=-1/2</span> already gives a positive coefficient of <span class=\"fl-inline\">1/2</span>. There is no need to exceed one.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Above the orbit plane, <span class=\"fl-inline\">B_r\\simeq z\\,\\partial_r B_z</span>. Changing the radial gradient changes the force on a particle displaced vertically. The two restoring coefficients must be checked together even if the intended correction is purely radial.</p>"
+  "why": "<p>Above the orbit plane, <span class=\"fl-inline\">B_r\\simeq z\\,\\partial_r B_z</span>. Changing the radial gradient changes the force on a particle displaced vertically. The two restoring coefficients must be checked together even if the intended correction is purely radial.</p>",
+  "other": {
+   "A": "<p>Zero local current requires <span class=\"fl-inline\">\\partial_z B_r=\\partial_r B_z</span> in this geometry. The axial variation of the radial field changes with the gradient.</p>",
+   "B": "<p>The adjusted static magnetic field still exerts a force perpendicular to the velocity.</p>",
+   "C": "<p>The gradient can provide a restoring or a destabilizing force in the vertical direction. Neither outcome removes that degree of freedom.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The field changes sign, so each transverse kick reverses. A restoring kick in <span class=\"fl-inline\">x</span> becomes defocusing and an outward kick in <span class=\"fl-inline\">y</span> becomes restoring. The beam energy stays constant in the static magnetic field.</p>"
+  "why": "<p>The field changes sign, so each transverse kick reverses. A restoring kick in <span class=\"fl-inline\">x</span> becomes defocusing and an outward kick in <span class=\"fl-inline\">y</span> becomes restoring. The beam energy stays constant in the static magnetic field.</p>",
+  "other": {
+   "B": "<p>Each polarity gives opposite signs for the two transverse force gradients. Reversing them interchanges which one is restoring.</p>",
+   "C": "<p>The Lorentz force changes transverse slopes. Near the axis these are the leading effects, even though the speed is conserved.</p>",
+   "D": "<p>With equal and opposite gradients the kicks on identical incident rays change sign and keep their magnitudes.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 26,
-  "why": "<p>For equal thin lenses of focal lengths <span class=\"fl-inline\">\\pm f</span> with equal drifts <span class=\"fl-inline\">L</span> the cell trace is <span class=\"fl-inline\">2-(L/f)^2</span>. A sufficiently strong lens makes <span class=\"fl-inline\">|f|</span> small and drives the trace below <span class=\"fl-inline\">-2</span>, giving an unstable direction.</p>"
+  "why": "<p>For equal thin lenses of focal lengths <span class=\"fl-inline\">\\pm f</span> with equal drifts <span class=\"fl-inline\">L</span> the cell trace is <span class=\"fl-inline\">2-(L/f)^2</span>. A sufficiently strong lens makes <span class=\"fl-inline\">|f|</span> small and drives the trace below <span class=\"fl-inline\">-2</span>, giving an unstable direction.</p>",
+  "other": {
+   "B": "<p>A very strong kick can send the beam far enough off axis for the next element to amplify its displacement. Stability depends on the complete cell.</p>",
+   "C": "<p>A drift between the two lenses changes the offset at which the second kick acts. The two kicks therefore need not cancel.</p>",
+   "D": "<p>A particle can move steadily farther from the reference orbit without gaining kinetic energy. Direction changes alone can destabilize a beam.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 27,
-  "why": "<p>The eigenvalues are real and reciprocal. A component along the eigenvector with <span class=\"fl-inline\">|\\lambda|&gt;1</span> grows as <span class=\"fl-inline\">|\\lambda|^N</span> after <span class=\"fl-inline\">N</span> cells. Exactly aligned initial conditions can instead decay. At equality the repeated-root case needs a separate test.</p>"
+  "why": "<p>The eigenvalues are real and reciprocal. A component along the eigenvector with <span class=\"fl-inline\">|\\lambda|&gt;1</span> grows as <span class=\"fl-inline\">|\\lambda|^N</span> after <span class=\"fl-inline\">N</span> cells. Exactly aligned initial conditions can instead decay. At equality the repeated-root case needs a separate test.</p>",
+  "other": {
+   "A": "<p>Returning every state after two cells would require <span class=\"fl-inline\">M^2=I</span>. Both eigenvalues would then have unit magnitude.</p>",
+   "C": "<p>The determinant fixes the product of the eigenvalues at one. Contraction along one eigenvector entails expansion along the other.</p>",
+   "D": "<p>A repeated eigenvalue at a stability boundary can produce linear growth. The strict inequality here gives two distinct real eigenvalues.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The magnitude of the cross product is <span class=\"fl-inline\">EB\\sin90^\\circ=EB</span>. Dividing by <span class=\"fl-inline\">B^2</span> leaves <span class=\"fl-inline\">E/B</span>. Its SI units reduce to meters per second because the magnetic force per charge is a speed times a magnetic field.</p>"
+  "why": "<p>The magnitude of the cross product is <span class=\"fl-inline\">EB\\sin90^\\circ=EB</span>. Dividing by <span class=\"fl-inline\">B^2</span> leaves <span class=\"fl-inline\">E/B</span>. Its SI units reduce to meters per second because the magnetic force per charge is a speed times a magnetic field.</p>",
+  "other": {
+   "A": "<p>The reciprocal ratio has dimensions of inverse speed. Electric and magnetic forces balance at <span class=\"fl-inline\">vB=E</span>.</p>",
+   "B": "<p>The denominator <span class=\"fl-inline\">B^2</span> is paired with a cross product containing another <span class=\"fl-inline\">B</span>. The magnitude of that numerator is <span class=\"fl-inline\">EB</span>.</p>",
+   "C": "<p>The product is the magnitude of the cross product alone. Finding the drift also requires dividing by the squared magnetic field.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 28,
-  "why": "<p>In the drifting frame the remaining transverse motion is a magnetic orbit. For the same relative velocity, <span class=\"fl-inline\">q\\mathbf v'\\times\\mathbf B</span> points the other way when <span class=\"fl-inline\">q</span> changes sign. The orbit rotation reverses while the common drift remains unchanged.</p>"
+  "why": "<p>In the drifting frame the remaining transverse motion is a magnetic orbit. For the same relative velocity, <span class=\"fl-inline\">q\\mathbf v'\\times\\mathbf B</span> points the other way when <span class=\"fl-inline\">q</span> changes sign. The orbit rotation reverses while the common drift remains unchanged.</p>",
+  "other": {
+   "A": "<p>The same signed charge multiplies the electric and magnetic terms. It cancels when solving for the drift.</p>",
+   "C": "<p>The applied electric field is fixed by the external apparatus. The electric <b>force</b> changes sign when the charge does.</p>",
+   "D": "<p>Both particles have the same positive mass. Charge reversal changes the sign of the magnetic rotation rate through <span class=\"fl-inline\">q/m</span>.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 29,
-  "why": "<p>In that frame <span class=\"fl-inline\">\\mathbf E'=\\mathbf E+\\mathbf v_d\\times\\mathbf B</span> vanishes to the required accuracy. The initial velocity is transverse to <span class=\"fl-inline\">\\mathbf B</span>, so the magnetic force makes a circle at constant speed relative to the frame.</p>"
+  "why": "<p>In that frame <span class=\"fl-inline\">\\mathbf E'=\\mathbf E+\\mathbf v_d\\times\\mathbf B</span> vanishes to the required accuracy. The initial velocity is transverse to <span class=\"fl-inline\">\\mathbf B</span>, so the magnetic force makes a circle at constant speed relative to the frame.</p>",
+  "other": {
+   "A": "<p>At rest in the laboratory the initial speed in the drifting frame is <span class=\"fl-inline\">v_d</span>. This transverse motion still feels a magnetic force.</p>",
+   "C": "<p>The transformed electric field vanishes in the stated limit. There is no continuing acceleration along the laboratory electric field.</p>",
+   "D": "<p>The magnetic force in the drifting frame does no work. Constant perpendicular speed gives a fixed radius.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Equating the force magnitudes gives <span class=\"fl-inline\">|q|E=|q|vB</span>. Dividing by <span class=\"fl-inline\">|q|B</span> gives <span class=\"fl-inline\">v=E/B</span>. A faster particle bends toward the magnetic-force side and a slower particle toward the electric-force side.</p>"
+  "why": "<p>Equating the force magnitudes gives <span class=\"fl-inline\">|q|E=|q|vB</span>. Dividing by <span class=\"fl-inline\">|q|B</span> gives <span class=\"fl-inline\">v=E/B</span>. A faster particle bends toward the magnetic-force side and a slower particle toward the electric-force side.</p>",
+  "other": {
+   "A": "<p>Equating <span class=\"fl-inline\">E</span> to <span class=\"fl-inline\">vB</span> requires division by <span class=\"fl-inline\">B</span>. In SI units <span class=\"fl-inline\">B/E</span> is an inverse speed.</p>",
+   "B": "<p>This makes the magnetic force twice the electric force. The trajectory bends toward the magnetic-force side.</p>",
+   "C": "<p>This gives only half the required magnetic force. The electric force would still deflect the particle.</p>"
+  }
  },
  "FRQ-01": {
   "page": 30,
