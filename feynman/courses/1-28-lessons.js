@@ -31,7 +31,7 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Retarded influence"
    },
    {
-    "body": "<p>A transmitter radiates at <i>f=100 MHz</i>. An observer is <i>r=750 m</i> away. The propagation delay is</p><span class=\"fl-display\">\\Delta t=\\frac rc=\\frac{750}{2.9979\\times10^8}=2.50\\ \\mu\\mathrm s</span><p>The period is <i>T=1/f=10.0 ns</i>, so the delay is about <i>250</i> cycles. The phase delay is</p><span class=\"fl-display\">\\phi =\\omega \\Delta t=2\\pi f\\frac rc</span><p>Only phase modulo <i>2π</i> affects a continuous monochromatic comparison; the full delay matters for modulation and pulses. Using the rounded value <i>c=3.00×10<sup>8</sup> m s<sup>−1</sup></i> gives exactly <i>250</i> cycles in this designed example, while the exact SI value produces a small residual phase.</p>",
+    "body": "<p>A transmitter radiates at <span class=\"fl-inline\">f=100\\ \\mathrm{MHz}</span>. An observer is <span class=\"fl-inline\">r=750\\ \\mathrm m</span> away. The signal at time <span class=\"fl-inline\">t</span> carries the source phase from time <span class=\"fl-inline\">t-r/c</span>. To three significant figures the delay is</p><span class=\"fl-display\">\\Delta t=\\frac rc=\\frac{750}{2.9979\\times10^8}=2.50\\ \\mu\\mathrm s</span><p>The period is <span class=\"fl-inline\">T=1/f=10.0\\ \\mathrm{ns}</span>, giving about <span class=\"fl-inline\">250</span> cycles of delay. For comparison with a synchronized reference, the lag in radians is</p><span class=\"fl-display\">\\phi =\\omega \\Delta t=2\\pi f\\frac rc</span><p>If we take the stated inputs as exact, using <span class=\"fl-inline\">c=299\\,792\\,458\\ \\mathrm{m/s}</span> before rounding gives</p><span class=\"fl-display\">f\\Delta t=250.17307\\ldots</span><p>The fractional turn is a lag of about <span class=\"fl-inline\">62.3^\\circ</span>. Replacing <span class=\"fl-inline\">c</span> by <span class=\"fl-inline\">3.00\\times10^8\\ \\mathrm{m/s}</span> at the start gives exactly <span class=\"fl-inline\">250</span> cycles and hides that lag. A steady sinusoid determines the phase only modulo <span class=\"fl-inline\">2\\pi</span>. A timed pulse can distinguish the full delay. Predicting the residual phase also requires the distance and frequency to be known accurately enough.</p>",
     "heading": "Worked Example 3 - Retarded phase",
     "kind": "example"
    },
@@ -44,6 +44,12 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Concept Check 1",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Intensity is proportional to the squared field amplitude. A <i>1/r</i> electric field produces <i>1/r<sup>2</sup></i> intensity, which exactly compensates the <i>r<sup>2</sup></i> growth of a sphere's area.</p>"
+   },
+   {
+    "heading": "Self-check · How accurate must the range be?",
+    "kind": "check",
+    "body": "<p>For the <span class=\"fl-inline\">100\\ \\mathrm{MHz}</span> transmitter, how small must an error in the path length be to keep the phase error below <span class=\"fl-inline\">10^\\circ</span>? Assume a known frequency and vacuum propagation.</p>",
+    "answer": "<p>One wavelength changes the phase by <span class=\"fl-inline\">360^\\circ</span>. The allowed path error is therefore less than</p><span class=\"fl-display\">\\frac{10}{360}\\frac{c}{f}\\approx0.0833\\ \\mathrm m.</span><p>A range rounded to the nearest meter would not by itself establish the predicted residual phase to this precision.</p>"
    }
   ]
  },
@@ -75,7 +81,7 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Magnetic field and outward energy flow"
    },
    {
-    "body": "<p>A far-zone sinusoid has peak electric-field amplitude <i>E<sub>0</sub>=12.0 V m<sup>−1</sup></i>. Its peak magnetic field is</p><span class=\"fl-display\">B_0=\\frac{E_0}c=4.00\\times10^{-8}\\ \\mathrm T</span><p>The average intensity is</p><span class=\"fl-display\">\\langle S\\rangle=\\frac12\\epsilon _0cE_0^2=\\frac12(8.854\\times10^{-12})(2.998\\times10^8)12^2=0.191\\ \\mathrm{W\\,m^{-2}}</span><p>Using <i>E<sub>0</sub><sup>2</sup>ε<sub>0</sub>c</i> without the half would give peak rather than time-average flux. The energy crossing a <i>0.0200 m<sup>2</sup></i> aperture aligned normally is <i>3.82 mW</i> before reception losses.</p>",
+    "body": "<p>A sinusoidal far-zone wave has peak electric field <span class=\"fl-inline\">E_0=12.0\\ \\mathrm{V/m}</span>. Its electric and magnetic fields are in phase and transverse, with</p><span class=\"fl-display\">B_0=\\frac{E_0}c=4.00\\times10^{-8}\\ \\mathrm T</span><p>The instantaneous energy flux is proportional to <span class=\"fl-inline\">\\cos^2(\\omega t-kr)</span>. Averaging over one period contributes a factor of <span class=\"fl-inline\">1/2</span> when we use the peak field.</p><span class=\"fl-display\">\\langle S\\rangle=\\frac12\\epsilon _0cE_0^2=\\frac12(8.854\\times10^{-12})(2.998\\times10^8)12^2=0.191\\ \\mathrm{W\\,m^{-2}}</span><p>A normally oriented aperture of area <span class=\"fl-inline\">0.0200\\ \\mathrm{m^2}</span> intercepts average <b>power</b> <span class=\"fl-inline\">P=\\langle S\\rangle A=3.82\\ \\mathrm{mW}</span> before reception losses. For a <span class=\"fl-inline\">2.00\\ \\mathrm s</span> exposure, the <b>energy</b> crossing it is <span class=\"fl-inline\">Pt=7.64\\ \\mathrm{mJ}</span>.</p>",
     "heading": "Worked Example 6 - Field to intensity",
     "kind": "example"
    },
@@ -88,7 +94,7 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Total power and the Larmor result"
    },
    {
-    "body": "<p>For the electron in Worked Example 5,</p><span class=\"fl-display\">P=\\frac{e^2a^2}{6\\pi\\epsilon _0c^3}=5.71\\times10^{-18}\\ \\mathrm W</span><p>This is extremely small. If <i>N</i> charges accelerate incoherently, average powers tend to add, giving a scale proportional to <i>N</i>. If their fields are phase aligned within the relevant direction, field amplitudes add and power can scale like <i>N<sup>2</sup></i> over coherent portions of the pattern. Geometry, charge conservation, source impedance, and finite size prevent a naive <i>N<sup>2</sup></i> rule from applying without qualification.</p>",
+    "body": "<p>Take the electron of Worked Example 5 to have its entire acceleration perpendicular to that sight line, so <span class=\"fl-inline\">a=a_\\perp=1.00\\times10^{18}\\ \\mathrm{m/s^2}</span>. The instantaneous far-field flux at angle <span class=\"fl-inline\">\\theta</span> to this acceleration scales as <span class=\"fl-inline\">\\sin^2\\theta</span>. The angular integral contains another sine from the solid-angle element.</p><span class=\"fl-display\">\\int\\sin^2\\theta\\,d\\Omega=2\\pi\\int_0^\\pi\\sin^3\\theta\\,d\\theta=\\frac{8\\pi}{3}.</span><p>Multiplying the equatorial flux <span class=\"fl-inline\">\\epsilon_0 cE_{\\rm rad}^2</span> by <span class=\"fl-inline\">r^2</span> and this integral removes the range dependence and gives the nonrelativistic Larmor power.</p><span class=\"fl-display\">P=\\frac{e^2a^2}{6\\pi\\epsilon _0c^3}=5.71\\times10^{-18}\\ \\mathrm W</span><p>Incoherent contributions from <span class=\"fl-inline\">N</span> charges typically add in average power. Aligned fields can yield an <span class=\"fl-inline\">N^2</span> intensity factor in selected directions. The total power also depends on the angular pattern, source size and drive. A single transverse field reading alone would not fix the total power without the stated acceleration direction.</p>",
     "heading": "Worked Example 7 - Larmor power",
     "kind": "example"
    },
@@ -107,6 +113,12 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Concept Check 3",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. The angular factor vanishes only in that direction. Observers perpendicular to the acceleration can receive the maximum field.</p>"
+   },
+   {
+    "heading": "Self-check · The same field but more total radiation",
+    "kind": "check",
+    "body": "<p>Keep the transverse acceleration of Worked Example 5 fixed and add an acceleration of the same magnitude along the sight line. For the same retarded position and nonrelativistic speed, what happens to the measured radiation field and the total radiated power?</p>",
+    "answer": "<p>The extra component projects to zero in the observer's transverse plane, so the field there stays unchanged. The components are perpendicular, giving <span class=\"fl-inline\">a^2=a_\\perp^2+a_\\parallel^2=2a_\\perp^2</span>. Larmor power doubles to about <span class=\"fl-inline\">1.14\\times10^{-17}\\ \\mathrm W</span>. The radiation pattern has rotated relative to the observer.</p>"
    }
   ]
  },
