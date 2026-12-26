@@ -27,12 +27,12 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>What relation holds when the two states in a transition overlap are interchanged?</p>",
+   "prompt": "<p>Which identity holds for every pair of normalized spinors <span class=\"fl-inline\">|\\psi\\rangle</span> and <span class=\"fl-inline\">|\\chi\\rangle</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle=\\langle\\chi|\\psi\\rangle^*</span>",
-    "<span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle=-\\langle\\chi|\\psi\\rangle</span> always",
-    "The reverse amplitude is always zero.",
-    "The two are equal without conjugation for every complex state."
+    "<span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle=-\\langle\\chi|\\psi\\rangle</span>",
+    "<span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle=|\\langle\\chi|\\psi\\rangle|^2</span>",
+    "<span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle=\\langle\\chi|\\psi\\rangle</span>"
    ],
    "section": "1"
   },
@@ -53,22 +53,22 @@ Feynman.add('3-06', 'practice', {
    "page": 5,
    "prompt": "<p>Why must an ideal change between complete orthonormal bases be unitary?</p>",
    "choices": [
-    "It must make every component real.",
+    "The same matrix must turn every possible state into real components.",
     "It must preserve normalization and all inner products.",
-    "It must erase all relative phases.",
-    "It must send every state to the same state."
+    "It must erase all relative phases in the original preparation.",
+    "It must leave the numerical value of every component unchanged."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>If rotations <i>R<sub>1</sub></i> and then <i>R<sub>2</sub></i> act on a component column, what is the combined matrix?</p>",
+   "prompt": "<p>The matrices <span class=\"fl-inline\">R_1</span> and <span class=\"fl-inline\">R_2</span> act by left multiplication on a spinor column, first <span class=\"fl-inline\">R_1</span> and then <span class=\"fl-inline\">R_2</span>. Which matrix represents this sequence for arbitrary rotations?</p>",
    "choices": [
-    "<i>R<sub>1</sub>R<sub>2</sub></i> for every convention.",
-    "<i>R<sub>1</sub>+R<sub>2</sub></i>.",
-    "<i>|R<sub>1</sub>|<sup>2</sup>|R<sub>2</sub>|<sup>2</sup></i>.",
-    "<i>R<sub>2</sub>R<sub>1</sub></i>."
+    "<span class=\"fl-inline\">R_1R_2</span>",
+    "<span class=\"fl-inline\">R_1^\\dagger R_2^\\dagger</span>",
+    "<span class=\"fl-inline\">R_2^\\dagger R_1^\\dagger</span>",
+    "<span class=\"fl-inline\">R_2R_1</span>"
    ],
    "section": "2"
   },
@@ -87,12 +87,12 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>What distinguishes an active rotation from a passive rotated-basis transformation?</p>",
+   "prompt": "<p>A physical rotation acts on the state column as <span class=\"fl-inline\">UC</span> in the original basis. If the same rotation is instead applied to the basis kets while the state stays fixed, what is the new column?</p>",
    "choices": [
-    "They are identical maps with identical angle signs by definition.",
-    "The passive map changes probabilities but not amplitudes.",
-    "The active map rotates the state. Rotating the basis by the same angle instead acts on the components with the inverse unitary.",
-    "The active map is never unitary."
+    "<span class=\"fl-inline\">UC</span>",
+    "<span class=\"fl-inline\">U^TC</span>",
+    "<span class=\"fl-inline\">U^\\dagger C</span>",
+    "<span class=\"fl-inline\">C</span>"
    ],
    "section": "2"
   },
@@ -135,12 +135,12 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>How can the <i>2π</i> spinor sign be detected?</p>",
+   "prompt": "<p>Which measurement can reveal the spinor sign acquired in a coherent <span class=\"fl-inline\">2\\pi</span> spin rotation?</p>",
    "choices": [
-    "Measure the norm of the rotated spinor alone.",
-    "Rotate only one arm of a coherent interferometer and recombine it with an unrotated arm.",
-    "Measure only <i>S<sub>z</sub></i> before and after.",
-    "Discard the reference arm before detection."
+    "Measure the total intensity of the rotated beam.",
+    "Rotate one interferometer arm and recombine it coherently with an unrotated arm.",
+    "Measure the spin along three axes on separate copies of the rotated beam.",
+    "Give both arms the same full rotation and compare their interference fringes."
    ],
    "section": "3"
   },

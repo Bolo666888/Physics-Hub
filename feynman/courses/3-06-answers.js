@@ -24,9 +24,9 @@ Feynman.add('3-06', 'answers', {
   "page": 3,
   "why": "<p>In a common orthonormal basis <span class=\"fl-inline\">\\langle\\chi|\\psi\\rangle=\\sum_i\\chi_i^*\\psi_i</span>. Taking the complex conjugate exchanges the roles of the components and yields <span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle</span>. Both overlaps therefore have the same magnitude even when their phases differ.</p>",
   "other": {
-   "B": "<p>A universal minus sign has no basis.</p>",
-   "C": "<p>Nonorthogonal transitions need not vanish.</p>",
-   "D": "<p>Equality without conjugation fails for complex phases.</p>"
+   "B": "<p>The minus sign would require a purely imaginary overlap. For identical normalized spinors the overlap is real and equals one.</p>",
+   "C": "<p>The expression on the right gives a probability. An overlap can carry a complex phase and have a magnitude between zero and one.</p>",
+   "D": "<p>This equality holds when the overlap is real. A nonzero imaginary part changes sign on interchanging the two spinors.</p>"
   }
  },
  "MCQ-04": {
@@ -44,9 +44,9 @@ Feynman.add('3-06', 'answers', {
   "page": 4,
   "why": "<p>A change of basis relabels the same physical preparation and analyzer. For any columns <span class=\"fl-inline\">u,v</span> their overlap transforms to <span class=\"fl-inline\">(Ru)^\\dagger(Rv)=u^\\dagger R^\\dagger Rv</span>. Requiring this to equal <span class=\"fl-inline\">u^\\dagger v</span> for every pair gives <span class=\"fl-inline\">R^\\dagger R=I</span>, including preservation of total probability when <span class=\"fl-inline\">u=v</span>.</p>",
   "other": {
-   "A": "<p>Complex components are generally necessary.</p>",
-   "C": "<p>Relative phases carry physical information.</p>",
-   "D": "<p>Many-to-one collapse is not a reversible basis change.</p>"
+   "A": "<p>If a linear map takes a nonzero vector to a real column, it takes <span class=\"fl-inline\">i</span> times that vector to a purely imaginary column.</p>",
+   "C": "<p>A relative phase can affect a later spin projection. A reversible change of coordinates must preserve that information.</p>",
+   "D": "<p>A change of basis can redistribute the components even though the physical preparation stays fixed.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('3-06', 'answers', {
   "page": 4,
   "why": "<p>The first rotation produces the intermediate column <span class=\"fl-inline\">C'=R_1 C</span>. Substitute that column in the second operation,</p><span class=\"fl-display\">C''=R_2 C'=R_2R_1 C.</span><p>The order follows directly from matrix action on a column. Reversing it generally describes a different sequence of rotations.</p>",
   "other": {
-   "A": "<p>Reversing order changes noncommuting rotations.</p>",
-   "B": "<p>Sequential linear maps compose by multiplication, not addition.</p>",
-   "C": "<p>Squaring entries discards phase and is not matrix composition.</p>"
+   "A": "<p>The factor next to the input column acts first. This order applies <span class=\"fl-inline\">R_2</span> first, and the two rotations need not commute.</p>",
+   "B": "<p>These inverse rotations would undo the full sequence, beginning with the inverse of the second operation.</p>",
+   "C": "<p>The order here follows the stated chronology, but each adjoint reverses its rotation.</p>"
   }
  },
  "MCQ-07": {
@@ -74,9 +74,9 @@ Feynman.add('3-06', 'answers', {
   "page": 5,
   "why": "<p>Let the active unitary be <span class=\"fl-inline\">U</span>. Rotating the state in fixed axes produces <span class=\"fl-inline\">UC</span>. For a basis whose new kets are <span class=\"fl-inline\">U|j\\rangle</span>, the same physical state has components</p><span class=\"fl-display\">C'_j=\\langle j|U^\\dagger|\\psi\\rangle.</span><p>The passive map is <span class=\"fl-inline\">U^\\dagger=U^{-1}</span>. Transforming both state and test consistently as coordinates preserves all predictions.</p>",
   "other": {
-   "A": "<p>Angle signs generally reverse.</p>",
-   "B": "<p>A passive map changes components while preserving physics.</p>",
-   "D": "<p>Closed active spin rotations are unitary.</p>"
+   "A": "<p>This is the action of the specified rotation on the state. Rotating the basis changes the bras used to take the overlaps.</p>",
+   "B": "<p>A transpose alone misses complex conjugation. A diagonal rotation with complex phases provides a direct counterexample.</p>",
+   "D": "<p>The physical state is unchanged but its coordinates generally change. Projecting onto the new basis kets gives those new coordinates.</p>"
   }
  },
  "MCQ-09": {
@@ -114,9 +114,9 @@ Feynman.add('3-06', 'answers', {
   "page": 6,
   "why": "<p>At one balanced output let each unrotated branch contribute amplitude <span class=\"fl-inline\">1/2</span>. The probability starts at <span class=\"fl-inline\">|1/2+1/2|^2=1</span>. A full spin turn on one arm changes it to</p><span class=\"fl-display\">P=|1/2-1/2|^2=0.</span><p>Keeping both branches coherent makes the relative sign visible. Other arm phases must be controlled to isolate it.</p>",
   "other": {
-   "A": "<p>Norm is insensitive to global phase.</p>",
-   "C": "<p>Directional probabilities return after <i>2π</i>.</p>",
-   "D": "<p>Without recombination there is no phase comparison.</p>"
+   "A": "<p>The sign multiplies a normalized spinor by a factor of unit magnitude. It cannot by itself change the number of transmitted particles.</p>",
+   "C": "<p>Every spin projection acquires the same minus sign. Even a complete set of spin probabilities loses that common phase.</p>",
+   "D": "<p>Both path amplitudes would reverse sign together. The relative phase between them would stay fixed.</p>"
   }
  },
  "MCQ-13": {
