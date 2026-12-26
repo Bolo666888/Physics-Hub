@@ -411,7 +411,7 @@ Feynman.add('1-11', 'practice', {
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>Why is <i>d</i><b><i>A</i></b><i>/dt</i> a vector when the Cartesian axes have fixed orientation?</p>",
+   "prompt": "<p>Why does the time derivative of a vector <span class=\"fl-inline\">\\mathbf A(t)</span> transform as a vector between fixed Cartesian bases?</p>",
    "choices": [
     "Differentiating the component transformation law gives the same linear transformation for the derivatives.",
     "Time transforms as a spatial component.",
@@ -459,9 +459,9 @@ Feynman.add('1-11', 'practice', {
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What does the vector equation <b><i>F</i></b><i>=m</i><b><i>a</i></b> assert on Cartesian axes?</p>",
+   "prompt": "<p>In an inertial frame let <span class=\"fl-inline\">\\mathbf F</span> be the net force on a particle of constant positive mass <span class=\"fl-inline\">m</span>. What does <span class=\"fl-inline\">\\mathbf F=m\\mathbf a</span> assert in Cartesian components?</p>",
    "choices": [
-    "Three component equations <i>F<sub>x</sub>=ma<sub>x</sub></i>, <i>F<sub>y</sub>=ma<sub>y</sub></i>, and <i>F<sub>z</sub>=ma<sub>z</sub></i>.",
+    "<span class=\"fl-inline\">F_x=ma_x</span>, <span class=\"fl-inline\">F_y=ma_y</span> and <span class=\"fl-inline\">F_z=ma_z</span>.",
     "Force and acceleration may point in unrelated directions.",
     "One may add components with different axes directly.",
     "Only the magnitudes must agree."
@@ -519,10 +519,10 @@ Feynman.add('1-11', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Which expression is the Cartesian dot product?</p>",
+   "prompt": "<p>Which expression gives <span class=\"fl-inline\">\\mathbf A\\cdot\\mathbf B</span> on orthonormal Cartesian axes?</p>",
    "choices": [
     "<span class=\"fl-inline\">A_x+B_x+A_y+B_y+A_z+B_z</span>",
-    "<i>|</i><b><i>A</i></b><i>+</i><b><i>B</i></b><i>|</i>",
+    "<span class=\"fl-inline\">\\lvert\\mathbf A+\\mathbf B\\rvert</span>",
     "<span class=\"fl-inline\">A_xB_x+A_yB_y+A_zB_z</span>",
     "<span class=\"fl-inline\">(A_xB_x,A_yB_y,A_zB_z)</span>"
    ],
@@ -543,7 +543,7 @@ Feynman.add('1-11', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For nonzero vectors, what does <b><i>A</i></b><i>·</i><b><i>B</i></b><i>=0</i> imply?</p>",
+   "prompt": "<p>For two nonzero vectors, what does <span class=\"fl-inline\">\\mathbf A\\cdot\\mathbf B=0</span> imply?</p>",
    "choices": [
     "They are perpendicular.",
     "They are parallel.",

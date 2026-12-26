@@ -265,7 +265,7 @@ Feynman.add('1-11', 'answers', {
   "why": "<p>The axes are perpendicular, so the square of the magnitude is the sum of the three squared components. Take its positive square root.</p><span class=\"fl-display\">\\sqrt{2^2+(-3)^2+6^2}=\\sqrt{4+9+36}=\\sqrt{49}=7</span><p>The <span class=\"fl-inline\">-3</span> contributes <span class=\"fl-inline\">+9</span>. The intermediate <span class=\"fl-inline\">49</span> is a squared length.</p>",
   "other": {
    "A": "<p><i>11</i> is the sum of component magnitudes, not the Euclidean magnitude.</p>",
-   "B": "<p><i>√(13)</i> omits the <i>z</i>-component contribution.</p>",
+   "B": "<p>The projection onto the <span class=\"fl-inline\">xy</span> plane has length <span class=\"fl-inline\">\\sqrt{2^2+(-3)^2}=\\sqrt{13}</span>. The full vector also has a component of six perpendicular to that plane.</p>",
    "C": "<p><i>49</i> is the squared magnitude, not the magnitude.</p>"
   }
  },
@@ -282,9 +282,9 @@ Feynman.add('1-11', 'answers', {
  "MCQ-29": {
   "answer": "D",
   "page": 10,
-  "why": "<p>If <b><i>r</i></b><i><sub>i</sub>'=</i><b><i>r</i></b><i><sub>i</sub>−</i><b><i>d</i></b>, then position changes, while</p><span class=\"fl-display\">\\mathbf r_2'-\\mathbf r_1'=\\mathbf r_2-\\mathbf r_1</span><p>Displacement is origin-independent under the common fixed translation.</p>",
+  "why": "<p>Move the origin by a constant vector <span class=\"fl-inline\">\\mathbf d</span> without rotating the axes. Both positions acquire the same offset, <span class=\"fl-inline\">\\mathbf r'_i=\\mathbf r_i-\\mathbf d</span>. Subtract the new positions to cancel that offset.</p><span class=\"fl-display\">\\mathbf r_2'-\\mathbf r_1'=\\mathbf r_2-\\mathbf r_1</span><p>For example, coordinates <span class=\"fl-inline\">5</span> and <span class=\"fl-inline\">8</span> become <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">4</span> after shifting the origin by <span class=\"fl-inline\">4</span>. Both pairs give displacement <span class=\"fl-inline\">+3</span>.</p>",
   "other": {
-   "A": "<p>This reverses the correct result.</p>",
+   "A": "<p>A point at the old origin now has coordinates <span class=\"fl-inline\">-\\mathbf d</span>. The displacement between any two points subtracts the same offset twice with opposite signs.</p>",
    "B": "<p>Both are represented with vectors, though position is tied to an origin and displacement is a free difference vector.</p>",
    "C": "<p>A common shift affects each position vector but cancels from a difference.</p>"
   }
@@ -302,11 +302,11 @@ Feynman.add('1-11', 'answers', {
  "MCQ-31": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Perpendicular displacements add to <i>(6,8) m</i>, whose magnitude is</p><span class=\"fl-display\">\\sqrt{6^2+8^2}\\,\\mathrm{m}=10\\,\\mathrm{m}</span>",
+  "why": "<p>Use east and north as perpendicular coordinate directions. The vector sum is <span class=\"fl-inline\">(6,0)+(0,8)=(6,8)</span> in meters, so the direct separation follows from the Pythagorean theorem.</p><span class=\"fl-display\">\\sqrt{6^2+8^2}\\,\\mathrm{m}=10\\,\\mathrm{m}</span><p>The walker covered fourteen meters along the two legs. A single straight walk between the same endpoints would be four meters shorter.</p>",
   "other": {
    "A": "<p><i>14 m</i> is path length, not the straight net displacement.</p>",
    "B": "<p><i>48</i> is the product of component magnitudes and has square-metre units, not length units.</p>",
-   "C": "<p><i>2 m</i> is an inappropriate difference of leg lengths.</p>"
+   "C": "<p>Subtracting the lengths would describe successive walks in opposite directions along the same line. North is perpendicular to east.</p>"
   }
  },
  "MCQ-32": {
@@ -322,10 +322,10 @@ Feynman.add('1-11', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Multiplying components by <i>-2</i> produces a vector twice as long and oppositely directed. Its magnitude is <i>|-2||</i><b><i>A</i></b><i>|=2|</i><b><i>A</i></b><i>|</i>.</p>",
+  "why": "<p>Factor the scalar into a positive scale of two and a minus sign. The positive factor doubles every component. The sign then points the result back along the same line.</p><span class=\"fl-display\">|-2\\mathbf A|=2|\\mathbf A|,\\qquad</span><span class=\"fl-display\">\\frac{-2\\mathbf A}{|-2\\mathbf A|}=-\\hat{\\mathbf A}.</span><p>A nonzero vector is required to define the unit direction in the second equation.</p>",
   "other": {
    "A": "<p>Scalar multiplication of a vector returns a vector; the multiplying factor is the scalar.</p>",
-   "B": "<p>The magnitude doubles, not halves.</p>",
+   "B": "<p>Multiplication by <span class=\"fl-inline\">-1/2</span> would halve the length while reversing the direction. The specified multiplier has absolute value two.</p>",
    "D": "<p>A negative scalar changes direction, and magnitude scales by its absolute value.</p>"
   }
  },
@@ -342,7 +342,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 12,
-  "why": "<p>With a constant rotation matrix <i>Q</i>, <b><i>A</i></b><i>'=Q</i><b><i>A</i></b>. Differentiation gives <i>d</i><b><i>A</i></b><i>'/dt=Q d</i><b><i>A</i></b><i>/dt</i>, the same vector transformation law.</p>",
+  "why": "<p>For any fixed rotation between two Cartesian bases, <span class=\"fl-inline\">\\mathbf A'=Q\\mathbf A</span>. Since <span class=\"fl-inline\">Q</span> is independent of time, differentiating the component equation gives</p><span class=\"fl-display\">\\frac{d\\mathbf A'}{dt}=Q\\frac{d\\mathbf A}{dt}.</span><p>The derivative transforms exactly as a vector. If the axes rotated with time, the product rule would also give a term <span class=\"fl-inline\">\\dot Q\\mathbf A</span>.</p>",
   "other": {
    "B": "<p>Time is not being treated as a spatial component in this chapter.</p>",
    "C": "<p>Derivatives can be scalars, vectors, or other objects depending on what is differentiated.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Vector equality means equality of corresponding components on any selected Cartesian basis, giving three simultaneous Newton equations.</p>",
+  "why": "<p>Project Newton's law onto one unit vector at a time. With constant scalar mass in an inertial frame, the <span class=\"fl-inline\">x</span> projection gives</p><span class=\"fl-display\">\\hat{\\mathbf x}\\cdot\\mathbf F_{\\rm net}=m\\hat{\\mathbf x}\\cdot\\mathbf a</span><span class=\"fl-display\">F_x=ma_x.</span><p>The other two projections give <span class=\"fl-inline\">F_y=ma_y</span> and <span class=\"fl-inline\">F_z=ma_z</span>. All three conditions must hold simultaneously.</p>",
   "other": {
    "B": "<p>With positive scalar mass, net force and acceleration are parallel and componentwise proportional.</p>",
    "C": "<p>Components can be compared only after both vectors are expressed on the same axes.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-11', 'answers', {
  "MCQ-44": {
   "answer": "C",
   "page": 14,
-  "why": "<p>The Cartesian dot product is the sum of products of corresponding components:</p><span class=\"fl-display\">\\mathbf A\\cdot \\mathbf B=A_xB_x+A_yB_y+A_zB_z</span>",
+  "why": "<p>Expand both vectors on the same orthonormal basis. Dot products between different unit axes vanish, while each axis dotted with itself gives one. Only matching components survive.</p><span class=\"fl-display\">\\mathbf A\\cdot \\mathbf B=A_xB_x+A_yB_y+A_zB_z</span><p>Setting <span class=\"fl-inline\">\\mathbf B=\\mathbf A</span> gives the sum of squared components, which checks the formula for squared length.</p>",
   "other": {
    "A": "<p>Adding all components is not a standard invariant product and changes under rotation.</p>",
    "B": "<p>A magnitude of a sum is a scalar but is not the dot product itself.</p>",
@@ -452,11 +452,11 @@ Feynman.add('1-11', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 15,
-  "why": "<p>From <b><i>A</i></b><i>·</i><b><i>B</i></b><i>=ABcosθ=0</i> and <i>AB≠0</i>, it follows that <i>cosθ=0</i>, so the angle is <i>90°</i>.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\theta</span> be the angle between the two nonzero vectors, chosen from zero to <span class=\"fl-inline\">\\pi</span>. The angle formula gives</p><span class=\"fl-display\">0=\\mathbf A\\cdot\\mathbf B=|\\mathbf A||\\mathbf B|\\cos\\theta.</span><p>Both lengths are positive, so <span class=\"fl-inline\">\\cos\\theta=0</span>. The only such angle in the stated range is <span class=\"fl-inline\">\\pi/2</span>, a right angle.</p>",
   "other": {
    "B": "<p>Parallel nonzero vectors have dot product <i>± AB</i>, not zero.</p>",
    "C": "<p>The stem explicitly says both vectors are nonzero, excluding this special route to a zero dot product.</p>",
-   "D": "<p>Equal magnitude says nothing by itself about the angle.</p>"
+   "D": "<p>Equal lengths allow any angle. Two identical nonzero vectors have equal lengths and a strictly positive dot product.</p>"
   }
  },
  "MCQ-47": {
