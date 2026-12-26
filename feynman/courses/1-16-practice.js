@@ -171,36 +171,36 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>The magnitude of proper velocity is <i>w=γ u</i>. Which statement is true?</p>",
+   "prompt": "<p>The magnitude of proper velocity is <span class=\"fl-inline\">w=\\gamma_u u</span> for a massive particle of coordinate speed <span class=\"fl-inline\">u</span>. Which statement is true?</p>",
    "choices": [
-    "<i>w</i> can never exceed <i>c</i>.",
-    "<i>w</i> can exceed <i>c</i> although coordinate speed <i>u</i> cannot.",
-    "<i>w</i> is the speed measured by any inertial observer.",
-    "<i>w=c/γ</i> for every massive particle."
+    "<span class=\"fl-inline\">w</span> can never exceed <span class=\"fl-inline\">c</span>.",
+    "<span class=\"fl-inline\">w</span> can exceed <span class=\"fl-inline\">c</span> although coordinate speed <span class=\"fl-inline\">u</span> cannot.",
+    "<span class=\"fl-inline\">w</span> is the speed measured by every inertial observer.",
+    "<span class=\"fl-inline\">w=c/\\gamma_u</span> for every massive particle."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>What is the modern relativistic momentum of a particle of invariant mass <i>m</i> and coordinate velocity <b><i>u</i></b>?</p>",
+   "prompt": "<p>What is the relativistic three-momentum of a particle of invariant mass <span class=\"fl-inline\">m&gt;0</span> and coordinate velocity <span class=\"fl-inline\">\\mathbf u</span>?</p>",
    "choices": [
-    "<b><i>p</i></b><i>=γ<sub>u</sub>m</i><b><i>u</i></b>",
-    "<b><i>p</i></b><i>=m</i><b><i>u</i></b><i>/γ<sub>u</sub></i>",
-    "<b><i>p</i></b><i>=γ<sub>u</sub>mc<sup>2</sup></i>",
-    "<b><i>p</i></b><i>=m</i><b><i>u</i></b> at every speed"
+    "<span class=\"fl-inline\">\\mathbf p=\\gamma_u m\\mathbf u</span>",
+    "<span class=\"fl-inline\">\\mathbf p=m\\mathbf u/\\gamma_u</span>",
+    "<span class=\"fl-inline\">\\mathbf p=\\gamma_u mc^2</span>",
+    "<span class=\"fl-inline\">\\mathbf p=m\\mathbf u</span> at every speed"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>Which expression is the leading low-speed limit of relativistic momentum?</p>",
+   "prompt": "<p>What is the leading nonzero term in the low-speed expansion of the momentum magnitude of a particle with fixed positive mass <span class=\"fl-inline\">m</span>?</p>",
    "choices": [
-    "<b><i>p</i></b><i>≈ m</i><b><i>u</i></b>",
-    "<b><i>p</i></b><i>≈ mc<sup>2</sup></i>",
-    "<span class=\"fl-inline\">\\mathbf p\\simeq\\tfrac12mu^2</span>",
-    "<b><i>p</i></b><i>≈ m</i><b><i>u</i></b><i>/(1-u<sup>2</sup>/c<sup>2</sup>)</i>"
+    "<span class=\"fl-inline\">mu</span>",
+    "<span class=\"fl-inline\">mc^2</span>",
+    "<span class=\"fl-inline\">\\tfrac12mu^2</span>",
+    "<span class=\"fl-inline\">mu^2/c</span>"
    ],
    "section": "4"
   },
@@ -219,7 +219,7 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>The historical \"relativistic mass\" of a particle is <i>m<sub>rel</sub>=γ m</i>. What modern quantity is exactly <i>m<sub>rel</sub>c<sup>2</sup></i>?</p>",
+   "prompt": "<p>The historical quantity called relativistic mass is <span class=\"fl-inline\">m_{\\rm rel}=\\gamma m</span>. Which modern quantity equals <span class=\"fl-inline\">m_{\\rm rel}c^2</span> at every speed?</p>",
    "choices": [
     "Kinetic energy",
     "Total energy",
@@ -255,24 +255,24 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Starting with <i>dE=</i><b><i>v</i></b><i>· d</i><b><i>p</i></b> and <b><i>p</i></b><i>=γ m</i><b><i>v</i></b>, what total energy results when <i>E(0)=mc<sup>2</sup></i>?</p>",
+   "prompt": "<p>Starting from <span class=\"fl-inline\">dE=\\mathbf v\\cdot d\\mathbf p</span> and <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v</span>, what total energy results when <span class=\"fl-inline\">E(0)=mc^2</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">E=\\tfrac12mv^2</span>",
-    "<i>E=γ mc<sup>2</sup></i>",
-    "<i>E=γ mv<sup>2</sup></i>",
-    "<i>E=pc</i> for every massive particle"
+    "<span class=\"fl-inline\">E=\\gamma mc^2</span>",
+    "<span class=\"fl-inline\">E=\\gamma mv^2</span>",
+    "<span class=\"fl-inline\">E=pc</span> for every massive particle"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Which expression gives relativistic kinetic energy?</p>",
+   "prompt": "<p>Which expression gives the relativistic kinetic energy of a particle of positive rest mass <span class=\"fl-inline\">m</span>?</p>",
    "choices": [
-    "<i>K=(γ-1)mc<sup>2</sup></i>",
-    "<i>K=γ mc<sup>2</sup></i>",
-    "<i>K=pc</i>",
-    "<i>K=mc<sup>2</sup>/γ</i>"
+    "<span class=\"fl-inline\">K=(\\gamma-1)mc^2</span>",
+    "<span class=\"fl-inline\">K=\\gamma mc^2</span>",
+    "<span class=\"fl-inline\">K=pc</span>",
+    "<span class=\"fl-inline\">K=mc^2/\\gamma</span>"
    ],
    "section": "5"
   },

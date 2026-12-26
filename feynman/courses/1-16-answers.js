@@ -146,33 +146,33 @@ Feynman.add('1-16', 'answers', {
   "other": {
    "A": "<p>The bound applies to coordinate velocity <i>u=dx/dt</i>, not to <i>w=dx/dτ</i>.</p>",
    "C": "<p>Different inertial observers assign different coordinate and proper velocities.</p>",
-   "D": "<p><i>w=γ u</i>, not <i>c/γ</i>.</p>"
+   "D": "<p>At rest <span class=\"fl-inline\">w=0</span> while <span class=\"fl-inline\">c/\\gamma_u=c</span>. The proposed expression also decreases as coordinate speed rises.</p>"
   }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 7,
-  "why": "<p>This definition makes <i>(E/c,</i><b><i>p</i></b><i>)</i> a four-vector and preserves momentum conservation under Lorentz transformations.</p><p><b>Diagnostic note.</b> The factor <i>γ</i> arises from differentiating position with respect to proper time: <b><i>p</i></b><i>=m d</i><b><i>x</i></b><i>/dτ</i>.</p>",
+  "why": "<p>Multiply the spatial part of the four-velocity by the particle's invariant mass. Changing from the particle's proper time to laboratory time supplies a factor <span class=\"fl-inline\">dt/d\\tau=\\gamma_u</span>.</p><span class=\"fl-display\">\\mathbf p=m\\frac{d\\mathbf x}{d\\tau}</span><span class=\"fl-display\">=m\\frac{d\\mathbf x}{dt}\\frac{dt}{d\\tau}=\\gamma_u m\\mathbf u.</span><p>Together with <span class=\"fl-inline\">E/c</span> these three components transform as a four-vector. A four-momentum balance therefore holds in every inertial frame if it holds in one.</p>",
   "other": {
    "B": "<p>Dividing by <i>γ</i> would make momentum smaller than Newtonian momentum at high speed.</p>",
    "C": "<p>This has energy units and no velocity direction.</p>",
-   "D": "<p><i>m</i><b><i>u</i></b> is only the leading low-speed approximation.</p>"
+   "D": "<p>At <span class=\"fl-inline\">u=0.80c</span> the actual momentum exceeds this prediction by a factor of <span class=\"fl-inline\">5/3</span>.</p>"
   }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Since <span class=\"fl-inline\">\\gamma\\simeq1+\\tfrac12u^2/c^2</span>, the leading momentum is <i>m</i><b><i>u</i></b>.</p><p><b>Diagnostic note.</b> Dimensional analysis rejects two distractors immediately. A relativistic expression should approach established Newtonian mechanics where <i>u/c</i> is small.</p>",
+  "why": "<p>Expand the Lorentz factor in powers of <span class=\"fl-inline\">u/c</span> and multiply by <span class=\"fl-inline\">mu</span> to obtain the magnitude.</p><span class=\"fl-display\">p=mu\\left(1+\\frac{u^2}{2c^2}+\\cdots\\right).</span><p>The first nonzero term is linear in speed. The next term is cubic, so halving a sufficiently small speed nearly halves the momentum.</p>",
   "other": {
-   "B": "<p><i>mc<sup>2</sup></i> is an energy, not momentum.</p>",
-   "C": "<p><span class=\"fl-inline\">\\tfrac12mu^2</span> is Newtonian kinetic energy.</p>",
-   "D": "<p>This uses <i>γ<sup>2</sup></i> rather than <i>γ</i> and is not the low-speed limit.</p>"
+   "B": "<p>The units of <span class=\"fl-inline\">mc^2</span> are those of energy. It also fails to vanish as the speed goes to zero.</p>",
+   "C": "<p>This is the leading kinetic energy. Its quadratic speed dependence gives a factor of four on doubling speed.</p>",
+   "D": "<p>This has momentum units, but dividing it by <span class=\"fl-inline\">mu</span> leaves <span class=\"fl-inline\">u/c</span>, which tends to zero. It is too small even at leading order.</p>"
   }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Transformed transverse velocities and particle densities must still balance total momentum. The required factor is incorporated by <b><i>p</i></b><i>=γ m</i><b><i>u</i></b>.</p><p><b>Diagnostic note.</b> The historical argument is valuable motivation, but modern four-vector structure supplies the cleaner general derivation.</p>",
+  "why": "<p>Consider a boost along <span class=\"fl-inline\">x</span>. The transverse velocity and the particle's time factor transform reciprocally, since <span class=\"fl-inline\">dy'=dy</span> and <span class=\"fl-inline\">d\\tau</span> is invariant.</p><span class=\"fl-display\">u'_y=\\frac{u_y}{\\gamma_v(1-vu_x/c^2)},</span><span class=\"fl-display\">\\gamma_{u'}=\\gamma_u\\gamma_v(1-vu_x/c^2).</span><p>Their product gives <span class=\"fl-inline\">m\\gamma_{u'}u'_y=m\\gamma_u u_y</span>. Thus a balance of transverse momenta before and after collision survives the boost even when the transverse velocities change by different factors.</p>",
   "other": {
    "A": "<p>All observers agree on the collision event even though they assign different coordinates.</p>",
    "B": "<p>A transverse spatial separation is unchanged by a longitudinal boost.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 8,
-  "why": "<p>By definition <i>m<sub>rel</sub>c<sup>2</sup>=γ mc<sup>2</sup>=E</i>.</p><p><b>Diagnostic note.</b> Modern usage keeps mass invariant and calls <i>γ mc<sup>2</sup></i> energy. This removes ambiguity without changing predictions.</p>",
+  "why": "<p>Substitute the historical definition and compare it with the temporal component of four-momentum.</p><span class=\"fl-display\">m_{\\rm rel}c^2=\\gamma mc^2=E.</span><p>For example, at <span class=\"fl-inline\">\\gamma=2</span> this quantity is <span class=\"fl-inline\">2mc^2</span>. Only <span class=\"fl-inline\">mc^2</span> of that is kinetic energy. The invariant mass of the particle remains <span class=\"fl-inline\">m</span>.</p>",
   "other": {
    "A": "<p>Kinetic energy is <i>(γ-1)mc<sup>2</sup></i>, excluding rest energy.</p>",
    "C": "<p>Invariant rest energy is <i>mc<sup>2</sup></i>, independent of velocity.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-22": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Integration of <i>dE=</i><b><i>v</i></b><i>· d</i><b><i>p</i></b>, using <i>dγ=γ<sup>3</sup></i><b><i>v</i></b><i>· d</i><b><i>v</i></b><i>/c<sup>2</sup></i>, yields <i>E=γ mc<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> The integration constant is physical: setting the energy at rest to <i>mc<sup>2</sup></i> produces total, not merely kinetic, energy.</p>",
+  "why": "<p>Differentiate <span class=\"fl-inline\">\\mathbf p=\\gamma m\\mathbf v</span> at fixed mass and take the dot product with <span class=\"fl-inline\">\\mathbf v</span>.</p><span class=\"fl-display\">dE=m\\gamma\\mathbf v\\cdot d\\mathbf v+mv^2\\,d\\gamma.</span><p>Use <span class=\"fl-inline\">d\\gamma=\\gamma^3\\mathbf v\\cdot d\\mathbf v/c^2</span> to combine both terms.</p><span class=\"fl-display\">dE=m(c^2/\\gamma^2+v^2)\\,d\\gamma=mc^2\\,d\\gamma.</span><p>Integrating from rest gives <span class=\"fl-inline\">E-mc^2=mc^2(\\gamma-1)</span>, so <span class=\"fl-inline\">E=\\gamma mc^2</span>.</p>",
   "other": {
    "A": "<p>This is only the leading low-speed kinetic energy and omits rest energy.</p>",
    "C": "<p>It has energy units but neither the correct derivative nor the rest limit.</p>",
@@ -222,10 +222,10 @@ Feynman.add('1-16', 'answers', {
  "MCQ-23": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Kinetic energy is total energy minus rest energy: <i>K=γ mc<sup>2</sup>-mc<sup>2</sup>=(γ-1)mc<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> At low speed, expanding <i>γ</i> makes <i>K</i> approach <span class=\"fl-inline\">\\tfrac12mv^2</span>, providing a decisive reasonableness check.</p>",
+  "why": "<p>Subtract the energy at zero velocity from the total energy at the specified velocity.</p><span class=\"fl-display\">K=E(v)-E(0)=(\\gamma-1)mc^2.</span><p>Expanding at <span class=\"fl-inline\">v\\ll c</span> gives <span class=\"fl-inline\">K\\simeq mc^2(v^2/2c^2)=mv^2/2</span>. At rest the exact expression gives zero, and it grows without bound as <span class=\"fl-inline\">v</span> approaches <span class=\"fl-inline\">c</span>.</p>",
   "other": {
    "B": "<p>This is total energy and remains <i>mc<sup>2</sup></i> even at rest.</p>",
-   "C": "<p><i>pc</i> equals energy only for a massless particle.</p>",
+   "C": "<p>At small momentum the kinetic energy grows as <span class=\"fl-inline\">p^2/(2m)</span>. A linear function <span class=\"fl-inline\">pc</span> misses that behavior.</p>",
    "D": "<p>This decreases with speed and does not vanish at rest.</p>"
   }
  },
