@@ -185,7 +185,7 @@ Feynman.add('2-17', 'lessons', [
     "heading": "Self-check · Put both rings outside the solenoid",
     "kind": "check",
     "body": "<p>Move the positive ring to <span class=\"fl-inline\">r=3a/2</span> and leave the negative ring at <span class=\"fl-inline\">r=2a</span>. Does the larger lever arm of the negative ring produce a net impulse now?</p>",
-    "answer": "<p>Both rings now link the same flux change <span class=\"fl-inline\">-\\Phi_0</span>. Outside the ideal solenoid <span class=\"fl-inline\">E_\\phi=-\\dot\\Phi/(2\\pi r)</span>, so each factor of <span class=\"fl-inline\">r</span> in the lever arm cancels the inverse radius in the field. The angular impulses are <span class=\"fl-inline\">+Q\\Phi_0/(2\\pi)</span> and <span class=\"fl-inline\">-Q\\Phi_0/(2\\pi)</span>, giving zero in total.</p>"
+    "answer": "<p>Both rings now encircle the full flux change <span class=\"fl-inline\">\\Delta\\Phi=-\\Phi_0</span>. Outside the ideal solenoid the azimuthal field is <span class=\"fl-inline\">E_\\phi=-\\dot\\Phi/(2\\pi r)</span>. For either ring of signed charge <span class=\"fl-inline\">q</span>, integrate the torque about the axis,</p><span class=\"fl-display\">\\Delta L_z=\\int qrE_\\phi\\,dt=-\\frac{q\\Delta\\Phi}{2\\pi}.</span><p>The lever arm cancels the inverse radius in the field. The rings receive <span class=\"fl-inline\">+Q\\Phi_0/(2\\pi)</span> and <span class=\"fl-inline\">-Q\\Phi_0/(2\\pi)</span>, so the larger negative ring produces no net angular impulse on the pair.</p>"
    }
   ]
  },

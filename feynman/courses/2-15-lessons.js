@@ -88,7 +88,7 @@ Feynman.add('2-15', 'lessons', [
     "heading": "Self-check · Reverse the displacement",
     "kind": "check",
     "body": "<p>Suppose the same currents are maintained while the coils are returned slowly to their original positions. The external agent works against the magnetic force. How much energy must it supply, and how much do the two ideal electrical supplies receive together?</p>",
-    "answer": "<p>Reversing the path gives <span class=\"fl-inline\">\\Delta M=-0.40\\,\\mathrm{mH}</span>. The field does <span class=\"fl-inline\">-2.4\\,\\mathrm{mJ}</span> of work, so the external agent supplies <span class=\"fl-inline\">+2.4\\,\\mathrm{mJ}</span>. Stored field energy also falls by <span class=\"fl-inline\">2.4\\,\\mathrm{mJ}</span>. The two supplies together receive <span class=\"fl-inline\">4.8\\,\\mathrm{mJ}</span>, half from each of these contributions.</p>"
+    "answer": "<p>The return motion gives <span class=\"fl-inline\">\\Delta M=-0.40\\,\\mathrm{mH}</span>. At fixed currents the change in stored magnetic energy is</p><span class=\"fl-display\">\\Delta U_B=I_1 I_2\\Delta M=(2.0)(3.0)(-0.40)\\,\\mathrm{mJ}=-2.4\\,\\mathrm{mJ}.</span><p>The magnetic force does <span class=\"fl-inline\">-2.4\\,\\mathrm{mJ}</span> of mechanical work on the return path. The external agent supplies the opposite amount. Adding this input and the released field energy gives</p><span class=\"fl-display\">W_{\\rm received}=W_{\\rm ext}-\\Delta U_B=4.8\\,\\mathrm{mJ}.</span><p>Each ideal supply receives <span class=\"fl-inline\">2.4\\,\\mathrm{mJ}</span>. The total includes both the external work and the decrease in the field's stored energy.</p>"
    }
   ]
  },

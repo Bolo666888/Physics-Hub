@@ -151,7 +151,7 @@ Feynman.add('2-18', 'lessons', [
     "heading": "Self-check · Does the error disappear?",
     "kind": "check",
     "body": "<p>In the next step the inward current and the charge gain agree exactly. With no separate correction of the fields, what happens to the previous <span class=\"fl-inline\">-2.0\\,\\mathrm{pC}</span> residual?</p>",
-    "answer": "<p>The residual <b>change</b> is zero because the two new contributions agree. The preexisting discrepancy remains <span class=\"fl-inline\">-2.0\\,\\mathrm{pC}</span>. Conservation at later times prevents further drift. Restoring the constraint requires correcting the inconsistent data or the field update that created the error.</p>"
+    "answer": "<p>For the charge-equivalent flux residual <span class=\"fl-inline\">D=\\epsilon_0\\Phi_E-Q_{\\rm cell}</span>, the update changes the first term by the inward charge reported by the currents. In the new step these charges agree,</p><span class=\"fl-display\">D_{\\rm new}-D_{\\rm old}=I_{\\rm in}\\Delta t-\\Delta Q_{\\rm cell}=0.</span><p>Thus <span class=\"fl-inline\">D_{\\rm new}=D_{\\rm old}=-2.0\\,\\mathrm{pC}</span>. Consistent later steps stop the drift but preserve the original offset. Removing it requires a correction to the inconsistent data or the field update.</p>"
    }
   ]
  },
@@ -214,7 +214,7 @@ Feynman.add('2-18', 'lessons', [
     "heading": "Self-check · Does a slower rise change the energy?",
     "kind": "check",
     "body": "<p>A triangular pulse has the same peak and duration as in the example, but takes <span class=\"fl-inline\">3T/4</span> to reach the peak and <span class=\"fl-inline\">T/4</span> to fall. Does one side still receive the same energy? During which part is most of that energy emitted?</p>",
-    "answer": "<p>A linear ramp of duration <span class=\"fl-inline\">a</span> contributes <span class=\"fl-inline\">S_0a\\int_0^1 s^2\\,ds=S_0a/3</span>, in either direction. The two durations still sum to <span class=\"fl-inline\">T</span>, so the total remains <span class=\"fl-inline\">S_0T/3</span>. Three quarters of that energy now leaves during the longer rise.</p>"
+    "answer": "<p>A linear field ramp of duration <span class=\"fl-inline\">a</span> gives energy per unit area <span class=\"fl-inline\">S_0a\\int_0^1s^2\\,ds=S_0a/3</span>. Changing the ramp direction leaves this integral unchanged. For one side, the two contributions are</p><span class=\"fl-display\">\\frac{U_{\\rm rise}}{A}=\\frac{S_0T}{4},\\qquad \\frac{U_{\\rm fall}}{A}=\\frac{S_0T}{12}.</span><p>Their sum remains <span class=\"fl-inline\">S_0T/3</span>. The longer rise carries three quarters of this energy, even though the power reaches the same peak in both parts.</p>"
    }
   ]
  },
