@@ -267,7 +267,7 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>For an ideal elastic column clamped against translation and rotation laterally at both ends, what is the effective length factor in Euler buckling?</p>",
+   "prompt": "<p>Both ends of an ideal elastic column are restrained against lateral displacement and rotation. What effective length factor applies in Euler buckling?</p>",
    "choices": [
     "<span class=\"fl-inline\">K_e=1/2</span>",
     "<span class=\"fl-inline\">K_e=2</span>",

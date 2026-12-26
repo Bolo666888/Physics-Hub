@@ -146,7 +146,7 @@ Feynman.add('2-39', 'answers', {
   "other": {
    "B": "<p>An elastic segment can store and return energy. Only the difference between the two work integrals contributes to the closed area.</p>",
    "C": "<p>A stress times a dimensionless strain has energy per volume units. Mass per volume lacks the factor of speed squared.</p>",
-   "D": "<p>The strain axis is dimensionless, but the stress axis carries units. Their product cannot represent a pure angle.</p>"
+   "D": "<p>Residual strain is a horizontal offset at zero stress. A loop can return to its starting strain and still enclose a positive area.</p>"
   }
  },
  "MCQ-16": {
