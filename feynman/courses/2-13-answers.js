@@ -4,19 +4,19 @@ Feynman.add('2-13', 'answers', {
   "page": 4,
   "why": "<p>A stationary test charge measures the electric term <span class=\"fl-inline\">q\\mathbf E</span>. Giving it velocity <span class=\"fl-inline\">\\mathbf v</span> adds a transverse force <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>. Both fields and the velocity must be evaluated at the same event in one frame.</p>",
   "other": {
-   "A": "<p>A stationary charge in a nonzero electric field already experiences a force.</p>",
-   "C": "<p>For a nonzero cross product the magnetic force is perpendicular to the velocity.</p>",
-   "D": "<p>The order and orientation of the two vectors determine the direction of the magnetic term.</p>"
+   "A": "<p>Reversing the cross product reverses only the magnetic force. A positive charge traveling along <span class=\"fl-inline\">+x</span> in a <span class=\"fl-inline\">+z</span> field is pushed toward <span class=\"fl-inline\">-y</span>.</p>",
+   "C": "<p>The dot product is scalar and cannot be added to the electric vector. It would also vanish for perpendicular motion, where magnetic deflection is strongest.</p>",
+   "D": "<p>The magnetic term also scales with the charge. Without its factor of <span class=\"fl-inline\">q</span> it has field units and would survive even as <span class=\"fl-inline\">q</span> tends to zero.</p>"
   }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 4,
-  "why": "<p>With the motion and the source fields unchanged, replacing <span class=\"fl-inline\">q</span> by <span class=\"fl-inline\">-q</span> multiplies the entire Lorentz force by <span class=\"fl-inline\">-1</span>. In contrast, reversing just the velocity reverses only the magnetic term.</p>",
+  "why": "<p>Both <span class=\"fl-inline\">q\\mathbf E</span> and <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> contain the same signed charge factor. Changing <span class=\"fl-inline\">q</span> to <span class=\"fl-inline\">-q</span> at fixed velocity negates both contributions.</p><span class=\"fl-display\">\\mathbf F'=(-4\\hat{\\mathbf x}+3\\hat{\\mathbf y})\\,\\mathrm N.</span><p>The magnitude stays at <span class=\"fl-inline\">5\\,\\mathrm N</span> and the entire force reverses.</p>",
   "other": {
-   "A": "<p>Changing the sign of a test charge compares two experiments and does not imply charge creation.</p>",
-   "B": "<p>For a nonzero cross product the magnetic force is perpendicular to the velocity.</p>",
-   "C": "<p>The force depends explicitly on the charge and on fields and velocity measured in a common frame.</p>"
+   "A": "<p>Keeping the velocity fixed preserves the cross product but changes the charge multiplying both force terms.</p>",
+   "B": "<p>This would follow from reversing only the velocity of the original charge. The electric contribution would then be unchanged.</p>",
+   "C": "<p>Reversing both charge and velocity would leave the magnetic term unchanged. Only the charge was reversed.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('2-13', 'answers', {
   "page": 5,
   "why": "<p>Instantaneous power is force dotted with velocity. Since <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> is perpendicular to <span class=\"fl-inline\">\\mathbf v</span>, the magnetic contribution <span class=\"fl-inline\">q(\\mathbf v\\times\\mathbf B)\\cdot\\mathbf v</span> is zero, including the case of a vanishing cross product.</p>",
   "other": {
-   "B": "<p>A transverse force rotates the velocity vector. Power measures change in speed through the component along the motion.</p>",
-   "C": "<p>A centripetal force changes direction of motion while doing zero instantaneous work.</p>",
-   "D": "<p>For oblique motion the cross product is still perpendicular to the velocity, even though the force can be nonzero.</p>"
+   "B": "<p>The force is largest then, but it is perpendicular to the velocity. Large deflection can occur with zero power.</p>",
+   "C": "<p>A magnetic force acts across the direction of motion. A drag force would have a component opposing the velocity.</p>",
+   "D": "<p>For this point charge the magnetic contribution to the work is zero at every instant, including each part of an orbit.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('2-13', 'answers', {
   "page": 6,
   "why": "<p>In a uniform field perpendicular to the initial velocity, the magnetic force continually turns the momentum. Without other forces the trajectory is circular. The speed stays constant because no kinetic energy is transferred by this transverse force.</p>",
   "other": {
-   "A": "<p>A centripetal force changes direction of motion while doing zero instantaneous work.</p>",
-   "B": "<p>The turning rate depends on field strength and charge even when the magnetic power is zero.</p>",
-   "C": "<p>Turning a trajectory changes the momentum of a particle while leaving its electric charge intact.</p>"
+   "A": "<p>Zero work fixes the kinetic energy. A transverse impulse can change the direction of momentum without changing its magnitude.</p>",
+   "B": "<p>The field does no work. With fixed momentum magnitude and field, the curvature radius remains fixed.</p>",
+   "C": "<p>The force has no component along the field. The initially zero parallel momentum remains zero.</p>"
   }
  },
  "MCQ-05": {
@@ -44,19 +44,19 @@ Feynman.add('2-13', 'answers', {
   "page": 6,
   "why": "<p>For perpendicular motion the magnitude is <span class=\"fl-inline\">F=|q|vB</span>. Solve for <span class=\"fl-inline\">B</span> to get force divided by charge and speed. In SI this gives <span class=\"fl-inline\">\\mathrm T=\\mathrm{N\\,s/(C\\,m)}</span>.</p>",
   "other": {
-   "A": "<p>From <span class=\"fl-inline\">F=ILB</span>, field strength has units of force per current per length.</p>",
-   "C": "<p>A newton per coulomb measures electric field. Magnetic field requires division by speed as well.</p>",
-   "D": "<p>A joule per coulomb is a volt, which measures electric potential difference.</p>"
+   "A": "<p>Newtons per coulomb measure electric field. The magnetic field also needs division by the perpendicular speed.</p>",
+   "C": "<p>This multiplies force per charge by speed. Solving <span class=\"fl-inline\">F=|q|vB</span> requires dividing by speed.</p>",
+   "D": "<p>This is impulse per charge. An additional inverse metre is needed to turn the seconds into an inverse speed.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Multiplying <span class=\"fl-inline\">\\mathrm{N\\,s/(C\\,m)}</span> by <span class=\"fl-inline\">\\mathrm{m/s}</span> cancels time and length, leaving <span class=\"fl-inline\">\\mathrm{N/C}</span>. This is the unit of electric field, as required before adding <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> to <span class=\"fl-inline\">\\mathbf E</span>.</p>",
+  "why": "<p>For a nonzero charge, balancing the electric and magnetic forces requires <span class=\"fl-inline\">\\mathbf E=-\\mathbf v\\times\\mathbf B</span>. The velocity and magnetic field are perpendicular, so</p><span class=\"fl-display\">E=vB=(3.0\\times10^5)(2.0\\times10^{-3})\\,\\mathrm{V/m}</span><span class=\"fl-display\">=6.0\\times10^2\\,\\mathrm{V/m}.</span><p>A speed in metres per second times a tesla gives newtons per coulomb, equivalent to volts per metre. The charge cancels from the balance.</p>",
   "other": {
-   "A": "<p>Dimensional consistency of two force terms makes no change to charge conservation.</p>",
-   "B": "<p>A newton per coulomb measures electric field. Magnetic field requires division by speed as well.</p>",
-   "D": "<p>Equal dimensions permit addition but do not make the numerical forces independent of their sources.</p>"
+   "A": "<p>This divides the speed by the magnetic field. The magnetic force per unit charge is a product of the two.</p>",
+   "B": "<p>This treats the field as <span class=\"fl-inline\">2.0\\,\\mathrm T</span>. A millitesla is <span class=\"fl-inline\">10^{-3}</span> tesla.</p>",
+   "D": "<p>The powers of ten in the product give <span class=\"fl-inline\">10^5\\times10^{-3}=10^2</span>. The numerical coefficients supply the remaining factor of six.</p>"
   }
  },
  "MCQ-07": {

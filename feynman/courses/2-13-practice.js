@@ -3,72 +3,72 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>How do electric and magnetic fields together determine the force on a moving test charge?</p>",
+   "prompt": "<p>A test charge <span class=\"fl-inline\">q</span> moves with velocity <span class=\"fl-inline\">\\mathbf v</span> through fields <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> measured in the same frame at its position. Which expression gives its electromagnetic force?</p>",
    "choices": [
-    "The result is zero for every source, geometry, and reference frame.",
-    "The electromagnetic force is <i>q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>.",
-    "The magnetic force is always parallel to velocity.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
+    "<span class=\"fl-inline\">q(\\mathbf E+\\mathbf B\\times\\mathbf v)</span>",
+    "<span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>",
+    "<span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\cdot\\mathbf B)</span>",
+    "<span class=\"fl-inline\">q\\mathbf E+\\mathbf v\\times\\mathbf B</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>The electromagnetic force is <i>q(</i> <b><i>E</i></b> <i>+</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b> <i>)</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>At a fixed event a positive test charge experiences electric force <span class=\"fl-inline\">4\\,\\mathrm N</span> along <span class=\"fl-inline\">+x</span> and magnetic force <span class=\"fl-inline\">3\\,\\mathrm N</span> along <span class=\"fl-inline\">-y</span>. A charge of equal magnitude and opposite sign is sent through the same event at the same velocity. What are its force components <span class=\"fl-inline\">(F_x,F_y)</span>?</p>",
    "choices": [
-    "The conclusion violates charge conservation in every possible circuit.",
-    "The magnetic force is always parallel to velocity.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "Reversing the test charge reverses both electric and magnetic parts."
+    "<span class=\"fl-inline\">(4,-3)\\,\\mathrm N</span>",
+    "<span class=\"fl-inline\">(4,3)\\,\\mathrm N</span>",
+    "<span class=\"fl-inline\">(-4,-3)\\,\\mathrm N</span>",
+    "<span class=\"fl-inline\">(-4,3)\\,\\mathrm N</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>What can a static magnetic field do to the kinetic energy of an ideal point charge?</p>",
+   "prompt": "<p>A moving point charge experiences only a static magnetic field. Neglect radiation. How does its kinetic energy change as its direction varies?</p>",
    "choices": [
-    "A static magnetic force has zero instantaneous power on an ideal point charge.",
-    "The magnetic force makes the charge speed up whenever it curves its path.",
-    "Zero magnetic power requires zero magnetic force.",
-    "Magnetic work is zero only for motion parallel to the field."
+    "Its kinetic energy stays constant.",
+    "It increases fastest when the velocity is perpendicular to the field.",
+    "It decreases because the field continually opposes the motion.",
+    "It oscillates as kinetic energy is exchanged with magnetic potential energy."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>A static magnetic force has zero instantaneous power on an ideal point charge. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>An ideal point charge enters a uniform magnetic field perpendicular to its nonzero velocity. There is no electric field. Ignoring radiation, how do its momentum and speed evolve?</p>",
    "choices": [
-    "Zero magnetic power requires zero magnetic force.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "It may change momentum direction while leaving speed unchanged."
+    "The momentum vector stays constant because the force does no work.",
+    "The speed increases as the charge follows a spiral of growing radius.",
+    "The velocity rotates toward alignment with the magnetic field.",
+    "The momentum turns continuously while the speed stays constant."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which SI units are equivalent to a tesla?</p>",
+   "prompt": "<p>A charge moves perpendicular to a magnetic field. Which SI unit is equivalent to one tesla?</p>",
    "choices": [
-    "One tesla is one newton per ampere squared.",
-    "One tesla is one newton-second per coulomb-meter.",
-    "One tesla is one newton per coulomb.",
-    "One tesla is one joule per coulomb."
+    "<span class=\"fl-inline\">\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">\\mathrm{N\\,s/(C\\,m)}</span>",
+    "<span class=\"fl-inline\">\\mathrm{N\\,m/(C\\,s)}</span>",
+    "<span class=\"fl-inline\">\\mathrm{N\\,s/C}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>One tesla is one newton-second per coulomb-meter. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A beam travels at <span class=\"fl-inline\">3.0\\times10^5\\,\\mathrm{m/s}</span> perpendicular to a <span class=\"fl-inline\">2.0\\,\\mathrm{mT}</span> magnetic field. What electric field magnitude can cancel the magnetic force if the field is oriented correctly?</p>",
    "choices": [
-    "The conclusion violates charge conservation in every possible circuit.",
-    "One tesla is one newton per coulomb.",
-    "Velocity times tesla has electric-field units.",
-    "The prediction must be independent of charge, current, distance, and reference frame."
+    "<span class=\"fl-inline\">1.5\\times10^8\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">6.0\\times10^5\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">6.0\\times10^2\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">6.0\\,\\mathrm{V/m}</span>"
    ],
    "section": "1"
   },
