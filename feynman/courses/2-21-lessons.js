@@ -202,6 +202,17 @@ Feynman.add('2-21', 'lessons', [
     "heading": "Self-check on the near and far fields",
     "kind": "check",
     "answer": "<p>The axial double cross product is zero because the acceleration of the moment is parallel to the ray. The <span class=\"fl-inline\">1/r^3</span> electrostatic and <span class=\"fl-inline\">1/r^2</span> induction terms can still have axial components. In the equatorial plane the full acceleration is transverse, so the leading radiation amplitude is maximal and falls as <span class=\"fl-inline\">1/r</span>.</p>"
+   },
+   {
+    "heading": "Worked example - How much dipole power is near the equator?",
+    "kind": "example",
+    "body": "<p>A short linear electric dipole along <span class=\"fl-inline\">z</span> radiates with time-averaged power per unit solid angle <span class=\"fl-inline\">K\\sin^2\\theta</span>. What fraction of its power goes into the band within <span class=\"fl-inline\">30^\\circ</span> of the equatorial plane?</p><p><b>Solution.</b> A narrow ring of directions at polar angle <span class=\"fl-inline\">\\theta</span> occupies solid angle <span class=\"fl-inline\">2\\pi\\sin\\theta\\,d\\theta</span>. Including that geometric weight gives</p><span class=\"fl-display\">P_{\\rm all}=2\\pi K\\int_0^\\pi\\sin^3\\theta\\,d\\theta=\\frac{8\\pi K}{3}.</span><p>In the band <span class=\"fl-inline\">\\pi/3\\le\\theta\\le2\\pi/3</span>, substitute <span class=\"fl-inline\">u=\\cos\\theta</span>. The limits run from <span class=\"fl-inline\">+1/2</span> to <span class=\"fl-inline\">-1/2</span> and the minus sign in <span class=\"fl-inline\">du</span> reverses them.</p><span class=\"fl-display\">\\frac{P_{\\rm band}}{P_{\\rm all}}=\\frac{\\int_{-1/2}^{1/2}(1-u^2)\\,du}{\\int_{-1}^{1}(1-u^2)\\,du}=\\frac{11}{16}.</span><p>The band covers half the sphere but receives about <span class=\"fl-inline\">68.8\\%</span> of the power because it includes the maximum of the angular pattern.</p>"
+   },
+   {
+    "heading": "Self-check · Power in one polar cap",
+    "kind": "check",
+    "body": "<p>What fraction of the power is emitted into the cap <span class=\"fl-inline\">0\\le\\theta&lt;60^\\circ</span>? Would an isotropic source send more or less into it?</p>",
+    "answer": "<p>The two caps are related by reflection and share what is left after removing the band. Each receives <span class=\"fl-inline\">(1-11/16)/2=5/32</span>. An isotropic source sends the fraction <span class=\"fl-inline\">(1-\\cos60^\\circ)/2=1/4</span> into the same solid angle. The dipole sends less because of the axial node.</p>"
    }
   ]
  },
@@ -241,6 +252,12 @@ Feynman.add('2-21', 'lessons', [
     "heading": "Self-check on the moving source",
     "kind": "check",
     "answer": "<p>With <span class=\"fl-inline\">\\mathbf v(t_r)=0</span> the factor is <span class=\"fl-inline\">\\kappa=1</span> and <span class=\"fl-inline\">\\mathbf A=0</span> at that event of observation. A derivative of <span class=\"fl-inline\">\\mathbf A</span> can still contain the retarded acceleration. A transverse acceleration can therefore produce radiation. In the field definitions the curl of <span class=\"fl-inline\">-\\nabla\\phi</span> vanishes and the remaining curl is <span class=\"fl-inline\">-\\partial_t(\\nabla\\times\\mathbf A)=-\\partial_t\\mathbf B</span>. The reconstructed field satisfies Faraday's law even though the potentials depend on the gauge.</p>"
+   },
+   {
+    "heading": "Self-check · An apparently transverse motion",
+    "kind": "check",
+    "body": "<p>A source moves at <span class=\"fl-inline\">0.80c</span> perpendicular to the line of sight from its <b>retarded</b> position. What is the arrival-time factor <span class=\"fl-inline\">\\kappa</span> at that event? Does this mean it can be dropped when taking a second derivative?</p>",
+    "answer": "<p>The radial velocity vanishes, so <span class=\"fl-inline\">\\kappa=1</span> at that instant. It need not stay at one as the apparent direction changes. For uniform straight motion, <span class=\"fl-inline\">\\mathbf n=(\\mathbf r-\\mathbf z)/R</span> then gives <span class=\"fl-inline\">d\\mathbf n/dt_r=-\\mathbf v/R</span> at the transverse event. Hence</p><span class=\"fl-display\">\\frac{d\\kappa}{dt_r}=-\\frac{d\\mathbf n}{dt_r}\\cdot\\frac{\\mathbf v}{c}=\\frac{v^2}{Rc}&gt;0.</span><p>The second arrival-time derivative must act on the factor <span class=\"fl-inline\">1/\\kappa</span> as well as on the source history.</p>"
    }
   ]
  },
@@ -280,6 +297,17 @@ Feynman.add('2-21', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The retarded source now lies the same distance to the right. Both <span class=\"fl-inline\">n_x</span> and <span class=\"fl-inline\">v_x</span> reverse, leaving their product unchanged. The scalar potential is the same. For uniform motion <span class=\"fl-inline\">\\mathbf A=\\mathbf v\\phi/c^2</span>, so the vector potential reverses. The transverse electric field at this event is unchanged, and <span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c^2</span> reverses.</p>"
+   },
+   {
+    "heading": "Worked example - Comparing fields at equal present distance",
+    "kind": "example",
+    "body": "<p>A charge moves uniformly at <span class=\"fl-inline\">0.60c</span>. Two observers are the same distance <span class=\"fl-inline\">r</span> from its present position, one directly ahead and one directly to the side. Compare the electric magnitudes to the Coulomb value <span class=\"fl-inline\">E_0=k|q|/r^2</span> for a stationary charge.</p><p><b>Solution.</b> For uniform motion the field magnitude is <span class=\"fl-inline\">k|q|(1-\\beta^2)r/D^3</span>, where <span class=\"fl-inline\">D</span> uses the present longitudinal and transverse displacements. Ahead of the charge <span class=\"fl-inline\">D=r</span>. To the side <span class=\"fl-inline\">D=r\\sqrt{1-\\beta^2}</span>.</p><span class=\"fl-display\">\\frac{E_\\parallel}{E_0}=1-\\beta^2=0.64,\\qquad \\frac{E_\\perp}{E_0}=\\frac1{\\sqrt{1-\\beta^2}}=1.25.</span><p>The transverse field is about <span class=\"fl-inline\">1.95</span> times the longitudinal field at that same distance. Both retain an inverse-square decrease. The angular variation alone gives no radiative <span class=\"fl-inline\">1/r</span> term.</p>"
+   },
+   {
+    "heading": "Self-check · A magnetic reading along the axis",
+    "kind": "check",
+    "body": "<p>Do the observers in the example measure equal magnetic field magnitudes? Express each in units of <span class=\"fl-inline\">E_0/c</span>.</p>",
+    "answer": "<p>Use <span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c^2</span>. On the axis the electric field is collinear with the velocity, so the magnetic field vanishes. At the side,</p><span class=\"fl-display\">\\frac{B_{\\rm side}}{E_0/c}=\\beta\\frac{E_\\perp}{E_0}=0.60(1.25)=0.75.</span><p>The difference comes both from the electric field magnitude and from the angle in the cross product.</p>"
    }
   ]
  },
