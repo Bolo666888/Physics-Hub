@@ -2,42 +2,82 @@ Feynman.add('2-37', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>For fixed spin magnitudes the pair energy is <span class=\"fl-inline\">-J S_iS_j\\cos\\theta</span>. When <span class=\"fl-inline\">J&gt;0</span>, increasing the dot product lowers the energy. Parallel moments give the lowest classical pair energy. The sign statement depends on the minus sign used in this Hamiltonian.</p>"
+  "why": "<p>For fixed spin magnitudes the pair energy is <span class=\"fl-inline\">-J S_iS_j\\cos\\theta</span>. When <span class=\"fl-inline\">J&gt;0</span>, increasing the dot product lowers the energy. Parallel moments give the lowest classical pair energy. The sign statement depends on the minus sign used in this Hamiltonian.</p>",
+  "other": {
+   "A": "<p>With the given leading minus sign, the most negative dot product gives the highest energy when <span class=\"fl-inline\">J</span> is positive.</p>",
+   "B": "<p>The spin lengths are fixed. Only their relative orientation is available to minimize the pair energy.</p>",
+   "D": "<p>Thermal fluctuations can disorder a sample at high temperature even though the local interaction continues to favor a particular angle.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>For electrons, exchange of two particle labels must reverse the sign of the total wavefunction. Different spin symmetries require different spatial correlations. Those correlations change the Coulomb and other electronic energy contributions, giving a spin-dependent energy even when ordinary magnetic dipole forces are small.</p>"
+  "why": "<p>For electrons, exchange of two particle labels must reverse the sign of the total wavefunction. Different spin symmetries require different spatial correlations. Those correlations change the Coulomb and other electronic energy contributions, giving a spin-dependent energy even when ordinary magnetic dipole forces are small.</p>",
+  "other": {
+   "A": "<p>Magnetic dipole coupling depends on the orientation of moments in space. The exchange energy instead depends on the electronic states allowed by particle exchange.</p>",
+   "B": "<p>The gravitational interaction is insensitive to electron spin orientation in this model. It cannot explain the required symmetry dependence.</p>",
+   "D": "<p>A coil produces an external Zeeman bias. Neighboring electrons have an exchange interaction even with no external current.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Summing a site's interaction with all its neighbors includes the pair <span class=\"fl-inline\">i,j</span>. When the sum reaches site <span class=\"fl-inline\">j</span> it includes <span class=\"fl-inline\">j,i</span> a second time. Multiplication by one half restores the sum over physically distinct pairs.</p>"
+  "why": "<p>Summing a site's interaction with all its neighbors includes the pair <span class=\"fl-inline\">i,j</span>. When the sum reaches site <span class=\"fl-inline\">j</span> it includes <span class=\"fl-inline\">j,i</span> a second time. Multiplication by one half restores the sum over physically distinct pairs.</p>",
+  "other": {
+   "A": "<p>The factor appears even for classical vectors of unit length. It corrects a double sum over sites independently of the moment scale.</p>",
+   "B": "<p>Temperature controls the statistical weights after the energy is specified. The factor of two is present even in a zero-temperature energy calculation.</p>",
+   "C": "<p>A prescribed external field couples once to each site. Only terms involving two dynamical sites are counted from both ends.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Compare the line <span class=\"fl-inline\">m</span> with <span class=\"fl-inline\">f(m)=\\tanh(am)</span>. Their slopes at zero are <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">a</span>. For <span class=\"fl-inline\">a&gt;1</span> the curve initially rises above the line on the positive side but saturates below one, giving a positive intersection and its negative partner.</p>"
+  "why": "<p>Compare the line <span class=\"fl-inline\">m</span> with <span class=\"fl-inline\">f(m)=\\tanh(am)</span>. Their slopes at zero are <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">a</span>. For <span class=\"fl-inline\">a&gt;1</span> the curve initially rises above the line on the positive side but saturates below one, giving a positive intersection and its negative partner.</p>",
+  "other": {
+   "A": "<p>For <span class=\"fl-inline\">0&lt;a&lt;1</span> the response has slope less than one at the origin and becomes flatter away from it. It cannot meet the line again.</p>",
+   "B": "<p>At the threshold the slopes agree, but <span class=\"fl-inline\">\\tanh m&lt;m</span> for every positive <span class=\"fl-inline\">m</span>. The nonzero branches emerge only above it.</p>",
+   "C": "<p>As <span class=\"fl-inline\">a</span> increases past the threshold the two nonzero roots remain, approaching the saturation values from inside.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Mean field replaces the neighbors of a spin by an average magnetization. Near a continuous transition fluctuations on many length scales become correlated, so local conditions can depart strongly from that average. This affects quantitative critical behavior.</p>"
+  "why": "<p>Mean field replaces the neighbors of a spin by an average magnetization. Near a continuous transition fluctuations on many length scales become correlated, so local conditions can depart strongly from that average. This affects quantitative critical behavior.</p>",
+  "other": {
+   "B": "<p>For independent moments there is no neighbor interaction to replace by an average. The single-site thermal weights already give the response.</p>",
+   "C": "<p>A strong field that nearly aligns the spins suppresses the large orientational fluctuations central to the critical region.</p>",
+   "D": "<p>Far above the ordering scale the thermal energy outweighs the exchange, and short-range corrections can be small.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "D",
   "page": 5,
-  "why": "<p>A neighboring pair contributes an energy proportional to <span class=\"fl-inline\">-J\\langle\\mathbf S_i\\cdot\\mathbf S_j\\rangle</span>. As the correlations vary with temperature, so does magnetic energy. A rapid change gives a large magnetic contribution to the energy derivative and hence to heat capacity.</p>"
+  "why": "<p>A neighboring pair contributes an energy proportional to <span class=\"fl-inline\">-J\\langle\\mathbf S_i\\cdot\\mathbf S_j\\rangle</span>. As the correlations vary with temperature, so does magnetic energy. A rapid change gives a large magnetic contribution to the energy derivative and hence to heat capacity.</p>",
+  "other": {
+   "A": "<p>Randomizing the orientation of a magnetic moment can change the pair energy even if the magnitude of that moment stays fixed.</p>",
+   "B": "<p>Lattice motion supplies part of the heat capacity. The magnetic correlation energy can also vary at fixed volume.</p>",
+   "C": "<p>Magnetic order can change at zero applied field. The internal exchange energy varies as neighboring spins become more or less correlated.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Changing the magnetization changes the angular momentum carried by the microscopic magnetic degrees of freedom. With negligible external torque, mechanical angular momentum must change by the opposite amount. A suspended sample can therefore twist when its magnetization reverses.</p>"
+  "why": "<p>Changing the magnetization changes the angular momentum carried by the microscopic magnetic degrees of freedom. With negligible external torque, mechanical angular momentum must change by the opposite amount. A suspended sample can therefore twist when its magnetization reverses.</p>",
+  "other": {
+   "B": "<p>A thermal change can accompany reversal but does not explain the signed mechanical impulse of an isolated suspended magnet.</p>",
+   "C": "<p>The effect occurs in an electrically neutral body. No net transfer of electric charge to a support is required.</p>",
+   "D": "<p>A domain pattern can change the net moment, but wall area alone is not a conserved angular momentum that balances the rotation.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Orbital and spin magnetic moments carry different factors relating their moments to angular momentum. A mechanical measurement responds to total angular momentum transfer, while a magnetometer adds the magnetic moments. A mixture changes the measured ratio.</p>"
+  "why": "<p>Orbital and spin magnetic moments carry different factors relating their moments to angular momentum. A mechanical measurement responds to total angular momentum transfer, while a magnetometer adds the magnetic moments. A mixture changes the measured ratio.</p>",
+  "other": {
+   "A": "<p>An orbital current carries angular momentum and magnetic moment together. Its conversion factor differs from the intrinsic spin value.</p>",
+   "B": "<p>Electron orbital motion can contribute even when the nucleus is treated as fixed. The relevant comparison is between orbital and spin coupling.</p>",
+   "D": "<p>The lattice can receive mechanical angular momentum from electronic degrees of freedom. Including it is essential to the conservation law.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "D",

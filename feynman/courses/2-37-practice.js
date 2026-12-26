@@ -3,7 +3,7 @@ Feynman.add('2-37', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>For fixed spin magnitudes with pair energy <span class=\"fl-inline\">H=-J\\mathbf S_i\\cdot\\mathbf S_j</span>, what does positive <span class=\"fl-inline\">J</span> favor?</p>",
+   "prompt": "<p>For two classical spins of fixed nonzero lengths with pair energy <span class=\"fl-inline\">H=-J\\mathbf S_i\\cdot\\mathbf S_j</span>, what does positive <span class=\"fl-inline\">J</span> favor?</p>",
    "choices": [
     "Antiparallel alignment.",
     "Zero spin magnitude.",
@@ -29,9 +29,9 @@ Feynman.add('2-37', 'practice', {
    "page": 4,
    "prompt": "<p>Why does the total exchange energy contain a factor of one half when a mean-field expression sums each site's interaction with all its neighbors?</p>",
    "choices": [
-    "Every spin has half a moment.",
-    "Temperature is divided by two.",
-    "External fields act only half the time.",
+    "Every spin carries half of the moment used in the site energy.",
+    "The thermal energy in each bond is shared equally at all temperatures.",
+    "The external Zeeman energy must also be halved.",
     "Each pair is otherwise counted once from each endpoint."
    ],
    "section": "2"
@@ -41,10 +41,10 @@ Feynman.add('2-37', 'practice', {
    "page": 4,
    "prompt": "<p>In the zero-field mean-field equation <span class=\"fl-inline\">m=\\tanh(am)</span> with <span class=\"fl-inline\">a&gt;0</span>, when do nonzero solutions first become possible?</p>",
    "choices": [
-    "<i>a&lt;0</i> only.",
-    "<i>a=0</i>.",
-    "The hyperbolic tangent is removed.",
-    "<i>a&gt;1</i>."
+    "<span class=\"fl-inline\">0&lt;a&lt;1</span>",
+    "<span class=\"fl-inline\">a=1</span> exactly.",
+    "Only in a finite interval just above <span class=\"fl-inline\">a=1</span>, disappearing again at large <span class=\"fl-inline\">a</span>.",
+    "<span class=\"fl-inline\">a&gt;1</span>"
    ],
    "section": "2"
   },
@@ -55,8 +55,8 @@ Feynman.add('2-37', 'practice', {
    "choices": [
     "Very near the critical point where fluctuations become long ranged.",
     "At zero exchange where it reduces to independent spins.",
-    "For dimensional unit checks.",
-    "For naming magnetization."
+    "Deep in a field-polarized state because almost all moments point in one direction.",
+    "Far above the ordering temperature when correlations are weak and short ranged."
    ],
    "section": "2"
   },
@@ -65,9 +65,9 @@ Feynman.add('2-37', 'practice', {
    "page": 5,
    "prompt": "<p>What microscopic change produces a magnetic contribution to the heat-capacity anomaly near a magnetic ordering temperature?</p>",
    "choices": [
-    "Magnetic moments lose electric charge.",
-    "Specific heat measures only lattice expansion.",
-    "The applied field must be infinite.",
+    "Every local moment must shrink to zero exactly at the transition.",
+    "Only thermal expansion of the lattice contributes to heat capacity.",
+    "A strong external field is required to supply the entire anomaly.",
     "Magnetic internal energy and correlations change with temperature."
    ],
    "section": "2"
@@ -78,9 +78,9 @@ Feynman.add('2-37', 'practice', {
    "prompt": "<p>The Einstein–de Haas effect demonstrates angular momentum transfer between which parts of a system?</p>",
    "choices": [
     "Magnetic angular momentum and mechanical rotation.",
-    "Electric charge and mass only.",
-    "Heat and chemical composition only.",
-    "Domain area and gravity only."
+    "The heating of the specimen and expansion of its support alone.",
+    "Net electric charge leaving the specimen and current in the suspension alone.",
+    "Domain-wall area and stray-field energy alone."
    ],
    "section": "2"
   },
