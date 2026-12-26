@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="438" viewBox="0 0 720 438" role="img" aria-labelledby="title description">
+<title id="title">A leftward force gives a negative impulse</title>
+<desc id="description">The signed force runs from zero at 0 ms to −100 N at 20 ms and returns to zero at 60 ms. The two shaded triangular areas give impulses of −1 and −2 newton seconds.</desc>
+<rect x="1" y="1" width="718" height="436" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="45" fill="#eff5ff" font-size="26" text-anchor="start" font-weight="550">Force (N)</text>
+<text x="676" y="46" fill="#eff5ff" font-size="26" text-anchor="end" font-weight="550">Time (ms)</text>
+<path d="M112 397L112 73.6" fill="none" stroke="#b5c8df" stroke-width="2.6"/>
+<path d="M112 64L119.2 79L112 75.7L104.8 79Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M112 104L683.4 104" fill="none" stroke="#b5c8df" stroke-width="2.6"/>
+<path d="M693 104L678 111.2L681.3 104L678 96.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M105 236.5L472 236.5" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="93" y="244.5" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">−50</text>
+<path d="M105 369L292 369" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="93" y="377" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">−100</text>
+<path d="M112 99L112 108" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="92" y="87" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M292 99L292 108" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="292" y="87" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">20</text>
+<path d="M472 99L472 108" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="472" y="87" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">40</text>
+<path d="M652 99L652 108" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="652" y="87" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">60</text>
+<path d="M112 104L292 104L292 369Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="0" fill-opacity=".14"/>
+<path d="M112 104L292 369" fill="none" stroke="#8ec8ff" stroke-width="5"/>
+<path d="M652 104L292 104L292 369Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="0" fill-opacity=".14"/>
+<path d="M652 104L292 369" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M292 104L292 369" fill="none" stroke="#b5c8df" stroke-width="2.5" stroke-dasharray="5 7"/>
+<circle cx="112" cy="104" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="292" cy="369" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="652" cy="104" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="219" y="181" fill="#8ec8ff" font-size="25" text-anchor="middle" font-weight="650">−1 N·s</text>
+<text x="417" y="181" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="650">−2 N·s</text>
+<text x="292" y="411" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">20 ms, −100 N</text>
+</g>
+</svg>
