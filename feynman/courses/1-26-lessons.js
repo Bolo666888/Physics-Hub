@@ -39,7 +39,7 @@ Feynman.add('1-26', 'lessons', [
     "heading": "Self-check · Wavelength and angular spread",
     "kind": "check",
     "body": "<p>Replace the <span class=\"fl-inline\">600\\ \\mathrm{nm}</span> laser in Worked Example 1 with a <span class=\"fl-inline\">400\\ \\mathrm{nm}</span> laser. For the same <span class=\"fl-inline\">2.0\\ \\mu\\mathrm m</span> slit, compare the angles to the first diffraction minimum. Assume normal incidence and observe the far field in air.</p>",
-    "answer": "<p>Opposite halves of a uniform slit cancel in pairs at <span class=\"fl-inline\">a\\sin\\theta=\\lambda</span>. The original first minimum is at <span class=\"fl-inline\">\\sin^{-1}(0.30)\\approx17.5^\\circ</span>. With the shorter wavelength it moves to <span class=\"fl-inline\">\\sin^{-1}(0.20)\\approx11.5^\\circ</span>. It is the <b>sine</b> of the angle that decreases by exactly one third. Both beams still spread appreciably.</p>"
+    "answer": "<p>Opposite halves of the uniformly illuminated slit cancel in pairs at <span class=\"fl-inline\">a\\sin\\theta=\\lambda</span>. Convert the width to <span class=\"fl-inline\">2000\\,\\mathrm{nm}</span> so the ratios use matching units.</p><span class=\"fl-display\">\\theta_{600}=\\arcsin(600/2000)\\approx17.5^\\circ,</span><span class=\"fl-display\">\\theta_{400}=\\arcsin(400/2000)\\approx11.5^\\circ.</span><p>The sine of the angle falls by exactly one third. The angles themselves have a slightly different ratio because the sine is nonlinear.</p>"
    }
   ]
  },
@@ -147,7 +147,7 @@ Feynman.add('1-26', 'lessons', [
     "heading": "Self-check · Halving the wavelength",
     "kind": "check",
     "body": "<p>Keep the indices and geometry fixed. If the vacuum wavelength is halved, does the width for a quarter-cycle phase change also halve?</p>",
-    "answer": "<p>The permitted optical path change halves. Near the stationary ray this change is proportional to the <b>square</b> of the shift, so the permitted shift on either side falls by a factor <span class=\"fl-inline\">1/\\sqrt2</span>, from about <span class=\"fl-inline\">0.962</span> to <span class=\"fl-inline\">0.680\\ \\mathrm{mm}</span>. The same ratio applies to the full width.</p>"
+    "answer": "<p>Near the stationary crossing, a shift <span class=\"fl-inline\">h</span> changes the optical path by about <span class=\"fl-inline\">\\mathcal L''h^2/2</span>. The allowed change is <span class=\"fl-inline\">\\lambda_0/4</span>. With fixed curvature,</p><span class=\"fl-display\">\\frac{|h'|}{|h|}=\\sqrt{\\frac{\\lambda'_0}{\\lambda_0}}=\\frac1{\\sqrt2}.</span><p>Each half-width falls from about <span class=\"fl-inline\">0.962</span> to <span class=\"fl-inline\">0.680\\,\\mathrm{mm}</span>. The full width scales by the same factor. Halving the width would require a fourfold reduction of wavelength in this approximation.</p>"
    }
   ]
  },
@@ -271,7 +271,7 @@ Feynman.add('1-26', 'lessons', [
     "heading": "Self-check - When the quadratic term disappears",
     "kind": "check",
     "body": "<p>Move the same source and receiver to <span class=\"fl-inline\">h=R</span>. What type of stationary point is the vertex now? Would inspecting only the quadratic term along <span class=\"fl-inline\">x</span> settle the question?</p>",
-    "answer": "<p>At <span class=\"fl-inline\">h=R</span> the <span class=\"fl-inline\">x^2</span> term vanishes. The exact excess in <span class=\"fl-inline\">\\ell^2/4</span> is <span class=\"fl-inline\">z^2+x^4/(4R^2)</span>, positive for every nonzero displacement. The vertex is a strict minimum in this family. Along <span class=\"fl-inline\">x</span> the first nonzero change is fourth order, so a zero second derivative alone would be inconclusive.</p>"
+    "answer": "<p>With <span class=\"fl-inline\">h=R</span> the quadratic term along <span class=\"fl-inline\">x</span> vanishes. Subtract the vertex value of the squared one-way length from its value at a nearby reflection point,</p><span class=\"fl-display\">\\frac{\\ell^2}{4}-R^2=z^2+\\frac{x^4}{4R^2}.</span><p>This is positive for every nonzero displacement. Since length is positive, the vertex is a strict minimum. Along <span class=\"fl-inline\">x</span> the first nonzero term is fourth order, which is why the zero second derivative alone leaves the question open.</p>"
    }
   ]
  },
@@ -346,7 +346,7 @@ Feynman.add('1-26', 'lessons', [
     "heading": "Self-check · A second output",
     "kind": "check",
     "body": "<p>A second detector has amplitudes <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">-e^{i\\phi}/2</span> while the first has the amplitudes of Worked Example 18. What happens to the counts missing at the first detector at <span class=\"fl-inline\">\\phi=\\pi</span>?</p>",
-    "answer": "<p>Reversing the relative sign reverses the interference term. The second probability is <span class=\"fl-inline\">(1-\\cos\\phi)/2</span>. At <span class=\"fl-inline\">\\phi=\\pi</span> it is one while the first vanishes. Their sum is one for every phase, so a lossless two-output device redirects the counts.</p>"
+    "answer": "<p>Reversing the relative sign reverses the cross term. The new output probability is</p><span class=\"fl-display\">P_2=\\left|\\frac{1-e^{i\\phi}}2\\right|^2=\\frac{1-\\cos\\phi}{2}.</span><p>At <span class=\"fl-inline\">\\phi=\\pi</span> it equals one while the first output probability vanishes. Adding <span class=\"fl-inline\">P_1=(1+\\cos\\phi)/2</span> gives <span class=\"fl-inline\">P_1+P_2=1</span> for every phase. The counts missing at the first detector go to the second.</p>"
    }
   ]
  },
