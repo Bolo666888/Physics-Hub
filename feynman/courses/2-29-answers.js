@@ -332,42 +332,82 @@ Feynman.add('2-29', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 20,
-  "why": "<p>A transverse field on the axis would choose a preferred azimuth in a rotationally symmetric system. The paraxial relation confirms this directly because its radial component is proportional to <span class=\"fl-inline\">r</span>.</p>"
+  "why": "<p>A transverse field on the axis would choose a preferred azimuth in a rotationally symmetric system. The paraxial relation confirms this directly because its radial component is proportional to <span class=\"fl-inline\">r</span>.</p>",
+  "other": {
+   "B": "<p>The on-axis axial field can be nonzero. Rotation about the axis leaves that component unchanged, but would rotate any nonzero transverse field.</p>",
+   "C": "<p>The azimuthal coordinate is undefined at the origin. The physical field of a smooth lens remains regular there.</p>",
+   "D": "<p>A radial component of fixed nonzero magnitude all the way to the axis would approach different vectors along different radii.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 20,
-  "why": "<p>For <span class=\"fl-inline\">m\\ddot{\\mathbf r}=q\\mathbf E(\\mathbf r)</span> the acceleration depends only on position. Replacing <span class=\"fl-inline\">t</span> by <span class=\"fl-inline\">-t</span> reverses velocity and leaves acceleration unchanged. The particle retraces the original trajectory in reverse order.</p>"
+  "why": "<p>For <span class=\"fl-inline\">m\\ddot{\\mathbf r}=q\\mathbf E(\\mathbf r)</span> the acceleration depends only on position. Replacing <span class=\"fl-inline\">t</span> by <span class=\"fl-inline\">-t</span> reverses velocity and leaves acceleration unchanged. The particle retraces the original trajectory in reverse order.</p>",
+  "other": {
+   "A": "<p>The reversed velocity immediately carries the particle back into the lens. In the same static field it encounters the same accelerations at corresponding positions.</p>",
+   "B": "<p>Reversing the field would change the acceleration at each point. Retracing calls for the original acceleration with the opposite velocity.</p>",
+   "D": "<p>The electrostatic force is <span class=\"fl-inline\">q\\mathbf E(\\mathbf r)</span>. It contains no velocity factor that would reverse under this operation.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 21,
-  "why": "<p>The rotating velocity has a component perpendicular to <span class=\"fl-inline\">B_z</span>. Its cross product with the axial field gives <span class=\"fl-inline\">F_r=qv_\\phi B_z</span>. The rotation produced by the entrance fringe gives the inward sign for an initially parallel paraxial ray.</p>"
+  "why": "<p>The rotating velocity has a component perpendicular to <span class=\"fl-inline\">B_z</span>. Its cross product with the axial field gives <span class=\"fl-inline\">F_r=qv_\\phi B_z</span>. The rotation produced by the entrance fringe gives the inward sign for an initially parallel paraxial ray.</p>",
+  "other": {
+   "B": "<p>The cross product of parallel components is zero, so purely axial motion in an axial field cannot give this deflection.</p>",
+   "C": "<p>The magnetic force redirects the velocity with zero power at every instant.</p>",
+   "D": "<p>The radial magnetic force depends on the signed azimuthal velocity. Without that component the axial field alone provides no radial force.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The rotation angle is proportional to the signed field integral <span class=\"fl-inline\">\\int B_z\\,dz</span>. The focal strength depends on <span class=\"fl-inline\">\\int B_z^2\\,dz</span>. Measuring the rotation distinguishes polarities even when the two images focus at the same distance.</p>"
+  "why": "<p>The rotation angle is proportional to the signed field integral <span class=\"fl-inline\">\\int B_z\\,dz</span>. The focal strength depends on <span class=\"fl-inline\">\\int B_z^2\\,dz</span>. Measuring the rotation distinguishes polarities even when the two images focus at the same distance.</p>",
+  "other": {
+   "A": "<p>Both static field settings leave the beam energy unchanged. The magnetic force is perpendicular to the velocity in each run.</p>",
+   "B": "<p>Focusing depends on the squared field integrated along the ray. Every local contribution keeps its sign.</p>",
+   "D": "<p>Reversing the field changes its direction. Its nonnegative magnitude is identical in the two runs.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 22,
-  "why": "<p>The de Broglie relation is <span class=\"fl-inline\">\\lambda=h/p</span>. Planck’s constant stays fixed, so raising momentum shortens the wavelength. Doubling <span class=\"fl-inline\">p</span> halves <span class=\"fl-inline\">\\lambda</span>, including when the electron is relativistic and <span class=\"fl-inline\">p=\\gamma mv</span>.</p>"
+  "why": "<p>The de Broglie relation is <span class=\"fl-inline\">\\lambda=h/p</span>. Planck’s constant stays fixed, so raising momentum shortens the wavelength. Doubling <span class=\"fl-inline\">p</span> halves <span class=\"fl-inline\">\\lambda</span>, including when the electron is relativistic and <span class=\"fl-inline\">p=\\gamma mv</span>.</p>",
+  "other": {
+   "A": "<p>The wave number <span class=\"fl-inline\">p/\\hbar</span> increases in proportion to momentum. The distance occupied by one cycle decreases.</p>",
+   "C": "<p>The classical radius is fixed by mass, charge and constants. A de Broglie wavelength is set by the state of motion.</p>",
+   "D": "<p>Squared momentum enters the nonrelativistic kinetic energy. Wavelength depends on inverse momentum.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>A small aperture broadens the diffraction pattern and admits fewer electrons. A large aperture admits more oblique rays, increasing aberration blur. The best usable angle balances these effects at the available signal level.</p>"
+  "why": "<p>A small aperture broadens the diffraction pattern and admits fewer electrons. A large aperture admits more oblique rays, increasing aberration blur. The best usable angle balances these effects at the available signal level.</p>",
+  "other": {
+   "A": "<p>Collecting more current improves counting statistics, but the added large-angle rays may focus differently and widen the image.</p>",
+   "B": "<p>Enlarging an already blurred image magnifies the blur along with the structure. It cannot recover spatial information lost at the objective.</p>",
+   "D": "<p>Opening the aperture reduces diffraction blur, but in an uncorrected lens it also increases the contribution from spherical aberration.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 23,
-  "why": "<p>At fixed particle mass the momentum increases with energy. Selecting a narrow energy interval narrows the spread of focal lengths. The tradeoff is a smaller transmitted electron count, which can increase noise.</p>"
+  "why": "<p>At fixed particle mass the momentum increases with energy. Selecting a narrow energy interval narrows the spread of focal lengths. The tradeoff is a smaller transmitted electron count, which can increase noise.</p>",
+  "other": {
+   "A": "<p>Even electrons of exactly the same energy can have different focal points when their entrance angles differ.</p>",
+   "B": "<p>Each accepted electron still has finite momentum and a nonzero wavelength. The filter narrows the range of wavelengths.</p>",
+   "C": "<p>A wider energy distribution generally spreads the focal lengths farther apart in a lens with chromatic aberration.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 24,
-  "why": "<p>In the lecture’s convention the squared vertical and radial oscillation frequencies, in units of the squared revolution frequency, are <span class=\"fl-inline\">-n</span> and <span class=\"fl-inline\">1+n</span>. Both must be positive. Their common interval is <span class=\"fl-inline\">-1&lt;n&lt;0</span>.</p>"
+  "why": "<p>In the lecture’s convention the squared vertical and radial oscillation frequencies, in units of the squared revolution frequency, are <span class=\"fl-inline\">-n</span> and <span class=\"fl-inline\">1+n</span>. Both must be positive. Their common interval is <span class=\"fl-inline\">-1&lt;n&lt;0</span>.</p>",
+  "other": {
+   "A": "<p>This familiar interval uses the opposite index convention. Here a positive <span class=\"fl-inline\">n</span> gives a negative vertical squared frequency.</p>",
+   "B": "<p>Although <span class=\"fl-inline\">-n</span> is positive here, <span class=\"fl-inline\">1+n</span> is negative, so a radial displacement grows.</p>",
+   "D": "<p>Positive <span class=\"fl-inline\">n</span> above unity still makes the vertical motion unstable. A large radial restoring force cannot compensate for that sign.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "A",

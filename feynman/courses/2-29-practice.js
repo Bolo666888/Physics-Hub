@@ -435,7 +435,7 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>An initially parallel beam passes through an axisymmetric magnetic lens. Which observable reverses sign when the lens current reverses?</p>",
+   "prompt": "<p>An initially parallel beam passes through an axisymmetric magnetic lens in two separate runs. The second static field is the negative of the first. Which observable reverses sign?</p>",
    "choices": [
     "The magnitude of the beam energy.",
     "The paraxial focusing strength.",
