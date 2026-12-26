@@ -3,36 +3,36 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Two identical spin-zero particles scatter into counters at angles <i>θ</i> and <i>π-θ</i>. Which boson amplitude is correct?</p>",
+   "prompt": "<p>Two identical spin-zero bosons scatter into a pair of detectors. The direct and exchanged assignments have amplitudes <span class=\"fl-inline\">f(\\theta)</span> and <span class=\"fl-inline\">f(\\pi-\\theta)</span>. If no record distinguishes them, which amplitude gives the coincidence?</p>",
    "choices": [
-    "<i>|f(θ)|<sup>2</sup>+|f(π-θ)|<sup>2</sup></i>.",
-    "<i>f(θ)-f(π-θ)</i>.",
-    "<i>f(θ)+f(π-θ)</i>.",
-    "<i>2f(θ)f(π-θ)</i>."
+    "<span class=\"fl-inline\">|f(\\theta)|^2+|f(\\pi-\\theta)|^2</span>",
+    "<span class=\"fl-inline\">f(\\theta)-f(\\pi-\\theta)</span>",
+    "<span class=\"fl-inline\">f(\\theta)+f(\\pi-\\theta)</span>",
+    "<span class=\"fl-inline\">2f(\\theta)f(\\pi-\\theta)</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Direct and exchanged boson amplitudes have equal magnitude <i>a</i> and phase difference <i>δ</i>. Which probability is proportional to the count rate?</p>",
+   "prompt": "<p>The direct and exchanged amplitudes for one boson coincidence have magnitude <span class=\"fl-inline\">a</span> and relative phase <span class=\"fl-inline\">\\delta</span>. Which expression is proportional to the count rate?</p>",
    "choices": [
-    "<i>2a<sup>2</sup>(1-cosδ)</i>, the antisymmetric exchange result.",
-    "<i>2a<sup>2</sup></i>.",
-    "<i>4a<sup>2</sup>sin<sup>2</sup>δ</i>.",
-    "<i>2a<sup>2</sup>(1+cosδ)</i>."
+    "<span class=\"fl-inline\">2a^2(1-\\cos\\delta)</span>",
+    "<span class=\"fl-inline\">2a^2</span>",
+    "<span class=\"fl-inline\">4a^2\\sin^2\\delta</span>",
+    "<span class=\"fl-inline\">2a^2(1+\\cos\\delta)</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>A tightly bound composite contains six constituent fermions and is exchanged with an identical composite. How does it behave when its internal structure is unresolved?</p>",
+   "prompt": "<p>Two identical, tightly bound composites in the same internal state each contain six fermions. Their internal structure is unresolved. How does exchanging the composites affect the state in three dimensions?</p>",
    "choices": [
-    "As a fermion, because each exchanged constituent is individually fermionic and contributes a lasting minus sign.",
-    "As distinguishable, because it has internal structure.",
-    "Its statistics changes with temperature alone.",
-    "As a boson, because six exchange minus signs multiply to plus one."
+    "It multiplies the state by <span class=\"fl-inline\">-1</span>.",
+    "It makes the two assignments distinguishable.",
+    "It gives a phase that depends continuously on temperature.",
+    "It leaves the state symmetric under interchange."
    ],
    "section": "1"
   },
@@ -99,12 +99,12 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>An excited atom emits into a mode initially containing five photons. Holding all other factors fixed, what field rate factor applies?</p>",
+   "prompt": "<p>An excited atom emits into a mode initially containing five photons. With other factors fixed, what factor from the field enters the emission rate?</p>",
    "choices": [
-    "Five.",
-    "Six.",
-    "<i>√(5)</i>.",
-    "<i>√(6)</i>."
+    "<span class=\"fl-inline\">5</span>",
+    "<span class=\"fl-inline\">6</span>",
+    "<span class=\"fl-inline\">\\sqrt5</span>",
+    "<span class=\"fl-inline\">\\sqrt6</span>"
    ],
    "section": "4"
   },
@@ -291,24 +291,24 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>A thermal mode has <i>n̄=3</i>. What are the field rate factors for absorption and total emission?</p>",
+   "prompt": "<p>For a thermal mode with <span class=\"fl-inline\">\\bar n=3</span>, what are the mean field factors in the absorption and total emission rates, in that order?</p>",
    "choices": [
-    "Four and three, respectively.",
-    "Three and four, respectively.",
-    "Three and three, respectively.",
-    "<i>√(3)</i> and <i>2</i>, respectively."
+    "<span class=\"fl-inline\">4,3</span>",
+    "<span class=\"fl-inline\">3,4</span>",
+    "<span class=\"fl-inline\">3,3</span>",
+    "<span class=\"fl-inline\">\\sqrt3,2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>Two identical fermions in the same spin state scatter at <span class=\"fl-inline\">90^\\circ</span>. Both spatial assignments have amplitude <span class=\"fl-inline\">a</span>. What is the coincidence probability for indistinguishable alternatives?</p>",
+   "prompt": "<p>Two identical fermions in the same spin state scatter at <span class=\"fl-inline\">90^\\circ</span>. Both indistinguishable spatial assignments have the same nonzero amplitude <span class=\"fl-inline\">a</span>. What coincidence probability follows?</p>",
    "choices": [
-    "The one-path value <i>|a|<sup>2</sup></i>, because the exchange route is omitted.",
-    "<i>2|a|<sup>2</sup></i>.",
-    "Zero, because <i>a-a=0</i>.",
-    "<i>4|a|<sup>2</sup></i>."
+    "<span class=\"fl-inline\">|a|^2</span>",
+    "<span class=\"fl-inline\">2|a|^2</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">4|a|^2</span>"
    ],
    "section": "1"
   },
@@ -327,12 +327,12 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Which unresolved helium isotope is a composite fermion?</p>",
+   "prompt": "<p>Among neutral helium-3 and helium-4 atoms with unresolved internal structure, which species obey Fermi statistics?</p>",
    "choices": [
-    "Helium-4, because a spin-zero nucleus is assumed to fix the exchange sign of the entire atom.",
-    "Helium-3, whose atom contains an odd total number of constituent fermions.",
-    "Both isotopes, because electrons are fermions.",
-    "Neither isotope, because atoms are always bosons."
+    "Helium-4 alone.",
+    "Helium-3 alone.",
+    "Both isotopes.",
+    "Neither isotope."
    ],
    "section": "1"
   },
@@ -353,10 +353,10 @@ Feynman.add('3-04', 'practice', {
    "page": 10,
    "prompt": "<p>For normalized states with <span class=\"fl-inline\">\\langle a|b\\rangle=s</span>, which denominator normalizes the symmetric sum <span class=\"fl-inline\">|a\\rangle|b\\rangle+|b\\rangle|a\\rangle</span> for arbitrary overlap?</p>",
    "choices": [
-    "<i>√(2(1-|s|<sup>2</sup>))</i>, because exchange is assumed to subtract the overlap.",
-    "<i>1+|s|</i>.",
-    "<i>√(2(1+|s|<sup>2</sup>))</i>.",
-    "<i>√(2)</i> for every overlap."
+    "<span class=\"fl-inline\">\\sqrt{2(1-|s|^2)}</span>",
+    "<span class=\"fl-inline\">1+|s|</span>",
+    "<span class=\"fl-inline\">\\sqrt{2(1+|s|^2)}</span>",
+    "<span class=\"fl-inline\">\\sqrt2</span>"
    ],
    "section": "2"
   },

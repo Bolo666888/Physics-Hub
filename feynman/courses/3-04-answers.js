@@ -4,9 +4,9 @@ Feynman.add('3-04', 'answers', {
   "page": 3,
   "why": "<p>The detectors record an unordered pair. One assignment has amplitude <span class=\"fl-inline\">f(\\theta)</span> and exchanging the two outgoing particles gives <span class=\"fl-inline\">f(\\pi-\\theta)</span>. For identical spin-zero bosons the complete state is symmetric, so</p><span class=\"fl-display\">\\mathcal A_B=f(\\theta)+f(\\pi-\\theta).</span><p>The rate is proportional to <span class=\"fl-inline\">|\\mathcal A_B|^2</span>. Squaring the terms separately would discard their interference.</p>",
   "other": {
-   "A": "<p>This is a probability sum for distinguishable alternatives, not an amplitude.</p>",
-   "B": "<p>A difference describes an antisymmetric spatial combination, as for two fermions with the same spin state.</p>",
-   "D": "<p>Successive processes multiply; these are alternative assignments and must be added.</p>"
+   "A": "<p>Adding the two route probabilities describes distinguishable assignments. It loses the relative phase that governs the boson coincidence.</p>",
+   "B": "<p>The minus sign makes the spatial amplitude antisymmetric under exchange. These spin-zero bosons require the symmetric combination.</p>",
+   "D": "<p>A product would join successive steps of one route. The two assignments are alternatives connecting the same initial and final states.</p>"
   }
  },
  "MCQ-02": {
@@ -14,9 +14,9 @@ Feynman.add('3-04', 'answers', {
   "page": 3,
   "why": "<p>Remove the common phase so that the two amplitudes are <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">ae^{i\\delta}</span>. Their coherent sum gives the rate factor</p><span class=\"fl-display\">|a+ae^{i\\delta}|^2</span><span class=\"fl-display\">=a^2(1+e^{i\\delta})(1+e^{-i\\delta})</span><span class=\"fl-display\">=2a^2(1+\\cos\\delta).</span><p>The result ranges from <span class=\"fl-inline\">4a^2</span> at equal phase to zero at opposite phase. Exchange fixes the plus sign, while the relative phase determines enhancement or suppression.</p>",
   "other": {
-   "A": "<p>This has the fermionic sign.</p>",
-   "B": "<p>This discards exchange interference.</p>",
-   "C": "<p>At equal phase the two amplitudes reinforce. A factor <span class=\"fl-inline\">\\sin^2\\delta</span> would incorrectly give zero there.</p>"
+   "A": "<p>This would cancel the coincidence when the two amplitudes agree. Symmetric exchange reinforces them at <span class=\"fl-inline\">\\delta=0</span>.</p>",
+   "B": "<p>This result drops the cross term. It would describe distinguishable paths or an average over uniformly random phases.</p>",
+   "C": "<p>At <span class=\"fl-inline\">\\delta=0</span> the sum has magnitude <span class=\"fl-inline\">2a</span>. A sine squared predicts zero at that point.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('3-04', 'answers', {
   "page": 3,
   "why": "<p>For two identical composites in the same internal state, each of the six corresponding fermion pairs contributes a minus sign under interchange. The total exchange sign is</p><span class=\"fl-display\">(-1)^6=+1.</span><p>The intact composites thus exchange as bosons. Resolving or exciting internal degrees of freedom can require a more detailed model.</p>",
   "other": {
-   "A": "<p>The product, not the identity of one constituent, determines the composite sign.</p>",
-   "B": "<p>Unresolved identical composites still require exchange symmetry.</p>",
-   "C": "<p>Temperature can reveal structure but does not by itself change the parity count.</p>"
+   "A": "<p>One minus sign belongs to each corresponding constituent exchange. Six such exchanges give an even number of sign reversals.</p>",
+   "B": "<p>The internal states are the same. No degree of freedom in the setup identifies which composite went to which output.</p>",
+   "C": "<p>Temperature can alter which internal states are populated. The specified intact composites have a fixed exchange sign.</p>"
   }
  },
  "MCQ-04": {
@@ -84,9 +84,9 @@ Feynman.add('3-04', 'answers', {
   "page": 6,
   "why": "<p>Emission creates one photon, taking the mode from five to six. The field part of the matrix element is</p><span class=\"fl-display\">\\langle6|a^\\dagger|5\\rangle=\\sqrt6.</span><p>The transition rate uses the modulus squared, so its field factor is six. Of this factor, one remains even in an initially empty mode.</p>",
   "other": {
-   "A": "<p>Five is the absorption rate factor.</p>",
-   "C": "<p>This is the absorption amplitude.</p>",
-   "D": "<p>This is the emission amplitude before squaring.</p>"
+   "A": "<p>The stimulated term alone contributes five. A nonzero emission rate survives even for an initially empty mode.</p>",
+   "C": "<p>Acting with the annihilation operator would give <span class=\"fl-inline\">\\sqrt5</span> in an absorption amplitude. Emission adds one photon to the mode.</p>",
+   "D": "<p>The creation operator gives <span class=\"fl-inline\">\\sqrt6</span> in the amplitude. Squaring that coefficient gives the field factor in the rate.</p>"
   }
  },
  "MCQ-10": {
@@ -244,9 +244,9 @@ Feynman.add('3-04', 'answers', {
   "page": 12,
   "why": "<p>In a number state the field factors in the rates are <span class=\"fl-inline\">n</span> for absorption and <span class=\"fl-inline\">n+1</span> for emission. Both are linear in <span class=\"fl-inline\">n</span>, so averaging a thermal distribution gives</p><span class=\"fl-display\">\\langle n\\rangle=3,\\qquad \\langle n+1\\rangle=4.</span><p>The extra one represents spontaneous emission and survives even for an empty mode.</p>",
   "other": {
-   "A": "<p>This reverses annihilation and creation factors.</p>",
-   "C": "<p>This drops spontaneous emission.</p>",
-   "D": "<p>Taking square roots of the averaged factors would not give the requested rates. In a definite number state it is the matrix element that contains a square root.</p>"
+   "A": "<p>This places the extra unit on absorption. Absorption must vanish in the vacuum, while spontaneous emission is still possible there.</p>",
+   "C": "<p>Equal factors count stimulated processes alone. Total emission also includes the spontaneous contribution of one.</p>",
+   "D": "<p>Square roots appear in number-state matrix elements. The rates use their squared magnitudes before averaging over the thermal distribution.</p>"
   }
  },
  "MCQ-26": {
@@ -254,9 +254,9 @@ Feynman.add('3-04', 'answers', {
   "page": 12,
   "why": "<p>A common spin state is symmetric, so the spatial amplitude for identical fermions is antisymmetric. At <span class=\"fl-inline\">90^\\circ</span> the exchanged angle is also <span class=\"fl-inline\">90^\\circ</span>. Thus</p><span class=\"fl-display\">P_F\\propto|a-a|^2=0.</span><p>This cancellation requires indistinguishable alternatives and equal complex amplitudes. A distinguishable spin record would change the comparison.</p>",
   "other": {
-   "A": "<p>One-path probability ignores the second indistinguishable assignment.</p>",
-   "B": "<p>That is the distinguishable-particle probability sum.</p>",
-   "D": "<p>That is the raw equal-amplitude boson result.</p>"
+   "A": "<p>Both assignments contribute to the same observed event. Retaining only the direct route misses the cancellation at this angle.</p>",
+   "B": "<p>This incoherent sum would require some way of distinguishing the two routes. The common spin state leaves no such label.</p>",
+   "D": "<p>Constructive addition gives this enhancement. A symmetric common spin state requires the fermions' spatial amplitudes to subtract.</p>"
   }
  },
  "MCQ-27": {
@@ -274,9 +274,9 @@ Feynman.add('3-04', 'answers', {
   "page": 13,
   "why": "<p>Count the nucleons and the two bound electrons of each neutral atom. Helium-3 gives <span class=\"fl-inline\">3+2=5</span> fermions and exchange sign <span class=\"fl-inline\">(-1)^5=-1</span>. Helium-4 gives <span class=\"fl-inline\">4+2=6</span> and sign <span class=\"fl-inline\">+1</span>. Thus two intact helium-3 atoms obey Fermi statistics.</p>",
   "other": {
-   "A": "<p>Helium-4 is the even-fermion bosonic isotope.</p>",
-   "C": "<p>All constituents must be counted and their signs multiply.</p>",
-   "D": "<p>Atomic statistics depends on total constituent parity, not on being an atom.</p>"
+   "A": "<p>The four nucleons and two electrons in a helium-4 atom give six fermion exchanges, an even count.</p>",
+   "C": "<p>The two bound electrons contribute a positive combined sign in each isotope. The different neutron counts still matter.</p>",
+   "D": "<p>Being a composite does not fix the exchange symmetry. The odd total of five constituent fermions gives helium-3 a negative exchange sign.</p>"
   }
  },
  "MCQ-29": {
@@ -294,9 +294,9 @@ Feynman.add('3-04', 'answers', {
   "page": 14,
   "why": "<p>The two products have unit norm. Their cross overlap is <span class=\"fl-inline\">\\langle ab|ba\\rangle=\\langle a|b\\rangle\\langle b|a\\rangle=|s|^2</span>, so</p><span class=\"fl-display\">\\big\\||ab\\rangle+|ba\\rangle\\big\\|^2=2+2|s|^2.</span><p>Divide by the square root. For identical states the denominator becomes two, exactly canceling the doubled numerator.</p>",
   "other": {
-   "A": "<p>The plus superposition produces a plus overlap term.</p>",
-   "B": "<p>Already at <span class=\"fl-inline\">s=0</span> this gives one. The orthogonal products instead require a factor of <span class=\"fl-inline\">\\sqrt2</span>.</p>",
-   "D": "<p>The orthogonal-state denominator is not universal.</p>"
+   "A": "<p>Subtracting the product overlap normalizes the antisymmetric difference for distinct states. The symmetric sum keeps both cross terms positive.</p>",
+   "B": "<p>At zero overlap the two product states are orthogonal. The unnormalized sum then has norm <span class=\"fl-inline\">\\sqrt2</span>, while this expression gives one.</p>",
+   "D": "<p>This works when the product states are orthogonal. For identical one-particle states the two terms coincide and give a norm of two.</p>"
   }
  },
  "MCQ-31": {
