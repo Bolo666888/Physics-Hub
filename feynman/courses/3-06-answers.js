@@ -414,9 +414,9 @@ Feynman.add('3-06', 'answers', {
   "page": 18,
   "why": "<p>A spatial rotation acts on the spin-vector operator by conjugation. The two minus signs in <span class=\"fl-inline\">(-U)\\sigma_j(-U)^\\dagger</span> cancel, so <span class=\"fl-inline\">U</span> and <span class=\"fl-inline\">-U</span> act identically. Any further common factor <span class=\"fl-inline\">e^{i\\gamma}</span> must obey <span class=\"fl-inline\">e^{2i\\gamma}=1</span> to keep determinant one. Only the two signs qualify.</p>",
   "other": {
-   "A": "<p>The covering is two-to-one.</p>",
-   "C": "<p>No fourfold ambiguity occurs.</p>",
-   "D": "<p>Only a common sign, not arbitrary relative phases, is identified.</p>"
+   "A": "<p>Multiplying both rows by <span class=\"fl-inline\">-1</span> leaves the determinant equal to one and cancels out of the transformation of the spin vector.</p>",
+   "C": "<p>The two signs cannot be chosen independently for the two components. A relative sign can change a transverse spin direction.</p>",
+   "D": "<p>Multiplication by <span class=\"fl-inline\">e^{i\\gamma}</span> changes the determinant by <span class=\"fl-inline\">e^{2i\\gamma}</span>. Only phases equal to <span class=\"fl-inline\">+1</span> or <span class=\"fl-inline\">-1</span> preserve unit determinant.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('3-06', 'answers', {
   "page": 18,
   "why": "<p>For a normalized axis and its opposite, <span class=\"fl-inline\">\\mathbf s\\cdot\\hat{\\mathbf a}=-|\\hat{\\mathbf a}|^2=-1</span>. Inserting the value gives</p><span class=\"fl-display\">P({+}\\hat{\\mathbf a})=\\frac{1-1}{2}=0.</span><p>The complementary negative channel has probability one, as expected for a state prepared opposite to the positive analyzer axis.</p>",
   "other": {
-   "B": "<p>Antiparallel pure-state analyzers never give the positive outcome.</p>",
-   "C": "<p>One half occurs for perpendicular axes.</p>",
-   "D": "<p>A probability cannot be negative.</p>"
+   "B": "<p>The negative outcome is certain here. The positive outcome would be certain for a Bloch vector pointing along the analyzer axis.</p>",
+   "C": "<p>Equal probabilities require <span class=\"fl-inline\">\\mathbf s\\cdot\\hat{\\mathbf a}=0</span>. The two vectors in this question are antiparallel.</p>",
+   "D": "<p>This is the expectation value of the signed Pauli measurement. Its probability of a positive result is half of one plus that expectation.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('3-06', 'answers', {
   "page": 18,
   "why": "<p>The spin-up state at polar angle <span class=\"fl-inline\">\\theta</span> has positive <span class=\"fl-inline\">z</span> amplitude <span class=\"fl-inline\">e^{-i\\phi/2}\\cos(\\theta/2)</span> in the symmetric convention. Its squared magnitude is</p><span class=\"fl-display\">P({+}z)=\\cos^2(\\theta/2)=\\frac{1+\\cos\\theta}{2}.</span><p>The azimuthal factor cancels. At <span class=\"fl-inline\">\\theta=\\pi</span> the probability vanishes.</p>",
   "other": {
-   "A": "<p>The full-angle cosine gives the difference <span class=\"fl-inline\">P({+}z)-P({-}z)</span>. It can be negative and is not the positive-channel probability.</p>",
-   "B": "<p>This is the <i>-z</i> probability.</p>",
-   "C": "<p>Azimuth changes relative phase, not <i>z</i>-population.</p>"
+   "A": "<p>A full-angle square would predict certainty at <span class=\"fl-inline\">\\theta=\\pi</span>. The antiparallel state must have zero chance of a positive result.</p>",
+   "B": "<p>This is the squared magnitude of the lower spinor component. It is the chance of passing the opposite filter.</p>",
+   "C": "<p>A change of azimuth changes the relative phase. It leaves the magnitudes of both <span class=\"fl-inline\">z</span> components fixed.</p>"
   }
  },
  "MCQ-45": {
@@ -444,9 +444,9 @@ Feynman.add('3-06', 'answers', {
   "page": 19,
   "why": "<p>The <span class=\"fl-inline\">z</span> measurement determines <span class=\"fl-inline\">|C_+|^2</span> and <span class=\"fl-inline\">|C_-|^2</span>. The transverse tests also measure interference,</p><span class=\"fl-display\">P({+}x)=\\tfrac12+\\operatorname{Re}(C_+^*C_-),</span><span class=\"fl-display\">P({+}y)=\\tfrac12+\\operatorname{Im}(C_+^*C_-).</span><p>Together they determine the complex cross term and distinguish different relative phases when both components are nonzero.</p>",
   "other": {
-   "B": "<p>The repeated histogram contains the same incomplete information.</p>",
-   "C": "<p>Both states already have norm one.</p>",
-   "D": "<p>Global phase is not an observable.</p>"
+   "B": "<p>The two <span class=\"fl-inline\">z</span> distributions are exactly equal. More counts cannot determine the missing relative phase.</p>",
+   "C": "<p>Both spinors have unit norm. A sum over the two outputs loses the information in their individual probabilities.</p>",
+   "D": "<p>Multiplying a whole spinor by a phase preserves its component ratio. No change in the <span class=\"fl-inline\">z</span> probabilities follows.</p>"
   }
  },
  "MCQ-46": {
@@ -464,9 +464,9 @@ Feynman.add('3-06', 'answers', {
   "page": 19,
   "why": "<p>Substitution of <span class=\"fl-inline\">\\theta=0</span> into the active axis-angle formula gives</p><span class=\"fl-display\">U(0)=\\cos0\\,I-i\\sin0\\,\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma=I.</span><p>The vanishing sine removes just the generator term. Every input spinor therefore emerges unchanged, whatever the chosen axis.</p>",
   "other": {
-   "A": "<p>Minus identity occurs at <i>2π</i>, not zero angle.</p>",
-   "C": "<p>This is the <i>π</i>-rotation unitary.</p>",
-   "D": "<p>At zero angle the exponential is the identity.</p>"
+   "A": "<p>This matrix represents a continuous <span class=\"fl-inline\">2\\pi</span> turn. The path starting at zero angle begins with positive unit cosine.</p>",
+   "C": "<p>A half-turn would set the cosine term to zero and the sine to one. At zero angle the sine vanishes.</p>",
+   "D": "<p>The generator term vanishes, but the coefficient of the identity remains one. A zero matrix would destroy the norm.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('3-06', 'answers', {
   "page": 20,
   "why": "<p>Follow a fixed rotation axis continuously from zero. The spatial orientation returns after one full turn, yet the spinor factors are then <span class=\"fl-inline\">e^{\\pm i\\pi}=-1</span>. The spinor matrix returns to <span class=\"fl-inline\">I</span> only after the second turn. These two histories differ even though the endpoint orientations agree.</p>",
   "other": {
-   "B": "<p>Both groups have returned to identity after <i>4π</i>.</p>",
-   "C": "<p>Both form continuous quarter turns.</p>",
-   "D": "<p>Both identity elements agree at zero angle.</p>"
+   "B": "<p>After two full spatial turns the spinor has acquired two minus signs. Their product gives the starting matrix <span class=\"fl-inline\">I</span>.</p>",
+   "C": "<p>A quarter-turn takes a transverse vector to a perpendicular direction. The spatial orientation has yet to return.</p>",
+   "D": "<p>No turn leaves both the axes and the spinor matrix at their starting values. The required endpoint is <span class=\"fl-inline\">-I</span>.</p>"
   }
  },
  "MCQ-49": {
@@ -494,9 +494,9 @@ Feynman.add('3-06', 'answers', {
   "page": 21,
   "why": "<p>The maximally mixed spin state is <span class=\"fl-inline\">\\rho=I/2</span>. In <span class=\"fl-inline\">\\rho=(I+\\mathbf s\\cdot\\boldsymbol\\sigma)/2</span> all three Pauli coefficients vanish, so the Bloch vector is at the origin. Each analyzer then gives probabilities <span class=\"fl-inline\">(1/2,1/2)</span> regardless of its orientation.</p>",
   "other": {
-   "A": "<p>The north pole is pure.</p>",
-   "C": "<p>Equatorial points are also pure surface states.</p>",
-   "D": "<p>Every physical one-qubit state lies on or inside the sphere.</p>"
+   "A": "<p>At the north pole a <span class=\"fl-inline\">+z</span> test succeeds with certainty. A maximally mixed spin gives one half along every axis.</p>",
+   "C": "<p>A pure equatorial state has equal <span class=\"fl-inline\">z</span> populations but a definite transverse spin direction. Its Bloch radius is one.</p>",
+   "D": "<p>A state with radius <span class=\"fl-inline\">1/2</span> still gives a positive probability of <span class=\"fl-inline\">3/4</span> along its own direction. Maximum mixing has no favored axis.</p>"
   }
  },
  "FRQ-01": {

@@ -495,48 +495,48 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>How many <i>SU(2)</i> elements map to a generic <i>SO(3)</i> rotation?</p>",
+   "prompt": "<p>How many distinct matrices in <span class=\"fl-inline\">\\mathrm{SU}(2)</span> represent a specified rotation in <span class=\"fl-inline\">\\mathrm{SO}(3)</span>?</p>",
    "choices": [
-    "Exactly one, because the covering map is one-to-one.",
-    "Two elements, <span class=\"fl-inline\">U</span> and <span class=\"fl-inline\">-U</span>.",
-    "Four unrelated spinor matrices.",
-    "Infinitely many matrices differing by arbitrary relative phases."
+    "One.",
+    "Two.",
+    "Four.",
+    "Infinitely many."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>A pure input has <b><i>s</i></b> <i>=-</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span>. What does <i>P(+</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>)=[1+</i> <b><i>s</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>]/2</i> predict?</p>",
+   "prompt": "<p>A pure spin-<span class=\"fl-inline\">1/2</span> state has Bloch vector <span class=\"fl-inline\">\\mathbf s=-\\hat{\\mathbf a}</span>. What is the probability of the positive outcome along <span class=\"fl-inline\">\\hat{\\mathbf a}</span>?</p>",
    "choices": [
-    "<i>0</i>.",
-    "<i>1</i>, as if the axes were parallel.",
-    "<i>1/2</i>, as if all orientations were unbiased.",
-    "<i>-1</i>, using the dot product directly as probability."
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">-1</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>For spin up along polar angle <i>θ</i>, what probability does a <i>+z</i> analyzer report?</p>",
+   "prompt": "<p>A spinor is prepared spin up along the direction with polar angle <span class=\"fl-inline\">\\theta</span> and azimuth <span class=\"fl-inline\">\\phi</span>. What is the probability of passing a <span class=\"fl-inline\">+z</span> filter?</p>",
    "choices": [
-    "<i>cosθ</i>, without an absolute square.",
-    "<i>sin<sup>2</sup>(θ/2)</i>, the opposite <i>z</i> outcome.",
-    "<i>cos<sup>2</sup>φ</i>, making population depend on azimuth.",
-    "<i>cos<sup>2</sup>(θ/2)</i>."
+    "<span class=\"fl-inline\">\\cos^2\\theta</span>",
+    "<span class=\"fl-inline\">\\sin^2(\\theta/2)</span>",
+    "<span class=\"fl-inline\">\\cos^2(\\phi/2)</span>",
+    "<span class=\"fl-inline\">\\cos^2(\\theta/2)</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Two normalized spinors share component magnitudes but differ in relative phase; which measurement family distinguishes them?</p>",
+   "prompt": "<p>Two pure spinors have matching nonzero component magnitudes in the <span class=\"fl-inline\">z</span> basis and different relative phases modulo <span class=\"fl-inline\">2\\pi</span>. Which measurement plan can distinguish them?</p>",
    "choices": [
-    "Measurements in suitable transverse bases.",
-    "Repeating only the same <i>z</i>-basis histogram.",
-    "Comparing the norms of the two normalized spinors.",
-    "Attempting to measure the isolated global phase of either source."
+    "Estimate the <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">+y</span> probabilities on independently prepared copies.",
+    "Measure the <span class=\"fl-inline\">z</span> populations repeatedly with finer counting precision.",
+    "Compare their norms by summing both outputs of a lossless analyzer.",
+    "Apply a different common phase to each spinor and repeat the <span class=\"fl-inline\">z</span> measurement."
    ],
    "section": "6"
   },
@@ -555,24 +555,24 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>What is <i>U</i> for <i>θ=0</i>?</p>",
+   "prompt": "<p>In the active axis-angle formula, what is <span class=\"fl-inline\">U_{\\hat{\\mathbf n}}(0)</span> for an arbitrary unit rotation axis <span class=\"fl-inline\">\\hat{\\mathbf n}</span>?</p>",
    "choices": [
-    "<i>-I</i>, the endpoint of a <i>2π</i> rotation.",
-    "<i>I</i>.",
-    "<i>-i</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>σ</i></b>, the half-turn result.",
-    "The zero matrix, because the sine term vanishes."
+    "<span class=\"fl-inline\">-I</span>",
+    "<span class=\"fl-inline\">I</span>",
+    "<span class=\"fl-inline\">-i\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Starting from the identity, which continuous path returns to the same spatial orientation while ending at the other spinor representative of that orientation?</p>",
+   "prompt": "<p>Starting at <span class=\"fl-inline\">I</span> and turning continuously about one fixed axis, which angle restores the spatial orientation but ends at the other spinor representative?</p>",
    "choices": [
-    "A <span class=\"fl-inline\">2\\pi</span> rotation about one fixed axis.",
-    "A <span class=\"fl-inline\">4\\pi</span> rotation about one fixed axis.",
-    "A <span class=\"fl-inline\">90^\\circ</span> turn about a fixed axis.",
-    "Holding the angle at zero throughout."
+    "<span class=\"fl-inline\">2\\pi</span>",
+    "<span class=\"fl-inline\">4\\pi</span>",
+    "<span class=\"fl-inline\">\\pi/2</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "6"
   },
@@ -591,12 +591,12 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Where is the maximally mixed spin-half state in the Bloch sphere?</p>",
+   "prompt": "<p>Where is the maximally mixed spin-<span class=\"fl-inline\">1/2</span> state on the Bloch diagram?</p>",
    "choices": [
-    "At the north pole, representing definite <i>+z</i>.",
+    "At the north pole.",
     "At the center.",
-    "On the equator, where the <i>z</i> populations are equal.",
-    "Outside the sphere, because its purity is lower than zero."
+    "On the surface at the equator.",
+    "Halfway along a radius."
    ],
    "section": "6"
   },
