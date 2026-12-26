@@ -124,9 +124,9 @@ Feynman.add('3-06', 'answers', {
   "page": 7,
   "why": "<p>For the passive <span class=\"fl-inline\">y</span> rotation, let <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>. At <span class=\"fl-inline\">\\theta=\\pi</span> these are zero and one, respectively. Thus</p><span class=\"fl-display\">R_y(\\pi)=\\begin{pmatrix}0&amp;1\\\\-1&amp;0\\end{pmatrix},</span><span class=\"fl-display\">R_y(\\pi)C=(C_-,-C_+)^T.</span><p>The minus sign makes a second such rotation give <span class=\"fl-inline\">-I</span>.</p>",
   "other": {
-   "A": "<p>Identity cannot flip the axis.</p>",
-   "B": "<p>Unitarity forbids annihilation.</p>",
-   "C": "<p>Omitting the relative sign breaks the correct composition law.</p>"
+   "A": "<p>The new positive axis points along the old negative axis. The two populations must exchange places.</p>",
+   "B": "<p>This phase reversal leaves both original populations in place. A half-turn about <span class=\"fl-inline\">y</span> interchanges them.</p>",
+   "C": "<p>A plain swap squares to the identity. Two successive positive half-turns must instead give a full spinor turn with matrix <span class=\"fl-inline\">-I</span>.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('3-06', 'answers', {
   "page": 7,
   "why": "<p>The chapter's passive <span class=\"fl-inline\">y</span> convention has the negative sine in the lower left. At <span class=\"fl-inline\">\\theta=\\pi/2</span> the two half-angle functions equal <span class=\"fl-inline\">1/\\sqrt2</span>, giving</p><span class=\"fl-display\">R_y(\\pi/2)C=\\frac1{\\sqrt2}</span><span class=\"fl-display\">\\quad\\times\\begin{pmatrix}C_++C_-\\\\-C_++C_-\\end{pmatrix}.</span><p>The two output rows have unit norm and zero overlap. Applying this same matrix twice gives the signed half-turn.</p>",
   "other": {
-   "A": "<p>The analyzer axis has changed.</p>",
-   "B": "<p>Without the factor <span class=\"fl-inline\">1/\\sqrt2</span> the squared norm doubles. The displayed lower row also has the opposite sign from the specified convention.</p>",
-   "C": "<p>A common phase alone cannot mix the outcomes.</p>"
+   "A": "<p>Even an initial <span class=\"fl-inline\">+z</span> eigenstate must give equal probabilities along the perpendicular axis. Keeping the column fixed fails this check.</p>",
+   "B": "<p>Each row has squared norm two. The missing factor <span class=\"fl-inline\">1/\\sqrt2</span> would make the sum of the probabilities twice as large as it should be.</p>",
+   "C": "<p>These sine signs implement the inverse change of axes. The chapter puts the negative sine in the lower left of the passive <span class=\"fl-inline\">y</span> matrix.</p>"
   }
  },
  "MCQ-15": {
@@ -144,9 +144,9 @@ Feynman.add('3-06', 'answers', {
   "page": 8,
   "why": "<p>The real <span class=\"fl-inline\">y</span>-rotation matrix has <span class=\"fl-inline\">\\cos(\\theta/2)</span> along the diagonal and opposite signed sines off it. Negating the angle flips just the two sine terms, exactly transposing the matrix,</p><span class=\"fl-display\">R_y(-\\theta)=R_y(\\theta)^\\dagger=R_y(\\theta)^{-1}.</span><p>This follows because the rows are orthonormal.</p>",
   "other": {
-   "A": "<p>Entrywise squaring is not inversion.</p>",
-   "C": "<p>Probability data generally cannot reconstruct phases.</p>",
-   "D": "<p>An arbitrary row exchange is a different basis convention.</p>"
+   "A": "<p>Repeating the transformation adds the angles. A rotation by twice the angle generally does not undo the first one.</p>",
+   "C": "<p>In this real convention conjugation changes no entries. Inversion requires a transpose that exchanges the two signed sines.</p>",
+   "D": "<p>Composing these two rotations adds their angles to <span class=\"fl-inline\">\\pi</span>. The result interchanges the spin populations instead of restoring them.</p>"
   }
  },
  "MCQ-16": {
@@ -154,9 +154,9 @@ Feynman.add('3-06', 'answers', {
   "page": 8,
   "why": "<p>With <span class=\"fl-inline\">c=\\cos(\\alpha/2)</span> and <span class=\"fl-inline\">s=\\sin(\\alpha/2)</span> the passive <span class=\"fl-inline\">x</span> matrix is</p><span class=\"fl-display\">R_x=\\begin{pmatrix}c&amp;is\\\\is&amp;c\\end{pmatrix}.</span><p>The columns have overlap <span class=\"fl-inline\">cis-isc=0</span> and squared norms <span class=\"fl-inline\">c^2+s^2=1</span>. The imaginary factor distinguishes this transverse axis from the real <span class=\"fl-inline\">y</span> rotation in the same phase convention.</p>",
   "other": {
-   "A": "<p>Probabilities are real absolute squares.</p>",
-   "B": "<p>In this matrix the conjugate imaginary terms cancel in the overlap of the columns, preserving orthogonality and normalization.</p>",
-   "D": "<p>Deleting selected phases changes later interference.</p>"
+   "A": "<p>The coefficients are amplitudes. Taking their squared magnitudes gives real, nonnegative probabilities.</p>",
+   "B": "<p>The modulus of <span class=\"fl-inline\">i</span> is one. Each column has squared norm <span class=\"fl-inline\">\\cos^2(\\alpha/2)+\\sin^2(\\alpha/2)=1</span>.</p>",
+   "D": "<p>The diagonal terms are real. Multiplying just the mixing terms by <span class=\"fl-inline\">i</span> affects relative phases and the results of later tests.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('3-06', 'answers', {
   "page": 8,
   "why": "<p>A spin-half component has eigenvalue <span class=\"fl-inline\">\\pm\\hbar/2</span>. Exponentiating the rotation generator gives phases <span class=\"fl-inline\">e^{\\mp i\\theta/2}</span> for an active turn through <span class=\"fl-inline\">\\theta</span>. A full turn reverses both signs, while a second restores them. This is the two-to-one map from spinor rotations to ordinary spatial rotations.</p>",
   "other": {
-   "A": "<p>It is not an instrumental defect.</p>",
-   "B": "<p>No literal classical rotation rate is implied.</p>",
-   "C": "<p>Angles are not probabilities.</p>"
+   "A": "<p>The Bloch vector makes the full spatial turn. Its components are quadratic in the spinor amplitudes.</p>",
+   "B": "<p>An ordinary vector in a plane uses the full angle in its rotation matrix. The generator acting on a spinor has different eigenvalues.</p>",
+   "C": "<p>A probability fixes an amplitude magnitude, leaving the phase undetermined. The signed half-angle phases follow from the angular momentum generator.</p>"
   }
  },
  "MCQ-18": {
@@ -174,9 +174,9 @@ Feynman.add('3-06', 'answers', {
   "page": 9,
   "why": "<p>The projector onto spin up along <span class=\"fl-inline\">\\hat{\\mathbf a}</span> is <span class=\"fl-inline\">P_+=(I+\\hat{\\mathbf a}\\cdot\\boldsymbol\\sigma)/2</span>. Take its expectation value using <span class=\"fl-inline\">\\mathbf s=\\langle\\boldsymbol\\sigma\\rangle</span>,</p><span class=\"fl-display\">P({+}\\hat{\\mathbf a})=\\frac{1+\\mathbf s\\cdot\\hat{\\mathbf a}}{2}.</span><p>For unit <span class=\"fl-inline\">\\mathbf s</span> the dot product lies between minus one and one, so the result always lies in the probability interval.</p>",
   "other": {
-   "B": "<p>A dot product may be negative and is not itself a probability.</p>",
-   "C": "<p>The normalization and sign are wrong.</p>",
-   "D": "<p>Only perpendicular axes give one half.</p>"
+   "B": "<p>This signed expectation is the difference between the two outcome probabilities. It can be negative for an obtuse angle.</p>",
+   "C": "<p>This predicts zero when the spin is aligned with the analyzer. It gives the probability of the negative outcome.</p>",
+   "D": "<p>The square assigns certainty to both parallel and antiparallel states. A spin-up test must distinguish them.</p>"
   }
  },
  "MCQ-19": {
@@ -184,9 +184,9 @@ Feynman.add('3-06', 'answers', {
   "page": 9,
   "why": "<p>Distribute the azimuthal phase symmetrically between the two entries,</p><span class=\"fl-display\">|\\hat{\\mathbf n},+\\rangle=\\begin{pmatrix}e^{-i\\phi/2}\\cos(\\theta/2)\\\\e^{i\\phi/2}\\sin(\\theta/2)\\end{pmatrix}.</span><p>The squared magnitudes sum to one and their difference is <span class=\"fl-inline\">\\cos\\theta</span>. The product <span class=\"fl-inline\">2C_+^*C_-=\\sin\\theta\\,e^{i\\phi}</span> supplies the two transverse Bloch components.</p>",
   "other": {
-   "B": "<p>Full angles give wrong analyzer probabilities.</p>",
-   "C": "<p>Each exponential has magnitude one, so this pair has squared norm two and norm <span class=\"fl-inline\">\\sqrt2</span>. Its relative phase also doubles the azimuth.</p>",
-   "D": "<p>A fixed pair cannot encode every direction.</p>"
+   "B": "<p>These phases make <span class=\"fl-inline\">2C_+^*C_-=\\sin\\theta\\,e^{-i\\phi}</span>. They reverse the azimuth in the transverse plane.</p>",
+   "C": "<p>The second component leads the first by <span class=\"fl-inline\">2\\phi</span>. The target direction requires a relative phase of <span class=\"fl-inline\">\\phi</span>.</p>",
+   "D": "<p>Interchanging the sine and cosine gives <span class=\"fl-inline\">|C_+|^2-|C_-|^2=-\\cos\\theta</span>. This reverses the longitudinal spin component.</p>"
   }
  },
  "MCQ-20": {

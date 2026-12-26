@@ -147,84 +147,84 @@ Feynman.add('3-06', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>In the standard passive convention, what does a <i>180<sup>°</sup></i> rotation about <i>y</i> do?</p>",
+   "prompt": "<p>In the chapter's passive convention, rotate the axes by <span class=\"fl-inline\">+\\pi</span> about <span class=\"fl-inline\">y</span>. What ordered pair of components <span class=\"fl-inline\">(C'_+,C'_-)</span> results, keeping the phase fixed by continuous rotation from zero?</p>",
    "choices": [
-    "<i>C'<sub>+</sub>=C<sub>+</sub></i> and <i>C'<sub>-</sub>=C<sub>-</sub></i>.",
-    "Both components become zero.",
-    "<i>C'<sub>+</sub>=C<sub>-</sub></i> and <i>C'<sub>-</sub>=C<sub>+</sub></i> with no phase consequence anywhere.",
-    "<i>C'<sub>+</sub>=C<sub>-</sub></i> and <i>C'<sub>-</sub>=-C<sub>+</sub></i>."
+    "<span class=\"fl-inline\">(C_+,C_-)</span>",
+    "<span class=\"fl-inline\">(C_+,-C_-)</span>",
+    "<span class=\"fl-inline\">(C_-,C_+)</span>",
+    "<span class=\"fl-inline\">(C_-,-C_+)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>What are the coefficients for a passive <i>90<sup>°</sup></i> rotation about <i>y</i>?</p>",
+   "prompt": "<p>In the same passive <span class=\"fl-inline\">y</span> convention, a rotation of the axes by <span class=\"fl-inline\">+\\pi/2</span> gives which ordered pair <span class=\"fl-inline\">(C'_+,C'_-)</span>?</p>",
    "choices": [
-    "<i>C'<sub>+</sub>=C<sub>+</sub>, C'<sub>-</sub>=C<sub>-</sub></i>.",
-    "<i>C'<sub>+</sub>=C<sub>+</sub>+C<sub>-</sub>, C'<sub>-</sub>=C<sub>+</sub>-C<sub>-</sub></i> without normalization.",
-    "<i>C'<sub>+</sub>=iC<sub>+</sub>, C'<sub>-</sub>=iC<sub>-</sub></i>.",
-    "<i>C'<sub>+</sub>=(C<sub>+</sub>+C<sub>-</sub>)/√(2), C'<sub>-</sub>=(-C<sub>+</sub>+C<sub>-</sub>)/√(2)</i>."
+    "<span class=\"fl-inline\">(C_+,C_-)</span>",
+    "<span class=\"fl-inline\">(C_++C_-,-C_++C_-)</span>",
+    "<span class=\"fl-inline\">(C_+-C_-,C_++C_-)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(C_++C_-,-C_++C_-)/\\sqrt2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>How is the inverse of <i>R<sub>y</sub>(θ)</i> obtained?</p>",
+   "prompt": "<p>Which matrix undoes a passive <span class=\"fl-inline\">y</span> rotation <span class=\"fl-inline\">R_y(\\theta)</span> for any real angle?</p>",
    "choices": [
-    "Square every matrix entry.",
-    "Replace <i>θ</i> by <i>-θ</i>, equivalently take <i>R<sub>y</sub></i><sup>†</sup>.",
-    "Replace amplitudes by probabilities.",
-    "Exchange rows without changing any signs."
+    "<span class=\"fl-inline\">R_y(\\theta)^2</span>",
+    "<span class=\"fl-inline\">R_y(-\\theta)</span>",
+    "<span class=\"fl-inline\">R_y(\\theta)^*</span>, with entrywise conjugation",
+    "<span class=\"fl-inline\">R_y(\\pi-\\theta)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Why do <i>x</i>-axis mixing coefficients contain <i>i</i> in the selected convention?</p>",
+   "prompt": "<p>Both off-diagonal entries of the passive <span class=\"fl-inline\">x</span> rotation are <span class=\"fl-inline\">i\\sin(\\alpha/2)</span>. What do the factors of <span class=\"fl-inline\">i</span> accomplish in this convention?</p>",
    "choices": [
-    "They make probabilities imaginary.",
-    "They signal loss of normalization.",
-    "They encode the relative phase associated with an azimuthal rotation distinct from the real <i>y</i>-axis mixing.",
-    "They can always be deleted independently from each entry."
+    "They give the two spin outcomes complex probabilities.",
+    "They decrease the column norms as the axis turns.",
+    "They give the mixing a phase different from that of the real <span class=\"fl-inline\">y</span> rotation while keeping the columns orthogonal.",
+    "They apply the same overall phase to the two-component state."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>What mathematical feature produces spinor half angles?</p>",
+   "prompt": "<p>What accounts for the half-angle in the rotation matrix of a spin-<span class=\"fl-inline\">1/2</span> state?</p>",
    "choices": [
-    "The apparatus measures half of every angle by calibration error.",
-    "The particle rotates at half the laboratory speed classically.",
-    "Probabilities are defined as square roots of angles.",
-    "Spin one-half is represented by <i>SU(2)</i>, which double-covers <i>SO(3)</i>."
+    "The physical direction of the spin rotates through half the applied angle.",
+    "A half-angle is required for every two-component classical vector.",
+    "The angle is halved only when changing from probabilities to amplitudes.",
+    "The spin projections are <span class=\"fl-inline\">\\pm\\hbar/2</span> and the spinor rotation group covers each spatial rotation twice."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For a pure state with Bloch vector <b><i>s</i></b>, what is <i>P(+</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>)</i>?</p>",
+   "prompt": "<p>A pure state has Bloch vector <span class=\"fl-inline\">\\mathbf s</span>. What is the probability of spin up along the unit direction <span class=\"fl-inline\">\\hat{\\mathbf a}</span>?</p>",
    "choices": [
-    "<i>[1+</i> <b><i>s</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>]/2</i>.",
-    "<b><i>s</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span> without a shift.",
-    "<i>[1-</i> <b><i>s</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>]/4</i>.",
-    "Always <i>1/2</i>."
+    "<span class=\"fl-inline\">(1+\\mathbf s\\cdot\\hat{\\mathbf a})/2</span>",
+    "<span class=\"fl-inline\">\\mathbf s\\cdot\\hat{\\mathbf a}</span>",
+    "<span class=\"fl-inline\">(1-\\mathbf s\\cdot\\hat{\\mathbf a})/2</span>",
+    "<span class=\"fl-inline\">(\\mathbf s\\cdot\\hat{\\mathbf a})^2</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Which spinor represents spin up along polar angles <i>θ,φ</i> in the symmetric convention?</p>",
+   "prompt": "<p>Write <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>. In the symmetric phase convention, which column describes spin up along polar angle <span class=\"fl-inline\">\\theta</span> and azimuth <span class=\"fl-inline\">\\phi</span>?</p>",
    "choices": [
-    "<i>(cos(θ/2)e<sup>−iφ/2</sup>, sin(θ/2)e<sup>iφ/2</sup>)</i>.",
-    "<i>(cosθ,sinθ)</i>.",
-    "<i>(e<sup>−iφ</sup>,e<sup>iφ</sup>)</i> without normalization.",
-    "<i>(1,1)</i> for every direction."
+    "<span class=\"fl-inline\">(ce^{-i\\phi/2},se^{i\\phi/2})^T</span>",
+    "<span class=\"fl-inline\">(ce^{i\\phi/2},se^{-i\\phi/2})^T</span>",
+    "<span class=\"fl-inline\">(ce^{-i\\phi},se^{i\\phi})^T</span>",
+    "<span class=\"fl-inline\">(se^{-i\\phi/2},ce^{i\\phi/2})^T</span>"
    ],
    "section": "6"
   },
