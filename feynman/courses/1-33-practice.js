@@ -3,11 +3,11 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>A plane electromagnetic wave propagates through an isotropic source-free region along <i>+z</i>. Which statement is required?</p>",
+   "prompt": "<p>A nonzero plane electromagnetic wave travels along <span class=\"fl-inline\">+z</span> in vacuum. Which statement is required?</p>",
    "choices": [
-    "Both <b><i>E</i></b> and <b><i>B</i></b> point along <i>z</i>.",
-    "Both fields are transverse to <i>z</i>, and <b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b>.",
-    "<b><i>E</i></b> may point along <i>z</i>, but <b><i>B</i></b> may not.",
+    "Both <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> point along <span class=\"fl-inline\">z</span>.",
+    "Both fields are transverse to <span class=\"fl-inline\">z</span> and mutually perpendicular.",
+    "<span class=\"fl-inline\">\\mathbf E</span> may point along <span class=\"fl-inline\">z</span>, but <span class=\"fl-inline\">\\mathbf B</span> may not.",
     "The electric field has only one allowed transverse direction."
    ],
    "section": "1"
@@ -15,21 +15,21 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What polarization is represented by the normalized Jones vector <i>(1,1)<sup>T</sup>/√(2)</i>?</p>",
+   "prompt": "<p>What polarization does the normalized Jones vector <span class=\"fl-inline\">(1,1)^{\\mathsf T}/\\sqrt2</span> represent in the <span class=\"fl-inline\">x,y</span> basis?</p>",
    "choices": [
     "Unpolarized",
     "Circular",
-    "Linear at <i>45°</i> to <i>x</i>",
-    "Elliptical with axes along <i>x,y</i>"
+    "Linear at <span class=\"fl-inline\">45^\\circ</span> to <span class=\"fl-inline\">x</span>",
+    "A nondegenerate ellipse with axes along <span class=\"fl-inline\">x,y</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>Under a fixed <i>e<sup>i(kz-ω t)</sup></i> convention, what can be concluded about <i>(1,i)<sup>T</sup>/√(2)</i>?</p>",
+   "prompt": "<p>With the time and propagation convention <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>, what does the Jones vector <span class=\"fl-inline\">(1,i)^{\\mathsf T}/\\sqrt2</span> represent?</p>",
    "choices": [
-    "It is circularly polarized; the handedness still depends on the stated viewing convention.",
+    "A circular state whose handedness label requires a viewing convention.",
     "It is linearly polarized because its component magnitudes are equal.",
     "It is unpolarized because one entry is imaginary.",
     "It has no electric component along <i>y</i>."
@@ -39,9 +39,9 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Multiplying an entire Jones vector by <i>e<sup>iφ</sup></i> does what?</p>",
+   "prompt": "<p>What happens to the polarization of a monochromatic beam if its entire Jones vector is multiplied by <span class=\"fl-inline\">e^{i\\alpha}</span> for real <span class=\"fl-inline\">\\alpha</span>?</p>",
    "choices": [
-    "Rotates every polarization ellipse through angle <i>φ</i>.",
+    "The polarization ellipse always rotates by <span class=\"fl-inline\">\\alpha</span>.",
     "Converts linear polarization to elliptical polarization.",
     "Changes only a global phase, leaving the polarization state unchanged.",
     "Makes a fully polarized beam unpolarized."
@@ -51,7 +51,7 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>Two nonzero transverse components have a stable relative phase of <i>π</i>. What is the polarization?</p>",
+   "prompt": "<p>Two orthogonal transverse components of one monochromatic wave have fixed nonzero magnitudes and relative phase <span class=\"fl-inline\">\\pi</span>. What is the polarization?</p>",
    "choices": [
     "Necessarily circular",
     "Linear",
@@ -63,7 +63,7 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A rotating ideal linear analyzer transmits the same intensity at every angle. Which conclusion is justified?</p>",
+   "prompt": "<p>For a nonzero stationary beam, a rotating ideal linear analyzer transmits the same intensity at every angle. Which conclusion is justified?</p>",
    "choices": [
     "The beam could be circular or unpolarized, so another measurement is required.",
     "The beam must be unpolarized.",

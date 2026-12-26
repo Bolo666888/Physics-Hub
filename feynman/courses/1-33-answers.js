@@ -2,7 +2,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Maxwell's equations require <b><i>E</i></b> <i>perpendicular to</i> <b><i>k</i></b>, <b><i>B</i></b> <i>perpendicular to</i> <b><i>k</i></b>, and <b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b> for this plane wave.</p><p><b>Diagnostic note.</b> \"Transverse\" constrains the field to a plane but does not select one line in that plane.</p>",
+  "why": "<p>For a plane wave in vacuum, the divergence equations give <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf E=\\mathbf k\\cdot\\mathbf B=0</span>. A wave traveling along <span class=\"fl-inline\">+z</span> therefore has no longitudinal field components. Faraday's law gives</p><span class=\"fl-display\">\\mathbf B=\\frac{\\hat{\\mathbf z}\\times\\mathbf E}{c}.</span><p>The cross product makes the two fields mutually perpendicular. Any electric polarization built from the <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> components can satisfy these conditions.</p>",
   "other": {
    "A": "<p>Longitudinal electric and magnetic fields are not the plane-wave solution in the stated isotropic source-free region.</p>",
    "C": "<p>In the stated setting the electric field, like the magnetic field, is transverse rather than parallel to propagation.</p>",
@@ -12,17 +12,17 @@ Feynman.add('1-33', 'answers', {
  "MCQ-02": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Equal positive real components are in phase, so their resultant is a fixed line with <i>tanψ=1</i>, hence <i>ψ=45°</i>.</p><p><b>Diagnostic note.</b> Equal amplitude does not imply circular polarization unless the relative phase is also <i>±π/2</i>.</p>",
+  "why": "<p>Both Jones entries are positive real numbers with the same magnitude. Taking the real field at <span class=\"fl-inline\">z=0</span> gives</p><span class=\"fl-display\">\\mathbf E(t)=\\frac{\\cos\\omega t}{\\sqrt2}(\\hat{\\mathbf x}+\\hat{\\mathbf y}).</span><p>The ratio <span class=\"fl-inline\">E_y/E_x</span> stays at one whenever the field is nonzero. The field reverses along the fixed line at <span class=\"fl-inline\">45^\\circ</span> to the <span class=\"fl-inline\">x</span> axis.</p>",
   "other": {
    "A": "<p>A definite Jones vector represents a fully polarized coherent state, not an unpolarized statistical mixture.</p>",
    "B": "<p>Circular polarization requires equal magnitudes and a quarter-cycle relative phase, absent here.</p>",
-   "D": "<p>Stable unequal phase is needed for a nondegenerate ellipse; here the ellipse collapses to a line.</p>"
+   "D": "<p>The two coordinates reach their maxima and zeros together. A nondegenerate ellipse requires a relative phase different from both zero and <span class=\"fl-inline\">\\pi</span> modulo a full turn.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Equal component magnitudes and a relative phase of <i>π/2</i> make the field endpoint trace a circle.</p><p><b>Diagnostic note.</b> The bare right/left name is withheld because viewing conventions differ; the circular classification is convention independent.</p>",
+  "why": "<p>At <span class=\"fl-inline\">z=0</span> multiply both Jones components by <span class=\"fl-inline\">e^{-i\\omega t}</span> and take the real part. The factor <span class=\"fl-inline\">i</span> in the second entry gives a positive sine.</p><span class=\"fl-display\">(E_x,E_y)=\\frac1{\\sqrt2}(\\cos\\omega t,\\sin\\omega t).</span><p>The squared length stays <span class=\"fl-inline\">1/2</span> as the field turns from <span class=\"fl-inline\">+x</span> toward <span class=\"fl-inline\">+y</span>. This is circular polarization. The apparent clockwise sense reverses when viewed from the opposite side.</p>",
   "other": {
    "B": "<p>Equal magnitudes yield a line only when relative phase is <i>0</i> or <i>π</i>.</p>",
    "C": "<p>An imaginary entry encodes phase; it does not signal randomness or loss of polarization.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>A common factor shifts the carrier phase or time origin while leaving amplitudes and relative phase unchanged.</p><p><b>Diagnostic note.</b> Ratios of Jones entries are unchanged under a nonzero common complex multiplier.</p>",
+  "why": "<p>Write the component phases as <span class=\"fl-inline\">\\phi_x</span> and <span class=\"fl-inline\">\\phi_y</span>. Multiplying by <span class=\"fl-inline\">e^{i\\alpha}</span> adds the same real angle to each, so</p><span class=\"fl-display\">(\\phi_y+\\alpha)-(\\phi_x+\\alpha)=\\phi_y-\\phi_x.</span><p>Both component magnitudes are unchanged. The tip of the physical field visits the same ellipse at shifted times. The global phase can matter in interference with a separate reference beam.</p>",
   "other": {
    "A": "<p>Rotation of the ellipse requires changing component relationships, not multiplying both by one common phase.</p>",
    "B": "<p>Linear-to-elliptical conversion requires a relative phase change between entries.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>With relative phase <i>π</i>, one component is always a fixed negative multiple of the other, so the endpoint follows a line.</p><p><b>Diagnostic note.</b> Linear states occur for both in-phase and antiphase component pairs.</p>",
+  "why": "<p>With stable positive amplitudes <span class=\"fl-inline\">A,B</span> and relative phase <span class=\"fl-inline\">\\pi</span>, the real fields at a fixed point can be written</p><span class=\"fl-display\">E_x=A\\cos\\omega t,\\qquad E_y=-B\\cos\\omega t.</span><p>Eliminating the time gives <span class=\"fl-inline\">E_y=-(B/A)E_x</span>. The endpoint follows a line of negative slope regardless of the amplitude ratio. An in-phase pair would give a line of positive slope.</p>",
   "other": {
    "A": "<p>Circular polarization requires a quarter-cycle phase and equal magnitudes, not an antiphase relation.</p>",
    "C": "<p>A stable relative phase specifies a fully polarized state rather than an unpolarized ensemble.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Circular light and ideal unpolarized light both give angle-independent transmission through a linear analyzer, though for different reasons.</p><p><b>Diagnostic note.</b> A quarter-wave plate plus analyzer, or a full Stokes measurement, separates circular from unpolarized input.</p>",
+  "why": "<p>Project the normalized circular state onto a real linear analyzer axis at angle <span class=\"fl-inline\">\\theta</span>. Its transmitted fraction is</p><span class=\"fl-display\">\\frac12|\\cos\\theta+i\\sin\\theta|^2=\\frac12.</span><p>An equal incoherent mixture of <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> linear states gives <span class=\"fl-inline\">(\\cos^2\\theta+\\sin^2\\theta)/2</span> as well. Insert a quarter-wave plate before the analyzer. Circular input then becomes linear with a dark analyzer setting, while unpolarized light stays unpolarized.</p>",
   "other": {
    "B": "<p>The observation is consistent with unpolarized light but does not uniquely establish it.</p>",
    "C": "<p>Circular light is also consistent, but the observation alone does not require circularity.</p>",
