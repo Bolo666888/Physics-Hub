@@ -107,7 +107,7 @@ Feynman.add('3-12', 'lessons', [
     "heading": "Self-check - Removing the transverse coupling",
     "kind": "check",
     "body": "<p>Keep only <span class=\"fl-inline\">H_z=A\\sigma_{ez}\\sigma_{pz}</span> with <span class=\"fl-inline\">A&gt;0</span>. How many states have each energy now? Would an initial <span class=\"fl-inline\">|+-\\rangle</span> still acquire a <span class=\"fl-inline\">|-+\\rangle</span> amplitude?</p>",
-    "answer": "<p>In product order <span class=\"fl-inline\">H_z=A\\operatorname{diag}(1,-1,-1,1)</span>. The parallel pair has energy <span class=\"fl-inline\">A</span> and the antiparallel pair has energy <span class=\"fl-inline\">-A</span>. Each level is twice degenerate.</p><p>The initial state evolves as <span class=\"fl-inline\">e^{iAt/\\hbar}|+-\\rangle</span>. The off-diagonal <span class=\"fl-inline\">2A</span> terms that exchanged the spin labels are gone, so the opposite arrangement remains empty.</p>"
+    "answer": "<p>Each product ket is already an eigenstate. In the order <span class=\"fl-inline\">|++\\rangle,|+-\\rangle,|-+\\rangle,|--\\rangle</span>, multiply the two <span class=\"fl-inline\">z</span> signs.</p><span class=\"fl-display\">H_z=A\\operatorname{diag}(1,-1,-1,1).</span><p>Both parallel states have energy <span class=\"fl-inline\">A</span> and both antiparallel states have energy <span class=\"fl-inline\">-A</span>. Equal energy alone does not transfer population between the two antiparallel states.</p><span class=\"fl-display\">e^{-iH_zt/\\hbar}|+-\\rangle=e^{iAt/\\hbar}|+-\\rangle.</span><p>Without the transverse terms the off-diagonal coupling <span class=\"fl-inline\">2A</span> has disappeared, so the amplitude for <span class=\"fl-inline\">|-+\\rangle</span> stays zero.</p>"
    }
   ]
  },
