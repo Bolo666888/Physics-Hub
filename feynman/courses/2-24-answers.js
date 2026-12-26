@@ -2,42 +2,82 @@ Feynman.add('2-24', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Combining the two lossless line equations gives <span class=\"fl-inline\">V_{zz}=L'C'V_{tt}</span>. Comparing with the wave equation fixes <span class=\"fl-inline\">v=1/\\sqrt{L'C'}</span>. For one forward wave the ratio <span class=\"fl-inline\">V/I=L'v</span> then gives <span class=\"fl-inline\">Z_0=\\sqrt{L'/C'}</span>.</p>"
+  "why": "<p>Combining the two lossless line equations gives <span class=\"fl-inline\">V_{zz}=L'C'V_{tt}</span>. Comparing with the wave equation fixes <span class=\"fl-inline\">v=1/\\sqrt{L'C'}</span>. For one forward wave the ratio <span class=\"fl-inline\">V/I=L'v</span> then gives <span class=\"fl-inline\">Z_0=\\sqrt{L'/C'}</span>.</p>",
+  "other": {
+   "B": "<p>The square root of <span class=\"fl-inline\">L'C'</span> measures delay per unit length. The product <span class=\"fl-inline\">L'C'</span> has dimensions of inverse speed squared.</p>",
+   "C": "<p><span class=\"fl-inline\">L'/C'</span> has units of ohms squared. The expression assigned to impedance here actually gives the speed.</p>",
+   "D": "<p>A lossless line has zero series resistance but a finite traveling-wave voltage-to-current ratio. The speed also depends on the filling medium.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>A forward wave has real <span class=\"fl-inline\">Z_0</span> and carries power <span class=\"fl-inline\">V_{\\rm rms}^2/Z_0</span>. The energized length of a previously empty line keeps growing. The source’s work goes into the electric and magnetic fields of that new length.</p>"
+  "why": "<p>A forward wave has real <span class=\"fl-inline\">Z_0</span> and carries power <span class=\"fl-inline\">V_{\\rm rms}^2/Z_0</span>. The energized length of a previously empty line keeps growing. The source’s work goes into the electric and magnetic fields of that new length.</p>",
+  "other": {
+   "A": "<p>The ideal conductors can have zero dc resistance. The real ratio <span class=\"fl-inline\">V/I</span> describes a traveling wave transporting energy.</p>",
+   "C": "<p>The line stores electric and magnetic energy without converting them into heat. The energized region expands with time.</p>",
+   "D": "<p>Zero current would give zero input power. A forward wave carries current in phase with its voltage.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>For a load <span class=\"fl-inline\">Z_L</span> the voltage reflection coefficient is <span class=\"fl-inline\">\\Gamma=(Z_L-Z_0)/(Z_L+Z_0)</span>. At <span class=\"fl-inline\">Z_L=Z_0</span> the incident wave alone supplies the required voltage and current. The numerator vanishes.</p>"
+  "why": "<p>For a load <span class=\"fl-inline\">Z_L</span> the voltage reflection coefficient is <span class=\"fl-inline\">\\Gamma=(Z_L-Z_0)/(Z_L+Z_0)</span>. At <span class=\"fl-inline\">Z_L=Z_0</span> the incident wave alone supplies the required voltage and current. The numerator vanishes.</p>",
+  "other": {
+   "A": "<p>The open end requires the reflected current to cancel the incident current. That requires a reflected voltage equal to the incident voltage.</p>",
+   "B": "<p>A short forces the total voltage to vanish. The reflected voltage must be opposite to the incident one.</p>",
+   "C": "<p>For <span class=\"fl-inline\">Z_L=iX</span> and real <span class=\"fl-inline\">Z_0</span>, the numerator and denominator of the reflection coefficient have equal magnitudes. All the incident power is reflected.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>An open end carries zero total current. A backward wave contributes <span class=\"fl-inline\">-V_-/Z_0</span> to the current, so cancellation requires <span class=\"fl-inline\">V_-=V_+</span>. The end voltage doubles and the voltage reflection coefficient is <span class=\"fl-inline\">+1</span>.</p>"
+  "why": "<p>An open end carries zero total current. A backward wave contributes <span class=\"fl-inline\">-V_-/Z_0</span> to the current, so cancellation requires <span class=\"fl-inline\">V_-=V_+</span>. The end voltage doubles and the voltage reflection coefficient is <span class=\"fl-inline\">+1</span>.</p>",
+  "other": {
+   "B": "<p>A voltage reflection of <span class=\"fl-inline\">-1</span> cancels the voltage at the end. That is the short-circuit condition.</p>",
+   "C": "<p>A zero reflected wave leaves nonzero current at the end. An open circuit requires the incident and reflected currents to cancel.</p>",
+   "D": "<p>A quarter-cycle phase shift would leave a nonzero current. At the open end the voltage waves must have the same phase.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>At a perfectly conducting wall the electric field parallel to the surface vanishes. Surface charge can support a normal component. The mode pattern has to satisfy the tangential condition everywhere on the metal.</p>"
+  "why": "<p>At a perfectly conducting wall the electric field parallel to the surface vanishes. Surface charge can support a normal component. The mode pattern has to satisfy the tangential condition everywhere on the metal.</p>",
+  "other": {
+   "B": "<p>A surface charge can terminate the normal electric field at the wall. The forbidden component lies along the conducting surface.</p>",
+   "C": "<p>Tangential magnetic fields can drive surface currents, and the hollow interior can support magnetic fields throughout a propagating mode.</p>",
+   "D": "<p>Phase can advance along the guide while the tangential electric field at each wall remains zero.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Let the broad dimension be <span class=\"fl-inline\">a&gt;b</span>. The smallest nonzero transverse wave number is <span class=\"fl-inline\">\\pi/a</span>, obtained with one half-wave across <span class=\"fl-inline\">a</span> and no variation across <span class=\"fl-inline\">b</span>. This is <span class=\"fl-inline\">\\mathrm{TE}_{10}</span>. A TM mode needs both transverse indices to be nonzero.</p>"
+  "why": "<p>Let the broad dimension be <span class=\"fl-inline\">a&gt;b</span>. The smallest nonzero transverse wave number is <span class=\"fl-inline\">\\pi/a</span>, obtained with one half-wave across <span class=\"fl-inline\">a</span> and no variation across <span class=\"fl-inline\">b</span>. This is <span class=\"fl-inline\">\\mathrm{TE}_{10}</span>. A TM mode needs both transverse indices to be nonzero.</p>",
+  "other": {
+   "A": "<p>Zero transverse indices would require a nontrivial mode with zero cutoff. A hollow single-conductor guide has no such TEM solution.</p>",
+   "C": "<p>A TM mode needs a longitudinal electric field that vanishes on every side wall. Both zero indices make that field identically zero.</p>",
+   "D": "<p>The zero second index makes one sine factor in <span class=\"fl-inline\">E_z</span> vanish throughout the guide. The lowest TM pattern needs both indices positive.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> pattern fits one transverse half-wave across the broad width <span class=\"fl-inline\">a</span>. At cutoff there is no axial phase advance. Thus the vacuum wavelength is <span class=\"fl-inline\">2a</span> and <span class=\"fl-inline\">f_c=c/(2a)</span>.</p>"
+  "why": "<p>The <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> pattern fits one transverse half-wave across the broad width <span class=\"fl-inline\">a</span>. At cutoff there is no axial phase advance. Thus the vacuum wavelength is <span class=\"fl-inline\">2a</span> and <span class=\"fl-inline\">f_c=c/(2a)</span>.</p>",
+  "other": {
+   "A": "<p>Multiplying speed by a length gives area per time. Frequency needs speed divided by a length.</p>",
+   "C": "<p>This has units of time. The period at cutoff is <span class=\"fl-inline\">2a/c</span>, with its reciprocal giving the frequency.</p>",
+   "D": "<p>This fits a full wavelength across <span class=\"fl-inline\">a</span>. The first transverse pattern fits only half of one.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 7,
-  "why": "<p>In an empty guide <span class=\"fl-inline\">\\beta^2=(\\omega/c)^2-k_c^2</span>. The positive forward propagation constant is real and nonzero when <span class=\"fl-inline\">\\omega&gt;ck_c=\\omega_c</span>. At equality it is zero, and below it the field is evanescent.</p>"
+  "why": "<p>In an empty guide <span class=\"fl-inline\">\\beta^2=(\\omega/c)^2-k_c^2</span>. The positive forward propagation constant is real and nonzero when <span class=\"fl-inline\">\\omega&gt;ck_c=\\omega_c</span>. At equality it is zero, and below it the field is evanescent.</p>",
+  "other": {
+   "B": "<p>At zero frequency the squared axial wave number is <span class=\"fl-inline\">-k_c^2</span>. It cannot give a nonzero real propagation constant.</p>",
+   "C": "<p>Below cutoff <span class=\"fl-inline\">\\beta^2</span> is negative, so the axial dependence is exponential.</p>",
+   "D": "<p>A nonzero transverse wave number leaves a real axial component whenever the free-space wave number exceeds it.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "D",

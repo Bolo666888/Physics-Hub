@@ -3,24 +3,24 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>What are the lossless line wave speed and characteristic impedance?</p>",
+   "prompt": "<p>A uniform lossless line has inductance <span class=\"fl-inline\">L'</span> and capacitance <span class=\"fl-inline\">C'</span> per unit length. What are its wave speed <span class=\"fl-inline\">v</span> and characteristic impedance <span class=\"fl-inline\">Z_0</span>?</p>",
    "choices": [
-    "<i>v=1/√(L'C')</i> and <i>Z<sub>0</sub>=√(L'/C')</i>.",
-    "<i>v=√(L'C')</i> and <i>Z<sub>0</sub>=L'C'</i>.",
-    "<i>v=L'/C'</i> and <i>Z<sub>0</sub>=1/√(L'C')</i>.",
-    "<i>v=c</i> and <i>Z<sub>0</sub>=0</i> for every geometry."
+    "<span class=\"fl-inline\">v=1/\\sqrt{L'C'}</span>, <span class=\"fl-inline\">Z_0=\\sqrt{L'/C'}</span>",
+    "<span class=\"fl-inline\">v=\\sqrt{L'C'}</span>, <span class=\"fl-inline\">Z_0=L'C'</span>",
+    "<span class=\"fl-inline\">v=L'/C'</span>, <span class=\"fl-inline\">Z_0=1/\\sqrt{L'C'}</span>",
+    "<span class=\"fl-inline\">v=c</span>, <span class=\"fl-inline\">Z_0=0</span> for every line"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Why can a semi-infinite lossless line absorb positive input power?</p>",
+   "prompt": "<p>How can a semi-infinite lossless line initially at rest accept positive average power from a sinusoidal source?</p>",
    "choices": [
     "Its characteristic impedance is hidden direct-current resistance.",
     "Energy propagates indefinitely away from the source.",
-    "Energy is destroyed at every point.",
-    "Current vanishes everywhere."
+    "The line dissipates energy continuously in its distributed capacitance.",
+    "A voltage wave carries power even when the line current is zero."
    ],
    "section": "1"
   },
@@ -63,12 +63,12 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What is the dominant rectangular-guide mode when the broad side is largest?</p>",
+   "prompt": "<p>An empty rectangular conducting guide has width <span class=\"fl-inline\">a</span> along <span class=\"fl-inline\">x</span> and height <span class=\"fl-inline\">b&lt;a</span> along <span class=\"fl-inline\">y</span>. Which mode has the lowest cutoff?</p>",
    "choices": [
-    "TE00.",
-    "TE10.",
-    "TM00.",
-    "TM10."
+    "<span class=\"fl-inline\">\\mathrm{TE}_{00}</span>",
+    "<span class=\"fl-inline\">\\mathrm{TE}_{10}</span>",
+    "<span class=\"fl-inline\">\\mathrm{TM}_{00}</span>",
+    "<span class=\"fl-inline\">\\mathrm{TM}_{10}</span>"
    ],
    "section": "2"
   },
@@ -77,10 +77,10 @@ Feynman.add('2-24', 'practice', {
    "page": 5,
    "prompt": "<p>In a vacuum rectangular guide of broad width <span class=\"fl-inline\">a</span>, what is the ordinary cutoff frequency of <span class=\"fl-inline\">\\mathrm{TE}_{10}</span>?</p>",
    "choices": [
-    "<i>f<sub>c</sub>=2ac</i>.",
-    "<i>f<sub>c</sub>=c/(2a)</i>.",
-    "<i>f<sub>c</sub>=a/(2c)</i>.",
-    "<i>f<sub>c</sub>=c/a<sup>2</sup></i>."
+    "<span class=\"fl-inline\">f_c=2ac</span>",
+    "<span class=\"fl-inline\">f_c=c/(2a)</span>",
+    "<span class=\"fl-inline\">f_c=a/(2c)</span>",
+    "<span class=\"fl-inline\">f_c=c/a</span>"
    ],
    "section": "3"
   },
