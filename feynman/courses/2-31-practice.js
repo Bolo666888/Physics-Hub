@@ -101,9 +101,9 @@ Feynman.add('2-31', 'practice', {
    "page": 5,
    "prompt": "<p>What is the inertia tensor of point masses about an origin?</p>",
    "choices": [
-    "<i>I<sub>ij</sub>=Σ<sub>a</sub> m<sub>a</sub>r<sub>a,i</sub>r<sub>a,j</sub></i> only.",
-    "<i>I<sub>ij</sub>=Σ<sub>a</sub> m<sub>a</sub>(r<sub>a</sub><sup>2</sup>δ<sub>ij</sub>-r<sub>a,i</sub>r<sub>a,j</sub>)</i>.",
-    "<i>I<sub>ij</sub>=mδ<sub>ij</sub></i> for every body.",
+    "<span class=\"fl-inline\">I_{ij}=\\sum_a m_a r_{a,i}r_{a,j}</span>",
+    "<span class=\"fl-inline\">I_{ij}=\\sum_a m_a(r_a^2\\delta_{ij}-r_{a,i}r_{a,j})</span>",
+    "<span class=\"fl-inline\">I_{ij}=m\\delta_{ij}</span> for every body.",
     "A direction-independent scalar."
    ],
    "section": "4"
@@ -111,7 +111,7 @@ Feynman.add('2-31', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>When can <b><i>L</i></b> fail to align with <b><i>ω</i></b>?</p>",
+   "prompt": "<p>For a rigid body with nonzero angular momentum, when can <span class=\"fl-inline\">\\mathbf L</span> fail to align with <span class=\"fl-inline\">\\boldsymbol\\omega</span>?</p>",
    "choices": [
     "When the angular velocity has components along principal axes with unequal moments.",
     "Never for a rigid body.",
@@ -137,8 +137,8 @@ Feynman.add('2-31', 'practice', {
    "page": 6,
    "prompt": "<p>How does an axial vector transform under an improper orthogonal transformation?</p>",
    "choices": [
-    "<b><i>c</i></b> <i>'=det(R)R</i> <b><i>c</i></b>.",
-    "<b><i>c</i></b> <i>'=R</i> <b><i>c</i></b> with no qualification.",
+    "<span class=\"fl-inline\">\\mathbf c'=\\det(R)R\\mathbf c</span>",
+    "<span class=\"fl-inline\">\\mathbf c'=R\\mathbf c</span> with no qualification.",
     "It always vanishes.",
     "It transforms as a scalar."
    ],
@@ -147,7 +147,7 @@ Feynman.add('2-31', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>In the convention <i>t<sub>i</sub>=σ<sub>ij</sub>n<sub>j</sub></i>, what does the second stress index label?</p>",
+   "prompt": "<p>In the convention <span class=\"fl-inline\">t_i=\\sum_j\\sigma_{ij}n_j</span>, what does the second stress index label?</p>",
    "choices": [
     "The traction-force component.",
     "The surface-normal component.",
@@ -185,10 +185,10 @@ Feynman.add('2-31', 'practice', {
    "page": 7,
    "prompt": "<p>What stress tensor represents hydrostatic pressure with tension-positive sign?</p>",
    "choices": [
-    "<i>σ<sub>ij</sub>=p<sub>i</sub> p<sub>j</sub></i>.",
-    "<i>σ<sub>ij</sub>=0</i> for nonzero pressure.",
-    "<i>σ<sub>ij</sub>=pε<sub>ijk</sub></i>.",
-    "<i>σ<sub>ij</sub>=-pδ<sub>ij</sub></i>."
+    "<span class=\"fl-inline\">\\sigma_{ij}=p_i p_j</span>",
+    "<span class=\"fl-inline\">\\sigma_{ij}=0</span> for nonzero pressure.",
+    "<span class=\"fl-inline\">\\sigma_{ij}=p\\epsilon_{ijk}</span>",
+    "<span class=\"fl-inline\">\\sigma_{ij}=-p\\delta_{ij}</span>"
    ],
    "section": "6"
   },

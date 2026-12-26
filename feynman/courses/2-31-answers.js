@@ -82,42 +82,82 @@ Feynman.add('2-31', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Rigid rotation gives each mass velocity <span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf r_a</span>. Expand the angular momentum of one mass using a triple product.</p><span class=\"fl-display\">\\mathbf r\\times(\\boldsymbol\\omega\\times\\mathbf r)=r^2\\boldsymbol\\omega-\\mathbf r(\\mathbf r\\cdot\\boldsymbol\\omega)</span><p>Multiply by <span class=\"fl-inline\">m_a</span> and sum over the masses. The coefficient of <span class=\"fl-inline\">\\omega_j</span> in <span class=\"fl-inline\">L_i</span> is <span class=\"fl-inline\">\\sum_a m_a(r_a^2\\delta_{ij}-r_{a,i}r_{a,j})</span>. For <span class=\"fl-inline\">i=j=z</span> this reduces to <span class=\"fl-inline\">\\sum_a m_a(x_a^2+y_a^2)</span>, the familiar axial moment.</p>"
+  "why": "<p>Rigid rotation gives each mass velocity <span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf r_a</span>. Expand the angular momentum of one mass using a triple product.</p><span class=\"fl-display\">\\mathbf r\\times(\\boldsymbol\\omega\\times\\mathbf r)=r^2\\boldsymbol\\omega-\\mathbf r(\\mathbf r\\cdot\\boldsymbol\\omega)</span><p>Multiply by <span class=\"fl-inline\">m_a</span> and sum over the masses. The coefficient of <span class=\"fl-inline\">\\omega_j</span> in <span class=\"fl-inline\">L_i</span> is <span class=\"fl-inline\">\\sum_a m_a(r_a^2\\delta_{ij}-r_{a,i}r_{a,j})</span>. For <span class=\"fl-inline\">i=j=z</span> this reduces to <span class=\"fl-inline\">\\sum_a m_a(x_a^2+y_a^2)</span>, the familiar axial moment.</p>",
+  "other": {
+   "A": "<p>A mass on the rotation axis should contribute zero about that axis. This expression counts its axial coordinate squared instead.</p>",
+   "C": "<p>A moment of inertia carries two powers of length. The mass alone leaves the distance to the rotation axis unspecified.</p>",
+   "D": "<p>Moving a mass along one axis can increase the moment about a perpendicular axis without changing the moment about the first.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>In principal coordinates <span class=\"fl-inline\">L_i=I_i\\omega_i</span>. For alignment there must be one factor relating all nonzero pairs of components. If two occupied axes have different moments, their component ratios differ, so the vectors cannot be parallel.</p>"
+  "why": "<p>In principal coordinates <span class=\"fl-inline\">L_i=I_i\\omega_i</span>. For alignment there must be one factor relating all nonzero pairs of components. If two occupied axes have different moments, their component ratios differ, so the vectors cannot be parallel.</p>",
+  "other": {
+   "B": "<p>A rigid body can rotate about an oblique axis. Multiplication by unequal principal moments then changes the direction.</p>",
+   "C": "<p>At rest both vectors vanish and neither specifies a direction. Misalignment can occur during actual rotation.</p>",
+   "D": "<p>A spherically symmetric mass distribution has equal principal moments and multiplies every angular velocity by the same scalar.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Antisymmetry gives <span class=\"fl-inline\">A_{ii}=0</span> and <span class=\"fl-inline\">A_{ji}=-A_{ij}</span>. Only one number from each of the pairs <span class=\"fl-inline\">xy</span>, <span class=\"fl-inline\">yz</span> and <span class=\"fl-inline\">zx</span> is free. Equivalently there are <span class=\"fl-inline\">3(3-1)/2=3</span> independent components.</p>"
+  "why": "<p>Antisymmetry gives <span class=\"fl-inline\">A_{ii}=0</span> and <span class=\"fl-inline\">A_{ji}=-A_{ij}</span>. Only one number from each of the pairs <span class=\"fl-inline\">xy</span>, <span class=\"fl-inline\">yz</span> and <span class=\"fl-inline\">zx</span> is free. Equivalently there are <span class=\"fl-inline\">3(3-1)/2=3</span> independent components.</p>",
+  "other": {
+   "A": "<p>Nine entries are free only before imposing any symmetry. Each diagonal entry here equals its own negative.</p>",
+   "B": "<p>Six is the count for a symmetric tensor, which allows three independent diagonal entries.</p>",
+   "D": "<p>One independent pair would exhaust a two-dimensional array. In three dimensions there are three coordinate planes.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 8,
-  "why": "<p>A cross product carries an orientation. For an orthogonal <span class=\"fl-inline\">R</span>, <span class=\"fl-inline\">(R\\mathbf a)\\times(R\\mathbf b)=\\det(R)R(\\mathbf a\\times\\mathbf b)</span>. A reflection has determinant <span class=\"fl-inline\">-1</span>, so the axial-vector rule contains one extra sign.</p>"
+  "why": "<p>A cross product carries an orientation. For an orthogonal <span class=\"fl-inline\">R</span>, <span class=\"fl-inline\">(R\\mathbf a)\\times(R\\mathbf b)=\\det(R)R(\\mathbf a\\times\\mathbf b)</span>. A reflection has determinant <span class=\"fl-inline\">-1</span>, so the axial-vector rule contains one extra sign.</p>",
+  "other": {
+   "B": "<p>This rule applies to polar vectors. A reflection reverses handedness and introduces an extra sign in a cross product.</p>",
+   "C": "<p>An orthogonal transformation preserves the magnitude of an axial vector. Reflection cannot reduce a nonzero vector to zero.</p>",
+   "D": "<p>Under proper rotations the components of an axial vector still mix like those of any ordinary vector.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 9,
-  "why": "<p>In <span class=\"fl-inline\">t_i=\\sum_j\\sigma_{ij}n_j</span>, take the outward unit normal to be <span class=\"fl-inline\">\\hat{\\mathbf y}</span>. Then <span class=\"fl-inline\">n_y=1</span> and only column <span class=\"fl-inline\">y</span> survives. That column lists all three traction components on the face normal to <span class=\"fl-inline\">y</span>.</p>"
+  "why": "<p>In <span class=\"fl-inline\">t_i=\\sum_j\\sigma_{ij}n_j</span>, take the outward unit normal to be <span class=\"fl-inline\">\\hat{\\mathbf y}</span>. Then <span class=\"fl-inline\">n_y=1</span> and only column <span class=\"fl-inline\">y</span> survives. That column lists all three traction components on the face normal to <span class=\"fl-inline\">y</span>.</p>",
+  "other": {
+   "A": "<p>The free index <span class=\"fl-inline\">i</span> selects the component of the resulting traction. The summed index <span class=\"fl-inline\">j</span> selects which face contributes.</p>",
+   "C": "<p>The formula uses three spatial directions for each index. Time can enter through the values of the stress components.</p>",
+   "D": "<p>Rank counts the number of indices. The value of <span class=\"fl-inline\">j</span> instead runs through the three normal directions.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>If the tetrahedron has size <span class=\"fl-inline\">h</span>, a bounded body force per volume contributes order <span class=\"fl-inline\">h^3</span>. Face tractions contribute order <span class=\"fl-inline\">h^2</span>. Dividing the momentum balance by face area and letting <span class=\"fl-inline\">h</span> tend to zero removes both the bounded body force and the inertia term.</p>"
+  "why": "<p>If the tetrahedron has size <span class=\"fl-inline\">h</span>, a bounded body force per volume contributes order <span class=\"fl-inline\">h^3</span>. Face tractions contribute order <span class=\"fl-inline\">h^2</span>. Dividing the momentum balance by face area and letting <span class=\"fl-inline\">h</span> tend to zero removes both the bounded body force and the inertia term.</p>",
+  "other": {
+   "A": "<p>A finite gravitational force per volume is allowed. Its total force decreases faster with size than the leading surface forces.</p>",
+   "B": "<p>Stress has dimensions of force per area. Multiplying by a face area gives the force in the balance.</p>",
+   "D": "<p>The four faces are essential. Three coordinate faces determine the traction on the inclined fourth face.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The shear tractions on opposite faces produce a torque proportional to <span class=\"fl-inline\">(\\sigma_{yx}-\\sigma_{xy})</span> times the element volume. With no independent couples or intrinsic angular momentum, the leading torque must vanish. The same argument about each axis gives <span class=\"fl-inline\">\\sigma_{ij}=\\sigma_{ji}</span>.</p>"
+  "why": "<p>The shear tractions on opposite faces produce a torque proportional to <span class=\"fl-inline\">(\\sigma_{yx}-\\sigma_{xy})</span> times the element volume. With no independent couples or intrinsic angular momentum, the leading torque must vanish. The same argument about each axis gives <span class=\"fl-inline\">\\sigma_{ij}=\\sigma_{ji}</span>.</p>",
+  "other": {
+   "A": "<p>Uniform unequal shear components can have zero divergence while exerting a net torque on a small element.</p>",
+   "C": "<p>A coordinate change cannot remove an antisymmetric part with nonzero magnitude. Physical torque balance supplies the missing condition.</p>",
+   "D": "<p>Pressure fixes only the isotropic part of stress. Symmetry must also hold for the shear components in an ordinary continuum.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 10,
-  "why": "<p>On every oriented face pressure supplies an inward traction of magnitude <span class=\"fl-inline\">p</span> per unit area. A linear map sending each unit normal <span class=\"fl-inline\">\\mathbf n</span> to <span class=\"fl-inline\">-p\\mathbf n</span> is <span class=\"fl-inline\">-pI</span>. Its diagonal entries are negative for positive pressure in the tension-positive convention.</p>"
+  "why": "<p>On every oriented face pressure supplies an inward traction of magnitude <span class=\"fl-inline\">p</span> per unit area. A linear map sending each unit normal <span class=\"fl-inline\">\\mathbf n</span> to <span class=\"fl-inline\">-p\\mathbf n</span> is <span class=\"fl-inline\">-pI</span>. Its diagonal entries are negative for positive pressure in the tension-positive convention.</p>",
+  "other": {
+   "A": "<p>Pressure is a scalar. An outer product of one vector would supply a preferred axis and could not press on every face equally.</p>",
+   "B": "<p>A zero tensor gives zero traction on every face, including a face immersed in fluid under positive pressure.</p>",
+   "C": "<p>The alternating symbol has a third free index here. Pressure must map each face normal directly to a parallel inward traction.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "A",
