@@ -702,28 +702,28 @@ Feynman.add('1-36', 'practice', {
    "id": "FRQ-15",
    "page": 17,
    "title": "Compound versus camera eye",
-   "prompt": "<p><b>(a) (3 points)</b> Compare image formation and sampling in the two designs.</p><p><b>(b) (3 points)</b> Compare volume, field of view, diffraction, and receptor constraints at insect scale.</p><p><b>(c) (3 points)</b> Explain why \"the insect should evolve a tiny human eye\" is incomplete reasoning.</p><p><b>(d) (3 points)</b> Propose an engineering task for which a compound-inspired sensor is advantageous.</p>",
+   "prompt": "<p>Compare a compound eye with a single-aperture camera eye at insect scale.</p><p><b>(a) (3 points)</b> Explain how each forms and samples its image.</p><p><b>(b) (3 points)</b> Compare volume, field of view, diffraction and receptor constraints.</p><p><b>(c) (3 points)</b> Why would shrinking a human eye to insect size change its optical performance?</p><p><b>(d) (3 points)</b> Propose an engineering task where a compound design would have an advantage.</p>",
    "section": "5"
   },
   {
    "id": "FRQ-16",
    "page": 17,
    "title": "Vertebrate and cephalopod eyes",
-   "prompt": "<p><b>(a) (3 points)</b> List the convergent camera-eye components.</p><p><b>(b) (3 points)</b> Compare retinal orientation and optic-nerve exit.</p><p><b>(c) (3 points)</b> Explain consequences for blind spots without calling either design perfect.</p><p><b>(d) (3 points)</b> Propose comparative measurements of optics, receptor sampling, and behavior.</p>",
+   "prompt": "<p>Compare the camera-type eyes of a vertebrate and a cephalopod.</p><p><b>(a) (3 points)</b> List the optical components and functions they have in common.</p><p><b>(b) (3 points)</b> Compare receptor orientation and the route of the output fibers.</p><p><b>(c) (3 points)</b> Explain the consequences for blind spots and the limits of using this feature to rank the designs.</p><p><b>(d) (3 points)</b> Propose comparative measurements of optics, receptor sampling and behavior.</p>",
    "section": "5"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Spike code",
-   "prompt": "<p>A recorded axon fires <i>18</i> spikes in the first <i>0.20 s</i> after light onset and <i>12</i> spikes in the next <i>1.0 s</i>.</p><p><b>(a) (3 points)</b> Calculate both average rates.</p><p><b>(b) (3 points)</b> Interpret the change.</p><p><b>(c) (3 points)</b> Explain why spike height is not an analog brightness scale.</p><p><b>(d) (3 points)</b> Name four other coding variables or population measures.</p>",
+   "prompt": "<p>A recorded axon gives 18 spikes in the first <span class=\"fl-inline\">0.20\\,\\mathrm s</span> after light onset and 12 spikes in the next <span class=\"fl-inline\">1.0\\,\\mathrm s</span>. Assume the measured illumination remains steady after onset.</p><p><b>(a) (3 points)</b> Calculate both average rates.</p><p><b>(b) (3 points)</b> Interpret the change.</p><p><b>(c) (3 points)</b> Explain why spike height is not an analog brightness scale.</p><p><b>(d) (3 points)</b> Name four other coding variables or population measures.</p>",
    "section": "6"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Lateral inhibition",
-   "prompt": "<p>For a five-unit line, excitation is <i>e=(10,10,10,0,0)</i>. Let each unit receive inhibition <i>0.20</i> times each immediate neighbor's excitation; absent neighbors contribute zero.</p><p><b>(a) (3 points)</b> Calculate all five linear outputs.</p><p><b>(b) (3 points)</b> Apply zero-floor rectification.</p><p><b>(c) (3 points)</b> Identify the enhanced or suppressed boundary signals.</p><p><b>(d) (3 points)</b> State limitations of this model for a real retina.</p>",
+   "prompt": "<p>For a line of five units the excitation vector is <span class=\"fl-inline\">\\mathbf e=(10,10,10,0,0)</span>. Each immediate neighbor inhibits a unit by <span class=\"fl-inline\">0.20</span> times that neighbor's excitation. Missing neighbors contribute zero.</p><p><b>(a) (3 points)</b> Calculate all five linear outputs.</p><p><b>(b) (3 points)</b> Apply zero-floor rectification.</p><p><b>(c) (3 points)</b> Identify the enhanced or suppressed boundary signals.</p><p><b>(d) (3 points)</b> State limitations of this model for a real retina.</p>",
    "section": "6"
   },
   {
