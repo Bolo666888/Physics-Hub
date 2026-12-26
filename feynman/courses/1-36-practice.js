@@ -471,24 +471,24 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>For a circular pupil, the diffraction angle is approximately proportional to</p>",
+   "prompt": "<p>For an ideal circular pupil of diameter <span class=\"fl-inline\">D</span> at wavelength <span class=\"fl-inline\">\\lambda</span>, which combination sets the diffraction angle when <span class=\"fl-inline\">\\lambda\\ll D</span>?</p>",
    "choices": [
-    "<i>D/λ</i>.",
-    "<i>Dλ</i>.",
-    "<i>1/(Dλ)</i>.",
-    "<i>λ/D</i>."
+    "<span class=\"fl-inline\">D/\\lambda</span>",
+    "<span class=\"fl-inline\">D\\lambda</span>",
+    "<span class=\"fl-inline\">1/(D\\lambda)</span>",
+    "<span class=\"fl-inline\">\\lambda/D</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>A large eye can support better diffraction-limited angular resolution chiefly because it can have</p>",
+   "prompt": "<p>At the same wavelength, which change can improve the diffraction-limited angular resolution of a camera eye?</p>",
    "choices": [
-    "a larger aperture relative to wavelength.",
-    "taller action potentials.",
-    "negative focal length only.",
-    "no photoreceptors."
+    "Increasing the clear aperture diameter.",
+    "Increasing focal length while keeping the aperture fixed.",
+    "Adding more receptors behind the same aperture.",
+    "Increasing exposure time at the same aperture."
    ],
    "section": "5"
   },
@@ -507,12 +507,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>A neuron fires <i>15</i> spikes in <i>0.30 s</i>. Its average rate is</p>",
+   "prompt": "<p>A neuron fires 15 spikes in <span class=\"fl-inline\">0.30\\,\\mathrm s</span>. What is the average rate during that interval?</p>",
    "choices": [
-    "<i>4.5 s<sup>−1</sup></i>",
-    "<i>15 s<sup>−1</sup></i>",
-    "<i>50 s<sup>−1</sup></i>",
-    "<i>300 s<sup>−1</sup></i>"
+    "<span class=\"fl-inline\">4.5\\,\\mathrm{s^{-1}}</span>",
+    "<span class=\"fl-inline\">15\\,\\mathrm{s^{-1}}</span>",
+    "<span class=\"fl-inline\">50\\,\\mathrm{s^{-1}}</span>",
+    "<span class=\"fl-inline\">300\\,\\mathrm{s^{-1}}</span>"
    ],
    "section": "6"
   },
@@ -531,12 +531,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Why can lateral inhibition enhance a bright-dark boundary?</p>",
+   "prompt": "<p>In a line of units, each output equals the local input minus a quarter of each neighbor's input. Why is a bright unit next to a dark region more active than a bright interior unit receiving the same local input?</p>",
    "choices": [
-    "A bright edge unit has fewer bright inhibitory neighbors than a bright interior unit.",
-    "It paints a physical black line on the object.",
-    "It removes all direct excitation.",
-    "It makes every uniform area maximally active."
+    "It receives less inhibition because one neighboring input is smaller.",
+    "The local excitation must be larger at an optical edge.",
+    "The bright edge unit receives no inhibition at all.",
+    "The dark neighbor adds a positive signal equal to the missing light."
    ],
    "section": "6"
   },

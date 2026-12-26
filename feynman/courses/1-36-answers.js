@@ -392,21 +392,21 @@ Feynman.add('1-36', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The diffraction-limited angular scale of a circular aperture is approximately <i>1.22λ/D</i>. Larger apertures improve resolution at fixed wavelength.</p><p>The ratio is dimensionless and has correct limiting behavior.</p>",
+  "why": "<p>For a uniformly illuminated circular aperture the first dark ring is at the small angle <span class=\"fl-inline\">\\theta\\simeq1.22\\lambda/D</span>. For <span class=\"fl-inline\">\\lambda=500\\,\\mathrm{nm}</span> and <span class=\"fl-inline\">D=2.0\\,\\mathrm{mm}</span> this gives about <span class=\"fl-inline\">3.05\\times10^{-4}\\,\\mathrm{rad}</span>. Doubling the pupil diameter halves this angle.</p>",
   "other": {
-   "A": "<p>It is the reciprocal and predicts worse resolution for larger apertures.</p>",
-   "B": "<p>A product has dimensions of area.</p>",
-   "C": "<p>It has dimensions inverse area.</p>"
+   "A": "<p>This ratio grows with aperture diameter. A wider pupil narrows the central diffraction spot in angular units.</p>",
+   "B": "<p>This product has units of area. An angle in radians is dimensionless.</p>",
+   "C": "<p>The expression has units of inverse area and predicts less angular blur at a longer wavelength. The diffraction pattern broadens with wavelength.</p>"
   }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Angular diffraction decreases as aperture <i>D</i> grows compared with wavelength. Large eyes can also supply longer focal length and more receptors, though aberrations can still limit performance.</p><p>It identifies the direct diffraction advantage.</p>",
+  "why": "<p>A large eye can accommodate a larger clear aperture. For fixed <span class=\"fl-inline\">\\lambda</span> the angular diffraction scale falls in inverse proportion to aperture diameter. Fine receptor sampling and low aberration are needed to take advantage of this optical gain.</p>",
   "other": {
-   "B": "<p>Action-potential height is not the optical resolution limit.</p>",
-   "C": "<p>Camera eyes use positive converging power overall.</p>",
-   "D": "<p>Resolution requires photoreceptor sampling.</p>"
+   "B": "<p>A longer focal length increases the image separation of two directions, but it also scales up the diffraction spot. The angular limit stays fixed.</p>",
+   "C": "<p>Finer receptor spacing can improve sampling of the image. It leaves the diffraction set by the optics unchanged.</p>",
+   "D": "<p>More collected photons reduce relative count noise. The angular size of the diffraction pattern stays the same.</p>"
   }
  },
  "MCQ-42": {
@@ -424,9 +424,9 @@ Feynman.add('1-36', 'answers', {
   "page": 17,
   "why": "<p>The interval contains fifteen spikes in less than a second. Divide the total count by the duration in seconds to express the rate per second.</p><span class=\"fl-display\">r=15/0.30=50\\,\\mathrm{s^{-1}}.</span><p>This is a mean rate. The count alone cannot tell whether the spikes were evenly spaced or concentrated in a burst.</p>",
   "other": {
-   "A": "<p>It multiplies instead of dividing.</p>",
-   "B": "<p>It ignores the subsecond interval.</p>",
-   "D": "<p>It introduces an unsupported factor of six.</p>"
+   "A": "<p>This number comes from multiplying by the duration. The result of that multiplication has the wrong units for a rate.</p>",
+   "B": "<p>Fifteen is the spike count in three tenths of a second. The corresponding rate per second must be larger.</p>",
+   "D": "<p>A rate of 300 per second would predict <span class=\"fl-inline\">300(0.30)=90</span> spikes over the stated window.</p>"
   }
  },
  "MCQ-44": {
@@ -444,9 +444,9 @@ Feynman.add('1-36', 'answers', {
   "page": 17,
   "why": "<p>Compare two units with excitation <span class=\"fl-inline\">10</span> and an inhibitory weight of <span class=\"fl-inline\">1/4</span> for each neighbor. With two equally bright neighbors the output is <span class=\"fl-inline\">10-(10+10)/4=5</span>. If one neighbor is dark, the output rises to <span class=\"fl-inline\">10-(10+0)/4=7.5</span>. Identical local illumination produces a larger response on the bright side of the boundary.</p>",
   "other": {
-   "B": "<p>The circuit changes signals; it does not draw on objects.</p>",
-   "C": "<p>Direct excitation remains present.</p>",
-   "D": "<p>Uniform regions are relatively suppressed, not maximally emphasized.</p>"
+   "B": "<p>Both units have identical local input in the question. The difference enters through the neighboring inputs.</p>",
+   "C": "<p>The neighbor on the bright side still subtracts a quarter of its excitation. Only the dark neighbor contributes zero for a fully dark region.</p>",
+   "D": "<p>Its contribution is a subtraction proportional to its actual input. A zero input subtracts zero without adding a new positive term.</p>"
   }
  },
  "MCQ-46": {
