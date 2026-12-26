@@ -134,7 +134,7 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Ampere's law fixes <i>H</i> from free winding current. Integrating the measured induced voltage gives flux and hence <i>B</i>. At small drive, domain walls and rotations can give a steep slope; as alignment approaches its limit, the incremental slope falls toward the vacuum contribution. When the drive reverses, pinning and metastability prevent the state from retracing the initial curve. Therefore the current value of <i>H</i> is insufficient: the material history selects a branch. A chord from the origin and a tangent at the operating point measure different permeabilities.</p>",
+    "body": "<p>A drive winding supplies the free current. A separate sensing winding of <span class=\"fl-inline\">N_s</span> turns measures the changing flux through area <span class=\"fl-inline\">A</span>. For nearly uniform fields in a thin toroid,</p><span class=\"fl-display\">H(t)\\simeq\\frac{N_t I(t)}{l},\\qquad \\mathcal E_s=-N_s A\\,\\frac{dB}{dt}.</span><p>Integrate the pickup signal starting from a calibrated value and pair it with the drive current at the same instant.</p><span class=\"fl-display\">B(t)=B(t_0)-\\frac{1}{N_sA}\\int_{t_0}^t\\mathcal E_s(t')\\,dt'</span><p>Repeating on the return path tests whether the same <span class=\"fl-inline\">H</span> produces the same <span class=\"fl-inline\">B</span>. Pinning and metastability can make the paths differ. On a chosen branch, domain wall motion and rotation can make the tangent steep. As <span class=\"fl-inline\">M</span> approaches saturation, <span class=\"fl-inline\">dM/dH</span> becomes small.</p><span class=\"fl-display\">\\frac{dB}{dH}=\\mu_0\\left(1+\\frac{dM}{dH}\\right)\\longrightarrow\\mu_0</span><p>The chord <span class=\"fl-inline\">B/H</span> can remain large even while this local slope approaches the vacuum value.</p>",
     "heading": "Derivation"
    },
    {
@@ -168,6 +168,12 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. A vanishing emf indicates a stationary flux. After the stated ramp the coil can read zero while the flux density stays at 0.24 T. Determining the absolute value by integration requires an initial value or an independent calibration.</p>"
+   },
+   {
+    "heading": "Self-check · Detect a voltage offset",
+    "kind": "check",
+    "body": "<p>After a repeatable full cycle of duration <span class=\"fl-inline\">0.10\\,\\mathrm s</span>, a 50-turn pickup of area <span class=\"fl-inline\">2.0\\,\\mathrm{cm^2}</span> implies that <span class=\"fl-inline\">B</span> drifted upward by <span class=\"fl-inline\">0.010\\,\\mathrm T</span>. If the entire error is a constant voltage offset in the measured emf, find its sign and magnitude.</p>",
+    "answer": "<p>A closed cycle has zero net change of <span class=\"fl-inline\">B</span>. Apply the integration formula to the spurious change alone.</p><span class=\"fl-display\">\\mathcal E_{\\rm off}=-\\frac{N_s A\\Delta B_{\\rm app}}{\\Delta t}=-1.0\\,\\mathrm{mV}</span><p>Adding <span class=\"fl-inline\">1.0\\,\\mathrm{mV}</span> to the measured signal before integration removes that drift. This correction relies on independent evidence that the material actually returns to its initial state.</p>"
    }
   ]
  },
@@ -184,7 +190,7 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Ampere's law gives <i>H=N<sub>t</sub>I/l</i>; a linear constitutive relation gives <i>B=μ N<sub>t</sub>I/l</i>. Multiplying by area and turns yields a linkage proportional to current with the displayed inductance. More generally, a small current change moves along a local branch, so <i>dB/dH</i> rather than <i>B/H</i> controls the small-signal response. The energy delivered during a reversible magnetization is <i>w=∫ H dB</i> per volume; over a hysteresis cycle the closed integral is the loop area and becomes heat.</p>",
+    "body": "<p>For a uniform toroid on a specified magnetization branch, write the flux linkage as a function of current. Differentiate with the geometry fixed.</p><span class=\"fl-display\">\\lambda=N_t A B\\!\\left(\\frac{N_t I}{l}\\right),\\qquad L_{\\rm inc}=\\frac{N_t^2 A}{l}\\frac{dB}{dH}</span><p>If <span class=\"fl-inline\">B=\\mu H</span> with constant permeability, the derivative equals <span class=\"fl-inline\">B/H</span> and the linkage is proportional to current. In a biased nonlinear core the derivative controls the small change in linkage.</p><p>With the resistive drop removed, the electrical work delivered to the magnetic system is <span class=\"fl-inline\">dW=Iv\\,dt=I\\,d\\lambda</span>. Substitute <span class=\"fl-inline\">I=Hl/N_t</span> and <span class=\"fl-inline\">d\\lambda=N_t A\\,dB</span>.</p><span class=\"fl-display\">\\frac{dW}{Al}=H\\,dB</span><p>For reversible magnetization the integral gives stored energy per volume. Over a quasistatic hysteresis cycle the net input per volume <span class=\"fl-inline\">\\oint H\\,dB</span> is the loop area dissipated as heat.</p>",
     "heading": "Derivation"
    },
    {
@@ -218,6 +224,17 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The integral of voltage is <span class=\"fl-inline\">6(0.00215)=0.0129</span> Wb-turn. The changes of linkage are <span class=\"fl-inline\">0.030(0.40)=0.012</span> and <span class=\"fl-inline\">0.0030(0.30)=0.00090</span> Wb-turn. Adding them gives the same answer even though the current slope changed sharply.</p>"
+   },
+   {
+    "heading": "Worked Example · Integrate energy through the bend in the curve",
+    "kind": "example",
+    "body": "<p>For the previous 6 V ramp take the two incremental inductances to be exact and the response reversible. The slope is <span class=\"fl-inline\">30\\,\\mathrm{mH}</span> from zero to <span class=\"fl-inline\">0.40\\,\\mathrm A</span> and <span class=\"fl-inline\">3.0\\,\\mathrm{mH}</span> from there to <span class=\"fl-inline\">0.70\\,\\mathrm A</span>. How much energy enters the field?</p><p><b>Solution.</b> Integrate <span class=\"fl-inline\">I\\,d\\lambda=I L_{\\rm inc}\\,dI</span> separately on each straight segment. The current at the start of the second segment matters.</p><span class=\"fl-display\">W_1=\\tfrac12(0.030)(0.40)^2=2.40\\,\\mathrm{mJ}</span><span class=\"fl-display\">W_2=\\tfrac12(0.0030)(0.70^2-0.40^2)=0.495\\,\\mathrm{mJ}</span><p>The total is <span class=\"fl-inline\">2.895\\,\\mathrm{mJ}</span>. Each current ramp is linear in time. Its mean current times 6 V times its duration gives the same work.</p>"
+   },
+   {
+    "heading": "Self-check · Try the chord inductance",
+    "kind": "check",
+    "body": "<p>The ramp starts with zero linkage and ends at <span class=\"fl-inline\">0.0129\\,\\mathrm{Wb\\,turn}</span>. Does using the endpoint chord inductance in <span class=\"fl-inline\">\\tfrac12 L I^2</span> recover the work?</p>",
+    "answer": "<p>That shortcut gives <span class=\"fl-inline\">\\lambda I/2=4.515\\,\\mathrm{mJ}</span>, exceeding <span class=\"fl-inline\">2.895\\,\\mathrm{mJ}</span>. It assigns the endpoint ratio <span class=\"fl-inline\">\\lambda/I</span> to the entire path. Here most linkage was gained early, when the current multiplying <span class=\"fl-inline\">d\\lambda</span> was still small.</p>"
    }
   ]
  },
@@ -234,7 +251,7 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Flux continuity makes the normal <i>B</i> approximately equal in equal-area core and gap sections. The gap has much lower permeability, so its <i>H</i> and magnetomotive drop can dominate even when it is short. A graphical load line intersecting the measured <i>B</i>-<i>H</i> branch handles nonlinearity and history. The attractive force follows from the change of gap field energy with gap length at fixed appropriate electrical condition, giving the familiar small-gap estimate.</p>",
+    "body": "<p>With negligible leakage and fringing, equal core and gap areas have a common normal flux density <span class=\"fl-inline\">B=\\Phi/A</span>. The gap costs <span class=\"fl-inline\">Bg/\\mu_0</span> ampere-turns. The rest of the winding drive is available for the core.</p><span class=\"fl-display\">H_c=\\frac{N_t I}{l_c}-\\frac{g}{\\mu_0l_c}B</span><p>Intersect this straight line with the appropriate measured core branch. For a linear core <span class=\"fl-inline\">H_c=B/\\mu_c</span>, so the total drive is the sum of two reluctance drops.</p><span class=\"fl-display\">N_tI=\\Phi\\left(\\frac{l_c}{\\mu_c A}+\\frac{g}{\\mu_0 A}\\right)</span><p>A short gap can dominate because <span class=\"fl-inline\">\\mu_c/\\mu_0</span> is large. To obtain the force, imagine increasing the gap at fixed flux, with the core path unchanged. The field density in the added gap volume is <span class=\"fl-inline\">B^2/(2\\mu_0)</span>. For a reversible virtual displacement with negligible fringing,</p><span class=\"fl-display\">F_g=-\\left(\\frac{\\partial U}{\\partial g}\\right)_\\Phi=-\\frac{B^2A}{2\\mu_0}.</span><p>The negative sign means attraction toward smaller gap. At fixed current the source can do work, so the corresponding derivative uses magnetic coenergy.</p>",
     "heading": "Derivation"
    },
    {
@@ -268,6 +285,12 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The iron still contributes 300 ampere-turns if its length is unchanged. The new gap requires a further 764 ampere-turns, or <span class=\"fl-inline\">764/400=1.91</span> A. The total is about 4.57 A. Doubling only the gap length leaves the iron contribution unchanged.</p>"
+   },
+   {
+    "heading": "Self-check · Test the gap-only estimate",
+    "kind": "check",
+    "body": "<p>Suppose the linear core has relative permeability 1000 and length <span class=\"fl-inline\">0.50\\,\\mathrm m</span>. For one <span class=\"fl-inline\">0.50\\,\\mathrm{mm}</span> gap compare the field and force with the predictions obtained by dropping the core reluctance at the same current.</p>",
+    "answer": "<p>Write the drive as <span class=\"fl-inline\">N_t I=B(g+l_c/\\mu_r)/\\mu_0</span>. The core contributes an equivalent air length <span class=\"fl-inline\">l_c/\\mu_r=0.50\\,\\mathrm{mm}</span>, exactly equal to the actual gap.</p><span class=\"fl-display\">\\frac{B}{B_{\\rm gap\\ only}}=\\frac12,\\qquad \\frac{F}{F_{\\rm gap\\ only}}=\\frac14</span><p>Even a large relative permeability leaves a substantial drop if the core is long enough.</p>"
    }
   ]
  },
