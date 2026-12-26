@@ -444,9 +444,9 @@ Feynman.add('2-14', 'answers', {
   "page": 30,
   "why": "<p>For a thin wire, current density is nearly tangent to the circuit and the distance kernel changes little across the cross-section. Integrating the tangential current density over the section gives <span class=\"fl-inline\">I</span>. The remaining vector element is <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell'</span>.</p>",
   "other": {
-   "A": "<p>The wire must be thin on the distance scale over which the kernel varies, with a defined current direction.</p>",
-   "B": "<p>Cross-sectional integration gives the actual current, which can be nonzero around a closed loop.</p>",
-   "C": "<p>Replacing a directed tangent by a positive length would prevent opposite segments from cancelling correctly.</p>"
+   "A": "<p>This would drop the local tangent. Oppositely directed segments could then contribute with the same sign even when their vectors cancel.</p>",
+   "B": "<p>The observation direction enters the distance and later the field derivative. The source vector itself follows the current.</p>",
+   "C": "<p>The cross-sectional integral of current density already equals <span class=\"fl-inline\">I</span>. Dividing by the area again restores an unwanted inverse area.</p>"
   }
  },
  "MCQ-46": {
@@ -454,9 +454,9 @@ Feynman.add('2-14', 'answers', {
   "page": 31,
   "why": "<p>Write <span class=\"fl-inline\">dV'=dA'\\,d\\ell'</span> and perform the cross-sectional integral first. For a single steady circuit the result is <span class=\"fl-inline\">\\mathbf A=(\\mu_0 I/4\\pi)\\oint d\\boldsymbol\\ell'/R</span>. Each element keeps the tangent direction of the current.</p>",
   "other": {
-   "A": "<p>The same steady current passing through each successive section expresses continuity of charge.</p>",
-   "B": "<p>The line integral still depends on the current, path shape and distance from each element.</p>",
-   "D": "<p>Replacing a directed tangent by a positive length would prevent opposite segments from cancelling correctly.</p>"
+   "A": "<p>This adds the contributions as positive scalar lengths. A vector potential must retain the different directions of the wire elements.</p>",
+   "B": "<p>This is the magnetic field after taking the curl of the potential. It includes a derivative of the distance kernel.</p>",
+   "D": "<p>The Poisson solution weights a source element by inverse distance. Multiplication by distance instead gives distant segments more weight.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('2-14', 'answers', {
   "page": 31,
   "why": "<p>For <span class=\"fl-inline\">\\mathbf R=\\mathbf r-\\mathbf r'</span> from source to observer, the gradient of <span class=\"fl-inline\">1/R</span> with respect to the observation point is <span class=\"fl-inline\">-\\hat{\\mathbf R}/R^2</span>. In the curl this vector crosses <span class=\"fl-inline\">d\\boldsymbol\\ell'</span>. Swapping the order absorbs the minus sign and gives the stated direction.</p>",
   "other": {
-   "B": "<p>Both the source-to-observer displacement and the current direction fix the cross-product sign.</p>",
-   "C": "<p>A perpendicular element gives a maximal contribution at the same distance and current.</p>",
-   "D": "<p>The reversed order gives the opposite direction for a unit vector pointing from the source to the observer.</p>"
+   "B": "<p>The gradient of inverse distance has a minus sign. Keeping the radial vector first requires that minus sign too.</p>",
+   "C": "<p>A radial direction would be parallel to the source-to-observer separation. The magnetic contribution is perpendicular to that separation.</p>",
+   "D": "<p>The current sets the source direction, but the cross product makes its field perpendicular to the current.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('2-14', 'answers', {
   "page": 32,
   "why": "<p>The cross product has magnitude <span class=\"fl-inline\">d\\ell'\\sin\\theta</span>. A parallel or antiparallel source element has <span class=\"fl-inline\">\\sin\\theta=0</span> and gives no field at that observation point. Other elements of the same circuit can still contribute.</p>",
   "other": {
-   "A": "<p>The full contribution scales with current and inverse distance squared as well as the angle factor.</p>",
-   "C": "<p>The reversed order gives the opposite direction for a unit vector pointing from the source to the observer.</p>",
-   "D": "<p>The geometric cancellation of a cross product requires no change of current along the wire.</p>"
+   "A": "<p>At fixed distance the cross product is largest when the element is perpendicular to the direction of observation.</p>",
+   "C": "<p>The line integral for the potential contains <span class=\"fl-inline\">d\\boldsymbol\\ell'/R</span> with no sine factor. Its axial contribution can be nonzero.</p>",
+   "D": "<p>The collinearity argument applies only to the specified segment. Return wires can have nonparallel separation vectors.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('2-14', 'answers', {
   "page": 33,
   "why": "<p>Take the curl of the vector potential integral with respect to the observation coordinate. The current element is independent of that coordinate. Differentiating just the inverse distance produces the cross product and inverse-square factor of the Biot–Savart law.</p>",
   "other": {
-   "A": "<p>An alternative way to compute the field leaves the vector potential useful for flux and symmetry calculations.</p>",
-   "B": "<p>Equivalence here assumes a consistent magnetostatic source, geometry and boundary description.</p>",
-   "C": "<p>A nonzero current loop gives a nonzero axial field by either route.</p>"
+   "A": "<p>Divergence produces a scalar constraint on the potential. The magnetic field requires a vector curl.</p>",
+   "B": "<p>Differentiating the kernel changes both the radial power and the vector structure. The resulting field is transverse to the current element.</p>",
+   "C": "<p>Both the source and its separation depend on source position. The observation-point curl can hold the prescribed current fixed.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('2-14', 'answers', {
   "page": 33,
   "why": "<p>On the axis of a circular loop the transverse Biot–Savart contributions cancel in pairs, leaving a simple field integral. For a solenoid with known confined flux the circulation of the potential may be easier. Both methods predict the same magnetic field with compatible boundary data.</p>",
   "other": {
-   "B": "<p>Both calculations describe the same steady charge flow through the same complete circuit.</p>",
-   "C": "<p>An alternative way to compute the field leaves the vector potential useful for flux and symmetry calculations.</p>",
-   "D": "<p>Geometry determines which integrals simplify, and the field still changes with current and position.</p>"
+   "B": "<p>The potential can vanish all along that axis in the usual gauge while transverse derivatives give a nonzero magnetic field.</p>",
+   "C": "<p>The axial field is perpendicular to the circular tangent. The circulation cannot isolate that axial component.</p>",
+   "D": "<p>The integral of the potential measures the flux through a spanning surface. This surface cuts the nonzero interior field.</p>"
   }
  },
  "FRQ-01": {

@@ -531,72 +531,72 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>What replaces a volume element of current in the thin-wire approximation?</p>",
+   "prompt": "<p>In the potential integral for a thin, steady wire, suppose the distance to the observation point varies negligibly across one cross section. What replaces <span class=\"fl-inline\">\\mathbf j\\,dV'</span> after integrating over that section?</p>",
    "choices": [
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "The result is zero for every current and observation point.",
-    "The direction of the wire element can be discarded.",
-    "For a thin wire the cross-section reduces <span class=\"fl-inline\">\\mathbf j\\,dV'</span> to <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell'</span>."
+    "<span class=\"fl-inline\">I\\,d\\ell'</span> with only a positive scalar length.",
+    "<span class=\"fl-inline\">I\\,\\hat{\\mathbf R}\\,d\\ell'</span> directed toward the observation point.",
+    "<span class=\"fl-inline\">I\\,d\\boldsymbol\\ell'/S</span>, where <span class=\"fl-inline\">S</span> is the wire area.",
+    "<span class=\"fl-inline\">I\\,d\\boldsymbol\\ell'</span> along the current."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>For a thin wire the cross-section reduces <span class=\"fl-inline\">\\mathbf j\\,dV'</span> to <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell'</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A closed thin circuit carries steady current <span class=\"fl-inline\">I</span>. Let <span class=\"fl-inline\">R</span> be the distance from each wire element to an exterior point and <span class=\"fl-inline\">K=\\mu_0I/(4\\pi)</span>. Which free-space integral gives the vector potential there?</p>",
    "choices": [
-    "The conclusion requires electric charge to be destroyed.",
-    "The result must be independent of current, distance, and source geometry.",
-    "The volume integral becomes a directed line integral.",
-    "The direction of the wire element can be discarded."
+    "<span class=\"fl-inline\">\\displaystyle K\\oint\\frac{d\\ell'}R</span>",
+    "<span class=\"fl-inline\">\\displaystyle K\\oint\\frac{d\\boldsymbol\\ell'\\times\\hat{\\mathbf R}}{R^2}</span>",
+    "<span class=\"fl-inline\">\\displaystyle K\\oint\\frac{d\\boldsymbol\\ell'}R</span>",
+    "<span class=\"fl-inline\">\\displaystyle K\\oint R\\,d\\boldsymbol\\ell'</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Let <span class=\"fl-inline\">\\hat{\\mathbf R}</span> point from a wire element to the observation point and <span class=\"fl-inline\">d\\boldsymbol\\ell'</span> follow the current. Which cross product gives the direction of its Biot–Savart contribution?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\hat{\\mathbf R}</span> point from a wire element to the observation point, with <span class=\"fl-inline\">d\\boldsymbol\\ell'</span> directed along the current. For noncollinear vectors, which expression points along the magnetic contribution of the element?</p>",
    "choices": [
-    "The Biot–Savart direction is given by <span class=\"fl-inline\">d\\boldsymbol\\ell'\\times\\hat{\\mathbf R}</span> for a unit vector from source to observer.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "The result is zero for every current and observation point.",
-    "The required order is <span class=\"fl-inline\">\\hat{\\mathbf R}\\times d\\boldsymbol\\ell'</span>."
+    "<span class=\"fl-inline\">d\\boldsymbol\\ell'\\times\\hat{\\mathbf R}</span>",
+    "<span class=\"fl-inline\">\\hat{\\mathbf R}\\times d\\boldsymbol\\ell'</span>",
+    "<span class=\"fl-inline\">\\hat{\\mathbf R}</span>",
+    "<span class=\"fl-inline\">d\\boldsymbol\\ell'</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-48",
    "page": 15,
-   "prompt": "<p>The Biot–Savart direction is given by <span class=\"fl-inline\">d\\boldsymbol\\ell'\\times\\hat{\\mathbf R}</span> for a unit vector from source to observer. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A straight segment of a larger circuit runs along the <span class=\"fl-inline\">x</span> axis. The observation point lies on the same axis beyond the segment, away from all of its source points. Which statement is correct?</p>",
    "choices": [
-    "The result must be independent of current, distance, and source geometry.",
-    "A collinear source element contributes zero at that point.",
-    "The required order is <span class=\"fl-inline\">\\hat{\\mathbf R}\\times d\\boldsymbol\\ell'</span>.",
-    "The conclusion requires electric charge to be destroyed."
+    "The segment gives its largest possible field since every element points toward or away from the observer.",
+    "The segment contributes zero magnetic field, while other parts of the circuit can contribute.",
+    "The segment makes zero contribution to the vector potential because its field contribution vanishes.",
+    "The magnetic field of the entire circuit must vanish on this axis."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>How are the vector-potential method and the Biot–Savart law related for localized steady currents in vacuum?</p>",
+   "prompt": "<p>For a localized steady current in vacuum, what operation converts the free-space vector-potential integral into the Biot–Savart field integral at a point outside the current?</p>",
    "choices": [
-    "Biot-Savart makes vector potential physically meaningless.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "The result is zero for every current and observation point.",
-    "Vector-potential and Biot-Savart routes are equivalent in magnetostatics."
+    "Take the divergence with respect to the observation coordinates.",
+    "Replace <span class=\"fl-inline\">1/R</span> with <span class=\"fl-inline\">1/R^2</span> and keep the current direction.",
+    "Take the source-coordinate curl while treating the full integrand as independent of the source coordinates.",
+    "Take the observation-coordinate curl and differentiate the inverse-distance kernel."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>Vector-potential and Biot-Savart routes are equivalent in magnetostatics. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A first problem asks for the magnetic field on the axis of a circular current loop. A second asks for the circulation of <span class=\"fl-inline\">\\mathbf A</span> on a circle linking the known flux of an ideal solenoid. Which pair of shortcuts uses the available symmetry?</p>",
    "choices": [
-    "The simpler route depends on geometry and available symmetry.",
-    "The conclusion requires electric charge to be destroyed.",
-    "Biot-Savart makes vector potential physically meaningless.",
-    "The result must be independent of current, distance, and source geometry."
+    "Sum the axial Biot–Savart contributions for the loop and use linked flux for the solenoid circulation.",
+    "Use the potential values on the loop axis alone to take the complete curl there.",
+    "Use a circular Ampère path to extract the axial field of the loop directly from its circumference.",
+    "Set the solenoid circulation to zero using only the magnetic field along the exterior path."
    ],
    "section": "7"
   },
