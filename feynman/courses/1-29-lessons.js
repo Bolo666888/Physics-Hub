@@ -85,7 +85,7 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Self-check · A receiver with a variable area",
     "kind": "check",
     "body": "<p>In Worked Example 5 a <span class=\"fl-inline\">4.00\\ \\mathrm{m^2}</span> receiver at <span class=\"fl-inline\">20.0\\ \\mathrm m</span> collects <span class=\"fl-inline\">16.0\\ \\mathrm W</span>. At <span class=\"fl-inline\">80.0\\ \\mathrm m</span> each side of a square receiver is doubled. How much power is collected now if it still faces the source?</p>",
-    "answer": "<p>Quadrupling the range divides the irradiance by <span class=\"fl-inline\">16</span>. Doubling each side multiplies the area by <span class=\"fl-inline\">4</span>. The net power is <span class=\"fl-inline\">16.0(4/16)=4.00\\ \\mathrm W</span>. Keeping the original power would require quadrupling each side so that the receiver subtends the same solid angle.</p>"
+    "answer": "<p>In the small-receiver approximation the collected power scales as <span class=\"fl-inline\">A/r^2</span>. Doubling each side quadruples the area, while quadrupling the range divides irradiance by sixteen.</p><span class=\"fl-display\">P'=16.0\\,\\mathrm W\\times2^2\\left(\\frac{20.0}{80.0}\\right)^2=4.00\\,\\mathrm W.</span><p>To keep the original power, quadruple each side. This preserves the solid angle seen by the source.</p>"
    }
   ]
  },
@@ -296,7 +296,7 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Self-check - The same visibility at a different phase",
     "kind": "check",
     "body": "<p>Replace <span class=\"fl-inline\">\\cos\\delta</span> by <span class=\"fl-inline\">\\sin\\delta</span> in the probability density. What is the average intensity at <span class=\"fl-inline\">\\phi=0</span>? Does this one measurement determine the visibility?</p>",
-    "answer": "<p>Now <span class=\"fl-inline\">\\langle\\cos\\delta\\rangle=0</span> and <span class=\"fl-inline\">\\langle\\sin\\delta\\rangle=1/4</span>. The average at zero offset is <span class=\"fl-inline\">2I_1</span>, just the sum of the separate intensities. A scan gives <span class=\"fl-inline\">\\langle I\\rangle/I_1=2-\\tfrac12\\sin\\phi</span>. The peak moves to <span class=\"fl-inline\">-\\pi/2</span> modulo <span class=\"fl-inline\">2\\pi</span> while the visibility stays <span class=\"fl-inline\">1/4</span>.</p>"
+    "answer": "<p>Averaging with the new weight gives <span class=\"fl-inline\">\\langle\\cos\\delta\\rangle=0</span> and <span class=\"fl-inline\">\\langle\\sin\\delta\\rangle=1/4</span>. Expand the cosine of the phase sum,</p><span class=\"fl-display\">\\frac{\\langle I\\rangle}{I_1}=2+2\\langle\\cos(\\phi+\\delta)\\rangle=2-\\tfrac12\\sin\\phi.</span><p>At zero offset the intensity is <span class=\"fl-inline\">2I_1</span>. Equal incoherent beams would give this same reading. The scan here peaks at <span class=\"fl-inline\">\\phi=-\\pi/2</span> modulo <span class=\"fl-inline\">2\\pi</span> and ranges from <span class=\"fl-inline\">1.5I_1</span> to <span class=\"fl-inline\">2.5I_1</span>. Its visibility is <span class=\"fl-inline\">(2.5-1.5)/(2.5+1.5)=1/4</span>.</p>"
    }
   ]
  },

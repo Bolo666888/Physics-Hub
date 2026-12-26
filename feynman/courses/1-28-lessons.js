@@ -118,7 +118,7 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Self-check · The same field but more total radiation",
     "kind": "check",
     "body": "<p>Keep the transverse acceleration of Worked Example 5 fixed and add an acceleration of the same magnitude along the sight line. For the same retarded position and nonrelativistic speed, what happens to the measured radiation field and the total radiated power?</p>",
-    "answer": "<p>The extra component projects to zero in the observer's transverse plane, so the field there stays unchanged. The components are perpendicular, giving <span class=\"fl-inline\">a^2=a_\\perp^2+a_\\parallel^2=2a_\\perp^2</span>. Larmor power doubles to about <span class=\"fl-inline\">1.14\\times10^{-17}\\ \\mathrm W</span>. The radiation pattern has rotated relative to the observer.</p>"
+    "answer": "<p>Only the transverse acceleration contributes to the radiation field in this direction. The extra component projects to zero, leaving <span class=\"fl-inline\">E_{\\rm rad}=1.60\\times10^{-9}\\,\\mathrm{V/m}</span> at this detector. The total Larmor power includes both perpendicular terms,</p><span class=\"fl-display\">\\frac{P'}{P}=\\frac{a_\\perp^2+a_\\parallel^2}{a_\\perp^2}=2.</span><p>For the electron with each component <span class=\"fl-inline\">1.00\\times10^{18}\\,\\mathrm{m/s^2}</span>, the new power is about <span class=\"fl-inline\">1.14\\times10^{-17}\\,\\mathrm W</span>. The acceleration axis rotates, changing the angular distribution.</p>"
    }
   ]
  },
@@ -256,7 +256,7 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Self-check · A cable cut for the wrong medium",
     "kind": "check",
     "body": "<p>A technician adds <span class=\"fl-inline\">0.500\\ \\mathrm m</span> of the same cable at <span class=\"fl-inline\">300\\ \\mathrm{MHz}</span>, using half of the approximate wavelength in air. What intensity results at the equal-path detector if each radiator alone gives <span class=\"fl-inline\">I_0</span>?</p>",
-    "answer": "<p>The delay is <span class=\"fl-inline\">0.500/(2.00\\times10^8)=2.50\\ \\mathrm{ns}</span>, or <span class=\"fl-inline\">0.750</span> cycle. The relative phase is <span class=\"fl-inline\">3\\pi/2</span> in magnitude. Its cosine is zero, so <span class=\"fl-inline\">I=2I_0</span>. The two fields are in quadrature and the intended null is lost.</p>"
+    "answer": "<p>Use the propagation speed in the cable. The delay is <span class=\"fl-inline\">0.500/(2.00\\times10^8)=2.50\\,\\mathrm{ns}</span>, corresponding to <span class=\"fl-inline\">f\\Delta t=0.750</span> cycle. The phase difference has magnitude <span class=\"fl-inline\">3\\pi/2</span>.</p><span class=\"fl-display\">I=2I_0[1+\\cos(3\\pi/2)]=2I_0.</span><p>The fields are in quadrature. A null requires an odd half-cycle of delay, so the shortest extra length would be <span class=\"fl-inline\">v/(2f)\\approx0.333\\,\\mathrm m</span> of this cable.</p>"
    }
   ]
  },
