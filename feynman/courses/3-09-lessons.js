@@ -51,7 +51,7 @@ Feynman.add('3-09', 'lessons', [
     "body": "<p>For <span class=\"fl-inline\">|\\psi\\rangle=(|II\\rangle+e^{i\\phi}|I\\rangle)/\\sqrt2</span>, compare the probabilities for the two localized orientations at <span class=\"fl-inline\">\\phi=0</span> and <span class=\"fl-inline\">\\phi=\\pi/2</span>. Do the energy populations change?</p>",
     "heading": "Self-check - A transition with zero mean dipole",
     "kind": "check",
-    "answer": "<p>Resolving each parity ket gives <span class=\"fl-inline\">P_1=|1+e^{i\\phi}|^2/4</span> and <span class=\"fl-inline\">P_2=|1-e^{i\\phi}|^2/4</span>. The two cases give <span class=\"fl-inline\">(1,0)</span> and <span class=\"fl-inline\">(1/2,1/2)</span>, respectively. Both have parity populations <span class=\"fl-inline\">(1/2,1/2)</span>.</p>"
+    "answer": "<p>In the orientation basis the coefficients are <span class=\"fl-inline\">(1+e^{i\\phi})/2</span> and <span class=\"fl-inline\">(1-e^{i\\phi})/2</span>. Squaring their magnitudes keeps the interference term.</p><span class=\"fl-display\">P_1=\\frac{1+\\cos\\phi}{2},\\qquad P_2=\\frac{1-\\cos\\phi}{2}.</span><p>The pair changes from <span class=\"fl-inline\">(1,0)</span> at <span class=\"fl-inline\">\\phi=0</span> to <span class=\"fl-inline\">(1/2,1/2)</span> at <span class=\"fl-inline\">\\phi=\\pi/2</span>. In the energy basis the phase multiplies just one coefficient of fixed magnitude. Both energy populations remain <span class=\"fl-inline\">1/2</span>.</p>"
    }
   ]
  },
@@ -169,7 +169,7 @@ Feynman.add('3-09', 'lessons', [
     "body": "<p>A generator reports the peak field <span class=\"fl-inline\">\\mathcal E_{\\rm pk}</span> of a cosine wave. Express the resonant Rabi angular frequency in terms of that reading. What happens to the duration of a fixed-area pulse if the reading doubles?</p>",
     "heading": "Self-check - Which field amplitude enters the drive",
     "kind": "check",
-    "answer": "<p>Since <span class=\"fl-inline\">\\mathcal E_{\\rm pk}=2\\mathcal E_d</span>, the frequency is <span class=\"fl-inline\">\\Omega=\\mu\\mathcal E_{\\rm pk}/\\hbar</span> for positive coupling. Holding <span class=\"fl-inline\">\\Omega t</span> fixed requires half the original duration when the peak doubles.</p>"
+    "answer": "<p>The cosine has two complex exponential terms. The resonant term carries half the peak field, so <span class=\"fl-inline\">\\mathcal E_d=\\mathcal E_{\\rm pk}/2</span>.</p><span class=\"fl-display\">\\Omega=\\frac{2\\mu\\mathcal E_d}{\\hbar}=\\frac{\\mu\\mathcal E_{\\rm pk}}{\\hbar}.</span><p>For positive <span class=\"fl-inline\">\\mu</span> in the rotating-wave approximation, a rectangular pulse of area <span class=\"fl-inline\">\\theta</span> lasts <span class=\"fl-inline\">t=\\theta/\\Omega</span>. Doubling the peak field halves the duration, provided the same approximation holds.</p>"
    }
   ]
  },
@@ -219,7 +219,7 @@ Feynman.add('3-09', 'lessons', [
     "body": "<p>What transfer probability does the same 3.0 cm region give for molecules moving at 300 m/s? How should the field amplitude change to recover the original result?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The transit time doubles, so the pulse area <span class=\"fl-inline\">\\Omega t</span> becomes <span class=\"fl-inline\">\\pi</span> and the transition probability reaches one. Halving the microwave amplitude halves <span class=\"fl-inline\">\\Omega</span> and restores the original pulse area and probability.</p>"
+    "answer": "<p>At the lower speed the transit takes twice as long. Use the same resonant drive with <span class=\"fl-inline\">\\Omega/(2\\pi)=5.0\\,\\mathrm{kHz}</span>.</p><span class=\"fl-display\">t=\\frac{0.030\\,\\mathrm m}{300\\,\\mathrm{m/s}}=100\\,\\mu\\mathrm s,\\qquad \\Omega t=\\pi.</span><p>Thus <span class=\"fl-inline\">P=\\sin^2(\\Omega t/2)=1</span>. Halving the field amplitude halves <span class=\"fl-inline\">\\Omega</span> and restores the original area <span class=\"fl-inline\">\\pi/2</span>, giving <span class=\"fl-inline\">P=\\sin^2(\\pi/4)=1/2</span>.</p>"
    },
    {
     "body": "<p>An initially lower-state molecule receives two resonant <span class=\"fl-inline\">\\pi/2</span> pulses, with negligible evolution between them. Compare equal microwave phases with a phase reversal of the second pulse.</p>",
@@ -281,7 +281,7 @@ Feynman.add('3-09', 'lessons', [
     "body": "<p>If <span class=\"fl-inline\">\\Omega/(2\\pi)=3\\,\\mathrm{kHz}</span> and the drive is offset from resonance by <span class=\"fl-inline\">4\\,\\mathrm{kHz}</span>, what is the earliest maximum and what fraction can be transferred?</p>",
     "heading": "Self-check - A frequency offset in hertz",
     "kind": "check",
-    "answer": "<p>The effective angular frequency is <span class=\"fl-inline\">2\\pi\\sqrt{3^2+4^2}\\,\\mathrm{kHz}=2\\pi(5\\,\\mathrm{kHz})</span>. The first peak is at <span class=\"fl-inline\">1/(2\\times5000)\\,\\mathrm s=100\\,\\mu\\mathrm s</span>, with <span class=\"fl-inline\">P_{\\max}=9/25=0.36</span>. Reversing the detuning sign leaves both results unchanged.</p>"
+    "answer": "<p>Let <span class=\"fl-inline\">\\Delta</span> be the angular detuning. The oscillation rate is set by both the drive and the offset.</p><span class=\"fl-display\">\\frac{\\Omega_{\\rm eff}}{2\\pi}=\\frac{\\sqrt{\\Omega^2+\\Delta^2}}{2\\pi}=\\sqrt{3^2+4^2}\\,\\mathrm{kHz}=5\\,\\mathrm{kHz}.</span><p>The first maximum occurs when <span class=\"fl-inline\">\\Omega_{\\rm eff}t/2=\\pi/2</span>.</p><span class=\"fl-display\">t_{\\rm peak}=\\frac{\\pi}{\\Omega_{\\rm eff}}=100\\,\\mu\\mathrm s,\\qquad P_{\\max}=\\frac{\\Omega^2}{\\Omega_{\\rm eff}^2}=\\frac9{25}=0.36.</span><p>The sign of the detuning drops out of both results.</p>"
    }
   ]
  },
