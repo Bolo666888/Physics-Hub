@@ -507,7 +507,7 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>If normal <span class=\"fl-inline\">B</span> is approximately the same in a high-permeability core and its air gap, why can the corresponding field strengths <span class=\"fl-inline\">H</span> be very different?</p>",
+   "prompt": "<p>A narrow air gap interrupts a linear high-permeability core, with the field normal to the pole faces. Why can <span class=\"fl-inline\">H</span> differ strongly across the boundary even with continuous normal <span class=\"fl-inline\">B</span>?</p>",
    "choices": [
     "The same induction requires equal <span class=\"fl-inline\">H</span> regardless of magnetization.",
     "The materials have different magnetization and permeability.",
@@ -521,7 +521,7 @@ Feynman.add('2-36', 'practice', {
    "page": 12,
    "prompt": "<p>In the gap-dominated approximation, what happens to the field magnitude when the total gap length doubles at fixed ampere-turns?</p>",
    "choices": [
-    "It approximately halves <i>B</i>.",
+    "The gap induction approximately halves.",
     "The induction doubles.",
     "The induction falls by a factor of four.",
     "The induction remains equal to its original value because flux is continuous."

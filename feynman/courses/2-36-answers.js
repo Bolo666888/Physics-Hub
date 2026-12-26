@@ -422,42 +422,82 @@ Feynman.add('2-36', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 25,
-  "why": "<p>For a linear core <span class=\"fl-inline\">H_c=B/\\mu_c</span>, while in air <span class=\"fl-inline\">H_g\\simeq B/\\mu_0</span>. Their ratio is <span class=\"fl-inline\">\\mu_c/\\mu_0</span>. Magnetization in the core accounts for much of its <span class=\"fl-inline\">B</span>, whereas in air the whole induction is supplied by the vacuum term.</p>"
+  "why": "<p>For a linear core <span class=\"fl-inline\">H_c=B/\\mu_c</span>, while in air <span class=\"fl-inline\">H_g\\simeq B/\\mu_0</span>. Their ratio is <span class=\"fl-inline\">\\mu_c/\\mu_0</span>. Magnetization in the core accounts for much of its <span class=\"fl-inline\">B</span>, whereas in air the whole induction is supplied by the vacuum term.</p>",
+  "other": {
+   "A": "<p>Equal normal induction constrains the sum of field strength and magnetization. A large magnetization allows a much smaller field strength.</p>",
+   "C": "<p>Continuity of normal induction already satisfies the zero magnetic divergence law. The different responses of iron and air explain the field-strength change.</p>",
+   "D": "<p>The winding current flows around the core. The quantity threading successive core and gap cross sections is magnetic flux.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The circulation budget is almost entirely <span class=\"fl-inline\">H_g g</span>. Doubling the distance across which it is spent halves <span class=\"fl-inline\">H_g</span> and hence <span class=\"fl-inline\">B_g=\\mu_0H_g</span>. Fringing can modify this scaling for wide gaps.</p>"
+  "why": "<p>The circulation budget is almost entirely <span class=\"fl-inline\">H_g g</span>. Doubling the distance across which it is spent halves <span class=\"fl-inline\">H_g</span> and hence <span class=\"fl-inline\">B_g=\\mu_0H_g</span>. Fringing can modify this scaling for wide gaps.</p>",
+  "other": {
+   "B": "<p>Doubling the gap increases its reluctance. The same winding excitation must drive flux through this larger reluctance.</p>",
+   "C": "<p>The force at fixed area would fall by that factor because it involves the field squared. The induction itself scales inversely with length.</p>",
+   "D": "<p>Flux continuity applies within each configuration. Changing the gap length changes the flux established by the fixed ampere-turns.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Reversal flips the sign of <span class=\"fl-inline\">B</span>, but <span class=\"fl-inline\">B^2</span> and the field energy density stay fixed. The stress still pulls the pole faces together. This argument assumes the field reverses without hysteretic changes in magnitude.</p>"
+  "why": "<p>Reversal flips the sign of <span class=\"fl-inline\">B</span>, but <span class=\"fl-inline\">B^2</span> and the field energy density stay fixed. The stress still pulls the pole faces together. This argument assumes the field reverses without hysteretic changes in magnitude.</p>",
+  "other": {
+   "A": "<p>Both pole polarities interchange when the field reverses. Their attraction is preserved because the magnetic stress is quadratic in the field.</p>",
+   "C": "<p>Induction is linear in current for this ideal magnet. Magnetic pressure introduces another factor of induction.</p>",
+   "D": "<p>A nonzero current of either sign produces a field and a positive attractive pressure at a fixed gap.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 27,
-  "why": "<p>The core can retain different magnetization after different previous excursions. Specify its preparation and track the direction and range of the subsequent field changes. The accessible branch and stability then constrain the operating point.</p>"
+  "why": "<p>The core can retain different magnetization after different previous excursions. Specify its preparation and track the direction and range of the subsequent field changes. The accessible branch and stability then constrain the operating point.</p>",
+  "other": {
+   "A": "<p>Wire length affects the electrical resistance. For a prescribed current it gives no record of the magnetic state left by the previous excitation.</p>",
+   "B": "<p>A geometric distance from the plot origin does not encode which branch was followed during the sweep.</p>",
+   "C": "<p>Reversing the surface normal changes signed coordinates. The magnet's history and physical state are unaffected.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Different domains can be magnetized along different favorable axes. Their vector moments can cancel in the volume average. Forming such a domain pattern can reduce the energy of the external stray field.</p>"
+  "why": "<p>Different domains can be magnetized along different favorable axes. Their vector moments can cancel in the volume average. Forming such a domain pattern can reduce the energy of the external stray field.</p>",
+  "other": {
+   "A": "<p>Inside each ordered domain the moments can be strongly aligned. Summing over regions of different orientation reduces the net moment.</p>",
+   "C": "<p>Spontaneous magnetization is local order that can persist at zero applied field below the transition. An applied field can favor particular domains.</p>",
+   "D": "<p>Moments add as vectors. Summing magnitudes would count oppositely oriented domains as reinforcing each other.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 28,
-  "why": "<p>The slope of the response map at the origin is <span class=\"fl-inline\">T_C/T&lt;1</span>. The saturating curve rises more slowly than the line <span class=\"fl-inline\">M</span> for positive <span class=\"fl-inline\">M</span>, with the symmetric behavior on the negative side. Their only intersection is at zero.</p>"
+  "why": "<p>The slope of the response map at the origin is <span class=\"fl-inline\">T_C/T&lt;1</span>. The saturating curve rises more slowly than the line <span class=\"fl-inline\">M</span> for positive <span class=\"fl-inline\">M</span>, with the symmetric behavior on the negative side. Their only intersection is at zero.</p>",
+  "other": {
+   "B": "<p>Above the transition, thermal disorder outweighs the molecular-field feedback near zero. The ordered branches present at low temperature are absent here.</p>",
+   "C": "<p>The free-energy cost increases for small departures from zero above the transition. A whole interval of equal stability would require a flat free energy.</p>",
+   "D": "<p>A previous preparation can influence transients. Equilibrium above the ordering temperature has a unique zero-field solution in this model.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 29,
-  "why": "<p>The positive difference <span class=\"fl-inline\">T-T_C</span> shrinks, so the response to an infinitesimal field grows as <span class=\"fl-inline\">C/(T-T_C)</span>. The divergence is a statement about the initial slope. A finite applied field cannot produce a magnetization beyond saturation.</p>"
+  "why": "<p>The positive difference <span class=\"fl-inline\">T-T_C</span> shrinks, so the response to an infinitesimal field grows as <span class=\"fl-inline\">C/(T-T_C)</span>. The divergence is a statement about the initial slope. A finite applied field cannot produce a magnetization beyond saturation.</p>",
+  "other": {
+   "A": "<p>A decreasing distance above the critical temperature makes the denominator smaller. The resulting response grows as the transition is approached.</p>",
+   "B": "<p>The Curie constant and the temperature difference are both positive on the specified side, so the susceptibility stays positive.</p>",
+   "C": "<p>As the feedback grows more effective near the transition, a given small change of applied field produces a larger change of magnetization.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 30,
-  "why": "<p>A term proportional to <span class=\"fl-inline\">M</span> can represent the average aligning energy of exchange in a simple equation for one moment. Its coefficient parametrizes an interaction. A large fitted value does not imply an equally large ordinary magnetic induction measurable in an empty cavity.</p>"
+  "why": "<p>A term proportional to <span class=\"fl-inline\">M</span> can represent the average aligning energy of exchange in a simple equation for one moment. Its coefficient parametrizes an interaction. A large fitted value does not imply an equally large ordinary magnetic induction measurable in an empty cavity.</p>",
+  "other": {
+   "B": "<p>A fitted alignment energy per moment need not correspond to a field measured by an external probe. The model encodes a microscopic interaction through its energy effect.</p>",
+   "C": "<p>Neighboring dipoles do produce ordinary magnetic fields, but their energy scale alone is insufficient to explain the inferred molecular field in a typical strong ferromagnet.</p>",
+   "D": "<p>The applied coil field and the term proportional to the magnetization enter separately. Changing temperature can change the latter at fixed current.</p>"
+  }
  },
  "FRQ-01": {
   "page": 30,
