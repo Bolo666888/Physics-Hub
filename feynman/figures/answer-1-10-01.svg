@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="456" viewBox="0 0 720 456" role="img" aria-labelledby="title description">
+<title id="title">Horizontal forces during a push against a wall</title>
+<desc id="description">For the person alone the wall pushes left with 180 newtons and the platform pushes right with 36 newtons. For the combined system only the wall force remains.</desc>
+<rect x="1" y="1" width="718" height="454" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="361" y="47" fill="#eff5ff" font-size="32" text-anchor="middle" font-weight="665">Changing the system boundary</text>
+<text x="361" y="102" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Person alone</text>
+<rect x="365" y="126" width="118" height="62" rx="13" fill="#40536c" stroke="#b5c8df" stroke-width="2"/>
+<text x="424" y="166" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">60 kg</text>
+<path d="M365 157L87.52 157" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M76 157L94 148.36L90.04 157L94 165.64Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="202" y="196" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">Wall  ·  180 N</text>
+<rect x="365" y="296" width="118" height="62" rx="13" fill="#40536c" stroke="#b5c8df" stroke-width="2"/>
+<text x="424" y="336" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">75 kg</text>
+<path d="M365 327L87.52 327" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M76 327L94 318.36L90.04 327L94 335.64Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="202" y="366" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">Wall  ·  180 N</text>
+<path d="M483 157L530.56 157" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M540.8 157L524.8 164.68L528.32 157L524.8 149.32Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="570" y="131" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">Platform</text>
+<text x="577" y="196" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">36 N</text>
+<path d="M51 226L669 226" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="361" y="269" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Person and platform</text>
+<text x="360" y="419" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Contact forces cancel inside this boundary.</text>
+</g>
+</svg>
