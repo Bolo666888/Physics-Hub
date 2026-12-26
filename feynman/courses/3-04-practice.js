@@ -125,46 +125,46 @@ Feynman.add('3-04', 'practice', {
    "page": 6,
    "prompt": "<p>At equilibrium <span class=\"fl-inline\">N_g\\bar n=N_e(\\bar n+1)</span> and <span class=\"fl-inline\">N_e/N_g=e^{-x}</span> with <span class=\"fl-inline\">x&gt;0</span>. What is the mean photon occupation <span class=\"fl-inline\">\\bar n</span>?</p>",
    "choices": [
-    "<i>1/(e<sup>x</sup>+1)</i>.",
-    "<i>1/(e<sup>x</sup>-1)</i>.",
-    "<i>e<sup>x</sup>-1</i>.",
-    "<i>e<sup>−x</sup></i>."
+    "<span class=\"fl-inline\">1/(e^x+1)</span>",
+    "<span class=\"fl-inline\">1/(e^x-1)</span>",
+    "<span class=\"fl-inline\">e^x-1</span>",
+    "<span class=\"fl-inline\">e^{-x}</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>What is the electromagnetic mode density per volume per angular-frequency interval in a large three-dimensional cavity?</p>",
+   "prompt": "<p>In a large three-dimensional cavity, how many electromagnetic modes are there per unit volume per unit angular frequency, counting both transverse polarizations?</p>",
    "choices": [
-    "<i>ω<sup>2</sup>/(2π<sup>2</sup>c<sup>3</sup>)</i>.",
-    "<i>ω/(π c<sup>2</sup>)</i>.",
-    "<i>2ω<sup>3</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>.",
-    "<i>ω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>."
+    "<span class=\"fl-inline\">\\omega^2/(2\\pi^2c^3)</span>",
+    "<span class=\"fl-inline\">\\omega^2/(\\pi^3c^3)</span>",
+    "<span class=\"fl-inline\">2\\omega^2/(\\pi^2c^3)</span>",
+    "<span class=\"fl-inline\">\\omega^2/(\\pi^2c^3)</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>Which three factors must be multiplied to obtain the blackbody spectral energy density per angular frequency?</p>",
+   "prompt": "<p>A cavity has <span class=\"fl-inline\">g(\\omega)</span> modes per volume per angular frequency, each with mean photon number <span class=\"fl-inline\">\\bar n(\\omega)</span>. Which expression gives the thermal energy density per angular frequency?</p>",
    "choices": [
-    "Mode density, mean photon occupation, and energy per photon.",
-    "Mode density, wavelength, and cavity volume, with no thermal occupation factor included.",
-    "Mean occupation, pressure, and photon mass.",
-    "Energy per photon, intensity, and level population."
+    "<span class=\"fl-inline\">g(\\omega)\\bar n(\\omega)\\hbar\\omega</span>",
+    "<span class=\"fl-inline\">g(\\omega)[\\bar n(\\omega)+1]\\hbar\\omega</span>",
+    "<span class=\"fl-inline\">g(\\omega)\\bar n(\\omega)k_BT</span>",
+    "<span class=\"fl-inline\">g(\\omega)\\hbar\\omega</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>For ℏ<i>ω&gt;&gt; k<sub>B</sub>T</i>, which factor controls the Planck tail?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)\\gg1</span>, which factor gives the leading dependence of the mean photon occupation?</p>",
    "choices": [
-    "<i>k<sub>B</sub>T/(</i>ℏ<i>ω)</i>.",
-    "<span class=\"fl-inline\">e^{+\\hbar\\omega/(k_B T)}</span>.",
-    "<i>1+</i>ℏ<i>ω/(k<sub>B</sub>T)</i>.",
-    "<span class=\"fl-inline\">e^{-\\hbar\\omega/(k_B T)}</span>."
+    "<span class=\"fl-inline\">1/x</span>",
+    "<span class=\"fl-inline\">e^{x}</span>",
+    "<span class=\"fl-inline\">1+x</span>",
+    "<span class=\"fl-inline\">e^{-x}</span>"
    ],
    "section": "5"
   },
@@ -447,36 +447,36 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>For ℏ<i>ω&lt;&lt; k<sub>B</sub>T</i>, what does Planck's <i>u(ω)</i> approach?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">\\hbar\\omega\\ll k_BT</span>, which expression gives the leading thermal energy density per angular frequency in a large cavity?</p>",
    "choices": [
-    "ℏ<i>ω<sup>3</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>.",
-    "<i>k<sub>B</sub>T/(π<sup>2</sup>c<sup>3</sup>ω)</i>.",
+    "<span class=\"fl-inline\">\\hbar\\omega^3/(\\pi^2c^3)</span>",
+    "<span class=\"fl-inline\">k_BT\\omega^2/(2\\pi^2c^3)</span>",
     "<span class=\"fl-inline\">\\hbar\\omega^3 e^{-\\hbar\\omega/(k_BT)}/(\\pi^2c^3)</span>",
-    "<i>k<sub>B</sub>Tω<sup>2</sup>/(π<sup>2</sup>c<sup>3</sup>)</i>."
+    "<span class=\"fl-inline\">k_BT\\omega^2/(\\pi^2c^3)</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>After integrating Planck's spectrum over angular frequency, how does total equilibrium energy density scale with temperature?</p>",
+   "prompt": "<p>How does the total thermal energy density of blackbody radiation scale with the absolute temperature <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
-    "As <i>T</i>.",
-    "As <i>T<sup>2</sup></i>.",
-    "As <i>T<sup>3</sup></i>.",
-    "As <i>T<sup>4</sup></i>."
+    "<span class=\"fl-inline\">T</span>",
+    "<span class=\"fl-inline\">T^2</span>",
+    "<span class=\"fl-inline\">T^3</span>",
+    "<span class=\"fl-inline\">T^4</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>Why do the wavelength and frequency forms of Planck's spectrum have peaks at nonreciprocal coordinates?</p>",
+   "prompt": "<p>Why does converting the peak frequency of a blackbody spectrum to a wavelength generally miss the peak of its spectrum per unit wavelength?</p>",
    "choices": [
-    "Photons change energy during conversion because the wavelength coordinate is assumed to alter each quantum.",
-    "The cavity temperature changes with units.",
-    "The Jacobian reshapes the density as well as relabelling the axis.",
-    "One form includes polarization and the other does not."
+    "Conversion assigns a different energy to each photon.",
+    "A different equilibrium temperature is required for wavelength bins.",
+    "The conversion factor between the two interval widths varies across the spectrum.",
+    "One spectrum counts both polarizations and the other counts just one."
    ],
    "section": "5"
   },
@@ -591,12 +591,12 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>For a cavity mode with ℏ<i>ω=3k<sub>B</sub>T</i>, which approximation best estimates <i>n̄</i>?</p>",
+   "prompt": "<p>For a thermal cavity mode with <span class=\"fl-inline\">\\hbar\\omega=3k_BT</span>, which estimate comes closest to the exact mean photon number?</p>",
    "choices": [
-    "<i>1/3</i>, from the low-frequency limit.",
-    "<i>e<sup>−3</sup></i>, because the occupation is already in the Wien regime.",
-    "<i>e<sup>3</sup></i>, because occupation grows with energy.",
-    "One, because each mode carries one photon."
+    "<span class=\"fl-inline\">1/3</span>",
+    "<span class=\"fl-inline\">e^{-3}</span>",
+    "<span class=\"fl-inline\">e^3</span>",
+    "<span class=\"fl-inline\">1</span>"
    ],
    "section": "5"
   },

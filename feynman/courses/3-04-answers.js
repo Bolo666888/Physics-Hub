@@ -104,9 +104,9 @@ Feynman.add('3-04', 'answers', {
   "page": 6,
   "why": "<p>Divide the balance equation by <span class=\"fl-inline\">N_g</span>. The emission factor includes the extra photon-creation term, so</p><span class=\"fl-display\">\\bar n=e^{-x}(\\bar n+1),</span><span class=\"fl-display\">(e^x-1)\\bar n=1,\\qquad\\bar n=\\frac1{e^x-1}.</span><p>As <span class=\"fl-inline\">x</span> becomes large the excitation ratio and the mean photon occupation both become small.</p>",
   "other": {
-   "A": "<p>The plus denominator is the Fermi-Dirac form.</p>",
-   "C": "<p>This is the denominator rather than its reciprocal.</p>",
-   "D": "<p>This is only the dilute high-energy approximation.</p>"
+   "A": "<p>This expression is bounded by one half for <span class=\"fl-inline\">x&gt;0</span>. The balance equation permits many photons per mode as <span class=\"fl-inline\">x</span> approaches zero.</p>",
+   "C": "<p>Rearrangement gives <span class=\"fl-inline\">(e^x-1)\\bar n=1</span>. The occupation is the reciprocal of this growing factor.</p>",
+   "D": "<p>This is the population ratio. It approximates the occupation for large <span class=\"fl-inline\">x</span> when stimulated emission is weak.</p>"
   }
  },
  "MCQ-12": {
@@ -114,9 +114,9 @@ Feynman.add('3-04', 'answers', {
   "page": 7,
   "why": "<p>With periodic boundaries each allowed wave vector occupies <span class=\"fl-inline\">(2\\pi)^3/V</span> in wave-vector space. Take a spherical shell and count both transverse polarizations,</p><span class=\"fl-display\">\\frac{dN}{V}=\\frac{2(4\\pi k^2\\,dk)}{(2\\pi)^3}.</span><p>Using <span class=\"fl-inline\">k=\\omega/c</span> and <span class=\"fl-inline\">dk=d\\omega/c</span> then gives <span class=\"fl-inline\">g(\\omega)=\\omega^2/(\\pi^2 c^3)</span> per unit volume per angular-frequency interval.</p>",
   "other": {
-   "A": "<p>This omits the factor of two from polarization.</p>",
-   "B": "<p>The frequency power and dimensions are wrong for three-dimensional mode counting.</p>",
-   "C": "<p>Cubic frequency dependence arises in the energy spectrum after multiplying the mode count by the photon energy. The mode count itself scales as the area of a shell.</p>"
+   "A": "<p>The spherical shell of wave vectors alone gives this count. Each vector supports two independent polarizations.</p>",
+   "B": "<p>The shell contributes <span class=\"fl-inline\">4\\pi</span> from its solid angle. One power of <span class=\"fl-inline\">\\pi</span> therefore cancels from the phase-space cell volume.</p>",
+   "C": "<p>The full spherical shell already includes opposite wave vectors. Doubling the two-polarization result counts those directions twice.</p>"
   }
  },
  "MCQ-13": {
@@ -124,9 +124,9 @@ Feynman.add('3-04', 'answers', {
   "page": 7,
   "why": "<p>In an interval <span class=\"fl-inline\">d\\omega</span> there are <span class=\"fl-inline\">g(\\omega)d\\omega</span> modes per volume. Multiply by the mean number of photons per mode and then the energy <span class=\"fl-inline\">\\hbar\\omega</span> per photon,</p><span class=\"fl-display\">u_\\omega=g(\\omega)\\bar n(\\omega)\\hbar\\omega</span><span class=\"fl-display\">=\\frac{\\hbar\\omega^3}{\\pi^2c^3(e^{\\hbar\\omega/(k_BT)}-1)}.</span><p>This is the thermal part of the spectral energy density.</p>",
   "other": {
-   "B": "<p>Wavelength and volume do not replace occupation and photon energy.</p>",
-   "C": "<p>Photons have no rest-mass factor in this derivation.</p>",
-   "D": "<p>Energy density and intensity describe different observables. The microscopic count requires the number of modes per unit volume in the selected interval.</p>"
+   "B": "<p>The extra unit occurs in the emission rate. It would give thermal radiation even at zero temperature in this formula.</p>",
+   "C": "<p>The energy of one photon is <span class=\"fl-inline\">\\hbar\\omega</span>. The quantity <span class=\"fl-inline\">k_BT</span> approximates the energy per mode only in the low-frequency limit.</p>",
+   "D": "<p>Multiplication by a single photon energy assumes exactly one photon in each mode. The mean occupation varies with frequency and temperature.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('3-04', 'answers', {
   "page": 7,
   "why": "<p>Let <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)</span>. Factor the large exponential out of the denominator,</p><span class=\"fl-display\">\\frac1{e^x-1}=\\frac{e^{-x}}{1-e^{-x}}\\simeq e^{-x}.</span><p>The radiation energy per angular frequency also contains a factor <span class=\"fl-inline\">\\omega^3</span>, but the exponential ultimately dominates this power at high frequency.</p>",
   "other": {
-   "A": "<p>This is the low-frequency approximation.</p>",
-   "B": "<p>This would make high-energy occupation explode.</p>",
-   "C": "<p>A first-order expansion is invalid at large <i>x</i>.</p>"
+   "A": "<p>Expanding <span class=\"fl-inline\">e^x-1</span> as <span class=\"fl-inline\">x</span> requires <span class=\"fl-inline\">x\\ll1</span>. At high frequency the exponential suppresses the occupation much faster than this power law.</p>",
+   "B": "<p>The growing exponential appears in the denominator of the occupation. Large photon energies make occupancy less likely.</p>",
+   "C": "<p>A first-order expansion about <span class=\"fl-inline\">x=0</span> does not apply in this tail. It would also predict a growing occupation.</p>"
   }
  },
  "MCQ-15": {
@@ -374,9 +374,9 @@ Feynman.add('3-04', 'answers', {
   "page": 17,
   "why": "<p>For <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)\\ll1</span> the leading term is <span class=\"fl-inline\">e^x-1\\simeq x</span>. Each mode then carries mean thermal energy <span class=\"fl-inline\">\\hbar\\omega/x=k_BT</span>. Multiplying by the mode density gives the Rayleigh–Jeans limit,</p><span class=\"fl-display\">u_\\omega\\simeq\\frac{k_BT\\,\\omega^2}{\\pi^2c^3}.</span><p>The cancellation of <span class=\"fl-inline\">\\hbar</span> is a useful check on this classical limit.</p>",
   "other": {
-   "A": "<p>This omits the large low-frequency occupation.</p>",
-   "B": "<p>The frequency power is inverted.</p>",
-   "C": "<p>This is the high-frequency Wien form.</p>"
+   "A": "<p>This assigns one photon to each mode. A small photon energy compared with <span class=\"fl-inline\">k_BT</span> permits a mean occupation much larger than one.</p>",
+   "B": "<p>This counts only one polarization. The two allowed transverse polarizations contribute equally at a given frequency.</p>",
+   "C": "<p>The exponential occupation factor describes the high-frequency tail. At low frequency the occupation grows as <span class=\"fl-inline\">k_BT/(\\hbar\\omega)</span>.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('3-04', 'answers', {
   "page": 17,
   "why": "<p>Substitute <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)</span> in the integral of <span class=\"fl-inline\">u_\\omega</span> over all positive frequencies. Three powers of <span class=\"fl-inline\">T</span> arise from <span class=\"fl-inline\">\\omega^3</span> and one from <span class=\"fl-inline\">d\\omega</span>,</p><span class=\"fl-display\">u(T)=\\frac{(k_BT)^4}{\\pi^2c^3\\hbar^3}</span><span class=\"fl-display\">\\quad\\times\\int_0^\\infty\\frac{x^3\\,dx}{e^x-1}.</span><p>The dimensionless integral is constant. Doubling the temperature multiplies the energy density by sixteen.</p>",
   "other": {
-   "A": "<p>One power describes a single classical mode, not the full spectrum.</p>",
-   "B": "<p>The mode density contributes additional powers.</p>",
-   "C": "<p>Photon number density scales as <i>T<sup>3</sup></i>, while energy density has one extra power.</p>"
+   "A": "<p>Each mode in the classical limit has energy proportional to <span class=\"fl-inline\">T</span>. The range of significantly populated modes grows with temperature too.</p>",
+   "B": "<p>The spherical shell supplies two powers of frequency, but the photon energy and the width of the populated band also vary with temperature.</p>",
+   "C": "<p>This is the scaling of the total photon number density. Weighting the photons by their energies adds one more power of <span class=\"fl-inline\">T</span>.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('3-04', 'answers', {
   "page": 17,
   "why": "<p>The graph per unit wavelength has height</p><span class=\"fl-display\">u_\\lambda(\\lambda)=u_\\omega(2\\pi c/\\lambda)\\frac{2\\pi c}{\\lambda^2}.</span><p>Even at the wavelength corresponding to the peak of <span class=\"fl-inline\">u_\\omega</span>, the factor <span class=\"fl-inline\">\\lambda^{-2}</span> still has a nonzero slope. The product therefore peaks elsewhere, although matching intervals still contain the same energy.</p>",
   "other": {
-   "A": "<p>No physical photon energy changes.</p>",
-   "B": "<p>Unit conversion does not alter temperature.</p>",
-   "D": "<p>Both forms include the same polarizations.</p>"
+   "A": "<p>A photon still has energy <span class=\"fl-inline\">\\hbar\\omega=hc/\\lambda</span>. Only the widths of the spectral bins change under conversion.</p>",
+   "B": "<p>Both spectra describe the same cavity at the same temperature. Integrating over corresponding bands gives exactly the same energy.</p>",
+   "D": "<p>Both spectra can include both polarizations. Even a constant factor of two would change the height without moving the maximum.</p>"
   }
  },
  "MCQ-41": {
@@ -494,9 +494,9 @@ Feynman.add('3-04', 'answers', {
   "page": 21,
   "why": "<p>Evaluate the occupation at <span class=\"fl-inline\">x=\\hbar\\omega/(k_BT)=3</span> and expose the leading exponential,</p><span class=\"fl-display\">\\bar n=\\frac{e^{-3}}{1-e^{-3}}\\simeq0.0524.</span><p>The Wien estimate <span class=\"fl-inline\">e^{-3}\\simeq0.0498</span> is about five percent low. The low-frequency prediction <span class=\"fl-inline\">1/3</span> is far too large at this energy.</p>",
   "other": {
-   "A": "<p>The <i>1/x</i> approximation requires <i>x&lt;&lt;1</i>.</p>",
-   "C": "<p>Thermal occupation decreases with energy.</p>",
-   "D": "<p>Equilibrium photon number per mode is not fixed.</p>"
+   "A": "<p>The classical estimate <span class=\"fl-inline\">1/x</span> assumes <span class=\"fl-inline\">x\\ll1</span>. At <span class=\"fl-inline\">x=3</span> this gives more than six times the actual occupation.</p>",
+   "C": "<p>The Boltzmann factor for an energy cost of <span class=\"fl-inline\">3k_BT</span> decays with the energy. A growing exponential predicts a highly occupied mode.</p>",
+   "D": "<p>A single mode can have zero, one or several photons. Here the energy cost of even one photon makes the empty state most probable.</p>"
   }
  },
  "FRQ-01": {
