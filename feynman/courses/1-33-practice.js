@@ -75,12 +75,12 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>For a completely polarized state described by Stokes parameters, which relation holds?</p>",
+   "prompt": "<p>Which relation holds for every nonzero fully polarized beam described by Stokes parameters?</p>",
    "choices": [
-    "<i>S<sub>0</sub>=0</i>",
-    "<i>S<sub>1</sub><sup>2</sup>+S<sub>2</sub> <sup>2</sup>+S<sub>3</sub> <sup>2</sup>=S<sub>0</sub><sup>2</sup></i>",
-    "<i>S<sub>1</sub>=S<sub>2</sub>=S<sub>3</sub></i> for every state",
-    "<i>S<sub>3</sub></i> must vanish"
+    "<span class=\"fl-inline\">S_0=0</span>",
+    "<span class=\"fl-inline\">S_1^2+S_2^2+S_3^2=S_0^2</span>",
+    "<span class=\"fl-inline\">S_1=S_2=S_3</span> for every state",
+    "<span class=\"fl-inline\">S_3</span> must vanish"
    ],
    "section": "1"
   },
@@ -116,19 +116,19 @@ Feynman.add('1-33', 'practice', {
     "Two additional spatial dimensions",
     "Electric and magnetic field separately",
     "Ordinary and extraordinary rays separately",
-    "A convenient encoding of amplitude phase in one spatial component"
+    "Two quadrature coefficients encoding amplitude and phase in one spatial component"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Incident light travels along <i>+z</i>, and single-dipole scattering is observed along <i>+x</i>. Which incident electric component can radiate most strongly toward the observer?</p>",
+   "prompt": "<p>A plane wave travels along <span class=\"fl-inline\">+z</span> and drives an isotropic electric dipole. For observation along <span class=\"fl-inline\">+x</span>, which incident electric component produces the scattered far field?</p>",
    "choices": [
-    "The <i>x</i> component only",
-    "A longitudinal <i>z</i> component only",
-    "The <i>y</i> component",
-    "Both <i>x</i> and <i>y</i> components equally at exactly <i>90°</i>"
+    "The <span class=\"fl-inline\">x</span> component only",
+    "A longitudinal <span class=\"fl-inline\">z</span> component only",
+    "The <span class=\"fl-inline\">y</span> component",
+    "The <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> components equally"
    ],
    "section": "2"
   },
@@ -147,7 +147,7 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>In ideal single Rayleigh scattering of unpolarized light, the degree of linear polarization is <i>P=sin<sup>2</sup>Θ/(1+cos<sup>2</sup>Θ)</i>. What is <i>P</i> at <i>Θ=60°</i>?</p>",
+   "prompt": "<p>In ideal single Rayleigh scattering of unpolarized light, <span class=\"fl-inline\">P=\\sin^2\\Theta/(1+\\cos^2\\Theta)</span>. What is <span class=\"fl-inline\">P</span> at <span class=\"fl-inline\">\\Theta=60^\\circ</span>?</p>",
    "choices": [
     "<i>0.25</i>",
     "<i>0.40</i>",

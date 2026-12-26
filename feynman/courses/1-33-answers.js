@@ -62,7 +62,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-07": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Fully polarized states lie on the Poincaré sphere, whose radius in <i>(S<sub>1</sub>,S<sub>2</sub>,S<sub>3</sub>)</i> equals <i>S<sub>0</sub></i>.</p><p><b>Diagnostic note.</b> Partial polarization gives a smaller radius, so the corresponding Stokes point lies inside the sphere.</p>",
+  "why": "<p>Let the Jones components have magnitudes <span class=\"fl-inline\">a,b</span> and relative phase <span class=\"fl-inline\">\\delta</span>. In common intensity units <span class=\"fl-inline\">S_0=a^2+b^2</span> and <span class=\"fl-inline\">S_1=a^2-b^2</span>. The remaining two components are the cosine and sine quadratures of the correlation, up to a sign convention.</p><span class=\"fl-display\">S_2^2+S_3^2=4a^2b^2(\\cos^2\\delta+\\sin^2\\delta).</span><p>Adding <span class=\"fl-inline\">S_1^2</span> gives <span class=\"fl-inline\">(a^2+b^2)^2=S_0^2</span>. A partially polarized beam has a shorter Stokes vector for the same total intensity.</p>",
   "other": {
    "A": "<p><i>S<sub>0</sub></i> is total intensity and is positive for a nonzero beam.</p>",
    "C": "<p>Equality of all three components describes only special points, not every polarization.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Relative phase controls the timing between transverse components and can turn a line into an ellipse or circle without ideal loss.</p><p><b>Diagnostic note.</b> Retarders exploit exactly this distinction: they change relative phase while conserving ideal total intensity.</p>",
+  "why": "<p>Start with the normalized vector <span class=\"fl-inline\">(1,1)^{\\mathsf T}/\\sqrt2</span>. Delay one component by a quarter cycle relative to the other, choosing the phase sign that multiplies its entry by <span class=\"fl-inline\">i</span>. The new vector is <span class=\"fl-inline\">(1,i)^{\\mathsf T}/\\sqrt2</span>.</p><span class=\"fl-display\">|E_x|^2+|E_y|^2=\\tfrac12+\\tfrac12=1.</span><p>The motion has changed from linear to circular while the total intensity is unchanged. An ideal retarder performs exactly this type of operation.</p>",
   "other": {
    "A": "<p>A common phase is globally unobservable in polarization and cannot reshape the ellipse.</p>",
    "C": "<p>Renaming an axis changes language, not the physical field state.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Stokes parameters or a coherence matrix describe averaged component correlations, including partial and zero polarization.</p><p><b>Diagnostic note.</b> \"Unpolarized\" describes measured correlations, not the absence of an instantaneous electric direction.</p>",
+  "why": "<p>Average the products of the complex component amplitudes over the detector's integration time. The diagonal entries of the coherence matrix are <span class=\"fl-inline\">\\langle|E_x|^2\\rangle</span> and <span class=\"fl-inline\">\\langle|E_y|^2\\rangle</span>. The off-diagonal correlation is <span class=\"fl-inline\">\\langle E_x E_y^*\\rangle</span> and its conjugate.</p><p>For instance, equal component powers with a uniformly wandering relative phase have zero mean cross term. The resulting matrix is proportional to the identity, describing unpolarized light even when the instantaneous field is nonzero.</p>",
   "other": {
    "A": "<p>One fixed Jones vector assumes stable coherence and cannot encode arbitrary fast statistical fluctuations.</p>",
    "C": "<p>Statistical variation of transverse components does not create a longitudinal wave.</p>",
@@ -92,7 +92,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 6,
-  "why": "<p>A complex number compactly stores an amplitude and phase for one harmonic spatial component.</p><p><b>Diagnostic note.</b> Taking the real physical field at the end removes the apparent extra complex dimension.</p>",
+  "why": "<p>A single Jones entry <span class=\"fl-inline\">a+ib</span> supplies two coefficients for one spatial component. At <span class=\"fl-inline\">z=0</span> with a negative time exponent,</p><span class=\"fl-display\">\\operatorname{Re}[(a+ib)e^{-i\\omega t}]</span><span class=\"fl-display\">=a\\cos\\omega t+b\\sin\\omega t.</span><p>For example, <span class=\"fl-inline\">3+4i</span> gives amplitude <span class=\"fl-inline\">5</span> for that component with coefficient phase <span class=\"fl-inline\">\\arctan(4/3)</span>. A separate Jones entry describes the other transverse direction.</p>",
   "other": {
    "A": "<p>Physical spatial directions are the separate Jones entries, such as <i>x</i> and <i>y</i>, not real and imaginary parts.</p>",
    "B": "<p>A Jones vector normally represents electric-field components; magnetic field is determined separately from propagation.</p>",
@@ -102,7 +102,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 6,
-  "why": "<p>A <i>y</i>-driven dipole is perpendicular to the <i>+x</i> observation direction and radiates strongly with observed <i>y</i> polarization.</p><p><b>Diagnostic note.</b> The surviving observed polarization is perpendicular to the scattering plane <i>xz</i>.</p>",
+  "why": "<p>The incident wave can drive the dipole along <span class=\"fl-inline\">x</span> or <span class=\"fl-inline\">y</span>. Project the incident field onto the plane perpendicular to the scattered direction <span class=\"fl-inline\">\\hat{\\mathbf x}</span>.</p><span class=\"fl-display\">\\mathbf E_{\\perp}=\\mathbf E-(\\mathbf E\\cdot\\hat{\\mathbf x})\\hat{\\mathbf x}=E_y\\hat{\\mathbf y}.</span><p>The <span class=\"fl-inline\">x</span>-driven dipole has an axial null toward the observer. Only the <span class=\"fl-inline\">y</span> component remains, perpendicular to the <span class=\"fl-inline\">xz</span> scattering plane.</p>",
   "other": {
    "A": "<p>A dipole driven along <i>x</i> is viewed along its oscillation axis and has zero ideal far radiation there.</p>",
    "B": "<p>The incident plane wave traveling along <i>z</i> has no longitudinal <i>z</i> electric component in this model.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-12": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The radiative field is proportional to the acceleration component transverse to the line of sight, which vanishes on axis.</p><p><b>Diagnostic note.</b> The angular intensity factor is <i>1-(</i><span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i><span class=\"fl-inline\">\\hat{\\mathbf{a}}</span><i>)<sup>2</sup>=sin<sup>2</sup>α</i>.</p>",
+  "why": "<p>If the acceleration makes angle <span class=\"fl-inline\">\\alpha</span> with the viewing direction, its transverse part has magnitude <span class=\"fl-inline\">a\\sin\\alpha</span>. The intensity depends on the square of that projection.</p><span class=\"fl-display\">I(\\alpha)\\propto a^2\\sin^2\\alpha.</span><p>On the axis, <span class=\"fl-inline\">\\alpha=0</span> or <span class=\"fl-inline\">\\pi</span>, so this factor vanishes even while the charges accelerate. The broadside direction at <span class=\"fl-inline\">\\pi/2</span> receives the largest radiation intensity.</p>",
   "other": {
    "A": "<p>Acceleration is a property of the source motion and does not stop because an observer moves to its axis.</p>",
    "C": "<p>The dipole zero applies to linear oscillation generally and is not restricted to circularly polarized excitation.</p>",
@@ -122,17 +122,17 @@ Feynman.add('1-33', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 7,
-  "why": "<p><i>P=(3/4)/(1+1/4)=(3/4)/(5/4)=3/5=0.60</i>.</p><p><b>Diagnostic note.</b> The value lies between the forward limit zero and the right-angle limit one.</p>",
+  "why": "<p>For unpolarized input the perpendicular and parallel scattered intensities are proportional to <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">\\cos^2\\Theta</span>. The degree of linear polarization is their difference divided by their sum. At <span class=\"fl-inline\">60^\\circ</span>, <span class=\"fl-inline\">\\cos^2\\Theta=1/4</span>, so</p><span class=\"fl-display\">P=\\frac{1-1/4}{1+1/4}=\\frac{3}{5}=0.60.</span><p>This falls between the forward value zero and the right-angle value one.</p>",
   "other": {
-   "A": "<p>This uses <i>cos<sup>2</sup> 60°</i> alone rather than the polarization ratio.</p>",
-   "B": "<p>It may result from placing <i>1+cos 60°</i> in the denominator, omitting the square.</p>",
-   "C": "<p>One half is not the value of the stated angular expression at <i>60°</i>.</p>"
+   "A": "<p>This gives the relative intensity of the parallel component. The polarization requires comparing both components.</p>",
+   "B": "<p>A polarization of <span class=\"fl-inline\">0.40</span> would require a parallel-to-perpendicular intensity ratio of <span class=\"fl-inline\">3/7</span>. Here the ratio is <span class=\"fl-inline\">1/4</span>.</p>",
+   "C": "<p>The cosine of <span class=\"fl-inline\">60^\\circ</span> is <span class=\"fl-inline\">1/2</span>. The intensity ratio uses its square and then enters a normalized difference.</p>"
   }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Multiple paths, nonsmall particles, ground reflection, and finite source or detector geometry mix the ideal single-scattering state.</p><p><b>Diagnostic note.</b> Departures from the ideal model are physical information about the atmosphere, not evidence against dipole radiation.</p>",
+  "why": "<p>Ideal single scattering at <span class=\"fl-inline\">90^\\circ</span> eliminates one polarization component. Extra light from other paths can restore some of that component. For example, adding unpolarized background <span class=\"fl-inline\">B</span> to a fully polarized signal of intensity <span class=\"fl-inline\">I</span> gives</p><span class=\"fl-display\">P=\\frac{(I+B/2)-B/2}{I+B}=\\frac I{I+B}.</span><p>If <span class=\"fl-inline\">B=I/4</span>, the measured degree falls to <span class=\"fl-inline\">0.80</span>. Multiple scattering, ground reflections, aerosols and a finite field of view can all change the mixture.</p>",
   "other": {
    "B": "<p>Air does not make ordinary optical waves longitudinal; the transverse-field condition remains central.</p>",
    "C": "<p>A dipole radiates zero, not maximum, along its acceleration axis.</p>",
