@@ -15,7 +15,7 @@ Feynman.add('2-10', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For a linear homogeneous dielectric completely filling an ideal capacitor,</p><span class=\"fl-display\">C=\\kappa C_0,\\quad\\varepsilon=\\kappa\\epsilon_0 ,\\quad\\kappa=1+\\chi _e</span><p>At fixed free charge, <i>E=E<sub>0</sub>/κ</i> and <i>V=V<sub>0</sub>/κ</i>. At fixed voltage, free plate charge increases to <i>κ Q<sub>0</sub></i>.</p><p>Begin with a vacuum capacitor, isolate it so <i>Q<sub>free</sub></i> cannot change, and insert a dielectric. The measured voltage falls, so <i>C=Q/V</i> rises. Reconnect a voltage source instead and the source supplies extra free charge until the old voltage is restored. These are two ensembles, not contradictory reports about one process.</p>",
+    "body": "<p>For an ideal parallel-plate capacitor of area <span class=\"fl-inline\">A</span> and gap <span class=\"fl-inline\">d</span>, a homogeneous linear isotropic dielectric gives <span class=\"fl-inline\">D=Q_{\\rm free}/A=\\varepsilon E</span>. Use <span class=\"fl-inline\">V=Ed</span> to eliminate the field.</p><span class=\"fl-display\">C=\\frac{Q_{\\rm free}}{V}=\\frac{\\varepsilon A}{d},\\qquad C_0=\\frac{\\epsilon_0 A}{d}</span><p>The ratio of these capacitances is the relative permittivity. In the linear model <span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\chi_e\\mathbf E</span>, so <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span> also relates this ratio to the susceptibility.</p><span class=\"fl-display\">C=\\kappa C_0,\\quad\\varepsilon=\\kappa\\epsilon_0 ,\\quad\\kappa=1+\\chi _e</span><p>With the source disconnected, <span class=\"fl-inline\">Q_{\\rm free}</span> stays fixed. The field and voltage fall to <span class=\"fl-inline\">E_0/\\kappa</span> and <span class=\"fl-inline\">V_0/\\kappa</span>. With a voltage source connected, <span class=\"fl-inline\">V</span> and <span class=\"fl-inline\">E</span> keep their original values while the source raises the plate charge to <span class=\"fl-inline\">\\kappa Q_0</span>. These two measurement procedures agree on the capacitance.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -39,6 +39,17 @@ Feynman.add('2-10', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Isolation holds <span class=\"fl-inline\">Q</span> fixed. A voltage drop by a factor of four requires <span class=\"fl-inline\">C=4C_0</span>, giving <span class=\"fl-inline\">\\kappa=4</span>. With the source connected the voltage stays at 12 V, and the source supplies enough charge to quadruple the initial plate charge. The voltage reading alone could no longer determine the permittivity.</p>"
+   },
+   {
+    "heading": "Worked Example · The same amount of dielectric in two geometries",
+    "kind": "example",
+    "body": "<p>Half the volume between ideal plates is filled with material of <span class=\"fl-inline\">\\kappa=4</span>. Find <span class=\"fl-inline\">C/C_0</span> when the material fills half the plate area across the whole gap, then when it covers the full area across half the gap. Neglect edge effects.</p><p><b>Solution.</b> Side by side, the two regions have the same voltage. Their free plate charges add, so the capacitances add in parallel.</p><span class=\"fl-display\">\\frac{C_{\\rm side}}{C_0}=\\frac12+\\frac{\\kappa}{2}=2.5</span><p>For stacked layers there is no free charge at the internal interface. The normal displacement has the same value <span class=\"fl-inline\">D=Q_{\\rm free}/A</span> in each layer. Sum the voltage drops instead.</p><span class=\"fl-display\">V=\\frac{Dd}{2\\epsilon_0}+\\frac{Dd}{2\\kappa\\epsilon_0}</span><span class=\"fl-display\">\\frac{C_{\\rm stack}}{C_0}=\\frac{2}{1+1/\\kappa}=1.6</span><p>In the stack the vacuum takes four times the voltage drop of the dielectric. Equal material volumes alone do not set the capacitance.</p>"
+   },
+   {
+    "heading": "Self-check · Detect an air gap",
+    "kind": "check",
+    "body": "<p>A dielectric with <span class=\"fl-inline\">\\kappa=10</span> covers the full plate area. A vacuum layer takes up <span class=\"fl-inline\">1\\%</span> of the total gap. How large is <span class=\"fl-inline\">C/C_0</span>, and what fraction of the voltage falls in the thin vacuum layer?</p>",
+    "answer": "<p>The same normal <span class=\"fl-inline\">D</span> crosses both layers. In units of <span class=\"fl-inline\">Dd/\\epsilon_0</span> the drops are <span class=\"fl-inline\">0.01</span> and <span class=\"fl-inline\">0.99/10</span>. Consequently</p><span class=\"fl-display\">\\frac{C}{C_0}=\\frac1{0.01+0.099}\\approx9.17</span><p>and the vacuum takes <span class=\"fl-inline\">0.01/0.109\\approx9.17\\%</span> of the voltage. Its field is ten times larger than the field in the dielectric, even though its thickness is small.</p>"
    }
   ]
  },
@@ -82,6 +93,12 @@ Feynman.add('2-10', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Polarization measures the vector sum per unit volume. Equal opposing contributions cancel even for large molecular moments. For number density <span class=\"fl-inline\">n</span> and moment magnitude <span class=\"fl-inline\">p</span>, the unbalanced population gives <span class=\"fl-inline\">P_z=(0.60-0.40)np=0.20np</span>. Changing the orientation statistics alone can change the macroscopic response.</p>"
+   },
+   {
+    "heading": "Self-check · Average over random molecular orientations",
+    "kind": "check",
+    "body": "<p>A cell contains <span class=\"fl-inline\">N</span> independent dipoles of fixed magnitude <span class=\"fl-inline\">p</span> with isotropically random orientations. The mean polarization vanishes. How does the root-mean-square polarization magnitude compare with the fully aligned value <span class=\"fl-inline\">np</span>, where <span class=\"fl-inline\">n=N/\\mathcal V</span> is the number density in volume <span class=\"fl-inline\">\\mathcal V</span>?</p>",
+    "answer": "<p>Square the vector sum. Each of the <span class=\"fl-inline\">N</span> diagonal terms is <span class=\"fl-inline\">p^2</span>. Every cross term has zero expectation because the two orientations are independent and each has zero vector mean.</p><span class=\"fl-display\">\\left\\langle|\\mathbf P|^2\\right\\rangle=\\frac{Np^2}{\\mathcal V^2}</span><span class=\"fl-display\">P_{\\rm rms}=\\frac{np}{\\sqrt N}</span><p>At fixed density, increasing the cell volume eightfold reduces this fluctuation by a factor <span class=\"fl-inline\">\\sqrt8</span>. A large averaging cell suppresses molecular noise but can also hide spatial variation.</p>"
    }
   ]
  },
