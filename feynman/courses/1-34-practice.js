@@ -399,12 +399,12 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>The energy of a <i>500 nm</i> photon is closest to</p>",
+   "prompt": "<p>A spectrometer measures a vacuum wavelength of <span class=\"fl-inline\">500\\,\\mathrm{nm}</span>. Taking <span class=\"fl-inline\">hc\\simeq1240\\,\\mathrm{eV\\,nm}</span>, what energy does each photon carry?</p>",
    "choices": [
-    "<i>0.248 eV</i>",
-    "<i>2.48 eV</i>",
-    "<i>24.8 eV</i>",
-    "<i>248 eV</i>"
+    "<span class=\"fl-inline\">0.248\\,\\mathrm{eV}</span>",
+    "<span class=\"fl-inline\">2.48\\,\\mathrm{eV}</span>",
+    "<span class=\"fl-inline\">24.8\\,\\mathrm{eV}</span>",
+    "<span class=\"fl-inline\">248\\,\\mathrm{eV}</span>"
    ],
    "section": "9"
   },
@@ -507,7 +507,7 @@ Feynman.add('1-34', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>A source approaches at <i>0.800c</i>. Its longitudinal Doppler frequency factor is</p>",
+   "prompt": "<p>A light source approaches an observer head-on at <span class=\"fl-inline\">0.800c</span>. What is the frequency ratio <span class=\"fl-inline\">D=f_{\\rm obs}/f_0</span>, where <span class=\"fl-inline\">f_0</span> is the source's rest frequency?</p>",
    "choices": [
     "<i>1.67</i>",
     "<i>2.00</i>",

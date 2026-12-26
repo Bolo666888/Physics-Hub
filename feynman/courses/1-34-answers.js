@@ -332,7 +332,7 @@ Feynman.add('1-34', 'answers', {
  "MCQ-34": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Using <i>E[eV]≈1240/λ[nm]</i>,</p><span class=\"fl-display\">E=\\frac{1240}{500}=2.48\\,\\mathrm{eV}.</span><p>It is the expected visible-photon energy.</p>",
+  "why": "<p>Light has momentum <span class=\"fl-inline\">p=h/\\lambda</span> and energy <span class=\"fl-inline\">E=pc</span>. Inserting the vacuum wavelength into <span class=\"fl-inline\">E=hc/\\lambda</span> cancels the nanometers in the supplied value of <span class=\"fl-inline\">hc</span>.</p><span class=\"fl-display\">E=\\frac{1240}{500}=2.48\\,\\mathrm{eV}.</span><p>Halving the wavelength would double both the photon momentum and its energy.</p>",
   "other": {
    "A": "<p>It is smaller by a factor ten, corresponding to a wavelength near <i>5000 nm</i>.</p>",
    "C": "<p>It is larger by a factor ten and belongs in the extreme ultraviolet.</p>",
@@ -422,11 +422,11 @@ Feynman.add('1-34', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 20,
-  "why": "<span class=\"fl-display\">D=\\sqrt{\\frac{1+0.800}{1-0.800}}=\\sqrt{\\frac{1.800}{0.200}}=\\sqrt9=3.00.</span><p>It combines arrival compression and time dilation.</p>",
+  "why": "<p>Two crests leave the source one proper period <span class=\"fl-inline\">T_0</span> apart. In the observer's frame the emissions are separated by <span class=\"fl-inline\">\\gamma T_0</span>. The second crest travels a shorter path because the source has moved closer by <span class=\"fl-inline\">v\\gamma T_0</span>.</p><span class=\"fl-display\">T_{\\rm obs}=\\gamma T_0(1-\\beta).</span><p>Invert this period ratio and substitute <span class=\"fl-inline\">\\gamma=(1-\\beta^2)^{-1/2}</span>.</p><span class=\"fl-display\">D=\\sqrt{\\frac{1+0.800}{1-0.800}}=\\sqrt{\\frac{1.800}{0.200}}=\\sqrt9=3.00.</span><p>One source period thus takes only one third of <span class=\"fl-inline\">T_0</span> to arrive.</p>",
   "other": {
-   "A": "<p><i>1.67</i> is the Lorentz factor, not the full Doppler factor.</p>",
-   "B": "<p>It is a plausible but incorrect partial factor.</p>",
-   "D": "<p><i>1/(1-β)=5</i> omits time dilation and overestimates the shift.</p>"
+   "A": "<p>The factor <span class=\"fl-inline\">\\gamma=1.67</span> gives the time between emissions in units of the rest period. The travel time changes between the two emissions.</p>",
+   "B": "<p>A doubling would require <span class=\"fl-inline\">\\beta=(D^2-1)/(D^2+1)=0.600</span>. The specified approach is faster and produces a larger blueshift.</p>",
+   "D": "<p>Taking <span class=\"fl-inline\">1/(1-\\beta)=5</span> accounts for the changing path length but assumes the emissions are still separated by <span class=\"fl-inline\">T_0</span> in the observer's frame.</p>"
   }
  },
  "MCQ-44": {
