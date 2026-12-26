@@ -409,7 +409,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Vary the proper-time action between fixed endpoint events. Integration by parts gives the geodesic equation. In a local inertial frame at one point the connection vanishes, so the path is instantaneously straight. In arbitrary coordinates the connection terms reproduce gravitational acceleration. In the weak, slow-motion limit of a static metric with <i>g<sub>00</sub>≈1+2Φ/c<sup>2</sup></i>, the spatial equation reduces to <i>d<sup>2</sup></i> <b><i>x</i></b> <i>/dt<sup>2</sup>=-</i> ∇ <i>Φ</i>.</p>",
+    "body": "<p>For a massive test body, extremize proper time between fixed endpoint events. In an affine parameter, such as proper time along the geodesic, the same equation follows from the quadratic Lagrangian <span class=\"fl-inline\">\\mathcal L=g_{\\alpha\\beta}\\dot x^\\alpha\\dot x^\\beta/2</span>. The dots denote derivatives with respect to that parameter.</p><p>Integration by parts in the variation drops the endpoint term. The Euler–Lagrange equation becomes</p><span class=\"fl-display\">\\frac{d}{d\\tau}(g_{\\mu\\beta}\\dot x^\\beta)-\\tfrac12\\partial_\\mu g_{\\alpha\\beta}\\dot x^\\alpha\\dot x^\\beta=0.</span><p>Expand the first term and use the symmetry of <span class=\"fl-inline\">\\dot x^\\alpha\\dot x^\\beta</span> to combine the two metric derivatives.</p><span class=\"fl-display\">g_{\\mu\\beta}\\ddot x^\\beta+\\tfrac12(\\partial_\\alpha g_{\\mu\\beta}+\\partial_\\beta g_{\\mu\\alpha}-\\partial_\\mu g_{\\alpha\\beta})\\dot x^\\alpha\\dot x^\\beta=0</span><p>Multiplication by the inverse metric raises the first index and gives the connection in the geodesic equation. In local inertial coordinates at one event <span class=\"fl-inline\">\\Gamma=0</span>, so a free trajectory is instantaneously straight there.</p><p>For slow motion in a weak static field with <span class=\"fl-inline\">x^0=ct</span> and <span class=\"fl-inline\">g_{00}\\simeq1+2\\Phi/c^2</span>, the time–time term dominates the spatial equation. To leading order,</p><span class=\"fl-display\">\\Gamma^i{}_{00}\\simeq\\tfrac12\\partial_i g_{00},\\qquad \\frac{d^2x^i}{dt^2}\\simeq-c^2\\Gamma^i{}_{00}=-\\partial_i\\Phi.</span>",
     "heading": "Derivation"
    },
    {
@@ -443,6 +443,12 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The moving portions contribute <span class=\"fl-inline\">8(0.80)=6.4</span> years and the two years at rest contribute two more, totaling 8.4 years. Less time at high speed brings the elapsed time closer to the 10 years of the inertial clock at the origin.</p>"
+   },
+   {
+    "heading": "Self-check · Why use an affine parameter for a light ray?",
+    "kind": "check",
+    "body": "<p>In flat spacetime a light ray has <span class=\"fl-inline\">x^0=x=\\lambda</span> with <span class=\"fl-inline\">x^0=ct</span>. Reparametrize by <span class=\"fl-inline\">\\lambda=s^2</span> on <span class=\"fl-inline\">s&gt;0</span>. Does the interval become timelike? Why does <span class=\"fl-inline\">d^2x/ds^2=2</span> appear even though the connection vanishes?</p>",
+    "answer": "<p>The differentials are both <span class=\"fl-inline\">2s\\,ds</span>, so <span class=\"fl-inline\">ds_{\\rm interval}^2=(dx^0)^2-dx^2=0</span> throughout. The ray has no elapsed proper time to use as a parameter. The chain rule gives</p><span class=\"fl-display\">\\frac{d^2 x^\\mu}{ds^2}=\\frac{d^2\\lambda/ds^2}{d\\lambda/ds}\\frac{dx^\\mu}{ds}=\\frac1s\\frac{dx^\\mu}{ds}.</span><p>This extra term lies along the tangent. It records a change of parametrization. The original <span class=\"fl-inline\">\\lambda</span> is affine and gives zero second derivative in these inertial coordinates.</p>"
    }
   ]
  },
@@ -459,7 +465,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The contracted Bianchi identity gives ∇ <i><sub>μ</sub> G<sup>μν</sup>=0</i>, matching covariant stress-energy conservation. Dimensional coupling and the weak-field slow-motion limit fix the factor <i>8π G/c<sup>4</sup></i>. Linearize a static metric around Minkowski spacetime, let nonrelativistic mass density dominate <i>T<sub>00</sub></i>, and the time-time equation reduces to Poisson's law. In vacuum without <i>Λ</i>, <i>R<sub>μν</sub>=0</i>, yet Weyl curvature can describe tidal fields and gravitational waves.</p>",
+    "body": "<p>The contracted Bianchi identity gives <span class=\"fl-inline\">\\nabla_\\mu G^{\\mu\\nu}=0</span>. Metric compatibility also gives <span class=\"fl-inline\">\\nabla_\\mu g^{\\mu\\nu}=0</span>, so a constant cosmological term is consistent with <span class=\"fl-inline\">\\nabla_\\mu T^{\\mu\\nu}=0</span>.</p><p>To see the numerical factor in the Newtonian limit, set <span class=\"fl-inline\">\\Lambda=0</span> and write the coupling temporarily as <span class=\"fl-inline\">\\kappa</span>. Contract the field equation in four spacetime dimensions. With <span class=\"fl-inline\">T=g^{\\mu\\nu}T_{\\mu\\nu}</span>,</p><span class=\"fl-display\">R-2R=\\kappa T,\\qquad R_{\\mu\\nu}=\\kappa(T_{\\mu\\nu}-\\tfrac12g_{\\mu\\nu}T).</span><p>In a nearly static weak field dominated by nonrelativistic matter, <span class=\"fl-inline\">T_{00}\\simeq T\\simeq\\rho c^2</span> for the stated signature. Keep the first-order spatial derivatives of <span class=\"fl-inline\">\\Gamma^i{}_{00}</span> and neglect products of small connections.</p><span class=\"fl-display\">R_{00}\\simeq\\partial_i\\Gamma^i{}_{00}\\simeq\\frac{\\nabla^2\\Phi}{c^2}\\simeq\\tfrac12\\kappa\\rho c^2</span><p>Matching <span class=\"fl-inline\">\\nabla^2\\Phi=4\\pi G\\rho</span> fixes <span class=\"fl-inline\">\\kappa=8\\pi G/c^4</span>. In vacuum the Ricci tensor then vanishes, while Weyl curvature can still describe tidal fields or gravitational waves.</p>",
     "heading": "Derivation"
    },
    {
@@ -493,6 +499,17 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The slope of the acceleration is finite. The particles have relative acceleration <span class=\"fl-inline\">-4\\pi G\\rho\\,\\Delta x/3</span> toward each other. The same result holds along each axis. A vanishing field at a point is compatible with nonzero matter density and curvature.</p>"
+   },
+   {
+    "heading": "Worked Example · Keep the pressure terms in the source",
+    "kind": "example",
+    "body": "<p>In a local orthonormal rest frame let a fluid have energy density <span class=\"fl-inline\">u</span> and isotropic pressure <span class=\"fl-inline\">p</span>. Find the combination entering <span class=\"fl-inline\">R_{00}</span> when <span class=\"fl-inline\">\\Lambda=0</span>. Compare a cold fluid with radiation at the same energy density.</p><p><b>Solution.</b> In this frame <span class=\"fl-inline\">T_{\\mu\\nu}</span> has diagonal entries <span class=\"fl-inline\">(u,p,p,p)</span> and the metric has signs <span class=\"fl-inline\">(+,-,-,-)</span>. The trace is <span class=\"fl-inline\">u-3p</span>. Use the trace-reversed equation.</p><span class=\"fl-display\">R_{00}=\\frac{8\\pi G}{c^4}\\left[u-\\frac{u-3p}{2}\\right]=\\frac{4\\pi G}{c^4}(u+3p)</span><p>For negligible pressure the bracket is <span class=\"fl-inline\">u</span>. For isotropic radiation <span class=\"fl-inline\">p=u/3</span>, so it is <span class=\"fl-inline\">2u</span>. This comparison concerns a local curvature component. It does not determine the external mass of a box of radiation without including the walls and their stresses.</p>"
+   },
+   {
+    "heading": "Self-check · A vanishing scalar with a nonzero source",
+    "kind": "check",
+    "body": "<p>For that radiation fluid, what are <span class=\"fl-inline\">T</span> and the Ricci scalar <span class=\"fl-inline\">R</span>? Does this imply a vacuum region?</p>",
+    "answer": "<p>Substituting <span class=\"fl-inline\">p=u/3</span> gives <span class=\"fl-inline\">T=u-3p=0</span>. With <span class=\"fl-inline\">\\Lambda=0</span> the trace equation gives <span class=\"fl-inline\">R=-\\kappa T=0</span>. However,</p><span class=\"fl-display\">T_{00}=u,\\qquad R_{00}=\\frac{8\\pi G}{c^4}u.</span><p>For <span class=\"fl-inline\">u&gt;0</span> both tensors have nonzero components. Tracing has canceled the pressure and energy contributions only in the scalar.</p>"
    }
   ]
  },
