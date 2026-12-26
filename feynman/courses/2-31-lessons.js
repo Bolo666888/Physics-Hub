@@ -12,7 +12,7 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Apply fields along each coordinate direction in turn. A field along the <i>j</i>-axis can produce three measured polarization components; those three proportionality constants form the <i>j</i>-th column. Superposition then gives the response to any field. In a fortunate principal-axis basis the off-diagonal elements vanish, but in a general laboratory basis they are essential. If <i>α<sub>xx</sub>≠α<sub>yy</sub></i>, a field at forty-five degrees gives unequal response components, so <b><i>P</i></b> tilts away from <b><i>E</i></b>. The nine displayed components describe one geometric linear map rather than nine unrelated scalar properties.</p>",
+    "body": "<p>Apply a field <span class=\"fl-inline\">E_0\\hat{\\mathbf e}_j</span> and measure all three polarization components. For that trial the sum over input components has just one nonzero term.</p><span class=\"fl-display\">\\alpha_{ij}=\\frac{P_i(E_0\\hat{\\mathbf e}_j)}{E_0}</span><p>The three readings give column <span class=\"fl-inline\">j</span>. Repeat along independent axes, keeping the field weak enough for linearity. If there is an offset at zero field, subtract it before dividing. Reversing the field lets you separate a constant offset from the part that changes sign.</p><p>A diagonal response in principal axes need not map a field to a parallel polarization. For a field at angle <span class=\"fl-inline\">\\theta</span> in a principal plane, write <span class=\"fl-inline\">\\psi</span> for the resulting polarization angle. Where both ratios are defined,</p><span class=\"fl-display\">\\tan\\psi=\\frac{P_y}{P_x}=\\frac{\\alpha_{yy}}{\\alpha_{xx}}\\tan\\theta.</span><p>With unequal diagonal entries a <span class=\"fl-inline\">45^\\circ</span> field therefore tilts toward the axis of larger positive response. Rotating the coordinate axes can also introduce off-diagonal entries. All these measurements describe one linear map.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The second row requires <span class=\"fl-inline\">0.01E_x+0.02E_y=0</span>, so <span class=\"fl-inline\">E_y=-E_x/2</span>. The first row then gives <span class=\"fl-inline\">P_x=(0.035\\,\\mathrm{nF/m})E_x</span>, which remains nonzero. A zero component can result from cancellation between two drives.</p>"
+   },
+   {
+    "heading": "Self-check · Remove an unknown zero-field offset",
+    "kind": "check",
+    "body": "<p>Apply <span class=\"fl-inline\">+100\\,\\mathrm{V/m}</span> and <span class=\"fl-inline\">-100\\,\\mathrm{V/m}</span> along <span class=\"fl-inline\">x</span>. The measured polarization vectors in <span class=\"fl-inline\">\\mathrm{nC/m^2}</span> are <span class=\"fl-inline\">(4.5,0.8)</span> and <span class=\"fl-inline\">(-3.5,-1.2)</span>. Assume a constant instrument offset plus a linear material response. Recover the offset and the first response column.</p>",
+    "answer": "<p>The half-sum removes the linear part, giving the offset <span class=\"fl-inline\">(0.5,-0.2)\\,\\mathrm{nC/m^2}</span>. The half-difference is <span class=\"fl-inline\">(4,1)\\,\\mathrm{nC/m^2}</span>. Dividing by the positive trial strength gives</p><span class=\"fl-display\">\\binom{\\alpha_{xx}}{\\alpha_{yx}}=\\binom{0.040}{0.010}\\,\\mathrm{nF/m}.</span><p>These agree with the first column in the worked example. A trial along a second independent direction is still needed to find the other column.</p>"
    }
   ]
  },
@@ -58,11 +64,11 @@ Feynman.add('2-31', 'lessons', [
     "body": "<p>How do the components change when the same crystal and physical fields are described with a rotated orthonormal coordinate basis?</p>"
    },
    {
-    "body": "<p>Use a passive convention: the new basis vectors satisfy <b><i>e</i></b> <i>'<sub>i</sub>=R<sub>ij</sub></i> <b><i>e</i></b><i><sub>j</sub></i>, where <i>R R<sup>T</sup></i> is the identity tensor and <i>det R=1</i> for a proper rotation. Then vector components transform as <i>v'<sub>i</sub>=R<sub>ij</sub>v<sub>j</sub></i>. Requiring <b><i>P</i></b> <i>=</i> <b><i>α</i></b> <b><i>E</i></b> to describe the same relation in both bases determines the tensor rule.</p><span class=\"fl-display\">v'_i=\\sum_j R_{ij}v_j,\\quad\\alpha '_{ij}=\\sum_{k,l}R_{ik}R_{jl}\\alpha _{kl},\\quad\\boldsymbol\\alpha '=R\\boldsymbol\\alpha  R^T</span>",
+    "body": "<p>For a passive change of orthonormal axes, let <span class=\"fl-inline\">\\hat{\\mathbf e}'_i=\\sum_j R_{ij}\\hat{\\mathbf e}_j</span>. Row <span class=\"fl-inline\">i</span> of <span class=\"fl-inline\">R</span> gives the new basis vector in the old coordinates. Taking scalar projections onto these rows gives <span class=\"fl-inline\">\\mathbf v'=R\\mathbf v</span>. Orthogonality means <span class=\"fl-inline\">R^{-1}=R^T</span>.</p><span class=\"fl-display\">v'_i=\\sum_j R_{ij}v_j,\\quad\\alpha '_{ij}=\\sum_{k,l}R_{ik}R_{jl}\\alpha _{kl},\\quad\\boldsymbol\\alpha '=R\\boldsymbol\\alpha  R^T</span><p>The last equality tells us how to express the same physical response in new coordinates. A proper rotation has <span class=\"fl-inline\">\\det R=1</span>.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Start with <i>P'<sub>i</sub>=R<sub>ik</sub>P<sub>k</sub></i>, substitute <i>P<sub>k</sub>=α<sub>kl</sub>E<sub>l</sub></i>, and use <i>E<sub>l</sub>=R<sub>jl</sub>E'<sub>j</sub></i>, which follows from orthogonality. Collecting the coefficient of <i>E'<sub>j</sub></i> gives two rotation factors, one for each tensor index. An active rotation of the crystal with fixed axes uses the inverse-looking matrix order; the apparent disagreement vanishes once the physical operation is declared. Similarity by an orthogonal matrix preserves trace, determinant, eigenvalues, symmetry, and scalar contractions.</p>",
+    "body": "<p>Apply the component rule to both polarization and electric field. Substitute the old constitutive law, then write the old field in terms of the new components.</p><span class=\"fl-display\">\\mathbf P'=R\\mathbf P=R\\boldsymbol\\alpha\\mathbf E=R\\boldsymbol\\alpha R^T\\mathbf E'</span><p>Since the field can be chosen arbitrarily, its coefficient is <span class=\"fl-inline\">\\boldsymbol\\alpha'</span>. Each of the two indices has received one rotation factor. The scalar energy product is unchanged because <span class=\"fl-inline\">(R\\mathbf E)^T(R\\mathbf P)=\\mathbf E^T\\mathbf P</span>. The eigenvalues, trace, determinant and symmetry of the matrix are preserved.</p><p>For an <b>active</b> rotation of a sample by a physical matrix <span class=\"fl-inline\">Q</span> with the lab axes fixed, first express the applied lab field in the sample frame as <span class=\"fl-inline\">Q^T\\mathbf E</span>. Transform the response back by <span class=\"fl-inline\">Q</span>. This gives <span class=\"fl-inline\">Q\\boldsymbol\\alpha Q^T</span> in the lab. Rotating the axes instead by that same physical angle would give <span class=\"fl-inline\">R=Q^T</span>. Keeping track of what moved fixes the sign of the mixed component.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,12 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>A rotation preserves the determinant as well as the trace, since <span class=\"fl-inline\">\\det R\\det R^T=1</span>. The original determinant is <span class=\"fl-inline\">25-4=21</span>, whereas the proposed diagonal product is 16. Agreement of the trace alone does not identify the principal values.</p>"
+   },
+   {
+    "heading": "Self-check · Rotate the sample or rotate the axes?",
+    "kind": "check",
+    "body": "<p>Start with <span class=\"fl-inline\">\\boldsymbol\\alpha=\\operatorname{diag}(6,2)</span> in the lab. Rotate the sample counterclockwise by <span class=\"fl-inline\">45^\\circ</span> about <span class=\"fl-inline\">z</span>. What is the sign of the mixed term? Compare rotating the coordinate axes counterclockwise by the same angle while leaving the sample fixed.</p>",
+    "answer": "<p>The strongest axis travels toward <span class=\"fl-inline\">(1,1)/\\sqrt2</span> when the sample turns. With <span class=\"fl-inline\">Q</span> the counterclockwise rotation, the two results are</p><span class=\"fl-display\">Q\\boldsymbol\\alpha Q^T=\\begin{pmatrix}4&amp;2\\\\2&amp;4\\end{pmatrix},\\qquad Q^T\\boldsymbol\\alpha Q=\\begin{pmatrix}4&amp;-2\\\\-2&amp;4\\end{pmatrix}.</span><p>Both matrices have eigenvalues <span class=\"fl-inline\">6,2</span>. The sign differs because the original strong axis has negative <span class=\"fl-inline\">y'</span> projection when only the axes are turned.</p>"
    }
   ]
  },
@@ -112,7 +124,7 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>A closed cycle that turns <i>E<sub>x</sub></i> and <i>E<sub>y</sub></i> on and off in different orders would extract net work if <i>α<sub>xy</sub>≠α<sub>yx</sub></i>; equilibrium reversibility therefore makes the tensor symmetric. The spectral theorem supplies three orthogonal eigenvectors and real eigenvalues. In that principal basis, cross terms vanish. Points in field-component space with fixed positive energy lie on an ellipsoid whose semi-axis along principal direction <i>i</i> is <i>√(2u<sub>0</sub>/α<sub>i</sub>)</i>. A larger principal polarizability therefore produces a shorter field-space semi-axis for the same stored energy.</p>",
+    "body": "<p>The incremental work density for reversible polarization is <span class=\"fl-inline\">\\mathbf E\\cdot d\\mathbf P</span>. The worked path test below uses <span class=\"fl-inline\">\\mathbf P\\cdot d\\mathbf E</span>. They are connected by the product rule</p><span class=\"fl-display\">d(\\mathbf E\\cdot\\mathbf P)=\\mathbf E\\cdot d\\mathbf P+\\mathbf P\\cdot d\\mathbf E.</span><p>Around a closed path the left side integrates to zero. If either integral is path independent, so is the other. In the linear case, comparing the two orders of raising field components forces <span class=\"fl-inline\">\\alpha_{ij}=\\alpha_{ji}</span>. For this symmetric tensor both differentials equal <span class=\"fl-inline\">d(\\mathbf E\\cdot\\mathbf P/2)</span>.</p><p>The spectral theorem then supplies orthogonal principal axes. For strictly positive principal values <span class=\"fl-inline\">\\alpha_i</span>, constant energy <span class=\"fl-inline\">u_0&gt;0</span> defines an ellipsoid with semi-axes</p><span class=\"fl-display\">a_i=\\sqrt{\\frac{2u_0}{\\alpha_i}}.</span><p>A larger principal response requires a smaller field for the same energy. A zero principal value would leave one field component unrestricted by this energy and the constant-energy surface would no longer be a bounded ellipsoid.</p>",
     "heading": "Derivation"
    },
    {
@@ -146,6 +158,12 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. The difference vanishes whenever either field component is zero, regardless of the mixed coefficients. A useful comparison must span a rectangle with nonzero area in field space. At finite frequency one must also distinguish equilibrium response from dissipative or history-dependent behavior.</p>"
+   },
+   {
+    "heading": "Self-check · Read a susceptibility ratio from an ellipse",
+    "kind": "check",
+    "body": "<p>In principal field coordinates a constant-energy ellipse reaches <span class=\"fl-inline\">E_1=3E_*</span> on the first axis and <span class=\"fl-inline\">E_2=2E_*</span> on the second. Which principal response is larger? What is <span class=\"fl-inline\">P_2/P_1</span> for an applied field with equal nonzero components?</p>",
+    "answer": "<p>At the two intercepts the same energy gives <span class=\"fl-inline\">9\\alpha_1 E_*^2=4\\alpha_2 E_*^2</span>. Thus <span class=\"fl-inline\">\\alpha_2/\\alpha_1=9/4</span>. With equal applied components, the polarization ratio is also <span class=\"fl-inline\">9/4</span>. The shorter field-space axis corresponds to the larger response.</p>"
    }
   ]
  },
