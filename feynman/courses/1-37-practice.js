@@ -243,43 +243,43 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Destructive interference at one detector position conserves total probability or energy because</p>",
+   "prompt": "<p>Two lossless paths recombine at a balanced beam splitter with two output ports. What accounts for a dark port when all the input energy reaches the splitter?</p>",
    "choices": [
-    "the lost amount becomes rest mass.",
-    "it is redistributed to other positions.",
-    "detectors create negative events.",
-    "normalization is optional."
+    "The destructive cross term removes energy from both output ports.",
+    "Constructive interference sends the energy to the other port.",
+    "The dark detector must record negative counts to balance the other port.",
+    "Half the incident energy must remain stored in the splitter."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>In the electron experiment, clicks remain equal in size when beam current is lowered. This supports</p>",
+   "prompt": "<p>In a calibrated electron detector, reducing the beam current lowers the click rate while the collected charge per isolated click remains <span class=\"fl-inline\">-e</span>. What does this observation establish directly?</p>",
    "choices": [
-    "localized identical electron events.",
-    "a continuous charge fluid.",
-    "increasing electron mass at low rate.",
-    "classical wave-height detection."
+    "The detector receives localized events with a fixed unit of charge.",
+    "The current controls a continuous division of charge among pixels for each arrival.",
+    "Each electron has a definite slit label measurable from its click size.",
+    "The probability distribution across the screen must be uniform."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Sending electrons one at a time through a coherent two-slit apparatus</p>",
+   "prompt": "<p>A stable two-slit apparatus passes electrons one at a time. There is no path marker and the electron state remains coherent across both slits. What happens after many trials?</p>",
    "choices": [
-    "forces the bullet sum exactly.",
-    "prevents any statistical distribution.",
-    "makes each electron divide into two screen charges.",
-    "can still build an interference histogram."
+    "The histogram must become a sum of single-slit probabilities.",
+    "Each screen position can be occupied at most once.",
+    "Every electron leaves two half-charge marks on the screen.",
+    "A fringe pattern can emerge from the accumulated single clicks."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>The de Broglie wavelength is</p>",
+   "prompt": "<p>A free electron has momentum magnitude <span class=\"fl-inline\">p&gt;0</span>. What is its de Broglie wavelength?</p>",
    "choices": [
     "<span class=\"fl-inline\">p/h</span>",
     "<span class=\"fl-inline\">hp</span>",
@@ -291,12 +291,12 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>In a paraxial two-slit geometry, fringe spacing is approximately</p>",
+   "prompt": "<p>Light of wavelength <span class=\"fl-inline\">\\lambda</span> passes through two narrow slits separated by <span class=\"fl-inline\">d</span>. For screen distance <span class=\"fl-inline\">L</span> in the far field, how far apart are adjacent bright fringes near the axis?</p>",
    "choices": [
-    "<i>d/(λ L)</i>",
-    "<i>dL/λ</i>",
-    "<i>λ d/L</i>",
-    "<i>λ L/d</i>"
+    "<span class=\"fl-inline\">d/(\\lambda L)</span>",
+    "<span class=\"fl-inline\">dL/\\lambda</span>",
+    "<span class=\"fl-inline\">\\lambda d/L</span>",
+    "<span class=\"fl-inline\">\\lambda L/d</span>"
    ],
    "section": "4"
   },
@@ -305,34 +305,34 @@ Feynman.add('1-37', 'practice', {
    "page": 9,
    "prompt": "<p>Electrons of wavelength <span class=\"fl-inline\">0.10\\,\\mathrm{nm}</span> pass through two slits separated by <span class=\"fl-inline\">1.0\\,\\mu\\mathrm m</span>. What is the paraxial fringe spacing on a screen <span class=\"fl-inline\">1.0\\,\\mathrm m</span> away?</p>",
    "choices": [
-    "<i>10 m</i>",
-    "<i>0.10 mm</i>",
-    "<i>10 mm</i>",
-    "<i>0.10 nm</i>"
+    "<span class=\"fl-inline\">10\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">0.10\\,\\mathrm{mm}</span>",
+    "<span class=\"fl-inline\">10\\,\\mathrm{mm}</span>",
+    "<span class=\"fl-inline\">0.10\\,\\mathrm{nm}</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>With coherent indistinguishable alternatives, the correct combined probability is</p>",
+   "prompt": "<p>Coherent paths with amplitudes <span class=\"fl-inline\">\\phi_1</span> and <span class=\"fl-inline\">\\phi_2</span> lead to the same complete quantum event. Which rule gives its probability for arbitrary complex amplitudes?</p>",
    "choices": [
-    "<i>|φ<sub>1</sub>|<sup>2</sup>+|φ<sub>2</sub>|<sup>2</sup></i> always.",
-    "<i>φ<sub>1</sub><sup>2</sup>+φ<sub>2</sub> <sup>2</sup></i> without absolute values.",
-    "<i>|φ<sub>1</sub>+φ<sub>2</sub>|<sup>2</sup></i>.",
-    "<i>|φ<sub>1</sub>|+|φ<sub>2</sub>|</i>."
+    "<span class=\"fl-inline\">|\\phi_1|^2+|\\phi_2|^2</span>",
+    "<span class=\"fl-inline\">\\phi_1^2+\\phi_2^2</span>",
+    "<span class=\"fl-inline\">|\\phi_1+\\phi_2|^2</span>",
+    "<span class=\"fl-inline\">(|\\phi_1|+|\\phi_2|)^2</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>If <i>φ<sub>1</sub>=0.3</i> and <i>φ<sub>2</sub>=-0.3</i>, the combined probability weight is</p>",
+   "prompt": "<p>For a single detector bin with no path record, let <span class=\"fl-inline\">\\phi_1=0.3</span> and <span class=\"fl-inline\">\\phi_2=-0.3</span>. What probability weight results?</p>",
    "choices": [
-    "<i>0</i>",
-    "<i>0.18</i>",
-    "<i>0.6</i>",
-    "<i>0.09</i>"
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">0.18</span>",
+    "<span class=\"fl-inline\">0.36</span>",
+    "<span class=\"fl-inline\">0.09</span>"
    ],
    "section": "5"
   },

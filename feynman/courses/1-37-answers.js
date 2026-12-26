@@ -202,31 +202,31 @@ Feynman.add('1-37', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Wave or quantum interference changes the spatial distribution. Regions of suppression are balanced by enhanced regions, leaving the integrated total consistent with conservation and normalization.</p><p>Redistribution is the correct global accounting.</p>",
+  "why": "<p>For equal input magnitudes, normalized port intensities are</p><span class=\"fl-display\">p_\\pm=\\frac{1\\pm\\cos\\delta}{2}.</span><p>The cross terms have opposite signs. When one port is dark the other carries the full intensity, and <span class=\"fl-inline\">p_++p_-=1</span> holds for every phase.</p>",
   "other": {
-   "A": "<p>Interference does not convert missing counts into rest mass.</p>",
-   "C": "<p>Detectors record nonnegative events only.</p>",
-   "D": "<p>Probability distributions must be normalized.</p>"
+   "A": "<p>A lossless splitter preserves the total output energy. Suppression at both ports would leave some incident energy unaccounted for.</p>",
+   "C": "<p>A zero amplitude gives a zero count rate. Measured probabilities at both ports are nonnegative.</p>",
+   "D": "<p>The two ports form the full set of outputs in this ideal steady-flow setup. No additional reservoir is required.</p>"
   }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Fixed click size and one-detector-at-a-time events show that charge is deposited in localized identical units while rate changes.</p><p>It states the quantum's detection signature.</p>",
+  "why": "<p>A detector that collects <span class=\"fl-inline\">N</span> individual electrons records total charge <span class=\"fl-inline\">-Ne</span>. Changing the arrival rate changes the accumulated charge in a fixed time. The same size of each isolated signal supports a discrete detection model and leaves the shape of the spatial distribution open.</p>",
   "other": {
-   "B": "<p>A continuous fluid would permit arbitrarily small proportional deposits.</p>",
-   "C": "<p>Electron rest mass does not depend on beam current.</p>",
-   "D": "<p>Classical wave height is continuous rather than equal lump detection.</p>"
+   "B": "<p>Dividing each arrival among multiple pixels as fractional charges would conflict with the measured full charge per isolated event in this model.</p>",
+   "C": "<p>Both routes produce the same detected charge. The click size supplies no way to identify a slit.</p>",
+   "D": "<p>The charge of an individual click and the frequency of clicks at different positions are separate measurements.</p>"
   }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Self-interference does not require overlapping electrons. Each trial samples the same coherent probability distribution, and many independent dots reveal it.</p><p>It is observed in low-flux interference experiments.</p>",
+  "why": "<p>For each arrival the two paths to a given bin enter the same probability <span class=\"fl-inline\">|\\phi_1+\\phi_2|^2</span>. The interference term belongs to the two alternatives for that arrival. No interaction between simultaneous electrons is needed.</p>",
   "other": {
-   "A": "<p>The bullet sum applies to distinguishable classical routes.</p>",
-   "B": "<p>Repetition defines the statistical distribution.</p>",
-   "C": "<p>One electron produces one whole screen event.</p>"
+   "A": "<p>Separating successive electrons in time does not distinguish the two alternatives for an individual electron.</p>",
+   "B": "<p>The detector starts another trial after each count. Many separate electrons can be registered in the same bin over time.</p>",
+   "C": "<p>Each localization event deposits a full charge. The two alternatives contribute to its probability.</p>"
   }
  },
  "MCQ-24": {
@@ -234,19 +234,19 @@ Feynman.add('1-37', 'answers', {
   "page": 13,
   "why": "<p>For a matter wave the momentum magnitude is <span class=\"fl-inline\">p=\\hbar k</span>. Insert <span class=\"fl-inline\">k=2\\pi/\\lambda</span> and <span class=\"fl-inline\">\\hbar=h/(2\\pi)</span> to obtain</p><span class=\"fl-display\">\\lambda =h/p.</span><p>The ratio has units of length. Increasing the particle momentum by a factor of two halves the wavelength.</p>",
   "other": {
-   "A": "<p>It is inverse wavelength.</p>",
-   "B": "<p>Its dimensions are not length.</p>",
-   "D": "<p>It inserts an unnecessary speed of light.</p>"
+   "A": "<p>This is the number of wavelengths per unit length. The question asks for the length of a single wavelength.</p>",
+   "B": "<p>Planck's constant already has units of momentum times length. Multiplying by momentum again leaves two unwanted powers of momentum.</p>",
+   "D": "<p>This has units of inverse time. The spatial period of a matter wave must have dimensions of length.</p>"
   }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Small-angle maxima satisfy <i>dθ≈ mλ</i>, and <i>x≈ Lθ</i>. Adjacent orders are separated by <i>λ L/d</i>.</p><p>It has correct units and limits.</p>",
+  "why": "<p>In the far field the path difference is <span class=\"fl-inline\">d\\sin\\theta</span>. Near the axis, <span class=\"fl-inline\">\\sin\\theta\\simeq x/L</span>. Bright bands satisfy <span class=\"fl-inline\">dx_m/L=m\\lambda</span>, so subtracting successive positions gives</p><span class=\"fl-display\">x_{m+1}-x_m\\simeq\\frac{\\lambda L}{d}.</span><p>The same geometry applies to a coherent electron beam using its de Broglie wavelength.</p>",
   "other": {
-   "A": "<p>It is inverse length rather than length.</p>",
-   "B": "<p>It grows with slit separation in the wrong direction.</p>",
-   "C": "<p>It uses <i>d/L</i> rather than <i>L/d</i>.</p>"
+   "A": "<p>This has units of inverse length. It describes the spatial fringe frequency, the reciprocal of the spacing.</p>",
+   "B": "<p>This would make adjacent bright bands closer when the wavelength grows. A larger path difference is needed for one phase cycle at longer wavelength.</p>",
+   "C": "<p>The angular spacing is independent of screen distance. Moving the screen farther away increases the linear spacing.</p>"
   }
  },
  "MCQ-26": {
@@ -254,29 +254,29 @@ Feynman.add('1-37', 'answers', {
   "page": 13,
   "why": "<p>For successive bright fringes the path difference changes by <span class=\"fl-inline\">\\lambda</span>, so <span class=\"fl-inline\">d\\Delta x/L=\\lambda</span> in the small-angle limit. Use <span class=\"fl-inline\">\\lambda=10^{-10}\\,\\mathrm m</span> and <span class=\"fl-inline\">d=10^{-6}\\,\\mathrm m</span>.</p><span class=\"fl-display\">\\Delta x=\\frac{10^{-10}(1)}{10^{-6}}=10^{-4}\\,\\mathrm{m}=0.10\\,\\mathrm{mm}.</span><p>The ratio <span class=\"fl-inline\">L/d=10^6</span> explains how a subnanometer wavelength produces a visible-scale spacing.</p>",
   "other": {
-   "A": "<p>It is larger by <i>10<sup>5</sup></i>.</p>",
-   "C": "<p>It is larger by <i>100</i>.</p>",
-   "D": "<p>It ignores geometric magnification <i>L/d</i>.</p>"
+   "A": "<p>Here <span class=\"fl-inline\">\\lambda/d=10^{-4}</span>, a small angle in radians. A spacing ten times the screen distance would also violate the paraxial assumption.</p>",
+   "C": "<p>This would require <span class=\"fl-inline\">\\lambda/d=10^{-2}</span> for a screen one meter away. The given lengths produce a ratio one hundred times smaller.</p>",
+   "D": "<p>This is the wavelength. The screen spacing includes the dimensionless magnification <span class=\"fl-inline\">L/d=10^6</span>.</p>"
   }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Indistinguishable alternatives interfere, so complex amplitudes combine before the Born rule is applied.</p><p>It preserves phase and generates the cross term.</p>",
+  "why": "<p>The final state carries no path label, so sum the complex contributions. Apply the Born rule once to that sum.</p><span class=\"fl-display\">P=|\\phi_1|^2+|\\phi_2|^2+2\\operatorname{Re}(\\phi_1^*\\phi_2).</span><p>The last term can have either sign, allowing both enhanced counts and dark fringes.</p>",
   "other": {
-   "A": "<p>It is valid for distinguishable or decohered alternatives, not always.</p>",
-   "B": "<p>Complex absolute squares, not raw squares, give probability.</p>",
-   "D": "<p>Adding magnitudes discards relative phase.</p>"
+   "A": "<p>This omits interference between the paths. It applies to outcomes carrying distinguishable records or to a suitable phase average.</p>",
+   "B": "<p>Without a conjugate, even one imaginary amplitude can give a negative square. A probability is real and nonnegative.</p>",
+   "D": "<p>This forces perfect constructive interference even for amplitudes of opposite phase. Their relative angle must be retained.</p>"
   }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The amplitudes cancel exactly: <i>φ<sub>1</sub>+φ<sub>2</sub>=0</i>, so the weight is <i>|0|<sup>2</sup>=0</i>.</p><p>Opposite equal amplitudes produce a dark point.</p>",
+  "why": "<p>Keep each sign until the paths have been combined. Their sum is <span class=\"fl-inline\">0.3-0.3=0</span>, so the bin has weight zero. Equivalently, the two positive terms total <span class=\"fl-inline\">0.18</span> and the cross term <span class=\"fl-inline\">2(0.3)(-0.3)=-0.18</span> cancels them.</p>",
   "other": {
-   "B": "<p><i>0.18</i> is the sum of separate probabilities.</p>",
-   "C": "<p>It adds magnitudes but does not square.</p>",
-   "D": "<p>It keeps only one path's probability.</p>"
+   "B": "<p>The value <span class=\"fl-inline\">0.09+0.09</span> describes a sum of distinguishable alternatives. It loses the negative interference term here.</p>",
+   "C": "<p>Adding the two absolute values before squaring would predict the bright fringe for two equal positive amplitudes.</p>",
+   "D": "<p>This is the probability weight from either path alone. The other path contributes an equal amplitude of opposite sign.</p>"
   }
  },
  "MCQ-29": {
