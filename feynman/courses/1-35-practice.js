@@ -688,14 +688,14 @@ Feynman.add('1-35', 'practice', {
    "id": "FRQ-13",
    "page": 17,
    "title": "Cone-response model",
-   "prompt": "<p>Let a stimulus produce <i>(L,M,S)=(0.75,0.45,0.20)</i>. Define <i>Y=L+M</i>, <i>R<sub>G</sub>=L-M</i>, and <i>B<sub>Y</sub>=S-0.50(L+M)</i>.</p><p><b>(a) (3 points)</b> Calculate the three transformed signals.</p><p><b>(b) (3 points)</b> Explain what this coordinate change does and does not imply about neural wiring.</p><p><b>(c) (3 points)</b> Explain the principle of univariance for one cone class.</p><p><b>(d) (3 points)</b> Construct a different <span class=\"fl-inline\">(L,M,S)</span> triplet with the same <i>Y</i> but a different <i>R<sub>G</sub></i>.</p>",
+   "prompt": "<p>A stimulus gives <span class=\"fl-inline\">(L,M,S)=(0.75,0.45,0.20)</span>. Define three model signals <span class=\"fl-inline\">Y=L+M</span>, <span class=\"fl-inline\">R_G=L-M</span> and <span class=\"fl-inline\">B_Y=S-0.50(L+M)</span>.</p><p><b>(a) (3 points)</b> Calculate the three transformed signals.</p><p><b>(b) (3 points)</b> Explain what this coordinate change does and does not imply about neural wiring.</p><p><b>(c) (3 points)</b> Explain the principle of univariance for one cone class.</p><p><b>(d) (3 points)</b> Construct a different <span class=\"fl-inline\">(L,M,S)</span> triplet with the same <i>Y</i> but a different <i>R<sub>G</sub></i>.</p>",
    "section": "5"
   },
   {
    "id": "FRQ-14",
    "page": 17,
    "title": "A toy dichromat",
-   "prompt": "<p>A toy observer retains only <i>u=L+M</i> and <i>v=S</i>.</p><p><b>(a) (3 points)</b> Compare stimuli <i>A=(0.7,0.2,0.1)</i> and <i>B=(0.4,0.5,0.1)</i> for this observer.</p><p><b>(b) (3 points)</b> Identify the signal difference a typical trichromatic system could use.</p><p><b>(c) (3 points)</b> Explain how lost dimensionality produces confusion lines.</p><p><b>(d) (3 points)</b> State why this toy model should not be used as a complete clinical diagnosis.</p>",
+   "prompt": "<p>A toy observer retains only <span class=\"fl-inline\">u=L+M</span> and <span class=\"fl-inline\">v=S</span>.</p><p><b>(a) (3 points)</b> Compare the responses to <span class=\"fl-inline\">A=(0.7,0.2,0.1)</span> and <span class=\"fl-inline\">B=(0.4,0.5,0.1)</span>.</p><p><b>(b) (3 points)</b> Identify a signal that a trichromatic system could use to distinguish the two.</p><p><b>(c) (3 points)</b> Explain how the loss of a dimension produces confusion lines.</p><p><b>(d) (3 points)</b> Explain the limits of inferring a clinical diagnosis from this model.</p>",
    "section": "5"
   },
   {
