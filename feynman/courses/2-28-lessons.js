@@ -12,7 +12,7 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert the inverse-square field into <i>u<sub>E</sub>=ε<sub>0</sub>E<sup>2</sup>/2</i>. Although energy density scales as <i>r<sup>−4</sup></i>, the spherical volume element supplies <i>r<sup>2</sup>dr</i>, leaving an integral proportional to <i>∫<sub>a</sub><sup>∞</sup> r<sup>−2</sup>dr=1/a</i>. The upper limit converges; the lower limit causes the difficulty. A different smooth charge distribution changes the numerical coefficient but not the inverse-size behavior.</p>",
+    "body": "<p>For a thin charged shell the field vanishes inside. In the exterior take <span class=\"fl-inline\">E_r=q/(4\\pi\\epsilon_0r^2)</span>. A spherical layer of thickness <span class=\"fl-inline\">dr</span> then contributes</p><span class=\"fl-display\">dU=\\frac{\\epsilon_0 E_r^2}{2}\\,4\\pi r^2\\,dr=\\frac{q^2}{8\\pi\\epsilon_0}\\frac{dr}{r^2}.</span><p>Keep both limits finite until after integration.</p><span class=\"fl-display\">U(a,R)=\\frac{q^2}{8\\pi\\epsilon_0}\\left(\\frac1a-\\frac1R\\right)</span><p>Taking <span class=\"fl-inline\">R</span> to infinity gives a finite exterior energy for any <span class=\"fl-inline\">a&gt;0</span>. Taking <span class=\"fl-inline\">a</span> to zero at fixed <span class=\"fl-inline\">q</span> instead makes that energy diverge. Even without knowing the interior structure, the region from <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">2a</span> already contributes half the exterior energy. A self-similar smooth spherical charge profile changes the coefficient of the total energy while retaining the inverse-size scaling.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Energy beyond <span class=\"fl-inline\">R</span> is <span class=\"fl-inline\">q^2/(8\\pi\\epsilon_0R)</span>. Relative to the entire exterior energy, this leaves a fraction <span class=\"fl-inline\">a/R</span> outside the measuring sphere. Set <span class=\"fl-inline\">a/R=0.10</span> to find <span class=\"fl-inline\">R=10a</span>. The infinitely extended tail contains finite energy.</p>"
+   },
+   {
+    "heading": "Self-check · Compress a charged shell",
+    "kind": "check",
+    "body": "<p>A thin shell is slowly contracted from radius <span class=\"fl-inline\">2a</span> to <span class=\"fl-inline\">a</span> with its charge <span class=\"fl-inline\">q</span> fixed. At all points with <span class=\"fl-inline\">r&gt;2a</span> the field is unchanged. Where does the extra field energy appear, and how much work must an external agent do against electric forces?</p>",
+    "answer": "<p>Originally the region <span class=\"fl-inline\">a&lt;r&lt;2a</span> was inside the shell. It now contains the inverse-square field. Its energy is</p><span class=\"fl-display\">\\Delta U=\\frac{q^2}{8\\pi\\epsilon_0}\\left(\\frac1a-\\frac1{2a}\\right)=\\frac{q^2}{16\\pi\\epsilon_0a}.</span><p>This equals the positive work against repulsion in the quasistatic limit. Any work associated with the shell’s material properties would have to be evaluated separately.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Use the vector triple product to resolve <b><i>E</i></b> <i>×(</i> <b><i>v</i></b> <i>×</i> <b><i>E</i></b> <i>)</i>. At polar angle <i>θ</i>, the forward component is proportional to <i>E<sup>2</sup>vsin<sup>2</sup>θ</i>. The angular integral supplies <i>8π/3</i>; the remaining radial integral is the same inverse-radius integral that produced the electrostatic energy. The result is parallel to velocity and proportional to velocity at low speed.</p>",
+    "body": "<p>To first order in <span class=\"fl-inline\">v/c</span>, use the radial Coulomb field and <span class=\"fl-inline\">\\mathbf B=\\mathbf v\\times\\mathbf E/c^2</span>. Resolve the momentum density by the triple-product identity.</p><span class=\"fl-display\">\\mathbf g=\\frac{\\epsilon_0}{c^2}\\left[E^2\\mathbf v-(\\mathbf E\\cdot\\mathbf v)\\mathbf E\\right]</span><p>Take <span class=\"fl-inline\">z</span> along <span class=\"fl-inline\">\\mathbf v</span>. The transverse components cancel between opposite azimuths. The remaining component is <span class=\"fl-inline\">\\epsilon_0 v E^2\\sin^2\\theta/c^2</span>. The angular part of the integral is</p><span class=\"fl-display\">\\int\\sin^2\\theta\\,d\\Omega=2\\pi\\int_0^\\pi\\sin^3\\theta\\,d\\theta=\\frac{8\\pi}{3}.</span><p>The electric energy uses the same radial integral with angular coefficient <span class=\"fl-inline\">4\\pi</span> and energy density <span class=\"fl-inline\">\\epsilon_0 E^2/2</span>. Dividing gives <span class=\"fl-inline\">P_z/U_{\\rm em}=4v/(3c^2)</span> to the order retained. The field in this calculation excludes the material that holds the charge together.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,12 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Equal widths in polar angle cover much smaller surface areas near the poles. Giving them the same weight as equatorial bands overcounts directions with almost zero forward momentum. The area element <span class=\"fl-inline\">2\\pi r^2\\sin\\theta\\,d\\theta</span> corrects this bias.</p>"
+   },
+   {
+    "heading": "Self-check · The equatorial half of the solid angle",
+    "kind": "check",
+    "body": "<p>What fraction of the forward field momentum is in the angular belt <span class=\"fl-inline\">60^\\circ\\le\\theta\\le120^\\circ</span>? How does this compare with the fraction of electrostatic energy in that belt?</p>",
+    "answer": "<p>In <span class=\"fl-inline\">u=\\cos\\theta</span> the belt runs from <span class=\"fl-inline\">-1/2</span> to <span class=\"fl-inline\">1/2</span>. It contains half the solid angle and therefore half the leading electric energy. The forward momentum has an extra angular weight.</p><span class=\"fl-display\">\\frac{\\int_{-1/2}^{1/2}(1-u^2)\\,du}{\\int_{-1}^{1}(1-u^2)\\,du}=\\frac{11/12}{4/3}=\\frac{11}{16}</span><p>About <span class=\"fl-inline\">68.8\\%</span> of the forward momentum is in that half of the directions. The polar regions carry relatively little forward momentum.</p>"
    }
   ]
  },
@@ -112,7 +124,7 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The momentum calculation identifies the first expression. The energy calculation would assign <i>U<sub>em</sub>/c<sup>2</sup></i>, smaller by a factor <i>4/3</i>. Altering the charge profile changes numerical coefficients but not the need for internal binding forces. Relativity requires the total energy and momentum of a closed system to form a four-vector; the field-only subsystem of an unsupported charged shell does not.</p>",
+    "body": "<p>For a slowly moving charged shell the field momentum gives <span class=\"fl-inline\">P_{\\rm em}/v=4U_{\\rm em}/(3c^2)</span>. A closed system with rest energy <span class=\"fl-inline\">U_0</span> would instead have <span class=\"fl-inline\">P/v\\simeq U_0/c^2</span>. Why can the field part deviate from that rule?</p><p>Use <span class=\"fl-inline\">T^{zz}</span> for the flux of <span class=\"fl-inline\">z</span> momentum along <span class=\"fl-inline\">z</span>. In the static radial electric field <span class=\"fl-inline\">T^{zz}=u_E-\\epsilon_0 E_z^2</span> with <span class=\"fl-inline\">u_E=\\epsilon_0E^2/2</span>. Spherical symmetry gives the directional average <span class=\"fl-inline\">\\langle E_z^2\\rangle=E^2/3</span>, so</p><span class=\"fl-display\">\\int T^{zz}_{\\rm em}\\,dV=\\tfrac13 U_{\\rm em}.</span><p>To first order in a boost taking the object to velocity <span class=\"fl-inline\">+v\\hat{\\mathbf z}</span>, energy density and longitudinal momentum flux both contribute to the moving momentum density. For a subsystem with zero rest-frame momentum density,</p><span class=\"fl-display\">P_z\\simeq\\frac{v}{c^2}\\int(T^{00}+T^{zz})\\,dV.</span><p>The field’s two terms add to <span class=\"fl-inline\">4U_{\\rm em}/3</span>. In a localized static system in mechanical equilibrium the integrated total stresses cancel. Including the balancing material contribution then gives the closed-system result for the <b>total</b> rest energy.</p>",
     "heading": "Derivation"
    },
    {
@@ -146,6 +158,12 @@ Feynman.add('2-28', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. Changing the radial profile changes the common radial integral in both quantities. The factor <span class=\"fl-inline\">4/3</span> came from the angular average of the transverse field and the factor <span class=\"fl-inline\">1/2</span> in the energy density. Neither changes for a new spherical radial profile in the same approximation.</p>"
+   },
+   {
+    "heading": "Self-check · Include the stress of the support",
+    "kind": "check",
+    "body": "<p>In the shell rest frame the field stores <span class=\"fl-inline\">9\\,\\mathrm J</span> and a supporting structure has rest energy <span class=\"fl-inline\">6\\,\\mathrm J</span>. The integrated field momentum flux along <span class=\"fl-inline\">z</span> is <span class=\"fl-inline\">+3\\,\\mathrm J</span>, canceled by the support’s <span class=\"fl-inline\">-3\\,\\mathrm J</span>. Compare the coefficients of <span class=\"fl-inline\">v/c^2</span> in the momenta of the two parts after a slow boost.</p>",
+    "answer": "<p>The field contributes <span class=\"fl-inline\">9+3=12\\,\\mathrm J</span> to the coefficient. The support contributes <span class=\"fl-inline\">6-3=3\\,\\mathrm J</span>. Adding gives</p><span class=\"fl-display\">P_z\\simeq(15\\,\\mathrm J)\\frac{v}{c^2}.</span><p>This equals the result for the total rest energy <span class=\"fl-inline\">9+6=15\\,\\mathrm J</span>. Using only the support’s rest energy in its momentum would have counted the field stress without its counterterm.</p>"
    }
   ]
  },
