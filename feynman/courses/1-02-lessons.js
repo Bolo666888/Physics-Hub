@@ -37,13 +37,19 @@ Feynman.add('1-02', 'lessons', [
     "heading": "Unification as amalgamation"
    },
    {
-    "body": "<p>Consider a proposed particle event</p><span class=\"fl-display\">X^0\\to Y^++Z^0</span><p>The superscripts show electric charge in units of the proton charge <i>e</i>. The initial charge is <i>0</i>; the proposed final charge is <i>+1+0=+1</i>. Because electric charge is conserved in every established interaction, this event as written cannot occur in isolation. A negative particle may be missing, or one charge label may be wrong.</p><p>Notice the power of a derived consequence: we did not need to know the full force law or the particles' paths to reject the incomplete reaction.</p>",
+    "body": "<p>Consider the proposed isolated decay</p><span class=\"fl-display\">X^0\\to Y^++Z^0</span><p>The superscripts give charges in units of the positive elementary charge <span class=\"fl-inline\">e</span>. Test charge conservation by subtracting the observed final charge from the initial one.</p><span class=\"fl-display\">Q_{\\rm in}=0,\\qquad Q_{\\rm visible}=(1+0)e=e</span><span class=\"fl-display\">Q_{\\rm missing}=Q_{\\rm in}-Q_{\\rm visible}=-e</span><p>The event as written cannot be complete. An unobserved product with charge <span class=\"fl-inline\">-e</span> could restore the charge balance. Several missing products with that net charge or a mistaken charge label could also account for it.</p><p>This test uses no detailed interaction law or particle trajectories. It rejects a proposed list of products without uniquely reconstructing the event. Other conservation rules can then narrow the alternatives.</p>",
     "heading": "Worked example 1: a conservation-rule test",
     "kind": "example"
    },
    {
     "body": "<p><b>Misconception: A fundamental theory makes chemistry, biology, or engineering unnecessary.</b> Knowing microscopic compatibility does not eliminate the need for concepts, approximations, and organizational principles appropriate to larger systems.</p><p><b>Misconception: A single surprising observation automatically overthrows a theory.</b> First examine calibration, background effects, statistics, and assumptions. A reproducible discrepancy that survives such checks is scientifically valuable.</p><p><b>Misconception: Unification means every force has already been reduced to one equation.</b> Several major unifications have succeeded, but gravity is not yet incorporated into a tested quantum framework with the other interactions.</p>",
     "heading": "Common misconceptions"
+   },
+   {
+    "heading": "Self-check · Use a second conservation rule",
+    "kind": "check",
+    "body": "<p>Suppose <span class=\"fl-inline\">X^0</span> starts at rest and the measured momenta of <span class=\"fl-inline\">Y^+</span> and <span class=\"fl-inline\">Z^0</span> are <span class=\"fl-inline\">(3,0)</span> and <span class=\"fl-inline\">(0,4)</span> in the same momentum units, with no out-of-plane motion. Can adding one negatively charged particle at rest repair the event? If exactly one particle was missed, what charge and momentum would it need?</p>",
+    "answer": "<p>Charge balance requires <span class=\"fl-inline\">-e</span>, but adding a particle at rest would leave total momentum <span class=\"fl-inline\">(3,4)</span>. A single missing product must carry the negative of the visible vector sum.</p><span class=\"fl-display\">\\mathbf p_{\\rm missing}=(-3,-4),\\qquad |\\mathbf p_{\\rm missing}|=\\sqrt{3^2+4^2}=5</span><p>Even this repaired list must still pass energy conservation. Charge and momentum alone do not establish the identity or mass of the missing particle.</p>"
    }
   ]
  },
