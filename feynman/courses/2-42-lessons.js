@@ -12,7 +12,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>On a sphere of radius <i>R</i>, geodesic distance from a pole is <i>r=Rθ</i>, while the latitude circle has circumference <i>2π Rsinθ</i>. It is smaller than <i>2π r</i> for positive curvature. Great-circle triangles have angle excess proportional to enclosed area when curvature is constant. A hot-plate ruler whose scale varies with position defines a nonuniform metric; its shortest measured paths can look curved in an external drawing even though the inhabitants call them straight.</p>",
+    "body": "<p>Let <span class=\"fl-inline\">r</span> be distance traveled from the pole along a meridian of a sphere of radius <span class=\"fl-inline\">R</span>. At polar angle <span class=\"fl-inline\">\\theta=r/R</span>, the circle of latitude has radius <span class=\"fl-inline\">R\\sin\\theta</span> in the surrounding drawing. Its measured circumference and small-radius expansion are</p><span class=\"fl-display\">C(r)=2\\pi R\\sin(r/R)</span><span class=\"fl-display\">\\frac{C(r)}{2\\pi r}=1-\\frac{r^2}{6R^2}+O\\!\\left((r/R)^4\\right).</span><p>Positive curvature makes this ratio smaller than one. The leading fractional deficit is <span class=\"fl-inline\">Kr^2/6</span> with <span class=\"fl-inline\">K=1/R^2</span>. A second intrinsic measurement uses a geodesic triangle. At constant curvature its angle excess in radians is <span class=\"fl-inline\">KA</span>.</p><p>A position-dependent ruler scale on a plate similarly defines a metric. A path that is locally straight according to those rulers can appear curved in an external drawing. The circle and triangle tests use only distances and angles measured on the surface.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,17 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>A non-equatorial parallel on a sphere curves within the surface. It fails the geodesic condition, so its turning contributes to the angle balance. One must include the integrated geodesic curvature along that edge before inferring area from the measured angles.</p>"
+   },
+   {
+    "heading": "Worked Example · Estimate curvature with a measuring wheel",
+    "kind": "example",
+    "body": "<p>On a nearly flat patch of a sphere the measured circumference of a geodesic circle of radius <span class=\"fl-inline\">100\\,\\mathrm m</span> is <span class=\"fl-inline\">0.040\\%</span> below <span class=\"fl-inline\">2\\pi r</span>. Estimate its Gaussian curvature and the sphere’s radius.</p><p><b>Solution.</b> Convert the fractional deficit to <span class=\"fl-inline\">0.00040</span> before solving the leading small-circle relation.</p><span class=\"fl-display\">K\\simeq\\frac{6(0.00040)}{(100\\,\\mathrm m)^2}=2.4\\times10^{-7}\\,\\mathrm{m^{-2}}</span><span class=\"fl-display\">R=K^{-1/2}\\simeq2.04\\,\\mathrm{km}</span><p>The inferred <span class=\"fl-inline\">r/R\\simeq0.049</span> is small. The next term <span class=\"fl-inline\">(r/R)^4/120</span> in the ratio is about <span class=\"fl-inline\">4.8\\times10^{-8}</span>, much smaller than the measured deficit.</p>"
+   },
+   {
+    "heading": "Self-check · Repeat at half the radius",
+    "kind": "check",
+    "body": "<p>Repeat the measurement at <span class=\"fl-inline\">r=50\\,\\mathrm m</span> on the same sphere. By what factors do the fractional deficit and the missing length <span class=\"fl-inline\">2\\pi r-C(r)</span> change?</p>",
+    "answer": "<p>To leading order the fractional deficit scales as <span class=\"fl-inline\">r^2</span> and becomes a quarter as large, about <span class=\"fl-inline\">0.010\\%</span>. The missing length also includes the factor <span class=\"fl-inline\">2\\pi r</span>.</p><span class=\"fl-display\">2\\pi r-C(r)\\simeq\\frac{\\pi K r^3}{3}</span><p>It falls to one eighth of its former value, from about <span class=\"fl-inline\">0.251\\,\\mathrm m</span> to <span class=\"fl-inline\">0.0314\\,\\mathrm m</span>.</p>"
    }
   ]
  },
@@ -62,7 +73,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Transport a vector around an infinitesimal loop with oriented area <i>Σ<sup>αβ</sup></i>. Failure to return records a Riemann-tensor component. Alternatively, launch neighboring geodesics and track their separation <b><i>ξ</i></b>; relative acceleration is geodesic deviation and directly probes curvature. Different loop planes reveal different components, so one average radius-excess measurement is not the whole tensor. No embedding is required.</p>",
+    "body": "<p>Carry a vector around a tiny oriented loop. The antisymmetric area components <span class=\"fl-inline\">\\Sigma^{12}</span> and <span class=\"fl-inline\">\\Sigma^{21}</span> for a loop in the <span class=\"fl-inline\">12</span> plane are <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">-A</span>. The corresponding curvature components have opposite signs too. This cancels the factor of one half in the transport formula and leaves, to leading order,</p><span class=\"fl-display\">\\Delta V^i=-R^i{}_{j12}V^j A.</span><p>Repeating in another plane probes a different component. A second approach follows neighboring geodesics. With unit tangent <span class=\"fl-inline\">\\mathbf u</span> and an initially perpendicular separation <span class=\"fl-inline\">\\boldsymbol\\xi</span>, project the deviation equation on the initial separation direction. For initially parallel geodesics, the initial separation length <span class=\"fl-inline\">d</span> satisfies</p><span class=\"fl-display\">d''(0)=-K(\\mathbf u,\\boldsymbol\\xi)d(0),\\qquad d'(0)=0.</span><p>Here <span class=\"fl-inline\">K</span> is the sectional curvature of the chosen plane. Its sign tells whether this pair begins to converge or diverge. A direction-averaged volume measurement can hide individual differences between planes. Both tests use measurements within the space.</p>",
     "heading": "Derivation"
    },
    {
@@ -70,7 +81,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>Flat Euclidean space returns transported vectors and parallel geodesics unchanged. Curvature effects scale with loop area or separation and disappear in the infinitesimal flat limit faster than ordinary lengths. Reversing loop orientation reverses the transport difference. Tensor contractions give coordinate-invariant scalars when evaluated consistently.</p>",
+    "body": "<p>For a small loop with both sides halved, the leading transport difference falls by a factor of four. Reversing the loop orientation changes its sign. For geodesic deviation at fixed curvature, halving the initial separation halves the relative acceleration, so acceleration divided by separation can remain finite even in the small-separation limit.</p><p>In Euclidean space both tests give zero. Complete tensor contractions give coordinate-independent scalar quantities, while an individual component refers to a specified basis.</p>",
     "heading": "Independent checks"
    },
    {
@@ -96,6 +107,12 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The first pair closes by about <span class=\"fl-inline\">d(0.10)^2/2=0.005</span> m, or 5 mm. The second pair stays 1 m apart. Its zero relative acceleration indicates zero sectional curvature in the plane spanned by the meridian direction and the independent <span class=\"fl-inline\">z</span> direction.</p>"
+   },
+   {
+    "heading": "Self-check · Recover curvature from neighboring paths",
+    "kind": "check",
+    "body": "<p>Two initially parallel geodesics start <span class=\"fl-inline\">0.80\\,\\mathrm m</span> apart. After each travels <span class=\"fl-inline\">4.0\\,\\mathrm m</span> their separation is <span class=\"fl-inline\">0.79936\\,\\mathrm m</span>. Using a quadratic expansion and nearly constant curvature, estimate the sectional curvature. Which sign would an increasing separation give?</p>",
+    "answer": "<p>With no initial relative slope, the leading change is <span class=\"fl-inline\">-Kd(0)s^2/2</span>. Inverting gives</p><span class=\"fl-display\">K\\simeq\\frac{2(0.80000-0.79936)}{0.80(4.0)^2}\\,\\mathrm{m^{-2}}=1.0\\times10^{-4}\\,\\mathrm{m^{-2}}.</span><p>A positive initial increase at quadratic order would imply negative curvature. An unknown initial slope could mimic the change, so the parallel starting condition matters.</p>"
    }
   ]
  },
