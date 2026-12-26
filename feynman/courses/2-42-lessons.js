@@ -129,7 +129,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Measure relative acceleration of neighboring freely falling particles. Near a gravitating body, initially parallel trajectories converge or separate differently by direction; geodesic deviation identifies tidal components of spacetime curvature. Inside matter, average curvature is tied to stress-energy, of which mass density is the dominant Newtonian contribution. Outside the body, no local density is present, yet tidal forces persist because the trace-free or Weyl part of curvature carries the external gravitational field.</p>",
+    "body": "<p>Use neighboring particles initially at rest relative to one another to separate a common fall from the change in gravity across a cloud. In the weak-field limit write <span class=\"fl-inline\">\\mathbf g=-\\nabla\\Phi</span>. For separation <span class=\"fl-inline\">\\boldsymbol\\xi</span> the relative acceleration to first order is</p><span class=\"fl-display\">\\ddot\\xi_i\\simeq\\sum_j T_{ij}\\xi_j,\\qquad T_{ij}=\\partial_j g_i=-\\partial_i\\partial_j\\Phi.</span><p>The trace is <span class=\"fl-inline\">-\\nabla^2\\Phi=-4\\pi G\\rho</span> in Newtonian gravity. Outside a spherical mass, put <span class=\"fl-inline\">\\mathbf g=-GM\\mathbf r/r^3</span> and differentiate both the numerator and denominator.</p><span class=\"fl-display\">T_{ij}=\\frac{GM}{r^3}(3n_i n_j-\\delta_{ij}),\\qquad \\mathbf n=\\frac{\\mathbf r}{r}</span><p>The trace vanishes since <span class=\"fl-inline\">\\sum_i n_i^2=1</span>, yet the matrix can still stretch and compress a cloud in different directions. This is the weak-field example of a relativistic vacuum with zero Ricci tensor and nonzero Weyl curvature. In matter the relativistic source also contains stresses and energy currents.</p>",
     "heading": "Derivation"
    },
    {
@@ -163,6 +163,12 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The trace is the divergence of acceleration. Since <span class=\"fl-inline\">\\mathbf g=-\\nabla\\Phi</span> and <span class=\"fl-inline\">\\nabla^2\\Phi=4\\pi G\\rho</span>, it equals <span class=\"fl-inline\">-4\\pi G\\rho</span>. The negative sign indicates initial volume focusing for a cloud released with no relative velocity.</p>"
+   },
+   {
+    "heading": "Self-check · Can one pair of particles miss a tide?",
+    "kind": "check",
+    "body": "<p>A pair of test particles outside a spherical mass starts with separation <span class=\"fl-inline\">d</span> at angle <span class=\"fl-inline\">\\theta</span> to the radial direction and no initial relative velocity. At what acute angle is the initial acceleration of their distance zero? Does their relative acceleration vector vanish?</p>",
+    "answer": "<p>Project the tidal acceleration back onto the direction of separation. With the initial relative velocity zero,</p><span class=\"fl-display\">\\frac{\\ddot d}{d}=\\frac{GM}{r^3}(3\\cos^2\\theta-1).</span><p>The projection vanishes at <span class=\"fl-inline\">\\theta=\\arccos(1/\\sqrt3)\\simeq54.7^\\circ</span>. The vector still has a perpendicular component. Its radial and transverse parts are multiplied by <span class=\"fl-inline\">2GM/r^3</span> and <span class=\"fl-inline\">-GM/r^3</span>, respectively. A single distance measurement can miss this change of direction.</p>"
    }
   ]
  },
@@ -179,7 +185,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>In an inertial flat frame, substitute <i>d</i> <b><i>x</i></b> <i>=</i> <b><i>v</i></b> <i>dt</i> to obtain <i>dτ=dt√(1-v<sup>2</sup>/c<sup>2</sup>)</i>. Lorentz transformations change coordinate separations but preserve <i>ds<sup>2</sup></i>. In a curved geometry, infinitesimal neighborhoods remain locally Minkowskian, while metric variation across the region changes accumulated proper times and geodesics. Timelike, null, and spacelike separations are invariant causal categories.</p>",
+    "body": "<p>For two nearby events on a timelike path in a flat inertial frame put <span class=\"fl-inline\">d\\mathbf x=\\mathbf v\\,dt</span>. Factoring <span class=\"fl-inline\">c^2dt^2</span> out of the interval gives</p><span class=\"fl-display\">d\\tau=\\frac{\\sqrt{c^2dt^2-d\\mathbf x^2}}{c}=dt\\sqrt{1-v^2/c^2}.</span><p>A boost in the <span class=\"fl-inline\">x</span> direction with speed <span class=\"fl-inline\">\\beta c</span> mixes the two coordinate differences. Write <span class=\"fl-inline\">u=c\\,dt</span> and <span class=\"fl-inline\">w=dx</span>. Then</p><span class=\"fl-display\">(u')^2-(w')^2=\\frac{(u-\\beta w)^2-(w-\\beta u)^2}{1-\\beta^2}=u^2-w^2.</span><p>The transverse differences are unchanged. Thus every inertial observer agrees on the sign of <span class=\"fl-inline\">ds^2</span>, which for this signature is positive for timelike, zero for null and negative for spacelike separations.</p><p>In curved spacetime this flat form holds locally in an inertial frame. To accumulate the reading of a clock along an extended path, integrate <span class=\"fl-inline\">d\\tau</span> using the metric and velocity at each event.</p>",
     "heading": "Derivation"
    },
    {
@@ -213,6 +219,12 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Yes. Their separation is spacelike because <span class=\"fl-inline\">c\\Delta t=900</span> m. Setting <span class=\"fl-inline\">\\Delta t'=\\gamma(\\Delta t-v\\Delta x/c^2)</span> to zero gives <span class=\"fl-inline\">v/c=c\\Delta t/\\Delta x=0.75</span>. No physical clock can visit both events because that would require a speed above <span class=\"fl-inline\">c</span>.</p>"
+   },
+   {
+    "heading": "Self-check · Find the frame at the null boundary",
+    "kind": "check",
+    "body": "<p>Change the time between two flashes <span class=\"fl-inline\">1200\\,\\mathrm m</span> apart to exactly <span class=\"fl-inline\">1200\\,\\mathrm m/c</span>, about <span class=\"fl-inline\">4.0\\,\\mu\\mathrm s</span>. Can a boost make either the time or space separation vanish? What happens in a frame moving at <span class=\"fl-inline\">0.60c</span> along the light pulse?</p>",
+    "answer": "<p>The two differences satisfy <span class=\"fl-inline\">c\\Delta t=\\Delta x&gt;0</span>. Both transform with the same positive factor for every physical boost along the pulse.</p><span class=\"fl-display\">\\frac{\\Delta x'}{\\Delta x}=\\frac{c\\Delta t'}{c\\Delta t}=\\sqrt{\\frac{1-\\beta}{1+\\beta}}</span><p>At <span class=\"fl-inline\">\\beta=0.60</span> the factor is <span class=\"fl-inline\">1/2</span>. The events remain distinct, <span class=\"fl-inline\">600\\,\\mathrm m</span> apart and about <span class=\"fl-inline\">2.0\\,\\mu\\mathrm s</span> apart. The interval vanishes in both frames. Making either coordinate difference zero would require a light-speed boost.</p>"
    }
   ]
  },
@@ -229,7 +241,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Compare experiments inside a closed rocket accelerating at <b><i>g</i></b> with experiments in a sufficiently small laboratory supported in a gravitational field. Released bodies accelerate toward the floor in both descriptions. In a freely falling frame, the uniform part disappears. Expand the gravitational field around the lab center: the constant term can be transformed away, but gradients remain and create relative acceleration between separated test bodies.</p>",
+    "body": "<p>From <span class=\"fl-inline\">m_{\\rm i}\\mathbf a=m_{\\rm g}\\mathbf g</span>, all test bodies with the same ratio of gravitational to inertial mass have the same acceleration. Choosing units so this ratio is one gives <span class=\"fl-inline\">\\mathbf a=\\mathbf g</span>. In a small supported laboratory bodies fall toward the floor. In a rocket accelerating upward through empty space the floor rises to meet released bodies.</p><p>For a freely falling laboratory with nonrotating axes, let its center be <span class=\"fl-inline\">\\mathbf r_0(t)</span> and a released object be at <span class=\"fl-inline\">\\mathbf r_0+\\boldsymbol\\xi</span>. Subtract their accelerations in the weak-field limit.</p><span class=\"fl-display\">\\ddot{\\boldsymbol\\xi}=\\mathbf g(\\mathbf r_0+\\boldsymbol\\xi)-\\mathbf g(\\mathbf r_0)</span><span class=\"fl-display\">=(\\boldsymbol\\xi\\cdot\\nabla)\\mathbf g(\\mathbf r_0)+O(|\\boldsymbol\\xi|^2)</span><p>A uniform part cancels. The gradient remains, limiting how large and how long an experiment can be before tidal effects become detectable.</p>",
     "heading": "Derivation"
    },
    {
@@ -263,6 +275,12 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The common acceleration relative to the supported frame disappears from the local falling description. To leading order the beam strikes the level mark. Residual effects over a finite laboratory can arise from tidal variations, which a single falling frame cannot eliminate everywhere.</p>"
+   },
+   {
+    "heading": "Self-check · Shrink the laboratory or shorten the experiment",
+    "kind": "check",
+    "body": "<p>In a freely falling lab two test masses are initially <span class=\"fl-inline\">2.0\\,\\mathrm m</span> apart along a direction with stretching rate per separation <span class=\"fl-inline\">3.0\\times10^{-6}\\,\\mathrm{s^{-2}}</span>. They start with zero relative velocity. Estimate the change of separation in one second. Which reduces it more, halving the separation or halving the time?</p>",
+    "answer": "<p>The relative acceleration is initially <span class=\"fl-inline\">6.0\\times10^{-6}\\,\\mathrm{m/s^2}</span>. Over a short interval with nearly constant gradient <span class=\"fl-inline\">T</span>,</p><span class=\"fl-display\">\\Delta d\\simeq\\tfrac12 Td\\,t^2=3.0\\,\\mu\\mathrm m.</span><p>Halving <span class=\"fl-inline\">d</span> leaves <span class=\"fl-inline\">1.5\\,\\mu\\mathrm m</span>. Halving the observation time leaves <span class=\"fl-inline\">0.75\\,\\mu\\mathrm m</span>. The leading tidal displacement is linear in the apparatus size and quadratic in the elapsed time.</p>"
    }
   ]
  },
