@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="467" viewBox="0 0 720 467" role="img" aria-labelledby="title description">
+<title id="title">Radial field of a uniformly charged solid sphere</title>
+<desc id="description">The field rises in a straight line from zero at the center to the surface value at one radius. It then falls as the inverse square of radius. At half a radius it is one half, and at two radii it is one quarter, of the surface field.</desc>
+<rect x="1" y="1" width="718" height="465" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="35" y="47" fill="#eff5ff" font-size="26" text-anchor="start" font-weight="550">Field ratio   Eᵣ / Eₛ</text>
+<path d="M97 370L97 78.6" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M97 69L104.2 84L97 80.7L89.8 84Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M97 370L673.4 370" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M683 370L668 377.2L671.3 370L668 362.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M97 370L97 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="97" y="405" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M202 370L202 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="202" y="405" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">0.5</text>
+<path d="M307 370L307 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="307" y="405" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">1</text>
+<path d="M412 370L412 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="412" y="405" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">1.5</text>
+<path d="M517 370L517 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="517" y="405" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">2</text>
+<path d="M622 370L622 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="622" y="405" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">2.5</text>
+<text x="370" y="446" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Radius   r / R</text>
+<path d="M97 94L307 94L307 370" fill="none" stroke="#40536c" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="79" y="102" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">1</text>
+<path d="M97 232L202 232L202 370" fill="none" stroke="#40536c" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="79" y="240" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.5</text>
+<path d="M97 301L517 301L517 370" fill="none" stroke="#40536c" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="79" y="309" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.25</text>
+<path d="M97 370L307 94" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M307 94L309.33 100.03L311.67 105.87L314 111.52L316.33 116.99L318.67 122.29L321 127.42L323.33 132.4L325.67 137.22L328 141.9L330.33 146.44L332.67 150.85L335 155.12L337.33 159.27L339.67 163.31L342 167.22L344.33 171.03L346.67 174.73L349 178.33L351.33 181.83L353.67 185.24L356 188.55L358.33 191.78L360.67 194.92L363 197.98L365.33 200.96L367.67 203.86L370 206.69L372.33 209.44L374.67 212.13L377 214.75L379.33 217.31L381.67 219.8L384 222.23L386.33 224.6L388.67 226.92L391 229.18L393.33 231.39L395.67 233.55L398 235.66L400.33 237.72L402.67 239.73L405 241.69L407.33 243.62L409.67 245.5L412 247.33L414.33 249.13L416.67 250.89L419 252.61L421.33 254.29L423.67 255.94L426 257.55L428.33 259.13L430.67 260.67L433 262.19L435.33 263.67L437.67 265.12L440 266.54L442.33 267.94L444.67 269.3L447 270.64L449.33 271.95L451.67 273.24L454 274.5L456.33 275.73L458.67 276.95L461 278.14L463.33 279.3L465.67 280.45L468 281.57L470.33 282.67L472.67 283.75L475 284.81L477.33 285.86L479.67 286.88L482 287.88L484.33 288.87L486.67 289.84L489 290.79L491.33 291.73L493.67 292.64L496 293.55L498.33 294.43L500.67 295.3L503 296.16L505.33 297L507.67 297.83L510 298.64L512.33 299.44L514.67 300.23L517 301L519.33 301.76L521.67 302.51L524 303.24L526.33 303.97L528.67 304.68L531 305.38L533.33 306.07L535.67 306.75L538 307.41L540.33 308.07L542.67 308.72L545 309.36L547.33 309.98L549.67 310.6L552 311.21L554.33 311.81L556.67 312.39L559 312.98L561.33 313.55L563.67 314.11L566 314.66L568.33 315.21L570.67 315.75L573 316.28L575.33 316.8L577.67 317.32L580 317.83L582.33 318.33L584.67 318.82L587 319.31L589.33 319.79L591.67 320.26L594 320.72L596.33 321.18L598.67 321.64L601 322.08L603.33 322.52L605.67 322.96L608 323.39L610.33 323.81L612.67 324.23L615 324.64L617.33 325.04L619.67 325.44L622 325.84L624.33 326.23L626.67 326.61L629 326.99L631.33 327.37L633.67 327.74L636 328.1L638.33 328.46L640.67 328.82L643 329.17L645.33 329.52L647.67 329.86L650 330.2L652.33 330.53L654.67 330.86L657 331.19" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<circle cx="202" cy="232" r="8" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="307" cy="94" r="8" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="517" cy="301" r="8" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="183" y="166" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">Inside</text>
+<text x="182" y="196" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">r / R</text>
+<text x="519" y="175" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">Outside</text>
+<text x="518" y="206" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">(R / r)²</text>
+<text x="307" y="71" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">Surface</text>
+</g>
+</svg>

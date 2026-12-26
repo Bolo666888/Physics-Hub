@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="594" viewBox="0 0 720 594" role="img" aria-labelledby="title description">
+<title id="title">Exterior charge, fixed total flux</title>
+<desc id="description">The upper graph is horizontal at Q over epsilon zero. The lower graph shows the outward normal field at one patch rising from negative values toward the fixed-source limit as the distance to a positive exterior charge increases.</desc>
+<rect x="1" y="1" width="718" height="592" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="30" y="47" fill="#eff5ff" font-size="26" text-anchor="start" font-weight="550">Total flux  (N·m²/C)</text>
+<path d="M131 186L131 80.6" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<path d="M131 71L138.2 86L131 82.7L123.8 86Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M131 186L671.4 186" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<path d="M681 186L666 193.2L669.3 186L666 178.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="105" y="132" fill="#6ee3d2" font-size="25" text-anchor="end" font-weight="550">Q / ε₀</text>
+<path d="M132 124L657 124" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<text x="495" y="104" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">Closed surface</text>
+<text x="30" y="259" fill="#eff5ff" font-size="26" text-anchor="start" font-weight="550">Normal field  (N/C)</text>
+<path d="M131 504L131 297.6" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<path d="M131 288L138.2 303L131 299.7L123.8 303Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M131 463L671.4 463" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<path d="M681 463L666 470.2L669.3 463L666 455.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="105" y="472" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0</text>
+<path d="M257 186L257 194" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<text x="257" y="221" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">1</text>
+<path d="M257 463L257 471" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<text x="257" y="498" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">1</text>
+<path d="M383 186L383 194" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<text x="383" y="221" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">2</text>
+<path d="M383 463L383 471" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<text x="383" y="498" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">2</text>
+<path d="M509 186L509 194" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<text x="509" y="221" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">3</text>
+<path d="M509 463L509 471" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<text x="509" y="498" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">3</text>
+<path d="M635 186L635 194" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<text x="635" y="221" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">4</text>
+<path d="M635 463L635 471" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<text x="635" y="498" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">4</text>
+<text x="666" y="257" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">Distance   d / d₀</text>
+<text x="397" y="552" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Exterior charge distance   d / d₀</text>
+<path d="M131 321L661 321" fill="none" stroke="#8ec8ff" stroke-width="2.3" stroke-dasharray="6 7"/>
+<text x="657" y="303" fill="#8ec8ff" font-size="24" text-anchor="end" font-weight="550">Fixed-source limit</text>
+<path d="M208.49 508.72L211.3 495.82L214.1 484.21L216.91 473.72L219.72 464.21L222.53 455.55L225.33 447.67L228.14 440.45L230.95 433.83L233.76 427.75L236.56 422.15L239.37 416.98L242.18 412.19L244.99 407.75L247.79 403.63L250.6 399.8L253.41 396.23L256.22 392.89L259.02 389.77L261.83 386.85L264.64 384.12L267.45 381.54L270.25 379.13L273.06 376.85L275.87 374.71L278.68 372.69L281.48 370.78L284.29 368.97L287.1 367.26L289.91 365.64L292.71 364.1L295.52 362.64L298.33 361.26L301.14 359.94L303.94 358.69L306.75 357.49L309.56 356.35L312.37 355.27L315.17 354.23L317.98 353.24L320.79 352.29L323.59 351.39L326.4 350.52L329.21 349.69L332.02 348.9L334.82 348.13L337.63 347.4L340.44 346.7L343.25 346.02L346.05 345.37L348.86 344.75L351.67 344.15L354.48 343.57L357.28 343.01L360.09 342.48L362.9 341.96L365.71 341.46L368.51 340.98L371.32 340.52L374.13 340.07L376.94 339.64L379.74 339.22L382.55 338.81L385.36 338.42L388.17 338.04L390.97 337.68L393.78 337.32L396.59 336.98L399.4 336.65L402.2 336.33L405.01 336.01L407.82 335.71L410.63 335.42L413.43 335.13L416.24 334.85L419.05 334.59L421.86 334.32L424.66 334.07L427.47 333.82L430.28 333.58L433.08 333.35L435.89 333.13L438.7 332.91L441.51 332.69L444.31 332.48L447.12 332.28L449.93 332.08L452.74 331.89L455.54 331.7L458.35 331.52L461.16 331.34L463.97 331.17L466.77 331L469.58 330.83L472.39 330.67L475.2 330.51L478 330.36L480.81 330.21L483.62 330.07L486.43 329.92L489.23 329.78L492.04 329.65L494.85 329.51L497.66 329.38L500.46 329.26L503.27 329.13L506.08 329.01L508.89 328.89L511.69 328.78L514.5 328.66L517.31 328.55L520.12 328.44L522.92 328.34L525.73 328.23L528.54 328.13L531.35 328.03L534.15 327.94L536.96 327.84L539.77 327.75L542.58 327.65L545.38 327.56L548.19 327.48L551 327.39L553.8 327.31L556.61 327.22L559.42 327.14L562.23 327.06L565.03 326.98L567.84 326.91L570.65 326.83L573.46 326.76L576.26 326.69L579.07 326.61L581.88 326.54L584.69 326.48L587.49 326.41L590.3 326.34L593.11 326.28L595.92 326.21L598.72 326.15L601.53 326.09L604.34 326.03L607.15 325.97L609.95 325.91L612.76 325.86L615.57 325.8L618.38 325.75L621.18 325.69L623.99 325.64L626.8 325.59L629.61 325.53L632.41 325.48L635.22 325.43L638.03 325.38L640.84 325.34L643.64 325.29L646.45 325.24L649.26 325.2L652.07 325.15L654.87 325.11L657.68 325.06" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M208.49 508.72L204.95 492.46L211.19 497.34L218.96 495.79Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="481" y="400" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">One surface patch</text>
+<circle cx="257" cy="392" r="6" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="257" cy="124" r="6" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="383" cy="338.75" r="6" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="383" cy="124" r="6" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="509" cy="328.89" r="6" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="509" cy="124" r="6" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="635" cy="325.44" r="6" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="635" cy="124" r="6" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+</g>
+</svg>
