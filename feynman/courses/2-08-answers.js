@@ -4,29 +4,29 @@ Feynman.add('2-08', 'answers', {
   "page": 4,
   "why": "<p>Bring each charge in from infinity after the preceding ones are in place. When charge <span class=\"fl-inline\">j</span> arrives it interacts with each charge <span class=\"fl-inline\">i</span> already present. The restriction <span class=\"fl-inline\">i&lt;j</span> records exactly these contributions without any self-interactions.</p>",
   "other": {
-   "B": "<p>Two equal charges a finite distance apart already give a nonzero contribution.</p>",
-   "C": "<p>Doubling an unordered sum counts each pair once from each end and doubles the energy.</p>",
-   "D": "<p>A reference for the potential energy and a prescription excluding self-interaction are still needed.</p>"
+   "B": "<p>The terms <span class=\"fl-inline\">U_{12}</span> and <span class=\"fl-inline\">U_{21}</span> represent the same pair. Summing both orders requires a factor of one half.</p>",
+   "C": "<p>The restriction <span class=\"fl-inline\">i&lt;j</span> has already removed the repeated order. For just two charges this would give only half their mutual energy.</p>",
+   "D": "<p>Consecutive labels need not be neighbors, and electrostatic interactions also include nonconsecutive pairs such as <span class=\"fl-inline\">(1,3)</span>.</p>"
   }
  },
  "MCQ-02": {
   "answer": "C",
   "page": 4,
-  "why": "<p>For three charges the list is <span class=\"fl-inline\">(1,2),(1,3),(2,3)</span>. Interchanging labels gives the same energy for each pair. Only a sum over both orders with <span class=\"fl-inline\">i\\ne j</span> needs a compensating factor of one half.</p>",
+  "why": "<p>The three unordered pairs are <span class=\"fl-inline\">(1,2)</span>, <span class=\"fl-inline\">(1,3)</span> and <span class=\"fl-inline\">(2,3)</span>. Reversing the order leaves each contribution unchanged. The program generates <span class=\"fl-inline\">3\\times2=6</span> terms, two for each physical interaction.</p><span class=\"fl-display\">U=\\frac12\\sum_{i\\ne j}\\frac{kq_iq_j}{r_{ij}}.</span><p>The factor corrects the two visits per edge even if the three products have different signs.</p>",
   "other": {
-   "A": "<p>Doubling an unordered sum counts each pair once from each end and doubles the energy.</p>",
-   "B": "<p>The counting rule comes from pair symmetry and is compatible with conservation of total energy.</p>",
-   "D": "<p>The number of pairs depends on the number of charges. Their energies depend on charges and separations.</p>"
+   "A": "<p>Three is the number of distinct edges. The program visits each edge in both directions.</p>",
+   "B": "<p>The two directions on each edge give equal products and equal distances. They double that edge's energy.</p>",
+   "D": "<p>Nine would include the diagonal entries with <span class=\"fl-inline\">i=j</span>, which are excluded and would have zero separation.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 5,
-  "why": "<p>With zero interaction energy at infinity, two charges at separation <span class=\"fl-inline\">r</span> have <span class=\"fl-inline\">U=kq_1q_2/r</span>, with <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>. Opposite signs make the product negative. Their attraction does positive work as they approach.</p>",
+  "why": "<p>With <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>, the potential from the first charge at the second is <span class=\"fl-inline\">2kq/r</span>. Multiply by the second charge, including its sign.</p><span class=\"fl-display\">U=(-q)\\frac{2kq}{r}=-\\frac{2kq^2}{r}.</span><p>The result lies below the zero at infinity. Attraction does positive work as the two charges approach.</p>",
   "other": {
-   "A": "<p>A positive interaction energy with this reference describes like charges. Opposite charges have a negative product.</p>",
-   "B": "<p>The product of two nonzero charges at finite separation gives a nonzero interaction.</p>",
-   "C": "<p>The sign of the energy is meaningful here because the zero at infinity was specified.</p>"
+   "A": "<p>This uses the magnitudes of both charges. The energy depends on their signed product, which is negative for this pair.</p>",
+   "B": "<p>There is only one pair. A second halving would discard the factor of two supplied by the first charge.</p>",
+   "C": "<p>Averaging the charges and dropping the minus sign both change the interaction. Multiply the actual charges once.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('2-08', 'answers', {
   "page": 5,
   "why": "<p>For slow separation the work supplied from outside is the increase in potential energy. Going from <span class=\"fl-inline\">-k|q_1q_2|/r</span> to zero therefore costs <span class=\"fl-inline\">k|q_1q_2|/r</span>. Starting twice as close costs twice as much.</p>",
   "other": {
-   "A": "<p>External work during separation accounts for the rise in potential energy and preserves energy balance.</p>",
-   "B": "<p>A positive interaction energy with this reference describes like charges. Opposite charges have a negative product.</p>",
-   "D": "<p>The work scales with the product of charge magnitudes and inversely with initial separation.</p>"
+   "A": "<p>The attractive field does negative work during separation. The external agent must supply the opposite work in this slow process.</p>",
+   "B": "<p>Work depends on the change from the initial negative energy, even when the chosen endpoint has zero energy.</p>",
+   "D": "<p>This is the magnitude of the initial force. Integrating the decreasing force over the separation gives energy with a single power of <span class=\"fl-inline\">r</span> below the line.</p>"
   }
  },
  "MCQ-05": {
@@ -44,19 +44,19 @@ Feynman.add('2-08', 'answers', {
   "page": 6,
   "why": "<p>Imagine increasing the final density <span class=\"fl-inline\">\\rho</span> by a common assembly factor from zero to one. At fraction <span class=\"fl-inline\">\\lambda</span> the potential is <span class=\"fl-inline\">\\lambda\\phi</span>. Adding the next increment costs <span class=\"fl-inline\">\\int \\lambda\\phi\\,\\rho\\,dV\\,d\\lambda</span>. Integrating <span class=\"fl-inline\">\\lambda</span> gives one half.</p>",
   "other": {
-   "A": "<p>A smooth, nonzero charged distribution in isolation generally requires positive energy to assemble.</p>",
-   "B": "<p>A prescribed external potential contributes separately because its sources are already in place.</p>",
-   "C": "<p>The same factor occurs for any shape because it comes from counting interactions.</p>"
+   "A": "<p>This treats the full final potential as present throughout assembly. The early increments of charge encounter a smaller potential.</p>",
+   "B": "<p>The negative sign would give the work by the field for a slow assembly. The question asks for the work supplied to build the distribution.</p>",
+   "C": "<p>Three spatial dimensions enter the volume element. The weighting factor comes from integrating the growing potential over the fraction assembled.</p>"
   }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 6,
-  "why": "<p>The potential at each small element includes the effects of all the others. In the integral <span class=\"fl-inline\">\\int\\rho\\phi\\,dV</span> the interaction between two different elements enters from both ends. Halving the integral counts that interaction once.</p>",
+  "why": "<p>Expand each potential in terms of its source elements. In the first integral each pair contributes <span class=\"fl-inline\">k\\,dq_1\\,dq_2/r_{12}</span>. The second contains the same pair with <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">2</span> exchanged. Since <span class=\"fl-inline\">r_{12}=r_{21}</span>, the two integrals agree and their half-sum equals either one.</p>",
   "other": {
-   "A": "<p>Doubling the charge density also doubles its own potential, quadrupling the energy at unchanged geometry.</p>",
-   "C": "<p>The factor ensures agreement between the stored energy and the work done during assembly.</p>",
-   "D": "<p>The same factor occurs for any shape because it comes from counting interactions.</p>"
+   "A": "<p>A finite cloud generally samples a varying potential. The equality of the two integrals follows from interchanging the source and observation positions.</p>",
+   "C": "<p>Exchanging the elements changes neither their charge product nor the distance. Each pair keeps the same sign.</p>",
+   "D": "<p>The two clouds can carry different charges. Each element pair still occurs twice in the sum.</p>"
   }
  },
  "MCQ-07": {

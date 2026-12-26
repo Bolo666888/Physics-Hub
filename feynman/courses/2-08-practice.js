@@ -3,72 +3,72 @@ Feynman.add('2-08', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>How should we count unordered pairs in the electrostatic energy of a collection of point charges?</p>",
+   "prompt": "<p>A collection of distinct point charges is assembled from infinity. With self-energies excluded, let <span class=\"fl-inline\">U_{ij}=kq_iq_j/r_{ij}</span>. Which sum gives the total interaction energy?</p>",
    "choices": [
-    "An unordered pair sum uses <i>i&lt;j</i>.",
-    "The result is zero for every geometry and charge choice.",
-    "It requires an additional factor of two.",
-    "No boundary condition or constraint is ever needed."
+    "<span class=\"fl-inline\">\\displaystyle\\sum_{i&lt;j}U_{ij}</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\sum_{i\\ne j}U_{ij}</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\frac12\\sum_{i&lt;j}U_{ij}</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\sum_{i=1}^{N-1}U_{i,i+1}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>An unordered pair sum uses <i>i&lt;j</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Three nonzero charges are at the vertices of a triangle. A program visits every ordered pair of distinct charges. How many energy terms does it generate, and what should it do with their sum?</p>",
    "choices": [
-    "It requires an additional factor of two.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "It includes each interaction exactly once.",
-    "The result must be independent of charge, distance, and geometry."
+    "Three terms, then divide by two.",
+    "Six terms, then keep the sum.",
+    "Six terms, then divide by two.",
+    "Nine terms, then divide by three."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>What sign does the interaction energy of opposite charges have if it vanishes at infinite separation?</p>",
+   "prompt": "<p>Place charges <span class=\"fl-inline\">+2q</span> and <span class=\"fl-inline\">-q</span> a distance <span class=\"fl-inline\">r</span> apart in vacuum. Take their mutual energy to be zero at infinite separation. What is their energy at this distance?</p>",
    "choices": [
-    "Their mutual energy is always positive.",
-    "The result is zero for every geometry and charge choice.",
-    "No boundary condition or constraint is ever needed.",
-    "Two opposite charges contribute negative mutual energy."
+    "<span class=\"fl-inline\">+2kq^2/r</span>",
+    "<span class=\"fl-inline\">-kq^2/r</span>",
+    "<span class=\"fl-inline\">+kq^2/(2r)</span>",
+    "<span class=\"fl-inline\">-2kq^2/r</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>Two opposite charges contribute negative mutual energy. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Two opposite charges are separated slowly from distance <span class=\"fl-inline\">r</span> to infinity. Their speeds are negligible at both ends. How much work does the external agent do?</p>",
    "choices": [
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "Their mutual energy is always positive.",
-    "Separating them to infinity requires positive work.",
-    "The result must be independent of charge, distance, and geometry."
+    "<span class=\"fl-inline\">-k|q_1q_2|/r</span>",
+    "Zero, since the final potential energy vanishes.",
+    "<span class=\"fl-inline\">+k|q_1q_2|/r</span>",
+    "<span class=\"fl-inline\">+k|q_1q_2|/r^2</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>What factor belongs in the energy integral for a continuous distribution and its own potential?</p>",
+   "prompt": "<p>A smooth localized charge distribution <span class=\"fl-inline\">\\rho</span> produces its own potential <span class=\"fl-inline\">\\phi</span> in vacuum, with zero at infinity. What work is required to build the distribution from zero density?</p>",
    "choices": [
-    "The result is zero for every geometry and charge choice.",
-    "No boundary condition or constraint is ever needed.",
-    "The one half comes from a spherical volume formula.",
-    "Continuous charge energy contains <i>½∫ρφ dV</i>."
+    "<span class=\"fl-inline\">\\displaystyle\\int \\rho\\phi\\,dV</span>",
+    "<span class=\"fl-inline\">\\displaystyle-\\frac12\\int \\rho\\phi\\,dV</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\frac13\\int \\rho\\phi\\,dV</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\frac12\\int \\rho\\phi\\,dV</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>Continuous charge energy contains <i>½∫ρφ dV</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Two smooth, separated charge clouds produce potentials <span class=\"fl-inline\">\\phi_1</span> and <span class=\"fl-inline\">\\phi_2</span>. Their mutual term in the assembly energy is <span class=\"fl-inline\">\\tfrac12\\int(\\rho_1\\phi_2+\\rho_2\\phi_1)\\,dV</span>. Why is this just one interaction energy?</p>",
    "choices": [
-    "The result must be independent of charge, distance, and geometry.",
-    "The one half removes double counting by total potential.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "The one half comes from a spherical volume formula."
+    "The potential of either cloud is constant across the other.",
+    "The two integrals count the same element pairs in opposite orders.",
+    "The two integrals have opposite signs and cancel.",
+    "The half compensates for each cloud carrying half the total charge."
    ],
    "section": "1"
   },
