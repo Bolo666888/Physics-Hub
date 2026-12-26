@@ -450,7 +450,7 @@ Feynman.add('1-10', 'practice', {
    "prompt": "<p>A massive particle moves at a nonzero speed <span class=\"fl-inline\">v&lt;c</span>. How does its Newtonian momentum <span class=\"fl-inline\">m\\mathbf v</span> compare with the relativistic momentum <span class=\"fl-inline\">\\gamma m\\mathbf v</span>?</p>",
    "choices": [
     "Its magnitude is larger by a factor <span class=\"fl-inline\">\\gamma</span>.",
-    "equal if the mass is invariant",
+    "The magnitudes are equal because mass is invariant.",
     "It points in the opposite direction.",
     "Its magnitude is <span class=\"fl-inline\">1/\\gamma</span> times the relativistic value."
    ],
@@ -567,12 +567,12 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>What is the de Broglie momentum magnitude associated with wavelength <i>λ</i>?</p>",
+   "prompt": "<p>A plane wave has wavelength <span class=\"fl-inline\">\\lambda</span>. What momentum magnitude corresponds to it under the de Broglie relation?</p>",
    "choices": [
-    "<i>p=λ/h</i>",
-    "<i>p=hλ</i>",
-    "<i>p=hc/λ</i>",
-    "<i>p=h/λ</i>"
+    "<span class=\"fl-inline\">p=\\lambda/h</span>",
+    "<span class=\"fl-inline\">p=h\\lambda</span>",
+    "<span class=\"fl-inline\">p=hc/\\lambda</span>",
+    "<span class=\"fl-inline\">p=h/\\lambda</span>"
    ],
    "section": "5"
   },
@@ -591,7 +591,7 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>A stationary object explodes into three fragments moving in a plane. The masses are known, but no directions or released energy are given. Why does momentum conservation alone not determine all three velocity vectors?</p>",
+   "prompt": "<p>An isolated object initially at rest explodes into three fragments in a plane. All masses are known, but no directions or released energy are given. Why does momentum conservation alone leave the velocities undetermined?</p>",
    "choices": [
     "Momentum is not conserved in explosions.",
     "Momentum has no components in a plane.",

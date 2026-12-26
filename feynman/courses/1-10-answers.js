@@ -375,7 +375,7 @@ Feynman.add('1-10', 'answers', {
   "why": "<p>Both momentum expressions point in the direction of motion for a massive particle. Divide their magnitudes at the same nonzero speed.</p><span class=\"fl-display\">\\frac{p_{\\rm N}}{p_{\\rm rel}}=\\frac{mv}{\\gamma mv}=\\frac1\\gamma.</span><p>At <span class=\"fl-inline\">v=0.8c</span> this ratio is <span class=\"fl-inline\">0.60</span>. The Newtonian estimate falls short by <span class=\"fl-inline\">40\\%</span> of the relativistic value. At low speed the discrepancy tends to zero.</p>",
   "other": {
    "A": "<p>Because <i>γ&gt;1</i>, the Newtonian value is smaller, not larger, than the relativistic momentum at the same invariant mass and velocity.</p>",
-   "B": "<p>Invariant mass does not eliminate the Lorentz factor. Equality occurs only in the limiting approximation <i>v≪ c</i>, where <i>γ≈1</i>.</p>",
+   "B": "<p>Both formulas use the same invariant mass. The factor <span class=\"fl-inline\">\\gamma</span> is close to one at low speed, but it exceeds one for every nonzero speed in this question.</p>",
    "C": "<p>Both momenta point with the velocity; relativity changes magnitude, not direction for a single particle.</p>"
   }
  },
@@ -394,7 +394,7 @@ Feynman.add('1-10', 'answers', {
   "page": 14,
   "why": "<p>For a massive particle substitute <span class=\"fl-inline\">E=\\gamma mc^2</span> and <span class=\"fl-inline\">p=\\gamma mv</span> into the difference of the two squared energy scales.</p><span class=\"fl-display\">E^2-(pc)^2=\\gamma^2m^2c^4(1-v^2/c^2)</span><span class=\"fl-display\">=m^2c^4.</span><p>The rest limit <span class=\"fl-inline\">p=0</span> gives <span class=\"fl-inline\">E=mc^2</span>. The same invariant relation for a massless particle gives <span class=\"fl-inline\">E=pc</span>. The three terms in the squared relation all have units of energy squared.</p>",
   "other": {
-   "A": "<p>Energy components do not add linearly as <i>pc+mc<sup>2</sup></i>; that expression fails known limits and overestimates total energy.</p>",
+   "A": "<p>This sum passes the rest and massless checks separately. For <span class=\"fl-inline\">p=mc&gt;0</span>, however, it predicts <span class=\"fl-inline\">2mc^2</span> while the invariant gives <span class=\"fl-inline\">\\sqrt2\\,mc^2</span>. Squaring the sum adds an unwanted cross term.</p>",
    "B": "<p>The terms do not have common units: <i>p<sup>2</sup></i> is not energy squared unless accompanied by <i>c<sup>2</sup></i>, and <i>mc<sup>2</sup></i> is not squared.</p>",
    "D": "<p><span class=\"fl-inline\">\\tfrac12 mv^2</span> is Newtonian kinetic energy, not relativistic total energy and not a momentum-mass invariant.</p>"
   }
@@ -422,7 +422,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 14,
-  "why": "<p>With <i>P<sub>tot</sub>=0</i>, the invariant gives <span class=\"fl-inline\">M_{\\rm sys}c^2=E_{\\rm tot}&gt;0</span>. The pair has a center-of-momentum frame.</p><p><b>Diagnostic idea:</b> Invariant masses do not simply add. Internal kinetic energy and momentum geometry contribute to the mass of a composite system.</p>",
+  "why": "<p>Let each photon have energy <span class=\"fl-inline\">E</span>. The momenta have magnitudes <span class=\"fl-inline\">E/c</span> and opposite directions, so they sum to zero. The two energies add to <span class=\"fl-inline\">2E</span>.</p><span class=\"fl-display\">M^2c^4=(2E)^2-0</span><span class=\"fl-display\">M=\\frac{2E}{c^2}&gt;0.</span><p>This frame is the center-of-momentum frame of the pair. The positive mass belongs to the system, while each photon still has zero invariant mass.</p>",
   "other": {
    "A": "<p>Momentum vectors cancel, but photon energies are positive scalars and add to a positive total.</p>",
    "B": "<p>Equal opposite momenta give zero total momentum, not nonzero momentum; the system invariant mass is positive.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Substitution gives <i>M<sub>sys</sub><sup>2</sup>c<sup>4</sup>=E<sub>tot</sub><sup>2</sup>-P<sub>tot</sub><sup>2</sup>c<sup>2</sup>=0</i>, so the co-propagating pair has zero invariant mass.</p><p><b>Diagnostic idea:</b> Opposite photons can form a massive system; parallel photons behave like one larger-energy light packet with no rest frame.</p>",
+  "why": "<p>For parallel photons, each momentum contributes along the same axis. The total momentum magnitude is <span class=\"fl-inline\">(E_1+E_2)/c</span>. Consequently</p><span class=\"fl-display\">M^2c^4=E_{\\rm tot}^2-P_{\\rm tot}^2c^2</span><span class=\"fl-display\">=(E_1+E_2)^2-(E_1+E_2)^2=0.</span><p>The pair has no rest frame. Turning one photon around would keep the total energy fixed but reduce the total momentum magnitude, producing positive invariant mass.</p>",
   "other": {
    "B": "<p><i>E<sub>tot</sub>/c<sup>2</sup></i> would be the system mass only in a frame with zero total momentum, which a co-propagating photon pair does not possess.</p>",
    "C": "<p>This option has energy units, not mass units, and confuses total energy with invariant mass.</p>",
@@ -462,7 +462,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Matter plus electromagnetic field is the complete isolated inventory. Momentum transfer between these parts preserves their total.</p><p><b>Diagnostic idea:</b> When a conservation law seems to fail, look for a carrier crossing the boundary or an omitted storage mechanism such as a field.</p>",
+  "why": "<p>A charged particle can gain momentum from a changing field before another particle responds. Include the field across the whole isolated system, including outgoing radiation, when adding the contributions. In vacuum its momentum density is <span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span>.</p><span class=\"fl-display\">\\mathbf P_{\\rm total}=\\sum_i\\mathbf p_i</span><span class=\"fl-display\">\\quad+\\int\\epsilon_0\\mathbf E\\times\\mathbf B\\,dV.</span><p>An observer using only a finite volume must also account for momentum that crosses its boundary.</p>",
   "other": {
    "A": "<p>Particle momentum alone can change while momentum propagates through an electromagnetic field, so this subtotal is not generally conserved instant by instant.</p>",
    "C": "<p>Field momentum alone also changes as it exchanges momentum with particles; it is another subtotal, not the complete system.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-48": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The de Broglie relation is <i>p=h/λ=ℏ k</i>, applicable to photons and matter-wave momentum eigenstates.</p><p><b>Diagnostic idea:</b> Shorter wavelength corresponds to larger momentum, a reciprocal relation central to diffraction and localization.</p>",
+  "why": "<p>The wave number measures phase change per unit distance. One wavelength advances the phase by <span class=\"fl-inline\">2\\pi</span>, so <span class=\"fl-inline\">k=2\\pi/\\lambda</span>. Substituting this into the momentum relation gives</p><span class=\"fl-display\">p=\\hbar k=\\frac{h}{2\\pi}\\frac{2\\pi}{\\lambda}=\\frac h\\lambda.</span><p>Halving the wavelength doubles the momentum magnitude. This argument applies to both photons in vacuum and matter waves with definite momentum.</p>",
   "other": {
    "A": "<p><i>λ/h</i> is the reciprocal of momentum and has the wrong units.</p>",
    "B": "<p>Multiplying <i>h</i> by wavelength does not produce momentum and predicts larger momentum for longer wavelength, opposite to observation.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 16,
-  "why": "<p>If the closed-system laws are unchanged by shifting the entire experiment in space, Noether's theorem yields conservation of linear momentum.</p><p><b>Diagnostic idea:</b> Remember the symmetry-conservation map: space translation to momentum, time translation to energy, and rotation to angular momentum.</p>",
+  "why": "<p>Translate every part of an isolated experiment by the same small displacement. The separations between the parts remain fixed. If the action is unchanged under such translations in any direction, Noether's theorem gives conservation of each corresponding component of total linear momentum. Rotations and time shifts yield angular momentum and energy respectively.</p>",
   "other": {
    "A": "<p>Rotational symmetry is associated with conservation of angular momentum, not linear momentum.</p>",
    "C": "<p>Time-translation symmetry is associated with energy conservation.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Three planar velocity vectors contain six scalar components. The two equations <i>Σ p<sub>x</sub>=0</i> and <i>Σ p<sub>y</sub>=0</i> leave four degrees of freedom without added directions or energy data.</p><p><b>Diagnostic idea:</b> Count scalar unknowns and independent equations before solving. Conservation laws constrain outcomes but do not guarantee uniqueness.</p>",
+  "why": "<p>Each planar velocity has two unknown components. For three fragments that gives six numbers. With negligible external impulse the initial zero momentum requires</p><span class=\"fl-display\">\\sum_{i=1}^3 m_i v_{ix}=0,\\qquad\\sum_{i=1}^3m_i v_{iy}=0.</span><p>Choose two velocity vectors freely. Conservation then fixes the third as <span class=\"fl-inline\">\\mathbf v_3=-(m_1\\mathbf v_1+m_2\\mathbf v_2)/m_3</span>. The first four choices remain free until further information is supplied.</p>",
   "other": {
    "A": "<p>An internal explosion conserves the total momentum of the isolated complete system even though fragment kinetic energy can increase.</p>",
    "B": "<p>Planar momentum has two independent components, <i>x</i> and <i>y</i>, and both supply valid equations.</p>",
