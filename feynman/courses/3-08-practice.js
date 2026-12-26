@@ -15,24 +15,24 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What is the squared norm of a normalized ket?</p>",
+   "prompt": "<p>Which expression must equal one for every normalized ket with coefficients <span class=\"fl-inline\">C_i</span> in an orthonormal basis?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\langle\\psi|\\psi\\rangle=1</span>",
-    "It equals an arbitrary complex phase.",
-    "It must be zero because bras and kets cancel.",
-    "It equals the Hilbert-space dimension."
+    "<span class=\"fl-inline\">\\sum_i \\lvert C_i\\rvert^2</span>",
+    "<span class=\"fl-inline\">\\sum_i C_i^2</span>",
+    "<span class=\"fl-inline\">\\sum_i \\lvert C_i\\rvert</span>",
+    "<span class=\"fl-inline\">\\lvert\\sum_i C_i\\rvert^2</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>Which relation expresses completeness of an orthonormal discrete basis?</p>",
+   "prompt": "<p>In a finite orthonormal basis of dimension <span class=\"fl-inline\">d&gt;1</span>, which relation expresses completeness?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\sum_i|i\\rangle=I</span>",
+    "<span class=\"fl-inline\">\\sum_i\\lvert i\\rangle=I</span>",
     "<span class=\"fl-inline\">\\sum_i|i\\rangle\\langle i|=I</span>",
-    "<span class=\"fl-inline\">\\sum_i\\langle i|i\\rangle=1</span> in every dimension",
-    "<span class=\"fl-inline\">|i\\rangle\\langle j|=0</span> for all indices"
+    "<span class=\"fl-inline\">\\sum_i\\langle i\\vert i\\rangle=1</span>",
+    "<span class=\"fl-inline\">\\lvert i\\rangle\\langle i\\rvert=I</span> for each <span class=\"fl-inline\">i</span>"
    ],
    "section": "2"
   },
@@ -63,12 +63,12 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Which condition on a square complex-linear change of orthonormal coordinates guarantees that it preserves every inner product?</p>",
+   "prompt": "<p>Which condition on a square complex matrix <span class=\"fl-inline\">S</span> of dimension at least two is necessary and sufficient for <span class=\"fl-inline\">C\\mapsto SC</span> to preserve every inner product?</p>",
    "choices": [
-    "It must be unitary.",
-    "It must have only positive entries.",
-    "It must be diagonal in the old basis.",
-    "Its entries must sum to one."
+    "<span class=\"fl-inline\">S^\\dagger S=I</span>",
+    "<span class=\"fl-inline\">S^\\dagger=S</span>",
+    "<span class=\"fl-inline\">\\lvert\\det S\\rvert=1</span>",
+    "<span class=\"fl-inline\">S^2=I</span>"
    ],
    "section": "2"
   },
@@ -80,43 +80,43 @@ Feynman.add('3-08', 'practice', {
     "Five.",
     "Six.",
     "Three.",
-    "Two unless the systems interact."
+    "Two when the interaction vanishes."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Which basis is universally privileged by the abstract quantum formalism?</p>",
+   "prompt": "<p>A particle is prepared in a localized state and later tested for position. Which rule applies when choosing a basis for the calculation?</p>",
    "choices": [
-    "Only position.",
-    "No single basis; usefulness depends on the Hamiltonian and question.",
-    "Only energy.",
-    "Only the detector's classical pointer coordinates at all times."
+    "The final measurement requires position coordinates at every step.",
+    "One may change basis between steps provided the state and operators are transformed consistently.",
+    "Only energy eigenstates may be used during free evolution.",
+    "A change of basis during the calculation requires a physical measurement."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What does an effective Hilbert-space truncation risk omitting?</p>",
+   "prompt": "<p>A molecule initially occupies a retained pair of states. A pulse couples the pair to a third level. What physical effect can a closed two-state model miss?</p>",
    "choices": [
-    "Leakage into additional internal, continuum, or high-energy states.",
-    "Only an irrelevant global phase.",
-    "The complex conjugate of every retained state.",
-    "Probability conservation in the full closed system, even if no omitted state is populated."
+    "Transfer of population out of the pair.",
+    "A decrease of the norm of the full molecular state.",
+    "A change in the number of orthogonal states in the full space.",
+    "A failure of the three measurement probabilities to sum to one."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>Which propagator relation expresses evolution through an intermediate time?</p>",
+   "prompt": "<p>Write <span class=\"fl-inline\">U_{ji}=U(t_j,t_i)</span> for evolution from <span class=\"fl-inline\">t_i</span> to <span class=\"fl-inline\">t_j</span>, with <span class=\"fl-inline\">t_1&lt;t_2&lt;t_3</span>. Which identity holds even when the two successive operations do not commute?</p>",
    "choices": [
-    "<i>U(t<sub>3</sub>,t<sub>1</sub>)=U(t<sub>2</sub>,t<sub>1</sub>)U(t<sub>3</sub>,t<sub>2</sub>)</i> regardless of order",
-    "<i>U(t<sub>3</sub>,t<sub>1</sub>)=U(t<sub>3</sub>,t<sub>2</sub>)+U(t<sub>2</sub>,t<sub>1</sub>)</i>",
-    "<i>U(t<sub>3</sub>,t<sub>1</sub>)=U(t<sub>3</sub>,t<sub>2</sub>)U(t<sub>2</sub>,t<sub>1</sub>)</i>",
-    "<i>U(t<sub>3</sub>,t<sub>1</sub>)=|U(t<sub>3</sub>,t<sub>2</sub>)|<sup>2</sup></i>"
+    "<span class=\"fl-inline\">U_{31}=U_{21}U_{32}</span>",
+    "<span class=\"fl-inline\">U_{31}=U_{32}+U_{21}</span>",
+    "<span class=\"fl-inline\">U_{31}=U_{32}U_{21}</span>",
+    "<span class=\"fl-inline\">U_{31}=U_{32}U_{21}^\\dagger</span>"
    ],
    "section": "4"
   },

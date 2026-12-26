@@ -14,9 +14,9 @@ Feynman.add('3-08', 'answers', {
   "page": 3,
   "why": "<p>The squared norm is the self-overlap. In an orthonormal basis it is a sum of nonnegative real terms,</p><span class=\"fl-display\">\\|\\psi\\|^2=\\langle\\psi|\\psi\\rangle=\\sum_i|C_i|^2.</span><p>Normalization sets this sum to one. The norm is the nonnegative square root and is also one, independent of the basis dimension.</p>",
   "other": {
-   "B": "<p>A norm is real and phase independent.</p>",
-   "C": "<p>A nonzero state cannot have zero norm.</p>",
-   "D": "<p>Dimension does not determine a vector's norm.</p>"
+   "B": "<p>For coefficients <span class=\"fl-inline\">1/\\sqrt2</span> and <span class=\"fl-inline\">i/\\sqrt2</span>, the ordinary squares cancel even though the norm is one.</p>",
+   "C": "<p>For two equally occupied states this sum is <span class=\"fl-inline\">\\sqrt2</span>. Probabilities come from squaring each modulus first.</p>",
+   "D": "<p>Coefficients of opposite sign can sum to zero. The norm counts the probabilities of mutually exclusive basis outcomes separately.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('3-08', 'answers', {
   "page": 3,
   "why": "<p>The operator <span class=\"fl-inline\">|i\\rangle\\langle i|</span> keeps only component <span class=\"fl-inline\">i</span>. Apply the sum of these projectors to any basis ket <span class=\"fl-inline\">|j\\rangle</span>. Orthonormality gives</p><span class=\"fl-display\">\\sum_i |i\\rangle\\langle i|j\\rangle=\\sum_i |i\\rangle\\delta_{ij}=|j\\rangle.</span><p>The sum acts as the identity on every basis ket, hence on every state in the space.</p>",
   "other": {
-   "A": "<p>Kets alone cannot form the identity operator.</p>",
-   "C": "<p>The sum equals the dimension, not generally one.</p>",
-   "D": "<p>Off-diagonal outer products are not all zero operators.</p>"
+   "A": "<p>Adding kets gives another ket. The identity must act on an input ket and return it.</p>",
+   "C": "<p>Each inner product is one. Their sum gives the scalar <span class=\"fl-inline\">d</span>, the trace of the identity.</p>",
+   "D": "<p>A single projector annihilates every other basis vector. It cannot return all input kets unchanged.</p>"
   }
  },
  "MCQ-04": {
@@ -44,9 +44,9 @@ Feynman.add('3-08', 'answers', {
   "page": 4,
   "why": "<p>To form <span class=\"fl-inline\">\\langle\\phi|\\psi\\rangle</span>, convert the tested state’s column <span class=\"fl-inline\">D</span> into a row and conjugate it. Then</p><span class=\"fl-display\">\\langle\\phi|\\psi\\rangle=D^\\dagger C=\\sum_iD_i^* C_i.</span><p>As a check, choosing <span class=\"fl-inline\">D=C</span> produces the nonnegative squared norm.</p>",
   "other": {
-   "A": "<p>Transpose alone misses conjugation.</p>",
-   "B": "<p>This reverses the ordered amplitude.</p>",
-   "D": "<p>Summing magnitudes destroys interference phase.</p>"
+   "A": "<p>Transposition leaves the phases of <span class=\"fl-inline\">D</span> unchanged. Even a self-overlap could then be negative, as for the one-component column <span class=\"fl-inline\">D=C=i</span>.</p>",
+   "B": "<p>This tests the preparation against the reversed transition and yields the complex conjugate of the requested amplitude.</p>",
+   "D": "<p>The two equal contributions to an overlap can have opposite signs and cancel. Taking moduli before summation loses that cancellation.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('3-08', 'answers', {
   "page": 4,
   "why": "<p>If <span class=\"fl-inline\">S</span> maps coordinate columns to new columns, the transformed inner product is</p><span class=\"fl-display\">(SC)^\\dagger(SD)=C^\\dagger S^\\dagger S D.</span><p>Equality to <span class=\"fl-inline\">C^\\dagger D</span> for all pairs forces <span class=\"fl-inline\">S^\\dagger S=I</span>. For a square complex-linear map this is unitarity.</p>",
   "other": {
-   "B": "<p>Positive entries do not ensure orthonormal columns.</p>",
-   "C": "<p>Rotations can mix basis states.</p>",
-   "D": "<p>A stochastic-style sum is unrelated to quantum norm preservation.</p>"
+   "B": "<p>A Hermitian matrix can rescale lengths. For instance, <span class=\"fl-inline\">2I</span> is Hermitian and quadruples every nonzero squared norm.</p>",
+   "C": "<p>The map <span class=\"fl-inline\">\\operatorname{diag}(2,1/2)</span> preserves volume while doubling the norm of the first basis vector.</p>",
+   "D": "<p>A phase change <span class=\"fl-inline\">S=iI</span> preserves every overlap, yet applying it twice gives <span class=\"fl-inline\">-I</span>.</p>"
   }
  },
  "MCQ-07": {
@@ -64,9 +64,9 @@ Feynman.add('3-08', 'answers', {
   "page": 5,
   "why": "<p>Label a product ket by <span class=\"fl-inline\">(i,j)</span>. Each of the two choices of <span class=\"fl-inline\">i</span> allows three choices of <span class=\"fl-inline\">j</span>, giving <span class=\"fl-inline\">2\\times3=6</span> independent joint basis vectors.</p>",
   "other": {
-   "A": "<p>Adding counts omits joint combinations.</p>",
-   "C": "<p>This retains only the larger factor.</p>",
-   "D": "<p>Interaction is not required to define joint alternatives.</p>"
+   "A": "<p>Adding two and three counts alternatives from one system or the other. A joint result specifies a value for each.</p>",
+   "C": "<p>Three outcomes suffice to label the second system. Each of them can occur with either state of the first.</p>",
+   "D": "<p>Turning off the coupling changes the energies and time evolution. All six product states remain available.</p>"
   }
  },
  "MCQ-08": {
@@ -74,9 +74,9 @@ Feynman.add('3-08', 'answers', {
   "page": 5,
   "why": "<p>A complete orthonormal basis resolves the same state in different coordinates. A localized basis can simplify a preparation and an energy basis can simplify its later evolution. Consistently transforming the detector gives the same probabilities in either description.</p>",
   "other": {
-   "A": "<p>Position is useful but not exclusive.</p>",
-   "C": "<p>Energy simplifies stationary evolution but not every measurement.</p>",
-   "D": "<p>Apparatus defines outcomes for a measurement, not a universal ontology.</p>"
+   "A": "<p>Insert a complete set of energy states before projection onto the detected position. Each energy component can evolve separately.</p>",
+   "C": "<p>The propagator also acts on a localized packet. An energy basis merely makes that action diagonal for a fixed Hamiltonian.</p>",
+   "D": "<p>Inserting a resolution of the identity leaves the state and its coherent amplitudes intact. Measuring and discarding an outcome can destroy coherence.</p>"
   }
  },
  "MCQ-09": {
@@ -84,9 +84,9 @@ Feynman.add('3-08', 'answers', {
   "page": 5,
   "why": "<p>Let <span class=\"fl-inline\">P</span> project onto the retained subspace. A normalized evolved state can have</p><span class=\"fl-display\">1-\\langle P\\rangle=\\|(I-P)|\\psi\\rangle\\|^2&gt;0.</span><p>A closed model restricted to <span class=\"fl-inline\">P</span> would miss that population. Couplings, available energy and observation time all matter when deciding which states to retain.</p>",
   "other": {
-   "B": "<p>Omitted physics can change populations, not just phase.</p>",
-   "C": "<p>Bras are duals, not missing physical states.</p>",
-   "D": "<p>An exact closed evolution conserves total norm. Leakage concerns the fraction in the chosen subspace.</p>"
+   "B": "<p>A Hermitian three-level Hamiltonian conserves the full norm. Population lost from the pair is found in the other level.</p>",
+   "C": "<p>The pulse changes amplitudes in a fixed space. Even an unoccupied third state is already available before the pulse.</p>",
+   "D": "<p>Their sum stays one. Only the partial sum over the two retained outcomes can fall below one.</p>"
   }
  },
  "MCQ-10": {
@@ -94,9 +94,9 @@ Feynman.add('3-08', 'answers', {
   "page": 6,
   "why": "<p>First evolve the initial ket to <span class=\"fl-inline\">t_2</span>, then apply the propagator to <span class=\"fl-inline\">t_3</span>. With <span class=\"fl-inline\">U_{ji}=U(t_j,t_i)</span> this gives</p><span class=\"fl-display\">|\\psi_3\\rangle=U_{32}(U_{21}|\\psi_1\\rangle).</span><p>Since it holds for any input, <span class=\"fl-inline\">U_{31}=U_{32}U_{21}</span>.</p>",
   "other": {
-   "A": "<p>Matrix multiplication generally does not commute.</p>",
-   "B": "<p>Successive maps compose by multiplication, not addition.</p>",
-   "D": "<p>Taking absolute squares loses relative phases that the second interval can convert into populations.</p>"
+   "A": "<p>The factor on the right acts first on a column. This order would apply the second interval before the first.</p>",
+   "B": "<p>If both intervals leave every state unchanged, this rule gives <span class=\"fl-inline\">2I</span>. Successive identity operations must give <span class=\"fl-inline\">I</span>.</p>",
+   "D": "<p>The adjoint propagates backward through the first interval, undoing its phase advance.</p>"
   }
  },
  "MCQ-11": {
