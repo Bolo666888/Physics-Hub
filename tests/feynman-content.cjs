@@ -231,6 +231,15 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
           exercises.set(content, where);
         }
       }
+      // Numbered examples keep their source labels. Unnumbered examples
+      // fall back to their position, which can collide in a mixed list.
+      const labels = new Set();
+      for (const example of lesson.groups.filter(g => g.kind === 'example')) {
+        const match = example.heading.match(/^(?:Worked |Sample )?Example\s*(\d+[a-z]?)\b/i);
+        const number = match?.[1].toUpperCase() || String(labels.size + 1);
+        assert(!labels.has(number), id + ' repeats worked example number ' + number);
+        labels.add(number);
+      }
       inspect(lesson, id);
     }
     const practice = bundle(key, 'practice');

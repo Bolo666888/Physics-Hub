@@ -88,8 +88,10 @@ async function visit({key, lessons, answers, mode}) {
     }
     const examples = [...root.querySelectorAll('.fl-example')];
     requireTrue(examples.length === exampleNumbers.length, 'wrong number of worked examples');
+    const exampleLabels = examples.map(ex => ex.querySelector('.fl-kicker')?.textContent);
+    requireTrue(new Set(exampleLabels).size === examples.length, 'repeated worked example label');
     for (const [i, example] of examples.entries()) {
-      const label = example.querySelector('.fl-kicker')?.textContent;
+      const label = exampleLabels[i];
       const heading = example.querySelector('h3')?.textContent;
       const number = exampleNumbers[i] || String(i + 1);
       requireTrue(label === 'Worked example ' + number, 'example identifier ' + number + ' rendered as ' + label);
