@@ -412,47 +412,92 @@ Feynman.add('2-22', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Start with positive loss and choose the root that absorbs power and gives a decaying response into the ladder. Follow it continuously as loss decreases. This fixes the direction in which a propagating mode carries energy in the limit.</p>"
+  "why": "<p>Start with positive loss and choose the root that absorbs power and gives a decaying response into the ladder. Follow it continuously as loss decreases. This fixes the direction in which a propagating mode carries energy in the limit.</p>",
+  "other": {
+   "A": "<p>A continuous impedance can cross the real axis. A change in reactance sign alone gives no reason to jump to another solution.</p>",
+   "B": "<p>Ordering roots by magnitude ignores which solution decays into the lossy ladder and which grows.</p>",
+   "C": "<p>A lossless infinite ladder can carry energy away from the input without dissipating it locally. Its input resistance can therefore be positive.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "C",
   "page": 26,
-  "why": "<p>At low frequency almost no current flows. The voltage drop across <span class=\"fl-inline\">R</span> tends to zero, so nearly the whole input appears across <span class=\"fl-inline\">C</span>. Equivalently, <span class=\"fl-inline\">1/|1+i\\omega RC|</span> approaches one.</p>"
+  "why": "<p>At low frequency almost no current flows. The voltage drop across <span class=\"fl-inline\">R</span> tends to zero, so nearly the whole input appears across <span class=\"fl-inline\">C</span>. Equivalently, <span class=\"fl-inline\">1/|1+i\\omega RC|</span> approaches one.</p>",
+  "other": {
+   "A": "<p>It is the <b>resistor</b> voltage that tends to zero as the capacitor current falls.</p>",
+   "B": "<p>A half-amplitude output requires a finite frequency with <span class=\"fl-inline\">\\omega RC=\\sqrt3</span>. The low-frequency denominator tends to one.</p>",
+   "D": "<p>Voltage gain is a ratio of voltages and has no units. The resistance sets a time scale when multiplied by <span class=\"fl-inline\">C</span>.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 26,
-  "why": "<p>At the break frequency <span class=\"fl-inline\">\\omega RC=1</span>, so <span class=\"fl-inline\">H=1/(1+i)</span>. The denominator has phase <span class=\"fl-inline\">+45^\\circ</span>. Its reciprocal has phase <span class=\"fl-inline\">-45^\\circ</span>, a lag of <span class=\"fl-inline\">45/360=1/8</span> cycle.</p>"
+  "why": "<p>At the break frequency <span class=\"fl-inline\">\\omega RC=1</span>, so <span class=\"fl-inline\">H=1/(1+i)</span>. The denominator has phase <span class=\"fl-inline\">+45^\\circ</span>. Its reciprocal has phase <span class=\"fl-inline\">-45^\\circ</span>, a lag of <span class=\"fl-inline\">45/360=1/8</span> cycle.</p>",
+  "other": {
+   "A": "<p>A lead of <span class=\"fl-inline\">45^\\circ</span> occurs for the complementary output across the resistor. The capacitor output lags.</p>",
+   "B": "<p>A lag of <span class=\"fl-inline\">90^\\circ</span> is approached far above the break frequency. At the break the real and imaginary parts of the denominator are equal.</p>",
+   "D": "<p>Negligible phase lag occurs well below the break. Here <span class=\"fl-inline\">1/(1+i)=(1-i)/2</span> has a nonzero imaginary part.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The series capacitor’s impedance tends to zero. The resistor then receives almost the full source voltage. The transfer function <span class=\"fl-inline\">i\\omega RC/(1+i\\omega RC)</span> tends to one.</p>"
+  "why": "<p>The series capacitor’s impedance tends to zero. The resistor then receives almost the full source voltage. The transfer function <span class=\"fl-inline\">i\\omega RC/(1+i\\omega RC)</span> tends to one.</p>",
+  "other": {
+   "B": "<p>A vanishing high-frequency output would occur across the capacitor. The requested voltage is across the resistor.</p>",
+   "C": "<p>As frequency increases the capacitor's impedance becomes small compared with <span class=\"fl-inline\">R</span>, leaving nearly all the input across the resistor.</p>",
+   "D": "<p>Linear growth approximates the low-frequency response when <span class=\"fl-inline\">\\omega RC\\ll1</span>. At high frequency the denominator grows as rapidly as the numerator.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 28,
-  "why": "<p>A probe capacitance <span class=\"fl-inline\">C_p</span> changes the time constant to <span class=\"fl-inline\">R(C+C_p)</span>. The new cutoff <span class=\"fl-inline\">1/[2\\pi R(C+C_p)]</span> is lower. The phase also changes at a fixed nonzero frequency, even if the probe resistance is very large.</p>"
+  "why": "<p>A probe capacitance <span class=\"fl-inline\">C_p</span> changes the time constant to <span class=\"fl-inline\">R(C+C_p)</span>. The new cutoff <span class=\"fl-inline\">1/[2\\pi R(C+C_p)]</span> is lower. The phase also changes at a fixed nonzero frequency, even if the probe resistance is very large.</p>",
+  "other": {
+   "A": "<p>The added ideal capacitor is open at dc. It changes the response where the capacitor draws alternating current.</p>",
+   "C": "<p>The added capacitance increases the time constant, reducing its reciprocal and moving the corner down.</p>",
+   "D": "<p>Infinite resistance prevents a resistive load. A capacitive current <span class=\"fl-inline\">i\\omega C_p V</span> can still flow.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 28,
-  "why": "<p>The ratio is already a power ratio. Use <span class=\"fl-inline\">10\\log_{10}(P_{\\rm out}/P_{\\rm in})</span>. Since <span class=\"fl-inline\">\\log_{10}(0.1)=-1</span>, the change is <span class=\"fl-inline\">-10\\,\\mathrm{dB}</span>. Another squaring would count the voltage-to-power conversion twice.</p>"
+  "why": "<p>The ratio is already a power ratio. Use <span class=\"fl-inline\">10\\log_{10}(P_{\\rm out}/P_{\\rm in})</span>. Since <span class=\"fl-inline\">\\log_{10}(0.1)=-1</span>, the change is <span class=\"fl-inline\">-10\\,\\mathrm{dB}</span>. Another squaring would count the voltage-to-power conversion twice.</p>",
+  "other": {
+   "B": "<p>A loss of twenty decibels means a factor of one hundred in power. The given reduction is only tenfold.</p>",
+   "C": "<p>The output is smaller than the input. The logarithm of the stated ratio must be negative.</p>",
+   "D": "<p>The base-ten logarithm gives <span class=\"fl-inline\">-1</span> before conversion to decibels. A power level in decibels includes a factor of ten.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 29,
-  "why": "<p>The reflected impedance contains the square of the turns ratio. Replacing <span class=\"fl-inline\">n</span> by <span class=\"fl-inline\">2n</span> gives <span class=\"fl-inline\">(2n)^2 Z_L=4n^2 Z_L</span>. The load’s impedance angle stays the same.</p>"
+  "why": "<p>The reflected impedance contains the square of the turns ratio. Replacing <span class=\"fl-inline\">n</span> by <span class=\"fl-inline\">2n</span> gives <span class=\"fl-inline\">(2n)^2 Z_L=4n^2 Z_L</span>. The load’s impedance angle stays the same.</p>",
+  "other": {
+   "A": "<p>The voltage ratio doubles and the primary-to-secondary current ratio halves. Both factors enter the input impedance.</p>",
+   "B": "<p>This would follow from halving the primary-to-secondary ratio. The specified change is in the opposite direction.</p>",
+   "D": "<p>The load stays fixed at the secondary, but the primary voltage and current associated with that load transform differently.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Reversing reference arrows replaces the signed current coordinates by their negatives. It leaves the actual charge motion, induced voltage between fixed terminals and stored magnetic energy unchanged. A prediction that changes under relabeling signals a sign error.</p>"
+  "why": "<p>Reversing reference arrows replaces the signed current coordinates by their negatives. It leaves the actual charge motion, induced voltage between fixed terminals and stored magnetic energy unchanged. A prediction that changes under relabeling signals a sign error.</p>",
+  "other": {
+   "B": "<p>Reversing the reference direction reverses the numerical sign for any nonzero current. The physical flow of charge is unchanged.</p>",
+   "C": "<p>Reversing an arrow on a drawing cannot reverse the transfer of energy. The power calculation must use the new sign convention.</p>",
+   "D": "<p>The coefficient in the stored energy <span class=\"fl-inline\">Li^2/2</span> is unchanged by <span class=\"fl-inline\">i\\mapsto-i</span>.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>The phase accumulated along a length <span class=\"fl-inline\">\\ell</span> is <span class=\"fl-inline\">2\\pi\\ell/\\lambda</span>. Halving <span class=\"fl-inline\">\\ell</span> at fixed wavelength halves that phase. The single-voltage description becomes more accurate when the resulting phase differences are small.</p>"
+  "why": "<p>The phase accumulated along a length <span class=\"fl-inline\">\\ell</span> is <span class=\"fl-inline\">2\\pi\\ell/\\lambda</span>. Halving <span class=\"fl-inline\">\\ell</span> at fixed wavelength halves that phase. The single-voltage description becomes more accurate when the resulting phase differences are small.</p>",
+  "other": {
+   "A": "<p>Wave speed and frequency are fixed, so the propagation wavelength stays constant as the circuit shrinks.</p>",
+   "C": "<p>The phase difference is proportional to distance at fixed frequency. A path half as long produces half the phase difference.</p>",
+   "D": "<p>The relevant ratio is length divided by wavelength. Reducing length can make that ratio smaller even at fixed frequency.</p>"
+  }
  },
  "FRQ-01": {
   "page": 31,
