@@ -75,96 +75,96 @@ Feynman.add('2-08', 'practice', {
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>How does the energy of a uniformly charged solid sphere of fixed charge depend on its radius?</p>",
+   "prompt": "<p>A nonconducting ball of radius <span class=\"fl-inline\">a</span> carries total charge <span class=\"fl-inline\">Q</span> uniformly throughout its volume. What is the work of assembly from infinity? Use <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>.</p>",
    "choices": [
-    "The result is zero for every geometry and charge choice.",
-    "Doubling radius doubles the energy.",
-    "No boundary condition or constraint is ever needed.",
-    "A uniform charged sphere has <i>U=(3/5)Q<sup>2</sup>/(4πε<sub>0</sub>a)</i>."
+    "<span class=\"fl-inline\">kQ^2/(2a)</span>",
+    "<span class=\"fl-inline\">3kQ^2/(2a)</span>",
+    "<span class=\"fl-inline\">kQ^2/(10a)</span>",
+    "<span class=\"fl-inline\">3kQ^2/(5a)</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>A uniform charged sphere has <i>U=(3/5)Q<sup>2</sup>/(4πε<sub>0</sub>a)</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Expand a uniformly charged ball from radius <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">2a</span> while preserving its total charge and keeping the density spatially uniform. If its original electrostatic energy is <span class=\"fl-inline\">U</span>, what is its final energy?</p>",
    "choices": [
-    "Doubling radius at fixed charge halves the energy.",
-    "The result must be independent of charge, distance, and geometry.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "Doubling radius doubles the energy."
+    "<span class=\"fl-inline\">U/2</span>",
+    "<span class=\"fl-inline\">U/4</span>",
+    "<span class=\"fl-inline\">U/8</span>",
+    "<span class=\"fl-inline\">32U</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 7,
-   "prompt": "<p>Compare a uniformly charged solid sphere with a thin spherical shell of the same radius and total charge. Which stores more electrostatic energy?</p>",
+   "prompt": "<p>A uniform solid sphere and a uniformly charged thin shell have equal radius <span class=\"fl-inline\">a</span> and equal nonzero charge. Where do their electrostatic energies differ?</p>",
    "choices": [
-    "A uniform volume sphere has more energy than a same-radius charged shell.",
-    "The shell has the larger coefficient.",
-    "No boundary condition or constraint is ever needed.",
-    "The result is zero for every geometry and charge choice."
+    "Inside <span class=\"fl-inline\">a</span>, the solid sphere stores more energy.",
+    "Outside <span class=\"fl-inline\">a</span>, the shell stores more energy.",
+    "Inside <span class=\"fl-inline\">a</span>, the shell stores more energy.",
+    "Their total energies agree because their surface potentials agree."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>A uniform volume sphere has more energy than a same-radius charged shell. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>For the same nonzero <span class=\"fl-inline\">Q</span> and radius <span class=\"fl-inline\">a</span>, find the ratio of the assembly energy of a uniform solid sphere to that of a uniformly charged thin shell.</p>",
    "choices": [
-    "The shell has the larger coefficient.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "Their coefficient ratio is <i>6/5</i>.",
-    "The result must be independent of charge, distance, and geometry."
+    "<span class=\"fl-inline\">1/5</span>",
+    "<span class=\"fl-inline\">5/6</span>",
+    "<span class=\"fl-inline\">6/5</span>",
+    "<span class=\"fl-inline\">3/5</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>How much energy is stored after a linear capacitor has been charged from zero?</p>",
+   "prompt": "<p>A linear capacitor of constant capacitance <span class=\"fl-inline\">C</span> is charged reversibly from zero to <span class=\"fl-inline\">Q</span>. How much energy is stored?</p>",
    "choices": [
-    "Every charge element crosses the final voltage.",
-    "The result is zero for every geometry and charge choice.",
-    "No boundary condition or constraint is ever needed.",
-    "Linear-capacitor energy is <i>Q<sup>2</sup>/(2C)</i>."
+    "<span class=\"fl-inline\">Q^2/C</span>",
+    "<span class=\"fl-inline\">Q^2/(4C)</span>",
+    "<span class=\"fl-inline\">2Q^2/C</span>",
+    "<span class=\"fl-inline\">Q^2/(2C)</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>Linear-capacitor energy is <i>Q<sup>2</sup>/(2C)</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>While a linear capacitor is charged quasistatically from zero to voltage <span class=\"fl-inline\">V</span>, what is the mean potential difference weighted by the successive increments of charge?</p>",
    "choices": [
-    "The result must be independent of charge, distance, and geometry.",
-    "The voltage rises during charge transfer.",
-    "Every charge element crosses the final voltage.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved."
+    "<span class=\"fl-inline\">V/4</span>",
+    "<span class=\"fl-inline\">V/2</span>",
+    "<span class=\"fl-inline\">V/\\sqrt2</span>",
+    "<span class=\"fl-inline\">V</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 8,
-   "prompt": "<p>How do the expressions for capacitor energy in terms of charge and voltage compare?</p>",
+   "prompt": "<p>A linear capacitor has final charge magnitude <span class=\"fl-inline\">Q</span> on each plate and voltage <span class=\"fl-inline\">V</span> across the pair. Which line gives three equivalent expressions for its stored energy?</p>",
    "choices": [
-    "No boundary condition or constraint is ever needed.",
-    "The three forms predict different stored energies.",
-    "The result is zero for every geometry and charge choice.",
-    "<i>Q<sup>2</sup>/(2C)</i>, <i>QV/2</i>, and <i>CV<sup>2</sup>/2</i> describe one state."
+    "<span class=\"fl-inline\">\\frac{Q^2}C=QV=CV^2</span>",
+    "<span class=\"fl-inline\">\\frac{Q^2}{2C}=\\frac{QV}2=CV^2</span>",
+    "<span class=\"fl-inline\">\\frac{Q^2}{2C}=QV=\\frac{CV^2}2</span>",
+    "<span class=\"fl-inline\">\\frac{Q^2}{2C}=\\frac{QV}2=\\frac{CV^2}2</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p><i>Q<sup>2</sup>/(2C)</i>, <i>QV/2</i>, and <i>CV<sup>2</sup>/2</i> describe one state. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Two identical linear capacitors initially have the same voltage and stored energy <span class=\"fl-inline\">U</span>. Geometry changes double both capacitances. One capacitor is isolated and the other remains across an ideal fixed-voltage supply. What are their new field energies, in that order?</p>",
    "choices": [
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "The result must be independent of charge, distance, and geometry.",
-    "The best form depends on the fixed variable.",
-    "The three forms predict different stored energies."
+    "<span class=\"fl-inline\">2U</span> and <span class=\"fl-inline\">2U</span>",
+    "<span class=\"fl-inline\">U/2</span> and <span class=\"fl-inline\">U/2</span>",
+    "<span class=\"fl-inline\">U/2</span> and <span class=\"fl-inline\">2U</span>",
+    "<span class=\"fl-inline\">2U</span> and <span class=\"fl-inline\">U/2</span>"
    ],
    "section": "2"
   },

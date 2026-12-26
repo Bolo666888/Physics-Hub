@@ -62,11 +62,11 @@ Feynman.add('2-08', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Let the final radius be <span class=\"fl-inline\">a</span>. Within radius <span class=\"fl-inline\">r</span>, uniform density gives <span class=\"fl-inline\">q(r)=Q(r/a)^3</span>. Adding a shell <span class=\"fl-inline\">dq</span> costs <span class=\"fl-inline\">kq(r)\\,dq/r</span>, where <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>. Integration gives <span class=\"fl-inline\">U=3kQ^2/(5a)</span>.</p>",
+  "why": "<p>Build the ball from concentric layers. At radius <span class=\"fl-inline\">r</span> the previously placed charge is <span class=\"fl-inline\">q(r)=Q(r/a)^3</span> and the next layer carries <span class=\"fl-inline\">dq=3Qr^2\\,dr/a^3</span>. The work is</p><span class=\"fl-display\">U=\\int_0^a\\frac{kq(r)}r\\,dq</span><span class=\"fl-display\">=\\frac{3kQ^2}{a^6}\\int_0^a r^4\\,dr=\\frac{3kQ^2}{5a}.</span><p>The <span class=\"fl-inline\">r^4</span> factor comes from the existing charge, the added shell volume and the inverse radius.</p>",
   "other": {
-   "A": "<p>Like-signed shells repel and require positive work to assemble at any finite radius.</p>",
-   "B": "<p>The radius is in the denominator when the specified total charge is held fixed.</p>",
-   "C": "<p>A fixed density during expansion and a fixed total charge are different constraints.</p>"
+   "A": "<p>This is the energy for a thin shell. A uniform volume distribution has additional field energy inside the ball.</p>",
+   "B": "<p>This would multiply all the charge by the final central potential. Charge away from the center samples a smaller potential, and the potential grows during assembly.</p>",
+   "C": "<p>This counts only the interior field. The exterior Coulomb field contributes another <span class=\"fl-inline\">kQ^2/(2a)</span>.</p>"
   }
  },
  "MCQ-08": {
@@ -74,9 +74,9 @@ Feynman.add('2-08', 'answers', {
   "page": 8,
   "why": "<p>With the total charge held fixed every separation grows in proportion to the radius. Each pair contribution falls inversely with that separation, so <span class=\"fl-inline\">U(2a)/U(a)=1/2</span>. Holding density fixed would change the total charge too.</p>",
   "other": {
-   "B": "<p>The squared charge and inverse radius appear explicitly in the assembly energy.</p>",
-   "C": "<p>As the sphere expands, electric forces can transfer the lost field energy into mechanical work.</p>",
-   "D": "<p>The radius is in the denominator when the specified total charge is held fixed.</p>"
+   "B": "<p>The force between a given pair falls by four. The interaction energy has one inverse power of separation.</p>",
+   "C": "<p>The density falls by eight, but the integration volume grows by eight. The particle separations still enter the potential.</p>",
+   "D": "<p>At fixed density the charge would grow by eight, giving a factor <span class=\"fl-inline\">8^2/2</span>. The specified total charge stays fixed.</p>"
   }
  },
  "MCQ-09": {
@@ -84,9 +84,9 @@ Feynman.add('2-08', 'answers', {
   "page": 8,
   "why": "<p>Outside the two spheres the fields are identical by Gauss’s law. A uniformly charged shell has zero field inside. The solid sphere has a nonzero interior field almost everywhere, so its extra interior field energy is positive.</p>",
   "other": {
-   "B": "<p>Only the solid sphere has field energy inside the common outer radius.</p>",
-   "C": "<p>The comparison assumes equal total charge, equal outer radius and specified radial profiles.</p>",
-   "D": "<p>The two exterior energy contributions agree but their positive interior energy difference remains.</p>"
+   "B": "<p>At any exterior radius both charge distributions give the same radial field <span class=\"fl-inline\">kQ/r^2</span> and the same energy density.</p>",
+   "C": "<p>A Gaussian surface entirely inside the shell encloses no charge. Spherical symmetry then requires the interior field to vanish.</p>",
+   "D": "<p>Inside the solid sphere, charge occupies a range of potentials. Its surface value alone cannot determine the entire assembly work.</p>"
   }
  },
  "MCQ-10": {
@@ -94,9 +94,9 @@ Feynman.add('2-08', 'answers', {
   "page": 9,
   "why": "<p>A shell of radius <span class=\"fl-inline\">a</span> has potential <span class=\"fl-inline\">kQ/a</span> at its surface and energy <span class=\"fl-inline\">kQ^2/(2a)</span>. Dividing the uniform solid sphere’s coefficient <span class=\"fl-inline\">3/5</span> by the shell’s <span class=\"fl-inline\">1/2</span> gives <span class=\"fl-inline\">6/5</span>. The excess is one fifth of the shell energy.</p>",
   "other": {
-   "A": "<p>Only the solid sphere has field energy inside the common outer radius.</p>",
-   "B": "<p>The extra energy equals the work required to move some charge inward against the repulsion.</p>",
-   "D": "<p>The ratio cancels the shared charge and radius factors. Each separate energy still contains them.</p>"
+   "A": "<p>The additional interior energy is one fifth of the shell energy. The ratio of totals must also include the common exterior contribution.</p>",
+   "B": "<p>This puts the shell on top of the fraction. The solid sphere's additional interior field makes the requested ratio greater than one.</p>",
+   "D": "<p>This is the solid-sphere coefficient in units of <span class=\"fl-inline\">kQ^2/a</span>. The shell energy in those units is <span class=\"fl-inline\">1/2</span>.</p>"
   }
  },
  "MCQ-11": {
@@ -104,9 +104,9 @@ Feynman.add('2-08', 'answers', {
   "page": 9,
   "why": "<p>At intermediate charge <span class=\"fl-inline\">q</span> the voltage is <span class=\"fl-inline\">q/C</span>. Moving an additional <span class=\"fl-inline\">dq</span> onto the capacitor requires work <span class=\"fl-inline\">(q/C)\\,dq</span>. Integrating from zero to <span class=\"fl-inline\">Q</span> gives <span class=\"fl-inline\">U=Q^2/(2C)</span>, the area under the voltage-versus-charge line.</p>",
   "other": {
-   "A": "<p>Using the final voltage throughout gives the full enclosing rectangle, twice the triangular area.</p>",
-   "B": "<p>A charged capacitor has a nonzero field between the plates and stores energy there.</p>",
-   "C": "<p>The derivation assumes a linear capacitance with fixed geometry throughout charging.</p>"
+   "A": "<p>Multiplying the whole charge by its final voltage charges even the first increment at the maximum cost.</p>",
+   "B": "<p>The voltage averages to half its final value during assembly. The full charge <span class=\"fl-inline\">Q</span> still has to be transferred.</p>",
+   "C": "<p>Adding energy for the two plates separately double counts the same transfer of charge between them, and this also uses the final voltage throughout.</p>"
   }
  },
  "MCQ-12": {
@@ -114,9 +114,9 @@ Feynman.add('2-08', 'answers', {
   "page": 10,
   "why": "<p>The earliest increments go onto almost uncharged plates and cost little work. The voltage increases linearly from zero to <span class=\"fl-inline\">V=Q/C</span>, so the average voltage during reversible charging is <span class=\"fl-inline\">V/2</span>. Multiplication by <span class=\"fl-inline\">Q</span> gives the stored energy.</p>",
   "other": {
-   "A": "<p>At constant capacitance, doubling the final charge quadruples the area under the charging curve.</p>",
-   "C": "<p>Using the final voltage throughout gives the full enclosing rectangle, twice the triangular area.</p>",
-   "D": "<p>A constant-voltage source can supply more energy than is stored, with the balance dissipated in the circuit.</p>"
+   "A": "<p>The plate voltage is halfway to <span class=\"fl-inline\">V</span> at half the final charge. Taking half of that midpoint value applies the averaging factor twice.</p>",
+   "C": "<p>This factor converts a sinusoidal peak to an rms value. Here voltage rises linearly with transferred charge and the mean is arithmetic.</p>",
+   "D": "<p>Only the very last increment encounters the full final voltage. Earlier increments require less work per coulomb.</p>"
   }
  },
  "MCQ-13": {
@@ -124,19 +124,19 @@ Feynman.add('2-08', 'answers', {
   "page": 10,
   "why": "<p>Use the linear relation <span class=\"fl-inline\">Q=CV</span>. Replacing one factor of <span class=\"fl-inline\">Q</span> in <span class=\"fl-inline\">Q^2/(2C)</span> by <span class=\"fl-inline\">CV</span> gives <span class=\"fl-inline\">QV/2</span>. Replacing the remaining <span class=\"fl-inline\">Q</span> gives <span class=\"fl-inline\">CV^2/2</span>. No physical change has taken place.</p>",
   "other": {
-   "A": "<p>Changing a plate separation requires knowing whether the plates remain connected to a source.</p>",
-   "B": "<p>The expressions are algebraically identical whenever the same state satisfies <span class=\"fl-inline\">Q=CV</span>.</p>",
-   "C": "<p>All three expressions are positive for finite positive capacitance and nonzero voltage.</p>"
+   "A": "<p>These are equal, but all give twice the stored energy because they use the final voltage for the entire charging process.</p>",
+   "B": "<p>Replacing <span class=\"fl-inline\">Q</span> by <span class=\"fl-inline\">CV</span> in the middle expression must preserve its factor of one half.</p>",
+   "C": "<p>Substituting <span class=\"fl-inline\">V=Q/C</span> into <span class=\"fl-inline\">QV</span> gives <span class=\"fl-inline\">Q^2/C</span>, twice either outside expression.</p>"
   }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 11,
-  "why": "<p>For an isolated capacitor write <span class=\"fl-inline\">Q^2/(2C)</span> to see how changing <span class=\"fl-inline\">C</span> affects energy at fixed <span class=\"fl-inline\">Q</span>. With a voltage source attached, <span class=\"fl-inline\">CV^2/2</span> displays the change at fixed <span class=\"fl-inline\">V</span>. Include source work when inferring a mechanical force.</p>",
+  "why": "<p>For the isolated capacitor, keep <span class=\"fl-inline\">Q</span> in the energy formula. For the connected one, keep <span class=\"fl-inline\">V</span>. The same geometric change then gives</p><span class=\"fl-display\">U_{\\rm iso}'=\\frac{Q^2}{2(2C)}=\\frac U2,</span><span class=\"fl-display\">U_{\\rm fed}'=\\frac12(2C)V^2=2U.</span><p>The connected capacitor draws extra charge from the source. Include the source work as well as the field energy when calculating the mechanical work.</p>",
   "other": {
-   "A": "<p>The field energy is the same in each description. The external energy exchange depends on the process.</p>",
-   "B": "<p>Stored energy depends on capacitance, which in turn depends on the conductors’ geometry.</p>",
-   "D": "<p>The expressions are algebraically identical whenever the same state satisfies <span class=\"fl-inline\">Q=CV</span>.</p>"
+   "A": "<p>Only the connected capacitor retains its original voltage. The isolated one loses half its voltage at fixed charge.</p>",
+   "B": "<p>The connected device receives enough additional charge to hold its voltage fixed. Its field energy increases as the capacitance grows.</p>",
+   "D": "<p>These changes have the constraints reversed. At fixed charge the energy is inversely proportional to <span class=\"fl-inline\">C</span>, while at fixed voltage it is proportional to <span class=\"fl-inline\">C</span>.</p>"
   }
  },
  "MCQ-15": {
