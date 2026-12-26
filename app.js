@@ -202,6 +202,7 @@ for (const link of all('.card-link, .resource')) {
 }
 APStudy.init();
 Fundamentals.init();
+window.Feynman?.init();
 updateButtons();
 
 function itemLink(item, className) {
@@ -269,6 +270,8 @@ function navigate(focusPage) {
     else link.removeAttribute('aria-current');
   }
   if (page.id === 'bookmarks') renderBookmarks();
+  if (page.id === 'feynman') window.Feynman?.render(topic, ...path);
+  else window.Feynman?.leave();
   updateButtons();
   if (page.id !== 'ap-study') {
     document.title = page.id === 'home' ? 'Physics Hub' : page.querySelector('h1').textContent + ' · Physics Hub';

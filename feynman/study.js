@@ -1,10 +1,13 @@
 /* global FeynmanCatalog, FeynmanCovers, FeynmanModels, katex, $, icon, items, saved,
-          bookmarkButton, updateButtons, openDialog, normalize */
+          bookmarkButton, updateButtons, openDialog */
 'use strict';
 
 // Only this controller touches the shared hub. Chapter scripts are regular
 // deferred scripts so a local checkout works over file: as well as HTTP.
-const Feynman = (() => {
+window.Feynman = (() => {
+  // If a script is unavailable, keep the hub's original Caltech links usable.
+  if (typeof FeynmanCatalog === 'undefined' || typeof FeynmanCovers === 'undefined' ||
+      typeof FeynmanModels === 'undefined') return;
   const volumes = [
     {
       title: 'Mechanics, radiation and heat',
@@ -32,6 +35,8 @@ const Feynman = (() => {
   const base = 'https://www.feynmanlectures.caltech.edu/';
   const roman = v => 'I'.repeat(v);
   const pad = n => String(n).padStart(2, '0');
+  const unaccent = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const normalize = s => unaccent(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const html = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const plain = s => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
   const storePrefix = 'physics-hub:feynman:';
@@ -115,8 +120,12 @@ const Feynman = (() => {
     return result;
   }
 
-  function register(key, title, group, url, keywords, practiceItem = false) {
-    const item = { key, title, group, url, keywords, practiceItem, theme: 'feynman', external: false };
+  function register(key, title, group, url, keywords, bankQuestion = false) {
+    const item = { key, title, group, url, keywords, bankQuestion, theme: 'feynman', external: false };
+    // Match both “Schrödinger” and “Schrodinger” in the shared finder.
+    const text = [title, group, keywords].join(' ');
+    const plainText = unaccent(text);
+    if (plainText !== text) item.keywords += ' ' + plainText;
     items.set(key, item);
     return item;
   }
@@ -156,7 +165,7 @@ const Feynman = (() => {
   }
   const saveSlot = key => `<span data-fl-save="${key}"></span>`;
   const back = (url, name) => `<a class="back" href="${url}">${icon('arrow')}${html(name)}</a>`;
-  const external = (url, title) => `<a class="fl-external" href="${url}" target="_blank" rel="noopener noreferrer">${title} ${icon('external')}</a>`;
+  const external = (url, title) => `<a class="fl-external resource" href="${url}" target="_blank" rel="noopener noreferrer">${title} ${icon('external')}</a>`;
   function directory() {
     root.innerHTML = `${back('#home', 'Home')}
       <div class="fl-intro">

@@ -2,6 +2,7 @@
 // marking a question as reviewed never touches the student's browser profile.
 // Usage: node tests/feynman-tour.cjs [width[,width]] [all|lessons|practice] [chapter regex]
 // Set SITE_URL to test a served copy of this checkout. The default uses file URLs.
+// Set SITE_THEME=dark to exercise the same sections with the hub's night palette.
 const { chromium } = require('playwright');
 const { pathToFileURL } = require('node:url');
 const { resolve } = require('node:path');
@@ -183,11 +184,14 @@ async function visit({key, lessons, answers, mode}) {
 }
 async function run(browser, width, mode, filter) {
   const page = await browser.newPage({viewport:{width,height:850},reducedMotion:'reduce'});
+  const theme = process.env.SITE_THEME || 'light';
+  if (theme === 'dark') await page.addInitScript(() => localStorage.setItem('physics-hub:theme', 'dark'));
   const errors = [], issues = [], totals = {};
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text().slice(0,200)); });
   await page.goto(base + '#feynman');
   await page.locator('.fl-volumes').waitFor({timeout:6000});
+  assert.equal(await page.getAttribute('html','data-theme'), theme);
   let done = 0;
   for (const key of Object.keys(chapters)) {
     if (filter && !new RegExp(filter).test(key)) continue;
