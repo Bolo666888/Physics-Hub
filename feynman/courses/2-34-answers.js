@@ -152,42 +152,82 @@ Feynman.add('2-34', 'answers', {
  "MCQ-16": {
   "answer": "C",
   "page": 11,
-  "why": "<p>For classical mobile charges in full thermal equilibrium the magnetic vector potential shifts each canonical momentum integration variable. The partition function is unchanged by the applied field. Its free-energy derivative gives zero equilibrium orbital magnetization.</p>"
+  "why": "<p>For classical mobile charges in full thermal equilibrium the magnetic vector potential shifts each canonical momentum integration variable. The partition function is unchanged by the applied field. Its free-energy derivative gives zero equilibrium orbital magnetization.</p>",
+  "other": {
+   "A": "<p>Ferromagnetism would require a mechanism for spontaneous magnetic order. The stipulated equilibrium integral loses its magnetic-field dependence.</p>",
+   "B": "<p>One selected bound orbit can give a negative contribution. Including the full classical equilibrium distribution cancels the net orbital response.</p>",
+   "D": "<p>Half-integer projection labels arise from quantum angular momentum. The classical calculation integrates over continuous phase space.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 12,
-  "why": "<p>For a particle with minimal coupling the kinetic energy is <span class=\"fl-inline\">(\\mathbf p-q\\mathbf A)^2/(2m)</span>, where <span class=\"fl-inline\">\\mathbf p</span> is canonical. At each fixed position change variables to <span class=\"fl-inline\">\\mathbf p'=\\mathbf p-q\\mathbf A</span>. This removes the vector potential from the Boltzmann weight without changing the volume element.</p>"
+  "why": "<p>For a particle with minimal coupling the kinetic energy is <span class=\"fl-inline\">(\\mathbf p-q\\mathbf A)^2/(2m)</span>, where <span class=\"fl-inline\">\\mathbf p</span> is canonical. At each fixed position change variables to <span class=\"fl-inline\">\\mathbf p'=\\mathbf p-q\\mathbf A</span>. This removes the vector potential from the Boltzmann weight without changing the volume element.</p>",
+  "other": {
+   "A": "<p>Mechanical momentum is the shifted combination <span class=\"fl-inline\">\\mathbf p-q\\mathbf A</span>. The original integral is over canonical coordinates, and its kinetic term must be rewritten in the new variable.</p>",
+   "B": "<p>The proof uses a classical momentum integral at each fixed position. It has no discrete projection labels to sum or shift.</p>",
+   "C": "<p>The charges move in a prescribed static magnetic field. No photon integration variable appears in their canonical partition function.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The induced-orbit calculation follows a selected bound motion while the field changes. Classical canonical equilibrium sums over every allowed momentum and position, including boundary trajectories. The latter average can cancel a contribution retained in the restricted calculation.</p>"
+  "why": "<p>The induced-orbit calculation follows a selected bound motion while the field changes. Classical canonical equilibrium sums over every allowed momentum and position, including boundary trajectories. The latter average can cancel a contribution retained in the restricted calculation.</p>",
+  "other": {
+   "A": "<p>A field ramp follows particular initial orbits. Complete re-equilibration samples an ensemble that need not preserve those orbit populations.</p>",
+   "C": "<p>The momentum translation removes a static vector potential from the classical integral even at a nonzero applied field.</p>",
+   "D": "<p>Faraday induction already follows from classical electrodynamics. The equilibrium distribution and its constraints distinguish the physical questions.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 13,
-  "why": "<p>The ladder operators change <span class=\"fl-inline\">m_j</span> by one while leaving <span class=\"fl-inline\">j</span> fixed. The upper and lower states terminate at <span class=\"fl-inline\">+j</span> and <span class=\"fl-inline\">-j</span>. This gives a finite sequence with the same integer or half-integer character as <span class=\"fl-inline\">j</span>.</p>"
+  "why": "<p>The ladder operators change <span class=\"fl-inline\">m_j</span> by one while leaving <span class=\"fl-inline\">j</span> fixed. The upper and lower states terminate at <span class=\"fl-inline\">+j</span> and <span class=\"fl-inline\">-j</span>. This gives a finite sequence with the same integer or half-integer character as <span class=\"fl-inline\">j</span>.</p>",
+  "other": {
+   "A": "<p>At <span class=\"fl-inline\">j=1</span> this list already misses <span class=\"fl-inline\">m_j=-1</span>. For half-integer <span class=\"fl-inline\">j</span>, zero is absent from the allowed sequence.</p>",
+   "B": "<p>The lowering operator changes the projection by a unit of <span class=\"fl-inline\">\\hbar</span>. The measured projection cannot vary continuously within one multiplet.</p>",
+   "C": "<p>The ladder terminates at <span class=\"fl-inline\">\\pm j</span>. Squaring those labels changes the endpoints and generally gives the wrong number of steps.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 13,
-  "why": "<p>There are <span class=\"fl-inline\">j-(-j)=2j</span> unit intervals from the lowest projection to the highest. Including both endpoints gives <span class=\"fl-inline\">2j+1</span> states. This also gives a single state for <span class=\"fl-inline\">j=0</span>.</p>"
+  "why": "<p>There are <span class=\"fl-inline\">j-(-j)=2j</span> unit intervals from the lowest projection to the highest. Including both endpoints gives <span class=\"fl-inline\">2j+1</span> states. This also gives a single state for <span class=\"fl-inline\">j=0</span>.</p>",
+  "other": {
+   "A": "<p>This could give half a state for a spin-half doublet. The count must include both projection signs and both endpoints.</p>",
+   "C": "<p>Squaring <span class=\"fl-inline\">j</span> would give zero states for <span class=\"fl-inline\">j=0</span>. That multiplet has the single allowed projection zero.</p>",
+   "D": "<p>The orientation of a measuring axis is continuously adjustable. Each fixed axis still gives a finite set of projection outcomes.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The angular-momentum algebra gives a nonnegative maximum projection label <span class=\"fl-inline\">j</span>. Reaching the lowest value <span class=\"fl-inline\">-j</span> in a whole number of ladder steps requires <span class=\"fl-inline\">2j</span> to be a nonnegative integer. Thus <span class=\"fl-inline\">j</span> can be <span class=\"fl-inline\">0,1/2,1,3/2,\\ldots</span></p>"
+  "why": "<p>The angular-momentum algebra gives a nonnegative maximum projection label <span class=\"fl-inline\">j</span>. Reaching the lowest value <span class=\"fl-inline\">-j</span> in a whole number of ladder steps requires <span class=\"fl-inline\">2j</span> to be a nonnegative integer. Thus <span class=\"fl-inline\">j</span> can be <span class=\"fl-inline\">0,1/2,1,3/2,\\ldots</span></p>",
+  "other": {
+   "B": "<p>Twice an irrational number cannot be the whole number of lowering steps between the two endpoints.</p>",
+   "C": "<p>A spin-one triplet and a spin-half doublet both obey the angular momentum algebra. This restriction excludes both.</p>",
+   "D": "<p>A magnetic projection may be negative. The multiplet label specifies the largest projection and is nonnegative.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 15,
-  "why": "<p>On the highest state the raising operator annihilates the state. Using <span class=\"fl-inline\">J^2=J_-J_++J_z^2+\\hbar J_z</span> gives <span class=\"fl-inline\">(j^2+j)\\hbar^2</span> there. The ladder operators preserve <span class=\"fl-inline\">J^2</span>, so every state in the multiplet has the same eigenvalue.</p>"
+  "why": "<p>On the highest state the raising operator annihilates the state. Using <span class=\"fl-inline\">J^2=J_-J_++J_z^2+\\hbar J_z</span> gives <span class=\"fl-inline\">(j^2+j)\\hbar^2</span> there. The ladder operators preserve <span class=\"fl-inline\">J^2</span>, so every state in the multiplet has the same eigenvalue.</p>",
+  "other": {
+   "A": "<p>This is the largest eigenvalue of a squared projection. The transverse components still contribute in the state with maximal projection.</p>",
+   "B": "<p>Changing the projection with a ladder operator cannot change the total squared angular momentum within one multiplet.</p>",
+   "C": "<p>The dimension of the multiplet counts states. Multiplication by one power of <span class=\"fl-inline\">\\hbar</span> also gives the wrong units for squared angular momentum.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Compare squares. The largest squared projection is <span class=\"fl-inline\">j^2\\hbar^2</span>, while <span class=\"fl-inline\">J^2</span> has eigenvalue <span class=\"fl-inline\">j(j+1)\\hbar^2</span>. The excess <span class=\"fl-inline\">j\\hbar^2</span> accounts for transverse fluctuations in the state of maximal <span class=\"fl-inline\">J_z</span>.</p>"
+  "why": "<p>Compare squares. The largest squared projection is <span class=\"fl-inline\">j^2\\hbar^2</span>, while <span class=\"fl-inline\">J^2</span> has eigenvalue <span class=\"fl-inline\">j(j+1)\\hbar^2</span>. The excess <span class=\"fl-inline\">j\\hbar^2</span> accounts for transverse fluctuations in the state of maximal <span class=\"fl-inline\">J_z</span>.</p>",
+  "other": {
+   "A": "<p>The operator <span class=\"fl-inline\">J_x^2+J_y^2</span> has nonnegative expectation. A single squared projection cannot exceed the total.</p>",
+   "B": "<p>Equality would require the remaining <span class=\"fl-inline\">j\\hbar^2</span> to vanish. The relative difference shrinks for large <span class=\"fl-inline\">j</span> but stays positive at finite <span class=\"fl-inline\">j&gt;0</span>.</p>",
+   "C": "<p>A zero magnitude requires the singlet <span class=\"fl-inline\">j=0</span>, which is excluded here.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",

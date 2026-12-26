@@ -198,7 +198,7 @@ Feynman.add('2-34', 'practice', {
    "prompt": "<p>Which momentum must be shifted in the phase-space proof of the Bohr-van Leeuwen theorem?</p>",
    "choices": [
     "Only mechanical momentum while leaving the Hamiltonian unchanged.",
-    "Angular momentum quantum number <i>m<sub>j</sub></i>.",
+    "The angular momentum quantum number <span class=\"fl-inline\">m_j</span>.",
     "Photon momentum.",
     "Canonical momentum."
    ],
@@ -209,9 +209,9 @@ Feynman.add('2-34', 'practice', {
    "page": 7,
    "prompt": "<p>Why can a semiclassical induced-orbit argument give a useful diamagnetic response while classical equilibrium still gives zero magnetization?</p>",
    "choices": [
-    "The two claims are identical contradictions with no resolution.",
+    "Every slowly driven orbit must reproduce the full equilibrium average.",
     "The orbit argument is a partial dynamical response picture, whereas the equilibrium theorem includes all phase-space and boundary cancellations.",
-    "The equilibrium theorem applies only when <i>B=0</i>.",
+    "The equilibrium theorem applies only when <span class=\"fl-inline\">B=0</span>.",
     "Faraday's law is quantum mechanical."
    ],
    "section": "6"
@@ -219,23 +219,23 @@ Feynman.add('2-34', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>For total angular-momentum quantum number <i>j</i>, which set lists the allowed <i>m<sub>j</sub></i> values?</p>",
+   "prompt": "<p>For total angular momentum quantum number <span class=\"fl-inline\">j</span>, which set lists the allowed projection labels <span class=\"fl-inline\">m_j</span>?</p>",
    "choices": [
-    "Only <i>0</i> and <i>j</i>.",
-    "Every real number between <i>-j</i> and <i>j</i>.",
-    "<i>-j<sup>2</sup>,-j<sup>2</sup>+1,...,j<sup>2</sup></i>.",
-    "<i>-j,-j+1,...,j-1,j</i>."
+    "Only <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">j</span>.",
+    "Every real number between <span class=\"fl-inline\">-j</span> and <span class=\"fl-inline\">j</span>.",
+    "<span class=\"fl-inline\">-j^2,-j^2+1,\\ldots,j^2</span>",
+    "<span class=\"fl-inline\">-j,-j+1,\\ldots,j-1,j</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>How many magnetic substates are in one angular-momentum multiplet with quantum number <i>j</i>?</p>",
+   "prompt": "<p>How many magnetic substates are in one angular momentum multiplet with quantum number <span class=\"fl-inline\">j</span>?</p>",
    "choices": [
-    "<i>j</i>.",
-    "<i>2j+1</i>.",
-    "<i>j<sup>2</sup></i>.",
+    "<span class=\"fl-inline\">j</span>",
+    "<span class=\"fl-inline\">2j+1</span>",
+    "<span class=\"fl-inline\">j^2</span>",
     "An infinite continuum."
    ],
    "section": "7"
@@ -243,7 +243,7 @@ Feynman.add('2-34', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Which values may the quantum number <i>j</i> take?</p>",
+   "prompt": "<p>For total angular momentum, including intrinsic spin, which values may <span class=\"fl-inline\">j</span> take?</p>",
    "choices": [
     "Nonnegative integers or half-integers.",
     "Only positive irrational numbers.",
@@ -255,24 +255,24 @@ Feynman.add('2-34', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>What is the eigenvalue of total angular-momentum squared in a <i>j</i> multiplet?</p>",
+   "prompt": "<p>What is the eigenvalue of total angular momentum squared in a <span class=\"fl-inline\">j</span> multiplet?</p>",
    "choices": [
-    "<b><i>J</i></b> <i><sup>2</sup>=j<sup>2</sup></i>ℏ<i><sup>2</sup></i>.",
-    "<b><i>J</i></b> <i><sup>2</sup>=m<sub>j</sub><sup>2</sup></i>ℏ<i><sup>2</sup></i> for every state.",
-    "<b><i>J</i></b> <i><sup>2</sup>=(2j+1)</i>ℏ.",
-    "<b><i>J</i></b> <i><sup>2</sup>=j(j+1)</i>ℏ<i><sup>2</sup></i>."
+    "<span class=\"fl-inline\">j^2\\hbar^2</span>",
+    "<span class=\"fl-inline\">m_j^2\\hbar^2</span> for every state.",
+    "<span class=\"fl-inline\">(2j+1)\\hbar</span>",
+    "<span class=\"fl-inline\">j(j+1)\\hbar^2</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>For finite <i>j&gt;0</i>, how does the largest possible component <i>J<sub>z</sub>=j</i>ℏ compare with the total magnitude?</p>",
+   "prompt": "<p>For finite <span class=\"fl-inline\">j&gt;0</span>, how does the largest possible component <span class=\"fl-inline\">J_z=j\\hbar</span> compare with the total angular momentum magnitude?</p>",
    "choices": [
     "It is larger.",
-    "It is exactly equal for every finite <i>j</i>.",
+    "It is exactly equal for every finite <span class=\"fl-inline\">j</span>.",
     "The total magnitude is zero.",
-    "It is smaller than <i>√(j(j+1))</i>ℏ."
+    "It is smaller than <span class=\"fl-inline\">\\sqrt{j(j+1)}\\hbar</span>."
    ],
    "section": "7"
   },
