@@ -12,7 +12,7 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Choose the applied field as the measurement axis. Adjacent allowed values of <i>m</i> differ by one, so a moment proportional to <i>J<sub>z</sub></i> gives equally spaced Zeeman shifts while the arithmetic mean of the shifts remains unchanged. The adjacent energy spacing may be written ℏ<i>ω<sub>0</sub></i>, with <i>|ω<sub>0</sub>|=|γ|B</i> and <i>γ=gq/(2m<sub>p</sub>)</i>. Here <i>m<sub>p</sub></i> denotes the mass of the particle whose moment is being modeled, not necessarily the proton mass and not the projection label. Linearity requires that the field perturb the level without substantially rearranging the atom's internal state.</p>",
+    "body": "<p>Choose <span class=\"fl-inline\">+z</span> along the field and let <span class=\"fl-inline\">\\gamma=gq/(2m_p)</span> be the signed gyromagnetic ratio. The mass <span class=\"fl-inline\">m_p</span> here belongs to the modeled particle. The dimensionless label <span class=\"fl-inline\">m</span> denotes a projection, so <span class=\"fl-inline\">\\mu_z=\\gamma m\\hbar</span>.</p><span class=\"fl-display\">E_m=E_{\\rm zero}-\\gamma m\\hbar B,\\qquad E_{m+1}-E_m=-\\gamma\\hbar B</span><p>Each step in the label is one unit. Summing <span class=\"fl-inline\">m</span> from <span class=\"fl-inline\">-j</span> to <span class=\"fl-inline\">j</span> gives zero, so the mean of the shifts is zero. The ordering of the levels carries the sign of <span class=\"fl-inline\">\\gamma</span>. The positive resonance frequency uses the magnitude of the gap.</p><span class=\"fl-display\">\\omega_0=\\frac{|E_{m+1}-E_m|}{\\hbar}=|\\gamma|B</span><p>This equally spaced pattern requires a field weak enough to leave the underlying angular momentum coupling intact.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The additional contribution to a gap is <span class=\"fl-inline\">[(m+1)^2-m^2]\\delta=(2m+1)\\delta</span>. For starting labels <span class=\"fl-inline\">-3/2,-1/2,1/2</span> the shifts are <span class=\"fl-inline\">-0.40,0,+0.40</span> MHz. The three frequencies are 11.60, 12.00 and 12.40 MHz. Seeing them separately also requires sufficiently narrow lines.</p>"
+   },
+   {
+    "heading": "Self-check · What sign can a spectral line reveal?",
+    "kind": "check",
+    "body": "<p>Two spin-half species have <span class=\"fl-inline\">\\gamma_1=+\\gamma</span> and <span class=\"fl-inline\">\\gamma_2=-\\gamma</span> with <span class=\"fl-inline\">\\gamma&gt;0</span>. Can the positive resonance frequency alone identify them? Compare the labels and moments of the lower states.</p>",
+    "answer": "<p>Both frequencies are <span class=\"fl-inline\">\\gamma B/(2\\pi)</span> in cycles per second. Minimizing <span class=\"fl-inline\">-\\gamma_i m\\hbar B</span> selects <span class=\"fl-inline\">m=+1/2</span> for the first species and <span class=\"fl-inline\">m=-1/2</span> for the second. Both lower states have <span class=\"fl-inline\">\\mu_z=+\\gamma\\hbar/2</span>. A signed measurement such as the direction of precession distinguishes the two ratios.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Within a magnet of length <i>L</i>, an atom of speed <i>v</i> spends time <i>L/v</i> under the approximate force. It gains vertical velocity <i>F<sub>z</sub>L/(m<sub>a</sub> v)</i>, and it is also displaced while inside the magnet. A following drift distance <i>D</i> converts the acquired velocity into a larger spot separation, producing the displayed paraxial estimate. A classical ensemble of continuously oriented dipoles would form a smear; discrete values of <i>μ<sub>z</sub></i> form a finite set of beams. Silver yields two principal components because its relevant total angular momentum behaves as <i>j=1/2</i>.</p>",
+    "body": "<p>Take the incident vertical velocity to be zero and assume small deflections. Over the magnet the force is approximately constant for a given state. Let <span class=\"fl-inline\">a=F_z/m_a</span>, <span class=\"fl-inline\">t_m=L/v</span> and <span class=\"fl-inline\">t_d=D/v</span>.</p><span class=\"fl-display\">v_z=a t_m,\\qquad z_{\\rm exit}=\\tfrac12 a t_m^2</span><p>The field-free drift contributes <span class=\"fl-inline\">v_z t_d</span>. The total displacement at the detector is</p><span class=\"fl-display\">\\Delta z=\\frac{F_z}{m_a}\\left(\\frac{L^2}{2v^2}+\\frac{LD}{v^2}\\right).</span><p>For equal opposite moments the spot separation is <span class=\"fl-inline\">2|\\Delta z|</span>. A continuous distribution of moment projections would smear out this pattern. Silver has two principal components because its relevant electronic angular momentum has <span class=\"fl-inline\">j=1/2</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,17 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>From <span class=\"fl-inline\">s=Cv^{-2}</span> a small change gives <span class=\"fl-inline\">\\Delta s/s\\simeq-2\\Delta v/v</span>. A one percent increase in speed produces about a two percent decrease in deflection. The corresponding slow edge lands about two percent farther out.</p>"
+   },
+   {
+    "heading": "Worked Example · Cancel an impulse without undoing the displacement",
+    "kind": "example",
+    "body": "<p>Send one component through two consecutive identical lengths of magnet with opposite gradients. Assume a constant bias field keeps its moment projection fixed. Each transit takes <span class=\"fl-inline\">20\\,\\mu\\mathrm s</span>, with accelerations <span class=\"fl-inline\">+5.0\\times10^4</span> and <span class=\"fl-inline\">-5.0\\times10^4\\,\\mathrm{m/s^2}</span>. Find the outgoing velocity and offset.</p><p><b>Solution.</b> Write <span class=\"fl-inline\">a</span> for the first acceleration and <span class=\"fl-inline\">t</span> for either transit time. The first region gives <span class=\"fl-inline\">v_1=at=1.0\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">z_1=at^2/2=10\\,\\mu\\mathrm m</span>. The second starts with this velocity.</p><span class=\"fl-display\">v_2=v_1-at=0,\\qquad z_2=z_1+v_1t-\\tfrac12 at^2=at^2</span><p>The beam exits parallel to its original direction, displaced by <span class=\"fl-inline\">20\\,\\mu\\mathrm m</span>. The vertical velocity remains positive until the end of the second magnet.</p>"
+   },
+   {
+    "heading": "Self-check · Insert a drift",
+    "kind": "check",
+    "body": "<p>Separate these two magnets by a field-gradient-free flight lasting <span class=\"fl-inline\">10\\,\\mu\\mathrm s</span>. Does the final velocity change? What is the separation of components with opposite accelerations at the exit?</p>",
+    "answer": "<p>The middle drift adds no impulse. Each component exits with zero vertical velocity. Its offset gains an extra <span class=\"fl-inline\">|v_1|t_d=10\\,\\mu\\mathrm m</span>, so the two components emerge at <span class=\"fl-inline\">\\pm30\\,\\mu\\mathrm m</span>. Their separation is <span class=\"fl-inline\">60\\,\\mu\\mathrm m</span> and stays fixed in a further ideal drift.</p>"
    }
   ]
  },
@@ -112,7 +129,7 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The static field sets the transition frequency. The transverse component of a linearly oscillating field contains a component rotating with the precession; near resonance its torque accumulates rather than alternating away. In a two-state rotating-wave description, detuning is <i>Δ=ω-ω<sub>0</sub></i>, interaction time is <i>τ</i>, and <i>Ω<sub>1</sub></i> is proportional to the transverse field amplitude. On resonance a suitable pulse area produces a large flip probability. Since frequency can be measured much more precisely than a tiny beam displacement, the method yields precise gyromagnetic ratios.</p>",
+    "body": "<p>The static field sets <span class=\"fl-inline\">\\omega_0=|\\gamma|B_0</span>. Split a linearly oscillating transverse field into two counter-rotating components, each of half the peak amplitude. Near resonance only the component rotating with the precession accumulates appreciable torque over many cycles. Let <span class=\"fl-inline\">\\Omega_1</span> be the angular Rabi rate for that component.</p><p>In the rotating frame an effective two-state Hamiltonian, up to the choice of state order and drive phase, is</p><span class=\"fl-display\">H=\\frac{\\hbar}{2}\\begin{pmatrix}-\\Delta&amp;\\Omega_1\\\\ \\Omega_1&amp;\\Delta\\end{pmatrix},\\qquad \\Delta=\\omega-\\omega_0.</span><p>Squaring gives <span class=\"fl-inline\">H^2=\\hbar^2\\Omega^2 I/4</span> with <span class=\"fl-inline\">\\Omega=\\sqrt{\\Omega_1^2+\\Delta^2}</span>. In the exponential for an interaction time <span class=\"fl-inline\">\\tau</span>, the even powers are diagonal and the odd powers sum to a sine. The transition amplitude is</p><span class=\"fl-display\">\\langle 2|e^{-iH\\tau/\\hbar}|1\\rangle=-i\\frac{\\Omega_1}{\\Omega}\\sin(\\Omega\\tau/2).</span><p>Taking the squared magnitude gives the flip probability. The beam detector turns that probability into a loss of refocused atoms. Measuring the resonance frequency and static field determines <span class=\"fl-inline\">|\\gamma|</span> without resolving a tiny change of deflection.</p>",
     "heading": "Derivation"
    },
    {
@@ -146,6 +163,12 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The Rabi frequency doubles to <span class=\"fl-inline\">2\\Omega_1</span>, while <span class=\"fl-inline\">\\Delta</span> remains equal to the original <span class=\"fl-inline\">\\Omega_1</span>. The prefactor is now <span class=\"fl-inline\">4/(4+1)=0.80</span>. Choose a duration that makes the sine squared one. A complete resonant flip still requires zero detuning in this ideal constant-drive model.</p>"
+   },
+   {
+    "heading": "Self-check · Reuse the same pulse on a slower beam",
+    "kind": "check",
+    "body": "<p>At resonance the drive region gives a <span class=\"fl-inline\">\\pi</span> pulse for speed <span class=\"fl-inline\">v</span>. Predict the flip probability at speeds <span class=\"fl-inline\">v/2</span> and <span class=\"fl-inline\">2v</span> for the same region and drive. Assume coherent passage.</p>",
+    "answer": "<p>Time varies inversely with speed, so the two pulse areas <span class=\"fl-inline\">\\Omega_1\\tau</span> are <span class=\"fl-inline\">2\\pi</span> and <span class=\"fl-inline\">\\pi/2</span>.</p><span class=\"fl-display\">P(v/2)=\\sin^2\\pi=0,\\qquad P(2v)=\\sin^2(\\pi/4)=\\tfrac12</span><p>The slower atoms make a full population cycle. A longer interaction can restore the detector signal even at exact resonance.</p>"
    }
   ]
  },
