@@ -252,7 +252,7 @@ Feynman.add('2-33', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Substitute the complex index into the normal-incidence amplitude coefficient. Multiplying numerator and denominator by the complex conjugate gives the real reflectance formula. If the index is nearly pure imaginary and its magnitude is large, numerator and denominator have nearly equal modulus and <i>R</i> approaches one. The fraction that enters is attenuated and ultimately dissipated in a thick metal, so for a semi-infinite opaque sample the energy balance is <i>A=1-R</i>. Strong microscopic loss can therefore coexist with small total absorbed fraction because little field crosses the surface.</p>",
+    "body": "<p>For a nonmagnetic metal put <span class=\"fl-inline\">\\widetilde n_2=n+i\\kappa</span> in the normal-incidence field equations. Tangential continuity gives <span class=\"fl-inline\">1+r=t</span> and <span class=\"fl-inline\">n_1(1-r)=\\widetilde n_2t</span>. Solving,</p><span class=\"fl-display\">t=\\frac{2n_1}{n_1+n+i\\kappa},\\qquad r=t-1.</span><p>Taking the ratio of squared moduli gives <span class=\"fl-inline\">R</span>. For an absorbing half-space there is no outgoing beam on the far side. Subtract the squared numerators for incident and reflected power over a common denominator.</p><span class=\"fl-display\">1-R=\\frac{(n_1+n)^2-(n_1-n)^2}{(n_1+n)^2+\\kappa^2}</span><span class=\"fl-display\">=\\frac{4n_1n}{(n_1+n)^2+\\kappa^2}=\\frac{n}{n_1}|t|^2</span><p>The last expression is the power fraction crossing the surface. In a thick absorbing sample it is eventually dissipated. Increasing <span class=\"fl-inline\">\\kappa</span> at fixed positive <span class=\"fl-inline\">n</span> shortens the decay length but reduces the power admitted. At large <span class=\"fl-inline\">\\kappa</span> the reflected amplitude tends to <span class=\"fl-inline\">-1</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -286,6 +286,12 @@ Feynman.add('2-33', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Use both measured outgoing fractions. The absorbed fraction is <span class=\"fl-inline\">1-0.822-0.080=0.098</span>, about 9.8 percent. The thick-sample shortcut <span class=\"fl-inline\">1-R</span> included the assumption of negligible transmission. Thin films generally require a separate calculation of interference between the two surfaces.</p>"
+   },
+   {
+    "heading": "Self-check · Match power at the front face",
+    "kind": "check",
+    "body": "<p>From air, a wave enters an absorbing half-space with <span class=\"fl-inline\">\\widetilde n_2=2+3i</span>. Someone identifies <span class=\"fl-inline\">|t|^2</span> as the absorbed fraction. Calculate it and compare with <span class=\"fl-inline\">1-R</span>.</p>",
+    "answer": "<p>The field coefficient gives <span class=\"fl-inline\">|t|^2=4/|3+3i|^2=2/9</span>. The reflected fraction is <span class=\"fl-inline\">R=|-1-3i|^2/|3+3i|^2=5/9</span>.</p><span class=\"fl-display\">A=1-R=\\frac49=\\frac{n}{n_1}|t|^2</span><p>At equal electric amplitude the real part of the magnetic response entering the forward Poynting flux gives twice the incident flux here. That supplies the missing factor of two.</p>"
    }
   ]
  },
@@ -302,7 +308,7 @@ Feynman.add('2-33', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Phase matching fixes <i>k<sub>∥</sub></i>. The dispersion relation gives <i>k<sub>2 ⊥</sub> <sup>2</sup>=(n<sub>2</sub>ω/c)<sup>2</sup>-k<sub>∥</sub> <sup>2</sup></i>, which becomes negative above the critical angle. The passive root makes an evanescent field that decays over <i>1/κ<sub>e</sub></i>. For a single lossless interface, it carries no time-averaged power normal to the surface, so <i>|r<sub>s</sub>|=|r<sub>p</sub>|=1</i>, but the reflection coefficients have polarization-dependent phases. If a second high-index body enters the evanescent tail, boundary matching across the finite gap produces a transmitted wave: frustrated total internal reflection.</p>",
+    "body": "<p>Write <span class=\"fl-inline\">k_0=\\omega/c</span> and take the interface at <span class=\"fl-inline\">z=0</span>. The common tangential wave number is <span class=\"fl-inline\">k_x=n_1 k_0\\sin\\theta_i</span>. In medium 2,</p><span class=\"fl-display\">k_{2z}^2=n_2^2k_0^2-k_x^2=k_0^2(n_2^2-n_1^2\\sin^2\\theta_i).</span><p>The root passes through zero at <span class=\"fl-inline\">\\sin\\theta_c=n_2/n_1</span>. Above this angle choose <span class=\"fl-inline\">k_{2z}=i\\kappa_e</span> with <span class=\"fl-inline\">\\kappa_e&gt;0</span> for decay into <span class=\"fl-inline\">z&gt;0</span>. For <span class=\"fl-inline\">s</span> polarization,</p><span class=\"fl-display\">H_x=-\\frac{i\\kappa_e}{\\mu_0\\omega}E_y,\\qquad H_z=\\frac{k_x}{\\mu_0\\omega}E_y.</span><p>The normal flux averages to <span class=\"fl-inline\">-\\operatorname{Re}(E_yH_x^*)/2=0</span> because the two fields are a quarter cycle apart. The parallel flux <span class=\"fl-inline\">\\operatorname{Re}(E_yH_z^*)/2</span> can be nonzero. The same zero normal flux follows for <span class=\"fl-inline\">p</span> polarization, with the magnetic field along <span class=\"fl-inline\">y</span>.</p><p>A single lossless boundary therefore has <span class=\"fl-inline\">|r_s|=|r_p|=1</span>, with phases that can differ. A second prism within the tail changes the boundary conditions. Both exponentials are then allowed in the finite gap, and their interference can carry power across it.</p>",
     "heading": "Derivation"
    },
    {
@@ -336,6 +342,17 @@ Feynman.add('2-33', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The square root in <span class=\"fl-inline\">\\kappa_e</span> approaches zero, so the decay length grows. For a fixed thin gap more amplitude reaches the neighborhood of the second interface, strengthening the possibility of coupling to a propagating wave there. Once that boundary matters, both evanescent solutions in the gap must be matched.</p>"
+   },
+   {
+    "heading": "Worked Example · Find a phase shift with no power loss",
+    "kind": "example",
+    "body": "<p>For <span class=\"fl-inline\">s</span> polarization at a glass–air surface, let <span class=\"fl-inline\">n_1=\\sqrt3</span>, <span class=\"fl-inline\">n_2=1</span> and <span class=\"fl-inline\">\\sin^2\\theta_i=2/3</span>. Find the phase change of the reflected electric field using <span class=\"fl-inline\">e^{-i\\omega t}</span>.</p><p><b>Solution.</b> Substitute the angle to obtain <span class=\"fl-inline\">k_x=\\sqrt2 k_0</span>, <span class=\"fl-inline\">k_{1z}=k_0</span> and <span class=\"fl-inline\">k_{2z}=ik_0</span>. Match <span class=\"fl-inline\">E_y</span> and <span class=\"fl-inline\">H_x</span>.</p><span class=\"fl-display\">1+r_s=t_s,\\qquad k_{1z}(1-r_s)=i\\kappa_e t_s</span><span class=\"fl-display\">r_s=\\frac{k_{1z}-i\\kappa_e}{k_{1z}+i\\kappa_e}=\\frac{1-i}{1+i}=-i</span><p>The reflected phase relative to the incident field at the surface is <span class=\"fl-inline\">-\\pi/2</span>. The entire incident power is reflected.</p>"
+   },
+   {
+    "heading": "Self-check · Can the transmitted field be larger?",
+    "kind": "check",
+    "body": "<p>For the same glass–air case, compute <span class=\"fl-inline\">|t_s|</span> at the surface. Why can this value exceed one without violating conservation of energy?</p>",
+    "answer": "<p>Tangential continuity gives <span class=\"fl-inline\">t_s=1-i</span>, so <span class=\"fl-inline\">|t_s|=\\sqrt2</span>. The electric amplitude reflects the superposition at the interface. The normal power depends on the product of electric and magnetic fields.</p><span class=\"fl-display\">\\langle S_z\\rangle=-\\tfrac12\\operatorname{Re}(E_yH_x^*)=0</span><p>The evanescent magnetic component <span class=\"fl-inline\">H_x</span> is in quadrature with <span class=\"fl-inline\">E_y</span>. Squaring the electric coefficient alone gives no measure of through power here.</p>"
    }
   ]
  },
