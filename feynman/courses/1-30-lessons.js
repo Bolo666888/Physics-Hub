@@ -25,7 +25,7 @@ Feynman.add('1-30', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> For <i>N=20</i>, find the successive phase difference at the first zero from a principal maximum.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\phi _1=\\frac{2\\pi}{20}=0.314\\ \\mathrm{rad}=18.0^\\circ</span><p>The zero-to-zero phase width is <i>36.0°</i>.</p><p><b>Interpretation.</b> Twenty coherent contributors produce a much sharper phase response than two contributors.</p><p><b>Reasonableness check.</b> Doubling <i>N</i> would halve this first-zero angle.</p>",
+    "body": "<p><b>Problem.</b> For <i>N=20</i>, find the successive phase difference at the first zero from a principal maximum.</p><p><b>Solution.</b> Measure the phase increment from the nearest principal maximum. When <span class=\"fl-inline\">N</span> adjacent phasors are equally spaced around one full turn, their tips form a closed polygon. Equivalently, the first zero of <span class=\"fl-inline\">\\sin(N\\phi/2)</span> away from the maximum occurs at <span class=\"fl-inline\">N\\phi/2=\\pi</span>, where the denominator <span class=\"fl-inline\">\\sin(\\phi/2)</span> is nonzero.</p><span class=\"fl-display\">\\phi _1=\\frac{2\\pi}{20}=0.314\\ \\mathrm{rad}=18.0^\\circ</span><p>The other first zero is at <span class=\"fl-inline\">-18.0^\\circ</span>, so the zero-to-zero width in phase is <span class=\"fl-inline\">36.0^\\circ</span>. Doubling <span class=\"fl-inline\">N</span> halves this width. Converting it to an angular width in space also requires the element spacing and observing direction.</p>",
     "heading": "Worked Example 3 - Phase width of the main lobe",
     "kind": "example"
    },
@@ -46,7 +46,7 @@ Feynman.add('1-30', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A uniformly illuminated line array has effective length <i>L=0.500 m</i> and wavelength <i>3.00 cm</i>. Estimate its first-null angle.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\sin \\theta _1\\approx \\frac{\\lambda }L=0.0600,\\quad \\theta _1=3.44^\\circ</span><p><b>Interpretation.</b> The central lobe runs approximately from <i>-3.44°</i> to <i>+3.44°</i>.</p><p><b>Reasonableness check.</b> A larger aperture or shorter wavelength would narrow the beam.</p>",
+    "body": "<p><b>Problem.</b> A uniformly illuminated line array has effective length <i>L=0.500 m</i> and wavelength <i>3.00 cm</i>. Estimate its first-null angle.</p><p><b>Solution.</b> For a broadside beam the propagation phase changes across the aperture by <span class=\"fl-inline\">2\\pi L\\sin\\theta/\\lambda</span>. Under uniform illumination the first complete cancellation occurs when this phase spans one turn. Pairing points half an aperture apart then gives opposite contributions.</p><span class=\"fl-display\">\\sin \\theta _1\\approx \\frac{\\lambda }L=0.0600,\\quad \\theta _1=3.44^\\circ</span><p>The central lobe runs from approximately <span class=\"fl-inline\">-3.44^\\circ</span> to <span class=\"fl-inline\">+3.44^\\circ</span>. Increasing the aperture or decreasing the wavelength moves the first null closer to broadside.</p>",
     "heading": "Worked Example 4 - Beam width of a radio array",
     "kind": "example"
    },
@@ -54,6 +54,12 @@ Feynman.add('1-30', 'lessons', [
     "body": "<p><b>Problem.</b> Sources separated by <i>d=0.50λ</i> have drive phase increment <i>α=-π/3</i>. Find the principal direction nearest the normal.</p><p><b>Calculation.</b> Set total increment to zero:</p><span class=\"fl-display\">-\\frac\\pi3+2\\pi\\left(\\frac{0.50\\lambda }{\\lambda }\\right)\\sin \\theta =0</span><p>Thus <i>sinθ=1/3</i> and</p><span class=\"fl-display\">\\theta =19.5^\\circ</span><p><b>Interpretation.</b> A progressive drive phase electronically steers the beam without moving the array.</p><p><b>Reasonableness check.</b> Zero drive phase would restore <i>θ=0</i>.</p>",
     "heading": "Worked Example 5 - A steered array",
     "kind": "example"
+   },
+   {
+    "heading": "Self-check · Removing a single source",
+    "kind": "check",
+    "body": "<p>Twenty equal phasors cancel at the first null in Worked Example 3. If exactly one radiator is switched off and all the others keep their original amplitudes and phases, how bright is that direction relative to the original principal maximum?</p>",
+    "answer": "<p>The sum of the remaining phasors is the negative of the missing one. The amplitude there is one source amplitude, whereas the original maximum had twenty. The intensity ratio is <span class=\"fl-inline\">1/20^2=1/400</span>. The missing element changes the phase of the residual according to its position, but its magnitude is the same for any single omission.</p>"
    }
   ]
  },
@@ -78,7 +84,7 @@ Feynman.add('1-30', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> With the convention above, <i>d=2.00 μ m</i>, <i>λ=600 nm</i>, <i>θ<sub>in</sub>=10.0°</i>, and <i>m=1</i>. Find <i>θ<sub>out</sub></i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\sin \\theta _{\\mathrm{out}}=\\sin 10.0^\\circ +\\frac{0.600}{2.00}=0.47365</span><p>Therefore</p><span class=\"fl-display\">\\theta _{\\mathrm{out}}=28.3^\\circ</span><p><b>Reasonableness check.</b> Substitution returns an adjacent-groove difference of one wavelength.</p>",
+    "body": "<p><b>Problem.</b> A grating of pitch <span class=\"fl-inline\">d=2.00\\ \\mu\\mathrm m</span> receives <span class=\"fl-inline\">600\\ \\mathrm{nm}</span> light at a signed angle of <span class=\"fl-inline\">10.0^\\circ</span>. Find the outgoing direction in order <span class=\"fl-inline\">m=1</span>.</p><p><b>Solution.</b> Under the stated angle convention the path increment is <span class=\"fl-inline\">d(\\sin\\theta_{\\rm out}-\\sin\\theta_{\\rm in})</span>. Equate it to <span class=\"fl-inline\">m\\lambda</span> and use <span class=\"fl-inline\">\\lambda=0.600\\ \\mu\\mathrm m</span>.</p><span class=\"fl-display\">\\sin \\theta _{\\mathrm{out}}=\\sin 10.0^\\circ +\\frac{0.600}{2.00}=0.47365</span><p>The sine is below one, so this order can propagate. Taking the outgoing solution in the specified half-space gives</p><span class=\"fl-display\">\\theta _{\\mathrm{out}}=28.3^\\circ</span><p>Using the unrounded sine difference recovers an extra <span class=\"fl-inline\">0.600\\ \\mu\\mathrm m</span> of path per groove, exactly one wavelength.</p>",
     "heading": "Worked Example 7 - An obliquely illuminated grating",
     "kind": "example"
    },
@@ -99,9 +105,15 @@ Feynman.add('1-30', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A uniform line aperture is <i>L=0.100 m</i> wide and radiates at <i>λ=1.00 cm</i>. Estimate the first zero.</p><p><b>Calculation.</b></p><span class=\"fl-display\">L\\sin \\theta _1=\\lambda ,\\quad \\theta _1=\\sin ^{-1}(0.100)=5.74^\\circ</span><p><b>Interpretation.</b> Replacing a few sources by a continuous aperture preserves amplitude addition but eliminates discrete grating lobes when the sampling period becomes subwavelength.</p><p><b>Reasonableness check.</b> The small-angle estimate <i>0.100 rad=5.73°</i> agrees.</p>",
+    "body": "<p><b>Problem.</b> A uniform line aperture is <i>L=0.100 m</i> wide and radiates at <i>λ=1.00 cm</i>. Estimate the first zero.</p><p><b>Solution.</b> Let the uniform aperture be excited in phase. The two points <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">x+L/2</span> radiate in opposition when <span class=\"fl-inline\">(L/2)\\sin\\theta=\\lambda/2</span>. Such pairs cover the entire aperture, giving its first zero.</p><span class=\"fl-display\">L\\sin \\theta _1=\\lambda ,\\quad \\theta _1=\\sin ^{-1}(0.100)=5.74^\\circ</span><p>The small-angle estimate <span class=\"fl-inline\">0.100\\ \\mathrm{rad}=5.73^\\circ</span> agrees. A continuous aperture retains sidelobes, but lacks the repeated full-strength maxima due to a discrete sampling period.</p>",
     "heading": "Worked Example 8 - A continuous aperture zero",
     "kind": "example"
+   },
+   {
+    "heading": "Self-check · Counting orders on both sides",
+    "kind": "check",
+    "body": "<p>For the oblique grating of Worked Example 7, which integer orders have a propagating outgoing direction? Does a negative order always mirror the corresponding positive order here?</p>",
+    "answer": "<p>Impose both bounds on the outgoing sine.</p><span class=\"fl-display\">-1\\le\\sin10^\\circ+0.300m\\le1.</span><p>This gives <span class=\"fl-inline\">-3.91\\lesssim m\\lesssim2.75</span>, so the orders are <span class=\"fl-inline\">-3,-2,-1,0,1,2</span>. The <span class=\"fl-inline\">-1</span> order is at about <span class=\"fl-inline\">-7.26^\\circ</span>, whereas the <span class=\"fl-inline\">+1</span> order is at <span class=\"fl-inline\">28.3^\\circ</span>. The incident phase shifts the entire set in sine space.</p>"
    }
   ]
  },
@@ -116,7 +128,7 @@ Feynman.add('1-30', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A grating illuminates <i>N=10,000</i> lines in second order at <i>λ=500.0 nm</i>. Find the Rayleigh wavelength separation.</p><p><b>Calculation.</b></p><span class=\"fl-display\">R=mN=20\\,000,\\quad \\Delta\\lambda =\\frac{500.0\\ \\mathrm{nm}}{20\\,000}=0.0250\\ \\mathrm{nm}</span><p><b>Interpretation.</b> The ideal grating can just separate lines spaced by about <i>25 pm</i> under this criterion.</p><p><b>Reasonableness check.</b> Doubling either order or illuminated line count halves the ideal spacing.</p>",
+    "body": "<p><b>Problem.</b> A grating is illuminated over <span class=\"fl-inline\">10\\,000</span> lines in second order at <span class=\"fl-inline\">\\lambda=500.0\\ \\mathrm{nm}</span>. Find the Rayleigh wavelength separation.</p><p><b>Solution.</b> At the peak for one wavelength the path increment is <span class=\"fl-inline\">m\\lambda</span>. Changing wavelength by a small <span class=\"fl-inline\">\\Delta\\lambda</span> changes the phase increment in magnitude by approximately <span class=\"fl-inline\">2\\pi |m|\\Delta\\lambda/\\lambda</span> at that same direction. The adjacent line's first null requires a shift of <span class=\"fl-inline\">2\\pi/N</span>. Equating these gives</p><span class=\"fl-display\">R=mN=20\\,000,\\quad \\Delta\\lambda =\\frac{500.0\\ \\mathrm{nm}}{20\\,000}=0.0250\\ \\mathrm{nm}</span><p>The ideal separation is <span class=\"fl-inline\">25\\ \\mathrm{pm}</span>. Doubling the order or the illuminated line count halves this scale, provided the chosen order exists and aberrations or slit widths do not dominate.</p>",
     "heading": "Worked Example 9 - Smallest wavelength spacing",
     "kind": "example"
    },
@@ -126,7 +138,7 @@ Feynman.add('1-30', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> An interferometric device supports a maximum coherent time delay of <i>2.00 ns</i>. Estimate its frequency resolution.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\Delta\\nu\\sim\\frac1{2.00\\times10^{-9}\\ \\mathrm s}=5.00\\times10^8\\ \\mathrm{Hz}</span><p><b>Interpretation.</b> Frequencies separated by much less than <i>0.50 GHz</i> accumulate too little relative phase over that delay for this simple criterion.</p><p><b>Reasonableness check.</b> A tenfold longer delay would improve resolution tenfold.</p>",
+    "body": "<p><b>Problem.</b> An interferometric device supports a maximum coherent time delay of <i>2.00 ns</i>. Estimate its frequency resolution.</p><p><b>Solution.</b> At delay <span class=\"fl-inline\">\\tau</span> the phase difference between frequencies separated by <span class=\"fl-inline\">\\Delta\\nu</span> is <span class=\"fl-inline\">2\\pi\\Delta\\nu\\,\\tau</span>. For a full cycle of relative phase across the available range of delays require <span class=\"fl-inline\">\\Delta\\nu\\,\\tau_{\\max}\\sim1</span>.</p><span class=\"fl-display\">\\Delta\\nu\\sim\\frac1{2.00\\times10^{-9}\\ \\mathrm s}=5.00\\times10^8\\ \\mathrm{Hz}</span><p>The estimate is <span class=\"fl-inline\">0.50\\ \\mathrm{GHz}</span>. A tenfold longer coherent delay span yields a tenfold finer scale. The exact width depends on the weighting of those delays and the chosen resolution criterion.</p>",
     "heading": "Worked Example 10 - Delay and spectral resolution",
     "kind": "example"
    },
@@ -135,6 +147,12 @@ Feynman.add('1-30', 'lessons', [
     "heading": "Concept Check 3",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Higher order multiplies phase sensitivity across the aperture, increasing <i>mN</i>. Efficiency is controlled separately by the groove element factor and may fall in that order.</p>"
+   },
+   {
+    "heading": "Self-check · Halving the illuminated width",
+    "kind": "check",
+    "body": "<p>A mask covers half of the <span class=\"fl-inline\">10\\,000</span> illuminated grooves, leaving one contiguous half exposed. At <span class=\"fl-inline\">500.0\\ \\mathrm{nm}</span> in second order, can the ideal grating still resolve a pair separated by <span class=\"fl-inline\">0.0400\\ \\mathrm{nm}</span> under the Rayleigh criterion?</p>",
+    "answer": "<p>The mask leaves <span class=\"fl-inline\">N=5000</span> active lines and the same groove spacing. The order direction is unchanged, but the first-null spacing is now <span class=\"fl-inline\">500/(2\\cdot5000)=0.0500\\ \\mathrm{nm}</span>. The pair was above the original <span class=\"fl-inline\">0.0250\\ \\mathrm{nm}</span> limit and falls below the new one.</p>"
    }
   ]
  },
