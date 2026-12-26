@@ -172,12 +172,12 @@ Feynman.add('1-30', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A <i>25.0 m</i> dish observes wavelength <i>0.210 m</i>. Estimate the first-null angle for a circular aperture.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\theta _1=1.22\\frac{0.210}{25.0}=0.01025\\ \\mathrm{rad}=0.587^\\circ</span><p><b>Interpretation.</b> Sources separated by substantially less than this angle are difficult to distinguish with the unprocessed ideal beam alone.</p><p><b>Reasonableness check.</b> The aperture spans about <i>119</i> wavelengths, so a sub-degree beam is plausible.</p>",
+    "body": "<p><b>Problem.</b> A <i>25.0 m</i> dish observes wavelength <i>0.210 m</i>. Estimate the first-null angle for a circular aperture.</p><p><b>Solution.</b> Assume uniform illumination across an unobstructed circular aperture. The first zero of its far-field amplitude occurs at <span class=\"fl-inline\">\\pi D\\sin\\theta/\\lambda\\approx3.832</span>. Thus <span class=\"fl-inline\">\\sin\\theta\\approx1.22\\lambda/D</span>. With <span class=\"fl-inline\">D/\\lambda\\approx119</span>, replacing the sine by the angle in radians gives</p><span class=\"fl-display\">\\theta _1=1.22\\frac{0.210}{25.0}=0.01025\\ \\mathrm{rad}=0.587^\\circ</span><p>This is the angular radius from the center to the first null. The full central lobe spans about <span class=\"fl-inline\">1.17^\\circ</span>. Distinguishing two equally bright point sources much closer than the null radius is difficult using the ideal beam alone.</p>",
     "heading": "Worked Example 11 - Radio-dish beam",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Estimate the Rayleigh angle for a <i>0.200 m</i> telescope at <i>550 nm</i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\theta _R=1.22\\frac{550\\times10^{-9}}{0.200}=3.36\\times10^{-6}\\ \\mathrm{rad}</span><p>Using <i>1 rad=206,265</i> arcseconds,</p><span class=\"fl-display\">\\theta _R=0.692\\ \\mathrm{arcsec}</span><p><b>Interpretation.</b> Atmospheric turbulence often dominates this diffraction value for a ground-based telescope without adaptive optics.</p><p><b>Reasonableness check.</b> Larger professional apertures have smaller ideal angles.</p>",
+    "body": "<p><b>Problem.</b> Estimate the Rayleigh angle for a <i>0.200 m</i> telescope at <i>550 nm</i>.</p><p><b>Solution.</b> For equally bright incoherent point sources, the Rayleigh criterion puts one central maximum at the other's first minimum. Convert <span class=\"fl-inline\">550\\ \\mathrm{nm}</span> to meters and use the circular-aperture factor from the dish calculation.</p><span class=\"fl-display\">\\theta _R=1.22\\frac{550\\times10^{-9}}{0.200}=3.36\\times10^{-6}\\ \\mathrm{rad}</span><p>Retain the unrounded <span class=\"fl-inline\">3.355\\times10^{-6}\\ \\mathrm{rad}</span> and multiply by <span class=\"fl-inline\">206\\,265</span> arcseconds per radian.</p><span class=\"fl-display\">\\theta _R=0.692\\ \\mathrm{arcsec}</span><p>Increasing the aperture reduces this ideal angle. In a ground-based telescope atmospheric turbulence can produce a larger blur than the diffraction estimate.</p>",
     "heading": "Worked Example 12 - Optical telescope resolution",
     "kind": "example"
    },
@@ -186,6 +186,12 @@ Feynman.add('1-30', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Answer.</b> The aperture is finite. Its truncated wavefront has a finite angular spectrum and forms an Airy-like diffraction pattern rather than a delta function.</p>"
+   },
+   {
+    "heading": "Self-check · Mistaking the diameter for the radius",
+    "kind": "check",
+    "body": "<p>A scan across the center of a circular dish's beam shows the first nulls separated by <span class=\"fl-inline\">1.17^\\circ</span>. At <span class=\"fl-inline\">0.210\\ \\mathrm m</span> wavelength what diameter does this imply for a uniformly illuminated aperture?</p>",
+    "answer": "<p>Take half the angular separation, <span class=\"fl-inline\">\\theta_1=0.585^\\circ\\approx0.0102\\ \\mathrm{rad}</span>. The diameter is <span class=\"fl-inline\">D=1.22\\lambda/\\sin\\theta_1\\approx25.1\\ \\mathrm m</span>, consistent with the original dish after rounding. Using the full width in the formula would underestimate the diameter by about a factor of two.</p>"
    }
   ]
  },
@@ -205,7 +211,7 @@ Feynman.add('1-30', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A film has <i>n=1.40</i>, thickness <i>t=250 nm</i>, and internal angle <i>30.0°</i>. Find its round-trip propagation optical-path difference.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\Delta\\mathcal L=2nt\\cos \\theta _t=2(1.40)(250\\ \\mathrm{nm})\\cos 30.0^\\circ =606\\ \\mathrm{nm}</span><p><b>Interpretation.</b> Changing view angle changes phase and shifts the enhanced wavelengths.</p><p><b>Reasonableness check.</b> The value is below the normal-incidence result <i>700 nm</i>.</p>",
+    "body": "<p><b>Problem.</b> A film of index <span class=\"fl-inline\">1.40</span> is <span class=\"fl-inline\">250\\ \\mathrm{nm}</span> thick. The internal angle is <span class=\"fl-inline\">30.0^\\circ</span> from the normal. Find the propagation contribution to the optical path difference for two reflected rays.</p><p><b>Solution.</b> The internal round trip travels <span class=\"fl-inline\">2t/\\cos\\theta_t</span> geometrically, but the returning beam emerges a lateral distance <span class=\"fl-inline\">2t\\tan\\theta_t</span> from the initial reflection. Compare phases on a <b>common outgoing wavefront</b>. Subtract the lateral phase advance expressed as an optical length, using Snell's law.</p><span class=\"fl-display\">\\Delta\\mathcal L=\\frac{2nt}{\\cos\\theta_t}-2nt\\sin\\theta_t\\tan\\theta_t.</span><p>Combining the terms leaves a factor <span class=\"fl-inline\">(1-\\sin^2\\theta_t)/\\cos\\theta_t=\\cos\\theta_t</span>.</p><span class=\"fl-display\">\\Delta\\mathcal L=2nt\\cos \\theta _t=2(1.40)(250\\ \\mathrm{nm})\\cos 30.0^\\circ =606\\ \\mathrm{nm}</span><p>This is less than the normal-incidence result of <span class=\"fl-inline\">700\\ \\mathrm{nm}</span>. Any relative phase change on reflection must be added separately when predicting bright wavelengths.</p>",
     "heading": "Worked Example 14 - Oblique film phase",
     "kind": "example"
    },
@@ -215,7 +221,7 @@ Feynman.add('1-30', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> X-rays of wavelength <i>0.154 nm</i> encounter planes spaced <i>0.200 nm</i>. Find the first-order Bragg angle.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\theta =\\sin ^{-1}\\left(\\frac{0.154}{2(0.200)}\\right)=22.6^\\circ</span><p>The angle between incident and diffracted beams is <i>2θ=45.3°</i> in the symmetric reflection geometry.</p><p><b>Reasonableness check.</b> The inverse-sine argument is <i>0.385&lt;1</i>, so first order is allowed.</p>",
+    "body": "<p><b>Problem.</b> X-rays of wavelength <i>0.154 nm</i> encounter planes spaced <i>0.200 nm</i>. Find the first-order Bragg angle.</p><p><b>Solution.</b> Measure the angle from the crystal planes. The incoming and outgoing legs each contribute an extra distance <span class=\"fl-inline\">d\\sin\\theta</span> at the next plane. First-order reinforcement therefore requires <span class=\"fl-inline\">2d\\sin\\theta=\\lambda</span>.</p><span class=\"fl-display\">\\theta =\\sin ^{-1}\\left(\\frac{0.154}{2(0.200)}\\right)=22.6^\\circ</span><p>The sine argument <span class=\"fl-inline\">0.385</span> is below one, so first order is allowed. In symmetric reflection the beam deflection is twice the Bragg angle. Doubling the unrounded angle gives <span class=\"fl-inline\">2\\theta=45.3^\\circ</span>.</p>",
     "heading": "Worked Example 15 - Bragg angle",
     "kind": "example"
    },
@@ -224,6 +230,12 @@ Feynman.add('1-30', 'lessons', [
     "heading": "Concept Check 5",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Positions encode periodic spacings and symmetry. Intensities arise from the complex structure factor and carry information about the types and relative locations of atoms within the repeating cell.</p>"
+   },
+   {
+    "heading": "Self-check · How many Bragg orders?",
+    "kind": "check",
+    "body": "<p>At the same wavelength and plane spacing as Worked Example 15, is a second-order peak geometrically possible? What about third order? Give the second-order detector angle if it exists.</p>",
+    "answer": "<p>For order <span class=\"fl-inline\">m</span> the required sine is <span class=\"fl-inline\">m(0.385)</span>. At <span class=\"fl-inline\">m=2</span> this gives <span class=\"fl-inline\">0.770</span>, so the detector angle is <span class=\"fl-inline\">2\\sin^{-1}(0.770)\\approx100.7^\\circ</span>. Third order would require a sine of <span class=\"fl-inline\">1.155</span>, which is impossible. An allowed angle alone does not guarantee a strong reflected signal.</p>"
    }
   ]
  },
@@ -238,7 +250,7 @@ Feynman.add('1-30', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> At detector distance <i>s=2.00 m</i> with <i>λ=500 nm</i>, find the transverse height <i>h</i> for which the approximate path excess is one wavelength.</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\frac{h^2}{2s}=\\lambda ,\\quad  h=\\sqrt{2s\\lambda }=\\sqrt{2(2.00)(500\\times10^{-9})}=1.41\\ \\mathrm{mm}</span><p><b>Interpretation.</b> Millimetre-scale zones contribute rapidly changing phase at metre-scale propagation distance.</p><p><b>Reasonableness check.</b> <i>h/s≈7×10<sup>−4</sup></i>, so the paraxial expansion is excellent.</p>",
+    "body": "<p><b>Problem.</b> A plane wave of wavelength <span class=\"fl-inline\">500\\ \\mathrm{nm}</span> illuminates a screen. A detector lies a distance <span class=\"fl-inline\">s=2.00\\ \\mathrm m</span> downstream. Find the transverse height <span class=\"fl-inline\">h</span> for which the extra propagation distance to the detector is one wavelength.</p><p><b>Solution.</b> An off-axis point is <span class=\"fl-inline\">\\sqrt{s^2+h^2}</span> from the detector. Subtract the axial path and rationalize to avoid subtracting two nearly equal distances.</p><span class=\"fl-display\">\\Delta r=\\frac{h^2}{\\sqrt{s^2+h^2}+s}\\approx\\frac{h^2}{2s}.</span><p>Set this equal to one full wavelength.</p><span class=\"fl-display\">\\frac{h^2}{2s}=\\lambda ,\\quad  h=\\sqrt{2s\\lambda }=\\sqrt{2(2.00)(500\\times10^{-9})}=1.41\\ \\mathrm{mm}</span><p>The small ratio <span class=\"fl-inline\">h/s\\approx7\\times10^{-4}</span> justifies the expansion. Successive half-period Fresnel zones use increments of <span class=\"fl-inline\">\\lambda/2</span>, so this height marks the end of the second such zone.</p>",
     "heading": "Worked Example 16 - Fresnel transverse scale",
     "kind": "example"
    },
@@ -248,7 +260,7 @@ Feynman.add('1-30', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> The unobstructed irradiance is <i>80.0 W m<sup>−2</sup></i>. Estimate irradiance exactly at an ideal geometric edge.</p><p><b>Calculation.</b></p><span class=\"fl-display\">I_{\\mathrm{edge}}=\\frac14(80.0)=20.0\\ \\mathrm{W\\,m^{-2}}</span><p><b>Interpretation.</b> Blocking half the amplitude leaves one quarter of the intensity, not one half.</p><p><b>Reasonableness check.</b> Intensity cannot be obtained by linearly halving the incident irradiance because coherent amplitude is the quantity being truncated.</p>",
+    "body": "<p><b>Problem.</b> Coherent plane illumination provides an unobstructed irradiance of <span class=\"fl-inline\">80.0\\ \\mathrm{W/m^2}</span>. Estimate the irradiance exactly on the geometric shadow boundary of an ideal straight opaque edge.</p><p><b>Solution.</b> At this point the propagation phase is an even function of transverse distance from the edge. In the unobstructed Fresnel integral the two half-planes therefore contribute equal complex amplitudes. Covering one leaves <span class=\"fl-inline\">E_{\\rm edge}=E_{\\rm free}/2</span>. The ratio of irradiances is the squared amplitude ratio.</p><span class=\"fl-display\">I_{\\mathrm{edge}}=\\frac14(80.0)=20.0\\ \\mathrm{W\\,m^{-2}}</span><p>The result depends on the symmetry at the boundary. Away from it the two halves no longer contribute equally.</p>",
     "heading": "Worked Example 17 - Edge intensity is not one half",
     "kind": "example"
    },
@@ -257,6 +269,12 @@ Feynman.add('1-30', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Removing part of the aperture can remove amplitude that previously canceled other contributions. The remaining phasor segment can have a magnitude temporarily larger than the full-aperture resultant at that position.</p>"
+   },
+   {
+    "heading": "Self-check · Moving the screen",
+    "kind": "check",
+    "body": "<p>For the same plane-wave illumination, the detector distance is increased from <span class=\"fl-inline\">2.00</span> to <span class=\"fl-inline\">8.00\\ \\mathrm m</span>. What happens to the transverse scale of the diffraction fringes and to the boundary irradiance as a fraction of the unobstructed value?</p>",
+    "answer": "<p>Since the path excess varies as <span class=\"fl-inline\">h^2/(2s)</span>, the same phase occurs at <span class=\"fl-inline\">h\\propto\\sqrt{s}</span>. Quadrupling the distance doubles the transverse scale. The two half-planes still give equal contributions at the geometric boundary, so the fractional irradiance there remains <span class=\"fl-inline\">1/4</span>.</p>"
    }
   ]
  },
@@ -281,7 +299,7 @@ Feynman.add('1-30', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Evaluate <span class=\"fl-inline\">J_\\epsilon=\\int_z^\\infty e^{-(\\epsilon+ik)r}\\,dr</span> for <i>ε&gt;0</i>, then take <i>ε→0<sup>+</sup></i>.</p><p><b>Calculation.</b></p><span class=\"fl-display\">J_\\varepsilon=\\left[-\\frac{e^{-(\\varepsilon+ik)r}}{\\varepsilon+ik}\\right]_z^\\infty=\\frac{e^{-(\\varepsilon+ik)z}}{\\varepsilon+ik}</span><p>Therefore</p><span class=\"fl-display\">\\lim_{\\varepsilon\\to0^+}J_\\varepsilon=\\frac{e^{-ikz}}{ik}</span><p>With <i>k=ω/c</i>, this is <i>ce<sup>−iω z/c</sup>/(iω)</i>.</p><p><b>Interpretation.</b> The taper selects the physically outgoing, finite contribution.</p><p><b>Reasonableness check.</b> The result has units of length, matching the integration variable.</p>",
+    "body": "<p><b>Problem.</b> For <span class=\"fl-inline\">z&gt;0</span>, <span class=\"fl-inline\">k&gt;0</span> and <span class=\"fl-inline\">\\varepsilon&gt;0</span>, evaluate <span class=\"fl-inline\">J_\\varepsilon=\\int_z^\\infty e^{-(\\varepsilon+ik)r}\\,dr</span>. Then take <span class=\"fl-inline\">\\varepsilon\\to0^+</span>.</p><p><b>Solution.</b> Hold the damping fixed while moving the upper endpoint to infinity. The magnitude of the upper-end exponential is <span class=\"fl-inline\">e^{-\\varepsilon r}</span>, so that endpoint tends to zero. The lower endpoint gives</p><span class=\"fl-display\">J_\\varepsilon=\\left[-\\frac{e^{-(\\varepsilon+ik)r}}{\\varepsilon+ik}\\right]_z^\\infty=\\frac{e^{-(\\varepsilon+ik)z}}{\\varepsilon+ik}</span><p>The resulting expression is continuous in <span class=\"fl-inline\">\\varepsilon</span> at zero for nonzero <span class=\"fl-inline\">k</span>. Removing the taper now gives</p><span class=\"fl-display\">\\lim_{\\varepsilon\\to0^+}J_\\varepsilon=\\frac{e^{-ikz}}{ik}</span><p>With <span class=\"fl-inline\">k=\\omega/c</span> the result is <span class=\"fl-inline\">ce^{-i\\omega z/c}/(i\\omega)</span>, with units of length. Removing the taper <b>before</b> taking the infinite-distance limit leaves an oscillating endpoint and gives no ordinary improper integral.</p>",
     "heading": "Worked Example 19 - Regularizing the radial integral",
     "kind": "example"
    },
