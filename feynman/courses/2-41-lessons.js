@@ -129,7 +129,7 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Inertia scales as <i>ρ V<sup>2</sup>/L</i>, while viscosity scales as <i>η V/L<sup>2</sup></i>; their ratio is <i>ρ VL/η</i>. If geometrically similar flows share Reynolds number and corresponding boundary conditions, their dimensionless incompressible equations match. At very small Reynolds number, inertia can be neglected and the equations become linear and time-reversible in a special kinematic sense. At large Reynolds number, inertia dominates much of the domain but thin viscous regions remain.</p>",
+    "body": "<p>For a constant-density fluid, absorb the conservative body force into <span class=\"fl-inline\">p+\\rho\\phi</span>. Measure this modified pressure relative to a reference value in units of <span class=\"fl-inline\">\\rho V^2</span>. Use length <span class=\"fl-inline\">L</span>, speed <span class=\"fl-inline\">V</span> and time <span class=\"fl-inline\">L/V</span> to scale the derivatives.</p><span class=\"fl-display\">\\partial_t=\\frac{V}{L}\\partial_{t^*},\\qquad \\nabla=\\frac{1}{L}\\nabla^*</span><p>The local and convective inertia terms both carry the scale <span class=\"fl-inline\">\\rho V^2/L</span>. The viscous term carries <span class=\"fl-inline\">\\eta V/L^2</span>. Divide the equation by the inertia scale.</p><span class=\"fl-display\">\\frac{\\eta V/L^2}{\\rho V^2/L}=\\frac{\\nu}{VL}=\\frac1{\\mathrm{Re}}</span><p>Geometrically similar incompressible flows have the same dimensionless equations when this ratio agrees. Initial and boundary data must also match in scaled coordinates, including any imposed time scale.</p><p>At very small Reynolds number with slow boundary changes, inertia can be negligible. In the steady Stokes equations reversing all imposed velocities and pressure differences reverses the velocity field. At high Reynolds number viscous effects can still dominate in thin regions with large gradients.</p>",
     "heading": "Derivation"
    },
    {
@@ -163,6 +163,12 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Power is force times speed. The model therefore requires five times the towing power in this ideal comparison. Work per distance is just force, so either body requires 18 joules of towing work per meter.</p>"
+   },
+   {
+    "heading": "Self-check · Match an oscillating boundary",
+    "kind": "check",
+    "body": "<p>The one-fifth-scale model runs five times faster in the same liquid. If a flap on the full-scale body oscillates at <span class=\"fl-inline\">2\\,\\mathrm{Hz}</span>, what frequency gives the same dimensionless boundary motion on the model with the same angular amplitude?</p>",
+    "answer": "<p>The dimensionless frequency is <span class=\"fl-inline\">fL/V</span>. The model’s characteristic time <span class=\"fl-inline\">L/V</span> is <span class=\"fl-inline\">1/25</span> of the full-scale time. Therefore</p><span class=\"fl-display\">f_m=f_f\\frac{V_m}{V_f}\\frac{L_f}{L_m}=2(5)(5)\\,\\mathrm{Hz}=50\\,\\mathrm{Hz}.</span><p>Using the same physical frequency would match Reynolds number but would make the flap oscillate too slowly relative to the fluid transit time.</p>"
    }
   ]
  },
@@ -175,11 +181,11 @@ Feynman.add('2-41', 'lessons', [
     "body": "<p>Why does cylinder flow pass through steady attached, separated, periodic, turbulent, and drag-crisis regimes as Reynolds number rises?</p>"
    },
    {
-    "body": "<p>Place a long circular cylinder of diameter <i>D</i> in a uniform stream <i>V</i>. Define drag coefficient using projected area <i>Dl</i>. No-slip creates wall vorticity; pressure gradients and momentum diffusion determine whether the boundary layer remains attached. Reynolds number organizes a family of regimes, but quoted thresholds are approximate and depend on disturbances and geometry.</p><span class=\"fl-display\">C_D=\\frac{F_D}{\\frac12\\rho  V^2 D l},\\quad\\mathrm{Re}_D=\\frac{\\rho  VD}\\eta ,\\quad F_\\mathrm{Stokes}=6\\pi\\eta  aV</span>",
+    "body": "<p>A long cylinder of diameter <span class=\"fl-inline\">D</span> and exposed length <span class=\"fl-inline\">l</span> presents projected area <span class=\"fl-inline\">Dl</span> to a stream of speed <span class=\"fl-inline\">V</span>. Use this area in its drag coefficient and <span class=\"fl-inline\">D</span> in its Reynolds number. No slip creates wall vorticity. Pressure gradients and momentum diffusion help determine separation. Transition thresholds depend on disturbances and geometry.</p><p>The last expression below is a comparison for a <b>sphere</b> of radius <span class=\"fl-inline\">a</span> in creeping flow. The cylindrical drag has its own dependence on geometry and Reynolds number.</p><span class=\"fl-display\">C_D=\\frac{F_D}{\\frac12\\rho  V^2 D l},\\quad\\mathrm{Re}_D=\\frac{\\rho  VD}\\eta ,\\quad F_\\mathrm{Stokes}=6\\pi\\eta  aV</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>At very small Reynolds number, viscous diffusion dominates and sphere drag is linear in speed according to Stokes' law. As cylinder Reynolds number grows, symmetric recirculation develops behind the body. Near a few tens, the wake undergoes alternating vortex shedding, forming a Kármán street and time-periodic forces. At higher values, boundary layers transition, separation points shift, and the wake becomes three-dimensional and turbulent. A turbulent boundary layer can resist adverse pressure gradient longer, delaying separation and causing a drag crisis.</p>",
+    "body": "<p>For a cylinder, compare two operating points at fixed geometry and fluid density by solving the definition of <span class=\"fl-inline\">C_D</span> for force.</p><span class=\"fl-display\">\\frac{F_{D,2}}{F_{D,1}}=\\frac{C_{D,2}}{C_{D,1}}\\left(\\frac{V_2}{V_1}\\right)^2</span><p>The coefficient can change because the wake changes. As speed rises, a symmetric recirculating wake may develop. At Reynolds numbers of order tens the wake can begin to shed alternating vortices, producing oscillating forces. At higher values the wake becomes three-dimensional and can become turbulent. A turbulent boundary layer may resist an adverse pressure gradient longer, delay separation and reduce the pressure drag coefficient sharply.</p><p>For comparison, the low-speed sphere result uses projected area <span class=\"fl-inline\">\\pi a^2</span> and diameter <span class=\"fl-inline\">2a</span>. With <span class=\"fl-inline\">\\mathrm{Re}_{2a}=2\\rho aV/\\eta</span>,</p><span class=\"fl-display\">C_{D,\\rm sphere}=\\frac{6\\pi\\eta aV}{\\tfrac12\\rho V^2\\pi a^2}=\\frac{24}{\\mathrm{Re}_{2a}}.</span><p>This inverse scaling follows from the sphere’s linear Stokes drag and its chosen area.</p>",
     "heading": "Derivation"
    },
    {
@@ -187,7 +193,7 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>At creeping flow, drag is proportional to <i>V</i>, so a coefficient normalized by <i>V<sup>2</sup></i> scales inversely with Reynolds number. Vortex shedding alternates sign across the centerline. Delayed separation narrows the wake and can reduce pressure drag. Exact thresholds should be reported with experimental conditions.</p><p>Estimate an order of magnitude whenever a numerical scale is available. Agreement among these independent checks is stronger evidence than repeating the same algebra.</p>",
+    "body": "<p>For <span class=\"fl-inline\">D=0.040\\,\\mathrm m</span>, <span class=\"fl-inline\">l=1.0\\,\\mathrm m</span>, <span class=\"fl-inline\">V=8.0\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">\\rho=1.2\\,\\mathrm{kg/m^3}</span>, the dynamic pressure is <span class=\"fl-inline\">38.4\\,\\mathrm{Pa}</span>. The cylinder’s projected area is <span class=\"fl-inline\">0.040\\,\\mathrm{m^2}</span>, giving a drag scale of <span class=\"fl-inline\">1.536\\,\\mathrm N</span> before multiplication by the measured coefficient.</p><p>An alternating wake reverses the side force every half cycle in the symmetric idealization. Delayed separation can narrow the wake. To compare transition thresholds, record the roughness and disturbance conditions as well as the Reynolds number.</p>",
     "heading": "Independent checks"
    },
    {
@@ -213,6 +219,12 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>A drag pattern repeating every half-period has a leading oscillation at <span class=\"fl-inline\">2f=80</span> Hz. An alternating pair contains one vortex from each side in a complete cycle. Counting both individual releases also gives 80 events per second, while the pattern returns to the same side 40 times per second.</p>"
+   },
+   {
+    "heading": "Self-check · Does a falling coefficient mean less drag?",
+    "kind": "check",
+    "body": "<p>Across two measurements the speed rises by 20 percent while the drag coefficient falls from <span class=\"fl-inline\">1.2</span> to <span class=\"fl-inline\">0.90</span>. With the same fluid and cylinder, does the measured drag decrease? How far would the coefficient have to fall for unchanged drag?</p>",
+    "answer": "<p>The squared speed factor matters as well as the coefficient.</p><span class=\"fl-display\">\\frac{F_{D,2}}{F_{D,1}}=\\frac{0.90}{1.2}(1.20)^2=1.08</span><p>The drag increases by 8 percent. Keeping it unchanged would require <span class=\"fl-inline\">C_{D,2}=1.2/1.20^2\\simeq0.833</span>.</p>"
    }
   ]
  },
