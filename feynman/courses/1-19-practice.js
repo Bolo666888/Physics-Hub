@@ -17,10 +17,10 @@ Feynman.add('1-19', 'practice', {
    "page": 5,
    "prompt": "<p>An otherwise uniform thin ring of mass <span class=\"fl-inline\">M</span> and radius <span class=\"fl-inline\">R</span> has a small bead of mass <span class=\"fl-inline\">M/3</span> fixed on the rim at <span class=\"fl-inline\">x=R</span>. With the ring centered at the origin, where is the combined center of mass?</p>",
    "choices": [
-    "At <span class=\"fl-inline\">x=0</span>, because a ring is circular.",
-    "At <span class=\"fl-inline\">x=R/3</span>, inside the ring.",
-    "At <span class=\"fl-inline\">x=R</span>, because the bead is the only concentrated mass.",
-    "At <span class=\"fl-inline\">x=R/4</span>, in the empty interior."
+    "<span class=\"fl-inline\">x=0</span>",
+    "<span class=\"fl-inline\">x=R/3</span>",
+    "<span class=\"fl-inline\">x=R</span>",
+    "<span class=\"fl-inline\">x=R/4</span>"
    ],
    "section": "1"
   },
@@ -159,12 +159,12 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-14",
    "page": 7,
-   "prompt": "<p>A plane region of area <span class=\"fl-inline\">A</span> lies entirely on one side of a coplanar axis. Its area centroid is a distance <span class=\"fl-inline\">d</span> from the axis. What volume does one full revolution sweep out?</p>",
+   "prompt": "<p>A plane region of area <span class=\"fl-inline\">A</span> lies entirely on one side of a coplanar axis. Its centroid is at distance <span class=\"fl-inline\">d</span> from that axis. Let <span class=\"fl-inline\">r_{\\max}</span> and <span class=\"fl-inline\">k</span> denote the greatest and root-mean-square distances of its area elements from the same axis. What volume does one full revolution sweep out?</p>",
    "choices": [
-    "<span class=\"fl-inline\">2\\pi d A</span>",
-    "<span class=\"fl-inline\">\\pi d A</span>",
-    "<span class=\"fl-inline\">2\\pi r_{\\max}A</span>, using the farthest distance to the axis.",
-    "<span class=\"fl-inline\">2\\pi k A</span>, using the root-mean-square distance <span class=\"fl-inline\">k</span> of the area from the axis."
+    "<span class=\"fl-inline\">(2\\pi d)A</span>",
+    "<span class=\"fl-inline\">(\\pi d)A</span>",
+    "<span class=\"fl-inline\">(2\\pi r_{\\max})A</span>",
+    "<span class=\"fl-inline\">(2\\pi k)A</span>"
    ],
    "section": "2"
   },
@@ -425,10 +425,10 @@ Feynman.add('1-19', 'practice', {
    "page": 11,
    "prompt": "<p>A uniform solid sphere and a uniform thin spherical shell have the same mass <span class=\"fl-inline\">M</span> and outer radius <span class=\"fl-inline\">R</span>. Which has larger inertia about a diameter?</p>",
    "choices": [
-    "They are equal because their outer radii agree.",
-    "The solid sphere, because filling its interior adds mass.",
+    "The two bodies have equal moments of inertia.",
+    "The solid sphere has the larger moment of inertia.",
     "It depends on which body spins faster.",
-    "The shell, because all its mass is at the outer spherical radius."
+    "The spherical shell has the larger moment of inertia."
    ],
    "section": "3"
   },
