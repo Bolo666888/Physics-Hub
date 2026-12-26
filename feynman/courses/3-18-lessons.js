@@ -89,7 +89,7 @@ Feynman.add('3-18', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p>Use polarization nulls and angular dependence to calibrate scatterers, analyze atmospheric polarization, or identify anisotropic corrections.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-06-20.webp\" alt=\"Light Scattering Polarization · a · parallel · crossed · scattering amplitudes depend on the overlap of incident and analyzed polarization states\"></button><figcaption>Incident and scattered polarization bases showing the parallel cos theta amplitude and crossed-channel null.</figcaption></figure>",
+    "body": "<p>Use polarization nulls and angular dependence to calibrate scatterers, analyze atmospheric polarization, or identify anisotropic corrections.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-06-20.webp\" alt=\"One incident wave reaches a scatterer. Two waves on the right indicate the parallel and crossed analyzer channels.\"></button><figcaption>The outgoing waves label the analyzer directions. For the incident polarization in the scattering plane, the parallel amplitude is <span class=\"fl-inline\">ac\\cos\\theta</span>. The crossed analyzer sees zero amplitude.</figcaption></figure>",
     "heading": "Applications"
    },
    {
@@ -257,7 +257,7 @@ Feynman.add('3-18', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p>Fit corrected angular counts to helicity-summed <i>|</i><span class=\"fl-inline\">d^{j}_{1,0}</span><i>|<sup>2</sup>+|</i><span class=\"fl-inline\">d^{j}_{-1,0}</span><i>|<sup>2</sup></i> forms, then test robustness to alignment and multipole mixing.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-10-20.webp\" alt=\"Nuclear Spin Legendre · cos angle · count rate · spin 1 spin 2 · squared Legendre patterns distinguish candidate nuclear spins from angular counts\"></button><figcaption>Helicity-summed gamma angular patterns, with transverse-photon nodes for several candidate nuclear spins.</figcaption></figure>",
+    "body": "<p>Fit corrected angular counts to helicity-summed <i>|</i><span class=\"fl-inline\">d^{j}_{1,0}</span><i>|<sup>2</sup>+|</i><span class=\"fl-inline\">d^{j}_{-1,0}</span><i>|<sup>2</sup></i> forms, then test robustness to alignment and multipole mixing.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/3-18T-10-20.webp\" alt=\"The scalar spin-one curve vanishes at the center. The spin-two curve has two symmetric zeros. Both rise to the same height at the ends.\"></button><figcaption>These curves show the scalar return probabilities <span class=\"fl-inline\">P_j(x)^2</span> for <span class=\"fl-inline\">j=1,2</span>, with <span class=\"fl-inline\">x=\\cos\\theta</span>. Use them for comparison. An aligned source emitting a real photon to a spin-zero daughter has a dark axis even at <span class=\"fl-inline\">x=\\pm1</span>.</figcaption></figure>",
     "heading": "Applications"
    },
    {
