@@ -639,14 +639,14 @@ Feynman.add('1-37', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "A dark fringe",
-   "prompt": "<p>At a detector point, <i>φ<sub>1</sub>=ae<sup>iθ</sup></i> and <i>φ<sub>2</sub>=-ae<sup>iθ</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the both-open probability.</p><p><b>(b) (3 points)</b> Calculate each one-open probability and their incoherent sum.</p><p><b>(c) (3 points)</b> Explain why closing one slit increases counts there.</p><p><b>(d) (3 points)</b> Explain why total normalization is not violated.</p>",
+   "prompt": "<p>At a small screen bin the two coherent contributions per incident electron are <span class=\"fl-inline\">\\phi_1=ae^{i\\theta}</span> and <span class=\"fl-inline\">\\phi_2=-ae^{i\\theta}</span>, with <span class=\"fl-inline\">0&lt;a&lt;1/2</span>. Assume closing one slit leaves the other contribution unchanged.</p><p><b>(a) (3 points)</b> Calculate the both-open probability.</p><p><b>(b) (3 points)</b> Calculate each one-open probability and their incoherent sum.</p><p><b>(c) (3 points)</b> Explain why closing one slit increases counts there.</p><p><b>(d) (3 points)</b> Explain why total normalization is not violated.</p>",
    "section": "5"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Unequal-path visibility",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>P<sub>max</sub></i> and <i>P<sub>min</sub></i> from path probabilities <i>P<sub>1</sub>,P<sub>2</sub></i>.</p><p><b>(b) (3 points)</b> Derive ideal visibility.</p><p><b>(c) (3 points)</b> Evaluate visibility for <i>P<sub>1</sub>=0.81</i>, <i>P<sub>2</sub>=0.09</i>.</p><p><b>(d) (3 points)</b> Explain how incoherent background and phase drift change the result.</p>",
+   "prompt": "<p>At one position let <span class=\"fl-inline\">P_1</span> and <span class=\"fl-inline\">P_2</span> be the separate path intensities in common arbitrary units. Scan the relative phase without changing either magnitude.</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">P_{\\max}</span> and <span class=\"fl-inline\">P_{\\min}</span> for ideal coherent addition.</p><p><b>(b) (3 points)</b> Derive the fringe visibility from those two intensities.</p><p><b>(c) (3 points)</b> Evaluate the visibility for <span class=\"fl-inline\">P_1=0.81</span> and <span class=\"fl-inline\">P_2=0.09</span>.</p><p><b>(d) (3 points)</b> Explain how a uniform incoherent background or random phase drift changes the observed visibility.</p>",
    "section": "3"
   },
   {
