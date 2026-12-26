@@ -28,7 +28,7 @@ Feynman.add('1-27', 'lessons', [
     "body": "<p>If ray tracing predicts a point image, must the physical image be a mathematical point?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p>No. A finite aperture diffracts the light. Even when all the geometrical rays meet, waves from different parts of the opening produce a central spot and surrounding structure. For a circular aperture of diameter <span class=\"fl-inline\">D</span>, the first dark ring is at an angular radius of about <span class=\"fl-inline\">1.22\\lambda/D</span> in the small-angle limit.</p>"
+    "answer": "<p>A point in geometrical optics still produces a diffraction pattern through a finite aperture. For a circular, uniformly illuminated opening the first dark ring has small angular radius <span class=\"fl-inline\">\\theta_1\\simeq1.22\\lambda/D</span>. At a lens's focal plane its radius is</p><span class=\"fl-display\">r_1\\simeq f\\theta_1=1.22\\lambda\\frac fD.</span><p>For example, at <span class=\"fl-inline\">f/D=4</span> and <span class=\"fl-inline\">\\lambda=500\\,\\mathrm{nm}</span> this is <span class=\"fl-inline\">2.44\\,\\mu\\mathrm m</span>. The central spot has finite size even in a perfectly corrected lens.</p>"
    }
   ]
  },
@@ -195,7 +195,7 @@ Feynman.add('1-27', 'lessons', [
     "heading": "Self-check · Swapping screen and source",
     "kind": "check",
     "body": "<p>For the <span class=\"fl-inline\">60.0\\ \\mathrm{mm}</span> lens, put the object <span class=\"fl-inline\">180\\ \\mathrm{mm}</span> away and the screen <span class=\"fl-inline\">90.0\\ \\mathrm{mm}</span> away on the other side. Is the image sharp? What is the magnification?</p>",
-    "answer": "<p>The thin-lens equation is symmetric in the two distances. Their reciprocals still add to <span class=\"fl-inline\">1/f</span>, so the image is sharp. The ratio changes to <span class=\"fl-inline\">m=-90/180=-0.500</span>. The reversed setup also inverts the image, with half the object height. The two signed magnifications multiply to one.</p>"
+    "answer": "<p>Check the reciprocal distances in inverse millimetres. They give</p><span class=\"fl-display\">\\frac1{180}+\\frac1{90}=\\frac3{180}=\\frac1{60}.</span><p>The screen coincides with the image plane. The signed magnification is <span class=\"fl-inline\">m=-s'/s=-90/180=-0.500</span>, so the inverted image is half as tall as the object. Swapping the distances preserves focus and inverts the magnification ratio. The two signed magnifications multiply to one.</p>"
    }
   ]
  },
@@ -249,7 +249,7 @@ Feynman.add('1-27', 'lessons', [
     "heading": "Self-check · Reverse the order",
     "kind": "check",
     "body": "<p>Swap the <span class=\"fl-inline\">200\\,\\mathrm{mm}</span> and <span class=\"fl-inline\">100\\,\\mathrm{mm}</span> lenses of the previous example while keeping their separation at <span class=\"fl-inline\">50.0\\,\\mathrm{mm}</span>. Which of the two focal distances changes?</p>",
-    "answer": "<p>The expression <span class=\"fl-inline\">P_1+P_2-dP_1P_2</span> is symmetric in the powers. The effective focal length stays at <span class=\"fl-inline\">80.0\\,\\mathrm{mm}</span>. Now the first lens is stronger, and the height at the second is <span class=\"fl-inline\">y_2=(1-50/100)y=0.50y</span>. The back focal distance changes to <span class=\"fl-inline\">0.50F=40.0\\,\\mathrm{mm}</span>.</p>"
+    "answer": "<p>The effective power <span class=\"fl-inline\">P_1+P_2-dP_1P_2</span> is symmetric in the two lenses. The effective focal length stays <span class=\"fl-inline\">F=80.0\\,\\mathrm{mm}</span>. But a parallel incident ray at height <span class=\"fl-inline\">y</span> now leaves the stronger first lens with slope <span class=\"fl-inline\">-y/(100\\,\\mathrm{mm})</span>. At the second lens its height is <span class=\"fl-inline\">y_2=(1-50/100)y</span>.</p><p>The outgoing slope is <span class=\"fl-inline\">-y/F</span>, so the remaining distance to the axis is</p><span class=\"fl-display\">d_{\\rm back}=\\frac{y_2}{y/F}=0.50F=40.0\\,\\mathrm{mm}.</span><p>The rear focal point moves relative to the second lens even though the effective focal length stays fixed.</p>"
    }
   ]
  },
@@ -308,7 +308,7 @@ Feynman.add('1-27', 'lessons', [
     "heading": "Self-check · The same delay everywhere",
     "kind": "check",
     "body": "<p>Suppose both halves acquire the same <span class=\"fl-inline\">110\\ \\mathrm{nm}</span> extra optical path. What fraction of the ideal central intensity remains?</p>",
-    "answer": "<p>The combined field is now <span class=\"fl-inline\">2Ae^{i\\phi}</span>. Taking the squared magnitude removes the common phase and gives <span class=\"fl-inline\">4|A|^2</span>, so the fraction is one. The difference across the pupil controls interference within the image.</p>"
+    "answer": "<p>The extra path gives the same phase <span class=\"fl-inline\">\\phi</span> to both contributions. Factor it out before taking the intensity ratio,</p><span class=\"fl-display\">\\frac{I}{I_{\\rm ideal}}=\\frac{|Ae^{i\\phi}+Ae^{i\\phi}|^2}{|2A|^2}=1.</span><p>The full central intensity remains. A path difference between the halves would change their interference. The common delay could still be detected against an independent phase reference.</p>"
    }
   ]
  },
