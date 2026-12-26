@@ -459,7 +459,7 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-39",
    "page": 12,
-   "prompt": "<p>Why is <i>U(∞)=0</i> unsuitable for an ideal infinite sheet?</p>",
+   "prompt": "<p>Why is <span class=\"fl-inline\">U(\\infty)=0</span> unsuitable for the gravitational potential energy of a test mass near an infinite plane of uniform positive surface mass density?</p>",
    "choices": [
     "Its constant nonzero field produces an unbounded potential difference to infinity.",
     "The sheet's field is zero everywhere.",
@@ -471,48 +471,48 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>The electric-field magnitude from one ideal infinite charge sheet of density <i>|σ<sub>q</sub>|</i> is</p>",
+   "prompt": "<p>What is the electric-field magnitude on either side of a single infinite plane sheet of uniform surface charge density <span class=\"fl-inline\">\\sigma_q</span> in vacuum?</p>",
    "choices": [
-    "<i>|σ<sub>q</sub>|/ε<sub>0</sub></i>",
-    "<i>2|σ<sub>q</sub>|/ε<sub>0</sub></i>",
-    "<i>4π|σ<sub>q</sub>|/ε<sub>0</sub></i>",
-    "<i>|σ<sub>q</sub>|/(2ε<sub>0</sub>)</i>"
+    "<span class=\"fl-inline\">|\\sigma_q|/\\varepsilon_0</span>",
+    "<span class=\"fl-inline\">2|\\sigma_q|/\\varepsilon_0</span>",
+    "<span class=\"fl-inline\">4\\pi|\\sigma_q|/\\varepsilon_0</span>",
+    "<span class=\"fl-inline\">|\\sigma_q|/(2\\varepsilon_0)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Outside a uniform thin spherical shell of total mass <i>M</i>, the gravitational potential is</p>",
+   "prompt": "<p>A thin uniform spherical shell has mass <span class=\"fl-inline\">M</span> and radius <span class=\"fl-inline\">a</span>. With <span class=\"fl-inline\">\\Phi(\\infty)=0</span>, what is the gravitational potential per unit mass at <span class=\"fl-inline\">r&gt;a</span>?</p>",
    "choices": [
-    "<i>-GM/r</i>",
-    "<i>-GM/a</i> at every exterior point",
+    "<span class=\"fl-inline\">-GM/r</span>",
+    "<span class=\"fl-inline\">-GM/a</span> at every exterior point",
     "Zero",
-    "<i>-GMr/a<sup>2</sup></i>"
+    "<span class=\"fl-inline\">-GMr/a^2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>At any point inside a uniform thin shell of radius <i>a</i>, the potential is</p>",
+   "prompt": "<p>A thin spherical shell of radius <span class=\"fl-inline\">a</span> has mass <span class=\"fl-inline\">M</span> spread uniformly over it. With <span class=\"fl-inline\">\\Phi(\\infty)=0</span>, what is the gravitational potential per unit mass anywhere inside?</p>",
    "choices": [
     "Zero",
-    "<i>-GM/r</i>",
-    "<i>-GM/a</i>",
-    "<i>+GM/a</i>"
+    "<span class=\"fl-inline\">-GM/r</span>",
+    "<span class=\"fl-inline\">-GM/a</span>",
+    "<span class=\"fl-inline\">+GM/a</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Which statement correctly relates field and potential inside a uniform thin shell?</p>",
+   "prompt": "<p>Which statement correctly relates the gravitational field and potential inside a uniform thin spherical shell?</p>",
    "choices": [
     "Both are necessarily zero.",
     "Field is constant and nonzero, while potential is zero.",
     "Potential varies linearly even though field is zero.",
-    "Field is zero because the potential is spatially constant, not because the potential value is zero."
+    "The spatially constant potential gives zero field for any choice of the potential zero."
    ],
    "section": "4"
   },

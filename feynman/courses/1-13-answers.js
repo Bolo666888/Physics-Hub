@@ -382,7 +382,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Integrating a constant nonzero field to arbitrarily large distance produces an unbounded potential difference, so a finite reference is used instead.</p><p><b>Diagnostic idea:</b> Reference choices that work for localized sources need not work for infinite idealizations.</p>",
+  "why": "<p>Put the sheet at <span class=\"fl-inline\">z=0</span> and move a test mass <span class=\"fl-inline\">m</span> upward on the positive side. The gravitational force has the same downward magnitude <span class=\"fl-inline\">mg_0</span> at every height, with <span class=\"fl-inline\">g_0=2\\pi G\\sigma_m</span>.</p><span class=\"fl-display\">U(z)-U(0)=-\\int_0^z(-mg_0)\\,dz'</span><span class=\"fl-display\">=mg_0z.</span><p>This difference grows without bound as <span class=\"fl-inline\">z\\to\\infty</span>. Choosing the sheet as the zero gives the finite result <span class=\"fl-inline\">U(z)=mg_0|z|</span> on either side.</p>",
   "other": {
    "B": "<p>The ideal sheet field has constant nonzero magnitude.</p>",
    "C": "<p>Continuous sources have well-defined potential differences through integration.</p>",
@@ -392,40 +392,40 @@ Feynman.add('1-13', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Superposition or direct integration gives <i>E=|σ<sub>q</sub>|/(2ε<sub>0</sub>)</i> on either side.</p><p><b>Diagnostic idea:</b> Two opposite sheets add between them and cancel outside.</p>",
+  "why": "<p>Symmetry forces the field to be normal to the sheet, with equal magnitudes on the two sides. Draw a short cylinder through the sheet with each end of area <span class=\"fl-inline\">A</span>. Use the magnitude of Gauss's law for the flux through both ends.</p><span class=\"fl-display\">2EA=\\frac{|\\sigma_q|A}{\\varepsilon_0},</span><span class=\"fl-display\">E=\\frac{|\\sigma_q|}{2\\varepsilon_0}.</span><p>For two parallel sheets with opposite densities, the fields add between them and cancel outside.</p>",
   "other": {
-   "A": "<p><i>|σ<sub>q</sub>|/ε<sub>0</sub></i> is the field between two oppositely charged ideal sheets.</p>",
-   "B": "<p>This is four times the single-sheet result.</p>",
-   "C": "<p>The <i>4π</i> factor belongs to the point-charge constant, not the final sheet field.</p>"
+   "A": "<p>This is the field between two opposite sheets, each contributing half that magnitude.</p>",
+   "B": "<p>The two faces share a total flux magnitude <span class=\"fl-inline\">|\\sigma_q|A/\\varepsilon_0</span>. Multiplying by two would assign each face twice the whole flux.</p>",
+   "C": "<p>The <span class=\"fl-inline\">4\\pi</span> in Coulomb's constant combines with the sheet's <span class=\"fl-inline\">2\\pi</span> solid angle to give a factor of <span class=\"fl-inline\">1/2</span>.</p>"
   }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The shell theorem gives the exact exterior point-mass potential <i>Φ=-GM/r</i>.</p><p><b>Diagnostic idea:</b> Outside, both potential and field are exactly those of all shell mass at the center.</p>",
+  "why": "<p>For <span class=\"fl-inline\">r&gt;a</span> the shell theorem gives the radial field <span class=\"fl-inline\">g_r=-GM/r^2</span>. Integrate inward from infinity with the potential fixed there.</p><span class=\"fl-display\">\\Phi(r)=-\\int_\\infty^r g_r(s)\\,ds</span><span class=\"fl-display\">=GM\\int_\\infty^r\\frac{ds}{s^2}=-\\frac{GM}{r}.</span><p>Differentiating recovers the inward inverse-square field. The shell radius sets the lower limit of the exterior region.</p>",
   "other": {
-   "B": "<p><i>-GM/a</i> is the constant interior value, not the exterior value at every radius.</p>",
+   "B": "<p>This gives the potential at the surface. Outside, the field is nonzero, so the potential must change with radius.</p>",
    "C": "<p>The chosen potential approaches zero only at infinity.</p>",
-   "D": "<p>This linear expression does not reproduce inverse-square field on differentiation.</p>"
+   "D": "<p>This linear potential would give a constant outward field <span class=\"fl-inline\">GM/a^2</span> on differentiation.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 12,
-  "why": "<p>With zero at infinity, every interior point has <i>Φ=-GM/a</i>.</p><p><b>Diagnostic idea:</b> The interior value matches the exterior potential continuously at <i>r=a</i>.</p>",
+  "why": "<p>Bringing a unit mass from infinity to the surface gives <span class=\"fl-inline\">\\Phi(a)=-GM/a</span>. Inside the shell, opposite contributions to the field cancel, so the remainder of the trip costs no work.</p><span class=\"fl-display\">\\Phi(r)-\\Phi(a)=-\\int_a^r 0\\,ds=0.</span><p>The potential stays continuous at the surface even though the field changes abruptly there.</p>",
   "other": {
    "A": "<p>Zero field means constant potential, not necessarily zero potential.</p>",
-   "B": "<p><i>-GM/r</i> would vary with interior position and imply nonzero field.</p>",
+   "B": "<p>This would imply a central point mass with a field diverging as <span class=\"fl-inline\">r\\to0</span>. The actual interior field vanishes throughout.</p>",
    "D": "<p>The sign must be negative for an attractive shell relative to infinity.</p>"
   }
  },
  "MCQ-43": {
   "answer": "D",
   "page": 12,
-  "why": "<p><b><i>g</i></b><i>=-∇Φ=0</i> because <i>Φ</i> is spatially constant at <i>-GM/a</i>.</p><p><b>Diagnostic idea:</b> Slope determines field; vertical offset does not.</p>",
+  "why": "<p>With zero at infinity, the shell gives <span class=\"fl-inline\">\\Phi=-GM/a</span> throughout the hollow interior. Take the difference between two nearby points or compute the gradient directly.</p><span class=\"fl-display\">\\mathbf g=-\\nabla\\!\\left(-\\frac{GM}{a}\\right)=\\mathbf 0.</span><p>Adding <span class=\"fl-inline\">GM/a</span> everywhere would make the interior potential zero while leaving every force unchanged.</p>",
   "other": {
-   "A": "<p>Field is zero, but the reference convention gives a negative potential.</p>",
-   "B": "<p>A constant nonzero field would require a linear potential, not zero.</p>",
+   "A": "<p>Using infinity as the reference gives a negative potential throughout the interior. Another reference could set the interior value to zero.</p>",
+   "B": "<p>A constant nonzero field would require a nonzero slope in the potential along the field direction.</p>",
    "C": "<p>Varying potential has a nonzero gradient and therefore a field.</p>"
   }
  },
