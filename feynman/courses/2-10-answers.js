@@ -35,7 +35,7 @@ Feynman.add('2-10', 'answers', {
   "why": "<p>The free charge has no conducting path off the isolated plates. Tripling the capacitance therefore divides <span class=\"fl-inline\">V=Q/C</span> by three. The charge is unchanged and the voltage is <span class=\"fl-inline\">18/3=6\\,\\mathrm V</span>.</p>",
   "other": {
    "A": "<p>The voltage formula at constant charge divides by the increased capacitance. Multiplication would require the capacitance to shrink.</p>",
-   "B": "<p>Keeping <span class=\"fl-inline\">18\\,\\mathrm V</span> as the capacitance triples requires a source to supply two additional initial charges.</p>",
+   "B": "<p>Keeping <span class=\"fl-inline\">18\\,\\mathrm V</span> as the capacitance triples requires a source to deliver an extra <span class=\"fl-inline\">2Q_0</span> to the positive plate.</p>",
    "C": "<p>The voltage reduction is correct, but polarization leaves the existing free charge on each isolated plate.</p>"
   }
  },

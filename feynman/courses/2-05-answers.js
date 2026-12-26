@@ -476,7 +476,7 @@ Feynman.add('2-05', 'answers', {
   "other": {
    "B": "<p>This would reinforce the enclosed source and give <span class=\"fl-inline\">+6.0\\,\\mathrm{nC}</span> inside a Gaussian surface in the metal.</p>",
    "C": "<p>A uniform spherical layer would contribute the same potential everywhere on the wall. It could not cancel the angular variation from the displaced charge.</p>",
-   "D": "<p>This would leave the full central region's <span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span> inside a surface of zero electric flux.</p>"
+   "D": "<p>A Gaussian surface in the metal would still enclose <span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span> despite having zero electric flux.</p>"
   }
  },
  "MCQ-49": {
