@@ -730,7 +730,7 @@ Feynman.add('1-37', 'practice', {
    "id": "FRQ-19",
    "page": 18,
    "title": "Macroscopic classical limit",
-   "prompt": "<p>A <i>1.0 g</i> object moves at <i>1.0 m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate its de Broglie wavelength.</p><p><b>(b) (3 points)</b> Explain detector coarse graining.</p><p><b>(c) (3 points)</b> Explain environmental decoherence.</p><p><b>(d) (3 points)</b> State why the result is an effective classical limit, not failure of quantum theory.</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">1.0\\,\\mathrm g</span> object moves at <span class=\"fl-inline\">1.0\\,\\mathrm{m/s}</span>.</p><p><b>(a) (3 points)</b> Calculate its de Broglie wavelength.</p><p><b>(b) (3 points)</b> Explain detector coarse graining.</p><p><b>(c) (3 points)</b> Explain environmental decoherence.</p><p><b>(d) (3 points)</b> State why the result is an effective classical limit, not failure of quantum theory.</p>",
    "section": "8"
   },
   {
