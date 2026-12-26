@@ -222,7 +222,7 @@ Feynman.add('2-31', 'practice', {
    "prompt": "<p>Why are there at most twenty-one independent constants for the most general conservative linear elastic solid?</p>",
    "choices": [
     "Because every rank-four tensor has twenty-one entries.",
-    "Because three dimensions has twenty-one axes.",
+    "Because three-dimensional space has twenty-one coordinate axes.",
     "Stress and strain pair symmetries plus energy reciprocity reduce the count.",
     "Because all crystals are cubic."
    ],
@@ -245,10 +245,10 @@ Feynman.add('2-31', 'practice', {
    "page": 8,
    "prompt": "<p>What is electromagnetic momentum density in vacuum?</p>",
    "choices": [
-    "<b><i>g</i></b> <i>=c<sup>2</sup></i> <b><i>S</i></b>.",
-    "<b><i>g</i></b> <i>=</i> <b><i>S</i></b> numerically in SI.",
-    "<b><i>g</i></b> <i>=</i> <b><i>S</i></b> <i>/c<sup>2</sup></i>.",
-    "<b><i>g</i></b> <i>=0</i> for a traveling wave."
+    "<span class=\"fl-inline\">\\mathbf g=c^2\\mathbf S</span>",
+    "<span class=\"fl-inline\">\\mathbf g=\\mathbf S</span> numerically in SI.",
+    "<span class=\"fl-inline\">\\mathbf g=\\mathbf S/c^2</span>",
+    "<span class=\"fl-inline\">\\mathbf g=0</span> for a traveling wave."
    ],
    "section": "8"
   },
@@ -269,7 +269,7 @@ Feynman.add('2-31', 'practice', {
    "page": 8,
    "prompt": "<p>Why is the vacuum electromagnetic stress-energy tensor symmetric?</p>",
    "choices": [
-    "Energy flux divided by c equals c times momentum density, and spatial momentum flux is reciprocal.",
+    "Energy flux divided by <span class=\"fl-inline\">c</span> equals <span class=\"fl-inline\">c</span> times momentum density, and the spatial momentum flux is symmetric.",
     "Every rank-two tensor is symmetric.",
     "Because electric field has one component.",
     "Because magnetic field vanishes."
@@ -293,9 +293,9 @@ Feynman.add('2-31', 'practice', {
    "page": 8,
    "prompt": "<p>What local equation describes conservation of the electromagnetic stress-energy tensor in a source-free vacuum region?</p>",
    "choices": [
-    "<i>∂<sub>μ</sub> T<sup>μν</sup>=0</i>.",
-    "<i>T<sup>μν</sup>=0</i> everywhere.",
-    "<i>∂<sub>μ</sub> T<sup>μν</sup>=1</i>.",
+    "<span class=\"fl-inline\">\\partial_\\mu T^{\\mu\\nu}=0</span>",
+    "<span class=\"fl-inline\">T^{\\mu\\nu}=0</span> everywhere.",
+    "<span class=\"fl-inline\">\\partial_\\mu T^{\\mu\\nu}=1</span>",
     "Only energy, not momentum, is conserved."
    ],
    "section": "8"

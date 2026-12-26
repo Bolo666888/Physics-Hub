@@ -162,47 +162,92 @@ Feynman.add('2-31', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Opposite faces have opposite normals. For a stress varying with position, their unequal tractions leave a net force. Dividing by the element volume yields the contribution <span class=\"fl-inline\">\\sum_j\\partial_j\\sigma_{ij}</span> to force per volume. Under pure pressure it reduces to <span class=\"fl-inline\">-\\nabla p</span>.</p>"
+  "why": "<p>Opposite faces have opposite normals. For a stress varying with position, their unequal tractions leave a net force. Dividing by the element volume yields the contribution <span class=\"fl-inline\">\\sum_j\\partial_j\\sigma_{ij}</span> to force per volume. Under pure pressure it reduces to <span class=\"fl-inline\">-\\nabla p</span>.</p>",
+  "other": {
+   "B": "<p>Opposite faces can feel different tractions in a single fixed frame. The imbalance contributes a real net force.</p>",
+   "C": "<p>The divergence has units of force per volume. Integrating it gives the resultant surface force on a body.</p>",
+   "D": "<p>Contracting one derivative index with one stress index leaves a free spatial index. The result is a vector.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>A Cartesian tensor must transform once for each free index. For a four-index tensor in orthonormal axes with <span class=\"fl-inline\">v'_i=R_{ij}v_j</span>, summing repeated indices gives</p><span class=\"fl-display\">C'_{ijkl}=R_{ia}R_{jb}R_{kc}R_{ld}C_{abcd}.</span>"
+  "why": "<p>A Cartesian tensor must transform once for each free index. For a four-index tensor in orthonormal axes with <span class=\"fl-inline\">v'_i=R_{ij}v_j</span>, summing repeated indices gives</p><span class=\"fl-display\">C'_{ijkl}=R_{ia}R_{jb}R_{kc}R_{ld}C_{abcd}.</span>",
+  "other": {
+   "A": "<p>One factor transforms a vector. It would leave three tensor indices tied to the old axes.</p>",
+   "B": "<p>Even rank removes an overall sign under inversion. An ordinary rotation can still mix components.</p>",
+   "C": "<p>An infinitesimal angle multiplies combinations of existing components. Adding an angle would turn even the zero tensor into a nonzero array.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 12,
-  "why": "<p>A symmetric strain and symmetric stress each have six independent components. The response acts between two six-dimensional spaces. For a quadratic elastic energy its matrix of second derivatives is symmetric. Counting the diagonal and one triangle gives <span class=\"fl-inline\">6+6(5)/2=21</span>.</p>"
+  "why": "<p>A symmetric strain and symmetric stress each have six independent components. The response acts between two six-dimensional spaces. For a quadratic elastic energy its matrix of second derivatives is symmetric. Counting the diagonal and one triangle gives <span class=\"fl-inline\">6+6(5)/2=21</span>.</p>",
+  "other": {
+   "A": "<p>A general fourth-rank array in three dimensions has <span class=\"fl-inline\">3^4=81</span> entries before symmetries are imposed.</p>",
+   "B": "<p>There are three independent basis directions. The number 21 counts unordered pairs, with repetition, among six strain coordinates.</p>",
+   "D": "<p>Cubic symmetry would reduce the independent elastic constants further to three. The upper bound allows much lower symmetry.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Under inversion a polar electric field reverses while stress, with two spatial indices, is unchanged. In an inversion-symmetric crystal the same stress would then have to be both proportional to <span class=\"fl-inline\">\\mathbf E</span> and to <span class=\"fl-inline\">-\\mathbf E</span>. The linear coupling must vanish.</p>"
+  "why": "<p>Under inversion a polar electric field reverses while stress, with two spatial indices, is unchanged. In an inversion-symmetric crystal the same stress would then have to be both proportional to <span class=\"fl-inline\">\\mathbf E</span> and to <span class=\"fl-inline\">-\\mathbf E</span>. The linear coupling must vanish.</p>",
+  "other": {
+   "B": "<p>Crystals can sustain pressure, tension and shear. Inversion leaves a given stress unchanged even when it is nonzero.</p>",
+   "C": "<p>Material symmetry matters. A noncentrosymmetric crystal can support a polar third-rank coupling between stress and electric polarization.</p>",
+   "D": "<p>The field is a polar vector. Inverting the spatial axes reverses every component.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 13,
-  "why": "<p>In vacuum <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span> and <span class=\"fl-inline\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B</span>. Using <span class=\"fl-inline\">\\epsilon_0\\mu_0=1/c^2</span> gives <span class=\"fl-inline\">\\mathbf g=\\mathbf S/c^2</span>. The momentum follows the direction of energy transport.</p>"
+  "why": "<p>In vacuum <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span> and <span class=\"fl-inline\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B</span>. Using <span class=\"fl-inline\">\\epsilon_0\\mu_0=1/c^2</span> gives <span class=\"fl-inline\">\\mathbf g=\\mathbf S/c^2</span>. The momentum follows the direction of energy transport.</p>",
+  "other": {
+   "A": "<p>For radiation the energy flux has magnitude <span class=\"fl-inline\">cu</span> and momentum density has magnitude <span class=\"fl-inline\">u/c</span>. Multiplying by <span class=\"fl-inline\">c^2</span> reverses the conversion.</p>",
+   "B": "<p>The Poynting vector measures energy per area per time. Momentum per volume requires the SI conversion involving the speed of light.</p>",
+   "D": "<p>A traveling wave transfers momentum to an absorbing surface. Its energy flow gives a nonzero momentum density.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>In a local balance law, a spatial divergence measures the flux out through nearby faces. For fixed spatial momentum component <span class=\"fl-inline\">j</span>, <span class=\"fl-inline\">T^{ij}</span> describes its flow through a face normal to <span class=\"fl-inline\">i</span>. A beam along <span class=\"fl-inline\">x</span> carries <span class=\"fl-inline\">x</span> momentum through an <span class=\"fl-inline\">x</span> face.</p>"
+  "why": "<p>In a local balance law, a spatial divergence measures the flux out through nearby faces. For fixed spatial momentum component <span class=\"fl-inline\">j</span>, <span class=\"fl-inline\">T^{ij}</span> describes its flow through a face normal to <span class=\"fl-inline\">i</span>. A beam along <span class=\"fl-inline\">x</span> carries <span class=\"fl-inline\">x</span> momentum through an <span class=\"fl-inline\">x</span> face.</p>",
+  "other": {
+   "A": "<p>Each entry predicts measurable momentum transport across an oriented surface, including the pressure of radiation.</p>",
+   "B": "<p>Charge density belongs to the electric four-current. An uncharged radiation field can carry momentum.</p>",
+   "C": "<p>Momentum can cross a surface in a uniform plane wave with no temperature gradient or material medium.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The spatial stress has terms <span class=\"fl-inline\">E_iE_j</span>, <span class=\"fl-inline\">B_iB_j</span> and <span class=\"fl-inline\">\\delta_{ij}</span>, all unchanged on interchanging the indices. For the time-space components the identity <span class=\"fl-inline\">\\mathbf S=c^2\\mathbf g</span> gives <span class=\"fl-inline\">S_i/c=cg_i</span>. These facts establish symmetry of the vacuum field tensor of energy and momentum.</p>"
+  "why": "<p>The spatial stress has terms <span class=\"fl-inline\">E_iE_j</span>, <span class=\"fl-inline\">B_iB_j</span> and <span class=\"fl-inline\">\\delta_{ij}</span>, all unchanged on interchanging the indices. For the time-space components the identity <span class=\"fl-inline\">\\mathbf S=c^2\\mathbf g</span> gives <span class=\"fl-inline\">S_i/c=cg_i</span>. These facts establish symmetry of the vacuum field tensor of energy and momentum.</p>",
+  "other": {
+   "B": "<p>The antisymmetric electromagnetic field tensor itself is a counterexample. Index count alone gives no exchange symmetry.</p>",
+   "C": "<p>Three electric components contribute products such as <span class=\"fl-inline\">E_xE_y</span>. Exchanging the factors leaves each product unchanged.</p>",
+   "D": "<p>Magnetic contributions have the same symmetric product structure as electric ones. A traveling wave has both fields.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 14,
-  "why": "<p>With <span class=\"fl-inline\">f_i</span> the force on matter per volume, Maxwell traction gives <span class=\"fl-inline\">f_i=\\partial_j\\sigma^M_{ij}-\\partial_t g_i</span>. The field momentum law is <span class=\"fl-inline\">\\partial_tg_i+\\partial_j T^{ji}=-f_i</span>. Moving the stress divergence to the flux side gives <span class=\"fl-inline\">T^{ij}=-\\sigma^M_{ij}</span> by stress symmetry. In changing fields the time derivative is essential.</p>"
+  "why": "<p>With <span class=\"fl-inline\">f_i</span> the force on matter per volume, Maxwell traction gives <span class=\"fl-inline\">f_i=\\partial_j\\sigma^M_{ij}-\\partial_t g_i</span>. The field momentum law is <span class=\"fl-inline\">\\partial_tg_i+\\partial_j T^{ji}=-f_i</span>. Moving the stress divergence to the flux side gives <span class=\"fl-inline\">T^{ij}=-\\sigma^M_{ij}</span> by stress symmetry. In changing fields the time derivative is essential.</p>",
+  "other": {
+   "A": "<p>The first index can select a particular component of the force. The minus sign accounts for which side of the balance carries that transfer.</p>",
+   "C": "<p>Along a propagating plane wave the outward longitudinal momentum flux is positive. Component values depend on the field.</p>",
+   "D": "<p>The sign follows from the definitions of traction and flux. Changing units rescales values without reversing the surface orientation.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Without exchange with matter each energy or momentum component obeys a local continuity law. In the sum <span class=\"fl-inline\">\\partial_\\mu T^{\\mu\\nu}</span> the time term tracks density change and the spatial terms track flux. Their sum vanishes even for a wave carrying nonzero energy and momentum.</p>"
+  "why": "<p>Without exchange with matter each energy or momentum component obeys a local continuity law. In the sum <span class=\"fl-inline\">\\partial_\\mu T^{\\mu\\nu}</span> the time term tracks density change and the spatial terms track flux. Their sum vanishes even for a wave carrying nonzero energy and momentum.</p>",
+  "other": {
+   "B": "<p>A radiation pulse crossing empty space carries nonzero energy and momentum while obeying the source-free conservation law.</p>",
+   "C": "<p>A nonzero divergence would describe a local source or sink of four-momentum. A bare number also lacks the needed units.</p>",
+   "D": "<p>The free index can take any of four values. The three spatial choices each give a momentum balance.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "D",
