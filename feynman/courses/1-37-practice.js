@@ -709,21 +709,21 @@ Feynman.add('1-37', 'practice', {
    "id": "FRQ-16",
    "page": 17,
    "title": "Numerical uncertainty",
-   "prompt": "<p>An electron state has <i>Δ x=0.20 nm</i>.</p><p><b>(a) (3 points)</b> Calculate the minimum <i>Δ p<sub>x</sub></i>.</p><p><b>(b) (3 points)</b> Compare it with momentum <i>m<sub>e</sub>v</i> at <i>v=1.0×10<sup>6</sup> m s<sup>−1</sup></i>.</p><p><b>(c) (3 points)</b> Explain what the standard deviations mean operationally.</p><p><b>(d) (3 points)</b> State why the relation is not merely instrument carelessness.</p>",
+   "prompt": "<p>An electron state has transverse position standard deviation <span class=\"fl-inline\">\\Delta x=0.20\\,\\mathrm{nm}</span>.</p><p><b>(a) (3 points)</b> Calculate the minimum <span class=\"fl-inline\">\\Delta p_x</span>.</p><p><b>(b) (3 points)</b> Compare it with the longitudinal momentum <span class=\"fl-inline\">m_ev</span> for <span class=\"fl-inline\">v=1.0\\times10^6\\,\\mathrm{m/s}</span>.</p><p><b>(c) (3 points)</b> Describe how to estimate both standard deviations operationally.</p><p><b>(d) (3 points)</b> Explain why perfect instruments would still leave a lower bound.</p>",
    "section": "8"
   },
   {
    "id": "FRQ-17",
    "page": 17,
    "title": "Aperture localization",
-   "prompt": "<p>A beam passes through a slit of characteristic width <i>a</i>.</p><p><b>(a) (3 points)</b> Explain why localization scale is of order <i>a</i>.</p><p><b>(b) (3 points)</b> Use uncertainty to estimate transverse momentum spread.</p><p><b>(c) (3 points)</b> Relate this to diffraction angle for longitudinal momentum <i>p</i>.</p><p><b>(d) (3 points)</b> Explain the role of order-one constants and width definitions.</p>",
+   "prompt": "<p>A beam with longitudinal momentum <span class=\"fl-inline\">p</span> passes through a slit of characteristic width <span class=\"fl-inline\">a</span>. Use a smooth transmitted profile with finite variances for the uncertainty estimate. Compare it with an ideal sharp rectangular aperture in part (d).</p><p><b>(a) (3 points)</b> Explain why localization scale is of order <i>a</i>.</p><p><b>(b) (3 points)</b> Use uncertainty to estimate transverse momentum spread.</p><p><b>(c) (3 points)</b> Relate this to diffraction angle for longitudinal momentum <i>p</i>.</p><p><b>(d) (3 points)</b> Explain the role of order-one constants and width definitions.</p>",
    "section": "8"
   },
   {
    "id": "FRQ-18",
    "page": 17,
    "title": "Movable slit plate",
-   "prompt": "<p>Path discrimination requires plate momentum spread no larger than <i>5.0×10<sup>−29</sup> kg m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the plate's minimum position uncertainty.</p><p><b>(b) (3 points)</b> Explain how recoil could reveal the path.</p><p><b>(c) (3 points)</b> Explain how plate-position uncertainty shifts or randomizes fringes.</p><p><b>(d) (3 points)</b> Explain the opposite clamped-plate limit.</p>",
+   "prompt": "<p>To discriminate two paths by recoil, a movable slit plate must have initial momentum standard deviation <span class=\"fl-inline\">\\Delta P\\le5.0\\times10^{-29}\\,\\mathrm{kg\\,m/s}</span>. Use <span class=\"fl-inline\">\\hbar\\simeq1.055\\times10^{-34}\\,\\mathrm{J\\,s}</span>.</p><p><b>(a) (3 points)</b> Calculate the plate's minimum position uncertainty.</p><p><b>(b) (3 points)</b> Explain how recoil could reveal the path.</p><p><b>(c) (3 points)</b> Explain how plate-position uncertainty shifts or randomizes fringes.</p><p><b>(d) (3 points)</b> Explain the opposite clamped-plate limit.</p>",
    "section": "8"
   },
   {
