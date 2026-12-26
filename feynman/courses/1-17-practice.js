@@ -495,31 +495,31 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>How should the invariant mass of a multi-particle system be calculated?</p>",
+   "prompt": "<p>Given the energies and three-momenta of several particles measured in one inertial frame, how do you find their system invariant mass?</p>",
    "choices": [
-    "Add individual invariant masses regardless of motion.",
-    "Average constituent energies and momenta.",
-    "Add energy magnitudes and subtract momentum magnitudes separately.",
-    "Sum all four-momenta first, then take the Minkowski norm."
+    "Add all the individual invariant masses regardless of motion.",
+    "Average the four-momenta, then take the norm and divide by <span class=\"fl-inline\">c</span>.",
+    "Sum the energies and use the sum of the momentum magnitudes as the total momentum magnitude.",
+    "Add the four-momenta component by component, then use the squared norm of that sum."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Two <i>2.00 MeV</i> photons move in opposite directions. What is their system invariant mass?</p>",
+   "prompt": "<p>Two photons of energy <span class=\"fl-inline\">2.00\\,\\mathrm{MeV}</span> each travel in opposite directions. What is the invariant mass of the pair?</p>",
    "choices": [
-    "<i>0</i>",
-    "<i>2.00 MeV/c<sup>2</sup></i>",
-    "<i>2.83 MeV/c<sup>2</sup></i>",
-    "<i>4.00 MeV/c<sup>2</sup></i>"
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">2.00\\,\\mathrm{MeV}/c^2</span>",
+    "<span class=\"fl-inline\">2.83\\,\\mathrm{MeV}/c^2</span>",
+    "<span class=\"fl-inline\">4.00\\,\\mathrm{MeV}/c^2</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Why do perfectly parallel photons have no center-of-momentum rest frame?</p>",
+   "prompt": "<p>Why is there no inertial center-of-momentum frame for positive-energy photons traveling in exactly the same direction?</p>",
    "choices": [
     "Their total energy is zero.",
     "Their individual momenta cancel.",
@@ -531,24 +531,24 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>For a timelike system with total energy <i>E</i> and momentum <b><i>P</i></b>, what is its center-of-momentum velocity?</p>",
+   "prompt": "<p>A system has positive energy <span class=\"fl-inline\">E</span> and momentum <span class=\"fl-inline\">\\mathbf P</span> with <span class=\"fl-inline\">E&gt;c|\\mathbf P|</span>. What velocity relative to the laboratory makes the total spatial momentum vanish?</p>",
    "choices": [
-    "<b><i>V</i></b><i><sub>CM</sub>=c<sup>2</sup></i><b><i>P</i></b><i>/E</i>",
-    "<b><i>V</i></b><i><sub>CM</sub>=E</i><b><i>P</i></b><i>/c<sup>2</sup></i>",
-    "<b><i>V</i></b><i><sub>CM</sub>=cE/|</i><b><i>P</i></b><i>|</i>",
-    "<b><i>V</i></b><i><sub>CM</sub>=</i><b><i>P</i></b><i>/(Ec<sup>2</sup>)</i>"
+    "<span class=\"fl-inline\">\\mathbf V_{\\rm CM}=c^2\\mathbf P/E</span>",
+    "<span class=\"fl-inline\">\\mathbf V_{\\rm CM}=E\\mathbf P/c^2</span>",
+    "<span class=\"fl-inline\">\\mathbf V_{\\rm CM}=-c^2\\mathbf P/E</span>",
+    "<span class=\"fl-inline\">\\mathbf V_{\\rm CM}=\\mathbf P/(Ec^2)</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>For a projectile of total energy <i>E<sub>b</sub></i> hitting an equal mass <i>m</i> at rest, which fixed-target relation is correct?</p>",
+   "prompt": "<p>A projectile with rest mass <span class=\"fl-inline\">m</span> and total lab energy <span class=\"fl-inline\">E_b&gt;mc^2</span> strikes a stationary target of the same mass. Which expression gives their squared center-of-momentum energy?</p>",
    "choices": [
-    "<i>E<sub>CM</sub><sup>2</sup>=2m<sup>2</sup>c<sup>4</sup>+2mc<sup>2</sup>E<sub>b</sub></i>",
-    "<i>E<sub>CM</sub>=E<sub>b</sub>+mc<sup>2</sup></i>",
-    "<i>E<sub>CM</sub><sup>2</sup>=E<sub>b</sub> <sup>2</sup>-m<sup>2</sup>c<sup>4</sup></i>",
-    "<i>E<sub>CM</sub>=2E<sub>b</sub></i>"
+    "<span class=\"fl-inline\">E_{\\rm CM}^2=2m^2c^4+2mc^2E_b</span>",
+    "<span class=\"fl-inline\">E_{\\rm CM}^2=(E_b+mc^2)^2</span>",
+    "<span class=\"fl-inline\">E_{\\rm CM}^2=E_b^2-m^2c^4</span>",
+    "<span class=\"fl-inline\">E_{\\rm CM}^2=4E_b^2</span>"
    ],
    "section": "5"
   },

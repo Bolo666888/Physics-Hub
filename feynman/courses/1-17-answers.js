@@ -412,11 +412,11 @@ Feynman.add('1-17', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 13,
-  "why": "<p><span class=\"fl-inline\">P^\\mu_{\\rm tot}=\\sum_i p_i^\\mu</span>, followed by <i>M<sup>2</sup>c<sup>2</sup>=P<sub>tot</sub><sup>2</sup></i>.</p><p><b>Diagnostic note.</b> The order of operations is essential: norm of a sum is not the sum of norms.</p>",
+  "why": "<p>In the same frame form the two totals <span class=\"fl-inline\">E=\\sum_i E_i</span> and <span class=\"fl-inline\">\\mathbf P=\\sum_i\\mathbf p_i</span>. The system mass follows from</p><span class=\"fl-display\">M^2c^4=E^2-c^2|\\mathbf P|^2.</span><p>For a timelike total, the frame with <span class=\"fl-inline\">\\mathbf P'=\\mathbf0</span> gives <span class=\"fl-inline\">Mc^2=E'</span>. That includes all constituent energies in this frame, including the energy of relative motion.</p>",
   "other": {
-   "A": "<p>Relative kinetic and binding energy make system mass nonadditive.</p>",
-   "B": "<p>Averaging destroys the extensive total four-momentum.</p>",
-   "C": "<p>Momentum is a vector, so magnitudes cannot be substituted for component sums.</p>"
+   "A": "<p>This omits the relative kinetic energy present even in the system's center-of-momentum frame. Two opposite photons already give a counterexample.</p>",
+   "B": "<p>The average carries only <span class=\"fl-inline\">1/N</span> of each total component for <span class=\"fl-inline\">N</span> particles. Even <span class=\"fl-inline\">N</span> identical particles at rest would give just one particle's mass.</p>",
+   "C": "<p>Two particles traveling in opposite directions can have momenta that cancel. Adding magnitudes gives a spurious total momentum.</p>"
   }
  },
  "MCQ-43": {
@@ -424,19 +424,19 @@ Feynman.add('1-17', 'answers', {
   "page": 13,
   "why": "<p>Each photon has momentum magnitude <span class=\"fl-inline\">2.00\\,\\mathrm{MeV}/c</span>. The opposite directions give total momentum zero, so the original frame is the center-of-momentum frame.</p><span class=\"fl-display\">Mc^2=E_1+E_2=4.00\\,\\mathrm{MeV}.</span><p>Thus <span class=\"fl-inline\">M=4.00\\,\\mathrm{MeV}/c^2</span>. Parallel photons with these same energies would instead have <span class=\"fl-inline\">|\\mathbf P|c=E_1+E_2</span> and zero system mass.</p>",
   "other": {
-   "A": "<p>Opposite photon momenta cancel, leaving a timelike total four-vector.</p>",
-   "B": "<p>This accounts for only one photon energy.</p>",
-   "C": "<p>It resembles quadrature addition of energies rather than four-vector addition.</p>"
+   "A": "<p>Each photon has zero invariant mass, but squaring the sum of their four-momenta adds a nonzero cross term for opposite directions.</p>",
+   "B": "<p>The momenta cancel while both energy components are positive. Counting only one energy loses half the rest energy of the pair.</p>",
+   "C": "<p>This would follow for perpendicular photons, whose total spatial momentum has nonzero magnitude. The given opposite momenta cancel exactly.</p>"
   }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The system satisfies <i>Pc=E</i>, so <i>V<sub>CM</sub>=c<sup>2</sup>P/E=c</i>, which no inertial frame can attain.</p><p><b>Diagnostic note.</b> Nonparallel photon momenta usually yield positive system invariant mass and a valid center-of-momentum frame.</p>",
+  "why": "<p>Along their common direction the total momentum has magnitude <span class=\"fl-inline\">P=\\sum_i E_i/c=E/c</span>. Try a boost in that direction.</p><span class=\"fl-display\">P'=\\gamma_V\\left(P-\\frac{VE}{c^2}\\right)</span><span class=\"fl-display\">=\\gamma_V\\frac Ec(1-V/c)</span><p>For <span class=\"fl-inline\">V&lt;c</span> this stays positive. With two different propagation directions the strict triangle inequality gives <span class=\"fl-inline\">|\\mathbf P|c&lt;E</span>, yielding a timelike total with a center-of-momentum frame.</p>",
   "other": {
-   "A": "<p>Their energies add to a positive value.</p>",
-   "B": "<p>Parallel momenta add rather than cancel.</p>",
-   "D": "<p>Photon energy and momentum transform normally as a null four-vector.</p>"
+   "A": "<p>Every photon contributes positive energy. Their energies add even when their individual invariant masses vanish.</p>",
+   "B": "<p>Co-directed momenta add in magnitude. Cancellation would instead require photons pointing in other directions.</p>",
+   "D": "<p>Photon energy and momentum both change under a boost. Their null relation <span class=\"fl-inline\">E=pc</span> persists in every inertial frame.</p>"
   }
  },
  "MCQ-45": {
@@ -444,19 +444,19 @@ Feynman.add('1-17', 'answers', {
   "page": 14,
   "why": "<p>Choose the boost along the total spatial momentum. It must make the transformed longitudinal momentum vanish.</p><span class=\"fl-display\">0=\\gamma_V(|\\mathbf P|-VE/c^2)</span><span class=\"fl-display\">\\mathbf V_{\\rm CM}=\\frac{c^2\\mathbf P}{E}.</span><p>The timelike condition <span class=\"fl-inline\">|\\mathbf P|c&lt;E</span> ensures this speed is below <span class=\"fl-inline\">c</span>. If <span class=\"fl-inline\">\\mathbf P=\\mathbf0</span>, no boost is needed.</p>",
   "other": {
-   "B": "<p>It has incorrect dimensions.</p>",
-   "C": "<p>It is essentially reciprocal and exceeds <i>c</i> for a timelike system.</p>",
-   "D": "<p>Its powers of <i>c</i> are inverted.</p>"
+   "B": "<p><span class=\"fl-inline\">E/c^2</span> has units of mass. Multiplying by momentum gives mass squared times speed, while dividing momentum by that mass gives velocity.</p>",
+   "C": "<p>A boost against the total momentum increases its forward component. The observer must move along the momentum to cancel it.</p>",
+   "D": "<p>Since <span class=\"fl-inline\">|\\mathbf P|/E</span> has units of inverse speed, dividing again by <span class=\"fl-inline\">c^2</span> gives inverse speed cubed. Multiplication by <span class=\"fl-inline\">c^2</span> is needed.</p>"
   }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The stationary particle contributes energy <span class=\"fl-inline\">mc^2</span> and zero momentum. Subtract the squared momentum term from the square of the combined energy.</p><span class=\"fl-display\">E_{\\rm CM}^2=(E_b+mc^2)^2-p_b^2c^2.</span><p>Use the projectile's mass shell <span class=\"fl-inline\">E_b^2-p_b^2c^2=m^2c^4</span> to obtain</p><span class=\"fl-display\">E_{\\rm CM}^2=2m^2c^4+2mc^2 E_b.</span><p>At high energy the available center-of-momentum energy grows only as <span class=\"fl-inline\">\\sqrt{E_b}</span> because the system carries forward momentum.</p>",
+  "why": "<p>Sum the laboratory energies and vector momenta. In this setup <span class=\"fl-inline\">E_{\\rm lab}=E_b+mc^2</span> and <span class=\"fl-inline\">\\mathbf P_{\\rm lab}=\\mathbf p_b</span>. Use the projectile identity <span class=\"fl-inline\">E_b^2-p_b^2c^2=m^2c^4</span> when expanding the invariant.</p><span class=\"fl-display\">E_{\\rm CM}^2=(E_b+mc^2)^2-p_b^2c^2.</span><span class=\"fl-display\">E_{\\rm CM}^2=2m^2c^4+2mc^2 E_b.</span><p>For example, at <span class=\"fl-inline\">E_b=7mc^2</span> the squared invariant is <span class=\"fl-inline\">16m^2c^4</span>, so <span class=\"fl-inline\">E_{\\rm CM}=4mc^2</span>. Two colliding beams with that same energy per particle would have <span class=\"fl-inline\">E_{\\rm CM}=14mc^2</span>. At high projectile energy the fixed-target result grows as <span class=\"fl-inline\">\\sqrt{E_b}</span> because much of the lab energy is associated with forward motion.</p>",
   "other": {
-   "B": "<p>This is laboratory total energy, not center-of-momentum energy.</p>",
-   "C": "<p>It omits the target cross term and has the wrong structure.</p>",
-   "D": "<p>This would describe neither a fixed-target nor a symmetric collider setup.</p>"
+   "B": "<p>This squares the total lab energy without removing the effect of the beam momentum. The fixed-target system carries nonzero momentum in the lab.</p>",
+   "C": "<p>This equals <span class=\"fl-inline\">p_b^2c^2</span> for the projectile alone. It goes to zero when the beam slows to rest, even though both masses retain their rest energy.</p>",
+   "D": "<p>Two equal counterpropagating beams each of energy <span class=\"fl-inline\">E_b</span> have zero total momentum and <span class=\"fl-inline\">E_{\\rm CM}=2E_b</span>. Here the target contributes only <span class=\"fl-inline\">mc^2</span> in the laboratory and none of the projectile's momentum is canceled.</p>"
   }
  },
  "MCQ-47": {
