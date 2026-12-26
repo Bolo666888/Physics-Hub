@@ -120,11 +120,11 @@ Feynman.add('2-24', 'lessons', [
     "body": "<p>Why does a hollow guide refuse to transmit a mode below a definite frequency? The transverse boundary consumes a fixed part of the total wave-number budget. Only when the free-space wave number exceeds the transverse eigenvalue can the remaining axial propagation constant be real. Below that point the field is evanescent rather than a power-carrying traveling mode.</p>"
    },
    {
-    "body": "<p>For a selected mode with transverse eigenvalue <i>k<sub>c</sub></i>, define cutoff angular frequency <i>ω<sub>c</sub>=ck<sub>c</sub></i>. In a uniform ideal guide the axial constant is <i>β=√(ω<sup>2</sup>/c<sup>2</sup>-k<sub>c</sub><sup>2</sup>)</i>. Choose the branch that carries or decays energy away from a source. At exact cutoff the ideal axial wavelength diverges.</p><span class=\"fl-display\">\\omega _c=ck_c,\\quad\\beta =\\sqrt{\\frac{\\omega ^2}{c^2}-k_c^2}</span>",
+    "body": "<p>For a specified transverse pattern, let <span class=\"fl-inline\">k_c</span> be its fixed transverse wave number. It sets the minimum angular frequency for an oscillatory axial dependence in a perfectly conducting vacuum guide.</p><span class=\"fl-display\">\\omega _c=ck_c,\\quad\\beta =\\sqrt{\\frac{\\omega ^2}{c^2}-k_c^2}</span><p>Use the factor <span class=\"fl-inline\">e^{i\\beta z-i\\omega t}</span>. For propagation along <span class=\"fl-inline\">+z</span> choose the positive real root above cutoff. For a semi-infinite guide extending to <span class=\"fl-inline\">+z</span> below cutoff choose the positive imaginary root, so the field decays with distance. At exact cutoff <span class=\"fl-inline\">\\beta=0</span> and the axial wavelength tends to infinity.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert the separated spatial dependence into the wave equation. The total squared wave number equals the sum of transverse and axial squared components. Above cutoff, the difference is positive and axial phase oscillates. Below cutoff, write <i>β=iα</i>; the field changes exponentially with distance rather than carrying steady power through an infinite uniform guide. For TE10, <i>k<sub>c</sub>=π/a</i> and ordinary cutoff frequency is <i>c/(2a)</i>.</p>",
+    "body": "<p>For <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> the wall separation fixes <span class=\"fl-inline\">k_c=\\pi/a</span>. Thus <span class=\"fl-inline\">f_c=c/(2a)</span>. Below cutoff put <span class=\"fl-inline\">\\beta=i\\alpha</span>, where</p><span class=\"fl-display\">\\alpha=\\sqrt{k_c^2-\\omega^2/c^2},\\qquad e^{i\\beta z}=e^{-\\alpha z}.</span><p>An oscillating field still penetrates the entrance region. For the electric component <span class=\"fl-inline\">E_y</span> of this mode, the magnetic component <span class=\"fl-inline\">B_x=-i\\alpha E_y/\\omega</span> is in quadrature. Using peak phasors, the time-averaged axial flux is</p><span class=\"fl-display\">\\langle S_z\\rangle=-\\frac{1}{2\\mu_0}\\operatorname{Re}(E_y B_x^*)=0.</span><p>This result applies to a <b>single</b> decaying solution. In a finite section both exponential solutions can be needed to meet the boundary conditions at the two ends.</p>",
     "heading": "Derivation"
    },
    {
@@ -158,6 +158,17 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Over 20 mm the field amplitude falls by <span class=\"fl-inline\">e^{-2}</span>. A square-law reading falls by <span class=\"fl-inline\">e^{-4}\\simeq0.0183</span>. A single decaying evanescent mode in an ideal semi-infinite guide has zero time-averaged axial power flow. Detecting local field strength is therefore different from measuring through power.</p>"
+   },
+   {
+    "heading": "Worked Example · Power across a short below-cutoff section",
+    "kind": "example",
+    "body": "<p>A finite section has axial electric amplitude <span class=\"fl-inline\">E_y(z)=F e^{-\\alpha z}+G e^{\\alpha z}</span> at a chosen transverse position. Both terms have the same transverse pattern. How can their combination carry nonzero mean axial power when either term alone carries none?</p><p><b>Solution.</b> With time factor <span class=\"fl-inline\">e^{-i\\omega t}</span>, Faraday’s law gives</p><span class=\"fl-display\">B_x=\\frac{i}{\\omega}\\partial_zE_y=\\frac{i\\alpha}{\\omega}(-F e^{-\\alpha z}+G e^{\\alpha z}).</span><p>In <span class=\"fl-inline\">E_y B_x^*</span> the terms proportional to <span class=\"fl-inline\">|F|^2</span> and <span class=\"fl-inline\">|G|^2</span> are imaginary. The two mixed terms have opposite exponential factors that cancel. Taking the real part in the power formula yields</p><span class=\"fl-display\">\\langle S_z\\rangle=\\frac{\\alpha}{\\mu_0\\omega}\\operatorname{Im}(F^*G).</span><p>A relative phase can therefore support energy transfer across the short section. The growing term is allowed over a finite length. Its coefficient is fixed by matching fields at the far end.</p>"
+   },
+   {
+    "heading": "Self-check · Change the relative phase",
+    "kind": "check",
+    "body": "<p>At <span class=\"fl-inline\">z=0</span> take <span class=\"fl-inline\">F=E_0</span> real and <span class=\"fl-inline\">G=iE_0/4</span>. In which direction does the mean power flow? What if <span class=\"fl-inline\">G</span> is replaced by <span class=\"fl-inline\">E_0/4</span>?</p>",
+    "answer": "<p>In the first case the product <span class=\"fl-inline\">F^*G=iE_0^2/4</span> has positive imaginary part, so</p><span class=\"fl-display\">\\langle S_z\\rangle=\\frac{\\alpha E_0^2}{4\\mu_0\\omega}&gt;0.</span><p>With both amplitudes real the imaginary part vanishes. The field can still be large locally, but the two solutions no longer combine to give a nonzero mean axial flux.</p>"
    }
   ]
  },
@@ -170,11 +181,11 @@ Feynman.add('2-24', 'lessons', [
     "body": "<p>What moves faster than light in a guide, and what does not? The axial phase of a monochromatic pattern has phase velocity greater than <i>c</i>, while a narrowband envelope, energy, and information move with group velocity below <i>c</i>. Their product equals <i>c<sup>2</sup></i> in an empty ideal guide because transverse wave number remains fixed for one mode.</p>"
    },
    {
-    "body": "<p>Use the modal dispersion relation <i>ω<sup>2</sup>=c<sup>2</sup>(β<sup>2</sup>+k<sub>c</sub><sup>2</sup>)</i>. Define axial phase velocity <i>v<sub>p</sub>=ω/β</i> and group velocity <i>v<sub>g</sub>=dω/dβ</i>. The group interpretation assumes a narrow band within one mode and away from abrupt features where loss or mode conversion dominates.</p><span class=\"fl-display\">v_p=\\frac\\omega \\beta &gt;c,\\quad v_g=\\frac{d\\omega }{d\\beta }=\\frac{c^2\\beta }\\omega &lt;c,\\quad v_pv_g=c^2</span>",
+    "body": "<p>For one propagating mode in a uniform vacuum guide, <span class=\"fl-inline\">\\omega^2=c^2(\\beta^2+k_c^2)</span>. A phase crest satisfies <span class=\"fl-inline\">\\beta z-\\omega t=\\text{constant}</span>. The beat envelope of two nearby frequencies instead follows <span class=\"fl-inline\">\\Delta\\beta\\,z-\\Delta\\omega\\,t=\\text{constant}</span>. In the limit of small frequency separation this gives</p><span class=\"fl-display\">v_p=\\frac\\omega \\beta &gt;c,\\quad v_g=\\frac{d\\omega }{d\\beta }=\\frac{c^2\\beta }\\omega &lt;c,\\quad v_pv_g=c^2</span><p>Here <span class=\"fl-inline\">k_c&gt;0</span> and <span class=\"fl-inline\">\\omega&gt;\\omega_c</span>. The group speed describes a narrow envelope within a single mode, away from sharp changes in attenuation and coupling.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Differentiate the dispersion relation at fixed transverse eigenvalue. The derivative gives group speed. Since the total wave number exceeds its axial component, dividing angular frequency by axial component gives phase speed greater than the vacuum wave speed. Multiplying the two expressions cancels frequency and propagation constant. Near cutoff the axial constant tends to zero, making phase velocity diverge while group velocity tends to zero.</p>",
+    "body": "<p>Hold the transverse pattern fixed as frequency changes. Differentiating the dispersion equation gives <span class=\"fl-inline\">2\\omega\\,d\\omega=2c^2\\beta\\,d\\beta</span>. Express the two speeds in terms of the ratio <span class=\"fl-inline\">\\omega_c/\\omega</span>.</p><span class=\"fl-display\">v_g=c\\sqrt{1-\\frac{\\omega_c^2}{\\omega^2}},\\qquad v_p=\\frac{c}{\\sqrt{1-\\omega_c^2/\\omega^2}}</span><p>The reciprocal factors cancel in the product. Close to cutoff <span class=\"fl-inline\">v_g</span> is small while <span class=\"fl-inline\">v_p</span> is large. Far above cutoff both approach <span class=\"fl-inline\">c</span>. The arrival time of a narrow packet over length <span class=\"fl-inline\">L</span> is <span class=\"fl-inline\">L/v_g</span>. Components of a broadband pulse can acquire appreciably different delays, distorting its envelope.</p>",
     "heading": "Derivation"
    },
    {
@@ -208,6 +219,12 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Since <span class=\"fl-inline\">v_pv_g=c^2</span>, the lower-frequency packet has the larger phase velocity, about <span class=\"fl-inline\">1.67c</span> versus <span class=\"fl-inline\">1.25c</span>. Following a crest would reverse the predicted order. The envelope forms through interference over a range of frequencies and moves with <span class=\"fl-inline\">d\\omega/d\\beta</span> in this narrow-band limit.</p>"
+   },
+   {
+    "heading": "Self-check · Infer the cutoff from a delay",
+    "kind": "check",
+    "body": "<p>A narrow <span class=\"fl-inline\">10.0\\,\\mathrm{GHz}</span> pulse takes <span class=\"fl-inline\">25.0\\,\\mathrm{ns}</span> to cross <span class=\"fl-inline\">6.0\\,\\mathrm m</span> in a single mode of an empty guide. Neglect launch and detection delays. Find the cutoff frequency and guided wavelength using <span class=\"fl-inline\">c=3.0\\times10^8\\,\\mathrm{m/s}</span>.</p>",
+    "answer": "<p>The measured group speed is <span class=\"fl-inline\">2.40\\times10^8\\,\\mathrm{m/s}=0.80c</span>. Inverting the dispersion relation,</p><span class=\"fl-display\">f_c=f\\sqrt{1-(v_g/c)^2}=6.0\\,\\mathrm{GHz}.</span><p>The phase speed is <span class=\"fl-inline\">c^2/v_g=1.25c</span>, so <span class=\"fl-inline\">\\lambda_g=v_p/f=37.5\\,\\mathrm{mm}</span>. Using the measured group speed in the wavelength formula would give <span class=\"fl-inline\">24\\,\\mathrm{mm}</span>.</p>"
    }
   ]
  },
