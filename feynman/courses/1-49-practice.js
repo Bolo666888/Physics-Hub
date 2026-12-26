@@ -272,7 +272,7 @@ Feynman.add('1-49', 'practice', {
     "<span class=\"fl-inline\">\\cos(n\\pi x/a)+\\cos(m\\pi y/b)</span>",
     "<span class=\"fl-inline\">\\sin(n\\pi xy/(ab))</span>",
     "<span class=\"fl-inline\">\\sin(n\\pi x/a)\\sin(m\\pi y/b)</span>",
-    "a time function only"
+    "<span class=\"fl-inline\">\\sin(n\\pi x/a)+\\sin(m\\pi y/b)</span>"
    ],
    "section": "3"
   },
@@ -363,12 +363,12 @@ Feynman.add('1-49', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Vowel quality is influenced by cavity modes because the vocal tract</p>",
+   "prompt": "<p>Two sustained vowels can have the same vocal-fold frequency but different spectra. In a linear acoustic model, how does the vocal tract produce that difference?</p>",
    "choices": [
-    "sets every vocal-cord frequency to zero",
-    "removes all overtones equally",
-    "changes sound into light",
-    "selectively enhances source harmonics near its resonances"
+    "It shifts each source harmonic to the closest cavity frequency.",
+    "It increases all harmonics by the same amplitude factor.",
+    "It transmits only the fundamental of the source.",
+    "It selectively enhances source harmonics near its resonances."
    ],
    "section": "3"
   },
@@ -560,7 +560,7 @@ Feynman.add('1-49', 'practice', {
     "negative displacement is forbidden",
     "eigenvectors have arbitrary overall scale and sign",
     "frequency also changes sign physically",
-    "the stiffness matrix disappears"
+    "the stiffness matrix is replaced by <span class=\"fl-inline\">-K</span>"
    ],
    "section": "5"
   },
@@ -570,7 +570,7 @@ Feynman.add('1-49', 'practice', {
    "prompt": "<p>A point force drives a string transversely. Where should it be applied to give zero direct coupling to a particular ideal mode?</p>",
    "choices": [
     "at an antinode of that mode",
-    "at every point equally",
+    "at a point where the mode has its largest spatial slope",
     "anywhere if the drive frequency matches the mode",
     "at a node of that mode"
    ],

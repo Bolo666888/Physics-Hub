@@ -226,7 +226,7 @@ Feynman.add('1-49', 'answers', {
   "other": {
    "A": "<p>Cosines do not vanish at the zero-coordinate edges and a sum does not enforce all four.</p>",
    "B": "<p>This does not generally vanish on both far edges with independent indices.</p>",
-   "D": "<p>Boundary conditions require spatial structure.</p>"
+   "D": "<p>At <span class=\"fl-inline\">x=0</span> the first sine vanishes but the second generally survives. The whole edge has to remain fixed for every <span class=\"fl-inline\">y</span>.</p>"
   }
  },
  "MCQ-24": {
@@ -265,8 +265,8 @@ Feynman.add('1-49', 'answers', {
   "why": "<p>For a square of side <span class=\"fl-inline\">a</span>, both index pairs give</p><span class=\"fl-display\">\\omega=\\frac{\\pi c}{a}\\sqrt{1^2+2^2}=\\frac{\\pi c\\sqrt5}{a}.</span><p>One mode has a horizontal midline node and the other has a vertical one. Independent mode shapes sharing a frequency are called degenerate.</p>",
   "other": {
    "A": "<p>They are distinct shapes despite equal frequency.</p>",
-   "C": "<p>Their frequencies are equal.</p>",
-   "D": "<p>Both satisfy all fixed boundaries.</p>"
+   "C": "<p>An octave would require one frequency to be twice the other. Both modes have squared wave number <span class=\"fl-inline\">5\\pi^2/a^2</span> on the square.</p>",
+   "D": "<p>Each index is a positive integer. Swapping the two sine factors still makes the displacement vanish on all four edges.</p>"
   }
  },
  "MCQ-28": {
@@ -294,7 +294,7 @@ Feynman.add('1-49', 'answers', {
   "page": 10,
   "why": "<p>In a fixed cavity the geometry and boundary conditions select the allowed <span class=\"fl-inline\">k_j</span>. For a uniform nondispersive medium each nonzero resonance has <span class=\"fl-inline\">f_j=ck_j/(2\\pi)</span>. Doubling <span class=\"fl-inline\">c</span> therefore doubles all those frequencies and leaves their ratios unchanged.</p>",
   "other": {
-   "B": "<p>This reverses the speed dependence.</p>",
+   "B": "<p>The period halves when sound traverses a fixed path twice as fast. Frequency is the reciprocal of that period.</p>",
    "C": "<p>Frequency is linear in wave speed for fixed geometry.</p>",
    "D": "<p>Wave speed is part of the dispersion relation.</p>"
   }
@@ -304,9 +304,9 @@ Feynman.add('1-49', 'answers', {
   "page": 10,
   "why": "<p>The vibrating vocal folds provide a periodic source with many harmonics. The vocal tract responds more strongly near some frequencies than others. Moving the tongue or lips shifts its resonances and changes the relative strengths of the radiated harmonics. This allows different vowels at the same pitch.</p>",
   "other": {
-   "A": "<p>The cords remain the source.</p>",
-   "B": "<p>Resonances are frequency selective.</p>",
-   "C": "<p>The phenomenon remains acoustic.</p>"
+   "A": "<p>A linear, time-independent cavity driven by a steady sinusoid responds at that drive frequency. Its resonance changes the response amplitude and phase.</p>",
+   "B": "<p>A common scale factor changes loudness while leaving relative harmonic strengths unchanged. The two vowels differ in those relative strengths.</p>",
+   "C": "<p>Passing only the shared fundamental would give two sinusoidal outputs at the same frequency. Vowel spectra retain a pattern of stronger and weaker overtones.</p>"
   }
  },
  "MCQ-32": {
@@ -334,8 +334,8 @@ Feynman.add('1-49', 'answers', {
   "page": 11,
   "why": "<p>The extra force on the first bob is <span class=\"fl-inline\">-k(x-y)</span>. In the symmetric mode <span class=\"fl-inline\">x=y</span>, so the force vanishes. Each bob obeys</p><span class=\"fl-display\">\\ddot x+\\omega_0^2x=0</span><p>and the in-phase frequency remains <span class=\"fl-inline\">\\omega_0</span> for any spring stiffness in this ideal linear model.</p>",
   "other": {
-   "A": "<p>That is the out-of-phase frequency.</p>",
-   "B": "<p>Gravity still provides restoring force.</p>",
+   "A": "<p>Opposite displacements give <span class=\"fl-inline\">x-y=2x</span>, producing the extra term <span class=\"fl-inline\">2k/m</span> in the squared frequency. In-phase displacements give <span class=\"fl-inline\">x-y=0</span>.</p>",
+   "B": "<p>The coupling spring is unstretched during this mode, but each pendulum still has its own gravitational restoring force.</p>",
    "C": "<p>Moving two equal pendulums together does not double each one's frequency.</p>"
   }
  },
@@ -354,7 +354,7 @@ Feynman.add('1-49', 'answers', {
   "page": 11,
   "why": "<p>When the two displacements are measured in the same direction, the symmetric mode has <span class=\"fl-inline\">x(t)=y(t)</span>. Factoring out the common coordinate leaves the vector <span class=\"fl-inline\">(1,1)</span>. Its unit version is <span class=\"fl-inline\">(1,1)/\\sqrt2</span>, and either overall sign represents the same mode.</p>",
   "other": {
-   "A": "<p>That is the antisymmetric mode.</p>",
+   "A": "<p>Its components have opposite signs. With both coordinates measured in the same direction the two bobs would move apart or together, stretching or compressing the spring.</p>",
    "B": "<p>One oscillator alone is not a mode when coupling is present.</p>",
    "D": "<p>The zero vector is not a physical mode shape.</p>"
   }
@@ -385,7 +385,7 @@ Feynman.add('1-49', 'answers', {
   "why": "<p>Write the initial displacement as the sum of a symmetric vector and an antisymmetric one,</p><span class=\"fl-display\">(X,0)=\\tfrac X2(1,1)+\\tfrac X2(1,-1).</span><p>Their second components cancel at release. As time passes, the two modes acquire different phases and the second bob begins to move.</p>",
   "other": {
    "B": "<p>That would displace both pendulums equally.</p>",
-   "C": "<p>That would displace them oppositely.</p>",
+   "C": "<p>Pure antisymmetric motion would require the second bob to start displaced by <span class=\"fl-inline\">-X</span> when the first starts at <span class=\"fl-inline\">X</span>. Here it starts at zero.</p>",
    "D": "<p>Every linear initial condition can be decomposed into the mode basis.</p>"
   }
  },
@@ -395,7 +395,7 @@ Feynman.add('1-49', 'answers', {
   "why": "<p>For the stated initial displacement, the second coordinate's envelope is proportional to <span class=\"fl-inline\">|\\sin(\\pi\\Delta f\\,t)|</span>, where <span class=\"fl-inline\">\\Delta f</span> is the positive mode splitting in hertz. Its first maximum requires</p><span class=\"fl-display\">\\pi\\Delta f\\,t=\\frac{\\pi}{2},\\qquad t=\\frac1{2\\Delta f}.</span><p>At that time the two modes have slipped by half a cycle relative to each other. The first coordinate's envelope vanishes.</p>",
   "other": {
    "A": "<p>The exchange uses the slow splitting, not mean frequency.</p>",
-   "B": "<p>That exceeds a full recurrence.</p>",
+   "B": "<p>At <span class=\"fl-inline\">2/\\Delta f</span> the relative phase has advanced by two full cycles and the second envelope is back at zero. The first transfer needs only half a cycle.</p>",
    "D": "<p>Finite phase accumulation requires finite time.</p>"
   }
  },
@@ -404,8 +404,8 @@ Feynman.add('1-49', 'answers', {
   "page": 13,
   "why": "<p>A free mode satisfies <span class=\"fl-inline\">(K-\\omega^2M)\\mathbf a=0</span>. If <span class=\"fl-inline\">\\mathbf a</span> solves this homogeneous equation, so does <span class=\"fl-inline\">s\\mathbf a</span> for every scalar <span class=\"fl-inline\">s</span>. For a nondegenerate mode the equation sets the component ratios. A normalization convention or the physical initial conditions supply the scale.</p>",
   "other": {
-   "A": "<p>Consistency selects special frequencies.</p>",
-   "C": "<p>Mass appears in the equations.</p>",
+   "A": "<p>A nonzero free mode requires <span class=\"fl-inline\">\\det(K-\\omega^2M)=0</span>. That condition selects the possible frequencies even though the amplitude can be scaled freely.</p>",
+   "C": "<p>The mass matrix multiplies <span class=\"fl-inline\">\\omega^2</span>. It helps set the eigenfrequencies but leaves both sides proportional to the overall mode amplitude.</p>",
    "D": "<p>A physical mode requires a nonzero vector.</p>"
   }
  },
@@ -464,9 +464,9 @@ Feynman.add('1-49', 'answers', {
   "page": 14,
   "why": "<p>If <span class=\"fl-inline\">\\mathbf a</span> solves <span class=\"fl-inline\">K\\mathbf a=\\omega^2M\\mathbf a</span>, then <span class=\"fl-inline\">-\\mathbf a</span> changes the sign of both sides. The frequency and all component ratios remain fixed. In a real sinusoidal motion that sign can be absorbed into a phase shift of <span class=\"fl-inline\">\\pi</span>.</p>",
   "other": {
-   "A": "<p>Oscillatory coordinates take both signs.</p>",
+   "A": "<p>The displacement changes sign every half-period. Choosing the opposite overall sign simply starts the same oscillation half a cycle later.</p>",
    "C": "<p>The natural frequency magnitude is unchanged.</p>",
-   "D": "<p>System properties remain the same.</p>"
+   "D": "<p>The force law stays fixed. Reversing the displacement vector reverses <span class=\"fl-inline\">K\\mathbf a</span> through linearity alone.</p>"
   }
  },
  "MCQ-48": {
@@ -474,8 +474,8 @@ Feynman.add('1-49', 'answers', {
   "page": 14,
   "why": "<p>For a point force <span class=\"fl-inline\">F(t)</span> along the string's transverse displacement at <span class=\"fl-inline\">x_d</span>, the generalized force for shape <span class=\"fl-inline\">X_n</span> is</p><span class=\"fl-display\">Q_n(t)=F(t)X_n(x_d).</span><p>At a node this vanishes even if the drive frequency equals the resonance frequency. A small placement error can produce weak coupling near that node.</p>",
   "other": {
-   "A": "<p>That usually gives strong overlap.</p>",
-   "B": "<p>Mode shapes make coupling position dependent.</p>",
+   "A": "<p>An antinode maximizes the magnitude of the mode displacement and hence the coupling to a point force.</p>",
+   "B": "<p>For a fixed-end sinusoidal string mode, the steepest points actually coincide with nodes. A condition involving slope would therefore make the options ambiguous.</p>",
    "C": "<p>Frequency matching alone cannot overcome zero spatial overlap.</p>"
   }
  },
