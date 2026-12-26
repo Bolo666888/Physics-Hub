@@ -52,11 +52,11 @@ Feynman.add('1-24', 'answers', {
  "MCQ-06": {
   "answer": "C",
   "page": 4,
-  "why": "<p><i>sin<sup>2</sup>ω<sub>0</sub>t</i> contains a cosine term at <i>2ω<sub>0</sub></i>.</p><p>Their cycle averages are each half the total.</p>",
+  "why": "<p>Differentiating gives <span class=\"fl-inline\">v=-A\\omega_0\\sin(\\omega_0t)</span>. The kinetic energy depends on speed squared, so</p><span class=\"fl-display\">K=\\frac{mA^2\\omega_0^2}{4}\\left[1-\\cos(2\\omega_0t)\\right].</span><p>The constant part is half the total energy. The oscillatory part reaches a maximum on each passage through equilibrium, twice per displacement cycle. The potential energy has the same mean and an opposite oscillatory part.</p>",
   "other": {
-   "A": "<p>Squaring does not halve frequency.</p>",
-   "B": "<p>The sign-insensitive energy pattern repeats twice per displacement cycle.</p>",
-   "D": "<p>Energy components vary even though their sum is constant.</p>"
+   "A": "<p>The kinetic energy repeats in half the displacement <b>period</b>. The shorter period doubles the frequency.</p>",
+   "B": "<p>Opposite velocities give equal kinetic energy, so a full displacement cycle contains two equal energy cycles.</p>",
+   "D": "<p>The total mechanical energy is constant. The kinetic part varies from zero at each turning point to the full energy at equilibrium.</p>"
   }
  },
  "MCQ-07": {
@@ -92,10 +92,10 @@ Feynman.add('1-24', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 5,
-  "why": "<p><i>c=F/v</i> has <i>N s m<sup>−1</sup></i>, equivalent to <i>kg s<sup>−1</sup></i>.</p><p>Multiplying by velocity restores force units.</p>",
+  "why": "<p>In the viscous law <span class=\"fl-inline\">F_d=-cv</span>, solve for the magnitude of the coefficient by dividing force by speed.</p><span class=\"fl-display\">[c]=\\mathrm{N\\,s/m}=\\mathrm{kg/s}.</span><p>This also ensures <span class=\"fl-inline\">c/m</span> has the reciprocal-time units needed for exponential decay.</p>",
   "other": {
-   "A": "<p>These are stiffness units.</p>",
-   "B": "<p>These are momentum units.</p>",
+   "A": "<p>A coefficient with units <span class=\"fl-inline\">\\mathrm{N/m}</span> multiplies a displacement in Hooke's law. Here the factor being multiplied is velocity.</p>",
+   "B": "<p>These units describe momentum. A damping force divided by speed has units of mass per time.</p>",
    "C": "<p>These are not force divided by velocity.</p>"
   }
  },
@@ -112,21 +112,21 @@ Feynman.add('1-24', 'answers', {
  "MCQ-12": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The normalized velocity coefficient is <i>2β=c/m</i>.</p><p>The amplitude envelope time is <i>1/β</i>.</p>",
+  "why": "<p>Divide <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=0</span> by <span class=\"fl-inline\">m</span> and compare it with the normalized form</p><span class=\"fl-display\">\\ddot x+2\\beta\\dot x+\\omega_0^2x=0.</span><p>Matching the first-derivative coefficient gives <span class=\"fl-inline\">2\\beta=c/m</span>. Thus <span class=\"fl-inline\">\\beta=c/(2m)</span> is the amplitude decay rate for free underdamped motion.</p>",
   "other": {
-   "A": "<p><i>c/m=2β</i>.</p>",
-   "C": "<p>This ratio is not the envelope decay rate.</p>",
-   "D": "<p>This is the undamped angular frequency.</p>"
+   "A": "<p>The coefficient of velocity is <span class=\"fl-inline\">2\\beta</span> after division by mass. Completing the square in <span class=\"fl-inline\">s^2+(c/m)s+k/m</span> gives the real root part <span class=\"fl-inline\">-c/(2m)</span>.</p>",
+   "C": "<p>The rate <span class=\"fl-inline\">k/c</span> approximates the slow decay of a strongly overdamped system when the inertial term can be neglected.</p>",
+   "D": "<p>This is the undamped natural angular frequency. It stays finite as <span class=\"fl-inline\">c</span> goes to zero, while the decay rate vanishes.</p>"
   }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The square-root term is imaginary, producing decaying oscillation.</p><p>The damped frequency is real only in this regime.</p>",
+  "why": "<p>Substitute <span class=\"fl-inline\">x=e^{st}</span> into the normalized equation to obtain the roots</p><span class=\"fl-display\">s=-\\beta\\pm\\sqrt{\\beta^2-\\omega_0^2}.</span><p>A negative discriminant produces complex conjugate roots. Their common real part <span class=\"fl-inline\">-\\beta</span> controls decay, and <span class=\"fl-inline\">\\sqrt{\\omega_0^2-\\beta^2}</span> is the nonzero oscillation frequency.</p>",
   "other": {
    "A": "<p>This produces two real roots and overdamping.</p>",
-   "B": "<p>Equality is critical damping.</p>",
-   "D": "<p>Nonzero damping can remain undercritical.</p>"
+   "B": "<p>Equality gives a repeated real root. The solution contains <span class=\"fl-inline\">te^{-\\beta t}</span> instead of an oscillatory factor.</p>",
+   "D": "<p>At <span class=\"fl-inline\">\\beta=0.8\\omega_0</span> the damped frequency is still <span class=\"fl-inline\">0.6\\omega_0</span>. An oscillation persists even above the proposed threshold.</p>"
   }
  },
  "MCQ-14": {
@@ -162,11 +162,11 @@ Feynman.add('1-24', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Two distinct negative real roots produce two nonoscillatory decays.</p><p>Their coefficients depend on both initial displacement and velocity.</p>",
+  "why": "<p>In the overdamped case <span class=\"fl-inline\">\\beta&gt;\\omega_0&gt;0</span>, set <span class=\"fl-inline\">d=\\sqrt{\\beta^2-\\omega_0^2}</span>. Because <span class=\"fl-inline\">0&lt;d&lt;\\beta</span>, both roots <span class=\"fl-inline\">-\\beta\\pm d</span> are negative and real. Thus</p><span class=\"fl-display\">x(t)=Ae^{(-\\beta+d)t}+Be^{(-\\beta-d)t}.</span><p>The initial displacement fixes <span class=\"fl-inline\">A+B</span> and the initial velocity fixes a second combination. Special initial data can suppress one of the two terms.</p>",
   "other": {
-   "A": "<p>Damping removes constant amplitude.</p>",
+   "A": "<p>With positive damping, the energy decreases whenever the mass is moving. A sinusoid with fixed amplitude would return to the same energy on every cycle.</p>",
    "B": "<p>Positive passive parameters give negative roots.</p>",
-   "C": "<p>This is underdamping.</p>"
+   "C": "<p>A decaying sinusoid requires a pair of roots with nonzero imaginary parts. Overdamped motion has two real decay rates.</p>"
   }
  },
  "MCQ-18": {
@@ -176,7 +176,7 @@ Feynman.add('1-24', 'answers', {
   "other": {
    "A": "<p>Damping does not change positive stiffness into negative stiffness.</p>",
    "C": "<p>Real roots do not restore sinusoidal ringing.</p>",
-   "D": "<p>Energy remains nonincreasing.</p>"
+   "D": "<p>With no drive the mechanical energy obeys <span class=\"fl-inline\">\\dot E=-c\\dot x^2\\le0</span>. A long, slow approach to equilibrium is possible even while energy continually decreases.</p>"
   }
  },
  "MCQ-19": {
@@ -212,20 +212,20 @@ Feynman.add('1-24', 'answers', {
  "MCQ-22": {
   "answer": "C",
   "page": 8,
-  "why": "<p><i>Q≈ω<sub>0</sub>/(2β)</i> for weak damping.</p><p>The same <i>Q</i> predicts a long ringdown and narrow resonance.</p>",
+  "why": "<p>For weak damping the energy envelope falls as <span class=\"fl-inline\">e^{-2\\beta t}</span>. Over <span class=\"fl-inline\">T\\simeq2\\pi/\\omega_0</span> the fractional loss is <span class=\"fl-inline\">1-e^{-2\\beta T}\\simeq2\\beta T</span>. Hence</p><span class=\"fl-display\">Q\\simeq\\frac{2\\pi}{2\\beta T}\\simeq\\frac{\\omega_0}{2\\beta}.</span><p>The ratio is dimensionless. Less damping means smaller loss per cycle and a larger <span class=\"fl-inline\">Q</span>.</p>",
   "other": {
    "A": "<p>It is the inverse <i>Q</i>-like fractional rate.</p>",
    "B": "<p>It also inverts the dependence and misses two.</p>",
-   "D": "<p>It has inverse-time-squared units.</p>"
+   "D": "<p>Multiplying two rates produces inverse seconds squared. The ratio of stored energy to energy lost per cycle must be dimensionless.</p>"
   }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Small fractional loss makes stored energy and amplitude persist.</p><p>High <i>Q</i> also requires longer settling in driven measurements.</p>",
+  "why": "<p>For the same natural frequency, a larger <span class=\"fl-inline\">Q</span> means less fractional energy loss per cycle. The amplitude time constant is <span class=\"fl-inline\">1/\\beta=2Q/\\omega_0</span>, so the oscillator completes roughly <span class=\"fl-inline\">Q/\\pi</span> cycles before its amplitude falls to <span class=\"fl-inline\">1/e</span> of the initial envelope.</p>",
   "other": {
    "B": "<p>High <i>Q</i> concerns slow loss of stored energy.</p>",
-   "C": "<p>That describes strong monotonic damping.</p>",
+   "C": "<p>A high quality factor means many oscillations per decay time. A fast monotonic return would require a different damping regime.</p>",
    "D": "<p><i>Q</i> is a ratio and does not alone set frequency.</p>"
   }
  },
@@ -235,8 +235,8 @@ Feynman.add('1-24', 'answers', {
   "why": "<p>At corresponding turning points all the energy is in the spring. Its value is proportional to the square of the peak displacement.</p><span class=\"fl-display\">\\frac{E_{n+1}}{E_n}=\\left(e^{-\\beta T_d}\\right)^2=e^{-2\\beta T_d}.</span><p>Thus the energy envelope decays twice as fast as the amplitude envelope, with time constant <span class=\"fl-inline\">1/(2\\beta)</span>. The instantaneous energy between peaks need not be a pure exponential.</p>",
   "other": {
    "A": "<p>It decays more slowly than amplitude.</p>",
-   "B": "<p>Passive energy cannot grow.</p>",
-   "C": "<p>Damping removes energy.</p>"
+   "B": "<p>A growing envelope would imply that some mechanism continuously supplies energy. Viscous damping in a free oscillator only removes it.</p>",
+   "C": "<p>Over a complete cycle the integral of <span class=\"fl-inline\">c\\dot x^2</span> is positive for nonzero motion and positive damping. Successive turning points therefore have less stored energy.</p>"
   }
  },
  "MCQ-25": {

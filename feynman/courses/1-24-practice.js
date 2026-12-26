@@ -63,7 +63,7 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-06",
    "page": 6,
-   "prompt": "<p>If displacement oscillates at frequency <i>f<sub>0</sub></i>, kinetic energy oscillates at</p>",
+   "prompt": "<p>An undamped oscillator has displacement <span class=\"fl-inline\">x=A\\cos(2\\pi f_0t)</span> with <span class=\"fl-inline\">A\\ne0</span> and <span class=\"fl-inline\">f_0&gt;0</span>. At which frequency does the varying part of its kinetic energy oscillate?</p>",
    "choices": [
     "<i>f<sub>0</sub>/2</i>.",
     "<i>f<sub>0</sub></i>.",
@@ -111,7 +111,7 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-10",
    "page": 7,
-   "prompt": "<p>The damping coefficient <i>c</i> has SI units</p>",
+   "prompt": "<p>In the viscous force law <span class=\"fl-inline\">F_d=-c\\dot x</span>, what are the SI units of <span class=\"fl-inline\">c</span>?</p>",
    "choices": [
     "<i>N m<sup>−1</sup></i>.",
     "<i>kg m s<sup>−1</sup></i>.",
@@ -135,24 +135,24 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-12",
    "page": 7,
-   "prompt": "<p>How is <i>β</i> defined for mechanical viscous damping?</p>",
+   "prompt": "<p>For the free oscillator <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=0</span>, which expression is the amplitude decay rate <span class=\"fl-inline\">\\beta</span> in the underdamped regime?</p>",
    "choices": [
-    "<i>c/m</i>",
-    "<i>c/(2m)</i>",
-    "<i>k/c</i>",
-    "<i>√(k/m)</i>"
+    "<span class=\"fl-inline\">c/m</span>",
+    "<span class=\"fl-inline\">c/(2m)</span>",
+    "<span class=\"fl-inline\">k/c</span>",
+    "<span class=\"fl-inline\">\\sqrt{k/m}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 7,
-   "prompt": "<p>An oscillator is underdamped when</p>",
+   "prompt": "<p>For a viscously damped free oscillator with positive mass, stiffness and damping coefficient, when is the motion underdamped?</p>",
    "choices": [
-    "<i>β&gt;ω<sub>0</sub></i>.",
-    "<i>β=ω<sub>0</sub></i>.",
-    "<i>β&lt;ω<sub>0</sub></i>.",
-    "<i>c=0</i> only."
+    "<span class=\"fl-inline\">\\beta&gt;\\omega_0</span>",
+    "<span class=\"fl-inline\">\\beta=\\omega_0</span>",
+    "<span class=\"fl-inline\">\\beta&lt;\\omega_0</span>",
+    "<span class=\"fl-inline\">\\beta&lt;\\omega_0/2</span> is necessary"
    ],
    "section": "2"
   },
@@ -267,9 +267,9 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-23",
    "page": 9,
-   "prompt": "<p>A high-<i>Q</i> free oscillator generally has</p>",
+   "prompt": "<p>At fixed natural frequency, increasing the quality factor of a weakly damped free oscillator produces which behavior?</p>",
    "choices": [
-    "a long ringdown time.",
+    "a longer ringdown time",
     "no stored energy.",
     "a very fast monotonic return.",
     "a low natural frequency by definition."
