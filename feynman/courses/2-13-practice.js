@@ -702,21 +702,21 @@ Feynman.add('2-13', 'practice', {
    "id": "FRQ-15",
    "page": 19,
    "title": "Force-time consistency across frames",
-   "prompt": "<p><b>(a) (3 points)</b> Explain why transverse three-force can have different magnitude in two frames.</p><p><b>(b) (3 points)</b> Relate corresponding coordinate-time intervals in the special wire example.</p><p><b>(c) (3 points)</b> Show that the transverse momentum increments agree for corresponding events.</p><p><b>(d) (3 points)</b> State one error that results from mixing quantities from different frames.</p>",
+   "prompt": "<p>In the rest frame <span class=\"fl-inline\">S</span> of a wire a test charge moves along <span class=\"fl-inline\">+x</span> at speed <span class=\"fl-inline\">v</span> and feels a transverse force <span class=\"fl-inline\">F_y</span>. Let <span class=\"fl-inline\">S'</span> be its instantaneous rest frame.</p><p><b>(a) (3 points)</b> Why can the measured three-force differ in the two frames?</p><p><b>(b) (3 points)</b> Relate coordinate-time intervals on the particle's path at the chosen event.</p><p><b>(c) (3 points)</b> Show that the transverse momentum increments agree for corresponding events.</p><p><b>(d) (3 points)</b> Identify one error caused by mixing quantities from the two frames.</p>",
    "section": "6"
   },
   {
    "id": "FRQ-16",
    "page": 19,
    "title": "Four-current transformation",
-   "prompt": "<p><b>(a) (3 points)</b> Motivate why <i>cρ</i> and <b><i>j</i></b> form a four-vector.</p><p><b>(b) (3 points)</b> Write their transformation for a boost of speed <i>u</i> in the positive <i>x</i>-direction.</p><p><b>(c) (3 points)</b> Check the formula by boosting a single population into its rest frame.</p><p><b>(d) (3 points)</b> Use the formula to show that a neutral longitudinal current acquires charge density.</p>",
+   "prompt": "<p>Consider a boost with <span class=\"fl-inline\">x'=\\gamma_u(x-ut)</span>, where <span class=\"fl-inline\">u</span> is positive.</p><p><b>(a) (3 points)</b> Motivate why <span class=\"fl-inline\">c\\rho</span> and <span class=\"fl-inline\">\\mathbf j</span> form a four-vector.</p><p><b>(b) (3 points)</b> Write the transformation of density and all three current components.</p><p><b>(c) (3 points)</b> Check it by boosting a single population moving along <span class=\"fl-inline\">+x</span> into its rest frame.</p><p><b>(d) (3 points)</b> Find the transformed density of a wire with <span class=\"fl-inline\">\\rho=0</span> and <span class=\"fl-inline\">j_x\\ne0</span>. Discuss its sign.</p>",
    "section": "7"
   },
   {
    "id": "FRQ-17",
    "page": 20,
    "title": "Field lines and frames",
-   "prompt": "<p><b>(a) (3 points)</b> Define what a field-line drawing represents at one time in one frame.</p><p><b>(b) (3 points)</b> Use the moving-wire example to show why field lines are not material threads.</p><p><b>(c) (3 points)</b> Explain the phrase 'a field pattern travels' using a string-wave analogy.</p><p><b>(d) (3 points)</b> Give two rules for using field-line visualizations responsibly.</p>",
+   "prompt": "<p><b>(a) (3 points)</b> Define what a field-line drawing represents at one time in one frame.</p><p><b>(b) (3 points)</b> Compare the exterior electric field of an ideal neutral current-carrying wire in its lattice frame and in a frame moving along the current. What would go wrong if the lines were material threads?</p><p><b>(c) (3 points)</b> Explain the phrase 'a field pattern travels' using a string-wave analogy.</p><p><b>(d) (3 points)</b> Give two rules for using field-line visualizations responsibly.</p>",
    "section": "6"
   },
   {
@@ -730,7 +730,7 @@ Feynman.add('2-13', 'practice', {
    "id": "FRQ-19",
    "page": 20,
    "title": "Axial vectors and handedness",
-   "prompt": "<p><b>(a) (3 points)</b> Distinguish polar and axial vectors under a spatial reflection.</p><p><b>(b) (3 points)</b> Explain why magnetic field is axial using its source relation.</p><p><b>(c) (3 points)</b> Repeat the two-wire logic after switching every handed convention and show the observation is unchanged.</p><p><b>(d) (3 points)</b> Separate electromagnetic reflection symmetry from a claim about all laws of nature.</p>",
+   "prompt": "<p><b>(a) (3 points)</b> Distinguish polar and axial vectors under a spatial reflection.</p><p><b>(b) (3 points)</b> Explain why magnetic field is axial using its source relation.</p><p><b>(c) (3 points)</b> Compare the force between two parallel wires carrying currents in the same direction before and after reversing the handed convention for every cross product.</p><p><b>(d) (3 points)</b> Separate electromagnetic reflection symmetry from a claim about all laws of nature.</p>",
    "section": "8"
   },
   {
