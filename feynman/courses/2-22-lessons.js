@@ -8,11 +8,11 @@ Feynman.add('2-22', 'lessons', [
     "body": "<p>How can a sinusoidally driven resistor, capacitor, and inductor be treated with one algebraic law while preserving their different phase relations? The answer is a complex ratio between voltage and current phasors. It compresses the time derivative or time integral into multiplication by a frequency-dependent number, but it does not erase the physical distinction between dissipation and reversible energy storage.</p>"
    },
    {
-    "body": "<p>Assume a linear element in sinusoidal steady state at angular frequency <i>ω</i>. Use physical signals equal to real parts of complex amplitudes proportional to <i>e<sup>iω t</sup></i>. Reference voltage and current directions obey the passive sign convention. Initial transients have decayed, element values are independent of amplitude, and connecting wires have negligible impedance unless explicitly modeled.</p><span class=\"fl-display\">\\widetilde V=Z\\widetilde I,\\quad Z_R=R,\\quad Z_L=i\\omega  L,\\quad Z_C=\\frac1{i\\omega  C}</span>",
+    "body": "<p>Take physical signals to be the real parts of complex sinusoids with time factor <span class=\"fl-inline\">e^{i\\omega t}</span>. Choose the positive voltage drop where the reference current enters each element. In a linear circuit at one frequency, after any decaying transient has died away, the element laws reduce to phasor ratios.</p><span class=\"fl-display\">\\widetilde V=Z\\widetilde I,\\quad Z_R=R,\\quad Z_L=i\\omega  L,\\quad Z_C=\\frac1{i\\omega  C}</span><p>Use peak phasors for both voltage and current or rms phasors for both. The common scale factor cancels from the impedance. The ideal expressions assume amplitude-independent element values and negligible impedance in the connecting wires.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>For a resistor, the instantaneous relation is already algebraic. For an inductor, differentiating the trial current multiplies its complex amplitude by the imaginary unit times angular frequency. For a capacitor, the current is the time derivative of charge, so eliminating charge divides voltage by that same factor. The resulting phases are not optional bookkeeping: inductor voltage leads current by one quarter cycle, whereas capacitor voltage lags it by one quarter cycle with the stated convention.</p>",
+    "body": "<p>For the resistor, <span class=\"fl-inline\">v(t)=Ri(t)</span> already gives <span class=\"fl-inline\">\\widetilde V=R\\widetilde I</span>. For the other elements the key step is differentiating the complex sinusoid.</p><span class=\"fl-display\">\\frac{d}{dt}\\left(\\widetilde I e^{i\\omega t}\\right)=i\\omega\\widetilde I e^{i\\omega t}</span><p>In <span class=\"fl-inline\">v_L=L\\,di/dt</span> this produces <span class=\"fl-inline\">\\widetilde V_L=i\\omega L\\widetilde I</span>. For a capacitor start from <span class=\"fl-inline\">q=Cv_C</span> and differentiate to find the current.</p><span class=\"fl-display\">\\widetilde I=i\\omega C\\widetilde V_C,\\qquad \\widetilde V_C=-\\frac{i}{\\omega C}\\widetilde I</span><p>Multiplying by <span class=\"fl-inline\">i</span> advances phase by a quarter cycle with the stated convention. Inductor voltage leads the current, while capacitor voltage lags it. The inductive and capacitive drops can therefore cancel in a series circuit even if both have large magnitudes.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The resistance remains 4 ohms and the inductive reactance doubles to 6 ohms. The impedance magnitude is <span class=\"fl-inline\">\\sqrt{4^2+6^2}\\,\\Omega=7.21\\,\\Omega</span>. The current is <span class=\"fl-inline\">10/7.21=1.39\\,\\mathrm A</span> rms and lags by <span class=\"fl-inline\">\\tan^{-1}(6/4)=56.3^\\circ</span>. The increased lag is a second test of the inductive model.</p>"
+   },
+   {
+    "heading": "Self-check · Change the phasor convention",
+    "kind": "check",
+    "body": "<p>A second observer uses <span class=\"fl-inline\">e^{-i\\omega t}</span> for the coil measurement in the example. What complex impedance does that observer assign to the coil? Has the measured current lag changed?</p>",
+    "answer": "<p>Keeping the same real waveform requires conjugating the phasors. Differentiation now multiplies the complex amplitude by <span class=\"fl-inline\">-i\\omega</span>. Thus</p><span class=\"fl-display\">Z'=R-i\\omega L=(4.00-3.00i)\\,\\Omega.</span><p>With zero phase chosen for voltage, the current phasor now has angle <span class=\"fl-inline\">+36.9^\\circ</span>. Its time signal is proportional to <span class=\"fl-inline\">\\cos(-\\omega t+36.9^\\circ)=\\cos(\\omega t-36.9^\\circ)</span>. The current still lags the voltage.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Apply Kirchhoff's voltage rule around the loop: the ideal source rise equals the drops across internal and load impedances. Since one phasor current flows through both series elements, factor it out and solve. Multiplying by the load impedance gives terminal voltage. The same algebra predicts amplitude reduction and phase shift. Open circuit means zero current and hence no internal drop; short circuit makes current limited by the internal impedance rather than infinite for a real source.</p>",
+    "body": "<p>Choose the current from the ideal internal source through the source and load impedances. The sum of the two drops equals the open-circuit source voltage.</p><span class=\"fl-display\">\\widetilde V_s=\\widetilde I Z_s+\\widetilde I Z_L=\\widetilde I(Z_s+Z_L)</span><p>Divide by the sum to find the current, then multiply by <span class=\"fl-inline\">Z_L</span> to find the terminal voltage. When the load is easier to describe by its admittance <span class=\"fl-inline\">Y_L=1/Z_L</span>, divide the voltage ratio by <span class=\"fl-inline\">Z_L</span>.</p><span class=\"fl-display\">\\frac{\\widetilde V_L}{\\widetilde V_s}=\\frac{1}{1+Z_sY_L}</span><p>An open circuit has <span class=\"fl-inline\">Y_L=0</span>, so the terminal voltage approaches the source voltage. A short circuit has <span class=\"fl-inline\">Z_L=0</span>, giving short-circuit current <span class=\"fl-inline\">\\widetilde V_s/Z_s</span> for nonzero <span class=\"fl-inline\">Z_s</span>. A reactive load can shift the phase as well as the measured magnitude.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,17 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The two parallel inputs present <span class=\"fl-inline\">25\\,\\Omega</span> to the generator. The internal resistance is still <span class=\"fl-inline\">50\\,\\Omega</span>, so the loaded voltage is <span class=\"fl-inline\">4.0(25/75)=1.33\\,\\mathrm V</span> rms. Both inputs see that voltage. Each draws half the total load current.</p>"
+   },
+   {
+    "heading": "Worked Example · A meter that loads a source at high frequency",
+    "kind": "example",
+    "body": "<p>Use a <span class=\"fl-inline\">4.0\\,\\mathrm V</span> rms source with <span class=\"fl-inline\">50\\,\\Omega</span> series resistance. A probe and cable contribute a total <span class=\"fl-inline\">100\\,\\mathrm{pF}</span> in parallel with a very large input resistance. Ignore the resistive loading and propagation delay. At what frequency does the measured rms voltage fall to <span class=\"fl-inline\">1/\\sqrt2</span> of the open-circuit value?</p><p><b>Solution.</b> The input admittance is approximately <span class=\"fl-inline\">i\\omega C</span>. The voltage divider gives</p><span class=\"fl-display\">\\frac{\\widetilde V_m}{\\widetilde V_s}=\\frac1{1+i\\omega R_sC},\\qquad \\left|\\frac{\\widetilde V_m}{\\widetilde V_s}\\right|=\\frac1{\\sqrt{1+(\\omega R_sC)^2}}.</span><p>The target magnitude requires <span class=\"fl-inline\">\\omega R_s C=1</span>. Convert the angular frequency to cycles per second.</p><span class=\"fl-display\">f=\\frac{1}{2\\pi(50\\,\\Omega)(100\\,\\mathrm{pF})}\\simeq31.8\\,\\mathrm{MHz}</span><p>The reading is then about <span class=\"fl-inline\">2.83\\,\\mathrm V</span> rms and lags by <span class=\"fl-inline\">45^\\circ</span>. A large dc resistance alone cannot guarantee a small ac measurement error.</p>"
+   },
+   {
+    "heading": "Self-check · Add a second identical probe",
+    "kind": "check",
+    "body": "<p>At the original <span class=\"fl-inline\">31.8\\,\\mathrm{MHz}</span> test frequency, attach a second identical capacitive probe in parallel. What shared rms voltage do you expect? Use the same lumped approximation.</p>",
+    "answer": "<p>The capacitances add. At the original cutoff the new <span class=\"fl-inline\">\\omega R_s C_{\\rm total}</span> is approximately <span class=\"fl-inline\">2</span>, so</p><span class=\"fl-display\">|V_m|=\\frac{4.0}{\\sqrt{1+2^2}}\\,\\mathrm V\\approx1.79\\,\\mathrm V.</span><p>The phase lag rises to <span class=\"fl-inline\">\\arctan 2\\approx63.4^\\circ</span>. The new cutoff is half the previous frequency because the product <span class=\"fl-inline\">R_sC_{\\rm total}</span> doubled.</p>"
    }
   ]
  },
