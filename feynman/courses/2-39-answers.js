@@ -422,42 +422,82 @@ Feynman.add('2-39', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 25,
-  "why": "<p>The planes of greatest shear in this state are rotated by <span class=\"fl-inline\">45^\\circ</span> from the principal planes. Slip can begin on those shear planes before a tensile crack opens. The failure geometry then depends on the material's yield mechanism.</p>"
+  "why": "<p>The planes of greatest shear in this state are rotated by <span class=\"fl-inline\">45^\\circ</span> from the principal planes. Slip can begin on those shear planes before a tensile crack opens. The failure geometry then depends on the material's yield mechanism.</p>",
+  "other": {
+   "B": "<p>Equal geometry fixes how applied torque produces elastic stresses. It does not force two materials to have the same tensile strength or yield criterion.</p>",
+   "C": "<p>Shear stress is how the shaft transmits torque. Ductility affects what happens when that stress is large enough for plastic flow.</p>",
+   "D": "<p>Pure shear has tensile and compressive principal stresses of equal magnitude even at small nonzero torque.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 26,
-  "why": "<p>The two strains add. At fixed total strain, <span class=\"fl-inline\">0=\\dot\\sigma/Y+\\sigma/\\eta</span>. The stress therefore decays exponentially at rate <span class=\"fl-inline\">Y/\\eta</span>. Its time constant is the reciprocal, with units of seconds.</p>"
+  "why": "<p>The two strains add. At fixed total strain, <span class=\"fl-inline\">0=\\dot\\sigma/Y+\\sigma/\\eta</span>. The stress therefore decays exponentially at rate <span class=\"fl-inline\">Y/\\eta</span>. Its time constant is the reciprocal, with units of seconds.</p>",
+  "other": {
+   "A": "<p>This is the decay rate in inverse seconds. A time constant is the interval over which the stress decreases by a factor of <span class=\"fl-inline\">e</span>.</p>",
+   "B": "<p>Multiplication leaves two powers of pressure as well as time. Increasing the spring stiffness at fixed viscosity also speeds up relaxation.</p>",
+   "D": "<p>The viscosity-to-modulus ratio already has units of time. The first-order relaxation equation supplies no square root.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 27,
-  "why": "<p>A spring constant has units <span class=\"fl-inline\">\\mathrm{N/m}</span>. One more division by length gives <span class=\"fl-inline\">\\mathrm{N/m^2}</span>, equal to a pascal. Geometric factors from the bond directions decide which modulus this scale describes.</p>"
+  "why": "<p>A spring constant has units <span class=\"fl-inline\">\\mathrm{N/m}</span>. One more division by length gives <span class=\"fl-inline\">\\mathrm{N/m^2}</span>, equal to a pascal. Geometric factors from the bond directions decide which modulus this scale describes.</p>",
+  "other": {
+   "A": "<p>A force would result from multiplying the spring constant by a length. Here the length is a divisor.</p>",
+   "B": "<p>Spring energy is proportional to the force constant times an extension squared. No such squared extension appears here.</p>",
+   "C": "<p>This is the unit of the initial force constant. Dividing by the lattice spacing supplies a further inverse metre.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 27,
-  "why": "<p>Interchange <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">j</span> in <span class=\"fl-inline\">R_i\\omega_{ij}R_j</span>. The two vector factors commute but <span class=\"fl-inline\">\\omega_{ji}=-\\omega_{ij}</span>. The scalar equals its own negative, so it vanishes. The displacement difference is transverse to the bond.</p>"
+  "why": "<p>Interchange <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">j</span> in <span class=\"fl-inline\">R_i\\omega_{ij}R_j</span>. The two vector factors commute but <span class=\"fl-inline\">\\omega_{ji}=-\\omega_{ij}</span>. The scalar equals its own negative, so it vanishes. The displacement difference is transverse to the bond.</p>",
+  "other": {
+   "A": "<p>All diagonal entries of an antisymmetric matrix vanish, but off-diagonal entries generally remain. The cancellation uses those pairs as well.</p>",
+   "B": "<p>Points away from the rotation axis can move appreciably relative to the origin. Their relative displacement has zero first-order projection along the bond.</p>",
+   "C": "<p>A rigid rotation preserves bond lengths for every orientation. A bond perpendicular to the axis can turn through an angle without stretching.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Cubic symmetry itself allows three independent stiffnesses. The extra equality came from assumptions about interatomic forces and the unit cell. Angular interactions or internal motion within a cell can change that prediction while leaving a valid elastic tensor.</p>"
+  "why": "<p>Cubic symmetry itself allows three independent stiffnesses. The extra equality came from assumptions about interatomic forces and the unit cell. Angular interactions or internal motion within a cell can change that prediction while leaving a valid elastic tensor.</p>",
+  "other": {
+   "B": "<p>The cubic bulk modulus depends on <span class=\"fl-inline\">C_{11}+2C_{12}</span>. Unequal <span class=\"fl-inline\">C_{12}</span> and <span class=\"fl-inline\">C_{44}</span> alone tell us nothing about a negative bulk response.</p>",
+   "C": "<p>Cubic symmetry leaves an independent shear stiffness. The extra equality requires assumptions about the microscopic interactions.</p>",
+   "D": "<p>A model can require both central forces and additional terms. Failure of a prediction from central forces alone cannot exclude their contribution.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The first-order volume strain is proportional to <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf u</span>. With perpendicular displacement the dot product is zero. The oscillation is transverse, and a shear stiffness can supply the restoring force.</p>"
+  "why": "<p>The first-order volume strain is proportional to <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf u</span>. With perpendicular displacement the dot product is zero. The oscillation is transverse, and a shear stiffness can supply the restoring force.</p>",
+  "other": {
+   "A": "<p>Longitudinal motion has displacement parallel to the wave vector and hence a nonzero projection whenever that displacement is nonzero.</p>",
+   "C": "<p>A nonzero longitudinal component gives a nonzero dot product somewhere in the wave. A transverse component cannot cancel that projection.</p>",
+   "D": "<p>Uniform compression changes the volume. The divergence of the specified plane-wave displacement is zero.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The load does positive work <span class=\"fl-inline\">Fx</span> as the end moves. Its potential decreases by this amount. Differentiating <span class=\"fl-inline\">U(x)-Fx</span> gives <span class=\"fl-inline\">U'(x)-F</span>, which vanishes at force balance.</p>"
+  "why": "<p>The load does positive work <span class=\"fl-inline\">Fx</span> as the end moves. Its potential decreases by this amount. Differentiating <span class=\"fl-inline\">U(x)-Fx</span> gives <span class=\"fl-inline\">U'(x)-F</span>, which vanishes at force balance.</p>",
+  "other": {
+   "A": "<p>With this sign, minimization gives <span class=\"fl-inline\">U'(x)=-F</span>. A positive tensile load would then compress an initially relaxed linear spring.</p>",
+   "C": "<p>Force alone has units of energy per length and is independent of extension. It supplies no derivative in an energy minimization.</p>",
+   "D": "<p>A constant force can do work when its point of application moves. Omitting it would predict the unloaded equilibrium for all loads.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 30,
-  "why": "<p>For a rotation matrix <span class=\"fl-inline\">Q</span> the deformed line element is <span class=\"fl-inline\">Q\\,d\\mathbf R</span>. Its length is preserved because <span class=\"fl-inline\">Q^TQ=I</span>. Accordingly the strain tensor <span class=\"fl-inline\">(Q^TQ-I)/2</span> vanishes for every rotation angle.</p>"
+  "why": "<p>For a rotation matrix <span class=\"fl-inline\">Q</span> the deformed line element is <span class=\"fl-inline\">Q\\,d\\mathbf R</span>. Its length is preserved because <span class=\"fl-inline\">Q^TQ=I</span>. Accordingly the strain tensor <span class=\"fl-inline\">(Q^TQ-I)/2</span> vanishes for every rotation angle.</p>",
+  "other": {
+   "A": "<p>The lengths of all material segments stay fixed. An apparent contraction from the linearized strain is a finite-rotation error.</p>",
+   "B": "<p>A rotation turns both sides of an initially right angle by the same amount. Their relative angle stays fixed.</p>",
+   "C": "<p>A proper rotation has determinant one. It preserves volume exactly even when the rotation angle is large.</p>"
+  }
  },
  "FRQ-01": {
   "page": 30,

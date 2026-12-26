@@ -507,7 +507,7 @@ Feynman.add('2-39', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>In the same torsion geometry, how might a ductile specimen that yields by shear behave differently from brittle chalk?</p>",
+   "prompt": "<p>Brittle chalk under pure torsion can open a helical crack at about <span class=\"fl-inline\">45^\\circ</span> to the cylinder axis. How might a ductile cylinder of the same shape respond if it yields by shear?</p>",
    "choices": [
     "Yielding can follow planes of maximum shear instead of tensile cleavage.",
     "It must open a tensile crack on the same helical plane at the same torque.",
