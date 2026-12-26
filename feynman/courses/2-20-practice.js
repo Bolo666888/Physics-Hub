@@ -137,10 +137,10 @@ Feynman.add('2-20', 'practice', {
    "page": 8,
    "prompt": "<p>For a single traveling plane wave in vacuum with direction <span class=\"fl-inline\">\\hat{\\mathbf n}</span>, what is the magnetic field?</p>",
    "choices": [
-    "<b><i>B</i></b> <i>=</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>·</i> <b><i>E</i></b>",
-    "<b><i>B</i></b> <i>=c</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i> <b><i>E</i></b>",
-    "<b><i>B</i></b> <i>=</i> <b><i>E</i></b>",
-    "<b><i>B</i></b> <i>=c<sup>−1</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i> <b><i>E</i></b>"
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf E\\times\\hat{\\mathbf n}/c</span>",
+    "<span class=\"fl-inline\">\\mathbf B=c\\,\\hat{\\mathbf n}\\times\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\mathbf E/c</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\hat{\\mathbf n}\\times\\mathbf E/c</span>"
    ],
    "section": "2"
   },
@@ -150,8 +150,8 @@ Feynman.add('2-20', 'practice', {
    "prompt": "<p>For a single traveling vacuum plane wave at a point with nonzero fields, which way does <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> point?</p>",
    "choices": [
     "Along the propagation direction.",
-    "Opposite propagation in every convention.",
-    "It has no direction because it is scalar.",
+    "Opposite the propagation direction.",
+    "Within the wavefront, perpendicular to the electric field.",
     "Along the electric field."
    ],
    "section": "2"
@@ -159,48 +159,48 @@ Feynman.add('2-20', 'practice', {
   {
    "id": "MCQ-14",
    "page": 8,
-   "prompt": "<p>Which amplitude relation is correct in SI units for a traveling vacuum plane wave?</p>",
+   "prompt": "<p>A single traveling vacuum wave has peak magnetic amplitude <span class=\"fl-inline\">B_0=2.0\\,\\mathrm{\\mu T}</span>. Which relation and approximate electric peak amplitude are consistent in SI?</p>",
    "choices": [
-    "<i>E<sub>0</sub>=cB<sub>0</sub></i>",
-    "<i>E<sub>0</sub>=B<sub>0</sub>/c</i>",
-    "<i>E<sub>0</sub>=B<sub>0</sub></i>",
-    "<i>E<sub>0</sub>=c<sup>2</sup>B<sub>0</sub><sup>2</sup></i>"
+    "<span class=\"fl-inline\">E_0=cB_0\\simeq600\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">E_0=cB_0/\\sqrt2\\simeq424\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">E_0=\\sqrt2 cB_0\\simeq849\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">E_0=2cB_0\\simeq1200\\,\\mathrm{V/m}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>For a harmonic plane wave in vacuum, which relation gives its positive angular frequency?</p>",
+   "prompt": "<p>For a vacuum wave with phase <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r-\\omega t</span> and <span class=\"fl-inline\">k=|\\mathbf k|&gt;0</span>, which relation gives its positive angular frequency?</p>",
    "choices": [
-    "<i>ω=c/|</i> <b><i>k</i></b> <i>|</i>",
-    "<i>ω=0</i> for all waves.",
-    "<i>ω=c|</i> <b><i>k</i></b> <i>|</i>",
-    "<i>ω=|</i> <b><i>k</i></b> <i>|/c</i>"
+    "<span class=\"fl-inline\">\\omega=ck/(2\\pi)</span>",
+    "<span class=\"fl-inline\">\\omega=2\\pi ck</span>",
+    "<span class=\"fl-inline\">\\omega=ck</span>",
+    "<span class=\"fl-inline\">\\omega=c/k</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>What is wavelength in terms of wave-number magnitude?</p>",
+   "prompt": "<p>If the magnitude <span class=\"fl-inline\">k</span> of the wave vector is measured in radians per meter, what is the spacing <span class=\"fl-inline\">\\lambda</span> between successive wave crests along the propagation direction?</p>",
    "choices": [
-    "<i>λ=2π/|</i> <b><i>k</i></b> <i>|</i>",
-    "<i>λ=|</i> <b><i>k</i></b> <i>|/2π</i>",
-    "<i>λ=c|</i> <b><i>k</i></b> <i>|</i>",
-    "<i>λ=1/ω<sup>2</sup></i>"
+    "<span class=\"fl-inline\">\\lambda=2\\pi/k</span>",
+    "<span class=\"fl-inline\">\\lambda=k/(2\\pi)</span>",
+    "<span class=\"fl-inline\">\\lambda=\\pi/k</span>",
+    "<span class=\"fl-inline\">\\lambda=1/k</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>What are constant-phase surfaces of <i>cos(</i> <b><i>k</i></b> <i>·</i> <b><i>r</i></b> <i>-ω t)</i> at fixed time?</p>",
+   "prompt": "<p>At one time, what shape does a surface of constant phase of <span class=\"fl-inline\">\\cos(\\mathbf k\\cdot\\mathbf r-\\omega t)</span> have for fixed <span class=\"fl-inline\">\\mathbf k\\ne0</span>?</p>",
    "choices": [
     "Spheres centered at the origin.",
-    "Random surfaces determined by amplitude.",
-    "Planes perpendicular to <b><i>k</i></b>.",
-    "Lines parallel to <b><i>E</i></b> only."
+    "A plane containing the propagation vector.",
+    "A plane normal to <span class=\"fl-inline\">\\mathbf k</span>.",
+    "A line parallel to the electric polarization axis."
    ],
    "section": "2"
   },
@@ -212,7 +212,7 @@ Feynman.add('2-20', 'practice', {
     "The direction of phase propagation.",
     "The electric-field direction.",
     "The magnetic-field direction.",
-    "The direction of every source current."
+    "A direction in which a displacement leaves the phase unchanged at fixed time."
    ],
    "section": "2"
   },
@@ -236,7 +236,7 @@ Feynman.add('2-20', 'practice', {
     "A fixed phase difference of <span class=\"fl-inline\">60^\\circ</span> with equal amplitudes.",
     "Equal components with a quarter-cycle phase difference.",
     "Transverse components oscillating in phase or antiphase so their ratio is fixed.",
-    "A longitudinal electric component."
+    "Unequal amplitudes with a quarter-cycle phase lag."
    ],
    "section": "2"
   },

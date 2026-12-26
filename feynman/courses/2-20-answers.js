@@ -104,9 +104,9 @@ Feynman.add('2-20', 'answers', {
   "page": 10,
   "why": "<p>A feature observed at <span class=\"fl-inline\">x&gt;0</span> and time <span class=\"fl-inline\">t</span> left the origin at <span class=\"fl-inline\">t_s</span> satisfying <span class=\"fl-inline\">c(t-t_s)=x</span>. Hence</p><span class=\"fl-display\">t_s=t-\\frac{x}{c}.</span><p>For example, a detector <span class=\"fl-inline\">3\\,\\mathrm m</span> away observes the source about <span class=\"fl-inline\">10\\,\\mathrm{ns}</span> later.</p>",
   "other": {
-   "B": "<p>It has time units.</p>",
-   "C": "<p>That would be advanced rather than retarded.</p>",
-   "D": "<p>The subtraction is the travel delay.</p>"
+   "B": "<p>Dividing distance by speed gives a time. To obtain the phase of a sinusoid one could multiply that time difference by an angular frequency.</p>",
+   "C": "<p>Signal travel takes <span class=\"fl-inline\">x/c&gt;0</span>. Adding this delay to the observation time would refer to a source event that has yet to happen.</p>",
+   "D": "<p>At a distance of one light-second the detector sees the source as it was one second earlier. The two times coincide only in the zero-distance limit.</p>"
   }
  },
  "MCQ-12": {
@@ -114,9 +114,9 @@ Feynman.add('2-20', 'answers', {
   "page": 10,
   "why": "<p>For a harmonic vacuum wave, Faraday's law gives <span class=\"fl-inline\">\\mathbf k\\times\\mathbf E=\\omega\\mathbf B</span>. Put <span class=\"fl-inline\">\\mathbf k=(\\omega/c)\\hat{\\mathbf n}</span> and divide by <span class=\"fl-inline\">\\omega</span>,</p><span class=\"fl-display\">\\mathbf B=c^{-1}\\hat{\\mathbf n}\\times\\mathbf E.</span><p>The magnetic field is perpendicular to both vectors. All frequencies traveling in this direction in vacuum share the same relation.</p>",
   "other": {
-   "A": "<p>This is a scalar and transversality makes it zero.</p>",
-   "B": "<p>The magnitude factor is inverted.</p>",
-   "C": "<p>The fields have different units and directions.</p>"
+   "A": "<p>Exchanging the two factors reverses the vector. A wave traveling along <span class=\"fl-inline\">+x</span> with <span class=\"fl-inline\">\\mathbf E</span> along <span class=\"fl-inline\">+y</span> needs <span class=\"fl-inline\">+z</span> for the magnetic direction.</p>",
+   "B": "<p>The direction is correct but the SI conversion is reversed. Magnetic field has dimensions of electric field divided by speed.</p>",
+   "C": "<p>This reproduces the ratio of magnitudes while making the vectors parallel. The wave needs a magnetic field perpendicular to both <span class=\"fl-inline\">\\mathbf E</span> and the propagation direction.</p>"
   }
  },
  "MCQ-13": {
@@ -124,9 +124,9 @@ Feynman.add('2-20', 'answers', {
   "page": 11,
   "why": "<p>Substitute the magnetic field in the ordered cross product. Since <span class=\"fl-inline\">\\hat{\\mathbf n}\\cdot\\mathbf E=0</span>, the triple product simplifies to</p><span class=\"fl-display\">\\mathbf E\\times\\mathbf B</span><span class=\"fl-display\">=\\frac1c\\mathbf E\\times(\\hat{\\mathbf n}\\times\\mathbf E)=\\frac{E^2}{c}\\hat{\\mathbf n}.</span><p>Dividing by <span class=\"fl-inline\">\\mu_0</span> gives the Poynting vector, so energy flows forward even when both fields reverse sign.</p>",
   "other": {
-   "B": "<p>With physical fields it points along energy flow.</p>",
-   "C": "<p>The cross product is a vector.</p>",
-   "D": "<p>A cross product is perpendicular to both factors.</p>"
+   "B": "<p>The reversed product <span class=\"fl-inline\">\\mathbf B\\times\\mathbf E</span> points backward. In the product requested, both signs change together as a sinusoidal wave passes through a half-cycle.</p>",
+   "C": "<p>This describes the magnetic direction. Crossing the two independent directions in the wavefront gives its normal.</p>",
+   "D": "<p>The cross product is perpendicular to each factor. A nonzero <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span> therefore cannot lie along <span class=\"fl-inline\">\\mathbf E</span>.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('2-20', 'answers', {
   "page": 11,
   "why": "<p>Transversality makes the magnitude of <span class=\"fl-inline\">\\hat{\\mathbf n}\\times\\mathbf E</span> equal to <span class=\"fl-inline\">E</span>. Thus <span class=\"fl-inline\">B_0=E_0/c</span>, or</p><span class=\"fl-display\">E_0=cB_0.</span><p>A magnetic amplitude of <span class=\"fl-inline\">2\\,\\mathrm{\\mu T}</span> means an electric amplitude of about <span class=\"fl-inline\">600\\,\\mathrm{V/m}</span>. The units follow from <span class=\"fl-inline\">1\\,\\mathrm T=1\\,\\mathrm{V\\,s/m^2}</span>.</p>",
   "other": {
-   "B": "<p>The factor is inverted.</p>",
-   "C": "<p>This ignores the SI unit difference.</p>",
-   "D": "<p>This has wrong dimensions and scaling.</p>"
+   "B": "<p>This would give the rms electric field of a sinusoid. The supplied and requested quantities are both peak amplitudes.</p>",
+   "C": "<p>The factor <span class=\"fl-inline\">\\sqrt2</span> would convert an rms magnetic reading of a sinusoid to a peak. The given field is already a peak.</p>",
+   "D": "<p>The two equal contributions to energy density do not double the electric amplitude. Faraday's law directly relates the two field amplitudes.</p>"
   }
  },
  "MCQ-15": {
@@ -144,9 +144,9 @@ Feynman.add('2-20', 'answers', {
   "page": 12,
   "why": "<p>Substitute a mode <span class=\"fl-inline\">e^{i(\\mathbf k\\cdot\\mathbf r-\\omega t)}</span> into the vacuum wave equation. The Laplacian gives <span class=\"fl-inline\">-|\\mathbf k|^2</span> times the mode and the time derivative twice gives <span class=\"fl-inline\">-\\omega^2</span> times it. For positive angular frequency,</p><span class=\"fl-display\">-|\\mathbf k|^2+\\frac{\\omega^2}{c^2}=0,</span><span class=\"fl-display\">\\omega=c|\\mathbf k|.</span>",
   "other": {
-   "A": "<p>This does not have frequency dimensions.</p>",
-   "B": "<p>Dynamic radiation has nonzero frequency.</p>",
-   "D": "<p>The speed factor is inverted dimensionally.</p>"
+   "A": "<p>Dividing by <span class=\"fl-inline\">2\\pi</span> gives cycles per second. The phase uses an angular frequency in radians per second.</p>",
+   "B": "<p>The wave-number magnitude already counts radians per meter. The additional <span class=\"fl-inline\">2\\pi</span> would be needed only if the spatial frequency were specified in cycles per meter.</p>",
+   "D": "<p>This has units of area per time. It also predicts a lower frequency when the spatial oscillations become more closely spaced at fixed wave speed.</p>"
   }
  },
  "MCQ-16": {
@@ -154,9 +154,9 @@ Feynman.add('2-20', 'answers', {
   "page": 12,
   "why": "<p>Move one wavelength along the wave vector while holding time fixed. The phase then advances by one full turn,</p><span class=\"fl-display\">|\\mathbf k|\\lambda=2\\pi,\\qquad \\lambda=\\frac{2\\pi}{|\\mathbf k|}.</span><p>Doubling the wave number halves the spacing of neighboring crests.</p>",
   "other": {
-   "B": "<p>The dependence is inverted.</p>",
-   "C": "<p>That combination is angular frequency.</p>",
-   "D": "<p>This has wrong dimensions.</p>"
+   "B": "<p>This is the number of cycles per meter. The requested distance per cycle is its reciprocal.</p>",
+   "C": "<p>This advances the phase by half a cycle. At that distance a crest has become a trough.</p>",
+   "D": "<p>This is the distance for one radian of phase change. A full cycle requires <span class=\"fl-inline\">2\\pi</span> radians.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('2-20', 'answers', {
   "page": 13,
   "why": "<p>At fixed <span class=\"fl-inline\">t</span> and phase <span class=\"fl-inline\">\\phi_0</span>, all positions satisfy <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r=\\omega t+\\phi_0</span>. Subtract this equation at two points on the same phase surface,</p><span class=\"fl-display\">\\mathbf k\\cdot(\\mathbf r_2-\\mathbf r_1)=0.</span><p>Every displacement within that surface is perpendicular to the same nonzero wave vector. The surface is a plane.</p>",
   "other": {
-   "A": "<p>A single plane-wave phase is not radial.</p>",
-   "B": "<p>The specified phase has planar geometry.</p>",
-   "D": "<p>The surface is two-dimensional and set by the wave vector.</p>"
+   "A": "<p>A sphere has a normal that changes direction with position. The phase gradient of the given mode is the same vector <span class=\"fl-inline\">\\mathbf k</span> everywhere.</p>",
+   "B": "<p>Displacing a point along <span class=\"fl-inline\">\\mathbf k</span> changes the phase by <span class=\"fl-inline\">|\\mathbf k|</span> times the displacement. A direction within a phase plane must leave the phase fixed.</p>",
+   "D": "<p>Such a line can lie in a phase surface, but a second independent transverse displacement also leaves the phase fixed. The complete set has two dimensions.</p>"
   }
  },
  "MCQ-18": {
@@ -174,9 +174,9 @@ Feynman.add('2-20', 'answers', {
   "page": 13,
   "why": "<p>Take a fixed phase <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r-\\omega t</span>. Its normal displacement obeys <span class=\"fl-inline\">|\\mathbf k|\\Delta s=\\omega\\Delta t</span>. For <span class=\"fl-inline\">\\omega&gt;0</span>, the normal speed is positive along <span class=\"fl-inline\">\\mathbf k</span>,</p><span class=\"fl-display\">v_{\\rm ph}=\\omega/|\\mathbf k|.</span><p>This is the velocity of a phase plane. The electric vector may oscillate along either transverse axis.</p>",
   "other": {
-   "B": "<p>Electric field is transverse to it.</p>",
-   "C": "<p>Magnetic field is also transverse.</p>",
-   "D": "<p>Source geometry need not align with a remote wave vector.</p>"
+   "B": "<p>The divergence condition places the electric oscillation in the plane perpendicular to <span class=\"fl-inline\">\\mathbf k</span>. Many polarization directions are possible for the same wave vector.</p>",
+   "C": "<p>The magnetic oscillation is transverse too. Its direction requires knowledge of the electric polarization as well as the propagation direction.</p>",
+   "D": "<p>The phase changes most rapidly along <span class=\"fl-inline\">\\mathbf k</span>. Directions of unchanged phase lie in the transverse plane.</p>"
   }
  },
  "MCQ-19": {
@@ -184,9 +184,9 @@ Feynman.add('2-20', 'answers', {
   "page": 14,
   "why": "<p>Resolve the electric amplitude along the wave vector and two perpendicular axes. The source-free equation <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf E_0=0</span> removes the parallel component. For example, if <span class=\"fl-inline\">\\mathbf k</span> points along <span class=\"fl-inline\">z</span>, one may choose <span class=\"fl-inline\">E_x,E_y</span> independently and then infer <span class=\"fl-inline\">\\mathbf B</span> from Faraday's law.</p>",
   "other": {
-   "A": "<p>One is constrained by transversality.</p>",
-   "B": "<p>Dynamic longitudinal vacuum plane waves are excluded.</p>",
-   "C": "<p>Magnetic field is fixed once direction and transverse electric field are known.</p>"
+   "A": "<p>The three Cartesian entries must satisfy one linear constraint, <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf E_0=0</span>. Choosing two transverse components fixes the full vector.</p>",
+   "B": "<p>A longitudinal electric oscillation would have nonzero divergence for this nonzero wave number. It violates the source-free Gauss law.</p>",
+   "C": "<p>Once <span class=\"fl-inline\">\\mathbf k</span>, <span class=\"fl-inline\">\\omega</span> and the transverse electric amplitude are specified, <span class=\"fl-inline\">\\mathbf B_0=\\mathbf k\\times\\mathbf E_0/\\omega</span>. The magnetic entries are tied to the electric ones.</p>"
   }
  },
  "MCQ-20": {
@@ -194,9 +194,9 @@ Feynman.add('2-20', 'answers', {
   "page": 15,
   "why": "<p>Suppose the transverse components are <span class=\"fl-inline\">E_x=a\\cos\\theta</span> and <span class=\"fl-inline\">E_y=b\\cos\\theta</span>. Then</p><span class=\"fl-display\">\\mathbf E=(a\\hat{\\mathbf x}+b\\hat{\\mathbf y})\\cos\\theta.</span><p>The vector changes length and sign along a fixed line. A phase difference of <span class=\"fl-inline\">\\pi</span> just replaces <span class=\"fl-inline\">b</span> with <span class=\"fl-inline\">-b</span>, giving another line.</p>",
   "other": {
-   "A": "<p>At a <span class=\"fl-inline\">60^\\circ</span> phase difference, one component is generally nonzero when the other crosses zero. The tip traces a nondegenerate ellipse.</p>",
-   "B": "<p>That produces circular polarization when amplitudes also match.</p>",
-   "D": "<p>That is not a vacuum plane-wave polarization.</p>"
+   "A": "<p>At an instant when the first component vanishes, a component offset by <span class=\"fl-inline\">60^\\circ</span> can remain nonzero. Their changing ratio gives an ellipse.</p>",
+   "B": "<p>Equal amplitudes in quadrature give a rotating vector of constant length. That is the circular case.</p>",
+   "D": "<p>A quarter-cycle lag makes each component reach its maximum when the other is zero. With unequal peaks the tip traces an ellipse with unequal semiaxes.</p>"
   }
  },
  "MCQ-21": {
