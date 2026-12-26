@@ -101,7 +101,7 @@ Feynman.add('2-36', 'practice', {
    "page": 5,
    "prompt": "<p>What does the coercivity of a magnetic material measure on a specified reversal branch?</p>",
    "choices": [
-    "The reverse <i>H</i> magnitude required for a specified zero crossing after magnetization.",
+    "The reverse <span class=\"fl-inline\">H</span> magnitude for a specified zero crossing after magnetization.",
     "Saturation magnetization only.",
     "Core cross-sectional area.",
     "Vacuum permeability."
@@ -111,22 +111,22 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>Which statement distinguishes chord and differential permeability?</p>",
+   "prompt": "<p>At a nonzero field <span class=\"fl-inline\">H</span> on a smooth magnetization branch, how do chord and differential permeability differ?</p>",
    "choices": [
     "They are always identical in ferromagnets.",
     "Chord permeability is a derivative and differential is an area.",
     "Neither has units.",
-    "Chord permeability is <i>B/H</i>; differential permeability is <i>dB/dH</i> at an operating point."
+    "The chord from the origin gives <span class=\"fl-inline\">B/H</span> and the local tangent gives <span class=\"fl-inline\">dB/dH</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What happens to magnetization <span class=\"fl-inline\">M</span> and induction <span class=\"fl-inline\">B</span> as a ferromagnet reaches deep magnetic saturation?</p>",
+   "prompt": "<p>In SI, what happens to magnetization <span class=\"fl-inline\">M</span> and induction <span class=\"fl-inline\">B</span> in deep ferromagnetic saturation as the field increases?</p>",
    "choices": [
-    "Magnetization changes only weakly with further <i>H</i>, but <i>B</i> can still rise through <i>μ<sub>0</sub>H</i>.",
-    "Both <i>M</i> and <i>B</i> become mathematically constant.",
+    "Magnetization changes only weakly with further <span class=\"fl-inline\">H</span>, but <span class=\"fl-inline\">B</span> can still rise through <span class=\"fl-inline\">\\mu_0H</span>.",
+    "Both <span class=\"fl-inline\">M</span> and <span class=\"fl-inline\">B</span> become exactly constant.",
     "All magnetization vanishes.",
     "The hysteresis loop area must be zero."
    ],
@@ -135,7 +135,7 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>For a quasistatic magnetic cycle with negligible eddy-current losses, what does the enclosed area of a <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> loop represent?</p>",
+   "prompt": "<p>For a quasistatic magnetic cycle with negligible eddy currents, what does the enclosed area of a <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> loop represent?</p>",
    "choices": [
     "Energy dissipated per unit volume per cycle.",
     "Inductance in henries.",
@@ -149,9 +149,9 @@ Feynman.add('2-36', 'practice', {
    "page": 6,
    "prompt": "<p>In a tightly wound, linear toroidal core of fixed geometry and permeability, how does self-inductance scale with the number of turns <span class=\"fl-inline\">N_t</span>?</p>",
    "choices": [
-    "<i>N<sub>t</sub></i>.",
-    "<i>1/N<sub>t</sub></i>.",
-    "<i>N<sub>t</sub><sup>2</sup></i>.",
+    "<span class=\"fl-inline\">N_t</span>",
+    "<span class=\"fl-inline\">1/N_t</span>",
+    "<span class=\"fl-inline\">N_t^2</span>",
     "It is independent of turns."
    ],
    "section": "4"
@@ -173,10 +173,10 @@ Feynman.add('2-36', 'practice', {
    "page": 6,
    "prompt": "<p>Which expression gives the inductance of a linear toroidal core of permeability <span class=\"fl-inline\">\\mu</span>, area <span class=\"fl-inline\">A</span>, mean magnetic path length <span class=\"fl-inline\">\\ell</span> and <span class=\"fl-inline\">N_t</span> turns?</p>",
    "choices": [
-    "<i>L=μ l/(N<sub>t</sub><sup>2</sup>A)</i>.",
-    "<i>L=μ N<sub>t</sub><sup>2</sup>A/l</i>.",
-    "<i>L=N<sub>t</sub>A/(μ l)</i>.",
-    "<i>L=μ N<sub>t</sub>l/A</i>."
+    "<span class=\"fl-inline\">L=\\mu\\ell/(N_t^2A)</span>",
+    "<span class=\"fl-inline\">L=\\mu N_t^2 A/\\ell</span>",
+    "<span class=\"fl-inline\">L=N_tA/(\\mu\\ell)</span>",
+    "<span class=\"fl-inline\">L=\\mu N_t\\ell/A</span>"
    ],
    "section": "4"
   },
@@ -185,10 +185,10 @@ Feynman.add('2-36', 'practice', {
    "page": 7,
    "prompt": "<p>Which expression gives the energy per volume supplied along a reversible nonlinear magnetic path, measured from a specified reference state?</p>",
    "choices": [
-    "<i>w=HB</i> for every path without qualification.",
-    "<i>w=∫ H dB</i>.",
-    "<i>w=∫ B dB</i>.",
-    "<i>w=H/B</i>."
+    "<span class=\"fl-inline\">w=HB</span> for every path.",
+    "<span class=\"fl-inline\">w=\\int H\\,dB</span>",
+    "<span class=\"fl-inline\">w=\\int B\\,dB</span>",
+    "<span class=\"fl-inline\">w=H/B</span>"
    ],
    "section": "4"
   },

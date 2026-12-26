@@ -82,42 +82,82 @@ Feynman.add('2-36', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Coercivity is read along the field axis of a specified reversal curve. It is the magnitude of reverse field needed for the chosen quantity, usually <span class=\"fl-inline\">B</span> or <span class=\"fl-inline\">M</span>, to reach zero. Which crossing is used matters because <span class=\"fl-inline\">B=\\mu_0(H+M)</span>.</p>"
+  "why": "<p>Coercivity is read along the field axis of a specified reversal curve. It is the magnitude of reverse field needed for the chosen quantity, usually <span class=\"fl-inline\">B</span> or <span class=\"fl-inline\">M</span>, to reach zero. Which crossing is used matters because <span class=\"fl-inline\">B=\\mu_0(H+M)</span>.</p>",
+  "other": {
+   "B": "<p>Saturation measures the available magnetic moment per volume at high field. Coercivity measures how difficult it is to reverse the response.</p>",
+   "C": "<p>Area converts nearly uniform induction to core flux. The reverse field at a zero crossing has units of amperes per metre.</p>",
+   "D": "<p>Vacuum permeability is a universal SI conversion between field strength and induction in vacuum. The reversal field depends on the material and its history.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 7,
-  "why": "<p>At a nonzero bias point, a chord from the origin has slope <span class=\"fl-inline\">B/H</span>. A tangent on the active branch has slope <span class=\"fl-inline\">dB/dH</span>. Curvature or a remanent offset lets these slopes differ even when evaluated at the same point.</p>"
+  "why": "<p>At a nonzero bias point, a chord from the origin has slope <span class=\"fl-inline\">B/H</span>. A tangent on the active branch has slope <span class=\"fl-inline\">dB/dH</span>. Curvature or a remanent offset lets these slopes differ even when evaluated at the same point.</p>",
+  "other": {
+   "A": "<p>A curved branch can have a slope at the operating point very different from the slope measured from the origin.</p>",
+   "B": "<p>The tangent gives the differential response. A loop area represents an energy density, whereas a chord also defines a slope.</p>",
+   "C": "<p>Both ratios use tesla divided by amperes per metre. They have the same SI units of henries per metre.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Saturation means the field-directed material moment has nearly reached its available maximum. Increasing <span class=\"fl-inline\">H</span> gives little further change of <span class=\"fl-inline\">M</span>. The definition <span class=\"fl-inline\">B=\\mu_0(H+M)</span> still contains the applied field term.</p>"
+  "why": "<p>Saturation means the field-directed material moment has nearly reached its available maximum. Increasing <span class=\"fl-inline\">H</span> gives little further change of <span class=\"fl-inline\">M</span>. The definition <span class=\"fl-inline\">B=\\mu_0(H+M)</span> still contains the applied field term.</p>",
+  "other": {
+   "B": "<p>Even when the material moment is effectively fixed, the direct term <span class=\"fl-inline\">\\mu_0H</span> in the induction increases with the field.</p>",
+   "C": "<p>Saturation means nearly the largest available magnetization in the field direction. Zero net moment can occur in a demagnetized sample.</p>",
+   "D": "<p>Saturating one end of a loop leaves its return branch unspecified. Irreversible switching elsewhere in the cycle can still dissipate energy.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The incremental work delivered per volume is <span class=\"fl-inline\">H\\,dB</span>. Over a closed hysteresis cycle the material returns to its initial state. The magnitude of the remaining loop integral <span class=\"fl-inline\">|\\oint H\\,dB|</span> is the irreversible energy loss per volume per cycle.</p>"
+  "why": "<p>The incremental work delivered per volume is <span class=\"fl-inline\">H\\,dB</span>. Over a closed hysteresis cycle the material returns to its initial state. The magnitude of the remaining loop integral <span class=\"fl-inline\">|\\oint H\\,dB|</span> is the irreversible energy loss per volume per cycle.</p>",
+  "other": {
+   "B": "<p>Inductance is obtained from the relation between flux linkage and current, with winding geometry included. The material loop area has units of energy per volume.</p>",
+   "C": "<p>Magnetization can be inferred from the field coordinates of a single point. Integrating around a loop combines two different field units.</p>",
+   "D": "<p>The area gives energy per volume in one traversal. Multiply by volume and cycles per second to obtain average power.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 9,
-  "why": "<p>At fixed current the magnetizing field in a toroid is proportional to turn count <span class=\"fl-inline\">N_t</span>. In a linear core that makes the flux per turn proportional to <span class=\"fl-inline\">N_t</span>. There are also <span class=\"fl-inline\">N_t</span> turns linking that flux, so <span class=\"fl-inline\">\\lambda=N_t\\Phi</span> and <span class=\"fl-inline\">L=\\lambda/I</span> scale as <span class=\"fl-inline\">N_t^2</span>.</p>"
+  "why": "<p>At fixed current the magnetizing field in a toroid is proportional to turn count <span class=\"fl-inline\">N_t</span>. In a linear core that makes the flux per turn proportional to <span class=\"fl-inline\">N_t</span>. There are also <span class=\"fl-inline\">N_t</span> turns linking that flux, so <span class=\"fl-inline\">\\lambda=N_t\\Phi</span> and <span class=\"fl-inline\">L=\\lambda/I</span> scale as <span class=\"fl-inline\">N_t^2</span>.</p>",
+  "other": {
+   "A": "<p>This counts only the growth of the flux through one turn. Every turn links that flux, introducing an additional factor.</p>",
+   "B": "<p>Increasing the number of turns at fixed current increases the field in the core. It also increases the number of linked loops.</p>",
+   "D": "<p>Fixed geometry and permeability set the flux response per ampere-turn. Flux linkage per ampere still depends twice on the turn count.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "D",
   "page": 9,
-  "why": "<p>A small current change probes the slope of flux linkage, <span class=\"fl-inline\">L_{\\rm inc}=d\\lambda/dI</span>. For a tightly coupled toroid, differentiating <span class=\"fl-inline\">\\lambda=N_t A B</span> and <span class=\"fl-inline\">H=N_t I/\\ell</span> gives <span class=\"fl-inline\">L_{\\rm inc}=(N_t^2A/\\ell)dB/dH</span> at the bias point.</p>"
+  "why": "<p>A small current change probes the slope of flux linkage, <span class=\"fl-inline\">L_{\\rm inc}=d\\lambda/dI</span>. For a tightly coupled toroid, differentiating <span class=\"fl-inline\">\\lambda=N_t A B</span> and <span class=\"fl-inline\">H=N_t I/\\ell</span> gives <span class=\"fl-inline\">L_{\\rm inc}=(N_t^2A/\\ell)dB/dH</span> at the bias point.</p>",
+  "other": {
+   "A": "<p>A chord gives a ratio based on the entire bias from zero. A small ripple probes the tangent near the operating point.</p>",
+   "B": "<p>A zero-field intercept cannot determine the local slope at the chosen bias. Different branches can have different incremental responses.</p>",
+   "C": "<p>In an ungapped core the flux follows the local material response. Its slope can be much larger than <span class=\"fl-inline\">\\mu_0</span> away from saturation.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>For a toroid the mean field is <span class=\"fl-inline\">H=N_tI/\\ell</span>. The induction is <span class=\"fl-inline\">B=\\mu H</span> and the flux per turn is <span class=\"fl-inline\">BA</span>. Thus <span class=\"fl-inline\">\\lambda=N_tBA=\\mu N_t^2 AI/\\ell</span>. Dividing by <span class=\"fl-inline\">I</span> yields inductance in henries.</p>"
+  "why": "<p>For a toroid the mean field is <span class=\"fl-inline\">H=N_tI/\\ell</span>. The induction is <span class=\"fl-inline\">B=\\mu H</span> and the flux per turn is <span class=\"fl-inline\">BA</span>. Thus <span class=\"fl-inline\">\\lambda=N_tBA=\\mu N_t^2 AI/\\ell</span>. Dividing by <span class=\"fl-inline\">I</span> yields inductance in henries.</p>",
+  "other": {
+   "A": "<p>A longer path at fixed current reduces the field. Increasing area or turns increases the flux linkage. This expression reverses all three trends.</p>",
+   "C": "<p>A higher permeability increases the flux per turn. This expression divides by permeability and also misses a factor from the linked turns.</p>",
+   "D": "<p>The area should multiply the induction to make flux. The winding count enters once in generating the field and again in the flux linkage.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 10,
-  "why": "<p>The source supplies incremental work <span class=\"fl-inline\">I\\,d\\lambda</span> to a lossless winding. In a uniform toroid use <span class=\"fl-inline\">I=H\\ell/N_t</span> and <span class=\"fl-inline\">d\\lambda=N_t A\\,dB</span>. Dividing by the core volume <span class=\"fl-inline\">A\\ell</span> gives <span class=\"fl-inline\">dw=H\\,dB</span>. The full reversible path determines the energy.</p>"
+  "why": "<p>The source supplies incremental work <span class=\"fl-inline\">I\\,d\\lambda</span> to a lossless winding. In a uniform toroid use <span class=\"fl-inline\">I=H\\ell/N_t</span> and <span class=\"fl-inline\">d\\lambda=N_t A\\,dB</span>. Dividing by the core volume <span class=\"fl-inline\">A\\ell</span> gives <span class=\"fl-inline\">dw=H\\,dB</span>. The full reversible path determines the energy.</p>",
+  "other": {
+   "A": "<p>The product gives the entire rectangle in the field plane. Even a straight line through the origin gives only half that value when starting at zero.</p>",
+   "C": "<p>Induction alone does not specify the required driving field without the constitutive law. In SI this integral also lacks the inverse-permeability dimension.</p>",
+   "D": "<p>This ratio has units of inverse permeability. Work density must combine field strength and a change of induction by multiplication.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "A",
