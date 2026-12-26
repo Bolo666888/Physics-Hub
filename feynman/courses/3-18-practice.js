@@ -674,7 +674,7 @@ Feynman.add('3-18', 'practice', {
    "id": "FRQ-11",
    "page": 16,
    "title": "Inferring nuclear spin",
-   "prompt": "<p>Acceptance-corrected gamma counts from an aligned <i>m=0</i> source are compared with helicity-summed pure-multipole hypotheses <i>I<sub>j</sub> ∝ 2(1-x<sup>2</sup>)[P'<sub>j</sub>(x)]<sup>2</sup>/[j(j+1)]</i>.</p><p><b>(a) (3 points)</b> Describe normalization and acceptance treatment.</p><p><b>(b) (3 points)</b> Compare nodes and lobes.</p><p><b>(c) (3 points)</b> Explain an ambiguity of intensity-only patterns.</p><p><b>(d) (3 points)</b> Add polarization information.</p>",
+   "prompt": "<p>A nucleus aligned in <span class=\"fl-inline\">m=0</span> emits a gamma ray to a spin-zero daughter. Compare the dipole and quadrupole hypotheses with acceptance-corrected counts. Set <span class=\"fl-inline\">x=\\cos\\theta</span> and sum over photon helicities.</p><span class=\"fl-display\">I_j(x)=\\frac{2(1-x^2)}{j(j+1)}[P'_j(x)]^2.</span><p><b>(a) (3 points)</b> Describe normalization and acceptance treatment.</p><p><b>(b) (3 points)</b> Compare nodes and lobes.</p><p><b>(c) (3 points)</b> Explain an ambiguity of intensity-only patterns.</p><p><b>(d) (3 points)</b> Add polarization information.</p>",
    "section": "5"
   },
   {
