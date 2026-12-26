@@ -136,10 +136,10 @@ Feynman.add('1-01', 'lessons', [
     "answer": "<p>No. Even in a gas of identical molecules, a collision can speed up one molecule and slow down another. At equilibrium the distribution of speeds stays steady while individual molecules move through that distribution. Temperature sets the mean translational kinetic energy in a classical ideal gas.</p>"
    },
    {
-    "body": "<p>A sealed rigid container of dilute gas is heated. What changes at the wall?</p>",
+    "body": "<p>A sealed rigid container of dilute gas is heated from <span class=\"fl-inline\">300</span> to <span class=\"fl-inline\">432\\,\\mathrm K</span>. What changes at the wall? Estimate the pressure increase and explain it in terms of collisions.</p>",
     "heading": "Concept check 4",
     "kind": "check",
-    "answer": "<p><b>Brief answer:</b> Molecules move faster on average, collide more frequently, and usually transfer more momentum per impact. The pressure rises.</p>"
+    "answer": "<p>At fixed volume and particle number, the ideal gas pressure scales with absolute temperature.</p><span class=\"fl-display\">\\frac{P_2}{P_1}=\\frac{432}{300}=1.44.</span><p>The pressure rises by <span class=\"fl-inline\">44\\%</span>. In the equilibrium molecular picture, speeds scale as <span class=\"fl-inline\">\\sqrt T</span>. The number of impacts per second at a wall and the mean momentum transferred per impact each rise by a factor <span class=\"fl-inline\">\\sqrt{1.44}=1.20</span>. Their product gives the pressure ratio.</p>"
    },
    {
     "body": "<p>Why does ice float without appealing to \"coldness\" as a force?</p>",
@@ -238,10 +238,10 @@ Feynman.add('1-01', 'lessons', [
     "answer": "<p>No. Ions still leave the crystal and other ions join it. Imagine marking some of the ions in the solid. Their appearance in the liquid would reveal the exchange even though the mass of solid stays constant on average. At equilibrium the two rates are equal.</p>"
    },
    {
-    "body": "<p>Why does crushing a salt crystal often make it dissolve faster without necessarily changing its equilibrium solubility?</p>",
+    "body": "<p>Why does crushing salt often speed dissolution without changing the equilibrium solubility appreciably? Estimate the exposed area if a cube is cut into <span class=\"fl-inline\">27</span> equal cubes and all pieces are separated.</p>",
     "heading": "Concept check 8",
     "kind": "check",
-    "answer": "<p><b>Brief answer:</b> Crushing increases surface area and therefore the number of sites where exchange can occur. It changes kinetics, not necessarily the final equilibrium concentration.</p>"
+    "answer": "<p>A cube of side <span class=\"fl-inline\">s</span> has area <span class=\"fl-inline\">6s^2</span>. Each smaller cube has side <span class=\"fl-inline\">s/3</span>. With all faces exposed the ratio is</p><span class=\"fl-display\">\\frac{27\\cdot6(s/3)^2}{6s^2}=3.</span><p>More surface is available for exchange. If the initial rate per unit area stays the same, the initial total rate triples. At fixed temperature, ordinary macroscopic pieces of the same solid still equilibrate with the same saturated solution. Clumping or slow mixing could reduce the rate increase.</p>"
    },
    {
     "body": "<p><b>Misconception: Equilibrium means equal amounts.</b> Equilibrium means equal opposing rates. The amounts of liquid and vapor, or solid and dissolved material, need not be equal.</p><p><b>Misconception: Evaporation occurs only at boiling temperature.</b> Surface molecules can escape at many temperatures. Boiling is a distinct bulk process associated with vapor-bubble stability.</p><p><b>Misconception: Wind substantially raises every water molecule's energy.</b> Wind often accelerates net evaporation mainly by removing nearby vapor and lowering the return rate.</p><p><b>Misconception: Dissolved salt has been destroyed.</b> Its ions are separated and hydrated. Evaporating the water can allow them to crystallize again.</p><p><b>Misconception: A saturated solution is unusually concentrated in an absolute sense.</b> \"Saturated\" is relative to a particular solute, solvent, temperature, and often pressure. A sparingly soluble substance can reach saturation at low concentration.</p>",
