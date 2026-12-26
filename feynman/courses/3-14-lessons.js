@@ -107,7 +107,7 @@ Feynman.add('3-14', 'lessons', [
     "body": "<p>At a fixed temperature the ionized acceptors outnumber the ionized donors by <span class=\"fl-inline\">3n_i/2</span>. Find both mobile densities exactly in units of <span class=\"fl-inline\">n_i</span>. Is the approximation <span class=\"fl-inline\">p\\simeq|D|</span> accurate to ten percent here?</p>",
     "heading": "Self-check - Compensating an acceptor-rich sample",
     "kind": "check",
-    "answer": "<p>Here <span class=\"fl-inline\">D=-3n_i/2</span> and <span class=\"fl-inline\">s=5n_i/2</span>, so <span class=\"fl-inline\">n=n_i/2</span> and <span class=\"fl-inline\">p=2n_i</span>. Their product is <span class=\"fl-inline\">n_i^2</span> and their difference has the required negative sign. The approximation gives <span class=\"fl-inline\">1.5n_i</span> for the holes, a 25 percent underestimate.</p>"
+    "answer": "<p>Neutrality gives <span class=\"fl-inline\">n-p=D=-3n_i/2</span>. Since <span class=\"fl-inline\">np=n_i^2</span>, the sum is <span class=\"fl-inline\">s=\\sqrt{D^2+4n_i^2}=5n_i/2</span>. Combine the sum and difference.</p><span class=\"fl-display\">n=\\frac{s+D}{2}=\\frac{n_i}{2},\\qquad p=\\frac{s-D}{2}=2n_i.</span><p>The approximation <span class=\"fl-inline\">p\\simeq|D|</span> misses the minority electron contribution. Its relative error is <span class=\"fl-inline\">(2-1.5)/2=25\\%</span>, well outside ten percent.</p>"
    }
   ]
  },
@@ -157,7 +157,7 @@ Feynman.add('3-14', 'lessons', [
     "body": "<p>The longitudinal conductivity is <span class=\"fl-inline\">800\\,\\mathrm{S/m}</span>. What mobility does this Hall coefficient imply in the same single-carrier approximation?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>For one carrier type <span class=\"fl-inline\">\\sigma=eN\\mu</span> and <span class=\"fl-inline\">|R_H|=1/(eN)</span>. Multiplying gives <span class=\"fl-inline\">\\mu=\\sigma|R_H|=0.096\\,\\mathrm{m^2/(V\\,s)}</span>. Strong two-carrier conduction would require a different interpretation.</p>"
+    "answer": "<p>For one carrier type, <span class=\"fl-inline\">\\sigma=eN\\mu</span> and <span class=\"fl-inline\">|R_H|=1/(eN)</span>. Their product eliminates the unknown density.</p><span class=\"fl-display\">\\mu=\\sigma|R_H|=(800)(1.2\\times10^{-4})\\,\\mathrm{m^2/(V\\,s)}=0.096\\,\\mathrm{m^2/(V\\,s)}.</span><p>The negative Hall sign identifies electrons in this model. Mobility is quoted as a positive magnitude. If both carrier types contribute appreciably, this product alone cannot determine either individual mobility.</p>"
    },
    {
     "body": "<p>Hole density is four times electron density, <span class=\"fl-inline\">p=4n</span>, but <span class=\"fl-inline\">\\mu_n=3\\mu_p</span>. Which species contributes more longitudinal current? What sign does the weak-field Hall coefficient have?</p>",
@@ -219,7 +219,7 @@ Feynman.add('3-14', 'lessons', [
     "body": "<p>If <span class=\"fl-inline\">N_A=9N_D</span>, what fraction of the depletion width lies on the n side? What fraction of the total potential change occurs there?</p>",
     "heading": "Self-check - Voltage sharing in an asymmetric junction",
     "kind": "check",
-    "answer": "<p>Charge balance gives <span class=\"fl-inline\">x_n=9x_p</span>, so the n side holds <span class=\"fl-inline\">9/10</span> of the width. The two field triangles share the same peak height. Their areas are proportional to their bases, giving the n side <span class=\"fl-inline\">9/10</span> of the potential change as well.</p>"
+    "answer": "<p>Equal and opposite depletion charges require <span class=\"fl-inline\">N_Ax_p=N_Dx_n</span>, so <span class=\"fl-inline\">x_n=9x_p</span>. The n side contains <span class=\"fl-inline\">x_n/(x_n+x_p)=9/10</span> of the width. Each potential change is the area of a triangle under the field magnitude.</p><span class=\"fl-display\">\\frac{\\Delta V_n}{\\Delta V_{\\rm total}}=\\frac{|E_{\\max}|x_n/2}{|E_{\\max}|(x_n+x_p)/2}=\\frac9{10}.</span><p>The common peak field is why the two fractions agree. Most of the potential change occurs on the more lightly doped side.</p>"
    }
   ]
  },
@@ -331,7 +331,7 @@ Feynman.add('3-14', 'lessons', [
     "body": "<p>In the pnp model, take <span class=\"fl-inline\">\\gamma=0.99</span>, <span class=\"fl-inline\">a_T=0.98</span> and <span class=\"fl-inline\">I_E=1.00\\,\\mathrm{mA}</span>. How much base current is due to back injection and how much to recombination? Estimate <span class=\"fl-inline\">\\beta</span>.</p>",
     "heading": "Self-check - Separating injection efficiency from base transport",
     "kind": "check",
-    "answer": "<p>Back injection accounts for <span class=\"fl-inline\">0.01I_E=10.0\\,\\mu\\mathrm A</span> and recombination for <span class=\"fl-inline\">0.99(0.02)I_E=19.8\\,\\mu\\mathrm A</span>. Thus <span class=\"fl-inline\">I_B=29.8\\,\\mu\\mathrm A</span> and <span class=\"fl-inline\">I_C=970.2\\,\\mu\\mathrm A</span>. They add to the original <span class=\"fl-inline\">1000\\,\\mu\\mathrm A</span>, and their ratio gives <span class=\"fl-inline\">\\beta=970.2/29.8\\simeq32.6</span>.</p>"
+    "answer": "<p>Of the <span class=\"fl-inline\">1000\\,\\mu\\mathrm A</span> emitter current, <span class=\"fl-inline\">(1-\\gamma)I_E=10.0\\,\\mu\\mathrm A</span> is back injection. Recombination acts on the <span class=\"fl-inline\">990\\,\\mu\\mathrm A</span> of injected holes that enter the base.</p><span class=\"fl-display\">I_{\\rm rec}=(1-a_T)\\gamma I_E=0.02(990\\,\\mu\\mathrm A)=19.8\\,\\mu\\mathrm A.</span><p>Hence <span class=\"fl-inline\">I_B=10.0+19.8=29.8\\,\\mu\\mathrm A</span> and <span class=\"fl-inline\">I_C=I_E-I_B=970.2\\,\\mu\\mathrm A</span>. The current gain is <span class=\"fl-inline\">\\beta=I_C/I_B=970.2/29.8\\simeq32.6</span>.</p>"
    }
   ]
  },
