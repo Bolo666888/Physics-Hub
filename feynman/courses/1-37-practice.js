@@ -339,108 +339,108 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Why are separate probabilities insufficient to predict later interference?</p>",
+   "prompt": "<p>Two sources give the same two nonzero single-path probabilities at a detector. Why can the coherent signals differ when the two paths are opened together?</p>",
    "choices": [
-    "They contain too many phases.",
-    "Absolute squares discard relative phase information.",
-    "Probabilities are never normalized.",
-    "Complex numbers cannot be added."
+    "The single-path probabilities fix a different normalization at each point.",
+    "Squaring each amplitude separately loses the relative phase between the paths.",
+    "The two-path probability must always exceed the larger single-path probability.",
+    "The two single-path probabilities determine only the sign of the cross term."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>Blocking one slit can increase counts at a former dark fringe because</p>",
+   "prompt": "<p>At fixed incident flux, blocking one slit raises the count rate in a small bin that was dark when both slits were open. The surviving path amplitude stays unchanged. Why?</p>",
    "choices": [
-    "electrons multiply in the barrier.",
-    "the detector changes size.",
-    "probability conservation fails.",
-    "destructive amplitude cancellation is removed."
+    "Blocking a slit increases the magnitude of the surviving amplitude.",
+    "A larger conditional probability after renormalization accounts for all the change.",
+    "Closing one slit raises the total number of transmitted electrons.",
+    "The blocked contribution used to cancel the surviving one."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>A path-resolving scattered photon causes interference loss principally because it</p>",
+   "prompt": "<p>A photon scattered at the slits leaves orthogonal photon states for the two electron paths. Why do the unsorted electron counts lose the fringe term?</p>",
    "choices": [
-    "makes the electron classically invisible.",
-    "changes Planck's constant.",
-    "creates a distinguishable physical record correlated with the path.",
-    "forces both slits closed."
+    "The electron can no longer reach either point on the screen.",
+    "Only a later measurement of the photon can affect the electron distribution.",
+    "The distinguishable photon states make the two recorded alternatives orthogonal.",
+    "A photon must remove exactly half of each path amplitude."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Must a person read the path record for interference to disappear?</p>",
+   "prompt": "<p>A path detector leaves a perfectly distinguishable record of each route. The electron data are pooled without selecting any record. Does an observer need to read the records for the interference term to disappear?</p>",
    "choices": [
-    "No; physical distinguishability or environmental recording is sufficient.",
-    "Yes; consciousness creates every quantum event.",
-    "Yes; otherwise photon momentum is zero.",
-    "No, because path records always strengthen interference."
+    "No. Physical correlation with orthogonal records is sufficient.",
+    "Yes. The paths remain coherent until an observer compares the two record files.",
+    "Yes. The electron histogram remains unchanged unless it is sorted by the recorded path.",
+    "No. Every interaction with a detector completely removes interference."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Dimming the path-illuminating source at fixed wavelength reduces</p>",
+   "prompt": "<p>The path light is dimmed at fixed wavelength in a regime where a single scattering event can mark a slit. Which quantity decreases?</p>",
    "choices": [
-    "energy of every photon.",
-    "momentum of every photon.",
-    "slit separation.",
-    "the fraction of electrons that scatter a photon."
+    "The energy of one scattered photon at the same wavelength.",
+    "The incident momentum magnitude of each photon.",
+    "The diffraction spot width of the unchanged imaging optics.",
+    "The fraction of electrons that scatter a marking photon."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>Increasing the path-light wavelength reduces photon recoil but also</p>",
+   "prompt": "<p>At fixed numerical aperture, how does increasing the wavelength of light used to locate an electron near the slits affect the measurement?</p>",
    "choices": [
-    "increases spatial resolution without limit.",
-    "worsens the ability to resolve the two slits.",
-    "raises photon momentum.",
-    "guarantees full path knowledge."
+    "It raises the recoil scale and improves the resolution.",
+    "It lowers the recoil scale and makes the two slits harder to resolve.",
+    "It raises the recoil scale and makes the two slits harder to resolve.",
+    "It lowers the recoil scale and improves the resolution."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>Photon momentum at wavelength <i>λ</i> is</p>",
+   "prompt": "<p>Which expression gives the momentum magnitude of a photon of vacuum wavelength <span class=\"fl-inline\">\\lambda</span>?</p>",
    "choices": [
-    "<i>h/λ</i>",
-    "<i>hλ</i>",
-    "<i>λ/h</i>",
-    "<i>hc/λ</i>"
+    "<span class=\"fl-inline\">h/\\lambda</span>",
+    "<span class=\"fl-inline\">h\\lambda</span>",
+    "<span class=\"fl-inline\">\\lambda/h</span>",
+    "<span class=\"fl-inline\">hc/\\lambda</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>If detector marker states for the two paths are identical, their overlap magnitude is</p>",
+   "prompt": "<p>If both paths leave exactly the same normalized marker state, what is the magnitude of the marker overlap?</p>",
    "choices": [
-    "zero.",
-    "<i>1/2</i> always.",
-    "one, permitting full coherence in the ideal symmetric case.",
-    "infinite."
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">1/\\sqrt2</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Orthogonal which-path marker states have overlap</p>",
+   "prompt": "<p>Two paths reach the same bin with nonzero amplitudes and produce orthogonal markers. Which result follows when all marker records are pooled?</p>",
    "choices": [
-    "one and full visibility.",
-    "zero and no direct path cross term when the marker is ignored.",
-    "two and doubled probability.",
-    "<i>i</i> and negative counts."
+    "Unit overlap and the full original cross term.",
+    "Zero overlap and no interference cross term.",
+    "Zero overlap and no detected electrons.",
+    "Unit overlap and a reversed interference cross term."
    ],
    "section": "6"
   },

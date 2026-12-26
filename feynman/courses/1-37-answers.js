@@ -282,11 +282,11 @@ Feynman.add('1-37', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 14,
-  "why": "<p>The Born rule maps many amplitudes with different phases to the same probability. A later reference amplitude can reveal those hidden relative phases through a cross term.</p><p>Absolute squaring loses the needed relational angle.</p>",
+  "why": "<p>Hold the first contribution at <span class=\"fl-inline\">0.30</span> and choose the second to be <span class=\"fl-inline\">+0.20</span> or <span class=\"fl-inline\">-0.20</span>. The separate weights are <span class=\"fl-inline\">0.09</span> and <span class=\"fl-inline\">0.04</span> in both cases. The combined weight can be <span class=\"fl-inline\">0.50^2=0.25</span> or <span class=\"fl-inline\">0.10^2=0.01</span>, depending on the relative phase.</p>",
   "other": {
-   "A": "<p>Probabilities contain no phase.</p>",
-   "C": "<p>Proper probability sets are normalized.</p>",
-   "D": "<p>Complex amplitude addition is fundamental.</p>"
+   "A": "<p>Even amplitudes in exactly the same normalization can give different two-path signals. The missing information is how they combine.</p>",
+   "C": "<p>Equal and opposite amplitudes cancel completely. Interference can suppress counts below both single-path values.</p>",
+   "D": "<p>Keeping the magnitudes fixed while shifting one phase by <span class=\"fl-inline\">\\pi</span> reverses the sign of the cross term. The individual probabilities cannot determine even that sign.</p>"
   }
  },
  "MCQ-30": {
@@ -294,39 +294,39 @@ Feynman.add('1-37', 'answers', {
   "page": 14,
   "why": "<p>Suppose the two paths contribute <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">-a</span> at this detector. With both slits open the weight is <span class=\"fl-inline\">|a-a|^2=0</span>. If blocking the second leaves the first amplitude unchanged, the weight rises to <span class=\"fl-inline\">|a|^2</span>. A local increase is compatible with fewer transmitted electrons overall.</p>",
   "other": {
-   "A": "<p>Electron number is conserved; no multiplication is required.</p>",
-   "B": "<p>The detector geometry need not change.</p>",
-   "C": "<p>The full distribution remains normalized.</p>"
+   "A": "<p>The experiment holds that amplitude fixed. A change in the coherent sum alone can explain the local increase.</p>",
+   "B": "<p>The observed count rate per incident beam has risen. Rescaling a histogram alone could not create events in an empty bin.</p>",
+   "C": "<p>The total transmitted flux can fall even as this bin brightens. A local rate need not follow the total.</p>"
   }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The scattered photon becomes correlated with slit location. If the two photon states are distinguishable, ignoring them removes the electron cross term.</p><p>Path-correlated records are the physical criterion.</p>",
+  "why": "<p>At the selected bin, write the two joint contributions as <span class=\"fl-inline\">a|D_1\\rangle</span> and <span class=\"fl-inline\">b|D_2\\rangle</span>. The mixed term of their squared norm is</p><span class=\"fl-display\">2\\operatorname{Re}(a^*b\\langle D_1|D_2\\rangle).</span><p>A perfectly resolving marker sets the inner product to zero. The direct electron probabilities then add even if the photon goes unread.</p>",
   "other": {
-   "A": "<p>The electron remains detectable at the screen.</p>",
-   "B": "<p>The scattered photon changes the joint state of electron and marker. Planck's constant has the same value in both arrangements.</p>",
-   "D": "<p>Slits can remain physically open while coherence is lost.</p>"
+   "A": "<p>A tagged electron can still be detected. What disappears from the unsorted distribution is the cross term between the paths.</p>",
+   "B": "<p>The physical correlation has already been established at scattering. The electron distribution alone follows by summing over the photon outcomes.</p>",
+   "D": "<p>The overlap of the records can vanish even when each individual path keeps its original magnitude. Reducing both amplitudes equally would preserve contrast.</p>"
   }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Interference depends on the complete physical state, not on awareness. An unread but distinguishable environmental record still correlates with path.</p><p>It removes anthropocentric consciousness from the mechanism.</p>",
+  "why": "<p>If the two records are orthogonal, ignoring them means adding the joint probabilities for the two recorded alternatives. Reading the results later can sort those events into groups. It cannot alter the already accumulated unsorted count.</p>",
   "other": {
-   "B": "<p>Quantum detection occurs in automated apparatus.</p>",
-   "C": "<p>Photon momentum is set by wavelength.</p>",
-   "D": "<p>Distinguishable records reduce rather than strengthen direct interference.</p>"
+   "B": "<p>The two detector states can already be orthogonal before either file is inspected. That orthogonality removes the cross term in the pooled counts.</p>",
+   "C": "<p>Sorting changes the conditional sample. The unsorted signal already sums over distinct recorded outcomes.</p>",
+   "D": "<p>A detector that ends in exactly the same state for both paths has no distinguishing record. The loss depends on the route dependence of the detector state.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Fixed wavelength fixes energy <i>hc/λ</i> and momentum <i>h/λ</i> per photon. Lower intensity means fewer photons per time, so fewer electrons are tagged.</p><p>It identifies the probabilistic tagged fraction.</p>",
+  "why": "<p>With exposure time and geometry fixed, fewer photons in the slit region give each passing electron fewer chances to scatter. The fraction that keeps its path coherence can therefore rise even though an individual scattered photon can still resolve the slits.</p>",
   "other": {
-   "A": "<p>Individual photon energy does not scale with source intensity.</p>",
-   "B": "<p>Individual momentum is also fixed.</p>",
-   "C": "<p>Illumination intensity does not change aperture geometry.</p>"
+   "A": "<p>The photon energy <span class=\"fl-inline\">hc/\\lambda</span> depends on wavelength. Dimming changes how many photons arrive per second.</p>",
+   "B": "<p>Each photon still has momentum magnitude <span class=\"fl-inline\">h/\\lambda</span>. Reducing flux lowers the momentum delivered per unit time, averaged over many photons.</p>",
+   "C": "<p>The diffraction scale is set by the wavelength and numerical aperture. Fewer photons can increase counting noise without changing that optical scale.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('1-37', 'answers', {
   "page": 15,
   "why": "<p>At fixed collection angle the smallest separation resolved by a photon microscope scales as <span class=\"fl-inline\">\\lambda/\\mathrm{NA}</span>, where <span class=\"fl-inline\">\\mathrm{NA}</span> is its numerical aperture. Increasing <span class=\"fl-inline\">\\lambda</span> reduces the photon momentum <span class=\"fl-inline\">h/\\lambda</span>, but it broadens the image from each slit. Overlapping images make the two routes harder to distinguish.</p>",
   "other": {
-   "A": "<p>Spatial resolution worsens with increasing wavelength.</p>",
-   "C": "<p>Photon momentum decreases, not increases.</p>",
-   "D": "<p>Long wavelength undermines path knowledge.</p>"
+   "A": "<p>Both trends run the other way. Photon momentum falls while the diffraction spot grows.</p>",
+   "C": "<p>The resolution trend is correct, but photon momentum is inversely proportional to wavelength. For a fixed scattering angle the impulse decreases.</p>",
+   "D": "<p>A smaller typical impulse comes at the cost of a larger diffraction spot. Two nearby origins then produce more similar images.</p>"
   }
  },
  "MCQ-35": {
@@ -344,29 +344,29 @@ Feynman.add('1-37', 'answers', {
   "page": 16,
   "why": "<p>For a vacuum photon use the frequency <span class=\"fl-inline\">c/\\lambda</span> in Planck’s energy relation. Since a massless particle has <span class=\"fl-inline\">E=pc</span>, dividing that energy by <span class=\"fl-inline\">c</span> gives</p><span class=\"fl-display\">p=E/c=(hc/\\lambda )/c=h/\\lambda .</span><p>A longer wavelength therefore reduces the momentum available for recoil in a path measurement.</p>",
   "other": {
-   "B": "<p>It has wrong dimensions and wavelength trend.</p>",
-   "C": "<p>It is the reciprocal of the correct expression times constants.</p>",
-   "D": "<p><i>hc/λ</i> is energy, not momentum.</p>"
+   "B": "<p>Doubling the wavelength halves the photon energy and hence the momentum. This product would double the momentum.</p>",
+   "C": "<p>The ratio of length to action has units of inverse momentum. The requested momentum must have units of mass times speed.</p>",
+   "D": "<p>This is the photon energy. Dividing by <span class=\"fl-inline\">c</span> converts that energy into momentum magnitude.</p>"
   }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Normalized identical marker states satisfy <i>D<sub>1</sub>=D<sub>2</sub></i>, so their inner product has magnitude one. They carry no path distinction.</p><p>No marker distinction leaves the ideal path cross term intact.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">|D_1\\rangle=|D_2\\rangle=|D\\rangle</span>. Their inner product is <span class=\"fl-inline\">\\langle D|D\\rangle=1</span>. The detector state factors out of the full state, so this marker alone cannot reduce the interference contrast.</p>",
   "other": {
-   "A": "<p>Zero overlap corresponds to orthogonal, perfectly distinguishable records.</p>",
-   "B": "<p>There is no universal half-overlap.</p>",
-   "D": "<p>Normalized state overlaps cannot be infinite.</p>"
+   "A": "<p>A zero overlap would make the marker states perfectly distinguishable. Identical normalized states have maximal overlap.</p>",
+   "B": "<p>The two path populations can each equal one half. Their probabilities do not set the inner product of the two records.</p>",
+   "D": "<p>This could be the amplitude of one branch of a balanced splitter. The marker overlap compares normalized detector states rather than splitter amplitudes.</p>"
   }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Orthogonal marker states are perfectly distinguishable and have inner product zero. Tracing over the marker multiplies the electron cross term by zero.</p><p>It connects orthogonality to lost direct interference.</p>",
+  "why": "<p>The overlap <span class=\"fl-inline\">\\langle D_1|D_2\\rangle</span> multiplies the cross product of the path amplitudes. For orthogonal records it vanishes, leaving <span class=\"fl-inline\">|a|^2+|b|^2</span> for the bin. Neither path has to be blocked.</p>",
   "other": {
-   "A": "<p>Unit overlap means identical markers.</p>",
-   "C": "<p>Normalized overlap magnitude cannot be two.</p>",
-   "D": "<p>Complex overlap does not create negative event counts.</p>"
+   "A": "<p>Unit overlap in magnitude means identical marker states up to phase. Orthogonality puts them at the opposite limit.</p>",
+   "C": "<p>The two individual path probabilities remain. Only the term involving both paths vanishes when the marker overlap is zero.</p>",
+   "D": "<p>A relative phase of <span class=\"fl-inline\">\\pi</span> could reverse a fringe while preserving the overlap magnitude. Orthogonal markers remove the modulation.</p>"
   }
  },
  "MCQ-38": {
