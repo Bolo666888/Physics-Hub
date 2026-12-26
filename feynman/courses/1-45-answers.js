@@ -144,7 +144,7 @@ Feynman.add('1-45', 'answers', {
   "page": 7,
   "why": "<p>For a fixed amount of ideal gas, <span class=\"fl-inline\">V=nRT/P</span>. At constant pressure <span class=\"fl-inline\">T(\\partial V/\\partial T)_P=V</span>, so</p><span class=\"fl-display\">\\left(\\frac{\\partial H}{\\partial P}\\right)_T=V-V=0.</span><p>The same result follows from <span class=\"fl-inline\">H=U(T)+nRT</span>. Once <span class=\"fl-inline\">T</span> is fixed, neither term changes with pressure.</p>",
   "other": {
-   "B": "<p>This omits the thermal-expansion term.</p>",
+   "B": "<p>The term <span class=\"fl-inline\">V</span> is only part of <span class=\"fl-inline\">(\\partial H/\\partial P)_T</span>. For an ideal gas <span class=\"fl-inline\">T(\\partial V/\\partial T)_P=nRT/P=V</span>, so the thermal expansion term cancels it.</p>",
    "C": "<p>This would require twice the thermal contribution rather than cancellation.</p>",
    "D": "<p>Energy divided by pressure has dimensions of volume. The quantity <span class=\"fl-inline\">RT/P^2</span> is molar volume divided by pressure.</p>"
   }
@@ -264,7 +264,7 @@ Feynman.add('1-45', 'answers', {
   "page": 10,
   "why": "<p>For ordinary ice melting near atmospheric pressure, the same amount of water occupies less volume as liquid than as solid. In the Clapeyron relation,</p><span class=\"fl-display\">\\frac{dP}{dT}=\\frac{L_f}{T(V_L-V_S)},</span><p>the numerator is positive and the denominator negative. Raising pressure favors the smaller-volume phase and lowers the melting temperature.</p>",
   "other": {
-   "A": "<p>Melting absorbs positive latent heat.</p>",
+   "A": "<p>For melting, <span class=\"fl-inline\">L_f=T(S_L-S_S)&gt;0</span>. The negative slope comes from the loss of volume as ordinary ice melts.</p>",
    "C": "<p>Thermodynamic temperature is positive in this regime.</p>",
    "D": "<p>Ice has nonzero entropy except in the idealized zero-temperature perfect-crystal limit.</p>"
   }
@@ -285,8 +285,8 @@ Feynman.add('1-45', 'answers', {
   "why": "<p>As the liquid and vapor become indistinguishable, both <span class=\"fl-inline\">V_G-V_L</span> and <span class=\"fl-inline\">L</span> tend to zero. Neglecting <span class=\"fl-inline\">V_L</span> and treating <span class=\"fl-inline\">L</span> as constant then breaks down. In the full ratio <span class=\"fl-inline\">L/[T(V_G-V_L)]</span>, vanishing numerator and denominator alone tell us neither the size nor the sign of the limiting slope.</p>",
   "other": {
    "A": "<p>Absolute temperature remains the proper scale.</p>",
-   "B": "<p>Critical pressure is not zero.</p>",
-   "C": "<p>Energy conservation remains valid.</p>"
+   "B": "<p>Liquid and vapor become indistinguishable at a finite critical pressure. Their molar volumes approach one another, making the neglected liquid volume important.</p>",
+   "C": "<p>The first law still applies. The approximations that fail are dilute ideal vapor, negligible liquid volume and nearly constant latent heat.</p>"
   }
  },
  "MCQ-30": {
@@ -355,8 +355,8 @@ Feynman.add('1-45', 'answers', {
   "why": "<p>Radiation striking a wall delivers normal momentum. One factor of <span class=\"fl-inline\">\\cos\\theta</span> projects photon momentum onto the normal. Another counts how rapidly the photons cross the surface. For isotropic radiation each of the three squared direction cosines has the same mean and their sum is one. Thus</p><span class=\"fl-display\">P=u\\langle\\cos^2\\theta\\rangle=\\frac u3.</span>",
   "other": {
    "A": "<p>Radiation momentum directions reduce the normal pressure relative to total energy density.</p>",
-   "C": "<p>This reverses the correct factor.</p>",
-   "D": "<p>Dividing by speed gives incompatible dimensions.</p>"
+   "C": "<p>The pressure on one wall involves one squared direction cosine. Isotropy divides the sum of all three, which is one, equally among the axes.</p>",
+   "D": "<p>Pressure and energy density both have units <span class=\"fl-inline\">\\mathrm{J/m^3}</span>. Dividing <span class=\"fl-inline\">u</span> by <span class=\"fl-inline\">c</span> instead gives momentum per unit volume.</p>"
   }
  },
  "MCQ-37": {
@@ -445,7 +445,7 @@ Feynman.add('1-45', 'answers', {
   "why": "<p>Thermodynamics with <span class=\"fl-inline\">P=u/3</span> fixes the fourth power of temperature. Counting the electromagnetic modes and weighting them with the Planck distribution fixes the coefficient as well,</p><span class=\"fl-display\">\\sigma=\\frac{\\pi^2 k_B^4}{60\\hbar^3c^2}.</span><p>This predicts the absolute emitted power per area at a specified temperature.</p>",
   "other": {
    "A": "<p>Radiation pressure follows from electromagnetic momentum transfer.</p>",
-   "B": "<p>Thermodynamics establishes the fourth-power increase.</p>",
+   "B": "<p>For <span class=\"fl-inline\">U=u(T)V</span> and <span class=\"fl-inline\">P=u/3</span>, the identity <span class=\"fl-inline\">(\\partial U/\\partial V)_T=T(\\partial P/\\partial T)_V-P</span> gives <span class=\"fl-inline\">T\\,du/dT=4u</span>. This fixes the temperature dependence <span class=\"fl-inline\">u\\propto T^4</span> while leaving a constant to determine.</p>",
    "D": "<p>Energy conservation is a general law used throughout.</p>"
   }
  },
