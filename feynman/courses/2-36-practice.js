@@ -476,7 +476,7 @@ Feynman.add('2-36', 'practice', {
     "It reduces inductance in inverse proportion to area.",
     "It raises inductance as the square of area.",
     "It changes the stored flux but leaves the flux linkage per current unchanged.",
-    "It increases <i>L</i> proportionally in the ideal model."
+    "It increases <span class=\"fl-inline\">L</span> proportionally in the ideal model."
    ],
    "section": "4"
   },
@@ -487,7 +487,7 @@ Feynman.add('2-36', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">BH</span> for a ramp from zero field.",
     "<span class=\"fl-inline\">H^2/(2\\mu)</span>.",
-    "<i>w=BH/2</i>.",
+    "<span class=\"fl-inline\">w=BH/2</span>",
     "<span class=\"fl-inline\">B^2\\mu/2</span>."
    ],
    "section": "4"

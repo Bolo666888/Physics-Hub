@@ -342,42 +342,82 @@ Feynman.add('2-36', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Expanding near <span class=\"fl-inline\">H_0</span> gives <span class=\"fl-inline\">\\Delta B\\simeq(dB/dH)_{H_0}\\Delta H</span>. The local tangent therefore sets the incremental response. If the ripple traverses a hysteretic minor loop, specify the measured incremental behavior on that loop.</p>"
+  "why": "<p>Expanding near <span class=\"fl-inline\">H_0</span> gives <span class=\"fl-inline\">\\Delta B\\simeq(dB/dH)_{H_0}\\Delta H</span>. The local tangent therefore sets the incremental response. If the ripple traverses a hysteretic minor loop, specify the measured incremental behavior on that loop.</p>",
+  "other": {
+   "A": "<p>A chord describes the full bias relative to the origin. For a curved response it need not point along the tangent at the bias.</p>",
+   "C": "<p>The material moment can still vary as the field changes. A vacuum-dominated slope is a special limit deep in saturation.</p>",
+   "D": "<p>The two axis intercepts describe reversal history. Neither specifies the slope on the operating branch at an arbitrary bias.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Differentiate the SI definition to get <span class=\"fl-inline\">dB/dH=\\mu_0(1+dM/dH)</span>. As the magnetic contribution to the slope dies away the vacuum term remains. The induction itself can still be much larger than <span class=\"fl-inline\">\\mu_0H</span> because of the offset <span class=\"fl-inline\">\\mu_0 M_s</span>.</p>"
+  "why": "<p>Differentiate the SI definition to get <span class=\"fl-inline\">dB/dH=\\mu_0(1+dM/dH)</span>. As the magnetic contribution to the slope dies away the vacuum term remains. The induction itself can still be much larger than <span class=\"fl-inline\">\\mu_0H</span> because of the offset <span class=\"fl-inline\">\\mu_0 M_s</span>.</p>",
+  "other": {
+   "A": "<p>A constant magnetization removes its own derivative, leaving the direct <span class=\"fl-inline\">\\mu_0H</span> contribution to the induction.</p>",
+   "B": "<p>Spontaneous magnetization has field-strength units. A derivative of induction with respect to field strength has permeability units.</p>",
+   "C": "<p>A large magnetization can lie on a nearly horizontal part of the magnetization curve. The derivative can be small there.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Multiplication by <span class=\"fl-inline\">V</span> converts energy density to joules per cycle. Multiplication by <span class=\"fl-inline\">f</span> converts this to joules per second, <span class=\"fl-inline\">P_{\\rm hyst}=fVw_{\\rm loop}</span>. At high frequency other losses and changes in loop shape may matter.</p>"
+  "why": "<p>Multiplication by <span class=\"fl-inline\">V</span> converts energy density to joules per cycle. Multiplication by <span class=\"fl-inline\">f</span> converts this to joules per second, <span class=\"fl-inline\">P_{\\rm hyst}=fVw_{\\rm loop}</span>. At high frequency other losses and changes in loop shape may matter.</p>",
+  "other": {
+   "A": "<p>Energy per volume becomes total energy upon multiplication by the volume. Dividing would introduce a second inverse volume factor.</p>",
+   "B": "<p>The loss increases with the number of identical cycles completed each second. Dividing by frequency reverses that dependence.</p>",
+   "D": "<p>This gives a power density in watts per cubic metre. A larger volume executing the same loop dissipates more total power.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 22,
-  "why": "<p>The formula <span class=\"fl-inline\">L=\\mu N_t^2 A/\\ell</span> contains the turn count twice. Substituting <span class=\"fl-inline\">2N_t</span> multiplies <span class=\"fl-inline\">L</span> by <span class=\"fl-inline\">2^2=4</span>. A real increase in winding resistance is a separate circuit effect.</p>"
+  "why": "<p>The formula <span class=\"fl-inline\">L=\\mu N_t^2 A/\\ell</span> contains the turn count twice. Substituting <span class=\"fl-inline\">2N_t</span> multiplies <span class=\"fl-inline\">L</span> by <span class=\"fl-inline\">2^2=4</span>. A real increase in winding resistance is a separate circuit effect.</p>",
+  "other": {
+   "A": "<p>Each extra turn also contributes to the magnetizing field. Both the flux per turn and the number of linked turns double.</p>",
+   "C": "<p>Each turn encircles the same core. The mean magnetic path is fixed and the enclosed ampere-turns increase.</p>",
+   "D": "<p>A fixed area converts any increased induction directly to increased flux. The new number of turns links that larger flux.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The slope <span class=\"fl-inline\">dB/dH</span> decreases once additional field produces little extra material magnetization. Since <span class=\"fl-inline\">L_{\\rm inc}</span> is proportional to that slope, it falls toward a smaller value set mainly by the vacuum term.</p>"
+  "why": "<p>The slope <span class=\"fl-inline\">dB/dH</span> decreases once additional field produces little extra material magnetization. Since <span class=\"fl-inline\">L_{\\rm inc}</span> is proportional to that slope, it falls toward a smaller value set mainly by the vacuum term.</p>",
+  "other": {
+   "A": "<p>Incremental inductance measures the change of flux linkage with current. A high flux value can have a small local derivative.</p>",
+   "C": "<p>Turns and geometry fix a multiplier of the material slope. The slope can change as the bias changes.</p>",
+   "D": "<p>Saturation makes the magnetization derivative small. The induction still changes through the vacuum term, leaving a finite inductance.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 24,
-  "why": "<p>The same current gives the same mean <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">B</span>. More area then links proportionally more flux through each turn. Thus a doubled area gives twice the flux linkage and twice the inductance.</p>"
+  "why": "<p>The same current gives the same mean <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">B</span>. More area then links proportionally more flux through each turn. Thus a doubled area gives twice the flux linkage and twice the inductance.</p>",
+  "other": {
+   "A": "<p>More cross section reduces the reluctance. At the same current this increases the flux and hence the inductance.</p>",
+   "B": "<p>At fixed path length the field strength has no additional factor of area. The area enters just once when converting induction to flux.</p>",
+   "C": "<p>Flux linkage is the per-turn flux multiplied by the fixed number of turns. If that flux increases at fixed current, so does inductance.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 24,
-  "why": "<p>In the integral substitute <span class=\"fl-inline\">H(B')=B'/\\mu</span>. The result is <span class=\"fl-inline\">B^2/(2\\mu)=BH/2</span>, the area of a triangle under the linear relation. A nonlinear curve generally requires the full integral.</p>"
+  "why": "<p>In the integral substitute <span class=\"fl-inline\">H(B')=B'/\\mu</span>. The result is <span class=\"fl-inline\">B^2/(2\\mu)=BH/2</span>, the area of a triangle under the linear relation. A nonlinear curve generally requires the full integral.</p>",
+  "other": {
+   "A": "<p>Using the final field strength throughout the ramp overestimates the integral. Its average over the linear change of induction is half its final value.</p>",
+   "B": "<p>In field-strength variables <span class=\"fl-inline\">dB=\\mu\\,dH</span>. Integration therefore multiplies the squared strength by permeability.</p>",
+   "D": "<p>In induction variables <span class=\"fl-inline\">H=B/\\mu</span>. The energy then involves the squared induction divided by permeability.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>The gap adds reluctance in series while <span class=\"fl-inline\">L=N_t^2/\\mathcal R_{\\rm total}</span>. The inductance falls. When much of the total reluctance comes from air, a fractional change of core permeability has less effect on the total.</p>"
+  "why": "<p>The gap adds reluctance in series while <span class=\"fl-inline\">L=N_t^2/\\mathcal R_{\\rm total}</span>. The inductance falls. When much of the total reluctance comes from air, a fractional change of core permeability has less effect on the total.</p>",
+  "other": {
+   "A": "<p>Large field strength in the air consumes much of the available magnetomotive force. For a fixed current the circuit then carries less flux.</p>",
+   "B": "<p>Continuity relates the flux in the two regions of the gapped circuit. It does not fix the value relative to the original ungapped core.</p>",
+   "C": "<p>When the gap dominates, reluctance grows in proportion to gap length. Inductance depends on the reciprocal of that reluctance.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "B",
