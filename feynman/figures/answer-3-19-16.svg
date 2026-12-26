@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="425" viewBox="0 0 720 425" role="img" aria-labelledby="title description">
+<title id="title">Filling three p orbitals</title>
+<desc id="description">Nitrogen and phosphorus have one electron in each of the three p orbitals. Oxygen and sulfur have a fourth electron paired with opposite spin in one orbital.</desc>
+<rect x="1" y="1" width="718" height="423" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="46" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="664">Where the fourth p electron goes</text>
+<text x="122" y="143" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">N and P</text>
+<text x="122" y="181" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">Half-filled</text>
+<rect x="245" y="103" width="114" height="110" rx="9" fill="#1a2a3c" stroke="#40536c" stroke-width="3"/>
+<path d="M302 191L302 136.52" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M302 125L310.64 143L302 139.04L293.36 143Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<rect x="384" y="103" width="114" height="110" rx="9" fill="#1a2a3c" stroke="#40536c" stroke-width="3"/>
+<path d="M441 191L441 136.52" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M441 125L449.64 143L441 139.04L432.36 143Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<rect x="523" y="103" width="114" height="110" rx="9" fill="#1a2a3c" stroke="#40536c" stroke-width="3"/>
+<path d="M580 191L580 136.52" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M580 125L588.64 143L580 139.04L571.36 143Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="122" y="303" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">O and S</text>
+<text x="122" y="341" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">One pair</text>
+<rect x="245" y="263" width="114" height="110" rx="9" fill="#1a2a3c" stroke="#40536c" stroke-width="3"/>
+<path d="M282 351L282 296.52" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M282 285L290.64 303L282 299.04L273.36 303Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M322 285L322 339.48" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M322 351L313.36 333L322 336.96L330.64 333Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<rect x="384" y="263" width="114" height="110" rx="9" fill="#1a2a3c" stroke="#40536c" stroke-width="3"/>
+<path d="M441 351L441 296.52" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M441 285L449.64 303L441 299.04L432.36 303Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<rect x="523" y="263" width="114" height="110" rx="9" fill="#1a2a3c" stroke="#40536c" stroke-width="3"/>
+<path d="M580 351L580 296.52" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M580 285L588.64 303L580 299.04L571.36 303Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M48 238L672 238" fill="none" stroke="#40536c" stroke-width="2"/>
+</g>
+</svg>

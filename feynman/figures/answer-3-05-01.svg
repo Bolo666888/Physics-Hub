@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="447" viewBox="0 0 720 447" role="img" aria-labelledby="title description">
+<title id="title">Three stages of a spin-one filter</title>
+<desc id="description">Three unmasked paths split and recombine. Each outer path starts to curve away, reverses curvature for twice the distance, and returns to the original line with zero transverse velocity.</desc>
+<rect x="1" y="1" width="718" height="445" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="361" y="45" fill="#eff5ff" font-size="30" text-anchor="middle" font-weight="665">Splitting and recombining three paths</text>
+<rect x="84" y="125" width="138" height="265" stroke="#40536c" fill="#182636" stroke-width="2"/>
+<text x="153" y="108" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">+a</text>
+<text x="153" y="426" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">τ</text>
+<rect x="222" y="125" width="276" height="265" stroke="#40536c" fill="#182636" stroke-width="2"/>
+<text x="360" y="108" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">−a</text>
+<text x="360" y="426" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">2τ</text>
+<rect x="498" y="125" width="138" height="265" stroke="#40536c" fill="#182636" stroke-width="2"/>
+<text x="567" y="108" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">+a</text>
+<text x="567" y="426" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">τ</text>
+<path d="M360 126L360 389" fill="none" stroke="#b5c8df" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M33 260L678 260" fill="none" stroke="#eff5ff" stroke-width="4"/>
+<path d="M84 260Q153 260 222 205Q360 95 498 205Q567 260 636 260" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<circle cx="360" cy="150" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<path d="M84 260Q153 260 222 315Q360 425 498 315Q567 260 636 260" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<circle cx="360" cy="370" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="360" cy="260" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<path d="M637 260L679.76 260" fill="none" stroke="#eff5ff" stroke-width="4"/>
+<path d="M690 260L674 267.68L677.52 260L674 252.32Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+</g>
+</svg>
