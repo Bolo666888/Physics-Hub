@@ -196,6 +196,7 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
     solutionDisplays += (JSON.stringify(answers).match(/fl-display/g) || []).length;
     const questions = practice.questions;
     const explanations = new Map();
+    const scoringGuides = new Map();
     assert.equal(questions.length, entry.mcq + entry.frq + Number(!!entry.bonus), key);
     assert.equal(Object.keys(answers).length, questions.length, key);
     for (const [i, q] of questions.entries()) {
@@ -221,15 +222,18 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         assert(choices.every(Boolean), id);
         assert.equal(new Set(choices).size, 4, id + ' duplicate choice');
         assert.match(solution.answer, /^[ABCD]$/, id);
-        if (solution.other) {
-          const wrong = [...'ABCD'].filter(letter => letter !== solution.answer);
-          assert.deepEqual(Object.keys(solution.other).sort(), wrong, id + ' incomplete or miskeyed feedback');
-          const reasons = wrong.map(letter => solution.other[letter].replace(/<[^>]*>/g, '').trim());
-          assert(reasons.every(Boolean), id + ' empty choice feedback');
-          assert.equal(new Set(reasons).size, wrong.length, id + ' duplicate choice feedback');
-        }
+        assert(solution.other, id + ' missing wrong-choice feedback');
+        const wrong = [...'ABCD'].filter(letter => letter !== solution.answer);
+        assert.deepEqual(Object.keys(solution.other).sort(), wrong, id + ' incomplete or miskeyed feedback');
+        const reasons = wrong.map(letter => solution.other[letter].replace(/<[^>]*>/g, '').trim());
+        assert(reasons.every(Boolean), id + ' empty choice feedback');
+        assert.equal(new Set(reasons).size, wrong.length, id + ' duplicate choice feedback');
       } else {
         assert(!q.choices && !solution.answer, id);
+        assert(solution.review?.trim(), id + ' missing scoring guide');
+        const guide = solution.review.trim().replace(/\s+/g, ' ');
+        assert(!scoringGuides.has(guide), id + ' repeats the scoring guide from ' + scoringGuides.get(guide));
+        scoringGuides.set(guide, id);
         // A standalone part label used to lead straight into a substitution,
         // without any indication of which principle the calculation uses.
         assert.doesNotMatch(solution.why, /<p>(?:<b>)?\([a-d]\)(?:<\/b>)?<\/p>\s*<span class="fl-display">/,
