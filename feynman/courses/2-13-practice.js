@@ -435,96 +435,96 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>How can changing inertial frame alter the electric and magnetic contributions to the force on a charge?</p>",
+   "prompt": "<p>In the lab a charge moves parallel to a neutral current-carrying wire and feels a transverse magnetic force. In the charge's instantaneous rest frame, what can account for its deflection?</p>",
    "choices": [
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "There is one privileged frame in which magnetic field must be defined.",
-    "A force may be magnetic in one inertial frame and electric in another.",
-    "The result is zero for every source, geometry, and reference frame."
+    "The magnetic field pushes the stationary charge with the original speed as a multiplier.",
+    "The deflection disappears once the charge is at rest.",
+    "An electric field from the wire's transformed charge density.",
+    "The charge itself changes sign under the change of frame."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>A force may be magnetic in one inertial frame and electric in another. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Two inertial observers describe a deflection by a current-carrying wire. One finds a magnetic force and the other an electric force. What must agree when the observers compare their predictions correctly?</p>",
    "choices": [
-    "The combined electromagnetic prediction remains consistent.",
-    "There is one privileged frame in which magnetic field must be defined.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "The prediction must be independent of charge, current, distance, and reference frame."
+    "The predicted particle and detector intersection events after transforming the coordinates.",
+    "The separate numerical electric and magnetic force contributions.",
+    "The particle's coordinate acceleration at the same event.",
+    "The charge density of the wire per unit laboratory volume as measured in each frame."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>How does the invariance of a particle’s charge affect the density measured by a moving observer?</p>",
+   "prompt": "<p>Two observers describe the same marked group of charged particles moving together. What can change under an inertial boost?</p>",
    "choices": [
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "Particle charge is invariant while charge density can change between frames.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "Each moving particle acquires a larger electric charge."
+    "Each particle's charge changes by a Lorentz factor.",
+    "The measured charge density can change while each particle's charge stays fixed.",
+    "The total charge of this same group must change if its length changes.",
+    "The density must stay fixed because the group is conserved."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>Particle charge is invariant while charge density can change between frames. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A uniformly moving bunch has rest density <span class=\"fl-inline\">\\rho_0</span> of charge and speed <span class=\"fl-inline\">0.80c</span> relative to the lab. What charge density does the lab find at one lab time?</p>",
    "choices": [
-    "The conclusion violates charge conservation in every possible circuit.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "Each moving particle acquires a larger electric charge.",
-    "Length contraction changes the occupied volume."
+    "<span class=\"fl-inline\">0.60\\rho_0</span>",
+    "<span class=\"fl-inline\">\\rho_0</span>",
+    "<span class=\"fl-inline\">(25/9)\\rho_0</span>",
+    "<span class=\"fl-inline\">(5/3)\\rho_0</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>A long wire carries steady current but has zero net charge density in the laboratory. What might an observer moving along it measure?</p>",
+   "prompt": "<p>A long wire has zero net laboratory charge density and a conventional current density <span class=\"fl-inline\">j_x&gt;0</span>. An observer moves along <span class=\"fl-inline\">+x</span> at speed <span class=\"fl-inline\">u&gt;0</span>. What sign of net charge density does this observer measure?</p>",
    "choices": [
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "A neutral current-carrying wire may be charged in a boosted frame.",
-    "Neutrality of a current is invariant under every boost."
+    "Positive because the conventional current is positive.",
+    "Zero because the wire is neutral in the lab.",
+    "Negative, with magnitude <span class=\"fl-inline\">\\gamma_u u j_x/c^2</span>.",
+    "Positive or negative depending only on whether the mobile carriers are electrons."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>A neutral current-carrying wire may be charged in a boosted frame. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A straight wire is neutral in the laboratory and carries current along <span class=\"fl-inline\">+x</span>. Compare the charge-density readings of observers moving at equal speeds along <span class=\"fl-inline\">+x</span>, <span class=\"fl-inline\">-x</span> and <span class=\"fl-inline\">+y</span>.</p>",
    "choices": [
-    "Neutrality of a current is invariant under every boost.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "Positive and negative populations transform differently because their velocities differ.",
-    "The conclusion violates charge conservation in every possible circuit."
+    "All three see zero net charge density.",
+    "The first two see the same signed density and the third sees zero.",
+    "The first two see opposite densities of equal magnitude and the third sees zero.",
+    "Only the observer moving along <span class=\"fl-inline\">+y</span> sees a nonzero density."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-43",
    "page": 15,
-   "prompt": "<p>Which quantities form the electromagnetic four-current?</p>",
+   "prompt": "<p>In SI units with <span class=\"fl-inline\">x^0=ct</span>, which list gives the contravariant four-current <span class=\"fl-inline\">J^\\mu</span> in terms of charge density <span class=\"fl-inline\">\\rho</span> and conventional current density <span class=\"fl-inline\">\\mathbf j</span>?</p>",
    "choices": [
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "Charge and current form <i>J<sup>μ</sup>=(cρ,</i> <b><i>j</i></b> <i>)</i>.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "Transverse current always mixes with density under an <i>x</i>-boost."
+    "<span class=\"fl-inline\">(\\rho,\\mathbf j)</span>",
+    "<span class=\"fl-inline\">(c\\rho,\\mathbf j)</span>",
+    "<span class=\"fl-inline\">(c\\rho,-\\mathbf j)</span>",
+    "<span class=\"fl-inline\">(c^2\\rho,\\mathbf j)</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>Charge and current form <i>J<sup>μ</sup>=(cρ,</i> <b><i>j</i></b> <i>)</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>An observer moves at <span class=\"fl-inline\">u=0.60c</span> along <span class=\"fl-inline\">+x</span> relative to a lab. At an event the lab measures <span class=\"fl-inline\">J^\\mu=(10,4,3,0)</span> in <span class=\"fl-inline\">\\mathrm{A/m^2}</span>, with time component <span class=\"fl-inline\">c\\rho</span>. What are the moving observer's components?</p>",
    "choices": [
-    "Transverse current always mixes with density under an <i>x</i>-boost.",
-    "A boost along <i>x</i> mixes density with longitudinal current.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "The conclusion violates charge conservation in every possible circuit."
+    "<span class=\"fl-inline\">(10,4,3,0)</span>",
+    "<span class=\"fl-inline\">(9.5,-2.5,3,0)</span>",
+    "<span class=\"fl-inline\">(15.5,12.5,3,0)</span>",
+    "<span class=\"fl-inline\">(9.5,-2.5,3.75,0)</span>"
    ],
    "section": "7"
   },

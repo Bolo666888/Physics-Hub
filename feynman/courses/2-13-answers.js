@@ -364,9 +364,9 @@ Feynman.add('2-13', 'answers', {
   "page": 28,
   "why": "<p>In the lab a moving charge beside a neutral wire can experience a purely magnetic force. In its instantaneous rest frame the velocity term vanishes. The wire can now have a net charge density, so an electric field produces the force.</p>",
   "other": {
-   "A": "<p>The velocity of the observer relative to the source determines how the field components transform.</p>",
-   "B": "<p>A frame can simplify one source or particle motion without becoming a preferred frame for all experiments.</p>",
-   "D": "<p>A change of frame can replace a magnetic contribution by a nonzero electric one.</p>"
+   "A": "<p>The velocity in the force law must be the velocity measured in that frame. It is instantaneously zero.</p>",
+   "B": "<p>The instantaneous rest condition fixes velocity at one event. It does not prevent acceleration there.</p>",
+   "D": "<p>Each particle retains its charge. The source charge and current densities mix under the boost.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('2-13', 'answers', {
   "page": 29,
   "why": "<p>The two observers compare the same particle trajectory after transforming both space and time. The electric and magnetic contributions can change, and even the numerical three-force can differ. Correctly transformed predictions still describe the same deflection.</p>",
   "other": {
-   "B": "<p>A frame can simplify one source or particle motion without becoming a preferred frame for all experiments.</p>",
-   "C": "<p>Redistributing the electric and magnetic contributions does not change the conserved charge of the particle.</p>",
-   "D": "<p>The division into electric and magnetic forces depends on both the observer and the particle velocity.</p>"
+   "B": "<p>A boost mixes electric and magnetic components. A force that was magnetic in one description can be electric in another.</p>",
+   "C": "<p>Coordinate velocities and times transform between frames, so their derivatives need not have the same numerical values.</p>",
+   "D": "<p>Each observer uses a different simultaneous slice of the current-carrying wire. Agreement on total particle charges permits different local densities.</p>"
   }
  },
  "MCQ-39": {
@@ -384,29 +384,29 @@ Feynman.add('2-13', 'answers', {
   "page": 29,
   "why": "<p>The charge on an individual particle is unchanged by a boost. Density divides charge by the volume occupied at one time in the observer’s frame. Different observers use different simultaneous slices and can assign different volumes to the same moving collection.</p>",
   "other": {
-   "A": "<p>Length contraction concerns the dimension parallel to the relative motion, so orientation matters.</p>",
-   "C": "<p>A collection of particles of one sign has nonzero charge density in every ordinary inertial frame.</p>",
-   "D": "<p>The same charge can occupy a shorter measured length. There is no need for a change in particle charge.</p>"
+   "A": "<p>The individual charge of a particle is invariant. The volume used for density changes with the observer.</p>",
+   "C": "<p>Shortening the measured length increases charge per volume for a common moving group. It does not remove or add marked particles.</p>",
+   "D": "<p>Fixed charge alone cannot fix a ratio of charge to volume. Length along the motion depends on the frame.</p>"
   }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 30,
-  "why": "<p>For a single population moving with speed <span class=\"fl-inline\">v</span>, a segment of rest length <span class=\"fl-inline\">L_0</span> has length <span class=\"fl-inline\">L_0/\\gamma_v</span> along the motion. Its transverse area and total charge are unchanged. Thus the measured density is <span class=\"fl-inline\">\\gamma_v\\rho_0</span>.</p>",
+  "why": "<p>The charge of the marked bunch and its transverse area are invariant. Its laboratory length is <span class=\"fl-inline\">L_0/\\gamma</span>, so its laboratory volume is <span class=\"fl-inline\">V_0/\\gamma</span>. Therefore</p><span class=\"fl-display\">\\rho=\\frac{Q}{V_0/\\gamma}=\\gamma\\rho_0,</span><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-0.80^2}}=\\frac53.</span><p>A density measured at one lab time can exceed the magnitude of the proper density without any change in particle charge.</p>",
   "other": {
-   "A": "<p>Counting the same collection gives the same total charge despite the difference in measured volume.</p>",
-   "B": "<p>Even for fixed particle charge, density depends on the frame in which the volume is measured.</p>",
-   "C": "<p>The same charge can occupy a shorter measured length. There is no need for a change in particle charge.</p>"
+   "A": "<p>The longitudinal length and volume contract by <span class=\"fl-inline\">0.60</span>. The density divides by that smaller volume.</p>",
+   "B": "<p>This keeps the proper volume for both measurements. The lab measures the endpoints simultaneously in its own frame.</p>",
+   "C": "<p>Only the length parallel to motion contracts. A second Lorentz factor would require a second independent change of volume or charge.</p>"
   }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 31,
-  "why": "<p>The stationary positive ions and drifting electrons cancel in charge density in the laboratory. Their velocities differ, so a boost along the current changes their two densities by different factors. The cancellation can then fail even though each particle keeps its charge.</p>",
+  "why": "<p>For a boost along the current, the transformed charge density is</p><span class=\"fl-display\">\\rho'=\\gamma_u(\\rho-u j_x/c^2).</span><p>Lab neutrality sets <span class=\"fl-inline\">\\rho=0</span>, giving <span class=\"fl-inline\">\\rho'=-\\gamma_u u j_x/c^2&lt;0</span>. The stationary ions and the drifting charges cancel in the laboratory but their densities acquire different changes under the boost.</p>",
   "other": {
-   "A": "<p>The component of current parallel to the boost determines whether the density changes from zero.</p>",
-   "B": "<p>A longitudinal boost of a neutral current gives a nonzero density when <span class=\"fl-inline\">u j_x\\ne0</span>.</p>",
-   "D": "<p>Local neutrality can change when a boost mixes the nonzero current with the density.</p>"
+   "A": "<p>For a boost in the current direction, the term mixed into the time component has a minus sign.</p>",
+   "B": "<p>The positive and negative populations move at different speeds in the lab. Their densities transform differently.</p>",
+   "D": "<p>The transformed density depends on the net four-current. Its lab value is specified independently of the microscopic carrier model.</p>"
   }
  },
  "MCQ-42": {
@@ -414,9 +414,9 @@ Feynman.add('2-13', 'answers', {
   "page": 31,
   "why": "<p>For a wire along <span class=\"fl-inline\">x</span> with <span class=\"fl-inline\">\\rho=0</span>, an observer moving along <span class=\"fl-inline\">+x</span> at speed <span class=\"fl-inline\">u</span> finds <span class=\"fl-inline\">\\rho'=-\\gamma_u u j_x/c^2</span>. Reversing the boost reverses the excess charge. A boost perpendicular to the current would leave the net density zero.</p>",
   "other": {
-   "A": "<p>Local neutrality can change when a boost mixes the nonzero current with the density.</p>",
-   "B": "<p>Both the current and the observer velocity enter the transformed charge density.</p>",
-   "D": "<p>The population densities change with the measuring frame. Each carrier keeps its invariant charge.</p>"
+   "A": "<p>The two boosts along the wire mix the current into the net charge density. Only the transverse boost avoids this term here.</p>",
+   "B": "<p>The Lorentz factor depends on speed, but the current mixing term contains the signed velocity.</p>",
+   "D": "<p>The boost changes the density through <span class=\"fl-inline\">\\mathbf u\\cdot\\mathbf j</span>. The perpendicular boost makes this dot product vanish.</p>"
   }
  },
  "MCQ-43": {
@@ -424,19 +424,19 @@ Feynman.add('2-13', 'answers', {
   "page": 32,
   "why": "<p>For one population with rest charge density <span class=\"fl-inline\">\\rho_0</span> and velocity <span class=\"fl-inline\">\\mathbf v</span>, the lab density is <span class=\"fl-inline\">\\gamma_v\\rho_0</span> and the current is <span class=\"fl-inline\">\\rho\\mathbf v</span>. Thus <span class=\"fl-inline\">(c\\rho,\\mathbf j)</span> equals <span class=\"fl-inline\">\\rho_0</span> times the four-velocity. Different populations add as four-vectors.</p>",
   "other": {
-   "A": "<p>One must specify the boost direction to identify the longitudinal current component.</p>",
-   "C": "<p>A stationary charged population has a nonzero time component even with no spatial current.</p>",
-   "D": "<p>Only the time component and the component along the boost mix in a pure boost along <span class=\"fl-inline\">x</span>.</p>"
+   "A": "<p>The first component would have charge-per-volume units while the others have charge-per-area-per-time units. The time coordinate is <span class=\"fl-inline\">ct</span>.</p>",
+   "C": "<p>For the <span class=\"fl-inline\">(+---)</span> convention this sign pattern belongs to lower-index components. The spatial contravariant components point along conventional current.</p>",
+   "D": "<p>One factor of speed suffices to convert charge density to current-density units. The second would leave incompatible components.</p>"
   }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 33,
-  "why": "<p>Under an <span class=\"fl-inline\">x</span> boost, the time component <span class=\"fl-inline\">c\\rho</span> mixes with <span class=\"fl-inline\">j_x</span> just as <span class=\"fl-inline\">ct</span> mixes with <span class=\"fl-inline\">x</span>. The two transverse components <span class=\"fl-inline\">j_y</span> and <span class=\"fl-inline\">j_z</span> remain unchanged for this boost.</p>",
+  "why": "<p>An <span class=\"fl-inline\">x</span> boost mixes <span class=\"fl-inline\">c\\rho</span> with <span class=\"fl-inline\">j_x</span>. With <span class=\"fl-inline\">\\gamma=1.25</span> the two transformed values in <span class=\"fl-inline\">\\mathrm{A/m^2}</span> are</p><span class=\"fl-display\">c\\rho'=1.25(10-0.60\\times4)=9.5,</span><span class=\"fl-display\">j_x'=1.25(4-0.60\\times10)=-2.5.</span><p>The transverse components remain <span class=\"fl-inline\">3</span> and <span class=\"fl-inline\">0</span>. The square <span class=\"fl-inline\">10^2-4^2-3^2=75</span> agrees with <span class=\"fl-inline\">9.5^2-(-2.5)^2-3^2</span>.</p>",
   "other": {
-   "A": "<p>Only the time component and the component along the boost mix in a pure boost along <span class=\"fl-inline\">x</span>.</p>",
-   "C": "<p>The components of the four-current transform between frames even though the combination is covariant.</p>",
-   "D": "<p>The four-divergence equation for this current expresses charge conservation in all inertial frames.</p>"
+   "A": "<p>These are the original components. The invariant is the Minkowski square of the list, not each entry.</p>",
+   "C": "<p>These signs correspond to the inverse boost. The specified observer moves along positive <span class=\"fl-inline\">x</span>.</p>",
+   "D": "<p>The boost leaves transverse current components unchanged. Multiplying <span class=\"fl-inline\">j_y</span> by <span class=\"fl-inline\">\\gamma</span> introduces an extra factor.</p>"
   }
  },
  "MCQ-45": {
