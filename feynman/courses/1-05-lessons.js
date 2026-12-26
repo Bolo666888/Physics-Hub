@@ -53,7 +53,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>During an interval defined by a reference clock as <i>24.000 h</i>, a test clock reads <i>24.012 h</i>. Its fractional rate error is approximately</p><span class=\"fl-display\">\\epsilon=\\frac{24.012-24.000}{24.000}=5.0\\times10^{-4}</span><p>The test clock gains <i>0.012 h=43.2 s</i> per reference day. If the rate error is stable, after seven days it gains about</p><span class=\"fl-display\">7(43.2\\,\\mathrm s)=302.4\\,\\mathrm s=5.04\\,\\mathrm{min}</span><p>The extrapolation assumes the drift rate remains constant; temperature-sensitive sand or mechanics could violate that assumption.</p>",
+    "body": "<p>During an interval of <span class=\"fl-inline\">24.000\\,\\mathrm h</span> on a reference clock, a test clock records <span class=\"fl-inline\">24.012\\,\\mathrm h</span>. Does it run fast or slow, and how much time would it gain or lose over a week at this rate?</p><p><b>Solution.</b> Subtract the two elapsed times. Divide the excess by the reference interval so the rate comparison is independent of the units.</p><span class=\"fl-display\">\\epsilon=\\frac{24.012-24.000}{24.000}=5.0\\times10^{-4}</span><p>The sign is positive. The clock gains <span class=\"fl-inline\">0.012\\,\\mathrm h</span> per reference day. Multiplying by <span class=\"fl-inline\">3600\\,\\mathrm{s/h}</span> gives <span class=\"fl-inline\">43.2\\,\\mathrm s</span> per day. With a stable rate the weekly gain is</p><span class=\"fl-display\">7(43.2\\,\\mathrm s)=302.4\\,\\mathrm s=5.04\\,\\mathrm{min}</span><p>As a check, multiplying the fractional error directly by seven days in seconds gives <span class=\"fl-inline\">0.00050(604800)=302.4\\,\\mathrm s</span>. Changing temperature or other conditions could invalidate the extrapolation.</p>",
     "heading": "Worked example 3: compare two clocks and estimate drift",
     "kind": "example"
    },
@@ -62,6 +62,12 @@ Feynman.add('1-05', 'lessons', [
     "heading": "Concept check 2",
     "kind": "check",
     "answer": "<p><b>Answer:</b> The fourth differs from the common rate of the other three. Agreement does not logically prove perfect uniformity, but diverse clocks agreeing provides stronger operational evidence than trusting one device.</p><p><b>Misconception - time is whatever a particular clock says.</b> A device is a realization of a time scale, not an unquestionable authority. Calibration, comparison, and uncertainty remain essential.</p>"
+   },
+   {
+    "heading": "Self-check · Resetting a fast clock",
+    "kind": "check",
+    "body": "<p>A clock with the rate error above starts <span class=\"fl-inline\">90\\,\\mathrm s</span> behind the reference. When will their displays first agree if neither is adjusted? Has the rate discrepancy disappeared at that instant?</p>",
+    "answer": "<p>The signed display difference after <span class=\"fl-inline\">t</span> reference seconds is <span class=\"fl-inline\">-90\\,\\mathrm s+0.00050t</span>. Set this equal to zero.</p><span class=\"fl-display\">t=\\frac{90\\,\\mathrm s}{0.00050}=180000\\,\\mathrm s=50\\,\\mathrm h</span><p>The displays agree once because the faster clock has made up its initial offset. One hour later it is already <span class=\"fl-inline\">0.00050(3600)=1.8\\,\\mathrm s</span> ahead. A rate comparison needs two readings separated in time.</p>"
    }
   ]
  },
@@ -81,7 +87,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A calibrated oscillator has frequency <i>f<sub>0</sub>=1.000 kHz</i>. Four successive oscillators each run <i>100</i> times faster. The final frequency is</p><span class=\"fl-display\">f_4=(100)^4 f_0=10^8(10^3\\,\\mathrm{Hz})=10^{11}\\,\\mathrm{Hz}</span><p>Its period is</p><span class=\"fl-display\">T_4=\\frac1{f_4}=1.0\\times10^{-11}\\,\\mathrm s</span><p>The arithmetic is simple; the experimental challenge is verifying each ratio and controlling systematic effects.</p>",
+    "body": "<p>A calibrated oscillator has frequency <span class=\"fl-inline\">f_0=1.000\\,\\mathrm{kHz}</span>. Four successive oscillators each run 100 times faster than the preceding one. Find the final frequency and period.</p><p><b>Solution.</b> Each comparison multiplies frequency by 100 and divides period by 100. Starting at <span class=\"fl-inline\">10^3\\,\\mathrm{Hz}</span>, the exponents go <span class=\"fl-inline\">3,5,7,9,11</span> over the four steps.</p><span class=\"fl-display\">f_4=(100)^4 f_0=10^8(10^3\\,\\mathrm{Hz})=10^{11}\\,\\mathrm{Hz}</span><p>The duration of one cycle is the reciprocal of cycles per second.</p><span class=\"fl-display\">T_4=\\frac1{f_4}=1.0\\times10^{-11}\\,\\mathrm s</span><p>That is <span class=\"fl-inline\">10\\,\\mathrm{ps}</span>. Multiplying this period by <span class=\"fl-inline\">100^4</span> recovers the <span class=\"fl-inline\">1\\,\\mathrm{ms}</span> period of the first oscillator. Each step needs a measured frequency ratio for the calibration to be reliable.</p>",
     "heading": "Worked example 4: descend a frequency chain",
     "kind": "example"
    },
@@ -91,7 +97,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A particle moving at <i>0.80c</i> travels an average of <i>2.4×10<sup>−7</sup> m</i> before decaying. Its laboratory lifetime is</p><span class=\"fl-display\">t_{\\mathrm{lab}}=\\frac{2.4\\times10^{-7}}{0.80(2.998\\times10^8)}\\,\\mathrm s\\approx1.00\\times10^{-15}\\,\\mathrm s</span><p>At <i>v=0.80c</i>,</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-0.80^2}}\\approx1.667</span><p>Therefore the proper lifetime is</p><span class=\"fl-display\">\\tau\\approx\\frac{1.00\\times10^{-15}}{1.667}\\,\\mathrm s\\approx6.0\\times10^{-16}\\,\\mathrm s</span>",
+    "body": "<p>A sample of particles of one species all move at <span class=\"fl-inline\">0.80c</span> and travel an average of <span class=\"fl-inline\">2.4\\times10^{-7}\\,\\mathrm m</span> before decaying. Infer the mean lifetime in the laboratory and in the particle rest frame.</p><p><b>Solution.</b> The distances and speed refer to the laboratory. Since the speed is common and constant, the mean distance divided by that speed gives the mean laboratory time.</p><span class=\"fl-display\">t_{\\mathrm{lab}}=\\frac{2.4\\times10^{-7}}{0.80(2.998\\times10^8)}\\,\\mathrm s\\approx1.00\\times10^{-15}\\,\\mathrm s</span><p>The moving particle accumulates less proper time than the laboratory clock interval. Compute the dilation factor from the speed ratio.</p><span class=\"fl-display\">\\gamma=\\frac1{\\sqrt{1-0.80^2}}\\approx1.667</span><p>Use <span class=\"fl-inline\">t_{\\rm lab}=\\gamma\\tau</span> and solve for the rest-frame mean lifetime.</p><span class=\"fl-display\">\\tau\\approx\\frac{1.00\\times10^{-15}}{1.667}\\,\\mathrm s\\approx6.0\\times10^{-16}\\,\\mathrm s</span><p>The invariant-interval check gives <span class=\"fl-inline\">\\tau/t_{\\rm lab}=\\sqrt{1-0.80^2}=0.60</span>. Both the order of magnitude and the direction of the correction agree.</p>",
     "heading": "Worked example 5: infer a short lifetime",
     "kind": "example"
    },
@@ -105,6 +111,12 @@ Feynman.add('1-05', 'lessons', [
     "heading": "Concept check 3",
     "kind": "check",
     "answer": "<p><b>Answer:</b> <i>L</i> and <i>v</i> are measured, and the relation between distance, speed, and elapsed time has been independently tested. The result is an inferred time within a stated model and frame.</p><p><b>Misconception - indirect means less real.</b> Direct perception is not the criterion for reality. An indirect result is strong when its calibration, assumptions, uncertainty, and cross-checks are strong.</p>"
+   },
+   {
+    "heading": "Self-check · Compare the mean tracks at two speeds",
+    "kind": "check",
+    "body": "<p>A second beam of the same species travels at <span class=\"fl-inline\">0.60c</span>. If the rest lifetime is unchanged, how long is its mean track? Does the distance scale in direct proportion to speed?</p>",
+    "answer": "<p>Use <span class=\"fl-inline\">L=\\beta\\gamma c\\tau</span>. At <span class=\"fl-inline\">0.60c</span> the factor <span class=\"fl-inline\">\\beta\\gamma</span> is <span class=\"fl-inline\">0.60/0.80=3/4</span>. At <span class=\"fl-inline\">0.80c</span> it was <span class=\"fl-inline\">0.80/0.60=4/3</span>.</p><span class=\"fl-display\">L_2=\\frac{3/4}{4/3}(2.4\\times10^{-7}\\,\\mathrm m)=1.35\\times10^{-7}\\,\\mathrm m</span><p>This is about <span class=\"fl-inline\">1.4\\times10^{-7}\\,\\mathrm m</span> at two significant figures. The slower beam travels less far both because its speed is lower and because its mean lifetime in the laboratory is shorter.</p>"
    }
   ]
  },
