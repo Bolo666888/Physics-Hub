@@ -577,6 +577,13 @@ const Feynman = (() => {
     const viewer = $('#fl-image');
     const img = viewer.querySelector('img');
     const pan = viewer.querySelector('.fl-pan');
+    const caption = viewer.querySelector('p');
+    viewer.addEventListener('close', () => {
+      if (viewer.open) return;
+      img.removeAttribute('src');
+      img.alt = '';
+      caption.replaceChildren();
+    });
     let scale = 1;
     function zoom(level) {
       const cx = (pan.scrollLeft + pan.clientWidth / 2) / scale;
@@ -597,7 +604,10 @@ const Feynman = (() => {
       const thumbnail = button.querySelector('img');
       img.src = thumbnail.src;
       img.alt = thumbnail.alt;
-      viewer.querySelector('p').textContent = button.closest('figure').querySelector('figcaption')?.textContent || '';
+      // A rendered formula contains both MathML and visual spans. Keep them
+      // together so the viewer presents the same single formula as the lesson.
+      const source = button.closest('figure').querySelector('figcaption');
+      caption.replaceChildren(...Array.from(source?.childNodes || [], node => node.cloneNode(true)));
       openDialog(viewer);
       zoom(1);
     });

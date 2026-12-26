@@ -1,9 +1,23 @@
 // Run with Playwright and Chrome. SITE_URL can point to a local server.
 const assert = require('node:assert/strict');
+const { readdirSync } = require('node:fs');
 const { chromium } = require('playwright');
 const { pathToFileURL } = require('node:url');
 const { resolve } = require('node:path');
 const base = process.env.SITE_URL || pathToFileURL(resolve('index.html')).href;
+
+// The filename identifies the chapter and question that owns each answer
+// sketch. Drive its real route so a misplaced sketch also fails this test.
+const answerRoutes = readdirSync('feynman/figures')
+  .filter(name => name.startsWith('answer-'))
+  .sort()
+  .map(name => {
+    const match = /^answer-([1-3])-(\d{2})-(\d{2})\.svg$/.exec(name);
+    assert(match, 'Unexpected answer figure name ' + name);
+    const [, volume, chapter, number] = match;
+    return [volume + '/' + Number(chapter) + '/practice/FRQ-' + number, [name.slice(0, -4)], true];
+  });
+assert(answerRoutes.length >= 44, 'Missing worked answer diagrams');
 
 async function checkViewer(browser, width, height) {
   const page = await browser.newPage({ viewport: { width, height }, reducedMotion: 'reduce' });
@@ -22,14 +36,14 @@ async function checkViewer(browser, width, height) {
     ['2/2/lesson/5', ['divergence', 'rotation']],
     ['2/2/lesson/6', ['curvature']],
     ['1/1/lesson/1', []],
-    ['1/39/practice/FRQ-13', ['answer-1-39-13'], true]
+    ...answerRoutes
   ]) {
     await page.goto(base + '#feynman/' + route);
     await page.locator('.fl-stage[aria-busy=false] .fl-reader').waitFor();
-    const figures = page.locator('.fl-figure');
+    const figures = page.locator(practice ? '.fl-solution .fl-figure' : '.fl-figure');
     const toggle = page.locator('.fl-solution .fl-toggle');
     if (practice) {
-      assert.equal(await figures.count(), 0, 'Answer figure shown early');
+      assert.equal(await page.locator('img[src*="/answer-"]').count(), 0, route + ' shows answer early');
       await toggle.click();
       await figures.first().waitFor();
     }
@@ -50,10 +64,10 @@ async function checkViewer(browser, width, height) {
       await pan.locator('img').evaluate(img => img.decode());
       assert.equal(await pan.locator('img').getAttribute('src'), new URL(src, base).href);
       assert.equal(await pan.locator('img').getAttribute('alt'), await button.locator('img').getAttribute('alt'));
-      assert.equal(await dialog.locator('p').textContent(), await figure.locator('figcaption').textContent());
+      assert.equal(await dialog.locator('p').innerHTML(), await figure.locator('figcaption').innerHTML(), route);
       assert(await smaller.isDisabled() && await larger.isEnabled());
       assert(await pan.evaluate(el => el.scrollLeft === 0 && el.scrollWidth === el.clientWidth));
-      assert(await dialog.evaluate(el => el.scrollWidth === el.clientWidth));
+      assert(await dialog.evaluate(el => el.scrollWidth === el.clientWidth), route + ' overflows viewer');
       for (let j = 0; j < 6; j++) await larger.click();
       assert(await larger.isDisabled());
       assert(await pan.evaluate(el => el.scrollWidth >= el.clientWidth * 3.99 && el.scrollLeft > 0));
@@ -63,12 +77,17 @@ async function checkViewer(browser, width, height) {
       if (count % 2) await page.keyboard.press('Escape');
       else await dialog.locator('[data-close]').click();
       await dialog.waitFor({ state: 'hidden' });
+      await page.waitForFunction(() => {
+        const viewer = document.querySelector('#fl-image');
+        const image = viewer.querySelector('img');
+        return !image.hasAttribute('src') && !image.alt && !viewer.querySelector('p').textContent;
+      });
       assert(await button.evaluate(el => document.activeElement === el));
       count++;
     }
     if (practice) {
       await toggle.click();
-      assert.equal(await figures.count(), 0, 'Answer figure retained on retry');
+      assert.equal(await page.locator('img[src*="/answer-"]').count(), 0, route + ' retains answer after hiding');
     }
   }
   assert.deepEqual(errors, []);
