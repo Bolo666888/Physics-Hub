@@ -462,22 +462,42 @@ Feynman.add('2-03', 'answers', {
  "MCQ-47": {
   "answer": "A",
   "page": 34,
-  "why": "<p>The gradient theorem measures the change of a scalar between endpoints. Stokes’ theorem relates circulation on a rim to curl flux over a surface. Gauss’s theorem relates flux on a closed surface to the integral of divergence in its volume. In each case the boundary has one fewer dimension than the region.</p>"
+  "why": "<p>The gradient theorem measures the change of a scalar between endpoints. Stokes’ theorem relates circulation on a rim to curl flux over a surface. Gauss’s theorem relates flux on a closed surface to the integral of divergence in its volume. In each case the boundary has one fewer dimension than the region.</p>",
+  "other": {
+   "B": "<p>The gradient is correctly placed. Stokes' theorem uses curl at the surface step, while divergence relates a volume to its enclosing surface.</p>",
+   "C": "<p>The middle operator is right. At the ends of a path we compare scalar values, and through a closed surface we measure net flux.</p>",
+   "D": "<p>Curl belongs with a loop bounding an oriented surface. A path with two endpoints calls for the gradient of a scalar.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 35,
-  "why": "<p>The measurement runs along a closed curve, so the boundary is a line. For a smooth field on a spanning surface, Stokes’ theorem gives that line integral from the surface integral of the normal component of curl. Gauss’s theorem would require the outward flux on a closed surface.</p>"
+  "why": "<p>The measurement runs along a closed curve, so the boundary is a line. For a smooth field on a spanning surface, Stokes’ theorem gives that line integral from the surface integral of the normal component of curl. Gauss’s theorem would require the outward flux on a closed surface.</p>",
+  "other": {
+   "A": "<p>The divergence integrated over a volume would measure a net flux across a closed boundary. The bowl is open.</p>",
+   "B": "<p>Integrating the normal field gives the flux through the bowl. Circulation around the rim requires the normal component after taking a curl.</p>",
+   "D": "<p>An unsigned magnitude cannot change sign when the boundary traversal reverses. It also does not isolate local rotation.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 36,
-  "why": "<p>Rotational symmetry makes the radial component constant on a sphere of radius <span class=\"fl-inline\">R</span>. It can therefore be pulled outside the flux integral, giving <span class=\"fl-inline\">\\Phi=4\\pi R^2 F_r(R)</span>. Without that symmetry, division by area would give only the mean normal component.</p>"
+  "why": "<p>Rotational symmetry makes the radial component constant on a sphere of radius <span class=\"fl-inline\">R</span>. It can therefore be pulled outside the flux integral, giving <span class=\"fl-inline\">\\Phi=4\\pi R^2 F_r(R)</span>. Without that symmetry, division by area would give only the mean normal component.</p>",
+  "other": {
+   "B": "<p>The divergence theorem constrains one integral. A change of field on one part of a nonsymmetric boundary can be compensated elsewhere.</p>",
+   "C": "<p>A field such as <span class=\"fl-inline\">\\mathbf A=\\mathbf r</span> has positive outward flux on any centered sphere of positive radius.</p>",
+   "D": "<p>The interior may contain sources. Only the common radial value on the chosen sphere is needed to write <span class=\"fl-inline\">\\Phi=4\\pi R^2 A_r(R)</span>.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 36,
-  "why": "<p>The divergence theorem evaluates the total as <span class=\"fl-inline\">qV</span> even on a complicated boundary. To see why more information is needed for the local field, add a constant vector to any solution. Its divergence is zero, so the total stays fixed while individual normal components can change.</p>"
+  "why": "<p>The divergence theorem evaluates the total as <span class=\"fl-inline\">qV</span> even on a complicated boundary. To see why more information is needed for the local field, add a constant vector to any solution. Its divergence is zero, so the total stays fixed while individual normal components can change.</p>",
+  "other": {
+   "A": "<p>Adding any constant vector leaves the divergence fixed and can change the field direction on the boundary.</p>",
+   "B": "<p>Adding a rigid rotation keeps the same divergence while changing circulation around loops normal to the rotation axis.</p>",
+   "C": "<p>A uniform added field can increase flux through one half and reduce it by the same amount through the other. The total stays fixed.</p>"
+  }
  },
  "FRQ-01": {
   "page": 37,
