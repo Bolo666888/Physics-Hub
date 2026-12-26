@@ -521,10 +521,10 @@ Feynman.add('2-26', 'practice', {
    "page": 14,
    "prompt": "<p>Using <span class=\"fl-inline\">F^{0i}=-E_i/c</span> and the time-positive metric, which equation gives the covariant Lorentz force?</p>",
    "choices": [
-    "<span class=\"fl-inline\">K=q\\mathbf E\\cdot\\mathbf B</span>",
-    "<span class=\"fl-inline\">K^\\mu=qF^{\\mu\\nu}</span>",
+    "<span class=\"fl-inline\">K^\\mu=qF^{\\nu\\mu}U_\\nu</span>",
+    "<span class=\"fl-inline\">K^\\mu=qF^{\\mu\\nu}U_\\nu/\\gamma_u</span>",
     "<span class=\"fl-inline\">K^\\mu=qF^{\\mu\\nu}U_\\nu</span>",
-    "<span class=\"fl-inline\">K^\\mu=qA^\\mu</span>"
+    "<span class=\"fl-inline\">K^\\mu=qF^{\\mu\\nu}P_\\nu</span>"
    ],
    "section": "4"
   },
@@ -533,7 +533,7 @@ Feynman.add('2-26', 'practice', {
    "page": 15,
    "prompt": "<p>Why does the electromagnetic four-force obey <span class=\"fl-inline\">K^\\mu U_\\mu=0</span>?</p>",
    "choices": [
-    "Four-force is zero.",
+    "The spatial force must always be perpendicular to the velocity.",
     "The field tensor is antisymmetric while <span class=\"fl-inline\">U_\\mu U_\\nu</span> is symmetric.",
     "Four-velocity is null.",
     "Electric power is always zero."
@@ -548,7 +548,7 @@ Feynman.add('2-26', 'practice', {
     "Its momentum direction.",
     "Its relativistic energy.",
     "Every momentum component.",
-    "Its position."
+    "The radius of curvature of its path in every magnetic field."
    ],
    "section": "4"
   },
@@ -559,7 +559,7 @@ Feynman.add('2-26', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">F_\\parallel=\\gamma_u m a_\\parallel</span>",
     "<span class=\"fl-inline\">F_\\parallel=ma_\\parallel/\\gamma_u^3</span>",
-    "<span class=\"fl-inline\">F_\\parallel=0</span> at all finite speeds",
+    "<span class=\"fl-inline\">F_\\parallel=\\gamma_u^2ma_\\parallel</span>",
     "<span class=\"fl-inline\">F_\\parallel=\\gamma_u^3ma_\\parallel</span>"
    ],
    "section": "4"
@@ -571,7 +571,7 @@ Feynman.add('2-26', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">F_\\perp=ma_\\perp/\\gamma_u</span>",
     "<span class=\"fl-inline\">F_\\perp=\\gamma_u ma_\\perp</span>",
-    "<span class=\"fl-inline\">F_\\perp=mc^2</span>",
+    "<span class=\"fl-inline\">F_\\perp=ma_\\perp</span>",
     "<span class=\"fl-inline\">F_\\perp=\\gamma_u^3ma_\\perp</span>"
    ],
    "section": "4"
@@ -579,7 +579,7 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-49",
    "page": 15,
-   "prompt": "<p>For what worldlines is particle proper time defined as used here?</p>",
+   "prompt": "<p>For which worldlines can elapsed particle proper time serve as a strictly increasing parameter along the path?</p>",
    "choices": [
     "Any spacelike curve.",
     "Timelike worldlines of massive particles.",
@@ -591,12 +591,12 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>For known mass and charge, what information must accompany the Lorentz-force law to determine the particle's trajectory?</p>",
+   "prompt": "<p>For a massive test particle of known mass and charge in prescribed smooth fields, what data determine its future trajectory from an initial lab time?</p>",
    "choices": [
-    "A rule setting every field to zero.",
-    "Only the particle rest mass with no position.",
-    "A preferred inertial frame.",
-    "Initial conditions and the field evaluated along the worldline."
+    "The fields at the starting point and the initial momentum alone.",
+    "The initial position and energy plus the fields as functions of position and time.",
+    "The initial velocity and the fields everywhere, with no initial position.",
+    "The initial position and momentum plus the fields throughout the region traversed as functions of space and time."
    ],
    "section": "4"
   },

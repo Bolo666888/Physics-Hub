@@ -434,9 +434,9 @@ Feynman.add('2-26', 'answers', {
   "page": 23,
   "why": "<p>Contract one field index with the lowered four-velocity <span class=\"fl-inline\">U_\\nu=\\gamma_u(c,-\\mathbf u)</span>. The remaining free index labels four-force. Dividing the spatial and time equations by the appropriate proper-time factors gives</p><span class=\"fl-display\">\\frac{d\\mathbf p}{dt}=q(\\mathbf E+\\mathbf u\\times\\mathbf B)</span><span class=\"fl-display\">\\frac{d\\mathcal E}{dt}=q\\mathbf E\\cdot\\mathbf u .</span>",
   "other": {
-   "A": "<p>That is a scalar, not four-force.</p>",
-   "B": "<p>The extra tensor index remains uncontracted.</p>",
-   "D": "<p>A gauge shift can change <span class=\"fl-inline\">A^\\mu</span> while leaving the force unchanged. Its derivatives enter through the field tensor.</p>"
+   "A": "<p>Swapping the field indices changes the sign by antisymmetry. In the instantaneous rest frame this would give a spatial force <span class=\"fl-inline\">-q\\mathbf E</span>.</p>",
+   "B": "<p>Dividing the contraction by <span class=\"fl-inline\">\\gamma_u</span> gives the derivative of momentum with respect to the lab clock. The four-force is a proper-time derivative.</p>",
+   "D": "<p>For a massive particle <span class=\"fl-inline\">P_\\nu=mU_\\nu</span>. Substituting momentum directly introduces an extra mass factor, so a formula written in terms of <span class=\"fl-inline\">P_\\nu</span> needs <span class=\"fl-inline\">q/m</span>.</p>"
   }
  },
  "MCQ-45": {
@@ -444,9 +444,9 @@ Feynman.add('2-26', 'answers', {
   "page": 23,
   "why": "<p>Exchanging the dummy indices preserves <span class=\"fl-inline\">U_\\mu U_\\nu</span> and reverses <span class=\"fl-inline\">F^{\\mu\\nu}</span>. Thus <span class=\"fl-inline\">qU_\\mu F^{\\mu\\nu}U_\\nu</span> equals its own negative. Since <span class=\"fl-inline\">P=mU</span>, this implies</p><span class=\"fl-display\">\\frac{d(P^\\mu P_\\mu)}{d\\tau}=2mU_\\mu K^\\mu=0.</span><p>The mass shell is preserved even when the electric field changes the particle's energy.</p>",
   "other": {
-   "A": "<p>Orthogonality does not imply a zero vector.</p>",
-   "C": "<p>Massive four-velocity has square <i>c<sup>2</sup></i>.</p>",
-   "D": "<p>Electric fields can do work.</p>"
+   "A": "<p>An electric force can act along the particle's velocity. Its nonzero power contributes to the temporal component, which cancels the spatial term in the four-product.</p>",
+   "C": "<p>For a massive particle, <span class=\"fl-inline\">U^\\mu U_\\mu=c^2</span> in the time-positive convention. It is the derivative of this constant norm that vanishes.</p>",
+   "D": "<p>A charge accelerating in a pure electric field can gain energy. Orthogonality in spacetime permits a nonzero time component of the force.</p>"
   }
  },
  "MCQ-46": {
@@ -454,9 +454,9 @@ Feynman.add('2-26', 'answers', {
   "page": 23,
   "why": "<p>The magnetic Lorentz force has zero dot product with velocity, so it preserves energy and momentum magnitude. In a uniform field with perpendicular velocity the momentum turns at rate <span class=\"fl-inline\">u/r</span>. Setting <span class=\"fl-inline\">pu/r=|q|uB</span> gives</p><span class=\"fl-display\">r=\\frac{p}{|q|B}.</span>",
   "other": {
-   "A": "<p>When the velocity has a transverse component, a magnetic field can rotate the momentum even though its length stays fixed.</p>",
-   "C": "<p>Components change during bending.</p>",
-   "D": "<p>Even a charge moving parallel to the field changes position as it travels.</p>"
+   "A": "<p>A velocity perpendicular to a uniform magnetic field produces circular bending. The momentum rotates even though its magnitude stays fixed.</p>",
+   "C": "<p>In a field along <span class=\"fl-inline\">z</span>, a particle initially moving along <span class=\"fl-inline\">x</span> develops <span class=\"fl-inline\">y</span> momentum. The component parallel to this uniform field remains constant.</p>",
+   "D": "<p>The force magnitude depends on <span class=\"fl-inline\">B</span> and the angle to the velocity. Entering a stronger transverse field can tighten the curve while leaving the energy unchanged.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('2-26', 'answers', {
   "page": 24,
   "why": "<p>For collinear motion use <span class=\"fl-inline\">\\dot\\gamma_u=\\gamma_u^3u a_\\parallel/c^2</span>. Differentiate both factors in <span class=\"fl-inline\">p=\\gamma_u m u</span>.</p><span class=\"fl-display\">F_\\parallel=m(\\gamma_u a_\\parallel+u\\dot\\gamma_u)</span><span class=\"fl-display\">=\\gamma_u^3m a_\\parallel</span><p>For the same force the acceleration at <span class=\"fl-inline\">\\gamma_u=10</span> is only one thousandth of the value from rest.</p>",
   "other": {
-   "A": "<p>That is the transverse relation.</p>",
-   "B": "<p>The factor is inverted.</p>",
-   "C": "<p>A finite force can still change speed.</p>"
+   "A": "<p>This keeps only the derivative of <span class=\"fl-inline\">\\mathbf u</span> in <span class=\"fl-inline\">\\gamma_u m\\mathbf u</span>. For a longitudinal acceleration the changing speed also gives a term <span class=\"fl-inline\">mu\\dot\\gamma_u</span>.</p>",
+   "B": "<p>At fixed lab force, increasing speed reduces longitudinal acceleration. This expression would require greater acceleration at larger <span class=\"fl-inline\">\\gamma_u</span> instead.</p>",
+   "C": "<p>The derivative of <span class=\"fl-inline\">\\gamma_u</span> contributes <span class=\"fl-inline\">\\gamma_u^3 u^2ma_\\parallel/c^2</span> to the force. Adding the <span class=\"fl-inline\">\\gamma_u ma_\\parallel</span> term yields a cube after simplification.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('2-26', 'answers', {
   "page": 24,
   "why": "<p>In <span class=\"fl-inline\">d(\\gamma_u m\\mathbf u)/dt</span> the term <span class=\"fl-inline\">m\\dot\\gamma_u\\mathbf u</span> lies along the velocity. Projecting perpendicular removes it. For circular magnetic bending the result reads</p><span class=\"fl-display\">|q|uB=\\gamma_u m\\frac{u^2}{r}.</span><p>This gives the relativistic radius <span class=\"fl-inline\">r=\\gamma_u mu/(|q|B)</span>.</p>",
   "other": {
-   "A": "<p>The factor is inverted.</p>",
-   "C": "<p>Energy units do not equal force.</p>",
-   "D": "<p>That is the longitudinal factor.</p>"
+   "A": "<p>For pure transverse bending at constant speed, <span class=\"fl-inline\">p=\\gamma_u mu</span> rotates with the velocity. The momentum turn rate therefore carries a factor <span class=\"fl-inline\">\\gamma_u</span> in the numerator.</p>",
+   "C": "<p>Even when the speed is constant, the momentum vector has magnitude <span class=\"fl-inline\">\\gamma_u mu</span>. Its turning requires more force than the nonrelativistic value at the same acceleration.</p>",
+   "D": "<p>The extra powers in the longitudinal formula arise from <span class=\"fl-inline\">\\dot\\gamma_u\\mathbf u</span>. Projection perpendicular to <span class=\"fl-inline\">\\mathbf u</span> removes that entire term.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('2-26', 'answers', {
   "page": 25,
   "why": "<p>A timelike path has <span class=\"fl-inline\">c^2dt^2&gt;|d\\mathbf x|^2</span>, so its forward proper-time increment is positive. A photon follows a null path with <span class=\"fl-inline\">d\\tau=0</span>. Describing progress along that path requires another parameter, such as coordinate time in a chosen frame.</p>",
   "other": {
-   "A": "<p>It cannot be a massive particle trajectory.</p>",
-   "C": "<p>Null worldlines have no proper time accumulation.</p>",
-   "D": "<p>Moving massive particles also accumulate proper time.</p>"
+   "A": "<p>The interval <span class=\"fl-inline\">c^2dt^2-|d\\mathbf x|^2</span> is negative along a spacelike segment. A carried clock of a massive particle cannot follow that path.</p>",
+   "C": "<p>For light the interval between successive points of a free ray is null. The resulting <span class=\"fl-inline\">d\\tau=0</span> cannot label successive events distinctly.</p>",
+   "D": "<p>Even along an accelerated trajectory the clock advances at <span class=\"fl-inline\">d\\tau=dt\\sqrt{1-u^2/c^2}</span> for <span class=\"fl-inline\">u&lt;c</span>. Rest simply makes this increment equal to lab time.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('2-26', 'answers', {
   "page": 25,
   "why": "<p>Start from the initial event and momentum. At each time step use the mass shell to compute <span class=\"fl-inline\">\\mathcal E</span>, recover <span class=\"fl-inline\">\\mathbf u=c^2\\mathbf p/\\mathcal E</span>, and evaluate the fields at the evolving position. Integrate the velocity and force together. Halving the time step should give converging trajectories, and a purely magnetic run should conserve energy.</p>",
   "other": {
-   "A": "<p>That removes the physical interaction.</p>",
-   "B": "<p>Initial position and momentum are necessary.</p>",
-   "C": "<p>No preferred frame is needed.</p>"
+   "A": "<p>Two field configurations can agree at the starting event and differ farther along the trajectory. Their later forces can then steer the same initial momentum differently.</p>",
+   "B": "<p>The mass shell fixes the initial momentum magnitude from the energy. Opposite launch directions can still have that same energy and lead to different paths.</p>",
+   "C": "<p>In a nonuniform field, two particles launched with the same velocity at different places may experience different forces immediately.</p>"
   }
  },
  "FRQ-01": {
