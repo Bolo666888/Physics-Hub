@@ -387,72 +387,72 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>Can one inertial frame remain at rest with every part of a rotating cylinder?</p>",
+   "prompt": "<p>A cylindrical shell rotates steadily about a fixed axis at nonzero angular speed. Can any single inertial frame keep all the material points on its rim at rest?</p>",
    "choices": [
-    "The result is zero for every current and observation point.",
-    "Rotation is equivalent to one global inertial translation.",
-    "A frame rigidly rotating with a cylinder is noninertial.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed."
+    "Yes, a frame moving with the center of the shell.",
+    "Yes, a frame moving at the tangential speed of the rim.",
+    "No, the points have different velocity directions and each undergoes centripetal acceleration.",
+    "Yes, provided the angular velocity is constant in time."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>A frame rigidly rotating with a cylinder is noninertial. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Two opposite rim elements of a rotating charged cylinder move in the lab at <span class=\"fl-inline\">+v\\hat{\\mathbf y}</span> and <span class=\"fl-inline\">-v\\hat{\\mathbf y}</span>. What does a boost at <span class=\"fl-inline\">+v\\hat{\\mathbf y}</span> accomplish?</p>",
    "choices": [
-    "Inertial electromagnetic equations cannot be transferred by treating every point as one common boost.",
-    "Rotation is equivalent to one global inertial translation.",
-    "The conclusion requires electric charge to be destroyed.",
-    "The result must be independent of current, distance, and source geometry."
+    "It brings the first element momentarily to rest, while the opposite element keeps moving.",
+    "It brings both elements to rest because both initially have speed <span class=\"fl-inline\">v</span>.",
+    "It leaves the second element moving at exactly <span class=\"fl-inline\">-2v</span> for every subluminal <span class=\"fl-inline\">v</span>.",
+    "It makes the first element stay at rest throughout its rotation."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>In the usual free-space source integral, what happens to the leading far-field term of the vector potential of a closed current loop?</p>",
+   "prompt": "<p>A small closed loop carries a steady current. In the free-space integral for its vector potential, approximate every source distance by the same large <span class=\"fl-inline\">R</span>. What happens to the nominal <span class=\"fl-inline\">1/R</span> term?</p>",
    "choices": [
-    "The entire vector potential vanishes at every point outside the loop.",
-    "The <span class=\"fl-inline\">1/R</span> term of the free-space potential integral for a closed current loop cancels.",
-    "A closed loop has a magnetic monopole term.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed."
+    "Its coefficient is proportional to the positive perimeter.",
+    "It vanishes because the directed length elements of the closed loop sum to zero.",
+    "It gives a radial potential proportional to the total charge of the loop.",
+    "It equals the loop's dipole potential."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>The <span class=\"fl-inline\">1/R</span> term of the free-space potential integral for a closed current loop cancels. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A triangular loop carries current from <span class=\"fl-inline\">P</span> to <span class=\"fl-inline\">Q</span>, then <span class=\"fl-inline\">Q</span> to <span class=\"fl-inline\">R</span>, then back to <span class=\"fl-inline\">P</span>. In the constant-distance term of the potential integral, which sum of wire elements occurs?</p>",
    "choices": [
-    "Its coefficient is proportional to <span class=\"fl-inline\">\\oint d\\boldsymbol\\ell'=\\mathbf 0</span>.",
-    "The remaining potential is independent of current and loop size.",
-    "A closed loop has a magnetic monopole term.",
-    "The conclusion requires electric charge to be destroyed."
+    "<span class=\"fl-inline\">(\\mathbf Q-\\mathbf P)+(\\mathbf R-\\mathbf Q)+(\\mathbf P-\\mathbf R)=\\mathbf0</span>",
+    "The three positive side lengths added together.",
+    "Twice the displacement <span class=\"fl-inline\">\\mathbf R-\\mathbf P</span>.",
+    "The oriented area vector of the triangle."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>Which expression gives the magnetic dipole moment of a single planar current loop?</p>",
+   "prompt": "<p>A single planar wire loop of area <span class=\"fl-inline\">S</span> carries a steady current of magnitude <span class=\"fl-inline\">I</span>. Let <span class=\"fl-inline\">\\hat{\\mathbf n}</span> be its right-hand normal. What is its magnetic dipole moment?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\boldsymbol\\mu=I\\mathbf S</span> for a planar loop with oriented area <span class=\"fl-inline\">\\mathbf S</span>.",
-    "The result is zero for every current and observation point.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "Moment equals current times perimeter."
+    "<span class=\"fl-inline\">IS\\hat{\\mathbf n}</span>",
+    "<span class=\"fl-inline\">I\\sqrt S\\hat{\\mathbf n}</span>",
+    "<span class=\"fl-inline\">IS\\hat{\\mathbf t}</span> along the tangent at a chosen point.",
+    "<span class=\"fl-inline\">2IS\\hat{\\mathbf n}</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p><span class=\"fl-inline\">\\boldsymbol\\mu=I\\mathbf S</span> for a planar loop with oriented area <span class=\"fl-inline\">\\mathbf S</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Viewed from <span class=\"fl-inline\">+z</span>, a single-turn loop of area <span class=\"fl-inline\">0.020\\,\\mathrm{m^2}</span> initially carries <span class=\"fl-inline\">3.0\\,\\mathrm A</span> counterclockwise. The current reverses without changing magnitude. What is the new moment?</p>",
    "choices": [
-    "The result must be independent of current, distance, and source geometry.",
-    "The conclusion requires electric charge to be destroyed.",
-    "Moment equals current times perimeter.",
-    "Reversing current reverses the moment."
+    "<span class=\"fl-inline\">+0.060\\,\\hat{\\mathbf z}\\,\\mathrm{A\\,m^2}</span>",
+    "<span class=\"fl-inline\">-0.120\\,\\hat{\\mathbf z}\\,\\mathrm{A\\,m^2}</span>",
+    "Zero",
+    "<span class=\"fl-inline\">-0.060\\,\\hat{\\mathbf z}\\,\\mathrm{A\\,m^2}</span>"
    ],
    "section": "5"
   },

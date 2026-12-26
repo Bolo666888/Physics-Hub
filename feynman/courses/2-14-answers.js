@@ -324,19 +324,19 @@ Feynman.add('2-14', 'answers', {
   "page": 23,
   "why": "<p>Points on the cylinder have centripetal acceleration and different velocity directions at the same instant. A single inertial frame changes its origin by uniform straight-line motion. It cannot follow all the rotating points at once.</p>",
   "other": {
-   "A": "<p>Rotation at finite radius gives a nonzero acceleration <span class=\"fl-inline\">a\\omega^2</span> even for constant angular speed.</p>",
-   "B": "<p>Points on opposite sides of the cylinder move in opposite directions even when their speeds match.</p>",
-   "D": "<p>A frame change must specify both the point of interest and its instantaneous velocity.</p>"
+   "A": "<p>This removes translational motion of the center. Points on the rim continue to circle the axis.</p>",
+   "B": "<p>Speed alone does not specify a boost. Points around the rim move in different directions.</p>",
+   "D": "<p>Constant angular velocity still gives changing linear velocities and nonzero centripetal acceleration at the rim.</p>"
   }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 24,
-  "why": "<p>A Lorentz boost can momentarily bring one small surface patch to rest. A point diametrically opposite has the opposite velocity and needs a different boost. A full rotating description must account for this position dependence and acceleration.</p>",
+  "why": "<p>A boost can match the first element's instantaneous velocity. For the opposite element the collinear velocity formula gives</p><span class=\"fl-display\">v'_2=\\frac{-v-v}{1+v^2/c^2}=-\\frac{2v}{1+v^2/c^2}.</span><p>It is still moving. For <span class=\"fl-inline\">v=0.60c</span> its transformed velocity is about <span class=\"fl-inline\">-0.882c</span>. A rotating coordinate description must account for both the variation in velocity across the rim and its change with time.</p>",
   "other": {
-   "B": "<p>Points on opposite sides of the cylinder move in opposite directions even when their speeds match.</p>",
-   "C": "<p>A careful treatment of rotating observers preserves the electric charge carried by each surface element.</p>",
-   "D": "<p>Local velocity depends on radius, so the required instantaneous frame varies across the cylinder.</p>"
+   "B": "<p>A boost cancels one velocity vector. The opposite element has a negative velocity component along the boost.</p>",
+   "C": "<p>The relativistic velocity denominator is <span class=\"fl-inline\">1+v^2/c^2</span>. The simple difference is a low-speed approximation.</p>",
+   "D": "<p>The first element immediately changes velocity direction. An inertial frame cannot follow it around the circular path.</p>"
   }
  },
  "MCQ-35": {
@@ -344,9 +344,9 @@ Feynman.add('2-14', 'answers', {
   "page": 24,
   "why": "<p>Far from a localized loop the leading term in the inverse source distance is a common <span class=\"fl-inline\">1/R</span> for every wire element. Its coefficient is proportional to the sum of the directed length elements. That sum vanishes when the loop closes.</p>",
   "other": {
-   "A": "<p>Only the common leading term cancels. The next term can give a nonzero potential and field.</p>",
-   "C": "<p>An ordinary localized closed current produces no magnetic monopole field. Its leading dipole term comes from the next order.</p>",
-   "D": "<p>The proof uses a complete closed path and a distance large compared with the loop size.</p>"
+   "A": "<p>The source element is a directed displacement along the current. Replacing it by a positive length prevents the required vector cancellation.</p>",
+   "C": "<p>The source here is a steady current. A total charge would enter the electric scalar potential.</p>",
+   "D": "<p>The dipole contribution comes from the first variation of inverse distance across the loop. It falls as <span class=\"fl-inline\">1/R^2</span> at a fixed nonaxial angle.</p>"
   }
  },
  "MCQ-36": {
@@ -354,9 +354,9 @@ Feynman.add('2-14', 'answers', {
   "page": 25,
   "why": "<p>Writing the element as <span class=\"fl-inline\">d\\boldsymbol\\ell'=d\\mathbf r'</span> makes the cancellation explicit. The integral equals the final position minus the initial one, which is zero. The first surviving term for an ordinary loop is the magnetic dipole potential.</p>",
   "other": {
-   "B": "<p>A dipole term remains for a typical loop and scales with current times loop area.</p>",
-   "C": "<p>An ordinary localized closed current produces no magnetic monopole field. Its leading dipole term comes from the next order.</p>",
-   "D": "<p>Circuit closure is consistent with conserving charge and is exactly what removes the leading term.</p>"
+   "B": "<p>This is the perimeter. The vector potential integral retains the tangent on each side, so returning toward the start changes signs.</p>",
+   "C": "<p>The closing segment contributes <span class=\"fl-inline\">\\mathbf P-\\mathbf R</span>. Reversing this last segment incorrectly makes the first two displacements add a second time.</p>",
+   "D": "<p>The area appears in the next term, which weights each element by its source position. Here the weight is constant.</p>"
   }
  },
  "MCQ-37": {
@@ -364,19 +364,19 @@ Feynman.add('2-14', 'answers', {
   "page": 25,
   "why": "<p>The area vector <span class=\"fl-inline\">\\mathbf S</span> is perpendicular to the loop and has magnitude equal to the enclosed area. The loop moment is <span class=\"fl-inline\">\\boldsymbol\\mu=I\\mathbf S</span>. Its units are <span class=\"fl-inline\">\\mathrm{A\\,m^2}</span>, consistent with torque <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf B</span>.</p>",
   "other": {
-   "B": "<p>A single loop with nonzero current and finite enclosed area has a nonzero moment.</p>",
-   "C": "<p>The directed area must be oriented consistently with the sense of the current.</p>",
-   "D": "<p>Current times perimeter has units of ampere meters and misses a length factor.</p>"
+   "B": "<p>Magnetic moment has units of current times area. The square root supplies only a length.</p>",
+   "C": "<p>A tangent depends on the point selected. The area vector fixes a direction for the whole loop.</p>",
+   "D": "<p>Counting both sides of a loop as separate enclosed surfaces would double its moment. The circuit makes one turn.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Curl the fingers of the right hand along conventional current. The thumb gives the moment direction. Reversing the current reverses this direction but leaves the loop area unchanged. The torque in a given external field therefore reverses as well.</p>",
+  "why": "<p>The right-hand normal is initially <span class=\"fl-inline\">+\\hat{\\mathbf z}</span>. After reversal it is <span class=\"fl-inline\">-\\hat{\\mathbf z}</span>. Multiply the unchanged area by the current magnitude and the new normal.</p><span class=\"fl-display\">\\boldsymbol\\mu'=-(3.0)(0.020)\\hat{\\mathbf z}\\,\\mathrm{A\\,m^2}</span><span class=\"fl-display\">=-0.060\\,\\hat{\\mathbf z}\\,\\mathrm{A\\,m^2}.</span><p>In a fixed external field the torque <span class=\"fl-inline\">\\boldsymbol\\mu\\times\\mathbf B</span> reverses with the moment.</p>",
   "other": {
-   "A": "<p>The moment depends on both the current and the enclosed area of the loop.</p>",
-   "B": "<p>Changing the direction of a closed current reverses magnetic moment without destroying any charge.</p>",
-   "C": "<p>Current times perimeter has units of ampere meters and misses a length factor.</p>"
+   "A": "<p>This is the original moment. The current is now clockwise as seen from <span class=\"fl-inline\">+z</span>.</p>",
+   "B": "<p>This is the change in moment from <span class=\"fl-inline\">+0.060</span> to <span class=\"fl-inline\">-0.060</span> in SI units. The question asks for the final value.</p>",
+   "C": "<p>The initial and final moments belong to different steady states. They do not coexist and cancel.</p>"
   }
  },
  "MCQ-39": {
