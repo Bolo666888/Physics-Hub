@@ -252,10 +252,10 @@ Feynman.add('1-24', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Charge satisfies the same second-order position-like equation.</p><p>The analogy preserves equation structure and stored-energy roles.</p>",
+  "why": "<p>In the series loop, write the voltage law in terms of capacitor charge <span class=\"fl-inline\">q</span>.</p><span class=\"fl-display\">L\\ddot q+R\\dot q+q/C=V(t).</span><p>Compare the derivative orders with <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=F(t)</span>. Charge corresponds to <span class=\"fl-inline\">x</span>, and capacitor energy <span class=\"fl-inline\">q^2/(2C)</span> has the same form as spring energy <span class=\"fl-inline\">kx^2/2</span>.</p>",
   "other": {
    "A": "<p>Source voltage maps to generalized force.</p>",
-   "B": "<p>Resistance maps to damping.</p>",
+   "B": "<p>The resistor contributes the term <span class=\"fl-inline\">R\\dot q</span>. Its coefficient maps to mechanical damping, while <span class=\"fl-inline\">q</span> is the coordinate being differentiated.</p>",
    "D": "<p>Current, the derivative of charge, maps to velocity.</p>"
   }
  },
@@ -274,7 +274,7 @@ Feynman.add('1-24', 'answers', {
   "page": 9,
   "why": "<p>At critical damping the two characteristic roots coincide, so <span class=\"fl-inline\">(R/2L)^2=1/(LC)</span>. Multiply by <span class=\"fl-inline\">4L^2</span> and take the positive root.</p><span class=\"fl-display\">R_{\\rm crit}=2\\sqrt{\\frac LC}.</span><p>The resistance in this condition includes every series loss represented by the model, including the source and winding resistances.</p>",
   "other": {
-   "A": "<p>It has time units.</p>",
+   "A": "<p>Since <span class=\"fl-inline\">\\omega_0=1/\\sqrt{LC}</span>, the product's square root has units of seconds. The critical resistance needs <span class=\"fl-inline\">L</span> divided by a time.</p>",
    "B": "<p>It has inverse-time units, not ohms.</p>",
    "C": "<p>It misses a factor of four relative to the stated form.</p>"
   }
@@ -282,31 +282,31 @@ Feynman.add('1-24', 'answers', {
  "MCQ-29": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Complex roots produce an exponentially damped sinusoid.</p><p>The ring frequency is <i>√(1/(LC)-α<sup>2</sup>)</i>.</p>",
+  "why": "<p>Write the zero-input equation as <span class=\"fl-inline\">\\ddot q+2\\alpha\\dot q+q/(LC)=0</span>. The roots are</p><span class=\"fl-display\">s_\\pm=-\\alpha\\pm i\\sqrt{1/(LC)-\\alpha^2}.</span><p>The square root is nonzero and real in this range. The imaginary parts give oscillation and the negative real part gives decay.</p>",
   "other": {
-   "A": "<p>Positive <i>R,L,C</i> yield stable decay.</p>",
-   "C": "<p>Critical damping requires equality.</p>",
-   "D": "<p>Two state variables make the system second order.</p>"
+   "A": "<p>Both roots have real part <span class=\"fl-inline\">-\\alpha&lt;0</span>, so the envelope shrinks with time.</p>",
+   "C": "<p>At critical damping the two roots coincide. The strict inequality instead leaves two distinct complex roots.</p>",
+   "D": "<p>The capacitor and inductor both store energy. The homogeneous equation still has two independent solutions.</p>"
   }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Center frequency divided by series bandwidth gives <i>ω<sub>0</sub>L/R</i>.</p><p>Equivalently <i>Q=ω<sub>0</sub>/(2α)</i>.</p>",
+  "why": "<p>The full half-power bandwidth of a series circuit is <span class=\"fl-inline\">\\Delta\\omega=R/L</span>. Divide the resonance angular frequency by that width.</p><span class=\"fl-display\">Q=\\frac{\\omega_0}{\\Delta\\omega}=\\frac{\\omega_0 L}{R}.</span><p>For example, <span class=\"fl-inline\">L=0.10\\ \\mathrm H</span>, <span class=\"fl-inline\">C=10\\ \\mu\\mathrm F</span> and <span class=\"fl-inline\">R=20\\ \\Omega</span> give <span class=\"fl-inline\">\\omega_0=1000\\ \\mathrm{rad/s}</span> and <span class=\"fl-inline\">\\Delta\\omega=200\\ \\mathrm{rad/s}</span>, so <span class=\"fl-inline\">Q=5</span>. The same ratio follows in hertz if both frequencies are converted.</p>",
   "other": {
-   "B": "<p>It is the reciprocal.</p>",
-   "C": "<p>At resonance it also reduces to the reciprocal correct form.</p>",
-   "D": "<p>This equals <i>1/Q</i>.</p>"
+   "B": "<p>This is the fractional bandwidth <span class=\"fl-inline\">\\Delta\\omega/\\omega_0</span>. It increases when the resistance broadens the peak, whereas <span class=\"fl-inline\">Q</span> decreases.</p>",
+   "C": "<p>The factor of two belongs in the relation between the amplitude decay rate and the bandwidth. The full bandwidth is already <span class=\"fl-inline\">2\\alpha=R/L</span>.</p>",
+   "D": "<p>Both the numerator and bandwidth are angular frequencies. Converting only the bandwidth to hertz introduces an extra factor of <span class=\"fl-inline\">2\\pi</span>.</p>"
   }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 10,
-  "why": "<p><i>α=R/(2L)</i> rises and <i>Q=ω<sub>0</sub>L/R</i> falls.</p><p>This trend holds until the circuit reaches the critical boundary.</p>",
+  "why": "<p>Hold <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">C</span> fixed. The envelope is <span class=\"fl-inline\">e^{-Rt/(2L)}</span>, so increasing <span class=\"fl-inline\">R</span> makes it decay faster. At the same time <span class=\"fl-inline\">Q=\\omega_0L/R</span> falls since <span class=\"fl-inline\">\\omega_0=1/\\sqrt{LC}</span> stays fixed. The oscillatory response disappears at critical damping.</p>",
   "other": {
    "A": "<p>Resistance increases loss, lowering both <i>Q</i> and overshoot.</p>",
    "B": "<p>Envelope decay rate is proportional to total <i>R</i>.</p>",
-   "D": "<p>Damped frequency falls below <i>ω<sub>0</sub></i>.</p>"
+   "D": "<p>The oscillation frequency <span class=\"fl-inline\">\\sqrt{\\omega_0^2-(R/2L)^2}</span> decreases as <span class=\"fl-inline\">R</span> increases. It reaches zero at the critical boundary.</p>"
   }
  },
  "MCQ-32": {
@@ -315,26 +315,26 @@ Feynman.add('1-24', 'answers', {
   "why": "<p>The slow root of <span class=\"fl-inline\">Ls^2+Rs+1/C=0</span> becomes small for large <span class=\"fl-inline\">R</span>. Balancing the two terms that still matter gives</p><span class=\"fl-display\">Rs+\\frac1C\\approx0,\\qquad s\\approx-\\frac1{RC}.</span><p>The late settling time is then approximately <span class=\"fl-inline\">RC</span>. Increasing the resistance reduces the current available to redistribute charge and extends this slow tail.</p>",
   "other": {
    "A": "<p>More positive resistance does not recreate complex roots.</p>",
-   "B": "<p>Inductor-current continuity still holds.</p>",
-   "C": "<p>Passive roots remain negative.</p>"
+   "B": "<p>A finite voltage gives a finite current slope through <span class=\"fl-inline\">V_L=L\\,dI/dt</span>. Increasing a finite resistor cannot produce a jump in the inductor current.</p>",
+   "C": "<p>The two real roots sum to <span class=\"fl-inline\">-R/L&lt;0</span> and have positive product <span class=\"fl-inline\">1/(LC)</span>. Both must therefore be negative.</p>"
   }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 10,
-  "why": "<p>At DC steady state current is zero and the capacitor holds the source voltage.</p><p>The inductor becomes a zero-drop element after current stops changing.</p>",
+  "why": "<p>For positive resistance the free response dies away. At long times the capacitor current <span class=\"fl-inline\">C\\,dV_C/dt</span> vanishes, so the resistor drop <span class=\"fl-inline\">RI</span> and inductor drop <span class=\"fl-inline\">L\\,dI/dt</span> both vanish. The loop equation then leaves <span class=\"fl-inline\">V_C=V_s</span>.</p>",
   "other": {
    "B": "<p>Zero is the initial capacitor voltage for an uncharged circuit.</p>",
-   "C": "<p>Overshoot is temporary, not final.</p>",
-   "D": "<p>Positive resistance removes ringing.</p>"
+   "C": "<p>The first maximum can approach twice the step in a weakly damped circuit. Subsequent oscillations decay toward the applied voltage.</p>",
+   "D": "<p>Sustained oscillation after the step would require the absence of dissipation. Here <span class=\"fl-inline\">I^2R</span> removes energy from the oscillatory motion.</p>"
   }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Magnetic energy sustains current and temporarily charges the capacitor past its final value.</p><p>Greater damping reduces this overshoot.</p>",
+  "why": "<p>When <span class=\"fl-inline\">V_C</span> first reaches <span class=\"fl-inline\">V_s</span> in an underdamped step response, the current is still positive. The loop equation gives <span class=\"fl-inline\">L\\dot I=-RI</span> at this instant. Current is decreasing but <span class=\"fl-inline\">dV_C/dt=I/C</span> is still positive, so the capacitor voltage continues to rise until the current reaches zero.</p>",
   "other": {
-   "A": "<p>Circuit charge bookkeeping remains valid.</p>",
+   "A": "<p>The additional plate charge is exactly the time integral of the continued current. Overshoot follows the charge balance.</p>",
    "C": "<p>Resistance dissipates rather than supplies energy.</p>",
    "D": "<p>Phasor and time-domain Kirchhoff laws remain valid.</p>"
   }

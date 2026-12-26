@@ -303,7 +303,7 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-26",
    "page": 10,
-   "prompt": "<p>In the series RLC-mechanical analogy, charge corresponds to</p>",
+   "prompt": "<p>In the analogy that pairs a series RLC drive voltage with a mechanical force, what corresponds to capacitor charge?</p>",
    "choices": [
     "force.",
     "damping.",
@@ -339,7 +339,7 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-29",
    "page": 10,
-   "prompt": "<p>For <i>α&lt;1/√(LC)</i>, the zero-input circuit response is</p>",
+   "prompt": "<p>In a passive series RLC circuit let <span class=\"fl-inline\">0&lt;\\alpha=R/(2L)&lt;1/\\sqrt{LC}</span>. How does a nonzero free response behave?</p>",
    "choices": [
     "unstable.",
     "underdamped and oscillatory.",
@@ -351,12 +351,12 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-30",
    "page": 11,
-   "prompt": "<p>The series RLC quality factor is</p>",
+   "prompt": "<p>In a series RLC circuit with positive <span class=\"fl-inline\">R,L,C</span>, let <span class=\"fl-inline\">\\omega_0=1/\\sqrt{LC}</span>. Which expression gives the quality factor for arbitrary component values?</p>",
    "choices": [
-    "<i>Q=ω<sub>0</sub>L/R</i>.",
-    "<i>Q=R/(ω<sub>0</sub>L)</i>.",
-    "<i>Q=ω<sub>0</sub>RC</i>.",
-    "<i>Q=R√(C/L)</i>."
+    "<span class=\"fl-inline\">\\omega_0 L/R</span>",
+    "<span class=\"fl-inline\">R/(\\omega_0 L)</span>",
+    "<span class=\"fl-inline\">\\omega_0 L/(2R)</span>",
+    "<span class=\"fl-inline\">2\\pi\\omega_0 L/R</span>"
    ],
    "section": "3"
   },
@@ -387,7 +387,7 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-33",
    "page": 11,
-   "prompt": "<p>For a DC step applied to a series RLC circuit, the long-time capacitor voltage ideally approaches</p>",
+   "prompt": "<p>A constant voltage step is applied to a series RLC circuit with positive resistance. What does the capacitor voltage approach after the transient?</p>",
    "choices": [
     "the source step voltage.",
     "zero.",
