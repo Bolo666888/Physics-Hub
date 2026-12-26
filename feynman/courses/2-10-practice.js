@@ -423,7 +423,7 @@ Feynman.add('2-10', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>In two homogeneous linear dielectrics the same displacement magnitude <span class=\"fl-inline\">D</span> is measured. The second has twice the permittivity. In a model where a probe responds to the macroscopic field, what is the second force magnitude relative to the first for the same charge?</p>",
+   "prompt": "<p>Two homogeneous linear isotropic dielectrics have the same displacement magnitude <span class=\"fl-inline\">D</span>. The second has twice the permittivity. In a model where a probe responds to the macroscopic field, what is the second force magnitude relative to the first for the same charge?</p>",
    "choices": [
     "Twice as large",
     "Unchanged",
@@ -447,7 +447,7 @@ Feynman.add('2-10', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A homogeneous dielectric slab fills the gap of very large plane electrodes. The free volume charge in the slab vanishes. Which information would determine the uniform normal <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf D</span>?</p>",
+   "prompt": "<p>A homogeneous linear isotropic dielectric fills the gap between very large parallel electrodes. There is no free volume charge in the slab. Which information would determine the uniform normal <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf D</span>?</p>",
    "choices": [
     "Only the statement that no free volume charge is present",
     "The signs of the electrode charges alone",

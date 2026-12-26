@@ -322,47 +322,92 @@ Feynman.add('2-10', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Take the divergence of <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>. The first term gives the total density and the second subtracts the bound density.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf D=\\rho_{\\rm free}+\\rho_b-\\rho_b=\\rho_{\\rm free}.</span><p>Integrating over a volume therefore gives the free charge enclosed. There is no extra factor of <span class=\"fl-inline\">\\epsilon_0</span> in this displacement equation.</p>"
+  "why": "<p>Take the divergence of <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>. The first term gives the total density and the second subtracts the bound density.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf D=\\rho_{\\rm free}+\\rho_b-\\rho_b=\\rho_{\\rm free}.</span><p>Integrating over a volume therefore gives the free charge enclosed. There is no extra factor of <span class=\"fl-inline\">\\epsilon_0</span> in this displacement equation.</p>",
+  "other": {
+   "A": "<p>Bound charge is already accounted for in <span class=\"fl-inline\">\\mathbf P</span>. Its density cancels in the divergence of <span class=\"fl-inline\">\\epsilon_0\\mathbf E+\\mathbf P</span>.</p>",
+   "B": "<p>This is the source for <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E</span>. The displacement has different units and absorbs the polarization contribution.</p>",
+   "D": "<p>A region with free volume charge has nonzero displacement divergence even in a polarizable material.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Gauss's law for <span class=\"fl-inline\">\\mathbf D</span> counts only free charge. Integrate over the volume to get <span class=\"fl-inline\">5.0\\,\\mathrm{nC}</span>. The smaller net value <span class=\"fl-inline\">3.0\\,\\mathrm{nC}</span> would give <span class=\"fl-inline\">\\epsilon_0</span> times the electric-field flux, which counts both kinds of charge.</p>"
+  "why": "<p>Gauss's law for <span class=\"fl-inline\">\\mathbf D</span> counts only free charge. Integrate over the volume to get <span class=\"fl-inline\">5.0\\,\\mathrm{nC}</span>. The smaller net value <span class=\"fl-inline\">3.0\\,\\mathrm{nC}</span> would give <span class=\"fl-inline\">\\epsilon_0</span> times the electric-field flux, which counts both kinds of charge.</p>",
+  "other": {
+   "B": "<p>This is the enclosed bound charge, which contributes to the electric field but cancels out of the displacement flux law.</p>",
+   "C": "<p>Adding both charges gives the flux of <span class=\"fl-inline\">\\epsilon_0\\mathbf E</span>. The polarization term supplies another <span class=\"fl-inline\">+2.0\\,\\mathrm{nC}</span> in the displacement flux.</p>",
+   "D": "<p>This subtracts the bound charge from the <b>free</b> charge. To isolate free charge, subtract bound charge from the total.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The electrostatic force on a small charge is <span class=\"fl-inline\">q\\mathbf E_{\\rm ext}</span> at its position, excluding its own field. Free and bound charges can both create this external field. At a molecular site the relevant local field can differ from a macroscopic average. The displacement has units of charge per area and cannot be inserted directly into the force law.</p>"
+  "why": "<p>The electrostatic force on a small charge is <span class=\"fl-inline\">q\\mathbf E_{\\rm ext}</span> at its position, excluding its own field. Free and bound charges can both create this external field. At a molecular site the relevant local field can differ from a macroscopic average. The displacement has units of charge per area and cannot be inserted directly into the force law.</p>",
+  "other": {
+   "A": "<p>Displacement is measured in charge per area. Multiplying it by charge does not give a force.</p>",
+   "B": "<p>Polarization describes a dipole density. A charge can experience a force even in empty space where <span class=\"fl-inline\">\\mathbf P=0</span>.</p>",
+   "D": "<p>A dimensionless material coefficient cannot specify a force vector or its direction.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 23,
-  "why": "<p>In this model <span class=\"fl-inline\">E=D/(\\kappa\\epsilon_0)</span>. The displacement is unchanged and the permittivity doubles, so the macroscopic field halves. The field force on the same ideal probe also halves. A rule using <span class=\"fl-inline\">qD</span> would miss the change and have incorrect units.</p>"
+  "why": "<p>In this model <span class=\"fl-inline\">E=D/(\\kappa\\epsilon_0)</span>. The displacement is unchanged and the permittivity doubles, so the macroscopic field halves. The field force on the same ideal probe also halves. A rule using <span class=\"fl-inline\">qD</span> would miss the change and have incorrect units.</p>",
+  "other": {
+   "A": "<p>Doubling permittivity at fixed <span class=\"fl-inline\">E</span> would double <span class=\"fl-inline\">D</span>. Here it is the displacement that stays fixed.</p>",
+   "B": "<p>The probe responds to <span class=\"fl-inline\">E</span>. The two materials have different ratios <span class=\"fl-inline\">E/D</span> even at equal displacement.</p>",
+   "D": "<p>Only one inverse power of permittivity enters <span class=\"fl-inline\">E=D/\\epsilon</span>, and force is linear in <span class=\"fl-inline\">E</span>.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 24,
-  "why": "<p>The free-charge divergence is a single scalar constraint. It leaves the spatial pattern of the vector field underdetermined. The electrostatic condition <span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf0</span>, a relation between <span class=\"fl-inline\">\\mathbf D</span> and <span class=\"fl-inline\">\\mathbf E</span> and the source and boundary data together close the problem.</p>"
+  "why": "<p>The free-charge divergence is a single scalar constraint. It leaves the spatial pattern of the vector field underdetermined. The electrostatic condition <span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf0</span>, a relation between <span class=\"fl-inline\">\\mathbf D</span> and <span class=\"fl-inline\">\\mathbf E</span> and the source and boundary data together close the problem.</p>",
+  "other": {
+   "B": "<p>Electrodes can carry free surface charge and a dielectric may also contain free volume charge. The equation remains useful in both cases.</p>",
+   "C": "<p>A uniform nonzero displacement between capacitor plates satisfies the equation even when its divergence vanishes.</p>",
+   "D": "<p>Polarization is coupled to the field through the material response. That relation is part of the missing information.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 24,
-  "why": "<p>In the charge-free interior the normal displacement is constant in this one-dimensional geometry. Neither the magnitude of that constant nor the electric field follows from zero divergence. For a homogeneous linear slab, a given voltage <span class=\"fl-inline\">V</span> across thickness <span class=\"fl-inline\">d</span> fixes <span class=\"fl-inline\">E=V/d</span> and the material law gives <span class=\"fl-inline\">D=\\epsilon E</span>.</p>"
+  "why": "<p>In the charge-free interior the normal displacement is constant in this one-dimensional geometry. Neither the magnitude of that constant nor the electric field follows from zero divergence. For a homogeneous linear slab, a given voltage <span class=\"fl-inline\">V</span> across thickness <span class=\"fl-inline\">d</span> fixes <span class=\"fl-inline\">E=V/d</span> and the material law gives <span class=\"fl-inline\">D=\\epsilon E</span>.</p>",
+  "other": {
+   "A": "<p>Any constant normal displacement has zero divergence. Its value must come from additional data.</p>",
+   "B": "<p>Reversing polarity reverses the direction, but knowing polarity alone gives no scale for the field.</p>",
+   "C": "<p>A potential can be shifted by a constant. One value alone cannot fix the voltage drop across the slab.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Orient the pillbox axis from material 1 to material 2. The flux through the two caps is <span class=\"fl-inline\">(D_{2n}-D_{1n})A</span> since the lower normal points back into medium 1. The free surface charge is <span class=\"fl-inline\">\\sigma_{\\rm free} A</span>. Dividing by area gives the signed jump.</p>"
+  "why": "<p>Orient the pillbox axis from material 1 to material 2. The flux through the two caps is <span class=\"fl-inline\">(D_{2n}-D_{1n})A</span> since the lower normal points back into medium 1. The free surface charge is <span class=\"fl-inline\">\\sigma_{\\rm free} A</span>. Dividing by area gives the signed jump.</p>",
+  "other": {
+   "A": "<p>The pillbox faces point in opposite directions, producing a difference of normal components. Displacement flux counts free charge.</p>",
+   "B": "<p>Nonzero free surface charge gives a nonzero jump. Continuity follows only when the free surface density vanishes.</p>",
+   "C": "<p>Different permittivities can give different normal electric fields even when the normal displacement is continuous.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Use the same normal for both reported components. The pillbox rule reads <span class=\"fl-inline\">D_{2n}=D_{1n}+\\sigma_{\\rm free}</span>. Substitution gives <span class=\"fl-inline\">-3.0+5.0=+2.0\\,\\mu\\mathrm{C/m^2}</span>. A positive sheet charge can reverse the normal component between the two sides.</p>"
+  "why": "<p>Use the same normal for both reported components. The pillbox rule reads <span class=\"fl-inline\">D_{2n}=D_{1n}+\\sigma_{\\rm free}</span>. Substitution gives <span class=\"fl-inline\">-3.0+5.0=+2.0\\,\\mu\\mathrm{C/m^2}</span>. A positive sheet charge can reverse the normal component between the two sides.</p>",
+  "other": {
+   "B": "<p>This adds the magnitude of the first component to the jump. Its specified component along the common normal is negative.</p>",
+   "C": "<p>Subtracting five reverses the jump condition. A positive surface charge increases the component going from medium 1 to medium 2.</p>",
+   "D": "<p>This is the negative of the required component. Both values must be reported along the same normal.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "B",
   "page": 26,
-  "why": "<p>Draw a thin rectangular loop straddling a smooth interface. The short sides give vanishing contributions as the height shrinks. The two long sides run in opposite directions, so zero electrostatic circulation gives <span class=\"fl-inline\">(E_{2t}-E_{1t})L=0</span>. Free surface charge affects the normal jump of <span class=\"fl-inline\">\\mathbf D</span>.</p>"
+  "why": "<p>Draw a thin rectangular loop straddling a smooth interface. The short sides give vanishing contributions as the height shrinks. The two long sides run in opposite directions, so zero electrostatic circulation gives <span class=\"fl-inline\">(E_{2t}-E_{1t})L=0</span>. Free surface charge affects the normal jump of <span class=\"fl-inline\">\\mathbf D</span>.</p>",
+  "other": {
+   "A": "<p>A surface charge controls a jump in the <b>normal</b> field. The tangential condition follows from a circulation integral.</p>",
+   "C": "<p>A dielectric surface can sustain a tangential field. Mobile charges in a conductor would move to eliminate it in equilibrium.</p>",
+   "D": "<p>The fields have different units. Even for scalar permittivity their tangential components are related by <span class=\"fl-inline\">D_t=\\epsilon E_t</span>.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "B",
