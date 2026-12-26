@@ -432,7 +432,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Immediately outside a smooth conductor,</p><span class=\"fl-display\">\\mathbf E=\\frac{\\sigma }{\\epsilon_0 }\\hat{\\mathbf n},\\quad  u_E=\\frac{\\epsilon_0 E^2}2,\\quad  p_{\\mathrm{elec}}=\\frac{\\sigma ^2}{2\\epsilon_0 }=\\frac{\\epsilon_0 E^2}2</span><p>The factor one-half in the force uses the field of all other charge, excluding a surface element's singular self-field.</p><p>A pillbox gives the field jump. To find force on a small surface patch, average the fields immediately outside and inside after removing the patch's self-field; the effective external field is <i>σ/(2ε<sub>0</sub>)</i>. Multiplying by patch charge <i>σ dA</i> yields outward pressure <i>σ<sup>2</sup>/(2ε<sub>0</sub>)</i>.</p>",
+    "body": "<p>The tangential field at a smooth conductor in electrostatic equilibrium vanishes because the surface is equipotential. A thin pillbox with one face in the metal gives <span class=\"fl-inline\">\\epsilon_0 E_n\\,dA=\\sigma\\,dA</span> in vacuum. The normal points out of the metal. Write <span class=\"fl-inline\">E</span> for the exterior field magnitude.</p><span class=\"fl-display\">\\mathbf E=\\frac{\\sigma }{\\epsilon_0 }\\hat{\\mathbf n},\\quad  u_E=\\frac{\\epsilon_0 E^2}2,\\quad  p_{\\mathrm{elec}}=\\frac{\\sigma ^2}{2\\epsilon_0 }=\\frac{\\epsilon_0 E^2}2</span><p>The pressure equals the local electric energy per volume. The factor of one-half comes from excluding the force of a patch on itself. Its sheet field reverses across the surface, so averaging the two limiting fields isolates the field acting on that patch. The same pressure follows by tracking energy as a sphere expands.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -456,6 +456,17 @@ Feynman.add('2-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The signed exterior normal field is proportional to <span class=\"fl-inline\">\\sigma</span>. It reverses and doubles in magnitude. Pressure is proportional to <span class=\"fl-inline\">\\sigma^2</span> because both the charge on the patch and the field due to the remaining charges reverse. The pressure is four times larger and still points outward.</p>"
+   },
+   {
+    "heading": "Worked Example · Inflate a charged sphere",
+    "kind": "example",
+    "body": "<p>A flexible conducting sphere of radius <span class=\"fl-inline\">R</span> carries fixed charge <span class=\"fl-inline\">Q</span> in vacuum. Find its outward electric pressure from the work done during a small uniform expansion.</p><p><b>Solution.</b> Charge the sphere at fixed radius. At intermediate charge <span class=\"fl-inline\">q</span> its potential relative to infinity is <span class=\"fl-inline\">q/(4\\pi\\epsilon_0 R)</span>. Integrate the work needed to bring each increment from infinity.</p><span class=\"fl-display\">U=\\int_0^Q\\frac{q\\,dq}{4\\pi\\epsilon_0 R}=\\frac{Q^2}{8\\pi\\epsilon_0 R}</span><p>Now disconnect the source. For a small increase <span class=\"fl-inline\">dR</span>, the field does work <span class=\"fl-inline\">p(4\\pi R^2)\\,dR</span> as its energy decreases. Hence</p><span class=\"fl-display\">p=-\\frac{1}{4\\pi R^2}\\left(\\frac{\\partial U}{\\partial R}\\right)_Q</span><span class=\"fl-display\">=\\frac{Q^2}{32\\pi^2\\epsilon_0 R^4}=\\frac{\\sigma^2}{2\\epsilon_0}.</span><p>Opposite patches push in opposite directions. The vector sum of all forces vanishes even though the outward pressure can stretch the sphere.</p>"
+   },
+   {
+    "heading": "Self-check · Leave the voltage source connected",
+    "kind": "check",
+    "body": "<p>Hold the potential at <span class=\"fl-inline\">V</span> during expansion. With <span class=\"fl-inline\">C=4\\pi\\epsilon_0 R</span>, the field energy <span class=\"fl-inline\">\\tfrac12 CV^2</span> now increases. Does this reverse the pressure?</p>",
+    "answer": "<p>The source supplies charge <span class=\"fl-inline\">dQ=V\\,dC</span> and work <span class=\"fl-inline\">V\\,dQ</span>. Subtract the increase in stored energy to find the mechanical work.</p><span class=\"fl-display\">p\\,4\\pi R^2\\,dR=V^2dC-\\tfrac12 V^2dC</span><span class=\"fl-display\">p=\\frac{\\epsilon_0 V^2}{2R^2}</span><p>This is still outward. At the same radius and charge, substituting <span class=\"fl-inline\">V=Q/(4\\pi\\epsilon_0 R)</span> recovers the fixed-charge result.</p>"
    }
   ]
  },
@@ -475,7 +486,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For an empty closed cavity in a conductor at electrostatic equilibrium,</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{cavity}}=\\mathbf 0</span><p>when no charges are placed inside and no separate potentials are imposed on internal conductors. If a charge <i>q</i> is placed in a cavity, the net induced charge on the inner surface is <i>-q</i>.</p><p>The cavity wall is one equipotential. The constant potential is a solution of Laplace's equation inside an empty cavity, and uniqueness makes it the only solution. With an internal charge, a Gaussian surface lying in the conductor encloses zero net charge because its field is zero, so the enclosed inner-surface charge must cancel <i>q</i>.</p>",
+    "body": "<p>In electrostatic equilibrium the entire wall of a closed, empty cavity in one conductor is at a common potential <span class=\"fl-inline\">V_0</span>. The constant function <span class=\"fl-inline\">\\phi=V_0</span> satisfies Laplace’s equation and the boundary condition. Uniqueness then gives</p><span class=\"fl-display\">\\mathbf E_{\\mathrm{cavity}}=\\mathbf 0</span><p>External charges can change <span class=\"fl-inline\">V_0</span> on a floating conductor without creating a field in the empty cavity. Inserting an isolated charge <span class=\"fl-inline\">q</span> changes the interior problem. Surround that cavity alone with a Gaussian surface in the metal. The flux vanishes there, so</p><span class=\"fl-display\">0=\\epsilon_0\\oint\\mathbf E\\cdot d\\mathbf A=q+Q_{\\rm wall}.</span><p>This fixes the total wall charge even for an irregular cavity. The distribution along the wall depends on its geometry and the position of <span class=\"fl-inline\">q</span>. A separate condition, such as the total charge on the conductor or its connection to ground, fixes the exterior problem.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -499,6 +510,12 @@ Feynman.add('2-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>A Gaussian surface in the metal around the cavity requires <span class=\"fl-inline\">Q_{\\rm inner}=-q</span>. The metal retains its initial total charge, so the outer surface holds <span class=\"fl-inline\">-3q-(-q)=-2q</span>. The exterior therefore need not be neutral even though the field in the metal vanishes.</p>"
+   },
+   {
+    "heading": "Self-check · Ground a conductor with two cavities",
+    "kind": "check",
+    "body": "<p>An isolated neutral conductor has two closed cavities containing separate charges <span class=\"fl-inline\">+3q</span> and <span class=\"fl-inline\">-q</span>. Find the net charge on each wall and on the exterior. The conductor is then grounded, with no external sources and zero potential at infinity. How much charge arrives from ground?</p>",
+    "answer": "<p>A Gaussian surface in metal around each cavity separately gives wall charges <span class=\"fl-inline\">-3q</span> and <span class=\"fl-inline\">+q</span>. Initially their sum of <span class=\"fl-inline\">-2q</span> must be balanced by <span class=\"fl-inline\">+2q</span> on the exterior. Grounding fixes the exterior boundary and infinity at zero potential. The unique exterior solution is <span class=\"fl-inline\">\\phi=0</span>, so the exterior charge drops to zero.</p><span class=\"fl-display\">\\Delta Q_{\\rm metal}=(-3q+q+0)-0=-2q</span><p>The ground supplies net negative charge for <span class=\"fl-inline\">q&gt;0</span>. Neither wall needs to change its total charge.</p>"
    }
   ]
  },
