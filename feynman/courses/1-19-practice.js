@@ -159,24 +159,24 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-14",
    "page": 7,
-   "prompt": "<p>Pappus's volume theorem states that a plane area <i>A</i>, revolved about a permitted external coplanar axis, generates volume</p>",
+   "prompt": "<p>A plane region of area <span class=\"fl-inline\">A</span> lies entirely on one side of a coplanar axis. Its area centroid is a distance <span class=\"fl-inline\">d</span> from the axis. What volume does one full revolution sweep out?</p>",
    "choices": [
-    "<i>V=(2π d)A</i>, where <i>d</i> is the area centroid's distance to the axis.",
-    "<i>V=π d<sup>2</sup>A</i>.",
-    "<i>V=(2π d)s</i>, where <i>s</i> is boundary length.",
-    "<i>V=A/d</i>."
+    "<span class=\"fl-inline\">2\\pi d A</span>",
+    "<span class=\"fl-inline\">\\pi d A</span>",
+    "<span class=\"fl-inline\">2\\pi r_{\\max}A</span>, using the farthest distance to the axis.",
+    "<span class=\"fl-inline\">2\\pi k A</span>, using the root-mean-square distance <span class=\"fl-inline\">k</span> of the area from the axis."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>Pappus's surface theorem uses</p>",
+   "prompt": "<p>A simple plane arc of length <span class=\"fl-inline\">s</span> is revolved once around a coplanar axis. It lies on one side, with only its endpoints allowed on the axis. Which centroid is needed to find the swept surface area?</p>",
    "choices": [
-    "the area and volume centroid.",
-    "only the enclosed volume.",
-    "generating curve length times distance traveled by its centroid.",
-    "moment of inertia about the rotation axis."
+    "The centroid of the region between the arc and the axis.",
+    "The midpoint of the segment joining the endpoints.",
+    "The centroid of the arc treated as a uniform wire.",
+    "The point halfway along the arc by length."
    ],
    "section": "2"
   },
@@ -195,36 +195,36 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-17",
    "page": 8,
-   "prompt": "<p>Why is the centroid of a semicircular wire farther from the diameter than that of a semicircular lamina?</p>",
+   "prompt": "<p>Compare a uniform semicircular wire and a uniform filled half-disk with the same radius <span class=\"fl-inline\">R</span>. What is the ratio of the wire's centroid distance from the diameter to the half-disk's distance?</p>",
    "choices": [
-    "The wire has greater total mass necessarily.",
-    "All wire mass lies on the outer arc rather than filling points nearer the diameter.",
-    "Pappus applies only to the lamina.",
-    "The wire's center must lie outside the circle."
+    "<span class=\"fl-inline\">2/3</span>",
+    "<span class=\"fl-inline\">3/2</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">\\pi/2</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 8,
-   "prompt": "<p>Which is a valid way to locate the center of a thin irregular lamina experimentally?</p>",
+   "prompt": "<p>A thin rigid plate of unknown density is free to turn in its own plane under uniform gravity. Which suspension procedure can locate its center of mass and test the result?</p>",
    "choices": [
-    "Measure only its perimeter.",
-    "Spin it once and mark any point.",
-    "Suspend it from two points and intersect the corresponding plumb lines.",
-    "Find the darkest region."
+    "Trace one plumb line and mark the midpoint of the visible segment on the plate.",
+    "Make two plumb lines as nearly parallel as possible to sharpen the result.",
+    "Trace two well-separated, nonparallel plumb lines on the plate after it settles, then check with a third suspension.",
+    "Always take the intersection of the lines joining suspension points in pairs."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 8,
-   "prompt": "<p>Why can Pappus's simple volume theorem fail when the axis crosses the generating area?</p>",
+   "prompt": "<p>A full circular disk is revolved about a diameter. Its centroid lies on the axis, so applying <span class=\"fl-inline\">2\\pi dA</span> directly would give zero volume. Why does this disagree with the sphere actually swept out?</p>",
    "choices": [
-    "Centroids cease to exist.",
-    "The area becomes negative.",
-    "Every radius is equal.",
-    "Swept differential volumes can overlap, violating the theorem's ordinary condition."
+    "A disk has no area centroid when its axis passes through the interior.",
+    "One half has negative geometric area and must be discarded on that basis.",
+    "All area elements have zero distance to this axis.",
+    "The two half-disks sweep coincident volumes, so the single-sided centroid formula cannot be applied to the whole disk."
    ],
    "section": "2"
   },
@@ -255,12 +255,12 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-22",
    "page": 9,
-   "prompt": "<p>Revolving a semicircular area about its diameter creates a sphere. Using Pappus in reverse requires</p>",
+   "prompt": "<p>Reverse the volume theorem to locate the area centroid of a uniform semicircle of radius <span class=\"fl-inline\">R</span>. Which expression gives its distance from the diameter?</p>",
    "choices": [
-    "the sphere volume and semicircle area.",
-    "the disk's moment of inertia only.",
-    "the sphere surface area and arc length only.",
-    "uniform gravitational acceleration."
+    "<span class=\"fl-inline\">\\dfrac{\\text{sphere volume}}{2\\pi\\,(\\text{semicircle area})}</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\text{sphere volume}}{2\\pi\\,(\\text{full disk area})}</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\text{sphere area}}{2\\pi\\,(\\text{semicircle arc length})}</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\text{sphere volume}}{\\text{semicircle area}}</span>"
    ],
    "section": "2"
   },
