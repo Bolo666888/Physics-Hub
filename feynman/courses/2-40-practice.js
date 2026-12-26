@@ -389,7 +389,7 @@ Feynman.add('2-40', 'practice', {
    "page": 10,
    "prompt": "<p>A steady stream of incompressible fluid speeds up in a narrowing nozzle. Is this compatible with mass conservation?</p>",
    "choices": [
-    "Yes, transverse convergence balances streamwise acceleration.",
+    "Yes. Transverse convergence offsets streamwise stretching of each parcel.",
     "No. Every parcel must keep its speed.",
     "Only by continuously removing fluid through the walls.",
     "Only if the density decreases in proportion to the area."

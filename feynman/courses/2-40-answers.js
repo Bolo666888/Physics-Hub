@@ -252,42 +252,82 @@ Feynman.add('2-40', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 15,
-  "why": "<p>The force per area is <span class=\"fl-inline\">-p\\mathbf n</span> for an outward unit normal <span class=\"fl-inline\">\\mathbf n</span>. Rotating the plane changes the direction of this vector, but its magnitude remains the scalar pressure at the point.</p>"
+  "why": "<p>The force per area is <span class=\"fl-inline\">-p\\mathbf n</span> for an outward unit normal <span class=\"fl-inline\">\\mathbf n</span>. Rotating the plane changes the direction of this vector, but its magnitude remains the scalar pressure at the point.</p>",
+  "other": {
+   "A": "<p>A cosine enters when projecting the force onto a fixed axis. Rotating the normal does not change the full pressure force per unit area.</p>",
+   "C": "<p>A vertical wall experiences horizontal pressure forces. The absence of a vertical component leaves the magnitude unchanged.</p>",
+   "D": "<p>A pressure gradient distinguishes nearby positions. Rotating the test plane at the specified point leaves its local pressure unchanged.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The higher pressure on the right end pushes left more strongly than the lower pressure on the left pushes right. Equivalently, <span class=\"fl-inline\">\\partial_xp&gt;0</span> makes the force density component <span class=\"fl-inline\">-\\partial_xp</span> negative.</p>"
+  "why": "<p>The higher pressure on the right end pushes left more strongly than the lower pressure on the left pushes right. Equivalently, <span class=\"fl-inline\">\\partial_xp&gt;0</span> makes the force density component <span class=\"fl-inline\">-\\partial_xp</span> negative.</p>",
+  "other": {
+   "A": "<p>The pressure gradient points toward positive <span class=\"fl-inline\">x</span>. The pressure force is its negative because pressure pushes inward on each face.</p>",
+   "B": "<p>Opposite transverse faces feel equal pressures. Their contributions cancel, leaving only an axial component.</p>",
+   "C": "<p>A constant pressure would cancel on a closed element. Here the forces on its two end faces have different magnitudes.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Integrate <span class=\"fl-inline\">dp=-\\rho g\\,dz</span> between the two heights. The difference is <span class=\"fl-inline\">-\\rho gh</span>. Moving down by the same distance would reverse the sign.</p>"
+  "why": "<p>Integrate <span class=\"fl-inline\">dp=-\\rho g\\,dz</span> between the two heights. The difference is <span class=\"fl-inline\">-\\rho gh</span>. Moving down by the same distance would reverse the sign.</p>",
+  "other": {
+   "A": "<p>This increase corresponds to moving down into a deeper column. Moving upward leaves less fluid weight per area overhead.</p>",
+   "B": "<p>Static balance requires a pressure gradient in gravity. Without that gradient the material would accelerate downward.</p>",
+   "D": "<p>The product <span class=\"fl-inline\">gh</span> is an energy per mass. Multiplication by density converts it to pressure units.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The curl of the pressure acceleration <span class=\"fl-inline\">-\\nabla p/\\rho</span> contains <span class=\"fl-inline\">\\nabla\\rho\\times\\nabla p/\\rho^2</span>. It is nonzero in this case, while gravity has zero curl. The fluid can begin to rotate and rearrange. This is baroclinic generation of vorticity.</p>"
+  "why": "<p>The curl of the pressure acceleration <span class=\"fl-inline\">-\\nabla p/\\rho</span> contains <span class=\"fl-inline\">\\nabla\\rho\\times\\nabla p/\\rho^2</span>. It is nonzero in this case, while gravity has zero curl. The fluid can begin to rotate and rearrange. This is baroclinic generation of vorticity.</p>",
+  "other": {
+   "A": "<p>A spatially uniform acceleration has zero curl. The pressure acceleration in this setup has a nonzero curl.</p>",
+   "B": "<p>Hydrostatic balance under gravity requires <span class=\"fl-inline\">\\nabla p=\\rho\\mathbf g</span>. The curl condition would then force alignment or antialignment of the two gradients wherever both are nonzero.</p>",
+   "C": "<p>Although the pressure gradient is curl-free, its coefficient <span class=\"fl-inline\">1/\\rho</span> varies. Differentiating that factor gives the rotational term.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The time derivative and spatial gradient of density vanish. The remaining equation is <span class=\"fl-inline\">\\rho\\nabla\\cdot\\mathbf v=0</span>. Divide by the nonzero density to get a divergence-free velocity.</p>"
+  "why": "<p>The time derivative and spatial gradient of density vanish. The remaining equation is <span class=\"fl-inline\">\\rho\\nabla\\cdot\\mathbf v=0</span>. Divide by the nonzero density to get a divergence-free velocity.</p>",
+  "other": {
+   "A": "<p>Rigid rotation of a constant-density fluid preserves parcel volumes while giving nonzero curl.</p>",
+   "C": "<p>A spatially uniform flow can speed up with time at unchanged density. Spatial divergence can vanish while the time derivative is nonzero.</p>",
+   "D": "<p>A steady current of equal inflow and outflow through a fixed volume preserves its mass at nonzero speed.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 18,
-  "why": "<p>A particle can move through a sequence of locations with different velocities. For instance, in steady circular motion the direction turns continuously. The local time derivative is zero but the convective term supplies the inward acceleration.</p>"
+  "why": "<p>A particle can move through a sequence of locations with different velocities. For instance, in steady circular motion the direction turns continuously. The local time derivative is zero but the convective term supplies the inward acceleration.</p>",
+  "other": {
+   "A": "<p>The time derivative at a fixed location vanishes. A moving particle also samples the spatial variation of the velocity.</p>",
+   "B": "<p>A constant-density flow around a bend has normal acceleration. No density change is required for a change of direction.</p>",
+   "D": "<p>Different fixed probes can register different velocities that each stay constant in time. Spatial uniformity is a stronger restriction.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 19,
-  "why": "<p>An inviscid model omits shear forces due to viscosity. Pressure, inertial acceleration and gravity remain possible. For a real incompressible Newtonian fluid of constant viscosity the extra force per volume would be <span class=\"fl-inline\">\\eta\\nabla^2\\mathbf v</span>.</p>"
+  "why": "<p>An inviscid model omits shear forces due to viscosity. Pressure, inertial acceleration and gravity remain possible. For a real incompressible Newtonian fluid of constant viscosity the extra force per volume would be <span class=\"fl-inline\">\\eta\\nabla^2\\mathbf v</span>.</p>",
+  "other": {
+   "B": "<p>Pressure forces survive the inviscid limit. They can accelerate fluid through a nozzle.</p>",
+   "C": "<p>Convective acceleration follows from tracking a moving particle. It persists even when neighboring layers experience no viscous shear.</p>",
+   "D": "<p>Gravity is an external body force per mass. Its effect on a falling jet persists as viscosity is reduced.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 19,
-  "why": "<p>For a filled stream tube the flux <span class=\"fl-inline\">A\\bar v</span> is constant, with <span class=\"fl-inline\">\\bar v</span> the mean normal speed. When the area halves the mean speed doubles. Neighboring streamlines converge while parcels lengthen along the flow.</p>"
+  "why": "<p>For a filled stream tube the flux <span class=\"fl-inline\">A\\bar v</span> is constant, with <span class=\"fl-inline\">\\bar v</span> the mean normal speed. When the area halves the mean speed doubles. Neighboring streamlines converge while parcels lengthen along the flow.</p>",
+  "other": {
+   "B": "<p>A parcel’s volume can stay fixed while its length and speed change. Convergence of its sides accompanies stretching along the nozzle.</p>",
+   "C": "<p>With impermeable walls the inlet and outlet volume fluxes already agree when speed rises in inverse proportion to area.</p>",
+   "D": "<p>Constant density is consistent with increased speed. The fixed product of area and mean normal speed is sufficient here.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "B",
