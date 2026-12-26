@@ -483,120 +483,120 @@ Feynman.add('2-08', 'practice', {
   {
    "id": "MCQ-41",
    "page": 14,
-   "prompt": "<p>Where does the ideal point-charge field give an infinite contribution to the energy integral?</p>",
+   "prompt": "<p>For an isolated point charge in vacuum, which radial limit makes the classical field energy infinite?</p>",
    "choices": [
-    "No boundary condition or constraint is ever needed.",
-    "The divergence comes from infinite distance.",
-    "Point-charge field energy diverges at small radius.",
-    "The result is zero for every geometry and charge choice."
+    "Only the upper limit <span class=\"fl-inline\">r\\to\\infty</span>.",
+    "Both <span class=\"fl-inline\">r\\to0</span> and <span class=\"fl-inline\">r\\to\\infty</span>.",
+    "Only the lower limit <span class=\"fl-inline\">r\\to0</span>.",
+    "Neither limit, since the field is radial."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>Point-charge field energy diverges at small radius. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A point charge has electric field magnitude proportional to <span class=\"fl-inline\">r^{-2}</span>. Which factor describes the energy in a full thin spherical layer between <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">r+dr</span>?</p>",
    "choices": [
-    "The result must be independent of charge, distance, and geometry.",
-    "The shell integrand behaves as <i>dr/r<sup>2</sup></i>.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "The divergence comes from infinite distance."
+    "<span class=\"fl-inline\">dr/r^4</span>",
+    "<span class=\"fl-inline\">dr/r^2</span>",
+    "<span class=\"fl-inline\">dr/r</span>",
+    "<span class=\"fl-inline\">dr</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 15,
-   "prompt": "<p>How does the energy outside a small cutoff radius depend on that radius for a point charge?</p>",
+   "prompt": "<p>For a nonzero point charge <span class=\"fl-inline\">q</span>, omit the field at radii below <span class=\"fl-inline\">r_c</span>. How much electrostatic energy remains in the exterior, in terms of <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>?</p>",
    "choices": [
-    "The result is zero for every geometry and charge choice.",
-    "Exterior self-energy scales as <i>1/r<sub>c</sub></i>.",
-    "Halving the cutoff halves energy.",
-    "No boundary condition or constraint is ever needed."
+    "<span class=\"fl-inline\">kq^2/r_c</span>",
+    "<span class=\"fl-inline\">kq^2/(2r_c)</span>",
+    "<span class=\"fl-inline\">3kq^2/(5r_c)</span>",
+    "<span class=\"fl-inline\">kq^2/(10r_c)</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>Exterior self-energy scales as <i>1/r<sub>c</sub></i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A calculation retains the Coulomb field outside radius <span class=\"fl-inline\">r_c</span> and finds energy <span class=\"fl-inline\">U</span>. It is repeated with the same charge but with cutoff <span class=\"fl-inline\">r_c/2</span>. How much energy lies in the newly included layer alone?</p>",
    "choices": [
-    "The result must be independent of charge, distance, and geometry.",
-    "Halving the cutoff doubles energy.",
-    "Halving the cutoff halves energy.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved."
+    "<span class=\"fl-inline\">U/2</span>",
+    "<span class=\"fl-inline\">U</span>",
+    "<span class=\"fl-inline\">2U</span>",
+    "<span class=\"fl-inline\">4U</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>What can we infer from replacing an ideal point charge by a smooth finite sphere?</p>",
+   "prompt": "<p>A point charge is replaced by a sphere of uniform volume charge density with a finite radius. Why does the energy integral now converge at the center?</p>",
    "choices": [
-    "No boundary condition or constraint is ever needed.",
-    "It proves an elementary charge has that radius.",
-    "The result is zero for every geometry and charge choice.",
-    "A finite-radius charge model regularizes the classical integral."
+    "The enclosed charge is constant for small spheres.",
+    "The electric field vanishes throughout the interior.",
+    "The density of field energy is negative near the center.",
+    "The enclosed charge scales as <span class=\"fl-inline\">r^3</span>, making the field proportional to <span class=\"fl-inline\">r</span>."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>A finite-radius charge model regularizes the classical integral. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Replace a point charge by either a thin spherical shell or a uniformly charged solid sphere of the same radius <span class=\"fl-inline\">a</span> and charge <span class=\"fl-inline\">Q</span>. What does this comparison establish about finite-size models?</p>",
    "choices": [
-    "Its coefficient depends on the assumed distribution.",
-    "The result must be independent of charge, distance, and geometry.",
-    "It proves an elementary charge has that radius.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved."
+    "Their energies are both finite but depend on the radial distribution.",
+    "Their energies agree because the exterior fields match.",
+    "The shell has infinite energy because its surface charge occupies zero thickness.",
+    "Only the solid sphere has finite energy as <span class=\"fl-inline\">a</span> tends to zero."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Which statement correctly identifies the dimensions of electrostatic energy?</p>",
+   "prompt": "<p>Which product has SI units of energy?</p>",
    "choices": [
-    "Field squared alone always has joule units.",
-    "Charge times potential has units of energy.",
-    "No boundary condition or constraint is ever needed.",
-    "The result is zero for every geometry and charge choice."
+    "Current times potential difference.",
+    "Charge times potential difference.",
+    "Charge times electric field.",
+    "Capacitance times potential difference."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-48",
    "page": 16,
-   "prompt": "<p>Charge times potential has units of energy. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>What does the SI product <span class=\"fl-inline\">\\epsilon_0 E^2</span> measure dimensionally?</p>",
    "choices": [
-    "The result must be independent of charge, distance, and geometry.",
-    "Field squared alone always has joule units.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "<i>ε<sub>0</sub>E<sup>2</sup></i> has units of energy density."
+    "Energy per unit charge.",
+    "Energy per unit area.",
+    "Power per unit volume.",
+    "Energy per unit volume."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>What information must we specify to account for all energy transfers during an electrostatic experiment?</p>",
+   "prompt": "<p>A capacitor plate moves while a voltage supply remains connected. Before equating the loss of field energy to useful mechanical work, what must be established?</p>",
    "choices": [
-    "The result is zero for every geometry and charge choice.",
-    "No boundary condition or constraint is ever needed.",
-    "A valid energy calculation names its system boundary.",
-    "Every external reservoir may be ignored without consequence."
+    "That the terminal voltage is fixed, so the battery energy is fixed.",
+    "That the plate separation is the only geometric variable.",
+    "Which parts lie inside the system and what electrical and mechanical work crosses its boundary.",
+    "That the moving plate ends at rest, so no mechanical work was exchanged."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>A valid energy calculation names its system boundary. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A lossless capacitor transfers mechanical work <span class=\"fl-inline\">W&gt;0</span> to a support. The battery loses energy <span class=\"fl-inline\">B&gt;0</span>, and the plate kinetic energy is unchanged. When both battery and capacitor are inside the chosen system, what is its total energy change?</p>",
    "choices": [
-    "Every external reservoir may be ignored without consequence.",
-    "Sources and supports can exchange energy with the field system.",
-    "The result must be independent of charge, distance, and geometry.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved."
+    "<span class=\"fl-inline\">B-W</span>",
+    "<span class=\"fl-inline\">-W</span>",
+    "<span class=\"fl-inline\">-B-W</span>",
+    "Zero"
    ],
    "section": "2"
   },

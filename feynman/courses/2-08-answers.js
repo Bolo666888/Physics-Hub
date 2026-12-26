@@ -404,19 +404,19 @@ Feynman.add('2-08', 'answers', {
   "page": 27,
   "why": "<p>For a point charge the field strength scales as <span class=\"fl-inline\">r^{-2}</span>, so its square scales as <span class=\"fl-inline\">r^{-4}</span>. A spherical shell has volume <span class=\"fl-inline\">4\\pi r^2dr</span>. Its energy therefore scales as <span class=\"fl-inline\">dr/r^2</span>, which is nonintegrable at zero.</p>",
   "other": {
-   "A": "<p>The lower integration limit controls whether the energy has a finite value.</p>",
-   "B": "<p>The large-distance tail is finite because its integral from <span class=\"fl-inline\">R</span> to infinity is proportional to <span class=\"fl-inline\">1/R</span>.</p>",
-   "D": "<p>The shell contribution is positive wherever the point charge produces a nonzero field.</p>"
+   "A": "<p>At large radius the field falls fast enough that the energy outside a large sphere decreases as <span class=\"fl-inline\">1/r</span>.</p>",
+   "B": "<p>The growth of spherical area leaves a radial integrand proportional to <span class=\"fl-inline\">r^{-2}</span>. Its integral converges at infinity.</p>",
+   "D": "<p>The energy density contains the squared magnitude. Contributions in opposite directions add when the sphere is integrated.</p>"
   }
  },
  "MCQ-42": {
   "answer": "B",
   "page": 27,
-  "why": "<p>Integrating <span class=\"fl-inline\">r^{-2}</span> from a small inner radius <span class=\"fl-inline\">a</span> to an outer radius <span class=\"fl-inline\">R</span> gives <span class=\"fl-inline\">1/a-1/R</span>. As <span class=\"fl-inline\">R</span> grows the second term disappears. As <span class=\"fl-inline\">a</span> shrinks the first term grows without bound.</p>",
+  "why": "<p>The energy density scales as <span class=\"fl-inline\">E^2\\propto r^{-4}</span>. The layer has volume <span class=\"fl-inline\">4\\pi r^2\\,dr</span>. Their product scales as <span class=\"fl-inline\">dr/r^2</span>. With inner and outer radii <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">R</span>, the radial integral is</p><span class=\"fl-display\">\\int_a^R\\frac{dr}{r^2}=\\frac1a-\\frac1R.</span><p>The outer contribution vanishes as <span class=\"fl-inline\">R</span> grows. The inner term is unbounded as <span class=\"fl-inline\">a</span> shrinks.</p>",
   "other": {
-   "A": "<p>Each shell’s energy is proportional to the squared charge and falls with the square of radius.</p>",
-   "C": "<p>An infinite cost for the ideal point limit signals a singular model, with no failure of conservation.</p>",
-   "D": "<p>The large-distance tail is finite because its integral from <span class=\"fl-inline\">R</span> to infinity is proportional to <span class=\"fl-inline\">1/R</span>.</p>"
+   "A": "<p>This includes the squared local field but leaves out the area of the layer.</p>",
+   "C": "<p>A factor proportional to <span class=\"fl-inline\">r</span> would correspond to a cylindrical area per fixed length. A spherical layer has area proportional to <span class=\"fl-inline\">r^2</span>.</p>",
+   "D": "<p>Multiplying the first power of the field by area removes the radial dependence. For energy one must square the field first.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('2-08', 'answers', {
   "page": 28,
   "why": "<p>Outside radius <span class=\"fl-inline\">r_c</span>, multiply the Coulomb field squared by <span class=\"fl-inline\">\\epsilon_0/2</span> and by shell volume <span class=\"fl-inline\">4\\pi r^2dr</span>. Integrating to infinity gives <span class=\"fl-inline\">U_{\\rm out}=q^2/(8\\pi\\epsilon_0 r_c)</span>. The inner limit sets the scale.</p>",
   "other": {
-   "A": "<p>At finite cutoff a nonzero charge has strictly positive field energy outside the omitted ball.</p>",
-   "C": "<p>A smaller excluded ball includes extra shells of positive energy and therefore raises the total.</p>",
-   "D": "<p>One needs the value of the cutoff and the field assumed outside it.</p>"
+   "A": "<p>This is the full charge times the potential at the cutoff. The field-energy density includes a factor of one half.</p>",
+   "C": "<p>This expression would include the interior energy of a uniformly charged ball in addition to the exterior contribution.</p>",
+   "D": "<p>This is the energy inside a uniformly charged ball of the given radius. Only the exterior region is requested.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('2-08', 'answers', {
   "page": 28,
   "why": "<p>Compare the same charge at cutoff radii <span class=\"fl-inline\">r_c</span> and <span class=\"fl-inline\">r_c/2</span>. The newly included interval contributes as much energy as the original exterior, since <span class=\"fl-inline\">1/(r_c/2)-1/r_c=1/r_c</span>. The total doubles.</p>",
   "other": {
-   "A": "<p>The exterior energy scales quadratically with charge and inversely with the chosen radius.</p>",
-   "C": "<p>A smaller excluded ball includes extra shells of positive energy and therefore raises the total.</p>",
-   "D": "<p>Moving the integration boundary changes the region counted. It does not destroy stored energy.</p>"
+   "A": "<p>The radial width has halved relative to the old cutoff, but the energy per unit radius increases sharply nearer the charge.</p>",
+   "C": "<p>This is the new total including the original exterior. Subtract the original <span class=\"fl-inline\">U</span> to isolate the added layer.</p>",
+   "D": "<p>The field at the inner edge grows by four, but the energy requires a radial integral over the full layer.</p>"
   }
  },
  "MCQ-45": {
@@ -444,9 +444,9 @@ Feynman.add('2-08', 'answers', {
   "page": 29,
   "why": "<p>A uniform solid sphere has enclosed charge proportional to <span class=\"fl-inline\">r^3</span> near its center. Its interior field is proportional to <span class=\"fl-inline\">r</span>, so the energy of a small shell scales as <span class=\"fl-inline\">r^4dr</span>. The lower limit is now harmless.</p>",
   "other": {
-   "A": "<p>The charge profile and the size of the distribution define the regularized model.</p>",
-   "B": "<p>Different assumed profiles give different inferred radii for the same energy. A model radius needs independent evidence.</p>",
-   "C": "<p>Making the integral finite leaves a nonzero contribution from the exterior field.</p>"
+   "A": "<p>A constant nonzero enclosed charge at arbitrarily small radius is precisely what produces the point-charge divergence.</p>",
+   "B": "<p>A Gaussian sphere inside the solid ball encloses some charge at each nonzero radius. The field vanishes only at the center.</p>",
+   "C": "<p>The vacuum expression <span class=\"fl-inline\">\\epsilon_0 E^2/2</span> is nonnegative. Convergence follows from the behavior of <span class=\"fl-inline\">E</span> near zero.</p>"
   }
  },
  "MCQ-46": {
@@ -454,9 +454,9 @@ Feynman.add('2-08', 'answers', {
   "page": 30,
   "why": "<p>A thin shell and a uniform solid sphere with equal charge and radius have identical exterior fields. The shell has no interior field, while the solid sphere does. Their energy coefficients in units of <span class=\"fl-inline\">kQ^2/a</span> are <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">3/5</span> respectively.</p>",
   "other": {
-   "B": "<p>The result depends on charge, radius and the way the charge is distributed.</p>",
-   "C": "<p>Different assumed profiles give different inferred radii for the same energy. A model radius needs independent evidence.</p>",
-   "D": "<p>Finite assembly work is consistent with the energy stored in the final field.</p>"
+   "B": "<p>The external contribution is common, but the solid sphere stores additional energy in the interior.</p>",
+   "C": "<p>At a finite shell radius the field jumps between finite one-sided values. Its square is integrable across that jump.</p>",
+   "D": "<p>Both models have a positive exterior contribution proportional to <span class=\"fl-inline\">1/a</span> for fixed nonzero charge. Neither remains finite in the point limit.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('2-08', 'answers', {
   "page": 30,
   "why": "<p>Potential is energy per unit charge. A volt is a joule per coulomb, so a charge times a potential difference is an energy. A factor such as the one half for charging a capacitor changes the amount without changing the units.</p>",
   "other": {
-   "A": "<p>In SI, field squared alone has units of volts squared per meter squared.</p>",
-   "C": "<p>Matching dimensions is necessary but cannot determine the boundary conditions or a numerical factor.</p>",
-   "D": "<p>A dimensional relation applies to every magnitude and does not assert that the energy vanishes.</p>"
+   "A": "<p>Amperes times volts give watts. Multiplying by an elapsed time would convert steady power into energy.</p>",
+   "C": "<p>The product <span class=\"fl-inline\">qE</span> is a force in newtons. Work also requires a displacement along the force.</p>",
+   "D": "<p>The product <span class=\"fl-inline\">CV</span> is a charge. Multiplying by a further voltage supplies energy units.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('2-08', 'answers', {
   "page": 31,
   "why": "<p>Permittivity in SI has units of farads per meter. Multiplying by squared field in volts squared per meter squared gives <span class=\"fl-inline\">\\mathrm{F\\,V^2/m^3}=\\mathrm{J/m^3}</span>. Integrating the energy density over a volume then gives joules.</p>",
   "other": {
-   "A": "<p>Dimensions constrain a formula but do not remove the physical dependence on charge and geometry.</p>",
-   "B": "<p>In SI, field squared alone has units of volts squared per meter squared.</p>",
-   "C": "<p>The unit conversion simply expresses the same energy in equivalent SI units.</p>"
+   "A": "<p>Energy per charge is potential, with volt units. The permittivity times field squared still contains an inverse volume.</p>",
+   "B": "<p>To get energy per area from a volume density one must integrate through a length.</p>",
+   "C": "<p>An energy loss or gain per second would include an additional inverse time. The given combination contains no such rate factor.</p>"
   }
  },
  "MCQ-49": {
@@ -484,19 +484,19 @@ Feynman.add('2-08', 'answers', {
   "page": 31,
   "why": "<p>Moving capacitor plates can change both field energy and mechanical energy. If a voltage source stays connected, charge also crosses the terminals. Naming the system decides which changes are internal and which must be counted as work crossing its boundary.</p>",
   "other": {
-   "A": "<p>A zero change of total energy can coexist with substantial transfers between the parts.</p>",
-   "B": "<p>Specifying isolation or connection to a battery is essential to deciding which transfers occur.</p>",
-   "D": "<p>Omitting the electrical input in a fixed-voltage experiment can give even the wrong force direction.</p>"
+   "A": "<p>Charge may flow through a fixed voltage. That transfers energy <span class=\"fl-inline\">V\\,dQ</span> across the terminals.</p>",
+   "B": "<p>One geometric variable suffices to describe the motion, but changing it can also draw current from the supply.</p>",
+   "D": "<p>A support or load can extract work even if the plate has no net kinetic-energy change.</p>"
   }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 32,
-  "why": "<p>For a lossless capacitor at fixed voltage the battery supplies <span class=\"fl-inline\">V\\,dQ</span>. If a support extracts mechanical work <span class=\"fl-inline\">dW</span>, the balance is <span class=\"fl-inline\">V\\,dQ=dU_{\\rm field}+dW</span>. The same experiment can include the battery as an internal reservoir by counting its energy decrease.</p>",
+  "why": "<p>With only the capacitor inside, <span class=\"fl-inline\">\\Delta U_{\\rm field}=B-W</span>. Including the battery adds <span class=\"fl-inline\">\\Delta U_{\\rm batt}=-B</span>. Therefore</p><span class=\"fl-display\">\\Delta U_{\\rm total}=(B-W)-B=-W.</span><p>Changing the boundary moves the electrical transfer inside the system. The same amount of mechanical work still reaches the external support.</p>",
   "other": {
-   "A": "<p>Omitting the electrical input in a fixed-voltage experiment can give even the wrong force direction.</p>",
-   "C": "<p>The work done in a plate displacement depends on the charge, plate area and electrical constraint.</p>",
-   "D": "<p>Allowing exchange across a boundary is how the conservation law applies to an open subsystem.</p>"
+   "A": "<p>This is the change in field energy alone when the battery supplies <span class=\"fl-inline\">B</span>. The battery's decrease is also internal to the chosen system.</p>",
+   "C": "<p>This counts the battery loss as a second outward transfer. Its energy first goes to the capacitor within the system.</p>",
+   "D": "<p>Electrical exchange is internal, but the support is outside and receives positive work from the system.</p>"
   }
  },
  "FRQ-01": {
