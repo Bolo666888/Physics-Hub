@@ -129,7 +129,7 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The node equation is the sinusoidal form of charge continuity when negligible charge accumulates in the junction volume. The loop equation follows when magnetic flux not already assigned to an inductor does not produce a significant distributed electromotive force around the chosen path. Substituting each branch relation yields complex linear equations. Nodal analysis solves node voltages through admittances; mesh analysis solves loop currents through impedances.</p>",
+    "body": "<p>Enclose a junction in a small fixed surface and take currents into the node as positive. Charge conservation gives <span class=\"fl-inline\">\\sum_k I_k=dQ_{\\rm node}/dt</span>. In a lumped model any important charge storage is assigned to a capacitor. The remaining junction stores negligible charge, so its phasor currents sum to zero.</p><p>At a node of unknown potential <span class=\"fl-inline\">\\widetilde V</span>, let branch <span class=\"fl-inline\">k</span> have admittance <span class=\"fl-inline\">Y_k</span> and far-end potential <span class=\"fl-inline\">\\widetilde V_k</span>. Balance an injected current <span class=\"fl-inline\">\\widetilde I_s</span> against the <b>outgoing</b> branch currents.</p><span class=\"fl-display\">\\sum_k Y_k(\\widetilde V-\\widetilde V_k)=\\widetilde I_s</span><span class=\"fl-display\">\\widetilde V=\\frac{\\widetilde I_s+\\sum_kY_k\\widetilde V_k}{\\sum_kY_k}</span><p>The division assumes nonzero total admittance. A second node of unknown voltage supplies a second equation. In mesh analysis the unknowns are loop currents, and the sum of rises and drops around a loop is zero once all significant induced emfs are included. A changing external flux through the wiring needs an explicit source term if it is appreciable.</p>",
     "heading": "Derivation"
    },
    {
@@ -163,6 +163,12 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The feed current vanishes at every instant because the two phasors are opposite. At ideal parallel resonance an inductor and capacitor can carry those currents while exchanging energy through the common nodes. Real losses require a small in-phase feed current to maintain the oscillation.</p>"
+   },
+   {
+    "heading": "Self-check · Average two phasors at a node",
+    "kind": "check",
+    "body": "<p>A floating node connects through equal resistors to ideal source nodes at <span class=\"fl-inline\">6\\,\\mathrm V</span> and <span class=\"fl-inline\">8i\\,\\mathrm V</span> rms relative to ground. A meter draws negligible current. What phasor does it measure, and how can you verify the current balance?</p>",
+    "answer": "<p>Equal conductances give equal weights. The complex average is</p><span class=\"fl-display\">\\widetilde V=\\frac{6+8i}{2}\\,\\mathrm V=(3+4i)\\,\\mathrm V.</span><p>The meter reads <span class=\"fl-inline\">5.0\\,\\mathrm V</span> rms, with phase <span class=\"fl-inline\">53.1^\\circ</span> relative to the real reference. The two outward voltage drops are <span class=\"fl-inline\">(-3+4i)\\,\\mathrm V</span> and <span class=\"fl-inline\">(3-4i)\\,\\mathrm V</span>. Dividing by the common resistance gives equal and opposite currents. Averaging the two magnitudes would give the wrong result of <span class=\"fl-inline\">7\\,\\mathrm V</span>.</p>"
    }
   ]
  },
@@ -179,7 +185,7 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Linearity makes the terminal voltage an affine function of terminal current. Its intercept at zero current is open-circuit voltage; its slope is minus the driving-point impedance. This relation is exactly the terminal law of an ideal voltage source in series with that impedance. Rearrangement produces the Norton source. Once the equivalent is known, any linear load can be attached without solving the internal network again.</p>",
+    "body": "<p>Define positive load current as flowing <b>out</b> of the network. At zero current the port voltage equals <span class=\"fl-inline\">\\widetilde V_{\\rm th}</span>. Superposition separates that source contribution from the change in voltage caused by the load current. With a fixed linear network the slope is <span class=\"fl-inline\">-Z_{\\rm th}</span>.</p><span class=\"fl-display\">\\widetilde V=\\widetilde V_{\\rm th}-Z_{\\rm th}\\widetilde I</span><p>For finite, nonzero <span class=\"fl-inline\">Z_{\\rm th}</span>, solve for the current.</p><span class=\"fl-display\">\\widetilde I=\\frac{\\widetilde V_{\\rm th}}{Z_{\\rm th}}-\\frac{\\widetilde V}{Z_{\\rm th}}</span><p>The first term is the Norton source current. The second is the current diverted into its parallel impedance. Both descriptions give the same terminal law.</p><p>To find <span class=\"fl-inline\">Z_{\\rm th}</span> by a test, set independent sources to zero and leave dependent sources operating. A test current entering the positive port terminal has the opposite reference direction to the load current. Thus <span class=\"fl-inline\">Z_{\\rm th}=\\widetilde V_{\\rm test}/\\widetilde I_{\\rm test}</span> with a positive sign.</p>",
     "heading": "Derivation"
    },
    {
@@ -213,6 +219,17 @@ Feynman.add('2-22', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The controlled source supplies half of the resistor’s 1 mA demand. The external test source supplies only 0.50 mA, giving <span class=\"fl-inline\">R_{\\rm in}=1\\,\\mathrm V/(0.50\\,\\mathrm{mA})=2.0\\,\\mathrm{k\\Omega}</span>. Reversing the current arrow changed an addition of conductances into a subtraction.</p>"
+   },
+   {
+    "heading": "Worked Example · Measure a complex source with two resistors",
+    "kind": "example",
+    "body": "<p>At one frequency the terminal rms voltage is <span class=\"fl-inline\">(6-2i)\\,\\mathrm V</span> across <span class=\"fl-inline\">10\\,\\Omega</span> and <span class=\"fl-inline\">(8-2i)\\,\\mathrm V</span> across <span class=\"fl-inline\">20\\,\\Omega</span>. Both phasors use the same phase reference. Recover the open-circuit voltage and source impedance.</p><p><b>Solution.</b> Divide each voltage by its load to find the outgoing current. The results are <span class=\"fl-inline\">(0.6-0.2i)\\,\\mathrm A</span> and <span class=\"fl-inline\">(0.4-0.1i)\\,\\mathrm A</span>. Subtract the terminal laws to eliminate the unknown internal voltage.</p><span class=\"fl-display\">Z_{\\rm th}=\\frac{\\widetilde V_2-\\widetilde V_1}{\\widetilde I_1-\\widetilde I_2}=\\frac{2}{0.2-0.1i}\\,\\Omega</span><span class=\"fl-display\">=(8+4i)\\,\\Omega.</span><p>Recover the intercept using either reading.</p><span class=\"fl-display\">\\widetilde V_{\\rm th}=\\widetilde V_1+Z_{\\rm th}\\widetilde I_1=(11.6-1.2i)\\,\\mathrm V</span><p>Using a separate phase reference for each measurement would invalidate the complex subtraction.</p>"
+   },
+   {
+    "heading": "Self-check · Predict a third load without reopening the source",
+    "kind": "check",
+    "body": "<p>For this measured source, find the current when <span class=\"fl-inline\">Z_L=(12-4i)\\,\\Omega</span>. Does cancellation of the series reactances imply that the current phasor has zero angle relative to the original reference?</p>",
+    "answer": "<p>The sum is <span class=\"fl-inline\">(8+4i)+(12-4i)=20</span> ohms. Thus</p><span class=\"fl-display\">\\widetilde I=\\frac{11.6-1.2i}{20}\\,\\mathrm A=(0.58-0.06i)\\,\\mathrm A.</span><p>The current is in phase with the internal source voltage. That voltage already has a negative angle relative to the chosen reference, so the current does too.</p>"
    }
   ]
  },
