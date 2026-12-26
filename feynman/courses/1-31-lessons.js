@@ -220,7 +220,7 @@ Feynman.add('1-31', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A monochromatic plane wave in vacuum has average irradiance <i>I=1000 W m<sup>−2</sup></i>. Find its rms and peak electric fields.</p><p><b>Calculation.</b></p><span class=\"fl-display\">E_{\\mathrm{rms}}=\\sqrt{\\frac I{\\epsilon _0c}}=\\sqrt{\\frac{1000}{(8.854\\times10^{-12})(2.998\\times10^8)}}=614\\ \\mathrm{V\\,m^{-1}}</span><p>Then</p><span class=\"fl-display\">E_0=\\sqrt2E_{\\mathrm{rms}}=868\\ \\mathrm{V\\,m^{-1}}</span><p><b>Interpretation.</b> A kilowatt per square metre corresponds to a field of hundreds of volts per metre, not thousands of volts of potential without a specified distance.</p><p><b>Reasonableness check.</b> Using <i>Z<sub>0</sub>≈377 Ω</i>, <i>E<sub>rms</sub>=√(IZ<sub>0</sub>)=√(377000)=614 V m<sup>−1</sup></i>.</p>",
+    "body": "<p><b>Problem.</b> A monochromatic plane wave in vacuum has average irradiance <i>I=1000 W m<sup>−2</sup></i>. Find its rms and peak electric fields.</p><p><b>Solution.</b> At each instant the magnetic field of this vacuum plane wave has magnitude <span class=\"fl-inline\">|B|=|E|/c</span>, so averaging the Poynting flux gives <span class=\"fl-inline\">I=\\epsilon_0 c\\langle E^2\\rangle</span>. Since <span class=\"fl-inline\">E_{\\rm rms}^2=\\langle E^2\\rangle</span>, the positive square root yields</p><span class=\"fl-display\">E_{\\mathrm{rms}}=\\sqrt{\\frac I{\\epsilon _0c}}=\\sqrt{\\frac{1000}{(8.854\\times10^{-12})(2.998\\times10^8)}}=614\\ \\mathrm{V\\,m^{-1}}</span><p>For a sinusoid the average squared cosine is <span class=\"fl-inline\">1/2</span>. Converting the rms field to the peak value therefore requires a factor of <span class=\"fl-inline\">\\sqrt2</span>.</p><span class=\"fl-display\">E_0=\\sqrt2E_{\\mathrm{rms}}=868\\ \\mathrm{V\\,m^{-1}}</span><p>Using the vacuum impedance <span class=\"fl-inline\">Z_0\\approx377\\ \\Omega</span> gives the same result, <span class=\"fl-inline\">E_{\\rm rms}=\\sqrt{IZ_0}\\approx614\\ \\mathrm{V/m}</span>. An electric field in volts per meter is a local quantity. A voltage measurement would also require a specified path and measurement geometry.</p>",
     "heading": "Worked Example 12 - Field amplitude from irradiance",
     "kind": "example"
    },
@@ -274,7 +274,7 @@ Feynman.add('1-31', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> A circular opening has diameter <i>d=50 nm</i>. Compare it with visible light of wavelength <i>500 nm</i>. Is the simple \"unchanged wall plus missing plug\" picture quantitatively safe?</p><p><b>Calculation.</b></p><span class=\"fl-display\">\\frac d{\\lambda }=\\frac{50\\ \\mathrm{nm}}{500\\ \\mathrm{nm}}=0.10</span><p><b>Interpretation.</b> The hole is deeply subwavelength. Edge fields occupy the entire opening, screen thickness can form a short waveguide, and conductivity and polarization strongly affect transmission. The qualitative cancellation insight remains useful, but the simplest scalar plug approximation is not quantitatively reliable.</p><p><b>Reasonableness check.</b> There is no region inside the opening many wavelengths away from an edge, so the assumption that removing the plug leaves surrounding fields nearly unchanged cannot be justified geometrically.</p>",
+    "body": "<p><b>Problem.</b> A circular opening has diameter <span class=\"fl-inline\">d=50\\ \\mathrm{nm}</span>. Compare it with visible light of wavelength <span class=\"fl-inline\">500\\ \\mathrm{nm}</span>. Can we treat the surrounding wall currents as unchanged when a plug is removed?</p><p><b>Solution.</b> The approximation assumes that edge disturbances affect little of the transmitted field. Compare the diameter with a wavelength.</p><span class=\"fl-display\">\\frac d{\\lambda }=\\frac{50\\ \\mathrm{nm}}{500\\ \\mathrm{nm}}=0.10</span><p>Even the center, the point farthest from the edge, is only <span class=\"fl-inline\">d/2=0.05\\lambda</span> from the rim. No large interior region is available in which to approximate the field by the incident wave. Thickness, conductivity and polarization can all change the transmission. A thick conducting wall may also act as a short below-cutoff waveguide. The subtraction idea remains useful, but an unchanged-current model cannot predict the power reliably here.</p>",
     "heading": "Worked Example 15 - When a small-hole model becomes doubtful",
     "kind": "example"
    },
@@ -283,6 +283,12 @@ Feynman.add('1-31', 'lessons', [
     "heading": "Concept Check 8",
     "kind": "check",
     "answer": "<p><b>Resolution.</b> No. It is a subtraction method between two boundary-value problems. The negative plug field is a mathematically and physically motivated equivalent source for the field difference.</p>"
+   },
+   {
+    "heading": "Self-check · Comparing complementary patterns with a reference",
+    "kind": "check",
+    "body": "<p>Away from the forward beam, suppose an aperture gives complex field <span class=\"fl-inline\">A</span> and its complementary obstacle gives <span class=\"fl-inline\">-A</span>. Each is measured separately with the same phase-locked reference field <span class=\"fl-inline\">A</span> added at the detector. Are the two measured intensities still equal?</p>",
+    "answer": "<p>Without the reference, <span class=\"fl-inline\">|A|^2=|-A|^2</span>. With it, the total fields are <span class=\"fl-inline\">2A</span> and zero. The respective intensities are four times the reference intensity and zero. This comparison reveals the relative phase that ordinary separate intensity measurements discard. It assumes scalar complementary screens and a reference of the same polarization.</p>"
    }
   ]
  },
