@@ -129,7 +129,7 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>A line at radius <i>r</i> moves circumferential distance <i>rφ</i>, giving strain proportional to radius. A ring of area <i>dA=2π r dr</i> carries tangential force <i>τ dA</i> with lever arm <i>r</i>; integrating <i>rτ dA</i> gives <i>Gφ L<sup>−1</sup>∫ r<sup>2</sup>dA=GJ<sub>p</sub>φ/L</i>. For a slice, the difference between torques at its ends equals its polar mass moment times angular acceleration. Geometric factors cancel, leaving the one-dimensional torsional wave equation and speed independent of shaft diameter.</p>",
+    "body": "<p>For an end twist <span class=\"fl-inline\">\\phi</span> over length <span class=\"fl-inline\">L</span>, a line at radius <span class=\"fl-inline\">r</span> moves a tangential distance <span class=\"fl-inline\">r\\phi</span>. The shear stress is <span class=\"fl-inline\">Gr\\phi/L</span>. An annulus contributes tangential force <span class=\"fl-inline\">\\tau\\,2\\pi r\\,dr</span> at lever arm <span class=\"fl-inline\">r</span>.</p><span class=\"fl-display\">T=\\frac{G\\phi}{L}\\int_0^a 2\\pi r^3\\,dr=\\frac{G\\phi}{L}\\frac{\\pi a^4}{2}</span><p>For a traveling twist use the local torque <span class=\"fl-inline\">T=GJ_p\\partial_z\\phi</span>. The difference of the end torques on a slice of length <span class=\"fl-inline\">dz</span> accelerates its polar mass moment <span class=\"fl-inline\">\\rho J_p\\,dz</span>.</p><span class=\"fl-display\">\\partial_z(GJ_p\\partial_z\\phi)\\,dz=\\rho J_p\\,dz\\,\\partial_t^2\\phi</span><p>In a uniform section the geometric factor cancels and <span class=\"fl-inline\">c_s=\\sqrt{G/\\rho}</span>. At a change of section the torque must still be matched across the join. Equal speeds alone do not guarantee zero reflection.</p>",
     "heading": "Derivation"
    },
    {
@@ -163,6 +163,17 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>For a circular tube the restoring torque and the rotational inertia per unit length both contain the same polar second moment. It cancels from the wave speed <span class=\"fl-inline\">\\sqrt{G/\\rho}</span>. In the uniform, small-amplitude model the transit time is unchanged.</p>"
+   },
+   {
+    "heading": "Worked Example · A torsional echo with unchanged wave speed",
+    "kind": "example",
+    "body": "<p>A long uniform shaft joins a thinner shaft of the same material and radius <span class=\"fl-inline\">a/\\sqrt2</span> instead of <span class=\"fl-inline\">a</span>. A small torsional wave arrives from the thick side. In the one-dimensional model, find the reflected and transmitted twist amplitudes relative to the incident twist.</p><p><b>Solution.</b> Both waves have the same wave-number magnitude. The polar moments obey <span class=\"fl-inline\">J_2/J_1=(1/\\sqrt2)^4=1/4</span>. Match twist and torque, remembering that the reflected spatial derivative reverses sign.</p><span class=\"fl-display\">1+r=t,\\qquad J_1(1-r)=J_2 t</span><span class=\"fl-display\">r=\\frac{J_1-J_2}{J_1+J_2}=\\frac35,\\qquad t=\\frac85</span><p>The transmitted twist is larger than the incident twist. At the same frequency the thin shaft needs less torque for a given wave amplitude.</p>"
+   },
+   {
+    "heading": "Self-check · Balance the transmitted power",
+    "kind": "check",
+    "body": "<p>For the same junction the traveling-wave power at fixed frequency and material is proportional to <span class=\"fl-inline\">J_p|\\phi|^2</span>. Check the balance. What changes if the wave approaches from the thin side?</p>",
+    "answer": "<p>From the thick side the reflected power fraction is <span class=\"fl-inline\">(3/5)^2=9/25</span> and the transmitted fraction is <span class=\"fl-inline\">(1/4)(8/5)^2=16/25</span>. The two sum to one. Reversing incidence gives <span class=\"fl-inline\">r=-3/5</span> and <span class=\"fl-inline\">t=2/5</span>. The moment ratio in the power calculation becomes four, so transmission is still <span class=\"fl-inline\">4(2/5)^2=16/25</span>.</p>"
    }
   ]
  },
@@ -179,7 +190,7 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Fibers outside the curve lengthen and those inside shorten, producing a linear strain distribution when plane sections remain plane. Zero net axial force locates the neutral axis at the area centroid for a homogeneous section. Integrating stress times lever arm gives moment-curvature. Force and moment equilibrium relate internal shear and moment to distributed load, producing the fourth-order beam equation. Four boundary conditions specify deflection and slope or moment and shear. For an end-loaded cantilever, integration gives tip deflection <i>PL<sup>3</sup>/(3YI)</i>.</p>",
+    "body": "<p>A fiber at signed distance <span class=\"fl-inline\">y</span> from the neutral surface has axial strain <span class=\"fl-inline\">-y\\kappa</span> when plane sections remain plane. With uniform <span class=\"fl-inline\">Y</span> and no net axial force,</p><span class=\"fl-display\">0=\\int_A \\sigma_x\\,dA=-Y\\kappa\\int_A y\\,dA.</span><p>The neutral axis passes through the centroid. Taking the moment with the stated curvature sign gives</p><span class=\"fl-display\">M_b=-\\int_A y\\sigma_x\\,dA=Y\\kappa\\int_A y^2\\,dA=YI\\kappa.</span><p>Choose positive <span class=\"fl-inline\">w</span> in the direction of the load. Equilibrium of a slice gives <span class=\"fl-inline\">M_b''=q(x)</span>, so a uniform beam satisfies <span class=\"fl-inline\">YI w''''=q</span>. Four conditions specify deflection, slope, moment or shear at the boundaries.</p><p>For a cantilever clamped at <span class=\"fl-inline\">x=0</span> with a tip force <span class=\"fl-inline\">P</span> at <span class=\"fl-inline\">x=L</span>, a cut at <span class=\"fl-inline\">x</span> carries <span class=\"fl-inline\">M_b=P(L-x)</span>. Integrate twice using <span class=\"fl-inline\">w(0)=w'(0)=0</span>.</p><span class=\"fl-display\">YI w'=P(Lx-x^2/2),\\qquad YI w=P(Lx^2/2-x^3/6)</span><p>This gives <span class=\"fl-inline\">w(L)=PL^3/(3YI)</span> and zero tip moment, consistent with a tip force and no end couple.</p>",
     "heading": "Derivation"
    },
    {
@@ -213,6 +224,12 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The curvature falls by a factor of four. The farthest fiber is twice as far from its neutral surface, at <span class=\"fl-inline\">h</span> instead of <span class=\"fl-inline\">h/2</span>. Since <span class=\"fl-inline\">|\\sigma|=Y|\\kappa y|</span>, the largest stress is half as great in the bonded pair.</p>"
+   },
+   {
+    "heading": "Self-check · Spread the same weight along the beam",
+    "kind": "check",
+    "body": "<p>Replace the tip load by a uniform load <span class=\"fl-inline\">q=P/L</span> with the same total force. What fraction of the former tip deflection remains? Use the resultant of the load beyond each cut.</p>",
+    "answer": "<p>The length past the cut is <span class=\"fl-inline\">L-x</span>. Its total load acts halfway along that interval, so <span class=\"fl-inline\">M_b=q(L-x)^2/2</span>. With the same clamp conditions, integrating the curvature twice gives</p><span class=\"fl-display\">w(L)=\\int_0^L (L-x)\\frac{M_b(x)}{YI}\\,dx=\\frac{qL^4}{8YI}.</span><p>The ratio is <span class=\"fl-inline\">(PL^3/8)/(PL^3/3)=3/8</span>. The distributed load has a smaller moment arm at every cut.</p>"
    }
   ]
  },
