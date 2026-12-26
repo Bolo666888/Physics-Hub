@@ -224,103 +224,103 @@ Feynman.add('3-09', 'practice', {
     "Total intensity at all frequencies with equal weight.",
     "Spectral intensity at <i>ω<sub>0</sub></i> times the squared transition-dipole magnitude.",
     "The permanent parity-state dipole alone.",
-    "The absolute molecular energy <i>E<sub>0</sub></i> squared."
+    "The integrated spectral intensity multiplied by the transition frequency."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>What is the relation between absorption and stimulated emission matrix elements?</p>",
+   "prompt": "<p>For a real linear polarization, how are the dipole matrix elements for absorption and stimulated emission between two nondegenerate states related?</p>",
    "choices": [
-    "Absorption uses a dipole, while stimulated emission has no matrix element.",
-    "Stimulated emission is forbidden in a two-state molecule.",
-    "The same dipole coupling governs both reverse processes.",
-    "Their rates can never depend on population."
+    "They are negatives of one another for any phase convention.",
+    "The emission element is larger by a factor set by the population inversion.",
+    "They are complex conjugates with equal magnitudes.",
+    "They are equal as complex numbers for every choice of state phases."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For a nondegenerate two-level maser with finite losses, what population condition is required for net small-signal amplification?</p>",
+   "prompt": "<p>A cavity loses a fraction <span class=\"fl-inline\">\\ell</span> of its weak signal per unit time. Each unit of upper-state excess supplies gain <span class=\"fl-inline\">g&gt;0</span> in the same rate units. When does the signal initially grow?</p>",
    "choices": [
-    "Thermal equilibrium with more molecules below.",
-    "Equal populations and an empty cavity.",
-    "Only a large permanent dipole in each parity state.",
-    "More molecules in the upper maser state than in the lower state, enough to overcome loss."
+    "<span class=\"fl-inline\">g(N_l-N_u)&gt;\\ell</span>",
+    "<span class=\"fl-inline\">g(N_u-N_l)=\\ell</span>",
+    "<span class=\"fl-inline\">g(N_u+N_l)&gt;\\ell</span>",
+    "<span class=\"fl-inline\">g(N_u-N_l)&gt;\\ell</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Which process requires field quantization for a fundamental derivation?</p>",
+   "prompt": "<p>In a two-level model coupled to electromagnetic modes, which process requires including initially empty radiation modes to explain how it starts without a prescribed driving field?</p>",
    "choices": [
     "Spontaneous emission.",
     "Coherent Rabi oscillation in a prescribed classical field.",
     "The static quadratic Stark shift.",
-    "Unitary diagonalization of the molecular Hamiltonian."
+    "Coherent tunneling between the two localized orientations."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What does strong resonant driving do to the weak linear absorption picture?</p>",
+   "prompt": "<p>An ensemble with finite population and coherence relaxation is illuminated continuously near resonance. What can happen as the drive is increased beyond the weak-field regime?</p>",
    "choices": [
-    "It leaves the lower population unchanged while rate grows forever.",
-    "It narrows every line without limit.",
+    "Absorbed power remains proportional to intensity because the transition dipole is fixed.",
+    "The response becomes narrower because rapid oscillations suppress detuned transitions.",
     "It can saturate populations and power-broaden the response.",
-    "It makes transition probability exceed one."
+    "The drive alone maintains an excess in the upper level at steady state."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Which statement correctly distinguishes a static uniform field from a resonant microwave field?</p>",
+   "prompt": "<p>Which statement compares a uniform static bias with a resonant microwave applied to the inversion doublet?</p>",
    "choices": [
-    "The static field primarily changes eigenenergies and mixing; the resonant field transfers amplitude between energy states.",
-    "Both only accelerate the center of mass.",
-    "The static field always causes irreversible emission.",
-    "The resonant field only adds a global phase."
+    "A static bias changes eigenenergies and mixing. A resonant field can transfer population between the zero-field energy levels.",
+    "Both fields act only by accelerating the molecular beam.",
+    "The static bias periodically drives complete inversion between its own energy eigenstates.",
+    "The resonant field changes only the common energy origin."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>Which effect is purely a finite-interrogation phenomenon in the ideal model?</p>",
+   "prompt": "<p>A weak rectangular pulse probes an isolated doublet. Which measured feature arises entirely from the finite duration <span class=\"fl-inline\">T</span> in this ideal model?</p>",
    "choices": [
-    "The intrinsic doublet gap <i>2A</i>.",
-    "The transition dipole matrix element.",
-    "A resonance width of order <i>1/T</i>.",
-    "The Hermiticity of the Hamiltonian."
+    "The separation of the two stationary energy levels.",
+    "The magnitude of the transition dipole.",
+    "A central line width proportional to <span class=\"fl-inline\">1/T</span>.",
+    "The decay rate of the upper state into empty radiation modes."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>If the localized basis ket <i>|2</i>⟩ is rephased by a minus sign, which physical ordering results?</p>",
+   "prompt": "<p>Replace the second localized basis ket <span class=\"fl-inline\">|2\\rangle</span> by <span class=\"fl-inline\">-|2\\rangle</span> and describe the same ammonia molecule in the new basis. What changes?</p>",
    "choices": [
-    "The lower and upper energies exchange because a basis sign is measurable.",
-    "The gap collapses to zero.",
-    "Only the localized-state probabilities remain invariant; the spectrum changes.",
-    "The same lower and upper energies; only displayed component signs and the coupling sign change."
+    "The physical ordering reverses because the tunneling element changes sign.",
+    "The two energies coincide because the tunneling contributions cancel.",
+    "The state probabilities change because one coefficient is negated.",
+    "The component signs and the coupling sign change while both energies stay fixed."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>The zero-field inversion coupling <span class=\"fl-inline\">A&gt;0</span> is reduced by a factor of three. What happens to the line frequency?</p>",
+   "prompt": "<p>A zero-field inversion line lies at <span class=\"fl-inline\">24\\,\\mathrm{GHz}</span>. In the same two-state model the coupling <span class=\"fl-inline\">A</span> is reduced to one third of its old value. Where is the new line?</p>",
    "choices": [
-    "It increases by a factor of three.",
-    "It is reduced by a factor of three.",
-    "It remains <i>24 GHz</i> for every coupling.",
-    "It decreases by a factor of nine."
+    "<span class=\"fl-inline\">72\\,\\mathrm{GHz}</span>",
+    "<span class=\"fl-inline\">8\\,\\mathrm{GHz}</span>",
+    "<span class=\"fl-inline\">24\\,\\mathrm{GHz}</span>",
+    "<span class=\"fl-inline\">8/3\\,\\mathrm{GHz}</span>"
    ],
    "section": "1"
   },

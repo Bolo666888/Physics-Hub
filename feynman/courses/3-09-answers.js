@@ -184,9 +184,9 @@ Feynman.add('3-09', 'answers', {
   "page": 9,
   "why": "<p>For weak radiation the line samples a narrow band of the spectrum. If spectral intensity <span class=\"fl-inline\">I_\\omega</span> is smooth across that band, it can be evaluated at <span class=\"fl-inline\">\\omega_0</span> in the line integral.</p><span class=\"fl-display\">W_{\\rm abs}\\propto |\\langle u|d|l\\rangle|^2 I_\\omega(\\omega_0).</span><p>Here <span class=\"fl-inline\">d</span> is the dipole component along the polarization.</p>",
   "other": {
-   "A": "<p>Far-detuned components largely cancel.</p>",
-   "C": "<p>The relevant quantity is an off-diagonal transition dipole.</p>",
-   "D": "<p>Only energy differences enter resonance.</p>"
+   "A": "<p>Two sources can have equal total power and very different intensity near the line. Contributions from far outside the transition band cancel over many cycles.</p>",
+   "C": "<p>Each zero-field parity state has zero mean dipole. Absorption probes the matrix element between opposite parity states.</p>",
+   "D": "<p>This would predict the same absorption when all the intensity is shifted far away from resonance. The molecule selects a narrow frequency band.</p>"
   }
  },
  "MCQ-20": {
@@ -194,19 +194,19 @@ Feynman.add('3-09', 'answers', {
   "page": 9,
   "why": "<p>The dipole component <span class=\"fl-inline\">d</span> is Hermitian. Reversing the transition conjugates its matrix element,</p><span class=\"fl-display\">\\langle l|d|u\\rangle=\\langle u|d|l\\rangle^*.</span><p>Both squared magnitudes are equal. For a pair of nondegenerate states in the same radiation field the stimulated rates per available molecule therefore match.</p>",
   "other": {
-   "A": "<p>Both directions use the light-matter interaction.</p>",
-   "B": "<p>A driven upper state can emit coherently.</p>",
-   "D": "<p>Net rates depend crucially on populations.</p>"
+   "A": "<p>An allowed choice of phases makes the transition dipole real. The two elements are then equal, so a universal minus sign would forbid a nonzero transition.</p>",
+   "B": "<p>Populations count how many molecules are available. They do not rescale the dipole operator acting on a single molecule.</p>",
+   "D": "<p>Rephasing just the upper state multiplies the two elements by opposite phase factors. Equality of magnitudes is preserved.</p>"
   }
  },
  "MCQ-21": {
   "answer": "D",
   "page": 10,
-  "why": "<p>With matched stimulated coefficients for two nondegenerate levels, the field gain is proportional to <span class=\"fl-inline\">N_u-N_l</span>. To amplify a small signal after losses, this difference must be positive and large enough for the gain to exceed the loss.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">S</span> measure the signal intensity. For two nondegenerate levels the stimulated coefficients are equal, so the small-signal equation is</p><span class=\"fl-display\">\\dot S=[g(N_u-N_l)-\\ell]S.</span><p>The signal grows exponentially at first only when the coefficient is positive. With finite cavity loss a small positive inversion can still fall short.</p>",
   "other": {
-   "A": "<p>Ordinary thermal populations produce net absorption.</p>",
-   "B": "<p>Equal populations give no net stimulated gain.</p>",
-   "C": "<p>The transition dipole, not a permanent parity dipole, couples the states.</p>"
+   "A": "<p>An excess of molecules below the transition favors absorption. Losses then add to the reduction of the signal.</p>",
+   "B": "<p>Gain just balances loss here. The linearized signal has zero growth rate at threshold.</p>",
+   "C": "<p>The sum counts available molecules for both stimulated processes. Absorption and emission change the signal with opposite signs.</p>"
   }
  },
  "MCQ-22": {
@@ -214,9 +214,9 @@ Feynman.add('3-09', 'answers', {
   "page": 10,
   "why": "<p>A prescribed field set to zero leaves no time-dependent drive in the molecular equations. Quantizing the radiation lets <span class=\"fl-inline\">|u,0\\rangle</span> couple to <span class=\"fl-inline\">|l,1\\rangle</span>, providing a channel into initially empty modes. That is the origin of spontaneous emission in this description.</p>",
   "other": {
-   "B": "<p>Semiclassical theory captures coherent driving.</p>",
-   "C": "<p>No radiation dynamics is needed for a static shift.</p>",
-   "D": "<p>Molecular diagonalization precedes field quantization.</p>"
+   "B": "<p>A prescribed oscillating field already provides a time-dependent off-diagonal coupling. That is enough for Rabi oscillations.</p>",
+   "C": "<p>Diagonalizing the two-state Hamiltonian with a classical static bias produces the quadratic energy shift.</p>",
+   "D": "<p>The off-diagonal term <span class=\"fl-inline\">-A</span> in the molecular Hamiltonian already causes oscillation between the localized states in zero applied field.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('3-09', 'answers', {
   "page": 11,
   "why": "<p>The weak approximation holds the initial population nearly fixed. Once the pulse area is appreciable, transfer changes that population and stimulated emission competes with absorption. With relaxation under sustained drive the response can saturate and its linewidth can increase with power.</p>",
   "other": {
-   "A": "<p>The reservoir approximation fails as population moves.</p>",
-   "B": "<p>Strong coupling broadens rather than guarantees narrowing.</p>",
-   "D": "<p>Unitarity bounds probabilities.</p>"
+   "A": "<p>The matrix element can stay fixed while the lower-state excess falls. The fraction of the incident power absorbed then decreases.</p>",
+   "B": "<p>Increasing <span class=\"fl-inline\">\\Omega</span> at fixed detuning increases the fraction <span class=\"fl-inline\">\\Omega^2/(\\Omega^2+\\Delta^2)</span>. Stronger coupling allows transitions over a wider frequency range.</p>",
+   "D": "<p>The same field stimulates downward transitions. For ordinary relaxation toward the lower level, strong driving tends to equalize populations.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('3-09', 'answers', {
   "page": 11,
   "why": "<p>A static bias changes the eigenvectors and the gap. A drive near the gap frequency supplies a slowly varying term in the interaction picture, so its contributions can accumulate into a large transition amplitude. Switching a static field suddenly can also create a superposition.</p>",
   "other": {
-   "B": "<p>Beam acceleration requires gradients.</p>",
-   "C": "<p>Static fields do not imply irreversible photon emission.</p>",
-   "D": "<p>Off-diagonal resonant coupling changes populations.</p>"
+   "B": "<p>A spatially uniform bias has no energy gradient. Its internal dipole coupling still changes the inversion spectrum.</p>",
+   "C": "<p>In a time-independent Hamiltonian the energy eigenstate amplitudes acquire phases but keep their magnitudes.</p>",
+   "D": "<p>The dipole operator has an off-diagonal entry between parity states. That entry drives a population change which a common phase cannot produce.</p>"
   }
  },
  "MCQ-25": {
@@ -244,9 +244,9 @@ Feynman.add('3-09', 'answers', {
   "page": 11,
   "why": "<p>For a weak rectangular pulse the first response zero lies at <span class=\"fl-inline\">|\\Delta|=2\\pi/T</span>. Changing the duration shifts that zero even if the ideal levels have no intrinsic width and the molecule itself is unchanged.</p>",
   "other": {
-   "A": "<p>The gap remains as <i>T</i> changes.</p>",
-   "B": "<p>The matrix element is a molecular property.</p>",
-   "D": "<p>Hermiticity is structural, not a linewidth.</p>"
+   "A": "<p>The Hamiltonian fixes the splitting <span class=\"fl-inline\">2A</span> before any pulse is applied. Changing the duration changes the ability to resolve it.</p>",
+   "B": "<p>The dipole depends on the two chosen eigenstates. Pulse length alters how their transition amplitudes build up.</p>",
+   "D": "<p>A radiative lifetime is an intrinsic property of the emitter and its environment. Finite interrogation can broaden a line even with no such decay.</p>"
   }
  },
  "MCQ-26": {
@@ -254,9 +254,9 @@ Feynman.add('3-09', 'answers', {
   "page": 12,
   "why": "<p>Rephasing gives <span class=\"fl-inline\">H'=S^\\dagger H S</span> with <span class=\"fl-inline\">S=\\operatorname{diag}(1,-1)</span>. Each original eigenvector <span class=\"fl-inline\">v</span> becomes <span class=\"fl-inline\">S^\\dagger v</span> at the same eigenvalue, even though the coupling now reads <span class=\"fl-inline\">+A</span>.</p>",
   "other": {
-   "A": "<p>A basis rephasing cannot exchange physical levels.</p>",
-   "B": "<p>Unitary rephasing does not remove coupling.</p>",
-   "C": "<p>All observables, including spectra, remain invariant.</p>"
+   "A": "<p>The components of the physical parity states transform with the matrix. The same lower state acquires opposite component signs.</p>",
+   "B": "<p>Rephasing changes both off-diagonal entries in sign, preserving their product <span class=\"fl-inline\">A^2</span> in the secular equation.</p>",
+   "C": "<p>The probability of a localized outcome is the modulus squared of its coefficient, which is unchanged by a minus sign.</p>"
   }
  },
  "MCQ-27": {
@@ -264,9 +264,9 @@ Feynman.add('3-09', 'answers', {
   "page": 12,
   "why": "<p>At zero field the line frequency is <span class=\"fl-inline\">\\nu_0=2A/h</span>. Replacing <span class=\"fl-inline\">A</span> by <span class=\"fl-inline\">A/3</span> gives <span class=\"fl-inline\">\\nu_0/3</span>, so a line initially at <span class=\"fl-inline\">24\\,\\mathrm{GHz}</span> would move to <span class=\"fl-inline\">8\\,\\mathrm{GHz}</span> in this model.</p>",
   "other": {
-   "A": "<p>The splitting is proportional to <i>A</i>.</p>",
-   "C": "<p>The line measures the coupling.</p>",
-   "D": "<p>No square dependence applies.</p>"
+   "A": "<p>A smaller tunneling matrix element reduces the splitting. This prediction uses the inverse dependence appropriate to the oscillation period.</p>",
+   "C": "<p>The line measures the splitting <span class=\"fl-inline\">2A</span>. Holding the mean energy <span class=\"fl-inline\">E_0</span> fixed does not hold this difference fixed.</p>",
+   "D": "<p>This would follow from a transition frequency proportional to <span class=\"fl-inline\">A^2</span>. At zero bias the two level shifts are linear in <span class=\"fl-inline\">A</span>.</p>"
   }
  },
  "MCQ-28": {
