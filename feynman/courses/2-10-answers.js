@@ -242,42 +242,82 @@ Feynman.add('2-10', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Every component of a uniform <span class=\"fl-inline\">\\mathbf P</span> is constant, so all derivatives in <span class=\"fl-inline\">-\\nabla\\cdot\\mathbf P</span> vanish. This accounts for the bulk alone. At a boundary where the polarization ends, a nonzero normal component can still give surface charge.</p>"
+  "why": "<p>Every component of a uniform <span class=\"fl-inline\">\\mathbf P</span> is constant, so all derivatives in <span class=\"fl-inline\">-\\nabla\\cdot\\mathbf P</span> vanish. This accounts for the bulk alone. At a boundary where the polarization ends, a nonzero normal component can still give surface charge.</p>",
+  "other": {
+   "A": "<p>Polarization has units of charge per area. A derivative with respect to distance is needed to give charge per volume.</p>",
+   "B": "<p>An abrupt change in polarization can produce an idealized surface layer. The stated interior has no such change.</p>",
+   "C": "<p>The bound charge follows from the divergence of polarization. Free charge is a separate source in the equation for <span class=\"fl-inline\">\\mathbf D</span>.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "B",
   "page": 17,
-  "why": "<p>With <span class=\"fl-inline\">\\mathbf P</span> uniform there is no bulk charge. The normal is <span class=\"fl-inline\">+\\hat{\\mathbf z}</span> on top and <span class=\"fl-inline\">-\\hat{\\mathbf z}</span> on the bottom. Each surface charge is <span class=\"fl-inline\">\\mathbf P\\cdot\\hat{\\mathbf n}</span> times <span class=\"fl-inline\">A</span>, giving opposite signs. The sides carry zero.</p>"
+  "why": "<p>With <span class=\"fl-inline\">\\mathbf P</span> uniform there is no bulk charge. The normal is <span class=\"fl-inline\">+\\hat{\\mathbf z}</span> on top and <span class=\"fl-inline\">-\\hat{\\mathbf z}</span> on the bottom. Each surface charge is <span class=\"fl-inline\">\\mathbf P\\cdot\\hat{\\mathbf n}</span> times <span class=\"fl-inline\">A</span>, giving opposite signs. The sides carry zero.</p>",
+  "other": {
+   "A": "<p>A constant vector has zero divergence. The exposed dipole ends occur on the two faces perpendicular to the polarization.</p>",
+   "C": "<p>The top face has an outward normal along <span class=\"fl-inline\">+z</span>, giving a positive projection there for <span class=\"fl-inline\">P&gt;0</span>.</p>",
+   "D": "<p>The bottom normal reverses the sign of the projection. Equal positive charges would also violate overall neutrality of the bound charge.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 18,
-  "why": "<p>The curved side has a radial normal perpendicular to the axial polarization. Its bound surface density vanishes. The two flat faces have normals along and opposite to the polarization, giving <span class=\"fl-inline\">\\sigma_b=+P</span> and <span class=\"fl-inline\">-P</span>. Their magnitudes are equal.</p>"
+  "why": "<p>The curved side has a radial normal perpendicular to the axial polarization. Its bound surface density vanishes. The two flat faces have normals along and opposite to the polarization, giving <span class=\"fl-inline\">\\sigma_b=+P</span> and <span class=\"fl-inline\">-P</span>. Their magnitudes are equal.</p>",
+  "other": {
+   "B": "<p>The axial polarization lies tangent to the curved side, so its projection on the radial normal vanishes.</p>",
+   "C": "<p>A bulk density would require nonzero divergence. Here only the surfaces where polarization ends have uncompensated charges.</p>",
+   "D": "<p>Uniform polarization removes the bulk contribution. It still leaves exposed dipole ends wherever the normal component is nonzero.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The uniformly polarized cylinder has no bulk charge. The outward normal on the curved side is perpendicular to <span class=\"fl-inline\">\\mathbf P</span> at every point, so the side contributes zero. Only the two flat ends contribute, with equal areas and opposite signs.</p>"
+  "why": "<p>The uniformly polarized cylinder has no bulk charge. The outward normal on the curved side is perpendicular to <span class=\"fl-inline\">\\mathbf P</span> at every point, so the side contributes zero. Only the two flat ends contribute, with equal areas and opposite signs.</p>",
+  "other": {
+   "A": "<p>The area <span class=\"fl-inline\">2\\pi RL</span> multiplies a zero normal component on the side. At the top the full polarization is normal to the face.</p>",
+   "B": "<p>This uses the outward normal of the bottom face. The upper face points along <span class=\"fl-inline\">+\\hat{\\mathbf z}</span>.</p>",
+   "D": "<p>The side has no axial component of its normal, so it cannot carry a charge proportional to the end area.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Apply the divergence theorem to all the material in the body. The bound charge in its volume cancels that on the terminating surface.</p><span class=\"fl-display\">Q_b=-\\int_V\\nabla\\cdot\\mathbf P\\,dV+\\oint_S\\mathbf P\\cdot d\\mathbf a=0.</span><p>Each contribution can be nonzero. This identity accounts for charge redistributed through polarization, regardless of any free charge.</p>"
+  "why": "<p>Apply the divergence theorem to all the material in the body. The bound charge in its volume cancels that on the terminating surface.</p><span class=\"fl-display\">Q_b=-\\int_V\\nabla\\cdot\\mathbf P\\,dV+\\oint_S\\mathbf P\\cdot d\\mathbf a=0.</span><p>Each contribution can be nonzero. This identity accounts for charge redistributed through polarization, regardless of any free charge.</p>",
+  "other": {
+   "A": "<p>Polarization separates equal amounts of positive and negative charge. A positive surface contribution is balanced elsewhere in the body or on its boundary.</p>",
+   "C": "<p>Free charge can be added to a body independently of its bound-charge balance. The divergence theorem still makes the total bound charge zero.</p>",
+   "D": "<p>Bound charge produces an electric field and can be integrated over the material. Its designation describes how the charge arises.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The increasing polarization gives <span class=\"fl-inline\">\\rho_b=-P_0/L</span> in the volume <span class=\"fl-inline\">AL</span>, hence <span class=\"fl-inline\">Q_{\\rm bulk}=-P_0A</span>. At <span class=\"fl-inline\">z=0</span> the polarization vanishes. At <span class=\"fl-inline\">z=L</span> its outward component is <span class=\"fl-inline\">P_0</span>, so the faces carry <span class=\"fl-inline\">+P_0A</span> altogether. The sum vanishes.</p>"
+  "why": "<p>The increasing polarization gives <span class=\"fl-inline\">\\rho_b=-P_0/L</span> in the volume <span class=\"fl-inline\">AL</span>, hence <span class=\"fl-inline\">Q_{\\rm bulk}=-P_0A</span>. At <span class=\"fl-inline\">z=0</span> the polarization vanishes. At <span class=\"fl-inline\">z=L</span> its outward component is <span class=\"fl-inline\">P_0</span>, so the faces carry <span class=\"fl-inline\">+P_0A</span> altogether. The sum vanishes.</p>",
+  "other": {
+   "A": "<p>This counts the top face alone. Increasing polarization with height produces a negative volume density throughout the slab.</p>",
+   "B": "<p>This integrates the bulk density but omits the positive surface charge where the polarization ends at <span class=\"fl-inline\">z=L</span>.</p>",
+   "C": "<p>The volume and surface terms have equal magnitudes and opposite signs. Adding magnitudes would lose that cancellation.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Gauss's law uses all charges, including <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span>. Move that term to the field side.</p><span class=\"fl-display\">\\epsilon_0\\nabla\\cdot\\mathbf E+\\nabla\\cdot\\mathbf P=\\rho_{\\rm free}.</span><p>Grouping the two divergences identifies <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>. The plus sign removes the bound charge from the source side of this equation.</p>"
+  "why": "<p>Gauss's law uses all charges, including <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span>. Move that term to the field side.</p><span class=\"fl-display\">\\epsilon_0\\nabla\\cdot\\mathbf E+\\nabla\\cdot\\mathbf P=\\rho_{\\rm free}.</span><p>Grouping the two divergences identifies <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>. The plus sign removes the bound charge from the source side of this equation.</p>",
+  "other": {
+   "A": "<p>Bound charge enters as <span class=\"fl-inline\">-\\nabla\\cdot\\mathbf P</span> on the source side. Moving it to the field side gives a plus sign.</p>",
+   "B": "<p>Multiplication by <span class=\"fl-inline\">\\epsilon_0</span> is needed to convert the electric field into charge per area. This expression also omits the material response.</p>",
+   "D": "<p>The field between charged plates can have nonzero displacement even if the intervening material contains no free volume charge.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 21,
-  "why": "<p>The two terms are vectors with the same units, so add their signed components. In this region they are both along <span class=\"fl-inline\">+x</span>. Thus <span class=\"fl-inline\">D_x=3+2=5\\,\\mu\\mathrm{C/m^2}</span>. Subtracting polarization would give the wrong <span class=\"fl-inline\">1\\,\\mu\\mathrm{C/m^2}</span>.</p>"
+  "why": "<p>The two terms are vectors with the same units, so add their signed components. In this region they are both along <span class=\"fl-inline\">+x</span>. Thus <span class=\"fl-inline\">D_x=3+2=5\\,\\mu\\mathrm{C/m^2}</span>. Subtracting polarization would give the wrong <span class=\"fl-inline\">1\\,\\mu\\mathrm{C/m^2}</span>.</p>",
+  "other": {
+   "B": "<p>Subtraction would apply if the polarization pointed in the negative direction. Both vectors point along positive <span class=\"fl-inline\">x</span>.</p>",
+   "C": "<p>This subtracts the larger vacuum contribution from the polarization. Neither component has a negative sign here.</p>",
+   "D": "<p>This retains only the vacuum contribution and leaves out <span class=\"fl-inline\">2.0\\,\\mu\\mathrm{C/m^2}</span> of material polarization.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
