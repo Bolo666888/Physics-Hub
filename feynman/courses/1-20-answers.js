@@ -94,9 +94,9 @@ Feynman.add('1-20', 'answers', {
   "page": 5,
   "why": "<p>Replace every <span class=\"fl-inline\">\\mathbf r_i</span> by <span class=\"fl-inline\">\\mathbf r_i-\\mathbf a</span> and distribute the cross product,</p><span class=\"fl-display\">\\begin{aligned}\\boldsymbol\\tau_{O'}&amp;=\\sum_i(\\mathbf r_i-\\mathbf a)\\times\\mathbf F_i\\\\&amp;=\\boldsymbol\\tau_O-\\mathbf a\\times\\mathbf F_{\\rm net}.\\end{aligned}</span><p>For example, moving the origin in <span class=\"fl-inline\">+x</span> past a force applied at the old origin along <span class=\"fl-inline\">+y</span> creates a negative <span class=\"fl-inline\">z</span> moment.</p>",
   "other": {
-   "A": "<p>This would describe a shift of the origin by <span class=\"fl-inline\">-\\mathbf a</span>. The new position vectors are shorter by the vector <span class=\"fl-inline\">\\mathbf a</span>.</p>",
+   "A": "<p>This gives the torque for a shift by <span class=\"fl-inline\">-\\mathbf a</span>. With the stated direction, subtract <span class=\"fl-inline\">\\mathbf a</span> from each original position vector.</p>",
    "C": "<p>A particular shift parallel to the resultant changes no torque. A perpendicular shift does, so this cannot hold for arbitrary shifts.</p>",
-   "D": "<p>Swapping the order changes the sign of the correction. This is equivalent to adding <span class=\"fl-inline\">\\mathbf a\\times\\mathbf F_{\\rm net}</span>.</p>"
+   "D": "<p>This gives just the change in torque. In the limit <span class=\"fl-inline\">\\mathbf a=\\mathbf0</span> it would predict zero even for a system with a nonzero original torque.</p>"
   }
  },
  "MCQ-11": {

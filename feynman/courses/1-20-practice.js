@@ -116,7 +116,7 @@ Feynman.add('1-20', 'practice', {
     "<span class=\"fl-inline\">\\boldsymbol\\tau_O+\\mathbf a\\times\\mathbf F_{\\rm net}</span>",
     "<span class=\"fl-inline\">\\boldsymbol\\tau_O-\\mathbf a\\times\\mathbf F_{\\rm net}</span>",
     "<span class=\"fl-inline\">\\boldsymbol\\tau_O</span> for all shifts.",
-    "<span class=\"fl-inline\">\\boldsymbol\\tau_O-\\mathbf F_{\\rm net}\\times\\mathbf a</span>"
+    "<span class=\"fl-inline\">-\\mathbf a\\times\\mathbf F_{\\rm net}</span>"
    ],
    "section": "1"
   },
