@@ -162,47 +162,92 @@ Feynman.add('2-37', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A permanent magnet must preserve a substantial moment when the driving field is removed. Anisotropy and barriers against reverse-domain nucleation or growth can give it the necessary remanence and coercivity.</p>"
+  "why": "<p>A permanent magnet must preserve a substantial moment when the driving field is removed. Anisotropy and barriers against reverse-domain nucleation or growth can give it the necessary remanence and coercivity.</p>",
+  "other": {
+   "A": "<p>Freely moving walls let a small reverse field grow domains of the opposite sign. That is useful in a soft core.</p>",
+   "C": "<p>An easy direction can stabilize the magnetization against rotation. Removing anisotropy would remove this source of stability.</p>",
+   "D": "<p>A barrier can keep the magnet in a metastable state after magnetizing it. With no barriers, even small disturbances may erase that state.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Plastic deformation can introduce dislocations and residual strain. These disturb the local wall energy and make magnetization harder to change. A suitable anneal can relieve internal stress and allow defects to rearrange, restoring a higher permeability.</p>"
+  "why": "<p>Plastic deformation can introduce dislocations and residual strain. These disturb the local wall energy and make magnetization harder to change. A suitable anneal can relieve internal stress and allow defects to rearrange, restoring a higher permeability.</p>",
+  "other": {
+   "A": "<p>Removing obstacles generally lowers the field required to move a wall. A rise without limit would contradict the desired soft response.</p>",
+   "B": "<p>A treatment can alter the arrangement and pinning of domains while retaining the ordered phase after cooling.</p>",
+   "C": "<p>Relief of internal strain can change the permeability. The relation <span class=\"fl-inline\">B=\\mu_0(H+M)</span> still involves distinct fields with different units.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>For cubic iron with easy directions along the cube edges, a <span class=\"fl-inline\">[100]</span> field can favor a domain already aligned with it. The <span class=\"fl-inline\">[110]</span> direction lies between two such axes. Reaching full alignment there requires rotation against the magnetocrystalline anisotropy.</p>"
+  "why": "<p>For cubic iron with easy directions along the cube edges, a <span class=\"fl-inline\">[100]</span> field can favor a domain already aligned with it. The <span class=\"fl-inline\">[110]</span> direction lies between two such axes. Reaching full alignment there requires rotation against the magnetocrystalline anisotropy.</p>",
+  "other": {
+   "A": "<p>A cubic direction labels an orientation in the same crystal. Anisotropy persists even when the number of moments per unit volume is unchanged.</p>",
+   "C": "<p>Solid iron can obey <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span> for every orientation. This condition does not set the energy needed to rotate the moments.</p>",
+   "D": "<p>Domain populations can give a projection along the diagonal, but neither easy direction in that plane has unit projection on it.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Neighboring magnetic sublattices can be ordered in opposite directions so their equal moments cancel in the macroscopic average. A staggered moment, the difference of the sublattice magnetizations, remains nonzero even when the total vanishes.</p>"
+  "why": "<p>Neighboring magnetic sublattices can be ordered in opposite directions so their equal moments cancel in the macroscopic average. A staggered moment, the difference of the sublattice magnetizations, remains nonzero even when the total vanishes.</p>",
+  "other": {
+   "A": "<p>Vanishing total moment can coexist with a definite alternating arrangement. The two sublattices can each be strongly magnetized.</p>",
+   "B": "<p>Parallel alignment gives contributions of the same sign along the order axis. Equal sublattices then reinforce each other.</p>",
+   "C": "<p>Perfect compensation at zero field gives zero sum even though the difference between the sublattice moments is large.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Take the two ordered contributions to be <span class=\"fl-inline\">+M_A</span> and <span class=\"fl-inline\">-M_B</span>. Their signed sum is <span class=\"fl-inline\">M_A-M_B</span>. Unequal moment sizes or different numbers of magnetic ions on the sublattices can leave a net moment even with perfect antiparallel alignment.</p>"
+  "why": "<p>Take the two ordered contributions to be <span class=\"fl-inline\">+M_A</span> and <span class=\"fl-inline\">-M_B</span>. Their signed sum is <span class=\"fl-inline\">M_A-M_B</span>. Unequal moment sizes or different numbers of magnetic ions on the sublattices can leave a net moment even with perfect antiparallel alignment.</p>",
+  "other": {
+   "A": "<p>Random independent moments lack the specified order and average to zero in the absence of bias.</p>",
+   "C": "<p>Exchange between different sites can favor antiparallel alignment. The unequal magnitudes are fully compatible with a coupling between sublattices.</p>",
+   "D": "<p>An induced diamagnetic response can exist without a spontaneous ordered moment. Ferrimagnetic order persists locally when the external field vanishes.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 13,
-  "why": "<p>An alternating flux induces circulating electric fields. A high-resistivity ferrite supports relatively small eddy currents for a given induced electric field. The associated Joule loss is reduced while the magnetic response can still guide flux.</p>"
+  "why": "<p>An alternating flux induces circulating electric fields. A high-resistivity ferrite supports relatively small eddy currents for a given induced electric field. The associated Joule loss is reduced while the magnetic response can still guide flux.</p>",
+  "other": {
+   "A": "<p>A good conductor can carry substantial induced currents. In the weak-screening regime the local loss at fixed electric field grows with conductivity.</p>",
+   "B": "<p>A ferrite core can concentrate the magnetic flux. Its ability to impede electric current is a separate property.</p>",
+   "D": "<p>A ferrite can have pinning and a finite loop area. Electrical resistivity chiefly addresses circulating-current loss.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 14,
-  "why": "<p>In the standard iron-garnet structure there are three tetrahedral iron ions and two octahedral iron ions per formula unit. Their ordered moments oppose one another. With equal ionic moments one iron moment per formula unit survives in the ideal count. Yttrium ions contribute essentially no permanent moment.</p>"
+  "why": "<p>In the standard iron-garnet structure there are three tetrahedral iron ions and two octahedral iron ions per formula unit. Their ordered moments oppose one another. With equal ionic moments one iron moment per formula unit survives in the ideal count. Yttrium ions contribute essentially no permanent moment.</p>",
+  "other": {
+   "B": "<p>In this material the yttrium sites contribute little magnetic moment. The unequal iron populations alone give a nonzero difference.</p>",
+   "C": "<p>Adding all five iron contributions would give five ionic moments per formula unit. Opposing the two groups leaves only one in the equal-moment model.</p>",
+   "D": "<p>Without the iron moments there would be no pair of unequal magnetic sublattices in this explanation.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 14,
-  "why": "<p>In a simple helix, successive layers have the same moment magnitude but a fixed angular advance. One example is <span class=\"fl-inline\">\\mathbf M_\\ell=M_0(\\cos\\ell\\phi,\\sin\\ell\\phi,0)</span>. The magnetic repeat is set by the turn angle <span class=\"fl-inline\">\\phi</span>.</p>"
+  "why": "<p>In a simple helix, successive layers have the same moment magnitude but a fixed angular advance. One example is <span class=\"fl-inline\">\\mathbf M_\\ell=M_0(\\cos\\ell\\phi,\\sin\\ell\\phi,0)</span>. The magnetic repeat is set by the turn angle <span class=\"fl-inline\">\\phi</span>.</p>",
+  "other": {
+   "A": "<p>A constant direction corresponds to a turn of zero modulo a full revolution. A helix has a nontrivial turn between layers.</p>",
+   "B": "<p>Zero moment has no direction to wind. Each ordered layer needs a finite local magnetic moment.</p>",
+   "C": "<p>A fixed axis with modulated magnitude describes a longitudinal modulation. A helix instead develops a component transverse to the preceding moment for a generic turn.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>An electrically neutral neutron still carries a magnetic moment. It scatters from magnetic order, with phase differences determined by the moment positions. Periodic spin arrangements can therefore give coherent diffraction peaks even for zero net magnetization.</p>"
+  "why": "<p>An electrically neutral neutron still carries a magnetic moment. It scatters from magnetic order, with phase differences determined by the moment positions. Periodic spin arrangements can therefore give coherent diffraction peaks even for zero net magnetization.</p>",
+  "other": {
+   "B": "<p>Neutrons have zero net electric charge. Their internal magnetic moment provides a coupling even for neutral projectiles.</p>",
+   "C": "<p>Any coherent probe with an appropriate wavelength and coupling can add amplitudes from periodic sites. Neutrons can scatter from nuclei as well as spins.</p>",
+   "D": "<p>The magnetic scattering amplitude repeats with the spin structure. Constructive interference can occur at additional wave vectors when that repeat exceeds the chemical period.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "C",

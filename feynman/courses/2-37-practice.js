@@ -209,9 +209,9 @@ Feynman.add('2-37', 'practice', {
    "page": 7,
    "prompt": "<p>What can a suitable stress-relief anneal do to a mechanically damaged soft magnetic alloy?</p>",
    "choices": [
-    "Creates unlimited coercivity.",
-    "Removes all magnetic moments.",
-    "Changes <i>B</i> into <i>H</i>.",
+    "Locks every domain wall more tightly in place.",
+    "Permanently destroys the local magnetic moments.",
+    "Forces <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">H</span> to be the same quantity.",
     "Reduces defects and restores wall mobility."
    ],
    "section": "4"
@@ -221,10 +221,10 @@ Feynman.add('2-37', 'practice', {
    "page": 7,
    "prompt": "<p>Why can <i>[110]</i> saturation require more field than <i>[100]</i> in iron?</p>",
    "choices": [
-    "The <i>[110]</i> direction has no atoms.",
+    "The number of magnetic ions per unit volume falls when the field turns.",
     "The field must rotate magnetization away from an easy axis.",
-    "Flux conservation fails.",
-    "Electron charge changes with direction."
+    "The diagonal field violates magnetic flux continuity.",
+    "Equal populations along [100] and [010] already give full diagonal saturation."
    ],
    "section": "4"
   },
@@ -257,10 +257,10 @@ Feynman.add('2-37', 'practice', {
    "page": 8,
    "prompt": "<p>Why can a ferrite suppress one important source of core loss at high frequency compared with a conducting iron core?</p>",
    "choices": [
-    "They have infinite conductivity.",
-    "They cannot be magnetized.",
+    "The ferrite is a better electrical conductor.",
+    "The ferrite cannot acquire a magnetization.",
     "Their high resistivity suppresses eddy currents.",
-    "They eliminate hysteresis in every case."
+    "The ferrite has exactly zero loop area at every drive amplitude."
    ],
    "section": "5"
   },
@@ -269,10 +269,10 @@ Feynman.add('2-37', 'practice', {
    "page": 8,
    "prompt": "<p>What accounts for the net moment of yttrium iron garnet in the modern ferrimagnetic picture?</p>",
    "choices": [
-    "Unequal antiparallel iron sublattices; yttrium is essentially nonmagnetic.",
-    "A giant yttrium orbital moment.",
-    "Parallel moments on every ion.",
-    "No iron magnetism."
+    "Unequal opposing iron sublattices with essentially nonmagnetic yttrium.",
+    "The entire moment comes from yttrium.",
+    "All five iron moments in a formula unit are parallel.",
+    "Both iron sublattices have vanishing local moments."
    ],
    "section": "5"
   },
@@ -294,9 +294,9 @@ Feynman.add('2-37', 'practice', {
    "prompt": "<p>Why is neutron diffraction sensitive to an ordered arrangement of magnetic moments?</p>",
    "choices": [
     "Neutron spin and moment couple to ordered magnetic moments.",
-    "Neutrons carry electric charge <i>+e</i>.",
-    "Only x rays see lattice periodicity.",
-    "Magnetic order cannot diffract waves."
+    "Neutrons scatter as particles of charge <span class=\"fl-inline\">+e</span>.",
+    "Only x rays can show interference from a repeating crystal.",
+    "Magnetic order can only produce a uniform background."
    ],
    "section": "5"
   },
