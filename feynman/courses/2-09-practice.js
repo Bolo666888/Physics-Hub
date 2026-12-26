@@ -3,72 +3,72 @@ Feynman.add('2-09', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>Which statement about field direction is best?</p>",
+   "prompt": "<p>In a region of nearly horizontal equipotential surfaces, the electric potential rises with height. Which way does the electrostatic field point?</p>",
    "choices": [
-    "No measurement or boundary condition is needed.",
-    "The quantity is zero under every atmospheric condition.",
-    "It implies an upward field.",
-    "Potential increasing upward implies a downward electric field."
+    "Upward, toward higher potential.",
+    "Horizontally, parallel to the equipotential surfaces.",
+    "The field vanishes because each horizontal surface has a single potential.",
+    "Downward, toward lower potential."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Which reasoning test best follows from this claim: Potential increasing upward implies a downward electric field.</p>",
+   "prompt": "<p>A calibrated probe measures <span class=\"fl-inline\">V(2\\,\\mathrm m)-V(0)=+240\\,\\mathrm V</span>. With the <span class=\"fl-inline\">z</span> axis upward, what is the average vertical electric field between the two measurements?</p>",
    "choices": [
-    "Use <i>E<sub>z</sub>=-dV/dz</i>.",
-    "It implies an upward field.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Replace every local value by the same global average."
+    "<span class=\"fl-inline\">-120\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">+120\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">-240\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">+480\\,\\mathrm{V/m}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>Which statement about ground charge is best?</p>",
+   "prompt": "<p>Just above a flat conducting surface in electrostatic equilibrium the air field points vertically downward toward the ground. What can be inferred about the local charge?</p>",
    "choices": [
-    "A downward field just above Earth is consistent with negative ground charge.",
-    "The quantity is zero under every atmospheric condition.",
-    "It requires positive ground charge.",
-    "No measurement or boundary condition is needed."
+    "The ground surface has negative charge density.",
+    "The ground surface has positive charge density.",
+    "The ground surface has zero charge density because the conductor is an equipotential.",
+    "The air immediately above must have negative volume charge density."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p>Which reasoning test best follows from this claim: A downward field just above Earth is consistent with negative ground charge.</p>",
+   "prompt": "<p>A flat grounded conductor has a field of <span class=\"fl-inline\">-100\\,\\mathrm{V/m}</span> just outside along the outward normal. Approximate air by vacuum with <span class=\"fl-inline\">\\epsilon_0=8.85\\times10^{-12}\\,\\mathrm{F/m}</span>. What is the surface charge density?</p>",
    "choices": [
-    "Use the conductor normal boundary condition.",
-    "It requires positive ground charge.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Replace every local value by the same global average."
+    "<span class=\"fl-inline\">-8.85\\times10^{-10}\\,\\mathrm{C/m^2}</span>",
+    "<span class=\"fl-inline\">+8.85\\times10^{-10}\\,\\mathrm{C/m^2}</span>",
+    "<span class=\"fl-inline\">-1.77\\times10^{-9}\\,\\mathrm{C/m^2}</span>",
+    "<span class=\"fl-inline\">-4.43\\times10^{-10}\\,\\mathrm{C/m^2}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which statement about body equipotential is best?</p>",
+   "prompt": "<p>An observer stands on conducting ground in a nearly static atmospheric field. Model the body as a grounded conductor. How does the outside potential profile change?</p>",
    "choices": [
-    "The quantity is zero under every atmospheric condition.",
-    "A grounded person becomes nearly equipotential and distorts the air field.",
-    "The undisturbed air voltage appears unchanged across the body.",
-    "No measurement or boundary condition is needed."
+    "The body takes the undisturbed air potential at each height.",
+    "The body stays close to ground potential and bends nearby equipotential surfaces.",
+    "The top becomes an isolated electrode fixed at the original air potential.",
+    "The air field vanishes everywhere up to the observer's height."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>Which reasoning test best follows from this claim: A grounded person becomes nearly equipotential and distorts the air field.</p>",
+   "prompt": "<p>A conducting model of a person is connected to ground. A proposed static solution gives a nonzero electric field tangent to its smooth surface. Which test rejects the solution?</p>",
    "choices": [
-    "Ignore sign, scale, and instrument disturbance.",
-    "Apply conductor equilibrium.",
-    "The undisturbed air voltage appears unchanged across the body.",
-    "Replace every local value by the same global average."
+    "The total induced charge on a grounded object must be zero.",
+    "The tangential field would drive mobile charges along the surface.",
+    "The normal field just outside a conductor must vanish.",
+    "A conductor cannot change the field of distant source charges."
    ],
    "section": "1"
   },

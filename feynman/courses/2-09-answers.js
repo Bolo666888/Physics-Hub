@@ -4,19 +4,19 @@ Feynman.add('2-09', 'answers', {
   "page": 4,
   "why": "<p>A positive test charge loses potential energy when it moves along the electric field. If the potential is larger at greater height, that lower-energy direction is downward. With <span class=\"fl-inline\">z</span> upward, <span class=\"fl-inline\">dV/dz&gt;0</span> and <span class=\"fl-inline\">E_z&lt;0</span>.</p>",
   "other": {
-   "A": "<p>A field direction requires a specified gradient or equivalent boundary information. Here the upward potential increase supplies it.</p>",
-   "B": "<p>A nonzero vertical potential gradient rules out a vanishing vertical field.</p>",
-   "C": "<p>An upward field would do positive work on a positive charge moving up, so its potential would decrease with height.</p>"
+   "A": "<p>A positive test charge moves downhill in potential when driven by the field. The upward gradient points against that force.</p>",
+   "B": "<p>A tangent to an equipotential has zero potential change. The electrostatic field is normal to the surface.</p>",
+   "C": "<p>The potential still changes between different heights. That vertical derivative supplies a field component.</p>"
   }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 4,
-  "why": "<p>In a static field a small vertical step satisfies <span class=\"fl-inline\">dV=-E_z\\,dz</span>. For example, a rise of 120 V in 1 m implies an average field component of <span class=\"fl-inline\">-120</span> V/m, directed downward.</p>",
+  "why": "<p>Integrate <span class=\"fl-inline\">dV=-E_z\\,dz</span> over the measurement interval. The height average is</p><span class=\"fl-display\">\\overline{E_z}=-\\frac{V(2\\,\\mathrm m)-V(0)}{2\\,\\mathrm m}</span><span class=\"fl-display\">=-\\frac{240\\,\\mathrm V}{2\\,\\mathrm m}=-120\\,\\mathrm{V/m}.</span><p>The negative sign means downward. The field need not have been uniform to determine its average.</p>",
   "other": {
-   "B": "<p>An upward field would do positive work on a positive charge moving up, so its potential would decrease with height.</p>",
-   "C": "<p>Discarding the minus sign reverses the field. A measured voltage difference also needs a known probe separation.</p>",
-   "D": "<p>An average potential over Earth cannot give the local derivative with respect to height.</p>"
+   "B": "<p>This is the average potential gradient. The field component has the opposite sign.</p>",
+   "C": "<p>The potential difference accumulated over two metres. Dividing by the full interval halves the numerical magnitude.</p>",
+   "D": "<p>Multiplying volts by metres cannot give volts per metre. Use the negative voltage change per unit height.</p>"
   }
  },
  "MCQ-03": {
@@ -24,19 +24,19 @@ Feynman.add('2-09', 'answers', {
   "page": 5,
   "why": "<p>Treat the ground as a conductor in electrostatic equilibrium with the outward normal pointing up. The interior field vanishes. The external field points toward the surface, so its outward normal component is negative and the surface charge is negative.</p>",
   "other": {
-   "B": "<p>Zero surface charge would make the normal field continuous here, so it would vanish immediately outside too.</p>",
-   "C": "<p>Positive surface charge would give an outward field just above a locally conducting surface.</p>",
-   "D": "<p>The zero internal field and the measured external normal field are both needed to infer the sign.</p>"
+   "B": "<p>A positive surface charge would give a normal field directed out of the conductor, upward here.</p>",
+   "C": "<p>A constant potential along the surface forbids a tangential field. Its normal derivative can remain nonzero.</p>",
+   "D": "<p>The air charge density depends on spatial changes of the field. Its direction at one point cannot establish its divergence.</p>"
   }
  },
  "MCQ-04": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Apply Gauss's law to a flat pillbox across the surface. The side flux vanishes as its height shrinks and the inside field is zero. The remaining flux gives <span class=\"fl-inline\">\\sigma=\\epsilon_0 E_{\\rm out,n}</span>, using an outward normal and air approximated as vacuum.</p>",
+  "why": "<p>Apply Gauss's law to a thin pillbox straddling the conductor. The side area tends to zero and the inner face has zero field. Divide the remaining flux by the cap area.</p><span class=\"fl-display\">\\sigma=\\epsilon_0 E_{\\rm out,n}</span><span class=\"fl-display\">=(8.85\\times10^{-12})(-100)\\,\\mathrm{C/m^2}</span><span class=\"fl-display\">=-8.85\\times10^{-10}\\,\\mathrm{C/m^2}.</span><p>The negative charge is consistent with field lines ending on the surface.</p>",
   "other": {
-   "B": "<p>Positive surface charge would give an outward field just above a locally conducting surface.</p>",
-   "C": "<p>Reversing the chosen normal without changing the sign convention would assign the wrong surface charge.</p>",
-   "D": "<p>A mountain peak and a flat plain can have different normal fields even in the same large-scale electric system.</p>"
+   "B": "<p>With the normal directed out of the conductor, the external normal component is negative. Its sign carries through to the surface charge.</p>",
+   "C": "<p>A factor of two would apply to an isolated symmetric charge sheet with equal fields on both sides. The conductor's interior field vanishes.</p>",
+   "D": "<p>Averaging the two fields helps compute the force on a charge layer. Its charge density depends on their jump.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('2-09', 'answers', {
   "page": 6,
   "why": "<p>Mobile charge redistributes on a grounded conducting object until its interior field is nearly zero in static equilibrium. The connection to Earth fixes its potential. Its surface changes the boundary shape and bends the surrounding field lines.</p>",
   "other": {
-   "A": "<p>A small internal field can coexist with a substantial and distorted field in the adjacent air.</p>",
-   "C": "<p>The undisturbed voltage between two heights applies to the air before the conducting object is introduced.</p>",
-   "D": "<p>Grounding is itself a boundary condition. A floating object can settle at a different potential.</p>"
+   "A": "<p>A vertical potential difference through a conducting body would drive charge redistribution until equilibrium is restored.</p>",
+   "C": "<p>The connection through the conducting body ties the top to the same potential as the ground.</p>",
+   "D": "<p>The field is suppressed in the conductor. Outside, the altered boundary can even concentrate the field near protrusions.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('2-09', 'answers', {
   "page": 6,
   "why": "<p>Start with a conducting model of the grounded body. If a tangential field remained at equilibrium, charges would still move. Its surface must therefore be nearly equipotential. Solving for the surrounding field with that surface present explains the distortion.</p>",
   "other": {
-   "A": "<p>A probe that changes the conducting boundary also changes the quantity it samples.</p>",
-   "C": "<p>The undisturbed voltage between two heights applies to the air before the conducting object is introduced.</p>",
-   "D": "<p>A global mean vertical field cannot predict the concentrated field near a protruding surface.</p>"
+   "A": "<p>A ground connection permits net charge to enter or leave. Neutrality of the isolated object is not required.</p>",
+   "C": "<p>A surface charge supports an exterior normal field even at electrostatic equilibrium.</p>",
+   "D": "<p>Induced charges add their own field to that of the distant sources. This is precisely how the boundary condition is satisfied.</p>"
   }
  },
  "MCQ-07": {
