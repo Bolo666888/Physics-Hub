@@ -2,42 +2,82 @@ Feynman.add('2-06', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Gauss's law in differential form is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0</span>. Substitute <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>. The divergence of a gradient is the Laplacian, giving</p><span class=\"fl-display\">-\\nabla^2\\phi=\\frac{\\rho}{\\epsilon_0}.</span><p>Moving the minus sign to the source gives Poisson's equation.</p>"
+  "why": "<p>Gauss's law in differential form is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0</span>. Substitute <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>. The divergence of a gradient is the Laplacian, giving</p><span class=\"fl-display\">-\\nabla^2\\phi=\\frac{\\rho}{\\epsilon_0}.</span><p>Moving the minus sign to the source gives Poisson's equation.</p>",
+  "other": {
+   "A": "<p>Inserting <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span> into Gauss's law brings a minus sign into the Laplacian equation.</p>",
+   "B": "<p>The gradient is a vector with units of volts per meter. The source term is a scalar in volts per square meter.</p>",
+   "D": "<p>The curl of a smooth gradient vanishes even where charge is present. The source enters through a divergence.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Each second derivative contributes <span class=\"fl-inline\">-2a</span>, so the Laplacian is <span class=\"fl-inline\">-6a</span>. The source density is <span class=\"fl-inline\">-\\epsilon_0\\nabla^2\\phi=6a\\epsilon_0</span>. As a check the field <span class=\"fl-inline\">2a\\mathbf r</span> points outward, as expected for positive charge.</p>"
+  "why": "<p>Each second derivative contributes <span class=\"fl-inline\">-2a</span>, so the Laplacian is <span class=\"fl-inline\">-6a</span>. The source density is <span class=\"fl-inline\">-\\epsilon_0\\nabla^2\\phi=6a\\epsilon_0</span>. As a check the field <span class=\"fl-inline\">2a\\mathbf r</span> points outward, as expected for positive charge.</p>",
+  "other": {
+   "A": "<p>This uses the sign of the Laplacian itself. Poisson's equation gives <span class=\"fl-inline\">\\rho=-\\epsilon_0\\nabla^2\\phi</span>.</p>",
+   "C": "<p>One coordinate gives a second derivative of <span class=\"fl-inline\">-2a</span>. All three contribute, and converting curvature to charge reverses the sign.</p>",
+   "D": "<p>The first derivatives vanish at the origin, but the second derivatives are nonzero even there.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Setting <span class=\"fl-inline\">\\rho=0</span> in Poisson's equation gives Laplace's equation. It constrains the sum of second derivatives. A potential linear in position has zero second derivatives and can still produce a uniform field imposed by external electrodes.</p>"
+  "why": "<p>Setting <span class=\"fl-inline\">\\rho=0</span> in Poisson's equation gives Laplace's equation. It constrains the sum of second derivatives. A potential linear in position has zero second derivatives and can still produce a uniform field imposed by external electrodes.</p>",
+  "other": {
+   "A": "<p>A constant potential of <span class=\"fl-inline\">5\\,\\mathrm V</span> has zero Laplacian and is allowed in a charge-free region.</p>",
+   "B": "<p>Between oppositely charged plates the gap can contain a uniform nonzero field despite having no volume charge.</p>",
+   "D": "<p>A positive Laplacian requires a negative local charge density in vacuum.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>With plane symmetry, Laplace's equation gives <span class=\"fl-inline\">d^2\\phi/dx^2=0</span>. The slope must be constant, so the solution joining the given endpoints is <span class=\"fl-inline\">\\phi(x)=Vx/d</span>. The halfway point is at <span class=\"fl-inline\">V/2</span>. A charge-free gap can sustain a nonzero potential gradient.</p>"
+  "why": "<p>With plane symmetry, Laplace's equation gives <span class=\"fl-inline\">d^2\\phi/dx^2=0</span>. The slope must be constant, so the solution joining the given endpoints is <span class=\"fl-inline\">\\phi(x)=Vx/d</span>. The halfway point is at <span class=\"fl-inline\">V/2</span>. A charge-free gap can sustain a nonzero potential gradient.</p>",
+  "other": {
+   "B": "<p>This is the value on the left plate. A nonzero potential difference gives a nonzero slope throughout the gap.</p>",
+   "C": "<p>The potential reaches <span class=\"fl-inline\">V</span> only at the second plate. The first half of the path supplies half the change.</p>",
+   "D": "<p>A quadratic profile <span class=\"fl-inline\">Vx^2/d^2</span> would give this value. It has nonzero curvature and would require volume charge.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The difference between two solutions with identical sources is harmonic. If both also match the prescribed potential at every boundary point, their difference vanishes there. The maximum principle then makes it zero everywhere. Specifying only part of the boundary would leave the problem incomplete.</p>"
+  "why": "<p>The difference between two solutions with identical sources is harmonic. If both also match the prescribed potential at every boundary point, their difference vanishes there. The maximum principle then makes it zero everywhere. Specifying only part of the boundary would leave the problem incomplete.</p>",
+  "other": {
+   "A": "<p>A uniform field adds a linear potential that changes some specified voltages on the closed boundary.</p>",
+   "C": "<p>The density is given throughout the volume. Together with the boundary data it determines the potential at every interior point.</p>",
+   "D": "<p>A constant shift preserves the electric field but offsets every fixed boundary voltage by that constant.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Adding a uniform field <span class=\"fl-inline\">E_0\\hat{\\mathbf x}</span> corresponds to adding <span class=\"fl-inline\">-E_0x+C</span> to the potential. Set <span class=\"fl-inline\">C=0</span> to preserve the left boundary. The change at the right boundary is then <span class=\"fl-inline\">-E_0d</span>. The new field solves the same source equation but violates the voltage data.</p>"
+  "why": "<p>Adding a uniform field <span class=\"fl-inline\">E_0\\hat{\\mathbf x}</span> corresponds to adding <span class=\"fl-inline\">-E_0x+C</span> to the potential. Set <span class=\"fl-inline\">C=0</span> to preserve the left boundary. The change at the right boundary is then <span class=\"fl-inline\">-E_0d</span>. The new field solves the same source equation but violates the voltage data.</p>",
+  "other": {
+   "A": "<p>Two derivatives of <span class=\"fl-inline\">-E_0x</span> give zero. The term adds no source to Poisson's equation.</p>",
+   "B": "<p>The extra field is spatially uniform, so all of its first derivatives vanish.</p>",
+   "D": "<p>Only the value at <span class=\"fl-inline\">x=0</span> is preserved. The field gains <span class=\"fl-inline\">E_0\\hat{\\mathbf x}</span> everywhere.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>A uniform change <span class=\"fl-inline\">\\phi\\mapsto\\phi+C</span> leaves the normal derivative and all potential differences unchanged. In a connected region with compatible Neumann data and fixed sources, the gradient is unique. Specifying the potential at one point fixes the remaining constant.</p>"
+  "why": "<p>A uniform change <span class=\"fl-inline\">\\phi\\mapsto\\phi+C</span> leaves the normal derivative and all potential differences unchanged. In a connected region with compatible Neumann data and fixed sources, the gradient is unique. Specifying the potential at one point fixes the remaining constant.</p>",
+  "other": {
+   "B": "<p>A nonzero prescribed derivative stays nonzero when a constant is added to the potential.</p>",
+   "C": "<p>Adding a constant leaves the Laplacian unchanged, so the source density stays fixed as well.</p>",
+   "D": "<p>The added constant appears at both endpoints and cancels on subtraction.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The potential can be <span class=\"fl-inline\">\\phi=ax+C</span>. Its normal derivatives at <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">L</span> are <span class=\"fl-inline\">-a</span> and <span class=\"fl-inline\">+a</span>, respectively, because the two outward normals are opposite. Any common <span class=\"fl-inline\">C</span> works. Prescribing derivatives does not force them to vanish.</p>"
+  "why": "<p>The potential can be <span class=\"fl-inline\">\\phi=ax+C</span>. Its normal derivatives at <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">L</span> are <span class=\"fl-inline\">-a</span> and <span class=\"fl-inline\">+a</span>, respectively, because the two outward normals are opposite. Any common <span class=\"fl-inline\">C</span> works. Prescribing derivatives does not force them to vanish.</p>",
+  "other": {
+   "A": "<p>A constant would give zero derivative at both ends. The prescribed <span class=\"fl-inline\">a</span> is positive.</p>",
+   "B": "<p>At <span class=\"fl-inline\">x=0</span> the outward normal points toward negative <span class=\"fl-inline\">x</span>, turning a slope of <span class=\"fl-inline\">-a</span> into a normal derivative of <span class=\"fl-inline\">+a</span>.</p>",
+   "C": "<p>This function has <span class=\"fl-inline\">\\phi''=2a/L</span> throughout the interval. Its outward derivatives would be zero and <span class=\"fl-inline\">2a</span>.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "C",
