@@ -653,28 +653,28 @@ Feynman.add('2-13', 'practice', {
    "id": "FRQ-08",
    "page": 18,
    "title": "Ampere law from Stokes theorem",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the magnetostatic circulation law from the local curl equation.</p><p><b>(b) (3 points)</b> Explain the orientation convention connecting loop direction and surface normal.</p><p><b>(c) (3 points)</b> Show why two spanning surfaces give the same linked current for steady flow.</p><p><b>(d) (3 points)</b> Explain why the integral law alone does not determine local field.</p>",
+   "prompt": "<p><b>(a) (3 points)</b> Derive the magnetostatic circulation law from the local curl equation.</p><p><b>(b) (3 points)</b> Explain the orientation convention connecting loop direction and surface normal.</p><p><b>(c) (3 points)</b> Show why two spanning surfaces give the same linked current for steady flow.</p><p><b>(d) (3 points)</b> Explain why knowing the circulation around a particular loop need not determine the field at any one point on it.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-09",
    "page": 18,
    "title": "Straight-wire field",
-   "prompt": "<p><b>(a) (3 points)</b> Use symmetry to identify the direction and constancy of the field around a long straight wire.</p><p><b>(b) (3 points)</b> Derive the exterior field magnitude with Ampere's law.</p><p><b>(c) (3 points)</b> For a wire of radius <i>a</i> with uniform current density, derive the field at <i>r&lt;a</i>.</p><p><b>(d) (3 points)</b> Check continuity at the wire surface and identify idealization limits.</p>",
+   "prompt": "<p>A very long cylindrical wire of radius <span class=\"fl-inline\">a</span> carries steady current <span class=\"fl-inline\">I&gt;0</span> uniformly along its axis. Neglect return currents nearby.</p><p><b>(a) (3 points)</b> Use symmetry to identify the field direction and its constancy on a centered circle.</p><p><b>(b) (3 points)</b> Derive the exterior field using Ampère's law.</p><p><b>(c) (3 points)</b> Find the enclosed current and field for <span class=\"fl-inline\">r&lt;a</span>.</p><p><b>(d) (3 points)</b> Check continuity at the surface and identify limits of the idealization.</p>",
    "section": "5"
   },
   {
    "id": "FRQ-10",
    "page": 18,
    "title": "Parallel-wire interaction",
-   "prompt": "<p><b>(a) (3 points)</b> Find the field made by wire 1 at wire 2 for two long parallel wires.</p><p><b>(b) (3 points)</b> Derive the force per length on wire 2 and its direction for parallel currents.</p><p><b>(c) (3 points)</b> Show what changes for antiparallel currents and when both currents reverse.</p><p><b>(d) (3 points)</b> Discuss action-reaction language and the role of the electromagnetic field.</p>",
+   "prompt": "<p>Two long straight wires parallel to <span class=\"fl-inline\">z</span> carry currents <span class=\"fl-inline\">I_1,I_2</span> positive along <span class=\"fl-inline\">+z</span>. Wire 1 lies on the axis and wire 2 passes through <span class=\"fl-inline\">(d,0,0)</span>, with <span class=\"fl-inline\">d&gt;0</span>.</p><p><b>(a) (3 points)</b> Find the field made by wire 1 at wire 2.</p><p><b>(b) (3 points)</b> Derive the force per length on wire 2 for parallel currents.</p><p><b>(c) (3 points)</b> Predict what changes for antiparallel currents and when both reverse.</p><p><b>(d) (3 points)</b> Explain how the forces on the two wires compare and how fields enter momentum balance in general.</p>",
    "section": "5"
   },
   {
    "id": "FRQ-11",
    "page": 18,
    "title": "Long-solenoid field",
-   "prompt": "<p><b>(a) (3 points)</b> State the idealizations used for a long tightly wound solenoid.</p><p><b>(b) (3 points)</b> Choose an Amperian loop and derive the interior field.</p><p><b>(c) (3 points)</b> Explain the exterior return field using zero magnetic divergence.</p><p><b>(d) (3 points)</b> Predict how the result changes if total turns is fixed while length doubles.</p>",
+   "prompt": "<p><b>(a) (3 points)</b> State the idealizations used for a long tightly wound solenoid.</p><p><b>(b) (3 points)</b> Choose an Amperian loop and derive the interior field.</p><p><b>(c) (3 points)</b> Explain the exterior return field using zero magnetic divergence.</p><p><b>(d) (3 points)</b> Predict the field change if the length doubles at fixed current and total turn count, with the winding still closely spaced.</p>",
    "section": "5"
   },
   {
@@ -688,14 +688,14 @@ Feynman.add('2-13', 'practice', {
    "id": "FRQ-13",
    "page": 19,
    "title": "Two-frame current-wire argument",
-   "prompt": "<p><b>(a) (3 points)</b> Describe the wire and moving test charge in the wire rest frame.</p><p><b>(b) (3 points)</b> Describe why the particle rest frame requires an electric field.</p><p><b>(c) (3 points)</b> Use transformed carrier densities to obtain the sign of the wire's net charge in that special frame.</p><p><b>(d) (3 points)</b> State the lesson about electric and magnetic classifications.</p>",
+   "prompt": "<p>In the lattice frame a very long ideal wire is neutral and has no exterior electric field. Electrons drift along <span class=\"fl-inline\">+x</span> with speed <span class=\"fl-inline\">v</span>. A positive test charge outside the wire initially moves with them.</p><p><b>(a) (3 points)</b> Identify the conventional current and the magnetic force direction in the lattice frame.</p><p><b>(b) (3 points)</b> Explain why the instantaneous rest frame of the particle requires an electric field.</p><p><b>(c) (3 points)</b> Transform the two densities separately to find the sign of the net density in that frame.</p><p><b>(d) (3 points)</b> Explain how both descriptions can predict the same deflection.</p>",
    "section": "6"
   },
   {
    "id": "FRQ-14",
    "page": 19,
    "title": "Charge invariance and experimental logic",
-   "prompt": "<p><b>(a) (3 points)</b> Distinguish invariant particle charge from frame-dependent charge density.</p><p><b>(b) (3 points)</b> Derive the density transformation for a population observed moving at speed <i>v</i>.</p><p><b>(c) (3 points)</b> Explain qualitatively why speed-dependent electron charge would make heating matter electrically dramatic.</p><p><b>(d) (3 points)</b> Discuss why two populations in a wire must be transformed separately.</p>",
+   "prompt": "<p><b>(a) (3 points)</b> Distinguish invariant particle charge from frame-dependent charge density.</p><p><b>(b) (3 points)</b> Derive the density transformation for a population observed moving at speed <i>v</i>.</p><p><b>(c) (3 points)</b> Explain why a hypothetical speed dependence of particle charge could leave heated matter with a substantial electric imbalance.</p><p><b>(d) (3 points)</b> Explain why one length-contraction factor applied to the net charge density of a current-carrying wire is insufficient.</p>",
    "section": "7"
   },
   {
