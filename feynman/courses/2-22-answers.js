@@ -332,42 +332,82 @@ Feynman.add('2-22', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Yes. Each source can be written as a fixed complex amplitude times the same <span class=\"fl-inline\">e^{i\\omega t}</span>. Its phase is in that amplitude, so all sources can enter the same linear system.</p>"
+  "why": "<p>Yes. Each source can be written as a fixed complex amplitude times the same <span class=\"fl-inline\">e^{i\\omega t}</span>. Its phase is in that amplitude, so all sources can enter the same linear system.</p>",
+  "other": {
+   "B": "<p>A quarter-cycle phase difference simply places one source along the imaginary axis when the other is chosen real. Both fit in the same equations.</p>",
+   "C": "<p>Phase sets the position within a cycle. Frequency sets the number of cycles per second, which is common to all sources here.</p>",
+   "D": "<p>Two equal sources in opposite phase can cancel. Summing unsigned amplitudes would predict twice the amplitude instead.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 21,
-  "why": "<p>In the Norton model the current source sits in parallel with the internal impedance. A short across the output makes the port voltage zero. For a finite nonzero shunt impedance all the source current then goes through the short.</p>"
+  "why": "<p>In the Norton model the current source sits in parallel with the internal impedance. A short across the output makes the port voltage zero. For a finite nonzero shunt impedance all the source current then goes through the short.</p>",
+  "other": {
+   "A": "<p>A matched load still allows a voltage across the shunt impedance. Some of the Norton current then flows through that shunt.</p>",
+   "C": "<p>An open load draws zero current regardless of the Norton current. The source current then flows through its internal branch.</p>",
+   "D": "<p>An internal branch can carry a different current in another network with exactly the same terminal behavior.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Setting the prescribed current to zero prevents current through that branch at any voltage. An open circuit imposes exactly that constraint. Any separate parallel resistance stays in the circuit.</p>"
+  "why": "<p>Setting the prescribed current to zero prevents current through that branch at any voltage. An open circuit imposes exactly that constraint. Any separate parallel resistance stays in the circuit.</p>",
+  "other": {
+   "A": "<p>A short enforces zero voltage while permitting current. A deactivated current source must instead enforce zero branch current.</p>",
+   "B": "<p>Reversing a nonzero current leaves an independent excitation in the network.</p>",
+   "C": "<p>The test-source response must be measured with all independent sources set to zero. Dependent sources retain their controlling relations.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 22,
-  "why": "<p>The impedance of each inductor or capacitor depends on frequency. A terminal equivalent at one frequency matches the original network there. At another frequency the same network may present a different magnitude and phase.</p>"
+  "why": "<p>The impedance of each inductor or capacitor depends on frequency. A terminal equivalent at one frequency matches the original network there. At another frequency the same network may present a different magnitude and phase.</p>",
+  "other": {
+   "A": "<p>Linearity relates the response to the excitation amplitude. A linear capacitor still has impedance proportional to <span class=\"fl-inline\">1/\\omega</span>.</p>",
+   "B": "<p>With the same voltage amplitude, an ideal inductor draws less current at higher frequency. The ratio can change.</p>",
+   "C": "<p>A capacitor's impedance magnitude decreases as frequency rises. A purely resistive network can also remain unchanged.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 23,
-  "why": "<p>Reactive power is <span class=\"fl-inline\">Q=V_{\\rm rms}I_{\\rm rms}\\sin(\\phi_V-\\phi_I)</span>. Equal phases make the sine zero. The circuit can still absorb positive average power because the cosine is then one.</p>"
+  "why": "<p>Reactive power is <span class=\"fl-inline\">Q=V_{\\rm rms}I_{\\rm rms}\\sin(\\phi_V-\\phi_I)</span>. Equal phases make the sine zero. The circuit can still absorb positive average power because the cosine is then one.</p>",
+  "other": {
+   "A": "<p>The reactive power reaches the full positive apparent power when current lags voltage by a quarter cycle.</p>",
+   "C": "<p>For nonzero voltage and current, <span class=\"fl-inline\">Q=-P</span> with positive real power corresponds to current leading by <span class=\"fl-inline\">45^\\circ</span>.</p>",
+   "D": "<p>This requires <span class=\"fl-inline\">\\sin(\\phi_V-\\phi_I)=1/2</span>. In phase the argument is zero.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 23,
-  "why": "<p>The reactive part still returns all the energy it stores each cycle. The added resistor converts energy into heat at rate <span class=\"fl-inline\">I_{\\rm rms}^2R</span>, which is positive for any nonzero rms current.</p>"
+  "why": "<p>The reactive part still returns all the energy it stores each cycle. The added resistor converts energy into heat at rate <span class=\"fl-inline\">I_{\\rm rms}^2R</span>, which is positive for any nonzero rms current.</p>",
+  "other": {
+   "A": "<p>A nonzero current always dissipates energy in a positive resistance, even if the voltage is mostly reactive.</p>",
+   "B": "<p>Neither an ideal reactance in steady state nor a positive resistor is a net energy source over a cycle.</p>",
+   "C": "<p>The resistor converts electrical energy to heat. The reactance accounts for the energy returned later in each cycle.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 24,
-  "why": "<p>At fixed real power and rms voltage, <span class=\"fl-inline\">I_{\\rm rms}=P/(V_{\\rm rms}\\cos\\phi)</span>. Increasing the power factor reduces the current needed for the same useful power. The minimum is <span class=\"fl-inline\">P/V_{\\rm rms}</span>.</p>"
+  "why": "<p>At fixed real power and rms voltage, <span class=\"fl-inline\">I_{\\rm rms}=P/(V_{\\rm rms}\\cos\\phi)</span>. Increasing the power factor reduces the current needed for the same useful power. The minimum is <span class=\"fl-inline\">P/V_{\\rm rms}</span>.</p>",
+  "other": {
+   "A": "<p>The denominator of <span class=\"fl-inline\">P/(V_{\\rm rms}\\cos\\phi)</span> grows as the power factor improves. A divergence would require power factor approaching zero.</p>",
+   "B": "<p>A nonzero real power at a finite voltage requires at least <span class=\"fl-inline\">P/V_{\\rm rms}</span> of current.</p>",
+   "C": "<p>Fixed power and voltage determine the in-phase current. The quadrature component can still shrink.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 25,
-  "why": "<p>The last cell sees the same impedance that another infinite stretch of ladder would present. A wave reaches the termination without seeing an impedance mismatch, so the backward wave is suppressed.</p>"
+  "why": "<p>The last cell sees the same impedance that another infinite stretch of ladder would present. A wave reaches the termination without seeing an impedance mismatch, so the backward wave is suppressed.</p>",
+  "other": {
+   "B": "<p>Transit time is set by the propagation properties of the cells. Matching the last one alters the return wave.</p>",
+   "C": "<p>The termination changes only the end condition. It leaves the construction of every repeating cell intact.</p>",
+   "D": "<p>A stationary linear termination acts on a wave at its incident frequency. It can change the reflected amplitude and phase.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "D",

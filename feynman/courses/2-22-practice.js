@@ -411,10 +411,10 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>What defines Norton current?</p>",
+   "prompt": "<p>In the linear circuit model with finite nonzero output impedance, which port current defines the Norton source current?</p>",
    "choices": [
     "The current delivered to a matched load.",
-    "The short-circuit terminal current when the model and safety permit.",
+    "The calculated short-circuit current at the output port.",
     "The current drawn by an open load.",
     "The current in an arbitrary branch inside the source."
    ],
@@ -440,7 +440,7 @@ Feynman.add('2-22', 'practice', {
     "Yes, any linear circuit has frequency-independent impedance.",
     "Yes, provided the source voltage is unchanged.",
     "No, the new impedance must always be larger.",
-    "No; a reactive network generally has a frequency-dependent equivalent."
+    "No. Reactive elements can make the equivalent impedance depend on frequency."
    ],
    "section": "4"
   },
@@ -471,7 +471,7 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>Power factor approaches one at fixed real power and voltage. What happens to required current?</p>",
+   "prompt": "<p>A sinusoidal load draws fixed positive average power at fixed rms voltage. As the power factor increases toward one, what happens to the required rms current?</p>",
    "choices": [
     "It increases without limit.",
     "It falls to zero.",
