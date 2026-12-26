@@ -463,7 +463,7 @@ Feynman.add('1-24', 'practice', {
    "choices": [
     "Its resistance and capacitance can change the transient being measured.",
     "It is always an infinite impedance.",
-    "It changes only plot color.",
+    "Its capacitance affects only the final DC voltage.",
     "A ground clip is safe on every node."
    ],
    "section": "3"
@@ -507,12 +507,12 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-43",
    "page": 13,
-   "prompt": "<p>The RL time constant is</p>",
+   "prompt": "<p>What is the free-current decay time constant of a series combination of resistance <span class=\"fl-inline\">R&gt;0</span> and inductance <span class=\"fl-inline\">L&gt;0</span>?</p>",
    "choices": [
-    "<i>L/R</i>.",
-    "<i>LR</i>.",
-    "<i>R/L</i>.",
-    "<i>1/(LR)</i>."
+    "<span class=\"fl-inline\">L/R</span>",
+    "<span class=\"fl-inline\">LR</span>",
+    "<span class=\"fl-inline\">R/L</span>",
+    "<span class=\"fl-inline\">1/(LR)</span>"
    ],
    "section": "3"
   },
@@ -531,11 +531,11 @@ Feynman.add('1-24', 'practice', {
   {
    "id": "MCQ-45",
    "page": 14,
-   "prompt": "<p>Why can neither an RC nor an RL circuit reproduce series RLC ringing?</p>",
+   "prompt": "<p>Why can a single passive series RC or RL loop with positive resistance show no oscillatory ringing in its free response?</p>",
    "choices": [
-    "They contain no resistance.",
-    "They are nonlinear.",
-    "Their time constants have no units.",
+    "The resistor prevents any linear circuit from oscillating.",
+    "The remaining energy-storage element cannot hold energy when the source is removed.",
+    "A finite time constant forces all current to vanish abruptly after that time.",
     "Each has only one independent energy store and one first-order root."
    ],
    "section": "3"
@@ -582,9 +582,9 @@ Feynman.add('1-24', 'practice', {
    "prompt": "<p>For an underdamped series RLC circuit with fixed <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">C</span>, a plot of the fitted decay rate <span class=\"fl-inline\">\\alpha</span> versus added resistance has a positive vertical intercept. What most plausibly causes it?</p>",
    "choices": [
     "unlisted source, winding, switch, and wiring resistance.",
-    "negative capacitance.",
-    "an infinite oscilloscope bandwidth.",
-    "zero stored energy."
+    "a different fixed positive capacitance from the nominal value",
+    "doubling the initial voltage on all trials",
+    "choosing seconds instead of milliseconds for the time axis"
    ],
    "section": "3"
   },

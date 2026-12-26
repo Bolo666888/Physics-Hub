@@ -362,10 +362,10 @@ Feynman.add('1-24', 'answers', {
  "MCQ-37": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Analog filtering removes rapid changes and high-frequency ring content before digitization.</p><p>Compare instrument rise time with the expected circuit edge time.</p>",
+  "why": "<p>An oscilloscope's analog front end filters the signal before sampling. For example, a one-pole response with cutoff <span class=\"fl-inline\">f_c</span> transmits the amplitude fraction</p><span class=\"fl-display\">|H(f)|=\\frac1{\\sqrt{1+(f/f_c)^2}}.</span><p>At <span class=\"fl-inline\">3f_c</span> this is about <span class=\"fl-inline\">0.316</span>. A sharp edge needs many high-frequency components, so attenuating them rounds the recorded edge. A faster sample clock alone cannot restore the original amplitudes.</p>",
   "other": {
    "A": "<p>Display bandwidth does not increase the physical resonator's quality factor.</p>",
-   "C": "<p>Probe and front-end limits remain.</p>",
+   "C": "<p>Limited analog bandwidth already attenuates the fast components that define the edge. A downstream stage cannot recover them simply by restricting the bandwidth further.</p>",
    "D": "<p>Input impedance continues to load the circuit.</p>"
   }
  },
@@ -382,10 +382,10 @@ Feynman.add('1-24', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Finite input resistance and capacitance alter effective <i>R</i>, <i>C</i>, damping, or frequency.</p><p>Probe choice is part of the circuit model.</p>",
+  "why": "<p>Model a probe by <span class=\"fl-inline\">R_p</span> and <span class=\"fl-inline\">C_p</span> in parallel at the measured node. For a capacitor <span class=\"fl-inline\">C</span> initially discharging through <span class=\"fl-inline\">R</span>, attaching the probe gives</p><span class=\"fl-display\">\\tau_{\\rm measured}=\\frac{RR_p}{R+R_p}(C+C_p).</span><p>The added resistive path can shorten the decay while added capacitance can lengthen it. Both effects depend on the circuit being measured.</p>",
   "other": {
-   "B": "<p>Infinite impedance is an idealization.</p>",
-   "C": "<p>The connection changes more than display appearance.</p>",
+   "B": "<p>A finite probe resistance draws current even at low frequencies. The capacitive part draws additional current during rapid changes.</p>",
+   "C": "<p>A capacitor carries current when its voltage changes. Probe capacitance can therefore change the transient even when it leaves the final DC reading unchanged.</p>",
    "D": "<p>Earth-referenced grounds can short a non-ground node and create danger.</p>"
   }
  },
@@ -422,11 +422,11 @@ Feynman.add('1-24', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Normalizing <i>L di/dt+Ri=V</i> gives decay rate <i>R/L</i> and time <i>L/R</i>.</p><p>Increasing resistance shortens an isolated series RL time constant.</p>",
+  "why": "<p>For a source-free series loop, <span class=\"fl-inline\">L\\dot I+RI=0</span>. Divide by <span class=\"fl-inline\">LI</span> and integrate over time to obtain</p><span class=\"fl-display\">I(t)=I(0)e^{-Rt/L}.</span><p>One time constant reduces the current to <span class=\"fl-inline\">1/e</span> of its initial value. Setting <span class=\"fl-inline\">Rt/L=1</span> gives <span class=\"fl-inline\">\\tau=L/R</span>. Doubling <span class=\"fl-inline\">R</span> at fixed <span class=\"fl-inline\">L</span> halves this time.</p>",
   "other": {
-   "B": "<p>It has incorrect dimensions.</p>",
-   "C": "<p>This is the inverse time constant.</p>",
-   "D": "<p>It is not dimensionally a time.</p>"
+   "B": "<p>A henry is an ohm second. Multiplying by resistance produces <span class=\"fl-inline\">\\Omega^2\\,\\mathrm s</span>, whereas division leaves seconds.</p>",
+   "C": "<p>The factor <span class=\"fl-inline\">R/L</span> multiplies time in the exponent. Its units are reciprocal seconds and it is the decay rate.</p>",
+   "D": "<p>Inverting a product gives units <span class=\"fl-inline\">1/(\\Omega^2\\,\\mathrm s)</span>. It would also predict faster decay for a larger inductance at fixed resistance.</p>"
   }
  },
  "MCQ-44": {
@@ -442,11 +442,11 @@ Feynman.add('1-24', 'answers', {
  "MCQ-45": {
   "answer": "D",
   "page": 13,
-  "why": "<p>One energy state produces one exponential root rather than energy exchange between two stores.</p><p>RLC ringing requires both inductive and capacitive storage.</p>",
+  "why": "<p>The natural roots of a single ideal RC or RL loop are <span class=\"fl-inline\">-1/(RC)</span> and <span class=\"fl-inline\">-R/L</span>, respectively. Each loop has only one real decay rate. Underdamped RLC ringing requires two coupled storage variables and a complex conjugate pair of roots, which permits energy exchange between the electric and magnetic fields.</p>",
   "other": {
-   "A": "<p>Both first-order circuits normally include resistance.</p>",
-   "B": "<p>Ideal RC and RL equations are linear.</p>",
-   "C": "<p>Their time constants have seconds.</p>"
+   "A": "<p>A series RLC loop can ring with positive resistance below the critical value. The resistor sets the loss rate.</p>",
+   "B": "<p>A charged capacitor or current-carrying inductor already holds energy at switch-off. Its release through the resistor produces the transient.</p>",
+   "C": "<p>At one time constant a decaying state retains <span class=\"fl-inline\">e^{-1}</span> of its initial magnitude. Exponential decay has no abrupt end time.</p>"
   }
  },
  "MCQ-46": {
@@ -465,7 +465,7 @@ Feynman.add('1-24', 'answers', {
   "why": "<p>Each peak is half the previous one. Over the full two-cycle record the logarithmic amplitude ratio must therefore be divided by two.</p><span class=\"fl-display\">\\Lambda=\\frac12\\ln\\frac{4.0}{1.0}=\\ln 2.</span><p>Using just the first pair yields <span class=\"fl-inline\">\\ln(4.0/2.0)</span>, the same result. The third reading checks whether the decay ratio is constant.</p>",
   "other": {
    "A": "<p>Two is the amplitude ratio, not its logarithm.</p>",
-   "C": "<p>It is the remaining fraction.</p>",
+   "C": "<p>One half is the ratio of the later peak to the earlier one. The positive logarithmic decrement is <span class=\"fl-inline\">-\\ln(1/2)</span>.</p>",
    "D": "<p><i>ln4</i> would apply across two cycles without dividing by two.</p>"
   }
  },
@@ -484,9 +484,9 @@ Feynman.add('1-24', 'answers', {
   "page": 14,
   "why": "<p>Let <span class=\"fl-inline\">R_{\\rm fixed}</span> collect the series losses present before adding a resistor. The fitted rate in the underdamped regime should satisfy</p><span class=\"fl-display\">\\alpha=\\frac{R_{\\rm added}}{2L}+\\frac{R_{\\rm fixed}}{2L}.</span><p>The vertical intercept is a decay rate. Multiply it by <span class=\"fl-inline\">2L</span> to estimate the fixed resistance. The slope independently checks the assumed inductance.</p>",
   "other": {
-   "B": "<p>In this model the decay rate at zero added resistance depends on fixed losses and inductance. Capacitance enters the oscillation frequency.</p>",
-   "C": "<p>Scope bandwidth does not create physical series resistance this way.</p>",
-   "D": "<p>A ringing circuit stores energy.</p>"
+   "B": "<p>A change in <span class=\"fl-inline\">C</span> alters the damped oscillation frequency. For fixed series losses it leaves the real part of the roots, <span class=\"fl-inline\">-R/(2L)</span>, unchanged.</p>",
+   "C": "<p>In a linear ringdown a larger initial voltage changes the amplitude scale. The ratio of successive peaks at the same component settings stays fixed.</p>",
+   "D": "<p>Unit conversion multiplies all rates by the same positive scale factor. A zero intercept stays zero in either time unit.</p>"
   }
  },
  "MCQ-50": {
