@@ -209,9 +209,9 @@ Feynman.add('2-41', 'practice', {
    "page": 7,
    "prompt": "<p>What is a Kármán vortex street?</p>",
    "choices": [
-    "A static hydrostatic pattern.",
-    "A uniform potential with no wake.",
-    "A pressure unit.",
+    "A stationary pair of recirculating eddies attached behind a cylinder.",
+    "A symmetric irrotational pattern with no wake.",
+    "A single row of vortices all rotating the same way.",
     "Alternating vortices shed behind a bluff body."
    ],
    "section": "4"
@@ -221,9 +221,9 @@ Feynman.add('2-41', 'practice', {
    "page": 7,
    "prompt": "<p>Why can turbulent boundary-layer transition reduce cylinder drag?</p>",
    "choices": [
-    "Turbulence removes no-slip.",
-    "Density becomes zero.",
-    "Pressure drag is impossible.",
+    "The transition eliminates no slip.",
+    "It always reduces skin friction without changing separation.",
+    "It removes all pressure drag once fluctuations appear.",
     "It can delay separation and narrow the low-pressure wake."
    ],
    "section": "4"
@@ -255,7 +255,7 @@ Feynman.add('2-41', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>What is the steady axisymmetric azimuthal base velocity between long, coaxial rotating cylinders with no axial motion?</p>",
+   "prompt": "<p>A Newtonian fluid of uniform positive viscosity has steady, purely azimuthal flow between long coaxial rotating cylinders. Which radial profile describes the axisymmetric base state?</p>",
    "choices": [
     "<span class=\"fl-inline\">v_\\theta=Ar+B/r</span>.",
     "<span class=\"fl-inline\">v_\\theta=A+B\\ln r</span>.",
@@ -281,10 +281,10 @@ Feynman.add('2-41', 'practice', {
    "page": 8,
    "prompt": "<p>With one of two coaxial cylinders fixed, why can rotation of the inner cylinder be less stable than comparable rotation of the outer one?</p>",
    "choices": [
-    "Only relative angular speed matters.",
-    "The inner wall has no no-slip.",
+    "Exchanging the moving wall leaves all stability properties unchanged.",
+    "No slip holds only at the outer wall.",
     "Radial angular-momentum distribution can become centrifugally unstable.",
-    "Viscosity changes sign."
+    "The dynamic viscosity becomes negative when the inner wall rotates."
    ],
    "section": "6"
   },

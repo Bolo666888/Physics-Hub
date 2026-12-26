@@ -172,42 +172,82 @@ Feynman.add('2-41', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Shear layers from opposite sides of a bluff body can roll up and detach alternately. The vortices have opposite senses of rotation, forming two staggered rows carried downstream. This recurring arrangement is a Kármán street.</p>"
+  "why": "<p>Shear layers from opposite sides of a bluff body can roll up and detach alternately. The vortices have opposite senses of rotation, forming two staggered rows carried downstream. This recurring arrangement is a Kármán street.</p>",
+  "other": {
+   "A": "<p>A steady pair of attached eddies can occur behind a cylinder before periodic shedding begins. Such a pair stays near the body.</p>",
+   "B": "<p>A symmetric potential solution has no separated wake. The street consists of rotating structures transported downstream.</p>",
+   "C": "<p>Adjacent shed vortices from opposing sides carry opposite signs of vorticity. A single row with one rotation sense misses the alternation.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Turbulent mixing can carry momentum from the faster outer stream toward the wall. The near-wall flow can then withstand an adverse pressure gradient longer before separating. A narrower wake improves rear pressure recovery, sometimes more than compensating for higher skin friction.</p>"
+  "why": "<p>Turbulent mixing can carry momentum from the faster outer stream toward the wall. The near-wall flow can then withstand an adverse pressure gradient longer before separating. A narrower wake improves rear pressure recovery, sometimes more than compensating for higher skin friction.</p>",
+  "other": {
+   "A": "<p>Tangential fluid velocity still matches a stationary wall. It is the momentum transport through the rest of the layer that changes.</p>",
+   "B": "<p>Turbulent transport often increases wall friction. A net benefit is possible when the reduction of pressure drag is larger.</p>",
+   "C": "<p>Even after transition a cylinder can have a separated wake and a front-to-rear pressure difference. The pressure contribution can be reduced without vanishing.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The viscous term involves a second spatial derivative. In a layer of thickness <span class=\"fl-inline\">\\delta</span>, it can be of order <span class=\"fl-inline\">\\eta V/\\delta^2</span>. Even as <span class=\"fl-inline\">\\eta</span> becomes small, the layer may thin enough to keep the term comparable with inertia.</p>"
+  "why": "<p>The viscous term involves a second spatial derivative. In a layer of thickness <span class=\"fl-inline\">\\delta</span>, it can be of order <span class=\"fl-inline\">\\eta V/\\delta^2</span>. Even as <span class=\"fl-inline\">\\eta</span> becomes small, the layer may thin enough to keep the term comparable with inertia.</p>",
+  "other": {
+   "A": "<p>Bounded, fixed derivatives would make the viscous term uniformly small. The change between the wall and outer velocities can instead occupy an ever smaller distance.</p>",
+   "B": "<p>Pressure is needed even in an ideal flow to turn or accelerate a stream. It need not approach zero with viscosity.</p>",
+   "D": "<p>Eliminating the velocity Laplacian lowers the spatial order of the momentum equation. An inviscid solution generally cannot meet the full viscous wall condition.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 12,
-  "why": "<p>For a laminar layer over a flat plate, compare <span class=\"fl-inline\">V^2/L</span> with <span class=\"fl-inline\">\\nu V/\\delta^2</span>. Balancing these accelerations gives <span class=\"fl-inline\">\\delta^2\\sim\\nu L/V</span>. Dividing by <span class=\"fl-inline\">L^2</span> and taking a square root gives the inverse square root of Reynolds number.</p>"
+  "why": "<p>For a laminar layer over a flat plate, compare <span class=\"fl-inline\">V^2/L</span> with <span class=\"fl-inline\">\\nu V/\\delta^2</span>. Balancing these accelerations gives <span class=\"fl-inline\">\\delta^2\\sim\\nu L/V</span>. Dividing by <span class=\"fl-inline\">L^2</span> and taking a square root gives the inverse square root of Reynolds number.</p>",
+  "other": {
+   "A": "<p>This relation predicts a layer thicker than the plate length at high Reynolds number. It is inconsistent with the assumed thin-layer balance.</p>",
+   "C": "<p>The square root belongs in the denominator. Faster advection leaves less time for momentum to diffuse outward over a fixed length.</p>",
+   "D": "<p>The distance reached by diffusion depends on viscosity and residence time. Both are included in the Reynolds number.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 13,
-  "why": "<p>In a steady purely azimuthal flow depending only on <span class=\"fl-inline\">r</span>, the tangential viscous equation is <span class=\"fl-inline\">v_\\theta''+v_\\theta'/r-v_\\theta/r^2=0</span>. Trying <span class=\"fl-inline\">r^n</span> gives <span class=\"fl-inline\">n^2=1</span>. The two independent radial powers yield <span class=\"fl-inline\">Ar+B/r</span>, with constants set by the walls.</p>"
+  "why": "<p>In a steady purely azimuthal flow depending only on <span class=\"fl-inline\">r</span>, the tangential viscous equation is <span class=\"fl-inline\">v_\\theta''+v_\\theta'/r-v_\\theta/r^2=0</span>. Trying <span class=\"fl-inline\">r^n</span> gives <span class=\"fl-inline\">n^2=1</span>. The two independent radial powers yield <span class=\"fl-inline\">Ar+B/r</span>, with constants set by the walls.</p>",
+  "other": {
+   "B": "<p>A logarithm solves the scalar radial Laplace equation. For azimuthal velocity the vector Laplacian has an additional term <span class=\"fl-inline\">-v_\\theta/r^2</span>.</p>",
+   "C": "<p>A constant velocity offset does not solve the cylindrical equation. A linear profile can approximate a sufficiently narrow gap but misses the general curvature.</p>",
+   "D": "<p>Substitution of either cubic power into the radial operator gives a coefficient <span class=\"fl-inline\">n^2-1=8</span>. The residual fails to vanish.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Neighboring rings deform when their angular speeds differ. For an azimuthal velocity, the shear rate is <span class=\"fl-inline\">r\\,d(v_\\theta/r)/dr</span>, which expands to <span class=\"fl-inline\">dv_\\theta/dr-v_\\theta/r</span>. The geometric term removes rigid rotation.</p>"
+  "why": "<p>Neighboring rings deform when their angular speeds differ. For an azimuthal velocity, the shear rate is <span class=\"fl-inline\">r\\,d(v_\\theta/r)/dr</span>, which expands to <span class=\"fl-inline\">dv_\\theta/dr-v_\\theta/r</span>. The geometric term removes rigid rotation.</p>",
+  "other": {
+   "A": "<p>For rigid rotation <span class=\"fl-inline\">v_\\theta=\\Omega r</span> this derivative gives <span class=\"fl-inline\">\\eta\\Omega</span> even though neighboring rings have the same angular speed and no relative shear.</p>",
+   "B": "<p>This expression measures viscosity times the angular speed. Equal nonzero angular speeds at all radii should produce zero shear.</p>",
+   "C": "<p>The plus sign gives twice the rigid rotation rate times viscosity. Subtracting the geometric term removes rigid spin.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "C",
   "page": 14,
-  "why": "<p>An outwardly displaced ring tends to retain its specific angular momentum <span class=\"fl-inline\">r v_\\theta</span>. If its squared value decreases outward, the ring has excess centrifugal acceleration at its new radius and can move farther out. Viscosity can suppress this tendency at low speeds.</p>"
+  "why": "<p>An outwardly displaced ring tends to retain its specific angular momentum <span class=\"fl-inline\">r v_\\theta</span>. If its squared value decreases outward, the ring has excess centrifugal acceleration at its new radius and can move farther out. Viscosity can suppress this tendency at low speeds.</p>",
+  "other": {
+   "A": "<p>The same difference in wall angular speeds can produce opposite trends in squared angular momentum. Absolute rotation affects centrifugal stability.</p>",
+   "B": "<p>Both walls can satisfy no slip for either driving arrangement. The angular momentum profile in the gap changes when the moving wall is exchanged.</p>",
+   "D": "<p>The same fluid can become unstable as speed increases with unchanged positive viscosity. The driving mechanism is the radial momentum imbalance.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The Navier–Stokes equations support different solutions under different driving conditions. As rotation increases, a steady state can become unstable to perturbations. The new solution can have additional spatial structure or time dependence even with steady motor speeds.</p>"
+  "why": "<p>The Navier–Stokes equations support different solutions under different driving conditions. As rotation increases, a steady state can become unstable to perturbations. The new solution can have additional spatial structure or time dependence even with steady motor speeds.</p>",
+  "other": {
+   "A": "<p>Loss of stability of a solution can lead to a different solution of the same governing equations. New patterns need no new conservation law.</p>",
+   "B": "<p>A dimensionless radius ratio and the relative rotation of the walls still enter the boundary data after scaling.</p>",
+   "C": "<p>Laminar base flow can satisfy the equations exactly while a small perturbation grows. Its existence alone gives no guarantee of stability.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "A",
