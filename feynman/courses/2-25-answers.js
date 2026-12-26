@@ -404,9 +404,9 @@ Feynman.add('2-25', 'answers', {
   "page": 25,
   "why": "<p>Transform the observation event, source four-current and field tensor together. The primed fields then satisfy the primed form of the same local equation.</p><span class=\"fl-display\">\\partial'_\\mu F'^{\\mu\\nu}=\\mu_0J'^\\nu</span><p>For a particular experiment the source history, apparatus motion and boundary data must also describe the corresponding transformed setup.</p>",
   "other": {
-   "B": "<p>No inertial frame is preferred.</p>",
-   "C": "<p>Physical data must also be transformed.</p>",
-   "D": "<p>Electric and magnetic components mix.</p>"
+   "B": "<p>The homogeneous equations follow from the derivatives of the antisymmetric field tensor. Their covariant identity contains no source velocity or preferred rest frame.</p>",
+   "C": "<p>A conducting wall moves relative to a boosted observer. The equations retain their form while that observer describes different boundary motion.</p>",
+   "D": "<p>A transverse boost can turn a pure electric configuration into one with both electric and magnetic fields. Component values may change while the transformed fields satisfy the same laws.</p>"
   }
  },
  "MCQ-42": {
@@ -414,9 +414,9 @@ Feynman.add('2-25', 'answers', {
   "page": 25,
   "why": "<p>For an <span class=\"fl-inline\">x</span> boost, <span class=\"fl-inline\">E'_y=\\gamma(E_y-v B_z)</span>. The new electric component depends on a magnetic one. A single antisymmetric four-dimensional tensor has <span class=\"fl-inline\">4\\cdot3/2=6</span> independent entries, enough for all three components of each field.</p>",
   "other": {
-   "A": "<p>Four-current and four-potential are central examples.</p>",
-   "B": "<p>They have well-defined field transformations.</p>",
-   "D": "<p>Each has three spatial components.</p>"
+   "A": "<p>The four-momentum of a particle moving along <span class=\"fl-inline\">y</span> still has a <span class=\"fl-inline\">y</span> component after an <span class=\"fl-inline\">x</span> boost. That untouched transverse entry is the useful comparison here.</p>",
+   "B": "<p>The spatial part of a four-vector can change in magnitude. The decisive issue is that an <span class=\"fl-inline\">x</span> boost could not change its <span class=\"fl-inline\">y</span> entry, whereas <span class=\"fl-inline\">E_y</span> can mix with <span class=\"fl-inline\">B_z</span>.</p>",
+   "D": "<p>Each has three spatial components. The pattern of their mixing under boosts, together with those six entries, determines the tensor representation.</p>"
   }
  },
  "MCQ-43": {
@@ -424,29 +424,29 @@ Feynman.add('2-25', 'answers', {
   "page": 26,
   "why": "<p>The relation <span class=\"fl-inline\">F^{\\mu\\nu}=-F^{\\nu\\mu}</span> makes every diagonal entry zero. Of the twelve remaining positions, each pair reflected across the diagonal has only one independent value.</p><span class=\"fl-display\">N=\\frac{16-4}{2}=6</span>",
   "other": {
-   "A": "<p>Halving sixteen would count the diagonal as two more independent pairs. Each diagonal entry must vanish on its own.</p>",
-   "C": "<p>Sixteen counts all matrix positions before imposing any relation between opposite entries.</p>",
-   "D": "<p>That is the component count of a four-vector.</p>"
+   "A": "<p>Halving the number of array entries would pair up the diagonal as well. Each diagonal entry is its own negative and must first be set to zero.</p>",
+   "C": "<p>Sixteen counts a general array. Once an entry such as <span class=\"fl-inline\">F^{12}</span> is chosen, the value of <span class=\"fl-inline\">F^{21}</span> is fixed.</p>",
+   "D": "<p>Four counts one index. The components here are labeled by two distinct indices, so count unordered pairs from the four possibilities.</p>"
   }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>The two derivatives exchange places when the indices are swapped, giving the required antisymmetry. A smooth gauge shift adds equal mixed derivatives with opposite signs, leaving the same field tensor.</p>",
+  "why": "<p>Check a mixed component first. The raised spatial derivative contributes a minus sign. With <span class=\"fl-inline\">A_x</span> the ordinary spatial component,</p><span class=\"fl-display\">F^{01}=\\frac{\\partial_t A_x+\\partial_x\\phi}{c}=-\\frac{E_x}{c}.</span><p>The same definition gives <span class=\"fl-inline\">F^{12}=-\\partial_x A_y+\\partial_y A_x=-B_z</span>. Exchanging the two indices reverses the sign, and a smooth gauge shift adds equal mixed derivatives with opposite signs.</p>",
   "other": {
-   "B": "<p>A product of potentials does not give the linear field tensor.</p>",
-   "C": "<p>That is symmetric rather than antisymmetric.</p>",
-   "D": "<p>That is a scalar source divergence.</p>"
+   "B": "<p>This remains antisymmetric but reverses the overall sign. Its time-space entry becomes <span class=\"fl-inline\">+E_i/c</span> in the convention of the question.</p>",
+   "C": "<p>Adding the exchanged derivative produces a symmetric array. Its spatial entries cannot give the oriented differences required by <span class=\"fl-inline\">\\nabla\\times\\mathbf A</span>.</p>",
+   "D": "<p>One derivative alone gives <span class=\"fl-inline\">F^{01}=\\partial_t A_x/c</span> for the ordinary <span class=\"fl-inline\">x</span> component, missing the scalar gradient and the cancellation of gauge terms.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Contracting the first field index leaves one free index <span class=\"fl-inline\">\\nu</span>, as on the four-current. Its time component gives Gauss's law. The three spatial components give the Ampère–Maxwell law.</p><span class=\"fl-display\">\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu</span>",
+  "why": "<p>Contracting the first field index leaves one free index <span class=\"fl-inline\">\\nu</span>, matching the upper four-current index.</p><span class=\"fl-display\">\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu</span><p>For <span class=\"fl-inline\">\\nu=0</span>, use <span class=\"fl-inline\">F^{i0}=E_i/c</span> and <span class=\"fl-inline\">J^0=c\\rho</span>.</p><span class=\"fl-display\">\\frac{\\nabla\\cdot\\mathbf E}{c}=\\mu_0 c\\rho</span><p>Multiplication by <span class=\"fl-inline\">c</span> gives Gauss's law since <span class=\"fl-inline\">\\mu_0 c^2=1/\\epsilon_0</span>. For <span class=\"fl-inline\">\\nu=1</span>, the time derivative acts on <span class=\"fl-inline\">-E_x/c</span> and the two nonzero spatial derivatives form the <span class=\"fl-inline\">x</span> component of the magnetic curl.</p><span class=\"fl-display\">(\\nabla\\times\\mathbf B)_x-\\frac{1}{c^2}\\partial_t E_x=\\mu_0J_x</span><p>The other two spatial components follow by cycling the axes. Together they give the Ampère–Maxwell law.</p>",
   "other": {
-   "A": "<p>A scalar cannot equal a two-index tensor.</p>",
-   "B": "<p>A source derivative generally has a symmetric part, so it cannot equal the antisymmetric field tensor. A source-free wave would also incorrectly have zero field.</p>",
-   "D": "<p>Sources make the right side nonzero.</p>"
+   "A": "<p>Swapping the field indices reverses the sign. The time equation would predict negative electric divergence in a region of positive charge.</p>",
+   "B": "<p>The current on the right has a lowered free index. Its spatial components would enter with a minus sign relative to the specified upper-index convention.</p>",
+   "D": "<p>A zero divergence for every column works in a region with no four-current. Inside a charged body the time component must reproduce Gauss's law.</p>"
   }
  },
  "MCQ-46": {

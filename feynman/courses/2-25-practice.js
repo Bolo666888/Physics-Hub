@@ -486,8 +486,8 @@ Feynman.add('2-25', 'practice', {
    "prompt": "<p>What does Lorentz covariance mean for Maxwell's equations?</p>",
    "choices": [
     "Transformed fields and sources satisfy equations of the same form.",
-    "Only the rest frame has valid equations.",
-    "Boundary conditions transform into no conditions.",
+    "Only the source equation is frame independent. The homogeneous equations require the source rest frame.",
+    "A laboratory boundary at rest must also stay fixed in the coordinates of every boosted observer.",
     "Every observer measures identical field components."
    ],
    "section": "6"
@@ -497,10 +497,10 @@ Feynman.add('2-25', 'practice', {
    "page": 14,
    "prompt": "<p>Why would adding one time component to each of <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> fail to give two separate four-vectors?</p>",
    "choices": [
-    "Four-vectors are forbidden in electromagnetism.",
-    "They have no transformation laws.",
+    "A four-vector cannot have a spatial component perpendicular to a boost.",
+    "The separate fields would have to be invariant in magnitude under every boost.",
     "Together they occupy the six independent components of an antisymmetric tensor.",
-    "Each already has four spatial components."
+    "The electric field has one more independent component than the magnetic field."
    ],
    "section": "6"
   },
@@ -519,12 +519,12 @@ Feynman.add('2-25', 'practice', {
   {
    "id": "MCQ-44",
    "page": 14,
-   "prompt": "<p>For <span class=\"fl-inline\">A^\\mu=(\\phi/c,\\mathbf A)</span> and <span class=\"fl-inline\">F^{0i}=-E_i/c</span>, how is <span class=\"fl-inline\">F^{\\mu\\nu}</span> defined?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">A^\\mu=(\\phi/c,\\mathbf A)</span> and <span class=\"fl-inline\">\\partial^\\mu=(c^{-1}\\partial_t,-\\nabla)</span>, which tensor definition gives <span class=\"fl-inline\">F^{0i}=-E_i/c</span> and the magnetic curl?</p>",
    "choices": [
     "<span class=\"fl-inline\">F^{\\mu\\nu}=\\partial^\\mu A^\\nu-\\partial^\\nu A^\\mu</span>",
-    "<span class=\"fl-inline\">F^{\\mu\\nu}=A^\\mu A^\\nu</span>",
+    "<span class=\"fl-inline\">F^{\\mu\\nu}=\\partial^\\nu A^\\mu-\\partial^\\mu A^\\nu</span>",
     "<span class=\"fl-inline\">F^{\\mu\\nu}=\\partial^\\mu A^\\nu+\\partial^\\nu A^\\mu</span>",
-    "<span class=\"fl-inline\">F^{\\mu\\nu}=\\partial_\\alpha J^\\alpha</span>"
+    "<span class=\"fl-inline\">F^{\\mu\\nu}=\\partial^\\mu A^\\nu</span>"
    ],
    "section": "6"
   },
@@ -533,8 +533,8 @@ Feynman.add('2-25', 'practice', {
    "page": 15,
    "prompt": "<p>With <span class=\"fl-inline\">F^{0i}=-E_i/c</span> and <span class=\"fl-inline\">J^0=c\\rho</span>, which equation contains the sourced Maxwell laws in SI?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\partial_\\alpha J^\\alpha=F^{\\mu\\nu}</span>",
-    "<span class=\"fl-inline\">F^{\\mu\\nu}=\\mu_0\\partial^\\mu J^\\nu</span>",
+    "<span class=\"fl-inline\">\\partial_\\mu F^{\\nu\\mu}=\\mu_0J^\\nu</span>",
+    "<span class=\"fl-inline\">\\partial_\\mu F^{\\mu\\nu}=\\mu_0J_\\nu</span>",
     "<span class=\"fl-inline\">\\partial_\\mu F^{\\mu\\nu}=\\mu_0J^\\nu</span>",
     "<span class=\"fl-inline\">\\partial_\\mu F^{\\mu\\nu}=0</span> even inside a region of nonzero charge density"
    ],
