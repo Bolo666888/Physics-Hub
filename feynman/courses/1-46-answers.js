@@ -434,8 +434,8 @@ Feynman.add('1-46', 'answers', {
   "page": 16,
   "why": "<p>In time reversal the electric field is even while the magnetic field and source currents reverse sign. An outgoing solution becomes a specially coordinated incoming one. The usual retarded solution uses a condition on incoming radiation. Maxwell's equations alone do not impose that condition.</p>",
   "other": {
-   "A": "<p>Electromagnetic waves are well established.</p>",
-   "C": "<p>Radiation carries entropy.</p>",
+   "A": "<p>A source-free electromagnetic pulse can propagate through vacuum in either direction. Reversal changes the relation between the electric and magnetic fields and reverses the energy flux.</p>",
+   "C": "<p>A cavity filled with thermal radiation has positive entropy. The time-reversal question concerns which incoming or outgoing waves the boundary conditions allow.</p>",
    "D": "<p>Advanced and retarded solutions differ even though both arise from time-symmetric equations.</p>"
   }
  },
@@ -454,7 +454,7 @@ Feynman.add('1-46', 'answers', {
   "page": 16,
   "why": "<p>A small system can export entropy to its surroundings. Its measured macrostate can also fluctuate toward lower multiplicity. For example, four independent particles in equal compartments are all on the left with probability <span class=\"fl-inline\">2^{-4}=1/16</span>. Repeatedly selecting such events for useful work requires accounting for the controller.</p>",
   "other": {
-   "A": "<p>Small stochastic decreases are observed.</p>",
+   "A": "<p>For four independent particles in two equal compartments, a fluctuation from two on each side to four on one side reduces the multiplicity of that count from six to one.</p>",
    "B": "<p>They follow the same microscopic laws.</p>",
    "D": "<p>A fluctuation is not a cyclic resource for unlimited work.</p>"
   }
@@ -464,8 +464,8 @@ Feynman.add('1-46', 'answers', {
   "page": 16,
   "why": "<p>A measurement might record only the number of molecules on the left of a partition. Exchanging the positions of two labeled molecules leaves that count unchanged. Such a macroscopic description groups many different microscopic states together and discards the distinctions within each group.</p>",
   "other": {
-   "A": "<p>No physical destruction is implied.</p>",
-   "C": "<p>Energy remains a constraint.</p>",
+   "A": "<p>Describing a gas only by its density in each cell leaves all molecules present. It omits information about their individual positions inside each cell.</p>",
+   "C": "<p>States can be grouped within a fixed nonzero energy range. The grouping discards fine distinctions while retaining the specified energy constraint.</p>",
    "D": "<p>Velocity reversal is a specific trajectory transformation, not coarse graining.</p>"
   }
  },
@@ -474,7 +474,7 @@ Feynman.add('1-46', 'answers', {
   "page": 17,
   "why": "<p>At detailed balance the number of transitions expected per unit time from <span class=\"fl-inline\">i</span> to <span class=\"fl-inline\">j</span> matches that in reverse. Subtract to obtain</p><span class=\"fl-display\">J_{ij}=p_iw_{i\\to j}-p_jw_{j\\to i}=0.</span><p>Adding the same two terms would give the total event activity, which can be large.</p>",
   "other": {
-   "A": "<p>Finite rates give finite currents.</p>",
+   "A": "<p>Two finite currents each equal to <span class=\"fl-inline\">J</span> give activity <span class=\"fl-inline\">2J</span> and directed current <span class=\"fl-inline\">J-J=0</span>. Equal opposing flows cancel in the difference.</p>",
    "B": "<p>No direction is favored at equilibrium.</p>",
    "C": "<p>The reverse direction is not favored either.</p>"
   }
