@@ -305,7 +305,7 @@ Feynman.add('1-37', 'answers', {
   "why": "<p>The scattered photon becomes correlated with slit location. If the two photon states are distinguishable, ignoring them removes the electron cross term.</p><p>Path-correlated records are the physical criterion.</p>",
   "other": {
    "A": "<p>The electron remains detectable at the screen.</p>",
-   "B": "<p><i>h</i> is unchanged.</p>",
+   "B": "<p>The scattered photon changes the joint state of electron and marker. Planck's constant has the same value in both arrangements.</p>",
    "D": "<p>Slits can remain physically open while coherence is lost.</p>"
   }
  },
@@ -375,8 +375,8 @@ Feynman.add('1-37', 'answers', {
   "why": "<p>Normalize each subset to mean intensity one. The tagged subset is flat, while an ideal untagged subset varies as <span class=\"fl-inline\">1+\\cos\\delta</span>. Mixing before selecting any events gives</p><span class=\"fl-display\">I=0.70+0.30(1+\\cos\\delta).</span><p>The maximum and minimum are <span class=\"fl-inline\">1.30</span> and <span class=\"fl-inline\">0.70</span>. The visibility is therefore <span class=\"fl-inline\">(1.30-0.70)/(1.30+0.70)=0.30</span>. Incomplete coherence within the untagged subset lowers it further.</p>",
   "other": {
    "A": "<p>The incoherent majority prevents full unconditioned visibility.</p>",
-   "B": "<p>It confuses tagged fraction with coherent fraction.</p>",
-   "C": "<p>It introduces an extra factor of ten.</p>"
+   "B": "<p>The <span class=\"fl-inline\">70\\%</span> tagged population supplies a flat background here. Only the untagged part can supply a phase-dependent term.</p>",
+   "C": "<p>A visibility of <span class=\"fl-inline\">0.03</span> would require losing another factor of ten in the fringe amplitude. With equal means and perfect coherence in the untagged subset, its full <span class=\"fl-inline\">0.30</span> weight can modulate the signal.</p>"
   }
  },
  "MCQ-39": {

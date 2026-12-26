@@ -194,9 +194,9 @@ Feynman.add('1-36', 'answers', {
   "page": 11,
   "why": "<p>In the thin-lens model a shorter positive focal length means stronger convergence. Take the reciprocal of the focal length in meters to obtain the power in diopters.</p><span class=\"fl-display\">P=1/0.020=50\\,\\mathrm m^{-1}=50\\,\\mathrm D.</span><p>As a check, a lens of twice that focal length would have half this power.</p>",
   "other": {
-   "B": "<p>It repeats focal length rather than optical power.</p>",
-   "C": "<p>It is not the reciprocal of <i>0.020</i>.</p>",
-   "D": "<p>It introduces an extra factor of ten.</p>"
+   "B": "<p>This copies the focal length in meters. Optical power counts reciprocal meters.</p>",
+   "C": "<p>A power of <span class=\"fl-inline\">20\\ \\mathrm D</span> would give <span class=\"fl-inline\">f=1/20=0.050\\ \\mathrm m</span>, longer than the stated focal length.</p>",
+   "D": "<p>A <span class=\"fl-inline\">500\\ \\mathrm D</span> lens focuses parallel rays at <span class=\"fl-inline\">1/500=0.002\\ \\mathrm m</span>. The given focal length is ten times that distance.</p>"
   }
  },
  "MCQ-21": {
