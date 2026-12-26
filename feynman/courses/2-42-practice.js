@@ -163,7 +163,7 @@ Feynman.add('2-42', 'practice', {
    "choices": [
     "Exactly <i>g</i> downward.",
     "Zero proper acceleration.",
-    "Infinite acceleration.",
+    "A reading that grows with time spent falling.",
     "The coordinate speed."
    ],
    "section": "5"

@@ -82,42 +82,82 @@ Feynman.add('2-42', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A clock accumulates the interval along its own timelike path. With the convention <span class=\"fl-inline\">ds^2&gt;0</span> for a timelike displacement, the elapsed time is <span class=\"fl-inline\">\\int ds/c</span>. Observers may describe the path using different coordinates but agree on this clock reading.</p>"
+  "why": "<p>A clock accumulates the interval along its own timelike path. With the convention <span class=\"fl-inline\">ds^2&gt;0</span> for a timelike displacement, the elapsed time is <span class=\"fl-inline\">\\int ds/c</span>. Observers may describe the path using different coordinates but agree on this clock reading.</p>",
+  "other": {
+   "A": "<p>Clocks on different paths between the same events can accumulate different intervals. No universal time coordinate reproduces all of their readings.</p>",
+   "B": "<p>A massive clock follows a timelike path. A spacelike separation has no rest frame in which the two events occur at the same place.</p>",
+   "C": "<p>A light ray has a null tangent and no rest frame. The clock definition requires a timelike path.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>In Cartesian inertial coordinates with signature <span class=\"fl-inline\">(+---)</span> the time term is positive and each spatial square enters negatively. Here <span class=\"fl-inline\">d\\mathbf x^2=dx^2+dy^2+dz^2</span>. A light ray with <span class=\"fl-inline\">|d\\mathbf x|=c\\,dt</span> provides a check because the terms then cancel.</p>"
+  "why": "<p>In Cartesian inertial coordinates with signature <span class=\"fl-inline\">(+---)</span> the time term is positive and each spatial square enters negatively. Here <span class=\"fl-inline\">d\\mathbf x^2=dx^2+dy^2+dz^2</span>. A light ray with <span class=\"fl-inline\">|d\\mathbf x|=c\\,dt</span> provides a check because the terms then cancel.</p>",
+  "other": {
+   "B": "<p>With positive squares throughout, a nontrivial light displacement could never have zero interval.</p>",
+   "C": "<p>This expression uses the opposite overall metric signature. It gives a negative interval squared for a clock at rest under the stated definition of <span class=\"fl-inline\">ds^2</span>.</p>",
+   "D": "<p>A stationary clock with <span class=\"fl-inline\">dt\\ne0</span> has <span class=\"fl-inline\">ds^2=c^2dt^2</span>. Only null displacements have the stated zero interval.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 8,
-  "why": "<p>In a local inertial frame a ray in vacuum has speed <span class=\"fl-inline\">c</span>. Its spatial interval squared is <span class=\"fl-inline\">c^2dt^2</span>, exactly canceling the time term. The invariant interval is zero along the ray, a statement that carries over to curved spacetime locally.</p>"
+  "why": "<p>In a local inertial frame a ray in vacuum has speed <span class=\"fl-inline\">c</span>. Its spatial interval squared is <span class=\"fl-inline\">c^2dt^2</span>, exactly canceling the time term. The invariant interval is zero along the ray, a statement that carries over to curved spacetime locally.</p>",
+  "other": {
+   "A": "<p>A timelike displacement can describe a massive observer moving below light speed. A vacuum light ray lies on the boundary of that region.</p>",
+   "C": "<p>A spacelike separation would have spatial distance greater than <span class=\"fl-inline\">c\\,dt</span> in a local inertial frame. Light gives equality.</p>",
+   "D": "<p>The ray follows a well-defined null path. Zero interval between neighboring events along it does not make them the same event.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Even the flat Euclidean plane has metric <span class=\"fl-inline\">ds^2=dr^2+r^2d\\theta^2</span> in polar coordinates. A fixed angular increment spans more distance at larger radius. Its metric coefficient varies without any intrinsic curvature.</p>"
+  "why": "<p>Even the flat Euclidean plane has metric <span class=\"fl-inline\">ds^2=dr^2+r^2d\\theta^2</span> in polar coordinates. A fixed angular increment spans more distance at larger radius. Its metric coefficient varies without any intrinsic curvature.</p>",
+  "other": {
+   "A": "<p>A varying metric coefficient may describe only a changing coordinate scale. Geodesic or curvature measurements are needed to determine intrinsic curvature.</p>",
+   "B": "<p>Pressure is unnecessary for this coordinate question. Even empty Minkowski spacetime can be described with a radial coordinate and angular scale factors.</p>",
+   "D": "<p>Components depend on the coordinate basis. The scalar interval computed from them and the matching coordinate increments is invariant.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Choose freely falling coordinates near one event. There the metric has its special-relativistic form and its first derivatives vanish. Nongravitational experiments confined sufficiently close to that event agree with local inertial physics, up to effects from finite extent and duration.</p>"
+  "why": "<p>Choose freely falling coordinates near one event. There the metric has its special-relativistic form and its first derivatives vanish. Nongravitational experiments confined sufficiently close to that event agree with local inertial physics, up to effects from finite extent and duration.</p>",
+  "other": {
+   "A": "<p>A local choice of coordinates can remove the connection at a point. A finite region can still exhibit tidal acceleration between separated free bodies.</p>",
+   "C": "<p>Keeping a laboratory at fixed height above Earth requires a support force. An accelerometer attached to that laboratory can register it.</p>",
+   "D": "<p>The equivalence argument concerns sufficiently local experiments. Curvature can produce a measurable relative acceleration over a finite separation.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 9,
-  "why": "<p>An ideal accelerometer measures the support or thrust needed to make its proof mass depart from a geodesic. During free fall the casing and proof mass follow the same local motion. Their relative deflection and the proper acceleration are zero.</p>"
+  "why": "<p>An ideal accelerometer measures the support or thrust needed to make its proof mass depart from a geodesic. During free fall the casing and proof mass follow the same local motion. Their relative deflection and the proper acceleration are zero.</p>",
+  "other": {
+   "A": "<p>Downward acceleration relative to a ground-based coordinate system is compatible with a zero accelerometer reading in the falling laboratory.</p>",
+   "C": "<p>Free fall requires no supporting force on the proof mass. A large coordinate acceleration need not produce any change in the spring holding it.</p>",
+   "D": "<p>A local accelerometer compares the motion of the case with a free proof mass. It cannot determine a velocity relative to an arbitrarily chosen coordinate grid.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 10,
-  "why": "<p>For a clock at rest in a weak static field, <span class=\"fl-inline\">d\\tau/dt\\simeq1+\\Phi/c^2</span> in the usual weak-field coordinates. A less negative potential gives more proper time per common coordinate interval. Only the potential difference enters the rate comparison.</p>"
+  "why": "<p>For a clock at rest in a weak static field, <span class=\"fl-inline\">d\\tau/dt\\simeq1+\\Phi/c^2</span> in the usual weak-field coordinates. A less negative potential gives more proper time per common coordinate interval. Only the potential difference enters the rate comparison.</p>",
+  "other": {
+   "A": "<p>The lower clock has smaller <span class=\"fl-inline\">\\Phi</span> and hence a smaller value of <span class=\"fl-inline\">1+\\Phi/c^2</span>. It accumulates less proper time in the specified comparison.</p>",
+   "B": "<p>Making the clocks identical removes differences from their construction. Their stationary worldlines still have different metric time factors.</p>",
+   "C": "<p>For ideal test clocks the rate formula contains no case mass. The potential and state of motion govern this comparison.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Compare successive wave crests. The upper clock runs faster in a common static time coordinate, so a fixed separation of crests in that coordinate corresponds to a longer local proper period upstairs. The received frequency is lower than the locally measured emission frequency.</p>"
+  "why": "<p>Compare successive wave crests. The upper clock runs faster in a common static time coordinate, so a fixed separation of crests in that coordinate corresponds to a longer local proper period upstairs. The received frequency is lower than the locally measured emission frequency.</p>",
+  "other": {
+   "A": "<p>A blueshift would mean more cycles per unit local time. With the upper clock accumulating more proper time between crests, the count per second falls.</p>",
+   "B": "<p>Time independence conserves the coordinate frequency in a static field. The two stationary observers use different proper-time increments.</p>",
+   "D": "<p>A finite weak potential difference produces a small fractional shift. The receiver continues to count successive crests at a positive rate.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "D",
