@@ -632,21 +632,21 @@ Feynman.add('1-32', 'practice', {
    "id": "FRQ-05",
    "page": 19,
    "title": "Harmonic charge and notation",
-   "prompt": "<p>A charge oscillates as <i>x=x<sub>0</sub>cosω t</i>.</p><p><b>(a)</b> <b>[3 points]</b> Derive the cycle mean square acceleration <span class=\"fl-inline\">\\langle a^2\\rangle</span> and the average radiated power.</p><p><b>(b)</b> <b>[3 points]</b> If frequency triples and displacement amplitude halves, find the power ratio.</p><p><b>(c)</b> <b>[3 points]</b> Rewrite <i>P=2e<sub>hist</sub><sup>2</sup>a<sup>2</sup>/(3c<sup>3</sup>)</i> fully in SI.</p><p><b>(d)</b> <b>[3 points]</b> Explain why the frequency scaling need not describe a fixed-input-power antenna.</p>",
+   "prompt": "<p>A nonrelativistic point charge follows <span class=\"fl-inline\">x=x_0\\cos\\omega t</span>.</p><p><b>(a) (3 points)</b> Derive the cycle mean square acceleration <span class=\"fl-inline\">\\langle a^2\\rangle</span> and the average Larmor power.</p><p><b>(b) (3 points)</b> Find the power ratio if the frequency triples and the displacement amplitude halves.</p><p><b>(c) (3 points)</b> Rewrite the historical electron formula <span class=\"fl-inline\">P=2e_{\\rm hist}^2a^2/(3c^3)</span> in SI charge units.</p><p><b>(d) (3 points)</b> Explain why this frequency scaling need not describe an antenna at fixed input power.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 19,
    "title": "Radiation-limited quality factor",
-   "prompt": "<p>Use <i>W=½mω<sub>0</sub><sup>2</sup>x<sub>0</sub> <sup>2</sup></i> and the harmonic Larmor power.</p><p><b>(a)</b> <b>[3 points]</b> Derive <i>1/Q=q<sup>2</sup>ω<sub>0</sub>/(6πε<sub>0</sub>mc<sup>3</sup>)</i>.</p><p><b>(b)</b> <b>[3 points]</b> Define <i>r<sub>e</sub></i> and derive <i>Q=3λ/(4π r<sub>e</sub>)</i> for an electron oscillator.</p><p><b>(c)</b> <b>[3 points]</b> Calculate <i>Q</i> at <i>λ=500 nm</i>.</p><p><b>(d)</b> <b>[3 points]</b> Explain why <i>r<sub>e</sub></i> is not a measured hard electron radius.</p>",
+   "prompt": "<p>A charge oscillates at <span class=\"fl-inline\">\\omega_0</span> with energy <span class=\"fl-inline\">W=\\tfrac12m\\omega_0^2x_0^2</span>. Assume weak damping due solely to radiation.</p><p><b>(a) (3 points)</b> Use the cycle-averaged Larmor power to derive <span class=\"fl-inline\">1/Q=q^2\\omega_0/(6\\pi\\epsilon_0mc^3)</span>.</p><p><b>(b) (3 points)</b> Define <span class=\"fl-inline\">r_e</span> and derive <span class=\"fl-inline\">Q=3\\lambda/(4\\pi r_e)</span> for an electron oscillator.</p><p><b>(c) (3 points)</b> Calculate <span class=\"fl-inline\">Q</span> at <span class=\"fl-inline\">\\lambda=500\\,\\mathrm{nm}</span>.</p><p><b>(d) (3 points)</b> Explain how the classical electron radius differs from a measured physical size.</p>",
    "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 19,
    "title": "Decay and linewidth",
-   "prompt": "<p>An oscillator has <i>ω<sub>0</sub>=2.00×10<sup>15</sup> rad s<sup>−1</sup></i> and <i>Q=4.00×10<sup>7</sup></i>.</p><p><b>(a)</b> <b>[3 points]</b> Find the energy and amplitude <i>1/e</i> times.</p><p><b>(b)</b> <b>[3 points]</b> Find the number of cycles in one energy lifetime.</p><p><b>(c)</b> <b>[3 points]</b> Estimate angular-frequency and ordinary-frequency linewidths.</p><p><b>(d)</b> <b>[3 points]</b> State two width-convention or real-system qualifications.</p>",
+   "prompt": "<p>A weakly damped oscillator has <span class=\"fl-inline\">\\omega_0=2.00\\times10^{15}\\,\\mathrm{rad/s}</span> and <span class=\"fl-inline\">Q=4.00\\times10^7</span>.</p><p><b>(a) (3 points)</b> Find the energy and amplitude <span class=\"fl-inline\">1/e</span> times.</p><p><b>(b) (3 points)</b> Find the number of cycles in one energy lifetime.</p><p><b>(c) (3 points)</b> Estimate the power linewidth at half maximum in angular and ordinary frequency.</p><p><b>(d) (3 points)</b> Give one caution about width conventions and one effect that can broaden a real spectral line.</p>",
    "section": "3"
   },
   {
