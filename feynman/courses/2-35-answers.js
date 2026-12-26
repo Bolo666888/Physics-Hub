@@ -2,42 +2,82 @@ Feynman.add('2-35', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>For a fixed <span class=\"fl-inline\">j</span>, projections run from <span class=\"fl-inline\">-j</span> to <span class=\"fl-inline\">+j</span> in unit steps. At <span class=\"fl-inline\">j=2</span> the five labels are <span class=\"fl-inline\">-2,-1,0,1,2</span>. Multiply each by <span class=\"fl-inline\">\\hbar</span> for the corresponding measured angular momentum.</p>"
+  "why": "<p>For a fixed <span class=\"fl-inline\">j</span>, projections run from <span class=\"fl-inline\">-j</span> to <span class=\"fl-inline\">+j</span> in unit steps. At <span class=\"fl-inline\">j=2</span> the five labels are <span class=\"fl-inline\">-2,-1,0,1,2</span>. Multiply each by <span class=\"fl-inline\">\\hbar</span> for the corresponding measured angular momentum.</p>",
+  "other": {
+   "A": "<p>This counts up to the maximum positive projection label. The state can also give negative projections or zero.</p>",
+   "B": "<p>There are four unit steps between the lowest and highest labels. Counting both endpoints gives one more value.</p>",
+   "C": "<p>The direction of a measuring device can vary continuously. Along the specified axis the measured component has a discrete spectrum.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The interaction energy of a permanent magnetic dipole is <span class=\"fl-inline\">U=-\\boldsymbol\\mu\\cdot\\mathbf B</span>. With the field along the chosen <span class=\"fl-inline\">z</span> axis the dot product selects only <span class=\"fl-inline\">\\mu_z</span>. For positive <span class=\"fl-inline\">B</span> a larger positive projection means lower energy.</p>"
+  "why": "<p>The interaction energy of a permanent magnetic dipole is <span class=\"fl-inline\">U=-\\boldsymbol\\mu\\cdot\\mathbf B</span>. With the field along the chosen <span class=\"fl-inline\">z</span> axis the dot product selects only <span class=\"fl-inline\">\\mu_z</span>. For positive <span class=\"fl-inline\">B</span> a larger positive projection means lower energy.</p>",
+  "other": {
+   "B": "<p>A moment pointing along a positive field has the lowest interaction energy. This sign would instead raise its energy.</p>",
+   "C": "<p>The interaction vanishes with the field. Dividing by field also gives units different from energy.</p>",
+   "D": "<p>A fixed moment gives a linear shift in field. Quadratic energy terms can arise when the moment itself responds to the field.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>The electron convention gives <span class=\"fl-inline\">\\boldsymbol\\mu_s=-g_s\\mu_B\\mathbf S/\\hbar</span> with <span class=\"fl-inline\">g_s&gt;0</span>. The minus sign traces the negative electron charge. A positive spin projection then corresponds to a negative contribution to the magnetic moment.</p>"
+  "why": "<p>The electron convention gives <span class=\"fl-inline\">\\boldsymbol\\mu_s=-g_s\\mu_B\\mathbf S/\\hbar</span> with <span class=\"fl-inline\">g_s&gt;0</span>. The minus sign traces the negative electron charge. A positive spin projection then corresponds to a negative contribution to the magnetic moment.</p>",
+  "other": {
+   "A": "<p>A projection of angular momentum has a sign relative to the selected axis. Reversing the projection reverses the electron spin moment.</p>",
+   "B": "<p>The electron spin magnetic moment is a negative scalar multiple of the spin. A torque can be perpendicular to both spin and field.</p>",
+   "D": "<p>A gradient changes the force on a moment. The negative charge already fixes the sign of the spin coupling in a uniform field.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>For a beam following a definite moment projection, the potential is <span class=\"fl-inline\">U(z)\\simeq-\\mu_z B_z(z)</span>. Taking its negative derivative gives <span class=\"fl-inline\">F_z=\\mu_z\\partial_z B_z</span>. A uniform field can split energy levels but cannot translate the beam by this mechanism.</p>"
+  "why": "<p>For a beam following a definite moment projection, the potential is <span class=\"fl-inline\">U(z)\\simeq-\\mu_z B_z(z)</span>. Taking its negative derivative gives <span class=\"fl-inline\">F_z=\\mu_z\\partial_z B_z</span>. A uniform field can split energy levels but cannot translate the beam by this mechanism.</p>",
+  "other": {
+   "A": "<p>A large uniform field can separate magnetic energies while keeping each energy independent of position. That gives no spatial deflection.</p>",
+   "B": "<p>A field can remain constant in time and still have zero gradient. The force depends on spatial variation.</p>",
+   "D": "<p>The beam direction alone sets no energy gradient. The field component along the moment must vary with position.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The net electric charge of a neutral atom vanishes, so the large ordinary center-of-mass force <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> is suppressed. The atom can still have a magnetic moment from internal electronic or nuclear motion and respond to a field gradient.</p>"
+  "why": "<p>The net electric charge of a neutral atom vanishes, so the large ordinary center-of-mass force <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> is suppressed. The atom can still have a magnetic moment from internal electronic or nuclear motion and respond to a field gradient.</p>",
+  "other": {
+   "B": "<p>Cancellation of positive and negative electric charges still permits an unpaired electron spin to produce a magnetic moment.</p>",
+   "C": "<p>A neutral atom with a magnetic moment can feel the force from a field gradient. This sensitivity enables the measurement.</p>",
+   "D": "<p>Net charge and total angular momentum are independent properties. Neutral atoms can occupy different angular momentum multiplets.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>For <span class=\"fl-inline\">j=1/2</span>, the two projections <span class=\"fl-inline\">m=\\pm1/2</span> give opposite magnetic forces when <span class=\"fl-inline\">\\mu_z</span> is proportional to <span class=\"fl-inline\">m</span>. An ideal analyzer separates these two possible paths. The input preparation determines their intensities.</p>"
+  "why": "<p>For <span class=\"fl-inline\">j=1/2</span>, the two projections <span class=\"fl-inline\">m=\\pm1/2</span> give opposite magnetic forces when <span class=\"fl-inline\">\\mu_z</span> is proportional to <span class=\"fl-inline\">m</span>. An ideal analyzer separates these two possible paths. The input preparation determines their intensities.</p>",
+  "other": {
+   "A": "<p>A spin-half multiplet has no zero projection along the analyzer axis. The given nonzero coupling resolves the two forces.</p>",
+   "C": "<p>A triplet with an undeflected central component is characteristic of <span class=\"fl-inline\">j=1</span> under the same ideal conditions.</p>",
+   "D": "<p>Unpolarized means equal populations in the two projection channels. It does not replace their discrete values by a continuum.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The first gradient magnet gives different transverse impulses to different magnetic projections. Slits and a second analyzing region can then convert a change of internal state in the radiofrequency region into a change in detected beam intensity.</p>"
+  "why": "<p>The first gradient magnet gives different transverse impulses to different magnetic projections. Slits and a second analyzing region can then convert a change of internal state in the radiofrequency region into a change in detected beam intensity.</p>",
+  "other": {
+   "B": "<p>An oscillating field in the central region supplies the transition energy. The first static magnet sorts trajectories.</p>",
+   "C": "<p>A uniform field alone cannot distinguish trajectories by force. The first stage requires a spatial gradient.</p>",
+   "D": "<p>The first magnet acts on the moment of each atom in flight. Curie's law describes a thermal ensemble's weak-field magnetization.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 6,
-  "why": "<p>A sinusoidal drive can accumulate transition amplitude when its phase tracks the relative phase of the two states. The latter advances at <span class=\"fl-inline\">\\Delta E/\\hbar</span>. Thus <span class=\"fl-inline\">\\hbar\\omega=\\Delta E</span>, or equivalently <span class=\"fl-inline\">hf=\\Delta E</span> for ordinary frequency.</p>"
+  "why": "<p>A sinusoidal drive can accumulate transition amplitude when its phase tracks the relative phase of the two states. The latter advances at <span class=\"fl-inline\">\\Delta E/\\hbar</span>. Thus <span class=\"fl-inline\">\\hbar\\omega=\\Delta E</span>, or equivalently <span class=\"fl-inline\">hf=\\Delta E</span> for ordinary frequency.</p>",
+  "other": {
+   "A": "<p>An energy divided by an action has angular frequency units. Multiplying by an action gives the wrong dimensions.</p>",
+   "B": "<p>The photon energy grows with angular frequency. This ratio would decrease and has the wrong energy units.</p>",
+   "C": "<p>The two states are separated by a positive energy. A static drive has no oscillatory quantum matching that gap.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "C",

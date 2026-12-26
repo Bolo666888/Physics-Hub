@@ -3,7 +3,7 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>A system has <i>j=2</i>. How many allowed <i>J<sub>z</sub></i> outcomes exist?</p>",
+   "prompt": "<p>For a system with total angular momentum quantum number <span class=\"fl-inline\">j=2</span>, how many distinct <span class=\"fl-inline\">J_z</span> outcomes are allowed?</p>",
    "choices": [
     "Two.",
     "Four.",
@@ -15,12 +15,12 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What is the first-order interaction energy of a fixed moment component in a field along <i>z</i>?</p>",
+   "prompt": "<p>A fixed magnetic moment has component <span class=\"fl-inline\">\\mu_z</span> in a field <span class=\"fl-inline\">\\mathbf B=B\\hat{\\mathbf z}</span>. What is its first-order interaction energy?</p>",
    "choices": [
-    "<i>U=-μ<sub>z</sub>B</i>.",
-    "<i>U=+μ<sub>z</sub>B</i>.",
-    "<i>U=-μ<sub>z</sub>/B</i>.",
-    "<i>U=μ<sub>z</sub>B<sup>2</sup></i>."
+    "<span class=\"fl-inline\">U=-\\mu_z B</span>",
+    "<span class=\"fl-inline\">U=+\\mu_z B</span>",
+    "<span class=\"fl-inline\">U=-\\mu_z/B</span>",
+    "<span class=\"fl-inline\">U=\\mu_z B^2</span>"
    ],
    "section": "1"
   },
@@ -41,9 +41,9 @@ Feynman.add('2-35', 'practice', {
    "page": 4,
    "prompt": "<p>In a Stern–Gerlach beam with local quantization axis near <span class=\"fl-inline\">z</span> and fixed <span class=\"fl-inline\">\\mu_z\\ne0</span>, which feature of the field produces deflection along <span class=\"fl-inline\">z</span>?</p>",
    "choices": [
-    "A large uniform <i>B<sub>z</sub></i> only.",
+    "A large uniform <span class=\"fl-inline\">B_z</span> alone.",
     "A time-independent field only.",
-    "A nonzero <i>∂ B<sub>z</sub>/∂ z</i>.",
+    "A nonzero <span class=\"fl-inline\">\\partial B_z/\\partial z</span>.",
     "A field parallel to beam velocity only."
    ],
    "section": "2"
@@ -89,10 +89,10 @@ Feynman.add('2-35', 'practice', {
    "page": 5,
    "prompt": "<p>Which relation gives the Rabi molecular-beam resonance condition for two states separated by energy <span class=\"fl-inline\">\\Delta E&gt;0</span> and a weak drive of angular frequency <span class=\"fl-inline\">\\omega</span>?</p>",
    "choices": [
-    "<i>ω=Δ E</i>ℏ.",
-    "ℏ<i>/ω=Δ E</i>.",
-    "<i>ω=0</i> for every field.",
-    "ℏ<i>ω=Δ E</i>."
+    "<span class=\"fl-inline\">\\omega=\\Delta E\\,\\hbar</span>",
+    "<span class=\"fl-inline\">\\hbar/\\omega=\\Delta E</span>",
+    "<span class=\"fl-inline\">\\omega=0</span> for every field.",
+    "<span class=\"fl-inline\">\\hbar\\omega=\\Delta E</span>"
    ],
    "section": "3"
   },
