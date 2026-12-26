@@ -74,9 +74,9 @@ Feynman.add('3-09', 'answers', {
   "page": 5,
   "why": "<p>The two rotating pieces of <span class=\"fl-inline\">2E_d\\cos\\omega t</span> each have amplitude <span class=\"fl-inline\">E_d</span>. Matching the retained coupling to the conventional Rabi Hamiltonian gives</p><span class=\"fl-display\">\\mu E_d=\\frac{\\hbar\\Omega}{2},\\quad\\Omega=\\frac{2\\mu E_d}{\\hbar}.</span>",
   "other": {
-   "A": "<p>With this field definition <span class=\"fl-inline\">\\mu E_d/\\hbar</span> is the coefficient of a rotating amplitude equation, equal to half the Rabi angular frequency.</p>",
-   "B": "<p>This is the bare molecular frequency, not the drive strength.</p>",
-   "C": "<p>Rabi rate is linear in field amplitude.</p>"
+   "A": "<p>This is the off-diagonal element in frequency units. The convention in the question designates that element as <span class=\"fl-inline\">\\Omega/2</span>.</p>",
+   "B": "<p>This is the angular frequency of the undriven inversion line. Reducing the field amplitude slows the Rabi oscillations while leaving that line unchanged.</p>",
+   "C": "<p>The real sinusoid divides into two rotating components. Taking the entire peak field as the amplitude of the retained component doubles the coupling.</p>"
   }
  },
  "MCQ-09": {
@@ -84,9 +84,9 @@ Feynman.add('3-09', 'answers', {
   "page": 5,
   "why": "<p>Multiplying the raising phase by the negative-frequency drive term gives <span class=\"fl-inline\">e^{i\\omega_0t}e^{-i\\omega t}=e^{-i\\Delta t}</span>. Thus <span class=\"fl-inline\">\\Delta=\\omega-\\omega_0</span> is positive for a drive above resonance.</p>",
   "other": {
-   "B": "<p>The sum labels the rapidly rotating counter-rotating term.</p>",
-   "C": "<p>Both <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">\\mu E_d</span> have units of energy. Their difference is neither an angular frequency nor the mismatch between drive and transition.</p>",
-   "D": "<p>A product has wrong units.</p>"
+   "B": "<p>Multiplying the raising phase by the positive-frequency exponential gives a rapid oscillation at the sum. The retained term uses the other exponential.</p>",
+   "C": "<p>This sign would fit a raising term written with <span class=\"fl-inline\">e^{+i\\Delta t}</span>. The specified negative exponent fixes the sign here.</p>",
+   "D": "<p>The magnitude gives a beat rate, but it loses the direction in which the phase winds below resonance.</p>"
   }
  },
  "MCQ-10": {
@@ -94,9 +94,9 @@ Feynman.add('3-09', 'answers', {
   "page": 6,
   "why": "<p>In the interaction picture the drive produces factors <span class=\"fl-inline\">e^{-i\\Delta t}</span> and <span class=\"fl-inline\">e^{i(\\omega+\\omega_0)t}</span>. With weak near-resonant driving the second rapidly averages over many cycles while the first builds amplitude over a longer time.</p>",
   "other": {
-   "A": "<p>Slow terms accumulate coherently.</p>",
-   "B": "<p>Removing all coupling removes the transition.</p>",
-   "C": "<p>The gap is required to define resonance.</p>"
+   "A": "<p>For small detuning the phase changes little in one drive period, so successive contributions build up over many periods.</p>",
+   "B": "<p>The off-diagonal term contains a slow component that transfers population. Removing it would also remove the resonant response.</p>",
+   "C": "<p>Transforming to the interaction picture uses the gap to set the free phase rate. The gap still determines which part of the field varies slowly in that frame.</p>"
   }
  },
  "MCQ-11": {
@@ -104,9 +104,9 @@ Feynman.add('3-09', 'answers', {
   "page": 6,
   "why": "<p>In the resonant rotating frame choose the drive phase so <span class=\"fl-inline\">H_{\\rm eff}=\\hbar\\Omega\\sigma_x/2</span>. Since <span class=\"fl-inline\">\\sigma_x^2=I</span>, the state initially in the lower level <span class=\"fl-inline\">|l\\rangle</span> evolves to</p><span class=\"fl-display\">\\cos(\\Omega t/2)|l\\rangle-i\\sin(\\Omega t/2)|u\\rangle.</span><p>The upper population is the squared modulus of the second coefficient.</p>",
   "other": {
-   "B": "<p>This loses the two-level rotation half-angle.</p>",
-   "C": "<p>Closed coherent driving is not irreversible exponential loss.</p>",
-   "D": "<p>The early rise is quadratic, <span class=\"fl-inline\">P\\simeq(\\Omega t/2)^2</span>. A linear law also fails the probability bound at large time.</p>"
+   "B": "<p>This would return the entire population at pulse area <span class=\"fl-inline\">\\pi</span>, precisely where the stated coupling gives complete transfer.</p>",
+   "C": "<p>This starts at one because it measures survival in the initial lower state.</p>",
+   "D": "<p>This is a signed amplitude factor. Taking the squared magnitude gives a probability even after the sine becomes negative.</p>"
   }
  },
  "MCQ-12": {
@@ -114,9 +114,9 @@ Feynman.add('3-09', 'answers', {
   "page": 6,
   "why": "<p>For pulse area <span class=\"fl-inline\">\\theta=\\int\\Omega(t)\\,dt</span> and fixed drive phase, the two amplitude magnitudes are <span class=\"fl-inline\">|\\cos(\\theta/2)|</span> and <span class=\"fl-inline\">|\\sin(\\theta/2)|</span>. When <span class=\"fl-inline\">\\theta=\\pi/2</span>, each is <span class=\"fl-inline\">1/\\sqrt2</span> and the drive fixes their relative phase. A second pulse can reveal the coherence.</p>",
   "other": {
-   "A": "<p>Complete transfer needs area <i>π</i>.</p>",
-   "B": "<p>A unitary pulse preserves coherence.</p>",
-   "C": "<p>Zero-area evolution would leave the state unchanged.</p>"
+   "A": "<p>Complete transfer requires <span class=\"fl-inline\">\\cos(\\theta/2)=0</span>. Its first occurrence is at pulse area <span class=\"fl-inline\">\\theta=\\pi</span>.</p>",
+   "B": "<p>A mixture would have equal populations too, but a second pulse would show no interference with the phase of the first one.</p>",
+   "C": "<p>At this pulse area the lower-state amplitude has magnitude <span class=\"fl-inline\">1/\\sqrt2</span>, reducing its population to one half.</p>"
   }
  },
  "MCQ-13": {
@@ -124,9 +124,9 @@ Feynman.add('3-09', 'answers', {
   "page": 7,
   "why": "<p>A resonant pulse of area <span class=\"fl-inline\">2\\pi</span> has transfer probability <span class=\"fl-inline\">\\sin^2\\pi=0</span> and return probability <span class=\"fl-inline\">\\cos^2\\pi=1</span>. The returning amplitude can have the opposite sign in the rotating frame.</p>",
   "other": {
-   "A": "<p>Complete transfer occurs at <i>π</i>, not <i>2π</i>.</p>",
-   "B": "<p>Unitary evolution alone does not create a mixture.</p>",
-   "C": "<p>Normalization always gives total probability one.</p>"
+   "A": "<p>The molecule reaches the upper level midway through the pulse. The second half drives the population back.</p>",
+   "B": "<p>Equal populations first occur at area <span class=\"fl-inline\">\\pi/2</span> and recur at <span class=\"fl-inline\">3\\pi/2</span>. Continuing to <span class=\"fl-inline\">2\\pi</span> restores the initial populations.</p>",
+   "C": "<p>Changing the fixed drive phase rotates the transverse axis of the state rotation. A full turn around any of these axes restores the populations.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('3-09', 'answers', {
   "page": 7,
   "why": "<p>Set <span class=\"fl-inline\">R=\\sqrt{\\Omega^2+\\Delta^2}</span>. The traceless rotating-frame matrix <span class=\"fl-inline\">K=(\\Omega\\sigma_x-\\Delta\\sigma_z)/2</span> in frequency units satisfies <span class=\"fl-inline\">K^2=R^2 I/4</span>. Its exponential has transition element</p><span class=\"fl-display\">U_{ul}=-i\\frac{\\Omega}{R}\\sin(RT/2).</span><p>Squaring gives the prefactor <span class=\"fl-inline\">\\Omega^2/R^2</span> as well as the changed oscillation frequency.</p>",
   "other": {
-   "A": "<p>No transition occurs without coupling <i>Ω</i>.</p>",
-   "C": "<p>This can exceed one and has the wrong resonance limit.</p>",
-   "D": "<p>Coherent detuning produces oscillatory cancellation, not universal exponential decay.</p>"
+   "A": "<p>The oscillation rate contains the detuning, but the rotation axis also tilts. Without the prefactor, even an arbitrarily weak detuned drive could give complete transfer.</p>",
+   "C": "<p>The transition matrix element contains the transverse coupling <span class=\"fl-inline\">\\Omega</span>. Putting <span class=\"fl-inline\">\\Delta</span> in the numerator predicts zero transfer on resonance.</p>",
+   "D": "<p>The reduction in peak height is correct. Detuning also shortens the time to the first maximum because it increases the angular frequency of oscillation.</p>"
   }
  },
  "MCQ-15": {
@@ -144,9 +144,9 @@ Feynman.add('3-09', 'answers', {
   "page": 8,
   "why": "<p>At fixed <span class=\"fl-inline\">\\Omega</span> and <span class=\"fl-inline\">\\Delta</span>, vary only the pulse length. The first maximum is at <span class=\"fl-inline\">T=\\pi/\\sqrt{\\Omega^2+\\Delta^2}</span> when the sine squared reaches one. The prefactor remains</p><span class=\"fl-display\">P_{\\max}=\\frac{\\Omega^2}{\\Omega^2+\\Delta^2}&lt;1</span><p>for nonzero detuning.</p>",
   "other": {
-   "B": "<p>This is the complementary geometric factor.</p>",
-   "C": "<p>Detuning prevents complete inversion with a simple constant pulse.</p>",
-   "D": "<p>This expression can exceed one.</p>"
+   "B": "<p>This is the minimum lower-state survival probability when the molecule starts in the lower level. The excited-state probability is its complement at that instant.</p>",
+   "C": "<p>Choosing the duration can make the oscillatory factor reach one. A constant nonzero detuning still leaves a prefactor below one.</p>",
+   "D": "<p>This gives the largest magnitude of the transition amplitude. A population measurement requires its square.</p>"
   }
  },
  "MCQ-16": {
@@ -154,9 +154,9 @@ Feynman.add('3-09', 'answers', {
   "page": 8,
   "why": "<p>For a weak rectangular pulse the amplitude is proportional to a time integral. Divide by its value at resonance to get</p><span class=\"fl-display\">\\frac1T\\int_0^T e^{-i\\Delta t}dt=e^{-ix}\\frac{\\sin x}{x},\\qquad x=\\Delta T/2.</span><p>Taking the squared modulus removes the phase. At <span class=\"fl-inline\">x=0</span> the continuous limit is one.</p>",
   "other": {
-   "A": "<p>Hyperbolic growth is not coherent phase cancellation.</p>",
-   "B": "<p>A delta function is only an infinite-time idealization.</p>",
-   "C": "<p>This grows off resonance rather than cancelling.</p>"
+   "A": "<p>This is a real amplitude factor. Its negative sidelobes cannot be transition probabilities.</p>",
+   "B": "<p>A Lorentzian describes an exponentially decaying amplitude. The sharp beginning and end of the rectangle produce exact zeros.</p>",
+   "C": "<p>This would arise from interference of two short equal contributions spaced by <span class=\"fl-inline\">T</span>. A continuous pulse includes all intervening phases.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('3-09', 'answers', {
   "page": 8,
   "why": "<p>The weak rectangular-pulse response first vanishes on either side when <span class=\"fl-inline\">|\\Delta|T/2=\\pi</span>. The angular-frequency separation of these zeros is <span class=\"fl-inline\">4\\pi/T</span>, so doubling the pulse length halves this width.</p>",
   "other": {
-   "A": "<p>This reverses time-frequency scaling.</p>",
-   "B": "<p>Finite duration cannot produce an ideal delta line.</p>",
-   "D": "<p>The absolute energy origin is irrelevant.</p>"
+   "A": "<p>At this positive detuning the phase sweeps only half a turn during the pulse. The integrated amplitude remains nonzero.</p>",
+   "B": "<p>This is the distance from resonance to one first zero. The interval in the question extends to the matching zero on the other side.</p>",
+   "D": "<p>The endpoints here would be <span class=\"fl-inline\">\\Delta=\\pm4\\pi/T</span>, the second zeros on the two sides.</p>"
   }
  },
  "MCQ-18": {
@@ -174,9 +174,9 @@ Feynman.add('3-09', 'answers', {
   "page": 9,
   "why": "<p>Two equal contributions separated by <span class=\"fl-inline\">\\tau</span> have relative phase <span class=\"fl-inline\">\\Delta\\tau</span>. When that phase reaches <span class=\"fl-inline\">\\pi</span>, they cancel. On resonance the phase stays fixed and all corresponding contributions add with the same sign.</p>",
   "other": {
-   "A": "<p>Finite pulses possess a range of frequencies.</p>",
-   "B": "<p>The drive supplies energy. Cancellation follows directly from integrating the time-dependent amplitude.</p>",
-   "C": "<p>Unitary evolution preserves norm.</p>"
+   "A": "<p>The molecular transition dipole stays finite. The zero moves when the experimenter changes the pulse duration.</p>",
+   "B": "<p>A weak pulse has <span class=\"fl-inline\">\\Omega T\\ll1</span>. The full turn here is the relative phase of detuned amplitude contributions.</p>",
+   "C": "<p>The weak-drive approximation keeps that amplitude constant to leading order. Suppressed excitation leaves the molecule in the lower state.</p>"
   }
  },
  "MCQ-19": {

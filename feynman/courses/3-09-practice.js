@@ -87,24 +87,24 @@ Feynman.add('3-09', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>For <i>E(t)=2E<sub>d</sub>cosω t</i>, what Rabi convention is used here?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">E(t)=2E_d\\cos\\omega t</span> and transition dipole <span class=\"fl-inline\">\\mu&gt;0</span>, which Rabi frequency gives a rotating-frame coupling <span class=\"fl-inline\">\\hbar\\Omega/2</span>?</p>",
    "choices": [
-    "<i>Ω=μE<sub>d</sub>/</i>ℏ",
-    "<i>Ω=2A/</i>ℏ for every drive",
-    "<i>Ω=μE<sub>d</sub><sup>2</sup>/</i>ℏ",
-    "<i>Ω=2μE<sub>d</sub>/</i>ℏ"
+    "<span class=\"fl-inline\">\\Omega=\\mu E_d/\\hbar</span>",
+    "<span class=\"fl-inline\">\\Omega=2A/\\hbar</span> independent of the drive",
+    "<span class=\"fl-inline\">\\Omega=4\\mu E_d/\\hbar</span>",
+    "<span class=\"fl-inline\">\\Omega=2\\mu E_d/\\hbar</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What detuning convention is used?</p>",
+   "prompt": "<p>In the interaction picture the slowly varying raising term is proportional to <span class=\"fl-inline\">e^{-i\\Delta t}</span>. The free raising phase is <span class=\"fl-inline\">e^{i\\omega_0t}</span>. What is <span class=\"fl-inline\">\\Delta</span> for a drive at <span class=\"fl-inline\">\\omega</span>?</p>",
    "choices": [
-    "<i>Δ=ω-ω<sub>0</sub></i>",
-    "<i>Δ=ω+ω<sub>0</sub></i>",
-    "<i>Δ=A-μE<sub>d</sub></i>",
-    "<i>Δ=ωω<sub>0</sub></i>"
+    "<span class=\"fl-inline\">\\omega-\\omega_0</span>",
+    "<span class=\"fl-inline\">\\omega+\\omega_0</span>",
+    "<span class=\"fl-inline\">\\omega_0-\\omega</span>",
+    "<span class=\"fl-inline\">|\\omega-\\omega_0|</span>"
    ],
    "section": "3"
   },
@@ -116,26 +116,26 @@ Feynman.add('3-09', 'practice', {
     "The slowly varying detuning terms.",
     "All off-diagonal dipole coupling.",
     "The unperturbed energy gap itself.",
-    "Terms oscillating near <i>ω+ω<sub>0</sub></i>."
+    "Terms oscillating near <span class=\"fl-inline\">\\omega+\\omega_0</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What is the ideal resonant transition probability from the lower state?</p>",
+   "prompt": "<p>For a resonant square pulse with Rabi angular frequency <span class=\"fl-inline\">\\Omega</span>, which ideal transition probability follows from a rotating-frame coupling <span class=\"fl-inline\">\\hbar\\Omega/2</span> and an initial lower state?</p>",
    "choices": [
-    "<i>sin<sup>2</sup>(Ω t/2)</i>",
-    "<i>sin<sup>2</sup>(Ω t)</i>",
-    "<i>e<sup>−Ω t</sup></i>",
-    "<i>Ω t</i> for all times"
+    "<span class=\"fl-inline\">\\sin^2(\\Omega t/2)</span>",
+    "<span class=\"fl-inline\">\\sin^2(\\Omega t)</span>",
+    "<span class=\"fl-inline\">\\cos^2(\\Omega t/2)</span>",
+    "<span class=\"fl-inline\">\\sin(\\Omega t/2)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>What does a resonant pulse of area <i>π/2</i> prepare from one energy eigenstate?</p>",
+   "prompt": "<p>An isolated molecule starts in its lower inversion level. What does an ideal resonant pulse of fixed phase and area <span class=\"fl-inline\">\\pi/2</span> prepare?</p>",
    "choices": [
     "A completely transferred upper state.",
     "An incoherent 50-50 mixture.",
@@ -147,12 +147,12 @@ Feynman.add('3-09', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>After a resonant pulse area <i>2π</i>, what is the population result?</p>",
+   "prompt": "<p>A molecule begins in the lower level. After a coherent resonant pulse of area <span class=\"fl-inline\">2\\pi</span>, what would a measurement of the energy populations show?</p>",
    "choices": [
-    "It remains completely transferred.",
-    "It becomes a permanent incoherent mixture.",
-    "Its total probability becomes two.",
-    "The molecule returns to its initial energy-state population."
+    "All the population in the upper level.",
+    "Equal probabilities for the two levels.",
+    "A split that depends on the fixed carrier phase.",
+    "All the population in the lower level."
    ],
    "section": "4"
   },
@@ -161,10 +161,10 @@ Feynman.add('3-09', 'practice', {
    "page": 6,
    "prompt": "<p>Starting in the lower level, which transition probability follows in the rotating-wave model for a square pulse of duration <span class=\"fl-inline\">T</span>, constant Rabi frequency <span class=\"fl-inline\">\\Omega&gt;0</span> and detuning <span class=\"fl-inline\">\\Delta</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\sin^2(\\Delta T/2)</span>",
+    "<span class=\"fl-inline\">\\sin^2\\!\\left(\\tfrac{T}{2}\\sqrt{\\Omega^2+\\Delta^2}\\right)</span>",
     "<span class=\"fl-inline\">\\dfrac{\\Omega^2}{\\Omega^2+\\Delta^2}\\sin^2\\!\\left(\\dfrac{T}{2}\\sqrt{\\Omega^2+\\Delta^2}\\right)</span>",
-    "<span class=\"fl-inline\">\\dfrac{\\Delta^2}{\\Omega^2}\\sin^2(\\Omega T)</span>",
-    "<span class=\"fl-inline\">e^{-|\\Delta|T}</span>"
+    "<span class=\"fl-inline\">\\dfrac{\\Delta^2}{\\Omega^2+\\Delta^2}\\sin^2\\!\\left(\\tfrac{T}{2}\\sqrt{\\Omega^2+\\Delta^2}\\right)</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\Omega^2}{\\Omega^2+\\Delta^2}\\sin^2(\\Omega T/2)</span>"
    ],
    "section": "5"
   },
@@ -173,10 +173,10 @@ Feynman.add('3-09', 'practice', {
    "page": 7,
    "prompt": "<p>For a single square pulse with fixed <span class=\"fl-inline\">\\Omega&gt;0</span> and fixed nonzero detuning, what is the largest transition probability as the duration varies?</p>",
    "choices": [
-    "<i>Ω<sup>2</sup>/(Ω<sup>2</sup>+Δ<sup>2</sup>)</i>",
-    "<i>Δ<sup>2</sup>/(Ω<sup>2</sup>+Δ<sup>2</sup>)</i>",
-    "Always one, regardless of coupling.",
-    "<i>Ω/|Δ|</i> with no bound"
+    "<span class=\"fl-inline\">\\Omega^2/(\\Omega^2+\\Delta^2)</span>",
+    "<span class=\"fl-inline\">\\Delta^2/(\\Omega^2+\\Delta^2)</span>",
+    "One for any nonzero coupling.",
+    "<span class=\"fl-inline\">\\Omega/\\sqrt{\\Omega^2+\\Delta^2}</span>"
    ],
    "section": "5"
   },
@@ -185,34 +185,34 @@ Feynman.add('3-09', 'practice', {
    "page": 7,
    "prompt": "<p>For a weak rectangular pulse of duration <span class=\"fl-inline\">T</span>, which normalized transition-probability envelope appears as detuning varies?</p>",
    "choices": [
-    "<i>cosh<sup>2</sup>(Δ T)</i>",
-    "<i>δ(Δ)</i> for every finite <i>T</i>",
-    "<i>1+Δ<sup>2</sup>T<sup>2</sup></i>",
-    "<i>[sin(Δ T/2)/(Δ T/2)]<sup>2</sup></i>"
+    "<span class=\"fl-inline\">\\sin(\\Delta T/2)/(\\Delta T/2)</span>",
+    "<span class=\"fl-inline\">1/[1+(\\Delta T/2)^2]</span>",
+    "<span class=\"fl-inline\">\\cos^2(\\Delta T/2)</span>",
+    "<span class=\"fl-inline\">\\left[\\sin(\\Delta T/2)/(\\Delta T/2)\\right]^2</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>How does the width of the central lobe of the weak rectangular-pulse response scale with its duration <span class=\"fl-inline\">T</span>?</p>",
+   "prompt": "<p>What is the angular-frequency separation of the two first zeros on opposite sides of the central peak for a weak rectangular pulse of duration <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
-    "Approximately as <i>T</i>.",
-    "It is exactly zero for every nonzero <i>T</i>.",
-    "Approximately as <i>1/T</i>.",
-    "It depends only on <i>E<sub>0</sub></i>, not duration."
+    "<span class=\"fl-inline\">\\pi/T</span>",
+    "<span class=\"fl-inline\">2\\pi/T</span>",
+    "<span class=\"fl-inline\">4\\pi/T</span>",
+    "<span class=\"fl-inline\">8\\pi/T</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>Why is off-resonant excitation usually suppressed?</p>",
+   "prompt": "<p>For a weak rectangular pulse, why does the first-order excitation vanish at detuning <span class=\"fl-inline\">\\Delta=2\\pi/T</span> even though the field is present for the entire time <span class=\"fl-inline\">T</span>?</p>",
    "choices": [
-    "The field contains no energy away from exact resonance.",
-    "Energy conservation is temporarily violated and then repaired.",
-    "The molecule loses normalization off resonance.",
-    "Successive amplitude contributions acquire changing phase and partly cancel."
+    "The instantaneous dipole matrix element vanishes at this detuning.",
+    "The molecule makes a complete resonant Rabi rotation.",
+    "The lower-state amplitude decays before the pulse ends.",
+    "Contributions separated by <span class=\"fl-inline\">T/2</span> cancel in pairs because their relative phase is <span class=\"fl-inline\">\\pi</span>."
    ],
    "section": "5"
   },
