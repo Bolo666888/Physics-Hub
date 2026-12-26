@@ -339,48 +339,48 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-29",
    "page": 10,
-   "prompt": "<p>Nutation is</p>",
+   "prompt": "<p>Which observed motion of a gyroscope axis is called nutation?</p>",
    "choices": [
-    "loss of all spin.",
-    "pure center-of-mass translation.",
-    "a coordinate reflection.",
-    "oscillation of the gyroscope's tilt superposed on precession."
+    "The wheel rotates about its own axle.",
+    "The axle moves around the vertical at a constant inclination.",
+    "The spin speed decreases smoothly at fixed axle direction.",
+    "The tilt angle oscillates as the axis precesses."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-30",
    "page": 11,
-   "prompt": "<p>Why can a gyroscope released with zero precession nutate?</p>",
+   "prompt": "<p>A rapidly spinning symmetric wheel with a horizontal axle is held at a pivot and released from zero precession. Why can nutation start even with negligible friction?</p>",
    "choices": [
-    "Its initial conditions do not match the steady-precession solution.",
-    "Angular momentum is not defined.",
-    "Gravity has no torque.",
-    "Its inertia tensor becomes zero."
+    "The initial motion does not include the angular velocity needed for steady precession.",
+    "The initial torque vanishes because the center of mass is level with the pivot.",
+    "The wheel already has the exact steady precession rate.",
+    "Dissipation is required to convert spin into a tilt oscillation."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-31",
    "page": 11,
-   "prompt": "<p>Frictional settling of nutation</p>",
+   "prompt": "<p>A released top’s tilt oscillations gradually shrink under weak dissipative friction. Where can their mechanical energy go?</p>",
    "choices": [
-    "conserves mechanical energy exactly.",
-    "removes angular momentum without torque.",
-    "converts mechanical energy and can reduce oscillation amplitude.",
-    "proves nutation was random noise."
+    "It must remain unchanged because the pivot does no work.",
+    "It must all increase the wheel’s spin energy.",
+    "Some can become internal energy in the bearings and surroundings.",
+    "It disappears because gravity exerts no vertical torque."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 11,
-   "prompt": "<p>During steady precession, the pivot force</p>",
+   "prompt": "<p>A top precesses steadily at rate <span class=\"fl-inline\">\\Omega</span> about a fixed pivot. Its center of mass travels on a horizontal circle of nonzero radius <span class=\"fl-inline\">\\rho</span>. Gravity and the pivot force are the only external forces. What does the pivot supply?</p>",
    "choices": [
-    "must equal weight with no horizontal component.",
-    "is always zero.",
-    "produces the gravitational torque about itself.",
-    "can include horizontal components that accelerate the center of mass."
+    "An upward force <span class=\"fl-inline\">Mg</span> alone.",
+    "An inward force <span class=\"fl-inline\">M\\Omega^2\\rho</span> alone.",
+    "An upward force <span class=\"fl-inline\">Mg</span> and an outward force <span class=\"fl-inline\">M\\Omega^2\\rho</span>.",
+    "An upward force <span class=\"fl-inline\">Mg</span> and an inward force <span class=\"fl-inline\">M\\Omega^2\\rho</span>."
    ],
    "section": "3"
   },
@@ -389,46 +389,46 @@ Feynman.add('1-20', 'practice', {
    "page": 11,
    "prompt": "<p>A rigid rotor about a fixed point experiences a nonzero torque perpendicular to its nonzero angular momentum. Which statement is correct?</p>",
    "choices": [
-    "It must increase spin energy.",
+    "It must increase the rotational kinetic energy.",
     "It can have zero power while redirecting angular momentum.",
-    "It cannot change motion.",
-    "It makes <b><i>L</i></b><i>∥</i><b><i>τ</i></b>."
+    "It leaves the entire angular momentum vector unchanged.",
+    "It must have zero power for every inertia tensor."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 11,
-   "prompt": "<p>The simple <i>Ω=Mgd/L</i> result is least reliable when</p>",
+   "prompt": "<p>A student uses <span class=\"fl-inline\">\\Omega\\simeq Mgd/L</span> for a supported wheel. Which observation most directly undermines the assumptions of this approximation?</p>",
    "choices": [
-    "spin is rapid and precession slow.",
-    "the wheel is nearly symmetric.",
-    "precession is comparable to spin and nutation is large.",
-    "the pivot is approximately fixed."
+    "The axle angle is constant to the precision of the measurement.",
+    "The spin frequency exceeds the precession frequency by a factor of 100.",
+    "The precession rate is comparable to the spin rate and the tilt oscillates substantially.",
+    "The center of mass moves in a horizontal circle around the pivot."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 12,
-   "prompt": "<p>Reversing <b><i>L</i></b> while holding <b><i>τ</i></b> fixed requires, in <b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>,</p>",
+   "prompt": "<p>For a fixed nonzero <span class=\"fl-inline\">\\mathbf L</span> and <span class=\"fl-inline\">\\boldsymbol\\tau\\perp\\mathbf L</span>, the equation <span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\Omega\\times\\mathbf L</span> determines which part of <span class=\"fl-inline\">\\boldsymbol\\Omega</span>? How does that part respond if <span class=\"fl-inline\">\\mathbf L</span> reverses at fixed torque?</p>",
    "choices": [
-    "reversing <b><i>Ω</i></b>.",
-    "doubling mass only.",
-    "setting <b><i>Ω</i></b><i>=</i><b><i>0</i></b>.",
-    "changing the right-hand rule."
+    "Its perpendicular part is determined and reverses.",
+    "Its parallel part is determined and reverses.",
+    "Its perpendicular part is determined and stays fixed.",
+    "All three components are uniquely determined."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 12,
-   "prompt": "<p>Which claim about bicycles is best?</p>",
+   "prompt": "<p>In a model of a rolling bicycle, counter-rotating rotors cancel the wheels’ net spin angular momentum. What can one conclude about stability from that cancellation alone?</p>",
    "choices": [
-    "Wheel gyroscopic effects are the sole source of stability.",
-    "Gyroscopes are irrelevant to steering.",
-    "A bicycle cannot balance without large wheel angular momentum.",
-    "Gyroscopic effects matter, but steering geometry, mass distribution, contact forces, and control also matter."
+    "The bicycle must fall because a spinning wheel is the only possible restoring mechanism.",
+    "The bicycle must stay upright at any speed.",
+    "Steering geometry no longer enters the balance equations.",
+    "Stability still depends on steering geometry, mass distribution, ground forces and control."
    ],
    "section": "3"
   },
@@ -579,12 +579,12 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-49",
    "page": 14,
-   "prompt": "<p>A measured precession rate oscillates in phase with tilt. The most physics-based first hypothesis is</p>",
+   "prompt": "<p>Repeated measurements show a small oscillation of the precession rate synchronized with a periodic change in tilt. What motion should be included first when fitting the data?</p>",
    "choices": [
-    "torque has ceased to exist.",
-    "every sensor is broken.",
-    "the inertia tensor is scalar.",
-    "nutation is superposed on precession."
+    "Uniform precession with one new constant value of the rate.",
+    "A steadily decreasing spin speed with the tilt held fixed.",
+    "A constant offset in the angle sensor.",
+    "Nutation superposed on the average precession."
    ],
    "section": "3"
   },

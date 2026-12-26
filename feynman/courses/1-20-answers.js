@@ -282,31 +282,31 @@ Feynman.add('1-20', 'answers', {
  "MCQ-29": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Tilt angle oscillates while the axis also precesses.</p><p><b>Reasoning checkpoint:</b> Separate spin, precession azimuth, and nutation tilt.</p>",
+  "why": "<p>Track the axle using its angle <span class=\"fl-inline\">\\theta</span> from the vertical and its azimuth <span class=\"fl-inline\">\\phi</span>. During ideal steady precession <span class=\"fl-inline\">\\theta</span> stays fixed while <span class=\"fl-inline\">\\phi</span> advances. A variation such as</p><span class=\"fl-display\">\\theta(t)=\\theta_0+\\epsilon\\cos(\\nu t)</span><p>adds a periodic change of tilt, called nutation. It can be much faster than the average precession.</p>",
   "other": {
-   "A": "<p>Spin can persist during nutation.</p>",
-   "B": "<p>Nutation is an orientation oscillation.</p>",
-   "C": "<p>It is physical motion, not a coordinate transformation.</p>"
+   "A": "<p>Rotation of the wheel relative to the axle is spin. It can occur with no change in the direction of the axle.</p>",
+   "B": "<p>A steady sweep at constant inclination is pure precession of the axis.</p>",
+   "C": "<p>Spin decay changes how fast the rotor turns. It need not create any tilt oscillation.</p>"
   }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 10,
-  "why": "<p>A held-and-released top lacks the precession velocity required by the steady solution, exciting transients.</p><p><b>Reasoning checkpoint:</b> Steady precession is one special initial-condition family.</p>",
+  "why": "<p>Steady motion at fixed nonvertical tilt needs a transverse rate of change of angular momentum <span class=\"fl-inline\">\\boldsymbol\\Omega\\times\\mathbf L</span> that matches gravity’s torque. A release from zero precession cannot meet that steady condition immediately. The axis starts to change tilt, and the mismatch can persist as an oscillation.</p>",
   "other": {
-   "B": "<p>Angular momentum remains defined.</p>",
-   "C": "<p>Gravity supplies the external torque.</p>",
-   "D": "<p>Inertia remains finite.</p>"
+   "B": "<p>The horizontal orientation gives the full gravitational lever arm. The torque magnitude is then <span class=\"fl-inline\">Mgd</span>.</p>",
+   "C": "<p>At a horizontal orientation the required slow rate is nonzero for finite spin and a displaced center of mass. The specified initial rate is zero.</p>",
+   "D": "<p>Nutation can exchange kinetic and potential energy without dissipating mechanical energy. Friction can damp it later.</p>"
   }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Friction converts organized motion to internal energy and can damp tilt oscillations.</p><p><b>Reasoning checkpoint:</b> \"Settling\" is an energy-loss process.</p>",
+  "why": "<p>For a simple resisting torque <span class=\"fl-inline\">-b\\dot\\theta</span> with <span class=\"fl-inline\">b&gt;0</span>, the power in the tilt coordinate is</p><span class=\"fl-display\">P_\\theta=-b\\dot\\theta^2\\le0.</span><p>The loss over a cycle can damp nutation. The energy appears as heating or other motion of the surroundings, so the combined energy balance still holds.</p>",
   "other": {
-   "A": "<p>Damping explicitly reduces mechanical energy.</p>",
-   "B": "<p>Any angular-momentum change requires external torque; the statement is too absolute.</p>",
-   "D": "<p>Correlated decaying oscillation is physical evidence, not random noise.</p>"
+   "A": "<p>A fixed ideal point of support does no work, but friction can still act on moving parts or transfer energy to the air.</p>",
+   "B": "<p>Damping of the tilt gives no such conversion rule. Drag can also reduce the wheel’s spin.</p>",
+   "D": "<p>A condition on the vertical component of angular momentum cannot account for the energy balance. Dissipated energy remains in the larger system.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('1-20', 'answers', {
   "page": 10,
   "why": "<p>The pivot force acts at the point used to compute torque, so its lever arm there is zero. The center of mass still travels around a circle of radius <span class=\"fl-inline\">\\rho</span>. Its inward acceleration requires a horizontal force</p><span class=\"fl-display\">F_{\\rm horiz}=M\\Omega^2\\rho.</span><p>Gravity is vertical, so the pivot provides that horizontal component as well as supporting the weight.</p>",
   "other": {
-   "A": "<p>The center traces a circle and needs horizontal acceleration.</p>",
-   "B": "<p>A pivot supplies support and centripetal force.</p>",
-   "C": "<p>Its force has zero moment about the pivot point itself.</p>"
+   "A": "<p>This balances vertical acceleration but leaves no force to turn the horizontal velocity.</p>",
+   "B": "<p>The horizontal part is correct. Without the vertical part, gravity would accelerate the center of mass downward.</p>",
+   "C": "<p>The acceleration of a point traveling on a circle points toward its center in the inertial frame.</p>"
   }
  },
  "MCQ-33": {
@@ -324,39 +324,39 @@ Feynman.add('1-20', 'answers', {
   "page": 10,
   "why": "<p>A torque perpendicular to <span class=\"fl-inline\">\\mathbf L</span> redirects it. Energy transfer instead depends on the projection along <span class=\"fl-inline\">\\boldsymbol\\omega</span>.</p><span class=\"fl-display\">\\dot K=\\boldsymbol\\tau\\cdot\\boldsymbol\\omega.</span><p>For a rotor about a fixed point with <span class=\"fl-inline\">\\mathbf L\\parallel\\boldsymbol\\omega</span>, a transverse torque has zero instantaneous power. For an asymmetric rotor the two vectors can differ in direction, so perpendicularity to <span class=\"fl-inline\">\\mathbf L</span> alone does not guarantee zero power.</p>",
   "other": {
-   "A": "<p>In principal-axis spin, angular velocity is along the angular momentum, so this torque supplies zero instantaneous power.</p>",
-   "C": "<p>Direction change is dynamical change.</p>",
-   "D": "<p>Perpendicular vectors are not parallel.</p>"
+   "A": "<p>If the two vectors <span class=\"fl-inline\">\\mathbf L</span> and <span class=\"fl-inline\">\\boldsymbol\\omega</span> are aligned, the given torque is perpendicular to both. Its power is then zero.</p>",
+   "C": "<p>A nonzero torque is a nonzero vector derivative. Orthogonality only protects the instantaneous length of <span class=\"fl-inline\">\\mathbf L</span>.</p>",
+   "D": "<p>When <span class=\"fl-inline\">\\boldsymbol\\omega</span> has a component perpendicular to <span class=\"fl-inline\">\\mathbf L</span>, a torque along that component can transfer energy.</p>"
   }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Comparable precession/spin and large nutation invalidate dominant-spin, steady-tilt assumptions.</p><p><b>Reasoning checkpoint:</b> A result is trustworthy only when its predicted scale satisfies its assumed separation.</p>",
+  "why": "<p>The estimate treats the angular momentum as nearly axial and the tilt as nearly fixed. Compare the spin contribution <span class=\"fl-inline\">I_s\\omega_s</span> with a transverse contribution of order <span class=\"fl-inline\">I_\\perp\\Omega</span>. For comparable moments and rates, dropping the second term is unjustified. Large nutation also introduces a changing tilt into the torque balance.</p>",
   "other": {
-   "A": "<p>These are favorable slow-precession conditions.</p>",
-   "B": "<p>Symmetry supports the approximation.</p>",
-   "D": "<p>A fixed pivot simplifies the model.</p>"
+   "A": "<p>A stable tilt is the steady-motion assumption used to obtain the estimate.</p>",
+   "B": "<p>Widely separated rates support slow precession when the inertia scales are comparable. This observation alone does not contradict it.</p>",
+   "D": "<p>Constant tilt during precession predicts exactly this circular motion. The support supplies the horizontal force.</p>"
   }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Reversing both factors leaves <b><i>Ω</i></b><i>×</i><b><i>L</i></b> unchanged.</p><p><b>Reasoning checkpoint:</b> Use bilinearity: <i>(-</i><b><i>Ω</i></b><i>)×(-</i><b><i>L</i></b><i>)=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>.</p>",
+  "why": "<p>Cross both sides on the left by <span class=\"fl-inline\">\\mathbf L</span>. The triple-product identity projects out the component of <span class=\"fl-inline\">\\boldsymbol\\Omega</span> perpendicular to <span class=\"fl-inline\">\\mathbf L</span>,</p><span class=\"fl-display\">\\begin{aligned}\\mathbf L\\times\\boldsymbol\\tau&amp;=L^2\\boldsymbol\\Omega-\\mathbf L(\\mathbf L\\cdot\\boldsymbol\\Omega)\\\\&amp;=L^2\\boldsymbol\\Omega_\\perp.\\end{aligned}</span><p>Thus <span class=\"fl-inline\">\\boldsymbol\\Omega_\\perp=(\\mathbf L\\times\\boldsymbol\\tau)/L^2</span> reverses with <span class=\"fl-inline\">\\mathbf L</span>. Specifying a precession axis supplies additional information.</p>",
   "other": {
-   "B": "<p>Mass need not change.</p>",
-   "C": "<p>Zero precession cannot supply nonzero steady torque.</p>",
-   "D": "<p>The orientation convention remains fixed.</p>"
+   "B": "<p>Adding any multiple of <span class=\"fl-inline\">\\mathbf L</span> to <span class=\"fl-inline\">\\boldsymbol\\Omega</span> contributes zero to the cross product. The parallel part is unconstrained by this equation.</p>",
+   "C": "<p>Holding this component fixed while reversing <span class=\"fl-inline\">\\mathbf L</span> would reverse the torque.</p>",
+   "D": "<p>The torque only specifies motion of the tip of <span class=\"fl-inline\">\\mathbf L</span>. Rotation about <span class=\"fl-inline\">\\mathbf L</span> itself leaves that tip in place.</p>"
   }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Bicycle behavior combines gyroscopic, geometric, contact, and control mechanisms.</p><p><b>Reasoning checkpoint:</b> A useful gyroscope model is not automatically a full vehicle model.</p>",
+  "why": "<p>A spin angular momentum contributes to the torque needed to redirect a rotating assembly. Canceling a net spin term leaves the translational and tilt equations, the steering constraints and the contact forces to be solved. Whether a small disturbance grows or decays depends on that coupled motion.</p>",
   "other": {
-   "A": "<p>This overstates one contribution as a complete stability theory.</p>",
-   "B": "<p>Wheel angular momentum does affect steering response.</p>",
-   "C": "<p>Special designs can reduce or cancel wheel gyroscopic contributions.</p>"
+   "A": "<p>Steering can move the contact points relative to the center of mass. Spin cancellation does not eliminate that mechanism.</p>",
+   "B": "<p>Removing a net spin contribution gives no guarantee that a small lean will decay. The remaining dynamics can still amplify disturbances.</p>",
+   "C": "<p>The location and direction of the ground forces depend on how the steering assembly moves, regardless of net rotor angular momentum.</p>"
   }
  },
  "MCQ-37": {
@@ -482,11 +482,11 @@ Feynman.add('1-20', 'answers', {
  "MCQ-49": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Nutation is precisely tilt oscillation superposed on precession.</p><p><b>Reasoning checkpoint:</b> Use residual patterns to propose a mechanism.</p>",
+  "why": "<p>Fit the tilt with a constant plus an oscillatory term. At fixed vertical angular momentum, a variation in tilt can also vary the azimuthal rate. Compare the frequencies and phase of the two records over many cycles. A repeatable shared oscillation supports the nutation model, while calibration checks can rule out a common measurement artifact.</p>",
   "other": {
-   "A": "<p>Torque remains defined.</p>",
-   "B": "<p>Structured correlation suggests physics before generic failure.</p>",
-   "C": "<p>A scalar tensor would not explain correlated tilt oscillation.</p>"
+   "A": "<p>Changing a constant shifts the average but cannot reproduce the repeated departures tied to the tilt.</p>",
+   "B": "<p>A secular loss of spin can change the mean precession rate. It cannot explain the observed alternating tilt in this model.</p>",
+   "C": "<p>A fixed calibration offset changes the reported mean angle. The periodic change about that mean remains.</p>"
   }
  },
  "MCQ-50": {
