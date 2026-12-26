@@ -152,21 +152,21 @@ Feynman.add('1-20', 'answers', {
  "MCQ-16": {
   "answer": "D",
   "page": 6,
-  "why": "<p><b><i>ω</i></b><i>×</i><b><i>r</i></b> gives tangent direction and speed <i>ω r<sub>⊥</sub></i>.</p><p><b>Reasoning checkpoint:</b> Test at <i>+x̂</i> under <i>+ẑ</i> rotation: velocity must point <i>+ŷ</i>.</p>",
+  "why": "<p>Split the position into its radial and axial parts. The axial part is parallel to <span class=\"fl-inline\">\\boldsymbol\\omega</span> and drops out. The remaining cross product gives</p><span class=\"fl-display\">\\mathbf v=\\boldsymbol\\omega\\times\\mathbf r=3(2)\\hat{\\mathbf y}\\,\\mathrm{m/s}.</span><p>The distance from the axis is <span class=\"fl-inline\">2\\,\\mathrm m</span>, so the speed is <span class=\"fl-inline\">6\\,\\mathrm{m/s}</span>.</p>",
   "other": {
-   "A": "<p>Reversing order reverses tangent velocity.</p>",
-   "B": "<p>A dot product is scalar.</p>",
-   "C": "<p>Direction cannot be supplied by scalar multiplication alone.</p>"
+   "A": "<p>This corresponds to <span class=\"fl-inline\">\\mathbf r\\times\\boldsymbol\\omega</span>. Right-handed rotation about <span class=\"fl-inline\">+z</span> carries the positive <span class=\"fl-inline\">x</span> direction toward positive <span class=\"fl-inline\">y</span>.</p>",
+   "B": "<p>This uses the full distance from the origin. The axial offset contributes nothing to the radius of the circular path.</p>",
+   "C": "<p>This points outward. The velocity must be tangent to the circle and perpendicular to the radial displacement.</p>"
   }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Dot-product power selects torque parallel to angular velocity.</p><p><b>Reasoning checkpoint:</b> Generalized force dotted with generalized velocity gives power.</p>",
+  "why": "<p>During <span class=\"fl-inline\">dt</span> the body turns through <span class=\"fl-inline\">d\\boldsymbol\\theta=\\boldsymbol\\omega\\,dt</span>. The work increment is the projection of torque along this small rotation times the angle, so</p><span class=\"fl-display\">P=\\frac{dW}{dt}=\\boldsymbol\\tau\\cdot\\boldsymbol\\omega=\\tau\\omega\\cos\\phi.</span><p>The units are newton meters per second, or watts.</p>",
   "other": {
-   "B": "<p>A cross product is a vector, not scalar power.</p>",
-   "C": "<p>This has wrong dimensions and trend.</p>",
-   "D": "<p><i>Lω</i> has energy dimensions, not power without a rate.</p>"
+   "B": "<p>This would give the greatest power for a perpendicular torque. Such a torque has zero projection along the rotation.</p>",
+   "C": "<p>This is the maximum positive power. An opposing torque can remove energy at the same rate.</p>",
+   "D": "<p>Taking the absolute value would hide the negative work of a braking torque when <span class=\"fl-inline\">\\phi&gt;\\pi/2</span>.</p>"
   }
  },
  "MCQ-18": {
@@ -174,29 +174,29 @@ Feynman.add('1-20', 'answers', {
   "page": 7,
   "why": "<p>For nonzero angular momentum, differentiate the squared length using the torque law about a fixed inertial origin.</p><span class=\"fl-display\">\\frac{d}{dt}|\\mathbf L|^2=2\\mathbf L\\cdot\\boldsymbol\\tau.</span><p>A perpendicular torque makes this derivative zero. The tip of <span class=\"fl-inline\">\\mathbf L</span> still moves sideways at a rate set by the nonzero torque.</p>",
   "other": {
-   "A": "<p>Direction change is a real effect.</p>",
-   "B": "<p>Torque does not change mass.</p>",
-   "D": "<p>Finite torque need not erase <b><i>L</i></b>.</p>"
+   "A": "<p>The vector derivative is the nonzero torque. Only the derivative of the length vanishes.</p>",
+   "B": "<p>Increasing the magnitude without changing direction requires a torque along <span class=\"fl-inline\">\\mathbf L</span>.</p>",
+   "D": "<p>Power involves <span class=\"fl-inline\">\\boldsymbol\\tau\\cdot\\boldsymbol\\omega</span>. For a general rigid body, <span class=\"fl-inline\">\\boldsymbol\\omega</span> need not be parallel to <span class=\"fl-inline\">\\mathbf L</span>.</p>"
   }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Infinitesimal rotation gives <i>d</i><b><i>A</i></b><i>=d</i><b><i>θ</i></b><i>×</i><b><i>A</i></b>.</p><p><b>Reasoning checkpoint:</b> The transport term is always a cross product with frame angular velocity.</p>",
+  "why": "<p>In a short time <span class=\"fl-inline\">dt</span> the body turns by <span class=\"fl-inline\">d\\boldsymbol\\theta=\\boldsymbol\\Omega\\,dt</span>. A vector fixed to the body changes by <span class=\"fl-inline\">d\\boldsymbol\\theta\\times\\mathbf A</span> to first order. Dividing by <span class=\"fl-inline\">dt</span> gives</p><span class=\"fl-display\">\\left(\\frac{d\\mathbf A}{dt}\\right)_{\\rm lab}=\\boldsymbol\\Omega\\times\\mathbf A.</span><p>If only the direction were fixed in the body, a changing length would add another term.</p>",
   "other": {
-   "A": "<p>A dot product is scalar.</p>",
-   "B": "<p>Division has no directional meaning here.</p>",
-   "C": "<p>It is fixed only in the rotating frame, not inertial space.</p>"
+   "A": "<p>Reversing the inputs reverses the motion. For <span class=\"fl-inline\">\\boldsymbol\\Omega</span> along <span class=\"fl-inline\">+z</span>, a vector along <span class=\"fl-inline\">+x</span> would incorrectly turn toward <span class=\"fl-inline\">-y</span>.</p>",
+   "B": "<p>This changes the length of the vector along its own direction. A rigid rotation preserves that length.</p>",
+   "C": "<p>The body-frame components stay fixed, but their basis vectors turn. Only a vector along the rotation axis has no rotational change for nonzero <span class=\"fl-inline\">\\boldsymbol\\Omega</span>.</p>"
   }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Applying <b><i>ω</i></b><i>×</i> twice gives inward acceleration for constant <b><i>ω</i></b>.</p><p><b>Reasoning checkpoint:</b> The nested cross product supplies axis-relative centripetal direction.</p>",
+  "why": "<p>Differentiate <span class=\"fl-inline\">\\dot{\\mathbf r}=\\boldsymbol\\omega\\times\\mathbf r</span> with constant <span class=\"fl-inline\">\\boldsymbol\\omega</span> and insert the velocity again. The vector triple product gives</p><span class=\"fl-display\">\\begin{aligned}\\mathbf a&amp;=\\boldsymbol\\omega\\times(\\boldsymbol\\omega\\times\\mathbf r)\\\\&amp;=\\boldsymbol\\omega(\\boldsymbol\\omega\\cdot\\mathbf r)-\\omega^2\\mathbf r\\\\&amp;=-\\omega^2\\mathbf r_\\perp.\\end{aligned}</span><p>The acceleration points toward the rotation axis and vanishes on the axis.</p>",
   "other": {
-   "A": "<p>This is velocity, not acceleration.</p>",
-   "C": "<p>This is torque.</p>",
-   "D": "<p>The vector points inward, not generally outward.</p>"
+   "A": "<p>This has units of velocity and points along the tangent. Another time derivative is needed.</p>",
+   "C": "<p>Only the component of <span class=\"fl-inline\">\\mathbf r</span> perpendicular to the axis traces a circle. The axial coordinate stays constant.</p>",
+   "D": "<p>This has the correct magnitude but the outward sign. The inertial acceleration bends the trajectory inward.</p>"
   }
  },
  "MCQ-21": {
@@ -204,19 +204,19 @@ Feynman.add('1-20', 'answers', {
   "page": 8,
   "why": "<p>Integrating <span class=\"fl-inline\">d\\mathbf L/dt=\\boldsymbol\\tau</span> over time yields angular impulse, a vector. For rotation about a fixed point, power is <span class=\"fl-inline\">\\boldsymbol\\tau\\cdot\\boldsymbol\\omega</span>. With <span class=\"fl-inline\">d\\boldsymbol\\theta=\\boldsymbol\\omega\\,dt</span> along the path, the two integrals are</p><span class=\"fl-display\">\\Delta\\mathbf L=\\int\\boldsymbol\\tau\\,dt,</span><span class=\"fl-display\">W=\\int\\boldsymbol\\tau\\cdot d\\boldsymbol\\theta.</span><p>The second expression is a scalar measured in joules. It can vanish even while the first integral is nonzero.</p>",
   "other": {
-   "B": "<p>Angular impulse has angular-momentum dimensions, not energy.</p>",
-   "C": "<p>Work has energy dimensions.</p>",
-   "D": "<p>The integration variables encode different physical transfers.</p>"
+   "B": "<p>Torque times time has units of angular momentum. Torque dotted with angular displacement has units of energy.</p>",
+   "C": "<p>The time integral is a vector, and even a conservative torque can do work along part of a path.</p>",
+   "D": "<p>Perpendicular torque makes the work integral zero. Its time integral can still turn the angular momentum vector.</p>"
   }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 8,
-  "why": "<p><i>sin0=0</i>, so parallel vectors have zero cross product.</p><p><b>Reasoning checkpoint:</b> No oriented parallelogram area exists for collinear inputs.</p>",
+  "why": "<p>The opposite directions enclose angle <span class=\"fl-inline\">\\pi</span>, so the parallelogram has zero area. The algebra gives the same answer directly,</p><span class=\"fl-display\">\\mathbf A\\times(-3\\mathbf A)=-3(\\mathbf A\\times\\mathbf A)=\\mathbf0.</span><p>Parallel and antiparallel vectors both pass this test.</p>",
   "other": {
-   "A": "<p>The dot product can be nonzero for parallel vectors.</p>",
-   "B": "<p>No unit normal is selected when the input plane degenerates.</p>",
-   "D": "<p>Perpendicular vectors maximize it.</p>"
+   "A": "<p>That scalar is the dot product. The cross product measures the oriented area of a pair of vectors.</p>",
+   "B": "<p>A nonzero cross product would be perpendicular to each input. This proposed vector lies along the original line.</p>",
+   "D": "<p>This would be the magnitude for perpendicular vectors. Collinear inputs do not specify a unique normal.</p>"
   }
  },
  "MCQ-23": {

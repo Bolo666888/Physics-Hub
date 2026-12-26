@@ -183,84 +183,84 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-16",
    "page": 8,
-   "prompt": "<p>The velocity of a rigid-body point relative to an axis point is</p>",
+   "prompt": "<p>A rigid body rotates about a fixed axis with <span class=\"fl-inline\">\\boldsymbol\\omega=3\\hat{\\mathbf z}\\,\\mathrm{rad/s}</span>. A point lies at <span class=\"fl-inline\">\\mathbf r=(2,0,1)\\,\\mathrm m</span> from an origin on the axis. What is its velocity in <span class=\"fl-inline\">\\mathrm{m/s}</span>?</p>",
    "choices": [
-    "<b><i>r</i></b><i>×</i><b><i>ω</i></b>.",
-    "<b><i>ω</i></b><i>·</i><b><i>r</i></b>.",
-    "<i>ω</i><b><i>r</i></b> in every direction.",
-    "<b><i>ω</i></b><i>×</i><b><i>r</i></b>."
+    "<span class=\"fl-inline\">(0,-6,0)</span>",
+    "<span class=\"fl-inline\">(0,3\\sqrt5,0)</span>",
+    "<span class=\"fl-inline\">(6,0,0)</span>",
+    "<span class=\"fl-inline\">(0,6,0)</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 8,
-   "prompt": "<p>Rotational power in spatial motion is</p>",
+   "prompt": "<p>A body rotates about a fixed point with angular velocity <span class=\"fl-inline\">\\boldsymbol\\omega</span>. A torque of magnitude <span class=\"fl-inline\">\\tau</span> makes angle <span class=\"fl-inline\">\\phi</span> with that velocity. What instantaneous rotational power does it supply?</p>",
    "choices": [
-    "<i>P=</i><b><i>τ</i></b><i>·</i><b><i>ω</i></b>.",
-    "<i>P=</i><b><i>τ</i></b><i>×</i><b><i>ω</i></b>.",
-    "<i>P=τ/ω</i>.",
-    "<i>P=Lω</i>."
+    "<span class=\"fl-inline\">\\tau\\omega\\cos\\phi</span>",
+    "<span class=\"fl-inline\">\\tau\\omega\\sin\\phi</span>",
+    "<span class=\"fl-inline\">\\tau\\omega</span> for all <span class=\"fl-inline\">\\phi</span>",
+    "<span class=\"fl-inline\">\\tau\\omega\\lvert\\cos\\phi\\rvert</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 8,
-   "prompt": "<p>A torque perpendicular to angular momentum can</p>",
+   "prompt": "<p>A nonzero torque about a fixed inertial origin is perpendicular to a nonzero angular momentum <span class=\"fl-inline\">\\mathbf L</span> at one instant. What follows at that instant?</p>",
    "choices": [
-    "do nothing.",
-    "change only mass.",
-    "change angular-momentum direction without instantaneously changing its magnitude.",
-    "force angular momentum to zero."
+    "Both <span class=\"fl-inline\">\\mathbf L</span> and its magnitude are stationary.",
+    "The direction of <span class=\"fl-inline\">\\mathbf L</span> stays fixed while its magnitude increases.",
+    "The direction of <span class=\"fl-inline\">\\mathbf L</span> changes while the instantaneous rate of change of its magnitude is zero.",
+    "The rotational power must vanish for every rigid body."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 8,
-   "prompt": "<p>If a vector of fixed body-relative direction rotates with <b><i>Ω</i></b>, its inertial derivative is</p>",
+   "prompt": "<p>A vector <span class=\"fl-inline\">\\mathbf A</span> has constant components in a rotating body frame. The frame has angular velocity <span class=\"fl-inline\">\\boldsymbol\\Omega</span>. What is the derivative of <span class=\"fl-inline\">\\mathbf A</span> in an inertial frame?</p>",
    "choices": [
-    "<b><i>A</i></b><i>·</i><b><i>Ω</i></b>.",
-    "<b><i>A</i></b><i>/Ω</i>.",
-    "<b><i>0</i></b> in every frame.",
-    "<b><i>Ω</i></b><i>×</i><b><i>A</i></b>."
+    "<span class=\"fl-inline\">\\mathbf A\\times\\boldsymbol\\Omega</span>",
+    "<span class=\"fl-inline\">\\lvert\\boldsymbol\\Omega\\rvert\\mathbf A</span>",
+    "Zero for every orientation.",
+    "<span class=\"fl-inline\">\\boldsymbol\\Omega\\times\\mathbf A</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-20",
    "page": 9,
-   "prompt": "<p>For constant <b><i>ω</i></b>, point acceleration is</p>",
+   "prompt": "<p>A point moves with a rigid body about a fixed axis with constant angular velocity <span class=\"fl-inline\">\\boldsymbol\\omega</span>. What is its acceleration for a position <span class=\"fl-inline\">\\mathbf r</span> measured from the axis origin?</p>",
    "choices": [
-    "<b><i>ω</i></b><i>×</i><b><i>r</i></b>.",
-    "<b><i>ω</i></b><i>×(</i><b><i>ω</i></b><i>×</i><b><i>r</i></b><i>)</i>.",
-    "<b><i>r</i></b><i>×</i><b><i>F</i></b>.",
-    "<i>ω<sup>2</sup></i><b><i>r</i></b> outward."
+    "<span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf r</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\omega\\times(\\boldsymbol\\omega\\times\\mathbf r)</span>",
+    "<span class=\"fl-inline\">-\\omega^2\\mathbf r</span> even for a nonzero axial coordinate.",
+    "<span class=\"fl-inline\">+\\omega^2\\mathbf r_\\perp</span>, with <span class=\"fl-inline\">\\mathbf r_\\perp</span> directed out from the axis."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-21",
    "page": 9,
-   "prompt": "<p>Which pair distinguishes the two rotational integrals?</p>",
+   "prompt": "<p>A body rotates about a fixed point. What do the torque integrals over time and along the angular displacement measure?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\int\\boldsymbol\\tau\\,dt</span> changes <span class=\"fl-inline\">\\mathbf L</span> and <span class=\"fl-inline\">\\int\\boldsymbol\\tau\\cdot d\\boldsymbol\\theta</span> gives rotational work.",
-    "Both always equal energy.",
-    "Both always equal angular momentum.",
-    "Time and angle can be interchanged dimensionlessly."
+    "The time integral gives work and the angular integral gives angular impulse.",
+    "Both measure energy lost to friction.",
+    "Both vanish whenever torque is perpendicular to angular velocity throughout the motion."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-22",
    "page": 9,
-   "prompt": "<p>The cross product of parallel vectors is</p>",
+   "prompt": "<p>Two nonzero vectors satisfy <span class=\"fl-inline\">\\mathbf B=-3\\mathbf A</span>. What is <span class=\"fl-inline\">\\mathbf A\\times\\mathbf B</span>?</p>",
    "choices": [
-    "their dot product.",
-    "a unit vector.",
-    "zero.",
-    "maximum."
+    "<span class=\"fl-inline\">-3\\lvert\\mathbf A\\rvert^2</span>",
+    "<span class=\"fl-inline\">-3\\lvert\\mathbf A\\rvert\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf0</span>",
+    "A vector of magnitude <span class=\"fl-inline\">3\\lvert\\mathbf A\\rvert^2</span> along a normal to the line."
    ],
    "section": "2"
   },
