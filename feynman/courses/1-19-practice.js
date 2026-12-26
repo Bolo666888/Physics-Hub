@@ -681,21 +681,21 @@ Feynman.add('1-19', 'practice', {
    "id": "FRQ-12",
    "page": 17,
    "title": "Disk with an off-center hole",
-   "prompt": "<p>A uniform disk of radius <i>2a</i> and original mass <i>M<sub>0</sub></i> has a circular hole of radius <i>a</i> centered distance <i>a</i> from the original center.</p><p><b>(a)</b> Find the removed mass and remaining mass. <b>(3 points)</b></p><p><b>(b)</b> Find the hole's would-be inertia about the original central normal axis. <b>(3 points)</b></p><p><b>(c)</b> Find the remaining body's inertia about that same axis. <b>(3 points)</b></p><p><b>(d)</b> Explain why the remaining body's shifted center does not prevent this subtraction. <b>(3 points)</b></p>",
+   "prompt": "<p>A uniform disk has radius <span class=\"fl-inline\">2a</span> and original mass <span class=\"fl-inline\">M_0</span>. A circular hole of radius <span class=\"fl-inline\">a</span> is cut with its center a distance <span class=\"fl-inline\">a</span> from the original center.</p><p><b>(a)</b> Find the removed mass and remaining mass. <b>(3 points)</b></p><p><b>(b)</b> Find the hole's would-be inertia about the original central normal axis. <b>(3 points)</b></p><p><b>(c)</b> Find the remaining body's inertia about that same axis. <b>(3 points)</b></p><p><b>(d)</b> Explain why the remaining body's shifted center does not prevent this subtraction. <b>(3 points)</b></p>",
    "section": "3"
   },
   {
    "id": "FRQ-13",
    "page": 17,
    "title": "Sphere assembled from shells",
-   "prompt": "<p>A uniform solid sphere has mass <i>M</i>, radius <i>R</i>, and density <i>ρ</i>.</p><p><b>(a)</b> Write <i>dm</i> for a spherical shell and its inertia contribution about a diameter. <b>(3 points)</b></p><p><b>(b)</b> Integrate to derive the solid-sphere inertia. <b>(3 points)</b></p><p><b>(c)</b> Compare it with a thin shell of the same <i>M,R</i>. <b>(3 points)</b></p><p><b>(d)</b> Explain the scaling of <i>I</i> when all linear dimensions double at fixed density. <b>(3 points)</b></p>",
+   "prompt": "<p>A uniform solid sphere has mass <span class=\"fl-inline\">M</span>, radius <span class=\"fl-inline\">R</span> and density <span class=\"fl-inline\">\\rho</span>.</p><p><b>(a)</b> Write <i>dm</i> for a spherical shell and its inertia contribution about a diameter. <b>(3 points)</b></p><p><b>(b)</b> Integrate to derive the solid-sphere inertia. <b>(3 points)</b></p><p><b>(c)</b> Compare it with a thin shell of the same <i>M,R</i>. <b>(3 points)</b></p><p><b>(d)</b> Explain the scaling of <i>I</i> when all linear dimensions double at fixed density. <b>(3 points)</b></p>",
    "section": "3"
   },
   {
    "id": "FRQ-14",
    "page": 18,
    "title": "Torsion-pendulum measurement",
-   "prompt": "<p>A platform has period <i>1.20 s</i>. Adding two <i>0.150 kg</i> masses at radius <i>0.250 m</i> changes the period to <i>1.80 s</i>.</p><p><b>(a)</b> Derive the period-inertia relation for torsion constant <i>κ</i>. <b>(3 points)</b></p><p><b>(b)</b> Find the added inertia. <b>(3 points)</b></p><p><b>(c)</b> Use the period ratio to find the platform's original inertia. <b>(3 points)</b></p><p><b>(d)</b> Identify model assumptions and one multi-radius check. <b>(3 points)</b></p>",
+   "prompt": "<p>A torsion platform has period <span class=\"fl-inline\">1.20\\,\\mathrm s</span>. Adding two <span class=\"fl-inline\">0.150\\,\\mathrm{kg}</span> masses at radius <span class=\"fl-inline\">0.250\\,\\mathrm m</span> changes the period to <span class=\"fl-inline\">1.80\\,\\mathrm s</span>.</p><p><b>(a)</b> Derive the period-inertia relation for torsion constant <i>κ</i>. <b>(3 points)</b></p><p><b>(b)</b> Find the added inertia. <b>(3 points)</b></p><p><b>(c)</b> Use the period ratio to find the platform's original inertia. <b>(3 points)</b></p><p><b>(d)</b> Identify model assumptions and one multi-radius check. <b>(3 points)</b></p>",
    "section": "3"
   },
   {
@@ -709,7 +709,7 @@ Feynman.add('1-19', 'practice', {
    "id": "FRQ-16",
    "page": 18,
    "title": "Rolling race",
-   "prompt": "<p>A hoop, solid disk, and solid sphere of equal <i>M,R</i> roll without slipping from rest through height <i>h</i>.</p><p><b>(a)</b> Derive <i>V=√(2gh/(1+β))</i> for <i>I=β MR<sup>2</sup></i>. <b>(3 points)</b></p><p><b>(b)</b> Find <i>V<sup>2</sup>/(gh)</i> for each body. <b>(3 points)</b></p><p><b>(c)</b> Rank arrival times qualitatively and explain. <b>(3 points)</b></p><p><b>(d)</b> Compare total kinetic energies and translational fractions at the bottom. <b>(3 points)</b></p>",
+   "prompt": "<p>A thin hoop, uniform solid disk and uniform solid sphere have equal mass <span class=\"fl-inline\">M</span> and radius <span class=\"fl-inline\">R</span>. All roll without slipping from rest down the same straight incline through a vertical drop <span class=\"fl-inline\">h</span>. Neglect energy losses.</p><p><b>(a)</b> Derive <i>V=√(2gh/(1+β))</i> for <i>I=β MR<sup>2</sup></i>. <b>(3 points)</b></p><p><b>(b)</b> Find <i>V<sup>2</sup>/(gh)</i> for each body. <b>(3 points)</b></p><p><b>(c)</b> Rank arrival times qualitatively and explain. <b>(3 points)</b></p><p><b>(d)</b> Compare total kinetic energies and translational fractions at the bottom. <b>(3 points)</b></p>",
    "section": "4"
   },
   {
