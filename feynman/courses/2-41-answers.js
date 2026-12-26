@@ -332,47 +332,92 @@ Feynman.add('2-41', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 20,
-  "why": "<p>The speed profile at a given fraction of the radius scales up by four, and the cross-sectional area also increases by four. The product is <span class=\"fl-inline\">2^4=16</span> times the initial rate.</p>"
+  "why": "<p>The speed profile at a given fraction of the radius scales up by four, and the cross-sectional area also increases by four. The product is <span class=\"fl-inline\">2^4=16</span> times the initial rate.</p>",
+  "other": {
+   "A": "<p>A doubling describes the change of radius. Both mean speed and flow area grow faster than that.</p>",
+   "B": "<p>This accounts for the fourfold increase in area while holding mean speed fixed. The given pressure drop also drives a faster flow.</p>",
+   "C": "<p>A factor of eight would require the mean speed to double as area quadruples. Here the parabolic profile sets a fourfold speed increase.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 20,
-  "why": "<p>For this profile the mean is half the maximum. The maximum is the centerline value, so the area-weighted mean is <span class=\"fl-inline\">4/2=2\\,\\mathrm{m/s}</span>. Multiplying this mean by pipe area gives the volume rate.</p>"
+  "why": "<p>For this profile the mean is half the maximum. The maximum is the centerline value, so the area-weighted mean is <span class=\"fl-inline\">4/2=2\\,\\mathrm{m/s}</span>. Multiplying this mean by pipe area gives the volume rate.</p>",
+  "other": {
+   "B": "<p>This is the largest speed. Slower annuli away from the center occupy most of the pipe area.</p>",
+   "C": "<p>Averaging uniformly over the radius gives this value. The area average gives a larger weight to outer rings because their circumference is larger.</p>",
+   "D": "<p>The radial integral gives <span class=\"fl-inline\">R^2/4</span> before the normalization. The annulus area supplies a factor of <span class=\"fl-inline\">2\\pi</span> and the pipe area a divisor of <span class=\"fl-inline\">\\pi R^2</span>.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "D",
   "page": 21,
-  "why": "<p>Start with <span class=\"fl-inline\">\\mathrm{Re}=\\rho VL/\\eta</span>. Substitute <span class=\"fl-inline\">\\eta=\\rho\\nu</span> and cancel density. The product of speed and length has the same units as kinematic viscosity, so their ratio is dimensionless.</p>"
+  "why": "<p>Start with <span class=\"fl-inline\">\\mathrm{Re}=\\rho VL/\\eta</span>. Substitute <span class=\"fl-inline\">\\eta=\\rho\\nu</span> and cancel density. The product of speed and length has the same units as kinematic viscosity, so their ratio is dimensionless.</p>",
+  "other": {
+   "A": "<p>This is dimensionless, but it measures viscous effects relative to advection. Increasing the speed at fixed scales should raise the Reynolds number.</p>",
+   "B": "<p>The dimensions reduce to length squared per time squared. A Reynolds number is dimensionless.</p>",
+   "C": "<p>Dividing diffusivity by speed gives length. Multiplying by a second length then gives an area.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 22,
-  "why": "<p>Dividing <span class=\"fl-inline\">\\rho VL</span> by <span class=\"fl-inline\">2\\eta</span> instead of <span class=\"fl-inline\">\\eta</span> cuts the Reynolds number in half. The viscous term becomes relatively more important at the specified scale.</p>"
+  "why": "<p>Dividing <span class=\"fl-inline\">\\rho VL</span> by <span class=\"fl-inline\">2\\eta</span> instead of <span class=\"fl-inline\">\\eta</span> cuts the Reynolds number in half. The viscous term becomes relatively more important at the specified scale.</p>",
+  "other": {
+   "A": "<p>Doubling the viscosity increases the viscous term in the denominator of the force ratio. The Reynolds number falls.</p>",
+   "B": "<p>The dynamic viscosity enters to the inverse first power, so there is neither a square nor an increase.</p>",
+   "D": "<p>The speed sets only one scale in the ratio. Momentum diffusion becomes faster even at unchanged speed and density.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 22,
-  "why": "<p>The Mach number is <span class=\"fl-inline\">M=V/c</span>. A pressure change of order <span class=\"fl-inline\">\\rho V^2</span> can produce a fractional density change of order <span class=\"fl-inline\">V^2/c^2</span>. Equal Reynolds numbers alone leave this compressibility effect unconstrained.</p>"
+  "why": "<p>The Mach number is <span class=\"fl-inline\">M=V/c</span>. A pressure change of order <span class=\"fl-inline\">\\rho V^2</span> can produce a fractional density change of order <span class=\"fl-inline\">V^2/c^2</span>. Equal Reynolds numbers alone leave this compressibility effect unconstrained.</p>",
+  "other": {
+   "A": "<p>This compares flow speed with a gravity-wave scale such as <span class=\"fl-inline\">\\sqrt{gL}</span>. It matters when free-surface gravity effects are relevant.</p>",
+   "C": "<p>This compares inertia with surface tension. A sound speed does not enter its definition.</p>",
+   "D": "<p>This is kinematic viscosity, which has units of area per time. Comparing two speeds gives a pure number.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "A",
   "page": 23,
-  "why": "<p>The creeping-flow equations and their no-slip velocity data scale linearly with the imposed speed. Doubling the speed doubles velocity gradients, pressure differences and hence the drag. This holds while the flow remains in the same regime.</p>"
+  "why": "<p>The creeping-flow equations and their no-slip velocity data scale linearly with the imposed speed. Doubling the speed doubles velocity gradients, pressure differences and hence the drag. This holds while the flow remains in the same regime.</p>",
+  "other": {
+   "B": "<p>A force proportional to speed squared with a constant drag coefficient would give four times the force at twice the speed. The creeping-flow coefficient varies with Reynolds number.</p>",
+   "C": "<p>Inverse-speed scaling applies to the drag coefficient for a creeping sphere at fixed fluid properties. Combining it with dynamic pressure gives a force linear in speed.</p>",
+   "D": "<p>With zero relative translation the creeping-flow drag vanishes. The linear velocity boundary data set its size.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 23,
-  "why": "<p>The force magnitude <span class=\"fl-inline\">6\\pi\\eta aV</span> is proportional to dynamic viscosity. With the same radius and speed, the ratio of the two drags is the viscosity ratio, or two.</p>"
+  "why": "<p>The force magnitude <span class=\"fl-inline\">6\\pi\\eta aV</span> is proportional to dynamic viscosity. With the same radius and speed, the ratio of the two drags is the viscosity ratio, or two.</p>",
+  "other": {
+   "A": "<p>The inverse relation describes terminal speed at fixed force. Here the towing speed is prescribed, so greater viscosity demands more force.</p>",
+   "C": "<p>Viscosity enters the linear drag law only once. Squaring its ratio overcounts the increase.</p>",
+   "D": "<p>Even at the same velocity gradient the second fluid transmits twice the shear stress. The viscous force scale increases.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 24,
-  "why": "<p>Nondimensionalizing the force removes its reference units. It does not eliminate the dependence of separation, wall shear and the wake on the ratio of inertia to viscosity. For example, separation can shift abruptly as a boundary layer changes state.</p>"
+  "why": "<p>Nondimensionalizing the force removes its reference units. It does not eliminate the dependence of separation, wall shear and the wake on the ratio of inertia to viscosity. For example, separation can shift abruptly as a boundary layer changes state.</p>",
+  "other": {
+   "A": "<p>A dimensionless coefficient can be a function of another dimensionless ratio. Freedom from units does not imply a fixed value.</p>",
+   "B": "<p>The reference area scales the force. It cannot predict the front-to-rear pressure imbalance or wall shear that creates the force.</p>",
+   "D": "<p>A rigid cylinder can experience a change in separation point as speed changes. Its wake can change while its shape stays fixed.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 25,
-  "why": "<p>Viscosity diffuses momentum away from the surface. Advection also transports vorticity along the cylinder, and separated layers can carry it into the wake. The two sides of the body typically supply opposite signs.</p>"
+  "why": "<p>Viscosity diffuses momentum away from the surface. Advection also transports vorticity along the cylinder, and separated layers can carry it into the wake. The two sides of the body typically supply opposite signs.</p>",
+  "other": {
+   "B": "<p>The no-slip condition fixes velocity at the wall. A viscous layer still exchanges momentum with neighboring fluid away from the wall.</p>",
+   "C": "<p>Sound transports pressure disturbances. Diffusion and motion of fluid parcels can spread vorticity even in the incompressible model.</p>",
+   "D": "<p>A separated shear layer can keep its velocity gradient as it moves into the wake. Separation does not cancel the associated vorticity.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "C",

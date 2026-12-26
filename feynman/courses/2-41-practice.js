@@ -399,7 +399,7 @@ Feynman.add('2-41', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A circular pipe's radius doubles at fixed length, viscosity and pressure drop. Assuming fully developed flow remains laminar, what happens to the volume rate?</p>",
+   "prompt": "<p>A circular pipe’s radius doubles at fixed length, dynamic viscosity and pressure drop. Assume fully developed laminar Poiseuille flow before and after the change. What happens to the volume rate?</p>",
    "choices": [
     "It doubles.",
     "It quadruples.",
