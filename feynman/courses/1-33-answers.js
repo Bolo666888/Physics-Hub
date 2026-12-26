@@ -142,10 +142,10 @@ Feynman.add('1-33', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 7,
-  "why": "<p>The component perpendicular to the scattering plane survives because its driven dipole is transverse to the observer.</p><p><b>Diagnostic note.</b> Draw the incident and scattered rays; their plane determines the s-like surviving direction.</p>",
+  "why": "<p>Draw the incident ray along <span class=\"fl-inline\">+z</span> and the scattered ray along <span class=\"fl-inline\">+x</span>. The electric field driving the dipole can point along <span class=\"fl-inline\">x</span> or <span class=\"fl-inline\">y</span>. An <span class=\"fl-inline\">x</span>-oriented dipole cannot radiate along its own axis, so the observer sees only the <span class=\"fl-inline\">y</span> component.</p><p>The surviving electric field is perpendicular to both propagation directions, hence normal to the scattering plane.</p>",
   "other": {
    "A": "<p>Any radiative electric field must be transverse to the scattered propagation direction.</p>",
-   "C": "<p>The incident propagation direction may lie within the scattering plane and is not generally the observed field direction.</p>",
+   "C": "<p>The incident propagation direction lies in the scattering plane. The surviving dipole motion is perpendicular to that plane.</p>",
    "D": "<p>Ideal single scattering creates a preferred linear state even when the incident ensemble is unpolarized.</p>"
   }
  },
@@ -182,7 +182,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Only one eigencomponent is present, so no relative phase between two components can change the line.</p><p><b>Diagnostic note.</b> Wave-plate action depends on input angle; the plate name alone does not determine output polarization.</p>",
+  "why": "<p>Resolve the field along the two plate axes. For input along the first axis, the second component vanishes. Suppress the common phase of the plate and write its relative delay as a factor <span class=\"fl-inline\">i</span>.</p><span class=\"fl-display\">\\begin{pmatrix}1&amp;0\\\\0&amp;i\\end{pmatrix}\\binom{A}{0}=\\binom{A}{0}.</span><p>For the other axis the output is <span class=\"fl-inline\">(0,iA)^{\\mathsf T}</span>, again linear. A phase delay changes the polarization ellipse only when both components are present.</p>",
   "other": {
    "A": "<p>Circular output requires equal nonzero projections onto both axes plus a quarter-wave relative delay.</p>",
    "C": "<p>A deterministic lossless eigenmode remains fully polarized.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 9,
-  "why": "<p>With <i>θ=45°</i> and <i>δ=π</i>, both sine-squared factors equal one.</p><p><b>Diagnostic note.</b> The half-wave plate rotates the input line by <i>90°</i>, aligning it with the crossed analyzer.</p>",
+  "why": "<p>Take the first polarizer's angle as zero. A half-wave plate reflects the orientation of the input line about its fast axis, here at <span class=\"fl-inline\">45^\\circ</span>.</p><span class=\"fl-display\">\\psi_{\\rm out}=2(45^\\circ)-0^\\circ=90^\\circ.</span><p>The output is aligned with the crossed analyzer. The transmitted fraction relative to the intensity just after the first polarizer is therefore <span class=\"fl-inline\">\\cos^2(90^\\circ-90^\\circ)=1</span>.</p>",
   "other": {
    "A": "<p>Darkness occurs for aligned retarder axes or a full-wave-equivalent delay, not this configuration.</p>",
    "B": "<p>A quarter-wave plate at <i>45°</i> would give one half, but the item specifies half-wave.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-22": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Since <i>δ=2πΔ n(λ)L/λ</i>, different colors receive different analyzer transmission.</p><p><b>Diagnostic note.</b> The observed color is an interference-selection effect in polarization space, not newly emitted light.</p>",
+  "why": "<p>A birefringent sheet gives its two eigencomponents a relative phase <span class=\"fl-inline\">\\delta=2\\pi\\Delta n(\\lambda_0)L/\\lambda_0</span>. For a sheet axis at angle <span class=\"fl-inline\">\\theta</span> to the first polarizer, transmission through the crossed analyzer is</p><span class=\"fl-display\">\\frac I{I_1}=\\sin^2(2\\theta)\\sin^2(\\delta/2).</span><p>At <span class=\"fl-inline\">\\theta=45^\\circ</span> a wavelength with <span class=\"fl-inline\">\\delta=\\pi</span> is fully passed, while one with <span class=\"fl-inline\">\\delta=2\\pi</span> is blocked. The analyzer therefore changes the spectrum of the transmitted white light.</p>",
   "other": {
    "A": "<p>Ordinary cellophane in this experiment is not acting as a line-emission source.</p>",
    "B": "<p>Malus's projection law remains applicable; wavelength dependence enters through the intervening retardance.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 9,
-  "why": "<p>In the quoted convention <i>Δ n=Kλ<sub>0</sub>E<sup>2</sup></i>, making the effect insensitive to reversing field sign.</p><p><b>Diagnostic note.</b> Always inspect the definition of <i>K</i>, because authors may package wavelength and numerical factors differently.</p>",
+  "why": "<p>In the convention used here the Kerr constant <span class=\"fl-inline\">K</span> relates the induced index difference to the field through</p><span class=\"fl-display\">\\Delta n=K\\lambda_0 E^2.</span><p>At a fixed wavelength, doubling the field gives four times the induced birefringence. Reversing the field leaves it unchanged, which distinguishes this response from an effect linear in the field.</p>",
   "other": {
    "A": "<p>The common Kerr response grows rather than falls with field magnitude.</p>",
    "C": "<p>A linear electro-optic response is the Pockels effect and requires appropriate crystal symmetry.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-25": {
   "answer": "A",
   "page": 10,
-  "why": "<p>The transmitted electric vector is the projection onto the pass axis, giving the cosine amplitude factor.</p><p><b>Diagnostic note.</b> Project first, then square; keeping that order prevents the most common Malus-law error.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\hat{\\mathbf u}</span> be the chosen positive direction of the analyzer's pass axis. Dot the incident amplitude with this unit vector to obtain the signed transmitted field component.</p><span class=\"fl-display\">E_t=\\hat{\\mathbf u}\\cdot\\mathbf E_0=E_0\\cos\\theta.</span><p>For <span class=\"fl-inline\">\\theta=60^\\circ</span> the amplitude is halved. The intensity is then one quarter of the original because it involves the squared amplitude.</p>",
   "other": {
    "B": "<p>Cosine squared applies after converting field amplitude to intensity.</p>",
    "C": "<p>This would transmit zero for aligned input and maximum for crossed input, reversing the analyzer.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-29": {
   "answer": "D",
   "page": 11,
-  "why": "<p>The two nontrivial projections each contribute <i>1/2</i>, so <i>I/I<sub>0</sub>=(1/2)(1/2)=1/4</i>.</p><p><b>Diagnostic note.</b> Increased transmission compared with the crossed pair does not imply energy creation; three quarters is still removed.</p>",
+  "why": "<p>The incoming polarization is already parallel to the first sheet. That sheet transmits all the incident intensity. The middle sheet turns the transmitted polarization to <span class=\"fl-inline\">45^\\circ</span>, making the angle to the final sheet another <span class=\"fl-inline\">45^\\circ</span>.</p><span class=\"fl-display\">\\frac I{I_0}=\\cos^20^\\circ\\cos^245^\\circ\\cos^245^\\circ</span><span class=\"fl-display\">=1\\cdot\\frac12\\cdot\\frac12=\\frac14.</span><p>Without the middle sheet the crossed pair would be dark. The extra transmission follows from two successive projections, with three quarters of the incident power still removed.</p>",
   "other": {
    "A": "<p>The intermediate <i>45°</i> sheet prevents the final sheet from seeing a state exactly crossed to it.</p>",
    "B": "<p>One eighth would include an extra first-polarizer half factor appropriate to initially unpolarized input.</p>",

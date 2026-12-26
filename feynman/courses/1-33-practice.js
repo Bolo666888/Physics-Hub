@@ -171,12 +171,12 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>In the ideal right-angle scattering geometry, observed linear polarization is oriented</p>",
+   "prompt": "<p>In ideal single Rayleigh scattering of unpolarized light through <span class=\"fl-inline\">90^\\circ</span>, how is the observed electric polarization oriented?</p>",
    "choices": [
-    "along the scattered propagation direction.",
-    "perpendicular to the scattering plane.",
-    "necessarily parallel to the incident propagation direction.",
-    "randomly at every instant even after averaging."
+    "Along the scattered propagation direction",
+    "Perpendicular to the scattering plane",
+    "Parallel to the incident propagation direction",
+    "Randomly distributed over all transverse directions"
    ],
    "section": "2"
   },
@@ -243,12 +243,12 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>A perfect half-wave plate has its axes at <i>45°</i> between crossed ideal polarizers. What fraction of intensity after the first polarizer emerges?</p>",
+   "prompt": "<p>An ideal half-wave plate has its fast axis at <span class=\"fl-inline\">45^\\circ</span> to the first of two crossed ideal polarizers. What fraction of the light leaving the first polarizer passes the analyzer?</p>",
    "choices": [
-    "<i>0</i>",
-    "<i>1/2</i>",
-    "<i>1</i>",
-    "<i>1/4</i>"
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">1/4</span>"
    ],
    "section": "3"
   },
@@ -279,24 +279,24 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>Under the common Kerr-effect model quoted in this chapter, induced birefringence varies approximately as</p>",
+   "prompt": "<p>At fixed wavelength, what is the leading electric-field dependence of induced birefringence in the quadratic Kerr model used here?</p>",
    "choices": [
-    "<i>E<sup>−2</sup></i>.",
-    "<i>E<sup>2</sup></i>.",
-    "<i>E</i> in every material.",
-    "a constant independent of applied field."
+    "<span class=\"fl-inline\">E^{-2}</span>",
+    "<span class=\"fl-inline\">E^2</span>",
+    "<span class=\"fl-inline\">E</span> in every material",
+    "A constant independent of the applied field"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>A linearly polarized electric amplitude <i>E<sub>0</sub></i> meets an ideal analyzer at relative angle <i>θ</i>. The transmitted amplitude is</p>",
+   "prompt": "<p>An ideal linear analyzer makes an angle <span class=\"fl-inline\">0\\le\\theta\\le90^\\circ</span> with an incident linear electric-field amplitude <span class=\"fl-inline\">E_0</span>. What electric amplitude passes?</p>",
    "choices": [
-    "<i>E<sub>0</sub>cosθ</i>.",
-    "<i>E<sub>0</sub>cos<sup>2</sup>θ</i>.",
-    "<i>E<sub>0</sub>sin<sup>2</sup>θ</i>.",
-    "<i>E<sub>0</sub>/2</i> for every <i>θ</i>."
+    "<span class=\"fl-inline\">E_0\\cos\\theta</span>",
+    "<span class=\"fl-inline\">E_0\\cos^2\\theta</span>",
+    "<span class=\"fl-inline\">E_0\\sin^2\\theta</span>",
+    "<span class=\"fl-inline\">E_0/2</span> for every angle"
    ],
    "section": "4"
   },
@@ -339,12 +339,12 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Light already polarized along <i>0°</i> meets ideal sheets at <i>0°</i>, <i>45°</i>, and <i>90°</i>. What fraction of its initial intensity emerges?</p>",
+   "prompt": "<p>A beam linearly polarized at <span class=\"fl-inline\">0^\\circ</span> meets ideal linear polarizers at <span class=\"fl-inline\">0^\\circ</span>, <span class=\"fl-inline\">45^\\circ</span> and <span class=\"fl-inline\">90^\\circ</span> in order. What fraction of the original intensity emerges?</p>",
    "choices": [
-    "<i>0</i>",
-    "<i>1/8</i>",
-    "<i>1/2</i>",
-    "<i>1/4</i>"
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1/8</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1/4</span>"
    ],
    "section": "4"
   },
