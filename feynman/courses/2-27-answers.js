@@ -204,9 +204,9 @@ Feynman.add('2-27', 'answers', {
   "page": 13,
   "why": "<p>Faraday's law sets <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>. Dot with <span class=\"fl-inline\">\\mathbf B</span> and use the derivative of a squared norm.</p><span class=\"fl-display\">\\mathbf B\\cdot(\\nabla\\times\\mathbf E)=-\\tfrac12\\partial_t B^2</span><p>The factor <span class=\"fl-inline\">1/\\mu_0</span> then gives the negative time derivative of magnetic energy density on the matter-power side.</p>",
   "other": {
-   "A": "<p>That is a material relation.</p>",
-   "B": "<p>It concerns potentials.</p>",
-   "C": "<p>That involves divergence and charge.</p>"
+   "A": "<p>A constitutive law such as <span class=\"fl-inline\">\\mathbf J=\\sigma\\mathbf E</span> relates the material current to the field. The required conversion holds even in a vacuum with <span class=\"fl-inline\">\\mathbf J=0</span>.</p>",
+   "B": "<p>The Lorenz condition relates the divergence of <span class=\"fl-inline\">\\mathbf A</span> to the time derivative of the scalar potential. The curl of the physical electric field is independent of that choice.</p>",
+   "C": "<p>Gauss's electric law gives a divergence. A traveling wave can have <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span> and a changing magnetic field, so a curl equation is still needed.</p>"
   }
  },
  "MCQ-22": {
@@ -214,9 +214,9 @@ Feynman.add('2-27', 'answers', {
   "page": 13,
   "why": "<p>Poynting's theorem combines the two half-square derivatives into a single positive field energy density.</p><span class=\"fl-display\">u=\\frac{\\epsilon_0 E^2}{2}+\\frac{B^2}{2\\mu_0}</span><p>For a purely magnetic field the first term vanishes. Doubling that magnetic field then quadruples the stored energy per volume.</p>",
   "other": {
-   "A": "<p>That is related to flux, not density.</p>",
-   "B": "<p>Fields must be squared for energy density.</p>",
-   "D": "<p>A purely magnetic configuration stores positive energy. A minus sign here would assign it negative energy.</p>"
+   "A": "<p>Dividing the flux magnitude by <span class=\"fl-inline\">c</span> works for a single traveling vacuum wave. A static electric field alone stores energy while its Poynting vector is zero.</p>",
+   "B": "<p>Each term is twice the stored energy. Integrating <span class=\"fl-inline\">\\epsilon_0 E\\,dE</span> from zero to <span class=\"fl-inline\">E</span> gives <span class=\"fl-inline\">\\epsilon_0 E^2/2</span>, and the magnetic term has the same factor.</p>",
+   "D": "<p>For a plane wave the two terms have equal magnitudes. Subtracting them would assign zero energy to a pulse that can heat an absorber.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('2-27', 'answers', {
   "page": 14,
   "why": "<p>The divergence term in the energy equation identifies both the order of the fields and the SI coefficient. Using <span class=\"fl-inline\">\\mu_0\\epsilon_0 c^2=1</span> gives two equivalent forms.</p><span class=\"fl-display\">\\mathbf S=\\frac{\\mathbf E\\times\\mathbf B}{\\mu_0}=\\epsilon_0 c^2\\mathbf E\\times\\mathbf B</span><p>For fields along <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">+y</span> respectively, the flow is toward <span class=\"fl-inline\">+z</span>.</p>",
   "other": {
-   "A": "<p>A dot product is scalar.</p>",
-   "B": "<p>That is scalar and dimensionally mixed.</p>",
-   "C": "<p>This reverses the standard direction and lacks <i>μ<sub>0</sub><sup>−1</sup></i>.</p>"
+   "A": "<p>A plane wave has perpendicular electric and magnetic fields. Their dot product would give zero power transport even in that case.</p>",
+   "B": "<p>Use <span class=\"fl-inline\">1/\\mu_0=\\epsilon_0 c^2</span>. This expression is short one factor of speed and has the units of energy density.</p>",
+   "C": "<p>Take <span class=\"fl-inline\">\\mathbf E</span> along <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">\\mathbf B</span> along <span class=\"fl-inline\">+y</span>. The reversed product points toward <span class=\"fl-inline\">-z</span>, opposite the energy flow.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('2-27', 'answers', {
   "page": 14,
   "why": "<p>The energy density depends separately on <span class=\"fl-inline\">E^2</span> and <span class=\"fl-inline\">B^2</span>, while the flux magnitude is <span class=\"fl-inline\">EB|\\sin\\theta|/\\mu_0</span>. Parallel fields store positive energy with zero flux. Rotating one field by <span class=\"fl-inline\">90^\\circ</span> at fixed magnitudes maximizes the flux and leaves the energy density unchanged.</p>",
   "other": {
-   "A": "<p>Parallel vectors have zero cross product.</p>",
-   "B": "<p>Both contributions may be present.</p>",
-   "C": "<p>Nonzero fields store energy.</p>"
+   "A": "<p>For fixed magnitudes the flux is proportional to <span class=\"fl-inline\">|\\sin\\theta|</span>. It peaks at a right angle and vanishes when the fields are parallel.</p>",
+   "B": "<p>Equal magnitudes of the two energy terms make their sum twice either contribution. Their relative orientation only enters the flux.</p>",
+   "C": "<p>Take the limit of a tiny parallel magnetic field with <span class=\"fl-inline\">E</span> fixed. The nonzero electric energy density <span class=\"fl-inline\">\\epsilon_0 E^2/2</span> remains even as the magnetic contribution tends to zero.</p>"
   }
  },
  "MCQ-25": {
@@ -244,19 +244,19 @@ Feynman.add('2-27', 'answers', {
   "page": 15,
   "why": "<p>Surface integration of the normal flux gives power, so the vector has units of watts per square meter. Dividing by <span class=\"fl-inline\">c^2</span> converts energy flux to momentum density.</p><span class=\"fl-display\">[\\mathbf S/c^2]=\\frac{\\mathrm{kg}}{\\mathrm{m^2\\,s}}</span><p>This is momentum in <span class=\"fl-inline\">\\mathrm{kg\\,m/s}</span> per cubic meter.</p>",
   "other": {
-   "B": "<p>Those are energy-density units.</p>",
-   "C": "<p>Those are magnetic-field-strength units.</p>",
-   "D": "<p>Those are electric-field units.</p>"
+   "B": "<p>Integrating these units over area would give joules per meter. To turn a volume density into a flux for a traveling wave, multiply by the propagation speed.</p>",
+   "C": "<p>These are the units of <span class=\"fl-inline\">B/\\mu_0</span> in vacuum. Multiplying by the electric field in volts per meter gives <span class=\"fl-inline\">\\mathrm{V\\,A/m^2}=\\mathrm{W/m^2}</span>.</p>",
+   "D": "<p>Force per charge measures electric field. The Poynting vector also depends on the magnetic field and integrates over an area to give power.</p>"
   }
  },
  "MCQ-26": {
   "answer": "B",
   "page": 15,
-  "why": "<p>At each step sum the change of field energy per time, all outward face powers and the power delivered to matter. This signed sum should approach zero for a well-resolved physical solution.</p><span class=\"fl-display\">R=\\frac{\\Delta U}{\\Delta t}+\\Phi_{\\rm out}+P_{\\rm matter}</span><p>Refine both the mesh and time step while keeping the same physical volume. Compare <span class=\"fl-inline\">|R|</span> to a common nonzero power scale.</p>",
+  "why": "<p>The increase in stored energy gives <span class=\"fl-inline\">0.40\\,\\mathrm J/(0.10\\,\\mathrm s)=4.0\\,\\mathrm W</span>. Orient the closed surface outward, so the stated inflow has a negative sign in the balance.</p><span class=\"fl-display\">R=\\frac{\\Delta U}{\\Delta t}+\\Phi_{\\rm out}+P_{\\rm matter}</span><span class=\"fl-display\">R=(4.0-7.0+2.8)\\,\\mathrm W=-0.2\\,\\mathrm W.</span><p>The imbalance is about <span class=\"fl-inline\">2.9\\%</span> of the incoming power. Refine the mesh and time step while keeping the same physical region. Compare <span class=\"fl-inline\">|R|</span> to the same nonzero power scale and inspect subregions for errors that cancel in the total.</p>",
   "other": {
-   "A": "<p>Inconsistency often appears as residual.</p>",
-   "C": "<p>A conservation check does not select them.</p>",
-   "D": "<p>A small global residual can hide errors of opposite signs in different cells. Also test smaller volumes and check convergence of the fields.</p>"
+   "A": "<p>The <span class=\"fl-inline\">7.0\\,\\mathrm W</span> is entering the region. Counting that inflow as positive outward power would add all three magnitudes.</p>",
+   "C": "<p>This subtracts the material uptake as well as the inflow. Power leaving the field to heat the matter enters the residual with a positive sign.</p>",
+   "D": "<p>This is the unaccounted part of the input, computed as inflow minus both uses. The residual in the question is defined in the opposite order.</p>"
   }
  },
  "MCQ-27": {
@@ -264,9 +264,9 @@ Feynman.add('2-27', 'answers', {
   "page": 15,
   "why": "<p>In a dispersive dielectric the polarization depends on earlier fields. Bound charges can keep moving and storing energy after the applied field changes. A complete balance must include that response through material work or an appropriate storage term, with no double counting.</p>",
   "other": {
-   "A": "<p>The vacuum terms count the microscopic field energy. A macroscopic model must also account for energy stored and dissipated in the responding material.</p>",
-   "B": "<p>Material response can store and dissipate energy.</p>",
-   "C": "<p>Including the work on polarization currents allows a conservation equation in a medium. The division into stored and dissipated energy depends on the material model.</p>"
+   "A": "<p>A displaced bound electron can oscillate after the applied drive ceases. Its kinetic and restoring energies require their own accounting in the model.</p>",
+   "B": "<p>A lossless bound oscillator returns energy to the field during part of each cycle. Only the irreversibly dissipated portion contributes to heating.</p>",
+   "C": "<p>In a dispersive medium the same instantaneous values of the fields can occur with different oscillator velocities. An instantaneous quadratic expression need not capture that history.</p>"
   }
  },
  "MCQ-28": {
@@ -274,9 +274,9 @@ Feynman.add('2-27', 'answers', {
   "page": 16,
   "why": "<p>The balance constrains the combination <span class=\"fl-inline\">\\partial_t u+\\nabla\\cdot\\mathbf S</span>. Given a smooth <span class=\"fl-inline\">\\mathbf C</span> with appropriate units, take</p><span class=\"fl-display\">\\Delta u=\\nabla\\cdot\\mathbf C,\\qquad \\Delta\\mathbf S=-\\partial_t\\mathbf C.</span><p>Their net contribution vanishes because the time derivative commutes with the divergence. A finite region may also need a boundary correction.</p>",
   "other": {
-   "A": "<p>They have measurable energy transfers.</p>",
-   "C": "<p>An arbitrary change to either term can spoil the balance. Their changes must satisfy a homogeneous conservation equation.</p>",
-   "D": "<p>The total balance remains exact.</p>"
+   "A": "<p>A time-dependent addition changes <span class=\"fl-inline\">\\partial_t u</span>. With the flux and material power fixed, that change appears as an unbalanced source.</p>",
+   "C": "<p>Given <span class=\"fl-inline\">\\partial_t u</span> and the work rate, the balance fixes <span class=\"fl-inline\">\\nabla\\cdot\\mathbf S</span>. A divergence-free addition to the flux is one permitted special case.</p>",
+   "D": "<p>Gauge changes leave <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> unchanged. A redistribution of the terms in the energy balance is a separate operation.</p>"
   }
  },
  "MCQ-29": {

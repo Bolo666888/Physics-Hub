@@ -257,8 +257,8 @@ Feynman.add('2-27', 'practice', {
    "page": 10,
    "prompt": "<p>What is the standard vacuum field energy density?</p>",
    "choices": [
-    "<span class=\"fl-inline\">u=\\mathbf E\\times\\mathbf B</span>",
-    "<span class=\"fl-inline\">u=\\epsilon_0 E+B/\\mu_0</span>",
+    "<span class=\"fl-inline\">u=|\\mathbf E\\times\\mathbf B|/(\\mu_0c)</span>",
+    "<span class=\"fl-inline\">u=\\epsilon_0 E^2+B^2/\\mu_0</span>",
     "<span class=\"fl-inline\">u=\\epsilon_0 E^2/2+B^2/(2\\mu_0)</span>",
     "<span class=\"fl-inline\">u=\\epsilon_0 E^2/2-B^2/(2\\mu_0)</span>"
    ],
@@ -269,9 +269,9 @@ Feynman.add('2-27', 'practice', {
    "page": 10,
    "prompt": "<p>Which expression gives the vacuum Poynting vector in SI?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf S=\\mathbf E\\cdot\\mathbf B</span>",
-    "<span class=\"fl-inline\">\\mathbf S=\\epsilon_0(E^2+B^2)</span>",
-    "<span class=\"fl-inline\">\\mathbf S=\\mathbf B\\times\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf S=\\epsilon_0 c^2(\\mathbf E\\cdot\\mathbf B)\\,\\hat{\\mathbf k}</span> for propagation along <span class=\"fl-inline\">\\hat{\\mathbf k}</span>",
+    "<span class=\"fl-inline\">\\mathbf S=\\epsilon_0 c\\,\\mathbf E\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf S=\\mathbf B\\times\\mathbf E/\\mu_0</span>",
     "<span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span>"
    ],
    "section": "3"
@@ -282,7 +282,7 @@ Feynman.add('2-27', 'practice', {
    "prompt": "<p>If nonzero <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> are parallel at a point in vacuum, which statement holds there?</p>",
    "choices": [
     "Flux is maximal.",
-    "Only magnetic density is allowed.",
+    "The electric and magnetic contributions cancel if <span class=\"fl-inline\">E=cB</span>.",
     "Both density and flux vanish.",
     "Energy density is positive but Poynting vector is zero."
    ],
@@ -303,12 +303,12 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>What is a strong numerical use of Poynting's theorem?</p>",
+   "prompt": "<p>In a simulated region the field gains <span class=\"fl-inline\">0.40\\,\\mathrm J</span> in <span class=\"fl-inline\">0.10\\,\\mathrm s</span>, the net inward power is <span class=\"fl-inline\">7.0\\,\\mathrm W</span>, and matter receives <span class=\"fl-inline\">2.8\\,\\mathrm W</span>. Using time-averaged powers, what is the signed residual of storage rate plus net outward power plus material absorption?</p>",
    "choices": [
-    "It permits inconsistent sources.",
-    "An energy residual checking accumulation, boundary flux, and material work.",
-    "It removes the need for boundary conditions.",
-    "It guarantees zero discretization error."
+    "<span class=\"fl-inline\">+13.8\\,\\mathrm W</span>",
+    "<span class=\"fl-inline\">-0.2\\,\\mathrm W</span>",
+    "<span class=\"fl-inline\">-5.8\\,\\mathrm W</span>",
+    "<span class=\"fl-inline\">+0.2\\,\\mathrm W</span>"
    ],
    "section": "3"
   },
@@ -317,9 +317,9 @@ Feynman.add('2-27', 'practice', {
    "page": 11,
    "prompt": "<p>How should electromagnetic energy conservation be applied to a medium with a frequency-dependent response?</p>",
    "choices": [
-    "The vacuum formula always includes every material degree of freedom.",
-    "Polarization has no energy.",
-    "Poynting theorem never applies to media.",
+    "The vacuum field density automatically includes all kinetic energy of the polarization charges.",
+    "All work on the polarization current immediately becomes heat.",
+    "The instantaneous product <span class=\"fl-inline\">\\mathbf E\\cdot\\mathbf D/2</span> always gives the full electric storage.",
     "Field-matter energy splitting can depend on constitutive convention and material dynamics."
    ],
    "section": "3"
@@ -329,10 +329,10 @@ Feynman.add('2-27', 'practice', {
    "page": 11,
    "prompt": "<p>Why does the energy-balance equation alone leave freedom in the choice of density <span class=\"fl-inline\">u</span> and flux <span class=\"fl-inline\">\\mathbf S</span>?</p>",
    "choices": [
-    "Fields have no energy.",
+    "Any spatially varying function of time can be added to <span class=\"fl-inline\">u</span> while leaving <span class=\"fl-inline\">\\mathbf S</span> unchanged.",
     "Linked divergence and time-derivative additions can cancel.",
-    "Every arbitrary function is allowed independently.",
-    "Energy conservation is false."
+    "The flux can have any divergence without changing the density or material work.",
+    "Changing the gauge always changes the standard field-energy density."
    ],
    "section": "4"
   },
