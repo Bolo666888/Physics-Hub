@@ -639,14 +639,14 @@ Feynman.add('1-35', 'practice', {
    "id": "FRQ-06",
    "page": 15,
    "title": "Negative coefficients",
-   "prompt": "<p>A match is recorded as <i>T~(-0.20,0.70,0.35)</i> in basis <i>A,B,C</i>.</p><p><b>(a) (3 points)</b> Translate this notation into actual light placement in the matching apparatus.</p><p><b>(b) (3 points)</b> Add <i>0.10A+0.05B</i> to both sides and write the new operational match.</p><p><b>(c) (3 points)</b> Explain why no negative photons are involved.</p><p><b>(d) (3 points)</b> Explain why a different primary basis can change coefficient signs without changing visual equivalence.</p>",
+   "prompt": "<p>A color match with primaries <span class=\"fl-inline\">A,B,C</span> gives the test light <span class=\"fl-inline\">T</span> the coordinates <span class=\"fl-inline\">(-0.20,0.70,0.35)</span>.</p><p><b>(a) (3 points)</b> Translate this notation into actual light placement in the matching apparatus.</p><p><b>(b) (3 points)</b> Add <i>0.10A+0.05B</i> to both sides and write the new operational match.</p><p><b>(c) (3 points)</b> Explain why no negative photons are involved.</p><p><b>(d) (3 points)</b> Explain why a different primary basis can change coefficient signs without changing visual equivalence.</p>",
    "section": "3"
   },
   {
    "id": "FRQ-07",
    "page": 15,
    "title": "Tristimulus arithmetic",
-   "prompt": "<p>Let <i>X=(0.20,0.40,0.10)</i> and <i>Y=(0.30,0.10,0.50)</i>.</p><p><b>(a) (3 points)</b> Find <i>X+Y</i>.</p><p><b>(b) (3 points)</b> Find <i>2X+0.50Y</i>.</p><p><b>(c) (3 points)</b> Give a matrix expression for changing to a new invertible basis.</p><p><b>(d) (3 points)</b> State which properties of a match remain invariant under that basis change.</p>",
+   "prompt": "<p>In a common primary basis let <span class=\"fl-inline\">X=(0.20,0.40,0.10)</span> and <span class=\"fl-inline\">Y=(0.30,0.10,0.50)</span> be unnormalized stimulus coordinates.</p><p><b>(a) (3 points)</b> Find <i>X+Y</i>.</p><p><b>(b) (3 points)</b> Find <i>2X+0.50Y</i>.</p><p><b>(c) (3 points)</b> Give a matrix expression for changing to a new invertible basis.</p><p><b>(d) (3 points)</b> State which properties of a match remain invariant under that basis change.</p>",
    "section": "3"
   },
   {
@@ -660,14 +660,14 @@ Feynman.add('1-35', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Chromaticity normalization",
-   "prompt": "<p>A stimulus has <i>(X,Y,Z)=(0.30,0.50,0.20)</i>.</p><p><b>(a) (3 points)</b> Calculate <i>x,y,z</i>.</p><p><b>(b) (3 points)</b> Repeat after multiplying all tristimulus values by <i>4</i>.</p><p><b>(c) (3 points)</b> Explain geometrically why the chromaticity is unchanged.</p><p><b>(d) (3 points)</b> State what additional coordinate or conditions are needed for a fuller color specification.</p>",
+   "prompt": "<p>A stimulus has tristimulus coordinates <span class=\"fl-inline\">(X,Y,Z)=(0.30,0.50,0.20)</span>.</p><p><b>(a) (3 points)</b> Calculate <i>x,y,z</i>.</p><p><b>(b) (3 points)</b> Repeat after multiplying all tristimulus values by <i>4</i>.</p><p><b>(c) (3 points)</b> Explain geometrically why the chromaticity is unchanged.</p><p><b>(d) (3 points)</b> State what additional coordinate or conditions are needed for a fuller color specification.</p>",
    "section": "4"
   },
   {
    "id": "FRQ-10",
    "page": 16,
    "title": "Mixture location",
-   "prompt": "<p>Light 1 has <b><i>T</i></b><i><sub>1</sub>=(0.60,0.30,0.10)</i>; Light 2 has <b><i>T</i></b><i><sub>2</sub>=(0.10,0.20,0.70)</i>.</p><p><b>(a) (3 points)</b> Find both endpoint chromaticities.</p><p><b>(b) (3 points)</b> Add one unit of each and find mixture chromaticity.</p><p><b>(c) (3 points)</b> Verify that the result lies on the endpoint line segment.</p><p><b>(d) (3 points)</b> Explain why equal watts would not necessarily produce the same point.</p>",
+   "prompt": "<p>The two light stimuli have coordinates <span class=\"fl-inline\">\\mathbf T_1=(0.60,0.30,0.10)</span> and <span class=\"fl-inline\">\\mathbf T_2=(0.10,0.20,0.70)</span> in the same tristimulus system.</p><p><b>(a) (3 points)</b> Find both endpoint chromaticities.</p><p><b>(b) (3 points)</b> Add one unit of each and find mixture chromaticity.</p><p><b>(c) (3 points)</b> Verify that the result lies on the endpoint line segment.</p><p><b>(d) (3 points)</b> Explain why equal watts would not necessarily produce the same point.</p>",
    "section": "4"
   },
   {
