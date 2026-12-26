@@ -307,7 +307,7 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Plot normalized magnetization <i>m=M/M<sub>s</sub></i> against the hyperbolic tangent of a term containing <i>m</i>. At high temperature the slope at the origin is below one and only <i>m=0</i> is stable at zero field. When the slope reaches one, the critical point appears; below it, two symmetry-related nonzero stable states develop. A cavity-field calculation based only on ordinary dipolar magnetostatics predicts an interaction scale far too small for nickel or iron. The required molecular field is therefore not an anomalously huge classical magnetic field but an effective representation of quantum-mechanical exchange.</p>",
+    "body": "<p>At <span class=\"fl-inline\">H=0</span>, write <span class=\"fl-inline\">m=M/M_s</span>. The line <span class=\"fl-inline\">m</span> meets the response curve <span class=\"fl-inline\">\\tanh(T_Cm/T)</span> at the origin. The response slope there is <span class=\"fl-inline\">T_C/T</span>. It is less than one at high temperature and exceeds one below <span class=\"fl-inline\">T_C</span>, where stable solutions of opposite sign appear.</p><p>To calculate the initial susceptibility above the transition, keep a small applied field and use <span class=\"fl-inline\">\\tanh x\\simeq x</span>.</p><span class=\"fl-display\">M\\simeq\\frac{C}{T}(H+\\lambda M),\\qquad C=\\frac{\\mu_0\\mu M_s}{k_B}</span><p>Collect the terms proportional to <span class=\"fl-inline\">M</span> before dividing by <span class=\"fl-inline\">H</span>.</p><span class=\"fl-display\">(T-C\\lambda)M\\simeq CH,\\qquad \\chi^{-1}\\simeq\\frac{T-T_C}{C},\\qquad T_C=C\\lambda</span><p>A plot of inverse susceptibility against temperature has slope <span class=\"fl-inline\">1/C</span> and a temperature-axis intercept <span class=\"fl-inline\">T_C</span> in this approximation. Ordinary dipolar cavity fields are much too weak to account for typical iron or nickel ordering temperatures. The molecular field represents the effect of exchange on a spin’s energy.</p>",
     "heading": "Derivation"
    },
    {
@@ -341,6 +341,12 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The full equation rules this out. Now <span class=\"fl-inline\">0&lt;a&lt;1</span>. For every positive <span class=\"fl-inline\">m</span>, <span class=\"fl-inline\">\\tanh(am)&lt;am&lt;m</span>, so the response cannot intersect the line of slope one away from the origin. Odd symmetry gives the same conclusion for negative <span class=\"fl-inline\">m</span>. Only the disordered solution remains.</p>"
+   },
+   {
+    "heading": "Self-check · Infer an interaction scale from the disordered side",
+    "kind": "check",
+    "body": "<p>A material follows the ideal Curie–Weiss law with dimensionless susceptibilities <span class=\"fl-inline\">0.030</span> at <span class=\"fl-inline\">650\\,\\mathrm K</span> and <span class=\"fl-inline\">0.010</span> at <span class=\"fl-inline\">750\\,\\mathrm K</span>. Estimate <span class=\"fl-inline\">C</span>, <span class=\"fl-inline\">T_C</span> and <span class=\"fl-inline\">\\lambda</span> using the field convention above.</p>",
+    "answer": "<p>The rise of inverse susceptibility is <span class=\"fl-inline\">100-100/3=200/3</span> over <span class=\"fl-inline\">100\\,\\mathrm K</span>.</p><span class=\"fl-display\">C=\\frac{100\\,\\mathrm K}{200/3}=1.50\\,\\mathrm K</span><span class=\"fl-display\">T_C=650\\,\\mathrm K-\\frac{1.50\\,\\mathrm K}{0.030}=600\\,\\mathrm K</span><p>Thus <span class=\"fl-inline\">\\lambda=T_C/C=400</span> with <span class=\"fl-inline\">H</span> and <span class=\"fl-inline\">M</span> in the same units. The second reading checks the intercept because <span class=\"fl-inline\">1.50/(750-600)=0.010</span>. This extrapolation presumes the linear inverse-susceptibility law holds in the measured range.</p>"
    }
   ]
  },
