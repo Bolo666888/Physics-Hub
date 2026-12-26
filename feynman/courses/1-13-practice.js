@@ -135,7 +135,7 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>Torque and work can both have the SI unit <i>N m</i>. Why are they not the same quantity?</p>",
+   "prompt": "<p>Torque and work can both be expressed in <span class=\"fl-inline\">\\mathrm{N\\,m}</span>. What distinguishes them?</p>",
    "choices": [
     "Work is a vector while torque is a scalar.",
     "Torque is measured only in radians.",
@@ -147,12 +147,12 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>With zero gravitational potential energy at infinite separation, the potential energy of masses <i>M</i> and <i>m</i> separated by <i>r</i> is</p>",
+   "prompt": "<p>Two point masses <span class=\"fl-inline\">M</span> and <span class=\"fl-inline\">m</span> are separated by <span class=\"fl-inline\">r</span>. With zero potential energy at infinite separation, what is their gravitational potential energy?</p>",
    "choices": [
-    "<i>+GMm/r</i>",
-    "<i>-GMm/r</i>",
-    "<i>-GMm/r<sup>2</sup></i>",
-    "<i>+GMm/r<sup>2</sup></i>"
+    "<span class=\"fl-inline\">+GMm/r</span>",
+    "<span class=\"fl-inline\">-GMm/r</span>",
+    "<span class=\"fl-inline\">-GMm/r^2</span>",
+    "<span class=\"fl-inline\">+GMm/r^2</span>"
    ],
    "section": "2"
   },
@@ -171,11 +171,11 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>Why does <i>Δ U≈ mgh</i> near a spherical planet's surface?</p>",
+   "prompt": "<p>Near a spherical planet of mass <span class=\"fl-inline\">M</span> and radius <span class=\"fl-inline\">R</span>, why is the potential energy change approximately <span class=\"fl-inline\">mgh</span> for a small rise <span class=\"fl-inline\">h</span> with surface gravity <span class=\"fl-inline\">g</span>?</p>",
    "choices": [
     "Gravity is exactly constant everywhere.",
     "Potential energy is defined only near the surface.",
-    "It is the first-order small-<i>h/R</i> expansion of <i>-GMm/(R+h)</i>.",
+    "It is the first-order change in <span class=\"fl-inline\">-GMm/(R+h)</span> relative to the surface.",
     "The inverse-square law becomes linear in mass."
    ],
    "section": "2"
@@ -195,31 +195,31 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>For a conservative force in an appropriate simply connected region,</p>",
+   "prompt": "<p>Which statement holds for every closed path in a region where <span class=\"fl-inline\">\\mathbf F</span> derives from a single-valued, time-independent potential energy?</p>",
    "choices": [
-    "<i>∮</i><b><i>F</i></b><i>· d</i><b><i>r</i></b><i>&gt;0</i>",
-    "<i>∮</i><b><i>F</i></b><i>· d</i><b><i>r</i></b><i>&lt;0</i>",
-    "<i>∮</i><b><i>F</i></b><i>· d</i><b><i>r</i></b> depends on speed",
-    "<i>∮</i><b><i>F</i></b><i>· d</i><b><i>r</i></b><i>=0</i>"
+    "<span class=\"fl-inline\">\\oint\\mathbf F\\cdot d\\mathbf r&gt;0</span>",
+    "<span class=\"fl-inline\">\\oint\\mathbf F\\cdot d\\mathbf r&lt;0</span>",
+    "The circulation depends on the speed of traversal.",
+    "<span class=\"fl-inline\">\\oint\\mathbf F\\cdot d\\mathbf r=0</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>If <i>U(x,y)</i> is a potential energy, the corresponding force is</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">U(x,y)</span> is a differentiable potential energy, which expression gives its corresponding force?</p>",
    "choices": [
-    "<b><i>F</i></b><i>=∇ U</i>",
-    "<b><i>F</i></b><i>=U</i><b><i>r</i></b>",
-    "<b><i>F</i></b><i>=-∇ U</i>",
-    "<b><i>F</i></b><i>=-U/</i><b><i>r</i></b>"
+    "<span class=\"fl-inline\">\\mathbf F=\\nabla U</span>",
+    "<span class=\"fl-inline\">\\mathbf F=U\\mathbf r</span>",
+    "<span class=\"fl-inline\">\\mathbf F=-\\nabla U</span>",
+    "<span class=\"fl-inline\">\\mathbf F=-U/r</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>The potential energy of an ideal spring displaced by <i>x</i> from equilibrium is</p>",
+   "prompt": "<p>An ideal spring of stiffness <span class=\"fl-inline\">k</span> has zero potential energy at equilibrium. What is its potential energy at signed displacement <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\tfrac12kx^2</span>",
     "<span class=\"fl-inline\">-\\tfrac12kx^2</span>",
@@ -231,7 +231,7 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>A <i>1.0 kg</i> block is released from rest at spring extension <i>0.20 m</i>, with <i>k=100 N/m</i>. What is its speed at equilibrium on a frictionless surface?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">1.0\\,\\mathrm{kg}</span> block is released from rest on a frictionless horizontal surface with its spring stretched by <span class=\"fl-inline\">0.20\\,\\mathrm m</span>. For stiffness <span class=\"fl-inline\">k=100\\,\\mathrm{N/m}</span>, what speed does the block have at equilibrium?</p>",
    "choices": [
     "<i>1.0 m/s</i>",
     "<i>2.0 m/s</i>",

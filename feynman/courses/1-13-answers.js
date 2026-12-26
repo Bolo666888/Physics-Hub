@@ -102,7 +102,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-11": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Upward cable force and displacement give positive work; downward gravity gives equal negative work, leaving <i>Δ T=0</i>.</p><p><b>Diagnostic idea:</b> Separate individual work contributions before summing them into net work.</p>",
+  "why": "<p>The load moves upward at constant velocity. The cable tension equals the weight <span class=\"fl-inline\">mg</span>. During a lift through height <span class=\"fl-inline\">h</span> the forces therefore do equal and opposite work.</p><span class=\"fl-display\">W_{\\rm cable}=+mgh,\\qquad W_g=-mgh</span><span class=\"fl-display\">W_{\\rm net}=0=\\Delta K.</span><p>The crane supplies energy to raise the load even though its speed stays fixed.</p>",
   "other": {
    "A": "<p>Constant speed makes net work zero, not the work of every individual force.</p>",
    "C": "<p>Gravity opposes the upward displacement and does negative work.</p>",
@@ -112,7 +112,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Torque measures rotational tendency from a lever arm and force; work measures energy transfer through displacement.</p><p><b>Diagnostic idea:</b> Identical units do not guarantee identical physical meaning.</p>",
+  "why": "<p>Torque about an origin uses the lever arm from that origin to the point of application. Work uses the displacement of that point. The two products are different,</p><span class=\"fl-display\">\\boldsymbol\\tau=\\mathbf r\\times\\mathbf F,\\qquad</span><span class=\"fl-display\">dW=\\mathbf F\\cdot d\\mathbf r.</span><p>Pushing on a locked door at its handle can produce torque about the hinge. With no movement of the handle the force does zero work, despite the common unit of newton meters.</p>",
   "other": {
    "A": "<p>The classifications are reversed: ordinary work is scalar, torque is axial-vector-like.</p>",
    "B": "<p>Radians are dimensionless and do not define torque's distinction.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-13": {
   "answer": "B",
   "page": 5,
-  "why": "<p><i>U=-GMm/r</i> approaches zero from below at infinity and becomes more negative as separation decreases.</p><p><b>Diagnostic idea:</b> Integrating an inverse-square force over distance produces an inverse-first-power potential.</p>",
+  "why": "<p>Take increasing separation as positive. The gravitational force then has radial component <span class=\"fl-inline\">F_r=-GMm/r^2</span>. The change of potential energy is minus the work of this force.</p><span class=\"fl-display\">U(r)-U(\\infty)=-\\int_\\infty^r F_r(s)\\,ds</span><span class=\"fl-display\">=GMm\\int_\\infty^r\\frac{ds}{s^2}=-\\frac{GMm}{r}.</span><p>The value is negative and approaches zero from below as the masses separate.</p>",
   "other": {
    "A": "<p>Positive <i>GMm/r</i> would decrease toward zero during inward motion, predicting the wrong work sign for attraction.</p>",
    "C": "<p><i>1/r<sup>2</sup></i> belongs to force magnitude, not potential energy.</p>",
@@ -142,7 +142,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-15": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Expanding <i>1/(R+h)</i> for <i>h/R≪1</i> makes the leading potential difference <i>GMmh/R<sup>2</sup>=mgh</i>.</p><p><b>Diagnostic idea:</b> <i>mgh</i> is a local Taylor approximation with a convenient reference, not a separate law.</p>",
+  "why": "<p>Subtract the surface energy from the energy at radius <span class=\"fl-inline\">R+h</span> and write <span class=\"fl-inline\">g=GM/R^2</span>.</p><span class=\"fl-display\">\\Delta U=GMm\\left(\\frac1R-\\frac{1}{R+h}\\right)</span><span class=\"fl-display\">=\\frac{mgh}{1+h/R}.</span><p>For <span class=\"fl-inline\">|h|/R\\ll1</span> the leading term is <span class=\"fl-inline\">mgh</span> and the first correction is <span class=\"fl-inline\">-mgh^2/R</span>. The curvature of the full potential becomes important over larger changes of height.</p>",
   "other": {
    "A": "<p>Spherical gravity weakens with altitude and is only approximately constant locally.</p>",
    "B": "<p>Potential is defined throughout the Newtonian field outside the source.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-16": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Endpoint-only work is the defining practical property and permits a single-valued potential-energy difference.</p><p><b>Diagnostic idea:</b> Reversing a conservative path reverses work, so a round trip sums to zero.</p>",
+  "why": "<p>Choose a reference point <span class=\"fl-inline\">A</span>. The negative work from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span> can define a unique potential energy change only if the choice of route makes no difference.</p><span class=\"fl-display\">U(B)-U(A)=-\\int_A^B\\mathbf F\\cdot d\\mathbf r.</span><p>For such a force, traveling back by any other route reverses the energy difference and cancels the work on the outward leg.</p>",
   "other": {
    "B": "<p>Gravity and spring force are conservative even though their magnitudes vary.</p>",
    "C": "<p>A conservative force can oppose, align with, or be perpendicular to instantaneous velocity.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Initial and final positions coincide, so <i>-Δ U=0</i>.</p><p><b>Diagnostic idea:</b> Zero closed-loop work is equivalent to path independence under the usual domain conditions.</p>",
+  "why": "<p>A conservative force does work equal to the negative change in its single-valued potential. A closed trip begins and ends at the same point <span class=\"fl-inline\">A</span>, so</p><span class=\"fl-display\">\\oint\\mathbf F\\cdot d\\mathbf r=U(A)-U(A)=0.</span><p>Conversely, taking one route outward and another back shows that zero work around every closed path forces the outward work to be path independent.</p>",
   "other": {
    "A": "<p>A fixed positive circulation would allow net energy gain per cycle and is incompatible with a conservative force.</p>",
    "B": "<p>Reversing the loop would change a negative value to positive, again contradicting conservativeness.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 7,
-  "why": "<p><b><i>F</i></b><i>=-∇ U</i> points along the steepest spatial decrease of potential energy.</p><p><b>Diagnostic idea:</b> In one dimension the rule reduces to <i>F<sub>x</sub>=-dU/dx</i>.</p>",
+  "why": "<p>Compare the differential <span class=\"fl-inline\">dU=(\\partial_x U)\\,dx+(\\partial_y U)\\,dy</span> with the energy change from work, <span class=\"fl-inline\">dU=-F_x\\,dx-F_y\\,dy</span>. The displacements can vary independently, so corresponding coefficients must agree.</p><span class=\"fl-display\">\\mathbf F=(-\\partial_x U,-\\partial_y U)=-\\nabla U.</span><p>Where the gradient is nonzero, the force points along the steepest local decrease of potential energy.</p>",
   "other": {
    "A": "<p>A positive gradient points toward increasing potential, opposite a conservative force.</p>",
    "B": "<p>Multiplying potential by position does not generally have force units or direction.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Integrating <i>F=-kx</i> gives <span class=\"fl-inline\">U=\\tfrac12kx^2+C</span>; choosing zero at equilibrium sets <i>C=0</i>.</p><p><b>Diagnostic idea:</b> Potential is quadratic because work integrates a force linear in displacement.</p>",
+  "why": "<p>The spring pulls toward equilibrium with force <span class=\"fl-inline\">F_x=-kx</span>. Its potential energy change from equilibrium is the negative of the work done by the spring.</p><span class=\"fl-display\">U(x)-U(0)=-\\int_0^x(-ks)\\,ds</span><span class=\"fl-display\">=\\tfrac12kx^2.</span><p>For <span class=\"fl-inline\">U(0)=0</span> this is the stored energy. Equal extensions and compressions store the same amount even though their restoring forces point in opposite directions.</p>",
   "other": {
    "B": "<p>Its derivative would produce <i>F=+kx</i>, the wrong direction.</p>",
    "C": "<p><i>kx</i> has force units, not energy units.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 7,
-  "why": "<p><span class=\"fl-inline\">\\tfrac12kA^2=\\tfrac12mv^2</span> gives <i>v=A√(k/m)=0.20(10)=2.0 m/s</i>.</p><p><b>Diagnostic idea:</b> At equilibrium all ideal spring energy is kinetic, but energy-not speed-is equated first.</p>",
+  "why": "<p>Initially the energy is entirely elastic. At equilibrium the extension vanishes and the cart's energy is entirely kinetic. With initial amplitude <span class=\"fl-inline\">A=0.20\\,\\mathrm m</span>,</p><span class=\"fl-display\">\\tfrac12kA^2=\\tfrac12mv^2</span><span class=\"fl-display\">v=A\\sqrt{k/m}</span><span class=\"fl-display\">=(0.20\\,\\mathrm m)(10\\,\\mathrm{s^{-1}})=2.0\\,\\mathrm{m/s}.</span><p>Both expressions for energy give <span class=\"fl-inline\">2.0\\,\\mathrm J</span>. The speed is maximal here even though the instantaneous spring force vanishes.</p>",
   "other": {
    "A": "<p>It corresponds to only <i>0.50 J</i>, less than the stored <i>2.0 J</i>.</p>",
    "C": "<p>This doubles the speed and quadruples the required energy.</p>",
