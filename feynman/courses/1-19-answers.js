@@ -382,41 +382,41 @@ Feynman.add('1-19', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Summing <span class=\"fl-inline\">\\tfrac12 m(\\omega r)^2</span> gives <span class=\"fl-inline\">\\tfrac12 I\\omega^2</span>.</p><p><b>Reasoning checkpoint:</b> Rotational energy is the particle energy sum.</p>",
+  "why": "<p>A mass element a perpendicular distance <span class=\"fl-inline\">r_i</span> from the axis moves at speed <span class=\"fl-inline\">|\\omega|r_i</span>. Sum the kinetic energies with that common angular speed.</p><span class=\"fl-display\">K=\\sum_i\\tfrac12 m_i(\\omega r_i)^2</span><span class=\"fl-display\">=\\tfrac12\\omega^2\\sum_i m_i r_i^2=\\tfrac12 I\\omega^2</span><p>The squared speed makes the energy the same for either sense of rotation.</p>",
   "other": {
-   "A": "<p><i>Iω</i> is angular momentum.</p>",
-   "B": "<p>This omits the one-half inherited from particle kinetic energy.</p>",
-   "C": "<p>This has angular-momentum dimensions, not energy.</p>"
+   "A": "<p>This is the angular momentum component along the axis for positive signed <span class=\"fl-inline\">\\omega</span>. Energy requires a second factor of angular speed and a factor of one half.</p>",
+   "B": "<p>Each mass contributes <span class=\"fl-inline\">\\tfrac12 m_i v_i^2</span>. Omitting the half doubles the sum.</p>",
+   "C": "<p>With one power of angular speed this would predict only twice the energy for twice the speed. All speeds double and their squares quadruple.</p>"
   }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Center translation plus rotation about the center gives the complete planar rigid-body energy.</p><p><b>Reasoning checkpoint:</b> The center-of-mass choice cancels cross terms.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\mathbf v_i=\\mathbf V+\\mathbf u_i</span> with <span class=\"fl-inline\">\\mathbf u_i</span> measured relative to the mass center. The sum of relative momenta vanishes, so the cross term in the energy is</p><span class=\"fl-display\">\\mathbf V\\cdot\\sum_i m_i\\mathbf u_i=0.</span><p>The common translation contributes <span class=\"fl-inline\">MV^2/2</span>. The remaining sum uses <span class=\"fl-inline\">u_i=|\\omega|r_i</span> about the center and equals <span class=\"fl-inline\">I_{\\rm CM}\\omega^2/2</span>.</p>",
   "other": {
-   "A": "<p>This omits both one-half factors.</p>",
-   "B": "<p>Translation is missing and <i>Iω</i> is not energy.</p>",
-   "D": "<p>This product has neither the correct decomposition nor universal energy dimensions.</p>"
+   "A": "<p>Both terms are twice their particle energy sums. Setting <span class=\"fl-inline\">\\omega=0</span> would give <span class=\"fl-inline\">MV^2</span> for pure translation.</p>",
+   "B": "<p>The plate can translate while spinning. The center's speed supplies another kinetic energy term even when <span class=\"fl-inline\">\\omega=0</span>.</p>",
+   "D": "<p>The edge moment includes an extra parallel-axis contribution. Using it with the unchanged center-of-mass speed would count extra energy.</p>"
   }
  },
  "MCQ-41": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Pure rolling on a stationary surface requires <i>V<sub>CM</sub>=ω R</i>.</p><p><b>Reasoning checkpoint:</b> Translation cancels rotational contact velocity at the bottom point.</p>",
+  "why": "<p>At the bottom of a clockwise wheel the velocity relative to the center points left. Add the rightward translation and require zero horizontal slip.</p><span class=\"fl-display\">v_{\\rm bottom}=V-\\omega R=0</span><p>Thus <span class=\"fl-inline\">V=\\omega R</span>. Over one turn the elapsed time is <span class=\"fl-inline\">2\\pi/\\omega</span>, giving displacement <span class=\"fl-inline\">2\\pi R</span> as a check.</p>",
   "other": {
-   "A": "<p><i>ω/R</i> has wrong dimensions for speed.</p>",
-   "C": "<p>The center translates while the body rolls.</p>",
-   "D": "<p>Rolling generally has nonzero angular velocity.</p>"
+   "A": "<p>One turn advances the center by a circumference. At a fixed spin rate a larger wheel covers more ground per second, not less.</p>",
+   "C": "<p>The top point moves at twice the center speed. The fixed ground constrains the point at the bottom.</p>",
+   "D": "<p>The distance from the center to contact is the full radius. Using half that distance would leave the contact point sliding.</p>"
   }
  },
  "MCQ-42": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Ground-frame translational velocity <i>+V</i> and rotational velocity <i>-ω R=-V</i> cancel at contact.</p><p><b>Reasoning checkpoint:</b> Add translation and rotation as vectors for each point.</p>",
+  "why": "<p>At contact the translational contribution is <span class=\"fl-inline\">+V</span> and the rotational contribution is <span class=\"fl-inline\">-\\omega R=-V</span>. The sum vanishes at this instant.</p><span class=\"fl-display\">v_{\\rm contact}=V-\\omega R=0</span><p>The material point still has an upward acceleration <span class=\"fl-inline\">V^2/R</span> toward the center. It rises after contact as the next part of the rim takes its place.</p>",
   "other": {
-   "B": "<p>This is the center velocity.</p>",
-   "C": "<p><i>2V</i> is the top point's speed.</p>",
-   "D": "<p>This has incorrect speed dimensions.</p>"
+   "B": "<p>This is the velocity of the center. The bottom point also moves left relative to that center.</p>",
+   "C": "<p>Translation and rotation add at the top of the wheel. They oppose each other at the bottom.</p>",
+   "D": "<p>This is the bottom point's velocity in the translating center frame. The ground observer must add the forward translation.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('1-19', 'answers', {
   "page": 13,
   "why": "<p>A drop of height <span class=\"fl-inline\">h</span> supplies both translational and rotational energy. Use <span class=\"fl-inline\">\\omega=V/R</span> and write <span class=\"fl-inline\">\\beta=I/(MR^2)</span>.</p><span class=\"fl-display\">Mgh=\\tfrac12MV^2(1+\\beta).</span><p>The hoop has <span class=\"fl-inline\">\\beta=1</span>, giving <span class=\"fl-inline\">V^2=gh</span>. The disk has <span class=\"fl-inline\">\\beta=1/2</span>, giving <span class=\"fl-inline\">V^2=4gh/3</span>. The disk therefore has the greater speed.</p>",
   "other": {
-   "A": "<p>A hoop's larger <i>β=1</i> diverts more energy into rotation at a given <i>V</i>.</p>",
-   "B": "<p>Equal total energy does not require equal translational share.</p>",
-   "D": "<p>Their inertias make a definite comparison possible.</p>"
+   "A": "<p>The hoop has larger <span class=\"fl-inline\">I/(MR^2)</span>. At the same center speed it needs more rotational energy per unit mass, leaving less speed for the given drop.</p>",
+   "B": "<p>Equal available energy per unit mass fixes the sum of two terms. Their division between translation and rotation differs by shape.</p>",
+   "D": "<p>The shape factors <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">1/2</span> determine the comparison. The masses and radii cancel from the speed formula.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('1-19', 'answers', {
   "page": 13,
   "why": "<p>For rotation about a fixed axis use <span class=\"fl-inline\">L=I\\omega</span> to eliminate angular speed from the kinetic energy.</p><span class=\"fl-display\">K=\\frac12 I\\left(\\frac LI\\right)^2=\\frac{L^2}{2I}.</span><p>At the same angular momentum, doubling the inertia halves this energy.</p>",
   "other": {
-   "A": "<p><i>LI/2</i> has wrong dimensions.</p>",
-   "B": "<p>This is approximately the reciprocal of the needed relation.</p>",
-   "C": "<p>This misses the one-half and does not eliminate <i>ω</i>.</p>"
+   "A": "<p>The product has units of <span class=\"fl-inline\">\\mathrm{kg^2\\,m^4/s}</span>. The energy contains <span class=\"fl-inline\">L</span> times an angular speed.</p>",
+   "B": "<p>For nonzero <span class=\"fl-inline\">L</span> this is the exact reciprocal of the kinetic energy. It would diverge as the rotor stops.</p>",
+   "C": "<p>Substituting <span class=\"fl-inline\">L=I\\omega</span> gives <span class=\"fl-inline\">I\\omega^2</span>, twice the rotational energy.</p>"
   }
  },
  "MCQ-45": {

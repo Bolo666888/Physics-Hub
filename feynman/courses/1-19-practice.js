@@ -459,55 +459,55 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-39",
    "page": 12,
-   "prompt": "<p>For fixed-axis rigid rotation, kinetic energy is</p>",
+   "prompt": "<p>A rigid body turns at angular speed <span class=\"fl-inline\">\\omega</span> about a fixed axis. Its inertia about that same axis is <span class=\"fl-inline\">I</span>. What is its kinetic energy?</p>",
    "choices": [
-    "<i>Iω</i>.",
-    "<i>Iω<sup>2</sup></i>.",
-    "<i>Iω/2</i>.",
-    "<i>Iω<sup>2</sup>/2</i>."
+    "<span class=\"fl-inline\">I\\omega</span>",
+    "<span class=\"fl-inline\">I\\omega^2</span>",
+    "<span class=\"fl-inline\">I\\omega/2</span>",
+    "<span class=\"fl-inline\">I\\omega^2/2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>For a planar rigid body translating and rotating,</p>",
+   "prompt": "<p>A rigid plate has planar motion with center-of-mass speed <span class=\"fl-inline\">V</span>, angular speed <span class=\"fl-inline\">\\omega</span> and central normal moment of inertia <span class=\"fl-inline\">I_{\\rm CM}</span>. What is the total kinetic energy?</p>",
    "choices": [
-    "<i>K=MV<sub>CM</sub><sup>2</sup>+I<sub>CM</sub>ω<sup>2</sup></i>.",
-    "<i>K=I<sub>CM</sub>ω</i> only.",
-    "<i>K=MV<sub>CM</sub><sup>2</sup>/2+I<sub>CM</sub>ω<sup>2</sup>/2</i>.",
-    "<i>K=MV<sub>CM</sub>ω</i>."
+    "<span class=\"fl-inline\">MV^2+I_{\\rm CM}\\omega^2</span>",
+    "<span class=\"fl-inline\">\\tfrac12 I_{\\rm CM}\\omega^2</span>",
+    "<span class=\"fl-inline\">\\tfrac12 MV^2+\\tfrac12 I_{\\rm CM}\\omega^2</span>",
+    "<span class=\"fl-inline\">\\tfrac12 MV^2+\\tfrac12 I_P\\omega^2</span> about any chosen edge point <span class=\"fl-inline\">P</span>."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Rolling without slipping on a stationary surface imposes</p>",
+   "prompt": "<p>A circular wheel of radius <span class=\"fl-inline\">R</span> rolls rightward without slipping on fixed horizontal ground. Its center has speed <span class=\"fl-inline\">V</span> and its clockwise angular speed is <span class=\"fl-inline\">\\omega&gt;0</span>. What relation follows?</p>",
    "choices": [
-    "<i>V<sub>CM</sub>=ω/R</i>.",
-    "<i>V<sub>CM</sub>=ω R</i>.",
-    "<i>V<sub>CM</sub>=0</i>.",
-    "<i>ω=0</i>."
+    "<span class=\"fl-inline\">V=\\omega/R</span>",
+    "<span class=\"fl-inline\">V=\\omega R</span>",
+    "<span class=\"fl-inline\">V=2\\omega R</span>",
+    "<span class=\"fl-inline\">V=\\omega R/2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 13,
-   "prompt": "<p>For rolling without slipping, the instantaneous velocity of the contact point relative to the ground is</p>",
+   "prompt": "<p>A wheel rolls without slipping to the right at constant center speed <span class=\"fl-inline\">V&gt;0</span> on a fixed level road. What is the instantaneous ground-frame velocity of the material point touching the road?</p>",
    "choices": [
-    "zero.",
-    "<i>V<sub>CM</sub></i>.",
-    "<i>2V<sub>CM</sub></i>.",
-    "<i>ω/R</i>."
+    "Zero.",
+    "<span class=\"fl-inline\">V</span> to the right.",
+    "<span class=\"fl-inline\">2V</span> to the right.",
+    "<span class=\"fl-inline\">V</span> to the left."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-43",
    "page": 13,
-   "prompt": "<p>A hoop and solid disk roll from rest through the same height without slipping. Which reaches greater center-of-mass speed?</p>",
+   "prompt": "<p>A uniform thin hoop and a uniform solid disk roll from rest through the same vertical drop on stationary tracks. Assume no slipping and no dissipative losses. Which has the greater final center-of-mass speed?</p>",
    "choices": [
     "The hoop",
     "They tie because energy is conserved.",
@@ -519,12 +519,12 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-44",
    "page": 13,
-   "prompt": "<p>At fixed angular momentum <i>L</i>, rotational energy equals</p>",
+   "prompt": "<p>A rigid rotor spins about its fixed axis. Given its moment <span class=\"fl-inline\">I</span> and angular momentum component <span class=\"fl-inline\">L</span> about that axis, what is its rotational kinetic energy?</p>",
    "choices": [
-    "<span class=\"fl-inline\">LI/2</span>.",
-    "<span class=\"fl-inline\">2I/L^2</span>.",
-    "<span class=\"fl-inline\">I\\omega^2</span>.",
-    "<span class=\"fl-inline\">L^2/(2I)</span>."
+    "<span class=\"fl-inline\">LI/2</span>",
+    "<span class=\"fl-inline\">2I/L^2</span>",
+    "<span class=\"fl-inline\">L^2/I</span>",
+    "<span class=\"fl-inline\">L^2/(2I)</span>"
    ],
    "section": "4"
   },
