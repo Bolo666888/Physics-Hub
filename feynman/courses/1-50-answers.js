@@ -66,7 +66,7 @@ Feynman.add('1-50', 'answers', {
   "other": {
    "A": "<p>This uses the <i>5/4</i> major-third ratio.</p>",
    "B": "<p>This approximately uses <i>4/3</i>, a fourth.</p>",
-   "D": "<p>This is an octave.</p>"
+   "D": "<p>The ratio <span class=\"fl-inline\">880/440=2</span> is an octave. A just fifth uses the smaller ratio <span class=\"fl-inline\">3/2</span>.</p>"
   }
  },
  "MCQ-08": {
@@ -86,7 +86,7 @@ Feynman.add('1-50', 'answers', {
   "other": {
    "A": "<p>This is the amplitude scaling, not mean-square scaling.</p>",
    "B": "<p>No square root applies to mean square.</p>",
-   "D": "<p>This would be cubic scaling.</p>"
+   "D": "<p>A factor of <span class=\"fl-inline\">27</span> comes from cubing the scale factor. The time average here acts on <span class=\"fl-inline\">[3v(t)]^2=9v(t)^2</span>.</p>"
   }
  },
  "MCQ-10": {
@@ -106,7 +106,7 @@ Feynman.add('1-50', 'answers', {
   "other": {
    "B": "<p>That belongs to a different constant-term convention.</p>",
    "C": "<p>A waveform may have a nonzero offset.</p>",
-   "D": "<p>The fundamental uses <i>a<sub>1</sub>,b<sub>1</sub></i>.</p>"
+   "D": "<p>The fundamental has frequency <span class=\"fl-inline\">\\omega_0</span> and amplitude <span class=\"fl-inline\">\\sqrt{a_1^2+b_1^2}</span>. The constant coefficient has zero frequency.</p>"
   }
  },
  "MCQ-12": {
@@ -114,7 +114,7 @@ Feynman.add('1-50', 'answers', {
   "page": 7,
   "why": "<p>The fundamental phase advances by one full turn in one period, so <span class=\"fl-inline\">\\omega_0T=2\\pi</span>. Divide by <span class=\"fl-inline\">T</span>,</p><span class=\"fl-display\">\\omega_0=\\frac{2\\pi}{T}=2\\pi f_0.</span><p>The ordinary frequency <span class=\"fl-inline\">f_0</span> counts cycles per second, while <span class=\"fl-inline\">\\omega_0</span> measures radians per second.</p>",
   "other": {
-   "A": "<p>This has units of time.</p>",
+   "A": "<p>Dividing a period by <span class=\"fl-inline\">2\\pi</span> gives the time per radian. Angular frequency measures radians per unit time.</p>",
    "C": "<p>This has incorrect units and lacks <i>2π</i>.</p>",
    "D": "<p>This has time rather than inverse-time units.</p>"
   }
@@ -126,7 +126,7 @@ Feynman.add('1-50', 'answers', {
   "other": {
    "B": "<p>This is a subharmonic, not the fifth harmonic.</p>",
    "C": "<p>Harmonic indexing is multiplicative, not an additive hertz offset.</p>",
-   "D": "<p>The index is not squared.</p>"
+   "D": "<p>The fifth harmonic completes five cycles in one fundamental period. A frequency <span class=\"fl-inline\">25f_0</span> would describe the twenty-fifth harmonic.</p>"
   }
  },
  "MCQ-14": {
@@ -194,7 +194,7 @@ Feynman.add('1-50', 'answers', {
   "page": 9,
   "why": "<p>A delay means evaluating the old waveform at an earlier time. With <span class=\"fl-inline\">\\omega_0T=2\\pi</span>,</p><span class=\"fl-display\">\\cos[\\omega_0(t-T/4)]</span><span class=\"fl-display\">=\\cos(\\omega_0t-\\pi/2)=\\sin(\\omega_0t).</span><p>At the same delay the second harmonic shifts by <span class=\"fl-inline\">\\pi</span>, so it reverses sign. The phase shift scales with the harmonic index.</p>",
   "other": {
-   "A": "<p>That is a half-period delay.</p>",
+   "A": "<p>A sign reversal of the cosine requires a phase delay of <span class=\"fl-inline\">\\pi</span>, which takes <span class=\"fl-inline\">T/2</span>. A delay of <span class=\"fl-inline\">T/4</span> changes the phase by only <span class=\"fl-inline\">\\pi/2</span>.</p>",
    "C": "<p>That corresponds to the opposite quarter shift.</p>",
    "D": "<p>A time shift does not double frequency.</p>"
   }
@@ -205,7 +205,7 @@ Feynman.add('1-50', 'answers', {
   "why": "<p>Match the fundamental and rms level before comparing the tones. At a fixed pitch, the relative strengths of the harmonics affect the tone's quality. Their phases also determine how the waveform is shaped within a period. A spectrum rich in upper harmonics can sound different from one dominated by its fundamental.</p>",
   "other": {
    "A": "<p>Temperature affects propagation but does not uniquely specify source quality.</p>",
-   "C": "<p>Fundamental primarily organizes pitch.</p>",
+   "C": "<p>The fundamental largely sets the perceived pitch of a harmonic tone. Relative strengths of overtones can change while that pitch stays the same.</p>",
    "D": "<p>One sample cannot describe tone quality.</p>"
   }
  },
@@ -225,7 +225,7 @@ Feynman.add('1-50', 'answers', {
   "why": "<p>Let the lower fundamental be <span class=\"fl-inline\">f</span> and the upper <span class=\"fl-inline\">3f/2</span>. For equal partial frequencies the harmonic indices must satisfy <span class=\"fl-inline\">nf=m(3f/2)</span>, or <span class=\"fl-inline\">2n=3m</span>. The smallest positive pair is <span class=\"fl-inline\">n=3,m=2</span>. For instance, the third harmonic of <span class=\"fl-inline\">200\\,\\mathrm{Hz}</span> and second of <span class=\"fl-inline\">300\\,\\mathrm{Hz}</span> coincide at <span class=\"fl-inline\">600\\,\\mathrm{Hz}</span>.</p>",
   "other": {
    "B": "<p>The second harmonics remain in ratio <i>3:2</i>.</p>",
-   "C": "<p>Those frequencies are not equal.</p>",
+   "C": "<p>If the lower fundamental is <span class=\"fl-inline\">f</span>, the third harmonic of the upper is <span class=\"fl-inline\">3(3f/2)=9f/2</span>. This cannot coincide with <span class=\"fl-inline\">f</span>.</p>",
    "D": "<p>A rational ratio produces repeated common multiples.</p>"
   }
  },
@@ -235,7 +235,7 @@ Feynman.add('1-50', 'answers', {
   "why": "<p>The relative phase changes by <span class=\"fl-inline\">2\\pi(443-440)</span> radians each second, so alignment recurs every <span class=\"fl-inline\">1/3</span> second. For equal amplitudes the sum is proportional to</p><span class=\"fl-display\">\\cos(2\\pi\\,1.5t)\\cos(2\\pi\\,441.5t)</span><p>with <span class=\"fl-inline\">t</span> in seconds. Each sign of the slow cosine gives a loudness maximum, so the beat frequency is <span class=\"fl-inline\">3\\,\\mathrm{Hz}</span>.</p>",
   "other": {
    "A": "<p>This is the sum frequency, not the beat rate.</p>",
-   "B": "<p>This is the carrier average.</p>",
+   "B": "<p>The arithmetic mean <span class=\"fl-inline\">441.5\\ \\mathrm{Hz}</span> sets the fast oscillation in the sum identity. Beat maxima recur when the two phases gain one full turn on each other.</p>",
    "C": "<p>This doubles the ordinary envelope-peak rate.</p>"
   }
  },
@@ -245,7 +245,7 @@ Feynman.add('1-50', 'answers', {
   "why": "<p>The lowest frequency occupies four equal units in the ratio. One unit is <span class=\"fl-inline\">200/4=50</span> hertz. The three frequencies are</p><span class=\"fl-display\">50(4,5,6)\\,\\mathrm{Hz}=(200,250,300)\\,\\mathrm{Hz}.</span><p>Relative to the lowest they have factors <span class=\"fl-inline\">1</span>, <span class=\"fl-inline\">5/4</span> and <span class=\"fl-inline\">3/2</span>.</p>",
   "other": {
    "A": "<p>These values do not follow 4:5:6.</p>",
-   "B": "<p>This gives ratios 2:3:4.</p>",
+   "B": "<p>Dividing by <span class=\"fl-inline\">50\\ \\mathrm{Hz}</span> gives the pattern <span class=\"fl-inline\">4,6,8</span>. It skips the required fifth multiple and adds an eighth.</p>",
    "D": "<p>The integers are ratios, not hertz increments.</p>"
   }
  },
@@ -275,7 +275,7 @@ Feynman.add('1-50', 'answers', {
   "why": "<p>A vibrating source transmits a periodic force through a coupling path such as the air or a common support. If a component lies near a natural frequency and acts on the corresponding mode, successive cycles can build up a large response. Damping limits that response.</p>",
   "other": {
    "B": "<p>Mass equality alone does not ensure resonance.</p>",
-   "C": "<p>Large damping suppresses resonance.</p>",
+   "C": "<p>Large damping dissipates the transferred energy quickly. A strong resonant response requires energy to accumulate over successive cycles.</p>",
    "D": "<p>Resonance selects rather than necessarily removes components.</p>"
   }
  },
@@ -286,7 +286,7 @@ Feynman.add('1-50', 'answers', {
   "other": {
    "B": "<p>Physics does not establish a universal aesthetic command.</p>",
    "C": "<p>The mechanism does involve spectral relationships.</p>",
-   "D": "<p>Perception and context vary.</p>"
+   "D": "<p>Frequency ratios determine where harmonic components coincide. They alone do not determine how each listener evaluates that sound.</p>"
   }
  },
  "MCQ-30": {
@@ -294,7 +294,7 @@ Feynman.add('1-50', 'answers', {
   "page": 11,
   "why": "<p>Suppose two sources share a <span class=\"fl-inline\">100\\,\\mathrm{Hz}</span> fundamental. One resonant envelope emphasizes components near <span class=\"fl-inline\">500\\,\\mathrm{Hz}</span> and the other near <span class=\"fl-inline\">800\\,\\mathrm{Hz}</span>. This favors the fifth harmonic in one case and the eighth in the other, allowing different tone qualities with the same pitch.</p>",
   "other": {
-   "A": "<p>Different envelopes alter quality.</p>",
+   "A": "<p>Changing the formant envelope changes which harmonics stand out. That spectral difference can distinguish sounds with identical fundamental frequency.</p>",
    "C": "<p>Linear sound speed is set mainly by the medium.</p>",
    "D": "<p>Formant envelopes operate on spectral components.</p>"
   }
@@ -456,7 +456,7 @@ Feynman.add('1-50', 'answers', {
   "other": {
    "A": "<p>Mean voltage is not enough for AC power.</p>",
    "C": "<p>This is the current-form relation applied to voltage.</p>",
-   "D": "<p>This has incorrect dimensions.</p>"
+   "D": "<p>Divide the rms voltage by <span class=\"fl-inline\">R</span> once to get rms current. A second division gives amperes per ohm, while the power requires multiplying rms voltage by rms current.</p>"
   }
  },
  "MCQ-47": {
