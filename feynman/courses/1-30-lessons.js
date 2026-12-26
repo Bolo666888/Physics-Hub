@@ -59,7 +59,7 @@ Feynman.add('1-30', 'lessons', [
     "heading": "Self-check · Removing a single source",
     "kind": "check",
     "body": "<p>Twenty equal phasors cancel at the first null in Worked Example 3. If exactly one radiator is switched off and all the others keep their original amplitudes and phases, how bright is that direction relative to the original principal maximum?</p>",
-    "answer": "<p>The sum of the remaining phasors is the negative of the missing one. The amplitude there is one source amplitude, whereas the original maximum had twenty. The intensity ratio is <span class=\"fl-inline\">1/20^2=1/400</span>. The missing element changes the phase of the residual according to its position, but its magnitude is the same for any single omission.</p>"
+    "answer": "<p>The original sum at the null is zero. Removing the <span class=\"fl-inline\">j</span>th phasor leaves <span class=\"fl-inline\">-Ae^{i\\phi_j}</span>. Its magnitude is <span class=\"fl-inline\">|A|</span>, compared with <span class=\"fl-inline\">20|A|</span> at the original principal maximum. Thus</p><span class=\"fl-display\">\\frac{I_{\\rm residual}}{I_{\\rm max,original}}=\\frac{|A|^2}{|20A|^2}=\\frac1{400}.</span><p>Changing which element is absent changes the residual phase, but its magnitude stays the same for any single omission.</p>"
    }
   ]
  },
@@ -152,7 +152,7 @@ Feynman.add('1-30', 'lessons', [
     "heading": "Self-check · Halving the illuminated width",
     "kind": "check",
     "body": "<p>A mask covers half of the <span class=\"fl-inline\">10\\,000</span> illuminated grooves, leaving one contiguous half exposed. At <span class=\"fl-inline\">500.0\\ \\mathrm{nm}</span> in second order, can the ideal grating still resolve a pair separated by <span class=\"fl-inline\">0.0400\\ \\mathrm{nm}</span> under the Rayleigh criterion?</p>",
-    "answer": "<p>The mask leaves <span class=\"fl-inline\">N=5000</span> active lines and the same groove spacing. The order direction is unchanged, but the first-null spacing is now <span class=\"fl-inline\">500/(2\\cdot5000)=0.0500\\ \\mathrm{nm}</span>. The pair was above the original <span class=\"fl-inline\">0.0250\\ \\mathrm{nm}</span> limit and falls below the new one.</p>"
+    "answer": "<p>The groove spacing stays fixed, so the principal directions stay fixed too. The contiguous mask leaves <span class=\"fl-inline\">N=5000</span> active grooves. In order <span class=\"fl-inline\">m=2</span> the ideal resolution limit is now</p><span class=\"fl-display\">\\Delta\\lambda_{\\rm min}=\\frac{\\lambda}{mN}=\\frac{500.0\\,\\mathrm{nm}}{2(5000)}=0.0500\\,\\mathrm{nm}.</span><p>The separation <span class=\"fl-inline\">0.0400\\,\\mathrm{nm}</span> exceeds the original limit of <span class=\"fl-inline\">0.0250\\,\\mathrm{nm}</span> but falls below the new one. The masked grating cannot resolve this pair by the stated criterion.</p>"
    }
   ]
  },
@@ -191,7 +191,7 @@ Feynman.add('1-30', 'lessons', [
     "heading": "Self-check · Mistaking the diameter for the radius",
     "kind": "check",
     "body": "<p>A scan across the center of a circular dish's beam shows the first nulls separated by <span class=\"fl-inline\">1.17^\\circ</span>. At <span class=\"fl-inline\">0.210\\ \\mathrm m</span> wavelength what diameter does this imply for a uniformly illuminated aperture?</p>",
-    "answer": "<p>Take half the angular separation, <span class=\"fl-inline\">\\theta_1=0.585^\\circ\\approx0.0102\\ \\mathrm{rad}</span>. The diameter is <span class=\"fl-inline\">D=1.22\\lambda/\\sin\\theta_1\\approx25.1\\ \\mathrm m</span>, consistent with the original dish after rounding. Using the full width in the formula would underestimate the diameter by about a factor of two.</p>"
+    "answer": "<p>The scan gives a full null-to-null width. The first minimum lies at <span class=\"fl-inline\">\\theta_1=1.17^\\circ/2=0.585^\\circ</span> from the central maximum. Use the circular aperture condition,</p><span class=\"fl-display\">D=\\frac{1.22\\lambda}{\\sin\\theta_1}=\\frac{1.22(0.210\\,\\mathrm m)}{\\sin0.585^\\circ}\\approx25.1\\,\\mathrm m.</span><p>This agrees with the original dish to the accuracy of the scan. Using the full angular width would give roughly half the diameter.</p>"
    }
   ]
  },
@@ -235,7 +235,7 @@ Feynman.add('1-30', 'lessons', [
     "heading": "Self-check · How many Bragg orders?",
     "kind": "check",
     "body": "<p>At the same wavelength and plane spacing as Worked Example 15, is a second-order peak geometrically possible? What about third order? Give the second-order detector angle if it exists.</p>",
-    "answer": "<p>For order <span class=\"fl-inline\">m</span> the required sine is <span class=\"fl-inline\">m(0.385)</span>. At <span class=\"fl-inline\">m=2</span> this gives <span class=\"fl-inline\">0.770</span>, so the detector angle is <span class=\"fl-inline\">2\\sin^{-1}(0.770)\\approx100.7^\\circ</span>. Third order would require a sine of <span class=\"fl-inline\">1.155</span>, which is impossible. An allowed angle alone does not guarantee a strong reflected signal.</p>"
+    "answer": "<p>Bragg's law gives <span class=\"fl-inline\">\\sin\\theta_m=m\\lambda/(2d)=0.385m</span>. At second order this is <span class=\"fl-inline\">0.770</span>, so the angle from the planes is about <span class=\"fl-inline\">50.35^\\circ</span>. The detector turns through twice that angle,</p><span class=\"fl-display\">2\\theta_2=2\\arcsin(0.770)\\approx100.7^\\circ.</span><p>Third order would require a sine of <span class=\"fl-inline\">1.155</span> and is geometrically impossible. Even at an allowed angle, cancellation within a unit cell can weaken a peak.</p>"
    }
   ]
  },
@@ -335,7 +335,7 @@ Feynman.add('1-30', 'lessons', [
     "heading": "Self-check - Two ways to enlarge a sharp aperture",
     "kind": "check",
     "body": "<p>For the scalar radial integral, let the upper path limit be <span class=\"fl-inline\">R=z+N\\lambda</span> or <span class=\"fl-inline\">R=z+(N+\\tfrac12)\\lambda</span>, where <span class=\"fl-inline\">N</span> is a positive integer. What do the two sequences give as <span class=\"fl-inline\">N</span> grows?</p>",
-    "answer": "<p>With <span class=\"fl-inline\">k\\lambda=2\\pi</span>, the first endpoint phasor equals <span class=\"fl-inline\">e^{-ikz}</span> and the second is its negative. The corresponding integrals are <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">2e^{-ikz}/(ik)</span> for every <span class=\"fl-inline\">N</span>. Distinct subsequences cannot have a common limit. The tapered value <span class=\"fl-inline\">e^{-ikz}/(ik)</span> follows from the stated convergence prescription.</p>"
+    "answer": "<p>Evaluate the finite integral first,</p><span class=\"fl-display\">\\int_z^R e^{-ikr}\\,dr=\\frac{e^{-ikz}-e^{-ikR}}{ik}.</span><p>Since <span class=\"fl-inline\">k\\lambda=2\\pi</span>, the endpoint phasor is <span class=\"fl-inline\">e^{-ikz}</span> after an integer number of wavelengths and <span class=\"fl-inline\">-e^{-ikz}</span> after an extra half wavelength. The two sequences therefore give <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">2e^{-ikz}/(ik)</span> for every <span class=\"fl-inline\">N</span>.</p><p>Distinct subsequences exclude an ordinary infinite-limit integral. The value <span class=\"fl-inline\">e^{-ikz}/(ik)</span> requires the specified taper before removing the cutoff.</p>"
    }
   ]
  },
