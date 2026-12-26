@@ -289,9 +289,76 @@ Feynman.add('2-21', 'lessons', [
   "page": 32,
   "groups": [
    {
-    "body": "<ul><li><b>Retarded position and observation event:</b> Do not assume that The field always points from the charge's present position and only its magnitude is delayed. Instead, Insert the solved retarded time back into the light-cone condition and verify that the travel distance equals c times the elapsed time.</li><li><b>Three contributions and two radial scalings in a moving-charge field:</b> Do not assume that All terms are just the static Coulomb field evaluated at a delayed time. Instead, Compare amplitudes after doubling distance: the combined inverse-square part falls to one quarter, while the inverse-distance radiation part falls to one half.</li><li><b>Transverse acceleration controls distant radiation:</b> Do not assume that The radiation field is strongest along the acceleration direction because that is where the charge moves. Instead, Set the observation direction parallel to the acceleration and confirm zero leading field; set it perpendicular and recover the maximum amplitude.</li><li><b>Maxwell equations as the foundation of light:</b> Do not assume that Because potentials are not unique, their retarded solutions cannot make unique physical predictions. Instead, Verify that the potential definitions make magnetic divergence vanish identically and Faraday's law hold identically.</li><li><b>Potentials and the Lorenz condition:</b> Do not assume that The Lorenz condition is a new measurable constraint that changes the electric and magnetic fields. Instead, Combine the Lorenz condition with charge continuity and verify that the retarded scalar and vector sources are mutually consistent.</li><li><b>The generic sourced wave equation:</b> Do not assume that The differential equation alone forces the retarded solution and forbids every homogeneous addition. Instead, Substitute the units appropriate to scalar and vector potentials and confirm that the source term matches the wave operator.</li><li><b>Outgoing spherical response of a point source:</b> Do not assume that The inverse-radius factor represents dissipative loss of field energy into empty space. Instead, At fixed retarded phase, verify that doubling radius halves amplitude and that the integrated quadratic flux can remain constant.</li><li><b>The source hidden at the spherical origin:</b> Do not assume that Because the wave equation is homogeneous for every radius one can calculate, no source or inner boundary is required. Instead, Integrate the corresponding flux over a small enclosing sphere and verify a finite limit rather than zero.</li><li><b>Superposition over an extended source:</b> Do not assume that All source elements may be evaluated at the same retarded time because the observer has only one clock. Instead, For a source much smaller than its distance, expand distances and delays and identify when a common far-zone delay is justified.</li><li><b>Retarded scalar potential:</b> Do not assume that The potential at a given time depends only on the total charge, never on how charge is distributed or moving. Instead, Take the static limit and confirm recovery of the ordinary Coulomb potential for a fixed charge distribution.</li><li><b>Retarded vector potential:</b> Do not assume that Only the current at the observer's clock time contributes, because vector potential is not a physical field. Instead, For a steady current, remove time dependence and confirm agreement with the magnetostatic vector-potential integral.</li><li><b>Reconstructing fields from retarded potentials:</b> Do not assume that The gradient differentiates only geometric distance; delayed source variables are constant during spatial differentiation. Instead, Differentiate a sample function f of t minus r over c divided by r and exhibit both radial powers.</li></ul>",
-    "heading": "Misconception repair workshop",
-    "kind": "alert"
+    "kind": "check",
+    "heading": "Self-check · Which position fixes the delay?",
+    "body": "<p>A source approaching at <span class=\"fl-inline\">0.20c</span> is four light-seconds away at reception. Was the signal emitted four seconds ago? Assume uniform motion.</p>",
+    "answer": "<p>Earlier the source was farther away. During a delay <span class=\"fl-inline\">\\tau</span> it has traveled <span class=\"fl-inline\">0.20c\\tau</span> toward the observer. The light-travel condition gives</p><span class=\"fl-display\">c\\tau=c(4\\,\\mathrm s)+0.20c\\tau,\\qquad \\tau=5\\,\\mathrm s.</span><p>At emission the distance was five light-seconds. This checks the retarded event directly without assuming a field direction from the source's present or past location.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · Which field contribution survives at a distance?",
+    "body": "<p>At radius <span class=\"fl-inline\">R</span>, a velocity-field amplitude is four times the radiation amplitude. What is their ratio at <span class=\"fl-inline\">2R</span> and <span class=\"fl-inline\">4R</span> along the same direction for the same emission event?</p>",
+    "answer": "<p>Compare the net <span class=\"fl-inline\">1/R^2</span> velocity field with the <span class=\"fl-inline\">1/R</span> radiation field. Doubling the distance divides the first amplitude by four and the second by two. Their ratio falls from four to two and then to one. The three derivative terms of a moving-charge formula can combine into just these two radial powers.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · Where is the radiation weak?",
+    "body": "<p>In the low-speed limit, a charge accelerates along <span class=\"fl-inline\">z</span>. At equal retarded distance, how does the radiation intensity at <span class=\"fl-inline\">30^\\circ</span> to the axis compare with its value at <span class=\"fl-inline\">90^\\circ</span>?</p>",
+    "answer": "<p>Only the component of acceleration perpendicular to the viewing direction contributes. Its magnitude is <span class=\"fl-inline\">a\\sin\\theta</span>. Intensity depends on the square of that amplitude.</p><span class=\"fl-display\">\\frac{I(30^\\circ)}{I(90^\\circ)}=\\sin^2(30^\\circ)=\\frac14.</span><p>Along the acceleration axis the leading radiation vanishes even though the acceleration itself is nonzero.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · What do the potential definitions guarantee?",
+    "body": "<p>Use <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> and <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span>. Which two Maxwell equations follow without knowing the charge or current?</p>",
+    "answer": "<p>The divergence of the curl defining <span class=\"fl-inline\">\\mathbf B</span> vanishes. The curl of the scalar gradient vanishes too, so</p><span class=\"fl-display\">\\nabla\\times\\mathbf E=-\\partial_t(\\nabla\\times\\mathbf A)=-\\partial_t\\mathbf B.</span><p>These identities hold in every smooth gauge. The other two Maxwell equations still have to account for the sources.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · Is the Lorenz condition a new field measurement?",
+    "body": "<p>Write <span class=\"fl-inline\">G=\\nabla\\cdot\\mathbf A+c^{-2}\\partial_t\\phi</span>. The Lorenz condition sets <span class=\"fl-inline\">G=0</span>. Under <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\chi</span> and <span class=\"fl-inline\">\\phi'=\\phi-\\partial_t\\chi</span>, what changes in <span class=\"fl-inline\">G</span> and in the fields?</p>",
+    "answer": "<p>Substituting into the definition gives</p><span class=\"fl-display\">G'=G+\\nabla^2\\chi-c^{-2}\\partial_t^2\\chi.</span><p>The magnetic change is the curl of a gradient. The two electric changes cancel by equality of mixed derivatives. Choosing <span class=\"fl-inline\">G'=0</span> selects a description of the same fields, with further freedom to add a homogeneous wave solution to <span class=\"fl-inline\">\\chi</span>.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · What selects an outgoing response?",
+    "body": "<p>Suppose <span class=\"fl-inline\">\\psi_{\\rm ret}</span> solves a sourced wave equation. Does adding <span class=\"fl-inline\">g(t-x/c)</span> for any smooth function <span class=\"fl-inline\">g</span> alter the source? Would that sum still describe an isolated source with no incident wave?</p>",
+    "answer": "<p>The added term has <span class=\"fl-inline\">\\partial_x^2g=g''/c^2</span> and <span class=\"fl-inline\">\\partial_t^2g=g''</span>, so the wave operator on it vanishes. The source stays the same. A nonzero incoming plane wave changes the boundary or initial data, which can rule out the addition even though the differential equation allows it.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · Does inverse-radius spreading dissipate energy?",
+    "body": "<p>The amplitude of an outgoing radiation wave falls by a factor of three when its radius triples. For a fixed angular pattern and retarded phase, what happens to the power crossing a sphere?</p>",
+    "answer": "<p>The power per area falls by a factor of nine because it scales with amplitude squared. Each fixed solid angle covers nine times the area. Thus <span class=\"fl-inline\">r^2S_r\\,d\\Omega</span> stays unchanged and so does its angular integral. The signal has spread over more surface.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · What happens at the spherical origin?",
+    "body": "<p>For <span class=\"fl-inline\">\\psi=S(t-r/c)/(4\\pi r)</span> the wave equation is homogeneous at <span class=\"fl-inline\">r&gt;0</span>. Evaluate the outward integral of <span class=\"fl-inline\">\\nabla\\psi</span> on a small sphere as its radius tends to zero, assuming smooth <span class=\"fl-inline\">S</span>.</p>",
+    "answer": "<p>The radial derivative acts on both the delay and the inverse radius. Multiplication by the sphere area gives</p><span class=\"fl-display\">4\\pi r^2\\partial_r\\psi=-S(t-r/c)-\\frac rcS'(t-r/c).</span><p>This approaches <span class=\"fl-inline\">-S(t)</span>. The volume integral of <span class=\"fl-inline\">c^{-2}\\partial_t^2\\psi</span> shrinks as <span class=\"fl-inline\">r^2</span>, leaving a finite source term at the origin.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · When can two emitters use one delay?",
+    "body": "<p>Two in-phase emitters are separated by <span class=\"fl-inline\">\\lambda/2</span> along the line of sight to a distant detector. Their distances are almost equal in fractional terms. Can their propagation phases be set equal?</p>",
+    "answer": "<p>Their amplitudes have nearly equal inverse-distance factors, but the path difference is still <span class=\"fl-inline\">\\lambda/2</span>. The phase difference is <span class=\"fl-inline\">(2\\pi/\\lambda)(\\lambda/2)=\\pi</span>, giving cancellation for equal amplitudes. Equal delays require a small projected size compared with the wavelength as well as a far detector.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · Does zero net charge imply zero potential?",
+    "body": "<p>A fixed pair <span class=\"fl-inline\">+q,-q</span> has distances <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">2a</span> from a detector. Evaluate the scalar potential there with zero at infinity. What does this test about the retarded integral?</p>",
+    "answer": "<p>For stationary sources the density is the same at each retarded time as it is now. The integral becomes an ordinary Coulomb sum, with each charge weighted by its own inverse distance.</p><span class=\"fl-display\">\\phi=\\frac{q}{4\\pi\\epsilon_0}\\left(\\frac1a-\\frac1{2a}\\right)=\\frac{q}{8\\pi\\epsilon_0 a}.</span><p>Net charge alone discards the geometry that makes this value nonzero.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · Which current enters the vector potential?",
+    "body": "<p>In the retarded solution in Lorenz gauge a compact source is a distance <span class=\"fl-inline\">R</span> away. Its current density is proportional to <span class=\"fl-inline\">\\cos\\omega t</span>. What factor multiplies that source element at observation time <span class=\"fl-inline\">t</span>? What happens for steady current?</p>",
+    "answer": "<p>At that element the factor is</p><span class=\"fl-display\">\\frac{\\cos[\\omega(t-R/c)]}{R}.</span><p>The prefactor <span class=\"fl-inline\">\\mu_0/(4\\pi)</span> and the vector amplitude multiply this factor in the volume integral. For steady current the delay no longer affects the source value, yielding the magnetostatic inverse-distance integral.</p>"
+   },
+   {
+    "kind": "check",
+    "heading": "Self-check · How do two distance powers arise?",
+    "body": "<p>At fixed observation time, differentiate <span class=\"fl-inline\">\\psi=f(t-r/c)/r</span> with respect to radius. What term would be lost by treating the source time as constant?</p>",
+    "answer": "<p>Write <span class=\"fl-inline\">u=t-r/c</span>, so <span class=\"fl-inline\">\\partial_r u=-1/c</span>. The product rule gives</p><span class=\"fl-display\">\\partial_r\\psi=-\\frac{f(u)}{r^2}-\\frac{f'(u)}{cr}.</span><p>The second term comes from the changing delay. Dropping it removes the more slowly decaying contribution of a time-dependent source. For constant <span class=\"fl-inline\">f</span> only the inverse-square term remains.</p>"
    },
    {
     "body": "<p>Causal Maxwell solutions begin with retarded time. A point source launches an inverse-radius spherical response, and linear superposition turns that response into retarded integrals over arbitrary charge and current densities. Spatial differentiation must include the delayed source argument, which is why changing sources generate one-over-distance radiation in addition to faster-decaying near terms. A compact oscillating dipole makes the hierarchy explicit: dipole, induction, and acceleration fields dominate different zones, and the far fields are transverse with a characteristic angular pattern. For a moving point charge, the retarded integration slice is not a simultaneous slice; its Jacobian produces the factor built from one minus the viewing-direction component of velocity divided by c. The resulting Liénard-Wiechert scalar and vector potentials are exact. Uniform motion then reveals anisotropic laboratory potentials, a magnetic field without radiation, and the coordinate structure of a Lorentz boost.</p><p>The unifying strategy is to begin with a local law, supply the source and boundary information that makes a solution physical, and then connect the model to an observable. Geometry determines which components may exist; frequency determines which approximations survive; conservation laws constrain signs and scaling; and limiting cases reveal whether a compact result has been overextended. The chapter therefore belongs to one continuous Maxwell framework rather than to a collection of unrelated tricks.</p>",
