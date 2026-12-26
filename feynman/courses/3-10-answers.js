@@ -4,9 +4,9 @@ Feynman.add('3-10', 'answers', {
   "page": 3,
   "why": "<p>In the orthonormal localized basis, the symmetric column has equal components. Each row of the matrix then gives the same factor.</p><span class=\"fl-display\">\\begin{pmatrix}\\alpha&amp;-J\\\\-J&amp;\\alpha\\end{pmatrix}\\binom11=(\\alpha-J)\\binom11.</span><p>The antisymmetric column has eigenvalue <span class=\"fl-inline\">\\alpha+J</span>, higher by <span class=\"fl-inline\">2J</span>.</p>",
   "other": {
-   "A": "<p>The antisymmetric combination is <i>α+J</i>.</p>",
-   "B": "<p>Localized orbitals are not eigenstates when coupling is present.</p>",
-   "C": "<p>The coupling produces a <i>2J</i> split.</p>"
+   "A": "<p>For opposite signs the off-diagonal term contributes <span class=\"fl-inline\">+J</span> to the eigenvalue, giving the higher orbital.</p>",
+   "B": "<p>Its energy expectation is <span class=\"fl-inline\">\\alpha</span>, but the coupling gives a component on the other center when <span class=\"fl-inline\">H</span> acts.</p>",
+   "C": "<p>Equal on-site energies make the localized levels degenerate only before coupling. A nonzero <span class=\"fl-inline\">J</span> separates the eigenvalues by <span class=\"fl-inline\">2J</span>.</p>"
   }
  },
  "MCQ-02": {
@@ -14,9 +14,9 @@ Feynman.add('3-10', 'answers', {
   "page": 3,
   "why": "<p>Add the nuclear repulsion to the lower electronic energy to obtain the full potential curve <span class=\"fl-inline\">U(R)</span>. At a regular stable minimum <span class=\"fl-inline\">U'(R_e)=0</span> and <span class=\"fl-inline\">U''(R_e)&gt;0</span>. For binding the minimum must lie below the separated fragments. For a quantum vibrational state also check that its energy is below threshold.</p>",
   "other": {
-   "B": "<p>Coupling alone omits competing terms.</p>",
-   "C": "<p>Density is suggestive but not a sufficient energy test.</p>",
-   "D": "<p>Repulsion opposes small separation.</p>"
+   "B": "<p>The proton repulsion adds a separation-dependent slope and energy. A minimum of the electronic part need not survive in the sum.</p>",
+   "C": "<p>Positive curvature can give local stability while separation remains energetically favorable.</p>",
+   "D": "<p>With negative curvature the force <span class=\"fl-inline\">-U'</span> drives a small displacement farther from the stationary point.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('3-10', 'answers', {
   "page": 3,
   "why": "<p>For equivalent centers <span class=\"fl-inline\">E_{\\rm upper}-E_{\\rm lower}=2|J(R)|</span>. As separation becomes large the localized tails overlap less, the coupling vanishes and the two electronic energies approach the same isolated-center value.</p>",
   "other": {
-   "A": "<p>This reverses the overlap trend.</p>",
-   "B": "<p>Rest energy is unrelated to the splitting.</p>",
-   "C": "<p>The coupling is separation dependent.</p>"
+   "A": "<p>Both levels approach the same atomic energy. The binding energy of one center is measured from a different reference.</p>",
+   "B": "<p>The repulsion contributes the same energy to both curves at fixed <span class=\"fl-inline\">R</span> and cancels from the splitting.</p>",
+   "C": "<p>The tails of the two orbitals overlap less as the distance increases. Treating <span class=\"fl-inline\">J</span> as constant misses this dependence.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('3-10', 'answers', {
   "page": 4,
   "why": "<p>In the static massive-field equation the inverse length is <span class=\"fl-inline\">\\kappa=mc/\\hbar</span>. The radial solution contains <span class=\"fl-inline\">e^{-\\kappa R}</span>, which falls by a factor <span class=\"fl-inline\">e</span> over <span class=\"fl-inline\">\\lambda=1/\\kappa=\\hbar/(mc)</span>.</p>",
   "other": {
-   "B": "<p>This has inverse-length units.</p>",
-   "C": "<p>This has incorrect mass dependence and dimensions.</p>",
-   "D": "<p>This is not a length.</p>"
+   "B": "<p>This is the decay constant multiplying <span class=\"fl-inline\">R</span> in the exponent. Its units are inverse length.</p>",
+   "C": "<p>This interval changes the exponent by <span class=\"fl-inline\">-2\\pi</span>. The requested decrease requires a change of <span class=\"fl-inline\">-1</span>.</p>",
+   "D": "<p>Half the decay length gives a factor <span class=\"fl-inline\">e^{-1/2}</span> for <span class=\"fl-inline\">RV</span>. It would give <span class=\"fl-inline\">1/e</span> for the squared magnitude.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('3-10', 'answers', {
   "page": 4,
   "why": "<p>Outside a point source the radial equation reduces to <span class=\"fl-inline\">(RV)''=(RV)/\\lambda^2</span>. Requiring the solution to decay at infinity selects <span class=\"fl-inline\">RV\\propto e^{-R/\\lambda}</span>. Dividing by <span class=\"fl-inline\">R</span> restores the three-dimensional geometric factor.</p>",
   "other": {
-   "A": "<p>The interaction would diverge at large distance.</p>",
-   "C": "<p>This is long-range growth, not finite range.</p>",
-   "D": "<p>An undamped oscillation misses the mass-induced range.</p>"
+   "A": "<p>This solves the differential equation, but exponential growth dominates the denominator at large distance.</p>",
+   "C": "<p>The one-dimensional exponential solves the equation for <span class=\"fl-inline\">RV</span>. Multiplying this proposed <span class=\"fl-inline\">V</span> by <span class=\"fl-inline\">R</span> introduces an extra derivative term.</p>",
+   "D": "<p>Twice differentiating the cosine gives a minus sign. The given equation has positive <span class=\"fl-inline\">1/\\lambda^2</span>.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('3-10', 'answers', {
   "page": 4,
   "why": "<p>The scalar factor <span class=\"fl-inline\">e^{-R/\\lambda}/R</span> captures the connection between mediator mass and range. A single central function cannot describe channels with different spin, isospin or tensor dependence. The lesson therefore uses it to estimate the long-distance scale.</p>",
   "other": {
-   "B": "<p>QCD and short-range physics cannot be omitted universally.</p>",
-   "C": "<p>Nuclear forces have spin, isospin, and tensor structure.</p>",
-   "D": "<p>Exchange is a quantum-field amplitude process.</p>"
+   "B": "<p>The scale is <span class=\"fl-inline\">\\lambda=\\hbar/(mc)</span>. Increasing the mass shortens the exponential tail.</p>",
+   "C": "<p>The displayed potential has no spin operators or preferred direction. Such an effect needs more than radial dependence.</p>",
+   "D": "<p>An additional term of much shorter range can change the inner curve substantially while barely affecting the tail.</p>"
   }
  },
  "MCQ-07": {

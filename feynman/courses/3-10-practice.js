@@ -6,69 +6,69 @@ Feynman.add('3-10', 'practice', {
    "prompt": "<p>Two equivalent orthonormal center states have diagonal energy <span class=\"fl-inline\">\\alpha</span> and real coupling <span class=\"fl-inline\">-J</span> with <span class=\"fl-inline\">J&gt;0</span>. Which orbital lies lower?</p>",
    "choices": [
     "The antisymmetric combination with electronic energy <span class=\"fl-inline\">\\alpha-J</span>.",
-    "Either localized orbital with energy <i>α-2J</i>.",
-    "Both combinations remain degenerate for nonzero <i>J</i>.",
-    "The symmetric combination with electronic energy <i>α-J</i>."
+    "A localized orbital with energy <span class=\"fl-inline\">\\alpha</span>.",
+    "Both combinations at energy <span class=\"fl-inline\">\\alpha</span>.",
+    "The symmetric combination with electronic energy <span class=\"fl-inline\">\\alpha-J</span>."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>At the level of the total molecular-ion potential curve, what indicates a stable equilibrium against small displacements and separation?</p>",
+   "prompt": "<p>Which property of the total potential <span class=\"fl-inline\">U(R)</span> indicates a restoring force for small displacements and a positive energy cost for dissociation from equilibrium?</p>",
    "choices": [
-    "A minimum of the complete energy curve below the dissociation limit.",
-    "A negative off-diagonal matrix element by itself.",
-    "Any finite electron density between protons.",
-    "A proton-proton repulsion that grows without bound."
+    "A point <span class=\"fl-inline\">R_e</span> with <span class=\"fl-inline\">U'(R_e)=0</span>, <span class=\"fl-inline\">U''(R_e)&gt;0</span> and <span class=\"fl-inline\">U(R_e)&lt;U(\\infty)</span>.",
+    "A minimum of the electronic energy alone below its value at infinity.",
+    "A local minimum of <span class=\"fl-inline\">U</span> above the energy of the separated fragments.",
+    "A stationary point below the dissociation limit with <span class=\"fl-inline\">U''(R_e)&lt;0</span>."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>What happens to the molecular-ion bonding split as <i>R→∞</i>?</p>",
+   "prompt": "<p>Which statement describes the electronic splitting of two equivalent centers as their separation <span class=\"fl-inline\">R</span> becomes very large?</p>",
    "choices": [
-    "It grows linearly with <i>R</i>.",
-    "It approaches the proton rest energy.",
-    "It remains exactly <i>2J(0)</i>.",
-    "It tends to zero as orbital overlap and coupling vanish."
+    "It approaches the binding energy of the isolated atomic orbital.",
+    "It equals the proton repulsion at each separation.",
+    "It stays at its value at equilibrium separation.",
+    "It tends to zero as the coupling vanishes."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>In a static Yukawa potential produced by exchange of a particle of mass <span class=\"fl-inline\">m&gt;0</span>, what is the exponential decay length?</p>",
+   "prompt": "<p>A static Yukawa potential has <span class=\"fl-inline\">R V(R)\\propto e^{-mcR/\\hbar}</span> with <span class=\"fl-inline\">m&gt;0</span>. By what increase of <span class=\"fl-inline\">R</span> does the magnitude of <span class=\"fl-inline\">RV</span> fall to <span class=\"fl-inline\">1/e</span> of its value?</p>",
    "choices": [
-    "<i>λ=</i>ℏ<i>/(mc)</i>",
-    "<i>λ=mc/</i>ℏ",
-    "<i>λ=</i>ℏ <i>c/m<sup>2</sup></i>",
-    "<i>λ=m/</i>ℏ <i>c</i>"
+    "<span class=\"fl-inline\">\\hbar/(mc)</span>",
+    "<span class=\"fl-inline\">mc/\\hbar</span>",
+    "<span class=\"fl-inline\">h/(mc)</span>",
+    "<span class=\"fl-inline\">\\hbar/(2mc)</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>Which factor characterizes the historical Yukawa large-distance form?</p>",
+   "prompt": "<p>In three spatial dimensions the exterior radial solution satisfies <span class=\"fl-inline\">(RV)''=(RV)/\\lambda^2</span> for <span class=\"fl-inline\">\\lambda&gt;0</span>. Which nonzero radial dependence also tends to zero at infinity?</p>",
    "choices": [
     "<span class=\"fl-inline\">e^{R/\\lambda}/R</span>",
     "<span class=\"fl-inline\">e^{-R/\\lambda}/R</span>",
-    "<i>R<sup>2</sup></i> with no decay",
-    "<i>cos(R/λ)</i> with constant magnitude"
+    "<span class=\"fl-inline\">e^{-R/\\lambda}</span>",
+    "<span class=\"fl-inline\">\\cos(R/\\lambda)/R</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>How should the one-boson Yukawa potential be described today?</p>",
+   "prompt": "<p>A scalar potential <span class=\"fl-inline\">V(R)=g\\,e^{-R/\\lambda}/R</span> is fitted in one nuclear channel. Which use of the model is justified?</p>",
    "choices": [
-    "As an effective description of a long-distance scale with additional structure needed for realistic nuclear forces.",
-    "As an exact replacement for QCD at every distance.",
-    "As proof that nuclear force has no spin dependence.",
-    "As a classical trajectory of visible pions between fixed nucleons."
+    "Estimating the range associated with a mediator mass, while treating spin and tensor effects separately.",
+    "Inferring a longer range for heavier mediators at fixed coupling.",
+    "Predicting an angular dependence on the spin direction from <span class=\"fl-inline\">R</span> alone.",
+    "Extracting a unique short-distance interaction from the measured exponential tail."
    ],
    "section": "2"
   },
