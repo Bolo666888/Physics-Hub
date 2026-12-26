@@ -695,7 +695,7 @@ Feynman.add('1-37', 'practice', {
    "id": "FRQ-14",
    "page": 16,
    "title": "Normalization and conditioning",
-   "prompt": "<p>Three mutually exclusive detector outcomes have raw amplitudes <i>1</i>, <i>i</i>, and <i>1+i</i>.</p><p><b>(a) (3 points)</b> Calculate raw weights.</p><p><b>(b) (3 points)</b> Normalize the outcome probabilities.</p><p><b>(c) (3 points)</b> Explain why amplitudes are not added across these final detector labels.</p><p><b>(d) (3 points)</b> State the total-probability relation for an ignored marker result <i>m</i>.</p>",
+   "prompt": "<p>Three mutually exclusive and exhaustive detector outcomes have raw amplitudes <span class=\"fl-inline\">1</span>, <span class=\"fl-inline\">i</span>, and <span class=\"fl-inline\">1+i</span>.</p><p><b>(a) (3 points)</b> Calculate raw weights.</p><p><b>(b) (3 points)</b> Normalize the outcome probabilities.</p><p><b>(c) (3 points)</b> Explain why amplitudes are not added across these final detector labels.</p><p><b>(d) (3 points)</b> State the total-probability relation for an ignored marker result <i>m</i>.</p>",
    "section": "7"
   },
   {
