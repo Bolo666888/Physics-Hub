@@ -193,10 +193,10 @@ Feynman.add('1-46', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Does the possibility of a rare entropy-decreasing fluctuation contradict the second law?</p>",
+    "body": "<p>An ideal gas is at equilibrium in a box. At a randomly chosen instant, what is the probability that all <span class=\"fl-inline\">20</span> molecules lie in the left half? How does the probability change for <span class=\"fl-inline\">40</span> molecules? Does such a fluctuation contradict the second law?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The macroscopic second law is statistical and becomes extraordinarily reliable for large systems. Small systems can fluctuate, but fluctuation probabilities obey quantitative constraints and large sustained decreases require compensating entropy elsewhere or extremely rare trajectories.</p>"
+    "answer": "<p>In the ideal model each molecule independently has probability <span class=\"fl-inline\">1/2</span> of being in the specified half. Thus</p><span class=\"fl-display\">P_{20}=2^{-20}\\approx9.54\\times10^{-7},\\qquad P_{40}=P_{20}^2\\approx9.09\\times10^{-13}.</span><p>The fluctuation is possible. Its probability at a snapshot falls exponentially with particle number, making comparable deviations extraordinarily unlikely for a macroscopic gas. Converting that probability into a waiting time would also require the time scale over which configurations become independent.</p>"
    }
   ]
  },

@@ -93,10 +93,10 @@ Feynman.add('1-44', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Can an insulated gas compression be reversible?</p>",
+    "body": "<p>One mole of a monatomic ideal gas is compressed in an insulated cylinder to one eighth its original volume. A first run raises the absolute temperature by a factor of four and a second by a factor of five. Which run is consistent with a reversible compression?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> Yes, if it is quasistatic and frictionless. \"Adiabatic\" means no heat transfer; it does not automatically mean irreversible. A reversible adiabatic process is isentropic. A rapid compression with turbulence can be adiabatic and irreversible.</p>"
+    "answer": "<p>Insulation rules out heat transfer. For a closed gas it leaves the entropy change equal to the entropy generated internally. Calculate that change between equilibrium endpoints using <span class=\"fl-inline\">C_V=3R/2</span> for one mole,</p><span class=\"fl-display\">\\Delta S=\\tfrac32R\\ln(T_f/T_i)+R\\ln(V_f/V_i).</span><p>The first run gives <span class=\"fl-inline\">\\tfrac32\\ln4-\\ln8=0</span> in units of <span class=\"fl-inline\">R</span>. It is consistent with a quasistatic, frictionless adiabatic compression. The second gives</p><span class=\"fl-display\">\\Delta S=\\tfrac32R\\ln(5/4)&gt;0.</span><p>That run is irreversible. Turbulence followed by dissipation can generate entropy even when no heat crosses the walls.</p>"
    },
    {
     "body": "<p><b>Problem.</b> An inventor claims a cyclic device absorbs <i>900 J</i> from a lake at <i>290 K</i> and delivers <i>900 J</i> of work, with no other effect. Does it violate the first law, the second law, or both?</p><p><b>Analysis.</b> The engine returns to its starting state. The proposed transfers satisfy the first law,</p><span class=\"fl-display\">\\Delta U=Q-W=900\\,\\mathrm J-900\\,\\mathrm J=0.</span><p>The only remaining effect is complete conversion of heat from one reservoir into work. Kelvin–Planck rules that out. The engine would need a compensating change elsewhere, such as discharging some heat to a colder reservoir.</p><p><b>Entropy check.</b> The lake loses entropy while the cyclic engine has zero net entropy change. The proposed total would be</p><span class=\"fl-display\">\\Delta S_{\\rm total}=-\\frac{900\\,\\mathrm J}{290\\,\\mathrm K}</span><span class=\"fl-display\">\\simeq-3.10\\,\\mathrm{J/K}.</span><p>The negative sign exposes the failure that energy conservation alone misses.</p>",
