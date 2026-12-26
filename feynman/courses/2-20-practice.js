@@ -341,70 +341,70 @@ Feynman.add('2-20', 'practice', {
    "page": 12,
    "prompt": "<p>Why can suitable source-free electromagnetic pulses in unbounded vacuum be built from plane-wave modes?</p>",
    "choices": [
-    "Every real source is an infinite flat sheet.",
+    "A finite pulse has the same spatial wave vector at every point.",
     "Linearity and Fourier completeness allow superposition of transverse modes.",
-    "Spherical waves cannot exist.",
-    "Maxwell equations are nonlinear."
+    "Any collection of three independent scalar waves automatically satisfies Maxwell's equations.",
+    "Only the intensities of the Fourier modes need to be added."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>Why does a sharply localized pulse require a broad Fourier spectrum?</p>",
+   "prompt": "<p>A Gaussian pulse has field envelope <span class=\"fl-inline\">e^{-x^2/(2a^2)}</span>. If <span class=\"fl-inline\">a</span> is halved, what happens to the width of its spatial Fourier amplitude?</p>",
    "choices": [
-    "Localization needs many spatial frequencies and phases.",
-    "All pulses are exactly monochromatic.",
-    "Wave speed becomes zero.",
-    "Transversality forbids localization."
+    "It doubles because localization requires a broader band of spatial frequencies.",
+    "It halves because the pulse has become narrower.",
+    "It remains unchanged since the wave still travels at <span class=\"fl-inline\">c</span>.",
+    "It quadruples because the exponent contains <span class=\"fl-inline\">a^2</span>."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>When two coherent waves overlap, why may their intensities not simply add?</p>",
+   "prompt": "<p>Two equal plane waves propagate together with the same polarization, frequency and phase. Each alone has mean intensity <span class=\"fl-inline\">I</span>. What is their combined intensity where they overlap?</p>",
    "choices": [
-    "Energy ceases to be conserved.",
-    "Energy is quadratic in total fields and contains interference cross terms.",
-    "Maxwell equations become nonlinear.",
-    "The magnetic fields vanish."
+    "<span class=\"fl-inline\">2I</span>",
+    "<span class=\"fl-inline\">4I</span>",
+    "<span class=\"fl-inline\">I</span>",
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>When do interference cross terms often average to zero?</p>",
+   "prompt": "<p>Two parallel, copolarized sinusoidal waves have angular frequencies differing by <span class=\"fl-inline\">\\Delta\\omega\\ne0</span>. A detector averages over the fast oscillations. When does the remaining interference term vanish exactly for any starting phase in a uniform exposure?</p>",
    "choices": [
-    "Only when both fields are zero.",
-    "Whenever waves have the same frequency and stable phase.",
-    "Whenever the detector is ideal and instantaneous.",
-    "When phases vary randomly or frequencies differ enough over the detector averaging interval."
+    "During a very short exposure compared with a beat period.",
+    "During half a beat period for every starting phase.",
+    "Whenever the two separate intensities are equal.",
+    "During a positive integer number of complete beat periods."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>How can many electromagnetic signals occupy the same room?</p>",
+   "prompt": "<p>Two radio receivers tuned to different stations operate side by side. How can they pick out different signals from the same small region?</p>",
    "choices": [
-    "Fields add locally, and signals can differ in frequency, phase, direction and polarization.",
-    "Only the strongest field exists.",
-    "Each signal owns a separate microscopic tunnel.",
-    "They annihilate one another permanently."
+    "The fields superpose, and each receiver responds preferentially to a selected frequency band.",
+    "The stronger station displaces the weaker field from the part of the room near its receiver.",
+    "Fields at different frequencies never overlap in space.",
+    "The stations must transmit in strictly orthogonal polarizations."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>Why might rotating a short dipole antenna change the signal it receives from a linearly polarized plane wave?</p>",
+   "prompt": "<p>A short receiving dipole initially points along the electric field of a linearly polarized plane wave. It turns through <span class=\"fl-inline\">60^\\circ</span> within the wavefront. The load and antenna response are otherwise unchanged. What fraction of its initial power does it receive?</p>",
    "choices": [
-    "Rotation creates the distant source.",
-    "Rotation changes the wave's vacuum speed.",
-    "The antenna responds to a projection of electric field along its sensitive axis.",
-    "Antenna orientation affects only gravity."
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">3/4</span>",
+    "<span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">1</span>"
    ],
    "section": "3"
   },

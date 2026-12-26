@@ -284,9 +284,9 @@ Feynman.add('2-20', 'answers', {
   "page": 19,
   "why": "<p>Decompose suitable initial fields in unbounded vacuum into spatial Fourier modes. For each <span class=\"fl-inline\">\\mathbf k\\ne\\mathbf0</span>, keep the two transverse polarizations and evolve their phases at <span class=\"fl-inline\">\\omega=c|\\mathbf k|</span>. The equations are linear, so adding these solutions reconstructs the field evolution.</p>",
   "other": {
-   "A": "<p>Plane waves are basis functions, not literal source shapes.</p>",
-   "C": "<p>A curved pulse can emerge from interference among many directions. A point-source singularity would need separate source or boundary data.</p>",
-   "D": "<p>Classical vacuum equations here are linear.</p>"
+   "A": "<p>A single spatial Fourier component extends indefinitely. A localized pulse generally needs many wave vectors, with their phases set by the initial data.</p>",
+   "C": "<p>The polarization amplitudes must be transverse, and the magnetic components must match the curl laws. Choosing six independent scalar field components would ignore these restrictions.</p>",
+   "D": "<p>Moving a pulse in space changes the relative Fourier phases while retaining the same spectral intensities. Reconstructing its position requires field amplitudes with phase.</p>"
   }
  },
  "MCQ-30": {
@@ -294,29 +294,29 @@ Feynman.add('2-20', 'answers', {
   "page": 20,
   "why": "<p>A single Fourier component extends across all space. Localizing a packet requires constructive interference near its center and cancellation outside. In a Gaussian example the amplitude envelope and its Fourier envelope obey</p><span class=\"fl-display\">e^{-x^2/(2a^2)}\\longleftrightarrow e^{-a^2k^2/2}</span><p>up to normalization. Halving the width <span class=\"fl-inline\">a</span> doubles the wave-number width.</p>",
   "other": {
-   "B": "<p>A perfect single frequency extends indefinitely.</p>",
-   "C": "<p>Vacuum components still propagate at <i>c</i>.</p>",
-   "D": "<p>It constrains polarizations but not all wave packets.</p>"
+   "B": "<p>A narrower real-space profile requires cancellation over more of space. Substituting <span class=\"fl-inline\">a/2</span> in the Fourier exponent makes the spectrum decay more slowly with <span class=\"fl-inline\">k</span>.</p>",
+   "C": "<p>The propagation speed relates each mode's frequency to its wave number. It does not fix the range of wave numbers in the pulse.</p>",
+   "D": "<p>The exponent also contains <span class=\"fl-inline\">k^2</span>. Reducing <span class=\"fl-inline\">a^2</span> by four is offset by doubling <span class=\"fl-inline\">|k|</span> at a given amplitude fraction.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Superpose the fields before computing energy. Even the electric term alone contains a cross term,</p><span class=\"fl-display\">|\\mathbf E_1+\\mathbf E_2|^2</span><span class=\"fl-display\">=E_1^2+E_2^2+2\\mathbf E_1\\cdot\\mathbf E_2.</span><p>For two parallel, copropagating equal waves the intensity can range from zero to four times a single-wave intensity as the relative phase changes. The time-averaged Poynting vector also contains mixed terms.</p>",
+  "why": "<p>Superpose the fields before computing energy. The electric contribution contains a mixed term.</p><span class=\"fl-display\">|\\mathbf E_1+\\mathbf E_2|^2</span><span class=\"fl-display\">=E_1^2+E_2^2+2\\mathbf E_1\\cdot\\mathbf E_2.</span><p>For equal in-phase fields this is four times the square of either electric amplitude. The magnetic amplitudes double in the same way. Their combined Poynting vector is four times the single-wave value.</p><p>For a general fixed phase difference <span class=\"fl-inline\">\\delta</span>, averaging the product over a cycle gives</p><span class=\"fl-display\">I_{\\rm sum}=2I(1+\\cos\\delta).</span><p>This ranges from zero for opposite phases to <span class=\"fl-inline\">4I</span> for equal phases. At a quarter-cycle shift the two intensities add without a mean cross term.</p>",
   "other": {
-   "A": "<p>Interference redistributes energy while conserving it globally.</p>",
-   "C": "<p>Field equations remain linear.</p>",
-   "D": "<p>They also interfere.</p>"
+   "A": "<p>Direct addition of the separate intensities omits the coherent cross term. This value would describe, for example, a uniformly randomized relative phase after averaging.</p>",
+   "C": "<p>Superposition adds the two field amplitudes. At zero phase difference the second field reinforces the first, so the intensity cannot stay at its original value.</p>",
+   "D": "<p>Cancellation requires a relative phase of <span class=\"fl-inline\">\\pi</span> for equal amplitudes along the same polarization axis. These waves have zero phase difference.</p>"
   }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 21,
-  "why": "<p>For two aligned sinusoidal waves the product of the fields includes a beat factor <span class=\"fl-inline\">\\cos(\\Delta\\omega\\,t+\\delta)</span>. Over many beat periods this term has nearly equal positive and negative contributions. Random relative phases can likewise average to zero. A stable phase difference can preserve interference.</p>",
+  "why": "<p>After the fast oscillations are removed, the mixed term contains <span class=\"fl-inline\">\\cos(\\Delta\\omega\\,t+\\delta)</span>. Let <span class=\"fl-inline\">T</span> be the exposure and include the initial phase in <span class=\"fl-inline\">\\delta</span>. Its average factor is</p><span class=\"fl-display\">\\frac{\\sin(\\Delta\\omega T+\\delta)-\\sin\\delta}{\\Delta\\omega T}.</span><p>For <span class=\"fl-inline\">T=2\\pi n/|\\Delta\\omega|</span> with <span class=\"fl-inline\">n=1,2,\\ldots</span>, the two sines agree for any <span class=\"fl-inline\">\\delta</span>. For a long exposure with a partial final cycle the magnitude is at most <span class=\"fl-inline\">2/(|\\Delta\\omega|T)</span>. Random phase fluctuations can also wash out the interference.</p>",
   "other": {
-   "A": "<p>Averaging can remove cross terms for nonzero fields.</p>",
-   "B": "<p>That is when coherent interference persists.</p>",
-   "C": "<p>An instantaneous detector retains the cross term.</p>"
+   "A": "<p>The relative phase is then nearly constant throughout the exposure. The detector retains a contribution that depends on the starting phase.</p>",
+   "B": "<p>One half-period can cover a positive lobe of a cosine. For example, the integral from <span class=\"fl-inline\">-\\pi/2</span> to <span class=\"fl-inline\">\\pi/2</span> is two, so cancellation is not guaranteed.</p>",
+   "C": "<p>Equal amplitudes maximize the possible fringe visibility. They do not force the phase-dependent mean to vanish.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('2-20', 'answers', {
   "page": 21,
   "why": "<p>In a linear medium the total fields at one point are the sums of all component fields. A tuned receiver can separate stations by frequency. Rotating or aiming its antenna can also select a polarization or propagation direction without removing the other waves.</p>",
   "other": {
-   "B": "<p>Weaker components still contribute and can be detected selectively.</p>",
-   "C": "<p>Fields are not material streams needing exclusive lanes.</p>",
-   "D": "<p>Interference is local redistribution, not general destruction.</p>"
+   "B": "<p>In a linear medium both fields remain present together. A large signal can overload receiver electronics without removing the weaker wave from the room.</p>",
+   "C": "<p>At a fixed antenna the measured voltage can contain both frequencies at once. Frequency separation occurs when the receiver filters the time signal.</p>",
+   "D": "<p>A polarization-sensitive antenna can help discriminate signals. Two stations with identical polarization can still be separated by their frequencies.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('2-20', 'answers', {
   "page": 22,
   "why": "<p>A short straight receiving dipole samples the component along its sensitive axis <span class=\"fl-inline\">\\hat{\\mathbf a}</span>. For a linearly polarized incident wave,</p><span class=\"fl-display\">V_{\\rm rec}\\propto\\hat{\\mathbf a}\\cdot\\mathbf E=E\\cos\\theta.</span><p>At <span class=\"fl-inline\">60^\\circ</span> the voltage amplitude is halved. For the same load the received power is one quarter of its aligned value. An ideal perpendicular dipole gives a null.</p>",
   "other": {
-   "A": "<p>It changes coupling, not the source history.</p>",
-   "B": "<p>Vacuum speed remains <i>c</i>.</p>",
-   "D": "<p>Electromagnetic projection is the relevant effect.</p>"
+   "A": "<p>This is the fraction of the original voltage amplitude, <span class=\"fl-inline\">\\cos60^\\circ</span>. Power into the same load depends on the square of the voltage.</p>",
+   "B": "<p>This is <span class=\"fl-inline\">\\sin^260^\\circ</span>, the projection result for an axis perpendicular to the rotated antenna within the wavefront.</p>",
+   "D": "<p>The incident intensity stays fixed. The antenna samples only the projection of the electric field along its axis, so the power delivered to its load changes.</p>"
   }
  },
  "MCQ-35": {
