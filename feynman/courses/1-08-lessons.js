@@ -74,7 +74,7 @@ Feynman.add('1-08', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Let Achilles start at <i>x<sub>A</sub>(0)=0</i> with <i>v<sub>A</sub>=10 m s<sup>−1</sup></i>. Let the tortoise start at <i>x<sub>T</sub>(0)=100 m</i> with <i>v<sub>T</sub>=1 m s<sup>−1</sup></i>. Their positions are</p><span class=\"fl-display\">x_A=10t,\\quad x_T=100+t</span><p>At the catch,</p><span class=\"fl-display\">10t=100+t</span><span class=\"fl-display\">t=\\frac{100}9=11.\\overline1\\ \\mathrm s</span><p>The position is <i>111.1̄ m</i>, matching the series. Two methods agree. The paradox mistakes \"infinitely many terms\" for \"divergent total.\"</p>",
+    "body": "<p>Achilles starts at the origin and runs at <span class=\"fl-inline\">10\\,\\mathrm{m/s}</span>. A tortoise starts <span class=\"fl-inline\">100\\,\\mathrm m</span> ahead and moves in the same direction at <span class=\"fl-inline\">1\\,\\mathrm{m/s}</span>. When and where does Achilles catch it?</p><p><b>Solution.</b> Use the same position axis and the same starting time for both. With time in seconds and position in meters the two laws are</p><span class=\"fl-display\">x_A=10t,\\quad x_T=100+t</span><p>A catch means equality of positions, so</p><span class=\"fl-display\">10t=100+t</span><p>Subtract <span class=\"fl-inline\">t</span> from each side. The original gap closes at <span class=\"fl-inline\">10-1=9\\,\\mathrm{m/s}</span>, giving</p><span class=\"fl-display\">t=\\frac{100}9=11.\\overline1\\ \\mathrm s</span><p>The meeting position is <span class=\"fl-inline\">10(100/9)=1000/9\\,\\mathrm m</span>. As an independent check, the times to reach the tortoise’s successive former positions are <span class=\"fl-inline\">10,1,0.1,\\ldots</span> seconds. Their geometric sum is</p><span class=\"fl-display\">\\sum_{n=0}^\\infty 10(0.1)^n\\,\\mathrm s=\\frac{10}{1-0.1}\\,\\mathrm s=\\frac{100}{9}\\,\\mathrm s.</span><p>Infinitely many subdivisions give the same finite time as the relative-speed calculation.</p>",
     "heading": "Worked example 4: solve the chase directly and by series",
     "kind": "example"
    },
@@ -99,7 +99,7 @@ Feynman.add('1-08', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Let <i>x(t)=3t<sup>2</sup>+2t</i> metres and estimate velocity at <i>t=2.0 s</i> with <i>h=0.10 s</i>. The exact derivative is</p><span class=\"fl-display\">v=6t+2=14.0\\ \\mathrm{m\\,s^{-1}}</span><p>Forward:</p><span class=\"fl-display\">q_+=\\frac{x(2.1)-x(2.0)}{0.10}=14.3\\ \\mathrm{m\\,s^{-1}}</span><p>Backward:</p><span class=\"fl-display\">q_-=\\frac{x(2.0)-x(1.9)}{0.10}=13.7\\ \\mathrm{m\\,s^{-1}}</span><p>Central:</p><span class=\"fl-display\">q_c=\\frac{x(2.1)-x(1.9)}{0.20}=14.0\\ \\mathrm{m\\,s^{-1}}</span><p>For this quadratic, the central difference is exact because its symmetric errors cancel.</p>",
+    "body": "<p>Let <span class=\"fl-inline\">x(t)=3t^2+2t</span> in meters with <span class=\"fl-inline\">t</span> in seconds. Compare derivative estimates at <span class=\"fl-inline\">t=2.0\\,\\mathrm s</span> with step <span class=\"fl-inline\">h=0.10\\,\\mathrm s</span>.</p><p><b>Solution.</b> Differentiate first to obtain a reference value at <span class=\"fl-inline\">t=2</span>.</p><span class=\"fl-display\">v=6t+2=14.0\\ \\mathrm{m\\,s^{-1}}</span><p>The three sampled positions at <span class=\"fl-inline\">1.9</span>, <span class=\"fl-inline\">2.0</span> and <span class=\"fl-inline\">2.1</span> seconds are <span class=\"fl-inline\">14.63</span>, <span class=\"fl-inline\">16.00</span> and <span class=\"fl-inline\">17.43</span> meters. Using the middle and last readings gives the forward slope.</p><span class=\"fl-display\">q_+=\\frac{x(2.1)-x(2.0)}{0.10}=14.3\\ \\mathrm{m\\,s^{-1}}</span><p>Using the earlier interval gives the backward slope.</p><span class=\"fl-display\">q_-=\\frac{x(2.0)-x(1.9)}{0.10}=13.7\\ \\mathrm{m\\,s^{-1}}</span><p>Joining the two outer points doubles the time interval.</p><span class=\"fl-display\">q_c=\\frac{x(2.1)-x(1.9)}{0.20}=14.0\\ \\mathrm{m\\,s^{-1}}</span><p>For any positive <span class=\"fl-inline\">h</span> the two one-sided estimates here are <span class=\"fl-inline\">14+3h</span> and <span class=\"fl-inline\">14-3h</span> in the stated units. Their mean cancels the two errors exactly for this quadratic.</p>",
     "heading": "Worked example 6: compare finite-difference estimates",
     "kind": "example"
    },
@@ -108,6 +108,12 @@ Feynman.add('1-08', 'lessons', [
     "heading": "Concept check 3",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Yes. It can travel away and return to its starting position. Net displacement is zero, but path length is positive.</p><p><b>Misconception - an instantaneous speed requires motion for a full unit of time.</b> Units describe a rate. The derivative defines the local rate through the limiting behavior of shorter intervals.</p>"
+   },
+   {
+    "heading": "Self-check · Will symmetry remove a cubic error?",
+    "kind": "check",
+    "body": "<p>Measure <span class=\"fl-inline\">x(t)=t^3</span> in meters with <span class=\"fl-inline\">t</span> in seconds. At <span class=\"fl-inline\">t=2</span> use <span class=\"fl-inline\">h=0.10</span> in the central quotient. What is the error? How does it change if the step is halved?</p>",
+    "answer": "<p>Expanding both cubes cancels the constant term and the term proportional to <span class=\"fl-inline\">h^2</span> in the numerator.</p><span class=\"fl-display\">\\frac{(t+h)^3-(t-h)^3}{2h}=3t^2+h^2</span><p>The estimate is <span class=\"fl-inline\">12.01\\,\\mathrm{m/s}</span>, exceeding the instantaneous velocity by <span class=\"fl-inline\">0.01\\,\\mathrm{m/s}</span>. Halving <span class=\"fl-inline\">h</span> leaves a quarter of that error, <span class=\"fl-inline\">0.0025\\,\\mathrm{m/s}</span>. A symmetric estimate need not be exact for a cubic.</p>"
    }
   ]
  },
@@ -132,7 +138,7 @@ Feynman.add('1-08', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Let</p><span class=\"fl-display\">x(t)=(0.50\\ \\mathrm{m\\,s^{-3}})t^3-(2.0\\ \\mathrm{m\\,s^{-1}})t+4.0\\ \\mathrm m</span><p>Then</p><span class=\"fl-display\">v_x(t)=(1.50\\ \\mathrm{m\\,s^{-3}})t^2-2.0\\ \\mathrm{m\\,s^{-1}}</span><p>At <i>t=2.0 s</i>,</p><span class=\"fl-display\">v_x=1.50(4.0)-2.0=4.0\\ \\mathrm{m\\,s^{-1}}</span><p>At <i>t=0</i>, velocity is <i>-2.0 m s<sup>−1</sup></i>, even though position is <i>+4.0 m</i>. Position's sign does not determine velocity's sign.</p>",
+    "body": "<p>Find the signed velocity at <span class=\"fl-inline\">t=2.0\\,\\mathrm s</span> for the motion</p><span class=\"fl-display\">x(t)=(0.50\\ \\mathrm{m\\,s^{-3}})t^3-(2.0\\ \\mathrm{m\\,s^{-1}})t+4.0\\ \\mathrm m</span><p><b>Solution.</b> The derivative of the cubic term brings down a factor of three. The linear term contributes its coefficient, and the constant position offset contributes zero.</p><span class=\"fl-display\">v_x(t)=(1.50\\ \\mathrm{m\\,s^{-3}})t^2-2.0\\ \\mathrm{m\\,s^{-1}}</span><p>Insert the time only after taking the derivative.</p><span class=\"fl-display\">v_x=1.50(4.0)-2.0=4.0\\ \\mathrm{m\\,s^{-1}}</span><p>At <span class=\"fl-inline\">t=0</span> the position is <span class=\"fl-inline\">+4.0\\,\\mathrm m</span> and the velocity is <span class=\"fl-inline\">-2.0\\,\\mathrm{m/s}</span>. At <span class=\"fl-inline\">t=2.0\\,\\mathrm s</span> the object has returned to that same position moving in the positive direction. Position by itself does not determine velocity.</p>",
     "heading": "Worked example 7: velocity from a cubic and physical interpretation",
     "kind": "example"
    },
@@ -142,7 +148,7 @@ Feynman.add('1-08', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Let</p><span class=\"fl-display\">x(t)=X_0\\cos(\\omega t+\\phi)</span><p>where <i>X<sub>0</sub></i> has units of length, <i>ω</i> has units <i>rad s<sup>−1</sup></i>, and phase <i>φ</i> is dimensionless. The chain rule gives</p><span class=\"fl-display\">v_x(t)=-\\omega X_0\\sin(\\omega t+\\phi)</span><p>For <i>X<sub>0</sub>=0.20 m</i>, <i>ω=3.0 s<sup>−1</sup></i>, and <i>φ=0</i>, at <i>t=π/6 s</i>,</p><span class=\"fl-display\">\\omega t=\\frac\\pi2</span><span class=\"fl-display\">x=0,\\quad v_x=-(3.0)(0.20)=-0.60\\ \\mathrm{m\\,s^{-1}}</span><p>The object crosses the origin with maximum negative speed. The result is reasonable because a sinusoidal oscillator moves fastest near equilibrium and stops momentarily at its extreme positions.</p>",
+    "body": "<p>Consider sinusoidal motion with amplitude <span class=\"fl-inline\">X_0=0.20\\,\\mathrm m</span>, angular frequency <span class=\"fl-inline\">\\omega=3.0\\,\\mathrm{rad/s}</span> and initial phase <span class=\"fl-inline\">\\phi=0</span>.</p><span class=\"fl-display\">x(t)=X_0\\cos(\\omega t+\\phi)</span><p><b>Solution.</b> Differentiate the cosine with respect to its phase. Then multiply by the phase derivative <span class=\"fl-inline\">\\omega</span> to obtain velocity in meters per second.</p><span class=\"fl-display\">v_x(t)=-\\omega X_0\\sin(\\omega t+\\phi)</span><p>At <span class=\"fl-inline\">t=(\\pi/6)\\,\\mathrm s</span> the argument is</p><span class=\"fl-display\">\\omega t=\\frac\\pi2</span><p>The cosine is zero and the sine is one, so</p><span class=\"fl-display\">x=0,\\quad v_x=-(3.0)(0.20)=-0.60\\ \\mathrm{m\\,s^{-1}}</span><p>The velocity points along negative <span class=\"fl-inline\">x</span>. The speed is its magnitude, <span class=\"fl-inline\">0.60\\,\\mathrm{m/s}</span>, the largest speed in this motion. At either extreme position the sine vanishes and the object momentarily stops.</p>",
     "heading": "Worked example 8: oscillatory position",
     "kind": "example"
    },
@@ -152,7 +158,7 @@ Feynman.add('1-08', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For</p><span class=\"fl-display\">x(t)=(t^3-6t^2+9t)\\ \\mathrm m</span><p>with <i>t</i> in seconds,</p><span class=\"fl-display\">v_x(t)=(3t^2-12t+9)\\ \\mathrm{m\\,s^{-1}}=3(t-1)(t-3)\\ \\mathrm{m\\,s^{-1}}</span><p>Velocity vanishes at <i>t=1 s</i> and <i>t=3 s</i>. Its sign is positive for <i>t&lt;1</i>, negative for <i>1&lt;t&lt;3</i>, and positive for <i>t&gt;3</i>. The object reverses direction at both times. Merely finding <i>v=0</i> is not enough; the sign change confirms reversal.</p>",
+    "body": "<p>Locate the times of rest and identify any reversals for a particle with position in meters and <span class=\"fl-inline\">t</span> in seconds given by</p><span class=\"fl-display\">x(t)=(t^3-6t^2+9t)\\ \\mathrm m</span><p><b>Solution.</b> Apply the power rule term by term. Factor the quadratic to find its zeros.</p><span class=\"fl-display\">v_x(t)=(3t^2-12t+9)\\ \\mathrm{m\\,s^{-1}}=3(t-1)(t-3)\\ \\mathrm{m\\,s^{-1}}</span><p>The two factors have like signs before <span class=\"fl-inline\">1\\,\\mathrm s</span>, opposite signs between <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">3\\,\\mathrm s</span>, and like signs after <span class=\"fl-inline\">3\\,\\mathrm s</span>. The particle therefore reverses at both zeros. Substitution into the position gives a local maximum <span class=\"fl-inline\">x(1)=4\\,\\mathrm m</span> and a local minimum <span class=\"fl-inline\">x(3)=0</span>.</p>",
     "heading": "Worked example 9: locate rest times and reversal",
     "kind": "example"
    },
@@ -161,6 +167,12 @@ Feynman.add('1-08', 'lessons', [
     "heading": "Concept check 4",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Velocity is positive because slope is positive, but it is decreasing because the slope is becoming less steep; acceleration is negative.</p><p><b>Misconception - higher powers of</b> <i>Δ t</i> <b>may be discarded before division in every expression.</b> Terms vanish only after the difference quotient is formed and the limiting behavior is analyzed. Premature deletion can remove the leading contribution.</p>"
+   },
+   {
+    "heading": "Self-check · Compare speed and displacement through both reversals",
+    "kind": "check",
+    "body": "<p>For the same particle between <span class=\"fl-inline\">t=0</span> and <span class=\"fl-inline\">t=4\\,\\mathrm s</span>, find the average velocity and the average speed. Which one can be obtained from the endpoint positions alone?</p>",
+    "answer": "<p>The successive positions at <span class=\"fl-inline\">t=0,1,3,4</span> seconds are <span class=\"fl-inline\">0,4,0,4</span> meters. The endpoint displacement is <span class=\"fl-inline\">4\\,\\mathrm m</span>, while the distance traveled is <span class=\"fl-inline\">4+4+4=12\\,\\mathrm m</span>.</p><span class=\"fl-display\">\\bar v_x=\\frac{4\\,\\mathrm m}{4\\,\\mathrm s}=1\\,\\mathrm{m/s},\\qquad \\overline{|v_x|}=\\frac{12\\,\\mathrm m}{4\\,\\mathrm s}=3\\,\\mathrm{m/s}</span><p>Only average velocity follows from the endpoints alone. The two turning points are needed to add the lengths of the three pieces.</p>"
    }
   ]
  },
