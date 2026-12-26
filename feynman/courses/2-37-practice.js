@@ -389,7 +389,7 @@ Feynman.add('2-37', 'practice', {
    "page": 10,
    "prompt": "<p>In a gyromagnetic experiment on electrons, what would a model with an entirely spin-generated magnetic moment predict for the moment-to-angular-momentum ratio?</p>",
    "choices": [
-    "A ratio close to the spin-only gyromagnetic value.",
+    "Approximately <span class=\"fl-inline\">-e/m_e</span> for <span class=\"fl-inline\">e&gt;0</span>.",
     "A ratio near the pure orbital value <span class=\"fl-inline\">-e/(2m_e)</span> with <span class=\"fl-inline\">g=1</span>.",
     "A zero ratio because spin has no magnetic moment.",
     "A ratio set by the proton mass independent of the electronic coupling."

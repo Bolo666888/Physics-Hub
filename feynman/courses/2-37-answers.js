@@ -252,47 +252,92 @@ Feynman.add('2-37', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Write <span class=\"fl-inline\">J=-|J|</span>. The energy is now a positive multiplier of <span class=\"fl-inline\">\\cos\\theta</span>. Its minimum occurs for <span class=\"fl-inline\">\\theta=\\pi</span>. In a many-site lattice there may be geometrical constraints preventing every pair from attaining that minimum.</p>"
+  "why": "<p>Write <span class=\"fl-inline\">J=-|J|</span>. The energy is now a positive multiplier of <span class=\"fl-inline\">\\cos\\theta</span>. Its minimum occurs for <span class=\"fl-inline\">\\theta=\\pi</span>. In a many-site lattice there may be geometrical constraints preventing every pair from attaining that minimum.</p>",
+  "other": {
+   "A": "<p>Parallel spins make the dot product largest. With <span class=\"fl-inline\">-J</span> positive, that orientation gives the highest pair energy.</p>",
+   "B": "<p>A right angle gives zero dot product. An opposing pair has negative energy and can lower the energy further.</p>",
+   "D": "<p>The angular dependence survives for any nonzero coupling between finite classical spins. It vanishes in the uncoupled case <span class=\"fl-inline\">J=0</span>.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Replace neighbors in the exchange sum by their average. The energy of a remaining spin is then linear in that spin, the same mathematical form as a Zeeman term. The equivalent field encodes this energy bias.</p>"
+  "why": "<p>Replace neighbors in the exchange sum by their average. The energy of a remaining spin is then linear in that spin, the same mathematical form as a Zeeman term. The equivalent field encodes this energy bias.</p>",
+  "other": {
+   "A": "<p>Matching a spin energy to a Zeeman energy defines a field in the model. A probe in nearby empty space need not detect such a field.</p>",
+   "C": "<p>Exchange depends explicitly on the neighbor orientations. Their mean enters the coefficient multiplying the chosen spin.</p>",
+   "D": "<p>A uniform average omits fluctuations from the calculation. The physical system still has fluctuating spins.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The applied field is prescribed independently of the moments in this sum. Each site contributes exactly once. In contrast, an internal field formed from the other sites counts a given pair from both ends when one sums over all sites.</p>"
+  "why": "<p>The applied field is prescribed independently of the moments in this sum. Each site contributes exactly once. In contrast, an internal field formed from the other sites counts a given pair from both ends when one sums over all sites.</p>",
+  "other": {
+   "A": "<p>A half corrects a repeated count of unordered pairs. Listing each site once against a prescribed field creates no such duplication.</p>",
+   "C": "<p>The site moment and its external field appear in one dot product. The field source has no second entry in the sum.</p>",
+   "D": "<p>Rotating the field changes the dot product at a site. It leaves the number of times the site is counted unchanged.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 17,
-  "why": "<p>In zero applied field the two signs have equal energy. A positive field lowers the energy of positive magnetization through the external magnetic coupling. An opposite field favors the other sign. Pinning or metastability can slow the change in a real sample.</p>"
+  "why": "<p>In zero applied field the two signs have equal energy. A positive field lowers the energy of positive magnetization through the external magnetic coupling. An opposite field favors the other sign. Pinning or metastability can slow the change in a real sample.</p>",
+  "other": {
+   "A": "<p>The two signs give opposite values of the linear Zeeman term. Equal energies return when the bias vanishes.</p>",
+   "B": "<p>A weak field biases the populations and directions of moments that already exist below the ordering temperature.</p>",
+   "D": "<p>For an aligned magnetization the dot product with the field is positive. The minus sign makes the corresponding energy shift negative.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Feedback between the average alignment and the local bias can explain why ordered states appear on cooling and why a small field produces an enhanced response near the transition. The precise exponents and temperature require a more detailed theory.</p>"
+  "why": "<p>Feedback between the average alignment and the local bias can explain why ordered states appear on cooling and why a small field produces an enhanced response near the transition. The precise exponents and temperature require a more detailed theory.</p>",
+  "other": {
+   "B": "<p>Fluctuations influence the singular behavior of the heat capacity. Averaging over neighbors misses their detailed temperature dependence.</p>",
+   "C": "<p>The exchange couplings and number of neighbors enter the ordering scale even for equal spin lengths.</p>",
+   "D": "<p>Replacing the environment by one average loses information about the distance between pairs of spins. That information determines the detailed scattering spectrum.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Even when the average magnetization is zero, neighboring spins can remain correlated over short distances. Changes in these correlations still alter the exchange energy with temperature. A uniform mean field using only <span class=\"fl-inline\">M^2</span> can miss this contribution.</p>"
+  "why": "<p>Even when the average magnetization is zero, neighboring spins can remain correlated over short distances. Changes in these correlations still alter the exchange energy with temperature. A uniform mean field using only <span class=\"fl-inline\">M^2</span> can miss this contribution.</p>",
+  "other": {
+   "A": "<p>Two neighbors can fluctuate together with equal chances of both pointing up or both pointing down. Each mean then vanishes while their product stays positive.</p>",
+   "C": "<p>The heat capacity measures how the average energy changes with temperature. A changing pair correlation suffices even at zero net moment.</p>",
+   "D": "<p>Rigid alignment of every pair would freeze the exchange energy in a fixed-coupling model. It leaves no thermal variation of that energy.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 19,
-  "why": "<p>In the rotating frame the contribution <span class=\"fl-inline\">-\\boldsymbol\\Omega\\cdot\\mathbf J</span> biases angular momentum projections. Because the projections are tied to magnetic moments, rotation can produce magnetization. This is the Barnett effect.</p>"
+  "why": "<p>In the rotating frame the contribution <span class=\"fl-inline\">-\\boldsymbol\\Omega\\cdot\\mathbf J</span> biases angular momentum projections. Because the projections are tied to magnetic moments, rotation can produce magnetization. This is the Barnett effect.</p>",
+  "other": {
+   "A": "<p>The ordinary Hall effect gives a transverse voltage when a current flows in a magnetic field. The input here is mechanical rotation.</p>",
+   "C": "<p>Barkhausen jumps are discrete changes of magnetization as walls move past obstacles. Such jumps require no sustained rotation of the entire body.</p>",
+   "D": "<p>Magnetostriction is a magnetic change of strain. A rigid rotation can bias angular momentum without producing that strain.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The spin relation gives <span class=\"fl-inline\">\\gamma_s=-g_s e/(2m_e)</span>, with <span class=\"fl-inline\">g_s</span> near two. Its magnitude is consequently near <span class=\"fl-inline\">e/m_e</span>, twice the ideal orbital magnitude. A measured deviation can signal contributions beyond this simple coupling.</p>"
+  "why": "<p>The spin relation gives <span class=\"fl-inline\">\\gamma_s=-g_s e/(2m_e)</span>, with <span class=\"fl-inline\">g_s</span> near two. Its magnitude is consequently near <span class=\"fl-inline\">e/m_e</span>, twice the ideal orbital magnitude. A measured deviation can signal contributions beyond this simple coupling.</p>",
+  "other": {
+   "B": "<p>The orbital value describes a charge circulating with orbital angular momentum. The electron spin coupling gives nearly twice its magnitude.</p>",
+   "C": "<p>Spin is an intrinsic angular momentum with its own nonzero magnetic moment. A vanishing ratio would preclude its Zeeman splitting.</p>",
+   "D": "<p>The relevant charge-to-mass scale is that of the electron. Substituting a nuclear mass would make the predicted moment far too small.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>A field lowers the energy density of domains magnetized along it relative to opposing domains. The energy difference pushes their shared walls, increasing the volume of the lower-energy domains. This changes the net moment without needing every local moment to rotate.</p>"
+  "why": "<p>A field lowers the energy density of domains magnetized along it relative to opposing domains. The energy difference pushes their shared walls, increasing the volume of the lower-energy domains. This changes the net moment without needing every local moment to rotate.</p>",
+  "other": {
+   "A": "<p>Neighboring moments can remain ordered throughout each domain as an existing wall moves.</p>",
+   "C": "<p>Equal volumes need not minimize the energy in a bias field. The applied field distinguishes the two orientations.</p>",
+   "D": "<p>Wall motion changes which orientation occupies a given region. Moments on either side can retain essentially their full magnitudes.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "B",
