@@ -172,42 +172,82 @@ Feynman.add('2-35', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 11,
-  "why": "<p>For independent moments with negligible lattice heat capacity the entropy is determined by the population ratios, which depend on <span class=\"fl-inline\">B/T</span>. A reversible isolated change keeps these ratios fixed, so lowering the level spacings lowers <span class=\"fl-inline\">T</span> in the same proportion.</p>"
+  "why": "<p>For independent moments with negligible lattice heat capacity the entropy is determined by the population ratios, which depend on <span class=\"fl-inline\">B/T</span>. A reversible isolated change keeps these ratios fixed, so lowering the level spacings lowers <span class=\"fl-inline\">T</span> in the same proportion.</p>",
+  "other": {
+   "B": "<p>Keeping the product fixed would predict heating when the field decreases. Fixed spin populations instead require temperature to fall with the level spacing.</p>",
+   "C": "<p>Field strength and temperature have different dimensions. It is the ratio of Zeeman energy to thermal energy that sets the spin populations.</p>",
+   "D": "<p>Constant temperature characterizes the initial magnetization in contact with a bath. During the isolated reversible step the temperature changes.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>At small applied fields, interactions among the moments and internal magnetic fields can be as important as the external Zeeman scale. The entropy then depends on more than the applied <span class=\"fl-inline\">B/T</span>. Extrapolating the ideal law straight to zero temperature is unjustified.</p>"
+  "why": "<p>At small applied fields, interactions among the moments and internal magnetic fields can be as important as the external Zeeman scale. The entropy then depends on more than the applied <span class=\"fl-inline\">B/T</span>. Extrapolating the ideal law straight to zero temperature is unjustified.</p>",
+  "other": {
+   "A": "<p>The thermal weights still involve the actual level spacings. Those spacings can include contributions besides the externally imposed field.</p>",
+   "C": "<p>Changing the field alters magnetic energies without changing the electric charge of the particles.</p>",
+   "D": "<p>A reversible demagnetization keeps the total entropy constant. Additional internal energy scales limit the cooling without requiring negative entropy.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Nuclear moments usually have much smaller Zeeman and mutual dipolar energy scales than electronic moments. They can remain useful at temperatures where the electronic stage is limited by interactions. Their weak splitting also makes preparation at sufficiently low initial temperature essential.</p>"
+  "why": "<p>Nuclear moments usually have much smaller Zeeman and mutual dipolar energy scales than electronic moments. They can remain useful at temperatures where the electronic stage is limited by interactions. Their weak splitting also makes preparation at sufficiently low initial temperature essential.</p>",
+  "other": {
+   "A": "<p>A useful nuclear stage requires nuclei with nonzero magnetic moments, generally associated with nonzero nuclear angular momentum.</p>",
+   "B": "<p>The larger mass scale in the nuclear magneton makes nuclear magnetic couplings typically much smaller. Appreciable polarization therefore requires a colder starting point.</p>",
+   "D": "<p>Preparation can release heat to a bath, but cooling occurs during thermally isolated demagnetization of the nuclear spins.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "A",
   "page": 13,
-  "why": "<p>For a fixed nuclear species in the simple Zeeman regime, adjacent energies differ by <span class=\"fl-inline\">\\hbar|\\gamma_n|B_0</span>. Equating this gap to the drive energy <span class=\"fl-inline\">\\hbar\\omega</span> gives <span class=\"fl-inline\">\\omega_0=|\\gamma_n|B_0</span>. The sign of the gyro ratio sets precession sense.</p>"
+  "why": "<p>For a fixed nuclear species in the simple Zeeman regime, adjacent energies differ by <span class=\"fl-inline\">\\hbar|\\gamma_n|B_0</span>. Equating this gap to the drive energy <span class=\"fl-inline\">\\hbar\\omega</span> gives <span class=\"fl-inline\">\\omega_0=|\\gamma_n|B_0</span>. The sign of the gyro ratio sets precession sense.</p>",
+  "other": {
+   "B": "<p>The simple nuclear Zeeman Hamiltonian is linear in field. A squared dependence would describe a different shift mechanism.</p>",
+   "C": "<p>Increasing sample size can increase the number of contributing nuclei. The level spacing of each nucleus remains tied to its local field.</p>",
+   "D": "<p>A spatial gradient makes the resonance vary across a sample. Even a uniform nonzero field supports magnetic resonance.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 13,
-  "why": "<p>A weak transverse radiofrequency field can transfer energy to the spin system near the transition frequency. With relaxation maintaining a population imbalance, this absorption changes the electrical load on the drive or pickup circuit as the field sweeps through resonance.</p>"
+  "why": "<p>A weak transverse radiofrequency field can transfer energy to the spin system near the transition frequency. With relaxation maintaining a population imbalance, this absorption changes the electrical load on the drive or pickup circuit as the field sweeps through resonance.</p>",
+  "other": {
+   "A": "<p>In a beam analyzer, forces separate trajectories in a gradient. Ordinary continuous-wave detection probes the spin response in a sample electrically.</p>",
+   "B": "<p>The radiofrequency field transfers energy between spin states of the same nucleus. Its proton number stays fixed.</p>",
+   "D": "<p>A nucleus with a nonzero spin moment can couple to a transverse drive. A population difference permits net absorption near resonance.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Exponential decay of transverse coherence as <span class=\"fl-inline\">e^{-t/T_2}</span> produces a Lorentzian absorption line. Its angular half-width at half maximum is <span class=\"fl-inline\">1/T_2</span>. A longer coherent signal therefore corresponds to a narrower homogeneous line in the weak-drive limit.</p>"
+  "why": "<p>Exponential decay of transverse coherence as <span class=\"fl-inline\">e^{-t/T_2}</span> produces a Lorentzian absorption line. Its angular half-width at half maximum is <span class=\"fl-inline\">1/T_2</span>. A longer coherent signal therefore corresponds to a narrower homogeneous line in the weak-drive limit.</p>",
+  "other": {
+   "A": "<p>Coherence time measures how long the transverse phases remain correlated. The nuclear electric charge does not enter as a changeable outcome.</p>",
+   "C": "<p>The center frequency still follows the Zeeman splitting. A longer signal constrains how sharply that center can be resolved.</p>",
+   "D": "<p>A gradient usually spreads the precession frequencies and causes additional dephasing. No increase in the gradient is needed for a longer intrinsic coherence time.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>A spin-zero nucleus has only <span class=\"fl-inline\">m=0</span> in its ground-state spin multiplet. There is no magnetic dipole proportional to spin and no adjacent Zeeman projections to connect. It cannot supply an ordinary nuclear magnetic dipole resonance in that state.</p>"
+  "why": "<p>A spin-zero nucleus has only <span class=\"fl-inline\">m=0</span> in its ground-state spin multiplet. There is no magnetic dipole proportional to spin and no adjacent Zeeman projections to connect. It cannot supply an ordinary nuclear magnetic dipole resonance in that state.</p>",
+  "other": {
+   "B": "<p>A two-level Zeeman system would require distinct projections. Spin zero has only one projection within its multiplet.</p>",
+   "C": "<p>Vanishing spin gives no permanent spin dipole in this model. Forming a ratio of two vanishing quantities does not predict infinite resonance frequency.</p>",
+   "D": "<p>Three possible projections require spin one. A spin-zero multiplet cannot separate into three dipole force channels.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Ordinary frequency <span class=\"fl-inline\">f</span> counts cycles per second. Each cycle spans <span class=\"fl-inline\">2\\pi</span> radians, so the phase rate is <span class=\"fl-inline\">\\omega=2\\pi f</span>. The equivalent resonance statements <span class=\"fl-inline\">hf=\\Delta E</span> and <span class=\"fl-inline\">\\hbar\\omega=\\Delta E</span> use the same conversion.</p>"
+  "why": "<p>Ordinary frequency <span class=\"fl-inline\">f</span> counts cycles per second. Each cycle spans <span class=\"fl-inline\">2\\pi</span> radians, so the phase rate is <span class=\"fl-inline\">\\omega=2\\pi f</span>. The equivalent resonance statements <span class=\"fl-inline\">hf=\\Delta E</span> and <span class=\"fl-inline\">\\hbar\\omega=\\Delta E</span> use the same conversion.</p>",
+  "other": {
+   "A": "<p>Division by <span class=\"fl-inline\">2\\pi</span> converts an angular rate back to cycles per second. The requested conversion goes in the other direction.</p>",
+   "C": "<p>Two half cycles make a cycle, but each half cycle spans <span class=\"fl-inline\">\\pi</span> radians. That angular factor is missing.</p>",
+   "D": "<p>Squaring frequency changes the time dimension from inverse seconds to inverse seconds squared. Conversion between angle conventions needs a constant factor.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "B",

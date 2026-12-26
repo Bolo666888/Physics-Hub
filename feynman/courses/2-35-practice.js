@@ -209,9 +209,9 @@ Feynman.add('2-35', 'practice', {
    "page": 7,
    "prompt": "<p>In reversible adiabatic demagnetization of independent moments with negligible other heat capacities and internal fields, which ratio stays approximately constant?</p>",
    "choices": [
-    "<i>B/T</i>.",
-    "<i>BT</i>.",
-    "<i>B+T</i>.",
+    "<span class=\"fl-inline\">B/T</span>",
+    "<span class=\"fl-inline\">BT</span>",
+    "<span class=\"fl-inline\">B+T</span>",
     "The temperature alone."
    ],
    "section": "5"
@@ -219,7 +219,7 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Why does the ideal <i>T ∝ B</i> rule fail near zero applied field?</p>",
+   "prompt": "<p>Why does the ideal rule <span class=\"fl-inline\">T\\propto B</span> for a reversible adiabatic demagnetization usually fail near zero applied field?</p>",
    "choices": [
     "Boltzmann statistics cease to exist.",
     "Internal interactions and residual local fields become important.",
@@ -235,7 +235,7 @@ Feynman.add('2-35', 'practice', {
    "choices": [
     "Nuclei have no angular momentum.",
     "Nuclear moments are thousands of times larger.",
-    "Nuclear moments have much smaller energy scales and become orderable only after precooling.",
+    "Nuclear spin energies are typically much smaller, so precooling makes appreciable initial polarization possible.",
     "The nuclear stage is isothermal by definition."
    ],
    "section": "5"
@@ -267,7 +267,7 @@ Feynman.add('2-35', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What is the usual consequence of a longer transverse coherence time?</p>",
+   "prompt": "<p>For weak excitation and exponential transverse decay with time constant <span class=\"fl-inline\">T_2</span>, what happens to the homogeneous resonance as <span class=\"fl-inline\">T_2</span> increases?</p>",
    "choices": [
     "A higher nuclear charge.",
     "A narrower homogeneous resonance line.",
@@ -293,10 +293,10 @@ Feynman.add('2-35', 'practice', {
    "page": 8,
    "prompt": "<p>Which relation converts ordinary frequency <span class=\"fl-inline\">f</span> in cycles per second to angular frequency <span class=\"fl-inline\">\\omega</span> in radians per second?</p>",
    "choices": [
-    "<i>ω=f/(2π)</i>.",
-    "<i>ω=2π f</i>.",
-    "<i>ω=2f</i>.",
-    "<i>ω=f<sup>2</sup></i>."
+    "<span class=\"fl-inline\">\\omega=f/(2\\pi)</span>",
+    "<span class=\"fl-inline\">\\omega=2\\pi f</span>",
+    "<span class=\"fl-inline\">\\omega=2f</span>",
+    "<span class=\"fl-inline\">\\omega=f^2</span>"
    ],
    "section": "6"
   },
