@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="530" viewBox="0 0 720 530" role="img" aria-labelledby="title description">
+<title id="title">Two possible operating points at the same current</title>
+<desc id="description">A downward load line intersects the two rising local magnetic branches. The positive offset gives 113.1 millitesla at 50.2 amperes per meter. The negative offset gives 96.4 millitesla at 116.5 amperes per meter.</desc>
+<rect x="1" y="1" width="718" height="528" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="33" y="45" fill="#eff5ff" font-size="28" text-anchor="start" font-weight="660">Gap induction (mT)</text>
+<path d="M426 36L478 36" fill="none" stroke="#eff5ff" stroke-width="3.5" stroke-dasharray="10 7"/>
+<text x="497" y="45" fill="#eff5ff" font-size="26" text-anchor="start" font-weight="550">Load line</text>
+<path d="M36 84L82 84" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<text x="99" y="92" fill="#6ee3d2" font-size="24" text-anchor="start" font-weight="550">+50 mT branch</text>
+<path d="M366 84L412 84" fill="none" stroke="#ffbe78" stroke-width="4"/>
+<text x="429" y="92" fill="#ffbe78" font-size="24" text-anchor="start" font-weight="550">−50 mT branch</text>
+<path d="M95 417L95 137" fill="none" stroke="#b5c8df" stroke-width="1.7"/>
+<text x="95" y="452" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">0</text>
+<path d="M237.4 417L237.4 137" fill="none" stroke="#40536c" stroke-width="1.7"/>
+<text x="237.4" y="452" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">40</text>
+<path d="M379.8 417L379.8 137" fill="none" stroke="#40536c" stroke-width="1.7"/>
+<text x="379.8" y="452" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">80</text>
+<path d="M522.2 417L522.2 137" fill="none" stroke="#40536c" stroke-width="1.7"/>
+<text x="522.2" y="452" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">120</text>
+<path d="M664.6 417L664.6 137" fill="none" stroke="#40536c" stroke-width="1.7"/>
+<text x="664.6" y="452" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">160</text>
+<path d="M95 417L664.6 417" fill="none" stroke="#b5c8df" stroke-width="1.7"/>
+<text x="79" y="425" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">60</text>
+<path d="M95 347L664.6 347" fill="none" stroke="#40536c" stroke-width="1.7"/>
+<text x="79" y="355" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">80</text>
+<path d="M95 277L664.6 277" fill="none" stroke="#40536c" stroke-width="1.7"/>
+<text x="79" y="285" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">100</text>
+<path d="M95 207L664.6 207" fill="none" stroke="#40536c" stroke-width="1.7"/>
+<text x="79" y="215" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">120</text>
+<path d="M95 137L664.6 137" fill="none" stroke="#40536c" stroke-width="1.7"/>
+<text x="79" y="145" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">140</text>
+<text x="377" y="503" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Core field strength (A/m)</text>
+<path d="M123.33 417L349.97 137" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M273.63 231.31L273.63 417" fill="none" stroke="#6ee3d2" stroke-width="2" stroke-dasharray="4 7" opacity=".65"/>
+<path d="M406.63 417L633.26 137" fill="none" stroke="#ffbe78" stroke-width="4"/>
+<path d="M509.71 289.65L509.71 417" fill="none" stroke="#ffbe78" stroke-width="2" stroke-dasharray="4 7" opacity=".65"/>
+<path d="M95 187.18L664.6 327.92" fill="none" stroke="#eff5ff" stroke-width="3.5" stroke-dasharray="10 7"/>
+<circle cx="273.63" cy="231.31" r="9" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<text x="317.63" y="209.31" fill="#6ee3d2" font-size="25" text-anchor="start" font-weight="660" paint-order="stroke" stroke="#101925" stroke-width="7">113.1 mT</text>
+<circle cx="509.71" cy="289.65" r="9" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="462.71" y="331.65" fill="#ffbe78" font-size="25" text-anchor="end" font-weight="660" paint-order="stroke" stroke="#101925" stroke-width="7">96.4 mT</text>
+</g>
+</svg>
