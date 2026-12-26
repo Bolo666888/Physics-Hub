@@ -184,9 +184,9 @@ Feynman.add('3-07', 'answers', {
   "page": 9,
   "why": "<p>In the <span class=\"fl-inline\">z</span> basis, <span class=\"fl-inline\">\\sigma_z=\\operatorname{diag}(1,-1)</span>. Multiplying by the scalar <span class=\"fl-inline\">-\\mu B</span> yields</p><span class=\"fl-display\">H=\\begin{pmatrix}-\\mu B&amp;0\\\\0&amp;+\\mu B\\end{pmatrix}.</span><p>The diagonal entries are the energies of <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">-z</span> respectively. Their order reverses if the signed coupling changes sign.</p>",
   "other": {
-   "A": "<p>Equal energies would produce no relative phase.</p>",
-   "B": "<p>A field splits the levels.</p>",
-   "C": "<p>The coupling is linear in weak field.</p>"
+   "A": "<p>The eigenvalues of <span class=\"fl-inline\">\\sigma_z</span> are <span class=\"fl-inline\">+1,-1</span> in this order. Multiplying them by the negative coefficient reverses the signs.</p>",
+   "B": "<p>This pair has the correct gap but uses a different energy origin. The stated Hamiltonian has zero trace.</p>",
+   "C": "<p>The factor of one half belongs to <span class=\"fl-inline\">S_z=(\\hbar/2)\\sigma_z</span>. The given Hamiltonian multiplies <span class=\"fl-inline\">\\sigma_z</span> directly.</p>"
   }
  },
  "MCQ-20": {
@@ -194,9 +194,9 @@ Feynman.add('3-07', 'answers', {
   "page": 10,
   "why": "<p>With <span class=\"fl-inline\">H=-\\mu B\\sigma_z</span>, each <span class=\"fl-inline\">z</span> amplitude evolves independently,</p><span class=\"fl-display\">C_\\pm(t)=C_\\pm(0)e^{\\pm i\\mu Bt/\\hbar}.</span><p>The two phase factors have unit magnitude, so each separate population is conserved. Only a measurement mixing the two components can reveal their changing relative phase.</p>",
   "other": {
-   "A": "<p>Off-diagonal coupling would be needed for population transfer.</p>",
-   "B": "<p>Unitarity preserves total norm.</p>",
-   "D": "<p>Relative phase remains coherent.</p>"
+   "A": "<p>The Hamiltonian is diagonal in the <span class=\"fl-inline\">z</span> basis. Exchanging population requires a term coupling those two components.</p>",
+   "B": "<p>A constant nonzero splitting means a constant <b>rate</b> of phase change. The relative phase therefore evolves in time.</p>",
+   "D": "<p>The deterministic phase evolution is reversible. A transverse analyzer can still detect the coherence.</p>"
   }
  },
  "MCQ-21": {
@@ -204,9 +204,9 @@ Feynman.add('3-07', 'answers', {
   "page": 10,
   "why": "<p>Put <span class=\"fl-inline\">a=\\mu Bt/\\hbar</span>. After evolution the <span class=\"fl-inline\">+x</span> state has <span class=\"fl-inline\">z</span> components <span class=\"fl-inline\">(e^{ia},e^{-ia})^T/\\sqrt2</span>. Project onto the original positive <span class=\"fl-inline\">x</span> state,</p><span class=\"fl-display\">\\mathcal A_{+x}=\\tfrac12(e^{ia}+e^{-ia})=\\cos a.</span><p>The return probability is <span class=\"fl-inline\">\\cos^2a</span>. The negative channel receives <span class=\"fl-inline\">\\sin^2a</span>, so the total remains one.</p>",
   "other": {
-   "A": "<p>A cosine can be negative and is an amplitude.</p>",
-   "C": "<p>Closed uniform evolution is oscillatory, not decay.</p>",
-   "D": "<p>Relative phase changes the transverse direction.</p>"
+   "A": "<p>This is the return amplitude. It can be negative even where the return probability is one.</p>",
+   "C": "<p>The relative phase is <span class=\"fl-inline\">2\\mu Bt/\\hbar</span>, but the amplitude is the cosine of half that difference. This option makes the probability oscillate twice too rapidly.</p>",
+   "D": "<p>This starts at zero because it describes the complementary <span class=\"fl-inline\">-x</span> channel.</p>"
   }
  },
  "MCQ-22": {
@@ -214,9 +214,9 @@ Feynman.add('3-07', 'answers', {
   "page": 10,
   "why": "<p>The azimuth is the phase of <span class=\"fl-inline\">C_-/C_+</span>. Its time dependence is set by the <b>difference</b> between the two energies,</p><span class=\"fl-display\">\\dot\\phi=-\\frac{E_--E_+}{\\hbar}=-\\frac{2\\mu B}{\\hbar}.</span><p>For <span class=\"fl-inline\">\\mu B&gt;0</span> the positive angular frequency is <span class=\"fl-inline\">2\\mu B/\\hbar</span>. The negative derivative specifies the sense of rotation in this convention.</p>",
   "other": {
-   "A": "<p>This is one component's phase rate, not the relative rate.</p>",
-   "B": "<p>The units are time, not inverse time.</p>",
-   "C": "<p>The weak magnetic energy is linear in field.</p>"
+   "A": "<p>Each energy amplitude has this phase rate in magnitude. The spin azimuth follows the <b>difference</b> of their phase rates.</p>",
+   "B": "<p>Using <span class=\"fl-inline\">h</span> gives cycles per second, and the full energy gap is twice the single-level shift used here.</p>",
+   "C": "<p>The gap already includes the two opposite energy shifts. The Bloch vector returns after one full relative-phase cycle.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('3-07', 'answers', {
   "page": 11,
   "why": "<p>For a spin with a transverse component, the relative phase advances at the signed rate <span class=\"fl-inline\">-2\\mu B/\\hbar</span>. Substituting <span class=\"fl-inline\">-B</span> reverses this rate and preserves its magnitude. Thus the direction of precession reverses and its period remains <span class=\"fl-inline\">\\pi\\hbar/|\\mu B|</span>.</p>",
   "other": {
-   "B": "<p>Reversal leaves the energy splitting nonzero. A transverse component continues to rotate.</p>",
-   "C": "<p>Populations remain normalized.</p>",
-   "D": "<p>Measured probabilities are real.</p>"
+   "B": "<p>The splitting keeps its magnitude, so the spin continues to accumulate a relative phase after reversal.</p>",
+   "C": "<p>A field along the same axis with the opposite sign still has a diagonal Hamiltonian. The energies exchange order, while the populations of the fixed <span class=\"fl-inline\">z</span> states stay put.</p>",
+   "D": "<p>The period uses the absolute splitting. The signed phase rate is linear in <span class=\"fl-inline\">B</span> and reverses sign.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('3-07', 'answers', {
   "page": 11,
   "why": "<p>The precessing vector is built from expectations of the Pauli matrices. For example, <span class=\"fl-inline\">s_x+is_y=2C_+^*C_-</span> rotates as the two amplitudes acquire different phases. Directional count rates can follow a circle without specifying positions or velocities of material points on a surface.</p>",
   "other": {
-   "A": "<p>Spin is angular momentum.</p>",
-   "B": "<p>Magnetic coupling drives its phases.</p>",
-   "D": "<p>Transverse probabilities vary.</p>"
+   "A": "<p>A component of the Bloch vector is an expectation of a spin operator. Determining it does not require a surface radius or any charge distribution on that surface.</p>",
+   "B": "<p>The field changes the relative phase in the <span class=\"fl-inline\">z</span> basis. The <span class=\"fl-inline\">z</span> populations do not change in this experiment.</p>",
+   "D": "<p>A common phase cancels from <span class=\"fl-inline\">C_+^* C_-</span>. The rotating transverse component depends on the phase difference that survives.</p>"
   }
  },
  "MCQ-25": {
@@ -244,9 +244,9 @@ Feynman.add('3-07', 'answers', {
   "page": 11,
   "why": "<p>For a narrow packet in a smooth potential, the mean force can be approximated by the force at the mean position. Then</p><span class=\"fl-display\">M\\ddot{\\mathbf R}\\simeq-\\nabla V(\\mathbf R),\\qquad \\mathbf R=\\langle\\mathbf r\\rangle.</span><p>This is Newton's equation for the center, valid while spreading and branching remain small on the force-variation scale.</p>",
   "other": {
-   "B": "<p>The underlying theory remains quantum.</p>",
-   "C": "<p>Coherence may survive unless physically suppressed.</p>",
-   "D": "<p>Uncertainty does not become false.</p>"
+   "B": "<p>A massive particle can still be prepared with separated peaks. Mass can slow spreading without removing that initial structure.</p>",
+   "C": "<p>Normalization integrates a constant to itself. A force varying appreciably across the state must still be averaged over the distribution.</p>",
+   "D": "<p>A narrow packet can spread or split later. Its width has to be compared with the relevant spatial scale during the full interval.</p>"
   }
  },
  "MCQ-26": {
