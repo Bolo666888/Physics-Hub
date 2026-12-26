@@ -422,42 +422,82 @@ Feynman.add('2-40', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 25,
-  "why": "<p>The axial curl is <span class=\"fl-inline\">(1/r)\\,d(rv_\\theta)/dr</span>. Here <span class=\"fl-inline\">rv_\\theta=\\Gamma/(2\\pi)</span> is constant, so its derivative is zero. The other curl components vanish by symmetry. This calculation excludes the singular axis.</p>"
+  "why": "<p>The axial curl is <span class=\"fl-inline\">(1/r)\\,d(rv_\\theta)/dr</span>. Here <span class=\"fl-inline\">rv_\\theta=\\Gamma/(2\\pi)</span> is constant, so its derivative is zero. The other curl components vanish by symmetry. This calculation excludes the singular axis.</p>",
+  "other": {
+   "A": "<p>This divides the circulation by the area of an entire disk enclosing the singular core. It cannot be interpreted as local vorticity at a point outside that core.</p>",
+   "B": "<p>This is the tangential velocity itself. Vorticity has inverse-time units and a different direction for a purely azimuthal field.</p>",
+   "C": "<p>Differentiating <span class=\"fl-inline\">v_\\theta</span> alone misses the cylindrical contribution <span class=\"fl-inline\">v_\\theta/r</span>. Here it exactly cancels the radial derivative.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Expanding the convective acceleration for <span class=\"fl-inline\">\\mathbf v_1+\\mathbf v_2</span> gives two extra terms such as <span class=\"fl-inline\">(\\mathbf v_1\\cdot\\nabla)\\mathbf v_2</span>. The original equations impose no general cancellation of those terms. The sum of the two pressures supplies no new force to balance them.</p>"
+  "why": "<p>Expanding the convective acceleration for <span class=\"fl-inline\">\\mathbf v_1+\\mathbf v_2</span> gives two extra terms such as <span class=\"fl-inline\">(\\mathbf v_1\\cdot\\nabla)\\mathbf v_2</span>. The original equations impose no general cancellation of those terms. The sum of the two pressures supplies no new force to balance them.</p>",
+  "other": {
+   "B": "<p>Removing viscosity still leaves the product of velocity and its gradient. A quadratic inertial term generally changes under addition of solutions.</p>",
+   "C": "<p>A common density allows the same coefficient for both pressure forces, but leaves the mixed velocity derivatives in place.</p>",
+   "D": "<p>Linearity of the divergence and curl preserves some kinematic constraints. It does not guarantee the full momentum equation for the proposed sum.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Even small viscosity matters near a solid surface. There can be a direct shear force, and the boundary layer can separate. A wake with incomplete pressure recovery then produces additional pressure drag. A lossless symmetric velocity field misses these effects.</p>"
+  "why": "<p>Even small viscosity matters near a solid surface. There can be a direct shear force, and the boundary layer can separate. A wake with incomplete pressure recovery then produces additional pressure drag. A lossless symmetric velocity field misses these effects.</p>",
+  "other": {
+   "A": "<p>A wake with a momentum deficit carries the record of the force exchanged with the body. Conservation of momentum can be used to infer that force.</p>",
+   "B": "<p>Constant pressure on a closed surface integrates to zero resultant because the oriented surface normals sum to zero.</p>",
+   "C": "<p>Potential flow includes a front stagnation pressure. Its prediction of zero drag relies on an equal balancing force farther back.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Viscous force per mass need not be a potential gradient. Shear near a boundary can generate vorticity and diffuse it into the bulk. Circulation may change, even though some special loops still have a constant value.</p>"
+  "why": "<p>Viscous force per mass need not be a potential gradient. Shear near a boundary can generate vorticity and diffuse it into the bulk. Circulation may change, even though some special loops still have a constant value.</p>",
+  "other": {
+   "B": "<p>Constant density can eliminate a pressure source of vorticity while leaving a viscous contribution to the material circulation balance.</p>",
+   "C": "<p>Even with zero fluid speed at the wall, the velocity gradient just outside can produce tangential stress.</p>",
+   "D": "<p>Diffusion changes the vorticity over a finite time scale. Failure of an ideal conservation law does not impose zero circulation.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 28,
-  "why": "<p>A tube can turn back on itself or pass through the boundary of the region, including toward infinity in an unbounded flow. The key restriction concerns the flux. A single integral curve can approach a zero of the field without making a source or sink.</p>"
+  "why": "<p>A tube can turn back on itself or pass through the boundary of the region, including toward infinity in an unbounded flow. The key restriction concerns the flux. A single integral curve can approach a zero of the field without making a source or sink.</p>",
+  "other": {
+   "A": "<p>A finite outgoing flux from an interior endpoint would violate the zero divergence of a smooth curl.</p>",
+   "B": "<p>Bending can change the orientation of the cross-sectional normal together with the tube. No vortex flux leaks through a side made of vortex lines.</p>",
+   "D": "<p>Crossing an imagined plane supplies no new flux. Multiple intersections must be counted with their own orientations.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 28,
-  "why": "<p>Compare velocities at the ends of a short segment aligned with vorticity. Their difference can pull the ends apart or turn the segment. The parallel component changes vorticity magnitude and the perpendicular component changes its direction.</p>"
+  "why": "<p>Compare velocities at the ends of a short segment aligned with vorticity. Their difference can pull the ends apart or turn the segment. The parallel component changes vorticity magnitude and the perpendicular component changes its direction.</p>",
+  "other": {
+   "B": "<p>Transport past the observer is represented by <span class=\"fl-inline\">(\\mathbf v\\cdot\\nabla)\\boldsymbol\\omega</span>. The two vector fields have exchanged roles in the given expression.</p>",
+   "C": "<p>Viscous diffusion would involve viscosity and second derivatives of vorticity. The given term uses a first derivative of velocity.</p>",
+   "D": "<p>A conservative body force has zero curl. This term depends on vorticity already present and vanishes when that vorticity is zero.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "D",
   "page": 29,
-  "why": "<p>With stretching absent, the material equation is <span class=\"fl-inline\">D\\omega_z/Dt=0</span>. A moving parcel carries its original vorticity. At a fixed station the measured value can vary as parcels with different vorticities pass.</p>"
+  "why": "<p>With stretching absent, the material equation is <span class=\"fl-inline\">D\\omega_z/Dt=0</span>. A moving parcel carries its original vorticity. At a fixed station the measured value can vary as parcels with different vorticities pass.</p>",
+  "other": {
+   "A": "<p>A two-dimensional velocity field can have finite vorticity perpendicular to its plane. Independence of the normal coordinate eliminates stretching.</p>",
+   "B": "<p>The material derivative can vanish with a nonzero local time derivative if the advective term cancels it.</p>",
+   "C": "<p>Transport requires only the motion of the fluid. The value on each moving parcel can stay fixed throughout.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The theorem concerns the circulation of a material loop subject to particular force laws. Startup near a solid surface develops a viscous layer whose vorticity can be shed into the wake. Also, observing a fixed loop is different from following the same particles.</p>"
+  "why": "<p>The theorem concerns the circulation of a material loop subject to particular force laws. Startup near a solid surface develops a viscous layer whose vorticity can be shed into the wake. Also, observing a fixed loop is different from following the same particles.</p>",
+  "other": {
+   "A": "<p>A contour encircling a vortex can have a nonzero integral of the tangential velocity. The issue is how that circulation developed.</p>",
+   "C": "<p>Smooth unsteady ideal motion is covered by the theorem when its force and material-loop conditions hold.</p>",
+   "D": "<p>Fluid particles can pass through a stationary contour. Following the same particles will generally move and deform the loop.</p>"
+  }
  },
  "FRQ-01": {
   "page": 30,

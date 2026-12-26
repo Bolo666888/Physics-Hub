@@ -531,7 +531,7 @@ Feynman.add('2-40', 'practice', {
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>Why can the same body show substantial drag in a real steady flow?</p>",
+   "prompt": "<p>Ideal steady noncirculating potential flow past a fore–aft symmetric body predicts zero drag. Why can that body experience substantial drag in a real steady stream?</p>",
    "choices": [
     "The real fluid cannot conserve momentum.",
     "An equal pressure everywhere on the closed surface produces a net drag.",
