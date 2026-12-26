@@ -3,72 +3,72 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which statement best summarizes electron behavior in the two-slit experiment?</p>",
+   "prompt": "<p>A coherent electron beam passes through two slits, with no record of the chosen slit. The flux is low enough to resolve individual detections. What should a sensitive screen show?</p>",
    "choices": [
-    "Electrons deposit continuous fractional charge like water waves.",
-    "Electrons follow ordinary classical trajectories with unknown bounces.",
-    "Localized events accumulate according to an interference probability distribution.",
-    "Every electron is detected at both screen positions simultaneously."
+    "Each electron spreads a small fraction of its charge over every bright band.",
+    "The count pattern is always a weighted average of the two single-slit curves.",
+    "Individual spots accumulate into a phase-dependent interference pattern.",
+    "Each electron produces one correlated pair of spots, one from each slit."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>An event in an idealized quantum experiment is best specified by</p>",
+   "prompt": "<p>Which description specifies a reproducible event for estimating a two-slit detection probability?</p>",
    "choices": [
-    "declared preparation and final outcome conditions.",
-    "a private picture of an unseen trajectory.",
-    "detector brand alone.",
-    "the observer's expectation."
+    "A fixed preparation, a stated slit and marker setting, and a click in a specified screen bin.",
+    "A click somewhere on the screen in an unspecified run.",
+    "A route assigned after the click using its distance from each slit.",
+    "The relative phase of the incident beam without any detector condition."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>Lowering a source rate while keeping each electron's preparation unchanged normally changes</p>",
+   "prompt": "<p>A source emits independent electrons of fixed energy into a stable two-slit setup. Its rate is halved while the exposure time and detector settings stay fixed. What should change on average?</p>",
    "choices": [
-    "electron charge per click.",
-    "the number of slits.",
-    "Planck's constant.",
-    "event frequency, not event size."
+    "Each registered electron delivers half as much charge.",
+    "The fringe spacing doubles.",
+    "The visibility of the underlying distribution falls by one half.",
+    "The number of clicks falls by half, with the same charge per event."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Why is \"sometimes a particle and sometimes a wave\" incomplete?</p>",
+   "prompt": "<p>What does the phrase “sometimes a particle, sometimes a wave” leave unspecified in a two-slit experiment?</p>",
    "choices": [
-    "Electrons are always ordinary water waves.",
-    "Quantum rules combine localized events with complex amplitudes, unlike either classical model.",
-    "Particles and waves have identical classical mathematics.",
-    "It predicts every individual click."
+    "Which slit each impact can be traced back to using its position alone.",
+    "How adding complex amplitudes determines the distribution of localized clicks.",
+    "Which fraction of one electron's charge is absorbed at each slit in a transmitted event.",
+    "Which phase must be assigned to each individual click on the detector."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>Quantum mechanics generally predicts for a repeated preparation</p>",
+   "prompt": "<p>The same electron state is prepared many times and measured on an ideal position screen. What can be predicted from the state?</p>",
    "choices": [
-    "probabilities of specified outcomes.",
-    "only the mean color of the apparatus.",
-    "no reproducible information.",
-    "exact hidden trajectories in this chapter's rules."
+    "The probabilities for the specified detector bins.",
+    "The precise order in which the occupied bins will register clicks.",
+    "A single mean impact position but no distribution around it.",
+    "Exactly the predicted fraction of events in each bin in every finite run."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>For classical bullets with exclusive routes and consistently weighted curves,</p>",
+   "prompt": "<p>Classical bullets take one of two exclusive routes. In the both-open run <span class=\"fl-inline\">P_1</span> and <span class=\"fl-inline\">P_2</span> already include the route weights for reaching a given bin. What is the bin probability?</p>",
    "choices": [
-    "amplitudes must cancel.",
-    "<i>P<sub>12</sub>=P<sub>1</sub>-P<sub>2</sub></i>.",
-    "<i>P<sub>12</sub>=P<sub>1</sub>+P<sub>2</sub></i>.",
-    "<i>P<sub>12</sub>=|P<sub>1</sub>+P<sub>2</sub>|<sup>2</sup></i>."
+    "<span class=\"fl-inline\">P_1P_2</span>",
+    "<span class=\"fl-inline\">P_1-P_2</span>",
+    "<span class=\"fl-inline\">P_1+P_2</span>",
+    "<span class=\"fl-inline\">(P_1+P_2)/2</span>"
    ],
    "section": "2"
   },

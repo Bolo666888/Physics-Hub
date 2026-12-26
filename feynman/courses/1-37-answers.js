@@ -2,61 +2,61 @@ Feynman.add('1-37', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Each electron creates one localized detection, yet many detections form a phase-dependent fringe distribution. This combination is neither a classical bullet mixture nor continuous classical charge deposition.</p><p>It states both event localization and amplitude-based statistics.</p>",
+  "why": "<p>Record the impact position for each arrival. A single spot has no fringe spacing. After many trials the normalized bin counts follow <span class=\"fl-inline\">|\\phi_1+\\phi_2|^2</span> for the two coherent contributions to a bin. The relative phase changes the pattern even when the incident rate is low.</p>",
   "other": {
-   "A": "<p>Detectors record whole electron events, not fractional charge smeared across the screen.</p>",
-   "B": "<p>Ordinary unknown classical routes would make probabilities add without the observed cross term.</p>",
-   "D": "<p>A run yields one recorded location, not simultaneous deposits at every fringe.</p>"
+   "A": "<p>One event deposits the charge of a whole electron in a localized region. The pattern of bright bands appears across many events.</p>",
+   "B": "<p>A mixture of fixed single-slit probabilities misses the interference term. It cannot predict an empty bin where both separate routes contribute.</p>",
+   "D": "<p>Two possible paths to one registered event contribute amplitudes. They do not require two separate detection events.</p>"
   }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Quantum probabilities refer to operationally specified preparation and outcome conditions, including any marker or environmental record included in the event.</p><p>It defines what is repeated and what counts as the outcome.</p>",
+  "why": "<p>To estimate a probability by a fraction, first define the trials that enter the denominator. Then specify the observed outcome that counts in the numerator. For example, the probability of a particular bin per emitted electron can differ from the fraction in that bin among detected electrons.</p>",
   "other": {
-   "B": "<p>An unmeasured trajectory picture need not correspond to an event.</p>",
-   "C": "<p>Brand does not specify physical preparation or final state.</p>",
-   "D": "<p>Expectation alone does not create the experimental event.</p>"
+   "B": "<p>Combining unspecified preparations and settings changes the sample whose probability is being estimated.</p>",
+   "C": "<p>A screen position generally receives contributions from both slits. Proximity alone does not measure which route was taken.</p>",
+   "D": "<p>A phase helps define the preparation. It still leaves unspecified which outcome should count as success.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 8,
-  "why": "<p>At fixed electron energy and apparatus, lowering current spreads the same type of events farther apart in time. Charge per electron and click calibration remain unchanged.</p><p>It separates event rate from quantum event size.</p>",
+  "why": "<p>With rate <span class=\"fl-inline\">r</span>, exposure time <span class=\"fl-inline\">T</span> and probability <span class=\"fl-inline\">p_i</span> of a count in bin <span class=\"fl-inline\">i</span> per emitted electron, the expected count is <span class=\"fl-inline\">rTp_i</span>. Halving <span class=\"fl-inline\">r</span> halves each expected count. A normalized histogram retains its shape but generally looks noisier for the shorter sample.</p>",
   "other": {
-   "A": "<p>Elementary charge does not scale with beam rate.</p>",
-   "B": "<p>Source intensity does not reconfigure the barrier.</p>",
-   "C": "<p>Planck's constant is universal.</p>"
+   "A": "<p>Halving the rate changes the number of arriving particles. Each electron still carries charge <span class=\"fl-inline\">-e</span>.</p>",
+   "B": "<p>At fixed momentum the wavelength <span class=\"fl-inline\">h/p</span> stays the same, and the geometry has not changed.</p>",
+   "C": "<p>The mean count in every bin is scaled by the same factor. That factor cancels from the ideal fringe contrast.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Quantum objects have localized detection events but use complex superposition to predict probabilities. Neither classical category alone includes both rules.</p><p>It replaces metaphor with operational structure.</p>",
+  "why": "<p>Specify the final event first. For two coherent alternatives leading to that same event, add the complex amplitudes and take the squared magnitude. The resulting number predicts a frequency of localized detections in repeated runs.</p>",
   "other": {
-   "A": "<p>Electron detections contradict a continuous water-wave model.</p>",
-   "C": "<p>Classical particles add probabilities, while waves add amplitudes.</p>",
-   "D": "<p>The phrase does not supply an exact next-click prediction.</p>"
+   "A": "<p>Assigning a slit from a final position assumes a path record that the unmarked experiment does not supply.</p>",
+   "C": "<p>An electron detected at the screen has arrived as a whole particle. The path amplitudes do not describe separate packets of fractional charge left behind.</p>",
+   "D": "<p>A position detector records a location. Relative phase enters the predicted probabilities across repeated trials.</p>"
   }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 8,
-  "why": "<p>For a specified state and measurement, quantum mechanics calculates outcome probabilities. Repeated frequencies approach those values within statistical fluctuation.</p><p>Probabilistic prediction is the central operational claim.</p>",
+  "why": "<p>For a normalized one-dimensional wave function <span class=\"fl-inline\">\\psi</span>, a bin from <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">b</span> has probability</p><span class=\"fl-display\">P(a\\le x\\le b)=\\int_a^b|\\psi(x)|^2\\,dx.</span><p>In <span class=\"fl-inline\">N</span> independent preparations the expected number in the bin is <span class=\"fl-inline\">NP</span>. Repeated samples concentrate around this prediction as the number of trials grows.</p>",
   "other": {
-   "B": "<p>Apparatus color is irrelevant to the general theory.</p>",
-   "C": "<p>Quantum predictions are among the most reproducible in science.</p>",
-   "D": "<p>The rules presented do not supply exact hidden trajectories.</p>"
+   "B": "<p>For a spread-out state, knowing all the bin probabilities still leaves many possible sequences of clicks.</p>",
+   "C": "<p>Integrating <span class=\"fl-inline\">|\\psi|^2</span> over the separate bins gives far more information than the mean. Two patterns with the same center can have different widths.</p>",
+   "D": "<p>Measured frequencies fluctuate between samples. Larger samples usually reduce the relative size of these fluctuations.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Each bullet uses one exclusive route, and the both-open ensemble is an ordinary mixture when route weights are built into <i>P<sub>1</sub></i> and <i>P<sub>2</sub></i>.</p><p>It is the lecture's no-interference benchmark.</p>",
+  "why": "<p>Partition the bin count by the route actually taken. With <span class=\"fl-inline\">N</span> incident bullets and route-specific bin counts <span class=\"fl-inline\">N_1,N_2</span>, the full bin fraction is</p><span class=\"fl-display\">\\frac{N_1+N_2}{N}=P_1+P_2.</span><p>This is the classical reference for comparison with unmarked electron paths.</p>",
   "other": {
-   "A": "<p>Classical bullet probabilities have no relative phase to cancel.</p>",
-   "B": "<p>Exclusive alternatives contribute positively.</p>",
-   "D": "<p>Squaring a probability sum confuses probabilities with amplitudes.</p>"
+   "A": "<p>A product of the two contributions would require a joint occurrence. A single bullet takes only one route.</p>",
+   "B": "<p>Each event adds one count to the bin. The route labels cannot give impacts negative weight.</p>",
+   "D": "<p>Averaging again would halve the total weight. The route frequencies are already included in the stated contributions.</p>"
   }
  },
  "MCQ-07": {
