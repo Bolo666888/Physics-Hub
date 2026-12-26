@@ -312,9 +312,9 @@ Feynman.add('1-13', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Attraction does positive work as separation decreases; energy must be removed during quasistatic assembly and resupplied to disperse the bound system.</p><p><b>Diagnostic idea:</b> Negative energy means the configuration lies below the separated-at-infinity reference.</p>",
+  "why": "<p>Take two masses initially far apart. Moving them together slowly allows gravity to do positive work while their kinetic energy stays negligible. The external agent must remove that energy.</p><span class=\"fl-display\">U(r)-U(\\infty)=-\\frac{GMm}{r}&lt;0.</span><p>To separate the masses again at negligible speed, the agent must return <span class=\"fl-inline\">GMm/r</span>. This sign follows from the attractive interaction and the chosen zero.</p>",
   "other": {
-   "B": "<p>Newtonian kinetic energy is nonnegative.</p>",
+   "B": "<p>Kinetic energy <span class=\"fl-inline\">mv^2/2</span> is nonnegative. A pair held fixed at finite separation has zero kinetic energy and still has negative gravitational potential energy.</p>",
    "C": "<p>Constituent masses remain positive; the negative sign is a reference-dependent interaction energy.</p>",
    "D": "<p>The released binding energy appears in kinetic, thermal, radiative, or extracted work forms.</p>"
   }
@@ -322,7 +322,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The excess released gravitational energy can become random molecular motion, deformation, excitation, or other internal energy.</p><p><b>Diagnostic idea:</b> Gravitational collapse commonly heats matter because not all binding energy becomes bulk motion.</p>",
+  "why": "<p>With negligible outward transfer, write the conserved total as the sum of gravitational, bulk kinetic and internal energies. Solving for the last change gives</p><span class=\"fl-display\">\\Delta E_{\\rm int}=-\\Delta U_g-\\Delta K_{\\rm bulk}.</span><p>The released amount <span class=\"fl-inline\">-\\Delta U_g</span> exceeds the increase in bulk motion. The positive remainder can appear as random molecular motion, deformation or excitation inside the cloud.</p>",
   "other": {
    "A": "<p>A complete isolated energy inventory cannot lose the remainder.</p>",
    "B": "<p>Internal heating does not require negative mass.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 10,
-  "why": "<p><i>U<sub>ij</sub></i> depends on both masses and their separation; it characterizes the pair's configuration.</p><p><b>Diagnostic idea:</b> Interaction energy is shared bookkeeping, so many-body sums use pairs.</p>",
+  "why": "<p>The gravitational pair energy <span class=\"fl-inline\">U_{ij}=-Gm_i m_j/r_{ij}</span> changes if either particle moves relative to the other. It describes their configuration. Assigning the full value independently to both masses would count that interaction twice. One can split the amount equally for accounting, provided the two shares add back to <span class=\"fl-inline\">U_{ij}</span>.</p>",
   "other": {
    "B": "<p>Assigning the full value to both particles would double-count it.</p>",
    "C": "<p>Kinetic energy belongs to individual motion and can change independently of a particular pair term.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 10,
-  "why": "<p><i>r<sub>ij</sub>=|</i><b><i>r</i></b><i><sub>i</sub>−</i><b><i>r</i></b><i><sub>j</sub>|</i>, so its derivative projects <b><i>v</i></b><i><sub>i</sub>−</i><b><i>v</i></b><i><sub>j</sub></i> along the separation.</p><p><b>Diagnostic idea:</b> Pair potential changes only when the pair's separation changes.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\mathbf r_{ij}=\\mathbf r_i-\\mathbf r_j</span> and <span class=\"fl-inline\">r_{ij}=|\\mathbf r_{ij}|</span>. Differentiate the squared distance and then divide by <span class=\"fl-inline\">2r_{ij}</span> for distinct positions.</p><span class=\"fl-display\">2r_{ij}\\dot r_{ij}=2\\mathbf r_{ij}\\cdot(\\mathbf v_i-\\mathbf v_j)</span><span class=\"fl-display\">\\dot r_{ij}=\\hat{\\mathbf r}_{ij}\\cdot(\\mathbf v_i-\\mathbf v_j).</span><p>Only this radial relative motion changes the pair energy. Adding the same velocity to both particles cancels from the difference.</p>",
   "other": {
    "A": "<p>Total momentum may be nonzero; relative separation geometry does not require a center-of-momentum frame.</p>",
    "C": "<p>Equal velocities would make instantaneous separation constant, a special case only.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Radiation crossing out carries energy, so the remaining matter-only subsystem can decrease.</p><p><b>Diagnostic idea:</b> Conservation belongs to a declared boundary; flux through it changes subsystem energy.</p>",
+  "why": "<p>Suppose the cloud radiates an energy <span class=\"fl-inline\">E_\\gamma</span> and no radiation enters. When the stored energy inside includes all remaining forms, the signed balance is</p><span class=\"fl-display\">\\Delta E_{\\rm inside}=-E_\\gamma.</span><p>Expanding the system to include the escaped photons adds an equal positive term. The larger isolated system conserves energy while the subsystem left behind has less.</p>",
   "other": {
    "A": "<p>If the boundary still contains matter and radiation, energy exchanged between them remains internal.</p>",
    "B": "<p>By definition a complete isolated inventory retains total energy.</p>",
@@ -362,17 +362,17 @@ Feynman.add('1-13', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Ring integration gives <i>g=2π Gσ<sub>m</sub></i>, directed toward the sheet.</p><p><b>Diagnostic idea:</b> Dimensions give acceleration because <i>Gσ<sub>m</sub></i> has <i>m/s<sup>2</sup></i> units.</p>",
+  "why": "<p>Observe the sheet from height <span class=\"fl-inline\">z&gt;0</span>. A ring of radius <span class=\"fl-inline\">s</span> and width <span class=\"fl-inline\">ds</span> has mass <span class=\"fl-inline\">2\\pi s\\sigma_m\\,ds</span>. Opposite elements cancel the in-plane components. Project their attractions toward the sheet and integrate.</p><span class=\"fl-display\">g=2\\pi G\\sigma_m z\\int_0^\\infty\\frac{s\\,ds}{(s^2+z^2)^{3/2}}</span><span class=\"fl-display\">=2\\pi G\\sigma_m z\\left[\\frac{-1}{\\sqrt{s^2+z^2}}\\right]_0^\\infty</span><span class=\"fl-display\">=2\\pi G\\sigma_m.</span><p>The factor of <span class=\"fl-inline\">z</span> cancels. The acceleration points toward the sheet from either side.</p>",
   "other": {
    "A": "<p>This point-source-like expression introduces a distance that the ideal sheet result lacks.</p>",
-   "B": "<p>It is twice the correct gravitational sheet field.</p>",
+   "B": "<p>A closed pillbox has two contributing faces. The total inward flux per face area is <span class=\"fl-inline\">4\\pi G\\sigma_m</span> when both are added, so a single face sees half that value.</p>",
    "D": "<p>It omits the essential geometric factor <i>2π</i>.</p>"
   }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A fixed solid-angle cone captures source area and mass growing as distance squared, canceling each element's inverse-square weakening.</p><p><b>Diagnostic idea:</b> Source geometry can change how the net field scales even though the elemental law remains inverse square.</p>",
+  "why": "<p>From the observation point, follow a narrow cone of solid angle <span class=\"fl-inline\">d\\Omega</span> to the sheet. A patch at distance <span class=\"fl-inline\">s</span> and incidence angle <span class=\"fl-inline\">\\theta</span> from the normal subtends <span class=\"fl-inline\">d\\Omega=dA\\cos\\theta/s^2</span>. Its normal contribution is</p><span class=\"fl-display\">dg_\\perp=\\frac{G\\sigma_m\\,dA}{s^2}\\cos\\theta</span><span class=\"fl-display\">=G\\sigma_m\\,d\\Omega.</span><p>The sheet fills the same hemisphere at every height. Integrating its normal contributions gives <span class=\"fl-inline\">2\\pi G\\sigma_m</span> independent of height, with the sideways parts canceling in pairs.</p>",
   "other": {
    "A": "<p>Every source element still contributes through the inverse-square law.</p>",
    "C": "<p>An infinite sheet has formally infinite total mass, though finite field.</p>",

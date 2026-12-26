@@ -411,7 +411,7 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>Why does differentiating a gravitational pair potential involve <b><i>v</i></b><i><sub>i</sub>−</i><b><i>v</i></b><i><sub>j</sub></i>?</p>",
+   "prompt": "<p>Why does the time derivative of a Newtonian gravitational pair energy involve <span class=\"fl-inline\">\\mathbf v_i-\\mathbf v_j</span>?</p>",
    "choices": [
     "Total momentum must be zero.",
     "The pair separation changes according to relative velocity.",
@@ -435,12 +435,12 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>What is the gravitational-field magnitude of an ideal infinite sheet with surface mass density <i>σ<sub>m</sub></i>?</p>",
+   "prompt": "<p>What is the magnitude of the gravitational field on either side of an ideal infinite plane sheet with uniform surface mass density <span class=\"fl-inline\">\\sigma_m</span>?</p>",
    "choices": [
-    "<i>Gσ<sub>m</sub>/r<sup>2</sup></i>",
-    "<i>4π Gσ<sub>m</sub></i>",
-    "<i>2π Gσ<sub>m</sub></i>",
-    "<i>Gσ<sub>m</sub>/2</i>"
+    "<span class=\"fl-inline\">G\\sigma_m/r^2</span>",
+    "<span class=\"fl-inline\">4\\pi G\\sigma_m</span>",
+    "<span class=\"fl-inline\">2\\pi G\\sigma_m</span>",
+    "<span class=\"fl-inline\">G\\sigma_m/2</span>"
    ],
    "section": "4"
   },
