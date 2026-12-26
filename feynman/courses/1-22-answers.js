@@ -2,9 +2,9 @@ Feynman.add('1-22', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Associativity permits regrouping while preserving the ordered sequence of operands.</p><p><b>Diagnostic connection:</b> Parentheses may move under associativity but cannot be ignored for an operation that lacks this law.</p>",
+  "why": "<p>In both expressions the terms occur in the order <span class=\"fl-inline\">a,b,c</span>. What changes is the pair added first. For instance,</p><span class=\"fl-display\">2+(3+4)=2+7=9,</span><span class=\"fl-display\">(2+3)+4=5+4=9.</span><p>This regrouping works for every triple of real numbers under addition. With subtraction the same numbers give <span class=\"fl-inline\">2-(3-4)=3</span> and <span class=\"fl-inline\">(2-3)-4=-5</span>.</p>",
   "other": {
-   "A": "<p>Closure asks whether results remain in a set; it does not describe regrouping three additions.</p>",
+   "A": "<p>Closure concerns whether the result stays in the set. The equation compares two ways to combine the same three inputs.</p>",
    "B": "<p>Commutativity exchanges operand order, as in <i>a+b=b+a</i>.</p>",
    "D": "<p>Distributivity connects two different operations, usually multiplication over addition.</p>"
   }
@@ -12,17 +12,17 @@ Feynman.add('1-22', 'answers', {
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The difference of any two integers is another integer.</p><p><b>Diagnostic connection:</b> Closure belongs to a named set and operation. A set closed under one operation may fail under another.</p>",
+  "why": "<p>For any integers <span class=\"fl-inline\">a,b</span>, the additive inverse <span class=\"fl-inline\">-b</span> is also an integer. Adding two integers stays inside the set, so <span class=\"fl-inline\">a-b=a+(-b)</span> is an integer.</p><p>The single example <span class=\"fl-inline\">2-3=-1</span> takes both positive integers and positive rationals outside their respective sets. Subtracting <span class=\"fl-inline\">\\sqrt2</span> from itself gives the rational number zero, ruling out closure of the irrationals.</p>",
   "other": {
-   "A": "<p>Subtracting a larger positive integer from a smaller one produces a nonpositive result outside the set.</p>",
+   "A": "<p>Equal positive integers give zero on subtraction. A smaller one minus a larger one even gives a negative integer.</p>",
    "C": "<p>Positive rationals can produce zero or a negative rational under subtraction.</p>",
-   "D": "<p>Two irrational numbers can differ by a rational number, such as <i>√(2)-√(2)=0</i>.</p>"
+   "D": "<p>For distinct inputs, <span class=\"fl-inline\">(1+\\sqrt2)-\\sqrt2=1</span> gives a rational result although both inputs are irrational.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Multiplying any real number by <i>1</i> leaves it unchanged.</p><p><b>Diagnostic connection:</b> Identity is operation specific: <i>0</i> serves addition, while <i>1</i> serves multiplication.</p>",
+  "why": "<p>A multiplicative identity <span class=\"fl-inline\">e</span> must satisfy <span class=\"fl-inline\">ex=xe=x</span> for every real <span class=\"fl-inline\">x</span>. Test <span class=\"fl-inline\">x=1</span> to get <span class=\"fl-inline\">e=1</span>. Conversely <span class=\"fl-inline\">1x=x1=x</span> for every real number, including zero. This verifies both that one works and that no other number can do the same job.</p>",
   "other": {
    "B": "<p>Zero is the additive identity and annihilates ordinary products.</p>",
    "C": "<p>Multiplication by <i>-1</i> changes sign except for zero.</p>",
@@ -32,9 +32,9 @@ Feynman.add('1-22', 'answers', {
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Composition order matters, yet regrouping a compatible product does not.</p><p><b>Diagnostic connection:</b> Never infer commutativity from the multiplication symbol. Test the law for the actual objects and operation.</p>",
+  "why": "<p>Matrix products represent composition. If <span class=\"fl-inline\">A(x,y)=(x,0)</span> projects onto the horizontal axis and <span class=\"fl-inline\">B(x,y)=(y,x)</span> swaps the coordinates, then</p><span class=\"fl-display\">AB(1,0)=(0,0),\\qquad BA(1,0)=(0,1).</span><p>Swapping order changes the result. Regrouping keeps the order fixed, since both <span class=\"fl-inline\">(AB)C</span> and <span class=\"fl-inline\">A(BC)</span> apply <span class=\"fl-inline\">C</span>, then <span class=\"fl-inline\">B</span>, then <span class=\"fl-inline\">A</span> to any input.</p>",
   "other": {
-   "A": "<p>Matrix multiplication has the opposite combination: it is associative but generally noncommutative.</p>",
+   "A": "<p>Projecting and swapping the axes in different orders gives different results. Keeping their order fixed allows regrouping with a third map.</p>",
    "B": "<p>Square matrices have an identity matrix of the same size.</p>",
    "C": "<p>Matrix multiplication distributes over matrix addition on both appropriate sides.</p>"
   }
@@ -42,27 +42,27 @@ Feynman.add('1-22', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The factor <i>a</i> is distributed across both terms of the sum.</p><p><b>Diagnostic connection:</b> Naming the law makes a symbolic step reproducible and clarifies which generalizations preserve it.</p>",
+  "why": "<p>Multiplication distributes over addition when the outside factor multiplies each term of the sum once. For example,</p><span class=\"fl-display\">3(4+5)=3\\cdot4+3\\cdot5=27.</span><p>Reversing this step factors out the common multiplier. No reordering of the terms is required.</p>",
   "other": {
    "A": "<p>This exchanges addends and illustrates commutativity.</p>",
    "C": "<p>This changes grouping and illustrates associativity.</p>",
-   "D": "<p>This identifies the additive identity.</p>"
+   "D": "<p>Adding zero leaves <span class=\"fl-inline\">a</span> unchanged. This identifies the neutral element for addition without combining addition and multiplication.</p>"
   }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Fractional scaling, matrix composition, and operator products cannot be defined adequately as a positive integer count of additions.</p><p><b>Diagnostic connection:</b> A useful extension keeps structural laws while expanding the operation's domain beyond its introductory interpretation.</p>",
+  "why": "<p>Three copies of <span class=\"fl-inline\">x</span> explain <span class=\"fl-inline\">3x</span>. To make sense of half of <span class=\"fl-inline\">x</span>, require a number <span class=\"fl-inline\">y</span> whose double is <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">y+y=x,\\qquad y=x/2.</span><p>There is no whole-number count of identical <span class=\"fl-inline\">x</span> terms that gives this result for nonzero <span class=\"fl-inline\">x</span>. For matrices, multiplication can instead describe the composition of two transformations.</p>",
   "other": {
    "A": "<p>Addition is associative in ordinary number systems and can underlie repeated addition.</p>",
-   "B": "<p>Positive integers support multiplication perfectly well.</p>",
+   "B": "<p>For positive integers <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b</span>, a sum of <span class=\"fl-inline\">b</span> copies of <span class=\"fl-inline\">a</span> gives exactly their ordinary product.</p>",
    "D": "<p>Repeated addition of integers remains integer; it does not automatically create irrational numbers.</p>"
   }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 4,
-  "why": "<p>A joule equals a newton-metre, so the terms share energy dimensions.</p><p><b>Diagnostic connection:</b> Dimensional consistency is necessary, though not sufficient, for physical equality.</p>",
+  "why": "<p>Express each pair in common units before adding. For work done by a force along a displacement, a newton-meter has precisely the units of a joule.</p><span class=\"fl-display\">1\\,\\mathrm{N\\,m}=1\\,\\mathrm{kg\\,m^2/s^2}=1\\,\\mathrm J.</span><p>The two work contributions therefore add to <span class=\"fl-inline\">7\\,\\mathrm J</span>. The physical quantity matters too. A torque can share these dimensions without being an energy contribution.</p>",
   "other": {
    "A": "<p>Length and time have different dimensions and cannot be added.</p>",
    "B": "<p>Mass and force are dimensionally different.</p>",

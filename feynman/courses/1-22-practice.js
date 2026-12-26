@@ -3,7 +3,7 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-01",
    "page": 5,
-   "prompt": "<p>Which property is illustrated by <i>a+(b+c)=(a+b)+c</i>?</p>",
+   "prompt": "<p>Which property of real addition is illustrated by <span class=\"fl-inline\">a+(b+c)=(a+b)+c</span>?</p>",
    "choices": [
     "Closure",
     "Commutativity",
@@ -29,17 +29,17 @@ Feynman.add('1-22', 'practice', {
    "page": 5,
    "prompt": "<p>What is the multiplicative identity for ordinary real multiplication?</p>",
    "choices": [
-    "<i>1</i>",
-    "<i>0</i>",
-    "<i>-1</i>",
-    "<i>i</i>"
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-1</span>",
+    "<span class=\"fl-inline\">i</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>Which statement about matrix multiplication is generally true?</p>",
+   "prompt": "<p>Which statement holds for ordinary matrix multiplication whenever the indicated products are defined?</p>",
    "choices": [
     "It is commutative and not associative.",
     "It has no identity matrices.",
@@ -53,10 +53,10 @@ Feynman.add('1-22', 'practice', {
    "page": 5,
    "prompt": "<p>Which transformation uses the distributive law?</p>",
    "choices": [
-    "<i>a+b=b+a</i>",
-    "<i>a(b+c)=ab+ac</i>",
-    "<i>(ab)c=a(bc)</i>",
-    "<i>a+0=a</i>"
+    "<span class=\"fl-inline\">a+b=b+a</span>",
+    "<span class=\"fl-inline\">a(b+c)=ab+ac</span>",
+    "<span class=\"fl-inline\">(ab)c=a(bc)</span>",
+    "<span class=\"fl-inline\">a+0=a</span>"
    ],
    "section": "1"
   },
@@ -75,12 +75,12 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-07",
    "page": 6,
-   "prompt": "<p>Which sum is dimensionally meaningful?</p>",
+   "prompt": "<p>Which sum is dimensionally consistent? In the final choice the newton-meters denote work.</p>",
    "choices": [
-    "<i>3 m+4 s</i>",
-    "<i>2 kg+5 N</i>",
-    "<i>6 m s<sup>−1</sup>+2 m</i>",
-    "<i>3 J+4 N m</i>"
+    "<span class=\"fl-inline\">3\\,\\mathrm m+4\\,\\mathrm s</span>",
+    "<span class=\"fl-inline\">2\\,\\mathrm{kg}+5\\,\\mathrm N</span>",
+    "<span class=\"fl-inline\">6\\,\\mathrm{m/s}+2\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">3\\,\\mathrm J+4\\,\\mathrm{N\\,m}</span>"
    ],
    "section": "1"
   },
