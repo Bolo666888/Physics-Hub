@@ -12,7 +12,7 @@ Feynman.add('2-33', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Time-translation invariance of a stationary interface preserves frequency. Translation invariance parallel to the surface preserves tangential phase, hence tangential wave number. The reflected wave has the incident wave-number magnitude in medium one and the opposite normal component, yielding equal angles. Equating transmitted tangential wave number gives Snell's law for real lossless indexes. Boundary matching then sets amplitudes separately for <i>s</i> and <i>p</i> polarizations. Any input polarization is a linear combination of those two independent cases.</p>",
+    "body": "<p>At a flat, stationary interface each wave contributes a phase <span class=\"fl-inline\">k_x x-\\omega t</span> on <span class=\"fl-inline\">z=0</span> in the plane of incidence. Equality of the boundary fields for every <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">t</span> requires a common <span class=\"fl-inline\">\\omega</span> and <span class=\"fl-inline\">k_x</span>.</p><span class=\"fl-display\">n_1\\frac{\\omega}{c}\\sin\\theta_i=n_1\\frac{\\omega}{c}\\sin\\theta_r=n_2\\frac{\\omega}{c}\\sin\\theta_t</span><p>In lossless media with propagating rays, cancellation of the common factor gives equal incidence and reflection angles and Snell’s law. The reflected wave travels back into medium one, so its normal wave number has the opposite sign.</p><p>The two polarizations satisfy separate amplitude equations. For linear input at angle <span class=\"fl-inline\">\\psi</span> to the <span class=\"fl-inline\">s</span> direction, the incident components are <span class=\"fl-inline\">E_0\\cos\\psi</span> and <span class=\"fl-inline\">E_0\\sin\\psi</span>. A detector collecting both reflected polarizations measures the sum of their powers.</p><span class=\"fl-display\">R(\\psi)=R_s\\cos^2\\psi+R_p\\sin^2\\psi</span><p>There is no cross term because the two electric vectors are perpendicular.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-33', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The interface angles depend on the two refractive indices and the incident angle, so neither refraction angle changes. Both displacements scale linearly with thickness. The perpendicular offset doubles to about 7.9 mm. At normal incidence both offsets would vanish for either thickness.</p>"
+   },
+   {
+    "heading": "Self-check · Rotate the input at Brewster incidence",
+    "kind": "check",
+    "body": "<p>At Brewster incidence a lossless surface has <span class=\"fl-inline\">R_s=0.16</span> and <span class=\"fl-inline\">R_p=0</span>. For linear input at <span class=\"fl-inline\">60^\\circ</span> to <span class=\"fl-inline\">s</span>, what fraction returns? What fraction would return for unpolarized input?</p>",
+    "answer": "<p>The incoming <span class=\"fl-inline\">s</span> amplitude is half the total amplitude, so it carries a quarter of the power.</p><span class=\"fl-display\">R(60^\\circ)=0.16(1/2)^2=0.04</span><p>Unpolarized light has half its mean power in each polarization. Averaging the two reflectances gives <span class=\"fl-inline\">0.08</span>. In each case the reflected light is entirely <span class=\"fl-inline\">s</span> polarized.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('2-33', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Differentiate the exponential to replace every spatial derivative with a component of <i>i</i> <b><i>k</i></b>. Faraday's equation <i>i</i> <b><i>k</i></b> <i>×</i> <b><i>E</i></b> <i>=iω</i> <b><i>B</i></b> gives the magnetic field and its direction. At a planar stationary boundary, incident, reflected, and transmitted fields must satisfy one equality at every time and every point along the surface. Distinct temporal frequencies or distinct tangential spatial frequencies could not cancel everywhere, so all frequencies and tangential wave-vector components match. The normal components are then fixed by each medium's dispersion relation and by selecting waves that leave the interface or decay away from it.</p>",
+    "body": "<p>For <span class=\"fl-inline\">\\mathbf E=\\mathbf E_0e^{i(\\mathbf k\\cdot\\mathbf r-\\omega t)}</span>, each derivative brings down a factor from the exponent. Faraday’s law fixes the magnetic phasor including its sign.</p><span class=\"fl-display\">i\\mathbf k\\times\\mathbf E=i\\omega\\mathbf B</span><p>For incidence in the <span class=\"fl-inline\">xz</span> plane with <span class=\"fl-inline\">\\mathbf E=E_y\\hat{\\mathbf y}</span>, evaluate the cross product.</p><span class=\"fl-display\">(B_x,B_y,B_z)=\\frac{E_y}{\\omega}(-k_z,0,k_x)</span><p>Reflection reverses <span class=\"fl-inline\">k_z</span> and keeps <span class=\"fl-inline\">k_x</span>. Thus the tangential magnetic component changes its sign relative to its own electric field, while the normal component retains its ratio.</p><p>The common temporal frequency and surface phase at a stationary uniform boundary leave one remaining wave number to determine in each medium.</p><span class=\"fl-display\">k_z^2=\\widetilde n^2\\frac{\\omega^2}{c^2}-|\\mathbf k_\\parallel|^2</span><p>Here the tangential wave vector is real. For the scattered fields choose roots corresponding to outward propagation or decay away from the boundary.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,12 @@ Feynman.add('2-33', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The transmitted phase spacing along the surface is <span class=\"fl-inline\">400\\,\\mathrm{nm}/\\sin\\theta_t</span>. Set it equal to 1200 nm. This gives <span class=\"fl-inline\">\\sin\\theta_t=1/3</span> and <span class=\"fl-inline\">\\theta_t\\simeq19.5^\\circ</span>. The common tangential wave number is the origin of Snell’s law at a uniform stationary boundary.</p>"
+   },
+   {
+    "heading": "Self-check · Why do the reflected terms subtract?",
+    "kind": "check",
+    "body": "<p>For the geometry above, take <span class=\"fl-inline\">k_{iz}&gt;0</span> and a reflected electric amplitude <span class=\"fl-inline\">E_{ry}=-0.20E_{iy}</span>. Find the total <span class=\"fl-inline\">E_y</span> and <span class=\"fl-inline\">B_x</span> just on the incident side in units of their incident values.</p>",
+    "answer": "<p>The electric fields add with the amplitude coefficient <span class=\"fl-inline\">r_s=-0.20</span>. Reversing <span class=\"fl-inline\">k_z</span> in the cross product gives an additional minus sign for <span class=\"fl-inline\">B_x</span>.</p><span class=\"fl-display\">E_y/E_{iy}=1+r_s=0.80,\\qquad B_x/B_{ix}=1-r_s=1.20</span><p>Using <span class=\"fl-inline\">1+r_s</span> for both fields loses the change of propagation direction in the reflected wave.</p>"
    }
   ]
  },
@@ -112,7 +124,7 @@ Feynman.add('2-33', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>A narrow loop crossing the interface has vanishing magnetic-flux area, so Faraday's law makes tangential <b><i>E</i></b> continuous. Ampere-Maxwell law gives the tangential <b><i>H</i></b> jump from a surface current. A pillbox gives the normal <b><i>D</i></b> jump from free surface charge, while absence of magnetic monopoles makes normal <b><i>B</i></b> continuous. In nonmagnetic media with equal permeability and no sheet current, tangential <b><i>B</i></b> is also continuous, matching the special result emphasized in the lecture. A rapid-transition derivation reaches the same conclusions by balancing the largest normal derivatives.</p>",
+    "body": "<p>Take a rectangular loop of long side <span class=\"fl-inline\">\\ell</span> parallel to the boundary and height <span class=\"fl-inline\">h</span> across it. For bounded fields the enclosed magnetic flux and displacement current scale as <span class=\"fl-inline\">\\ell h</span>. Shrink <span class=\"fl-inline\">h</span> to zero. After division by <span class=\"fl-inline\">\\ell</span>, only the long sides and any free sheet current survive. With the normal directed from region 1 to 2,</p><span class=\"fl-display\">\\mathbf n\\times(\\mathbf E_2-\\mathbf E_1)=0,\\qquad \\mathbf n\\times(\\mathbf H_2-\\mathbf H_1)=\\mathbf K_f.</span><p>In a thin pillbox of area <span class=\"fl-inline\">A</span>, the side flux vanishes in the same limit. The enclosed free sheet charge is <span class=\"fl-inline\">\\sigma_f A</span>. Divide the two Gauss laws by <span class=\"fl-inline\">A</span>.</p><span class=\"fl-display\">D_{2n}-D_{1n}=\\sigma_f,\\qquad B_{2n}-B_{1n}=0</span><p>If both permeabilities are equal and there is no free sheet current, the tangential magnetic induction is continuous too. Integrating the large normal derivatives across a narrow transition layer yields these same jumps.</p>",
     "heading": "Derivation"
    },
    {
@@ -146,6 +158,17 @@ Feynman.add('2-33', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Both the normal and the field difference reverse. Their cross product is unchanged. Reversing only one of them would change the computed sign and would mix two different boundary conventions.</p>"
+   },
+   {
+    "heading": "Worked Example · Infer bound charge from a jump in electric field",
+    "kind": "example",
+    "body": "<p>A flat interface separates two linear dielectrics with relative permittivities 2 and 5. There is no free sheet charge. Just inside medium 1 the normal electric field is <span class=\"fl-inline\">100\\,\\mathrm{V/m}</span> toward medium 2. Find <span class=\"fl-inline\">E_{2n}</span> and the net bound charge per area at the join.</p><p><b>Solution.</b> Continuity of <span class=\"fl-inline\">D_n</span> gives <span class=\"fl-inline\">2E_{1n}=5E_{2n}</span>, hence <span class=\"fl-inline\">E_{2n}=40\\,\\mathrm{V/m}</span>. Apply Gauss’s law for the total charge.</p><span class=\"fl-display\">\\sigma_b=\\epsilon_0(E_{2n}-E_{1n})\\simeq-5.31\\times10^{-10}\\,\\mathrm{C/m^2}</span><p>Check the sign by adding the two facing polarization charges. The first face contributes <span class=\"fl-inline\">P_{1n}=\\epsilon_0(2-1)E_{1n}</span> and the second contributes <span class=\"fl-inline\">-P_{2n}=-\\epsilon_0(5-1)E_{2n}</span>. Their sum is <span class=\"fl-inline\">-60\\epsilon_0\\,\\mathrm{V/m}</span>.</p>"
+   },
+   {
+    "heading": "Self-check · Cancel the normal electric jump",
+    "kind": "check",
+    "body": "<p>Hold <span class=\"fl-inline\">E_{1n}=100\\,\\mathrm{V/m}</span> fixed. What free charge per area is needed to make <span class=\"fl-inline\">E_{2n}</span> equal to it? Is the net surface charge then zero?</p>",
+    "answer": "<p>Set the fields equal in the jump of <span class=\"fl-inline\">D_n</span>.</p><span class=\"fl-display\">\\sigma_f=\\epsilon_0(5-2)(100\\,\\mathrm{V/m})\\simeq2.66\\times10^{-9}\\,\\mathrm{C/m^2}</span><p>The polarization charge adjusts to the negative of this value. Their sum vanishes, as it must for a continuous normal electric field.</p>"
    }
   ]
  },
