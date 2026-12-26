@@ -163,7 +163,7 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Self-check · Read a susceptibility ratio from an ellipse",
     "kind": "check",
     "body": "<p>In principal field coordinates a constant-energy ellipse reaches <span class=\"fl-inline\">E_1=3E_*</span> on the first axis and <span class=\"fl-inline\">E_2=2E_*</span> on the second. Which principal response is larger? What is <span class=\"fl-inline\">P_2/P_1</span> for an applied field with equal nonzero components?</p>",
-    "answer": "<p>At the two intercepts the same energy gives <span class=\"fl-inline\">9\\alpha_1 E_*^2=4\\alpha_2 E_*^2</span>. Thus <span class=\"fl-inline\">\\alpha_2/\\alpha_1=9/4</span>. With equal applied components, the polarization ratio is also <span class=\"fl-inline\">9/4</span>. The shorter field-space axis corresponds to the larger response.</p>"
+    "answer": "<p>At the two intercepts the same energy is represented by <span class=\"fl-inline\">\\alpha_1(3E_*)^2/2</span> and <span class=\"fl-inline\">\\alpha_2(2E_*)^2/2</span>. Cancel the common scale to obtain</p><span class=\"fl-display\">\\frac{\\alpha_2}{\\alpha_1}=\\left(\\frac32\\right)^2=\\frac94.</span><p>The shorter axis in field space has the larger response. In principal coordinates <span class=\"fl-inline\">P_i=\\alpha_i E_i</span>, so equal nonzero applied components also give <span class=\"fl-inline\">P_2/P_1=9/4</span>.</p>"
    }
   ]
  },
@@ -224,7 +224,7 @@ Feynman.add('2-31', 'lessons', [
     "heading": "Self-check · A reflected rod",
     "kind": "check",
     "body": "<p>Reflect the rod across the <span class=\"fl-inline\">xz</span> plane, keeping the same prescribed angular velocity in the lab. Which component of <span class=\"fl-inline\">\\mathbf L</span> reverses? Does the kinetic energy change?</p>",
-    "answer": "<p>Replacing <span class=\"fl-inline\">y</span> by <span class=\"fl-inline\">-y</span> on both particles leaves the squared distances to the <span class=\"fl-inline\">x</span> axis unchanged. It reverses <span class=\"fl-inline\">I_{yx}</span> because each product <span class=\"fl-inline\">xy</span> changes sign. Thus <span class=\"fl-inline\">\\mathbf L=(3.2,2.4,0)\\,\\mathrm{kg\\,m^2/s}</span> and <span class=\"fl-inline\">K</span> remains <span class=\"fl-inline\">8.0\\,\\mathrm J</span>. The two orientations give the same axial inertia while having different transverse responses.</p>"
+    "answer": "<p>Reflecting the rod changes the sign of each <span class=\"fl-inline\">xy</span> product. The axial inertia <span class=\"fl-inline\">I_{xx}=0.64\\,\\mathrm{kg\\,m^2}</span> stays fixed, while <span class=\"fl-inline\">I_{yx}</span> becomes <span class=\"fl-inline\">+0.48\\,\\mathrm{kg\\,m^2}</span>. At the prescribed angular velocity,</p><span class=\"fl-display\">\\mathbf L'=5(0.64,0.48,0)\\,\\mathrm{kg\\,m^2/s}=(3.2,2.4,0)\\,\\mathrm{kg\\,m^2/s}.</span><p>Only <span class=\"fl-inline\">L_y</span> reverses. The energy <span class=\"fl-inline\">K=\\omega_xL_x/2=8.0\\,\\mathrm J</span> stays fixed because the changed transverse component is perpendicular to the rotation axis.</p>"
    }
   ]
  },

@@ -56,7 +56,7 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Self-check · Null reading at one temperature",
     "kind": "check",
     "body": "<p>Could a force reading of zero at <span class=\"fl-inline\">300\\,\\mathrm K</span> distinguish cancellation of these two responses from a locally uniform field? Suggest a second measurement that would separate them.</p>",
-    "answer": "<p>Either <span class=\"fl-inline\">\\chi_m=0</span> or <span class=\"fl-inline\">\\partial_x B^2=0</span> makes <span class=\"fl-inline\">F_x</span> vanish. Repeat at <span class=\"fl-inline\">200\\,\\mathrm K</span> without moving the sample or changing the magnet. The model predicts <span class=\"fl-inline\">\\chi_m=5.0\\times10^{-6}</span>, so a positive gradient gives a positive force. A vanishing gradient gives zero at both temperatures.</p>"
+    "answer": "<p>In the weak linear response model <span class=\"fl-inline\">F_x</span> is proportional to <span class=\"fl-inline\">\\chi_m\\partial_x B^2</span>. Either factor can make the reading zero. Keep the sample and magnet in place and repeat at <span class=\"fl-inline\">200\\,\\mathrm K</span>, where</p><span class=\"fl-display\">\\chi_m=\\frac{3.0\\times10^{-3}\\,\\mathrm K}{200\\,\\mathrm K}-1.0\\times10^{-5}=5.0\\times10^{-6}.</span><p>The two magnetic contributions no longer cancel. A positive field-squared gradient now gives a positive force, while a zero gradient still gives zero. The comparison assumes the field and sample geometry stay fixed.</p>"
    }
   ]
  },
@@ -173,7 +173,7 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Self-check · Two equal transverse readings",
     "kind": "check",
     "body": "<p>In the same damping model, what are <span class=\"fl-inline\">\\mu_z/\\mu</span> and the transverse fraction at twice the time of maximum transverse signal? Compare the energy then with the initial value. Would a perfectly antiparallel starting moment follow the same path?</p>",
-    "answer": "<p>At <span class=\"fl-inline\">2t_{\\rm max}</span>, the inverse hyperbolic tangent has advanced from <span class=\"fl-inline\">-\\ln2</span> to <span class=\"fl-inline\">+\\ln2</span>. Thus <span class=\"fl-inline\">u=+0.6</span> and the transverse fraction is again <span class=\"fl-inline\">0.8</span>. The energy has fallen by <span class=\"fl-inline\">1.2\\mu B</span> despite the identical transverse magnitudes. At exactly <span class=\"fl-inline\">u=-1</span>, both cross products vanish. In this deterministic model a perfectly antiparallel moment needs a perturbation to leave that unstable orientation.</p>"
+    "answer": "<p>During each interval <span class=\"fl-inline\">t_{\\rm max}</span> the value of <span class=\"fl-inline\">\\operatorname{artanh}u</span> increases by <span class=\"fl-inline\">\\ln2</span>. Starting at <span class=\"fl-inline\">-\\ln2</span>, it reaches <span class=\"fl-inline\">+\\ln2</span> at twice that time. Thus</p><span class=\"fl-display\">u=\\tanh(\\ln2)=0.60,\\qquad \\frac{\\mu_\\perp}{\\mu}=\\sqrt{1-u^2}=0.80.</span><p>The transverse fraction is back at its initial value, yet <span class=\"fl-inline\">U=-\\mu Bu</span> has fallen by <span class=\"fl-inline\">1.20\\mu B</span>. At exactly <span class=\"fl-inline\">u=-1</span> both cross products vanish. A perturbation is needed to leave that unstable state in this deterministic model.</p>"
    }
   ]
  },
