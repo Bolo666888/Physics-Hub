@@ -252,42 +252,82 @@ Feynman.add('2-22', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The magnitude is <span class=\"fl-inline\">|X_L|=2\\pi f L</span>. Each cycle takes half as long at <span class=\"fl-inline\">2f</span>, so a sinusoidal current of the same amplitude changes twice as fast. The required voltage also doubles.</p>"
+  "why": "<p>The magnitude is <span class=\"fl-inline\">|X_L|=2\\pi f L</span>. Each cycle takes half as long at <span class=\"fl-inline\">2f</span>, so a sinusoidal current of the same amplitude changes twice as fast. The required voltage also doubles.</p>",
+  "other": {
+   "A": "<p>The inductance stays fixed, but the voltage needed for the same current amplitude rises as the period shortens.</p>",
+   "B": "<p>This inverse-frequency scaling belongs to a capacitor. An inductor's reactance is proportional to frequency.</p>",
+   "C": "<p>A factor of four would require two powers of frequency. The inductor law contains only one time derivative.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>At fixed voltage amplitude a capacitor draws twice as much current at twice the frequency. Thus <span class=\"fl-inline\">|Z_C|=1/(2\\pi f C)</span> falls to half its original value.</p>"
+  "why": "<p>At fixed voltage amplitude a capacitor draws twice as much current at twice the frequency. Thus <span class=\"fl-inline\">|Z_C|=1/(2\\pi f C)</span> falls to half its original value.</p>",
+  "other": {
+   "A": "<p>At fixed voltage the <b>current</b> doubles. Since impedance is voltage divided by current, its magnitude falls.</p>",
+   "C": "<p>The capacitance stays fixed. Its impedance also depends on how rapidly the voltage changes.</p>",
+   "D": "<p>Only one factor of frequency occurs in <span class=\"fl-inline\">I=i\\omega CV</span>. The current grows by two and the impedance drops by the same factor.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 17,
-  "why": "<p>A disconnected branch draws zero current at any applied voltage. Its new admittance is zero, so subtract its original complex admittance from the sum. The other branches retain their individual admittances.</p>"
+  "why": "<p>A disconnected branch draws zero current at any applied voltage. Its new admittance is zero, so subtract its original complex admittance from the sum. The other branches retain their individual admittances.</p>",
+  "other": {
+   "A": "<p>Impedance in ohms cannot be subtracted from admittance in siemens. The branch contributes its reciprocal impedance.</p>",
+   "C": "<p>The remaining branches can still carry current at the applied voltage. Only the removed branch is guaranteed to have zero current.</p>",
+   "D": "<p>Adding the admittance again would describe connecting an identical second branch in parallel.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 17,
-  "why": "<p>At resonance the total impedance is just <span class=\"fl-inline\">R</span>, so <span class=\"fl-inline\">I_{\\max}=|V|/R</span>. Increasing <span class=\"fl-inline\">R</span> lowers the peak. Doubling <span class=\"fl-inline\">R</span>, for example, halves it while leaving the ideal series resonance frequency unchanged.</p>"
+  "why": "<p>At resonance the total impedance is just <span class=\"fl-inline\">R</span>, so <span class=\"fl-inline\">I_{\\max}=|V|/R</span>. Increasing <span class=\"fl-inline\">R</span> lowers the peak. Doubling <span class=\"fl-inline\">R</span>, for example, halves it while leaving the ideal series resonance frequency unchanged.</p>",
+  "other": {
+   "A": "<p>The peak occurs when only the resistance limits the current. Increasing that resistance reduces the ratio of voltage to impedance.</p>",
+   "B": "<p>Cancellation of the two reactances fixes the peak frequency. The remaining resistance sets the peak height.</p>",
+   "D": "<p>For any finite positive resistance and nonzero drive the resonant current is finite and nonzero, even if the peak becomes broad.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 18,
-  "why": "<p>At high frequency the inductor needs a large voltage to change its current rapidly. Meanwhile a small alternating voltage drives a large capacitor current. Thus <span class=\"fl-inline\">|Z_L|\\to\\infty</span> and <span class=\"fl-inline\">|Z_C|\\to0</span> in the ideal model.</p>"
+  "why": "<p>At high frequency the inductor needs a large voltage to change its current rapidly. Meanwhile a small alternating voltage drives a large capacitor current. Thus <span class=\"fl-inline\">|Z_L|\\to\\infty</span> and <span class=\"fl-inline\">|Z_C|\\to0</span> in the ideal model.</p>",
+  "other": {
+   "A": "<p>A capacitor draws more current at a given voltage as frequency rises. Its impedance tends toward zero.</p>",
+   "C": "<p>This describes the low-frequency limit. Rapid changes are opposed by the inductor and readily drive capacitor current.</p>",
+   "D": "<p>The inductor requires increasing voltage to maintain the same current amplitude. Its high-frequency impedance grows without bound.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "A",
   "page": 19,
-  "why": "<p>In the open-load limit the current tends to zero. The internal voltage drop <span class=\"fl-inline\">IZ_s</span> disappears, leaving the full open-circuit voltage across the terminals.</p>"
+  "why": "<p>In the open-load limit the current tends to zero. The internal voltage drop <span class=\"fl-inline\">IZ_s</span> disappears, leaving the full open-circuit voltage across the terminals.</p>",
+  "other": {
+   "B": "<p>Vanishing current makes the drop across the internal impedance vanish. The voltage across the open port can still be finite.</p>",
+   "C": "<p>A half-voltage divider results from equal finite source and load impedances. Here their magnitude ratio tends to zero for source over load.</p>",
+   "D": "<p>The current decreases as the impedance grows. Their product tends to the finite source voltage.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 19,
-  "why": "<p>With rms voltage <span class=\"fl-inline\">V_s</span>, the load receives <span class=\"fl-inline\">V_s^2R_L/(R_s+R_L)^2</span>. Both a short and an open receive zero power. The derivative has the sign of <span class=\"fl-inline\">R_s-R_L</span>, so the maximum occurs at equal resistances.</p>"
+  "why": "<p>With rms voltage <span class=\"fl-inline\">V_s</span>, the load receives <span class=\"fl-inline\">V_s^2R_L/(R_s+R_L)^2</span>. Both a short and an open receive zero power. The derivative has the sign of <span class=\"fl-inline\">R_s-R_L</span>, so the maximum occurs at equal resistances.</p>",
+  "other": {
+   "A": "<p>A short maximizes current but has zero voltage across it, leaving no power in the load.</p>",
+   "B": "<p>At <span class=\"fl-inline\">R_L=2R_s</span> the power is <span class=\"fl-inline\">2V_s^2/(9R_s)</span>, below the matched value <span class=\"fl-inline\">V_s^2/(4R_s)</span>.</p>",
+   "D": "<p>Halving the matched resistance increases the current, but the load voltage falls to <span class=\"fl-inline\">V_s/3</span>. The power is only <span class=\"fl-inline\">8/9</span> of the maximum.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 20,
-  "why": "<p>A single node voltage assumes negligible delay across the junction. If different parts have different phases, charge can accumulate between them. A distributed model enforces local conservation while tracking voltage and current along the structure.</p>"
+  "why": "<p>A single node voltage assumes negligible delay across the junction. If different parts have different phases, charge can accumulate between them. A distributed model enforces local conservation while tracking voltage and current along the structure.</p>",
+  "other": {
+   "A": "<p>A single node assigns the same voltage to every connection at one instant. Appreciable delay permits different phases along the junction.</p>",
+   "B": "<p>Conservation constrains a signed sum of currents and any charge accumulation. Branch impedances determine how the current divides.</p>",
+   "D": "<p>Both conservation laws still apply. Charge storage supplies the extra term in the local current balance.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",

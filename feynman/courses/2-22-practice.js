@@ -303,7 +303,7 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>Frequency doubles at fixed inductance. What happens to reactance magnitude?</p>",
+   "prompt": "<p>The frequency of a sinusoidal drive doubles while the inductance <span class=\"fl-inline\">L</span> stays fixed. What happens to the ideal inductor's reactance magnitude?</p>",
    "choices": [
     "It is unchanged.",
     "It falls to half its former value.",
@@ -315,7 +315,7 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Frequency doubles at fixed capacitance. What happens to impedance magnitude?</p>",
+   "prompt": "<p>A sinusoidal drive doubles in frequency at fixed capacitance. What happens to the impedance magnitude of the ideal capacitor?</p>",
    "choices": [
     "It doubles.",
     "It is halved.",
