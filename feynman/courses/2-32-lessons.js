@@ -129,7 +129,7 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Take the curl of Faraday's law and substitute Ampere-Maxwell law. For a transverse homogeneous wave, the polarization-divergence term vanishes and the wave equation gives <i>ñ<sup>2</sup>=1+χ</i>. Self-consistency gives <i>P=ε<sub>0</sub>Nα(E+P/(3ε<sub>0</sub>))</i>, so <i>χ=Nα/(1-Nα/3)</i>. Substitution and rearrangement yield the Clausius-Mossotti or Lorentz-Lorenz form. When <i>Nα</i> is small, <i>ñ<sup>2</sup></i> is approximately <i>1+Nα</i>, hence <i>n</i> is approximately <i>1+Nα/2</i>, recovering the dilute gas.</p>",
+    "body": "<p>In a homogeneous isotropic medium with nonzero permittivity and no free charge, <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span> for the transverse wave. Take the curl of Faraday’s law and use <span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\partial_t\\mathbf D</span>.</p><span class=\"fl-display\">\\nabla(\\nabla\\cdot\\mathbf E)-\\nabla^2\\mathbf E=-\\mu_0\\partial_t^2\\mathbf D</span><p>For one frequency, <span class=\"fl-inline\">\\mathbf D=\\epsilon_0(1+\\chi)\\mathbf E</span> in phasor notation. The two second derivatives give <span class=\"fl-inline\">-k^2</span> and <span class=\"fl-inline\">-\\omega^2</span>, respectively. Hence <span class=\"fl-inline\">k^2=(1+\\chi)\\omega^2/c^2</span>.</p><p>To determine <span class=\"fl-inline\">\\chi</span>, each molecule must respond to the field of the other dipoles as well as the macroscopic drive. In the spherical-cavity model,</p><span class=\"fl-display\">\\mathbf P=\\epsilon_0N\\alpha\\left(\\mathbf E+\\frac{\\mathbf P}{3\\epsilon_0}\\right).</span><span class=\"fl-display\">(1-N\\alpha/3)\\chi=N\\alpha</span><p>Insert <span class=\"fl-inline\">\\chi=\\widetilde n^2-1</span> and collect the factors of <span class=\"fl-inline\">N\\alpha</span>.</p><span class=\"fl-display\">\\widetilde n^2-1=\\tfrac13N\\alpha(\\widetilde n^2+2)</span><p>When <span class=\"fl-inline\">|N\\alpha|\\ll1</span>, the leading correction is <span class=\"fl-inline\">\\widetilde n\\simeq1+N\\alpha/2</span>. Both fields then agree to leading order in the calculation of <span class=\"fl-inline\">\\mathbf P</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -163,6 +163,12 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>For <span class=\"fl-inline\">L\\ll1</span>, use <span class=\"fl-inline\">1/(1-L)\\simeq1+L</span>. Then <span class=\"fl-inline\">n^2\\simeq1+3L</span>. Taking the square root gives <span class=\"fl-inline\">n-1\\simeq3L/2=N\\alpha/2</span>. Higher powers of density account for the difference in the worked case.</p>"
+   },
+   {
+    "heading": "Self-check · Recover the microscopic drive",
+    "kind": "check",
+    "body": "<p>A transparent material has <span class=\"fl-inline\">n=1.50</span> and negligible magnetic response. What fraction of the macroscopic field does the spherical cavity add? Find <span class=\"fl-inline\">N\\alpha</span> and use it to recover <span class=\"fl-inline\">\\chi</span>.</p>",
+    "answer": "<p>Since <span class=\"fl-inline\">\\chi=n^2-1=1.25</span>, the cavity adds <span class=\"fl-inline\">\\chi/3=5/12</span> of the macroscopic field. Each molecule sees <span class=\"fl-inline\">17/12</span> times that field.</p><span class=\"fl-display\">N\\alpha=3\\frac{2.25-1}{2.25+2}=\\frac{15}{17}</span><p>Multiplying by <span class=\"fl-inline\">17/12</span> gives <span class=\"fl-inline\">15/12=1.25</span>. Setting the two fields equal would instead assign the full susceptibility to <span class=\"fl-inline\">N\\alpha</span>.</p>"
    }
   ]
  },
@@ -179,11 +185,11 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert the complex index into <i>e<sup>ikz</sup></i>. The imaginary wave-number part produces amplitude decay <i>e<sup>−κω z/c</sup></i>; the real part produces phase advance and a phase velocity <i>c/n</i> when that language is meaningful. Intensity is quadratic in field amplitude, so its exponent doubles. Squaring the index gives <i>ε'<sub>r</sub>=n<sup>2</sup>-κ<sup>2</sup></i> and <i>ε''<sub>r</sub>=2nκ</i>. Algebra gives two square roots; the boundary condition and passivity select the one that does not grow without limit inside the medium.</p>",
+    "body": "<p>Use <span class=\"fl-inline\">k=(n+i\\kappa)\\omega/c</span> for a forward wave in a passive half-space. At a fixed time, the complex field ratio between two planes is</p><span class=\"fl-display\">\\frac{E(z)}{E(0)}=e^{in\\omega z/c}e^{-\\kappa\\omega z/c}.</span><p>The first factor advances phase, giving phase velocity <span class=\"fl-inline\">c/n</span> for <span class=\"fl-inline\">n&gt;0</span>. The second sets the magnitude. At fixed frequency in the same material, the forward intensity for a wave carrying power is proportional to <span class=\"fl-inline\">|E|^2</span>. Its attenuation coefficient is <span class=\"fl-inline\">\\beta=2\\kappa\\omega/c</span>.</p><p>To invert the optical measurement, separate the real and imaginary parts and also take the modulus.</p><span class=\"fl-display\">\\varepsilon_r'=n^2-\\kappa^2,\\qquad \\varepsilon_r''=2n\\kappa</span><span class=\"fl-display\">|\\varepsilon_r|=n^2+\\kappa^2</span><p>For the ordinary passive branch with <span class=\"fl-inline\">e^{-i\\omega t}</span>, these give</p><span class=\"fl-display\">n=\\sqrt{\\frac{|\\varepsilon_r|+\\varepsilon_r'}{2}},\\qquad \\kappa=\\sqrt{\\frac{|\\varepsilon_r|-\\varepsilon_r'}{2}}.</span><p>The other square root grows into the absorbing half-space. Boundary conditions select the physical wave.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>The extinction coefficient is the spatial signature of the same causal dissipative response that gives an out-of-phase polarization. Dispersion and absorption across frequency are linked by causality, even though the full integral relations are beyond this chapter.</p>",
+    "body": "<p>In an absorbing dielectric, the out-of-phase response dissipates power. With <span class=\"fl-inline\">e^{-i\\omega t}</span>, the cycle-averaged electric loss per unit volume for peak phasors is <span class=\"fl-inline\">\\omega\\epsilon_0\\varepsilon_r''|E|^2/2</span>. Dispersion and absorption across frequency are linked by causality.</p><p>Spatial decay alone does not prove dissipation. If <span class=\"fl-inline\">\\varepsilon_r</span> is strictly real and negative with <span class=\"fl-inline\">\\mu_r=1</span>, the transmitted field in a half-space is evanescent. It can decay while carrying no mean power in the normal direction at normal incidence.</p>",
     "heading": "Physical interpretation"
    },
    {
@@ -213,6 +219,12 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The amplitude magnitude ratio is <span class=\"fl-inline\">\\sqrt{1/4}=1/2</span>. Taking <span class=\"fl-inline\">-\\ln(1/2)</span> in place of <span class=\"fl-inline\">-\\ln(1/4)</span> gives half the correct <span class=\"fl-inline\">\\beta</span>. The logarithm turns the square relating intensity and amplitude into a factor of two.</p>"
+   },
+   {
+    "heading": "Self-check · Which sample heats?",
+    "kind": "check",
+    "body": "<p>At normal incidence compare two nonmagnetic half-spaces with <span class=\"fl-inline\">\\varepsilon_r=-4</span> and <span class=\"fl-inline\">\\varepsilon_r=-3+4i</span>. For the same nonzero electric amplitude just inside each surface, which has the shorter amplitude decay length? Which absorbs power?</p>",
+    "answer": "<p>The passive roots are <span class=\"fl-inline\">2i</span> and <span class=\"fl-inline\">1+2i</span>. They have the same <span class=\"fl-inline\">\\kappa</span>, so both amplitudes decay over <span class=\"fl-inline\">c/(2\\omega)</span>. Their dielectric loss densities are different.</p><span class=\"fl-display\">\\langle p_1\\rangle=0,\\qquad \\langle p_2\\rangle=2\\omega\\epsilon_0|E|^2</span><p>The first sample has a purely reactive field. The second carries energy into the medium and converts it into heat. The intensity ratio formula assumes a nonzero forward flux at the reference plane.</p>"
    }
   ]
  },
