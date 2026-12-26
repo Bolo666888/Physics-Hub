@@ -41,10 +41,10 @@ Feynman.add('2-40', 'practice', {
    "page": 4,
    "prompt": "<p>A smooth variable-density fluid is at rest under a conservative body force <span class=\"fl-inline\">-\\nabla\\phi</span> per unit mass. What local compatibility condition must hold?</p>",
    "choices": [
-    "The density gradient is parallel to the potential gradient wherever both are nonzero.",
-    "For every arbitrary density map.",
-    "Only when pressure is zero.",
-    "Only with nonconservative forcing."
+    "<span class=\"fl-inline\">\\nabla\\rho\\times\\nabla\\phi=0</span> at every smooth point.",
+    "Any density field can be held at rest by choosing a pressure.",
+    "The pressure must vanish at every point.",
+    "The force per unit mass must have nonzero curl."
    ],
    "section": "1"
   },
@@ -89,10 +89,10 @@ Feynman.add('2-40', 'practice', {
    "page": 5,
    "prompt": "<p>Does incompressible mean constant speed everywhere?</p>",
    "choices": [
-    "Yes, by definition.",
-    "It means vorticity is zero.",
+    "Yes. Every streamline must have the same speed.",
+    "Incompressibility requires the curl to vanish.",
     "No. Incompressibility preserves each parcel's volume, implying <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span>.",
-    "It means pressure is zero."
+    "Incompressibility sets the pressure to zero."
    ],
    "section": "2"
   },

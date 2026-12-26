@@ -2,47 +2,92 @@ Feynman.add('2-40', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>A stationary fluid cannot maintain a shear traction in its interior. If the normal stress differed along two principal axes, cutting an element on an inclined plane would produce a tangential component. The stress tensor must therefore be <span class=\"fl-inline\">-pI</span>.</p>"
+  "why": "<p>A stationary fluid cannot maintain a shear traction in its interior. If the normal stress differed along two principal axes, cutting an element on an inclined plane would produce a tangential component. The stress tensor must therefore be <span class=\"fl-inline\">-pI</span>.</p>",
+  "other": {
+   "A": "<p>A sustained shear traction would keep deforming an ordinary fluid. In a stationary region no such viscous shear persists.</p>",
+   "B": "<p>A purely tangential traction has no pressure component. Even a stationary liquid pushes normally on an immersed surface.</p>",
+   "D": "<p>The fluid can transmit a normal force across a cut while adjacent parcels remain at rest. A pressure difference can balance their weight.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Take a box of length <span class=\"fl-inline\">dx</span> and face area <span class=\"fl-inline\">A</span>. The pressure forces on its two ends yield <span class=\"fl-inline\">A[p(x)-p(x+dx)]</span>. Divide by <span class=\"fl-inline\">A\\,dx</span> to obtain <span class=\"fl-inline\">-\\partial_xp</span>. Combining all three directions gives the negative gradient.</p>"
+  "why": "<p>Take a box of length <span class=\"fl-inline\">dx</span> and face area <span class=\"fl-inline\">A</span>. The pressure forces on its two ends yield <span class=\"fl-inline\">A[p(x)-p(x+dx)]</span>. Divide by <span class=\"fl-inline\">A\\,dx</span> to obtain <span class=\"fl-inline\">-\\partial_xp</span>. Combining all three directions gives the negative gradient.</p>",
+  "other": {
+   "A": "<p>Pressure is larger on the high-pressure face, whose inward force points toward lower pressure. The gradient itself points toward higher pressure.</p>",
+   "B": "<p>Dividing the pressure force density by mass density gives acceleration. The question asks for force per volume.</p>",
+   "C": "<p>Pressure times velocity represents an energy flux scale. A stationary liquid can have a nonzero pressure force density even where velocity is zero.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>At rest, upward pressure force balances downward weight. With <span class=\"fl-inline\">z</span> increasing upward the vertical equation is <span class=\"fl-inline\">dp/dz=-\\rho g</span>. For constant density its integral is <span class=\"fl-inline\">p+\\rho gz=\\mathrm{constant}</span> within a connected fluid.</p>"
+  "why": "<p>At rest, upward pressure force balances downward weight. With <span class=\"fl-inline\">z</span> increasing upward the vertical equation is <span class=\"fl-inline\">dp/dz=-\\rho g</span>. For constant density its integral is <span class=\"fl-inline\">p+\\rho gz=\\mathrm{constant}</span> within a connected fluid.</p>",
+  "other": {
+   "B": "<p>Hydrostatic pressure decreases with height. Subtracting the gravitational term doubles the negative derivative instead of cancelling it.</p>",
+   "C": "<p>This accounts for only half the pressure drop per metre. The full weight of each fluid layer must be supported.</p>",
+   "D": "<p>The derivative of this expression with height is <span class=\"fl-inline\">-3\\rho g</span>. It cannot be spatially constant in an ordinary gravitational field.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Hydrostatics requires <span class=\"fl-inline\">\\nabla p=-\\rho\\nabla\\phi</span>. Taking the curl makes the pressure term zero. The product rule then requires <span class=\"fl-inline\">\\nabla\\rho\\times\\nabla\\phi=0</span>. In uniform gravity this excludes sustained horizontal density differences in a freely communicating fluid at rest.</p>"
+  "why": "<p>Hydrostatics requires <span class=\"fl-inline\">\\nabla p=-\\rho\\nabla\\phi</span>. Taking the curl makes the pressure term zero. The product rule then requires <span class=\"fl-inline\">\\nabla\\rho\\times\\nabla\\phi=0</span>. In uniform gravity this excludes sustained horizontal density differences in a freely communicating fluid at rest.</p>",
+  "other": {
+   "B": "<p>A horizontal density gradient in uniform vertical gravity would require incompatible mixed pressure derivatives. The density map cannot be arbitrary.</p>",
+   "C": "<p>The condition involves pressure gradients. Adding a spatially constant pressure leaves the equilibrium unchanged.</p>",
+   "D": "<p>The body force is already conservative. Its curl vanishes, while multiplying it by a position-dependent density introduces a new curl term.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>A fixed volume gains mass only through net inward flux when no mass is created. The outward flux per unit area is <span class=\"fl-inline\">\\rho\\mathbf v\\cdot\\mathbf n</span>. The divergence theorem turns that surface term into a volume integral, giving the local continuity equation.</p>"
+  "why": "<p>A fixed volume gains mass only through net inward flux when no mass is created. The outward flux per unit area is <span class=\"fl-inline\">\\rho\\mathbf v\\cdot\\mathbf n</span>. The divergence theorem turns that surface term into a volume integral, giving the local continuity equation.</p>",
+  "other": {
+   "A": "<p>This sets the material density derivative to zero. Compression of a parcel can raise density even with no mass source.</p>",
+   "B": "<p>A positive outward flux divergence means mass is leaving a small fixed region. Its density must decrease.</p>",
+   "D": "<p>The product rule for the mass flux also contains <span class=\"fl-inline\">\\mathbf v\\cdot\\nabla\\rho</span>. This omitted transport can matter even for a divergence-free flow.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Along a particle path <span class=\"fl-inline\">\\mathbf x(t)</span>, evaluate <span class=\"fl-inline\">\\mathbf v(\\mathbf x(t),t)</span>. The chain rule differentiates both the explicit time dependence and the changing point of evaluation. Since <span class=\"fl-inline\">\\dot{\\mathbf x}=\\mathbf v</span>, the latter gives <span class=\"fl-inline\">(\\mathbf v\\cdot\\nabla)\\mathbf v</span>.</p>"
+  "why": "<p>Along a particle path <span class=\"fl-inline\">\\mathbf x(t)</span>, evaluate <span class=\"fl-inline\">\\mathbf v(\\mathbf x(t),t)</span>. The chain rule differentiates both the explicit time dependence and the changing point of evaluation. Since <span class=\"fl-inline\">\\dot{\\mathbf x}=\\mathbf v</span>, the latter gives <span class=\"fl-inline\">(\\mathbf v\\cdot\\nabla)\\mathbf v</span>.</p>",
+  "other": {
+   "A": "<p>A steady flow can accelerate along a narrowing channel. The velocity seen at any fixed point can be constant while a parcel speeds up.</p>",
+   "B": "<p>A spatially uniform velocity that grows in time accelerates every parcel even though all spatial derivatives vanish.</p>",
+   "D": "<p>A particle moves along the velocity field. Its position changes by <span class=\"fl-inline\">+\\mathbf v\\,dt</span>, giving the positive convective term.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Apply Newton's second law to a moving volume element. Pressure provides force density <span class=\"fl-inline\">-\\nabla p</span> and a potential per unit mass gives <span class=\"fl-inline\">-\\rho\\nabla\\phi</span>. With viscosity neglected these add to <span class=\"fl-inline\">\\rho D\\mathbf v/Dt</span>, the material acceleration times density.</p>"
+  "why": "<p>Apply Newton's second law to a moving volume element. Pressure provides force density <span class=\"fl-inline\">-\\nabla p</span> and a potential per unit mass gives <span class=\"fl-inline\">-\\rho\\nabla\\phi</span>. With viscosity neglected these add to <span class=\"fl-inline\">\\rho D\\mathbf v/Dt</span>, the material acceleration times density.</p>",
+  "other": {
+   "A": "<p>A positive pressure derivative pushes a parcel toward smaller coordinates on that axis. This expression reverses that force.</p>",
+   "C": "<p>A steady turning flow can have centripetal acceleration even when the partial time derivative is zero. The momentum balance follows moving matter.</p>",
+   "D": "<p>Potential energy per mass decreases in the direction of the body force. For <span class=\"fl-inline\">\\phi=gz</span> the proposed sign would give upward gravity.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p>A small material volume changes at fractional rate <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v</span>. A zero rate still permits extension in one direction balanced by contraction in others. It also permits a changing velocity direction and a varying speed.</p>"
+  "why": "<p>A small material volume changes at fractional rate <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v</span>. A zero rate still permits extension in one direction balanced by contraction in others. It also permits a changing velocity direction and a varying speed.</p>",
+  "other": {
+   "A": "<p>A stream of fixed volume flow rate can pass through different areas. Its mean speed varies inversely with area.</p>",
+   "B": "<p>A rotating fluid can preserve the volumes of all parcels. The curl diagnoses local rotation, independently of the divergence constraint.</p>",
+   "D": "<p>A constant-density liquid at rest in gravity can be incompressible and have a pressure increasing with depth.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Vorticity measures local circulation per oriented area. Stokes' theorem identifies it with the curl of velocity. The divergence instead measures the fractional rate of volume change.</p>"
+  "why": "<p>Vorticity measures local circulation per oriented area. Stokes' theorem identifies it with the curl of velocity. The divergence instead measures the fractional rate of volume change.</p>",
+  "other": {
+   "A": "<p>Divergence is a scalar that measures local expansion. Rigid rotation has zero divergence and nonzero vorticity.</p>",
+   "C": "<p>A pressure gradient has force per volume units. Vorticity has units of inverse time and follows from spatial velocity derivatives.</p>",
+   "D": "<p>A steadily rotating velocity field is time independent. Its circulation around a small loop can still be nonzero.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
