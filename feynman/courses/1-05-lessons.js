@@ -205,7 +205,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A clock has a constant fractional frequency error of <i>2.0×10<sup>−12</sup></i>. Over one year, approximated as <i>3.156×10<sup>7</sup> s</i>, its time error is</p><span class=\"fl-display\">\\Delta t=(2.0\\times10^{-12})(3.156\\times10^7\\,\\mathrm s)\\approx6.31\\times10^{-5}\\,\\mathrm s</span><p>That is about <i>63 μ s</i>. A tiny rate error matters when long duration or precise navigation is involved.</p>",
+    "body": "<p>A clock’s frequency is consistently high by a fraction <span class=\"fl-inline\">2.0\\times10^{-12}</span>. If synchronized at the start of a year lasting about <span class=\"fl-inline\">3.156\\times10^7\\,\\mathrm s</span>, how far ahead will its display be at the end?</p><p><b>Solution.</b> An oscillator at <span class=\"fl-inline\">(1+\\epsilon)f_0</span> generates <span class=\"fl-inline\">\\epsilon f_0 t</span> extra cycles in reference time <span class=\"fl-inline\">t</span>. The display divides the count by the nominal <span class=\"fl-inline\">f_0</span>. The timing difference is therefore <span class=\"fl-inline\">\\epsilon t</span>.</p><span class=\"fl-display\">\\Delta t=(2.0\\times10^{-12})(3.156\\times10^7\\,\\mathrm s)\\approx6.31\\times10^{-5}\\,\\mathrm s</span><p>Since one microsecond is <span class=\"fl-inline\">10^{-6}\\,\\mathrm s</span>, this is a gain of about <span class=\"fl-inline\">63\\,\\mu\\mathrm s</span>. A negative frequency error of the same magnitude would produce a lag. Random fluctuations with zero mean would require a different accumulation model.</p>",
     "heading": "Worked example 10: accumulate a fractional clock error",
     "kind": "example"
    },
@@ -223,6 +223,12 @@ Feynman.add('1-05', 'lessons', [
    {
     "body": "<p>The same story repeats for length. The metre was intended to be tied to Earth's size: one ten-millionth of the distance from equator to pole along a meridian. In terms of an ideal spherical Earth radius <i>R<sub>⊕</sub></i>, this is approximately</p><span class=\"fl-display\">1\\,\\mathrm m\\approx\\frac{\\pi R_\\oplus}{2\\times10^7}</span><p>A metal prototype later provided a more practical reference. In 1960, the metre was redefined as <i>1 650 763.73</i> vacuum wavelengths of a specified orange-red transition of krypton-86. This is the spectral-wavelength standard current when the lecture was prepared. Since 1983, and in the current SI wording, the metre is defined by fixing</p><span class=\"fl-display\">c=299\\,792\\,458\\,\\mathrm{m\\,s^{-1}}</span><p>with the second already defined. Equivalently, one metre is the distance light travels in vacuum during</p><span class=\"fl-display\">\\frac1{299\\,792\\,458}\\,\\mathrm s</span><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/1-05T-19-17.webp\" alt=\"R · shadow angles · plus surface separation · geometry · gives Earth&#x27;s radius\"></button><figcaption>Earth's quarter-meridian motivates the historical metre, contrasted with the modern light-and-time definition.</figcaption></figure><p>The transition from Earth to artifact to wavelength to a defining constant demonstrates a general design principle: standards evolve when science can realize a quantity more reproducibly and universally.</p>",
     "heading": "Bridge: the historical metre and the logic of standards"
+   },
+   {
+    "heading": "Self-check · Use two clocks for a one-way range",
+    "kind": "check",
+    "body": "<p>A transmitter is on reference time. The receiving clock has gained <span class=\"fl-inline\">63\\,\\mu\\mathrm s</span> since synchronization. If a light signal’s one-way travel time is inferred by subtracting the transmitted timestamp from the receiver’s reading, how large is the range error? Take <span class=\"fl-inline\">c=3.0\\times10^8\\,\\mathrm{m/s}</span>.</p>",
+    "answer": "<p>The receiver’s late numerical timestamp overestimates the travel time by its full positive offset.</p><span class=\"fl-display\">\\Delta d=c\\,\\Delta t=(3.0\\times10^8)(63\\times10^{-6})\\,\\mathrm m=18.9\\,\\mathrm{km}</span><p>There is no factor of two in this one-way measurement. A round-trip echo timed on one clock instead cancels a constant offset between that clock’s start and finish readings.</p>"
    }
   ]
  },
@@ -242,7 +248,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Two stations are <i>20.0 km</i> apart. Each measures an elevation angle of <i>68.0°</i> to an object above the midpoint. Then</p><span class=\"fl-display\">h=\\frac{20.0\\,\\mathrm{km}}2\\tan68.0^\\circ\\approx24.8\\,\\mathrm{km}</span><p>If the object is not above the midpoint, two unequal angles must be used. Curvature, refraction, station altitude, and simultaneous observation may matter in precision work.</p>",
+    "body": "<p>Two stations on level ground are <span class=\"fl-inline\">20.0\\,\\mathrm{km}</span> apart. Each measures an elevation angle of <span class=\"fl-inline\">68.0^\\circ</span> to an object above the midpoint. Find its height in a flat-ground model.</p><p><b>Solution.</b> Drop a perpendicular from the object. The equal angles divide the baseline into two equal horizontal legs of <span class=\"fl-inline\">10.0\\,\\mathrm{km}</span>. In either right triangle <span class=\"fl-inline\">\\tan\\alpha</span> is the height divided by that leg.</p><span class=\"fl-display\">h=\\frac{20.0\\,\\mathrm{km}}2\\tan68.0^\\circ\\approx24.8\\,\\mathrm{km}</span><p>Using the full baseline as the adjacent side would double the inferred height. For unequal angles solve for both horizontal legs. For precision work also account for curvature, refraction, station altitudes and whether the observations were simultaneous.</p>",
     "heading": "Worked example 11: symmetric triangulation",
     "kind": "example"
    },
@@ -252,7 +258,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A radar echo returns <i>300.0 s</i> after transmission. The simple range is</p><span class=\"fl-display\">d=\\frac{(299\\,792\\,458\\,\\mathrm{m\\,s^{-1}})(300.0\\,\\mathrm s)}2\\approx4.497\\times10^{10}\\,\\mathrm m</span><p>Omitting the factor of two would mistake path length for one-way range.</p><p>The astronomical unit is now exactly <i>149 597 870 700 m</i> by international definition. Its exact value is a conventional unit definition, while the changing Earth-Sun separation is a physical orbital quantity.</p>",
+    "body": "<p>A radar echo returns <span class=\"fl-inline\">300.0\\,\\mathrm s</span> after transmission. Estimate the range to the reflecting point. Neglect relative motion, instrumental delay and propagation corrections.</p><p><b>Solution.</b> The signal traverses the range twice. With timing at the sending station, <span class=\"fl-inline\">ct=2d</span>, giving</p><span class=\"fl-display\">d=\\frac{(299\\,792\\,458\\,\\mathrm{m\\,s^{-1}})(300.0\\,\\mathrm s)}2\\approx4.497\\times10^{10}\\,\\mathrm m</span><p>The one-way time is <span class=\"fl-inline\">150.0\\,\\mathrm s</span>. As a unit check the range is roughly <span class=\"fl-inline\">0.301\\,\\mathrm{au}</span> using <span class=\"fl-inline\">1\\,\\mathrm{au}=149\\,597\\,870\\,700\\,\\mathrm m</span> exactly. This fixed unit differs from the changing physical separation of Earth and the Sun.</p>",
     "heading": "Worked example 12: radar range to a planet",
     "kind": "example"
    },
@@ -262,7 +268,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A star has parallax <i>p=0.0500 arcsec</i>. Then</p><span class=\"fl-display\">d=\\frac1{0.0500}\\,\\mathrm{pc}=20.0\\,\\mathrm{pc}</span><p>Using <i>1 pc≈3.26 ly</i>,</p><span class=\"fl-display\">d\\approx65.2\\,\\mathrm{ly}</span><p>If the parallax uncertainty is <i>0.0010 arcsec</i>, the small-error fractional distance uncertainty is approximately</p><span class=\"fl-display\">\\frac{\\Delta d}d\\approx\\frac{\\Delta p}p=0.020</span><p>or <i>2.0%</i>. At very low signal-to-noise ratio, simply inverting a noisy parallax becomes statistically biased; modern catalogs use appropriate inference methods.</p>",
+    "body": "<p>A star has an annual parallax of <span class=\"fl-inline\">p=0.0500</span> arcsecond with standard uncertainty <span class=\"fl-inline\">0.0010</span> arcsecond. Estimate its distance and the uncertainty in the inferred distance.</p><p><b>Solution.</b> Use the half-angle parallax in arcseconds in the parsec relation.</p><span class=\"fl-display\">d=\\frac1{0.0500}\\,\\mathrm{pc}=20.0\\,\\mathrm{pc}</span><p>Each parsec is about <span class=\"fl-inline\">3.26</span> light-years, giving</p><span class=\"fl-display\">d\\approx65.2\\,\\mathrm{ly}</span><p>For <span class=\"fl-inline\">d=1/p</span>, differentiation gives <span class=\"fl-inline\">dd/dp=-1/p^2</span> when these units are understood. A larger measured parallax means a smaller distance. For the magnitudes of small uncertainties,</p><span class=\"fl-display\">\\frac{\\Delta d}d\\approx\\frac{\\Delta p}p=0.020</span><p>Two percent of <span class=\"fl-inline\">20.0\\,\\mathrm{pc}</span> is <span class=\"fl-inline\">0.4\\,\\mathrm{pc}</span>. Direct inversion of <span class=\"fl-inline\">0.0490</span> and <span class=\"fl-inline\">0.0510</span> arcsecond gives about <span class=\"fl-inline\">20.41</span> and <span class=\"fl-inline\">19.61\\,\\mathrm{pc}</span>, consistent with the approximation. The inverse becomes strongly asymmetric for larger fractional parallax errors.</p>",
     "heading": "Worked example 13: distance from parallax",
     "kind": "example"
    },
@@ -272,7 +278,7 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A calibrated star has luminosity <i>L=3.0×10<sup>28</sup> W</i>, and its measured flux is <i>F=2.4×10<sup>−12</sup> W m<sup>−2</sup></i>. Then</p><span class=\"fl-display\">d=\\sqrt{\\frac{3.0\\times10^{28}}{4\\pi(2.4\\times10^{-12})}}\\,\\mathrm m\\approx3.15\\times10^{19}\\,\\mathrm m</span><p>In parsecs,</p><span class=\"fl-display\">d\\approx\\frac{3.15\\times10^{19}}{3.086\\times10^{16}}\\,\\mathrm{pc}\\approx1.02\\times10^3\\,\\mathrm{pc}</span><p>If uncorrected dust absorbs three-quarters of the light, the received flux is only one-quarter of the unobscured value. The formula would overestimate distance by <i>√(4)=2</i>.</p>",
+    "body": "<p>A calibrated star has luminosity <span class=\"fl-inline\">L=3.0\\times10^{28}\\,\\mathrm W</span> and measured flux <span class=\"fl-inline\">F=2.4\\times10^{-12}\\,\\mathrm{W/m^2}</span>. Find the implied distance assuming isotropic emission and negligible attenuation.</p><p><b>Solution.</b> The measured power per area is <span class=\"fl-inline\">F=L/(4\\pi d^2)</span>. Thus <span class=\"fl-inline\">L/(4\\pi F)</span> has units of square meters. Take the positive square root.</p><span class=\"fl-display\">d=\\sqrt{\\frac{3.0\\times10^{28}}{4\\pi(2.4\\times10^{-12})}}\\,\\mathrm m\\approx3.15\\times10^{19}\\,\\mathrm m</span><p>Convert by dividing by the length of one parsec, retaining the unrounded distance through the calculation.</p><span class=\"fl-display\">d\\approx\\frac{3.15\\times10^{19}}{3.086\\times10^{16}}\\,\\mathrm{pc}\\approx1.02\\times10^3\\,\\mathrm{pc}</span><p>The result is roughly a kiloparsec. If dust transmits only one quarter of the light, a model that neglects that attenuation infers a distance too large by <span class=\"fl-inline\">1/\\sqrt{1/4}=2</span>. The star could then be half as far away as the uncorrected result suggests.</p>",
     "heading": "Worked example 14: infer distance from luminosity and flux",
     "kind": "example"
    },
@@ -286,6 +292,12 @@ Feynman.add('1-05', 'lessons', [
     "heading": "Concept check 6",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Extra digits may reflect precision within one model while leaving a shared systematic error untouched. A method based on different physics can test the calibration and assumptions.</p><p><b>Misconception - the inverse-square law alone gives a stellar distance.</b> It gives distance only when intrinsic luminosity is independently known and attenuation, geometry, and measurement uncertainty are handled.</p>"
+   },
+   {
+    "heading": "Self-check · Triangulate without midpoint symmetry",
+    "kind": "check",
+    "body": "<p>Two stations are still <span class=\"fl-inline\">20.0\\,\\mathrm{km}</span> apart on level ground. A target in their vertical plane lies above a point between them. The elevation angles are now <span class=\"fl-inline\">30^\\circ</span> and <span class=\"fl-inline\">60^\\circ</span>. What height follows? Which station lies nearer the point below the target?</p>",
+    "answer": "<p>Both triangles have height <span class=\"fl-inline\">h</span>. Their horizontal legs are <span class=\"fl-inline\">h/\\tan30^\\circ</span> and <span class=\"fl-inline\">h/\\tan60^\\circ</span>. Add the legs to span the baseline.</p><span class=\"fl-display\">h=\\frac{20.0\\,\\mathrm{km}}{\\sqrt3+1/\\sqrt3}=5\\sqrt3\\,\\mathrm{km}\\simeq8.66\\,\\mathrm{km}</span><p>The legs are <span class=\"fl-inline\">15</span> and <span class=\"fl-inline\">5\\,\\mathrm{km}</span> respectively. The station seeing the steeper angle is nearer the point directly below the target.</p>"
    }
   ]
  },
