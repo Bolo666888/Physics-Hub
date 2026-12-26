@@ -275,7 +275,7 @@ Feynman.add('3-10', 'lessons', [
     "body": "<p>A model dye’s absorption peak moves from <span class=\"fl-inline\">400\\,\\mathrm{nm}</span> to <span class=\"fl-inline\">500\\,\\mathrm{nm}</span> while its transition dipole halves. Find the change in gap and the oscillator-strength ratio.</p>",
     "heading": "Self-check - An absorption band with less strength",
     "kind": "check",
-    "answer": "<p>The gap falls to <span class=\"fl-inline\">400/500=0.80</span> of its initial value. With <span class=\"fl-inline\">hc\\simeq1240\\,\\mathrm{eV\\,nm}</span> this is a change from <span class=\"fl-inline\">3.10</span> to <span class=\"fl-inline\">2.48\\,\\mathrm{eV}</span>. The strength ratio is <span class=\"fl-inline\">0.80(1/2)^2=0.20</span>. The longer-wavelength transition is weaker.</p>"
+    "answer": "<p>The photon energy is <span class=\"fl-inline\">\\Delta E=hc/\\lambda</span>. With <span class=\"fl-inline\">hc\\simeq1240\\,\\mathrm{eV\\,nm}</span> the gap changes from <span class=\"fl-inline\">3.10</span> to <span class=\"fl-inline\">2.48\\,\\mathrm{eV}</span>, a decrease of <span class=\"fl-inline\">0.62\\,\\mathrm{eV}</span>. The oscillator strength scales as the gap times the squared dipole magnitude.</p><span class=\"fl-display\">\\frac{f_{\\rm new}}{f_{\\rm old}}=\\frac{400}{500}\\left(\\frac12\\right)^2=0.20.</span><p>The new line has <span class=\"fl-inline\">80\\%</span> of the old transition energy and just <span class=\"fl-inline\">20\\%</span> of its oscillator strength.</p>"
    }
   ]
  },
@@ -331,7 +331,7 @@ Feynman.add('3-10', 'lessons', [
     "body": "<p>The two measured energies relative to an arbitrary zero are <span class=\"fl-inline\">-1</span> and <span class=\"fl-inline\">7</span> in the same units. Find <span class=\"fl-inline\">h_0</span> and <span class=\"fl-inline\">|\\mu||\\mathbf B|</span>. What changes if both energies increase by five?</p>",
     "heading": "Self-check - Adding a common magnetic energy offset",
     "kind": "check",
-    "answer": "<p>Their mean is <span class=\"fl-inline\">3</span> and their half-separation is <span class=\"fl-inline\">4</span>. Adding <span class=\"fl-inline\">5I</span> to the Hamiltonian raises the mean to 8 but leaves the half-separation at 4 and preserves the eigenvectors. A closed spin measurement is insensitive to the added common phase.</p>"
+    "answer": "<p>Write the energies as <span class=\"fl-inline\">h_0\\pm|\\mu||\\mathbf B|</span>. Adding isolates the common energy and subtracting isolates the splitting.</p><span class=\"fl-display\">h_0=\\frac{7+(-1)}2=3,\\qquad |\\mu||\\mathbf B|=\\frac{7-(-1)}2=4.</span><p>Adding <span class=\"fl-inline\">5I</span> changes the pair to <span class=\"fl-inline\">4</span> and <span class=\"fl-inline\">12</span>. The mean rises to <span class=\"fl-inline\">8</span> while the half-separation remains <span class=\"fl-inline\">4</span>. The eigenvectors are unchanged, and the common phase cancels from spin probabilities.</p>"
    }
   ]
  },
@@ -387,7 +387,7 @@ Feynman.add('3-10', 'lessons', [
     "body": "<p>For <span class=\"fl-inline\">|\\gamma_e|/(2\\pi)=28\\,\\mathrm{GHz/T}</span>, where is resonance at <span class=\"fl-inline\">140\\,\\mathrm{MHz}</span>? If the static field reverses, what must change for a circularly polarized drive to continue rotating with the electron spin?</p>",
     "heading": "Self-check - Inferring the field from spin flips",
     "kind": "check",
-    "answer": "<p>Convert the frequency to <span class=\"fl-inline\">0.140\\,\\mathrm{GHz}</span> and divide by the slope. The magnitude is <span class=\"fl-inline\">0.0050\\,\\mathrm T=5.0\\,\\mathrm{mT}</span>. Reversal preserves the gap but reverses the precession, so reverse the drive’s sense of rotation and retain its frequency.</p>"
+    "answer": "<p>Use the frequency in cycles per second with the quoted slope <span class=\"fl-inline\">|\\gamma_e|/(2\\pi)</span>. No additional factor of <span class=\"fl-inline\">2\\pi</span> is needed.</p><span class=\"fl-display\">|B|=\\frac{0.140\\,\\mathrm{GHz}}{28\\,\\mathrm{GHz/T}}=0.0050\\,\\mathrm T=5.0\\,\\mathrm{mT}.</span><p>Reversing the static field preserves the gap and reverses the direction of spin precession. Keep the drive at <span class=\"fl-inline\">140\\,\\mathrm{MHz}</span> and reverse its sense of rotation in the laboratory.</p>"
    }
   ]
  },
