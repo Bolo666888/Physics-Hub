@@ -337,7 +337,7 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>The two-slit experiment shows that assigning ordinary exclusive probabilities to unmeasured paths fails when interference is observed. Path detection changes the physical arrangement by creating distinguishable records. The uncertainty and complementarity lessons concern which statistical distributions can be jointly prepared or revealed. None of these data requires treating consciousness as a dynamical variable. At the same time, the operational rules alone do not dictate one metaphysical account of the state, collapse, branching, or hidden variables. Interpretive proposals must reproduce the same experiments and can be distinguished only if they produce different testable predictions.</p>",
+    "body": "<p>Start with a testable claim. If a two-path experiment were an ordinary mixture of exclusive alternatives with the same path weights and conditional response as in the single-path calibrations, its prediction would be <span class=\"fl-inline\">P_1+P_2</span> per launch. For coherent amplitudes <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b</span> the prediction is</p><span class=\"fl-display\">|a+b|^2=P_1+P_2+2\\operatorname{Re}(a^* b).</span><p>A controlled phase shift changes the last term while keeping <span class=\"fl-inline\">P_1</span> and <span class=\"fl-inline\">P_2</span> fixed. This tests the mixture hypothesis. Creating distinguishable records changes the experiment and can make the mixture rule appropriate.</p><p>The uncertainty and complementarity results specify which distributions can be prepared or revealed together. The calculations require no assumption about a conscious observer. Accounts of the state, collapse, branching or hidden variables must agree with the measured statistics. To distinguish two such accounts experimentally one would need a prediction on which they differ.</p>",
     "heading": "Derivation"
    },
    {
@@ -375,6 +375,12 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The likelihood is <span class=\"fl-inline\">(1/2)^8=1/256</span>. The sequence is more likely under A, which predicts it with certainty in the ideal experiment, but B still assigns it nonzero probability. A probability for the preparation itself would also require prior information.</p>"
+   },
+   {
+    "heading": "Self-check · Does agreement in two bases settle the question?",
+    "kind": "check",
+    "body": "<p>The source now prepares either the coherent state <span class=\"fl-inline\">(|0\\rangle+i|1\\rangle)/\\sqrt2</span> or the fair mixture of <span class=\"fl-inline\">|0\\rangle</span> and <span class=\"fl-inline\">|1\\rangle</span>. Compare the probabilities for <span class=\"fl-inline\">|0\\rangle</span> and <span class=\"fl-inline\">|+\\rangle=(|0\\rangle+|1\\rangle)/\\sqrt2</span>. Which additional measurement distinguishes the preparations?</p>",
+    "answer": "<p>Both preparations give <span class=\"fl-inline\">P(0)=1/2</span>. In the coherent case the amplitude for <span class=\"fl-inline\">+</span> is <span class=\"fl-inline\">(1+i)/2</span>, so <span class=\"fl-inline\">P(+)=1/2</span> as well. The mixture gives the same value because each component gives <span class=\"fl-inline\">1/2</span>.</p><p>Project instead onto <span class=\"fl-inline\">|+i\\rangle=(|0\\rangle+i|1\\rangle)/\\sqrt2</span>. The bra conjugates the phase.</p><span class=\"fl-display\">P_{\\rm coherent}(+i)=\\left|\\frac{1-i^2}{2}\\right|^2=1,\\qquad P_{\\rm mixture}(+i)=\\tfrac12</span><p>The first two settings missed the imaginary part of the relative amplitude. The third converts it into a difference in counts.</p>"
    }
   ]
  },
