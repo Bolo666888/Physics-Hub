@@ -68,7 +68,7 @@ Feynman.add('3-04', 'lessons', [
     "heading": "Self-check · Partial spin polarization",
     "kind": "check",
     "body": "<p>Each beam now independently supplies spin up along the same axis with probability <span class=\"fl-inline\">3/4</span> and spin down otherwise, as an incoherent mixture. What fraction of the distinguishable coincidence rate survives at right angles?</p>",
-    "answer": "<p>Only the opposite-spin pairs contribute. Their combined weight is <span class=\"fl-inline\">2(3/4)(1/4)=3/8</span>. Each gives the distinguishable rate, so the observed fraction is <span class=\"fl-inline\">3/8</span>. At complete shared polarization the fraction falls to zero.</p>"
+    "answer": "<p>Parallel spins give complete exchange cancellation at this angle. Each opposite-spin case contributes the distinguishable coincidence rate. For independent beams with spin-up fraction <span class=\"fl-inline\">p</span>, the surviving fraction is therefore</p><span class=\"fl-display\">P(\\uparrow\\downarrow)+P(\\downarrow\\uparrow)=2p(1-p)=2\\left(\\frac34\\right)\\frac14=\\frac38.</span><p>The two orders are distinct preparations in the incoherent mixture. At <span class=\"fl-inline\">p=1/2</span> one recovers the unpolarized fraction <span class=\"fl-inline\">1/2</span>. Complete common polarization gives zero.</p>"
    }
   ]
  },
@@ -136,7 +136,7 @@ Feynman.add('3-04', 'lessons', [
     "heading": "Self-check · An unequal splitter",
     "kind": "check",
     "body": "<p>Two indistinguishable bosons enter opposite inputs of a splitter whose single-particle transmission and reflection probabilities are <span class=\"fl-inline\">T=0.8</span> and <span class=\"fl-inline\">R=0.2</span>. Use real output amplitudes <span class=\"fl-inline\">(\\sqrt T,\\sqrt R)</span> for one input and <span class=\"fl-inline\">(\\sqrt R,-\\sqrt T)</span> for the other. What are the three output probabilities?</p>",
-    "answer": "<p>A same-output amplitude has magnitude <span class=\"fl-inline\">\\sqrt{2TR}</span>, so each same-output event has probability <span class=\"fl-inline\">2TR=0.32</span>. The two terms for one particle in each output have opposite signs, giving <span class=\"fl-inline\">(R-T)^2=0.36</span>. The sum is <span class=\"fl-inline\">0.32+0.36+0.32=1</span>. Equal splitting was essential to complete cancellation.</p>"
+    "answer": "<p>Sending both particles to one port gives an amplitude of magnitude <span class=\"fl-inline\">\\sqrt{2TR}</span>, including the normalization of a two-boson output. Sending one to each port combines the two products <span class=\"fl-inline\">-T</span> and <span class=\"fl-inline\">R</span>.</p><span class=\"fl-display\">P_{20}=P_{02}=2TR=0.32,\\qquad P_{11}=|R-T|^2=0.36.</span><p>The sum is <span class=\"fl-inline\">0.32+0.36+0.32=1</span>. Only an equal splitter has <span class=\"fl-inline\">R=T</span> and complete cancellation of the coincidence.</p>"
    }
   ]
  },
@@ -198,7 +198,7 @@ Feynman.add('3-04', 'lessons', [
     "body": "<p>From the original state <span class=\"fl-inline\">|4,2\\rangle</span>, compare a transfer in the reverse direction under the same coupling strength. Does the difference contradict reversibility?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The reverse operator <span class=\"fl-inline\">a^\\dagger b</span> gives a squared factor <span class=\"fl-inline\">2(4+1)=10</span> for reaching <span class=\"fl-inline\">|5,1\\rangle</span>. This is a different pair of endpoints. Reversing the first transition starts at <span class=\"fl-inline\">|3,3\\rangle</span> and gives <span class=\"fl-inline\">3(3+1)=12</span> for reaching <span class=\"fl-inline\">|4,2\\rangle</span>, as required.</p>"
+    "answer": "<p>Starting again with <span class=\"fl-inline\">|4,2\\rangle</span>, the operator <span class=\"fl-inline\">a^\\dagger b</span> removes one of two particles and adds it to a mode with four. Contrast this with reversing the <b>original</b> transition,</p><span class=\"fl-display\">a^\\dagger b|4,2\\rangle=\\sqrt{2(4+1)}\\,|5,1\\rangle,</span><span class=\"fl-display\">a^\\dagger b|3,3\\rangle=\\sqrt{3(3+1)}\\,|4,2\\rangle.</span><p>The squared factors are <span class=\"fl-inline\">10</span> and <span class=\"fl-inline\">12</span>. Only the second expression interchanges the original endpoints and therefore has to reproduce the original squared factor <span class=\"fl-inline\">12</span>.</p>"
    },
    {
     "heading": "Self-check · Two successive additions",
@@ -272,7 +272,7 @@ Feynman.add('3-04', 'lessons', [
     "heading": "Self-check · Fluctuating photon count",
     "kind": "check",
     "body": "<p>Half the preparations have zero photons and half have six. For a weak single-photon coupling and the same prepared excited atom in every trial, what is the average emission factor? Would averaging the two amplitudes and then squaring give the same result?</p>",
-    "answer": "<p>The two preparations form a statistical mixture. The mean rate factor is <span class=\"fl-inline\">(1+7)/2=4</span>, equal to <span class=\"fl-inline\">\\langle n\\rangle+1</span>. The proposed amplitude average would give <span class=\"fl-inline\">(1+\\sqrt7)^2/4\\simeq3.32</span>. It incorrectly creates interference between two different trials.</p>"
+    "answer": "<p>Average the rates for the two preparations, weighting each by one half. The stimulated plus spontaneous factor for photon number <span class=\"fl-inline\">n</span> is <span class=\"fl-inline\">n+1</span>, giving</p><span class=\"fl-display\">\\langle n+1\\rangle=\\tfrac12(0+1)+\\tfrac12(6+1)=4.</span><p>Averaging amplitudes and then squaring would give <span class=\"fl-inline\">(1+\\sqrt7)^2/4\\approx3.32</span>. This creates a cross term between preparations occurring on different trials. The source prepares a statistical mixture.</p>"
    }
   ]
  },
