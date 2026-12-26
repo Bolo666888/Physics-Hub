@@ -639,7 +639,7 @@ Feynman.add('1-12', 'practice', {
    "id": "FRQ-06",
    "page": 16,
    "title": "Friction with an angled pull",
-   "prompt": "<p>A <i>20.0 kg</i> crate slides on a level floor. It is pulled with <i>P=100 N</i> at <i>25.0°</i> above horizontal. Use <i>μ<sub>k</sub>=0.250</i>.</p><p><b>(a)</b> [3 points] Draw or describe the free-body diagram and calculate <i>N</i>.</p><p><b>(b)</b> [3 points] Find the friction magnitude and horizontal acceleration.</p><p><b>(c)</b> [3 points] Compare with a horizontal <i>100 N</i> pull and explain both changes.</p><p><b>(d)</b> [3 points] Explain why <i>μ<sub>k</sub></i> should not be called an exact material constant and propose one test of its constancy.</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">20.0\\,\\mathrm{kg}</span> crate slides rightward on a level floor. A rope pulls it to the right with force <span class=\"fl-inline\">P=100\\,\\mathrm N</span> at <span class=\"fl-inline\">25.0^\\circ</span> above horizontal. Use <span class=\"fl-inline\">\\mu_k=0.250</span> and <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span>.</p><p><b>(a)</b> [3 points] Draw or describe the free-body diagram and calculate <i>N</i>.</p><p><b>(b)</b> [3 points] Find the friction magnitude and horizontal acceleration.</p><p><b>(c)</b> [3 points] Compare with a horizontal <i>100 N</i> pull and explain both changes.</p><p><b>(d)</b> [3 points] Explain why <i>μ<sub>k</sub></i> should not be called an exact material constant and propose one test of its constancy.</p>",
    "section": "2"
   },
   {

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="510" viewBox="0 0 720 510" role="img" aria-labelledby="title description">
+<title id="title">Pulling a sliding crate at an angle</title>
+<desc id="description">A rightward pull angled 25 degrees above the horizontal has an upward component. The normal is shorter than the weight arrow. Friction points to the left.</desc>
+<rect x="1" y="1" width="718" height="508" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="48" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="662">The pull reduces the normal force</text>
+<path d="M300 235L640 235" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M300 235L300 92.58" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M300 81.06L308.64 99.06L300 95.1L291.36 99.06Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M300 235L300 419.68" fill="none" stroke="#8ec8ff" stroke-width="5"/>
+<path d="M300 431.2L291.36 413.2L300 417.16L308.64 413.2Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="1"/>
+<path d="M300 235L269.84 235" fill="none" stroke="#ff93a5" stroke-width="5"/>
+<path d="M261.52 235L274.52 228.76L271.66 235L274.52 241.24Z" fill="#ff93a5" stroke="#ff93a5" stroke-width="1"/>
+<path d="M300 235L381.35 197.07" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M390.63 192.74L379.38 206.46L379.32 198.01L372.88 192.54Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="300" cy="235" r="9" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="263" y="124" fill="#6ee3d2" font-size="25" text-anchor="end" font-weight="550">Normal</text>
+<text x="261" y="393" fill="#8ec8ff" font-size="25" text-anchor="end" font-weight="550">Weight</text>
+<text x="237" y="243" fill="#ff93a5" font-size="25" text-anchor="end" font-weight="550">Friction</text>
+<text x="459" y="165" fill="#ffbe78" font-size="26" text-anchor="middle" font-weight="550">100 N pull</text>
+<path d="M402 235 A102 102 0 0 0 392.44 191.89" fill="none" stroke="#ffbe78" stroke-width="2"/>
+<text x="448" y="218" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">25°</text>
+<path d="M439 351L593.04 351" fill="none" stroke="#b5c8df" stroke-width="3"/>
+<path d="M602 351L588 357.72L591.08 351L588 344.28Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="518" y="391" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Sliding right</text>
+<text x="361" y="480" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">No vertical acceleration</text>
+</g>
+</svg>
