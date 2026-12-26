@@ -118,7 +118,7 @@ Feynman.add('1-23', 'lessons', [
     "heading": "Self-check · A broad resonance",
     "kind": "check",
     "body": "<p>A power scan has half-power angular frequencies <span class=\"fl-inline\">10</span> and <span class=\"fl-inline\">40\\ \\mathrm{rad/s}</span> for a viscously damped mode driven at constant force amplitude. Where is the peak? Does the displacement show a finite-frequency peak?</p>",
-    "answer": "<p>The product gives <span class=\"fl-inline\">\\omega_0=\\sqrt{10(40)}=20\\ \\mathrm{rad/s}</span>, well below the arithmetic midpoint of <span class=\"fl-inline\">25\\ \\mathrm{rad/s}</span>. Half the width gives <span class=\"fl-inline\">\\beta=15\\ \\mathrm{s^{-1}}</span>. Then <span class=\"fl-inline\">\\omega_0^2-2\\beta^2=400-450&lt;0</span>. Displacement falls from its static value, although the velocity and absorbed power still peak at <span class=\"fl-inline\">20\\ \\mathrm{rad/s}</span>.</p>"
+    "answer": "<p>The two half-power frequencies give the geometric mean for the power peak and half the separation for the damping coefficient,</p><span class=\"fl-display\">\\omega_0=\\sqrt{10(40)}=20\\,\\mathrm{rad/s},\\qquad \\beta=\\tfrac12(40-10)=15\\,\\mathrm{s^{-1}}.</span><p>The arithmetic midpoint <span class=\"fl-inline\">25\\,\\mathrm{rad/s}</span> is different. A nonzero displacement peak would require a positive <span class=\"fl-inline\">\\omega_0^2-2\\beta^2</span>. Here that quantity is <span class=\"fl-inline\">400-450=-50\\,\\mathrm{s^{-2}}</span>. The displacement falls from its static value, although speed amplitude and absorbed power both peak at <span class=\"fl-inline\">20\\,\\mathrm{rad/s}</span>.</p>"
    }
   ]
  },
@@ -173,7 +173,7 @@ Feynman.add('1-23', 'lessons', [
     "heading": "Self-check · Reading the two edges",
     "kind": "check",
     "body": "<p>For the same <span class=\"fl-inline\">5.00\\ \\mathrm V</span> source, find the peak current and the phase of the current relative to the voltage at each half-power point. Use phasors proportional to <span class=\"fl-inline\">e^{i\\omega t}</span>.</p>",
-    "answer": "<p>At the lower edge <span class=\"fl-inline\">Z=R-iR</span>, and at the upper edge <span class=\"fl-inline\">Z=R+iR</span>. In both cases <span class=\"fl-inline\">|Z|=\\sqrt2R</span>, giving <span class=\"fl-inline\">I_0=5.00/(20.0\\sqrt2)=0.177\\ \\mathrm A</span>. Dividing by the impedance makes the current lead by <span class=\"fl-inline\">45^\\circ</span> below resonance and lag by <span class=\"fl-inline\">45^\\circ</span> above. The resistor dissipates half its resonant average power at either edge.</p>"
+    "answer": "<p>At half power the reactance has magnitude <span class=\"fl-inline\">R</span>. It is capacitive at the lower edge and inductive at the upper, so <span class=\"fl-inline\">Z_-=R-iR</span> and <span class=\"fl-inline\">Z_+=R+iR</span>. Both have magnitude <span class=\"fl-inline\">\\sqrt2R</span>.</p><span class=\"fl-display\">I_0=\\frac{5.00\\,\\mathrm V}{\\sqrt2(20.0\\,\\Omega)}\\approx0.177\\,\\mathrm A.</span><p>Since the current phasor is <span class=\"fl-inline\">V/Z</span>, its phase relative to the voltage is the negative of the impedance angle. It leads by <span class=\"fl-inline\">45^\\circ</span> below resonance and lags by <span class=\"fl-inline\">45^\\circ</span> above. The mean resistor power <span class=\"fl-inline\">I_0^2R/2</span> is half its resonant value at each edge.</p>"
    }
   ]
  },
@@ -240,7 +240,7 @@ Feynman.add('1-23', 'lessons', [
     "heading": "Self-check · A peak hidden by the detector",
     "kind": "check",
     "body": "<p>The drive now acts at one point, but the detector reports the average of the two point displacements. Can it see the <span class=\"fl-inline\">102\\ \\mathrm{Hz}</span> antisymmetric mode? What readout would isolate that mode?</p>",
-    "answer": "<p>In this mode the displacements have the form <span class=\"fl-inline\">(q,-q)</span>. Their average vanishes even though a local force excites the mode. Read out <span class=\"fl-inline\">(x_1-x_2)/2</span> instead. This returns <span class=\"fl-inline\">q</span> for the antisymmetric mode and zero for the symmetric one. Excitation and detection are two separate projections.</p>"
+    "answer": "<p>A local force can excite the <span class=\"fl-inline\">102\\,\\mathrm{Hz}</span> mode, yet an averaging detector misses it. For <span class=\"fl-inline\">(x_1,x_2)=(q,-q)</span> compare the two outputs,</p><span class=\"fl-display\">\\frac{x_1+x_2}{2}=0,\\qquad \\frac{x_1-x_2}{2}=q.</span><p>The difference channel isolates the antisymmetric motion. For the symmetric mode <span class=\"fl-inline\">(q,q)</span> this channel is zero. Excitation and detection depend on separate projections.</p>"
    }
   ]
  },
