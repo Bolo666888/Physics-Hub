@@ -102,51 +102,51 @@ Feynman.add('1-20', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Cross-product magnitude is the parallelogram area <i>ABsinφ</i>.</p><p><b>Reasoning checkpoint:</b> Parallel inputs give zero; perpendicular inputs give the maximum <i>AB</i>.</p>",
+  "why": "<p>Choose <span class=\"fl-inline\">\\mathbf A</span> as the base. The height is the component of <span class=\"fl-inline\">\\mathbf B</span> perpendicular to that base, <span class=\"fl-inline\">B\\sin\\phi</span>. Hence</p><span class=\"fl-display\">|\\mathbf A\\times\\mathbf B|=AB\\sin\\phi.</span><p>Parallel vectors give zero area. Perpendicular vectors enclose a rectangle of area <span class=\"fl-inline\">AB</span>.</p>",
   "other": {
-   "A": "<p>Cosine belongs to the dot product.</p>",
-   "B": "<p>Vector magnitudes do not simply add.</p>",
-   "D": "<p>A dot product is scalar.</p>"
+   "A": "<p>This is the dot product. At a right angle it vanishes even though the parallelogram then has its largest area.</p>",
+   "B": "<p>This is the area of a triangle formed by one diagonal and two edges. The full parallelogram contains two such triangles.</p>",
+   "D": "<p>Only one side needs projection perpendicular to the base. A second sine would give the wrong height except in special directions.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Swapping order reverses the axial direction.</p><p><b>Reasoning checkpoint:</b> Direction and order are inseparable in a cross product.</p>",
+  "why": "<p>Factor out the two positive magnitudes. In the given orientation <span class=\"fl-inline\">\\hat{\\mathbf x}\\times\\hat{\\mathbf y}=\\hat{\\mathbf z}</span>, giving <span class=\"fl-inline\">+6\\hat{\\mathbf z}</span> for the first order. Interchanging the inputs reverses the normal,</p><span class=\"fl-display\">\\mathbf B\\times\\mathbf A=-\\mathbf A\\times\\mathbf B.</span>",
   "other": {
-   "A": "<p>Cross products are not commutative.</p>",
-   "B": "<p>A vector crossed with itself is zero.</p>",
-   "C": "<p>The output is perpendicular to the input plane.</p>"
+   "A": "<p>Reversing the order reverses the right-hand orientation while leaving the area unchanged.</p>",
+   "B": "<p>These signs would follow from taking <span class=\"fl-inline\">\\hat{\\mathbf x}\\times\\hat{\\mathbf y}=-\\hat{\\mathbf z}</span>, opposite to the stated handedness.</p>",
+   "C": "<p>Perpendicular vectors have a zero dot product. Their cross product has the largest magnitude available for these lengths.</p>"
   }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Angular momentum is the oriented moment of momentum, <b><i>r</i></b><i>×</i><b><i>p</i></b>.</p><p><b>Reasoning checkpoint:</b> Torque replaces momentum by force in the same geometry.</p>",
+  "why": "<p>Decompose the momentum into a radial part and a transverse part. Only the latter contributes to the oriented moment about <span class=\"fl-inline\">O</span>,</p><span class=\"fl-display\">\\mathbf L_O=\\mathbf r\\times\\mathbf p,\\qquad |\\mathbf L_O|=r p_\\perp.</span><p>The direction is normal to the instantaneous plane of <span class=\"fl-inline\">\\mathbf r</span> and <span class=\"fl-inline\">\\mathbf p</span> when the cross product is nonzero.</p>",
   "other": {
-   "B": "<p>The dot product measures radial alignment.</p>",
-   "C": "<p>Momentum crossed with force is not particle angular momentum.</p>",
-   "D": "<p>This lacks velocity and wrong dimensions.</p>"
+   "B": "<p>Exchanging the inputs reverses the sense assigned to a given orbit. Positive <span class=\"fl-inline\">y</span> motion at positive <span class=\"fl-inline\">x</span> must give positive <span class=\"fl-inline\">L_z</span>.</p>",
+   "C": "<p>This moment of force measures the rate at which angular momentum changes about a fixed inertial origin.</p>",
+   "D": "<p>This points radially and is largest for radial motion. Purely radial motion has zero orbital angular momentum.</p>"
   }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Differentiating <b><i>r</i></b><i>×</i><b><i>p</i></b> gives <b><i>r</i></b><i>×</i><b><i>F</i></b>.</p><p><b>Reasoning checkpoint:</b> Use the same fixed inertial origin on both sides.</p>",
+  "why": "<p>Differentiate both factors of the orbital angular momentum about the same origin,</p><span class=\"fl-display\">\\frac{d\\mathbf L}{dt}=\\mathbf v\\times\\mathbf p+\\mathbf r\\times\\dot{\\mathbf p}.</span><p>The first term vanishes for <span class=\"fl-inline\">\\mathbf p=m\\mathbf v</span>. The second is <span class=\"fl-inline\">\\mathbf r\\times\\mathbf F</span>, the net torque.</p>",
   "other": {
-   "A": "<p>This is not the Newtonian derivative relation.</p>",
-   "B": "<p>Nonzero forces can create torque.</p>",
-   "D": "<p>This malformed derivative reverses cause and quantity.</p>"
+   "A": "<p>This reverses the moment arm and force. It gives the negative of the torque about the chosen origin.</p>",
+   "B": "<p>Differentiating linear momentum gives the force. A lever arm is needed to compute its turning effect.</p>",
+   "D": "<p>This is the term that vanishes when the moment arm is differentiated. The remaining term contains the applied force.</p>"
   }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Momentum is a scalar multiple of velocity, so their cross product is zero.</p><p><b>Reasoning checkpoint:</b> The product-rule cross term cancels kinematically.</p>",
+  "why": "<p>The cross term involves only velocity and momentum. For ordinary mechanical momentum the relation is instantaneous,</p><span class=\"fl-display\">\\mathbf v\\times\\mathbf p=m(\\mathbf v\\times\\mathbf v)=\\mathbf0.</span><p>The separate term <span class=\"fl-inline\">\\mathbf r\\times\\mathbf F</span> can remain nonzero, so the angular momentum can still change.</p>",
   "other": {
-   "A": "<p>Velocity need not vanish.</p>",
-   "C": "<p>They are parallel, not perpendicular.</p>",
-   "D": "<p>Cross products vanish only for parallel inputs or a zero vector.</p>"
+   "A": "<p>Perpendicular nonzero inputs would maximize the cross-product magnitude for the given lengths.</p>",
+   "C": "<p>That would force the orbital angular momentum itself to vanish, contrary to the premise.</p>",
+   "D": "<p>A particle moving in a circle has acceleration, but at each instant its momentum still points along its velocity.</p>"
   }
  },
  "MCQ-16": {

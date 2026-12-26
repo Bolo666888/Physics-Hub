@@ -123,60 +123,60 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-11",
    "page": 7,
-   "prompt": "<p>The magnitude of <b><i>A</i></b><i>×</i><b><i>B</i></b> is</p>",
+   "prompt": "<p>Two nonzero vectors have magnitudes <span class=\"fl-inline\">A,B</span> and angle <span class=\"fl-inline\">0\\le\\phi\\le\\pi</span>. Which expression gives the area of the parallelogram they span?</p>",
    "choices": [
-    "<i>ABcosφ</i>.",
-    "<i>A+B</i>.",
-    "<i>ABsinφ</i>.",
-    "<b><i>A</i></b><i>·</i><b><i>B</i></b>."
+    "<span class=\"fl-inline\">AB\\cos\\phi</span>",
+    "<span class=\"fl-inline\">\\tfrac12 AB\\sin\\phi</span>",
+    "<span class=\"fl-inline\">AB\\sin\\phi</span>",
+    "<span class=\"fl-inline\">AB\\sin^2\\phi</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 7,
-   "prompt": "<p>Which identity is correct?</p>",
+   "prompt": "<p>In right-handed axes let <span class=\"fl-inline\">\\mathbf A=2\\hat{\\mathbf x}</span> and <span class=\"fl-inline\">\\mathbf B=3\\hat{\\mathbf y}</span>. Which cross-product pair is correct?</p>",
    "choices": [
-    "<b><i>A</i></b><i>×</i><b><i>B</i></b><i>=</i><b><i>B</i></b><i>×</i><b><i>A</i></b>.",
-    "<b><i>A</i></b><i>×</i><b><i>A</i></b><i>=A<sup>2</sup></i>.",
-    "<b><i>A</i></b><i>×</i><b><i>B</i></b> lies in their plane.",
-    "<b><i>A</i></b><i>×</i><b><i>B</i></b><i>=-</i><b><i>B</i></b><i>×</i><b><i>A</i></b>."
+    "<span class=\"fl-inline\">\\mathbf A\\times\\mathbf B=\\mathbf B\\times\\mathbf A=6\\hat{\\mathbf z}</span>",
+    "<span class=\"fl-inline\">\\mathbf A\\times\\mathbf B=-6\\hat{\\mathbf z}</span> and <span class=\"fl-inline\">\\mathbf B\\times\\mathbf A=6\\hat{\\mathbf z}</span>",
+    "Both products vanish.",
+    "<span class=\"fl-inline\">\\mathbf A\\times\\mathbf B=6\\hat{\\mathbf z}</span> and <span class=\"fl-inline\">\\mathbf B\\times\\mathbf A=-6\\hat{\\mathbf z}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 7,
-   "prompt": "<p>Particle angular momentum about an origin is</p>",
+   "prompt": "<p>Which vector gives a particle’s orbital angular momentum about <span class=\"fl-inline\">O</span>? Let <span class=\"fl-inline\">\\mathbf r</span> point from <span class=\"fl-inline\">O</span> to the particle and let <span class=\"fl-inline\">\\mathbf p</span> be its mechanical momentum.</p>",
    "choices": [
-    "<b><i>L</i></b><i>=</i><b><i>r</i></b><i>×</i><b><i>p</i></b>.",
-    "<b><i>L</i></b><i>=</i><b><i>r</i></b><i>·</i><b><i>p</i></b>.",
-    "<b><i>L</i></b><i>=</i><b><i>p</i></b><i>×</i><b><i>F</i></b>.",
-    "<b><i>L</i></b><i>=m</i><b><i>r</i></b>."
+    "<span class=\"fl-inline\">\\mathbf r\\times\\mathbf p</span>",
+    "<span class=\"fl-inline\">\\mathbf p\\times\\mathbf r</span>",
+    "<span class=\"fl-inline\">\\mathbf r\\times\\mathbf F</span>",
+    "<span class=\"fl-inline\">\\mathbf r(\\mathbf r\\cdot\\mathbf p)/r</span> for <span class=\"fl-inline\">r&gt;0</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-14",
    "page": 7,
-   "prompt": "<p>For a particle about a fixed inertial origin, Newtonian mechanics gives</p>",
+   "prompt": "<p>For a constant-mass Newtonian particle measured from a fixed inertial origin, which relation holds for a general net force?</p>",
    "choices": [
-    "<b><i>τ</i></b><i>=</i><b><i>L</i></b><i>×</i><b><i>ω</i></b>.",
-    "<b><i>τ</i></b><i>=</i><b><i>0</i></b> always.",
-    "<b><i>τ</i></b><i>=d</i><b><i>L</i></b><i>/dt</i>.",
-    "<b><i>τ</i></b><i>=d</i><b><i>ω</i></b><i>/d</i><b><i>L</i></b>."
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\mathbf F\\times\\mathbf r</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=d\\mathbf p/dt</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=d\\mathbf L/dt</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau=\\mathbf v\\times\\mathbf p</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 8,
-   "prompt": "<p>Why does <b><i>v</i></b><i>×</i><b><i>p</i></b> vanish in the torque-law derivation?</p>",
+   "prompt": "<p>A Newtonian particle has nonzero velocity and nonzero angular momentum about a fixed origin. Why does <span class=\"fl-inline\">\\mathbf v\\times\\mathbf p</span> still vanish when differentiating <span class=\"fl-inline\">\\mathbf L</span>?</p>",
    "choices": [
-    "Velocity is zero.",
-    "<b><i>p</i></b><i>=m</i><b><i>v</i></b>, so the vectors are parallel.",
-    "Momentum is perpendicular to velocity.",
-    "Cross products always vanish."
+    "Its velocity is perpendicular to its momentum.",
+    "Its momentum is a scalar multiple of its velocity.",
+    "Its position must be parallel to its velocity.",
+    "Its acceleration must be zero."
    ],
    "section": "2"
   },
