@@ -204,9 +204,9 @@ Feynman.add('2-20', 'answers', {
   "page": 15,
   "why": "<p>Let <span class=\"fl-inline\">E_x=A\\cos\\theta</span> and <span class=\"fl-inline\">E_y=\\pm A\\sin\\theta</span> with <span class=\"fl-inline\">\\theta</span> changing uniformly in time. The two transverse components have equal amplitudes and are a quarter cycle apart,</p><span class=\"fl-display\">E_x^2+E_y^2=A^2.</span><p>The tip rotates at constant radius. Reversing the sign of the phase delay reverses the sense of rotation.</p>",
   "other": {
-   "A": "<p>That is linear along one axis.</p>",
-   "B": "<p>Their sum has a fixed direction.</p>",
-   "D": "<p>That is linear.</p>"
+   "A": "<p>At a fixed point one linearly oscillating component always lies along the same axis. A circle needs a second independent transverse component.</p>",
+   "B": "<p>With the same phase the ratio of the two components stays fixed. For equal amplitudes the tip runs along a diagonal through the origin.</p>",
+   "D": "<p>The two intercepts of the tip's path on the transverse axes have different magnitudes. The path is an ellipse with unequal semiaxes.</p>"
   }
  },
  "MCQ-22": {
@@ -214,9 +214,9 @@ Feynman.add('2-20', 'answers', {
   "page": 16,
   "why": "<p>One example uses <span class=\"fl-inline\">E_x=a\\cos\\theta</span> and <span class=\"fl-inline\">E_y=b\\sin\\theta</span> with unequal positive amplitudes. Eliminate the phase to obtain</p><span class=\"fl-display\">\\frac{E_x^2}{a^2}+\\frac{E_y^2}{b^2}=1.</span><p>This ellipse has semiaxes <span class=\"fl-inline\">a,b</span>. More general phase offsets can tilt the ellipse. Equal amplitudes in quadrature give a circle and in-phase components give a line.</p>",
   "other": {
-   "B": "<p>There is no polarization trajectory then.</p>",
-   "C": "<p>A scalar amplitude alone does not specify electromagnetic polarization.</p>",
-   "D": "<p>Polarization concerns the dynamic transverse electric field.</p>"
+   "B": "<p>Their ratio stays <span class=\"fl-inline\">b/a</span> whenever the components are nonzero. The tip moves back and forth along a line.</p>",
+   "C": "<p>The squared length is <span class=\"fl-inline\">a^2</span> throughout the cycle, so the semiaxes are equal.</p>",
+   "D": "<p>The second frequency is twice the first. Eliminating <span class=\"fl-inline\">\\theta</span> gives <span class=\"fl-inline\">E_y=b[2(E_x/a)^2-1]</span>, a retraced segment of a parabola.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('2-20', 'answers', {
   "page": 16,
   "why": "<p>Take two equal waves polarized along <span class=\"fl-inline\">y</span> traveling in opposite <span class=\"fl-inline\">x</span> directions. For the same electric sign their magnetic components have opposite signs. Adding the fields yields</p><span class=\"fl-display\">E_y=2E_0\\cos(kx)\\cos(\\omega t),</span><span class=\"fl-display\">cB_z=2E_0\\sin(kx)\\sin(\\omega t).</span><p>At <span class=\"fl-inline\">x=0</span> the magnetic field vanishes permanently while the electric field oscillates. Each constituent separately obeys the single-wave amplitude relation.</p>",
   "other": {
-   "A": "<p>The field-ratio issue comes from superposition.</p>",
-   "B": "<p>Their magnetic field is generally nonzero.</p>",
-   "D": "<p>The superposition still obeys them.</p>"
+   "A": "<p>Both vacuum constituents travel at <span class=\"fl-inline\">c</span>. Their propagation vectors differ in direction, which changes the sign of the magnetic component for a fixed electric direction.</p>",
+   "B": "<p>The magnetic fields cancel at the electric antinodes in an ideal equal-amplitude standing wave. At the electric nodes the magnetic field oscillates with maximum amplitude.</p>",
+   "D": "<p>The curl equations link changes in time to spatial derivatives. At an electric node the electric field can have a large spatial derivative and drive a changing magnetic field.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('2-20', 'answers', {
   "page": 17,
   "why": "<p>In vacuum the Poynting vector and the signed power through a surface are</p><span class=\"fl-display\">\\mathbf S=\\frac{\\mathbf E\\times\\mathbf B}{\\mu_0},\\qquad P=\\int_S\\mathbf S\\cdot d\\mathbf a.</span><p>For a uniform wave crossing a flat patch of area <span class=\"fl-inline\">A</span> at angle <span class=\"fl-inline\">\\theta</span> to the normal, <span class=\"fl-inline\">P=SA\\cos\\theta</span>. This checks both the direction and the watts-per-square-metre units.</p>",
   "other": {
-   "A": "<p>The fields cannot be added dimensionally.</p>",
-   "C": "<p>Electric divergence is proportional to charge density. It can vanish even when a vacuum wave transports energy.</p>",
-   "D": "<p>This is scalar and vanishes for a plane wave.</p>"
+   "A": "<p>This ordering predicts flow opposite to propagation for a traveling plane wave. For <span class=\"fl-inline\">\\mathbf E</span> along <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">\\mathbf B</span> along <span class=\"fl-inline\">y</span>, the energy goes along <span class=\"fl-inline\">+z</span>.</p>",
+   "C": "<p>This gives field momentum density. Multiplication by <span class=\"fl-inline\">c^2</span> gives the energy flux since <span class=\"fl-inline\">\\epsilon_0c^2=1/\\mu_0</span>.</p>",
+   "D": "<p>In a traveling plane wave the electric and magnetic vectors are perpendicular. Their dot product is zero even when the wave carries energy.</p>"
   }
  },
  "MCQ-25": {
@@ -244,9 +244,9 @@ Feynman.add('2-20', 'answers', {
   "page": 17,
   "why": "<p>Evaluate the magnetic contribution using <span class=\"fl-inline\">B=E/c</span> for this individual wave. Then</p><span class=\"fl-display\">u_B=\\frac{E^2}{2\\mu_0c^2}=\\frac{\\epsilon_0 E^2}{2}=u_E.</span><p>Each contribution supplies half the instantaneous total. At a field zero both densities vanish, so equality still holds even though a numerical ratio there would be undefined.</p>",
   "other": {
-   "A": "<p>Maxwell constraints fix it.</p>",
-   "C": "<p>The magnetic field is essential.</p>",
-   "D": "<p>The conversion constants make them equal.</p>"
+   "A": "<p>The two fields are in phase in this traveling wave. The relation <span class=\"fl-inline\">B=E/c</span> makes the energy densities equal even during the rise to a crest.</p>",
+   "C": "<p>This can occur at a fixed point in a standing wave. The electric and magnetic crests in one traveling plane wave occur together.</p>",
+   "D": "<p>Both polarizations obey <span class=\"fl-inline\">\\mathbf B=\\hat{\\mathbf n}\\times\\mathbf E/c</span> with <span class=\"fl-inline\">\\mathbf E</span> transverse. The same magnitude relation holds at every phase.</p>"
   }
  },
  "MCQ-26": {
@@ -254,9 +254,9 @@ Feynman.add('2-20', 'answers', {
   "page": 18,
   "why": "<p>The Laplacian <span class=\"fl-inline\">\\partial_x^2+\\partial_y^2+\\partial_z^2</span> is invariant under a rotation of the axes. The frequency <span class=\"fl-inline\">\\omega=c|\\mathbf k|</span> also depends only on the length of the wave vector. Sources and boundaries can favor a direction even though the vacuum wave equation treats all directions alike.</p>",
   "other": {
-   "A": "<p>Plane waves in arbitrary directions are also solutions.</p>",
-   "B": "<p>That was a convenient special case.</p>",
-   "D": "<p>Propagation is transverse to electric field.</p>"
+   "A": "<p>A plane wave with a single wave vector also solves the equation. Spherical wavefronts are associated with particular source and boundary conditions.</p>",
+   "B": "<p>An oscillating electric dipole can radiate strongly across its axis and weakly along it. The source can break the rotational symmetry of the vacuum equations.</p>",
+   "D": "<p>For a source-free plane wave <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf E_0=0</span>. The electric oscillation is transverse to the direction in which phase advances.</p>"
   }
  },
  "MCQ-27": {
@@ -264,9 +264,9 @@ Feynman.add('2-20', 'answers', {
   "page": 18,
   "why": "<p>Write <span class=\"fl-inline\">\\mathbf E_0=E_\\parallel\\hat{\\mathbf k}+\\mathbf E_\\perp</span>. The dot product selects only the longitudinal part,</p><span class=\"fl-display\">\\mathbf k\\cdot\\mathbf E_0=|\\mathbf k|E_\\parallel=0.</span><p>At nonzero wave number this removes one component and leaves two possible transverse polarizations.</p>",
   "other": {
-   "A": "<p>A nonzero perpendicular vector can have zero dot product.</p>",
-   "B": "<p>The condition concerns geometry, not frequency.</p>",
-   "C": "<p>A zero dot product means perpendicular for nonzero vectors.</p>"
+   "A": "<p>Multiplying the field by any constant preserves the homogeneous equation. The dot-product condition restricts direction, leaving amplitude free.</p>",
+   "B": "<p>For propagation along <span class=\"fl-inline\">z</span>, both <span class=\"fl-inline\">E_x</span> and <span class=\"fl-inline\">E_y</span> can be present and still give zero dot product.</p>",
+   "C": "<p>Two transverse components can have a quarter-cycle phase shift and create circular polarization. Both remain perpendicular to the wave vector.</p>"
   }
  },
  "MCQ-28": {
@@ -274,9 +274,9 @@ Feynman.add('2-20', 'answers', {
   "page": 19,
   "why": "<p>Use the phase <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r-\\omega t</span> in complex exponential form. Curl supplies <span class=\"fl-inline\">i\\mathbf k\\times</span> and the time derivative supplies <span class=\"fl-inline\">-i\\omega</span>. Faraday's minus sign then gives</p><span class=\"fl-display\">i\\mathbf k\\times\\mathbf E_0=i\\omega\\mathbf B_0.</span><p>Dividing by <span class=\"fl-inline\">i</span> fixes the magnetic amplitude and the order of the cross product.</p>",
   "other": {
-   "A": "<p>The left side is scalar and cannot equal a vector.</p>",
-   "C": "<p>Dynamic electric modes require magnetic fields.</p>",
-   "D": "<p>This would make electric field longitudinal.</p>"
+   "A": "<p>Differentiating the exponential in time contributes <span class=\"fl-inline\">-i\\omega</span>. The extra minus sign in Faraday's law reverses that sign before cancellation of <span class=\"fl-inline\">i</span>.</p>",
+   "C": "<p>The spatial curl supplies a factor of <span class=\"fl-inline\">i</span> as well. Keeping only one factor would incorrectly shift the wave magnetic field by a quarter cycle.</p>",
+   "D": "<p>The wave vector already carries a factor <span class=\"fl-inline\">1/c</span> relative to angular frequency. This equation would give an extra inverse speed when solving for <span class=\"fl-inline\">B_0</span> from <span class=\"fl-inline\">E_0</span>.</p>"
   }
  },
  "MCQ-29": {

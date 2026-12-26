@@ -248,43 +248,43 @@ Feynman.add('2-20', 'practice', {
     "One transverse component only.",
     "Equal amplitudes with identical phase.",
     "Equal transverse amplitudes and a quarter-cycle phase difference.",
-    "Unequal amplitudes and zero phase difference."
+    "Unequal amplitudes with a quarter-cycle phase difference."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>What generally produces elliptical polarization?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">a,b&gt;0</span> with <span class=\"fl-inline\">a\\ne b</span> and <span class=\"fl-inline\">\\theta</span> a phase that advances uniformly. Which transverse electric field traces an ellipse with unequal semiaxes aligned with the coordinate axes?</p>",
    "choices": [
-    "Two orthogonal, same-frequency transverse components whose amplitude and phase relation is neither the linear nor circular special case.",
-    "A zero electric field.",
-    "A scalar wave with no vector components.",
-    "Only a static magnetic background."
+    "<span class=\"fl-inline\">E_x=a\\cos\\theta,\\ E_y=b\\sin\\theta</span>",
+    "<span class=\"fl-inline\">E_x=a\\cos\\theta,\\ E_y=b\\cos\\theta</span>",
+    "<span class=\"fl-inline\">E_x=a\\cos\\theta,\\ E_y=a\\sin\\theta</span>",
+    "<span class=\"fl-inline\">E_x=a\\cos\\theta,\\ E_y=b\\cos(2\\theta)</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>Why can total standing-wave fields fail the pointwise relation <i>E=cB</i>?</p>",
+   "prompt": "<p>Why can the total fields in a vacuum standing wave fail the single traveling wave relation <span class=\"fl-inline\">|\\mathbf E|=c|\\mathbf B|</span> at a point?</p>",
    "choices": [
-    "The speed of light changes at nodes.",
-    "Standing waves contain no magnetic field.",
+    "The two constituents have different speeds because they travel in opposite directions.",
+    "Their magnetic fields cancel at all positions and times.",
     "Opposite traveling constituents have opposite magnetic signs before the fields are added.",
-    "Maxwell equations stop applying in standing waves."
+    "An electric node forces the magnetic field at the same location to stay zero."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-24",
    "page": 10,
-   "prompt": "<p>What is the electromagnetic energy-flux vector in vacuum?</p>",
+   "prompt": "<p>Which expression gives the electromagnetic energy flux per area in vacuum in SI, including its direction?</p>",
    "choices": [
-    "<b><i>S</i></b> <i>=</i> <b><i>E</i></b> <i>+</i> <b><i>B</i></b>",
-    "<b><i>S</i></b> <i>=μ<sub>0</sub><sup>−1</sup></i> <b><i>E</i></b> <i>×</i> <b><i>B</i></b>",
-    "<b><i>S</i></b> <i>=</i> ∇ <i>·</i> <b><i>E</i></b>",
-    "<b><i>S</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>·</i> <b><i>B</i></b>"
+    "<span class=\"fl-inline\">\\mathbf S=\\mathbf B\\times\\mathbf E/\\mu_0</span>",
+    "<span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span>",
+    "<span class=\"fl-inline\">\\mathbf S=\\epsilon_0\\mathbf E\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf S=(\\mathbf E\\cdot\\mathbf B)\\hat{\\mathbf k}/\\mu_0</span> for a wave along <span class=\"fl-inline\">\\hat{\\mathbf k}</span>"
    ],
    "section": "2"
   },
@@ -293,10 +293,10 @@ Feynman.add('2-20', 'practice', {
    "page": 11,
    "prompt": "<p>For a single traveling vacuum plane wave, how do electric and magnetic energy densities compare?</p>",
    "choices": [
-    "Their ratio is arbitrary for one mode.",
+    "They are equal only after averaging over a full cycle.",
     "They are equal.",
-    "Magnetic energy is always zero.",
-    "Electric energy is <i>c</i> times magnetic energy."
+    "The electric contribution peaks exactly when the magnetic one vanishes.",
+    "Their ratio depends on the choice of linear or circular polarization."
    ],
    "section": "2"
   },
@@ -306,21 +306,21 @@ Feynman.add('2-20', 'practice', {
    "prompt": "<p>What does the three-dimensional vector wave equation imply about vacuum directions?</p>",
    "choices": [
     "All wavefronts must be spherical.",
-    "Only the positive <i>x</i>-direction is allowed.",
+    "All source distributions radiate the same power in every direction.",
     "No spatial direction is intrinsically preferred.",
-    "Waves must follow the electric-field direction."
+    "A wave can propagate only along its electric-field direction."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>For a Fourier plane-wave mode, what does <b><i>k</i></b> <i>·</i> <b><i>E</i></b><i><sub>0</sub>=0</i> express?</p>",
+   "prompt": "<p>For a vacuum plane-wave mode with <span class=\"fl-inline\">\\mathbf k\\ne0</span> and nonzero electric amplitude, what does <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf E_0=0</span> express?</p>",
    "choices": [
-    "The electric field has zero magnitude.",
-    "Frequency is zero.",
-    "Electric amplitude is parallel to propagation.",
-    "Electric transversality."
+    "The electric amplitude is fixed in magnitude by the wavelength.",
+    "The electric field must have exactly one nonzero Cartesian component.",
+    "The electric field must be linearly polarized.",
+    "The electric amplitude has no longitudinal component."
    ],
    "section": "2"
   },
@@ -329,10 +329,10 @@ Feynman.add('2-20', 'practice', {
    "page": 11,
    "prompt": "<p>For complex modes with phase <span class=\"fl-inline\">\\mathbf k\\cdot\\mathbf r-\\omega t</span>, which relation follows from Maxwell–Faraday induction?</p>",
    "choices": [
-    "<b><i>k</i></b> <i>·</i> <b><i>E</i></b><i><sub>0</sub>=ω</i> <b><i>B</i></b><i><sub>0</sub></i>",
-    "<b><i>k</i></b> <i>×</i> <b><i>E</i></b><i><sub>0</sub>=ω</i> <b><i>B</i></b><i><sub>0</sub></i>",
-    "<b><i>B</i></b><i><sub>0</sub>=</i> <b><i>0</i></b> for all modes.",
-    "<b><i>E</i></b><i><sub>0</sub>=ω</i> <b><i>k</i></b>"
+    "<span class=\"fl-inline\">\\mathbf k\\times\\mathbf E_0=-\\omega\\mathbf B_0</span>",
+    "<span class=\"fl-inline\">\\mathbf k\\times\\mathbf E_0=\\omega\\mathbf B_0</span>",
+    "<span class=\"fl-inline\">\\mathbf k\\times\\mathbf E_0=i\\omega\\mathbf B_0</span>",
+    "<span class=\"fl-inline\">\\mathbf k\\times\\mathbf E_0=c\\omega\\mathbf B_0</span>"
    ],
    "section": "2"
   },
