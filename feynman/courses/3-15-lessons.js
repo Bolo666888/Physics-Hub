@@ -51,7 +51,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check - Inferring exchange from speed",
     "kind": "check",
     "body": "<p>Two chains have the same spacing. At the same small nonzero wave number the group speed in chain B is three times that in chain A. In this exchange model how do the effective masses and bandwidths compare?</p>",
-    "answer": "<p>The speed is proportional to the exchange strength at fixed <span class=\"fl-inline\">b,k</span>, so <span class=\"fl-inline\">A_B=3A_A</span>. The effective mass is inversely proportional to that strength, giving <span class=\"fl-inline\">m_B^*=m_A^*/3</span>. The bandwidth <span class=\"fl-inline\">4A</span> is three times as large in B.</p>"
+    "answer": "<p>At fixed spacing and wave number, the two chains share the factor <span class=\"fl-inline\">2b|\\sin(kb)|/\\hbar</span> in their group speeds. For positive exchange strengths the speed ratio therefore fixes <span class=\"fl-inline\">A_B/A_A=3</span>.</p><span class=\"fl-display\">\\frac{m_B^*}{m_A^*}=\\frac{A_A}{A_B}=\\frac13,\\qquad \\frac{W_B}{W_A}=\\frac{4A_B}{4A_A}=3.</span><p>The stronger exchange makes the band wider and its minimum more sharply curved, giving the smaller effective mass.</p>"
    }
   ]
  },
@@ -107,7 +107,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check - A decaying separation",
     "kind": "check",
     "body": "<p>A two-spin state has amplitude proportional to <span class=\"fl-inline\">(1/2)^{d-1}</span> for integer separation <span class=\"fl-inline\">d\\ge1</span> on a long chain. Once normalized over separation, what fraction of measurements finds the spins adjacent?</p>",
-    "answer": "<p>The probability ratio is <span class=\"fl-inline\">1/4</span> per extra site. The sum of the unnormalized weights is <span class=\"fl-inline\">1+1/4+1/16+\\cdots=4/3</span>. The first term therefore carries <span class=\"fl-inline\">3/4</span> of the total probability. The remaining quarter is spread over all larger separations.</p>"
+    "answer": "<p>An extra site of separation halves the amplitude, so the next probability weight is a quarter as large. Use the long-chain limit to sum the weights.</p><span class=\"fl-display\">\\sum_{d=1}^\\infty\\left(\\frac14\\right)^{d-1}=\\frac{1}{1-1/4}=\\frac43.</span><p>The adjacent pair has weight one. After normalization <span class=\"fl-inline\">P(d=1)=1/(4/3)=3/4</span>. The remaining quarter includes all separations of two or more sites.</p>"
    }
   ]
  },
@@ -163,7 +163,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check - Counting two-electron states",
     "kind": "check",
     "body": "<p>Two spatial orbitals <span class=\"fl-inline\">a,b</span> each admit both spin directions. How many independent two-electron occupation patterns exist, and how many have both electrons in one spatial orbital?</p>",
-    "answer": "<p>Choose two of the four spin orbitals, giving <span class=\"fl-inline\">\\binom42=6</span> patterns. Two are double occupations, <span class=\"fl-inline\">a\\uparrow,a\\downarrow</span> or <span class=\"fl-inline\">b\\uparrow,b\\downarrow</span>. The other four choose one spin on <span class=\"fl-inline\">a</span> and one on <span class=\"fl-inline\">b</span>. Swapping electron labels adds no states.</p>"
+    "answer": "<p>There are four spin orbitals. Choosing a different spin orbital for each electron and removing the double count from swapping their labels gives</p><span class=\"fl-display\">\\binom{4}{2}=\\frac{4\\cdot3}{2}=6.</span><p>Two patterns occupy both spin directions in the same spatial orbital, one in <span class=\"fl-inline\">a</span> and one in <span class=\"fl-inline\">b</span>. The other <span class=\"fl-inline\">2\\times2=4</span> patterns place one electron in each spatial orbital.</p>"
    }
   ]
  },
@@ -219,7 +219,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check - Weighing a doublet at one site",
     "kind": "check",
     "body": "<p>A weak perturbation adds <span class=\"fl-inline\">\\delta</span> to the energy of site zero. Each wave in the <span class=\"fl-inline\">s=\\pm1</span> pair has amplitude <span class=\"fl-inline\">1/\\sqrt6</span> there. What are the first-order shifts of the normalized sum and difference of these two waves?</p>",
-    "answer": "<p>The sum has amplitude <span class=\"fl-inline\">(1+1)/\\sqrt{12}=1/\\sqrt3</span> at the changed site and the difference has a node. In this basis the perturbation has no off-diagonal entry because the difference vanishes at site zero. The shifts are <span class=\"fl-inline\">\\delta/3</span> and zero. Their sum equals the two traveling-wave expectations <span class=\"fl-inline\">\\delta/6+\\delta/6</span>.</p>"
+    "answer": "<p>Restrict the site perturbation <span class=\"fl-inline\">\\delta|0\\rangle\\langle0|</span> to the two traveling waves. Every matrix element contains the product of their two amplitudes at site zero.</p><span class=\"fl-display\">V=\\frac{\\delta}{6}\\begin{pmatrix}1&amp;1\\\\1&amp;1\\end{pmatrix}.</span><p>The normalized sum has site amplitude <span class=\"fl-inline\">1/\\sqrt3</span> and shift <span class=\"fl-inline\">\\delta/3</span>. The difference has a node at the changed site and shift zero. These shifts add to <span class=\"fl-inline\">\\delta/3</span>, the original matrix trace.</p>"
    }
   ]
  },
@@ -275,7 +275,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check - Translating a gap into a color shift",
     "kind": "check",
     "body": "<p>For two chains with the same hopping strength, the eight-site gap is about <span class=\"fl-inline\">0.695A</span> and the four-site gap is <span class=\"fl-inline\">1.236A</span>. If both transitions are allowed and the shorter chain absorbs at <span class=\"fl-inline\">260\\,\\mathrm{nm}</span>, what wavelength does the model predict for the longer chain?</p>",
-    "answer": "<p>Since <span class=\"fl-inline\">\\lambda=hc/\\Delta E</span>, the smaller gap gives the longer wavelength. The estimate is <span class=\"fl-inline\">260(1.236/0.695)\\,\\mathrm{nm}\\simeq462\\,\\mathrm{nm}</span>. This comparison assumes that extending the chain leaves the local hopping unchanged.</p>"
+    "answer": "<p>At fixed hopping strength the factor <span class=\"fl-inline\">A</span> cancels from the gap ratio. Since <span class=\"fl-inline\">\\Delta E=hc/\\lambda</span>, the larger gap goes in the numerator when scaling up the wavelength.</p><span class=\"fl-display\">\\lambda_8=\\lambda_4\\frac{\\Delta E_4}{\\Delta E_8}=260\\,\\mathrm{nm}\\times\\frac{1.236}{0.695}\\simeq462\\,\\mathrm{nm}.</span><p>This uses the rounded gaps in the question. Keeping the open-chain values <span class=\"fl-inline\">\\Delta E_N=4A\\sin[\\pi/(2(N+1))]</span> for even <span class=\"fl-inline\">N</span> gives <span class=\"fl-inline\">462.69\\,\\mathrm{nm}</span>, or <span class=\"fl-inline\">463\\,\\mathrm{nm}</span> to the nearest nanometer. Both estimates predict a shift to longer wavelength for the allowed transition.</p>"
    }
   ]
  },
@@ -331,7 +331,7 @@ Feynman.add('3-15', 'lessons', [
     "heading": "Self-check - A pairing contribution to a shell gap",
     "kind": "check",
     "body": "<p>In a simplified model the residual term lowers the energy of each even population by <span class=\"fl-inline\">P&gt;0</span> and leaves the odd populations unchanged. How does this change the difference of successive addition energies at an even <span class=\"fl-inline\">N</span>? What about an odd <span class=\"fl-inline\">N</span>?</p>",
-    "answer": "<p>For even <span class=\"fl-inline\">N</span> the residual contribution is <span class=\"fl-inline\">0-2(-P)+0=2P</span>. For odd <span class=\"fl-inline\">N</span> it is <span class=\"fl-inline\">-P-2(0)-P=-2P</span>. The alternating signal can make a single even filling look unusually stable even if the orbital spacings are smooth.</p>"
+    "answer": "<p>Write <span class=\"fl-inline\">r_N</span> for the residual energy of the <span class=\"fl-inline\">N</span>-particle system. Subtracting successive addition energies gives a second difference.</p><span class=\"fl-display\">(r_{N+1}-r_N)-(r_N-r_{N-1})=r_{N+1}-2r_N+r_{N-1}.</span><p>For even <span class=\"fl-inline\">N</span> only the center term contributes, giving <span class=\"fl-inline\">-2(-P)=2P</span>. For odd <span class=\"fl-inline\">N</span> the two neighbors each contribute <span class=\"fl-inline\">-P</span>, giving <span class=\"fl-inline\">-2P</span>. This alternation can make an even filling look particularly stable even with smooth orbital spacings.</p>"
    }
   ]
  },
