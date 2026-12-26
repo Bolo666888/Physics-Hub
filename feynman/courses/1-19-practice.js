@@ -531,60 +531,60 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>An isolated spinning system with <span class=\"fl-inline\">\\omega_i&gt;0</span> pulls its masses inward, reducing its inertia about the spin axis. When radial motion has ceased, how do angular speed and rotational energy compare with their initial values?</p>",
+   "prompt": "<p>An isolated spinning system with <span class=\"fl-inline\">\\omega_i&gt;0</span> changes from one rigid pose to another by pulling masses radially inward. With negligible external torque about the spin axis, how do its final angular speed and rotational energy change?</p>",
    "choices": [
-    "<i>ω</i> and rotational energy increase, supplied by internal work.",
-    "<i>ω</i> decreases and energy is fixed.",
-    "<i>L</i> becomes zero.",
-    "Mass must decrease."
+    "Both increase. Internal work supplies the extra rotational energy.",
+    "Speed decreases while rotational energy stays constant.",
+    "Speed increases while rotational energy stays constant.",
+    "Both stay fixed because the total mass is unchanged."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Torque integrated over angular displacement gives</p>",
+   "prompt": "<p>A torque about a fixed axis varies with angular position. What quantity does the signed area under the <span class=\"fl-inline\">\\tau</span> versus <span class=\"fl-inline\">\\theta</span> graph give, with <span class=\"fl-inline\">\\theta</span> measured in radians?</p>",
    "choices": [
-    "angular impulse.",
-    "work.",
-    "angular acceleration.",
-    "moment of inertia."
+    "Angular impulse.",
+    "Work.",
+    "Angular acceleration.",
+    "Power."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-47",
    "page": 14,
-   "prompt": "<p>Instantaneous rotational power for collinear signed torque and angular velocity is</p>",
+   "prompt": "<p>A wheel turns with signed angular velocity <span class=\"fl-inline\">\\omega</span> while a motor exerts signed axial torque <span class=\"fl-inline\">\\tau</span>. Which expression gives the instantaneous mechanical power delivered to the wheel?</p>",
    "choices": [
-    "<i>τ/ω</i>.",
-    "<i>τθ</i>.",
-    "<i>τω</i>.",
-    "<i>Iα</i>."
+    "<span class=\"fl-inline\">\\tau/\\omega</span>",
+    "<span class=\"fl-inline\">\\tau\\theta</span>",
+    "<span class=\"fl-inline\">\\tau\\omega</span>",
+    "<span class=\"fl-inline\">I\\alpha</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-48",
    "page": 14,
-   "prompt": "<p>Ideal static friction at the instantaneous contact point of a rolling rigid body on a fixed surface</p>",
+   "prompt": "<p>A rigid wheel rolls without slipping on a fixed surface. How can a nonzero static friction force at contact affect the wheel?</p>",
    "choices": [
-    "must always remove energy.",
-    "guarantees zero torque.",
-    "makes the entire body instantaneously stationary.",
-    "can provide torque while doing no work at that contact."
+    "It must always remove mechanical energy.",
+    "Its torque about the center must vanish.",
+    "It holds every point on the wheel stationary.",
+    "It can provide a torque about the center while supplying no net power to the wheel."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-49",
    "page": 14,
-   "prompt": "<p>A physical pendulum's small-angle period depends on both</p>",
+   "prompt": "<p>At fixed total mass and gravitational field, which properties set the small-angle period of a rigid physical pendulum with its center below the pivot?</p>",
    "choices": [
-    "its inertia about the pivot and center-of-mass distance from the pivot.",
-    "total mass only.",
-    "geometric perimeter only.",
-    "angular momentum conservation only."
+    "Its inertia about the horizontal pivot axis and the distance of the center of mass from that axis.",
+    "Its total mass alone.",
+    "The distance from the pivot to the center of mass alone.",
+    "Its conserved angular momentum about the pivot."
    ],
    "section": "4"
   },

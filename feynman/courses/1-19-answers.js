@@ -444,39 +444,39 @@ Feynman.add('1-19', 'answers', {
   "page": 13,
   "why": "<p>Negligible external torque keeps <span class=\"fl-inline\">L=I\\omega</span> constant. At the endpoints of the redistribution there is no relative motion. If the inertia halves, then</p><span class=\"fl-display\">\\omega_f=\\frac{L}{I_i/2}=2\\omega_i,</span><span class=\"fl-display\">K_f=\\frac{L^2}{2(I_i/2)}=2K_i.</span><p>The work of pulling the masses inward supplies the additional rotational kinetic energy.</p>",
   "other": {
-   "B": "<p>At fixed positive angular momentum, reducing the denominator in <span class=\"fl-inline\">L/I</span> increases the angular speed. The same change raises <span class=\"fl-inline\">L^2/(2I)</span>.</p>",
-   "C": "<p>Negligible torque preserves the initial nonzero <i>L</i>.</p>",
-   "D": "<p>Mass redistribution can change <i>I</i> without changing total mass.</p>"
+   "B": "<p>For positive fixed <span class=\"fl-inline\">L</span>, decreasing the denominator in <span class=\"fl-inline\">\\omega=L/I</span> increases the spin speed. The rotational energy <span class=\"fl-inline\">L\\omega/2</span> grows with it.</p>",
+   "C": "<p>Keeping the energy fixed would predict a square-root increase in spin speed. Angular momentum conservation requires an increase proportional to <span class=\"fl-inline\">1/I</span>.</p>",
+   "D": "<p>Each mass is weighted by its squared distance from the axis. Moving the masses inward reduces inertia at fixed total mass.</p>"
   }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Work is <i>∫τ dθ</i>.</p><p><b>Reasoning checkpoint:</b> Integrate generalized force over generalized displacement for work.</p>",
+  "why": "<p>An infinitesimal turn moves the point of application through tangential distance <span class=\"fl-inline\">r\\,d\\theta</span>. The tangential force does work <span class=\"fl-inline\">F_t r\\,d\\theta=\\tau\\,d\\theta</span>, giving</p><span class=\"fl-display\">W=\\int_{\\theta_1}^{\\theta_2}\\tau(\\theta)\\,d\\theta.</span><p>A linear rise from <span class=\"fl-inline\">0</span> to <span class=\"fl-inline\">6\\,\\mathrm{N\\,m}</span> over <span class=\"fl-inline\">4\\,\\mathrm{rad}</span> makes a triangle of area <span class=\"fl-inline\">\\tfrac12(6)(4)=12\\,\\mathrm J</span>.</p>",
   "other": {
-   "A": "<p>Angular impulse is <i>∫τ dt</i>.</p>",
-   "C": "<p>Angular acceleration follows from net torque divided by fixed inertia.</p>",
-   "D": "<p>Inertia describes distribution, not an accumulated torque integral.</p>"
+   "A": "<p>Angular impulse uses the time spent under a torque. A torque-angle graph gives angular displacements instead.</p>",
+   "C": "<p>For a rotor of constant inertia the instantaneous angular acceleration follows from net torque divided by inertia.</p>",
+   "D": "<p>Power is a rate of work and requires information about how fast the rotor moves through the angle.</p>"
   }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Differentiating <i>dW=τ dθ</i> gives <i>P=τω</i>.</p><p><b>Reasoning checkpoint:</b> Power is generalized force times generalized velocity.</p>",
+  "why": "<p>Divide the work of a small turn by the time it takes. In the instantaneous limit,</p><span class=\"fl-display\">P=\\frac{dW}{dt}=\\tau\\frac{d\\theta}{dt}=\\tau\\omega.</span><p>For instance <span class=\"fl-inline\">\\tau=-3\\,\\mathrm{N\\,m}</span> at <span class=\"fl-inline\">\\omega=+5\\,\\mathrm{rad\\,s^{-1}}</span> gives <span class=\"fl-inline\">-15\\,\\mathrm W</span>. The motor is taking energy out of the rotation.</p>",
   "other": {
-   "A": "<p>Dividing torque by angular speed is not power.</p>",
-   "B": "<p><i>τθ</i> is work for constant torque.</p>",
-   "D": "<p><i>Iα</i> is net torque for fixed inertia.</p>"
+   "A": "<p>This would be undefined at rest. A motor can apply finite torque at the instant the wheel starts with zero mechanical power.</p>",
+   "B": "<p>This is the work of a constant torque through an angular displacement <span class=\"fl-inline\">\\theta</span>. The power also requires a time derivative.</p>",
+   "D": "<p>For a rigid rotor this gives net torque. Power depends on the spin rate and on the particular torque doing work.</p>"
   }
  },
  "MCQ-48": {
   "answer": "D",
   "page": 14,
-  "why": "<p>With zero contact-point displacement on a fixed surface, ideal static friction can provide torque without work.</p><p><b>Reasoning checkpoint:</b> Force and work are distinct; work also requires displacement of the application point.</p>",
+  "why": "<p>Power from the force is its dot product with the velocity of the point where it acts. With no slip on fixed ground,</p><span class=\"fl-display\">P_f=\\mathbf f\\cdot\\mathbf v_{\\rm contact}=0.</span><p>For a freely rolling wheel accelerating downhill, uphill friction contributes <span class=\"fl-inline\">-fV</span> to translational power and <span class=\"fl-inline\">+fR\\omega</span> to rotational power. These cancel because <span class=\"fl-inline\">V=R\\omega</span>.</p>",
   "other": {
-   "A": "<p>Static friction need not dissipate energy.</p>",
-   "B": "<p>A contact friction force can have a lever arm about the center and exert torque.</p>",
-   "C": "<p>Only the contact point is instantaneously at rest.</p>"
+   "A": "<p>Coulomb sliding loss requires relative slip. Here the contacting material point is instantaneously at rest on the stationary surface.</p>",
+   "B": "<p>The tangential friction force has a lever arm equal to the wheel radius. About the center its torque has magnitude <span class=\"fl-inline\">fR</span>.</p>",
+   "C": "<p>Only the material point touching the fixed ground has zero instantaneous velocity. The center and the rest of the rim move.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('1-19', 'answers', {
   "page": 14,
   "why": "<p>About the pivot, the gravitational torque is <span class=\"fl-inline\">-Mgd\\sin\\theta</span>, where <span class=\"fl-inline\">d</span> is the distance to the center of mass. For small angles the equation becomes <span class=\"fl-inline\">I_P\\ddot\\theta=-Mgd\\theta</span>. Its period is</p><span class=\"fl-display\">T=2\\pi\\sqrt{\\frac{I_P}{Mgd}}.</span><p>Moving the pivot changes both the inertia about it and the lever arm for gravity.</p>",
   "other": {
-   "B": "<p>Equal masses with different distributions can have different periods.</p>",
-   "C": "<p>Perimeter does not determine either required mass moment.</p>",
-   "D": "<p>Gravity exerts torque, so angular momentum is not the relevant conserved quantity.</p>"
+   "B": "<p>Two rods of equal mass and different lengths have different moments and lever arms. Their periods differ even at very small angles.</p>",
+   "C": "<p>Moving mass symmetrically away from the center can increase inertia without shifting the center. The period then grows at the same lever arm.</p>",
+   "D": "<p>Away from vertical the weight exerts a restoring torque about the pivot. The angular momentum changes sign during each swing.</p>"
   }
  },
  "MCQ-50": {
