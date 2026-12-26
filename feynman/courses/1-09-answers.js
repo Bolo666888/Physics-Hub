@@ -162,11 +162,11 @@ Feynman.add('1-09', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 7,
-  "why": "<p>From <i>a<sub>x</sub>=-(k/m)x=-8.0x</i>, <i>k=m(8.0)=(0.50)(8.0)=4.0 N m<sup>−1</sup></i>.</p><p>The units confirm the result: <i>(kg)(s<sup>−2</sup>)=kg s<sup>−2</sup>=N m<sup>−1</sup></i>.</p>",
+  "why": "<p>The spring force is <span class=\"fl-inline\">-kx</span> when <span class=\"fl-inline\">x</span> is measured from equilibrium. Dividing by the mass shows that a graph of acceleration against position has slope <span class=\"fl-inline\">-k/m</span>.</p><span class=\"fl-display\">-\\frac{k}{m}=-8.0\\,\\mathrm{s^{-2}}</span><span class=\"fl-display\">k=(0.50\\,\\mathrm{kg})(8.0\\,\\mathrm{s^{-2}})</span><span class=\"fl-display\">=4.0\\,\\mathrm{N/m}.</span><p>A positive stiffness gives the observed negative slope and a restoring acceleration.</p>",
   "other": {
    "A": "<p>The coefficient <i>8.0 s<sup>−2</sup></i> is <i>k/m</i>, not <i>k</i> itself.</p>",
    "B": "<p>This divides by the mass rather than multiplying.</p>",
-   "D": "<p>This is the reciprocal of <i>16</i> and has no basis in the equation.</p>"
+   "D": "<p>Dividing the mass by the magnitude of the slope gives units of <span class=\"fl-inline\">\\mathrm{kg\\,s^2}</span>. The stiffness requires <span class=\"fl-inline\">\\mathrm{kg/s^2}</span>.</p>"
   }
  },
  "MCQ-18": {
@@ -202,11 +202,11 @@ Feynman.add('1-09', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 8,
-  "why": "<p>With <i>x&gt;0</i>, <i>F<sub>x</sub>=-kx&lt;0</i>. Since <i>v<sub>x</sub>&lt;0</i> as well, force and velocity are parallel, so speed increases.</p>",
+  "why": "<p>At positive displacement the spring pulls left, so <span class=\"fl-inline\">F_x=-kx&lt;0</span>. The cart is moving left as well. The product of force and velocity tells us whether its kinetic energy is rising or falling.</p><span class=\"fl-display\">\\frac{dK}{dt}=F_xv_x&gt;0.</span><p>With constant mass and nonzero speed, increasing kinetic energy means increasing speed. The signed velocity is becoming more negative.</p>",
   "other": {
    "B": "<p>The restoring force must point toward <i>x=0</i>, which is negative from positive displacement.</p>",
    "C": "<p>Force and velocity have the same negative direction, so the cart speeds up rather than slows.</p>",
-   "D": "<p>It assigns both the wrong force direction and the wrong speed trend.</p><p>\"Negative acceleration\" does not inherently mean slowing. Compare acceleration with velocity. Same signs in one dimension increase speed; opposite signs decrease it.</p>"
+   "D": "<p>A negative acceleration can increase speed. The cart's force and velocity point in the same direction during this part of the motion.</p>"
   }
  },
  "MCQ-22": {
@@ -312,7 +312,7 @@ Feynman.add('1-09', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 11,
-  "why": "<p><span class=\"fl-inline\">\\hat{\\mathbf{r}}</span><i>=</i><b><i>r</i></b><i>/r</i>, so <i>-(μ/r<sup>2</sup>)</i><span class=\"fl-inline\">\\hat{\\mathbf{r}}</span><i>=-μ</i><b><i>r</i></b><i>/r<sup>3</sup></i>.</p><p>Checking the magnitude resolves the apparent paradox:</p><span class=\"fl-display\">\\left|-\\frac{\\mu \\mathbf r}{r^3}\\right|=\\frac{\\mu r}{r^3}=\\frac{\\mu}{r^2}</span>",
+  "why": "<p>The field points radially inward. To give the displacement vector <span class=\"fl-inline\">\\mathbf r</span> unit length, divide by its magnitude <span class=\"fl-inline\">r</span>. This produces one additional denominator factor when writing the acceleration in components.</p><span class=\"fl-display\">\\mathbf a=-\\frac{\\mu}{r^2}\\frac{\\mathbf r}{r}</span><span class=\"fl-display\">=-\\frac{\\mu}{r^3}(x,y,z).</span><p>Taking the magnitude cancels one power of distance and restores the inverse-square law.</p><span class=\"fl-display\">\\left|-\\frac{\\mu \\mathbf r}{r^3}\\right|=\\frac{\\mu r}{r^3}=\\frac{\\mu}{r^2}</span>",
   "other": {
    "A": "<p>The acceleration magnitude remains inverse square.</p>",
    "B": "<p>The component form comes from vector geometry, not differentiating the denominator.</p>",
@@ -332,11 +332,11 @@ Feynman.add('1-09', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Equating <i>v<sub>c</sub><sup>2</sup>/r=μ/r<sup>2</sup></i> gives <i>v<sub>c</sub>=√(μ/r)</i>.</p><p>Dimensional confirmation: <i>[μ/r]=m<sup>2</sup> s<sup>−2</sup></i>, whose square root is <i>m s<sup>−1</sup></i>.</p>",
+  "why": "<p>In a circular orbit the gravitational acceleration provides the inward rate of change of velocity. Equate the two magnitudes and take the positive square root for speed.</p><span class=\"fl-display\">\\frac{v_c^2}{r}=\\frac{\\mu}{r^2}</span><span class=\"fl-display\">v_c=\\sqrt{\\frac{\\mu}{r}}.</span><p>At four times the radius the gravitational acceleration is one sixteenth as large, so the circular speed must be half as large.</p>",
   "other": {
    "B": "<p><i>μ/r<sup>2</sup></i> is gravitational acceleration, not speed.</p>",
-   "C": "<p>It has incorrect dimensions and predicts speed increasing with orbit radius.</p>",
-   "D": "<p>This is the circular period <i>T</i>, not speed.</p>"
+   "C": "<p>This would be <span class=\"fl-inline\">r v_c</span>, the angular momentum per unit mass for a circular orbit. It carries an extra power of length.</p>",
+   "D": "<p>Dividing the circumference by the circular speed gives this expression. It measures time per orbit.</p>"
   }
  },
  "MCQ-35": {

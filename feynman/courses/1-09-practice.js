@@ -195,12 +195,12 @@ Feynman.add('1-09', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>A <i>0.50 kg</i> cart has measured acceleration <i>a<sub>x</sub>=-8.0x</i>, with SI units. If an ideal spring is the only horizontal interaction, what is <i>k</i>?</p>",
+   "prompt": "<p>The measured acceleration of a <span class=\"fl-inline\">0.50\\,\\mathrm{kg}</span> cart is <span class=\"fl-inline\">a_x=-(8.0\\,\\mathrm{s^{-2}})x</span>. If an ideal spring supplies the only horizontal force, what is its stiffness <span class=\"fl-inline\">k</span>?</p>",
    "choices": [
-    "<i>8.0 N m<sup>−1</sup></i>",
-    "<i>16 N m<sup>−1</sup></i>",
-    "<i>4.0 N m<sup>−1</sup></i>",
-    "<i>0.0625 N m<sup>−1</sup></i>"
+    "<span class=\"fl-inline\">8.0\\,\\mathrm{N/m}</span>",
+    "<span class=\"fl-inline\">16\\,\\mathrm{N/m}</span>",
+    "<span class=\"fl-inline\">4.0\\,\\mathrm{N/m}</span>",
+    "<span class=\"fl-inline\">0.0625\\,\\mathrm{N/m}</span>"
    ],
    "section": "4"
   },
@@ -243,7 +243,7 @@ Feynman.add('1-09', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For an ideal spring, a cart is at <i>x&gt;0</i> and moving toward equilibrium, so <i>v<sub>x</sub>&lt;0</i>. Which signs describe its spring force and its instantaneous change of speed?</p>",
+   "prompt": "<p>A cart on an ideal spring is at <span class=\"fl-inline\">x&gt;0</span> and moving toward equilibrium at <span class=\"fl-inline\">x=0</span>, so <span class=\"fl-inline\">v_x&lt;0</span>. With no other horizontal force, which signs describe the spring force and the instantaneous change of speed?</p>",
    "choices": [
     "<i>F<sub>x</sub>&lt;0</i>, and its speed is increasing",
     "<i>F<sub>x</sub>&gt;0</i>, and its speed is increasing",
@@ -375,7 +375,7 @@ Feynman.add('1-09', 'practice', {
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Why do Cartesian components of inverse-square gravity contain <i>r<sup>3</sup></i> in the denominator?</p>",
+   "prompt": "<p>Why do the Cartesian acceleration components for inverse-square gravity have a denominator <span class=\"fl-inline\">r^3</span> when the numerators contain <span class=\"fl-inline\">x</span>, <span class=\"fl-inline\">y</span> or <span class=\"fl-inline\">z</span>?</p>",
    "choices": [
     "The physical force is actually inverse cube.",
     "Differentiating <i>r<sup>2</sup></i> produces <i>r<sup>3</sup></i>.",
@@ -399,12 +399,12 @@ Feynman.add('1-09', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>What is the circular orbital speed at radius <i>r</i> around a fixed mass with <i>μ=GM</i>?</p>",
+   "prompt": "<p>What is the circular orbital speed at radius <span class=\"fl-inline\">r</span> around a fixed mass with <span class=\"fl-inline\">\\mu=GM</span>?</p>",
    "choices": [
-    "<i>√(μ/r)</i>",
-    "<i>μ/r<sup>2</sup></i>",
-    "<i>√(μ r)</i>",
-    "<i>2π√(r<sup>3</sup>/μ)</i>"
+    "<span class=\"fl-inline\">\\sqrt{\\mu/r}</span>",
+    "<span class=\"fl-inline\">\\mu/r^2</span>",
+    "<span class=\"fl-inline\">\\sqrt{\\mu r}</span>",
+    "<span class=\"fl-inline\">2\\pi\\sqrt{r^3/\\mu}</span>"
    ],
    "section": "7"
   },
