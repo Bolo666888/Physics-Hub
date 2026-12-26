@@ -495,7 +495,7 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>A small wall loss is added to a freely oscillating cavity mode with no external drive. What changes?</p>",
+   "prompt": "<p>An undriven cavity mode acquires a small wall loss. How does the total electromagnetic energy of the mode change?</p>",
    "choices": [
     "The total energy remains exactly constant.",
     "All stored energy disappears after one period.",
@@ -519,7 +519,7 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Q doubles at fixed resonant frequency. What happens to bandwidth?</p>",
+   "prompt": "<p>The loaded <span class=\"fl-inline\">Q</span> of an isolated, weakly damped mode doubles at fixed resonant frequency. What happens to its full half-power bandwidth?</p>",
    "choices": [
     "It doubles.",
     "It is halved.",
@@ -531,7 +531,7 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>In the same cavity ringdown, how does the exponential decay rate of field amplitude compare with the decay rate of stored energy?</p>",
+   "prompt": "<p>After the drive is turned off, a cavity rings down in one mode of fixed spatial shape. Its stored energy falls exponentially. How does the field-amplitude decay rate compare with the energy decay rate?</p>",
    "choices": [
     "The amplitude decay rate is twice the energy decay rate.",
     "The two decay rates are identical.",
@@ -591,10 +591,10 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>The same small dielectric sample moves from an electric-field antinode to a node of that mode. How does the first-order frequency shift change?</p>",
+   "prompt": "<p>A small nonmagnetic sample with permittivity above that of vacuum is moved from an electric antinode to an electric node of an isolated vacuum-cavity mode. How does the magnitude of the first-order frequency shift change?</p>",
    "choices": [
     "It becomes much smaller.",
-    "It becomes more negative because the field is weaker.",
+    "The downward shift becomes larger at the node.",
     "It keeps exactly the same magnitude.",
     "It must reverse sign with equal magnitude."
    ],

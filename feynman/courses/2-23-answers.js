@@ -412,47 +412,92 @@ Feynman.add('2-23', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 27,
-  "why": "<p>The fields continue exchanging energy each cycle while wall currents dissipate a small fraction as heat. With no input, <span class=\"fl-inline\">dU/dt=-P_{\\rm loss}</span>. Weak dissipation makes the total energy decrease slowly over many cycles.</p>"
+  "why": "<p>The fields continue exchanging energy each cycle while wall currents dissipate a small fraction as heat. With no input, <span class=\"fl-inline\">dU/dt=-P_{\\rm loss}</span>. Weak dissipation makes the total energy decrease slowly over many cycles.</p>",
+  "other": {
+   "A": "<p>Conservation still holds when wall heating is included. The energy stored in the electromagnetic mode alone decreases.</p>",
+   "B": "<p>Weak loss removes only a small fraction of the mode energy per period. A residual field survives for many cycles.</p>",
+   "D": "<p>Heating is an energy transfer out of the field. It enters the field-energy balance with a negative sign.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "C",
   "page": 27,
-  "why": "<p>For the same energy <span class=\"fl-inline\">U</span> and frequency <span class=\"fl-inline\">\\omega_0</span>, the numerator in <span class=\"fl-inline\">Q=\\omega_0U/P_{\\rm loss}</span> is fixed. Twice the lost power removes twice the fraction of energy per cycle and halves <span class=\"fl-inline\">Q</span>.</p>"
+  "why": "<p>For the same energy <span class=\"fl-inline\">U</span> and frequency <span class=\"fl-inline\">\\omega_0</span>, the numerator in <span class=\"fl-inline\">Q=\\omega_0U/P_{\\rm loss}</span> is fixed. Twice the lost power removes twice the fraction of energy per cycle and halves <span class=\"fl-inline\">Q</span>.</p>",
+  "other": {
+   "A": "<p>Doubling dissipation increases the fractional energy lost per cycle. A larger quality factor would indicate a smaller fraction lost.</p>",
+   "B": "<p>The same stored energy can drain at different rates. The loss power is also needed to determine <span class=\"fl-inline\">Q</span>.</p>",
+   "D": "<p>The given factor of two applies directly to power. Squaring it again would treat it as a field-amplitude ratio.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 28,
-  "why": "<p>The full half-power width is <span class=\"fl-inline\">\\Delta\\omega\\simeq\\omega_0/Q</span>. A doubled quality factor at fixed <span class=\"fl-inline\">\\omega_0</span> narrows the interval by two. The energy also takes twice as long to decay by a given factor.</p>"
+  "why": "<p>The full half-power width is <span class=\"fl-inline\">\\Delta\\omega\\simeq\\omega_0/Q</span>. A doubled quality factor at fixed <span class=\"fl-inline\">\\omega_0</span> narrows the interval by two. The energy also takes twice as long to decay by a given factor.</p>",
+  "other": {
+   "A": "<p>A longer-lived oscillation has a narrower frequency response. Doubling <span class=\"fl-inline\">Q</span> reduces the width.</p>",
+   "C": "<p>The center fixes where the resonance occurs. Its width depends on damping, which changes here.</p>",
+   "D": "<p>The width contains one inverse power of <span class=\"fl-inline\">Q</span>. The squared detuning in the power response is removed when solving for the two half-power frequencies.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "D",
   "page": 28,
-  "why": "<p>For a fixed mode shape the stored energy is proportional to the square of the field amplitude. Taking the square root of <span class=\"fl-inline\">U/U_0</span> gives <span class=\"fl-inline\">A/A_0=e^{-\\omega_0t/(2Q)}</span>. Amplitude takes twice as long to fall by a factor <span class=\"fl-inline\">e</span>.</p>"
+  "why": "<p>For a fixed mode shape the stored energy is proportional to the square of the field amplitude. Taking the square root of <span class=\"fl-inline\">U/U_0</span> gives <span class=\"fl-inline\">A/A_0=e^{-\\omega_0t/(2Q)}</span>. Amplitude takes twice as long to fall by a factor <span class=\"fl-inline\">e</span>.</p>",
+  "other": {
+   "A": "<p>A field proportional to <span class=\"fl-inline\">e^{-\\gamma t}</span> stores energy proportional to <span class=\"fl-inline\">e^{-2\\gamma t}</span>. The larger decay rate belongs to energy.</p>",
+   "B": "<p>Equal rates would make energy linear in the field amplitude. The energy density is quadratic.</p>",
+   "C": "<p>The factor of two in the exponent comes from squaring the amplitude once. A factor of four would require a fourth power.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 29,
-  "why": "<p>Stronger coupling lets more power escape for a given stored energy. Thus <span class=\"fl-inline\">Q_e</span> decreases, <span class=\"fl-inline\">1/Q_L</span> increases and the loaded resonance broadens. In the weak-coupling limit <span class=\"fl-inline\">Q_L</span> approaches <span class=\"fl-inline\">Q_0</span>.</p>"
+  "why": "<p>Stronger coupling lets more power escape for a given stored energy. Thus <span class=\"fl-inline\">Q_e</span> decreases, <span class=\"fl-inline\">1/Q_L</span> increases and the loaded resonance broadens. In the weak-coupling limit <span class=\"fl-inline\">Q_L</span> approaches <span class=\"fl-inline\">Q_0</span>.</p>",
+  "other": {
+   "B": "<p>The port adds a positive loss rate. The loaded quality factor is bounded above by the internal value.</p>",
+   "C": "<p>The unloaded result is approached when the port leaks negligible energy. Increasing the coupling moves away from that limit.</p>",
+   "D": "<p>Altering a coupling aperture can change the outgoing power and linewidth without appreciably changing the mode volume.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 30,
-  "why": "<p>An electrically short probe samples a voltage proportional to <span class=\"fl-inline\">\\mathbf E\\cdot\\boldsymbol\\ell</span>. Both the larger field and better alignment increase the overlap. If the coupling becomes strong, the probe can also change the measured linewidth.</p>"
+  "why": "<p>An electrically short probe samples a voltage proportional to <span class=\"fl-inline\">\\mathbf E\\cdot\\boldsymbol\\ell</span>. Both the larger field and better alignment increase the overlap. If the coupling becomes strong, the probe can also change the measured linewidth.</p>",
+  "other": {
+   "A": "<p>Zero overlap at one position is a property of the old placement. The new placement samples a nonzero field component.</p>",
+   "B": "<p>At an electric antinode the available electric field is largest. Aligning the probe there gives a strong induced voltage.</p>",
+   "C": "<p>Probe position and orientation set the overlap even at a fixed eigenfrequency.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 30,
-  "why": "<p>Each resonance contributes its own frequency, damping and coupling to the measured port. Two nearby resonances generally require at least two modal amplitudes, with coupling terms if energy transfers between the modes.</p>"
+  "why": "<p>Each resonance contributes its own frequency, damping and coupling to the measured port. Two nearby resonances generally require at least two modal amplitudes, with coupling terms if energy transfers between the modes.</p>",
+  "other": {
+   "B": "<p>Removing resistance eliminates damping of one resonance. It cannot supply a second independent frequency.</p>",
+   "C": "<p>A gain change rescales all amplitudes together. It cannot create another resonance or reproduce its separate phase variation.</p>",
+   "D": "<p>A pure resistance stores no energy. It cannot reproduce the frequency-dependent exchange of electric and magnetic energy in either mode.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 31,
-  "why": "<p>With unchanged loading, the time-domain result is <span class=\"fl-inline\">Q=\\omega_0\\tau_U</span> while the spectral estimate is <span class=\"fl-inline\">Q\\simeq\\omega_0/\\Delta\\omega</span>. Agreement supports a common energy-loss rate in both measurements. It does not separate wall loss from coupling loss.</p>"
+  "why": "<p>With unchanged loading, the time-domain result is <span class=\"fl-inline\">Q=\\omega_0\\tau_U</span> while the spectral estimate is <span class=\"fl-inline\">Q\\simeq\\omega_0/\\Delta\\omega</span>. Agreement supports a common energy-loss rate in both measurements. It does not separate wall loss from coupling loss.</p>",
+  "other": {
+   "A": "<p>The two estimates can agree even if all the loss comes from finite wall resistance.</p>",
+   "C": "<p>Both experiments can measure the same loaded <span class=\"fl-inline\">Q</span> while a port continuously carries energy away.</p>",
+   "D": "<p>The height also depends on local probe overlap. The common decay rate alone does not specify the measured voltage.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 31,
-  "why": "<p>The shift is weighted by the electric-field intensity integrated over the sample. At a node the unperturbed field vanishes at the center, so the shift is much smaller. A finite sample can still overlap nearby nonzero field.</p>"
+  "why": "<p>The shift is weighted by the electric-field intensity integrated over the sample. At a node the unperturbed field vanishes at the center, so the shift is much smaller. A finite sample can still overlap nearby nonzero field.</p>",
+  "other": {
+   "B": "<p>Less electric-field energy overlaps the sample at a node. This weakens the dielectric perturbation.</p>",
+   "C": "<p>The amount of dielectric is unchanged, but its weight in the perturbation integral depends on the local field intensity.</p>",
+   "D": "<p>The integrand contains <span class=\"fl-inline\">|\\mathbf E|^2</span>, so a reversal of field direction across a node cannot reverse the sign of the shift.</p>"
+  }
  },
  "FRQ-01": {
   "page": 32,
