@@ -280,16 +280,16 @@ Feynman.add('1-32', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why does a cloud not simply obey the same blue <i>λ<sup>−4</sup></i> appearance as isolated molecules?</p>",
+    "body": "<p>The Rayleigh approximation requires a size parameter <span class=\"fl-inline\">x=2\\pi a/\\lambda\\ll1</span>. For <span class=\"fl-inline\">\\lambda=500\\,\\mathrm{nm}</span>, compare a particle of radius <span class=\"fl-inline\">5\\,\\mathrm{nm}</span> with a cloud droplet of radius <span class=\"fl-inline\">5\\,\\mu\\mathrm m</span>. Why need the cloud not show the same <span class=\"fl-inline\">\\lambda^{-4}</span> color dependence?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Cloud droplets are comparable to or larger than visible wavelengths, have internal and surface phase structure, and often scatter multiply. The small-particle Rayleigh approximation no longer controls the full spectrum.</p>"
+    "answer": "<p>Express each radius in the same units as the wavelength. The size parameters are</p><span class=\"fl-display\">x_1=2\\pi\\frac5{500}\\approx0.063,\\qquad x_2=2\\pi\\frac{5000}{500}\\approx63.</span><p>The first particle is small on the wave scale. Across the droplet the phase of the incident field varies substantially. A single pointlike dipole no longer describes the full response. Multiple scattering in a cloud can further change its appearance.</p>"
    },
    {
-    "body": "<p>If two nearby molecules scatter coherently, must the total scattered power be <i>N<sup>2</sup></i> times one-molecule power in every direction?</p>",
+    "body": "<p>If two identical scatterers are coherent, is their intensity four times the one-scatterer value in every direction? Compare phase differences of zero and <span class=\"fl-inline\">\\pi/2</span>.</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> No. <i>N<sup>2</sup></i> describes a direction or mode in which fields align under the ideal model. The angular pattern, energy supplied by the incident field, interactions, and finite cluster size constrain global power.</p>"
+    "answer": "<p>For equal magnitudes and phase difference <span class=\"fl-inline\">\\delta</span>, the intensity relative to one scatterer is</p><span class=\"fl-display\">\\frac I{I_1}=|1+e^{i\\delta}|^2=2+2\\cos\\delta.</span><p>The ratios are <span class=\"fl-inline\">4</span> and <span class=\"fl-inline\">2</span>, respectively. Coherence means the phase relation is stable. It need not be the same in every direction. To find the total power, integrate over the angular pattern and account for how the source drives the particles and how they interact.</p>"
    }
   ]
  },

@@ -132,10 +132,10 @@ Feynman.add('1-33', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Does a two-cycle retarder do \"nothing\" for every input and every wavelength?</p>",
+    "body": "<p>A lossless plate gives two cycles of relative retardance at wavelength <span class=\"fl-inline\">\\lambda_0</span>. Does it preserve every input polarization at every wavelength? Estimate the retardance at <span class=\"fl-inline\">0.8\\lambda_0</span> if the birefringence is constant.</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> At the design wavelength it returns the relative phase modulo <i>2π</i>, so the polarization state is unchanged ideally. Dispersion, bandwidth, absorption, and spatial nonuniformity prevent a universal no-effect statement.</p>"
+    "answer": "<p>The relative phase is <span class=\"fl-inline\">\\delta=2\\pi\\Delta n\\,d/\\lambda</span>. At the design wavelength <span class=\"fl-inline\">4\\pi</span> is equivalent to zero relative phase, so an ideal plate preserves the polarization. At the shorter wavelength,</p><span class=\"fl-display\">\\delta'=\\frac{4\\pi}{0.8}=5\\pi\\equiv\\pi\\pmod{2\\pi}.</span><p>The plate now acts as a half-wave retarder. An input along one eigenaxis stays linearly polarized along it, while a linear input at <span class=\"fl-inline\">45^\\circ</span> turns through <span class=\"fl-inline\">90^\\circ</span>. Actual dispersion changes the numerical result.</p>"
    }
   ]
  },
@@ -169,10 +169,10 @@ Feynman.add('1-33', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why can an added polarizer increase transmission through an otherwise crossed pair?</p>",
+    "body": "<p>Why can a third polarizer inserted between crossed sheets increase transmission? For an ideal middle sheet at <span class=\"fl-inline\">30^\\circ</span> to the first, what fraction of the light leaving the first sheet reaches the output?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> It changes polarization through projection, supplying a nonzero component along the final pass axis. The transmitted energy remains below the incident energy because every projection loses or redirects power.</p>"
+    "answer": "<p>The middle sheet projects the first polarization onto a new axis. The resulting light has a component along the final pass axis. The two angles for Malus's law are <span class=\"fl-inline\">30^\\circ</span> and <span class=\"fl-inline\">60^\\circ</span>.</p><span class=\"fl-display\">\\frac{I_{\\rm out}}{I_{\\rm first}}=\\cos^2 30^\\circ\\cos^2 60^\\circ=\\frac3{16}.</span><p>Without the middle sheet the fraction is zero. If the original beam was unpolarized, the first ideal sheet transmits half, so the fraction of the original beam is <span class=\"fl-inline\">3/32</span>.</p>"
    }
   ]
  },
