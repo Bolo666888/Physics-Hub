@@ -27,11 +27,11 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>A <i>500 nm</i> wave enters glass of index <i>1.50</i> from air. Which quantity remains unchanged at the stationary interface?</p>",
+   "prompt": "<p>Monochromatic light of wavelength <span class=\"fl-inline\">500\\,\\mathrm{nm}</span> in air enters stationary glass of index <span class=\"fl-inline\">1.50</span> through a linear interface. Which quantity is unchanged?</p>",
    "choices": [
     "Phase speed",
     "Wavelength",
-    "Momentum magnitude in every convention",
+    "The magnitude of the wave vector",
     "Frequency"
    ],
    "section": "1"
@@ -51,7 +51,7 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>Why can two ordinary light beams cross without permanently deflecting one another?</p>",
+   "prompt": "<p>Why can two ordinary light beams cross in a transparent linear medium without permanently deflecting each other?</p>",
    "choices": [
     "Linear electromagnetic fields superpose, and direct photon-photon interactions are negligible under ordinary conditions.",
     "Each beam temporarily stops while the other passes.",
@@ -63,48 +63,48 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A ray makes <i>25°</i> with a plane mirror surface. Its incidence angle, in the standard convention, is</p>",
+   "prompt": "<p>A ray makes an acute angle of <span class=\"fl-inline\">25^\\circ</span> with a plane mirror surface. What is its angle of incidence in the standard convention?</p>",
    "choices": [
-    "<i>25°</i>",
-    "<i>65°</i>",
-    "<i>90°</i>",
-    "<i>115°</i>"
+    "<span class=\"fl-inline\">25^\\circ</span>",
+    "<span class=\"fl-inline\">65^\\circ</span>",
+    "<span class=\"fl-inline\">90^\\circ</span>",
+    "<span class=\"fl-inline\">115^\\circ</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which relation is the law of reflection?</p>",
+   "prompt": "<p>Which relation holds at every angle for specular reflection by a stationary plane mirror?</p>",
    "choices": [
-    "<i>n<sub>1</sub>θ<sub>1</sub>=n<sub>2</sub>θ<sub>2</sub></i>",
-    "<i>θ<sub>i</sub>+θ<sub>r</sub>=90°</i>",
-    "<i>θ<sub>i</sub>=θ<sub>r</sub></i>, with both measured from the normal",
-    "<i>sinθ<sub>i</sub>=1/sinθ<sub>r</sub></i>"
+    "<span class=\"fl-inline\">\\theta_r=2\\theta_i</span>",
+    "<span class=\"fl-inline\">\\theta_i+\\theta_r=90^\\circ</span>",
+    "<span class=\"fl-inline\">\\theta_i=\\theta_r</span>, with both measured from the normal",
+    "<span class=\"fl-inline\">\\sin\\theta_i=1/\\sin\\theta_r</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>A ray goes from air into glass. If <i>n<sub>glass</sub>&gt;n<sub>air</sub></i> and incidence is oblique, the ray</p>",
+   "prompt": "<p>A ray from air is transmitted obliquely into ordinary glass with <span class=\"fl-inline\">n_{\\rm glass}&gt;n_{\\rm air}</span>. What happens to its direction?</p>",
    "choices": [
-    "keeps the same direction and wavelength.",
-    "bends away from the normal because it speeds up.",
-    "bends toward the normal because its phase speed decreases.",
-    "reverses direction at every angle."
+    "It keeps the same direction because the frequency stays fixed.",
+    "It bends away from the normal because it speeds up.",
+    "It bends toward the normal as the phase speed decreases.",
+    "It reverses direction at every angle."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>For refraction at an interface between ordinary isotropic media, the correct equation is</p>",
+   "prompt": "<p>A ray refracts at a stationary interface between ordinary isotropic media. With both angles measured from the normal, which relation holds?</p>",
    "choices": [
-    "<i>n<sub>1</sub>cosθ<sub>1</sub>=n<sub>2</sub>cosθ<sub>2</sub></i>",
-    "<i>n<sub>1</sub>/n<sub>2</sub>=θ<sub>1</sub>/θ<sub>2</sub></i> for all angles",
-    "<i>n<sub>1</sub>sinθ<sub>2</sub>=n<sub>2</sub>sinθ<sub>1</sub></i>",
-    "<i>n<sub>1</sub>sinθ<sub>1</sub>=n<sub>2</sub>sinθ<sub>2</sub></i>"
+    "<span class=\"fl-inline\">n_1\\cos\\theta_1=n_2\\cos\\theta_2</span>",
+    "<span class=\"fl-inline\">n_1/n_2=\\theta_1/\\theta_2</span> for all oblique angles",
+    "<span class=\"fl-inline\">n_1\\sin\\theta_2=n_2\\sin\\theta_1</span>",
+    "<span class=\"fl-inline\">n_1\\sin\\theta_1=n_2\\sin\\theta_2</span>"
    ],
    "section": "2"
   },

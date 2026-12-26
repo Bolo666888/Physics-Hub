@@ -2,7 +2,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Frequency and wavelength vary continuously. Names such as microwave, infrared, and visible partition that continuum historically and practically, not fundamentally.</p><p><b>Diagnostic note.</b> Classify radiation by frequency or vacuum wavelength, then treat band names as approximate descriptors rather than fundamental species.</p>",
+  "why": "<p>Tune a source continuously in frequency. Its vacuum wavelength varies according to <span class=\"fl-inline\">\\lambda_0=c/f</span>, so doubling the frequency halves the wavelength without changing the type of field. Crossing a named band edge does not introduce a jump in this relation. The labels help describe useful frequency ranges, sources and detectors.</p>",
   "other": {
    "A": "<p>Spectral labels do not meet at boundaries imposed by nature. Reference charts choose approximate borders for convenience, and neighboring applications can overlap.</p>",
    "B": "<p>Radio waves and visible light are electromagnetic radiation governed by the same basic theory. Their very different wavelengths make different approximations and technologies useful.</p>",
@@ -12,7 +12,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-02": {
   "answer": "B",
   "page": 4,
-  "why": "<p>When <i>λ/L&lt;&lt;1</i> for relevant structure scale <i>L</i>, diffraction occupies a narrow angular range and rays approximate propagation well.</p><p><b>Diagnostic note.</b> \"Ray or wave?\" is a scale comparison, not a choice based only on the spectrum label.</p>",
+  "why": "<p>Compare the wavelength with a feature size <span class=\"fl-inline\">L</span>. For a wide slit the angular scale of the central diffraction pattern is of order <span class=\"fl-inline\">\\lambda/L</span>. A <span class=\"fl-inline\">500\\,\\mathrm{nm}</span> wave passing a <span class=\"fl-inline\">1\\,\\mathrm{mm}</span> opening has</p><span class=\"fl-display\">\\frac{\\lambda}{L}=\\frac{5\\times10^{-7}}{10^{-3}}=5\\times10^{-4}.</span><p>A narrow angular spread supports the ray approximation away from features such as shadow edges. When the opening shrinks to a few wavelengths the spread can become large.</p>",
   "other": {
    "A": "<p>Large photon energy relative to detector sensitivity makes individual-event behavior more evident; it is not the defining ray criterion.</p>",
    "C": "<p>An aperture narrower than a wavelength produces strong diffraction, exactly where a single geometrical ray fails.</p>",
@@ -22,11 +22,11 @@ Feynman.add('1-26', 'answers', {
  "MCQ-03": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Temporal phase must remain matched at a stationary interface, so monochromatic frequency is continuous across it.</p><p><b>Diagnostic note.</b> Use <i>v=fλ</i>: constant <i>f</i> plus smaller <i>v</i> requires smaller <i>λ</i>.</p>",
+  "why": "<p>At a stationary boundary the phases of the incident and transmitted waves must stay matched in time. Different frequencies would let them drift apart. Using <span class=\"fl-inline\">n_{\\rm air}\\simeq1</span>, the transmitted wavelength is</p><span class=\"fl-display\">\\lambda_g=\\frac{c/n_g}{f}=\\frac{500\\,\\mathrm{nm}}{1.50}\\simeq333\\,\\mathrm{nm}.</span><p>The phase speed and wavelength both decrease by the same factor, leaving <span class=\"fl-inline\">f</span> fixed.</p>",
   "other": {
    "A": "<p>Phase speed falls from roughly <i>c</i> to <i>c/1.50</i> in the elementary glass model.</p>",
    "B": "<p>With frequency fixed and speed reduced, wavelength becomes <i>λ<sub>0</sub>/n</i>, about <i>333 nm</i>.</p>",
-   "C": "<p>Momentum in media requires care and is not the invariant boundary quantity asserted here; different canonical and kinetic conventions exist.</p>"
+   "C": "<p>The wave-vector magnitude is <span class=\"fl-inline\">2\\pi/\\lambda</span>. The shorter wavelength in the glass increases that magnitude by a factor of about <span class=\"fl-inline\">1.50</span>.</p>"
   }
  },
  "MCQ-04": {
@@ -42,17 +42,17 @@ Feynman.add('1-26', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Maxwell's equations are approximately linear in ordinary optical media, so fields superpose. Direct light-light scattering is negligible at everyday intensities.</p><p><b>Diagnostic note.</b> Noninteraction of crossing rays is a useful ordinary approximation, not proof of classical corpuscles and not an absolute law at every intensity.</p>",
+  "why": "<p>Under ordinary conditions in a linear medium, the field in the crossing region is the sum of two solutions of the wave equation.</p><span class=\"fl-display\">\\mathbf E=\\mathbf E_1+\\mathbf E_2.</span><p>The measured intensity can show interference where coherent beams overlap. Once separated, each beam continues along its original direction. Appreciable beam-induced changes of the medium would invalidate this linear approximation.</p>",
   "other": {
    "B": "<p>Beams propagate simultaneously; no stop-and-wait mechanism is required.</p>",
    "C": "<p>Light carries energy and momentum, as radiation pressure and photodetection demonstrate.</p>",
-   "D": "<p>Crossing does not automatically change either beam's frequency. Nonlinear frequency conversion requires an appropriate material and strong fields.</p>"
+   "D": "<p>Adding fields of one frequency in a linear medium cannot generate a higher frequency. Frequency conversion requires additional physics such as a nonlinear response.</p>"
   }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Surface and normal are perpendicular, so <i>θ<sub>i</sub>=90°-25°=65°</i>.</p><p><b>Diagnostic note.</b> Draw the normal first. Many Snell-law errors are really complementary-angle errors.</p>",
+  "why": "<p>Draw the normal perpendicular to the surface at the point of incidence. The angle from the ray to the surface and the angle from the ray to the normal divide a right angle.</p><span class=\"fl-display\">\\theta_i=90^\\circ-25^\\circ=65^\\circ.</span><p>The reflected ray also makes <span class=\"fl-inline\">65^\\circ</span> with the normal, on the other side.</p>",
   "other": {
    "A": "<p>This uses the angle to the surface without converting to the standard normal-referenced angle.</p>",
    "C": "<p>Ninety degrees would describe a ray traveling along the surface, not one at <i>25°</i> to it.</p>",
@@ -62,9 +62,9 @@ Feynman.add('1-26', 'answers', {
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Specular reflection has equal normal-referenced incident and reflected angles in the same plane.</p><p><b>Diagnostic note.</b> The direction law does not specify reflected intensity; Fresnel physics supplies that separate information.</p>",
+  "why": "<p>For a stationary plane mirror, reflection preserves the component of the wave vector parallel to the surface and reverses the normal component. In the same medium the magnitudes of the two wave vectors are equal, so</p><span class=\"fl-display\">k\\sin\\theta_i=k\\sin\\theta_r.</span><p>For angles measured from the normal in the range <span class=\"fl-inline\">0^\\circ</span> to <span class=\"fl-inline\">90^\\circ</span>, this gives <span class=\"fl-inline\">\\theta_i=\\theta_r</span>. How much power is reflected is a separate question.</p>",
   "other": {
-   "A": "<p>Refraction involves indices, and even there the exact law uses sines rather than raw angles.</p>",
+   "A": "<p>The two rays each make the same angle with the normal. Doubling that angle gives the angle between the two ray segments drawn outward from the incidence point.</p>",
    "B": "<p>Incidence and reflection angles can take many equal values; they need not sum to <i>90°</i>.</p>",
    "D": "<p>Equal angles imply equal sines, not reciprocal sines.</p>"
   }
@@ -72,7 +72,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Snell's law requires <i>sinθ<sub>2</sub>=(n<sub>1</sub>/n<sub>2</sub>)sinθ<sub>1</sub></i>; when <i>n<sub>2</sub>&gt;n<sub>1</sub></i>, the transmitted angle is smaller.</p><p><b>Diagnostic note.</b> \"Slower means closer to the normal\" is a useful check for a single boundary between ordinary media.</p>",
+  "why": "<p>Apply Snell's law to the transmitted ray. The ratio <span class=\"fl-inline\">n_{\\rm air}/n_{\\rm glass}</span> is less than one.</p><span class=\"fl-display\">\\sin\\theta_g=\\frac{n_{\\rm air}}{n_{\\rm glass}}\\sin\\theta_{\\rm air}.</span><p>For oblique incidence the sine decreases, so the angle from the normal decreases too. For instance, <span class=\"fl-inline\">30^\\circ</span> from air into index <span class=\"fl-inline\">1.50</span> becomes <span class=\"fl-inline\">\\arcsin(1/3)\\simeq19.5^\\circ</span>.</p>",
   "other": {
    "A": "<p>Oblique incidence into a different index changes direction, and the medium wavelength also changes.</p>",
    "B": "<p>Higher index corresponds to lower phase speed, and the bend is toward, not away from, the normal.</p>",
@@ -82,10 +82,10 @@ Feynman.add('1-26', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Continuity of tangential phase, or stationary optical time, yields <i>n<sub>1</sub>sinθ<sub>1</sub>=n<sub>2</sub>sinθ<sub>2</sub></i>.</p><p><b>Diagnostic note.</b> Substitute equal indices: the correct law returns equal angles, a quick limiting-case check.</p>",
+  "why": "<p>The phase match must hold everywhere along a stationary planar interface. Thus both waves have the same tangential wave number. With angles measured from the normal, the parallel projection is <span class=\"fl-inline\">k\\sin\\theta</span>.</p><span class=\"fl-display\">k_1\\sin\\theta_1=k_2\\sin\\theta_2.</span><p>Insert <span class=\"fl-inline\">k_j=n_j\\omega/c</span> and cancel the common <span class=\"fl-inline\">\\omega/c</span>. This gives <span class=\"fl-inline\">n_1\\sin\\theta_1=n_2\\sin\\theta_2</span>, which returns equal angles when the indices agree.</p>",
   "other": {
    "A": "<p>Standard normal-referenced angles enter as sines, not cosines. Cosines would appear if angles were consistently measured from the surface.</p>",
-   "B": "<p>Angle ratios approximate sine ratios only at small angles and are not exact generally.</p>",
+   "B": "<p>Even in the small-angle limit Snell's law gives the reverse ratio, <span class=\"fl-inline\">\\theta_1/\\theta_2\\simeq n_2/n_1</span>.</p>",
    "C": "<p>This swaps the angles relative to the indices and predicts bending in the wrong direction.</p>"
   }
  },
