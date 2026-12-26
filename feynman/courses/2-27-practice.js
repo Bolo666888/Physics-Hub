@@ -123,11 +123,11 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-11",
    "page": 8,
-   "prompt": "<p>What is the power delivered by electromagnetic force to one particle?</p>",
+   "prompt": "<p>What instantaneous mechanical power does the Lorentz force deliver to a particle of charge <span class=\"fl-inline\">q</span> and velocity <span class=\"fl-inline\">\\mathbf v</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf v</span>",
-    "<span class=\"fl-inline\">q\\mathbf B\\cdot\\mathbf v</span>",
-    "<span class=\"fl-inline\">qEc</span> regardless of motion",
+    "<span class=\"fl-inline\">q(\\mathbf v\\times\\mathbf B)\\cdot\\mathbf v</span> alone",
+    "<span class=\"fl-inline\">qEv</span> regardless of direction",
     "<span class=\"fl-inline\">q|\\mathbf E\\times\\mathbf v|</span>"
    ],
    "section": "2"
@@ -135,12 +135,12 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-12",
    "page": 8,
-   "prompt": "<p>What is field-to-matter power per volume?</p>",
+   "prompt": "<p>What is the local rate per unit volume at which the electromagnetic field does work on matter, with positive sign for energy received by matter?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf J\\times\\mathbf E</span>",
-    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E</span>",
+    "<span class=\"fl-inline\">|\\mathbf J\\times\\mathbf E|</span>",
+    "<span class=\"fl-inline\">-\\mathbf J\\cdot\\mathbf E</span>",
     "<span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span>",
-    "<span class=\"fl-inline\">\\rho\\mathbf B</span>"
+    "<span class=\"fl-inline\">-\\nabla\\cdot\\mathbf S</span> in any time-dependent field"
    ],
    "section": "2"
   },
@@ -149,9 +149,9 @@ Feynman.add('2-27', 'practice', {
    "page": 8,
    "prompt": "<p>At an event where <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E&gt;0</span>, which way does energy transfer between field and matter?</p>",
    "choices": [
-    "Only the magnetic field gains energy.",
-    "No subsystem gains energy.",
-    "The field necessarily gains energy.",
+    "The magnetic force is supplying mechanical power to the charges.",
+    "There is no transfer if the local fields happen to be steady.",
+    "Matter is supplying the field with energy.",
     "Matter gains energy from the field."
    ],
    "section": "2"
@@ -161,9 +161,9 @@ Feynman.add('2-27', 'practice', {
    "page": 8,
    "prompt": "<p>With outward flux positive, which local equation describes electromagnetic energy density <span class=\"fl-inline\">u</span> and Poynting vector <span class=\"fl-inline\">\\mathbf S</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">u+\\mathbf S=\\mathbf J</span>",
+    "<span class=\"fl-inline\">\\partial_t u+\\nabla\\cdot\\mathbf S=\\mathbf J\\cdot\\mathbf E</span>",
     "<span class=\"fl-inline\">\\partial_t u+\\nabla\\cdot\\mathbf S=-\\mathbf J\\cdot\\mathbf E</span>",
-    "<span class=\"fl-inline\">\\partial_t u=0</span> for all fields",
+    "<span class=\"fl-inline\">\\partial_t u-\\nabla\\cdot\\mathbf S=-\\mathbf J\\cdot\\mathbf E</span>",
     "<span class=\"fl-inline\">\\partial_t u-\\nabla\\cdot\\mathbf S=\\mathbf J\\cdot\\mathbf E</span>"
    ],
    "section": "2"
@@ -171,12 +171,12 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>In a steady resistor volume, what supplies positive Joule heating?</p>",
+   "prompt": "<p>A stationary resistor carries steady direct current. In the electromagnetic energy balance for a closed surface around it, what supplies its positive Joule heating?</p>",
    "choices": [
     "Net inward Poynting flux.",
     "Net outward Poynting flux.",
-    "Magnetic work on stationary charges.",
-    "Field energy grows forever."
+    "A steady decrease in the magnetic energy inside the resistor.",
+    "An electric field trapped in the resistor with zero net electromagnetic flux."
    ],
    "section": "5"
   },
@@ -185,10 +185,10 @@ Feynman.add('2-27', 'practice', {
    "page": 9,
    "prompt": "<p>What does <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E&lt;0</span> tell us about local energy exchange?</p>",
    "choices": [
-    "Energy conservation fails.",
+    "The region must be a passive ohmic conductor with positive conductivity.",
     "Matter is supplying energy to the electromagnetic field.",
-    "Magnetic monopoles are present.",
-    "The current must vanish."
+    "The local field energy density must be increasing.",
+    "The current must be exactly antiparallel to the field."
    ],
    "section": "2"
   },
@@ -197,10 +197,10 @@ Feynman.add('2-27', 'practice', {
    "page": 9,
    "prompt": "<p>What extra flux belongs in a matter-plus-field energy balance if particles cross the boundary?</p>",
    "choices": [
-    "Only charge flux, regardless of energy.",
-    "No boundary term.",
+    "The net electric current alone.",
+    "The change in the kinetic energy stored inside, counted again as an outward flux.",
     "Energy carried by the particles.",
-    "A gauge function alone."
+    "Only the electromagnetic work on each particle as it crosses."
    ],
    "section": "2"
   },
@@ -209,34 +209,34 @@ Feynman.add('2-27', 'practice', {
    "page": 9,
    "prompt": "<p>Before choosing specific field expressions for <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">\\mathbf S</span>, what does the local energy equation establish?</p>",
    "choices": [
-    "It determines all boundary conditions.",
+    "It fixes the circulation of <span class=\"fl-inline\">\\mathbf S</span> around every loop.",
     "It states the balance form the field expressions must satisfy.",
     "It uniquely proves one microscopic location of energy.",
-    "It eliminates matter exchange."
+    "It fixes <span class=\"fl-inline\">\\partial_t u</span> from <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span> alone."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>In the derivation of Poynting's theorem, which Maxwell equation lets you express the current density directly in terms of the fields?</p>",
+   "prompt": "<p>In vacuum with prescribed charge and current sources, which law gives the local current density from <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span> even for rapidly changing fields?</p>",
    "choices": [
     "Faraday's law alone.",
-    "Gauss's magnetic law.",
+    "Gauss's law for the electric field.",
     "The Ampère–Maxwell law.",
-    "Coulomb's force law."
+    "The magnetostatic law <span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf J</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>What vector identity is central to Poynting's theorem?</p>",
+   "prompt": "<p>Set <span class=\"fl-inline\">P=\\mathbf B\\cdot(\\nabla\\times\\mathbf E)</span> and <span class=\"fl-inline\">Q=\\mathbf E\\cdot(\\nabla\\times\\mathbf B)</span>. Which identity converts the terms in Poynting's theorem to a divergence?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\nabla\\cdot(\\mathbf E\\times\\mathbf B)=\\mathbf E\\cdot\\mathbf B</span>",
-    "<span class=\"fl-inline\">\\mathbf E\\times\\mathbf B=\\nabla\\mathbf E</span>",
-    "<span class=\"fl-inline\">\\nabla\\cdot(\\mathbf E\\times\\mathbf B)=\\mathbf B\\cdot(\\nabla\\times\\mathbf E)-\\mathbf E\\cdot(\\nabla\\times\\mathbf B)</span>",
-    "<span class=\"fl-inline\">\\nabla\\times(\\mathbf E\\times\\mathbf B)=\\mathbf0</span> always"
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\mathbf E\\times\\mathbf B)=Q-P</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\mathbf E\\times\\mathbf B)=P+Q</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\mathbf E\\times\\mathbf B)=P-Q</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\mathbf E\\times\\mathbf B)=-Q</span>"
    ],
    "section": "3"
   },

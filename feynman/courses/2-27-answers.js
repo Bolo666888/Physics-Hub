@@ -104,9 +104,9 @@ Feynman.add('2-27', 'answers', {
   "page": 9,
   "why": "<p>Dot <span class=\"fl-inline\">q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span> with the particle's velocity. The cross product is perpendicular to that velocity, leaving only <span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf v</span>. If <span class=\"fl-inline\">\\mathbf E</span> is perpendicular as well, the instantaneous mechanical power is zero.</p>",
   "other": {
-   "B": "<p>Magnetic field alone does no instantaneous work.</p>",
-   "C": "<p>Particle speed and orientation matter.</p>",
-   "D": "<p>The cross product is largest for perpendicular vectors, precisely when the work rate vanishes.</p>"
+   "B": "<p>This isolates a term that vanishes identically. A charge accelerating along an electric field can still gain kinetic energy.</p>",
+   "C": "<p>This would predict the same power for motion along and against the field. Reversing the velocity reverses the power at a given point.</p>",
+   "D": "<p>The cross product is largest for transverse motion. In that geometry the electric force is perpendicular to the displacement and does no work.</p>"
   }
  },
  "MCQ-12": {
@@ -114,9 +114,9 @@ Feynman.add('2-27', 'answers', {
   "page": 9,
   "why": "<p>Add <span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf v</span> over carriers in a small region and divide by its volume. The sum of charge times velocity per volume is <span class=\"fl-inline\">\\mathbf J</span>. In an ohmic resistor with <span class=\"fl-inline\">\\sigma&gt;0</span> this gives</p><span class=\"fl-display\">p_{\\rm matter}=\\mathbf J\\cdot\\mathbf E=\\sigma E^2\\ge0.</span>",
   "other": {
-   "A": "<p>That is a vector, not power density.</p>",
-   "B": "<p>This relates to charge density, not power.</p>",
-   "D": "<p>The units and physical role are wrong.</p>"
+   "A": "<p>In an ohmic conductor the current is parallel to the electric field. This expression vanishes even when the conductor heats up.</p>",
+   "B": "<p>That is the exchange term in the field's own balance. The matter account takes the opposite sign.</p>",
+   "D": "<p>Energy arriving by flux can also build up the local field. The power delivered to matter excludes the amount <span class=\"fl-inline\">\\partial_t u</span> going into storage.</p>"
   }
  },
  "MCQ-13": {
@@ -124,9 +124,9 @@ Feynman.add('2-27', 'answers', {
   "page": 10,
   "why": "<p>A positive dot product means that the electric force does positive work on the carriers. The field equation contains <span class=\"fl-inline\">-\\mathbf J\\cdot\\mathbf E</span> for this exchange. A driven generator region can have the opposite sign and return energy to the fields.</p>",
   "other": {
-   "A": "<p>Electric work transfers energy between the field and charges. It does not isolate the rate of change of magnetic energy.</p>",
-   "B": "<p>Energy is transferred to matter.</p>",
-   "C": "<p>Field energy can still increase if enough power enters the region. This exchange term itself removes energy from the fields.</p>"
+   "A": "<p>Dotting each magnetic force with its carrier velocity gives zero. The transfer here measures work by the electric field.</p>",
+   "B": "<p>In a steady resistor, the inflow of field energy balances the continuous transfer to thermal motion. Neither stored field energy nor current needs to change.</p>",
+   "C": "<p>A generator region would have the opposite sign. Here <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span> enters the matter account as a positive power density.</p>"
   }
  },
  "MCQ-14": {
@@ -134,9 +134,9 @@ Feynman.add('2-27', 'answers', {
   "page": 10,
   "why": "<p>Integrate the local equation over a fixed volume and use the divergence theorem. The power leaving and the power given to matter both reduce stored field energy.</p><span class=\"fl-display\">\\begin{aligned}\\frac{d}{dt}\\int_V u\\,dV={}&amp;-\\oint_{\\partial V}\\mathbf S\\cdot d\\mathbf a\\\\&amp;-\\int_V\\mathbf J\\cdot\\mathbf E\\,dV.\\end{aligned}</span>",
   "other": {
-   "A": "<p>Types and units do not match.</p>",
-   "C": "<p>Field energy can change.</p>",
-   "D": "<p>Both exchange and flux signs are inconsistent with the outward convention.</p>"
+   "A": "<p>Set the divergence to zero in an absorbing region. This sign predicts a gain of stored field energy while the field also delivers work to matter.</p>",
+   "C": "<p>Without charges a pulse leaving a volume reduces the stored energy. This equation would give an increase for positive net outflow.</p>",
+   "D": "<p>This reverses both signs when solving for <span class=\"fl-inline\">\\partial_t u</span>. Net outflow and work done by the field each decrease the energy left in the field.</p>"
   }
  },
  "MCQ-15": {
@@ -144,9 +144,9 @@ Feynman.add('2-27', 'answers', {
   "page": 11,
   "why": "<p>In steady state the field energy inside a surface enclosing the resistor is constant. For positive absorbed power <span class=\"fl-inline\">VI</span> the signed surface flux is</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf S\\cdot d\\mathbf a=-VI.</span><p>A <span class=\"fl-inline\">12\\,\\mathrm V</span> drop with <span class=\"fl-inline\">2\\,\\mathrm A</span> through the resistor therefore means <span class=\"fl-inline\">24\\,\\mathrm W</span> flows inward.</p>",
   "other": {
-   "B": "<p>That would remove additional energy.</p>",
-   "C": "<p>Magnetic force does no work.</p>",
-   "D": "<p>Steady state has no accumulation.</p>"
+   "B": "<p>Heat leaving the resistor is a material energy loss. An additional outward electromagnetic flux would drain the field while it is doing work on the carriers.</p>",
+   "C": "<p>For steady fields <span class=\"fl-inline\">\\partial_t(B^2/2\\mu_0)=0</span>. A sustained power supply cannot come from depletion of that fixed store.</p>",
+   "D": "<p>Integrate Poynting's theorem with both zero flux and zero storage change. It predicts zero total electrical work, in conflict with <span class=\"fl-inline\">I^2R&gt;0</span>.</p>"
   }
  },
  "MCQ-16": {
@@ -154,9 +154,9 @@ Feynman.add('2-27', 'answers', {
   "page": 11,
   "why": "<p>A non-electrical drive can push the current against the local electric field. Inside the active region of a generator, <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E&lt;0</span> gives a positive source <span class=\"fl-inline\">-\\mathbf J\\cdot\\mathbf E</span> in the field-energy equation. That power can flow to an external load.</p>",
   "other": {
-   "A": "<p>The matter and field equations contain equal and opposite work rates, so the total energy still balances.</p>",
-   "C": "<p>The sign measures the work done on electric currents. It places no requirement on magnetic charge.</p>",
-   "D": "<p>A negative dot product is nonzero.</p>"
+   "A": "<p>In that model <span class=\"fl-inline\">\\mathbf J=\\sigma\\mathbf E</span> gives <span class=\"fl-inline\">\\sigma E^2\\geq0</span>. An additional drive can push charge against the electric force.</p>",
+   "C": "<p>The field receives energy from matter, but a large enough positive divergence of <span class=\"fl-inline\">\\mathbf S</span> can carry it away as fast as it arrives or faster.</p>",
+   "D": "<p>Any obtuse angle gives a negative dot product. For instance, at <span class=\"fl-inline\">120^\\circ</span> the result is <span class=\"fl-inline\">-JE/2</span>.</p>"
   }
  },
  "MCQ-17": {
@@ -164,9 +164,9 @@ Feynman.add('2-27', 'answers', {
   "page": 11,
   "why": "<p>A particle stream crossing a boundary carries kinetic and possibly internal energy. An open control volume must include that flux in addition to electromagnetic power. A boundary impermeable to matter removes the particle term even if radiation still passes through.</p>",
   "other": {
-   "A": "<p>Equal charge currents can carry different kinetic powers when the carriers have different energies per charge.</p>",
-   "B": "<p>Crossing matter transports energy.</p>",
-   "D": "<p>Gauge choice is not carried energy.</p>"
+   "A": "<p>A neutral beam carries kinetic energy through the boundary while transporting no net charge. Its energy per particle and crossing rate both matter.</p>",
+   "B": "<p>A steady beam can cross both ends of the volume while the total kinetic energy inside remains fixed. Storage and boundary transport are separate terms.</p>",
+   "D": "<p>Even in a field-free region a moving particle enters with energy acquired earlier. Its local rate of electromagnetic work may be zero at the crossing.</p>"
   }
  },
  "MCQ-18": {
@@ -174,9 +174,9 @@ Feynman.add('2-27', 'answers', {
   "page": 12,
   "why": "<p>The balance specifies <span class=\"fl-inline\">\\partial_t u+\\nabla\\cdot\\mathbf S=-\\mathbf J\\cdot\\mathbf E</span>. Maxwell's equations supply a useful pair of field expressions. Adding <span class=\"fl-inline\">\\nabla\\cdot\\mathbf C</span> to <span class=\"fl-inline\">u</span> and subtracting <span class=\"fl-inline\">\\partial_t\\mathbf C</span> from <span class=\"fl-inline\">\\mathbf S</span> leaves the combination unchanged for smooth <span class=\"fl-inline\">\\mathbf C</span>.</p>",
   "other": {
-   "A": "<p>Local laws admit many boundary preparations.</p>",
-   "C": "<p>The equation constrains a sum of derivatives. Compensating changes in the density and the flux can leave that sum fixed.</p>",
-   "D": "<p>The source term explicitly includes it.</p>"
+   "A": "<p>The equation involves the divergence. Adding the curl of a smooth vector field to <span class=\"fl-inline\">\\mathbf S</span> preserves that divergence but can change the circulation.</p>",
+   "C": "<p>A change in local energy density by a divergence can be offset by a change in the energy flux. Additional physical criteria are needed to select a particular pair.</p>",
+   "D": "<p>A pulse passing through empty space changes the energy at a point even though <span class=\"fl-inline\">\\mathbf J=0</span>. Flux convergence or divergence supplies the missing term.</p>"
   }
  },
  "MCQ-19": {
@@ -184,9 +184,9 @@ Feynman.add('2-27', 'answers', {
   "page": 12,
   "why": "<p>The Ampère–Maxwell law contains the current density explicitly. Solve it for <span class=\"fl-inline\">\\mathbf J</span> before taking the dot product with <span class=\"fl-inline\">\\mathbf E</span>.</p><span class=\"fl-display\">\\mathbf J=\\frac{\\nabla\\times\\mathbf B}{\\mu_0}-\\epsilon_0\\partial_t\\mathbf E</span><p>The cross-product identity then introduces <span class=\"fl-inline\">\\nabla\\times\\mathbf E</span>, which Faraday's law converts to a magnetic time derivative.</p>",
   "other": {
-   "A": "<p>It supplies the magnetic derivative later.</p>",
-   "B": "<p>It contains no current.</p>",
-   "D": "<p>It is not the needed field curl equation.</p>"
+   "A": "<p>Faraday's law gives the curl of the electric field from the changing magnetic field. It supplies the magnetic energy derivative later in the calculation.</p>",
+   "B": "<p>The electric divergence gives charge density. Even a measurement of its time derivative specifies only the divergence of the current through continuity.</p>",
+   "D": "<p>In a charging vacuum gap the conduction current vanishes and the magnetic curl can be finite. The electric time derivative must be included to extract the source current.</p>"
   }
  },
  "MCQ-20": {
@@ -194,9 +194,9 @@ Feynman.add('2-27', 'answers', {
   "page": 13,
   "why": "<p>Use the divergence product rule on <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span>. For the power term after inserting the current, the useful rearrangement is</p><span class=\"fl-display\">\\begin{aligned}\\mathbf E\\cdot(\\nabla\\times\\mathbf B)={}&amp;\\mathbf B\\cdot(\\nabla\\times\\mathbf E)\\\\&amp;-\\nabla\\cdot(\\mathbf E\\times\\mathbf B).\\end{aligned}</span><p>The last term becomes the signed surface transport after integration.</p>",
   "other": {
-   "A": "<p>The derivative structure is missing.</p>",
-   "B": "<p>Vector types and units are wrong.</p>",
-   "D": "<p>That curl is not generally zero.</p>"
+   "A": "<p>This is the divergence of <span class=\"fl-inline\">\\mathbf B\\times\\mathbf E</span>. Swapping the factors reverses the flux direction.</p>",
+   "B": "<p>Interchanging the fields reverses the cross product while leaving this sum unchanged. The two product-rule terms must have opposite signs.</p>",
+   "D": "<p>This drops the derivative acting on <span class=\"fl-inline\">\\mathbf E</span>. It works for curl-free electric fields but misses the magnetic storage term in induction.</p>"
   }
  },
  "MCQ-21": {
