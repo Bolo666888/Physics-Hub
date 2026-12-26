@@ -5,10 +5,10 @@ Feynman.add('2-36', 'practice', {
    "page": 4,
    "prompt": "<p>In SI magnetostatics, what bound volume-current density represents a smooth magnetization field <span class=\"fl-inline\">\\mathbf M</span>?</p>",
    "choices": [
-    "<b><i>J</i></b><i><sub>b</sub>=</i> ∇ <i>·</i> <b><i>M</i></b>.",
-    "<b><i>J</i></b><i><sub>b</sub>=</i> ∇ <i>×</i> <b><i>M</i></b>.",
-    "<b><i>J</i></b><i><sub>b</sub>=μ<sub>0</sub></i> <b><i>M</i></b>.",
-    "<b><i>J</i></b><i><sub>b</sub>=∂</i> <b><i>M</i></b> <i>/∂ t</i> only."
+    "<span class=\"fl-inline\">\\mathbf J_b=\\nabla\\cdot\\mathbf M</span>",
+    "<span class=\"fl-inline\">\\mathbf J_b=\\nabla\\times\\mathbf M</span>",
+    "<span class=\"fl-inline\">\\mathbf J_b=\\mu_0\\mathbf M</span>",
+    "<span class=\"fl-inline\">\\mathbf J_b=\\partial_t\\mathbf M</span> only."
    ],
    "section": "1"
   },
@@ -17,10 +17,10 @@ Feynman.add('2-36', 'practice', {
    "page": 4,
    "prompt": "<p>For a magnet bordering vacuum with outward unit normal <span class=\"fl-inline\">\\mathbf n</span>, what is the magnetization surface-current density in SI?</p>",
    "choices": [
-    "<b><i>K</i></b><i><sub>b</sub>=</i> <b><i>M</i></b> <i>·</i> <b><i>n</i></b>.",
-    "<b><i>K</i></b><i><sub>b</sub>=</i> <b><i>M</i></b> <i>×</i> <b><i>n</i></b>.",
-    "<b><i>K</i></b><i><sub>b</sub>=μ<sub>0</sub></i> <b><i>n</i></b>.",
-    "<b><i>K</i></b><i><sub>b</sub>=</i> ∇ <i>×</i> <b><i>M</i></b> evaluated anywhere."
+    "<span class=\"fl-inline\">\\mathbf K_b=\\mathbf M\\cdot\\mathbf n</span>",
+    "<span class=\"fl-inline\">\\mathbf K_b=\\mathbf M\\times\\mathbf n</span>",
+    "<span class=\"fl-inline\">\\mathbf K_b=\\mu_0\\mathbf n</span>",
+    "<span class=\"fl-inline\">\\mathbf K_b=\\nabla\\times\\mathbf M</span> evaluated anywhere."
    ],
    "section": "1"
   },
@@ -41,10 +41,10 @@ Feynman.add('2-36', 'practice', {
    "page": 4,
    "prompt": "<p>In modern SI, how is the auxiliary magnetic field <span class=\"fl-inline\">\\mathbf H</span> defined in terms of <span class=\"fl-inline\">\\mathbf B</span> and magnetization <span class=\"fl-inline\">\\mathbf M</span>?</p>",
    "choices": [
-    "<b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>+μ<sub>0</sub></i> <b><i>M</i></b>.",
-    "<b><i>H</i></b> <i>=μ<sub>0</sub></i> <b><i>B</i></b>.",
-    "<b><i>H</i></b> <i>=</i> <b><i>M</i></b> <i>/</i> <b><i>B</i></b>.",
-    "<b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>/μ<sub>0</sub>-</i> <b><i>M</i></b>."
+    "<span class=\"fl-inline\">\\mathbf H=\\mathbf B+\\mu_0\\mathbf M</span>",
+    "<span class=\"fl-inline\">\\mathbf H=\\mu_0\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf H=\\mathbf M/\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0-\\mathbf M</span>"
    ],
    "section": "2"
   },
@@ -63,11 +63,11 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Why must a magnetic text's <i>H</i> convention be checked?</p>",
+   "prompt": "<p>Why check how a text defines <span class=\"fl-inline\">\\mathbf H</span> before using its magnetic formulas in SI?</p>",
    "choices": [
-    "Historical definitions rescale <i>H</i>, so units and numerical relations differ.",
+    "Some conventions rescale <span class=\"fl-inline\">\\mathbf H</span>, changing its units and numerical relations.",
     "Magnetic fields have no dimensions.",
-    "Every text uses <i>H=B</i>.",
+    "Every text uses <span class=\"fl-inline\">\\mathbf H=\\mathbf B</span>.",
     "The sign of electric charge changes between books."
    ],
    "section": "2"
@@ -75,12 +75,12 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>A tightly wound toroid of mean path length <span class=\"fl-inline\">\\ell</span> has <span class=\"fl-inline\">N_t</span> turns carrying current <span class=\"fl-inline\">I</span>. What does the quasistatic circulation law give for the mean tangential <span class=\"fl-inline\">H</span>?</p>",
+   "prompt": "<p>A tightly wound toroid of mean path length <span class=\"fl-inline\">\\ell</span> and cross-sectional area <span class=\"fl-inline\">A</span> has <span class=\"fl-inline\">N_t</span> turns carrying current <span class=\"fl-inline\">I</span>. What does the quasistatic circulation law give for the mean tangential <span class=\"fl-inline\">H</span>?</p>",
    "choices": [
-    "<i>H≈ lI/N<sub>t</sub></i>.",
-    "<i>H≈ N<sub>t</sub>I A</i>.",
-    "<i>H≈ N<sub>t</sub>I/l</i>.",
-    "<i>H≈ B/I</i> without material data."
+    "<span class=\"fl-inline\">H\\simeq\\ell I/N_t</span>",
+    "<span class=\"fl-inline\">H\\simeq N_t I A</span>",
+    "<span class=\"fl-inline\">H\\simeq N_t I/\\ell</span>",
+    "<span class=\"fl-inline\">H\\simeq B/I</span> without material data."
    ],
    "section": "3"
   },

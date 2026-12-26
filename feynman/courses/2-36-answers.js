@@ -2,42 +2,82 @@ Feynman.add('2-36', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>A spatial variation of neighboring microscopic current loops leaves a circulating current density. In the magnetostatic representation it is <span class=\"fl-inline\">\\mathbf J_b=\\nabla\\times\\mathbf M</span>. The curl converts <span class=\"fl-inline\">\\mathrm{A/m}</span> to <span class=\"fl-inline\">\\mathrm{A/m^2}</span> and automatically has zero divergence in a smooth region.</p>"
+  "why": "<p>A spatial variation of neighboring microscopic current loops leaves a circulating current density. In the magnetostatic representation it is <span class=\"fl-inline\">\\mathbf J_b=\\nabla\\times\\mathbf M</span>. The curl converts <span class=\"fl-inline\">\\mathrm{A/m}</span> to <span class=\"fl-inline\">\\mathrm{A/m^2}</span> and automatically has zero divergence in a smooth region.</p>",
+  "other": {
+   "A": "<p>Divergence produces a scalar. A volume current density must specify both a magnitude and a flow direction.</p>",
+   "C": "<p>This product has units of magnetic induction. To obtain amperes per square metre from magnetization, take a spatial derivative.</p>",
+   "D": "<p>A stationary magnet can sustain a circulating bound current even when its magnetization has no time dependence.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Inside a uniformly magnetized piece, neighboring loops cancel across their shared edges. Unmatched edges at the outside form a sheet with <span class=\"fl-inline\">\\mathbf K_b=\\mathbf M\\times\\mathbf n</span> for the outward normal. Its units are amperes per meter. Reversing the cross product reverses the current sense.</p>"
+  "why": "<p>Inside a uniformly magnetized piece, neighboring loops cancel across their shared edges. Unmatched edges at the outside form a sheet with <span class=\"fl-inline\">\\mathbf K_b=\\mathbf M\\times\\mathbf n</span> for the outward normal. Its units are amperes per meter. Reversing the cross product reverses the current sense.</p>",
+  "other": {
+   "A": "<p>This scalar measures the normal magnetization and enters an equivalent magnetic pole description. A sheet current flows tangentially.</p>",
+   "C": "<p>This points out of the surface and has no dependence on the actual magnetization. A current sheet must lie in the surface.</p>",
+   "D": "<p>A bulk curl has units of amperes per square metre. A current sheet has amperes per metre and can exist even with uniform interior magnetization.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>For a cylinder with <span class=\"fl-inline\">\\mathbf M=M\\hat{\\mathbf z}</span> the side has outward normal <span class=\"fl-inline\">\\hat{\\mathbf r}</span>. The cross product gives <span class=\"fl-inline\">\\mathbf K_b=M\\hat{\\boldsymbol\\phi}</span>. The end normals are along the axis, so the end sheets vanish. Uniform magnetization also gives zero bulk curl.</p>"
+  "why": "<p>For a cylinder with <span class=\"fl-inline\">\\mathbf M=M\\hat{\\mathbf z}</span> the side has outward normal <span class=\"fl-inline\">\\hat{\\mathbf r}</span>. The cross product gives <span class=\"fl-inline\">\\mathbf K_b=M\\hat{\\boldsymbol\\phi}</span>. The end normals are along the axis, so the end sheets vanish. Uniform magnetization also gives zero bulk curl.</p>",
+  "other": {
+   "A": "<p>No free source is required here. A radial current on the cylindrical wall would also point across that wall instead of flowing along it.</p>",
+   "B": "<p>A uniform interior has zero bulk curl, but the current loops fail to cancel at the curved surface.</p>",
+   "C": "<p>Static electric charge alone cannot supply the circulating source of this magnetic field. The required current follows closed paths around the axis.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Ampère's law for <span class=\"fl-inline\">\\mathbf B/\\mu_0</span> contains the magnetization current <span class=\"fl-inline\">\\nabla\\times\\mathbf M</span>. Moving this curl to the left defines <span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0-\\mathbf M</span>. In modern SI both <span class=\"fl-inline\">\\mathbf H</span> and <span class=\"fl-inline\">\\mathbf M</span> have units <span class=\"fl-inline\">\\mathrm{A/m}</span>.</p>"
+  "why": "<p>Ampère's law for <span class=\"fl-inline\">\\mathbf B/\\mu_0</span> contains the magnetization current <span class=\"fl-inline\">\\nabla\\times\\mathbf M</span>. Moving this curl to the left defines <span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0-\\mathbf M</span>. In modern SI both <span class=\"fl-inline\">\\mathbf H</span> and <span class=\"fl-inline\">\\mathbf M</span> have units <span class=\"fl-inline\">\\mathrm{A/m}</span>.</p>",
+  "other": {
+   "A": "<p>This sum is measured in tesla. The auxiliary field must have the same units as magnetization, and the magnetization contribution must be removed.</p>",
+   "B": "<p>Converting a magnetic induction to field strength calls for division by permeability. Magnetization must also be accounted for in matter.</p>",
+   "C": "<p>Dividing two vectors does not define this vector field. The curl equation collects the magnetic terms by subtraction.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>When displacement current is negligible, <span class=\"fl-inline\">\\nabla\\times\\mathbf H=\\mathbf J_{\\rm free}</span>. Stokes's theorem makes the integral of <span class=\"fl-inline\">\\mathbf H</span> around the loop equal to the signed free current threading it. Magnetization current is absorbed into the definition of <span class=\"fl-inline\">\\mathbf H</span>.</p>"
+  "why": "<p>When displacement current is negligible, <span class=\"fl-inline\">\\nabla\\times\\mathbf H=\\mathbf J_{\\rm free}</span>. Stokes's theorem makes the integral of <span class=\"fl-inline\">\\mathbf H</span> around the loop equal to the signed free current threading it. Magnetization current is absorbed into the definition of <span class=\"fl-inline\">\\mathbf H</span>.</p>",
+  "other": {
+   "A": "<p>The bound current appears in the equation for <span class=\"fl-inline\">\\mathbf B/\\mu_0</span>. Its curl contribution is absorbed into the definition of <span class=\"fl-inline\">\\mathbf H</span>.</p>",
+   "B": "<p>A magnetic pole representation can describe the divergence of the auxiliary field. The circulation is determined by currents threading the loop.</p>",
+   "D": "<p>A coil carrying a nonzero free current can give nonzero circulation even if all nearby material is vacuum.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>This course uses <span class=\"fl-inline\">\\mathbf B=\\mu_0(\\mathbf H+\\mathbf M)</span> in SI. Some older texts denote a rescaled field in magnetic induction units by the same letter <span class=\"fl-inline\">H</span>. A formula can look dimensionally inconsistent if a numerical value from one convention is inserted into the other.</p>"
+  "why": "<p>This course uses <span class=\"fl-inline\">\\mathbf B=\\mu_0(\\mathbf H+\\mathbf M)</span> in SI. Some older texts denote a rescaled field in magnetic induction units by the same letter <span class=\"fl-inline\">H</span>. A formula can look dimensionally inconsistent if a numerical value from one convention is inserted into the other.</p>",
+  "other": {
+   "B": "<p>Both magnetic induction and magnetic field strength have defined physical dimensions in SI. They are measured in different units.</p>",
+   "C": "<p>In SI even vacuum gives <span class=\"fl-inline\">\\mathbf B=\\mu_0\\mathbf H</span>. Magnetization contributes another term inside matter.</p>",
+   "D": "<p>Rescaling the magnetic field variable changes the prefactor in the equations. It leaves the physical charge on every particle unchanged.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>A closed path in a tightly wound toroidal core links <span class=\"fl-inline\">N_t</span> copies of the current. Thus <span class=\"fl-inline\">\\oint\\mathbf H\\cdot d\\boldsymbol\\ell=N_t I</span>. Approximating <span class=\"fl-inline\">H</span> by its representative value along the mean path of length <span class=\"fl-inline\">\\ell</span> gives <span class=\"fl-inline\">H\\simeq N_t I/\\ell</span>.</p>"
+  "why": "<p>A closed path in a tightly wound toroidal core links <span class=\"fl-inline\">N_t</span> copies of the current. Thus <span class=\"fl-inline\">\\oint\\mathbf H\\cdot d\\boldsymbol\\ell=N_t I</span>. Approximating <span class=\"fl-inline\">H</span> by its representative value along the mean path of length <span class=\"fl-inline\">\\ell</span> gives <span class=\"fl-inline\">H\\simeq N_t I/\\ell</span>.</p>",
+  "other": {
+   "A": "<p>For fixed linked current a longer path reduces the mean field. Increasing the turn count increases the linked current.</p>",
+   "B": "<p>Multiplying by cross-sectional area gives a moment scale for a coil. The path integral here is divided by its length.</p>",
+   "D": "<p>The ratio of induction to current depends on geometry and material response. Its units also differ from those of field strength.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Follow a specified branch of the hysteresis loop back to <span class=\"fl-inline\">H=0</span> after magnetizing. The remaining <span class=\"fl-inline\">B_r</span> or <span class=\"fl-inline\">M_r</span> is the remanence. Its value depends on the preceding excursion of the material.</p>"
+  "why": "<p>Follow a specified branch of the hysteresis loop back to <span class=\"fl-inline\">H=0</span> after magnetizing. The remaining <span class=\"fl-inline\">B_r</span> or <span class=\"fl-inline\">M_r</span> is the remanence. Its value depends on the preceding excursion of the material.</p>",
+  "other": {
+   "A": "<p>Saturation characterizes the high-field response. Remanence is read after returning along the chosen branch to zero magnetizing field.</p>",
+   "C": "<p>A slope is a differential permeability or susceptibility. The residual magnetic response is a vertical intercept.</p>",
+   "D": "<p>Energy loss per volume over a magnetic cycle comes from a loop integral. A single intercept cannot specify that area.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "A",
