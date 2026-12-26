@@ -82,42 +82,82 @@ Feynman.add('2-10', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Relative permittivity is a ratio to the vacuum permittivity and has no units. Treating it as one constant is an approximation for a specified material regime. Anisotropy can make the response depend on direction. Nonlinear or dispersive response can make a single scalar measured under one condition inadequate elsewhere.</p>"
+  "why": "<p>Relative permittivity is a ratio to the vacuum permittivity and has no units. Treating it as one constant is an approximation for a specified material regime. Anisotropy can make the response depend on direction. Nonlinear or dispersive response can make a single scalar measured under one condition inadequate elsewhere.</p>",
+  "other": {
+   "A": "<p>A single constant describes a limited range of conditions in a linear isotropic material. A crystal can respond differently along different axes.</p>",
+   "B": "<p>For example, a positive static susceptibility gives <span class=\"fl-inline\">\\kappa=1+\\chi_e&gt;1</span>.</p>",
+   "D": "<p>Farads per meter are the units of absolute permittivity. Dividing by <span class=\"fl-inline\">\\epsilon_0</span> removes those units.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Compare the filled-to-vacuum ratios with all other settings matched. The two reproducible values are evidence of a directional response in the material. In a linear anisotropic crystal a tensor can relate field and displacement, so a single scalar cannot in general describe every orientation.</p>"
+  "why": "<p>Compare the filled-to-vacuum ratios with all other settings matched. The two reproducible values are evidence of a directional response in the material. In a linear anisotropic crystal a tensor can relate field and displacement, so a single scalar cannot in general describe every orientation.</p>",
+  "other": {
+   "A": "<p>A difference retains units of capacitance. The two reported values are already dimensionless ratios.</p>",
+   "C": "<p>The mean would miss each measured value by one, far beyond the stated error.</p>",
+   "D": "<p>The capacitance ratio alone says nothing about which variable the apparatus controlled. The observed change follows rotation of the crystal.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Average the dipole moments in a region large compared with molecular spacings but small on the scale of the macroscopic field variation.</p><span class=\"fl-display\">\\mathbf P=\\frac{\\sum_i\\mathbf p_i}{\\Delta V}.</span><p>The units are <span class=\"fl-inline\">\\mathrm{C\\,m/m^3}=\\mathrm{C/m^2}</span>. The matching units of surface charge density do not make <span class=\"fl-inline\">\\mathbf P</span> a free surface charge.</p>"
+  "why": "<p>Average the dipole moments in a region large compared with molecular spacings but small on the scale of the macroscopic field variation.</p><span class=\"fl-display\">\\mathbf P=\\frac{\\sum_i\\mathbf p_i}{\\Delta V}.</span><p>The units are <span class=\"fl-inline\">\\mathrm{C\\,m/m^3}=\\mathrm{C/m^2}</span>. The matching units of surface charge density do not make <span class=\"fl-inline\">\\mathbf P</span> a free surface charge.</p>",
+  "other": {
+   "B": "<p>Free surface charge density shares the units of polarization. A dielectric can have nonzero polarization even with no free charge in its bulk.</p>",
+   "C": "<p>Force per test charge defines <span class=\"fl-inline\">\\mathbf E</span>. The material's dipole density is a response to that field.</p>",
+   "D": "<p>Dividing energy by polarization gives units of volt square meters. A dipole moment per volume has units of coulombs per square meter.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The opposite <span class=\"fl-inline\">y</span> components cancel in the vector sum, leaving <span class=\"fl-inline\">4.0\\times10^{-24}\\,\\mathrm{C\\,m}</span> along <span class=\"fl-inline\">+x</span>. Divide by <span class=\"fl-inline\">2.0\\times10^{-21}\\,\\mathrm{m^3}</span>. The result is <span class=\"fl-inline\">2.0\\times10^{-3}\\,\\mathrm{C/m^2}</span> in that direction.</p>"
+  "why": "<p>The opposite <span class=\"fl-inline\">y</span> components cancel in the vector sum, leaving <span class=\"fl-inline\">4.0\\times10^{-24}\\,\\mathrm{C\\,m}</span> along <span class=\"fl-inline\">+x</span>. Divide by <span class=\"fl-inline\">2.0\\times10^{-21}\\,\\mathrm{m^3}</span>. The result is <span class=\"fl-inline\">2.0\\times10^{-3}\\,\\mathrm{C/m^2}</span> in that direction.</p>",
+  "other": {
+   "A": "<p>The total <span class=\"fl-inline\">x</span> moment has coefficient four. The coefficient two in the volume halves it when forming the density.</p>",
+   "B": "<p>The <span class=\"fl-inline\">+2</span> and <span class=\"fl-inline\">-2</span> contributions cancel along <span class=\"fl-inline\">y</span>. Only the <span class=\"fl-inline\">x</span> components add.</p>",
+   "C": "<p>Cancellation in one component is insufficient. Both groups have positive <span class=\"fl-inline\">x</span> components.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Define the moment as the sum of each signed charge times its position. For charges <span class=\"fl-inline\">\\pm q</span> this gives <span class=\"fl-inline\">\\mathbf p=q(\\mathbf r_+-\\mathbf r_-)</span>. The displacement ends at the positive center. It can be defined even when no applied field is present.</p>"
+  "why": "<p>Define the moment as the sum of each signed charge times its position. For charges <span class=\"fl-inline\">\\pm q</span> this gives <span class=\"fl-inline\">\\mathbf p=q(\\mathbf r_+-\\mathbf r_-)</span>. The displacement ends at the positive center. It can be defined even when no applied field is present.</p>",
+  "other": {
+   "A": "<p>This reverses the displacement in <span class=\"fl-inline\">\\mathbf p=q(\\mathbf r_+-\\mathbf r_-)</span> for <span class=\"fl-inline\">q&gt;0</span>.</p>",
+   "B": "<p>A dipole can exist without any applied field. A positive polarizability gives an induced moment along the applied field.</p>",
+   "C": "<p>A normal component is possible and gives the bound surface charge through <span class=\"fl-inline\">\\sigma_b=\\mathbf P\\cdot\\hat{\\mathbf n}</span>.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The negative cloud moves in the negative <span class=\"fl-inline\">x</span> direction. The displacement from the negative center to the positive one therefore points in the positive <span class=\"fl-inline\">x</span> direction. Multiplying by <span class=\"fl-inline\">q&gt;0</span> gives <span class=\"fl-inline\">\\mathbf p=qd\\hat{\\mathbf x}</span>.</p>"
+  "why": "<p>The negative cloud moves in the negative <span class=\"fl-inline\">x</span> direction. The displacement from the negative center to the positive one therefore points in the positive <span class=\"fl-inline\">x</span> direction. Multiplying by <span class=\"fl-inline\">q&gt;0</span> gives <span class=\"fl-inline\">\\mathbf p=qd\\hat{\\mathbf x}</span>.</p>",
+  "other": {
+   "A": "<p>This follows the displacement of the cloud without accounting for its negative charge. The two minus signs cancel.</p>",
+   "B": "<p>Neutrality removes the net charge. The separated centers still produce a nonzero first moment.</p>",
+   "D": "<p>Both charge centers have the same <span class=\"fl-inline\">y</span> coordinate. Their signed contributions along that direction cancel.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Linear response makes polarization proportional to the field. Isotropy lets one scalar coefficient describe all directions in this model. The electric susceptibility <span class=\"fl-inline\">\\chi_e</span> is dimensionless in SI, so the factor <span class=\"fl-inline\">\\epsilon_0</span> gives the required units of charge per area.</p>"
+  "why": "<p>Linear response makes polarization proportional to the field. Isotropy lets one scalar coefficient describe all directions in this model. The electric susceptibility <span class=\"fl-inline\">\\chi_e</span> is dimensionless in SI, so the factor <span class=\"fl-inline\">\\epsilon_0</span> gives the required units of charge per area.</p>",
+  "other": {
+   "A": "<p>Multiplication by <span class=\"fl-inline\">\\epsilon_0</span> converts volts per meter into coulombs per square meter. Division gives the wrong dimensions.</p>",
+   "C": "<p>A dielectric can polarize in a field produced by remote charges even where the local free charge density vanishes.</p>",
+   "D": "<p>A divergence is a scalar. This quantity measures total volume charge density, while polarization is a vector.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Multiply the susceptibility and the field by <span class=\"fl-inline\">\\epsilon_0</span>.</p><span class=\"fl-display\">P=(8.85\\times10^{-12})(2.0)(3.0\\times10^4)</span><span class=\"fl-display\">\\simeq5.31\\times10^{-7}\\,\\mathrm{C/m^2}.</span><p>The displacement magnitude also includes the vacuum term <span class=\"fl-inline\">\\epsilon_0E</span>. Including that term would give <span class=\"fl-inline\">7.97\\times10^{-7}\\,\\mathrm{C/m^2}</span> after rounding.</p>"
+  "why": "<p>Multiply the susceptibility and the field by <span class=\"fl-inline\">\\epsilon_0</span>.</p><span class=\"fl-display\">P=(8.85\\times10^{-12})(2.0)(3.0\\times10^4)</span><span class=\"fl-display\">\\simeq5.31\\times10^{-7}\\,\\mathrm{C/m^2}.</span><p>The displacement magnitude also includes the vacuum term <span class=\"fl-inline\">\\epsilon_0E</span>. Including that term would give <span class=\"fl-inline\">7.97\\times10^{-7}\\,\\mathrm{C/m^2}</span> after rounding.</p>",
+  "other": {
+   "A": "<p>This gives <span class=\"fl-inline\">\\epsilon_0 E</span> alone. The susceptibility of two doubles the polarization relative to that value.</p>",
+   "C": "<p>This uses <span class=\"fl-inline\">1+\\chi_e</span> and gives the electric displacement magnitude <span class=\"fl-inline\">D</span>. The polarization excludes the vacuum term.</p>",
+   "D": "<p>Multiplying by susceptibility alone leaves units of volts per meter. The SI conversion also requires <span class=\"fl-inline\">\\epsilon_0</span>.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "A",
