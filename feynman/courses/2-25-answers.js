@@ -4,9 +4,9 @@ Feynman.add('2-25', 'answers', {
   "page": 5,
   "why": "<p>Test the same quantity in a second inertial frame. For a boost along <span class=\"fl-inline\">x</span>, the temporal and longitudinal components must mix in the prescribed way, with the transverse components unchanged.</p><span class=\"fl-display\">A'^0=\\gamma(A^0-\\beta A^1)</span><span class=\"fl-display\">A'^1=\\gamma(A^1-\\beta A^0)</span><p>Knowing four numbers in one frame alone gives no information about this test.</p>",
   "other": {
-   "A": "<p>Four-vector components generally change between frames.</p>",
-   "B": "<p>Any four unrelated numbers can satisfy that description.</p>",
-   "D": "<p>That is insufficient because the time component must mix correctly under boosts.</p>"
+   "A": "<p>A four-position provides a counterexample. Boost an event with <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">t\\ne0</span> along <span class=\"fl-inline\">x</span> to obtain <span class=\"fl-inline\">x'=-\\gamma vt</span>, while the spacetime interval stays fixed.</p>",
+   "B": "<p>The energy and three temperatures measured in a lab also give four numbers. The list alone supplies no transformation law for those entries.</p>",
+   "D": "<p>This only checks rotations. The three spatial components must also mix with the time component under boosts in the prescribed way.</p>"
   }
  },
  "MCQ-02": {
@@ -14,9 +14,9 @@ Feynman.add('2-25', 'answers', {
   "page": 5,
   "why": "<p>Resolve the spatial displacement into components along and across the frame velocity. A pure boost along <span class=\"fl-inline\">x</span> acts in the <span class=\"fl-inline\">ct,x</span> plane. The two axes transverse to it satisfy <span class=\"fl-inline\">y'=y</span> and <span class=\"fl-inline\">z'=z</span>.</p>",
   "other": {
-   "A": "<p>Those are precisely the coordinates that mix.</p>",
-   "B": "<p>Time changes under a nonzero boost.</p>",
-   "C": "<p>That would describe no transformation.</p>"
+   "A": "<p>These are exactly the components that mix. A point fixed at <span class=\"fl-inline\">x=0</span> in the lab moves to <span class=\"fl-inline\">x'=-\\gamma vt</span> on a boosted coordinate grid.</p>",
+   "B": "<p>Although <span class=\"fl-inline\">y'=y</span>, the time coordinate is <span class=\"fl-inline\">ct'=\\gamma(ct-\\beta x)</span>. Simultaneous events at different <span class=\"fl-inline\">x</span> can acquire different times.</p>",
+   "C": "<p>An unchanged interval does not require unchanged coordinates. Pairs of events can have different time and space separations with the same difference of squares.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('2-25', 'answers', {
   "page": 6,
   "why": "<p>Put <span class=\"fl-inline\">\\beta=v/c</span>. The boost leaves the interval invariant only when <span class=\"fl-inline\">\\gamma^2(1-\\beta^2)=1</span>. The positive root gives <span class=\"fl-inline\">\\gamma=1</span> at rest and grows as <span class=\"fl-inline\">v</span> approaches <span class=\"fl-inline\">c</span>.</p>",
   "other": {
-   "B": "<p>The factor <span class=\"fl-inline\">c/v</span> is undefined at rest, where the frames should coincide.</p>",
-   "C": "<p>At <span class=\"fl-inline\">0.8c</span> this gives <span class=\"fl-inline\">\\sqrt{1.64}</span>, whereas interval preservation requires <span class=\"fl-inline\">5/3</span>. It also stays finite as <span class=\"fl-inline\">v</span> approaches <span class=\"fl-inline\">c</span>.</p>",
-   "D": "<p>The square root and reciprocal are missing.</p>"
+   "B": "<p>This would diverge at rest. A zero-speed boost is the identity and must give <span class=\"fl-inline\">\\gamma=1</span>.</p>",
+   "C": "<p>The first correction at low speed looks right, but squaring and multiplying by <span class=\"fl-inline\">1-\\beta^2</span> gives <span class=\"fl-inline\">1-\\beta^4</span>. An exact boost must give one.</p>",
+   "D": "<p>This is <span class=\"fl-inline\">1/\\gamma^2</span>. It tends to zero toward the light speed limit, whereas the time-dilation factor grows.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('2-25', 'answers', {
   "page": 6,
   "why": "<p>Differentiating a four-vector preserves its transformation law if every observer divides by the same increment. The proper time <span class=\"fl-inline\">d\\tau</span> of a massive particle is such an increment. A lab time interval <span class=\"fl-inline\">dt=\\gamma\\,d\\tau</span> depends on the observer.</p>",
   "other": {
-   "A": "<p>It is generally nonzero.</p>",
-   "C": "<p>Time has units and can be combined with <i>c</i>.</p>",
-   "D": "<p>Three-velocity is measurable but frame dependent.</p>"
+   "A": "<p>Both <span class=\"fl-inline\">dt</span> and <span class=\"fl-inline\">d\\tau</span> have units of seconds. What matters is whether every observer uses the same value for the increment.</p>",
+   "C": "<p>A future-directed massive particle advances in time in every inertial frame, even while accelerating. Different observers disagree on the size of that advance.</p>",
+   "D": "<p>The derivative <span class=\"fl-inline\">d\\mathbf x/dt</span> is the ordinary velocity in that frame. Its transformation law includes a change of denominator when the observer changes.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('2-25', 'answers', {
   "page": 7,
   "why": "<p>For a massive particle <span class=\"fl-inline\">dt/d\\tau=\\gamma</span>. Differentiating all four coordinates along the worldline introduces this same factor in both time and space components.</p><span class=\"fl-display\">U^\\mu=\\frac{dx^\\mu}{dt}\\frac{dt}{d\\tau}=\\gamma(c,\\mathbf v)</span>",
   "other": {
-   "B": "<p>The time component cannot vanish for a massive particle.</p>",
-   "C": "<p>This uses coordinate time rather than proper time.</p>",
-   "D": "<p>The components do not share units in SI.</p>"
+   "B": "<p>The spatial derivative must use the same clock as the time derivative. Using <span class=\"fl-inline\">d\\mathbf x/dt</span> rather than <span class=\"fl-inline\">d\\mathbf x/d\\tau</span> loses the spatial factor <span class=\"fl-inline\">\\gamma</span>.</p>",
+   "C": "<p>This is <span class=\"fl-inline\">dx^\\mu/dt</span>. Its square is <span class=\"fl-inline\">c^2-v^2</span>, so it cannot be the normalized four-velocity for observers measuring different speeds.</p>",
+   "D": "<p>The time component is <span class=\"fl-inline\">d(ct)/d\\tau=c\\,dt/d\\tau</span>. Keeping it fixed at <span class=\"fl-inline\">c</span> would fail the rest-frame norm test for a moving particle.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('2-25', 'answers', {
   "page": 7,
   "why": "<p>Lowering the spatial indices changes their signs in the chosen metric. Contract with the original four-velocity and cancel the speed dependence.</p><span class=\"fl-display\">U^\\mu U_\\mu=\\gamma^2(c^2-v^2)=c^2</span><p>The value is the same as in the instantaneous rest frame.</p>",
   "other": {
-   "A": "<p>The invariant cannot depend on frame through gamma.</p>",
-   "B": "<p>Zero applies to null propagation, not massive four-velocity.</p>",
-   "C": "<p>That is frame dependent.</p>"
+   "A": "<p>Both copies of <span class=\"fl-inline\">U</span> supply a factor of <span class=\"fl-inline\">\\gamma</span> in the contraction. The product is <span class=\"fl-inline\">\\gamma^2(c^2-v^2)</span>, where both factors cancel the speed dependence.</p>",
+   "B": "<p>A zero spacetime square characterizes a null direction. A massive particle's four-velocity is timelike and reduces to <span class=\"fl-inline\">(c,\\mathbf0)</span> in its rest frame.</p>",
+   "C": "<p>Compare in the particle's rest frame. The three-speed there vanishes but the time component of the four-velocity is <span class=\"fl-inline\">c</span>, giving a nonzero square.</p>"
   }
  },
  "MCQ-07": {
@@ -64,9 +64,9 @@ Feynman.add('2-25', 'answers', {
   "page": 8,
   "why": "<p>Multiply <span class=\"fl-inline\">U^\\mu=\\gamma(c,\\mathbf v)</span> by the invariant mass. The first entry is <span class=\"fl-inline\">\\gamma mc=E/c</span> and the spatial entries are <span class=\"fl-inline\">\\gamma m\\mathbf v=\\mathbf p</span>. Every entry has units of momentum.</p>",
   "other": {
-   "A": "<p>The spatial entries are dimensionless rather than momentum.</p>",
-   "C": "<p>Three-velocity is not momentum and the transformation is wrong.</p>",
-   "D": "<p>The components have mismatched SI units.</p>"
+   "A": "<p>This omits <span class=\"fl-inline\">\\gamma</span> in the spatial entries. For a fast particle the lab three-momentum is <span class=\"fl-inline\">\\gamma m\\mathbf v</span>.</p>",
+   "C": "<p>The time entry would equal its rest value in every frame. A boost of a resting particle multiplies that component by <span class=\"fl-inline\">\\gamma</span>.</p>",
+   "D": "<p>These entries have common energy units and form the scaled four-vector <span class=\"fl-inline\">cP^\\mu</span>. The definition <span class=\"fl-inline\">mU^\\mu</span> requires momentum units.</p>"
   }
  },
  "MCQ-08": {
@@ -74,9 +74,9 @@ Feynman.add('2-25', 'answers', {
   "page": 8,
   "why": "<p>The invariant square is <span class=\"fl-inline\">P^\\mu P_\\mu=m^2c^2</span>. Subtract the spatial momentum squared from <span class=\"fl-inline\">(E/c)^2</span> and multiply through by <span class=\"fl-inline\">c^2</span>.</p><span class=\"fl-display\">E^2-p^2c^2=m^2c^4</span><p>At zero momentum the positive-energy root is the rest energy.</p>",
   "other": {
-   "A": "<p>The product <span class=\"fl-inline\">(E-pc)(E+pc)</span> is constant. The two factors can each change under a boost.</p>",
-   "B": "<p>Momentum contributes away from the rest frame.</p>",
-   "C": "<p>The spatial sign is wrong.</p>"
+   "A": "<p>The proposed relation would give kinetic energy <span class=\"fl-inline\">pc</span> even for a slow massive particle. At low speed the leading kinetic energy is <span class=\"fl-inline\">p^2/(2m)</span>.</p>",
+   "B": "<p>This applies at rest. In a frame with nonzero <span class=\"fl-inline\">\\mathbf p</span>, the total energy must exceed the rest energy for a massive particle.</p>",
+   "C": "<p>A plus sign would force the energy to decrease as momentum increases. It also fails the massless limit, where a nonzero light pulse has <span class=\"fl-inline\">E=pc</span>.</p>"
   }
  },
  "MCQ-09": {
@@ -84,9 +84,9 @@ Feynman.add('2-25', 'answers', {
   "page": 9,
   "why": "<p>Write the incoming and outgoing totals as four-vectors. Equality of the time components conserves total energy, and equality of the spatial entries conserves momentum separately along <span class=\"fl-inline\">x</span>, <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span>.</p><span class=\"fl-display\">\\sum_{\\rm in}P^\\mu=\\sum_{\\rm out}P^\\mu</span><p>In a collision, kinetic energy can become internal energy while all four equations still hold.</p>",
   "other": {
-   "A": "<p>Rest and interaction energy may matter.</p>",
-   "B": "<p>All vector components and energy are included.</p>",
-   "D": "<p>Time is a coordinate, not a conserved collision quantity.</p>"
+   "A": "<p>In a perfectly inelastic collision some initial kinetic energy becomes internal energy. The total energy, including that internal contribution, still enters the conserved time component.</p>",
+   "B": "<p>A reversal preserves the magnitude of momentum while changing its vector. Conservation in an isolated system requires equality of all three summed spatial components.</p>",
+   "D": "<p>In a reaction producing new particles, the sum of rest masses can increase at the expense of kinetic energy. The conserved time component includes both.</p>"
   }
  },
  "MCQ-10": {
@@ -94,9 +94,9 @@ Feynman.add('2-25', 'answers', {
   "page": 9,
   "why": "<p>Lowering the index on <span class=\"fl-inline\">B</span> with the specified metric changes the signs of the three spatial entries. Contracting with <span class=\"fl-inline\">A^\\mu</span> therefore gives</p><span class=\"fl-display\">A^\\mu B_\\mu=A^0B^0-\\mathbf A\\cdot\\mathbf B .</span><p>The spatial dot product on the right is the ordinary three-dimensional one.</p>",
   "other": {
-   "A": "<p>That is a three-vector cross product.</p>",
-   "B": "<p>That is a Euclidean four-product, not the declared Minkowski product.</p>",
-   "C": "<p>Subtraction of vectors is not a scalar contraction.</p>"
+   "A": "<p>This corresponds to the opposite metric convention. In the given signature a vector with only a nonzero time component has positive square.</p>",
+   "B": "<p>An all-positive Euclidean sum would give a nonzero square to a lightlike displacement with <span class=\"fl-inline\">c|\\Delta t|=|\\Delta\\mathbf x|</span>. The time and space contributions must cancel there.</p>",
+   "C": "<p>This assumes parallel spatial vectors. Their relative angle matters, so the spatial term must contain the factor <span class=\"fl-inline\">\\cos\\theta</span>.</p>"
   }
  },
  "MCQ-11": {

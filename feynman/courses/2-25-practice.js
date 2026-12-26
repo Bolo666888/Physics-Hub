@@ -41,10 +41,10 @@ Feynman.add('2-25', 'practice', {
    "page": 6,
    "prompt": "<p>Why is ordinary coordinate time unsuitable as the denominator of four-velocity?</p>",
    "choices": [
-    "Coordinate time is always zero.",
+    "A time increment has units, so it cannot divide a four-vector.",
     "It is not invariant between inertial frames.",
-    "Time has no units.",
-    "Spatial velocity cannot be measured."
+    "A particle's coordinate time fails to increase whenever its velocity changes.",
+    "Coordinate time cannot be used to differentiate position even in one frame."
    ],
    "section": "1"
   },
@@ -54,9 +54,9 @@ Feynman.add('2-25', 'practice', {
    "prompt": "<p>In SI, which expression is the four-velocity of a massive particle with <span class=\"fl-inline\">x^\\mu=(ct,\\mathbf x)</span> and three-velocity <span class=\"fl-inline\">\\mathbf v</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">U^\\mu=\\gamma(c,\\mathbf v)</span>",
-    "<span class=\"fl-inline\">U^\\mu=(0,\\mathbf v)</span>",
+    "<span class=\"fl-inline\">U^\\mu=(\\gamma c,\\mathbf v)</span>",
     "<span class=\"fl-inline\">U^\\mu=(c,\\mathbf v)</span>",
-    "<span class=\"fl-inline\">U^\\mu=\\gamma(1,\\mathbf v)</span>"
+    "<span class=\"fl-inline\">U^\\mu=(c,\\gamma\\mathbf v)</span>"
    ],
    "section": "1"
   },
@@ -75,12 +75,12 @@ Feynman.add('2-25', 'practice', {
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>Using <span class=\"fl-inline\">x^0=ct</span> in SI, which four quantities form the four-momentum?</p>",
+   "prompt": "<p>For a particle of rest mass <span class=\"fl-inline\">m</span>, total energy <span class=\"fl-inline\">E</span> and three-momentum <span class=\"fl-inline\">\\mathbf p</span> in SI, which entries form <span class=\"fl-inline\">P^\\mu=mU^\\mu</span> with <span class=\"fl-inline\">x^0=ct</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">(E/c,\\mathbf v/c)</span>",
+    "<span class=\"fl-inline\">(E/c,m\\mathbf v)</span>",
     "<span class=\"fl-inline\">(E/c,\\mathbf p)</span>",
-    "<span class=\"fl-inline\">(mc,\\mathbf v)</span>",
-    "<span class=\"fl-inline\">(E,\\mathbf p)</span>"
+    "<span class=\"fl-inline\">(mc,\\mathbf p)</span>",
+    "<span class=\"fl-inline\">(E,c\\mathbf p)</span>"
    ],
    "section": "1"
   },
@@ -104,7 +104,7 @@ Feynman.add('2-25', 'practice', {
     "Only kinetic-energy conservation.",
     "Only momentum magnitude conservation.",
     "Energy conservation and all three momentum-component conservation laws.",
-    "Conservation of coordinate time."
+    "Conservation of the sum of the particles' rest masses and of three-momentum."
    ],
    "section": "1"
   },
@@ -113,9 +113,9 @@ Feynman.add('2-25', 'practice', {
    "page": 8,
    "prompt": "<p>With signature <span class=\"fl-inline\">(+,-,-,-)</span> and four-vectors <span class=\"fl-inline\">A^\\mu=(A^0,\\mathbf A)</span> and <span class=\"fl-inline\">B^\\mu=(B^0,\\mathbf B)</span>, what is <span class=\"fl-inline\">A\\cdot B</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf A\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">-A^0B^0+\\mathbf A\\cdot\\mathbf B</span>",
     "<span class=\"fl-inline\">A^0B^0+\\mathbf A\\cdot\\mathbf B</span>",
-    "<span class=\"fl-inline\">A^0+B^0-\\mathbf A-\\mathbf B</span>",
+    "<span class=\"fl-inline\">A^0B^0-|\\mathbf A|\\,|\\mathbf B|</span>",
     "<span class=\"fl-inline\">A^0B^0-\\mathbf A\\cdot\\mathbf B</span>"
    ],
    "section": "2"
