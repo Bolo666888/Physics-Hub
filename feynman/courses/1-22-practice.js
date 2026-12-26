@@ -207,12 +207,12 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-18",
    "page": 8,
-   "prompt": "<p>Which set with ordinary addition is an abelian group?</p>",
+   "prompt": "<p>Which set forms an abelian group under ordinary addition?</p>",
    "choices": [
     "Positive integers",
     "All integers",
     "Nonzero real numbers only",
-    "<i>2×2</i> singular matrices under multiplication"
+    "All singular real <span class=\"fl-inline\">2\\times2</span> matrices"
    ],
    "section": "3"
   },
@@ -231,12 +231,12 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>Under the operation <i>a∗ b=ab</i> on positive real numbers, what is the identity?</p>",
+   "prompt": "<p>On the positive real numbers define <span class=\"fl-inline\">a*b=ab</span>. Which element is the identity of this operation?</p>",
    "choices": [
-    "<i>0</i>",
-    "<i>-1</i>",
-    "<i>i</i>",
-    "<i>1</i>"
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-1</span>",
+    "<span class=\"fl-inline\">i</span>",
+    "<span class=\"fl-inline\">1</span>"
    ],
    "section": "3"
   },

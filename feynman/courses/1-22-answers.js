@@ -162,27 +162,27 @@ Feynman.add('1-22', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Abstraction extracts laws that can apply to numbers, functions, matrices, and transformations.</p><p><b>Diagnostic connection:</b> A responsible abstraction states which properties are retained and which familiar properties are not assumed.</p>",
+  "why": "<p>A displacement vector and a solution of a homogeneous linear differential equation look very different. Yet each can be added to another of its kind and scaled by a number. A proof using only the vector-space laws applies in both settings. Claims about spatial direction or length require further definitions.</p>",
   "other": {
    "A": "<p>Abstraction preserves selected differences and structures rather than declaring all objects identical.</p>",
-   "B": "<p>Some useful products remain noncommutative.</p>",
+   "B": "<p>Matrix products already give a counterexample. Projecting onto one axis and rotating can give different results when the order is exchanged.</p>",
    "C": "<p>Terminology organizes calculation but does not replace it.</p>"
   }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Integers are closed under addition, have identity zero and additive inverses, associate, and commute.</p><p><b>Diagnostic connection:</b> Verify every axiom with the stated set; one counterexample is enough to reject the classification.</p>",
+  "why": "<p>The sum of two integers is an integer. Zero acts as the identity, and for every integer <span class=\"fl-inline\">n</span> the integer <span class=\"fl-inline\">-n</span> reverses the addition.</p><span class=\"fl-display\">n+0=n,\\qquad n+(-n)=0.</span><p>Addition also obeys associativity and commutativity, giving all the abelian group properties. The positive integers lose zero and the negative inverses.</p>",
   "other": {
    "A": "<p>Positive integers lack additive inverses and an additive identity within the set if zero is excluded.</p>",
    "C": "<p>Nonzero reals are not closed under addition because opposites sum to zero.</p>",
-   "D": "<p>Singular matrices lack multiplicative inverses, and matrix multiplication is not commutative.</p>"
+   "D": "<p>The singular matrices <span class=\"fl-inline\">\\operatorname{diag}(1,0)</span> and <span class=\"fl-inline\">\\operatorname{diag}(0,1)</span> add to the identity matrix, which is invertible. Their sum leaves the set.</p>"
   }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Linearity preserves sums and scalar multiples, while the zero function supplies the additive identity.</p><p><b>Diagnostic connection:</b> \"Vector\" in vector space means an element obeying structural laws, not necessarily a spatial displacement.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">L</span> be the given linear differential operator on a common space of functions. Its zero set contains the zero function. If <span class=\"fl-inline\">L[f]=L[g]=0</span>, then for any constant scalars <span class=\"fl-inline\">a,b</span>,</p><span class=\"fl-display\">L[af+bg]=aL[f]+bL[g]=0.</span><p>This proves closure under linear combinations. The other vector-space laws follow from ordinary pointwise operations on functions, so no geometric arrow is needed.</p>",
   "other": {
    "B": "<p>Products of solutions commonly generate new frequencies and leave the solution set.</p>",
    "C": "<p>Vector-space elements need not be geometric arrows.</p>",
@@ -192,17 +192,17 @@ Feynman.add('1-22', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 8,
-  "why": "<p><i>a∗1=a·1=a</i>.</p><p><b>Diagnostic connection:</b> Identities belong to operations. Renaming multiplication with another symbol does not change its identity.</p>",
+  "why": "<p>An identity <span class=\"fl-inline\">e</span> must leave every allowed input unchanged on both sides of the operation. In particular <span class=\"fl-inline\">2*e=2</span> here means <span class=\"fl-inline\">2e=2</span>, hence <span class=\"fl-inline\">e=1</span>. Substituting back gives <span class=\"fl-inline\">a*1=1*a=a</span> for every positive real <span class=\"fl-inline\">a</span>.</p>",
   "other": {
    "A": "<p>Zero is not in the positive-real set and would annihilate multiplication.</p>",
    "B": "<p>Multiplication by <i>-1</i> changes sign and leaves the set.</p>",
-   "C": "<p>The imaginary unit is not a positive real number.</p>"
+   "C": "<p>The imaginary unit is outside the specified set. Multiplying <span class=\"fl-inline\">1</span> by <span class=\"fl-inline\">i</span> would also fail the identity test.</p>"
   }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Definitions specify the objects and operations from which valid consequences follow.</p><p><b>Diagnostic connection:</b> Before manipulating a new symbol, locate its defining laws and domain rather than importing every familiar arithmetic rule.</p>",
+  "why": "<p>Define a new operation on real numbers by <span class=\"fl-inline\">a\\star b=a+b+1</span>. It has identity <span class=\"fl-inline\">-1</span>, since</p><span class=\"fl-display\">a\\star(-1)=a-1+1=a=(-1)\\star a.</span><p>Using the same star to denote ordinary multiplication would instead give identity <span class=\"fl-inline\">1</span>. The operation rule and its domain determine which manipulations are valid.</p>",
   "other": {
    "A": "<p>Shape and typography do not establish algebraic behavior.</p>",
    "C": "<p>Symbols can denote vectors, functions, matrices, complex numbers, or operations.</p>",
@@ -222,9 +222,9 @@ Feynman.add('1-22', 'answers', {
  "MCQ-23": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Nonlinear equations generate cross terms, so sums of solutions generally fail to remain solutions.</p><p><b>Diagnostic connection:</b> Superposition is powerful precisely because it has hypotheses. Apply it only after classifying the governing equation.</p>",
+  "why": "<p>Test the proposed superposition rule on the nonlinear equation <span class=\"fl-inline\">x'=x^2</span>. On <span class=\"fl-inline\">t&gt;0</span> the function <span class=\"fl-inline\">x=-1/t</span> solves it. Add this solution to itself to get <span class=\"fl-inline\">y=-2/t</span>. Then</p><span class=\"fl-display\">y'=\\frac{2}{t^2},\\qquad y^2=\\frac4{t^2}.</span><p>The sum fails the equation. One counterexample defeats the claim that superposition always survives nonlinear terms.</p>",
   "other": {
-   "B": "<p>This is the standard homogeneous superposition principle.</p>",
+   "B": "<p>For <span class=\"fl-inline\">L[x_1]=L[x_2]=0</span> with <span class=\"fl-inline\">L</span> linear, applying <span class=\"fl-inline\">L</span> to the sum gives <span class=\"fl-inline\">0+0=0</span>.</p>",
    "C": "<p>Constant scaling is also preserved by a homogeneous linear operator.</p>",
    "D": "<p>Preserving addition is part of the definition of linearity.</p>"
   }
