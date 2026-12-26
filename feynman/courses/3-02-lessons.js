@@ -8,7 +8,7 @@ Feynman.add('3-02', 'lessons', [
     "body": "<p>How are the wave and particle viewpoints joined by a complex amplitude whose phase propagates but whose absolute square predicts localized detection statistics?</p>"
    },
    {
-    "body": "<p>For a free particle with definite momentum, use a plane-wave amplitude <i>ψ(</i> <b><i>r</i></b> <i>,t)=A </i><span class=\"fl-inline\">e^{i(\\omega t-\\mathbf{k}\\cdot\\mathbf{r})}</span>. This sign convention pairs <i>E=</i>ℏ<i>ω</i> with momentum <b><i>p</i></b> <i>=</i>ℏ <b><i>k</i></b>; the opposite exponential convention is equivalent if used consistently. A plane wave is not position-normalizable and represents an ideal sharp-momentum limit. Physical localized preparations are wave packets formed by superposing wave vectors.</p>",
+    "body": "<p>Consider a free particle with a definite momentum. Choose the plane-wave phase <span class=\"fl-inline\">\\omega t-\\mathbf k\\cdot\\mathbf r</span>, with <span class=\"fl-inline\">E=\\hbar\\omega</span> and <span class=\"fl-inline\">\\mathbf p=\\hbar\\mathbf k</span>. The opposite phase convention gives the same probabilities when used consistently, including the corresponding changes to the operators.</p><p>A single plane wave has constant density <span class=\"fl-inline\">|A|^2</span> throughout space. A nonzero constant cannot integrate to one over infinite space. Wave packets describe localized preparations by superposing different wave vectors.</p>",
     "heading": "Preparation, assumptions, and notation"
    },
    {
@@ -16,19 +16,19 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>Translation in time changes the phase by <i>ωΔ t</i>, while translation in space changes it by <i>-</i> <b><i>k</i></b> <i>·Δ</i> <b><i>r</i></b>. The constants connecting these phase rates to energy and momentum must have units of action; experiment identifies the constant as ℏ. A single plane wave has constant <i>|ψ|<sup>2</sup></i>, so it carries no localized position prediction. Superpose nearby wave vectors with coefficients <i>a(</i> <b><i>k</i></b> <i>)</i>: constructive phase near one region builds a packet, while cancellation suppresses distant regions. Each component evolves with its own <i>ω(</i> <b><i>k</i></b> <i>)</i>, so dispersion can change packet shape.</p>",
+    "body": "<p>Compare the same plane wave at two events. A time increment advances the phase by <span class=\"fl-inline\">\\omega\\Delta t</span> and a displacement changes it by <span class=\"fl-inline\">-\\mathbf k\\cdot\\Delta\\mathbf r</span>. The measured energy and momentum relations combine them into one dimensionless phase change.</p><span class=\"fl-display\">\\Delta\\phi=\\frac{E\\Delta t-\\mathbf p\\cdot\\Delta\\mathbf r}{\\hbar}.</span><p>Both terms in the numerator have units of action. For a packet in one dimension, absorb the Fourier normalization into the coefficients <span class=\"fl-inline\">a(k)</span> and add the amplitudes.</p><span class=\"fl-display\">\\psi(x,t)=\\int a(k)e^{i[\\omega(k)t-kx]}\\,dk.</span><p>At <span class=\"fl-inline\">t=0</span>, choosing <span class=\"fl-inline\">a(k)=b(k)e^{ikx_0}</span> with <span class=\"fl-inline\">b(k)</span> real and nonnegative lines up the phases at <span class=\"fl-inline\">x_0</span>. Farther away the phases differ, so components can cancel. As time passes, the dependence of <span class=\"fl-inline\">\\omega</span> on <span class=\"fl-inline\">k</span> determines how the packet travels and whether it spreads.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>The \"wave\" is a probability amplitude rather than a continuous division of one particle's mass or charge. Its phase is indispensable when alternatives later recombine, although direct probability at one point uses the absolute square. The particle viewpoint appears in the localized detector event and in the quantum relations tying frequency and wave vector to energy and momentum.</p>",
+    "body": "<p>A localized detector event is predicted statistically by the integral of <span class=\"fl-inline\">|\\psi|^2</span> over the sensitive region. The amplitude describes the possible events for one particle. The detector records its full charge in an ideal capture. Relative phase affects the distribution when alternative amplitudes overlap.</p>",
     "heading": "What we can measure"
    },
    {
-    "body": "<p>Dimensions give <i>[</i>ℏ<i>ω]=energy</i> and <i>[</i>ℏ <i>k]=momentum</i>. A global shift of the entire phase changes no probability. Reversing <b><i>k</i></b> reverses momentum. A packet made narrower in <b><i>r</i></b> must draw from a broader <b><i>k</i></b> distribution.</p>",
+    "body": "<p>A common phase factor cancels in <span class=\"fl-inline\">|\\psi|^2</span>. Reversing <span class=\"fl-inline\">\\mathbf k</span> reverses the momentum. For packets with finite variances, <span class=\"fl-inline\">\\Delta x\\,\\Delta k\\ge1/2</span>. Narrowing the position distribution raises the lower bound on the wave-number spread. A packet that already exceeds this bound can narrow without increasing its actual momentum spread.</p>",
     "heading": "Independent checks"
    },
    {
-    "body": "<p>A nonrelativistic free electron obeys <i>E=p<sup>2</sup>/(2m)</i>; photons and relativistic particles have different dispersion relations. Plane waves are idealizations, and the scalar amplitude omits spin and internal structure.</p>",
+    "body": "<p>For a nonrelativistic free electron, <span class=\"fl-inline\">E=p^2/(2m)</span> gives <span class=\"fl-inline\">\\omega=\\hbar k^2/(2m)</span>. Photons and relativistic particles have different dispersion relations. This scalar amplitude also leaves out spin and internal structure.</p>",
     "heading": "Where the approximation holds"
    },
    {
@@ -50,6 +50,12 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>A single crest satisfies <span class=\"fl-inline\">\\omega t-kx=\\mathrm{constant}</span>, giving <span class=\"fl-inline\">\\omega/k=\\hbar\\bar k/(2m)</span>. For this dispersion relation the phase speed is half the group speed. The packet travels at <span class=\"fl-inline\">\\bar p/m</span>, the particle velocity in the nonrelativistic limit.</p>"
+   },
+   {
+    "heading": "Self-check · Translating a wave packet",
+    "kind": "check",
+    "body": "<p>In the phase convention above, every Fourier coefficient is multiplied by <span class=\"fl-inline\">e^{-ikb}</span>, where <span class=\"fl-inline\">b&gt;0</span>. Does the packet move to the right or left? Does its momentum distribution change?</p>",
+    "answer": "<p>Combine the new factor with the spatial exponential to obtain <span class=\"fl-inline\">e^{-ik(x+b)}</span>. The new wave function at <span class=\"fl-inline\">x</span> equals the old one at <span class=\"fl-inline\">x+b</span>, so its center moves left by <span class=\"fl-inline\">b</span>. The factor has unit magnitude for each <span class=\"fl-inline\">k</span>, leaving the momentum probabilities unchanged.</p>"
    }
   ]
  },
@@ -120,7 +126,7 @@ Feynman.add('3-02', 'lessons', [
     "body": "<p>How does a periodic crystal convert the de Broglie wavelength of a particle into sharply selected scattering directions?</p>"
    },
    {
-    "body": "<p>Treat atoms on parallel lattice planes separated by distance <i>d</i> as coherent scattering centers. An incident particle has wave vector <b><i>k</i></b><i><sub>i</sub></i> and an elastically scattered particle has <i>|</i> <b><i>k</i></b><i><sub>f</sub>|=|</i> <b><i>k</i></b><i><sub>i</sub>|=2π/λ</i>. Contributions from many equivalent planes reinforce only when their phase increments are integer multiples of <i>2π</i>.</p>",
+    "body": "<p>Treat the atoms on parallel lattice planes separated by <span class=\"fl-inline\">d</span> as coherent scattering centers. Elastic scattering changes the direction of the wave vector while preserving its magnitude, <span class=\"fl-inline\">|\\mathbf k_f|=|\\mathbf k_i|=2\\pi/\\lambda</span>. Measure the glancing angle <span class=\"fl-inline\">\\theta</span> from a plane. A large peak requires nearly equal phases for contributions from many equivalent planes.</p>",
     "heading": "Preparation, assumptions, and notation"
    },
    {
@@ -128,7 +134,7 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Central relation"
    },
    {
-    "body": "<p>In the Bragg construction, the ray reflected from the next plane travels an extra distance <i>2dsinθ</i>. Constructive interference requires that path difference to equal <i>nλ</i>. In the reciprocal-lattice description, summing phases <span class=\"fl-inline\">e^{-i\\mathbf{q}\\cdot\\mathbf{R}}</span> over lattice sites produces a large amplitude when momentum transfer <b><i>q</i></b> equals a reciprocal vector <b><i>G</i></b>. The two descriptions are geometrically equivalent for the chosen planes. Finite crystal size broadens the peaks; the basis of atoms inside a unit cell multiplies them by a structure factor.</p>",
+    "body": "<p>The path via the next plane gains <span class=\"fl-inline\">d\\sin\\theta</span> on each leg. Its excess phase is therefore <span class=\"fl-inline\">(2\\pi/\\lambda)2d\\sin\\theta</span>. When this equals <span class=\"fl-inline\">2\\pi n</span>, contributions from successive planes reinforce.</p><p>The same geometry fixes the magnitude of the change in wave vector.</p><span class=\"fl-display\">|\\mathbf q|=2|\\mathbf k_i|\\sin\\theta</span><span class=\"fl-display\">=\\frac{4\\pi}{\\lambda}\\sin\\theta=\\frac{2\\pi n}{d}.</span><p>The last equality holds at a Bragg peak. The phase factors <span class=\"fl-inline\">e^{-i\\mathbf q\\cdot\\mathbf R}</span> at equivalent lattice sites <span class=\"fl-inline\">\\mathbf R</span> then agree for a reciprocal lattice vector <span class=\"fl-inline\">\\mathbf q=\\mathbf G</span>. The particle gains momentum <span class=\"fl-inline\">\\hbar\\mathbf q</span>. Finite crystal size broadens these peaks, and interference among atoms within the cell can suppress an otherwise allowed peak.</p>",
     "heading": "Derivation"
    },
    {
@@ -166,6 +172,12 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The scattering angle in this geometry is <span class=\"fl-inline\">2\\theta</span>. Now the glancing angle changes by only <span class=\"fl-inline\">-0.05^\\circ</span>, so the inferred fractional expansion is about 0.00151, or 0.15 percent. Both the factor of two and the conversion to radians matter.</p>"
+   },
+   {
+    "heading": "Self-check · A missing reflection",
+    "kind": "check",
+    "body": "<p>A candidate plane spacing is <span class=\"fl-inline\">0.20\\,\\mathrm{nm}</span> and the incident wavelength is <span class=\"fl-inline\">0.30\\,\\mathrm{nm}</span>. Which positive orders are geometrically possible? Would a missing first-order peak disprove this spacing?</p>",
+    "answer": "<p>The required sine is <span class=\"fl-inline\">n\\lambda/(2d)=0.75n</span>. Only <span class=\"fl-inline\">n=1</span> is possible, at <span class=\"fl-inline\">\\theta\\simeq48.6^\\circ</span>. Even there the unit cell can give zero net scattering amplitude, so an absent reflection alone cannot rule out the spacing.</p>"
    }
   ]
  },
