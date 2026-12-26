@@ -660,7 +660,7 @@ Feynman.add('1-33', 'practice', {
    "id": "FRQ-09",
    "page": 16,
    "title": "Sequential polarizers",
-   "prompt": "<p>Unpolarized light of intensity <i>160 W m<sup>−2</sup></i> passes ideal polarizers at <i>10°</i>, <i>40°</i>, <i>70°</i>, and <i>100°</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find intensity after the first sheet.</p><p><b>(b)</b> <b>[3 points]</b> Calculate final intensity.</p><p><b>(c)</b> <b>[3 points]</b> State the final polarization direction.</p><p><b>(d)</b> <b>[3 points]</b> Recalculate after removing both middle sheets and explain the contrast.</p>",
+   "prompt": "<p>Unpolarized light of intensity <span class=\"fl-inline\">160\\,\\mathrm{W/m^2}</span> passes through four ideal linear polarizers at <span class=\"fl-inline\">10^\\circ</span>, <span class=\"fl-inline\">40^\\circ</span>, <span class=\"fl-inline\">70^\\circ</span> and <span class=\"fl-inline\">100^\\circ</span>, measured from one reference axis.</p><p><b>(a)</b> <b>[3 points]</b> Find intensity after the first sheet.</p><p><b>(b)</b> <b>[3 points]</b> Calculate final intensity.</p><p><b>(c)</b> <b>[3 points]</b> State the final polarization direction.</p><p><b>(d)</b> <b>[3 points]</b> Recalculate after removing both middle sheets and explain the contrast.</p>",
    "section": "4"
   },
   {
@@ -723,7 +723,7 @@ Feynman.add('1-33', 'practice', {
    "id": "FRQ-18",
    "page": 18,
    "title": "Spin angular momentum",
-   "prompt": "<p>A fully absorbed circularly polarized pulse has <i>U=1.00 mJ</i> and wavelength <i>500 nm</i>.</p><p><b>(a)</b> <b>[3 points]</b> Find frequency and angular frequency.</p><p><b>(b)</b> <b>[3 points]</b> Find photon number.</p><p><b>(c)</b> <b>[3 points]</b> Find total spin angular momentum by two routes.</p><p><b>(d)</b> <b>[3 points]</b> Predict the effect of reversing helicity and explain the linear-polarization limit.</p>",
+   "prompt": "<p>A narrowband circularly polarized pulse of energy <span class=\"fl-inline\">U=1.00\\,\\mathrm{mJ}</span> and vacuum wavelength <span class=\"fl-inline\">500\\,\\mathrm{nm}</span> is fully absorbed at normal incidence. Consider the spin component along the beam axis.</p><p><b>(a)</b> <b>[3 points]</b> Find frequency and angular frequency.</p><p><b>(b)</b> <b>[3 points]</b> Find photon number.</p><p><b>(c)</b> <b>[3 points]</b> Find total spin angular momentum by two routes.</p><p><b>(d)</b> <b>[3 points]</b> Predict the effect of reversing helicity and explain the linear-polarization limit.</p>",
    "section": "7"
   },
   {
