@@ -252,7 +252,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Since <i>W=mg</i>, mass is <i>W/g</i>. Therefore <i>K=½(W/g)v<sup>2</sup>=Wv<sup>2</sup>/(2g)</i>.</p><p><b>Diagnostic note.</b> Weight is a force and depends on the local gravitational field; mass is the inertial quantity in kinetic energy. The alternative formula is useful only when <i>W</i> and <i>g</i> refer to the same location.</p>",
+  "why": "<p>The symbol <span class=\"fl-inline\">W</span> denotes weight, a force. Recover the inertial mass by dividing this weight by the gravitational acceleration measured at the same place.</p><span class=\"fl-display\">W=mg,\\qquad m=\\frac{W}{g}</span><span class=\"fl-display\">K=\\tfrac12mv^2=\\frac{Wv^2}{2g}.</span><p>Taking the object to weaker gravity changes <span class=\"fl-inline\">W</span> and <span class=\"fl-inline\">g</span> in the same proportion. Its kinetic energy at a specified speed is unchanged.</p>",
   "other": {
    "A": "<p>Replacing mass by <i>W/g</i> in <i>½mv<sup>2</sup></i> must retain <i>v<sup>2</sup></i>; this expression has only one power of speed and wrong dimensions.</p>",
    "C": "<p>Multiplying by <i>g</i> rather than dividing treats weight as though it were mass and introduces extra acceleration dimensions.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Using <i>K=p<sup>2</sup>/(2m)</i> for equal nonrelativistic momentum, multiplying mass by four divides kinetic energy by four. Thus object 1 has one fourth object 2's kinetic energy.</p><p><b>Diagnostic note.</b> This comparison separates a vector conserved quantity from an energy scalar. For fixed <i>p</i>, the more massive object moves more slowly and carries less Newtonian kinetic energy.</p>",
+  "why": "<p>The comparison holds momentum magnitude fixed. Solve <span class=\"fl-inline\">p=mv</span> for speed and substitute into the energy.</p><span class=\"fl-display\">K=\\frac12m\\left(\\frac p m\\right)^2=\\frac{p^2}{2m}</span><span class=\"fl-display\">\\frac{K_1}{K_2}=\\frac{m_2}{m_1}=\\frac14.</span><p>The heavier object travels at one quarter the speed. Its fourfold mass increase compensates only part of the sixteenfold reduction in speed squared.</p>",
   "other": {
    "B": "<p>This would be true for equal speeds, because <i>K</i> then scales with mass, but the problem specifies equal momentum instead.</p>",
    "C": "<p>Equal momentum does not imply equal kinetic energy when masses differ; momentum and kinetic energy encode velocity differently.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-28": {
   "answer": "D",
   "page": 11,
-  "why": "<p>At the top, <i>K<sub>f</sub>=0</i>. Thus <i>½mv<sub>i</sub><sup>2</sup>=mgΔ h</i>, giving <i>Δ h=14.0<sup>2</sup>/(2×9.80)=10.0 m</i>.</p><p><b>Diagnostic note.</b> Mass cancels, and the answer has length units. The actual height would be lower with air resistance because some initial kinetic energy would enter air motion and internal energy.</p>",
+  "why": "<p>At the highest point the vertical velocity has fallen to zero. The launch is purely vertical, so all the initial kinetic energy has become gravitational potential energy.</p><span class=\"fl-display\">\\tfrac12mv_i^2=mg\\Delta h</span><span class=\"fl-display\">\\Delta h=\\frac{(14.0\\,\\mathrm{m/s})^2}{2(9.80\\,\\mathrm{m/s^2})}=10.0\\,\\mathrm m.</span><p>Mass cancels. Drag would leave less energy available for the rise, lowering this height.</p>",
   "other": {
    "A": "<p><i>5.00 m</i> results from introducing an extra factor of two in the denominator.</p>",
    "B": "<p><i>7.00 m</i> treats the numerical speed as though dividing by two directly produced a distance.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-29": {
   "answer": "C",
   "page": 12,
-  "why": "<p>In the train frame <i>v=0</i>, so <i>K=0</i>. In the ground frame, <i>K=½(2.0)(20)<sup>2</sup>=400 J</i>.</p><p><b>Diagnostic note.</b> Kinetic energy is frame-dependent. There is no contradiction because a complete work-energy ledger, including the train or agents that change motion, must be evaluated consistently in the same frame.</p>",
+  "why": "<p>The suitcase travels with the train. In the train frame the speed to square is zero, giving <span class=\"fl-inline\">K_{\\rm train}=0</span>. On the ground the suitcase passes at the train speed, so</p><span class=\"fl-display\">K_{\\rm ground}=\\tfrac12(2.0\\,\\mathrm{kg})(20\\,\\mathrm{m/s})^2</span><span class=\"fl-display\">=400\\,\\mathrm J.</span><p>The two values describe the same motion relative to different observers. A work and energy calculation must use one observer's velocities and displacements throughout.</p>",
   "other": {
    "A": "<p>This reverses the frames. The suitcase is at rest relative to the train but moves relative to the ground.</p>",
    "B": "<p>These values use speed without squaring it and therefore do not follow <i>K=½mv<sup>2</sup></i>.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-30": {
   "answer": "A",
   "page": 12,
-  "why": "<p>At speeds that are a substantial fraction of <i>c</i>, relativistic kinetic energy must replace the Newtonian approximation <i>½mv<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> The formula is an approximation with a domain, not a universal definition. In the low-speed limit, the relativistic expression reduces to <i>½mv<sup>2</sup></i>, preserving the classical chapter's results.</p>",
+  "why": "<p>For a particle of rest mass <span class=\"fl-inline\">m</span>, the relativistic kinetic energy is</p><span class=\"fl-display\">K=(\\gamma-1)mc^2,\\qquad</span><span class=\"fl-display\">\\gamma=\\frac{1}{\\sqrt{1-v^2/c^2}}.</span><p>At low speed <span class=\"fl-inline\">\\gamma-1\\simeq v^2/(2c^2)</span> and the Newtonian expression follows. At <span class=\"fl-inline\">v=0.8c</span>, however, the relativistic value is <span class=\"fl-inline\">(2/3)mc^2</span> while the Newtonian calculation gives only <span class=\"fl-inline\">0.32mc^2</span>.</p>",
   "other": {
    "B": "<p>Squaring velocity removes its sign, so motion in a negative coordinate direction still has positive Newtonian kinetic energy.</p>",
    "C": "<p>A changing height may exchange gravitational and kinetic energy, but it does not by itself invalidate the Newtonian expression.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 12,
-  "why": "<p><i>U<sub>s</sub>=½kx<sup>2</sup>=½(200)(0.150)<sup>2</sup>=2.25 J</i>.</p><p><b>Diagnostic note.</b> Spring force rises from zero to <i>kx</i>, so its average during ideal compression is <i>kx/2</i>. That geometric fact explains the one-half factor in the stored energy.</p>",
+  "why": "<p>The compressing force starts at zero and grows linearly to <span class=\"fl-inline\">kx=(200)(0.150)=30.0\\,\\mathrm N</span>. The area under the force curve is a triangle with mean height <span class=\"fl-inline\">15.0\\,\\mathrm N</span>.</p><span class=\"fl-display\">U_s=\\tfrac12kx^2</span><span class=\"fl-display\">=(15.0\\,\\mathrm N)(0.150\\,\\mathrm m)=2.25\\,\\mathrm J.</span><p>Using the final force over the entire displacement would count twice the work.</p>",
   "other": {
    "A": "<p><i>1.50 J</i> results from an incomplete multiplication and does not equal the area under the spring's force-displacement line.</p>",
    "C": "<p><i>3.00 J</i> resembles <i>kx/10</i> and misses the quadratic displacement dependence.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 12,
-  "why": "<p><i>U<sub>s,f</sub>/U<sub>s,i</sub>=(2x)<sup>2</sup>/x<sup>2</sup>=4</i>, provided the spring remains in its linear elastic range.</p><p><b>Diagnostic note.</b> The domain condition matters. If the spring is permanently deformed or its force-displacement graph is nonlinear, energy must be obtained from the actual work curve rather than <i>½kx<sup>2</sup></i>.</p>",
+  "why": "<p>Doubling compression doubles both the base of the force–displacement triangle and its height <span class=\"fl-inline\">kx</span>. The stored energy scales as the product.</p><span class=\"fl-display\">\\frac{U_s(2x)}{U_s(x)}=\\frac{k(2x)^2/2}{kx^2/2}=4.</span><p>This requires the larger compression to stay inside the linear range. For a nonlinear elastic spring the area under the measured force curve would determine the energy.</p>",
   "other": {
    "A": "<p>Doubling would apply to a quantity linear in compression, such as the spring-force magnitude <i>kx</i>, not the stored energy.</p>",
    "B": "<p>No cubic or additive factor produces three under the Hooke's-law energy formula.</p>",
@@ -322,7 +322,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 13,
-  "why": "<p>For the cart-plus-spring system with no dissipation, <i>K+U<sub>s</sub></i> is constant. As compression decreases, the loss of <i>U<sub>s</sub></i> equals the cart's kinetic-energy gain.</p><p><b>Diagnostic note.</b> Energy and momentum bookkeeping can require different attention to system choice. Energy conversion can be described cleanly here even though the cart's individual momentum changes during launch.</p>",
+  "why": "<p>For a massless spring with a fixed support, the support does no work. On the level track gravity also does no work. When the compression falls from <span class=\"fl-inline\">x_i</span> to <span class=\"fl-inline\">x_f</span>, energy conservation gives</p><span class=\"fl-display\">K_f-K_i=\\tfrac12k(x_i^2-x_f^2).</span><p>The right side is positive and equals the spring's loss of elastic energy. The force on the cart changes its momentum even as the combined energy stays constant.</p>",
   "other": {
    "B": "<p>Both cannot decrease in an isolated ideal system unless another storage term increases or energy crosses the boundary.</p>",
    "C": "<p>The track is level, so gravitational potential energy does not change. The conversion is directly between elastic storage and motion.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Rough contact randomizes organized motion into microscopic motion, deformation, and lattice vibration, increasing the block-surface system's internal energy.</p><p><b>Diagnostic note.</b> If the system were the block alone, part of the same process could appear as energy transferred out through contact. Including both interacting surfaces makes the internal-energy increase explicit.</p>",
+  "why": "<p>Rough contact excites microscopic vibrations and deformation in both materials. For the combined system on a level surface, assume that these are the only appreciable changes besides the block's slowing.</p><span class=\"fl-display\">\\Delta K+\\Delta E_{\\rm internal}=0</span><span class=\"fl-display\">\\Delta E_{\\rm internal}=K_i.</span><p>With the surface outside the chosen system, some of this energy would cross the block's boundary. Including the surface puts that energy inside the final total.</p>",
   "other": {
    "A": "<p>Kinetic energy is never made negative by reversing or stopping motion because it depends on squared speed.</p>",
    "B": "<p>The surface is horizontal, so no relevant gravitational height change accounts for the kinetic-energy decrease.</p>",

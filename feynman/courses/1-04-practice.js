@@ -303,19 +303,19 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>An object's weight is <i>W</i> in a region where gravitational acceleration is <i>g</i>. Which expression gives its Newtonian translational kinetic energy at speed <i>v</i>?</p>",
+   "prompt": "<p>An object weighs <span class=\"fl-inline\">W</span> in a region with gravitational acceleration of magnitude <span class=\"fl-inline\">g&gt;0</span>. Which expression gives its Newtonian translational kinetic energy at speed <span class=\"fl-inline\">v</span>?</p>",
    "choices": [
-    "<i>Wv/(2g)</i>",
-    "<i>Wv<sup>2</sup>/(2g)</i>",
-    "<i>Wgv<sup>2</sup>/2</i>",
-    "<i>2Wg/v<sup>2</sup></i>"
+    "<span class=\"fl-inline\">Wv/(2g)</span>",
+    "<span class=\"fl-inline\">Wv^2/(2g)</span>",
+    "<span class=\"fl-inline\">Wgv^2/2</span>",
+    "<span class=\"fl-inline\">2Wg/v^2</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Two nonrelativistic objects have equal momentum magnitude. Object 1 has four times the mass of object 2. How do their kinetic energies compare?</p>",
+   "prompt": "<p>Two nonrelativistic objects have the same nonzero momentum magnitude. Object 1 has four times the mass of object 2. How do their kinetic energies compare?</p>",
    "choices": [
     "Object 1 has one fourth the kinetic energy of object 2.",
     "Object 1 has four times the kinetic energy of object 2.",
@@ -327,7 +327,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>A ball is launched straight upward at <i>14.0 m s<sup>−1</sup></i>. Ignoring air resistance, how far above the launch point does it rise?</p>",
+   "prompt": "<p>A ball is launched straight upward at <span class=\"fl-inline\">14.0\\,\\mathrm{m/s}</span>. With <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span> and negligible air resistance, how far above the launch point does it rise?</p>",
    "choices": [
     "<i>5.00 m</i>",
     "<i>7.00 m</i>",
@@ -351,7 +351,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>When is <i>K=½mv<sup>2</sup></i> not an adequate expression for a particle's kinetic energy?</p>",
+   "prompt": "<p>When does the Newtonian expression <span class=\"fl-inline\">K=\\tfrac12mv^2</span> become a poor approximation for a massive particle?</p>",
    "choices": [
     "When its speed is a substantial fraction of the speed of light",
     "Whenever its velocity points in a negative coordinate direction",
@@ -363,7 +363,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>A spring with <i>k=200 N m<sup>−1</sup></i> is compressed <i>0.150 m</i> from equilibrium. How much elastic potential energy is stored?</p>",
+   "prompt": "<p>An ideal spring with <span class=\"fl-inline\">k=200\\,\\mathrm{N/m}</span> is compressed <span class=\"fl-inline\">0.150\\,\\mathrm m</span> from its natural length. How much elastic energy is stored?</p>",
    "choices": [
     "<i>1.50 J</i>",
     "<i>2.25 J</i>",
