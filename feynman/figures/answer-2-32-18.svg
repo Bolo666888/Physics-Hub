@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="547" viewBox="0 0 720 547" role="img" aria-labelledby="title description">
+<title id="title">When the dc conductivity estimate fails</title>
+<desc id="description">The ratio of conduction current magnitude to vacuum displacement current decreases with frequency. The Drude curve turns down near ten to the fourteenth per second and crosses unity close to ten to the sixteenth. A constant conductivity extrapolation reaches unity much later.</desc>
+<rect x="1" y="1" width="718" height="545" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="362" y="47" fill="#eff5ff" font-size="30" text-anchor="middle" font-weight="665">Conduction vs. displacement current</text>
+<text x="108" y="91" fill="#b5c8df" font-size="24" text-anchor="start" font-weight="550">Magnitude ratio</text>
+<path d="M407 84L448 84" fill="none" stroke="#ffbe78" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="464" y="92" fill="#ffbe78" font-size="23" text-anchor="start" font-weight="550">Constant σ</text>
+<path d="M407 120L448 120" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<text x="464" y="128" fill="#6ee3d2" font-size="23" text-anchor="start" font-weight="550">Drude model</text>
+<path d="M112 157L640 157" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="94" y="165" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">10⁸</text>
+<path d="M112 261L640 261" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="94" y="269" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">10⁴</text>
+<path d="M112 365L640 365" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<text x="94" y="373" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">1</text>
+<path d="M112 469L640 469" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="94" y="477" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">10⁻⁴</text>
+<path d="M112 152L112 473" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="112" y="502" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">10¹⁰</text>
+<path d="M244 152L244 473" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="244" y="502" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">10¹²</text>
+<path d="M376 152L376 473" fill="none" stroke="#b5c8df" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="376" y="502" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">10¹⁴</text>
+<path d="M508 152L508 473" fill="none" stroke="#b5c8df" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="508" y="502" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">10¹⁶</text>
+<path d="M640 152L640 473" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="640" y="502" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">10¹⁸</text>
+<text x="379" y="534" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Angular frequency (s⁻¹)</text>
+<path d="M112 157L115.3 158.3L118.6 159.6L121.9 160.9L125.2 162.2L128.5 163.5L131.8 164.8L135.1 166.1L138.4 167.4L141.7 168.7L145 170L148.3 171.3L151.6 172.6L154.9 173.9L158.2 175.2L161.5 176.5L164.8 177.8L168.1 179.1L171.4 180.4L174.7 181.7L178 183L181.3 184.3L184.6 185.6L187.9 186.9L191.2 188.2L194.5 189.5L197.8 190.8L201.1 192.1L204.4 193.4L207.7 194.7L211 196L214.3 197.3L217.6 198.6L220.9 199.9L224.2 201.2L227.5 202.5L230.8 203.8L234.1 205.1L237.4 206.4L240.7 207.7L244 209L247.3 210.3L250.6 211.6L253.9 212.9L257.2 214.2L260.5 215.5L263.8 216.8L267.1 218.1L270.4 219.4L273.7 220.7L277 222.01L280.3 223.31L283.6 224.61L286.9 225.91L290.2 227.21L293.5 228.52L296.8 229.82L300.1 231.13L303.4 232.44L306.7 233.74L310 235.06L313.3 236.37L316.6 237.69L319.9 239.01L323.2 240.34L326.5 241.68L329.8 243.02L333.1 244.38L336.4 245.75L339.7 247.13L343 248.54L346.3 249.97L349.6 251.43L352.9 252.93L356.2 254.47L359.5 256.05L362.8 257.69L366.1 259.39L369.4 261.16L372.7 263L376 264.91L379.3 266.9L382.6 268.96L385.9 271.09L389.2 273.29L392.5 275.55L395.8 277.87L399.1 280.23L402.4 282.63L405.7 285.07L409 287.54L412.3 290.03L415.6 292.55L418.9 295.08L422.2 297.62L425.5 300.18L428.8 302.74L432.1 305.31L435.4 307.89L438.7 310.47L442 313.06L445.3 315.64L448.6 318.24L451.9 320.83L455.2 323.42L458.5 326.02L461.8 328.61L465.1 331.21L468.4 333.81L471.7 336.41L475 339.01L478.3 341.6L481.6 344.2L484.9 346.8L488.2 349.4L491.5 352L494.8 354.6L498.1 357.2L501.4 359.8L504.7 362.4L508 365L511.3 367.6L514.6 370.2L517.9 372.8L521.2 375.4L524.5 378L527.8 380.6L531.1 383.2L534.4 385.8L537.7 388.4L541 391L544.3 393.6L547.6 396.2L550.9 398.8L554.2 401.4L557.5 404L560.8 406.6L564.1 409.2L567.4 411.8L570.7 414.4L574 417L577.3 419.6L580.6 422.2L583.9 424.8L587.2 427.4L590.5 430L593.8 432.6L597.1 435.2L600.4 437.8L603.7 440.4L607 443L610.3 445.6L613.6 448.2L616.9 450.8L620.2 453.4L623.5 456L626.8 458.6L630.1 461.2L633.4 463.8L636.7 466.4L640 469" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M112 157L640 365" fill="none" stroke="#ffbe78" stroke-width="4" stroke-dasharray="10 9"/>
+<circle cx="508" cy="365" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="640" cy="365" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="355" y="197" fill="#eff5ff" font-size="28" text-anchor="end" font-weight="550">γ</text>
+<text x="489" y="197" fill="#eff5ff" font-size="27" text-anchor="end" font-weight="550">ω</text>
+<text x="492" y="204" fill="#eff5ff" font-size="18" text-anchor="start" font-weight="550">p</text>
+</g>
+</svg>
