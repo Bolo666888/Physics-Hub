@@ -162,42 +162,82 @@ Feynman.add('2-10', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Start with <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span> and insert the linear isotropic law. The result is <span class=\"fl-inline\">\\mathbf D=\\epsilon_0(1+\\chi_e)\\mathbf E</span>. Comparing with <span class=\"fl-inline\">\\epsilon_0\\kappa\\mathbf E</span> gives <span class=\"fl-inline\">\\kappa=1+\\chi_e</span>. For vacuum <span class=\"fl-inline\">\\chi_e=0</span> and <span class=\"fl-inline\">\\kappa=1</span>.</p>"
+  "why": "<p>Start with <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span> and insert the linear isotropic law. The result is <span class=\"fl-inline\">\\mathbf D=\\epsilon_0(1+\\chi_e)\\mathbf E</span>. Comparing with <span class=\"fl-inline\">\\epsilon_0\\kappa\\mathbf E</span> gives <span class=\"fl-inline\">\\kappa=1+\\chi_e</span>. For vacuum <span class=\"fl-inline\">\\chi_e=0</span> and <span class=\"fl-inline\">\\kappa=1</span>.</p>",
+  "other": {
+   "B": "<p>In the vacuum limit <span class=\"fl-inline\">\\chi_e=0</span> this predicts <span class=\"fl-inline\">-1</span>. The vacuum contribution to relative permittivity is positive.</p>",
+   "C": "<p>This diverges as the polarization response tends to zero. The relative permittivity must approach one in that limit.</p>",
+   "D": "<p>This is the coefficient multiplying <span class=\"fl-inline\">\\mathbf E</span> in the polarization law. It has units of permittivity, while <span class=\"fl-inline\">\\kappa</span> is dimensionless.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The relative permittivity includes a vacuum contribution of one. Therefore <span class=\"fl-inline\">\\chi_e=\\kappa-1=3.5</span>. The polarization is <span class=\"fl-inline\">3.5\\epsilon_0\\mathbf E</span> while the displacement is <span class=\"fl-inline\">4.5\\epsilon_0\\mathbf E</span>.</p>"
+  "why": "<p>The relative permittivity includes a vacuum contribution of one. Therefore <span class=\"fl-inline\">\\chi_e=\\kappa-1=3.5</span>. The polarization is <span class=\"fl-inline\">3.5\\epsilon_0\\mathbf E</span> while the displacement is <span class=\"fl-inline\">4.5\\epsilon_0\\mathbf E</span>.</p>",
+  "other": {
+   "B": "<p>This adds another vacuum contribution to a quantity that already includes it.</p>",
+   "C": "<p>Taking the whole relative permittivity as susceptibility would count the vacuum contribution as material polarization.</p>",
+   "D": "<p>A reciprocal enters the voltage reduction at fixed charge. Susceptibility is the excess of <span class=\"fl-inline\">\\kappa</span> over unity.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The macroscopic field averages over many molecules. The field acting on one molecule depends on the positions and orientations of nearby dipoles as well as the more distant sources. Local variations can survive at a molecular site even when the averaged field is smooth.</p>"
+  "why": "<p>The macroscopic field averages over many molecules. The field acting on one molecule depends on the positions and orientations of nearby dipoles as well as the more distant sources. Local variations can survive at a molecular site even when the averaged field is smooth.</p>",
+  "other": {
+   "A": "<p>Maxwell's equations can be averaged over a volume containing many molecules. The result describes a macroscopic field.</p>",
+   "B": "<p>Both fields are measured in volts per meter. Their spatial resolution differs.</p>",
+   "D": "<p>The charges in neighboring polarized molecules also produce electric fields, even if each molecule is neutral overall.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 14,
-  "why": "<p>With number density <span class=\"fl-inline\">n</span> and polarizability <span class=\"fl-inline\">\\alpha</span>, the molecular model gives <span class=\"fl-inline\">P=n\\alpha E_{\\rm loc}</span> for aligned fields. If <span class=\"fl-inline\">E_{\\rm loc}=1.20E</span>, divide by <span class=\"fl-inline\">\\epsilon_0 E</span> to find <span class=\"fl-inline\">\\chi_e=1.20n\\alpha/\\epsilon_0</span>. Macroscopic field equations are consistent with a local-field correction.</p>"
+  "why": "<p>With number density <span class=\"fl-inline\">n</span> and polarizability <span class=\"fl-inline\">\\alpha</span>, the molecular model gives <span class=\"fl-inline\">P=n\\alpha E_{\\rm loc}</span> for aligned fields. If <span class=\"fl-inline\">E_{\\rm loc}=1.20E</span>, divide by <span class=\"fl-inline\">\\epsilon_0 E</span> to find <span class=\"fl-inline\">\\chi_e=1.20n\\alpha/\\epsilon_0</span>. Macroscopic field equations are consistent with a local-field correction.</p>",
+  "other": {
+   "A": "<p>This sets the local field equal to the macroscopic field, omitting the given twenty percent enhancement.</p>",
+   "C": "<p>The molecular moment grows with the local field. The enhancement multiplies the moment at fixed macroscopic field.</p>",
+   "D": "<p>Adding one to susceptibility gives the model's relative permittivity. The question asks for the material contribution alone.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 14,
-  "why": "<p>A volume element with more dipole moment directed out of it than into it has an uncompensated negative end of the dipole distribution inside. The total bound charge in a volume away from interfaces is <span class=\"fl-inline\">-\\oint\\mathbf P\\cdot d\\mathbf a</span>. Applying the divergence theorem gives <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span>.</p>"
+  "why": "<p>A volume element with more dipole moment directed out of it than into it has an uncompensated negative end of the dipole distribution inside. The total bound charge in a volume away from interfaces is <span class=\"fl-inline\">-\\oint\\mathbf P\\cdot d\\mathbf a</span>. Applying the divergence theorem gives <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span>.</p>",
+  "other": {
+   "A": "<p>Where dipoles point outward with positive divergence, negative ends are left behind. The sign of the bound charge is negative there.</p>",
+   "B": "<p>Curl is a vector describing local circulation. A volume charge density is a scalar obtained from the net outward flux.</p>",
+   "D": "<p>Even a large uniform polarization gives zero bulk bound charge. A squared magnitude would predict a positive charge throughout.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Only the <span class=\"fl-inline\">x</span> component varies, so <span class=\"fl-inline\">\\nabla\\cdot\\mathbf P=dP_x/dx=-P_0/L</span>. The leading minus sign in the bound-charge law makes the bulk density positive. Its units are charge per area divided by length.</p>"
+  "why": "<p>Only the <span class=\"fl-inline\">x</span> component varies, so <span class=\"fl-inline\">\\nabla\\cdot\\mathbf P=dP_x/dx=-P_0/L</span>. The leading minus sign in the bound-charge law makes the bulk density positive. Its units are charge per area divided by length.</p>",
+  "other": {
+   "A": "<p>This is the divergence itself. Bound volume charge carries the opposite sign.</p>",
+   "B": "<p>The direction is uniform, but the magnitude decreases with <span class=\"fl-inline\">x</span>, producing nonzero divergence.</p>",
+   "D": "<p>A linear function has constant slope. The derivative of <span class=\"fl-inline\">1-x/L</span> leaves no factor of <span class=\"fl-inline\">x</span>.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 16,
-  "why": "<p>At the boundary with vacuum, the component of the polarization along the outward normal counts the uncovered ends of dipoles per unit area. Reversing the polarization reverses the bound charge. Purely tangential polarization gives zero surface density.</p>"
+  "why": "<p>At the boundary with vacuum, the component of the polarization along the outward normal counts the uncovered ends of dipoles per unit area. Reversing the polarization reverses the bound charge. Purely tangential polarization gives zero surface density.</p>",
+  "other": {
+   "B": "<p>This describes just the case of polarization directly inward. An outward component exposes positive ends of the dipoles.</p>",
+   "C": "<p>The cross product gives a vector and vanishes for normal polarization, precisely where the magnitude of the surface charge is largest.</p>",
+   "D": "<p>A tangential electric field can be present even when the polarization has no normal component. The field magnitude alone cannot determine the signed charge.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 16,
-  "why": "<p>The projection is <span class=\"fl-inline\">\\sigma_b=P\\cos\\theta</span>. Here <span class=\"fl-inline\">\\cos60^\\circ=1/2</span>, so the patch carries positive charge of density <span class=\"fl-inline\">P/2</span>. An opposite face with reversed normal would have density <span class=\"fl-inline\">-P/2</span>.</p>"
+  "why": "<p>The projection is <span class=\"fl-inline\">\\sigma_b=P\\cos\\theta</span>. Here <span class=\"fl-inline\">\\cos60^\\circ=1/2</span>, so the patch carries positive charge of density <span class=\"fl-inline\">P/2</span>. An opposite face with reversed normal would have density <span class=\"fl-inline\">-P/2</span>.</p>",
+  "other": {
+   "B": "<p>This would require the polarization to point directly into the body at <span class=\"fl-inline\">180^\\circ</span> to the outward normal.</p>",
+   "C": "<p>The angle with the outward normal is acute, so the projection must be positive.</p>",
+   "D": "<p>This is the tangential component <span class=\"fl-inline\">P\\sin60^\\circ</span>. Only the normal projection contributes to bound charge.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
