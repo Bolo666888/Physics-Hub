@@ -49,7 +49,7 @@ Feynman.add('3-02', 'lessons', [
     "body": "<p>Compare the speed of a constant-phase crest of one component at <span class=\"fl-inline\">k=\\bar k</span> with the beat speed. Which speed agrees with the usual particle velocity?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>A single crest satisfies <span class=\"fl-inline\">\\omega t-kx=\\mathrm{constant}</span>, giving <span class=\"fl-inline\">\\omega/k=\\hbar\\bar k/(2m)</span>. For this dispersion relation the phase speed is half the group speed. The packet travels at <span class=\"fl-inline\">\\bar p/m</span>, the particle velocity in the nonrelativistic limit.</p>"
+    "answer": "<p>A crest of a single component keeps <span class=\"fl-inline\">kx-\\omega t</span> constant. The beats instead keep the phase difference of the two components fixed. With <span class=\"fl-inline\">\\omega(k)=\\hbar k^2/(2m)</span> and <span class=\"fl-inline\">\\bar k=(k_1+k_2)/2</span>,</p><span class=\"fl-display\">v_{\\rm phase}=\\frac{\\omega(\\bar k)}{\\bar k}=\\frac{\\hbar\\bar k}{2m},</span><span class=\"fl-display\">v_{\\rm beat}=\\frac{\\omega_2-\\omega_1}{k_2-k_1}=\\frac{\\hbar(k_2+k_1)}{2m}=\\frac{\\bar p}{m}.</span><p>The beat speed is the particle velocity in this nonrelativistic model. A single crest at the mean wave number moves at half that speed.</p>"
    },
    {
     "heading": "Self-check · Translating a wave packet",
@@ -188,7 +188,7 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Self-check · A missing reflection",
     "kind": "check",
     "body": "<p>A candidate plane spacing is <span class=\"fl-inline\">0.20\\,\\mathrm{nm}</span> and the incident wavelength is <span class=\"fl-inline\">0.30\\,\\mathrm{nm}</span>. Which positive orders are geometrically possible? Would a missing first-order peak disprove this spacing?</p>",
-    "answer": "<p>The required sine is <span class=\"fl-inline\">n\\lambda/(2d)=0.75n</span>. Only <span class=\"fl-inline\">n=1</span> is possible, at <span class=\"fl-inline\">\\theta\\simeq48.6^\\circ</span>. Even there the unit cell can give zero net scattering amplitude, so an absent reflection alone cannot rule out the spacing.</p>"
+    "answer": "<p>The path difference between adjacent reflecting planes is <span class=\"fl-inline\">2d\\sin\\theta</span>. For constructive interference it must equal <span class=\"fl-inline\">n\\lambda</span>. Hence</p><span class=\"fl-display\">\\sin\\theta=\\frac{n(0.30\\,\\mathrm{nm})}{2(0.20\\,\\mathrm{nm})}=0.75n.</span><p>Only <span class=\"fl-inline\">n=1</span> is possible among positive integers, giving <span class=\"fl-inline\">\\theta\\simeq48.6^\\circ</span>. At <span class=\"fl-inline\">n=2</span> the required sine is already <span class=\"fl-inline\">1.5</span>. A unit cell can give zero net scattering amplitude even at an allowed angle, so a missing first-order peak cannot by itself exclude the spacing.</p>"
    }
   ]
  },
@@ -316,7 +316,7 @@ Feynman.add('3-02', 'lessons', [
     "heading": "Self-check · Two lines ending on the same level",
     "kind": "check",
     "body": "<p>Two transitions to the ground state emit photons of <span class=\"fl-inline\">3.1</span> and <span class=\"fl-inline\">2.2\\,\\mathrm{eV}</span>. What photon energy would connect the two upper levels if that transition were allowed? Why does summing the two measured photon energies fail here?</p>",
-    "answer": "<p>Starting at the higher level, go down to the ground and then back up to the intermediate level. The signed changes are <span class=\"fl-inline\">-3.1</span> and <span class=\"fl-inline\">+2.2\\,\\mathrm{eV}</span>, for a net change of <span class=\"fl-inline\">-0.9\\,\\mathrm{eV}</span>. Direct emission therefore gives a <span class=\"fl-inline\">0.9\\,\\mathrm{eV}</span> photon. Both measured lines ended at the same place, so tracing a path between their starting points reverses one of the transitions.</p>"
+    "answer": "<p>Call the ground energy <span class=\"fl-inline\">E_g</span> and the two upper energies <span class=\"fl-inline\">E_h&gt;E_m</span>. Subtract the measured photon energies to cancel the common endpoint,</p><span class=\"fl-display\">E_h-E_m=(E_h-E_g)-(E_m-E_g)</span><span class=\"fl-display\">=(3.1-2.2)\\,\\mathrm{eV}=0.9\\,\\mathrm{eV}.</span><p>An allowed direct drop would emit a <span class=\"fl-inline\">0.9\\,\\mathrm{eV}</span> photon, neglecting recoil. To trace a route from the higher level via the ground state to the middle level we must reverse the second measured transition. Adding the two energies would describe two downward transitions from different starting levels.</p>"
    }
   ]
  },
