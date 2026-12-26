@@ -312,7 +312,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-32": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Equal coherent opposite circular components recombine into a transverse field whose endpoint follows a fixed line.</p><p><b>Diagnostic note.</b> Coherence and definite relative phase are what allow the rotating components to cancel into a line at every instant.</p>",
+  "why": "<p>Choose the opposite circular basis vectors <span class=\"fl-inline\">\\mathbf e_\\pm=(\\hat{\\mathbf x}\\pm i\\hat{\\mathbf y})/\\sqrt2</span>. Add them with equal real coefficients.</p><span class=\"fl-display\">\\frac{\\mathbf e_++\\mathbf e_-}{\\sqrt2}=\\hat{\\mathbf x}.</span><p>Their <span class=\"fl-inline\">y</span> components cancel and the <span class=\"fl-inline\">x</span> components reinforce. Changing the fixed relative phase rotates the resulting line. Losing that phase relation would prevent the cancellation from holding at every instant.</p>",
   "other": {
    "B": "<p>One circular component alone gives a rotating field of nonzero helicity, not a line.</p>",
    "C": "<p>Propagating light's polarization basis is transverse in the isotropic setting.</p>",
@@ -332,17 +332,17 @@ Feynman.add('1-33', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 12,
-  "why": "<p><i>θ=[α]lc=(40°)(1.50)(0.250)=15.0°</i>.</p><p><b>Diagnostic note.</b> Both doubling path length and doubling concentration would double rotation within the dilute linear model.</p>",
+  "why": "<p>In a dilute solution use the product of specific rotation, path length and concentration. The length is already in decimeters and the concentration is in grams per milliliter, matching the calibration.</p><span class=\"fl-display\">\\theta=[\\alpha]\\ell c=40^\\circ(1.50)(0.250)=15.0^\\circ.</span><p>Holding the other factors fixed, doubling the path would give <span class=\"fl-inline\">30.0^\\circ</span>. The same factor of two follows from doubling the concentration within the linear range.</p>",
   "other": {
-   "A": "<p>This omits the stated concentration factor or combines units inconsistently.</p>",
-   "B": "<p>This does not equal the product of the three calibrated factors.</p>",
-   "C": "<p>This resembles multiplying specific rotation by concentration only and then rounding incorrectly.</p>"
+   "A": "<p>A rotation of <span class=\"fl-inline\">6.0^\\circ</span> at the stated path length would require a concentration of <span class=\"fl-inline\">0.100\\,\\mathrm{g/mL}</span>.</p>",
+   "B": "<p>The product <span class=\"fl-inline\">40(0.250)=10</span> gives degrees per decimeter. The light traverses one and a half decimeters.</p>",
+   "C": "<p>With a rotation rate of <span class=\"fl-inline\">10^\\circ</span> per decimeter this result would require a <span class=\"fl-inline\">1.25\\,\\mathrm{dm}</span> path, shorter than the sample.</p>"
   }
  },
  "MCQ-35": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Equal and opposite specific rotations cancel ideally in a racemic mixture under matched conditions.</p><p><b>Diagnostic note.</b> Zero net rotation does not prove that no chiral molecules are present.</p>",
+  "why": "<p>For mirror-image molecules under the same conditions, write the two specific rotations as <span class=\"fl-inline\">+a</span> and <span class=\"fl-inline\">-a</span>. In the dilute additive limit the rotations of the two contributions sum to</p><span class=\"fl-display\">\\theta=a\\ell c_+-a\\ell c_-=a\\ell(c_+-c_-).</span><p>Equal concentrations give zero natural rotation. The sample can still contain many chiral molecules. This measurement detects an imbalance between the two populations.</p>",
   "other": {
    "A": "<p>Opposite enantiomers rotate in opposite rather than identical directions under one convention.</p>",
    "B": "<p>No universal quarter-turn follows from equal concentrations; magnitude also depends on path, wavelength, and species.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-36": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Differential absorption makes the opposite circular component amplitudes unequal, so a formerly linear resultant generally becomes elliptical.</p><p><b>Diagnostic note.</b> Circular birefringence causes phase difference; circular dichroism causes amplitude difference, and real samples may show both.</p>",
+  "why": "<p>Decompose a linearly polarized wave into opposite circular components with equal incident amplitudes. Suppose their amplitude attenuation coefficients are <span class=\"fl-inline\">\\alpha_+</span> and <span class=\"fl-inline\">\\alpha_-</span>. After traveling distance <span class=\"fl-inline\">L</span> their magnitude ratio is</p><span class=\"fl-display\">\\frac{|A_+|}{|A_-|}=e^{-(\\alpha_+-\\alpha_-)L}.</span><p>Unequal absorption makes the ratio differ from one. The rotating components then fail to cancel completely along a fixed transverse direction, generally producing an ellipse. Circular birefringence can also introduce a relative phase.</p>",
   "other": {
    "B": "<p>This describes lossless linear birefringence, which is a phase-index difference between linear eigenaxes.</p>",
    "C": "<p>\"Dichroism\" means unequal absorption, not necessarily complete absorption of both states.</p>",
@@ -362,7 +362,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Natural activity unwinds on reversed propagation under a consistent reciprocal arrangement, whereas Faraday rotation adds on a round trip.</p><p><b>Diagnostic note.</b> Reversal tests require careful tracking of laboratory axes, mirror action, propagation, and fixed bias direction.</p>",
+  "why": "<p>Refer both passes to the same transverse laboratory axes and use a normal return mirror that adds no differential polarization phase. A reciprocal natural rotation of <span class=\"fl-inline\">\\theta</span> unwinds on the return. A Faraday rotator with unchanged magnetic bias rotates again in the same laboratory sense.</p><span class=\"fl-display\">\\theta_{\\rm natural,rt}=\\theta-\\theta=0,</span><span class=\"fl-display\">\\theta_{\\rm Faraday,rt}=\\theta+\\theta=2\\theta.</span><p>Thus a <span class=\"fl-inline\">45^\\circ</span> Faraday rotator gives a <span class=\"fl-inline\">90^\\circ</span> round-trip rotation relative to the original line, the crossed orientation for the input polarizer.</p>",
   "other": {
    "A": "<p>A Faraday rotator with fixed magnetic bias is the standard nonreciprocal counterexample.</p>",
    "B": "<p>Natural optical activity can arise from molecular chirality without an applied magnetic field.</p>",

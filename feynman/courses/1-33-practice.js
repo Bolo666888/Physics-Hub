@@ -279,7 +279,7 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>At fixed wavelength, what is the leading electric-field dependence of induced birefringence in the quadratic Kerr model used here?</p>",
+   "prompt": "<p>At fixed wavelength, what is the leading dependence of the induced birefringence on the applied electric field <span class=\"fl-inline\">E</span> in the electro-optic Kerr effect?</p>",
    "choices": [
     "<span class=\"fl-inline\">E^{-2}</span>",
     "<span class=\"fl-inline\">E^2</span>",
@@ -399,12 +399,12 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A solution has specific rotation <i>40°</i> per <i>dm</i> per <i>g mL<sup>−1</sup></i>, length <i>1.50 dm</i>, and concentration <i>0.250 g mL<sup>−1</sup></i>. What is the rotation?</p>",
+   "prompt": "<p>A solution has specific rotation <span class=\"fl-inline\">+40.0^\\circ</span> per decimeter per <span class=\"fl-inline\">\\mathrm{g/mL}</span>, path length <span class=\"fl-inline\">1.50\\,\\mathrm{dm}</span> and concentration <span class=\"fl-inline\">0.250\\,\\mathrm{g/mL}</span>. What is the rotation?</p>",
    "choices": [
-    "<i>6.0°</i>",
-    "<i>10.0°</i>",
-    "<i>12.5°</i>",
-    "<i>15.0°</i>"
+    "<span class=\"fl-inline\">6.0^\\circ</span>",
+    "<span class=\"fl-inline\">10.0^\\circ</span>",
+    "<span class=\"fl-inline\">12.5^\\circ</span>",
+    "<span class=\"fl-inline\">15.0^\\circ</span>"
    ],
    "section": "5"
   },
@@ -435,7 +435,7 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Which comparison between natural optical activity and Faraday rotation is correct?</p>",
+   "prompt": "<p>For a retraced path with an ideal normal return mirror and fixed laboratory axes, how do natural optical activity and Faraday rotation compare?</p>",
    "choices": [
     "Both are always reciprocal.",
     "Both require a magnetic field.",
