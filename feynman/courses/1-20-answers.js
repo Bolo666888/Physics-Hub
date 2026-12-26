@@ -422,51 +422,51 @@ Feynman.add('1-20', 'answers', {
  "MCQ-43": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The intermediate principal axis is the unstable one.</p><p><b>Reasoning checkpoint:</b> The middle energy/inertia direction is a constrained saddle.</p>",
+  "why": "<p>Pure rotation about a principal moment <span class=\"fl-inline\">I</span> has <span class=\"fl-inline\">K=L^2/(2I)</span>. The intermediate axis is a saddle of energy at fixed <span class=\"fl-inline\">L</span>. To test it directly, write <span class=\"fl-inline\">\\omega_2\\simeq\\Omega</span> and linearize the first and third torque-free Euler equations. They combine to give</p><span class=\"fl-display\">\\ddot\\omega_1=\\frac{(C-B)(B-A)}{AC}\\Omega^2\\omega_1.</span><p>The coefficient is positive, so a generic small error contains a growing exponential. A perfectly unperturbed spin about <span class=\"fl-inline\">B</span> is still an exact solution.</p>",
   "other": {
-   "A": "<p>Largest-moment rotation is stable to small perturbations.</p>",
-   "C": "<p>Smallest-moment rotation is also stable.</p>",
-   "D": "<p>Stability differs among axes.</p>"
+   "A": "<p>At fixed angular momentum magnitude this gives a strict minimum of the kinetic energy. Small perturbations stay near the minimum.</p>",
+   "C": "<p>This gives a strict energy maximum at fixed angular momentum magnitude. Conservation of both quantities also confines small perturbations near a maximum.</p>",
+   "D": "<p>Unequal moments allow one unstable direction, but the two extreme principal axes remain stable in ideal free motion.</p>"
   }
  },
  "MCQ-44": {
   "answer": "D",
   "page": 13,
-  "why": "<p>With body components fixed, inertial derivative is <b><i>ω</i></b><i>×</i><b><i>L</i></b>.</p><p><b>Reasoning checkpoint:</b> Constant angular speed does not mean constant angular-momentum direction.</p>",
+  "why": "<p>In a rigid body the inertia matrix is fixed in body coordinates. If <span class=\"fl-inline\">\\boldsymbol\\omega</span> also has constant body components, the body derivative of <span class=\"fl-inline\">\\mathbf L=\\mathsf I\\boldsymbol\\omega</span> is zero. The inertial derivative still contains the rotation of the axes,</p><span class=\"fl-display\">\\boldsymbol\\tau=\\left(\\frac{d\\mathbf L}{dt}\\right)_{\\rm body}+\\boldsymbol\\omega\\times\\mathbf L=\\boldsymbol\\omega\\times\\mathbf L.</span><p>This is nonzero for a nonprincipal spin and perpendicular to the angular velocity.</p>",
   "other": {
-   "A": "<p>Misaligned <b><i>L</i></b> rotates in inertial space, so torque is required.</p>",
-   "B": "<p>Adding a tensor and vector is meaningless.</p>",
-   "C": "<p>This dot product relates energy, not torque.</p>"
+   "A": "<p>The components of <span class=\"fl-inline\">\\mathbf L</span> are also fixed in the body. The rotating basis carries that vector around in inertial space.</p>",
+   "B": "<p>This is the opposite of the torque required on the body. The transport term begins with the angular velocity of the axes.</p>",
+   "C": "<p>The specified motion keeps <span class=\"fl-inline\">\\tfrac12\\boldsymbol\\omega\\cdot\\mathbf L</span> constant. The required turning torque has zero instantaneous power.</p>"
   }
  },
  "MCQ-45": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Products of coordinates create off-diagonal coupling terms such as <i>-∫ xy dm</i>.</p><p><b>Reasoning checkpoint:</b> Reflection symmetries often cancel products of inertia.</p>",
+  "why": "<p>The vector identity <span class=\"fl-inline\">\\mathbf r\\times(\\boldsymbol\\omega\\times\\mathbf r)=r^2\\boldsymbol\\omega-\\mathbf r(\\mathbf r\\cdot\\boldsymbol\\omega)</span> gives the angular momentum per unit mass. In the <span class=\"fl-inline\">x</span> component the term multiplying <span class=\"fl-inline\">\\omega_y</span> is <span class=\"fl-inline\">-xy</span>. Integration gives</p><span class=\"fl-display\">I_{xy}=I_{yx}=-\\int xy\\,dm.</span><p>Equal mass at reflected points <span class=\"fl-inline\">(x,y,z)</span> and <span class=\"fl-inline\">(-x,y,z)</span> cancels this product.</p>",
   "other": {
-   "B": "<p>Mass alone gives no orientation coupling.</p>",
-   "C": "<p>The tensor is defined by distribution, independent of current angular speed.</p>",
-   "D": "<p>Gravity is not part of inertia geometry.</p>"
+   "B": "<p>Some conventions call this the product of inertia. In the stated matrix relation it enters with a minus sign.</p>",
+   "C": "<p>This is the diagonal moment about the <span class=\"fl-inline\">z</span> axis. It measures the squared distance to that axis.</p>",
+   "D": "<p>This couples the <span class=\"fl-inline\">z</span> component of angular velocity to <span class=\"fl-inline\">L_x</span>. The requested entry multiplies <span class=\"fl-inline\">\\omega_y</span>.</p>"
   }
  },
  "MCQ-46": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Equal moments in every direction make the tensor proportional to identity.</p><p><b>Reasoning checkpoint:</b> An isotropic tensor preserves every direction.</p>",
+  "why": "<p>Reflection symmetry kills all mixed coordinate integrals. Rotations interchanging the axes give equal diagonal entries. The central tensor therefore has the form</p><span class=\"fl-display\">\\mathsf I=I_0\\mathsf 1,\\qquad\\mathbf L=I_0\\boldsymbol\\omega.</span><p>Any direction is an eigenvector. A spherical outer shape with a lopsided internal mass distribution would not suffice.</p>",
   "other": {
-   "A": "<p>Isotropy makes all diameters principal.</p>",
-   "C": "<p>Then <b><i>L</i></b> is parallel, not perpendicular, to <b><i>ω</i></b>.</p>",
-   "D": "<p>A massive sphere has nonzero diagonal moments.</p>"
+   "A": "<p>Rotating the chosen set leaves the mass distribution unchanged. No orientation is preferred.</p>",
+   "C": "<p>A scalar multiple of the identity sends each nonzero vector into its own direction for positive moment.</p>",
+   "D": "<p>Squared distances to a diameter add for opposite points. Signed displacements cancel in a first moment, not in the diagonal inertia.</p>"
   }
  },
  "MCQ-47": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Total equals orbital center-of-mass contribution plus spin about the center.</p><p><b>Reasoning checkpoint:</b> Separate origin-dependent orbital and center-relative spin parts.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">\\mathbf r_i=\\mathbf R+\\boldsymbol\\rho_i</span> and <span class=\"fl-inline\">\\mathbf v_i=\\mathbf V+\\dot{\\boldsymbol\\rho}_i</span>. The center-of-mass definition makes both <span class=\"fl-inline\">\\sum m_i\\boldsymbol\\rho_i</span> and <span class=\"fl-inline\">\\sum m_i\\dot{\\boldsymbol\\rho}_i</span> vanish. The two mixed terms cancel, leaving</p><span class=\"fl-display\">\\mathbf L_O=\\mathbf R\\times M\\mathbf V+\\sum_i\\boldsymbol\\rho_i\\times m_i\\dot{\\boldsymbol\\rho}_i.</span><p>The sum is the spin angular momentum about the center.</p>",
   "other": {
-   "A": "<p>Energy and torque are different quantities.</p>",
-   "B": "<p>Force and impulse do not form angular momentum.</p>",
-   "D": "<p>Linear momentum alone omits both lever arm and spin.</p>"
+   "A": "<p>This is the angular momentum of a point mass following the center. It omits the rotation about that center.</p>",
+   "B": "<p>A nonspinning translating body can still have angular momentum about a point off its path.</p>",
+   "D": "<p>The orbital term has its factors reversed. The lever arm must precede the momentum.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('1-20', 'answers', {
   "page": 14,
   "why": "<p>Apply two positive quarter turns about fixed axes to a vector initially along <span class=\"fl-inline\">+z</span>. Turning about <span class=\"fl-inline\">x</span> first takes it to <span class=\"fl-inline\">-y</span>, where a turn about <span class=\"fl-inline\">y</span> leaves it. Turning about <span class=\"fl-inline\">y</span> first gives <span class=\"fl-inline\">+x</span>, which the <span class=\"fl-inline\">x</span> turn leaves unchanged. The final directions differ. For infinitesimal turns the first order-sensitive term is proportional to the product of the two small angles, so it drops out at first order.</p>",
   "other": {
-   "B": "<p>A book-rotation counterexample disproves commutation.</p>",
-   "C": "<p>Rotation generators are axial, not ordinary polar displacement vectors.</p>",
-   "D": "<p>Independent integration ignores moving axes and convention.</p>"
+   "B": "<p>Once the <span class=\"fl-inline\">x</span> turn has carried the vector to <span class=\"fl-inline\">-y</span>, a turn about <span class=\"fl-inline\">y</span> cannot move it to <span class=\"fl-inline\">+x</span>.</p>",
+   "C": "<p>Both signs use negative quarter turns. The right-hand rule sends <span class=\"fl-inline\">+z</span> toward <span class=\"fl-inline\">-y</span> about <span class=\"fl-inline\">+x</span>.</p>",
+   "D": "<p>Two quarter turns add to a half turn when performed about the same fixed axis. The axes here differ.</p>"
   }
  },
  "MCQ-49": {
@@ -492,11 +492,11 @@ Feynman.add('1-20', 'answers', {
  "MCQ-50": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Cross products govern oriented change; the inertia tensor maps body rotation to angular momentum and energy.</p><p><b>Reasoning checkpoint:</b> The chapter replaces scalar rotation laws with coherent vector and tensor structure.</p>",
+  "why": "<p>Compute the tensor about the same point used for torque. Then</p><span class=\"fl-display\">\\mathbf L=\\mathsf I\\boldsymbol\\omega,\\qquad K=\\tfrac12\\boldsymbol\\omega\\cdot\\mathbf L.</span><p>Apply <span class=\"fl-inline\">\\boldsymbol\\tau=(d\\mathbf L/dt)_{\\rm inertial}</span>. In rotating body axes the derivative includes <span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf L</span>, the term responsible for coupling the rotation equations.</p>",
   "other": {
-   "A": "<p>Spatial rotations are coupled and finite rotations do not commute.</p>",
-   "C": "<p>Parallelism is a principal-axis special case.</p>",
-   "D": "<p>Gravity supplies the classic gyroscope torque.</p>"
+   "A": "<p>In principal body axes this omits the term <span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf L</span>. The components generally couple even at zero torque.</p>",
+   "C": "<p>A general spin with components along unequal principal moments is misaligned with its angular momentum.</p>",
+   "D": "<p>Their product has units of power. Even the power also depends on the angle between those vectors.</p>"
   }
  },
  "FRQ-01": {

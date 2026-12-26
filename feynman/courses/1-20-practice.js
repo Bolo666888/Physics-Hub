@@ -507,72 +507,72 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-43",
    "page": 13,
-   "prompt": "<p>Torque-free rotation is unstable about</p>",
+   "prompt": "<p>A torque-free body has distinct positive principal moments <span class=\"fl-inline\">A&lt;B&lt;C</span>. Which pure principal-axis rotation is unstable to a small transverse perturbation?</p>",
    "choices": [
-    "the largest-moment principal axis.",
-    "the intermediate-moment principal axis.",
-    "the smallest-moment principal axis.",
-    "every principal axis."
+    "Rotation about the <span class=\"fl-inline\">C</span> axis.",
+    "Rotation about the <span class=\"fl-inline\">B</span> axis.",
+    "Rotation about the <span class=\"fl-inline\">A</span> axis.",
+    "All three rotations are unstable because the inertia tensor is anisotropic."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-44",
    "page": 13,
-   "prompt": "<p>For an asymmetric rotor constrained to constant body-frame <b><i>ω</i></b> about a nonprincipal axis, required torque is</p>",
+   "prompt": "<p>A motor and bearings hold the angular velocity of an asymmetric rotor constant in body axes about a nonprincipal axis through its center of mass. Which external torque is needed about the center?</p>",
    "choices": [
-    "always zero.",
-    "<b><i>I</i></b><i>+</i><b><i>ω</i></b>.",
-    "<b><i>L</i></b><i>·</i><b><i>ω</i></b>.",
-    "<b><i>ω</i></b><i>×</i><b><i>L</i></b>."
+    "Zero because the components of <span class=\"fl-inline\">\\boldsymbol\\omega</span> stay fixed.",
+    "<span class=\"fl-inline\">\\mathbf L\\times\\boldsymbol\\omega</span>",
+    "A torque along <span class=\"fl-inline\">\\boldsymbol\\omega</span> that continually increases the kinetic energy.",
+    "<span class=\"fl-inline\">\\boldsymbol\\omega\\times\\mathbf L</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-45",
    "page": 14,
-   "prompt": "<p>An off-diagonal inertia-tensor term arises from</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">L_i=\\sum_j I_{ij}\\omega_j</span>, what is the <span class=\"fl-inline\">xy</span> entry of the inertia tensor about the chosen origin?</p>",
    "choices": [
-    "products such as <i>-∫ xy dm</i>.",
-    "total mass only.",
-    "angular speed squared only.",
-    "gravitational acceleration."
+    "<span class=\"fl-inline\">-\\int xy\\,dm</span>",
+    "<span class=\"fl-inline\">+\\int xy\\,dm</span>",
+    "<span class=\"fl-inline\">\\int(x^2+y^2)\\,dm</span>",
+    "<span class=\"fl-inline\">-\\int xz\\,dm</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-46",
    "page": 14,
-   "prompt": "<p>For a sphere centered at the origin, which statement is correct?</p>",
+   "prompt": "<p>A body has a spherically symmetric mass density about its center. Which statement about its inertia tensor at that center follows?</p>",
    "choices": [
-    "No diameter is principal.",
-    "Every diameter is a principal axis because the tensor is isotropic.",
-    "<b><i>L</i></b> is always perpendicular to <b><i>ω</i></b>.",
-    "The inertia tensor has one zero diagonal."
+    "Only one distinguished set of three diameters can be principal axes.",
+    "Every diameter is a principal axis, with the same moment.",
+    "Every angular velocity produces a perpendicular angular momentum.",
+    "The central moment of inertia vanishes because opposite displacements cancel."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-47",
    "page": 14,
-   "prompt": "<p>Total angular momentum about origin <i>O</i> for a translating, spinning body separates into</p>",
+   "prompt": "<p>A body of mass <span class=\"fl-inline\">M</span> translates and spins. Its center has position <span class=\"fl-inline\">\\mathbf R</span> relative to a fixed origin <span class=\"fl-inline\">O</span> and velocity <span class=\"fl-inline\">\\mathbf V</span>. Which expression gives its total angular momentum about <span class=\"fl-inline\">O</span>?</p>",
    "choices": [
-    "energy plus torque.",
-    "force plus impulse.",
-    "<b><i>R</i></b><i><sub>CM</sub>× M</i><b><i>V</i></b><i><sub>CM</sub>+</i><b><i>L</i></b><i><sub>CM</sub></i>.",
-    "<i>M</i><b><i>V</i></b><i><sub>CM</sub></i> only."
+    "<span class=\"fl-inline\">\\mathbf R\\times M\\mathbf V</span> alone.",
+    "<span class=\"fl-inline\">\\mathbf L_{\\rm CM}</span> alone.",
+    "<span class=\"fl-inline\">\\mathbf R\\times M\\mathbf V+\\mathbf L_{\\rm CM}</span>",
+    "<span class=\"fl-inline\">M\\mathbf V\\times\\mathbf R+\\mathbf L_{\\rm CM}</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-48",
    "page": 14,
-   "prompt": "<p>Finite spatial rotations generally</p>",
+   "prompt": "<p>A vector starts along <span class=\"fl-inline\">+z</span>. Compare two positive quarter turns about fixed laboratory axes, first <span class=\"fl-inline\">x</span> then <span class=\"fl-inline\">y</span>, with the reverse order. Which final directions result?</p>",
    "choices": [
-    "do not commute, though infinitesimal angular-velocity vectors add to first order.",
-    "commute in every order.",
-    "are ordinary polar vectors.",
-    "can be integrated as three independent scalar angles without convention."
+    "<span class=\"fl-inline\">-y</span> for the first order and <span class=\"fl-inline\">+x</span> for the reverse.",
+    "<span class=\"fl-inline\">+x</span> for both orders.",
+    "<span class=\"fl-inline\">+y</span> for the first order and <span class=\"fl-inline\">-x</span> for the reverse.",
+    "<span class=\"fl-inline\">-z</span> for both orders."
    ],
    "section": "2"
   },
@@ -591,12 +591,12 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-50",
    "page": 15,
-   "prompt": "<p>Which statement best summarizes spatial rigid-body rotation?</p>",
+   "prompt": "<p>The mass distribution and spin <span class=\"fl-inline\">\\boldsymbol\\omega</span> about a fixed point are known. Which procedure gives the angular momentum, energy and equation of motion for an arbitrary rigid body?</p>",
    "choices": [
-    "Three-dimensional motion is three unrelated planar rotations.",
-    "Cross-product dynamics and the inertia tensor connect torque, angular momentum, angular velocity, precession, and energy.",
-    "Angular momentum is always parallel to angular velocity.",
-    "Gyroscopes violate gravity."
+    "Treat each body-axis component as an independent planar rotor satisfying <span class=\"fl-inline\">\\tau_i=I_i\\dot\\omega_i</span>.",
+    "Use the inertia tensor for <span class=\"fl-inline\">\\mathbf L</span>, the dot product for kinetic energy and the inertial derivative of <span class=\"fl-inline\">\\mathbf L</span> for torque.",
+    "Use one moment of inertia and impose <span class=\"fl-inline\">\\mathbf L\\parallel\\boldsymbol\\omega</span> for all times.",
+    "Determine the energy solely from torque magnitude and angular speed."
    ],
    "section": "4"
   },
