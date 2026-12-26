@@ -52,10 +52,10 @@ Feynman.add('1-28', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 4,
-  "why": "<p><i>t<sub>r</sub>=t-R(t<sub>r</sub>)/c</i> is the implicit light-cone condition.</p><p>The simpler fixed-distance form is appropriate only when source displacement is negligible relative to range.</p>",
+  "why": "<p>The signal detected at position <span class=\"fl-inline\">\\mathbf r</span> and time <span class=\"fl-inline\">t</span> left the charge at the earlier time <span class=\"fl-inline\">t_r</span>. Its flight distance uses the source position at emission.</p><span class=\"fl-display\">R(t_r)=|\\mathbf r-\\mathbf r_s(t_r)|=c(t-t_r).</span><p>Solving for the emission time gives <span class=\"fl-inline\">t_r=t-R(t_r)/c</span>. This equation is implicit for a moving source. A constant range may suffice for spreading, yet even a small change relative to the range can matter for phase if it is comparable to a wavelength.</p>",
   "other": {
    "A": "<p>It points to a future rather than past source time.</p>",
-   "B": "<p>It omits observation time.</p>",
+   "B": "<p>The ratio <span class=\"fl-inline\">R(t_r)/c</span> is the travel duration. The emission reading is obtained by subtracting that duration from the reception time.</p>",
    "C": "<p>A moving source's distance must be evaluated at its retarded position, not necessarily at time zero.</p>"
   }
  },
@@ -72,27 +72,27 @@ Feynman.add('1-28', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Average intensity is proportional to squared field amplitude, so <i>2<sup>2</sup>=4</i>.</p><p>The result assumes the detector remains linear in power and impedance or medium conditions stay fixed.</p>",
+  "why": "<p>In a sinusoidal far-zone wave of fixed impedance <span class=\"fl-inline\">Z</span> the mean power per unit area is <span class=\"fl-inline\">E_0^2/(2Z)</span>. Compare the two waves in the same medium.</p><span class=\"fl-display\">\\frac{\\langle I'\\rangle}{\\langle I\\rangle}=\\frac{(2E_0)^2}{E_0^2}=4.</span><p>The electric and magnetic peak fields both double. Their product, which enters the energy flux, therefore quadruples.</p>",
   "other": {
    "A": "<p>This would be true only if intensity were linear in field.</p>",
-   "C": "<p>No cubic dependence appears.</p>",
+   "C": "<p>A factor of eight would require a cubic field dependence. The energy flux is the product of two fields that each double.</p>",
    "D": "<p>Doubling a real field cannot leave a square-law detector unchanged.</p>"
   }
  },
  "MCQ-09": {
   "answer": "D",
   "page": 4,
-  "why": "<p>In a vacuum far-zone wave, <i>B=E/c</i>.</p><p>Vectorially, <b><i>B</i></b><i>=(1/c)</i><span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i><b><i>E</i></b>, which also specifies orientation.</p>",
+  "why": "<p>In vacuum the far radiation field is locally transverse. Write <span class=\"fl-inline\">\\hat{\\mathbf n}</span> for the propagation direction. Maxwell's equations for a plane wave give</p><span class=\"fl-display\">\\mathbf B=\\frac{\\mathbf k\\times\\mathbf E}{\\omega}=\\frac{\\hat{\\mathbf n}\\times\\mathbf E}{c}.</span><p>Because <span class=\"fl-inline\">\\hat{\\mathbf n}</span> is perpendicular to <span class=\"fl-inline\">\\mathbf E</span>, the magnitude of the cross product is <span class=\"fl-inline\">E</span>. Hence <span class=\"fl-inline\">B=E/c</span>.</p>",
   "other": {
    "A": "<p>It has the wrong dimensions and greatly overestimates <i>B</i>.</p>",
    "B": "<p>Magnetic field is linear, not quadratic, in <i>E</i>.</p>",
-   "C": "<p><i>ε<sub>0</sub>E</i> has electric-displacement units.</p>"
+   "C": "<p>This gives the electric displacement amplitude <span class=\"fl-inline\">D_0</span> in vacuum, with units <span class=\"fl-inline\">\\mathrm{C/m^2}</span>. Magnetic flux density has units of tesla.</p>"
   }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 5,
-  "why": "<p><b><i>a</i></b><i><sub>⊥</sub> =</i><b><i>a</i></b><i>-(</i><b><i>a</i></b><i>·</i><span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>)</i><span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.</p><p>Different observers project the same acceleration differently, producing the angular pattern.</p>",
+  "why": "<p>Resolve the acceleration at the retarded time along the observer direction <span class=\"fl-inline\">\\hat{\\mathbf n}</span> and across it. Remove the longitudinal projection to find the part that enters the radiation field.</p><span class=\"fl-display\">\\mathbf a_\\perp=\\mathbf a-(\\mathbf a\\cdot\\hat{\\mathbf n})\\hat{\\mathbf n}.</span><p>Its magnitude is <span class=\"fl-inline\">a\\sin\\theta</span>. An observer on the acceleration axis sees a radiation null, while a broadside observer at the same range sees maximal field.</p>",
   "other": {
    "A": "<p>Parallel acceleration gives the axial null for that observer.</p>",
    "B": "<p>Projection is essential because radiation is transverse.</p>",
@@ -112,10 +112,10 @@ Feynman.add('1-28', 'answers', {
  "MCQ-12": {
   "answer": "C",
   "page": 5,
-  "why": "<p><i>P=q<sup>2</sup>a<sup>2</sup>/(6πε<sub>0</sub>c<sup>3</sup>)</i>.</p><p>The Larmor result applies to a nonrelativistic classical point charge.</p>",
+  "why": "<p>In the nonrelativistic radiation zone the electric field scales as <span class=\"fl-inline\">qa\\sin\\theta/r</span>. Squaring the field and integrating the outward flux over a sphere cancels <span class=\"fl-inline\">r^2</span>. The angular integral is</p><span class=\"fl-display\">\\int\\sin^2\\theta\\,d\\Omega=2\\pi\\int_0^\\pi\\sin^3\\theta\\,d\\theta=\\frac{8\\pi}3.</span><p>With the SI field coefficient, the Larmor formula gives</p><span class=\"fl-display\">P=\\frac{q^2a^2}{6\\pi\\varepsilon_0c^3}.</span><p>Doubling either charge magnitude or acceleration magnitude therefore quadruples the radiated power.</p>",
   "other": {
    "A": "<p>It has the wrong charge and acceleration powers.</p>",
-   "B": "<p>Power must be nonnegative under acceleration reversal, requiring <i>a<sup>2</sup></i>.</p>",
+   "B": "<p>The radiated field is linear in acceleration. The power comes from squaring that field, so its dependence on the acceleration magnitude is quadratic.</p>",
    "D": "<p>Total radiated power is independent of the radius of the integration sphere.</p>"
   }
  },
@@ -144,8 +144,8 @@ Feynman.add('1-28', 'answers', {
   "page": 6,
   "why": "<p>For a monochromatic wave the wave number is <span class=\"fl-inline\">k=2\\pi/\\lambda</span>. An extra wavelength of travel therefore adds a phase lag of magnitude</p><span class=\"fl-display\">k\\lambda=\\frac{2\\pi}{\\lambda}\\lambda=2\\pi.</span><p>The final phasor points in the original direction. Pulse timing can still distinguish the extra cycle of travel.</p>",
   "other": {
-   "A": "<p>A quarter wavelength produces <i>π/2</i>.</p>",
-   "C": "<p>A half wavelength produces <i>π</i>.</p>",
+   "A": "<p>A quarter-wavelength adds a phase magnitude of <span class=\"fl-inline\">2\\pi(\\lambda/4)/\\lambda=\\pi/2</span>. The question specifies a full wavelength.</p>",
+   "C": "<p>A phase reversal of <span class=\"fl-inline\">\\pi</span> corresponds to an additional half-wavelength. A full wavelength restores the original phase direction.</p>",
    "D": "<p>The physical phase accumulation is <i>2π</i>, though a monochromatic phase is equivalent modulo <i>2π</i>.</p>"
   }
  },
@@ -162,9 +162,9 @@ Feynman.add('1-28', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Transverse projection gives <i>E ∝ sinθ</i>.</p><p>The field is maximal broadside at <i>θ=90°</i> and zero at <i>θ=0,π</i>.</p>",
+  "why": "<p>A short linear dipole oscillates along its axis. The radiating part is the projection of that motion onto the plane perpendicular to the viewing direction.</p><span class=\"fl-display\">E_0(\\theta)=E_{\\rm broadside}\\sin\\theta,\\qquad 0\\le\\theta\\le\\pi.</span><p>At <span class=\"fl-inline\">30^\\circ</span> the field has half the broadside amplitude. Squaring gives one quarter of the broadside intensity, which distinguishes the two angular patterns.</p>",
   "other": {
-   "A": "<p>It is neither the ideal field nor intensity factor.</p>",
+   "A": "<p>This would place maxima on the dipole axis. There the transverse projection of the motion is zero.</p>",
    "C": "<p>Squaring the field gives the intensity factor.</p>",
    "D": "<p>It would diverge on the axis rather than produce a null.</p>"
   }
@@ -175,7 +175,7 @@ Feynman.add('1-28', 'answers', {
   "why": "<p>At fixed distance <span class=\"fl-inline\">r</span> the far field of a short dipole is proportional to <span class=\"fl-inline\">\\sin\\theta/r</span>. Squaring that field gives the intensity pattern</p><span class=\"fl-display\">I(r,\\theta)\\propto\\frac{\\sin^2\\theta}{r^2}.</span><p>It vanishes along the dipole axis, peaks broadside and falls to one quarter of that peak at <span class=\"fl-inline\">30^\\circ</span>.</p>",
   "other": {
    "A": "<p>It changes sign, which a passive average intensity cannot do.</p>",
-   "C": "<p>This is the field-amplitude dependence.</p>",
+   "C": "<p>The field amplitude carries one power of <span class=\"fl-inline\">\\sin\\theta</span>. The time-averaged energy flux carries two powers because it is quadratic in the field.</p>",
    "D": "<p>It combines the wrong angular and radial powers.</p>"
   }
  },
@@ -192,11 +192,11 @@ Feynman.add('1-28', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Size much less than wavelength keeps retardation and current-phase variation across the source small.</p><p>Being short compared with observer distance alone does not guarantee the short-dipole current model.</p>",
+  "why": "<p>Across a source of length <span class=\"fl-inline\">\\ell</span> the largest propagation phase difference toward a distant observer is of order</p><span class=\"fl-display\">k\\ell=\\frac{2\\pi\\ell}{\\lambda}.</span><p>At <span class=\"fl-inline\">\\ell=\\lambda/100</span> this is at most about <span class=\"fl-inline\">0.063</span> rad, so the contributions can be combined with nearly a common propagation phase. Uniform current magnitude in the ideal element is a separate assumption. A real short wire can have current that tapers near its ends.</p>",
   "other": {
    "B": "<p>Observation normally occurs far away, not at zero range.</p>",
-   "C": "<p>Real dipoles involve many charges.</p>",
-   "D": "<p>Charge conservation is required, not removed.</p>"
+   "C": "<p>Many moving charges can contribute coherently to the same dipole moment. The approximation restricts spatial scale, not charge count.</p>",
+   "D": "<p>A time-varying dipole moment still requires consistent charge and current through the continuity equation.</p>"
   }
  },
  "MCQ-21": {

@@ -63,12 +63,12 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>For a moving point source, the exact retarded-time condition is</p>",
+   "prompt": "<p>For a moving point source, let <span class=\"fl-inline\">R(s)</span> be its distance at time <span class=\"fl-inline\">s</span> from the observation point. What is the exact retarded-time condition in vacuum for observation at time <span class=\"fl-inline\">t</span>?</p>",
    "choices": [
-    "<i>t<sub>r</sub>=t+r/c</i>.",
-    "<i>t<sub>r</sub>=r/c</i>.",
-    "<i>t<sub>r</sub>=t-r(0)/c</i> in every case.",
-    "<i>t<sub>r</sub>=t-R(t<sub>r</sub>)/c</i>."
+    "<span class=\"fl-inline\">t_r=t+R(t)/c</span>",
+    "<span class=\"fl-inline\">t_r=R(t_r)/c</span>",
+    "<span class=\"fl-inline\">t_r=t-R(0)/c</span> in every case",
+    "<span class=\"fl-inline\">t_r=t-R(t_r)/c</span>"
    ],
    "section": "1"
   },
@@ -87,7 +87,7 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>If far-zone peak electric-field amplitude doubles, average intensity becomes</p>",
+   "prompt": "<p>If the peak electric field of a sinusoidal far-zone wave doubles in the same medium, its average intensity becomes</p>",
    "choices": [
     "twice as large.",
     "four times as large.",
@@ -99,12 +99,12 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>For a vacuum far-zone wave, the magnetic-field amplitude is</p>",
+   "prompt": "<p>In a vacuum far-zone wave with peak electric field <span class=\"fl-inline\">E_0</span>, what is the peak magnetic flux density <span class=\"fl-inline\">B_0</span> in SI units?</p>",
    "choices": [
-    "<i>cE</i>.",
-    "<i>E<sup>2</sup>/c</i>.",
-    "<i>ε<sub>0</sub>E</i>.",
-    "<i>E/c</i>."
+    "<span class=\"fl-inline\">cE_0</span>",
+    "<span class=\"fl-inline\">E_0^2/c</span>",
+    "<span class=\"fl-inline\">\\varepsilon_0 E_0</span>",
+    "<span class=\"fl-inline\">E_0/c</span>"
    ],
    "section": "2"
   },
@@ -135,12 +135,12 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>The nonrelativistic Larmor power of one point charge is proportional to</p>",
+   "prompt": "<p>For one nonrelativistic classical point charge <span class=\"fl-inline\">q</span> with acceleration magnitude <span class=\"fl-inline\">a</span>, which factor gives the dependence of the total Larmor power on <span class=\"fl-inline\">q</span> and <span class=\"fl-inline\">a</span>?</p>",
    "choices": [
-    "<i>qa</i>.",
-    "<i>q<sup>2</sup>a</i>.",
-    "<i>q<sup>2</sup>a<sup>2</sup></i>.",
-    "<i>a/r<sup>2</sup></i>."
+    "<span class=\"fl-inline\">qa</span>",
+    "<span class=\"fl-inline\">q^2a</span>",
+    "<span class=\"fl-inline\">q^2a^2</span>",
+    "<span class=\"fl-inline\">a/r^2</span>"
    ],
    "section": "2"
   },
@@ -195,12 +195,12 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>For a short electric dipole, the far electric-field amplitude varies with polar angle as</p>",
+   "prompt": "<p>At fixed far-zone range, how does the electric-field amplitude of a short linear electric dipole depend on the polar angle <span class=\"fl-inline\">\\theta</span> from its axis?</p>",
    "choices": [
-    "<i>cos<sup>2</sup>θ</i>.",
-    "<i>sinθ</i>.",
-    "<i>sin<sup>2</sup>θ</i>.",
-    "<i>1/sinθ</i>."
+    "<span class=\"fl-inline\">\\cos^2\\theta</span>",
+    "<span class=\"fl-inline\">\\sin\\theta</span>",
+    "<span class=\"fl-inline\">\\sin^2\\theta</span>",
+    "<span class=\"fl-inline\">1/\\sin\\theta</span>"
    ],
    "section": "3"
   },
@@ -231,9 +231,9 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>Why must an elementary dipole be short compared with wavelength?</p>",
+   "prompt": "<p>Why does the elementary electric dipole approximation require the source size to be small compared with the wavelength even when the observer is far away?</p>",
    "choices": [
-    "Source phase and current should be nearly uniform across it.",
+    "Differences in propagation phase across the source should be small.",
     "Its observer distance must be zero.",
     "It must contain only one electron.",
     "It must eliminate charge conservation."
