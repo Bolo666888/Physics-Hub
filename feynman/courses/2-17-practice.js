@@ -495,11 +495,11 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>What energy is stored by a linear inductor carrying current <i>I</i>?</p>",
+   "prompt": "<p>A lossless linear inductor of inductance <span class=\"fl-inline\">L</span> starts unenergized. What work is required to raise the current quasistatically to <span class=\"fl-inline\">I</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">U=L/I</span>",
-    "<span class=\"fl-inline\">U=LI</span>",
-    "<span class=\"fl-inline\">U=I^2/L</span>",
+    "<span class=\"fl-inline\">LI^2</span>",
+    "<span class=\"fl-inline\">\\tfrac14 LI^2</span>",
+    "<span class=\"fl-inline\">-\\tfrac12 LI^2</span>",
     "<span class=\"fl-inline\">U=\\tfrac12 LI^2</span>"
    ],
    "section": "8"
@@ -507,36 +507,36 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-43",
    "page": 14,
-   "prompt": "<p>Where is magnetic energy stored by an ideal air-core inductor with steady current?</p>",
+   "prompt": "<p>Most of the magnetic energy in a long, tightly wound air-core solenoid is found where?</p>",
    "choices": [
-    "Only in electron rest mass inside the wire.",
-    "Nowhere, because magnetic forces do no work on point charges.",
-    "Only in the battery chemistry after disconnecting it.",
-    "In the electromagnetic field throughout the surrounding space."
+    "In the metal, because the current is confined to the winding.",
+    "In the exterior, where the field lines return.",
+    "At the two ends, where the field changes rapidly.",
+    "Inside the bore, where the magnetic field is strong and nearly uniform."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>What is the magnetic energy of two fixed coupled linear circuits?</p>",
+   "prompt": "<p>Put <span class=\"fl-inline\">U_s=\\tfrac12(L_1I_1^2+L_2I_2^2)</span>. With signed mutual inductance <span class=\"fl-inline\">M</span>, which expression gives the total magnetic energy of two fixed linear circuits?</p>",
    "choices": [
-    "<span class=\"fl-inline\">U=\\tfrac12(L_1+L_2)</span> independent of current",
-    "<span class=\"fl-inline\">U=MI_1/I_2</span>",
-    "<span class=\"fl-inline\">U=\\tfrac12L_1I_1^2+\\tfrac12L_2I_2^2+MI_1I_2</span>",
-    "<span class=\"fl-inline\">U=L_1I_1+L_2I_2</span>"
+    "<span class=\"fl-inline\">U_s+\\tfrac12 MI_1I_2</span>",
+    "<span class=\"fl-inline\">U_s+2MI_1I_2</span>",
+    "<span class=\"fl-inline\">U_s+MI_1I_2</span>",
+    "<span class=\"fl-inline\">U_s+\\lvert MI_1I_2\\rvert</span>"
    ],
    "section": "8"
   },
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>Why can the mutual term <i>MI<sub>1</sub>I<sub>2</sub></i> be negative without making the apparatus unphysical?</p>",
+   "prompt": "<p>In a passive pair of coupled coils the energy is smaller with both currents on than the sum of the two separate energies. What explains the difference?</p>",
    "choices": [
-    "Opposing field patterns can reduce the total field energy while self terms keep the quadratic nonnegative.",
-    "Self-inductances must then also be negative.",
-    "A negative cross term means reciprocity fails.",
-    "Energy conservation permits unlimited negative total energy."
+    "Opposing components of the two fields give a negative overlap contribution.",
+    "The magnetic energy density is negative wherever the two fields oppose.",
+    "Reversing the sense of a current makes its self-energy negative.",
+    "The two mutual inductances have opposite signs so that only the larger contribution survives."
    ],
    "section": "8"
   },
@@ -546,57 +546,57 @@ Feynman.add('2-17', 'practice', {
    "prompt": "<p>Two rigid coils have fixed self-inductances and signed mutual inductance <span class=\"fl-inline\">M(x)</span>. In a linear medium with both currents maintained, what is the magnetic force conjugate to <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">F_x=I_1I_2\\,dM/dx</span>",
-    "<span class=\"fl-inline\">F_x=0</span> whenever <span class=\"fl-inline\">M</span> changes",
-    "<span class=\"fl-inline\">F_x=I_1+I_2</span>",
-    "<span class=\"fl-inline\">F_x=M/(I_1I_2)</span>"
+    "<span class=\"fl-inline\">F_x=-I_1I_2\\,dM/dx</span>",
+    "<span class=\"fl-inline\">F_x=\\tfrac12 I_1I_2\\,dM/dx</span>",
+    "<span class=\"fl-inline\">F_x=0</span> because the two currents are constant."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>Why can using the negative position derivative of stored field energy alone at fixed current give the wrong force?</p>",
+   "prompt": "<p>A linear coil is held at current <span class=\"fl-inline\">I</span> as a movable core increases its inductance by <span class=\"fl-inline\">dL</span>. Why would <span class=\"fl-inline\">-dU_B/dx</span> alone predict the wrong force?</p>",
    "choices": [
-    "Because force and energy have the same units.",
-    "Ideal current sources exchange work as the inductance changes.",
-    "Because energy has no position dependence.",
-    "Because currents can never be controlled."
+    "All of the source work goes into the field.",
+    "The source supplies twice the increase in stored energy.",
+    "The source maintains constant flux linkage as well as constant current.",
+    "The field releases energy, even though <span class=\"fl-inline\">L</span> increases."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 15,
-   "prompt": "<p>What bound must passive two-coil inductances satisfy?</p>",
+   "prompt": "<p>Which condition on the signed mutual inductance guarantees nonnegative magnetic energy for every current pair when <span class=\"fl-inline\">L_1,L_2&gt;0</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">M=L_1+L_2</span> for all coils",
+    "<span class=\"fl-inline\">M^2\\le (L_1+L_2)^2/4</span>",
     "<span class=\"fl-inline\">M^2\\le L_1L_2</span>",
-    "<span class=\"fl-inline\">M^2&gt;L_1L_2</span> is mandatory",
-    "<span class=\"fl-inline\">M=0</span> is the only possible value"
+    "<span class=\"fl-inline\">M\\le\\sqrt{L_1L_2}</span> with no lower bound",
+    "<span class=\"fl-inline\">M^2\\ge L_1L_2</span>"
    ],
    "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>With coupling coefficient <i>k=M/√(L<sub>1</sub>L<sub>2</sub>)</i>, what is the largest allowed magnitude in a passive linear system?</p>",
+   "prompt": "<p>A pair of coils has <span class=\"fl-inline\">L_1=4\\,\\mathrm{mH}</span> and <span class=\"fl-inline\">L_2=9\\,\\mathrm{mH}</span>. If <span class=\"fl-inline\">k=M/\\sqrt{L_1L_2}</span>, which pair gives the largest possible <span class=\"fl-inline\">|M|</span> and the corresponding <span class=\"fl-inline\">|k|</span>?</p>",
    "choices": [
-    "<i>|k|=1</i>",
-    "<i>|k|</i> has no upper bound.",
-    "<i>|k|=√(L<sub>1</sub>L<sub>2</sub>)</i>",
-    "<i>|k|=2</i>"
+    "<span class=\"fl-inline\">6\\,\\mathrm{mH}</span> and <span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">4\\,\\mathrm{mH}</span> and <span class=\"fl-inline\">2/3</span>",
+    "<span class=\"fl-inline\">6.5\\,\\mathrm{mH}</span> and <span class=\"fl-inline\">13/12</span>",
+    "<span class=\"fl-inline\">9\\,\\mathrm{mH}</span> and <span class=\"fl-inline\">1</span>"
    ],
    "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>Which analysis is most reliable for an unfamiliar induction apparatus?</p>",
+   "prompt": "<p>A circuit includes a rotating conductor, sliding brushes and stationary leads. Which procedure consistently predicts its emf and accounts for power delivered to a load?</p>",
    "choices": [
-    "Assume magnetic force is the source of all delivered energy.",
-    "Draw any convenient loop and differentiate its flux without checking motion.",
-    "Ignore fields after writing a circuit equation.",
-    "Identify actual material paths, integrate local electric and motional forces, and audit field plus mechanical energy and momentum."
+    "Differentiate the flux through the stationary geometric outline and assign all output to the changing field.",
+    "Use the rotor velocity around the entire circuit and balance the load power against the shaft power.",
+    "Evaluate only the electric circulation because the magnetic force does no work on an individual charge.",
+    "Integrate the local force per unit charge along the actual conducting path and balance source, field and mechanical energy."
    ],
    "section": "2"
   },

@@ -414,9 +414,9 @@ Feynman.add('2-17', 'answers', {
   "page": 28,
   "why": "<p>The passive input power is <span class=\"fl-inline\">P=iV=iL\\,di/dt</span> for an ideal linear inductor. Integrate from zero to the final current.</p><span class=\"fl-display\">U=\\int_0^I Li\\,di=\\tfrac12 LI^2.</span><p>The factor of one half accounts for building up the current from zero. Reversing the final current leaves the stored energy unchanged.</p>",
   "other": {
-   "A": "<p>This has neither correct scaling nor units.</p>",
-   "B": "<p>This is flux linkage and has the wrong units for energy.</p>",
-   "C": "<p>The dependence on inductance is reversed.</p>"
+   "A": "<p>Multiplying the final current by the final linkage treats the entire transfer as if it occurred at the final current. The mean current over the linkage change is <span class=\"fl-inline\">I/2</span>.</p>",
+   "B": "<p>Substituting the mean current <span class=\"fl-inline\">I/2</span> into <span class=\"fl-inline\">Li^2</span> averages both factors. Only the current multiplying the linkage increment needs averaging.</p>",
+   "C": "<p>The induced emf opposes the increase. The external source does positive work against that emf to build the field.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('2-17', 'answers', {
   "page": 29,
   "why": "<p>For a localized steady current distribution in vacuum, the circuit energy equals the integral of magnetic field energy,</p><span class=\"fl-display\">\\tfrac12 LI^2=\\int_{\\rm space}\\frac{B^2}{2\\mu_0}\\,dV.</span><p>In a long air-core solenoid most of this energy occupies the bore, even though charge flows mainly in the winding.</p>",
   "other": {
-   "A": "<p>The field extends beyond the conductor.</p>",
-   "B": "<p>Sources do work while building the field.</p>",
-   "C": "<p>An isolated ideal current can retain field energy.</p>"
+   "A": "<p>The current produces a strong field throughout the bore. The field energy density there can be large even where the current density vanishes.</p>",
+   "B": "<p>The external return flux spreads over a wide area. Its weak field contributes little because the energy density varies as <span class=\"fl-inline\">B^2</span>.</p>",
+   "C": "<p>The density depends on the field magnitude squared. A strong uniform field stores energy along almost the entire length.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('2-17', 'answers', {
   "page": 29,
   "why": "<p>Each linkage includes the current in the other loop. Substitute <span class=\"fl-inline\">\\lambda_1=L_1I_1+MI_2</span> and <span class=\"fl-inline\">\\lambda_2=MI_1+L_2I_2</span> into the linear energy formula.</p><span class=\"fl-display\">U=\\tfrac12(I_1\\lambda_1+I_2\\lambda_2)</span><span class=\"fl-display\">=\\tfrac12L_1I_1^2+\\tfrac12L_2I_2^2+MI_1I_2.</span><p>The two half-weighted mutual contributions combine into one signed cross term.</p>",
   "other": {
-   "A": "<p>Stored energy must vanish when both currents vanish.</p>",
-   "B": "<p>This is not symmetric and has incorrect scaling.</p>",
-   "D": "<p>These are linkage-like terms and lack energy dimensions.</p>"
+   "A": "<p>Each coil contributes a term of this size to the mutual energy. Leaving out the second linkage halves the interaction.</p>",
+   "B": "<p>Summing both mutual linkages gives the factor two before multiplication by the common energy factor <span class=\"fl-inline\">1/2</span>.</p>",
+   "D": "<p>Reversing one current reverses the overlap of the fields. An absolute value erases the difference between assisting and opposing fields.</p>"
   }
  },
  "MCQ-45": {
@@ -444,9 +444,9 @@ Feynman.add('2-17', 'answers', {
   "page": 30,
   "why": "<p>The overlap term is proportional to <span class=\"fl-inline\">\\int\\mathbf B_1\\cdot\\mathbf B_2\\,dV</span> in vacuum. Opposing fields reduce the sum of the self-energies. For two identical perfectly coupled windings with equal opposing currents, the cross term can cancel both self terms exactly, giving zero total energy.</p>",
   "other": {
-   "B": "<p>Passive self-inductances are positive.</p>",
-   "C": "<p>Reciprocity concerns equality of mutual coefficients, not their orientation sign.</p>",
-   "D": "<p>Passivity forbids an unbounded negative quadratic.</p>"
+   "B": "<p>Even in a cancellation region the density is <span class=\"fl-inline\">|\\mathbf B_1+\\mathbf B_2|^2/(2\\mu_0)\\ge0</span> in vacuum. The change relative to the two separate contributions can be negative.</p>",
+   "C": "<p>The self-energy contains the square of each current. Reversal changes the sign of the mutual term only.</p>",
+   "D": "<p>In a reciprocal medium the signed mutual inductances are equal for consistent coil references. Both terms contribute with the same sign.</p>"
   }
  },
  "MCQ-46": {
@@ -454,9 +454,9 @@ Feynman.add('2-17', 'answers', {
   "page": 30,
   "why": "<p>For fixed currents the appropriate force follows from the positive coordinate derivative of magnetic coenergy. With both self-inductances constant, only the interaction term depends on <span class=\"fl-inline\">x</span>.</p><span class=\"fl-display\">F_x=\\left(\\frac{\\partial W'}{\\partial x}\\right)_{I_1,I_2}=I_1I_2\\frac{dM}{dx}.</span><p>The force reverses if just one current reverses.</p>",
   "other": {
-   "B": "<p>Changing coupling is what produces position-dependent interaction.</p>",
-   "C": "<p>This lacks any geometry derivative and has wrong units.</p>",
-   "D": "<p>This has incorrect dependence and units.</p>"
+   "B": "<p>The sources maintain the currents and exchange work with the coils. The fixed-current force uses the positive derivative of coenergy.</p>",
+   "C": "<p>The mutual energy contains two equal half-contributions, one from each circuit. Both depend on position.</p>",
+   "D": "<p>The mutual flux linkage changes with position even at fixed current. The resulting source work can drive mechanical motion.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('2-17', 'answers', {
   "page": 31,
   "why": "<p>For a single linear winding with current held constant, <span class=\"fl-inline\">d\\lambda=I\\,dL</span>. The source delivers <span class=\"fl-inline\">I\\,d\\lambda=I^2dL</span> and the field stores only <span class=\"fl-inline\">\\tfrac12 I^2dL</span>. The difference is mechanical work,</p><span class=\"fl-display\">F_x\\,dx=I\\,d\\lambda-dU_B=\\tfrac12 I^2dL.</span><p>Taking the negative derivative of stored field energy alone would give the wrong sign.</p>",
   "other": {
-   "A": "<p>Force is an energy derivative and has different units.</p>",
-   "C": "<p>Inductance and mutual inductance can depend on position.</p>",
-   "D": "<p>Idealized or feedback-controlled current sources are common models.</p>"
+   "A": "<p>The source supplies <span class=\"fl-inline\">I^2dL</span>. Only half of it is stored as magnetic energy, leaving the other half available for motion.</p>",
+   "C": "<p>The changing inductance changes <span class=\"fl-inline\">\\lambda=LI</span> by <span class=\"fl-inline\">I\\,dL</span>. Holding both quantities fixed would require <span class=\"fl-inline\">dL=0</span> for nonzero current.</p>",
+   "D": "<p>At fixed nonzero <span class=\"fl-inline\">I</span> the field energy rises by <span class=\"fl-inline\">\\tfrac12 I^2dL</span>. The mechanical work comes from the current source.</p>"
   }
  },
  "MCQ-48": {
@@ -474,19 +474,19 @@ Feynman.add('2-17', 'answers', {
   "page": 31,
   "why": "<p>Nonnegative energy is required for every current pair. With <span class=\"fl-inline\">L_1&gt;0</span>, choose <span class=\"fl-inline\">I_1=-MI_2/L_1</span> to minimize the energy for fixed <span class=\"fl-inline\">I_2</span>. Then</p><span class=\"fl-display\">U_{\\min}=\\tfrac12\\left(L_2-\\frac{M^2}{L_1}\\right)I_2^2.</span><p>The coefficient must be nonnegative, giving <span class=\"fl-inline\">M^2\\le L_1L_2</span>. This is the determinant condition on the inductance matrix.</p>",
   "other": {
-   "A": "<p>Geometry does not impose this equality and it often violates the bound.</p>",
-   "C": "<p>That permits a current combination with negative unbounded quadratic energy.</p>",
-   "D": "<p>Ordinary linked coils have nonzero mutual inductance.</p>"
+   "A": "<p>The arithmetic mean may be too large. For <span class=\"fl-inline\">L_1=1</span> and <span class=\"fl-inline\">L_2=9</span> in the same units, this permits <span class=\"fl-inline\">|M|=5</span>, while the determinant already vanishes at <span class=\"fl-inline\">3</span>.</p>",
+   "C": "<p>Reversing one winding changes the sign of <span class=\"fl-inline\">M</span> without changing passivity. Large negative values must also be excluded.</p>",
+   "D": "<p>Nonnegative energy requires a nonnegative determinant <span class=\"fl-inline\">L_1L_2-M^2</span>. Strict inequality in the proposed direction permits negative energy.</p>"
   }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 32,
-  "why": "<p>Divide <span class=\"fl-inline\">M^2\\le L_1L_2</span> by the positive product of self-inductances. This gives <span class=\"fl-inline\">k^2\\le1</span>, hence <span class=\"fl-inline\">|k|\\le1</span>. Both signs of <span class=\"fl-inline\">k</span> are possible and ideal complete coupling reaches unit magnitude.</p>",
+  "why": "<p>Divide <span class=\"fl-inline\">M^2\\le L_1L_2</span> by the positive product of self-inductances. This gives <span class=\"fl-inline\">k^2\\le1</span>. Both signs of <span class=\"fl-inline\">k</span> are possible. For complete coupling the bound is reached.</p><span class=\"fl-display\">|M|_{\\max}=\\sqrt{4\\cdot9}\\,\\mathrm{mH}=6\\,\\mathrm{mH}.</span><p>A pair of ideal windings sharing all their flux in a turns ratio of <span class=\"fl-inline\">2:3</span> would attain this limit.</p>",
   "other": {
-   "B": "<p>Any larger magnitude would allow negative total magnetic energy for a suitable combination of currents.</p>",
-   "C": "<p>That expression generally has units, whereas <i>k</i> is dimensionless.</p>",
-   "D": "<p>This violates nonnegative energy.</p>"
+   "B": "<p>Taking the smaller self-inductance gives an allowed value. Unequal turns permit the mutual inductance to exceed this value under stronger coupling.</p>",
+   "C": "<p>The arithmetic mean gives <span class=\"fl-inline\">M^2=42.25\\,\\mathrm{mH}^2</span>, above the product <span class=\"fl-inline\">36\\,\\mathrm{mH}^2</span>. The resulting energy can be negative.</p>",
+   "D": "<p>Normalizing by the larger self-inductance hides the excessive coupling. The geometric mean here is <span class=\"fl-inline\">6\\,\\mathrm{mH}</span>, so this <span class=\"fl-inline\">M</span> would give <span class=\"fl-inline\">|k|=1.5</span>.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('2-17', 'answers', {
   "page": 33,
   "why": "<p>Begin with the actual path and material velocity at each contact. Compare the integral of <span class=\"fl-inline\">\\mathbf E+\\mathbf v_{\\rm material}\\times\\mathbf B</span> with a flux derivative only after checking the moving boundary. Then account for source work, field energy, reaction forces and any angular momentum carried by the fields.</p>",
   "other": {
-   "A": "<p>External drives and electric fields must be included.</p>",
-   "B": "<p>That fails in classic contact-changing exceptions.</p>",
-   "C": "<p>Field energy and angular momentum can be essential system variables.</p>"
+   "A": "<p>A fixed outline may enclose constant flux as conducting material moves through the field. A motional contribution can survive.</p>",
+   "B": "<p>The leads and brushes have their own velocities. Assigning the rotor velocity to them can introduce spurious motional terms.</p>",
+   "C": "<p>The magnetic force redirects the charge motion. The conductor and its drive can transfer mechanical energy to the circuit through this coupling.</p>"
   }
  },
  "FRQ-01": {
