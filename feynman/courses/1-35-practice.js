@@ -243,12 +243,12 @@ Feynman.add('1-35', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For <i>(X,Y,Z)=(2,3,5)</i>, the chromaticity coordinate <i>x</i> is</p>",
+   "prompt": "<p>For tristimulus values <span class=\"fl-inline\">(X,Y,Z)=(2,3,5)</span>, what is the chromaticity coordinate <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
-    "<i>0.50</i>",
-    "<i>0.20</i>",
-    "<i>2.00</i>",
-    "<i>0.30</i>"
+    "<span class=\"fl-inline\">0.50</span>",
+    "<span class=\"fl-inline\">0.20</span>",
+    "<span class=\"fl-inline\">2.00</span>",
+    "<span class=\"fl-inline\">0.30</span>"
    ],
    "section": "4"
   },
@@ -399,12 +399,12 @@ Feynman.add('1-35', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>Calling L, M, and S cones red, green, and blue is potentially misleading because</p>",
+   "prompt": "<p>Why can calling the <span class=\"fl-inline\">L</span>, <span class=\"fl-inline\">M</span> and <span class=\"fl-inline\">S</span> cones “red,” “green” and “blue” give a misleading account of color vision?</p>",
    "choices": [
-    "each sensitivity curve is broad and overlaps the others.",
-    "cones contain no photopigment.",
-    "L cones respond only to ultraviolet.",
-    "all three curves are identical."
+    "Each class responds across a range of wavelengths, with overlapping sensitivities.",
+    "Each class responds only at the peak wavelength of its pigment.",
+    "All three classes have the same spectral sensitivity and differ only in number.",
+    "A single cone can determine both the wavelength and the intensity of any monochromatic light."
    ],
    "section": "5"
   },
@@ -531,12 +531,12 @@ Feynman.add('1-35', 'practice', {
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>Color constancy is best described as</p>",
+   "prompt": "<p>A sheet of paper often looks approximately white under either a warm or a cool lamp. What does this illustrate about color constancy?</p>",
    "choices": [
-    "partial stability of perceived surface color under illumination changes.",
-    "equality of every spectrum reflected by a surface.",
-    "absence of adaptation.",
-    "a guarantee of perfect objective recovery."
+    "Perceived surface color can remain fairly stable when illumination changes.",
+    "The spectrum reflected from the paper remains identical under all lamps.",
+    "Each cone receives an unchanged signal before visual adaptation.",
+    "A single view of the paper uniquely specifies its full reflectance spectrum."
    ],
    "section": "6"
   },

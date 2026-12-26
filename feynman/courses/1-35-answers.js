@@ -204,9 +204,9 @@ Feynman.add('1-35', 'answers', {
   "page": 10,
   "why": "<p>Chromaticity gives the fraction of the total tristimulus sum carried by each component. Here <span class=\"fl-inline\">X+Y+Z=2+3+5=10</span>, so</p><span class=\"fl-display\">x=\\frac2{10}=0.20.</span><p>The other two coordinates are <span class=\"fl-inline\">0.30</span> and <span class=\"fl-inline\">0.50</span>. All three add to one.</p>",
   "other": {
-   "A": "<p><i>0.50</i> is the normalized <i>z</i> value.</p>",
-   "C": "<p>It leaves the coordinate unnormalized.</p>",
-   "D": "<p><i>0.30</i> is the normalized <i>y</i> value.</p>"
+   "A": "<p>This is the normalized third component <span class=\"fl-inline\">z=Z/(X+Y+Z)</span>. The numerator for <span class=\"fl-inline\">x</span> must be the first component.</p>",
+   "C": "<p>This is the unnormalized stimulus value <span class=\"fl-inline\">X</span>. Normalization removes the common scale by dividing by the sum of all three values.</p>",
+   "D": "<p>The value <span class=\"fl-inline\">3/10</span> gives <span class=\"fl-inline\">y</span>. It uses the second component in the numerator instead of the first.</p>"
   }
  },
  "MCQ-22": {
@@ -332,11 +332,11 @@ Feynman.add('1-35', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Cone spectral sensitivities overlap broadly. An L cone responds across a range and does not issue a pure red label; color depends on comparisons among classes.</p><p>Overlap is why the literal color-name labels mislead.</p>",
+  "why": "<p>In a simple model the response to a narrow band is the photon rate times the sensitivity at that wavelength. Two different combinations of rate and wavelength can give one cone the same response. The other cone classes may distinguish them because their sensitivities vary differently.</p>",
   "other": {
-   "B": "<p>Cones contain opsin-based photopigments.</p>",
-   "C": "<p>S rather than L cones are relatively short-wave sensitive, and none is an ultraviolet-only human cone.</p>",
-   "D": "<p>Distinct but overlapping curves create three useful dimensions.</p>"
+   "B": "<p>A spectral peak marks the wavelength of greatest sensitivity in a given curve. Nonzero sensitivity extends to other wavelengths.</p>",
+   "C": "<p>Identical response curves up to scale would leave their ratios unchanged for every wavelength. Relative responses can discriminate spectra precisely because the curves differ.</p>",
+   "D": "<p>A higher incident intensity can compensate for a lower sensitivity. One response therefore cannot identify both variables independently.</p>"
   }
  },
  "MCQ-35": {
@@ -442,11 +442,11 @@ Feynman.add('1-35', 'answers', {
  "MCQ-45": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Color constancy is the useful but incomplete tendency to perceive a surface as similar under different illuminants. The visual system estimates relational surface properties rather than reporting raw cone values.</p><p>It includes both stability and the necessary qualification partial.</p>",
+  "why": "<p>In a simple reflection model the light reaching the eye is proportional to <span class=\"fl-inline\">E(\\lambda)r(\\lambda)</span>, where <span class=\"fl-inline\">E</span> is the illuminant and <span class=\"fl-inline\">r</span> the surface reflectance. A new lamp changes <span class=\"fl-inline\">E</span>. The perceived color can remain nearly stable despite this physical change, with the extent of stability depending on context.</p>",
   "other": {
-   "B": "<p>Reflected spectra change when illumination changes.</p>",
-   "C": "<p>Adaptation contributes substantially to constancy.</p>",
-   "D": "<p>Illusions and unusual illuminants show that recovery is not guaranteed.</p>"
+   "B": "<p>Even if the paper's reflectance stays fixed, its reflected spectrum depends on the incident light. A change of lamp generally changes that spectrum.</p>",
+   "C": "<p>Changing the spectral input can change the initial receptor signals. Adaptation and comparison with the surround can partly compensate for the change.</p>",
+   "D": "<p>A few receptor measurements can be shared by multiple spectra. Appearance alone cannot identify a unique reflectance function.</p>"
   }
  },
  "MCQ-46": {
