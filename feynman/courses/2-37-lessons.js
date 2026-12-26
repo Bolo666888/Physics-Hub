@@ -12,7 +12,7 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Parallel and antiparallel spin arrangements require different spatial wavefunctions, so their electrostatic expectation energies differ even though the force is not a classical magnetic torque. Averaging neighbor spins produces a self-consistent bias proportional to <i>M</i>. The pair energy must count each pair once; using the full effective field in every single-spin energy without a factor one-half double-counts interaction energy. The model predicts a Curie temperature and spontaneous solutions, but the exchange constants must come from a microscopic electronic calculation or experiment.</p>",
+    "body": "<p>For two identical electrons, the symmetry of the spin state fixes the exchange symmetry required of the spatial state. The corresponding electrostatic energies can differ. A spin Hamiltonian encodes that difference in <span class=\"fl-inline\">J_{ij}</span>. Its sign and magnitude require a microscopic calculation or measurement.</p><p>For symmetric pair couplings and zero self-coupling, summing over neighbors from each site counts both ends of every bond.</p><span class=\"fl-display\">-\\sum_{i&lt;j}J_{ij}\\mathbf S_i\\cdot\\mathbf S_j=-\\frac12\\sum_i\\mathbf S_i\\cdot\\sum_j J_{ij}\\mathbf S_j</span><p>In the two-state mean-field model the neighbors act like a field <span class=\"fl-inline\">\\lambda M</span>. A spin samples the full field <span class=\"fl-inline\">H+\\lambda M</span>, while the total interaction energy needs the factor of one half. For <span class=\"fl-inline\">H=0</span>, set <span class=\"fl-inline\">m=M/M_s</span> and define</p><span class=\"fl-display\">T_C=\\frac{\\mu_0\\mu\\lambda M_s}{k_B},\\qquad m=\\tanh\\!\\left(\\frac{T_C}{T}m\\right).</span><p>The slope of the right side at zero is <span class=\"fl-inline\">T_C/T</span>. Below <span class=\"fl-inline\">T_C</span> the slope exceeds one and the curve must bend over to stay between <span class=\"fl-inline\">-1</span> and <span class=\"fl-inline\">+1</span>. Two nonzero solutions appear, related by reversal of the magnetization.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>For <span class=\"fl-inline\">N</span> equal turns the cost is approximately <span class=\"fl-inline\">NJ(\\pi/N)^2/2=J\\pi^2/(2N)</span>. Doubling the width roughly halves the cost to <span class=\"fl-inline\">0.123J</span>. Counting affected bonds alone misses the quadratic decrease of the penalty at each bond.</p>"
+   },
+   {
+    "heading": "Self-check · Why did an iteration return zero below the transition?",
+    "kind": "check",
+    "body": "<p>A calculation starts at <span class=\"fl-inline\">m=0</span> and repeatedly substitutes into <span class=\"fl-inline\">m_{\\rm new}=\\tanh(1.25m)</span>. It always returns zero. Does this show that the material has no ordered solution? Predict the first step for <span class=\"fl-inline\">m=\\pm0.001</span>.</p>",
+    "answer": "<p>Zero is an exact fixed point, so an exactly symmetric start stays there. For a small disturbance,</p><span class=\"fl-display\">m_{\\rm new}=1.25m+O(m^3)\\simeq\\pm0.00125.</span><p>Its magnitude grows. Nonzero seeds of opposite signs approach opposite ordered branches. Finding one root by iteration does not establish that it is stable.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Use the self-consistent <i>M(T)</i> in the interaction energy and differentiate. Elementary mean field predicts a sharp change at <i>T<sub>C</sub></i>, whereas correlated clusters above the transition retain exchange energy and smear or reshape the heat-capacity curve. Magnetization also carries electronic angular momentum. Reversing a suspended specimen transfers compensating mechanical angular momentum to the body, the Einstein-de Haas effect; the inverse Barnett effect magnetizes a rotating body. Spin and orbital contributions modify the gyromagnetic ratio.</p>",
+    "body": "<p>At zero applied field use <span class=\"fl-inline\">m=M/M_s</span> with constant saturation scale <span class=\"fl-inline\">M_s</span> and put <span class=\"fl-inline\">t=T/T_C</span>. Inverting the nonzero mean-field branch <span class=\"fl-inline\">m=\\tanh(m/t)</span> gives a useful expansion near <span class=\"fl-inline\">t=1</span>.</p><span class=\"fl-display\">\\frac{m}{t}=\\operatorname{artanh}m=m+\\frac{m^3}{3}+O(m^5)</span><span class=\"fl-display\">m^2\\simeq3(1/t-1)\\simeq3(1-t)</span><p>Thus <span class=\"fl-inline\">M</span> vanishes as <span class=\"fl-inline\">(T_C-T)^{1/2}</span> in this model. The interaction energy per volume and its temperature derivative just below the transition obey</p><span class=\"fl-display\">u_{\\rm int}\\simeq-\\tfrac32\\mu_0\\lambda M_s^2(1-T/T_C)</span><span class=\"fl-display\">C_m\\simeq\\frac{3\\mu_0\\lambda M_s^2}{2T_C}.</span><p>Above <span class=\"fl-inline\">T_C</span> the uniform zero-field mean-field solution gives zero for this interaction contribution. Actual neighbor correlations can survive without a net moment and change the heat-capacity anomaly.</p><p>Magnetization also carries electronic angular momentum. Reversing a suspended sample can transfer angular momentum to its body in the Einstein–de Haas effect. Conversely, rotation can magnetize a sample in the Barnett effect. Orbital and spin contributions affect the measured ratio of moment to angular momentum.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,17 @@ Feynman.add('2-37', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The heat is again 200 J per mole. At the higher temperatures each joule supplies less entropy. The change is <span class=\"fl-inline\">4.0\\ln(250/200)=0.893\\,\\mathrm{J/(mol\\,K)}</span>. Measuring the area under <span class=\"fl-inline\">C_m/T</span> incorporates this weighting.</p>"
+   },
+   {
+    "heading": "Worked Example · Read a transition temperature from two measurements",
+    "kind": "example",
+    "body": "<p>Just below a continuous transition, the spontaneous magnetization is <span class=\"fl-inline\">120\\,\\mathrm{kA/m}</span> at <span class=\"fl-inline\">496\\,\\mathrm K</span> and <span class=\"fl-inline\">60\\,\\mathrm{kA/m}</span> at <span class=\"fl-inline\">499\\,\\mathrm K</span>. Use the leading mean-field law to estimate <span class=\"fl-inline\">T_C</span>. If <span class=\"fl-inline\">\\mu_0\\lambda M_s^2/2=1.50\\,\\mathrm{MJ/m^3}</span>, estimate the magnetic energy absorbed per volume over this interval.</p><p><b>Solution.</b> In this approximation <span class=\"fl-inline\">M^2</span> is linear in <span class=\"fl-inline\">T_C-T</span>. Take a ratio to cancel the unknown scale.</p><span class=\"fl-display\">\\frac{120^2}{60^2}=4=\\frac{T_C-496\\,\\mathrm K}{T_C-499\\,\\mathrm K}</span><p>Thus <span class=\"fl-inline\">T_C=500\\,\\mathrm K</span>. The magnetic heat capacity per volume just below the transition is approximately constant.</p><span class=\"fl-display\">C_m\\simeq\\frac{3(1.50\\times10^6)}{500}=9000\\,\\mathrm{J/(m^3\\,K)}</span><p>Warming through three kelvin raises the magnetic energy by about <span class=\"fl-inline\">27\\,\\mathrm{kJ/m^3}</span>. A straight-line fit of <span class=\"fl-inline\">M</span> itself would extrapolate to <span class=\"fl-inline\">502\\,\\mathrm K</span> and miss the square-root dependence.</p>"
+   },
+   {
+    "heading": "Self-check · Extrapolate the approximation",
+    "kind": "check",
+    "body": "<p>What value of <span class=\"fl-inline\">m</span> would the leading square-root expression predict at <span class=\"fl-inline\">T=T_C/2</span>? Identify the precise step that has failed.</p>",
+    "answer": "<p>It predicts <span class=\"fl-inline\">m\\simeq\\sqrt{3/2}\\simeq1.22</span>, exceeding saturation. Dividing the series for <span class=\"fl-inline\">\\operatorname{artanh}m</span> by <span class=\"fl-inline\">m</span> and retaining only the first correction requires <span class=\"fl-inline\">m^2\\ll1</span>. Replacing <span class=\"fl-inline\">1/t-1</span> by <span class=\"fl-inline\">1-t</span> also assumes <span class=\"fl-inline\">t</span> near one. The original hyperbolic tangent remains bounded at all temperatures.</p>"
    }
   ]
  },
