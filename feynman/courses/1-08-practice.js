@@ -688,7 +688,7 @@ Feynman.add('1-08', 'practice', {
    "id": "FRQ-13",
    "page": 18,
    "title": "Reconstruct motion from acceleration",
-   "prompt": "<p>Acceleration is <i>a<sub>x</sub>(t)=6t-4 m s<sup>−2</sup></i>, with <i>v<sub>x</sub>(0)=5.0 m s<sup>−1</sup></i> and <i>x(0)=-2.0 m</i>.</p><p><b>(a)</b> Integrate to find <i>v<sub>x</sub>(t)</i>. <b>(3 points)</b></p><p><b>(b)</b> Integrate again to find <i>x(t)</i>. <b>(3 points)</b></p><p><b>(c)</b> Evaluate <i>x</i>, <i>v<sub>x</sub></i>, and <i>a<sub>x</sub></i> at <i>t=2.0 s</i>. <b>(3 points)</b></p><p><b>(d)</b> Describe how the answers would change if the same acceleration were paired with different initial conditions. <b>(3</b> <b>points)</b></p>",
+   "prompt": "<p>Take <span class=\"fl-inline\">t</span> as the numerical time in seconds. The acceleration is <span class=\"fl-inline\">a_x(t)=(6t-4)\\,\\mathrm{m/s^2}</span>, with <span class=\"fl-inline\">v_x(0)=5.0\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">x(0)=-2.0\\,\\mathrm m</span>.</p><p><b>(a)</b> Integrate to find <i>v<sub>x</sub>(t)</i>. <b>(3 points)</b></p><p><b>(b)</b> Integrate again to find <i>x(t)</i>. <b>(3 points)</b></p><p><b>(c)</b> Evaluate <i>x</i>, <i>v<sub>x</sub></i>, and <i>a<sub>x</sub></i> at <i>t=2.0 s</i>. <b>(3 points)</b></p><p><b>(d)</b> Describe how the answers would change if the same acceleration were paired with different initial conditions. <b>(3</b> <b>points)</b></p>",
    "section": "5"
   },
   {
