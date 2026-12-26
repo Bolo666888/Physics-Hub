@@ -54,7 +54,7 @@ Feynman.add('2-11', 'lessons', [
     "major": true
    },
    {
-    "heading": "Worked example - Residual polarization in a small sample",
+    "heading": "Worked example 2A - Residual polarization in a small sample",
     "kind": "example",
     "body": "<p>A cell contains <span class=\"fl-inline\">n=10^6</span> independent molecules at random isotropic orientations, each with dipole magnitude <span class=\"fl-inline\">p_0</span>. The number density is <span class=\"fl-inline\">N</span>. What is the root-mean-square magnitude of the instantaneous polarization compared with the value <span class=\"fl-inline\">Np_0</span> for complete alignment?</p><p><b>Solution.</b> The vector mean is zero. To measure typical fluctuations, square the vector sum before averaging. Different molecules are independent and have zero mean, so each cross term <span class=\"fl-inline\">\\langle\\mathbf p_i\\cdot\\mathbf p_j\\rangle</span> with <span class=\"fl-inline\">i\\ne j</span> vanishes.</p><span class=\"fl-display\">\\left\\langle\\left|\\sum_i\\mathbf p_i\\right|^2\\right\\rangle=np_0^2</span><p>Taking the square root and dividing by the volume <span class=\"fl-inline\">n/N</span> gives <span class=\"fl-inline\">P_{\\rm rms}=Np_0/\\sqrt n</span>. The typical magnitude is <span class=\"fl-inline\">10^{-3}</span> of complete alignment. The root-mean-square magnitude can be positive even though the mean vector vanishes.</p>"
    },
@@ -121,7 +121,7 @@ Feynman.add('2-11', 'lessons', [
     "major": true
    },
    {
-    "heading": "Worked example - A negative response above resonance",
+    "heading": "Worked example 4A - A negative response above resonance",
     "kind": "example",
     "body": "<p>Measure only the component of a bound charge's dipole oscillating at the drive frequency. At the field amplitude used, a static calculation gives <span class=\"fl-inline\">p_{\\rm st}=3.0\\times10^{-31}\\,\\mathrm{C\\,m}</span>. In the lossless oscillator model, what are the signed coefficients at <span class=\"fl-inline\">\\omega=\\omega_0/2</span> and <span class=\"fl-inline\">\\omega=2\\omega_0</span>?</p><p><b>Solution.</b> Divide the driven expression by the static one. Both contain the same charge, mass and field amplitude.</p><span class=\"fl-display\">\\frac{p_\\omega}{p_{\\rm st}}=\\frac1{1-(\\omega/\\omega_0)^2}</span><p>The two factors are <span class=\"fl-inline\">4/3</span> and <span class=\"fl-inline\">-1/3</span>. Thus the first coefficient is <span class=\"fl-inline\">4.0\\times10^{-31}\\,\\mathrm{C\\,m}</span>, and the second is <span class=\"fl-inline\">-1.0\\times10^{-31}\\,\\mathrm{C\\,m}</span>. A negative coefficient means the driven dipole is opposite to the field at an electric crest. Its oscillation amplitude, a magnitude, is positive.</p><p>At exact resonance the assumed cosine solution has a zero coefficient on the left of the equation of motion. A finite nonzero drive cannot be balanced by that ansatz. In the ideal model a resonant term grows with time, and real systems have damping and other limitations.</p>"
    },
@@ -194,7 +194,7 @@ Feynman.add('2-11', 'lessons', [
     "heading": "Self-check"
    },
    {
-    "heading": "Worked example - How far can the linear law be trusted?",
+    "heading": "Worked example 6A - How far can the linear law be trusted?",
     "kind": "example",
     "body": "<p>Compare the exact mean projection with the weak-field prediction when the alignment energy equals the thermal energy, <span class=\"fl-inline\">a=1</span>. Which value would the linear formula give at <span class=\"fl-inline\">a=4</span>?</p><p><b>Solution.</b> Express the hyperbolic cotangent in exponentials. At <span class=\"fl-inline\">a=1</span>,</p><span class=\"fl-display\">L(1)=\\frac{e^2+1}{e^2-1}-1=\\frac{2}{e^2-1}\\simeq0.313 .</span><p>The linear value is <span class=\"fl-inline\">1/3\\simeq0.333</span>, about <span class=\"fl-inline\">6.5\\%</span> above the exact mean. The cubic correction gives <span class=\"fl-inline\">1/3-1/45\\simeq0.311</span>, much closer. At <span class=\"fl-inline\">a=4</span>, linear extrapolation predicts <span class=\"fl-inline\">4/3</span> of the full dipole, which exceeds even perfect alignment. The exact result is <span class=\"fl-inline\">\\coth4-1/4\\simeq0.751</span>.</p><p>All these numbers are fractions of <span class=\"fl-inline\">p_0</span>. They test the angular model under specified dimensionless conditions. In an actual sample, breakdown or interactions may intervene before the highest fields can be reached.</p>"
    }
@@ -255,7 +255,7 @@ Feynman.add('2-11', 'lessons', [
     "major": true
    },
    {
-    "heading": "Worked example - A spherical void that allows the material to readjust",
+    "heading": "Worked example 8A - A spherical void that allows the material to readjust",
     "kind": "example",
     "body": "<p>A vacuum sphere of radius <span class=\"fl-inline\">a</span> lies in a very large linear isotropic dielectric of relative permittivity <span class=\"fl-inline\">\\kappa</span>. The electric field far away is <span class=\"fl-inline\">E_0\\hat{\\mathbf z}</span>. With no free surface charge, find the field inside the physical void and compare it with the frozen-polarization construction at <span class=\"fl-inline\">\\kappa=4</span>.</p><p><b>Solution.</b> Axial symmetry and the uniform far field suggest potentials proportional to <span class=\"fl-inline\">\\cos\\theta</span>. Use the solution regular at the center inside and add a decaying dipole term outside.</p><span class=\"fl-display\">\\phi_{\\rm in}=-E_c r\\cos\\theta</span><span class=\"fl-display\">\\phi_{\\rm out}=\\left(-E_0r+\\frac{A}{r^2}\\right)\\cos\\theta</span><p>Both satisfy Laplace's equation in their own regions. At <span class=\"fl-inline\">r=a</span> continuity of the potential gives <span class=\"fl-inline\">E_c=E_0-A/a^3</span>. Taking the negative radial derivative on each side and matching normal displacement gives</p><span class=\"fl-display\">\\epsilon_0 E_c=\\kappa\\epsilon_0(E_0+2A/a^3).</span><p>Eliminate <span class=\"fl-inline\">A/a^3=E_0-E_c</span> to find <span class=\"fl-inline\">E_c=\\kappa(3E_0-2E_c)</span>. Thus the uniform field in the void is</p><span class=\"fl-display\">E_c=\\frac{3\\kappa}{1+2\\kappa}E_0 .</span><p>At <span class=\"fl-inline\">\\kappa=4</span> this gives <span class=\"fl-inline\">4E_0/3</span>. Holding the original <span class=\"fl-inline\">P=\\epsilon_0(\\kappa-1)E_0</span> fixed would have given <span class=\"fl-inline\">E_0+P/(3\\epsilon_0)=2E_0</span>. The difference comes from allowing the dielectric around the void to respond to the changed field.</p>"
    },
@@ -381,7 +381,7 @@ Feynman.add('2-11', 'lessons', [
     "major": true
    },
    {
-    "heading": "Worked example - Can polarization point away from the applied field?",
+    "heading": "Worked example 12A - Can polarization point away from the applied field?",
     "kind": "example",
     "body": "<p>In the principal axes of a transparent crystal the static relative permittivities in the <span class=\"fl-inline\">xy</span> plane are <span class=\"fl-inline\">\\kappa_x=3</span> and <span class=\"fl-inline\">\\kappa_y=5</span>. A uniform <b>internal</b> field points at <span class=\"fl-inline\">45^\\circ</span> to <span class=\"fl-inline\">+x</span> with equal positive components <span class=\"fl-inline\">E_0</span>. Find the directions of <span class=\"fl-inline\">\\mathbf P</span> and <span class=\"fl-inline\">\\mathbf D</span>.</p><p><b>Solution.</b> Subtract one from the relative permittivities for the response of the material alone. The vacuum contribution belongs in <span class=\"fl-inline\">\\mathbf D</span>.</p><span class=\"fl-display\">\\begin{aligned}\\mathbf P&amp;=\\epsilon_0 E_0(2\\hat{\\mathbf x}+4\\hat{\\mathbf y}),\\\\\\mathbf D&amp;=\\epsilon_0 E_0(3\\hat{\\mathbf x}+5\\hat{\\mathbf y}).\\end{aligned}</span><p>The angles measured from <span class=\"fl-inline\">+x</span> are <span class=\"fl-inline\">\\arctan(4/2)\\simeq63.4^\\circ</span> and <span class=\"fl-inline\">\\arctan(5/3)\\simeq59.0^\\circ</span>. Both vectors tilt toward the more responsive <span class=\"fl-inline\">y</span> axis. Adding <span class=\"fl-inline\">\\epsilon_0\\mathbf E</span> to <span class=\"fl-inline\">\\mathbf P</span> brings the direction of <span class=\"fl-inline\">\\mathbf D</span> closer to the applied field.</p>"
    },
@@ -448,7 +448,7 @@ Feynman.add('2-11', 'lessons', [
     "major": true
    },
    {
-    "heading": "Worked example - When a local minimum disappears",
+    "heading": "Worked example 14A - When a local minimum disappears",
     "kind": "example",
     "body": "<p>Below <span class=\"fl-inline\">T_c</span> let <span class=\"fl-inline\">A=a(T_c-T)&gt;0</span>. Prepare the positive-polarization state. In a uniform model with no switching until the local minimum loses stability, find the reverse field where that happens.</p><p><b>Solution.</b> The stationary relation is <span class=\"fl-inline\">E=-AP+bP^3</span>. On the positive branch, the curvature vanishes when <span class=\"fl-inline\">-A+3bP^2=0</span>. The polarization there is <span class=\"fl-inline\">P_*= \\sqrt{A/(3b)}=P_s/\\sqrt3</span>. Use <span class=\"fl-inline\">bP_*^2=A/3</span> in the field relation.</p><span class=\"fl-display\">E_*=-AP_*+\\frac{A}{3}P_*=-\\frac{2A^{3/2}}{3\\sqrt{3b}} .</span><p>The sign is negative, as required to oppose the prepared state. This field marks the end of a metastable branch in the uniform quartic model. Nucleation and domain motion can allow an actual specimen to switch earlier. The result is not a prediction of a universal measured coercive field.</p>"
    },

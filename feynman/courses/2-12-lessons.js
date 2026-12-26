@@ -93,7 +93,7 @@ Feynman.add('2-12', 'lessons', [
     "answer": "<p><b>Answer.</b> The required normal derivative is zero. At the plane, equal mirror sources have normal gradient components that cancel; opposite signs would instead cancel the scalar value.</p>"
    },
    {
-    "heading": "Worked Example · A slab with surface cooling",
+    "heading": "Worked Example 5A · A slab with surface cooling",
     "kind": "example",
     "body": "<p>The back of a slab of thickness <span class=\"fl-inline\">L</span> is held at <span class=\"fl-inline\">T_b&gt;T_{\\rm amb}</span>. Its front loses heat through a coefficient <span class=\"fl-inline\">H</span>. Find the steady flux <span class=\"fl-inline\">j</span> and front temperature <span class=\"fl-inline\">T_s</span> in one dimension with constant conductivity <span class=\"fl-inline\">K</span> and no internal heating.</p><p><b>Solution.</b> The temperature is linear in the slab. Write the two temperature drops in terms of the same outgoing flux.</p><span class=\"fl-display\">T_b-T_s=\\frac{jL}{K},\\qquad T_s-T_{\\rm amb}=\\frac jH</span><p>Adding cancels <span class=\"fl-inline\">T_s</span>. Each contribution to the ratio of temperature drop to heat flux, <span class=\"fl-inline\">L/K</span> and <span class=\"fl-inline\">1/H</span>, has units of <span class=\"fl-inline\">\\mathrm{m^2\\,K/W}</span>.</p><span class=\"fl-display\">j=\\frac{T_b-T_{\\rm amb}}{L/K+1/H}</span><span class=\"fl-display\">T_s-T_{\\rm amb}=\\frac{T_b-T_{\\rm amb}}{1+HL/K}</span><p>For <span class=\"fl-inline\">HL/K\\ll1</span>, most of the drop is between the surface and the air. For <span class=\"fl-inline\">HL/K\\gg1</span>, the surface approaches ambient temperature and most of the drop is inside the slab.</p>"
    },
@@ -195,7 +195,7 @@ Feynman.add('2-12', 'lessons', [
     "answer": "<p><b>Answer.</b> No. Diffusion removes particles through the surrounding medium. Density is largest at the center and falls quadratically inside; the ideal center value is three halves of the boundary value.</p>"
    },
    {
-    "heading": "Worked example - A finite outer boundary",
+    "heading": "Worked example 10A - A finite outer boundary",
     "kind": "example",
     "body": "<p><b>Problem.</b> Keep the uniform source and constant <span class=\"fl-inline\">D</span> but impose <span class=\"fl-inline\">N(b)=0</span> at a spherical boundary <span class=\"fl-inline\">b=2a</span>. There is no absorption in the intervening material. Find the new center-to-edge density ratio.</p><p><b>Solution.</b> The production inside each radius has not changed. The edge current is still <span class=\"fl-inline\">S_0a/3</span>, but the exterior density integral now stops at <span class=\"fl-inline\">b</span>,</p><span class=\"fl-display\">N(a)=\\frac{S_0a^3}{3D}\\left(\\frac1a-\\frac1b\\right)=\\frac{S_0a^2}{6D}.</span><p>The increase from the edge to the center depends only on the interior current. It remains <span class=\"fl-inline\">S_0a^2/(6D)</span>. Thus <span class=\"fl-inline\">N(0)=S_0a^2/(3D)</span> and the ratio is <b>2</b>.</p><p>Moving the zero-density boundary inward subtracts a constant from the old profile throughout the remaining region. It changes both densities without changing their difference or the flux.</p>"
    },
@@ -243,7 +243,7 @@ Feynman.add('2-12', 'lessons', [
     "answer": "<p><b>Answer.</b> No. A vortex may have zero divergence but nonzero curl. Both conditions are needed before a single-valued harmonic velocity potential supplies the electrostatic analog.</p>"
    },
    {
-    "heading": "Worked Example · From surface speed to pressure and drag",
+    "heading": "Worked Example 11A · From surface speed to pressure and drag",
     "kind": "example",
     "body": "<p>Assume steady inviscid irrotational flow with constant density <span class=\"fl-inline\">\\rho</span> and neglect gravity. Given the sphere’s surface speed, find the pressure relative to its far-field value <span class=\"fl-inline\">p_\\infty</span>. What net force does this pressure exert along the incident flow?</p><p><b>Solution.</b> Bernoulli’s constant is uniform for this potential flow. Equate <span class=\"fl-inline\">p+\\rho v^2/2</span> at the surface and far upstream.</p><span class=\"fl-display\">p(a,\\theta)-p_\\infty=\\frac{\\rho v_0^2}{2}\\left(1-\\frac94\\sin^2\\theta\\right)</span><p>At the poles the pressure rise is <span class=\"fl-inline\">\\rho v_0^2/2</span>. At the equator the pressure difference is <span class=\"fl-inline\">-5\\rho v_0^2/8</span>. An axial force requires the projection of the inward pressure force. With <span class=\"fl-inline\">dA=2\\pi a^2\\sin\\theta\\,d\\theta</span> for a ring,</p><span class=\"fl-display\">F_z=-2\\pi a^2\\int_0^\\pi p(a,\\theta)\\cos\\theta\\sin\\theta\\,d\\theta=0.</span><p>The rings at <span class=\"fl-inline\">\\theta</span> and <span class=\"fl-inline\">\\pi-\\theta</span> have equal pressures and opposite axial projections. Zero ideal drag here follows from the symmetry of this solution. A wake changes that symmetry in a real flow.</p>"
    },
@@ -287,7 +287,7 @@ Feynman.add('2-12', 'lessons', [
     "answer": "<p><b>Answer.</b> The <span class=\"fl-inline\">m</span>th lateral harmonic has wavenumber <span class=\"fl-inline\">2\\pi m/b</span>. Moving down by <span class=\"fl-inline\">\\Delta z</span> multiplies its amplitude by <span class=\"fl-inline\">e^{-2\\pi m\\Delta z/b}</span>. For example, at an added distance <span class=\"fl-inline\">b/(2\\pi)</span> the fundamental retains <span class=\"fl-inline\">e^{-1}</span> of its amplitude while the third harmonic retains only <span class=\"fl-inline\">e^{-3}</span>. The average is unaffected in the infinite-array model.</p>"
    },
    {
-    "heading": "Worked Example · How much lamp power reaches a circular table?",
+    "heading": "Worked Example 12A · How much lamp power reaches a circular table?",
     "kind": "example",
     "body": "<p>A small isotropic lamp is a height <span class=\"fl-inline\">z</span> above the center of a horizontal disk of radius <span class=\"fl-inline\">R</span>. Find the fraction of its total power intercepted by the disk. Assume no reflection or absorption in transit.</p><p><b>Solution.</b> A ring of radius <span class=\"fl-inline\">\\rho</span> receives <span class=\"fl-inline\">I_n(\\rho)</span> times its area <span class=\"fl-inline\">2\\pi\\rho\\,d\\rho</span>. Integrate over the disk.</p><span class=\"fl-display\">P_R=2\\pi Sz\\int_0^R\\frac{\\rho\\,d\\rho}{(\\rho^2+z^2)^{3/2}}</span><span class=\"fl-display\">=2\\pi S\\left(1-\\frac{z}{\\sqrt{R^2+z^2}}\\right)</span><p>Divide by <span class=\"fl-inline\">4\\pi S</span> for the fraction of all emitted power. An infinite plane collects half of it, since the upper hemisphere is unobstructed. A small disk with <span class=\"fl-inline\">R\\ll z</span> receives approximately <span class=\"fl-inline\">\\pi R^2 S/z^2</span>, its area times the central irradiance.</p>"
    },
