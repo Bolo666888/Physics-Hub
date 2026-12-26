@@ -45,6 +45,17 @@ Feynman.add('2-03', 'lessons', [
     "body": "<p>The gradient theorem does not say every vector line integral depends only on endpoints. It applies when the integrand is the gradient of a well-defined scalar on the relevant domain. A potential guessed locally may fail globally if the domain contains holes or singularities.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Worked Example · Change one coefficient and compare paths",
+    "kind": "example",
+    "body": "<p>Replace the field in Example 1 by <span class=\"fl-inline\">\\mathbf A=(y,2x)</span>. Compare the line integral from <span class=\"fl-inline\">(0,0)</span> to <span class=\"fl-inline\">(1,1)</span> on the parabola <span class=\"fl-inline\">y=x^2</span> and the chord <span class=\"fl-inline\">y=x</span>. Could this field be the gradient of a single-valued scalar on the whole plane?</p><p><b>Solution.</b> The differential to integrate is <span class=\"fl-inline\">y\\,dx+2x\\,dy</span>. On the parabola <span class=\"fl-inline\">dy=2x\\,dx</span>, so</p><span class=\"fl-display\">I_{\\rm parabola}=\\int_0^1(x^2+4x^2)\\,dx=\\frac53.</span><p>On the chord <span class=\"fl-inline\">dy=dx</span> and both coordinates equal <span class=\"fl-inline\">x</span>, giving</p><span class=\"fl-display\">I_{\\rm chord}=\\int_0^1(x+2x)\\,dx=\\frac32.</span><p>Returning by the chord reverses its contribution. The closed integral is <span class=\"fl-inline\">5/3-3/2=1/6</span>, so the field fails the path-independence test. In the original field the coefficient of <span class=\"fl-inline\">x\\,dy</span> was one and the differential was exactly <span class=\"fl-inline\">d(xy)</span>.</p>"
+   },
+   {
+    "heading": "Self-check · Does walking faster change the integral?",
+    "kind": "check",
+    "body": "<p>For the modified field <span class=\"fl-inline\">\\mathbf A=(y,2x)</span>, replace the chord parameterization by <span class=\"fl-inline\">\\mathbf r(t)=(t^3,t^3)</span> on <span class=\"fl-inline\">0\\le t\\le1</span>. Does the integral change? Explain why omitting the tangent factor would lead you astray.</p>",
+    "answer": "<p>The path and direction are unchanged. Its tangent is <span class=\"fl-inline\">\\mathbf r'(t)=(3t^2,3t^2)</span>, so</p><span class=\"fl-display\">\\int_0^1(t^3,2t^3)\\cdot(3t^2,3t^2)\\,dt</span><span class=\"fl-display\">=\\int_0^1 9t^5\\,dt=\\frac32.</span><p>Integrating <span class=\"fl-inline\">3t^3</span> alone would assign equal weight to equal time intervals. The line integral weights the displacement actually covered in each interval.</p>"
    }
   ]
  },
@@ -94,6 +105,12 @@ Feynman.add('2-03', 'lessons', [
     "body": "<p>The scalar integral <span class=\"fl-inline\">\\int_S|\\mathbf A|\\,da</span> adds the full magnitude at every point. The flux <span class=\"fl-inline\">\\int_S\\mathbf A\\cdot d\\mathbf a</span> keeps track of the angle and direction at each patch. A surface with as much entering as leaving can have a large first integral and zero net flux.</p>",
     "heading": "Why absolute values give a different measurement",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · Flux through a translated slope",
+    "kind": "check",
+    "body": "<p>Keep the unit square underneath Example 4 but raise the surface to <span class=\"fl-inline\">z=x+y+b</span>. For the field <span class=\"fl-inline\">\\mathbf A=(x,y,z)</span> find its upward flux as a function of <span class=\"fl-inline\">b</span>. What is special about <span class=\"fl-inline\">b=0</span>?</p>",
+    "answer": "<p>Translating the surface changes the values of the field while preserving the upward area vector <span class=\"fl-inline\">(-1,-1,1)\\,dx\\,dy</span>. Their dot product on the surface is</p><span class=\"fl-display\">[-x-y+(x+y+b)]\\,dx\\,dy=b\\,dx\\,dy.</span><p>The projected square has unit area, so the flux is <span class=\"fl-inline\">b</span>. At <span class=\"fl-inline\">b=0</span> the plane passes through the origin and the position vector is tangent everywhere. The field can be large on the patch while contributing zero normal flux.</p>"
    }
   ]
  },
@@ -143,6 +160,12 @@ Feynman.add('2-03', 'lessons', [
     "body": "<p>Gauss's theorem is always true under its mathematical hypotheses, but it is not always computationally useful. A known divergence may yield flux without yielding pointwise boundary field. Factoring a field magnitude outside the surface integral requires symmetry beyond the theorem.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · A missing face on a cube",
+    "kind": "check",
+    "body": "<p>The vector field <span class=\"fl-inline\">\\mathbf A=(x^2,y,z)</span> fills the unit cube <span class=\"fl-inline\">0\\le x,y,z\\le1</span>. The top face <span class=\"fl-inline\">z=1</span> is removed. Find the outward flux through the five remaining faces. Why would applying the divergence theorem directly to those five faces fail?</p>",
+    "answer": "<p>Close the cube temporarily. Its divergence is <span class=\"fl-inline\">2x+2</span>, so the total outward flux is</p><span class=\"fl-display\">\\Phi_{\\rm closed}=\\int_0^1(2x+2)\\,dx=3.</span><p>The missing top has outward normal <span class=\"fl-inline\">+\\hat{\\mathbf z}</span> and <span class=\"fl-inline\">A_z=1</span>, giving flux <span class=\"fl-inline\">1</span>. Subtract it to obtain <span class=\"fl-inline\">\\Phi_{\\rm five}=2</span>. Only the <span class=\"fl-inline\">x=1</span> and <span class=\"fl-inline\">y=1</span> faces contribute to this remainder. The five open faces by themselves do not bound a volume.</p>"
    }
   ]
  },
