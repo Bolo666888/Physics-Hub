@@ -215,7 +215,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A recorded axon produces <i>12</i> spikes in <i>0.20 s</i> after a light turns on and later produces <i>8</i> spikes in <i>1.0 s</i> during steady illumination. The initial average rate is <i>60 s<sup>−1</sup></i>; the adapted rate is <i>8 s<sup>−1</sup></i>. Identical spike height does not imply identical response strength.</p>",
+    "body": "<p>An axon produces 12 spikes in the first <span class=\"fl-inline\">0.20\\,\\mathrm s</span> of illumination and 8 spikes in a later <span class=\"fl-inline\">1.0\\,\\mathrm s</span> window. How much does its mean firing rate change?</p><p><b>Solution.</b> The windows differ in length. Divide each count by the duration of its own window.</p><span class=\"fl-display\">r_{\\rm onset}=\\frac{12}{0.20\\,\\mathrm s}=60\\,\\mathrm{s^{-1}},</span><span class=\"fl-display\">r_{\\rm later}=\\frac{8}{1.0\\,\\mathrm s}=8\\,\\mathrm{s^{-1}}.</span><p>The initial rate is <span class=\"fl-inline\">60/8=7.5</span> times the later rate. Comparing only the counts would suggest a factor of <span class=\"fl-inline\">12/8=1.5</span>. The rate can carry a strong change of signal even when individual spikes have the same height.</p>",
     "heading": "Worked Example 11 - Rate code",
     "kind": "example"
    },
@@ -225,12 +225,12 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Let direct excitations be <i>(e<sub>1</sub>,e<sub>2</sub>,e<sub>3</sub>)=(10,10,0)</i>, and let each unit receive weight <i>0.20</i> from its immediate neighbor. Then</p><span class=\"fl-display\">y_1=10-0.20(10)=8</span><span class=\"fl-display\">y_2=10-0.20(10)-0.20(0)=8</span><span class=\"fl-display\">y_3=0-0.20(10)=-2</span><p>If firing rates cannot be negative, a rectifying nonlinearity clips the last value to zero. The simple model predicts enhanced contrast but also reminds us that real neurons are nonlinear.</p>",
+    "body": "<p>Three cells have direct excitations <span class=\"fl-inline\">(10,10,0)</span>. Each immediately adjacent cell contributes inhibition with weight <span class=\"fl-inline\">0.20</span>. What does this model predict at the dark edge?</p><p><b>Solution.</b> Cell 1 has only one neighbor. Cell 2 has a bright neighbor and a dark one. Cell 3 gets no direct excitation but receives inhibition from cell 2.</p><span class=\"fl-display\">y_1=10-0.20(10)=8</span><span class=\"fl-display\">y_2=10-0.20(10)-0.20(0)=8</span><span class=\"fl-display\">y_3=0-0.20(10)=-2</span><p>The negative output of cell 3 is a signed model signal. A nonnegative rate model can use <span class=\"fl-inline\">r_i=\\max(0,y_i)</span>, giving <span class=\"fl-inline\">(8,8,0)</span>. The two bright cells still have equal outputs because each has exactly one bright neighbor. A comparison with a fully surrounded bright cell is needed to demonstrate the bright-side enhancement.</p>",
     "heading": "Worked Example 12 - Three-cell inhibition",
     "kind": "example"
    },
    {
-    "body": "<p>In a five-neighbor toy array with <i>e=10</i> everywhere and four inhibitory neighbors of weight <i>0.15</i>, an interior output is <i>10-4(0.15)(10)=4</i>. A bright unit on a boundary with only two bright neighbors gives <i>10-2(0.15)(10)=7</i>. The edge-to-interior ratio is <i>7/4=1.75</i>, even though the physical bright-side intensity is uniform.</p>",
+    "body": "<p>Consider five cells, one center and four neighbors. The center always receives excitation <span class=\"fl-inline\">10</span>. Each bright neighbor also receives <span class=\"fl-inline\">10</span>, each dark neighbor receives zero and the inhibitory weight is <span class=\"fl-inline\">0.15</span>. Compare uniform brightness with a boundary where only two neighbors are bright.</p><p><b>Solution.</b> Count the bright neighbors in the inhibitory sum, keeping the center fixed.</p><span class=\"fl-display\">y_{\\rm uniform}=10-4(0.15)(10)=4,</span><span class=\"fl-display\">y_{\\rm edge}=10-2(0.15)(10)=7.</span><p>The edge signal is <span class=\"fl-inline\">7/4=1.75</span> times the interior signal because two inhibitory contributions are missing. The local incident light on the central cell is unchanged.</p>",
     "heading": "Worked Example 13 - Uniform field versus edge",
     "kind": "example"
    },
@@ -485,7 +485,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Stimulus A evokes ten spikes evenly over one second. Stimulus B evokes ten spikes within the first <i>50 ms</i> and none afterward. Equal total count does not imply equal response: B announces a sharp onset, while A represents sustained input.</p>",
+    "body": "<p>Two stimuli each cause ten spikes in one second. For A the spikes are evenly spaced. For B all ten occur during the first <span class=\"fl-inline\">50\\,\\mathrm{ms}</span>. Can a one-second mean distinguish them?</p><p><b>Solution.</b> Both one-second rates are <span class=\"fl-inline\">10\\,\\mathrm{s^{-1}}</span>. Divide B into the initial burst and the rest.</p><span class=\"fl-display\">r_{\\rm burst}=\\frac{10}{0.050\\,\\mathrm s}=200\\,\\mathrm{s^{-1}},\\qquad r_{\\rm rest}=0.</span><p>The burst rate is twenty times the full-window mean. A trace of spike times preserves this onset signal. The one-second count alone loses it.</p>",
     "heading": "Worked Example 25 - Equal count, different message",
     "kind": "example"
    },
