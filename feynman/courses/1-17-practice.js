@@ -375,19 +375,19 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>In <i>S</i>, <i>E=5.00 GeV</i>, <i>p<sub>x</sub>=3.00 GeV/c</i>, and <i>p<sub>y</sub>=2.00 GeV/c</i>. For <i>V=0.60c</i>, what are <i>E'</i> and <i>p'<sub>x</sub></i>?</p>",
+   "prompt": "<p>A particle in frame <span class=\"fl-inline\">S</span> has <span class=\"fl-inline\">E=5.00\\,\\mathrm{GeV}</span>, <span class=\"fl-inline\">p_x=3.00\\,\\mathrm{GeV}/c</span> and <span class=\"fl-inline\">p_y=2.00\\,\\mathrm{GeV}/c</span>. Boost to an observer moving at <span class=\"fl-inline\">+0.60c</span> along <span class=\"fl-inline\">x</span>. What are <span class=\"fl-inline\">(E',p'_xc)</span> in <span class=\"fl-inline\">\\mathrm{GeV}</span>?</p>",
    "choices": [
-    "<i>E'=2.50 GeV, p'<sub>x</sub>=1.00 GeV/c</i>",
-    "<i>E'=4.00 GeV, p'<sub>x</sub>=2.00 GeV/c</i>",
-    "<i>E'=4.00 GeV, p'<sub>x</sub>=0</i>",
-    "<i>E'=5.00 GeV, p'<sub>x</sub>=0</i>"
+    "<span class=\"fl-inline\">(3.20,0)</span>",
+    "<span class=\"fl-inline\">(4.00,2.00)</span>",
+    "<span class=\"fl-inline\">(4.00,0)</span>",
+    "<span class=\"fl-inline\">(5.00,0)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Which statement describes photon four-momentum?</p>",
+   "prompt": "<p>For a photon of positive energy in vacuum, what is the character of its four-momentum?</p>",
    "choices": [
     "It is the zero vector because photon invariant mass is zero.",
     "It is a nonzero null vector satisfying <i>E=pc</i>.",
@@ -399,48 +399,48 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>An observer chases a <i>+x</i> photon at speed <i>0.80c</i>. What frequency factor does the observer measure?</p>",
+   "prompt": "<p>A photon travels along <span class=\"fl-inline\">+x</span>. An observer moves in the same direction at <span class=\"fl-inline\">0.80c</span> relative to the laboratory. What is the ratio <span class=\"fl-inline\">\\nu'/\\nu</span> of observed frequency to lab frequency?</p>",
    "choices": [
-    "<i>3</i>",
-    "<i>5/3</i>",
-    "<i>3/5</i>",
-    "<i>1/3</i>"
+    "<span class=\"fl-inline\">3</span>",
+    "<span class=\"fl-inline\">5/3</span>",
+    "<span class=\"fl-inline\">3/5</span>",
+    "<span class=\"fl-inline\">1/3</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>Why may energy be a scalar under spatial rotations but not a Lorentz scalar?</p>",
+   "prompt": "<p>Why is the energy of a single particle unchanged by a rotation of spatial axes but generally changed by a Lorentz boost?</p>",
    "choices": [
-    "Energy has no units under a boost.",
+    "A boost changes the unit in which energy is defined.",
     "A boost mixes energy with momentum, whereas a spatial rotation does not.",
-    "Spatial rotations change invariant mass.",
-    "Lorentz scalars must be zero."
+    "A rotation changes the particle's invariant mass.",
+    "All Lorentz scalars vanish for massive particles."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>If <i>A<sup>μ</sup>=(A<sup>0</sup>,A<sup>1</sup>,A<sup>2</sup>,A<sup>3</sup>)</i>, what is <i>A<sub>μ</sub></i> under the chapter's metric?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">A^\\mu=(A^0,A^1,A^2,A^3)</span>. With <span class=\"fl-inline\">g_{\\mu\\nu}=\\operatorname{diag}(1,-1,-1,-1)</span>, which tuple gives <span class=\"fl-inline\">A_\\mu</span>?</p>",
    "choices": [
-    "<i>(-A<sup>0</sup>,A<sup>1</sup>,A<sup>2</sup>,A<sup>3</sup>)</i>",
-    "<i>(A<sup>0</sup>,A<sup>1</sup>,A<sup>2</sup>,A<sup>3</sup>)</i>",
-    "<i>(A<sup>0</sup>,-A<sup>1</sup>,-A<sup>2</sup>,-A<sup>3</sup>)</i>",
-    "<i>(-A<sup>0</sup>,-A<sup>1</sup>,-A<sup>2</sup>,-A<sup>3</sup>)</i>"
+    "<span class=\"fl-inline\">(-A^0,A^1,A^2,A^3)</span>",
+    "<span class=\"fl-inline\">(A^0,A^1,A^2,A^3)</span>",
+    "<span class=\"fl-inline\">(A^0,-A^1,-A^2,-A^3)</span>",
+    "<span class=\"fl-inline\">(-A^0,-A^1,-A^2,-A^3)</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>Which formula is the Minkowski scalar product?</p>",
+   "prompt": "<p>Given <span class=\"fl-inline\">A^\\mu=(A^0,\\mathbf A)</span> and <span class=\"fl-inline\">B^\\mu=(B^0,\\mathbf B)</span> in the <span class=\"fl-inline\">(+,-,-,-)</span> convention, which expression is <span class=\"fl-inline\">A^\\mu B_\\mu</span>?</p>",
    "choices": [
-    "<i>A<sup>0</sup>B<sup>0</sup>+</i><b><i>A</i></b><i>·</i><b><i>B</i></b>",
-    "<i>A<sup>0</sup>+B<sup>0</sup>-</i><b><i>A</i></b><i>-</i><b><i>B</i></b>",
-    "<i>A<sup>0</sup>B<sup>0</sup>-</i><b><i>A</i></b><i>·</i><b><i>B</i></b>",
-    "<i>A<sup>0</sup>B<sup>0</sup>/|</i><b><i>A</i></b><i>·</i><b><i>B</i></b><i>|</i>"
+    "<span class=\"fl-inline\">A^0B^0+\\mathbf A\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">-A^0B^0+\\mathbf A\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">A^0B^0-\\mathbf A\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">A^0B^0-|\\mathbf A||\\mathbf B|</span>"
    ],
    "section": "5"
   },

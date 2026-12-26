@@ -314,19 +314,19 @@ Feynman.add('1-17', 'answers', {
   "page": 10,
   "why": "<p>Boost along <span class=\"fl-inline\">+x</span> with <span class=\"fl-inline\">\\beta=0.60</span> and <span class=\"fl-inline\">\\gamma=1.25</span>. In GeV for both <span class=\"fl-inline\">E</span> and <span class=\"fl-inline\">p_xc</span>, the transformed quantities are</p><span class=\"fl-display\">E'=1.25(5-0.60\\cdot3)=4.00</span><span class=\"fl-display\">p'_xc=1.25(3-0.60\\cdot5)=0.</span><p>The boost leaves <span class=\"fl-inline\">p'_y=2.00\\,\\mathrm{GeV}/c</span>. Vanishing longitudinal momentum therefore does not put the particle at rest.</p>",
   "other": {
-   "A": "<p>It subtracts components without the correct Lorentz mixing.</p>",
-   "B": "<p>Transverse momentum remains <i>2.00 GeV/c</i>, but that is not <i>p'<sub>x</sub></i>.</p>",
-   "D": "<p>Energy still changes even when the transformed longitudinal momentum vanishes.</p>"
+   "A": "<p>Subtracting <span class=\"fl-inline\">\\beta p_xc</span> from <span class=\"fl-inline\">E</span> gives <span class=\"fl-inline\">3.20\\,\\mathrm{GeV}</span>. Multiplying the result by <span class=\"fl-inline\">\\gamma=1.25</span> is the last part of the boost.</p>",
+   "B": "<p>The <span class=\"fl-inline\">2.00</span> belongs to <span class=\"fl-inline\">p'_yc</span>, the transverse component. Here <span class=\"fl-inline\">\\beta E=p_xc</span> makes the longitudinal component vanish.</p>",
+   "D": "<p>Keeping the old energy while dropping <span class=\"fl-inline\">p_x</span> would increase the invariant <span class=\"fl-inline\">E^2-p_x^2c^2</span> from <span class=\"fl-inline\">16</span> to <span class=\"fl-inline\">25\\,\\mathrm{GeV^2}</span> under a longitudinal boost.</p>"
   }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 11,
-  "why": "<p>A photon carries energy and momentum satisfying <i>E<sup>2</sup>-p<sup>2</sup>c<sup>2</sup>=0</i>.</p><p><b>Diagnostic note.</b> A nonzero null vector is one of the defining departures from Euclidean geometry.</p>",
+  "why": "<p>For a photon moving along <span class=\"fl-inline\">+x</span>, take <span class=\"fl-inline\">p^\\mu=(E/c,E/c,0,0)</span>. The metric subtracts the squared spatial component.</p><span class=\"fl-display\">p^\\mu p_\\mu=(E/c)^2-(E/c)^2=0</span><p>This is a nonzero null vector. Rotating the direction leaves <span class=\"fl-inline\">|\\mathbf p|=E/c</span> and hence the same zero norm.</p>",
   "other": {
-   "A": "<p>Zero invariant mass means zero norm, not zero components.</p>",
-   "C": "<p>Positive energy does not make a vector timelike; the spatial momentum exactly matches <i>E/c</i>.</p>",
-   "D": "<p>Eliminating photon momentum would require a boost at <i>c</i>.</p>"
+   "A": "<p>A zero vector would carry no energy or momentum. Zero invariant mass only fixes the difference of the two squared contributions.</p>",
+   "C": "<p>A positive time component specifies a future-directed momentum. Its Minkowski norm also includes the negative spatial term.</p>",
+   "D": "<p>A finite boost can reduce the observed energy while keeping <span class=\"fl-inline\">E'=|\\mathbf p'|c&gt;0</span>. It cannot bring a photon to rest.</p>"
   }
  },
  "MCQ-34": {
@@ -334,39 +334,39 @@ Feynman.add('1-17', 'answers', {
   "page": 11,
   "why": "<p>For a forward photon <span class=\"fl-inline\">p_x=E/c</span>. The energy transformation therefore gives <span class=\"fl-inline\">E'=\\gamma(1-\\beta)E</span>. Since energy is proportional to frequency,</p><span class=\"fl-display\">\\frac{\\nu'}{\\nu}=\\sqrt{\\frac{1-\\beta}{1+\\beta}}</span><span class=\"fl-display\">=\\sqrt{\\frac{0.20}{1.80}}=\\frac13.</span><p>The observer measures a wavelength three times as long, with unchanged propagation speed.</p>",
   "other": {
-   "A": "<p>Three is the blueshift for moving toward the photon.</p>",
-   "B": "<p><i>5/3</i> is the observer's Lorentz factor, not the full Doppler factor.</p>",
-   "C": "<p><i>3/5=1/γ</i> omits propagation-direction mixing.</p>"
+   "A": "<p>Head-on motion toward the incoming light would give this blueshift. Chasing the photon instead spreads out the arrivals of successive crests.</p>",
+   "B": "<p>This is the Lorentz factor at <span class=\"fl-inline\">0.80c</span>. For longitudinal motion it multiplies <span class=\"fl-inline\">1-\\beta</span>, which accounts for the forward momentum.</p>",
+   "C": "<p>This is <span class=\"fl-inline\">1/\\gamma</span>. Time dilation alone misses the change in the distance between observer and advancing wave crests.</p>"
   }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Ordinary rotations leave the time component alone, while boosts mix <i>E/c</i> with longitudinal momentum.</p><p><b>Diagnostic note.</b> Always specify the group when saying scalar or vector: a three-scalar need not be a Lorentz scalar.</p>",
+  "why": "<p>Spatial rotations act on the three momentum entries and leave <span class=\"fl-inline\">E/c</span> alone. A boost along <span class=\"fl-inline\">x</span> instead gives</p><span class=\"fl-display\">E'=\\gamma_V(E-Vp_x).</span><p>For a particle at rest in the lab this becomes <span class=\"fl-inline\">E'=\\gamma_Vmc^2</span>, greater than its lab energy for nonzero <span class=\"fl-inline\">V</span>. The combination <span class=\"fl-inline\">E^2-c^2|\\mathbf p|^2</span> retains its value in both descriptions.</p>",
   "other": {
-   "A": "<p>Units do not decide transformation type.</p>",
-   "C": "<p>Invariant mass remains unchanged under rotations and boosts.</p>",
-   "D": "<p>Nonzero quantities such as mass and scalar products can be Lorentz scalars.</p>"
+   "A": "<p>Both observers can use the same joule. The difference is in the particle's state of motion relative to them.</p>",
+   "C": "<p>Spatial rotations preserve momentum magnitude, and the rest mass is invariant under both rotations and boosts.</p>",
+   "D": "<p>The invariant <span class=\"fl-inline\">p^\\mu p_\\mu=m^2c^2</span> is positive for a massive particle with the chosen signature.</p>"
   }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Multiplication by <i>g<sub>μν</sub>=diag(1,-1,-1,-1)</i> reverses the three spatial signs.</p><p><b>Diagnostic note.</b> Another signature changes the pattern, which is why formulas must be translated as a complete convention.</p>",
+  "why": "<p>Lower the index by matrix multiplication. Because this metric is diagonal, each output picks just one input component.</p><span class=\"fl-display\">A_\\mu=g_{\\mu\\nu}A^\\nu,\\qquad A_0=A^0,\\qquad A_i=-A^i</span><p>Here <span class=\"fl-inline\">i=1,2,3</span>. Contract with <span class=\"fl-inline\">A^\\mu</span> to check that the result is <span class=\"fl-inline\">(A^0)^2-|\\mathbf A|^2</span>.</p>",
   "other": {
-   "A": "<p>It corresponds to reversing only the time sign.</p>",
-   "B": "<p>Upper and lower components are not numerically identical with this metric.</p>",
-   "D": "<p>It reverses all four signs rather than applying the metric.</p>"
+   "A": "<p>These signs belong to the opposite metric signature. Here the temporal diagonal entry is positive.</p>",
+   "B": "<p>This would lower the index using an all-positive metric. It would assign a positive squared norm to a nonzero purely spatial displacement.</p>",
+   "D": "<p>Only the three spatial diagonal entries are negative. Changing all four signs also reverses the time component.</p>"
   }
  },
  "MCQ-37": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The metric adds the time-component product and subtracts the spatial dot product.</p><p><b>Diagnostic note.</b> The scalar can be positive, negative, or zero; its name does not imply positivity.</p>",
+  "why": "<p>Lower one index, so <span class=\"fl-inline\">B_\\mu=(B^0,-\\mathbf B)</span>. Multiply corresponding entries and add.</p><span class=\"fl-display\">A^\\mu B_\\mu=A^0B^0-\\sum_{i=1}^3 A^iB^i</span><p>This scalar can have either sign or vanish. For example <span class=\"fl-inline\">(1,1,0,0)</span> has zero product with itself and product one with <span class=\"fl-inline\">(1,0,1,0)</span>.</p>",
   "other": {
-   "A": "<p>This is a Euclidean four-component dot product and is not boost-invariant.</p>",
-   "B": "<p>It is not bilinear and does not produce a scalar number from component products.</p>",
-   "D": "<p>Division by a spatial dot product is neither linear nor generally defined.</p>"
+   "A": "<p>With all positive signs a photon would have a nonzero squared norm. The spacetime metric requires a relative minus sign.</p>",
+   "B": "<p>This is the product in the opposite signature. For a unit temporal vector contracted with itself it gives <span class=\"fl-inline\">-1</span> instead of <span class=\"fl-inline\">+1</span>.</p>",
+   "D": "<p>The magnitude product discards the angle between the spatial parts. Perpendicular spatial vectors should contribute zero.</p>"
   }
  },
  "MCQ-38": {
