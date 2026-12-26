@@ -299,7 +299,7 @@ Feynman.add('1-11', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A car's velocity changes in <i>2.00 s</i> from</p><span class=\"fl-display\">\\mathbf v_1=20.0\\hat{\\mathbf i}\\ \\mathrm{m\\,s^{-1}}</span><p>to</p><span class=\"fl-display\">\\mathbf v_2=20.0\\hat{\\mathbf j}\\ \\mathrm{m\\,s^{-1}}</span><p>The speed remains <i>20.0 m s<sup>−1</sup></i>, but</p><span class=\"fl-display\">\\Delta \\mathbf v=\\mathbf v_2-\\mathbf v_1=(-20.0\\hat{\\mathbf i}+20.0\\hat{\\mathbf j})\\ \\mathrm{m\\,s^{-1}}</span><p>Therefore</p><span class=\"fl-display\">\\bar{\\mathbf a}=(-10.0\\hat{\\mathbf i}+10.0\\hat{\\mathbf j})\\ \\mathrm{m\\,s^{-2}}</span><p>with magnitude</p><span class=\"fl-display\">|\\bar{\\mathbf a}|=\\sqrt{10.0^2+10.0^2}\\approx14.1\\ \\mathrm{m\\,s^{-2}}</span><p>Zero change in speed did not mean zero change in velocity.</p>",
+    "body": "<p>A car’s initial and final velocities, measured <span class=\"fl-inline\">2.00\\,\\mathrm s</span> apart, are</p><span class=\"fl-display\">\\mathbf v_1=20.0\\hat{\\mathbf i}\\ \\mathrm{m\\,s^{-1}}</span><span class=\"fl-display\">\\mathbf v_2=20.0\\hat{\\mathbf j}\\ \\mathrm{m\\,s^{-1}}</span><p>Find the average acceleration. Do these two readings establish that the speed stayed constant throughout the turn?</p><p><b>Solution.</b> Each endpoint speed is <span class=\"fl-inline\">20.0\\,\\mathrm{m/s}</span>. Subtract the initial <b>vector</b> from the final one, component by component.</p><span class=\"fl-display\">\\Delta \\mathbf v=\\mathbf v_2-\\mathbf v_1=(-20.0\\hat{\\mathbf i}+20.0\\hat{\\mathbf j})\\ \\mathrm{m\\,s^{-1}}</span><p>Divide both components by the elapsed time.</p><span class=\"fl-display\">\\bar{\\mathbf a}=(-10.0\\hat{\\mathbf i}+10.0\\hat{\\mathbf j})\\ \\mathrm{m\\,s^{-2}}</span><p>These components lie along perpendicular axes, so the magnitude is</p><span class=\"fl-display\">|\\bar{\\mathbf a}|=\\sqrt{10.0^2+10.0^2}\\approx14.1\\ \\mathrm{m\\,s^{-2}}</span><p>The average acceleration points northwest if the axes point east and north. The endpoint readings alone leave the speed during the turn undetermined. Constant speed is one possible history.</p>",
     "heading": "Worked example 17: average acceleration during a turn",
     "kind": "example"
    },
@@ -318,6 +318,12 @@ Feynman.add('1-11', 'lessons', [
     "heading": "Concept check 6",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Tangential acceleration is zero because speed is constant. Normal acceleration <i>v<sup>2</sup>/R</i> is nonzero and points inward because velocity direction changes.</p>"
+   },
+   {
+    "heading": "Self-check · Average the magnitude or take the magnitude of the average?",
+    "kind": "check",
+    "body": "<p>Suppose the same car turns uniformly through <span class=\"fl-inline\">90^\\circ</span> in <span class=\"fl-inline\">2.00\\,\\mathrm s</span> at a steady <span class=\"fl-inline\">20.0\\,\\mathrm{m/s}</span>. Find the magnitude of its instantaneous acceleration. Why is that also its mean magnitude but larger than <span class=\"fl-inline\">|\\bar{\\mathbf a}|</span>?</p>",
+    "answer": "<p>The velocity vector rotates at <span class=\"fl-inline\">\\omega=(\\pi/2)/2.00=\\pi/4\\,\\mathrm{rad/s}</span>. Its rate of change has constant magnitude</p><span class=\"fl-display\">|\\mathbf a|=v\\omega=5\\pi\\,\\mathrm{m/s^2}\\simeq15.7\\,\\mathrm{m/s^2}.</span><p>Averaging this constant magnitude gives <span class=\"fl-inline\">15.7\\,\\mathrm{m/s^2}</span> again. Averaging the rotating vector cancels part of its components, giving magnitude <span class=\"fl-inline\">10\\sqrt2\\,\\mathrm{m/s^2}\\simeq14.1\\,\\mathrm{m/s^2}</span>.</p>"
    }
   ]
  },
@@ -372,7 +378,7 @@ Feynman.add('1-11', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A force</p><span class=\"fl-display\">\\mathbf F=(6\\hat{\\mathbf i}-2\\hat{\\mathbf j})\\ \\mathrm N</span><p>acts through displacement</p><span class=\"fl-display\">\\Delta \\mathbf r=(3\\hat{\\mathbf i}+4\\hat{\\mathbf j})\\ \\mathrm m</span><p>Then</p><span class=\"fl-display\">W=\\mathbf F\\cdot \\Delta \\mathbf r=(6)(3)+(-2)(4)=10\\ \\mathrm J</span><p>The force magnitude is <i>√(40) N</i>, the displacement magnitude is <i>5 m</i>, and</p><span class=\"fl-display\">\\cos\\theta=\\frac{10}{5\\sqrt{40}}\\approx0.316</span><p>Thus <i>FΔ rcosθ=10 J</i>, matching the component calculation. If both vectors are rotated to another set of axes, their components change but this dot product remains <i>10 J</i>.</p>",
+    "body": "<p>A constant force</p><span class=\"fl-display\">\\mathbf F=(6\\hat{\\mathbf i}-2\\hat{\\mathbf j})\\ \\mathrm N</span><p>acts through displacement</p><span class=\"fl-display\">\\Delta \\mathbf r=(3\\hat{\\mathbf i}+4\\hat{\\mathbf j})\\ \\mathrm m</span><p>Calculate its work and verify the result using an axis along the displacement.</p><p><b>Solution.</b> Add the two component products. The negative <span class=\"fl-inline\">y</span> force acts against the positive <span class=\"fl-inline\">y</span> displacement.</p><span class=\"fl-display\">W=\\mathbf F\\cdot \\Delta \\mathbf r=(6)(3)+(-2)(4)=10\\ \\mathrm J</span><p>The force has magnitude <span class=\"fl-inline\">\\sqrt{40}\\,\\mathrm N</span> and the displacement has length <span class=\"fl-inline\">5\\,\\mathrm m</span>, so their angle obeys</p><span class=\"fl-display\">\\cos\\theta=\\frac{10}{5\\sqrt{40}}\\approx0.316</span><p>Now choose unit axes <span class=\"fl-inline\">\\mathbf e_1=(3,4)/5</span> and <span class=\"fl-inline\">\\mathbf e_2=(-4,3)/5</span>. The displacement is entirely along the first one. The signed force components are</p><span class=\"fl-display\">F_1=\\frac{18-8}{5}\\,\\mathrm N=2\\,\\mathrm N,\\qquad F_2=\\frac{-24-6}{5}\\,\\mathrm N=-6\\,\\mathrm N.</span><p>The work in the rotated frame is <span class=\"fl-inline\">2(5)+(-6)(0)=10\\,\\mathrm J</span>. The larger perpendicular force component contributes zero work.</p>",
     "heading": "Worked example 22: work and coordinate independence",
     "kind": "example"
    },
@@ -381,6 +387,12 @@ Feynman.add('1-11', 'lessons', [
     "heading": "Concept check 7",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. Two nonzero perpendicular vectors also have zero dot product. The zero vector is an additional possibility, so the conclusion \"perpendicular\" requires both vectors to be nonzero.</p>"
+   },
+   {
+    "heading": "Self-check · Change the force without changing its work",
+    "kind": "check",
+    "body": "<p>For that displacement, add the force <span class=\"fl-inline\">(4,-3)\\,\\mathrm N</span> in the original axes. Find the new total force and its work. Does the magnitude of the force change?</p>",
+    "answer": "<p>The added force has dot product <span class=\"fl-inline\">4(3)-3(4)=0</span> with the displacement. The new force and work are</p><span class=\"fl-display\">\\mathbf F'=(10,-5)\\,\\mathrm N,\\qquad W'=[10(3)-5(4)]\\,\\mathrm J=10\\,\\mathrm J.</span><p>The magnitude increases from <span class=\"fl-inline\">\\sqrt{40}</span> to <span class=\"fl-inline\">\\sqrt{125}</span> newtons. A work measurement over one displacement fixes only the projection of a constant force along that displacement.</p>"
    }
   ]
  },
