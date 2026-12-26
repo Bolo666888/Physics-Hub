@@ -12,7 +12,7 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Move one plate at speed <i>U</i> over a stationary plate separated by <i>h</i>. In slow steady planar Couette flow, no-slip gives a linear profile <i>v<sub>x</sub>=Uy/h</i>, and measured force per area is <i>η U/h</i>. Generalize by forming the symmetric rate tensor <i>D<sub>ij</sub>=(∂<sub>i</sub> v<sub>j</sub>+∂<sub>j</sub> v<sub>i</sub>)/2</i>; deviatoric viscous stress is <i>2η D<sub>ij</sub></i> for incompressible Newtonian flow. The antisymmetric part represents local rotation and must not dissipate energy. Kinematic viscosity <i>ν</i> measures momentum diffusivity.</p>",
+    "body": "<p>Between parallel plates with no pressure gradient, steady unidirectional flow has constant shear stress. For a Newtonian liquid of constant viscosity, <span class=\"fl-inline\">d v_x/dy</span> is therefore constant. No slip fixes the two integration constants from <span class=\"fl-inline\">v_x(0)=0</span> and <span class=\"fl-inline\">v_x(h)=U</span>.</p><span class=\"fl-display\">v_x=Uy/h,\\qquad F/A=\\tau_{xy}=\\eta U/h</span><p>More generally, resolve the velocity gradient into symmetric and antisymmetric parts. The symmetric rate of deformation <span class=\"fl-inline\">D</span> changes separations between neighboring parcels. The antisymmetric part describes local rotation.</p><span class=\"fl-display\">D_{ij}=\\tfrac12(\\partial_i v_j+\\partial_j v_i),\\qquad \\tau_{ij}=2\\eta D_{ij}</span><p>For incompressible Newtonian flow, the rate of dissipation per volume is</p><span class=\"fl-display\">\\Phi=\\sum_{i,j}\\tau_{ij}\\partial_j v_i=2\\eta\\sum_{i,j}D_{ij}^2\\ge0.</span><p>The antisymmetric part cancels in the sum because the two off-diagonal entries have opposite signs. Dividing the viscous force density by the mass density gives the momentum diffusivity <span class=\"fl-inline\">\\nu=\\eta/\\rho</span> in the constant-property equations.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The shear rate <span class=\"fl-inline\">U/h</span> becomes four times larger. The stress and force do too. Since the plate moves twice as fast, <span class=\"fl-inline\">FU</span> increases by a factor of eight to 8 W.</p>"
+   },
+   {
+    "heading": "Self-check · Can a curl-free flow dissipate energy?",
+    "kind": "check",
+    "body": "<p>Consider the planar extension <span class=\"fl-inline\">\\mathbf v=(sx,-sy,0)</span> with <span class=\"fl-inline\">s=4\\,\\mathrm{s^{-1}}</span> and <span class=\"fl-inline\">\\eta=0.25\\,\\mathrm{Pa\\,s}</span>. Calculate its divergence, curl and viscous heating per unit volume.</p>",
+    "answer": "<p>The diagonal derivatives are <span class=\"fl-inline\">s,-s,0</span>, so the divergence is zero. Every cross derivative vanishes, giving zero curl. The diagonal strain rates nevertheless give</p><span class=\"fl-display\">\\Phi=2\\eta(s^2+s^2)=16\\,\\mathrm{W/m^3}.</span><p>Extension along one axis and contraction along another deform a fluid element even with no local rotation. Maintaining that motion requires boundary work.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Take <i>∂<sub>j</sub></i> of <i>2η D<sub>ij</sub></i>. With constant viscosity and incompressibility the result is <i>η</i> ∇ <i><sup>2</sup>v<sub>i</sub></i>. For steady pressure-driven flow in a circular pipe, set <i>v<sub>z</sub>=v(r)</i> and <i>dp/dz=-Δ p/L</i>. The axial equation becomes <i>η(1/r)d(rdv/dr)/dr=dp/dz</i>. Finiteness at the axis and no-slip at <i>r=R</i> give a parabola and <i>Q=π R<sup>4</sup>Δ p/(8η L)</i>. Planar Couette flow instead gives a linear profile when pressure gradient vanishes.</p>",
+    "body": "<p>Take the divergence of the Newtonian viscous stress at constant viscosity. Commuting spatial derivatives and using incompressibility gives</p><span class=\"fl-display\">\\partial_j(2\\eta D_{ij})=\\eta\\nabla^2v_i+\\eta\\partial_i(\\nabla\\cdot\\mathbf v)=\\eta\\nabla^2v_i.</span><p>For steady, fully developed axial flow <span class=\"fl-inline\">v_z=v(r)</span> in a horizontal circular pipe, each parcel stays at fixed radius. With pressure drop <span class=\"fl-inline\">\\Delta p&gt;0</span> over length <span class=\"fl-inline\">L</span>, the axial equation becomes</p><span class=\"fl-display\">\\frac{d}{dr}\\left(r\\frac{dv}{dr}\\right)=-\\frac{\\Delta p}{\\eta L}r.</span><p>The integration constant in <span class=\"fl-inline\">r\\,dv/dr</span> must vanish or the velocity would diverge logarithmically at the axis. Set <span class=\"fl-inline\">v(R)=0</span> for no slip.</p><span class=\"fl-display\">v(r)=\\frac{\\Delta p}{4\\eta L}(R^2-r^2)</span><span class=\"fl-display\">Q=\\int_0^R 2\\pi r\\,v(r)\\,dr=\\frac{\\pi R^4\\Delta p}{8\\eta L}</span><p>The mean speed is half the center speed. In planar flow a moving wall can supply an additional linear term, even when pressure drives flow the other way.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,17 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>With <span class=\"fl-inline\">s=y/h</span> the profile becomes <span class=\"fl-inline\">u/U=s-3s(1-s)=s(3s-2)</span>. The interior zero lies at <span class=\"fl-inline\">s=2/3</span>. The lower two thirds carry leftward flow while the thinner upper layer carries the faster rightward flow.</p>"
+   },
+   {
+    "heading": "Worked Example · Locate the flow and the heating in a pipe",
+    "kind": "example",
+    "body": "<p>For the parabolic profile, what fractions of the volume flow and of the viscous heating lie inside radius <span class=\"fl-inline\">R/2</span>?</p><p><b>Solution.</b> Let <span class=\"fl-inline\">x=r/R</span>. The flow through a ring is proportional to <span class=\"fl-inline\">x(1-x^2)\\,dx</span>. The heating per volume is <span class=\"fl-inline\">\\eta(dv/dr)^2</span>, proportional to <span class=\"fl-inline\">x^2</span>. Include the ring area in both integrals.</p><span class=\"fl-display\">\\frac{Q(r)}{Q(R)}=\\frac{\\int_0^x u(1-u^2)\\,du}{\\int_0^1 u(1-u^2)\\,du}=2x^2-x^4</span><span class=\"fl-display\">\\frac{\\dot W(r)}{\\dot W(R)}=\\frac{\\int_0^x u^3\\,du}{\\int_0^1 u^3\\,du}=x^4</span><p>At half radius the fractions are <span class=\"fl-inline\">7/16</span> and <span class=\"fl-inline\">1/16</span>. The fast center carries substantial flow while the steep velocity gradient near the wall accounts for most of the heating.</p>"
+   },
+   {
+    "heading": "Self-check · Integrate the heat over the whole pipe",
+    "kind": "check",
+    "body": "<p>Using that velocity profile, show that the total dissipation over length <span class=\"fl-inline\">L</span> equals the power supplied by the pressure difference.</p>",
+    "answer": "<p>Differentiate before squaring, then include the cylindrical volume element.</p><span class=\"fl-display\">\\dot W=2\\pi L\\eta\\int_0^R\\left(\\frac{\\Delta p\\,r}{2\\eta L}\\right)^2r\\,dr</span><span class=\"fl-display\">=\\frac{\\pi R^4(\\Delta p)^2}{8\\eta L}=Q\\Delta p</span><p>The inlet and outlet have equal velocity profiles and heights. Their kinetic and gravitational energy fluxes cancel, leaving the net pressure work to become heat.</p>"
    }
   ]
  },
