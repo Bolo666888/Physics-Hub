@@ -244,19 +244,19 @@ Feynman.add('2-14', 'answers', {
   "page": 18,
   "why": "<p>Cut across the windings along an axial length <span class=\"fl-inline\">L</span>. That cut crosses <span class=\"fl-inline\">nL</span> turns, each carrying current <span class=\"fl-inline\">I</span> around the cylinder. The crossing current per unit cut length is <span class=\"fl-inline\">(nL)I/L=nI</span>, the equivalent azimuthal sheet current.</p>",
   "other": {
-   "A": "<p>The crossings of the turns add along an axial cut for a winding carrying nonzero current.</p>",
-   "C": "<p>Treating the turns as a uniform sheet requires dense winding and a specified winding direction.</p>",
-   "D": "<p>Coulombs per meter describes line charge. The sheet current counts charge crossing per time per length.</p>"
+   "A": "<p>This multiplies the current by a turn spacing. A sheet current counts current crossing a cut per unit length of the cut.</p>",
+   "C": "<p>Multiplying by the circumference would give a current. The cut that counts turns runs along the cylinder axis.</p>",
+   "D": "<p>Dividing the sheet current by a further length produces a volume-current scale. The winding is being replaced by a surface layer.</p>"
   }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 19,
-  "why": "<p>The number of turns is dimensionless, so <span class=\"fl-inline\">n</span> has units of inverse meters. Multiplying by current gives amperes per meter. Integrating this sheet density over an axial distance gives the total current crossing the cut.</p>",
+  "why": "<p>The cut intersects <span class=\"fl-inline\">120</span> currents of <span class=\"fl-inline\">0.40\\,\\mathrm A</span> each. The sheet current per unit axial length is</p><span class=\"fl-display\">K_s=\\frac{NI}{L}=\\frac{120(0.40\\,\\mathrm A)}{0.060\\,\\mathrm m}</span><span class=\"fl-display\">=800\\,\\mathrm{A/m}.</span><p>Multiplying by the original cut length recovers <span class=\"fl-inline\">48\\,\\mathrm A</span> of cumulative crossing current. Only <span class=\"fl-inline\">0.40\\,\\mathrm A</span> flows in the series winding.</p>",
   "other": {
-   "A": "<p>Each turn carries a continuous current around the cylinder, with no destruction of charge.</p>",
-   "B": "<p>Coulombs per meter describes line charge. The sheet current counts charge crossing per time per length.</p>",
-   "C": "<p>Both turn density and current per turn determine the effective surface current.</p>"
+   "A": "<p>The <span class=\"fl-inline\">120</span> turns carry a combined <span class=\"fl-inline\">48\\,\\mathrm A</span> across a cut of length <span class=\"fl-inline\">0.060\\,\\mathrm m</span>. Divide by this length.</p>",
+   "B": "<p>This is the current per centimetre of cut, expressed with the wrong length unit. A metre contains one hundred centimetres.</p>",
+   "C": "<p>This is the number of turns per metre. Each turn contributes only <span class=\"fl-inline\">0.40\\,\\mathrm A</span>.</p>"
   }
  },
  "MCQ-27": {
@@ -264,19 +264,19 @@ Feynman.add('2-14', 'answers', {
   "page": 19,
   "why": "<p>A circular loop outside the solenoid links the entire interior flux. In a symmetric gauge <span class=\"fl-inline\">\\mathbf A</span> is tangential and constant in magnitude on that loop. Stokes’s theorem gives <span class=\"fl-inline\">2\\pi r A_\\phi=\\Phi_B</span>, so the potential falls as <span class=\"fl-inline\">1/r</span>.</p>",
   "other": {
-   "B": "<p>A nonzero interior flux requires nonzero circulation even in the exterior.</p>",
-   "C": "<p>The explicit potential uses a symmetric gauge, an oriented loop and the ideal long-solenoid limit.</p>",
-   "D": "<p>A smooth single-valued gauge transformation cannot erase a nonzero closed circulation around linked flux.</p>"
+   "B": "<p>This would give the axial magnetic field inside. An azimuthal potential has units of flux per length.</p>",
+   "C": "<p>This is the interior branch, where enclosed flux grows with the disk area. Outside, the flux stops growing.</p>",
+   "D": "<p>The exterior curl vanishes, yet a loop linking the interior has nonzero circulation when <span class=\"fl-inline\">\\Phi_B\\ne0</span>.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Outside the winding <span class=\"fl-inline\">rA_\\phi</span> is constant, so <span class=\"fl-inline\">B_z=(1/r)d(rA_\\phi)/dr=0</span>. Yet the circulation is <span class=\"fl-inline\">\\Phi_B</span>. The disk spanning the circle passes through the interior where the magnetic field is nonzero.</p>",
+  "why": "<p>Cylindrical symmetry gives two distinct operations on the same product,</p><span class=\"fl-display\">B_z=\\frac1r\\frac{d(rA_\\phi)}{dr}=\\frac1r\\frac{dK}{dr}=0,</span><span class=\"fl-display\">\\oint\\mathbf A\\cdot d\\boldsymbol\\ell=2\\pi r A_\\phi=2\\pi K.</span><p>The disk spanning the path passes through the interior field. Its flux accounts for the circulation.</p>",
   "other": {
-   "A": "<p>Increasing the linked flux increases the circulation. Changing the radius changes the local potential.</p>",
-   "C": "<p>The winding maintains its steady current while the exterior loop samples the linked flux.</p>",
-   "D": "<p>A smooth single-valued gauge transformation cannot erase a nonzero closed circulation around linked flux.</p>"
+   "A": "<p>A linked loop cannot be filled with a disk lying entirely in the field-free exterior. Its potential circulation can be finite.</p>",
+   "C": "<p>The axial curl contains the derivative of <span class=\"fl-inline\">rA_\\phi</span> divided by <span class=\"fl-inline\">r</span>. Differentiating <span class=\"fl-inline\">A_\\phi</span> alone misses the geometry.</p>",
+   "D": "<p>The constant product <span class=\"fl-inline\">rA_\\phi</span> makes the local axial curl zero and gives a nonzero integral around the full circle.</p>"
   }
  },
  "MCQ-29": {
@@ -284,19 +284,19 @@ Feynman.add('2-14', 'answers', {
   "page": 21,
   "why": "<p>Inside the winding, a circle of radius <span class=\"fl-inline\">r</span> links only the flux <span class=\"fl-inline\">B\\pi r^2</span>. Equate this to the circulation <span class=\"fl-inline\">2\\pi r A_\\phi</span> in the symmetric gauge. Dividing gives <span class=\"fl-inline\">A_\\phi=Br/2</span>, regular on the axis.</p>",
   "other": {
-   "B": "<p>A circle of nonzero radius inside a nonzero uniform field links nonzero flux.</p>",
-   "C": "<p>Regularity at the axis excludes an additional singular term proportional to <span class=\"fl-inline\">1/r</span>.</p>",
-   "D": "<p>The inverse-radius branch applies outside where linked flux is constant. Inside it grows with area.</p>"
+   "B": "<p>Taking the axial curl of this expression gives <span class=\"fl-inline\">(1/r)d(Br^2)/dr=2B</span>, twice the desired field.</p>",
+   "C": "<p>This is the exterior solution for fixed linked flux. It is singular at the axis and its local curl vanishes.</p>",
+   "D": "<p>This value belongs at the surface. At smaller radii the linked flux falls as <span class=\"fl-inline\">r^2</span> and the potential must decrease linearly.</p>"
   }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 21,
-  "why": "<p>At the surface <span class=\"fl-inline\">r=a</span> the inside formula gives <span class=\"fl-inline\">Ba/2</span>. The exterior potential gives <span class=\"fl-inline\">B\\pi a^2/(2\\pi a)</span>, the same value. The radial derivative can still change abruptly across the ideal surface current.</p>",
+  "why": "<p>Evaluate both branches at the winding. They each give <span class=\"fl-inline\">Ba/2</span>. Their one-sided slopes are</p><span class=\"fl-display\">A_\\phi'(a^-) = B/2,</span><span class=\"fl-display\">A_\\phi'(a^+)=-\\frac{Ba^2}{2a^2}=-B/2.</span><p>The potential is continuous. The jump in its derivative is consistent with the ideal sheet current and the change in axial magnetic field.</p>",
   "other": {
-   "A": "<p>The inverse-radius branch applies outside where linked flux is constant. Inside it grows with area.</p>",
-   "B": "<p>The matching value is proportional to the interior field and to the solenoid radius.</p>",
-   "D": "<p>The two branches join without any loss of charge from the steady winding.</p>"
+   "A": "<p>The exterior magnetic field is zero, but the exterior potential approaches <span class=\"fl-inline\">Ba/2</span> at the surface.</p>",
+   "B": "<p>Differentiating the exterior inverse radius gives <span class=\"fl-inline\">-B/2</span> at the surface, while the interior slope is <span class=\"fl-inline\">+B/2</span>.</p>",
+   "D": "<p>Both branches have the sign of <span class=\"fl-inline\">B</span> at the surface. The slopes are the quantities with opposite signs.</p>"
   }
  },
  "MCQ-31": {
@@ -304,9 +304,9 @@ Feynman.add('2-14', 'answers', {
   "page": 22,
   "why": "<p>A point on the cylinder moves at tangential speed <span class=\"fl-inline\">a\\omega</span>. Each second a strip of surface of that width crosses a unit length of an axial cut. Multiplying by the signed surface charge density gives azimuthal current per length <span class=\"fl-inline\">\\sigma a\\omega</span>.</p>",
   "other": {
-   "A": "<p>The radius, rotation axis, charge sign and orientation of angular velocity fix the current.</p>",
-   "C": "<p>For nonzero charge density and angular velocity the moving surface transports charge past any axial cut.</p>",
-   "D": "<p>A surface element changes the direction of its velocity continuously and therefore has centripetal acceleration.</p>"
+   "A": "<p>The angular speed needs a factor of radius to give the linear speed at the surface.</p>",
+   "C": "<p>The circumference per revolution is <span class=\"fl-inline\">2\\pi a</span>, but the number of revolutions per second is <span class=\"fl-inline\">\\omega/(2\\pi)</span>. The factors cancel.</p>",
+   "D": "<p>This multiplies charge density by the centripetal acceleration magnitude. Current is charge crossing a line per time and uses tangential velocity.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('2-14', 'answers', {
   "page": 22,
   "why": "<p>The rotating charge produces a circulating sheet current just like the effective winding of a long solenoid. Replacing <span class=\"fl-inline\">nI</span> by <span class=\"fl-inline\">\\sigma a\\omega</span> gives the approximate interior axial field <span class=\"fl-inline\">B_z=\\mu_0\\sigma a\\omega</span> for a signed angular velocity and negligible end effects.</p>",
   "other": {
-   "A": "<p>The same charges circulate repeatedly around the shell without any charge ending its path.</p>",
-   "B": "<p>The field depends on surface charge density, radius and angular velocity through the sheet current.</p>",
-   "D": "<p>A surface element changes the direction of its velocity continuously and therefore has centripetal acceleration.</p>"
+   "A": "<p>The surface current circulates azimuthally. A radial field would be incompatible with the axial solenoid geometry.</p>",
+   "B": "<p>Positive charge rotating about <span class=\"fl-inline\">+z</span> carries positive azimuthal current. The right-hand rule directs the interior field toward <span class=\"fl-inline\">+z</span>.</p>",
+   "D": "<p>A time-independent charge density can support a steady current. Rotation transports charge across each axial cut.</p>"
   }
  },
  "MCQ-33": {

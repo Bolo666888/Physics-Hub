@@ -291,96 +291,96 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>A tightly wound solenoid has <span class=\"fl-inline\">n</span> turns per unit length and current <span class=\"fl-inline\">I</span> in each turn. What equivalent surface current does the winding produce?</p>",
+   "prompt": "<p>A long solenoid has <span class=\"fl-inline\">n</span> turns per unit axial length, each carrying current <span class=\"fl-inline\">I</span>. Which azimuthal surface current density represents a tight winding in the continuous-sheet approximation?</p>",
    "choices": [
-    "The result is zero for every current and observation point.",
-    "The equivalent surface current density of a tight winding is <span class=\"fl-inline\">K_s=nI</span>.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "Its units are coulombs per meter."
+    "<span class=\"fl-inline\">I/n</span>",
+    "<span class=\"fl-inline\">nI</span>",
+    "<span class=\"fl-inline\">2\\pi a nI</span>, where <span class=\"fl-inline\">a</span> is the cylinder radius.",
+    "<span class=\"fl-inline\">nI/(2\\pi a)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>The equivalent surface current density of a tight winding is <span class=\"fl-inline\">K_s=nI</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A tightly wound coil has <span class=\"fl-inline\">120</span> turns in an axial length of <span class=\"fl-inline\">6.0\\,\\mathrm{cm}</span>. The winding current is <span class=\"fl-inline\">0.40\\,\\mathrm A</span>. What is the equivalent sheet current density?</p>",
    "choices": [
-    "The conclusion requires electric charge to be destroyed.",
-    "Its units are coulombs per meter.",
-    "The result must be independent of current, distance, and source geometry.",
-    "Its units are amperes per meter."
+    "<span class=\"fl-inline\">48\\,\\mathrm{A/m}</span>",
+    "<span class=\"fl-inline\">8.0\\,\\mathrm{A/m}</span>",
+    "<span class=\"fl-inline\">2000\\,\\mathrm{A/m}</span>",
+    "<span class=\"fl-inline\">800\\,\\mathrm{A/m}</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>In the cylindrically symmetric gauge, what is the azimuthal vector potential outside an ideal long solenoid carrying flux <span class=\"fl-inline\">\\Phi_B</span>?</p>",
+   "prompt": "<p>An ideal infinite solenoid of radius <span class=\"fl-inline\">a</span> carries signed axial flux <span class=\"fl-inline\">\\Phi_B</span>. In the symmetric gauge regular on the axis, what is <span class=\"fl-inline\">A_\\phi(r)</span> for <span class=\"fl-inline\">r&gt;a</span>?</p>",
    "choices": [
-    "Outside an ideal long solenoid in the symmetric gauge, <span class=\"fl-inline\">A_\\phi=\\Phi_B/(2\\pi r)</span>.",
-    "The result is zero for every current and observation point.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "Zero exterior <i>B</i> forces <i>A</i> to vanish in every gauge."
+    "<span class=\"fl-inline\">\\Phi_B/(2\\pi r)</span>",
+    "<span class=\"fl-inline\">\\Phi_B/(\\pi a^2)</span>",
+    "<span class=\"fl-inline\">\\Phi_B r/(2\\pi a^2)</span>",
+    "Zero"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>Outside an ideal long solenoid in the symmetric gauge, <span class=\"fl-inline\">A_\\phi=\\Phi_B/(2\\pi r)</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>In the exterior of an ideal long solenoid, a symmetric potential obeys <span class=\"fl-inline\">rA_\\phi=K</span> for a nonzero constant <span class=\"fl-inline\">K</span>. What are the local <span class=\"fl-inline\">B_z</span> and the circulation of <span class=\"fl-inline\">\\mathbf A</span> along a centered exterior circle in the positive azimuthal direction?</p>",
    "choices": [
-    "The result must be independent of current, distance, and source geometry.",
-    "Its curl is locally zero while its circulation is nonzero.",
-    "The conclusion requires electric charge to be destroyed.",
-    "Zero exterior <i>B</i> forces <i>A</i> to vanish in every gauge."
+    "<span class=\"fl-inline\">B_z=0</span> and circulation zero.",
+    "<span class=\"fl-inline\">B_z=0</span> and circulation <span class=\"fl-inline\">2\\pi K</span>.",
+    "<span class=\"fl-inline\">B_z=-K/r^2</span> and circulation <span class=\"fl-inline\">2\\pi K</span>.",
+    "<span class=\"fl-inline\">B_z=K/r^2</span> and circulation zero."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>What is the regular azimuthal vector potential inside an ideal long solenoid with uniform axial magnetic field <span class=\"fl-inline\">B</span>?</p>",
+   "prompt": "<p>The axial field inside an ideal long solenoid is uniform with value <span class=\"fl-inline\">B</span>. What is the regular azimuthal vector potential at an interior radius <span class=\"fl-inline\">r</span> in the symmetric gauge?</p>",
    "choices": [
-    "In the regular symmetric gauge inside uniform axial field, <span class=\"fl-inline\">A_\\phi=Br/2</span>.",
-    "The result is zero for every current and observation point.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "Inside <i>A<sub>φ</sub></i> must fall as <i>1/r</i>."
+    "<span class=\"fl-inline\">Br/2</span>",
+    "<span class=\"fl-inline\">Br</span>",
+    "<span class=\"fl-inline\">Ba^2/(2r)</span>, where <span class=\"fl-inline\">a</span> is the coil radius.",
+    "<span class=\"fl-inline\">Ba/2</span> at every radius."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>In the regular symmetric gauge inside uniform axial field, <span class=\"fl-inline\">A_\\phi=Br/2</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>In a regular symmetric gauge for an ideal solenoid, <span class=\"fl-inline\">A_\\phi=Br/2</span> inside and <span class=\"fl-inline\">A_\\phi=Ba^2/(2r)</span> outside. For <span class=\"fl-inline\">B\\ne0</span>, what happens at <span class=\"fl-inline\">r=a</span>?</p>",
    "choices": [
-    "Inside <i>A<sub>φ</sub></i> must fall as <i>1/r</i>.",
-    "The result must be independent of current, distance, and source geometry.",
-    "At the surface <span class=\"fl-inline\">r=a</span> it matches the exterior branch at <span class=\"fl-inline\">Ba/2</span>.",
-    "The conclusion requires electric charge to be destroyed."
+    "The potential jumps from <span class=\"fl-inline\">Ba/2</span> to zero.",
+    "The potential and its radial derivative are both continuous.",
+    "The potential is continuous and its radial derivative changes sign.",
+    "The potential changes sign while its radial derivative stays fixed."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>A long cylindrical shell of radius <span class=\"fl-inline\">a</span> carries uniform surface charge density <span class=\"fl-inline\">\\sigma</span> and rotates about its axis at angular speed <span class=\"fl-inline\">\\omega</span>. What is the surface current?</p>",
+   "prompt": "<p>A long cylindrical shell of radius <span class=\"fl-inline\">a</span> has signed surface charge density <span class=\"fl-inline\">\\sigma</span> and rotates slowly about <span class=\"fl-inline\">z</span> with signed angular velocity <span class=\"fl-inline\">\\omega</span>. Which azimuthal surface current density follows?</p>",
    "choices": [
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "A uniformly charged cylindrical shell rotating about its axis has <span class=\"fl-inline\">K_s=\\sigma a\\omega</span>.",
-    "The result is zero for every current and observation point.",
-    "Its rotating frame is an inertial frame."
+    "<span class=\"fl-inline\">\\sigma\\omega</span>",
+    "<span class=\"fl-inline\">\\sigma a\\omega</span>",
+    "<span class=\"fl-inline\">2\\pi\\sigma a\\omega</span>",
+    "<span class=\"fl-inline\">\\sigma a\\omega^2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>A uniformly charged cylindrical shell rotating about its axis has <span class=\"fl-inline\">K_s=\\sigma a\\omega</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A long insulating cylinder carries a thin layer of positive surface charge <span class=\"fl-inline\">\\sigma</span> at radius <span class=\"fl-inline\">a</span>. It rotates slowly about <span class=\"fl-inline\">+z</span> with angular speed <span class=\"fl-inline\">\\omega&gt;0</span>. Neglect end effects. What field does the motion produce deep inside?</p>",
    "choices": [
-    "The conclusion requires electric charge to be destroyed.",
-    "The result must be independent of current, distance, and source geometry.",
-    "It produces an ideal-solenoid-like axial field.",
-    "Its rotating frame is an inertial frame."
+    "An inward radial magnetic field of magnitude <span class=\"fl-inline\">\\mu_0\\sigma a\\omega</span>.",
+    "An axial field <span class=\"fl-inline\">-\\mu_0\\sigma a\\omega\\,\\hat{\\mathbf z}</span>.",
+    "An axial field <span class=\"fl-inline\">+\\mu_0\\sigma a\\omega\\,\\hat{\\mathbf z}</span>.",
+    "Zero, because the charge density at any fixed position is steady."
    ],
    "section": "4"
   },
