@@ -233,10 +233,10 @@ Feynman.add('3-04', 'practice', {
    "page": 8,
    "prompt": "<p>In a simple ground-state shell picture, which effect helps explain why the first ionization energy of lithium is much smaller than that of neutral helium?</p>",
    "choices": [
-    "Lithium electrons cease to be fermions.",
-    "The filled <span class=\"fl-inline\">1s</span> shell forces lithium's third electron into a higher, more strongly shielded orbital.",
-    "Helium has no electron-electron interaction.",
-    "The lithium nucleus has smaller positive charge."
+    "Lithium's three electrons share the <span class=\"fl-inline\">1s</span> orbital with different spin projections.",
+    "Lithium's filled <span class=\"fl-inline\">1s</span> shell places its third electron in a more extended, shielded <span class=\"fl-inline\">2s</span> orbital.",
+    "Helium's two opposite spins cancel the electric repulsion between its electrons.",
+    "Lithium's outer electron sees a smaller bare nuclear charge than helium's."
    ],
    "section": "7"
   },
@@ -339,12 +339,12 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>Why can two-dimensional systems evade the simple plus-or-minus classification?</p>",
+   "prompt": "<p>Why can exchanges of identical particles restricted to a plane allow scalar phases other than <span class=\"fl-inline\">+1</span> and <span class=\"fl-inline\">-1</span>?</p>",
    "choices": [
-    "Their exchanges can form topologically distinct braids, allowing anyonic phases.",
-    "Exchange no longer changes a quantum state.",
-    "All particles become distinguishable on a plane because each path is assumed to label its particle.",
-    "The Pauli principle forces phase zero."
+    "Exchange paths can form distinct braids even when they end in the same configuration.",
+    "An exchange always loses its phase if motion along the third axis is forbidden.",
+    "Confinement to a plane gives each particle a unique permanent label.",
+    "In a plane two exchanges can always be contracted continuously to no motion."
    ],
    "section": "1"
   },
@@ -483,12 +483,12 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Why is helium-3 superfluidity found at a much lower temperature than helium-4 superfluidity?</p>",
+   "prompt": "<p>Why does superfluid order in liquid helium-3 require much lower temperatures than in helium-4?</p>",
    "choices": [
-    "Helium-3 is assumed to have no exchange statistics once its atomic structure is unresolved.",
-    "Helium-3 atoms are heavier by a factor four.",
-    "Helium-4 must first ionize.",
-    "Helium-3 is a Fermi liquid whose superfluid order involves pairs with a small pairing energy scale."
+    "Helium-3 becomes a classical gas when its internal structure is unresolved.",
+    "The lighter isotope has a shorter thermal wavelength at the same temperature.",
+    "Helium-4 must form weakly bound fermion pairs before it can become superfluid.",
+    "The fermionic helium-3 atoms develop pair order with a small characteristic energy."
    ],
    "section": "6"
   },
@@ -497,22 +497,22 @@ Feynman.add('3-04', 'practice', {
    "page": 12,
    "prompt": "<p>What does <span class=\"fl-inline\">n\\lambda_{\\rm th}^3</span> of order unity or larger indicate for liquid helium?</p>",
    "choices": [
-    "The wave packets have substantial overlap, and the condition provides a degeneracy estimate.",
-    "It proves every atom occupies one noninteracting orbital and that all correlation effects may be discarded.",
-    "It predicts the exact lambda temperature without interactions.",
-    "It means exchange effects are negligible."
+    "The thermal wavelength is comparable to or greater than the mean spacing, so quantum statistics matters.",
+    "The liquid must occupy a single spatial orbital with negligible interactions.",
+    "The equality <span class=\"fl-inline\">n\\lambda_{\\rm th}^3=1</span> fixes the exact superfluid transition temperature.",
+    "The typical atomic spacing is so large that exchange can be ignored."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Can two electrons share the hydrogenic <i>1s</i> spatial orbital?</p>",
+   "prompt": "<p>Two electrons occupy the same <span class=\"fl-inline\">1s</span> spatial orbital. Which spin state is compatible with Pauli exclusion?</p>",
    "choices": [
-    "No, because the spatial functions coincide.",
-    "Yes, if their spin states are orthogonal.",
-    "Yes, only if they have equal spin.",
-    "Yes, but only at high temperature."
+    "<span class=\"fl-inline\">|\\uparrow\\uparrow\\rangle</span>",
+    "<span class=\"fl-inline\">(|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">(|\\uparrow\\downarrow\\rangle+|\\downarrow\\uparrow\\rangle)/\\sqrt2</span>",
+    "<span class=\"fl-inline\">|\\downarrow\\downarrow\\rangle</span>"
    ],
    "section": "7"
   },
@@ -579,12 +579,12 @@ Feynman.add('3-04', 'practice', {
   {
    "id": "MCQ-49",
    "page": 13,
-   "prompt": "<p>The bosons are prepared in orthogonal polarizations that the detector does not erase. What happens to exchange visibility?</p>",
+   "prompt": "<p>Two identical bosons enter in orthogonal polarizations. The two assignments have equal magnitudes and leave the polarization records intact. If counts are summed over polarization, what is the exchange fringe visibility?</p>",
    "choices": [
-    "It becomes twice as large.",
-    "It is reduced to zero for perfectly orthogonal polarization records.",
-    "It changes from bosonic to fermionic.",
-    "It remains perfect because both particles are bosons."
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1/\\sqrt2</span>"
    ],
    "section": "2"
   },

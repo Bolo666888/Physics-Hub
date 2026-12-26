@@ -194,9 +194,9 @@ Feynman.add('3-04', 'answers', {
   "page": 10,
   "why": "<p>In the simplest ground-state shell description helium has configuration <span class=\"fl-inline\">1s^2</span>. Lithium has <span class=\"fl-inline\">1s^2\\,2s</span> because both spin choices of the lowest orbital are occupied. The more extended <span class=\"fl-inline\">2s</span> electron is shielded by the core pair and is less tightly bound than an electron in helium's <span class=\"fl-inline\">1s</span> shell.</p>",
   "other": {
-   "A": "<p>Electron statistics does not change between elements.</p>",
-   "C": "<p>Helium still has Coulomb interactions.</p>",
-   "D": "<p>Lithium has the larger nuclear charge.</p>"
+   "A": "<p>The <span class=\"fl-inline\">1s</span> orbital has only two independent spin states. There is no third spin projection available to the outer electron.</p>",
+   "C": "<p>The Coulomb interaction depends on the charges and separation. Opposite spin projections allow shared orbital occupancy without removing electric repulsion.</p>",
+   "D": "<p>The bare nuclear charges are <span class=\"fl-inline\">+3e</span> and <span class=\"fl-inline\">+2e</span>, respectively. Shielding by the core reduces the effective attraction for lithium's outer electron.</p>"
   }
  },
  "MCQ-21": {
@@ -284,9 +284,9 @@ Feynman.add('3-04', 'answers', {
   "page": 13,
   "why": "<p>Two successive exchanges can restore the particle positions in a plane yet leave one trajectory winding around the other. That winding cannot be removed continuously without crossing the excluded coincidence. The path can therefore carry a phase beyond the ordinary three-dimensional signs.</p>",
   "other": {
-   "B": "<p>Exchange remains physically meaningful.</p>",
-   "C": "<p>Lower dimension does not label identical particles.</p>",
-   "D": "<p>Anyonic phases generalize rather than eliminate statistics.</p>"
+   "B": "<p>Restricting the available paths can preserve a winding around the other particle. A phase can depend on that winding.</p>",
+   "C": "<p>No new internal label is needed. The different histories trace different paths of the same indistinguishable particles.</p>",
+   "D": "<p>A double exchange can wind one trajectory around the other. Unwinding it in the plane would require passing through the excluded coincidence.</p>"
   }
  },
  "MCQ-30": {
@@ -404,9 +404,9 @@ Feynman.add('3-04', 'answers', {
   "page": 18,
   "why": "<p>An intact helium-3 atom has an odd number of constituent fermions. Its superfluid order involves correlated pairs of atoms. The weak pairing interaction sets a small characteristic energy, so thermal agitation must be very low for this order to persist. Helium-4 atoms already exchange as bosons.</p>",
   "other": {
-   "A": "<p>Fermionic statistics remains essential.</p>",
-   "B": "<p>Helium-3 atoms are lighter than helium-4 atoms. Their modest mass difference alone would not explain the much lower transition temperature.</p>",
-   "C": "<p>Ionization is not the superfluid mechanism.</p>"
+   "A": "<p>Intact helium-3 atoms exchange as fermions. Ignoring their internal detail still leaves a degenerate Fermi liquid at sufficiently low temperature.</p>",
+   "B": "<p>The thermal wavelength varies as <span class=\"fl-inline\">1/\\sqrt{mT}</span>. At fixed temperature the lighter isotope actually has a longer wavelength.</p>",
+   "C": "<p>Each helium-4 atom already behaves as a boson. The pairing requirement in this comparison concerns helium-3 atoms.</p>"
   }
  },
  "MCQ-42": {
@@ -414,9 +414,9 @@ Feynman.add('3-04', 'answers', {
   "page": 18,
   "why": "<p>The typical spacing is <span class=\"fl-inline\">d\\sim n^{-1/3}</span>. Express the degeneracy estimate as</p><span class=\"fl-display\">n\\lambda_{\\rm th}^3\\sim(\\lambda_{\\rm th}/d)^3.</span><p>A value near unity means the thermal wave packets overlap appreciably. Computing a transition temperature in a strongly interacting liquid also requires its correlations and interactions.</p>",
   "other": {
-   "B": "<p>Real helium retains strong correlations.</p>",
-   "C": "<p>An approximate overlap condition cannot set the exact interacting transition.</p>",
-   "D": "<p>Large overlap makes exchange more important.</p>"
+   "B": "<p>Overlap makes exchange relevant. It gives no reason to neglect interactions or to assign the entire liquid to one orbital.</p>",
+   "C": "<p>This estimate compares two lengths. An actual transition depends on statistics and on the correlations in the liquid.</p>",
+   "D": "<p>Large separation compared with the thermal wavelength would require <span class=\"fl-inline\">n\\lambda_{\\rm th}^3\\ll1</span>, the dilute limit.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('3-04', 'answers', {
   "page": 18,
   "why": "<p>The spatial product <span class=\"fl-inline\">1s(1)1s(2)</span> is symmetric. Pair it with the spin singlet</p><span class=\"fl-display\">\\chi_s=\\frac{|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle}{\\sqrt2}.</span><p>The spin factor changes sign when the electron slots are exchanged, so the total state satisfies Pauli exclusion.</p>",
   "other": {
-   "A": "<p>Spatial coincidence alone is not forbidden.</p>",
-   "C": "<p>Equal spin would repeat the complete state in the same orbital.</p>",
-   "D": "<p>The rule does not require thermal activation.</p>"
+   "A": "<p>Interchanging the spin slots leaves this state unchanged. The common orbital also stays symmetric, so their product has the wrong exchange sign.</p>",
+   "C": "<p>This triplet has zero total spin projection but is symmetric. Opposite projections alone do not establish the required exchange sign.</p>",
+   "D": "<p>Both the spatial and spin quantum numbers would coincide. Antisymmetrizing two copies of the same complete one-electron state gives zero.</p>"
   }
  },
  "MCQ-44": {
@@ -484,9 +484,9 @@ Feynman.add('3-04', 'answers', {
   "page": 21,
   "why": "<p>If the two polarization states are <span class=\"fl-inline\">|u\\rangle</span> and <span class=\"fl-inline\">|v\\rangle</span>, the exchanged two-slot records have overlap</p><span class=\"fl-display\">\\langle uv|vu\\rangle=|\\langle u|v\\rangle|^2.</span><p>Orthogonal input polarizations make this factor zero. An unsorted measurement that preserves those records has no exchange interference even though the particles remain identical bosons.</p>",
   "other": {
-   "A": "<p>Which-particle information reduces interference.</p>",
-   "C": "<p>Internal distinguishability does not change particle species.</p>",
-   "D": "<p>Bosonic symmetry remains, but the chosen observable has no overlapping alternatives.</p>"
+   "A": "<p>Complete visibility would require indistinguishable records as well as matching path magnitudes. Here the two records have zero overlap.</p>",
+   "C": "<p>A factor of one half would require partial overlap of the two recorded assignments. Their polarization states are exactly orthogonal.</p>",
+   "D": "<p>A projection onto a diagonal polarization can produce this single-particle overlap. The measurement here sums over both polarizations without such selection.</p>"
   }
  },
  "MCQ-50": {
