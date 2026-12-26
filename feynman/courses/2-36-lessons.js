@@ -69,27 +69,27 @@ Feynman.add('2-36', 'lessons', [
     "body": "<p>Why introduce <b><i>H</i></b>, what sources does it organize, and how can one avoid the historical confusion produced by competing magnetic unit conventions?</p>"
    },
    {
-    "body": "<p>This companion uses modern SI: <b><i>B</i></b> <i>=μ<sub>0</sub>(</i> <b><i>H</i></b> <i>+</i> <b><i>M</i></b> <i>)</i>, so <b><i>H</i></b> <i>=</i> <b><i>B</i></b> <i>/μ<sub>0</sub>-</i> <b><i>M</i></b>. The Maxwell-Ampere equation becomes ∇ <i>×</i> <b><i>H</i></b> <i>=</i> <b><i>J</i></b><i><sub>free</sub>+∂</i> <b><i>D</i></b> <i>/∂ t</i>. Thus <i>H</i> is an auxiliary field that packages the bound magnetization current into the constitutive side of the problem. The lecture also discusses an older rescaled convention in which its symbol <i>H</i> has the same units as <i>B</i>; numerical comparison requires first checking definitions and units.</p><span class=\"fl-display\">\\mathbf B=\\mu_0 (\\mathbf H+\\mathbf M),\\quad\\nabla \\times\\mathbf H=\\mathbf J_\\mathrm{free}+\\frac{\\partial \\mathbf D}{\\partial t},\\quad\\nabla \\cdot \\mathbf B=0</span>",
-    "heading": "Building the model"
+    "body": "<p>Separate the current of magnetization from the free current, and include polarization in <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>. Maxwell–Ampère then gives</p><span class=\"fl-display\">\\frac{\\nabla\\times\\mathbf B}{\\mu_0}=\\mathbf J_{\\rm free}+\\nabla\\times\\mathbf M+\\partial_t\\mathbf D.</span><p>Move <span class=\"fl-inline\">\\nabla\\times\\mathbf M</span> to the left. The combination inside the curl defines the auxiliary field <span class=\"fl-inline\">\\mathbf H=\\mathbf B/\\mu_0-\\mathbf M</span>, giving</p><span class=\"fl-display\">\\mathbf B=\\mu_0 (\\mathbf H+\\mathbf M),\\quad\\nabla \\times\\mathbf H=\\mathbf J_\\mathrm{free}+\\frac{\\partial \\mathbf D}{\\partial t},\\quad\\nabla \\cdot \\mathbf B=0</span><p>In SI, <span class=\"fl-inline\">\\mathbf H</span> and <span class=\"fl-inline\">\\mathbf M</span> have units of amperes per meter, and <span class=\"fl-inline\">\\mathbf B</span> is measured in tesla. The lecture also considers an older rescaled convention in which <span class=\"fl-inline\">H</span> has the same units as <span class=\"fl-inline\">B</span>. Compare the definitions before comparing numerical values.</p>",
+    "heading": "Organizing the sources in SI"
    },
    {
-    "body": "<p>Start with ∇ <i>×</i> <b><i>B</i></b> <i>/μ<sub>0</sub>=</i> <b><i>J</i></b><i><sub>free</sub>+</i> ∇ <i>×</i> <b><i>M</i></b> <i>+∂</i> <b><i>D</i></b> <i>/∂ t</i>. Move the magnetization curl to the left and define the remaining combination as <b><i>H</i></b>. An amperian loop then counts only free current, while <b><i>B</i></b> continues to govern magnetic flux, induction, and the Lorentz force. At a boundary, the normal component of <i>B</i> is continuous in the absence of magnetic monopoles, while the tangential jump of <i>H</i> is set by free surface current.</p>",
-    "heading": "Derivation"
+    "body": "<p>For a fixed loop with oriented spanning surface <span class=\"fl-inline\">S</span>, Stokes’ theorem gives</p><span class=\"fl-display\">\\oint_{\\partial S}\\mathbf H\\cdot d\\boldsymbol\\ell=I_{\\rm free}+\\frac{d}{dt}\\int_S\\mathbf D\\cdot d\\mathbf a.</span><p>In magnetostatics the last term vanishes, so the circulation counts the free current through <span class=\"fl-inline\">S</span>. During charging, a surface crossing a capacitor gap can give a nonzero circulation even though no free charge crosses the gap.</p><p>Shrink a rectangular loop across an interface. If <span class=\"fl-inline\">\\partial_t\\mathbf D</span> stays finite, the displacement contribution goes to zero with the loop area. A free sheet current can survive this limit. With <span class=\"fl-inline\">\\hat{\\mathbf n}</span> pointing from medium 1 to medium 2,</p><span class=\"fl-display\">\\hat{\\mathbf n}\\times(\\mathbf H_2-\\mathbf H_1)=\\mathbf K_{\\rm free}.</span><p>A thin pillbox applied to <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span> gives the independent normal condition</p><span class=\"fl-display\">\\hat{\\mathbf n}\\cdot(\\mathbf B_2-\\mathbf B_1)=0.</span><p>Even at zero free sheet current the tangential component of <span class=\"fl-inline\">\\mathbf B</span> can change when the magnetization changes.</p>",
+    "heading": "What a loop and a pillbox measure"
    },
    {
-    "body": "<p>The decomposition into free and bound current is chosen for convenience and depends on how microscopic matter is coarse-grained. <i>B</i> and <i>H</i> are not interchangeable names. In SI, <i>B</i> is measured in tesla and <i>H</i> and <i>M</i> in amperes per meter; permeability relates them only under a specified constitutive approximation.</p>",
-    "heading": "Physical interpretation"
+    "body": "<p>A flux measurement uses <span class=\"fl-inline\">\\int\\mathbf B\\cdot d\\mathbf a</span>, and the magnetic force on a moving point charge is <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>. The separation of free and bound currents depends on the macroscopic description of the material. Once that separation is specified, <span class=\"fl-inline\">\\mathbf H</span> helps find the field produced by a winding in the presence of a magnetic core.</p>",
+    "heading": "Which field enters a measurement?"
    },
    {
-    "body": "<p>In vacuum <i>M=0</i>, so <i>B=μ<sub>0</sub>H</i>. Curling the definition and inserting <b><i>J</i></b><i><sub>b</sub>=</i> ∇ <i>×</i> <b><i>M</i></b> recovers the full Maxwell-Ampere law. Units match because <i>μ<sub>0</sub>H</i> and <i>μ<sub>0</sub>M</i> are both tesla.</p>",
+    "body": "<p>In vacuum <span class=\"fl-inline\">\\mathbf M=0</span>, giving <span class=\"fl-inline\">\\mathbf B=\\mu_0\\mathbf H</span>. In a magnetized medium the two terms <span class=\"fl-inline\">\\mu_0\\mathbf H</span> and <span class=\"fl-inline\">\\mu_0\\mathbf M</span> both have units of tesla. Taking the divergence of their sum yields</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf H=-\\nabla\\cdot\\mathbf M.</span><p>Thus a vanishing curl of <span class=\"fl-inline\">\\mathbf H</span> in a static region without free currents still permits a nonzero field set by magnetization and boundary data.</p>",
     "heading": "Independent checks"
    },
    {
-    "body": "<p>Knowing free current does not determine <i>H</i> everywhere without geometry, boundary conditions, and constitutive information. In nonlinear, anisotropic, hysteretic media, <i>M</i> is not a single-valued scalar multiple of <i>H</i>. The auxiliary-field separation does not explain microscopic ferromagnetism.</p>",
+    "body": "<p>To solve for <span class=\"fl-inline\">\\mathbf H</span>, supply the geometry, the boundary data and a material relation. A linear isotropic medium with no permanent magnetization allows <span class=\"fl-inline\">\\mathbf M=\\chi_m\\mathbf H</span> and hence</p><span class=\"fl-display\">\\mathbf B=\\mu_0(1+\\chi_m)\\mathbf H.</span><p>A nonlinear material can have a field-dependent slope. An anisotropic response can turn the magnetization away from the applied field, and hysteresis can make the response depend on the past. The definition of <span class=\"fl-inline\">\\mathbf H</span> survives all three effects.</p>",
     "heading": "Domain of validity"
    },
    {
-    "body": "<p>Saying that free currents source <i>H</i> does not mean magnetization is physically irrelevant or that <i>H</i> alone gives the force on every microscopic object. It is a bookkeeping field whose meaning follows from its definition and boundary-value problem.</p>",
+    "body": "<p>A loop with zero circulation need not have zero field at every point. For example, a constant nonzero <span class=\"fl-inline\">\\mathbf H</span> gives equal and opposite contributions on the two parallel sides of a rectangular loop. Boundary conditions are needed to distinguish that solution from the zero field.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
@@ -107,6 +107,17 @@ Feynman.add('2-36', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. The tangential component starts at zero and remains zero. The continuous normal component accounts for all of <span class=\"fl-inline\">\\mathbf B</span>, so its magnitude stays fixed. Inside the slab <span class=\"fl-inline\">H=B/(4\\mu_0)</span> is one quarter of its value in air.</p>"
+   },
+   {
+    "heading": "Worked example - Comparing two surfaces of a charging capacitor",
+    "kind": "example",
+    "body": "<p><b>Problem.</b> A circular parallel-plate capacitor of radius <span class=\"fl-inline\">a=4.0\\,\\mathrm{cm}</span> charges at <span class=\"fl-inline\">I=0.80\\,\\mathrm A</span>. Assume axial symmetry, uniform displacement in the narrow gap and negligible fringing. Find <span class=\"fl-inline\">H_\\phi</span> halfway from the axis to the edge, and compare the circulation at the rim with that around the supply wire.</p><p><b>Solution.</b> The free charge on a plate is <span class=\"fl-inline\">Q=\\pi a^2D</span>. Hence <span class=\"fl-inline\">\\partial_t D=I/(\\pi a^2)</span>. A disk of radius <span class=\"fl-inline\">r\\le a</span> in the gap intercepts just a fraction of that displacement current,</p><span class=\"fl-display\">2\\pi rH_\\phi=I\\frac{r^2}{a^2},\\qquad H_\\phi=\\frac{Ir}{2\\pi a^2}.</span><p>At <span class=\"fl-inline\">r=a/2</span> the enclosed current is <span class=\"fl-inline\">0.20\\,\\mathrm A</span> and <span class=\"fl-inline\">H_\\phi=I/(4\\pi a)\\simeq1.59\\,\\mathrm{A/m}</span>. The circulation at <span class=\"fl-inline\">r=a</span> is the full <span class=\"fl-inline\">0.80\\,\\mathrm A</span>. A surface bowed around the plate to cut the supply wire gives the same result, now from free current in the ideal lead. Omitting the displacement term would give contradictory results for the two surfaces.</p>"
+   },
+   {
+    "heading": "Self-check · Half the displacement current",
+    "kind": "check",
+    "body": "<p>At what radius inside the ideal capacitor gap does the loop enclose half the total displacement current? What fraction of the rim field is present there?</p>",
+    "answer": "<p>The current fraction is <span class=\"fl-inline\">r^2/a^2</span>, so <span class=\"fl-inline\">r=a/\\sqrt2\\simeq2.83\\,\\mathrm{cm}</span>. The field fraction is <span class=\"fl-inline\">r/a=1/\\sqrt2\\simeq0.707</span>. A shorter circumference carries the smaller circulation, so halving the enclosed current does not halve the field.</p>"
    }
   ]
  },
