@@ -7,7 +7,7 @@ Feynman.add('1-04', 'practice', {
    "choices": [
     "Every named form of energy stays individually constant.",
     "Energy is a material fluid that can be seen moving between objects.",
-    "A correctly defined isolated system has an invariant total energy even while accounting terms change.",
+    "For an isolated system the total energy stays constant even when individual forms of energy change.",
     "Any decrease in mechanical energy proves that energy has been destroyed."
    ],
    "section": "1"
@@ -15,7 +15,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>A motor and battery together are chosen as the system. During a run, their total stored energy decreases by <i>180 J</i>, and <i>150 J</i> crosses the boundary as mechanical work. What other net transfer is required by the ledger?</p>",
+   "prompt": "<p>A motor and battery form a system. Their total stored energy decreases by <span class=\"fl-inline\">180\\,\\mathrm J</span> while they deliver <span class=\"fl-inline\">150\\,\\mathrm J</span> of mechanical work. What additional net transfer is required?</p>",
    "choices": [
     "<i>30 J</i> leaves the system, for example by heating the surroundings.",
     "<i>30 J</i> enters the system as work.",
@@ -53,22 +53,22 @@ Feynman.add('1-04', 'practice', {
    "page": 5,
    "prompt": "<p>Which expression has the dimensions of energy?</p>",
    "choices": [
-    "<i>kg m s<sup>−2</sup></i>",
-    "<i>kg m<sup>2</sup> s<sup>−2</sup></i>",
-    "<i>kg m<sup>2</sup> s<sup>−3</sup></i>",
-    "<i>kg m<sup>−1</sup> s<sup>−2</sup></i>"
+    "<span class=\"fl-inline\">\\mathrm{kg\\,m\\,s^{-2}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{kg\\,m^2\\,s^{-2}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{kg\\,m^2\\,s^{-3}}</span>",
+    "<span class=\"fl-inline\">\\mathrm{kg\\,m^{-1}\\,s^{-2}}</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A <i>900 W</i> hoist runs at constant power for <i>20.0 s</i>. How much energy does it transfer?</p>",
+   "prompt": "<p>A hoist transfers energy at a constant <span class=\"fl-inline\">900\\,\\mathrm W</span> for <span class=\"fl-inline\">20.0\\,\\mathrm s</span>. How much energy does it transfer?</p>",
    "choices": [
-    "<i>1.80×10<sup>4</sup> J</i>",
-    "<i>45.0 J</i>",
-    "<i>880 J</i>",
-    "<i>1.80×10<sup>4</sup> J s<sup>−1</sup></i>"
+    "<span class=\"fl-inline\">1.80\\times10^4\\,\\mathrm J</span>",
+    "<span class=\"fl-inline\">45.0\\,\\mathrm J</span>",
+    "<span class=\"fl-inline\">880\\,\\mathrm J</span>",
+    "<span class=\"fl-inline\">1.80\\times10^4\\,\\mathrm{J/s}</span>"
    ],
    "section": "1"
   },
@@ -77,9 +77,9 @@ Feynman.add('1-04', 'practice', {
    "page": 5,
    "prompt": "<p>Two students choose different zero-height levels while analyzing the same falling ball. Which quantity must they calculate identically?</p>",
    "choices": [
-    "The numerical value of <i>U<sub>g</sub></i> at every point",
-    "Whether <i>U<sub>g</sub></i> is positive at every point",
-    "The change <i>Δ U<sub>g</sub></i> between the same two heights",
+    "The numerical value of <span class=\"fl-inline\">U_g</span> at every point",
+    "Whether <span class=\"fl-inline\">U_g</span> is positive at every point",
+    "The change <span class=\"fl-inline\">\\Delta U_g</span> between the same two heights",
     "The absolute height of the ball above their chosen origins"
    ],
    "section": "2"
@@ -87,7 +87,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>A <i>2.00 kg</i> package moves downward from <i>h<sub>i</sub>=5.00 m</i> to <i>h<sub>f</sub>=1.50 m</i>. What is its change in gravitational potential energy?</p>",
+   "prompt": "<p>A <span class=\"fl-inline\">2.00\\,\\mathrm{kg}</span> package descends from <span class=\"fl-inline\">h_i=5.00\\,\\mathrm m</span> to <span class=\"fl-inline\">h_f=1.50\\,\\mathrm m</span> where <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span>. What is the change in gravitational potential energy?</p>",
    "choices": [
     "<i>+29.4 J</i>",
     "<i>+68.6 J</i>",

@@ -2,7 +2,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Once an isolated system and all relevant storage terms are specified, the total has the same value before and after an allowed process, even though energy may change category.</p><p><b>Diagnostic note.</b> The strongest conservation statement begins with a boundary and a complete ledger. \"What stores energy?\" and \"what crosses the boundary?\" are more useful questions than \"where did the mechanical energy disappear?\"</p>",
+  "why": "<p>Choose the system first and identify everything that can store energy within it. If the system is isolated, no energy crosses its boundary, so</p><span class=\"fl-display\">\\Delta E_{\\rm total}=\\sum_i\\Delta E_i=0.</span><p>A ball falling in vacuum can gain kinetic energy while the gravitational energy of the ball and Earth decreases by the same amount. Their combined energy stays fixed even though each term changes.</p>",
   "other": {
    "A": "<p>Conservation applies to the total ledger, not separately to every convenient category. A falling body's gravitational term can decrease while its kinetic term increases.</p>",
    "B": "<p>Energy is a numerical property used in predictions and bookkeeping. Treating it as a visible material fluid mistakes an accounting invariant for a mechanical substance.</p>",
@@ -12,17 +12,17 @@ Feynman.add('1-04', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The stored-energy change is <i>-180 J</i>. If <i>150 J</i> leaves as work, another <i>30 J</i> must leave, plausibly by heating or radiation, so total transfer out is <i>180 J</i>.</p><p><b>Diagnostic note.</b> Use signs consistently: <i>Δ E=-180 J=-150 J+Q<sub>other</sub></i>, hence <i>Q<sub>other</sub>=-30 J</i>. The negative sign means outward transfer under the stated convention.</p>",
+  "why": "<p>Count transfers into the motor and battery as positive. Mechanical work delivered to the surroundings is then negative. Let <span class=\"fl-inline\">X</span> be the signed sum of all other transfers.</p><span class=\"fl-display\">\\Delta E=-150\\,\\mathrm J+X=-180\\,\\mathrm J</span><span class=\"fl-display\">X=-30\\,\\mathrm J.</span><p>Another <span class=\"fl-inline\">30\\,\\mathrm J</span> must have left. The data determine the amount and direction, but a separate observation would be needed to identify heating, radiation or another transfer.</p>",
   "other": {
    "B": "<p>A <i>30 J</i> input would make the net outward transfer only <i>120 J</i>, inconsistent with the measured <i>180 J</i> storage decrease.</p>",
-   "C": "<p>An outward transfer of <i>330 J</i> would require <i>150 J</i> to enter by another route, which the data do not state.</p>",
+   "C": "<p>With another <span class=\"fl-inline\">330\\,\\mathrm J</span> flowing out, the two outgoing transfers would total <span class=\"fl-inline\">480\\,\\mathrm J</span>. The measured storage decrease is only <span class=\"fl-inline\">180\\,\\mathrm J</span>.</p>",
    "D": "<p>Conservation does not forbid several transfers. It requires their signed sum to match the system's stored-energy change.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 4,
-  "why": "<p>A ledger containing only <i>K+U<sub>g</sub></i> is incomplete for rough contact. Internal energy of cart, wheels, and track, sound, and boundary transfer are reasonable missing channels.</p><p><b>Diagnostic note.</b> A residual is evidence about the model, not evidence against the conservation law. Expand the system to include the track and measure dissipation before deciding whether the discrepancy exceeds uncertainty.</p>",
+  "why": "<p>On a level track, a decrease in <span class=\"fl-inline\">K+U_g</span> comes from the loss of kinetic energy. Include the cart and track in the system. If energy also escapes as sound, a possible balance is</p><span class=\"fl-display\">-\\Delta K=\\Delta E_{\\rm internal}+E_{\\rm sound,out}.</span><p>The first term includes warming of wheels and track. Measure these effects and compare the remaining discrepancy with the experimental uncertainty.</p>",
   "other": {
    "A": "<p>Friction does not suspend conservation of energy. It converts organized motion into microscopic motion and can also transfer energy across a chosen boundary.</p>",
    "B": "<p>Ordinary cart speeds and heating produce no appreciable measured mass change; invoking mass loss does not explain the missing mechanical-energy term.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Contact force acts through a displacement at the boundary, so the hand transfers energy into the spring by work. The spring's elastic storage then increases.</p><p><b>Diagnostic note.</b> With hand plus spring as the system, the same event could instead be described as conversion from chemical/internal energy to elastic energy. The physical process is unchanged; the boundary changes the ledger labels.</p>",
+  "why": "<p>The hand applies a force to a moving end of the spring. For the spring alone, energy crosses the boundary by work. In a slow compression of an ideal spring from zero to <span class=\"fl-inline\">x</span> the hand supplies</p><span class=\"fl-display\">W_{\\rm on}=\\int_0^x kx'\\,dx'=\\tfrac12kx^2.</span><p>That work becomes elastic energy. If the system includes the person as well, energy used by the muscles is part of the internal account.</p>",
   "other": {
    "A": "<p>The hand's chemical energy lies outside a spring-only system. It may be the remote source, but it is not stored inside the spring under this boundary choice.</p>",
    "C": "<p>Heating is transfer driven by a temperature difference. Compression by an applied force is mechanical work, even if some dissipation also warms the spring.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>A joule is a newton metre, so <i>1 J=1 kg m<sup>2</sup> s<sup>−2</sup></i>. The expression has exactly those dimensions.</p><p><b>Diagnostic note.</b> Dimensional analysis is a rapid error detector. Both <i>mgh</i> and <i>½mv<sup>2</sup></i> reduce to <i>kg m<sup>2</sup> s<sup>−2</sup></i>, so terms in a valid energy sum share the same dimensions.</p>",
+  "why": "<p>A force acting along a displacement does work. A newton is <span class=\"fl-inline\">\\mathrm{kg\\,m/s^2}</span>, and multiplying by a length gives</p><span class=\"fl-display\">1\\,\\mathrm J=1\\,\\mathrm{N\\,m}</span><span class=\"fl-display\">=1\\,\\mathrm{kg\\,m^2\\,s^{-2}}.</span><p>The same units follow from <span class=\"fl-inline\">mv^2/2</span> or <span class=\"fl-inline\">mgh</span>. That agreement lets the two energies be added.</p>",
   "other": {
    "A": "<p><i>kg m s<sup>−2</sup></i> is the dimension of force, the newton. It lacks the additional distance factor required for work or energy.</p>",
    "C": "<p><i>kg m<sup>2</sup> s<sup>−3</sup></i> is joules per second, the dimension of power. It describes a rate rather than an amount of energy.</p>",
@@ -52,7 +52,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Constant power gives <i>E=PΔ t=(900 J s<sup>−1</sup>)(20.0 s)=1.80×10<sup>4</sup> J</i>.</p><p><b>Diagnostic note.</b> Power answers \"how rapidly?\" while energy answers \"how much?\" The same <i>18.0 kJ</i> could be transferred by many power-time combinations, so power is not a stored-energy category.</p>",
+  "why": "<p>Power measures energy transferred per unit time. The area under a constant-power graph is a rectangle of height <span class=\"fl-inline\">P</span> and width <span class=\"fl-inline\">\\Delta t</span>.</p><span class=\"fl-display\">E=P\\Delta t=(900\\,\\mathrm{J/s})(20.0\\,\\mathrm s)</span><span class=\"fl-display\">=1.80\\times10^4\\,\\mathrm J.</span><p>The seconds cancel. Running at half this power for twice as long would transfer the same <span class=\"fl-inline\">18.0\\,\\mathrm{kJ}</span>.</p>",
   "other": {
    "B": "<p>Dividing power by time produces neither energy nor the correct operation. The numerical result <i>45.0</i> comes from calculating <i>900/20.0</i> instead of multiplying power by elapsed time.</p>",
    "C": "<p>Subtracting elapsed seconds numerically from watts has no physical meaning because unlike dimensions cannot be combined that way.</p>",
@@ -62,7 +62,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-07": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The additive reference constant cancels in <i>U<sub>g,f</sub>-U<sub>g,i</sub>=mg(h<sub>f</sub>-h<sub>i</sub>)</i>, so both students obtain the same change between fixed endpoints.</p><p><b>Diagnostic note.</b> Only differences in potential energy drive ledger predictions. Setting <i>U<sub>g</sub>=0</i> at a convenient level is a choice of bookkeeping origin, not a claim that gravity vanishes there.</p>",
+  "why": "<p>Write the potential energy as <span class=\"fl-inline\">U_g(h)=mgh+C</span>, where each student can choose a different constant <span class=\"fl-inline\">C</span>. Subtract the two endpoint values using one consistent choice.</p><span class=\"fl-display\">\\Delta U_g=(mgh_f+C)-(mgh_i+C)</span><span class=\"fl-display\">=mg(h_f-h_i).</span><p>The reference constant cancels. Even a level chosen to have zero potential energy can have a nonzero gravitational field.</p>",
   "other": {
    "A": "<p>Each student adds a different constant to <i>U<sub>g</sub></i>, so the potential-energy number at an individual location generally differs.</p>",
    "B": "<p>A student can place the zero above or below the motion, making potential values negative or positive without changing predictions.</p>",
@@ -72,7 +72,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-08": {
   "answer": "D",
   "page": 5,
-  "why": "<p><i>Δ U<sub>g</sub>=mg(1.50-5.00)=(2.00)(9.80)(-3.50)=-68.6 J</i>.</p><p><b>Diagnostic note.</b> Write the final-minus-initial difference before substituting. The negative potential-energy change can accompany a <i>68.6 J</i> kinetic increase or an equivalent transfer, depending on the rest of the system.</p>",
+  "why": "<p>Use the final height minus the initial height. The package moves down, so the signed change is negative.</p><span class=\"fl-display\">\\Delta h=(1.50-5.00)\\,\\mathrm m=-3.50\\,\\mathrm m</span><span class=\"fl-display\">\\Delta U_g=mg\\Delta h=(19.6\\,\\mathrm N)(-3.50\\,\\mathrm m)</span><span class=\"fl-display\">=-68.6\\,\\mathrm J.</span><p>If the package falls freely, its kinetic energy grows by <span class=\"fl-inline\">68.6\\,\\mathrm J</span>. Lowering it at constant speed would transfer this energy elsewhere.</p>",
   "other": {
    "A": "<p><i>29.4 J</i> uses an incorrect height change of <i>1.50 m</i> and also assigns the wrong sign for downward motion.</p>",
    "B": "<p>The magnitude <i>68.6 J</i> is correct, but potential energy decreases because the final height is lower than the initial height.</p>",
