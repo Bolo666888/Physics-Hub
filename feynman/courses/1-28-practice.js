@@ -471,12 +471,12 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>A short linear receiver detects field component</p>",
+   "prompt": "<p>Which incident electric-field component determines the signed open-circuit voltage of a short linear receiving antenna with directed axis <span class=\"fl-inline\">\\hat{\\mathbf u}</span>?</p>",
    "choices": [
-    "<i>|</i><b><i>E</i></b><i>|</i> independent of orientation.",
-    "<b><i>E</i></b><i>×</i><span class=\"fl-inline\">\\hat{\\mathbf{u}}</span>.",
-    "total intensity before polarization.",
-    "<span class=\"fl-inline\">\\hat{\\mathbf{u}}</span><i>·</i><b><i>E</i></b> along its axis."
+    "<span class=\"fl-inline\">|\\mathbf E|</span> for every orientation",
+    "<span class=\"fl-inline\">\\mathbf E\\times\\hat{\\mathbf u}</span>",
+    "Total intensity before polarization is specified",
+    "<span class=\"fl-inline\">\\hat{\\mathbf u}\\cdot\\mathbf E</span> along the receiver axis"
    ],
    "section": "3"
   },
@@ -495,24 +495,24 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>In a vacuum far-zone wave, <b><i>E</i></b>, <b><i>B</i></b>, and propagation direction are</p>",
+   "prompt": "<p>For a vacuum far-zone wave at a point with nonzero fields, how are <span class=\"fl-inline\">\\mathbf E</span>, <span class=\"fl-inline\">\\mathbf B</span> and the propagation direction oriented?</p>",
    "choices": [
-    "all parallel.",
-    "randomly oriented.",
-    "mutually perpendicular.",
-    "related only near the source."
+    "All parallel",
+    "Randomly oriented",
+    "Mutually perpendicular",
+    "Related only near the source"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>For positive <i>q</i>, the vector <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×(</i><span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i><b><i>a</i></b><i>)</i> points</p>",
+   "prompt": "<p>A positive charge has nonzero acceleration perpendicular to the observer direction, possibly with an additional parallel component. Which way does <span class=\"fl-inline\">\\hat{\\mathbf n}\\times(\\hat{\\mathbf n}\\times\\mathbf a)</span> point?</p>",
    "choices": [
-    "along <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.",
-    "along <b><i>a</i></b><i><sub>∥</sub></i>.",
-    "along <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span><i>×</i><b><i>a</i></b>.",
-    "opposite to the transverse acceleration component."
+    "Along <span class=\"fl-inline\">\\hat{\\mathbf n}</span>",
+    "Along <span class=\"fl-inline\">\\mathbf a_\\parallel</span>",
+    "Along <span class=\"fl-inline\">\\hat{\\mathbf n}\\times\\mathbf a</span>",
+    "Opposite to the transverse acceleration component"
    ],
    "section": "2"
   },
@@ -543,12 +543,12 @@ Feynman.add('1-28', 'practice', {
   {
    "id": "MCQ-46",
    "page": 12,
-   "prompt": "<p>If fixed <i>p<sub>0</sub></i> and all ideal assumptions are retained while frequency doubles, dipole radiated power changes by</p>",
+   "prompt": "<p>A short electric dipole has moment <span class=\"fl-inline\">p(t)=p_0\\cos\\omega t</span>. With <span class=\"fl-inline\">p_0</span> fixed and the short-dipole approximation still valid, by what factor does its radiated power change when its frequency doubles?</p>",
    "choices": [
-    "a factor of <i>2</i>.",
-    "a factor of <i>4</i>.",
-    "a factor of <i>16</i>.",
-    "no factor."
+    "<span class=\"fl-inline\">2</span>",
+    "<span class=\"fl-inline\">4</span>",
+    "<span class=\"fl-inline\">16</span>",
+    "<span class=\"fl-inline\">1</span>"
    ],
    "section": "3"
   },
@@ -581,9 +581,9 @@ Feynman.add('1-28', 'practice', {
    "page": 13,
    "prompt": "<p>Which vacuum speed is exact in the current SI?</p>",
    "choices": [
-    "<i>c=299 792 458 m s<sup>−1</sup></i>",
-    "<i>c=3.00000000×10<sup>8</sup> m s<sup>−1</sup></i>",
-    "<i>c=299 792 458 km s<sup>−1</sup></i>",
+    "<span class=\"fl-inline\">c=299\\,792\\,458\\,\\mathrm{m/s}</span>",
+    "<span class=\"fl-inline\">c=3.00000000\\times10^8\\,\\mathrm{m/s}</span>",
+    "<span class=\"fl-inline\">c=299\\,792\\,458\\,\\mathrm{km/s}</span>",
     "A frequency-dependent value"
    ],
    "section": "1"

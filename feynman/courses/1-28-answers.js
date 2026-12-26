@@ -392,9 +392,9 @@ Feynman.add('1-28', 'answers', {
  "MCQ-40": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Induced voltage is proportional to <span class=\"fl-inline\">\\hat{\\mathbf{u}}</span><i>·</i><b><i>E</i></b>.</p><p>Received matched power therefore contains a <i>cos<sup>2</sup>α</i> polarization factor.</p>",
+  "why": "<p>Let the receiver's effective length be <span class=\"fl-inline\">\\ell_{\\rm eff}</span> along a unit vector <span class=\"fl-inline\">\\hat{\\mathbf u}</span>. The incident field drives charges along the wire, so the open-circuit voltage amplitude follows the axial projection.</p><span class=\"fl-display\">|V|=\\ell_{\\rm eff}|\\hat{\\mathbf u}\\cdot\\mathbf E_0|</span><span class=\"fl-display\">=\\ell_{\\rm eff}E_0|\\cos\\alpha|.</span><p>For fixed matched loading, received power scales as <span class=\"fl-inline\">\\cos^2\\alpha</span>. A <span class=\"fl-inline\">60^\\circ</span> misalignment halves the voltage and leaves one quarter of the aligned power.</p>",
   "other": {
-   "A": "<p>A linear dipole is polarization selective.</p>",
+   "A": "<p>If the wire lies perpendicular to the field, the drive along the wire vanishes even though the field magnitude is unchanged.</p>",
    "B": "<p>A cross product gives the perpendicular rather than axial projection.</p>",
    "C": "<p>The antenna first responds to field along its effective length.</p>"
   }
@@ -412,7 +412,7 @@ Feynman.add('1-28', 'answers', {
  "MCQ-42": {
   "answer": "C",
   "page": 12,
-  "why": "<p><b><i>E</i></b> <i>perpendicular to</i> <b><i>B</i></b> <i>perpendicular to</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>.</p><p>The Poynting vector <b><i>E</i></b><i>×</i><b><i>B</i></b><i>/μ<sub>0</sub></i> points along propagation.</p>",
+  "why": "<p>In the radiation zone, <span class=\"fl-inline\">\\mathbf E\\cdot\\hat{\\mathbf n}=0</span> and <span class=\"fl-inline\">\\mathbf B=\\hat{\\mathbf n}\\times\\mathbf E/c</span>. This places <span class=\"fl-inline\">\\mathbf B</span> perpendicular to both other directions. Substituting in the energy flux gives</p><span class=\"fl-display\">\\mathbf S=\\frac{\\mathbf E\\times\\mathbf B}{\\mu_0}</span><span class=\"fl-display\">=\\frac{|\\mathbf E|^2}{\\mu_0c}\\hat{\\mathbf n}.</span><p>Thus the three directions form a right-handed orthogonal triad whenever the fields are nonzero.</p>",
   "other": {
    "A": "<p>Longitudinal parallel fields are not the ideal far-wave geometry.</p>",
    "B": "<p>Their orientations are fixed by Maxwell's equations and propagation.</p>",
@@ -422,10 +422,10 @@ Feynman.add('1-28', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The vector identity gives <i>n̂(n̂· a)-a=-a<sub>⊥</sub></i>.</p><p>The sign of the physical electric field also includes source charge <i>q</i> and the selected formula convention.</p>",
+  "why": "<p>Use the vector triple-product identity and <span class=\"fl-inline\">\\hat{\\mathbf n}\\cdot\\hat{\\mathbf n}=1</span>. The first term restores the parallel component, which then cancels from the full acceleration.</p><span class=\"fl-display\">\\hat{\\mathbf n}\\times(\\hat{\\mathbf n}\\times\\mathbf a)</span><span class=\"fl-display\">=\\hat{\\mathbf n}(\\hat{\\mathbf n}\\cdot\\mathbf a)-\\mathbf a=-\\mathbf a_\\perp.</span><p>For a positive charge the corresponding radiation field has this direction. Reversing the charge reverses the field.</p>",
   "other": {
    "A": "<p>The double cross product is transverse.</p>",
-   "B": "<p>Projection removes the parallel part.</p>",
+   "B": "<p>Subtracting the full acceleration from its longitudinal projection cancels the parallel part and leaves a transverse vector.</p>",
    "C": "<p>A single cross product would be perpendicular to the acceleration-observer plane.</p>"
   }
  },
@@ -454,9 +454,9 @@ Feynman.add('1-28', 'answers', {
   "page": 13,
   "why": "<p>For an ideal short dipole the radiated field scales as <span class=\"fl-inline\">p_0\\omega^2</span> at fixed range and direction away from a null. Power is proportional to the squared field integrated over directions, so</p><span class=\"fl-display\">\\frac{P(2\\omega)}{P(\\omega)}=\\frac{(2\\omega)^4}{\\omega^4}=16.</span><p>This comparison holds the dipole moment amplitude fixed. Changing the drive frequency of a real antenna can also change <span class=\"fl-inline\">p_0</span>.</p>",
   "other": {
-   "A": "<p>It uses linear frequency scaling.</p>",
-   "B": "<p>It corresponds to <i>ω<sup>2</sup></i>.</p>",
-   "D": "<p>Frequency is a strong factor in the ideal expression.</p>"
+   "A": "<p>The second time derivative of the dipole moment already supplies two powers of frequency to the field. A linear power law misses both differentiation and the field square.</p>",
+   "B": "<p>The field amplitude increases by a factor of four because <span class=\"fl-inline\">|\\ddot p|</span> scales as <span class=\"fl-inline\">\\omega^2</span>. The radiated power scales as that factor squared.</p>",
+   "D": "<p>Holding the dipole moment amplitude fixed leaves its acceleration amplitude free to change. The radiated power therefore changes with frequency.</p>"
   }
  },
  "MCQ-47": {
@@ -482,11 +482,11 @@ Feynman.add('1-28', 'answers', {
  "MCQ-49": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The metre is defined using the exact value <i>299 792 458 m s<sup>−1</sup></i>.</p><p>Material phase and group velocities can differ from vacuum <i>c</i> without changing the SI definition.</p>",
+  "why": "<p>The SI assigns vacuum light speed the exact numerical value <span class=\"fl-inline\">299\\,792\\,458</span> in meters per second. Equivalently, one meter is the distance light travels in vacuum in <span class=\"fl-inline\">1/299\\,792\\,458</span> of a second.</p><p>A convenient calculation using <span class=\"fl-inline\">3.00\\times10^8\\,\\mathrm{m/s}</span> rounds the value up by <span class=\"fl-inline\">207\\,542\\,\\mathrm{m/s}</span>. Phase and group speeds in matter are separate quantities.</p>",
   "other": {
    "B": "<p><i>3.00×10<sup>8</sup></i> is a useful rounded approximation, not the exact value.</p>",
    "C": "<p>The listed number in kilometres per second is too large by a factor of one thousand.</p>",
-   "D": "<p>Vacuum <i>c</i> is frequency independent.</p>"
+   "D": "<p>Vacuum <span class=\"fl-inline\">c</span> is the same defining constant at every frequency. An index that varies with frequency can affect propagation through matter.</p>"
   }
  },
  "MCQ-50": {
