@@ -82,42 +82,82 @@ Feynman.add('2-24', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Below cutoff, the squared axial wave number is negative. The bounded field extending away from the drive in a semi-infinite guide varies as <span class=\"fl-inline\">e^{-\\alpha z}</span>, with <span class=\"fl-inline\">\\alpha=\\sqrt{k_c^2-(\\omega/c)^2}</span>. This decay occurs even with perfectly conducting walls.</p>"
+  "why": "<p>Below cutoff, the squared axial wave number is negative. The bounded field extending away from the drive in a semi-infinite guide varies as <span class=\"fl-inline\">e^{-\\alpha z}</span>, with <span class=\"fl-inline\">\\alpha=\\sqrt{k_c^2-(\\omega/c)^2}</span>. This decay occurs even with perfectly conducting walls.</p>",
+  "other": {
+   "A": "<p>Above cutoff the axial phase speed can be large. Below cutoff there is no real axial wave number for this mode.</p>",
+   "B": "<p>The energy densities depend on squared field magnitudes and can remain positive in an evanescent field.</p>",
+   "C": "<p>A growing exponential is the other formal solution. In a semi-infinite guide with an entrance source it would diverge toward infinity.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 8,
-  "why": "<p>A traveling mode has axial phase <span class=\"fl-inline\">\\beta z-\\omega t</span>. At fixed time, moving one guide wavelength advances the phase by <span class=\"fl-inline\">2\\pi</span>. Thus <span class=\"fl-inline\">\\beta\\lambda_g=2\\pi</span> and <span class=\"fl-inline\">\\lambda_g=2\\pi/\\beta</span> for <span class=\"fl-inline\">\\beta&gt;0</span>.</p>"
+  "why": "<p>A traveling mode has axial phase <span class=\"fl-inline\">\\beta z-\\omega t</span>. At fixed time, moving one guide wavelength advances the phase by <span class=\"fl-inline\">2\\pi</span>. Thus <span class=\"fl-inline\">\\beta\\lambda_g=2\\pi</span> and <span class=\"fl-inline\">\\lambda_g=2\\pi/\\beta</span> for <span class=\"fl-inline\">\\beta&gt;0</span>.</p>",
+  "other": {
+   "A": "<p>This is the number of cycles per unit length. Its reciprocal gives the distance for one full cycle.</p>",
+   "B": "<p>The transverse wave number <span class=\"fl-inline\">k_c</span> sets the cutoff. The axial phase advance depends on <span class=\"fl-inline\">\\beta</span>, and a length requires an inverse wave number.</p>",
+   "C": "<p>The product of a speed and <span class=\"fl-inline\">\\beta</span> has dimensions of inverse time. Wavelength is a spatial interval.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The walls require a nonzero transverse wave number <span class=\"fl-inline\">k_c</span>. Thus <span class=\"fl-inline\">\\beta=\\sqrt{k^2-k_c^2}&lt;k</span> in an empty guide. Dividing <span class=\"fl-inline\">2\\pi</span> by the smaller axial wave number gives a longer wavelength along the guide.</p>"
+  "why": "<p>The walls require a nonzero transverse wave number <span class=\"fl-inline\">k_c</span>. Thus <span class=\"fl-inline\">\\beta=\\sqrt{k^2-k_c^2}&lt;k</span> in an empty guide. Dividing <span class=\"fl-inline\">2\\pi</span> by the smaller axial wave number gives a longer wavelength along the guide.</p>",
+  "other": {
+   "A": "<p>The transverse component reduces the axial wave number. A smaller axial phase change per meter means a longer repeat distance.</p>",
+   "B": "<p>Exact equality would require zero transverse wave number. The hollow single-conductor guide imposes a nonzero cutoff.</p>",
+   "D": "<p>Wavelength is a positive distance even if the signed wave number changes when the wave reverses direction.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Axial phase velocity is <span class=\"fl-inline\">\\omega/\\beta</span>. The transverse variation makes <span class=\"fl-inline\">\\beta&lt;\\omega/c</span>, so the axial phase advances faster than <span class=\"fl-inline\">c</span>. A surface of constant phase is a feature of an extended oscillating pattern.</p>"
+  "why": "<p>Axial phase velocity is <span class=\"fl-inline\">\\omega/\\beta</span>. The transverse variation makes <span class=\"fl-inline\">\\beta&lt;\\omega/c</span>, so the axial phase advances faster than <span class=\"fl-inline\">c</span>. A surface of constant phase is a feature of an extended oscillating pattern.</p>",
+  "other": {
+   "A": "<p>A nonzero angular frequency and a finite positive axial wave number give a positive phase speed.</p>",
+   "C": "<p>A phase speed of <span class=\"fl-inline\">c/2</span> would require <span class=\"fl-inline\">\\beta=2\\omega/c</span>. The dispersion relation instead gives <span class=\"fl-inline\">\\beta&lt;\\omega/c</span>.</p>",
+   "D": "<p>Tracking a crest of a steady sinusoid does not identify the first arrival of new information. The front and phase speeds are distinct here.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 10,
-  "why": "<p>A fixed guide mode obeys <span class=\"fl-inline\">\\omega^2=c^2(\\beta^2+k_c^2)</span>. Differentiate with <span class=\"fl-inline\">k_c</span> fixed to get <span class=\"fl-inline\">2\\omega\\,d\\omega=2c^2\\beta\\,d\\beta</span>. The packet speed is therefore <span class=\"fl-inline\">v_g=c^2\\beta/\\omega</span>.</p>"
+  "why": "<p>A fixed guide mode obeys <span class=\"fl-inline\">\\omega^2=c^2(\\beta^2+k_c^2)</span>. Differentiate with <span class=\"fl-inline\">k_c</span> fixed to get <span class=\"fl-inline\">2\\omega\\,d\\omega=2c^2\\beta\\,d\\beta</span>. The packet speed is therefore <span class=\"fl-inline\">v_g=c^2\\beta/\\omega</span>.</p>",
+  "other": {
+   "A": "<p>This is the slope of a line from the origin to a point on the dispersion curve. Group speed uses the local tangent.</p>",
+   "B": "<p>The ratio <span class=\"fl-inline\">\\beta/\\omega^2</span> has units of time squared per length. A derivative of angular frequency with respect to wave number has units of speed.</p>",
+   "D": "<p>The factor multiplying <span class=\"fl-inline\">c^2</span> must have units of inverse speed. The ratio <span class=\"fl-inline\">\\omega/\\beta</span> is already a speed.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 10,
-  "why": "<p>A crest moves at <span class=\"fl-inline\">v_p=\\omega/\\beta</span>, while the slope of the dispersion curve gives <span class=\"fl-inline\">v_g=c^2\\beta/\\omega</span>. Multiplying cancels the wave number and angular frequency, leaving <span class=\"fl-inline\">v_pv_g=c^2</span>.</p>"
+  "why": "<p>A crest moves at <span class=\"fl-inline\">v_p=\\omega/\\beta</span>, while the slope of the dispersion curve gives <span class=\"fl-inline\">v_g=c^2\\beta/\\omega</span>. Multiplying cancels the wave number and angular frequency, leaving <span class=\"fl-inline\">v_pv_g=c^2</span>.</p>",
+  "other": {
+   "B": "<p>In a forward mode with nonzero cutoff, phase speed alone exceeds <span class=\"fl-inline\">c</span> and group speed is positive. Their sum exceeds <span class=\"fl-inline\">c</span>.</p>",
+   "C": "<p>As cutoff is approached from above, the group speed tends to zero while the phase speed grows without bound.</p>",
+   "D": "<p>The ratio of speeds is dimensionless. It varies with the operating frequency relative to cutoff.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 11,
-  "why": "<p>A sinusoidal crest repeats every wavelength. No particular crest marks the arrival of a change at the transmitter. To send a message, the source must introduce a modulation or a new wavefront, both subject to causal propagation.</p>"
+  "why": "<p>A sinusoidal crest repeats every wavelength. No particular crest marks the arrival of a change at the transmitter. To send a message, the source must introduce a modulation or a new wavefront, both subject to causal propagation.</p>",
+  "other": {
+   "A": "<p>The same causal speed limit applies to physical signals inside and outside the guide. The phase of an extended sinusoid is a different observable.</p>",
+   "B": "<p>The walls select allowed transverse wave numbers. They do not change the vacuum speed in the local Maxwell equations.</p>",
+   "C": "<p>In this lossless guide the energy transport speed is the group speed <span class=\"fl-inline\">c^2/v_p</span>, which is below <span class=\"fl-inline\">c</span> when <span class=\"fl-inline\">v_p&gt;c</span>.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The two waves share a frequency but accumulate opposite axial phases. At some positions the fields reinforce. A quarter guide wavelength away their relative phase has shifted by <span class=\"fl-inline\">\\pi</span>, and they interfere destructively.</p>"
+  "why": "<p>The two waves share a frequency but accumulate opposite axial phases. At some positions the fields reinforce. A quarter guide wavelength away their relative phase has shifted by <span class=\"fl-inline\">\\pi</span>, and they interfere destructively.</p>",
+  "other": {
+   "A": "<p>A single lossless traveling mode has constant amplitude along a uniform guide. Its phase changes with position.</p>",
+   "B": "<p>The magnetic field is generally present. For complete reflection, magnetic maxima can even lie at electric nodes.</p>",
+   "D": "<p>A resistance sets how much power a load absorbs. A repeating spatial pattern depends on the relative phase of the two traveling waves.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "C",

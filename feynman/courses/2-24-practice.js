@@ -103,7 +103,7 @@ Feynman.add('2-24', 'practice', {
    "choices": [
     "A faster propagating signal.",
     "A field with negative energy.",
-    "A TE00 traveling wave.",
+    "A field that grows exponentially away from the entrance.",
     "An evanescent field that decays along the guide."
    ],
    "section": "3"
@@ -111,12 +111,12 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>What is guide wavelength for axial constant <i>β</i>?</p>",
+   "prompt": "<p>A traveling mode advances in phase by <span class=\"fl-inline\">\\beta</span> radians per meter along the guide, with <span class=\"fl-inline\">\\beta&gt;0</span>. What is the guide wavelength?</p>",
    "choices": [
-    "<i>λ<sub>g</sub>=β/(2π)</i>.",
-    "<i>λ<sub>g</sub>=2π k<sub>c</sub></i>.",
-    "<i>λ<sub>g</sub>=cβ</i>.",
-    "<i>λ<sub>g</sub>=2π/β</i>."
+    "<span class=\"fl-inline\">\\lambda_g=\\beta/(2\\pi)</span>",
+    "<span class=\"fl-inline\">\\lambda_g=2\\pi k_c</span>",
+    "<span class=\"fl-inline\">\\lambda_g=c\\beta</span>",
+    "<span class=\"fl-inline\">\\lambda_g=2\\pi/\\beta</span>"
    ],
    "section": "4"
   },
@@ -135,11 +135,11 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>In a hollow vacuum guide above cutoff, what is the axial phase velocity of a single propagating mode?</p>",
+   "prompt": "<p>In a hollow, single-conductor vacuum guide, what is the axial phase speed of a mode propagating above its nonzero cutoff?</p>",
    "choices": [
     "Always zero.",
-    "Greater than <i>c</i>.",
-    "Exactly <i>c/2</i> for every mode.",
+    "Greater than <span class=\"fl-inline\">c</span>.",
+    "Exactly <span class=\"fl-inline\">c/2</span> for every mode.",
     "The signal-front speed."
    ],
    "section": "4"
@@ -147,36 +147,36 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What is group velocity for one ideal guide mode?</p>",
+   "prompt": "<p>For a fixed propagating mode of a lossless vacuum guide, what is the group velocity along the guide?</p>",
    "choices": [
-    "<i>ω/β</i>.",
-    "<i>β/ω<sup>2</sup></i>.",
-    "<i>dω/dβ=c<sup>2</sup>β/ω</i>.",
-    "<i>c<sup>2</sup>ω/β</i>."
+    "<span class=\"fl-inline\">\\omega/\\beta</span>",
+    "<span class=\"fl-inline\">\\beta/\\omega^2</span>",
+    "<span class=\"fl-inline\">d\\omega/d\\beta=c^2\\beta/\\omega</span>",
+    "<span class=\"fl-inline\">c^2\\omega/\\beta</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>What relation links ideal empty-guide phase and group velocities?</p>",
+   "prompt": "<p>What relation connects axial phase and group velocities for a single propagating mode in an ideal empty guide?</p>",
    "choices": [
-    "<i>v<sub>p</sub>v<sub>g</sub>=c<sup>2</sup></i>.",
-    "<i>v<sub>p</sub>+v<sub>g</sub>=c</i>.",
-    "<i>v<sub>p</sub>=v<sub>g</sub>=0</i>.",
-    "<i>v<sub>p</sub>/v<sub>g</sub>=c</i> without units."
+    "<span class=\"fl-inline\">v_pv_g=c^2</span>",
+    "<span class=\"fl-inline\">v_p+v_g=c</span>",
+    "<span class=\"fl-inline\">v_p=v_g=0</span>",
+    "<span class=\"fl-inline\">v_p/v_g=c</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>Why is superluminal phase velocity harmless?</p>",
+   "prompt": "<p>Why does an axial phase velocity greater than <span class=\"fl-inline\">c</span> in a vacuum guide respect relativistic causality?</p>",
    "choices": [
-    "Relativity applies only outside metal.",
-    "The guide changes the vacuum speed of light for all signals.",
-    "Energy is allowed to move infinitely fast.",
-    "A phase crest is not a unique causal signal or energy packet."
+    "Relativity applies only outside conductors.",
+    "The guide increases the vacuum speed of all signals.",
+    "The field energy moves with the phase crest.",
+    "A repeated phase crest does not mark the arrival of a new signal."
    ],
    "section": "4"
   },
