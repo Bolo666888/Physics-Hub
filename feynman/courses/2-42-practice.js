@@ -555,7 +555,7 @@ Feynman.add('2-42', 'practice', {
   {
    "id": "MCQ-47",
    "page": 13,
-   "prompt": "<p>Does the rest mass of a freely falling test particle appear in its leading acceleration in a given weak gravitational field?</p>",
+   "prompt": "<p>Massive test particles are released with identical initial velocities at one point in a prescribed weak gravitational field. Does their leading gravitational coordinate acceleration depend on their rest mass?</p>",
    "choices": [
     "Yes. It is proportional to the test mass.",
     "Yes. It is inversely proportional to the test mass.",
@@ -567,7 +567,7 @@ Feynman.add('2-42', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A pulse of electromagnetic radiation propagates in a vacuum region with no massive matter. Can the radiation contribute to spacetime curvature?</p>",
+   "prompt": "<p>An electromagnetic pulse crosses a region containing no material medium. Can the radiation itself contribute to spacetime curvature?</p>",
    "choices": [
     "No. Only matter with nonzero rest mass can gravitate.",
     "Yes, it carries stress-energy.",

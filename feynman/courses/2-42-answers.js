@@ -422,42 +422,82 @@ Feynman.add('2-42', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 25,
-  "why": "<p>On a flat spatial plane, polar coordinates give <span class=\"fl-inline\">\\Gamma^r_{\\theta\\theta}=-r</span> even away from the coordinate origin. The basis directions vary with position. In Cartesian coordinates the symbol vanishes, while the Riemann tensor is zero in both descriptions.</p>"
+  "why": "<p>On a flat spatial plane, polar coordinates give <span class=\"fl-inline\">\\Gamma^r_{\\theta\\theta}=-r</span> even away from the coordinate origin. The basis directions vary with position. In Cartesian coordinates the symbol vanishes, while the Riemann tensor is zero in both descriptions.</p>",
+  "other": {
+   "A": "<p>A nonzero connection coefficient can describe a changing coordinate basis. Tidal curvature depends on combinations of its derivatives and products.</p>",
+   "B": "<p>In polar coordinates on the flat plane the Ricci tensor vanishes everywhere in a regular patch, even where the radial connection coefficient is nonzero.</p>",
+   "D": "<p>The unit radial and angular directions turn as the polar angle changes. A coordinate basis need not have constant directions.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 26,
-  "why": "<p>Proper acceleration is the magnitude of the covariant rate of change of four-velocity. A geodesic has zero such derivative. Its coordinate velocity can nevertheless change, as for a body falling toward a star.</p>"
+  "why": "<p>Proper acceleration is the magnitude of the covariant rate of change of four-velocity. A geodesic has zero such derivative. Its coordinate velocity can nevertheless change, as for a body falling toward a star.</p>",
+  "other": {
+   "B": "<p>Coordinate accelerations can differ between charts. The reading of one accelerometer at a fixed event is independent of that choice.</p>",
+   "C": "<p>A freely falling point test body follows a geodesic independently of its mass. There is no mass-dependent local support force.</p>",
+   "D": "<p>Curvature can alter the separation of two free test bodies. A single freely falling point instrument can still have zero proper acceleration.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 26,
-  "why": "<p>A sufficiently short timelike geodesic in a convex normal neighborhood gives the greatest proper time among nearby timelike curves with the same endpoints. Stationarity persists along longer segments even when that maximizing property fails.</p>"
+  "why": "<p>A sufficiently short timelike geodesic in a convex normal neighborhood gives the greatest proper time among nearby timelike curves with the same endpoints. Stationarity persists along longer segments even when that maximizing property fails.</p>",
+  "other": {
+   "A": "<p>In a small flat laboratory, a clock moving out and back between two events accrues less time than the inertial clock staying at rest. That rules out a general minimum.</p>",
+   "B": "<p>A generic forced trajectory has nonzero four-acceleration. Endpoint-preserving variations can then change its proper time to first order.</p>",
+   "D": "<p>Stationarity along an entire geodesic does not rule out a longer-proper-time competitor when the endpoints are far apart.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 27,
-  "why": "<p>Proper time is constant on a null ray and cannot label its successive events. Choose an affine parameter <span class=\"fl-inline\">\\lambda</span> with tangent <span class=\"fl-inline\">k^\\mu=dx^\\mu/d\\lambda</span> satisfying <span class=\"fl-inline\">k^\\nu\\nabla_\\nu k^\\mu=0</span>. A linear rescaling plus an offset preserves this condition.</p>"
+  "why": "<p>Proper time is constant on a null ray and cannot label its successive events. Choose an affine parameter <span class=\"fl-inline\">\\lambda</span> with tangent <span class=\"fl-inline\">k^\\mu=dx^\\mu/d\\lambda</span> satisfying <span class=\"fl-inline\">k^\\nu\\nabla_\\nu k^\\mu=0</span>. A linear rescaling plus an offset preserves this condition.</p>",
+  "other": {
+   "B": "<p>Successive events on a null ray have the same accumulated proper time. A constant cannot distinguish their positions along the ray.</p>",
+   "C": "<p>A nonlinear relabeling introduces a term along the tangent proportional to the second derivative of the old parameter with respect to the new one.</p>",
+   "D": "<p>A vacuum light ray cannot be brought to rest by any inertial frame. Such a rest-frame clock is undefined.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 28,
-  "why": "<p>The geodesic equation contains the geometry and the tangent to the path. The overall factor of mass in the point-particle action cancels during variation. Neglecting backreaction, particles with identical initial conditions have the same gravitational acceleration.</p>"
+  "why": "<p>The geodesic equation contains the geometry and the tangent to the path. The overall factor of mass in the point-particle action cancels during variation. Neglecting backreaction, particles with identical initial conditions have the same gravitational acceleration.</p>",
+  "other": {
+   "A": "<p>The Newtonian gravitational force scales with the mass, and so does inertia. Dividing the force by the inertial mass cancels that factor.</p>",
+   "B": "<p>Inverse dependence would hold for the same applied force on different masses. In a given gravitational field the force itself scales with mass.</p>",
+   "C": "<p>Massive test particles have timelike geodesics. They can acquire coordinate speed under gravity while registering zero proper acceleration.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 28,
-  "why": "<p>An electromagnetic wave carries energy, momentum and stress even though its quanta have zero rest mass. Its stress-energy tensor can be nonzero even with zero trace. It therefore contributes to Einstein's equation.</p>"
+  "why": "<p>An electromagnetic wave carries energy, momentum and stress even though its quanta have zero rest mass. Its stress-energy tensor can be nonzero even with zero trace. It therefore contributes to Einstein's equation.</p>",
+  "other": {
+   "A": "<p>Radiation has energy density and momentum flux even where there is no massive matter. Both belong to the source tensor.</p>",
+   "C": "<p>Vanishing of one contraction is much weaker than vanishing of the tensor. A null beam can have a positive energy density and a zero stress-energy trace.</p>",
+   "D": "<p>The field already transports energy through the region while propagating. Its contribution exists before any detector absorbs it.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 29,
-  "why": "<p>A geometric left side with identically zero covariant divergence must be paired with a compatible source. This gives <span class=\"fl-inline\">\\nabla_\\mu T^{\\mu\\nu}=0</span>, the local stress-energy balance law. A global conserved energy generally needs additional symmetry or boundary conditions.</p>"
+  "why": "<p>A geometric left side with identically zero covariant divergence must be paired with a compatible source. This gives <span class=\"fl-inline\">\\nabla_\\mu T^{\\mu\\nu}=0</span>, the local stress-energy balance law. A global conserved energy generally needs additional symmetry or boundary conditions.</p>",
+  "other": {
+   "B": "<p>Covariant divergence takes a particular combination of derivatives and connection terms. Individual tensor components can vary in both space and time.</p>",
+   "C": "<p>The identity constrains derivatives of curvature. Matter can source a nonzero Ricci tensor while that differential identity holds.</p>",
+   "D": "<p>A local differential balance does not provide a preferred global time translation. A global energy construction needs further structure.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 29,
-  "why": "<p>Integrate <span class=\"fl-inline\">\\nabla^2\\Phi=4\\pi G\\rho</span> over the ball. Spherical symmetry gives <span class=\"fl-inline\">4\\pi r^2\\,d\\Phi/dr=4\\pi GM</span>. Taking the negative gradient yields an inward acceleration of magnitude <span class=\"fl-inline\">GM/r^2</span>.</p>"
+  "why": "<p>Integrate <span class=\"fl-inline\">\\nabla^2\\Phi=4\\pi G\\rho</span> over the ball. Spherical symmetry gives <span class=\"fl-inline\">4\\pi r^2\\,d\\Phi/dr=4\\pi GM</span>. Taking the negative gradient yields an inward acceleration of magnitude <span class=\"fl-inline\">GM/r^2</span>.</p>",
+  "other": {
+   "A": "<p>The radial unit vector points outward. The field of a positive isolated mass in this limit attracts a test particle inward.</p>",
+   "B": "<p>A single inverse power gives a potential scale with units of speed squared. Taking the spatial derivative supplies another inverse length.</p>",
+   "C": "<p>Zero density makes the local divergence of the field zero. A sphere surrounding the mass still carries a nonzero total gravitational flux.</p>"
+  }
  },
  "FRQ-01": {
   "page": 30,
