@@ -646,7 +646,7 @@ Feynman.add('2-23', 'practice', {
    "id": "FRQ-07",
    "page": 15,
    "title": "Parallel-plate cavity scale",
-   "prompt": "<p>Two parallel plates extend a distance <span class=\"fl-inline\">a</span> along <span class=\"fl-inline\">x</span>. Conducting end walls connect them at <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=a</span>. Consider a pattern with electric field across the gap and negligible variation in the other directions.</p><p><b>(a) (3 points)</b> Identify which walls impose electric nodes.</p><p><b>(b) (3 points)</b> Find the lowest standing-wave frequency for wave speed <span class=\"fl-inline\">v</span>.</p><p><b>(c) (3 points)</b> Explain how this pattern differs from a lumped capacitor.</p><p><b>(d) (3 points)</b> Fill the gap uniformly with a nonmagnetic dielectric of relative permittivity four. What changes?</p>",
+   "prompt": "<p>Two parallel plates with a vacuum gap extend a distance <span class=\"fl-inline\">a</span> along <span class=\"fl-inline\">x</span>. Perfectly conducting end walls connect them at <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=a</span>. Consider the electric field across the gap with negligible variation in the other directions.</p><p><b>(a) (3 points)</b> Identify which walls impose electric nodes.</p><p><b>(b) (3 points)</b> Find the lowest standing-wave frequency for wave speed <span class=\"fl-inline\">v</span>.</p><p><b>(c) (3 points)</b> Explain how this pattern differs from a lumped capacitor.</p><p><b>(d) (3 points)</b> Fill the gap uniformly with a nonmagnetic dielectric of relative permittivity four. What changes?</p>",
    "section": "2"
   },
   {
