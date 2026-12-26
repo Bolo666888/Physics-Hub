@@ -162,7 +162,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-17": {
   "answer": "B",
   "page": 7,
-  "why": "<p><i>U/E=(x/C)<sup>2</sup>=(1/2)<sup>2</sup>=1/4</i>.</p><p><b>Diagnostic connection:</b> At one position there are two possible velocity signs but the same kinetic-energy magnitude, because energy depends on <i>v<sup>2</sup></i>.</p>",
+  "why": "<p>At the turning point all energy is potential, <span class=\"fl-inline\">E=kC^2/2</span>. At displacement <span class=\"fl-inline\">x</span> only <span class=\"fl-inline\">kx^2/2</span> is stored in the spring. With the same reference zero, their ratio is</p><span class=\"fl-display\">\\frac UE=\\frac{kx^2/2}{kC^2/2}=\\left(\\frac xC\\right)^2=\\frac14.</span><p>The remaining three quarters is kinetic energy on either crossing of this position, even though the velocities have opposite signs.</p>",
   "other": {
    "A": "<p>This treats energy as proportional to displacement rather than displacement squared.</p>",
    "C": "<p><i>3/4</i> is the kinetic fraction at this position, not the potential fraction.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-18": {
   "answer": "D",
   "page": 8,
-  "why": "<p>At a turning point <span class=\"fl-inline\">E=\\tfrac12 kC^2</span>, so energy is proportional to amplitude squared.</p><p><b>Diagnostic connection:</b> Doubling amplitude requires four times the energy. Amplitude independence of period must not be confused with energy independence.</p>",
+  "why": "<p>To prepare the oscillator at rest at displacement <span class=\"fl-inline\">C</span>, stretch the spring slowly against its restoring force. The required work is</p><span class=\"fl-display\">W=\\int_0^C kx\\,dx=\\tfrac12 kC^2.</span><p>At release this is the oscillator energy relative to equilibrium. Doubling the amplitude doubles both the stretching distance and the average applied force, quadrupling the energy while the period stays fixed.</p>",
   "other": {
    "A": "<p>Linear scaling would contradict the quadratic spring-potential expression at a turning point.</p>",
    "B": "<p>Different amplitudes correspond to different energy contours even though their periods match in the ideal model.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Systematic period variation with amplitude directly probes the leading nonlinear correction to the small-angle model.</p><p><b>Diagnostic connection:</b> Use several amplitudes, repeat trials, control length and release method, and compare residuals with timing uncertainty rather than relying on visual similarity.</p>",
+  "why": "<p>In the small-angle model <span class=\"fl-inline\">\\sin\\theta\\simeq\\theta</span> and <span class=\"fl-inline\">T_0=2\\pi\\sqrt{\\ell/g}</span> is independent of release angle. The leading correction for peak angle <span class=\"fl-inline\">\\theta_0</span> in radians is</p><span class=\"fl-display\">\\frac{T-T_0}{T_0}\\simeq\\frac{\\theta_0^2}{16}.</span><p>At <span class=\"fl-inline\">0.20</span> rad the expected increase is about <span class=\"fl-inline\">0.25\\%</span>. Time several cycles at each amplitude with the same length and release method. Compare the trend with repeat-to-repeat uncertainty to judge whether a constant period is adequate.</p>",
   "other": {
    "A": "<p>Mass is part of the pendulum system but does not test the approximation <i>sinθ≈θ</i>.</p>",
    "C": "<p>Downward gravity is required for the model but does not establish that the angle is small enough.</p>",
@@ -202,17 +202,17 @@ Feynman.add('1-21', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Differentiating <i>Ccosω<sub>0</sub>t</i> gives <i>-ω<sub>0</sub>Csinω<sub>0</sub>t</i>.</p><p><b>Diagnostic connection:</b> Each time derivative multiplies amplitude by <i>ω<sub>0</sub></i> and advances phase by a quarter cycle. Two derivatives produce the restoring minus sign.</p>",
+  "why": "<p>The cosine derivative contributes a minus sign and the chain rule contributes the angular frequency.</p><span class=\"fl-display\">v(t)=\\frac d{dt}\\big[C\\cos(\\omega_0 t)\\big]</span><span class=\"fl-display\">=-\\omega_0 C\\sin(\\omega_0 t).</span><p>At <span class=\"fl-inline\">t=0</span> the oscillator is at its positive extreme with zero velocity. Just afterward it moves toward equilibrium, so the velocity must be negative.</p>",
   "other": {
    "A": "<p>It omits the angular-frequency factor and has the wrong sign for the derivative of cosine.</p>",
    "B": "<p>This keeps cosine rather than applying the quarter-cycle derivative shift.</p>",
-   "D": "<p>This is the acceleration expression, not velocity.</p>"
+   "D": "<p>Two derivatives give this expression. It has units of length per time squared and describes acceleration.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The defining oscillator equation is <i>a=-ω<sub>0</sub><sup>2</sup>x</i>.</p><p><b>Diagnostic connection:</b> Acceleration and displacement are half a cycle apart. This relation determines the sinusoidal motion and marks stability through the negative sign.</p>",
+  "why": "<p>Differentiating <span class=\"fl-inline\">x=C\\cos(\\omega_0 t+\\phi)</span> twice shifts the phase by half a cycle and multiplies the amplitude by <span class=\"fl-inline\">\\omega_0^2</span>.</p><span class=\"fl-display\">a=-\\omega_0^2 C\\cos(\\omega_0t+\\phi)=-\\omega_0^2x.</span><p>The sign makes the acceleration point back toward equilibrium on either side. At a turning point the speed vanishes while the magnitude of acceleration is greatest.</p>",
   "other": {
    "A": "<p>Acceleration is sometimes parallel and sometimes antiparallel to velocity; their relation changes during a cycle.</p>",
    "B": "<p>Its value varies sinusoidally even though its proportionality to displacement is fixed.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 9,
-  "why": "<p>A circular coordinate is <i>Ccosω t</i> or <i>Csinω t</i>, exactly the form of simple harmonic motion.</p><p><b>Diagnostic connection:</b> The circle is a geometric representation of phase. It need not imply that an unseen physical point controls every real oscillator.</p>",
+  "why": "<p>Resolve a point moving around a circle of radius <span class=\"fl-inline\">C</span> into coordinates. Its angle advances uniformly, <span class=\"fl-inline\">\\theta=\\omega t+\\phi</span>. The projection onto one diameter is</p><span class=\"fl-display\">x=C\\cos\\theta,\\qquad \\ddot x=-\\omega^2 x.</span><p>The projected point slows and reverses at the ends of the diameter even though the point on the circle moves at constant speed. This geometry also represents phase for an oscillator moving only along a line.</p>",
   "other": {
    "A": "<p>The projection slows at extremes and reverses, so its speed along the diameter is not constant.</p>",
    "C": "<p>Projected acceleration changes magnitude and direction with the projected coordinate.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-24": {
   "answer": "A",
   "page": 9,
-  "why": "<p>One full cycle is <i>2π</i>, so one quarter is <i>2π/4=π/2</i>.</p><p><b>Diagnostic connection:</b> Convert phase and time with <i>Δφ=ωΔ t</i>. The same angular phase corresponds to different time delays at different frequencies.</p>",
+  "why": "<p>One period <span class=\"fl-inline\">T</span> advances the phase by <span class=\"fl-inline\">2\\pi</span> radians. Multiply the angular frequency by one quarter of the period.</p><span class=\"fl-display\">\\Delta\\phi=\\omega\\frac T4=\\frac{2\\pi}{T}\\frac T4=\\frac{\\pi}{2}.</span><p>For example, at <span class=\"fl-inline\">2\\,\\mathrm{Hz}</span> the quarter-period is <span class=\"fl-inline\">0.125\\,\\mathrm s</span>. At <span class=\"fl-inline\">4\\,\\mathrm{Hz}</span> the same phase change takes half as long.</p>",
   "other": {
    "B": "<p><i>π/4</i> is one eighth of a full cycle.</p>",
    "C": "<p><i>π</i> is a half-cycle shift and reverses a sinusoid's sign.</p>",
@@ -242,10 +242,10 @@ Feynman.add('1-21', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Perpendicular phasors add by the Pythagorean relation, giving <i>√(3<sup>2</sup>+4<sup>2</sup>)=5</i>.</p><p><b>Diagnostic connection:</b> A resultant amplitude must lie between the absolute difference and sum of component amplitudes. Relative phase determines where within that range it falls.</p>",
+  "why": "<p>Draw the two phasors from the same origin. Their relative angle of <span class=\"fl-inline\">\\pi/2</span> makes the cross term in the squared sum vanish.</p><span class=\"fl-display\">C^2=3^2+4^2+2(3)(4)\\cos(\\pi/2)=25.</span><p>Thus <span class=\"fl-inline\">C=5</span>. This is between the opposite-phase result <span class=\"fl-inline\">4-3=1</span> and the in-phase result <span class=\"fl-inline\">4+3=7</span>.</p>",
   "other": {
    "A": "<p>The amplitude difference applies when the components oppose with a phase difference of <i>π</i>, not <i>π/2</i>.</p>",
-   "B": "<p>Averaging amplitudes has no phasor-addition basis.</p>",
+   "B": "<p>Averaging would give <span class=\"fl-inline\">3.5</span> regardless of phase. Adding sinusoidal displacements must also account for their phase difference.</p>",
    "C": "<p>The sum applies when the components are in phase.</p>"
   }
  },

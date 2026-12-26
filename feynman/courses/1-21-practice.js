@@ -195,24 +195,24 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>An oscillator has amplitude <i>C</i>. At <i>x=C/2</i>, what fraction of its total energy is spring potential energy?</p>",
+   "prompt": "<p>A harmonic oscillator has amplitude <span class=\"fl-inline\">C</span> and <span class=\"fl-inline\">U(0)=0</span> at equilibrium. At <span class=\"fl-inline\">x=C/2</span>, what fraction of its total energy is spring potential energy?</p>",
    "choices": [
-    "<i>1/2</i>",
-    "<i>1/4</i>",
-    "<i>3/4</i>",
-    "<i>1/8</i>"
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">3/4</span>",
+    "<span class=\"fl-inline\">1/8</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For fixed <i>m</i> and <i>k</i>, how does the total energy of an ideal oscillator scale with amplitude <i>C</i>?</p>",
+   "prompt": "<p>For fixed <span class=\"fl-inline\">m</span> and <span class=\"fl-inline\">k</span>, how does the energy of an ideal oscillator above its minimum scale with amplitude <span class=\"fl-inline\">C</span>?</p>",
    "choices": [
-    "It is proportional to <i>C</i>.",
-    "It is independent of <i>C</i>.",
-    "It is proportional to <i>1/C</i>.",
-    "It is proportional to <i>C<sup>2</sup></i>."
+    "It is proportional to <span class=\"fl-inline\">C</span>.",
+    "It is independent of <span class=\"fl-inline\">C</span>.",
+    "It is proportional to <span class=\"fl-inline\">1/C</span>.",
+    "It is proportional to <span class=\"fl-inline\">C^2</span>."
    ],
    "section": "2"
   },
@@ -243,12 +243,12 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For <i>x=Ccosω<sub>0</sub>t</i>, which expression gives velocity?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">x=C\\cos(\\omega_0 t)</span> with <span class=\"fl-inline\">C&gt;0</span> and <span class=\"fl-inline\">\\omega_0&gt;0</span>, which expression gives the velocity?</p>",
    "choices": [
-    "<i>v=Csinω<sub>0</sub>t</i>",
-    "<i>v=ω<sub>0</sub>Ccosω<sub>0</sub>t</i>",
-    "<i>v=-ω<sub>0</sub>Csinω<sub>0</sub>t</i>",
-    "<i>v=-ω<sub>0</sub><sup>2</sup>Ccosω<sub>0</sub>t</i>"
+    "<span class=\"fl-inline\">v=C\\sin(\\omega_0t)</span>",
+    "<span class=\"fl-inline\">v=\\omega_0 C\\cos(\\omega_0t)</span>",
+    "<span class=\"fl-inline\">v=-\\omega_0 C\\sin(\\omega_0t)</span>",
+    "<span class=\"fl-inline\">v=-\\omega_0^2 C\\cos(\\omega_0t)</span>"
    ],
    "section": "3"
   },
@@ -260,7 +260,7 @@ Feynman.add('1-21', 'practice', {
     "always parallel to velocity.",
     "constant in time.",
     "proportional to speed.",
-    "equal to <i>-ω<sub>0</sub><sup>2</sup>x</i>."
+    "equal to <span class=\"fl-inline\">-\\omega_0^2x</span> for displacement <span class=\"fl-inline\">x</span> from equilibrium."
    ],
    "section": "3"
   },
@@ -281,17 +281,17 @@ Feynman.add('1-21', 'practice', {
    "page": 9,
    "prompt": "<p>A quarter-cycle phase shift equals</p>",
    "choices": [
-    "<i>π/2</i> radians.",
-    "<i>π/4</i> radians.",
-    "<i>π</i> radians.",
-    "<i>2π</i> radians."
+    "<span class=\"fl-inline\">\\pi/2</span> radians.",
+    "<span class=\"fl-inline\">\\pi/4</span> radians.",
+    "<span class=\"fl-inline\">\\pi</span> radians.",
+    "<span class=\"fl-inline\">2\\pi</span> radians."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>Two same-frequency sinusoids have amplitudes <i>3</i> and <i>4</i> and differ in phase by <i>π/2</i>. What is the resultant amplitude?</p>",
+   "prompt": "<p>Two same-frequency sinusoids have amplitudes <span class=\"fl-inline\">3</span> and <span class=\"fl-inline\">4</span> in the same units and differ in phase by <span class=\"fl-inline\">\\pi/2</span>. What is the amplitude of their sum?</p>",
    "choices": [
     "<i>1</i>",
     "<i>3.5</i>",
