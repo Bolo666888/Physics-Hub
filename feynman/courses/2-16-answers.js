@@ -284,9 +284,9 @@ Feynman.add('2-16', 'answers', {
   "page": 17,
   "why": "<p>The core's changing flux can drive currents in planes transverse to the flux. Insulated sheets arranged along the flux interrupt paths across sheets, confining currents to thinner loops. Smaller linked area reduces the induced emf and the insulation inhibits large currents, reducing Joule loss.</p>",
   "other": {
-   "A": "<p>Lamination targets core currents, not winding resistance.</p>",
-   "C": "<p>The core must still guide magnetic flux.</p>",
-   "D": "<p>Useful linked flux must remain.</p>"
+   "A": "<p>The windings still need low resistance to limit <span class=\"fl-inline\">I^2R</span> loss. The thin insulating layers act between core sheets, away from the intended winding current.</p>",
+   "C": "<p>An ideal core still carries substantial alternating magnetic flux through the windings. Lamination mainly constrains the paths available for unwanted conduction currents.</p>",
+   "D": "<p>A working transformer relies on changing flux in the secondary. Removing that flux would also remove the induced output voltage.</p>"
   }
  },
  "MCQ-30": {
@@ -305,7 +305,7 @@ Feynman.add('2-16', 'answers', {
   "why": "<p>The brake opposes motion and reduces the moving body's kinetic energy. With negligible changes in field energy, the mechanical power removed equals the resistive loss,</p><span class=\"fl-display\">-\\mathbf F\\cdot\\mathbf v=\\int_V\\frac{|\\mathbf j|^2}{\\sigma}\\,dV.</span><p>The conductor heats even though there is no rubbing contact.</p>",
   "other": {
    "A": "<p>A braking force decreases kinetic energy. Speed itself is not an energy store.</p>",
-   "C": "<p>Energy conservation requires a destination.</p>",
+   "C": "<p>Braking reduces mechanical energy while resistive currents heat the conductor. With constant field energy their heating rate accounts for the mechanical power removed.</p>",
    "D": "<p>Circulating currents need not leave net charge.</p>"
   }
  },
@@ -315,7 +315,7 @@ Feynman.add('2-16', 'answers', {
   "why": "<p>Currents must turn around the slot edges, so the original large paths cannot close through the cuts. The remaining paths typically link less changing flux and encounter more resistance. Smaller currents produce weaker braking and the oscillation lasts longer.</p>",
   "other": {
    "A": "<p>They interrupt rather than strengthen paths.</p>",
-   "B": "<p>External field remains present.</p>",
+   "B": "<p>The imposed magnetic field crosses the slots. The cuts restrict charge motion through the plate, so currents must close along different paths.</p>",
    "D": "<p>Removing material makes it lighter, and mass change is not the primary electromagnetic reason.</p>"
   }
  },
@@ -355,8 +355,8 @@ Feynman.add('2-16', 'answers', {
   "why": "<p>In a balanced set, the three equal-amplitude sinusoidal currents are evenly spaced in electrical phase. One cycle divided by three gives <span class=\"fl-inline\">360^\\circ/3=120^\\circ</span>, or <span class=\"fl-inline\">2\\pi/3</span> radians. The instantaneous sum vanishes because their three phase vectors form a closed triangle.</p>",
   "other": {
    "A": "<p>That corresponds to quarter-cycle separation, not three equal phases.</p>",
-   "B": "<p>That places all phases together.</p>",
-   "C": "<p>That makes only two opposite phases.</p>"
+   "B": "<p>A full <span class=\"fl-inline\">360^\\circ</span> rotation returns a phasor to its original direction. Three such currents would peak together and their sum would have triple amplitude.</p>",
+   "C": "<p>Half-turn spacing puts the first and third phase in the same direction. Those three phasors cannot form the required closed equilateral triangle.</p>"
   }
  },
  "MCQ-37": {
@@ -364,8 +364,8 @@ Feynman.add('2-16', 'answers', {
   "page": 20,
   "why": "<p>For three windings spaced by <span class=\"fl-inline\">120^\\circ</span> electrically, the order in which their currents peak determines the sense of rotation. Exchanging any two phases reverses that order. Algebraically the resulting field angle changes from <span class=\"fl-inline\">\\omega t+\\theta_0</span> to <span class=\"fl-inline\">-\\omega t+\\theta_1</span>, with a possible change of initial angle.</p>",
   "other": {
-   "A": "<p>That changes magnitude, not sequence.</p>",
-   "C": "<p>A common time shift does not reverse ordering.</p>",
+   "A": "<p>Scaling all three balanced voltages equally keeps the order of their maxima. The rotating pattern can change strength without reversing direction.</p>",
+   "C": "<p>A common shift <span class=\"fl-inline\">\\delta</span> changes each angle from <span class=\"fl-inline\">\\omega t+\\phi_j</span> to <span class=\"fl-inline\">\\omega t+\\phi_j+\\delta</span>. The successive phase differences stay the same.</p>",
    "D": "<p>That removes the field rather than reverses it.</p>"
   }
  },
@@ -436,7 +436,7 @@ Feynman.add('2-16', 'answers', {
   "other": {
    "B": "<p>They remain dimensionless; the absolute loss grows.</p>",
    "C": "<p>Large losses make thermal design more demanding.</p>",
-   "D": "<p>Conservation remains valid.</p>"
+   "D": "<p>A <span class=\"fl-inline\">500\\,\\mathrm{MW}</span> input with <span class=\"fl-inline\">99\\%</span> efficiency gives <span class=\"fl-inline\">495\\,\\mathrm{MW}</span> useful output plus <span class=\"fl-inline\">5\\,\\mathrm{MW}</span> loss. These powers still add to the full input.</p>"
   }
  },
  "MCQ-45": {
