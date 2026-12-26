@@ -414,9 +414,9 @@ Feynman.add('2-27', 'practice', {
    "prompt": "<p>For a single traveling plane wave in vacuum, which relation between <span class=\"fl-inline\">S=|\\mathbf S|</span> and <span class=\"fl-inline\">u</span> holds at every phase?</p>",
    "choices": [
     "<span class=\"fl-inline\">S=cu</span>",
-    "<span class=\"fl-inline\">S=c^2u</span>",
+    "<span class=\"fl-inline\">S=2cu</span>",
     "<span class=\"fl-inline\">S=0</span>",
-    "<span class=\"fl-inline\">S=u/c</span>"
+    "<span class=\"fl-inline\">S=cu/2</span>"
    ],
    "section": "5"
   },
@@ -426,9 +426,9 @@ Feynman.add('2-27', 'practice', {
    "prompt": "<p>A sinusoidal plane wave in vacuum has peak electric amplitude <span class=\"fl-inline\">E_0</span>. What is its average intensity?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\epsilon_0 c E_0^2</span>",
-    "<span class=\"fl-inline\">E_0^2/(2\\mu_0)</span>",
+    "<span class=\"fl-inline\">\\epsilon_0 c E_0^2/4</span>",
     "<span class=\"fl-inline\">\\epsilon_0 c E_0^2/2</span>",
-    "<span class=\"fl-inline\">\\epsilon_0 E_0/(2c)</span>"
+    "<span class=\"fl-inline\">0</span>"
    ],
    "section": "5"
   },
@@ -440,7 +440,7 @@ Feynman.add('2-27', 'practice', {
     "Only axially through the metal plates.",
     "Radially through the cylindrical side between the plates.",
     "Azimuthally around the rim, parallel to the magnetic field.",
-    "It appears uniformly with no flux."
+    "Radially outward through the cylindrical side."
    ],
    "section": "5"
   },
@@ -449,7 +449,7 @@ Feynman.add('2-27', 'practice', {
    "page": 13,
    "prompt": "<p>A circular vacuum capacitor charges slowly with uniform gap field <span class=\"fl-inline\">E(t)</span> along <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">\\dot E&gt;0</span>. Neglect fringing. What is the azimuthal magnetic field at its rim <span class=\"fl-inline\">r=a</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">B_\\phi=2c^2/(a\\dot E)</span>",
+    "<span class=\"fl-inline\">B_\\phi=a\\dot E/c^2</span>",
     "<span class=\"fl-inline\">B_\\phi=E/c</span>",
     "<span class=\"fl-inline\">B_\\phi=0</span> during charging",
     "<span class=\"fl-inline\">B_\\phi=a\\dot E/(2c^2)</span>"
@@ -459,9 +459,9 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-39",
    "page": 13,
-   "prompt": "<p>In a uniform segment of a resistive wire carrying steady current and dissipating heat, where does the normal component of the Poynting vector point at the cylindrical side?</p>",
+   "prompt": "<p>For a long uniform resistive wire carrying steady direct current, in which direction does electromagnetic energy cross the cylindrical side, far from the ends?</p>",
    "choices": [
-    "Along the magnetic field.",
+    "Along the wire axis, parallel to the current.",
     "Inward through the wire surface.",
     "Always outward from the wire.",
     "It vanishes because current is steady."
@@ -475,7 +475,7 @@ Feynman.add('2-27', 'practice', {
    "choices": [
     "Inside the metal only.",
     "Along the cable in the dielectric between conductors.",
-    "Radially into the empty dielectric only.",
+    "Radially from one conductor to the other.",
     "It is zero for steady current."
    ],
    "section": "5"
@@ -485,22 +485,22 @@ Feynman.add('2-27', 'practice', {
    "page": 14,
    "prompt": "<p>Can static crossed fields sustain nonzero <span class=\"fl-inline\">\\mathbf S</span> in a source-free region with no changing energy density?</p>",
    "choices": [
-    "Only if energy is created.",
-    "Only in a plane wave.",
+    "Only if <span class=\"fl-inline\">\\nabla\\cdot\\mathbf S</span> is nonzero.",
+    "Only if the fields are perpendicular and <span class=\"fl-inline\">E=cB</span>.",
     "Yes, with divergence-free circulation.",
-    "No, because every static derivative vanishes."
+    "No, because zero net flux through every closed surface forces <span class=\"fl-inline\">\\mathbf S=0</span>."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 14,
-   "prompt": "<p>Why must every control-volume face be included?</p>",
+   "prompt": "<p>A region of steady circulating electromagnetic energy flow is divided into sectors. Why include every face of one sector when testing its energy balance?</p>",
    "choices": [
     "Net flux is the sum over the complete closed boundary.",
-    "Gauss's theorem applies to open surfaces only.",
-    "Energy density determines flux without boundaries.",
-    "Only one face has a normal."
+    "Only the face where the field is strongest contributes to the net flux.",
+    "The two radial cuts have equal flux magnitudes, so their contributions must add.",
+    "A stationary boundary has no energy flux through it."
    ],
    "section": "2"
   },

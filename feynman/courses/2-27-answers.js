@@ -344,9 +344,9 @@ Feynman.add('2-27', 'answers', {
   "page": 19,
   "why": "<p>Since <span class=\"fl-inline\">B=E/c</span> in a traveling plane wave, <span class=\"fl-inline\">S=EB/\\mu_0=\\epsilon_0 c E^2</span> while <span class=\"fl-inline\">u=\\epsilon_0 E^2</span>. This gives <span class=\"fl-inline\">S=cu</span> at each instant, including field zeros. For a sinusoid with peak field <span class=\"fl-inline\">E_0</span>, averaging gives</p><span class=\"fl-display\">\\langle S\\rangle=c\\langle u\\rangle=\\tfrac12\\epsilon_0 c E_0^2.</span>",
   "other": {
-   "B": "<p>The units are wrong.</p>",
-   "C": "<p>Perpendicular nonzero fields have nonzero cross product.</p>",
-   "D": "<p>The speed factor is inverted.</p>"
+   "B": "<p>Twice the electric energy density gives the total wave energy density. Using <span class=\"fl-inline\">2u</span> here would count the magnetic contribution a second time.</p>",
+   "C": "<p>The fields of a single traveling wave are perpendicular and in phase. Both reverse together, so their cross product has a fixed direction and vanishes only at field zeros for a linearly polarized sinusoid.</p>",
+   "D": "<p>The factor <span class=\"fl-inline\">1/2</span> from averaging a sinusoid applies to both <span class=\"fl-inline\">S</span> and <span class=\"fl-inline\">u</span>. It does not change their instantaneous ratio where the fields are nonzero.</p>"
   }
  },
  "MCQ-36": {
@@ -354,9 +354,9 @@ Feynman.add('2-27', 'answers', {
   "page": 19,
   "why": "<p>Insert <span class=\"fl-inline\">E=E_0\\cos(\\omega t)</span> at a fixed point into <span class=\"fl-inline\">S=\\epsilon_0 cE^2</span>. The cycle average of <span class=\"fl-inline\">\\cos^2</span> is <span class=\"fl-inline\">1/2</span>. Equivalently <span class=\"fl-inline\">E_{\\rm rms}=E_0/\\sqrt2</span>, giving</p><span class=\"fl-display\">\\langle S\\rangle=\\frac{\\epsilon_0 cE_0^2}{2}=\\epsilon_0 cE_{\\rm rms}^2 .</span>",
   "other": {
-   "A": "<p>This is the peak instantaneous value.</p>",
-   "B": "<p>This has incorrect wave-flux units without a speed relation.</p>",
-   "D": "<p>The field is not squared and the speed factor is wrong.</p>"
+   "A": "<p>This is the intensity at a crest. A full period also includes phases where the field vanishes, reducing the average by the factor <span class=\"fl-inline\">\\langle\\cos^2\\rangle</span>.</p>",
+   "B": "<p>Using the cycle average of the electric energy alone omits the matching magnetic energy. Including it doubles this estimate.</p>",
+   "D": "<p>The electric field has zero mean, but the magnetic field reverses with it. Their cross product transports energy in the same direction in both half-cycles.</p>"
   }
  },
  "MCQ-37": {
@@ -364,9 +364,9 @@ Feynman.add('2-27', 'answers', {
   "page": 19,
   "why": "<p>Take the increasing electric field along <span class=\"fl-inline\">+z</span> and the magnetic field around it along <span class=\"fl-inline\">+\\hat{\\boldsymbol\\phi}</span>. Their cross product points radially inward. For radius <span class=\"fl-inline\">a</span> and gap height <span class=\"fl-inline\">h</span>, the inward power through the side is</p><span class=\"fl-display\">2\\pi ah|S_r|=\\epsilon_0\\pi a^2 h E\\dot E .</span><p>This equals the growth rate of electric energy in the ideal gap.</p>",
   "other": {
-   "A": "<p>The idealized cross product is parallel to the plates.</p>",
-   "C": "<p>The Poynting vector is perpendicular to the azimuthal magnetic field. A flow tangent to the rim would also transport no energy across it.</p>",
-   "D": "<p>Local conservation requires inflow.</p>"
+   "A": "<p>The gap field is axial and <span class=\"fl-inline\">\\mathbf S</span> is perpendicular to it. In the uniform-field approximation no power crosses the flat gap faces.</p>",
+   "C": "<p>The cross product is perpendicular to <span class=\"fl-inline\">\\mathbf B</span>. The axial electric and azimuthal magnetic directions select the radial direction.</p>",
+   "D": "<p>For <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\dot{\\mathbf E}</span> along <span class=\"fl-inline\">+z</span>, the right-hand rule gives <span class=\"fl-inline\">\\mathbf B</span> along <span class=\"fl-inline\">+\\hat{\\boldsymbol\\phi}</span>. The product <span class=\"fl-inline\">\\hat{\\mathbf z}\\times\\hat{\\boldsymbol\\phi}</span> points inward.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('2-27', 'answers', {
   "page": 20,
   "why": "<p>A circular path of radius <span class=\"fl-inline\">a</span> encloses changing electric flux <span class=\"fl-inline\">\\pi a^2 E</span>. The displacement term gives</p><span class=\"fl-display\">2\\pi aB_\\phi=\\mu_0\\epsilon_0\\pi a^2\\dot E .</span><p>Divide by the circumference and use <span class=\"fl-inline\">\\mu_0\\epsilon_0=c^{-2}</span>. For positive axial field increasing in time, the radial energy flux is <span class=\"fl-inline\">S_r=-EB_\\phi/\\mu_0=-\\epsilon_0 aE\\dot E/2</span>.</p>",
   "other": {
-   "A": "<p>The factors are inverted.</p>",
-   "B": "<p>That is a plane-wave relation.</p>",
-   "C": "<p>Changing electric flux creates magnetic field.</p>"
+   "A": "<p>The enclosed area is <span class=\"fl-inline\">\\pi a^2</span> and the circumference is <span class=\"fl-inline\">2\\pi a</span>. Their ratio leaves <span class=\"fl-inline\">a/2</span> in the circulation equation.</p>",
+   "B": "<p>That wave relation involves the instantaneous electric field. In a slowly charging capacitor the magnetic field responds to the time derivative, falling to zero when charging stops and transients die away.</p>",
+   "C": "<p>No conduction current crosses the gap, but the electric flux through the circular loop changes. Its displacement current is <span class=\"fl-inline\">\\epsilon_0\\pi a^2\\dot E</span>.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('2-27', 'answers', {
   "page": 20,
   "why": "<p>For wire radius <span class=\"fl-inline\">a</span>, length <span class=\"fl-inline\">L</span>, drop <span class=\"fl-inline\">V</span> and steady current <span class=\"fl-inline\">I</span> along the axis, the relevant fields are <span class=\"fl-inline\">E_z=V/L</span> and <span class=\"fl-inline\">B_\\phi=\\mu_0I/(2\\pi a)</span>. Their cross product gives</p><span class=\"fl-display\">S_r=-\\frac{VI}{2\\pi aL}.</span><p>Multiplying by the side area yields outward power <span class=\"fl-inline\">-VI</span>, exactly the negative of the heating rate.</p>",
   "other": {
-   "A": "<p>A cross product is perpendicular to both fields.</p>",
-   "C": "<p>That would export energy while the wire heats.</p>",
-   "D": "<p>Static fields can have nonzero Poynting vector.</p>"
+   "A": "<p>The electric field's axial component does work on the carriers. Crossing it with the azimuthal magnetic field supplies a radial component of energy flow through the side.</p>",
+   "C": "<p>The wire takes electrical energy from the field. Its heat can escape outward by other mechanisms, but Joule dissipation requires a net inward supply of electromagnetic power.</p>",
+   "D": "<p>Steady operation fixes stored energy. It still takes positive power <span class=\"fl-inline\">I^2R</span> to maintain the current, with a matching field-energy inflow.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('2-27', 'answers', {
   "page": 21,
   "why": "<p>The radial electric field crossed with the azimuthal magnetic field points along the cable. For radii <span class=\"fl-inline\">a&lt;b</span>, voltage <span class=\"fl-inline\">V</span> and current <span class=\"fl-inline\">I</span>, the flux density varies as <span class=\"fl-inline\">1/r^2</span>. Sum the annular contributions.</p><span class=\"fl-display\">P=\\int_a^b\\frac{VI}{2\\pi r^2\\ln(b/a)}\\,2\\pi r\\,dr=VI</span>",
   "other": {
-   "A": "<p>Inside a perfect conductor the electric field vanishes, so the field energy flux there is zero. Both fields overlap in the gap.</p>",
-   "C": "<p>The cross product is axial.</p>",
-   "D": "<p>Steady energy transport can have nonzero flux.</p>"
+   "A": "<p>An ideal conductor has vanishing electric field in the bulk in steady state. The voltage difference creates the radial electric field in the gap between the conductors.</p>",
+   "C": "<p>This follows the direction of the electric field. Taking <span class=\"fl-inline\">\\hat{\\mathbf r}\\times\\hat{\\boldsymbol\\phi}</span> instead gives the axial power flow.</p>",
+   "D": "<p>Steady voltage and current can supply a constant power <span class=\"fl-inline\">VI</span> to a load. The field energy in a segment stays fixed when equal powers enter and leave.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('2-27', 'answers', {
   "page": 21,
   "why": "<p>Put a stationary charge in the central region of a long steady solenoid. Its radial electric component crosses the axial magnetic field to give an azimuthal Poynting vector. A complete loop can carry a steady circulating flux with zero divergence and no local energy buildup.</p>",
   "other": {
-   "A": "<p>Closed circulation need not create energy.</p>",
-   "B": "<p>The cross product of two static nonparallel fields can be nonzero without a propagating wave.</p>",
-   "D": "<p>Time derivatives of the fields vanish. Their spatial derivatives and their cross product need not vanish.</p>"
+   "A": "<p>For static fields with no sources, Poynting's theorem gives <span class=\"fl-inline\">\\nabla\\cdot\\mathbf S=0</span>. A vector can have zero divergence while remaining nonzero.</p>",
+   "B": "<p>This imposes a traveling-wave amplitude ratio. Static crossed fields with different ratios also have a nonzero cross product.</p>",
+   "D": "<p>A steady flow can cross opposite faces in equal amounts. The net flux tests local accumulation and exchange, leaving room for through-flow.</p>"
   }
  },
  "MCQ-42": {
@@ -414,9 +414,9 @@ Feynman.add('2-27', 'answers', {
   "page": 21,
   "why": "<p>Cut a sector from a region of steady circulating energy flow. Energy crosses one radial cut inward and the other outward at the same rate. Counting only one cut predicts a spurious change of stored energy. Adding every face gives zero net transport through the closed surface.</p>",
   "other": {
-   "B": "<p>It applies to closed boundaries.</p>",
-   "C": "<p>Flux direction is separate.</p>",
-   "D": "<p>Every surface patch has a normal.</p>"
+   "B": "<p>Even a large <span class=\"fl-inline\">\\mathbf S</span> transports no energy across a face to which it is tangent. The required contribution is set by the normal flux over the whole area.</p>",
+   "C": "<p>Outward normals on the two cuts point with and against the circulation. For equal crossing rates the signed contributions cancel.</p>",
+   "D": "<p>A stationary detector can intercept a beam. The boundary need not move for fields to transport power across it.</p>"
   }
  },
  "MCQ-43": {
