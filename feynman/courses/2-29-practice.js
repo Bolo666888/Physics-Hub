@@ -99,12 +99,12 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What is the paraxial electrostatic fringe relation?</p>",
+   "prompt": "<p>In a charge-free axisymmetric electrostatic lens, let <span class=\"fl-inline\">E_z(z)</span> be the on-axis field. Which expression gives the leading radial component at small radius <span class=\"fl-inline\">r</span>?</p>",
    "choices": [
-    "<i>E<sub>r</sub>=E<sub>z</sub>/r</i>.",
-    "<i>E<sub>r</sub> ≈ -(r/2)dE<sub>z</sub>/dz</i>.",
-    "<i>E<sub>r</sub>=r<sup>2</sup>E<sub>z</sub></i>.",
-    "<i>E<sub>r</sub>=(2/r)dE<sub>z</sub>/dz</i>."
+    "<span class=\"fl-inline\">E_r=E_z/r</span>",
+    "<span class=\"fl-inline\">E_r\\simeq-\\dfrac r2\\,\\dfrac{dE_z}{dz}</span>",
+    "<span class=\"fl-inline\">E_r=r^2E_z</span>",
+    "<span class=\"fl-inline\">E_r=\\dfrac2r\\,\\dfrac{dE_z}{dz}</span>"
    ],
    "section": "3"
   },
@@ -123,19 +123,19 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What first creates azimuthal motion in a localized magnetic lens?</p>",
+   "prompt": "<p>A particle enters an axisymmetric magnetic lens off axis with purely axial velocity. What starts its azimuthal motion?</p>",
    "choices": [
-    "The radial fringe field crossed with axial velocity.",
-    "The uniform electric field.",
-    "Gravity.",
-    "A change in charge magnitude."
+    "The magnetic force from axial velocity and the radial fringe field.",
+    "The axial field acting on axial velocity.",
+    "The axial field acting on an initial azimuthal velocity.",
+    "An increase in speed supplied by magnetic work."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>How does leading magnetic-lens focusing respond to reversing <i>B</i>?</p>",
+   "prompt": "<p>How does reversing the static magnetic field of an axisymmetric lens affect focusing and rotation in the paraxial approximation?</p>",
    "choices": [
     "Both focusing and rotation vanish.",
     "Focusing reverses outward.",
@@ -183,12 +183,12 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Using the lecture convention, what is field index <i>n</i>?</p>",
+   "prompt": "<p>In the lecture's convention the field index is negative when a positive guide field decreases outward. Which expression gives this dimensionless index?</p>",
    "choices": [
-    "<i>n=-(B/r)dB/dr</i>.",
-    "<i>n=B/r</i>.",
-    "<i>n=(r/B)dB/dr</i>.",
-    "<i>n=d r/dB</i>."
+    "<span class=\"fl-inline\">n=-\\dfrac rB\\dfrac{dB}{dr}</span>",
+    "<span class=\"fl-inline\">n=B/r</span>",
+    "<span class=\"fl-inline\">n=\\dfrac rB\\dfrac{dB}{dr}</span>",
+    "<span class=\"fl-inline\">n=dr/dB</span>"
    ],
    "section": "6"
   },

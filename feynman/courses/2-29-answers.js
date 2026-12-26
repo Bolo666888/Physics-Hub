@@ -82,42 +82,82 @@ Feynman.add('2-29', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>For a thin cylinder of radius <span class=\"fl-inline\">r</span> and length <span class=\"fl-inline\">dz</span>, the end flux difference is <span class=\"fl-inline\">\\pi r^2(dE_z/dz)dz</span>. The side flux is <span class=\"fl-inline\">2\\pi r E_r dz</span>. Setting their sum to zero gives <span class=\"fl-inline\">E_r\\simeq-(r/2)dE_z/dz</span>.</p>"
+  "why": "<p>For a thin cylinder of radius <span class=\"fl-inline\">r</span> and length <span class=\"fl-inline\">dz</span>, the end flux difference is <span class=\"fl-inline\">\\pi r^2(dE_z/dz)dz</span>. The side flux is <span class=\"fl-inline\">2\\pi r E_r dz</span>. Setting their sum to zero gives <span class=\"fl-inline\">E_r\\simeq-(r/2)dE_z/dz</span>.</p>",
+  "other": {
+   "A": "<p>A regular radial field must vanish on the symmetry axis. Dividing a finite axial field by <span class=\"fl-inline\">r</span> would instead produce a singularity.</p>",
+   "C": "<p>Rotational symmetry permits a radial term linear in displacement. Its size depends on the axial gradient, and <span class=\"fl-inline\">r^2 E_z</span> has the wrong units.</p>",
+   "D": "<p>An axial derivative has units of field per length. Multiplying by a transverse length restores field units, while division cannot.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The transverse impulse is <span class=\"fl-inline\">\\Delta p_r=q\\int E_r\\,dz/v_z</span>. The particle’s speed changes as it passes through the axial potential, and its radius can also change. Opposing fringe fields therefore need not produce equal and opposite impulses.</p>"
+  "why": "<p>The transverse impulse is <span class=\"fl-inline\">\\Delta p_r=q\\int E_r\\,dz/v_z</span>. The particle’s speed changes as it passes through the axial potential, and its radius can also change. Opposing fringe fields therefore need not produce equal and opposite impulses.</p>",
+  "other": {
+   "B": "<p>An electrostatic field can change the speed inside the lens even when the initial and final kinetic energies agree.</p>",
+   "C": "<p>The radial components can point in opposite directions as the axial field rises and falls. The time spent in each fringe affects the impulse.</p>",
+   "D": "<p>The same particle retains its charge. The factors <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">1/v_z</span> along its path can differ at the two fringes.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 8,
-  "why": "<p>At entry, an axial velocity and a radial fringe field give <span class=\"fl-inline\">qv_z B_r</span> in the azimuthal direction. A purely axial magnetic field could exert no force on that initially axial motion. The fringe supplies the rotation needed for focusing.</p>"
+  "why": "<p>At entry, an axial velocity and a radial fringe field give <span class=\"fl-inline\">qv_z B_r</span> in the azimuthal direction. A purely axial magnetic field could exert no force on that initially axial motion. The fringe supplies the rotation needed for focusing.</p>",
+  "other": {
+   "B": "<p>An axial magnetic field is parallel to the initial velocity. Their cross product is zero.</p>",
+   "C": "<p>The particle initially has no azimuthal velocity. A term depending on that component cannot initiate the rotation.</p>",
+   "D": "<p>A magnetic force perpendicular to the velocity leaves the speed unchanged. The first sideways deflection arises from the radial field.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>At fixed charge, reversing the lens field reverses the fringe-induced angular velocity. The radial force also contains the axial field, so its two sign reversals cancel. To leading order the focusing strength depends on <span class=\"fl-inline\">B_z^2</span>.</p>"
+  "why": "<p>At fixed charge, reversing the lens field reverses the fringe-induced angular velocity. The radial force also contains the axial field, so its two sign reversals cancel. To leading order the focusing strength depends on <span class=\"fl-inline\">B_z^2</span>.</p>",
+  "other": {
+   "A": "<p>Reversing the field leaves its magnitude unchanged. The lens still gives a nonzero azimuthal impulse to off-axis rays.</p>",
+   "B": "<p>Reversal changes both the azimuthal velocity and the axial field. Their product retains the same radial sign.</p>",
+   "D": "<p>Neither polarity does magnetic work. A magnetic lens changes the trajectory at fixed particle energy.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "B",
   "page": 9,
-  "why": "<p>An objective accepts only a finite range of ray directions, so it captures a limited range of transverse wave numbers. The smallest diffraction-limited separation scales as <span class=\"fl-inline\">\\lambda/\\sin\\alpha</span> with aperture half-angle <span class=\"fl-inline\">\\alpha</span>. A shorter electron wavelength or larger usable aperture reveals finer structure.</p>"
+  "why": "<p>An objective accepts only a finite range of ray directions, so it captures a limited range of transverse wave numbers. The smallest diffraction-limited separation scales as <span class=\"fl-inline\">\\lambda/\\sin\\alpha</span> with aperture half-angle <span class=\"fl-inline\">\\alpha</span>. A shorter electron wavelength or larger usable aperture reveals finer structure.</p>",
+  "other": {
+   "A": "<p>The wave scale is set by momentum through <span class=\"fl-inline\">\\lambda=h/p</span>. Reversing the sign of the charge at the same momentum leaves it unchanged.</p>",
+   "C": "<p>A static magnetic lens can direct the beam but cannot increase the kinetic energy that sets its wavelength.</p>",
+   "D": "<p>The classical radius is an electrostatic length formed from constants. The diffraction limit changes as the beam momentum and angular acceptance change.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Opening the aperture admits rays farther from the lens axis. In an uncorrected round lens these rays focus at different axial positions. Their geometric blur grows roughly as <span class=\"fl-inline\">\\alpha^3</span>, so accepting every angle need not improve resolution.</p>"
+  "why": "<p>Opening the aperture admits rays farther from the lens axis. In an uncorrected round lens these rays focus at different axial positions. Their geometric blur grows roughly as <span class=\"fl-inline\">\\alpha^3</span>, so accepting every angle need not improve resolution.</p>",
+  "other": {
+   "A": "<p>A larger acceptance angle admits more transverse wave numbers, reducing the ideal diffraction blur. Other contributions can grow.</p>",
+   "C": "<p>An aperture selects directions. Enlarging it does not change the charge of the transmitted particles.</p>",
+   "D": "<p>The source-free equations may hold throughout the lens bore at every aperture setting. They do not force off-axis rays to share one focal point.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 10,
-  "why": "<p>A lens setting gives a particular deflection to electrons of a chosen momentum. Electrons at other energies follow different paths through the same fields and focus at different distances. A common image plane then records a blurred point.</p>"
+  "why": "<p>A lens setting gives a particular deflection to electrons of a chosen momentum. Electrons at other energies follow different paths through the same fields and focus at different distances. A common image plane then records a blurred point.</p>",
+  "other": {
+   "B": "<p>A source of finite size produces a geometric blur even with a single energy. Chromatic blur concerns different focal lengths for different energies.</p>",
+   "C": "<p>A single electron energy removes this source of blur in a fixed lens, although large-angle aberration may remain.</p>",
+   "D": "<p>Charge conservation holds for monoenergetic and broad-energy beams alike. It does not force their trajectories to coincide.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The field index compares fractional changes in the guide field and the orbit radius. Here <span class=\"fl-inline\">n=(dB/B)/(dr/r)=(r/B)dB/dr</span>. A field that weakens outward therefore has negative <span class=\"fl-inline\">n</span>. A definition with a leading minus sign reverses the inequalities.</p>"
+  "why": "<p>The field index compares fractional changes in the guide field and the orbit radius. Here <span class=\"fl-inline\">n=(dB/B)/(dr/r)=(r/B)dB/dr</span>. A field that weakens outward therefore has negative <span class=\"fl-inline\">n</span>. A definition with a leading minus sign reverses the inequalities.</p>",
+  "other": {
+   "A": "<p>The leading minus sign occurs in another convention. Here an outward decrease of the guide field must give a negative index.</p>",
+   "B": "<p><span class=\"fl-inline\">B/r</span> carries field per length. The index compares two fractional changes and is dimensionless.</p>",
+   "D": "<p>This uses the inverse slope. At a locally constant nonzero guide field the index should be zero, while the inverse slope becomes singular.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "B",
