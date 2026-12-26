@@ -5,10 +5,10 @@ Feynman.add('1-13', 'practice', {
    "page": 4,
    "prompt": "<p>A ball falls without air resistance through a small height near Earth. Which quantity remains constant?</p>",
    "choices": [
-    "<i>mgh</i> alone",
+    "<span class=\"fl-inline\">mgh</span> alone",
     "<span class=\"fl-inline\">\\tfrac12mv^2</span> alone",
     "<span class=\"fl-inline\">\\tfrac12mv^2+mgh</span>",
-    "<i>v+h</i>"
+    "<span class=\"fl-inline\">v+h</span>"
    ],
    "section": "1"
   },
@@ -17,10 +17,10 @@ Feynman.add('1-13', 'practice', {
    "page": 4,
    "prompt": "<p>For a constant-mass particle, which expression gives the instantaneous rate of change of kinetic energy?</p>",
    "choices": [
-    "<i>dT/dt=</i><b><i>F</i></b><i><sub>net</sub>·</i><b><i>v</i></b>",
-    "<i>dT/dt=F<sub>net</sub>/v</i>",
-    "<i>dT/dt=</i><b><i>F</i></b><i><sub>net</sub>×</i><b><i>v</i></b>",
-    "<i>dT/dt=mv</i>"
+    "<span class=\"fl-inline\">dT/dt=\\mathbf F_{\\rm net}\\cdot\\mathbf v</span>",
+    "<span class=\"fl-inline\">dT/dt=F_{\\rm net}/v</span>",
+    "<span class=\"fl-inline\">dT/dt=\\mathbf F_{\\rm net}\\times\\mathbf v</span>",
+    "<span class=\"fl-inline\">dT/dt=mv</span>"
    ],
    "section": "1"
   },
@@ -39,7 +39,7 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A stone is released from rest and falls <i>5.0 m</i> near Earth without drag. Its speed is closest to</p>",
+   "prompt": "<p>A stone falls <span class=\"fl-inline\">5.0\\,\\mathrm m</span> from rest. Neglect drag and take <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span>. Which speed is closest to its final speed?</p>",
    "choices": [
     "<i>5.0 m/s</i>",
     "<i>9.90 m/s</i>",
@@ -63,7 +63,7 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A crate slides to rest because of friction. Which statement gives the best complete interpretation?</p>",
+   "prompt": "<p>A sliding crate stops because of friction on a stationary, level floor. Little energy leaves the crate and floor together. Which description accounts for the energy change?</p>",
    "choices": [
     "Total energy disappears because kinetic energy becomes zero.",
     "Kinetic energy decreases while internal energy of the crate-floor system increases.",
@@ -87,7 +87,7 @@ Feynman.add('1-13', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>A force-versus-position graph is a triangle of base <i>4.0 m</i> and height <i>10 N</i>, entirely above the axis. What work does the force do?</p>",
+   "prompt": "<p>A particle moves from <span class=\"fl-inline\">x=0</span> to <span class=\"fl-inline\">x=4.0\\,\\mathrm m</span>. Its force component <span class=\"fl-inline\">F_x</span> plotted against <span class=\"fl-inline\">x</span> forms a triangle above the axis of base <span class=\"fl-inline\">4.0\\,\\mathrm m</span> and height <span class=\"fl-inline\">10\\,\\mathrm N</span>. What work does this force do?</p>",
    "choices": [
     "<i>40 J</i>",
     "<i>2.5 J</i>",

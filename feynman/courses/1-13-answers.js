@@ -2,7 +2,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>With uniform gravity and no drag, gravity is conservative and <span class=\"fl-inline\">\\tfrac12mv^2+mgh</span> stays constant.</p><p><b>Diagnostic idea:</b> One energy store decreases by exactly the amount the other increases; neither store alone is conserved.</p>",
+  "why": "<p>If the ball drops a vertical distance <span class=\"fl-inline\">d</span>, gravity does positive work <span class=\"fl-inline\">mgd</span> on it. Its kinetic energy rises by that amount while its gravitational potential energy decreases by the same amount.</p><span class=\"fl-display\">\\Delta K=mgd,\\qquad\\Delta U_g=-mgd</span><span class=\"fl-display\">\\Delta(K+U_g)=0.</span><p>Changing the zero of height adds a constant to the conserved sum and leaves the cancellation intact.</p>",
   "other": {
    "A": "<p>As the ball falls, height and <i>mgh</i> decrease, so gravitational potential energy alone is not constant.</p>",
    "B": "<p>The ball speeds up, making <span class=\"fl-inline\">\\tfrac12mv^2</span> increase.</p>",
@@ -12,7 +12,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Differentiating <span class=\"fl-inline\">T=\\tfrac12m\\mathbf v\\cdot\\mathbf v</span> and using <i>m d</i><b><i>v</i></b><i>/dt=</i><b><i>F</i></b><i><sub>net</sub></i> gives <i>dT/dt=</i><b><i>F</i></b><i><sub>net</sub>·</i><b><i>v</i></b>.</p><p><b>Diagnostic idea:</b> The dot product selects the force component that changes speed.</p>",
+  "why": "<p>For constant mass, write the kinetic energy as <span class=\"fl-inline\">T=m\\mathbf v\\cdot\\mathbf v/2</span>. Differentiating the two velocity factors gives equal terms. Use Newton's law on their sum.</p><span class=\"fl-display\">\\frac{dT}{dt}=m\\frac{d\\mathbf v}{dt}\\cdot\\mathbf v</span><span class=\"fl-display\">=\\mathbf F_{\\rm net}\\cdot\\mathbf v.</span><p>A purely transverse force changes direction without changing speed. Its dot product vanishes as the energy calculation requires.</p>",
   "other": {
    "B": "<p>Force divided by speed has neither power units nor the correct direction dependence.</p>",
    "C": "<p>A cross product is a vector, whereas energy rate is a scalar; it also vanishes for a parallel force when power should be largest.</p>",
@@ -32,7 +32,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p><i>v=√(2gh)=√(2(9.81)(5.0))=9.90 m/s</i>.</p><p><b>Diagnostic idea:</b> Squared speed, not speed, scales linearly with drop height.</p>",
+  "why": "<p>The stone starts from rest, so the lost gravitational energy <span class=\"fl-inline\">mgh</span> equals the final kinetic energy <span class=\"fl-inline\">mv^2/2</span>. Cancel the mass and solve for the nonnegative speed.</p><span class=\"fl-display\">v^2=2gh=98.1\\,\\mathrm{m^2/s^2}</span><span class=\"fl-display\">v\\simeq9.90\\,\\mathrm{m/s}.</span><p>Doubling the drop height would multiply the speed by <span class=\"fl-inline\">\\sqrt2</span>, since the energy depends on speed squared.</p>",
   "other": {
    "A": "<p>The speed does not equal the numerical height; those quantities have different units.</p>",
    "C": "<p><i>49.1</i> is <i>gh</i>, which has energy-per-mass units <i>m<sup>2</sup>/s<sup>2</sup></i>, not speed.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-05": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Parallel force gives <i>P=Fv=(200)(3.0)=600 W</i>.</p><p><b>Diagnostic idea:</b> <i>N</i> times <i>m/s</i> equals <i>J/s=W</i>.</p>",
+  "why": "<p>Instantaneous power is the dot product of force and velocity. They point the same way, so the cosine factor is one.</p><span class=\"fl-display\">P=Fv=(200\\,\\mathrm N)(3.0\\,\\mathrm{m/s})=600\\,\\mathrm W.</span><p>In one second at this speed, the object moves three meters and the force does <span class=\"fl-inline\">600\\,\\mathrm J</span> of work. That agrees with the power in joules per second.</p>",
   "other": {
    "A": "<p>Dividing force by speed does not produce power.</p>",
    "B": "<p>Adding force and speed is dimensionally invalid.</p>",
@@ -52,10 +52,10 @@ Feynman.add('1-13', 'answers', {
  "MCQ-06": {
   "answer": "B",
   "page": 4,
-  "why": "<p>For a crate-floor system, friction converts organized kinetic energy mainly into microscopic internal energy.</p><p><b>Diagnostic idea:</b> Mechanical energy may decrease while the complete total-energy inventory remains constant.</p>",
+  "why": "<p>First consider the crate alone. While it slides across a stationary floor, friction acts opposite its motion and does negative work. Now include the floor. On a level surface with negligible energy escaping,</p><span class=\"fl-display\">\\Delta U_{\\rm internal}\\simeq-\\Delta K_{\\rm crate}&gt;0.</span><p>Microscopic motion and deformation in both objects account for the decrease of organized motion.</p>",
   "other": {
    "A": "<p>Kinetic energy is transformed, not destroyed.</p>",
-   "C": "<p>The crate alone receives external frictional impulse and energy transfer from the floor.</p>",
+   "C": "<p>The floor exerts an external impulse on the crate alone. The crate loses forward momentum, and energy can cross the contact between the two bodies.</p>",
    "D": "<p>Kinetic friction on the sliding crate opposes displacement and therefore does negative work.</p>"
   }
  },
@@ -72,7 +72,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-08": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Work is the signed area, <span class=\"fl-inline\">\\tfrac12(4.0)(10)=20\\,\\mathrm{N\\,m}=20\\,\\mathrm J</span>.</p><p><b>Diagnostic idea:</b> Force-position area is work; force-time area would instead be impulse.</p>",
+  "why": "<p>The force component along the displacement is positive over the path. Integrating that component over position gives the signed area of the triangle.</p><span class=\"fl-display\">W=\\int F_x\\,dx=\\tfrac12(4.0\\,\\mathrm m)(10\\,\\mathrm N)</span><span class=\"fl-display\">=20\\,\\mathrm J.</span><p>The horizontal axis supplies meters, so the area measures work. A force–time graph would instead give impulse in newton seconds.</p>",
   "other": {
    "A": "<p>Base times height gives the enclosing rectangle, twice the triangular area.</p>",
    "B": "<p>Dividing height by base produces a slope, not work.</p>",
@@ -82,7 +82,7 @@ Feynman.add('1-13', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 5,
-  "why": "<p>With angle <i>180°</i>, <i>P=Fvcos180°=-Fv</i>, so the force removes kinetic energy.</p><p><b>Diagnostic idea:</b> Power sign follows the cosine of the force-velocity angle.</p>",
+  "why": "<p>A force contributes work according to its projection along the displacement. At the instant in question the force and velocity are antiparallel, so</p><span class=\"fl-display\">P=\\mathbf F\\cdot\\mathbf v=Fv\\cos\\pi=-Fv&lt;0.</span><p>This force removes mechanical energy. Other forces may supply positive power at the same time, so the sign of the total power requires their contributions too.</p>",
   "other": {
    "B": "<p>Zero power occurs for a perpendicular force.</p>",
    "C": "<p>Positive power requires a force component along velocity.</p>",
@@ -92,11 +92,11 @@ Feynman.add('1-13', 'answers', {
  "MCQ-10": {
   "answer": "C",
   "page": 5,
-  "why": "<p><i>Δ T=W<sub>net</sub></i> follows from Newton's second law and applies to conservative and nonconservative forces.</p><p><b>Diagnostic idea:</b> The work-energy theorem is broader than mechanical-energy conservation.</p>",
+  "why": "<p>Newton's second law gives <span class=\"fl-inline\">dT/dt=\\mathbf F_{\\rm net}\\cdot\\mathbf v</span> for a particle. Integrate over the motion and use <span class=\"fl-inline\">\\mathbf v\\,dt=d\\mathbf r</span>.</p><span class=\"fl-display\">\\Delta T=\\int\\mathbf F_{\\rm net}\\cdot d\\mathbf r=W_{\\rm net}.</span><p>Friction is included in the net force. It may reduce <span class=\"fl-inline\">T+U</span> even though the work–energy equation still holds.</p>",
   "other": {
    "A": "<p>Friction work is generally path dependent.</p>",
    "B": "<p>Mechanical energy can become thermal or internal energy.</p>",
-   "D": "<p>Closed-loop work is zero only for conservative-force contributions.</p>"
+   "D": "<p>A closed trip out and back along a rough track gives negative friction work in both directions. Returning to the starting point does not cancel those contributions.</p>"
   }
  },
  "MCQ-11": {
