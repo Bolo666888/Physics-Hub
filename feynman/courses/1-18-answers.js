@@ -415,8 +415,8 @@ Feynman.add('1-18', 'answers', {
   "why": "<p>Rotational energy depends on the square of angular speed. Square the speed first, then multiply by half the disk's moment of inertia.</p><span class=\"fl-display\">K=\\tfrac12 I\\omega^2</span><span class=\"fl-display\">=\\tfrac12(0.50)(8.0)^2\\,\\mathrm J=16\\,\\mathrm J.</span><p>The same result follows from <span class=\"fl-inline\">K=L\\omega/2</span> with <span class=\"fl-inline\">L=4.0\\,\\mathrm{kg\\,m^2/s}</span>.</p>",
   "other": {
    "A": "<p>Omitting one power of angular speed gives the numerical value two but leaves the units of angular momentum.</p>",
-   "B": "<p>Thirty-two omits the factor <i>1/2</i>.</p>",
-   "D": "<p>Four is the angular-momentum numerical value, not energy.</p>"
+   "B": "<p>The product <span class=\"fl-inline\">I\\omega^2</span> gives <span class=\"fl-inline\">32\\,\\mathrm J</span>. The energy is half that product because the angular speed grows from zero when the disk spins up.</p>",
+   "D": "<p>Multiplying <span class=\"fl-inline\">I</span> by <span class=\"fl-inline\">\\omega</span> gives the angular momentum <span class=\"fl-inline\">4.0\\,\\mathrm{kg\\,m^2/s}</span>. Multiplying by another factor of <span class=\"fl-inline\">\\omega/2</span> yields the energy.</p>"
   }
  },
  "MCQ-43": {

@@ -184,7 +184,7 @@ Feynman.add('1-38', 'answers', {
   "page": 13,
   "why": "<p>Confinement to a radius of order <span class=\"fl-inline\">a</span> gives a momentum scale <span class=\"fl-inline\">p\\sim\\hbar/a</span>. Use the square of that momentum in the nonrelativistic energy.</p><span class=\"fl-display\">K\\sim\\frac{\\hbar^2}{2m_e a^2}.</span><p>A trial radius half as large costs about four times the kinetic energy.</p>",
   "other": {
-   "A": "<p>Kinetic energy <span class=\"fl-inline\">p^2/(2m_e)</span> is nonnegative.</p>",
+   "A": "<p>The attractive potential is negative. The kinetic term measures a squared momentum divided by twice the electron mass and is positive for a localized state.</p>",
    "B": "<p>This is the dependence of the momentum scale. The energy involves its square.</p>",
    "D": "<p>This would make the localization cost smaller in a tighter space, reversing the effect of confinement.</p>"
   }

@@ -456,7 +456,7 @@ Feynman.add('1-15', 'answers', {
   "other": {
    "B": "<p>A momentary-fit version requires no destruction; stopping introduces additional stress physics.</p>",
    "C": "<p>The barn retains its proper length in its own frame.</p>",
-   "D": "<p>The timing difference follows from transforming two separate events. No impulse or signal between doors is needed to change the pole's length.</p>"
+   "D": "<p>An instantaneous signal across the barn would violate the speed limit. The pole retains its proper length, and the two door events change their time separation under a boost.</p>"
   }
  },
  "MCQ-47": {

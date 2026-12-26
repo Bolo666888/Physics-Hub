@@ -102,7 +102,7 @@ Feynman.add('1-36', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Circular area scales as diameter squared:</p><span class=\"fl-display\">\\frac{A_2}{A_1}=\\left(\\frac36\\right)^2=\\frac14.</span><p>Halving diameter quarters area and ideal collected power.</p>",
+  "why": "<p>For a circular pupil of diameter <span class=\"fl-inline\">d</span>, the collecting area is <span class=\"fl-inline\">\\pi d^2/4</span>. In the ratio of two areas the common factor <span class=\"fl-inline\">\\pi/4</span> cancels.</p><span class=\"fl-display\">\\frac{A_2}{A_1}=\\left(\\frac36\\right)^2=\\frac14.</span><p>At fixed incident power per unit area, the smaller pupil admits one quarter of the original power. Both perpendicular dimensions of the opening have halved.</p>",
   "other": {
    "B": "<p>It treats area as proportional to diameter.</p>",
    "C": "<p>Constriction cannot double the aperture area.</p>",

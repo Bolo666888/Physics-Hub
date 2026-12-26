@@ -285,8 +285,8 @@ Feynman.add('1-32', 'answers', {
   "why": "<p>Two copies of a vacuum signal separated by a path difference <span class=\"fl-inline\">\\Delta L</span> reach a detector with delay <span class=\"fl-inline\">\\Delta L/c</span>. Setting that delay equal to <span class=\"fl-inline\">\\tau_c</span> gives <span class=\"fl-inline\">L_c\\sim c\\tau_c</span>. A coherence time of <span class=\"fl-inline\">1\\,\\mathrm{ns}</span> corresponds to about <span class=\"fl-inline\">0.30\\,\\mathrm m</span>.</p>",
   "other": {
    "A": "<p>Dividing time by speed has units incompatible with length.</p>",
-   "C": "<p>This expression has incorrect dimensions.</p>",
-   "D": "<p>The square root of speed times time does not produce a length.</p>"
+   "C": "<p>Dividing speed by a squared time gives <span class=\"fl-inline\">\\mathrm{m/s^3}</span>. The length sought is the distance traveled in one coherence time.</p>",
+   "D": "<p>The product <span class=\"fl-inline\">c\\tau_c</span> already has length units. Taking its square root would leave <span class=\"fl-inline\">\\mathrm{m}^{1/2}</span>.</p>"
   }
  },
  "MCQ-30": {
@@ -356,7 +356,7 @@ Feynman.add('1-32', 'answers', {
   "other": {
    "A": "<p>Two is the wavelength ratio, not its fourth power.</p>",
    "B": "<p>Four squares the wavelength ratio only once.</p>",
-   "C": "<p>Eight is a cubic dependence.</p>"
+   "C": "<p>A factor of eight would follow from three powers of the frequency ratio. Rayleigh scattering requires a fourth factor of two.</p>"
   }
  },
  "MCQ-37": {

@@ -219,7 +219,7 @@ Feynman.add('1-38', 'practice', {
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>In the hydrogen scale estimate, localization kinetic energy varies with radius as</p>",
+   "prompt": "<p>How does the estimated kinetic energy of an electron confined to a radius of order <span class=\"fl-inline\">a</span> scale in the nonrelativistic hydrogen model?</p>",
    "choices": [
     "<span class=\"fl-inline\">-1/a^2</span>",
     "<span class=\"fl-inline\">1/a</span>",

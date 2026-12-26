@@ -123,12 +123,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>A pupil diameter decreases from <i>6 mm</i> to <i>3 mm</i>. The ideal collected-light area becomes</p>",
+   "prompt": "<p>A circular pupil contracts from a diameter of <span class=\"fl-inline\">6\\,\\mathrm{mm}</span> to <span class=\"fl-inline\">3\\,\\mathrm{mm}</span>. What happens to its collecting area?</p>",
    "choices": [
-    "one quarter as large.",
-    "one half as large.",
-    "twice as large.",
-    "four times as large."
+    "It falls to one quarter of its original value.",
+    "It falls to half its original value.",
+    "It doubles.",
+    "It quadruples."
    ],
    "section": "2"
   },

@@ -339,12 +339,12 @@ Feynman.add('1-32', 'practice', {
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>A common estimate of coherence length from coherence time is</p>",
+   "prompt": "<p>What is a common estimate of the coherence length of light in vacuum given its coherence time <span class=\"fl-inline\">\\tau_c</span>?</p>",
    "choices": [
-    "<i>L<sub>c</sub>=τ<sub>c</sub>/c</i>.",
-    "<i>L<sub>c</sub>~ cτ<sub>c</sub></i>.",
-    "<i>L<sub>c</sub>=c/τ<sub>c</sub><sup>2</sup></i>.",
-    "<i>L<sub>c</sub>=√(cτ<sub>c</sub>)</i>."
+    "<span class=\"fl-inline\">L_c=\\tau_c/c</span>",
+    "<span class=\"fl-inline\">L_c\\sim c\\tau_c</span>",
+    "<span class=\"fl-inline\">L_c=c/\\tau_c^2</span>",
+    "<span class=\"fl-inline\">L_c=\\sqrt{c\\tau_c}</span>"
    ],
    "section": "4"
   },
