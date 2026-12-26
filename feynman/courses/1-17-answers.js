@@ -52,31 +52,31 @@ Feynman.add('1-17', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 4,
-  "why": "<p>On the primed time axis <i>x'=0</i>, so <i>x-β<sub>V</sub>ct=0</i>.</p><p><b>Diagnostic note.</b> The <i>ct'</i>-axis is physically the worldline of the <i>S'</i> origin, which moves at <i>x=Vt</i>.</p>",
+  "why": "<p>The time axis of <span class=\"fl-inline\">S'</span> follows its own spatial origin. Set <span class=\"fl-inline\">x'=0</span> in the position transformation.</p><span class=\"fl-display\">0=\\gamma_V(x-\\beta_Vct),\\qquad x=\\beta_Vct=Vt.</span><p>The moving origin stays inside the light cone. As <span class=\"fl-inline\">V</span> tends to zero, the line approaches the vertical <span class=\"fl-inline\">ct</span> axis.</p>",
   "other": {
-   "B": "<p>This is the primed spatial axis, where <i>t'=0</i>.</p>",
-   "C": "<p>It is algebraically the lightward reciprocal line and does not describe the moving origin.</p>",
-   "D": "<p><i>x=0</i> is the unprimed time axis.</p>"
+   "B": "<p>This sets the primed time coordinate to zero. It describes the primed spatial axis and the events simultaneous with the common origin in <span class=\"fl-inline\">S'</span>.</p>",
+   "C": "<p>That worldline has velocity <span class=\"fl-inline\">-V</span>. The specified moving origin goes in the positive <span class=\"fl-inline\">x</span> direction.</p>",
+   "D": "<p>This describes the origin of <span class=\"fl-inline\">S</span>. It coincides with the origin of <span class=\"fl-inline\">S'</span> only at the initial crossing for a nonzero boost.</p>"
   }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Setting <i>t'=0</i> in <i>ct'=γ(ct-β x)</i> gives <i>ct=β x</i>.</p><p><b>Diagnostic note.</b> The tilted <i>x'</i>-axis is the set of events simultaneous at <i>t'=0</i>, not a material ruler traveling through the diagram.</p>",
+  "why": "<p>The spatial axis is the set of all events assigned zero primed time. Substitute that condition into the time transformation.</p><span class=\"fl-display\">0=\\gamma_V(ct-\\beta_V x),\\qquad ct=\\beta_V x</span><p>At positive <span class=\"fl-inline\">x</span> these events occur at positive unprimed time. The line describes simultaneity across different positions, so its slope need not describe the speed of a physical object.</p>",
   "other": {
-   "B": "<p>This instead sets <i>x'=0</i>.</p>",
-   "C": "<p>It has the reciprocal slope and approaches the light line incorrectly at low speed.</p>",
-   "D": "<p>Only the unprimed <i>x</i>-axis has <i>t=0</i>.</p>"
+   "B": "<p>This is the path of a single moving clock at <span class=\"fl-inline\">x'=0</span>. Different points on that line correspond to different primed times.</p>",
+   "C": "<p>The negative slope would make events simultaneous for an observer boosted toward negative <span class=\"fl-inline\">x</span>.</p>",
+   "D": "<p>Events on this line are simultaneous in the unprimed frame. For <span class=\"fl-inline\">x\\ne0</span> the term <span class=\"fl-inline\">-\\gamma_V\\beta_V x</span> still contributes to <span class=\"fl-inline\">ct'</span>.</p>"
   }
  },
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The hyperbolic tangent addition identity converts velocity addition into ordinary addition of signed rapidities.</p><p><b>Diagnostic note.</b> At low speed <i>η≈ v/c</i>; at high speed finite rapidity always maps through <i>tanh</i> to <i>|v|&lt;c</i>.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">\\beta_i=\\tanh\\eta_i</span> in the velocity addition formula for two collinear boosts. The hyperbolic tangent addition identity gives</p><span class=\"fl-display\">\\beta_{\\rm total}=\\frac{\\beta_1+\\beta_2}{1+\\beta_1\\beta_2}</span><span class=\"fl-display\">=\\tanh(\\eta_1+\\eta_2).</span><p>Thus the signed rapidities add. Two boosts of <span class=\"fl-inline\">0.60c</span> in succession give <span class=\"fl-inline\">\\beta_{\\rm total}=1.20/1.36\\approx0.882</span>, still less than one.</p>",
   "other": {
-   "A": "<p>Rapidity is a dimensionless boost parameter, not mass.</p>",
-   "C": "<p>The Minkowski metric remains indefinite.</p>",
-   "D": "<p>Different relative frames assign different rapidities.</p>"
+   "A": "<p>For low speeds the two values are close. As <span class=\"fl-inline\">V</span> approaches <span class=\"fl-inline\">c</span>, rapidity grows without bound while <span class=\"fl-inline\">V/c</span> approaches one.</p>",
+   "C": "<p>The parameter is hyperbolic precisely because <span class=\"fl-inline\">\\cosh^2\\eta-\\sinh^2\\eta=1</span>. The interval keeps its relative minus sign.</p>",
+   "D": "<p>A body has zero rapidity in its own rest frame. A relatively moving observer assigns it a nonzero signed rapidity.</p>"
   }
  },
  "MCQ-09": {
@@ -84,29 +84,29 @@ Feynman.add('1-17', 'answers', {
   "page": 5,
   "why": "<p>Use <span class=\"fl-inline\">\\beta=0.60</span> and <span class=\"fl-inline\">\\gamma=1.25</span>. Both <span class=\"fl-inline\">ct</span> and <span class=\"fl-inline\">x</span> are lengths, so each transformed coordinate is obtained from a difference in meters.</p><span class=\"fl-display\">x'=1.25(600-0.60\\cdot1000)=0</span><span class=\"fl-display\">ct'=1.25(1000-0.60\\cdot600)\\,\\mathrm m</span><span class=\"fl-display\">=800\\,\\mathrm m.</span><p>The invariant check is <span class=\"fl-inline\">1000^2-600^2=800^2</span>. This event lies on the moving origin's worldline.</p>",
   "other": {
-   "A": "<p>It uses plus signs as if applying an inverse boost and gives inconsistent interval change.</p>",
-   "B": "<p>Although <i>x'=0</i>, the transformed time lacks the required Lorentz factor.</p>",
-   "C": "<p>It multiplies both original coordinates by <i>γ</i> without mixing them.</p>"
+   "A": "<p>These values use <span class=\"fl-inline\">\\gamma(x+\\beta ct)</span> and <span class=\"fl-inline\">\\gamma(ct+\\beta x)</span>. They preserve the interval, but correspond to the inverse boost. Check which direction the moving origin travels.</p>",
+   "B": "<p>The difference <span class=\"fl-inline\">1000-0.60(600)</span> gives <span class=\"fl-inline\">640</span> before multiplication by <span class=\"fl-inline\">\\gamma=1.25</span>. The Lorentz factor applies to the time coordinate as well.</p>",
+   "C": "<p>Scaling both coordinates by <span class=\"fl-inline\">\\gamma</span> misses their mixing. Here <span class=\"fl-inline\">x=0.60ct</span>, so the event should be on the moving origin's worldline.</p>"
   }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The signed quadratic interval is preserved under all Lorentz transformations.</p><p><b>Diagnostic note.</b> Include all three spatial components; suppressing <i>y,z</i> is valid only when their differences are actually zero.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">T=c\\Delta t</span> and <span class=\"fl-inline\">X=\\Delta x</span>. Transform the two differences and subtract the squares.</p><span class=\"fl-display\">T'^2-X'^2=\\gamma^2[(T-\\beta X)^2-(X-\\beta T)^2]</span><span class=\"fl-display\">=\\gamma^2(1-\\beta^2)(T^2-X^2)=T^2-X^2</span><p>For general spatial separations the full interval also includes <span class=\"fl-inline\">-\\Delta y^2-\\Delta z^2</span>. The transverse differences are unchanged by this longitudinal boost.</p>",
   "other": {
-   "A": "<p>One null coordinate combination can rescale under a boost and is not generally invariant.</p>",
-   "B": "<p>The Euclidean plus sign is not preserved by Lorentz boosts.</p>",
-   "C": "<p>This ratio encodes coordinate velocity and changes between frames.</p>"
+   "A": "<p>This single light-cone coordinate is multiplied by <span class=\"fl-inline\">\\gamma(1+\\beta)</span> under the specified form of the boost. Its partner gets the reciprocal factor.</p>",
+   "B": "<p>This Euclidean sum increases under a nonzero boost from a frame where <span class=\"fl-inline\">\\Delta x=0</span>. The spatial contribution must be subtracted.</p>",
+   "C": "<p>This is a reciprocal coordinate velocity when defined. It can even become singular in a frame where the locations coincide.</p>"
   }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Multiplication by <i>c</i> converts a time interval into the distance light travels during it.</p><p><b>Diagnostic note.</b> Matching units exposes the geometry and makes dimensional restoration of <i>c</i> systematic.</p>",
+  "why": "<p>Multiplying an elapsed time by the speed of light gives the corresponding light-travel distance. For example,</p><span class=\"fl-display\">c(1.00\\,\\mu\\mathrm s)\\simeq300\\,\\mathrm m.</span><p>This lets us compare spatial and temporal separations directly on a common length scale. It also makes both terms of the squared interval have units of area.</p>",
   "other": {
-   "A": "<p>Time and space retain different metric signs and operational roles.</p>",
-   "B": "<p>Only null-separated events lie on light rays.</p>",
-   "C": "<p>Clocks remain the instruments defining time coordinates and proper time.</p>"
+   "A": "<p>The relative sign in <span class=\"fl-inline\">(ct)^2-x^2</span> is unchanged by using length units for both coordinates. A time direction remains distinguishable from a spatial one.</p>",
+   "B": "<p>Only a lightlike displacement obeys <span class=\"fl-inline\">c|\\Delta t|=|\\Delta\\mathbf r|</span>. Rescaling the time axis cannot change an event's interval class.</p>",
+   "C": "<p>Clocks still provide <span class=\"fl-inline\">t</span>. Multiplying their readings by the known speed <span class=\"fl-inline\">c</span> changes the unit of the plotted coordinate.</p>"
   }
  },
  "MCQ-12": {

@@ -63,60 +63,60 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>For <i>S'</i> moving at <i>+V</i>, which line in the <i>ct,x</i> diagram is the <i>ct'</i>-axis?</p>",
+   "prompt": "<p>Frames <span class=\"fl-inline\">S</span> and <span class=\"fl-inline\">S'</span> have coincident origins at <span class=\"fl-inline\">t=t'=0</span>. The primed frame moves along <span class=\"fl-inline\">+x</span> at <span class=\"fl-inline\">0&lt;V&lt;c</span>, with <span class=\"fl-inline\">\\beta_V=V/c</span>. Which line represents the <span class=\"fl-inline\">ct'</span> axis in the unprimed diagram?</p>",
    "choices": [
-    "<i>x=β<sub>V</sub>ct</i>",
-    "<i>ct=β<sub>V</sub>x</i>",
-    "<i>x=ct/β<sub>V</sub></i>",
-    "<i>x=0</i>"
+    "<span class=\"fl-inline\">x=\\beta_V ct</span>",
+    "<span class=\"fl-inline\">ct=\\beta_V x</span>",
+    "<span class=\"fl-inline\">x=-\\beta_V ct</span>",
+    "<span class=\"fl-inline\">x=0</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which equation describes the <i>x'</i>-axis, the events satisfying <i>t'=0</i>?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">S'</span> move at <span class=\"fl-inline\">0&lt;V&lt;c</span> along <span class=\"fl-inline\">+x</span> with <span class=\"fl-inline\">\\beta_V=V/c</span>. The coordinate origins cross at <span class=\"fl-inline\">t=t'=0</span>. Which line in <span class=\"fl-inline\">S</span> is the <span class=\"fl-inline\">x'</span> axis, where <span class=\"fl-inline\">t'=0</span>?</p>",
    "choices": [
-    "<i>ct=β<sub>V</sub>x</i>",
-    "<i>x=β<sub>V</sub>ct</i>",
-    "<i>ct=x/β<sub>V</sub></i>",
-    "<i>ct=0</i> for every boost"
+    "<span class=\"fl-inline\">ct=\\beta_V x</span>",
+    "<span class=\"fl-inline\">x=\\beta_V ct</span>",
+    "<span class=\"fl-inline\">ct=-\\beta_V x</span>",
+    "<span class=\"fl-inline\">ct=0</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Why is rapidity useful for collinear boosts?</p>",
+   "prompt": "<p>Why is rapidity <span class=\"fl-inline\">\\eta=\\tanh^{-1}(V/c)</span> convenient for successive collinear boosts?</p>",
    "choices": [
-    "It is equal to invariant mass.",
+    "It equals <span class=\"fl-inline\">V/c</span> at all speeds.",
     "Successive rapidities add even though velocities combine nonlinearly.",
-    "It makes the Minkowski metric positive definite.",
-    "It is unchanged for every observer."
+    "It changes the spacetime metric to an ordinary sum of squares.",
+    "Every observer assigns the same rapidity to a given body."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Event <i>Q</i> has <i>x=600 m</i> and <i>ct=1000 m</i>. What are <i>x'</i> and <i>ct'</i> for <i>V=0.60c</i>?</p>",
+   "prompt": "<p>In <span class=\"fl-inline\">S</span> an event has <span class=\"fl-inline\">x=600\\,\\mathrm m</span> and <span class=\"fl-inline\">ct=1000\\,\\mathrm m</span>. Use a standard boost to a frame moving at <span class=\"fl-inline\">+0.60c</span> along <span class=\"fl-inline\">x</span>. What are <span class=\"fl-inline\">(x',ct')</span>?</p>",
    "choices": [
-    "<i>x'=1200 m, ct'=1700 m</i>",
-    "<i>x'=0, ct'=640 m</i>",
-    "<i>x'=750 m, ct'=1250 m</i>",
-    "<i>x'=0, ct'=800 m</i>"
+    "<span class=\"fl-inline\">(1500,1700)\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">(0,640)\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">(750,1250)\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">(0,800)\\,\\mathrm m</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>Which quantity is invariant between two events?</p>",
+   "prompt": "<p>Two events have <span class=\"fl-inline\">\\Delta y=\\Delta z=0</span>. Which combination is invariant for every boost along <span class=\"fl-inline\">x</span>?</p>",
    "choices": [
-    "<i>cΔ t-Δ x</i>",
-    "<i>c<sup>2</sup>Δ t<sup>2</sup>+Δ</i><b><i>x</i></b><i><sup>2</sup></i>",
-    "<i>Δ t/Δ x</i>",
-    "<i>c<sup>2</sup>Δ t<sup>2</sup>-Δ</i><b><i>x</i></b><i><sup>2</sup></i>"
+    "<span class=\"fl-inline\">c\\Delta t-\\Delta x</span>",
+    "<span class=\"fl-inline\">c^2\\Delta t^2+\\Delta x^2</span>",
+    "<span class=\"fl-inline\">\\Delta t/\\Delta x</span>",
+    "<span class=\"fl-inline\">c^2\\Delta t^2-\\Delta x^2</span>"
    ],
    "section": "2"
   },
