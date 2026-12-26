@@ -207,12 +207,12 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         assert.equal(lesson.id, String(topics.size + 1), id);
         topics.add(lesson.id);
         sections++;
-        // Each numbered lesson has a worked calculation and at least one
-        // mathematical self-check. Math in the question alone is insufficient.
+        // Check the answer separately. A formula in the prompt or a variable
+        // mentioned inline cannot replace a worked calculation on reveal.
         assert(lesson.groups.some(g => g.kind === 'example' && g.body?.includes('<span class="fl-display">')),
           id + ' needs a worked example with a displayed equation');
-        assert(lesson.groups.some(g => g.kind === 'check' && /<span class="fl-(?:inline|display)">/.test(g.answer)),
-          id + ' needs a self-check with math in the revealed answer');
+        assert(lesson.groups.some(g => g.kind === 'check' && g.answer?.includes('<span class="fl-display">')),
+          id + ' needs a self-check with a displayed equation in the revealed answer');
       }
       for (const [i, group] of lesson.groups.entries()) {
         if (group.kind === 'example') {

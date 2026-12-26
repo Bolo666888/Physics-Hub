@@ -82,10 +82,6 @@ async function visit({key, lessons, answers, mode}) {
       lab.querySelector('button').click();
       requireTrue(input.value === initial, 'reset failed');
     } else count.lessons++;
-    if (/^\d+$/.test(id)) {
-      count.numbered++;
-      requireTrue(root.querySelector('.fl-example') && root.querySelector('.fl-check .fl-toggle'), 'example or check missing');
-    }
     const examples = [...root.querySelectorAll('.fl-example')];
     requireTrue(examples.length === exampleNumbers.length, 'wrong number of worked examples');
     const exampleLabels = examples.map(ex => ex.querySelector('.fl-kicker')?.textContent);
@@ -104,8 +100,10 @@ async function visit({key, lessons, answers, mode}) {
     }
     requireTrue(hides.length === checks, 'wrong number of checks');
     if (/^\d+$/.test(id)) {
+      count.numbered++;
       requireTrue(root.querySelector('.fl-example .fl-display .katex'), 'missing displayed example equation');
-      requireTrue(root.querySelector('.fl-check .fl-panel:not([hidden]) .katex'), 'missing math in self-check answers');
+      requireTrue(root.querySelector('.fl-check .fl-panel:not([hidden]) .fl-display .katex'),
+        'missing displayed equation in revealed self-check answers');
     }
     const images = root.querySelectorAll('.fl-reader img');
     await verifyImages([...images]);
