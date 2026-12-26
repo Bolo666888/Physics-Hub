@@ -17,7 +17,7 @@ function data(key, type) {
 async function visit({key, lessons, answers, mode}) {
   const [v,n] = key.split('-').map(Number);
   const root = document.getElementById('feynman');
-  const count = { starts: 0, lessons: 0, numbered: 0, examples: 0, checks: 0, prompts: 0, reviews: 0, references: 0, expressions: 0, images: 0, answerImages: 0 };
+  const count = { starts: 0, lessons: 0, numbered: 0, examples: 0, checks: 0, prompts: 0, reviews: 0, reasons: 0, guides: 0, references: 0, expressions: 0, images: 0, answerImages: 0 };
   const issues = [];
   let id = '';
   const requireTrue = (condition, message) => {
@@ -140,7 +140,24 @@ async function visit({key, lessons, answers, mode}) {
       await verifyImages(images);
       count.answerImages += images.length;
     }
-    if (letter) requireTrue(!root.querySelector('.fl-choices input:enabled'), 'choices not locked');
+    const panels = root.querySelectorAll('.fl-solution details.fl-more');
+    requireTrue(panels.length === 1, 'expected one feedback or scoring panel');
+    const more = panels[0];
+    if (letter) {
+      requireTrue(!root.querySelector('.fl-choices input:enabled'), 'choices not locked');
+      const chosen = choices[0].value;
+      requireTrue(more.open === (chosen !== letter), 'wrong feedback disclosure state');
+      const reasons = [...more.querySelectorAll('.fl-reason')];
+      const labels = reasons.map(row => row.querySelector('.fl-letter')?.textContent).sort().join('');
+      requireTrue(reasons.length === 3 && labels === 'ABCD'.replace(letter, ''), 'missing or incorrect feedback labels');
+      requireTrue(reasons.every(row => row.querySelector('div')?.textContent.trim()), 'empty feedback');
+      count.reasons += reasons.length;
+    } else {
+      requireTrue(!more.open && more.querySelector('summary')?.textContent.startsWith('Scoring'),
+        'missing or prematurely disclosed scoring guide');
+      requireTrue(more.querySelector('summary')?.nextElementSibling?.textContent.trim(), 'empty scoring guide');
+      count.guides++;
+    }
     const links = root.querySelectorAll('.fl-related a');
     requireTrue(links.length === 1, 'expected one lesson link');
     const topic = lessons.find(([id]) => id === section);
@@ -191,7 +208,9 @@ async function run(browser, width, mode, filter) {
   assert(done > 0, 'No matching chapters');
   if (!filter) {
     if (mode !== 'practice') assert.deepEqual([totals.starts, totals.lessons, totals.numbered, totals.images], [115, 914, 702, 698]);
-    if (mode !== 'lessons') assert.deepEqual([totals.prompts, totals.reviews], [8044, 8044]);
+    if (mode !== 'lessons') {
+      assert.deepEqual([totals.prompts, totals.reviews, totals.reasons, totals.guides], [8044, 8044, 5745 * 3, 2299]);
+    }
   }
   assert.deepEqual(issues.slice(0,3), []);
 }
