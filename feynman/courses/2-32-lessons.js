@@ -241,7 +241,7 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Each species contributes <i>P<sub>s</sub>=ε<sub>0</sub>N<sub>s</sub>α<sub>s</sub>E<sub>loc</sub></i>. Summing gives total polarization and the same self-consistency equation with <i>Nα</i> replaced by <i>Σ<sub>s</sub>N<sub>s</sub>α<sub>s</sub></i>. Measured mass fractions must be converted into number densities using solution density and molar mass before applying the formula. If a component polarizability stays nearly constant, a transformed-index plot versus number density is nearly linear.</p>",
+    "body": "<p>If the species share one local field, sum their dipole densities first. Write <span class=\"fl-inline\">S=\\sum_s N_s\\alpha_s</span>.</p><span class=\"fl-display\">\\mathbf P=\\epsilon_0S\\left(\\mathbf E+\\frac{\\mathbf P}{3\\epsilon_0}\\right),\\qquad \\chi=\\frac{S}{1-S/3}</span><span class=\"fl-display\">\\frac{\\widetilde n^2-1}{\\widetilde n^2+2}=\\frac{\\chi}{3+\\chi}=\\frac{S}{3}</span><p>This explains why it is useful to plot the transformed index against number density. The slope for varying one species at fixed densities of the others is <span class=\"fl-inline\">\\alpha_s/3</span>, provided the molecular responses stay fixed.</p><p>If the data are mass fractions <span class=\"fl-inline\">w_s</span>, take a volume <span class=\"fl-inline\">V</span> of the final mixture. Its mass of species <span class=\"fl-inline\">s</span> is <span class=\"fl-inline\">w_s\\rho V</span>. Divide by molar mass <span class=\"fl-inline\">M_s</span>, multiply by Avogadro’s constant <span class=\"fl-inline\">N_A</span> and divide by <span class=\"fl-inline\">V</span>.</p><span class=\"fl-display\">N_s=\\frac{\\rho w_s N_A}{M_s}</span>",
     "heading": "Derivation"
    },
    {
@@ -275,6 +275,17 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. A weighted average with nonnegative fractions summing to one must lie between 0.20 and 0.40. A value outside that interval points to an incompatible measurement or model. Check the wavelength and temperature of the readings, volume changes on mixing, and whether the molecular responses remain those of the pure liquids.</p>"
+   },
+   {
+    "heading": "Worked Example · Start from a mass recipe",
+    "kind": "example",
+    "body": "<p>A transparent mixture has density <span class=\"fl-inline\">1.20\\,\\mathrm{g/cm^3}</span> and contains 60% A and 40% B by mass. Their molar masses are <span class=\"fl-inline\">60</span> and <span class=\"fl-inline\">120\\,\\mathrm{g/mol}</span>, and their values of <span class=\"fl-inline\">N_A\\alpha_s</span> are <span class=\"fl-inline\">12</span> and <span class=\"fl-inline\">18\\,\\mathrm{cm^3/mol}</span>. Estimate the index at the measurement wavelength.</p><p><b>Solution.</b> One cubic centimeter contains <span class=\"fl-inline\">0.72</span> g of A and <span class=\"fl-inline\">0.48</span> g of B. The corresponding amounts are <span class=\"fl-inline\">0.012</span> and <span class=\"fl-inline\">0.004</span> mol. Multiply the two molar concentrations by the molar responses.</p><span class=\"fl-display\">S=0.012(12)+0.004(18)=0.216,\\qquad L=S/3=0.072</span><span class=\"fl-display\">n=\\sqrt{\\frac{1+2L}{1-L}}=\\sqrt{\\frac{1.144}{0.928}}\\simeq1.110</span><p>A provides two thirds of <span class=\"fl-inline\">S</span> even though an individual molecule of B is more polarizable.</p>"
+   },
+   {
+    "heading": "Self-check · Equal contributions by mass",
+    "kind": "check",
+    "body": "<p>With those molar masses and molecular responses, which mass fractions make A and B contribute equally to <span class=\"fl-inline\">S</span>? Is the final mixture density needed?</p>",
+    "answer": "<p>Divide the molar responses by the molar masses to compare contributions per gram. Equating the two terms cancels the common density.</p><span class=\"fl-display\">w_{\\rm A}\\frac{12}{60}=(1-w_{\\rm A})\\frac{18}{120}</span><span class=\"fl-display\">w_{\\rm A}=\\frac37,\\qquad w_{\\rm B}=\\frac47</span><p>Density is needed for the index itself. It cancels from the ratio of contributions.</p>"
    }
   ]
  },
@@ -291,7 +302,7 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Solve <span class=\"fl-inline\">m(\\dot v+v/\\tau)=-eE</span> for a sinusoidal field and multiply velocity by charge density to obtain complex conductivity. In Ampere-Maxwell law, conduction current can be grouped with displacement current, giving <i>ε<sub>r</sub>=1+iσ/(ε<sub>0</sub>ω)</i>. Substitution yields the Drude permittivity. At zero frequency, <i>σ<sub>0</sub>=Ne<sup>2</sup>τ/m</i>. At finite frequency, collisions dissipate energy and carrier inertia makes current lag. The metal's index is the passive square root of complex permittivity.</p>",
+    "body": "<p>The force on a carrier is <span class=\"fl-inline\">-eE</span>. At one frequency the equation <span class=\"fl-inline\">m(\\dot v+v/\\tau)=-eE</span> gives</p><span class=\"fl-display\">v=\\frac{-eE}{m(\\gamma-i\\omega)},\\qquad J=-Nev=\\frac{Ne^2}{m(\\gamma-i\\omega)}E.</span><p>Group the conduction and vacuum displacement currents together in the Ampère–Maxwell law.</p><span class=\"fl-display\">\\sigma E-i\\omega\\epsilon_0 E=-i\\omega\\epsilon_0\\varepsilon_r E</span><span class=\"fl-display\">\\varepsilon_r=1+\\frac{i\\sigma}{\\epsilon_0\\omega}=1-\\frac{\\omega_p^2}{\\omega(\\omega+i\\gamma)}</span><p>Taking <span class=\"fl-inline\">\\omega\\to0</span> in the conductivity gives <span class=\"fl-inline\">\\sigma_0=Ne^2\\tau/m</span>. At finite frequency,</p><span class=\"fl-display\">\\sigma=\\sigma_0\\frac{1+i\\omega\\tau}{1+(\\omega\\tau)^2}.</span><p>The positive imaginary part corresponds to current lag with the <span class=\"fl-inline\">e^{-i\\omega t}</span> convention. The real part gives the mean heat produced per unit volume, <span class=\"fl-inline\">\\operatorname{Re}\\sigma\\,|E|^2/2</span> for peak fields. The index follows from the passive square root of <span class=\"fl-inline\">\\varepsilon_r</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -325,6 +336,12 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Rationalizing gives <span class=\"fl-inline\">\\operatorname{Re}\\sigma=\\sigma_0/[1+(\\omega\\tau)^2]</span>. At three this is <span class=\"fl-inline\">\\sigma_0/10</span>, so one tenth of the heating remains. The current amplitude fraction is <span class=\"fl-inline\">1/\\sqrt{10}</span>, and part of that current is in quadrature with the field.</p>"
+   },
+   {
+    "heading": "Self-check · Make collisions less frequent",
+    "kind": "check",
+    "body": "<p>At a fixed frequency and internal field, double the collision time from <span class=\"fl-inline\">\\omega\\tau=1</span> to <span class=\"fl-inline\">\\omega\\tau=2</span>, keeping <span class=\"fl-inline\">N</span> and <span class=\"fl-inline\">m</span> fixed. What happens to the dc conductivity and to the mean heating at the drive frequency?</p>",
+    "answer": "<p>The dc conductivity doubles because it is proportional to <span class=\"fl-inline\">\\tau</span>. At the drive frequency divide each dc value by <span class=\"fl-inline\">1+(\\omega\\tau)^2</span> to compare real parts.</p><span class=\"fl-display\">\\frac{\\langle p'\\rangle}{\\langle p\\rangle}=\\frac{2\\sigma_0/5}{\\sigma_0/2}=\\frac45</span><p>The extra current lag more than offsets the increase in current amplitude. The mean heating falls by 20 percent.</p>"
    }
   ]
  },
@@ -341,7 +358,7 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>In the good-conductor limit the wave equation gives <i>k<sup>2</sup> ≈ iμ<sub>0</sub>σω</i>. The passive square root is <i>k=(1+i)/δ</i>, so amplitude decays as <i>e<sup>−z/δ</sup></i> while phase advances on the same scale. Thus skin depth decreases as the inverse square root of conductivity and angular frequency. In the collisionless limit, permittivity is real: below <i>ω<sub>p</sub></i> it is negative and a transverse bulk wave is evanescent; well above <i>ω<sub>p</sub></i> it is positive and approaches unity. Damping smooths the ideal threshold.</p>",
+    "body": "<p>When <span class=\"fl-inline\">\\omega\\tau\\ll1</span> and <span class=\"fl-inline\">\\sigma\\gg\\epsilon_0\\omega</span>, conduction dominates displacement current. Drop the vacuum term in the dispersion relation.</p><span class=\"fl-display\">k^2=\\mu_0\\epsilon_0\\omega^2+i\\mu_0\\sigma\\omega\\simeq i\\mu_0\\sigma\\omega</span><p>Because <span class=\"fl-inline\">(1+i)^2=2i</span>, the root decaying into <span class=\"fl-inline\">z&gt;0</span> is <span class=\"fl-inline\">k=(1+i)\\sqrt{\\mu_0\\sigma\\omega/2}</span>. In one skin depth the amplitude falls by a factor of <span class=\"fl-inline\">e</span> and the phase advances by one radian. Here <span class=\"fl-inline\">\\delta</span> scales as <span class=\"fl-inline\">(\\sigma\\omega)^{-1/2}</span>.</p><p>At the other extreme, neglect collisions when <span class=\"fl-inline\">\\omega\\tau\\gg1</span> and the damping correction is small compared with the terms retained. The Drude law gives</p><span class=\"fl-display\">c^2 k^2=\\omega^2-\\omega_p^2.</span><p>Below <span class=\"fl-inline\">\\omega_p</span> the transverse wave is evanescent. Above it, <span class=\"fl-inline\">k</span> is real and the index tends to one at high frequency. Near the zero of the right side, even weak damping can significantly change the root.</p>",
     "heading": "Derivation"
    },
    {
@@ -375,6 +392,12 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Set <span class=\"fl-inline\">e^{-2d/\\delta}=0.01</span> to obtain <span class=\"fl-inline\">d/\\delta=\\ln(100)/2\\simeq2.30</span>. The good-conductor expression assumes conduction dominates the displacement term with a nearly real conductivity. Far above the plasma frequency, the Drude response is chiefly inertial and the full dispersion relation is needed.</p>"
+   },
+   {
+    "heading": "Self-check · Compare opposite sides of the cutoff",
+    "kind": "check",
+    "body": "<p>In the collisionless model compare <span class=\"fl-inline\">\\omega=0.8\\omega_p</span> with <span class=\"fl-inline\">\\omega=1.25\\omega_p</span>. Find <span class=\"fl-inline\">ck/\\omega_p</span> for each and the energy transport speed of the propagating packet in the narrow-band limit.</p>",
+    "answer": "<p>The positive imaginary root below cutoff and the positive real root above it give</p><span class=\"fl-display\">\\frac{ck}{\\omega_p}=\\begin{cases}0.60i &amp; \\omega=0.8\\omega_p,\\\\0.75 &amp; \\omega=1.25\\omega_p.\\end{cases}</span><p>Differentiate <span class=\"fl-inline\">\\omega^2=\\omega_p^2+c^2k^2</span>. For the propagating packet <span class=\"fl-inline\">v_g=c^2k/\\omega=0.60c</span>. Its phase speed is <span class=\"fl-inline\">c/0.60</span>. The lower-frequency solution has a decay length <span class=\"fl-inline\">c/(0.60\\omega_p)</span> and no traveling bulk packet in this idealization.</p>"
    }
   ]
  },
