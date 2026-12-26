@@ -12,7 +12,7 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Write the voltage drop across the series inductance of a segment and the current difference charging its shunt capacitance. Divide by segment length and take the differential limit. Differentiating one equation and substituting the other produces wave equations with speed <i>v=1/√(L'C')</i>. For a forward wave, the coupled first-order equations fix the ratio <i>V/I=Z<sub>0</sub></i>; for a backward wave the reference-current sign reverses.</p>",
+    "body": "<p>A length <span class=\"fl-inline\">\\Delta z</span> of lossless line has series inductance <span class=\"fl-inline\">L'\\Delta z</span> and shunt capacitance <span class=\"fl-inline\">C'\\Delta z</span>. Choose positive current along increasing <span class=\"fl-inline\">z</span>. The voltage drop along the inductance and the current diverted into the capacitance are, to first order,</p><span class=\"fl-display\">V(z)-V(z+\\Delta z)\\simeq L'\\Delta z\\,\\partial_t I</span><span class=\"fl-display\">I(z)-I(z+\\Delta z)\\simeq C'\\Delta z\\,\\partial_t V.</span><p>Divide by <span class=\"fl-inline\">\\Delta z</span> and take the limit to obtain the two first-order line equations. Differentiate the voltage equation with respect to <span class=\"fl-inline\">z</span> and use the current equation on the right.</p><span class=\"fl-display\">\\partial_z^2 V=L'C'\\partial_t^2V,\\qquad v=\\frac1{\\sqrt{L'C'}}</span><p>For forward and backward voltages <span class=\"fl-inline\">F(t-z/v)</span> and <span class=\"fl-inline\">G(t+z/v)</span>, the sign of the spatial derivative reverses. Substitution gives the traveling-wave currents for a single fixed reference direction.</p><span class=\"fl-display\">V=F+G,\\qquad I=\\frac{F-G}{Z_0},\\qquad Z_0=\\sqrt{L'/C'}</span><p>The ratio of total voltage to total current therefore need not equal <span class=\"fl-inline\">Z_0</span> when a wave is reflected.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The distance is unchanged. Now <span class=\"fl-inline\">\\Gamma=-1/3</span>, giving <span class=\"fl-inline\">R_L=50(2/3)/(4/3)=25\\,\\Omega</span>. The two loads reflect the same fraction of incident power, <span class=\"fl-inline\">|\\Gamma|^2=1/9</span>. The sign of the voltage reflection distinguishes them.</p>"
+   },
+   {
+    "heading": "Self-check · Account for power at a cable termination",
+    "kind": "check",
+    "body": "<p>A forward pulse has a flat <span class=\"fl-inline\">3.0\\,\\mathrm V</span> level on a lossless <span class=\"fl-inline\">50\\,\\Omega</span> line and a reflected voltage of <span class=\"fl-inline\">+1.0\\,\\mathrm V</span> when it reaches the load. Find the load current and power during overlap there. Do they agree with the incident power minus reflected power?</p>",
+    "answer": "<p>The voltages add and the backward current carries a minus sign. The load therefore sees <span class=\"fl-inline\">4.0\\,\\mathrm V</span> and <span class=\"fl-inline\">(3.0-1.0)/50=0.040\\,\\mathrm A</span>, giving <span class=\"fl-inline\">0.16\\,\\mathrm W</span> into <span class=\"fl-inline\">100\\,\\Omega</span>.</p><span class=\"fl-display\">P_{\\rm in}-P_{\\rm back}=\\frac{3.0^2-1.0^2}{50}\\,\\mathrm W=0.16\\,\\mathrm W</span><p>These are instantaneous pulse levels. No sinusoidal averaging factor is needed.</p>"
    }
   ]
  },
@@ -58,11 +64,11 @@ Feynman.add('2-24', 'lessons', [
     "body": "<p>Can a hollow conducting pipe carry electromagnetic energy even though it has no second inner conductor and therefore no ordinary TEM voltage? Yes. The fields form transverse standing patterns that satisfy conducting-wall boundaries while their phase advances along the guide. Each allowed pattern is a mode with its own cutoff and dispersion.</p>"
    },
    {
-    "body": "<p>Take a perfectly conducting rectangular guide with broad dimension <i>a</i> along <i>x</i>, narrow dimension <i>b</i> along <i>y</i>, and propagation along <i>z</i>. The interior is vacuum. Seek fields proportional to <i>e<sup>i(β z-ω t)</sup></i>. Tangential electric field vanishes at every wall, and source-free Maxwell equations relate longitudinal and transverse components.</p><span class=\"fl-display\">k^2=\\frac{\\omega ^2}{c^2}=\\beta ^2+k_c^2,\\quad k_c^2=\\left(\\frac{m\\pi}a\\right)^2+\\left(\\frac{n\\pi}b\\right)^2</span>",
+    "body": "<p>Take a perfectly conducting rectangular guide with broad dimension <span class=\"fl-inline\">a</span> along <span class=\"fl-inline\">x</span>, narrow dimension <span class=\"fl-inline\">b</span> along <span class=\"fl-inline\">y</span> and propagation along <span class=\"fl-inline\">z</span>. The interior is vacuum. Seek fields with time and axial factor <span class=\"fl-inline\">e^{i(\\beta z-\\omega t)}</span>. Every tangential electric component vanishes at the walls.</p><span class=\"fl-display\">k^2=\\frac{\\omega ^2}{c^2}=\\beta ^2+k_c^2,\\quad k_c^2=\\left(\\frac{m\\pi}a\\right)^2+\\left(\\frac{n\\pi}b\\right)^2</span><p>The total wave number is <span class=\"fl-inline\">k=\\omega/c</span>. The transverse wave number <span class=\"fl-inline\">k_c</span> is fixed by the mode and cross section. The remaining axial wave number <span class=\"fl-inline\">\\beta</span> depends on frequency.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Separate the dependence along the guide from the transverse coordinates. The transverse Helmholtz equation and wall conditions quantize the transverse wave number. Maxwell's curl equations reconstruct all field components from a suitable longitudinal component. For the dominant TE10 mode, one half-wave variation fits across the broad dimension, no variation is required across the narrow dimension, and magnetic field has a longitudinal component while electric field does not.</p>",
+    "body": "<p>For the dominant mode take an electric field along <span class=\"fl-inline\">y</span> independent of <span class=\"fl-inline\">y</span>. At <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">x=a</span> this component is tangential and must vanish. The lowest nonzero pattern is</p><span class=\"fl-display\">E_y=E_0\\sin(\\pi x/a)e^{i(\\beta z-\\omega t)}.</span><p>It is normal to the <span class=\"fl-inline\">y</span> walls, and its divergence vanishes. Inserting it into the wave equation gives <span class=\"fl-inline\">\\beta^2+(\\pi/a)^2=\\omega^2/c^2</span>. Now use <span class=\"fl-inline\">\\nabla\\times\\mathbf E=i\\omega\\mathbf B</span> to find the two magnetic components.</p><span class=\"fl-display\">B_x=-\\frac{\\beta}{\\omega}E_y,\\qquad B_z=\\frac{1}{i\\omega}\\partial_x E_y</span><p>The magnetic field has a longitudinal part even though the electric field is purely transverse. This is the <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> mode. For real positive <span class=\"fl-inline\">\\beta</span> the minus sign of <span class=\"fl-inline\">B_x</span> gives positive axial energy flux, since <span class=\"fl-inline\">\\hat{\\mathbf y}\\times(-\\hat{\\mathbf x})=\\hat{\\mathbf z}</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,12 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Its voltage is proportional to the component of <span class=\"fl-inline\">\\mathbf E</span> along the probe. For a pure <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> field in this orientation that component is zero. A strong <span class=\"fl-inline\">y</span> field and a propagating wave can still be present. Rotate the probe back or sample the corresponding magnetic field to test that possibility.</p>"
+   },
+   {
+    "heading": "Self-check · Find the longitudinal magnetic field with a loop probe",
+    "kind": "check",
+    "body": "<p>A small loop with normal along <span class=\"fl-inline\">z</span> responds to the local oscillating <span class=\"fl-inline\">B_z</span> through its area. In pure <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> operation, should it be placed near <span class=\"fl-inline\">x=a/2</span> or near <span class=\"fl-inline\">x=0</span> for a strong signal? Compare the ideal short electric probe along <span class=\"fl-inline\">y</span>.</p>",
+    "answer": "<p>The electric probe follows <span class=\"fl-inline\">\\sin(\\pi x/a)</span> and peaks at the center. For the magnetic loop,</p><span class=\"fl-display\">|B_z|=\\frac{\\pi |E_0|}{a\\omega}|\\cos(\\pi x/a)|.</span><p>The longitudinal magnetic field vanishes at the center and is largest near the side walls. A null at one probe position or orientation need not mean that the mode is absent.</p>"
    }
   ]
  },
