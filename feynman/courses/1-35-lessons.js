@@ -29,6 +29,17 @@ Feynman.add('1-35', 'lessons', [
     "body": "<p>Keep four quantities separate in every vision problem:</p><ul><li><b>Radiometric input:</b> physical optical power as a function of wavelength, position, and time.</li><li><b>Receptor excitations:</b> weighted integrals of that spectrum through receptor sensitivities.</li><li><b>Neural representation:</b> combinations, contrasts, adaptation, and temporal filtering.</li><li><b>Reported appearance:</b> a judgment such as same color, brighter, bluer, or more saturated.</li></ul><p>Two experiments can share the same radiometric input and differ in appearance because adaptation or context differs. Conversely, two different spectra can produce the same receptor excitations and therefore match. Confusing these levels is the source of most color-vision misconceptions.</p>",
     "heading": "A measurement ledger",
     "major": true
+   },
+   {
+    "heading": "Worked Example 1A · Moving a star image across the retina",
+    "kind": "example",
+    "body": "<p>A model eye has an effective distance of <span class=\"fl-inline\">17\\,\\mathrm{mm}</span> from its nodal point to a locally flat retina. By how much does the image of a distant star move when the direction of gaze changes by <span class=\"fl-inline\">5^\\circ</span> from direct fixation?</p><p><b>Solution.</b> In the eye's coordinates the new line of sight to the star is inclined by <span class=\"fl-inline\">5^\\circ</span>. Trace the ray through the nodal point to the retinal plane. The magnitude of the displacement is the opposite side of a right triangle,</p><span class=\"fl-display\">|x|=f\\tan\\theta=(17\\,\\mathrm{mm})\\tan5^\\circ\\approx1.49\\,\\mathrm{mm}.</span><p>In radians the angle is about <span class=\"fl-inline\">0.0873</span>, so <span class=\"fl-inline\">f\\theta\\approx1.48\\,\\mathrm{mm}</span> is a good check. Light from the same star now reaches a different retinal region. Geometry predicts the shift. Predicting detectability also requires receptor sensitivity and adaptation.</p>"
+   },
+   {
+    "heading": "Self-check · A change of fixation",
+    "kind": "check",
+    "body": "<p>In the same <span class=\"fl-inline\">17\\,\\mathrm{mm}</span> model, a point image lies <span class=\"fl-inline\">0.85\\,\\mathrm{mm}</span> from the center of the retinal plane. Estimate its angular offset. Does this distance alone establish that the image falls on the blind spot?</p>",
+    "answer": "<p>The ratio of the opposite side to the adjacent side is <span class=\"fl-inline\">0.85/17=0.050</span>. Thus</p><span class=\"fl-display\">\\theta=\\arctan(0.050)\\approx0.050\\,\\mathrm{rad}\\approx2.86^\\circ.</span><p>The distance specifies a ring of possible image positions. To test for the blind spot we need the direction of the offset and the location and extent of the optic disc in that eye.</p>"
    }
   ]
  },
@@ -198,7 +209,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Suppose a toy observer records only <i>u=L+M</i> and <i>v=S<sub>c</sub></i>. Two stimuli with cone responses <i>(L,M,S<sub>c</sub>)=(0.7,0.2,0.1)</i> and <span class=\"fl-inline\">(0.4,0.5,0.1)</span> both produce <i>(u,v)=(0.9,0.1)</i>. They are distinguishable to a system that preserves <i>L-M</i>, but not to this two-channel observer. The example models a missing contrast dimension without claiming a particular clinical diagnosis.</p>",
+    "body": "<p>A toy observer records only <span class=\"fl-inline\">u=L+M</span> and <span class=\"fl-inline\">v=S_c</span>. Can this observer distinguish stimuli with cone responses <span class=\"fl-inline\">(0.7,0.2,0.1)</span> and <span class=\"fl-inline\">(0.4,0.5,0.1)</span>?</p><p><b>Solution.</b> The two sums are <span class=\"fl-inline\">0.7+0.2=0.9</span> and <span class=\"fl-inline\">0.4+0.5=0.9</span>, and the third component is unchanged. Both stimuli map to <span class=\"fl-inline\">(u,v)=(0.9,0.1)</span>. Compare their lost contrast coordinate,</p><span class=\"fl-display\">(L-M)_1=0.5,\\qquad (L-M)_2=-0.1.</span><p>A system retaining that difference can separate them. The two-channel model discards this information. This is an example of dimension loss, independent of any clinical classification.</p>",
     "heading": "Worked Example 11 - Dimension loss",
     "kind": "example"
    },
@@ -207,6 +218,12 @@ Feynman.add('1-35', 'lessons', [
     "heading": "Concept Check 5",
     "kind": "check",
     "answer": "<p>No. Three cone classes give three initial response signals. Later processing can compare signals, for example by taking a difference between two cone responses. A color match constrains the receptor signals without requiring the observer to feel three separate sensations.</p>"
+   },
+   {
+    "heading": "Self-check · A match under one comparison",
+    "kind": "check",
+    "body": "<p>Suppose two wavelengths have relative luminance weights <span class=\"fl-inline\">0.80</span> and <span class=\"fl-inline\">0.20</span> for one observer. If the first beam delivers <span class=\"fl-inline\">0.50\\,\\mathrm{mW}</span>, what power in the second beam gives a flicker null in the linear model? Must their cone responses match?</p>",
+    "answer": "<p>Set the weighted powers equal and solve for the second power.</p><span class=\"fl-display\">P_2=\\frac{0.80}{0.20}(0.50\\,\\mathrm{mW})=2.0\\,\\mathrm{mW}.</span><p>The luminance comparison fixes one number. Different sets of three cone responses can give that number, so the beams can still differ in color.</p>"
    }
   ]
  },
@@ -226,7 +243,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If a pigment layer has one-pass optical density <i>D=0.08</i> at a wavelength, ideal double-pass density is <i>0.16</i>. The transmitted fraction associated with the pigment is</p><span class=\"fl-display\">T=10^{-0.16}\\approx 0.692</span><p>After bleaching reduces the one-pass density to <i>0.03</i>, the double-pass fraction is <i>10<sup>−0.06</sup>≈0.871</i>. The wavelength-dependent change, not the raw retinal color, identifies the pigment contribution.</p>",
+    "body": "<p>A pigment layer has a one-pass optical density <span class=\"fl-inline\">D=0.08</span> at one wavelength. Bleaching reduces it to <span class=\"fl-inline\">0.03</span>. What change in returned light should we expect if light traverses the layer twice?</p><p><b>Solution.</b> Each pass multiplies the transmitted fraction by <span class=\"fl-inline\">10^{-D}</span>. Thus double-pass density is <span class=\"fl-inline\">2D</span>, initially <span class=\"fl-inline\">0.16</span>, and the transmitted fraction is</p><span class=\"fl-display\">T=10^{-0.16}\\approx 0.692</span><p>After bleaching the fraction is <span class=\"fl-inline\">10^{-0.06}\\approx0.871</span>. With other losses held fixed, the ratio is <span class=\"fl-inline\">10^{0.16-0.06}\\approx1.26</span>. The return increases by about <span class=\"fl-inline\">26\\%</span>. Repeating the comparison across wavelengths helps isolate the pigment contribution.</p>",
     "heading": "Worked Example 12 - Double-pass optical density",
     "kind": "example"
    },
@@ -250,6 +267,12 @@ Feynman.add('1-35', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p>No new blue peak is required. Compare the same test patch against two different surrounds while keeping the light from the patch fixed. Its perceived color can shift with the context. To find out whether the patch’s spectrum changed, measure the light reaching the eye from the patch itself.</p>"
+   },
+   {
+    "heading": "Self-check · Inferring density from a return signal",
+    "kind": "check",
+    "body": "<p>A pigment change doubles the measured double-pass return at one wavelength. If all other losses stay fixed, by how much has its one-pass optical density fallen?</p>",
+    "answer": "<p>A smaller density transmits more light. Divide the two return signals to cancel the common losses.</p><span class=\"fl-display\">2=10^{2(D_{\\rm old}-D_{\\rm new})},\\qquad D_{\\rm old}-D_{\\rm new}=\\tfrac12\\log_{10}2\\approx0.151.</span><p>Using <span class=\"fl-inline\">\\log_{10}2</span> alone would assign the entire two-pass change to a single pass.</p>"
    }
   ]
  },
