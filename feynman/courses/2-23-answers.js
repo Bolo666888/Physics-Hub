@@ -252,42 +252,82 @@ Feynman.add('2-23', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Compare length with wavelength using <span class=\"fl-inline\">\\Delta\\phi=2\\pi\\ell/\\lambda</span>. At fixed frequency and wave speed, reducing the size reduces the propagation phase. Treating the terminals as a single lumped element usually becomes more accurate.</p>"
+  "why": "<p>Compare length with wavelength using <span class=\"fl-inline\">\\Delta\\phi=2\\pi\\ell/\\lambda</span>. At fixed frequency and wave speed, reducing the size reduces the propagation phase. Treating the terminals as a single lumped element usually becomes more accurate.</p>",
+  "other": {
+   "B": "<p>Wavelength is fixed by the wave speed and frequency. Changing the size of the part changes how many wavelengths it spans.</p>",
+   "C": "<p>With a fixed wave speed, a shorter propagation path takes less time.</p>",
+   "D": "<p>Phase accumulated in transit is frequency times transit time times <span class=\"fl-inline\">2\\pi</span>. The shorter transit still reduces the phase.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Skin depth is inversely proportional to <span class=\"fl-inline\">\\sqrt{\\sigma}</span>. At four times the conductivity the fields fall to <span class=\"fl-inline\">1/e</span> of their surface value at half the original depth.</p>"
+  "why": "<p>Skin depth is inversely proportional to <span class=\"fl-inline\">\\sqrt{\\sigma}</span>. At four times the conductivity the fields fall to <span class=\"fl-inline\">1/e</span> of their surface value at half the original depth.</p>",
+  "other": {
+   "A": "<p>A better conductor supports greater induced current at a given field. The field then penetrates a shorter distance.</p>",
+   "B": "<p>The conductivity enters under a square root. A fourfold increase gives a factor of two in the denominator.</p>",
+   "C": "<p>The square root factor belongs in the denominator. Doubling the depth would require dividing the conductivity by four.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Inductive effects become comparable with the resistance at <span class=\"fl-inline\">\\omega L_s\\sim R</span>. A smaller <span class=\"fl-inline\">L_s</span> moves this crossover to higher frequency. At the original frequency the impedance phase is closer to zero.</p>"
+  "why": "<p>Inductive effects become comparable with the resistance at <span class=\"fl-inline\">\\omega L_s\\sim R</span>. A smaller <span class=\"fl-inline\">L_s</span> moves this crossover to higher frequency. At the original frequency the impedance phase is closer to zero.</p>",
+  "other": {
+   "B": "<p>At any given frequency shorter leads give a smaller inductive drop. It takes a higher frequency to restore that drop.</p>",
+   "C": "<p>The crossover involves the ratio <span class=\"fl-inline\">R/L_s</span>. Keeping its numerator fixed does not fix the ratio when the denominator changes.</p>",
+   "D": "<p>A smaller positive inductance still has positive reactance under the <span class=\"fl-inline\">e^{i\\omega t}</span> convention. Changing its size cannot supply a capacitive term.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The first resonance in the parallel model has <span class=\"fl-inline\">f_{\\rm sr}=1/(2\\pi\\sqrt{LC_p})</span>. Increasing <span class=\"fl-inline\">C_p</span> lowers the frequency. Four times the capacitance, for example, halves it.</p>"
+  "why": "<p>The first resonance in the parallel model has <span class=\"fl-inline\">f_{\\rm sr}=1/(2\\pi\\sqrt{LC_p})</span>. Increasing <span class=\"fl-inline\">C_p</span> lowers the frequency. Four times the capacitance, for example, halves it.</p>",
+  "other": {
+   "A": "<p>At the old resonant frequency the new capacitance carries more current. The inductive and capacitive currents rebalance at a lower frequency.</p>",
+   "B": "<p>The square root multiplies the period. The frequency is proportional to its reciprocal.</p>",
+   "D": "<p>Both <span class=\"fl-inline\">L</span> and <span class=\"fl-inline\">C_p</span> set the oscillation period. Changing either one moves the resonance.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The ratio of inductive to capacitive reactance magnitudes is <span class=\"fl-inline\">\\omega^2 L_s C=(\\omega/\\omega_{\\rm sr})^2</span>. Far below resonance it is small. The net reactance is therefore negative.</p>"
+  "why": "<p>The ratio of inductive to capacitive reactance magnitudes is <span class=\"fl-inline\">\\omega^2 L_s C=(\\omega/\\omega_{\\rm sr})^2</span>. Far below resonance it is small. The net reactance is therefore negative.</p>",
+  "other": {
+   "A": "<p>The inductive term grows with frequency. At one tenth the resonant frequency it is just one hundredth of the capacitive reactance magnitude.</p>",
+   "B": "<p>Exact cancellation requires <span class=\"fl-inline\">\\omega^2 L_s C=1</span>. Below that frequency the ratio is smaller than one.</p>",
+   "D": "<p>A constant series resistance contributes to the real part of impedance. It contributes no reactance.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Since <span class=\"fl-inline\">\\omega_{\\rm sr}</span> varies as <span class=\"fl-inline\">L_s^{-1/2}</span>, replacing <span class=\"fl-inline\">L_s</span> by <span class=\"fl-inline\">L_s/4</span> gives twice the original angular frequency. Dividing by <span class=\"fl-inline\">2\\pi</span> gives the same factor in hertz.</p>"
+  "why": "<p>Since <span class=\"fl-inline\">\\omega_{\\rm sr}</span> varies as <span class=\"fl-inline\">L_s^{-1/2}</span>, replacing <span class=\"fl-inline\">L_s</span> by <span class=\"fl-inline\">L_s/4</span> gives twice the original angular frequency. Dividing by <span class=\"fl-inline\">2\\pi</span> gives the same factor in hertz.</p>",
+  "other": {
+   "A": "<p>A fourfold increase would require a sixteenfold reduction of inductance because of the square root.</p>",
+   "C": "<p>Reducing <span class=\"fl-inline\">L_s</span> makes its voltage drop smaller at the old frequency. Balance is restored by raising the frequency.</p>",
+   "D": "<p>Both the direction and the scale follow from <span class=\"fl-inline\">\\omega_{\\rm sr}^2=1/(L_s C)</span>. It is the squared frequency that quadruples.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 21,
-  "why": "<p>At resonance <span class=\"fl-inline\">I=V/R_s</span>. Decreasing loss lets the drive build up a larger current, hence larger reactive voltages and fields. In the ideal zero-loss limit a finite steady resonant response would no longer exist.</p>"
+  "why": "<p>At resonance <span class=\"fl-inline\">I=V/R_s</span>. Decreasing loss lets the drive build up a larger current, hence larger reactive voltages and fields. In the ideal zero-loss limit a finite steady resonant response would no longer exist.</p>",
+  "other": {
+   "A": "<p>With fixed resonant drive the current is inversely proportional to the series resistance. Reducing the resistance increases that current.</p>",
+   "C": "<p>The applied voltage fixes the sum of the drops. The inductor and capacitor drops can each be much larger than that sum.</p>",
+   "D": "<p>Opposite reactive drops can cancel even while the electric and magnetic fields are large inside the components.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 21,
-  "why": "<p>The transit time <span class=\"fl-inline\">\\ell/v</span> stays fixed while the period doubles. The transit uses half the previous fraction of a cycle, so the phase variation in radians is halved.</p>"
+  "why": "<p>The transit time <span class=\"fl-inline\">\\ell/v</span> stays fixed while the period doubles. The transit uses half the previous fraction of a cycle, so the phase variation in radians is halved.</p>",
+  "other": {
+   "A": "<p>Halving frequency doubles the wavelength. A fixed plate then spans half as many wavelengths.</p>",
+   "B": "<p>The period of the drive doubles. The signal transit time depends on plate dimensions and propagation speed, both fixed.</p>",
+   "D": "<p>A finite nonzero propagation delay still produces a phase difference at the lower frequency. It may be small enough to neglect.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",

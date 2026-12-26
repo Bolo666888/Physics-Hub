@@ -303,7 +303,7 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>The component size is reduced at fixed frequency. What general trend follows?</p>",
+   "prompt": "<p>A component is made smaller at fixed drive frequency and propagation speed. How does this affect the use of a lumped model?</p>",
    "choices": [
     "The lumped approximation usually improves.",
     "The wavelength decreases in proportion to the component size.",
