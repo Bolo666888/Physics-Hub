@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="488" viewBox="0 0 720 488" role="img" aria-labelledby="title description">
+<title id="title">Three velocity components over two seconds</title>
+<desc id="description">The x velocity stays at 2 meters per second. The y velocity increases linearly to 12, while the z velocity curves down to minus 12. At one second the components are 2, 6 and minus 3.</desc>
+<rect x="1" y="1" width="718" height="486" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="363" y="44" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="665">Three components of one velocity</text>
+<text x="89" y="85" fill="#b5c8df" font-size="24" text-anchor="start" font-weight="550">Velocity (m/s)</text>
+<path d="M92 404L636 404" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="72" y="412" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">−12</text>
+<path d="M92 332L636 332" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="72" y="340" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">−6</text>
+<path d="M92 260L636 260" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="72" y="268" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0</text>
+<path d="M92 188L636 188" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="72" y="196" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">6</text>
+<path d="M92 116L636 116" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="72" y="124" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">12</text>
+<path d="M92 404L92 116" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="92" y="438" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M364 404L364 116" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="364" y="438" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">1</text>
+<path d="M636 404L636 116" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="636" y="438" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">2</text>
+<text x="364" y="472" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Time (s)</text>
+<path d="M92 236L636 236" fill="none" stroke="#ffbe78" stroke-width="4" stroke-dasharray="14 9"/>
+<path d="M92 260L636 116" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M92 260Q364 260 636 404" fill="none" stroke="#8ec8ff" stroke-width="5"/>
+<circle cx="364" cy="236" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="364" cy="188" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="364" cy="296" r="7" fill="#8ec8ff" stroke="#101925" stroke-width="2"/>
+<text x="554" y="212" fill="#ffbe78" font-size="28" text-anchor="middle" font-weight="550">x</text>
+<text x="482" y="97" fill="#6ee3d2" font-size="28" text-anchor="middle" font-weight="550">y</text>
+<text x="525" y="306" fill="#8ec8ff" font-size="28" text-anchor="middle" font-weight="550">z</text>
+</g>
+</svg>

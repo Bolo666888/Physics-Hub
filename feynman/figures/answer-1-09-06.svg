@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="568" viewBox="0 0 720 568" role="img" aria-labelledby="title description">
+<title id="title">Restoring force and deviations from the endpoint line</title>
+<desc id="description">Five data points nearly follow a descending line. Subtracting the line through the two endpoints gives residuals of zero, minus 60, zero, minus 40 and zero millinewtons.</desc>
+<rect x="1" y="1" width="718" height="566" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="45" fill="#eff5ff" font-size="30" text-anchor="middle" font-weight="665">Force readings and the endpoint line</text>
+<text x="103" y="88" fill="#b5c8df" font-size="25" text-anchor="start" font-weight="550">Force (N)</text>
+<text x="651" y="88" fill="#6ee3d2" font-size="24" text-anchor="end" font-weight="550">Slope  −12.1 N/m</text>
+<path d="M120 288L640 288" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="93" y="296" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">−2</text>
+<path d="M120 214L640 214" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="93" y="222" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0</text>
+<path d="M120 140L640 140" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="93" y="148" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">2</text>
+<path d="M120 111L120 317" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="120" y="514" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">−0.2</text>
+<path d="M250 111L250 317" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="250" y="514" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">−0.1</text>
+<path d="M380 111L380 317" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="380" y="514" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M510 111L510 317" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="510" y="514" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0.1</text>
+<path d="M640 111L640 317" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="640" y="514" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0.2</text>
+<path d="M120 123.35L640 302.43" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<text x="102" y="362" fill="#b5c8df" font-size="25" text-anchor="start" font-weight="550">Residual (mN)</text>
+<path d="M120 389L640 389" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="93" y="397" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">0</text>
+<path d="M120 464L640 464" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="93" y="472" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">−60</text>
+<circle cx="120" cy="123.35" r="8" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<path d="M120 389L120 389" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<circle cx="120" cy="389" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="250" cy="170.34" r="8" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<path d="M250 389L250 464" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<circle cx="250" cy="464" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="380" cy="212.89" r="8" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<path d="M380 389L380 389" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<circle cx="380" cy="389" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="510" cy="259.14" r="8" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<path d="M510 389L510 439" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<circle cx="510" cy="439" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="640" cy="302.43" r="8" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<path d="M640 389L640 389" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<circle cx="640" cy="389" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="380" y="550" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Displacement (m)</text>
+</g>
+</svg>
