@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="536" viewBox="0 0 720 536" role="img" aria-labelledby="title description">
+<title id="title">Kelvin–Voigt response to a finite stress pulse</title>
+<desc id="description">Stress jumps to its plateau at zero time and drops at T. The continuous strain reaches half the equilibrium value at T, then halves again in each interval of length T.</desc>
+<rect x="1" y="1" width="718" height="534" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="38" y="44" fill="#eff5ff" font-size="28" text-anchor="start" font-weight="650">Applied stress</text>
+<text x="38" y="231" fill="#eff5ff" font-size="28" text-anchor="start" font-weight="650">Strain / equilibrium strain</text>
+<path d="M102 67L102 163" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M102 263L102 452" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M102 452L102 460" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="102" y="490" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">0</text>
+<path d="M236 67L236 163" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M236 263L236 452" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M236 452L236 460" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="236" y="490" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">T</text>
+<path d="M370 67L370 163" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M370 263L370 452" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M370 452L370 460" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="370" y="490" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">2T</text>
+<path d="M504 67L504 163" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M504 263L504 452" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M504 452L504 460" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="504" y="490" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">3T</text>
+<path d="M638 67L638 163" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M638 263L638 452" fill="none" stroke="#40536c" stroke-width="1.7" stroke-dasharray="5 7"/>
+<path d="M638 452L638 460" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="638" y="490" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">4T</text>
+<path d="M21 186L696 186" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="71" y="95" fill="#ffbe78" font-size="30" text-anchor="end" font-weight="550">σ₀</text>
+<text x="71" y="153" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">0</text>
+<path d="M102 145L675 145" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M102 145L102 86L236 86L236 145L660.78 145" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<text x="270" y="102" fill="#ffbe78" font-size="25" text-anchor="start" font-weight="600">Release</text>
+<path d="M263 109L249.02 120.03" fill="none" stroke="#ffbe78" stroke-width="2"/>
+<path d="M244 124L248.87 114.04L250.12 119.17L254.82 121.57Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="154" y="284" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="650">Creep</text>
+<text x="437" y="284" fill="#8ec8ff" font-size="24" text-anchor="middle" font-weight="650">Recovery</text>
+<path d="M92 451L666 451" fill="none" stroke="#40536c" stroke-width="1.8" stroke-dasharray="5 5"/>
+<text x="78" y="460" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0</text>
+<path d="M92 381.5L666 381.5" fill="none" stroke="#40536c" stroke-width="1.8" stroke-dasharray="5 5"/>
+<text x="78" y="390.5" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.25</text>
+<path d="M92 312L666 312" fill="none" stroke="#40536c" stroke-width="1.8" stroke-dasharray="5 5"/>
+<text x="78" y="321" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.50</text>
+<path d="M102 451L675.4 451" fill="none" stroke="#b5c8df" stroke-width="2.3"/>
+<path d="M685 451L670 458.2L673.3 451L670 443.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M102 451L102 275.6" fill="none" stroke="#b5c8df" stroke-width="2.3"/>
+<path d="M102 266L109.2 281L102 277.7L94.8 281Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="650" y="519" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">Time</text>
+<path d="M102 451L103.49 448.87L104.98 446.75L106.47 444.65L107.96 442.57L109.44 440.5L110.93 438.45L112.42 436.41L113.91 434.39L115.4 432.38L116.89 430.39L118.38 428.42L119.87 426.46L121.36 424.51L122.84 422.58L124.33 420.67L125.82 418.77L127.31 416.88L128.8 415.01L130.29 413.16L131.78 411.31L133.27 409.49L134.76 407.67L136.24 405.87L137.73 404.08L139.22 402.31L140.71 400.55L142.2 398.81L143.69 397.07L145.18 395.35L146.67 393.65L148.16 391.96L149.64 390.28L151.13 388.61L152.62 386.95L154.11 385.31L155.6 383.68L157.09 382.07L158.58 380.46L160.07 378.87L161.56 377.29L163.04 375.73L164.53 374.17L166.02 372.63L167.51 371.1L169 369.58L170.49 368.07L171.98 366.57L173.47 365.09L174.96 363.61L176.44 362.15L177.93 360.7L179.42 359.26L180.91 357.83L182.4 356.41L183.89 355L185.38 353.61L186.87 352.22L188.36 350.85L189.84 349.48L191.33 348.13L192.82 346.79L194.31 345.45L195.8 344.13L197.29 342.82L198.78 341.51L200.27 340.22L201.76 338.94L203.24 337.66L204.73 336.4L206.22 335.15L207.71 333.9L209.2 332.67L210.69 331.44L212.18 330.23L213.67 329.02L215.16 327.83L216.64 326.64L218.13 325.46L219.62 324.29L221.11 323.13L222.6 321.98L224.09 320.83L225.58 319.7L227.07 318.57L228.56 317.46L230.04 316.35L231.53 315.25L233.02 314.16L234.51 313.07L236 312" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M236 312L240.7 315.34L245.41 318.6L250.11 321.79L254.82 324.89L259.52 327.93L264.23 330.88L268.93 333.77L273.64 336.59L278.34 339.34L283.05 342.03L287.75 344.65L292.46 347.2L297.16 349.7L301.87 352.14L306.57 354.51L311.28 356.83L315.98 359.1L320.69 361.31L325.39 363.46L330.1 365.57L334.8 367.62L339.51 369.63L344.21 371.58L348.92 373.49L353.62 375.36L358.33 377.17L363.03 378.95L367.74 380.68L372.44 382.37L377.15 384.02L381.85 385.63L386.56 387.2L391.26 388.74L395.97 390.24L400.67 391.7L405.38 393.12L410.08 394.51L414.79 395.87L419.49 397.2L424.2 398.49L428.9 399.75L433.61 400.99L438.31 402.19L443.02 403.36L447.72 404.51L452.42 405.62L457.13 406.72L461.83 407.78L466.54 408.82L471.24 409.83L475.95 410.82L480.65 411.79L485.36 412.73L490.06 413.65L494.77 414.55L499.47 415.43L504.18 416.28L508.88 417.12L513.59 417.93L518.29 418.73L523 419.5L527.7 420.26L532.41 421L537.11 421.72L541.82 422.42L546.52 423.11L551.23 423.78L555.93 424.44L560.64 425.07L565.34 425.7L570.05 426.31L574.75 426.9L579.46 427.48L584.16 428.05L588.87 428.6L593.57 429.14L598.28 429.66L602.98 430.17L607.69 430.68L612.39 431.16L617.1 431.64L621.8 432.11L626.51 432.56L631.21 433L635.92 433.44L640.62 433.86L645.33 434.27L650.03 434.67L654.74 435.07L659.44 435.45" fill="none" stroke="#8ec8ff" stroke-width="5"/>
+<circle cx="102" cy="451" r="7.5" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="236" cy="312" r="7.5" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="370" cy="381.5" r="7.5" fill="#8ec8ff" stroke="#101925" stroke-width="2"/>
+<circle cx="504" cy="416.25" r="7.5" fill="#8ec8ff" stroke="#101925" stroke-width="2"/>
+<circle cx="638" cy="433.62" r="7.5" fill="#8ec8ff" stroke="#101925" stroke-width="2"/>
+</g>
+</svg>
