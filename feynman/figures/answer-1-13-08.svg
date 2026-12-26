@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="492" viewBox="0 0 720 492" role="img" aria-labelledby="title description">
+<title id="title">Energy curves between the spring turning points</title>
+<desc id="description">Two parabolas cross twice. The spring potential opens upward and the kinetic energy opens downward. At either turning point only potential energy remains. The kinetic energy is greatest at the center.</desc>
+<rect x="1" y="1" width="718" height="490" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="46" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="665">How the spring shares its energy</text>
+<text x="117" y="101" fill="#b5c8df" font-size="24" text-anchor="start" font-weight="550">Energy (J)</text>
+<text x="639" y="101" fill="#8ec8ff" font-size="25" text-anchor="end" font-weight="550">Total</text>
+<path d="M128 141L644 141" fill="none" stroke="#8ec8ff" stroke-width="4"/>
+<text x="109" y="150" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">5.184</text>
+<path d="M128 259L644 259" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="109" y="268" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">2.592</text>
+<path d="M128 377L644 377" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="109" y="386" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0</text>
+<path d="M128 141L128 377" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="128" y="418" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">−0.240</text>
+<path d="M386 141L386 377" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="386" y="418" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M644 141L644 377" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="644" y="418" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">+0.240</text>
+<path d="M128 141Q386 613 644 141" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M128 377Q386 -95 644 377" fill="none" stroke="#ffbe78" stroke-width="5" stroke-dasharray="14 8"/>
+<circle cx="128" cy="141" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="128" cy="377" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="644" cy="141" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="644" cy="377" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="203.57" cy="259" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="568.43" cy="259" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="318" y="238" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">Kinetic</text>
+<text x="451" y="306" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">Potential</text>
+<text x="386" y="466" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Displacement (m)</text>
+</g>
+</svg>
