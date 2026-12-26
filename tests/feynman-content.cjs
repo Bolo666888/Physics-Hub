@@ -195,6 +195,7 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
     const answers = bundle(key, 'answers');
     solutionDisplays += (JSON.stringify(answers).match(/fl-display/g) || []).length;
     const questions = practice.questions;
+    const prompts = new Map();
     const explanations = new Map();
     const scoringGuides = new Map();
     assert.equal(questions.length, entry.mcq + entry.frq + Number(!!entry.bonus), key);
@@ -206,6 +207,10 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         i < entry.mcq + entry.frq ? 'FRQ-' + String(i + 1 - entry.mcq).padStart(2,'0') : 'Extension';
       assert.equal(q.id, expected, id);
       assert(q.prompt && !q.answer && !q.why && !q.review && !q.guide, id);
+      const prompt = q.prompt.trim().replace(/\s+/g, ' ');
+      assert(prompt, id + ' missing prompt');
+      assert(!prompts.has(prompt), id + ' repeats the question from ' + prompts.get(prompt));
+      prompts.set(prompt, id);
       assert(topics.has(q.section), id + ' needs a numbered lesson in the same chapter');
       const solution = answers[q.id];
       assert(solution?.why?.trim(), id);
@@ -217,6 +222,11 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
       assert.doesNotMatch(solution.why, /[:=;]\s*<\/p>\s*$/, id + ' has an unfinished explanation');
       if (multiple) {
         mcq++;
+        // Imported question pairs used the first answer as the next stem.
+        // Allow shared equations and givens in independently posed problems.
+        assert.doesNotMatch(prompt,
+          /Which (?:reasoning test best follows from this claim|conclusion or test follows from this statement)/i,
+          id + ' restates an answer in a stock follow-up prompt');
         assert.equal(q.choices.length, 4, id);
         const choices = q.choices.map(s => s.replace(/<[^>]*>/g, '').trim());
         assert(choices.every(Boolean), id);
