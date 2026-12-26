@@ -74,6 +74,17 @@ Feynman.add('1-13', 'lessons', [
     "heading": "Concept check 1",
     "kind": "check",
     "answer": "<p><b>Answer:</b> At every instant the gravitational force is radial and the velocity is tangential, so <b><i>F</i></b><i>·</i><b><i>v</i></b><i>=0</i>. Its speed and kinetic energy remain constant even though its velocity direction changes.</p>"
+   },
+   {
+    "heading": "Worked Example · Is the speed enough to stay on the track?",
+    "kind": "example",
+    "body": "<p>A small sliding block starts from rest and enters the inside of a vertical circular loop of radius <span class=\"fl-inline\">R</span> on a fixed, smooth track. The track can push the block inward but cannot pull it. How high above the bottom must the starting point be for the block just to maintain contact through the top?</p><p><b>Solution.</b> At the top, take inward to be downward. Weight and the normal force both point inward. The required acceleration is <span class=\"fl-inline\">v_{\\rm top}^2/R</span>.</p><span class=\"fl-display\">mg+N=\\frac{mv_{\\rm top}^2}{R},\\qquad N\\ge0</span><p>The smallest admissible speed at the top obeys <span class=\"fl-inline\">v_{\\rm top}^2=gR</span>. The track does no work. Use energy conservation from release height <span class=\"fl-inline\">H</span> to the top at height <span class=\"fl-inline\">2R</span>.</p><span class=\"fl-display\">mgH=2mgR+\\tfrac12m v_{\\rm top}^2,\\qquad H_{\\min}=\\frac52 R</span><p>The block moves faster below the top and the inward component of weight is smaller there, so those points require a larger positive reaction. The top sets the limiting condition.</p>"
+   },
+   {
+    "heading": "Self-check · An energy answer with an impossible contact force",
+    "kind": "check",
+    "body": "<p>Suppose the same block starts at <span class=\"fl-inline\">H=2.20R</span>. Energy conservation along the track predicts a positive kinetic energy at the top. Does it reach the top while following the track?</p>",
+    "answer": "<p>At that height the assumed motion would give <span class=\"fl-inline\">v_{\\rm top}^2=2g(2.20R-2R)=0.40gR</span>. The required normal force would then be</p><span class=\"fl-display\">N=m(0.40g-g)=-0.60mg.</span><p>The track cannot exert that outward pull, so the block loses contact before reaching the top. The energy equation still holds during the subsequent free motion, but the circular constraint no longer applies.</p>"
    }
   ]
  },
@@ -340,6 +351,17 @@ Feynman.add('1-13', 'lessons', [
     "body": "<p>The exterior point-mass result requires spherical symmetry, not uniform density. Any set of concentric spherical shells can have different densities and still act externally like their total mass at the center. The interior zero-field result, however, applies to the cavity inside an individual uniform spherical shell. Inside a solid sphere, inner mass remains and the field is generally nonzero away from the center.</p><p>The theorem is Newtonian. In general relativity, a spherical exterior vacuum spacetime has an analogous powerful result, but the concepts and equations differ. For the weak, slowly varying fields treated here, Newtonian energy and potential are exceptionally accurate and far simpler.</p>",
     "heading": "What the shell theorem does and does not say",
     "major": true
+   },
+   {
+    "heading": "Worked Example · Compare two straight tunnels in a uniform sphere",
+    "kind": "example",
+    "body": "<p>Take the same nonrotating uniform sphere and a frictionless straight guide along a chord whose midpoint is distance <span class=\"fl-inline\">b&lt;R</span> from the center. Neglect the mass removed for the tunnel. If a particle starts at rest at one surface endpoint, how long does it take to reach the other relative to a diameter tunnel?</p><p><b>Solution.</b> Measure <span class=\"fl-inline\">s</span> along the chord from its midpoint. Resolve the radius vector as <span class=\"fl-inline\">\\mathbf r=\\mathbf b+s\\hat{\\mathbf t}</span>, where <span class=\"fl-inline\">\\mathbf b\\cdot\\hat{\\mathbf t}=0</span>. The guide balances the perpendicular part of gravity. Project the linear interior field along the guide.</p><span class=\"fl-display\">\\ddot s=-\\frac{GM}{R^3}\\mathbf r\\cdot\\hat{\\mathbf t}=-\\frac{GM}{R^3}s</span><p>The endpoint is at <span class=\"fl-inline\">s_0=\\sqrt{R^2-b^2}</span>. With zero initial velocity,</p><span class=\"fl-display\">s(t)=s_0\\cos(\\omega t),\\qquad \\omega=\\sqrt{GM/R^3}.</span><p>Reaching <span class=\"fl-inline\">-s_0</span> takes <span class=\"fl-inline\">\\pi/\\omega</span>, half a period, for every such chord. A shorter path comes with a smaller maximum speed. The equality depends on the linear field of uniform density.</p>"
+   },
+   {
+    "heading": "Self-check · Compare maximum speeds on two chords",
+    "kind": "check",
+    "body": "<p>For <span class=\"fl-inline\">b=\\sqrt3R/2</span>, what fraction of the diameter tunnel’s maximum speed does the particle reach? What fraction of the diameter tunnel’s maximum kinetic energy does it attain for the same mass?</p>",
+    "answer": "<p>The half-chord length is <span class=\"fl-inline\">s_0=R/2</span>. The angular frequency is the same as for the diameter, and the maximum speed is <span class=\"fl-inline\">\\omega s_0</span>.</p><span class=\"fl-display\">\\frac{v_{\\max,\\rm chord}}{v_{\\max,\\rm diameter}}=\\frac12,\\qquad \\frac{K_{\\max,\\rm chord}}{K_{\\max,\\rm diameter}}=\\frac14</span><p>The chord’s midpoint is its closest approach to the center. The smaller potential drop explains the smaller kinetic energy despite equal transit times.</p>"
    }
   ]
  },
