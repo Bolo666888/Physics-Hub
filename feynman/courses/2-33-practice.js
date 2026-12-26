@@ -415,7 +415,7 @@ Feynman.add('2-33', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">R_s=\\operatorname{Re}r_s</span>.",
     "<span class=\"fl-inline\">R_s=|r_s|</span>.",
-    "<i>R<sub>s</sub>=|r<sub>s</sub>|<sup>2</sup></i>.",
+    "<span class=\"fl-inline\">R_s=\\lvert r_s\\rvert^2</span>",
     "<span class=\"fl-inline\">R_s=(\\operatorname{Im}r_s)^2</span>."
    ],
    "section": "4"
@@ -435,10 +435,10 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>For propagating waves in two lossless nonmagnetic media, which factor multiplies <span class=\"fl-inline\">|t|^2</span> to give the transmitted power fraction when <span class=\"fl-inline\">t</span> is the ratio of full electric amplitudes?</p>",
+   "prompt": "<p>Light enters medium 2 from medium 1 at angles <span class=\"fl-inline\">\\theta_i,\\theta_t</span> measured from the normal. In lossless nonmagnetic media of indices <span class=\"fl-inline\">n_1,n_2</span> with propagating waves on both sides, which factor multiplies <span class=\"fl-inline\">|t|^2</span> to give the transmitted normal power fraction for a ratio <span class=\"fl-inline\">t</span> of full electric amplitudes?</p>",
    "choices": [
     "<span class=\"fl-inline\">n_1\\cos\\theta_i/(n_2\\cos\\theta_t)</span>.",
-    "<i>n<sub>2</sub>cosθ<sub>t</sub>/(n<sub>1</sub>cosθ<sub>i</sub>)</i>.",
+    "<span class=\"fl-inline\">\\dfrac{n_2\\cos\\theta_t}{n_1\\cos\\theta_i}</span>",
     "<span class=\"fl-inline\">n_2/n_1</span> at every angle.",
     "<span class=\"fl-inline\">\\cos\\theta_i/\\cos\\theta_t</span> with no index factor."
    ],
@@ -500,7 +500,7 @@ Feynman.add('2-33', 'practice', {
     "<span class=\"fl-inline\">R=r^2</span> for every complex <span class=\"fl-inline\">r</span>.",
     "<span class=\"fl-inline\">R=\\operatorname{Re}r</span>.",
     "<span class=\"fl-inline\">R=|1+r|^2</span>.",
-    "<i>R=|r|<sup>2</sup></i>."
+    "<span class=\"fl-inline\">R=\\lvert r\\rvert^2</span>"
    ],
    "section": "5"
   },

@@ -342,42 +342,82 @@ Feynman.add('2-33', 'answers', {
  "MCQ-35": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Both waves are in the incident medium and make the same angle to the normal. Their admittance and angle factors cancel in the ratio of normal flux magnitudes. Only the absolute square of the electric amplitude ratio remains.</p>"
+  "why": "<p>Both waves are in the incident medium and make the same angle to the normal. Their admittance and angle factors cancel in the ratio of normal flux magnitudes. Only the absolute square of the electric amplitude ratio remains.</p>",
+  "other": {
+   "A": "<p>A purely imaginary amplitude still reflects power. The real part alone can vanish or be negative.</p>",
+   "B": "<p>This is the ratio of the electric-field magnitudes. The mean power of a plane wave scales quadratically with its amplitude.</p>",
+   "D": "<p>This would assign zero reflection to every real amplitude, including an ordinary reflection between transparent media.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 21,
-  "why": "<p>At normal incidence <span class=\"fl-inline\">\\hat{\\mathbf k}</span> reverses on reflection, so the reflected p unit vector reverses. Multiplying the signed coefficient by this reversed vector gives the same physical reflection law as for the fixed s direction. Both yield the same <span class=\"fl-inline\">R</span>.</p>"
+  "why": "<p>At normal incidence <span class=\"fl-inline\">\\hat{\\mathbf k}</span> reverses on reflection, so the reflected p unit vector reverses. Multiplying the signed coefficient by this reversed vector gives the same physical reflection law as for the fixed s direction. Both yield the same <span class=\"fl-inline\">R</span>.</p>",
+  "other": {
+   "A": "<p>The normal-incidence plane has no preferred transverse axis in this isotropic setup. Both linear polarizations must give the same power fraction.</p>",
+   "B": "<p>A stationary interface returns the same frequency for both polarizations. The sign here comes from the chosen vector directions.</p>",
+   "D": "<p>Reversing a unit vector in the reflected basis changes the coefficient used to describe a field. It has no effect on the material impedance.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 22,
-  "why": "<p>Divide the transmitted normal flux <span class=\"fl-inline\">n_2|E_t|^2\\cos\\theta_t/(2Z_0)</span> by the incident one with <span class=\"fl-inline\">n_1,\\theta_i</span>. Here <span class=\"fl-inline\">Z_0</span> is the vacuum impedance. Cancellation gives the required admittance and projection ratio.</p>"
+  "why": "<p>Divide the transmitted normal flux <span class=\"fl-inline\">n_2|E_t|^2\\cos\\theta_t/(2Z_0)</span> by the incident one with <span class=\"fl-inline\">n_1,\\theta_i</span>. Here <span class=\"fl-inline\">Z_0</span> is the vacuum impedance. Cancellation gives the required admittance and projection ratio.</p>",
+  "other": {
+   "A": "<p>This is the reciprocal projection and admittance ratio. Transmission compares the outgoing normal flux to the incoming one in that order.</p>",
+   "C": "<p>The index ratio suffices at normal incidence. At oblique incidence the two beams usually cross a unit surface at different angles.</p>",
+   "D": "<p>Even at normal incidence, where both cosines equal one, the magnetic amplitudes per unit electric field depend on the two indices.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 23,
-  "why": "<p>With no absorbing sheet, the flux just inside is still the incident flux minus the reflected flux. It decreases with depth as energy is dissipated. Over a finite layer the appropriate accounting is <span class=\"fl-inline\">R+T_{\\rm out}+A=1</span>, where <span class=\"fl-inline\">A</span> is the absorbed fraction within it.</p>"
+  "why": "<p>With no absorbing sheet, the flux just inside is still the incident flux minus the reflected flux. It decreases with depth as energy is dissipated. Over a finite layer the appropriate accounting is <span class=\"fl-inline\">R+T_{\\rm out}+A=1</span>, where <span class=\"fl-inline\">A</span> is the absorbed fraction within it.</p>",
+  "other": {
+   "A": "<p>Flux decreases with depth by the power deposited per area in the intervening material. Equal fluxes would imply zero net absorption there.</p>",
+   "B": "<p>Loss permits both a real and an imaginary part of the reflected amplitude. Their relative sizes depend on the optical constants.</p>",
+   "C": "<p>The time-averaged Poynting vector remains well defined. Its divergence measures how much energy the material receives from the field.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>The ratio of reflected to incident normal flux magnitudes is <span class=\"fl-inline\">|r|^2=(-0.30)^2=0.090</span>. This is nine percent. The phase reversal affects interference with other fields.</p>"
+  "why": "<p>The ratio of reflected to incident normal flux magnitudes is <span class=\"fl-inline\">|r|^2=(-0.30)^2=0.090</span>. This is nine percent. The phase reversal affects interference with other fields.</p>",
+  "other": {
+   "A": "<p>The minus sign shifts the reflected field phase by half a cycle. The reflected fraction is a nonnegative power ratio.</p>",
+   "B": "<p>This is the field magnitude ratio. Squaring <span class=\"fl-inline\">0.30</span> gives the smaller power fraction.</p>",
+   "D": "<p>Subtracting an amplitude magnitude from one is not an energy balance. The incoming fraction left after reflection would be <span class=\"fl-inline\">1-0.09</span>.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 24,
-  "why": "<p>At <span class=\"fl-inline\">\\theta_B</span> the reflected p amplitude is zero. The s coefficient remains nonzero for distinct indices, so the reflected electric field points perpendicular to the incidence plane. Pure p input alone would leave no reflected beam in this idealization.</p>"
+  "why": "<p>At <span class=\"fl-inline\">\\theta_B</span> the reflected p amplitude is zero. The s coefficient remains nonzero for distinct indices, so the reflected electric field points perpendicular to the incidence plane. Pure p input alone would leave no reflected beam in this idealization.</p>",
+  "other": {
+   "B": "<p>The p component is exactly the one suppressed in reflection at this angle. The incident s component still reflects.</p>",
+   "C": "<p>Circular polarization requires two orthogonal components with a relative quarter-cycle phase. Only one component survives reflection here.</p>",
+   "D": "<p>A preserved ratio would require equal power reflection factors. The p factor vanishes while the s factor remains positive.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "C",
   "page": 25,
-  "why": "<p>A graded antireflection coating can transform the optical admittance gradually. A discrete thin film achieves a related effect by combining reflections with carefully chosen relative phases. Both approaches alter the wave matching at the entrance.</p>"
+  "why": "<p>A graded antireflection coating can transform the optical admittance gradually. A discrete thin film achieves a related effect by combining reflections with carefully chosen relative phases. Both approaches alter the wave matching at the entrance.</p>",
+  "other": {
+   "A": "<p>A stop reduces the amount of light reaching the interface. It leaves that interface's optical matching unchanged.</p>",
+   "B": "<p>A mirror optimized for return is designed to reinforce the reflected wave at the operating wavelength.</p>",
+   "D": "<p>A downstream analyzer selects light for detection after reflection. It cannot change how much power the original surface reflects in this setup.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>The incident and reflected waves share the same propagation medium. The power fraction is therefore <span class=\"fl-inline\">r r^*=(\\operatorname{Re}r)^2+(\\operatorname{Im}r)^2</span>. Simply squaring <span class=\"fl-inline\">r</span> can produce a complex number.</p>"
+  "why": "<p>The incident and reflected waves share the same propagation medium. The power fraction is therefore <span class=\"fl-inline\">r r^*=(\\operatorname{Re}r)^2+(\\operatorname{Im}r)^2</span>. Simply squaring <span class=\"fl-inline\">r</span> can produce a complex number.</p>",
+  "other": {
+   "A": "<p>For example, <span class=\"fl-inline\">r=i/2</span> would give a negative ordinary square. Power requires a product with the complex conjugate.</p>",
+   "B": "<p>This retains only the component in phase with the incident wave and discards the quadrature contribution to power.</p>",
+   "C": "<p>This combines incident and reflected amplitudes at the surface. It describes a local field enhancement for a common basis.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "B",
