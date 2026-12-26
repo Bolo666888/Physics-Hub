@@ -15,7 +15,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>In electrostatics, charge density is time independent and the electric field has zero circulation:</p><span class=\"fl-display\">\\frac{\\partial \\rho }{\\partial  t}=0,\\quad \\nabla \\times\\mathbf E=\\mathbf 0,\\quad \\oint_C\\mathbf E\\cdot  d\\boldsymbol\\ell=0</span><p>These conditions allow a single-valued scalar potential in an ordinary simply connected region.</p><p>Faraday's law is ∇ <i>×</i> <b><i>E</i></b> <i>=-∂</i> <b><i>B</i></b> <i>/∂ t</i>. Setting the magnetic time derivative to zero gives curl-free <b><i>E</i></b>. Stokes' theorem then converts zero curl into zero circulation for every contractible closed path, so the work per unit charge depends only on endpoints.</p>",
+    "body": "<p>Two statements enter the electrostatic approximation. The source charge density is stationary, and the magnetic flux through each fixed loop is time independent. Faraday's law connects the second statement to the electric field.</p><span class=\"fl-display\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B,\\qquad \\oint_C\\mathbf E\\cdot d\\boldsymbol\\ell=-\\frac{d\\Phi_B}{dt}</span><p>For electrostatics this gives</p><span class=\"fl-display\">\\frac{\\partial \\rho }{\\partial  t}=0,\\quad \\nabla \\times\\mathbf E=\\mathbf 0,\\quad \\oint_C\\mathbf E\\cdot  d\\boldsymbol\\ell=0</span><p>A smooth curl-free field in a simply connected domain has zero circulation by Stokes' theorem. More generally one must check loops around any excluded regions as well. A time-independent charge density alone cannot rule out a changing flux in such a region.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -38,7 +38,13 @@ Feynman.add('2-04', 'lessons', [
     "body": "<p>A stationary wire loop encloses a region in which magnetic flux increases steadily. A voltmeter’s leads can run along either side of that region. Must both routes give the same reading even if the charge density on the apparatus is steady?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>No. The two lead routes together enclose a loop. The circulation around it is the negative rate of change of the magnetic flux. A steady rate of change gives a steady, nonzero circulation. The readings can differ by that induced voltage even with steady charge density. Checking the time dependence of the magnetic field is essential before assigning a path-independent potential.</p>"
+    "answer": "<p>The routes can disagree. Assign each path a reading <span class=\"fl-inline\">V_i=-\\int_{A\\to B,i}\\mathbf E\\cdot d\\boldsymbol\\ell</span>. Orient the comparison loop along path 1 and back along path 2. Its positive normal is set by the right-hand rule. Faraday's law gives</p><span class=\"fl-display\">V_1-V_2=-\\oint_C\\mathbf E\\cdot d\\boldsymbol\\ell=\\frac{d\\Phi_B}{dt}.</span><p>A flux growing by <span class=\"fl-inline\">2.0\\,\\mathrm{mWb}</span> in <span class=\"fl-inline\">4.0\\,\\mathrm{ms}</span> at a constant rate produces <span class=\"fl-inline\">V_1-V_2=+0.50\\,\\mathrm V</span> with that orientation. Reversing the comparison reverses the sign. A steady charge distribution does not remove induction.</p>"
+   },
+   {
+    "heading": "Self-check · Can a steady field circulate?",
+    "kind": "check",
+    "body": "<p>A long ideal solenoid has changing flux <span class=\"fl-inline\">\\Phi_B(t)=\\Phi_0+bt</span> during an interval. Outside it, the magnetic field is negligible. At fixed radius <span class=\"fl-inline\">r</span> outside, what is the average tangential electric field around a circle linking the solenoid? Could a single-valued scalar potential describe this electric field all the way around the circle?</p>",
+    "answer": "<p>Choose a positive traversal consistent with the signed flux. Divide Faraday's law by the circumference.</p><span class=\"fl-display\">2\\pi r\\,\\overline E_\\phi=-b,\\qquad \\overline E_\\phi=-\\frac{b}{2\\pi r}</span><p>For constant <span class=\"fl-inline\">b</span> this mean field is steady. For <span class=\"fl-inline\">b\\ne0</span> its circulation prevents a single-valued scalar potential around the entire loop. A small loop that does not link the changing flux can still have zero circulation.</p>"
    }
   ]
  },
@@ -112,7 +118,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Potential difference and source potential are</p><span class=\"fl-display\">\\phi (B)-\\phi (A)=-\\int_A^B\\mathbf E\\cdot  d\\boldsymbol\\ell,\\quad \\phi (\\mathbf r)=\\frac1{4\\pi\\epsilon_0}\\int\\frac{\\rho (\\mathbf r')}{|\\mathbf r-\\mathbf r'|}\\,d^3r'</span><p>For a charge <i>q</i>, <i>U=qφ</i> and <i>Δ U=-W<sub>field</sub></i>.</p><p>Move a positive unit test charge quasistatically. The external work per unit charge is <i>-∫</i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>, which defines the potential rise. Setting <i>φ→0</i> at infinity is convenient for localized sources, but only differences are physical and another additive constant is allowed.</p>",
+    "body": "<p>The potential rise from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span> is the work per unit charge supplied by an external agent in a quasistatic transfer, when the only other force is electric. The field does the opposite work. For a localized charge distribution in vacuum with the zero at infinity, the second expression below adds the potentials of source elements <span class=\"fl-inline\">dq=\\rho(\\mathbf r')\\,d^3r'</span>.</p><span class=\"fl-display\">\\phi (B)-\\phi (A)=-\\int_A^B\\mathbf E\\cdot  d\\boldsymbol\\ell,\\quad \\phi (\\mathbf r)=\\frac1{4\\pi\\epsilon_0}\\int\\frac{\\rho (\\mathbf r')}{|\\mathbf r-\\mathbf r'|}\\,d^3r'</span><p>Here <span class=\"fl-inline\">\\mathbf r'</span> runs over the sources and <span class=\"fl-inline\">\\mathbf r</span> denotes the observation point. The source potential is independent of the small probe charge <span class=\"fl-inline\">q</span>. The energy change of the probe does depend on its sign.</p><span class=\"fl-display\">\\Delta U=q[\\phi(B)-\\phi(A)]=-W_{\\rm field}</span><p>Changing both readings by a common constant leaves <span class=\"fl-inline\">\\Delta U</span> unchanged. For a source extending to infinity, check convergence before choosing an infinite reference point.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -135,7 +141,12 @@ Feynman.add('2-04', 'lessons', [
     "body": "<p>A meter reads zero potential at the midpoint between two opposite point charges of equal magnitude, with zero chosen at infinity. If a positive test charge is released at that point, will it remain there?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>No. Equal distances make the two signed contributions to the potential cancel. The fields at that point point the same way, from the positive source toward the negative one. A small displacement that way lowers the test charge’s potential energy. Its local acceleration depends on the slope of the potential, which is nonzero.</p>"
+    "answer": "<p>Place <span class=\"fl-inline\">+Q</span> at <span class=\"fl-inline\">x=-a</span> and <span class=\"fl-inline\">-Q</span> at <span class=\"fl-inline\">x=a</span>. At <span class=\"fl-inline\">x=0</span> their potentials cancel, but both electric fields point to the right.</p><span class=\"fl-display\">\\phi(0)=\\frac{kQ}a-\\frac{kQ}a=0,\\qquad E_x(0)=\\frac{2kQ}{a^2}.</span><p>A positive probe <span class=\"fl-inline\">q</span> of mass <span class=\"fl-inline\">m</span> starts with acceleration <span class=\"fl-inline\">2kqQ/(ma^2)</span> toward the negative source. For a small displacement in that direction its potential energy decreases. Zero potential is a reference value. Equilibrium requires the gradient to vanish.</p>"
+   },
+   {
+    "heading": "Worked Example · Where the field cancels while the potential remains",
+    "kind": "example",
+    "body": "<p>Place charges <span class=\"fl-inline\">+Q</span> at <span class=\"fl-inline\">x=0</span> and <span class=\"fl-inline\">+4Q</span> at <span class=\"fl-inline\">x=3a</span>. Between them, where can a test charge have zero electric force? Find the potential there relative to infinity, with <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>.</p><p><b>Solution.</b> On the segment <span class=\"fl-inline\">0&lt;x&lt;3a</span>, the fields point in opposite directions. Equate magnitudes using the two positive distances.</p><span class=\"fl-display\">\\frac{kQ}{x^2}=\\frac{4kQ}{(3a-x)^2}</span><span class=\"fl-display\">3a-x=2x,\\qquad x=a</span><p>The zero lies closer to the weaker charge. The two contributions to the potential have the same sign, giving</p><span class=\"fl-display\">\\phi(a)=\\frac{kQ}{a}+\\frac{4kQ}{2a}=\\frac{3kQ}{a}.</span><p>One can choose this point as a new potential zero. Subtracting <span class=\"fl-inline\">3kQ/a</span> everywhere does not move the force balance.</p>"
    }
   ]
  },
