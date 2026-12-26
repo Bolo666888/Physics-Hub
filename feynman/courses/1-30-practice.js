@@ -123,12 +123,12 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>For normal incidence, principal grating orders satisfy</p>",
+   "prompt": "<p>A grating of groove spacing <span class=\"fl-inline\">d</span> is illuminated normally. For angles <span class=\"fl-inline\">\\theta</span> from the normal and integer order <span class=\"fl-inline\">m</span>, which equation locates principal maxima?</p>",
    "choices": [
-    "<i>Ndsinθ=λ</i>",
-    "<i>dcosθ=mλ</i>",
-    "<i>dsinθ=mλ</i>",
-    "<i>d=mλsin<sup>2</sup>θ</i>"
+    "<span class=\"fl-inline\">Nd\\sin\\theta=\\lambda</span>",
+    "<span class=\"fl-inline\">d\\cos\\theta=m\\lambda</span>",
+    "<span class=\"fl-inline\">d\\sin\\theta=m\\lambda</span>",
+    "<span class=\"fl-inline\">d=m\\lambda\\sin^2\\theta</span>"
    ],
    "section": "2"
   },
@@ -137,10 +137,10 @@ Feynman.add('1-30', 'practice', {
    "page": 6,
    "prompt": "<p>A grating has <i>500</i> lines per millimetre. Its spacing is</p>",
    "choices": [
-    "<i>500 μ m</i>",
-    "<i>0.500 μ m</i>",
-    "<i>5.00 μ m</i>",
-    "<i>2.00 μ m</i>"
+    "<span class=\"fl-inline\">500\\,\\mu\\mathrm m</span>",
+    "<span class=\"fl-inline\">0.500\\,\\mu\\mathrm m</span>",
+    "<span class=\"fl-inline\">5.00\\,\\mu\\mathrm m</span>",
+    "<span class=\"fl-inline\">2.00\\,\\mu\\mathrm m</span>"
    ],
    "section": "2"
   },
@@ -159,11 +159,11 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>In first order from a normally illuminated grating, which visible color appears farther from the zero order?</p>",
+   "prompt": "<p>A normally illuminated grating has propagating first orders throughout the visible spectrum. Which color lies farther from the zero order in the same first-order spectrum?</p>",
    "choices": [
     "Violet, because it has the lowest frequency",
     "Blue, because all gratings reverse wavelength order",
-    "Red, because its longer wavelength requires larger <i>|sinθ|</i>",
+    "Red, because its longer wavelength requires a larger <span class=\"fl-inline\">|\\sin\\theta|</span>",
     "All colors have the same first-order angle"
    ],
    "section": "2"
@@ -195,12 +195,12 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>Using <i>d(sinθ<sub>out</sub>-sinθ<sub>in</sub>)=mλ</i>, let <i>d=2.0 μ m</i>, <i>λ=0.60 μ m</i>, <i>θ<sub>in</sub>=0</i>, and <i>m=1</i>. Then <i>θ<sub>out</sub></i> is closest to</p>",
+   "prompt": "<p>Use <span class=\"fl-inline\">d(\\sin\\theta_{\\rm out}-\\sin\\theta_{\\rm in})=m\\lambda</span> with <span class=\"fl-inline\">d=2.0\\,\\mu\\mathrm m</span>, <span class=\"fl-inline\">\\lambda=0.60\\,\\mu\\mathrm m</span>, <span class=\"fl-inline\">\\theta_{\\rm in}=0</span> and <span class=\"fl-inline\">m=1</span>. Which angle is closest to <span class=\"fl-inline\">\\theta_{\\rm out}</span>?</p>",
    "choices": [
-    "<i>8.63°</i>",
-    "<i>30.0°</i>",
-    "<i>36.9°</i>",
-    "<i>17.5°</i>"
+    "<span class=\"fl-inline\">8.63^\\circ</span>",
+    "<span class=\"fl-inline\">30.0^\\circ</span>",
+    "<span class=\"fl-inline\">36.9^\\circ</span>",
+    "<span class=\"fl-inline\">17.5^\\circ</span>"
    ],
    "section": "2"
   },
@@ -219,10 +219,10 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-19",
    "page": 7,
-   "prompt": "<p>Why may <i>600 nm</i> first order overlap <i>300 nm</i> second order?</p>",
+   "prompt": "<p>Why can <span class=\"fl-inline\">600\\,\\mathrm{nm}</span> light in first order overlap <span class=\"fl-inline\">300\\,\\mathrm{nm}</span> light in second order from the same grating?</p>",
    "choices": [
     "Their frequencies are equal.",
-    "The products <i>mλ</i> are equal.",
+    "The products <span class=\"fl-inline\">m\\lambda</span> are equal.",
     "The groove spacing changes between photons.",
     "Second order is always at zero angle."
    ],
@@ -243,12 +243,12 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>An ideal grating with <i>N</i> illuminated lines used in order <i>m</i> has Rayleigh resolving power</p>",
+   "prompt": "<p>What is the ideal Rayleigh resolving power of a uniformly illuminated grating with <span class=\"fl-inline\">N</span> illuminated grooves in nonzero order <span class=\"fl-inline\">m</span>?</p>",
    "choices": [
-    "<i>R=mN</i>",
-    "<i>R=m/N</i>",
-    "<i>R=N/m<sup>2</sup></i>",
-    "<i>R=λ m/N</i>"
+    "<span class=\"fl-inline\">R=|m|N</span>",
+    "<span class=\"fl-inline\">R=|m|/N</span>",
+    "<span class=\"fl-inline\">R=N/m^2</span>",
+    "<span class=\"fl-inline\">R=\\lambda|m|/N</span>"
    ],
    "section": "3"
   },

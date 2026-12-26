@@ -102,7 +102,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Integer-wavelength adjacent-groove differences make all grooves radiate in phase.</p><p><b>Diagnostic note.</b> The zero order is <i>m=0</i>, and nonzero orders require a physically allowed sine.</p>",
+  "why": "<p>With normal illumination, neighboring grooves start in phase. The outgoing path difference along a direction <span class=\"fl-inline\">\\theta</span> from the normal is <span class=\"fl-inline\">d\\sin\\theta</span>. An integer number of wavelengths preserves alignment.</p><span class=\"fl-display\">\\frac{2\\pi}{\\lambda}d\\sin\\theta=2\\pi m,</span><span class=\"fl-display\">d\\sin\\theta=m\\lambda.</span><p>The central order has <span class=\"fl-inline\">m=0</span>. A propagating order requires <span class=\"fl-inline\">|m|\\lambda\\le d</span>, since <span class=\"fl-inline\">|\\sin\\theta|</span> cannot exceed one.</p>",
   "other": {
    "A": "<p>This resembles a first-zero condition based on total aperture, not the repeated principal orders.</p>",
    "B": "<p>With angles from the normal, adjacent path difference uses sine.</p>",
@@ -112,10 +112,10 @@ Feynman.add('1-30', 'answers', {
  "MCQ-12": {
   "answer": "D",
   "page": 9,
-  "why": "<p><i>d=(1.00 mm)/500=0.00200 mm=2.00 μ m</i>.</p><p><b>Diagnostic note.</b> Line density is reciprocal spacing; convert units after taking the reciprocal.</p>",
+  "why": "<p>The line density counts how many equal periods fit into a unit length. Its reciprocal is the grating period.</p><span class=\"fl-display\">d=\\frac{1\\,\\mathrm{mm}}{500}=0.00200\\,\\mathrm{mm}.</span><p>Since one millimeter contains <span class=\"fl-inline\">1000</span> micrometers, the groove spacing is <span class=\"fl-inline\">2.00\\,\\mu\\mathrm m</span>. Multiplying this by <span class=\"fl-inline\">500</span> recovers one millimeter.</p>",
   "other": {
    "A": "<p>This confuses the line density number with a distance.</p>",
-   "B": "<p>It is smaller by a factor of four.</p>",
+   "B": "<p>This spacing would fit <span class=\"fl-inline\">2000</span> periods in one millimeter, four times the given density.</p>",
    "C": "<p>It corresponds to only <i>200</i> lines per millimetre.</p>"
   }
  },
@@ -132,17 +132,17 @@ Feynman.add('1-30', 'answers', {
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>With fixed <i>m,d</i>, <i>|sinθ|=|m|λ/d</i>; longer red wavelength gives larger angle.</p><p><b>Diagnostic note.</b> Order sign chooses side; wavelength controls distance from the central order.</p>",
+  "why": "<p>At fixed first order and normal incidence, <span class=\"fl-inline\">|\\sin\\theta|=\\lambda/d</span>. For example, take <span class=\"fl-inline\">d=2.00\\,\\mu\\mathrm m</span>. Red light at <span class=\"fl-inline\">650\\,\\mathrm{nm}</span> gives <span class=\"fl-inline\">|\\sin\\theta|=0.325</span> while violet at <span class=\"fl-inline\">400\\,\\mathrm{nm}</span> gives <span class=\"fl-inline\">0.200</span>.</p><p>The red angle is therefore larger in magnitude on either side of zero order. Changing the order sign changes the side of the pattern.</p>",
   "other": {
    "A": "<p>Violet has higher frequency and shorter wavelength, placing it closer to zero order.</p>",
-   "B": "<p>Gratings do not universally reverse spectral order.</p>",
+   "B": "<p>The same grating equation applies to each color. Shorter blue wavelengths give smaller first-order angles than red ones.</p>",
    "D": "<p>Wavelength dependence is exactly why gratings disperse white light.</p>"
   }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 9,
-  "why": "<p>The array factor locates orders, while one-groove scattering, polarization, and blaze weight them.</p><p><b>Diagnostic note.</b> Possible direction and efficient direction are separate questions.</p>",
+  "why": "<p>If each groove has complex angular response <span class=\"fl-inline\">g(\\theta)</span> and successive grooves differ by phase <span class=\"fl-inline\">\\phi</span>, the far-field intensity contains two factors.</p><span class=\"fl-display\">I(\\theta)\\propto |g(\\theta)|^2\\left|\\sum_{j=0}^{N-1}e^{ij\\phi}\\right|^2.</span><p>The sum gives <span class=\"fl-inline\">N^2</span> after squaring at any principal order, but the single-groove response varies with angle, groove shape and polarization. It can even suppress a geometrically allowed order.</p>",
   "other": {
    "A": "<p>All orders of one monochromatic beam share the same vacuum frequency and speed.</p>",
    "C": "<p>The geometric condition applies to every allowed order regardless of brightness.</p>",
@@ -152,7 +152,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-16": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Groove facets aim the broad element response toward a desired periodic order.</p><p><b>Diagnostic note.</b> The grating equation remains unchanged while efficiency is redistributed.</p>",
+  "why": "<p>An array of tilted reflecting facets still repeats at the grating period <span class=\"fl-inline\">d</span>. Choose the tilt so the strongest single-facet reflection points close to a desired grating direction at the design wavelength.</p><p>The array then reinforces light where each facet also sends substantial power. Other orders still obey the grating equation, but a smaller fraction of the available power may reach them.</p>",
   "other": {
    "A": "<p>Blaze does not remove the wavelength-dependent grating angles.</p>",
    "B": "<p>Illuminated groove count is determined by beam footprint, not the sawtooth purpose.</p>",
@@ -162,11 +162,11 @@ Feynman.add('1-30', 'answers', {
  "MCQ-17": {
   "answer": "D",
   "page": 10,
-  "why": "<p><i>sinθ=λ/d=0.60/2.0=0.300</i>, giving <i>17.5°</i>.</p><p><b>Diagnostic note.</b> Normal incidence makes this signed convention reduce to the standard equation.</p>",
+  "why": "<p>At normal incidence the incident sine is zero. Substitute the order and divide the wavelength by the groove spacing in matching units.</p><span class=\"fl-display\">\\sin\\theta_{\\rm out}=0+\\frac{(1)(0.60\\,\\mu\\mathrm m)}{2.0\\,\\mu\\mathrm m}=0.30.</span><p>Taking the inverse sine in degrees gives <span class=\"fl-inline\">\\theta_{\\rm out}\\simeq17.5^\\circ</span>. Using <span class=\"fl-inline\">0.30</span> itself as an angle in radians would give only the small-angle approximation.</p>",
   "other": {
    "A": "<p>Its sine is about <i>0.150</i>, half the required value.</p>",
-   "B": "<p><i>30°</i> would require ratio <i>0.500</i>.</p>",
-   "C": "<p><i>36.9°</i> corresponds to sine <i>0.600</i>.</p>"
+   "B": "<p>This angle would require <span class=\"fl-inline\">\\lambda/d=\\sin30^\\circ=0.50</span>, so a first-order wavelength of <span class=\"fl-inline\">1.0\\,\\mu\\mathrm m</span>.</p>",
+   "C": "<p>This angle has sine about <span class=\"fl-inline\">0.60</span>, twice the required ratio. It corresponds to second order for the same spacing and wavelength.</p>"
   }
  },
  "MCQ-18": {
@@ -182,7 +182,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-19": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Both have <i>mλ=600 nm</i>, so the same <i>dsinθ</i> satisfies them.</p><p><b>Diagnostic note.</b> Order overlap motivates filters or cross-dispersed instruments.</p>",
+  "why": "<p>Compare the two products that determine angle at fixed groove spacing and incidence.</p><span class=\"fl-display\">(1)(600\\,\\mathrm{nm})=(2)(300\\,\\mathrm{nm}).</span><p>The grating sends the two wavelengths in the same direction even though their frequencies differ by a factor of two. A filter or another dispersing element can separate overlapping orders.</p>",
   "other": {
    "A": "<p>The two wavelengths have different frequencies in vacuum.</p>",
    "C": "<p>Grating period is a fixed property of the device.</p>",
@@ -202,10 +202,10 @@ Feynman.add('1-30', 'answers', {
  "MCQ-21": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Rayleigh separation gives <i>R=λ/Δλ=mN</i> for an ideal uniformly illuminated grating.</p><p><b>Diagnostic note.</b> Count illuminated lines, not the manufacturer's total lines outside the beam.</p>",
+  "why": "<p>At a principal maximum of order <span class=\"fl-inline\">m</span>, a small wavelength change shifts the angle by <span class=\"fl-inline\">|\\delta\\theta|\\simeq |m|\\Delta\\lambda/(d\\cos\\theta)</span>. The nearest zero of the original line is about <span class=\"fl-inline\">\\lambda/(Nd\\cos\\theta)</span> away.</p><p>Equate these angular distances for the Rayleigh criterion, away from grazing emergence.</p><span class=\"fl-display\">|m|\\Delta\\lambda=\\frac{\\lambda}{N},</span><span class=\"fl-display\">R=\\frac{\\lambda}{\\Delta\\lambda}=|m|N.</span><p>Only the grooves inside the illuminated footprint contribute to <span class=\"fl-inline\">N</span>.</p>",
   "other": {
    "B": "<p>It predicts worse resolution from more lines.</p>",
-   "C": "<p>Order enters linearly, not as an inverse square.</p>",
+   "C": "<p>Higher order increases angular dispersion. At fixed illuminated groove count this improves ideal resolution in proportion to order magnitude.</p>",
    "D": "<p>Resolving power is dimensionless, while this expression has wavelength units.</p>"
   }
  },
