@@ -12,7 +12,7 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For <b><i>E</i></b> <i>=0</i>, dot the force equation with velocity: magnetic power is zero, so speed and <i>γ</i> remain constant. The perpendicular momentum rotates. Equating magnetic force magnitude <i>|q|v<sub>⊥</sub> B</i> with the rate <i>v<sub>⊥</sub> p<sub>⊥</sub> /R</i> gives <i>R=p<sub>⊥</sub> /(|q|B)</i>. A parallel velocity component is unchanged, producing a helix. In a uniform electric field, <i>dp<sub>∥</sub> /dt=qE</i>; at high energy, momentum remains linear in time while velocity approaches <i>c</i>.</p>",
+    "body": "<p>In a pure magnetic field the rate of change of particle energy is <span class=\"fl-inline\">q\\mathbf v\\cdot(\\mathbf v\\times\\mathbf B)=0</span>. Both the speed and <span class=\"fl-inline\">\\gamma</span> stay fixed. Resolve momentum into components along and perpendicular to the field. The parallel component remains constant, while the perpendicular component rotates at angular speed <span class=\"fl-inline\">v_\\perp/R</span>.</p><span class=\"fl-display\">\\frac{v_\\perp p_\\perp}{R}=|q|v_\\perp B,\\qquad R=\\frac{p_\\perp}{|q|B}</span><p>For <span class=\"fl-inline\">v_\\perp\\ne0</span> this gives <span class=\"fl-inline\">\\omega_c=|q|B/(\\gamma m)</span> from <span class=\"fl-inline\">p_\\perp=\\gamma mv_\\perp</span>. The sign of <span class=\"fl-inline\">q</span> fixes the sense of rotation. The parallel motion advances by <span class=\"fl-inline\">2\\pi v_\\parallel/\\omega_c</span> per turn.</p><p>In a pure uniform electric field, choose the parallel axis along <span class=\"fl-inline\">\\mathbf E</span>. The force gives <span class=\"fl-inline\">p_\\parallel(t)=p_\\parallel(0)+qEt</span> and leaves the transverse momentum unchanged. For one-dimensional motion,</p><span class=\"fl-display\">v=\\frac{pc}{\\sqrt{m^2c^2+p^2}}.</span><p>Even when momentum grows linearly, the speed approaches <span class=\"fl-inline\">c</span> and the velocity increment per second decreases.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The electric force has no <span class=\"fl-inline\">x</span> component, so the original <span class=\"fl-inline\">x</span> speed is unchanged. The squared speed is now <span class=\"fl-inline\">v_x^2+v_y^2=2v_x^2</span>. Kinetic energy has doubled. A magnetic field alone would leave the original kinetic energy unchanged even after a much larger turn.</p>"
+   },
+   {
+    "heading": "Self-check · Double the perpendicular momentum",
+    "kind": "check",
+    "body": "<p>A particle has <span class=\"fl-inline\">p=mc</span> entirely perpendicular to a uniform magnetic field. Another particle of the same mass and charge enters with <span class=\"fl-inline\">p=2mc</span>. Compare orbit radii and periods. Is the period still independent of momentum?</p>",
+    "answer": "<p>The radius doubles because <span class=\"fl-inline\">R=p/(|q|B)</span>. The period is <span class=\"fl-inline\">2\\pi\\gamma m/(|q|B)</span> and <span class=\"fl-inline\">\\gamma=\\sqrt{1+(p/mc)^2}</span>. Hence</p><span class=\"fl-display\">\\frac{T_2}{T_1}=\\frac{\\sqrt5}{\\sqrt2}\\approx1.58.</span><p>A nonrelativistic calculation replaces both <span class=\"fl-inline\">\\gamma</span> values by one. The period becomes nearly momentum independent only in that limit.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The curvature relation turns momentum into radius. For normal entry followed by a half orbit, displacement along the boundary is the diameter <i>x=2R</i>. Differentiating <i>p=|q|Bx/2</i> gives the first-order resolution relation when field and charge are known. Rays with the same <i>p</i> but nearby entrance angles trace equal-radius circles whose endpoints cluster near the same image point: direction focusing and momentum dispersion are different properties.</p>",
+    "body": "<p>For motion perpendicular to the field, <span class=\"fl-inline\">p=|q|BR</span>. Normal entry at a straight boundary gives a half-circle return with displacement <span class=\"fl-inline\">x=2R</span>. Combining the two gives <span class=\"fl-inline\">p=|q|Bx/2</span>. At fixed charge the signed first-order sensitivities are</p><span class=\"fl-display\">\\frac{dp}{p}=\\frac{dB}{B}+\\frac{dx}{x}.</span><p>A position uncertainty alone translates to the same fractional momentum uncertainty only if the field is known accurately. With independent small random errors in <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">x</span>, add the fractional variances. A common calibration error persists even when many hits determine the image position accurately.</p><p>An entrance angle <span class=\"fl-inline\">\\alpha</span> from the normal changes the return chord to <span class=\"fl-inline\">2R\\cos\\alpha</span>. The absence of a linear term in <span class=\"fl-inline\">\\cos\\alpha\\simeq1-\\alpha^2/2</span> explains why a small angular spread affects a semicircle image less than a comparable first-order momentum spread.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,17 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Since <span class=\"fl-inline\">R=p/(|q|B)</span>, a 1 percent increase in momentum makes the 500 mm separation increase by 5 mm. This is about sixteen times the angular shift. Real resolution also depends on the widths of the entrance slit and detector.</p>"
+   },
+   {
+    "heading": "Worked Example · Distinguish equal magnetic rigidity by timing",
+    "kind": "example",
+    "body": "<p>Two nonrelativistic ions with the same charge magnitude enter a uniform magnetic field normally and land at the same point after a semicircle. One has twice the mass of the other. Can a travel-time measurement distinguish them?</p><p><b>Solution.</b> Equal displacement fixes equal radius and hence equal momentum <span class=\"fl-inline\">p=|q|BR</span>. With <span class=\"fl-inline\">p=mv</span>, the heavier ion moves at half the speed. Both traverse an arc of length <span class=\"fl-inline\">\\pi R</span>.</p><span class=\"fl-display\">t=\\frac{\\pi R}{v}=\\frac{\\pi Rm}{p}=\\frac{\\pi m}{|q|B}</span><p>The heavier ion takes twice as long. The position determines <span class=\"fl-inline\">p/|q|</span> and the time determines <span class=\"fl-inline\">m/|q|</span> in this limit. At relativistic speed the time acquires a factor <span class=\"fl-inline\">\\gamma</span>.</p>"
+   },
+   {
+    "heading": "Self-check · Combine independent measurement errors",
+    "kind": "check",
+    "body": "<p>A normal-incidence spectrometer measures <span class=\"fl-inline\">x=500\\,\\mathrm{mm}</span> with standard uncertainty <span class=\"fl-inline\">1.0\\,\\mathrm{mm}</span>. The magnetic field has independent fractional standard uncertainty <span class=\"fl-inline\">0.15\\%</span>. Estimate the fractional standard uncertainty in momentum. Assume the charge is known.</p>",
+    "answer": "<p>The position contributes <span class=\"fl-inline\">1.0/500=0.0020</span>, or <span class=\"fl-inline\">0.20\\%</span>. The two independent contributions combine in quadrature.</p><span class=\"fl-display\">\\frac{\\sigma_p}{p}\\simeq\\sqrt{0.0020^2+0.0015^2}=0.0025</span><p>The result is <span class=\"fl-inline\">0.25\\%</span>. Reducing the position uncertainty alone would eventually leave the field calibration as the main contribution.</p>"
    }
   ]
  },
