@@ -387,7 +387,7 @@ Feynman.add('1-02', 'practice', {
   {
    "id": "MCQ-33",
    "page": 9,
-   "prompt": "<p>A photon has three times the frequency of another photon. According to <i>E=hnu</i>, how do their energies compare?</p>",
+   "prompt": "<p>One photon has three times the frequency of another. According to <span class=\"fl-inline\">E=h\\nu</span>, how do their energies compare?</p>",
    "choices": [
     "The higher-frequency photon has one-third the energy.",
     "Both photons have the same energy because both are massless.",

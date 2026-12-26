@@ -322,11 +322,11 @@ Feynman.add('1-02', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Photon energy is directly proportional to frequency:</p><span class=\"fl-display\">E_2=h\\nu_2=h(3\\nu_1)=3E_1</span><p>Tripling frequency triples the photon energy.</p>",
+  "why": "<p>The same Planck constant <span class=\"fl-inline\">h</span> relates the energy of each photon to its frequency. Substitute the frequency of the second photon into that relation.</p><span class=\"fl-display\">E_2=h\\nu_2=h(3\\nu_1)=3E_1</span><p>At fixed total energy, a beam at this higher frequency would therefore need only one third as many photons.</p>",
   "other": {
-   "A": "<p>It reverses the direct proportionality.</p>",
+   "A": "<p>Inverse scaling applies to wavelength in vacuum. The photon with the shorter wavelength has the higher frequency and energy.</p>",
    "B": "<p>Zero rest mass does not mean zero or frequency-independent energy.</p>",
-   "C": "<p>A factor of nine would arise from a square law, but E is linear in nu.</p>"
+   "C": "<p>A factor of nine would require the energy to depend on <span class=\"fl-inline\">\\nu^2</span>. The energy contains only one factor of frequency.</p>"
   }
  },
  "MCQ-34": {
@@ -404,7 +404,7 @@ Feynman.add('1-02', 'answers', {
   "page": 15,
   "why": "<p>In the historical language, baryons and mesons are the two broad hadron classes: protons and neutrons are baryons, while pions are mesons. Electrons belong to the non-hadronic lepton family.</p><p>Every named example is placed in its intended class.</p>",
   "other": {
-   "A": "<p>It reverses the hadron-lepton distinction.</p>",
+   "A": "<p>Protons and pions both participate in the strong interaction and belong to the hadron family. Electrons are leptons.</p>",
    "B": "<p>Photons are gauge bosons, and protons and neutrons are baryons rather than mesons.</p>",
    "C": "<p>Electric charge does not determine whether a particle is a meson, and neutral photons and neutrinos are not baryons.</p>"
   }

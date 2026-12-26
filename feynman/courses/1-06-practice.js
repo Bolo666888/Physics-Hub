@@ -435,9 +435,9 @@ Feynman.add('1-06', 'practice', {
   {
    "id": "MCQ-37",
    "page": 10,
-   "prompt": "<p>If <i>x</i> is measured in meters, what units must <i>p(x)</i> have?</p>",
+   "prompt": "<p>A continuous position <span class=\"fl-inline\">x</span> is reported in meters and <span class=\"fl-inline\">p(x)</span> is its probability density per unit length. What units must <span class=\"fl-inline\">p(x)</span> have?</p>",
    "choices": [
-    "dimensionless per se, regardless of the units of <i>x</i>",
+    "dimensionless",
     "meters",
     "square meters",
     "inverse meters"
@@ -495,10 +495,10 @@ Feynman.add('1-06', 'practice', {
   {
    "id": "MCQ-42",
    "page": 11,
-   "prompt": "<p>In one-dimensional diffusion, <i>⟨ x<sup>2</sup>⟩=2Dt</i>. If time increases by a factor of <i>9</i>, the rms displacement changes by what factor?</p>",
+   "prompt": "<p>For one-dimensional diffusion from the origin, <span class=\"fl-inline\">\\langle x^2\\rangle=2Dt</span> with constant <span class=\"fl-inline\">D&gt;0</span>. If the elapsed time increases by a factor of nine, by what factor does the root mean square displacement change?</p>",
    "choices": [
     "<i>81</i>",
-    "It does not change.",
+    "<span class=\"fl-inline\">1</span>",
     "<i>3</i>",
     "<i>9</i>"
    ],
@@ -531,11 +531,11 @@ Feynman.add('1-06', 'practice', {
   {
    "id": "MCQ-45",
    "page": 11,
-   "prompt": "<p>Which is the modern standard-deviation form of the position-momentum preparation uncertainty relation?</p>",
+   "prompt": "<p>Which relation must the position and conjugate momentum standard deviations of the same prepared state obey?</p>",
    "choices": [
-    "<i>σ<sub>x</sub>σ<sub>p</sub>≤ℏ/2</i>",
-    "<i>σ<sub>x</sub>σ<sub>p</sub>≥ℏ/2</i>",
-    "<i>σ<sub>x</sub>/σ<sub>p</sub>=ℏ/2</i>",
+    "<span class=\"fl-inline\">\\sigma_x\\sigma_p\\le\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\sigma_x\\sigma_p\\ge\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\sigma_x/\\sigma_p=\\hbar/2</span>",
     "<span class=\"fl-inline\">\\sigma_x+\\sigma_p\\ge\\hbar/2</span>"
    ],
    "section": "5"
@@ -567,7 +567,7 @@ Feynman.add('1-06', 'practice', {
   {
    "id": "MCQ-48",
    "page": 12,
-   "prompt": "<p>Which statement about equality in <i>σ<sub>x</sub>σ<sub>p</sub>≥ℏ/2</i> is correct?</p>",
+   "prompt": "<p>For position and its conjugate momentum in one dimension, which statement about equality in <span class=\"fl-inline\">\\sigma_x\\sigma_p\\ge\\hbar/2</span> is correct?</p>",
    "choices": [
     "Equality means both standard deviations vanish.",
     "Equality is impossible for any normalized quantum state.",

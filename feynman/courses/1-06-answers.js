@@ -366,7 +366,7 @@ Feynman.add('1-06', 'answers', {
   "other": {
    "A": "<p>A density's units depend on the variable's units.</p>",
    "B": "<p>Then <i>p(x)dx</i> would have units of square meters.</p>",
-   "C": "<p>It worsens the dimensional mismatch.</p>"
+   "C": "<p>A density measured in square meters would make <span class=\"fl-inline\">p(x)\\,dx</span> a volume. An interval probability must be dimensionless.</p>"
   }
  },
  "MCQ-38": {
@@ -404,7 +404,7 @@ Feynman.add('1-06', 'answers', {
   "page": 10,
   "why": "<p>Standardize the variable by subtracting the mean and dividing by <span class=\"fl-inline\">\\sigma</span>. The interval becomes <span class=\"fl-inline\">[-2,2]</span>. Using the standard normal cumulative distribution <span class=\"fl-inline\">\\Phi</span> and symmetry,</p><span class=\"fl-display\">P(-2\\le Z\\le 2)=2\\Phi(2)-1</span><span class=\"fl-display\">\\simeq 2(0.97725)-1=0.95450.</span><p>The remaining <span class=\"fl-inline\">4.55\\%</span> is divided equally between the two tails.</p>",
   "other": {
-   "B": "<p><i>68.27%</i> is the one-standard-deviation area.</p>",
+   "B": "<p>The interval from <span class=\"fl-inline\">\\mu-\\sigma</span> to <span class=\"fl-inline\">\\mu+\\sigma</span> contains about <span class=\"fl-inline\">68.27\\%</span>. The question includes another standard deviation on each side.</p>",
    "C": "<p>The central half occupies a narrower interval than <i>±2σ</i>.</p>",
    "D": "<p>Even <i>±3σ</i> contains about <i>99.73%</i>, not <i>99.99%</i>.</p>"
   }
@@ -415,7 +415,7 @@ Feynman.add('1-06', 'answers', {
   "why": "<p>The mean square displacement grows linearly with time. To compare rms displacements at fixed diffusion coefficient, take the square root before forming the ratio.</p><span class=\"fl-display\">\\frac{x_{\\rm rms}(9t)}{x_{\\rm rms}(t)}</span><span class=\"fl-display\">=\\sqrt{\\frac{2D(9t)}{2Dt}}=3.</span>",
   "other": {
    "A": "<p>It squares the already linear time factor again.</p>",
-   "B": "<p>Diffusion spreads with time.</p>",
+   "B": "<p>The mean displacement can remain zero in symmetric diffusion. The root mean square displacement grows because opposite signs make equal positive contributions to the mean square.</p>",
    "D": "<p>That would apply to mean-square displacement, not rms displacement.</p>"
   }
  },
@@ -444,7 +444,7 @@ Feynman.add('1-06', 'answers', {
   "page": 10,
   "why": "<p>The commutator of one position component and its conjugate momentum is <span class=\"fl-inline\">[x,p_x]=i\\hbar</span>. Substitute this into the general spread inequality.</p><span class=\"fl-display\">\\sigma_x\\sigma_{p_x}\\ge\\frac{|\\langle[x,p_x]\\rangle|}{2}</span><span class=\"fl-display\">=\\frac{\\hbar}{2}.</span><p>Both sides have dimensions of action. The inequality gives a lower bound on the product.</p>",
   "other": {
-   "A": "<p>The inequality direction is reversed.</p>",
+   "A": "<p>This would put an upper bound on the product. States with large spreads in both observables are allowed, while products below <span class=\"fl-inline\">\\hbar/2</span> are excluded.</p>",
    "C": "<p>Their ratio has the wrong dimensions and is not fixed.</p>",
    "D": "<p>Position and momentum have different units, so their standard deviations cannot be added meaningfully.</p>"
   }
@@ -475,7 +475,7 @@ Feynman.add('1-06', 'answers', {
   "why": "<p>Take an unchirped Gaussian packet with spatial standard deviation <span class=\"fl-inline\">s</span>. Its Fourier transform gives a momentum spread <span class=\"fl-inline\">\\hbar/(2s)</span>.</p><span class=\"fl-display\">\\sigma_x\\sigma_p=s\\frac{\\hbar}{2s}=\\frac{\\hbar}{2}.</span><p>Both widths are finite. Adding a position-dependent quadratic phase preserves the spatial density while increasing the momentum spread above this minimum.</p>",
   "other": {
    "A": "<p>Two zero spreads would give product zero, violating the bound.</p>",
-   "B": "<p>Saturating states exist.</p>",
+   "B": "<p>The normalized wavefunction proportional to <span class=\"fl-inline\">e^{-x^2/(4s^2)}</span> has spreads <span class=\"fl-inline\">s</span> and <span class=\"fl-inline\">\\hbar/(2s)</span> for any <span class=\"fl-inline\">s&gt;0</span>. This provides an explicit equality case.</p>",
    "D": "<p>The relation is a lower bound, not a universal equality.</p>"
   }
  },
