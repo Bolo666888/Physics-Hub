@@ -384,7 +384,7 @@ Feynman.add('2-34', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p>Quantum state counting governs atomic spectra, magnetic resonance, selection rules, paramagnetism, and angular-momentum coupling.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-14-16.webp\" alt=\"Quantum Angular Momentum · a magnetic field splits allowed energy levels according to moment projection\"></button><figcaption>One j multiplet contains discrete component values while retaining the fixed magnitude square j(j+1) hbar squared.</figcaption></figure>",
+    "body": "<p>Quantum state counting governs atomic spectra, magnetic resonance, selection rules, paramagnetism, and angular-momentum coupling.</p><figure class=\"fl-figure\"><button type=\"button\" class=\"fl-enlarge\" aria-label=\"Enlarge diagram\"><img loading=\"lazy\" decoding=\"async\" src=\"feynman/figures/2-34T-14-16.webp\" alt=\"Four closely spaced horizontal levels on the left spread farther apart on the right.\"></button><figcaption>A magnetic field can split the energies for different projections <span class=\"fl-inline\">J_z=m_j\\hbar</span>. Each state in the multiplet retains the same eigenvalue <span class=\"fl-inline\">j(j+1)\\hbar^2</span> of <span class=\"fl-inline\">\\mathbf J^2</span>.</figcaption></figure>",
     "heading": "Applications"
    },
    {
