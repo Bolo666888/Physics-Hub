@@ -327,72 +327,72 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Which equation relates torque and angular momentum about the same inertial origin?</p>",
+   "prompt": "<p>For a particle moving in a plane, which instantaneous relation holds for torque and angular momentum about the same fixed inertial origin, even when the torque varies?</p>",
    "choices": [
-    "<i>τ=L/t</i> for every interval",
-    "<i>L=τω</i>",
-    "<i>τ=dL/dt</i>",
-    "<i>τ=dθ/dL</i>"
+    "<span class=\"fl-inline\">\\tau(t)=L(t)/t</span>",
+    "<span class=\"fl-inline\">\\tau(t)=\\Delta L/\\Delta t</span> for every finite interval ending at <span class=\"fl-inline\">t</span>",
+    "<span class=\"fl-inline\">\\tau(t)=dL/dt</span>",
+    "<span class=\"fl-inline\">\\tau(t)=L(t)\\omega(t)</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>When differentiating <i>L=xp<sub>y</sub>-yp<sub>x</sub></i>, why do two product-rule terms cancel?</p>",
+   "prompt": "<p>In differentiating <span class=\"fl-inline\">L_z=xp_y-yp_x</span> for a Newtonian particle, what removes the terms with derivatives of position?</p>",
    "choices": [
-    "Position is always zero.",
-    "Force is perpendicular to velocity.",
-    "Momentum is constant.",
-    "<b><i>p</i></b><i>=m</i><b><i>v</i></b>, so <i>v<sub>x</sub>p<sub>y</sub>-v<sub>y</sub>p<sub>x</sub>=0</i>."
+    "The particle passes through the origin whenever the derivative is taken.",
+    "The applied force is perpendicular to the velocity.",
+    "The momentum must be constant.",
+    "<span class=\"fl-inline\">\\mathbf p=m\\mathbf v</span>, so <span class=\"fl-inline\">v_xp_y-v_yp_x=0</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>Angular momentum of a particle generally depends on</p>",
+   "prompt": "<p>A particle has momentum <span class=\"fl-inline\">\\mathbf p</span> at position <span class=\"fl-inline\">\\mathbf r</span> relative to a fixed origin. Move the origin by a fixed vector <span class=\"fl-inline\">\\mathbf d</span>, keeping the axes parallel. How does its angular momentum change?</p>",
    "choices": [
-    "only its speed.",
-    "only its mass.",
-    "the chosen origin as well as position and momentum.",
-    "no geometric choice."
+    "It stays fixed because <span class=\"fl-inline\">\\mathbf p</span> is unchanged.",
+    "It gains <span class=\"fl-inline\">\\mathbf d\\times\\mathbf p</span>.",
+    "It changes by <span class=\"fl-inline\">-\\mathbf d\\times\\mathbf p</span>.",
+    "It becomes zero for every shift parallel to <span class=\"fl-inline\">\\mathbf p</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Why does a central force exert zero torque about its center?</p>",
+   "prompt": "<p>What property makes a nonzero central force have zero torque about its fixed center?</p>",
    "choices": [
-    "It has zero magnitude.",
+    "Its magnitude varies as <span class=\"fl-inline\">1/r^2</span>.",
     "It is perpendicular to the radius.",
     "It is parallel or antiparallel to the radius.",
-    "The particle is stationary."
+    "It makes the particle's speed constant."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Kepler's equal-area law follows directly from conservation of</p>",
+   "prompt": "<p>A planet sweeps out equal areas in equal times about the center of a central force. Which conserved quantity directly explains this for an eccentric orbit?</p>",
    "choices": [
-    "angular momentum about the force center.",
-    "kinetic energy alone.",
-    "linear speed.",
-    "radial distance."
+    "Its angular momentum about the force center.",
+    "Its kinetic energy.",
+    "Its linear speed.",
+    "Its radial distance."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>For a central-force orbit, area sweep rate is</p>",
+   "prompt": "<p>For a central-force orbit, let <span class=\"fl-inline\">L</span> be the magnitude of the angular momentum of a particle of mass <span class=\"fl-inline\">m</span> about the force center. What is the unsigned area swept per unit time?</p>",
    "choices": [
-    "<i>L/m</i>.",
-    "<i>L/(2m)</i>.",
-    "<i>2L/m</i>.",
-    "<i>m/(2L)</i>."
+    "<span class=\"fl-inline\">L/m</span>",
+    "<span class=\"fl-inline\">L/(2m)</span>",
+    "<span class=\"fl-inline\">2L/m</span>",
+    "<span class=\"fl-inline\">m/(2L)</span>"
    ],
    "section": "3"
   },

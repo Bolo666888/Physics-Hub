@@ -272,11 +272,11 @@ Feynman.add('1-18', 'answers', {
  "MCQ-28": {
   "answer": "C",
   "page": 9,
-  "why": "<p>Newtonian differentiation gives <i>τ=dL/dt</i> about the same origin.</p><p><b>Reasoning checkpoint:</b> Rate law first; conservation follows only when its driving external torque is zero.</p>",
+  "why": "<p>Differentiate <span class=\"fl-inline\">\\mathbf L=\\mathbf r\\times\\mathbf p</span> using the product rule. Since <span class=\"fl-inline\">\\mathbf p=m\\mathbf v</span>, the first cross product vanishes.</p><span class=\"fl-display\">\\dot{\\mathbf L}=\\mathbf v\\times\\mathbf p+\\mathbf r\\times\\dot{\\mathbf p}</span><span class=\"fl-display\">=\\mathbf r\\times\\mathbf F=\\boldsymbol\\tau</span><p>Taking the component perpendicular to the plane gives the instantaneous signed relation. Integrating it over time gives the finite change in angular momentum.</p>",
   "other": {
-   "A": "<p><i>L/t</i> is at best an average scale and omits the change from an initial value.</p>",
-   "B": "<p><i>τω</i> is power, not angular momentum.</p>",
-   "D": "<p>This inverse derivative has no rotational dynamics meaning.</p>"
+   "A": "<p>A particle with constant nonzero <span class=\"fl-inline\">L</span> has zero torque. Dividing its current angular momentum by elapsed time would predict a spurious torque.</p>",
+   "B": "<p>This quotient is the average torque over the interval. For a rising torque its average is lower than the final value.</p>",
+   "D": "<p>Multiplying by the spin rate can give a nonzero product during uniform circular motion, even though <span class=\"fl-inline\">L</span> is constant.</p>"
   }
  },
  "MCQ-29": {
@@ -284,39 +284,39 @@ Feynman.add('1-18', 'answers', {
   "page": 10,
   "why": "<p>In the derivative of <span class=\"fl-inline\">L=xp_y-yp_x</span>, differentiating the position factors produces</p><span class=\"fl-display\">v_xp_y-v_yp_x=m(v_xv_y-v_yv_x)=0.</span><p>Momentum is parallel to velocity. The remaining terms differentiate momentum and give <span class=\"fl-inline\">xF_y-yF_x</span>, exactly the torque about the chosen origin.</p>",
   "other": {
-   "A": "<p>Position can be nonzero throughout the derivation.</p>",
-   "B": "<p>No general force-velocity perpendicularity is assumed.</p>",
-   "C": "<p>Momentum may change because torque arises from force.</p>"
+   "A": "<p>The cancellation holds at arbitrary <span class=\"fl-inline\">x,y</span>, including an orbit that never reaches the origin.</p>",
+   "B": "<p>The terms in question depend on velocity and momentum. A force parallel to the velocity would give the same cancellation.</p>",
+   "C": "<p>The terms with <span class=\"fl-inline\">\\dot p_x,\\dot p_y</span> can be nonzero. They supply the torque even while the position-derivative terms cancel.</p>"
   }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Angular momentum uses relative position and momentum, so changing origin generally changes its value.</p><p><b>Reasoning checkpoint:</b> Always complete the phrase \"angular momentum about ...\".</p>",
+  "why": "<p>The position used in the new cross product is the displacement from the new origin to the particle.</p><span class=\"fl-display\">\\mathbf L'=(\\mathbf r-\\mathbf d)\\times\\mathbf p</span><span class=\"fl-display\">=\\mathbf L-\\mathbf d\\times\\mathbf p</span><p>For instance, move the origin onto the straight line through the particle parallel to <span class=\"fl-inline\">\\mathbf p</span>. The revised lever arm is zero, so the new angular momentum vanishes.</p>",
   "other": {
-   "A": "<p>Speed alone omits distance and direction relative to the origin.</p>",
-   "B": "<p>Mass alone contains no information about the particle's motion or lever arm.</p>",
-   "D": "<p>The required origin is an essential geometric choice.</p>"
+   "A": "<p>Momentum is the same, but the lever arm in <span class=\"fl-inline\">\\mathbf r\\times\\mathbf p</span> changes for a transverse shift.</p>",
+   "B": "<p>Moving the origin forward subtracts <span class=\"fl-inline\">\\mathbf d</span> from the old position vector. Adding it would move the particle instead.</p>",
+   "D": "<p>A shift parallel to momentum leaves angular momentum unchanged. It could have been nonzero to begin with.</p>"
   }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Parallel position and force make the tangential component and lever arm zero.</p><p><b>Reasoning checkpoint:</b> Zero torque does not mean zero force or zero acceleration.</p>",
+  "why": "<p>Write a central force as a scalar radial component times the radial unit vector. The moment about the center is then</p><span class=\"fl-display\">\\boldsymbol\\tau=r\\hat{\\mathbf r}\\times F_r\\hat{\\mathbf r}=\\mathbf0.</span><p>Both attraction and repulsion give the same zero torque. The particle can still accelerate and change its linear momentum.</p>",
   "other": {
-   "A": "<p>Central forces can be large; zero torque results from alignment, not zero force.</p>",
-   "B": "<p>Perpendicular force would maximize torque magnitude at fixed <i>r</i> and <i>F</i>.</p>",
-   "D": "<p>A moving particle in orbit can have zero central torque.</p>"
+   "A": "<p>A central spring force proportional to radius also has zero moment. The distance law alone does not determine the direction.</p>",
+   "B": "<p>A perpendicular force gives the largest possible torque magnitude for a given radius and force.</p>",
+   "D": "<p>On an eccentric orbit the force does work as the radius changes. The torque can still vanish at every point.</p>"
   }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Constant <i>L=mrv<sub>⊥</sub></i> gives constant area rate <i>dA/dt=L/(2m)</i>.</p><p><b>Reasoning checkpoint:</b> Kepler's second law is the geometric form of zero central torque.</p>",
+  "why": "<p>Over a short interval <span class=\"fl-inline\">dt</span>, only the transverse displacement contributes to the area of the swept triangle. Use the magnitude <span class=\"fl-inline\">L=mr v_\\perp</span>.</p><span class=\"fl-display\">dA=\\tfrac12 r v_\\perp\\,dt,\\qquad \\frac{dA}{dt}=\\frac{L}{2m}</span><p>The force has zero torque about its center, keeping <span class=\"fl-inline\">L</span> constant. The resulting constant area rate applies to any central force, including gravity.</p>",
   "other": {
-   "B": "<p>Energy conservation alone does not directly specify equal swept areas.</p>",
-   "C": "<p>Orbital speed changes in an ellipse.</p>",
-   "D": "<p>Orbital radius also changes in an ellipse.</p>"
+   "B": "<p>The planet's speed varies around the orbit. The conserved mechanical energy includes a position-dependent potential term.</p>",
+   "C": "<p>Near the center the planet sweeps a shorter radius through a larger angle per second. Its transverse speed must increase.</p>",
+   "D": "<p>An eccentric orbit has distinct closest and farthest distances. The equal-area rule holds at both.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('1-18', 'answers', {
   "page": 11,
   "why": "<p>During <span class=\"fl-inline\">dt</span> the radius sweeps a narrow triangle of height <span class=\"fl-inline\">r</span> and transverse base <span class=\"fl-inline\">v_\\perp dt</span>. Since <span class=\"fl-inline\">L=mrv_\\perp</span> in magnitude,</p><span class=\"fl-display\">\\frac{dA}{dt}=\\tfrac12rv_\\perp=\\frac{L}{2m}.</span><p>The central force exerts zero torque, so this area rate is constant.</p>",
   "other": {
-   "A": "<p>This omits the triangle-area factor <i>1/2</i>.</p>",
-   "C": "<p>This has an extra factor of four relative to the derivation.</p>",
-   "D": "<p>The reciprocal has incorrect physical scaling and dimensions.</p>"
+   "A": "<p>This equals radius times transverse speed. The infinitesimal triangle occupies half the corresponding parallelogram.</p>",
+   "C": "<p>For a circular orbit this would predict <span class=\"fl-inline\">4\\pi r^2</span> in one revolution. The actual disk has area <span class=\"fl-inline\">\\pi r^2</span>.</p>",
+   "D": "<p>This expression has units of time per area. The requested rate has units of area per time.</p>"
   }
  },
  "MCQ-34": {
