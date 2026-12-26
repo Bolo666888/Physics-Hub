@@ -266,7 +266,7 @@ Feynman.add('1-37', 'lessons', [
     "body": "<p>If two alternatives have equal probabilities, can their coherent sum be predicted without phases?</p>",
     "heading": "Concept Check 7",
     "kind": "check",
-    "answer": "<p>No. If two amplitudes have magnitude <span class=\"fl-inline\">a</span>, their coherent sum has squared magnitude <span class=\"fl-inline\">2a^2(1+\\cos\\delta)</span>, where <span class=\"fl-inline\">\\delta</span> is their relative phase. Equal magnitudes therefore allow anything from zero at opposite phases to <span class=\"fl-inline\">4a^2</span> in phase, subject to the normalization of the full experiment.</p>"
+    "answer": "<p>Equal one-path probabilities determine the magnitude <span class=\"fl-inline\">a</span> of each amplitude. Choose the first as phase reference and call the relative phase <span class=\"fl-inline\">\\delta</span>. Then</p><span class=\"fl-display\">|a+ae^{i\\delta}|^2=2a^2(1+\\cos\\delta).</span><p>For example, <span class=\"fl-inline\">a=1/2</span> gives probabilities <span class=\"fl-inline\">1</span>, <span class=\"fl-inline\">1/2</span> and <span class=\"fl-inline\">0</span> at <span class=\"fl-inline\">\\delta=0,\\pi/2,\\pi</span>. The separate probabilities are <span class=\"fl-inline\">1/4</span> in all three cases. The possible output range depends on phase and must also be consistent with normalization across the full experiment.</p>"
    }
   ]
  },

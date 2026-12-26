@@ -131,7 +131,7 @@ Feynman.add('1-35', 'lessons', [
     "body": "<p>Why can common adaptation change how both fields look while preserving their match? Would the same argument work if the surrounds differed?</p>",
     "heading": "Concept Check 3",
     "kind": "check",
-    "answer": "<p>Suppose both fields give the same response vector <span class=\"fl-inline\">\\mathbf t</span>. A common adaptation rule gives <span class=\"fl-inline\">f(\\mathbf t)</span> on both sides, even when <span class=\"fl-inline\">f</span> changes the appearance. With different surrounds the rules can differ, so equality of the local vectors alone no longer guarantees a match.</p>"
+    "answer": "<p>Suppose the fields have equal response vectors <span class=\"fl-inline\">\\mathbf t_1=\\mathbf t_2</span>. Applying one adaptation rule <span class=\"fl-inline\">f</span> to both sides preserves the equality, even for a nonlinear rule,</p><span class=\"fl-display\">f(\\mathbf t_1)=f(\\mathbf t_2).</span><p>The common output can differ from the original match in appearance. With different surrounds, the same local response may instead be processed by two rules. For example, dividing a response of <span class=\"fl-inline\">0.60</span> by local references of <span class=\"fl-inline\">0.75</span> and <span class=\"fl-inline\">1.00</span> gives <span class=\"fl-inline\">0.80</span> and <span class=\"fl-inline\">0.60</span>. Identical local signals no longer ensure identical comparisons.</p>"
    }
   ]
  },

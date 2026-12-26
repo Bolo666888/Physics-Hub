@@ -21,7 +21,7 @@ Feynman.add('1-39', 'lessons', [
     "body": "<p>How can a gas with zero average velocity exert pressure?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p>Equal populations moving at <span class=\"fl-inline\">+u</span> and <span class=\"fl-inline\">-u</span> have mean velocity zero along the wall normal. Both contribute <span class=\"fl-inline\">u^2</span> to the mean square. A molecule incident on a wall reverses its normal momentum there, so the impulses on that wall add. The opposite wall feels a force in the other direction.</p>"
+    "answer": "<p>Equal populations moving at <span class=\"fl-inline\">+u</span> and <span class=\"fl-inline\">-u</span> along the wall normal have</p><span class=\"fl-display\">\\langle v_x\\rangle=\\tfrac12(u-u)=0,\\qquad \\langle v_x^2\\rangle=\\tfrac12(u^2+u^2)=u^2.</span><p>The incident half of a population of number density <span class=\"fl-inline\">n</span> strikes one wall at rate <span class=\"fl-inline\">nu/2</span> per unit area. Each rebound gives that wall impulse <span class=\"fl-inline\">2mu</span>. Multiplying gives pressure <span class=\"fl-inline\">nmu^2</span>. The opposite wall feels a force in the opposite direction.</p>"
    }
   ]
  },
@@ -115,7 +115,7 @@ Feynman.add('1-39', 'lessons', [
     "heading": "Self-check - Adjusting the heavy-particle speed",
     "kind": "check",
     "body": "<p>Keep the directions independent and isotropic and the light-particle speed equal to <span class=\"fl-inline\">u</span>. What speed of the heavy particles makes the mean dot product vanish? Does this single equality prove that the gas is in thermal equilibrium?</p>",
-    "answer": "<p>The condition is <span class=\"fl-inline\">mu^2=3m v_{\\rm heavy}^2</span>, so <span class=\"fl-inline\">v_{\\rm heavy}=u/\\sqrt3</span>. This equalizes the mean translational energies. The two fixed-speed shells still lack the spread of speeds expected in a classical equilibrium gas. Further collisions can redistribute energy even with the two means equal.</p>"
+    "answer": "<p>Independence and isotropy make the mixed velocity term vanish. For speeds <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">v</span> the remaining condition is</p><span class=\"fl-display\">\\langle\\mathbf w\\cdot\\mathbf V\\rangle=\\frac{mu^2-3mv^2}{4m}=0.</span><p>The heavy particles must move at <span class=\"fl-inline\">v=u/\\sqrt3</span>. This equalizes mean translational energies. Both populations still occupy fixed-speed shells, lacking the spread of speeds of an equilibrium gas. Further collisions can redistribute energy.</p>"
    }
   ]
  },
@@ -141,7 +141,7 @@ Feynman.add('1-39', 'lessons', [
     "body": "<p>Do internal rotations invalidate <span class=\"fl-inline\">PV=NkT</span> for a dilute equilibrium gas?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p>No. Pressure depends on the translational momentum crossing a surface. In the ideal gas, <span class=\"fl-inline\">m\\langle v_x^2\\rangle=kT</span> for motion normal to that surface, giving <span class=\"fl-inline\">P=(N/V)kT</span>. Rotations can store extra energy and increase the heat capacity without changing this pressure at fixed <span class=\"fl-inline\">N,V,T</span>.</p>"
+    "answer": "<p>Rotations can store energy and raise the heat capacity. Pressure in the dilute ideal gas follows from translational momentum crossing a surface. At equilibrium the normal component satisfies <span class=\"fl-inline\">m\\langle v_x^2\\rangle=kT</span>. Hence</p><span class=\"fl-display\">P=\\frac NVm\\langle v_x^2\\rangle=\\frac{NkT}{V}.</span><p>Rotational energy changes how much heat is needed to reach the specified temperature. It does not change this pressure at fixed <span class=\"fl-inline\">N,V,T</span>.</p>"
    }
   ]
  },
