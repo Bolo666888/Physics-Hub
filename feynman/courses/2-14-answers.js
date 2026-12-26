@@ -164,9 +164,9 @@ Feynman.add('2-14', 'answers', {
   "page": 13,
   "why": "<p>Steady charge density implies <span class=\"fl-inline\">\\nabla'\\cdot\\mathbf j=0</span> by continuity. Taking the divergence of the source integral converts its kernel derivative to a negative source derivative. Integration by parts leaves this zero current divergence and a boundary term that vanishes for localized currents.</p>",
   "other": {
-   "A": "<p>During capacitor charging, charge accumulates on the plates and the gap electric field changes.</p>",
-   "B": "<p>A uniform through-current can have zero divergence while remaining nonzero throughout a wire.</p>",
-   "D": "<p>Both steady flow and adequate decay of the current distribution are used to eliminate terms.</p>"
+   "A": "<p>Charge continuity fixes the divergence of the current. A circulating steady current may have nonzero curl.</p>",
+   "B": "<p>The divergence measures a rate of charge loss per volume. Equating it to the density itself also misses a time derivative.</p>",
+   "D": "<p>Neutral conductors can carry substantial current. The local condition balances charge entering and leaving each element.</p>"
   }
  },
  "MCQ-18": {
@@ -174,9 +174,9 @@ Feynman.add('2-14', 'answers', {
   "page": 14,
   "why": "<p>A steady current cannot simply stop at the end of a wire. Enclosing the end would give a net inflow that changes the charge there. A complete steady circuit includes return paths, so every such local current balance closes.</p>",
   "other": {
-   "A": "<p>A divergence constraint permits many different closed circuits, each with its own potential.</p>",
-   "C": "<p>During capacitor charging, charge accumulates on the plates and the gap electric field changes.</p>",
-   "D": "<p>The requirement that steady currents have no unbalanced endpoints follows from charge conservation.</p>"
+   "A": "<p>One can calculate the contribution of a segment as part of a full circuit. The missing current path is the issue for a steady source.</p>",
+   "C": "<p>A statement about potential direction cannot remove the current arriving at the end. The inconsistency appears directly in charge balance.</p>",
+   "D": "<p>Initial neutrality places no such condition on the direction of the current. Persistent net inflow changes the endpoint charge.</p>"
   }
  },
  "MCQ-19": {
@@ -184,19 +184,19 @@ Feynman.add('2-14', 'answers', {
   "page": 14,
   "why": "<p>For uniform axial current, every equal patch of cross-section carries the same current per area. Since the disk area is <span class=\"fl-inline\">\\pi a^2</span> and the total is <span class=\"fl-inline\">I</span>, division gives <span class=\"fl-inline\">j_z=I/(\\pi a^2)</span> with the chosen current direction positive.</p>",
   "other": {
-   "B": "<p>The result uses uniformity, the wire radius and a direction along its axis.</p>",
-   "C": "<p>A finite current through a finite cross-section requires nonzero mean current density.</p>",
-   "D": "<p>A steady volume current can fill a conducting wire. The stated model explicitly assumes uniform density.</p>"
+   "B": "<p>This divides by the circumference. It has sheet-current units, suitable for a surface current spread around the rim.</p>",
+   "C": "<p>The current crosses a disk normal to the axis. The area of a sphere overcounts the conducting section by a factor of four.</p>",
+   "D": "<p>Integrating this uniform density over the disk gives <span class=\"fl-inline\">2I</span>. The prescribed current already includes the entire section.</p>"
   }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Integrating <span class=\"fl-inline\">j_z</span> over a concentric disk of radius <span class=\"fl-inline\">r\\le a</span> gives <span class=\"fl-inline\">I_{\\rm enc}=I r^2/a^2</span>. At <span class=\"fl-inline\">r=a</span> this recovers the whole current, and at half the radius it gives one quarter.</p>",
+  "why": "<p>Uniform current density means that the enclosed fraction equals the disk area fraction. At radius <span class=\"fl-inline\">r\\le a</span>,</p><span class=\"fl-display\">I_{\\rm enc}=I\\frac{\\pi r^2}{\\pi a^2}.</span><p>With <span class=\"fl-inline\">r=a/2</span> this is <span class=\"fl-inline\">8.0\\,\\mathrm A/4=2.0\\,\\mathrm A</span>. Taking <span class=\"fl-inline\">r=a</span> recovers the entire current.</p>",
   "other": {
-   "A": "<p>At fixed total current, doubling the wire radius reduces uniform current density by a factor of four.</p>",
-   "C": "<p>The same total current crosses successive complete sections in steady operation, consistent with charge balance.</p>",
-   "D": "<p>A steady volume current can fill a conducting wire. The stated model explicitly assumes uniform density.</p>"
+   "A": "<p>The radius is halved, but the current is weighted by area. Halving both transverse dimensions leaves one quarter of the area.</p>",
+   "C": "<p>The disk lies inside the wire and omits the outer annulus. Only a disk reaching the surface encloses the full current.</p>",
+   "D": "<p>This is the current through the omitted outer annulus of area <span class=\"fl-inline\">3\\pi a^2/4</span>.</p>"
   }
  },
  "MCQ-21": {
@@ -204,19 +204,19 @@ Feynman.add('2-14', 'answers', {
   "page": 16,
   "why": "<p>For an axial potential depending only on <span class=\"fl-inline\">r</span>, the curl gives <span class=\"fl-inline\">B_\\phi=-dA_z/dr</span>. The exterior field is <span class=\"fl-inline\">\\mu_0 I/(2\\pi r)</span>. Integrate from a finite reference radius <span class=\"fl-inline\">r_0</span> to find the change in potential.</p><span class=\"fl-display\">A_z(r)-A_z(r_0)=-\\frac{\\mu_0 I}{2\\pi}\\ln\\frac{r}{r_0}.</span>",
   "other": {
-   "A": "<p>An infinite wire requires a reference radius and a specified form of the vector potential.</p>",
-   "B": "<p>The logarithm belongs to this potential. The observable exterior field decreases as inverse distance.</p>",
-   "C": "<p>Setting the potential to zero at one reference radius cannot remove its nonzero slope elsewhere.</p>"
+   "A": "<p>This sign gives <span class=\"fl-inline\">B_\\phi=-K/r</span>, opposite the right-hand direction for a positive axial current.</p>",
+   "B": "<p>Differentiating this expression produces a field proportional to <span class=\"fl-inline\">1/r^2</span>. The field of a long straight wire falls as <span class=\"fl-inline\">1/r</span>.</p>",
+   "C": "<p>A linear potential produces a constant azimuthal field. It matches the required value at only one radius.</p>"
   }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Differentiate the logarithm. Its derivative is <span class=\"fl-inline\">1/r</span>, and the minus sign in the curl cancels the minus sign of the coefficient for positive current. Changing the reference radius adds only a constant to the potential.</p>",
+  "why": "<p>Expand the logarithm with its new denominator.</p><span class=\"fl-display\">-K\\ln\\frac{r}{2r_0}=-K\\ln\\frac{r}{r_0}+K\\ln2.</span><p>The added term has no radial derivative. Hence <span class=\"fl-inline\">B_\\phi=-dA_z/dr=K/r</span> for both choices.</p>",
   "other": {
-   "B": "<p>The derivative depends linearly on current and falls as the inverse distance from the axis.</p>",
-   "C": "<p>The logarithm belongs to this potential. The observable exterior field decreases as inverse distance.</p>",
-   "D": "<p>Integrating a steady wire field into a potential changes no charge along the wire.</p>"
+   "B": "<p>The new logarithm is the old one minus <span class=\"fl-inline\">\\ln 2</span>. The prefactor <span class=\"fl-inline\">-K</span> changes the sign of this difference.</p>",
+   "C": "<p>A reference radius changes the additive constant in the logarithm. It does not rescale the physical current.</p>",
+   "D": "<p>The old potential no longer vanishes at the new reference radius. Its derivative, which fixes the field, is independent of the reference.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('2-14', 'answers', {
   "page": 17,
   "why": "<p>A circle centered on a very long wire has constant tangential field by symmetry. The circulation <span class=\"fl-inline\">2\\pi r B_\\phi</span> equals <span class=\"fl-inline\">\\mu_0 I</span> outside the wire, giving the stated result. The sign is measured against the chosen azimuthal direction.</p>",
   "other": {
-   "A": "<p>The centered circular path is useful because a steady long wire has cylindrical symmetry.</p>",
-   "B": "<p>An inverse-square field would make the circulation fall as <span class=\"fl-inline\">1/r</span> for loops enclosing the same current.</p>",
-   "D": "<p>Any nonzero current threading the circle produces nonzero circulation.</p>"
+   "A": "<p>The right-hand rule gives increasing <span class=\"fl-inline\">\\phi</span> for a positive axial current. This sign belongs to the reversed current.</p>",
+   "B": "<p>Using this magnitude in a circular line integral gives <span class=\"fl-inline\">\\mu_0 I/2</span>. The path encloses the whole wire current.</p>",
+   "D": "<p>The circulation divides by the circumference after the enclosed current is found. The disk area enters when computing an enclosed current from its density.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('2-14', 'answers', {
   "page": 18,
   "why": "<p>Keep the integration direction fixed. Replacing <span class=\"fl-inline\">I</span> by <span class=\"fl-inline\">-I</span> reverses the sign of every azimuthal field component and of the loop integral. The magnitude at a given radius stays the same.</p>",
   "other": {
-   "A": "<p>The experiment can reverse a current in a complete circuit without losing electric charge.</p>",
-   "B": "<p>An inverse-square field would make the circulation fall as <span class=\"fl-inline\">1/r</span> for loops enclosing the same current.</p>",
-   "D": "<p>The field depends on the signed current and the distance from the wire.</p>"
+   "A": "<p>With the path fixed, reversing every tangential field component reverses every contribution to the circulation.</p>",
+   "B": "<p>The line elements are fixed. The integral can reverse here only because the field reverses.</p>",
+   "D": "<p>Reversing an axial current reverses the sense around the axis. It preserves the cylindrical symmetry of the field.</p>"
   }
  },
  "MCQ-25": {

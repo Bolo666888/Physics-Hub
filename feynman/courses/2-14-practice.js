@@ -195,96 +195,96 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>What condition on a localized source supports the usual magnetostatic potential integral?</p>",
+   "prompt": "<p>For a smooth localized steady current with no charge buildup, which local source condition lets the free-space potential integral satisfy the Coulomb gauge?</p>",
    "choices": [
-    "A charging capacitor is exactly magnetostatic.",
-    "The result is zero for every current and observation point.",
-    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span> supports the magnetostatic source integral and Coulomb gauge.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed."
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf j=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=\\rho</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span>",
+    "<span class=\"fl-inline\">\\mathbf j=\\mathbf0</span> in every electrically neutral region."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p><span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=0</span> supports the magnetostatic source integral and Coulomb gauge. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A model of a finite steady circuit specifies nonzero current along a wire segment that terminates in empty space. It includes no current leaving the endpoint. Why does the model need revision?</p>",
    "choices": [
-    "The result must be independent of current, distance, and source geometry.",
-    "A complete circuit has no current endpoints.",
-    "A charging capacitor is exactly magnetostatic.",
-    "The conclusion requires electric charge to be destroyed."
+    "An open segment can never contribute to a magnetic field integral.",
+    "A small surface around the end would have net inflow and accumulating charge.",
+    "The vector potential must be parallel to the wire everywhere on that surface.",
+    "The current would instantly reverse because the net charge is zero."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 9,
-   "prompt": "<p>A long cylindrical wire of radius <span class=\"fl-inline\">a</span> carries a steady current <span class=\"fl-inline\">I</span> distributed uniformly over its cross-section. What is the current density?</p>",
+   "prompt": "<p>A long wire of radius <span class=\"fl-inline\">a</span> carries a positive conventional current <span class=\"fl-inline\">I</span> along <span class=\"fl-inline\">+z</span> distributed uniformly over its cross section. What is the axial current density inside?</p>",
    "choices": [
-    "For a uniform current along the wire axis, <span class=\"fl-inline\">j_z=I/(\\pi a^2)</span> inside.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "The result is zero for every current and observation point.",
-    "All direct current must lie on the wire surface."
+    "<span class=\"fl-inline\">I/(\\pi a^2)</span>",
+    "<span class=\"fl-inline\">I/(2\\pi a)</span>",
+    "<span class=\"fl-inline\">I/(4\\pi a^2)</span>",
+    "<span class=\"fl-inline\">2I/(\\pi a^2)</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>For a uniform current along the wire axis, <span class=\"fl-inline\">j_z=I/(\\pi a^2)</span> inside. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A wire carries <span class=\"fl-inline\">8.0\\,\\mathrm A</span> uniformly over a circular cross section of radius <span class=\"fl-inline\">a</span>. How much current pierces a concentric disk of radius <span class=\"fl-inline\">a/2</span> inside it?</p>",
    "choices": [
-    "The result must be independent of current, distance, and source geometry.",
-    "Cross-sectional integration recovers total current.",
-    "The conclusion requires electric charge to be destroyed.",
-    "All direct current must lie on the wire surface."
+    "<span class=\"fl-inline\">4.0\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">2.0\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">8.0\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">6.0\\,\\mathrm A</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>For an ideal straight wire along <span class=\"fl-inline\">z</span>, how does an axially directed vector potential vary with distance <span class=\"fl-inline\">r</span> outside the wire?</p>",
+   "prompt": "<p>An infinite straight wire carries <span class=\"fl-inline\">I&gt;0</span> along <span class=\"fl-inline\">+z</span>. Choose <span class=\"fl-inline\">\\mathbf A=A_z(r)\\hat{\\mathbf z}</span> with <span class=\"fl-inline\">A_z(r_0)=0</span> at a finite exterior radius. Write <span class=\"fl-inline\">K=\\mu_0I/(2\\pi)</span>. What is <span class=\"fl-inline\">A_z(r)</span> outside the wire?</p>",
    "choices": [
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "The magnetic field is logarithmically divergent at infinity.",
-    "The result is zero for every current and observation point.",
-    "Outside a long wire an axial potential <span class=\"fl-inline\">A_z</span> is logarithmic in radius."
+    "<span class=\"fl-inline\">K\\ln(r/r_0)</span>",
+    "<span class=\"fl-inline\">K(r_0/r-1)</span>",
+    "<span class=\"fl-inline\">K(1-r/r_0)</span>",
+    "<span class=\"fl-inline\">-K\\ln(r/r_0)</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>Outside a long wire an axial potential <span class=\"fl-inline\">A_z</span> is logarithmic in radius. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>In the exterior potential <span class=\"fl-inline\">A_z(r)=-K\\ln(r/r_0)</span>, replace the reference radius <span class=\"fl-inline\">r_0</span> by <span class=\"fl-inline\">2r_0</span> with <span class=\"fl-inline\">K</span> unchanged. What changes?</p>",
    "choices": [
-    "Its radial derivative produces a <i>1/r</i> magnetic field.",
-    "The result must be independent of current, distance, and source geometry.",
-    "The magnetic field is logarithmically divergent at infinity.",
-    "The conclusion requires electric charge to be destroyed."
+    "<span class=\"fl-inline\">A_z</span> increases by <span class=\"fl-inline\">K\\ln 2</span> and <span class=\"fl-inline\">B_\\phi</span> is unchanged.",
+    "<span class=\"fl-inline\">A_z</span> decreases by <span class=\"fl-inline\">K\\ln 2</span> and <span class=\"fl-inline\">B_\\phi</span> is unchanged.",
+    "Both <span class=\"fl-inline\">A_z</span> and <span class=\"fl-inline\">B_\\phi</span> double.",
+    "<span class=\"fl-inline\">A_z</span> is unchanged and <span class=\"fl-inline\">B_\\phi</span> falls by half."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>What is the azimuthal magnetic field at radius <span class=\"fl-inline\">r</span> outside a very long wire carrying current <span class=\"fl-inline\">I</span> along <span class=\"fl-inline\">z</span>?</p>",
+   "prompt": "<p>A very long wire carries current <span class=\"fl-inline\">I&gt;0</span> along <span class=\"fl-inline\">+z</span>. At exterior cylindrical radius <span class=\"fl-inline\">r</span>, let <span class=\"fl-inline\">+\\hat{\\boldsymbol\\phi}</span> follow right-hand circulation about <span class=\"fl-inline\">+z</span>. What is the signed azimuthal field?</p>",
    "choices": [
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "It falls as <i>1/r<sup>2</sup></i>.",
-    "<span class=\"fl-inline\">B_\\phi=\\mu_0 I/(2\\pi r)</span> outside a long wire.",
-    "The result is zero for every current and observation point."
+    "<span class=\"fl-inline\">-\\mu_0 I/(2\\pi r)</span>",
+    "<span class=\"fl-inline\">\\mu_0 I/(4\\pi r)</span>",
+    "<span class=\"fl-inline\">\\mu_0 I/(2\\pi r)</span>",
+    "<span class=\"fl-inline\">\\mu_0 I/(\\pi r^2)</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p><span class=\"fl-inline\">B_\\phi=\\mu_0 I/(2\\pi r)</span> outside a long wire. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A centered circle about a long wire is traversed in the same direction before and after the wire current changes from <span class=\"fl-inline\">+I</span> to <span class=\"fl-inline\">-I</span>. Compare the two steady states.</p>",
    "choices": [
-    "The conclusion requires electric charge to be destroyed.",
-    "It falls as <i>1/r<sup>2</sup></i>.",
-    "Reversing current reverses circulation.",
-    "The result must be independent of current, distance, and source geometry."
+    "The field reverses but its circulation is unchanged.",
+    "The circulation reverses while the field at each point is unchanged.",
+    "The field and circulation both reverse and keep their magnitudes.",
+    "The magnetic field becomes radial, making the circulation zero."
    ],
    "section": "3"
   },
