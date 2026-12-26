@@ -543,7 +543,7 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>Why does an ideal infinite sheet field not fall as <i>1/z</i>?</p>",
+   "prompt": "<p>A prescribed uniform tangential current oscillates across an infinite plane in vacuum. Why does the emitted field amplitude above it lack the <span class=\"fl-inline\">1/z</span> decay of a localized source?</p>",
    "choices": [
     "The speed of light increases with distance.",
     "Translational symmetry and coherent summation produce plane-wave behavior.",
@@ -567,9 +567,9 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Which Maxwell quantity describes the moving charge plane compactly?</p>",
+   "prompt": "<p>A plane carries <span class=\"fl-inline\">\\eta</span> charges per unit area, each with charge <span class=\"fl-inline\">q</span> and tangential velocity <span class=\"fl-inline\">\\mathbf v</span>. Which quantity describes the moving sheet in Maxwell's boundary conditions?</p>",
    "choices": [
-    "Surface current <i>K=η qv</i>",
+    "Surface current <span class=\"fl-inline\">\\mathbf K=\\eta q\\mathbf v</span>",
     "Gravitational potential",
     "Scalar temperature flux",
     "Magnetic charge density"
@@ -594,9 +594,9 @@ Feynman.add('1-30', 'practice', {
    "prompt": "<p>Which sequence correctly states the calculation order for coherent diffraction?</p>",
    "choices": [
     "Determine phase, add complex amplitudes, then square the magnitude.",
-    "Square each phase, add wavelengths, then divide by intensity.",
-    "Add intensities first, then invent a common phase.",
-    "Ignore geometry, because only source count matters."
+    "Square each field magnitude, add the intensities, then take the square root.",
+    "Average all phases, then use that single phase for every contributor.",
+    "Use the number of sources alone and multiply single-source intensity by its square."
    ],
    "section": "1"
   },

@@ -452,11 +452,11 @@ Feynman.add('1-30', 'answers', {
  "MCQ-46": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Infinite translational symmetry supplies ever more coherent source area, and phase cancellation organizes a plane wave.</p><p><b>Diagnostic note.</b> A finite sheet eventually behaves like a localized aperture and does spread.</p>",
+  "why": "<p>A uniform infinite current sheet has no distinguished transverse position. With identical vacuum half-spaces, the tangential electric field at the sheet is continuous and the outgoing magnetic fields have opposite signs. For an <span class=\"fl-inline\">x</span>-directed surface current <span class=\"fl-inline\">K_x</span> their jump gives</p><span class=\"fl-display\">K_x=H_y^- - H_y^+=-2E_x/Z_0.</span><p>Above the sheet the outgoing wave is therefore</p><span class=\"fl-display\">E_x(z,t)=-\\frac{Z_0}{2}K_x(t-z/c).</span><p>Distance changes the delay. The flux per unit area stays constant because there is no geometric spreading of this ideal plane wave.</p>",
   "other": {
-   "A": "<p>Vacuum wave speed remains <i>c</i>.</p>",
+   "A": "<p>The delay is still <span class=\"fl-inline\">z/c</span>. The absence of spreading comes from the source geometry, with no change to the wave speed.</p>",
    "C": "<p>Each charge still has the ordinary radiation field; the sum changes overall geometry.</p>",
-   "D": "<p>Plane waves carry energy flux.</p>"
+   "D": "<p>A plane wave with peak field <span class=\"fl-inline\">E_0</span> carries mean power <span class=\"fl-inline\">E_0^2/(2Z_0)</span> per unit area, even when that value is constant along the propagation direction.</p>"
   }
  },
  "MCQ-47": {
@@ -465,14 +465,14 @@ Feynman.add('1-30', 'answers', {
   "why": "<p>The undamped exponential has modulus one for every finite real argument. To define the outgoing integral, insert a decaying factor first and keep <span class=\"fl-inline\">\\varepsilon&gt;0</span> while taking the upper limit to infinity.</p><span class=\"fl-display\">\\int_z^\\infty e^{-(\\varepsilon+ik)r}\\,dr=\\frac{e^{-(\\varepsilon+ik)z}}{\\varepsilon+ik}.</span><p>Only then take <span class=\"fl-inline\">\\varepsilon\\to0^+</span>, obtaining <span class=\"fl-inline\">e^{-ikz}/(ik)</span>. Setting <span class=\"fl-inline\">\\varepsilon=0</span> before integration would restore the rotating endpoint.</p>",
   "other": {
    "A": "<p>An oscillatory exponential has unit magnitude and no ordinary value at an infinite phase.</p>",
-   "B": "<p>No property of infinity as a number is established.</p>",
-   "C": "<p>Frequency remains finite and nonzero.</p>"
+   "B": "<p>The notation indicates an order of limits. It assigns no algebraic property to an object called infinity.</p>",
+   "C": "<p>The frequency stays positive during both limits. Setting it to zero would remove the very oscillations under discussion.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Charge per area times velocity has units <i>A m<sup>−1</sup></i>, the surface current entering Maxwell boundary conditions.</p><p><b>Diagnostic note.</b> The sheet field is proportional to <i>K</i>, which gives a compact modern derivation.</p>",
+  "why": "<p>Take a unit length in the sheet perpendicular to the drift. In time <span class=\"fl-inline\">dt</span> the charges crossing that line occupy a strip of width <span class=\"fl-inline\">v\\,dt</span>. With <span class=\"fl-inline\">\\eta</span> particles per unit area the signed charge crossing per unit length is <span class=\"fl-inline\">\\eta qv\\,dt</span>.</p><span class=\"fl-display\">\\mathbf K=\\eta q\\mathbf v,\\qquad [K]=\\mathrm{A/m}.</span><p>This surface current determines the tangential magnetic-field jump and hence the emitted plane wave for equal vacuum half-spaces.</p>",
   "other": {
    "B": "<p>Gravity is unrelated to the electromagnetic sheet radiation.</p>",
    "C": "<p>Thermal flux does not represent moving electric charge.</p>",
@@ -482,21 +482,21 @@ Feynman.add('1-30', 'answers', {
  "MCQ-49": {
   "answer": "D",
   "page": 17,
-  "why": "<p>A localized finite aperture has angular diffraction and its field eventually exhibits geometric spreading.</p><p><b>Diagnostic note.</b> Infinite-sheet and finite-aperture limits cannot be interchanged casually.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">a</span> characterize the finite emitting radius. At large distance <span class=\"fl-inline\">z</span> the path excess of the rim over the center is about <span class=\"fl-inline\">a^2/(2z)</span>. Once <span class=\"fl-inline\">a^2/(\\lambda z)\\ll1</span>, the source is in the far-field regime for this observation.</p><p>For a fixed finite area, summing the elementary <span class=\"fl-inline\">1/z</span> fields now leaves that distance factor in the amplitude. The angular pattern reflects the aperture. Taking <span class=\"fl-inline\">a\\to\\infty</span> first would invalidate the small-phase estimate.</p>",
   "other": {
    "A": "<p>Exact plane-wave behavior requires effectively infinite translational symmetry; finite size matters.</p>",
-   "B": "<p>Finite accelerated charges can radiate.</p>",
-   "C": "<p>Retardation remains essential for finite objects.</p>"
+   "B": "<p>A finite oscillating current distribution can radiate. Its finite footprint produces angular structure and, far away, geometric spreading.</p>",
+   "C": "<p>Each contribution still arrives after a propagation delay. Large distance permits a controlled expansion of those delays while preserving their phase differences.</p>"
   }
  },
  "MCQ-50": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Geometry determines phase, coherent complex amplitudes are summed, and detection uses squared magnitude.</p><p><b>Diagnostic note.</b> The four-word workflow is geometry, phase, sum, square.</p>",
+  "why": "<p>Determine the phase of each contribution from its source phase and path. Combine the fields and take the squared magnitude only after summation.</p><span class=\"fl-display\">I\\propto\\left|\\sum_j A_j e^{i\\phi_j}\\right|^2.</span><p>Two equal contributions at relative phase <span class=\"fl-inline\">\\pi</span> give zero. Squaring each separately would assign the same intensity to this dark point and to the bright point where their phases agree.</p>",
   "other": {
-   "B": "<p>Phases are not squared and wavelengths are not additive contributions.</p>",
-   "C": "<p>Adding intensities first destroys coherent cross terms.</p>",
-   "D": "<p>Source geometry is what creates path and phase differences.</p>"
+   "B": "<p>This loses the interference terms. The final square root would also return an amplitude scale instead of intensity.</p>",
+   "C": "<p>A shared average phase would falsely align even opposite phasors that must cancel.</p>",
+   "D": "<p>The <span class=\"fl-inline\">N^2</span> multiplier applies to <span class=\"fl-inline\">N</span> identical aligned fields. Other observing directions generally give other phase relations.</p>"
   }
  },
  "FRQ-01": {
