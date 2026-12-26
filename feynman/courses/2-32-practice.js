@@ -343,7 +343,7 @@ Feynman.add('2-32', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">\\mathbf J_b=-\\partial_t\\mathbf P</span>.",
     "<span class=\"fl-inline\">\\mathbf J_b=\\nabla\\cdot\\mathbf P</span>.",
-    "<b><i>J</i></b><i><sub>b</sub>=∂</i> <b><i>P</i></b> <i>/∂ t</i>.",
+    "<span class=\"fl-inline\">\\mathbf J_b=\\partial_t\\mathbf P</span>",
     "<span class=\"fl-inline\">\\mathbf J_b=\\epsilon_0\\partial_t\\mathbf E</span> even when <span class=\"fl-inline\">\\mathbf P</span> vanishes."
    ],
    "section": "2"
@@ -391,7 +391,7 @@ Feynman.add('2-32', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">\\chi\\simeq1+N\\alpha</span>.",
     "<span class=\"fl-inline\">\\chi\\simeq(N\\alpha)^2/3</span>.",
-    "<i>χ ≈ Nα</i>.",
+    "<span class=\"fl-inline\">\\chi\\simeq N\\alpha</span>",
     "<span class=\"fl-inline\">\\chi\\simeq3/(N\\alpha)</span>."
    ],
    "section": "3"
@@ -402,7 +402,7 @@ Feynman.add('2-32', 'practice', {
    "prompt": "<p>In a homogeneous isotropic medium with local electric and magnetic responses, how is the refractive-index relation modified by relative permeability <span class=\"fl-inline\">\\mu_r</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\widetilde n^2=\\epsilon_r/\\mu_r</span>.",
-    "<i>ñ<sup>2</sup>=ε<sub>r</sub>μ<sub>r</sub></i>.",
+    "<span class=\"fl-inline\">\\widetilde n^2=\\epsilon_r\\mu_r</span>",
     "<span class=\"fl-inline\">\\widetilde n^2=\\epsilon_r+\\mu_r</span>.",
     "<span class=\"fl-inline\">\\widetilde n=\\epsilon_r\\mu_r</span> for all frequencies."
    ],

@@ -252,47 +252,92 @@ Feynman.add('2-32', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Complex conjugating every phasor leaves its physical real part unchanged. Differentiation now contributes <span class=\"fl-inline\">+i\\omega</span>. The sign of the imaginary response and the spatial phase convention must change together, so the measured decay and dissipated power are unchanged.</p>"
+  "why": "<p>Complex conjugating every phasor leaves its physical real part unchanged. Differentiation now contributes <span class=\"fl-inline\">+i\\omega</span>. The sign of the imaginary response and the spatial phase convention must change together, so the measured decay and dissipated power are unchanged.</p>",
+  "other": {
+   "A": "<p>The drag coefficient is a property of the medium. Only the algebraic sign contributed by the time derivative changes.</p>",
+   "C": "<p>Complex conjugation preserves the real part. The sign of the quadrature component changes with the time convention.</p>",
+   "D": "<p>Both time conventions have unit modulus. Dissipation appears in the phase lag and the positive average work on the material.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 16,
-  "why": "<p>A negative charge moves oppositely to a positive charge under the same field. The definition of the dipole then multiplies that reversed displacement by the reversed charge. The two sign changes cancel in <span class=\"fl-inline\">\\mathbf p</span>.</p>"
+  "why": "<p>A negative charge moves oppositely to a positive charge under the same field. The definition of the dipole then multiplies that reversed displacement by the reversed charge. The two sign changes cancel in <span class=\"fl-inline\">\\mathbf p</span>.</p>",
+  "other": {
+   "A": "<p>The force reverses, but the sign of the charge multiplying the displacement in the dipole also reverses.</p>",
+   "B": "<p>The natural frequency follows from mass and restoring stiffness. Neither changes in this comparison.</p>",
+   "D": "<p>The charge squared multiplies the entire complex response. Its in-phase and quadrature parts both retain their values.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The imaginary term in <span class=\"fl-inline\">\\omega_0^2-\\omega^2-i\\gamma\\omega</span> tends to zero. The remaining real denominator is finite by the off-resonance assumption. Exactly at the pole this limiting argument fails.</p>"
+  "why": "<p>The imaginary term in <span class=\"fl-inline\">\\omega_0^2-\\omega^2-i\\gamma\\omega</span> tends to zero. The remaining real denominator is finite by the off-resonance assumption. Exactly at the pole this limiting argument fails.</p>",
+  "other": {
+   "A": "<p>At fixed detuning the imaginary contribution vanishes with the friction term. A purely imaginary response is characteristic of the damped resonance.</p>",
+   "C": "<p>A divergence requires a vanishing denominator. The specified frequency leaves a finite difference between squared natural and driving frequencies.</p>",
+   "D": "<p>Away from resonance, removing damping removes the quadrature term. The finite real response can have either sign depending on detuning.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Shifting the charges changes the dipole moment per volume. Its rate of change is charge transported per area per time, so <span class=\"fl-inline\">\\mathbf J_P=\\partial_t\\mathbf P</span>. A magnetized medium may also contribute a curl of magnetization.</p>"
+  "why": "<p>Shifting the charges changes the dipole moment per volume. Its rate of change is charge transported per area per time, so <span class=\"fl-inline\">\\mathbf J_P=\\partial_t\\mathbf P</span>. A magnetized medium may also contribute a curl of magnetization.</p>",
+  "other": {
+   "A": "<p>A positive charge moving toward increasing <span class=\"fl-inline\">x</span> increases the dipole component <span class=\"fl-inline\">P_x</span> and gives a positive current. This sign predicts the opposite.</p>",
+   "B": "<p>The divergence is a scalar with charge density units. A current density must also specify a direction and a rate.</p>",
+   "D": "<p>This is the vacuum displacement current. It can persist in the absence of molecular polarization.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Differentiate the charge density in time and take the divergence of the current. Smoothness lets the time and spatial derivatives commute. The same mixed derivatives occur once with each sign.</p>"
+  "why": "<p>Differentiate the charge density in time and take the divergence of the current. Smoothness lets the time and spatial derivatives commute. The same mixed derivatives occur once with each sign.</p>",
+  "other": {
+   "A": "<p>Curl measures circulation. Continuity relates the change in charge to the current crossing the boundary of a small volume.</p>",
+   "C": "<p>A time-dependent polarization can produce nonzero charge and nonzero current simultaneously. Continuity requires the two derivative terms to cancel.</p>",
+   "D": "<p>Those derivatives have different dimensions and leave different tensor ranks. The continuity equation contains first derivatives of each source.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The divergence of <span class=\"fl-inline\">\\mathbf P</span> cancels the bound volume charge in the electric-field equation. The same bookkeeping works for surface charges in integral form. Thus <span class=\"fl-inline\">\\nabla\\cdot\\mathbf D=\\rho_f</span>.</p>"
+  "why": "<p>The divergence of <span class=\"fl-inline\">\\mathbf P</span> cancels the bound volume charge in the electric-field equation. The same bookkeeping works for surface charges in integral form. Thus <span class=\"fl-inline\">\\nabla\\cdot\\mathbf D=\\rho_f</span>.</p>",
+  "other": {
+   "A": "<p>The polarization term includes exactly the contribution needed to cancel the bound charge on taking the divergence.</p>",
+   "B": "<p>Both kinds of charge source <span class=\"fl-inline\">\\epsilon_0\\nabla\\cdot\\mathbf E</span>. Adding the divergence of polarization removes the bound part.</p>",
+   "D": "<p>This is the divergence of polarization alone. The displacement field also includes the vacuum contribution <span class=\"fl-inline\">\\epsilon_0\\mathbf E</span>.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 19,
-  "why": "<p>A wavelength much larger than the molecular spacing lets the distant material be treated as smoothly polarized. Cubic symmetry or an isotropic average can cancel the remaining discrete near-neighbor contribution. A strongly anisotropic environment needs a separate calculation.</p>"
+  "why": "<p>A wavelength much larger than the molecular spacing lets the distant material be treated as smoothly polarized. Cubic symmetry or an isotropic average can cancel the remaining discrete near-neighbor contribution. A strongly anisotropic environment needs a separate calculation.</p>",
+  "other": {
+   "B": "<p>When the field varies substantially over the spacing of molecules, one smooth polarization cannot describe the neighborhood of the selected site.</p>",
+   "C": "<p>A surface distinguishes the two sides of the molecule. The discrete contributions from neighboring dipoles can then have a nonzero sum.</p>",
+   "D": "<p>Freely drifting carriers need a transport model. Their mobility does not establish the conditions for a spherical cavity around a bound molecule.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 20,
-  "why": "<p>Expand <span class=\"fl-inline\">(1-N\\alpha/3)^{-1}=1+N\\alpha/3+\\cdots</span>. The local-field correction first appears at order <span class=\"fl-inline\">(N\\alpha)^2</span> in <span class=\"fl-inline\">\\chi</span>. The leading term is dimensionless and vanishes as the density goes to zero.</p>"
+  "why": "<p>Expand <span class=\"fl-inline\">(1-N\\alpha/3)^{-1}=1+N\\alpha/3+\\cdots</span>. The local-field correction first appears at order <span class=\"fl-inline\">(N\\alpha)^2</span> in <span class=\"fl-inline\">\\chi</span>. The leading term is dimensionless and vanishes as the density goes to zero.</p>",
+  "other": {
+   "A": "<p>The extra one belongs to relative permittivity. Susceptibility vanishes as polarizable particles are removed.</p>",
+   "B": "<p>This is the first correction to the leading term from the local field. It omits the dipole response linear in density.</p>",
+   "D": "<p>The reciprocal would grow without limit as the gas becomes dilute. The total induced dipole per volume must instead decrease.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "B",
   "page": 20,
-  "why": "<p>In the wave equation the product <span class=\"fl-inline\">\\mu\\epsilon</span> replaces <span class=\"fl-inline\">\\mu_0\\epsilon_0</span>. Dividing by the vacuum product gives <span class=\"fl-inline\">\\widetilde n^2=\\mu_r\\epsilon_r</span>. The quotient of these responses enters the wave impedance.</p>"
+  "why": "<p>In the wave equation the product <span class=\"fl-inline\">\\mu\\epsilon</span> replaces <span class=\"fl-inline\">\\mu_0\\epsilon_0</span>. Dividing by the vacuum product gives <span class=\"fl-inline\">\\widetilde n^2=\\mu_r\\epsilon_r</span>. The quotient of these responses enters the wave impedance.</p>",
+  "other": {
+   "A": "<p>This ratio is related to the square of the relative wave admittance. Wave number depends on both constitutive factors multiplying together.</p>",
+   "C": "<p>In vacuum each factor is one. Adding them predicts a squared vacuum index of two.</p>",
+   "D": "<p>The product occurs in the expression for <span class=\"fl-inline\">k^2</span>. The index itself is proportional to <span class=\"fl-inline\">k</span>, so a square root with the physical sign is needed.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "A",
