@@ -411,60 +411,60 @@ Feynman.add('2-20', 'practice', {
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>What best characterizes scientific imagination in physics?</p>",
+   "prompt": "<p>A model of a vacuum signal shows an electric oscillation pointing along the direction of propagation. What would give the strongest test of this picture as a single source-free plane wave?</p>",
    "choices": [
-    "Freedom from all prior evidence.",
-    "Any vivid picture that feels intuitive.",
-    "Only direct unaided sensory images.",
-    "Creative models constrained by established laws, quantitative predictions, and tests."
+    "Fit its frequency and speed to observations and infer the field orientation from that fit.",
+    "Measure its intensity at one point and infer the direction of the electric field from that value.",
+    "Treat the longitudinal motion of a sound wave as evidence for the same polarization in vacuum.",
+    "Check the proposed field against Maxwell's equations and predict readings for differently oriented probes."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>Why should field lines not be treated as material threads?</p>",
+   "prompt": "<p>Two uniform electric fields of equal strength point along <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">+y</span>. How should one interpret the field lines of the superposed field?</p>",
    "choices": [
-    "Because electric fields are unreal.",
-    "They encode local vector directions and can change under superposition or representation.",
-    "Because Maxwell equations contain no vectors.",
-    "Because diagrams are never useful."
+    "Two independent families of lines cross at every point, and a test charge follows whichever line it meets first.",
+    "The lines are tangent to the resultant field, at <span class=\"fl-inline\">45^\\circ</span> to each axis in the <span class=\"fl-inline\">xy</span> plane.",
+    "The test charge must travel along a straight field line regardless of its initial velocity.",
+    "The number of lines drawn fixes the field magnitude without a scale or convention."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>What is a responsible use of a mechanical-medium analogy?</p>",
+   "prompt": "<p>A stretched string and a transverse vacuum field obey the same one-dimensional wave equation. What can be carried from the string model into the electromagnetic problem on this evidence alone?</p>",
    "choices": [
-    "Reject every analogy before using it.",
-    "Map shared equations and explicitly record where the physical correspondence fails.",
-    "Infer a preferred rest frame from any wave sketch.",
-    "Assume the medium literally exists because the picture is convenient."
+    "The value of the string's mass per length specifies the inertia of vacuum.",
+    "The construction of a traveling pulse and the superposition of oppositely moving solutions.",
+    "The rest frame of the string determines an analogous measurable rest frame for light.",
+    "The reflection phase at a tied end must occur at every material interface."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>In a measurement model <i>d=R[</i> <b><i>E</i></b> <i>,</i> <b><i>B</i></b> <i>]+η</i>, what does <i>R</i> represent?</p>",
+   "prompt": "<p>A detector records <span class=\"fl-inline\">d=\\mathcal R[\\mathbf E,\\mathbf B]+\\eta</span>. A short dipole of calibrated effective length <span class=\"fl-inline\">0.20\\,\\mathrm m</span> is aligned with a uniform electric field of <span class=\"fl-inline\">3.0\\,\\mathrm{V/m}</span>. With noise set to zero, what voltage is predicted by the linear projection model?</p>",
    "choices": [
-    "Noise alone.",
-    "The source-free wave equation.",
-    "A universal extra electromagnetic field.",
-    "The detector response that maps fields to data."
+    "<span class=\"fl-inline\">15\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">3.0\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">0\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">0.60\\,\\mathrm V</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>What can an intensity-versus-wavelength graph reveal beyond unaided vision?</p>",
+   "prompt": "<p>Two lamps appear the same color to an observer. What can a calibrated intensity-versus-wavelength measurement with sufficient spectral resolution establish?</p>",
    "choices": [
-    "Quantitative spectral structure in bands, angles, or details the eye cannot resolve.",
-    "A proof that all models are literal pictures.",
-    "Nothing physical because a graph is abstract.",
-    "Only the artistic preference of the experimenter."
+    "Whether their visible spectra have different peaks and relative intensities despite the visual match.",
+    "That each lamp emits a single wavelength equal to the wavelength of its tallest peak.",
+    "The relative optical phase between the two lamps at each wavelength from separate intensity curves.",
+    "The full emission pattern in every direction from one spectrum at a single viewing angle."
    ],
    "section": "3"
   },

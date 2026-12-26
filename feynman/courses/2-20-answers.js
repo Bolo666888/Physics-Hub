@@ -344,9 +344,9 @@ Feynman.add('2-20', 'answers', {
   "page": 22,
   "why": "<p>Imagine a field pattern, then ask what a detector would record. A proposed vacuum wave with a longitudinal oscillating electric field might look convincing, yet it fails the charge-free divergence law. A viable model must survive the equations and predict a measurable signal.</p>",
   "other": {
-   "A": "<p>Scientific proposals must confront existing knowledge.</p>",
-   "B": "<p>Vividness does not ensure physical consistency.</p>",
-   "C": "<p>Abstract fields often require mathematics and instruments.</p>"
+   "A": "<p>The dispersion relation constrains frequency and wavelength. A longitudinal sinusoid can satisfy it while violating Gauss's law.</p>",
+   "B": "<p>Different transverse orientations can give the same intensity. A single power reading cannot resolve a polarization direction.</p>",
+   "C": "<p>Sound can involve compression of matter. A vacuum plane wave has a charge-free electric divergence constraint that the acoustic analogy omits.</p>"
   }
  },
  "MCQ-36": {
@@ -354,9 +354,9 @@ Feynman.add('2-20', 'answers', {
   "page": 23,
   "why": "<p>A field line is tangent to the instantaneous field. Add a uniform <span class=\"fl-inline\">y</span> field to an equal uniform <span class=\"fl-inline\">x</span> field. The resultant lines make <span class=\"fl-inline\">45^\\circ</span> with the original direction because the vectors add. The drawing changes without any material threads moving through space.</p>",
   "other": {
-   "A": "<p>Fields have measurable effects.</p>",
-   "C": "<p>The fields are vector quantities.</p>",
-   "D": "<p>They are useful within declared limits.</p>"
+   "A": "<p>The charge feels one resultant force. A nonzero resultant vector determines a single tangent direction at each point.</p>",
+   "C": "<p>The electric field determines the acceleration of a slow positive test charge in a purely electric field. A transverse initial velocity can produce a curved trajectory.</p>",
+   "D": "<p>A plot may draw many or few lines for the same field. The plotted density represents strength only with a declared mapping.</p>"
   }
  },
  "MCQ-37": {
@@ -364,19 +364,19 @@ Feynman.add('2-20', 'answers', {
   "page": 23,
   "why": "<p>A stretched string and a vacuum wave can share the same one-dimensional equation. The string suggests how pulses reflect and interfere. Its mass density, tension and rest frame are extra mechanical properties that the common differential equation alone cannot establish for vacuum.</p>",
   "other": {
-   "A": "<p>Limited analogies can be powerful.</p>",
-   "C": "<p>That imports an unsupported mechanical property.</p>",
-   "D": "<p>Convenience is not evidence.</p>"
+   "A": "<p>The string coefficient is determined by tension and mass density. The electromagnetic speed follows from the coefficients of Maxwell's equations.</p>",
+   "C": "<p>The equation in one set of coordinates gives no rule for changing observers. A preferred rest frame would require separate physical evidence.</p>",
+   "D": "<p>A fixed-end string has a zero-displacement boundary. Electromagnetic reflection follows from the electric and magnetic boundary conditions and can have either phase.</p>"
   }
  },
  "MCQ-38": {
   "answer": "D",
   "page": 24,
-  "why": "<p>For a short dipole one possible response is <span class=\"fl-inline\">\\mathcal R[\\mathbf E,\\mathbf B]=\\ell_{\\rm eff}\\hat{\\mathbf a}\\cdot\\mathbf E</span>. The effective length converts a field projection to a voltage. Noise <span class=\"fl-inline\">\\eta</span> enters separately, so calibration helps infer the incident field from the measured voltage.</p>",
+  "why": "<p>The functional <span class=\"fl-inline\">\\mathcal R</span> maps the incident fields to the signal a calibrated detector would report. For this short dipole, take the positive axis <span class=\"fl-inline\">\\hat{\\mathbf a}</span> along the field. The noise contribution <span class=\"fl-inline\">\\eta</span> is separate.</p><span class=\"fl-display\">\\mathcal R=\\ell_{\\rm eff}\\hat{\\mathbf a}\\cdot\\mathbf E</span><span class=\"fl-display\">d=(0.20\\,\\mathrm m)(3.0\\,\\mathrm{V/m})=0.60\\,\\mathrm V .</span><p>Rotating the axis through <span class=\"fl-inline\">90^\\circ</span> makes the projection vanish without changing the incident field. At a known nonzero projection factor the same calibration can be used to infer the field strength.</p>",
   "other": {
-   "A": "<p>Noise is represented separately by <i>η</i>.</p>",
-   "B": "<p>The response describes the instrument.</p>",
-   "C": "<p>It is a response operator, not a new field.</p>"
+   "A": "<p>Dividing the field by the antenna length would leave volts per square meter. The response must integrate or weight the field over an effective length.</p>",
+   "B": "<p>The numerical field strength is a voltage per meter. A <span class=\"fl-inline\">0.20\\,\\mathrm m</span> effective length samples only one fifth of the voltage for a meter-long effective length.</p>",
+   "C": "<p>The noise term is zero, while the response to an aligned electric field is maximal. A perpendicular axis would give a zero projection.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('2-20', 'answers', {
   "page": 24,
   "why": "<p>Two sources can look the same color while containing different narrow spectral peaks. A calibrated intensity curve can resolve their wavelengths and relative heights if the instrument bandwidth allows it. Repeating the measurement at several angles can also reveal a directional pattern.</p>",
   "other": {
-   "B": "<p>Data still require interpretation and calibration.</p>",
-   "C": "<p>Graphs can encode reproducible measurements.</p>",
-   "D": "<p>The measured spectral pattern is objective within uncertainty.</p>"
+   "B": "<p>A spectrum can have many weaker peaks or a broad continuous component. The tallest bin alone does not describe the remaining power.</p>",
+   "C": "<p>Squaring the field amplitude discards its phase. A coherent reference or an interference measurement would supply additional information.</p>",
+   "D": "<p>The instrument samples a particular range of directions. Mapping an angular distribution requires measurements at other angles or an additional source model.</p>"
   }
  },
  "MCQ-40": {
