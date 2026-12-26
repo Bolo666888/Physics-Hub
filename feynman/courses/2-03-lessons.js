@@ -321,16 +321,16 @@ Feynman.add('2-03', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>If the surface normal is reversed but the boundary arrow is kept fixed, may Stokes's theorem be used unchanged?</p>",
+    "body": "<p>Suppose the upward curl flux through a disk is <span class=\"fl-inline\">+6</span> and the counterclockwise circulation viewed from above is <span class=\"fl-inline\">+6</span>. If we reverse only the surface normal, can we still equate the two integrals? Which boundary direction is positive for the downward normal?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The orientation pair is inconsistent. Reversing the normal requires reversing positive boundary traversal; otherwise one side changes sign and the equality is misapplied.</p>"
+    "answer": "<p>Reversing the normal changes the signed flux. With the boundary arrow still fixed the two sides would now read <span class=\"fl-inline\">-6</span> and <span class=\"fl-inline\">+6</span>. The positive traversal must reverse as well,</p><span class=\"fl-display\">\\oint_{-C}\\mathbf A\\cdot d\\mathbf r=-\\oint_C\\mathbf A\\cdot d\\mathbf r=-6.</span><p>Clockwise as viewed from above is the traversal compatible with the downward normal.</p>"
    },
    {
     "kind": "check",
     "heading": "Which proof survives?",
     "body": "<p>A disk and a dome share a circular rim. A field is smooth near both surfaces but undefined at one point strictly between them. For a common rim direction, must the fluxes of its curl agree?</p>",
-    "answer": "<p>Yes. Stokes’ theorem on each surface gives the same line integral around the rim. The missing point is off both surfaces. It prevents applying the divergence theorem directly to the entire volume between them. If the point were on the disk, cutting it out would introduce an extra boundary circle.</p>"
+    "answer": "<p>Yes. Orient the two surfaces <span class=\"fl-inline\">D</span> and <span class=\"fl-inline\">S</span> so each induces the same rim traversal <span class=\"fl-inline\">C</span>. Apply Stokes' theorem on each surface separately.</p><span class=\"fl-display\">\\iint_D(\\nabla\\times\\mathbf A)\\cdot d\\mathbf S=\\oint_C\\mathbf A\\cdot d\\mathbf r,</span><span class=\"fl-display\">\\iint_S(\\nabla\\times\\mathbf A)\\cdot d\\mathbf S=\\oint_C\\mathbf A\\cdot d\\mathbf r.</span><p>The missing point lies on neither surface. It prevents a direct divergence-theorem argument throughout the intervening volume. If the point lay on the disk, excising it would introduce an additional boundary circle whose circulation would have to be included.</p>"
    },
    {
     "body": "<p>Stokes's theorem does not say curl flux through every open surface is zero. It says that flux equals circulation on that surface's boundary. A surface with no boundary, under smooth conditions, has zero total curl flux.</p>",

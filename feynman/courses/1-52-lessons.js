@@ -186,10 +186,10 @@ Feynman.add('1-52', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Suppose every screw in a laboratory is right-handed. Can those screws, without any additional physics or shared object, tell a distant civilization which handedness humans call \"right\" by voice instructions alone?</p>",
+    "body": "<p>Every screw in a laboratory is right-handed. Can a distant civilization infer which handedness the laboratory calls “right” by voice instructions alone, without a shared handed object or a parity-violating experiment? Test whether the signed volume of three ordered directions removes the ambiguity.</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. The civilization can build the mirror of every verbal construction while satisfying the same parity-even instructions. A handed sample could be sent, or a parity-violating experiment could define an absolute convention, but geometry and parity-even laws alone leave two consistent choices.</p>"
+    "answer": "<p>Write the signed volume as <span class=\"fl-inline\">V=\\mathbf a\\cdot(\\mathbf b\\times\\mathbf c)</span>. Under a mirror transformation <span class=\"fl-inline\">M</span>, the three polar vectors transform together. The signed volume becomes</p><span class=\"fl-display\">V'=\\det(M)V=-V.</span><p>All lengths and angles remain unchanged. Assigning a sign to the volume already requires an orientation convention, just as choosing which way to wind a screw does. With parity-even instructions alone, the distant builders can construct the mirror image of the whole experiment and satisfy the same instructions. A shared handed sample or a parity-violating experiment can distinguish the two choices.</p>"
    }
   ]
  },
