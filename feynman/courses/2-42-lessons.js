@@ -297,7 +297,7 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>In an accelerating rocket, a light signal takes time to cross the height while receiver and emitter acquire relative velocity. The first-order Doppler shift is <i>gH/c<sup>2</sup></i>. Local equivalence transfers the result to a weak uniform gravitational field. An energy-conservation argument agrees: an atomic transition changes mass by <i>Δ E/c<sup>2</sup></i>, so moving the excited and ground states through a potential difference requires different work unless photon frequency changes consistently.</p>",
+    "body": "<p>In a rocket accelerating upward at <span class=\"fl-inline\">g</span>, a pulse takes about <span class=\"fl-inline\">H/c</span> to travel from floor to ceiling. In the inertial frame instantaneously at rest with the emitter, the receiver gains upward speed <span class=\"fl-inline\">gH/c</span> during the trip. To first order the received frequency is lower by the fraction <span class=\"fl-inline\">gH/c^2</span>.</p><p>For stationary clocks in a weak static gravitational field write <span class=\"fl-inline\">N=d\\tau/dt\\simeq1+\\Phi/c^2</span>. Two pulses sent along the same fixed path have the same coordinate-time separation at reception as at emission. The proper times between pulses differ.</p><span class=\"fl-display\">\\Delta\\tau_{\\rm low}=N_{\\rm low}\\Delta t,\\qquad \\Delta\\tau_{\\rm high}=N_{\\rm high}\\Delta t</span><span class=\"fl-display\">\\frac{f_{\\rm rec,high}}{f_{\\rm emit,low}}=\\frac{N_{\\rm low}}{N_{\\rm high}}\\simeq1-\\frac{\\Phi_{\\rm high}-\\Phi_{\\rm low}}{c^2}</span><p>The higher clock accumulates more proper time between pulses, so it counts fewer arriving cycles per local second. The same sign follows from the extra work needed to raise an excited atom. Its additional mass <span class=\"fl-inline\">\\Delta E/c^2</span> requires extra lifting work <span class=\"fl-inline\">\\Delta E\\,\\Delta\\Phi/c^2</span>.</p>",
     "heading": "Derivation"
    },
    {
@@ -331,6 +331,12 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The hovering clock has no orbital speed term. Its fractional gain over the surface rate is <span class=\"fl-inline\">GM(1/R-1/r)/c^2=GM/(3Rc^2)</span>. At equal potential the orbiting clock runs more slowly than the hovering one because of its motion.</p>"
+   },
+   {
+    "heading": "Self-check · Compare a day of ticks and a signal sent upward",
+    "kind": "check",
+    "body": "<p>Take <span class=\"fl-inline\">g=10\\,\\mathrm{m/s^2}</span>, <span class=\"fl-inline\">c=3.0\\times10^8\\,\\mathrm{m/s}</span> and a height difference of <span class=\"fl-inline\">90\\,\\mathrm m</span>. How far ahead does the upper stationary clock get over one day? A lower transmitter emits at <span class=\"fl-inline\">10^{10}\\,\\mathrm{Hz}</span> by its own clock. What shift does the upper receiver measure?</p>",
+    "answer": "<p>The positive fractional rate difference of the clocks is <span class=\"fl-inline\">gH/c^2=10^{-14}</span>. Multiply by <span class=\"fl-inline\">86\\,400\\,\\mathrm s</span> for the gain.</p><span class=\"fl-display\">\\Delta\\tau_{\\rm gain}=8.64\\times10^{-10}\\,\\mathrm s=0.864\\,\\mathrm{ns}</span><p>The upward signal has the opposite fractional shift, giving <span class=\"fl-inline\">f_{\\rm rec}-f_{\\rm emit}\\simeq-10^{-4}\\,\\mathrm{Hz}</span>. The signs are consistent because the upper clock runs faster.</p>"
    }
   ]
  },
@@ -343,19 +349,19 @@ Feynman.add('2-42', 'lessons', [
     "body": "<p>Why do position-dependent clock and ruler relations represent genuine spacetime curvature rather than merely awkward coordinates?</p>"
    },
    {
-    "body": "<p>A metric field specifies local interval measurements. At one event one can choose freely falling coordinates with <i>g<sub>μν</sub></i> equal to Minkowski form and first derivatives zero. Across a finite region, second-derivative combinations remain when curvature is present. Parallel transport, geodesic deviation, and failure of small spacetime loops to close provide invariant tests.</p><span class=\"fl-display\">R^\\rho {}_{\\sigma \\mu \\nu}=\\partial _\\mu \\Gamma^\\rho {}_{\\nu\\sigma }-\\partial _\\nu\\Gamma^\\rho {}_{\\mu \\sigma }+\\Gamma^\\rho {}_{\\mu \\lambda }\\Gamma^\\lambda {}_{\\nu\\sigma }-\\Gamma^\\rho {}_{\\nu\\lambda }\\Gamma^\\lambda {}_{\\mu \\sigma }</span>",
+    "body": "<p>A metric specifies local intervals. At one event, freely falling coordinates can make the metric Minkowskian and its first derivatives zero. Across a region, curvature is detected by relative geodesic acceleration or by a vector changing under parallel transport around a closed path. The following sign convention fixes how the curvature components are assembled.</p><span class=\"fl-display\">R^\\rho {}_{\\sigma \\mu \\nu}=\\partial _\\mu \\Gamma^\\rho {}_{\\nu\\sigma }-\\partial _\\nu\\Gamma^\\rho {}_{\\mu \\sigma }+\\Gamma^\\rho {}_{\\mu \\lambda }\\Gamma^\\lambda {}_{\\nu\\sigma }-\\Gamma^\\rho {}_{\\nu\\lambda }\\Gamma^\\lambda {}_{\\mu \\sigma }</span>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Metric derivatives form connection coefficients <span class=\"fl-inline\">\\Gamma^\\rho_{\\mu\\nu}</span>, which describe how coordinate basis vectors vary and how freely falling paths appear to accelerate. By a coordinate choice the connection can vanish at one event. Commuting two covariant derivatives or transporting around a tiny loop leaves the Riemann tensor, constructed from connection derivatives and products. If that tensor is nonzero, no single coordinate transformation makes the metric Minkowskian throughout a finite neighborhood.</p>",
+    "body": "<p>For the metric-compatible, torsion-free connection used here, the metric and its first derivatives give</p><span class=\"fl-display\">\\Gamma^\\rho{}_{\\mu\\nu}=\\tfrac12g^{\\rho\\sigma}(\\partial_\\mu g_{\\sigma\\nu}+\\partial_\\nu g_{\\sigma\\mu}-\\partial_\\sigma g_{\\mu\\nu}).</span><p>The connection accounts for changes of the coordinate basis. On a vector, a covariant derivative adds <span class=\"fl-inline\">\\Gamma^\\rho{}_{\\mu\\sigma}V^\\sigma</span> to <span class=\"fl-inline\">\\partial_\\mu V^\\rho</span>. Apply two derivatives in opposite orders and subtract. Ordinary mixed derivatives cancel, leaving terms containing a derivative of the connection or a product of two connections.</p><span class=\"fl-display\">[\\nabla_\\mu,\\nabla_\\nu]V^\\rho=R^\\rho{}_{\\sigma\\mu\\nu}V^\\sigma</span><p>Even in coordinates with <span class=\"fl-inline\">\\Gamma=0</span> at the chosen event, its derivatives need not vanish there. A nonzero curvature tensor prevents a single coordinate system from making the metric constant and Minkowskian over a neighborhood containing that event.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>Gravitational time dilation is one face of a curved four-dimensional metric; spatial lengths also participate. Curvature is not simply the value of the gravitational acceleration. Uniform acceleration coordinates can have nonzero connection in flat spacetime, while tidal gravity signals nonzero curvature. The spacetime rectangle thought experiment exposes nonclosure when separated clocks accumulate different time.</p>",
+    "body": "<p>The spacetime rectangle thought experiment compares clocks at different positions. A difference in elapsed proper time can occur even in flat spacetime for an accelerated family of clocks. In a transport experiment one closes the path and compares the transported vector with its starting value at the same event. It is the change in that vector around a small contractible loop that probes curvature.</p>",
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>Riemann vanishes in flat spacetime even in accelerating coordinates. In local inertial coordinates at one event, connection vanishes but curvature may not. Reversing a transport loop reverses its infinitesimal holonomy. Contracting the Riemann tensor produces Ricci and scalar curvatures but can discard information.</p><p>Estimate an order of magnitude whenever a numerical scale is available. Agreement among these independent checks is stronger evidence than repeating the same algebra.</p>",
+    "body": "<p>Reversing a small loop reverses its oriented area and the leading change in the transported vector. In a local orthonormal frame a curvature component of magnitude <span class=\"fl-inline\">10^{-12}\\,\\mathrm{m^{-2}}</span> acting on an appropriately oriented unit vector around a small spatial square of side <span class=\"fl-inline\">100\\,\\mathrm m</span> gives a component change of order</p><span class=\"fl-display\">|R|A\\sim(10^{-12}\\,\\mathrm{m^{-2}})(10^4\\,\\mathrm{m^2})=10^{-8}.</span><p>A square of half that side gives about <span class=\"fl-inline\">2.5\\times10^{-9}</span>. Flat spacetime gives zero even in accelerating coordinates. A vanishing Ricci contraction alone cannot establish flatness, since contraction can discard components.</p>",
     "heading": "Independent checks"
    },
    {
@@ -381,6 +387,12 @@ Feynman.add('2-42', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>At <span class=\"fl-inline\">x=0</span>, <span class=\"fl-inline\">N=1</span> and <span class=\"fl-inline\">N''=2\\alpha</span>, so <span class=\"fl-inline\">R^1{}_{010}=2\\alpha</span> in the convention above. For nonzero <span class=\"fl-inline\">\\alpha</span> the curvature tensor is nonzero. Coordinates can remove the connection at one event while the tidal information survives.</p>"
+   },
+   {
+    "heading": "Self-check · Compare three stationary clocks",
+    "kind": "check",
+    "body": "<p>In the one-space, one-time metric of the example, let <span class=\"fl-inline\">N(x)=1+bx+\\alpha x^2</span>. Compare equally spaced clock rates at <span class=\"fl-inline\">x=-L,0,+L</span> relative to the center. Which combination isolates the curvature at the center? Assume <span class=\"fl-inline\">N&gt;0</span> and use proper spatial distance <span class=\"fl-inline\">x</span>.</p>",
+    "answer": "<p>Add the outer readings and subtract twice the center reading. The constant and linear terms cancel.</p><span class=\"fl-display\">\\frac{N(L)-2N(0)+N(-L)}{L^2}=2\\alpha=N''(0)</span><p>Since <span class=\"fl-inline\">N(0)=1</span>, the component <span class=\"fl-inline\">R^1{}_{010}=NN''</span> equals <span class=\"fl-inline\">2\\alpha</span> at the center. The difference between the two outer rates alone is <span class=\"fl-inline\">2bL</span> and can be nonzero in the flat accelerated case.</p>"
    }
   ]
  },
