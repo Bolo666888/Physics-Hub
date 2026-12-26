@@ -64,9 +64,9 @@ Feynman.add('3-10', 'answers', {
   "page": 5,
   "why": "<p>Exchange multiplies the singlet spin factor by <span class=\"fl-inline\">-1</span>. Since the total two-electron state must also gain a minus sign, the spatial factor must have exchange eigenvalue <span class=\"fl-inline\">+1</span>.</p>",
   "other": {
-   "A": "<p>Two antisymmetric factors would make the total state symmetric.</p>",
-   "B": "<p>Identical fermions require definite total antisymmetry.</p>",
-   "C": "<p>Pauli exclusion does not annihilate every singlet.</p>"
+   "A": "<p>Two antisymmetric factors would give a symmetric total state, since the two minus signs multiply.</p>",
+   "B": "<p>The singlet has definite spin exchange parity. Any antisymmetric spatial part would give a forbidden symmetric total contribution.</p>",
+   "C": "<p>A symmetric spatial product of the same orbital at both positions is allowed for a singlet and can be nonzero at coincidence.</p>"
   }
  },
  "MCQ-08": {
@@ -74,9 +74,9 @@ Feynman.add('3-10', 'answers', {
   "page": 5,
   "why": "<p>For complete electron coordinates including spin, <span class=\"fl-inline\">P_{12}\\Psi=-\\Psi</span>. This excludes a nonzero symmetric total state. The sign can come from the spatial part or the spin part when the state factors.</p>",
   "other": {
-   "B": "<p>Opposite spins can form an antisymmetric singlet with symmetric space.</p>",
-   "C": "<p>The singlet is allowed.</p>",
-   "D": "<p>Exchange symmetry enables rather than eliminates chemical structure.</p>"
+   "B": "<p>The shared orbital gives a symmetric spatial factor. The singlet supplies the required minus sign.</p>",
+   "C": "<p>A spin triplet is symmetric under exchange. The spatial sign makes the total state antisymmetric.</p>",
+   "D": "<p>Distinct orbitals allow a nonzero determinant even with parallel spins. Exchanging the electrons changes its sign.</p>"
   }
  },
  "MCQ-09": {
@@ -84,9 +84,9 @@ Feynman.add('3-10', 'answers', {
   "page": 6,
   "why": "<p>Let <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">v</span> be the two assignments of electrons to orbitals on opposite centers. In the combinations <span class=\"fl-inline\">u\\pm v</span> the energy numerator contains</p><span class=\"fl-display\">\\pm2\\operatorname{Re}\\langle u|H|v\\rangle</span><p>in addition to the diagonal terms. After normalization the two spatial symmetries can therefore have different energies under the same Hamiltonian.</p>",
   "other": {
-   "A": "<p>Particle labels are not observable sources of force.</p>",
-   "B": "<p>No classical crossing is required.</p>",
-   "D": "<p>Coulomb repulsion remains part of the Hamiltonian.</p>"
+   "A": "<p>Exchanging the electrons takes <span class=\"fl-inline\">u</span> to <span class=\"fl-inline\">v</span> and leaves <span class=\"fl-inline\">H</span> invariant. Their diagonal expectations are equal.</p>",
+   "B": "<p>The Coulomb repulsion has the same sign in both sectors. The spatial probability distribution can change its expectation.</p>",
+   "D": "<p>In that limit the two normalized energy quotients have identical numerators and denominators.</p>"
   }
  },
  "MCQ-10": {
@@ -94,19 +94,19 @@ Feynman.add('3-10', 'answers', {
   "page": 6,
   "why": "<p>In a stationary superposition <span class=\"fl-inline\">c_1|K_1\\rangle+c_2|K_2\\rangle</span>, both coefficients acquire the same overall energy phase. Their relative weight stays fixed. The drawings represent possible bond arrangements contributing to one quantum state.</p>",
   "other": {
-   "A": "<p>The eigenstate can be stationary.</p>",
-   "C": "<p>Six orbitals and many configurations exist.</p>",
-   "D": "<p>Equivalent bond lengths reveal delocalization.</p>"
+   "A": "<p>Such a change requires dynamics beyond the common phase of one energy eigenstate.</p>",
+   "C": "<p>A configuration coupled to another is generally not an energy eigenstate. The full stationary combination evolves at its eigenenergy.</p>",
+   "D": "<p>A coherent superposition retains its phase relation in stationary evolution. Distinct configurations alone cause no loss of coherence.</p>"
   }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 6,
-  "why": "<p>For normalized configurations <span class=\"fl-inline\">|A\\rangle,|B\\rangle</span> set <span class=\"fl-inline\">S=\\langle A|B\\rangle</span>. Expanding the norm includes both cross terms.</p><span class=\"fl-display\">\\|\\,|A\\rangle\\pm|B\\rangle\\,\\|^2=2\\pm2\\operatorname{Re}S.</span><p>The proper normalization factors therefore depend on their overlap, and reduce to <span class=\"fl-inline\">1/\\sqrt2</span> for orthogonal configurations.</p>",
+  "why": "<p>Expand the self-overlap before choosing a normalization factor. For normalized configurations <span class=\"fl-inline\">\\lvert A\\rangle,\\lvert B\\rangle</span> with <span class=\"fl-inline\">S=\\langle A\\vert B\\rangle</span>,</p><span class=\"fl-display\">\\|\\,|A\\rangle\\pm|B\\rangle\\,\\|^2=2\\pm2\\operatorname{Re}S.</span><p>For the sum the squared norm is <span class=\"fl-inline\">2+2(1/4)=5/2</span>. A positive multiplier <span class=\"fl-inline\">N</span> must obey <span class=\"fl-inline\">N^2(5/2)=1</span>, giving <span class=\"fl-inline\">N=\\sqrt{2/5}</span>. At zero overlap this procedure recovers <span class=\"fl-inline\">1/\\sqrt2</span>.</p>",
   "other": {
-   "B": "<p>Energy units are unrelated to state overlap.</p>",
-   "C": "<p>If <i>S=1</i>, the difference can vanish.</p>",
-   "D": "<p>No optical field is needed to define overlap.</p>"
+   "B": "<p>This would work for zero overlap. Here each of the two cross terms contributes <span class=\"fl-inline\">1/4</span> to the squared norm.</p>",
+   "C": "<p>This factor normalizes the difference, where the two cross terms subtract.</p>",
+   "D": "<p>This is the inverse squared norm. The factor multiplying the ket enters the squared norm twice.</p>"
   }
  },
  "MCQ-12": {
@@ -114,19 +114,19 @@ Feynman.add('3-10', 'answers', {
   "page": 7,
   "why": "<p>Energy matching selects a possible line. For light polarized along <span class=\"fl-inline\">\\mathbf e</span> the transition amplitude contains <span class=\"fl-inline\">\\langle f|\\mathbf e\\cdot\\hat{\\mathbf d}|i\\rangle</span>. If symmetry forces it to zero, the electric-dipole intensity also vanishes at this order.</p>",
   "other": {
-   "A": "<p>Transitions can occur between zero-permanent-dipole states.</p>",
-   "B": "<p>Classical drawing motion is not the mechanism.</p>",
-   "D": "<p>Only differences and matrix elements matter.</p>"
+   "A": "<p>Permanent moments are diagonal expectations. An off-diagonal dipole can connect states even if both diagonal expectations vanish.</p>",
+   "B": "<p>Orthogonal energy eigenstates can be connected because the dipole operator acts on the initial ket before projection.</p>",
+   "D": "<p>The interaction takes a dot product. A perpendicular dipole gives zero for this polarization.</p>"
   }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 7,
-  "why": "<p>As an illustration, in a box of length <span class=\"fl-inline\">L</span> the energies scale as <span class=\"fl-inline\">n^2/L^2</span>. For a fixed pair of levels a longer box reduces the gap and increases <span class=\"fl-inline\">\\lambda=hc/\\Delta E</span>. Real conjugated chains change occupation and geometry too, so this is a trend.</p>",
+  "why": "<p>In an infinite well, the difference of two energies is</p><span class=\"fl-display\">\\Delta E=\\frac{\\pi^2\\hbar^2}{2mL^2}(n_f^2-n_i^2).</span><p>Keeping the same pair of levels and doubling <span class=\"fl-inline\">L</span> divides the gap by four. Since <span class=\"fl-inline\">\\lambda=hc/\\Delta E</span>, the photon wavelength increases by four. Real conjugated chains can change their occupations and geometry too, so this fixed-level scaling is an illustration.</p>",
   "other": {
-   "A": "<p>This is the opposite common trend.</p>",
-   "B": "<p>Transition strength is not forced to vanish.</p>",
-   "C": "<p>Absorption versus emission depends on population and excitation.</p>"
+   "A": "<p>The gap follows the inverse square of length. The wavelength changes inversely with that gap.</p>",
+   "B": "<p>Holding the labels fixed leaves the difference of squared quantum numbers unchanged, but the common energy scale still changes.</p>",
+   "C": "<p>A linear change would miss the square of length in the confinement energies of this model.</p>"
   }
  },
  "MCQ-14": {
@@ -134,19 +134,19 @@ Feynman.add('3-10', 'answers', {
   "page": 8,
   "why": "<p>For a photon in vacuum <span class=\"fl-inline\">\\Delta E=h\\nu=hc/\\lambda</span>. If the band moves from <span class=\"fl-inline\">450</span> to <span class=\"fl-inline\">600\\,\\mathrm{nm}</span>, for example, the new gap is <span class=\"fl-inline\">450/600=0.75</span> times the original one.</p>",
   "other": {
-   "A": "<p>Higher energy means shorter wavelength.</p>",
-   "C": "<p>Electronic color is quantum spectroscopy.</p>",
-   "D": "<p>Absorption gaps are positive for upward transitions.</p>"
+   "A": "<p>This is the fractional increase in wavelength. Photon energy is inversely proportional to wavelength.</p>",
+   "C": "<p>The fractional energy decrease is <span class=\"fl-inline\">1-450/600</span>. Using the initial wavelength in the denominator of this difference overestimates the decrease.</p>",
+   "D": "<p>Halving the gap would double the wavelength to <span class=\"fl-inline\">900\\,\\mathrm{nm}</span>.</p>"
   }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 8,
-  "why": "<p>A visible gap identifies which photon energy could drive the transition. The electric-dipole absorption strength also involves <span class=\"fl-inline\">|\\langle f|\\hat d|i\\rangle|^2</span>. A small or vanishing matrix element can leave very little visible absorption.</p>",
+  "why": "<p>The visible gap determines where the transition falls. For the same polarization and otherwise identical conditions the ratio of electric-dipole line strengths is</p><span class=\"fl-display\">\\frac{S_2}{S_1}=\\frac{\\lvert d_2\\rvert^2}{\\lvert d_1\\rvert^2}=\\left(\\frac1{10}\\right)^2=\\frac1{100}.</span><p>A weak or symmetry-forbidden dipole can therefore leave a molecule only faintly colored even with a visible gap.</p>",
   "other": {
-   "A": "<p>Visible molecular absorption is common.</p>",
-   "B": "<p>Absolute energy origin is irrelevant.</p>",
-   "C": "<p>No structural feature guarantees unit absorption.</p>"
+   "A": "<p>Equal gaps select the same photon energy, yet the two transition amplitudes can differ.</p>",
+   "B": "<p>This is the amplitude ratio. The line strength involves the modulus squared of the matrix element.</p>",
+   "C": "<p>No third factor of the dipole enters the squared transition amplitude. The shared transition frequency also cancels.</p>"
   }
  },
  "MCQ-16": {

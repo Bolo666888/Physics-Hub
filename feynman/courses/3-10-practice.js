@@ -75,108 +75,108 @@ Feynman.add('3-10', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>For two electrons in a spin singlet, what spatial symmetry is required?</p>",
+   "prompt": "<p>Two electrons in a spin singlet have a nonzero spatial factor <span class=\"fl-inline\">\\psi(\\mathbf r_1,\\mathbf r_2)</span>. What must be true of that factor?</p>",
    "choices": [
-    "Both spatial and spin factors are antisymmetric.",
-    "No definite exchange symmetry.",
-    "Zero spatial wavefunction everywhere.",
-    "Symmetric."
+    "It must be antisymmetric under exchange.",
+    "It can mix symmetric and antisymmetric parts in any proportion.",
+    "It must vanish whenever the two positions coincide.",
+    "It must be symmetric under exchange."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>What does the Pauli principle forbid?</p>",
+   "prompt": "<p>Which nonzero two-electron state is forbidden by the Pauli principle?</p>",
    "choices": [
-    "A total two-electron state that is symmetric under exchange.",
-    "Two opposite-spin electrons sharing any spatial orbital.",
-    "Every spin singlet.",
-    "All molecular bonding between identical fermions."
+    "A state symmetric under exchange of both the spatial and spin coordinates.",
+    "Two electrons occupying one spatial orbital with a singlet spin state.",
+    "A triplet spin state with an antisymmetric spatial factor.",
+    "Two parallel spins occupying distinct orthogonal orbitals in an antisymmetrized product."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What is electron exchange energy in the hydrogen molecule?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">u</span> and <span class=\"fl-inline\">v</span> assign two electrons to opposite centers in the two possible orders. What can split the energies of the normalized spatial combinations <span class=\"fl-inline\">u+v</span> and <span class=\"fl-inline\">u-v</span> under a common exchange-symmetric Hamiltonian?</p>",
    "choices": [
-    "A new classical force carried by electron name labels.",
-    "A collision energy that exists only when trajectories cross.",
-    "An interference consequence of indistinguishable assignment amplitudes and required symmetry.",
-    "A violation of electron-electron repulsion."
+    "Different diagonal energies for assignments related only by relabeling.",
+    "A change of sign of the electron repulsion in the singlet.",
+    "Interference terms in the energy and overlap of the two assignment amplitudes.",
+    "A difference that survives even for equal diagonal entries and zero overlap and off-diagonal coupling."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>How should the two Kekulé drawings of benzene be interpreted?</p>",
+   "prompt": "<p>A benzene energy eigenstate is represented using two Kekulé configurations. How do their expansion coefficients evolve under a fixed Hamiltonian?</p>",
    "choices": [
-    "As structures that the molecule classically flips between at a measured rate.",
-    "As useful basis configurations contributing to stationary delocalized states.",
-    "As the only two electronic states benzene possesses.",
-    "As six isolated double bonds with no quantum coupling."
+    "Their relative magnitudes must alternate periodically between zero and one.",
+    "Both acquire the same overall phase, leaving their relative weights fixed.",
+    "They acquire independent phases set by the diagonal configuration energies.",
+    "Their relative phase is randomized because the drawings show distinct bonds."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Why is overlap <i>S</i> included when normalizing two valence-bond configurations?</p>",
+   "prompt": "<p>Two normalized valence-bond states have real overlap <span class=\"fl-inline\">S=1/4</span>. What positive factor normalizes their sum?</p>",
    "choices": [
-    "The two configuration states need not be orthogonal.",
-    "Their energies have different physical units.",
-    "Probability conservation requires <i>S=1</i>.",
-    "Overlap represents photon intensity."
+    "<span class=\"fl-inline\">\\sqrt{2/5}</span>",
+    "<span class=\"fl-inline\">1/\\sqrt2</span>",
+    "<span class=\"fl-inline\">\\sqrt{2/3}</span>",
+    "<span class=\"fl-inline\">2/5</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>What additional criterion besides an energy gap is required for electric-dipole absorption?</p>",
+   "prompt": "<p>In addition to a resonant photon energy, what is needed for a nonzero electric-dipole absorption amplitude for a specified polarization?</p>",
    "choices": [
-    "A permanent dipole in both stationary states.",
-    "A classical alternation between Kekulé drawings.",
-    "A nonzero transition dipole matrix element with the proper symmetry.",
-    "A negative absolute energy."
+    "Different permanent dipole moments in the two levels.",
+    "A nonzero overlap <span class=\"fl-inline\">\\langle f\\vert i\\rangle</span> between the two stationary states.",
+    "A nonzero matrix element of the dipole component along the light’s electric polarization.",
+    "A transition dipole perpendicular to the electric polarization."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What generally happens when effective conjugation length increases?</p>",
+   "prompt": "<p>In a one-dimensional box model of conjugation, the effective length grows by a factor of two and the pair of quantum numbers is held fixed. How does the absorption wavelength change?</p>",
    "choices": [
-    "Every transition shifts to higher energy with no exception.",
-    "All oscillator strengths become zero.",
-    "The molecule must emit rather than absorb visible light.",
-    "Some electronic spacings decrease, often shifting absorption to longer wavelengths."
+    "It falls to one quarter.",
+    "It stays fixed.",
+    "It doubles.",
+    "It quadruples."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>If a molecular modification shifts absorption to a longer wavelength, how has the corresponding photon-energy gap changed?</p>",
+   "prompt": "<p>A dye’s absorption band shifts from <span class=\"fl-inline\">450\\,\\mathrm{nm}</span> to <span class=\"fl-inline\">600\\,\\mathrm{nm}</span> in vacuum. How does its photon-energy gap change?</p>",
    "choices": [
-    "It increased.",
-    "It decreased.",
-    "It stayed fixed because color is classical.",
-    "It became negative."
+    "It increases by one third.",
+    "It decreases by one quarter.",
+    "It decreases by one third.",
+    "It decreases by one half."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>Why might a molecule with a visible-range gap still be weakly colored?</p>",
+   "prompt": "<p>Two dye transitions lie at the same visible wavelength. The second has one tenth the magnitude of the first transition dipole along the polarization. With other factors equal, what is the ratio of their electric-dipole line strengths, second to first?</p>",
    "choices": [
-    "Visible photons cannot interact with molecules.",
-    "Only the absolute ground energy controls intensity.",
-    "Conjugation guarantees probability one absorption.",
-    "Its transition dipole can be small or symmetry forbidden."
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">1/10</span>",
+    "<span class=\"fl-inline\">1/1000</span>",
+    "<span class=\"fl-inline\">1/100</span>"
    ],
    "section": "5"
   },
