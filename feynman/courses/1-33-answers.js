@@ -462,7 +462,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-47": {
   "answer": "C",
   "page": 15,
-  "why": "<p>The effective extraordinary index equals the ordinary index along the optic axis, removing directional and image splitting.</p><p><b>Diagnostic note.</b> The optic axis is defined by absence of double refraction for propagation along it.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\theta</span> be the angle between the wave vector and the optic axis. For a uniaxial dielectric, with principal indices <span class=\"fl-inline\">n_o,n_e</span>, the effective extraordinary phase index obeys</p><span class=\"fl-display\">\\frac1{n_{\\rm eff}^2}=\\frac{\\cos^2\\theta}{n_o^2}+\\frac{\\sin^2\\theta}{n_e^2}.</span><p>At <span class=\"fl-inline\">\\theta=0</span> the extraordinary index becomes <span class=\"fl-inline\">n_o</span>. The two transverse states then have the same phase speed, and symmetry prevents angular walk-off along that axis.</p>",
   "other": {
    "A": "<p>Along the optic axis the two modes become degenerate rather than maximally separated.</p>",
    "B": "<p>Both independent transverse polarizations remain possible at the degeneracy.</p>",
@@ -472,7 +472,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-48": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The ellipsoidal wave-normal surface has a normal not generally radial, so group velocity and Poynting flow walk off.</p><p><b>Diagnostic note.</b> \"Extraordinary\" means tensor dispersion, not an exemption from Maxwell boundary conditions.</p>",
+  "why": "<p>Put the optic axis along <span class=\"fl-inline\">z</span>. At a fixed frequency the extraordinary wave vectors in the <span class=\"fl-inline\">xz</span> plane trace an ellipse.</p><span class=\"fl-display\">\\frac{k_x^2}{n_e^2}+\\frac{k_z^2}{n_o^2}=\\frac{\\omega^2}{c^2}.</span><p>The normal to this curve points along <span class=\"fl-inline\">(k_x/n_e^2,k_z/n_o^2)</span>. It generally differs from the radial direction <span class=\"fl-inline\">(k_x,k_z)</span>. In a transparent crystal the energy can therefore travel at an angle to the wave normal, producing walk-off.</p>",
   "other": {
    "A": "<p>An anisotropic tensor response changes the relation among <b><i>E</i></b>, <b><i>D</i></b>, wavevector, and energy flow.</p>",
    "B": "<p>Collinearity of wave-normal and energy flow is the ordinary spherical-surface case, not general extraordinary behavior.</p>",
@@ -482,7 +482,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Equal opposite circular components with fixed phase have rotating parts that recombine into one oscillating line.</p><p><b>Diagnostic note.</b> Changing the relative circular phase rotates the linear axis; changing relative circular amplitude produces ellipticity.</p>",
+  "why": "<p>Use <span class=\"fl-inline\">\\mathbf e_\\pm=(\\hat{\\mathbf x}\\pm i\\hat{\\mathbf y})/\\sqrt2</span>. A linear field at angle <span class=\"fl-inline\">\\psi</span> has a unit vector that can be written</p><span class=\"fl-display\">\\hat{\\mathbf x}\\cos\\psi+\\hat{\\mathbf y}\\sin\\psi</span><span class=\"fl-display\">=\\frac{e^{-i\\psi}\\mathbf e_++e^{i\\psi}\\mathbf e_-}{\\sqrt2}.</span><p>Both coefficients have magnitude <span class=\"fl-inline\">1/\\sqrt2</span>. Their relative phase specifies the line orientation. For example, changing that phase difference by <span class=\"fl-inline\">\\pi/2</span> rotates the axis by <span class=\"fl-inline\">45^\\circ</span> in this convention.</p>",
   "other": {
    "A": "<p>Unequal incoherent helicities would generally give partial circular polarization rather than a definite linear field.</p>",
    "C": "<p>Both components share the same optical frequency; helicity is not a frequency multiplier.</p>",
@@ -492,10 +492,10 @@ Feynman.add('1-33', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Each photon contributes spin magnitude <i>ℏ</i>, while <i>N=U/(ℏ ω)</i>, so <i>Nℏ =U/ω</i>.</p><p><b>Diagnostic note.</b> Reversing helicity reverses the sign; the magnitude stated here assumes fully circular polarization and complete absorption.</p>",
+  "why": "<p>A circularly polarized plane-wave photon carries energy <span class=\"fl-inline\">\\hbar\\omega</span> and spin projection <span class=\"fl-inline\">+\\hbar</span> or <span class=\"fl-inline\">-\\hbar</span> along the beam. For complete absorption of energy <span class=\"fl-inline\">U</span> at a single helicity, the photon count is <span class=\"fl-inline\">N=U/(\\hbar\\omega)</span>. Thus</p><span class=\"fl-display\">|J_z|=N\\hbar=\\frac U\\omega.</span><p>The units are joule-seconds, as required for angular momentum. Reversing helicity reverses the transferred spin without changing its magnitude.</p>",
   "other": {
    "A": "<p><i>Uω</i> has units of power-like energy per time rather than angular momentum.</p>",
-   "B": "<p>This expression has the wrong dependence on pulse energy and does not give total transferred spin.</p>",
+   "B": "<p>This dimensionless ratio is the reciprocal photon count. Angular momentum per absorbed photon must be multiplied by the count.</p>",
    "D": "<p><i>U/c</i> has momentum units and describes the scale of linear momentum, not angular momentum.</p>"
   }
  },

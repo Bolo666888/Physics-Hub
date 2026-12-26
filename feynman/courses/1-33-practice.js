@@ -567,7 +567,7 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>Which statement about an extraordinary wave is correct?</p>",
+   "prompt": "<p>For an extraordinary wave in a transparent uniaxial dielectric, which statement is correct?</p>",
    "choices": [
     "Its electric field and wavevector must behave exactly as in vacuum.",
     "Its energy always flows exactly along its wavevector.",
@@ -591,12 +591,12 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-50",
    "page": 13,
-   "prompt": "<p>Fully absorbed circularly polarized energy <i>U</i> at angular frequency <i>ω</i> transfers spin angular momentum of magnitude</p>",
+   "prompt": "<p>A target absorbs a circularly polarized monochromatic beam completely. If the absorbed energy is <span class=\"fl-inline\">U</span> and the angular frequency is <span class=\"fl-inline\">\\omega</span>, what is the magnitude of the spin angular momentum transferred along the beam?</p>",
    "choices": [
-    "<i>Uω</i>.",
-    "<i>ℏ ω/U</i>.",
-    "<i>U/ω</i>.",
-    "<i>U/c</i>."
+    "<span class=\"fl-inline\">U\\omega</span>",
+    "<span class=\"fl-inline\">\\hbar\\omega/U</span>",
+    "<span class=\"fl-inline\">U/\\omega</span>",
+    "<span class=\"fl-inline\">U/c</span>"
    ],
    "section": "7"
   },
