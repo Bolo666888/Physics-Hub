@@ -364,19 +364,19 @@ Feynman.add('2-09', 'answers', {
   "page": 24,
   "why": "<p>In a common mature storm the main negative region lies below a positive one. A smaller lower positive pocket can coexist with both. The distribution has a large dipole moment even if the total charge is small.</p>",
   "other": {
-   "A": "<p>One thin layer cannot put the main opposite charges at different heights.</p>",
-   "B": "<p>An approximately neutral cloud can still contain large separated charges and an appreciable field.</p>",
-   "C": "<p>The signs and heights are inferred from field soundings and their variation with location.</p>"
+   "A": "<p>This reverses the stated main polarity. Such an inverted profile requires a different sign assignment.</p>",
+   "B": "<p>Two like-signed layers do not form the model's main dipole. It requires separated opposite charges.</p>",
+   "C": "<p>A small net charge can coexist with a large dipole moment if opposite charges are separated in height. Local neutrality everywhere would remove that separation.</p>"
   }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 25,
-  "why": "<p>Make a profile of electric field versus height. Where the horizontal variation is weak, the sign of the vertical field gradient indicates the sign of the local charge density. Compare both polarities and their heights with the prediction.</p>",
+  "why": "<p>The divergence is approximately <span class=\"fl-inline\">dE_z/dz</span> when the two horizontal derivatives can be neglected. Gauss's law gives</p><span class=\"fl-display\">\\rho\\simeq\\epsilon_0\\frac{dE_z}{dz}.</span><p>The negative lower slope therefore indicates negative charge there. The positive upper slope indicates positive charge aloft. A field profile tests the signs and locations together.</p>",
   "other": {
-   "A": "<p>One thin layer cannot put the main opposite charges at different heights.</p>",
-   "B": "<p>A global mean smooths out precisely the vertical structure the model must explain.</p>",
-   "D": "<p>Reversing a field sensor would interchange the apparent signs of the charge layers.</p>"
+   "A": "<p>The upper layer has a positive field gradient. Its charge density follows that gradient even when the field itself points downward.</p>",
+   "B": "<p>This uses the negative sign from the potential-gradient relation. The divergence of the electric field carries a positive coefficient in Gauss's law.</p>",
+   "D": "<p>A potential reference is unnecessary for a field derivative. Under the stated approximation the vertical slope determines the divergence.</p>"
   }
  },
  "MCQ-39": {
@@ -384,19 +384,19 @@ Feynman.add('2-09', 'answers', {
   "page": 25,
   "why": "<p>Suppose a stroke removes <span class=\"fl-inline\">20\\,\\mathrm C</span> and the charge is replenished in <span class=\"fl-inline\">10\\,\\mathrm s</span>. The mean replacement current is <span class=\"fl-inline\">2\\,\\mathrm A</span>. This concerns the comparatively slow storm generator, distinct from the large brief discharge current.</p>",
   "other": {
-   "A": "<p>A growing reservoir of separated charge requires a net current into it.</p>",
-   "B": "<p>Both the quantity removed and the time needed to restore it enter the estimate.</p>",
-   "D": "<p>Another stroke can draw on a different region or occur before full recovery.</p>"
+   "A": "<p>Dividing time by charge gives seconds per coulomb. Current requires coulombs per second.</p>",
+   "B": "<p>Multiplying charge by time gives coulomb seconds. The average rate requires division by the elapsed time.</p>",
+   "D": "<p>A <span class=\"fl-inline\">20\\,\\mathrm C</span> transfer in a millisecond would average this current. The given interval is the much slower recharge.</p>"
   }
  },
  "MCQ-40": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Take the difference between the charge just after the discharge and that at recovery. Divide the amount restored by the elapsed recovery time. The units are coulombs per second, or amperes. Ongoing leakage would require a larger source current.</p>",
+  "why": "<p>Count the separation current as inward and leakage as outward. Then <span class=\"fl-inline\">\\Delta Q/\\Delta t=I_{\\rm sep}-I_{\\rm leak}</span>. Rearranging gives</p><span class=\"fl-display\">I_{\\rm sep}=\\frac{20\\,\\mathrm C}{10\\,\\mathrm s}+0.50\\,\\mathrm A</span><span class=\"fl-display\">=2.5\\,\\mathrm A.</span><p>The source supplies <span class=\"fl-inline\">25\\,\\mathrm C</span>, of which <span class=\"fl-inline\">5\\,\\mathrm C</span> leaks away.</p>",
   "other": {
-   "A": "<p>The recovery time and recovered charge must refer to the same storm region.</p>",
-   "B": "<p>A millisecond discharge time and a many-second recovery time give very different currents.</p>",
-   "D": "<p>Another stroke can draw on a different region or occur before full recovery.</p>"
+   "A": "<p>Subtracting leakage from the observed gain treats losses as helping restore charge. The source must compensate for them.</p>",
+   "B": "<p>This is the measured net rate of increase, after leakage has removed some of the supplied charge.</p>",
+   "D": "<p>Leakage removes <span class=\"fl-inline\">5.0\\,\\mathrm C</span> over the interval. This amount is a charge and must be added to the net gain before dividing by time.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('2-09', 'answers', {
   "page": 26,
   "why": "<p>The field displaces positive and negative charge slightly in opposite directions inside a droplet. It produces two poles while leaving the droplet neutral overall. Capturing an outside ion can then change its net charge.</p>",
   "other": {
-   "A": "<p>Producing poles explains one step. Net capture and transport rates still have to fit observations.</p>",
-   "C": "<p>Zero net charge does not imply zero dipole moment in an applied field.</p>",
-   "D": "<p>The ambient field and the droplet response determine the strength of polarization.</p>"
+   "A": "<p>An external field can rearrange charge already in the droplet. Changing its total requires charge to cross the boundary.</p>",
+   "C": "<p>Positive and negative charge can separate internally even when their sum vanishes.</p>",
+   "D": "<p>A remaining interior field would keep driving the mobile charges. At electrostatic equilibrium the conducting interior has zero field.</p>"
   }
  },
  "MCQ-42": {
@@ -414,9 +414,9 @@ Feynman.add('2-09', 'answers', {
   "page": 27,
   "why": "<p>In a proposed capture model, opposite poles attract opposite signs of ion. Relative airflow brings more ions past one face than the other. Unequal capture rates can therefore leave a net charge even though polarization alone cannot.</p>",
   "other": {
-   "A": "<p>A local flow past an individual droplet controls which ions actually reach its surface.</p>",
-   "C": "<p>The direction of flow relative to the poles determines which sign is captured preferentially.</p>",
-   "D": "<p>Producing poles explains one step. Net capture and transport rates still have to fit observations.</p>"
+   "A": "<p>Equal numbers of singly charged ions of each sign add zero net charge, even if they land at different poles.</p>",
+   "C": "<p>Stronger polarization alone rearranges equal positive and negative amounts within the boundary.</p>",
+   "D": "<p>Changing the dipole orientation changes its spatial distribution while preserving the total charge.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('2-09', 'answers', {
   "page": 28,
   "why": "<p>A mechanism can put the correct sign at the top and still move too little charge per second. It must operate at the observed altitude with the water or ice particles actually present and replenish the charge on time.</p>",
   "other": {
-   "A": "<p>A sketch of charge trajectories alone cannot tell whether enough charge moves per second.</p>",
-   "B": "<p>Testing the mechanism requires observations that constrain polarity, temperature, altitude and rate.</p>",
-   "C": "<p>Charge recovery after a discharge gives direct evidence for a nonzero separation rate.</p>"
+   "A": "<p>Different particles can move differently. Those differences can help separate charge in the first place.</p>",
+   "B": "<p>Rapid discharge and gradual rebuilding have distinct timescales. The generator model needs to reproduce the rebuilding rate.</p>",
+   "C": "<p>Oppositely charged particles can be redistributed to separate charge while conserving the total.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('2-09', 'answers', {
   "page": 28,
   "why": "<p>Test distinct predictions independently. For example, use a field profile to locate charge layers, sample particles at those heights, and compare the calculated separation current with the observed charge recovery following a discharge.</p>",
   "other": {
-   "B": "<p>Two storms with the same mean current may have very different particles and vertical structure.</p>",
-   "C": "<p>A sketch of charge trajectories alone cannot tell whether enough charge moves per second.</p>",
-   "D": "<p>The wrong polarity or a current smaller by orders of magnitude can rule out a model.</p>"
+   "B": "<p>Both mechanisms predict that sign. Greater precision on a shared prediction provides little separation.</p>",
+   "C": "<p>A nearly neutral cloud can support large separated charges. Its total says little about their distribution or the carriers.</p>",
+   "D": "<p>Flash frequency by itself does not determine a separation current. Each flash may remove a different amount of charge.</p>"
   }
  },
  "MCQ-45": {

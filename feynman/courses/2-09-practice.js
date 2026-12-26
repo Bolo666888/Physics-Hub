@@ -435,96 +435,96 @@ Feynman.add('2-09', 'practice', {
   {
    "id": "MCQ-37",
    "page": 14,
-   "prompt": "<p>Which statement about charge layers is best?</p>",
+   "prompt": "<p>In a common mature storm with a normal-polarity main dipole, which vertical charge profile would be consistent with the model even if a smaller lower pocket is also present?</p>",
    "choices": [
-    "All storm charge occupies one thin layer.",
-    "The quantity is zero under every atmospheric condition.",
-    "No measurement or boundary condition is needed.",
-    "Common mature storms have main positive charge aloft and main negative charge lower down."
+    "A dominant negative region above a dominant positive one.",
+    "Two principal positive layers with no compensating negative region.",
+    "A uniform neutral mixture throughout the cloud.",
+    "A main positive region above a main negative region."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 14,
-   "prompt": "<p>Which reasoning test best follows from this claim: Common mature storms have main positive charge aloft and main negative charge lower down.</p>",
+   "prompt": "<p>A balloon crosses two broad cloud layers. Horizontal field variation is negligible. With <span class=\"fl-inline\">z</span> upward, <span class=\"fl-inline\">E_z</span> decreases with height in the lower layer and increases with height in the upper one. Which charge signs follow from Gauss's law?</p>",
    "choices": [
-    "All storm charge occupies one thin layer.",
-    "Replace every local value by the same global average.",
-    "A viable model must reproduce sign and height.",
-    "Ignore sign, scale, and instrument disturbance."
+    "Both layers are negative.",
+    "Positive below and negative above.",
+    "Negative below and positive above.",
+    "Neither sign can be found without the potential at the ground."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>Which statement about recharge current is best?</p>",
+   "prompt": "<p>A discharge removes <span class=\"fl-inline\">20\\,\\mathrm C</span> of separated charge from a storm. The storm replaces that charge in <span class=\"fl-inline\">10\\,\\mathrm s</span> with negligible leakage. What is its average recharge current?</p>",
    "choices": [
-    "The quantity is zero under every atmospheric condition.",
-    "No measurement or boundary condition is needed.",
-    "Charge rebuilt over a measured recovery time implies ampere-scale storm current.",
-    "Recovery time is exactly the next-stroke interval."
+    "<span class=\"fl-inline\">0.50\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">200\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">2.0\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">20\\,\\mathrm{kA}</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>Which reasoning test best follows from this claim: Charge rebuilt over a measured recovery time implies ampere-scale storm current.</p>",
+   "prompt": "<p>A charge layer gains a net <span class=\"fl-inline\">20\\,\\mathrm C</span> in <span class=\"fl-inline\">10\\,\\mathrm s</span> after a discharge. During recovery, leakage removes <span class=\"fl-inline\">0.50\\,\\mathrm A</span> continuously. What mean separation current is needed?</p>",
    "choices": [
-    "Replace every local value by the same global average.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Estimate <i>I~Δ Q/Δ t</i>.",
-    "Recovery time is exactly the next-stroke interval."
+    "<span class=\"fl-inline\">1.5\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">2.0\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">2.5\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">5.0\\,\\mathrm A</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 15,
-   "prompt": "<p>Which statement about polarization is best?</p>",
+   "prompt": "<p>A neutral conducting droplet is placed in an electric field. Before any ions cross its surface, what can the field do?</p>",
    "choices": [
-    "Polarization proves one complete storm theory.",
-    "A field polarizes a hydrometeor before selective ion capture.",
-    "The quantity is zero under every atmospheric condition.",
-    "No measurement or boundary condition is needed."
+    "Give the droplet a net charge of the same sign as the nearest external charge.",
+    "Induce oppositely charged regions while keeping the net charge zero.",
+    "Leave its charge distribution unchanged because the initial total is zero.",
+    "Maintain a nonzero interior static field after all mobile charges equilibrate."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 15,
-   "prompt": "<p>Which reasoning test best follows from this claim: A field polarizes a hydrometeor before selective ion capture.</p>",
+   "prompt": "<p>In a proposed ion-capture mechanism, a polarized droplet passes through air containing both ion signs. What can turn the induced charge separation into a net droplet charge?</p>",
    "choices": [
-    "Replace every local value by the same global average.",
-    "Induced poles plus relative airflow can bias attachment.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Polarization proves one complete storm theory."
+    "Equal capture rates of ions with equal and opposite charges.",
+    "Relative airflow that favors capture of one ion sign at the more exposed pole.",
+    "A stronger external field while the droplet remains isolated from any charge transfer.",
+    "A rotation of the induced dipole without attachment or emission."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-43",
    "page": 15,
-   "prompt": "<p>Which statement about theory testing is best?</p>",
+   "prompt": "<p>A model places the main positive and negative storm charges at the observed heights. Which additional requirement is crucial for a viable separation mechanism?</p>",
    "choices": [
-    "A plausible sketch needs no current budget.",
-    "No measurement or boundary condition is needed.",
-    "The quantity is zero under every atmospheric condition.",
-    "Charge-separation models must match sign, rate, phase, altitude, and particle physics."
+    "It must give equal mobilities to particles of every size.",
+    "It must identify the bright discharge current with the slower recharge current.",
+    "It must keep every droplet neutral while assigning the cloud a charge.",
+    "It must move charge fast enough with the water or ice particles present in those layers."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 15,
-   "prompt": "<p>Which reasoning test best follows from this claim: Charge-separation models must match sign, rate, phase, altitude, and particle physics.</p>",
+   "prompt": "<p>Two proposed mechanisms predict the same signs of the cloud charge layers but rely on different particle phases and separation rates. Which observations would best distinguish them?</p>",
    "choices": [
-    "Use multiple independent discriminants.",
-    "Replace every local value by the same global average.",
-    "A plausible sketch needs no current budget.",
-    "Ignore sign, scale, and instrument disturbance."
+    "Measure the field profile, sample particles by height and time the recharge after a known charge loss.",
+    "Repeat only the sign measurement at the top of the cloud.",
+    "Compare only the total net charge with zero.",
+    "Count the number of flashes without estimating charge transfer."
    ],
    "section": "5"
   },
