@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="469" viewBox="0 0 720 469" role="img" aria-labelledby="title description">
+<title id="title">Pendulum energy versus height</title>
+<desc id="description">Kinetic energy decreases and gravitational energy increases with height. The two lines cross halfway up. Their sum stays at 4.41 joules.</desc>
+<rect x="1" y="1" width="718" height="467" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="369" y="44" fill="#eff5ff" font-size="32" text-anchor="middle" font-weight="670">Pendulum energy by height</text>
+<text x="105" y="93" fill="#b5c8df" font-size="24" text-anchor="start" font-weight="550">Energy (J)</text>
+<text x="645" y="90" fill="#8ec8ff" font-size="26" text-anchor="end" font-weight="550">Mechanical total</text>
+<text x="92" y="130" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">4.41</text>
+<path d="M107 122L644 122" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="92" y="255" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">2.21</text>
+<path d="M107 247L644 247" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="92" y="380" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0</text>
+<path d="M107 372L644 372" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M107 122L107 372" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="107" y="407" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">0</text>
+<path d="M375.5 122L375.5 372" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="375.5" y="407" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">0.30</text>
+<path d="M644 122L644 372" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="644" y="407" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">0.60</text>
+<text x="381" y="447" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Height above bottom (m)</text>
+<path d="M107 122L644 122" fill="none" stroke="#8ec8ff" stroke-width="5"/>
+<path d="M107 122L644 372" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M107 372L644 122" fill="none" stroke="#6ee3d2" stroke-width="5" stroke-dasharray="14 9"/>
+<circle cx="375.5" cy="247" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="181" y="231" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">Kinetic</text>
+<text x="554" y="231" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">Gravitational</text>
+</g>
+</svg>
