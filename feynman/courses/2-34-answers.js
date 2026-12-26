@@ -242,47 +242,92 @@ Feynman.add('2-34', 'answers', {
  "MCQ-25": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Subtract neighboring energies in the linear formula. The difference in projection numbers is exactly one, so <span class=\"fl-inline\">U_{m_j+1}-U_{m_j}=g\\mu_B B</span>. All adjacent intervals are the same under these assumptions.</p>"
+  "why": "<p>Subtract neighboring energies in the linear formula. The difference in projection numbers is exactly one, so <span class=\"fl-inline\">U_{m_j+1}-U_{m_j}=g\\mu_B B</span>. All adjacent intervals are the same under these assumptions.</p>",
+  "other": {
+   "A": "<p>The Bohr magneton is energy per field. To get energy, multiply by the field. Division would also give a divergence as the splitting vanishes.</p>",
+   "C": "<p>The given law is linear in both the coupling factor and the field. Subtracting neighboring levels cannot generate a squared field term.</p>",
+   "D": "<p>Degeneracy is lifted for the stated positive product. Different projections then have different interaction energies.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The effective energy of an induced response is <span class=\"fl-inline\">U\\simeq-\\chi_m V B^2/(2\\mu_0)</span> for volume <span class=\"fl-inline\">V</span>. With negative susceptibility the energy rises with <span class=\"fl-inline\">B^2</span>. The force <span class=\"fl-inline\">-\\nabla U</span> therefore points toward a weaker field.</p>"
+  "why": "<p>The effective energy of an induced response is <span class=\"fl-inline\">U\\simeq-\\chi_m V B^2/(2\\mu_0)</span> for volume <span class=\"fl-inline\">V</span>. With negative susceptibility the energy rises with <span class=\"fl-inline\">B^2</span>. The force <span class=\"fl-inline\">-\\nabla U</span> therefore points toward a weaker field.</p>",
+  "other": {
+   "A": "<p>Paramagnets lower their energy as the field grows. The negative susceptibility of a diamagnet reverses that preference.</p>",
+   "C": "<p>The force depends on the gradient of the squared strength. A change of field direction alone gives no leading force on an isotropic induced moment.</p>",
+   "D": "<p>A simultaneous reversal of all field vectors leaves the energy landscape unchanged. Compass direction has no special role.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 17,
-  "why": "<p>The induced moment reverses with the field. The effective energy is quadratic in field and therefore unchanged at each point. Its gradient, and hence the force, is also unchanged. A fixed permanent moment would obey a different rule.</p>"
+  "why": "<p>The induced moment reverses with the field. The effective energy is quadratic in field and therefore unchanged at each point. Its gradient, and hence the force, is also unchanged. A fixed permanent moment would obey a different rule.</p>",
+  "other": {
+   "B": "<p>Such a reversal could reverse the force on a fixed permanent moment. Here the moment itself reverses in the final field.</p>",
+   "C": "<p>An ideal linear response retains no independent memory of the previous magnetization. The reversed field induces a new moment.</p>",
+   "D": "<p>Two minus signs in a product cancel. They leave the same magnitude of the quadratic energy and its spatial derivative.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The energy <span class=\"fl-inline\">U=-\\mu B\\cos\\theta</span> depends on orientation even when it is independent of position. Differentiation with respect to angle gives a torque magnitude <span class=\"fl-inline\">\\mu B\\sin\\theta</span>. It vanishes only for collinear vectors or zero magnitudes.</p>"
+  "why": "<p>The energy <span class=\"fl-inline\">U=-\\mu B\\cos\\theta</span> depends on orientation even when it is independent of position. Differentiation with respect to angle gives a torque magnitude <span class=\"fl-inline\">\\mu B\\sin\\theta</span>. It vanishes only for collinear vectors or zero magnitudes.</p>",
+  "other": {
+   "A": "<p>A gradient is needed for a net dipole force in this setting. Opposite forces on the sides of a loop can give a torque even when the field is uniform.</p>",
+   "B": "<p>The dot product determines the energy up to sign. For perpendicular vectors it vanishes exactly where torque magnitude is largest.</p>",
+   "D": "<p>A pair of equal and opposite forces at different points can turn a body with zero resultant force.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Increasing <span class=\"fl-inline\">r</span> or <span class=\"fl-inline\">v</span> multiplies both the current-loop moment and orbital angular momentum by the same factor. Their ratio contains only the signed charge and the mass. For general orbital motion the same factor multiplies the time-averaged angular momentum.</p>"
+  "why": "<p>Increasing <span class=\"fl-inline\">r</span> or <span class=\"fl-inline\">v</span> multiplies both the current-loop moment and orbital angular momentum by the same factor. Their ratio contains only the signed charge and the mass. For general orbital motion the same factor multiplies the time-averaged angular momentum.</p>",
+  "other": {
+   "A": "<p>Increasing radius at fixed speed also lengthens the period, reducing the current. The net moment grows in proportion to radius, as does angular momentum.</p>",
+   "C": "<p>A shorter period increases the current in proportion to speed. Angular momentum gains the same factor.</p>",
+   "D": "<p>Changing the frequency changes both moment and angular momentum. Their ratio for a single species remains <span class=\"fl-inline\">q/(2m)</span>.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 19,
-  "why": "<p>For <span class=\"fl-inline\">q&gt;0</span> the current follows the motion. Both the loop moment and angular momentum use the same right-hand normal. The coefficient <span class=\"fl-inline\">q/(2m)</span> is positive.</p>"
+  "why": "<p>For <span class=\"fl-inline\">q&gt;0</span> the current follows the motion. Both the loop moment and angular momentum use the same right-hand normal. The coefficient <span class=\"fl-inline\">q/(2m)</span> is positive.</p>",
+  "other": {
+   "A": "<p>Conventional current follows a moving positive charge. The right-hand sense of its loop moment is therefore the same as for its angular momentum.</p>",
+   "B": "<p>The transverse Lorentz force describes acceleration. Both moments instead use the normal to the orbital plane.</p>",
+   "C": "<p>A circulating positive charge is a current and gives a nonzero moment for an orbit of finite area.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Their numerators are the same. The ratio <span class=\"fl-inline\">\\mu_N/\\mu_B=m_e/m_p</span> is about <span class=\"fl-inline\">1/1836</span>. A measured nuclear moment can include additional dimensionless coefficients, but the basic scale is set by the proton mass.</p>"
+  "why": "<p>Their numerators are the same. The ratio <span class=\"fl-inline\">\\mu_N/\\mu_B=m_e/m_p</span> is about <span class=\"fl-inline\">1/1836</span>. A measured nuclear moment can include additional dimensionless coefficients, but the basic scale is set by the proton mass.</p>",
+  "other": {
+   "A": "<p>Both definitions use the same elementary charge magnitude. The sign of the physical carrier enters separately in the moment law.</p>",
+   "B": "<p>The angular momentum scale <span class=\"fl-inline\">\\hbar</span> is the same for electrons and nuclei. The conversion from that scale to a magnetic moment changes.</p>",
+   "C": "<p>Both magnetons have a mass in the denominator. Multiplication by a mass would give the wrong dimensions.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 20,
-  "why": "<p>The orbital relation gives <span class=\"fl-inline\">\\boldsymbol\\mu_L=-\\mu_B\\mathbf L/\\hbar</span>, so <span class=\"fl-inline\">g_L=1</span>. The spin coupling has <span class=\"fl-inline\">g_s</span> close to two. Equal projected angular momenta thus give different magnetic contributions.</p>"
+  "why": "<p>The orbital relation gives <span class=\"fl-inline\">\\boldsymbol\\mu_L=-\\mu_B\\mathbf L/\\hbar</span>, so <span class=\"fl-inline\">g_L=1</span>. The spin coupling has <span class=\"fl-inline\">g_s</span> close to two. Equal projected angular momenta thus give different magnetic contributions.</p>",
+  "other": {
+   "A": "<p>Charge fixes the sign of both electron contributions. The orbital current-loop result nevertheless gives a unit orbital factor.</p>",
+   "C": "<p>The common angular momentum unit sets the scale of the projections. The magnetic moment per unit projection also contains the coupling factor.</p>",
+   "D": "<p>States with zero orbital angular momentum have no orbital moment. Other states can have one, with a nonzero orbital factor.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 21,
-  "why": "<p>The cross product is normal to the plane formed by <span class=\"fl-inline\">\\boldsymbol\\mu</span> and <span class=\"fl-inline\">\\mathbf B</span>. The right-hand rule applied from moment toward field fixes its sense. If the dipole is proportional to angular momentum, the torque is also perpendicular to <span class=\"fl-inline\">\\mathbf J</span>.</p>"
+  "why": "<p>The cross product is normal to the plane formed by <span class=\"fl-inline\">\\boldsymbol\\mu</span> and <span class=\"fl-inline\">\\mathbf B</span>. The right-hand rule applied from moment toward field fixes its sense. If the dipole is proportional to angular momentum, the torque is also perpendicular to <span class=\"fl-inline\">\\mathbf J</span>.</p>",
+  "other": {
+   "A": "<p>That projection is parallel to the field or zero. The torque instead comes from the component of the moment transverse to the field.</p>",
+   "C": "<p>A cross product has zero projection onto either input. For a tilted dipole its magnitude is nonzero.</p>",
+   "D": "<p>The rotation can move a material dipole toward alignment, but the torque vector specifies the rotation axis perpendicular to this plane.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",

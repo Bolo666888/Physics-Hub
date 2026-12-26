@@ -291,12 +291,12 @@ Feynman.add('2-34', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>For positive <span class=\"fl-inline\">gB</span> in the electron Zeeman law <span class=\"fl-inline\">U_{m_j}=g\\mu_Bm_j B</span>, what is the spacing between adjacent projections?</p>",
+   "prompt": "<p>In a multiplet with <span class=\"fl-inline\">j&gt;0</span> and <span class=\"fl-inline\">gB&gt;0</span>, the weak-field electron Zeeman law is <span class=\"fl-inline\">U_{m_j}=g\\mu_Bm_jB</span>. What is the energy spacing between adjacent projections?</p>",
    "choices": [
-    "<i>Δ U=gμ<sub>B</sub>/B</i>.",
-    "<i>Δ U=gμ<sub>B</sub>B</i>.",
-    "<i>Δ U=g<sup>2</sup>μ<sub>B</sub>B<sup>2</sup></i> in every weak field.",
-    "<i>Δ U=0</i> for all <i>B</i>."
+    "<span class=\"fl-inline\">\\Delta U=g\\mu_B/B</span>",
+    "<span class=\"fl-inline\">\\Delta U=g\\mu_B B</span>",
+    "<span class=\"fl-inline\">\\Delta U=g^2\\mu_B B^2</span> in every weak field.",
+    "<span class=\"fl-inline\">\\Delta U=0</span> for all <span class=\"fl-inline\">B</span>."
    ],
    "section": "8"
   },
@@ -306,7 +306,7 @@ Feynman.add('2-34', 'practice', {
    "prompt": "<p>Where does a small weakly diamagnetic sample in vacuum tend to move in a slowly varying, nonuniform imposed magnetic field, neglecting other forces?</p>",
    "choices": [
     "Toward the largest <span class=\"fl-inline\">B^2</span>, like a weak paramagnet.",
-    "Toward the region of smaller <i>B<sup>2</sup></i>.",
+    "Toward the region of smaller <span class=\"fl-inline\">B^2</span>.",
     "Along the field lines even when the magnitude is spatially constant.",
     "Toward increasing <span class=\"fl-inline\">B^2</span> only if the applied field points north."
    ],
@@ -342,7 +342,7 @@ Feynman.add('2-34', 'practice', {
    "prompt": "<p>Does the orbital gyromagnetic ratio of a nonrelativistic point charge in a circular orbit depend on its radius or speed at fixed charge and mass?</p>",
    "choices": [
     "Yes. It grows linearly with the loop area.",
-    "No. Both quantities contain the same factor <span class=\"fl-inline\">vr</span>.",
+    "No. The orbital moment and angular momentum contain the same factor <span class=\"fl-inline\">vr</span>.",
     "Yes. It falls inversely with speed because a faster particle spends less time per circuit.",
     "It depends on the orbital frequency alone."
    ],
@@ -390,7 +390,7 @@ Feynman.add('2-34', 'practice', {
    "prompt": "<p>What is the direction of the torque on a magnetic dipole that is neither parallel nor antiparallel to a uniform field?</p>",
    "choices": [
     "Along the projection of <span class=\"fl-inline\">\\boldsymbol\\mu</span> on <span class=\"fl-inline\">\\mathbf B</span>.",
-    "Perpendicular to both <b><i>μ</i></b> and <b><i>B</i></b>.",
+    "Perpendicular to both <span class=\"fl-inline\">\\boldsymbol\\mu</span> and <span class=\"fl-inline\">\\mathbf B</span>.",
     "Parallel to the field for every orientation.",
     "In the plane of the two vectors and toward the field."
    ],
