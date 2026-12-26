@@ -265,16 +265,27 @@ Feynman.add('1-30', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why does intensity just outside a geometric shadow sometimes exceed the unobstructed level?</p>",
+    "body": "<p>Why can the irradiance just outside a geometric shadow exceed the unobstructed level even for a steady source?</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Removing part of the aperture can remove amplitude that previously canceled other contributions. The remaining phasor segment can have a magnitude temporarily larger than the full-aperture resultant at that position.</p>"
+    "answer": "<p>The open and covered regions contribute complex fields with different phases. If the covered region would have partially canceled the open region at this detector, blocking it increases the length of the remaining phasor. The resulting bright fringe is a local redistribution of energy.</p>"
    },
    {
     "heading": "Self-check · Moving the screen",
     "kind": "check",
     "body": "<p>For the same plane-wave illumination, the detector distance is increased from <span class=\"fl-inline\">2.00</span> to <span class=\"fl-inline\">8.00\\ \\mathrm m</span>. What happens to the transverse scale of the diffraction fringes and to the boundary irradiance as a fraction of the unobstructed value?</p>",
     "answer": "<p>Since the path excess varies as <span class=\"fl-inline\">h^2/(2s)</span>, the same phase occurs at <span class=\"fl-inline\">h\\propto\\sqrt{s}</span>. Quadrupling the distance doubles the transverse scale. The two half-planes still give equal contributions at the geometric boundary, so the fractional irradiance there remains <span class=\"fl-inline\">1/4</span>.</p>"
+   },
+   {
+    "heading": "Worked Example 17A · A bright fringe beside a straight edge",
+    "kind": "example",
+    "body": "<p><b>Problem.</b> A coherent plane wave of wavelength <span class=\"fl-inline\">500\\,\\mathrm{nm}</span> would give <span class=\"fl-inline\">I_0=80.0\\,\\mathrm{W/m^2}</span> without a screen. A straight opaque edge is placed <span class=\"fl-inline\">s=2.00\\,\\mathrm m</span> before the detector. Find the irradiance at a point <span class=\"fl-inline\">0.849\\,\\mathrm{mm}</span> into the illuminated side, using the Fresnel values below.</p><p><b>Solution.</b> Let <span class=\"fl-inline\">x</span> be the signed distance from the geometric boundary, positive toward the illuminated side. Use the dimensionless coordinate <span class=\"fl-inline\">u=x\\sqrt{2/(\\lambda s)}</span>. The chosen displacement gives <span class=\"fl-inline\">u\\simeq1.20</span>.</p><p>The path excess <span class=\"fl-inline\">h^2/(2s)</span> for a transverse separation <span class=\"fl-inline\">h</span> gives the quadratic phase <span class=\"fl-inline\">\\pi h^2/(\\lambda s)</span>. In the scaled coordinate, define the accumulated complex amplitude by</p><span class=\"fl-display\">F(u)=\\int_0^u e^{i\\pi v^2/2}\\,dv=C(u)+iS(u).</span><p>The full Cornu spiral runs from <span class=\"fl-inline\">-F_\\infty</span> to <span class=\"fl-inline\">F_\\infty</span>, with <span class=\"fl-inline\">F_\\infty=(1+i)/2</span>. At this detector the open half-plane contributes the chord from <span class=\"fl-inline\">-F_\\infty</span> to <span class=\"fl-inline\">F(u)</span>. Divide by the full chord before squaring.</p><span class=\"fl-display\">\\frac{I(u)}{I_0}=\\left|\\frac{F_\\infty+F(u)}{2F_\\infty}\\right|^2</span><span class=\"fl-display\">=\\frac{[1/2+C(u)]^2+[1/2+S(u)]^2}{2}.</span><p>Using <span class=\"fl-inline\">C(1.20)\\simeq0.7154</span> and <span class=\"fl-inline\">S(1.20)\\simeq0.6234</span> gives</p><span class=\"fl-display\">\\frac I{I_0}\\simeq\\frac{1.2154^2+1.1234^2}{2}\\simeq1.370.</span><p>The local irradiance is about <span class=\"fl-inline\">1.10\\times10^2\\,\\mathrm{W/m^2}</span>, roughly <span class=\"fl-inline\">37\\%</span> above the unobstructed level. At <span class=\"fl-inline\">u=0</span> the formula gives <span class=\"fl-inline\">1/4</span>, and far on the illuminated side it approaches one. The screen has removed an opposing field contribution at this particular bright fringe.</p>"
+   },
+   {
+    "heading": "Self-check · Across the geometric shadow boundary",
+    "kind": "check",
+    "body": "<p>Use the same screen, illumination and <span class=\"fl-inline\">I_0=80.0\\,\\mathrm{W/m^2}</span>. At the point <span class=\"fl-inline\">0.849\\,\\mathrm{mm}</span> inside the shadow, <span class=\"fl-inline\">u\\simeq-1.20</span>. Given <span class=\"fl-inline\">F(1.20)\\simeq0.7154+0.6234i</span> and <span class=\"fl-inline\">F_\\infty=(1+i)/2</span>, what irradiance remains? Why does changing sides fail to give a mirror image of the bright fringe?</p>",
+    "answer": "<p>The integrand <span class=\"fl-inline\">e^{i\\pi v^2/2}</span> is even, so reversing the integration limit gives <span class=\"fl-inline\">F(-u)=-F(u)</span>. The constant half-plane term stays fixed.</p><span class=\"fl-display\">\\frac{I(-1.20)}{I_0}\\simeq\\frac{(0.5-0.7154)^2+(0.5-0.6234)^2}{2}</span><span class=\"fl-display\">\\simeq0.0308.</span><p>About <span class=\"fl-inline\">2.47\\,\\mathrm{W/m^2}</span> reaches this point. The chord now nearly cancels the fixed contribution from the first half-plane. The total amplitude changes from <span class=\"fl-inline\">F_\\infty+F(u)</span> to <span class=\"fl-inline\">F_\\infty-F(u)</span> before normalization, so the two intensities need not match.</p>"
    }
   ]
  },
