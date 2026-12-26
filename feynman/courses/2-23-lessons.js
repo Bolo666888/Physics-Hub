@@ -12,7 +12,7 @@ Feynman.add('2-23', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Maxwell's equations assign fields to the entire geometry, not only the region suggested by the schematic symbol. Changing current creates magnetic flux around leads and electrodes, producing inductive voltage. Changing voltage creates displacement current and electric energy between nearby conductors, producing capacitance. Finite conductivity makes current crowd toward the surface over the skin depth, increasing effective resistance. A rational equivalent circuit approximates these effects only near a selected frequency range.</p>",
+    "body": "<p>A changing current links magnetic flux around the leads and return path. A changing voltage creates electric fields between conductors. For example, modeling lead inductance <span class=\"fl-inline\">L_s</span> in series with a resistance <span class=\"fl-inline\">R</span> shunted by <span class=\"fl-inline\">C_p</span> gives</p><span class=\"fl-display\">Z=i\\omega L_s+\\frac{R}{1+i\\omega R C_p}.</span><p>The resistor dominates only while both <span class=\"fl-inline\">\\omega L_s/R</span> and <span class=\"fl-inline\">\\omega RC_p</span> are small. As frequency rises, the current distribution in the conductor itself can also change.</p><p>To see the skin-depth scale, take a uniform good conductor in <span class=\"fl-inline\">x&gt;0</span> with tangential electric field <span class=\"fl-inline\">E_y(x)e^{i\\omega t}</span>. Neglect displacement current relative to <span class=\"fl-inline\">\\sigma E</span>. Eliminating the magnetic field from the two curl equations gives</p><span class=\"fl-display\">\\frac{d^2E_y}{dx^2}=i\\mu\\sigma\\omega E_y.</span><p>The solution bounded deep inside is <span class=\"fl-inline\">E_y(x)=E_y(0)e^{-(1+i)x/\\delta}</span>, since <span class=\"fl-inline\">(1+i)^2/\\delta^2=i\\mu\\sigma\\omega</span>. Current density <span class=\"fl-inline\">\\sigma E_y</span> therefore decreases in amplitude by <span class=\"fl-inline\">e^{-1}</span> per skin depth and acquires a phase lag. When the conducting region is thin compared with the wire radius, less cross-sectional area carries most of the current and the effective resistance increases.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-23', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Total capacitance is now 100 pF, ten times larger. The crossover drops to about 1.59 kHz. At dc, once the cable capacitance has charged, its current is zero. A resistance meter can therefore report the expected megohm while the same connection draws a large alternating current.</p>"
+   },
+   {
+    "heading": "Self-check · How much heat is generated within one skin depth?",
+    "kind": "check",
+    "body": "<p>A thick uniform conductor has current amplitude proportional to <span class=\"fl-inline\">e^{-x/\\delta}</span>. What fraction of the time-averaged Joule heat per unit surface area is generated in <span class=\"fl-inline\">0&lt;x&lt;\\delta</span>? Assume a locally flat surface.</p>",
+    "answer": "<p>Heating density is proportional to the <b>square</b> of the current amplitude. The common prefactor cancels from the fraction.</p><span class=\"fl-display\">\\frac{\\int_0^\\delta e^{-2x/\\delta}\\,dx}{\\int_0^\\infty e^{-2x/\\delta}\\,dx}=1-e^{-2}\\approx0.865</span><p>About <span class=\"fl-inline\">86.5\\%</span> of the heat is produced in the first skin depth. The current amplitude at that depth is still about <span class=\"fl-inline\">36.8\\%</span> of its surface value.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('2-23', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The intended electric energy yields the capacitive term. Magnetic flux linked by current through leads and across the return path yields series inductance. Adding their complex voltages gives a frequency where the imaginary terms cancel. Below that frequency the component looks capacitive; above it the lead inductance dominates. If distance along a plate is no longer electrically small, no single terminal voltage describes the internal field and the series model must be replaced by waves.</p>",
+    "body": "<p>A real capacitor stores electric energy between its electrodes and magnetic energy around its current path. In a simple series model, the same current passes through the effective resistance <span class=\"fl-inline\">R_s</span>, inductance <span class=\"fl-inline\">L_s</span> and capacitance <span class=\"fl-inline\">C</span>. Add the phasor drops to find</p><span class=\"fl-display\">\\widetilde V=\\widetilde I\\left[R_s+i\\left(\\omega L_s-\\frac1{\\omega C}\\right)\\right].</span><p>The reactive terms cancel at <span class=\"fl-inline\">\\omega^2L_sC=1</span>. For constant <span class=\"fl-inline\">R_s&gt;0</span>, <span class=\"fl-inline\">|Z|</span> takes its minimum <span class=\"fl-inline\">R_s</span> there. Below that frequency the net reactance is capacitive and above it the reactance is inductive.</p><p>The individual reactive voltages need not be small at cancellation. If the plates or return path are a significant fraction of a wavelength, different parts of the structure can have different phases and the three-element series model can miss additional resonances.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,17 @@ Feynman.add('2-23', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Cancellation requires <span class=\"fl-inline\">\\omega L_s=1/(\\omega C)</span>, so <span class=\"fl-inline\">f_{\\rm sr}</span> varies as <span class=\"fl-inline\">1/\\sqrt{L_s}</span>. It doubles, from about 50 MHz to about 101 MHz here. At cancellation the impedance is just <span class=\"fl-inline\">R_s</span>, so that model moves the minimum without changing its value.</p>"
+   },
+   {
+    "heading": "Worked Example · Large internal voltages at a small terminal voltage",
+    "kind": "example",
+    "body": "<p>In the series model let <span class=\"fl-inline\">C=1.0\\,\\mathrm{nF}</span>, <span class=\"fl-inline\">L_s=10\\,\\mathrm{nH}</span> and <span class=\"fl-inline\">R_s=0.20\\,\\Omega</span>. At self-resonance the current is <span class=\"fl-inline\">0.10\\,\\mathrm A</span> rms. Estimate the voltage across each of the three model elements and the voltage across the complete part.</p><p><b>Solution.</b> At resonance the two reactance magnitudes are equal.</p><span class=\"fl-display\">\\omega_0L_s=\\frac1{\\omega_0 C}=\\sqrt{\\frac{L_s}{C}}\\approx3.16\\,\\Omega</span><p>Choose the current phasor as real. The three voltage drops in volts rms are</p><span class=\"fl-display\">\\widetilde V_R=0.020,\\quad\\widetilde V_L\\simeq0.316i,\\quad\\widetilde V_C\\simeq-0.316i.</span><p>The two imaginary drops cancel at the terminals. The net voltage is only <span class=\"fl-inline\">0.020\\,\\mathrm V</span> rms although each reactive voltage is about <span class=\"fl-inline\">15.8</span> times larger. The real power is <span class=\"fl-inline\">I^2R_s=2.0\\,\\mathrm{mW}</span>.</p>"
+   },
+   {
+    "heading": "Self-check · Leave resonance on opposite sides",
+    "kind": "check",
+    "body": "<p>At which frequency does the model part have larger impedance magnitude, <span class=\"fl-inline\">2\\omega_0</span> or <span class=\"fl-inline\">\\omega_0/2</span>? Assume constant <span class=\"fl-inline\">R_s</span>.</p>",
+    "answer": "<p>Write <span class=\"fl-inline\">x=\\omega/\\omega_0</span>. The reactance is</p><span class=\"fl-display\">X=\\sqrt{L_s/C}\\,(x-1/x).</span><p>The two values of <span class=\"fl-inline\">x</span> are reciprocals, giving <span class=\"fl-inline\">+1.5\\sqrt{L_s/C}</span> and <span class=\"fl-inline\">-1.5\\sqrt{L_s/C}</span>. Thus <span class=\"fl-inline\">\\sqrt{R_s^2+X^2}</span> is the same at both frequencies. The voltage leads the current at the higher frequency and lags it at the lower one.</p>"
    }
   ]
  },
