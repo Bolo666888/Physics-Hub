@@ -169,10 +169,10 @@ Feynman.add('1-18', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>A comet is moving directly toward the Sun. Does it have angular momentum about the Sun at that instant?</p>",
+    "body": "<p>A comet is moving directly toward the Sun. Does it have angular momentum about the Sun? At the same distance <span class=\"fl-inline\">r</span> and speed <span class=\"fl-inline\">v</span>, what fraction of the largest possible angular momentum would it have if it instead moved <span class=\"fl-inline\">5^\\circ</span> away from the inward radial direction?</p>",
     "heading": "Concept check 4",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> No in the ideal radial case, because its momentum has no tangential component and its momentum line passes through the Sun. It can still have nonzero linear momentum and kinetic energy.</p>"
+    "answer": "<p>The magnitude is <span class=\"fl-inline\">L=|\\mathbf r\\times m\\mathbf v|=mrv\\sin\\theta</span>, with the angle measured from the outward radius. For inward radial motion <span class=\"fl-inline\">\\theta=180^\\circ</span>, so <span class=\"fl-inline\">L=0</span> even with nonzero momentum and kinetic energy.</p><p>At <span class=\"fl-inline\">5^\\circ</span> from radial the tangential component gives</p><span class=\"fl-display\">\\frac{L}{L_{\\max}}=\\sin175^\\circ=\\sin5^\\circ\\approx0.087.</span><p>The maximum <span class=\"fl-inline\">mrv</span> occurs for purely transverse motion.</p>"
    }
   ]
  },

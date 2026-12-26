@@ -63,10 +63,10 @@ Feynman.add('1-22', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why is taking a square root not a globally single-valued inverse of squaring over all reals?</p>",
+    "body": "<p>Why does the principal square root fail to undo squaring on all real numbers? Evaluate <span class=\"fl-inline\">\\sqrt{x^2}</span> at <span class=\"fl-inline\">x=-3</span> and give the inverse of squaring when the original domain is restricted to <span class=\"fl-inline\">x\\le0</span>.</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> Squaring maps <i>x</i> and <i>-x</i> to the same result. An inverse cannot know which preimage was intended unless the original domain is restricted or both roots are treated as a multivalued solution set.</p>"
+    "answer": "<p>Both <span class=\"fl-inline\">3</span> and <span class=\"fl-inline\">-3</span> map to <span class=\"fl-inline\">9</span>. The principal square root selects the nonnegative result, so <span class=\"fl-inline\">\\sqrt{(-3)^2}=3</span>. In general,</p><span class=\"fl-display\">\\sqrt{x^2}=|x|.</span><p>The inverse on the nonpositive branch must restore the sign. It is <span class=\"fl-inline\">x=-\\sqrt y</span> for <span class=\"fl-inline\">y\\ge0</span>. Without a branch restriction the equation <span class=\"fl-inline\">x^2=y</span> has two solutions for <span class=\"fl-inline\">y&gt;0</span>.</p>"
    },
    {
     "body": "<p>A sensor reports <span class=\"fl-inline\">y=ax+b</span> for a displacement <span class=\"fl-inline\">x</span>. A calibration with the sensor at rest tells you <span class=\"fl-inline\">b</span>. Subtract that offset first, then divide by the sensitivity <span class=\"fl-inline\">a</span>.</p><span class=\"fl-display\">x=\\frac{y-b}{a},\\qquad \\Delta x=\\frac{\\Delta y}{a}.</span><p>The second relation follows by subtracting the estimates for two readings. If <span class=\"fl-inline\">a=0</span>, every displacement produces the same output and inversion is impossible. If <span class=\"fl-inline\">a</span> is small but nonzero, the inverse exists, yet a tiny reading error produces a large displacement error. This is why an experiment needs a well-chosen response range even when the algebra has a unique answer.</p>",
@@ -253,10 +253,10 @@ Feynman.add('1-22', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Does using a complex exponential mean the measured displacement is complex?</p>",
+    "body": "<p>A displacement in millimetres is modeled as <span class=\"fl-inline\">x(t)=\\operatorname{Re}[(3+4i)e^{i\\omega t}]</span>. Is the measured displacement complex? Find the readings at phase zero and a quarter cycle later.</p>",
     "heading": "Concept Check 6",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. Complex notation stores two real coefficients and simplifies phase algebra. The modeled observable is recovered as a real part, imaginary part, or another explicitly defined real quantity.</p>"
+    "answer": "<p>Multiplying out the exponential and taking the real part gives</p><span class=\"fl-display\">x(t)=3\\cos\\omega t-4\\sin\\omega t.</span><p>At phase zero the reading is <span class=\"fl-inline\">3\\,\\mathrm{mm}</span>. A quarter cycle later it is <span class=\"fl-inline\">-4\\,\\mathrm{mm}</span> because <span class=\"fl-inline\">i(3+4i)=-4+3i</span>. The complex amplitude encodes two real coefficients. Its magnitude <span class=\"fl-inline\">5</span> gives the peak displacement in millimetres.</p>"
    }
   ]
  },
