@@ -156,7 +156,7 @@ Feynman.add('2-04', 'lessons', [
   "page": 13,
   "groups": [
    {
-    "body": "<p>Translate a potential landscape into the local electric field using the negative gradient; in words, E = negative gradient of potential.</p>",
+    "body": "<p>Use local voltage differences to find the components and sign of the electric field. Check which directions leave the voltage unchanged to first order.</p>",
     "heading": "Learning focus",
     "major": true
    },
@@ -166,7 +166,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>In Cartesian coordinates,</p><span class=\"fl-display\">\\mathbf E=-\\nabla \\phi =-\\frac{\\partial \\phi }{\\partial  x}\\hat{\\mathbf x}-\\frac{\\partial \\phi }{\\partial  y}\\hat{\\mathbf y}-\\frac{\\partial \\phi }{\\partial  z}\\hat{\\mathbf z}</span><p>The directional change satisfies <i>dφ=-</i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b>.</p><p>Expand the potential change for an infinitesimal displacement: <i>dφ=(∂<sub>x</sub>φ)dx+(∂<sub>y</sub>φ)dy+(∂<sub>z</sub>φ)dz</i>. Comparing with <i>dφ=-</i> <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b> identifies each field component. The minus sign says the field points toward the steepest decrease of potential.</p>",
+    "body": "<p>Moving a small distance <span class=\"fl-inline\">d\\boldsymbol\\ell</span> changes the potential by <span class=\"fl-inline\">d\\phi=-\\mathbf E\\cdot d\\boldsymbol\\ell</span>. Expand the two descriptions of this change in Cartesian components.</p><span class=\"fl-display\">d\\phi=\\partial_x\\phi\\,dx+\\partial_y\\phi\\,dy+\\partial_z\\phi\\,dz</span><span class=\"fl-display\">d\\phi=-E_x\\,dx-E_y\\,dy-E_z\\,dz</span><p>The displacement can point along any coordinate axis. Equating its three coefficients gives</p><span class=\"fl-display\">\\mathbf E=-\\nabla \\phi =-\\frac{\\partial \\phi }{\\partial  x}\\hat{\\mathbf x}-\\frac{\\partial \\phi }{\\partial  y}\\hat{\\mathbf y}-\\frac{\\partial \\phi }{\\partial  z}\\hat{\\mathbf z}</span><p>A small step <span class=\"fl-inline\">ds</span> along a unit vector <span class=\"fl-inline\">\\hat{\\mathbf n}</span> measures only the projection <span class=\"fl-inline\">-\\mathbf E\\cdot\\hat{\\mathbf n}</span>. The most negative slope occurs for a step along the field. A tangent step along a regular equipotential gives zero slope.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -181,8 +181,8 @@ Feynman.add('2-04', 'lessons', [
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Given <i>φ(x,y)=V<sub>0</sub>(x<sup>2</sup>-y<sup>2</sup>)/L<sup>2</sup></i>, find <b><i>E</i></b>, evaluate its divergence in the charge-free plane, and identify the zero-potential lines.</p><p><b>Solution.</b> Hold <span class=\"fl-inline\">y</span> fixed to differentiate with respect to <span class=\"fl-inline\">x</span>, then reverse the roles. Taking the negative of each slope gives</p><span class=\"fl-display\">\\mathbf E=\\frac{2V_0}{L^2}(-x\\hat{\\mathbf x}+y\\hat{\\mathbf y}).</span><p>For the divergence we need the <span class=\"fl-inline\">x</span> slope of the first component and the <span class=\"fl-inline\">y</span> slope of the second.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf E=\\frac{2V_0}{L^2}(-1+1)=0.</span><p>Setting the potential to zero gives <span class=\"fl-inline\">x^2=y^2</span>, the two lines <span class=\"fl-inline\">y=\\pm x</span> for nonzero <span class=\"fl-inline\">V_0</span>. The field on these lines is nonzero everywhere except the origin. At the origin a single contour normal would be ambiguous, just where the gradient vanishes.</p>",
-    "heading": "Worked Example 4 - E =- ∇ φ",
+    "body": "<p><b>Problem.</b> Given <span class=\"fl-inline\">\\phi(x,y)=V_0(x^2-y^2)/L^2</span> with no dependence on <span class=\"fl-inline\">z</span>, find <span class=\"fl-inline\">\\mathbf E</span>, evaluate its divergence and locate its zero-potential lines in a plane of constant <span class=\"fl-inline\">z</span>. Assume <span class=\"fl-inline\">V_0\\ne0</span>.</p><p><b>Solution.</b> Hold <span class=\"fl-inline\">y</span> fixed to differentiate with respect to <span class=\"fl-inline\">x</span>, then reverse the roles. Taking the negative of each slope gives</p><span class=\"fl-display\">\\mathbf E=\\frac{2V_0}{L^2}(-x\\hat{\\mathbf x}+y\\hat{\\mathbf y}).</span><p>For the divergence we need the <span class=\"fl-inline\">x</span> slope of the first component and the <span class=\"fl-inline\">y</span> slope of the second.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf E=\\frac{2V_0}{L^2}(-1+1)=0.</span><p>Setting the potential to zero gives <span class=\"fl-inline\">x^2=y^2</span>, the two lines <span class=\"fl-inline\">y=\\pm x</span> for nonzero <span class=\"fl-inline\">V_0</span>. The field on these lines is nonzero everywhere except the origin. At the origin a single contour normal would be ambiguous, just where the gradient vanishes.</p>",
+    "heading": "Worked Example 4 - A saddle with two zero-potential lines",
     "kind": "example"
    },
    {
@@ -190,6 +190,17 @@ Feynman.add('2-04', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Take east as <span class=\"fl-inline\">x</span> and north as <span class=\"fl-inline\">y</span>. Negating the measured slopes gives <span class=\"fl-inline\">\\mathbf E=(-6,8)\\,\\mathrm{V/m}</span> in the plane, with magnitude <span class=\"fl-inline\">10\\,\\mathrm{V/m}</span>. A step with east and north components in the ratio <span class=\"fl-inline\">4:3</span> gives <span class=\"fl-inline\">6(4)-8(3)=0</span>. This direction is perpendicular to the field and tangent to the local equipotential.</p>"
+   },
+   {
+    "heading": "Worked Example · Recovering the field from three readings",
+    "kind": "example",
+    "body": "<p>At <span class=\"fl-inline\">x=-2.0,0,+2.0\\,\\mathrm{mm}</span> a meter reads <span class=\"fl-inline\">5.18</span>, <span class=\"fl-inline\">5.00</span> and <span class=\"fl-inline\">4.86\\,\\mathrm V</span> along the same line. Estimate <span class=\"fl-inline\">E_x(0)</span> from both sides together. How does this compare with estimates based on just one side?</p><p><b>Solution.</b> Let <span class=\"fl-inline\">h=2.0\\,\\mathrm{mm}</span>. The central slope uses the two outer readings separated by <span class=\"fl-inline\">2h</span>.</p><span class=\"fl-display\">E_x(0)\\simeq-\\frac{\\phi(h)-\\phi(-h)}{2h}</span><span class=\"fl-display\">=-\\frac{4.86-5.18}{0.0040}\\,\\mathrm{V/m}=80\\,\\mathrm{V/m}.</span><p>The left and right intervals separately give <span class=\"fl-inline\">90</span> and <span class=\"fl-inline\">70\\,\\mathrm{V/m}</span>. The field points toward the lower readings in the <span class=\"fl-inline\">+x</span> direction. The centered estimate averages the two intervals. For a smooth potential it cancels the leading curvature error of each one-sided slope.</p>"
+   },
+   {
+    "heading": "Self-check · Which meter errors cancel?",
+    "kind": "check",
+    "body": "<p>Suppose all three readings above share a <span class=\"fl-inline\">+0.20\\,\\mathrm V</span> calibration offset. What happens to the central estimate? If the two outer readings can instead each be wrong by up to <span class=\"fl-inline\">0.010\\,\\mathrm V</span> in either direction, what is the largest field error from those readings alone?</p>",
+    "answer": "<p>A common additive offset cancels in the subtraction. The worst case for separate errors occurs when one reading is high and the other equally low. Then the potential difference is off by <span class=\"fl-inline\">0.020\\,\\mathrm V</span>.</p><span class=\"fl-display\">|\\delta E_x|\\le\\frac{0.020\\,\\mathrm V}{0.0040\\,\\mathrm m}=5.0\\,\\mathrm{V/m}</span><p>This bounds the reading error only. Decreasing the spacing can reduce the error from averaging a curved profile while amplifying the effect of a given voltage uncertainty.</p>"
    }
   ]
  },
@@ -338,7 +349,7 @@ Feynman.add('2-04', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A field line <b><i>r</i></b> <i>(s)</i> has tangent parallel to <b><i>E</i></b>:</p><span class=\"fl-display\">\\frac{d\\mathbf r}{ds}\\parallel\\mathbf E</span><p>On an equipotential surface <i>φ=constant</i>, every tangent displacement obeys <i>dφ=0</i>, so <b><i>E</i></b> <i>· d</i> <b><i>ℓ</i></b> <i>=0</i>. Field lines therefore cross smooth equipotentials orthogonally.</p><p>In two dimensions, line curves satisfy <i>dy/dx=E<sub>y</sub>/E<sub>x</sub></i> wherever <i>E<sub>x</sub>≠0</i>. Equipotential curves satisfy <i>(∂<sub>x</sub>φ)dx+(∂<sub>y</sub>φ)dy=0</i>. Combining <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> proves the slopes are negative reciprocals when both are finite.</p>",
+    "body": "<p>At a point where the field is nonzero, a field line <span class=\"fl-inline\">\\mathbf r(s)</span> has tangent parallel to the field.</p><span class=\"fl-display\">\\frac{d\\mathbf r}{ds}\\parallel\\mathbf E</span><p>An equipotential has constant <span class=\"fl-inline\">\\phi</span>. Its tangent displacement must satisfy</p><span class=\"fl-display\">0=d\\phi=-\\mathbf E\\cdot d\\boldsymbol\\ell.</span><p>The two families of curves therefore meet at right angles. In a two-dimensional field, divide the components of the field-line tangent and then solve <span class=\"fl-inline\">E_x\\,dx+E_y\\,dy=0</span> for the equipotential slope.</p><span class=\"fl-display\">\\left(\\frac{dy}{dx}\\right)_{\\rm field}=\\frac{E_y}{E_x},\\qquad</span><span class=\"fl-display\">\\left(\\frac{dy}{dx}\\right)_{\\phi}=-\\frac{E_x}{E_y}</span><p>Their product is <span class=\"fl-inline\">-1</span> when both ratios exist. For a vertical tangent, use the dot product directly. At a field zero the field direction itself is undefined.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -362,6 +373,17 @@ Feynman.add('2-04', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The potential step is the same at both places. Dividing by the local perpendicular spacing gives approximately <span class=\"fl-inline\">1000\\,\\mathrm{V/m}</span> at A and <span class=\"fl-inline\">500\\,\\mathrm{V/m}</span> at B. The force magnitude <span class=\"fl-inline\">e|\\mathbf E|</span> is twice as large at A. An electron’s charge is negative, so its force points toward the higher potential, 12 V.</p>"
+   },
+   {
+    "heading": "Worked Example · Tracing both curves through a point",
+    "kind": "example",
+    "body": "<p>Return to the saddle <span class=\"fl-inline\">\\phi=V_0(x^2-y^2)/L^2</span> with <span class=\"fl-inline\">V_0&gt;0</span>. Trace the field line and equipotential through <span class=\"fl-inline\">(2L,L)</span>. Which way does the electric field point there?</p><p><b>Solution.</b> The field is proportional to <span class=\"fl-inline\">(-x,y)</span>. Its slope along a field line is <span class=\"fl-inline\">-y/x</span>. Separating variables or differentiating the product <span class=\"fl-inline\">xy</span> gives</p><span class=\"fl-display\">x\\,dy+y\\,dx=0,\\qquad xy=2L^2.</span><p>The field points left and up on the branch through <span class=\"fl-inline\">(2L,L)</span>. The equipotential through the same point has <span class=\"fl-inline\">\\phi=3V_0</span>, so</p><span class=\"fl-display\">x^2-y^2=3L^2.</span><p>Its slope is <span class=\"fl-inline\">x/y=2</span> at the point. The field-line slope there is <span class=\"fl-inline\">-1/2</span>. Their product is <span class=\"fl-inline\">-1</span>, as the perpendicularity test requires.</p>"
+   },
+   {
+    "heading": "Self-check · Does a field line stay on zero potential?",
+    "kind": "check",
+    "body": "<p>Start on the zero-potential diagonal at <span class=\"fl-inline\">(L,L)</span> in the same saddle. Does the field point along the diagonal? Will a small step along the field increase, decrease or preserve the potential?</p>",
+    "answer": "<p>The diagonal has tangent <span class=\"fl-inline\">(1,1)</span> and the field is proportional to <span class=\"fl-inline\">(-1,1)</span>. Their dot product vanishes. Take a short step to <span class=\"fl-inline\">(L-h,L+h)</span> with <span class=\"fl-inline\">0&lt;h\\ll L</span>.</p><span class=\"fl-display\">\\Delta\\phi=\\frac{V_0}{L^2}\\left[(L-h)^2-(L+h)^2\\right]</span><span class=\"fl-display\">=-\\frac{4V_0h}{L}.</span><p>The potential decreases. At the origin of this saddle the gradient vanishes, so a field direction cannot be read from either crossing contour.</p>"
    }
   ]
  },
