@@ -304,9 +304,9 @@ Feynman.add('1-05', 'answers', {
   "page": 8,
   "why": "<p>Use the perpendicular baseline as the side opposite the measured angle. The sight-line distance along the adjacent side then satisfies</p><span class=\"fl-display\">\\tan\\theta=\\frac{b}{d},\\qquad d\\simeq\\frac{b}{\\theta}.</span><p>This approximation requires a small angle expressed in radians. Halving that angle doubles the inferred distance.</p>",
   "other": {
-   "A": "<p>It predicts distance decreases as parallax decreases and has the wrong geometry.</p>",
-   "B": "<p>Its dimensions are inverse length.</p>",
-   "C": "<p>The leading small-angle dependence is inverse first power, not direct square.</p>"
+   "A": "<p>With the same baseline this would put a star with smaller angular shift closer to us. In the parallax triangle moving the star away shrinks the angle.</p>",
+   "B": "<p>Radians are dimensionless. Dividing the angle by a baseline in meters gives <span class=\"fl-inline\">\\mathrm{m^{-1}}</span>, the reciprocal of a distance.</p>",
+   "C": "<p>The small-angle relation is <span class=\"fl-inline\">\\tan\\theta\\simeq\\theta</span> and the distance is the adjacent side <span class=\"fl-inline\">b/\\tan\\theta</span>. There is no square of the angle in this leading term.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('1-05', 'answers', {
   "page": 8,
   "why": "<p>An annual parallax of one arcsecond defines the angular scale for one parsec. With the same baseline, a smaller angle puts the star farther away.</p><span class=\"fl-display\">\\frac{d}{\\mathrm{pc}}=\\frac{1}{p/\\mathrm{arcsec}}</span><span class=\"fl-display\">=\\frac{1}{0.025}=40.</span><p>The parallax already refers to the one-AU baseline, so no additional factor of two enters.</p>",
   "other": {
-   "B": "<p>It reports the angle's numerical value as a distance.</p>",
-   "C": "<p>It corresponds to <i>p=0.25 arcsec</i>.</p>",
-   "D": "<p>It would require <i>p=0.0025 arcsec</i>.</p>"
+   "B": "<p>This copies the numerical parallax into parsecs. At the fixed annual baseline, the distance in parsecs times the parallax in arcseconds should be one.</p>",
+   "C": "<p>Multiplying <span class=\"fl-inline\">4.0</span> by <span class=\"fl-inline\">0.025</span> gives <span class=\"fl-inline\">0.10</span>. A star at <span class=\"fl-inline\">4.0\\,\\mathrm{pc}</span> would have parallax <span class=\"fl-inline\">0.25</span> arcsec, ten times the observed angle.</p>",
+   "D": "<p>A distance of <span class=\"fl-inline\">400\\,\\mathrm{pc}</span> predicts a parallax of <span class=\"fl-inline\">1/400=0.0025</span> arcsec. That is ten times smaller than this star's measured shift.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('1-05', 'answers', {
   "page": 8,
   "why": "<p>Since <span class=\"fl-inline\">d</span> varies as <span class=\"fl-inline\">1/p</span>, a small positive change in parallax gives a negative change in distance. Taking magnitudes for uncertainties gives</p><span class=\"fl-display\">\\frac{\\Delta d}{d}\\simeq\\frac{\\Delta p}{p}</span><span class=\"fl-display\">=\\frac{0.002}{0.100}=0.020=2.0\\%.</span><p>At the inferred distance of <span class=\"fl-inline\">10\\,\\mathrm{pc}</span> this corresponds to about <span class=\"fl-inline\">0.2\\,\\mathrm{pc}</span>.</p>",
   "other": {
-   "A": "<p>It is smaller by a factor of ten.</p>",
-   "C": "<p>It is larger by a factor of ten.</p>",
-   "D": "<p>It does not match the ratio and would imply a much noisier parallax.</p>"
+   "A": "<p>A fractional uncertainty of <span class=\"fl-inline\">0.2\\%=0.002</span> would mean an angle uncertainty of <span class=\"fl-inline\">0.0002</span> arcsec at this parallax. Divide the given absolute error by <span class=\"fl-inline\">0.100</span> before converting to percent.</p>",
+   "C": "<p>A <span class=\"fl-inline\">20\\%</span> uncertainty in <span class=\"fl-inline\">0.100</span> arcsec would require an absolute uncertainty of <span class=\"fl-inline\">0.020</span> arcsec. The stated error is only <span class=\"fl-inline\">0.002</span> arcsec.</p>",
+   "D": "<p>An error of half the parallax would be <span class=\"fl-inline\">0.050</span> arcsec and would also put the small-error approximation in doubt.</p>"
   }
  },
  "MCQ-34": {
@@ -344,9 +344,9 @@ Feynman.add('1-05', 'answers', {
   "page": 8,
   "why": "<p>With fixed luminosity, the ratio of fluxes is the inverse ratio of the squared distances. Solve for the positive distance.</p><span class=\"fl-display\">\\frac{F'}{F}=\\frac{d^2}{d'^2}=\\frac19</span><span class=\"fl-display\">d'=d\\sqrt{9}=3d.</span><p>At that distance the same light spreads over nine times the area.</p>",
   "other": {
-   "A": "<p>It forgets the square root.</p>",
-   "B": "<p>It reverses the direction: smaller flux means greater distance.</p>",
-   "D": "<p>It both reverses the direction and omits the square root.</p>"
+   "A": "<p>At nine times the distance the light spreads over <span class=\"fl-inline\">9^2=81</span> times the area. The target flux is one ninth of the original, so the distance factor is the square root of nine.</p>",
+   "B": "<p>Moving to one third of the distance would increase the flux by a factor of nine. Here the measured flux has fallen.</p>",
+   "D": "<p>At <span class=\"fl-inline\">d/9</span> the receiving sphere would have <span class=\"fl-inline\">1/81</span> of the original area. The same luminosity would then give <span class=\"fl-inline\">81</span> times the flux.</p>"
   }
  },
  "MCQ-36": {
@@ -375,7 +375,7 @@ Feynman.add('1-05', 'answers', {
   "why": "<p>The cluster system is concentrated around a location far from the Sun, revealing that the Sun is not at the Milky Way's center and helping estimate the center's direction and distance.</p>",
   "other": {
    "A": "<p>Cluster luminosities are not all identical.</p>",
-   "B": "<p>The conclusion was the opposite.</p>",
+   "B": "<p>A cluster distribution centered on the Sun would lack the observed displacement of the cluster concentration from our position.</p>",
    "D": "<p>Cluster mapping does not establish a universal galaxy size.</p>"
   }
  },
@@ -386,7 +386,7 @@ Feynman.add('1-05', 'answers', {
   "other": {
    "B": "<p>Angular size generally decreases with distance for nearby Euclidean geometry.</p>",
    "C": "<p>Euclidean geometry is an excellent local approximation; cosmological refinements arise at large scale.</p>",
-   "D": "<p>Telescopes routinely measure angles.</p>"
+   "D": "<p>The angular diameter is the observable in a telescope image. Converting that angle to a distance still requires the galaxy's physical diameter.</p>"
   }
  },
  "MCQ-40": {
@@ -396,7 +396,7 @@ Feynman.add('1-05', 'answers', {
   "other": {
    "A": "<p>The ladder depends on classifying diverse objects, not forcing equal luminosity.</p>",
    "C": "<p>Every rung uses a physical model.</p>",
-   "D": "<p>Most astronomical distances are indirect.</p>"
+   "D": "<p>Overlap lets two methods estimate a common distance so the more direct method can calibrate the other. The later estimates still rely on observables such as flux or angular size.</p>"
   }
  },
  "MCQ-41": {
@@ -414,7 +414,7 @@ Feynman.add('1-05', 'answers', {
   "page": 9,
   "why": "<p>The ordinary diffraction scale <i>δ x≈0.61λ/NA</i> decreases with shorter <i>λ</i> and larger <i>NA</i>.</p>",
   "other": {
-   "B": "<p>Both changes worsen resolution.</p>",
+   "B": "<p>The diffraction scale varies as <span class=\"fl-inline\">\\lambda/\\mathrm{NA}</span>. A longer wavelength increases the numerator and closing the aperture reduces the denominator, broadening the smallest resolvable detail.</p>",
    "C": "<p>Object mass is not the controlling variable in optical diffraction.</p>",
    "D": "<p>Clock rate does not set an image's spatial diffraction scale.</p>"
   }
@@ -455,7 +455,7 @@ Feynman.add('1-05', 'answers', {
   "why": "<p>The lost fraction <span class=\"fl-inline\">f=(n_1-n_2)/n_1</span> measures how much of the illuminated area is effectively blocked. For a thin target with negligible overlaps, the <span class=\"fl-inline\">N</span> nuclei present total effective area <span class=\"fl-inline\">N\\sigma</span>, so <span class=\"fl-inline\">f\\simeq N\\sigma/A</span>. Solve for the area per nucleus.</p><span class=\"fl-display\">\\begin{aligned}\\sigma&amp;\\simeq\\frac{A}{N}f\\\\&amp;=(5.0\\times10^{-28}\\,\\mathrm{m^2})(0.020)\\\\&amp;=1.0\\times10^{-29}\\,\\mathrm{m^2}.\\end{aligned}</span><p>A two-percent loss gives a cross section equal to two percent of the available area per nucleus.</p>",
   "other": {
    "A": "<p>It effectively divides by the lost fraction.</p>",
-   "B": "<p>It omits the lost-fraction factor.</p>",
+   "B": "<p>This is the illuminated area per target particle. Only <span class=\"fl-inline\">2\\%</span> of the incident beam is lost, so the effective cross section in this thin-target estimate is <span class=\"fl-inline\">0.020</span> times that area.</p>",
    "D": "<p>It is four orders too large and does not follow the product.</p>"
   }
  },
