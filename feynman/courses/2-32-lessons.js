@@ -12,7 +12,7 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Insert <i>x=x<sub>0</sub>e<sup>−iω t</sup></i> into <span class=\"fl-inline\">m(\\ddot x+\\gamma\\dot x+\\omega_0^2x)=qE_{\\rm loc}</span>. The derivatives supply <i>-ω<sup>2</sup></i> and <i>-iγω</i>. Multiplying the displacement by charge gives a dipole proportional to <i>q<sup>2</sup></i>, so the response does not depend on whether the mobile charge is named <i>q</i> or <i>-e</i>. Far below resonance the displacement is nearly in phase with the field. Near resonance it grows and lags; above resonance the inertial term reverses the real response. A sum over transitions replaces the literal classical-orbit picture while retaining its useful response form.</p>",
+    "body": "<p>Let <span class=\"fl-inline\">E_{\\rm loc}</span> denote the complex drive amplitude and use <span class=\"fl-inline\">x(t)=\\operatorname{Re}(x_0e^{-i\\omega t})</span>. Each time derivative multiplies the amplitude by <span class=\"fl-inline\">-i\\omega</span>. The equation <span class=\"fl-inline\">m(\\ddot x+\\gamma\\dot x+\\omega_0^2x)=qE_{\\rm loc}(t)</span> becomes</p><span class=\"fl-display\">m(\\omega_0^2-\\omega^2-i\\gamma\\omega)x_0=qE_{\\rm loc}.</span><p>The induced dipole amplitude is <span class=\"fl-inline\">q x_0=\\epsilon_0\\alpha E_{\\rm loc}</span>. Therefore</p><span class=\"fl-display\">\\alpha=\\frac{q^2}{\\epsilon_0m}\\frac{\\Delta+i\\gamma\\omega}{\\Delta^2+\\gamma^2\\omega^2},\\qquad \\Delta=\\omega_0^2-\\omega^2.</span><p>The two factors of charge come from the force and the conversion from displacement to dipole. The dipole amplitude is independent of the sign of the mobile charge. Far below resonance the real response is positive and dominates. At resonance the dipole lags by a quarter cycle for positive damping. Above resonance the real part turns negative. A weighted sum of resonances can describe transitions without requiring literal classical orbits.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,12 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Both halve. The amplitude is proportional to <span class=\"fl-inline\">1/\\gamma</span>. The dissipated power <span class=\"fl-inline\">m\\gamma\\langle v^2\\rangle</span> acquires a factor of two from the damping coefficient and a factor of one quarter from the reduced squared velocity. The net factor is one half.</p>"
+   },
+   {
+    "heading": "Self-check · Reverse only the real part",
+    "kind": "check",
+    "body": "<p>At a fixed positive <span class=\"fl-inline\">\\omega</span> two oscillators have the same <span class=\"fl-inline\">q^2/m</span> and <span class=\"fl-inline\">\\gamma&gt;0</span>, with <span class=\"fl-inline\">\\Delta=+\\gamma\\omega</span> and <span class=\"fl-inline\">\\Delta=-\\gamma\\omega</span>. For equal local fields, which oscillator dissipates more power?</p>",
+    "answer": "<p>Substitution gives <span class=\"fl-inline\">\\alpha_\\pm=q^2(\\pm1+i)/(2\\epsilon_0 m\\gamma\\omega)</span>. Their real parts have opposite signs. Their imaginary parts are equal and positive. For a peak drive phasor, the cycle average is</p><span class=\"fl-display\">\\langle E_{\\rm loc}\\dot p\\rangle=\\tfrac12\\epsilon_0\\omega\\,\\operatorname{Im}\\alpha\\,|E_{\\rm loc}|^2.</span><p>Both dissipate the same power, <span class=\"fl-inline\">q^2|E_{\\rm loc}|^2/(4m\\gamma)</span>. The part of the dipole in phase with the field does zero net work over a cycle.</p>"
    }
   ]
  },
@@ -62,7 +68,7 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>A nonuniform dipole density leaves uncanceled charge where polarization lines begin or end. Time-changing dipole separation transports charge and therefore makes current. Substituting <i>ρ<sub>f</sub>+ρ<sub>b</sub></i> into Gauss's law and grouping terms gives the displacement divergence law. Substituting <b><i>J</i></b><i><sub>f</sub>+∂<sub>t</sub></i> <b><i>P</i></b> into Ampere-Maxwell law groups the vacuum displacement current and polarization current as <i>∂<sub>t</sub></i> <b><i>D</i></b>. Faraday's law and ∇ <i>·</i> <b><i>B</i></b> <i>=0</i> retain their ordinary forms. The bound-source definitions satisfy continuity because space and time derivatives commute.</p>",
+    "body": "<p>Neighboring dipoles cancel in the bulk only to the extent that their strengths and orientations match. At a boundary, the uncanceled ends give surface charge <span class=\"fl-inline\">\\sigma_b=\\mathbf P\\cdot\\mathbf n</span> for a slab bordering vacuum. In the interior use <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span> and move that divergence to the left in Gauss’s law.</p><span class=\"fl-display\">\\epsilon_0\\nabla\\cdot\\mathbf E=\\rho_f-\\nabla\\cdot\\mathbf P</span><span class=\"fl-display\">\\nabla\\cdot(\\epsilon_0\\mathbf E+\\mathbf P)=\\rho_f</span><p>Changing the dipole separation carries current. With magnetization neglected the Ampère–Maxwell law becomes</p><span class=\"fl-display\">\\nabla\\times\\mathbf H=\\mathbf J_f+\\partial_t\\mathbf P+\\epsilon_0\\partial_t\\mathbf E</span><span class=\"fl-display\">=\\mathbf J_f+\\partial_t\\mathbf D.</span><p>Faraday’s law and <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span> retain their forms. For a smooth polarization, the two bound sources satisfy continuity directly.</p><span class=\"fl-display\">\\partial_t\\rho_b+\\nabla\\cdot\\mathbf J_b=-\\partial_t\\nabla\\cdot\\mathbf P+\\nabla\\cdot\\partial_t\\mathbf P=0</span>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +102,17 @@ Feynman.add('2-32', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The time derivative now vanishes, so the polarization current stops. The polarization is still uniform in the bulk, leaving its divergence zero. The discontinuity at each face remains, giving equal and opposite surface densities <span class=\"fl-inline\">\\pm6.0\\,\\mu\\mathrm{C/m^2}</span>.</p>"
+   },
+   {
+    "heading": "Worked Example · Account for charge inside a graded slab",
+    "kind": "example",
+    "body": "<p>In <span class=\"fl-inline\">0&lt;z&lt;L</span> a wide slab has <span class=\"fl-inline\">\\mathbf P=P_0(z/L)\\hat{\\mathbf z}</span> and vacuum on both sides. Let <span class=\"fl-inline\">P_0=8\\,\\mu\\mathrm{C/m^2}</span> and <span class=\"fl-inline\">L=2\\,\\mathrm{mm}</span>. Find the volume density and the total bound charge per unit face area.</p><p><b>Solution.</b> Differentiate the polarization inside, then evaluate its outward component separately at each face.</p><span class=\"fl-display\">\\rho_b=-P_0/L=-4.0\\times10^{-3}\\,\\mathrm{C/m^3}</span><span class=\"fl-display\">\\sigma_b(0)=0,\\qquad \\sigma_b(L)=P_0</span><p>The total per area is <span class=\"fl-inline\">-P_0+0+P_0=0</span>. A negative bound charge spread across the slab balances the concentrated positive charge at its upper surface.</p>"
+   },
+   {
+    "heading": "Self-check · Follow the current to the face",
+    "kind": "check",
+    "body": "<p>For this graded slab let <span class=\"fl-inline\">P_0</span> grow at <span class=\"fl-inline\">2\\,\\mathrm{mA/m^2}</span>. How much bound current crosses a unit area at <span class=\"fl-inline\">L/2</span> and just inside <span class=\"fl-inline\">L</span>? Where does the difference come from?</p>",
+    "answer": "<p>The current density is <span class=\"fl-inline\">J_{b,z}=\\dot P_0 z/L</span>, giving <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">2\\,\\mathrm{mA/m^2}</span> respectively. The net outward current from the upper half leaves its bulk charge more negative.</p><span class=\"fl-display\">\\frac{d}{dt}\\int_{L/2}^{L}\\rho_b\\,dz=-\\frac{\\dot P_0}{2}=-1\\,\\mathrm{mA/m^2}</span><p>The current stops at the upper face and increases its positive surface charge at <span class=\"fl-inline\">2\\,\\mathrm{mA/m^2}</span>.</p>"
    }
   ]
  },
