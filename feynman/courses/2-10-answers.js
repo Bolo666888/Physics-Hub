@@ -2,42 +2,82 @@ Feynman.add('2-10', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>In the ideal plate model the vacuum capacitance is <span class=\"fl-inline\">C_0=\\epsilon_0A/d</span>. Replacing vacuum everywhere by a uniform dielectric changes the permittivity to <span class=\"fl-inline\">\\kappa\\epsilon_0</span> with no change in <span class=\"fl-inline\">A</span> or <span class=\"fl-inline\">d</span>. Thus <span class=\"fl-inline\">C/C_0=\\kappa</span>. This ratio does not depend on whether a source remains connected.</p>"
+  "why": "<p>In the ideal plate model the vacuum capacitance is <span class=\"fl-inline\">C_0=\\epsilon_0A/d</span>. Replacing vacuum everywhere by a uniform dielectric changes the permittivity to <span class=\"fl-inline\">\\kappa\\epsilon_0</span> with no change in <span class=\"fl-inline\">A</span> or <span class=\"fl-inline\">d</span>. Thus <span class=\"fl-inline\">C/C_0=\\kappa</span>. This ratio does not depend on whether a source remains connected.</p>",
+  "other": {
+   "A": "<p>At fixed charge the <b>voltage</b> falls by this factor. Dividing the charge by that smaller voltage increases the capacitance.</p>",
+   "C": "<p>Polarization changes the field at a given free charge even though the plates have not moved.</p>",
+   "D": "<p>Permittivity enters once in the linear relation between free charge and voltage. There is no second factor of <span class=\"fl-inline\">\\kappa</span>.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The measured capacitance is the free charge divided by voltage. With a vacuum value <span class=\"fl-inline\">2.0\\,\\mathrm{nF}</span> and a filled value <span class=\"fl-inline\">8.0\\,\\mathrm{nF}</span>, the ratio is <span class=\"fl-inline\">8.0/2.0=4.0</span>. Taking the reciprocal would imply a smaller capacitance despite the measured increase.</p>"
+  "why": "<p>The measured capacitance is the free charge divided by voltage. With a vacuum value <span class=\"fl-inline\">2.0\\,\\mathrm{nF}</span> and a filled value <span class=\"fl-inline\">8.0\\,\\mathrm{nF}</span>, the ratio is <span class=\"fl-inline\">8.0/2.0=4.0</span>. Taking the reciprocal would imply a smaller capacitance despite the measured increase.</p>",
+  "other": {
+   "B": "<p>The ratio is reversed. Divide the filled capacitance by the vacuum capacitance.</p>",
+   "C": "<p>Subtracting gives a change of <span class=\"fl-inline\">6.0\\,\\mathrm{nF}</span>. Relative permittivity is dimensionless.</p>",
+   "D": "<p>The measured factor is <span class=\"fl-inline\">8.0/2.0</span>. The capacitance is proportional to permittivity, so the ratio is used directly.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Disconnecting the source fixes the free charge <span class=\"fl-inline\">Q_0</span> on each plate in magnitude. After insertion the capacitance is <span class=\"fl-inline\">\\kappa C_0</span>, so</p><span class=\"fl-display\">V=\\frac{Q_0}{\\kappa C_0}=\\frac{V_0}{\\kappa}.</span><p>The polarization lowers the field in the gap for the same free charge. A connected ideal voltage source would impose a different constraint.</p>"
+  "why": "<p>Disconnecting the source fixes the free charge <span class=\"fl-inline\">Q_0</span> on each plate in magnitude. After insertion the capacitance is <span class=\"fl-inline\">\\kappa C_0</span>, so</p><span class=\"fl-display\">V=\\frac{Q_0}{\\kappa C_0}=\\frac{V_0}{\\kappa}.</span><p>The polarization lowers the field in the gap for the same free charge. A connected ideal voltage source would impose a different constraint.</p>",
+  "other": {
+   "A": "<p>For fixed charge, increasing the capacitance reduces <span class=\"fl-inline\">Q/C</span>. Multiplying the voltage by <span class=\"fl-inline\">\\kappa</span> would give the opposite change.</p>",
+   "C": "<p>The charge is fixed by isolation. The capacitance changes with the material, so the same charge now gives a different voltage.</p>",
+   "D": "<p>A finite dielectric response reduces the applied field only partially. A charged capacitor of finite capacitance retains a voltage.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The free charge has no conducting path off the isolated plates. Tripling the capacitance therefore divides <span class=\"fl-inline\">V=Q/C</span> by three. The charge is unchanged and the voltage is <span class=\"fl-inline\">18/3=6\\,\\mathrm V</span>.</p>"
+  "why": "<p>The free charge has no conducting path off the isolated plates. Tripling the capacitance therefore divides <span class=\"fl-inline\">V=Q/C</span> by three. The charge is unchanged and the voltage is <span class=\"fl-inline\">18/3=6\\,\\mathrm V</span>.</p>",
+  "other": {
+   "A": "<p>The voltage formula at constant charge divides by the increased capacitance. Multiplication would require the capacitance to shrink.</p>",
+   "B": "<p>Keeping <span class=\"fl-inline\">18\\,\\mathrm V</span> as the capacitance triples requires a source to supply two additional initial charges.</p>",
+   "C": "<p>The voltage reduction is correct, but polarization leaves the existing free charge on each isolated plate.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The source holds <span class=\"fl-inline\">V_0</span> fixed and supplies extra free charge. The new plate charge is <span class=\"fl-inline\">Q=\\kappa C_0V_0=\\kappa Q_0</span>. The additional free charge came through the wire. Bound charge on the dielectric comes from polarization.</p>"
+  "why": "<p>The source holds <span class=\"fl-inline\">V_0</span> fixed and supplies extra free charge. The new plate charge is <span class=\"fl-inline\">Q=\\kappa C_0V_0=\\kappa Q_0</span>. The additional free charge came through the wire. Bound charge on the dielectric comes from polarization.</p>",
+  "other": {
+   "B": "<p>At the original voltage the new capacitance holds more charge. Dividing by <span class=\"fl-inline\">\\kappa</span> would contradict <span class=\"fl-inline\">Q=CV</span>.</p>",
+   "C": "<p>Constant free charge would require the plates to be isolated. Here charge can flow through the supply.</p>",
+   "D": "<p>Polarization gives bound charge on the dielectric. The conducting plates still carry free charge from the source.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>The original charge is <span class=\"fl-inline\">C_0V=10\\,\\mathrm{nC}</span>. Complete filling at fixed voltage brings it to <span class=\"fl-inline\">4C_0V=40\\,\\mathrm{nC}</span>. Subtract the initial charge to find the transferred amount, <span class=\"fl-inline\">30\\,\\mathrm{nC}</span>.</p>"
+  "why": "<p>The original charge is <span class=\"fl-inline\">C_0V=10\\,\\mathrm{nC}</span>. Complete filling at fixed voltage brings it to <span class=\"fl-inline\">4C_0V=40\\,\\mathrm{nC}</span>. Subtract the initial charge to find the transferred amount, <span class=\"fl-inline\">30\\,\\mathrm{nC}</span>.</p>",
+  "other": {
+   "A": "<p>This is the initial charge divided by four. At fixed voltage the source must increase the charge to match the larger capacitance.</p>",
+   "C": "<p>This is the final charge on the plate, including the <span class=\"fl-inline\">10\\,\\mathrm{nC}</span> that was already there.</p>",
+   "D": "<p>This is the starting value <span class=\"fl-inline\">C_0V</span>. The added amount depends on the change in capacitance.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>Use the energy in terms of free charge because the capacitor is isolated. The capacitance grows by <span class=\"fl-inline\">\\kappa</span>, so</p><span class=\"fl-display\">U=\\frac{Q_0^2}{2\\kappa C_0}=\\frac{U_0}{\\kappa}.</span><p>In <span class=\"fl-inline\">CV^2/2</span> the voltage falls by <span class=\"fl-inline\">\\kappa</span> while the capacitance rises by <span class=\"fl-inline\">\\kappa</span>. Both energy formulas give the same result.</p>"
+  "why": "<p>Use the energy in terms of free charge because the capacitor is isolated. The capacitance grows by <span class=\"fl-inline\">\\kappa</span>, so</p><span class=\"fl-display\">U=\\frac{Q_0^2}{2\\kappa C_0}=\\frac{U_0}{\\kappa}.</span><p>In <span class=\"fl-inline\">CV^2/2</span> the voltage falls by <span class=\"fl-inline\">\\kappa</span> while the capacitance rises by <span class=\"fl-inline\">\\kappa</span>. Both energy formulas give the same result.</p>",
+  "other": {
+   "A": "<p>Field energy grows this way at fixed voltage. The isolated plates instead keep their original charge.</p>",
+   "B": "<p>Even though <span class=\"fl-inline\">Q</span> stays fixed, the voltage drops and the product <span class=\"fl-inline\">QV/2</span> falls.</p>",
+   "D": "<p>The voltage squared decreases by this factor, but the capacitance in <span class=\"fl-inline\">CV^2/2</span> increases by <span class=\"fl-inline\">\\kappa</span>.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 7,
-  "why": "<p>At fixed charge doubling <span class=\"fl-inline\">C</span> halves the stored energy to <span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span>. The decrease of <span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span> can be delivered as mechanical work by the field during a slow, lossless insertion. No electrical energy crosses the disconnected terminals.</p>"
+  "why": "<p>At fixed charge doubling <span class=\"fl-inline\">C</span> halves the stored energy to <span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span>. The decrease of <span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span> can be delivered as mechanical work by the field during a slow, lossless insertion. No electrical energy crosses the disconnected terminals.</p>",
+  "other": {
+   "A": "<p>Doubling energy would follow from fixed voltage. A disconnected capacitor cannot draw that extra energy from a source.</p>",
+   "B": "<p>The field does work as the dielectric enters. With no external supply, that work reduces the stored energy.</p>",
+   "C": "<p>Halving the voltage reduces <span class=\"fl-inline\">V^2</span> by four. The doubled capacitance offsets one factor of two in <span class=\"fl-inline\">CV^2/2</span>.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "C",
