@@ -483,12 +483,12 @@ Feynman.add('1-47', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>For a right-going wave with <span class=\"fl-inline\">\\omega=c_sk</span> and constant <span class=\"fl-inline\">c_s</span>, how do the phase speed and group speed compare?</p>",
+   "prompt": "<p>For a right-going acoustic wave with <span class=\"fl-inline\">\\omega=c_sk</span>, constant <span class=\"fl-inline\">c_s&gt;0</span> and <span class=\"fl-inline\">k&gt;0</span>, how do the phase and group speeds compare?</p>",
    "choices": [
-    "both equal to <i>c<sub>s</sub></i>",
-    "both zero",
-    "opposite and infinite",
-    "undefined for every pulse"
+    "Both equal <span class=\"fl-inline\">c_s</span>",
+    "Both vanish",
+    "They are opposite and infinite",
+    "Both are undefined for every pulse"
    ],
    "section": "1"
   },
@@ -567,12 +567,12 @@ Feynman.add('1-47', 'practice', {
   {
    "id": "MCQ-48",
    "page": 13,
-   "prompt": "<p>A right-going sinusoid has <i>f=680 Hz</i> and <i>c<sub>s</sub>=340 m s<sup>−1</sup></i>. Its wavelength is</p>",
+   "prompt": "<p>A right-going sinusoid has <span class=\"fl-inline\">f=680\\,\\mathrm{Hz}</span> and <span class=\"fl-inline\">c_s=340\\,\\mathrm{m/s}</span>. What is its wavelength?</p>",
    "choices": [
-    "<i>2.0 m</i>",
-    "<i>0.50 m</i>",
-    "<i>340 m</i>",
-    "<i>0.0020 m</i>"
+    "<span class=\"fl-inline\">2.0\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">0.50\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">340\\,\\mathrm m</span>",
+    "<span class=\"fl-inline\">0.0020\\,\\mathrm m</span>"
    ],
    "section": "4"
   },

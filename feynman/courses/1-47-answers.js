@@ -345,7 +345,7 @@ Feynman.add('1-47', 'answers', {
   "why": "<p>At equal temperature the speed ratio depends on the ratio of <span class=\"fl-inline\">\\gamma/\\mu</span> for the two gases. Using molar masses in the same units,</p><span class=\"fl-display\">\\frac{c_{\\rm He}}{c_{\\rm air}}\\simeq\\sqrt{\\frac{(5/3)/4.00}{1.40/28.97}}</span><span class=\"fl-display\">\\simeq2.94.</span><p>Helium's much smaller molar mass is the dominant contribution. Its larger heat-capacity ratio also raises the speed.</p>",
   "other": {
    "B": "<p>Ideal-gas sound speed at fixed temperature is independent of pressure when composition is fixed.</p>",
-   "C": "<p>Helium atoms possess thermal motion.</p>",
+   "C": "<p>At temperature <span class=\"fl-inline\">T</span> each helium atom has mean translational kinetic energy <span class=\"fl-inline\">3k_BT/2</span>. Its small mass gives a larger typical speed for the same thermal energy.</p>",
    "D": "<p>Air is a material gas mixture.</p>"
   }
  },
@@ -364,7 +364,7 @@ Feynman.add('1-47', 'answers', {
   "page": 14,
   "why": "<p>Compare the collective speed with the rms speed of individual particles. With <span class=\"fl-inline\">m</span> the molecular mass,</p><span class=\"fl-display\">c_s^2=\\frac{\\gamma k_BT}{m},\\qquad v_{\\rm rms}^2=\\frac{3k_BT}{m}.</span><p>Division and a square root give <span class=\"fl-inline\">c_s/v_{\\rm rms}=\\sqrt{\\gamma/3}</span>. For a monatomic gas <span class=\"fl-inline\">\\gamma=5/3</span> and the ratio is <span class=\"fl-inline\">\\sqrt5/3\\simeq0.745</span>.</p>",
   "other": {
-   "A": "<p>This is the reciprocal ratio.</p>",
+   "A": "<p>This gives <span class=\"fl-inline\">v_{\\rm rms}/c_s</span>. In a monatomic ideal gas the squared molecular speed scale has coefficient <span class=\"fl-inline\">3</span>, larger than the sound-speed coefficient <span class=\"fl-inline\">5/3</span>, so the requested ratio is below one.</p>",
    "B": "<p>A square root is required because both characteristic speeds arise from square roots.</p>",
    "D": "<p>This expression is dimensionless but gives five for a monatomic gas. Comparing the two squared speeds instead gives a ratio below one.</p>"
   }
@@ -386,7 +386,7 @@ Feynman.add('1-47', 'answers', {
   "other": {
    "A": "<p>Pressure, rather than displacement, has an antinode there in the idealization.</p>",
    "B": "<p>The no-penetration boundary constrains normal velocity and displacement.</p>",
-   "C": "<p>Finite acoustic amplitudes remain required.</p>"
+   "C": "<p>A rigid wall imposes zero normal velocity. In the ideal reflected wave the incident and reflected displacements sum to zero at the wall, even when the pressure amplitude there is large.</p>"
   }
  },
  "MCQ-40": {
@@ -404,7 +404,7 @@ Feynman.add('1-47', 'answers', {
   "page": 15,
   "why": "<p>The ratio of frequency to wave number gives the speed of a crest. The slope of the dispersion curve gives the speed of a narrow envelope. For the right-going branch,</p><span class=\"fl-display\">v_{\\rm ph}=\\frac{\\omega}{k}=c_s,\\qquad v_g=\\frac{d\\omega}{dk}=c_s.</span><p>All components translate by the same distance <span class=\"fl-inline\">c_st</span> in time <span class=\"fl-inline\">t</span>, so a right-going pulse retains its shape.</p>",
   "other": {
-   "B": "<p>A nonzero disturbance propagates.</p>",
+   "B": "<p>The graph of <span class=\"fl-inline\">\\omega</span> against <span class=\"fl-inline\">k</span> is a rising straight line. Both its slope and its ratio <span class=\"fl-inline\">\\omega/k</span> are positive.</p>",
    "C": "<p>The linear relation has finite positive slope under the chosen direction convention.</p>",
    "D": "<p>A localized pulse can be constructed from the allowed components.</p>"
   }
@@ -415,7 +415,7 @@ Feynman.add('1-47', 'answers', {
   "why": "<p>In the linear equation every small compression travels with the same <span class=\"fl-inline\">c_s</span>. At larger amplitudes the local sound speed and the gas velocity both matter. A strong compression can catch up to a weaker one ahead of it, steepening the leading edge into a shock.</p>",
   "other": {
    "A": "<p>Mass conservation remains fundamental in both linear and nonlinear theory.</p>",
-   "B": "<p>Pressure forces remain the mechanism.</p>",
+   "B": "<p>Pressure differences already provide the restoring force in the linearized momentum equation <span class=\"fl-inline\">\\rho_0\\partial_t u=-\\partial_x P_e</span>. The new effect at high amplitude is the change in propagation speed with compression.</p>",
    "D": "<p>Time remains a coordinate in every description.</p>"
   }
  },
@@ -454,9 +454,9 @@ Feynman.add('1-47', 'answers', {
   "page": 16,
   "why": "<p>At radius <span class=\"fl-inline\">r</span> the full power <span class=\"fl-inline\">W</span> crosses area <span class=\"fl-inline\">4\\pi r^2</span>. The same power crosses an area four times as large at <span class=\"fl-inline\">2r</span>, so</p><span class=\"fl-display\">\\frac{I(2r)}{I(r)}=\\frac{4\\pi r^2}{4\\pi(2r)^2}=\\frac14.</span><p>The far-field pressure amplitude falls by a factor of two because intensity is proportional to pressure squared at fixed impedance.</p>",
   "other": {
-   "A": "<p>Area grows quadratically, not linearly.</p>",
+   "A": "<p>The radiated power stays fixed. An intensity increase by two on a sphere four times as large would require eight times as much source power.</p>",
    "B": "<p>One half would describe an inverse-distance quantity.</p>",
-   "C": "<p>Intensity decreases rather than increases.</p>"
+   "C": "<p>Four is the ratio of surface areas. Intensity is power divided by area, so its ratio is the reciprocal.</p>"
   }
  },
  "MCQ-47": {
@@ -464,7 +464,7 @@ Feynman.add('1-47', 'answers', {
   "page": 17,
   "why": "<p>In the uniform linear medium the pressure disturbance is <span class=\"fl-inline\">P_e=-B_S\\chi_x</span> for displacement <span class=\"fl-inline\">\\chi</span>. Differentiate <span class=\"fl-inline\">\\chi_{tt}=c_s^2\\chi_{xx}</span> with respect to <span class=\"fl-inline\">x</span> and multiply by the constant <span class=\"fl-inline\">-B_S</span>,</p><span class=\"fl-display\">P_{e,tt}=-B_Sc_s^2\\chi_{xxx}=c_s^2P_{e,xx}.</span><p>The same propagation speed therefore applies to pressure and displacement.</p>",
   "other": {
-   "B": "<p>Pressure generally varies in time.</p>",
+   "B": "<p>Even a traveling sinusoidal pressure <span class=\"fl-inline\">P_e=P_0\\cos(kx-\\omega t)</span> has a nonzero time derivative at most points of the cycle. A constant background pressure does not freeze the disturbance.</p>",
    "C": "<p>Excess pressure is not equal to equilibrium density and the units differ.</p>",
    "D": "<p>No constant curvature follows from the derivation.</p>"
   }
@@ -474,8 +474,8 @@ Feynman.add('1-47', 'answers', {
   "page": 17,
   "why": "<p>During a period <span class=\"fl-inline\">1/f</span> a crest travels one wavelength. Substitution gives</p><span class=\"fl-display\">\\lambda=\\frac{c_s}{f}=\\frac{340\\,\\mathrm{m/s}}{680\\,\\mathrm{Hz}}=0.50\\,\\mathrm m.</span><p>As a check, <span class=\"fl-inline\">k=4\\pi\\,\\mathrm{rad/m}</span> and <span class=\"fl-inline\">\\omega=1360\\pi\\,\\mathrm{rad/s}</span> give <span class=\"fl-inline\">\\omega/k=340\\,\\mathrm{m/s}</span>.</p>",
   "other": {
-   "A": "<p>This inverts the numerical ratio.</p>",
-   "C": "<p>This omits division by frequency.</p>",
+   "A": "<p>The ratio <span class=\"fl-inline\">f/c_s=2.0\\,\\mathrm{m^{-1}}</span> counts cycles per meter. The distance per cycle is its reciprocal.</p>",
+   "C": "<p>A crest travels <span class=\"fl-inline\">340\\,\\mathrm m</span> in one second. During this second the source produces <span class=\"fl-inline\">680</span> cycles, so each occupies a much shorter distance.</p>",
    "D": "<p>Multiplying this wavelength by <span class=\"fl-inline\">680\\,\\mathrm{Hz}</span> gives only <span class=\"fl-inline\">1.36\\,\\mathrm{m/s}</span>, a factor of <span class=\"fl-inline\">250</span> below the stated speed.</p>"
   }
  },
