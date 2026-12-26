@@ -2,42 +2,82 @@ Feynman.add('2-05', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Gauss's law determines <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E</span>. A static field also satisfies <span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf0</span>. Even both differential equations permit adding a uniform field if the boundaries are left unspecified. Prescribing the potential on a closed boundary of a regular simply connected region removes that freedom.</p>"
+  "why": "<p>Gauss's law determines <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E</span>. A static field also satisfies <span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf0</span>. Even both differential equations permit adding a uniform field if the boundaries are left unspecified. Prescribing the potential on a closed boundary of a regular simply connected region removes that freedom.</p>",
+  "other": {
+   "B": "<p>A larger closed surface still supplies only a relation between integrated normal field and total enclosed charge. It leaves the influence of the boundary undetermined.</p>",
+   "C": "<p>A probe's mass helps convert its acceleration into force. It supplies no boundary values or constraint on the field's curl.</p>",
+   "D": "<p>Adding a constant to a potential can make it positive throughout a finite box without affecting any electric field.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>A uniform field <span class=\"fl-inline\">\\mathbf E_0</span> has both zero divergence and zero curl. Its flux through every closed surface is zero, including a larger one. The added potential <span class=\"fl-inline\">-\\mathbf E_0\\cdot\\mathbf r</span> varies along the walls. Prescribing the wall potential can therefore distinguish the fields.</p>"
+  "why": "<p>A uniform field <span class=\"fl-inline\">\\mathbf E_0</span> has both zero divergence and zero curl. Its flux through every closed surface is zero, including a larger one. The added potential <span class=\"fl-inline\">-\\mathbf E_0\\cdot\\mathbf r</span> varies along the walls. Prescribing the wall potential can therefore distinguish the fields.</p>",
+  "other": {
+   "B": "<p>The added constant field contributes opposite fluxes on every pair of parallel faces, regardless of the cube's size.</p>",
+   "C": "<p>The two fields have the same divergence and give the same enclosed charge on the original surface.</p>",
+   "D": "<p>The extra contribution is the constant vector dotted with the net displacement around the path. That displacement is zero.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>If <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E_1=\\nabla\\cdot\\mathbf E_2</span>, then the difference has zero divergence. That leaves its other properties open. External electrodes can add a uniform field that changes the force on a probe while leaving every local divergence measurement unchanged.</p>"
+  "why": "<p>If <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E_1=\\nabla\\cdot\\mathbf E_2</span>, then the difference has zero divergence. That leaves its other properties open. External electrodes can add a uniform field that changes the force on a probe while leaving every local divergence measurement unchanged.</p>",
+  "other": {
+   "A": "<p>Divergence specifies only the sum of the three diagonal derivatives. Even a constant vector can be added without changing that sum.</p>",
+   "B": "<p>A static field in a region of nonzero charge density has <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0</span>. Time dependence is unnecessary.</p>",
+   "D": "<p>A field can have specified values on the boundary, such as its normal component at each point of a surface.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The divergence is a sum of three diagonal derivatives. For the two candidates the sums are <span class=\"fl-inline\">a+0+0</span> and <span class=\"fl-inline\">0+a+0</span>. Yet at the specified point the second field vanishes and the first points along <span class=\"fl-inline\">+x</span>. Both are curl-free. Their boundary potentials differ.</p>"
+  "why": "<p>The divergence is a sum of three diagonal derivatives. For the two candidates the sums are <span class=\"fl-inline\">a+0+0</span> and <span class=\"fl-inline\">0+a+0</span>. Yet at the specified point the second field vanishes and the first points along <span class=\"fl-inline\">+x</span>. Both are curl-free. Their boundary potentials differ.</p>",
+  "other": {
+   "A": "<p>The second field also contributes <span class=\"fl-inline\">a</span> through <span class=\"fl-inline\">\\partial_y E_{2y}</span>. Its value can vanish at a point where its derivative is nonzero.</p>",
+   "B": "<p>At <span class=\"fl-inline\">(L,0,0)</span> the two fields are <span class=\"fl-inline\">aL\\hat{\\mathbf x}</span> and zero. Equal sums of derivatives do not require equal values.</p>",
+   "C": "<p>The <span class=\"fl-inline\">x</span> derivative of <span class=\"fl-inline\">ax</span> and the <span class=\"fl-inline\">y</span> derivative of <span class=\"fl-inline\">ay</span> each equal <span class=\"fl-inline\">a&gt;0</span> in the respective fields.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The only force in this model is <span class=\"fl-inline\">\\mathbf F=q\\mathbf E_{\\rm ext}</span>. If <span class=\"fl-inline\">q\\ne0</span>, force balance requires zero external field at the particle. An arbitrary shift of the potential reference has no effect on that condition. Stability requires a separate test after displacement.</p>"
+  "why": "<p>The only force in this model is <span class=\"fl-inline\">\\mathbf F=q\\mathbf E_{\\rm ext}</span>. If <span class=\"fl-inline\">q\\ne0</span>, force balance requires zero external field at the particle. An arbitrary shift of the potential reference has no effect on that condition. Stability requires a separate test after displacement.</p>",
+  "other": {
+   "B": "<p>Potential zero depends on the reference. A constant shift in potential leaves any equilibrium point in place.</p>",
+   "C": "<p>A nonzero uniform field can be added without changing the divergence and can spoil force balance at the test point.</p>",
+   "D": "<p>Both signs of charge have zero electric force in a zero external field. The sign can affect stability under displacement.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "D",
   "page": 6,
-  "why": "<p>At the origin the potential is zero, but its slope is <span class=\"fl-inline\">-b</span>. Thus <span class=\"fl-inline\">E_x=-d\\phi/dx=b</span> and <span class=\"fl-inline\">F_x=qb</span>. Moving the reference level can relocate a zero of potential without changing the force.</p>"
+  "why": "<p>At the origin the potential is zero, but its slope is <span class=\"fl-inline\">-b</span>. Thus <span class=\"fl-inline\">E_x=-d\\phi/dx=b</span> and <span class=\"fl-inline\">F_x=qb</span>. Moving the reference level can relocate a zero of potential without changing the force.</p>",
+  "other": {
+   "A": "<p>Stable equilibrium first requires zero force. Here the potential has a nonzero slope at the origin.</p>",
+   "B": "<p>Unstable equilibrium also requires the force to vanish at the equilibrium point. This bead accelerates even when released exactly at zero.</p>",
+   "C": "<p>The electric field is the negative slope, <span class=\"fl-inline\">E_x=b&gt;0</span>. A positive charge is accelerated along <span class=\"fl-inline\">+x</span>.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Near a simple equilibrium <span class=\"fl-inline\">x_0</span>, the leading force is <span class=\"fl-inline\">F_x\\simeq-U''(x_0)(x-x_0)</span>. Positive curvature makes that force restoring. If the curvature vanishes, inspect higher orders. For example, <span class=\"fl-inline\">U=ax^4</span> with <span class=\"fl-inline\">a&gt;0</span> still gives a restoring force on both sides of zero.</p>"
+  "why": "<p>Near a simple equilibrium <span class=\"fl-inline\">x_0</span>, the leading force is <span class=\"fl-inline\">F_x\\simeq-U''(x_0)(x-x_0)</span>. Positive curvature makes that force restoring. If the curvature vanishes, inspect higher orders. For example, <span class=\"fl-inline\">U=ax^4</span> with <span class=\"fl-inline\">a&gt;0</span> still gives a restoring force on both sides of zero.</p>",
+  "other": {
+   "A": "<p>A displacement from a strict maximum lowers the potential energy. The force then points away from the equilibrium on either side.</p>",
+   "B": "<p>The additive energy reference leaves the shape of the energy curve unchanged and therefore cannot determine stability.</p>",
+   "C": "<p>A constant field component along the track produces a constant force on a charge. A transverse field alone gives no restoring force along the track.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 7,
-  "why": "<p>At <span class=\"fl-inline\">x=0</span> the force vanishes. Differentiating the energy gives <span class=\"fl-inline\">F_x=2ax</span>, which points right for <span class=\"fl-inline\">x&gt;0</span> and left for <span class=\"fl-inline\">x&lt;0</span>. Either displacement grows when the bead is released. The energy maximum is unstable.</p>"
+  "why": "<p>At <span class=\"fl-inline\">x=0</span> the force vanishes. Differentiating the energy gives <span class=\"fl-inline\">F_x=2ax</span>, which points right for <span class=\"fl-inline\">x&gt;0</span> and left for <span class=\"fl-inline\">x&lt;0</span>. Either displacement grows when the bead is released. The energy maximum is unstable.</p>",
+  "other": {
+   "A": "<p>A maximum means that a move away from zero lowers the energy. The motion can release potential energy as kinetic energy.</p>",
+   "B": "<p>The derivative vanishes exactly at zero, but the nearby force is <span class=\"fl-inline\">+2ax</span>, which is nonzero for <span class=\"fl-inline\">x\\ne0</span>.</p>",
+   "C": "<p>This sign would follow from <span class=\"fl-inline\">U_0+ax^2</span>. Differentiating the given negative quadratic and taking the negative gradient gives <span class=\"fl-inline\">+2ax</span>.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "D",
