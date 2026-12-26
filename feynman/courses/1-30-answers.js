@@ -222,7 +222,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-23": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Longer delay makes a small frequency difference accumulate a more detectable relative phase.</p><p><b>Diagnostic note.</b> This is the time-frequency form of the aperture-resolution tradeoff.</p>",
+  "why": "<p>Two frequencies separated by <span class=\"fl-inline\">\\Delta\\nu</span> accumulate a relative phase <span class=\"fl-inline\">2\\pi\\Delta\\nu\\,T</span> across a delay span <span class=\"fl-inline\">T</span>. Requiring about one turn of relative phase gives</p><span class=\"fl-display\">2\\pi\\Delta\\nu\\,T\\sim2\\pi,\\qquad \\Delta\\nu\\sim1/T.</span><p>Increasing a coherent delay span from <span class=\"fl-inline\">1\\,\\mathrm{ms}</span> to <span class=\"fl-inline\">10\\,\\mathrm{ms}</span> reduces this frequency scale from <span class=\"fl-inline\">1000</span> to <span class=\"fl-inline\">100\\,\\mathrm{Hz}</span>. The precise coefficient depends on the weighting and resolution criterion.</p>",
   "other": {
    "A": "<p>Short wavelength alone does not replace the need for phase accumulation over delay.</p>",
    "B": "<p>Fewer coherent contributors usually shorten effective delay and worsen discrimination.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 11,
-  "why": "<p>It is a practical convention placing one maximum at the other pattern's first zero.</p><p><b>Diagnostic note.</b> A resolution claim should specify source model, criterion, signal-to-noise, and instrument response.</p>",
+  "why": "<p>Place the central maximum of one point-source pattern on the first minimum of another identical pattern. This defines the usual Rayleigh separation. For instance, a clear circular pupil at small angles gives</p><span class=\"fl-display\">\\Delta\\theta_{\\rm R}\\simeq1.22\\,\\lambda/D.</span><p>The measured dip depends on the source strengths and instrument response. A reliable estimate of two positions may be possible closer together with a known model and low noise, or require wider spacing in noisy data.</p>",
   "other": {
    "A": "<p>Statistical fitting can sometimes distinguish closer sources when response and noise are known.</p>",
    "C": "<p>It is used for optical, radio, acoustic, and other wave instruments.</p>",
@@ -252,17 +252,17 @@ Feynman.add('1-30', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 12,
-  "why": "<p><i>θ<sub>1</sub>=1.22(0.100/10.0)=0.0122 rad</i>.</p><p><b>Diagnostic note.</b> The result is about <i>0.699°</i>, a sensible beam for a hundred-wavelength diameter.</p>",
+  "why": "<p>The diameter is <span class=\"fl-inline\">D/\\lambda=10.0/0.100=100</span> wavelengths. For a uniformly illuminated circular aperture, divide the first-zero coefficient by this ratio.</p><span class=\"fl-display\">\\theta_1\\simeq1.22\\frac{\\lambda}{D}=\\frac{1.22}{100}=0.0122\\,\\mathrm{rad}.</span><p>This is about <span class=\"fl-inline\">0.699^\\circ</span> from the axis to the first dark ring. The diameter across the central lobe is twice that angle.</p>",
   "other": {
    "B": "<p>This is too large by a factor of ten and would correspond to a one-metre dish.</p>",
    "C": "<p>A beam exceeding one radian is inconsistent with an aperture one hundred wavelengths wide.</p>",
-   "D": "<p>This is too small by about a factor of fifteen.</p>"
+   "D": "<p>Inverting the aperture formula for this angle would require <span class=\"fl-inline\">D\\simeq149\\,\\mathrm m</span>, about fifteen times the specified diameter.</p>"
   }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The parabola makes plane-wave-to-focus path lengths equal, enabling coherent addition at the feed.</p><p><b>Diagnostic note.</b> Shape aligns phase, while diameter sets the narrowest ideal angular response.</p>",
+  "why": "<p>At a point on the dish a height <span class=\"fl-inline\">z</span> above the vertex, the distance to the focus is <span class=\"fl-inline\">z+f</span> for focal length <span class=\"fl-inline\">f</span>. An axial plane wave starting at height <span class=\"fl-inline\">H</span> travels <span class=\"fl-inline\">H-z</span> to reach that point.</p><span class=\"fl-display\">(H-z)+(z+f)=H+f.</span><p>Every ray has the same total path in a common medium, so the contributions add coherently at the feed. The finite dish diameter still limits angular resolution.</p>",
   "other": {
    "A": "<p>Finite diameter always leaves an aperture diffraction pattern.</p>",
    "B": "<p>Geometry changes phase paths, not the source frequency or wavelength.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-28": {
   "answer": "B",
   "page": 12,
-  "why": "<p>The same coupling geometry gives matching normalized directional transmit and receive patterns under reciprocal conditions.</p><p><b>Diagnostic note.</b> Magnetic bias or time modulation can violate the simple statement.</p>",
+  "why": "<p>Exchange a transmitting antenna and a probe, keeping frequency, direction, polarization matching and the surroundings fixed. In a linear reciprocal system the coupling of the corresponding modes is unchanged.</p><p>For example, if the normalized transmitted power pattern is <span class=\"fl-inline\">1/4</span> of its maximum in a given direction, the matched normalized receive power sensitivity is also <span class=\"fl-inline\">1/4</span> there. The absolute powers need not agree. Nonreciprocal bias or time modulation can invalidate this comparison.</p>",
   "other": {
    "A": "<p>Electronics and source power differ between operating modes; reciprocity does not equate raw powers.</p>",
    "C": "<p>Directionality is exactly what antenna patterns describe.</p>",
@@ -302,10 +302,10 @@ Feynman.add('1-30', 'answers', {
  "MCQ-31": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The round-trip propagation term <i>2ntcosθ<sub>t</sub></i> changes with internal angle, shifting wavelengths that reinforce.</p><p><b>Diagnostic note.</b> Angular color change is a phase-path effect, often combined with polarization-dependent reflectivity.</p>",
+  "why": "<p>At internal angle <span class=\"fl-inline\">\\theta_t</span> the normal wave number in a film of index <span class=\"fl-inline\">n</span> is <span class=\"fl-inline\">k_z=(2\\pi/\\lambda_0)n\\cos\\theta_t</span>. The two reflected contributions acquire a round-trip propagation phase difference</p><span class=\"fl-display\">\\Delta\\phi_{\\rm prop}=2k_z t=\\frac{4\\pi nt\\cos\\theta_t}{\\lambda_0}.</span><p>With fixed thickness <span class=\"fl-inline\">t</span> and unchanged reflection phase shifts, increasing <span class=\"fl-inline\">\\theta_t</span> reduces the wavelength reinforced at a given order for nearly constant <span class=\"fl-inline\">n</span>. Polarization can also affect how bright that color appears.</p>",
   "other": {
    "B": "<p>Observer motion in this context changes viewing direction, not source frequency.</p>",
-   "C": "<p>Physical thickness remains fixed.</p>",
+   "C": "<p>The physical thickness stays fixed. It is the normal component of the wave vector that changes as the viewing angle varies.</p>",
    "D": "<p>Fresnel reflection phase is governed systematically by indices, angle, and polarization.</p>"
   }
  },

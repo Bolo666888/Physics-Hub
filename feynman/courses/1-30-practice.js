@@ -267,12 +267,12 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>The relation <i>Δν~1/T</i> says that better frequency resolution requires</p>",
+   "prompt": "<p>In a coherent measurement with characteristic frequency resolution <span class=\"fl-inline\">\\Delta\\nu\\sim1/T</span>, what change allows two more closely spaced frequencies to be resolved?</p>",
    "choices": [
-    "shorter wavelength only.",
-    "fewer coherent contributors.",
-    "smaller maximum delay.",
-    "a longer coherent time-delay span."
+    "A shorter wavelength alone",
+    "Fewer coherent contributions",
+    "A smaller maximum delay",
+    "A longer coherent time-delay span"
    ],
    "section": "3"
   },
@@ -303,12 +303,12 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A <i>10.0 m</i> dish observes at <i>λ=0.100 m</i>. Its circular-aperture first-null angle is closest to</p>",
+   "prompt": "<p>A uniformly illuminated circular dish of diameter <span class=\"fl-inline\">10.0\\,\\mathrm m</span> observes at <span class=\"fl-inline\">\\lambda=0.100\\,\\mathrm m</span>. What is its approximate first-null angle from the axis?</p>",
    "choices": [
-    "<i>0.0122 rad</i>",
-    "<i>0.122 rad</i>",
-    "<i>1.22 rad</i>",
-    "<i>8.20×10<sup>−4</sup> rad</i>"
+    "<span class=\"fl-inline\">0.0122\\,\\mathrm{rad}</span>",
+    "<span class=\"fl-inline\">0.122\\,\\mathrm{rad}</span>",
+    "<span class=\"fl-inline\">1.22\\,\\mathrm{rad}</span>",
+    "<span class=\"fl-inline\">8.20\\times10^{-4}\\,\\mathrm{rad}</span>"
    ],
    "section": "4"
   },
@@ -327,7 +327,7 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Transmit-receive reciprocity means, under reciprocal linear conditions, that</p>",
+   "prompt": "<p>For a linear reciprocal antenna at fixed frequency with matched polarization, transmit-receive reciprocity means that</p>",
    "choices": [
     "transmitter power must equal receiver power.",
     "the normalized transmit pattern matches directional receive sensitivity.",
