@@ -20,12 +20,12 @@ Feynman.add('1-46', 'lessons', [
     "major": true
    },
    {
-    "body": "<p><b>Problem.</b> A pawl barrier is <i>ε=8kT</i>. What fraction of characteristic attempts has sufficient thermal energy in the simple activated model?</p><p><b>Solution.</b> The factor is</p><span class=\"fl-display\">e^{-8}=3.35\\times10^{-4}</span><p>If the attempt rate is <i>10<sup>6</sup> s<sup>−1</sup></i>, the modeled event rate is about <i>335 s<sup>−1</sup></i>.</p><p><b>Interpretation.</b> \"Rare\" depends on both the exponential factor and the attempt frequency. A small probability per attempt can still produce many microscopic events per second.</p>",
+    "body": "<p><b>Problem.</b> A pawl barrier has height <span class=\"fl-inline\">\\varepsilon=8kT</span>. Estimate the fraction of attempts leading to an activated event in the simple thermal model.</p><p><b>Solution.</b> In this model the rate is <span class=\"fl-inline\">r=\\nu_0 e^{-\\varepsilon/(kT)}</span>, where <span class=\"fl-inline\">\\nu_0</span> sets the attempt frequency. Divide by <span class=\"fl-inline\">\\nu_0</span> to isolate the suppression due to the barrier.</p><span class=\"fl-display\">e^{-8}=3.35\\times10^{-4}</span><p>With <span class=\"fl-inline\">\\nu_0=10^6\\ \\mathrm{s^{-1}}</span> this corresponds to about <span class=\"fl-inline\">335</span> events per second, or a mean waiting time <span class=\"fl-inline\">1/r\\approx2.98\\ \\mathrm{ms}</span> at constant rate. A small probability per attempt can still give frequent events. Counting these events alone says nothing about the direction of net motion.</p>",
     "heading": "Worked Example 1 - Boltzmann rarity",
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> At one temperature and zero load, suppose both forward and reverse step rates are <i>120 s<sup>−1</sup></i>, with <i>θ=0.020 rad</i>. Find the mean angular velocity and the total number of steps per second.</p><p><b>Solution.</b> Net drift is</p><span class=\"fl-display\">\\omega =\\theta (r_+-r_-)=0</span><p>The total activity is <i>r<sub>+</sub>+r<sub>-</sub>=240 s<sup>−1</sup></i>.</p><p><b>Interpretation.</b> Zero mean velocity does not mean the wheel is still. It performs a fluctuating angular random walk.</p>",
+    "body": "<p><b>Problem.</b> At one temperature and zero load the forward and reverse rates are each <span class=\"fl-inline\">120\\ \\mathrm{s^{-1}}</span>. Each step has angular magnitude <span class=\"fl-inline\">\\theta=0.020\\ \\mathrm{rad}</span>. Find the mean angular velocity and total number of steps per second.</p><p><b>Solution.</b> Write the angle accumulated over time <span class=\"fl-inline\">t</span> as <span class=\"fl-inline\">\\Delta\\phi=\\theta(N_+-N_-)</span>. The mean counts are <span class=\"fl-inline\">r_+t</span> and <span class=\"fl-inline\">r_-t</span>. Divide the mean angle by <span class=\"fl-inline\">t</span> to get</p><span class=\"fl-display\">\\omega =\\theta (r_+-r_-)=0</span><p>Counting clicks without regard to direction instead adds the rates, giving <span class=\"fl-inline\">r_++r_-=240\\ \\mathrm{s^{-1}}</span>. For a single short trace the two counts need not coincide. Equilibrium constrains the long-run signed rate.</p>",
     "heading": "Worked Example 2 - Equal-temperature drift",
     "kind": "example"
    },
@@ -40,6 +40,17 @@ Feynman.add('1-46', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p><b>Answer.</b> A cooled pawl is a second reservoir. Maintaining the temperature difference requires an external thermodynamic resource, so directed motion would no longer be extracted from one equilibrium bath.</p>"
+   },
+   {
+    "heading": "Worked Example · An apparent pause in a moving ratchet",
+    "kind": "example",
+    "body": "<p>For the same unloaded ratchet, assume independent Poisson steps in each direction. A camera samples the unwrapped angular position every <span class=\"fl-inline\">5.00\\ \\mathrm{ms}</span>. How often does no step occur between samples? How often do exactly two steps cancel?</p><p><b>Solution.</b> The expected number of steps in either direction separately is <span class=\"fl-inline\">120(0.00500)=0.600</span>. The combined Poisson mean is <span class=\"fl-inline\">1.20</span>, so</p><span class=\"fl-display\">P(N_+=N_-=0)=e^{-1.20}\\approx0.301.</span><p>Exactly two canceling steps require one of each sign. Multiply the two independent one-step probabilities.</p><span class=\"fl-display\">P(N_+=N_-=1)=(0.600e^{-0.600})^2</span><span class=\"fl-display\">\\approx0.108.</span><p>Both cases give identical positions in successive frames. Higher equal counts can also leave the angle unchanged. Counting unchanged frames alone would overestimate the chance that no step occurred.</p>"
+   },
+   {
+    "heading": "Self-check · A two-step interval",
+    "kind": "check",
+    "body": "<p>An independent counter confirms exactly two clicks occurred in one sampling interval. For equal independent forward and reverse rates, what is the probability of returning to the original angle? Which other displacements are possible?</p>",
+    "answer": "<p>The four ordered sign pairs <span class=\"fl-inline\">++</span>, <span class=\"fl-inline\">+-</span>, <span class=\"fl-inline\">-+</span> and <span class=\"fl-inline\">--</span> are equally likely when conditioned on two steps. Two pairs cancel, giving probability <span class=\"fl-inline\">1/2</span> for zero displacement. The remaining pairs give <span class=\"fl-inline\">+0.040</span> or <span class=\"fl-inline\">-0.040\\ \\mathrm{rad}</span>, each with probability <span class=\"fl-inline\">1/4</span>. The mean displacement is still zero.</p>"
    }
   ]
  },
