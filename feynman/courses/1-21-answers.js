@@ -262,7 +262,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-27": {
   "answer": "B",
   "page": 10,
-  "why": "<p>From <i>a=-ω<sub>0</sub><sup>2</sup>C&lt;0</i>, the phase point leaves the rightmost turning point toward negative velocity.</p><p><b>Diagnostic connection:</b> Arrows on a phase curve require the differential equation, not just the ellipse's shape. The same geometric ellipse could be traversed in either direction mathematically.</p>",
+  "why": "<p>At each point of the phase plane the tangent is the pair of time derivatives <span class=\"fl-inline\">(\\dot x,\\dot v)</span>. At the rightmost turning point of an ideal oscillator,</p><span class=\"fl-display\">(\\dot x,\\dot v)=(v,-\\omega_0^2x)=(0,-\\omega_0^2C).</span><p>The tangent points straight down toward negative velocity. The mass begins to move left, but its instantaneous horizontal rate in the phase plane is still zero at the turning point.</p>",
   "other": {
    "A": "<p>At positive displacement the acceleration is negative, so velocity begins to become negative rather than positive.</p>",
    "C": "<p>The system is already at maximum positive <i>x</i>; restoring motion takes it toward smaller <i>x</i>.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-28": {
   "answer": "A",
   "page": 10,
-  "why": "<p>A phasor packages the two coefficients of a same-frequency sinusoid as a length and angle, simplifying addition and phase comparison.</p><p><b>Diagnostic connection:</b> Representation and ontology differ. A diagram can calculate observables reliably without claiming that every line in the diagram is a separate physical object.</p>",
+  "why": "<p>Use a common angular frequency <span class=\"fl-inline\">\\omega</span> and take the real part after restoring the time factor. A complex number <span class=\"fl-inline\">Z=C e^{i\\phi}</span> represents a sinusoid through</p><span class=\"fl-display\">x(t)=\\operatorname{Re}\\{Z e^{i\\omega t}\\}=C\\cos(\\omega t+\\phi).</span><p>The phasor's length is the amplitude and its angle is the phase at the chosen time origin. Adding phasors adds the corresponding same-frequency motions.</p>",
   "other": {
    "B": "<p>The rotating representation need not be a literal hidden mechanism inside the physical oscillator.</p>",
    "C": "<p>Phasors describe conservative and driven sinusoids, not dissipation alone.</p>",
@@ -282,11 +282,11 @@ Feynman.add('1-21', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 11,
-  "why": "<p>At <i>t=0</i>, cosine is one and sine is zero, leaving <i>x(0)=A</i>.</p><p><b>Diagnostic connection:</b> Choosing time zero conveniently makes the sine-cosine coefficients direct state information: <i>A=x<sub>0</sub></i> and <i>B=v<sub>0</sub>/ω<sub>0</sub></i>.</p>",
+  "why": "<p>Substitute <span class=\"fl-inline\">t=0</span> into the two terms separately. The cosine starts at one and the sine starts at zero.</p><span class=\"fl-display\">x(0)=A\\cos0+B\\sin0=A.</span><p>Differentiating first gives <span class=\"fl-inline\">v(0)=B\\omega_0</span>. Thus the two independent coefficients encode position and velocity at the chosen origin of time.</p>",
   "other": {
    "B": "<p><i>B</i> controls the initial velocity contribution, not initial displacement in this basis.</p>",
    "C": "<p>The sine term vanishes at the reference instant, so the coefficients are not simply added.</p>",
-   "D": "<p><i>Bω<sub>0</sub></i> has velocity units and equals <i>v(0)</i>.</p>"
+   "D": "<p>Multiplying the sine coefficient by <span class=\"fl-inline\">\\omega_0</span> gives the initial velocity and has units of length per time.</p>"
   }
  },
  "MCQ-30": {
@@ -322,7 +322,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-33": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Physical initial data constrain the observed total motion, so particular contributions must be included before solving for homogeneous constants.</p><p><b>Diagnostic connection:</b> Equivalently set <i>x<sub>h</sub>(0)=x<sub>0</sub>-x<sub>p</sub>(0)</i> and <i>v<sub>h</sub>(0)=v<sub>0</sub>-v<sub>p</sub>'(0)</i>. This explicit subtraction prevents a frequent error.</p>",
+  "why": "<p>The instrument measuring the release position sees <span class=\"fl-inline\">x=x_p+x_h</span>. Subtract the known particular motion before choosing the free-motion constants.</p><span class=\"fl-display\">x_h(0)=x_0-x_p(0),</span><span class=\"fl-display\">\\dot x_h(0)=v_0-\\dot x_p(0).</span><p>For example, if the mass starts at the origin and the particular response starts at <span class=\"fl-inline\">+2\\,\\mathrm{cm}</span>, the homogeneous response must start at <span class=\"fl-inline\">-2\\,\\mathrm{cm}</span>.</p>",
   "other": {
    "A": "<p>A particular solution satisfies the drive equation but generally fails the stated release position or velocity.</p>",
    "B": "<p>The homogeneous component is only one part of the actual displacement after forcing is included.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Their difference is a homogeneous solution with zero initial position and velocity, which uniqueness makes identically zero.</p><p><b>Diagnostic connection:</b> Uniqueness is model dependent. It assumes a well-posed equation with suitable coefficients, not every imaginable discontinuous or underspecified rule.</p>",
+  "why": "<p>Subtract the two motions. The common drive cancels, leaving a homogeneous equation for <span class=\"fl-inline\">y=x_1-x_2</span> with <span class=\"fl-inline\">y(0)=\\dot y(0)=0</span>. For the ideal oscillator write</p><span class=\"fl-display\">y=A\\cos\\omega_0t+B\\sin\\omega_0t.</span><p>The initial data give <span class=\"fl-inline\">A=0</span> and <span class=\"fl-inline\">\\omega_0B=0</span>, hence <span class=\"fl-inline\">y=0</span> throughout. More generally the same conclusion follows from uniqueness for a well-posed linear initial-value problem.</p>",
   "other": {
    "B": "<p>Adding an arbitrary sinusoid would alter at least one initial datum unless its coefficients both vanished.</p>",
    "C": "<p>Deterministic equality follows immediately throughout the modeled interval, not only after a period.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-35": {
   "answer": "D",
   "page": 12,
-  "why": "<p>A small angular-frequency error accumulates phase error approximately as <i>t δω</i>, growing with elapsed time.</p><p><b>Diagnostic connection:</b> High cycle-count predictions require precise parameter estimation. An apparently tiny relative frequency uncertainty can become a large timing error after many periods.</p>",
+  "why": "<p>At fixed initial phase, compare two predictions that differ in frequency by <span class=\"fl-inline\">\\delta\\omega</span>. Subtract their phases after elapsed time <span class=\"fl-inline\">t</span>.</p><span class=\"fl-display\">\\delta\\phi=(\\omega_0+\\delta\\omega)t-\\omega_0t=t\\,\\delta\\omega.</span><p>After <span class=\"fl-inline\">N</span> nominal cycles the phase error is <span class=\"fl-inline\">2\\pi N\\delta\\omega/\\omega_0</span>. A frequency error of only <span class=\"fl-inline\">0.1\\%</span> produces a half-cycle mismatch after <span class=\"fl-inline\">500</span> cycles.</p>",
   "other": {
    "A": "<p>Superposition is an exact structural property of the linear model and does not itself create uncertainty.</p>",
    "B": "<p>Ideal energy conservation constrains amplitude but does not guarantee exact long-term phase prediction.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-36": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Substitution of <i>Ccosω t</i> gives <i>(k-mω<sup>2</sup>)C=F<sub>0</sub></i>.</p><p><b>Diagnostic connection:</b> Writing the denominator as <i>m(ω<sub>0</sub><sup>2</sup>-ω<sup>2</sup>)</i> makes the resonance and low- versus high-frequency sign change transparent.</p>",
+  "why": "<p>Try <span class=\"fl-inline\">x_p=C\\cos\\omega t</span>. The acceleration is <span class=\"fl-inline\">-\\omega^2C\\cos\\omega t</span>. Equating the cosine coefficients in the equation of motion gives</p><span class=\"fl-display\">(k-m\\omega^2)C=F_0,</span><span class=\"fl-display\">C=\\frac{F_0}{k-m\\omega^2}=\\frac{F_0/m}{\\omega_0^2-\\omega^2}.</span><p>The coefficient changes sign across resonance. The physical amplitude is <span class=\"fl-inline\">|C|</span>. A finite constant <span class=\"fl-inline\">C</span> cannot describe exact resonance for nonzero drive without damping.</p>",
   "other": {
    "A": "<p>The stiffness and inertial term oppose in the sinusoidal substitution; they do not add for an undamped displacement response.</p>",
    "C": "<p>This expression has the wrong dimensions for displacement and omits stiffness.</p>",

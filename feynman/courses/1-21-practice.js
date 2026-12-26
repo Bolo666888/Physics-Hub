@@ -315,11 +315,11 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>At <i>x=C</i> and <i>v=0</i>, in which direction does the phase-plane trajectory initially move?</p>",
+   "prompt": "<p>Plot <span class=\"fl-inline\">x</span> horizontally and <span class=\"fl-inline\">v</span> vertically for a simple harmonic oscillator. At <span class=\"fl-inline\">x=C&gt;0</span> and <span class=\"fl-inline\">v=0</span>, in which direction does the phase-plane trajectory point?</p>",
    "choices": [
-    "Toward positive <i>v</i>",
-    "Toward negative <i>v</i>",
-    "Toward larger <i>x</i>",
+    "Toward positive <span class=\"fl-inline\">v</span>",
+    "Toward negative <span class=\"fl-inline\">v</span>",
+    "Toward larger <span class=\"fl-inline\">x</span>",
     "It remains fixed."
    ],
    "section": "3"
@@ -327,7 +327,7 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What is a phasor in this context?</p>",
+   "prompt": "<p>What does a phasor represent for sinusoidal motion at a specified angular frequency?</p>",
    "choices": [
     "A compact representation of sinusoidal amplitude and phase",
     "A new force that physically rotates inside every oscillator",
@@ -339,12 +339,12 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-29",
    "page": 10,
-   "prompt": "<p>For <i>x=Acosω<sub>0</sub>t+Bsinω<sub>0</sub>t</i>, what is <i>x(0)</i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">x=A\\cos(\\omega_0t)+B\\sin(\\omega_0t)</span>, what is <span class=\"fl-inline\">x(0)</span>?</p>",
    "choices": [
-    "<i>A</i>",
-    "<i>B</i>",
-    "<i>A+B</i>",
-    "<i>Bω<sub>0</sub></i>"
+    "<span class=\"fl-inline\">A</span>",
+    "<span class=\"fl-inline\">B</span>",
+    "<span class=\"fl-inline\">A+B</span>",
+    "<span class=\"fl-inline\">B\\omega_0</span>"
    ],
    "section": "4"
   },
@@ -399,7 +399,7 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-34",
    "page": 11,
-   "prompt": "<p>If two solutions of the same well-posed oscillator equation have identical initial position and velocity, what follows?</p>",
+   "prompt": "<p>Two solutions of the same well-posed linear oscillator equation have identical initial positions and velocities and the same drive. What follows?</p>",
    "choices": [
     "They are identical for all later times within the model.",
     "They differ by an arbitrary sinusoid.",
@@ -423,12 +423,12 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>For <i>mx''+kx=F<sub>0</sub>cosω t</i>, what is the off-resonance particular amplitude coefficient?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">m\\ddot x+kx=F_0\\cos\\omega t</span> with <span class=\"fl-inline\">\\omega^2\\ne k/m</span>, what is the signed coefficient of <span class=\"fl-inline\">\\cos\\omega t</span> in the particular solution?</p>",
    "choices": [
-    "<i>F<sub>0</sub>/(mω<sup>2</sup>+k)</i>",
-    "<i>F<sub>0</sub>/(k-mω<sup>2</sup>)</i>",
-    "<i>F<sub>0</sub>/(mω)</i>",
-    "<i>k/F<sub>0</sub></i>"
+    "<span class=\"fl-inline\">F_0/(m\\omega^2+k)</span>",
+    "<span class=\"fl-inline\">F_0/(k-m\\omega^2)</span>",
+    "<span class=\"fl-inline\">F_0/(m\\omega)</span>",
+    "<span class=\"fl-inline\">k/F_0</span>"
    ],
    "section": "5"
   },
