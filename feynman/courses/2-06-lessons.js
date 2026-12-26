@@ -294,6 +294,12 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The outward potential slope is <span class=\"fl-inline\">+200\\,\\mathrm{V/m}</span>. The normal field is therefore <span class=\"fl-inline\">-200\\,\\mathrm{V/m}</span> and points toward the metal. In vacuum,</p><span class=\"fl-display\">\\sigma\\simeq\\epsilon_0 E_n=-1.77\\times10^{-9}\\,\\mathrm{C/m^2}.</span><p>A positive potential relative to the chosen reference does not fix the sign of the local charge density.</p>"
+   },
+   {
+    "heading": "Self-check · Detect a bias in the surface slope",
+    "kind": "check",
+    "body": "<p>An isolated sphere of radius <span class=\"fl-inline\">R</span> is held at <span class=\"fl-inline\">V_s&gt;0</span> relative to infinity. The potential outside is <span class=\"fl-inline\">\\phi(r)=V_sR/r</span>. If you estimate the surface field from the voltage difference over one radial step <span class=\"fl-inline\">h=0.10R</span>, is the result high or low? Does halving <span class=\"fl-inline\">h</span> halve the error exactly?</p>",
+    "answer": "<p>Insert the two voltages into the one-sided difference.</p><span class=\"fl-display\">E_h=\\frac{V_s-\\phi(R+h)}h=\\frac{V_s}{R+h}</span><p>The exact field at the surface is <span class=\"fl-inline\">V_s/R</span>. The average slope over the step gives a smaller field because the field strength decreases with radius. Its fractional shortfall is <span class=\"fl-inline\">h/(R+h)</span>, about <span class=\"fl-inline\">9.09\\%</span> for <span class=\"fl-inline\">0.10R</span> and <span class=\"fl-inline\">4.76\\%</span> for <span class=\"fl-inline\">0.05R</span>. The error becomes proportional to <span class=\"fl-inline\">h</span> in the small-step limit.</p>"
    }
   ]
  },
@@ -337,6 +343,17 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The image inserts a new singularity in the solution region. A small Gaussian surface around it encloses fictitious charge and has a nonzero flux absent from the actual problem. The two solutions now obey different source equations. Boundary agreement alone is insufficient for the uniqueness argument.</p>"
+   },
+   {
+    "heading": "Worked Example · A charge in a grounded corner",
+    "kind": "example",
+    "body": "<p>Two infinite grounded planes meet at right angles along the <span class=\"fl-inline\">z</span> axis. A charge <span class=\"fl-inline\">q</span> is at <span class=\"fl-inline\">(a,b,0)</span> in the region <span class=\"fl-inline\">x&gt;0</span>, <span class=\"fl-inline\">y&gt;0</span>. Construct the potential and explain the sign of every image.</p><p><b>Solution.</b> Reflect once across each plane, placing <span class=\"fl-inline\">-q</span> at <span class=\"fl-inline\">(-a,b,0)</span> and <span class=\"fl-inline\">(a,-b,0)</span>. The second reflection spoils the cancellation on the first plane. Reflect either image across the other plane to get the same fourth source, <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">(-a,-b,0)</span>. Define</p><span class=\"fl-display\">s_{uv}=\\sqrt{(x-ua)^2+(y-vb)^2+z^2}</span><p>for <span class=\"fl-inline\">u,v=\\pm1</span>. The candidate potential in the physical quadrant is</p><span class=\"fl-display\">\\phi=kq\\left(\\frac1{s_{++}}-\\frac1{s_{-+}}-\\frac1{s_{+-}}+\\frac1{s_{--}}\\right).</span><p>At <span class=\"fl-inline\">x=0</span> the distances are independent of <span class=\"fl-inline\">u</span>, and at <span class=\"fl-inline\">y=0</span> they are independent of <span class=\"fl-inline\">v</span>. The terms cancel in pairs on both planes. Only the intended charge is singular in the quadrant, and the potential tends to zero at infinity. Uniqueness completes the construction.</p>"
+   },
+   {
+    "heading": "Self-check · Force along the corner bisector",
+    "kind": "check",
+    "body": "<p>In the grounded corner take <span class=\"fl-inline\">a=b</span>. Each negative image draws the real charge toward one plane. Does the positive image at <span class=\"fl-inline\">(-a,-a,0)</span> cancel the attraction? Find <span class=\"fl-inline\">F_x</span> and <span class=\"fl-inline\">F_y</span>.</p>",
+    "answer": "<p>The image at <span class=\"fl-inline\">(-a,a,0)</span> gives <span class=\"fl-inline\">F_x=-kq^2/(4a^2)</span>. The diagonal image is <span class=\"fl-inline\">2\\sqrt2\\,a</span> away, so its repulsive force has magnitude <span class=\"fl-inline\">kq^2/(8a^2)</span>. Project this onto <span class=\"fl-inline\">x</span> and use symmetry for <span class=\"fl-inline\">y</span>.</p><span class=\"fl-display\">F_x=F_y=-\\frac{kq^2}{4a^2}\\left(1-\\frac1{2\\sqrt2}\\right)</span><p>The net force points toward the corner. Using only the two negative images would overestimate it.</p>"
    }
   ]
  },
@@ -356,7 +373,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For <i>q</i> at height <i>a</i> over a grounded plane, mirror <i>-q</i> to <i>-a</i>:</p><span class=\"fl-display\">\\phi (\\rho ,z)=\\frac q{4\\pi\\epsilon_0}\\Bigg[\\frac1{\\sqrt{\\rho ^2+(z-a)^2}}-\\frac1{\\sqrt{\\rho ^2+(z+a)^2}}\\Bigg],\\quad  z&gt;0</span><p>The force magnitude is <i>q<sup>2</sup>/(16πε<sub>0</sub>a<sup>2</sup>)</i>.</p><p>At <i>z=0</i>, the two distances are equal, so potential vanishes everywhere on the plane. The real charge feels the image field across separation <i>2a</i>. The normal derivative gives <i>σ(ρ)=-qa/[2π(ρ<sup>2</sup>+a<sup>2</sup>)<sup>3/2</sup>]</i>, whose integral is <i>-q</i>.</p>",
+    "body": "<p>A charge <span class=\"fl-inline\">q</span> at height <span class=\"fl-inline\">a</span> above an infinite grounded conducting plane has the same potential in the upper half-space as the pair consisting of <span class=\"fl-inline\">q</span> and a mirror charge <span class=\"fl-inline\">-q</span> at <span class=\"fl-inline\">z=-a</span>. Here <span class=\"fl-inline\">\\rho</span> measures distance from the axis through the charge.</p><span class=\"fl-display\">\\phi (\\rho ,z)=\\frac q{4\\pi\\epsilon_0}\\Bigg[\\frac1{\\sqrt{\\rho ^2+(z-a)^2}}-\\frac1{\\sqrt{\\rho ^2+(z+a)^2}}\\Bigg],\\quad  z&gt;0</span><p>At <span class=\"fl-inline\">z=0</span> the two potentials cancel. Their normal derivatives add because both the charge sign and the vertical displacement reverse. Taking the limit on the vacuum side gives</p><span class=\"fl-display\">\\sigma(\\rho)=-\\epsilon_0\\left.\\frac{\\partial\\phi}{\\partial z}\\right|_{0^+}=-\\frac{qa}{2\\pi(\\rho^2+a^2)^{3/2}}.</span><p>The real charge experiences the image field at separation <span class=\"fl-inline\">2a</span>. That separation varies when the real charge moves, because the induced distribution rearranges to keep the plane grounded.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -380,6 +397,12 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Stopping the integral at <span class=\"fl-inline\">R</span> gives</p><span class=\"fl-display\">Q(R)=-q\\left(1-\\frac{a}{\\sqrt{R^2+a^2}}\\right).</span><p>Set the factor in parentheses to <span class=\"fl-inline\">1/2</span>. The square root must equal <span class=\"fl-inline\">2a</span>, so <span class=\"fl-inline\">R=\\sqrt3\\,a</span>. Bringing the charge closer concentrates the induced charge near the foot of the perpendicular while leaving its total unchanged.</p>"
+   },
+   {
+    "heading": "Self-check · Why is the image energy off by a factor of two?",
+    "kind": "check",
+    "body": "<p>Using the interaction energy of two independent charges would give <span class=\"fl-inline\">-kq^2/(2a)</span> for this pair. Bring the real charge slowly from infinity to height <span class=\"fl-inline\">a</span> over the grounded plane. What work does the external agent do?</p>",
+    "answer": "<p>At height <span class=\"fl-inline\">z</span>, the required external force points up and has magnitude <span class=\"fl-inline\">kq^2/(4z^2)</span>. The displacement is downward.</p><span class=\"fl-display\">W_{\\rm ext}=\\int_\\infty^a\\frac{kq^2}{4z^2}\\,dz=-\\frac{kq^2}{4a}</span><p>Only one real charge is being lowered. The moving mirror position tracks the response of the conductor. Counting work on two independently moving charges would double the energy change. Differentiating this result gives <span class=\"fl-inline\">-dW_{\\rm ext}/da=-kq^2/(4a^2)</span>, the correct force on the real charge.</p>"
    }
   ]
  },
