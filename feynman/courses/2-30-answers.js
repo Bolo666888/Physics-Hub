@@ -252,42 +252,82 @@ Feynman.add('2-30', 'answers', {
  "MCQ-26": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Each new vector is an integer combination of the old ones and vice versa. The change-of-basis matrix and its inverse therefore have integer determinants. Their product is one, so each determinant is <span class=\"fl-inline\">+1</span> or <span class=\"fl-inline\">-1</span>. This preserves the absolute cell volume and all lattice points.</p>"
+  "why": "<p>Each new vector is an integer combination of the old ones and vice versa. The change-of-basis matrix and its inverse therefore have integer determinants. Their product is one, so each determinant is <span class=\"fl-inline\">+1</span> or <span class=\"fl-inline\">-1</span>. This preserves the absolute cell volume and all lattice points.</p>",
+  "other": {
+   "A": "<p>Replacing <span class=\"fl-inline\">\\mathbf a_1</span> by <span class=\"fl-inline\">\\mathbf a_1+\\mathbf a_2</span> can change both length and angle. Subtracting <span class=\"fl-inline\">\\mathbf a_2</span> recovers the old vector, so all original sites remain reachable.</p>",
+   "B": "<p>Interchanging two primitive vectors reverses the determinant sign without changing a single lattice point.</p>",
+   "C": "<p>A conventional cell is chosen to display symmetry. A primitive cell can be oblique even when the conventional cell is cubic.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 16,
-  "why": "<p>If a motif has A at <span class=\"fl-inline\">\\mathbf r_A</span> and B at <span class=\"fl-inline\">\\mathbf r_B</span>, a translation <span class=\"fl-inline\">\\mathbf R</span> takes A to A and B to B in the next motif. Adding a second species need not enlarge the translation cell.</p>"
+  "why": "<p>If a motif has A at <span class=\"fl-inline\">\\mathbf r_A</span> and B at <span class=\"fl-inline\">\\mathbf r_B</span>, a translation <span class=\"fl-inline\">\\mathbf R</span> takes A to A and B to B in the next motif. Adding a second species need not enlarge the translation cell.</p>",
+  "other": {
+   "A": "<p>The number of atoms associated with each origin can change while the distance between translation-equivalent origins stays fixed.</p>",
+   "B": "<p>A translation of a decorated crystal must carry atoms to equivalent sites of the same species. Taking A to B fails this test.</p>",
+   "D": "<p>Both species repeat under the same translations when the pair of positions is copied together.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 16,
-  "why": "<p>The vector perpendicular to the base is orthogonal to every vector in its plane. The triple product vanishes, even with three nonzero lengths. Their integer combinations remain inside that plane.</p>"
+  "why": "<p>The vector perpendicular to the base is orthogonal to every vector in its plane. The triple product vanishes, even with three nonzero lengths. Their integer combinations remain inside that plane.</p>",
+  "other": {
+   "A": "<p>The product of lengths gives the volume for perpendicular edges. Here the third vector has zero projection on a normal to the base.</p>",
+   "B": "<p>Swapping labels changes the sign of a nonzero determinant. A zero determinant remains zero under every permutation.</p>",
+   "C": "<p>No integer combination escapes the common plane. These vectors cannot define a finite three-dimensional primitive volume.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 17,
-  "why": "<p>Near the minimum <span class=\"fl-inline\">U\\simeq U_0+\\tfrac12 U''(r_0)x^2</span>. Comparing with a spring identifies <span class=\"fl-inline\">k=U''(r_0)</span>. With reduced mass <span class=\"fl-inline\">\\mu</span>, the small radial vibration has <span class=\"fl-inline\">\\omega=\\sqrt{k/\\mu}</span>.</p>"
+  "why": "<p>Near the minimum <span class=\"fl-inline\">U\\simeq U_0+\\tfrac12 U''(r_0)x^2</span>. Comparing with a spring identifies <span class=\"fl-inline\">k=U''(r_0)</span>. With reduced mass <span class=\"fl-inline\">\\mu</span>, the small radial vibration has <span class=\"fl-inline\">\\omega=\\sqrt{k/\\mu}</span>.</p>",
+  "other": {
+   "B": "<p>Adding a constant to <span class=\"fl-inline\">U</span> changes every energy value without changing the curvature or any force.</p>",
+   "C": "<p>Translating a quadratic well to another equilibrium separation leaves its curvature unchanged. The minimum's location is independent information.</p>",
+   "D": "<p>Separation energy compares the well bottom with the distant potential. The shape near the minimum alone cannot fix the far tail.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 18,
-  "why": "<p>Strain along different crystal axes stretches and bends different sets of bonds. Similarly, a crack cutting a plane with fewer strong bonds per unit area can require less energy. Crystal symmetry determines which directions are equivalent.</p>"
+  "why": "<p>Strain along different crystal axes stretches and bends different sets of bonds. Similarly, a crack cutting a plane with fewer strong bonds per unit area can require less energy. Crystal symmetry determines which directions are equivalent.</p>",
+  "other": {
+   "A": "<p>A plane cutting few strong bonds can have a lower cleavage energy than one cutting many. Only symmetry-equivalent planes are required to agree.</p>",
+   "B": "<p>Rotation preserves the mass and volume of the specimen. Density is a scalar even in an anisotropic solid.</p>",
+   "C": "<p>Directional bonds resist changes of angle and can give substantial resistance to shear. The magnitude can depend on direction.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "D",
   "page": 18,
-  "why": "<p>At fixed pressure equilibrium favors the smaller Gibbs free energy <span class=\"fl-inline\">G=H-TS</span>. Different vibrational or electronic entropies give the two phases different slopes of <span class=\"fl-inline\">G</span> versus <span class=\"fl-inline\">T</span>. A crossing can change which phase is stable.</p>"
+  "why": "<p>At fixed pressure equilibrium favors the smaller Gibbs free energy <span class=\"fl-inline\">G=H-TS</span>. Different vibrational or electronic entropies give the two phases different slopes of <span class=\"fl-inline\">G</span> versus <span class=\"fl-inline\">T</span>. A crossing can change which phase is stable.</p>",
+  "other": {
+   "A": "<p>The geometric packing order of the ideal lattices does not reverse as the temperature passes through the transition. Another contribution must affect the equilibrium.</p>",
+   "B": "<p>Changing lattice structure changes the organization of the same atoms. It does not change nuclear charge.</p>",
+   "C": "<p>A larger entropy can offset a higher enthalpy through the term <span class=\"fl-inline\">-TS</span>, especially at higher temperature.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 19,
-  "why": "<p>The average crystal size stays fixed at coexistence. Atoms continue to exchange, but the mean rate of addition equals the mean rate of loss. A persistent imbalance would cause growth or dissolution.</p>"
+  "why": "<p>The average crystal size stays fixed at coexistence. Atoms continue to exchange, but the mean rate of addition equals the mean rate of loss. A persistent imbalance would cause growth or dissolution.</p>",
+  "other": {
+   "B": "<p>Fluctuations and atom exchange can persist in equilibrium. Constancy of mean size requires equal rates, not vanishing rates.</p>",
+   "C": "<p>Bond formation can release energy, but the surrounding thermal motion can still detach atoms. Dominant attachment would mean continued growth.</p>",
+   "D": "<p>Entropy favors many available configurations, while bonding can favor the crystal. At coexistence the two effects balance on average.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The last step disappears when the layer closes. A lone atom landing on the new terrace has few neighbors. Small islands pay an edge-energy cost, so there can be a long wait for a cluster large enough to grow.</p>"
+  "why": "<p>The last step disappears when the layer closes. A lone atom landing on the new terrace has few neighbors. Small islands pay an edge-energy cost, so there can be a long wait for a cluster large enough to grow.</p>",
+  "other": {
+   "A": "<p>A freshly adsorbed atom lacks neighbors above it and along the empty terrace. Its coordination is lower than in the bulk.</p>",
+   "C": "<p>The surroundings can remain supersaturated after the layer closes. A kinetic obstacle can slow growth even with a thermodynamic driving force.</p>",
+   "D": "<p>Nucleation concerns the edge of a new surface island. The bulk lattice spacing can stay unchanged.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "B",
