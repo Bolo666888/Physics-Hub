@@ -111,7 +111,7 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>What defines Thevenin voltage?</p>",
+   "prompt": "<p>What measurement gives the Thévenin voltage of a linear two-terminal source network?</p>",
    "choices": [
     "The open-circuit terminal voltage.",
     "The short-circuit current.",
@@ -123,7 +123,7 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>When finding Thevenin impedance, what happens to an independent ideal voltage source?</p>",
+   "prompt": "<p>In the test-source method for finding Thévenin impedance, how is a nonzero independent ideal voltage source deactivated?</p>",
    "choices": [
     "It is replaced by an open circuit.",
     "It is replaced by a short circuit.",
@@ -135,7 +135,7 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>What does terminal equivalence not guarantee?</p>",
+   "prompt": "<p>Two linear networks have identical terminal voltage-current relations at the operating frequency. For the same load and a unique steady state, what does this equivalence leave undetermined?</p>",
    "choices": [
     "Equal load voltage.",
     "Equal terminal current.",
@@ -147,19 +147,19 @@ Feynman.add('2-22', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>Using rms phasors, what is complex power?</p>",
+   "prompt": "<p>For rms phasors with current entering the positive-voltage terminal, what is the complex power absorbed by a load?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\tilde{V}</span><span class=\"fl-inline\">\\tilde{I}^{*}</span>.",
-    "<span class=\"fl-inline\">\\tilde{V}</span><span class=\"fl-inline\">\\tilde{I}</span>.",
-    "<i>V/I</i>.",
-    "<i>I/V</i>."
+    "<span class=\"fl-inline\">\\tilde V\\tilde I^*</span>",
+    "<span class=\"fl-inline\">\\tilde V\\tilde I</span>",
+    "<span class=\"fl-inline\">\\tilde V/\\tilde I</span>",
+    "<span class=\"fl-inline\">\\tilde I/\\tilde V</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>What is average power in an ideal reactance?</p>",
+   "prompt": "<p>In sinusoidal steady state, what is the cycle-average power absorbed by an ideal inductor or capacitor?</p>",
    "choices": [
     "Always positive and maximal.",
     "Always negative.",

@@ -82,42 +82,82 @@ Feynman.add('2-22', 'answers', {
  "MCQ-09": {
   "answer": "B",
   "page": 7,
-  "why": "<p>A sinusoid has two independent components, one proportional to <span class=\"fl-inline\">\\cos\\omega t</span> and one to <span class=\"fl-inline\">\\sin\\omega t</span>. A complex phasor stores both. Balancing complex currents or voltages balances each component separately.</p>"
+  "why": "<p>A sinusoid has two independent components, one proportional to <span class=\"fl-inline\">\\cos\\omega t</span> and one to <span class=\"fl-inline\">\\sin\\omega t</span>. A complex phasor stores both. Balancing complex currents or voltages balances each component separately.</p>",
+  "other": {
+   "A": "<p>The measured voltage is real. Taking the real part of the rotating phasor recovers the time-dependent waveform.</p>",
+   "C": "<p>Charge conservation holds at every instant. Its two sinusoidal coefficients must each balance separately.</p>",
+   "D": "<p>Phasors are especially useful for sinusoidal alternating currents, where a phase difference matters.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Write the source’s terminal law as <span class=\"fl-inline\">V=V_{\\rm Th}-IZ_{\\rm Th}</span>, with <span class=\"fl-inline\">I</span> directed toward the load. In an open circuit <span class=\"fl-inline\">I=0</span>, so the measured port voltage is <span class=\"fl-inline\">V_{\\rm Th}</span>.</p>"
+  "why": "<p>Write the source’s terminal law as <span class=\"fl-inline\">V=V_{\\rm Th}-IZ_{\\rm Th}</span>, with <span class=\"fl-inline\">I</span> directed toward the load. In an open circuit <span class=\"fl-inline\">I=0</span>, so the measured port voltage is <span class=\"fl-inline\">V_{\\rm Th}</span>.</p>",
+  "other": {
+   "B": "<p>This current defines the Norton source. To obtain a Thévenin voltage from it one also needs the output impedance.</p>",
+   "C": "<p>The voltage must be measured at the two output terminals with the internal sources operating. Deleting a source changes that voltage.</p>",
+   "D": "<p>A rating describes the load. The open-circuit voltage is a property of the source network alone.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 8,
-  "why": "<p>To find a linear network’s impedance, set independent sources to zero. An ideal voltage source at zero volts constrains its terminals to equal potential while allowing current. That is the defining behavior of a short.</p>"
+  "why": "<p>To find a linear network’s impedance, set independent sources to zero. An ideal voltage source at zero volts constrains its terminals to equal potential while allowing current. That is the defining behavior of a short.</p>",
+  "other": {
+   "A": "<p>Opening the branch imposes zero current. That is how an independent ideal current source is set to zero.</p>",
+   "C": "<p>Doubling the voltage changes the operating point without isolating the response to a test excitation.</p>",
+   "D": "<p>A retained nonzero source would contribute its own terminal voltage to the response measured with the test source.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>A port model reproduces the relation between terminal voltage and current for allowed loads. Different internal networks can have the same relation. For example, equal resistors in parallel share current differently from their single equivalent resistor.</p>"
+  "why": "<p>A port model reproduces the relation between terminal voltage and current for allowed loads. Different internal networks can have the same relation. For example, equal resistors in parallel share current differently from their single equivalent resistor.</p>",
+  "other": {
+   "A": "<p>With the same load and a unique operating point, the same terminal relation gives the same voltage.</p>",
+   "B": "<p>The current drawn by a given load is determined by its intersection with the port's voltage-current relation.</p>",
+   "D": "<p>For a linear source the slope of the terminal voltage-current relation fixes the port impedance, which the equivalent preserves.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Let the rms phasors have phases <span class=\"fl-inline\">\\phi_V</span> and <span class=\"fl-inline\">\\phi_I</span>. The conjugate in <span class=\"fl-inline\">S=\\tilde V\\tilde I^*</span> subtracts these phases. Its real part is the average power and its imaginary part is reactive power under the passive sign convention.</p>"
+  "why": "<p>Let the rms phasors have phases <span class=\"fl-inline\">\\phi_V</span> and <span class=\"fl-inline\">\\phi_I</span>. The conjugate in <span class=\"fl-inline\">S=\\tilde V\\tilde I^*</span> subtracts these phases. Its real part is the average power and its imaginary part is reactive power under the passive sign convention.</p>",
+  "other": {
+   "B": "<p>The unconjugated product adds phases. Even a change of time origin would then alter the calculated power.</p>",
+   "C": "<p>The voltage-to-current ratio gives impedance in ohms. Power requires a product with units of volt-amperes.</p>",
+   "D": "<p>Current per voltage gives admittance in siemens. This ratio alone does not specify the excitation level or power.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>An ideal inductor or capacitor stores energy for part of the cycle and returns it later. Its current is in quadrature with its voltage, so the average of their product over a cycle is zero.</p>"
+  "why": "<p>An ideal inductor or capacitor stores energy for part of the cycle and returns it later. Its current is in quadrature with its voltage, so the average of their product over a cycle is zero.</p>",
+  "other": {
+   "A": "<p>Maximum positive power for given rms values requires voltage and current in phase. An ideal reactance puts them a quarter cycle apart.</p>",
+   "B": "<p>The element returns energy for part of each cycle, but it took in the same amount during another part.</p>",
+   "D": "<p>Apparent power can be nonzero even when all the power exchange is reactive and the net energy per cycle vanishes.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Average power is <span class=\"fl-inline\">P=V_{\\rm rms}I_{\\rm rms}\\cos\\phi</span>. Dividing by apparent power <span class=\"fl-inline\">V_{\\rm rms}I_{\\rm rms}</span> gives the power factor. The phase angle <span class=\"fl-inline\">\\phi</span> measures how much of the current is in phase with the voltage.</p>"
+  "why": "<p>Average power is <span class=\"fl-inline\">P=V_{\\rm rms}I_{\\rm rms}\\cos\\phi</span>. Dividing by apparent power <span class=\"fl-inline\">V_{\\rm rms}I_{\\rm rms}</span> gives the power factor. The phase angle <span class=\"fl-inline\">\\phi</span> measures how much of the current is in phase with the voltage.</p>",
+  "other": {
+   "A": "<p>Frequency has dimensions of inverse time. The relevant trigonometric argument is a phase difference, measured in radians.</p>",
+   "C": "<p>Impedance magnitude fixes the current magnitude for a given voltage. Power factor also depends on the phase of the impedance.</p>",
+   "D": "<p>Energy per volt has units of charge. A ratio of average power to apparent power is dimensionless.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Call the impedance of the entire ladder <span class=\"fl-inline\">Z</span>. The remainder beyond its first cell has exactly the same construction, so it too has input impedance <span class=\"fl-inline\">Z</span>. Adding the first cell therefore produces an equation of the form <span class=\"fl-inline\">Z=F(Z)</span>.</p>"
+  "why": "<p>Call the impedance of the entire ladder <span class=\"fl-inline\">Z</span>. The remainder beyond its first cell has exactly the same construction, so it too has input impedance <span class=\"fl-inline\">Z</span>. Adding the first cell therefore produces an equation of the form <span class=\"fl-inline\">Z=F(Z)</span>.</p>",
+  "other": {
+   "A": "<p>Each cell retains its component impedances. The unchanged load seen beyond a cell is what allows a recursive equation.</p>",
+   "B": "<p>Ordinary current and voltage balance at the first cell supplies the relation between its input and its load.</p>",
+   "C": "<p>An infinite repeating ladder has no last cell where a short is required. A finite truncation can instead be tested with different loads.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "D",
