@@ -22,7 +22,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-03": {
   "answer": "D",
   "page": 8,
-  "why": "<p>With rate <span class=\"fl-inline\">r</span>, exposure time <span class=\"fl-inline\">T</span> and probability <span class=\"fl-inline\">p_i</span> of a count in bin <span class=\"fl-inline\">i</span> per emitted electron, the expected count is <span class=\"fl-inline\">rTp_i</span>. Halving <span class=\"fl-inline\">r</span> halves each expected count. A normalized histogram retains its shape but generally looks noisier for the shorter sample.</p>",
+  "why": "<p>With rate <span class=\"fl-inline\">r</span>, exposure time <span class=\"fl-inline\">T</span> and probability <span class=\"fl-inline\">p_i</span> of a count in bin <span class=\"fl-inline\">i</span> per emitted electron, the expected count is <span class=\"fl-inline\">rTp_i</span>. Halving <span class=\"fl-inline\">r</span> halves each expected count. The normalized distribution has the same shape, though the smaller sample generally looks noisier.</p>",
   "other": {
    "A": "<p>Halving the rate changes the number of arriving particles. Each electron still carries charge <span class=\"fl-inline\">-e</span>.</p>",
    "B": "<p>At fixed momentum the wavelength <span class=\"fl-inline\">h/p</span> stays the same, and the geometry has not changed.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-37', 'answers', {
  "MCQ-05": {
   "answer": "A",
   "page": 8,
-  "why": "<p>For a normalized one-dimensional wave function <span class=\"fl-inline\">\\psi</span>, a bin from <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">b</span> has probability</p><span class=\"fl-display\">P(a\\le x\\le b)=\\int_a^b|\\psi(x)|^2\\,dx.</span><p>In <span class=\"fl-inline\">N</span> independent preparations the expected number in the bin is <span class=\"fl-inline\">NP</span>. Repeated samples concentrate around this prediction as the number of trials grows.</p>",
+  "why": "<p>For a normalized one-dimensional wave function <span class=\"fl-inline\">\\psi</span>, a bin from <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">b</span> has probability</p><span class=\"fl-display\">P(a\\le x\\le b)=\\int_a^b|\\psi(x)|^2\\,dx.</span><p>In <span class=\"fl-inline\">N</span> independent preparations the expected count in that bin is <span class=\"fl-inline\">NP</span>. The count has standard deviation <span class=\"fl-inline\">\\sqrt{NP(1-P)}</span>, but the measured fraction has standard deviation <span class=\"fl-inline\">\\sqrt{P(1-P)/N}</span>. Increasing the number of trials makes the fraction more precise.</p>",
   "other": {
    "B": "<p>For a spread-out state, knowing all the bin probabilities still leaves many possible sequences of clicks.</p>",
    "C": "<p>Integrating <span class=\"fl-inline\">|\\psi|^2</span> over the separate bins gives far more information than the mean. Two patterns with the same center can have different widths.</p>",
@@ -72,41 +72,41 @@ Feynman.add('1-37', 'answers', {
  "MCQ-08": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The count fraction estimates probability mass in the bin. Dividing by bin width converts that mass into probability per unit <i>x</i>.</p><p>Its integral-like sum <i>Σ<sub>i</sub>p̂<sub>i</sub>Δ x</i> equals one.</p>",
+  "why": "<p>The observed fraction <span class=\"fl-inline\">N_i/N_{\\rm tot}</span> estimates probability in the bin. Divide by the width to obtain probability per unit length.</p><span class=\"fl-display\">\\widehat p_i=\\frac{N_i}{N_{\\rm tot}\\Delta x_i},\\qquad</span><span class=\"fl-display\">\\sum_i \\widehat p_i\\Delta x_i=1.</span><p>The normalization check works for unequal widths too. For example, 50 of 1,000 events in a <span class=\"fl-inline\">0.20\\,\\mathrm{mm}</span> bin give <span class=\"fl-inline\">0.25\\,\\mathrm{mm^{-1}}</span>.</p>",
   "other": {
-   "A": "<p>It inverts the observed fraction.</p>",
-   "B": "<p>Multiplying counts cannot produce a normalized density.</p>",
-   "C": "<p>This estimates bin probability, not density when widths matter.</p>"
+   "A": "<p>The density at fixed width must grow with the bin count. This expression decreases as the bin accumulates more of the total.</p>",
+   "B": "<p>Multiplying by the bin width gives units of length. A spatial probability density must have units of inverse length.</p>",
+   "C": "<p>This fraction estimates the probability mass already in the bin. A density must also account for the width of the interval.</p>"
   }
  },
  "MCQ-09": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Poisson count standard deviation is approximately <i>√(N)</i>. Dividing by mean count gives relative fluctuation <i>1/√(N)</i>.</p><p>Quadrupling counts roughly halves relative noise.</p>",
+  "why": "<p>A Poisson count with mean <span class=\"fl-inline\">N</span> has variance <span class=\"fl-inline\">N</span> and hence standard deviation <span class=\"fl-inline\">\\sqrt N</span>. Divide the standard deviation by the mean.</p><span class=\"fl-display\">\\frac{\\sigma}{N}=\\frac{\\sqrt N}{N}=\\frac1{\\sqrt N}.</span><p>Going from 100 to 400 expected counts therefore reduces the relative standard deviation from ten percent to five percent.</p>",
   "other": {
-   "A": "<p>Relative uncertainty decreases, rather than grows linearly, with data.</p>",
-   "B": "<p>It grows even faster and has the wrong behavior.</p>",
-   "C": "<p>Statistical improvement is not as fast as <i>1/N<sup>2</sup></i>.</p>"
+   "A": "<p>The variance grows in proportion to <span class=\"fl-inline\">N</span>. The relative standard deviation divides the square root of that variance by the mean.</p>",
+   "B": "<p>This gives the absolute count fluctuation. It still needs division by the expected count to express the fractional size.</p>",
+   "C": "<p>The relative variance is <span class=\"fl-inline\">1/N</span>. Its square root gives the relative standard deviation.</p>"
   }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The detector receives indivisible bullets of fixed type. Lower rate creates fewer impacts, not weaker fragments.</p><p>It captures the discrete-arrival property used in the comparison.</p>",
+  "why": "<p>Each ideal impact deposits one complete object. Changing the arrival rate changes how many impacts occur in a given time. The probability distribution of the positions can still be smooth when estimated from many discrete events.</p>",
   "other": {
-   "B": "<p>The probability distribution spans many positions.</p>",
-   "C": "<p>Random firing and scattering need not be periodic.</p>",
-   "D": "<p>Counting many impacts measures the curve.</p>"
+   "B": "<p>Discreteness concerns the number of objects in each impact. A bullet can still land anywhere in a continuous range of positions.</p>",
+   "C": "<p>Randomly timed impacts can each carry a whole bullet. The event size imposes no periodicity on the source.</p>",
+   "D": "<p>The launching directions and the geometry can make some locations much more likely than others, even for identical bullets.</p>"
   }
  },
  "MCQ-11": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Conditional distributions (P(x|1)) and (P(x|2)) each integrate to one. Their mixture must be weighted by (P<i>1</i>) and (P<i>2</i>).</p><p>It identifies the normalization mismatch.</p>",
+  "why": "<p>For route probabilities <span class=\"fl-inline\">w_1+w_2=1</span>, let <span class=\"fl-inline\">p_i(x)</span> denote the normalized landing density conditional on route <span class=\"fl-inline\">i</span>. The density without sorting by route is</p><span class=\"fl-display\">p(x)=w_1p_1(x)+w_2p_2(x).</span><p>Its integral is <span class=\"fl-inline\">w_1+w_2=1</span>. The unweighted sum would integrate to two and would count each route as a full ensemble.</p>",
   "other": {
-   "A": "<p>Ordinary conditional probabilities are real nonnegative numbers.</p>",
-   "B": "<p>The scenario is the classical no-interference benchmark.</p>",
-   "D": "<p>Bin width matters for density but does not remove route weighting.</p>"
+   "A": "<p>A classical partition by route uses nonnegative counts. No relative phase is present in the data being combined.</p>",
+   "B": "<p>Normalization fixes areas under the two curves, while their heights can differ if their widths or shapes differ.</p>",
+   "D": "<p>A less frequent route still contributes. In a bin missed by the other route it can account for every recorded impact.</p>"
   }
  },
  "MCQ-12": {

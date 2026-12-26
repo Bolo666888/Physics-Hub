@@ -39,7 +39,7 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>What does the phrase “sometimes a particle, sometimes a wave” leave unspecified in a two-slit experiment?</p>",
+   "prompt": "<p>Which part of the quantum prediction for unmarked two-slit detections goes beyond the description “sometimes a particle, sometimes a wave”?</p>",
    "choices": [
     "Which slit each impact can be traced back to using its position alone.",
     "How adding complex amplitudes determines the distribution of localized clicks.",
@@ -87,48 +87,48 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>A bin contains <i>N<sub>i</sub></i> events out of <i>N<sub>tot</sub></i> in width <i>Δ x</i>. A density estimate is</p>",
+   "prompt": "<p>A screen records <span class=\"fl-inline\">N_{\\rm tot}</span> events. A bin of width <span class=\"fl-inline\">\\Delta x_i</span> contains <span class=\"fl-inline\">N_i</span> of them. Which expression estimates the probability density over that bin?</p>",
    "choices": [
-    "<i>N<sub>tot</sub>/(N<sub>i</sub>Δ x)</i>",
-    "<i>N<sub>i</sub>N<sub>tot</sub>Δ x</i>",
-    "<i>N<sub>i</sub>/N<sub>tot</sub></i>",
-    "<i>N<sub>i</sub>/(N<sub>tot</sub>Δ x)</i>"
+    "<span class=\"fl-inline\">N_{\\rm tot}/(N_i\\Delta x_i)</span>",
+    "<span class=\"fl-inline\">N_i\\Delta x_i/N_{\\rm tot}</span>",
+    "<span class=\"fl-inline\">N_i/N_{\\rm tot}</span>",
+    "<span class=\"fl-inline\">N_i/(N_{\\rm tot}\\Delta x_i)</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>For independent count events, the approximate relative statistical fluctuation of a bin with <i>N</i> counts scales as</p>",
+   "prompt": "<p>A detector bin has a Poisson count with mean <span class=\"fl-inline\">N&gt;0</span>. How does its relative standard deviation scale with <span class=\"fl-inline\">N</span>?</p>",
    "choices": [
-    "<i>N</i>",
-    "<i>N<sup>2</sup></i>",
-    "<i>1/N<sup>2</sup></i>",
-    "<i>1/√(N)</i>"
+    "<span class=\"fl-inline\">N</span>",
+    "<span class=\"fl-inline\">\\sqrt N</span>",
+    "<span class=\"fl-inline\">1/N</span>",
+    "<span class=\"fl-inline\">1/\\sqrt N</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>The statement that bullets arrive in lumps means</p>",
+   "prompt": "<p>In the classical two-hole model, what does it mean to say the bullets arrive in discrete events?</p>",
    "choices": [
-    "each detection contains one whole bullet rather than continuously divisible impact.",
-    "every bullet lands at the same <i>x</i>.",
-    "bullet arrival times are periodic.",
-    "their probability curve cannot be measured."
+    "The detector counts one whole bullet at each impact.",
+    "The impact positions must form a regular grid.",
+    "The times between successive impacts must be equal.",
+    "The probabilities of different positions must be equal."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Why may two conditional route distributions not be added without weights?</p>",
+   "prompt": "<p>Two possible routes exhaust the launches in a classical experiment. Why must the separately normalized landing curves be weighted when the route frequencies are unequal?</p>",
    "choices": [
-    "Conditional probabilities are complex amplitudes.",
-    "Bullets interfere quantum mechanically.",
-    "Each conditional curve is separately normalized and route frequencies must be included.",
-    "Detector bins have no width."
+    "Position data must be converted to complex amplitudes.",
+    "Every route must have the same peak probability density.",
+    "Each curve has integral one, and its contribution depends on how often its route occurs.",
+    "Only the route with more events can contribute to the pooled curve."
    ],
    "section": "2"
   },
