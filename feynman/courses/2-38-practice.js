@@ -111,7 +111,7 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>For an ordinary isotropic solid with positive Poisson ratio, preventing lateral strain during axial compression makes the apparent axial modulus</p>",
+   "prompt": "<p>Both transverse strains are held at zero during axial compression of a stable isotropic linear solid with positive Poisson ratio. How does the axial modulus change from its free-side value?</p>",
    "choices": [
     "Zero.",
     "Always equal to shear modulus.",
@@ -123,31 +123,31 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>For a uniform circular shaft of length <span class=\"fl-inline\">L</span>, the torsional stiffness (torque per unit end-to-end twist angle) is</p>",
+   "prompt": "<p>A uniform circular shaft has length <span class=\"fl-inline\">L</span>, shear modulus <span class=\"fl-inline\">G</span> and polar area moment <span class=\"fl-inline\">J_p</span>. What torque is required per unit end-to-end twist angle?</p>",
    "choices": [
-    "<i>YI L</i>.",
-    "<i>GJ<sub>p</sub>/L</i>.",
-    "<i>G L/J<sub>p</sub></i>.",
-    "<i>ρ J<sub>p</sub></i>."
+    "<span class=\"fl-inline\">YIL</span>",
+    "<span class=\"fl-inline\">GJ_p/L</span>",
+    "<span class=\"fl-inline\">GL/J_p</span>",
+    "<span class=\"fl-inline\">\\rho J_p</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>The polar second moment of a solid circle is</p>",
+   "prompt": "<p>What is the polar second moment of the area of a solid circle of radius <span class=\"fl-inline\">a</span> about its center?</p>",
    "choices": [
-    "<i>J<sub>p</sub>=π a<sup>2</sup></i>.",
-    "<i>J<sub>p</sub>=π a<sup>4</sup>/4</i>.",
-    "<i>J<sub>p</sub>=π a<sup>4</sup>/2</i>.",
-    "<i>J<sub>p</sub>=2π a</i>."
+    "<span class=\"fl-inline\">J_p=\\pi a^2</span>",
+    "<span class=\"fl-inline\">J_p=\\pi a^4/4</span>",
+    "<span class=\"fl-inline\">J_p=\\pi a^4/2</span>",
+    "<span class=\"fl-inline\">J_p=2\\pi a</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>Torsional shear stress in a circular shaft varies</p>",
+   "prompt": "<p>In the elastic range of a uniform solid circular shaft under pure torque, how does the shear stress magnitude vary across a cross section?</p>",
    "choices": [
     "Uniformly over the section.",
     "As inverse radius.",
@@ -159,48 +159,48 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Ideal shear-wave speed is</p>",
+   "prompt": "<p>Which speed describes a transverse plane wave in a homogeneous isotropic elastic medium of density <span class=\"fl-inline\">\\rho</span>?</p>",
    "choices": [
-    "<i>c<sub>s</sub>=G/ρ</i>.",
-    "<i>c<sub>s</sub>=√(G/ρ)</i>.",
-    "<i>c<sub>s</sub>=√(ρ/G)</i>.",
-    "<i>c<sub>s</sub>=Yρ</i>."
+    "<span class=\"fl-inline\">c_s=G/\\rho</span>",
+    "<span class=\"fl-inline\">c_s=\\sqrt{G/\\rho}</span>",
+    "<span class=\"fl-inline\">c_s=\\sqrt{\\rho/G}</span>",
+    "<span class=\"fl-inline\">c_s=Y\\rho</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>In an ordinary stable isotropic bulk solid</p>",
+   "prompt": "<p>Which statement holds for bulk plane waves in a homogeneous isotropic elastic solid with <span class=\"fl-inline\">K&gt;0</span>, <span class=\"fl-inline\">G&gt;0</span> and positive density?</p>",
    "choices": [
     "Shear waves always outrun longitudinal waves.",
     "Both speeds are always zero.",
     "Diameter alone fixes both speeds.",
-    "Longitudinal waves usually outrun shear waves."
+    "Longitudinal waves travel faster than shear waves."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>Euler-Bernoulli flexural rigidity is</p>",
+   "prompt": "<p>What is the flexural rigidity of a uniform Euler–Bernoulli beam with Young’s modulus <span class=\"fl-inline\">Y</span> and area moment <span class=\"fl-inline\">I</span> about its neutral axis?</p>",
    "choices": [
-    "<i>YI</i>.",
-    "<i>Y/I</i>.",
-    "<i>GI/L</i>.",
-    "<i>ρ A</i>."
+    "<span class=\"fl-inline\">YI</span>",
+    "<span class=\"fl-inline\">Y/I</span>",
+    "<span class=\"fl-inline\">GI/L</span>",
+    "<span class=\"fl-inline\">\\rho A</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>The bending second moment is</p>",
+   "prompt": "<p>A bending calculation uses signed distance <span class=\"fl-inline\">y</span> from the neutral axis and applied bending moment <span class=\"fl-inline\">M</span>. Which integral or expression gives the second moment of area about that axis?</p>",
    "choices": [
-    "<i>I=∫ y<sup>2</sup> dA</i>.",
-    "<i>I=∫ y dA</i>.",
-    "<i>I=∫ dA/y<sup>2</sup></i>.",
-    "<i>I=MA</i>."
+    "<span class=\"fl-inline\">I=\\int_A y^2\\,dA</span>",
+    "<span class=\"fl-inline\">I=\\int_A y\\,dA</span>",
+    "<span class=\"fl-inline\">I=\\int_A dA/y^2</span>",
+    "<span class=\"fl-inline\">I=MA</span>"
    ],
    "section": "4"
   },

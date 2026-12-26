@@ -92,42 +92,82 @@ Feynman.add('2-38', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Free sides would expand during axial compression. Holding the width fixed requires inward lateral stresses. Their Poisson response opposes axial shortening, so the same axial stress produces less shortening. The constrained modulus <span class=\"fl-inline\">K+4G/3</span> exceeds <span class=\"fl-inline\">Y</span> for nonzero Poisson ratio in a stable isotropic solid.</p>"
+  "why": "<p>Free sides would expand during axial compression. Holding the width fixed requires inward lateral stresses. Their Poisson response opposes axial shortening, so the same axial stress produces less shortening. The constrained modulus <span class=\"fl-inline\">K+4G/3</span> exceeds <span class=\"fl-inline\">Y</span> for nonzero Poisson ratio in a stable isotropic solid.</p>",
+  "other": {
+   "A": "<p>Zero stiffness would allow shortening without axial load. The lateral supports resist the associated change of shape.</p>",
+   "B": "<p>The loading stores energy in both volume change and distortion. The constrained modulus exceeds <span class=\"fl-inline\">G</span> even in the limit of a very small positive <span class=\"fl-inline\">K</span>.</p>",
+   "C": "<p>With positive bulk and shear moduli the constrained deformation has positive elastic energy. The required compressive stress has the same sign as the axial strain.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 8,
-  "why": "<p>A twist angle <span class=\"fl-inline\">\\phi</span> over length <span class=\"fl-inline\">L</span> produces shear strain <span class=\"fl-inline\">r\\phi/L</span>. Multiply the corresponding stress by radius and integrate over the cross section. This gives <span class=\"fl-inline\">T=GJ_p\\phi/L</span>, so the torque per unit angle is <span class=\"fl-inline\">GJ_p/L</span>. The product <span class=\"fl-inline\">GJ_p</span> is the torsional rigidity per unit twist gradient.</p>"
+  "why": "<p>A twist angle <span class=\"fl-inline\">\\phi</span> over length <span class=\"fl-inline\">L</span> produces shear strain <span class=\"fl-inline\">r\\phi/L</span>. Multiply the corresponding stress by radius and integrate over the cross section. This gives <span class=\"fl-inline\">T=GJ_p\\phi/L</span>, so the torque per unit angle is <span class=\"fl-inline\">GJ_p/L</span>. The product <span class=\"fl-inline\">GJ_p</span> is the torsional rigidity per unit twist gradient.</p>",
+  "other": {
+   "A": "<p>The stiffness of a longer shaft decreases because the same total twist is spread over a longer length. Bending also uses a different area moment.</p>",
+   "C": "<p>Material far from the axis provides a larger torque at fixed twist. Increasing the polar moment should raise the stiffness.</p>",
+   "D": "<p>Density times polar moment is rotational inertia per unit length. A static torque-to-twist ratio requires an elastic modulus.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "C",
   "page": 8,
-  "why": "<p>A ring of radius <span class=\"fl-inline\">r</span> and thickness <span class=\"fl-inline\">dr</span> has area <span class=\"fl-inline\">2\\pi r\\,dr</span>. Weight each ring by <span class=\"fl-inline\">r^2</span> and integrate from zero to <span class=\"fl-inline\">a</span>. This gives <span class=\"fl-inline\">J_p=2\\pi a^4/4=\\pi a^4/2</span>, twice the bending moment of area about either diameter.</p>"
+  "why": "<p>A ring of radius <span class=\"fl-inline\">r</span> and thickness <span class=\"fl-inline\">dr</span> has area <span class=\"fl-inline\">2\\pi r\\,dr</span>. Weight each ring by <span class=\"fl-inline\">r^2</span> and integrate from zero to <span class=\"fl-inline\">a</span>. This gives <span class=\"fl-inline\">J_p=2\\pi a^4/4=\\pi a^4/2</span>, twice the bending moment of area about either diameter.</p>",
+  "other": {
+   "A": "<p>This is the area. Weighting by squared radius adds two more powers of length.</p>",
+   "B": "<p>This is the second moment about one diameter. The polar moment adds the moments about two perpendicular diameters.</p>",
+   "D": "<p>A circumference describes the outer boundary. The moment requires a weighted integral over every ring inside it.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 9,
-  "why": "<p>At radius <span class=\"fl-inline\">r</span>, rotating the end through <span class=\"fl-inline\">\\phi</span> moves a material point through the arc <span class=\"fl-inline\">r\\phi</span>. Divide by length for the shear strain, then multiply by <span class=\"fl-inline\">G</span>. Thus <span class=\"fl-inline\">\\tau=Gr\\phi/L</span> increases linearly from zero at the center of a solid shaft.</p>"
+  "why": "<p>At radius <span class=\"fl-inline\">r</span>, rotating the end through <span class=\"fl-inline\">\\phi</span> moves a material point through the arc <span class=\"fl-inline\">r\\phi</span>. Divide by length for the shear strain, then multiply by <span class=\"fl-inline\">G</span>. Thus <span class=\"fl-inline\">\\tau=Gr\\phi/L</span> increases linearly from zero at the center of a solid shaft.</p>",
+  "other": {
+   "A": "<p>Cross sections turn through a common angle, but the tangential displacement is larger farther from the axis.</p>",
+   "B": "<p>Inverse-radius stress would diverge at the center of a solid shaft. There the tangential displacement is zero.</p>",
+   "C": "<p>Under a uniform torque the stress distribution can be unchanged from section to section. Within a section it varies with distance from the axis.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 9,
-  "why": "<p>For transverse displacement <span class=\"fl-inline\">u(x,t)</span> the shear stress is <span class=\"fl-inline\">G\\partial_x u</span>. Its gradient supplies force per volume, giving <span class=\"fl-inline\">\\rho\\,\\partial_t^2u=G\\partial_x^2u</span>. Comparing with the wave equation yields <span class=\"fl-inline\">c_s=\\sqrt{G/\\rho}</span>.</p>"
+  "why": "<p>For transverse displacement <span class=\"fl-inline\">u(x,t)</span> the shear stress is <span class=\"fl-inline\">G\\partial_x u</span>. Its gradient supplies force per volume, giving <span class=\"fl-inline\">\\rho\\,\\partial_t^2u=G\\partial_x^2u</span>. Comparing with the wave equation yields <span class=\"fl-inline\">c_s=\\sqrt{G/\\rho}</span>.</p>",
+  "other": {
+   "A": "<p>The ratio <span class=\"fl-inline\">G/\\rho</span> has units of square metres per second squared. It equals the square of a speed.</p>",
+   "C": "<p>This is the travel time per unit distance. Greater inertia at fixed stiffness slows the wave.</p>",
+   "D": "<p>A shear involves the modulus for shape change. Increasing the mass density with that modulus fixed reduces the speed.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "D",
   "page": 10,
-  "why": "<p>The shear-wave speed squared is <span class=\"fl-inline\">G/\\rho</span>. A bulk longitudinal plane wave also compresses the medium, giving <span class=\"fl-inline\">(K+4G/3)/\\rho</span>. Their difference is <span class=\"fl-inline\">(K+G/3)/\\rho&gt;0</span> for positive elastic moduli.</p>"
+  "why": "<p>The shear-wave speed squared is <span class=\"fl-inline\">G/\\rho</span>. A bulk longitudinal plane wave also compresses the medium, giving <span class=\"fl-inline\">(K+4G/3)/\\rho</span>. Their difference is <span class=\"fl-inline\">(K+G/3)/\\rho&gt;0</span> for positive elastic moduli.</p>",
+  "other": {
+   "A": "<p>The longitudinal stiffness contains both <span class=\"fl-inline\">K</span> and <span class=\"fl-inline\">4G/3</span>. Each contributes positively, so the total is greater than <span class=\"fl-inline\">G</span>.</p>",
+   "B": "<p>Positive elastic moduli and finite positive density give finite restoring accelerations for both wave types.</p>",
+   "C": "<p>A bulk plane wave has no prescribed cross-sectional diameter. Its speed depends on elastic stiffness and density.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Under small pure bending the axial stress grows as <span class=\"fl-inline\">Y\\kappa y</span> in magnitude. Multiplying by moment arm <span class=\"fl-inline\">y</span> and integrating gives <span class=\"fl-inline\">M_b=Y\\kappa\\int y^2dA</span>. The ratio of moment to curvature is therefore <span class=\"fl-inline\">YI</span>.</p>"
+  "why": "<p>Under small pure bending the axial stress grows as <span class=\"fl-inline\">Y\\kappa y</span> in magnitude. Multiplying by moment arm <span class=\"fl-inline\">y</span> and integrating gives <span class=\"fl-inline\">M_b=Y\\kappa\\int y^2dA</span>. The ratio of moment to curvature is therefore <span class=\"fl-inline\">YI</span>.</p>",
+  "other": {
+   "B": "<p>Moving material away from the neutral axis increases the bending resistance. Dividing by the second moment reverses that dependence.</p>",
+   "C": "<p>The fibers above and below the neutral axis stretch or compress. Their axial stress is governed by <span class=\"fl-inline\">Y</span>, and rigidity relates a moment to curvature, independently of member length.</p>",
+   "D": "<p>Density times area is mass per length. It enters the acceleration term in beam dynamics.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Each fiber has a strain proportional to its distance <span class=\"fl-inline\">y</span> from the neutral axis. Its force contributes a moment with another factor of <span class=\"fl-inline\">y</span>. The two factors produce <span class=\"fl-inline\">I=\\int y^2\\,dA</span>, so contributions on opposite sides add.</p>"
+  "why": "<p>Each fiber has a strain proportional to its distance <span class=\"fl-inline\">y</span> from the neutral axis. Its force contributes a moment with another factor of <span class=\"fl-inline\">y</span>. The two factors produce <span class=\"fl-inline\">I=\\int y^2\\,dA</span>, so contributions on opposite sides add.</p>",
+  "other": {
+   "B": "<p>The first moment about the centroidal axis is zero. Bending resistance remains finite because opposite stresses act on opposite lever arms.</p>",
+   "C": "<p>This weighting would concentrate the contribution at the neutral axis, where the axial strain actually vanishes.</p>",
+   "D": "<p>The bending area moment depends only on the distribution of section area relative to the axis. It is independent of the applied moment.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "D",
