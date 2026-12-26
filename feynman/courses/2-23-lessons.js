@@ -129,7 +129,7 @@ Feynman.add('2-23', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Combine Faraday's and Ampere-Maxwell equations in a charge-free, current-free interior to obtain the vector wave equation and transverse constraints. Superpose waves traveling in opposite directions so that forbidden tangential electric components cancel at each wall. Only wavelengths that fit all boundary conditions reproduce themselves after reflections. The associated magnetic field follows from the curl equation and is shifted in time relative to the electric field.</p>",
+    "body": "<p>In vacuum, take the curl of <span class=\"fl-inline\">\\nabla\\times\\mathbf E=-\\partial_t\\mathbf B</span>. Substitute <span class=\"fl-inline\">\\nabla\\times\\mathbf B=c^{-2}\\partial_t\\mathbf E</span> to get</p><span class=\"fl-display\">\\nabla\\times(\\nabla\\times\\mathbf E)=-c^{-2}\\partial_t^2\\mathbf E.</span><p>The left side is <span class=\"fl-inline\">\\nabla(\\nabla\\cdot\\mathbf E)-\\nabla^2\\mathbf E</span>. The divergence term vanishes in the empty interior, leaving the wave equation. The boundary still has to be imposed on every face.</p><p>For a standing mode <span class=\"fl-inline\">\\mathbf E=\\mathbf F(\\mathbf r)\\cos\\omega t</span>, Faraday’s law gives the oscillating magnetic field</p><span class=\"fl-display\">\\mathbf B=-\\frac{\\nabla\\times\\mathbf F}{\\omega}\\sin\\omega t.</span><p>At a time of maximum electric energy the oscillating magnetic field vanishes throughout the cavity. A quarter period later the energy is magnetic. The ideal walls carry surface charge and current as required to support this pattern.</p>",
     "heading": "Derivation"
    },
    {
@@ -163,6 +163,12 @@ Feynman.add('2-23', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>It vanishes on the <span class=\"fl-inline\">x</span> walls, but on the two end walls at fixed <span class=\"fl-inline\">z</span> the <span class=\"fl-inline\">y</span> direction is tangential. The proposed field generally has a nonzero tangential component there. A function can solve the interior wave equation at some frequency and still fail the conducting boundary condition.</p>"
+   },
+   {
+    "heading": "Self-check · Locate magnetic nodes in the standing mode",
+    "kind": "check",
+    "body": "<p>For the worked field <span class=\"fl-inline\">\\mathbf F=E_0\\sin(\\pi x/a)\\sin(\\pi z/d)\\hat{\\mathbf y}</span>, find the magnetic field at the center <span class=\"fl-inline\">x=a/2,z=d/2</span>. At <span class=\"fl-inline\">x=0,z=d/2</span>, which magnetic component survives and what is its peak magnitude?</p>",
+    "answer": "<p>Write <span class=\"fl-inline\">F=F_y</span>. The spatial curl is <span class=\"fl-inline\">(-\\partial_zF,0,\\partial_xF)</span>. Both derivatives vanish at the center because each contains a cosine equal to zero there. The electric antinode is a magnetic node. At the <span class=\"fl-inline\">x=0</span> wall <span class=\"fl-inline\">\\partial_zF=0</span> while <span class=\"fl-inline\">\\partial_xF=\\pi E_0/a</span>, giving</p><span class=\"fl-display\">B_z=-\\frac{\\pi E_0}{a\\omega}\\sin\\omega t.</span><p>This field lies along the wall. Its peak magnitude is <span class=\"fl-inline\">\\pi E_0/(a\\omega)</span>.</p>"
    }
   ]
  },
@@ -175,11 +181,11 @@ Feynman.add('2-23', 'lessons', [
     "body": "<p>How are the many possible cavity field patterns classified and counted? Separation of variables turns boundary conditions into allowed wave-number components. Maxwell's divergence equations and wall conditions then remove invalid scalar combinations and organize the remaining solutions into transverse-electric and transverse-magnetic families relative to a chosen axis.</p>"
    },
    {
-    "body": "<p>For a rectangular cavity of side lengths <i>a,b,d</i>, use separable sinusoidal or cosinusoidal spatial factors with integer indices <i>m,n,p</i>. The scalar wave-number prototype is <i>k<sup>2</sup>=k<sub>x</sub><sup>2</sup>+k<sub>y</sub><sup>2</sup>+k<sub>z</sub><sup>2</sup></i>, where each component is an integer multiple of <i>π</i> divided by the corresponding side. Polarization and zero-index restrictions depend on TE or TM classification.</p><span class=\"fl-display\">\\omega _{mnp}=c\\sqrt{\\left(\\frac{m\\pi}a\\right)^2+\\left(\\frac{n\\pi}b\\right)^2+\\left(\\frac{p\\pi}d\\right)^2}</span>",
+    "body": "<p>Take an empty rectangular cavity with dimensions <span class=\"fl-inline\">a,b,d</span> and perfectly conducting walls. The sinusoidal factors that fit the wall positions have wave numbers</p><span class=\"fl-display\">k_x=\\frac{m\\pi}{a},\\quad k_y=\\frac{n\\pi}{b},\\quad k_z=\\frac{p\\pi}{d}.</span><p>Each directional second derivative multiplies a separated field by the negative square of its wave number. The wave equation therefore gives <span class=\"fl-inline\">\\omega^2=c^2(k_x^2+k_y^2+k_z^2)</span>, or</p><span class=\"fl-display\">\\omega _{mnp}=c\\sqrt{\\left(\\frac{m\\pi}a\\right)^2+\\left(\\frac{n\\pi}b\\right)^2+\\left(\\frac{p\\pi}d\\right)^2}</span><p>The indices are nonnegative integers. This equation gives a candidate frequency. To count a mode, we must construct a nonzero vector field satisfying the wall conditions and Gauss’s law.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Separate a field component into three coordinate functions and a sinusoidal time factor. The wave equation sets the sum of separation constants equal to squared angular frequency divided by squared wave speed. Boundary conditions quantize each separation constant. Reconstructing all vector components with curl equations enforces divergence-free fields and establishes which index combinations are nontrivial. Orthogonality follows from the self-adjoint boundary-value problem.</p>",
+    "body": "<p>At each wall the tangential electric components must vanish. To arrange this, use <span class=\"fl-inline\">s_x=\\sin(k_xx)</span> and <span class=\"fl-inline\">c_x=\\cos(k_xx)</span>, with corresponding definitions in <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span>. A set of spatial amplitudes satisfying the wall conditions is</p><span class=\"fl-display\">F_x=A_x c_xs_ys_z,\\quad F_y=A_y s_xc_ys_z,\\quad F_z=A_z s_xs_yc_z.</span><p>For three positive indices the divergence is</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf F=-(k_xA_x+k_yA_y+k_zA_z)s_xs_ys_z.</span><p>Thus one linear constraint leaves two independent polarizations. They can be combined into modes transverse electric and transverse magnetic to a chosen axis. Faraday’s equation supplies the magnetic components.</p><p>If one index is zero, its sine vanishes identically. Only the component with a cosine in that coordinate survives and its divergence vanishes automatically. Two zero indices kill every component. Distinct frequencies have orthogonal mode fields in this ideal lossless cavity. Within a degenerate set one can choose an orthogonal basis.</p>",
     "heading": "Derivation"
    },
    {
@@ -213,6 +219,17 @@ Feynman.add('2-23', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>No. Each squared frequency contains exactly the same <span class=\"fl-inline\">1/d^2</span> term. Both frequencies fall together. The symmetry interchanging <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> remains intact, which protects this particular degeneracy even though the common frequency changes.</p>"
+   },
+   {
+    "heading": "Worked Example · Count the lowest modes of a cube",
+    "kind": "example",
+    "body": "<p>An empty conducting cube has side <span class=\"fl-inline\">a</span>. How many independent electric field patterns occur at its lowest nonzero frequency? Count spatial modes, without counting different time phases of a single oscillation separately.</p><p><b>Solution.</b> A single positive index cannot give a nonzero field. The smallest permitted value of <span class=\"fl-inline\">m^2+n^2+p^2</span> is therefore <span class=\"fl-inline\">2</span>. The triples are <span class=\"fl-inline\">(1,1,0)</span>, <span class=\"fl-inline\">(1,0,1)</span> and <span class=\"fl-inline\">(0,1,1)</span>.</p><span class=\"fl-display\">f_{\\rm lowest}=\\frac{c}{2a}\\sqrt2</span><p>For <span class=\"fl-inline\">(1,1,0)</span> the only surviving electric component points along <span class=\"fl-inline\">z</span> and varies as <span class=\"fl-inline\">\\sin(\\pi x/a)\\sin(\\pi y/a)</span>. The other two triples give a field along <span class=\"fl-inline\">y</span> and along <span class=\"fl-inline\">x</span>, respectively. The three patterns are independent and share one frequency.</p>"
+   },
+   {
+    "heading": "Self-check · Two polarizations at one index triple",
+    "kind": "check",
+    "body": "<p>For the cube’s <span class=\"fl-inline\">(1,1,1)</span> mode, can the amplitudes be proportional to <span class=\"fl-inline\">(1,1,1)</span>? Give two independent allowed amplitude triples.</p>",
+    "answer": "<p>All three wave numbers are equal and nonzero, so Gauss’s law requires <span class=\"fl-inline\">A_x+A_y+A_z=0</span>. The proposed amplitudes have nonzero sum. Two allowed triples are</p><span class=\"fl-display\">(1,-1,0),\\qquad(1,1,-2).</span><p>Each has zero sum and they are orthogonal. Both use the same spatial indices and have frequency <span class=\"fl-inline\">c\\sqrt3/(2a)</span>.</p>"
    }
   ]
  },
