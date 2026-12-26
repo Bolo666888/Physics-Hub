@@ -267,12 +267,12 @@ Feynman.add('2-11', 'practice', {
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>In an isotropic dielectric, consider a long narrow vacuum cavity parallel to a uniform macroscopic field <span class=\"fl-inline\">E</span>. What is the limiting field far from its ends?</p>",
+   "prompt": "<p>In an isotropic dielectric, a long narrow vacuum cavity runs parallel to a uniform macroscopic field <span class=\"fl-inline\">E</span>. What is the limiting field far from its ends?</p>",
    "choices": [
-    "<i>E+P/(3ε<sub>0</sub>)</i>",
-    "Zero for every dielectric.",
-    "The tangential macroscopic field <i>E</i>.",
-    "<i>E+P/ε<sub>0</sub></i>"
+    "<span class=\"fl-inline\">E+P/(3\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "The tangential macroscopic field <span class=\"fl-inline\">E</span>.",
+    "<span class=\"fl-inline\">E+P/\\epsilon_0</span>"
    ],
    "section": "4"
   },
@@ -303,12 +303,12 @@ Feynman.add('2-11', 'practice', {
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Why does cavity shape affect the interior field?</p>",
+   "prompt": "<p>With the surrounding polarization held fixed, why does the interior field of a vacuum cavity depend on its shape?</p>",
    "choices": [
-    "The bound surface charge depends on <b><i>P</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>, which changes with surface orientation.",
-    "Gauss's law changes from one shape to another.",
-    "Vacuum permittivity depends on cavity geometry.",
-    "Electric potential is undefined inside a cavity."
+    "The bound charge density is <span class=\"fl-inline\">\\mathbf P\\cdot\\hat{\\mathbf n}</span>, so the orientation and location of each wall element matter.",
+    "The net bound charge on a closed cavity wall grows in proportion to its volume.",
+    "The vacuum permittivity changes with the ratio of the cavity axes.",
+    "The field is set only by the total wall area at fixed <span class=\"fl-inline\">\\mathbf P</span>."
    ],
    "section": "4"
   },
@@ -317,7 +317,7 @@ Feynman.add('2-11', 'practice', {
    "page": 11,
    "prompt": "<p>In the uniformly polarized continuum construction for an ellipsoidal cavity, what is true of the three dimensionless principal depolarization factors in SI units?</p>",
    "choices": [
-    "They depend only on dielectric temperature.",
+    "They depend only on the volume of the ellipsoid.",
     "Their sum is always zero.",
     "They depend on shape and sum to one.",
     "Each is always one third for every ellipsoid."
@@ -339,12 +339,12 @@ Feynman.add('2-11', 'practice', {
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>If <i>P</i> tends to zero, how do the parallel, spherical, and perpendicular cavity fields compare?</p>",
+   "prompt": "<p>For a fixed nonzero macroscopic field <span class=\"fl-inline\">E</span>, how do the parallel, spherical and perpendicular cavity fields compare as <span class=\"fl-inline\">P\\to0</span>?</p>",
    "choices": [
     "They become infinite because there is no screening.",
     "All tend to zero regardless of <i>E</i>.",
-    "All tend to the macroscopic field <i>E</i>.",
-    "Only the spherical field tends to <i>E</i>."
+    "All three approach <span class=\"fl-inline\">E</span>.",
+    "Only the parallel slot retains the value <span class=\"fl-inline\">E</span> in the limit."
    ],
    "section": "4"
   },
@@ -353,9 +353,9 @@ Feynman.add('2-11', 'practice', {
    "page": 12,
    "prompt": "<p>Which equation is the symmetric Clausius-Mossotti relation in this chapter's polarizability convention?</p>",
    "choices": [
-    "<span class=\"fl-inline\">(\\kappa+1)/(\\kappa-2)=N\\alpha</span>",
+    "<span class=\"fl-inline\">(\\kappa-1)/(\\kappa+2)=N\\alpha</span>",
     "<span class=\"fl-inline\">\\kappa-1=3/(N\\alpha)</span>",
-    "<span class=\"fl-inline\">\\kappa=N/\\alpha</span>",
+    "<span class=\"fl-inline\">(\\kappa-1)/(\\kappa-2)=N\\alpha/3</span>",
     "<span class=\"fl-inline\">(\\kappa-1)/(\\kappa+2)=N\\alpha/3</span>"
    ],
    "section": "5"
@@ -363,9 +363,9 @@ Feynman.add('2-11', 'practice', {
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>What physical effect is represented by the Clausius-Mossotti denominator <i>1-Nα/3</i>?</p>",
+   "prompt": "<p>What physical effect is represented by the Clausius–Mossotti denominator <span class=\"fl-inline\">1-N\\alpha/3</span>?</p>",
    "choices": [
-    "A magnetic force between molecules.",
+    "A reduction of the local field to <span class=\"fl-inline\">E-P/(3\\epsilon_0)</span>.",
     "Positive feedback of the polarization contribution to the molecular local field.",
     "Loss of all molecular polarizability in a liquid.",
     "A decrease of number density with electric field."
@@ -387,12 +387,12 @@ Feynman.add('2-11', 'practice', {
   {
    "id": "MCQ-33",
    "page": 13,
-   "prompt": "<p>A material has <i>Nα=0.30</i>. What is <i>(κ-1)/(κ+2)</i> in the mean-field model?</p>",
+   "prompt": "<p>A material has <span class=\"fl-inline\">N\\alpha=0.30</span>. What is <span class=\"fl-inline\">(\\kappa-1)/(\\kappa+2)</span> in the Clausius–Mossotti model?</p>",
    "choices": [
-    "<i>3.30</i>",
-    "<i>0.10</i>",
-    "<i>0.90</i>",
-    "<i>0.30</i>"
+    "<span class=\"fl-inline\">1/3</span>",
+    "<span class=\"fl-inline\">0.10</span>",
+    "<span class=\"fl-inline\">0.90</span>",
+    "<span class=\"fl-inline\">0.30</span>"
    ],
    "section": "5"
   },

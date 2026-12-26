@@ -224,9 +224,9 @@ Feynman.add('2-11', 'answers', {
   "page": 17,
   "why": "<p>Along the long faces the field is tangential. A narrow rectangular electrostatic loop straddling a face gives <span class=\"fl-inline\">E_{\\parallel,\\rm cav}=E_\\parallel</span>. The polarization charge at the distant ends makes a negligible contribution in the long-cavity limit.</p>",
   "other": {
-   "A": "<p>That is the spherical Lorentz-cavity result.</p>",
-   "B": "<p>Removing dielectric does not force the cavity field to vanish.</p>",
-   "D": "<p>That is the ideal perpendicular-slot result.</p>"
+   "A": "<p>The coefficient <span class=\"fl-inline\">1/3</span> comes from averaging the surface normals of a sphere. The long parallel walls here expose almost no bound surface charge.</p>",
+   "B": "<p>The field is tangential along the long wall. Setting it to zero in the cavity while leaving it nonzero just outside would give nonzero electrostatic circulation around a small straddling loop.</p>",
+   "D": "<p>This is the result for faces perpendicular to the field, where the normal displacement is continuous. The long faces in the question are parallel to the field.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('2-11', 'answers', {
   "page": 17,
   "why": "<p>In a thin planar vacuum gap, the normal component of <span class=\"fl-inline\">\\mathbf D</span> is continuous when there is no free surface charge. For the common field and polarization direction this gives</p><span class=\"fl-display\">\\epsilon_0 E_{\\rm cav}=\\epsilon_0 E+P.</span><p>Dividing through by <span class=\"fl-inline\">\\epsilon_0</span> gives the positive correction <span class=\"fl-inline\">P/\\epsilon_0</span> away from the edges.</p>",
   "other": {
-   "A": "<p>This omits the macroscopic field and uses a spherical coefficient.</p>",
-   "C": "<p>The sign is opposite for the stated aligned cavity construction.</p>",
-   "D": "<p>That is the parallel-slot result.</p>"
+   "A": "<p>The factor <span class=\"fl-inline\">1/3</span> measures the correction for a spherical cut. The total gap field also includes the original macroscopic field, which this choice omits.</p>",
+   "C": "<p>The vacuum side has <span class=\"fl-inline\">\\epsilon_0 E_{\\rm gap}=D_{\\rm bulk}</span>. With <span class=\"fl-inline\">P</span> in the field direction, <span class=\"fl-inline\">D_{\\rm bulk}=\\epsilon_0 E+P</span>, so the correction increases the field.</p>",
+   "D": "<p>That equality follows from tangential electric continuity in a parallel slot. Here the normal polarization exposes bound charge on the broad faces.</p>"
   }
  },
  "MCQ-25": {
@@ -254,9 +254,9 @@ Feynman.add('2-11', 'answers', {
   "page": 18,
   "why": "<p>At a cavity wall the bound surface charge is <span class=\"fl-inline\">\\sigma_b=\\mathbf P\\cdot\\hat{\\mathbf n}</span>, with the normal pointing out of the dielectric into the void. A wall parallel to <span class=\"fl-inline\">\\mathbf P</span> carries no charge. One perpendicular to it carries a density of magnitude <span class=\"fl-inline\">P</span>. Changing the shape rearranges the sources of the field.</p>",
   "other": {
-   "B": "<p>The law is unchanged; the boundary geometry and charge distribution change.</p>",
-   "C": "<p>Vacuum permittivity is a constant.</p>",
-   "D": "<p>Potential and field are well defined once boundaries are specified.</p>"
+   "B": "<p>For uniform <span class=\"fl-inline\">\\mathbf P</span>, opposite normal projections cancel in the surface integral. Zero net charge can still produce a field inside.</p>",
+   "C": "<p>The coefficient <span class=\"fl-inline\">\\epsilon_0</span> in Coulomb's law is the same for every shape. Geometry changes which wall charges contribute and at what distance.</p>",
+   "D": "<p>Rotate a thin slot relative to the polarization. Its area is unchanged, yet the broad faces can go from uncharged to maximally charged.</p>"
   }
  },
  "MCQ-27": {
@@ -264,9 +264,9 @@ Feynman.add('2-11', 'answers', {
   "page": 19,
   "why": "<p>For a uniformly polarized ellipsoid the depolarizing field along principal axis <span class=\"fl-inline\">i</span> is <span class=\"fl-inline\">-g_iP_i/\\epsilon_0</span>. The trace of the depolarization tensor is fixed by Poisson's equation.</p><span class=\"fl-display\">g_1+g_2+g_3=1.</span><p>A sphere shares this sum equally. A very flat disk puts nearly the entire sum in the direction normal to its faces. Removing the ellipsoid reverses the field contribution.</p>",
   "other": {
-   "A": "<p>They are geometrical factors.</p>",
-   "B": "<p>That would contradict the known spherical and extreme-shape limits.</p>",
-   "D": "<p>Only a sphere has three equal one-third factors.</p>"
+   "A": "<p>Stretch a sphere into a thin disk while preserving volume. The normal factor approaches one while the two in-plane factors approach zero. The axis ratios matter.</p>",
+   "B": "<p>A sphere is an ellipsoid whose three factors each equal <span class=\"fl-inline\">1/3</span>. Its sum already rules out a zero trace.</p>",
+   "D": "<p>Equality follows from spherical symmetry. A long needle has a much smaller longitudinal factor than either transverse factor.</p>"
   }
  },
  "MCQ-28": {
@@ -284,9 +284,9 @@ Feynman.add('2-11', 'answers', {
   "page": 20,
   "why": "<p>The three ideal constructions give a common expression along the polarization axis,</p><span class=\"fl-display\">E_{\\rm cav}=E+gP/\\epsilon_0,\\qquad g=0,\\ \\tfrac13,\\ 1.</span><p>All three factors are finite. As <span class=\"fl-inline\">P</span> vanishes the correction disappears for every shape, leaving whatever macroscopic field is present.</p>",
   "other": {
-   "A": "<p>The cavity formulas remain finite as polarization disappears.</p>",
-   "B": "<p>The applied macroscopic field remains.</p>",
-   "D": "<p>The other corrections also vanish with <i>P</i>.</p>"
+   "A": "<p>The wall charge density tends to zero with <span class=\"fl-inline\">P</span>. No term grows as an inverse power of <span class=\"fl-inline\">P</span> in any of the three constructions.</p>",
+   "B": "<p>Removing the polarization removes the correction due to the wall. The given external sources can still sustain the nonzero macroscopic field.</p>",
+   "D": "<p>The two other corrections are proportional to <span class=\"fl-inline\">P/(3\\epsilon_0)</span> and <span class=\"fl-inline\">P/\\epsilon_0</span>. Both disappear as the material response vanishes.</p>"
   }
  },
  "MCQ-30": {
@@ -294,9 +294,9 @@ Feynman.add('2-11', 'answers', {
   "page": 21,
   "why": "<p>Insert the spherical local field into the relation between polarization and induced moment. For parallel fields,</p><span class=\"fl-display\">P=N\\epsilon_0\\alpha\\left(E+\\frac{P}{3\\epsilon_0}\\right).</span><p>Use <span class=\"fl-inline\">P=\\epsilon_0(\\kappa-1)E</span> and divide by <span class=\"fl-inline\">\\epsilon_0 E</span>. The bracket contributes a factor <span class=\"fl-inline\">1+(\\kappa-1)/3=(\\kappa+2)/3</span>. Rearrangement gives</p><span class=\"fl-display\">\\frac{\\kappa-1}{\\kappa+2}=\\frac{N\\alpha}{3}.</span>",
   "other": {
-   "A": "<p>The offsets and coefficient do not follow the self-consistent algebra.</p>",
-   "B": "<p>It reverses the dilute scaling.</p>",
-   "C": "<p>This has incorrect dimensions and density dependence.</p>"
+   "A": "<p>For <span class=\"fl-inline\">\\kappa</span> near one, this would give <span class=\"fl-inline\">\\kappa-1\\simeq3N\\alpha</span>. A dilute gas of independent induced moments instead has <span class=\"fl-inline\">\\kappa-1\\simeq N\\alpha</span>.</p>",
+   "B": "<p>As the gas is diluted, this expression makes the susceptibility diverge. Removing the polarizable molecules should make the permittivity approach the vacuum value.</p>",
+   "C": "<p>For <span class=\"fl-inline\">1&lt;\\kappa&lt;2</span> the proposed ratio is negative. A dilute gas with positive molecular polarizability has <span class=\"fl-inline\">N\\alpha/3&gt;0</span>.</p>"
   }
  },
  "MCQ-31": {
@@ -304,9 +304,9 @@ Feynman.add('2-11', 'answers', {
   "page": 22,
   "why": "<p>The existing polarization adds <span class=\"fl-inline\">P/(3\\epsilon_0)</span> to the field at a molecule. That field induces additional polarization <span class=\"fl-inline\">N\\alpha P/3</span>. Moving this term to the left gives</p><span class=\"fl-display\">(1-N\\alpha/3)P=N\\epsilon_0\\alpha E.</span><p>For <span class=\"fl-inline\">0&lt;N\\alpha&lt;3</span> the feedback enhances the response above the independent-molecule value.</p>",
   "other": {
-   "A": "<p>The model is electrostatic.</p>",
-   "C": "<p>The denominator enhances rather than removes the response for positive polarizability.</p>",
-   "D": "<p>Density is treated as a specified parameter in the derivation.</p>"
+   "A": "<p>A minus correction would give <span class=\"fl-inline\">1+N\\alpha/3</span> in the denominator. Removing the field of the oppositely directed polarized plug gives a plus correction to the local field.</p>",
+   "C": "<p>The individual polarizability enters the numerator as <span class=\"fl-inline\">N\\alpha</span>. The denominator arises even when the molecule retains exactly its original <span class=\"fl-inline\">\\alpha</span>.</p>",
+   "D": "<p>The model holds the number density fixed while solving for <span class=\"fl-inline\">P</span>. A field-induced density change would need an additional mechanical equation.</p>"
   }
  },
  "MCQ-32": {
@@ -324,9 +324,9 @@ Feynman.add('2-11', 'answers', {
   "page": 23,
   "why": "<p>The symmetric relation gives the requested ratio directly. The spherical local-field coefficient contributes the factor of three.</p><span class=\"fl-display\">\\frac{\\kappa-1}{\\kappa+2}=\\frac{0.30}{3}=0.10.</span><p>As a check, solving for <span class=\"fl-inline\">\\kappa</span> gives <span class=\"fl-inline\">4/3</span>, so the ratio is <span class=\"fl-inline\">(1/3)/(10/3)</span>.</p>",
   "other": {
-   "A": "<p>This adds an unrelated constant.</p>",
-   "C": "<p>This multiplies by three rather than divides.</p>",
-   "D": "<p>This omits the geometrical factor of three.</p>"
+   "A": "<p>This is the susceptibility <span class=\"fl-inline\">0.30/(1-0.10)</span> for this material. The question asks for its ratio to <span class=\"fl-inline\">\\kappa+2</span>.</p>",
+   "C": "<p>This is the denominator <span class=\"fl-inline\">1-N\\alpha/3</span> in the susceptibility formula. The requested symmetric fraction equals the correction factor subtracted there.</p>",
+   "D": "<p>The product <span class=\"fl-inline\">N\\alpha</span> gives the leading dilute susceptibility. For the transformed ratio the spherical factor <span class=\"fl-inline\">1/3</span> remains.</p>"
   }
  },
  "MCQ-34": {
