@@ -403,6 +403,17 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Self-check",
     "body": "<p>A cell with trace <span class=\"fl-inline\">-2</span> maps every pair <span class=\"fl-inline\">(x,x')</span> to <span class=\"fl-inline\">(-x,-x')</span>. What happens after 101 passes? Does a trace of <span class=\"fl-inline\">-2</span> alone imply that result?</p>",
     "answer": "<p>This particular matrix is <span class=\"fl-inline\">-I</span>, so two passes give the identity. After 101 passes the signs are reversed and both absolute values are unchanged. A negative drift matrix <span class=\"fl-inline\">-\\left(\\begin{smallmatrix}1&amp;L\\\\0&amp;1\\end{smallmatrix}\\right)</span> has the same trace but adds a shear. Its powers can grow linearly for a ray with nonzero slope.</p>"
+   },
+   {
+    "heading": "Worked Example · A lattice that confines only one plane",
+    "kind": "example",
+    "body": "<p>Two thin quadrupoles alternate with equal drifts <span class=\"fl-inline\">L</span>. Write the ray as <span class=\"fl-inline\">(x,Lx')</span>. The focusing and defocusing kick strengths in this plane are <span class=\"fl-inline\">a=L/f_F=1.50</span> and <span class=\"fl-inline\">b=L/|f_D|=0.50</span>. Both signs reverse in the other plane. Test the stability of the two planes separately.</p><p><b>Solution.</b> In the scaled coordinates a drift has upper-right entry one. A focusing kick subtracts <span class=\"fl-inline\">ax</span> from the second coordinate. Multiply from right to left.</p><span class=\"fl-display\">M_x=\\begin{pmatrix}1&amp;0\\\\ b&amp;1\\end{pmatrix}\\begin{pmatrix}1&amp;1\\\\0&amp;1\\end{pmatrix}\\begin{pmatrix}1&amp;0\\\\-a&amp;1\\end{pmatrix}\\begin{pmatrix}1&amp;1\\\\0&amp;1\\end{pmatrix}</span><span class=\"fl-display\">\\operatorname{Tr}M_x=2+2(b-a)-ab=-0.75</span><p>The other plane has <span class=\"fl-inline\">a\\to-a</span> and <span class=\"fl-inline\">b\\to-b</span>, so</p><span class=\"fl-display\">\\operatorname{Tr}M_y=2+2(a-b)-ab=3.25.</span><p>Both determinants are one. The first plane is stable, but the second has a growing eigenmode. Equal magnitudes would cancel the term linear in the kick strengths in both traces.</p>"
+   },
+   {
+    "heading": "Self-check · How much stronger must the second lens be?",
+    "kind": "check",
+    "body": "<p>Keep <span class=\"fl-inline\">a=1.50</span> fixed and increase <span class=\"fl-inline\">b</span> from <span class=\"fl-inline\">0.50</span>. At what value does the unstable trace first reach <span class=\"fl-inline\">+2</span>? Will <span class=\"fl-inline\">b=0.90</span> put both planes strictly inside the stable region?</p>",
+    "answer": "<p>Setting <span class=\"fl-inline\">\\operatorname{Tr}M_y=2</span> gives <span class=\"fl-inline\">2(a-b)=ab</span>, hence <span class=\"fl-inline\">b=2a/(2+a)=6/7</span>. That value is on the boundary. Substituting <span class=\"fl-inline\">0.90</span> gives</p><span class=\"fl-display\">\\operatorname{Tr}M_x=-0.55,\\qquad \\operatorname{Tr}M_y=1.85.</span><p>Both now satisfy <span class=\"fl-inline\">|\\operatorname{Tr}M|&lt;2</span>. Increasing the strength without limit would eventually take at least one trace outside the allowed interval again.</p>"
    }
   ]
  },
