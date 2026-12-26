@@ -200,7 +200,7 @@ Feynman.add('2-25', 'practice', {
     "<span class=\"fl-inline\">\\partial^\\mu=(0,-\\nabla)</span>",
     "<span class=\"fl-inline\">\\partial^\\mu=(c^{-1}\\partial_t,-\\nabla)</span>",
     "<span class=\"fl-inline\">\\partial^\\mu=(c^{-1}\\partial_t,\\nabla)</span>",
-    "<span class=\"fl-inline\">\\partial^\\mu=(\\partial_t,\\nabla/c)</span>"
+    "<span class=\"fl-inline\">\\partial^\\mu=(c\\partial_t,-\\nabla)</span>"
    ],
    "section": "3"
   },
@@ -222,8 +222,8 @@ Feynman.add('2-25', 'practice', {
    "prompt": "<p>For <span class=\"fl-inline\">J^\\mu=(c\\rho,\\mathbf J)</span> and <span class=\"fl-inline\">x^0=ct</span>, what is the time term in <span class=\"fl-inline\">\\partial_\\mu J^\\mu</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">c^2\\partial_t\\rho</span>",
-    "<span class=\"fl-inline\">\\rho/c</span>",
-    "<span class=\"fl-inline\">\\nabla\\rho</span>",
+    "<span class=\"fl-inline\">c^{-1}\\partial_t\\rho</span>",
+    "<span class=\"fl-inline\">-\\partial_t\\rho</span>",
     "<span class=\"fl-inline\">\\partial_t\\rho</span>"
    ],
    "section": "3"
@@ -233,9 +233,9 @@ Feynman.add('2-25', 'practice', {
    "page": 10,
    "prompt": "<p>For signature <span class=\"fl-inline\">(+,-,-,-)</span>, which operator is the d'Alembertian <span class=\"fl-inline\">\\mathcal D=\\partial_\\mu\\partial^\\mu</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathcal D=\\nabla\\times\\nabla</span>",
+    "<span class=\"fl-inline\">\\mathcal D=\\nabla^2-c^{-2}\\partial_t^2</span>",
     "<span class=\"fl-inline\">\\mathcal D=c^{-2}\\partial_t^2-\\nabla^2</span>",
-    "<span class=\"fl-inline\">\\mathcal D=c^{-1}\\partial_t-\\nabla</span>",
+    "<span class=\"fl-inline\">\\mathcal D=c^{-1}\\partial_t-\\nabla^2</span>",
     "<span class=\"fl-inline\">\\mathcal D=c^{-2}\\partial_t^2+\\nabla^2</span>"
    ],
    "section": "3"
@@ -260,19 +260,19 @@ Feynman.add('2-25', 'practice', {
     "<span class=\"fl-inline\">(k^2-\\omega^2/c^2)\\psi</span>",
     "Zero for every frequency and wave number.",
     "<span class=\"fl-inline\">(-\\omega^2/c^2-k^2)\\psi</span>",
-    "<span class=\"fl-inline\">(\\omega/c+k)\\psi</span>"
+    "<span class=\"fl-inline\">(\\omega^2/c^2-k^2)\\psi</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>The covariant equation <span class=\"fl-inline\">\\mathcal D A^\\mu=\\mu_0J^\\mu</span> is given with SI conventions and a conserved source. Which further input is needed to select the physical solution?</p>",
+   "prompt": "<p>In Lorenz gauge a conserved four-current is specified and <span class=\"fl-inline\">\\mathcal D A^\\mu=\\mu_0J^\\mu</span>. What further information distinguishes a retarded solution with no incoming radiation from one with an added free wave?</p>",
    "choices": [
-    "Whether <span class=\"fl-inline\">\\partial_\\mu J^\\mu</span> is a scalar.",
-    "The SI dimensions of <span class=\"fl-inline\">c</span>.",
-    "Initial and boundary conditions selecting a physical solution.",
-    "The Lorentz transformation law for four-vectors."
+    "The value of the four-divergence of the source.",
+    "The choice of metric signature alone.",
+    "Compatible initial and boundary data, including the radiation condition.",
+    "The transformation rule for the four-potential alone."
    ],
    "section": "6"
   },
@@ -282,7 +282,7 @@ Feynman.add('2-25', 'practice', {
    "prompt": "<p>With <span class=\"fl-inline\">x^0=ct</span>, which four-current gives the general SI continuity equation when contracted with <span class=\"fl-inline\">\\partial_\\mu</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">J^\\mu=(\\rho,\\mathbf J)</span>",
-    "<span class=\"fl-inline\">J^\\mu=(c,\\rho\\mathbf J)</span>",
+    "<span class=\"fl-inline\">J^\\mu=(c\\rho,-\\mathbf J)</span>",
     "<span class=\"fl-inline\">J^\\mu=(0,\\mathbf J)</span> for every source",
     "<span class=\"fl-inline\">J^\\mu=(c\\rho,\\mathbf J)</span>"
    ],

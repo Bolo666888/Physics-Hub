@@ -164,9 +164,9 @@ Feynman.add('2-25', 'answers', {
   "page": 13,
   "why": "<p>Begin with the coordinate derivative <span class=\"fl-inline\">\\partial_\\mu=(c^{-1}\\partial_t,\\nabla)</span>. Raising the index with <span class=\"fl-inline\">\\eta^{\\mu\\nu}</span> preserves the time entry and multiplies each of the three spatial entries by <span class=\"fl-inline\">-1</span>.</p>",
   "other": {
-   "A": "<p>The time derivative is essential.</p>",
-   "C": "<p>That is the lower-index form in this convention.</p>",
-   "D": "<p>The units and component placement are wrong.</p>"
+   "A": "<p>Apply this operator to <span class=\"fl-inline\">f=ct</span>. It would give zero for the entire gradient, although differentiating with respect to <span class=\"fl-inline\">x^0</span> must return one.</p>",
+   "C": "<p>These are the components of <span class=\"fl-inline\">\\partial_\\mu</span>. Raising the spatial indices reverses their signs in the stated signature.</p>",
+   "D": "<p>The chain rule gives <span class=\"fl-inline\">\\partial/\\partial(ct)=c^{-1}\\partial_t</span>. Multiplying by <span class=\"fl-inline\">c</span> would also leave the temporal derivative with different units from the spatial ones.</p>"
   }
  },
  "MCQ-18": {
@@ -174,9 +174,9 @@ Feynman.add('2-25', 'answers', {
   "page": 13,
   "why": "<p>Expanding the contraction gives the differential continuity equation. A region with positive net outward current loses charge at the corresponding rate.</p><span class=\"fl-display\">\\partial_\\mu J^\\mu=\\partial_t\\rho+\\nabla\\cdot\\mathbf J=0</span>",
   "other": {
-   "A": "<p>That condition applies to four-potential.</p>",
-   "B": "<p>Continuity contains first derivatives of the source.</p>",
-   "D": "<p>A conserved current may have nonzero density.</p>"
+   "A": "<p>The Lorenz condition has the same contraction pattern with <span class=\"fl-inline\">A^\\mu</span> in place of <span class=\"fl-inline\">J^\\mu</span>. The current equation restricts physical sources independently of the gauge.</p>",
+   "B": "<p>A vacuum wave equation involves second derivatives of a propagating quantity. Here the two terms are first derivatives of charge and current densities.</p>",
+   "D": "<p>A static nonuniform charge distribution with <span class=\"fl-inline\">\\mathbf J=0</span> satisfies the equation. The continuity law constrains how the charge density changes, without fixing its absolute value.</p>"
   }
  },
  "MCQ-19": {
@@ -184,9 +184,9 @@ Feynman.add('2-25', 'answers', {
   "page": 14,
   "why": "<p>The time coordinate is <span class=\"fl-inline\">ct</span>. Differentiating the time component of the current therefore divides the time derivative by <span class=\"fl-inline\">c</span>, canceling the factor carried by the density.</p><span class=\"fl-display\">\\partial_0J^0=\\frac1c\\partial_t(c\\rho)=\\partial_t\\rho</span>",
   "other": {
-   "A": "<p>Two unnecessary factors of <i>c</i> were introduced.</p>",
-   "B": "<p>A derivative is missing.</p>",
-   "C": "<p>That is a spatial gradient, not the time contraction.</p>"
+   "A": "<p>The derivative with respect to <span class=\"fl-inline\">ct</span> contributes <span class=\"fl-inline\">1/c</span>, while <span class=\"fl-inline\">J^0</span> contributes <span class=\"fl-inline\">c</span>. Multiplying by <span class=\"fl-inline\">c</span> at both stages would introduce this spurious square.</p>",
+   "B": "<p>This applies the correct time derivative to <span class=\"fl-inline\">\\rho</span> alone. The four-current uses <span class=\"fl-inline\">c\\rho</span> to match the units of its spatial entries.</p>",
+   "C": "<p>The coordinate derivative <span class=\"fl-inline\">\\partial_0</span> acts on the upper component <span class=\"fl-inline\">J^0</span> directly. There is no sign change, and positive current divergence must give negative charge accumulation.</p>"
   }
  },
  "MCQ-20": {
@@ -194,9 +194,9 @@ Feynman.add('2-25', 'answers', {
   "page": 14,
   "why": "<p>Contract the lower-index gradient with its raised version. Both time derivatives bring a factor <span class=\"fl-inline\">1/c</span> and the spatial derivatives give the negative Laplacian.</p><span class=\"fl-display\">\\mathcal D=\\partial_\\mu\\partial^\\mu=\\frac1{c^2}\\partial_t^2-\\nabla^2</span>",
   "other": {
-   "A": "<p>The curl of a gradient vanishes and is not the wave operator.</p>",
-   "C": "<p>The operator must be second order.</p>",
-   "D": "<p>The spatial sign is Euclidean.</p>"
+   "A": "<p>This is the negative of the contraction for the stated signature. It is a useful alternate convention only when the source equation has its sign changed too.</p>",
+   "C": "<p>Two four-derivatives supply two time derivatives. This version combines inverse-length and inverse-length-squared terms.</p>",
+   "D": "<p>For <span class=\"fl-inline\">f(x-ct)</span> both positive second derivatives contribute the same <span class=\"fl-inline\">f''</span>. Adding them would leave <span class=\"fl-inline\">2f''</span> instead of annihilating a traveling wave.</p>"
   }
  },
  "MCQ-21": {
@@ -204,9 +204,9 @@ Feynman.add('2-25', 'answers', {
   "page": 15,
   "why": "<p>An overall sign change multiplies the entire wave equation by <span class=\"fl-inline\">-1</span>. If <span class=\"fl-inline\">\\mathcal D\\phi=\\rho/\\epsilon_0</span> and <span class=\"fl-inline\">\\mathcal D'=-\\mathcal D</span>, the same physical potential obeys <span class=\"fl-inline\">\\mathcal D'\\phi=-\\rho/\\epsilon_0</span>. The source sign must change with the operator.</p>",
   "other": {
-   "A": "<p>The spatial Laplacian is rotationally invariant.</p>",
-   "B": "<p>Units do not determine the overall signature.</p>",
-   "D": "<p>A global convention change does not alter predictions.</p>"
+   "A": "<p>Rotating axes changes the individual second derivatives but leaves their spatial sum fixed. It cannot reverse the sign of the time term either.</p>",
+   "B": "<p>Changing units can move factors of <span class=\"fl-inline\">c</span> into a coordinate definition. A choice between seconds and meters does not reverse the sign of the entire operator.</p>",
+   "D": "<p>Multiplying both sides of an equation by <span class=\"fl-inline\">-1</span> leaves its solutions unchanged. Compare the sign of the source with that of the wave operator before drawing a conclusion.</p>"
   }
  },
  "MCQ-22": {
@@ -214,9 +214,9 @@ Feynman.add('2-25', 'answers', {
   "page": 15,
   "why": "<p>Each time derivative contributes <span class=\"fl-inline\">-i\\omega</span> and each spatial derivative contributes <span class=\"fl-inline\">ik_j</span>. The Laplacian therefore gives <span class=\"fl-inline\">-k^2</span> times the wave. Subtracting that Laplacian gives</p><span class=\"fl-display\">\\mathcal D\\psi=(k^2-\\omega^2/c^2)\\psi .</span><p>This vanishes when <span class=\"fl-inline\">\\omega^2=c^2k^2</span>.</p>",
   "other": {
-   "B": "<p>It vanishes only on the vacuum dispersion relation.</p>",
-   "C": "<p>The spatial sign is wrong for this <i>D</i>.</p>",
-   "D": "<p>The operator is second order.</p>"
+   "B": "<p>Only modes satisfying <span class=\"fl-inline\">\\omega^2=c^2k^2</span> solve the homogeneous vacuum equation. An arbitrary exponential can have frequency and wave number chosen independently.</p>",
+   "C": "<p>Twice differentiating the spatial exponential gives <span class=\"fl-inline\">-k^2\\psi</span>. The operator subtracts that Laplacian, changing the contribution to <span class=\"fl-inline\">+k^2\\psi</span>.</p>",
+   "D": "<p>This is the eigenvalue for the negative of the operator given here. A purely temporal oscillation with <span class=\"fl-inline\">k=0</span> has negative eigenvalue in the stated convention.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('2-25', 'answers', {
   "page": 16,
   "why": "<p>Adding a free wave to a particular solution preserves the same linear sourced wave equation. Initial data and the incoming radiation condition determine which of these fields describes the experiment.</p>",
   "other": {
-   "A": "<p>The contraction already identifies a scalar. Its value vanishes for the given conserved source.</p>",
-   "B": "<p>In SI, <span class=\"fl-inline\">c</span> has units of meters per second. Specifying those units cannot distinguish free radiation from the field due to the source.</p>",
-   "D": "<p>The transformation law relates descriptions of a chosen field in different frames. It leaves the initial wave content unspecified.</p>"
+   "A": "<p>The same conserved current sources both fields. Its divergence is zero even after a free transverse wave has been added.</p>",
+   "B": "<p>Changing convention reverses matching signs in the operator and source. It does not distinguish an incoming pulse from an outgoing one.</p>",
+   "D": "<p>The retarded solution and a solution with a free incident wave both transform as four-potentials. Covariance leaves the physical preparation to be specified.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('2-25', 'answers', {
   "page": 16,
   "why": "<p>Multiplying <span class=\"fl-inline\">\\rho</span> in coulombs per cubic meter by <span class=\"fl-inline\">c</span> gives amperes per square meter, just like <span class=\"fl-inline\">\\mathbf J</span>. This choice also turns the four-divergence into the familiar charge balance.</p>",
   "other": {
-   "A": "<p>The components have different SI units.</p>",
-   "B": "<p>This has the wrong physical content and dimensions.</p>",
-   "C": "<p>Moving or static charge density can be nonzero.</p>"
+   "A": "<p>The time derivative then produces <span class=\"fl-inline\">\\partial_t\\rho/c</span>, whose units differ from those of <span class=\"fl-inline\">\\nabla\\cdot\\mathbf J</span>. The density entry needs one power of speed.</p>",
+   "B": "<p>Those are the lowered components for the time-positive signature. Contracting them as upper components would reverse the sign of the divergence in the continuity equation.</p>",
+   "C": "<p>With this time component the contraction forces <span class=\"fl-inline\">\\nabla\\cdot\\mathbf J=0</span>, excluding accumulation at locations such as a charging capacitor plate.</p>"
   }
  },
  "MCQ-25": {
