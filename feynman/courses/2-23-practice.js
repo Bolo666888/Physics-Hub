@@ -3,12 +3,12 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Why does an ideal component model fail at sufficiently high frequency?</p>",
+   "prompt": "<p>Why can a lumped component model fail when its size becomes comparable to the wavelength?</p>",
    "choices": [
-    "Ohm's law destroys Maxwell's equations.",
-    "Frequency eliminates all fields.",
+    "Ohm's law must fail locally in every conducting part.",
+    "Fixed material properties guarantee the same terminal response at all frequencies.",
     "The component's finite geometry stores distributed electric and magnetic energy and can radiate.",
-    "The component becomes dimensionless."
+    "The component can no longer be modeled unless it dissipates power."
    ],
    "section": "1"
   },
@@ -20,7 +20,7 @@ Feynman.add('2-23', 'practice', {
     "It is divided by two.",
     "It is multiplied by four.",
     "It is unchanged.",
-    "It becomes negative."
+    "It is divided by four."
    ],
    "section": "1"
   },
@@ -30,7 +30,7 @@ Feynman.add('2-23', 'practice', {
    "prompt": "<p>A resistor is modeled by <span class=\"fl-inline\">R</span> in series with its lead inductance. How does its behavior change as frequency rises within this model?</p>",
    "choices": [
     "Increasingly inductive.",
-    "Increasingly like an ideal open capacitor only.",
+    "Increasingly capacitive.",
     "Like a negative resistor.",
     "Exactly unchanged."
    ],
@@ -53,10 +53,10 @@ Feynman.add('2-23', 'practice', {
    "page": 4,
    "prompt": "<p>Using <span class=\"fl-inline\">e^{i\\omega t}</span>, which impedance models a packaged capacitor with series resistance <span class=\"fl-inline\">R_s</span> and lead inductance <span class=\"fl-inline\">L_s</span>?</p>",
    "choices": [
-    "<i>R<sub>s</sub>+ω/(L<sub>s</sub>C)</i>.",
-    "<i>R<sub>s</sub>+iω L<sub>s</sub>+1/(iω C)</i>.",
-    "<i>iC/ω+L<sub>s</sub></i>.",
-    "<i>R<sub>s</sub>+iω C+1/(iω L<sub>s</sub>)</i>."
+    "<span class=\"fl-inline\">R_s+\\omega/(L_s C)</span>",
+    "<span class=\"fl-inline\">R_s+i\\omega L_s+1/(i\\omega C)</span>",
+    "<span class=\"fl-inline\">iC/\\omega+L_s</span>",
+    "<span class=\"fl-inline\">R_s+i\\omega C+1/(i\\omega L_s)</span>"
    ],
    "section": "2"
   },
@@ -65,10 +65,10 @@ Feynman.add('2-23', 'practice', {
    "page": 5,
    "prompt": "<p>What is the lowest series self-resonant angular frequency of a capacitor <span class=\"fl-inline\">C</span> with lead inductance <span class=\"fl-inline\">L_s</span> and constant series resistance <span class=\"fl-inline\">R_s</span>?</p>",
    "choices": [
-    "<i>ω<sub>sr</sub>=L<sub>s</sub>C</i>.",
-    "<i>ω<sub>sr</sub>=C/L<sub>s</sub></i>.",
-    "<i>ω<sub>sr</sub>=1/√(L<sub>s</sub>C)</i>.",
-    "<i>ω<sub>sr</sub>=R<sub>s</sub>C</i>."
+    "<span class=\"fl-inline\">\\omega_{\\rm sr}=L_s C</span>",
+    "<span class=\"fl-inline\">\\omega_{\\rm sr}=C/L_s</span>",
+    "<span class=\"fl-inline\">\\omega_{\\rm sr}=1/\\sqrt{L_s C}</span>",
+    "<span class=\"fl-inline\">\\omega_{\\rm sr}=R_s C</span>"
    ],
    "section": "2"
   },
@@ -79,7 +79,7 @@ Feynman.add('2-23', 'practice', {
    "choices": [
     "Yes, every field vanishes.",
     "Yes, because current must be zero.",
-    "No; electric and magnetic stored energies can be large while terminal reactance cancels.",
+    "No. The electric and magnetic energies can be large even when the terminal reactance vanishes.",
     "Only magnetic energy is forbidden."
    ],
    "section": "2"
@@ -87,11 +87,11 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>What signals failure of one voltage for an entire capacitor plate?</p>",
+   "prompt": "<p>Which observation shows that one instantaneous voltage is inadequate to describe a whole capacitor plate?</p>",
    "choices": [
-    "A direct-current label.",
-    "The use of SI units.",
-    "A perfectly short name.",
+    "A low resistance measured across the metal at dc.",
+    "A large applied voltage amplitude.",
+    "A finite capacitance between the plates.",
     "Appreciable propagation phase across the plate."
    ],
    "section": "2"

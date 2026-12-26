@@ -2,42 +2,82 @@ Feynman.add('2-23', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>A lumped component has just a few terminal variables. As its size becomes comparable to a wavelength, the fields at different parts acquire appreciably different phases. Energy stored along leads or radiated away can then alter the measured impedance.</p>"
+  "why": "<p>A lumped component has just a few terminal variables. As its size becomes comparable to a wavelength, the fields at different parts acquire appreciably different phases. Energy stored along leads or radiated away can then alter the measured impedance.</p>",
+  "other": {
+   "A": "<p>Local Ohmic behavior can persist even while the voltage and current vary appreciably along a lead.</p>",
+   "B": "<p>A short wavelength can produce substantial differences in phase across a single component even if its material properties remain fixed.</p>",
+   "D": "<p>A lossless pair of conductors can store energy and introduce delay. Dissipation is only one possible departure from an ideal terminal model.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>In the good-conductor regime, <span class=\"fl-inline\">\\delta=\\sqrt{2/(\\omega\\mu\\sigma)}</span>. With permeability and conductivity fixed, replacing <span class=\"fl-inline\">\\omega</span> by <span class=\"fl-inline\">4\\omega</span> multiplies the depth by <span class=\"fl-inline\">1/\\sqrt4=1/2</span>. Current crowds into a thinner surface layer.</p>"
+  "why": "<p>In the good-conductor regime, <span class=\"fl-inline\">\\delta=\\sqrt{2/(\\omega\\mu\\sigma)}</span>. With permeability and conductivity fixed, replacing <span class=\"fl-inline\">\\omega</span> by <span class=\"fl-inline\">4\\omega</span> multiplies the depth by <span class=\"fl-inline\">1/\\sqrt4=1/2</span>. Current crowds into a thinner surface layer.</p>",
+  "other": {
+   "B": "<p>Greater frequency gives less penetration. The frequency is in the denominator under a square root.</p>",
+   "C": "<p>Conductivity and permeability remain fixed, but the balance between induction and conduction still depends on frequency.</p>",
+   "D": "<p>An inverse first power would give a quarter. The skin depth varies as the inverse <b>square root</b> of angular frequency.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>In the model <span class=\"fl-inline\">Z=R+i\\omega L_s</span> the imaginary part grows while the resistance is fixed. The ratio <span class=\"fl-inline\">\\omega L_s/R</span> measures the error in treating this component as purely resistive.</p>"
+  "why": "<p>In the model <span class=\"fl-inline\">Z=R+i\\omega L_s</span> the imaginary part grows while the resistance is fixed. The ratio <span class=\"fl-inline\">\\omega L_s/R</span> measures the error in treating this component as purely resistive.</p>",
+  "other": {
+   "B": "<p>A capacitive response would require a negative reactance for <span class=\"fl-inline\">e^{i\\omega t}</span>. The modeled series term has positive reactance.</p>",
+   "C": "<p>The real part of <span class=\"fl-inline\">R+i\\omega L_s</span> stays positive and equal to <span class=\"fl-inline\">R</span> at every frequency in this model.</p>",
+   "D": "<p>The resistance stays constant, but the ratio of inductive voltage to resistive voltage increases with frequency.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Adjacent turns are conductors separated by insulation. Their capacitance provides a path in parallel with the winding. Near <span class=\"fl-inline\">1/\\sqrt{LC_p}</span> the opposing susceptances cancel. At still higher frequencies the capacitive branch can dominate.</p>"
+  "why": "<p>Adjacent turns are conductors separated by insulation. Their capacitance provides a path in parallel with the winding. Near <span class=\"fl-inline\">1/\\sqrt{LC_p}</span> the opposing susceptances cancel. At still higher frequencies the capacitive branch can dominate.</p>",
+  "other": {
+   "A": "<p>The extra current through the capacitance changes with frequency, so the terminal ratio no longer follows <span class=\"fl-inline\">i\\omega L</span> alone.</p>",
+   "B": "<p>Adjacent turns can have different potentials. Their electric field stores energy just as in a small capacitor.</p>",
+   "C": "<p>Both ideal capacitance and inductance are passive. They can exchange energy without providing a net source of power.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 5,
-  "why": "<p>With <span class=\"fl-inline\">e^{i\\omega t}</span>, the capacitor contributes <span class=\"fl-inline\">1/(i\\omega C)</span>. The leads contribute <span class=\"fl-inline\">i\\omega L_s</span> and the effective series loss contributes <span class=\"fl-inline\">R_s</span>. The same current passes through all three parts, so these impedances add.</p>"
+  "why": "<p>With <span class=\"fl-inline\">e^{i\\omega t}</span>, the capacitor contributes <span class=\"fl-inline\">1/(i\\omega C)</span>. The leads contribute <span class=\"fl-inline\">i\\omega L_s</span> and the effective series loss contributes <span class=\"fl-inline\">R_s</span>. The same current passes through all three parts, so these impedances add.</p>",
+  "other": {
+   "A": "<p>The two reactances oppose one another and are imaginary in this convention. A purely real sum cannot describe their frequency dependence.</p>",
+   "C": "<p>This omits series loss and adds inductance directly to a term that also lacks impedance units.</p>",
+   "D": "<p>The last two terms are admittances of ideal components. They cannot be added directly to a resistance.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 5,
-  "why": "<p>The series impedance has imaginary part <span class=\"fl-inline\">\\omega L_s-1/(\\omega C)</span>. Set it to zero and multiply by <span class=\"fl-inline\">\\omega C</span> to get <span class=\"fl-inline\">\\omega^2L_s C=1</span>. The positive solution is <span class=\"fl-inline\">\\omega_{\\rm sr}=1/\\sqrt{L_s C}</span>.</p>"
+  "why": "<p>The series impedance has imaginary part <span class=\"fl-inline\">\\omega L_s-1/(\\omega C)</span>. Set it to zero and multiply by <span class=\"fl-inline\">\\omega C</span> to get <span class=\"fl-inline\">\\omega^2L_s C=1</span>. The positive solution is <span class=\"fl-inline\">\\omega_{\\rm sr}=1/\\sqrt{L_s C}</span>.</p>",
+  "other": {
+   "A": "<p>The product <span class=\"fl-inline\">L_sC</span> has units of time squared. Taking its inverse square root gives an angular frequency.</p>",
+   "B": "<p>The ratio <span class=\"fl-inline\">C/L_s</span> has units of inverse resistance squared and does not equate the two reactance magnitudes.</p>",
+   "D": "<p><span class=\"fl-inline\">R_sC</span> is a time constant. A constant series resistance affects the peak current but leaves the reactance zero unchanged.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>At resonance the inductor and capacitor voltage phasors cancel at the terminals. Each can be large individually. Energy alternates between <span class=\"fl-inline\">\\tfrac12 Li^2</span> and <span class=\"fl-inline\">\\tfrac12 Cv_C^2</span> even though the combined reactance is zero.</p>"
+  "why": "<p>At resonance the inductor and capacitor voltage phasors cancel at the terminals. Each can be large individually. Energy alternates between <span class=\"fl-inline\">\\tfrac12 Li^2</span> and <span class=\"fl-inline\">\\tfrac12 Cv_C^2</span> even though the combined reactance is zero.</p>",
+  "other": {
+   "A": "<p>Cancellation of two voltage drops at the terminals allows each element to have a large local field.</p>",
+   "B": "<p>At fixed nonzero drive and finite series resistance the current reaches its maximum at series resonance.</p>",
+   "D": "<p>The inductor carries the series current, so its magnetic energy reaches a maximum whenever the current magnitude peaks.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A single plate voltage assumes that field changes reach every part almost simultaneously. Over a length <span class=\"fl-inline\">\\ell</span> the propagation phase is <span class=\"fl-inline\">\\omega\\ell/v</span>. Once it is appreciable, voltage and current must be described as functions of position.</p>"
+  "why": "<p>A single plate voltage assumes that field changes reach every part almost simultaneously. Over a length <span class=\"fl-inline\">\\ell</span> the propagation phase is <span class=\"fl-inline\">\\omega\\ell/v</span>. Once it is appreciable, voltage and current must be described as functions of position.</p>",
+  "other": {
+   "A": "<p>A small resistance suppresses the resistive drop. It does not establish how long an electromagnetic signal takes to cross the plate.</p>",
+   "B": "<p>A large voltage can be nearly uniform over an electrically small plate. Propagation phase depends on transit time and frequency.</p>",
+   "C": "<p>A finite capacitance is expected in a lumped model. The issue is whether distant points on a plate respond with the same phase.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "D",
