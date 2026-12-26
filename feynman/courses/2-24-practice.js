@@ -315,7 +315,7 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>An initially unenergized lossless line has finite length and a mismatched passive load. What happens after launching a pulse toward the load?</p>",
+   "prompt": "<p>A pulse travels down an initially unenergized lossless line of finite length toward a positive resistive load <span class=\"fl-inline\">R_L\\ne Z_0</span>. What happens at the load?</p>",
    "choices": [
     "All incident energy must be converted to heat in the line.",
     "The wave speed adjusts to eliminate the mismatch everywhere.",
@@ -327,7 +327,7 @@ Feynman.add('2-24', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>A lossless line is terminated in <span class=\"fl-inline\">Z_L=Z_0+\\Delta Z</span> with <span class=\"fl-inline\">|\\Delta Z|\\ll Z_0</span>. What appears at the load?</p>",
+   "prompt": "<p>A lossless line is terminated in <span class=\"fl-inline\">Z_L=Z_0+\\Delta Z</span> with <span class=\"fl-inline\">0&lt;|\\Delta Z|\\ll Z_0</span>. What appears at the load when a wave arrives?</p>",
    "choices": [
     "Complete reflection with no power delivered.",
     "An exactly zero reflection over a finite range of mismatch.",

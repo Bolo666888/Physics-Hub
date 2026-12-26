@@ -252,42 +252,82 @@ Feynman.add('2-24', 'answers', {
  "MCQ-26": {
   "answer": "B",
   "page": 18,
-  "why": "<p>Each expression contains <span class=\"fl-inline\">1/\\sqrt{C'}</span> with <span class=\"fl-inline\">L'</span> fixed. The line stores more charge per volt and a given wave voltage requires more current. Quadrupling <span class=\"fl-inline\">C'</span> halves both the speed and <span class=\"fl-inline\">Z_0</span>.</p>"
+  "why": "<p>Each expression contains <span class=\"fl-inline\">1/\\sqrt{C'}</span> with <span class=\"fl-inline\">L'</span> fixed. The line stores more charge per volt and a given wave voltage requires more current. Quadrupling <span class=\"fl-inline\">C'</span> halves both the speed and <span class=\"fl-inline\">Z_0</span>.</p>",
+  "other": {
+   "A": "<p>Larger capacitance requires more charging current for a given traveling voltage. The voltage-to-current ratio therefore falls.</p>",
+   "C": "<p>The delay per length <span class=\"fl-inline\">\\sqrt{L'C'}</span> increases with capacitance. A longer delay gives a lower propagation speed.</p>",
+   "D": "<p>A fixed speed would require the product <span class=\"fl-inline\">L'C'</span> to stay constant. Here only <span class=\"fl-inline\">L'</span> stays fixed.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
   "page": 19,
-  "why": "<p>The incident voltage-to-current ratio is <span class=\"fl-inline\">Z_0</span>. The load demands a different ratio, so a reflected wave is needed to satisfy the terminal condition. It can return to the source after a round trip of duration <span class=\"fl-inline\">2\\ell/v</span>.</p>"
+  "why": "<p>The incident voltage-to-current ratio is <span class=\"fl-inline\">Z_0</span>. The load demands a different ratio, so a reflected wave is needed to satisfy the terminal condition. It can return to the source after a round trip of duration <span class=\"fl-inline\">2\\ell/v</span>.</p>",
+  "other": {
+   "A": "<p>An ideal lossless line stores and transports field energy. Any power absorbed by a resistive termination is dissipated at the load.</p>",
+   "B": "<p>Propagation speed is fixed by the distributed line parameters. The backward wave supplies the adjustment needed at the load.</p>",
+   "D": "<p>The incident pulse reaches the far end after one transit. Its interaction with the load generates the returning pulse.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Substitution gives <span class=\"fl-inline\">\\Gamma=\\Delta Z/(2Z_0+\\Delta Z)</span>. For a small mismatch this is about <span class=\"fl-inline\">\\Delta Z/(2Z_0)</span>. The reflected voltage is small, and its power fraction is smaller still because it scales as <span class=\"fl-inline\">|\\Gamma|^2</span>.</p>"
+  "why": "<p>Substitution gives <span class=\"fl-inline\">\\Gamma=\\Delta Z/(2Z_0+\\Delta Z)</span>. For a small mismatch this is about <span class=\"fl-inline\">\\Delta Z/(2Z_0)</span>. The reflected voltage is small, and its power fraction is smaller still because it scales as <span class=\"fl-inline\">|\\Gamma|^2</span>.</p>",
+  "other": {
+   "A": "<p>A small deviation makes the numerator of the reflection coefficient small compared with its denominator, so most power enters the load.</p>",
+   "B": "<p>The numerator vanishes only at exact matching. There is no finite threshold for a reflection to appear.</p>",
+   "D": "<p>The load changes the relative amplitudes of incident and reflected waves. The characteristic impedance remains a property of the line.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 20,
-  "why": "<p>At a short, <span class=\"fl-inline\">V_++V_-=0</span>. The reflected voltage is inverted, giving <span class=\"fl-inline\">\\Gamma=-1</span>. In the current sum the backward wave has another sign reversal, so the two current contributions reinforce.</p>"
+  "why": "<p>At a short, <span class=\"fl-inline\">V_++V_-=0</span>. The reflected voltage is inverted, giving <span class=\"fl-inline\">\\Gamma=-1</span>. In the current sum the backward wave has another sign reversal, so the two current contributions reinforce.</p>",
+  "other": {
+   "B": "<p>A coefficient of <span class=\"fl-inline\">+1</span> doubles the voltage at the load. The short forces it to zero.</p>",
+   "C": "<p>A matched load would have zero reflection. A short cannot sustain the incident voltage on its own.</p>",
+   "D": "<p>A quadrature reflected voltage leaves a total of <span class=\"fl-inline\">(1+i)V_+</span> at the load. A short requires exact cancellation.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 20,
-  "why": "<p>The boundary equation <span class=\"fl-inline\">\\hat{\\mathbf n}\\times\\mathbf E=0</span> is local. A solution that fails it anywhere on the metal cannot be a mode of that guide, even if the field has a permitted axial wavelength.</p>"
+  "why": "<p>The boundary equation <span class=\"fl-inline\">\\hat{\\mathbf n}\\times\\mathbf E=0</span> is local. A solution that fails it anywhere on the metal cannot be a mode of that guide, even if the field has a permitted axial wavelength.</p>",
+  "other": {
+   "A": "<p>The normal electric field can end on surface charge. Restricting that component does not enforce the tangential condition.</p>",
+   "B": "<p>Two patches with opposite tangential fields can have zero average and still violate the condition at both patches.</p>",
+   "D": "<p>Above cutoff some guide modes propagate. Each candidate must still have an allowed transverse pattern.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Zero transverse indices would give a uniform longitudinal magnetic phasor. The loop integral of tangential electric field around the metal cross section is zero. Faraday’s law then forces the oscillating magnetic flux through it to vanish, excluding that nonzero uniform field.</p>"
+  "why": "<p>Zero transverse indices would give a uniform longitudinal magnetic phasor. The loop integral of tangential electric field around the metal cross section is zero. Faraday’s law then forces the oscillating magnetic flux through it to vanish, excluding that nonzero uniform field.</p>",
+  "other": {
+   "B": "<p>Equal dimensions can make the two lowest TE patterns degenerate. They still require variation along at least one transverse direction.</p>",
+   "C": "<p>The exclusion follows from Faraday's law at a perfect wall. No absorption is needed.</p>",
+   "D": "<p>A TM mode has a nonzero longitudinal electric field. That component vanishes by definition for TE modes.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The longest vacuum wavelength that fits the transverse half-wave changes from <span class=\"fl-inline\">2a</span> to <span class=\"fl-inline\">4a</span>. The wave speed stays <span class=\"fl-inline\">c</span>, so the cutoff <span class=\"fl-inline\">c/(2a)</span> is halved.</p>"
+  "why": "<p>The longest vacuum wavelength that fits the transverse half-wave changes from <span class=\"fl-inline\">2a</span> to <span class=\"fl-inline\">4a</span>. The wave speed stays <span class=\"fl-inline\">c</span>, so the cutoff <span class=\"fl-inline\">c/(2a)</span> is halved.</p>",
+  "other": {
+   "B": "<p>The transverse half-wavelength can now be twice as long, so the cutoff moves to a lower frequency.</p>",
+   "C": "<p>The squared transverse wave number falls by four. Cutoff frequency is proportional to the wave number itself.</p>",
+   "D": "<p>The second index is zero, so the height makes no contribution to this mode's cutoff. Its nonzero index is along the width.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "C",
   "page": 22,
-  "why": "<p>The transverse wave number is fixed by the walls. As <span class=\"fl-inline\">\\omega\\to\\omega_c^+</span>, the difference <span class=\"fl-inline\">\\omega^2-\\omega_c^2</span> tends to zero. Hence <span class=\"fl-inline\">\\beta=\\sqrt{\\omega^2-\\omega_c^2}/c</span> tends to zero too.</p>"
+  "why": "<p>The transverse wave number is fixed by the walls. As <span class=\"fl-inline\">\\omega\\to\\omega_c^+</span>, the difference <span class=\"fl-inline\">\\omega^2-\\omega_c^2</span> tends to zero. Hence <span class=\"fl-inline\">\\beta=\\sqrt{\\omega^2-\\omega_c^2}/c</span> tends to zero too.</p>",
+  "other": {
+   "A": "<p>The total wave number tends to <span class=\"fl-inline\">k_c</span>. The axial part is what remains after the transverse contribution is subtracted in quadrature.</p>",
+   "B": "<p>The axial wavelength diverges at cutoff. The phase change per meter tends to zero.</p>",
+   "D": "<p>A forward propagating mode has a positive real <span class=\"fl-inline\">\\beta</span> above cutoff. Its magnitude decreases continuously toward zero.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
