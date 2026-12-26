@@ -81,24 +81,24 @@ Feynman.add('3-05', 'lessons', [
     "body": "<p>What do repeated and rotated analyzer experiments reveal about state preparation, measurement probabilities, and the failure of a classical orientation model?</p>"
    },
    {
-    "body": "<p>Prepare atoms by transmitting one output, such as <i>|+<sub>z</sub></i>⟩, then send them into a second analyzer oriented along <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span>. The second analyzer probabilities are squared transformation amplitudes <i>|</i>⟨ <i>m</i> <b><i><sub>n</sub></i></b> <i>|+<sub>z</sub></i>⟩<i>|<sup>2</sup></i>. For an axis at polar angle <i>θ</i> to <i>z</i>, ideal spin-one rotation gives three characteristic probabilities.</p><span class=\"fl-display\">T_{ji}=\\langle  jT|iS\\rangle ,\\quad\\sum_{j=+,0,-}|T_{ji}|^2=1,\\quad P(jT\\mid iS)=|T_{ji}|^2</span>",
+    "body": "<p>Prepare one channel <span class=\"fl-inline\">i</span> of analyzer <span class=\"fl-inline\">S</span> and send the selected atoms through a second analyzer <span class=\"fl-inline\">T</span>. The amplitude <span class=\"fl-inline\">T_{ji}</span> gives the component of the prepared state along channel <span class=\"fl-inline\">j</span> of the new analyzer. The three probabilities in a column must sum to one.</p><span class=\"fl-display\">T_{ji}=\\langle  jT|iS\\rangle ,\\quad\\sum_{j=+,0,-}|T_{ji}|^2=1,\\quad P(jT\\mid iS)=|T_{ji}|^2</span>",
     "heading": "Apparatus, states, and notation"
    },
    {
-    "body": "<p>Rotate the spin-one basis from <i>z</i> to <span class=\"fl-inline\">\\hat{\\mathbf{n}}</span> and project the prepared state. The amplitudes are, up to phase convention, <i>cos<sup>2</sup>(θ/2)</i>, <i>sinθ/√(2)</i>, and <i>sin<sup>2</sup>(θ/2)</i>. Squaring yields the three channel probabilities. At <i>θ=0</i>, the original <i>+</i> channel is certain. At <i>θ=π/2</i>, probabilities are <i>1/4,1/2,1/4</i>. At <i>θ=π</i>, the label relative to the reversed axis becomes <i>-</i> with certainty. These nonlinear angular laws differ from sorting a classical ensemble by a pre-existing projection.</p>",
+    "body": "<p>For an input <span class=\"fl-inline\">|{+}S\\rangle</span> and a tilt <span class=\"fl-inline\">\\alpha</span> about <span class=\"fl-inline\">y</span>, the spin-one transformation gives the following amplitudes in the <span class=\"fl-inline\">+T,0T,-T</span> order. We use the same signs as the full transformation in Section 5-7.</p><span class=\"fl-display\">A_+=\\frac{1+\\cos\\alpha}{2},\\quad A_0=-\\frac{\\sin\\alpha}{\\sqrt2},</span><span class=\"fl-display\">A_-=\\frac{1-\\cos\\alpha}{2}.</span><p>The outer terms are <span class=\"fl-inline\">\\cos^2(\\alpha/2)</span> and <span class=\"fl-inline\">\\sin^2(\\alpha/2)</span>. Squaring all three amplitudes gives</p><span class=\"fl-display\">P_+=\\cos^4(\\alpha/2),\\quad P_0=\\tfrac12\\sin^2\\alpha,</span><span class=\"fl-display\">P_-=\\sin^4(\\alpha/2).</span>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>Tilting the second apparatus replaces the same-axis identity table by nine generally nonzero amplitudes: one amplitude for each input state <i>iS</i> and each output state <i>jT</i>. A complete theory must determine all nine, not only the column produced by <i>+S</i>. For any fixed input column, the absolute squares sum to one because every atom must leave through one of the three resolved <i>T</i> channels. The same normalization holds for input <i>0S</i> and input <i>-S</i>.</p><p>For a rotation through angle <i>α</i> about the common <i>y</i>-axis, the <i>+S</i> column has amplitudes <i>(1+cosα)/2</i>, <i>-sinα/√(2)</i>, and <i>(1-cosα)/2</i>, in the <i>+T,0T,-T</i> order for the convention used here. Squaring gives <i>cos<sup>4</sup>(α/2)</i>, <i>sin<sup>2</sup>α/2</i>, and <i>sin<sup>4</sup>(α/2)</i>. The sign of the middle amplitude is invisible in this single analyzer's probabilities but is essential after later coherent recombination. At <i>90<sup>°</sup></i>, the probabilities are <i>1/4,1/2,1/4</i>.</p>",
-    "heading": "Official-lecture details that complete the argument"
+    "body": "<p>The outer probabilities sum to <span class=\"fl-inline\">(1+\\cos^2\\alpha)/2</span>. Adding <span class=\"fl-inline\">\\sin^2\\alpha/2</span> gives one for every angle. Their difference is especially simple.</p><span class=\"fl-display\">P_+-P_-=\\frac{(1+\\cos\\alpha)^2-(1-\\cos\\alpha)^2}{4}</span><span class=\"fl-display\">=\\cos\\alpha.</span><p>This difference equals the mean projection in units of <span class=\"fl-inline\">\\hbar</span>. Its smooth variation with angle arises from the fractions arriving in three discrete channels.</p>",
+    "heading": "What the three counters can establish"
    },
    {
-    "body": "<p>Organize the nine amplitudes as a table whose columns name prepared <i>S</i> states and whose rows name tested <i>T</i> states. Normalize each input column. When only probabilities are requested, square the amplitude magnitudes once. When a later interferometer is present, retain every sign and phase instead of replacing the amplitude table by its probability table.</p>",
-    "heading": "How to read the experiment"
+    "body": "<p>Repeat the preparation with <span class=\"fl-inline\">|0S\\rangle</span> and <span class=\"fl-inline\">|{-}S\\rangle</span> to obtain the other two columns of the probability table. A lossless change of basis requires normalized columns of <b>amplitudes</b> that are also mutually orthogonal. Count rates alone do not determine their complex phases.</p>",
+    "heading": "All three input columns"
    },
    {
-    "body": "<p>Use a column audit before trusting any rotated-filter calculation. For a prepared <i>+S</i> state, set <i>c=cosα</i> and <i>s=sinα</i>. The three amplitudes are <i>(1+c)/2</i>, <i>-s/√(2)</i>, and <i>(1-c)/2</i>. Their squared magnitudes add to one: the outer terms contribute <i>(1+c<sup>2</sup>)/2</i>, while the center contributes <i>s<sup>2</sup>/2</i>. Check three physical endpoints. At zero tilt the first channel is certain; at a right angle the distribution is symmetric; at a reversed axis the last label is certain. Next keep the unsquared amplitudes. Changing the sign of the center entry would leave this one column's analyzer counts unchanged but would generally change a later coherent sum. Thus normalization tests probability conservation, whereas an interference test determines phase convention and relative signs. A complete nine-amplitude matrix needs both kinds of evidence.</p>",
-    "heading": "Putting the ideas together"
+    "body": "<p>At zero tilt the original positive label is certain. At <span class=\"fl-inline\">\\alpha=\\pi/2</span> the probabilities are <span class=\"fl-inline\">(1/4,1/2,1/4)</span>. At <span class=\"fl-inline\">\\pi</span> the negative label is certain. For a right-angle tilt, the first and third amplitude columns are</p><span class=\"fl-display\">u=(1/2,-1/\\sqrt2,1/2)^{\\mathsf T},</span><span class=\"fl-display\">v=(1/2,1/\\sqrt2,1/2)^{\\mathsf T}.</span><p>Their overlap is <span class=\"fl-inline\">1/4-1/2+1/4=0</span>. Removing the minus sign from just the middle entry of <span class=\"fl-inline\">u</span> would give identical columns. It would preserve every single-column count and violate orthogonality. A change of basis phase must be made consistently throughout the apparatus.</p>",
+    "heading": "A sign that matters on recombination"
    },
    {
     "body": "<p>A filtered state is sharp only for the selected analyzer component. Rotating the analyzer creates a new three-outcome distribution. The state is not ignorance about one fixed three-dimensional arrow; different axes correspond to different bases whose components interfere in later experiments.</p>",
@@ -131,6 +131,12 @@ Feynman.add('3-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The angles <span class=\"fl-inline\">60^\\circ</span> and <span class=\"fl-inline\">120^\\circ</span> have the same sine. Their cosines have opposite signs, so the positive and negative counts exchange places. Measuring either signed outer channel resolves the ambiguity.</p>"
+   },
+   {
+    "heading": "Self-check · A mean that hides the preparation",
+    "kind": "check",
+    "body": "<p>At right angles a prepared <span class=\"fl-inline\">|{+}S\\rangle</span> gives zero mean projection along <span class=\"fl-inline\">T</span>. Does every atom leave through the middle channel? Calculate the variance of the measured projection.</p>",
+    "answer": "<p>The two outer channels each receive a quarter of the atoms, and their opposite signed contributions cancel in the mean. Both contribute positively to the second moment.</p><span class=\"fl-display\">\\langle S_T^2\\rangle=\\tfrac14\\hbar^2+\\tfrac14\\hbar^2=\\hbar^2/2.</span><p>With zero mean this is also the variance. A beam prepared in <span class=\"fl-inline\">|0T\\rangle</span> would have the same mean and zero variance.</p>"
    }
   ]
  },
@@ -147,20 +153,20 @@ Feynman.add('3-05', 'lessons', [
     "heading": "Apparatus, states, and notation"
    },
    {
-    "body": "<p>Insert the completeness relation for the intermediate analyzer basis. With coherent recombination, the sum over all three <i>x</i> channels reconstructs the direct amplitude; an ideal complete analyzer followed by its inverse need not disturb the state. Selecting one channel retains only one product. Recording the channel and ignoring its value yields a probability sum across orthogonal records. Thus \"putting in a filter\" is not one operation: selection, coherent splitting-recombination, and unresolved measurement have distinct mathematical maps.</p>",
+    "body": "<p>For each intermediate channel <span class=\"fl-inline\">t</span>, let the amplitude for the two stages be</p><span class=\"fl-display\">A_t=\\langle rR|tT\\rangle\\langle tT|sS\\rangle.</span><p>A mask selecting one <span class=\"fl-inline\">t</span> leaves just <span class=\"fl-inline\">|A_t|^2</span> as the probability per incident atom. When the paths recombine coherently with equal phases and no loss, insert <span class=\"fl-inline\">\\sum_t|tT\\rangle\\langle tT|=I</span>.</p><span class=\"fl-display\">\\left|\\sum_t A_t\\right|^2=|\\langle rR|sS\\rangle|^2.</span><p>When orthogonal records survive, the unsorted probability is <span class=\"fl-inline\">\\sum_t|A_t|^2</span>. This last expression can differ even if the counter at <span class=\"fl-inline\">R</span> never reads the path record.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>When the middle filter passes exactly one <i>T</i> channel, amplitudes multiply along the selected history. The amplitude for <i>sS</i> to pass <i>tT</i> and then <i>rR</i> is ⟨ <i>rR|tT</i>⟩⟨ <i>tT|sS</i>⟩. Its probability factors into two absolute squares. Ratios among final <i>R</i> outcomes cancel the common first-stage factor, so the conditional distribution after the <i>tT</i> selection depends only on <i>tT</i> and the final analyzer, not on which <i>S</i> channel supplied the atoms. Absolute throughput can change with the first preparation; normalized downstream fractions cannot.</p><p>This is the lecture's operational meaning of a base state having no memory of its previous history. The statement requires a pure selected middle channel. It does not say that physical records vanish magically, and it does not apply when several middle paths remain coherently open. Selection, coherent recombination, and an unread recorded measurement are three distinct maps that must not share one verbal label.</p>",
-    "heading": "Official-lecture details that complete the argument"
+    "body": "<p>Let the transmission into one selected state <span class=\"fl-inline\">|tT\\rangle</span> be <span class=\"fl-inline\">p_t=|\\langle tT|sS\\rangle|^2</span>. The joint probability for that selection and a result <span class=\"fl-inline\">r</span> at <span class=\"fl-inline\">R</span> is <span class=\"fl-inline\">p_t|\\langle rR|tT\\rangle|^2</span>. For <span class=\"fl-inline\">p_t&gt;0</span> the conditional fraction is</p><span class=\"fl-display\">\\frac{P(rR,tT\\mid sS)}{p_t}=|\\langle rR|tT\\rangle|^2.</span><p>All dependence on the source preparation cancels in this fraction. The source still controls the number of atoms reaching the selected channel. For <span class=\"fl-inline\">p_t=0</span> there is no transmitted sample on which to condition.</p>",
+    "heading": "Why a selected state loses its preparation history"
    },
    {
-    "body": "<p>Translate the apparatus order from left to right but multiply amplitudes from the initial ket toward the final bra. For a selected middle state, write one product. To prove history independence, form a ratio or conditional probability so the first overlap cancels. If more than one middle channel is open, stop: decide whether their records are erased or retained before choosing an amplitude sum or a probability sum.</p>",
-    "heading": "How to read the experiment"
+    "body": "<p>The incident count is the denominator for overall throughput. The count just after a mask is the denominator for the next conditional probability. A rank-one mask leaves a definite spin state. A coherent pair of open paths can instead preserve a relative amplitude that depends on the preparation.</p>",
+    "heading": "Which atoms form the denominator?"
    },
    {
-    "body": "<p>To diagnose a serial-filter problem, mark every irreversible selection with a vertical line in the amplitude tree. Before that line, the input determines how often the selected branch is reached. After that line, the normalized state is the selected base state alone. For example, if <i>P(0T|+S)=1/2</i> and <i>P(+R|0T)=1/3</i>, then the joint throughput is <i>1/6</i>, while the fraction of atoms leaving the <i>0T</i> filter that later pass <i>+R</i> is <i>1/3</i>. Replacing <i>+S</i> by another input changes the first factor but not that conditional fraction. This cancellation is a calculation, not merely a slogan about disturbance. It also reveals the boundary: if the middle device passes two coherent branches, there is no unique selected base state, and their products must be added before squaring. If it records the branches, conditional subensembles and an unsorted mixture must be distinguished.</p>",
-    "heading": "Putting the ideas together"
+    "body": "<p>Suppose <span class=\"fl-inline\">P(0T\\mid{+}S)=1/2</span> and <span class=\"fl-inline\">P({+}R\\mid0T)=1/3</span>. Out of 600 incident atoms expect 300 after the mask and 100 in the final selected output.</p><span class=\"fl-display\">P({+}R,0T\\mid{+}S)=\\tfrac12\\cdot\\tfrac13=\\tfrac16.</span><p>The fraction among the 300 transmitted atoms is <span class=\"fl-inline\">100/300=1/3</span>. A different input that sends just 120 atoms through the same mask gives 40 final counts on average and the same conditional fraction.</p>",
+    "heading": "Counting the selected atoms"
    },
    {
     "body": "<p>Order matters because spin components along different axes have different eigenbases. A <i>+z</i> filter followed by an <i>x</i> analyzer gives three outputs, and selection of one changes a subsequent <i>z</i> distribution. The intermediate device creates a new preparation rather than merely uncovering a dormant value.</p>",
@@ -193,6 +199,12 @@ Feynman.add('3-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The records are orthogonal, so the two product amplitudes contribute separate probabilities. The fraction is <span class=\"fl-inline\">|1/4|^2+|1/4|^2=1/8</span> of the incident atoms, or <span class=\"fl-inline\">1/4</span> of the transmitted atoms. The blocker still passes one half.</p>"
+   },
+   {
+    "heading": "Self-check · Why a ratio can fail",
+    "kind": "check",
+    "body": "<p>A final analyzer is aligned with a mask that passes <span class=\"fl-inline\">|0T\\rangle</span>. Its positive and negative outputs both have probability zero. Is the ratio of positive to negative counts evidence that the incoming state still matters?</p>",
+    "answer": "<p>The ratio is <span class=\"fl-inline\">0/0</span> and supplies no information. For a nonempty transmitted sample the normalized output distribution is well defined as <span class=\"fl-inline\">(0,1,0)</span>. The center output is certain for every initial state that can pass the mask.</p>"
    }
   ]
  },
