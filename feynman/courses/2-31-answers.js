@@ -2,42 +2,82 @@ Feynman.add('2-31', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Fix the output row <span class=\"fl-inline\">i=y</span> and expand the sum over input directions. The term multiplying <span class=\"fl-inline\">E_x</span> is <span class=\"fl-inline\">\\alpha_{yx}</span>. Experimentally, change only the <span class=\"fl-inline\">x</span> field and measure the slope <span class=\"fl-inline\">\\partial P_y/\\partial E_x</span>. Interchanging the indices exchanges drive and response.</p>"
+  "why": "<p>Fix the output row <span class=\"fl-inline\">i=y</span> and expand the sum over input directions. The term multiplying <span class=\"fl-inline\">E_x</span> is <span class=\"fl-inline\">\\alpha_{yx}</span>. Experimentally, change only the <span class=\"fl-inline\">x</span> field and measure the slope <span class=\"fl-inline\">\\partial P_y/\\partial E_x</span>. Interchanging the indices exchanges drive and response.</p>",
+  "other": {
+   "A": "<p>This describes <span class=\"fl-inline\">\\alpha_{xy}</span>. The first subscript selects the measured polarization and the second selects the applied field.</p>",
+   "B": "<p>Rotating the coordinate axes can mix this entry with other entries. Its value is a component in a chosen basis.</p>",
+   "C": "<p>A response coefficient has units of polarization divided by electric field. Energy density involves a product of field and polarization.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>If every direction is an eigenvector, try two coordinate axes and then their sum. The sum can retain its direction only when the two eigenvalues are equal. Repeating for each pair gives <span class=\"fl-inline\">\\boldsymbol\\alpha=\\alpha I</span>. Symmetry alone permits three different eigenvalues.</p>"
+  "why": "<p>If every direction is an eigenvector, try two coordinate axes and then their sum. The sum can retain its direction only when the two eigenvalues are equal. Repeating for each pair gives <span class=\"fl-inline\">\\boldsymbol\\alpha=\\alpha I</span>. Symmetry alone permits three different eigenvalues.</p>",
+  "other": {
+   "A": "<p>With an off-diagonal entry, a field along the corresponding input axis can produce a response along a different axis.</p>",
+   "C": "<p>For example, <span class=\"fl-inline\">\\operatorname{diag}(1,2,3)</span> maps <span class=\"fl-inline\">(1,1,0)</span> to <span class=\"fl-inline\">(1,2,0)</span>. The matrix is symmetric but the directions differ.</p>",
+   "D": "<p>At zero field there is no direction to compare. The question tests all nonzero fields.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Substitute <span class=\"fl-inline\">\\mathbf P=\\boldsymbol\\alpha\\mathbf E</span> into <span class=\"fl-inline\">\\mathbf P'=R\\mathbf P</span> and use <span class=\"fl-inline\">\\mathbf E=R^T\\mathbf E'</span>. Reading off the coefficient of <span class=\"fl-inline\">\\mathbf E'</span> gives <span class=\"fl-inline\">\\boldsymbol\\alpha'=R\\boldsymbol\\alpha R^T</span>. Both the output and the input must be expressed in the new axes.</p>"
+  "why": "<p>Substitute <span class=\"fl-inline\">\\mathbf P=\\boldsymbol\\alpha\\mathbf E</span> into <span class=\"fl-inline\">\\mathbf P'=R\\mathbf P</span> and use <span class=\"fl-inline\">\\mathbf E=R^T\\mathbf E'</span>. Reading off the coefficient of <span class=\"fl-inline\">\\mathbf E'</span> gives <span class=\"fl-inline\">\\boldsymbol\\alpha'=R\\boldsymbol\\alpha R^T</span>. Both the output and the input must be expressed in the new axes.</p>",
+  "other": {
+   "A": "<p>Left multiplication alone transforms the output. The input field also has new components and requires an inverse transformation.</p>",
+   "B": "<p>Addition does not express a change of basis. Even taking <span class=\"fl-inline\">R=I</span> would change the tensor by an identity matrix.</p>",
+   "D": "<p>With the specified convention the output must transform by <span class=\"fl-inline\">R</span> and the input by <span class=\"fl-inline\">R^T</span>. Two transposes generally fail this test.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The sum over both indices is <span class=\"fl-inline\">\\mathbf E^T\\boldsymbol\\alpha\\mathbf E=\\mathbf E\\cdot\\mathbf P</span>. Inserting the rotated components cancels adjacent factors <span class=\"fl-inline\">R^TR</span>. A single component such as <span class=\"fl-inline\">\\alpha_{xy}</span> can change while this scalar stays fixed.</p>"
+  "why": "<p>The sum over both indices is <span class=\"fl-inline\">\\mathbf E^T\\boldsymbol\\alpha\\mathbf E=\\mathbf E\\cdot\\mathbf P</span>. Inserting the rotated components cancels adjacent factors <span class=\"fl-inline\">R^TR</span>. A single component such as <span class=\"fl-inline\">\\alpha_{xy}</span> can change while this scalar stays fixed.</p>",
+  "other": {
+   "A": "<p>An off-diagonal entry can be zero in the principal frame and nonzero after an oblique rotation.</p>",
+   "C": "<p>The projection onto the first coordinate axis changes as that axis turns relative to the field.</p>",
+   "D": "<p>A row gives output along a particular axis. A rotation changes that projection as well as the input coordinates.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "A",
   "page": 5,
-  "why": "<p>For reversible quasistatic work <span class=\"fl-inline\">du=\\mathbf E\\cdot d\\mathbf P</span>, going around a small rectangle in the <span class=\"fl-inline\">E_x,E_y</span> plane must return the stored energy to its initial value. The work is proportional to <span class=\"fl-inline\">\\alpha_{xy}-\\alpha_{yx}</span>. Zero work for every rectangle requires equality.</p>"
+  "why": "<p>For reversible quasistatic work <span class=\"fl-inline\">du=\\mathbf E\\cdot d\\mathbf P</span>, going around a small rectangle in the <span class=\"fl-inline\">E_x,E_y</span> plane must return the stored energy to its initial value. The work is proportional to <span class=\"fl-inline\">\\alpha_{xy}-\\alpha_{yx}</span>. Zero work for every rectangle requires equality.</p>",
+  "other": {
+   "B": "<p>An antisymmetric matrix can also transform as a rank-two tensor. Equilibrium work supplies an additional physical restriction.</p>",
+   "C": "<p>A coordinate rotation cannot remove a nonzero antisymmetric part. Symmetry of the response must have a physical origin.</p>",
+   "D": "<p>A general three-by-three response has nine entries. Counting field components does not equate the two mixed responses.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>In principal coordinates the constant-energy surface obeys <span class=\"fl-inline\">\\sum_i\\alpha_i E_i^2=2u_0</span>. On axis <span class=\"fl-inline\">i</span> the intercept has magnitude <span class=\"fl-inline\">\\sqrt{2u_0/\\alpha_i}</span>. A weak response stores less energy at a given field, so it takes more field to reach <span class=\"fl-inline\">u_0</span>.</p>"
+  "why": "<p>In principal coordinates the constant-energy surface obeys <span class=\"fl-inline\">\\sum_i\\alpha_i E_i^2=2u_0</span>. On axis <span class=\"fl-inline\">i</span> the intercept has magnitude <span class=\"fl-inline\">\\sqrt{2u_0/\\alpha_i}</span>. A weak response stores less energy at a given field, so it takes more field to reach <span class=\"fl-inline\">u_0</span>.</p>",
+  "other": {
+   "B": "<p>The largest coefficient makes the prescribed energy attainable with the <b>smallest</b> field along its axis.</p>",
+   "C": "<p>Equal intercepts in all directions would describe a sphere and require equal eigenvalues.</p>",
+   "D": "<p>Positive definiteness excludes negative eigenvalues. An indefinite quadratic form need not give a closed ellipsoid.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The spectral theorem gives real eigenvalues and mutually orthogonal eigenvectors for a real symmetric matrix. Within any repeated-eigenvalue subspace choose orthonormal vectors. In this basis each column has only its own diagonal entry.</p>"
+  "why": "<p>The spectral theorem gives real eigenvalues and mutually orthogonal eigenvectors for a real symmetric matrix. Within any repeated-eigenvalue subspace choose orthonormal vectors. In this basis each column has only its own diagonal entry.</p>",
+  "other": {
+   "A": "<p>Choosing principal axes changes the matrix representation while leaving the eigenvalues unchanged. Only the zero tensor has all eigenvalues zero in this symmetric case.</p>",
+   "B": "<p>Distinct eigenvalues give orthogonal eigenvectors. A repeated eigenspace also admits an orthonormal basis.</p>",
+   "C": "<p>A change in the coordinates used to describe the response moves no atoms and alters no material parameters.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Cubic half-turns force cross terms to vanish in the cubic axes. Symmetries that permute the axes make all three diagonal entries equal. The resulting multiple of the identity gives isotropic second-rank response even though the atomic lattice has discrete symmetry.</p>"
+  "why": "<p>Cubic half-turns force cross terms to vanish in the cubic axes. Symmetries that permute the axes make all three diagonal entries equal. The resulting multiple of the identity gives isotropic second-rank response even though the atomic lattice has discrete symmetry.</p>",
+  "other": {
+   "A": "<p>A common nonzero diagonal coefficient is compatible with every cubic rotation. It produces a finite polarization along an applied field.</p>",
+   "B": "<p>Mixed entries change sign under suitable half-turns and must vanish. The other cubic rotations equate the remaining entries.</p>",
+   "C": "<p>A discrete cubic arrangement can give an isotropic linear response without being invariant under arbitrary rotations at the atomic level.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",

@@ -3,7 +3,7 @@ Feynman.add('2-31', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>What does <i>α<sub>yx</sub></i> mean in <i>P<sub>i</sub>=α<sub>ij</sub>E<sub>j</sub></i>?</p>",
+   "prompt": "<p>In the linear law <span class=\"fl-inline\">P_i=\\sum_j\\alpha_{ij}E_j</span>, what does <span class=\"fl-inline\">\\alpha_{yx}</span> measure?</p>",
    "choices": [
     "The x-polarization response to a y-directed field.",
     "A scalar independent of axes.",
@@ -18,7 +18,7 @@ Feynman.add('2-31', 'practice', {
    "prompt": "<p>For a positive linear response <span class=\"fl-inline\">\\mathbf P=\\boldsymbol\\alpha\\mathbf E</span>, when is <span class=\"fl-inline\">\\mathbf P</span> parallel to <span class=\"fl-inline\">\\mathbf E</span> for every nonzero field?</p>",
    "choices": [
     "Whenever the tensor has one off-diagonal entry.",
-    "When <i>α<sub>ij</sub>=αδ<sub>ij</sub></i>.",
+    "When <span class=\"fl-inline\">\\alpha_{ij}=\\alpha\\delta_{ij}</span> for one positive scalar <span class=\"fl-inline\">\\alpha</span>.",
     "For every symmetric tensor.",
     "Only when the field is zero."
    ],
@@ -29,21 +29,21 @@ Feynman.add('2-31', 'practice', {
    "page": 4,
    "prompt": "<p>In a passive orthonormal change of coordinates with <span class=\"fl-inline\">\\mathbf v'=R\\mathbf v</span>, how does a rank-two Cartesian response tensor transform?</p>",
    "choices": [
-    "<i>α'=Rα</i>.",
-    "<i>α'=α+R</i>.",
-    "<i>α'=Rα R<sup>T</sup></i>.",
-    "<i>α'=R<sup>T</sup>α R<sup>T</sup></i> for every convention."
+    "<span class=\"fl-inline\">\\alpha'=R\\alpha</span>",
+    "<span class=\"fl-inline\">\\alpha'=\\alpha+R</span>",
+    "<span class=\"fl-inline\">\\alpha'=R\\alpha R^T</span>",
+    "<span class=\"fl-inline\">\\alpha'=R^T\\alpha R^T</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>Which quantity stays invariant when the same field and response tensor are described in rotated orthonormal axes?</p>",
+   "prompt": "<p>Which quantity is guaranteed to stay invariant for an arbitrary field and linear response tensor when both are described in rotated orthonormal axes?</p>",
    "choices": [
-    "<i>α<sub>xy</sub></i> alone.",
-    "<i>E<sub>i</sub>α<sub>ij</sub>E<sub>j</sub></i>.",
-    "<i>E<sub>x</sub></i> alone.",
+    "<span class=\"fl-inline\">\\alpha_{xy}</span>",
+    "<span class=\"fl-inline\">\\sum_{i,j}E_i\\alpha_{ij}E_j</span>",
+    "<span class=\"fl-inline\">E_x</span>",
     "The first row of the tensor."
    ],
    "section": "2"
@@ -63,7 +63,7 @@ Feynman.add('2-31', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>A positive-definite polarizability has three distinct eigenvalues. For a fixed positive polarization energy, which principal direction has the longest ellipsoid semiaxis?</p>",
+   "prompt": "<p>A real symmetric positive-definite polarizability has three distinct eigenvalues. For fixed positive energy <span class=\"fl-inline\">u=\\mathbf E^T\\alpha\\mathbf E/2</span>, which principal direction gives the longest semiaxis of the ellipsoid in <b>field space</b>?</p>",
    "choices": [
     "The direction with the smallest positive eigenvalue.",
     "The largest eigenvalue.",
