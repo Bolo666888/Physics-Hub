@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="495" viewBox="0 0 720 495" role="img" aria-labelledby="title description">
+<title id="title">Coherent cancellation and an orthogonal path record</title>
+<desc id="description">All three phasors cancel when added in one complex plane. A record on the zero-degree path separates that amplitude. The two unmarked phasors sum to its negative but now the squared magnitudes add.</desc>
+<rect x="1" y="1" width="718" height="493" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M351 31L351 463" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="176" y="47" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">All paths coherent</text>
+<text x="536" y="47" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">One path marked</text>
+<path d="M29 240L313.32 240" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M321 240L309 245.76L311.64 240L309 234.24Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M165 393L165 90.68" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M165 83L170.76 95L165 92.36L159.24 95Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="296" y="269" fill="#b5c8df" font-size="21" text-anchor="middle" font-weight="550">Re</text>
+<text x="192" y="94" fill="#b5c8df" font-size="21" text-anchor="middle" font-weight="550">Im</text>
+<path d="M165 240L277.48 240" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M289 240L271 248.64L274.96 240L271 231.36Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="259" y="219" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">0°</text>
+<path d="M165 240L108.76 142.59" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M103 132.61L119.48 143.88L110.02 144.77L104.52 152.52Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="66" y="128" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">120°</text>
+<path d="M165 240L108.76 337.41" fill="none" stroke="#c5acff" stroke-width="5"/>
+<path d="M103 347.39L104.52 327.48L110.02 335.23L119.48 336.12Z" fill="#c5acff" stroke="#c5acff" stroke-width="1"/>
+<text x="66" y="374" fill="#c5acff" font-size="24" text-anchor="middle" font-weight="550">240°</text>
+<circle cx="165" cy="240" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="175" y="452" fill="#eff5ff" font-size="28" text-anchor="middle" font-weight="550">P = 0</text>
+<text x="536" y="96" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">Unmarked pair</text>
+<path d="M613 252L538.44 122.86" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M533 113.44L548.57 124.08L539.63 124.92L534.43 132.24Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M533 113.44L458.44 242.58" fill="none" stroke="#c5acff" stroke-width="5"/>
+<path d="M453 252L454.43 233.2L459.63 240.52L468.57 241.36Z" fill="#c5acff" stroke="#c5acff" stroke-width="1"/>
+<circle cx="613" cy="252" r="5" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<path d="M613 275L463.24 275" fill="none" stroke="#eff5ff" stroke-width="3.5"/>
+<path d="M453 275L469 267.32L465.48 275L469 282.68Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+<text x="533" y="244" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">−A</text>
+<text x="533" y="332" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">Marked path</text>
+<path d="M452 381L600.48 381" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M612 381L594 389.64L597.96 381L594 372.36Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="452" cy="381" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="643" y="390" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">A</text>
+<text x="532" y="452" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">P = 2|A|²</text>
+</g>
+</svg>
