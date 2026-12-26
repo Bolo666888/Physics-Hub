@@ -98,7 +98,7 @@ Feynman.add('2-05', 'lessons', [
     "heading": "Self-check · Energy, speed and period in a quartic well",
     "kind": "check",
     "body": "<p>Repeat the release in <span class=\"fl-inline\">U=bx^4</span> with the same bead but twice the initial amplitude. Compare the total energy, maximum speed and period with the original motion.</p>",
-    "answer": "<p>Energy grows as <span class=\"fl-inline\">A^4</span>, so it increases by a factor of <span class=\"fl-inline\">16</span>. The maximum speed at the center follows from <span class=\"fl-inline\">\\tfrac12mv_{\\max}^2=bA^4</span>, giving a factor of <span class=\"fl-inline\">4</span>. The period scales as <span class=\"fl-inline\">1/A</span> and is halved. Each cycle covers twice the distance with a speed profile scaled up by four.</p>"
+    "answer": "<p>At a turning point <span class=\"fl-inline\">E=bA^4</span>. At the center that same energy is <span class=\"fl-inline\">mv_{\\max}^2/2</span>. Thus <span class=\"fl-inline\">E</span> increases by <span class=\"fl-inline\">2^4=16</span> and <span class=\"fl-inline\">v_{\\max}</span> by <span class=\"fl-inline\">\\sqrt{16}=4</span>.</p><p>For the period, write <span class=\"fl-inline\">x=Au</span> in the quarter-cycle time integral. With <span class=\"fl-inline\">m,b</span> fixed,</p><span class=\"fl-display\">\\frac{T}{4}=\\sqrt{\\frac{m}{2b}}\\frac1A\\int_0^1\\frac{du}{\\sqrt{1-u^4}}.</span><p>The remaining integral is independent of amplitude. Doubling the amplitude therefore halves the period, consistent with traveling twice the distance at four times the speed for each corresponding part of the cycle.</p>"
    }
   ]
  },
@@ -141,7 +141,7 @@ Feynman.add('2-05', 'lessons', [
     "body": "<p>An isolated metal sphere has positive surface charge. A small amount of negative charge is added while the sphere remains net positive. Which quantities change after the system settles, the internal electric field, the surface potential relative to infinity, or both?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The field within the metal returns to zero at equilibrium. The surface remains equipotential, but its value drops. With no external sources a sphere of radius <span class=\"fl-inline\">R</span> obeys <span class=\"fl-inline\">\\phi=Q/(4\\pi\\epsilon_0R)</span>. Reducing the net charge reduces that value and the exterior normal field together.</p>"
+    "answer": "<p>The field in the metal returns to zero after the charge redistributes. For an isolated sphere with no external sources the exterior potential is proportional to the net charge. Taking the potential at infinity to be zero,</p><span class=\"fl-display\">\\Delta\\phi(R)=\\frac{\\Delta Q}{4\\pi\\epsilon_0 R}&lt;0.</span><p>The whole metal remains at one potential, now lower but still positive. Its exterior normal field <span class=\"fl-inline\">Q/(4\\pi\\epsilon_0R^2)</span> also decreases. A zero interior field specifies a constant potential inside without fixing the value of that constant.</p>"
    },
    {
     "heading": "Worked Example 3A · Charges on two connected spheres",

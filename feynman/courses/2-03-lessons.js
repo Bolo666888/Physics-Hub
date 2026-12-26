@@ -390,7 +390,7 @@ Feynman.add('2-03', 'lessons', [
     "kind": "check",
     "heading": "Moving the sphere",
     "body": "<p>Move the sphere in the preceding example so that the origin lies strictly outside it. What happens to the flux, and which step of the calculation changes?</p>",
-    "answer": "<p>The field is now smooth throughout the entire ball. Its divergence is zero there, so the net outward flux is zero. The field is no longer everywhere normal to the sphere with a constant magnitude. Multiplying the area by <span class=\"fl-inline\">1/R^2</span> would use the wrong center.</p>"
+    "answer": "<p>With the origin outside the ball <span class=\"fl-inline\">V</span>, the inverse-square field is smooth throughout <span class=\"fl-inline\">V</span>. Its divergence vanishes at every point there, so the divergence theorem now gives</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf A\\cdot d\\mathbf a=\\int_V\\nabla\\cdot\\mathbf A\\,dV=0.</span><p>The flux entering on one part balances the flux leaving on another. Multiplying <span class=\"fl-inline\">4\\pi R^2</span> by <span class=\"fl-inline\">1/R^2</span> would require a field of constant magnitude normal to the sphere. Translating the sphere away from the field center removes both properties.</p>"
    },
    {
     "body": "<p>The words 'curl-free' and 'divergence-free' are not synonyms. One concerns loop circulation and scalar potentials; the other concerns closed flux and vector potentials. A field can satisfy either, both, or neither.</p>",
