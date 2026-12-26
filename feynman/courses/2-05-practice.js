@@ -1,0 +1,744 @@
+Feynman.add('2-05', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>In a bounded simply connected region with known charge density, what must accompany Gauss's law to select the electrostatic field uniquely?</p>",
+   "choices": [
+    "The zero-curl condition and appropriate boundary data.",
+    "Only a larger Gaussian surface.",
+    "A test charge of known mass.",
+    "The statement that potential is positive."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>Two candidate fields in a box differ by a nonzero constant vector. A student proposes to distinguish them by measuring total flux through a larger closed surface inside the box. Which measurement would actually distinguish them?</p>",
+   "choices": [
+    "Potential differences between boundary points separated along the added field",
+    "Total outward flux through a larger cube",
+    "Total enclosed charge inferred from the original flux",
+    "Circulation around a closed path in the box"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Why can two fields have the same divergence yet be physically different?</p>",
+   "choices": [
+    "Divergence determines every vector component automatically.",
+    "Only time-dependent fields possess divergence.",
+    "They can differ by a divergence-free field consistent with different boundaries.",
+    "A vector field has no boundary values."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf E_1=ax\\hat{\\mathbf x}</span> and <span class=\"fl-inline\">\\mathbf E_2=ay\\hat{\\mathbf y}</span> with <span class=\"fl-inline\">a&gt;0</span>. What does comparing the fields at <span class=\"fl-inline\">(L,0,0)</span> with <span class=\"fl-inline\">L&gt;0</span> reveal?</p>",
+   "choices": [
+    "Only <span class=\"fl-inline\">\\mathbf E_1</span> has a nonzero divergence.",
+    "The two fields agree because their divergences agree.",
+    "Both fields have zero divergence.",
+    "They have equal divergence but different values at the point."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>If only the electric force acts on an unconstrained point charge <span class=\"fl-inline\">q\\ne0</span>, what is required at equilibrium?</p>",
+   "choices": [
+    "The external field vanishes at its position.",
+    "The potential must equal zero.",
+    "The divergence must be positive.",
+    "The charge must be positive."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>A bead of charge <span class=\"fl-inline\">q&gt;0</span> can slide along the <span class=\"fl-inline\">x</span> axis. Its external potential is <span class=\"fl-inline\">\\phi(x)=-bx</span> with <span class=\"fl-inline\">b&gt;0</span>. Which statement describes <span class=\"fl-inline\">x=0</span>?</p>",
+   "choices": [
+    "The bead is in stable equilibrium.",
+    "The bead is in unstable equilibrium.",
+    "The force points toward <span class=\"fl-inline\">-x</span>.",
+    "The potential is zero and the force points toward <span class=\"fl-inline\">+x</span>."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>An isolated equilibrium of a particle on a straight track has a smooth potential energy with a nonzero leading Taylor term beyond the constant. What indicates stability?</p>",
+   "choices": [
+    "The potential energy has a local maximum.",
+    "The electric potential is assigned zero there.",
+    "The field has a nonzero constant value.",
+    "The potential energy has a positive quadratic term or a higher-order minimum there."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>A bead has potential energy <span class=\"fl-inline\">U=U_0-ax^2</span> near the origin with <span class=\"fl-inline\">a&gt;0</span>. Which statement follows when it is released slightly to the right of zero?</p>",
+   "choices": [
+    "It returns because the potential energy has a maximum.",
+    "It feels no force anywhere near the origin.",
+    "It oscillates about the origin with a restoring force <span class=\"fl-inline\">-2ax</span>.",
+    "It accelerates farther to the right."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>What is the macroscopic electric field in the bulk material of an ideal conductor in electrostatic equilibrium?</p>",
+   "choices": [
+    "Uniform and nonzero.",
+    "A tangential field of magnitude <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span>",
+    "Infinite wherever electrons exist.",
+    "Zero."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>An isolated metal sphere sits in a static external field and has reached equilibrium. Two points within the metal are separated by <span class=\"fl-inline\">d</span> along the direction of the initially applied field <span class=\"fl-inline\">E_0</span>. What is their potential difference?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">E_0 d</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-E_0 d</span>",
+    "<span class=\"fl-inline\">E_0d/2</span>"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>How does electrostatic potential vary through a connected conductor at equilibrium?</p>",
+   "choices": [
+    "It always falls linearly with depth.",
+    "It must equal the exterior potential at infinity.",
+    "It alternates sign between atoms.",
+    "It is constant, though the constant need not be zero."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>A student models potential versus depth <span class=\"fl-inline\">z</span> into a connected metal at electrostatic equilibrium by <span class=\"fl-inline\">\\phi(z)=\\phi_0+bz</span>. Which restriction follows?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\phi_0=0</span> with arbitrary <span class=\"fl-inline\">b</span>",
+    "<span class=\"fl-inline\">b=0</span> with <span class=\"fl-inline\">\\phi_0</span> set by the boundary conditions",
+    "<span class=\"fl-inline\">b&lt;0</span> for every positively charged conductor",
+    "<span class=\"fl-inline\">b&gt;0</span> for every grounded conductor"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>At a smooth point of a conducting surface in electrostatic equilibrium, let <span class=\"fl-inline\">\\sigma</span> be its local surface charge density. What is the outward normal field component just outside in vacuum?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">E_n=\\sigma/(2\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">E_n=0</span>",
+    "<span class=\"fl-inline\">E_n=\\sigma/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">E_n=\\epsilon_0\\sigma</span>"
+   ],
+   "section": "9"
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>Compare the normal field just outside a smooth conductor in electrostatic equilibrium with the field on one side of an isolated infinite, uniformly charged nonconducting sheet. Both have the same positive surface charge density at the points compared, with vacuum outside. What is the ratio of the conductor field to the sheet field?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">2</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">4</span>"
+   ],
+   "section": "9"
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>Why is the tangential field just outside a static conductor zero?</p>",
+   "choices": [
+    "Tangential continuity combines with the zero interior field.",
+    "Gauss' law directly sets every tangent component.",
+    "Surface charge always produces only half a field.",
+    "Potential is discontinuous along the surface."
+   ],
+   "section": "9"
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>A student says Gauss's law directly fixes the tangent field just outside a conductor. Which construction actually establishes tangential continuity at a smooth static surface?</p>",
+   "choices": [
+    "A pillbox with both faces parallel to the metal",
+    "A shrinking loop straddling the interface with long sides tangent to it",
+    "A large sphere enclosing the entire conductor",
+    "A line integral in the outward normal direction only"
+   ],
+   "section": "9"
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>What does Laplace's equation imply about strict interior extrema in a charge-free region?</p>",
+   "choices": [
+    "A harmonic potential has no strict isolated maximum or minimum there.",
+    "Every charge-free point is a minimum.",
+    "The potential must vanish throughout the region.",
+    "Only maxima, never minima, are allowed."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>A student claims that every point in a charge-free electrostatic region is a potential minimum because <span class=\"fl-inline\">\\nabla^2\\phi=0</span>. Which test settles the claim?</p>",
+   "choices": [
+    "A constant potential gives a strict minimum at each point.",
+    "A uniform nonzero field gives a linear potential with no interior minimum.",
+    "A zero sum of curvatures forces each curvature to be positive.",
+    "A finite interior potential must lie below all neighboring values."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>Why does classical electrostatics not provide a complete explanation of stable atoms?</p>",
+   "choices": [
+    "Static electric trapping fails in empty space, and classical orbiting charges radiate.",
+    "Coulomb attraction is absent at atomic scales.",
+    "Electrons have no charge in atoms.",
+    "Gauss' law ceases to hold in vacuum."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>Which feature of a simple quantum estimate can stabilize a hydrogen atom even though the electron and proton attract?</p>",
+   "choices": [
+    "The Coulomb interaction vanishes when the particles are close.",
+    "Localization makes the kinetic cost grow faster than the magnitude of the attraction.",
+    "The electron's charge changes sign in a bound state.",
+    "The electrostatic potential has a smooth minimum at a nonzero radius."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>At a perpendicular distance <span class=\"fl-inline\">s&gt;0</span> from an infinite straight line of fixed uniform nonzero charge density, how does the field magnitude vary?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">E\\propto 1/s^2</span>",
+    "<span class=\"fl-inline\">E\\propto s</span>",
+    "<span class=\"fl-inline\">E\\propto 1/s</span>",
+    "It is independent of distance."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>An ideal line charge produces <span class=\"fl-inline\">120\\,\\mathrm{N/C}</span> at a radial distance of <span class=\"fl-inline\">3.0\\,\\mathrm{cm}</span>. What magnitude should a probe read at <span class=\"fl-inline\">6.0\\,\\mathrm{cm}</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">60\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">30\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">120\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">240\\,\\mathrm{N/C}</span>"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Which part of a coaxial cylindrical Gaussian surface carries flux from an infinite line charge?</p>",
+   "choices": [
+    "Only the two end caps.",
+    "All pieces equally.",
+    "Only the curved side carries flux.",
+    "No piece because the field is tangent everywhere."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>A coaxial Gaussian cylinder around a uniformly charged infinite line is lengthened from <span class=\"fl-inline\">L</span> to <span class=\"fl-inline\">2L</span> at fixed radius. What happens to its side flux and its cap flux?</p>",
+   "choices": [
+    "The side flux doubles and the cap flux stays zero.",
+    "Both contributions double from nonzero values.",
+    "The side flux stays zero and the cap flux doubles.",
+    "The side flux stays unchanged and the cap flux stays zero."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Why is a zero potential at infinity unsuitable for an ideal infinite line charge?</p>",
+   "choices": [
+    "Its field grows exponentially at infinity.",
+    "Its logarithmic potential difference does not approach a finite limit at infinity.",
+    "Potential cannot be defined for any line source.",
+    "The line contains no charge per unit length."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>The potential drops by <span class=\"fl-inline\">5.0\\,\\mathrm V</span> in moving radially from <span class=\"fl-inline\">s</span> to <span class=\"fl-inline\">2s</span> away from an infinite positive line charge. What is <span class=\"fl-inline\">\\phi(4s)-\\phi(2s)</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">+5.0\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">-2.5\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">-10\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">-5.0\\,\\mathrm V</span>"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>What field magnitude does a single infinite, uniformly charged nonconducting sheet of density <span class=\"fl-inline\">\\sigma</span> produce on either side in vacuum?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">|\\sigma|/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">|\\sigma|/(4\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">|\\sigma|/(2\\epsilon_0)</span>",
+    "Zero on one side and nonzero on the other."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>An isolated positive sheet at <span class=\"fl-inline\">z=0</span> produces <span class=\"fl-inline\">E_z=+300\\,\\mathrm{N/C}</span> just above it. What is <span class=\"fl-inline\">E_z(0^+)-E_z(0^-)</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">300\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">600\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-600\\,\\mathrm{N/C}</span>"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>Two infinite parallel nonconducting sheets in vacuum carry uniform surface charge densities <span class=\"fl-inline\">+\\sigma</span> and <span class=\"fl-inline\">-\\sigma</span> with <span class=\"fl-inline\">\\sigma&gt;0</span>. What field pattern results?</p>",
+   "choices": [
+    "Magnitude <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span> everywhere",
+    "Magnitude <span class=\"fl-inline\">\\sigma/\\epsilon_0</span> between and zero outside",
+    "Zero between and double outside",
+    "An inverse-square field in every region"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>A positive infinite sheet at <span class=\"fl-inline\">z=0</span> and a negative one at <span class=\"fl-inline\">z=d</span> carry equal charge magnitudes <span class=\"fl-inline\">\\sigma</span> per area. They are moved to a separation <span class=\"fl-inline\">2d</span> with their charges fixed. What are the new signed fields <span class=\"fl-inline\">E_z</span> in the gap and above both sheets?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\sigma/(2\\epsilon_0),\\ \\sigma/(2\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">\\sigma/(2\\epsilon_0),\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ \\sigma/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\sigma/\\epsilon_0,\\ 0</span>"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Two parallel infinite sheets each carry the same uniform positive charge density <span class=\"fl-inline\">\\sigma</span>. What electric field do they produce between them?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\sigma/\\epsilon_0</span> toward the nearer sheet",
+    "<span class=\"fl-inline\">2\\sigma/\\epsilon_0</span> upward everywhere",
+    "Zero by cancellation.",
+    "An undefined field because Gauss' law fails."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>Between two identical infinite positive sheets a probe is moved from the midpoint to a point only one tenth of the gap from one sheet. How does the net electric field change?</p>",
+   "choices": [
+    "It points toward the nearer sheet.",
+    "It points toward the farther sheet.",
+    "It remains zero.",
+    "Its magnitude doubles at each halving of the distance."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>What field does an isolated, uniformly charged thin spherical shell of radius <span class=\"fl-inline\">R</span> produce at points strictly inside it?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">Q/(4\\pi\\epsilon_0r^2)</span> outward for positive <span class=\"fl-inline\">Q</span>",
+    "A constant nonzero radial field.",
+    "Zero only at the exact center.",
+    "Zero throughout the interior."
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>A uniform shell of radius <span class=\"fl-inline\">R</span> carries charge <span class=\"fl-inline\">Q&gt;0</span>. A student applies the exterior point-charge formula at <span class=\"fl-inline\">r=R/2</span>. What is the correct magnitude there?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">4kQ/R^2</span>",
+    "<span class=\"fl-inline\">kQ/R^2</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">kQ/(2R^2)</span>"
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>With zero potential at infinity, what is the potential inside a uniformly charged thin spherical shell of radius <span class=\"fl-inline\">R</span> and nonzero total charge <span class=\"fl-inline\">Q</span>?</p>",
+   "choices": [
+    "Zero because the field is zero.",
+    "<span class=\"fl-inline\">Q/(4\\pi\\epsilon_0r)</span> varying with interior radius",
+    "The constant <span class=\"fl-inline\">Q/(4\\pi\\epsilon_0R)</span>",
+    "Infinite at every interior point."
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>A uniform spherical shell is at <span class=\"fl-inline\">+60\\,\\mathrm V</span> relative to infinity. What is the potential at the center, and how much work does the field do moving a probe from the center to the inner surface?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">+60\\,\\mathrm V</span> and zero work",
+    "Zero potential and zero work",
+    "<span class=\"fl-inline\">+30\\,\\mathrm V</span> and positive work on a positive probe",
+    "<span class=\"fl-inline\">+60\\,\\mathrm V</span> and positive work on a positive probe"
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>A proposed radial point-source law has <span class=\"fl-inline\">E_r\\propto r^{-(2+\\delta)}</span>. How would the flux through a concentric sphere scale?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\Phi_E\\propto r^{2+\\delta}</span>",
+    "<span class=\"fl-inline\">\\Phi_E\\propto r^{-2}</span> for every <span class=\"fl-inline\">\\delta</span>",
+    "It is always exactly constant by geometry alone.",
+    "<span class=\"fl-inline\">\\Phi_E\\propto r^{-\\delta}</span>"
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>In a hypothetical law <span class=\"fl-inline\">E_r\\propto r^{-2.01}</span>, what is the ratio <span class=\"fl-inline\">\\Phi_E(10r)/\\Phi_E(r)</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">10^{0.01}</span>",
+    "<span class=\"fl-inline\">10^{-0.01}</span>",
+    "<span class=\"fl-inline\">10^{-2.01}</span>",
+    "<span class=\"fl-inline\">1</span>"
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>What can a finite-precision inverse-square experiment establish?</p>",
+   "choices": [
+    "A bound on deviations over the tested scale range.",
+    "The exponent is exactly two to infinitely many digits.",
+    "No information unless the result differs from theory.",
+    "That spatial dimension is irrelevant."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>A flux ratio over a tenfold change in radius agrees with one to within <span class=\"fl-inline\">0.2\\%</span>, including calibration uncertainty. In the trial law <span class=\"fl-inline\">\\Phi_E\\propto r^{-\\delta}</span>, which approximate inference follows for small <span class=\"fl-inline\">\\delta</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\delta</span> must be exactly zero.",
+    "<span class=\"fl-inline\">|\\delta|\\lesssim2\\times10^{-5}</span>",
+    "The measurement imposes no restriction on <span class=\"fl-inline\">\\delta</span>.",
+    "<span class=\"fl-inline\">|\\delta|\\lesssim8.7\\times10^{-4}</span>"
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>At a smooth conducting surface in electrostatic equilibrium in vacuum, what is the outward electrostatic pressure for surface charge density <span class=\"fl-inline\">\\sigma</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">p=\\sigma^2/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">p=\\sigma^2/(2\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">p=\\sigma/(2\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">p=\\epsilon_0/\\sigma^2</span>"
+   ],
+   "section": "9"
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>A conducting patch has density <span class=\"fl-inline\">\\sigma</span> with <span class=\"fl-inline\">\\sigma^2/\\epsilon_0=4.0\\,\\mathrm{Pa}</span>. Its density doubles. What is its new outward pressure?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">8.0\\,\\mathrm{Pa}</span>",
+    "<span class=\"fl-inline\">16\\,\\mathrm{Pa}</span>",
+    "<span class=\"fl-inline\">4.0\\,\\mathrm{Pa}</span>",
+    "<span class=\"fl-inline\">2.0\\,\\mathrm{Pa}</span>"
+   ],
+   "section": "9"
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>Why are fields often large near a sharp conductor point?</p>",
+   "choices": [
+    "Equipotential geometry requires concentrated surface charge and a large normal gradient.",
+    "The conductor interior field grows with curvature.",
+    "Charge loses conservation at sharp points.",
+    "Potential becomes discontinuous across the metal."
+   ],
+   "section": "9"
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Two conducting spheres of radii <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">3R</span> are far apart and joined by a thin wire at a common nonzero potential. Neglect mutual distortion and the wire's field. Which prediction follows?</p>",
+   "choices": [
+    "The field in the smaller sphere's metal is three times as large.",
+    "The two exterior surface fields are equal.",
+    "The exterior field at the smaller sphere is three times as large.",
+    "The exterior field at the larger sphere is three times as large."
+   ],
+   "section": "9"
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>What field exists in an empty closed cavity within an equilibrium conductor with no internal electrode?</p>",
+   "choices": [
+    "A uniform copy of any external field.",
+    "Zero, by the equipotential boundary and uniqueness.",
+    "An inverse-square field from the nearest surface charge.",
+    "An arbitrary divergence-free field."
+   ],
+   "section": "10"
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>A closed empty cavity lies inside a conductor held at <span class=\"fl-inline\">+12\\,\\mathrm V</span> relative to a reference. Nearby external electrodes produce a static field outside. What can an ideal probe at the cavity center measure?</p>",
+   "choices": [
+    "Zero potential and the applied field",
+    "A potential depending on cavity shape and a uniform nonzero field",
+    "<span class=\"fl-inline\">+12\\,\\mathrm V</span> and zero electric field",
+    "Zero potential and zero electric field"
+   ],
+   "section": "10"
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>A charge <span class=\"fl-inline\">q</span> sits inside a closed cavity without touching its wall. The surrounding conductor is in electrostatic equilibrium. What net charge is induced on the inner surface?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">+q</span>",
+    "<span class=\"fl-inline\">-q</span>",
+    "Zero for every conductor.",
+    "<span class=\"fl-inline\">-q/2</span>"
+   ],
+   "section": "10"
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>A <span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span> charge is held off center in a spherical cavity of a conductor. Which description of the induced inner charge is correct?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">-3.0\\,\\mathrm{nC}</span> with nonuniform density",
+    "<span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span> with nonuniform density",
+    "<span class=\"fl-inline\">-3.0\\,\\mathrm{nC}</span> with uniform density",
+    "Zero net charge with uniform density"
+   ],
+   "section": "10"
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>If a charge <span class=\"fl-inline\">q</span> is put inside the only cavity of an isolated neutral conductor without touching it, what net charge appears on the outside?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">-q</span>",
+    "Zero.",
+    "<span class=\"fl-inline\">+q</span>",
+    "<span class=\"fl-inline\">+2q</span>"
+   ],
+   "section": "10"
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>An isolated conductor carries net charge <span class=\"fl-inline\">Q</span> before a separate charge <span class=\"fl-inline\">q</span> is suspended in its only cavity. No charge is transferred to the metal. What is the net charge on the outer surface?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">-q</span>",
+    "<span class=\"fl-inline\">Q-q</span>",
+    "<span class=\"fl-inline\">Q</span>",
+    "<span class=\"fl-inline\">Q+q</span>"
+   ],
+   "section": "10"
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Field-equation completeness: analytic model",
+   "prompt": "<p>In a bounded simply connected laboratory region two smooth candidate electric fields have the same specified charge density.</p><p><b>(a) (3 points)</b> Subtract their source equations. What further differential condition should both static fields satisfy?</p><p><b>(b) (3 points)</b> Give one divergence-free addition with nonzero circulation and a second that also has zero curl.</p><p><b>(c) (3 points)</b> Suppose the potential is prescribed everywhere on the closed boundary. Prove two electrostatic solutions with those same data must agree.</p><p><b>(d) (3 points)</b> Show explicitly which boundary measurement would exclude a nonzero uniform addition along <span class=\"fl-inline\">x</span>. What ambiguity remains if only the common potential reference changes?</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Field-equation completeness: experimental audit",
+   "prompt": "<p>Two electrode settings in a box are predicted to differ by a uniform field <span class=\"fl-inline\">E_0\\hat{\\mathbf x}</span> with unchanged interior charge density.</p><p><b>(a) (3 points)</b> Design a differential field and voltage measurement.</p><p><b>(b) (3 points)</b> Predict a graph of the change in potential versus <span class=\"fl-inline\">x</span>, including slope, intercept and zero-field limit. What happens to closed-surface flux?</p><p><b>(c) (3 points)</b> How can a reference shift and a circulating contamination be distinguished experimentally?</p><p><b>(d) (3 points)</b> Restore the original potential on every wall without changing the enclosed sources. Predict the residual field and explain the need to check the whole boundary.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 15,
+   "title": "Equilibrium and stability: analytic model",
+   "prompt": "<p>A charged bead has a force-free point near electrodes. In coordinates centered there the total potential energy is <span class=\"fl-inline\">U=U_0+a(x^2+y^2-2z^2)</span> with <span class=\"fl-inline\">a&gt;0</span>.</p><p><b>(a) (3 points)</b> Give the equilibrium condition accounting for other conservative forces and possible constraints.</p><p><b>(b) (3 points)</b> Derive the force components and classify the energy curvature along each axis.</p><p><b>(c) (3 points)</b> Decide whether the point is stable in space and on a frictionless straight track along <span class=\"fl-inline\">x</span>.</p><p><b>(d) (3 points)</b> Displace the free bead independently along each axis. Predict the force directions and explain the limitation of a second-derivative test when a curvature vanishes.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Equilibrium and stability: experimental audit",
+   "prompt": "<p>A small bead near electrodes has zero measured force at the origin. A team wants to test local stability using displacements of both signs.</p><p><b>(a) (3 points)</b> Describe a controlled release and measurement protocol.</p><p><b>(b) (3 points)</b> Predict the force versus displacement plot along a principal axis and give a centered estimate of the energy curvature.</p><p><b>(c) (3 points)</b> How can a constant stray force and a mechanical constraint mislead the experiment? Give checks for both.</p><p><b>(d) (3 points)</b> Two principal directions have positive energy curvatures <span class=\"fl-inline\">k</span> and <span class=\"fl-inline\">2k</span>. In empty space with only static electric forces, what should the third curvature be? Predict the release on that axis.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Conductor boundary: analytic model",
+   "prompt": "<p>A shaped metal electrode is in electrostatic equilibrium with vacuum outside. On a smooth patch the signed surface charge density is <span class=\"fl-inline\">\\sigma</span>. Take <span class=\"fl-inline\">\\hat{\\mathbf n}</span> from the metal toward vacuum.</p><p><b>(a) (3 points)</b> Explain the interior field and the potential along the surface.</p><p><b>(b) (3 points)</b> Use a thin Gaussian pillbox to find the outward normal field just outside.</p><p><b>(c) (3 points)</b> Use an electrostatic loop to find the tangential component and give the total exterior vector, including its direction for negative <span class=\"fl-inline\">\\sigma</span>.</p><p><b>(d) (3 points)</b> Discuss the scale of both constructions near a sharp edge. What fails at an ideal corner?</p>",
+   "section": "9"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Conductor boundary: experimental audit",
+   "prompt": "<p>A team tests <span class=\"fl-inline\">E_n</span> and <span class=\"fl-inline\">E_t</span> just outside a curved electrode using a field probe and independent surface-density data.</p><p><b>(a) (3 points)</b> Describe how to approximate the limiting fields and obtain several values of <span class=\"fl-inline\">\\sigma</span>.</p><p><b>(b) (3 points)</b> Predict the two graphs against <span class=\"fl-inline\">\\sigma</span>, including their slopes and intercepts.</p><p><b>(c) (3 points)</b> Diagnose a tilted field probe and a sensor footprint too wide for the patch. Give a test for each.</p><p><b>(d) (3 points)</b> Compare a gently curved patch with points approaching a rounded edge. What should happen as resolution improves? What can be inferred at an ideal corner?</p>",
+   "section": "9"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Classical atomic stability: analytic model",
+   "prompt": "<p>A designer proposes trapping a classical point charge at a strict potential-energy minimum in empty space using only fixed electrodes.</p><p><b>(a) (3 points)</b> State the assumptions and derive Laplace's equation for the external potential.</p><p><b>(b) (3 points)</b> At a force-free point relate the principal curvatures of the energy and classify the case where at least one is nonzero.</p><p><b>(c) (3 points)</b> Show that a strict extremum is also impossible when the quadratic terms all vanish, using the mean of <span class=\"fl-inline\">\\phi</span> over a small sphere.</p><p><b>(d) (3 points)</b> Explain why time-dependent confinement and a quantum bound state require different analyses.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Classical atomic stability: experimental audit",
+   "prompt": "<p>A team reports a voltage minimum from a horizontal scan near a proposed electrostatic trap. It can also measure on spheres around the proposed center.</p><p><b>(a) (3 points)</b> Specify a three-dimensional measurement protocol and the conditions required for a charge-free test.</p><p><b>(b) (3 points)</b> Define an area-weighted voltage residual and graph its ideal value against radius. Predict the sign for a strict minimum.</p><p><b>(c) (3 points)</b> Explain how a planar scan and unequal angular sampling could produce misleading evidence.</p><p><b>(d) (3 points)</b> Introduce an alternating electrode drive. What additional observation would test dynamic stability, and why is the original static inference insufficient?</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Infinite line: analytic model",
+   "prompt": "<p>A long wire in vacuum carries uniform positive line charge density <span class=\"fl-inline\">\\lambda</span>. Work near its middle and neglect the wire radius.</p><p><b>(a) (3 points)</b> Use the symmetries of the infinite-line approximation to determine the field direction and allowed coordinate dependence.</p><p><b>(b) (3 points)</b> Integrate over a coaxial cylinder of length <span class=\"fl-inline\">L</span> and radius <span class=\"fl-inline\">s</span> to determine the field.</p><p><b>(c) (3 points)</b> Find <span class=\"fl-inline\">\\phi(2s)-\\phi(s)</span> and compare the field ratio at these radii with a point-source prediction.</p><p><b>(d) (3 points)</b> Explain the finite-length restriction and the failure of a zero potential at infinity in the ideal model.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Infinite line: experimental audit",
+   "prompt": "<p>A team measures the field of a long charged wire and wants to distinguish inverse-distance from inverse-square behavior.</p><p><b>(a) (3 points)</b> Describe the position reference, controls and useful distance range.</p><p><b>(b) (3 points)</b> Give a linear plot for a positive line charge and a paired-distance test against a point source.</p><p><b>(c) (3 points)</b> Diagnose an error in the origin of distance and the effects of finite wire length.</p><p><b>(d) (3 points)</b> Design a separate potential measurement using successive doubled radii to test the inferred value of <span class=\"fl-inline\">\\lambda</span>.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Parallel sheets: analytic model",
+   "prompt": "<p>Two large parallel plates carry fixed uniform surface charge densities <span class=\"fl-inline\">+\\sigma</span> at <span class=\"fl-inline\">z=0</span> and <span class=\"fl-inline\">-\\sigma</span> at <span class=\"fl-inline\">z=d</span>. The gap is vacuum. Neglect edges initially.</p><p><b>(a) (3 points)</b> Derive the field magnitude of one isolated sheet using a pillbox.</p><p><b>(b) (3 points)</b> Superpose the fields for <span class=\"fl-inline\">z&lt;0</span>, <span class=\"fl-inline\">0&lt;z&lt;d</span> and <span class=\"fl-inline\">z&gt;d</span>.</p><p><b>(c) (3 points)</b> Find the signed potential difference <span class=\"fl-inline\">\\phi(d)-\\phi(0)</span>. What happens when the gap doubles at fixed <span class=\"fl-inline\">\\sigma</span>?</p><p><b>(d) (3 points)</b> State the geometric limit and explain what changes near the edge of a finite pair.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Parallel sheets: experimental audit",
+   "prompt": "<p>A team varies the separation <span class=\"fl-inline\">d</span> of oppositely charged plates of width <span class=\"fl-inline\">W</span> and measures the central field, voltage and exterior field.</p><p><b>(a) (3 points)</b> Describe a test at fixed equal charge magnitudes per unit area.</p><p><b>(b) (3 points)</b> Predict graphs of central field and voltage against <span class=\"fl-inline\">d</span> for <span class=\"fl-inline\">d\\ll W</span>.</p><p><b>(c) (3 points)</b> If the exterior field is nonzero, distinguish unequal sheet charges from finite-edge effects using spatial measurements.</p><p><b>(d) (3 points)</b> At fixed separation change the plate width. State what should happen near the center and near the rim.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Spherical shell: analytic model",
+   "prompt": "<p>An isolated thin insulating spherical shell of radius <span class=\"fl-inline\">R</span> carries charge <span class=\"fl-inline\">Q&gt;0</span> uniformly over its surface.</p><p><b>(a) (3 points)</b> Choose a Gaussian surface, justify the field symmetry and state a reference for the potential.</p><p><b>(b) (3 points)</b> Find <span class=\"fl-inline\">E_r</span> for <span class=\"fl-inline\">r&lt;R</span> and <span class=\"fl-inline\">r&gt;R</span>.</p><p><b>(c) (3 points)</b> Calculate the interior potential and verify the normal field jump at the surface.</p><p><b>(d) (3 points)</b> Move a small amount of positive charge from the south pole region to the north pole region without changing <span class=\"fl-inline\">Q</span>. What can Gauss's law still tell you inside? Predict the change at the center.</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 18,
+   "title": "Spherical shell: experimental audit",
+   "prompt": "<p>A team probes both sides of a thin insulating spherical shell of radius <span class=\"fl-inline\">R</span> carrying uniform charge <span class=\"fl-inline\">Q&gt;0</span>. Define <span class=\"fl-inline\">V_s=Q/(4\\pi\\epsilon_0R)</span>.</p><p><b>(a) (3 points)</b> Describe a radial survey that can detect angular departures from symmetry.</p><p><b>(b) (3 points)</b> Graph <span class=\"fl-inline\">\\phi/V_s</span> and <span class=\"fl-inline\">E_rR/V_s</span> versus <span class=\"fl-inline\">r/R</span>, including one-sided limits at the shell.</p><p><b>(c) (3 points)</b> Explain how a wrong voltage reference and finite spatial resolution affect these curves differently.</p><p><b>(d) (3 points)</b> Move a small charge <span class=\"fl-inline\">\\Delta q</span> between opposite pole patches. Predict the leading change of the field at the center and a flux measurement that stays unchanged.</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Inverse-square null test: analytic model",
+   "prompt": "<p>A precision apparatus compares radial electric flux at <span class=\"fl-inline\">R</span> and <span class=\"fl-inline\">2R</span> outside a spherical source. Model the field magnitude by a power law of exponent <span class=\"fl-inline\">-(2+\\delta)</span> without assuming Gauss's law.</p><p><b>(a) (3 points)</b> Normalize the trial field at <span class=\"fl-inline\">R</span>.</p><p><b>(b) (3 points)</b> Derive <span class=\"fl-inline\">\\Phi(2R)/\\Phi(R)</span> and solve for <span class=\"fl-inline\">\\delta</span>.</p><p><b>(c) (3 points)</b> Suppose the ratio agrees with one to within <span class=\"fl-inline\">0.001</span> including systematic errors. Estimate the allowed range for small <span class=\"fl-inline\">\\delta</span> and interpret the sign of a ratio below one.</p><p><b>(d) (3 points)</b> Show how measurements at several radius ratios could distinguish a power-law deviation from a constant error in the measured log ratio.</p>",
+   "section": "8"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Inverse-square null test: experimental audit",
+   "prompt": "<p>Two measurement channels compare fluxes through concentric spheres at radii <span class=\"fl-inline\">R,sR</span>. A channel mismatch may multiply every measured ratio by a fixed factor <span class=\"fl-inline\">G&gt;0</span>.</p><p><b>(a) (3 points)</b> Describe the geometry, flux measurements and controls for drift or leakage.</p><p><b>(b) (3 points)</b> For <span class=\"fl-inline\">E\\propto r^{-(2+\\delta)}</span>, predict a linear graph that determines both <span class=\"fl-inline\">G</span> and <span class=\"fl-inline\">\\delta</span>.</p><p><b>(c) (3 points)</b> Describe a sensor-swap test and explain how using the wrong spherical area could mimic a deviation.</p><p><b>(d) (3 points)</b> Use measurements at <span class=\"fl-inline\">s=2</span> and <span class=\"fl-inline\">s=4</span> to estimate <span class=\"fl-inline\">\\delta</span> without knowing <span class=\"fl-inline\">G</span>. What observation supports the inverse-square law?</p>",
+   "section": "8"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Conductor pressure: analytic model",
+   "prompt": "<p>A smooth metal electrode in vacuum has local charge density <span class=\"fl-inline\">\\sigma</span>. A small charged patch experiences electrostatic pressure.</p><p><b>(a) (3 points)</b> State the two limiting fields and the outward normal convention.</p><p><b>(b) (3 points)</b> Derive the force per area by removing the field of the patch itself.</p><p><b>(c) (3 points)</b> Express the pressure in terms of <span class=\"fl-inline\">E_{\\rm out}</span> and compare two patches on the same conductor where the second has three times the exterior field magnitude.</p><p><b>(d) (3 points)</b> Reverse all source charges and check the force direction. Discuss the local approximation near a tip.</p>",
+   "section": "9"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 19,
+   "title": "Conductor pressure: experimental audit",
+   "prompt": "<p>A team can measure the local normal force on small parts of a curved conductor and map the exterior potential. It wants to test electrostatic pressure at fixed geometry.</p><p><b>(a) (3 points)</b> Specify field, area and mechanical measurements and a baseline control.</p><p><b>(b) (3 points)</b> Choose axes for a straight-line test, with slope, intercept and units.</p><p><b>(c) (3 points)</b> Diagnose a force offset and a prediction made with the full exterior field acting on the patch charge.</p><p><b>(d) (3 points)</b> Compare a rounded tip and a flatter patch at common conductor potential when their field magnitudes are in the ratio <span class=\"fl-inline\">2:1</span>. Repeat after reversing voltage polarity.</p>",
+   "section": "9"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Cavity shielding: analytic model",
+   "prompt": "<p>A closed empty cavity is cut into an isolated conductor of net charge <span class=\"fl-inline\">Q</span>. External point charges are stationary.</p><p><b>(a) (3 points)</b> Specify the field equation and boundary data in the cavity.</p><p><b>(b) (3 points)</b> Use uniqueness to determine the field throughout it without assuming a spherical wall.</p><p><b>(c) (3 points)</b> Move an exterior charge and allow equilibrium to return. Which potentials, fields and surface charges can change?</p><p><b>(d) (3 points)</b> Suspend a separate charge <span class=\"fl-inline\">q</span> inside the cavity without touching the metal. Find the net inner and outer surface charges. Which step of the empty-cavity proof fails?</p>",
+   "section": "10"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Cavity shielding: experimental audit",
+   "prompt": "<p>A team tests shielding in a closed cavity of an initially neutral isolated conductor. External electrodes set a variable static field.</p><p><b>(a) (3 points)</b> Design a measurement of an internal voltage difference with a separate exterior control.</p><p><b>(b) (3 points)</b> Predict the internal reading versus external field, and distinguish it from a reading referenced to ground.</p><p><b>(c) (3 points)</b> Describe two causes of a false interior signal and how to diagnose them.</p><p><b>(d) (3 points)</b> Hold the external geometry fixed and add a known internal charge without transferring charge to the conductor. Predict the induced totals and describe a test of the field in the metal.</p>",
+   "section": "10"
+  }
+ ]
+});

@@ -1,0 +1,744 @@
+Feynman.add('3-02', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>A detector registers one electron at a point, although the incoming preparation has a spatially extended complex plane-wave amplitude. Which statement joins the wave and particle descriptions?</p>",
+   "choices": [
+    "Each trial deposits a continuous fraction of an electron’s charge in every illuminated region.",
+    "A localized click proves that the incoming state had an exact position.",
+    "Repeated localized clicks sample a probability density, with phase affecting interference.",
+    "All phases can be discarded before any waves are combined."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>Using the chapter’s convention <span class=\"fl-inline\">\\psi=Ae^{i(\\omega t-\\mathbf k\\cdot\\mathbf r)}</span>, which relations connect the positive frequency and wave vector to energy and momentum?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">E=h\\omega,\\ \\mathbf p=h\\mathbf k</span>",
+    "<span class=\"fl-inline\">E=\\hbar\\omega,\\ \\mathbf p=-\\hbar\\mathbf k</span>",
+    "<span class=\"fl-inline\">E=\\hbar|\\mathbf k|,\\ |\\mathbf p|=\\hbar\\omega</span>",
+    "<span class=\"fl-inline\">E=\\hbar\\omega,\\ \\mathbf p=\\hbar\\mathbf k</span>"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>A single plane wave has constant absolute square. Which construction is required to obtain a localized preparation while retaining phase evolution?</p>",
+   "choices": [
+    "Increase the constant magnitude of a single plane wave.",
+    "Multiply a plane wave by one constant phase.",
+    "Use two exact plane waves to produce an isolated finite-norm peak on the infinite line.",
+    "Combine a square-integrable band of wave numbers with controlled phases."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-04",
+   "page": 5,
+   "prompt": "<p>A student multiplies an entire plane wave by a constant phase <span class=\"fl-inline\">e^{i\\chi}</span> and predicts a count-rate change. Which calculation settles the question?</p>",
+   "choices": [
+    "Square the multiplier to give <span class=\"fl-inline\">e^{2i\\chi}</span> times the old rate.",
+    "Take the absolute square and obtain exactly the old rate.",
+    "Differentiate the common phase to get an extra momentum <span class=\"fl-inline\">\\hbar\\chi</span>.",
+    "Treat <span class=\"fl-inline\">\\chi</span> as a relative phase applied to only half of the beam."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Two packets have the same mean momentum. Packet B has half the position standard deviation of packet A. What follows from the uncertainty inequality alone?</p>",
+   "choices": [
+    "The mean momentum of B doubles.",
+    "The actual momentum width of B must be half that of A.",
+    "Their momentum distributions must be identical.",
+    "The lower bound on B’s momentum standard deviation is twice the corresponding bound for A."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>For a normalized wave-number amplitude <span class=\"fl-inline\">a(k)</span> define <span class=\"fl-inline\">F[g](x)=(2\\pi)^{-1/2}\\int g(k)e^{-ikx}\\,dk</span>. Which formula pair gives the position amplitude and sharp momentum uncertainty bound?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\psi=F[a]</span>, <span class=\"fl-inline\">\\Delta x\\,\\Delta p\\ge\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\psi=F[|a|^2]</span>, <span class=\"fl-inline\">\\Delta x\\,\\Delta p\\ge\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\psi=|F[a]|^2</span>, <span class=\"fl-inline\">\\Delta x\\,\\Delta p\\ge h</span>",
+    "<span class=\"fl-inline\">\\psi=F[a]</span>, <span class=\"fl-inline\">\\Delta x\\,\\Delta p=\\hbar/2</span> for every packet"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-07",
+   "page": 6,
+   "prompt": "<p>Which phase argument explains why a narrow spatial packet needs a broad range of wave numbers?</p>",
+   "choices": [
+    "Nearby wave numbers slip out of phase only over long distances, so rapid cancellation requires a wider range.",
+    "A single high wave number gives a sharp maximum of its absolute square.",
+    "All components must remain in phase at every position.",
+    "The packet width depends only on the mean wave number."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-08",
+   "page": 6,
+   "prompt": "<p>An unchirped Gaussian has <span class=\"fl-inline\">\\sigma_x\\sigma_k=1/2</span>. Which independent conversion checks the corresponding momentum product?</p>",
+   "choices": [
+    "Set <span class=\"fl-inline\">\\sigma_p=h\\sigma_k</span>, giving <span class=\"fl-inline\">h/2</span>.",
+    "Use <span class=\"fl-inline\">\\sigma_p=\\hbar\\sigma_k</span>, giving <span class=\"fl-inline\">\\hbar/2</span>.",
+    "Identify <span class=\"fl-inline\">\\sigma_p</span> with <span class=\"fl-inline\">\\bar p</span> and multiply by <span class=\"fl-inline\">\\sigma_x</span>.",
+    "Square the width product to obtain a lower bound of <span class=\"fl-inline\">1/4</span> in momentum units."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-09",
+   "page": 6,
+   "prompt": "<p>Single neutrons strike a detector at sharp angles after passing through a crystal. Why can a discrete count distribution contain narrow Bragg peaks?</p>",
+   "choices": [
+    "Each neutron deposits a fraction of its mass at every allowed angle.",
+    "The peaks come from collisions between different neutrons inside the crystal.",
+    "Each plane scatters independently and only positive intensities add.",
+    "Coherent scattering amplitudes reinforce in selected directions, sampled by separate particle counts."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-10",
+   "page": 7,
+   "prompt": "<p>Parallel planes are separated by <span class=\"fl-inline\">d</span>. With <span class=\"fl-inline\">\\theta</span> measured from the planes, which condition selects constructive diffraction of wavelength <span class=\"fl-inline\">\\lambda</span> in positive order <span class=\"fl-inline\">n</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">2d\\sin\\theta=n\\lambda</span>",
+    "<span class=\"fl-inline\">d\\sin\\theta=n\\lambda</span>",
+    "<span class=\"fl-inline\">2d\\cos\\theta=n\\lambda</span>",
+    "<span class=\"fl-inline\">2d\\sin\\theta=(n-\\tfrac12)\\lambda</span>"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-11",
+   "page": 7,
+   "prompt": "<p>Amplitudes from many lattice planes differ by a fixed phase increment. Which summation argument explains peak sharpening with increasing illuminated planes?</p>",
+   "choices": [
+    "Sum <span class=\"fl-inline\">N</span> independent intensities to obtain a phase-dependent width.",
+    "Replace all phases by their mean before adding.",
+    "Square a single-plane amplitude and multiply by <span class=\"fl-inline\">N^2</span> at every angle.",
+    "Sum the geometric sequence of amplitudes and locate its first zeros."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-12",
+   "page": 7,
+   "prompt": "<p>A crystal in uniform plane-wave illumination is translated by <span class=\"fl-inline\">\\mathbf r_0</span> without rotation. For site phases <span class=\"fl-inline\">e^{-i\\mathbf q\\cdot\\mathbf r_j}</span>, what happens to its isolated far-field scattering pattern?</p>",
+   "choices": [
+    "A common phase multiplies the amplitude at each <span class=\"fl-inline\">\\mathbf q</span>, leaving the intensity unchanged.",
+    "Every interplane spacing increases.",
+    "The Bragg angles shift by a constant angular offset.",
+    "The relative phase between successive planes becomes random."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>An electron is squeezed closer to a proton. Its Coulomb energy falls, but its localization kinetic energy rises faster. What stabilizing conclusion follows?</p>",
+   "choices": [
+    "The competing terms give a stable energy scale at finite radius.",
+    "The energy falls without bound as the radius tends to zero.",
+    "The nucleus provides a rigid wall at the atomic radius.",
+    "The only stable state has the electron infinitely far from the proton."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>Put <span class=\"fl-inline\">K=e^2/(4\\pi\\epsilon_0)&gt;0</span> and let <span class=\"fl-inline\">a</span> be the electron localization scale near a proton. Which estimate produces the Bohr radius when minimized?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">-\\hbar^2/(2ma^2)-K/a</span>",
+    "<span class=\"fl-inline\">\\hbar^2/(2ma^2)+K/a</span>",
+    "<span class=\"fl-inline\">\\hbar^2/(2ma^2)-K/a</span>",
+    "<span class=\"fl-inline\">-\\hbar^2/(2ma^2)+K/a</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-15",
+   "page": 8,
+   "prompt": "<p>For <span class=\"fl-inline\">E(a)=\\hbar^2/(2ma^2)-K/a</span> with <span class=\"fl-inline\">K&gt;0</span> and <span class=\"fl-inline\">a&gt;0</span>, what identifies the stable stationary length?</p>",
+   "choices": [
+    "Require <span class=\"fl-inline\">E(a)=0</span>.",
+    "Equate the kinetic energy to the magnitude of the potential energy.",
+    "Solve <span class=\"fl-inline\">E'(a)=0</span> and check that <span class=\"fl-inline\">E''(a)&gt;0</span>.",
+    "Minimize the potential term in isolation."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-16",
+   "page": 8,
+   "prompt": "<p>At the minimum of the Coulomb estimate <span class=\"fl-inline\">E=T+V</span> with <span class=\"fl-inline\">T\\propto a^{-2}</span> and <span class=\"fl-inline\">V\\propto-a^{-1}</span>, which relation gives the negative total energy?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">T=-V</span>",
+    "<span class=\"fl-inline\">T=-2V</span>",
+    "<span class=\"fl-inline\">2T=V</span>",
+    "<span class=\"fl-inline\">2T=-V</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>A bound state has time-dependent phase but a time-independent probability density. Which interpretation of an energy level is consistent with both facts?</p>",
+   "choices": [
+    "A stationary density requires zero energy.",
+    "An energy eigenvalue fixes the rate of a common phase while fixed-basis probabilities stay constant.",
+    "The density must oscillate at the same frequency as the complex amplitude.",
+    "A stationary state cannot satisfy a time-dependent wave equation."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>Define <span class=\"fl-inline\">\\omega_{fi}</span> using final minus initial energy. Which pairing correctly describes emission of one photon from a transition with <span class=\"fl-inline\">E_i&gt;E_f</span>, neglecting recoil?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\omega_{fi}=(E_f-E_i)/\\hbar</span>, <span class=\"fl-inline\">\\omega_\\gamma=-\\omega_{fi}</span>",
+    "<span class=\"fl-inline\">\\omega_{fi}=(E_i-E_f)/\\hbar</span>, <span class=\"fl-inline\">\\omega_\\gamma=\\omega_{fi}</span>",
+    "<span class=\"fl-inline\">\\omega_{fi}=(E_f-E_i)/\\hbar</span>, <span class=\"fl-inline\">\\omega_\\gamma=\\omega_{fi}</span>",
+    "<span class=\"fl-inline\">\\omega_{fi}=(E_i+E_f)/\\hbar</span>, <span class=\"fl-inline\">\\omega_\\gamma=\\omega_{fi}</span>"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>In a one-dimensional infinite square well, why are the stationary energies discrete while the density of a single eigenstate is independent of time?</p>",
+   "choices": [
+    "The particle must remain at one fixed position for each energy.",
+    "The walls select allowed spatial modes and each energy eigenstate acquires a common phase.",
+    "The time phase is fixed to one at every instant.",
+    "Squaring any superposition removes all differences of energy."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-20",
+   "page": 9,
+   "prompt": "<p>An atom falls from <span class=\"fl-inline\">5.0\\,\\mathrm{eV}</span> to <span class=\"fl-inline\">2.0\\,\\mathrm{eV}</span>. Neglect recoil and use <span class=\"fl-inline\">\\omega_{fi}=(E_f-E_i)/\\hbar</span>. Which pair gives <span class=\"fl-inline\">(\\hbar\\omega_{fi},E_\\gamma)</span> in electronvolts?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">(+3.0,+3.0)</span>",
+    "<span class=\"fl-inline\">(-3.0,+3.0)</span>",
+    "<span class=\"fl-inline\">(-3.0,-3.0)</span>",
+    "<span class=\"fl-inline\">(-7.0,+7.0)</span>"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>Two apparatus choices reveal interference or path information for the same source. Which philosophical conclusion remains closest to the operational evidence?</p>",
+   "choices": [
+    "Path information and full interference must always coexist in the same unsorted data.",
+    "Observers can choose the individual detector outcomes by reading the controls.",
+    "The source alone fixes every measured distribution independently of the apparatus.",
+    "A specified preparation and measurement give reproducible statistical predictions."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>For a normalized pure preparation <span class=\"fl-inline\">|\\psi\\rangle</span> and an exhaustive projective measurement in an orthonormal basis <span class=\"fl-inline\">|a\\rangle</span>, which expression predicts the probability of outcome <span class=\"fl-inline\">a</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">|\\langle a|\\psi\\rangle|^2</span>",
+    "<span class=\"fl-inline\">\\langle a|\\psi\\rangle</span>",
+    "<span class=\"fl-inline\">\\operatorname{Re}\\langle a|\\psi\\rangle</span>",
+    "<span class=\"fl-inline\">|\\langle a|\\psi\\rangle|</span> for all states"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>With unchanged individual route amplitudes, the both-open distribution contradicts the sum of two exclusive route contributions. What conclusion is supported by this observation?</p>",
+   "choices": [
+    "Every description with any unobserved variable is excluded by this observation alone.",
+    "The tested exclusive-path mixture fails for the unmarked coherent experiment.",
+    "A route measurement would necessarily leave the pattern unchanged.",
+    "Ordinary probability addition fails even for different recorded detector bins."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-24",
+   "page": 11,
+   "prompt": "<p>A chaotic classical pendulum and an ideal quantum measurement are both hard to predict event by event. Which check distinguishes practical classical uncertainty from quantum outcome probabilities?</p>",
+   "choices": [
+    "Test whether the complete model state gives a unique outcome or a nontrivial distribution for the specified measurement.",
+    "Test only whether a histogram sums to one.",
+    "Look for any sensitivity to the settings of the apparatus.",
+    "Check whether a sequence of outcomes looks irregular."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>The chapter writes a plane wave as <span class=\"fl-inline\">Ae^{i(\\omega t-kx)}</span>. For <span class=\"fl-inline\">\\psi=Ae^{i(6t/\\tau-2x/\\ell)}</span> with <span class=\"fl-inline\">\\tau,\\ell&gt;0</span>, what energy and momentum are assigned?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">E=6\\hbar/\\tau,\\ p=2\\hbar/\\ell</span>",
+    "<span class=\"fl-inline\">E=6\\hbar/\\tau,\\ p=-2\\hbar/\\ell</span>",
+    "<span class=\"fl-inline\">E=6h/\\tau,\\ p=2h/\\ell</span>",
+    "<span class=\"fl-inline\">E=2\\hbar/\\tau,\\ p=6\\hbar/\\ell</span>"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>A free particle’s momentum becomes comparable with <span class=\"fl-inline\">mc</span>. What must be revised in a plane-wave treatment that uses <span class=\"fl-inline\">p^2/(2m)</span> for kinetic energy?</p>",
+   "choices": [
+    "Abandon every complex amplitude.",
+    "Replace <span class=\"fl-inline\">p=\\hbar k</span> by <span class=\"fl-inline\">p=hk</span> at high momentum.",
+    "Use relativistic dispersion while retaining the plane-wave phase relations.",
+    "Keep the quadratic kinetic energy and merely add a constant rest energy at all momenta."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>For a free plane wave with nonzero <span class=\"fl-inline\">k</span>, reverse the sign of <span class=\"fl-inline\">k</span> and keep <span class=\"fl-inline\">|A|</span> unchanged. What happens to the momentum and position density?</p>",
+   "choices": [
+    "Both reverse sign.",
+    "Momentum reverses and the uniform density is unchanged.",
+    "Momentum is unchanged because the density is unchanged.",
+    "The position density becomes a standing wave."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-28",
+   "page": 12,
+   "prompt": "<p>A neutron interferometer recombines two coherent free-propagation routes at one output without leaving a route record. How is the output probability calculated?</p>",
+   "choices": [
+    "Add the route probabilities with no cross term.",
+    "Multiply the amplitudes for the two alternative routes.",
+    "Add only their absolute values.",
+    "Add the complex amplitudes and take the absolute square of their sum."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-29",
+   "page": 12,
+   "prompt": "<p>Which statement gives the detection meaning of <span class=\"fl-inline\">|\\psi(\\mathbf r)|^2</span> for one particle in a normalized state?</p>",
+   "choices": [
+    "Its integral over a region predicts the fraction of detections there in repeated trials.",
+    "It is the fraction of the particle’s mass measured at each point in every trial.",
+    "It specifies every relative phase in the state.",
+    "It is the point probability at each location in a continuum."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>With broad acceptance, a momentum analyzer has independent Gaussian blur of standard deviation 3 momentum units. The measured distribution has standard deviation 5. What intrinsic width follows?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">2</span>",
+    "<span class=\"fl-inline\">\\sqrt{34}</span>",
+    "<span class=\"fl-inline\">4</span>",
+    "<span class=\"fl-inline\">5</span>"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>With Fourier factors <span class=\"fl-inline\">e^{-ikx}</span> and <span class=\"fl-inline\">p=\\hbar k</span>, replace <span class=\"fl-inline\">\\psi(x)</span> by <span class=\"fl-inline\">e^{-ik_0x}\\psi(x-a)</span>. How do the position and momentum statistics change?</p>",
+   "choices": [
+    "The means shift by <span class=\"fl-inline\">-a</span> and <span class=\"fl-inline\">-\\hbar k_0</span>.",
+    "The means shift by <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">\\hbar k_0</span> with both widths unchanged.",
+    "Only the position width changes.",
+    "Both means stay fixed because all phases are unobservable."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-32",
+   "page": 13,
+   "prompt": "<p>An electron aperture selects a uniformly illuminated rectangular slit. Its width is halved at fixed wavelength, with both slit widths larger than the wavelength. How does the magnitude of the transverse momentum at the first diffraction minimum change in the ideal far field?</p>",
+   "choices": [
+    "It halves.",
+    "It stays fixed.",
+    "It doubles.",
+    "It quadruples."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-33",
+   "page": 13,
+   "prompt": "<p>A claim says uncertainty is caused only by a clumsy first measurement. Which correction follows from the Fourier representation of the prepared state?</p>",
+   "choices": [
+    "An earlier position measurement is required before any momentum width can exist.",
+    "The prepared state already has linked Fourier widths, even across separately measured ensembles.",
+    "A perfectly calibrated detector removes the state’s momentum spread.",
+    "Two ideal measurements of incompatible quantities on separate copies must give zero spreads."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-34",
+   "page": 13,
+   "prompt": "<p>A real crystal has finite coherent domains and thermally moving atoms. Which effects are missing from the ideal rigid infinite lattice model?</p>",
+   "choices": [
+    "Smaller domains sharpen the principal diffraction peaks.",
+    "Thermal motion forces all plane amplitudes into phase.",
+    "Finite size broadens peaks, while thermal displacement can reduce their coherent intensity and add diffuse scattering.",
+    "Uniform translation of every atom in the crystal necessarily broadens every peak."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>A first-order Bragg peak is proposed with <span class=\"fl-inline\">\\lambda&gt;2d</span> for a plane spacing <span class=\"fl-inline\">d</span>. Which geometric check decides whether such a peak exists?</p>",
+   "choices": [
+    "Choose grazing incidence to make the path difference arbitrarily large.",
+    "Use second order to reduce the required path difference.",
+    "Compare <span class=\"fl-inline\">\\lambda</span> with the maximum path difference <span class=\"fl-inline\">2d</span> and reject the peak.",
+    "Set <span class=\"fl-inline\">\\theta=90^\\circ</span> for every wavelength above the threshold."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-36",
+   "page": 14,
+   "prompt": "<p>In a polycrystalline graphite filter, what accounts for preferential forward transmission of neutrons with <span class=\"fl-inline\">\\lambda&gt;2d_{\\max}</span> in the elastic Bragg model?</p>",
+   "choices": [
+    "Random orientation increases the maximum spacing without limit.",
+    "Every long wavelength has a high-order Bragg reflection into the forward beam.",
+    "The crystallites absorb every neutron below the threshold.",
+    "Many shorter wavelengths can be diffracted out of the beam, while the longer ones exceed every Bragg cutoff."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-37",
+   "page": 14,
+   "prompt": "<p>A detector records a neutron in a Bragg peak. What information does this event supply about the atom that scattered it?</p>",
+   "choices": [
+    "It selects the first atom along the incoming beam.",
+    "The outgoing angle labels a unique scattering atom.",
+    "The peak reflects coherent contributions from many sites and does not identify an individual atom.",
+    "Its intensity equals an incoherent sum over known scattering atoms."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-38",
+   "page": 14,
+   "prompt": "<p>Which limitation matters when applying the simple hydrogen localization estimate to a many-electron atom of high nuclear charge <span class=\"fl-inline\">Z</span>?</p>",
+   "choices": [
+    "The estimate becomes exact for all shells because the nuclear charge is large.",
+    "The binding energy can be corrected by changing only the energy zero.",
+    "All electrons move in the same unscreened Coulomb field with identical orbital sizes.",
+    "Screening, repulsion, relativistic motion and finite nuclear mass can change the prediction."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-39",
+   "page": 14,
+   "prompt": "<p>In a nonrelativistic estimate with a fixed, infinitely heavy nucleus, the orbiting particle’s mass doubles while all charges stay fixed. How does the characteristic radius change?</p>",
+   "choices": [
+    "It halves.",
+    "It doubles.",
+    "It grows by <span class=\"fl-inline\">\\sqrt2</span>.",
+    "It stays unchanged."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-40",
+   "page": 15,
+   "prompt": "<p>A quantum dot is modeled as a fixed-shape hard-wall well with constant carrier effective mass. What happens to a corresponding confinement level spacing when all its lengths are halved?</p>",
+   "choices": [
+    "It halves.",
+    "It stays fixed.",
+    "It doubles.",
+    "It quadruples."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-41",
+   "page": 15,
+   "prompt": "<p>A proposed atomic model adds a new outward force solely because position and momentum are uncertain. How does the localization estimate account for stability?</p>",
+   "choices": [
+    "A smaller radius raises the kinetic cost of momentum spread.",
+    "An extra repulsive electric charge appears near the nucleus.",
+    "The electron’s momentum variance goes to zero as the radius shrinks.",
+    "The Coulomb interaction reverses sign below one Bohr radius."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-42",
+   "page": 15,
+   "prompt": "<p>Which observation is compatible with extending the ideal stationary-level picture to an excited atom coupled to radiation and external fields?</p>",
+   "choices": [
+    "Every spectral line must remain infinitely sharp.",
+    "A shorter lifetime necessarily narrows the natural line.",
+    "External fields can change intensity but never a transition frequency.",
+    "Finite lifetime can broaden a line, and fields can shift or split it."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-43",
+   "page": 15,
+   "prompt": "<p>Every energy eigenvalue is shifted upward by the same constant. Which check predicts the change in spectral line frequencies?</p>",
+   "choices": [
+    "All angular frequencies rise by <span class=\"fl-inline\">C/\\hbar</span>.",
+    "All photon energies increase by <span class=\"fl-inline\">2C</span>.",
+    "Every level difference and spectral line frequency is unchanged.",
+    "Only transitions to the ground state shift."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-44",
+   "page": 16,
+   "prompt": "<p>Define <span class=\"fl-inline\">\\omega_{ij}=(E_i-E_j)/\\hbar</span>. Which Ritz combination test links three assigned transitions among levels 0, 1 and 3?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\omega_{30}=\\omega_{31}-\\omega_{10}</span>",
+    "<span class=\"fl-inline\">\\omega_{30}=\\omega_{31}+\\omega_{10}</span>",
+    "<span class=\"fl-inline\">\\omega_{30}=\\omega_{31}\\omega_{10}</span>",
+    "<span class=\"fl-inline\">\\omega_{30}=(\\omega_{31}+\\omega_{10})/2</span>"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-45",
+   "page": 16,
+   "prompt": "<p>In the usual Schrödinger convention, what makes a nonzero-energy eigenstate of a time-independent Hamiltonian stationary?</p>",
+   "choices": [
+    "Its phase rotates while probabilities in any fixed measurement basis remain constant.",
+    "Its ket has zero time derivative.",
+    "Its energy eigenvalue oscillates in time.",
+    "Every superposition of different energies also has constant probabilities for every observable."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-46",
+   "page": 16,
+   "prompt": "<p>Several interpretations agree on all nonrelativistic laboratory probabilities. Which limitation prevents this chapter alone from selecting one metaphysical account?</p>",
+   "choices": [
+    "Repeating an identical test indefinitely guarantees different results for the two accounts.",
+    "Identical observable predictions leave these experiments unable to distinguish the accounts.",
+    "Normalization alone selects a unique physical interpretation.",
+    "Agreement on frequencies proves that both accounts assign the same unobserved trajectory."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-47",
+   "page": 16,
+   "prompt": "<p>Two bases describe the same physical state and corresponding local measurements. What must agree, and what happens to the unsorted local probabilities if a distant party chooses a different complete measurement basis?</p>",
+   "choices": [
+    "Only the largest coefficient agrees, and the distant basis determines the local counts.",
+    "Norms and corresponding probabilities agree, and the unsorted local distribution is independent of the distant basis.",
+    "Every complex component must be identical in the two bases.",
+    "Even the local distributions conditioned on a particular distant outcome must always be identical."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-48",
+   "page": 17,
+   "prompt": "<p>In a quantum protocol the preparation stays fixed while the physical analyzer is rotated to measure another basis. How should the new probabilities be obtained?</p>",
+   "choices": [
+    "Keep every old probability because the state is unchanged.",
+    "Average the two sets of measurement outcomes before each trial.",
+    "Project the state onto the new measurement basis and use the absolute squares.",
+    "Choose a particular interpretation of unobserved trajectories before computing the probabilities."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-49",
+   "page": 17,
+   "prompt": "<p>A sealed detector records which slit an electron used. Its two record states are orthogonal and nobody reads them. What does the operational model predict?</p>",
+   "choices": [
+    "Full fringes persist until someone reads the detector.",
+    "Human attention alone sets the phase difference.",
+    "The physical record suppresses unsorted interference even when unread.",
+    "Every detector interaction eliminates interference even if its record states are identical."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-50",
+   "page": 17,
+   "prompt": "<p>The plane-wave convention changes from <span class=\"fl-inline\">e^{i(\\omega t-kx)}</span> to <span class=\"fl-inline\">e^{i(kx-\\omega t)}</span> with the corresponding amplitudes and operator conventions changed consistently. Does this change the predictions?</p>",
+   "choices": [
+    "Yes, it reverses every physical momentum.",
+    "No, the convention leaves observable probabilities unchanged.",
+    "Yes, the norm acquires a negative sign.",
+    "Only the interference terms must reverse sign."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "FRQ-01",
+   "page": 18,
+   "title": "Plane-wave phase and generators",
+   "prompt": "<p>Use the one-dimensional free amplitude <span class=\"fl-inline\">\\psi(x,t)=Ae^{i(\\omega t-kx)}</span> in the chapter’s plane-wave convention.</p><p><b>(a) (3 points)</b> Identify the temporal and spatial phase rates in <i>Ae<sup>i(ω t-kx)</sup></i> and connect them to the generators of translations.</p><p><b>(b) (3 points)</b> Calculate the phase change under independent shifts <i>Δ t</i> and <i>Δ x</i>, then rewrite it using <i>E</i>, <i>p</i>, and ℏ.</p><p><b>(c) (3 points)</b> Check that the exponent is dimensionless and prove that adding one constant phase to the whole amplitude leaves position probability unchanged.</p><p><b>(d) (3 points)</b> Reverse <i>k</i> and then generalize the phase to three dimensions. State the resulting momentum vector and what happens to the uniform plane-wave density.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 18,
+   "title": "Two-wave beat and the need for a localized packet",
+   "prompt": "<p>Two equal ideal plane waves extend over all space and have wave numbers <i>k<sub>0</sub>-Δ k/2</i> and <i>k<sub>0</sub>+Δ k/2</i>. Their angular frequencies are <i>ω<sub>-</sub></i> and <i>ω<sub>+</sub></i>.</p><p><b>(a) (3 points)</b> Superpose the waves and separate carrier and modulation. At fixed time, give the spatial period of the signed modulation and the period of its squared magnitude.</p><p><b>(b) (3 points)</b> Explain from normalization and asymptotic behavior why this two-component state is a periodic beat rather than a localized wave packet. State what kind of spectrum is needed for localization.</p><p><b>(c) (3 points)</b> Let <i>Δω=ω<sub>+</sub>-ω<sub>-</sub></i>. Derive the speed of a fixed modulation maximum and connect the finite-difference result to group velocity.</p><p><b>(d) (3 points)</b> Replace the two lines by a narrow continuous spectrum of width <i>σ<sub>k</sub></i>. Predict the localization scale and explain how dispersion can change the envelope in time.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 18,
+   "title": "Unchirped Gaussian Fourier pair",
+   "prompt": "<p>At <i>t=0</i>, a normalized one-dimensional state has Gaussian probability density with position standard deviation <i>σ<sub>x</sub></i>. Its phase is at most linear, <span class=\"fl-inline\">e^{-ik_0 x}</span>; there is no quadratic phase chirp.</p><p><b>(a) (3 points)</b> Write a normalized amplitude consistent with the stated probability width and identify the mean position and mean wave number.</p><p><b>(b) (3 points)</b> Fourier transform the unchirped amplitude, determine <i>σ<sub>k</sub></i> and <i>σ<sub>p</sub></i>, and evaluate <i>σ<sub>x</sub>σ<sub>p</sub></i>.</p><p><b>(c) (3 points)</b> Explain why the absence of a quadratic phase is essential to the minimum-uncertainty conclusion even though it does not change the initial position probability density.</p><p><b>(d) (3 points)</b> Multiply the state by <span class=\"fl-inline\">e^{i\\beta x^2}</span>. Derive the new momentum variance and state one measurement that detects the chirp.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 19,
+   "title": "Position detector deconvolution",
+   "prompt": "<p>Intrinsic and detector position responses are independent Gaussians with measured and calibrated variances.</p><p><b>(a) (3 points)</b> Model the intrinsic position distribution and calibrated detector response as independent Gaussians. Explain why the measured distribution is their convolution.</p><p><b>(b) (3 points)</b> Derive the relation among measured, state, and detector variances, then solve for the intrinsic state width.</p><p><b>(c) (3 points)</b> State the inequality required for a real deconvolved width and explain how calibration uncertainty can invalidate a nominal result near that boundary.</p><p><b>(d) (3 points)</b> Replace the detector response by a non-Gaussian function. Describe a full response-function inference and show how you would propagate calibration uncertainty.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 19,
+   "title": "Time-of-flight momentum",
+   "prompt": "<p>Particles travel freely a known distance <i>L</i> and arrival times are recorded nonrelativistically.</p><p><b>(a) (3 points)</b> Explain how a freely moving particle's arrival time over known distance <i>L</i> implements a nonrelativistic momentum measurement.</p><p><b>(b) (3 points)</b> Derive <i>p(t)</i>, calculate <i>|dp/dt|</i>, and obtain the timing contribution to momentum resolution.</p><p><b>(c) (3 points)</b> Rank early and late arrivals by momentum and identify two effects besides intrinsic momentum spread that broaden the observed time distribution.</p><p><b>(d) (3 points)</b> Replace the kinematics by the relativistic relation and discuss how increasing <i>L</i> trades improved timing leverage against packet spreading and lost counts.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 19,
+   "title": "Bragg angle and order",
+   "prompt": "<p>Particles of wavelength <i>λ</i> scatter elastically from planes separated by <i>d</i>.</p><p><b>(a) (3 points)</b> Draw rays from two adjacent planes and identify the extra distance travelled by the lower reflected ray.</p><p><b>(b) (3 points)</b> Derive the Bragg condition and the inequality that limits the allowed integer orders.</p><p><b>(c) (3 points)</b> Explain the distinction between the plane angle <i>θ</i> and a detector scattering angle <i>2θ</i>. Check how peak angle varies with <i>λ</i> and <i>n</i>.</p><p><b>(d) (3 points)</b> Let a small strain change <i>d</i>. Differentiate the Bragg relation to obtain the leading peak shift and outline a strain measurement.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 19,
+   "title": "Reciprocal-lattice momentum transfer",
+   "prompt": "<p>Elastic scattering changes wave vector from <b><i>k</i></b><i><sub>i</sub></i> to <b><i>k</i></b><i><sub>f</sub></i> in a periodic lattice.</p><p><b>(a) (3 points)</b> Define <b><i>q</i></b> for elastic crystal scattering and explain why lattice translations reinforce only at a reciprocal vector.</p><p><b>(b) (3 points)</b> Combine the reciprocal-lattice condition with <i>|</i> <b><i>k</i></b><i><sub>f</sub>|=|</i> <b><i>k</i></b><i><sub>i</sub>|</i> and derive the particle momentum transfer.</p><p><b>(c) (3 points)</b> Construct or describe the Ewald-sphere intersection that enforces both energy conservation and coherent lattice selection.</p><p><b>(d) (3 points)</b> Allow the crystal to gain energy. State how the Ewald construction and momentum-transfer interpretation change, then sketch a two-dimensional reciprocal lattice.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 20,
+   "title": "Finite crystal peak width",
+   "prompt": "<p>A one-dimensional chain has <i>N</i> equally spaced coherent scatterers.</p><p><b>(a) (3 points)</b> Assign the phase increment <i>φ</i> between adjacent members of the <i>N</i>-site chain and write the total scattering amplitude as a finite sum.</p><p><b>(b) (3 points)</b> Evaluate the geometric series in its centered sine-ratio form, including the otherwise irrelevant overall phase.</p><p><b>(c) (3 points)</b> Take the limit near <i>φ=2π m</i> to justify the <i>N<sup>2</sup></i> local peak intensity and the inverse-<i>N</i> width. Explain why integrated scattering need not scale as <i>N<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Introduce random position errors. Predict coherent-peak and diffuse-background changes, and relate the remaining peak width to domain size.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 20,
+   "title": "Atomic-scale minimization",
+   "prompt": "<p>Use <i>E(a)=</i>ℏ<i><sup>2</sup>/(2ma<sup>2</sup>)-C/a</i> with <i>C=e<sup>2</sup>/(4πε<sub>0</sub>)</i>.</p><p><b>(a) (3 points)</b> Identify the confinement and attraction terms in <i>E(a)=</i>ℏ<i><sup>2</sup>/(2ma<sup>2</sup>)-C/a</i>, and compare their small-<i>a</i> scaling.</p><p><b>(b) (3 points)</b> Differentiate the energy, solve for its stationary length, and substitute that length back into the energy.</p><p><b>(c) (3 points)</b> Use second-derivative or limiting reasoning to show that the stationary point is a negative binding minimum rather than a collapse.</p><p><b>(d) (3 points)</b> Replace the electron mass by reduced mass, then transfer the scaling to an exciton with effective mass and dielectric constant.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 20,
+   "title": "Virial theorem from a scaling variation",
+   "prompt": "<p>A normalized stationary bound state has Hamiltonian <i>H=T+V</i>, where <i>V(</i> <b><i>r</i></b> <i>)</i> is homogeneous of degree <i>n</i>: <i>V(λ</i> <b><i>r</i></b> <i>)=λ<sup>n</sup>V(</i> <b><i>r</i></b> <i>)</i>.</p><p><b>(a) (3 points)</b> Define the normalized scaled family <i>ψ<sub>λ</sub>(</i> <b><i>r</i></b> <i>)=λ<sup>3/2</sup>ψ(λ</i> <b><i>r</i></b> <i>)</i> and show how its kinetic and potential expectation values scale.</p><p><b>(b) (3 points)</b> Use stationarity of the energy at <i>λ=1</i> to derive the quantum virial theorem for a power-law potential.</p><p><b>(c) (3 points)</b> Apply the theorem to the Coulomb potential and obtain the relations among ⟨ <i>T</i>⟩, ⟨ <i>V</i>⟩, and the total bound-state energy.</p><p><b>(d) (3 points)</b> Apply the same derivation to a harmonic potential and explain how the result checks the atomic scaling argument rather than replacing a full eigenstate calculation.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 20,
+   "title": "Energy-eigenstate time evolution",
+   "prompt": "<p>A time-independent Hamiltonian has normalized eigenstate <i>|n</i>⟩ with energy <i>E<sub>n</sub></i>.</p><p><b>(a) (3 points)</b> Start from the time-dependent Schrödinger equation for an energy eigenstate and state why only one phase factor is generated.</p><p><b>(b) (3 points)</b> Derive <span class=\"fl-inline\">|n,t\\rangle=e^{-iE_n t/\\hbar}|n\\rangle</span> and show explicitly why a time-independent measurement probability loses that phase.</p><p><b>(c) (3 points)</b> Reconcile a changing state vector with stationary probability distributions and nonzero kinetic energy.</p><p><b>(d) (3 points)</b> Shift all energies by <i>C</i>, factor the resulting evolution, and contrast this global phase with the relative phase of a two-energy superposition.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 21,
+   "title": "Two-level oscillation phase",
+   "prompt": "<p>A state initially superposes energy eigenstates <i>|1</i>⟩ and <i>|2</i>⟩.</p><p><b>(a) (3 points)</b> Write the initial two-energy superposition and evolve each component separately. Identify the physically relevant relative phase.</p><p><b>(b) (3 points)</b> Derive its angular frequency from <i>E<sub>2</sub>-E<sub>1</sub></i>, taking care to distinguish a signed phase rate from a positive oscillation frequency.</p><p><b>(c) (3 points)</b> Explain why an observable needs off-diagonal matrix elements to display beats while direct energy probabilities stay fixed.</p><p><b>(d) (3 points)</b> Add ensemble dephasing and then a second mixing pulse. Predict the damping and phase of the resulting Ramsey fringes.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 21,
+   "title": "Photon transition wavelength",
+   "prompt": "<p>An atom makes a downward transition from <i>E<sub>i</sub></i> to <i>E<sub>f</sub></i>.</p><p><b>(a) (3 points)</b> Apply energy conservation to the downward transition and justify why the emitted photon energy is positive.</p><p><b>(b) (3 points)</b> Derive the angular frequency, ordinary frequency, and vacuum wavelength in terms of <i>E<sub>i</sub>-E<sub>f</sub></i>.</p><p><b>(c) (3 points)</b> Show that a common shift of all atomic levels cannot change the line, and state what spectroscopy therefore measures.</p><p><b>(d) (3 points)</b> Reverse the process to absorption, include selection-rule language, and estimate the sign of the leading atomic-recoil correction.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 21,
+   "title": "Bound levels and continuum",
+   "prompt": "<p>A finite attractive potential has several normalizable bound eigenstates and positive-energy scattering states.</p><p><b>(a) (3 points)</b> Contrast the boundary behavior and normalization of a bound eigenstate with those of a positive-energy scattering state.</p><p><b>(b) (3 points)</b> Explain why only selected negative energies admit decaying solutions while continuum solutions remain oscillatory and delta-normalized.</p><p><b>(c) (3 points)</b> For a finite one-dimensional well with zero exterior potential, find the tail length as a bound level approaches the threshold. Must its spacing to the next lower level vanish?</p><p><b>(d) (3 points)</b> Make the attractive well shallower until the highest level crosses threshold. Describe the fate of that state and how a continuum resonance might remain.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 22,
+   "title": "Absolute energy shift",
+   "prompt": "<p>Every Hamiltonian energy is shifted by a constant <i>C</i>.</p><p><b>(a) (3 points)</b> Represent the energy shift as <i>C</i> times the identity and state why it cannot alter eigenvectors or energy differences.</p><p><b>(b) (3 points)</b> Factor <span class=\"fl-inline\">e^{-iCt/\\hbar}</span> from the full evolution and prove that closed-system probabilities and transition frequencies are unchanged.</p><p><b>(c) (3 points)</b> Explain why forces derived from energy gradients are also unchanged and why this makes the nongravitational energy zero conventional.</p><p><b>(d) (3 points)</b> Contrast a common shift with a Stark shift that moves different levels by different amounts, then note why gravitational coupling requires extra care.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 22,
+   "title": "Complementary arrangements",
+   "prompt": "<p>A two-path state can be measured with path detectors or with a recombiner revealing phase.</p><p><b>(a) (3 points)</b> Define the path basis and the recombination basis for a balanced two-path state. Explain what physical apparatus implements each question.</p><p><b>(b) (3 points)</b> Calculate the two path probabilities and the two recombination probabilities for a coherent equal-amplitude state of specified phase.</p><p><b>(c) (3 points)</b> Can the two lists alone rule out an abstract joint probability table? Use the projectors or a sequence of measurements to explain why these sharp measurements cannot be treated as a single reading of two undisturbed values.</p><p><b>(d) (3 points)</b> Introduce a continuously tunable path marker and derive or justify the expected visibility-distinguishability tradeoff.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 22,
+   "title": "Operational versus interpretive claims",
+   "prompt": "<p>Two interpretations agree on state evolution and Born probabilities for all experiments in scope.</p><p><b>(a) (3 points)</b> Separate the preparation, evolution, measurement basis, and observed frequencies from claims about collapse ontology or branching.</p><p><b>(b) (3 points)</b> Explain why two interpretations with identical Born probabilities cannot be distinguished by any experiment within the stated scope.</p><p><b>(c) (3 points)</b> Give one legitimate nonempirical comparison and one illegitimate claim of experimental selection between empirically identical accounts.</p><p><b>(d) (3 points)</b> Add a concrete dynamical collapse term that predicts extra interference loss. State what parameter dependence would make the proposal falsifiable.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 22,
+   "title": "No-signalling marginal",
+   "prompt": "<p>An entangled bipartite state is measured locally in different bases on subsystem B while outcomes on B are not communicated.</p><p><b>(a) (3 points)</b> Define the reduced state of subsystem A and explain what it means to ignore the uncommunicated outcomes on B.</p><p><b>(b) (3 points)</b> Sum over an arbitrary complete orthonormal B measurement and show that A's reduced density matrix is unchanged.</p><p><b>(c) (3 points)</b> Use the reduced state to distinguish an unconditional local marginal from correlations conditioned on a later comparison of records.</p><p><b>(d) (3 points)</b> Include inefficient detection and postselection. Identify the fair-sampling assumption needed before interpreting a selected subset as a no-signalling test.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 23,
+   "title": "Wave-packet group velocity",
+   "prompt": "<p>A narrow packet is centered near wave number <i>k<sub>0</sub></i> with dispersion <i>ω(k)</i>.</p><p><b>(a) (3 points)</b> Expand <i>ω(k)</i> about the narrow packet's central wave number and identify which term moves the envelope.</p><p><b>(b) (3 points)</b> Derive <i>v<sub>g</sub>=dω/dk</i>, then evaluate it for <i>E=p<sup>2</sup>/(2m)</i> and compare with classical particle velocity.</p><p><b>(c) (3 points)</b> Explain how the second derivative of the dispersion produces spreading while the first derivative sets translation.</p><p><b>(d) (3 points)</b> Apply the same calculation to an ideal vacuum photon and then write the leading spreading scale for a dispersion with nonzero second derivative.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 23,
+   "title": "Crystal structure factor",
+   "prompt": "<p>A unit cell contains atoms at basis positions <b><i>r</i></b><i><sub>s</sub></i> with scattering strengths <i>f<sub>s</sub></i>.</p><p><b>(a) (3 points)</b> Separate the Bravais-lattice sum from the coherent sum over atoms inside one unit cell.</p><p><b>(b) (3 points)</b> Derive <i>F(</i> <b><i>G</i></b> <i>)</i> and state how it multiplies the lattice contribution to ideal peak intensity.</p><p><b>(c) (3 points)</b> Give a two-atom example in which the basis amplitudes cancel at selected reciprocal vectors even though the lattice condition is satisfied.</p><p><b>(d) (3 points)</b> Change the scattering particle so that the strengths <i>f<sub>s</sub></i> change. Explain how contrast can change without changing geometry, and infer a possible basis separation from extinctions.</p>",
+   "section": "3"
+  }
+ ]
+});

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="642" viewBox="0 0 720 642" role="img" aria-labelledby="title description">
+<title id="title">Testing the low-force fit against new measurements</title>
+<desc id="description">The low-force measurements define a straight line through zero. At 0.60 newton the measured amplitude is within one standard uncertainty of the prediction. At 0.80 newton it is 1.96 millimeters below the prediction, about 4.78 standard uncertainties.</desc>
+<rect x="1" y="1" width="718" height="640" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="355" y="42" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="635">Displacement amplitude (mm)</text>
+<path d="M91 323L676 323" fill="none" stroke="#40536c" stroke-width="1.6"/>
+<text x="73" y="330" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">0</text>
+<path d="M91 247L676 247" fill="none" stroke="#40536c" stroke-width="1.6"/>
+<text x="73" y="254" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">4</text>
+<path d="M91 171L676 171" fill="none" stroke="#40536c" stroke-width="1.6"/>
+<text x="73" y="178" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">8</text>
+<path d="M91 95L676 95" fill="none" stroke="#40536c" stroke-width="1.6"/>
+<text x="73" y="102" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">12</text>
+<path d="M91 69L91 323" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M91 323L678 323" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M91 323L91 331" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="91" y="355" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">0</text>
+<path d="M229 323L229 331" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="229" y="355" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">0.2</text>
+<path d="M367 323L367 331" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="367" y="355" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">0.4</text>
+<path d="M505 323L505 331" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="505" y="355" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">0.6</text>
+<path d="M643 323L643 331" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="643" y="355" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">0.8</text>
+<path d="M91 323L663.7 83.3" fill="none" stroke="#6ee3d2" stroke-width="3.6"/>
+<circle cx="229" cy="266" r="8" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="367" cy="207.1" r="8" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<path d="M505 149.72L505 155.8" fill="none" stroke="#ffbe78" stroke-width="3" stroke-dasharray="4 6"/>
+<circle cx="505" cy="155.8" r="8" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<path d="M643 91.96L643 129.2" fill="none" stroke="#ffbe78" stroke-width="3" stroke-dasharray="4 6"/>
+<circle cx="643" cy="129.2" r="8" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="135" cy="96" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<text x="154" y="104" fill="#6ee3d2" font-size="23" text-anchor="start" font-weight="550">Used for fit</text>
+<circle cx="135" cy="136" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="154" y="144" fill="#ffbe78" font-size="23" text-anchor="start" font-weight="550">Test readings</text>
+<text x="537" y="225" fill="#6ee3d2" font-size="23" text-anchor="middle" font-weight="550">Slope   15.2 mm/N</text>
+<text x="380" y="382" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">Force (N)</text>
+<path d="M32 399L688 399" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="360" y="433" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="620">Measured minus predicted (mm)</text>
+<path d="M590 455L590 580" fill="none" stroke="#b5c8df" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="145" y="486" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">0.60 N</text>
+<path d="M202.5 478L659.75 478" fill="none" stroke="#40536c" stroke-width="1.4"/>
+<path d="M488.53 478L592.27 478" fill="none" stroke="#ffbe78" stroke-width="3.5"/>
+<path d="M488.53 468L488.53 488" fill="none" stroke="#ffbe78" stroke-width="3.5"/>
+<path d="M592.27 468L592.27 488" fill="none" stroke="#ffbe78" stroke-width="3.5"/>
+<circle cx="540.4" cy="478" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="340" y="486" fill="#eff5ff" font-size="22" text-anchor="middle" font-weight="590" stroke="#101925" stroke-width="8" paint-order="stroke">−0.320 ± 0.335</text>
+<text x="145" y="560" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">0.80 N</text>
+<path d="M202.5 552L659.75 552" fill="none" stroke="#40536c" stroke-width="1.4"/>
+<path d="M222.67 552L349.73 552" fill="none" stroke="#ffbe78" stroke-width="3.5"/>
+<path d="M222.67 542L222.67 562" fill="none" stroke="#ffbe78" stroke-width="3.5"/>
+<path d="M349.73 542L349.73 562" fill="none" stroke="#ffbe78" stroke-width="3.5"/>
+<circle cx="286.2" cy="552" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="476" y="560" fill="#eff5ff" font-size="22" text-anchor="middle" font-weight="590" stroke="#101925" stroke-width="8" paint-order="stroke">−1.960 ± 0.410</text>
+<text x="280" y="610" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">−2</text>
+<text x="435" y="610" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">−1</text>
+<text x="590" y="610" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">0</text>
+</g>
+</svg>

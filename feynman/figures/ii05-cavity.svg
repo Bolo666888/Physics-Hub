@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img" aria-labelledby="title description">
+<title id="title">Charge induced on a cavity wall</title>
+<desc id="description">A positive point charge at the center of a spherical cavity induces minus q on the cavity wall and plus q outside a neutral isolated conductor. The green Gaussian surface lies in the metal.</desc>
+<rect x="1" y="1" width="758" height="458" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="49" fill="#eff5ff" font-size="28" font-weight="620">An isolated neutral conductor</text>
+<circle cx="208" cy="231" r="148" fill="#202f43" stroke="#8cc6ff" stroke-width="3"/>
+<circle cx="208" cy="231" r="79" fill="#101925" stroke="#ffb66c" stroke-width="3"/>
+<circle cx="208" cy="231" r="21" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="208" y="241" fill="#101925" font-size="30" font-weight="680">+</text>
+<text x="332.76" y="278.96" fill="#8cc6ff" font-size="24" font-weight="620">+</text>
+<text x="295.61" y="267.07" fill="#ffb66c" font-size="24" font-weight="650">−</text>
+<text x="285.44" y="344.66" fill="#8cc6ff" font-size="24" font-weight="620">+</text>
+<text x="262.39" y="313.2" fill="#ffb66c" font-size="24" font-weight="650">−</text>
+<text x="208.54" y="370" fill="#8cc6ff" font-size="24" font-weight="620">+</text>
+<text x="208.38" y="331" fill="#ffb66c" font-size="24" font-weight="650">−</text>
+<text x="131.44" y="345.3" fill="#8cc6ff" font-size="24" font-weight="620">+</text>
+<text x="154.23" y="313.65" fill="#ffb66c" font-size="24" font-weight="650">−</text>
+<text x="83.58" y="280" fill="#8cc6ff" font-size="24" font-weight="620">+</text>
+<text x="120.62" y="267.79" fill="#ffb66c" font-size="24" font-weight="650">−</text>
+<text x="83.24" y="199.04" fill="#8cc6ff" font-size="24" font-weight="620">+</text>
+<text x="120.39" y="210.93" fill="#ffb66c" font-size="24" font-weight="650">−</text>
+<text x="130.56" y="133.34" fill="#8cc6ff" font-size="24" font-weight="620">+</text>
+<text x="153.61" y="164.8" fill="#ffb66c" font-size="24" font-weight="650">−</text>
+<text x="207.46" y="108" fill="#8cc6ff" font-size="24" font-weight="620">+</text>
+<text x="207.62" y="147" fill="#ffb66c" font-size="24" font-weight="650">−</text>
+<text x="284.56" y="132.7" fill="#8cc6ff" font-size="24" font-weight="620">+</text>
+<text x="261.77" y="164.35" fill="#ffb66c" font-size="24" font-weight="650">−</text>
+<text x="332.42" y="198" fill="#8cc6ff" font-size="24" font-weight="620">+</text>
+<text x="295.38" y="210.21" fill="#ffb66c" font-size="24" font-weight="650">−</text>
+<circle cx="208" cy="231" r="110" fill="none" stroke="#6ee3d2" stroke-dasharray="6 7" stroke-width="2.3"/>
+<text x="419" y="120" fill="#aebed4" font-size="24" font-weight="500" text-anchor="start">Point charge</text>
+<text x="710" y="120" fill="#ffb66c" font-size="27" font-weight="500" text-anchor="end">+q</text>
+<text x="419" y="181" fill="#aebed4" font-size="24" font-weight="500" text-anchor="start">Inner surface</text>
+<text x="710" y="181" fill="#ffb66c" font-size="27" font-weight="500" text-anchor="end">−q</text>
+<text x="419" y="243" fill="#aebed4" font-size="24" font-weight="500" text-anchor="start">Outer surface</text>
+<text x="710" y="243" fill="#8cc6ff" font-size="27" font-weight="500" text-anchor="end">+q</text>
+<path d="M415 272L710 272" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="419" y="321" fill="#eff5ff" font-size="24" font-weight="500" text-anchor="start">Metal alone</text>
+<text x="710" y="321" fill="#eff5ff" font-size="27" font-weight="500" text-anchor="end">0</text>
+<path d="M85 421L143 421" fill="none" stroke="#6ee3d2" stroke-width="2.5" stroke-dasharray="7 8"/>
+<text x="167" y="429" fill="#6ee3d2" font-size="24" font-weight="500" text-anchor="start">Gaussian surface inside the metal</text>
+</g>
+</svg>

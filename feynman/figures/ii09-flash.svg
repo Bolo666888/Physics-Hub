@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="426" viewBox="0 0 760 426" role="img" aria-labelledby="title description">
+<title id="title">Three stages of a negative ground flash</title>
+<desc id="description">A negative leader moves downward in steps. An upward discharge from the ground completes a channel. The bright return-stroke front then travels upward along it.</desc>
+<rect x="1" y="1" width="758" height="424" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="45" fill="#eff5ff" font-size="28" font-weight="630">Negative cloud-to-ground flash</text>
+<text x="134" y="103" fill="#eff5ff" font-size="25" font-weight="580">Leader</text>
+<path d="M41 340L227 340" fill="none" stroke="#aebed4" stroke-width="3"/>
+<rect x="49" y="130" width="170" height="42" rx="19" fill="#202f43" stroke="#34455b" stroke-width="2"/>
+<text x="79" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<text x="116" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<text x="153" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<text x="190" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M134 172l-26 45 34 24 -20 38" fill="none" stroke="#8cc6ff" stroke-width="3.5"/>
+<path d="M108 217l-21 19 6 14" fill="none" stroke="#34455b" stroke-width="3"/>
+<path d="M178 181L178 275.18" fill="none" stroke="#8cc6ff" stroke-width="4"/>
+<path d="M178 284L169.6 266.22L178 270.84L186.4 266.22Z" fill="#8cc6ff"/>
+<text x="134" y="385" fill="#8cc6ff" font-size="23" font-weight="570">Downward</text>
+<path d="M257 79L257 391" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="380" y="103" fill="#eff5ff" font-size="25" font-weight="580">Attachment</text>
+<path d="M287 340L473 340" fill="none" stroke="#aebed4" stroke-width="3"/>
+<rect x="295" y="130" width="170" height="42" rx="19" fill="#202f43" stroke="#34455b" stroke-width="2"/>
+<text x="325" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<text x="362" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<text x="399" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<text x="436" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M380 172l-26 45 34 24 -20 38" fill="none" stroke="#8cc6ff" stroke-width="3.5"/>
+<path d="M354 217l-21 19 6 14" fill="none" stroke="#34455b" stroke-width="3"/>
+<path d="M368 279l15 26 -15 35" fill="none" stroke="#6ee3d2" stroke-width="3.5"/>
+<path d="M424 329L424 285.82" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M424 277L432.4 294.78L424 290.16L415.6 294.78Z" fill="#6ee3d2"/>
+<text x="380" y="385" fill="#6ee3d2" font-size="23" font-weight="570">Upward link</text>
+<path d="M503 79L503 391" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="626" y="103" fill="#eff5ff" font-size="25" font-weight="580">Return stroke</text>
+<path d="M533 340L719 340" fill="none" stroke="#aebed4" stroke-width="3"/>
+<rect x="541" y="130" width="170" height="42" rx="19" fill="#202f43" stroke="#34455b" stroke-width="2"/>
+<text x="571" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<text x="608" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<text x="645" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<text x="682" y="159" fill="#8cc6ff" font-size="25" font-weight="500">−</text>
+<path d="M626 172l-26 45 34 24 -20 38" fill="none" stroke="#ffb66c" stroke-width="6"/>
+<path d="M600 217l-21 19 6 14" fill="none" stroke="#34455b" stroke-width="3"/>
+<path d="M614 279l15 26 -15 35" fill="none" stroke="#ffb66c" stroke-width="6"/>
+<path d="M670 329L670 193.08" fill="none" stroke="#ffb66c" stroke-width="4.5"/>
+<path d="M670 183L679.6 203.32L670 198.04L660.4 203.32Z" fill="#ffb66c"/>
+<text x="626" y="385" fill="#ffb66c" font-size="23" font-weight="570">Upward front</text>
+</g>
+</svg>

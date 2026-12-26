@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="438" viewBox="0 0 720 438" role="img" aria-labelledby="title description">
+<title id="title">Vapor approaches dynamic equilibrium</title>
+<desc id="description">The vapor population rises from zero with diminishing slope and approaches a horizontal equilibrium line. At long times molecules continue to cross the surface in both directions.</desc>
+<rect x="1" y="1" width="718" height="436" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="46" fill="#eff5ff" font-size="32" text-anchor="middle" font-weight="660">Vapor in a sealed chamber</text>
+<path d="M98 371L98 85.6" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M98 76L105.2 91L98 87.7L90.8 91Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M98 371L659.4 371" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M669 371L654 378.2L657.3 371L654 363.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="51" y="98" fill="#eff5ff" font-size="30" text-anchor="middle" font-weight="550">Nᵥ</text>
+<text x="633" y="412" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">Time</text>
+<text x="74" y="381" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M98 120L657 120" fill="none" stroke="#ffbe78" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="644" y="100" fill="#ffbe78" font-size="26" text-anchor="end" font-weight="550">Equilibrium population</text>
+<path d="M98 371L102.45 358.76L106.9 347.11L111.35 336.04L115.8 325.5L120.25 315.48L124.7 305.95L129.15 296.88L133.6 288.25L138.05 280.04L142.5 272.24L146.95 264.81L151.4 257.75L155.85 251.03L160.3 244.64L164.75 238.56L169.2 232.78L173.65 227.28L178.1 222.05L182.55 217.07L187 212.34L191.45 207.83L195.9 203.55L200.35 199.48L204.8 195.6L209.25 191.91L213.7 188.41L218.15 185.07L222.6 181.9L227.05 178.88L231.5 176.01L235.95 173.27L240.4 170.68L244.85 168.2L249.3 165.85L253.75 163.62L258.2 161.49L262.65 159.47L267.1 157.54L271.55 155.71L276 153.97L280.45 152.31L284.9 150.74L289.35 149.24L293.8 147.81L298.25 146.46L302.7 145.16L307.15 143.94L311.6 142.77L316.05 141.66L320.5 140.6L324.95 139.6L329.4 138.64L333.85 137.73L338.3 136.87L342.75 136.05L347.2 135.26L351.65 134.52L356.1 133.81L360.55 133.14L365 132.5L369.45 131.89L373.9 131.31L378.35 130.76L382.8 130.23L387.25 129.73L391.7 129.26L396.15 128.81L400.6 128.38L405.05 127.97L409.5 127.58L413.95 127.21L418.4 126.86L422.85 126.52L427.3 126.21L431.75 125.9L436.2 125.62L440.65 125.34L445.1 125.08L449.55 124.83L454 124.6L458.45 124.37L462.9 124.16L467.35 123.96L471.8 123.76L476.25 123.58L480.7 123.41L485.15 123.24L489.6 123.08L494.05 122.93L498.5 122.79L502.95 122.65L507.4 122.52L511.85 122.4L516.3 122.28L520.75 122.17L525.2 122.07L529.65 121.96L534.1 121.87L538.55 121.78L543 121.69L547.45 121.61L551.9 121.53L556.35 121.46L560.8 121.38L565.25 121.32L569.7 121.25L574.15 121.19L578.6 121.13L583.05 121.08L587.5 121.03L591.95 120.98L596.4 120.93L600.85 120.88L605.3 120.84L609.75 120.8L614.2 120.76L618.65 120.72L623.1 120.69L627.55 120.65L632 120.62L636.45 120.59L640.9 120.56L645.35 120.54L649.8 120.51" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<circle cx="98" cy="371" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<text x="437" y="217" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">Rates approach balance</text>
+<path d="M443 190L497.87 139.63" fill="none" stroke="#6ee3d2" stroke-width="2.6"/>
+<path d="M504 134L498.64 147.39L496.53 140.86L490.2 138.19Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="406" y="307" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Evaporation dominates</text>
+<path d="M256 297L156.65 288.64" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<path d="M149 288L161.44 283.27L158.33 288.78L160.47 294.75Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+</g>
+</svg>

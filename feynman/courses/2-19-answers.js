@@ -1,0 +1,602 @@
+Feynman.add('2-19', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>To evaluate the action, supply the whole path, compute the Lagrangian along it and integrate over the stated times.</p><span class=\"fl-display\">S[q]=\\int_{t_1}^{t_2}L(q(t),\\dot q(t),t)\\,dt.</span><p>The result is one number with units of energy times time. Two paths sharing their endpoints may have different actions.</p>",
+  "other": {
+   "A": "<p>Final velocity determines the final kinetic energy for a known constant mass. It does not tell us the kinetic or potential energy throughout the interval.</p>",
+   "C": "<p>Specifying one initial position does not usually determine a motion. Evaluating the functional starts with a proposed path.</p>",
+   "D": "<p>A time series of forces would be a function of time. Integrating the Lagrangian produces a single scalar.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>Split the time integral at <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b</span>. The paths and their velocities agree on the two outer pieces. Those contributions cancel in the difference, leaving</p><span class=\"fl-display\">S[q_2]-S[q_1]=\\int_a^b(L_2-L_1)\\,dt.</span><p>The local dependence on position and velocity is essential to this argument.</p>",
+  "other": {
+   "B": "<p>The two final velocities agree, yet the speed in the middle may differ.</p>",
+   "C": "<p>The outer contributions are precisely the terms that cancel.</p>",
+   "D": "<p>Equal endpoints restrict the paths being compared. They do not fix the integral between those endpoints.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Substitute <span class=\"fl-inline\">q_\\epsilon=q+\\epsilon\\eta</span> at each endpoint. The changes are <span class=\"fl-inline\">\\epsilon\\eta(t_1)</span> and <span class=\"fl-inline\">\\epsilon\\eta(t_2)</span>. To keep both positions fixed for all sufficiently small <span class=\"fl-inline\">\\epsilon</span>, each endpoint value of <span class=\"fl-inline\">\\eta</span> must vanish.</p>",
+  "other": {
+   "A": "<p>A common nonzero value moves both endpoints by the same amount. It fixes only their difference.</p>",
+   "B": "<p>Zero area allows nonzero values of opposite sign at the two ends.</p>",
+   "D": "<p>Vanishing derivatives would hold for any constant displacement, including one that shifts both endpoints.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>At <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">T</span> the sine vanishes. Differentiate to see what happens to velocity.</p><span class=\"fl-display\">\\delta\\dot q=\\epsilon\\frac{\\pi}{T}\\cos(\\pi t/T).</span><p>The changes at the ends are <span class=\"fl-inline\">+\\epsilon\\pi/T</span> and <span class=\"fl-inline\">-\\epsilon\\pi/T</span>. Fixing endpoint positions leaves the endpoint slopes free.</p>",
+  "other": {
+   "B": "<p>The displacement is proportional to <span class=\"fl-inline\">\\sin0</span> and <span class=\"fl-inline\">\\sin\\pi</span>, both zero.</p>",
+   "C": "<p>A zero of a sine need not be a zero of its derivative. Here both endpoint slopes change.</p>",
+   "D": "<p>The two relevant cosines are <span class=\"fl-inline\">+1</span> and <span class=\"fl-inline\">-1</span>, so the velocity changes oppose each other.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Restrict the action to the one-parameter family and write <span class=\"fl-inline\">F(\\epsilon)=S[q+\\epsilon\\eta]</span>. The first variation in direction <span class=\"fl-inline\">\\eta</span> is the linear coefficient in the local expansion,</p><span class=\"fl-display\">F(\\epsilon)=F(0)+\\epsilon\\,\\delta S[q;\\eta]+O(\\epsilon^2).</span><p>Thus <span class=\"fl-inline\">\\delta S[q;\\eta]=F'(0)</span> when this expansion exists.</p>",
+  "other": {
+   "A": "<p>The value at zero is the action of the reference path itself.</p>",
+   "B": "<p>A finite change includes higher powers of the displacement. It coincides with the derivative only in special cases.</p>",
+   "D": "<p>The second derivative measures quadratic response after the linear term has been extracted.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>For a stationary path the first variation must vanish in <b>every</b> admissible direction. A single direction can miss a change. For example, <span class=\"fl-inline\">F(x,y)=x</span> has zero derivative along <span class=\"fl-inline\">y</span> at the origin and derivative one along <span class=\"fl-inline\">x</span> there.</p>",
+  "other": {
+   "B": "<p>Scaling a direction scales its first variation. It does not probe an independent change of shape.</p>",
+   "C": "<p>Adding a fixed constant to the Lagrangian changes the action value without changing its first variation for fixed times.</p>",
+   "D": "<p>Curvature along one direction leaves the slopes along other directions undetermined.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Stationarity removes the linear term in each admissible direction. Quadratic changes may increase the action, decrease it, have mixed signs or vanish. The simple functions <span class=\"fl-inline\">x^2</span>, <span class=\"fl-inline\">-x^2</span> and <span class=\"fl-inline\">x^2-y^2</span> all have zero gradient at the origin but different local behavior.</p>",
+  "other": {
+   "B": "<p>Zero slopes give no global comparison, and they do not even guarantee a local minimum.</p>",
+   "C": "<p>A positive quadratic change in any allowed direction rules out a maximum without spoiling stationarity.</p>",
+   "D": "<p>The first-order change can vanish while a quadratic change remains.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Along a stationary path the second variation sets the leading change when it is nonzero.</p><span class=\"fl-display\">\\Delta S=\\tfrac12\\epsilon^2\\delta^2S[q;\\eta]+o(\\epsilon^2).</span><p>Opposite signs for two allowed directions give nearby paths above and below the reference action. That establishes a saddle.</p>",
+  "other": {
+   "A": "<p>The negative quadratic change provides nearby paths with smaller action.</p>",
+   "B": "<p>The positive direction gives larger action, ruling out a maximum.</p>",
+   "D": "<p>Curvature is independent of the vanishing of the first derivative. A saddle has zero first variation.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Differentiating <span class=\"fl-inline\">q_\\epsilon=q+\\epsilon\\eta</span> with respect to time gives <span class=\"fl-inline\">\\dot q_\\epsilon=\\dot q+\\epsilon\\dot\\eta</span>. At fixed <span class=\"fl-inline\">t</span>, apply the chain rule to both arguments.</p><span class=\"fl-display\">\\left.\\frac{dL}{d\\epsilon}\\right|_0=L_q\\eta+L_{\\dot q}\\dot\\eta.</span><p>Each change multiplies the partial derivative with respect to its own argument.</p>",
+  "other": {
+   "A": "<p>A position change also changes velocity for a time-dependent perturbation. This drops the velocity term.</p>",
+   "B": "<p>This would suffice for a cyclic coordinate, but a general Lagrangian depends on position as well.</p>",
+   "C": "<p>The two variations have been interchanged. A change of velocity multiplies <span class=\"fl-inline\">L_{\\dot q}</span>.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Once the function <span class=\"fl-inline\">\\eta(t)</span> has been chosen its derivative is fixed. For example, setting <span class=\"fl-inline\">\\eta</span> identically zero also eliminates <span class=\"fl-inline\">\\dot\\eta</span>. Integration by parts puts both interior contributions against the same arbitrary function and separates out the endpoint term.</p>",
+  "other": {
+   "A": "<p>Integration by parts displays a boundary contribution. Its value depends on the endpoint conditions.</p>",
+   "C": "<p>For a moving free particle <span class=\"fl-inline\">L_{\\dot q}=m\\dot q</span> need not vanish even on the stationary path.</p>",
+   "D": "<p>Rewriting the first variation preserves the stationarity condition. It supplies no second-order information.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Apply the product rule <span class=\"fl-inline\">d(p\\eta)/dt=\\dot p\\,\\eta+p\\dot\\eta</span>. Solve for the last term and integrate.</p><span class=\"fl-display\">\\int_{t_1}^{t_2}p\\dot\\eta\\,dt=[p\\eta]_{t_1}^{t_2}-\\int_{t_1}^{t_2}\\dot p\\,\\eta\\,dt.</span><p>The minus sign comes from moving the momentum derivative to the other side.</p>",
+  "other": {
+   "A": "<p>The product rule yields the sum of the two integrals equal to <span class=\"fl-inline\">B</span>. Isolating the required one subtracts <span class=\"fl-inline\">J</span>.</p>",
+   "C": "<p>The endpoint evaluation enters as upper minus lower, with no extra overall minus sign.</p>",
+   "D": "<p>This expression omits the bracket before any reason has been given for it to vanish.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Each endpoint product contains the variation of the endpoint position. Since <span class=\"fl-inline\">\\eta(t_1)=\\eta(t_2)=0</span>, both products vanish for any finite momenta. A free particle crossing a finite displacement provides an example with constant nonzero momentum.</p>",
+  "other": {
+   "A": "<p>A nonzero momentum can multiply a zero displacement at either end.</p>",
+   "B": "<p>Even a time-dependent momentum has zero endpoint products if each displacement vanishes.</p>",
+   "C": "<p>The bracket contains <span class=\"fl-inline\">\\eta</span>, and fixed position does not require its derivative to vanish.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Once the endpoints are fixed, the variation reduces to</p><span class=\"fl-display\">\\delta S=\\int_{t_1}^{t_2}\\left(L_q-\\frac{d}{dt}L_{\\dot q}\\right)\\eta\\,dt.</span><p>Arbitrary smooth interior variations force the bracket to vanish pointwise for a smooth path. Rearranging gives the Euler–Lagrange equation.</p>",
+  "other": {
+   "A": "<p>The two partial derivatives enter one equation because the position and velocity variations are linked.</p>",
+   "B": "<p>This reverses the force sign. For <span class=\"fl-inline\">L=m\\dot q^2/2-V(q)</span> it would predict <span class=\"fl-inline\">m\\ddot q=+V'(q)</span>.</p>",
+   "D": "<p>Integration by parts transfers a time derivative to the velocity derivative <span class=\"fl-inline\">L_{\\dot q}</span>.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>Hold every coordinate but <span class=\"fl-inline\">q_i</span> fixed and vary only that coordinate. The resulting equation is</p><span class=\"fl-display\">\\frac{d}{dt}\\frac{\\partial L}{\\partial\\dot q_i}=\\frac{\\partial L}{\\partial q_i}.</span><p>Repeat for each independent coordinate. These equations can be coupled even though the variations can be chosen separately.</p>",
+  "other": {
+   "A": "<p>A scalar function can have several independent directional derivatives, one along each coordinate.</p>",
+   "B": "<p>Endpoints provide data for the solution. Their number does not count the interior equations of motion.</p>",
+   "C": "<p>Each velocity variation is already fixed by its corresponding coordinate variation.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>If a continuous residual <span class=\"fl-inline\">R</span> were positive at some interior time, continuity would give an interval where it stays positive. A nonnegative smooth bump supported there would have <span class=\"fl-inline\">\\int R\\eta\\,dt&gt;0</span>. The same argument with reversed sign rules out a negative residual.</p>",
+  "other": {
+   "A": "<p>A sign change is unnecessary. A bump can isolate any interval of one sign, defeating cancellation elsewhere.</p>",
+   "B": "<p>Arbitrarily localized tests give much more information than a single integral over the whole interval.</p>",
+   "D": "<p>A nonzero constant times a bump with positive area has nonzero integral.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>The unweighted integral of <span class=\"fl-inline\">R(t)=t-1/2</span> vanishes on <span class=\"fl-inline\">[0,1]</span> because the two halves cancel. Near <span class=\"fl-inline\">t=3/4</span>, however, the residual is positive. A nonnegative bump with nonzero area supported in that region gives a positive integral and detects the failure.</p>",
+  "other": {
+   "B": "<p>This shape is symmetric about <span class=\"fl-inline\">1/2</span>. Its product with the antisymmetric residual integrates to zero.</p>",
+   "C": "<p>This sine has the same value at <span class=\"fl-inline\">t</span> and <span class=\"fl-inline\">1-t</span>, so the weighted contributions on opposite sides cancel.</p>",
+   "D": "<p>The zero test yields zero for every residual and cannot discriminate between them.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>For <span class=\"fl-inline\">L=m\\dot x^2/2-V(x)</span> the momentum is <span class=\"fl-inline\">\\partial L/\\partial\\dot x=m\\dot x</span> and the coordinate derivative is <span class=\"fl-inline\">-V'(x)</span>. The Euler–Lagrange equation therefore gives</p><span class=\"fl-display\">m\\ddot x=-V'(x).</span><p>For a quadratic potential with positive curvature the force points toward its minimum, checking the sign.</p>",
+  "other": {
+   "A": "<p>The sign would be positive if the Lagrangian contained <span class=\"fl-inline\">+V</span>. Here the potential is subtracted.</p>",
+   "C": "<p>The potential gradient has force units, and must equal a rate of change of momentum.</p>",
+   "D": "<p>The potential itself has energy units. Its spatial derivative supplies force units.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>The shifted Lagrangian is <span class=\"fl-inline\">L-C</span>. For fixed times every trial action shifts by the same amount,</p><span class=\"fl-display\">S'[x]=S[x]-C(t_2-t_1).</span><p>This additive term has zero path variation. Equivalently, the derivative of <span class=\"fl-inline\">V+C</span> is still <span class=\"fl-inline\">V'</span>, leaving the force unchanged.</p>",
+  "other": {
+   "A": "<p>An additive energy has zero spatial derivative and therefore produces no force.</p>",
+   "B": "<p>All candidate actions shift equally, so their stationary paths are unchanged.</p>",
+   "C": "<p>The potential enters the Lagrangian with a minus sign. A positive shift of potential lowers the action.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>For a free particle <span class=\"fl-inline\">L=m\\dot x^2/2</span>. The endpoints fix <span class=\"fl-inline\">\\int_0^T\\dot x\\,dt=\\Delta x</span>. By the Cauchy–Schwarz inequality,</p><span class=\"fl-display\">S=\\frac m2\\int_0^T\\dot x^2\\,dt\\ge\\frac{m(\\Delta x)^2}{2T}.</span><p>Equality requires constant signed velocity <span class=\"fl-inline\">\\Delta x/T</span>. Reversals spend part of the interval undoing displacement.</p>",
+  "other": {
+   "B": "<p>Equal times spent moving at opposite velocities would give zero displacement.</p>",
+   "C": "<p>Covering the distance in half the time doubles the speed during motion, making the action twice the minimum.</p>",
+   "D": "<p>Displacement fixes the integral of velocity, whereas the action depends on the integral of its square.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p>Write <span class=\"fl-inline\">v=\\bar v+u</span> with <span class=\"fl-inline\">\\bar v=\\Delta x/T</span>. The cross term vanishes because <span class=\"fl-inline\">\\int_0^T u\\,dt=0</span>. Expanding the kinetic action gives</p><span class=\"fl-display\">S=\\frac{mT}{2}\\bar v^2+\\frac m2\\int_0^T u^2\\,dt.</span><p>The second term is nonnegative and vanishes only for zero fluctuations up to sets of measure zero.</p>",
+  "other": {
+   "A": "<p>This is the cross term, which vanishes because the fluctuating velocity has zero mean.</p>",
+   "B": "<p>Squaring the fluctuating part of the velocity contributes a positive term for a particle of positive mass.</p>",
+   "C": "<p>Integrating before squaring would give zero even for large fluctuations of opposite signs.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 19,
+  "why": "<p>With upward <span class=\"fl-inline\">y</span>, the potential is <span class=\"fl-inline\">mgy</span>. Hence <span class=\"fl-inline\">L_y=-mg</span> and <span class=\"fl-inline\">dL_{\\dot y}/dt=m\\ddot y</span>. Equating them gives <span class=\"fl-inline\">\\ddot y=-g</span>, independent of <span class=\"fl-inline\">m</span>. The negative sign agrees with a downward acceleration.</p>",
+  "other": {
+   "A": "<p>Increasing <span class=\"fl-inline\">y</span> raises the potential, so the force points in the negative direction.</p>",
+   "B": "<p>Constant acceleration follows from the nonzero constant force. Zero acceleration would require zero potential gradient here.</p>",
+   "C": "<p>The factor of two from differentiating the squared velocity cancels the one half. It does not multiply gravity.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>Integrate <span class=\"fl-inline\">\\ddot y=-g</span> twice with <span class=\"fl-inline\">y(0)=y_0</span>. The second endpoint fixes the remaining constant.</p><span class=\"fl-display\">y(t)=y_0+v_0t-\\tfrac12gt^2,\\qquad v_0=\\frac{y_T-y_0}{T}+\\frac{gT}{2}.</span><p>If the endpoints have equal heights, the launch velocity is upward and the velocity vanishes midway through the flight.</p>",
+  "other": {
+   "A": "<p>The mean velocity is below the initial velocity because gravity slows the upward component throughout the interval.</p>",
+   "C": "<p>This subtracts the gravitational correction, leaving the trajectory short of its target by <span class=\"fl-inline\">gT^2</span>.</p>",
+   "D": "<p>The full velocity change has magnitude <span class=\"fl-inline\">gT</span>. The correction from mean to initial velocity is only half of it.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "C",
+  "page": 21,
+  "why": "<p>The potential <span class=\"fl-inline\">V=m\\omega^2x^2/2</span> gives <span class=\"fl-inline\">V'=m\\omega^2x</span>. The Euler–Lagrange equation is <span class=\"fl-inline\">m\\ddot x=-m\\omega^2x</span>. Its solutions are combinations of <span class=\"fl-inline\">\\cos\\omega t</span> and <span class=\"fl-inline\">\\sin\\omega t</span> with coefficients constrained by the endpoints.</p>",
+  "other": {
+   "A": "<p>This describes an inverted oscillator with a force directed away from zero.</p>",
+   "B": "<p>The restoring force depends on displacement. The proposed velocity term also has the wrong units for acceleration.</p>",
+   "D": "<p>Zero acceleration is the free-particle equation. The oscillator has a restoring force away from the origin.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 22,
+  "why": "<p>Perturb the stationary zero path by <span class=\"fl-inline\">\\epsilon\\sin(\\pi t/T)</span>. Both endpoints stay fixed. The averages of the squared sine and cosine are each <span class=\"fl-inline\">1/2</span>, giving</p><span class=\"fl-display\">\\Delta S=\\frac{m\\epsilon^2T}{4}\\left[\\left(\\frac\\pi T\\right)^2-\\omega^2\\right].</span><p>For <span class=\"fl-inline\">T&gt;\\pi/\\omega</span> this direction lowers the action. Sufficiently rapid sine variations still raise it, confirming a saddle.</p>",
+  "other": {
+   "A": "<p>For a long interval the negative potential contribution outweighs the kinetic contribution of this perturbation.</p>",
+   "C": "<p>The sine vanishes at both <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">T</span>.</p>",
+   "D": "<p>The zero path is stationary. The negative change is quadratic in <span class=\"fl-inline\">\\epsilon</span>.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 22,
+  "why": "<p>Insert <span class=\"fl-inline\">x+\\epsilon\\eta</span> into both squares in the Lagrangian. The coefficient of <span class=\"fl-inline\">\\epsilon^2</span> is half the second derivative of the action with respect to <span class=\"fl-inline\">\\epsilon</span>, so</p><span class=\"fl-display\">\\delta^2 S=\\int_0^T(m\\dot\\eta^2-k\\eta^2)\\,dt.</span><p>The negative term comes from subtracting the elastic potential. The result depends on the shape of the perturbation.</p>",
+  "other": {
+   "A": "<p>Adding the two terms would correspond to varying the integral of the energy. The action contains their difference.</p>",
+   "B": "<p>This is the coefficient of <span class=\"fl-inline\">\\epsilon^2</span>. Differentiating twice gives an additional factor of two.</p>",
+   "D": "<p>This expression is linear in the variation and belongs to the first derivative.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 23,
+  "why": "<p>The mode <span class=\"fl-inline\">\\eta=\\sin(2\\pi t/T)</span> has derivative <span class=\"fl-inline\">(2\\pi/T)\\cos(2\\pi t/T)</span>. Both squared trigonometric factors integrate to <span class=\"fl-inline\">T/2</span>, hence</p><span class=\"fl-display\">\\delta^2 S=\\frac{mT}{2}\\left[(2\\pi/T)^2-\\omega^2\\right].</span><p>The sign changes at <span class=\"fl-inline\">T=2\\pi/\\omega</span>. This second mode needs twice the interval of the first mode to reach zero curvature.</p>",
+  "other": {
+   "B": "<p>This is the threshold for <span class=\"fl-inline\">\\sin(\\pi t/T)</span>. The stated variation has twice that angular frequency at fixed duration.</p>",
+   "C": "<p>At this duration the test frequency is <span class=\"fl-inline\">4\\omega</span>, so the kinetic contribution still dominates.</p>",
+   "D": "<p>Increasing the time reduces the derivative of the test function until the negative potential term dominates.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "B",
+  "page": 24,
+  "why": "<p>A smooth invertible change <span class=\"fl-inline\">x=x(q)</span> relabels the same physical histories. Variations obey <span class=\"fl-inline\">\\delta x=(dx/dq)\\,\\delta q</span>. Where <span class=\"fl-inline\">dx/dq\\ne0</span>, varying <span class=\"fl-inline\">q</span> can probe every local variation of <span class=\"fl-inline\">x</span>. Rewriting the Lagrangian in the new coordinates preserves the Euler–Lagrange form.</p>",
+  "other": {
+   "A": "<p>Angles are legitimate generalized coordinates. Their units are reflected in the Lagrangian and conjugate momenta.</p>",
+   "C": "<p>Position-dependent kinetic coefficients are common in curved coordinates and enter the ordinary derivatives of <span class=\"fl-inline\">L</span>.</p>",
+   "D": "<p>A cyclic coordinate yields a conserved momentum. Cyclicity is unnecessary for using the variational equations.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 25,
+  "why": "<p>Write <span class=\"fl-inline\">x=q^2</span> on the branch <span class=\"fl-inline\">q&gt;0</span>. Even a free particle then has <span class=\"fl-inline\">L=2mq^2\\dot q^2</span>. The Euler–Lagrange equation simplifies to</p><span class=\"fl-display\">q\\ddot q+\\dot q^2=0.</span><p>Using <span class=\"fl-inline\">\\ddot x=2(q\\ddot q+\\dot q^2)</span> recovers zero physical acceleration. The extra term is geometric.</p>",
+  "other": {
+   "A": "<p>The trajectory in <span class=\"fl-inline\">x</span> is still a straight line at constant speed. No physical interaction has been introduced.</p>",
+   "C": "<p>The change is time independent, and the same conserved kinetic energy is expressed in new variables.</p>",
+   "D": "<p>On <span class=\"fl-inline\">q&gt;0</span> the mapping has a nonzero derivative and is invertible.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 26,
+  "why": "<p>During <span class=\"fl-inline\">dt</span> the radial displacement is <span class=\"fl-inline\">dr</span> and the perpendicular arc displacement is <span class=\"fl-inline\">r\\,d\\theta</span>. The squared speed is their squared sum divided by <span class=\"fl-inline\">dt^2</span>. Multiplying by <span class=\"fl-inline\">m/2</span> gives</p><span class=\"fl-display\">T=\\tfrac12m(\\dot r^2+r^2\\dot\\theta^2).</span><p>With fixed radius only the tangential speed <span class=\"fl-inline\">r\\dot\\theta</span> remains.</p>",
+  "other": {
+   "A": "<p>Angular rate needs a factor of radius to have speed units.</p>",
+   "B": "<p>This introduces a cross term between orthogonal radial and tangential directions.</p>",
+   "C": "<p>Both components contribute positively to the squared speed. Pure rotation cannot give negative kinetic energy.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 26,
+  "why": "<p>The angular term in <span class=\"fl-inline\">L</span> is <span class=\"fl-inline\">mr^2\\dot\\theta^2/2</span> when the potential is velocity independent. Differentiate with respect to <span class=\"fl-inline\">\\dot\\theta</span> while holding <span class=\"fl-inline\">r</span> fixed.</p><span class=\"fl-display\">p_\\theta=mr^2\\dot\\theta.</span><p>This equals the angular momentum about the origin because the tangential momentum is <span class=\"fl-inline\">mr\\dot\\theta</span> and its lever arm is <span class=\"fl-inline\">r</span>.</p>",
+  "other": {
+   "A": "<p>This is tangential linear momentum. The angular momentum includes a further factor of the radius.</p>",
+   "C": "<p>Radial momentum is conjugate to <span class=\"fl-inline\">r</span>.</p>",
+   "D": "<p>This is the kinetic energy of the angular motion. Differentiation removes one power of angular velocity.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 27,
+  "why": "<p>A cyclic coordinate does not appear explicitly in the Lagrangian. Consequently <span class=\"fl-inline\">\\partial L/\\partial q=0</span>. The equation <span class=\"fl-inline\">\\dot p_q=\\partial L/\\partial q</span> now integrates to a constant <span class=\"fl-inline\">p_q=\\partial L/\\partial\\dot q</span>, even when the coordinate itself changes.</p>",
+  "other": {
+   "B": "<p>The coordinate can advance steadily while its conjugate momentum stays constant.</p>",
+   "C": "<p>A position-dependent kinetic coefficient involving another coordinate can change the velocity at fixed momentum.</p>",
+   "D": "<p>The Lagrangian can change when other coordinates or time change.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 28,
+  "why": "<p>For a central potential the angle is cyclic, so <span class=\"fl-inline\">mr^2\\dot\\theta</span> is conserved. Setting <span class=\"fl-inline\">r'=2r</span> gives <span class=\"fl-inline\">4r^2\\dot\\theta'=r^2\\dot\\theta</span>. The angular speed drops by four while the angle can keep advancing.</p>",
+  "other": {
+   "A": "<p>Vanishing angular speed at a finite radius would require zero angular momentum.</p>",
+   "C": "<p>Doubling angular speed along with radius would multiply angular momentum by eight.</p>",
+   "D": "<p>Constant angular speed with doubled radius would quadruple the conserved angular momentum.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 29,
+  "why": "<p>Integrating the total derivative gives <span class=\"fl-inline\">F(q_2,t_2)-F(q_1,t_1)</span>. Both endpoint events are fixed, so the variation of this contribution vanishes. The interior equations and stationary paths are unchanged, even if <span class=\"fl-inline\">L'</span> differs from <span class=\"fl-inline\">L</span> along the path.</p>",
+  "other": {
+   "A": "<p>The term <span class=\"fl-inline\">dF/dt=F_q\\dot q+F_t</span> shifts the canonical momentum by <span class=\"fl-inline\">F_q</span>.</p>",
+   "B": "<p>A total time derivative can be nonzero throughout the interval. Only its integrated boundary values have fixed variation.</p>",
+   "D": "<p>In the Euler–Lagrange expression the time derivative of the added momentum cancels the added coordinate derivative.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 29,
+  "why": "<p>Apply the fundamental theorem of calculus to the added derivative. With <span class=\"fl-inline\">F(x)=ax^2</span>,</p><span class=\"fl-display\">S'-S=a[(3\\ell)^2-\\ell^2]=8a\\ell^2.</span><p>The shift is the same for every path with those endpoints. Hence two numerically different actions yield the same stationary paths.</p>",
+  "other": {
+   "A": "<p>The variation of the shift is zero. The value of the shift need not vanish.</p>",
+   "C": "<p>Squaring the endpoint difference gives <span class=\"fl-inline\">4\\ell^2</span>. The integral requires the difference of the endpoint squares.</p>",
+   "D": "<p>Adding the endpoint values misses the minus sign from the lower limit.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 30,
+  "why": "<p>For a charge at rest the electrostatic potential energy is <span class=\"fl-inline\">q\\phi</span>, which enters <span class=\"fl-inline\">L</span> with a minus sign. The vector coupling must be linear in velocity to provide a magnetic term that reverses when the velocity reverses.</p><span class=\"fl-display\">L_{\\rm int}=q\\mathbf v\\cdot\\mathbf A-q\\phi.</span><p>Each contribution has energy units in SI.</p>",
+  "other": {
+   "A": "<p>The positive scalar term would give the wrong electrostatic force when the vector potential vanishes.</p>",
+   "B": "<p>A function of position alone cannot produce the magnetic velocity dependence. In SI this expression also lacks a speed factor for energy units.</p>",
+   "D": "<p>This reverses the magnetic coupling and gives the wrong sign for the induced electric field.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 31,
+  "why": "<p>The momentum component is <span class=\"fl-inline\">mv_i+qA_i</span>. When differentiating it, include the time dependence along the moving trajectory. With repeated <span class=\"fl-inline\">j</span> summed, the equation becomes</p><span class=\"fl-display\">m\\dot v_i=q[-\\partial_i\\phi-\\partial_t A_i+v_j(\\partial_i A_j-\\partial_j A_i)].</span><p>The last difference of spatial derivatives is <span class=\"fl-inline\">(\\mathbf v\\times\\mathbf B)_i</span>. The other terms give <span class=\"fl-inline\">E_i</span>.</p>",
+  "other": {
+   "A": "<p>This drops the vector coupling and would miss both the magnetic force and the induced field.</p>",
+   "B": "<p>This reverses the sign obtained from the antisymmetric pair of spatial derivatives of the vector potential.</p>",
+   "D": "<p>Reversing the cross product changes its sign. Suppressing the time derivative of the vector potential also loses part of the electric field.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 32,
+  "why": "<p>Substitute the changed potentials into <span class=\"fl-inline\">q\\mathbf v\\cdot\\mathbf A-q\\phi</span>. The extra terms combine by the chain rule along the particle’s path,</p><span class=\"fl-display\">\\Delta L=q(\\mathbf v\\cdot\\nabla\\chi+\\partial_t\\chi)=q\\frac{d\\chi}{dt}.</span><p>The total derivative includes both the spatial motion and the explicit time change.</p>",
+  "other": {
+   "A": "<p>This includes only the scalar-potential change and misses <span class=\"fl-inline\">q\\mathbf v\\cdot\\nabla\\chi</span>.</p>",
+   "C": "<p>The sign of the change in the scalar potential is reversed again by the minus sign in <span class=\"fl-inline\">-q\\phi</span>.</p>",
+   "D": "<p>Unchanged fields do not require unchanged Lagrangian values. The action can gain an endpoint contribution.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 33,
+  "why": "<p>The gauge change adds a fixed endpoint difference to the action, leaving the same physical motion. Meanwhile</p><span class=\"fl-display\">\\mathbf p_{\\rm can}=m\\mathbf v+q\\mathbf A,\\qquad \\Delta\\mathbf p_{\\rm can}=q\\nabla\\chi.</span><p>The mechanical momentum <span class=\"fl-inline\">\\mathbf p_{\\rm can}-q\\mathbf A=m\\mathbf v</span> stays unchanged.</p>",
+  "other": {
+   "B": "<p>Adding a gradient to <span class=\"fl-inline\">\\mathbf A</span> does not change its curl.</p>",
+   "C": "<p>The shift of canonical momentum cancels the vector potential shift in the mechanical momentum.</p>",
+   "D": "<p>The potentials can change without changing either field.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 33,
+  "why": "<p>Proper time satisfies <span class=\"fl-inline\">d\\tau=dt\\sqrt{1-v^2/c^2}</span>. Multiplying by <span class=\"fl-inline\">-mc^2</span> and identifying the coefficient of <span class=\"fl-inline\">dt</span> gives the Lagrangian. At low speed it expands to <span class=\"fl-inline\">-mc^2+mv^2/2+\\cdots</span>, recovering the Newtonian kinetic term up to a constant.</p>",
+  "other": {
+   "A": "<p>This is the total relativistic energy. The proper-time rate is <span class=\"fl-inline\">1/\\gamma</span>.</p>",
+   "B": "<p>Relativistic kinetic energy vanishes at rest, whereas the specified proper-time integrand gives <span class=\"fl-inline\">-mc^2</span> there.</p>",
+   "C": "<p>This flips the overall sign specified in the action and would give a negative leading kinetic term.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 34,
+  "why": "<p>Differentiate the square root with respect to <span class=\"fl-inline\">v_i</span>. The minus sign inside the root cancels the overall minus sign and the factor <span class=\"fl-inline\">2v_i</span> cancels the one half.</p><span class=\"fl-display\">p_i=\\frac{\\partial L}{\\partial v_i}=\\frac{mv_i}{\\sqrt{1-v^2/c^2}}=\\gamma mv_i.</span><p>The low-speed limit is <span class=\"fl-inline\">mv_i</span>.</p>",
+  "other": {
+   "A": "<p>Differentiating the square root places it in the denominator.</p>",
+   "B": "<p>There are two minus signs in the chain rule, producing positive momentum along the velocity.</p>",
+   "D": "<p>This is the leading low-speed approximation. The exact derivative retains the Lorentz factor.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 35,
+  "why": "<p>The small parameter is the dimensionless ratio <span class=\"fl-inline\">z=v^2/c^2</span>. The expansion <span class=\"fl-inline\">\\sqrt{1-z}=1-z/2+O(z^2)</span> gives</p><span class=\"fl-display\">-mc^2\\sqrt{1-v^2/c^2}=-mc^2+\\tfrac12mv^2+O(mv^4/c^2).</span><p>The overall minus sign makes the leading speed-dependent term positive.</p>",
+  "other": {
+   "A": "<p>The original expression equals <span class=\"fl-inline\">-mc^2</span> at rest, fixing the sign of the constant.</p>",
+   "B": "<p>The derivative of the square root at unit argument gives the missing one half.</p>",
+   "C": "<p>The square root decreases as speed increases. Multiplying by a negative constant makes the Lagrangian increase.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 36,
+  "why": "<p>When the endpoints in time are fixed, the rest term integrates to <span class=\"fl-inline\">-mc^2(t_2-t_1)</span> on every candidate path. Its variation is zero. Neither the position derivative nor the velocity derivative of this constant affects the mechanical equation.</p>",
+  "other": {
+   "B": "<p>A spatially constant term has zero gradient and supplies no force.</p>",
+   "C": "<p>The rest term has zero velocity derivative. Dropping it cannot alter the canonical momentum.</p>",
+   "D": "<p>Removing a constant leaves the positive coefficient of <span class=\"fl-inline\">v^2</span> unchanged.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 36,
+  "why": "<p>A test variation supported inside <span class=\"fl-inline\">(a,b)</span> leaves the rest of the action untouched. Stationarity therefore gives</p><span class=\"fl-display\">\\int_a^b\\left(L_q-\\frac{dL_{\\dot q}}{dt}\\right)\\eta\\,dt=0</span><p>for every smooth interior bump. The residual must vanish within that segment. The segment can be placed anywhere inside the full interval.</p>",
+  "other": {
+   "A": "<p>Stationarity constrains the change of the integral. Its numerical value can be nonzero.</p>",
+   "C": "<p>Paths can have different Lagrangians while agreeing at both endpoints.</p>",
+   "D": "<p>The local first-variation argument works for saddles as well as minima.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 37,
+  "why": "<p>The fixed endpoints specify which histories are compared. Varying the action gives a local equation such as <span class=\"fl-inline\">m\\ddot x=-V'(x)</span>. Given position and velocity at one time, a smooth regular force law can be integrated forward without supplying a final position.</p>",
+  "other": {
+   "B": "<p>The comparison is a mathematical operation used to derive a differential equation. It requires no search carried out by the particle.</p>",
+   "C": "<p>An ordinary mechanical Lagrangian can depend only on the current position, velocity and time.</p>",
+   "D": "<p>The final position can select which solution of the local equation satisfies a boundary-value problem.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 38,
+  "why": "<p>The action contribution to a real-time path amplitude is a unit complex phase. The ratio of phases for two paths is</p><span class=\"fl-display\">\\frac{e^{iS_2/\\hbar}}{e^{iS_1/\\hbar}}=e^{i(S_2-S_1)/\\hbar}.</span><p>Since action and <span class=\"fl-inline\">\\hbar</span> have the same units, the exponent is dimensionless. An action difference of <span class=\"fl-inline\">\\pi\\hbar</span> puts equal contributions in opposition.</p>",
+  "other": {
+   "B": "<p>A real exponential changes the magnitude instead of providing a unit phase.</p>",
+   "C": "<p>This is a phase angle. Complex amplitudes use its exponential with the imaginary unit.</p>",
+   "D": "<p>This inverse dependence would be singular at zero action and would fail to turn addition of segment actions into multiplication of phases.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 39,
+  "why": "<p>For a perturbation of size <span class=\"fl-inline\">\\epsilon</span>, neighboring paths typically differ in phase by <span class=\"fl-inline\">\\epsilon\\,\\delta S/\\hbar</span> to first order. Near a stationary path this term vanishes. Rapidly rotating contributions elsewhere tend to cancel under summation, while a neighborhood of nearly equal phases can reinforce.</p>",
+  "other": {
+   "A": "<p>Cancellation is a property of the sum. A single phase factor has unit magnitude.</p>",
+   "B": "<p>A saddle has nearby action values on both sides. Stationary phase depends on derivatives.</p>",
+   "C": "<p>Adding a constant to the action changes its value at the saddle but leaves phase differences unchanged.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 40,
+  "why": "<p>Vary the potential as <span class=\"fl-inline\">\\phi+\\epsilon\\eta</span> while keeping <span class=\"fl-inline\">\\rho</span> fixed. The linear term is <span class=\"fl-inline\">\\int(\\epsilon_0\\nabla\\phi\\cdot\\nabla\\eta-\\rho\\eta)\\,dV</span>. Integrate the gradient term by parts and use <span class=\"fl-inline\">\\eta=0</span> on the boundary.</p><span class=\"fl-display\">\\delta U=-\\int(\\epsilon_0\\nabla^2\\phi+\\rho)\\eta\\,dV.</span><p>Arbitrary interior variations then give Poisson’s equation with its negative source sign.</p>",
+  "other": {
+   "B": "<p>Integration by parts introduces a minus sign on the Laplacian term. The variation of <span class=\"fl-inline\">-\\rho\\phi</span> is also negative.</p>",
+   "C": "<p>Laplace’s equation applies only in charge-free regions for this functional.</p>",
+   "D": "<p>Stationarity with respect to field variations does not require a spatially uniform potential.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 40,
+  "why": "<p>The divergence theorem applied to <span class=\"fl-inline\">\\eta\\nabla\\phi</span> gives the boundary contribution</p><span class=\"fl-display\">\\epsilon_0\\oint_{\\partial V}\\eta\\,\\partial_n\\phi\\,dA.</span><p>A fixed surface potential requires the <b>variation</b> <span class=\"fl-inline\">\\eta</span> to vanish there. The normal electric field can remain nonzero, for instance at a charged conductor.</p>",
+  "other": {
+   "A": "<p>The prescribed voltage can be nonzero. All admissible fields have the same boundary value.</p>",
+   "B": "<p>Fixed potential constrains the tangential field on an equipotential. It does not force the normal field to vanish.</p>",
+   "C": "<p>The argument uses pointwise boundary data and requires no neutrality assumption.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 41,
+  "why": "<p>For uniform positive conductivity <span class=\"fl-inline\">\\sigma</span> and cross section <span class=\"fl-inline\">A</span>, write the axial current density as <span class=\"fl-inline\">J=I/A+u</span> with <span class=\"fl-inline\">\\int_A u\\,dA=0</span>. The power per unit length becomes</p><span class=\"fl-display\">P'=\\frac{I^2}{\\sigma A}+\\frac1\\sigma\\int_A u^2\\,dA.</span><p>The second term is nonnegative, giving a minimum for uniform current under these constraints.</p>",
+  "other": {
+   "A": "<p>The positive quadratic form follows from the stated linear Ohmic law. A different constitutive law needs its own analysis.</p>",
+   "B": "<p>Zero current is the trivial unconstrained case. Fixing a nonzero total current makes the comparison meaningful.</p>",
+   "D": "<p>Accumulation would violate the steady charge balance used for the conducting bar.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 42,
+  "why": "<p>In the Ohmic problem the functional <span class=\"fl-inline\">\\int |\\mathbf J|^2/\\sigma\\,dV</span> is power. Current conservation and the imposed boundary currents restrict its competitors. Mechanical action <span class=\"fl-inline\">\\int L\\,dt</span> has units of energy times time, and its stationary paths can be saddles. The two variational arguments have different assumptions.</p>",
+  "other": {
+   "A": "<p>Power has units of joules per second. Action has units of joule-seconds.</p>",
+   "B": "<p>Removing the imposed currents would admit zero current and change the minimization problem.</p>",
+   "C": "<p>Conservative stationary motion can occur with no dissipation at all. Stationarity alone does not classify a minimum.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 43,
+  "why": "<p><b>(a)</b> At a chosen time the function <span class=\"fl-inline\">L</span> takes numerical values of position, velocity and time as inputs. The functional <span class=\"fl-inline\">S</span> takes a whole path <span class=\"fl-inline\">q(t)</span> and returns one number. Since <span class=\"fl-inline\">L</span> has units of energy, the action has units of joule seconds, the same as angular momentum.</p><p><b>(b)</b> Take <span class=\"fl-inline\">q_\\epsilon(t)=q(t)+\\epsilon\\eta(t)</span> for small dimensionless <span class=\"fl-inline\">\\epsilon</span>. The test function has the units of <span class=\"fl-inline\">q</span> and is sufficiently smooth for the action to exist. The endpoints stay fixed for all <span class=\"fl-inline\">\\epsilon</span> if <span class=\"fl-inline\">\\eta(t_1)=\\eta(t_2)=0</span>. The endpoint slopes can change.</p><p><b>(c)</b> Differentiate the action of this family at <span class=\"fl-inline\">\\epsilon=0</span>, holding <span class=\"fl-inline\">\\eta</span> fixed.</p><span class=\"fl-display\">\\delta S[q;\\eta]=\\left.\\frac{d}{d\\epsilon}S[q+\\epsilon\\eta]\\right|_{\\epsilon=0}.</span><p>This is the coefficient of <span class=\"fl-inline\">\\epsilon</span> in the expansion of <span class=\"fl-inline\">S[q+\\epsilon\\eta]</span>. The condition for stationarity is <span class=\"fl-inline\">\\delta S[q;\\eta]=0</span> for every admissible direction.</p><p><b>(d)</b> On a rescaled interval <span class=\"fl-inline\">0\\le t\\le1</span>, suppose the first variation is <span class=\"fl-inline\">\\int_0^1(2t-1)\\eta(t)\\,dt</span>. The symmetric test <span class=\"fl-inline\">t(1-t)</span> gives zero by reflection about <span class=\"fl-inline\">1/2</span>. The equally admissible test <span class=\"fl-inline\">(2t-1)t(1-t)</span> gives</p><span class=\"fl-display\">\\int_0^1(2t-1)^2t(1-t)\\,dt=\\frac1{30}&gt;0.</span><p>A single test can miss an entire nonzero residual.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the instantaneous inputs. Identify the history as input to the action. Give the action units.</li><li><b>Part (b), 3 points.</b> Give a family through the original path. Fix both endpoint variations. Allow the endpoint velocities to vary.</li><li><b>Part (c), 3 points.</b> Form the scalar function of the parameter. Differentiate at zero. Interpret the linear coefficient.</li><li><b>Part (d), 3 points.</b> Provide a nonzero residual. Give a test that misses it. Give another admissible test that detects it.</li></ul><h4>Alternative approach</h4><p>A smooth bump supported where a continuous residual has one sign gives the general argument behind this example.</p><h4>Common errors</h4><p>Setting the endpoint displacements to zero does not require the slopes to vanish. A zero first variation alone also leaves the type of stationary point open.</p>"
+ },
+ "FRQ-02": {
+  "page": 44,
+  "why": "<p><b>(a)</b> The velocity changes by <span class=\"fl-inline\">\\epsilon\\dot\\eta</span> because it is the derivative of the varied position. Differentiate at <span class=\"fl-inline\">\\epsilon=0</span> with time fixed. Denote partial derivatives along the original path by <span class=\"fl-inline\">L_q</span> and <span class=\"fl-inline\">L_{\\dot q}</span>.</p><span class=\"fl-display\">\\delta S=\\int_{t_1}^{t_2}\\left(L_q\\eta+L_{\\dot q}\\dot\\eta\\right)\\,dt.</span><p><b>(b)</b> Let <span class=\"fl-inline\">p=L_{\\dot q}</span>. Use <span class=\"fl-inline\">p\\dot\\eta=d(p\\eta)/dt-\\dot p\\,\\eta</span>. This moves the derivative off the test function and yields</p><span class=\"fl-display\">\\delta S=[p\\eta]_{t_1}^{t_2}+\\int_{t_1}^{t_2}(L_q-\\dot p)\\eta\\,dt.</span><p>The boundary term depends on which data the problem holds fixed.</p><p><b>(c)</b> Fixed positions make <span class=\"fl-inline\">\\eta</span> zero at the endpoints. Interior variations remain arbitrary, including smooth functions supported on any small interval. If the continuous coefficient of <span class=\"fl-inline\">\\eta</span> were nonzero there, a test of the appropriate sign would contradict stationarity. Thus</p><span class=\"fl-display\">\\frac{d}{dt}\\frac{\\partial L}{\\partial\\dot q}-\\frac{\\partial L}{\\partial q}=0.</span><p><b>(d)</b> With independent <span class=\"fl-inline\">q_i</span>, vary one coordinate at a time, setting all other <span class=\"fl-inline\">\\eta_j</span> to zero. For every <span class=\"fl-inline\">i</span>,</p><span class=\"fl-display\">\\frac{d}{dt}\\frac{\\partial L}{\\partial\\dot q_i}=\\frac{\\partial L}{\\partial q_i}.</span><p>All equations come from the same <span class=\"fl-inline\">L</span> and may be coupled. Independence of the variations does not require uncoupled motion.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Vary the velocity consistently. Include both partial derivatives. Evaluate on the base path.</li><li><b>Part (b), 3 points.</b> Define canonical momentum. Transfer the derivative with its sign. Retain the endpoint term.</li><li><b>Part (c), 3 points.</b> Apply the fixed boundary conditions. Invoke the fundamental lemma with arbitrary interior tests. Give the local equation.</li><li><b>Part (d), 3 points.</b> Choose one independent variation. Write the indexed equation. Explain possible coupling.</li></ul><h4>Alternative approach</h4><p>An overall minus sign on the stationary equation is immaterial. The boundary term must agree with the chosen first-variation convention.</p><h4>Common errors</h4><p>The variations <span class=\"fl-inline\">\\eta</span> and <span class=\"fl-inline\">\\dot\\eta</span> cannot be chosen independently. Equating both coefficients to zero before integration by parts gives incorrect equations.</p>"
+ },
+ "FRQ-03": {
+  "page": 45,
+  "why": "<p><b>(a)</b> In the absence of potential energy take <span class=\"fl-inline\">L=m\\dot x^2/2</span>. Its derivative with respect to <span class=\"fl-inline\">x</span> is zero, while its velocity derivative is <span class=\"fl-inline\">m\\dot x</span>. Hence</p><span class=\"fl-display\">S[x]=\\int_{t_1}^{t_2}\\tfrac12m\\dot x^2\\,dt,\\qquad \\frac{d}{dt}(m\\dot x)=0.</span><p><b>(b)</b> Integrating gives a straight line. The displacement fixes the slope <span class=\"fl-inline\">\\bar v=(x_2-x_1)/T</span>, and the first endpoint fixes the offset.</p><span class=\"fl-display\">x_{\\rm cl}(t)=x_1+\\bar v(t-t_1).</span><p>At <span class=\"fl-inline\">t=t_2</span> this gives <span class=\"fl-inline\">x_1+(x_2-x_1)=x_2</span>.</p><p><b>(c)</b> Every admissible velocity integrates to <span class=\"fl-inline\">x_2-x_1</span>, so <span class=\"fl-inline\">\\int u\\,dt=0</span>. The cross term in the square integrates to zero. Therefore</p><span class=\"fl-display\">S=\\tfrac12mT\\bar v^2+\\tfrac12m\\int_{t_1}^{t_2}u^2\\,dt.</span><p>The last term is nonnegative for every competitor and vanishes only when <span class=\"fl-inline\">v=\\bar v</span> almost everywhere. The minimum is <span class=\"fl-inline\">m(x_2-x_1)^2/(2T)</span>.</p><p><b>(d)</b> If <span class=\"fl-inline\">x_1=x_2</span>, a piecewise path can travel at speed <span class=\"fl-inline\">v_0</span> for half the time and return at the same speed. Its velocity changes sign and its action is <span class=\"fl-inline\">mTv_0^2/2</span>. Staying put gives zero. A smooth reversal also requires velocity variation. The fixed displacement constrains the signed average.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Write the free kinetic action. Identify the two derivatives. Obtain constant momentum.</li><li><b>Part (b), 3 points.</b> Integrate the equation. Determine the velocity from displacement and duration. Verify both endpoints.</li><li><b>Part (c), 3 points.</b> Use the zero integral of the deviation. Expand and cancel the cross term. Establish the global bound and equality condition.</li><li><b>Part (d), 3 points.</b> Distinguish speed from velocity. Give a reversing path. Compare its action with the minimum.</li></ul><h4>Alternative approach</h4><p>The Cauchy–Schwarz inequality <span class=\"fl-inline\">(\\int v\\,dt)^2\\le T\\int v^2\\,dt</span> gives the same bound and constant-velocity equality case.</p><h4>Common errors</h4><p>Inferring a minimum just from zero acceleration skips the comparison with other paths. The positive variance term supplies the missing proof.</p>"
+ },
+ "FRQ-04": {
+  "page": 46,
+  "why": "<p><b>(a)</b> With the potential zero at <span class=\"fl-inline\">y=0</span>, use <span class=\"fl-inline\">L=m\\dot y^2/2-mgy</span>. The momentum is <span class=\"fl-inline\">m\\dot y</span> and the position derivative is <span class=\"fl-inline\">-mg</span>. The Euler–Lagrange equation is <span class=\"fl-inline\">m\\ddot y=-mg</span>, consistent with downward acceleration.</p><p><b>(b)</b> Integrate twice to get <span class=\"fl-inline\">y=B+At-gt^2/2</span>. The first boundary gives <span class=\"fl-inline\">B=0</span> and the second requires <span class=\"fl-inline\">AT=gT^2/2</span>. The unique stationary path is</p><span class=\"fl-display\">y_{\\rm cl}(t)=\\tfrac12g\\,t(T-t).</span><p><b>(c)</b> The velocity <span class=\"fl-inline\">g(T/2-t)</span> changes sign at <span class=\"fl-inline\">t=T/2</span>. The curvature is <span class=\"fl-inline\">-g&lt;0</span>, so the turning point is a maximum. Its height is <span class=\"fl-inline\">gT^2/8</span>, with dimensions of length.</p><p><b>(d)</b> Raising the path lowers the potential contribution to <span class=\"fl-inline\">S</span> while steeper motion can raise the kinetic cost. For <span class=\"fl-inline\">y=y_{\\rm cl}+\\eta</span> with <span class=\"fl-inline\">\\eta(0)=\\eta(T)=0</span>, integration by parts gives <span class=\"fl-inline\">\\int\\dot y_{\\rm cl}\\dot\\eta\\,dt=g\\int\\eta\\,dt</span>. This cancels the linear potential change, leaving</p><span class=\"fl-display\">S[y]-S[y_{\\rm cl}]=\\tfrac12m\\int_0^T\\dot\\eta^2\\,dt\\ge0.</span><p>The combined functional is minimized here. The two energy terms need not be individually stationary.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Choose the upward potential sign. Form kinetic minus potential energy. Derive the acceleration.</li><li><b>Part (b), 3 points.</b> Integrate the acceleration. Determine both constants. Write the path through the endpoints.</li><li><b>Part (c), 3 points.</b> Find the zero of velocity. Check the curvature. Evaluate the maximum height.</li><li><b>Part (d), 3 points.</b> Explain the competing contributions. Cancel the linear terms using the endpoints. Identify the positive remainder.</li></ul><h4>Alternative approach</h4><p>A downward coordinate gives the reflected trajectory after consistently reversing the signs of displacement and potential.</p><h4>Common errors</h4><p>Holding the endpoints fixed does not set the launch velocity to zero. The boundary data determine that velocity through the flight duration.</p>"
+ },
+ "FRQ-05": {
+  "page": 47,
+  "why": "<p><b>(a)</b> The canonical momentum is <span class=\"fl-inline\">\\partial L/\\partial\\dot x=m\\dot x</span>, and <span class=\"fl-inline\">\\partial L/\\partial x=-kx</span>. The Euler–Lagrange equation gives</p><span class=\"fl-display\">m\\ddot x=-kx.</span><p>The restoring sign is essential for a bounded oscillation with positive <span class=\"fl-inline\">k</span>.</p><p><b>(b)</b> Put <span class=\"fl-inline\">\\omega=\\sqrt{k/m}</span> in radians per second. Substitution verifies that both <span class=\"fl-inline\">\\cos\\omega t</span> and <span class=\"fl-inline\">\\sin\\omega t</span> solve <span class=\"fl-inline\">\\ddot x+\\omega^2x=0</span>. Their initial values and slopes are independent, giving the complete family</p><span class=\"fl-display\">x(t)=A\\cos\\omega t+B\\sin\\omega t.</span><p><b>(c)</b> At zero time <span class=\"fl-inline\">A=x_0</span>. At the other endpoint <span class=\"fl-inline\">x_T=x_0\\cos\\omega T+B\\sin\\omega T</span>, so</p><span class=\"fl-display\">B=\\frac{x_T-x_0\\cos\\omega T}{\\sin\\omega T}.</span><p>For a nonzero denominator this also fixes the launch velocity <span class=\"fl-inline\">\\dot x(0)=\\omega B</span> uniquely.</p><p><b>(d)</b> When <span class=\"fl-inline\">\\omega T=n\\pi</span> the endpoint becomes independent of <span class=\"fl-inline\">B</span>. Compatibility requires <span class=\"fl-inline\">x_T=(-1)^n x_0</span>. If this holds, every <span class=\"fl-inline\">B</span> yields a stationary path. If it fails, no oscillator trajectory joins the endpoints in the specified time. For example, half a period takes every launch from <span class=\"fl-inline\">x_0</span> to <span class=\"fl-inline\">-x_0</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Find the momentum. Differentiate the potential term. Obtain the restoring equation.</li><li><b>Part (b), 3 points.</b> Define the frequency. Supply two independent solutions. Form the general stationary path.</li><li><b>Part (c), 3 points.</b> Enforce the initial position. Impose the final position. Solve for the second coefficient with its domain.</li><li><b>Part (d), 3 points.</b> Identify the singular durations. State the compatibility condition. Distinguish infinitely many solutions from none.</li></ul><h4>Alternative approach</h4><p>Propagate the initial pair <span class=\"fl-inline\">(x_0,\\dot x_0)</span> with the oscillator evolution matrix and inspect its upper-right entry.</p><h4>Common errors</h4><p>Dividing by <span class=\"fl-inline\">\\sin\\omega T</span> at a zero discards the entire exceptional case. Fixing two positions at different times does not always determine a launch velocity.</p>"
+ },
+ "FRQ-06": {
+  "page": 48,
+  "why": "<p><b>(a)</b> Define <span class=\"fl-inline\">\\delta^2S</span> as the second derivative with respect to <span class=\"fl-inline\">\\epsilon</span> at zero. The linear term is <span class=\"fl-inline\">\\int_0^T(m\\dot x\\dot\\eta-kx\\eta)\\,dt</span>. It vanishes by the equation of motion and fixed endpoints. The action is quadratic, so exactly</p><span class=\"fl-display\">S[x+\\epsilon\\eta]-S[x]=\\tfrac12\\epsilon^2\\delta^2S,</span><span class=\"fl-display\">\\delta^2S=\\int_0^T(m\\dot\\eta^2-k\\eta^2)\\,dt.</span><p><b>(b)</b> The derivative is <span class=\"fl-inline\">A(\\pi/T)\\cos(\\pi t/T)</span>. Both squared sine and squared cosine integrate to <span class=\"fl-inline\">T/2</span> over the interval, giving</p><span class=\"fl-display\">\\delta^2S=\\frac{A^2T}{2}\\left(\\frac{m\\pi^2}{T^2}-k\\right).</span><p>Its sign comes entirely from the bracket.</p><p><b>(c)</b> With <span class=\"fl-inline\">\\omega=\\sqrt{k/m}</span>, the first mode has zero cost at <span class=\"fl-inline\">T=\\pi/\\omega</span>. Higher modes replace <span class=\"fl-inline\">\\pi</span> by <span class=\"fl-inline\">n\\pi</span>. Sine orthogonality makes their quadratic contributions add without cross terms. For <span class=\"fl-inline\">T&lt;\\pi/\\omega</span> every nonzero fixed-endpoint variation costs action. At equality the first mode is flat and the others positive. For larger <span class=\"fl-inline\">T</span> the first mode is negative while sufficiently high modes are positive, giving a saddle whenever a stationary path exists.</p><p><b>(d)</b> The equation of motion sets the linear variation to zero for every allowed test. A negative quadratic term tells us that the action decreases in one direction to second order. This does not change the vanishing first derivative. Even a saddle therefore obeys <span class=\"fl-inline\">m\\ddot x+kx=0</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define the second variation. Cancel the linear term. Retain the quadratic change and its prefactor.</li><li><b>Part (b), 3 points.</b> Differentiate the sine mode. Evaluate both squared integrals. Give the signed coefficient.</li><li><b>Part (c), 3 points.</b> Find the first zero. Use the higher-mode spectrum. Classify shorter, equal and longer durations.</li><li><b>Part (d), 3 points.</b> Identify the first-order condition. Interpret negative curvature. Explain compatibility with the local dynamics.</li></ul><h4>Alternative approach</h4><p>The fixed-endpoint inequality <span class=\"fl-inline\">\\int\\dot\\eta^2dt\\ge(\\pi/T)^2\\int\\eta^2dt</span> supplies the lower bound, with equality for the first sine mode.</p><h4>Common errors</h4><p>One positive test is insufficient for a minimum. A single negative test refutes a minimum, and a positive test as well establishes the saddle.</p>"
+ },
+ "FRQ-07": {
+  "page": 49,
+  "why": "<p><b>(a)</b> Put <span class=\"fl-inline\">p=L_{\\dot q}</span> and <span class=\"fl-inline\">\\eta=\\delta q</span>. The product rule gives <span class=\"fl-inline\">p\\dot\\eta=d(p\\eta)/dt-\\dot p\\,\\eta</span>. Since <span class=\"fl-inline\">\\eta(t_1)=0</span> only the final endpoint contributes,</p><span class=\"fl-display\">\\delta S=\\int_{t_1}^{t_2}(L_q-\\dot p)\\eta\\,dt+p(t_2)\\eta(t_2).</span><p><b>(b)</b> First choose interior variations to get <span class=\"fl-inline\">\\dot p=L_q</span>. With that equation enforced, the only remaining variation is <span class=\"fl-inline\">p(t_2)\\eta(t_2)</span>. Its arbitrary endpoint multiplier requires <span class=\"fl-inline\">p(t_2)=0</span>. This is a condition on the canonical momentum.</p><p><b>(c)</b> For a prescribed <span class=\"fl-inline\">q(t_2)</span> every admissible variation has <span class=\"fl-inline\">\\eta(t_2)=0</span>. The boundary term then vanishes for any value of <span class=\"fl-inline\">p(t_2)</span>. The prescribed position supplies the second piece of boundary data. Imposing a further zero momentum would generally overconstrain the trajectory.</p><p><b>(d)</b> The action gains <span class=\"fl-inline\">F(q(t_2),t_2)-F(q(t_1),t_1)</span>. At fixed times the extra variation is <span class=\"fl-inline\">F_q(t_2)\\eta(t_2)</span>, so the new natural condition is</p><span class=\"fl-display\">p(t_2)+F_q(q(t_2),t_2)=0.</span><p>For a free particle and <span class=\"fl-inline\">F=\\alpha q</span> the bulk equation still gives constant velocity. Its selected value changes from zero to <span class=\"fl-inline\">-\\alpha/m</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the momentum. Integrate the velocity term by parts. Remove only the fixed initial term.</li><li><b>Part (b), 3 points.</b> Apply the bulk equation. Use the free endpoint variation. Identify the natural condition.</li><li><b>Part (c), 3 points.</b> Set the prescribed endpoint variation to zero. Allow nonzero final momentum. Count the boundary data.</li><li><b>Part (d), 3 points.</b> Reduce the added term to endpoints. Derive the modified condition. Demonstrate its effect on a free path.</li></ul><h4>Alternative approach</h4><p>The transformed canonical momentum is <span class=\"fl-inline\">p'=p+F_q</span>. Applying the free endpoint rule to <span class=\"fl-inline\">p'</span> gives the same result.</p><h4>Common errors</h4><p>No variation of the endpoint time is allowed here. A freely varying time would introduce an additional boundary term.</p>"
+ },
+ "FRQ-08": {
+  "page": 50,
+  "why": "<p><b>(a)</b> For <span class=\"fl-inline\">\\mathbf r=r\\hat{\\mathbf e}_r</span>, the radial basis vector obeys <span class=\"fl-inline\">\\dot{\\hat{\\mathbf e}}_r=\\dot\\theta\\hat{\\mathbf e}_\\theta</span>. Thus the velocity components are <span class=\"fl-inline\">\\dot r</span> and <span class=\"fl-inline\">r\\dot\\theta</span>. Orthogonality gives</p><span class=\"fl-display\">L=\\frac m2(\\dot r^2+r^2\\dot\\theta^2).</span><p><b>(b)</b> The radial momentum is <span class=\"fl-inline\">m\\dot r</span> and the position derivative is <span class=\"fl-inline\">mr\\dot\\theta^2</span>. Equating the first momentum’s time derivative to the second expression gives</p><span class=\"fl-display\">\\ddot r-r\\dot\\theta^2=0.</span><p>A growing radial coordinate can have positive curvature even for a free particle.</p><p><b>(c)</b> The angle does not appear explicitly, so <span class=\"fl-inline\">\\partial L/\\partial\\theta=0</span> and</p><span class=\"fl-display\">p_\\theta=mr^2\\dot\\theta,\\qquad \\frac{dp_\\theta}{dt}=0.</span><p>This is angular momentum perpendicular to the plane about the chosen origin. Its units are mass times area per time.</p><p><b>(d)</b> Differentiate the velocity using <span class=\"fl-inline\">\\dot{\\hat{\\mathbf e}}_\\theta=-\\dot\\theta\\hat{\\mathbf e}_r</span>. The radial acceleration is the left side of part (b), while the transverse acceleration is</p><span class=\"fl-display\">r\\ddot\\theta+2\\dot r\\dot\\theta=\\frac1r\\frac d{dt}(r^2\\dot\\theta)=0.</span><p>Both components vanish. The Cartesian velocity is therefore constant, and the coordinate terms arise from the rotating basis.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Differentiate the moving basis. Identify the velocity components. Obtain the polar kinetic energy.</li><li><b>Part (b), 3 points.</b> Find the radial momentum. Differentiate the metric factor. Derive the radial equation.</li><li><b>Part (c), 3 points.</b> Identify the cyclic coordinate. Compute the angular momentum. State its conservation.</li><li><b>Part (d), 3 points.</b> Differentiate the angular basis. Show transverse acceleration vanishes. Infer inertial motion from both components.</li></ul><h4>Alternative approach</h4><p>Substituting a straight path such as <span class=\"fl-inline\">(x,y)=(vt,b)</span> gives <span class=\"fl-inline\">r^2=b^2+v^2t^2</span> and constant <span class=\"fl-inline\">r^2\\dot\\theta=-bv</span>.</p><h4>Common errors</h4><p>Omitting <span class=\"fl-inline\">r^2</span> from the angular kinetic term gives the wrong dimensions, momentum and radial dynamics. The polar chart is singular at the origin.</p>"
+ },
+ "FRQ-09": {
+  "page": 51,
+  "why": "<p><b>(a)</b> The radial derivatives are <span class=\"fl-inline\">L_{\\dot r}=m\\dot r</span> and <span class=\"fl-inline\">L_r=mr\\dot\\theta^2-V'(r)</span>. The angular derivatives are <span class=\"fl-inline\">L_{\\dot\\theta}=mr^2\\dot\\theta</span> and <span class=\"fl-inline\">L_\\theta=0</span>. Hence</p><span class=\"fl-display\">m(\\ddot r-r\\dot\\theta^2)=-V'(r),\\qquad \\frac d{dt}(mr^2\\dot\\theta)=0.</span><p><b>(b)</b> An infinitesimal sector has signed area <span class=\"fl-inline\">dA=r^2d\\theta/2</span>. Let <span class=\"fl-inline\">\\ell=mr^2\\dot\\theta</span> be the constant angular momentum. Then</p><span class=\"fl-display\">\\frac{dA}{dt}=\\frac{\\ell}{2m}.</span><p>The area swept in any interval of duration <span class=\"fl-inline\">\\Delta t</span> is <span class=\"fl-inline\">\\ell\\Delta t/(2m)</span>, independent of where the interval begins.</p><p><b>(c)</b> The potential is time independent. In the conserved energy <span class=\"fl-inline\">T+V</span>, eliminate <span class=\"fl-inline\">\\dot\\theta</span> using <span class=\"fl-inline\">\\dot\\theta=\\ell/(mr^2)</span>.</p><span class=\"fl-display\">E=\\tfrac12m\\dot r^2+V_{\\rm eff}(r),\\qquad V_{\\rm eff}=V(r)+\\frac{\\ell^2}{2mr^2}.</span><p>At fixed <span class=\"fl-inline\">\\ell</span>, <span class=\"fl-inline\">-V_{\\rm eff}'=-V'(r)+\\ell^2/(mr^3)</span>, exactly <span class=\"fl-inline\">m\\ddot r</span> from part (a). The extra positive term in the energy is the centrifugal barrier.</p><p><b>(d)</b> Replacing <span class=\"fl-inline\">\\theta</span> by <span class=\"fl-inline\">\\theta+\\alpha</span> for constant <span class=\"fl-inline\">\\alpha</span> changes neither the kinetic energy nor <span class=\"fl-inline\">V(r)</span>. Rotational invariance makes the angle cyclic and thus conserves its conjugate momentum. If an angle-dependent potential were added, its derivative would produce a torque <span class=\"fl-inline\">\\dot\\ell=-\\partial_\\theta V</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Compute the radial derivatives. Include the angular kinetic term in the radial equation. Obtain the angular conservation equation.</li><li><b>Part (b), 3 points.</b> Use the area of a sector. Substitute the conserved momentum. Infer equal area in equal time.</li><li><b>Part (c), 3 points.</b> Identify the conserved energy. Eliminate the angular speed. Check the effective radial force.</li><li><b>Part (d), 3 points.</b> Specify the rotation. Check invariance of both terms. Connect the symmetry with the conserved quantity.</li></ul><h4>Alternative approach</h4><p>The torque of a central force about the center is zero. The vector relation <span class=\"fl-inline\">\\dot{\\mathbf L}=\\mathbf r\\times\\mathbf F</span> gives the same area law.</p><h4>Common errors</h4><p>Eliminate <span class=\"fl-inline\">\\dot\\theta</span> in the energy or use a proper reduced variational principle. Simply substituting a fixed <span class=\"fl-inline\">\\ell</span> into <span class=\"fl-inline\">L</span> before varying <span class=\"fl-inline\">r</span> can give the wrong sign.</p>"
+ },
+ "FRQ-10": {
+  "page": 52,
+  "why": "<p><b>(a)</b> Set <span class=\"fl-inline\">\\mathbf d=\\mathbf r_1-\\mathbf r_2</span> and <span class=\"fl-inline\">d=|\\mathbf d|</span>. Each kinetic energy appears once and the interaction is shared by the pair.</p><span class=\"fl-display\">L=\\tfrac12m_1|\\dot{\\mathbf r}_1|^2+\\tfrac12m_2|\\dot{\\mathbf r}_2|^2-V(d).</span><p><b>(b)</b> Varying <span class=\"fl-inline\">\\mathbf r_1</span> at fixed <span class=\"fl-inline\">\\mathbf r_2</span> gives <span class=\"fl-inline\">\\partial_{\\dot{\\mathbf r}_1}L=m_1\\dot{\\mathbf r}_1</span> and <span class=\"fl-inline\">\\nabla_1 L=-\\nabla_1V</span>. Repeating for the second particle yields</p><span class=\"fl-display\">m_1\\ddot{\\mathbf r}_1=-\\nabla_1V,\\qquad m_2\\ddot{\\mathbf r}_2=-\\nabla_2V.</span><p><b>(c)</b> For <span class=\"fl-inline\">d&gt;0</span> the derivatives of <span class=\"fl-inline\">d</span> with respect to the two positions are <span class=\"fl-inline\">\\hat{\\mathbf d}</span> and <span class=\"fl-inline\">-\\hat{\\mathbf d}</span>. Thus <span class=\"fl-inline\">\\mathbf F_1=-V'(d)\\hat{\\mathbf d}</span> and <span class=\"fl-inline\">\\mathbf F_2=+V'(d)\\hat{\\mathbf d}</span>. They cancel in the sum and act along the line joining the particles.</p><p><b>(d)</b> A configuration requires three coordinates per particle, hence six in total. With <span class=\"fl-inline\">M=m_1+m_2</span> and <span class=\"fl-inline\">\\mathbf R=(m_1\\mathbf r_1+m_2\\mathbf r_2)/M</span>, addition of the equations gives</p><span class=\"fl-display\">M\\ddot{\\mathbf R}=\\mathbf F_1+\\mathbf F_2=0.</span><p>Total momentum <span class=\"fl-inline\">M\\dot{\\mathbf R}</span> is constant, so the center of mass travels uniformly even if the relative motion is accelerated.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define separation. Include the two kinetic terms. Subtract the pair energy once.</li><li><b>Part (b), 3 points.</b> Use independent variations. Derive the first force law. Derive the second force law.</li><li><b>Part (c), 3 points.</b> Differentiate the distance with respect to both positions. Evaluate the two gradients. Establish cancellation.</li><li><b>Part (d), 3 points.</b> Count the configuration coordinates. Form the weighted center. Infer momentum conservation and uniform motion.</li></ul><h4>Alternative approach</h4><p>A simultaneous translation leaves the interaction unchanged. Expressing the kinetic energy in center-of-mass and relative coordinates makes the conserved total momentum explicit.</p><h4>Common errors</h4><p>Configuration space needs six positions. Including velocities counts phase-space data instead. Equal forces in magnitude do not imply equal accelerations for unequal masses.</p>"
+ },
+ "FRQ-11": {
+  "page": 53,
+  "why": "<p><b>(a)</b> The time derivative is taken along the entire trial path. Integrating it gives only the endpoint difference,</p><span class=\"fl-display\">S'[q]-S[q]=F(q_2,t_2)-F(q_1,t_1).</span><p>Here <span class=\"fl-inline\">q_i=q(t_i)</span>. The derivative has units of energy as required for addition to <span class=\"fl-inline\">L</span>.</p><p><b>(b)</b> When positions and times are fixed the endpoint difference is constant across all trial paths. Its variation is <span class=\"fl-inline\">[F_q\\eta]_{t_1}^{t_2}=0</span>. Hence <span class=\"fl-inline\">\\delta S'=\\delta S</span> for arbitrary interior variations and the stationary paths satisfy the same Euler–Lagrange equation.</p><p><b>(c)</b> The chain rule gives <span class=\"fl-inline\">dF/dt=F_q\\dot q+F_t</span>. Taking a partial velocity derivative at fixed <span class=\"fl-inline\">q,t</span> yields</p><span class=\"fl-display\">p'=\\frac{\\partial L'}{\\partial\\dot q}=p+F_q.</span><p>The extra momentum can vary with position even though the acceleration law agrees.</p><p><b>(d)</b> For a free particle take <span class=\"fl-inline\">F=\\alpha q</span>. The action changes by <span class=\"fl-inline\">\\alpha(q_2-q_1)</span> and the momentum by <span class=\"fl-inline\">\\alpha</span>. The new equation <span class=\"fl-inline\">d(m\\dot q+\\alpha)/dt=0</span> gives the same constant velocity and the same fixed-endpoint trajectory. The additive offsets have no effect on that prediction.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Recognize the total derivative. Integrate with the correct endpoint signs. Identify the endpoint data.</li><li><b>Part (b), 3 points.</b> Hold both endpoint events fixed. Show that the extra variation vanishes. Infer identical interior dynamics.</li><li><b>Part (c), 3 points.</b> Apply the chain rule. Differentiate at fixed position and time. Obtain the momentum shift.</li><li><b>Part (d), 3 points.</b> Supply an explicit nonconstant endpoint function. Evaluate the two offsets. Check the path equation.</li></ul><h4>Alternative approach</h4><p>Applying the Euler–Lagrange operator to <span class=\"fl-inline\">F_q\\dot q+F_t</span> directly gives zero by equality of mixed partial derivatives.</p><h4>Common errors</h4><p>The added term need not vanish along a path. If endpoint positions are free, its boundary variation may affect the natural condition.</p>"
+ },
+ "FRQ-12": {
+  "page": 54,
+  "why": "<p><b>(a)</b> With <span class=\"fl-inline\">\\mathbf v=\\dot{\\mathbf r}</span> the Lagrangian is</p><span class=\"fl-display\">L=\\tfrac12m v^2+q\\mathbf v\\cdot\\mathbf A-q\\phi.</span><p>Both potentials are evaluated at <span class=\"fl-inline\">(\\mathbf r(t),t)</span>. The term linear in velocity is <span class=\"fl-inline\">q\\mathbf v\\cdot\\mathbf A</span>. All three terms have units of energy.</p><p><b>(b)</b> Transform both potentials. The minus sign of the scalar coupling reverses the sign of its gauge change. Along the particle trajectory,</p><span class=\"fl-display\">L'-L=q(\\mathbf v\\cdot\\nabla\\chi+\\partial_t\\chi)=q\\frac{d\\chi}{dt}.</span><p>The convective part of the derivative is essential for a moving particle.</p><p><b>(c)</b> Integration gives <span class=\"fl-inline\">S'-S=q[\\chi(\\mathbf r_2,t_2)-\\chi(\\mathbf r_1,t_1)]</span>. Since both endpoint events are specified, this difference is identical for every admissible history. The first variations and hence the equations of motion agree.</p><p><b>(d)</b> Canonical momentum is <span class=\"fl-inline\">\\mathbf p=m\\mathbf v+q\\mathbf A</span>, hence <span class=\"fl-inline\">\\mathbf p'=\\mathbf p+q\\nabla\\chi</span>. The kinetic momentum <span class=\"fl-inline\">\\mathbf p'-q\\mathbf A'=m\\mathbf v</span> is unchanged. For smooth <span class=\"fl-inline\">\\chi</span>,</p><span class=\"fl-display\">\\Delta\\mathbf B=\\nabla\\times\\nabla\\chi=0,</span><span class=\"fl-display\">\\Delta\\mathbf E=\\nabla\\partial_t\\chi-\\partial_t\\nabla\\chi=0.</span><p>The physical Lorentz force therefore agrees in the two descriptions.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Give the nonrelativistic kinetic term. Use the signed scalar coupling. Identify the vector coupling along the path.</li><li><b>Part (b), 3 points.</b> Apply both changes. Track the scalar sign. Recognize the total path derivative.</li><li><b>Part (c), 3 points.</b> Integrate the derivative. Apply fixed spacetime endpoints. Conclude identical stationary dynamics.</li><li><b>Part (d), 3 points.</b> Give the canonical shift. Cancel the kinetic-momentum shift. Verify both field identities.</li></ul><h4>Alternative approach</h4><p>A direct derivation of the Lorentz force in both gauges also demonstrates the equality of particle trajectories with matching physical initial data.</p><h4>Common errors</h4><p>Transforming only the vector potential generally changes the electric field when <span class=\"fl-inline\">\\chi</span> depends on time. The canonical momentum alone is gauge dependent.</p>"
+ },
+ "FRQ-13": {
+  "page": 55,
+  "why": "<p><b>(a)</b> Differentiation at fixed position gives the canonical momentum <span class=\"fl-inline\">p_i=mv_i+qA_i</span>. The particle samples a changing position as well as a changing time, hence</p><span class=\"fl-display\">\\dot p_i=m\\dot v_i+q\\partial_t A_i+qv_j\\partial_j A_i.</span><p>Here <span class=\"fl-inline\">\\partial_j</span> means differentiation with respect to <span class=\"fl-inline\">x_j</span>. The last term is the change caused by moving through the spatial field.</p><p><b>(b)</b> In a coordinate partial derivative treat velocities as independent variables. The kinetic term has no explicit position dependence, and the potentials give</p><span class=\"fl-display\">\\frac{\\partial L}{\\partial x_i}=qv_j\\partial_i A_j-q\\partial_i\\phi.</span><p>The derivative index on <span class=\"fl-inline\">A_j</span> is now <span class=\"fl-inline\">i</span>, unlike the convective term above.</p><p><b>(c)</b> Set <span class=\"fl-inline\">\\dot p_i=\\partial_iL</span> and rearrange the two derivatives of <span class=\"fl-inline\">\\mathbf A</span>. The component identity is</p><span class=\"fl-display\">v_j(\\partial_i A_j-\\partial_j A_i)=[\\mathbf v\\times(\\nabla\\times\\mathbf A)]_i.</span><p>With <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi-\\partial_t\\mathbf A</span> and <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span> the result is <span class=\"fl-inline\">m\\dot{\\mathbf v}=q(\\mathbf E+\\mathbf v\\times\\mathbf B)</span>.</p><p><b>(d)</b> At a fixed point, reversing the velocity reverses <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span>. A position-only force <span class=\"fl-inline\">-\\nabla V(\\mathbf x)</span> would stay unchanged. The magnetic force also has zero instantaneous power because <span class=\"fl-inline\">\\mathbf v\\cdot(\\mathbf v\\times\\mathbf B)=0</span>, consistent with a force that can redirect motion without changing the speed.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Find the canonical momentum. Include explicit time variation. Include motion through spatial gradients.</li><li><b>Part (b), 3 points.</b> Hold velocity fixed. Differentiate the vector coupling. Retain the negative scalar gradient.</li><li><b>Part (c), 3 points.</b> Equate the two derivatives. Identify the antisymmetric magnetic term. Recover the full signed force.</li><li><b>Part (d), 3 points.</b> Test velocity reversal. Compare with a position gradient. Check magnetic power.</li></ul><h4>Alternative approach</h4><p>A vector derivation uses <span class=\"fl-inline\">\\nabla(\\mathbf v\\cdot\\mathbf A)=(\\mathbf v\\cdot\\nabla)\\mathbf A+\\mathbf v\\times(\\nabla\\times\\mathbf A)</span> with <span class=\"fl-inline\">\\mathbf v</span> fixed during the spatial differentiation.</p><h4>Common errors</h4><p>A total time derivative along the trajectory is different from an explicit time derivative at fixed position. Omitting the convective term spoils the magnetic force.</p>"
+ },
+ "FRQ-14": {
+  "page": 56,
+  "why": "<p><b>(a)</b> Since <span class=\"fl-inline\">d\\tau=dt\\sqrt{1-v^2/c^2}</span>, the Lagrangian in laboratory time is <span class=\"fl-inline\">L_0=-mc^2\\sqrt{1-v^2/c^2}</span>. The chain rule gives</p><span class=\"fl-display\">\\frac{\\partial L_0}{\\partial v_i}=\\frac{mv_i}{\\sqrt{1-v^2/c^2}}=\\gamma m v_i.</span><p>The two minus signs cancel and the momentum points along the velocity.</p><p><b>(b)</b> In SI units add the velocity-dependent vector coupling and the negative scalar coupling.</p><span class=\"fl-display\">L=L_0+q\\mathbf v\\cdot\\mathbf A-q\\phi.</span><p>The canonical momentum is <span class=\"fl-inline\">\\gamma m\\mathbf v+q\\mathbf A</span>, while the mechanical momentum is <span class=\"fl-inline\">\\gamma m\\mathbf v</span>.</p><p><b>(c)</b> Substitute <span class=\"fl-inline\">z=v^2/c^2</span> in <span class=\"fl-inline\">\\sqrt{1-z}=1-z/2+O(z^2)</span>. Then</p><span class=\"fl-display\">L_0=-mc^2+\\tfrac12mv^2+O(mv^4/c^2).</span><p>For fixed integration times the constant shifts every action by the same amount. The leading dynamical term is the Newtonian kinetic energy.</p><p><b>(d)</b> The Legendre transform of the free Lagrangian gives</p><span class=\"fl-display\">E_0=\\mathbf p\\cdot\\mathbf v-L_0=\\gamma m v^2+\\frac{mc^2}{\\gamma}=\\gamma mc^2.</span><p>Here <span class=\"fl-inline\">1/\\gamma^2=1-v^2/c^2</span>. At rest the energy is <span class=\"fl-inline\">+mc^2</span> while <span class=\"fl-inline\">L_0=-mc^2</span>. The kinetic energy is <span class=\"fl-inline\">(\\gamma-1)mc^2</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Convert proper time. Write the free Lagrangian. Differentiate to obtain relativistic momentum.</li><li><b>Part (b), 3 points.</b> Add the vector coupling. Use the signed scalar term. Distinguish canonical from mechanical momentum.</li><li><b>Part (c), 3 points.</b> Expand the square root. Keep coefficients and dimensions. Explain why the constant drops from variation.</li><li><b>Part (d), 3 points.</b> Use the Legendre transform. Simplify to the total energy. Compare rest values and kinetic energy.</li></ul><h4>Alternative approach</h4><p>Starting from the invariant free action in coordinate increments gives the same laboratory expression once <span class=\"fl-inline\">dt</span> is factored out.</p><h4>Common errors</h4><p>A remainder written solely as a power of speed has the wrong units here. The square-root expansion is in the dimensionless variable <span class=\"fl-inline\">v^2/c^2</span>.</p>"
+ },
+ "FRQ-15": {
+  "page": 57,
+  "why": "<p><b>(a)</b> Choose times <span class=\"fl-inline\">t_1&lt;a&lt;b&lt;t_2</span> and a smooth variation supported inside <span class=\"fl-inline\">[a,b]</span>. The exterior portions of the action do not change, so</p><span class=\"fl-display\">\\delta S_{[t_1,t_2]}=\\delta S_{[a,b]}.</span><p>A nonzero first variation in the segment would contradict stationarity of the full path. Arbitrary localized tests also give the interior equation throughout the segment, which then ensures stationarity for variations vanishing at its endpoints.</p><p><b>(b)</b> Interior test functions force <span class=\"fl-inline\">dL_{\\dot q}/dt=L_q</span> at each time. For a regular mechanical Lagrangian one can solve for acceleration using the present position, velocity and time. Initial position and velocity then determine a local solution under usual uniqueness assumptions. Endpoint data select a member of this family without requiring the particle to know its destination.</p><p><b>(c)</b> In the usual action convention each path contributes a factor <span class=\"fl-inline\">e^{iS[q]/\\hbar}</span>. Action and <span class=\"fl-inline\">\\hbar</span> are both in joule seconds. The exponent is dimensionless, and paths separated in action by <span class=\"fl-inline\">2\\pi\\hbar</span> have the same phase factor.</p><p><b>(d)</b> Compare nearby paths through</p><span class=\"fl-display\">S[q+\\epsilon\\eta]-S[q]=\\epsilon\\delta S+\\tfrac12\\epsilon^2\\delta^2S+\\cdots.</span><p>Where <span class=\"fl-inline\">\\delta S</span> is nonzero, even a small displacement can wind the phase rapidly on the scale of <span class=\"fl-inline\">\\hbar</span>, causing cancellation in the sum. At a stationary path the linear change vanishes and a neighborhood can reinforce. Several stationary paths can contribute together. The individual phases of other paths still have unit magnitude.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Divide the additive action. Localize a permissible variation. Deduce segment stationarity.</li><li><b>Part (b), 3 points.</b> State the local equation. Explain evolution from initial data. Interpret the endpoint description.</li><li><b>Part (c), 3 points.</b> Write the phase factor. Check dimensions. Identify a full phase cycle.</li><li><b>Part (d), 3 points.</b> Expand the action. Explain cancellation away from stationarity. Explain local reinforcement and possible multiple paths.</li></ul><h4>Alternative approach</h4><p>A finite-dimensional oscillatory integral with a stationary point illustrates the same cancellation mechanism before taking a path limit.</p><h4>Common errors</h4><p>The argument concerns interference of amplitudes. Selecting a path of smallest numerical action would miss stationary saddles and the phases of competing contributions.</p>"
+ },
+ "FRQ-16": {
+  "page": 58,
+  "why": "<p><b>(a)</b> Use the functional</p><span class=\"fl-display\">\\mathcal U[\\phi]=\\int_V\\left(\\frac{\\epsilon_0}{2}|\\nabla\\phi|^2-\\rho\\phi\\right)dV.</span><p>The first term is the field energy density. The specified source provides a linear term, so this variational functional differs from the field energy alone. All trial potentials agree with the prescribed boundary values.</p><p><b>(b)</b> Hold <span class=\"fl-inline\">\\rho</span> fixed. Squaring <span class=\"fl-inline\">\\nabla\\phi+\\epsilon\\nabla f</span> gives a linear term <span class=\"fl-inline\">2\\epsilon\\nabla\\phi\\cdot\\nabla f</span>. Thus</p><span class=\"fl-display\">\\delta\\mathcal U=\\int_V(\\epsilon_0\\nabla\\phi\\cdot\\nabla f-\\rho f)\\,dV.</span><p>The test field <span class=\"fl-inline\">f</span> vanishes on the boundary and is arbitrary in the interior.</p><p><b>(c)</b> Use <span class=\"fl-inline\">\\nabla\\cdot(f\\nabla\\phi)=\\nabla f\\cdot\\nabla\\phi+f\\nabla^2\\phi</span>. The divergence contributes <span class=\"fl-inline\">\\epsilon_0\\oint_{\\partial V}f\\partial_n\\phi\\,dA=0</span>. Therefore</p><span class=\"fl-display\">0=-\\int_V(\\epsilon_0\\nabla^2\\phi+\\rho)f\\,dV,\\qquad \\nabla^2\\phi=-\\rho/\\epsilon_0.</span><p>Arbitrary interior variations force the local equation.</p><p><b>(d)</b> The trial path becomes a field, time derivatives become spatial gradients and the endpoint term becomes a boundary flux. For integrand <span class=\"fl-inline\">u(\\phi,\\nabla\\phi,\\mathbf r)</span> the field equation is <span class=\"fl-inline\">\\partial u/\\partial\\phi-\\nabla\\cdot(\\partial u/\\partial(\\nabla\\phi))=0</span>. This follows from the same argument with arbitrary test functions.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Write the gradient energy. Include the signed source coupling. Define the admissible potentials.</li><li><b>Part (b), 3 points.</b> Expand the square. Differentiate the source term. Specify the test-field boundary data.</li><li><b>Part (c), 3 points.</b> Integrate by parts. Show why the surface term vanishes. Derive the sign and coefficient of Poisson’s equation.</li><li><b>Part (d), 3 points.</b> Match path and field variables. Match boundary terms. State the field Euler–Lagrange equation.</li></ul><h4>Alternative approach</h4><p>Multiplying the entire functional by a nonzero constant leaves its stationary equation unchanged. A negative factor reverses the minimum and maximum classifications.</p><h4>Common errors</h4><p>Fixed potential implies <span class=\"fl-inline\">f=0</span> on the surface. It imposes no zero normal derivative of <span class=\"fl-inline\">\\phi</span> there. The volume density remains fixed under the variation.</p>"
+ },
+ "FRQ-17": {
+  "page": 59,
+  "why": "<p><b>(a)</b> Vary <span class=\"fl-inline\">\\epsilon_0|\\nabla\\phi|^2/2</span> to obtain <span class=\"fl-inline\">\\epsilon_0\\nabla\\phi\\cdot\\nabla f</span>. Integrating the gradient of <span class=\"fl-inline\">f</span> by parts gives a bulk contribution <span class=\"fl-inline\">-\\epsilon_0\\int_V f\\nabla^2\\phi\\,dV</span> and the surface term</p><span class=\"fl-display\">\\epsilon_0\\oint_{\\partial V}f\\,\\partial_n\\phi\\,dA,\\qquad \\partial_n\\phi=\\mathbf n\\cdot\\nabla\\phi.</span><p><b>(b)</b> A prescribed conductor potential is the same for every admissible trial field. Therefore <span class=\"fl-inline\">f=0</span> there, even if the specified potential is nonzero. The normal electric field <span class=\"fl-inline\">-\\partial_n\\phi</span> can remain nonzero and is related to surface charge.</p><p><b>(c)</b> On a freely varied patch, stationarity for every <span class=\"fl-inline\">f</span> forces <span class=\"fl-inline\">\\partial_n\\phi=0</span> if the functional contains no other surface contribution. For example, adding <span class=\"fl-inline\">-\\int_{\\rm patch}g\\phi\\,dA</span> gives</p><span class=\"fl-display\">\\epsilon_0\\partial_n\\phi=g.</span><p>Here the sign of <span class=\"fl-inline\">g</span> uses the stated outward normal of the field region. An isolated equipotential conductor with only one unknown common potential permits a constant variation over its surface and leads instead to an integrated constraint.</p><p><b>(d)</b> Two fields can satisfy the same Poisson equation while having different normal fluxes and different potentials at the boundary. Fixing a voltage restricts the trial class. Specifying flux through a surface functional changes the boundary stationarity condition. Dropping the boundary term before making that choice loses the distinction between these physical setups.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Vary the squared gradient. Separate the bulk term. Give the outward surface term.</li><li><b>Part (b), 3 points.</b> Identify the fixed boundary value. Set its variation to zero. Allow nonzero normal field.</li><li><b>Part (c), 3 points.</b> State the pointwise natural condition. Show how a boundary functional changes it. Distinguish an equipotential variation from pointwise freedom.</li><li><b>Part (d), 3 points.</b> Identify the shared interior equation. Contrast voltage and flux data. Explain why the surface term must be kept.</li></ul><h4>Alternative approach</h4><p>The same condition follows by integrating the weak Poisson equation against test fields supported near the boundary.</p><h4>Common errors</h4><p>The normal of a region surrounding a conductor points into the conductor on its inner boundary. Reversing the normal changes the sign of a prescribed flux.</p>"
+ },
+ "FRQ-18": {
+  "page": 60,
+  "why": "<p><b>(a)</b> Put the trial field in <span class=\"fl-inline\">\\mathcal U=\\int_V(\\epsilon_0|\\nabla\\phi|^2/2-\\rho\\phi)\\,dV</span>. The parameter derivative is</p><span class=\"fl-display\">U'(a)=\\int_V(\\epsilon_0\\nabla\\phi_{\\rm trial}\\cdot\\nabla f-\\rho f)\\,dV.</span><p>Set this to zero. The residual is orthogonal to this trial direction, which need not make the local equation exact everywhere.</p><p><b>(b)</b> Set <span class=\"fl-inline\">c+2da=0</span> and note <span class=\"fl-inline\">U''=2d&gt;0</span>. Completing the square gives</p><span class=\"fl-display\">a_*=-\\frac c{2d},\\qquad U(a_*)=U_0-\\frac{c^2}{4d}.</span><p>The improvement is positive for <span class=\"fl-inline\">c\\ne0</span> and vanishes when the base field is already stationary in this direction.</p><p><b>(c)</b> Set every new coefficient to zero to recover the original trial space. Its old optimizer remains available. For nested admissible spaces and an exact minimum,</p><span class=\"fl-display\">U_{\\rm exact}\\le U_{\\rm larger}\\le U_{\\rm smaller}.</span><p>The bound concerns the value of the specified functional. A particular pointwise field error can increase even as this value improves.</p><p><b>(d)</b> A stationary saddle need not lie below the trial values. Violating the essential boundary data also takes a trial outside the comparison class. Finally, a functional for a different electrical constraint or an energy lacking the prescribed source term may minimize a different problem. None supplies the asserted bound on the original minimum.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use admissible boundary data. Differentiate in the trial direction. Interpret the one-parameter stationarity condition.</li><li><b>Part (b), 3 points.</b> Differentiate the polynomial. Determine the minimizing coefficient. Evaluate its value and check curvature.</li><li><b>Part (c), 3 points.</b> Establish inclusion of trial spaces. Compare the optimized values. Specify the quantity controlled.</li><li><b>Part (d), 3 points.</b> Require an actual minimum. Require admissible trials. Use the functional for the stated electrical data.</li></ul><h4>Alternative approach</h4><p>For the fixed-source quadratic functional the excess over its exact solution equals <span class=\"fl-inline\">\\epsilon_0\\int|\\nabla(\\phi_{\\rm trial}-\\phi_{\\rm exact})|^2dV/2</span> with matching boundary values.</p><h4>Common errors</h4><p>If both <span class=\"fl-inline\">\\phi_0</span> and <span class=\"fl-inline\">f</span> had the same nonzero boundary voltage, <span class=\"fl-inline\">\\phi_0+a f</span> would generally violate that voltage. The correction must satisfy homogeneous data.</p>"
+ },
+ "FRQ-19": {
+  "page": 61,
+  "why": "<p><b>(a)</b> The electrical power delivered per unit volume is <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span>. With <span class=\"fl-inline\">\\mathbf J=\\sigma\\mathbf E</span>, integrating through the conductor gives</p><span class=\"fl-display\">P=\\int_V\\frac{|\\mathbf J|^2}{\\sigma}\\,dV.</span><p>The integrand is in watts per cubic meter and is nonnegative for positive conductivity.</p><p><b>(b)</b> Write the longitudinal current density as <span class=\"fl-inline\">J=I/A+u</span> with <span class=\"fl-inline\">\\int_A u\\,dA=0</span> on every section. The linear cross term therefore integrates to zero, so</p><span class=\"fl-display\">P=\\frac{I^2\\ell}{\\sigma A}+\\frac1\\sigma\\int_V u^2\\,dV.</span><p>Only <span class=\"fl-inline\">u=0</span> almost everywhere achieves the lower bound. The minimum is <span class=\"fl-inline\">I^2R</span> for resistance <span class=\"fl-inline\">R=\\ell/(\\sigma A)</span>.</p><p><b>(c)</b> Assume steady charge conservation, a uniform linear Ohmic material with fixed conductivity, and compatible electrodes maintaining the same total current. The straight constant-section geometry and longitudinal comparison exclude contact crowding. Heating that substantially changes <span class=\"fl-inline\">\\sigma</span> would require a different model.</p><p><b>(d)</b> The minimized quantity here is a rate of irreversible energy transfer in watts. The comparison is among steady current distributions under specified constraints. Mechanical action compares histories, has units of joule seconds and imposes a zero first variation. Its stationary solution can be a saddle.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify local power. Use the constitutive relation. Integrate and check the units.</li><li><b>Part (b), 3 points.</b> Enforce fixed current. Cancel the cross term. Identify the minimum and equality condition.</li><li><b>Part (c), 3 points.</b> Specify steady current. Fix the linear material response. State the geometric and terminal constraints.</li><li><b>Part (d), 3 points.</b> Distinguish rates from action. Identify the two comparison classes. Distinguish the sign guarantee from first-order stationarity.</li></ul><h4>Alternative approach</h4><p>The cross-sectional Cauchy–Schwarz inequality <span class=\"fl-inline\">I^2\\le A\\int_A J^2dA</span> gives the same result and equality condition.</p><h4>Common errors</h4><p>Allowing <span class=\"fl-inline\">I</span> to vary admits the zero-current state and changes the problem. Spatially varying conductivity also changes the optimum weighting.</p>"
+ },
+ "FRQ-20": {
+  "page": 62,
+  "why": "<p><b>(a)</b> Ask what varies, what functional is evaluated, which constraints define admissibility, what data are fixed at the boundary, and whether the conclusion is stationarity or a proven extremum. Record the physical assumptions that let one perform each comparison. Integrating by parts before dropping any surface terms helps reveal missing data.</p><p><b>(b)</b> For the free particle at fixed time and positions the excess action is <span class=\"fl-inline\">m\\int(v-\\bar v)^2dt/2\\ge0</span>. For the oscillator at <span class=\"fl-inline\">T&gt;\\pi/\\omega</span> the first sine variation is negative and higher modes can be positive, so an existing stationary path is a saddle. For fixed electrostatic potential and specified <span class=\"fl-inline\">\\rho</span>, an admissible correction <span class=\"fl-inline\">f</span> to the solution costs <span class=\"fl-inline\">\\epsilon_0\\int|\\nabla f|^2dV/2\\ge0</span>. The Ohmic power minimum is conditional on steady linear conduction and the current constraints, with excess <span class=\"fl-inline\">\\int|\\delta\\mathbf J|^2/\\sigma\\,dV</span> in the uniform-wire example.</p><p><b>(c)</b> The note uses a classical transport principle as motivation for investigating quantum transport. An analogy and possible computational advantages provide a research question. They do not establish a universal minimum of entropy production. An extension would need defined quantum states, allowed variations and a derivation or independent tests within a specified regime.</p><p><b>(d)</b> The word “least” suggests testing the sign of the variation. For the oscillator evaluate the second derivative of the action along <span class=\"fl-inline\">\\eta=\\sin(\\pi t/T)</span>. Its sign is that of <span class=\"fl-inline\">m\\pi^2/T^2-k</span>. Varying <span class=\"fl-inline\">T</span> crosses a predicted zero at <span class=\"fl-inline\">\\pi/\\omega</span>. This calculation separates a memorable historical description from the precise domain in which the minimum claim holds.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify the variable and functional. Identify the constraints and boundary data. Ask how the extremum is classified.</li><li><b>Part (b), 3 points.</b> Justify both mechanical classifications. Establish the electrostatic minimum. State the Ohmic bound and its domain.</li><li><b>Part (c), 3 points.</b> Identify the proposed analogy. State its evidentiary limits. Identify what a new claim would need.</li><li><b>Part (d), 3 points.</b> Name a motivated hypothesis. Test it with an explicit admissible variation. Report the resulting domain of validity.</li></ul><h4>Alternative approach</h4><p>A different historical example is adequate if it leads to a defined functional, a permitted comparison and a falsifiable bound or counterexample.</p><h4>Common errors</h4><p>Stationarity is only a first-order condition. An analogy between two extremum principles supplies no proof that their constraints or conclusions transfer to a third system.</p>"
+ }
+});

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="413" viewBox="0 0 760 413" role="img" aria-labelledby="title description">
+<title id="title">The role of charge between fixed boundaries</title>
+<desc id="description">Both one-dimensional potentials have the same endpoint values. Without volume charge the graph is a straight line. Positive uniform volume charge gives a concave-down parabola.</desc>
+<rect x="1" y="1" width="758" height="411" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="192" y="48" fill="#eff5ff" font-size="26" font-weight="600">No internal charge</text>
+<text x="568" y="48" fill="#eff5ff" font-size="26" font-weight="600">With a source</text>
+<path d="M380 29L380 379" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M65 292L65 86.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M65 80L71 92.7L65 89.4L59 92.7Z" fill="#aebed4"/>
+<path d="M59 284L345.7 284" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M352 284L339.3 290L342.6 284L339.3 278Z" fill="#aebed4"/>
+<text x="43" y="99" fill="#eff5ff" font-size="25" font-weight="500">φ</text>
+<text x="342" y="316" fill="#aebed4" font-size="23" font-weight="500">x</text>
+<path d="M65 160L317 160" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M317 160L317 284" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M65 284L69.5 281.79L74 279.57L78.5 277.36L83 275.14L87.5 272.93L92 270.71L96.5 268.5L101 266.29L105.5 264.07L110 261.86L114.5 259.64L119 257.43L123.5 255.21L128 253L132.5 250.79L137 248.57L141.5 246.36L146 244.14L150.5 241.93L155 239.71L159.5 237.5L164 235.29L168.5 233.07L173 230.86L177.5 228.64L182 226.43L186.5 224.21L191 222L195.5 219.79L200 217.57L204.5 215.36L209 213.14L213.5 210.93L218 208.71L222.5 206.5L227 204.29L231.5 202.07L236 199.86L240.5 197.64L245 195.43L249.5 193.21L254 191L258.5 188.79L263 186.57L267.5 184.36L272 182.14L276.5 179.93L281 177.71L285.5 175.5L290 173.29L294.5 171.07L299 168.86L303.5 166.64L308 164.43L312.5 162.21L317 160" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<circle cx="65" cy="284" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="317" cy="160" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<text x="65" y="323" fill="#aebed4" font-size="23" font-weight="500">0</text>
+<text x="317" y="323" fill="#aebed4" font-size="23" font-weight="500">L</text>
+<text x="191" y="374" fill="#6ee3d2" font-size="28" font-weight="650">φ″ = 0</text>
+<path d="M441 292L441 86.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M441 80L447 92.7L441 89.4L435 92.7Z" fill="#aebed4"/>
+<path d="M435 284L721.7 284" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M728 284L715.3 290L718.6 284L715.3 278Z" fill="#aebed4"/>
+<text x="419" y="99" fill="#eff5ff" font-size="25" font-weight="500">φ</text>
+<text x="718" y="316" fill="#aebed4" font-size="23" font-weight="500">x</text>
+<path d="M441 160L693 160" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M693 160L693 284" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M441 284L445.5 275.4L450 267.04L454.5 258.9L459 251L463.5 243.33L468 235.89L472.5 228.69L477 221.71L481.5 214.97L486 208.46L490.5 202.19L495 196.14L499.5 190.33L504 184.75L508.5 179.4L513 174.29L517.5 169.4L522 164.75L526.5 160.33L531 156.14L535.5 152.19L540 148.46L544.5 144.97L549 141.71L553.5 138.69L558 135.89L562.5 133.33L567 131L571.5 128.9L576 127.04L580.5 125.4L585 124L589.5 122.83L594 121.89L598.5 121.19L603 120.71L607.5 120.47L612 120.46L616.5 120.69L621 121.14L625.5 121.83L630 122.75L634.5 123.9L639 125.29L643.5 126.9L648 128.75L652.5 130.83L657 133.14L661.5 135.69L666 138.46L670.5 141.47L675 144.71L679.5 148.19L684 151.89L688.5 155.83L693 160" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<circle cx="441" cy="284" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="693" cy="160" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<text x="441" y="323" fill="#aebed4" font-size="23" font-weight="500">0</text>
+<text x="693" y="323" fill="#aebed4" font-size="23" font-weight="500">L</text>
+<text x="567" y="374" fill="#ffb66c" font-size="28" font-weight="650">φ″ &lt; 0</text>
+</g>
+</svg>

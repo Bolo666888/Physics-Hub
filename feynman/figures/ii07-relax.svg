@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="438" viewBox="0 0 760 438" role="img" aria-labelledby="title description">
+<title id="title">A five-point Laplace stencil</title>
+<desc id="description">Four equally spaced neighbors at ten, six, two and zero volts have a mean of 4.5 volts. Only the nearest horizontal and vertical neighbors enter the central update.</desc>
+<rect x="1" y="1" width="758" height="436" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="45" fill="#eff5ff" font-size="28" font-weight="630">One Laplace update</text>
+<path d="M51 94L51 370" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M51 94L327 94" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="51" cy="94" r="5" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="51" cy="232" r="5" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="51" cy="370" r="5" fill="#aebed4" stroke="none" stroke-width="2"/>
+<path d="M189 94L189 370" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M51 232L327 232" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="189" cy="94" r="5" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="189" cy="232" r="5" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="189" cy="370" r="5" fill="#aebed4" stroke="none" stroke-width="2"/>
+<path d="M327 94L327 370" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M51 370L327 370" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="327" cy="94" r="5" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="327" cy="232" r="5" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="327" cy="370" r="5" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="189" cy="94" r="33" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="189" y="103" fill="#6ee3d2" font-size="25" font-weight="620">10</text>
+<circle cx="327" cy="232" r="33" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="327" y="241" fill="#6ee3d2" font-size="25" font-weight="620">6</text>
+<circle cx="189" cy="370" r="33" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="189" y="379" fill="#6ee3d2" font-size="25" font-weight="620">2</text>
+<circle cx="51" cy="232" r="33" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="51" y="241" fill="#6ee3d2" font-size="25" font-weight="620">0</text>
+<circle cx="189" cy="232" r="33" fill="#101925" stroke="#ffb66c" stroke-width="3"/>
+<text x="189" y="241" fill="#ffb66c" font-size="25" font-weight="620">4.5</text>
+<path d="M396 76L396 374" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="576" y="143" fill="#eff5ff" font-size="28" font-weight="500">10 + 6 + 2 + 0</text>
+<path d="M460 163L693 163" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<text x="576" y="202" fill="#eff5ff" font-size="28" font-weight="500">4</text>
+<text x="576" y="271" fill="#ffb66c" font-size="38" font-weight="620">4.5 V</text>
+<text x="576" y="348" fill="#aebed4" font-size="23" font-weight="500">Center potential</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="468" viewBox="0 0 760 468" role="img" aria-labelledby="title description">
+<title id="title">Classical self-energy and the lower radius limit</title>
+<desc id="description">Both axes are scaled to the values at reference radius R. Halving the cutoff doubles exterior field energy. As the cutoff tends to zero, this energy grows without bound.</desc>
+<rect x="1" y="1" width="758" height="466" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="51" fill="#eff5ff" font-size="28" font-weight="620">Energy outside a cutoff radius</text>
+<path d="M107 343L107 85.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M107 79L113 91.7L107 88.4L101 91.7Z" fill="#aebed4"/>
+<path d="M103 343L690.7 343" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M697 343L684.3 349L687.6 343L684.3 337Z" fill="#aebed4"/>
+<path d="M141.75 107L141.75 343" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M107 107L141.75 107" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="68" y="115" fill="#aebed4" font-size="24" font-weight="500">4</text>
+<text x="141.75" y="379" fill="#aebed4" font-size="24" font-weight="500">¼</text>
+<path d="M176.5 225L176.5 343" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M107 225L176.5 225" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="68" y="233" fill="#aebed4" font-size="24" font-weight="500">2</text>
+<text x="176.5" y="379" fill="#aebed4" font-size="24" font-weight="500">½</text>
+<path d="M246 284L246 343" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M107 284L246 284" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="68" y="292" fill="#aebed4" font-size="24" font-weight="500">1</text>
+<text x="246" y="379" fill="#aebed4" font-size="24" font-weight="500">1</text>
+<path d="M385 313.5L385 343" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M107 313.5L385 313.5" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="68" y="321.5" fill="#aebed4" font-size="24" font-weight="500">½</text>
+<text x="385" y="379" fill="#aebed4" font-size="24" font-weight="500">2</text>
+<path d="M663 328.25L663 343" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M107 328.25L663 328.25" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="663" y="379" fill="#aebed4" font-size="24" font-weight="500">4</text>
+<path d="M140.36 97.17L143.26 116.85L146.17 133.62L149.07 148.07L151.97 160.65L154.88 171.71L157.78 181.5L160.68 190.24L163.59 198.08L166.49 205.15L169.4 211.56L172.3 217.41L175.2 222.76L178.11 227.67L181.01 232.19L183.91 236.37L186.82 240.25L189.72 243.86L192.62 247.22L195.53 250.36L198.43 253.3L201.33 256.06L204.24 258.66L207.14 261.11L210.05 263.41L212.95 265.59L215.85 267.66L218.76 269.62L221.66 271.48L224.56 273.24L227.47 274.92L230.37 276.53L233.27 278.05L236.18 279.51L239.08 280.91L241.98 282.24L244.89 283.52L247.79 284.75L250.7 285.93L253.6 287.06L256.5 288.14L259.41 289.19L262.31 290.2L265.21 291.16L268.12 292.1L271.02 293L273.92 293.87L276.83 294.71L279.73 295.52L282.63 296.31L285.54 297.07L288.44 297.8L291.34 298.51L294.25 299.2L297.15 299.87L300.06 300.52L302.96 301.15L305.86 301.76L308.77 302.35L311.67 302.93L314.57 303.49L317.48 304.04L320.38 304.57L323.28 305.08L326.19 305.58L329.09 306.07L331.99 306.55L334.9 307.01L337.8 307.47L340.71 307.91L343.61 308.34L346.51 308.76L349.42 309.17L352.32 309.57L355.22 309.96L358.13 310.34L361.03 310.72L363.93 311.08L366.84 311.44L369.74 311.79L372.64 312.13L375.55 312.46L378.45 312.79L381.36 313.11L384.26 313.42L387.16 313.73L390.07 314.03L392.97 314.32L395.87 314.61L398.78 314.89L401.68 315.17L404.58 315.44L407.49 315.71L410.39 315.97L413.29 316.23L416.2 316.48L419.1 316.72L422 316.97L424.91 317.2L427.81 317.44L430.72 317.67L433.62 317.89L436.52 318.11L439.43 318.33L442.33 318.54L445.23 318.75L448.14 318.96L451.04 319.16L453.94 319.36L456.85 319.56L459.75 319.75L462.65 319.94L465.56 320.13L468.46 320.31L471.37 320.49L474.27 320.67L477.17 320.85L480.08 321.02L482.98 321.19L485.88 321.35L488.79 321.52L491.69 321.68L494.59 321.84L497.5 322L500.4 322.15L503.3 322.31L506.21 322.46L509.11 322.61L512.02 322.75L514.92 322.9L517.82 323.04L520.73 323.18L523.63 323.32L526.53 323.45L529.44 323.59L532.34 323.72L535.24 323.85L538.15 323.98L541.05 324.11L543.95 324.23L546.86 324.36L549.76 324.48L552.66 324.6L555.57 324.72L558.47 324.83L561.38 324.95L564.28 325.07L567.18 325.18L570.09 325.29L572.99 325.4L575.89 325.51L578.8 325.62L581.7 325.72L584.6 325.83L587.51 325.93L590.41 326.04L593.31 326.14L596.22 326.24L599.12 326.34L602.03 326.43L604.93 326.53L607.83 326.63L610.74 326.72L613.64 326.81L616.54 326.91L619.45 327L622.35 327.09L625.25 327.18L628.16 327.26L631.06 327.35L633.96 327.44L636.87 327.52L639.77 327.61L642.68 327.69L645.58 327.77L648.48 327.85L651.39 327.94L654.29 328.02L657.19 328.09L660.1 328.17L663 328.25" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<text x="463" y="142" fill="#ffb66c" font-size="30" font-weight="610">U ∝ 1 / r</text>
+<circle cx="141.75" cy="107" r="5.5" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="176.5" cy="225" r="5.5" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="246" cy="284" r="5.5" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="385" cy="313.5" r="5.5" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="663" cy="328.25" r="5.5" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<text x="381" y="428" fill="#aebed4" font-size="24" font-weight="500">Cutoff radius in units of R</text>
+</g>
+</svg>

@@ -1,0 +1,744 @@
+Feynman.add('2-04', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which condition is required for a single-valued electrostatic potential in a simply connected region?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span> everywhere",
+    "<span class=\"fl-inline\">\\mathbf E=\\mathbf 0</span> everywhere",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf 0</span>",
+    "Every charge must be mechanically unconstrained"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>A student says zero divergence guarantees an electrostatic field. Test <span class=\"fl-inline\">\\mathbf E=(-ay,ax,0)</span> in a simply connected region, with <span class=\"fl-inline\">a&gt;0</span>. What do the derivatives show?</p>",
+   "choices": [
+    "Zero divergence and curl <span class=\"fl-inline\">2a\\hat{\\mathbf z}</span>",
+    "Zero divergence and zero curl",
+    "Divergence <span class=\"fl-inline\">2a</span> and zero curl",
+    "Divergence <span class=\"fl-inline\">-2a</span> and curl <span class=\"fl-inline\">-2a\\hat{\\mathbf z}</span>"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>A small negative test charge is placed in a previously mapped nonzero electric field. Assume the sources stay fixed. Which statement is correct?</p>",
+   "choices": [
+    "Both field and force reverse because the test charge is negative.",
+    "The field disappears because negative charges cannot probe it.",
+    "The force is always toward lower potential regardless of charge sign.",
+    "The field is unchanged and the force points opposite to the field."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>A <span class=\"fl-inline\">+2.0\\,\\mathrm{nC}</span> test charge feels <span class=\"fl-inline\">6.0\\,\\mu\\mathrm N</span> to the right. Replace it with a <span class=\"fl-inline\">-1.0\\,\\mathrm{nC}</span> probe at the same point without disturbing the sources. Which directions follow?</p>",
+   "choices": [
+    "Field left, force <span class=\"fl-inline\">3.0\\,\\mu\\mathrm N</span> right",
+    "Field right, force <span class=\"fl-inline\">3.0\\,\\mu\\mathrm N</span> left",
+    "Field right, force <span class=\"fl-inline\">6.0\\,\\mu\\mathrm N</span> left",
+    "Field left, force <span class=\"fl-inline\">6.0\\,\\mu\\mathrm N</span> right"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>For a point charge <span class=\"fl-inline\">q</span> at <span class=\"fl-inline\">\\mathbf r'</span>, which factor multiplies <span class=\"fl-inline\">kq</span> to give its field at <span class=\"fl-inline\">\\mathbf r\\ne\\mathbf r'</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">(\\mathbf r'-\\mathbf r)/|\\mathbf r-\\mathbf r'|^2</span>",
+    "<span class=\"fl-inline\">(\\mathbf r-\\mathbf r')/|\\mathbf r-\\mathbf r'|^3</span>",
+    "<span class=\"fl-inline\">(\\mathbf r+\\mathbf r')/|\\mathbf r+\\mathbf r'|^3</span>",
+    "<span class=\"fl-inline\">(\\mathbf r-\\mathbf r')/|\\mathbf r-\\mathbf r'|</span>"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>A charge <span class=\"fl-inline\">q&gt;0</span> at <span class=\"fl-inline\">x=a</span> produces a field at <span class=\"fl-inline\">x=4a</span> with <span class=\"fl-inline\">a&gt;0</span>. What is the signed <span class=\"fl-inline\">x</span> component?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">kq/(9a^2)</span>",
+    "<span class=\"fl-inline\">-kq/(9a^2)</span>",
+    "<span class=\"fl-inline\">kq/(16a^2)</span>",
+    "<span class=\"fl-inline\">-kq/(3a^2)</span>"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>How must fields from several point charges be combined?</p>",
+   "choices": [
+    "Add only their positive magnitudes.",
+    "Average the fields before resolving components.",
+    "Add their vector components, including charge signs.",
+    "Compute pair forces among sources and call the sum the field."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>Three point charges contribute fields of <span class=\"fl-inline\">8\\,\\mathrm{N/C}</span> east, <span class=\"fl-inline\">5\\,\\mathrm{N/C}</span> west and <span class=\"fl-inline\">4\\,\\mathrm{N/C}</span> north at one point. What is the net magnitude?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">17\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">7\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">3\\,\\mathrm{N/C}</span>",
+    "<span class=\"fl-inline\">5\\,\\mathrm{N/C}</span>"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>Consider two equal positive point charges in a plane. At a point on their perpendicular bisector away from the midpoint, which components cancel?</p>",
+   "choices": [
+    "The components parallel to the line joining the charges cancel.",
+    "All components cancel at every point.",
+    "The perpendicular components cancel and parallel ones add.",
+    "No components cancel because both charges are positive."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>Charges <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">(\\pm a,0)</span> are observed at <span class=\"fl-inline\">(0,a)</span> with <span class=\"fl-inline\">a&gt;0</span>. A student expects complete cancellation on the perpendicular bisector. What is the actual field?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\mathbf 0</span>",
+    "<span class=\"fl-inline\">(kq/a^2)\\hat{\\mathbf x}</span>",
+    "<span class=\"fl-inline\">[kq/(\\sqrt2a^2)]\\hat{\\mathbf y}</span>",
+    "<span class=\"fl-inline\">[2kq/a^2]\\hat{\\mathbf y}</span>"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>Which expression gives the electrostatic potential change <span class=\"fl-inline\">\\phi_B-\\phi_A</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">+\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell</span>",
+    "<span class=\"fl-inline\">-\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell</span>",
+    "<span class=\"fl-inline\">q\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell</span>",
+    "<span class=\"fl-inline\">\\int_A^B|\\mathbf E|\\,d\\ell</span> for every path"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>In a uniform field of <span class=\"fl-inline\">200\\,\\mathrm{V/m}</span> along <span class=\"fl-inline\">+x</span>, a route from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span> goes <span class=\"fl-inline\">3.0\\,\\mathrm{cm}</span> along <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">4.0\\,\\mathrm{cm}</span> along <span class=\"fl-inline\">+y</span>. What is <span class=\"fl-inline\">\\phi_B-\\phi_A</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">+6.0\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">-10\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">+14\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">-6.0\\,\\mathrm V</span>"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>What happens if a spatially constant value is added to the electrostatic potential everywhere?</p>",
+   "choices": [
+    "The electric field gains a uniform component.",
+    "Every charge experiences additional force.",
+    "No electric field, force, or potential difference changes.",
+    "Gauss' law acquires an extra enclosed charge."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>A potential map is given by <span class=\"fl-inline\">\\phi(x)=bx</span> with <span class=\"fl-inline\">b&gt;0</span>. A second map gives <span class=\"fl-inline\">\\phi'(x)=bx+C</span> for a constant <span class=\"fl-inline\">C</span>. What field does the second map predict?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">E'_x=-b</span>",
+    "<span class=\"fl-inline\">E'_x=b</span>",
+    "<span class=\"fl-inline\">E'_x=0</span>",
+    "<span class=\"fl-inline\">E'_x=-2b</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>Which relation connects the potential energy of a test charge <span class=\"fl-inline\">q</span> to an external electrostatic potential <span class=\"fl-inline\">\\phi</span> with matching zero references?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">U=\\phi/q</span>",
+    "<span class=\"fl-inline\">U=q\\phi</span>",
+    "<span class=\"fl-inline\">U=q|\\mathbf E|</span>",
+    "<span class=\"fl-inline\">U=-q\\phi</span>"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>A bead carrying <span class=\"fl-inline\">-2.0\\,\\mu\\mathrm C</span> moves to a point <span class=\"fl-inline\">3.0\\,\\mathrm V</span> higher in potential. How does its electrostatic potential energy change?</p>",
+   "choices": [
+    "It rises by <span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span>.",
+    "It falls by <span class=\"fl-inline\">1.5\\,\\mu\\mathrm J</span>.",
+    "It rises by <span class=\"fl-inline\">1.5\\,\\mu\\mathrm J</span>.",
+    "It falls by <span class=\"fl-inline\">6.0\\,\\mu\\mathrm J</span>."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>At a point with nonzero gradient the potential increases most rapidly toward <span class=\"fl-inline\">+x</span>. What can be inferred?</p>",
+   "choices": [
+    "The electric field has a component toward <i>-x</i>.",
+    "The electric field must point toward <i>+x</i>.",
+    "The field is zero where potential is positive.",
+    "Only the divergence, not direction, can be inferred."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>The potential varies linearly from <span class=\"fl-inline\">10\\,\\mathrm V</span> at <span class=\"fl-inline\">x=0</span> to <span class=\"fl-inline\">16\\,\\mathrm V</span> at <span class=\"fl-inline\">x=3.0\\,\\mathrm{cm}</span>. What is <span class=\"fl-inline\">E_x</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">+200\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">+2.0\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">-200\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">-2.0\\,\\mathrm{V/m}</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>At a point where <span class=\"fl-inline\">\\phi=0</span>, which conclusion is always valid?</p>",
+   "choices": [
+    "The electric field is zero.",
+    "The charge density is zero.",
+    "No conclusion about <b><i>E</i></b> follows from that value alone.",
+    "The point is an equilibrium for every test charge."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>A charge <span class=\"fl-inline\">+q</span> is at <span class=\"fl-inline\">x=-a</span> and <span class=\"fl-inline\">-q</span> is at <span class=\"fl-inline\">x=a</span>, with <span class=\"fl-inline\">q,a&gt;0</span>. Take the potential to vanish at infinity. What are <span class=\"fl-inline\">\\phi</span> and <span class=\"fl-inline\">E_x</span> at the origin?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">0,\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ 2kq/a^2</span>",
+    "<span class=\"fl-inline\">2kq/a,\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ -2kq/a^2</span>"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>At a point where <span class=\"fl-inline\">\\mathbf E\\ne0</span>, how is it oriented relative to a smooth equipotential surface?</p>",
+   "choices": [
+    "It is tangent and points toward increasing potential.",
+    "It forms a fixed <i>45<sup>°</sup></i> angle.",
+    "Its orientation depends on the test-charge sign.",
+    "It is normal to the surface and points toward decreasing potential."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>On a map of a uniform field, adjacent vertical equipotentials are <span class=\"fl-inline\">1.0\\,\\mathrm{cm}</span> apart and labeled <span class=\"fl-inline\">3.0\\,\\mathrm V</span> on the left and <span class=\"fl-inline\">5.0\\,\\mathrm V</span> on the right. Which way does the electric field point?</p>",
+   "choices": [
+    "Left",
+    "Right",
+    "Up along the contours",
+    "Down along the contours"
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Which expression defines electric flux through an oriented open surface?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\int|\\mathbf E|\\,dA</span>",
+    "<span class=\"fl-inline\">\\int\\mathbf E\\cdot\\hat{\\mathbf n}\\,dA</span>",
+    "The exact count of lines drawn across the surface",
+    "The total charge lying on the surface"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>A flat patch of area <span class=\"fl-inline\">A</span> has a chosen normal that makes an angle of <span class=\"fl-inline\">120^\\circ</span> with a uniform field of magnitude <span class=\"fl-inline\">E</span>. What is the signed flux?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">EA</span>",
+    "<span class=\"fl-inline\">EA/2</span>",
+    "<span class=\"fl-inline\">-EA/2</span>",
+    "<span class=\"fl-inline\">-EA</span>"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>A cube in a uniform field contains no charge. What is its net electric flux?</p>",
+   "choices": [
+    "Positive, because the field magnitude is nonzero.",
+    "Negative, because outward normals point in several directions.",
+    "Equal to the field magnitude times all six face areas.",
+    "Zero, because opposite-face contributions cancel."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>A cube of side <span class=\"fl-inline\">a</span> has faces normal to the coordinate axes. A uniform field is <span class=\"fl-inline\">\\mathbf E=E_0(3\\hat{\\mathbf x}+4\\hat{\\mathbf y})</span>. What are the outward flux through the <span class=\"fl-inline\">+x</span> face and the total flux through the cube, in that order?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">5E_0a^2,\\ 0</span>",
+    "<span class=\"fl-inline\">3E_0a^2,\\ 0</span>",
+    "<span class=\"fl-inline\">3E_0a^2,\\ 7E_0a^2</span>",
+    "<span class=\"fl-inline\">-3E_0a^2,\\ 0</span>"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>A point charge <span class=\"fl-inline\">q</span> lies strictly inside a closed surface in vacuum. What outward flux does that charge contribute?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">q/(4\\pi\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">4\\pi\\epsilon_0q</span>",
+    "A shape-dependent amount"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>A positive point charge <span class=\"fl-inline\">q</span> is at the center of a sphere. A cap subtends <span class=\"fl-inline\">\\pi</span> steradians there. How much outward flux crosses the cap?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">q/(4\\pi\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">q/(2\\epsilon_0)</span>",
+    "<span class=\"fl-inline\">q/(4\\epsilon_0)</span>"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>What is the total outward flux contributed by a nonzero point charge <span class=\"fl-inline\">q</span> strictly outside a closed surface in vacuum?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">q/\\epsilon_0</span>",
+    "Always positive because flux enters and leaves.",
+    "Zero, although its field may cross the surface locally.",
+    "Undefined unless the surface is spherical."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>A closed surface encloses <span class=\"fl-inline\">+q</span> and leaves a point charge <span class=\"fl-inline\">-2q</span> outside. What is the combined outward electric flux in vacuum?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">-q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">3q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">0</span>"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>Which source appears on the right side of Gauss' law for a closed surface?</p>",
+   "choices": [
+    "All charge anywhere in the universe.",
+    "Net charge enclosed by that surface.",
+    "Only positive enclosed charge.",
+    "Charge multiplied by the surface area."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>A closed surface encloses <span class=\"fl-inline\">+3q</span> and <span class=\"fl-inline\">-5q</span>. A third charge <span class=\"fl-inline\">+4q</span> is outside, with <span class=\"fl-inline\">q&gt;0</span>. What is the total outward electric flux in vacuum?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">2q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">8q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">-2q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">3q/\\epsilon_0</span>"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>Which equation relates the divergence of the electric field to the local charge density in vacuum?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\rho/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span> even in a region of nonzero charge density",
+    "<span class=\"fl-inline\">\\nabla\\phi=\\rho/\\epsilon_0</span>"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>In a region with static field <span class=\"fl-inline\">\\mathbf E=a(x\\hat{\\mathbf x}+y\\hat{\\mathbf y}+z\\hat{\\mathbf z})</span>, where <span class=\"fl-inline\">a&gt;0</span>, what charge density is present?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">a\\epsilon_0</span>",
+    "<span class=\"fl-inline\">-3a\\epsilon_0</span>",
+    "<span class=\"fl-inline\">3a\\epsilon_0</span>"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>When does Gauss's law most directly determine the magnitude of the electric field algebraically?</p>",
+   "choices": [
+    "Whenever any closed surface can be drawn.",
+    "When source symmetry fixes field direction and constancy on surface pieces.",
+    "Only when no charge is enclosed.",
+    "Only for conducting sources."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>An isolated point charge <span class=\"fl-inline\">q&gt;0</span> is displaced from the center of a spherical Gaussian surface of radius <span class=\"fl-inline\">R</span> but stays inside. Which statement survives?</p>",
+   "choices": [
+    "The field is everywhere normal to the sphere.",
+    "The field magnitude is <span class=\"fl-inline\">q/(4\\pi\\epsilon_0R^2)</span> everywhere on it.",
+    "The net flux decreases as the charge moves outward.",
+    "The net flux is fixed but the normal field varies across the sphere."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>Away from a point charge, what is the divergence of its radial inverse-square field in vacuum?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">q/\\epsilon_0</span> at every point",
+    "Infinite throughout space.",
+    "Zero everywhere away from the singular source",
+    "Equal to the field magnitude."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>A single nonzero point charge <span class=\"fl-inline\">q</span> is at the origin. Two balls of the same small radius are used. The first excludes the charge and the second is centered on it. Which pair gives their outward fluxes?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">0,\\ q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">q/\\epsilon_0,\\ q/\\epsilon_0</span>",
+    "<span class=\"fl-inline\">0,\\ 0</span>",
+    "<span class=\"fl-inline\">q/\\epsilon_0,\\ 0</span>"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>How does the field magnitude vary inside a solid sphere with uniform nonzero volume charge density?</p>",
+   "choices": [
+    "It varies as <span class=\"fl-inline\">1/r^2</span> down to the center.",
+    "It is constant throughout the interior.",
+    "It is zero throughout because outer shells cancel.",
+    "It grows linearly from zero at the center."
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>A uniformly charged solid sphere has radius <span class=\"fl-inline\">R</span> and field magnitude <span class=\"fl-inline\">E_s</span> at its surface. What field magnitude occurs at <span class=\"fl-inline\">r=R/2</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">4E_s</span>",
+    "<span class=\"fl-inline\">E_s/2</span>",
+    "<span class=\"fl-inline\">E_s/8</span>",
+    "<span class=\"fl-inline\">E_s/4</span>"
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>Outside a finite spherically symmetric charge distribution, its electric field equals that of what source?</p>",
+   "choices": [
+    "A point charge equal only to the outermost shell.",
+    "A uniform field independent of radius.",
+    "A point charge equal to the total charge at the center.",
+    "No field, because spherical shells cancel everywhere."
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>Concentric spherical shells of radii <span class=\"fl-inline\">R/2</span> and <span class=\"fl-inline\">R</span> carry uniform charges <span class=\"fl-inline\">+4q</span> and <span class=\"fl-inline\">-q</span>, with <span class=\"fl-inline\">q&gt;0</span>. Take outward as positive. What is <span class=\"fl-inline\">E_r</span> at <span class=\"fl-inline\">2R</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">-kq/(4R^2)</span>",
+    "<span class=\"fl-inline\">3kq/R^2</span>",
+    "<span class=\"fl-inline\">5kq/(4R^2)</span>",
+    "<span class=\"fl-inline\">3kq/(4R^2)</span>"
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>A solid sphere in vacuum has a bounded volume charge density and no sheet of surface charge. How does the normal electric field behave across its boundary when measured along the same outward normal?</p>",
+   "choices": [
+    "It is continuous across the boundary.",
+    "It jumps by the total charge divided by the surface area.",
+    "It reverses direction automatically.",
+    "It becomes zero on both sides."
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>Compare a solid sphere of uniform volume charge and an infinitesimally thin spherical shell of uniform surface charge. Both have radius <span class=\"fl-inline\">R</span> and total charge <span class=\"fl-inline\">Q&gt;0</span>. Which gives the outward normal field jumps, solid first and shell second?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">kQ/R^2,\\ kQ/R^2</span>",
+    "<span class=\"fl-inline\">0,\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ kQ/R^2</span>",
+    "<span class=\"fl-inline\">kQ/R^2,\\ 0</span>"
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>Why cannot two electrostatic field lines cross with distinct tangents where the field is smooth and nonzero?</p>",
+   "choices": [
+    "Lines repel one another mechanically.",
+    "A unique field vector cannot have two tangent directions at one point.",
+    "Gauss' law forbids all curved lines.",
+    "Potential is necessarily zero at a crossing."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Two equal positive charges create a field zero at their midpoint. A student says field lines repel one another there. What actually determines the line directions at this point?</p>",
+   "choices": [
+    "The net field vanishes, so no unique tangent is defined.",
+    "Each line pushes the other away by Coulomb's law.",
+    "The potential must vanish there and fix the tangent.",
+    "The field at the midpoint takes the two source directions simultaneously."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>What does the drawn density of field lines conventionally indicate?</p>",
+   "choices": [
+    "A unique integer number of physical filaments.",
+    "The sign of the test charge.",
+    "The local potential value rather than its gradient.",
+    "Relative field magnitude, after a drawing scale is chosen."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>A second drawing of the same electric field uses twice as many field lines throughout. How should the flux assigned to each line change?</p>",
+   "choices": [
+    "It should double.",
+    "It should halve.",
+    "It should stay fixed.",
+    "It should change sign."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Is an electrostatic field line generally the trajectory of a released massive charge?</p>",
+   "choices": [
+    "Yes, for every mass and initial velocity.",
+    "Yes, because potential is constant along each field line.",
+    "No. Inertia can make velocity differ from the instantaneous field direction.",
+    "No, because electric fields exert no force."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>A slow positive charge starts at the origin moving along <span class=\"fl-inline\">+x</span> in a uniform electric field directed along <span class=\"fl-inline\">+y</span>. Neglect all other forces. Which trajectory follows while the speed stays nonrelativistic?</p>",
+   "choices": [
+    "A parabola bending toward <span class=\"fl-inline\">+y</span>",
+    "A straight line along <span class=\"fl-inline\">+y</span>",
+    "A straight line along <span class=\"fl-inline\">+x</span>",
+    "A circle at constant speed"
+   ],
+   "section": "8"
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Path independence: analytic model",
+   "prompt": "<p>Two insulated routes <span class=\"fl-inline\">C_1,C_2</span> connect points <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span> in a settled electrostatic apparatus. The loop they form bounds a surface in a region of smooth field.</p><p><b>(a) (3 points)</b> Specify the loop orientation, surface normal and local electrostatic law.</p><p><b>(b) (3 points)</b> Starting with Stokes' theorem, prove the line integrals agree when both routes are taken from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span>.</p><p><b>(c) (3 points)</b> The field does <span class=\"fl-inline\">12\\,\\mu\\mathrm J</span> of work on a <span class=\"fl-inline\">+3.0\\,\\mu\\mathrm C</span> probe from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span>. Find <span class=\"fl-inline\">\\phi_B-\\phi_A</span> and the work on the return trip.</p><p><b>(d) (3 points)</b> Check the net work on a round trip. How could a changing magnetic flux through the loop alter the path comparison?</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Path independence: experimental audit",
+   "prompt": "<p>Two teams test insulated routes from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span> in a static apparatus. At each settled source setting a meter reads <span class=\"fl-inline\">X=\\phi_A-\\phi_B</span>. A field probe samples the routes.</p><p><b>(a) (3 points)</b> Describe the probe orientation, controls and numerical integration.</p><p><b>(b) (3 points)</b> Predict axes, slope and intercept for a graph testing each route against the meter. Include the zero-voltage limit.</p><p><b>(c) (3 points)</b> One data series has slope <span class=\"fl-inline\">-1</span>. Another has slope <span class=\"fl-inline\">+1</span> and a nonzero intercept. Give a testable cause for each.</p><p><b>(d) (3 points)</b> Reverse one route to close the loop. Describe a geometry change and a quantitative test of path independence.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Two-charge superposition: analytic model",
+   "prompt": "<p>Point charges <span class=\"fl-inline\">q_L</span> and <span class=\"fl-inline\">q_R</span> sit at <span class=\"fl-inline\">(-a,0)</span> and <span class=\"fl-inline\">(a,0)</span> in vacuum. Find the field on their perpendicular bisector at <span class=\"fl-inline\">(0,y)</span> with <span class=\"fl-inline\">a,y&gt;0</span>. Use <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>.</p><p><b>(a) (3 points)</b> Define the displacement from each charge and derive the vector contribution of one source.</p><p><b>(b) (3 points)</b> Add the fields to obtain both components for arbitrary signed charges.</p><p><b>(c) (3 points)</b> Specialize to two equal charges <span class=\"fl-inline\">+q</span> and then to <span class=\"fl-inline\">q_L=+q</span>, <span class=\"fl-inline\">q_R=-q</span>. Which component cancels in each case?</p><p><b>(d) (3 points)</b> Check the leading far-field dependence in both cases. State when the point-source approximation could fail.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Two-charge superposition: experimental audit",
+   "prompt": "<p>Two equal-magnitude point sources at <span class=\"fl-inline\">x=\\pm a</span> are measured along the positive <span class=\"fl-inline\">y</span> axis. Both are positive in run I. Only the right source is changed to negative in run II.</p><p><b>(a) (3 points)</b> Describe a controlled vector-field scan and the coordinates you would record.</p><p><b>(b) (3 points)</b> Predict the canceled component, sign of the surviving component and a graph against distance for each run. Include the far-field slopes.</p><p><b>(c) (3 points)</b> How could a transverse positioning error and unequal source magnitudes mimic a failure of symmetry? Describe how to tell them apart.</p><p><b>(d) (3 points)</b> Double <span class=\"fl-inline\">y</span> deep in the far field. Give the two expected ratios and explain the physical distinction between them.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "Potential energy conversion: analytic model",
+   "prompt": "<p>A bead of mass <span class=\"fl-inline\">2.0\\,\\mathrm{mg}</span> and charge <span class=\"fl-inline\">+4.0\\,\\mathrm{nC}</span> moves from equipotential <span class=\"fl-inline\">A</span> at <span class=\"fl-inline\">80\\,\\mathrm V</span> to <span class=\"fl-inline\">B</span> at <span class=\"fl-inline\">20\\,\\mathrm V</span>. Its speed at <span class=\"fl-inline\">A</span> is <span class=\"fl-inline\">0.80\\,\\mathrm{m/s}</span>. Assume fixed sources and negligible drag and radiation.</p><p><b>(a) (3 points)</b> Choose the system, energy reference and sign of the potential change.</p><p><b>(b) (3 points)</b> Derive the change in kinetic energy from the work integral.</p><p><b>(c) (3 points)</b> Find the energy gain and speed at <span class=\"fl-inline\">B</span>.</p><p><b>(d) (3 points)</b> Reverse only the charge. Predict the acceleration at the same point and test whether the bead still has enough energy to reach <span class=\"fl-inline\">B</span>.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Potential energy conversion: experimental audit",
+   "prompt": "<p>A team measures a charged bead's speed at two equipotentials. Use <span class=\"fl-inline\">X=\\phi_A-\\phi_B</span> and compare beads carrying <span class=\"fl-inline\">+q</span> and <span class=\"fl-inline\">-q</span> of equal mass <span class=\"fl-inline\">m</span>.</p><p><b>(a) (3 points)</b> Give a measurement protocol that separates the field measurement from the speed measurement.</p><p><b>(b) (3 points)</b> Choose a vertical axis using the speeds, then predict both slopes and the intercept.</p><p><b>(c) (3 points)</b> Predict the effects of a fixed mechanical energy loss and a reversed voltage lead. How can you distinguish them?</p><p><b>(d) (3 points)</b> Describe a matched charge-reversal test including a condition for both beads to reach the second gate.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 16,
+   "title": "Gradient map: analytic model",
+   "prompt": "<p>A measured static potential is represented locally by <span class=\"fl-inline\">\\phi(x,y)=V_0+ax^2-by</span> with <span class=\"fl-inline\">a=3.0\\,\\mathrm{V/m^2}</span> and <span class=\"fl-inline\">b=8.0\\,\\mathrm{V/m}</span>.</p><p><b>(a) (3 points)</b> Write the signed change along an infinitesimal displacement.</p><p><b>(b) (3 points)</b> Derive the component rule and apply it to this map.</p><p><b>(c) (3 points)</b> Find the field at <span class=\"fl-inline\">(1.0\\,\\mathrm m,0)</span> and show that it is normal to the contour there.</p><p><b>(d) (3 points)</b> Compare a forward voltage difference with the local derivative as the probe spacing decreases. Name a limitation of this procedure.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Gradient map: experimental audit",
+   "prompt": "<p>A second team measures a smooth potential on a square grid around a point. The local dependence along the horizontal line through the center is <span class=\"fl-inline\">\\phi(x)=V_0+bx+cx^3</span> with the center at <span class=\"fl-inline\">x=0</span>.</p><p><b>(a) (3 points)</b> Describe how to estimate both field components from symmetric voltage readings.</p><p><b>(b) (3 points)</b> Derive the horizontal estimate at the center and predict a plot that extrapolates to zero spacing.</p><p><b>(c) (3 points)</b> Show the effects of interchanging left and right readings and using <span class=\"fl-inline\">h</span> instead of the full separation.</p><p><b>(d) (3 points)</b> Halve the spacing and predict how the bias changes. What practical check guards against a false trend at small spacing?</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "Open-surface flux: analytic model",
+   "prompt": "<p>An oriented planar sensor of area <span class=\"fl-inline\">A=20\\,\\mathrm{cm^2}</span> sits in a uniform field of magnitude <span class=\"fl-inline\">E=300\\,\\mathrm{N/C}</span>.</p><p><b>(a) (3 points)</b> Define a positive normal, oriented area and angle for the flux.</p><p><b>(b) (3 points)</b> Derive the flux for a flat sensor from the surface integral.</p><p><b>(c) (3 points)</b> Evaluate it for normal angles <span class=\"fl-inline\">0^\\circ</span>, <span class=\"fl-inline\">60^\\circ</span> and <span class=\"fl-inline\">90^\\circ</span>.</p><p><b>(d) (3 points)</b> Rotate the sensor through <span class=\"fl-inline\">180^\\circ</span> to reverse its normal. What changes? Explain how to treat a field varying over the sensor.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Open-surface flux: experimental audit",
+   "prompt": "<p>An instrument measures the signed electric flux through a tilted planar patch. It can have a constant zero offset <span class=\"fl-inline\">b</span> or a small angular zero error <span class=\"fl-inline\">\\delta</span>.</p><p><b>(a) (3 points)</b> Propose a controlled rotation scan with opposite orientations.</p><p><b>(b) (3 points)</b> Predict the axes, slope and limiting readings of a linear graph for an ideal instrument.</p><p><b>(c) (3 points)</b> Distinguish the two errors using opposite orientations and the readings near <span class=\"fl-inline\">90^\\circ</span>.</p><p><b>(d) (3 points)</b> Derive an offset-free estimate of <span class=\"fl-inline\">E</span> from a reversed pair at known nonzero normal projection. Name a limitation of this estimate.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 17,
+   "title": "Closed-surface Gauss law: analytic model",
+   "prompt": "<p>A closed irregular balloon surrounds charges <span class=\"fl-inline\">+3q,-2q,+q</span> in vacuum. A charge <span class=\"fl-inline\">-5q</span> is outside, and <span class=\"fl-inline\">q&gt;0</span>. No source is on the balloon.</p><p><b>(a) (3 points)</b> Define the orientation and flux and identify the sources of the local field.</p><p><b>(b) (3 points)</b> Apply Gauss's law separately to each source and justify adding the contributions.</p><p><b>(c) (3 points)</b> Evaluate the net flux and explain whether the field magnitude at one patch follows.</p><p><b>(d) (3 points)</b> Move the external charge closer while keeping it outside, then move it fully inside. Compare the two outcomes and explain the special case of contact with the mathematical boundary.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Closed-surface Gauss law: experimental audit",
+   "prompt": "<p>A probe maps the field on an irregular closed balloon around fixed charges of net charge <span class=\"fl-inline\">Q</span>. A separate point charge outside the balloon can move.</p><p><b>(a) (3 points)</b> Give a discrete estimate of the total flux and a refinement test.</p><p><b>(b) (3 points)</b> Plot both the total flux and the normal field at one patch as functions of the exterior charge's distance from that patch. State the limiting behavior.</p><p><b>(c) (3 points)</b> Show how a reversed normal at one patch or insufficient sampling near the charge could change the result.</p><p><b>(d) (3 points)</b> Propose a deformation of the balloon that tests whether the total depends on shape. What must be held fixed?</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Local divergence: analytic model",
+   "prompt": "<p>A small calibrated cube samples a smooth field near the origin in vacuum. Locally <span class=\"fl-inline\">\\mathbf E=(ax,by,cz)</span> with constant coefficients <span class=\"fl-inline\">a,b,c</span>.</p><p><b>(a) (3 points)</b> Define the face orientations and volume of a cube of side <span class=\"fl-inline\">h</span>.</p><p><b>(b) (3 points)</b> Sum the six face fluxes and use Gauss's law to infer the volume charge density.</p><p><b>(c) (3 points)</b> Generalize the small-volume argument to smooth nonuniform charge density using the divergence theorem.</p><p><b>(d) (3 points)</b> Compare the shrinking-cube limit for a point charge centered inside with a cube centered away from that charge.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Local divergence: experimental audit",
+   "prompt": "<p>A team estimates local charge density from successively smaller cubes of side <span class=\"fl-inline\">h</span> centered at a fixed point.</p><p><b>(a) (3 points)</b> Describe how to orient probes, estimate flux and calibrate against a uniform field.</p><p><b>(b) (3 points)</b> Predict a graph of total outward flux against <span class=\"fl-inline\">h^3</span> for a smooth density near the center. Give the limiting slope and units.</p><p><b>(c) (3 points)</b> Describe the signatures of reversing one face normal and of a fixed differential offset between opposite probes.</p><p><b>(d) (3 points)</b> Repeat for a single point charge at the cube center, then away from it. What feature distinguishes this from a finite density?</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 18,
+   "title": "Uniform solid sphere: analytic model",
+   "prompt": "<p>A nonconducting solid sphere of radius <span class=\"fl-inline\">R</span> has fixed uniform volume charge density <span class=\"fl-inline\">\\rho&gt;0</span>. There is no sheet charge.</p><p><b>(a) (3 points)</b> Justify the Gaussian surface and field direction.</p><p><b>(b) (3 points)</b> Calculate the enclosed charge and <span class=\"fl-inline\">E_r</span> for <span class=\"fl-inline\">0&lt;r&lt;R</span>.</p><p><b>(c) (3 points)</b> Find the exterior field and the radius of maximum field magnitude.</p><p><b>(d) (3 points)</b> Check the center and the boundary, then predict what changes for a conducting sphere with the same total charge.</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Uniform solid sphere: experimental audit",
+   "prompt": "<p>A team can sample the field inside and outside a model of a uniformly charged nonconducting sphere. Define <span class=\"fl-inline\">E_s=Q/(4\\pi\\epsilon_0R^2)</span> for total charge <span class=\"fl-inline\">Q&gt;0</span>.</p><p><b>(a) (3 points)</b> Describe a controlled field scan on both sides of the center.</p><p><b>(b) (3 points)</b> Sketch <span class=\"fl-inline\">E_r/E_s</span> against <span class=\"fl-inline\">r/R</span> and predict values at <span class=\"fl-inline\">R/2,R,2R</span>.</p><p><b>(c) (3 points)</b> How would a displaced center and a constant probe offset affect a diameter scan? Give independent checks.</p><p><b>(d) (3 points)</b> Replace the model with an isolated conducting sphere of the same radius and total charge. What observations distinguish the two charge distributions?</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Spherical potential: analytic model",
+   "prompt": "<p>A uniformly charged nonconducting sphere of radius <span class=\"fl-inline\">R</span> and total charge <span class=\"fl-inline\">Q&gt;0</span> has potential zero at infinity. Set <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>.</p><p><b>(a) (3 points)</b> State both radial field laws and the signed integral for the potential.</p><p><b>(b) (3 points)</b> Integrate outside, then split the integral at the surface to find the potential inside.</p><p><b>(c) (3 points)</b> Find the surface and center potentials. Is the center an extremum?</p><p><b>(d) (3 points)</b> Differentiate the two branches and compare their boundary limits. State the assumption about singular surface layers.</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Spherical potential: experimental audit",
+   "prompt": "<p>A team maps the potential of a uniformly charged solid sphere of radius <span class=\"fl-inline\">R</span> and charge <span class=\"fl-inline\">Q&gt;0</span> using a fixed reference near infinity. Let <span class=\"fl-inline\">\\phi_s=Q/(4\\pi\\epsilon_0R)</span> refer to the ideal zero at infinity.</p><p><b>(a) (3 points)</b> Describe the radial scan and reference correction.</p><p><b>(b) (3 points)</b> Predict the graph of <span class=\"fl-inline\">\\phi/\\phi_s</span> versus <span class=\"fl-inline\">r/R</span> at the center, surface and far outside.</p><p><b>(c) (3 points)</b> Compare a constant voltage offset with a reversed sign in the field reconstruction.</p><p><b>(d) (3 points)</b> Use a centered difference to recover <span class=\"fl-inline\">E_r</span> on both sides of the boundary. How would you check continuity without averaging across the boundary?</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 19,
+   "title": "Field-line map: analytic model",
+   "prompt": "<p>A student draws field lines and equipotentials for a mixture of fixed positive and negative charges. The map has equal voltage steps between contours.</p><p><b>(a) (3 points)</b> Define a field line and specify where its tangent rule applies.</p><p><b>(b) (3 points)</b> Derive how potential changes along a field line and show how it meets an equipotential.</p><p><b>(c) (3 points)</b> Two curves cross with different tangents at a regular nonzero field point. Evaluate the drawing and explain how spacing should represent magnitude.</p><p><b>(d) (3 points)</b> Compare the initial accelerations of equal-mass probes carrying charges <span class=\"fl-inline\">+q</span> and <span class=\"fl-inline\">-q</span>. Does either probe have to trace the drawn curve?</p>",
+   "section": "8"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 19,
+   "title": "Field-line map: experimental audit",
+   "prompt": "<p>A team tests a field-line drawing using a voltage map and an independent field probe. Charges of both signs contribute to the static field.</p><p><b>(a) (3 points)</b> Specify the coordinate convention, probe measurements and source controls.</p><p><b>(b) (3 points)</b> Predict a graph of the signed normal field component against the local voltage slope. Include the expected tangent component.</p><p><b>(c) (3 points)</b> Diagnose a reversed slope sign and a nonzero tangential reading. Describe a control for each.</p><p><b>(d) (3 points)</b> Release equal-mass probes of opposite charge separately from rest at the same point. What measurable quantity tests the field direction without assuming a full trajectory?</p>",
+   "section": "8"
+  }
+ ]
+});

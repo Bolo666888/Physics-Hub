@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="455" viewBox="0 0 720 455" role="img" aria-labelledby="title description">
+<title id="title">Superposing two fields above the midpoint</title>
+<desc id="description">At the same observation point P, the left source contributes a field up and right. With two positive charges the right field points up and left, leaving a vertical sum. Replacing the right charge by a negative one gives a horizontal sum to the right.</desc>
+<rect x="1" y="1" width="718" height="453" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M360 30L360 420" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="180" y="46" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="670">Equal charges</text>
+<path d="M40 358L324 358" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M70 358L182 232" fill="none" stroke="#40536c" stroke-width="2.7"/>
+<circle cx="70" cy="358" r="21" fill="#101925" stroke="#eff5ff" stroke-width="2.7"/>
+<text x="70" y="367" fill="#eff5ff" font-size="29" text-anchor="middle" font-weight="610">+</text>
+<text x="70" y="417" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">−a</text>
+<path d="M294 358L182 232" fill="none" stroke="#40536c" stroke-width="2.7"/>
+<circle cx="294" cy="358" r="21" fill="#101925" stroke="#eff5ff" stroke-width="2.7"/>
+<text x="294" y="367" fill="#eff5ff" font-size="29" text-anchor="middle" font-weight="610">+</text>
+<text x="294" y="417" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">+a</text>
+<path d="M246 160L182 88" fill="none" stroke="#b5c8df" stroke-width="2.2" stroke-dasharray="6 8"/>
+<path d="M118 160L182 88" fill="none" stroke="#b5c8df" stroke-width="2.2" stroke-dasharray="6 8"/>
+<path d="M182 232L238.77 168.13" fill="none" stroke="#ffbe78" stroke-width="4.5"/>
+<path d="M246 160L240.8 178.13L237.19 169.91L228.61 167.28Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M182 232L125.23 168.13" fill="none" stroke="#8ec8ff" stroke-width="4.5"/>
+<path d="M118 160L135.39 167.28L126.81 169.91L123.2 178.13Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="1"/>
+<path d="M182 232L182 100.16" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M182 88L191.12 107L182 102.82L172.88 107Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="182" cy="232" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="158" y="238" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">P</text>
+<text x="272" y="154" fill="#ffbe78" font-size="27" text-anchor="middle" font-weight="550">E</text>
+<text x="287" y="162" fill="#ffbe78" font-size="18" text-anchor="middle" font-weight="550">L</text>
+<text x="82" y="155" fill="#8ec8ff" font-size="27" text-anchor="middle" font-weight="550">E</text>
+<text x="98" y="163" fill="#8ec8ff" font-size="18" text-anchor="middle" font-weight="550">R</text>
+<text x="207" y="95" fill="#6ee3d2" font-size="28" text-anchor="middle" font-weight="550">E</text>
+<text x="540" y="46" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="670">Opposite charges</text>
+<path d="M384 358L668 358" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M414 358L526 232" fill="none" stroke="#40536c" stroke-width="2.7"/>
+<circle cx="414" cy="358" r="21" fill="#101925" stroke="#eff5ff" stroke-width="2.7"/>
+<text x="414" y="367" fill="#eff5ff" font-size="29" text-anchor="middle" font-weight="610">+</text>
+<text x="414" y="417" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">−a</text>
+<path d="M638 358L526 232" fill="none" stroke="#40536c" stroke-width="2.7"/>
+<circle cx="638" cy="358" r="21" fill="#101925" stroke="#ff93a5" stroke-width="2.7"/>
+<text x="638" y="367" fill="#ff93a5" font-size="29" text-anchor="middle" font-weight="610">−</text>
+<text x="638" y="417" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">+a</text>
+<path d="M590 160L654 232" fill="none" stroke="#b5c8df" stroke-width="2.2" stroke-dasharray="6 8"/>
+<path d="M590 304L654 232" fill="none" stroke="#b5c8df" stroke-width="2.2" stroke-dasharray="6 8"/>
+<path d="M526 232L582.77 168.13" fill="none" stroke="#ffbe78" stroke-width="4.5"/>
+<path d="M590 160L584.8 178.13L581.19 169.91L572.61 167.28Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M526 232L582.77 295.87" fill="none" stroke="#8ec8ff" stroke-width="4.5"/>
+<path d="M590 304L572.61 296.72L581.19 294.09L584.8 285.87Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="1"/>
+<path d="M526 232L641.84 232" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M654 232L635 241.12L639.18 232L635 222.88Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="526" cy="232" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="502" y="238" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">P</text>
+<text x="616" y="154" fill="#ffbe78" font-size="27" text-anchor="middle" font-weight="550">E</text>
+<text x="631" y="162" fill="#ffbe78" font-size="18" text-anchor="middle" font-weight="550">L</text>
+<text x="614" y="309" fill="#8ec8ff" font-size="27" text-anchor="middle" font-weight="550">E</text>
+<text x="630" y="317" fill="#8ec8ff" font-size="18" text-anchor="middle" font-weight="550">R</text>
+<text x="673" y="239" fill="#6ee3d2" font-size="28" text-anchor="middle" font-weight="550">E</text>
+</g>
+</svg>

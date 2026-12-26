@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="442" viewBox="0 0 720 442" role="img" aria-labelledby="title description">
+<title id="title">Ballistic motion after release</title>
+<desc id="description">The projectile follows a parabola. At the highest point the velocity is horizontal. The separate force diagram shows only the weight acting straight down.</desc>
+<rect x="1" y="1" width="718" height="440" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="361" y="48" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="665">After the ball leaves the launcher</text>
+<path d="M455 77L455 400" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="230" y="105" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">Path with no drag</text>
+<text x="580" y="105" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">Forces</text>
+<path d="M51 337L413.4 337" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M423 337L408 344.2L411.3 337L408 329.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M51 337L51 160.6" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M51 151L58.2 166L51 162.7L43.8 166Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="414" y="370" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">x</text>
+<text x="35" y="157" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">y</text>
+<path d="M51 337 Q226 190.16 401 337" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M226 264L226 337" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M226 263.58L352.12 263.58" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M363 263.58L346 271.74L349.74 263.58L346 255.42Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="226" cy="263.58" r="9" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<text x="225" y="222" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">Apex</text>
+<text x="340" y="240" fill="#ffbe78" font-size="26" text-anchor="middle" font-weight="550">v</text>
+<circle cx="582" cy="194" r="14" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<path d="M582 204L582 319.2" fill="none" stroke="#8ec8ff" stroke-width="5"/>
+<path d="M582 332L572.4 312L582 316.4L591.6 312Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="1"/>
+<text x="623" y="276" fill="#8ec8ff" font-size="26" text-anchor="middle" font-weight="550">mg</text>
+<text x="581" y="382" fill="#8ec8ff" font-size="24" text-anchor="middle" font-weight="550">Weight only</text>
+<text x="212" y="388" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">16.3 m to the apex</text>
+</g>
+</svg>

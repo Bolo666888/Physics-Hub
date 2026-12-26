@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="496" viewBox="0 0 720 496" role="img" aria-labelledby="title description">
+<title id="title">The two extra distances in Bragg reflection</title>
+<desc id="description">Two parallel rays reflect from adjacent planes a distance d apart. Perpendiculars from the upper reflection point cut the lower path into an extra incoming segment and an extra outgoing segment, each of length d sine theta.</desc>
+<rect x="1" y="1" width="718" height="494" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M33 216L688 216" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M33 415L688 415" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M46 312L46 231.6" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M46 222L53.2 237L46 233.7L38.8 237Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M46 312L46 399.4" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M46 409L38.8 394L46 397.3L53.2 394Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="24" y="322" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">d</text>
+<path d="M367 216L367 415" fill="none" stroke="#b5c8df" stroke-width="2.1" stroke-dasharray="5 7"/>
+<path d="M367 216L84.68 53" fill="none" stroke="#6ee3d2" stroke-width="4.2"/>
+<path d="M189.46 113.5L169.56 111.98L177.31 106.48L178.2 97.02Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M367 415L84.68 252" fill="none" stroke="#8ec8ff" stroke-width="4.2"/>
+<path d="M189.46 312.5L169.56 310.98L177.31 305.48L178.2 296.02Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="1"/>
+<path d="M280.83 365.25L367 415" fill="none" stroke="#ffbe78" stroke-width="6"/>
+<path d="M280.83 365.25L367 216" fill="none" stroke="#c5acff" stroke-width="2.6" stroke-dasharray="6 6"/>
+<path d="M288.83 351.39L302.69 359.39L294.69 373.25" fill="none" stroke="#c5acff" stroke-width="2"/>
+<circle cx="280.83" cy="365.25" r="5" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="224" y="396" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">d sin θ</text>
+<path d="M367 216L649.32 53" fill="none" stroke="#6ee3d2" stroke-width="4.2"/>
+<path d="M649.32 53L638.06 69.48L637.17 60.02L629.42 54.52Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M367 415L649.32 252" fill="none" stroke="#8ec8ff" stroke-width="4.2"/>
+<path d="M649.32 252L638.06 268.48L637.17 259.02L629.42 253.52Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="1"/>
+<path d="M453.17 365.25L367 415" fill="none" stroke="#ffbe78" stroke-width="6"/>
+<path d="M453.17 365.25L367 216" fill="none" stroke="#c5acff" stroke-width="2.6" stroke-dasharray="6 6"/>
+<path d="M445.17 351.39L431.31 359.39L439.31 373.25" fill="none" stroke="#c5acff" stroke-width="2"/>
+<circle cx="453.17" cy="365.25" r="5" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="510" y="396" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">d sin θ</text>
+<path d="M367 216L502.97 294.5" fill="none" stroke="#40536c" stroke-width="2.7" stroke-dasharray="5 8"/>
+<path d="M271 216L271.01 214.74L271.03 213.49L271.07 212.23L271.13 210.98L271.21 209.72L271.3 208.47L271.4 207.22L271.53 205.97L271.67 204.72L271.82 203.47L271.99 202.22L272.18 200.98L272.39 199.74L272.61 198.51L272.84 197.27L273.1 196.04L273.37 194.81L273.65 193.59L273.95 192.37L274.27 191.15L274.6 189.94L274.95 188.73L275.32 187.53L275.7 186.33L276.09 185.14L276.51 183.95L276.93 182.77L277.38 181.6L277.83 180.43L278.31 179.26L278.8 178.1L279.3 176.95L279.82 175.81L280.35 174.67L280.9 173.54L281.46 172.42L282.04 171.3L282.63 170.19L283.24 169.09L283.86 168" fill="none" stroke="#eff5ff" stroke-width="2.4"/>
+<path d="M457.93 163.5L459.28 165.9L460.56 168.33L461.77 170.8L462.92 173.29L464.01 175.82L465.03 178.37L465.98 180.95L466.86 183.55L467.68 186.18L468.42 188.82L469.1 191.49L469.71 194.17L470.24 196.87L470.71 199.57L471.1 202.29L471.42 205.02L471.68 207.76L471.86 210.5L471.96 213.25L472 216L471.96 218.75L471.86 221.5L471.68 224.24L471.42 226.98L471.1 229.71L470.71 232.43L470.24 235.13L469.71 237.83L469.1 240.51L468.42 243.18L467.68 245.82L466.86 248.45L465.98 251.05L465.03 253.63L464.01 256.18L462.92 258.71L461.77 261.2L460.56 263.67L459.28 266.1L457.93 268.5" fill="none" stroke="#eff5ff" stroke-width="2.4"/>
+<text x="238" y="194" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">θ</text>
+<text x="509" y="205" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">2θ</text>
+<text x="275" y="62" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">Incident</text>
+<text x="460" y="62" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">Reflected</text>
+<circle cx="367" cy="216" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="367" cy="415" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="367" y="463" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">Adjacent planes</text>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title description">
+<title id="title">Equal endpoints, different expansion work</title>
+<desc id="description">Path A runs from 2 L at 200 kPa to 5 L at 200 kPa, then vertically down to 100 kPa. Path B takes a straight line from the same start to the same finish. The triangle between them represents 150 J.</desc>
+<rect x="1" y="1" width="718" height="518" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="45" fill="#eff5ff" font-size="26" text-anchor="start" font-weight="620">Pressure (kPa)</text>
+<path d="M96 418L96 74.6" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M96 65L103.2 80L96 76.7L88.8 80Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M96 418L676.4 418" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M686 418L671 425.2L674.3 418L671 410.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="681" y="494" fill="#eff5ff" font-size="26" text-anchor="end" font-weight="620">Volume (L)</text>
+<path d="M96 418L96 427" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="96" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M192 418L192 427" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="192" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">1</text>
+<path d="M288 418L288 427" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="288" y="456" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">2</text>
+<path d="M384 418L384 427" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="384" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">3</text>
+<path d="M480 418L480 427" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="480" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">4</text>
+<path d="M576 418L576 427" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="576" y="456" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">5</text>
+<path d="M88 268L96 268" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="79" y="276" fill="#eff5ff" font-size="24" text-anchor="end" font-weight="550">100</text>
+<path d="M96 268L576 268" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M88 118L96 118" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="79" y="126" fill="#eff5ff" font-size="24" text-anchor="end" font-weight="550">200</text>
+<path d="M96 118L576 118" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M288 418L288 118" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M576 418L576 268" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M288 118L576 118L576 268Z" fill="#4b3b2d" stroke="none" stroke-width="0"/>
+<path d="M288 118L576 118L576 268" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M288 118L576 268" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M446.4 118L426.4 127.6L430.8 118L426.4 108.4Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M576 202L566.4 182L576 186.4L585.6 182Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M446.4 200.5L424.23 199.78L432.56 193.29L433.1 182.75Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="440" y="95" fill="#ffbe78" font-size="27" text-anchor="middle" font-weight="670">Path A</text>
+<text x="342" y="212" fill="#6ee3d2" font-size="27" text-anchor="middle" font-weight="670">Path B</text>
+<text x="496" y="165" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">150 J</text>
+<text x="266" y="99" fill="#eff5ff" font-size="25" text-anchor="end" font-weight="550">Start</text>
+<text x="594" y="285" fill="#eff5ff" font-size="25" text-anchor="start" font-weight="550">Finish</text>
+<circle cx="288" cy="118" r="8" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="576" cy="268" r="8" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="576" cy="118" r="6" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+</g>
+</svg>

@@ -1,0 +1,602 @@
+Feynman.add('1-40', 'answers', {
+ "MCQ-01": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>The lower face of a slab pushes up with pressure <span class=\"fl-inline\">P</span> and the upper face pushes down with <span class=\"fl-inline\">P+dP</span>. Balancing their difference against the slab’s weight per unit area gives</p><span class=\"fl-display\">-dP=mgn\\,dh.</span>",
+  "other": {
+   "B": "<p>This would make the upper face push harder than the lower one, adding a downward force to the weight.</p>",
+   "C": "<p>Equal pressures on both faces leave the slab’s weight unbalanced.</p>",
+   "D": "<p>Temperature is constant here. Also, force times temperature lacks the units of pressure.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>At fixed <span class=\"fl-inline\">T</span>, substitute <span class=\"fl-inline\">dP=kT\\,dn</span> into hydrostatic balance. Integrate with <span class=\"fl-inline\">n(0)=n_0</span> and constant <span class=\"fl-inline\">g</span> to obtain</p><span class=\"fl-display\">\\ln\\frac{n(h)}{n_0}=-\\frac{mgh}{kT}.</span><p>The density decreases as the gravitational energy increases.</p>",
+  "other": {
+   "A": "<p>A positive exponent puts the highest density at the greatest gravitational energy.</p>",
+   "B": "<p>This predicts zero density at the reference level, where the density should be <span class=\"fl-inline\">n_0</span>.</p>",
+   "C": "<p>A finite density in nonzero gravity needs a downward pressure gradient in the upward coordinate.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>The scale height <span class=\"fl-inline\">H</span> is the rise that reduces the density by a factor <span class=\"fl-inline\">e</span>. Setting <span class=\"fl-inline\">mgH=kT</span> makes the exponent <span class=\"fl-inline\">-1</span>. Energy divided by force is a length.</p>",
+  "other": {
+   "A": "<p>This is the coefficient of height in the exponent, with units of inverse length.</p>",
+   "C": "<p>This would shrink the scale height on heating. It also leaves two powers of inverse temperature in the units.</p>",
+   "D": "<p>A greater molecular mass would increase this expression, although lifting each molecule then costs more energy.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>The density ratio at two fixed heights contains <span class=\"fl-inline\">e^{-mg\\Delta h/(kT)}</span>. Heating brings this ratio closer to one. Doubling the absolute temperature doubles <span class=\"fl-inline\">H=kT/(mg)</span> at fixed <span class=\"fl-inline\">g</span>.</p>",
+  "other": {
+   "A": "<p>A thinner atmosphere would have a steeper logarithmic gradient. Its magnitude <span class=\"fl-inline\">mg/(kT)</span> falls as the gas warms.</p>",
+   "B": "<p>The gravitational energy difference is fixed, but its size relative to <span class=\"fl-inline\">kT</span> changes.</p>",
+   "D": "<p>At positive <span class=\"fl-inline\">T</span> the exponential has a nonzero tail at every finite height.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>At a given height the energy cost <span class=\"fl-inline\">mgh</span> is greater for a heavier molecule. In diffusive equilibrium under constant gravity,</p><span class=\"fl-display\">\\frac{H_2}{H_1}=\\frac{m_1}{m_2}.</span><p>A species twice as massive has half the scale height.</p>",
+  "other": {
+   "A": "<p>At the same <span class=\"fl-inline\">T</span> the lighter species can rise farther before gaining energy <span class=\"fl-inline\">kT</span>.</p>",
+   "B": "<p>A well-mixed gas can maintain nearly fixed fractions through stirring. Diffusive equilibrium permits separation by mass.</p>",
+   "C": "<p>Internal states independent of height have the same statistical weight at both levels and cancel in the density ratio.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Each isothermal layer of fixed composition and nearly constant gravity can have its own approximate scale height. Varying temperature or mean molecular mass changes the pressure slope</p><span class=\"fl-display\">\\frac{d\\ln P}{dh}=-\\frac{\\bar m g}{kT}.</span><p>Vertical mixing can also prevent diffusive separation of the species.</p>",
+  "other": {
+   "A": "<p>Even a small molecular weight produces a measurable gradient over a sufficiently large height.</p>",
+   "C": "<p>Balance requires the pressure difference to support the weight of each layer.</p>",
+   "D": "<p>One constant enters at every altitude. Adjusting it would rescale the slope everywhere without explaining variations between layers.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Mechanical equilibrium gives <span class=\"fl-inline\">kT\\,dn=nF\\,dx</span> at constant <span class=\"fl-inline\">T</span>. With <span class=\"fl-inline\">F=-dU/dx</span>, integration yields</p><span class=\"fl-display\">\\frac{n(x)}{n(x_0)}=e^{-[U(x)-U(x_0)]/(kT)}.</span><p>The lower potential therefore attracts the larger equilibrium density.</p>",
+  "other": {
+   "B": "<p>This puts more particles at higher potential energy and reverses the equilibrium density gradient.</p>",
+   "C": "<p>Changing the arbitrary zero of <span class=\"fl-inline\">U</span> would change density ratios and could give negative densities.</p>",
+   "D": "<p>A stable potential minimum has zero force and can have the largest density.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>A shift <span class=\"fl-inline\">E_i\\mapsto E_i+C</span> multiplies every weight by the same factor <span class=\"fl-inline\">e^{-C/(kT)}</span>. The partition sum acquires that factor too, so it cancels from every normalized probability.</p>",
+  "other": {
+   "B": "<p>Relative populations depend on energy differences. Subtracting two shifted energies eliminates <span class=\"fl-inline\">C</span>.</p>",
+   "C": "<p>A choice of energy zero exchanges no heat and leaves the temperature unchanged.</p>",
+   "D": "<p>If <span class=\"fl-inline\">E_j&gt;E_i</span> then <span class=\"fl-inline\">E_j+C&gt;E_i+C</span> for the same shift.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Divide the upper-state weight by the lower-state weight. The normalization cancels, leaving</p><span class=\"fl-display\">\\frac{p_u}{p_l}=e^{-(E_u-E_l)/(kT)}.</span><p>A positive gap of <span class=\"fl-inline\">kT</span> gives a ratio <span class=\"fl-inline\">1/e</span>, smaller than one.</p>",
+  "other": {
+   "A": "<p>This is the inverse ratio and predicts the upper state is favored at positive temperature.</p>",
+   "C": "<p>A vanishing gap should give equal probabilities, whereas this expression tends to zero.</p>",
+   "D": "<p>Equal populations occur in the zero-gap or infinite-temperature limit. A positive gap at finite positive temperature suppresses the upper state.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Each state contributes a positive relative weight. Dividing by their sum gives a probability distribution,</p><span class=\"fl-display\">Z=\\sum_i e^{-E_i/(kT)},\\qquad p_i=\\frac{e^{-E_i/(kT)}}{Z}.</span><p>Summing the normalized probabilities gives <span class=\"fl-inline\">Z/Z=1</span>.</p>",
+  "other": {
+   "A": "<p>A common choice of reference energy can set one level to zero while leaving all the gaps.</p>",
+   "C": "<p>Both the weights and the sum generally depend on temperature. The relative populations change on heating.</p>",
+   "D": "<p>All accessible states enter the sum. At low temperature the lowest levels contribute most.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>The energy <span class=\"fl-inline\">E</span> labels a level shared by <span class=\"fl-inline\">g</span> different states. Add their probabilities to obtain</p><span class=\"fl-display\">p(E)=\\sum_{j=1}^{g}\\frac{e^{-E/(kT)}}{Z}=\\frac{g e^{-E/(kT)}}{Z}.</span><p>Two states at exactly the same energy contribute twice the single-state weight.</p>",
+  "other": {
+   "A": "<p>Multiplying <span class=\"fl-inline\">E</span> by <span class=\"fl-inline\">g</span> treats alternative states as if the system had to occupy them all at once.</p>",
+   "C": "<p>This reduces the population as the number of equal-energy possibilities increases.</p>",
+   "D": "<p>This would diverge when the chosen energy zero coincides with the level.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>The exponential has a power series beginning <span class=\"fl-inline\">1+x+x^2/2</span>. Its terms must have compatible units. In <span class=\"fl-inline\">x=-E/(kT)</span> the joules cancel because <span class=\"fl-inline\">k</span> is energy per kelvin.</p>",
+  "other": {
+   "A": "<p>Energy is the numerator. It must be divided by the thermal energy to enter the exponential.</p>",
+   "B": "<p><span class=\"fl-inline\">E/k</span> has units of kelvin. Dividing once more by <span class=\"fl-inline\">T</span> removes those units.</p>",
+   "C": "<p>Force times displacement can supply an energy change. A force alone has the wrong dimensions.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>At fixed <span class=\"fl-inline\">T</span> the equilibrium condition is <span class=\"fl-inline\">kT\\,d\\ln n=\\mathbf F\\cdot d\\mathbf r</span>. Return to the starting point along a closed loop. A positive, single-valued density requires</p><span class=\"fl-display\">kT\\oint d\\ln n=0.</span><p>Nonzero loop work contradicts this condition. A driven steady flow could still have a time-independent density.</p>",
+  "other": {
+   "B": "<p>The force already carries directional information. The problem arises on integrating around a loop at fixed scalar temperature.</p>",
+   "C": "<p>Inserting a zero into a positive Boltzmann density would require a singular potential and would leave the work inconsistency unresolved.</p>",
+   "D": "<p>A gas can have positive pressure during circulation. The obstruction concerns equilibrium force balance.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Put <span class=\"fl-inline\">x=\\Delta E/(kT)</span>. For a fixed gap and high <span class=\"fl-inline\">T</span>, <span class=\"fl-inline\">x</span> is small and</p><span class=\"fl-display\">\\frac{p_u}{p_l}=e^{-x}\\simeq 1-x.</span><p>The upper level is still slightly less populated at finite positive temperature.</p>",
+  "other": {
+   "B": "<p>A very large lower-to-upper ratio requires <span class=\"fl-inline\">\\Delta E\\gg kT</span>, the opposite limit.</p>",
+   "C": "<p>Each level retains a positive weight at finite temperature. Other levels can dilute both probabilities without changing this ratio.</p>",
+   "D": "<p>The two levels have the same multiplicity, so there is no factor two when the Boltzmann factors approach equality.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>For fixed <span class=\"fl-inline\">\\Delta E&gt;0</span>, the ratio of the excited-state weight to the ground-state weight is <span class=\"fl-inline\">e^{-\\Delta E/(kT)}</span>. At <span class=\"fl-inline\">kT=\\Delta E/10</span> this is already about <span class=\"fl-inline\">4.54\\times10^{-5}</span>.</p>",
+  "other": {
+   "A": "<p>Raising the energy lowers its Boltzmann weight at positive temperature.</p>",
+   "C": "<p>Equal populations require a negligible gap relative to <span class=\"fl-inline\">kT</span>. Cooling makes the gap more significant.</p>",
+   "D": "<p>An exponential approaches zero from above and cannot produce a negative probability.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>Bringing the molecules closer on the repulsive side of the well raises the energy sharply. Here <span class=\"fl-inline\">dU/dr&lt;0</span>, so the radial force <span class=\"fl-inline\">-dU/dr</span> points toward larger separation. At the minimum the force vanishes.</p>",
+  "other": {
+   "A": "<p>A purely attractive force would lower the potential as the molecules approach.</p>",
+   "C": "<p>The derivative at a smooth minimum is zero. Repulsion appears on the small-separation side.</p>",
+   "D": "<p>A constant added to <span class=\"fl-inline\">U</span> leaves its slope unchanged, so it cannot create a steep rise.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Suppose binding lowers the energy by <span class=\"fl-inline\">\\epsilon&gt;0</span>. With fixed counts <span class=\"fl-inline\">g_b,g_f</span> of bound and free configurations in a two-energy model,</p><span class=\"fl-display\">\\frac{p_b}{p_f}=\\frac{g_b}{g_f}e^{\\epsilon/(kT)}.</span><p>Cooling enlarges the exponential advantage even if free configurations are more numerous.</p>",
+  "other": {
+   "A": "<p>The distribution of kinetic energies narrows as the temperature falls. Individual molecules keep moving at finite <span class=\"fl-inline\">T</span>.</p>",
+   "B": "<p>The same attractive well can be used at both temperatures. The ratio of its depth to <span class=\"fl-inline\">kT</span> changes.</p>",
+   "C": "<p>The number of configurations multiplies each weight and can strongly favor the unbound phase.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>An escaping molecule must reach the surface moving outward and do work against its neighbors’ attraction. Increasing the escape energy by <span class=\"fl-inline\">kT</span> reduces a simple Boltzmann escape factor by <span class=\"fl-inline\">e^{-1}</span>, even at fixed temperature.</p>",
+  "other": {
+   "A": "<p>A stationary molecule cannot cross the surface without receiving energy and outward momentum.</p>",
+   "B": "<p>Deep, strongly bound molecules have more interactions to escape and must first reach the interface.</p>",
+   "D": "<p>A distribution of molecular energies makes evaporation possible even when the mean energy is below the escape threshold.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>In a simple energy-selection model let <span class=\"fl-inline\">N</span> molecules have average energy <span class=\"fl-inline\">\\bar E</span>. Remove one carrying <span class=\"fl-inline\">E_{\\rm out}&gt;\\bar E</span>. The change of the remaining mean is</p><span class=\"fl-display\">\\bar E'-\\bar E=\\frac{\\bar E-E_{\\rm out}}{N-1}&lt;0.</span><p>In a liquid, escape also costs binding energy. With no incoming heat, collisions redistribute the remaining energy at a lower temperature.</p>",
+  "other": {
+   "A": "<p>Kinetic energy in this model is <span class=\"fl-inline\">mv^2/2\\ge0</span>. Binding can make potential energy negative.</p>",
+   "C": "<p>The energy needed to overcome cohesion comes from the liquid if the surroundings supply none.</p>",
+   "D": "<p>Collisions are what restore a thermal distribution after the most energetic molecules have preferentially left.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Even for pair forces the total energy can involve every separation,</p><span class=\"fl-display\">U=\\sum_{i&lt;j}u(|\\mathbf r_i-\\mathbf r_j|).</span><p>Moving one molecule changes many terms. The Boltzmann weight therefore couples the coordinates in the integral for a measurable average.</p>",
+  "other": {
+   "B": "<p>The potential energy inside the exponential varies as the configuration changes.</p>",
+   "C": "<p>The pairs <span class=\"fl-inline\">(1,2)</span> and <span class=\"fl-inline\">(1,3)</span> share molecule 1. Their coordinates cannot generally be integrated independently.</p>",
+   "D": "<p>Many geometries share the same energy. A distribution over configurations is needed to infer pair correlations.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>For a classical gas at rest, the energy of one component is <span class=\"fl-inline\">mv_x^2/2</span>. Its Boltzmann weight gives the normalized density</p><span class=\"fl-display\">f_x(u)=\\sqrt{\\frac{m}{2\\pi kT}}\\,e^{-mu^2/(2kT)}.</span><p>It is symmetric about zero with variance <span class=\"fl-inline\">kT/m</span>.</p>",
+  "other": {
+   "A": "<p>A constant positive density integrated over the entire real line would have infinite total probability.</p>",
+   "B": "<p>A fixed temperature specifies a mean energy, leaving a range of possible velocities.</p>",
+   "D": "<p>With a positive sign the density would grow at large <span class=\"fl-inline\">|v_x|</span> and could never be normalized.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Collect all vectors whose lengths lie between <span class=\"fl-inline\">v</span> and <span class=\"fl-inline\">v+dv</span>. They form a spherical shell of volume</p><span class=\"fl-display\">d^3v_{\\rm shell}=4\\pi v^2\\,dv.</span><p>Multiplying the density per unit velocity volume by that shell volume counts all the directions at that speed.</p>",
+  "other": {
+   "A": "<p>Kinetic energy is quadratic in speed. It supplies the exponent and gives no count of directions.</p>",
+   "B": "<p>A two-dimensional ring has circumference <span class=\"fl-inline\">2\\pi v</span> and would supply only one power of speed.</p>",
+   "D": "<p>The exponential is essential to make the integral converge at high speed.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>The Maxwell density per unit speed is <span class=\"fl-inline\">C v^2 e^{-mv^2/(2kT)}</span>. At <span class=\"fl-inline\">v=0</span> the exponential is one, while the shell factor is zero. A small positive interval near zero still contains some molecules.</p>",
+  "other": {
+   "B": "<p>The density per unit velocity-space volume peaks at the origin. The speed density includes the shrinking shell area.</p>",
+   "C": "<p>The exponential and normalization are finite at the origin and no inverse power of speed occurs.</p>",
+   "D": "<p>A probability density is nonnegative at every speed.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>In units of <span class=\"fl-inline\">\\sqrt{kT/m}</span> the mode, mean and root-mean-square speed are respectively</p><span class=\"fl-display\">\\sqrt{2}&lt;\\sqrt{8/\\pi}&lt;\\sqrt{3}.</span><p>The high-speed tail pulls the mean above the peak. Squaring before averaging gives the fastest molecules extra weight.</p>",
+  "other": {
+   "A": "<p>The variance <span class=\"fl-inline\">\\langle v^2\\rangle-\\langle v\\rangle^2</span> is positive, so the root-mean-square speed exceeds the mean.</p>",
+   "C": "<p>Equality of mean and root-mean-square speeds would require every molecule to have the same speed.</p>",
+   "D": "<p>The mean coefficient <span class=\"fl-inline\">\\sqrt{8/\\pi}</span> exceeds the peak coefficient <span class=\"fl-inline\">\\sqrt 2</span>.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>Maximize the speed density <span class=\"fl-inline\">f(v)</span> by differentiating its logarithm for <span class=\"fl-inline\">v&gt;0</span>. At the peak</p><span class=\"fl-display\">0=\\frac{d\\ln f}{dv}=\\frac{2}{v}-\\frac{mv}{kT}.</span><p>Thus <span class=\"fl-inline\">v_{\\rm mp}=\\sqrt{2kT/m}</span>. The density vanishes at zero and tends to zero at infinity.</p>",
+  "other": {
+   "A": "<p>This is the square root of the mean square, obtained from the three energy components.</p>",
+   "B": "<p>This is the integral of speed times probability density, which gives the mean speed.</p>",
+   "D": "<p>Energy divided by mass has units of speed squared.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>Three independent velocity components each contribute a mean square <span class=\"fl-inline\">kT/m</span>. Adding and then taking the square root gives</p><span class=\"fl-display\">v_{\\rm rms}=\\sqrt{\\langle v^2\\rangle}=\\sqrt{3kT/m}.</span>",
+  "other": {
+   "A": "<p>A factor two appears when locating the peak of the speed density. Its second moment counts three components.</p>",
+   "C": "<p>This gives <span class=\"fl-inline\">\\langle v^2\\rangle</span>. Taking its square root restores the units of speed.</p>",
+   "D": "<p>This expression has units of time per length, the reciprocal of a speed.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>In time <span class=\"fl-inline\">dt</span> an outgoing molecule with normal velocity <span class=\"fl-inline\">v_n&gt;0</span> can reach a hole from a layer of thickness <span class=\"fl-inline\">v_n\\,dt</span>. The sampled volume is <span class=\"fl-inline\">A v_n\\,dt</span>. Doubling <span class=\"fl-inline\">v_n</span> doubles the sampling weight at fixed bulk density in velocity space.</p>",
+  "other": {
+   "A": "<p>A molecule moving exactly parallel to the opening contributes zero normal flux.</p>",
+   "B": "<p>At any one molecular mass, particles have a range of normal velocities with different crossing rates.</p>",
+   "D": "<p>A random snapshot samples the particles present. A crossing count weights each velocity by the volume it sweeps toward the hole.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "D",
+  "page": 19,
+  "why": "<p>A component density <span class=\"fl-inline\">f_x</span> has units of inverse speed. The probability of a reading in a bin is its area,</p><span class=\"fl-display\">P(a&lt;v_x&lt;b)=\\int_a^b f_x(u)\\,du.</span><p>The units cancel and a continuous density gives zero probability to one exact value.</p>",
+  "other": {
+   "A": "<p>A single point has zero width. A nonzero height of the density there does not create a finite probability.</p>",
+   "B": "<p>Integrating over positions alone leaves the dependence on velocity and its units.</p>",
+   "C": "<p>When changing variables to energy, include the factor relating velocity-bin width to energy-bin width and account for velocities with the same energy.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p>For a term <span class=\"fl-inline\">E=ax^2/2</span> with <span class=\"fl-inline\">a&gt;0</span>, the classical thermal distribution has <span class=\"fl-inline\">\\langle x^2\\rangle=kT/a</span>. Hence</p><span class=\"fl-display\">\\langle E\\rangle=\\tfrac12 a\\langle x^2\\rangle=\\tfrac12 kT.</span><p>Changing the stiffness changes the fluctuation size while leaving this mean fixed.</p>",
+  "other": {
+   "A": "<p>This is the combined energy of two quadratic terms, as in a one-dimensional harmonic oscillator.</p>",
+   "B": "<p>This would require four independent terms at <span class=\"fl-inline\">kT/2</span> apiece.</p>",
+   "D": "<p>For positive temperature the thermal fluctuations have a positive mean square.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "C",
+  "page": 20,
+  "why": "<p>Each of the three translational components contributes <span class=\"fl-inline\">k/2</span> to the heat capacity per atom at constant volume. Since <span class=\"fl-inline\">C_P-C_V=Nk</span> for an ideal sample,</p><span class=\"fl-display\">\\gamma=\\frac{C_P}{C_V}=\\frac{5Nk/2}{3Nk/2}=\\frac53.</span>",
+  "other": {
+   "A": "<p>Five quadratic terms would give this ratio, as in a rotating rigid linear molecule.</p>",
+   "B": "<p>This requires seven terms, as in a diatomic molecule with a fully excited vibration.</p>",
+   "D": "<p>At constant pressure, heating also supplies expansion work. That makes <span class=\"fl-inline\">C_P</span> greater than <span class=\"fl-inline\">C_V</span>.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>A rigid linear molecule can translate along three axes and rotate about two axes perpendicular to the bond. For two point nuclei the moment of inertia about the bond itself is zero. Thus <span class=\"fl-inline\">f=3+2=5</span>.</p>",
+  "other": {
+   "B": "<p>Three counts only translation. The two active rotations store energy as well.</p>",
+   "C": "<p>Seven would include the kinetic and potential energies of the frozen bond vibration.</p>",
+   "D": "<p>Three independent rotational terms apply to a nonlinear rigid molecule with three nonzero principal moments of inertia.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>Three translations and two rotations give <span class=\"fl-inline\">C_V=5R/2</span> per mole. At constant pressure the gas also does expansion work, so <span class=\"fl-inline\">C_P=C_V+R</span> per mole. The ratio becomes</p><span class=\"fl-display\">\\gamma=\\frac{7R/2}{5R/2}=\\frac75=1.40.</span>",
+  "other": {
+   "A": "<p>This counts the three translational terms alone, as for a monatomic gas.</p>",
+   "C": "<p>This counts two additional terms for a fully active vibration.</p>",
+   "D": "<p>From <span class=\"fl-inline\">\\gamma=1+2/f</span> this would imply just two terms, fewer than the translations alone.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 21,
+  "why": "<p>A harmonic normal coordinate <span class=\"fl-inline\">q</span> with effective mass <span class=\"fl-inline\">\\mu</span> and stiffness <span class=\"fl-inline\">K</span> has energy</p><span class=\"fl-display\">E=\\frac{p_q^2}{2\\mu}+\\frac{Kq^2}{2}.</span><p>Each term averages <span class=\"fl-inline\">kT/2</span> in classical equilibrium. The mode therefore contributes <span class=\"fl-inline\">kT</span> in total.</p>",
+  "other": {
+   "A": "<p>In the classical distribution both displacement and momentum fluctuate at positive temperature.</p>",
+   "B": "<p>Vibration changes the relative positions of atoms. The center of mass can stay at rest throughout the oscillation.</p>",
+   "D": "<p>When the oscillator passes through equilibrium, displacement vanishes and the energy is kinetic.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 22,
+  "why": "<p>A diatomic molecule has one bond-stretching coordinate. Its kinetic and potential energies bring the total to <span class=\"fl-inline\">f=3+2+2=7</span>, giving <span class=\"fl-inline\">C_V=7R/2</span> per mole in the fully classical harmonic model.</p>",
+  "other": {
+   "B": "<p>Five describes the rigid molecule with no energy stored in vibration.</p>",
+   "C": "<p>Three includes only the motion of the center of mass.</p>",
+   "D": "<p>Nine adds two vibrations to the rigid-molecule count. The only internal shape variable of two point nuclei is their separation.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 23,
+  "why": "<p>Classical equipartition predicts <span class=\"fl-inline\">C_V=7R/2</span> per mole of a harmonic diatomic gas with all modes active. A measured <span class=\"fl-inline\">5R/2</span> instead leaves a difference of <span class=\"fl-inline\">R</span> per mole, exactly the contribution expected from the vibration. The measured capacity can rise as the temperature increases.</p>",
+  "other": {
+   "A": "<p>Three translational terms give the familiar monatomic result <span class=\"fl-inline\">3R/2</span> per mole. The puzzle concerned additional internal modes.</p>",
+   "B": "<p>The atoms can rotate about their common center of mass and oscillate in separation.</p>",
+   "C": "<p>The ideal-gas law gives the difference <span class=\"fl-inline\">C_P-C_V</span> per mole as <span class=\"fl-inline\">R</span>. It leaves <span class=\"fl-inline\">C_V</span> itself undetermined.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 23,
+  "why": "<p>The first excited state at gap <span class=\"fl-inline\">\\Delta E</span> carries a relative weight <span class=\"fl-inline\">e^{-\\Delta E/(kT)}</span>. With <span class=\"fl-inline\">kT\\ll\\Delta E</span> almost all systems stay in the lowest level. Heating slightly then adds very little energy to that mode.</p>",
+  "other": {
+   "A": "<p>A stiff classical oscillator can have small displacements and still have average energy <span class=\"fl-inline\">kT</span>.</p>",
+   "B": "<p>Small gaps compared with the thermal energy allow many higher levels to become populated.</p>",
+   "C": "<p>Closely accessible energies remove the large gap responsible for this suppression.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 24,
+  "why": "<p>The harmonic levels satisfy <span class=\"fl-inline\">E_n=(n+\\tfrac12)\\hbar\\omega</span>. Subtract successive energies to find</p><span class=\"fl-display\">E_{n+1}-E_n=\\hbar\\omega=h\\nu.</span><p>The zero-point contribution cancels and the gap stays the same for every <span class=\"fl-inline\">n</span>.</p>",
+  "other": {
+   "B": "<p>Thermal energy controls occupation. It can vary in the same oscillator without changing the gap.</p>",
+   "C": "<p>Dividing an action by a frequency produces energy times time squared.</p>",
+   "D": "<p>Equal spacing means identical nonzero gaps for <span class=\"fl-inline\">\\omega&gt;0</span>, so consecutive levels are distinct.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 24,
+  "why": "<p>Heat capacity measures <span class=\"fl-inline\">d\\langle E\\rangle/dT</span>. When <span class=\"fl-inline\">x=\\hbar\\omega/(kT)\\gg1</span>, the leading change above the ground energy is only <span class=\"fl-inline\">\\hbar\\omega e^{-x}</span>. Consequently</p><span class=\"fl-display\">C_V\\simeq kx^2e^{-x}\\longrightarrow0.</span>",
+  "other": {
+   "A": "<p>The zero-point term <span class=\"fl-inline\">\\hbar\\omega/2</span> is independent of temperature at fixed frequency.</p>",
+   "C": "<p>Even the oscillator ground state has kinetic energy. A constant mean energy contributes no heat capacity.</p>",
+   "D": "<p>Classical equipartition would predict a fixed capacity <span class=\"fl-inline\">k</span> per oscillator, which disagrees with this limit.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 25,
+  "why": "<p>For <span class=\"fl-inline\">x=\\hbar\\omega/(kT)\\ll1</span>, the expansion <span class=\"fl-inline\">e^x-1\\simeq x</span> gives the leading thermal energy</p><span class=\"fl-display\">\\frac{\\hbar\\omega}{e^x-1}\\simeq kT.</span><p>The populated levels are then numerous enough for the classical oscillator result to emerge.</p>",
+  "other": {
+   "A": "<p>A large thermal energy relative to the gap makes excited levels easy to reach.</p>",
+   "B": "<p>The classical limit includes both kinetic and potential terms, each contributing <span class=\"fl-inline\">k/2</span> to the capacity.</p>",
+   "C": "<p>The energy can grow without bound while its temperature derivative approaches a constant.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "A",
+  "page": 26,
+  "why": "<p>For spring constant <span class=\"fl-inline\">K</span>, classical equilibrium gives <span class=\"fl-inline\">\\langle q^2\\rangle=kT/K</span>. Hence <span class=\"fl-inline\">K\\langle q^2\\rangle/2=kT/2</span> even for a stiff spring. The kinetic term adds another <span class=\"fl-inline\">kT/2</span>. In quantum theory increasing <span class=\"fl-inline\">K</span> raises the gap <span class=\"fl-inline\">\\hbar\\sqrt{K/\\mu}</span> and can suppress excitation.</p>",
+  "other": {
+   "B": "<p>The momentum distribution at fixed mass and temperature is independent of the spring constant.</p>",
+   "C": "<p>The frequency increases as <span class=\"fl-inline\">\\sqrt K</span> at fixed mass. Changing that frequency alone leaves classical equipartition intact.</p>",
+   "D": "<p>The physical constant stays fixed. The oscillator frequency sets the change in quantum energy spacing.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 26,
+  "why": "<p>The number of three-dimensional radiation modes per frequency interval grows as <span class=\"fl-inline\">\\nu^2</span>. With classical energy <span class=\"fl-inline\">kT</span> per mode, the energy up to a cutoff <span class=\"fl-inline\">\\nu_c</span> grows as</p><span class=\"fl-display\">kT\\int_0^{\\nu_c}\\nu^2\\,d\\nu=\\frac{kT\\nu_c^3}{3}</span><p>apart from a geometric factor. Doubling the cutoff multiplies the prediction by eight.</p>",
+  "other": {
+   "A": "<p>At high frequencies the modes become more numerous in a given frequency interval.</p>",
+   "B": "<p>The integral near zero scales as the cube of the interval width and stays finite.</p>",
+   "C": "<p>Equipartition gives equal energy per mode. More modes per frequency interval mean more energy in that interval.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 27,
+  "why": "<p>For <span class=\"fl-inline\">\\hbar\\omega\\gg kT</span>, the first excitation has a tiny relative weight <span class=\"fl-inline\">e^{-\\hbar\\omega/(kT)}</span>. The thermal energy per mode then falls as <span class=\"fl-inline\">\\hbar\\omega e^{-\\hbar\\omega/(kT)}</span>. This exponential beats the polynomial growth in the mode count.</p>",
+  "other": {
+   "B": "<p>Any finite frequency is allowed. High-frequency excitations are rare, leaving a small continuous tail.</p>",
+   "C": "<p>Uniform energy per mode produces the classical divergence when summed over all frequencies.</p>",
+   "D": "<p>Quantum occupation probabilities remain nonnegative. Suppression alone suffices for convergence.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 27,
+  "why": "<p>Kinetic theory explained gas pressure and monatomic heat capacity. Applying classical equipartition to every molecular vibration also predicted a contribution that measurements often lacked. The pattern identified when the continuous-energy assumption failed and gave a quantitative test for a new model.</p>",
+  "other": {
+   "A": "<p>A mode can exist even when its first energy gap is too large to be appreciably populated.</p>",
+   "B": "<p>The pressure of the ideal gas follows from translational momentum flux, which remains useful when internal modes freeze out.</p>",
+   "C": "<p>Under classical equipartition increasing stiffness reduces the displacement variance while keeping mean potential energy at <span class=\"fl-inline\">kT/2</span>.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "D",
+  "page": 28,
+  "why": "<p>Form the ratio of the two unnormalized weights at the same temperature. The initial energy cancels,</p><span class=\"fl-display\">\\frac{w(E+kT)}{w(E)}=e^{-kT/(kT)}=e^{-1}.</span><p>About 37 percent of the original weight remains.</p>",
+  "other": {
+   "A": "<p>The factor <span class=\"fl-inline\">e</span> would correspond to lowering the energy by <span class=\"fl-inline\">kT</span>.</p>",
+   "B": "<p>The exponent changes by a full unit, so the weight changes even though the temperature stays fixed.</p>",
+   "C": "<p>A finite energy increase at positive temperature leaves a positive exponential weight.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 28,
+  "why": "<p>For <span class=\"fl-inline\">U(x)=\\kappa x^2/2</span>, thermal equilibrium gives <span class=\"fl-inline\">\\kappa\\langle x^2\\rangle=kT</span>. Quadrupling the stiffness divides the variance by four. Taking the square root gives</p><span class=\"fl-display\">\\frac{x'_{\\rm rms}}{x_{\\rm rms}}=\\sqrt{\\frac{\\kappa}{4\\kappa}}=\\frac12.</span>",
+  "other": {
+   "B": "<p>A larger cost for a given displacement makes that displacement less frequent.</p>",
+   "C": "<p>A quarter of the original value applies to the mean square, before taking the square root.</p>",
+   "D": "<p>The mean position stays at zero by symmetry. The root-mean-square position measures the width.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 29,
+  "why": "<p>The most probable, mean and root-mean-square speeds each have the form <span class=\"fl-inline\">a\\sqrt{kT/m}</span> with a different numerical constant <span class=\"fl-inline\">a</span>. At the same mass, their ratios after heating are all <span class=\"fl-inline\">\\sqrt{2T/T}=\\sqrt 2</span>.</p>",
+  "other": {
+   "A": "<p>Doubling <span class=\"fl-inline\">T</span> doubles the mean square speed. Doubling a speed scale would require four times the temperature.</p>",
+   "B": "<p>A fourfold velocity scale corresponds to sixteen times the initial mean kinetic energy.</p>",
+   "C": "<p>A higher temperature broadens the velocity distribution, even though each signed component still has zero mean in the rest frame.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 30,
+  "why": "<p>Let <span class=\"fl-inline\">\\Delta E</span> be the positive energy gap. The upper level wins if</p><span class=\"fl-display\">\\frac{g_u}{g_l}e^{-\\Delta E/(kT)}&gt;1.</span><p>For <span class=\"fl-inline\">g_u/g_l=10</span>, equal populations occur at <span class=\"fl-inline\">kT=\\Delta E/\\ln 10</span>. Heating above that value favors the larger multiplicity.</p>",
+  "other": {
+   "A": "<p>The lower energy favors each individual state. Many upper states can outweigh that single-state advantage.</p>",
+   "B": "<p>At sufficiently low temperature the exponential beats any fixed finite degeneracy ratio.</p>",
+   "D": "<p>Degeneracy counts distinct states with the same energy. Their probabilities add to the level population.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 30,
+  "why": "<p>For two levels with upward and downward rates <span class=\"fl-inline\">a,b</span>, detailed balance gives <span class=\"fl-inline\">p_l a=p_u b</span>. Multiply both rates by ten. The ratio <span class=\"fl-inline\">p_u/p_l=a/b</span> survives while the relaxation time <span class=\"fl-inline\">1/(a+b)</span> falls by a factor of ten.</p>",
+  "other": {
+   "A": "<p>The dimensionless population factor contains no absolute collision rate or clock.</p>",
+   "C": "<p>At equilibrium upward and downward transitions can continue at equal total rates.</p>",
+   "D": "<p>For a thermal equilibrium of two levels the rate ratio must agree with the equilibrium population ratio.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 31,
+  "why": "<p>Compare two positions using <span class=\"fl-inline\">\\Delta U=U_2-U_1</span>. For <span class=\"fl-inline\">|\\Delta U|\\ll kT</span> the first-order expansion yields</p><span class=\"fl-display\">\\frac{n_2}{n_1}=e^{-\\Delta U/(kT)}\\simeq1-\\frac{\\Delta U}{kT}.</span><p>Small differences throughout the region therefore give nearly uniform density.</p>",
+  "other": {
+   "A": "<p>A large energy difference strongly suppresses population at the higher point.</p>",
+   "B": "<p>Cooling favors the lowest-energy region and tends to concentrate the distribution in a nonuniform potential.</p>",
+   "D": "<p>For an already specified potential <span class=\"fl-inline\">U</span>, mass is absent from the configurational ratio. Increasing it does not flatten <span class=\"fl-inline\">U</span>.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 31,
+  "why": "<p>The classical energy is <span class=\"fl-inline\">K(\\mathbf v)+U(\\mathbf r)</span>. The equilibrium weight factors into</p><span class=\"fl-display\">e^{-K/(kT)}e^{-U/(kT)}.</span><p>Integrating over positions gives a common factor for every velocity. It cancels on normalization, leaving the Maxwell density at the same temperature.</p>",
+  "other": {
+   "A": "<p>Conservative forces accelerate individual molecules, even while the equilibrium velocity distribution stays stationary.</p>",
+   "B": "<p>A molecule can trade kinetic energy for potential energy along its path. The comparison concerns the distribution over many molecules.</p>",
+   "D": "<p>An additive energy separates the two exponential factors without requiring equal kinetic and potential energies in any one configuration.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Take <span class=\"fl-inline\">h</span> upward and write <span class=\"fl-inline\">n</span> for the number of molecules per unit volume. A slab of thickness <span class=\"fl-inline\">dh</span> and area <span class=\"fl-inline\">A</span> weighs <span class=\"fl-inline\">mgnA\\,dh</span>. Upward force balance gives</p><span class=\"fl-display\">PA-(P+dP)A=mgnA\\,dh,</span><p>so <span class=\"fl-inline\">dP=-mgn\\,dh</span>.</p><p><b>(b)</b> With <span class=\"fl-inline\">T</span> fixed, the local equation <span class=\"fl-inline\">P=nkT</span> gives <span class=\"fl-inline\">dP=kT\\,dn</span>. Substitution and division by <span class=\"fl-inline\">n</span> yield</p><span class=\"fl-display\">\\frac{d\\ln n}{dh}=-\\frac{mg}{kT}.</span><p><b>(c)</b> Integrate between <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">h</span>, with <span class=\"fl-inline\">n(0)=n_0</span>. Exponentiating gives</p><span class=\"fl-display\">n(h)=n_0 e^{-h/H},\\qquad H=\\frac{kT}{mg}.</span><p>Rising one scale height adds gravitational energy <span class=\"fl-inline\">kT</span> and reduces the density to <span class=\"fl-inline\">n_0/e</span> from its base value.</p><p><b>(d)</b> Temperature gradients change the relation between <span class=\"fl-inline\">dP</span> and <span class=\"fl-inline\">dn</span>. Gravity weakens at great heights. Different molecular masses give different scale heights. Turbulent mixing can keep species together even when the equilibrium solution predicts separation.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Set the upward direction. Express the slab weight. Balance it against the signed pressure difference.</li><li><b>Part (b), 3 points.</b> Use number density. Differentiate at fixed temperature. Obtain the logarithmic gradient.</li><li><b>Part (c), 3 points.</b> Set the reference level. Recover the exponential. State the scale height and its meaning.</li><li><b>Part (d), 3 points.</b> Identify two distinct limitations. Give a third with its effect. Give a fourth with its effect.</li></ul><h4>Alternative approach</h4><p>Starting with mass density <span class=\"fl-inline\">\\rho=mn</span> gives <span class=\"fl-inline\">dP/dh=-\\rho g</span> and <span class=\"fl-inline\">\\rho(h)/\\rho(0)=n(h)/n_0</span> for a single species.</p><h4>Common errors</h4><p>A pressure rise with upward height would push the slab downward along with gravity. Check the sign before integrating.</p>"
+ },
+ "FRQ-02": {
+  "page": 33,
+  "why": "<p><b>(a)</b> In the local isothermal model <span class=\"fl-inline\">H=kT/(mg)</span>. The common <span class=\"fl-inline\">m</span> and <span class=\"fl-inline\">T</span> cancel in the ratio,</p><span class=\"fl-display\">\\frac{H_B}{H_A}=\\frac{g_A}{g_B}=\\frac1{0.40}=2.5.</span><p><b>(b)</b> Define <span class=\"fl-inline\">r_i=n_i(h)/n_i(0)</span> to allow different base densities. For <span class=\"fl-inline\">h&gt;0</span>,</p><span class=\"fl-display\">r_B=e^{-0.40 h/H_A}=r_A^{0.40}&gt;r_A.</span><p>For instance at <span class=\"fl-inline\">h=H_A</span>, A retains about 37 percent of its base density and B retains 67 percent.</p><p><b>(c)</b> Doubling only B’s absolute temperature gives <span class=\"fl-inline\">H'_B=2H_B=5H_A</span>. Its new fraction at that same altitude is <span class=\"fl-inline\">\\sqrt{r_B}</span>, closer to one.</p><p><b>(d)</b> Escape depends on the binding energy to infinity and the fast tail high in the atmosphere. For a spherical planet of radius <span class=\"fl-inline\">R</span>, the surface escape energy is <span class=\"fl-inline\">mgR</span> per molecule, so its ratio to thermal energy is <span class=\"fl-inline\">R/H</span>. A local <span class=\"fl-inline\">H</span> alone gives no radius, collision rate or replenishment rate.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> State the scale-height relation. Cancel common factors. Find which height is greater and by how much.</li><li><b>Part (b), 3 points.</b> Compare fractions at equal physical height. Insert the scale-height ratio. Identify the more gradual decline.</li><li><b>Part (c), 3 points.</b> Use proportionality to absolute temperature. Give the new scale height. Predict the changed profile.</li><li><b>Part (d), 3 points.</b> Distinguish local support from global binding. Identify the energetic tail. State additional information needed.</li></ul><h4>Alternative approach</h4><p>Plot <span class=\"fl-inline\">\\ln[n(h)/n(0)]</span> against height. B’s initial slope has 40 percent of A’s magnitude and falls to 20 percent after heating.</p><h4>Common errors</h4><p>Comparing densities at the same number of scale heights would hide the physical difference between these planets.</p>"
+ },
+ "FRQ-03": {
+  "page": 34,
+  "why": "<p><b>(a)</b> At positive temperature define <span class=\"fl-inline\">q=e^{-\\epsilon/(kT)}</span>. The three levels have one state each, giving the partition sum</p><span class=\"fl-display\">Z=1+q+q^2.</span><p><b>(b)</b> Divide each weight by this sum, in order of increasing energy.</p><span class=\"fl-display\">(p_0,p_1,p_2)=\\frac{(1,q,q^2)}{Z}.</span><p>Adding the components gives <span class=\"fl-inline\">Z/Z=1</span>.</p><p><b>(c)</b> Average the possible energies using those probabilities. The ground level contributes zero to the numerator but one to the denominator.</p><span class=\"fl-display\">\\langle E\\rangle=\\epsilon p_1+2\\epsilon p_2</span><span class=\"fl-display\">=\\epsilon\\frac{q+2q^2}{1+q+q^2}.</span><p><b>(d)</b> As <span class=\"fl-inline\">T\\to0^+</span>, <span class=\"fl-inline\">q\\to0</span>, so <span class=\"fl-inline\">p_0\\to1</span> and the mean tends to zero. As <span class=\"fl-inline\">T\\to\\infty</span>, <span class=\"fl-inline\">q\\to1</span> and each level has probability <span class=\"fl-inline\">1/3</span>. The mean then tends to <span class=\"fl-inline\">(0+\\epsilon+2\\epsilon)/3=\\epsilon</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define the gap factor. Include one ground-state weight. Add all three contributions.</li><li><b>Part (b), 3 points.</b> Give the relative weights. Divide by the common normalization. Verify unit total probability.</li><li><b>Part (c), 3 points.</b> Form a probability-weighted mean. Weight the highest energy twice. Keep the normalization.</li><li><b>Part (d), 3 points.</b> Identify ground-state dominance and its energy. Obtain equal hot populations. Find the hot mean.</li></ul><h4>Alternative approach</h4><p>With <span class=\"fl-inline\">\\beta=1/(kT)</span>, differentiating <span class=\"fl-inline\">-\\ln Z</span> with respect to <span class=\"fl-inline\">\\beta</span> produces the same weighted mean.</p><h4>Common errors</h4><p>The factor two belongs in the energy of the top state. There is only one such state, so its weight in <span class=\"fl-inline\">Z</span> is <span class=\"fl-inline\">q^2</span>.</p>"
+ },
+ "FRQ-04": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Use <span class=\"fl-inline\">k</span> in electronvolts per kelvin. At <span class=\"fl-inline\">300\\,\\mathrm K</span>, <span class=\"fl-inline\">kT\\simeq0.02585\\,\\mathrm{eV}</span>. Sum the equal weights within each level and divide to obtain</p><span class=\"fl-display\">r=\\frac{10}{2}e^{-0.060/0.02585}\\simeq0.491.</span><p><b>(b)</b> There are <span class=\"fl-inline\">r</span> excited occupants per ground occupant on average. The excited fraction of the full population is</p><span class=\"fl-display\">\\frac{r}{1+r}\\simeq0.329.</span><p><b>(c)</b> Set <span class=\"fl-inline\">r=1</span> at the crossover. Taking logarithms gives <span class=\"fl-inline\">\\Delta E/(kT_*)=\\ln 5</span>, hence</p><span class=\"fl-display\">T_*=\\frac{0.060\\,\\mathrm{eV}}{k\\ln 5}\\simeq433\\,\\mathrm K.</span><p><b>(d)</b> Each excited state is less likely than a ground state, but there are five times as many of them. Below <span class=\"fl-inline\">T_*</span> the energy penalty wins. Far above <span class=\"fl-inline\">T_*</span> all twelve states are nearly equally probable, giving an excited fraction of <span class=\"fl-inline\">10/12</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use consistent energy units. Take the ratio of multiplicities. Compute the suppressed population ratio.</li><li><b>Part (b), 3 points.</b> Distinguish a fraction from a ratio. Normalize by both populations. Obtain about 33 percent.</li><li><b>Part (c), 3 points.</b> Impose equal total populations. Solve for the logarithmic factor. State the temperature in kelvin.</li><li><b>Part (d), 3 points.</b> Compare individual states. Count the available states. Explain the change of dominant level on heating.</li></ul><h4>Alternative approach</h4><p>Sum over all twelve states in <span class=\"fl-inline\">Z=2+10e^{-\\Delta E/(kT)}</span>. Divide the ten excited weights by <span class=\"fl-inline\">Z</span> to get the fraction directly.</p><h4>Common errors</h4><p>Equating the probability of a single excited state to that of a single ground state would miss the finite crossover.</p>"
+ },
+ "FRQ-05": {
+  "page": 36,
+  "why": "<p><b>(a)</b> Let <span class=\"fl-inline\">L</span> be the circumference and suppose <span class=\"fl-inline\">n(x)&gt;0</span> at constant <span class=\"fl-inline\">T</span>. Following the proposed equation one full turn gives</p><span class=\"fl-display\">\\ln\\frac{n(x+L)}{n(x)}=\\frac{W_0}{kT}.</span><p><b>(b)</b> Periodicity requires <span class=\"fl-inline\">n(x+L)=n(x)</span>, so the left side must vanish. Instead the equation multiplies the same density by <span class=\"fl-inline\">e^{W_0/(kT)}\\ne1</span> on each lap.</p><p><b>(c)</b> The drive supplies net work around one orientation of the ring. A periodic potential could supply only zero net work. A static equilibrium with zero current therefore cannot satisfy this force balance.</p><p><b>(d)</b> A constant tangential force <span class=\"fl-inline\">F_0=W_0/L</span> provides an example. Couple the particles to a bath with drag coefficient <span class=\"fl-inline\">\\zeta</span>. Uniform density and mean drift <span class=\"fl-inline\">F_0/\\zeta</span> produce a spatially constant current, while the bath removes the supplied work as heat.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Choose a full circuit. Integrate the logarithmic derivative. Express the result in terms of loop work.</li><li><b>Part (b), 3 points.</b> Impose single-valued density. Show that the integral must vanish. Exhibit the conflict with nonzero work.</li><li><b>Part (c), 3 points.</b> Interpret the net work. Rule out a periodic potential. Exclude zero-current equilibrium.</li><li><b>Part (d), 3 points.</b> Give a driving mechanism. Sustain a circulating current with steady density. Identify how the work is dissipated.</li></ul><h4>Alternative approach</h4><p>In a drift–diffusion description the current is <span class=\"fl-inline\">J=\\mu nF-D\\,dn/dx</span>. Setting <span class=\"fl-inline\">D=\\mu kT</span> and <span class=\"fl-inline\">J=0</span> recovers the inconsistent equation. A constant nonzero <span class=\"fl-inline\">J</span> is allowed.</p><h4>Common errors</h4><p>A time-independent density can coexist with transport. Check for persistent current before inferring equilibrium.</p>"
+ },
+ "FRQ-06": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Divide the potential by <span class=\"fl-inline\">kT</span> and take the negative exponential. With <span class=\"fl-inline\">\\alpha=\\kappa/(2kT)</span> the relative density is</p><span class=\"fl-display\">w(x)=e^{-\\alpha x^2}.</span><p><b>(b)</b> On the whole line the Gaussian integral is <span class=\"fl-inline\">I(\\alpha)=\\sqrt{\\pi/\\alpha}</span>. Dividing the weight by <span class=\"fl-inline\">I</span> gives</p><span class=\"fl-display\">p(x)=\\sqrt{\\frac{\\kappa}{2\\pi kT}}\\,e^{-\\kappa x^2/(2kT)}.</span><p>The prefactor has dimensions of inverse length.</p><p><b>(c)</b> The distribution is even, so the mean is zero. Differentiating <span class=\"fl-inline\">I</span> brings down <span class=\"fl-inline\">-x^2</span>, giving</p><span class=\"fl-display\">\\langle x^2\\rangle=-\\frac{I'(\\alpha)}{I(\\alpha)}=\\frac{kT}{\\kappa}.</span><p>The root-mean-square displacement is <span class=\"fl-inline\">\\sqrt{kT/\\kappa}</span>.</p><p><b>(d)</b> Doubling <span class=\"fl-inline\">T</span> alone increases the width by <span class=\"fl-inline\">\\sqrt2</span>. Quadrupling <span class=\"fl-inline\">\\kappa</span> alone halves it. Together the changes multiply the width by <span class=\"fl-inline\">\\sqrt{2/4}=1/\\sqrt2</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use the potential energy. Form the negative dimensionless exponent. Identify the Gaussian weight.</li><li><b>Part (b), 3 points.</b> Specify the domain. Evaluate the Gaussian integral. Give the normalized density.</li><li><b>Part (c), 3 points.</b> Find the second moment. Relate it to the variance by symmetry. Take the square root.</li><li><b>Part (d), 3 points.</b> Find the temperature factor. Find the stiffness factor. Combine the changes.</li></ul><h4>Alternative approach</h4><p>Use <span class=\"fl-inline\">\\kappa\\langle x^2\\rangle/2=kT/2</span> from classical equipartition to calculate the second moment directly.</p><h4>Common errors</h4><p>A normalized density can have a peak greater than one in inverse length units. Check its integral over position.</p>"
+ },
+ "FRQ-07": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Use <span class=\"fl-inline\">k=8.61733\\times10^{-5}\\,\\mathrm{eV/K}</span> with <span class=\"fl-inline\">T</span> in kelvin. At <span class=\"fl-inline\">350\\,\\mathrm K</span> the thermal energy is <span class=\"fl-inline\">0.03016\\,\\mathrm{eV}</span>. The relative weight for reaching the barrier is</p><span class=\"fl-display\">B(350)=e^{-E_b/(350k)}\\simeq9.12\\times10^{-6},</span><p>where the numerical temperatures in <span class=\"fl-inline\">B</span> are in kelvin.</p><p><b>(b)</b> At <span class=\"fl-inline\">400\\,\\mathrm K</span> the weight increases to <span class=\"fl-inline\">3.89\\times10^{-5}</span>. Dividing before rounding gives</p><span class=\"fl-display\">\\frac{B(400)}{B(350)}=e^{(E_b/k)(1/350-1/400)}</span><span class=\"fl-display\">\\simeq4.27.</span><p><b>(c)</b> Escape selects energetic molecules near the surface. They carry energy away and must overcome the liquid’s attraction. If no heat enters, collisions re-establish equilibrium among the remaining molecules at a lower temperature.</p><p><b>(d)</b> An absolute rate needs the surface population and an attempt frequency. The distribution of outward velocities affects the crossing rate, and molecules returning from the vapor reduce the net flux. The single factor omits all these effects.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use matching energy units. Form the negative activation exponent. Obtain the small dimensionless weight.</li><li><b>Part (b), 3 points.</b> Recalculate at the higher temperature. Subtract the exponents in the correct order. Find the factor of increase.</li><li><b>Part (c), 3 points.</b> Identify energy selection. Describe energy loss. Condition cooling on the absence of compensating heat.</li><li><b>Part (d), 3 points.</b> Name a surface or collision factor. Account for velocity selection. Identify vapor transport or condensation.</li></ul><h4>Alternative approach</h4><p>A plot of <span class=\"fl-inline\">\\ln B</span> against <span class=\"fl-inline\">1/T</span> has slope <span class=\"fl-inline\">-E_b/k</span>. Multiply the slope by the change in inverse temperature and exponentiate to obtain the ratio.</p><h4>Common errors</h4><p>The exponential gives a relative weight. Quoting it as molecules per second would omit the frequency scale and sample size.</p>"
+ },
+ "FRQ-08": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Compare equal elements of configuration space. At the potential minimum <span class=\"fl-inline\">U(r_0)=-\\epsilon</span> and far away <span class=\"fl-inline\">U(\\infty)=0</span>. The common normalization cancels, giving</p><span class=\"fl-display\">\\frac{w(r_0)}{w(\\infty)}=e^{\\epsilon/(kT)}.</span><p><b>(b)</b> For <span class=\"fl-inline\">\\epsilon=4kT</span> the ratio is <span class=\"fl-inline\">e^4\\simeq54.6</span>. Per unit relative volume the well bottom has the greater statistical weight.</p><p><b>(c)</b> In three dimensions an interval <span class=\"fl-inline\">dr</span> at radius <span class=\"fl-inline\">r</span> contains a volume <span class=\"fl-inline\">4\\pi r^2dr</span>. For an isolated pair in a large container away from boundaries,</p><span class=\"fl-display\">p_r(r)\\propto r^2 e^{-U(r)/(kT)}.</span><p>At a smooth minimum <span class=\"fl-inline\">U'(r_0)=0</span>, yet the logarithmic slope of <span class=\"fl-inline\">p_r</span> there is <span class=\"fl-inline\">2/r_0&gt;0</span>. The radial density is still rising.</p><p><b>(d)</b> Favoring close neighbors can help a dense phase form. Widely separated configurations also have large multiplicity. Determining coexistence requires comparing the collective free energies of the liquid and vapor, including entropy and many-particle correlations.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify equal configuration elements. Use the energy difference. Get the sign of the weight ratio.</li><li><b>Part (b), 3 points.</b> Substitute the well depth. Evaluate the exponential. Interpret the enhancement.</li><li><b>Part (c), 3 points.</b> Count the shell volume. Include both factors in the radial density. Explain the nonzero slope at the energy minimum.</li><li><b>Part (d), 3 points.</b> Connect attraction to association. Identify competing multiplicity. Explain why pair weights cannot locate coexistence.</li></ul><h4>Alternative approach</h4><p>Differentiate the effective radial free energy <span class=\"fl-inline\">U(r)-2kT\\ln(r/r_*)</span> for a fixed reference length <span class=\"fl-inline\">r_*</span>. Its stationary radii satisfy <span class=\"fl-inline\">U'(r)=2kT/r</span>.</p><h4>Common errors</h4><p>A weight ratio of 54.6 does not imply that 54.6 times as many pairs are bound. That requires integration over the competing regions.</p>"
+ },
+ "FRQ-09": {
+  "page": 40,
+  "why": "<p><b>(a)</b> In the gas rest frame the term in the kinetic energy involving <span class=\"fl-inline\">u=v_x</span> is <span class=\"fl-inline\">mu^2/2</span>. The other components give a common factor. Thus</p><span class=\"fl-display\">f(u)=C e^{-\\alpha u^2},\\qquad \\alpha=\\frac{m}{2kT}.</span><p><b>(b)</b> The signed component ranges from <span class=\"fl-inline\">-\\infty</span> to <span class=\"fl-inline\">+\\infty</span>. Its density integrates to <span class=\"fl-inline\">C\\sqrt{\\pi/\\alpha}=1</span>, so</p><span class=\"fl-display\">C=\\sqrt{\\frac{m}{2\\pi kT}}.</span><p><b>(c)</b> The integrand <span class=\"fl-inline\">u f(u)</span> is odd, so <span class=\"fl-inline\">\\langle u\\rangle=0</span>. Equipartition for one component then gives</p><span class=\"fl-display\">\\operatorname{Var}(u)=\\langle u^2\\rangle=\\frac{kT}{m}.</span><p><b>(d)</b> In an elastic binary collision the sum of the two kinetic energies is unchanged. Their joint Maxwell weight depends on that sum, so a collision and its microscopic reverse carry equal equilibrium weight. The gain and loss rates balance even though individual velocities change.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> State the rest frame. Select the component energy. Form the exponential.</li><li><b>Part (b), 3 points.</b> Integrate over both signs. Apply the Gaussian integral. Solve for the normalized prefactor.</li><li><b>Part (c), 3 points.</b> Use symmetry for the mean. Compute the second moment. Identify the variance.</li><li><b>Part (d), 3 points.</b> Use energy conservation. Relate forward and reverse weights. Explain stationarity of the distribution.</li></ul><h4>Alternative approach</h4><p>Differentiate <span class=\"fl-inline\">\\int e^{-\\alpha u^2}\\,du=\\sqrt{\\pi/\\alpha}</span> over the whole real line with respect to <span class=\"fl-inline\">\\alpha</span> to find <span class=\"fl-inline\">\\langle u^2\\rangle=1/(2\\alpha)</span>.</p><h4>Common errors</h4><p>Restricting the component to positive values would double the required prefactor and give a nonzero mean.</p>"
+ },
+ "FRQ-10": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Write <span class=\"fl-inline\">\\alpha=m/(2kT)</span>. Multiplying the three independent component densities adds their exponents, with <span class=\"fl-inline\">v^2=v_x^2+v_y^2+v_z^2</span>.</p><span class=\"fl-display\">f(\\mathbf v)=(\\alpha/\\pi)^{3/2}e^{-\\alpha v^2}.</span><p><b>(b)</b> Integrate over all directions at fixed <span class=\"fl-inline\">v</span>. A shell of thickness <span class=\"fl-inline\">dv</span> has volume <span class=\"fl-inline\">4\\pi v^2\\,dv</span>, so for <span class=\"fl-inline\">v\\ge0</span> the speed density is</p><span class=\"fl-display\">F(v)=4\\pi(\\alpha/\\pi)^{3/2}v^2e^{-\\alpha v^2}.</span><p><b>(c)</b> Differentiate the half-line Gaussian integral with respect to <span class=\"fl-inline\">\\alpha</span> to obtain</p><span class=\"fl-display\">\\int_0^\\infty v^2 e^{-\\alpha v^2}\\,dv=\\frac{\\sqrt\\pi}{4\\alpha^{3/2}}.</span><p>The prefactor in part (b) cancels this value, making the total probability one.</p><p><b>(d)</b> At small speed the available shell volume grows as <span class=\"fl-inline\">v^2</span>. At large speed the Boltzmann suppression dominates. Between them, <span class=\"fl-inline\">d\\ln F/dv=2/v-2\\alpha v</span> vanishes at <span class=\"fl-inline\">v=\\sqrt{2kT/m}</span>, locating the peak.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use independence. Combine the squared components. Include the product of normalizations.</li><li><b>Part (b), 3 points.</b> Choose the nonnegative radial coordinate. Integrate the solid angle. Include the squared-radius factor.</li><li><b>Part (c), 3 points.</b> Integrate over nonnegative speeds. State or obtain the integral. Verify the constant.</li><li><b>Part (d), 3 points.</b> Describe the rise from zero. Explain the decaying tail. Locate the intermediate maximum.</li></ul><h4>Alternative approach</h4><p>The three normalized Gaussian factors already give integral one over all velocity space. Spherical integration preserves that probability when the full shell volume is included.</p><h4>Common errors</h4><p>The vector density is largest at the origin. The speed density vanishes there because a shell at zero radius has zero area.</p>"
+ },
+ "FRQ-11": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Use the mass of one molecule with <span class=\"fl-inline\">k</span> in joules per kelvin. At <span class=\"fl-inline\">400\\,\\mathrm K</span>, <span class=\"fl-inline\">kT/m=1.188\\times10^5\\,\\mathrm{m^2/s^2}</span>. Maximizing <span class=\"fl-inline\">v^2 e^{-mv^2/(2kT)}</span> gives</p><span class=\"fl-display\">v_{\\rm mp}=\\sqrt{\\frac{2kT}{m}}\\simeq487\\,\\mathrm{m/s}.</span><p><b>(b)</b> For the mean, weight the normalized Maxwell density <span class=\"fl-inline\">F(v)</span> by one power of speed. Its first moment gives</p><span class=\"fl-display\">\\langle v\\rangle=\\int_0^\\infty vF(v)\\,dv</span><span class=\"fl-display\">=\\sqrt{\\frac{8kT}{\\pi m}}\\simeq550\\,\\mathrm{m/s}.</span><p><b>(c)</b> The three components have equal mean squares <span class=\"fl-inline\">kT/m</span>. Sum them and take the square root,</p><span class=\"fl-display\">v_{\\rm rms}=\\sqrt{\\frac{3kT}{m}}\\simeq597\\,\\mathrm{m/s}.</span><p><b>(d)</b> The positive tail raises the mean above the peak. Squaring weights this tail more strongly, and the positive variance ensures that <span class=\"fl-inline\">v_{\\rm rms}&gt;\\langle v\\rangle</span>. The values give <span class=\"fl-inline\">487&lt;550&lt;597</span> in meters per second.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Pair <span class=\"fl-inline\">k</span> with molecular mass. Use the maximum of the speed density. Obtain the peak speed with units.</li><li><b>Part (b), 3 points.</b> Identify the first moment. Use the correct numerical coefficient. Obtain the mean with units.</li><li><b>Part (c), 3 points.</b> Sum three component variances. Take the square root. Obtain the rms speed with units.</li><li><b>Part (d), 3 points.</b> Explain the asymmetric tail. Explain the second-moment weighting. Verify the ordering numerically.</li></ul><h4>Alternative approach</h4><p>Divide all three speeds by <span class=\"fl-inline\">\\sqrt{kT/m}</span>. The dimensionless coefficients are <span class=\"fl-inline\">\\sqrt2</span>, <span class=\"fl-inline\">\\sqrt{8/\\pi}</span> and <span class=\"fl-inline\">\\sqrt3</span> in increasing order.</p><h4>Common errors</h4><p>A zero mean velocity in the gas rest frame is consistent with a positive mean speed. Speed uses the length of each velocity vector.</p>"
+ },
+ "FRQ-12": {
+  "page": 42,
+  "why": "<p><b>(a)</b> Choose the <span class=\"fl-inline\">x</span> axis pointing out through the opening. In time <span class=\"fl-inline\">dt</span>, only molecules within distance <span class=\"fl-inline\">v_xdt</span> can cross from inside if <span class=\"fl-inline\">v_x&gt;0</span>. For an aperture of area <span class=\"fl-inline\">A</span> the sampled volume is <span class=\"fl-inline\">Av_xdt</span>.</p><p><b>(b)</b> If <span class=\"fl-inline\">f(\\mathbf v)</span> is the normalized bulk density in velocity space and <span class=\"fl-inline\">n</span> the number per unit volume, the outward rate per unit area in a small velocity cell is</p><span class=\"fl-display\">dJ=n v_x f(\\mathbf v)\\,d^3v,\\qquad v_x&gt;0.</span><p>There is no outward contribution from <span class=\"fl-inline\">v_x\\le0</span>.</p><p><b>(c)</b> With <span class=\"fl-inline\">v_x=v\\cos\\theta</span>, angular integration over the outward hemisphere leaves one extra factor <span class=\"fl-inline\">v</span>. Normalizing the speed distribution yields</p><span class=\"fl-display\">F_{\\rm out}(v)=\\frac{vF(v)}{\\langle v\\rangle}.</span><p>The mean outgoing speed is <span class=\"fl-inline\">\\langle v^2\\rangle/\\langle v\\rangle</span>. It exceeds the bulk mean because the speed variance is positive.</p><p><b>(d)</b> Pulse a collimated beam and time arrivals at distance <span class=\"fl-inline\">L</span>. Use <span class=\"fl-inline\">v=L/t</span> and convert equal time bins to their corresponding speed intervals. Correct for the pulse duration and detector efficiency versus speed. Verify that the aperture is small compared with the mean free path.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Orient the normal. Restrict the direction of motion. Derive the sampled volume.</li><li><b>Part (b), 3 points.</b> Define the bulk density. Weight it by the normal velocity. Specify the domain.</li><li><b>Part (c), 3 points.</b> Identify speed weighting. Normalize or compare outgoing speeds. Predict and justify the faster sample.</li><li><b>Part (d), 3 points.</b> Specify a time origin and path. Convert arrival times to speeds. Give two instrumental or flow corrections.</li></ul><h4>Alternative approach</h4><p>In a Maxwell gas the ratio of the outgoing and bulk mean speeds is <span class=\"fl-inline\">\\langle v^2\\rangle/\\langle v\\rangle^2=3\\pi/8\\simeq1.18</span>. This gives a quantitative experimental target.</p><h4>Common errors</h4><p>A histogram per unit time needs the Jacobian <span class=\"fl-inline\">|dt/dv|=L/v^2</span> when converted to a density per unit speed.</p>"
+ },
+ "FRQ-13": {
+  "page": 43,
+  "why": "<p><b>(a)</b> Each atom stores mean translational energy <span class=\"fl-inline\">3kT/2</span>. Multiplying by Avogadro’s constant gives the molar internal energy, then differentiating at fixed volume gives</p><span class=\"fl-display\">U_m=\\tfrac32RT,\\qquad C_{V,m}=\\tfrac32R.</span><p>Thus <span class=\"fl-inline\">C_{V,m}\\simeq12.47\\,\\mathrm{J/(mol\\,K)}</span>.</p><p><b>(b)</b> The volume is fixed, so no expansion work is done. With <span class=\"fl-inline\">n=2\\,\\mathrm{mol}</span> and <span class=\"fl-inline\">\\Delta T=50\\,\\mathrm K</span>,</p><span class=\"fl-display\">Q=\\Delta U=nC_{V,m}\\Delta T</span><span class=\"fl-display\">=(2)(1.5)(8.314)(50)\\,\\mathrm J\\simeq1.25\\,\\mathrm{kJ}.</span><p><b>(c)</b> At constant pressure expansion adds <span class=\"fl-inline\">R</span> per mole per kelvin. Thus <span class=\"fl-inline\">C_{P,m}=5R/2\\simeq20.79\\,\\mathrm{J/(mol\\,K)}</span> and</p><span class=\"fl-display\">\\gamma=\\frac{C_{P,m}}{C_{V,m}}=\\frac53.</span><p><b>(d)</b> At high density interatomic forces can store appreciable energy. At low temperature quantum statistics or condensation can intervene. At very high temperature electronic excitation and ionization provide new energy storage.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Count three translational terms. Convert to molar energy. Differentiate and state the molar capacity.</li><li><b>Part (b), 3 points.</b> Identify the zero-work path. Use both moles and the temperature change. Give the positive heat input with units.</li><li><b>Part (c), 3 points.</b> Use the molar capacity difference. Find <span class=\"fl-inline\">C_{P,m}</span>. Form the dimensionless ratio.</li><li><b>Part (d), 3 points.</b> Identify the interaction limit. Identify a cold-gas limit. Explain a high-temperature change.</li></ul><h4>Alternative approach</h4><p>At fixed volume <span class=\"fl-inline\">PV=nRT</span>, so the heat can also be written <span class=\"fl-inline\">Q=3V\\Delta P/2</span> for this monatomic ideal gas.</p><h4>Common errors</h4><p>The capacities quoted per mole need a factor of two for this sample. Using the constant-pressure value would include expansion work that never occurred.</p>"
+ },
+ "FRQ-14": {
+  "page": 44,
+  "why": "<p><b>(a)</b> In the ideal-gas model each active quadratic term contributes <span class=\"fl-inline\">R/2</span> to the molar <span class=\"fl-inline\">C_V</span>. Since <span class=\"fl-inline\">C_P-C_V=R</span> per mole,</p><span class=\"fl-display\">\\gamma=\\frac{f+2}{f}=1+\\frac2f.</span><p>Three translations give <span class=\"fl-inline\">f=3</span> and <span class=\"fl-inline\">\\gamma=5/3</span>.</p><p><b>(b)</b> A linear rotor has two significant moments of inertia about axes perpendicular to its bond. The corresponding kinetic energies increase the count to <span class=\"fl-inline\">f=3+2=5</span>, giving <span class=\"fl-inline\">\\gamma=7/5=1.40</span>.</p><p><b>(c)</b> One stretching vibration stores kinetic and elastic energy. These two terms raise the count to <span class=\"fl-inline\">f=7</span> and give</p><span class=\"fl-display\">\\gamma=\\frac97\\simeq1.286.</span><p><b>(d)</b> On warming, rotations typically become accessible before vibration because their level spacings are smaller. As each contribution grows, <span class=\"fl-inline\">C_V</span> increases and <span class=\"fl-inline\">\\gamma</span> decreases. Measurements can show smooth transitions between approximate plateaus, provided the gas remains dilute and molecular.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Count the translational terms. Relate the capacity ratio to the count. Obtain the translation-only ratio.</li><li><b>Part (b), 3 points.</b> Identify the two rotations. Count five quadratic terms. Calculate the rigid-rotor ratio.</li><li><b>Part (c), 3 points.</b> Recognize one bond vibration. Count its two terms. Compute the new ratio.</li><li><b>Part (d), 3 points.</b> Order the excitation scales. Explain the falling ratio. Relate the limits to gradual changes in measured values.</li></ul><h4>Alternative approach</h4><p>Infer <span class=\"fl-inline\">f_{\\rm eff}=2/(\\gamma-1)</span> from a measured ratio. A noninteger result can reflect a mode contributing part of its high-temperature heat capacity.</p><h4>Common errors</h4><p>Full classical equipartition would count every available quadratic term at all temperatures. Thermal activation requires information about the energy spacings.</p>"
+ },
+ "FRQ-15": {
+  "page": 45,
+  "why": "<p><b>(a)</b> Put <span class=\"fl-inline\">x=\\Delta/(kT)</span> for a positive gap. The two relative weights are <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">e^{-x}</span>. Normalizing gives the excited-state probability</p><span class=\"fl-display\">p_1=\\frac{e^{-x}}{1+e^{-x}}=\\frac1{1+e^x}.</span><p><b>(b)</b> The ground state carries zero energy. Averaging over the two possible outcomes therefore gives</p><span class=\"fl-display\">U=\\Delta p_1=\\frac{\\Delta}{1+e^x}.</span><p>The mean stays below <span class=\"fl-inline\">\\Delta/2</span> at every finite positive temperature.</p><p><b>(c)</b> Differentiate at fixed gap using <span class=\"fl-inline\">dx/dT=-x/T</span> to get</p><span class=\"fl-display\">C=\\frac{dU}{dT}=k\\frac{x^2e^{-x}}{(1+e^{-x})^2}.</span><p>On cooling, <span class=\"fl-inline\">C\\simeq kx^2e^{-x}</span> vanishes because excitations are rare. At high temperature the two populations approach equality and <span class=\"fl-inline\">U</span> saturates at <span class=\"fl-inline\">\\Delta/2</span>, so <span class=\"fl-inline\">C\\simeq kx^2/4</span> also vanishes.</p><p><b>(d)</b> The crossover occurs when the thermal and gap energies are comparable. More precisely, maximizing <span class=\"fl-inline\">C</span> gives <span class=\"fl-inline\">x\\tanh(x/2)=2</span>, with <span class=\"fl-inline\">x\\simeq2.40</span>. The broad peak is at <span class=\"fl-inline\">kT\\simeq0.417\\Delta</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define a dimensionless gap. Assign both weights. Normalize the excited population.</li><li><b>Part (b), 3 points.</b> Use the zero ground energy. Weight the gap by its probability. State the temperature dependence.</li><li><b>Part (c), 3 points.</b> Obtain the derivative or equivalent variance. Explain the cold limit. Explain high-temperature saturation.</li><li><b>Part (d), 3 points.</b> Identify competing scales. Locate the intermediate range or maximum. Distinguish a smooth crossover from a discontinuity.</li></ul><h4>Alternative approach</h4><p>For two energies the variance is <span class=\"fl-inline\">\\Delta^2p_1(1-p_1)</span>. Dividing by <span class=\"fl-inline\">kT^2</span> gives the same heat capacity.</p><h4>Common errors</h4><p>Extending the oscillator high-temperature result to these two states would miss the upper bound on the system’s energy.</p>"
+ },
+ "FRQ-16": {
+  "page": 46,
+  "why": "<p><b>(a)</b> The given <span class=\"fl-inline\">f</span> counts cycles per second. Multiply by Planck’s constant in electronvolt seconds, so the seconds cancel.</p><span class=\"fl-display\">\\Delta E=hf</span><span class=\"fl-display\">=(4.136\\times10^{-15})(6.0\\times10^{13})\\,\\mathrm{eV}</span><span class=\"fl-display\">\\simeq0.248\\,\\mathrm{eV}.</span><p><b>(b)</b> At <span class=\"fl-inline\">300\\,\\mathrm K</span>, <span class=\"fl-inline\">kT\\simeq0.02585\\,\\mathrm{eV}</span>. Retaining the unrounded energy in the quotient gives</p><span class=\"fl-display\">x=\\frac{hf}{kT}\\simeq9.60.</span><p><b>(c)</b> The two levels have the same multiplicity. Their common zero-point shift cancels, so</p><span class=\"fl-display\">\\frac{p_1}{p_0}=e^{-x}\\simeq6.8\\times10^{-5}.</span><p>Only a tiny fraction reach the first excited level at room temperature.</p><p><b>(d)</b> Classical equipartition gives <span class=\"fl-inline\">kT/2</span> each in kinetic and elastic energy. Raising the stiffness <span class=\"fl-inline\">K</span> reduces the mean square displacement to <span class=\"fl-inline\">kT/K</span>, leaving that total unchanged. Quantum mechanically <span class=\"fl-inline\">\\Delta E=\\hbar\\sqrt{K/\\mu}</span> grows with stiffness at fixed reduced mass <span class=\"fl-inline\">\\mu</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Choose <span class=\"fl-inline\">h</span> for ordinary frequency. Cancel the time units. Obtain the spacing in electronvolts.</li><li><b>Part (b), 3 points.</b> Compute the thermal energy. Divide in common units. State a dimensionless gap near ten.</li><li><b>Part (c), 3 points.</b> Use a difference of energies. Evaluate the negative exponential. Interpret the small ratio.</li><li><b>Part (d), 3 points.</b> Count both classical terms. Explain the cancellation of stiffness. Connect increasing stiffness to a larger quantum gap.</li></ul><h4>Alternative approach</h4><p>Convert <span class=\"fl-inline\">f</span> to <span class=\"fl-inline\">\\omega=2\\pi f</span> and use <span class=\"fl-inline\">\\hbar\\omega</span>. The factors of <span class=\"fl-inline\">2\\pi</span> cancel.</p><h4>Common errors</h4><p>The oscillator has nonzero energy even in the ground state. It is the spacing that controls excitation and the heat capacity.</p>"
+ },
+ "FRQ-17": {
+  "page": 47,
+  "why": "<p><b>(a)</b> The number of cavity modes in <span class=\"fl-inline\">[\\nu,\\nu+d\\nu]</span> grows as <span class=\"fl-inline\">\\nu^2\\,d\\nu</span>. Classical equipartition assigns each mode mean energy <span class=\"fl-inline\">kT</span>, so the energy below a cutoff grows as</p><span class=\"fl-display\">U(&lt;\\nu_c)\\propto kT\\int_0^{\\nu_c}\\nu^2\\,d\\nu</span><span class=\"fl-display\">=\\frac{kT\\nu_c^3}{3}</span><p>up to the mode-counting constant. Removing the cutoff gives the ultraviolet catastrophe.</p><p><b>(b)</b> A mode of frequency <span class=\"fl-inline\">\\nu</span> exchanges energy in steps of <span class=\"fl-inline\">h\\nu=\\hbar\\omega</span>. The smallest excitation above its ground state becomes more costly at larger frequencies.</p><p><b>(c)</b> Put <span class=\"fl-inline\">x=h\\nu/(kT)</span>. When <span class=\"fl-inline\">x\\gg1</span>, the relative weight of the first excitation is <span class=\"fl-inline\">e^{-x}</span>. The thermal contribution per frequency interval is then proportional to</p><span class=\"fl-display\">\\nu^2(h\\nu)e^{-h\\nu/(kT)}\\,d\\nu.</span><p>This tail has a finite integral because the exponential dominates every power of frequency.</p><p><b>(d)</b> Molecular vibrations with large spacings add little to the measured heat capacity for the same reason. The extension to thermal radiation counts electromagnetic field modes over a continuous frequency range in a large cavity, instead of a few internal modes per molecule.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> State how the mode count grows. Assign the energy per mode. Show the high-frequency divergence.</li><li><b>Part (b), 3 points.</b> Identify a quantized field oscillator. Specify its energy step. Relate the step to frequency.</li><li><b>Part (c), 3 points.</b> Give the relative weight. Include the field-mode count and excitation energy. Explain convergence.</li><li><b>Part (d), 3 points.</b> Identify the common thermal criterion. Explain the heat-capacity consequence. State what changes for the radiation problem.</li></ul><h4>Alternative approach</h4><p>Use the exact thermal energy <span class=\"fl-inline\">h\\nu/(e^x-1)</span> per oscillator. It approaches <span class=\"fl-inline\">kT</span> at low frequency and <span class=\"fl-inline\">h\\nu e^{-x}</span> at high frequency.</p><h4>Common errors</h4><p>The temperature-independent zero-point energy is separate from the thermal spectrum. Adding it to the radiated thermal energy would change the high-frequency question.</p>"
+ },
+ "FRQ-18": {
+  "page": 47,
+  "why": "<p><b>(a)</b> Model the reversible adiabat by <span class=\"fl-inline\">PV^\\gamma=\\text{constant}</span> with one effective exponent. The pressure ratio is <span class=\"fl-inline\">(V_1/V_2)^\\gamma</span>. Taking logarithms,</p><span class=\"fl-display\">\\gamma=\\frac{\\ln 3.00}{\\ln 2.20}\\simeq1.3934.</span><p><b>(b)</b> Solve the ideal-gas relation <span class=\"fl-inline\">\\gamma=1+2/f</span> using the unrounded logarithm ratio.</p><span class=\"fl-display\">f_{\\rm eff}=\\frac{2}{\\gamma-1}\\simeq5.08.</span><p><b>(c)</b> A monatomic ideal gas has <span class=\"fl-inline\">f=3</span> and <span class=\"fl-inline\">\\gamma=5/3</span>. A rigid linear diatomic has <span class=\"fl-inline\">f=5</span> and <span class=\"fl-inline\">\\gamma=7/5</span>. The measurement is close to the latter, consistent with active rotations and little vibrational storage.</p><p><b>(d)</b> A partially excited vibration contributes a fraction of its full heat capacity. Also, a small pressure or volume error shifts the fitted exponent continuously. Neither effect requires an integer fit. If the capacity changes substantially, this one exponent averages over the compression.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> State the adiabatic law. Use the inverse volume ratio. Infer a positive exponent.</li><li><b>Part (b), 3 points.</b> Isolate the excess over one. Invert the relation. Find the effective count.</li><li><b>Part (c), 3 points.</b> Give the monatomic comparison. Give the rigid-diatomic comparison. Interpret the active motions.</li><li><b>Part (d), 3 points.</b> Identify partial thermal activation. Identify an experimental or model limitation. Explain why the inferred count can vary continuously.</li></ul><h4>Alternative approach</h4><p>Compare predicted ratios <span class=\"fl-inline\">2.20^{5/3}\\simeq3.72</span> and <span class=\"fl-inline\">2.20^{7/5}\\simeq3.02</span> directly with the measured 3.00.</p><h4>Common errors</h4><p>Taking both ratios in final-over-initial order without inserting a minus sign would give a negative exponent.</p>"
+ },
+ "FRQ-19": {
+  "page": 48,
+  "why": "<p><b>(a)</b> A component <span class=\"fl-inline\">u=v_x</span> takes either sign, and its density <span class=\"fl-inline\">f_x(u)</span> is per unit <span class=\"fl-inline\">du</span>. Speed <span class=\"fl-inline\">v=|\\mathbf v|</span> is nonnegative. Integrating an isotropic velocity density <span class=\"fl-inline\">f_3</span> over directions gives</p><span class=\"fl-display\">F(v)=4\\pi v^2 f_3(\\mathbf v).</span><p>A beam also samples nonnegative speeds, with an additional crossing-rate weight.</p><p><b>(b)</b> Write <span class=\"fl-inline\">\\alpha=m/(2kT)</span>. A component has density proportional to <span class=\"fl-inline\">e^{-\\alpha u^2}</span>, largest at zero. In <span class=\"fl-inline\">F(v)</span> the shell area vanishes at zero and the competition between <span class=\"fl-inline\">v^2</span> and the exponential moves the maximum to <span class=\"fl-inline\">1/\\sqrt\\alpha</span>.</p><p><b>(c)</b> In time <span class=\"fl-inline\">dt</span>, particles with <span class=\"fl-inline\">v_x&gt;0</span> can reach the opening from a slab of depth <span class=\"fl-inline\">v_xdt</span>. Angular integration of <span class=\"fl-inline\">v_x=v\\cos\\theta</span> over the outgoing hemisphere adds one power of speed. Thus</p><span class=\"fl-display\">F_{\\rm beam}(v)=\\frac{vF(v)}{\\langle v\\rangle}.</span><p><b>(d)</b> State the initial and final variables and their ranges. Preserve the probability of each corresponding bin with the absolute Jacobian, summing all branches when necessary. Apply any physical selection weight separately. Renormalize and check a moment or an endpoint.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the signed component. Include the spherical shell for speed. Specify the beam’s sampling rule.</li><li><b>Part (b), 3 points.</b> Locate the component maximum. Explain the zero of the speed density. Identify a positive speed maximum.</li><li><b>Part (c), 3 points.</b> Derive the normal weighting. Restrict to outward directions. Normalize the speed-weighted distribution.</li><li><b>Part (d), 3 points.</b> Define the variables and bounds. Include the Jacobian and all branches. Normalize and test a prediction.</li></ul><h4>Alternative approach</h4><p>For Maxwell statistics the beam density is proportional to <span class=\"fl-inline\">v^3 e^{-\\alpha v^2}</span>. Differentiating gives a peak at <span class=\"fl-inline\">\\sqrt{3/(2\\alpha)}</span>, above the bulk peak.</p><h4>Common errors</h4><p>Replacing a signed component by its absolute value produces a folded one-dimensional density. It does not count three-dimensional velocity shells.</p>"
+ },
+ "FRQ-20": {
+  "page": 49,
+  "why": "<p><b>(a)</b> For a canonical gas at fixed temperature let <span class=\"fl-inline\">\\beta=1/(kT)</span>. The relative weight of a phase-space cell is</p><span class=\"fl-display\">e^{-\\beta[U(\\mathbf r)+p^2/(2m)]}\\,d^3r\\,d^3p.</span><p><b>(b)</b> The two terms in the exponent depend on separate variables. With independent integration domains the weight and its normalization both factorize.</p><span class=\"fl-display\">w=e^{-\\beta U(\\mathbf r)}e^{-\\beta p^2/(2m)},</span><span class=\"fl-display\">Z=Z_r Z_p.</span><p>Here <span class=\"fl-inline\">Z_r</span> and <span class=\"fl-inline\">Z_p</span> integrate the respective factors over their own variables.</p><p><b>(c)</b> Dividing by <span class=\"fl-inline\">Z</span> gives <span class=\"fl-inline\">\\rho(\\mathbf r,\\mathbf p)=\\rho_r(\\mathbf r)\\rho_p(\\mathbf p)</span>. The position density follows the trap’s Boltzmann weight. Conditional on any allowed position the momentum density is the same Maxwell Gaussian.</p><p><b>(d)</b> With a spatially varying magnetic vector potential, <span class=\"fl-inline\">[\\mathbf p-q\\mathbf A(\\mathbf r)]^2/(2m)</span> can couple position and canonical momentum. The mechanical momentum can still have the usual local Maxwell distribution. A driven gas with a position-dependent drift is a second example, since its mean velocity then varies across the trap.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify the thermal ensemble. Use the complete single-particle energy. Identify the phase-space measure.</li><li><b>Part (b), 3 points.</b> Split the exponential. State the independent-domain assumption. Separate the normalization.</li><li><b>Part (c), 3 points.</b> Obtain a product of densities. Identify the position distribution. Interpret the conditional momentum distribution.</li><li><b>Part (d), 3 points.</b> Give an explicit nonseparable energy. Specify which momentum is coupled. Give a distinct nonequilibrium mechanism.</li></ul><h4>Alternative approach</h4><p>Position-only interactions among many particles can correlate their positions while preserving the separation from momenta. A relativistic kinetic energy depending only on momentum changes its distribution while also retaining factorization.</p><h4>Common errors</h4><p>A position-dependent force alone does not imply position–momentum dependence at equilibrium. Check separability of the energy, the allowed domain and the ensemble.</p>"
+ }
+});

@@ -1,0 +1,602 @@
+Feynman.add('1-47', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>A single oscillator needs a time history such as <span class=\"fl-inline\">y(t)</span>. A traveling disturbance needs a field <span class=\"fl-inline\">y(x,t)</span> so that a feature can pass different places at different times. In sound, neighboring air parcels transmit the disturbance while each parcel moves only a short distance.</p>",
+  "other": {
+   "A": "<p>A pulse or arbitrary profile can be a wave without being sinusoidal.</p>",
+   "B": "<p>In sound, parcels move locally while phase and energy propagate.</p>",
+   "C": "<p>Wave variables generally vary both in time and in space.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>Follow a recognizable feature for which the argument has the fixed value <span class=\"fl-inline\">a</span>. Its position satisfies</p><span class=\"fl-display\">x-7t=a,\\qquad x=a+7t.</span><p>In one second the feature advances seven meters toward increasing <span class=\"fl-inline\">x</span>. The shape of <span class=\"fl-inline\">F</span> need not be sinusoidal.</p>",
+  "other": {
+   "B": "<p>A left-going shape would depend on <i>x+7t</i>.</p>",
+   "C": "<p>The coefficient of time supplies the speed when units are consistent.</p>",
+   "D": "<p>Any differentiable shape can translate; it need not be a sine wave.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>For a right-moving nondispersive band <span class=\"fl-inline\">\\omega=ck</span>. Each sinusoidal phase becomes <span class=\"fl-inline\">kx-\\omega t=k(x-ct)</span>. The entire sum therefore translates at <span class=\"fl-inline\">c</span> without relative phase distortion. Frequency-dependent attenuation could still change its shape.</p>",
+  "other": {
+   "A": "<p>The relation <span class=\"fl-inline\">\\omega=c_s k</span> fixes the propagation speed and leaves the size of the wave unspecified. A nonzero sinusoid can satisfy it at any allowed wave number.</p>",
+   "B": "<p>A pulse requires a range of Fourier components.</p>",
+   "D": "<p>Dispersion is a property of the wave relation, not a denial of the medium.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>In linear acoustics each pressure disturbance satisfies the same linear wave equation. Their sum does too. A microphone can receive <span class=\"fl-inline\">p_1(t)+p_2(t)</span> with the frequency patterns of both voices present. Strong nonlinear propagation or a saturated microphone could introduce extra frequencies.</p>",
+  "other": {
+   "A": "<p>A steepening front indicates that the speed of a disturbance depends on its amplitude. In the linear model the stronger part cannot overtake the weaker part for this reason.</p>",
+   "C": "<p>Saturation is a detector nonlinearity, not propagation superposition.</p>",
+   "D": "<p>Strong thermodynamic changes signal departure from the small-disturbance model.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 4,
+  "why": "<p>The two phases slip by <span class=\"fl-inline\">(517-512)t=5t</span> cycles in <span class=\"fl-inline\">t</span> seconds. Loudness peaks when the tones realign, every <span class=\"fl-inline\">1/5=0.20\\,\\mathrm s</span>. For equal amplitudes the signed modulation is proportional to <span class=\"fl-inline\">\\cos(5\\pi t)</span>. Its magnitude peaks twice per period, giving five beats per second.</p>",
+  "other": {
+   "B": "<p>This confuses the signed amplitude-envelope frequency with the recurrence of intensity maxima.</p>",
+   "C": "<p>This is one carrier frequency, not the difference.</p>",
+   "D": "<p>This is the sum and is unrelated to the slow loudness modulation.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Compare the displacement direction with the direction of propagation. In a plane sound wave moving along <span class=\"fl-inline\">x</span>, each air parcel oscillates back and forth along <span class=\"fl-inline\">x</span>, producing alternating compression and rarefaction. This parallel motion defines a longitudinal wave.</p>",
+  "other": {
+   "A": "<p>That is the standard transverse-string idealization.</p>",
+   "B": "<p>Electromagnetic waves are transverse in vacuum.</p>",
+   "C": "<p>As stated, vertical motion is perpendicular to a surface ripple's horizontal propagation, so it is not longitudinal; real surface waves also include horizontal motion.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>Choose an averaging length <span class=\"fl-inline\">\\Delta x</span> such that</p><span class=\"fl-display\">\\ell_{\\rm mfp}\\ll\\Delta x\\ll\\lambda.</span><p>The cell contains many molecules whose collisions help establish local equilibrium. It remains short enough that averaging does not combine a compression crest with a neighboring rarefaction.</p>",
+  "other": {
+   "A": "<p>Molecular velocities remain random and unequal.</p>",
+   "C": "<p>Continuum behavior instead requires mean free path much smaller than wavelength.</p>",
+   "D": "<p>Thermodynamic pressure is a many-particle average.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Express the mean free path as <span class=\"fl-inline\">70\\times10^{-9}\\,\\mathrm m</span>. Dividing the longer length by the shorter gives</p><span class=\"fl-display\">\\frac{\\lambda}{\\ell_{\\rm mfp}}=\\frac{0.070}{70\\times10^{-9}}=10^6.</span><p>For example, a <span class=\"fl-inline\">70\\,\\mu\\mathrm m</span> averaging length would span a thousand mean free paths but only one thousandth of a wavelength.</p>",
+  "other": {
+   "A": "<p>This is the reciprocal scale and has the wrong order.</p>",
+   "B": "<p>This underestimates the conversion from nanometres to metres.</p>",
+   "D": "<p>This is three orders of magnitude too large.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>A spherical front of radius <span class=\"fl-inline\">R</span> can look flat over a patch of half-width <span class=\"fl-inline\">a\\ll R</span>. The extra path to its edge is about <span class=\"fl-inline\">a^2/(2R)</span>. If that is small compared with the wavelength and the amplitude varies little across the patch, a one-dimensional description works locally.</p>",
+  "other": {
+   "A": "<p>No physical sound wave requires zero wavelength.</p>",
+   "B": "<p>Continuum acoustic variables are not meaningful at that scale.</p>",
+   "C": "<p>A finite distant source can produce a locally plane wavefront.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Hold the equilibrium label <span class=\"fl-inline\">x</span> fixed and follow its parcel. Its actual position is <span class=\"fl-inline\">x+\\chi(x,t)</span>, so differentiating in time gives</p><span class=\"fl-display\">u(x,t)=\\left(\\frac{\\partial\\chi}{\\partial t}\\right)_x.</span><p>This velocity can reverse each half cycle even while the wave travels steadily in one direction.</p>",
+  "other": {
+   "A": "<p>The sound speed is the propagation speed, not the local material speed.</p>",
+   "C": "<p>Differentiating displacement with respect to the parcel label gives the change in separation per unit initial separation. This strain is dimensionless, while particle velocity has units of speed.</p>",
+   "D": "<p>This ratio has units of speed squared under the linear constitutive law.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>Pressure level compares like measurements. For an rms pressure ratio of <span class=\"fl-inline\">200</span>, take the base-ten logarithm and multiply by <span class=\"fl-inline\">20</span>,</p><span class=\"fl-display\">L_p=20\\log_{10}(200)\\,\\mathrm{dB}</span><span class=\"fl-display\">\\simeq46.0\\,\\mathrm{dB}.</span><p>As a check, a factor of <span class=\"fl-inline\">100</span> gives <span class=\"fl-inline\">40\\,\\mathrm{dB}</span> and the additional doubling contributes about <span class=\"fl-inline\">6\\,\\mathrm{dB}</span>.</p>",
+  "other": {
+   "B": "<p>This incorrectly uses a factor of 10 for an amplitude ratio.</p>",
+   "C": "<p>A ratio is not itself a logarithmic level.</p>",
+   "D": "<p>Multiplying the ratio by 20 directly gives 4000. The formula multiplies its logarithm by 20.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>For progressive plane waves of the same acoustic impedance, <span class=\"fl-inline\">I=P_{\\rm rms}^2/Z</span>. Divide by the intensity corresponding to the reference pressure. If <span class=\"fl-inline\">r=P_{\\rm rms}/P_{\\rm ref}</span>, the level difference in decibels is</p><span class=\"fl-display\">10\\log_{10}(r^2)=20\\log_{10}r.</span><p>The extra factor of two comes from the square of the pressure ratio.</p>",
+  "other": {
+   "A": "<p>The numerical factor is not a count of dimensions.</p>",
+   "B": "<p>The common air reference is <i>20 μ Pa</i>, not <i>20 Pa</i>.</p>",
+   "D": "<p>The factor does not encode propagation speed.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>Divide the pressure unit by the mass density unit,</p><span class=\"fl-display\">\\frac{\\mathrm{kg\\,m^{-1}s^{-2}}}{\\mathrm{kg\\,m^{-3}}}=\\mathrm{m^2\\,s^{-2}}.</span><p>For the adiabatic derivative this quantity is <span class=\"fl-inline\">c_s^2</span>. Its square root has the units of a speed. The symbol <span class=\"fl-inline\">\\kappa</span> here labels a pressure derivative, distinct from an inverse bulk modulus.</p>",
+  "other": {
+   "A": "<p>That resembles compressibility, the reciprocal of a modulus.</p>",
+   "C": "<p>Those are density units, not a derivative ratio.</p>",
+   "D": "<p>Force per length is a surface tension. Dividing pressure by density instead cancels the mass units and leaves length squared per time squared.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>Two adjacent labels initially separated by <span class=\"fl-inline\">dx</span> become separated by <span class=\"fl-inline\">(1+\\partial_x\\chi)\\,dx</span>. A positive gradient lengthens the interval. With the same mass and cross section the density falls, so the excess <span class=\"fl-inline\">\\rho_e=\\rho-\\rho_0</span> is negative.</p>",
+  "other": {
+   "A": "<p>Positive displacement gradient increases separation rather than compressing it.</p>",
+   "B": "<p>A nonzero strain changes volume to first order.</p>",
+   "C": "<p>The linear relation produces a finite small change.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The mass of a thin slice does not change. Divide the mass balance by its original volume to obtain</p><span class=\"fl-display\">(\\rho_0+\\rho_e)(1+\\chi_x)=\\rho_0.</span><p>Cancel <span class=\"fl-inline\">\\rho_0</span> and neglect the product <span class=\"fl-inline\">\\rho_e\\chi_x</span> of two perturbations. The linear relation is <span class=\"fl-inline\">\\rho_e=-\\rho_0\\chi_x</span>.</p>",
+  "other": {
+   "A": "<p>A time derivative gives velocity and does not have density units after multiplying by density.</p>",
+   "B": "<p>Pressure divided by speed has incorrect units.</p>",
+   "D": "<p>This is neither a disturbance nor dimensionally a density.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>For longitudinal strain <span class=\"fl-inline\">s=\\partial_x\\chi</span>, exact mass conservation gives <span class=\"fl-inline\">\\rho=\\rho_0/(1+s)</span>. Expanding for <span class=\"fl-inline\">|s|\\ll1</span> yields</p><span class=\"fl-display\">\\rho-\\rho_0=-\\rho_0s+\\rho_0s^2+\\cdots.</span><p>The quadratic correction is smaller than the leading change by a factor of order <span class=\"fl-inline\">|s|</span>. The exact law still applies when the strain is large, but its linear approximation loses accuracy.</p>",
+  "other": {
+   "B": "<p>The starting relation conserves mass; approximation enters only in expressing small departures.</p>",
+   "C": "<p>The gas has a finite background pressure <span class=\"fl-inline\">P_0</span>. Linearization keeps the small disturbance <span class=\"fl-inline\">P-P_0</span> and discards products of small disturbances.</p>",
+   "D": "<p>The resulting linear equation permits arbitrary superpositions, not only sinusoids.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>Pressure on the left face pushes a slice of area <span class=\"fl-inline\">A</span> to the right. Pressure on the right face pushes it back. For a thickness <span class=\"fl-inline\">dx</span> their sum is</p><span class=\"fl-display\">F_x=A[P(x)-P(x+dx)]</span><span class=\"fl-display\">\\simeq-A\\,\\partial_x P\\,dx.</span><p>A uniform background pressure cancels, leaving the gradient of the disturbance to accelerate the slice.</p>",
+  "other": {
+   "A": "<p>Uniform pressure acts on both faces and cancels.</p>",
+   "B": "<p>Displacement matters through gradients and constitutive response, not as a direct force.</p>",
+   "C": "<p>Density supplies inertia but not a directional force by itself.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>The pressure on the left is larger than that on the right, so the left face exerts the stronger push. Dividing the net force by the positive mass gives</p><span class=\"fl-display\">\\partial_t^2\\chi=-\\frac{1}{\\rho_0}\\partial_x P_e&gt;0.</span><p>This determines the acceleration. A parcel initially moving left could still be slowing down.</p>",
+  "other": {
+   "A": "<p>A nonzero gradient produces a nonzero force.</p>",
+   "B": "<p>The sign is opposite the gradient.</p>",
+   "C": "<p>The continuum model defines the acceleration.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Combine the pressure response with the density change to write <span class=\"fl-inline\">P_e=-\\kappa\\rho_0\\chi_x</span>. For uniform equilibrium density and constant <span class=\"fl-inline\">\\kappa</span>, substitution in the force equation gives</p><span class=\"fl-display\">\\rho_0\\chi_{tt}=-\\partial_x(-\\kappa\\rho_0\\chi_x)</span><span class=\"fl-display\">=\\kappa\\rho_0\\chi_{xx}.</span><p>The two signs cancel. Divide by <span class=\"fl-inline\">\\rho_0</span> to obtain a wave equation with speed <span class=\"fl-inline\">\\sqrt\\kappa</span>.</p>",
+  "other": {
+   "B": "<p>This first-order equation does not follow from Newton's second law.</p>",
+   "C": "<p>One minus sign has been lost in this option.</p>",
+   "D": "<p>Spatial curvature need not vanish during a wave.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>Two time derivatives give <span class=\"fl-inline\">\\chi_{tt}=-\\omega^2\\chi</span> and two spatial derivatives give <span class=\"fl-inline\">\\chi_{xx}=-k^2\\chi</span>. Equating the coefficients in <span class=\"fl-inline\">\\chi_{tt}=c_s^2\\chi_{xx}</span> gives</p><span class=\"fl-display\">\\omega^2=c_s^2k^2.</span><p>The common negative sign comes from two derivatives of the cosine. The amplitude cancels for a nontrivial sinusoid.</p>",
+  "other": {
+   "A": "<p>The squared relation permits signs associated with direction conventions.</p>",
+   "C": "<p>The dimensions of this sum are inconsistent.</p>",
+   "D": "<p>Amplitude and speed have different dimensions.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Write <span class=\"fl-inline\">u=x-c_st</span> and <span class=\"fl-inline\">v=x+c_st</span>. In these coordinates the wave equation becomes <span class=\"fl-inline\">\\partial_u\\partial_v\\chi=0</span>. Integrating once gives <span class=\"fl-inline\">\\partial_u\\chi=f'(u)</span> and integrating again gives</p><span class=\"fl-display\">\\chi=f(x-c_st)+g(x+c_st).</span><p>The two functions independently encode waves traveling in opposite directions.</p>",
+  "other": {
+   "A": "<p>Separated solutions form a subset, not the most general representation.</p>",
+   "B": "<p>A product gives <span class=\"fl-inline\">\\partial_u\\partial_v\\chi=f'(u)g'(v)</span>, which need not vanish. The general solution requires the mixed derivative to vanish.</p>",
+   "D": "<p>This lacks the required linked space-time dependence.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>For an initial profile <span class=\"fl-inline\">h(x)</span> and zero initial velocity, take equal right- and left-going copies,</p><span class=\"fl-display\">\\chi(x,t)=\\tfrac12h(x-c_st)+\\tfrac12h(x+c_st).</span><p>At <span class=\"fl-inline\">t=0</span> the two halves add to <span class=\"fl-inline\">h(x)</span>. Their time derivatives have opposite signs, so their initial velocities cancel as required.</p>",
+  "other": {
+   "A": "<p>That would give nonzero initial velocity unless paired appropriately.</p>",
+   "C": "<p>Initial velocity is zero, but the initial acceleration is <span class=\"fl-inline\">c_s^2 h''(x)</span>. A curved part of the profile starts moving as soon as it is released.</p>",
+   "D": "<p>Superposition partitions the initial profile rather than doubling it.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>With the same amplitude, frequency and polarization in opposite directions, the traveling sine waves add to</p><span class=\"fl-display\">2A\\sin(kx)\\cos(\\omega t).</span><p>The spatial factor fixes node positions, while the temporal factor makes the other locations oscillate. Unequal amplitudes would generally leave some traveling energy flux.</p>",
+  "other": {
+   "A": "<p>A static field has no oscillatory wave motion.</p>",
+   "B": "<p>One microscopic event does not create a sustained macroscopic pattern.</p>",
+   "C": "<p>Reflections commonly supply the counterpropagating wave.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 10,
+  "why": "<p>A node is a position of zero displacement for every time. The temporal factor periodically vanishes everywhere. Permanent nodes instead require</p><span class=\"fl-display\">\\sin(kx)=0,\\qquad x=\\frac{n\\pi}{k}.</span><p>Adjacent nodes differ by <span class=\"fl-inline\">\\pi/k=\\lambda/2</span>.</p>",
+  "other": {
+   "A": "<p>This selects instants, not positions that remain nodes.</p>",
+   "B": "<p>This would remove the entire wave and cannot identify discrete nodes.</p>",
+   "D": "<p>Zero wave number eliminates spatial structure rather than selecting the node positions of the stated wave.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Differentiate displacement at fixed equilibrium label <span class=\"fl-inline\">x</span>. The derivative of the cosine and the time derivative of the phase each supply a minus sign,</p><span class=\"fl-display\">u=-A\\sin(kx-\\omega t)(-\\omega)</span><span class=\"fl-display\">=A\\omega\\sin(kx-\\omega t).</span><p>The velocity amplitude has units of length per time and is largest as the parcel passes through zero displacement.</p>",
+  "other": {
+   "B": "<p>This is the spatial derivative and has the wrong coefficient for velocity.</p>",
+   "C": "<p>This has the wrong sign for the time derivative.</p>",
+   "D": "<p>The derivative changes cosine to sine.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>For a right-going profile <span class=\"fl-inline\">f(x-c_st)</span> the derivatives satisfy <span class=\"fl-inline\">u=\\chi_t=-c_s\\chi_x</span>. Combine the acoustic pressure law with mass conservation,</p><span class=\"fl-display\">P_e=-\\rho_0c_s^2\\chi_x=\\rho_0c_s u.</span><p>Thus excess pressure and particle velocity are in phase. For a wave traveling left the signed velocity reverses relative to the pressure.</p>",
+  "other": {
+   "A": "<p>That phase shift applies to some standing-wave comparisons, not a single right-going progressive wave.</p>",
+   "B": "<p>Conservation and the constitutive law link the fields.</p>",
+   "C": "<p>The impedance magnitude is positive; a left-going wave changes the signed relation under a fixed coordinate convention.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>The impedance is <span class=\"fl-inline\">Z=\\rho_0c_s=408\\,\\mathrm{Pa\\,s/m}</span>. The time-averaged energy flux of the progressive wave is the average pressure–velocity product,</p><span class=\"fl-display\">I=\\frac{P_{\\rm rms}^2}{Z}=\\frac{0.040}{408}\\,\\mathrm{W/m^2}</span><span class=\"fl-display\">\\simeq9.8\\times10^{-5}\\,\\mathrm{W/m^2}.</span><p>The pressure was already specified as rms, so its square needs no additional factor of one half.</p>",
+  "other": {
+   "A": "<p>At the stated impedance <span class=\"fl-inline\">0.068\\,\\mathrm{W/m^2}</span> would require an rms pressure of about <span class=\"fl-inline\">5.3\\,\\mathrm{Pa}</span>. That is much larger than the given pressure.</p>",
+   "C": "<p>This multiplies instead of dividing by impedance.</p>",
+   "D": "<p>At <span class=\"fl-inline\">1700\\,\\mathrm{W/m^2}</span> the required pressure would be <span class=\"fl-inline\">\\sqrt{1700(408)}\\simeq833\\,\\mathrm{Pa}</span>.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>For two progressive waves of the same shape and impedance, doubling pressure also doubles particle velocity. The mean product changes by</p><span class=\"fl-display\">\\frac{I_2}{I_1}=\\left(\\frac{2P_{\\rm rms}}{P_{\\rm rms}}\\right)^2=4.</span><p>The level increase is <span class=\"fl-inline\">10\\log_{10}4\\simeq6.02\\,\\mathrm{dB}</span>.</p>",
+  "other": {
+   "B": "<p>This would apply to a quantity linear in amplitude.</p>",
+   "C": "<p>In a progressive plane wave, <span class=\"fl-inline\">I=P_{\\rm rms}^2/(\\rho c_s)</span>. The unchanged denominator leaves the intensity to grow with the square of the pressure ratio.</p>",
+   "D": "<p>A cube dependence is not present in the linear plane-wave relation.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>A small compression produces a restoring pressure set by the adiabatic bulk modulus <span class=\"fl-inline\">B_S</span>. The equilibrium mass density <span class=\"fl-inline\">\\rho_0</span> sets the inertia. Combining them gives</p><span class=\"fl-display\">c_s^2=\\left(\\frac{\\partial P}{\\partial\\rho}\\right)_S=\\frac{B_S}{\\rho_0}.</span><p>Increasing stiffness at fixed density raises the speed. Increasing density at fixed stiffness lowers it.</p>",
+  "other": {
+   "A": "<p>Optical appearance is irrelevant to this mechanical derivative.</p>",
+   "B": "<p>Viscosity primarily controls attenuation in the leading model, not the lossless speed by itself.</p>",
+   "D": "<p>Observer motion changes measured frequency in Doppler situations, not the medium's intrinsic speed.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>In ordinary bulk gas acoustics, little heat diffuses from compression peaks to rarefactions within a period. A material parcel can change temperature as it is compressed even though it exchanges little heat. With weak dissipation, its compression is approximately isentropic. Conducting walls can change this balance in a narrow tube.</p>",
+  "other": {
+   "A": "<p>Gas temperature fluctuates during acoustic compression.</p>",
+   "B": "<p>An infinitely slow process would favor thermal equilibration.</p>",
+   "C": "<p>Gas heat capacity is finite and central to <i>γ</i>.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>For a small reversible adiabatic change in an ideal gas with constant heat capacities, <span class=\"fl-inline\">P\\rho^{-\\gamma}</span> stays fixed. Its logarithmic differential gives</p><span class=\"fl-display\">\\frac{dP}{P}=\\gamma\\frac{d\\rho}{\\rho}.</span><p>Thus the local restoring derivative is <span class=\"fl-inline\">dP/d\\rho=\\gamma P/\\rho</span>. It exceeds the isothermal derivative <span class=\"fl-inline\">P/\\rho</span> because compression also heats the gas.</p>",
+  "other": {
+   "B": "<p>This places <i>γ</i> in the wrong location and would predict a slower adiabatic than isothermal response.</p>",
+   "C": "<p>This is the reciprocal up to factors and has wrong units.</p>",
+   "D": "<p>A product of pressure and density is not speed squared.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>The ideal gas law gives <span class=\"fl-inline\">P/\\rho=RT/\\mu</span> for molar mass <span class=\"fl-inline\">\\mu</span>. Substitute into the adiabatic derivative and take the positive square root,</p><span class=\"fl-display\">c_s^2=\\frac{\\gamma RT}{\\mu},\\qquad c_s=\\sqrt{\\frac{\\gamma RT}{\\mu}}.</span><p>Use kilograms per mole when <span class=\"fl-inline\">R</span> is in joules per mole per kelvin.</p>",
+  "other": {
+   "A": "<p>This is speed squared, so the square root is missing.</p>",
+   "C": "<p>This reciprocal has units of inverse speed.</p>",
+   "D": "<p>The factor <i>γ</i> is inverted and the square root is absent.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Squared sound speed is <span class=\"fl-inline\">\\gamma RT/\\mu</span>. When composition and <span class=\"fl-inline\">\\gamma</span> remain fixed, <span class=\"fl-inline\">c_s^2</span> is proportional to the absolute temperature. Taking the square root gives <span class=\"fl-inline\">c_s\\propto\\sqrt T</span>. Raising <span class=\"fl-inline\">T</span> by a factor of four doubles the speed.</p>",
+  "other": {
+   "A": "<p>This would make speed grow too rapidly.</p>",
+   "B": "<p>Speed increases rather than decreases when the gas is heated.</p>",
+   "D": "<p>A <span class=\"fl-inline\">T^2</span> law would quadruple the speed when absolute temperature doubles. The ideal-gas relation doubles only the squared speed, giving a factor of <span class=\"fl-inline\">\\sqrt2</span> in speed.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>Form the speed ratio so the gas constant, molar mass and heat-capacity ratio cancel. For the warmer gas,</p><span class=\"fl-display\">c_2=c_1\\sqrt{\\frac{T_2}{T_1}}</span><span class=\"fl-display\">=343\\sqrt{\\frac{330}{293}}\\,\\mathrm{m/s}\\simeq364\\,\\mathrm{m/s}.</span><p>A temperature increase of about <span class=\"fl-inline\">13\\%</span> gives a speed increase of about <span class=\"fl-inline\">6\\%</span>.</p>",
+  "other": {
+   "A": "<p>This uses a linear temperature ratio.</p>",
+   "C": "<p>Multiplying by <span class=\"fl-inline\">293/330</span> both reverses the trend and skips the square root.</p>",
+   "D": "<p>The speed changes because absolute temperature changes.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>At equal temperature the speed ratio depends on the ratio of <span class=\"fl-inline\">\\gamma/\\mu</span> for the two gases. Using molar masses in the same units,</p><span class=\"fl-display\">\\frac{c_{\\rm He}}{c_{\\rm air}}\\simeq\\sqrt{\\frac{(5/3)/4.00}{1.40/28.97}}</span><span class=\"fl-display\">\\simeq2.94.</span><p>Helium's much smaller molar mass is the dominant contribution. Its larger heat-capacity ratio also raises the speed.</p>",
+  "other": {
+   "B": "<p>Ideal-gas sound speed at fixed temperature is independent of pressure when composition is fixed.</p>",
+   "C": "<p>At temperature <span class=\"fl-inline\">T</span> each helium atom has mean translational kinetic energy <span class=\"fl-inline\">3k_BT/2</span>. Its small mass gives a larger typical speed for the same thermal energy.</p>",
+   "D": "<p>Air is a material gas mixture.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>For fixed composition and temperature, increasing equilibrium pressure by a given factor increases equilibrium density by that factor. Since <span class=\"fl-inline\">c_s^2=\\gamma P/\\rho</span>, the two changes cancel in the ideal-gas limit. The small disturbance itself still compresses each parcel approximately adiabatically.</p>",
+  "other": {
+   "A": "<p>Both pressure and density change, so their ratio does not double.</p>",
+   "B": "<p>The ratio does not halve either.</p>",
+   "C": "<p>No divergence follows from the ideal-gas relation.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Compare the collective speed with the rms speed of individual particles. With <span class=\"fl-inline\">m</span> the molecular mass,</p><span class=\"fl-display\">c_s^2=\\frac{\\gamma k_BT}{m},\\qquad v_{\\rm rms}^2=\\frac{3k_BT}{m}.</span><p>Division and a square root give <span class=\"fl-inline\">c_s/v_{\\rm rms}=\\sqrt{\\gamma/3}</span>. For a monatomic gas <span class=\"fl-inline\">\\gamma=5/3</span> and the ratio is <span class=\"fl-inline\">\\sqrt5/3\\simeq0.745</span>.</p>",
+  "other": {
+   "A": "<p>This gives <span class=\"fl-inline\">v_{\\rm rms}/c_s</span>. In a monatomic ideal gas the squared molecular speed scale has coefficient <span class=\"fl-inline\">3</span>, larger than the sound-speed coefficient <span class=\"fl-inline\">5/3</span>, so the requested ratio is below one.</p>",
+   "B": "<p>A square root is required because both characteristic speeds arise from square roots.</p>",
+   "D": "<p>This expression is dimensionless but gives five for a monatomic gas. Comparing the two squared speeds instead gives a ratio below one.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>Divide the adiabatic bulk modulus by the mass density to find the squared speed, then take the square root,</p><span class=\"fl-display\">\\frac{B_S}{\\rho}=2.2\\times10^6\\,\\mathrm{m^2/s^2},</span><span class=\"fl-display\">c_s=\\sqrt{\\frac{B_S}{\\rho}}\\simeq1.48\\times10^3\\,\\mathrm{m/s}.</span><p>The large stiffness more than compensates for the liquid's greater density compared with air.</p>",
+  "other": {
+   "B": "<p>This fails to take the square root.</p>",
+   "C": "<p>This uses an incorrect exponent after division.</p>",
+   "D": "<p>This multiplies stiffness by density and omits the square root.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>At a rigid end the normal particle velocity must vanish. Each parcel at the wall therefore keeps its equilibrium position. The reflected displacement cancels the incident displacement there, while the two pressure disturbances add. The wall is a displacement node and a pressure antinode.</p>",
+  "other": {
+   "A": "<p>Pressure, rather than displacement, has an antinode there in the idealization.</p>",
+   "B": "<p>The no-penetration boundary constrains normal velocity and displacement.</p>",
+   "C": "<p>A rigid wall imposes zero normal velocity. In the ideal reflected wave the incident and reflected displacements sum to zero at the wall, even when the pressure amplitude there is large.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>At an ideal pressure-release end the total pressure remains atmospheric. Subtract that equilibrium value to obtain <span class=\"fl-inline\">P_e=0</span>. The reflected pressure cancels the incident pressure there, while the particle velocities add. A real tube radiates some sound and its effective node can fall a little outside the opening.</p>",
+  "other": {
+   "A": "<p>The opening permits pressure release rather than supporting a pressure antinode.</p>",
+   "C": "<p>Linear theory excludes an infinite pressure.</p>",
+   "D": "<p>Pressure and density are different quantities.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>The ratio of frequency to wave number gives the speed of a crest. The slope of the dispersion curve gives the speed of a narrow envelope. For the right-going branch,</p><span class=\"fl-display\">v_{\\rm ph}=\\frac{\\omega}{k}=c_s,\\qquad v_g=\\frac{d\\omega}{dk}=c_s.</span><p>All components translate by the same distance <span class=\"fl-inline\">c_st</span> in time <span class=\"fl-inline\">t</span>, so a right-going pulse retains its shape.</p>",
+  "other": {
+   "B": "<p>The graph of <span class=\"fl-inline\">\\omega</span> against <span class=\"fl-inline\">k</span> is a rising straight line. Both its slope and its ratio <span class=\"fl-inline\">\\omega/k</span> are positive.</p>",
+   "C": "<p>The linear relation has finite positive slope under the chosen direction convention.</p>",
+   "D": "<p>A localized pulse can be constructed from the allowed components.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>In the linear equation every small compression travels with the same <span class=\"fl-inline\">c_s</span>. At larger amplitudes the local sound speed and the gas velocity both matter. A strong compression can catch up to a weaker one ahead of it, steepening the leading edge into a shock.</p>",
+  "other": {
+   "A": "<p>Mass conservation remains fundamental in both linear and nonlinear theory.</p>",
+   "B": "<p>Pressure differences already provide the restoring force in the linearized momentum equation <span class=\"fl-inline\">\\rho_0\\partial_t u=-\\partial_x P_e</span>. The new effect at high amplitude is the change in propagation speed with compression.</p>",
+   "D": "<p>Time remains a coordinate in every description.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>To assign local pressure and density, choose an averaging length <span class=\"fl-inline\">L</span> large compared with the mean free path <span class=\"fl-inline\">\\ell</span> and small compared with a wavelength,</p><span class=\"fl-display\">\\ell\\ll L\\ll\\lambda.</span><p>When <span class=\"fl-inline\">\\lambda</span> approaches <span class=\"fl-inline\">\\ell</span> there is no room for such a choice. Molecular transport across the wave then matters to the pressure response.</p>",
+  "other": {
+   "A": "<p>Gravity is unrelated to the scale separation.</p>",
+   "B": "<p>Kinetic effects do not make the gas incompressible.</p>",
+   "C": "<p>Positive-frequency waves can still be described microscopically.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>For one pass through still air, solve <span class=\"fl-inline\">d=c_st</span> for the travel time. The metres cancel, leaving seconds,</p><span class=\"fl-display\">t=\\frac{17.2\\,\\mathrm m}{344\\,\\mathrm{m/s}}=0.0500\\,\\mathrm s.</span><p>An echo from a wall that far away would return after <span class=\"fl-inline\">0.100\\,\\mathrm s</span>.</p>",
+  "other": {
+   "A": "<p>This is one hundred times too large.</p>",
+   "C": "<p>At the stated speed a pulse would cover about <span class=\"fl-inline\">6.81\\,\\mathrm{km}</span> in <span class=\"fl-inline\">19.8\\,\\mathrm s</span>.</p>",
+   "D": "<p>In <span class=\"fl-inline\">0.00500\\,\\mathrm s</span> the pulse travels only <span class=\"fl-inline\">1.72\\,\\mathrm m</span>.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Write the incident, reflected and transmitted pressure amplitudes as <span class=\"fl-inline\">P_i,P_r,P_t</span>. Pressure and normal velocity must be continuous. The reflected wave travels backward, so its velocity enters with a minus sign,</p><span class=\"fl-display\">P_i+P_r=P_t,\\qquad\\frac{P_i-P_r}{Z_1}=\\frac{P_t}{Z_2}.</span><p>Eliminating <span class=\"fl-inline\">P_t</span> gives</p><span class=\"fl-display\">\\frac{P_r}{P_i}=\\frac{Z_2-Z_1}{Z_2+Z_1}.</span><p>Equal impedances make the numerator zero even if the two sound speeds differ.</p>",
+  "other": {
+   "A": "<p>This would be total positive-pressure reflection.</p>",
+   "B": "<p>This would be total phase-reversed reflection.</p>",
+   "D": "<p>An amplitude reflection coefficient cannot take this value in the passive equal-impedance case.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>At radius <span class=\"fl-inline\">r</span> the full power <span class=\"fl-inline\">W</span> crosses area <span class=\"fl-inline\">4\\pi r^2</span>. The same power crosses an area four times as large at <span class=\"fl-inline\">2r</span>, so</p><span class=\"fl-display\">\\frac{I(2r)}{I(r)}=\\frac{4\\pi r^2}{4\\pi(2r)^2}=\\frac14.</span><p>The far-field pressure amplitude falls by a factor of two because intensity is proportional to pressure squared at fixed impedance.</p>",
+  "other": {
+   "A": "<p>The radiated power stays fixed. An intensity increase by two on a sphere four times as large would require eight times as much source power.</p>",
+   "B": "<p>One half would describe an inverse-distance quantity.</p>",
+   "C": "<p>Four is the ratio of surface areas. Intensity is power divided by area, so its ratio is the reciprocal.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>In the uniform linear medium the pressure disturbance is <span class=\"fl-inline\">P_e=-B_S\\chi_x</span> for displacement <span class=\"fl-inline\">\\chi</span>. Differentiate <span class=\"fl-inline\">\\chi_{tt}=c_s^2\\chi_{xx}</span> with respect to <span class=\"fl-inline\">x</span> and multiply by the constant <span class=\"fl-inline\">-B_S</span>,</p><span class=\"fl-display\">P_{e,tt}=-B_Sc_s^2\\chi_{xxx}=c_s^2P_{e,xx}.</span><p>The same propagation speed therefore applies to pressure and displacement.</p>",
+  "other": {
+   "B": "<p>Even a traveling sinusoidal pressure <span class=\"fl-inline\">P_e=P_0\\cos(kx-\\omega t)</span> has a nonzero time derivative at most points of the cycle. A constant background pressure does not freeze the disturbance.</p>",
+   "C": "<p>Excess pressure is not equal to equilibrium density and the units differ.</p>",
+   "D": "<p>No constant curvature follows from the derivation.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>During a period <span class=\"fl-inline\">1/f</span> a crest travels one wavelength. Substitution gives</p><span class=\"fl-display\">\\lambda=\\frac{c_s}{f}=\\frac{340\\,\\mathrm{m/s}}{680\\,\\mathrm{Hz}}=0.50\\,\\mathrm m.</span><p>As a check, <span class=\"fl-inline\">k=4\\pi\\,\\mathrm{rad/m}</span> and <span class=\"fl-inline\">\\omega=1360\\pi\\,\\mathrm{rad/s}</span> give <span class=\"fl-inline\">\\omega/k=340\\,\\mathrm{m/s}</span>.</p>",
+  "other": {
+   "A": "<p>The ratio <span class=\"fl-inline\">f/c_s=2.0\\,\\mathrm{m^{-1}}</span> counts cycles per meter. The distance per cycle is its reciprocal.</p>",
+   "C": "<p>A crest travels <span class=\"fl-inline\">340\\,\\mathrm m</span> in one second. During this second the source produces <span class=\"fl-inline\">680</span> cycles, so each occupies a much shorter distance.</p>",
+   "D": "<p>Multiplying this wavelength by <span class=\"fl-inline\">680\\,\\mathrm{Hz}</span> gives only <span class=\"fl-inline\">1.36\\,\\mathrm{m/s}</span>, a factor of <span class=\"fl-inline\">250</span> below the stated speed.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>Neighboring parcels initially separated by <span class=\"fl-inline\">dx</span> have separation <span class=\"fl-inline\">(1+\\chi_x)dx</span> after displacement. A negative strain brings them closer. Conservation of mass and the linear pressure law give</p><span class=\"fl-display\">\\rho_e=-\\rho_0\\chi_x&gt;0,\\qquad P_e=c_s^2\\rho_e&gt;0.</span><p>At an extremum of the displacement profile the strain is zero, so the pressure there is momentarily at equilibrium.</p>",
+  "other": {
+   "B": "<p>Pressure depends on displacement gradient, so maxima of displacement need not be compression maxima.</p>",
+   "C": "<p>The constitutive relation directly links them.</p>",
+   "D": "<p>Macroscopic particle velocity is usually far smaller than molecular thermal speed.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>A tenfold increase in rms pressure adds <span class=\"fl-inline\">20\\,\\mathrm{dB}</span>. Four such steps give</p><span class=\"fl-display\">L_p=20\\log_{10}(10^4)\\,\\mathrm{dB}=80\\,\\mathrm{dB}.</span><p>For traveling waves at the same impedance, the intensity ratio is <span class=\"fl-inline\">10^8</span>. Applying <span class=\"fl-inline\">10\\log_{10}</span> to that ratio gives the same level difference.</p>",
+  "other": {
+   "A": "<p>This uses 10 instead of 20 for an amplitude ratio.</p>",
+   "B": "<p>A level of <span class=\"fl-inline\">400\\,\\mathrm{dB}</span> would require a pressure ratio of <span class=\"fl-inline\">10^{400/20}=10^{20}</span>.</p>",
+   "D": "<p>A ratio is not itself a level.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 18,
+  "why": "<p><b>(a)</b> Follow a point of fixed argument <span class=\"fl-inline\">x-vt</span>. Its coordinate increases by <span class=\"fl-inline\">v\\Delta t</span> in time <span class=\"fl-inline\">\\Delta t</span>, so the pulse travels in the positive <span class=\"fl-inline\">x</span> direction at <span class=\"fl-inline\">6.0\\,\\mathrm{m/s}</span>.</p><p><b>(b)</b> The maximum occurs where the exponent vanishes. At the specified time,</p><span class=\"fl-display\">x_c=vt=4.50\\,\\mathrm m,\\qquad\\chi(x_c,t)=2.0\\,\\mathrm{mm}.</span><p>The first quantity is the center's equilibrium coordinate. The second is the local displacement.</p><p><b>(c)</b> Keep the particle label <span class=\"fl-inline\">x</span> fixed. Its velocity is</p><span class=\"fl-display\">u=\\partial_t\\chi=\\frac{2v(x-vt)}{a^2}\\chi.</span><p>As the pulse arrives the particle moves forward, comes to rest at maximum displacement and then moves back. Its final displacement is zero in the long-time limit.</p><p><b>(d)</b> Assume weak nonlinearity and negligible dispersion over the pulse bandwidth. These prevent amplitude-dependent steepening and separation of the Fourier components. Attenuation and geometric spreading must also be negligible if the peak is to remain unchanged.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the translating argument. State the positive direction. Give the profile speed with units.</li><li><b>Part (b), 3 points.</b> Set the exponent to zero. Locate the center. Evaluate the displacement at the center.</li><li><b>Part (c), 3 points.</b> Follow a fixed material label. Identify the velocity or its change of sign. Describe the return to equilibrium.</li><li><b>Part (d), 3 points.</b> State one assumption about propagation. Give a second distinct condition. Explain how both preserve the pulse.</li></ul><h4>Alternative approach</h4><p>Plot <span class=\"fl-inline\">\\chi</span> against <span class=\"fl-inline\">t</span> at two fixed labels. Their maxima are separated by <span class=\"fl-inline\">\\Delta x/v</span>, while each particle moves at most <span class=\"fl-inline\">2.0\\,\\mathrm{mm}</span> from equilibrium.</p><h4>Common errors</h4><p>At the crest the measured displacement is largest and the particle velocity is zero. Assigning the crest speed to the particle gives the wrong motion.</p>"
+ },
+ "FRQ-02": {
+  "page": 19,
+  "why": "<p><b>(a)</b> The cosine addition identity gives a product with the half-difference and the average of the two arguments. With <span class=\"fl-inline\">t</span> in seconds,</p><span class=\"fl-display\">s(t)=2A\\cos(2\\pi\\,3t)\\cos(2\\pi\\,443t).</span><p><b>(b)</b> The rapid oscillation is the <span class=\"fl-inline\">443\\,\\mathrm{Hz}</span> carrier. Each full relative phase cycle restores constructive interference, giving <span class=\"fl-inline\">f_{\\rm beat}=|446-440|\\,\\mathrm{Hz}=6\\,\\mathrm{Hz}</span>.</p><p><b>(c)</b> Successive maxima are <span class=\"fl-inline\">1/6\\,\\mathrm s\\simeq0.167\\,\\mathrm s</span> apart. The allowed times are <span class=\"fl-inline\">t_n=n/6</span> seconds with <span class=\"fl-inline\">n=1,\\ldots,30</span>. The last maximum falls exactly at <span class=\"fl-inline\">5.00\\,\\mathrm s</span>, giving 30 after the initial one.</p><p><b>(d)</b> Average the squared signal over the rapid carrier oscillations. The result is proportional to</p><span class=\"fl-display\">\\cos^2(2\\pi\\,3t)=\\tfrac12[1+\\cos(2\\pi\\,6t)].</span><p>Both a positive and a negative peak of the signed envelope yield maximum mean intensity. Changing the sign shifts the carrier phase by <span class=\"fl-inline\">\\pi</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use the sum-to-product identity. Compute both frequencies. Retain the amplitude factor <span class=\"fl-inline\">2A</span>.</li><li><b>Part (b), 3 points.</b> Identify the carrier. Relate beats to phase realignment. Obtain the beat frequency.</li><li><b>Part (c), 3 points.</b> Invert the beat frequency. Apply the open lower and closed upper endpoints. Count 30 maxima.</li><li><b>Part (d), 3 points.</b> Identify the signed envelope frequency. Square the envelope for intensity. Explain why both signs give maxima.</li></ul><h4>Alternative approach</h4><p>Draw two rotating phasors. They line up each time the faster one gains a full turn, six times per second.</p><h4>Common errors</h4><p>Counting only positive envelope peaks loses half the beats. Including the initial maximum adds an extra event outside the requested interval.</p>"
+ },
+ "FRQ-03": {
+  "page": 20,
+  "why": "<p><b>(a)</b> A wave travels one wavelength per period. Converting kilohertz to cycles per second gives</p><span class=\"fl-display\">\\lambda=\\frac{c_s}{f}=\\frac{340}{2.00\\times10^4}\\,\\mathrm m</span><span class=\"fl-display\">=1.70\\times10^{-2}\\,\\mathrm m.</span><p><b>(b)</b> Divide by <span class=\"fl-inline\">\\ell=7.0\\times10^{-8}\\,\\mathrm m</span> to get <span class=\"fl-inline\">\\lambda/\\ell\\simeq2.43\\times10^5</span>. A <span class=\"fl-inline\">10\\,\\mu\\mathrm m</span> cell spans about 143 mean free paths, and 1700 such cells fit across a wavelength. Both inequalities <span class=\"fl-inline\">\\ell\\ll\\Delta x\\ll\\lambda</span> hold comfortably.</p><p><b>(c)</b> As the scales meet, a molecule can carry energy or momentum across much of a compression before colliding. A small resolved cell may no longer relax to local equilibrium. A local equilibrium pressure law can fail and a kinetic description may be needed.</p><p><b>(d)</b> Near a compact radiator, wavefront curvature and spreading matter across the observation region. Near an aperture comparable in size to <span class=\"fl-inline\">\\lambda</span>, diffraction produces transverse variation. Both geometries can have dimensions vastly larger than <span class=\"fl-inline\">\\ell</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Convert the frequency. Use the distance traveled per cycle. Find <span class=\"fl-inline\">17.0\\,\\mathrm{mm}</span>.</li><li><b>Part (b), 3 points.</b> Convert the mean free path. Evaluate the scale ratio. Check both bounds for a proposed cell.</li><li><b>Part (c), 3 points.</b> Identify the lost scale separation. Relate it to collision or transport distances. State how the pressure closure is affected.</li><li><b>Part (d), 3 points.</b> Give a curvature example. Give a second source of transverse dependence. Distinguish both from the molecular limit.</li></ul><h4>Alternative approach</h4><p>The wavelength-based Knudsen number <span class=\"fl-inline\">\\ell/\\lambda\\simeq4.12\\times10^{-6}</span> gives the reciprocal scale check. The geometric mean <span class=\"fl-inline\">\\sqrt{\\ell\\lambda}\\simeq34.5\\,\\mu\\mathrm m</span> also works as a cell size.</p><h4>Common errors</h4><p>A cell as large as a wavelength averages away the oscillation. A cell comparable to a free path does not support the assumed local relaxation.</p>"
+ },
+ "FRQ-04": {
+  "page": 20,
+  "why": "<p><b>(a)</b> Both pressures are rms values. Their dimensionless ratio is <span class=\"fl-inline\">3160</span>, so the pressure level is</p><span class=\"fl-display\">L_p=20\\log_{10}(3160)\\,\\mathrm{dB}\\simeq70.0\\,\\mathrm{dB}.</span><p><b>(b)</b> The wave impedance is <span class=\"fl-inline\">Z=\\rho_0c_s=411.6\\,\\mathrm{Pa\\,s/m}</span>. Pressure and velocity along the propagation direction are in phase, giving</p><span class=\"fl-display\">u_{\\rm rms}=\\frac{P_{\\rm rms}}{Z}\\simeq1.54\\times10^{-4}\\,\\mathrm{m/s}.</span><p><b>(c)</b> The mean energy flux is the average of the instantaneous product. Since <span class=\"fl-inline\">P_e=Zu</span>,</p><span class=\"fl-display\">I=\\langle P_eu\\rangle=P_{\\rm rms}u_{\\rm rms}</span><span class=\"fl-display\">=\\frac{P_{\\rm rms}^2}{Z}\\simeq9.70\\times10^{-6}\\,\\mathrm{W/m^2}.</span><p>Using <span class=\"fl-inline\">Zu_{\\rm rms}^2</span> with the unrounded velocity gives the same result.</p><p><b>(d)</b> Doubling the pressure raises the level by <span class=\"fl-inline\">20\\log_{10}2\\simeq6.02</span> decibels, giving <span class=\"fl-inline\">76.0\\,\\mathrm{dB}</span>. Both factors of the mean flux double, so <span class=\"fl-inline\">I'=4I\\simeq3.88\\times10^{-5}\\,\\mathrm{W/m^2}</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use matching rms conventions. Form the pressure ratio. Use the amplitude logarithm and give the level.</li><li><b>Part (b), 3 points.</b> Compute impedance. Divide pressure by impedance. Give the rms velocity with units.</li><li><b>Part (c), 3 points.</b> Identify the mean flux. Show a second equivalent expression. Calculate intensity with units.</li><li><b>Part (d), 3 points.</b> Compute the level increment. Give the new level. Apply the square law and give the new intensity.</li></ul><h4>Alternative approach</h4><p>For a sinusoid, use peak pressure <span class=\"fl-inline\">\\widehat P=\\sqrt2P_{\\rm rms}</span> and <span class=\"fl-inline\">I=\\widehat P^2/(2Z)</span>. The two factors of two cancel.</p><h4>Common errors</h4><p>Inserting an extra half when using rms pressure halves the answer. In a standing wave, pressure and velocity need not be in phase, so the simple rms product would need a phase correction.</p>"
+ },
+ "FRQ-05": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Each parcel moves from <span class=\"fl-inline\">x</span> to <span class=\"fl-inline\">X(x,t)=x+\\chi(x,t)</span>. Subtract the new coordinates,</p><span class=\"fl-display\">\\Delta X=\\Delta x+\\chi(x+\\Delta x,t)-\\chi(x,t).</span><p>In the limit <span class=\"fl-inline\">\\Delta x\\to0</span>, the stretch is <span class=\"fl-inline\">X_x=1+\\chi_x</span>.</p><p><b>(b)</b> The mass between neighboring material labels is fixed. For a smooth deformation with positive stretch,</p><span class=\"fl-display\">\\rho(X,t)S\\,dX=\\rho_0S\\,dx,</span><span class=\"fl-display\">\\rho(X(x,t),t)=\\frac{\\rho_0}{1+\\chi_x}.</span><p><b>(c)</b> For <span class=\"fl-inline\">|\\chi_x|\\ll1</span>, expand the reciprocal as <span class=\"fl-inline\">1-\\chi_x</span> to first order. Subtracting <span class=\"fl-inline\">\\rho_0</span> gives</p><span class=\"fl-display\">\\rho_e\\simeq-\\rho_0\\chi_x.</span><p>Evaluating the small density disturbance at <span class=\"fl-inline\">x</span> instead of <span class=\"fl-inline\">X</span> changes it only at second order for a uniform background.</p><p><b>(d)</b> Differentiate in space. With <span class=\"fl-inline\">\\phi=kx-\\omega t</span>, the strain is <span class=\"fl-inline\">-Ak\\sin\\phi</span>, hence</p><span class=\"fl-display\">\\rho_e=\\rho_0Ak\\sin\\phi</span><p>to first order. Compression occurs for <span class=\"fl-inline\">\\sin\\phi&gt;0</span> and is strongest at <span class=\"fl-inline\">\\phi=\\pi/2</span> modulo <span class=\"fl-inline\">2\\pi</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define the current position. Subtract the two positions. Identify the local stretch.</li><li><b>Part (b), 3 points.</b> Follow the same material. Relate mass to both volume elements. Solve for the density at the current position.</li><li><b>Part (c), 3 points.</b> State the small-strain condition. Expand the reciprocal. Subtract the equilibrium density with the correct sign.</li><li><b>Part (d), 3 points.</b> Differentiate the displacement. Give the density perturbation. Identify compression by sign or phase.</li></ul><h4>Alternative approach</h4><p>For a uniform squeeze to <span class=\"fl-inline\">0.99</span> of the starting length, the exact density ratio is <span class=\"fl-inline\">1/0.99\\simeq1.01010</span>. The first-order result is <span class=\"fl-inline\">1.01</span>.</p><h4>Common errors</h4><p>Substituting the displacement itself for the strain assigns a density change to uniform translation, although the parcel spacing is unchanged.</p>"
+ },
+ "FRQ-06": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Take rightward as positive. Pressure pushes inward on each face. In a uniform equilibrium medium the signed forces are</p><span class=\"fl-display\">F_L=S[P_0+P_e(x,t)],</span><span class=\"fl-display\">F_R=-S[P_0+P_e(x+\\Delta x,t)].</span><p>The equilibrium contributions cancel.</p><p><b>(b)</b> Add the forces and expand the pressure on the right face to first order in <span class=\"fl-inline\">\\Delta x</span>,</p><span class=\"fl-display\">F_L+F_R\\simeq-S\\Delta x\\,\\partial_xP_e.</span><p>Dividing by the volume and taking the limit gives force density <span class=\"fl-inline\">-\\partial_xP_e</span>.</p><p><b>(c)</b> The mass of the material slab is <span class=\"fl-inline\">\\rho_0S\\Delta x</span>. Set its mass times acceleration equal to the net force, then cancel <span class=\"fl-inline\">S\\Delta x</span>,</p><span class=\"fl-display\">\\rho_0\\partial_t^2\\chi=-\\partial_xP_e.</span><p><b>(d)</b> Differentiate the cosine in space. The minus from its derivative cancels the minus in the force law,</p><span class=\"fl-display\">\\chi_{tt}=\\frac{kP_a}{\\rho_0}\\sin(kx-\\omega t).</span><p>A positive sine means falling pressure toward the right. The acceleration therefore points rightward.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Choose a direction. Write the two pressure forces with area. Show cancellation of uniform pressure.</li><li><b>Part (b), 3 points.</b> Form the pressure difference. Use its small-width limit. Retain the negative gradient.</li><li><b>Part (c), 3 points.</b> Use the equilibrium mass. Apply the force law. Reduce to the local equation.</li><li><b>Part (d), 3 points.</b> Differentiate with the factor <span class=\"fl-inline\">k</span>. Give the signed acceleration. Relate the direction to lower pressure.</li></ul><h4>Alternative approach</h4><p>Integrate <span class=\"fl-inline\">-\\partial_xP_e</span> over the slab volume. The two boundary terms reproduce the forces on its faces.</p><h4>Common errors</h4><p>Equal positive pressures on both ends compress the slab from opposite sides. Adding their magnitudes as a translational force predicts acceleration even in equilibrium.</p>"
+ },
+ "FRQ-07": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Expand the pressure about equilibrium on the chosen path. With <span class=\"fl-inline\">\\rho_e=\\rho-\\rho_0</span> and <span class=\"fl-inline\">P_e=P-P_0</span>, retain the first nonconstant term,</p><span class=\"fl-display\">P_e\\simeq\\kappa\\rho_e,\\qquad\\kappa=\\left.\\frac{dP}{d\\rho}\\right|_0.</span><p>The derivative has units <span class=\"fl-inline\">\\mathrm{m^2/s^2}</span>.</p><p><b>(b)</b> A fractional increase <span class=\"fl-inline\">\\chi_x</span> in parcel length lowers its density by <span class=\"fl-inline\">\\rho_0\\chi_x</span> to first order. Thus</p><span class=\"fl-display\">P_e=-\\kappa\\rho_0\\chi_x=-B\\chi_x,</span><p>where <span class=\"fl-inline\">B=\\rho_0\\kappa</span> is the bulk modulus for this process.</p><p><b>(c)</b> The pressure gradient accelerates the medium. Since <span class=\"fl-inline\">B</span> is uniform,</p><span class=\"fl-display\">\\rho_0\\chi_{tt}=-\\partial_xP_e=B\\chi_{xx}.</span><p>Cancel the density to obtain</p><span class=\"fl-display\">\\chi_{tt}=c_s^2\\chi_{xx},\\qquad c_s^2=\\kappa.</span><p><b>(d)</b> A positive <span class=\"fl-inline\">B</span> gives a restoring response. The propagation speed <span class=\"fl-inline\">c_s=\\sqrt{B/\\rho_0}</span> grows with stiffness and drops with inertia at fixed stiffness. The derivation assumes weak strain, uniform equilibrium, plane longitudinal motion and continuum local equilibrium. It also neglects viscous damping and other losses.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Expand about the equilibrium state. Identify the path derivative. Retain the term linear in density excess.</li><li><b>Part (b), 3 points.</b> Use mass conservation. Substitute into the pressure law. Relate the coefficient to stiffness.</li><li><b>Part (c), 3 points.</b> Begin with the signed pressure gradient. Differentiate the strain. Obtain the wave equation and identify <span class=\"fl-inline\">c_s^2</span>.</li><li><b>Part (d), 3 points.</b> Take the positive square root. Interpret stiffness and inertia. Give four relevant assumptions.</li></ul><h4>Alternative approach</h4><p>Introduce <span class=\"fl-inline\">u=\\chi_t</span> and use <span class=\"fl-inline\">\\partial_tP_e=-B\\partial_xu</span> with <span class=\"fl-inline\">\\rho_0\\partial_tu=-\\partial_xP_e</span>. Eliminating <span class=\"fl-inline\">u</span> gives the same propagation speed for pressure.</p><h4>Common errors</h4><p>The density derivative already has the dimensions of speed squared. Dividing it by density again confuses it with a bulk modulus.</p>"
+ },
+ "FRQ-08": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Twice differentiating gives <span class=\"fl-inline\">\\chi_{tt}=-\\omega^2\\chi</span> and <span class=\"fl-inline\">\\chi_{xx}=-k^2\\chi</span>. A nontrivial wave satisfies <span class=\"fl-inline\">\\chi_{tt}=c_s^2\\chi_{xx}</span> throughout if</p><span class=\"fl-display\">\\omega^2=c_s^2k^2,\\qquad\\omega=c_sk.</span><p><b>(b)</b> Set <span class=\"fl-inline\">\\phi=kx-\\omega t</span>. The time and space derivatives of the phase have opposite signs, so</p><span class=\"fl-display\">u=\\chi_t=A\\omega\\sin\\phi,</span><span class=\"fl-display\">\\rho_e=-\\rho_0\\chi_x=\\rho_0Ak\\sin\\phi,</span><span class=\"fl-display\">P_e=c_s^2\\rho_e=\\rho_0c_s^2Ak\\sin\\phi.</span><p><b>(c)</b> Replace <span class=\"fl-inline\">c_sk</span> by <span class=\"fl-inline\">\\omega</span> in the last expression. This gives <span class=\"fl-inline\">P_e=\\rho_0c_su</span> even when both fields vanish. Where <span class=\"fl-inline\">u\\ne0</span>, the ratio <span class=\"fl-inline\">P_e/u=\\rho_0c_s</span> is positive and the two fields are in phase.</p><p><b>(d)</b> Use <span class=\"fl-inline\">A=10^{-6}\\,\\mathrm m</span> and <span class=\"fl-inline\">\\omega=2\\pi f</span> to find</p><span class=\"fl-display\">u_{\\max}=2\\pi fA\\simeq3.14\\times10^{-3}\\,\\mathrm{m/s}.</span><p>With <span class=\"fl-inline\">Z=408\\,\\mathrm{Pa\\,s/m}</span>, the peak pressure is <span class=\"fl-inline\">Zu_{\\max}\\simeq1.28\\,\\mathrm{Pa}</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Compute both second derivatives. Substitute in the wave equation. Select the stated frequency branch.</li><li><b>Part (b), 3 points.</b> Give the time derivative. Convert strain to density excess. Convert density excess to pressure.</li><li><b>Part (c), 3 points.</b> Use the dispersion relation. Obtain the impedance. Explain the relative phase.</li><li><b>Part (d), 3 points.</b> Convert amplitude and frequency. Find peak particle speed. Compute peak pressure with units.</li></ul><h4>Alternative approach</h4><p>First find <span class=\"fl-inline\">k=2\\pi f/c_s\\simeq9.24\\,\\mathrm{m^{-1}}</span>. The peak strain <span class=\"fl-inline\">Ak\\simeq9.24\\times10^{-6}</span> multiplied by <span class=\"fl-inline\">\\rho_0c_s^2</span> gives the same pressure.</p><h4>Common errors</h4><p>Differentiating only the cosine and omitting the inner derivative reverses the velocity sign. The requested peak values require no rms conversion.</p>"
+ },
+ "FRQ-09": {
+  "page": 24,
+  "why": "<p><b>(a)</b> The two independent directions follow from the characteristics <span class=\"fl-inline\">x\\mp c_st=\\mathrm{constant}</span>. Superpose arbitrary smooth profiles,</p><span class=\"fl-display\">\\chi(x,t)=f(x-c_st)+g(x+c_st).</span><p><b>(b)</b> At <span class=\"fl-inline\">t=0</span> the two conditions are</p><span class=\"fl-display\">f+g=h,\\qquad -c_sf'+c_sg'=0.</span><p>Thus <span class=\"fl-inline\">f-g</span> is constant. Opposite additive constants cancel in the sum, so choose <span class=\"fl-inline\">f=g=h/2</span>.</p><p><b>(c)</b> At later times the two copies separate,</p><span class=\"fl-display\">\\chi(x,t)=\\frac{h(x-c_st)+h(x+c_st)}{2}.</span><p>Each has half the initial amplitude. At release the two displacements add to <span class=\"fl-inline\">h</span> and the two velocities cancel. Where the copies overlap, their sum can still exceed the amplitude of either copy.</p><p><b>(d)</b> For a pure initial velocity, integrate over the interval that can influence <span class=\"fl-inline\">(x,t)</span>,</p><span class=\"fl-display\">\\chi(x,t)=\\frac{1}{2c_s}\\int_{x-c_st}^{x+c_st}q(\\xi)\\,d\\xi.</span><p>The interval shrinks to zero at release. Differentiating both moving endpoints gives</p><span class=\"fl-display\">\\chi_t=\\frac{q(x+c_st)+q(x-c_st)}{2},</span><p>which reduces to <span class=\"fl-inline\">q(x)</span> at <span class=\"fl-inline\">t=0</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the right-going argument. Identify the left-going argument. Allow two independent functions.</li><li><b>Part (b), 3 points.</b> Impose displacement. Impose velocity with opposite derivative signs. Solve up to cancelling constants.</li><li><b>Part (c), 3 points.</b> Translate both copies. Explain the half amplitudes. Relate opposite motion to the zero initial velocity.</li><li><b>Part (d), 3 points.</b> Give the two bounds. Normalize by <span class=\"fl-inline\">2c_s</span>. Check both initial data.</li></ul><h4>Alternative approach</h4><p>With an antiderivative <span class=\"fl-inline\">Q'=q</span>, choose <span class=\"fl-inline\">f=-Q/(2c_s)</span> and <span class=\"fl-inline\">g=Q/(2c_s)</span>. The difference of endpoint values gives the integral directly.</p><h4>Common errors</h4><p>Adding two full copies of <span class=\"fl-inline\">h</span> doubles the initial displacement. Dropping the lower endpoint's motion halves the initial velocity.</p>"
+ },
+ "FRQ-10": {
+  "page": 25,
+  "why": "<p><b>(a)</b> The sum-to-product identity separates the position and time dependence,</p><span class=\"fl-display\">\\chi=2A\\cos(kx)\\cos(\\omega t).</span><p>The two equal amplitudes and opposite directions give a fixed spatial pattern.</p><p><b>(b)</b> A node is motionless at all times. With <span class=\"fl-inline\">k=2\\pi/\\lambda</span> and integer <span class=\"fl-inline\">n</span>,</p><span class=\"fl-display\">x_{\\rm node}=(2n+1)\\lambda/4,\\qquad</span><span class=\"fl-display\">x_{\\rm antinode}=n\\lambda/2.</span><p>Here <span class=\"fl-inline\">\\cos(kx)</span> vanishes at the nodes and has unit magnitude at the antinodes.</p><p><b>(c)</b> The pressure depends on the negative spatial derivative. For bulk modulus <span class=\"fl-inline\">B</span>,</p><span class=\"fl-display\">P_e=-B\\chi_x=2BAk\\sin(kx)\\cos(\\omega t).</span><p>Pressure nodes lie at displacement antinodes, and pressure antinodes at displacement nodes. The nearest nodes of the two fields differ by <span class=\"fl-inline\">\\lambda/4</span>.</p><p><b>(d)</b> The cosine pattern has a displacement antinode at the origin. Place the tube ends at consecutive displacement nodes, or shift the origin so the spatial factor is a sine. Then</p><span class=\"fl-display\">\\lambda_1=2L=1.70\\,\\mathrm m,</span><span class=\"fl-display\">f_1=\\frac{340\\,\\mathrm{m/s}}{1.70\\,\\mathrm m}=200\\,\\mathrm{Hz}.</span>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use the cosine identity. Give the doubled amplitude. Separate space and time.</li><li><b>Part (b), 3 points.</b> Apply the fixed zero condition. Find all nodes. Find all antinodes.</li><li><b>Part (c), 3 points.</b> Differentiate in space. Identify the pressure nodes. Identify the pressure antinodes.</li><li><b>Part (d), 3 points.</b> Require a node at each rigid wall. Fit a half wavelength. Calculate the lowest nonzero frequency.</li></ul><h4>Alternative approach</h4><p>For a tube from <span class=\"fl-inline\">0</span> to <span class=\"fl-inline\">L</span>, start with <span class=\"fl-inline\">\\chi\\propto\\sin(kx)</span>. The condition <span class=\"fl-inline\">\\sin(kL)=0</span> gives <span class=\"fl-inline\">k_n=n\\pi/L</span> for positive integers <span class=\"fl-inline\">n</span>.</p><h4>Common errors</h4><p>A zero of the time factor is an instant when every displacement vanishes. Only a zero of the spatial factor gives a permanent node.</p>"
+ },
+ "FRQ-11": {
+  "page": 26,
+  "why": "<p><b>(a)</b> Write <span class=\"fl-inline\">\\chi=F(x-c_st)</span>. Differentiation gives <span class=\"fl-inline\">u=-c_sF'</span> and <span class=\"fl-inline\">\\chi_x=F'</span>. Using the linear pressure law,</p><span class=\"fl-display\">P_e=-\\rho_0c_s^2F'=\\rho_0c_su.</span><p><b>(b)</b> Divide by <span class=\"fl-inline\">c_s^2</span> to find</p><span class=\"fl-display\">\\rho_e=\\frac{P_e}{c_s^2}=\\frac{\\rho_0}{c_s}u.</span><p>Positive pressure and density excess coincide with positive particle velocity. The three quantities reach their positive peaks together.</p><p><b>(c)</b> The impedance is <span class=\"fl-inline\">Z=\\rho_0c_s=408.28\\,\\mathrm{Pa\\,s/m}</span>. Hence</p><span class=\"fl-display\">u_{\\rm rms}=\\frac{P_{\\rm rms}}{Z}\\simeq7.35\\times10^{-4}\\,\\mathrm{m/s},</span><span class=\"fl-display\">\\rho_{e,\\rm rms}=\\frac{P_{\\rm rms}}{c_s^2}</span><span class=\"fl-display\">\\simeq2.51\\times10^{-6}\\,\\mathrm{kg/m^3}.</span><p><b>(d)</b> The pressure does work on successive layers. Its product with velocity has a positive cycle average even when the first-order velocity averages to zero,</p><span class=\"fl-display\">I=\\langle P_eu\\rangle=\\frac{P_{\\rm rms}^2}{Z}</span><span class=\"fl-display\">\\simeq2.20\\times10^{-4}\\,\\mathrm{W/m^2}.</span><p>A periodic acoustic wave can therefore deliver energy without a steady flow of the fluid.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Choose a right-going profile. Differentiate with respect to time and position. Eliminate the profile derivative.</li><li><b>Part (b), 3 points.</b> Use the pressure-density law. Obtain the density-velocity factor. Interpret the common phase.</li><li><b>Part (c), 3 points.</b> Calculate impedance. Compute rms velocity. Compute rms density excess.</li><li><b>Part (d), 3 points.</b> Use the cycle-averaged product. Give intensity with units. Distinguish pressure work from mean flow.</li></ul><h4>Alternative approach</h4><p>The mean kinetic and compression energies per volume are each <span class=\"fl-inline\">\\rho_0u_{\\rm rms}^2/2</span> for this wave. Multiplying their sum by <span class=\"fl-inline\">c_s</span> reproduces the intensity.</p><h4>Common errors</h4><p>Multiplying the average pressure disturbance by the average velocity gives zero. The two oscillating quantities are correlated, so the average of their product is different.</p>"
+ },
+ "FRQ-12": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Take a logarithmic differential along the adiabat. The constant drops out, giving</p><span class=\"fl-display\">\\frac{dP}{P}-\\gamma\\frac{d\\rho}{\\rho}=0,</span><span class=\"fl-display\">\\left(\\frac{\\partial P}{\\partial\\rho}\\right)_S=\\gamma\\frac P\\rho.</span><p><b>(b)</b> This derivative equals <span class=\"fl-inline\">c_s^2</span>. The ideal gas law gives <span class=\"fl-inline\">P/\\rho=RT/\\mu</span>, so</p><span class=\"fl-display\">c_s=\\sqrt{\\gamma RT/\\mu}.</span><p><b>(c)</b> Using kilograms per mole, the expression under the root has units of squared speed,</p><span class=\"fl-display\">c_s^2=\\frac{1.40(8.314)(293)}{0.02897}\\,\\mathrm{m^2/s^2}</span><span class=\"fl-display\">\\simeq1.177\\times10^5\\,\\mathrm{m^2/s^2}.</span><p>Thus <span class=\"fl-inline\">c_s\\simeq343\\,\\mathrm{m/s}</span>.</p><p><b>(d)</b> At fixed <span class=\"fl-inline\">T</span>, <span class=\"fl-inline\">P</span> is directly proportional to <span class=\"fl-inline\">\\rho</span>, giving</p><span class=\"fl-display\">c_T=\\sqrt{RT/\\mu}\\simeq290\\,\\mathrm{m/s}.</span><p>Adiabatic compression heats the parcel. For the same density increase the pressure rises more, so the restoring modulus is greater by <span class=\"fl-inline\">\\gamma</span> and the speed by <span class=\"fl-inline\">\\sqrt\\gamma</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Hold entropy fixed. Differentiate the power law. Isolate the pressure derivative.</li><li><b>Part (b), 3 points.</b> Identify the squared speed. Substitute the gas law. Take the positive root.</li><li><b>Part (c), 3 points.</b> Use consistent mass and temperature units. Substitute the numerical values. Give the speed with units.</li><li><b>Part (d), 3 points.</b> Evaluate the isothermal speed. Find the speed ratio. Explain the extra pressure response.</li></ul><h4>Alternative approach</h4><p>Compute the two moduli <span class=\"fl-inline\">B_S=\\gamma P</span> and <span class=\"fl-inline\">B_T=P</span> at the same equilibrium state. Dividing each by <span class=\"fl-inline\">\\rho</span> and taking the square root yields the two speeds.</p><h4>Common errors</h4><p>A molar mass of <span class=\"fl-inline\">28.97\\,\\mathrm{g/mol}</span> must be converted before use with the SI value of <span class=\"fl-inline\">R</span>. A factor of <span class=\"fl-inline\">\\gamma</span> applies to the squared speed.</p>"
+ },
+ "FRQ-13": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Divide the known separation by the speed along the path. Keeping extra digits for the difference,</p><span class=\"fl-display\">t_1=\\frac{100.0\\,\\mathrm m}{343\\,\\mathrm{m/s}}\\simeq0.29155\\,\\mathrm s.</span><p><b>(b)</b> At fixed composition and heat-capacity ratio the speed scales with the square root of absolute temperature,</p><span class=\"fl-display\">c_2=c_1\\sqrt{\\frac{323}{293}}\\simeq360.13\\,\\mathrm{m/s}.</span><p>The new delay is <span class=\"fl-inline\">t_2=100.0\\,\\mathrm m/c_2\\simeq0.27768\\,\\mathrm s</span>.</p><p><b>(c)</b> Define the shift as warm minus cool. Using the unrounded times gives</p><span class=\"fl-display\">\\Delta t=t_2-t_1\\simeq-13.9\\,\\mathrm{ms}.</span><p>The second microphone receives the wave earlier relative to the first in warmer air.</p><p><b>(d)</b> Place the source in line beyond the nearer microphone. Record both channels on one clock and find the lag of their cross-correlation peak in a window around the direct arrivals. Survey the separation, calibrate the channel delay with the microphones together, and measure temperature along the path. Repeat with the source at the other end to detect wind bias. Reject strong echoes and keep humidity stable.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use the receiver separation. Divide by the sound speed. Give a time with units.</li><li><b>Part (b), 3 points.</b> Use the square-root temperature ratio. Evaluate the speed. Compute the new delay.</li><li><b>Part (c), 3 points.</b> Specify the order of subtraction. Find the magnitude. Interpret the sign.</li><li><b>Part (d), 3 points.</b> Specify a geometry and common timing reference. Describe how to extract the delay. Give at least three systematic effects and controls.</li></ul><h4>Alternative approach</h4><p>With a uniform along-path wind <span class=\"fl-inline\">w</span>, reciprocal delays are <span class=\"fl-inline\">D/(c_s+w)</span> and <span class=\"fl-inline\">D/(c_s-w)</span>. Averaging the two inferred speeds cancels <span class=\"fl-inline\">w</span> exactly in this model.</p><h4>Common errors</h4><p>Temperature ratios require kelvins. An unknown source trigger time cancels in a two-channel difference, while a fixed channel offset survives.</p>"
+ },
+ "FRQ-14": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Use <span class=\"fl-inline\">c_s^2=\\gamma RT/\\mu</span>. The common temperature and gas constant cancel, leaving</p><span class=\"fl-display\">\\frac{c_{\\rm He}}{c_{\\rm air}}=\\sqrt{\\frac{1.667(0.02897)}{1.40(0.00400)}}</span><span class=\"fl-display\">\\simeq2.94.</span><p>The smaller molar mass makes the larger contribution to the increase.</p><p><b>(b)</b> Multiply the air value by the unrounded ratio,</p><span class=\"fl-display\">c_{\\rm He}\\simeq343(2.9366)\\,\\mathrm{m/s}</span><span class=\"fl-display\">\\simeq1.01\\times10^3\\,\\mathrm{m/s}.</span><p><b>(c)</b> For molecular mass <span class=\"fl-inline\">m</span>, <span class=\"fl-inline\">R/\\mu=k_B/m</span>. Translational equipartition gives <span class=\"fl-inline\">m v_{\\rm rms}^2=3k_BT</span>, while</p><span class=\"fl-display\">c_s^2=\\frac{\\gamma k_BT}{m}.</span><p>Division and a positive square root give <span class=\"fl-inline\">c_s/v_{\\rm rms}=\\sqrt{\\gamma/3}</span>. Helium gives about <span class=\"fl-inline\">0.745</span>.</p><p><b>(d)</b> Random velocities point in many directions and almost cancel in a local average. With many collisions per wavelength, neighboring regions exchange momentum and support a pressure gradient. The resulting organized disturbance advances even though the molecules that first moved have long since changed direction.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Start with the gas speed law. Form the ratio in the stated order. Compute the dimensionless answer.</li><li><b>Part (b), 3 points.</b> Scale the air speed. Obtain the helium value. Give consistent speed units.</li><li><b>Part (c), 3 points.</b> Express sound speed per molecule. Use all three translational components. Divide and take the square root.</li><li><b>Part (d), 3 points.</b> Describe the random motion. Explain the effect of frequent collisions. Identify the collective propagation mechanism.</li></ul><h4>Alternative approach</h4><p>At fixed pressure and temperature, <span class=\"fl-inline\">B_S=\\gamma P</span> and the density ratio equals the molar mass ratio. Using <span class=\"fl-inline\">c_s=\\sqrt{B_S/\\rho}</span> gives the same speed comparison.</p><h4>Common errors</h4><p>The one-component rms speed is <span class=\"fl-inline\">\\sqrt{k_BT/m}</span>. Using that quantity as the full molecular speed omits the factor of three.</p>"
+ },
+ "FRQ-15": {
+  "page": 29,
+  "why": "<p><b>(a)</b> The modulus measures the pressure response to compression and the density sets the inertia. Their ratio is the squared speed,</p><span class=\"fl-display\">c_w=\\sqrt{\\frac{2.20\\times10^9}{998}}\\,\\mathrm{m/s}</span><span class=\"fl-display\">\\simeq1.485\\times10^3\\,\\mathrm{m/s}.</span><p><b>(b)</b> Multiply by the density to obtain</p><span class=\"fl-display\">Z_w=\\rho_wc_w\\simeq1.48\\times10^6\\,\\mathrm{Pa\\,s/m}.</span><p>Using unrounded values, <span class=\"fl-inline\">Z_w/Z_a\\simeq3.60\\times10^3</span>.</p><p><b>(c)</b> At the interface pressure is continuous, <span class=\"fl-inline\">P_i+P_r=P_t</span>. Normal velocity is continuous too, <span class=\"fl-inline\">(P_i-P_r)/Z_a=P_t/Z_w</span>. Eliminate <span class=\"fl-inline\">P_t</span>,</p><span class=\"fl-display\">R_p=\\frac{P_r}{P_i}=\\frac{Z_w-Z_a}{Z_w+Z_a}</span><span class=\"fl-display\">\\simeq+0.99944.</span><p>The reflected pressure has the incident sign.</p><p><b>(d)</b> Reflection comes from the mismatch of pressure per unit particle velocity. Water is both denser and acoustically faster. Doubling a medium's wave speed while halving its density would leave <span class=\"fl-inline\">Z</span> unchanged and give no reflection at normal incidence.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Form the modulus-to-density ratio. Take its square root. Calculate the speed with units.</li><li><b>Part (b), 3 points.</b> Use <span class=\"fl-inline\">Z=\\rho c</span>. Compute the water impedance. Give the impedance ratio.</li><li><b>Part (c), 3 points.</b> Match pressure and velocity. Put the incident impedance in the correct place. Find the signed amplitude ratio.</li><li><b>Part (d), 3 points.</b> Identify impedance as the controlling quantity. Explain the role of density. Give a comparison at fixed impedance.</li></ul><h4>Alternative approach</h4><p>The reflected intensity fraction is <span class=\"fl-inline\">R_p^2\\simeq0.99889</span> because incident and reflected waves share the same medium. About <span class=\"fl-inline\">0.111\\%</span> of the incident intensity is transmitted.</p><h4>Common errors</h4><p>Interchanging the media reverses the sign of the pressure coefficient. An amplitude ratio and a power fraction are different even when both are close to one.</p>"
+ },
+ "FRQ-16": {
+  "page": 30,
+  "why": "<p><b>(a)</b> At a rigid wall the normal displacement is zero, so velocity has a node too. Excess pressure has an antinode. At an ideal open end the total pressure matches the atmosphere, giving a pressure node and a displacement antinode.</p><p><b>(b)</b> Put the closed end at zero and use a spatial displacement proportional to <span class=\"fl-inline\">\\sin(kx)</span>. Pressure is proportional to <span class=\"fl-inline\">\\cos(kx)</span>, so the open end requires <span class=\"fl-inline\">\\cos(kL)=0</span>. The smallest positive solution gives</p><span class=\"fl-display\">k_1L=\\frac{\\pi}{2},\\qquad \\lambda_1=\\frac{2\\pi}{k_1}=4L.</span><p><b>(c)</b> The next root is <span class=\"fl-inline\">k_2L=3\\pi/2</span>. Thus</p><span class=\"fl-display\">f_1=\\frac{c_s}{4L}=\\frac{340}{1.70}\\,\\mathrm{Hz}=200\\,\\mathrm{Hz},</span><span class=\"fl-display\">f_2=3f_1=600\\,\\mathrm{Hz}.</span><p>The second allowed mode is the third harmonic.</p><p><b>(d)</b> The air just outside the mouth moves with the air inside. In the long-wavelength limit the effective pressure node lies a little beyond the rim. Replacing <span class=\"fl-inline\">L</span> by <span class=\"fl-inline\">L+\\delta</span> with <span class=\"fl-inline\">\\delta&gt;0</span> lowers the predicted fundamental to <span class=\"fl-inline\">c_s/[4(L+\\delta)]</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Apply no penetration. Apply atmospheric pressure matching. Identify the complementary antinodes.</li><li><b>Part (b), 3 points.</b> Fit the closed-end node. Impose the open-end pressure node. Obtain the quarter-wave relation.</li><li><b>Part (c), 3 points.</b> Evaluate the fundamental. Select the next odd harmonic. Evaluate the next frequency.</li><li><b>Part (d), 3 points.</b> Identify the outside air motion. Infer a longer effective tube. Predict a lower frequency.</li></ul><h4>Alternative approach</h4><p>Draw successive node-to-antinode patterns. They span one, three, five and further odd numbers of quarter wavelengths.</p><h4>Common errors</h4><p>Two rigid ends would fit a half wavelength in the fundamental. Using that condition here puts a displacement node at the open end.</p>"
+ },
+ "FRQ-17": {
+  "page": 31,
+  "why": "<p><b>(a)</b> For linear acoustics, <span class=\"fl-inline\">|\\rho_e|/\\rho_0</span>, <span class=\"fl-inline\">|P_e|/P_0</span>, <span class=\"fl-inline\">|u|/c_s</span> and <span class=\"fl-inline\">|\\chi_x|</span> are small. Retain the first powers. For example, expanding <span class=\"fl-inline\">\\rho(1+\\chi_x)=\\rho_0</span> gives</p><span class=\"fl-display\">\\rho_e+\\rho_0\\chi_x+\\rho_e\\chi_x=0.</span><p>The last term is second order. Similarly drop quadratic density terms in the pressure law and products such as <span class=\"fl-inline\">\\rho_e u</span> in the mass flux.</p><p><b>(b)</b> Put <span class=\"fl-inline\">\\mathcal L=\\partial_t^2-c_s^2\\partial_x^2</span>. For constant weights,</p><span class=\"fl-display\">\\mathcal L(a\\chi_1+b\\chi_2)=a\\mathcal L\\chi_1+b\\mathcal L\\chi_2.</span><p>Both terms on the right vanish for source-free solutions. The combined field must also fit the intended initial and boundary data.</p><p><b>(c)</b> A right-going disturbance in a moving fluid travels locally at <span class=\"fl-inline\">u+c(\\rho)</span>. In an ordinary gas a stronger compression can be both hotter and moving faster. It catches the weaker compression ahead, steepening the front. Viscosity and thermal conduction can then set the thickness of a shock.</p><p><b>(d)</b> First, send a clean tone and compare spectra near the source and farther away. Look for growth of harmonics absent from the input. Second, repeat the same pulse at several drive levels. In a linear medium, received traces divided by the drive amplitude coincide for a fixed path. Amplitude-dependent arrival times or slopes indicate nonlinearity. Check microphone and source distortion separately.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Name small dimensionless ratios. Identify an omitted product. Relate the approximation to order in amplitude.</li><li><b>Part (b), 3 points.</b> Identify the linear operator. Distribute it over the sum. Use the homogeneous equation for both fields.</li><li><b>Part (c), 3 points.</b> Relate propagation to local conditions. Explain the catch-up mechanism. Describe the resulting sharp front.</li><li><b>Part (d), 3 points.</b> Compare spectra along the path. Test proportionality across drive levels. Guard against distortion introduced by the equipment.</li></ul><h4>Alternative approach</h4><p>A two-tone test can reveal components at the sum and difference frequencies. A stationary linear medium cannot generate these from only the two input frequencies.</p><h4>Common errors</h4><p>Frequency-selective linear attenuation can change pulse shape. A changed waveform alone does not establish nonlinear propagation.</p>"
+ },
+ "FRQ-18": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Measure phase and amplitude at several distances for each frequency. Dispersion means frequency-dependent phase speed. Variation in group delay can spread a pulse. Attenuation here means loss of amplitude from the measured wave beyond the geometric effect, by absorption or scattering. Geometric spreading redistributes power over a growing wavefront.</p><p><b>(b)</b> Broadening with little energy loss suggests dispersion. Different spectral components can arrive at different times while retaining their magnitudes. Measure the unwrapped phase <span class=\"fl-inline\">\\phi</span> of the transfer function using the <span class=\"fl-inline\">e^{i\\omega t}</span> convention. A frequency-dependent group delay <span class=\"fl-inline\">-d\\phi/d\\omega</span> can explain the spread. Exclude delayed echoes before assigning it to the medium.</p><p><b>(c)</b> In a homogeneous lossless far field the same power <span class=\"fl-inline\">W</span> crosses each sphere,</p><span class=\"fl-display\">I(r)=\\frac{W}{4\\pi r^2},\\qquad P_{\\rm rms}=\\sqrt{ZI}.</span><p>Tripling the radius divides intensity by nine and pressure amplitude by three. No absorption is required.</p><p><b>(d)</b> Record the direct signal along a fixed direction at several far-field radii. For an amplitude absorption coefficient <span class=\"fl-inline\">\\alpha</span> and fixed frequency,</p><span class=\"fl-display\">P(r)=C\\,e^{-\\alpha r}/r.</span><p>Compare with a reference radius <span class=\"fl-inline\">r_0</span>,</p><span class=\"fl-display\">\\ln\\frac{rP(r)}{r_0P(r_0)}=-\\alpha(r-r_0).</span><p>Pure spreading gives zero slope. A negative slope reveals excess loss. Check angular redistribution and reflections before attributing that loss to absorption.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define dispersion operationally. Identify attenuation of the measured component. Explain spreading at fixed power.</li><li><b>Part (b), 3 points.</b> Suggest a leading mechanism. Explain how it preserves spectral energy. Identify a test or competing explanation.</li><li><b>Part (c), 3 points.</b> Use the sphere area. Convert intensity to pressure amplitude. Obtain the factor of three.</li><li><b>Part (d), 3 points.</b> Remove the geometric factor. Interpret a distance trend quantitatively. Control scattering and reflections.</li></ul><h4>Alternative approach</h4><p>Integrate calibrated intensity over two complete spheres. With no loss or other sources between them, the net outward powers agree even when local intensities differ.</p><h4>Common errors</h4><p>Multiplying intensity by <span class=\"fl-inline\">r</span> removes only one power of distance. Use <span class=\"fl-inline\">r^2I</span> for intensity and <span class=\"fl-inline\">rP</span> for pressure in this geometry.</p>"
+ },
+ "FRQ-19": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The travel speed is <span class=\"fl-inline\">c=d/\\tau=2.000/0.005830\\,\\mathrm{m/s}</span>. For independent small uncertainties, add the two variance contributions,</p><span class=\"fl-display\">\\frac{\\sigma_c}{c}=\\sqrt{\\left(\\frac{\\sigma_d}{d}\\right)^2+\\left(\\frac{\\sigma_\\tau}{\\tau}\\right)^2}</span><span class=\"fl-display\">\\simeq1.32\\times10^{-3}.</span><p>Thus <span class=\"fl-inline\">c=(343.05\\pm0.45)\\,\\mathrm{m/s}</span>.</p><p><b>(b)</b> The modulus follows from the measured speed,</p><span class=\"fl-display\">B_S=\\rho c^2\\simeq1.4181\\times10^5\\,\\mathrm{Pa}.</span><p>If the density uncertainty is negligible, the speed contributes <span class=\"fl-inline\">2\\rho c\\sigma_c\\simeq374\\,\\mathrm{Pa}</span> of standard uncertainty.</p><p><b>(c)</b> The ideal-gas prediction is</p><span class=\"fl-display\">c_{\\rm pred}=\\sqrt{\\gamma RT/\\mu}\\simeq343.11\\,\\mathrm{m/s}.</span><p>Before rounding, the measured speed is lower by <span class=\"fl-inline\">0.053\\,\\mathrm{m/s}</span>, about <span class=\"fl-inline\">0.12</span> of the measurement uncertainty. Wind, humidity, temperature gradients, microphone latency and echoes can all shift the result. Agreement at this precision does not exclude them.</p><p><b>(d)</b> Fit delay against distance with an intercept for fixed electronic latency. In a uniform wind <span class=\"fl-inline\">w</span> along the line, slopes in opposite directions are <span class=\"fl-inline\">m_\\pm=1/(c_s\\pm w)</span>. Average the reciprocal slopes to recover <span class=\"fl-inline\">c_s</span>. Half their difference estimates <span class=\"fl-inline\">w</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Calculate the speed. Propagate independent relative uncertainties. Give the absolute uncertainty in speed.</li><li><b>Part (b), 3 points.</b> Relate modulus to speed. Use the stated density and measured speed. Give a pressure with units.</li><li><b>Part (c), 3 points.</b> Predict the speed. Compare the residual with uncertainty. Identify plausible experimental biases.</li><li><b>Part (d), 3 points.</b> Separate the offset from the propagation slope. Explain direction reversal. Combine directional speeds to separate wind and sound speed.</li></ul><h4>Alternative approach</h4><p>Differentiating <span class=\"fl-inline\">d/\\tau</span> gives sensitivities <span class=\"fl-inline\">1/\\tau</span> and <span class=\"fl-inline\">-d/\\tau^2</span>. Multiplying by the respective standard uncertainties and adding in quadrature yields the same result.</p><h4>Common errors</h4><p>Combining signed errors as if the sensitivities cancelled understates the uncertainty. Rounding both speeds to <span class=\"fl-inline\">343\\,\\mathrm{m/s}</span> before subtracting hides the residual.</p>"
+ },
+ "FRQ-20": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Collisions establish local pressure and transfer momentum. Unequal displacements change the spacing of parcels and hence their density. The thermodynamic response changes pressure. Pressure gradients accelerate neighboring masses. Those motions change the next parcel spacing, so the disturbance propagates while individual parcels execute small local motions.</p><p><b>(b)</b> In a uniform medium, the linear mass and pressure relations give</p><span class=\"fl-display\">\\rho_e=-\\rho_0\\chi_x,\\qquad P_e=c_s^2\\rho_e.</span><p>Newton's law becomes <span class=\"fl-inline\">\\rho_0\\chi_{tt}=-\\partial_xP_e=\\rho_0c_s^2\\chi_{xx}</span>. Dividing by <span class=\"fl-inline\">\\rho_0</span> and factoring the operator gives</p><span class=\"fl-display\">(\\partial_t-c_s\\partial_x)(\\partial_t+c_s\\partial_x)\\chi=0.</span><p>The general one-dimensional solution is <span class=\"fl-inline\">\\chi=f(x-c_st)+g(x+c_st)</span>. Initial and boundary data select the functions.</p><p><b>(c)</b> For an ideal gas with nearly reversible adiabatic fluctuations,</p><span class=\"fl-display\">c_s^2=\\left(\\frac{\\partial P}{\\partial\\rho}\\right)_S=\\frac{\\gamma RT}{\\mu}.</span><p>For a single right-going plane wave, <span class=\"fl-inline\">Z=\\rho_0c_s</span>. Use instantaneous excess pressure for the fields and rms pressure for the mean intensity and level,</p><span class=\"fl-display\">u=P_e/Z,\\qquad\\rho_e=P_e/c_s^2,</span><span class=\"fl-display\">I=P_{\\rm rms}^2/Z,\\qquad L_p=20\\log_{10}\\frac{P_{\\rm rms}}{P_{\\rm ref}}\\,\\mathrm{dB}.</span><p>Here <span class=\"fl-inline\">P_{\\rm ref}</span> is also an rms pressure.</p><p><b>(d)</b> First compare wavelength with mean free path and relaxation time with the period. Then check the strain and particle Mach number for linearity. Compare the beam and boundary scales with wavelength to test the plane-wave approximation. Specify the source, reflected waves and any background wind. Finally compare delays and losses over the path with the required accuracy, including detector bandwidth and calibration.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Connect collisions to local pressure. Connect strain to density and pressure. Explain how acceleration passes the disturbance onward.</li><li><b>Part (b), 3 points.</b> Combine mass conservation and the pressure law. Derive the displacement equation. Give both traveling branches.</li><li><b>Part (c), 3 points.</b> Relate speed to the thermodynamic state. Give particle velocity and density for the stated direction. Give intensity and pressure level with consistent conventions.</li><li><b>Part (d), 3 points.</b> Test the continuum and thermal assumptions. Check amplitude, geometry and boundaries. Assess propagation corrections and measurement limits.</li></ul><h4>Alternative approach</h4><p>For a pure traveling wave, a second sensor can test the model directly. The measured pressure and velocity should be in phase for rightward motion and their amplitude ratio should be <span class=\"fl-inline\">\\rho_0c_s</span>.</p><h4>Common errors</h4><p>A pressure antinode at a rigid wall can coexist with zero particle velocity. Applying the single-wave intensity formula there predicts a spurious net energy flux.</p>"
+ }
+});

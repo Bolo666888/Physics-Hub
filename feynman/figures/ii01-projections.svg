@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="361" viewBox="0 0 760 361" role="img" aria-labelledby="title description">
+<title id="title">Flux and circulation</title>
+<desc id="description">A vector with components 3 tangent to a patch and 4 along its normal contributes only 4 to flux per unit area. Circulation around a square samples the component along each directed edge.</desc>
+<rect x="1" y="1" width="758" height="359" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="207" y="46" fill="#eff5ff" font-size="27" font-weight="620">Through a patch</text>
+<text x="569" y="46" fill="#eff5ff" font-size="27" font-weight="620">Around a loop</text>
+<path d="M381 30L381 340" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M50 245L235 245L327 183L142 183Z" fill="none" stroke="#34455b" stroke-width="3"/>
+<path d="M51 244L235 244L326 184L142 184Z" fill="#202f43" stroke="#202f43" stroke-width="0"/>
+<path d="M143 212L143 94.45" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M143 85L152 104.05L143 99.1L134 104.05Z" fill="#6ee3d2"/>
+<path d="M143 212L281.18 212" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<path d="M290 212L272.22 220.4L276.84 212L272.22 203.6Z" fill="#ffb66c"/>
+<path d="M290 212L290 85" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M143 85L290 85" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M143 212L282.85 91.18" fill="none" stroke="#eff5ff" stroke-width="4"/>
+<path d="M290 85L281.47 104.26L279.33 94.22L269.7 90.64Z" fill="#eff5ff"/>
+<circle cx="143" cy="212" r="5" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<text x="101" y="118" fill="#6ee3d2" font-size="27" font-weight="500">4</text>
+<text x="211" y="245" fill="#ffb66c" font-size="27" font-weight="500">3</text>
+<text x="314" y="94" fill="#eff5ff" font-size="26" font-weight="500">A</text>
+<text x="189" y="316" fill="#6ee3d2" font-size="26" font-weight="500">Normal part</text>
+<rect x="492" y="97" width="154" height="154" rx="1" fill="#202f43" stroke="#34455b" stroke-width="2"/>
+<path d="M492 97L492 240.92" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<path d="M492 251L482.4 230.68L492 235.96L501.6 230.68Z" fill="#ffb66c"/>
+<path d="M492 251L635.92 251" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<path d="M646 251L625.68 260.6L630.96 251L625.68 241.4Z" fill="#ffb66c"/>
+<path d="M646 251L646 107.08" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<path d="M646 97L655.6 117.32L646 112.04L636.4 117.32Z" fill="#ffb66c"/>
+<path d="M646 97L502.08 97" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<path d="M492 97L512.32 87.4L507.04 97L512.32 106.6Z" fill="#ffb66c"/>
+<circle cx="569" cy="174" r="15" fill="none" stroke="#6ee3d2" stroke-width="3"/>
+<circle cx="569" cy="174" r="4.5" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="569" y="316" fill="#ffb66c" font-size="26" font-weight="500">Tangent part</text>
+</g>
+</svg>

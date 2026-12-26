@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="478" viewBox="0 0 760 478" role="img" aria-labelledby="title description">
+<title id="title">Vertical electric field and potential</title>
+<desc id="description">In the linear-field example, the downward field falls from 100 volts per metre at the ground to zero at eight kilometres. Potential rises from zero to 400 kilovolts. At four kilometres the modeled rise is already 300 kilovolts.</desc>
+<rect x="1" y="1" width="758" height="476" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="47" fill="#eff5ff" font-size="28" font-weight="630">A simplified fair-weather column</text>
+<path d="M79 323L79 92.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M79 86L85 98.7L79 95.4L73 98.7Z" fill="#aebed4"/>
+<path d="M79 323L336.7 323" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M343 323L330.3 329L333.6 323L330.3 317Z" fill="#aebed4"/>
+<path d="M79 113L307 113" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="54" y="121" fill="#aebed4" font-size="22" font-weight="500">8</text>
+<text x="54" y="229" fill="#aebed4" font-size="22" font-weight="500">4</text>
+<path d="M79 218L307 218" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="59" y="350" fill="#aebed4" font-size="23" font-weight="500">0</text>
+<text x="310" y="356" fill="#aebed4" font-size="24" font-weight="500">100</text>
+<text x="212" y="401" fill="#ffb66c" font-size="24" font-weight="610">Field size (V/m)</text>
+<path d="M307 323L304.15 320.38L301.3 317.75L298.45 315.13L295.6 312.5L292.75 309.88L289.9 307.25L287.05 304.63L284.2 302L281.35 299.38L278.5 296.75L275.65 294.13L272.8 291.5L269.95 288.88L267.1 286.25L264.25 283.63L261.4 281L258.55 278.38L255.7 275.75L252.85 273.13L250 270.5L247.15 267.88L244.3 265.25L241.45 262.63L238.6 260L235.75 257.38L232.9 254.75L230.05 252.13L227.2 249.5L224.35 246.88L221.5 244.25L218.65 241.63L215.8 239L212.95 236.38L210.1 233.75L207.25 231.13L204.4 228.5L201.55 225.88L198.7 223.25L195.85 220.63L193 218L190.15 215.38L187.3 212.75L184.45 210.13L181.6 207.5L178.75 204.88L175.9 202.25L173.05 199.63L170.2 197L167.35 194.38L164.5 191.75L161.65 189.13L158.8 186.5L155.95 183.88L153.1 181.25L150.25 178.63L147.4 176L144.55 173.38L141.7 170.75L138.85 168.13L136 165.5L133.15 162.88L130.3 160.25L127.45 157.63L124.6 155L121.75 152.38L118.9 149.75L116.05 147.13L113.2 144.5L110.35 141.88L107.5 139.25L104.65 136.63L101.8 134L98.95 131.38L96.1 128.75L93.25 126.13L90.4 123.5L87.55 120.88L84.7 118.25L81.85 115.63L79 113" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<circle cx="193" cy="218" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M456 323L456 92.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M456 86L462 98.7L456 95.4L450 98.7Z" fill="#aebed4"/>
+<path d="M456 323L713.7 323" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M720 323L707.3 329L710.6 323L707.3 317Z" fill="#aebed4"/>
+<path d="M456 113L684 113" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="431" y="121" fill="#aebed4" font-size="22" font-weight="500">8</text>
+<text x="431" y="229" fill="#aebed4" font-size="22" font-weight="500">4</text>
+<path d="M456 218L684 218" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="436" y="350" fill="#aebed4" font-size="23" font-weight="500">0</text>
+<text x="687" y="356" fill="#aebed4" font-size="24" font-weight="500">400</text>
+<text x="589" y="401" fill="#6ee3d2" font-size="24" font-weight="610">Potential (kV)</text>
+<path d="M456 323L461.66 320.38L467.26 317.75L472.78 315.13L478.23 312.5L483.61 309.88L488.92 307.25L494.15 304.63L499.32 302L504.41 299.38L509.44 296.75L514.39 294.13L519.27 291.5L524.08 288.88L528.82 286.25L533.48 283.63L538.08 281L542.6 278.38L547.06 275.75L551.44 273.13L555.75 270.5L559.99 267.88L564.16 265.25L568.25 262.63L572.28 260L576.23 257.38L580.12 254.75L583.93 252.13L587.67 249.5L591.34 246.88L594.94 244.25L598.46 241.63L601.92 239L605.3 236.38L608.62 233.75L611.86 231.13L615.03 228.5L618.13 225.88L621.16 223.25L624.11 220.63L627 218L629.81 215.38L632.56 212.75L635.23 210.13L637.83 207.5L640.36 204.88L642.82 202.25L645.2 199.63L647.52 197L649.76 194.38L651.94 191.75L654.04 189.13L656.07 186.5L658.03 183.88L659.92 181.25L661.73 178.63L663.48 176L665.15 173.38L666.76 170.75L668.29 168.13L669.75 165.5L671.14 162.88L672.46 160.25L673.7 157.63L674.88 155L675.98 152.38L677.02 149.75L677.98 147.13L678.87 144.5L679.69 141.88L680.44 139.25L681.11 136.63L681.72 134L682.25 131.38L682.72 128.75L683.11 126.13L683.43 123.5L683.68 120.88L683.86 118.25L683.96 115.63L684 113" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<circle cx="627" cy="218" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<text x="380" y="448" fill="#aebed4" font-size="24" font-weight="500">Vertical axis shows altitude in km</text>
+</g>
+</svg>

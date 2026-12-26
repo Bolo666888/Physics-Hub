@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="596" viewBox="0 0 720 596" role="img" aria-labelledby="title description">
+<title id="title">Transverse motion in two frames</title>
+<desc id="description">In the center-of-momentum frame the particles reverse their small vertical speeds in an elastic collision. In the boosted frame their incoming vertical speeds differ in magnitude but their transverse momenta still sum to zero.</desc>
+<rect x="1" y="1" width="718" height="594" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="45" fill="#eff5ff" font-size="28" text-anchor="middle" font-weight="630">Center-of-momentum frame</text>
+<path d="M68 221L360 166" fill="none" stroke="#6ee3d2" stroke-width="4.4"/>
+<path d="M360 166L652 221" fill="none" stroke="#6ee3d2" stroke-width="4.4"/>
+<path d="M214 193.5L197.91 205.32L200.2 196.1L194.71 188.34Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M652 221L632.71 226.16L638.2 218.4L635.91 209.18Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M652 111L360 166" fill="none" stroke="#ffbe78" stroke-width="4.4"/>
+<path d="M360 166L68 111" fill="none" stroke="#ffbe78" stroke-width="4.4"/>
+<path d="M506 138.5L522.09 126.68L519.8 135.9L525.29 143.66Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M68 111L87.29 105.84L81.8 113.6L84.09 122.82Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="360" cy="166" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="68" y="259" fill="#6ee3d2" font-size="24" text-anchor="start" font-weight="550">A in   +w</text>
+<text x="652" y="259" fill="#6ee3d2" font-size="24" text-anchor="end" font-weight="550">A out   −w</text>
+<text x="652" y="93" fill="#ffbe78" font-size="24" text-anchor="end" font-weight="550">B in   −w</text>
+<text x="68" y="93" fill="#ffbe78" font-size="24" text-anchor="start" font-weight="550">B out   +w</text>
+<path d="M35 286L685 286" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="360" y="326" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="625">Incoming pair in the boosted frame</text>
+<text x="184" y="368" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Vertical velocity / c</text>
+<path d="M43 475L325 475" fill="none" stroke="#40536c" stroke-width="2.5"/>
+<path d="M119 475L119 423.81" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M119 412.29L127.64 430.29L119 426.33L110.36 430.29Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="119" y="400.29" fill="#6ee3d2" font-size="23" text-anchor="middle" font-weight="550">+0.0603</text>
+<text x="119" y="505" fill="#6ee3d2" font-size="23" text-anchor="middle" font-weight="550">A</text>
+<path d="M249 475L249 501.91" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M249 513.43L240.36 495.43L249 499.39L257.64 495.43Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="249" y="543.43" fill="#ffbe78" font-size="23" text-anchor="middle" font-weight="550">−0.0370</text>
+<text x="249" y="462" fill="#ffbe78" font-size="23" text-anchor="middle" font-weight="550">B</text>
+<text x="536" y="368" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Vertical momentum / mc</text>
+<path d="M395 475L677 475" fill="none" stroke="#40536c" stroke-width="2.5"/>
+<path d="M471 475L471 421.39" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M471 409.87L479.64 427.87L471 423.91L462.36 427.87Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="471" y="397.87" fill="#6ee3d2" font-size="23" text-anchor="middle" font-weight="550">+0.0626</text>
+<text x="471" y="505" fill="#6ee3d2" font-size="23" text-anchor="middle" font-weight="550">A</text>
+<path d="M601 475L601 528.61" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M601 540.13L592.36 522.13L601 526.09L609.64 522.13Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="601" y="570.13" fill="#ffbe78" font-size="23" text-anchor="middle" font-weight="550">−0.0626</text>
+<text x="601" y="462" fill="#ffbe78" font-size="23" text-anchor="middle" font-weight="550">B</text>
+<path d="M360 358L360 568" fill="none" stroke="#40536c" stroke-width="2"/>
+</g>
+</svg>

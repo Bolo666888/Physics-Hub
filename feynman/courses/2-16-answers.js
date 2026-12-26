@@ -1,0 +1,602 @@
+Feynman.add('2-16', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Opposite sides of a current loop carry current in opposite directions. In a uniform field the segment forces <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell\\times\\mathbf B</span> cancel in pairs. When their lines of action are separated, the two lever arms give torques in the same direction, forming a couple.</p>",
+  "other": {
+   "A": "<p>A neutral current loop needs no net charge to experience magnetic torque.</p>",
+   "B": "<p>Forces through one line would not form a torque couple.</p>",
+   "C": "<p>Torque requires magnetic moment, which depends on current.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Each turn contributes a magnetic moment <span class=\"fl-inline\">IA</span> along the area normal, so the coil has moment magnitude <span class=\"fl-inline\">NIA</span>. The cross product with the field gives</p><span class=\"fl-display\">|\\boldsymbol\\tau|=\\mu B\\sin\\theta=NIAB\\sin\\theta.</span><p>The torque is largest when the normal is perpendicular to the field.</p>",
+  "other": {
+   "A": "<p>Cosine describes flux, not torque magnitude for angle between moment and field.</p>",
+   "B": "<p>The area belongs in the numerator and the dimensions are wrong.</p>",
+   "D": "<p>This lacks both geometry and torque units.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>For a fixed current direction the signed torque on a rotating coil changes sign after half a revolution. Reversing the current at the torque zeros supplies another sign change. The motor can then deliver work in the same sense on successive half-turns.</p>",
+  "other": {
+   "B": "<p>Commutation is about current direction, not compulsory capacitive storage.</p>",
+   "C": "<p>That would prevent current and torque.</p>",
+   "D": "<p>The torque comes from the coil's magnetic moment interacting with the field. Switching the current lets that torque keep driving the rotor as its orientation changes.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>In a radial magnetic field a moving coil has torque <span class=\"fl-inline\">NIAB</span> throughout its operating range. A linear suspension with torsional constant <span class=\"fl-inline\">k</span> supplies the opposing torque <span class=\"fl-inline\">k\\theta</span>. At equilibrium,</p><span class=\"fl-display\">k\\theta=NIAB,\\qquad\\theta=\\frac{NAB}{k}I.</span><p>The prefactor is the instrument's current sensitivity.</p>",
+  "other": {
+   "B": "<p>A permanent-field moving coil normally produces torque linear in current.</p>",
+   "C": "<p>More turns generally increase magnetic torque and sensitivity.</p>",
+   "D": "<p>Resistance affects circuit loading but not the direct equilibrium torque relation.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>The magnetic force per charge in the direction of the rod has magnitude <span class=\"fl-inline\">vB</span>. Integrate along its length in the mutually perpendicular geometry.</p><span class=\"fl-display\">|\\mathcal E|=\\left|\\int(\\mathbf v\\times\\mathbf B)\\cdot d\\boldsymbol\\ell\\right|=B\\ell v.</span><p>Reversing the motion interchanges the high- and low-potential ends.</p>",
+  "other": {
+   "A": "<p>Faster motion should increase, not decrease, emf.</p>",
+   "B": "<p>The Lorentz magnetic force is linear in velocity.</p>",
+   "D": "<p>The length scaling and units are wrong.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>The induced current produces a force opposing the rod's motion. Maintaining constant speed against that force requires an input power</p><span class=\"fl-display\">P_{\\rm ext}=I B\\ell v=I\\mathcal E=I^2R.</span><p>With negligible storage and other losses, all this mechanical input appears as heat in the resistor.</p>",
+  "other": {
+   "A": "<p>That violates the measured reaction force and conservation of energy.</p>",
+   "C": "<p>A permanent field mediates force but is not depleted as a fuel in the ideal model.</p>",
+   "D": "<p>A resistor dissipates energy rather than supplying it.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The emf sums the tangential driving force per unit charge around an oriented circuit. For a conducting loop moving with local velocity <span class=\"fl-inline\">\\mathbf u</span>, the electromagnetic contribution is</p><span class=\"fl-display\">\\mathcal E=\\oint(\\mathbf E+\\mathbf u\\times\\mathbf B)\\cdot d\\boldsymbol\\ell.</span><p>Its units are joules per coulomb, or volts.</p>",
+  "other": {
+   "A": "<p>Despite its name, emf is not measured in newtons.</p>",
+   "B": "<p>Flux is the quantity whose time change relates to emf.</p>",
+   "D": "<p>At constant current the product <span class=\"fl-inline\">I\\Delta t</span> is transported charge in coulombs. Emf measures work per unit charge in joules per coulomb.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>Orient a single-turn loop and its area normal by the right-hand rule. The induction law is</p><span class=\"fl-display\">\\mathcal E=-\\frac{d\\Phi_B}{dt},\\qquad\\Phi_B=\\int_S\\mathbf B\\cdot d\\mathbf a.</span><p>An increasing positive flux gives negative emf around the chosen contour. For several turns use the total flux linkage.</p>",
+  "other": {
+   "A": "<p>Spatial gradient alone does not give the general closed-loop emf.</p>",
+   "B": "<p>This product is not the induction law and has wrong dimensions.</p>",
+   "D": "<p>Flux itself has weber units, not volts.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Choose positive flux out of the page. If this flux increases, the induced current in a simple resistive loop creates a field into the page. If the same positive flux decreases, the current reverses and its field points out of the page. The opposed quantity is the change of flux.</p>",
+  "other": {
+   "A": "<p>Direction depends on whether source flux rises or falls and on winding orientation.</p>",
+   "C": "<p>This fails when original flux is decreasing.</p>",
+   "D": "<p>Orientation and the minus sign determine polarity.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>For a fixed loop the motional contribution vanishes, leaving a circulating electric field when the linked flux changes.</p><span class=\"fl-display\">\\oint_C\\mathbf E\\cdot d\\boldsymbol\\ell=-\\frac{d}{dt}\\int_S\\mathbf B\\cdot d\\mathbf a.</span><p>A uniform normal field <span class=\"fl-inline\">B(t)</span> through a fixed area <span class=\"fl-inline\">A</span> gives <span class=\"fl-inline\">\\mathcal E=-A\\,dB/dt</span>. A transformer secondary works on this principle.</p>",
+  "other": {
+   "B": "<p>Net charge is irrelevant to Faraday induction.</p>",
+   "C": "<p>Transformer induction is a stationary-loop counterexample.</p>",
+   "D": "<p>Constant flux gives zero ideal flux-rule emf.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>With <span class=\"fl-inline\">\\theta=\\omega t</span> measured from maximum positive flux, the flux linkage is <span class=\"fl-inline\">\\lambda=NAB\\cos(\\omega t)</span>. Differentiating gives</p><span class=\"fl-display\">\\mathcal E=-\\frac{d\\lambda}{dt}=NAB\\omega\\sin(\\omega t).</span><p>The maximum emf occurs as the flux passes through zero. At a flux extremum the emf vanishes.</p>",
+  "other": {
+   "A": "<p>The flux repeats after a complete revolution, so the integral of the induced emf over one turn is zero. A nonzero constant emf would give a nonzero integral.</p>",
+   "B": "<p>Flux changes except at isolated instants.</p>",
+   "D": "<p>Periodic geometry produces a periodic emf.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Each end of the rotating winding stays connected to its own continuous ring. Stationary brushes collect the voltage without winding up the leads. When the coil emf reverses after half a turn, the voltage at the same two brushes reverses too.</p>",
+  "other": {
+   "B": "<p>That is the function of a split-ring commutator.</p>",
+   "C": "<p>They do not create field amplification.</p>",
+   "D": "<p>Rings are contacts, not a braking mechanism.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>In an ideal permanent-magnet machine with fixed magnetic coupling, the magnitudes obey <span class=\"fl-inline\">\\tau=kI</span> and <span class=\"fl-inline\">\\mathcal E=k\\omega</span> in consistent SI units. Thus <span class=\"fl-inline\">\\tau\\omega=\\mathcal E I</span>. Feeding current to the winding produces torque, while mechanical driving can deliver power to a load against a reaction torque.</p>",
+  "other": {
+   "B": "<p>Changing flux is essential to generator mode.</p>",
+   "C": "<p>Losses remain positive in both directions.</p>",
+   "D": "<p>Loaded generation produces torque opposing the prime mover.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>With no current in winding 2, the primary alone produces its linked flux. In a linear fixed geometry,</p><span class=\"fl-display\">\\lambda_{2\\leftarrow1}=MI_1,\\qquad M=\\lambda_{2\\leftarrow1}/I_1.</span><p>Flux linkage counts all linked turns. The sign of <span class=\"fl-inline\">M</span> depends on the chosen winding orientations, and its unit is the henry.</p>",
+  "other": {
+   "A": "<p>Mutual inductance can exist in an ideal lossless system.</p>",
+   "B": "<p>A steady primary current gives no continuing induced emf.</p>",
+   "C": "<p>Dividing winding resistance by a turn count still gives ohms. Mutual inductance measures flux linkage per ampere, in henries.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>The primary contribution to secondary flux linkage is <span class=\"fl-inline\">MI_1</span>. Using Faraday's law and holding the mutual inductance fixed gives</p><span class=\"fl-display\">\\mathcal E_2=-\\frac{d(MI_1)}{dt}=-M\\frac{dI_1}{dt}.</span><p>A constant primary current gives no continuing induced emf in this fixed geometry.</p>",
+  "other": {
+   "A": "<p>This has flux-linkage rather than voltage units.</p>",
+   "B": "<p>No time derivative means no induction mechanism.</p>",
+   "C": "<p>That is a primary resistive voltage drop, not secondary emf.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>Each turn links the same changing core flux <span class=\"fl-inline\">\\Phi</span>. For ideal windings the emf magnitude is <span class=\"fl-inline\">N|d\\Phi/dt|</span>, giving the nonzero rms voltage ratio</p><span class=\"fl-display\">\\frac{V_2}{V_1}=\\frac{N_2}{N_1}.</span><p>More turns give a larger voltage. The terminal polarity depends on the winding orientation.</p>",
+  "other": {
+   "A": "<p>Ideal voltage transformation does not require winding-resistance ratio.</p>",
+   "B": "<p>Voltage rises on the winding with more turns.</p>",
+   "D": "<p>The squared turns ratio applies when reflecting an impedance. The induced voltage itself counts turns once.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>For an ideal transformer the rms voltage and load-current magnitudes obey <span class=\"fl-inline\">V_1I_1=V_2I_2</span>. With <span class=\"fl-inline\">V_2=10V_1</span>,</p><span class=\"fl-display\">\\frac{I_2}{I_1}=\\frac{V_1}{V_2}=\\frac1{10}.</span><p>A higher voltage is accompanied by proportionally lower current at the secondary.</p>",
+  "other": {
+   "A": "<p>A loaded ideal secondary carries finite current.</p>",
+   "C": "<p>That would imply one hundredfold power gain.</p>",
+   "D": "<p>Then output power would rise tenfold without an energy source.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>A stationary secondary winding senses the rate of change of linked magnetic flux. For constant mutual inductance,</p><span class=\"fl-display\">\\mathcal E_2=-M\\frac{dI_1}{dt}.</span><p>A switch-on transient can give a pulse. Once the primary current settles to a constant value, the linked flux is steady and the induced emf vanishes.</p>",
+  "other": {
+   "A": "<p>Both windings retain all their turns. The same turns ratio applies during a new change of primary current, which will again induce a voltage.</p>",
+   "B": "<p>It governs polarity, not a blanket prohibition.</p>",
+   "D": "<p>A resistive copper winding can carry a steady current and dissipate <span class=\"fl-inline\">I^2R</span>. That steady current can maintain flux while producing no change of flux.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>For a fixed linear self-inductance, the induced emf in the positive current direction is <span class=\"fl-inline\">\\mathcal E_L=-L\\,dI/dt</span>. A rising positive current gives a negative emf. When that current falls the emf is positive and tends to sustain it.</p>",
+  "other": {
+   "A": "<p>Inductance and resistance are distinct circuit properties.</p>",
+   "C": "<p>A steady linked flux creates no self-induced emf.</p>",
+   "D": "<p>An ideal inductor has zero voltage for constant current.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>Under the passive sign convention current enters the terminal marked positive. The terminal drop balances the internally induced emf. For constant <span class=\"fl-inline\">L</span> the linkage is <span class=\"fl-inline\">\\lambda=LI</span>, so</p><span class=\"fl-display\">v_L=\\frac{d\\lambda}{dt}=L\\frac{dI}{dt}.</span><p>The loop emf opposing the change has the opposite sign.</p>",
+  "other": {
+   "A": "<p>If <span class=\"fl-inline\">I</span> is a nonzero constant, <span class=\"fl-inline\">I/L</span> remains nonzero while the ideal inductor voltage is zero. The product of inductance and current rate of change has voltage units.</p>",
+   "B": "<p>This is flux linkage, not voltage.</p>",
+   "C": "<p>No derivative means it cannot encode opposition to change.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>After subtracting the final steady current from the circuit equation, the remaining deviation <span class=\"fl-inline\">i</span> satisfies <span class=\"fl-inline\">L\\,di/dt+Ri=0</span>. Separate variables and integrate.</p><span class=\"fl-display\">i(t)=i(0)e^{-Rt/L}=i(0)e^{-t/\\tau}.</span><p>Matching exponents gives <span class=\"fl-inline\">\\tau=L/R</span>. Increasing inductance slows the transient at fixed resistance.</p>",
+  "other": {
+   "A": "<p>The product does not generally have time units.</p>",
+   "B": "<p>The factor <span class=\"fl-inline\">R/L</span> is a decay rate in <span class=\"fl-inline\">\\mathrm{s^{-1}}</span>. One time constant is the interval that makes <span class=\"fl-inline\">(R/L)t=1</span> in the exponential.</p>",
+   "D": "<p>This has neither the correct scale nor units.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>For a constant voltage applied at <span class=\"fl-inline\">t=0</span> to a series <span class=\"fl-inline\">RL</span> circuit with zero initial current,</p><span class=\"fl-display\">I(t)=\\frac VR(1-e^{-t/\\tau}).</span><p>Set <span class=\"fl-inline\">t=\\tau</span> and divide by <span class=\"fl-inline\">I_\\infty=V/R</span>. The reached fraction is <span class=\"fl-inline\">1-e^{-1}\\simeq0.632</span> and <span class=\"fl-inline\">e^{-1}\\simeq0.368</span> remains.</p>",
+  "other": {
+   "B": "<p>That is the fraction retained in a decay, not reached in a rise.</p>",
+   "C": "<p>The asymptotic final value is not reached in finite time.</p>",
+   "D": "<p>One time constant gives about <i>0.632</i>, not one half.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>In a lossless linear inductor the input power is <span class=\"fl-inline\">v_L i=Li\\,di/dt</span>. Accumulate this work as the current rises from zero.</p><span class=\"fl-display\">U=\\int_0^I Li\\,di=\\frac12 LI^2.</span><p>The stored energy is unchanged when the sign of the final current reverses.</p>",
+  "other": {
+   "A": "<p>That is resistive power, not stored energy.</p>",
+   "C": "<p>The current dependence and dimensions are wrong.</p>",
+   "D": "<p>This has flux-linkage rather than energy units.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>A current <span class=\"fl-inline\">I_0</span> in the winding stores energy <span class=\"fl-inline\">LI_0^2/2</span>. Forcing that current toward zero over a very short interval <span class=\"fl-inline\">\\Delta t</span> requires a voltage of order <span class=\"fl-inline\">LI_0/\\Delta t</span>. The voltage across the opening gap can become large enough to ionize the gas, allowing current to continue through an arc.</p>",
+  "other": {
+   "B": "<p>Circuit voltage can greatly exceed the battery during switching.</p>",
+   "C": "<p>Stored field energy must be transferred.</p>",
+   "D": "<p>Resistance opposes current and cannot generate infinite current.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>Immediately after opening the supply path the coil current is still close to its initial value. A flyback path lets that current circulate while the energy <span class=\"fl-inline\">LI^2/2</span> is dissipated or recovered. A lower clamping voltage generally implies a slower current decay since <span class=\"fl-inline\">|dI/dt|=|v_L|/L</span>.</p>",
+  "other": {
+   "A": "<p>Protection is intended to suppress destructive voltage.</p>",
+   "B": "<p>A controlled path permits gradual decay.</p>",
+   "C": "<p>The component does not change the coil's inductance sign.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 15,
+  "why": "<p>The alternating coil current induces a current in the ring. The ring's self-inductance makes part of that current opposite in phase to the coil current. With <span class=\"fl-inline\">z</span> increasing away from the coil and mutual inductance <span class=\"fl-inline\">M</span> positive and decreasing,</p><span class=\"fl-display\">\\langle F_z\\rangle=M'(z)\\langle I_{\\rm coil}I_{\\rm ring}\\rangle&gt;0.</span><p>Both factors on the right are negative. The ring rises when the average lift exceeds its weight, with energy supplied by the drive.</p>",
+  "other": {
+   "A": "<p>A circulating current and magnetic interaction explain the effect.</p>",
+   "B": "<p>The main effect is induced current, not permanent ferromagnetism.</p>",
+   "C": "<p>The electromagnetic force changes, not gravity.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>The induced emf can still appear across the gap, but a radial cut prevents current from circulating around the whole ring. The magnetic force associated with that current is suppressed. Smaller local eddy currents can remain within the metal.</p>",
+  "other": {
+   "B": "<p>External flux can still vary; the ring simply cannot sustain the same circulation.</p>",
+   "C": "<p>Reducing current cannot strengthen the same induction force.</p>",
+   "D": "<p>A cut does not remove material resistance.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>A changing magnetic flux produces a circulating electric field. In conducting material that field drives currents around available paths even without a winding. In a stationary conductor with scalar conductivity <span class=\"fl-inline\">\\sigma</span>, the local current density is <span class=\"fl-inline\">\\mathbf j=\\sigma\\mathbf E</span>.</p>",
+  "other": {
+   "B": "<p>Bulk plates and disks support them without wire turns.</p>",
+   "C": "<p>They are currents in conductors, not immobile charge.</p>",
+   "D": "<p>No monopoles are required for electromagnetic induction.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>The core's changing flux can drive currents in planes transverse to the flux. Insulated sheets arranged along the flux interrupt paths across sheets, confining currents to thinner loops. Smaller linked area reduces the induced emf and the insulation inhibits large currents, reducing Joule loss.</p>",
+  "other": {
+   "A": "<p>The windings still need low resistance to limit <span class=\"fl-inline\">I^2R</span> loss. The thin insulating layers act between core sheets, away from the intended winding current.</p>",
+   "C": "<p>An ideal core still carries substantial alternating magnetic flux through the windings. Lamination mainly constrains the paths available for unwanted conduction currents.</p>",
+   "D": "<p>A working transformer relies on changing flux in the secondary. Removing that flux would also remove the induced output voltage.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>In a simple low-speed model the induced emf is proportional to velocity and resistance dominates the loop impedance. Thus the induced current and braking force are linear in speed. For <span class=\"fl-inline\">\\gamma&gt;0</span>,</p><span class=\"fl-display\">F=-\\gamma v,\\qquad Fv=-\\gamma v^2\\le0.</span><p>The sign guarantees that the passive brake removes mechanical energy for either direction of motion.</p>",
+  "other": {
+   "A": "<p>That would add mechanical energy in a passive brake.</p>",
+   "B": "<p>This diverges at zero and does not match linear induction.</p>",
+   "C": "<p>With no flux change, ordinary resistive eddy drag vanishes.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>The brake opposes motion and reduces the moving body's kinetic energy. With negligible changes in field energy, the mechanical power removed equals the resistive loss,</p><span class=\"fl-display\">-\\mathbf F\\cdot\\mathbf v=\\int_V\\frac{|\\mathbf j|^2}{\\sigma}\\,dV.</span><p>The conductor heats even though there is no rubbing contact.</p>",
+  "other": {
+   "A": "<p>A braking force decreases kinetic energy. Speed itself is not an energy store.</p>",
+   "C": "<p>Braking reduces mechanical energy while resistive currents heat the conductor. With constant field energy their heating rate accounts for the mechanical power removed.</p>",
+   "D": "<p>Circulating currents need not leave net charge.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>Currents must turn around the slot edges, so the original large paths cannot close through the cuts. The remaining paths typically link less changing flux and encounter more resistance. Smaller currents produce weaker braking and the oscillation lasts longer.</p>",
+  "other": {
+   "A": "<p>They interrupt rather than strengthen paths.</p>",
+   "B": "<p>The imposed magnetic field crosses the slots. The cuts restrict charge motion through the plate, so currents must close along different paths.</p>",
+   "D": "<p>Removing material makes it lighter, and mass change is not the primary electromagnetic reason.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p>When the externally applied emf stops, a closed loop of fixed inductance obeys <span class=\"fl-inline\">L\\,dI/dt+RI=0</span>. For <span class=\"fl-inline\">R=0</span> and <span class=\"fl-inline\">L&gt;0</span>,</p><span class=\"fl-display\">\\frac{dI}{dt}=0,\\qquad I(t)=I(t_0).</span><p>The finite current and magnetic energy at switch-off persist in the ideal model.</p>",
+  "other": {
+   "A": "<p>Finite initial conditions and inductance set current; infinitesimal emf does not imply an unbounded final current in zero time.</p>",
+   "B": "<p>Instant disappearance would require a large emf and energy destination.</p>",
+   "C": "<p>No random reversal follows from zero resistance.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p>In a perfect conductor an initially zero magnetic flux through a fixed material loop stays zero. As the magnet approaches, induced currents oppose the attempted flux increase. Their field can repel the approaching magnet. The initial flux matters because ideal conductivity alone preserves whatever flux was present.</p>",
+  "other": {
+   "A": "<p>The relevant currents are induced during the change.</p>",
+   "B": "<p>Gravity continues to act. Repulsion is a separate force that can be weaker or stronger than the weight.</p>",
+   "D": "<p>The ideal sheet has zero resistance.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>Once relative motion stops, the external flux is constant. A resistive current path with inductance <span class=\"fl-inline\">L</span> then has a free decay</p><span class=\"fl-display\">I(t)=I(0)e^{-Rt/L}.</span><p>Induced fields weaken as energy is dissipated, allowing the applied field to penetrate. A bulk conductor can have several decay times.</p>",
+  "other": {
+   "A": "<p>That is the zero-resistance ideal limit.</p>",
+   "C": "<p>Ordinary resistive eddy emf disappears after the transient.</p>",
+   "D": "<p>Its electrical material type does not switch merely because motion stops.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 20,
+  "why": "<p>In a balanced set, the three equal-amplitude sinusoidal currents are evenly spaced in electrical phase. One cycle divided by three gives <span class=\"fl-inline\">360^\\circ/3=120^\\circ</span>, or <span class=\"fl-inline\">2\\pi/3</span> radians. The instantaneous sum vanishes because their three phase vectors form a closed triangle.</p>",
+  "other": {
+   "A": "<p>That corresponds to quarter-cycle separation, not three equal phases.</p>",
+   "B": "<p>A full <span class=\"fl-inline\">360^\\circ</span> rotation returns a phasor to its original direction. Three such currents would peak together and their sum would have triple amplitude.</p>",
+   "C": "<p>Half-turn spacing puts the first and third phase in the same direction. Those three phasors cannot form the required closed equilateral triangle.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>For three windings spaced by <span class=\"fl-inline\">120^\\circ</span> electrically, the order in which their currents peak determines the sense of rotation. Exchanging any two phases reverses that order. Algebraically the resulting field angle changes from <span class=\"fl-inline\">\\omega t+\\theta_0</span> to <span class=\"fl-inline\">-\\omega t+\\theta_1</span>, with a possible change of initial angle.</p>",
+  "other": {
+   "A": "<p>Scaling all three balanced voltages equally keeps the order of their maxima. The rotating pattern can change strength without reversing direction.</p>",
+   "C": "<p>A common shift <span class=\"fl-inline\">\\delta</span> changes each angle from <span class=\"fl-inline\">\\omega t+\\phi_j</span> to <span class=\"fl-inline\">\\omega t+\\phi_j+\\delta</span>. The successive phase differences stay the same.</p>",
+   "D": "<p>That removes the field rather than reverses it.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>A field with <span class=\"fl-inline\">p</span> pole pairs advances one mechanical revolution in <span class=\"fl-inline\">p</span> electrical cycles. For frequency <span class=\"fl-inline\">f</span> in hertz, the synchronous speed in revolutions per minute is</p><span class=\"fl-display\">n_s=\\frac{60f}{p}=\\frac{120f}{P},</span><p>where <span class=\"fl-inline\">P=2p</span> is the total pole count. A four-pole machine at <span class=\"fl-inline\">60\\,\\mathrm{Hz}</span> has <span class=\"fl-inline\">n_s=1800\\,\\mathrm{rpm}</span>.</p>",
+  "other": {
+   "A": "<p>Speed and voltage are different quantities.</p>",
+   "C": "<p>An induction rotor ordinarily runs below it under motoring load.</p>",
+   "D": "<p>Carrier drift is unrelated to field rotation speed.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 21,
+  "why": "<p>At exact synchronism the fundamental field pattern is stationary in the rotor frame. In the ideal induction model it induces no sustained rotor current or torque. A loaded motor runs slightly slower, making the rotor see a changing flux at frequency <span class=\"fl-inline\">sf</span>, with slip <span class=\"fl-inline\">s&gt;0</span>.</p>",
+  "other": {
+   "A": "<p>Slip creates rather than eliminates induction.</p>",
+   "B": "<p>The stator field still rotates synchronously.</p>",
+   "D": "<p>Input energy comes from the electrical supply.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "D",
+  "page": 22,
+  "why": "<p>The difference <span class=\"fl-inline\">\\omega_s-\\omega_r</span> measures how fast the rotating field passes the rotor. Divide by the synchronous speed to obtain a dimensionless fractional lag.</p><span class=\"fl-display\">s=\\frac{\\omega_s-\\omega_r}{\\omega_s}.</span><p>At standstill <span class=\"fl-inline\">s=1</span> and at synchronism <span class=\"fl-inline\">s=0</span>. For a rotor at <span class=\"fl-inline\">1746\\,\\mathrm{rpm}</span> in an <span class=\"fl-inline\">1800\\,\\mathrm{rpm}</span> field, <span class=\"fl-inline\">s=0.03</span>.</p>",
+  "other": {
+   "A": "<p>This has speed units and is not dimensionless.</p>",
+   "B": "<p>This is a speed ratio, not fractional lag.</p>",
+   "C": "<p>This is the reciprocal of slip and diverges near synchronism.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 22,
+  "why": "<p>The changing pole flux induces a current in the shorted shading loop. Its field delays the flux in that part of the pole. The unshaded region reaches its peak first and the shaded region later, producing a sweep across the pole and a preferred starting direction.</p>",
+  "other": {
+   "A": "<p>Orientation to gravity is not the induction mechanism.</p>",
+   "B": "<p>Without spatial phase delay there is no preferred sweep direction.</p>",
+   "C": "<p>The basic device uses induced current and single-phase ac.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 22,
+  "why": "<p>The shading loop must carry substantial induced current to delay the local field. Its finite resistance dissipates <span class=\"fl-inline\">I_{\\rm rms}^2R</span> continuously, and the rotor has additional resistive losses. The weak rotating component limits the useful mechanical output for that input.</p>",
+  "other": {
+   "B": "<p>A varying magnetic field is essential.</p>",
+   "C": "<p>Finite resistance is central to its phase delay and heating.</p>",
+   "D": "<p>It is a motor, not an unloaded ideal transformer.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 23,
+  "why": "<p>At steady operation the input power splits into useful output and losses. Divide this balance by input power to obtain</p><span class=\"fl-display\">\\eta=\\frac{P_{\\rm out}}{P_{\\rm in}}=1-\\frac{P_{\\rm loss}}{P_{\\rm in}}.</span><p>For example, a motor delivering <span class=\"fl-inline\">80\\,\\mathrm W</span> from <span class=\"fl-inline\">100\\,\\mathrm W</span> has efficiency <span class=\"fl-inline\">0.80</span> and dissipates <span class=\"fl-inline\">20\\,\\mathrm W</span>.</p>",
+  "other": {
+   "A": "<p>Adding energy and power is dimensionally invalid.</p>",
+   "C": "<p>That is not bounded by one and is not the usual definition.</p>",
+   "D": "<p>That has inverse-current units, not efficiency.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 23,
+  "why": "<p>Multiply the fractional loss by the input power. At an input of <span class=\"fl-inline\">500\\,\\mathrm{MW}</span>, a loss of only one percent gives</p><span class=\"fl-display\">P_{\\rm loss}=0.01(500\\,\\mathrm{MW})=5\\,\\mathrm{MW}.</span><p>If dissipated thermally, this adds <span class=\"fl-inline\">5\\,\\mathrm{MJ}</span> of heat each second. A high efficiency can still require substantial heat removal.</p>",
+  "other": {
+   "B": "<p>They remain dimensionless; the absolute loss grows.</p>",
+   "C": "<p>Large losses make thermal design more demanding.</p>",
+   "D": "<p>A <span class=\"fl-inline\">500\\,\\mathrm{MW}</span> input with <span class=\"fl-inline\">99\\%</span> efficiency gives <span class=\"fl-inline\">495\\,\\mathrm{MW}</span> useful output plus <span class=\"fl-inline\">5\\,\\mathrm{MW}</span> loss. These powers still add to the full input.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 24,
+  "why": "<p>At fixed transmitted power <span class=\"fl-inline\">P</span> in the stated model, <span class=\"fl-inline\">I=P/V</span>. The line resistance carries that same current, so</p><span class=\"fl-display\">P_{\\rm loss}=I^2R=\\frac{P^2R}{V^2}.</span><p>Raising the transmission voltage by a factor of ten reduces the current tenfold and the loss a hundredfold.</p>",
+  "other": {
+   "A": "<p>That would be the loss only if current grew with voltage through a fixed resistance load rather than fixed transmitted power.</p>",
+   "B": "<p>Voltage choice changes current at fixed power.</p>",
+   "C": "<p>The current reduction is squared in resistive heating.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 24,
+  "why": "<p>The turns ratio changes the voltage at the supply frequency. Stepping up the voltage permits a smaller current for the same power, reducing <span class=\"fl-inline\">I^2R</span> loss on the long line. A second transformer can deliver the voltage required by the receiving equipment.</p>",
+  "other": {
+   "A": "<p>They conserve power ideally and lose some in reality.</p>",
+   "B": "<p>An ordinary transformer preserves supply frequency.</p>",
+   "C": "<p>Resistance remains; lower current reduces its loss.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 25,
+  "why": "<p>The volume passing each second is <span class=\"fl-inline\">Q</span>, so the mass flow rate is <span class=\"fl-inline\">\\dot m=\\rho Q</span>. Each kilogram descending through head <span class=\"fl-inline\">H</span> releases gravitational energy <span class=\"fl-inline\">gH</span>. Their product is the available power,</p><span class=\"fl-display\">P_{\\rm hyd}=\\dot m gH=\\rho gQH.</span><p>A turbine and generator with combined efficiency <span class=\"fl-inline\">\\eta</span> deliver <span class=\"fl-inline\">\\eta P_{\\rm hyd}</span> as useful electrical output.</p>",
+  "other": {
+   "A": "<p>More flow should increase, not reduce, available power.</p>",
+   "C": "<p>This omits density and has wrong dimensions.</p>",
+   "D": "<p>The dimensions and trends are wrong.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 25,
+  "why": "<p>Faraday's law relates flux change to emf for any candidate machine. The designer must still choose a core geometry, manage induced currents with laminations, provide insulation and remove losses as heat. The operating requirements determine these choices.</p>",
+  "other": {
+   "B": "<p>That is a fundamental force law.</p>",
+   "C": "<p>That is a fundamental electromagnetic relation.</p>",
+   "D": "<p>That is a general physical principle.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 26,
+  "why": "<p>Choose a positive traversal and its matching normal, then compute <span class=\"fl-inline\">\\mathcal E=-d\\lambda/dt</span>. Use the actual circuit to predict current and reaction force. Finally compare the input with useful output, losses and changes of stored energy over the same interval.</p>",
+  "other": {
+   "A": "<p>A sign is meaningless without orientation and a defined derivative.</p>",
+   "C": "<p>Losses determine temperature, efficiency, and often viability.</p>",
+   "D": "<p>Induction depends on change, geometry, circuit, and time.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "C",
+  "page": 26,
+  "why": "<p>The same flux rule explains induction in generators and transformers. Two machines with identical ideal voltage ratios can still have different resistance, leakage flux, operating temperatures and costs. Predicting performance requires the geometry, materials, controls and load in addition to the basic laws.</p>",
+  "other": {
+   "A": "<p>It applies established forces through detailed design.</p>",
+   "B": "<p>Large power makes even small fractional loss important.</p>",
+   "D": "<p>Design requires constraints and tradeoffs absent from the law alone.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 27,
+  "why": "<p><b>(a)</b> In a uniform field the total force on <span class=\"fl-inline\">N</span> identical closed turns is</p><span class=\"fl-display\">\\mathbf F=NI\\left(\\oint d\\boldsymbol\\ell\\right)\\times\\mathbf B=0.</span><p>The opposite sides can still feel forces on distinct lines. Although the forces cancel in the vector sum, their moments about the shaft can add to a couple.</p><p><b>(b)</b> Choose the normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> by the right-hand rule for the current. The moment is <span class=\"fl-inline\">\\boldsymbol\\mu=NIA\\hat{\\mathbf n}</span>. Its torque in the uniform field is</p><span class=\"fl-display\">\\boldsymbol\\tau=\\boldsymbol\\mu\\times\\mathbf B,\\qquad</span><span class=\"fl-display\">|\\boldsymbol\\tau|=NIAB\\sin\\theta.</span><p>Only the field component perpendicular to the normal contributes. The torque tends to align the moment with the field.</p><p><b>(c)</b> After a half-turn, an unchanged coil current would reverse the torque relative to continued rotation. A mechanical or electronic commutator reverses current at the appropriate angles so useful torque maintains one shaft direction.</p><p><b>(d)</b> At constant speed, with <span class=\"fl-inline\">V</span> the applied voltage and <span class=\"fl-inline\">\\tau_{\\rm shaft}</span> the useful output torque, the average power balance is</p><span class=\"fl-display\">VI=\\tau_{\\rm shaft}\\omega+I^2R+P_{\\rm other}.</span><p>Other losses include core heating and friction. In a simple fixed-field motor, rotation produces back emf <span class=\"fl-inline\">\\mathcal E_b=k\\omega</span>, so <span class=\"fl-inline\">I=(V-\\mathcal E_b)/R</span> in steady operation. Increasing speed reduces current. An added load can slow the rotor, lowering back emf and allowing greater current and torque.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Apply the wire-force law. Show translational cancellation. Explain how a couple survives.</li><li><b>Part (b), 3 points.</b> Form the moment including all turns. Give the vector torque. Identify the angle and magnitude.</li><li><b>Part (c), 3 points.</b> Explain the sign change without switching. Describe reversing the current. Connect timing to sustained torque.</li><li><b>Part (d), 3 points.</b> Balance input, output and losses. State how rotation produces an opposing emf. Predict the current and torque response to loading.</li></ul><h4>Alternative approach</h4><p>A segment-by-segment force derivation earns full credit if it reaches the dipole result and explains the couple.</p><h4>Common errors</h4><p>Use the normal angle in the sine law. Back emf accounts for conversion between electrical and mechanical power and cannot be added as an independent energy source.</p>"
+ },
+ "FRQ-02": {
+  "page": 28,
+  "why": "<p><b>(a)</b> Take positive current to give positive deflection. The magnetic torque <span class=\"fl-inline\">K_m I</span> balances the spring torque <span class=\"fl-inline\">-k_s\\theta</span> when their sum vanishes.</p><span class=\"fl-display\">K_m I-k_s\\theta=0,\\qquad\\theta=\\frac{K_m}{k_s}I.</span><p>A radial field keeps the coil moment nearly perpendicular to the field, giving <span class=\"fl-inline\">K_m\\simeq NAB</span>.</p><p><b>(b)</b> The angular sensitivity is <span class=\"fl-inline\">d\\theta/dI\\simeq NAB/k_s</span>. Increasing turns, area or field raises the torque per ampere. A softer spring gives a larger angle but can reduce the natural frequency. More turns may increase resistance and inertia, so heating and settling time constrain the design.</p><p><b>(c)</b> With moment of inertia <span class=\"fl-inline\">J</span> and viscous damping coefficient <span class=\"fl-inline\">b</span>, the movement obeys</p><span class=\"fl-display\">J\\ddot\\theta+b\\dot\\theta+k_s\\theta=K_m I.</span><p>Damping dissipates motion energy and reduces oscillation. Excess damping can slow the approach to equilibrium. Once both derivatives vanish, the damping term drops out and the same calibration holds.</p><p><b>(d)</b> Let the bare movement have resistance <span class=\"fl-inline\">R_m</span> and full-scale current <span class=\"fl-inline\">I_m</span>. A parallel shunt for an ammeter of range <span class=\"fl-inline\">I_{\\max}&gt;I_m</span> carries the remaining current at the same voltage, so</p><span class=\"fl-display\">R_{\\rm sh}=\\frac{I_mR_m}{I_{\\max}-I_m}.</span><p>A voltmeter of range <span class=\"fl-inline\">V_{\\max}</span> uses a series resistance <span class=\"fl-inline\">R_s=V_{\\max}/I_m-R_m</span>. The ammeter needs low total resistance and the voltmeter high input resistance to limit circuit loading.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Give the two torque laws. Balance their signs. Derive the current calibration.</li><li><b>Part (b), 3 points.</b> Relate sensitivity to magnetic geometry. Explain the spring dependence. Discuss a practical tradeoff.</li><li><b>Part (c), 3 points.</b> Describe a velocity-dependent damping model. Explain a transient effect. Show why its static contribution vanishes.</li><li><b>Part (d), 3 points.</b> Explain the parallel shunt. Explain the series multiplier. Relate both choices to current limits or circuit loading.</li></ul><h4>Alternative approach</h4><p>A rotational equation of motion with moment of inertia and damping is acceptable if its static limit is extracted.</p><h4>Common errors</h4><p>Damping is proportional to angular velocity in this model. The spring torque is proportional to position. Interchanging them predicts the wrong final reading.</p>"
+ },
+ "FRQ-03": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Take the rod along <span class=\"fl-inline\">y</span>, the rails along <span class=\"fl-inline\">x</span> and the uniform field along <span class=\"fl-inline\">+z</span>. For velocity <span class=\"fl-inline\">v\\hat{\\mathbf x}</span>, <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B=-vB\\hat{\\mathbf y}</span>. Choose the positive path down the rod along <span class=\"fl-inline\">-y</span>.</p><span class=\"fl-display\">\\mathcal E=\\int_{\\rm rod}(\\mathbf v\\times\\mathbf B)\\cdot d\\boldsymbol\\ell=B\\ell v.</span><p>The stationary rails make no motional contribution.</p><p><b>(b)</b> Neglect inductive transients. Then <span class=\"fl-inline\">I=B\\ell v/R</span>, and the downward positive current in the rod feels a force toward <span class=\"fl-inline\">-x</span>.</p><span class=\"fl-display\">F_x=-I\\ell B=-\\frac{B^2\\ell^2}{R}v.</span><p>The magnitude is proportional to speed. The negative sign expresses braking.</p><p><b>(c)</b> At constant speed, the applied force is <span class=\"fl-inline\">-F_x</span>. Its power is</p><span class=\"fl-display\">P_{\\rm in}=-F_xv=\\frac{B^2\\ell^2v^2}{R}</span><span class=\"fl-display\">=\\left(\\frac{B\\ell v}{R}\\right)^2R=I^2R.</span><p>The external agent supplies the heat dissipated in the circuit.</p><p><b>(d)</b> Replacing <span class=\"fl-inline\">v</span> by <span class=\"fl-inline\">-v</span> changes the signs of the emf, current and magnetic force. The force now opposes motion along negative <span class=\"fl-inline\">x</span>. The power <span class=\"fl-inline\">-F_xv</span> remains positive and unchanged for the same speed magnitude.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Declare the geometry and polarity. Apply the magnetic force per charge. Integrate along the rod.</li><li><b>Part (b), 3 points.</b> Find the current. Derive the force magnitude. Establish opposition to motion.</li><li><b>Part (c), 3 points.</b> Balance the mechanical force. Calculate applied power. Compare with Joule heating.</li><li><b>Part (d), 3 points.</b> Reverse the emf and current. Reverse the reaction force. Check the power sign.</li></ul><h4>Alternative approach</h4><p>A vector solution earns credit with any declared rail and field orientation.</p><h4>Common errors</h4><p>The magnetic field transmits force between mechanical and electrical parts. Without external work the rod would lose kinetic energy to resistance.</p>"
+ },
+ "FRQ-04": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Assume rigid rotation about an in-plane axis perpendicular to the field. Let the oriented normal turn through angle <span class=\"fl-inline\">\\theta(t)=\\omega t+\\phi_0</span> from the field direction. Each turn links <span class=\"fl-inline\">BA\\cos\\theta</span>, giving</p><span class=\"fl-display\">\\lambda(t)=NBA\\cos(\\omega t+\\phi_0).</span><p><b>(b)</b> The closed-loop emf is the negative rate of change of linkage.</p><span class=\"fl-display\">\\mathcal E(t)=-\\frac{d\\lambda}{dt}=NBA\\omega\\sin(\\omega t+\\phi_0).</span><p>It is a quarter cycle out of phase with the flux, vanishing at flux extrema and reaching maximum magnitude at zero crossings.</p><p><b>(c)</b> Slip rings keep each external terminal attached to the same coil end, so output alternates. A split-ring commutator reverses external attachment each half-cycle, producing pulsating unidirectional polarity.</p><p><b>(d)</b> For a resistive load the current follows the generated emf. The electromagnetic torque opposes rotation, with magnitude set by <span class=\"fl-inline\">|\\tau_{\\rm em}|\\omega=\\mathcal E I</span> in the lossless conversion model for <span class=\"fl-inline\">\\omega&gt;0</span>. Over a cycle at constant speed,</p><span class=\"fl-display\">\\langle P_{\\rm shaft}\\rangle=\\langle P_{\\rm load}\\rangle+\\langle P_{\\rm loss}\\rangle.</span><p>The prime mover must supply greater average torque when more real power is delivered to the load.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> State the rotation geometry. Project the area. Include all turns and the initial phase.</li><li><b>Part (b), 3 points.</b> Differentiate with the induction sign. Obtain the amplitude. Interpret the phase relation.</li><li><b>Part (c), 3 points.</b> Explain the continuous ring connections. Explain the commutator reversal. Compare the resulting terminal waveforms.</li><li><b>Part (d), 3 points.</b> Explain the reaction torque. Connect torque and mechanical power. Balance average power including losses.</li></ul><h4>Alternative approach</h4><p>Sine and cosine forms with a different time origin are equivalent.</p><h4>Common errors</h4><p>Flux and emf have different maxima. A split ring switches the external connections and leaves the basic alternating induction in the coil unchanged.</p>"
+ },
+ "FRQ-05": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Driving the first shaft changes the flux linked by its winding and generates a terminal emf. The connected circuit supplies current to the second winding, producing torque on its shaft. Interchanging which shaft receives mechanical input exchanges the motor and generator roles.</p><p><b>(b)</b> In steady lossless conversion the generator receives torque <span class=\"fl-inline\">\\tau_g</span> at speed <span class=\"fl-inline\">\\omega_g</span> and supplies current <span class=\"fl-inline\">I</span> at voltage <span class=\"fl-inline\">V</span>. The motor produces torque <span class=\"fl-inline\">\\tau_m</span> at speed <span class=\"fl-inline\">\\omega_m</span>.</p><span class=\"fl-display\">\\tau_g\\omega_g=VI=\\tau_m\\omega_m.</span><p>Here the connection is lossless too. Actual devices lose power in the windings, contacts, core and bearings.</p><p><b>(c)</b> At fixed generator speed, adding a resisting torque initially slows the motor. Its back emf decreases, allowing greater current through the finite total resistance <span class=\"fl-inline\">R</span>.</p><span class=\"fl-display\">I=\\frac{\\mathcal E_g-\\mathcal E_b}{R}.</span><p>More current gives more motor torque and an increased reaction torque at the generator. Its drive must supply more torque to maintain speed.</p><p><b>(d)</b> If the stage efficiencies are <span class=\"fl-inline\">\\eta_g</span> and <span class=\"fl-inline\">\\eta_m</span>, the final mechanical power is <span class=\"fl-inline\">\\eta_g\\eta_m P_{\\rm drive}</span>. Both efficiencies are below unity for real machines. Even at unity the generator reaction requires the same input power as the delivered output. Feeding the output back cannot sustain losses or leave surplus power.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the mechanical drive. Trace the induced current to the second machine. Explain the reverse experiment.</li><li><b>Part (b), 3 points.</b> Write the generator input and output. Write the motor input and output. Identify the shared electrical power and assumptions.</li><li><b>Part (c), 3 points.</b> Relate motor speed to back emf. Predict the current and motor torque changes. Explain the reaction at the generator.</li><li><b>Part (d), 3 points.</b> Track both efficiencies. Explain the reaction torque. Rule out surplus power even in the ideal limit.</li></ul><h4>Alternative approach</h4><p>A bond-graph or energy-flow diagram is acceptable if directions and losses are explicit.</p><h4>Common errors</h4><p>An open-circuit generator can produce a voltage while delivering no load power. Voltage measures energy per charge, so current is essential in the power comparison.</p>"
+ },
+ "FRQ-06": {
+  "page": 31,
+  "why": "<p><b>(a)</b> With only winding 1 excited, let <span class=\"fl-inline\">\\lambda_{2\\leftarrow1}</span> be the signed total flux linkage in winding 2. In a linear fixed geometry,</p><span class=\"fl-display\">M=\\frac{\\lambda_{2\\leftarrow1}}{I_1},\\qquad\\lambda_{2\\leftarrow1}=MI_1.</span><p>The sign uses the chosen winding orientations. A weber per ampere is a henry.</p><p><b>(b)</b> Apply Faraday's law to that linkage. With <span class=\"fl-inline\">M</span> constant,</p><span class=\"fl-display\">\\mathcal E_{2\\leftarrow1}=-\\frac{d(MI_1)}{dt}=-M\\frac{dI_1}{dt}.</span><p>If the coils move, there can also be a term <span class=\"fl-inline\">-I_1\\,dM/dt</span>.</p><p><b>(c)</b> Convert <span class=\"fl-inline\">15\\,\\mathrm{ms}</span> to <span class=\"fl-inline\">0.015\\,\\mathrm s</span>. For the stated decrease and <span class=\"fl-inline\">M&gt;0</span>,</p><span class=\"fl-display\">\\frac{\\Delta I_1}{\\Delta t}=\\frac{-3.0\\,\\mathrm A}{0.015\\,\\mathrm s}=-200\\,\\mathrm{A/s},</span><span class=\"fl-display\">\\overline{\\mathcal E}_2=-(0.12\\,\\mathrm H)(-200\\,\\mathrm{A/s})=24\\,\\mathrm V.</span><p>This is also the instantaneous value throughout the interval if the decrease is linear.</p><p><b>(d)</b> A load permits secondary current to flow. Its field changes the primary flux linkage. In a tightly coupled voltage-driven transformer the primary draws additional current to maintain the core flux. With a prescribed primary current instead, the required primary voltage changes. The source can deliver load power through electromagnetic coupling without a conducting link.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Isolate the primary contribution. Define mutual inductance. Specify linearity and winding orientation.</li><li><b>Part (b), 3 points.</b> Start from the linkage derivative. Keep the induction sign. Use the constant-geometry assumption.</li><li><b>Part (c), 3 points.</b> Convert the time interval. Calculate the signed average rate. Obtain the voltage magnitude.</li><li><b>Part (d), 3 points.</b> Connect the load to a secondary current. Explain its effect on the primary under a stated constraint. Describe the energy transfer.</li></ul><h4>Alternative approach</h4><p>Using rms sinusoidal phasor notation is acceptable if the time-domain meaning remains clear.</p><h4>Common errors</h4><p>The endpoints of a current ramp determine the average induced emf. Without the shape of the ramp they cannot fix every instantaneous value.</p>"
+ },
+ "FRQ-07": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Each turn links the same changing core flux <span class=\"fl-inline\">\\Phi</span>. The induced emf of winding <span class=\"fl-inline\">i</span> is <span class=\"fl-inline\">-N_i\\,d\\Phi/dt</span> for matched orientations. Taking rms voltage magnitudes for ideal windings gives</p><span class=\"fl-display\">\\frac{V_2}{V_1}=\\frac{N_2}{N_1}.</span><p><b>(b)</b> For a resistive load and negligible magnetizing current the input and output powers satisfy <span class=\"fl-inline\">V_1I_1=V_2I_2</span>. Substitute the voltage ratio to find the current magnitudes.</p><span class=\"fl-display\">\\frac{I_2}{I_1}=\\frac{V_1}{V_2}=\\frac{N_1}{N_2}.</span><p>The lower-voltage winding carries more current.</p><p><b>(c)</b> The turns ratio is a factor of 20 down in voltage. Apply Ohm's law on the secondary, then use the inverse turns ratio for the primary current.</p><span class=\"fl-display\">V_2=\\frac{2400}{20}\\,\\mathrm V=120\\,\\mathrm V,</span><span class=\"fl-display\">I_2=\\frac{120\\,\\mathrm V}{12\\,\\Omega}=10\\,\\mathrm A,\\qquad I_1=0.50\\,\\mathrm A.</span><p>The two powers agree at <span class=\"fl-inline\">1200\\,\\mathrm W</span>.</p><p><b>(d)</b> Winding resistance, leakage flux, magnetizing current, core hysteresis, eddy-current loss, saturation, parasitic capacitance, insulation limits, and heating can all matter.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Apply Faraday's law per turn. Use common flux. Obtain the voltage ratio.</li><li><b>Part (b), 3 points.</b> State the ideal power balance. Invert the voltage ratio. Interpret the current change.</li><li><b>Part (c), 3 points.</b> Compute secondary voltage. Find the load current. Obtain the primary current.</li><li><b>Part (d), 3 points.</b> Name two real departures from the ideal model. Name a third distinct effect. Name a fourth distinct effect.</li></ul><h4>Alternative approach</h4><p>A phasor treatment earns full credit if rms quantities are used consistently.</p><h4>Common errors</h4><p>The turns ratio transforms a voltage created by changing flux. A constant primary current cannot supply the assumed alternating secondary emf.</p>"
+ },
+ "FRQ-08": {
+  "page": 33,
+  "why": "<p><b>(a)</b> The self-flux linkage is <span class=\"fl-inline\">\\lambda=LI</span> for constant inductance. The induced emf is</p><span class=\"fl-display\">\\mathcal E_L=-\\frac{d\\lambda}{dt}=-L\\frac{dI}{dt}.</span><p>During a rise its polarity opposes the applied drive, hence the name back emf. The passive terminal drop <span class=\"fl-inline\">v_L</span> has the opposite sign.</p><p><b>(b)</b> Kirchhoff's loop balance gives <span class=\"fl-inline\">L\\,dI/dt+RI=V</span>. The difference from the final current decays according to</p><span class=\"fl-display\">\\frac{d}{dt}(I-V/R)=-\\frac RL(I-V/R).</span><p>With <span class=\"fl-inline\">I(0)=0</span>, this gives</p><span class=\"fl-display\">I(t)=\\frac VR(1-e^{-t/\\tau}),\\qquad \\tau=\\frac LR.</span><p><b>(c)</b> Differentiate the current to get <span class=\"fl-inline\">\\dot I=(V/L)e^{-t/\\tau}</span> and <span class=\"fl-inline\">v_L=V e^{-t/\\tau}</span>. Thus at switch-on and in steady operation, respectively,</p><span class=\"fl-display\">(I,v_L,\\dot I)_{0^+}=(0,V,V/L),</span><span class=\"fl-display\">(I,v_L,\\dot I)_\\infty=(V/R,0,0).</span><p>The initial current is continuous under a finite applied voltage.</p><p><b>(d)</b> Multiply the loop equation by <span class=\"fl-inline\">I</span>.</p><span class=\"fl-display\">VI=I^2R+\\frac{d}{dt}\\left(\\frac12 LI^2\\right).</span><p>The resistor heats while field energy grows. After the transient the stored energy is <span class=\"fl-inline\">L(V/R)^2/2</span> and all continuing source power <span class=\"fl-inline\">V^2/R</span> becomes heat.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Differentiate linkage. Give the induced polarity. Interpret the opposition to a rise.</li><li><b>Part (b), 3 points.</b> Set up the loop equation. Obtain the exponential time scale. Fix the solution from the initial condition.</li><li><b>Part (c), 3 points.</b> Give the two current limits. Give the two voltage limits. Give the corresponding slopes.</li><li><b>Part (d), 3 points.</b> State the power split. Identify the stored energy. Explain the long-time energy flow.</li></ul><h4>Alternative approach</h4><p>Laplace-transform or integrating-factor solutions are equivalent.</p><h4>Common errors</h4><p>Interchanging <span class=\"fl-inline\">L/R</span> and <span class=\"fl-inline\">R/L</span> confuses a time with a rate. At switch-on a finite voltage produces a finite slope and no instantaneous jump of current.</p>"
+ },
+ "FRQ-09": {
+  "page": 34,
+  "why": "<p><b>(a)</b> For a linear inductor in the passive convention, <span class=\"fl-inline\">v_L=L\\,dI/dt</span>. Bringing a positive current <span class=\"fl-inline\">I_0</span> to zero requires a definite signed voltage integral,</p><span class=\"fl-display\">\\int_0^{\\Delta t}v_L\\,dt=L(0-I_0)=-LI_0.</span><p>Shortening the interval increases the required voltage magnitude. An instantaneous current jump would require a voltage impulse in this model.</p><p><b>(b)</b> The average inductor voltage and initial field energy satisfy</p><span class=\"fl-display\">|\\bar v_L|=\\frac{LI_0}{\\Delta t},\\qquad U_0=\\frac12 LI_0^2.</span><p>This voltage is a scale for a monotonic ramp. The peak across the switch depends on circuit connections, supply voltage and parasitic elements. Increasing the rate of interruption changes the voltage scale without changing the initial field energy.</p><p><b>(c)</b> A freewheeling diode provides a path for the existing current at a small reverse voltage across the winding. A higher voltage clamp can shorten release time. Ignoring winding resistance and using a constant reverse inductor voltage magnitude <span class=\"fl-inline\">V_c</span> gives</p><span class=\"fl-display\">t_{\\rm decay}\\simeq LI_0/V_c.</span><p>A discharge resistor instead gives an exponential decay with time scale <span class=\"fl-inline\">L/R_{\\rm total}</span>. Faster release can increase peak power in the absorbing element. Check polarity and whether normal operation requires both current directions.</p><p><b>(d)</b> Compare worst-case voltage including supply and overshoot with switch, clamp and insulation limits. Separately compare initial current and the absorbed energy per event <span class=\"fl-inline\">\\int v_{\\rm clamp}i_{\\rm clamp}\\,dt</span> with the component's pulse limits for the actual waveform. At repetition rate <span class=\"fl-inline\">f</span> the average heat load from identical pulses is <span class=\"fl-inline\">fE_{\\rm pulse}</span>. Check temperature rise and cooling between events as well as fault conditions.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Give the inductor law. Relate voltage integral to current change. Explain the short-time limit.</li><li><b>Part (b), 3 points.</b> Calculate the voltage scale. Calculate stored energy. Distinguish average inductor voltage from peak switch stress.</li><li><b>Part (c), 3 points.</b> Describe continued current through the diode. Relate clamp voltage or resistance to the decay. Identify the stress or polarity tradeoff.</li><li><b>Part (d), 3 points.</b> Check peak electrical stress. Check pulse energy and current. Check repeated operation against thermal limits.</li></ul><h4>Alternative approach</h4><p>A snubber, transient suppressor, regenerative converter, or lamp path is acceptable if its energy route is explained.</p><h4>Common errors</h4><p>A voltage limit alone says little about how much energy a component can absorb. The magnetic energy must reach a storage or dissipation path, which can include the winding and other circuit elements.</p>"
+ },
+ "FRQ-10": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Model the closed ring at fixed height <span class=\"fl-inline\">z</span> during one cycle as a secondary of resistance <span class=\"fl-inline\">R</span> and self-inductance <span class=\"fl-inline\">L</span>. Orient it so that mutual inductance <span class=\"fl-inline\">M(z)&gt;0</span>. Faraday's law gives</p><span class=\"fl-display\">L\\frac{dI_r}{dt}+RI_r=-M\\frac{dI_c}{dt}.</span><p>The minus sign opposes the applied flux change. Resistance and inductance determine the phase of the resulting current.</p><p><b>(b)</b> Take <span class=\"fl-inline\">z</span> positive upward, away from the coil. For a sinusoidal current with time dependence <span class=\"fl-inline\">e^{i\\omega t}</span>,</p><span class=\"fl-display\">\\frac{\\tilde I_r}{\\tilde I_c}=\\frac{-i\\omega M}{R+i\\omega L}.</span><p>Its real part is negative for positive <span class=\"fl-inline\">M,L</span>, giving <span class=\"fl-inline\">\\langle I_c I_r\\rangle&lt;0</span>. Where coupling decreases upward,</p><span class=\"fl-display\">\\langle F_z\\rangle=M'(z)\\langle I_cI_r\\rangle&gt;0.</span><p>There is no such translational force for position-independent coupling. A uniform field gives zero net force on a closed current loop.</p><p><b>(c)</b> A radial cut breaks the main current loop and strongly suppresses lift. At fixed drive current, frequency and height the magnitude of the negative real part in part (b) is <span class=\"fl-inline\">\\omega^2ML/(R^2+\\omega^2L^2)</span>. A larger resistance reduces it. Ordinary metal rings generally become more resistive as they heat, so lift can decrease during repeated trials.</p><p><b>(d)</b> Record coil voltage and current, ring current or a magnetic proxy, position, force and temperature. Check their phases first at fixed height. During launch compare <span class=\"fl-inline\">\\int V_c I_c\\,dt</span> with the sum of coil and ring heating, changes of field energy, kinetic energy and gravitational energy <span class=\"fl-inline\">mg\\Delta z</span>. Include core and other losses within measurement uncertainty.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the linked flux. Apply the induction sign. Account for resistance and self-inductance.</li><li><b>Part (b), 3 points.</b> Require a gradient in the coupling. Determine the relevant current phase or sign. Infer an upward mean force.</li><li><b>Part (c), 3 points.</b> Predict the cut-ring result. Explain the resistance dependence. Connect heating to the force.</li><li><b>Part (d), 3 points.</b> Measure a phase-sensitive electrical quantity. Test the mechanical force or motion. Compare energy input, storage and losses over a common interval.</li></ul><h4>Alternative approach</h4><p>A mutual-inductance model with position-dependent <i>M</i> earns full credit if it predicts force and phase consistently.</p><h4>Common errors</h4><p>A current exactly in quadrature would give zero mean product for sinusoidal signals. The sign of the instantaneous induced emf alone cannot predict time-averaged lift.</p>"
+ },
+ "FRQ-11": {
+  "page": 36,
+  "why": "<p><b>(a)</b> A moving material loop in the plate can enclose changing flux even in a static nonuniform field. The motional force per charge <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> drives charges differently in different regions. Redistribution at the edges helps close current paths within the conductor. The resulting eddy currents experience magnetic forces opposing the motion.</p><p><b>(b)</b> With <span class=\"fl-inline\">\\gamma&gt;0</span> and no other force along the direction of travel,</p><span class=\"fl-display\">\\frac{dK}{dt}=Fv=-\\gamma v^2,\\qquad m\\frac{dv}{dt}=-\\gamma v.</span><p>Thus the positive rate of energy loss is <span class=\"fl-inline\">\\gamma v^2</span>, mainly Joule heating. Integrating the velocity equation for constant <span class=\"fl-inline\">\\gamma</span> gives</p><span class=\"fl-display\">v(t)=v_0e^{-\\gamma t/m}.</span><p>The decay time is <span class=\"fl-inline\">m/\\gamma</span>.</p><p><b>(c)</b> Slots interrupt broad loops, reduce enclosed flux, narrow conducting paths, and raise effective resistance. Current magnitude and opposing magnetic force therefore fall.</p><p><b>(d)</b> Measure the steady force required to maintain several low speeds in both directions at fixed gap and plate temperature. Subtract a zero-field baseline. Fit <span class=\"fl-inline\">F_{\\rm brake}</span> versus <span class=\"fl-inline\">v</span> and test for slope <span class=\"fl-inline\">-\\gamma</span> and a near-zero intercept. As speed increases, compare the field-transit time with the electrical relaxation time <span class=\"fl-inline\">L/R</span> of a typical current path. Inductive lag can invalidate the resistive approximation. Monitor heating, skin effect and changes of the field profile too.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify changing flux along a moving path. Explain the motional drive. Account for closed currents and boundaries.</li><li><b>Part (b), 3 points.</b> Distinguish mechanical power from positive power loss. Apply Newton's law. Solve for the speed scale and time dependence.</li><li><b>Part (c), 3 points.</b> Explain interruption of large paths. Describe the change in linked flux or resistance. Predict the braking change.</li><li><b>Part (d), 3 points.</b> Specify controls and baseline. Test the low-speed law quantitatively. Identify a mechanism and scale for deviations.</li></ul><h4>Alternative approach</h4><p>A pendulum-amplitude decay analysis is acceptable if it connects loss per cycle to eddy heating.</p><h4>Common errors</h4><p>A static magnetic field in the laboratory can give nonzero motional emf. In a localized field the drag coefficient can also vary with position, in which case one exponential need not fit the entire trajectory.</p>"
+ },
+ "FRQ-12": {
+  "page": 37,
+  "why": "<p><b>(a)</b> For a rigid loop with constant self-inductance <span class=\"fl-inline\">L</span> and external flux <span class=\"fl-inline\">\\Phi_{\\rm ext}</span>, the circuit equation is</p><span class=\"fl-display\">L\\dot I+RI=-\\dot\\Phi_{\\rm ext}.</span><p>At zero resistance this gives</p><span class=\"fl-display\">\\frac{d}{dt}(LI+\\Phi_{\\rm ext})=0.</span><p>The induced self-flux change cancels the applied flux change. The conserved total linkage is set by the initial state and may be nonzero.</p><p><b>(b)</b> Start with zero flux and approach the loop with a magnet. For <span class=\"fl-inline\">L&gt;0</span> the resulting <span class=\"fl-inline\">I=-\\Phi_{\\rm ext}/L</span> creates a field opposing the increase. In a suitable gradient the interaction produces repulsion. A vertical force <span class=\"fl-inline\">F_z=mg</span> can balance weight. Stable levitation additionally requires restoring forces against allowed displacements.</p><p><b>(c)</b> Once the external flux stops changing, a loop with <span class=\"fl-inline\">R&gt;0</span> obeys</p><span class=\"fl-display\">I(t)=I(t_0)e^{-(t-t_0)R/L}.</span><p>The current loses energy through Joule heating and its screening field fades. In the <span class=\"fl-inline\">R=0</span> limit the same equation preserves the current.</p><p><b>(d)</b> Flux preservation alone cannot explain the Meissner effect, in which a superconductor in its equilibrium Meissner state excludes magnetic field from its bulk. A real material also has limits set by temperature, field and current. In type-II materials, vortices and pinning can produce trapped flux and a history-dependent response.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Include induction and self-linkage. Set resistance to zero. Interpret the conserved quantity and its initial value.</li><li><b>Part (b), 3 points.</b> State the initial condition. Relate the induced magnetic response to repulsion. Explain force balance and its limits.</li><li><b>Part (c), 3 points.</b> Obtain the decay scale. Relate field penetration to dissipation. Contrast persistence for an ideal closed loop.</li><li><b>Part (d), 3 points.</b> Identify equilibrium flux expulsion. Give a second distinct physical feature. Explain a consequence beyond ideal current persistence.</li></ul><h4>Alternative approach</h4><p>A field-diffusion description is acceptable for the normal conductor if it clearly distinguishes finite and zero resistance.</p><h4>Common errors</h4><p>Zero resistance does not imply that all initial flux vanishes. A force equal to weight establishes vertical balance without establishing stability against all perturbations.</p>"
+ },
+ "FRQ-13": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Let <span class=\"fl-inline\">\\alpha_j=2\\pi j/3</span> for <span class=\"fl-inline\">j=0,1,2</span>. Equal peak currents <span class=\"fl-inline\">I_0</span> at angular frequency <span class=\"fl-inline\">\\omega</span> can be written as</p><span class=\"fl-display\">I_a=I_0\\cos\\omega t,</span><span class=\"fl-display\">I_b=I_0\\cos(\\omega t-2\\pi/3),</span><span class=\"fl-display\">I_c=I_0\\cos(\\omega t-4\\pi/3).</span><p>The scalar sum vanishes at every instant because the three phase vectors form a closed triangle.</p><p><b>(b)</b> Represent the three winding axes by complex unit vectors <span class=\"fl-inline\">e^{i\\alpha_j}</span> in an electrical-angle plane. Let <span class=\"fl-inline\">B_0</span> be the peak field of one winding. In the ideal fundamental mode their vector sum is</p><span class=\"fl-display\">B_x+iB_y=B_0\\sum_j e^{i\\alpha_j}\\cos(\\omega t-\\alpha_j)</span><span class=\"fl-display\">=\\frac{3B_0}{2}e^{i\\omega t}.</span><p>Expanding the cosine leaves a forward term and a backward term proportional to <span class=\"fl-inline\">\\sum_j e^{2i\\alpha_j}=0</span>. Thus the field magnitude is constant even though each current oscillates.</p><p><b>(c)</b> Interchanging phases <span class=\"fl-inline\">b</span> and <span class=\"fl-inline\">c</span> replaces the sum by <span class=\"fl-inline\">(3B_0/2)e^{-i\\omega t}</span>, reversing rotation. Any single pair exchange reverses the sequence, possibly with a different initial angle. With <span class=\"fl-inline\">p</span> pole pairs, <span class=\"fl-inline\">p</span> electrical cycles correspond to one mechanical turn.</p><span class=\"fl-display\">n_s=\\frac fp\\ \\mathrm{rev/s}=\\frac{60f}{p}\\ \\mathrm{rpm}.</span><p><b>(d)</b> A single stationary alternating field can be decomposed into equal counter-rotating components. At standstill the simplest symmetric rotor then has no preferred direction. The balanced three-phase field provides a definite starting direction without mechanical commutation. Its nearly constant magnitude also permits smoother torque and power transfer.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use a common amplitude. Use a common frequency. Set a balanced sequence of phase offsets.</li><li><b>Part (b), 3 points.</b> Attach each current to its spatial axis. Explain cancellation of one rotating component. Identify the remaining constant-amplitude rotation.</li><li><b>Part (c), 3 points.</b> Reverse the phase sequence. Relate electrical cycles to mechanical turns. Give the speed with explicit units.</li><li><b>Part (d), 3 points.</b> Describe a limitation of a pulsating field. Explain the starting advantage. Give a second benefit of balanced operation.</li></ul><h4>Alternative approach</h4><p>A complex-phasor vector derivation earns full credit.</p><h4>Common errors</h4><p>The current sum is a scalar. The field sum is a vector in space. A zero current sum does not imply zero resultant field.</p>"
+ },
+ "FRQ-14": {
+  "page": 39,
+  "why": "<p><b>(a)</b> <span class=\"fl-inline\">\\omega_s</span> is the mechanical angular speed of the rotating stator field and <span class=\"fl-inline\">\\omega_r</span> is the rotor's mechanical angular speed. For <span class=\"fl-inline\">\\omega_s&gt;0</span> the fractional lag is</p><span class=\"fl-display\">s=\\frac{\\omega_s-\\omega_r}{\\omega_s}.</span><p>The same ratio holds using both speeds in rpm. At rest <span class=\"fl-inline\">s=1</span> and at synchronism <span class=\"fl-inline\">s=0</span>.</p><p><b>(b)</b> At <span class=\"fl-inline\">\\omega_r=\\omega_s</span> the fundamental flux pattern is stationary in the rotor frame. A passive resistive rotor has no induced emf from that pattern. After transient currents decay there is no rotor current available to produce a sustained induction torque.</p><p><b>(c)</b> The field advances <span class=\"fl-inline\">90\\,\\mathrm{rpm}</span> relative to the rotor. Divide by the field speed, then multiply the supply frequency by that fraction.</p><span class=\"fl-display\">s=\\frac{1800-1710}{1800}=0.050=5.0\\%,</span><span class=\"fl-display\">f_r=sf=(0.050)(60\\,\\mathrm{Hz})=3.0\\,\\mathrm{Hz}.</span><p>As a check, the machine has two pole pairs. A relative speed of <span class=\"fl-inline\">1.5</span> revolutions per second gives three electrical cycles per second.</p><p><b>(d)</b> Added load initially slows the rotor, increasing slip and relative flux change. Rotor emf and current rise, producing greater torque until a new equilibrium is reached or the motor passes its stable torque range.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define synchronous speed. Define rotor speed. Form the dimensionless slip.</li><li><b>Part (b), 3 points.</b> Describe the pattern in the rotor frame. Determine the induced emf and steady current. Infer the torque.</li><li><b>Part (c), 3 points.</b> Find the relative speed. Calculate the slip. Convert to rotor electrical frequency.</li><li><b>Part (d), 3 points.</b> Predict the initial speed change. Connect slip to induced current. Describe the torque response and operating limit.</li></ul><h4>Alternative approach</h4><p>Angular speed or rpm may be used consistently.</p><h4>Common errors</h4><p>The <span class=\"fl-inline\">90\\,\\mathrm{rpm}</span> difference is a mechanical speed. To convert it to electrical cycles per second, account for the number of pole pairs.</p>"
+ },
+ "FRQ-15": {
+  "page": 39,
+  "why": "<p><b>(a)</b> A sinusoidal field along one axis can be represented as the sum of two fields rotating at equal speeds in opposite directions.</p><span class=\"fl-display\">B_0\\cos(\\omega t)\\,\\hat{\\mathbf x}</span><span class=\"fl-display\">=\\frac{B_0}{2}(\\hat{\\mathbf e}_++\\hat{\\mathbf e}_-),</span><p>where <span class=\"fl-inline\">\\hat{\\mathbf e}_\\pm=\\hat{\\mathbf x}\\cos\\omega t\\pm\\hat{\\mathbf y}\\sin\\omega t</span>. At rest a symmetric rotor responds equally to these components, so the starting torques cancel.</p><p><b>(b)</b> A shorted conducting turn surrounds only part of the pole. The changing flux induces emf <span class=\"fl-inline\">-d\\Phi/dt</span> there. Its current resists the increase of flux during one part of the cycle and sustains flux as it falls. The shaded part consequently peaks later than the unshaded part.</p><p><b>(c)</b> Because the two flux contributions peak at different times and places, the field pattern sweeps from unshaded to shaded. This moving pattern induces rotor currents. Their magnetic interaction gives a net starting torque in the direction of the sweep.</p><p><b>(d)</b> The shading turn dissipates <span class=\"fl-inline\">I_{\\rm rms}^2R</span> and the rotor also heats. The weak rotating component gives modest torque. The simple, rugged construction can justify these losses in a small self-starting fan where low cost matters more than high starting torque or maximum efficiency.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Describe the stationary alternating field. Explain the symmetry of opposite senses. Obtain zero net starting torque.</li><li><b>Part (b), 3 points.</b> Locate the shorted loop. Explain induction and opposition to change. Predict which flux lags.</li><li><b>Part (c), 3 points.</b> Combine spatial separation and phase delay. Identify the sweep direction. Relate rotor induction to torque.</li><li><b>Part (d), 3 points.</b> Explain a loss. Identify a performance limitation. Connect the construction to a suitable use.</li></ul><h4>Alternative approach</h4><p>A two-axis phasor explanation is acceptable if it produces the correct sweep direction.</p><h4>Common errors</h4><p>A perfect single-axis oscillation selects no direction. The shading turn breaks that symmetry through a local time delay, not a change in supply frequency.</p>"
+ },
+ "FRQ-16": {
+  "page": 40,
+  "why": "<p><b>(a)</b> At unity power factor the receiving-end power is <span class=\"fl-inline\">P=VI</span> using rms quantities. The same current <span class=\"fl-inline\">I=P/V</span> flows through the full line resistance, so</p><span class=\"fl-display\">P_{\\rm loss}=I^2R=\\frac{P^2R}{V^2}.</span><p>The source must supply both delivered power and line heating in this resistive model.</p><p><b>(b)</b> For <span class=\"fl-inline\">V'=kV</span> at fixed <span class=\"fl-inline\">P</span> and <span class=\"fl-inline\">R</span>, the current becomes <span class=\"fl-inline\">I'=I/k</span>. Therefore</p><span class=\"fl-display\">\\frac{P'_{\\rm loss}}{P_{\\rm loss}}=\\frac{(I/k)^2R}{I^2R}=\\frac1{k^2}.</span><p>A tenfold voltage increase leaves one percent of the original loss.</p><p><b>(c)</b> At <span class=\"fl-inline\">20\\,\\mathrm{kV}</span> the line current is <span class=\"fl-inline\">10^7/(2.0\\times10^4)=500\\,\\mathrm A</span>. At <span class=\"fl-inline\">200\\,\\mathrm{kV}</span> it falls to <span class=\"fl-inline\">50\\,\\mathrm A</span>.</p><span class=\"fl-display\">(500\\,\\mathrm A)^2(2.0\\,\\Omega)=0.50\\,\\mathrm{MW},</span><span class=\"fl-display\">(50\\,\\mathrm A)^2(2.0\\,\\Omega)=5.0\\,\\mathrm{kW}.</span><p>Converting the first result to <span class=\"fl-inline\">500\\,\\mathrm{kW}</span> confirms the factor of 100.</p><p><b>(d)</b> Insulation thickness, conductor spacing, corona, arcing, switchgear ratings, tower clearance, transformer insulation, safety, electromagnetic interference, and cost impose limits.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> State the power and voltage convention. Determine the line current. Calculate the resistive loss.</li><li><b>Part (b), 3 points.</b> Keep real power and resistance fixed. Find the current ratio. Square it for the loss ratio.</li><li><b>Part (c), 3 points.</b> Compute both currents. Obtain the two losses in consistent units. Verify the numerical ratio.</li><li><b>Part (d), 3 points.</b> Give two distinct physical or equipment limits. Identify a third constraint. Identify a fourth independent constraint.</li></ul><h4>Alternative approach</h4><p>With a specified power factor <span class=\"fl-inline\">\\cos\\varphi</span>, substitute <span class=\"fl-inline\">I=P/(V\\cos\\varphi)</span> in the single-phase result. A balanced three-phase derivation must distinguish line voltage, phase current and resistance per conductor.</p><h4>Common errors</h4><p>Comparing <span class=\"fl-inline\">0.50</span> with <span class=\"fl-inline\">5.0</span> without accounting for the different power units reverses the conclusion. The loss fraction of delivered power is different from the loss fraction of input power.</p>"
+ },
+ "FRQ-17": {
+  "page": 41,
+  "why": "<p><b>(a)</b> A volume <span class=\"fl-inline\">Q\\,dt</span> of water has mass <span class=\"fl-inline\">\\rho Q\\,dt</span>. As it descends through available head <span class=\"fl-inline\">H</span>, its gravitational energy decreases by <span class=\"fl-inline\">\\rho Q\\,dt\\,gH</span>. Divide by <span class=\"fl-inline\">dt</span> to obtain</p><span class=\"fl-display\">P_h=\\rho gQH.</span><p>The product of mass per second and joules per kilogram is power.</p><p><b>(b)</b> Each component takes the previous component's output as its input. The turbine gives <span class=\"fl-inline\">P_t=\\eta_tP_h</span>, the generator gives <span class=\"fl-inline\">P_g=\\eta_gP_t</span>, and the transformer delivers</p><span class=\"fl-display\">P_{\\rm grid}=\\eta_x\\eta_g\\eta_t\\rho gQH.</span><p>Use efficiencies measured at compatible operating points.</p><p><b>(c)</b> Use <span class=\"fl-inline\">Q=80\\,\\mathrm{m^3/s}</span> and <span class=\"fl-inline\">H=120\\,\\mathrm m</span> with the given density and gravity.</p><span class=\"fl-display\">P_h=(1000)(9.81)(80)(120)\\,\\mathrm W</span><span class=\"fl-display\">=94.176\\,\\mathrm{MW}.</span><p>Multiply the fractional efficiencies before rounding.</p><span class=\"fl-display\">\\eta=(0.92)(0.97)(0.99)=0.883476,</span><span class=\"fl-display\">P_{\\rm grid}=(0.883476)(94.176\\,\\mathrm{MW})</span><span class=\"fl-display\">\\simeq83.2\\,\\mathrm{MW}.</span><p>The difference of about <span class=\"fl-inline\">11.0\\,\\mathrm{MW}</span> accounts for losses in the modeled stages.</p><p><b>(d)</b> Hydraulic friction can reduce the usable head and cavitation constrains turbine operation. Shaft bearings and windage dissipate mechanical power. Generator winding resistance and magnetic losses produce heat. Transformer windings and core also require cooling. Flow restrictions, insulation, fault protection and demand can constrain the operating point.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Convert volume flow to mass flow. Give energy per unit mass. Form the available power with units.</li><li><b>Part (b), 3 points.</b> Apply the turbine efficiency. Apply the generator efficiency. Apply the transformer efficiency to the remaining power.</li><li><b>Part (c), 3 points.</b> Compute hydraulic power. Find the combined efficiency. Evaluate the grid-side output.</li><li><b>Part (d), 3 points.</b> Identify a hydraulic or turbine effect. Identify mechanical and generator losses. Identify a transformer or grid constraint.</li></ul><h4>Alternative approach</h4><p>Equivalently, calculate the power lost at each stage as its input times <span class=\"fl-inline\">1-\\eta_i</span> and subtract in sequence. The stage losses must sum to the difference between hydraulic and grid power.</p><h4>Common errors</h4><p>Each efficiency applies to its own input. Adding percentages, deducting pipe losses twice when using net head, or confusing volume with mass flow changes the result.</p>"
+ },
+ "FRQ-18": {
+  "page": 42,
+  "why": "<p><b>(a)</b> The useful fraction is <span class=\"fl-inline\">\\eta=0.992</span> and the loss fraction is <span class=\"fl-inline\">1-\\eta=0.008</span>. Apply both to the input.</p><span class=\"fl-display\">P_{\\rm out}=0.992(100\\,\\mathrm{MW})=99.2\\,\\mathrm{MW},</span><span class=\"fl-display\">P_{\\rm loss}=0.008(100\\,\\mathrm{MW})=0.8\\,\\mathrm{MW}.</span><p>The two powers sum to the original <span class=\"fl-inline\">100\\,\\mathrm{MW}</span>.</p><p><b>(b)</b> A loss of <span class=\"fl-inline\">0.8\\,\\mathrm{MW}</span> represents <span class=\"fl-inline\">800\\,\\mathrm{kJ}</span> each second. Where this becomes heat, a simple steady thermal model gives <span class=\"fl-inline\">\\Delta T\\simeq R_{\\rm th}P_{\\rm heat}</span>. The temperature rise depends on the absolute heating rate and how readily cooling transfers that energy to the surroundings.</p><p><b>(c)</b> Estimate winding losses with measured rms currents and effective winding resistances at operating temperature. Estimate core loss from a no-load power test corrected for winding and other losses. Estimate dielectric loss from insulation capacitance and loss tangent at the operating frequency. Meter fans and pumps separately if included in the system boundary. Use a thermal balance or the residual of the measured power balance to check for stray losses and measurement error.</p><p><b>(d)</b> Thicker conductors reduce copper loss but add material and size. More core area lowers flux density but increases mass. Faster cooling consumes auxiliary power and may add noise or maintenance. Higher voltage reduces line current but increases insulation requirements.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Convert efficiency to a fraction. Compute output. Compute and verify loss.</li><li><b>Part (b), 3 points.</b> Convert power to energy per time. Connect watts to temperature rise. Explain the role of cooling.</li><li><b>Part (c), 3 points.</b> Pair two losses with appropriate measurements. Give a third distinct loss and measurement. Give a fourth pair without double counting.</li><li><b>Part (d), 3 points.</b> Identify a design change. Explain the loss reduction. Describe the resulting constraint or cost.</li></ul><h4>Alternative approach</h4><p>A generator or motor loss inventory is acceptable if input and output boundaries are explicit.</p><h4>Common errors</h4><p>Define whether the efficiency includes auxiliaries. If they already appear in the measured input and total loss, adding their power again overstates the loss.</p>"
+ },
+ "FRQ-19": {
+  "page": 43,
+  "why": "<p><b>(a)</b> A motor converts electrical input into shaft work by magnetic torque. A generator takes shaft work and supplies electrical power by motional induction. A transformer uses changing magnetic linkage to transfer AC power between windings. An eddy-current brake converts mechanical work mainly into resistive heat through currents induced in a conductor.</p><p><b>(b)</b> A motor's back emf opposes the drive during motoring. A loaded generator develops torque opposing the prime mover. A transformer secondary produces a magnetizing effect that opposes the attempted flux change, so the primary draws additional load current. Brake currents produce a force against motion. Each reaction links an input to an output, even in an ideal lossless conversion where applicable.</p><p><b>(c)</b> A larger motor winding cross section reduces resistance and <span class=\"fl-inline\">I^2R</span> loss at fixed current. Generator core laminations restrict eddy currents. In a transformer, core material and operating flux density affect hysteresis loss. Winding placement also affects leakage and voltage regulation. For a brake, Joule heating is the intended energy conversion, so cooling and duty cycle limit the temperature rise.</p><p><b>(d)</b> Power level, speed, voltage, frequency, torque, size, weight, cost, noise, efficiency, service life, environment, and fault requirements differ. Optimization needs a specified objective and constraints in addition to Maxwell's laws.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Give both directions of electromechanical conversion. Explain transformer coupling. Identify the brake's energy destination.</li><li><b>Part (b), 3 points.</b> Identify motor and generator reactions. Describe the transformer response. Predict the brake force sign.</li><li><b>Part (c), 3 points.</b> Give a motor and generator loss with controls. Give a transformer loss and control. Explain heat management in the brake.</li><li><b>Part (d), 3 points.</b> Identify competing objectives. Tie them to physical or material constraints. Explain why the preferred solution depends on application.</li></ul><h4>Alternative approach</h4><p>A well-labeled comparison table earns full credit.</p><h4>Common errors</h4><p>A back emf or reaction torque can transfer power without dissipating it. Leakage inductance can store and return energy. Treat heating separately from reactive effects.</p>"
+ },
+ "FRQ-20": {
+  "page": 44,
+  "why": "<p><b>(a)</b> <b>1.</b> Choose an oriented material loop and its positive normal by the right-hand rule. <b>2.</b> Find the signed applied flux through the loop. <b>3.</b> Determine its time derivative including any motion. <b>4.</b> Use <span class=\"fl-inline\">\\mathcal E=-d\\Phi/dt</span> for the induced polarity. <b>5.</b> Infer current from the circuit equation and initial state, then check its field with the right-hand rule. <b>6.</b> Compute the magnetic force and check its effect on the motion or drive.</p><p><b>(b)</b> <b>1.</b> Set the system boundary and interval. <b>2.</b> Identify mechanical and electrical inputs. <b>3.</b> Calculate changes in kinetic, potential and stored field energy. <b>4.</b> Find useful energy delivered across the boundary. <b>5.</b> Include heating, friction, core losses and auxiliary consumption where relevant. <b>6.</b> Check the balance using consistent signs,</p><span class=\"fl-display\">E_{\\rm in}=E_{\\rm out}+\\Delta E_{\\rm stored}+E_{\\rm loss}.</span><p>Assign each term only once. For example, gravity can be included as potential energy or as external work.</p><p><b>(c)</b> Consider a falling plate crossing a region of magnetic field into the page. At entry the inward flux through a material loop increases. For small inductive lag the induced current is counterclockwise as viewed on the page. At exit the inward flux decreases and the current reverses. Both edge regions contribute upward braking. For a drop through height <span class=\"fl-inline\">h</span> with negligible air drag and no net field-energy change between endpoints,</p><span class=\"fl-display\">mgh=\\Delta K+Q_{\\rm Joule}.</span><p>Include any net change in electromagnetic energy for an interval that starts or ends during the transient.</p><p><b>(d)</b> One needs field geometry and gradient, plate conductivity and thickness, temperature, mass, dimensions and slots, speed, magnetic permeability, and a model of current distribution including inductive phase and skin depth.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Establish a signed flux and its change. Apply induction and the circuit response. Check current direction and the mechanical reaction.</li><li><b>Part (b), 3 points.</b> Specify the boundary and inputs. Separate storage, outputs and losses. Close the balance over one interval.</li><li><b>Part (c), 3 points.</b> Explain the entry and exit signs. Relate the induced currents to drag. Account for gravitational, kinetic and heat terms.</li><li><b>Part (d), 3 points.</b> Specify the field map and motion. Give conductor geometry and material data. Identify a current model or time-scale correction.</li></ul><h4>Alternative approach</h4><p>A different consistent direction procedure earns credit if both Lenz and right-hand reasoning are explicit.</p><h4>Common errors</h4><p>Induced current can reinforce a decreasing field. Force estimates must use the local current and magnetic field, and the net work must be consistent with the energy source.</p>"
+ }
+});

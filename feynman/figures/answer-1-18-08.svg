@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="484" viewBox="0 0 720 484" role="img" aria-labelledby="title description">
+<title id="title">Forces on the loaded beam</title>
+<desc id="description">The end supports exert 825 and 375 newtons upward. A machine at 1.5 meters applies 900 newtons downward. The beam weight of 300 newtons acts at the 3 meter midpoint.</desc>
+<rect x="1" y="1" width="718" height="482" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="47" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="676">Loads and support reactions</text>
+<path d="M93 227L627 227" fill="none" stroke="#b5c8df" stroke-width="14"/>
+<path d="M93 227L93 107.53" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M93 96.65L101.16 113.65L93 109.91L84.84 113.65Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="93" cy="227" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="93" y="80" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">825 N</text>
+<text x="93" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0 m</text>
+<path d="M226.5 227L226.5 358.32" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M226.5 369.2L218.34 352.2L226.5 355.94L234.66 352.2Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="226.5" cy="227" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="226.5" y="400" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">900 N</text>
+<text x="226.5" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">1.5 m</text>
+<path d="M360 227L360 263.52" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M360 274.4L351.84 257.4L360 261.14L368.16 257.4Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="360" cy="227" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="360" y="312" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">300 N</text>
+<text x="360" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">3 m</text>
+<path d="M627 227L627 178.63" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M627 167.75L635.16 184.75L627 181.01L618.84 184.75Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="627" cy="227" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="627" y="145" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">375 N</text>
+<text x="627" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">6 m</text>
+<text x="360" y="169" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Beam center</text>
+<path d="M93 423L627 423" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M93 416L93 430" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M226.5 416L226.5 430" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M360 416L360 430" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M627 416L627 430" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="224" y="201" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">Machine</text>
+</g>
+</svg>

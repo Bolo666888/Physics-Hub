@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="415" viewBox="0 0 760 415" role="img" aria-labelledby="title description">
+<title id="title">Fields of one and two charged sheets</title>
+<desc id="description">A positive plane sends field equally outward on both sides. With an equal negative sheet below, the outward contributions cancel outside and reinforce downward between the sheets.</desc>
+<rect x="1" y="1" width="758" height="413" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="191" y="49" fill="#eff5ff" font-size="29" font-weight="630">One sheet</text>
+<text x="568" y="49" fill="#eff5ff" font-size="29" font-weight="630">Opposite pair</text>
+<path d="M380 31L380 375" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M54 218L328 218" fill="none" stroke="#ffb66c" stroke-width="3"/>
+<text x="74" y="208" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="113" y="208" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="152" y="208" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="191" y="208" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="230" y="208" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="269" y="208" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="308" y="208" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<path d="M93 177L93 96.45" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M93 87L102 106.05L93 101.1L84 106.05Z" fill="#6ee3d2"/>
+<path d="M93 235L93 315.55" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M93 325L84 305.95L93 310.9L102 305.95Z" fill="#6ee3d2"/>
+<path d="M142 177L142 96.45" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M142 87L151 106.05L142 101.1L133 106.05Z" fill="#6ee3d2"/>
+<path d="M142 235L142 315.55" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M142 325L133 305.95L142 310.9L151 305.95Z" fill="#6ee3d2"/>
+<path d="M191 177L191 96.45" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M191 87L200 106.05L191 101.1L182 106.05Z" fill="#6ee3d2"/>
+<path d="M191 235L191 315.55" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M191 325L182 305.95L191 310.9L200 305.95Z" fill="#6ee3d2"/>
+<path d="M240 177L240 96.45" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M240 87L249 106.05L240 101.1L231 106.05Z" fill="#6ee3d2"/>
+<path d="M240 235L240 315.55" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M240 325L231 305.95L240 310.9L249 305.95Z" fill="#6ee3d2"/>
+<path d="M289 177L289 96.45" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M289 87L298 106.05L289 101.1L280 106.05Z" fill="#6ee3d2"/>
+<path d="M289 235L289 315.55" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M289 325L280 305.95L289 310.9L298 305.95Z" fill="#6ee3d2"/>
+<path d="M431 149L705 149" fill="none" stroke="#ffb66c" stroke-width="3"/>
+<text x="451" y="139" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="490" y="139" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="529" y="139" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="568" y="139" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="607" y="139" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="646" y="139" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<text x="685" y="139" fill="#ffb66c" font-size="26" font-weight="600">+</text>
+<path d="M431 291L705 291" fill="none" stroke="#8cc6ff" stroke-width="3"/>
+<text x="451" y="322" fill="#8cc6ff" font-size="26" font-weight="600">−</text>
+<text x="490" y="322" fill="#8cc6ff" font-size="26" font-weight="600">−</text>
+<text x="529" y="322" fill="#8cc6ff" font-size="26" font-weight="600">−</text>
+<text x="568" y="322" fill="#8cc6ff" font-size="26" font-weight="600">−</text>
+<text x="607" y="322" fill="#8cc6ff" font-size="26" font-weight="600">−</text>
+<text x="646" y="322" fill="#8cc6ff" font-size="26" font-weight="600">−</text>
+<text x="685" y="322" fill="#8cc6ff" font-size="26" font-weight="600">−</text>
+<path d="M470 161L470 269.29" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M470 280L459.8 258.41L470 264.02L480.2 258.41Z" fill="#6ee3d2"/>
+<path d="M519 161L519 269.29" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M519 280L508.8 258.41L519 264.02L529.2 258.41Z" fill="#6ee3d2"/>
+<path d="M568 161L568 269.29" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M568 280L557.8 258.41L568 264.02L578.2 258.41Z" fill="#6ee3d2"/>
+<path d="M617 161L617 269.29" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M617 280L606.8 258.41L617 264.02L627.2 258.41Z" fill="#6ee3d2"/>
+<path d="M666 161L666 269.29" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M666 280L655.8 258.41L666 264.02L676.2 258.41Z" fill="#6ee3d2"/>
+<text x="191" y="383" fill="#6ee3d2" font-size="26" font-weight="580">E = σ / (2ε₀)</text>
+<text x="568" y="383" fill="#6ee3d2" font-size="25" font-weight="580">E = σ / ε₀ in the gap</text>
+<text x="568" y="102" fill="#aebed4" font-size="23" font-weight="500">E = 0</text>
+<text x="568" y="349" fill="#aebed4" font-size="23" font-weight="500">E = 0</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" role="img" aria-labelledby="title description">
+<title id="title">Photon directions from an aligned nucleus</title>
+<desc id="description">The dipole distribution peaks at the equator. The quadrupole distribution has a dark equator between two equal peaks. Both vanish at the poles.</desc>
+<rect x="1" y="1" width="718" height="498" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="362" y="47" fill="#eff5ff" font-size="30" text-anchor="middle" font-weight="670">Photon directions for equal total counts</text>
+<path d="M74 90L125 90" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<text x="141" y="99" fill="#6ee3d2" font-size="25" text-anchor="start" font-weight="550">Dipole  ·  j = 1</text>
+<path d="M371 90L423 90" fill="none" stroke="#ffbe78" stroke-width="5" stroke-dasharray="12 8"/>
+<text x="438" y="99" fill="#ffbe78" font-size="25" text-anchor="start" font-weight="550">Quadrupole  ·  j = 2</text>
+<text x="90" y="145" fill="#b5c8df" font-size="24" text-anchor="start" font-weight="550">Probability density in x</text>
+<path d="M90 400L90 165" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="90" y="435" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">−1</text>
+<path d="M235 400L235 165" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="235" y="435" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">−0.5</text>
+<path d="M380 400L380 165" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="380" y="435" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M525 400L525 165" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="525" y="435" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0.5</text>
+<path d="M670 400L670 165" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="670" y="435" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">1</text>
+<path d="M90 400L670 400" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="75" y="408" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0</text>
+<path d="M90 329.5L670 329.5" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="75" y="337.5" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.3</text>
+<path d="M90 259L670 259" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="75" y="267" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.6</text>
+<path d="M90 188.5L670 188.5" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="75" y="196.5" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.9</text>
+<text x="380" y="478" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">x = cos θ</text>
+<path d="M90 400L90 165" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M90 400Q380 47.5 670 400" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M90 400L93.05 381.93L96.11 364.81L99.16 348.63L102.21 333.34L105.26 318.94L108.32 305.39L111.37 292.67L114.42 280.76L117.47 269.65L120.53 259.29L123.58 249.68L126.63 240.79L129.68 232.6L132.74 225.09L135.79 218.23L138.84 212.01L141.89 206.41L144.95 201.4L148 196.96L151.05 193.08L154.11 189.73L157.16 186.9L160.21 184.57L163.26 182.71L166.32 181.31L169.37 180.36L172.42 179.82L174.94 179.69L175.47 179.69L178.53 179.95L181.58 180.58L184.63 181.56L187.68 182.88L190.74 184.52L193.79 186.47L196.84 188.7L199.89 191.2L202.95 193.96L206 196.96L209.05 200.19L212.11 203.63L215.16 207.26L218.21 211.08L221.26 215.07L224.32 219.22L227.37 223.51L230.42 227.93L233.47 232.46L236.53 237.1L239.58 241.83L242.63 246.63L245.68 251.51L248.74 256.44L250.31 259L251.79 261.42L254.84 266.43L257.89 271.47L260.95 276.51L264 281.56L267.05 286.6L270.11 291.62L273.16 296.62L276.21 301.58L279.26 306.5L282.32 311.36L285.37 316.15L288.42 320.88L291.47 325.53L294.53 330.1L297.58 334.57L300.63 338.94L303.68 343.2L306.74 347.35L309.79 351.37L312.84 355.27L315.89 359.04L318.95 362.67L322 366.16L325.05 369.5L328.11 372.68L331.16 375.71L334.21 378.58L337.26 381.28L340.32 383.81L343.37 386.16L346.42 388.34L349.47 390.34L352.53 392.16L355.58 393.8L358.63 395.24L361.68 396.5L364.74 397.57L367.79 398.44L370.84 399.12L373.89 399.61L376.95 399.9L380 400L383.05 399.9L386.11 399.61L389.16 399.12L392.21 398.44L395.26 397.57L398.32 396.5L401.37 395.24L404.42 393.8L407.47 392.16L410.53 390.34L413.58 388.34L416.63 386.16L419.68 383.81L422.74 381.28L425.79 378.58L428.84 375.71L431.89 372.68L434.95 369.5L438 366.16L441.05 362.67L444.11 359.04L447.16 355.27L450.21 351.37L453.26 347.35L456.32 343.2L459.37 338.94L462.42 334.57L465.47 330.1L468.53 325.53L471.58 320.88L474.63 316.15L477.68 311.36L480.74 306.5L483.79 301.58L486.84 296.62L489.89 291.62L492.95 286.6L496 281.56L499.05 276.51L502.11 271.47L505.16 266.43L508.21 261.42L509.69 259L511.26 256.44L514.32 251.51L517.37 246.63L520.42 241.83L523.47 237.1L526.53 232.46L529.58 227.93L532.63 223.51L535.68 219.22L538.74 215.07L541.79 211.08L544.84 207.26L547.89 203.63L550.95 200.19L554 196.96L557.05 193.96L560.11 191.2L563.16 188.7L566.21 186.47L569.26 184.52L572.32 182.88L575.37 181.56L578.42 180.58L581.47 179.95L584.53 179.69L585.06 179.69L587.58 179.82L590.63 180.36L593.68 181.31L596.74 182.71L599.79 184.57L602.84 186.9L605.89 189.73L608.95 193.08L612 196.96L615.05 201.4L618.11 206.41L621.16 212.01L624.21 218.23L627.26 225.09L630.32 232.6L633.37 240.79L636.42 249.68L639.47 259.29L642.53 269.65L645.58 280.76L648.63 292.67L651.68 305.39L654.74 318.94L657.79 333.34L660.84 348.63L663.89 364.81L666.95 381.93L670 400" fill="none" stroke="#ffbe78" stroke-width="5" stroke-dasharray="13 9"/>
+<circle cx="250.31" cy="259" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="509.69" cy="259" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="380" cy="223.75" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="380" cy="400" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+</g>
+</svg>

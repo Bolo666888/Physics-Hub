@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="467" viewBox="0 0 720 467" role="img" aria-labelledby="title description">
+<title id="title">Potential and radial field across a thin spherical shell</title>
+<desc id="description">Inside the shell the potential ratio stays at one and the field ratio stays at zero. Outside, the potential falls as one over radius and the field as the inverse square. The potential is continuous at the shell but the radial field jumps.</desc>
+<rect x="1" y="1" width="718" height="465" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M38 39L89 39" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<text x="103" y="48" fill="#6ee3d2" font-size="25" text-anchor="start" font-weight="550">Potential  φ / Vₛ</text>
+<path d="M370 39L425 39" fill="none" stroke="#ffbe78" stroke-width="5" stroke-dasharray="10 8"/>
+<text x="442" y="48" fill="#ffbe78" font-size="25" text-anchor="start" font-weight="550">Field  Eᵣ R / Vₛ</text>
+<path d="M97 370L97 78.6" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M97 69L104.2 84L97 80.7L89.8 84Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M97 370L677.4 370" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M687 370L672 377.2L675.3 370L672 362.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M97 370L97 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="97" y="405" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M202 370L202 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="202" y="405" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">0.5</text>
+<path d="M307 370L307 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="307" y="405" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">1</text>
+<path d="M412 370L412 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="412" y="405" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">1.5</text>
+<path d="M517 370L517 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="517" y="405" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">2</text>
+<path d="M622 370L622 378" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="622" y="405" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">2.5</text>
+<text x="370" y="446" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Radius   r / R</text>
+<text x="79" y="102" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">1</text>
+<path d="M97 232L517 232" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="79" y="240" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.5</text>
+<path d="M97 301L517 301" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="79" y="309" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.25</text>
+<text x="79" y="378" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0</text>
+<path d="M307 370L307 94" fill="none" stroke="#b5c8df" stroke-width="2.5" stroke-dasharray="4 7"/>
+<text x="288" y="207" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">Shell</text>
+<text x="470" y="137" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">R / r</text>
+<text x="407" y="330" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">(R / r)²</text>
+<path d="M97 94L307 94L309.33 97.03L311.67 100L314 102.9L316.33 105.74L318.67 108.53L321 111.25L323.33 113.92L325.67 116.53L328 119.09L330.33 121.6L332.67 124.06L335 126.47L337.33 128.83L339.67 131.15L342 133.43L344.33 135.66L346.67 137.85L349 140L351.33 142.11L353.67 144.18L356 146.22L358.33 148.21L360.67 150.18L363 152.11L365.33 154L367.67 155.86L370 157.69L372.33 159.49L374.67 161.26L377 163L379.33 164.71L381.67 166.39L384 168.05L386.33 169.68L388.67 171.28L391 172.86L393.33 174.41L395.67 175.94L398 177.44L400.33 178.92L402.67 180.38L405 181.82L407.33 183.23L409.67 184.63L412 186L414.33 187.35L416.67 188.69L419 190L421.33 191.29L423.67 192.57L426 193.83L428.33 195.07L430.67 196.29L433 197.5L435.33 198.69L437.67 199.86L440 201.02L442.33 202.16L444.67 203.29L447 204.4L449.33 205.5L451.67 206.58L454 207.65L456.33 208.7L458.67 209.74L461 210.77L463.33 211.78L465.67 212.78L468 213.77L470.33 214.75L472.67 215.71L475 216.67L477.33 217.61L479.67 218.54L482 219.45L484.33 220.36L486.67 221.26L489 222.14L491.33 223.02L493.67 223.88L496 224.74L498.33 225.58L500.67 226.42L503 227.24L505.33 228.06L507.67 228.86L510 229.66L512.33 230.45L514.67 231.23L517 232L519.33 232.76L521.67 233.52L524 234.26L526.33 235L528.67 235.73L531 236.45L533.33 237.17L535.67 237.87L538 238.57L540.33 239.26L542.67 239.95L545 240.62L547.33 241.3L549.67 241.96L552 242.62L554.33 243.27L556.67 243.91L559 244.55L561.33 245.18L563.67 245.8L566 246.42L568.33 247.03L570.67 247.64L573 248.24L575.33 248.83L577.67 249.42L580 250L582.33 250.58L584.67 251.15L587 251.71L589.33 252.27L591.67 252.83L594 253.38L596.33 253.93L598.67 254.47L601 255L603.33 255.53L605.67 256.06L608 256.58L610.33 257.09L612.67 257.6L615 258.11L617.33 258.61L619.67 259.11L622 259.6L624.33 260.09L626.67 260.57L629 261.05L631.33 261.53L633.67 262L636 262.47L638.33 262.93L640.67 263.39L643 263.85L645.33 264.3L647.67 264.75L650 265.19L652.33 265.63L654.67 266.07L657 266.5" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M97 370L307 370" fill="none" stroke="#ffbe78" stroke-width="5" stroke-dasharray="11 7"/>
+<path d="M307 94L309.33 100.03L311.67 105.87L314 111.52L316.33 116.99L318.67 122.29L321 127.42L323.33 132.4L325.67 137.22L328 141.9L330.33 146.44L332.67 150.85L335 155.12L337.33 159.27L339.67 163.31L342 167.22L344.33 171.03L346.67 174.73L349 178.33L351.33 181.83L353.67 185.24L356 188.55L358.33 191.78L360.67 194.92L363 197.98L365.33 200.96L367.67 203.86L370 206.69L372.33 209.44L374.67 212.13L377 214.75L379.33 217.31L381.67 219.8L384 222.23L386.33 224.6L388.67 226.92L391 229.18L393.33 231.39L395.67 233.55L398 235.66L400.33 237.72L402.67 239.73L405 241.69L407.33 243.62L409.67 245.5L412 247.33L414.33 249.13L416.67 250.89L419 252.61L421.33 254.29L423.67 255.94L426 257.55L428.33 259.13L430.67 260.67L433 262.19L435.33 263.67L437.67 265.12L440 266.54L442.33 267.94L444.67 269.3L447 270.64L449.33 271.95L451.67 273.24L454 274.5L456.33 275.73L458.67 276.95L461 278.14L463.33 279.3L465.67 280.45L468 281.57L470.33 282.67L472.67 283.75L475 284.81L477.33 285.86L479.67 286.88L482 287.88L484.33 288.87L486.67 289.84L489 290.79L491.33 291.73L493.67 292.64L496 293.55L498.33 294.43L500.67 295.3L503 296.16L505.33 297L507.67 297.83L510 298.64L512.33 299.44L514.67 300.23L517 301L519.33 301.76L521.67 302.51L524 303.24L526.33 303.97L528.67 304.68L531 305.38L533.33 306.07L535.67 306.75L538 307.41L540.33 308.07L542.67 308.72L545 309.36L547.33 309.98L549.67 310.6L552 311.21L554.33 311.81L556.67 312.39L559 312.98L561.33 313.55L563.67 314.11L566 314.66L568.33 315.21L570.67 315.75L573 316.28L575.33 316.8L577.67 317.32L580 317.83L582.33 318.33L584.67 318.82L587 319.31L589.33 319.79L591.67 320.26L594 320.72L596.33 321.18L598.67 321.64L601 322.08L603.33 322.52L605.67 322.96L608 323.39L610.33 323.81L612.67 324.23L615 324.64L617.33 325.04L619.67 325.44L622 325.84L624.33 326.23L626.67 326.61L629 326.99L631.33 327.37L633.67 327.74L636 328.1L638.33 328.46L640.67 328.82L643 329.17L645.33 329.52L647.67 329.86L650 330.2L652.33 330.53L654.67 330.86L657 331.19" fill="none" stroke="#ffbe78" stroke-width="5" stroke-dasharray="11 7"/>
+<circle cx="307" cy="370" r="10" fill="#101925" stroke="#ffbe78" stroke-width="3.5"/>
+<circle cx="307" cy="94" r="10" fill="#101925" stroke="#ffbe78" stroke-width="3.5"/>
+<circle cx="307" cy="94" r="4.8" fill="#6ee3d2" stroke="#101925" stroke-width="0"/>
+<circle cx="517" cy="232" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="517" cy="301" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+</g>
+</svg>

@@ -1,0 +1,744 @@
+Feynman.add('3-19', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Which assumptions lead to the elementary hydrogen Hamiltonian <span class=\"fl-inline\">H=\\mathbf p^2/(2m_e)-\\kappa/r</span> for a single spatial wavefunction?</p>",
+   "choices": [
+    "The proton is fixed and the electron is nonrelativistic.",
+    "Both particles follow prescribed circular paths while emitting no radiation.",
+    "Electron spin and every relativistic interaction are already included exactly.",
+    "The Coulomb attraction is replaced by a uniform confining force at large radius."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>With zero energy assigned to an electron and proton infinitely far apart, what does <i>E&lt;0</i> mean?</p>",
+   "choices": [
+    "The probability density must be negative wherever the potential energy is negative.",
+    "The electron is in a bound state.",
+    "The electron's kinetic energy is negative even though its kinetic operator is positive.",
+    "The stationary phase runs backward and therefore makes every spectral frequency negative."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>For an angularly independent hydrogen state, why is <i>f(r)=rψ(r)</i> a useful radial variable?</p>",
+   "choices": [
+    "It removes the Coulomb potential entirely and leaves a free-particle equation at every radius.",
+    "It converts the radial kinetic term into an ordinary second derivative.",
+    "It turns the three-dimensional normalization integral directly into <i>∫|ψ|<sup>2</sup>dr</i>.",
+    "It forces the physical wavefunction to vanish at the origin even for every regular s-state."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-04",
+   "page": 4,
+   "prompt": "<p>Why must the hydrogen s-state power series terminate for a bound state?</p>",
+   "choices": [
+    "Every infinite power series diverges at the origin regardless of its coefficients or radius of convergence.",
+    "Normalization requires the wavefunction to contain no powers of radius above the constant term.",
+    "The Coulomb potential becomes discontinuous unless the radial polynomial has an integer degree.",
+    "A generic nonterminating series eventually overwhelms the chosen decay factor."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>Which expression gives the ideal nonrelativistic hydrogen bound-state energy?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">E_n=+E_R n^2</span>.",
+    "<span class=\"fl-inline\">E_n=-E_R/\\ell^2</span>.",
+    "<span class=\"fl-inline\">E_n=-E_R/(2\\ell+1)</span>.",
+    "<span class=\"fl-inline\">E_n=-E_R/n^2</span>."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>For the hydrogen <i>1s</i> state, which statement correctly compares point density and radial probability?</p>",
+   "choices": [
+    "Density peaks at <i>r=0</i>, while radial probability peaks at <i>a<sub>0</sub></i>.",
+    "Both quantities peak at the nucleus because the exponential amplitude is largest there.",
+    "Both quantities peak at one Bohr radius because normalization inserts the same volume factor into each.",
+    "Density vanishes at the nucleus, while radial probability remains finite because a spherical shell has nonzero area."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-07",
+   "page": 5,
+   "prompt": "<p>How many radial nodes does a hydrogen orbital with quantum numbers <i>n=4</i>, <i>l=1</i> have?</p>",
+   "choices": [
+    "One radial node.",
+    "Two radial nodes.",
+    "Three radial nodes.",
+    "Five radial nodes."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-08",
+   "page": 5,
+   "prompt": "<p>For orbital quantum number <i>l=2</i>, which set lists every allowed magnetic quantum number?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">m=-2,-1,0,1,2</span>.",
+    "<span class=\"fl-inline\">m=0,1,2</span>.",
+    "<span class=\"fl-inline\">m=-3,-2,-1,0,1,2,3</span>.",
+    "<span class=\"fl-inline\">m=\\pm2</span>."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-09",
+   "page": 5,
+   "prompt": "<p>What do opposite signs or colors on two lobes of a plotted atomic orbital represent?</p>",
+   "choices": [
+    "Positive and negative electric charge permanently stored in different halves of one electron.",
+    "Positive probability in one lobe and an equally large negative probability in the other.",
+    "Classically opposite directions of an electron's orbital velocity at the same instant.",
+    "A relative phase of the probability amplitude."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-10",
+   "page": 6,
+   "prompt": "<p>Under spatial inversion <b><i>r</i></b> <i>maps to -</i> <b><i>r</i></b>, how does a hydrogen orbital with angular number <i>l</i> transform?</p>",
+   "choices": [
+    "It always remains unchanged because the Coulomb potential is spherically symmetric.",
+    "It acquires the factor <span class=\"fl-inline\">(-1)^\\ell</span>.",
+    "It always changes sign because inversion reverses every position vector.",
+    "It acquires the factor <span class=\"fl-inline\">(-1)^m</span>."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-11",
+   "page": 6,
+   "prompt": "<p>For the <i>l=1,m=0</i> angular function proportional to <i>cosθ</i>, where is its angular probability zero?</p>",
+   "choices": [
+    "Along both poles.",
+    "At every angle on a sphere of fixed nonzero radius.",
+    "Nowhere on the sphere.",
+    "In the equatorial plane <span class=\"fl-inline\">\\theta=\\pi/2</span>."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-12",
+   "page": 6,
+   "prompt": "<p>Why can a regular scalar orbital wavefunction be nonzero on the chosen observation axis only through its projection-zero component about that axis?</p>",
+   "choices": [
+    "Rotations around the axis leave the point fixed, so a nonzero value must have zero orbital projection there.",
+    "The particle's total orbital angular momentum magnitude must vanish at every point on any axis.",
+    "All nonzero magnetic projections have negative probabilities directly on the axis and cancel after squaring.",
+    "A detector on an axis measures electron spin instead of spatial angular momentum."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-13",
+   "page": 6,
+   "prompt": "<p>What positive or zero separation constant multiplies <span class=\"fl-inline\">\\hbar^2/(2m_e r^2)</span> in the hydrogen radial equation?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\ell^2</span>.",
+    "<span class=\"fl-inline\">2\\ell+1</span>.",
+    "<span class=\"fl-inline\">m^2</span>.",
+    "<span class=\"fl-inline\">\\ell(\\ell+1)</span>."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-14",
+   "page": 6,
+   "prompt": "<p>For a hydrogen state with principal quantum number <i>n</i>, what values of <i>l</i> are allowed?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\ell=1,\\ldots,n</span>.",
+    "<span class=\"fl-inline\">\\ell=0,\\ldots,n-1</span>.",
+    "Only <span class=\"fl-inline\">\\ell=n</span>.",
+    "Every nonnegative integer <span class=\"fl-inline\">\\ell</span>."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-15",
+   "page": 7,
+   "prompt": "<p>How many distinct spatial states share one ideal hydrogen energy with principal number <i>n</i>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">2n^2</span> spatial states.",
+    "<span class=\"fl-inline\">2n+1</span> spatial states.",
+    "<span class=\"fl-inline\">n(n-1)/2</span> spatial states.",
+    "<span class=\"fl-inline\">n^2</span> spatial states."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-16",
+   "page": 7,
+   "prompt": "<p>Which small-radius behavior is selected for a regular hydrogen radial function <i>R<sub>nl</sub>(r)</i>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">R_{n\\ell}\\sim r^{-\\ell-1}</span>.",
+    "<span class=\"fl-inline\">R_{n\\ell}</span> approaches a nonzero constant for every <span class=\"fl-inline\">\\ell</span>.",
+    "<span class=\"fl-inline\">R_{n\\ell}\\sim r^\\ell</span>.",
+    "<span class=\"fl-inline\">R_{n\\ell}\\sim r^{2\\ell+1}</span>."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-17",
+   "page": 7,
+   "prompt": "<p>Which statement correctly describes a real <i>p<sub>x</sub></i> orbital in the <i>L<sub>z</sub></i> eigenbasis?</p>",
+   "choices": [
+    "It is exactly the <i>m=+1</i> state because positive projection points along the positive x-axis.",
+    "It is exactly the <i>m=0</i> state after merely renaming the z-coordinate without rotating amplitudes.",
+    "It is a coherent combination of the <i>m=+1</i> and <i>m=-1</i> states.",
+    "It is an incoherent half-and-half mixture whose lobe signs cannot produce interference."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-18",
+   "page": 7,
+   "prompt": "<p>Why is a <i>2s</i> electron typically lower in energy than a <i>2p</i> electron in lithium?</p>",
+   "choices": [
+    "The <i>2s</i> orbital penetrates the screened core more strongly.",
+    "Hydrogen's exact <i>n</i>-only degeneracy forces 2s downward whenever a third electron is added.",
+    "The 2p electron has negative probability at the nucleus and is electrostatically repelled.",
+    "The <i>2s</i> state contains fewer spin orientations, so Pauli exclusion reduces its energy."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-19",
+   "page": 7,
+   "prompt": "<p>What is the maximum number of electrons in a p-subshell?</p>",
+   "choices": [
+    "Three electrons.",
+    "Eight electrons.",
+    "Six electrons.",
+    "Ten electrons."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-20",
+   "page": 8,
+   "prompt": "<p>How can the two ground-state electrons of helium occupy the same <i>1s</i> spatial orbital?</p>",
+   "choices": [
+    "Pauli exclusion is suspended for electrons close enough to the same nucleus.",
+    "One electron occupies the positive-amplitude half and the other the negative-amplitude half of 1s.",
+    "The electrons alternate occupancy faster than observation, so they never share the orbital at one time.",
+    "They have opposite spin states, making distinct spin orbitals."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-21",
+   "page": 8,
+   "prompt": "<p>Why do three electrons in an approximately degenerate <span class=\"fl-inline\">p</span> subshell tend to occupy three different spatial orbitals with parallel spins before pairing?</p>",
+   "choices": [
+    "Pauli exclusion forbids opposite-spin pairs in the same spatial orbital.",
+    "The three projections have different energies in an isolated spherical field.",
+    "Exchange can lower the interaction energy for separate, parallel-spin occupation.",
+    "The electrons follow three perpendicular circular paths."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-22",
+   "page": 8,
+   "prompt": "<p>Why are closed-shell noble gases comparatively difficult to ionize and chemically unreactive?</p>",
+   "choices": [
+    "Their available low-energy spatial and spin states form a completed shell.",
+    "A closed shell cancels the nuclear charge exactly outside the atom, eliminating every electromagnetic interaction.",
+    "Every noble-gas electron has zero probability outside one hard spherical boundary.",
+    "The last occupied orbital always has <i>l=0</i>, and any filled s-subshell alone guarantees inertness."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-23",
+   "page": 8,
+   "prompt": "<p>Why do potassium and calcium begin filling <i>4s</i> before the <i>3d</i> series develops?</p>",
+   "choices": [
+    "Principal number alone places all <span class=\"fl-inline\">n=4</span> levels below <span class=\"fl-inline\">n=3</span>.",
+    "Pauli exclusion blocks <span class=\"fl-inline\">3d</span> until <span class=\"fl-inline\">4p</span> is full.",
+    "An <span class=\"fl-inline\">s</span> electron feels no electron-electron repulsion.",
+    "The configurations with <span class=\"fl-inline\">4s</span> occupied first have lower total energy in these neutral atoms."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-24",
+   "page": 8,
+   "prompt": "<p>What is the main limitation of assigning every electron an orbital in one average spherical field?</p>",
+   "choices": [
+    "It omits detailed instantaneous electron correlation.",
+    "It prevents any use of angular quantum numbers because a spherical potential has no rotations.",
+    "It makes Pauli exclusion unnecessary by converting all electrons into distinguishable particles.",
+    "It exactly predicts every ionization energy but cannot assign qualitative chemical groups."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-25",
+   "page": 9,
+   "prompt": "<p>Which interpretation of an atomic orbital is physically appropriate?</p>",
+   "choices": [
+    "It is the literal trajectory repeatedly traced by one point electron around the nucleus.",
+    "It is a hard container whose drawn surface confines the electron with exactly unit probability.",
+    "It is a static classical charge fluid whose local sign equals the plotted amplitude sign.",
+    "It is a complex amplitude pattern for possible position detections."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-26",
+   "page": 9,
+   "prompt": "<p>A precision isotope calculation replaces the fixed proton by a mobile nucleus. What is the leading change in the same Coulomb model?</p>",
+   "choices": [
+    "Replace ℏ by twice its value because two bodies now move.",
+    "Reverse the Coulomb sign so that recoil preserves the old binding radius.",
+    "Replace <i>m<sub>e</sub></i> by the electron-nucleus reduced mass.",
+    "Add the two masses directly in the kinetic denominator and leave the center of mass unseparated."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-27",
+   "page": 9,
+   "prompt": "<p>If the energy zero is shifted downward by a constant <i>C</i>, which physical quantity remains unchanged?</p>",
+   "choices": [
+    "Every transition energy <i>E<sub>f</sub>-E<sub>i</sub></i>.",
+    "Each displayed eigenvalue remains numerically identical despite the redefinition of zero.",
+    "The bound-state wavefunctions cease to be normalizable because all energies changed sign.",
+    "The Coulomb force acquires an added constant radial component equal to <i>C/r</i>."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-28",
+   "page": 9,
+   "prompt": "<p>For a regular, angularly independent state in a central potential <span class=\"fl-inline\">V(r)</span>, which feature of the substitution <span class=\"fl-inline\">f=r\\psi</span> persists when the potential changes?</p>",
+   "choices": [
+    "The energy spectrum must remain <i>-E<sub>R</sub>/n<sup>2</sup></i> for every possible central potential.",
+    "The angular quantum number disappears for all states, including those with <i>l&gt;0</i>.",
+    "The radial Laplacian still becomes <i>f''/r</i>.",
+    "The shell probability loses its <i>4π r<sup>2</sup></i> volume factor whenever <i>V(r)</i> is not Coulombic."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-29",
+   "page": 9,
+   "prompt": "<p>In <span class=\"fl-inline\">a_{k+1}=2(\\alpha k-1)a_k/[k(k+1)]</span>, which condition ends the series exactly at <span class=\"fl-inline\">k=n</span> for a positive integer <span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">a_n\\ne0</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\alpha+n=0</span>.",
+    "<span class=\"fl-inline\">\\alpha n=1</span>.",
+    "<span class=\"fl-inline\">\\alpha=n</span>.",
+    "<span class=\"fl-inline\">\\alpha^2+n^2=1</span>."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-30",
+   "page": 10,
+   "prompt": "<p>What happens to the spacing <i>E<sub>n+1</sub>-E<sub>n</sub></i> as <i>n</i> becomes very large?</p>",
+   "choices": [
+    "It approaches a fixed value <i>E<sub>R</sub></i> because every adjacent pair has one more node.",
+    "It grows without bound because the orbital radius becomes increasingly large.",
+    "It alternates sign between neighboring levels because the radial polynomial changes phase.",
+    "It decreases toward zero."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-31",
+   "page": 10,
+   "prompt": "<p>A spherically symmetric density is measured in equal-thickness shells. Why must the histogram include an <i>r<sup>2</sup></i> factor?</p>",
+   "choices": [
+    "Shell volume grows as <i>4π r<sup>2</sup>dr</i>.",
+    "The Coulomb force itself contributes two powers of radius to every detection probability.",
+    "All normalized three-dimensional wavefunctions must have amplitudes proportional to <i>r</i>.",
+    "The angular integral is <i>4π r<sup>2</sup></i>, including radius because solid angle carries length units."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-32",
+   "page": 10,
+   "prompt": "<p>How many radial nodes occur in a hydrogen <i>4d</i> orbital?</p>",
+   "choices": [
+    "Two radial nodes.",
+    "One radial node.",
+    "Four radial nodes.",
+    "Nine radial nodes."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-33",
+   "page": 10,
+   "prompt": "<p>How many spatial orbitals belong to an <i>f</i>-subshell before electron spin is counted?</p>",
+   "choices": [
+    "Four spatial orbitals.",
+    "Eight spatial orbitals.",
+    "Seven spatial orbitals.",
+    "Fourteen spatial orbitals."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-34",
+   "page": 10,
+   "prompt": "<p>Two atomic orbitals overlap in a molecule. When can their lobe signs affect an observable bonding pattern?</p>",
+   "choices": [
+    "When detectors identify which orbital supplied each electron before the amplitudes meet.",
+    "When coherent amplitudes overlap and interfere.",
+    "When the two lobe densities are added after each amplitude has already been squared.",
+    "When a global minus sign is applied to the entire two-orbital wavefunction without changing relative phase."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-35",
+   "page": 11,
+   "prompt": "<p>What is the parity of every orbital in a <i>d</i>-subshell?</p>",
+   "choices": [
+    "Odd parity.",
+    "It depends on the magnetic projection.",
+    "Real <span class=\"fl-inline\">d</span> orbitals have no definite parity.",
+    "Even parity."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-36",
+   "page": 11,
+   "prompt": "<p>A <i>p<sub>z</sub></i> orbital is rotated so its axis lies along <i>x</i>. Which plane becomes its angular node?</p>",
+   "choices": [
+    "The <span class=\"fl-inline\">xy</span> plane.",
+    "The <span class=\"fl-inline\">yz</span> plane.",
+    "The <span class=\"fl-inline\">xz</span> plane.",
+    "No plane remains nodal."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-37",
+   "page": 11,
+   "prompt": "<p>A quantization axis is rotated before measuring an <i>l=1</i> state. What mathematical object gives the new projection amplitudes?</p>",
+   "choices": [
+    "Classical direction cosines interpreted directly as exclusive probabilities without amplitudes.",
+    "A new radial Schrödinger equation with a different Coulomb constant for each projection.",
+    "Rotation-matrix elements between the old and new <i>m</i>-bases.",
+    "An arbitrary relabeling of <i>m</i> that cannot alter any measured projection statistics."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-38",
+   "page": 11,
+   "prompt": "<p>What physical role does the positive <i>l(l+1)</i>ℏ<i><sup>2</sup>/(2m<sub>e</sub>r<sup>2</sup>)</i> term play in the radial equation?</p>",
+   "choices": [
+    "It represents an additional repulsive electric charge located permanently inside the proton.",
+    "It suppresses nonzero-<i>l</i> amplitude near the origin.",
+    "It raises every point of the total potential by the same constant energy independent of radius.",
+    "It removes angular kinetic energy so that high-<i>l</i> states become more concentrated at the nucleus."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-39",
+   "page": 11,
+   "prompt": "<p>What is the lowest principal quantum number permitted for a hydrogen d-orbital?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">n=3</span>.",
+    "<span class=\"fl-inline\">n=1</span>.",
+    "<span class=\"fl-inline\">n=2</span>.",
+    "<span class=\"fl-inline\">n=5</span>."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-40",
+   "page": 12,
+   "prompt": "<p>In the ideal Coulomb model, how many one-electron states including spin have <i>n=4</i>?</p>",
+   "choices": [
+    "Thirty-two states.",
+    "Sixteen states.",
+    "Eight states.",
+    "Sixty-four states."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-41",
+   "page": 12,
+   "prompt": "<p>In the nonrelativistic hydrogen model a weak scalar contact perturbation acts only at the nucleus. Which orbital class can receive a first-order shift?</p>",
+   "choices": [
+    "Only the highest <span class=\"fl-inline\">\\ell</span> in each shell.",
+    "Orbitals with <span class=\"fl-inline\">\\ell=0</span>.",
+    "Every orbital in a fixed <span class=\"fl-inline\">n</span> shell equally.",
+    "Every orbital with <span class=\"fl-inline\">m=0</span>."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-42",
+   "page": 12,
+   "prompt": "<p>An electron is prepared in a normalized real <i>p<sub>x</sub></i> orbital and <i>L<sub>z</sub></i> is measured. Which outcomes can occur?</p>",
+   "choices": [
+    "Only zero.",
+    "Only <span class=\"fl-inline\">+\\hbar</span>.",
+    "<span class=\"fl-inline\">+\\hbar</span> and <span class=\"fl-inline\">-\\hbar</span> with equal probabilities.",
+    "<span class=\"fl-inline\">-\\hbar,0,+\\hbar</span> with equal probabilities."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-43",
+   "page": 12,
+   "prompt": "<p>For two same-n orbitals in a screened atom, which qualitative feature usually increases binding?</p>",
+   "choices": [
+    "More magnetic substates, because degeneracy itself supplies additional attractive potential energy.",
+    "Greater penetration into the inner electron cloud.",
+    "More angular nodes, because each node carries a localized negative electrostatic charge.",
+    "A larger l-value, because the centrifugal term concentrates density near the nucleus."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-44",
+   "page": 12,
+   "prompt": "<p>What is the maximum electron capacity of an <i>f</i>-subshell?</p>",
+   "choices": [
+    "Fourteen electrons.",
+    "Seven electrons.",
+    "Eighteen electrons.",
+    "Thirty-two electrons."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-45",
+   "page": 13,
+   "prompt": "<p>A third electron is added after the two <i>1s</i> spin states are occupied. Why can it not remain in <i>1s</i>?</p>",
+   "choices": [
+    "The <i>1s</i> radial probability has been physically consumed by the first two electrons.",
+    "A third electron would require negative normalization so the total charge stays fixed.",
+    "No unused <i>1s</i> spin orbital remains.",
+    "The nucleus stops attracting at short range once the spatial orbital contains two detections."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-46",
+   "page": 13,
+   "prompt": "<p>Why is oxygen's first ionization energy lower than a simple smooth increase from nitrogen would suggest?</p>",
+   "choices": [
+    "Oxygen begins the <i>3s</i> shell, placing its last electron farther from the nucleus than nitrogen's.",
+    "Nitrogen has a filled <i>2p</i> subshell while oxygen removes one electron from a closed <i>2s</i> subshell.",
+    "Oxygen introduces a paired <i>2p</i> electron with extra repulsion.",
+    "Oxygen's nuclear charge is smaller than nitrogen's after inner-shell screening is counted."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-47",
+   "page": 13,
+   "prompt": "<p>Why does a filled <i>2s</i> subshell alone not make beryllium a noble gas?</p>",
+   "choices": [
+    "The two <i>2s</i> electrons must have the same spin, making the supposed closure unstable.",
+    "Beryllium's nucleus contains no neutrons in the central-field approximation.",
+    "A noble gas must contain an odd number of electrons so that every orbital has one occupant.",
+    "Empty <i>2p</i> states remain in the same outer shell at accessible energies."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-48",
+   "page": 13,
+   "prompt": "<p>Which idea best explains the approximate chromium configuration <i>3d<sup>5</sup>4s<sup>1</sup></i> instead of a rigid <i>3d<sup>4</sup>4s<sup>2</sup></i>?</p>",
+   "choices": [
+    "Near-degenerate subshell energies shift with occupation and repulsion.",
+    "Chromium violates Pauli exclusion by placing six electrons into one d spatial orbital.",
+    "Hydrogen's exact degeneracy makes every distribution among 3d and 4s equally probable.",
+    "The fourth principal shell disappears temporarily when the nuclear charge reaches twenty-four."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-49",
+   "page": 13,
+   "prompt": "<p>Which observation would most directly signal a failure of a simple independent-electron central-field picture?</p>",
+   "choices": [
+    "Three magnetic projections for a p-subshell in an otherwise spherical atom.",
+    "Energy shifts depending on correlated two-electron motion beyond any one-particle average.",
+    "A normalized one-electron orbital whose integrated probability equals one.",
+    "An s-orbital with nonzero density near the nucleus and no angular node."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-50",
+   "page": 14,
+   "prompt": "<p>Why can a stationary orbital possess a time-dependent wavefunction but a time-independent position distribution?</p>",
+   "choices": [
+    "The electron stops evolving whenever an energy measurement has a sharp outcome.",
+    "The radial amplitude oscillates while the angular amplitude changes oppositely at every point.",
+    "Its time factor is a global phase of unit magnitude.",
+    "Time dependence is discarded by averaging over unknown classical orbital periods."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "FRQ-01",
+   "page": 14,
+   "title": "Hamiltonian audit and recoil",
+   "prompt": "<p>Model hydrogen with <span class=\"fl-inline\">H=-\\hbar^2\\nabla^2/(2m_e)-\\kappa/r</span>, assigning zero energy to the separated particles at rest.</p><p><b>(a) (3 points)</b> Give four physical approximations and explain the meaning of negative energy.</p><p><b>(b) (3 points)</b> Separate the time dependence of a stationary state and derive its spatial equation.</p><p><b>(c) (3 points)</b> Allow the nucleus of mass <span class=\"fl-inline\">M</span> to move. Identify the mass in the relative equation and determine the changes in <span class=\"fl-inline\">a_0</span> and <span class=\"fl-inline\">E_R</span>.</p><p><b>(d) (3 points)</b> Identify a spectroscopic feature missing from the elementary model and the physics responsible.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 14,
+   "title": "Spherical reduction and boundary data",
+   "prompt": "<p>Consider an angularly independent bound state in the Coulomb potential and define <i>f(r)=rψ(r)</i>.</p><p><b>(a) (3 points)</b> Derive the reduced radial equation directly from the spherical Laplacian and state the boundary conditions on <i>f</i>.</p><p><b>(b) (3 points)</b> Introduce <i>a<sub>0</sub></i>, <i>E<sub>R</sub></i>, and <i>ρ=r/a<sub>0</sub></i>, and obtain the dimensionless differential equation.</p><p><b>(c) (3 points)</b> Explain why <i>f(0)=0</i> does not require the physical s-wave amplitude <i>ψ(0)</i> to vanish.</p><p><b>(d) (3 points)</b> Replace the Coulomb interaction by an arbitrary central <i>V(r)</i> and identify exactly which parts of the reduction remain valid.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 14,
+   "title": "Atomic scales from balance",
+   "prompt": "<p>Before solving the radial equation, estimate the characteristic radius and binding energy by balancing kinetic localization against Coulomb attraction.</p><p><b>(a) (3 points)</b> Construct the two competing energy scales for a state localized to radius <i>a</i>.</p><p><b>(b) (3 points)</b> Minimize the estimated total energy and recover <i>a<sub>0</sub></i> and the ground binding scale.</p><p><b>(c) (3 points)</b> Check the dimensions and explain the factor of one half relating <i>E<sub>R</sub></i> and <i>κ/a<sub>0</sub></i>.</p><p><b>(d) (3 points)</b> Predict how the scales change if the charge product doubles while the particle mass remains fixed.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 15,
+   "title": "Series recurrence and energy quantization",
+   "prompt": "<p>For an <span class=\"fl-inline\">s</span> state write <span class=\"fl-inline\">f=e^{-\\alpha\\rho}\\sum_{k=1}^\\infty a_k\\rho^k</span>, with <span class=\"fl-inline\">\\alpha^2=-\\varepsilon</span> and <span class=\"fl-inline\">a_{k+1}=2(\\alpha k-1)a_k/[k(k+1)]</span>.</p><p><b>(a) (3 points)</b> Explain the exponential and the starting power separately.</p><p><b>(b) (3 points)</b> Obtain the <span class=\"fl-inline\">n=2</span> polynomial from <span class=\"fl-inline\">a_1=1</span>.</p><p><b>(c) (3 points)</b> Explain why a generic nonterminating series fails despite the explicit decay factor.</p><p><b>(d) (3 points)</b> Derive the bound energies and describe their continuum limit.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 15,
+   "title": "First three s-states and radial probability",
+   "prompt": "<p>A radial detector records equal-width shells for the <i>1s</i>, <i>2s</i>, and <i>3s</i> hydrogen states.</p><p><b>(a) (3 points)</b> State unnormalized amplitudes for the three states and count their radial nodes.</p><p><b>(b) (3 points)</b> Derive the location of the most probable <i>1s</i> radius while identifying the point of maximum density.</p><p><b>(c) (3 points)</b> Explain what the sign change across a <i>2s</i> node means and what it does not mean.</p><p><b>(d) (3 points)</b> Design a qualitative shell histogram that distinguishes <i>1s</i> from <i>2s</i> without measuring energy.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 15,
+   "title": "Rotations determine angular amplitudes",
+   "prompt": "<p>An <i>l=1</i> state is prepared with definite <i>m=0</i> about the laboratory z-axis, and position direction is later recorded.</p><p><b>(a) (3 points)</b> Explain why rotation amplitudes can determine the directional wavefunction from projection-zero information.</p><p><b>(b) (3 points)</b> Write the angular amplitude and obtain its normalized directional probability density.</p><p><b>(c) (3 points)</b> Predict the result after the prepared orbital is coherently rotated from z to x.</p><p><b>(d) (3 points)</b> Distinguish the rotated pure state from an incoherent mixture of <i>m=+1</i> and <i>m=-1</i>.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 15,
+   "title": "Parity and angular nodes",
+   "prompt": "<p>A set of s, p, and d orbitals is subjected to spatial inversion and then probed by an odd-parity electric-dipole operator.</p><p><b>(a) (3 points)</b> Derive or state the orbital parity rule and classify s, p, and d.</p><p><b>(b) (3 points)</b> Relate parity to the sign pattern and nodal plane of a real p-orbital.</p><p><b>(c) (3 points)</b> Use parity alone to decide which of the s-p, p-d, and s-d dipole matrix elements may be nonzero.</p><p><b>(d) (3 points)</b> Explain why parity is independent of the magnetic quantum number and of the chosen real-orbital basis.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 16,
+   "title": "Separation constant and centrifugal term",
+   "prompt": "<p>The spatial eigenfunction is separated as <i>F<sub>l</sub>(r)Y<sub>lm</sub>(θ,φ)</i> in the Coulomb equation.</p><p><b>(a) (3 points)</b> Explain why radial and angular expressions must equal a separation constant.</p><p><b>(b) (3 points)</b> Show that the angular eigenvalue is <i>l(l+1)</i> and write the resulting radial equation.</p><p><b>(c) (3 points)</b> Obtain the two leading power-law branches near the origin and select the physical one.</p><p><b>(d) (3 points)</b> Interpret the inverse-square term and compare an s-state with a d-state near the nucleus.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 16,
+   "title": "General recurrence and quantum-number restrictions",
+   "prompt": "<p>Write the reduced radial function as <span class=\"fl-inline\">u=e^{-\\alpha\\rho}\\sum_k a_k\\rho^k</span>. For orbital label <span class=\"fl-inline\">\\ell</span> the recursion is <span class=\"fl-inline\">[k(k+1)-\\ell(\\ell+1)]a_{k+1}=2(\\alpha k-1)a_k</span>.</p><p><b>(a) (3 points)</b> Find the first free coefficient using regularity and the vanishing factor on the left.</p><p><b>(b) (3 points)</b> Determine the last coefficient and the energy from the large-radius behavior.</p><p><b>(c) (3 points)</b> Give the allowed ranges of <span class=\"fl-inline\">n,\\ell,m</span> and apply them to <span class=\"fl-inline\">n=3</span>.</p><p><b>(d) (3 points)</b> Which results depend on the Coulomb form and which apply to other central potentials?</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 16,
+   "title": "Degeneracy and state counting",
+   "prompt": "<p>An ideal hydrogen atom is prepared in the <i>n=4</i> energy manifold, with external fields, spin-orbit effects, and radiative corrections ignored.</p><p><b>(a) (3 points)</b> Count the spatial states by summing magnetic multiplicities.</p><p><b>(b) (3 points)</b> Include electron spin and distinguish state count from electron capacity in a many-electron shell.</p><p><b>(c) (3 points)</b> Construct one real orbital as a coherent combination of degenerate m-states and explain why it remains stationary.</p><p><b>(d) (3 points)</b> List three perturbations that can split the degeneracy and state which labels each may distinguish.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 16,
+   "title": "Orbital gallery and node audit",
+   "prompt": "<p>Compare the hydrogen orbitals <i>3s</i>, <i>3p</i>, <i>3d</i>, and a real <i>2p<sub>x</sub></i> using radial behavior, angular nodes, and phase.</p><p><b>(a) (3 points)</b> Give the radial-node count and leading small-radius power for each <i>n=3</i> orbital.</p><p><b>(b) (3 points)</b> Describe how angular and radial nodes appear in a signed orbital drawing and in a probability plot.</p><p><b>(c) (3 points)</b> Explain precisely why <i>2p<sub>x</sub></i> has no definite <i>L<sub>z</sub></i> even though it has definite <i>L<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Rank the three <i>n=3</i> l-families by sensitivity to a short-range central perturbation and justify the ranking.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 17,
+   "title": "Helium and the failure of exact separation",
+   "prompt": "<p>Two electrons interact with a charge-<i>+2e</i> nucleus. The nucleus is fixed, but electron-electron repulsion is retained.</p><p><b>(a) (3 points)</b> Write the complete nonrelativistic spatial Hamiltonian and identify the coupling term.</p><p><b>(b) (3 points)</b> Explain why a product of two independent hydrogenic orbitals is not an exact eigenfunction.</p><p><b>(c) (3 points)</b> Show how opposite spins permit the approximate <i>1s<sup>2</sup></i> ground configuration without violating exclusion.</p><p><b>(d) (3 points)</b> Describe what the central-field approximation changes and one correlation effect it misses.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 17,
+   "title": "Subshell capacity and lithium penetration",
+   "prompt": "<p>Use a spherical central-field model to compare the first three electrons beyond the hydrogen problem.</p><p><b>(a) (3 points)</b> Derive the capacity <i>2(2l+1)</i> and apply it to s, p, and d subshells.</p><p><b>(b) (3 points)</b> Explain the <i>1s<sup>2</sup></i> helium closure and why the next electron must enter a different spin orbital.</p><p><b>(c) (3 points)</b> Use near-origin behavior and screening to explain lithium's <i>1s<sup>2</sup>2s<sup>1</sup></i> configuration.</p><p><b>(d) (3 points)</b> Predict how ionizing lithium changes screening for the remaining electrons and state why an exact number needs a better calculation.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 17,
+   "title": "Second-period construction",
+   "prompt": "<p>Construct the qualitative ground configurations from lithium through neon using central-field orbitals, exclusion, and repulsion.</p><p><b>(a) (3 points)</b> Give the filling sequence and the capacity checkpoints from Li through Ne.</p><p><b>(b) (3 points)</b> Explain why different <i>2p</i> spatial orbitals are singly occupied before pairing.</p><p><b>(c) (3 points)</b> Predict the broad ionization trend across the period and identify the nitrogen-to-oxygen deviation.</p><p><b>(d) (3 points)</b> State two reasons the box-filling picture is an approximation rather than the exact many-electron wavefunction.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 17,
+   "title": "Third-period recurrence and noble-gas closure",
+   "prompt": "<p>Compare the second and third periods through their outer-shell patterns and chemical implications.</p><p><b>(a) (3 points)</b> Map sodium through argon onto the lithium-through-neon outer configurations.</p><p><b>(b) (3 points)</b> Explain why recurring valence occupancy can produce recurring chemistry despite different principal numbers.</p><p><b>(c) (3 points)</b> Contrast argon with magnesium to show why a filled s-subshell is not enough for noble-gas stability.</p><p><b>(d) (3 points)</b> Predict one trend and one anomaly in third-period first ionization energies from this model.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 18,
+   "title": "Pairing anomalies in p shells",
+   "prompt": "<p>Measured first-ionization trends show local decreases from nitrogen to oxygen and from phosphorus to sulfur.</p><p><b>(a) (3 points)</b> Draw or describe the relevant p-subshell occupancies before ionization.</p><p><b>(b) (3 points)</b> Use exclusion and repulsion to explain each local decrease.</p><p><b>(c) (3 points)</b> Explain why the result does not imply that oxygen or sulfur has smaller nuclear charge.</p><p><b>(d) (3 points)</b> Predict how a strong external field that substantially splits the three p-orbital energies could alter the simple occupancy argument.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 18,
+   "title": "Transition-series onset",
+   "prompt": "<p>After argon, the <i>4s</i> and <i>3d</i> subshells lie close enough that simple principal-number ordering fails.</p><p><b>(a) (3 points)</b> Explain why potassium and calcium are described first with <i>4s</i> occupation.</p><p><b>(b) (3 points)</b> State how the five d spatial orbitals support a ten-electron transition series.</p><p><b>(c) (3 points)</b> Explain why 4s and 3d ordering can change as electrons are added or removed.</p><p><b>(d) (3 points)</b> Identify one experimentally testable consequence of the near-degeneracy.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 18,
+   "title": "Chromium, copper, and flexible configurations",
+   "prompt": "<p>Approximate neutral-atom configurations are commonly written <i>3d<sup>5</sup>4s<sup>1</sup></i> for chromium and <i>3d<sup>10</sup>4s<sup>1</sup></i> for copper.</p><p><b>(a) (3 points)</b> Verify the electron counts and identify the corresponding naive alternatives.</p><p><b>(b) (3 points)</b> Explain why small energy shifts can favor the observed approximate patterns.</p><p><b>(c) (3 points)</b> Clarify what configuration notation asserts and what it does not assert about the exact many-electron state.</p><p><b>(d) (3 points)</b> Predict why ionization or chemical bonding may change the apparent 4s and 3d occupancies.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 18,
+   "title": "Filled shells and chemical inactivity",
+   "prompt": "<p>Helium, neon, argon, and krypton are comparatively inert, while beryllium and magnesium have filled outer s-subshells but remain reactive.</p><p><b>(a) (3 points)</b> Compare the relevant shell closures using orbital capacities.</p><p><b>(b) (3 points)</b> Explain inertness in terms of both electron removal and electron addition energies.</p><p><b>(c) (3 points)</b> Use Be or Mg to refute the claim that any paired s orbital guarantees inertness.</p><p><b>(d) (3 points)</b> State two physical interactions a neutral closed-shell atom can still have with its environment.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 18,
+   "title": "Model audit from hydrogen to krypton",
+   "prompt": "<p>A student claims that the entire periodic table through krypton follows exactly by filling unmodified hydrogen orbitals in increasing <i>n</i>.</p><p><b>(a) (3 points)</b> Identify which hydrogen results remain useful in a many-electron central field.</p><p><b>(b) (3 points)</b> Identify which hydrogen degeneracy fails and explain screening and penetration as the cause.</p><p><b>(c) (3 points)</b> Use exclusion and repulsion to account for capacities, p-shell pairing, and the transition-series complication.</p><p><b>(d) (3 points)</b> Give a balanced final assessment of the claim, including two successes, three limitations, and one route to improvement.</p>",
+   "section": "6"
+  }
+ ]
+});

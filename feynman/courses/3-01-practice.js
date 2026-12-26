@@ -1,0 +1,744 @@
+Feynman.add('3-01', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>An atomic detector gives one localized spot per trial, while thousands of identical preparations build a reproducible nonuniform histogram. Which interpretation accounts for both observations?</p>",
+   "choices": [
+    "The most frequent bin must receive every hit on the next run.",
+    "Individual hits are localized, while amplitudes determine the probabilities sampled by repeated trials.",
+    "Each atom deposits a fraction of a hit in every occupied bin.",
+    "Localized hits prove that all possible routes must be combined as exclusive classical events."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>A normalized state has complex components <span class=\"fl-inline\">\\psi_a</span> in an orthonormal detector basis with exhaustive outcomes. Which rule predicts their relative frequencies?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">P(a)=|\\psi_a|^2</span> and <span class=\"fl-inline\">\\sum_aP(a)=1</span>",
+    "<span class=\"fl-inline\">P(a)=\\psi_a</span>",
+    "<span class=\"fl-inline\">P(a)=\\psi_a^2</span>",
+    "<span class=\"fl-inline\">P(a)=|\\psi_a|</span> without further normalization"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Repeated atomic trials have stable relative frequencies but need not repeat the same outcome. Which reasoning step introduces phase without sacrificing nonnegative normalized probabilities?</p>",
+   "choices": [
+    "Assign a complex probability to each observed frequency.",
+    "Replace every amplitude by its magnitude before combining routes.",
+    "Combine coherent amplitudes, then take absolute squares for the normalized detector outcomes.",
+    "Square each complex sum without taking its conjugate."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-04",
+   "page": 5,
+   "prompt": "<p>A classical bullet experiment has route fractions <span class=\"fl-inline\">w_1,w_2</span> and broad, strongly overlapping conditional impact curves. With both openings available, what should the accumulated histogram look like?</p>",
+   "choices": [
+    "Individual hits build a weighted sum of the two impact curves.",
+    "Overlap cancels the counts wherever the two curves are equal.",
+    "There must be exactly two distinct peaks regardless of the overlap.",
+    "Only the curve for the more probable route remains."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>The classical bullet densities <span class=\"fl-inline\">q_1</span> and <span class=\"fl-inline\">q_2</span> conditional on their routes each integrate to one. Route fractions satisfy <span class=\"fl-inline\">w_1+w_2=1</span>. Which expression gives the both-open density for arbitrary fractions?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">q_1(x)+q_2(x)</span>",
+    "<span class=\"fl-inline\">[q_1(x)+q_2(x)]/2</span>",
+    "<span class=\"fl-inline\">w_1q_1(x)+w_2q_2(x)</span>",
+    "<span class=\"fl-inline\">w_1w_2q_1(x)q_2(x)</span>"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>A bullet lands in a small screen bin after using exactly one of two openings. Which argument derives the bin probability without inventing an interference phase?</p>",
+   "choices": [
+    "Multiply the probabilities of hitting the bin through each opening.",
+    "Partition the bin event by route and add the two joint probabilities.",
+    "Add the two probabilities conditional on their routes with no weights.",
+    "Subtract the impacts in the overlap of the two screen curves."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-07",
+   "page": 6,
+   "prompt": "<p>At one sensor, opening a second water-wave route lowers the measured intensity. Which physical account explains how adding a route can reduce a signal?</p>",
+   "choices": [
+    "The two fields can have opposing phases at that sensor.",
+    "The second route must transport negative energy.",
+    "Two positive one-route intensities cancel when added.",
+    "Opening a route must reduce the wave speed everywhere."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-08",
+   "page": 6,
+   "prompt": "<p>Let <span class=\"fl-inline\">I_j=|h_j|^2</span> for two coherent wave fields reaching one detector. Which intensity formula includes the term responsible for alternating bright and dark positions?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">I_1+I_2</span>",
+    "<span class=\"fl-inline\">(|h_1|+|h_2|)^2</span>",
+    "<span class=\"fl-inline\">I_1+I_2+2\\operatorname{Re}(h_1h_2)</span>",
+    "<span class=\"fl-inline\">I_1+I_2+2\\operatorname{Re}(h_1^*h_2)</span>"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-09",
+   "page": 6,
+   "prompt": "<p>A student squares each one-route wave field before combining them and obtains no dark bands. Which correction restores the proper two-route derivation?</p>",
+   "choices": [
+    "Multiply the two one-route intensities.",
+    "Superpose the fields and then take the squared magnitude.",
+    "Add a common phase to both intensities.",
+    "Average the field phases before taking the squared magnitude of one field."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-10",
+   "page": 7,
+   "prompt": "<p>Electrons are spaced so widely that only one is in the apparatus, yet the both-open histogram develops fringes. Which conclusion follows from that result?</p>",
+   "choices": [
+    "Each electron yields a localized hit sampled from an interference pattern.",
+    "Fringes require simultaneous collisions between electrons passing different slits.",
+    "A single electron must deposit a whole fringe pattern on every trial.",
+    "With only one electron present the two one-slit probabilities always add."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-11",
+   "page": 7,
+   "prompt": "<p>At screen coordinate <span class=\"fl-inline\">x</span>, coherent unrecorded electron routes contribute amplitudes <span class=\"fl-inline\">\\phi_1(x)</span> and <span class=\"fl-inline\">\\phi_2(x)</span> in the same normalization. Which expression predicts the both-open count density?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">|\\phi_1|^2+|\\phi_2|^2</span>",
+    "<span class=\"fl-inline\">|\\phi_1\\phi_2|^2</span>",
+    "<span class=\"fl-inline\">|\\phi_1+\\phi_2|^2</span>",
+    "<span class=\"fl-inline\">|\\phi_1|+|\\phi_2|</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-12",
+   "page": 7,
+   "prompt": "<p>The one-slit histograms are known, but their sum misses the both-open minima. Which next step introduces exactly the missing phase-sensitive contribution?</p>",
+   "choices": [
+    "Renormalize the sum of the histograms by a constant.",
+    "Determine the relative phase and include the cross term from the summed amplitude.",
+    "Multiply the two histograms point by point.",
+    "Use the difference of the two one-slit probabilities at every point."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>Two coherent electron-path phasors have fixed magnitudes as their phase separation varies. What sets the local count density and the ideal fringe visibility?</p>",
+   "choices": [
+    "The common phase fixes both.",
+    "The magnitude ratio fixes the location of every maximum without phase information.",
+    "Relative phase selects the local density, and the magnitude ratio sets visibility.",
+    "The sum of the magnitudes alone fixes both."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>Two indistinguishable paths have amplitudes <span class=\"fl-inline\">a_1e^{i\\theta_1}</span> and <span class=\"fl-inline\">a_2e^{i\\theta_2}</span> with nonnegative <span class=\"fl-inline\">a_j</span>. Put <span class=\"fl-inline\">\\delta=\\theta_2-\\theta_1</span> and <span class=\"fl-inline\">S=a_1^2+a_2^2</span>. Which expression gives the count density?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">S+2a_1a_2\\cos\\delta</span>",
+    "<span class=\"fl-inline\">S+2a_1a_2\\cos(\\theta_1+\\theta_2)</span>",
+    "<span class=\"fl-inline\">S+2a_1a_2\\sin\\delta</span>",
+    "<span class=\"fl-inline\">S+a_1a_2\\cos\\delta</span>"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-15",
+   "page": 8,
+   "prompt": "<p>Starting with <span class=\"fl-inline\">\\phi_1+\\phi_2</span>, what algebraic step exposes the cosine cross term needed to calculate unequal-path fringe visibility?</p>",
+   "choices": [
+    "Multiply the sum by its complex conjugate.",
+    "Add the separate squared magnitudes.",
+    "Divide the first complex amplitude by the second.",
+    "Replace the sum by its real part and square that number."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>A photon becomes correlated with slit 1 or slit 2 and the two outgoing photon states are orthogonal. What happens to the unsorted electron interference term?</p>",
+   "choices": [
+    "It retains its original value.",
+    "It reverses sign at every point.",
+    "It doubles because the photon supplies a second amplitude.",
+    "It vanishes, leaving the sum of the two route probabilities."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>Electron routes of amplitudes <span class=\"fl-inline\">\\phi_1,\\phi_2</span> leave normalized records with overlap <span class=\"fl-inline\">s=\\langle D_1|D_2\\rangle</span>. Set <span class=\"fl-inline\">S=|\\phi_1|^2+|\\phi_2|^2</span>. What is the unsorted screen density?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">S|s|^2</span>",
+    "<span class=\"fl-inline\">S+2\\operatorname{Re}(\\phi_1^*\\phi_2s)</span>",
+    "<span class=\"fl-inline\">S+2|\\phi_1\\phi_2|\\,|s|^2</span>",
+    "<span class=\"fl-inline\">|\\phi_1+\\phi_2|^2</span> for every <span class=\"fl-inline\">s</span>"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>The apparatus record is never read, but its two path states are orthogonal. Which norm calculation explains why ignoring the display does not restore fringes?</p>",
+   "choices": [
+    "Take the squared norm of the joint amplitude at the chosen electron position.",
+    "Replace the record overlap by one because no observer looks.",
+    "Add the two record probabilities and then square that sum.",
+    "Remove the record system from the initial dynamics while keeping the original path amplitudes unchanged."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-19",
+   "page": 10,
+   "prompt": "<p>Two coherent routes lead to the same detector click. A modified apparatus stores orthogonal records of the two routes. How should the unsorted click probabilities be calculated?</p>",
+   "choices": [
+    "Add the separate probabilities in both arrangements.",
+    "Add the amplitudes and square in both arrangements without including the record.",
+    "Add amplitudes before squaring for the unmarked routes and add probabilities for orthogonal records.",
+    "Multiply the route probabilities when the records are orthogonal."
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>A process goes from <span class=\"fl-inline\">i</span> through unrecorded alternatives <span class=\"fl-inline\">j</span> to <span class=\"fl-inline\">f</span>. Write <span class=\"fl-inline\">u_j=A(j\\leftarrow i)</span> and <span class=\"fl-inline\">v_j=A(f\\leftarrow j)</span>. Which expression gives the probability for <span class=\"fl-inline\">f</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\left|\\sum_j v_j u_j\\right|^2</span>",
+    "<span class=\"fl-inline\">\\sum_j|v_j u_j|^2</span>",
+    "<span class=\"fl-inline\">\\left|\\sum_j(v_j+u_j)\\right|^2</span>",
+    "<span class=\"fl-inline\">\\left|\\sum_jv_j\\right|^2\\left|\\sum_j u_j\\right|^2</span>"
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>The two unrecorded chains to a selected detector have successive amplitudes <span class=\"fl-inline\">(1/\\sqrt2,1/\\sqrt2)</span> and <span class=\"fl-inline\">(1/\\sqrt2,i/\\sqrt2)</span>. Which procedure gives the detector probability?</p>",
+   "choices": [
+    "Multiply along each chain, add the products, then take the squared magnitude to obtain <span class=\"fl-inline\">1/2</span>.",
+    "Add the magnitudes of the products and square to obtain <span class=\"fl-inline\">1</span>.",
+    "Multiply all four amplitudes and take the squared magnitude to obtain <span class=\"fl-inline\">1/16</span>.",
+    "Take the ordinary square of the total amplitude to obtain <span class=\"fl-inline\">i/2</span>."
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-22",
+   "page": 11,
+   "prompt": "<p>A slit is narrowed while the incident mean momentum stays fixed. The far-field angular distribution broadens. Which interpretation connects these observations?</p>",
+   "choices": [
+    "The slit increases the mean forward momentum until every direction is equally likely.",
+    "Narrower position and narrower transverse momentum distributions are both required.",
+    "Tighter transverse localization broadens the range of transverse wave numbers.",
+    "The momentum distribution can broaden only if a second detector measures position."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-23",
+   "page": 11,
+   "prompt": "<p>For a normalized state with finite standard deviations of canonical position <span class=\"fl-inline\">x</span> and momentum <span class=\"fl-inline\">p_x</span>, which is the sharp universal lower bound?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge h</span>",
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar</span>",
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span>",
+    "<span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge0</span> with no stronger bound"
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-24",
+   "page": 11,
+   "prompt": "<p>Why must a packet localized to a short interval contain a broad range of wave numbers even before any second measurement is attempted?</p>",
+   "choices": [
+    "Many spatial frequencies are needed to form a narrow envelope.",
+    "One plane wave can be localized by changing its common phase.",
+    "A later momentum measurement sends a disturbance back to the aperture.",
+    "Increasing the mean wave number always narrows the position density."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>With the individual route contributions independently calibrated, which observation most directly distinguishes coherent electron interference from an exclusive classical mixture?</p>",
+   "choices": [
+    "Each electron produces a localized detector click.",
+    "Many repetitions are needed to estimate a distribution.",
+    "Blocking both openings prevents transmission.",
+    "The both-open pattern has a dark fringe where both single-route contributions are positive."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-26",
+   "page": 12,
+   "prompt": "<p>An atomic experiment reaches energies where relativistic effects and particle creation matter. Which part of the nonrelativistic treatment must be revised?</p>",
+   "choices": [
+    "Keep a fixed-particle nonrelativistic Hamiltonian at every energy.",
+    "Assign equal probabilities to all allowed outcomes.",
+    "Use relativistic dynamics and include the extra possible particles while retaining amplitude-based probabilities.",
+    "Replace all amplitudes with classical paths."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-27",
+   "page": 12,
+   "prompt": "<p>Every component of a normalized atomic state is multiplied by the same factor <span class=\"fl-inline\">e^{i\\chi}</span> for real <span class=\"fl-inline\">\\chi</span>. What happens to the predicted detector histogram?</p>",
+   "choices": [
+    "It stays unchanged.",
+    "Every count probability acquires the phase <span class=\"fl-inline\">e^{2i\\chi}</span>.",
+    "It shifts by one fringe for any nonzero <span class=\"fl-inline\">\\chi</span>.",
+    "The normalization is lost unless <span class=\"fl-inline\">\\chi</span> is a multiple of <span class=\"fl-inline\">2\\pi</span>."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-28",
+   "page": 12,
+   "prompt": "<p>A spin filter replaces the position screen but keeps a reproducible preparation and discrete outcomes. Which use of the atomic-mechanics framework transfers correctly?</p>",
+   "choices": [
+    "Infer one pre-existing spin trajectory from the localized detector spot and ignore the filter orientation.",
+    "Add probabilities for incompatible spin-filter orientations as if they were simultaneous exclusive outcomes.",
+    "Assign amplitudes in the chosen spin basis and take their absolute squares for the channel probabilities.",
+    "Treat the spin amplitude as a literal material density distributed through the magnet."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-29",
+   "page": 12,
+   "prompt": "<p>Opening slit 2 now deforms slit 1 and changes the scattering of bullets that use route 1. Which conclusion about the original additive control model is justified?</p>",
+   "choices": [
+    "Keep the old conditional curves because classical routes are exclusive.",
+    "Add a phase cross term to the old curves.",
+    "Recalibrate the route densities and weights for the new geometry, then add the weighted densities.",
+    "Assume equal route weights to correct any deformation."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-30",
+   "page": 13,
+   "prompt": "<p>Slit 2 is blocked without changing the conditional impacts through slit 1. How should the distribution among surviving bullets compare with the old contribution <span class=\"fl-inline\">w_1q_1</span> for <span class=\"fl-inline\">0&lt;w_1&lt;1</span>?</p>",
+   "choices": [
+    "It stays <span class=\"fl-inline\">w_1q_1</span>.",
+    "Retain the blocked route contribution to make the integral one.",
+    "It becomes <span class=\"fl-inline\">q_1^2</span>.",
+    "It becomes <span class=\"fl-inline\">q_1</span>, which integrates to one."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-31",
+   "page": 13,
+   "prompt": "<p>Which feature of the classical two-opening bullet calculation provides the useful control for an electron interference experiment?</p>",
+   "choices": [
+    "Require localized individual impacts.",
+    "Compare the measured pattern with a weighted sum of the exclusive route histograms.",
+    "Require that the two impact curves have no spatial overlap.",
+    "Assign an adjustable relative phase to the two classical weights."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-32",
+   "page": 13,
+   "prompt": "<p>A broadband source and a path delay give rapidly varying relative phases that sample the phase circle nearly uniformly during an exposure. What happens to the time-averaged wave intensity?</p>",
+   "choices": [
+    "Both route intensities average to zero.",
+    "It approaches <span class=\"fl-inline\">I_1+I_2</span> as the cross term averages away.",
+    "It approaches the fully constructive value at every position.",
+    "The phase spread increases visibility above one."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-33",
+   "page": 13,
+   "prompt": "<p>Two wave paths have equal magnitude <span class=\"fl-inline\">A</span> and a uniformly random relative phase. What is the average intensity in units where one path gives <span class=\"fl-inline\">A^2</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">A^2</span>",
+    "<span class=\"fl-inline\">4A^2</span>",
+    "<span class=\"fl-inline\">2A^2</span>"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-34",
+   "page": 14,
+   "prompt": "<p>A single-electron experiment has discrete clicks but the same two-route phase geometry. Which part of the classical-wave calculation transfers, and which physical interpretation must change?</p>",
+   "choices": [
+    "Interpret the electron as depositing a continuous fraction of its charge in every fringe.",
+    "Discard the interference term because a click is localized.",
+    "Add click probabilities first, then square their sum to find the wave intensity.",
+    "Keep the amplitude calculation and interpret its normalized square as the probability of a discrete detection."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-35",
+   "page": 14,
+   "prompt": "<p>Vibration changes the relative slit phase randomly during a long exposure. Several different phase shifts occur. What can happen to the accumulated electron pattern?</p>",
+   "choices": [
+    "The phase noise sharpens all the fringes.",
+    "The click rate must become zero.",
+    "Averaging differently shifted patterns can reduce visibility.",
+    "Visibility can fall only when multiple electrons collide."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-36",
+   "page": 14,
+   "prompt": "<p>In the independent-electron regime the emission rate is reduced by 100 at unchanged geometry, wavelength and coherence. Assume negligible background. Which prediction follows for a fixed exposure time?</p>",
+   "choices": [
+    "The fringe spacing increases by 100.",
+    "Relative visibility falls to one hundredth of its old value.",
+    "The normalized distribution becomes uniform.",
+    "Expected counts fall by 100 while the underlying normalized pattern is unchanged."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-37",
+   "page": 15,
+   "prompt": "<p>An electron microscope adds a uniform electrostatic phase to one coherent route without changing its amplitude magnitude. What predicts the displacement of the fringes?</p>",
+   "choices": [
+    "Changes in the separate one-arm probabilities alone.",
+    "The added relative phase in the interference term.",
+    "A common phase that multiplies the complete state.",
+    "A compulsory change in the total number of electrons."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-38",
+   "page": 15,
+   "prompt": "<p>A screen is moved into the near field of two appreciably wide slits. How should the estimate <span class=\"fl-inline\">\\Delta x=\\lambda L/d</span> be reconsidered?</p>",
+   "choices": [
+    "Treat it as exact for arbitrary distances and slit widths.",
+    "Replace the slit separation by the slit width.",
+    "Add the intensities of all aperture points without their phases.",
+    "Integrate the propagated amplitudes over each aperture using a suitable near-field or exact model."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-39",
+   "page": 15,
+   "prompt": "<p>A beam’s electron momentum doubles at fixed screen distance <span class=\"fl-inline\">L</span> and slit separation <span class=\"fl-inline\">d</span>. What happens to the small-angle far-field fringe spacing?</p>",
+   "choices": [
+    "It quadruples.",
+    "It doubles.",
+    "It stays fixed.",
+    "It halves."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-40",
+   "page": 15,
+   "prompt": "<p>A coherent transport device adds a controlled phase to only one arm. Which phase-engineering conclusion follows from the two-phasor derivation?</p>",
+   "choices": [
+    "A phase in one arm modulates the output periodically.",
+    "Output probabilities grow without bound as the phase increases.",
+    "The phase can change counts only if it is applied equally to both arms.",
+    "The one-arm intensities alone specify the output."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-41",
+   "page": 16,
+   "prompt": "<p>A real path detector has many environmental degrees of freedom and imperfect efficiency. Which statement correctly identifies the boundary of the two-record model?</p>",
+   "choices": [
+    "Include the detector and environmental states, along with the probability of each recorded outcome.",
+    "Treat every missed click as proof that the two route states are identical.",
+    "Identify visibility with detector efficiency in every setup.",
+    "Ignore a recoil record unless a person reads it."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-42",
+   "page": 16,
+   "prompt": "<p>With otherwise ideal balanced paths, let the marker overlap magnitude <span class=\"fl-inline\">r</span> decrease from one to zero. What happens to fringe visibility?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\mathcal V=1-r</span>",
+    "<span class=\"fl-inline\">\\mathcal V=r</span>",
+    "<span class=\"fl-inline\">\\mathcal V=r^2</span>",
+    "<span class=\"fl-inline\">\\mathcal V=1</span> throughout"
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-43",
+   "page": 16,
+   "prompt": "<p>Orthogonal route markers are measured in the equal sum and difference basis. The coherent electron data are sorted by the two results. What pattern is expected for balanced paths?</p>",
+   "choices": [
+    "Both subsets have maxima at the same locations.",
+    "Sorting restores fringes in the sum of all screen hits.",
+    "Neither subset can exhibit fringes.",
+    "The subsets can show complementary fringes that cancel in their sum."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-44",
+   "page": 17,
+   "prompt": "<p>Only the abstract sum-and-product rules are supplied for a new atom. Which additional information is required before a numerical transition probability can be calculated?</p>",
+   "choices": [
+    "Only the number of intermediate routes.",
+    "The preparation, relevant state space, dynamics and measurement, or equivalent transition data.",
+    "The fact that the total probability is one.",
+    "A common phase convention without any dynamical input."
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-45",
+   "page": 17,
+   "prompt": "<p>For one selected output, first allow only a chain of amplitude <span class=\"fl-inline\">a</span>. Then add an indistinguishable chain of amplitude <span class=\"fl-inline\">-a</span> without changing the first. Which pair of probabilities follows?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">|a|^2</span> then <span class=\"fl-inline\">2|a|^2</span>",
+    "<span class=\"fl-inline\">|a|^2</span> then <span class=\"fl-inline\">4|a|^2</span>",
+    "<span class=\"fl-inline\">|a|^2</span> then <span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">a</span> then <span class=\"fl-inline\">-a</span>"
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-46",
+   "page": 17,
+   "prompt": "<p>A quantum circuit contains two coherent branches followed by a common readout. Which use of the chapter's composition rules is legitimate?</p>",
+   "choices": [
+    "Square the amplitudes after each gate and discard the phases.",
+    "Multiply gate amplitudes along each branch, sum for one readout, then take the absolute square.",
+    "Add consecutive gate amplitudes and multiply across alternative branches.",
+    "Sum amplitudes across distinct recorded output labels before squaring."
+   ],
+   "section": "7"
+  },
+  {
+   "id": "MCQ-47",
+   "page": 17,
+   "prompt": "<p>Why does the Cartesian bound <span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span> need care before being applied to an angle and its angular momentum on a ring?</p>",
+   "choices": [
+    "Angular momentum never has a sharp value.",
+    "A periodic coordinate needs appropriately defined observables, domains and spread measures.",
+    "Angular momentum has no units of action.",
+    "Every angle is a single-valued Cartesian coordinate with no boundary issue."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-48",
+   "page": 18,
+   "prompt": "<p>Which check supports the claim that a Gaussian packet attains the standard position–momentum uncertainty bound?</p>",
+   "choices": [
+    "Its two widths are both zero.",
+    "The product has units of energy.",
+    "Every packet with a Gaussian position density has the same minimum product regardless of phase.",
+    "For an unchirped Gaussian the widths <span class=\"fl-inline\">s</span> and <span class=\"fl-inline\">\\hbar/(2s)</span> have a fixed product with units of action."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-49",
+   "page": 18,
+   "prompt": "<p>An estimate of atomic size balances localization kinetic energy with Coulomb attraction. Which transfer of the uncertainty argument is valid?</p>",
+   "choices": [
+    "Both kinetic and attractive energies grow in magnitude as <span class=\"fl-inline\">1/a</span>, fixing no scale.",
+    "Tighter localization reduces momentum and kinetic energy.",
+    "Coulomb attraction dominates the kinetic cost at arbitrarily small <span class=\"fl-inline\">a</span>.",
+    "A kinetic cost scaling as <span class=\"fl-inline\">1/a^2</span> competes with attraction scaling as <span class=\"fl-inline\">-1/a</span>."
+   ],
+   "section": "8"
+  },
+  {
+   "id": "MCQ-50",
+   "page": 18,
+   "prompt": "<p>An independent electron source is dimmed by a factor of 100 without loss of coherence. A bin used to average <span class=\"fl-inline\">10\\,000</span> counts per exposure with negligible background. What restores the original fractional counting precision?</p>",
+   "choices": [
+    "Increase the exposure by 10 because the noise scales as a square root.",
+    "Increase the exposure by 100 to collect the original expected count.",
+    "Keep the exposure fixed because the normalized pattern is unchanged.",
+    "Halve the exposure to reduce the absolute counting noise."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "FRQ-01",
+   "page": 19,
+   "title": "Bullet control distribution",
+   "prompt": "<p>A classical source sends fraction <i>f</i> of detected bullets through slit 1 and <i>1-f</i> through slit 2, with normalized conditional densities <i>q<sub>1</sub>(x)</i> and <i>q<sub>2</sub>(x)</i>.</p><p><b>(a) (3 points)</b> Define <i>q<sub>1</sub>,q<sub>2</sub></i> as conditional densities and <i>f,1-f</i> as route weights. Explain why the two route labels describe exclusive classical alternatives.</p><p><b>(b) (3 points)</b> Construct the both-open density from the joint route events and prove by integration that it is normalized.</p><p><b>(c) (3 points)</b> Describe the histogram's allowed overlap and explain which phase-sensitive feature it cannot contain. State what blocking either slit does to the model.</p><p><b>(d) (3 points)</b> Suppose opening slit 2 changes the scattering law near slit 1. Which assumption fails? Design a route-tagged measurement with both slits open and specify the one-slit controls needed to test the repaired prediction.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 19,
+   "title": "Coherent wave extrema",
+   "prompt": "<p>Two equal monochromatic wave amplitudes <i>A</i><span class=\"fl-inline\">e^{i\\theta_1}</span> and <i>A</i><span class=\"fl-inline\">e^{i\\theta_2}</span> reach a point.</p><p><b>(a) (3 points)</b> Write the total field from the two amplitudes and identify the relative phase <i>δ</i> that can affect intensity.</p><p><b>(b) (3 points)</b> Derive <i>I(δ)</i> by multiplying the field by its complex conjugate. Do not skip the cross terms.</p><p><b>(c) (3 points)</b> Find the maximum and minimum intensity and compare each with the one-path value <i>A<sup>2</sup></i> and the incoherent sum <i>2A<sup>2</sup></i>.</p><p><b>(d) (3 points)</b> Average the result for a uniformly fluctuating phase, then repeat the extrema calculation conceptually when the two path magnitudes are unequal.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 19,
+   "title": "Single-electron evidence",
+   "prompt": "<p>Electrons traverse a two-slit apparatus one at a time; one-slit and both-open distributions are measured.</p><p><b>(a) (3 points)</b> List the three measured distributions needed to compare one-slit and both-open electron runs. Explain why sparse emission rules out an electron-electron collision explanation.</p><p><b>(b) (3 points)</b> Expand <i>|φ<sub>1</sub>+φ<sub>2</sub>|<sup>2</sup></i> and identify which term is absent from an exclusive classical slit mixture.</p><p><b>(c) (3 points)</b> State two observable features that establish localized detection and amplitude interference in the same experiment.</p><p><b>(d) (3 points)</b> Reduce the source flux by a factor of one hundred. Predict the normalized pattern, acquisition time, and one drift control needed for a fair comparison.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 20,
+   "title": "Electron fringe spacing",
+   "prompt": "<p>Electrons of momentum <i>p</i> illuminate narrow slits separated by <i>d</i>, with a screen distance <i>L</i> in the paraxial far field.</p><p><b>(a) (3 points)</b> Relate the electron momentum <i>p</i> to de Broglie wavelength and state the path-difference condition for neighboring maxima.</p><p><b>(b) (3 points)</b> Using the paraxial path difference <i>dx/L</i>, derive the screen spacing in terms of <i>h,p,L,</i> and <i>d</i>.</p><p><b>(c) (3 points)</b> Use your formula to rank the effects of increasing screen distance, slit separation, and electron momentum. Include a dimensional check.</p><p><b>(d) (3 points)</b> Double the momentum and add finite slit width. Predict the new fine-fringe spacing and explain separately what happens to the broad envelope.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 20,
+   "title": "Unequal-path visibility",
+   "prompt": "<p>Two path amplitudes have positive magnitudes <i>a</i>, <i>b</i>, and phase difference <i>δ</i>.</p><p><b>(a) (3 points)</b> Explain why visibility must be calculated from extrema of one coherent phase-dependent probability rather than from two independent path counts.</p><p><b>(b) (3 points)</b> Derive <i>P<sub>max</sub></i>, <i>P<sub>min</sub></i>, and <i>V</i> from <i>P=a<sup>2</sup>+b<sup>2</sup>+2abcosδ</i>.</p><p><b>(c) (3 points)</b> Determine the conditions for unit visibility, zero visibility, and a nonzero minimum. Check that the answers behave properly as one path vanishes.</p><p><b>(d) (3 points)</b> Add a uniform incoherent background to the probability. Recalculate visibility and propose a measurement that distinguishes imbalance from decoherence.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 20,
+   "title": "Partial path distinguishability",
+   "prompt": "<p>Balanced paths correlate with normalized marker states having overlap <i>γ</i>.</p><p><b>(a) (3 points)</b> Write the joint electron-marker state at screen coordinate <i>x</i> and explain why marker overlap, rather than human awareness, decides path coherence.</p><p><b>(b) (3 points)</b> Take the joint norm and derive the term containing <i>γ=</i>⟨ <i>D<sub>1</sub>|D<sub>2</sub></i>⟩.</p><p><b>(c) (3 points)</b> Evaluate the identical-marker, orthogonal-marker, and intermediate-overlap limits, including the effect of the phase of <i>γ</i>.</p><p><b>(d) (3 points)</b> Imagine tuning <i>|γ|</i> continuously. Sketch the expected visibility curve and state a quantitative visibility-distinguishability relation that could be tested.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 20,
+   "title": "Quantum eraser sorting",
+   "prompt": "<p>Balanced electron paths leave orthogonal markers <span class=\"fl-inline\">|D_1\\rangle</span> and <span class=\"fl-inline\">|D_2\\rangle</span>. The electron hits are recorded without sorting. The marker is later measured in a superposition basis.</p><p><b>(a) (3 points)</b> Define the marker superposition outcomes <i>|D<sub>+</sub></i>⟩ and <i>|D<sub>-</sub></i>⟩. Explain why the unsorted electron marginal cannot depend on which marker basis is chosen later.</p><p><b>(b) (3 points)</b> Rewrite the joint state in the <i>D<sub>±</sub></i> basis and derive the two conditional electron amplitudes.</p><p><b>(c) (3 points)</b> Show how the two conditional cross terms are complementary and cancel when the subsets are recombined.</p><p><b>(d) (3 points)</b> Replace the balanced eraser basis by an unequal superposition. Predict the conditional contrasts and explain why delayed sorting is not retrocausation.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 21,
+   "title": "Amplitude normalization",
+   "prompt": "<p>A two-outcome preparation has unnormalized orthogonal-basis amplitudes <i>2</i> and <i>1+i</i>.</p><p><b>(a) (3 points)</b> Compute the squared norm of the two-component amplitude and state the normalization factor required for a valid state.</p><p><b>(b) (3 points)</b> Normalize both components and calculate the probabilities for the original orthogonal basis.</p><p><b>(c) (3 points)</b> Verify that the probabilities sum to one, and explain why the phase of the second component may still be observable in another basis.</p><p><b>(d) (3 points)</b> Construct an explicit two-outcome basis that is sensitive to the relative phase, then prove that a common unit phase changes none of its probabilities.</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 21,
+   "title": "Sequential alternatives",
+   "prompt": "<p>A state reaches detector <i>f</i> through two unobserved intermediates; amplitudes into them are <i>a<sub>j</sub></i> and onward amplitudes are <i>b<sub>j</sub></i>.</p><p><b>(a) (3 points)</b> Draw the two chains from the input through intermediates 1 and 2 to detector <i>f</i>. State which factors multiply and why the chains add coherently.</p><p><b>(b) (3 points)</b> Derive <i>A<sub>f</sub></i> and expand <i>P(f)</i> far enough to display the chain interference term.</p><p><b>(c) (3 points)</b> Identify the relative phase that gives enhancement or suppression and state a normalization check across exhaustive final detectors.</p><p><b>(d) (3 points)</b> Add an orthogonal record of the intermediate label. Recompute the unsorted probability and generalize the coherent expression to <i>N</i> unrecorded intermediates.</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 21,
+   "title": "Global and relative phase",
+   "prompt": "<p>A path state is <span class=\"fl-inline\">(|1\\rangle+e^{i\\delta}|2\\rangle)/\\sqrt2</span>. Use the recombination basis <span class=\"fl-inline\">|\\pm\\rangle=(|1\\rangle\\pm|2\\rangle)/\\sqrt2</span>.</p><p><b>(a) (3 points)</b> Distinguish a phase multiplying the entire state from the relative phase <i>δ</i> between <i>|1</i>⟩ and <i>|2</i>⟩.</p><p><b>(b) (3 points)</b> Project the state onto <i>|+</i>⟩ and <i>|-</i>⟩ and derive both output probabilities.</p><p><b>(c) (3 points)</b> Evaluate the outputs for <i>δ=0,π,</i> and <i>π/2</i>, and verify that their sum is always one.</p><p><b>(d) (3 points)</b> Average over a uniform phase distribution, then repeat the projection setup for unequal path magnitudes and state which contrast changes.</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 21,
+   "title": "Position-momentum estimate",
+   "prompt": "<p>A wave packet has position standard deviation <i>Δ x=5.0 nm</i>.</p><p><b>(a) (3 points)</b> State what standard deviations appear in the canonical position-momentum relation and why the bound does not set either mean value.</p><p><b>(b) (3 points)</b> Insert <i>Δ x=5.0 nm</i>, calculate the minimum <i>Δ p<sub>x</sub></i>, and show the SI units explicitly.</p><p><b>(c) (3 points)</b> Interpret the numerical result as an ensemble spread. Explain what additional condition is required for equality rather than a merely lower bound.</p><p><b>(d) (3 points)</b> Halve the position width and then convert the new momentum bound to an angular spread for a stated longitudinal momentum <i>p<sub>z</sub></i>.</p>",
+   "section": "8"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 22,
+   "title": "Slit diffraction and uncertainty",
+   "prompt": "<p>Electrons of longitudinal momentum <i>p</i> pass through a slit of width <i>a</i>.</p><p><b>(a) (3 points)</b> Explain how passage through a uniformly illuminated slit of width <span class=\"fl-inline\">a</span> prepares a transverse position amplitude. Show how its Fourier transform gives the outgoing transverse momentum amplitude.</p><p><b>(b) (3 points)</b> Use the first diffraction minimum to estimate <i>Δ p<sub>x</sub></i> and the product <i>aΔ p<sub>x</sub></i>.</p><p><b>(c) (3 points)</b> Predict the far-field change when the slit is narrowed by a factor of two and connect it to the uncertainty scale without claiming an exact standard deviation.</p><p><b>(d) (3 points)</b> Compare a rectangular aperture with a Gaussian aperture, emphasizing tail behavior and when the exact equality <i>Δ xΔ p<sub>x</sub>=</i>ℏ<i>/2</i> can hold.</p>",
+   "section": "8"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 22,
+   "title": "Phase averaging",
+   "prompt": "<p>A balanced interferometer has random relative phase <i>δ</i> with density <i>w(δ)</i>.</p><p><b>(a) (3 points)</b> Define the ensemble average over the phase density <i>w(δ)</i> and explain why probabilities, not amplitudes from different trials, are averaged.</p><p><b>(b) (3 points)</b> Starting with <i>P=(1+cosδ)/2</i>, express the mean probability and fringe visibility through ⟨ <i>e<sup>iδ</sup></i>⟩.</p><p><b>(c) (3 points)</b> Evaluate the uniform-phase and sharply peaked limits and interpret the complex phase average geometrically.</p><p><b>(d) (3 points)</b> For Gaussian phase noise of variance <i>s<sup>2</sup></i>, obtain the factor <span class=\"fl-inline\">e^{-s^2/2}</span> and describe how measured visibility can estimate <i>s</i>.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 22,
+   "title": "Detector resolution",
+   "prompt": "<p>An ideal pattern is <i>P(x)=P<sub>0</sub>[1+Vcos(2π x/s)]</i>, but pixels average over width <i>w</i>.</p><p><b>(a) (3 points)</b> Model a detector pixel as a rectangular spatial response and explain why its recorded probability is a convolution rather than the point value <i>P(x)</i>.</p><p><b>(b) (3 points)</b> Average one cosine fringe over a pixel of width <i>w</i> and derive the measured-visibility factor.</p><p><b>(c) (3 points)</b> Evaluate the limits <i>w&lt;&lt; s</i>, <i>w=s/2</i>, and <i>w=s</i>. Explain why blur can imitate decoherence in an unsupplemented measurement.</p><p><b>(d) (3 points)</b> Replace the rectangular pixel by a Gaussian point-spread function and outline a calibration that separates optical blur from loss of path coherence.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 23,
+   "title": "Which-path photon resolution",
+   "prompt": "<p>A microscope distinguishes slits separated by <i>d</i> using scattered light of wavelength <i>λ<sub>γ</sub></i>.</p><p><b>(a) (3 points)</b> Use the microscope resolution scale to relate slit separation, photon wavelength, and numerical aperture. Explain what physical states carry the path record.</p><p><b>(b) (3 points)</b> Derive the approximate condition on <i>λ<sub>γ</sub></i> for resolving the slits and estimate the associated photon momentum scale.</p><p><b>(c) (3 points)</b> Explain why greater record-state distinguishability lowers electron visibility and why this is more precise than saying that observation causes disturbance.</p><p><b>(d) (3 points)</b> Increase the photon wavelength until the slits are unresolved. Predict both the path information and interference trend, and identify a measurable intermediate regime.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 23,
+   "title": "Classical limit through decoherence",
+   "prompt": "<p>A massive interferometer couples to many environmental subsystems, each gaining slightly different states for two paths.</p><p><b>(a) (3 points)</b> Write the two environmental records as products of <span class=\"fl-inline\">N</span> subsystem states. Identify the overlap that multiplies the cross term of the interfering particle.</p><p><b>(b) (3 points)</b> Derive <i>Γ=γ<sub>1</sub>γ<sub>2</sub>...γ<sub>N</sub></i> and evaluate its magnitude when every overlap equals <i>0.999</i> and <i>N=10<sup>6</sup></i>.</p><p><b>(c) (3 points)</b> Explain how a tiny total overlap yields a locally classical-looking mixture without replacing the full quantum state by a trajectory.</p><p><b>(d) (3 points)</b> Describe what a coherent reversal would have to control to restore interference and why uncontrolled macroscopic reversal is practically prohibitive.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 23,
+   "title": "Three coherent alternatives",
+   "prompt": "<p>Three paths contribute equal magnitude <i>a</i> with phases <i>0</i>, <i>2π/3</i>, and <i>4π/3</i>.</p><p><b>(a) (3 points)</b> Place the three equal amplitudes on a phasor diagram at the stated phases and identify the complete event to which they contribute.</p><p><b>(b) (3 points)</b> Evaluate the complex amplitude sum using the cube roots of unity and calculate the event probability.</p><p><b>(c) (3 points)</b> Explain why zero probability does not mean that every one-path amplitude vanished.</p><p><b>(d) (3 points)</b> Mark one path with an orthogonal record, recalculate the coherent pair and separate marked probability, then generalize the cancellation to <i>N</i> equally spaced phases.</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 23,
+   "title": "Probability statistics",
+   "prompt": "<p>A bin has predicted probability <i>p=0.25</i> for each of <i>N=1600</i> independent electrons.</p><p><b>(a) (3 points)</b> Identify the binomial random variable for <i>N</i> independent trials with event probability <i>p</i>, and state its mean and variance.</p><p><b>(b) (3 points)</b> Calculate the expected count, count standard deviation, and fraction standard error for the numbers in the scenario.</p><p><b>(c) (3 points)</b> Decide whether a measured count of 440 is surprising on the sampling scale and explain why such fluctuation does not modify the Born probability.</p><p><b>(d) (3 points)</b> Quadruple the number of electrons and predict the new count and fraction uncertainties. Outline a multi-bin goodness-of-fit test.</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 24,
+   "title": "Context and event definition",
+   "prompt": "<p>Prepare <span class=\"fl-inline\">(|1\\rangle+e^{i\\delta}|2\\rangle)/\\sqrt2</span> on each trial. Use one ensemble to measure the path basis and another to measure the recombination basis <span class=\"fl-inline\">|\\pm\\rangle=(|1\\rangle\\pm|2\\rangle)/\\sqrt2</span>.</p><p><b>(a) (3 points)</b> Explain why path-basis detection and recombination-basis detection are different probability questions rather than simultaneous readings of one answer list.</p><p><b>(b) (3 points)</b> Calculate both path probabilities and both recombination probabilities for the stated state.</p><p><b>(c) (3 points)</b> Evaluate the two bases at <i>δ=0</i> and <i>δ=π/2</i>, checking normalization in each experiment.</p><p><b>(d) (3 points)</b> Insert a path-recording interaction before recombination. Derive the balanced unsorted outputs and describe how weak marking interpolates between the cases.</p>",
+   "section": "7"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 24,
+   "title": "Uncertainty means and spreads",
+   "prompt": "<p>Two packets share <i>Δ x</i> and <i>Δ p</i> but have different mean positions and momenta.</p><p><b>(a) (3 points)</b> Define centered position and momentum variances and explain why two packets may share them while having different means.</p><p><b>(b) (3 points)</b> Apply a spatial translation and a momentum boost to a packet. Show algebraically which moments change and which variances remain fixed.</p><p><b>(c) (3 points)</b> Use the result to correct the claim that uncertainty makes the packet center unknowable.</p><p><b>(d) (3 points)</b> Let a minimum-width Gaussian evolve freely. Derive or justify the growth of its position spread while showing that the uncertainty bound remains satisfied.</p>",
+   "section": "8"
+  }
+ ]
+});

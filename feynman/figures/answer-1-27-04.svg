@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="485" viewBox="0 0 720 485" role="img" aria-labelledby="title description">
+<title id="title">Virtual image formed at a refracting surface</title>
+<desc id="description">Rays fan out from a point in air and bend toward the normal in glass. Their backward extensions meet on the object side of the surface, farther from the vertex than the source.</desc>
+<rect x="1" y="1" width="718" height="483" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="45" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="665">A diverging bundle after refraction</text>
+<path d="M406 76Q370 235 406 394H690V76Z" fill="#192e42" stroke="none" stroke-width="0"/>
+<path d="M406 76Q370 235 406 394" fill="none" stroke="#8ec8ff" stroke-width="3"/>
+<path d="M40 235L680 235" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="294" y="98" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">Air</text>
+<text x="475" y="98" fill="#8ec8ff" font-size="25" text-anchor="middle" font-weight="550">Glass</text>
+<path d="M105.65 235L389.93 183" fill="none" stroke="#ffbe78" stroke-width="3" stroke-dasharray="7 7"/>
+<path d="M238 235L381.45 185.9" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M389.93 183L378.86 193.89L379.59 186.54L374.5 181.18Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M389.93 183L655.93 134.34" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M666 132.5L651.64 142.93L653.72 134.75L648.88 127.82Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M105.65 235L389.93 287" fill="none" stroke="#ffbe78" stroke-width="3" stroke-dasharray="7 7"/>
+<path d="M238 235L381.45 284.1" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M389.93 287L374.5 288.82L379.59 283.46L378.86 276.11Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M389.93 287L655.93 335.66" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M666 337.5L648.88 342.18L653.72 335.25L651.64 327.07Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="105.65" cy="235" r="8" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="238" cy="235" r="8" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="388" cy="235" r="5" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="105.65" y="172" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">Virtual</text>
+<text x="105.65" y="200" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">image</text>
+<text x="238" y="307" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">Object</text>
+<text x="491" y="268" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">Vertex</text>
+<path d="M442 261L398 238" fill="none" stroke="#b5c8df" stroke-width="1.5"/>
+<path d="M388 336L388 404" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M238 336L238 404" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M105.65 336L105.65 404" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M105.65 394L388 394" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M130.65 394L112.69 394" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M105.65 394L116.65 388.72L114.23 394L116.65 399.28Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M363 394L380.96 394" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M388 394L377 399.28L379.42 394L377 388.72Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="246.82" y="426" fill="#ffbe78" font-size="23" text-anchor="middle" font-weight="550">56.5 mm</text>
+<path d="M238 351L388 351" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M263 351L245.04 351" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M238 351L249 345.72L246.58 351L249 356.28Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M363 351L380.96 351" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M388 351L377 356.28L379.42 351L377 345.72Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="313" y="340" fill="#6ee3d2" font-size="23" text-anchor="middle" font-weight="550">30.0 mm</text>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="401" viewBox="0 0 760 401" role="img" aria-labelledby="title description">
+<title id="title">Accounting for the work of a voltage source</title>
+<desc id="description">When the capacitance increases at fixed voltage without losses, the source delivers V squared times the capacitance change. Half becomes field energy and half becomes mechanical work.</desc>
+<rect x="1" y="1" width="758" height="399" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="49" fill="#eff5ff" font-size="28" font-weight="620">Increasing capacitance at fixed voltage</text>
+<text x="380" y="114" fill="#ffb66c" font-size="26" font-weight="600">Work from the source</text>
+<rect x="68" y="139" width="624" height="47" rx="5" fill="#ffb66c" stroke="#ffb66c" stroke-width="0"/>
+<path d="M221 202L221 240.92" fill="none" stroke="#8cc6ff" stroke-width="4"/>
+<path d="M221 251L211.4 230.68L221 235.96L230.6 230.68Z" fill="#8cc6ff"/>
+<rect x="68" y="262" width="305" height="47" rx="5" fill="#8cc6ff" stroke="#8cc6ff" stroke-width="0"/>
+<text x="220" y="294" fill="#101925" font-size="27" font-weight="700">½</text>
+<text x="220" y="357" fill="#8cc6ff" font-size="25" font-weight="600">Field energy gain</text>
+<path d="M540 202L540 240.92" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M540 251L530.4 230.68L540 235.96L549.6 230.68Z" fill="#6ee3d2"/>
+<rect x="387" y="262" width="305" height="47" rx="5" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="0"/>
+<text x="539" y="294" fill="#101925" font-size="27" font-weight="700">½</text>
+<text x="539" y="357" fill="#6ee3d2" font-size="25" font-weight="600">Mechanical work</text>
+<text x="380" y="172" fill="#101925" font-size="26" font-weight="660">V² ΔC</text>
+</g>
+</svg>

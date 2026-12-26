@@ -1,0 +1,602 @@
+Feynman.add('2-07', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>In charge-free vacuum Gauss's law reads <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span>. Substituting <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span> gives</p><span class=\"fl-display\">-\\nabla\\cdot\\nabla\\phi=-\\nabla^2\\phi=0 .</span><p>A linear potential, for instance, satisfies this equation while producing a nonzero uniform electric field.</p>",
+  "other": {
+   "A": "<p>This invents a source proportional to potential and is dimensionally inconsistent without another coefficient.</p>",
+   "B": "<p>Time independence says the problem is static but does not impose the spatial field equation.</p>",
+   "C": "<p>This would require a spatially constant potential and is much stronger than charge-free electrostatics.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>The potentials <span class=\"fl-inline\">\\phi=0</span> and <span class=\"fl-inline\">\\phi=kx</span> are both harmonic, yet their fields differ. Specifying conductor potentials and the outer or far-field boundary conditions distinguishes these candidates. For fixed Dirichlet data their difference must vanish by the maximum principle.</p>",
+  "other": {
+   "A": "<p>Static electric boundary-value problems do not require a magnetic field to select the potential.</p>",
+   "B": "<p>Only the field inside an ideal electrostatic conductor is zero; exterior fields can be substantial.</p>",
+   "C": "<p>The equation is local and geometry independent; spherical symmetry merely makes some solutions easy.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Centered second differences on the square grid give four neighbor values minus four times the central potential. Set the sum to zero and solve for the center.</p><span class=\"fl-display\">\\phi_{\\rm new}=\\frac{8+4+0+0}{4}\\,\\mathrm V=3\\,\\mathrm V</span><p>It lies between the smallest and largest neighboring values, as required.</p>",
+  "other": {
+   "A": "<p>This divides the sum by six even though the two-dimensional stencil has four nearest neighbors.</p>",
+   "B": "<p>One neighbor happens to be at 4 volts. Using it as the center would give a neighbor sum of 12 volts against a required 16 volts.</p>",
+   "C": "<p>This adds rather than averages the neighbors and violates the maximum principle.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>A small discrete residual tests the interior equation. Checking the prescribed potentials tests the boundaries independently. Finally, compare the field at fixed physical points on successive meshes. A solution can satisfy a coarse stencil accurately while still resolving the geometry poorly.</p>",
+  "other": {
+   "A": "<p>No universal theorem puts the maximum field at the center; geometry controls it.</p>",
+   "C": "<p>Visual smoothness can hide a wrong boundary, coarse mesh, or systematic discretization error.</p>",
+   "D": "<p>Potential's additive reference and electrode signs make positivity irrelevant to correctness.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "A",
+  "page": 6,
+  "why": "<p>A complex derivative computed along the real axis is <span class=\"fl-inline\">U_x+iV_x</span>. Taking the increment along the imaginary axis gives <span class=\"fl-inline\">(U_y+iV_y)/i=V_y-iU_y</span>. Equating the two real parts and the two imaginary parts gives</p><span class=\"fl-display\">U_x=V_y,\\qquad U_y=-V_x.</span>",
+  "other": {
+   "B": "<p>These constrain each function separately and are not the analyticity conditions.</p>",
+   "C": "<p>Analytic real and imaginary parts need not have equal values; they are linked through derivatives.</p>",
+   "D": "<p>This would make the gradients identical rather than rotated by ninety degrees.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Square the complex coordinate and separate the real and imaginary terms. The factor <span class=\"fl-inline\">i^2=-1</span> reverses the sign of the <span class=\"fl-inline\">y^2</span> term.</p><span class=\"fl-display\">(x+iy)^2=(x^2-y^2)+i(2xy)</span><p>The real part passes a second check since its Laplacian is <span class=\"fl-inline\">2-2=0</span>.</p>",
+  "other": {
+   "A": "<p>This is linear and does not result from squaring the complex coordinate.</p>",
+   "C": "<p>This is the imaginary part, not the real part.</p>",
+   "D": "<p>The squared modulus <span class=\"fl-inline\">x^2+y^2</span> has Laplacian four. It cannot be a harmonic real part in any open region.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "C",
+  "page": 7,
+  "why": "<p>The Cauchy–Riemann equations make the gradients orthogonal. Substitution gives</p><span class=\"fl-display\">\\nabla U\\cdot\\nabla V=V_y V_x-V_x V_y=0.</span><p>Each gradient is normal to its own contour. When neither gradient vanishes, rotating both normals by a right angle preserves the angle between them.</p>",
+  "other": {
+   "A": "<p>That would make the two curve families tangent rather than orthogonal.</p>",
+   "B": "<p>No fixed forty-five-degree relation follows from analyticity.</p>",
+   "D": "<p>Units do not determine geometry; the derivative relations do.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Differentiate with respect to one coordinate at a time, keeping the other fixed. The two partial derivatives are <span class=\"fl-inline\">2Kx</span> and <span class=\"fl-inline\">-2Ky</span>. Negating both gives</p><span class=\"fl-display\">\\mathbf E=-2Kx\\,\\hat{\\mathbf x}+2Ky\\,\\hat{\\mathbf y}.</span><p>The divergence check gives <span class=\"fl-inline\">-2K+2K=0</span>.</p>",
+  "other": {
+   "B": "<p>This is the gradient rather than minus the gradient.</p>",
+   "C": "<p>This mistakes potential for a one-component field and has incorrect units and geometry.</p>",
+   "D": "<p>In <span class=\"fl-inline\">E_y=-\\partial_y\\phi</span> the outer minus sign cancels the sign of the <span class=\"fl-inline\">-Ky^2</span> derivative.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>For <span class=\"fl-inline\">\\phi=K(x^2-y^2)</span>, the forces are <span class=\"fl-inline\">F_x=-2qKx</span> and <span class=\"fl-inline\">F_y=2qKy</span>. If <span class=\"fl-inline\">qK&gt;0</span> the first force restores the particle toward the axis while the second pushes it away. Changing the charge sign exchanges the two roles.</p>",
+  "other": {
+   "A": "<p>Simultaneous focusing would require curvatures of the same restoring sign. For a two-dimensional harmonic potential the two curvatures sum to zero.</p>",
+   "C": "<p>A quadratic potential produces a field linear in position, not constant.</p>",
+   "D": "<p>Harmonic means zero Laplacian, not zero gradient.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>On a chosen branch set <span class=\"fl-inline\">F(\\zeta)=C\\zeta^{1/2}</span>. The magnitude of the gradient of its real part equals the derivative magnitude.</p><span class=\"fl-display\">|F'(\\zeta)|=\\frac{|C|}{2|\\zeta|^{1/2}}=\\frac{|C|}{2\\sqrt r}</span><p>Thus shrinking the distance by a factor of four doubles the ideal field. A rounded edge limits the singular approximation.</p>",
+  "other": {
+   "B": "<p>This is the potential scaling, not its spatial derivative.</p>",
+   "C": "<p>A linear field would come from a quadratic rather than square-root potential.</p>",
+   "D": "<p>A constant field corresponds locally to a linear potential, not a fractional power.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>A single complex coordinate <span class=\"fl-inline\">\\zeta=x+iy</span> links two spatial derivatives through the Cauchy–Riemann equations. It can describe a field independent of the third coordinate, such as the cross section of a long uniform structure. Arbitrary three-dimensional variation requires additional information.</p>",
+  "other": {
+   "A": "<p>Their purpose is to construct nontrivial harmonic fields.</p>",
+   "B": "<p>Analytic harmonic solutions can be superposed because Laplace's equation is linear.</p>",
+   "C": "<p>Level curves and conformal maps can represent many useful two-dimensional conductor shapes.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>Take a slice with endpoints <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">x+dx</span>. A constant displacement shifts both ends by the same amount and leaves the slice length unchanged. The first-order number density change is therefore</p><span class=\"fl-display\">\\delta n=-n_0\\partial_x s=0.</span><p>A finite sample can still develop surface charge at its ends.</p>",
+  "other": {
+   "A": "<p>Nothing in a constant small displacement removes the electrons.</p>",
+   "C": "<p>That would violate translational symmetry and particle conservation.</p>",
+   "D": "<p>A uniform shift does not compress a material slice.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>A material interval <span class=\"fl-inline\">dx</span> stretches to <span class=\"fl-inline\">(1+\\partial_x s)dx</span>. Conservation of the electron count gives <span class=\"fl-inline\">n(1+\\partial_x s)=n_0</span>. If the derivative is small and positive, the longer interval contains fewer electrons per unit length.</p>",
+  "other": {
+   "A": "<p>That corresponds to compression, or a negative displacement gradient.</p>",
+   "B": "<p>The linear perturbation is small and cannot make a physical number density negative within its validity range.</p>",
+   "C": "<p>An interval keeps its original density only where the local stretch is one. A positive displacement gradient changes that stretch.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>With fixed ions and electron charge <span class=\"fl-inline\">-e</span>, a small longitudinal displacement relative to the ions gives a restoring field <span class=\"fl-inline\">E=n_0es/\\epsilon_0</span> for a mode with no imposed uniform field. Newton's law then gives</p><span class=\"fl-display\">m_e\\ddot s=-\\frac{n_0e^2}{\\epsilon_0}s .</span><p>Compare with <span class=\"fl-inline\">\\ddot s+\\omega_p^2s=0</span> and take the positive square root.</p>",
+  "other": {
+   "A": "<p>This is proportional to a time rather than an inverse time.</p>",
+   "B": "<p>It omits carrier inertia and has inconsistent charge dependence.</p>",
+   "C": "<p>The field is proportional to <span class=\"fl-inline\">e</span> and the force supplies a second factor of <span class=\"fl-inline\">e</span>. The resulting coefficient is <span class=\"fl-inline\">\\omega_p^2</span>, so the frequency also needs a square root.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>The restoring force per unit displacement is proportional to the equilibrium electron density. It sets the squared frequency. Taking a ratio cancels the electron mass and charge.</p><span class=\"fl-display\">\\frac{\\omega'_p}{\\omega_p}=\\sqrt{\\frac{16n_0}{n_0}}=4</span><p>The oscillation period consequently falls to one quarter of its former value.</p>",
+  "other": {
+   "B": "<p>A greater density produces a stronger electric restoring field at a fixed displacement. The period shrinks to a quarter while the angular frequency grows.</p>",
+   "C": "<p>Density sets the restoring field and therefore changes the natural rate.</p>",
+   "D": "<p>This treats frequency as linear in density rather than its square root.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>Number conservation gives the exact local ratio <span class=\"fl-inline\">n/n_0=1/(1+\\partial_x s)</span> for a one-dimensional deformation labeled by the initial position. Expanding <span class=\"fl-inline\">1/(1+a)=1-a+O(a^2)</span> requires small strain. A translation can have a large displacement and zero strain.</p>",
+  "other": {
+   "B": "<p>With no electrons there is no electron plasma to model.</p>",
+   "C": "<p>A unit strain is not small and invalidates the linear expansion.</p>",
+   "D": "<p>That would remove the disturbance instead of approximating a small one.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>The same electric field gives singly charged ions and electrons the same force magnitude. Their accelerations satisfy <span class=\"fl-inline\">|a_i/a_e|=m_e/m_i\\ll1</span>. During one rapid electron oscillation the heavy background therefore moves very little. Slower modes can require ion motion.</p>",
+  "other": {
+   "B": "<p>Electrons are much lighter than ordinary ions.</p>",
+   "C": "<p>Ions are charged; their inertia, not neutrality, motivates the approximation.</p>",
+   "D": "<p>Gauss's law relates charge to field and does not immobilize matter.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>The restoring field couples the motion of many electrons into a collective density mode. Treating this mode as a quantum harmonic oscillator gives</p><span class=\"fl-display\">E_{N+1}-E_N=\\hbar\\omega_p .</span><p>One such excitation is a plasmon, shared by the collective motion of the electron gas.</p>",
+  "other": {
+   "A": "<p>A plasmon is an excitation, not a constituent proton.</p>",
+   "B": "<p>A length scale is not an energy quantum.</p>",
+   "D": "<p>The collective mode is dynamical, whereas an equipotential is geometric.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>Measure potential relative to the neutral bulk. A negative ion has energy <span class=\"fl-inline\">-e\\phi</span>, so its Boltzmann weight grows in a region with positive potential. For equal bulk densities,</p><span class=\"fl-display\">n_-=n_0e^{e\\phi/(k_BT)},\\qquad n_+=n_0e^{-e\\phi/(k_BT)} .</span><p>The induced charge therefore opposes the applied potential.</p>",
+  "other": {
+   "A": "<p>Their charge signs give opposite Boltzmann exponents.</p>",
+   "B": "<p>Positive ions have higher potential energy near positive potential and are depleted.</p>",
+   "D": "<p>Equilibrium permits nonuniform populations balanced by chemical potential and thermal motion.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 14,
+  "why": "<p>The populations contain exponential factors <span class=\"fl-inline\">e^{\\mp e\\phi/(k_BT)}</span>. Keeping just the constant and first-order terms is justified when the magnitude of the exponent is much less than one. This compares electrical energy per ion with thermal energy.</p>",
+  "other": {
+   "A": "<p>This has units and is not an expansion parameter.</p>",
+   "C": "<p>The electron mass does not enter the equilibrium monovalent electrolyte Boltzmann expansion in this way.</p>",
+   "D": "<p>This is a charge density scale, not dimensionless.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>For bulk number density <span class=\"fl-inline\">n_0</span> of each monovalent species, the linearized charge response is proportional to <span class=\"fl-inline\">n_0</span>. Matching it to Poisson's equation gives</p><span class=\"fl-display\">\\lambda_D=\\sqrt{\\frac{\\epsilon k_BT}{2n_0e^2}} .</span><p>At fixed temperature and permittivity, quadrupling the density halves the screening length.</p>",
+  "other": {
+   "A": "<p>The density is in the denominator inside the square root.</p>",
+   "C": "<p>This predicts thicker screening at larger concentration, opposite to the derived coefficient.</p>",
+   "D": "<p>Density explicitly sets the induced charge response.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>A larger thermal energy reduces the concentration change produced by a given weak potential. At fixed density and permittivity the squared screening length is proportional to absolute temperature, so</p><span class=\"fl-display\">\\frac{\\lambda_D(T_2)}{\\lambda_D(T_1)}=\\sqrt{\\frac{T_2}{T_1}}.</span>",
+  "other": {
+   "A": "<p>All parameters in the equilibrium length squared are positive.</p>",
+   "B": "<p>This has the wrong trend and power.</p>",
+   "D": "<p>Even with unchanged density, thermal spreading enters through <span class=\"fl-inline\">k_BT</span> in the screening length squared.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>Divide the potential by its nonzero surface value and substitute <span class=\"fl-inline\">x=\\lambda_D</span>. The exponent is <span class=\"fl-inline\">-1</span>, giving a fraction <span class=\"fl-inline\">e^{-1}\\simeq0.368</span>. This leaves about 37 percent after one screening length.</p>",
+  "other": {
+   "A": "<p>An exponential approaches zero continuously and has no finite cutoff.</p>",
+   "C": "<p>The half-value distance solves <span class=\"fl-inline\">e^{-x/\\lambda_D}=1/2</span>, giving <span class=\"fl-inline\">x=\\lambda_D\\ln 2</span>.</p>",
+   "D": "<p>The bounded solution decays rather than grows away from the surface.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>Differentiate <span class=\"fl-inline\">\\phi=\\phi_0e^{-x/\\lambda_D}</span> along the outward normal. At the planar boundary <span class=\"fl-inline\">E_x(0^+)=\\phi_0/\\lambda_D</span>. The field on the other side vanishes, so the displacement jump gives</p><span class=\"fl-display\">\\sigma=\\epsilon_0 E_x(0^+),\\qquad \\phi_0=\\frac{\\sigma\\lambda_D}{\\epsilon_0}.</span><p>If the model includes solvent polarization, replace <span class=\"fl-inline\">\\epsilon_0</span> with the uniform medium permittivity.</p>",
+  "other": {
+   "A": "<p>Multiplying by permittivity does not produce potential units.</p>",
+   "C": "<p>This reverses both the permittivity and length factors and has wrong units.</p>",
+   "D": "<p>This has electric-field-gradient units rather than volts.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "A",
+  "page": 17,
+  "why": "<p>Adding salt supplies more mobile ions, shortening <span class=\"fl-inline\">\\lambda_D</span>. At fixed separation the screening factor <span class=\"fl-inline\">e^{-x/\\lambda_D}</span> then falls. Like-charged particles can approach closely enough for short-range attractions to bind them, depending on their surface properties.</p>",
+  "other": {
+   "B": "<p>At fixed temperature and permittivity the screening length varies inversely with the square root of the ion density.</p>",
+   "C": "<p>Screening does not require elimination of the underlying surface charge.</p>",
+   "D": "<p>A larger ion population can screen the particle charge over a shorter distance. Stronger repulsion would usually hinder close encounters.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p>Try <span class=\"fl-inline\">e^{kx}</span> in the differential equation. Matching coefficients gives <span class=\"fl-inline\">k^2=1/\\lambda_D^2</span>, with two real roots. For <span class=\"fl-inline\">x&gt;0</span> the positive root makes the potential grow. The boundary condition at infinity leaves</p><span class=\"fl-display\">\\phi(x)=\\phi(0)e^{-x/\\lambda_D}.</span>",
+  "other": {
+   "A": "<p>Cosines solve the equation with the opposite sign.</p>",
+   "B": "<p>This solves the differential equation but violates the boundary condition. At <span class=\"fl-inline\">x=3\\lambda_D</span> its magnitude is already <span class=\"fl-inline\">e^3</span> times its surface value and keeps growing.</p>",
+   "C": "<p>A quadratic has constant second derivative, not one proportional to itself.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>One spatial period <span class=\"fl-inline\">a</span> corresponds to a phase change of <span class=\"fl-inline\">2\\pi</span>, so <span class=\"fl-inline\">k_1=2\\pi/a</span>. The bounded first harmonic varies as <span class=\"fl-inline\">e^{-k_1z}</span>. To divide its magnitude by <span class=\"fl-inline\">e</span>, increase the height by</p><span class=\"fl-display\">\\ell_1=\\frac1{k_1}=\\frac{a}{2\\pi}.</span>",
+  "other": {
+   "A": "<p>This has units of inverse length, not length.</p>",
+   "B": "<p>At this height the exponent has magnitude <span class=\"fl-inline\">4\\pi^2</span> instead of one.</p>",
+   "D": "<p>This does not follow from the spatial wavenumber <i>2π/a</i>.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p>The laterally uniform mode has zero wavenumber. Laplace's equation then gives <span class=\"fl-inline\">\\phi_0''(z)=0</span>, allowing a linear potential and hence a constant vertical field. Every bounded nonzero spatial harmonic decays exponentially with distance from the grid.</p>",
+  "other": {
+   "A": "<p>Each nonzero mode decays with height, at a rate increasing with its index.</p>",
+   "B": "<p>The mean field need not vanish even when corrugations do.</p>",
+   "D": "<p>A harmonic of positive order <span class=\"fl-inline\">n</span> has factor <span class=\"fl-inline\">e^{-2\\pi nz/a}</span> at height <span class=\"fl-inline\">z</span> for spacing <span class=\"fl-inline\">a</span>. Increasing <span class=\"fl-inline\">n</span> makes that term disappear more rapidly with height.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>A spatial mode of order <span class=\"fl-inline\">n&gt;0</span> has amplitude proportional to <span class=\"fl-inline\">e^{-2\\pi nz/a}</span>. The decay constant is therefore proportional to <span class=\"fl-inline\">n</span>. The third harmonic loses a factor of <span class=\"fl-inline\">e</span> in one third of the first harmonic's decay distance.</p>",
+  "other": {
+   "B": "<p>The bounded half-space solution chooses the decaying branch.</p>",
+   "C": "<p>Larger spatial wavenumber produces faster, not slower, attenuation.</p>",
+   "D": "<p>The harmonic index explicitly multiplies the exponent.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>For the first harmonic write the magnitude as <span class=\"fl-inline\">M(z)=M_0e^{-2\\pi z/a}</span>. Division at two heights cancels the unknown surface amplitude and the common height factor.</p><span class=\"fl-display\">\\frac{M(z+\\Delta z)}{M(z)}=e^{-2\\pi\\Delta z/a}</span><p>The ratio lies below one for positive height change.</p>",
+  "other": {
+   "A": "<p>This is the growing rather than decaying ratio.</p>",
+   "C": "<p>This is the exponent, not the exponential ratio.</p>",
+   "D": "<p>This algebraic ratio does not solve the separated Laplace equation.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>The oscillator uses the phase <span class=\"fl-inline\">\\omega_p t</span>, so <span class=\"fl-inline\">\\omega_p</span> has units of inverse time. The other quantities multiply lengths in dimensionless phases or decay exponents such as <span class=\"fl-inline\">2\\pi nz/a</span>.</p>",
+  "other": {
+   "A": "<p>This is an inverse screening length.</p>",
+   "C": "<p>This is a lateral spatial wavenumber.</p>",
+   "D": "<p>This is the vertical decay constant linked to a spatial grid harmonic.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>Try <span class=\"fl-inline\">s(t)=s_0\\cos(\\omega_p t)</span> and differentiate twice. The second derivative equals <span class=\"fl-inline\">-\\omega_p^2s</span>, so the original displacement supplies a restoring acceleration. The opposite sign in the screening and grid equations instead produces real exponential factors.</p>",
+  "other": {
+   "A": "<p>A constant solution is not an oscillator.</p>",
+   "C": "<p>Substituting <span class=\"fl-inline\">e^{kx}</span> gives <span class=\"fl-inline\">k^2=1/\\lambda_D^2&gt;0</span>. Both characteristic roots are real, giving growing or decaying exponentials in space.</p>",
+   "D": "<p>This grid separation equation also gives exponentials.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 22,
+  "why": "<p>Each cycle advances the oscillator phase by <span class=\"fl-inline\">2\\pi</span> radians. Divide the angular rate by the phase per cycle to obtain the number of cycles per second.</p><span class=\"fl-display\">f=\\frac{6.28\\times10^8}{2\\pi}\\,\\mathrm{Hz}\\simeq9.99\\times10^7\\,\\mathrm{Hz}</span><p>This corresponds to a period of about <span class=\"fl-inline\">10\\,\\mathrm{ns}</span>.</p>",
+  "other": {
+   "B": "<p>The reciprocal of the angular rate is a time of about <span class=\"fl-inline\">1.59\\,\\mathrm{ns}</span> per radian. It cannot be a frequency.</p>",
+   "C": "<p>This multiplies by <i>2π</i> instead of dividing.</p>",
+   "D": "<p>This treats radians per second as cycles per second.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 22,
+  "why": "<p>Set the screened potential ratio <span class=\"fl-inline\">e^{-x/\\lambda_D}</span> equal to <span class=\"fl-inline\">e^{-3}</span>. Equality of the exponents gives <span class=\"fl-inline\">x/\\lambda_D=3</span>, which means three screening lengths.</p><span class=\"fl-display\">x=3(5.0\\,\\mathrm{nm})=15\\,\\mathrm{nm}</span>",
+  "other": {
+   "B": "<p>This divides rather than multiplies by three.</p>",
+   "C": "<p>At <span class=\"fl-inline\">25\\,\\mathrm{nm}</span> the potential ratio would be <span class=\"fl-inline\">e^{-5}</span>, smaller than the requested value.</p>",
+   "D": "<p>At one Debye length the potential is still about <span class=\"fl-inline\">36.8\\%</span> of its surface value. The target <span class=\"fl-inline\">e^{-3}</span> is only about <span class=\"fl-inline\">5.0\\%</span>.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "D",
+  "page": 23,
+  "why": "<p>With concentration and permittivity held fixed, compare the squared Debye lengths directly. Only the absolute temperature changes in <span class=\"fl-inline\">\\lambda_D^2=\\epsilon k_BT/(2n_0e^2)</span>, giving</p><span class=\"fl-display\">\\frac{\\lambda_D(4T)}{\\lambda_D(T)}=\\sqrt4=2.</span>",
+  "other": {
+   "A": "<p>This both reverses the trend and misses the square root.</p>",
+   "B": "<p>Increasing the thermal energy weakens the ability of a given potential to organize the ions. The field penetrates farther at fixed ion density and permittivity.</p>",
+   "C": "<p>Quadrupling the temperature quadruples <span class=\"fl-inline\">\\lambda_D^2</span>. A fourfold increase in <span class=\"fl-inline\">\\lambda_D</span> itself would require sixteen times the initial absolute temperature.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "C",
+  "page": 23,
+  "why": "<p>The <span class=\"fl-inline\">n</span>th periodic mode has exponential factor <span class=\"fl-inline\">e^{-2\\pi n z/a}</span>. Replacing <span class=\"fl-inline\">a</span> by <span class=\"fl-inline\">a/2</span> gives exponent <span class=\"fl-inline\">-4\\pi n z/a</span>, twice the original magnitude. The new attenuation factor is the square of the old one.</p>",
+  "other": {
+   "A": "<p>A finite positive spacing never makes the exponent zero at nonzero height.</p>",
+   "B": "<p>The spatial wave number <span class=\"fl-inline\">2\\pi n/a</span> changes even though the index <span class=\"fl-inline\">n</span> stays fixed. It multiplies the observation height in the exponent.</p>",
+   "D": "<p>Halving the spacing halves the decay length <span class=\"fl-inline\">a/(2\\pi n)</span>. At a fixed height that means twice as many decay lengths and a larger exponent magnitude.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 24,
+  "why": "<p>Smoothness alone allows arbitrary curvatures. For a harmonic potential the two second derivatives must cancel at each point.</p><span class=\"fl-display\">\\partial_x^2\\phi+\\partial_y^2\\phi=0</span><p>For example <span class=\"fl-inline\">x^2-y^2</span> passes, while the equally smooth <span class=\"fl-inline\">x^2+y^2</span> has Laplacian four.</p>",
+  "other": {
+   "B": "<p>This tests whether the potential is constant, not merely harmonic.</p>",
+   "C": "<p>Potential sign is reference dependent and unrelated to harmonicity.</p>",
+   "D": "<p>Equal curvatures need not cancel; harmonicity requires their sum to vanish.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "B",
+  "page": 24,
+  "why": "<p>Move through a small displacement <span class=\"fl-inline\">d\\boldsymbol\\ell</span> tangent to an equipotential. The potential change there is zero, hence</p><span class=\"fl-display\">0=d\\phi=-\\mathbf E\\cdot d\\boldsymbol\\ell .</span><p>Where the electric field is nonzero it must be perpendicular to every tangent to the equipotential.</p>",
+  "other": {
+   "A": "<p>Gauss's law imposes divergence, not universal circular geometry.</p>",
+   "C": "<p>Equipotentials can have any constant value.</p>",
+   "D": "<p>Curves do not need charge to have orthogonal geometry.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "C",
+  "page": 25,
+  "why": "<p>Near a simple pole a term proportional to <span class=\"fl-inline\">1/(\\zeta-\\zeta_0)</span> has derivative proportional to <span class=\"fl-inline\">1/(\\zeta-\\zeta_0)^2</span>. The corresponding field becomes singular. A regular charge-free solution cannot include that point without changing the domain or introducing a source.</p>",
+  "other": {
+   "A": "<p>Differentiating a pole increases its order. The ideal field can diverge as the point is approached.</p>",
+   "B": "<p>Poles are precisely where the function is not analytic and fields may diverge.</p>",
+   "D": "<p>A singularity does not force constancy elsewhere.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 25,
+  "why": "<p>The ideal sharp-edge solution gives <span class=\"fl-inline\">|\\mathbf E|\\propto r^{-1/2}</span> as the distance to the edge decreases. A physical tip has finite curvature, so the ideal geometry ceases to apply near the tip. Emission or electrical breakdown can also change the field.</p>",
+  "other": {
+   "A": "<p>Their real and imaginary parts encode real measurable potentials and curve families.</p>",
+   "B": "<p>Laplace's equation constrains the sum of curvatures. It places no universal upper bound on the magnitude of the gradient near a sharp boundary.</p>",
+   "D": "<p>Exterior normal fields are produced by surface charge.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "D",
+  "page": 26,
+  "why": "<p>Far from the charged plane, the two ion populations return to their neutral bulk values. With bulk potential chosen as zero, a screened disturbance must vanish there. This excludes the solution proportional to <span class=\"fl-inline\">e^{x/\\lambda_D}</span>.</p>",
+  "other": {
+   "A": "<p>A divergent far field is incompatible with screening.</p>",
+   "B": "<p>This contradicts return to neutral bulk and selects the growing solution.</p>",
+   "C": "<p>A constant nonzero perturbation has no screened decay and does not match the stated surface problem.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 27,
+  "why": "<p>Set <span class=\"fl-inline\">u=e\\phi/(k_BT)</span> and use the same bulk density <span class=\"fl-inline\">n_0</span> for the two monovalent species. Their charge contributions have opposite signs.</p><span class=\"fl-display\">\\rho\\simeq en_0[(1-u)-(1+u)]</span><span class=\"fl-display\">=-2en_0u</span><p>The two constant terms cancel by bulk neutrality. The two terms linear in the potential reinforce one another.</p>",
+  "other": {
+   "B": "<p>The cancellation occurs in forming charge density before substitution into Poisson's equation.</p>",
+   "C": "<p>They are charged; only their net bulk charge cancels.</p>",
+   "D": "<p>The linearization assumes finite temperature and small potential energy relative to it.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "D",
+  "page": 27,
+  "why": "<p>Linear ionic response gives a charge density opposite in sign to the potential. In the planar problem Poisson's equation contributes a second minus sign.</p><span class=\"fl-display\">\\rho=-\\frac{\\epsilon}{\\lambda_D^2}\\phi,\\qquad \\phi''=-\\frac{\\rho}{\\epsilon}=\\frac{\\phi}{\\lambda_D^2}</span><p>A positive coefficient allows the physically required decaying solution.</p>",
+  "other": {
+   "A": "<p>Mobile ions create a nonzero induced charge response.</p>",
+   "B": "<p>The coefficient has the wrong dimensions.</p>",
+   "C": "<p>That sign gives undamped sinusoidal spatial behavior rather than monotonic screening.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 28,
+  "why": "<p>The first harmonic falls by <span class=\"fl-inline\">e^{-2\\pi z/a}</span>. One grid spacing means <span class=\"fl-inline\">z=a</span>, so the exponent is <span class=\"fl-inline\">-2\\pi</span> and the ratio is about <span class=\"fl-inline\">0.00187</span>. The e-folding length itself is only <span class=\"fl-inline\">a/(2\\pi)</span>.</p>",
+  "other": {
+   "A": "<p>Most corrugation is already gone within one spacing for the first harmonic.</p>",
+   "B": "<p>At one e-folding length the fraction is <span class=\"fl-inline\">e^{-1}\\simeq0.368</span>, much larger than the stated fraction.</p>",
+   "D": "<p>At half a spacing the reduction factor is <span class=\"fl-inline\">e^{-\\pi}\\simeq0.0432</span>.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "C",
+  "page": 28,
+  "why": "<p>By the mean-value property an interior maximum can equal the average on every small surrounding circle only if all the values there equal it. In a connected region that forces constancy. The same argument applied to <span class=\"fl-inline\">-\\phi</span> bounds the minimum.</p>",
+  "other": {
+   "A": "<p>The principle constrains extrema, not a uniform gradient direction.</p>",
+   "B": "<p>Nonzero boundary values create nonzero harmonic solutions.</p>",
+   "D": "<p>The local mean-value property does not make every point equal one global boundary average.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 29,
+  "why": "<p>Steady current requires <span class=\"fl-inline\">\\nabla\\cdot\\mathbf J=0</span>. If the conductivity <span class=\"fl-inline\">\\sigma</span> is uniform, the relation <span class=\"fl-inline\">\\mathbf J=-\\sigma\\nabla V</span> gives <span class=\"fl-inline\">\\nabla^2V=0</span>. With matching electrode shapes and boundary data, the scaled potential solves the same two-dimensional electrostatic problem.</p>",
+  "other": {
+   "A": "<p>Their units differ by a factor with the dimensions of conductivity. Equivalence follows from the equations for the potentials.</p>",
+   "B": "<p>Mobile charges carry the tank current. The steady-state requirement is zero divergence of current density.</p>",
+   "D": "<p>An analog has finite-size and electrode limitations and is best for an effectively two-dimensional domain.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 29,
+  "why": "<p>On a chosen branch write <span class=\"fl-inline\">\\zeta=r e^{i\\theta}</span> with <span class=\"fl-inline\">r&gt;0</span>. Taking its logarithm separates the radial and angular dependence.</p><span class=\"fl-display\">\\ln\\zeta=\\ln r+i\\theta</span><p>Changing branch shifts the imaginary part by a multiple of <span class=\"fl-inline\">2\\pi</span> while leaving the real part fixed.</p>",
+  "other": {
+   "A": "<p>That belongs to a quadratic polynomial, not a logarithm.</p>",
+   "C": "<p>This is a reciprocal-power behavior rather than logarithmic.</p>",
+   "D": "<p>The real part changes with <i>r</i> and represents a line-source-like potential.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "D",
+  "page": 30,
+  "why": "<p>For <span class=\"fl-inline\">\\sqrt{\\zeta}=\\sqrt r\\,e^{i\\theta/2}</span> a full turn in <span class=\"fl-inline\">\\theta</span> introduces a factor <span class=\"fl-inline\">e^{i\\pi}=-1</span>. Choosing a branch cut permits a continuous choice of angle on the remaining domain, so the potential assigns one value at each permitted point.</p>",
+  "other": {
+   "A": "<p>A branch choice does not impose a charge condition.</p>",
+   "B": "<p>Branch structure is common in planar corner mappings and does not imply spherical geometry.</p>",
+   "C": "<p>The ambiguity is mathematical bookkeeping tied to domain topology, not randomness.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "D",
+  "page": 31,
+  "why": "<p>In the linearized electron model, <span class=\"fl-inline\">\\ddot s+\\omega_p^2s=0</span>. Substituting <span class=\"fl-inline\">s=A\\cos(\\omega t)</span> gives <span class=\"fl-inline\">(\\omega_p^2-\\omega^2)A\\cos(\\omega t)=0</span>. Every nonzero allowed amplitude produces the same frequency. Nonlinear terms can change that conclusion.</p>",
+  "other": {
+   "A": "<p>The cold model neglects thermal pressure rather than requiring infinite temperature.</p>",
+   "B": "<p>The restoring force exists precisely because electrons are charged.</p>",
+   "C": "<p>The derivation assumes small strain and small disturbance.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "A",
+  "page": 31,
+  "why": "<p>In <span class=\"fl-inline\">\\omega_p=\\sqrt{n_0 e^2/(\\epsilon_0 m)}</span> the mass appears in the denominator. If the effective mass quadruples with all other parameters fixed, the same restoring force gives half the angular frequency.</p>",
+  "other": {
+   "B": "<p>Smaller inertia raises rather than lowers the natural rate.</p>",
+   "C": "<p>That strengthens the restoring field and raises frequency.</p>",
+   "D": "<p>Frequency magnitude grows with charge magnitude in the ideal expression.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Combine Gauss's law in vacuum, <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span>, with <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>. The potential solves the Dirichlet problem</p><span class=\"fl-display\">\\nabla^2\\phi=0,\\qquad \\phi|_{S_i}=V_i .</span><p>Each conductor is equipotential. In an exterior region also prescribe appropriate behavior at infinity, for example <span class=\"fl-inline\">\\phi\\to0</span> for localized sources with that reference.</p><p><b>(b)</b> Let <span class=\"fl-inline\">w=\\phi_1-\\phi_2</span> be the difference of two regular solutions. Then <span class=\"fl-inline\">\\nabla^2 w=0</span>, <span class=\"fl-inline\">w</span> vanishes on every boundary, and it tends to zero at infinity when applicable. By the maximum principle neither <span class=\"fl-inline\">w</span> nor <span class=\"fl-inline\">-w</span> can attain a positive interior maximum. Thus <span class=\"fl-inline\">w=0</span> throughout.</p><p><b>(c)</b> Compute the negative gradient. Let <span class=\"fl-inline\">\\hat{\\mathbf n}</span> point from metal into vacuum. The interior field is zero, so a thin pillbox gives</p><span class=\"fl-display\">\\sigma=\\epsilon_0\\mathbf E_{\\rm out}\\cdot\\hat{\\mathbf n}=-\\epsilon_0\\partial_n\\phi .</span><p>The tangential field vanishes. The normal derivative and hence surface charge can vary along a conductor.</p><p><b>(d)</b> Check each boundary value and the discrete interior Laplace residual. Then refine the grid and compare fields and integrated conductor charges at fixed physical locations. An independent Gauss surface provides a further check by comparing electric flux with enclosed charge divided by <span class=\"fl-inline\">\\epsilon_0</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use the charge-free field equation. Specify each conducting boundary. Include the exterior condition when needed.</li><li><b>Part (b), 3 points.</b> Form a harmonic difference. Show the boundary values cancel. Bound both signs to conclude uniqueness.</li><li><b>Part (c), 3 points.</b> Recover the electric field. Use the oriented normal jump. Distinguish surface potential from charge density.</li><li><b>Part (d), 3 points.</b> Test the imposed boundary data. Evaluate an interior residual. Describe an independent refinement or flux check.</li></ul><h4>Alternative approach</h4><p>Integration by parts gives <span class=\"fl-inline\">\\int|\\nabla w|^2\\,dV=0</span> when the boundary term vanishes. Thus <span class=\"fl-inline\">w</span> is constant and the prescribed values fix that constant to zero.</p><h4>Common errors</h4><p>Charge-free space can have a nonzero field. A varying dielectric coefficient would require the divergence form <span class=\"fl-inline\">\\nabla\\cdot(\\epsilon\\nabla\\phi)=0</span> in regions without free charge.</p>"
+ },
+ "FRQ-02": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Write <span class=\"fl-inline\">\\phi_C</span> for the unknown center value and <span class=\"fl-inline\">E,W,N,S</span> for the four neighbor potentials. The centered <span class=\"fl-inline\">x</span> difference is <span class=\"fl-inline\">(E-2\\phi_C+W)/h^2</span>. Add the corresponding <span class=\"fl-inline\">y</span> difference and impose Laplace's equation.</p><span class=\"fl-display\">\\frac{E+W+N+S-4\\phi_C}{h^2}=0</span><span class=\"fl-display\">\\phi_C=\\frac{E+W+N+S}{4}</span><p>The equal weights use the same spacing along both axes.</p><p><b>(b)</b> Substitute the four readings.</p><span class=\"fl-display\">\\phi_{\\rm new}=\\frac{12+8+4+0}{4}\\,\\mathrm V=6\\,\\mathrm V</span><p>This falls inside the neighbor range. A simple average cannot create a strict local maximum or minimum.</p><p><b>(c)</b> Each update enforces the stencil for the current set of neighbors. On a finite connected mesh with fixed Dirichlet data, the error at a free node becomes an average of nearby errors. Repeated sweeps transmit the zero boundary errors inward and damp deviations. Revisiting nodes matters because their neighbors subsequently change.</p><p><b>(d)</b> Stop only when the maximum update and the maximum residual fall below specified tolerances. Then halve <span class=\"fl-inline\">h</span> and compare potentials, field components and surface fluxes on corresponding physical regions. A small residual alone certifies only the discrete equations.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use centered differences in each direction. Form the five-point stencil. Solve for the center.</li><li><b>Part (b), 3 points.</b> Sum the correct neighbors. Divide by four and give units. Check the local bounds.</li><li><b>Part (c), 3 points.</b> Explain what one update enforces. Explain boundary influence on the error. Justify repeated sweeps.</li><li><b>Part (d), 3 points.</b> State a change tolerance. State a residual test. Distinguish iteration convergence from mesh accuracy.</li></ul><h4>Alternative approach</h4><p>Jacobi uses the old grid throughout a sweep. Gauss–Seidel uses newly available values. Either method, suitable relaxation or a direct linear solve should reproduce the same discrete harmonic solution.</p><h4>Common errors</h4><p>Diagonal neighbors are absent from this stencil. Moving boundary values changes the problem, and a single smooth-looking sweep need not satisfy the equations.</p>"
+ },
+ "FRQ-03": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Write <span class=\"fl-inline\">\\zeta=x+iy</span> and <span class=\"fl-inline\">F(\\zeta)=U+iV</span>. Differentiation along real and imaginary increments must agree. Equating the real and imaginary parts of <span class=\"fl-inline\">U_x+iV_x=V_y-iU_y</span> gives</p><span class=\"fl-display\">U_x=V_y,\\qquad U_y=-V_x .</span><p>Work in an analytic region where the required mixed derivatives commute.</p><p><b>(b)</b> Differentiate the first identity in <span class=\"fl-inline\">x</span> and the second in <span class=\"fl-inline\">y</span>. Their sum vanishes because the order of mixed differentiation of <span class=\"fl-inline\">V</span> makes no difference.</p><span class=\"fl-display\">U_{xx}+U_{yy}=V_{yx}-V_{xy}=0</span><p><b>(c)</b> Solve for <span class=\"fl-inline\">V_x=-U_y</span> and <span class=\"fl-inline\">V_y=U_x</span>. Applying the same operation to <span class=\"fl-inline\">V</span> gives</p><span class=\"fl-display\">V_{xx}+V_{yy}=-U_{yx}+U_{xy}=0.</span><p>Thus either part can be used as a harmonic potential in a source-free plane.</p><p><b>(d)</b> Compute the gradient product directly.</p><span class=\"fl-display\">\\nabla U\\cdot\\nabla V=V_yV_x-V_xV_y=0</span><p>At a regular crossing, each gradient is a normal to its contour. Rotating both normals into tangents leaves their right angle unchanged. At a critical point this argument cannot assign a unique tangent.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define both real functions. Give both derivative identities. State the smoothness needed below.</li><li><b>Part (b), 3 points.</b> Obtain each second derivative. Keep the relative minus sign. Invoke equality of mixed derivatives.</li><li><b>Part (c), 3 points.</b> Express the derivatives of <span class=\"fl-inline\">V</span>. Differentiate in the matching directions. Establish harmonicity of <span class=\"fl-inline\">V</span>.</li><li><b>Part (d), 3 points.</b> Take the scalar product. Relate normals to contour tangents. Exclude vanishing gradients.</li></ul><h4>Alternative approach</h4><p>The pair of gradients can also be written as a vector and its <span class=\"fl-inline\">90^\\circ</span> rotation. Their equal norms and orthogonality then follow geometrically.</p><h4>Common errors</h4><p>Losing the sign in the second Cauchy–Riemann relation changes a cancellation into a sum. Analyticity away from a pole does not make the pole itself regular.</p>"
+ },
+ "FRQ-04": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Square the complex coordinate and separate the terms containing <span class=\"fl-inline\">i</span>. The negative <span class=\"fl-inline\">y^2</span> contribution comes from <span class=\"fl-inline\">i^2=-1</span>.</p><span class=\"fl-display\">U=K(x^2-y^2),\\qquad V=2Kxy</span><p><b>(b)</b> Set <span class=\"fl-inline\">\\phi=U</span> and evaluate <span class=\"fl-inline\">-\\nabla\\phi</span>. The electric field is</p><span class=\"fl-display\">\\mathbf E=-2Kx\\hat{\\mathbf x}+2Ky\\hat{\\mathbf y}.</span><p>The divergence is <span class=\"fl-inline\">-2K+2K=0</span> and the curl vanishes because each component depends only on its own coordinate.</p><p><b>(c)</b> Equipotentials satisfy <span class=\"fl-inline\">x^2-y^2=\\text{constant}</span>, with the zero contour on the diagonals. Away from the axes, field lines obey</p><span class=\"fl-display\">\\frac{dy}{dx}=\\frac{E_y}{E_x}=-\\frac yx</span><p>so <span class=\"fl-inline\">xy</span> is constant along them. These rectangular hyperbolas are the <span class=\"fl-inline\">V</span> contours. The axes themselves give the zero-product field lines, meeting at the field zero.</p><p><b>(d)</b> For <span class=\"fl-inline\">qK&gt;0</span>, <span class=\"fl-inline\">F_x=-2qKx</span> points toward the center in <span class=\"fl-inline\">x</span> while <span class=\"fl-inline\">F_y=2qKy</span> points away in <span class=\"fl-inline\">y</span>. Reversing the sign exchanges the two axes. A single static quadrupole gives a saddle. Alternating focusing elements or time-dependent fields can provide net confinement.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Expand the square. Identify the real part. Identify the imaginary part.</li><li><b>Part (b), 3 points.</b> Take the negative gradient. Give both signed components. Check the source-free field.</li><li><b>Part (c), 3 points.</b> Describe equipotential contours. Derive or identify the field-line family. Address the zero contours.</li><li><b>Part (d), 3 points.</b> Form both force components. Identify focusing and defocusing. Explain the static limitation.</li></ul><h4>Alternative approach</h4><p>Using the imaginary part as a separate potential gives <span class=\"fl-inline\">\\mathbf E=-2K(y,x)</span> in component notation. The two contour families then exchange roles, confirming their orthogonality.</p><h4>Common errors</h4><p>A particle's trajectory also depends on its initial velocity. The electrostatic field is perpendicular to the equipotentials even when the particle does not follow a field line.</p>"
+ },
+ "FRQ-05": {
+  "page": 36,
+  "why": "<p><b>(a)</b> On a chosen branch write <span class=\"fl-inline\">\\zeta=re^{i\\theta}</span>. Raising to a real power scales the argument by <span class=\"fl-inline\">p</span>. The two harmonic functions away from the branch point are</p><span class=\"fl-display\">U=Cr^p\\cos(p\\theta),\\qquad V=Cr^p\\sin(p\\theta).</span><p><b>(b)</b> For <span class=\"fl-inline\">\\phi=U</span> the polar field includes the metric factor <span class=\"fl-inline\">1/r</span> in the angular derivative. Differentiating gives</p><span class=\"fl-display\">E_r=-Cp r^{p-1}\\cos(p\\theta)</span><span class=\"fl-display\">E_\\theta=Cp r^{p-1}\\sin(p\\theta).</span><p>Adding the squared components removes the angular dependence exactly for this single power.</p><span class=\"fl-display\">|\\mathbf E|=|Cp|r^{p-1}</span><p><b>(c)</b> At <span class=\"fl-inline\">p=1/2</span>, <span class=\"fl-inline\">|\\mathbf E|=|C|/(2\\sqrt r)</span>. The potential itself tends to zero, while its spatial rate of change diverges. The ideal edge has zero rounding radius, so the mathematical model places no lower cutoff on <span class=\"fl-inline\">r</span>.</p><p><b>(d)</b> A finite rounding radius changes the local geometry and stops the sharp-edge scaling. At large fields charge emission or ionization can change the assumed boundary data. At atomic distances a smooth continuum conductor also becomes an inadequate model.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify a consistent argument. Obtain the radial power. Identify both angular functions.</li><li><b>Part (b), 3 points.</b> Take the radial derivative. Include the angular derivative divided by <span class=\"fl-inline\">r</span>. Combine components to obtain the magnitude.</li><li><b>Part (c), 3 points.</b> Substitute the half power. Distinguish field from potential. Explain why the ideal geometry permits divergence.</li><li><b>Part (d), 3 points.</b> Identify a geometric limit. Identify a material or microscopic limit. Explain which assumption breaks down.</li></ul><h4>Alternative approach</h4><p>The analytic derivative <span class=\"fl-inline\">F'=Cp\\zeta^{p-1}</span> has magnitude <span class=\"fl-inline\">|Cp|r^{p-1}</span>. The Cauchy–Riemann relations equate this to the magnitude of the gradient of <span class=\"fl-inline\">U</span>.</p><h4>Common errors</h4><p>Using <span class=\"fl-inline\">r^p</span> for the field misses a derivative. Individual components depend on angle, but their squared sum here contains <span class=\"fl-inline\">\\cos^2(p\\theta)+\\sin^2(p\\theta)=1</span>.</p>"
+ },
+ "FRQ-06": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Introduce a reference length <span class=\"fl-inline\">r_0</span> so the logarithm's argument is dimensionless. On a chosen branch,</p><span class=\"fl-display\">\\ln(\\zeta/r_0)=\\ln(r/r_0)+i\\theta .</span><p>The real contours are circles centered at the origin. The imaginary contours are radial rays normal to the circles.</p><p><b>(b)</b> For <span class=\"fl-inline\">\\phi=C\\ln(r/r_0)</span> the radial field is <span class=\"fl-inline\">-C/r</span>. A coaxial Gaussian cylinder of radius <span class=\"fl-inline\">r</span> and length <span class=\"fl-inline\">L</span> around a line of charge <span class=\"fl-inline\">\\lambda</span> per length gives</p><span class=\"fl-display\">2\\pi rL E_r=\\frac{\\lambda L}{\\epsilon_0}.</span><p>Thus <span class=\"fl-inline\">C=-\\lambda/(2\\pi\\epsilon_0)</span>. A positive line produces an outward field with this sign.</p><p><b>(c)</b> The reciprocal has real part</p><span class=\"fl-display\">\\operatorname{Re}\\frac1\\zeta=\\frac{x}{x^2+y^2}=\\frac{\\cos\\theta}{r}.</span><p>Two opposite nearby line charges create a difference of logarithms. At distances large compared to their spacing this difference is proportional to <span class=\"fl-inline\">\\partial_x\\ln r=x/r^2</span> for separation along <span class=\"fl-inline\">x</span>. This is a planar dipole potential.</p><p><b>(d)</b> The origin is a pole for the reciprocal and a logarithmic singularity for the logarithm. Exclude it from a regular harmonic domain. A circuit around the origin changes <span class=\"fl-inline\">\\theta</span> by <span class=\"fl-inline\">2\\pi</span>, so the complex logarithm needs a branch choice on a cut domain. Its real part is single valued on the punctured plane.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Write the logarithm on a branch. Identify circles. Identify rays and their orthogonality.</li><li><b>Part (b), 3 points.</b> Differentiate the potential. Apply cylindrical Gauss law. Identify the line-charge coefficient or equivalent scaling.</li><li><b>Part (c), 3 points.</b> Expand the reciprocal. Describe the angular sign change. Connect to opposite line sources.</li><li><b>Part (d), 3 points.</b> Identify the singularities. Restrict the domain. Distinguish the branch dependence of the two parts.</li></ul><h4>Alternative approach</h4><p>Rotating the axes exchanges the orientation of the dipole lobes. Taking the imaginary part as the potential instead changes which contour family carries the field lines.</p><h4>Common errors</h4><p>In three spatial dimensions an isolated point charge has a <span class=\"fl-inline\">1/r</span> potential. An infinite line instead has a <span class=\"fl-inline\">1/r</span> field, whose radial integral produces the logarithm.</p>"
+ },
+ "FRQ-07": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Label an electron slice by its initial coordinate <span class=\"fl-inline\">x</span>. Its endpoints move to <span class=\"fl-inline\">x+s(x)</span> and <span class=\"fl-inline\">x+dx+s(x+dx)</span>. Subtract the endpoints at a common time. To differential order the final width and conserved count per unit transverse area are</p><span class=\"fl-display\">dx'=(1+\\partial_x s)dx</span><span class=\"fl-display\">n(x',t)\\,dx'=n_0\\,dx.</span><p><b>(b)</b> Divide the count equation by the new width. For <span class=\"fl-inline\">|\\partial_x s|\\ll1</span> expand the reciprocal to first order.</p><span class=\"fl-display\">n=\\frac{n_0}{1+\\partial_x s}\\simeq n_0(1-\\partial_x s)</span><p>Stretching the slice lowers the number density, as the minus sign requires.</p><p><b>(c)</b> Use <span class=\"fl-inline\">e&gt;0</span>. The electron contribution is <span class=\"fl-inline\">-en</span>, and the fixed ions contribute <span class=\"fl-inline\">+en_0</span>. The equilibrium terms cancel.</p><span class=\"fl-display\">\\rho=e(n_0-n)\\simeq en_0\\,\\partial_x s</span><p>An expanded electron slice leaves a positive excess charge.</p><p><b>(d)</b> A rigid translation has <span class=\"fl-inline\">\\partial_x s=0</span>, so no bulk charge appears. Surface charges can still arise at the ends of a finite sample. This derivation assumes uniform equilibrium density, effectively stationary ions, one-dimensional motion without slice crossing and small strain for the expansion.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Map both endpoints. Compute their new separation. Conserve particles in the slice.</li><li><b>Part (b), 3 points.</b> Form the exact reciprocal. State the small-strain condition. Give and check the linear correction.</li><li><b>Part (c), 3 points.</b> Give both signed species contributions. Cancel the equilibrium charge. Interpret the perturbation sign.</li><li><b>Part (d), 3 points.</b> Explain why rigid translation leaves the bulk neutral. State a kinematic assumption. State a background or linearization assumption.</li></ul><h4>Alternative approach</h4><p>The linearized continuity equation is <span class=\"fl-inline\">\\partial_t\\delta n=-n_0\\partial_x\\dot s</span>. Integrating from unperturbed conditions gives <span class=\"fl-inline\">\\delta n=-n_0\\partial_x s</span> and hence the same charge sign.</p><h4>Common errors</h4><p>The conserved quantity is the particle count in the moving slice. Setting the density constant while changing the slice width violates that balance.</p>"
+ },
+ "FRQ-08": {
+  "page": 39,
+  "why": "<p><b>(a)</b> Let <span class=\"fl-inline\">s(x,t)</span> denote a small longitudinal electron displacement and <span class=\"fl-inline\">e&gt;0</span> the elementary charge. Linearized charge conservation gives <span class=\"fl-inline\">\\rho=en_0\\partial_x s</span> for a fixed positive background. Gauss's law then implies</p><span class=\"fl-display\">\\partial_x E_x=\\frac{en_0}{\\epsilon_0}\\partial_x s .</span><p>Integrate at fixed time. For a localized disturbance with both <span class=\"fl-inline\">s</span> and <span class=\"fl-inline\">E_x</span> vanishing far away, the integration constant is zero and <span class=\"fl-inline\">E_x=en_0s/\\epsilon_0</span>.</p><p><b>(b)</b> The electron charge is <span class=\"fl-inline\">-e</span>, so the electric field acts back against the displacement.</p><span class=\"fl-display\">m_e\\partial_t^2s=-eE_x=-\\frac{n_0e^2}{\\epsilon_0}s</span><span class=\"fl-display\">\\partial_t^2s+\\omega_p^2s=0,\\qquad\\omega_p^2=\\frac{n_0e^2}{\\epsilon_0m_e}</span><p>The restoring sign produces oscillations.</p><p><b>(c)</b> With all other parameters fixed, raising the density to <span class=\"fl-inline\">9n_0</span> multiplies the restoring coefficient by nine. Taking the square root and then the reciprocal for <span class=\"fl-inline\">T=2\\pi/\\omega_p</span> gives</p><span class=\"fl-display\">\\omega'_p=3\\omega_p,\\qquad T'=T/3 .</span><p><b>(d)</b> Collisions damp the oscillation. Electron pressure introduces wavelength dependence by opposing compression. Mobile ions can respond on slower time scales, adding modes absent from a fixed-background calculation. Finite boundaries and a magnetic field can also change the allowed motions.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Obtain the signed density. Integrate the one-dimensional field equation. Fix the spatially uniform term by a condition.</li><li><b>Part (b), 3 points.</b> Apply the negative electron charge. Write Newton's law. Identify the squared frequency.</li><li><b>Part (c), 3 points.</b> Identify the density dependence of <span class=\"fl-inline\">\\omega_p^2</span>. Obtain the frequency ratio. Convert to a period ratio.</li><li><b>Part (d), 3 points.</b> Explain one omitted effect. Explain a second distinct effect. Explain a third distinct effect.</li></ul><h4>Alternative approach</h4><p>In a finite displaced slab, the opposite surface charges are <span class=\"fl-inline\">\\pm en_0s</span> to first order. The uniform field between them gives the same restoring force. This approach fixes the field through the surfaces.</p><h4>Common errors</h4><p>In an unbounded medium Gauss's law fixes a derivative. Stating how the spatially uniform field is fixed matters, especially for rigid displacement. Taking the coefficient itself as a frequency also gives the wrong units.</p>"
+ },
+ "FRQ-09": {
+  "page": 40,
+  "why": "<p><b>(a)</b> With fixed ions and local electron density <span class=\"fl-inline\">n_e(z)</span>, the cold electron restoring force sets</p><span class=\"fl-display\">\\omega_p(z)=\\sqrt{\\frac{n_e(z)e^2}{\\epsilon_0m_e}}.</span><p>Increasing density raises the angular cutoff scale as its square root. Divide by <span class=\"fl-inline\">2\\pi</span> to express it in hertz.</p><p><b>(b)</b> For a transverse wave at normal incidence in a cold, unmagnetized, collisionless plasma, the local dispersion relation is</p><span class=\"fl-display\">k_z^2=\\frac{\\omega^2-\\omega_p^2}{c^2}.</span><p>Below cutoff <span class=\"fl-inline\">k_z</span> is imaginary. The bounded field in a thick layer decays as <span class=\"fl-inline\">e^{-\\kappa z}</span>, where <span class=\"fl-inline\">\\kappa=\\sqrt{\\omega_p^2-\\omega^2}/c</span>. Without dissipative losses, the incident energy can return in a reflected wave.</p><p><b>(c)</b> A wave of fixed frequency climbing through increasing <span class=\"fl-inline\">n_e</span> has decreasing <span class=\"fl-inline\">k_z^2</span>. Near the height where <span class=\"fl-inline\">k_z=0</span> the local traveling-wave approximation breaks down and the upward wave couples to a returning wave. The ideal vertical-incidence turning density is</p><span class=\"fl-display\">n_{\\rm turn}=\\frac{\\epsilon_0m_e\\omega^2}{e^2}.</span><p>A higher frequency requires a denser layer.</p><p><b>(d)</b> Collisions can absorb energy. The geomagnetic field gives different responses for different polarizations. Oblique incidence leaves a horizontal wavenumber, so it is the vertical part that must vanish at a turning point. Irregularities can scatter the wave, and a thin evanescent layer can permit transmission.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define the local density. Give the angular scale. State its dependence on density.</li><li><b>Part (b), 3 points.</b> State the wave-model assumptions. Explain the change from propagation to evanescence. Distinguish reflection from absorption.</li><li><b>Part (c), 3 points.</b> Track the local wavenumber. Identify the turning criterion. Relate it to density or frequency.</li><li><b>Part (d), 3 points.</b> Give a dissipative limitation. Explain a magnetic or angular limitation. Discuss an inhomogeneity or finite-layer effect.</li></ul><h4>Alternative approach</h4><p>The refractive-index form <span class=\"fl-inline\">n_{\\rm refr}^2=1-\\omega_p^2/\\omega^2</span> gives the same criterion for the specified simple plasma. Distinguish this index from electron number density.</p><h4>Common errors</h4><p>A decaying field amplitude alone does not establish local heating. Keep both frequencies in the same units and specify which part of the medium is assumed uniform.</p>"
+ },
+ "FRQ-10": {
+  "page": 41,
+  "why": "<p><b>(a)</b> On the rapid time scale of a collective electron displacement, the heavy positive ions in a metal move little. Displacing the mobile conduction electrons produces a restoring electric field. The high carrier density gives a high plasma frequency, with band structure and background polarization modifying the free-electron estimate.</p><p><b>(b)</b> A collective harmonic mode has levels <span class=\"fl-inline\">(N+1/2)\\hbar\\omega_p</span>. A fast electron that excites one additional quantum loses the level spacing</p><span class=\"fl-display\">\\Delta\\mathcal E=\\mathcal E_{N+1}-\\mathcal E_N=\\hbar\\omega_p .</span><p>The excitation is a plasmon.</p><p><b>(c)</b> For fixed effective mass and screening parameters, <span class=\"fl-inline\">\\omega_p^2</span> is proportional to the effective carrier density. Increasing it fourfold gives</p><span class=\"fl-display\">\\frac{\\Delta\\mathcal E'}{\\Delta\\mathcal E}=\\frac{\\omega'_p}{\\omega_p}=\\sqrt4=2.</span><p>The energy-loss peak should move to twice the original energy within this model.</p><p><b>(d)</b> A plasmon involves coherent density motion of many carriers. An isolated atomic line comes from a difference between bound-state energies. A systematic shift of a loss peak with the square root of independently measured carrier density supports the collective interpretation, provided other material changes are controlled.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the mobile carriers. Explain the fixed-ion approximation. Relate the collective response to density and model limits.</li><li><b>Part (b), 3 points.</b> Recognize a collective oscillator. Find the level spacing. Relate that spacing to a loss measurement.</li><li><b>Part (c), 3 points.</b> Hold other parameters fixed. Obtain the frequency factor. Predict the energy shift.</li><li><b>Part (d), 3 points.</b> Describe collective motion. Contrast the bound-state origin. Propose a density-sensitive diagnostic.</li></ul><h4>Alternative approach</h4><p>Replacing <span class=\"fl-inline\">m_e</span> by a specified effective mass is a useful solid-state refinement. If that mass also changes, use the ratio of <span class=\"fl-inline\">n/m^*</span> values under the square root.</p><h4>Common errors</h4><p>One plasmon is one quantum of a many-carrier mode. The energy is <span class=\"fl-inline\">\\hbar\\omega_p</span> or <span class=\"fl-inline\">hf_p</span>, so mixing angular and ordinary frequency creates a factor of <span class=\"fl-inline\">2\\pi</span>.</p>"
+ },
+ "FRQ-11": {
+  "page": 42,
+  "why": "<p><b>(a)</b> Set the potential to zero in the bulk. At temperature <span class=\"fl-inline\">T</span> the potential energies of the two monovalent ions are <span class=\"fl-inline\">\\pm e\\phi</span>. Boltzmann weighting gives</p><span class=\"fl-display\">n_\\pm=n_0\\exp\\left(\\mp\\frac{e\\phi}{k_BT}\\right).</span><p><b>(b)</b> Each species contributes its signed charge times its number density. Write <span class=\"fl-inline\">u=e\\phi/(k_BT)</span>. For planar symmetry in a medium of uniform permittivity <span class=\"fl-inline\">\\epsilon</span>,</p><span class=\"fl-display\">\\rho=en_0(e^{-u}-e^u),\\qquad \\phi''=-\\rho/\\epsilon.</span><p><b>(c)</b> When <span class=\"fl-inline\">|u|\\ll1</span>, the two factors become <span class=\"fl-inline\">1-u</span> and <span class=\"fl-inline\">1+u</span>. Subtracting gives <span class=\"fl-inline\">-2u</span>, so <span class=\"fl-inline\">\\rho\\simeq-2n_0e^2\\phi/(k_BT)</span>. Substitution yields</p><span class=\"fl-display\">\\phi''=\\frac{2n_0e^2}{\\epsilon k_BT}\\phi.</span><p><b>(d)</b> A positive potential increases the negative-ion population and decreases the positive one. The countercharge opposes the original positive source. The simplified lecture convention uses <span class=\"fl-inline\">\\epsilon_0</span> in these equations. Including solvent polarization replaces it by the solvent permittivity.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify equal bulk populations. Use the energies <span class=\"fl-inline\">\\pm e\\phi</span>. Write both normalized Boltzmann factors.</li><li><b>Part (b), 3 points.</b> Weight each species by its signed charge. Obtain the difference of exponentials. Use the negative sign in Poisson's equation with a consistent permittivity.</li><li><b>Part (c), 3 points.</b> State <span class=\"fl-inline\">|e\\phi|\\ll k_BT</span>. Cancel the constant terms and include both linear terms. Obtain a positive coefficient of <span class=\"fl-inline\">\\phi</span> in <span class=\"fl-inline\">\\phi''</span>.</li><li><b>Part (d), 3 points.</b> Explain the change in each population. Find the negative sign of the induced charge. Explain how it screens a positive source.</li></ul><h4>Alternative approach</h4><p>Summing over valences gives the same result when the two valences are <span class=\"fl-inline\">+1</span> and <span class=\"fl-inline\">-1</span> with equal bulk densities. The exact density can also be written as <span class=\"fl-inline\">-2en_0\\sinh u</span>.</p><h4>Common errors</h4><p>Using the same exponential for both signs gives no response. A missing minus sign in Poisson's equation turns exponential screening into an oscillation.</p>"
+ },
+ "FRQ-12": {
+  "page": 43,
+  "why": "<p><b>(a)</b> In the linear regime the potential satisfies <span class=\"fl-inline\">\\phi''=\\phi/\\lambda_D^2</span>. Match the coefficient obtained by expanding the two ionic Boltzmann factors and take the positive length.</p><span class=\"fl-display\">\\lambda_D=\\sqrt{\\frac{\\epsilon k_BT}{2n_0e^2}}.</span><p>Here <span class=\"fl-inline\">n_0</span> is the bulk density of either monovalent species. The lecture uses <span class=\"fl-inline\">\\epsilon=\\epsilon_0</span>. For a dielectric solvent include its relative permittivity through <span class=\"fl-inline\">\\epsilon=\\epsilon_r\\epsilon_0</span>.</p><p><b>(b)</b> At fixed permittivity the length scales as <span class=\"fl-inline\">\\sqrt{T/n_0}</span>. More thermal motion weakens the response to a given electric field, while more ions per volume supply the required countercharge over a shorter distance.</p><p><b>(c)</b> At fixed <span class=\"fl-inline\">T</span> and <span class=\"fl-inline\">\\epsilon</span> the new length divided by the old one is <span class=\"fl-inline\">\\sqrt{1/100}=1/10</span>.</p><p><b>(d)</b> Two failures are finite ion size, which limits how many counterions can crowd near the surface, and correlations between neighboring ions, which invalidate independent Boltzmann populations. Changes in solvent permittivity, specific adsorption and large potential can also shift the prediction.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the coefficient as <span class=\"fl-inline\">1/\\lambda_D^2</span>. Account for both monovalent species. Take the positive square root for a length.</li><li><b>Part (b), 3 points.</b> Hold permittivity fixed. Find the square-root temperature dependence. Find the inverse square-root density dependence.</li><li><b>Part (c), 3 points.</b> Form a ratio with the original length. Substitute a density factor of 100. Obtain a final length one tenth as large.</li><li><b>Part (d), 3 points.</b> Identify one failure of the dilute model. Identify a second independent failure. Explain how the effects can alter the prediction.</li></ul><h4>Alternative approach</h4><p>A sum of squared valences times species densities gives <span class=\"fl-inline\">2n_0</span> for this salt. Defining the total number density as <span class=\"fl-inline\">2n_0</span> absorbs the explicit factor of two.</p><h4>Common errors</h4><p>Use absolute temperatures in ratios. An exponential length specifies a reduction by a factor of <span class=\"fl-inline\">e</span> and leaves a residual potential at every finite distance in the planar model.</p>"
+ },
+ "FRQ-13": {
+  "page": 44,
+  "why": "<p><b>(a)</b> Set <span class=\"fl-inline\">x=0</span> at the surface with <span class=\"fl-inline\">x&gt;0</span> in the liquid, and choose zero potential deep in the bulk. Of the two solutions <span class=\"fl-inline\">e^{\\pm x/\\lambda_D}</span> only the decreasing one tends to zero at infinity. Thus <span class=\"fl-inline\">\\phi(x)=\\phi_0e^{-x/\\lambda_D}</span>.</p><p><b>(b)</b> The outward field on the solution side is <span class=\"fl-inline\">-\\phi'(0^+)=\\phi_0/\\lambda_D</span>. Assuming zero field on the solid side and surface charge density <span class=\"fl-inline\">\\sigma</span>, the displacement boundary condition gives</p><span class=\"fl-display\">\\epsilon E_x(0^+)=\\sigma,\\qquad \\phi_0=\\frac{\\sigma\\lambda_D}{\\epsilon}.</span><p>Use <span class=\"fl-inline\">\\epsilon_0</span> in the lecture’s idealized model or the same solvent permittivity used to compute <span class=\"fl-inline\">\\lambda_D</span> when including dielectric response.</p><p><b>(c)</b> At twice the screening length the ratio to the surface value is <span class=\"fl-inline\">e^{-2}\\simeq0.135</span>.</p><p><b>(d)</b> The neglected terms are small if <span class=\"fl-inline\">|e\\phi_0|/(k_BT)\\ll1</span>. At <span class=\"fl-inline\">300\\,\\mathrm K</span>, <span class=\"fl-inline\">k_BT/e\\simeq25.9\\,\\mathrm{mV}</span>. Surface potentials comparable to that value require the nonlinear model.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify the bulk reference and liquid half-space. Discard the unbounded mode. Normalize the decaying mode to the surface potential.</li><li><b>Part (b), 3 points.</b> Differentiate with the electric-field sign. Apply the displacement jump and specify the field on the solid side. Solve for <span class=\"fl-inline\">\\phi_0</span> with the same permittivity as in <span class=\"fl-inline\">\\lambda_D</span>.</li><li><b>Part (c), 3 points.</b> Divide by the surface value. Substitute two screening lengths. Obtain <span class=\"fl-inline\">e^{-2}</span> or its numerical equivalent.</li><li><b>Part (d), 3 points.</b> Identify the largest potential magnitude. Compare <span class=\"fl-inline\">|e\\phi_0|</span> to thermal energy. Evaluate the scale <span class=\"fl-inline\">k_BT/e</span> near room temperature and interpret the inequality.</li></ul><h4>Alternative approach</h4><p>A reversed coordinate axis gives the same surface potential if the normal derivative and the displacement jump are transformed together. Integrating the ionic charge per unit area should give <span class=\"fl-inline\">-\\sigma</span>.</p><h4>Common errors</h4><p>A positive sheet gives a positive potential decreasing into the liquid. Two screening lengths leave about 14 percent of the surface value. A surface potential of one thermal voltage already strains the linear approximation.</p>"
+ },
+ "FRQ-14": {
+  "page": 45,
+  "why": "<p><b>(a)</b> Each charged particle attracts a cloud of counterions. When two like-charged particles approach, the overlap of their double layers can produce a repulsive barrier. A sufficiently high barrier makes it unlikely that thermal motion will carry them into the region where attractions can bind them.</p><p><b>(b)</b> If the added monovalent salt dominates the ionic strength, increasing its concentration 36-fold at fixed temperature and permittivity gives</p><span class=\"fl-display\">\\frac{\\lambda_D'}{\\lambda_D}=\\sqrt{\\frac{n_0}{36n_0}}=\\frac16.</span><p>The repulsion then acts over a shorter range. Aggregation may speed up if the surface chemistry and attractive forces remain similar.</p><p><b>(c)</b> Split one stock suspension into replicated samples with equal particle loading, pH, temperature and mixing history. Vary the salt concentration and measure electrophoretic mobility as a proxy for the electrical state of each sample. Track size distributions by dynamic light scattering or monitor turbidity over time. Compare the initial aggregation rates with the calculated screening lengths, including ions already present.</p><p><b>(d)</b> Specific adsorption can alter the surface charge. Polymer coatings can keep particles apart even when the electrical repulsion is short ranged. Van der Waals forces promote binding, while hydrodynamic effects alter encounter rates. Multivalent contaminants may introduce strong ion correlations. A correlation with the estimated length alone cannot isolate these effects.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the double layers. Describe the repulsion on approach. Relate the barrier to the likelihood of binding.</li><li><b>Part (b), 3 points.</b> Specify the density scaling and fixed parameters. Find the length ratio. Predict a conditional change in aggregation.</li><li><b>Part (c), 3 points.</b> Control the salt series. Track an electrical property and a time-dependent aggregation observable. Compare rates with predicted lengths.</li><li><b>Part (d), 3 points.</b> Identify a change in surface chemistry. Identify a distinct additional interaction or transport effect. Explain why the observed trend is not conclusive.</li></ul><h4>Alternative approach</h4><p>Compare two monovalent salts at matched ionic strength. A reproducible difference in aggregation at similar predicted lengths would motivate a test for specific adsorption.</p><h4>Common errors</h4><p>Adding salt need not discharge the surface. One observation at a single concentration cannot test a scaling law, and a length alone does not specify the barrier height.</p>"
+ },
+ "FRQ-15": {
+  "page": 46,
+  "why": "<p><b>(a)</b> Take the wires along <span class=\"fl-inline\">y</span> and the charge-free region above them to be <span class=\"fl-inline\">z&gt;0</span>. The potential is independent of <span class=\"fl-inline\">y</span>. Periodicity in <span class=\"fl-inline\">x</span> requires an integer number of cycles in one spacing <span class=\"fl-inline\">a</span>. For <span class=\"fl-inline\">n=1,2,\\ldots</span> choose</p><span class=\"fl-display\">k_n=\\frac{2\\pi n}{a},\\qquad \\phi_n=F_n(z)\\cos(k_nx).</span><p>A sine term allows a different phase.</p><p><b>(b)</b> Two derivatives in <span class=\"fl-inline\">x</span> multiply the harmonic by <span class=\"fl-inline\">-k_n^2</span>. Two in <span class=\"fl-inline\">z</span> act only on <span class=\"fl-inline\">F_n</span>. Laplace's equation must hold at every <span class=\"fl-inline\">x</span>, so</p><span class=\"fl-display\">(F_n''-k_n^2F_n)\\cos(k_nx)=0</span><span class=\"fl-display\">\\Longrightarrow\\quad F_n''=k_n^2F_n.</span><p><b>(c)</b> The two possible height factors are <span class=\"fl-inline\">e^{k_nz}</span> and <span class=\"fl-inline\">e^{-k_nz}</span>. Only the latter stays bounded as <span class=\"fl-inline\">z\\to\\infty</span>. A drop by a factor of <span class=\"fl-inline\">e</span> requires <span class=\"fl-inline\">k_n\\ell_n=1</span>, hence</p><span class=\"fl-display\">F_n=A_ne^{-k_nz},\\qquad\\ell_n=\\frac{a}{2\\pi n}.</span><p><b>(d)</b> The spatial average obeys <span class=\"fl-inline\">F_0''=0</span>, so <span class=\"fl-inline\">F_0=C+Dz</span>. Its constant sets a potential reference and its slope gives a uniform normal field <span class=\"fl-inline\">E_z=-D</span>. The mean grid charge contributes to the jump in this field. The applied boundary conditions fix the field on either side. If the entire potential must remain bounded at infinity, <span class=\"fl-inline\">D=0</span> above the grid.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify the invariant coordinate. Enforce the lateral period. Separate the spatial factors.</li><li><b>Part (b), 3 points.</b> Use the source-free equation. Differentiate the lateral factor twice. Obtain the equation for the height factor.</li><li><b>Part (c), 3 points.</b> Find both exponential branches. Select the bounded one. Derive the decay length.</li><li><b>Part (d), 3 points.</b> Solve the zero-mode equation separately. Interpret the slope as a uniform field. Explain what fixes or removes that field.</li></ul><h4>Alternative approach</h4><p>Use <span class=\"fl-inline\">e^{ik_nx}</span> with signed integers. Taking the real part of the paired modes gives the physical potential with a height factor <span class=\"fl-inline\">e^{-|k_n|z}</span>.</p><h4>Common errors</h4><p>The wavenumber has units of inverse length. The formula for <span class=\"fl-inline\">\\ell_n</span> excludes <span class=\"fl-inline\">n=0</span>, and reversing the half-space changes the sign needed for decay.</p>"
+ },
+ "FRQ-16": {
+  "page": 47,
+  "why": "<p><b>(a)</b> For the fundamental, the amplitude varies as <span class=\"fl-inline\">A_1(z)=A_1(0)e^{-2\\pi z/a}</span>. Setting the exponent to <span class=\"fl-inline\">-1</span> gives</p><span class=\"fl-display\">\\ell_1=\\frac{6.0\\,\\mathrm{mm}}{2\\pi}\\simeq0.955\\,\\mathrm{mm}.</span><p><b>(b)</b> One spacing is <span class=\"fl-inline\">2\\pi</span> decay lengths for this mode. Its amplitude fraction is</p><span class=\"fl-display\">r_1=\\frac{A_1(a)}{A_1(0)}=e^{-2\\pi}\\simeq1.87\\times10^{-3}.</span><p><b>(c)</b> The next harmonic has twice the wavenumber. Over the same distance its exponent doubles, so</p><span class=\"fl-display\">r_2=e^{-4\\pi}=r_1^2\\simeq3.49\\times10^{-6}.</span><p>Each ratio refers to the corresponding harmonic's own starting amplitude.</p><p><b>(d)</b> Differentiating the potential to find the field brings down factors of <span class=\"fl-inline\">k_n</span> and can shift the lateral phase. It leaves the same exponential suppression with height. The finest corrugations disappear first, while the average mode can still supply a spatially uniform field.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use the first spatial harmonic. Set the attenuation exponent to <span class=\"fl-inline\">-1</span>. Evaluate the length with units.</li><li><b>Part (b), 3 points.</b> Form an amplitude ratio. Insert <span class=\"fl-inline\">z=a</span>. Obtain the first fraction.</li><li><b>Part (c), 3 points.</b> Double the wavenumber. Relate the two fractions. Obtain the second fraction.</li><li><b>Part (d), 3 points.</b> Explain the attenuation of the field. Order the nonzero modes by range. Account for any surviving uniform field.</li></ul><h4>Alternative approach</h4><p>Express <span class=\"fl-inline\">z</span> in units of <span class=\"fl-inline\">\\ell_1</span> or <span class=\"fl-inline\">\\ell_2=\\ell_1/2</span>. Exact exponential ratios or consistent rounding give the same prediction.</p><h4>Common errors</h4><p>One spacing differs from one decay length. The ratios describe amplitudes, so squaring them to obtain an intensity would answer a different question.</p>"
+ },
+ "FRQ-17": {
+  "page": 48,
+  "why": "<p><b>(a)</b> For a first-harmonic amplitude <span class=\"fl-inline\">A(z)=A_0e^{-2\\pi z/a}</span>, taking a ratio cancels both the unknown initial amplitude and the initial height.</p><span class=\"fl-display\">\\frac{A(z+\\Delta z)}{A(z)}=e^{-2\\pi\\Delta z/a}=\\frac{5.00}{20.0}=\\frac14.</span><p><b>(b)</b> Taking a natural logarithm gives <span class=\"fl-inline\">-2\\pi\\Delta z/a=-\\ln 4</span>. Both signs cancel and the spacing is positive.</p><span class=\"fl-display\">a=\\frac{2\\pi(1.00\\,\\mathrm{mm})}{\\ln4}\\simeq4.53\\,\\mathrm{mm}.</span><p><b>(c)</b> Each additional equal step multiplies this same mode by <span class=\"fl-inline\">1/4</span>. If other modes and measurement noise are negligible, the next amplitude is <span class=\"fl-inline\">(5.00\\,\\mathrm V)/4=1.25\\,\\mathrm V</span>.</p><p><b>(d)</b> A fixed absolute noise level <span class=\"fl-inline\">\\delta A</span> causes a logarithmic error of order <span class=\"fl-inline\">\\delta A/A</span>, which grows as the signal fades. The spacing estimate depends on a difference of two such logarithms. Near the noise floor the inferred slope can be unreliable. Even with known <span class=\"fl-inline\">a</span>, reconstructing the boundary value multiplies the absolute measurement error by <span class=\"fl-inline\">e^{2\\pi z/a}</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use a decaying first harmonic. Cancel the unknown normalization. Form the measured ratio in the correct order.</li><li><b>Part (b), 3 points.</b> Use the logarithm of a dimensionless ratio. Isolate the spacing. Compute its value with units.</li><li><b>Part (c), 3 points.</b> Recognize the same height increment. Apply the same factor to the second reading. Predict the third reading with units.</li><li><b>Part (d), 3 points.</b> Recognize the decreasing signal. Explain the uncertainty in the logarithmic slope. Describe the instability of extrapolation.</li></ul><h4>Alternative approach</h4><p>Fit <span class=\"fl-inline\">\\ln(A/A_{\\rm ref})</span> against height over several well-resolved readings. For slope <span class=\"fl-inline\">s&lt;0</span>, the inferred first-harmonic spacing is <span class=\"fl-inline\">-2\\pi/s</span>.</p><h4>Common errors</h4><p>A known amplification factor scales the signal and its absolute error equally, leaving the fractional error unchanged. The loss of precision comes from resolving a small signal in noise. Higher harmonics also give steeper slopes.</p>"
+ },
+ "FRQ-18": {
+  "page": 49,
+  "why": "<p><b>(a)</b> Use <span class=\"fl-inline\">t</span> for the time of a longitudinal electron displacement <span class=\"fl-inline\">s</span>, <span class=\"fl-inline\">x</span> for distance into the electrolyte, and <span class=\"fl-inline\">z</span> for height above the wire grid. For a nonzero harmonic <span class=\"fl-inline\">n</span> the three linear equations are</p><span class=\"fl-display\">\\frac{d^2s}{dt^2}=-\\omega_p^2s,</span><span class=\"fl-display\">\\frac{d^2\\phi}{dx^2}=\\frac{\\phi}{\\lambda_D^2},</span><span class=\"fl-display\">\\frac{d^2F_n}{dz^2}=\\left(\\frac{2\\pi n}{a}\\right)^2F_n.</span><p><b>(b)</b> Substituting an exponential in the appropriate variable makes its second derivative equal to the squared exponent times the original function. A negative coefficient gives imaginary exponents <span class=\"fl-inline\">\\pm i\\omega_p</span> and sinusoidal motion. The positive coefficients give real exponents of opposite signs. Boundedness at large positive distance selects the decreasing branch in each spatial problem.</p><p><b>(c)</b> With electron density <span class=\"fl-inline\">n_e</span> and bulk ion density <span class=\"fl-inline\">n_0</span> per monovalent species, the scales are</p><span class=\"fl-display\">\\omega_p=\\sqrt{\\frac{n_e e^2}{\\epsilon_0m_e}},\\qquad</span><span class=\"fl-display\">\\lambda_D=\\sqrt{\\frac{\\epsilon k_BT}{2n_0e^2}},\\qquad \\ell_n=\\frac{a}{2\\pi n}.</span><p>The first is an angular frequency. The second depends on thermal energy and permittivity. The third is a length fixed by geometry.</p><p><b>(d)</b> The cold collisionless plasma model uses small longitudinal strain, immobile ions and a field fixed by the boundaries. The planar electrolyte model uses ideal equilibrium populations and <span class=\"fl-inline\">|e\\phi|\\ll k_BT</span>. The static grid model uses a source-free half-space and an infinite periodic array invariant along the wires. Its Laplace equation is already linear.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Write the displacement equation. Write the planar screening equation. Write the nonzero grid-mode equation.</li><li><b>Part (b), 3 points.</b> Justify the oscillatory motion. Explain the real spatial roots. Select the physical branches.</li><li><b>Part (c), 3 points.</b> Identify the plasma parameters. Identify the screening parameters. Identify the grid period and harmonic dependence.</li><li><b>Part (d), 3 points.</b> State the plasma approximations. State the electrolyte linearization. Give the grid symmetry and field conditions.</li></ul><h4>Alternative approach</h4><p>Defining dimensionless variables <span class=\"fl-inline\">\\omega_p t</span>, <span class=\"fl-inline\">x/\\lambda_D</span> and <span class=\"fl-inline\">z/\\ell_n</span> reduces the three coefficients to <span class=\"fl-inline\">-1,+1,+1</span>, respectively.</p><h4>Common errors</h4><p>Time and distance have different units. A sinusoidal dependence along the grid can coexist with exponential decay perpendicular to it.</p>"
+ },
+ "FRQ-19": {
+  "page": 50,
+  "why": "<p><b>(a)</b> A collision rate <span class=\"fl-inline\">\\nu</span> introduces a velocity-dependent force. For a driving acceleration <span class=\"fl-inline\">f(t)</span>, one possible model is</p><span class=\"fl-display\">\\ddot s+\\nu\\dot s+\\omega_p^2s=f(t).</span><p>Dissipation broadens the resonance. A density gradient gives different local values of <span class=\"fl-inline\">\\omega_p\\propto\\sqrt{n_e}</span>, so spatial averaging can broaden and shift a measured peak. Pressure, a magnetic field or a finite boundary can also move the mode frequency. Varying collision rate and measuring density independently helps distinguish the effects.</p><p><b>(b)</b> For <span class=\"fl-inline\">u=e\\phi/(k_BT)</span> the ideal symmetric electrolyte has a charge density <span class=\"fl-inline\">-2en_0\\sinh u</span>. The next term after <span class=\"fl-inline\">u</span> in <span class=\"fl-inline\">\\sinh u</span> is <span class=\"fl-inline\">u^3/6</span>. When <span class=\"fl-inline\">|u|</span> is large the linear reduction fails, so retain</p><span class=\"fl-display\">\\phi''=\\frac{2en_0}{\\epsilon}\\sinh u.</span><p>The profile may approach an exponential farther out where <span class=\"fl-inline\">|u|\\ll1</span>. Concentrated solutions can also require nonideal ion physics.</p><p><b>(c)</b> Close to a wire end, a translation along the wire changes the geometry. Derivatives along that direction can no longer be omitted. A three-dimensional solution of Laplace's equation with the actual ends and supports can capture the fringe field.</p><p><b>(d)</b> Check the field equation against measured sources in the interior, allowing for uncertainty in derivatives. Compare measured boundary values and symmetries with the assumed geometry. Test the material response and any small parameter separately. Change the assumption responsible for the residuals and check predictions at new positions or settings.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Connect damping to a physical process. Explain broadening. Identify a second mechanism and relate it to the observed spectrum.</li><li><b>Part (b), 3 points.</b> Test the dimensionless potential. Restore the nonlinear response. Explain the change in profile.</li><li><b>Part (c), 3 points.</b> Identify the lost symmetry. Restore the missing spatial dependence. Include the actual boundary.</li><li><b>Part (d), 3 points.</b> Test interior residuals. Separate boundary and material tests. Validate the revised prediction independently.</li></ul><h4>Alternative approach</h4><p>Compare solutions with and without individual effects using the same measured inputs. A discrepancy restricted to the ends should shrink in a finite-geometry calculation.</p><h4>Common errors</h4><p>A broad line alone cannot identify a unique mechanism. Changing the bulk equation to absorb an end effect can spoil its accurate predictions elsewhere.</p>"
+ },
+ "FRQ-20": {
+  "page": 51,
+  "why": "<p><b>(a)</b> Arrange four long electrodes around the axis, with opposite partners at equal potential and adjacent pairs at opposite potentials. Hyperbolic faces approximate the equipotentials of</p><span class=\"fl-display\">\\phi=K(x^2-y^2),\\qquad \\nabla^2\\phi=2K-2K=0.</span><p>The negative gradient gives</p><span class=\"fl-display\">\\mathbf E=-2Kx\\,\\hat{\\mathbf x}+2Ky\\,\\hat{\\mathbf y}.</span><p>For <span class=\"fl-inline\">qK&gt;0</span> the force restores motion along <span class=\"fl-inline\">x</span> and drives it away along <span class=\"fl-inline\">y</span>. Static focusing in both directions is absent.</p><p><b>(b)</b> In the source-free electrostatic approximation, resolve the grid perturbation into spatial modes of period <span class=\"fl-inline\">a/n</span>. For <span class=\"fl-inline\">n\\ge1</span> the relative amplitude is</p><span class=\"fl-display\">\\frac{A_n(z)}{A_n(0)}=e^{-2\\pi nz/a}.</span><p>At one spacing the first mode retains about <span class=\"fl-inline\">1.87\\times10^{-3}</span> of its starting amplitude. Higher modes decay faster. The spatial average must be treated separately.</p><p><b>(c)</b> For a normally incident transverse wave in a cold unmagnetized collisionless plasma, require <span class=\"fl-inline\">k^2=(\\omega^2-\\omega_p^2)/c^2&gt;0</span> throughout the propagation path. A useful margin is to operate well above</p><span class=\"fl-display\">\\max_{\\rm path}\\omega_p=\\sqrt{\\frac{e^2\\max_{\\rm path} n_e}{\\epsilon_0m_e}}.</span><p>This avoids an ideal cutoff. Interfaces can still reflect, and a quasistatic electrode drive requires a separate boundary-response analysis.</p><p><b>(d)</b> First map the bare electrode field in vacuum and compare its slopes with a three-dimensional calculation. Add the grid, measure spatial Fourier amplitudes at several heights and fit their logarithmic slopes. Introduce plasma of measured density and scan transmission and resonance versus drive frequency. Repeat at different densities and compare the threshold shift with the square-root law, tracking residuals and measurement uncertainty.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify a realizable polarity arrangement. Give a harmonic quadrupole potential. Calculate the field and interpret its signs.</li><li><b>Part (b), 3 points.</b> Specify the region and modes. Give the attenuation with height. Evaluate a scale and distinguish the mean field.</li><li><b>Part (c), 3 points.</b> State the simple wave model. Compare the drive to the local cutoff along the path. Recognize the limits of this criterion.</li><li><b>Part (d), 3 points.</b> Establish the electrode baseline. Isolate the grid attenuation. Test the frequency response against independent density data.</li></ul><h4>Alternative approach</h4><p>Reversing the electrode polarities swaps the two force directions. A numerical electrode design can be checked by fitting the quadratic term of the measured potential near the axis.</p><h4>Common errors</h4><p>The static grid estimate describes spatial variations in a charge-free region. A conducting grid need not block every mode, and the electrostatic attenuation law alone cannot predict wave transmission through the complete device.</p>"
+ }
+});

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="413" viewBox="0 0 720 413" role="img" aria-labelledby="title description">
+<title id="title">Two coherent routes to the same output</title>
+<desc id="description">An input i splits to intermediate states 1 and 2 with amplitudes a₁ and a₂. The onward amplitudes b₁ and b₂ connect both to detector f. The two products are added at that detector.</desc>
+<rect x="1" y="1" width="718" height="411" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="83" y="47" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">Input</text>
+<text x="360" y="47" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">Intermediate</text>
+<text x="637" y="47" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">Output</text>
+<path d="M116.39 181.51L314.66 119.24" fill="none" stroke="#6ee3d2" stroke-width="4.2"/>
+<path d="M325.65 115.79L311.07 129.42L312.26 119.99L305.89 112.94Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M393.39 115.49L591.66 177.76" fill="none" stroke="#6ee3d2" stroke-width="4.2"/>
+<path d="M602.65 181.21L582.89 184.06L589.26 177.01L588.07 167.58Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="360" cy="105" r="31" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="360" y="115" fill="#6ee3d2" font-size="29" text-anchor="middle" font-weight="550">1</text>
+<text x="213" y="119" fill="#6ee3d2" font-size="31" text-anchor="middle" font-weight="550">a₁</text>
+<text x="507" y="119" fill="#6ee3d2" font-size="31" text-anchor="middle" font-weight="550">b₁</text>
+<path d="M116.36 202.6L314.71 265.61" fill="none" stroke="#ffbe78" stroke-width="4.2"/>
+<path d="M325.69 269.1L305.92 271.88L312.31 264.85L311.15 255.42Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M393.36 269.4L591.71 206.39" fill="none" stroke="#ffbe78" stroke-width="4.2"/>
+<path d="M602.69 202.9L588.15 216.58L589.31 207.15L582.92 200.12Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="360" cy="280" r="31" fill="#101925" stroke="#ffbe78" stroke-width="3"/>
+<text x="360" y="290" fill="#ffbe78" font-size="29" text-anchor="middle" font-weight="550">2</text>
+<text x="213" y="282" fill="#ffbe78" font-size="31" text-anchor="middle" font-weight="550">a₂</text>
+<text x="507" y="282" fill="#ffbe78" font-size="31" text-anchor="middle" font-weight="550">b₂</text>
+<circle cx="83" cy="192" r="31" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<text x="83" y="202" fill="#eff5ff" font-size="29" text-anchor="middle" font-weight="550">i</text>
+<circle cx="637" cy="192" r="31" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<text x="637" y="202" fill="#eff5ff" font-size="29" text-anchor="middle" font-weight="550">f</text>
+<path d="M42 333L678 333" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="263" y="383" fill="#6ee3d2" font-size="30" text-anchor="middle" font-weight="550">b₁ a₁</text>
+<text x="360" y="383" fill="#eff5ff" font-size="32" text-anchor="middle" font-weight="550">+</text>
+<text x="457" y="383" fill="#ffbe78" font-size="30" text-anchor="middle" font-weight="550">b₂ a₂</text>
+</g>
+</svg>

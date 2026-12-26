@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="401" viewBox="0 0 760 401" role="img" aria-labelledby="title description">
+<title id="title">Cooling rods with different end conditions</title>
+<desc id="description">Both rods start with the same warm peak. Cold clamps bring the entire first rod to the end temperature. Insulation keeps the second rod at its initial mean after equilibration.</desc>
+<rect x="1" y="1" width="758" height="399" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="190" y="49" fill="#eff5ff" font-size="30" font-weight="630">Cold ends</text>
+<text x="570" y="49" fill="#eff5ff" font-size="30" font-weight="630">Insulated ends</text>
+<path d="M380 26L380 298" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M60 275L60 81.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M60 75L66 87.7L60 84.4L54 87.7Z" fill="#aebed4"/>
+<path d="M55 260L338.7 260" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M345 260L332.3 266L335.6 260L332.3 254Z" fill="#aebed4"/>
+<text x="38" y="92" fill="#aebed4" font-size="26" font-weight="500">T</text>
+<text x="340" y="290" fill="#aebed4" font-size="26" font-weight="500">x</text>
+<path d="M60 90L320 90" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M60 175L320 175" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M60 260L63.25 259.74L66.5 258.95L69.75 257.65L73 255.84L76.25 253.53L79.5 250.74L82.75 247.47L86 243.77L89.25 239.63L92.5 235.1L95.75 230.2L99 224.96L102.25 219.41L105.5 213.59L108.75 207.53L112 201.27L115.25 194.84L118.5 188.3L121.75 181.67L125 175L128.25 168.33L131.5 161.7L134.75 155.16L138 148.73L141.25 142.47L144.5 136.41L147.75 130.59L151 125.04L154.25 119.8L157.5 114.9L160.75 110.37L164 106.23L167.25 102.53L170.5 99.26L173.75 96.47L177 94.16L180.25 92.35L183.5 91.05L186.75 90.26L190 90L193.25 90.26L196.5 91.05L199.75 92.35L203 94.16L206.25 96.47L209.5 99.26L212.75 102.53L216 106.23L219.25 110.37L222.5 114.9L225.75 119.8L229 125.04L232.25 130.59L235.5 136.41L238.75 142.47L242 148.73L245.25 155.16L248.5 161.7L251.75 168.33L255 175L258.25 181.67L261.5 188.3L264.75 194.84L268 201.27L271.25 207.53L274.5 213.59L277.75 219.41L281 224.96L284.25 230.2L287.5 235.1L290.75 239.63L294 243.77L297.25 247.47L300.5 250.74L303.75 253.53L307 255.84L310.25 257.65L313.5 258.95L316.75 259.74L320 260" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M60 260L320 260" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<circle cx="60" cy="260" r="6" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<circle cx="320" cy="260" r="6" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<path d="M440 275L440 81.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M440 75L446 87.7L440 84.4L434 87.7Z" fill="#aebed4"/>
+<path d="M435 260L718.7 260" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M725 260L712.3 266L715.6 260L712.3 254Z" fill="#aebed4"/>
+<text x="418" y="92" fill="#aebed4" font-size="26" font-weight="500">T</text>
+<text x="720" y="290" fill="#aebed4" font-size="26" font-weight="500">x</text>
+<path d="M440 90L700 90" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M440 175L700 175" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M440 260L443.25 259.74L446.5 258.95L449.75 257.65L453 255.84L456.25 253.53L459.5 250.74L462.75 247.47L466 243.77L469.25 239.63L472.5 235.1L475.75 230.2L479 224.96L482.25 219.41L485.5 213.59L488.75 207.53L492 201.27L495.25 194.84L498.5 188.3L501.75 181.67L505 175L508.25 168.33L511.5 161.7L514.75 155.16L518 148.73L521.25 142.47L524.5 136.41L527.75 130.59L531 125.04L534.25 119.8L537.5 114.9L540.75 110.37L544 106.23L547.25 102.53L550.5 99.26L553.75 96.47L557 94.16L560.25 92.35L563.5 91.05L566.75 90.26L570 90L573.25 90.26L576.5 91.05L579.75 92.35L583 94.16L586.25 96.47L589.5 99.26L592.75 102.53L596 106.23L599.25 110.37L602.5 114.9L605.75 119.8L609 125.04L612.25 130.59L615.5 136.41L618.75 142.47L622 148.73L625.25 155.16L628.5 161.7L631.75 168.33L635 175L638.25 181.67L641.5 188.3L644.75 194.84L648 201.27L651.25 207.53L654.5 213.59L657.75 219.41L661 224.96L664.25 230.2L667.5 235.1L670.75 239.63L674 243.77L677.25 247.47L680.5 250.74L683.75 253.53L687 255.84L690.25 257.65L693.5 258.95L696.75 259.74L700 260" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M440 175L700 175" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<circle cx="440" cy="175" r="6" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<circle cx="700" cy="175" r="6" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<path d="M47 315L713 315" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M71 359L116 359" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<text x="134" y="368" fill="#eff5ff" font-size="25" font-weight="500" text-anchor="start">Initial profile</text>
+<path d="M392 359L437 359" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<text x="455" y="368" fill="#eff5ff" font-size="25" font-weight="500" text-anchor="start">Final profile</text>
+</g>
+</svg>

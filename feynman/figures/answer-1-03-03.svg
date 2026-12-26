@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="474" viewBox="0 0 720 474" role="img" aria-labelledby="title description">
+<title id="title">Two reaction routes with the same endpoints</title>
+<desc id="description">Two curves start at the same reactant level and end at a common product level. The uncatalyzed barrier is 0.80 electron volts and the catalyzed barrier is 0.50 electron volts.</desc>
+<rect x="1" y="1" width="718" height="472" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="362" y="44" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="660">Two paths between the same states</text>
+<path d="M69 408L69 79.6" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<path d="M69 70L76.2 85L69 81.7L61.8 85Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M69 408L671.4 408" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<path d="M681 408L666 415.2L669.3 408L666 400.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="92" y="90" fill="#eff5ff" font-size="24" text-anchor="start" font-weight="550">Energy</text>
+<text x="370" y="451" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Reaction coordinate</text>
+<text x="589" y="99" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">Uncatalyzed</text>
+<text x="570" y="208" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">Catalyzed</text>
+<path d="M100 309L661 309" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M100 309H150 C254 309 243 109.0 362 109.0 S486 357 595 357 H651" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<circle cx="362" cy="109" r="6" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="362" y="90" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">0.80 eV</text>
+<path d="M100 309H150 C254 309 243 184.0 362 184.0 S486 357 595 357 H651" fill="none" stroke="#6ee3d2" stroke-width="5" stroke-dasharray="12 9"/>
+<circle cx="362" cy="184" r="6" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<text x="362" y="165" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">0.50 eV</text>
+<path d="M100 309L154 309" fill="none" stroke="#eff5ff" stroke-width="5"/>
+<path d="M592 357L651 357" fill="none" stroke="#eff5ff" stroke-width="5"/>
+<text x="170" y="344" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Reactants</text>
+<text x="604" y="392" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Products</text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="469" viewBox="0 0 720 469" role="img" aria-labelledby="title description">
+<title id="title">Two pucks conserve the horizontal momentum vector</title>
+<desc id="description">The first final momentum points 60 degrees north of east. The second points southeast from its tip, returning to the tip of the original eastward momentum.</desc>
+<rect x="1" y="1" width="718" height="467" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="47" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="665">Momentum before and after impact</text>
+<text x="358" y="95" fill="#8ec8ff" font-size="25" text-anchor="middle" font-weight="550">Before  ·  1.00 kg m/s east</text>
+<path d="M90 122L618.48 122" fill="none" stroke="#8ec8ff" stroke-width="5"/>
+<path d="M630 122L612 130.64L615.96 122L612 113.36Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="1"/>
+<path d="M46 157L676 157" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M198 212.94L198 400" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M90 400L630 400" fill="none" stroke="#b5c8df" stroke-width="2" stroke-dasharray="8 7"/>
+<path d="M90 400L192.24 222.92" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M198 212.94L196.48 232.85L190.98 225.1L181.52 224.21Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M198 212.94L619.43 395.42" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M630 400L610.05 400.78L617.12 394.42L616.92 384.92Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M158 400A68 68 0 0 0 124 341.11" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<text x="170" y="356" fill="#eff5ff" font-size="22" text-anchor="middle" font-weight="550">60°</text>
+<text x="91" y="246" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">Puck 1</text>
+<text x="488" y="288" fill="#ffbe78" font-size="24" text-anchor="middle" font-weight="550">Puck 2</text>
+<text x="524" y="228" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">After</text>
+<circle cx="90" cy="400" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="198" cy="212.94" r="5" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="139" y="440" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">0.20</text>
+<text x="414" y="440" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">0.80</text>
+</g>
+</svg>

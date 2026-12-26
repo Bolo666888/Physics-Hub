@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="472" viewBox="0 0 760 472" role="img" aria-labelledby="title description">
+<title id="title">Two signs of ion, one conventional current</title>
+<desc id="description">Under a downward electric field positive ions drift down and negative ions drift up. Both carry conventional current downward.</desc>
+<rect x="1" y="1" width="758" height="470" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="53" fill="#eff5ff" font-size="29" font-weight="620">Fair-weather air</text>
+<text x="150" y="121" fill="#ffb66c" font-size="25" font-weight="600">Positive ions</text>
+<circle cx="150" cy="218" r="26" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="150" y="230" fill="#101925" font-size="34" font-weight="650">+</text>
+<path d="M150 245L150 292.18" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M150 301L141.6 283.22L150 287.84L158.4 283.22Z" fill="#ffb66c"/>
+<text x="150" y="350" fill="#aebed4" font-size="24" font-weight="500">Drift down</text>
+<text x="395" y="121" fill="#8cc6ff" font-size="25" font-weight="600">Negative ions</text>
+<circle cx="395" cy="218" r="26" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="395" y="230" fill="#101925" font-size="34" font-weight="650">−</text>
+<path d="M395 191L395 151.82" fill="none" stroke="#8cc6ff" stroke-width="5"/>
+<path d="M395 143L403.4 160.78L395 156.16L386.6 160.78Z" fill="#8cc6ff"/>
+<text x="395" y="350" fill="#aebed4" font-size="24" font-weight="500">Drift up</text>
+<path d="M523 92L523 369" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="627" y="121" fill="#6ee3d2" font-size="25" font-weight="600">Current</text>
+<path d="M627 143L627 290.29" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<path d="M627 301L616.8 279.41L627 285.02L637.2 279.41Z" fill="#6ee3d2"/>
+<text x="627" y="350" fill="#6ee3d2" font-size="24" font-weight="500">Down</text>
+<path d="M40 389L720 389" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="380" y="436" fill="#aebed4" font-size="25" font-weight="500">The electric field points toward the ground</text>
+</g>
+</svg>

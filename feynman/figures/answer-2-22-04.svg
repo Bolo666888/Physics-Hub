@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="438" viewBox="0 0 720 438" role="img" aria-labelledby="title description">
+<title id="title">Generator connected to a resistive load</title>
+<desc id="description">An ideal alternating source and its internal resistance are in series with the load. Positive reference current passes through the internal resistor and enters the upper terminal of the load.</desc>
+<rect x="1" y="1" width="718" height="436" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="361" y="46" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="665">One current through both resistors</text>
+<rect x="52" y="81" width="391" height="305" rx="14" fill="#182738" stroke="#40536c" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="302" y="118" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Internal resistance</text>
+<text x="296" y="360" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Generator</text>
+<path d="M142 193V158H255M352 158H561V209M561 293V320H142V277" fill="none" stroke="#eff5ff" stroke-width="3"/>
+<circle cx="142" cy="235" r="42" stroke="#8ec8ff" stroke-width="4" fill="none"/>
+<path d="M115 235Q128 200 142 235T169 235" fill="none" stroke="#8ec8ff" stroke-width="3"/>
+<text x="200" y="246" fill="#8ec8ff" font-size="27" text-anchor="start" font-weight="550">Vₛ</text>
+<text x="104" y="185" fill="#8ec8ff" font-size="27" text-anchor="middle" font-weight="550">+</text>
+<text x="104" y="301" fill="#8ec8ff" font-size="27" text-anchor="middle" font-weight="550">−</text>
+<path d="M255 158L263.08 146L271.17 170L279.25 146L287.33 170L295.42 146L303.5 170L311.58 146L319.67 170L327.75 146L335.83 170L343.92 146L352 158" fill="none" stroke="#ffbe78" stroke-width="4"/>
+<text x="306" y="207" fill="#ffbe78" font-size="28" text-anchor="middle" font-weight="550">Rₛ</text>
+<path d="M561 209L549 216L573 223L549 230L573 237L549 244L573 251L549 258L573 265L549 272L573 279L549 286L561 293" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<text x="509" y="258" fill="#6ee3d2" font-size="27" text-anchor="middle" font-weight="550">R</text>
+<text x="526" y="266" fill="#6ee3d2" font-size="18" text-anchor="middle" font-weight="550">L</text>
+<path d="M460 158L521.76 158" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M532 158L516 165.68L519.52 158L516 150.32Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="498" y="135" fill="#ffbe78" font-size="27" text-anchor="middle" font-weight="550">I</text>
+<circle cx="561" cy="158" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="561" cy="320" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="628" y="172" fill="#6ee3d2" font-size="29" text-anchor="middle" font-weight="550">+</text>
+<text x="628" y="328" fill="#6ee3d2" font-size="29" text-anchor="middle" font-weight="550">−</text>
+<text x="622" y="257" fill="#6ee3d2" font-size="27" text-anchor="middle" font-weight="550">V</text>
+<text x="640" y="265" fill="#6ee3d2" font-size="18" text-anchor="middle" font-weight="550">L</text>
+<text x="555" y="382" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">Load</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="505" viewBox="0 0 720 505" role="img" aria-labelledby="title description">
+<title id="title">Allowed positions in a symmetric double well</title>
+<desc id="description">Three horizontal levels intersect the double well. Below the central barrier there are two separate intervals. At zero the intervals meet at a stationary point. Above zero there is one traversable interval.</desc>
+<rect x="1" y="1" width="718" height="503" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="37" y="47" fill="#eff5ff" font-size="26" text-anchor="start" font-weight="600">Energy</text>
+<text x="445" y="47" fill="#eff5ff" font-size="26" text-anchor="start" font-weight="610">Potential  U</text>
+<path d="M383 38L428 38" fill="none" stroke="#eff5ff" stroke-width="4.5"/>
+<path d="M109 418L109 77.6" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M109 68L116.2 83L109 79.7L101.8 83Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M109 418L681.4 418" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M691 418L676 425.2L679.3 418L676 410.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M398 82L398 418" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<path d="M234 418L234 427" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="234" y="457" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">−1</text>
+<path d="M398 418L398 427" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="398" y="457" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">0</text>
+<path d="M562 418L562 427" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="562" y="457" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">1</text>
+<text x="663" y="462" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">x / xₘ</text>
+<path d="M108 159.84L681 159.84" fill="none" stroke="#6ee3d2" stroke-width="1.8" stroke-dasharray="4 8" opacity=".63"/>
+<text x="95" y="167.84" fill="#6ee3d2" font-size="23" text-anchor="end" font-weight="550">E &gt; 0</text>
+<path d="M108 252L681 252" fill="none" stroke="#ffbe78" stroke-width="1.8" stroke-dasharray="4 8" opacity=".63"/>
+<text x="95" y="260" fill="#ffbe78" font-size="23" text-anchor="end" font-weight="550">E = 0</text>
+<path d="M108 338.4L681 338.4" fill="none" stroke="#c5acff" stroke-width="1.8" stroke-dasharray="4 8" opacity=".63"/>
+<text x="95" y="346.4" fill="#c5acff" font-size="23" text-anchor="end" font-weight="550">E &lt; 0</text>
+<path d="M139.56 79.2L142.15 99.96L144.73 119.81L147.32 138.79L149.9 156.91L152.49 174.18L155.07 190.64L157.65 206.3L160.24 221.18L162.82 235.31L165.41 248.69L167.99 261.35L170.58 273.32L173.16 284.6L175.74 295.21L178.33 305.19L180.91 314.53L183.5 323.27L186.08 331.41L188.67 338.98L191.25 346L193.84 352.47L196.42 358.43L199 363.88L201.59 368.84L204.17 373.32L206.76 377.36L209.34 380.95L211.93 384.11L214.51 386.87L217.09 389.23L219.68 391.22L222.26 392.84L224.85 394.1L227.43 395.04L230.02 395.65L232.6 395.96L235.19 395.97L237.77 395.7L240.35 395.17L242.94 394.38L245.52 393.35L248.11 392.1L250.69 390.63L253.28 388.95L255.86 387.08L258.44 385.04L261.03 382.83L263.61 380.46L266.2 377.94L268.78 375.29L271.37 372.52L273.95 369.64L276.54 366.65L279.12 363.57L281.7 360.41L284.29 357.18L286.87 353.88L289.46 350.53L292.04 347.13L294.63 343.7L297.21 340.24L299.79 336.76L302.38 333.27L304.96 329.77L307.55 326.28L310.13 322.81L312.72 319.35L315.3 315.92L317.88 312.53L320.47 309.17L323.05 305.87L325.64 302.61L328.22 299.42L330.81 296.29L333.39 293.23L335.98 290.25L338.56 287.35L341.14 284.53L343.73 281.81L346.31 279.19L348.9 276.66L351.48 274.24L354.07 271.93L356.65 269.73L359.23 267.64L361.82 265.68L364.4 263.83L366.99 262.11L369.57 260.52L372.16 259.06L374.74 257.73L377.33 256.54L379.91 255.48L382.49 254.56L385.08 253.78L387.66 253.14L390.25 252.64L392.83 252.29L395.42 252.07L398 252L400.58 252.07L403.17 252.29L405.75 252.64L408.34 253.14L410.92 253.78L413.51 254.56L416.09 255.48L418.67 256.54L421.26 257.73L423.84 259.06L426.43 260.52L429.01 262.11L431.6 263.83L434.18 265.68L436.77 267.64L439.35 269.73L441.93 271.93L444.52 274.24L447.1 276.66L449.69 279.19L452.27 281.81L454.86 284.53L457.44 287.35L460.02 290.25L462.61 293.23L465.19 296.29L467.78 299.42L470.36 302.61L472.95 305.87L475.53 309.17L478.12 312.53L480.7 315.92L483.28 319.35L485.87 322.81L488.45 326.28L491.04 329.77L493.62 333.27L496.21 336.76L498.79 340.24L501.37 343.7L503.96 347.13L506.54 350.53L509.13 353.88L511.71 357.18L514.3 360.41L516.88 363.57L519.46 366.65L522.05 369.64L524.63 372.52L527.22 375.29L529.8 377.94L532.39 380.46L534.97 382.83L537.56 385.04L540.14 387.08L542.72 388.95L545.31 390.63L547.89 392.1L550.48 393.35L553.06 394.38L555.65 395.17L558.23 395.7L560.81 395.97L563.4 395.96L565.98 395.65L568.57 395.04L571.15 394.1L573.74 392.84L576.32 391.22L578.91 389.23L581.49 386.87L584.07 384.11L586.66 380.95L589.24 377.36L591.83 373.32L594.41 368.84L597 363.88L599.58 358.43L602.16 352.47L604.75 346L607.33 338.98L609.92 331.41L612.5 323.27L615.09 314.53L617.67 305.19L620.26 295.21L622.84 284.6L625.42 273.32L628.01 261.35L630.59 248.69L633.18 235.31L635.76 221.18L638.35 206.3L640.93 190.64L643.51 174.18L646.1 156.91L648.68 138.79L651.27 119.81L653.85 99.96L656.44 79.2" fill="none" stroke="#eff5ff" stroke-width="4.4"/>
+<path d="M150.33 159.84L645.67 159.84" fill="none" stroke="#6ee3d2" stroke-width="6"/>
+<circle cx="150.33" cy="159.84" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="645.67" cy="159.84" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<path d="M166.07 252L629.93 252" fill="none" stroke="#ffbe78" stroke-width="6"/>
+<circle cx="166.07" cy="252" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="629.93" cy="252" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<path d="M188.46 338.4L298.57 338.4" fill="none" stroke="#c5acff" stroke-width="6"/>
+<circle cx="188.46" cy="338.4" r="7" fill="#c5acff" stroke="#101925" stroke-width="2"/>
+<circle cx="298.57" cy="338.4" r="7" fill="#c5acff" stroke="#101925" stroke-width="2"/>
+<path d="M497.43 338.4L607.54 338.4" fill="none" stroke="#c5acff" stroke-width="6"/>
+<circle cx="497.43" cy="338.4" r="7" fill="#c5acff" stroke="#101925" stroke-width="2"/>
+<circle cx="607.54" cy="338.4" r="7" fill="#c5acff" stroke="#101925" stroke-width="2"/>
+<circle cx="398" cy="252" r="8" fill="#101925" stroke="#ffbe78" stroke-width="4"/>
+</g>
+</svg>

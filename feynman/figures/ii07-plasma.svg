@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="425" viewBox="0 0 760 425" role="img" aria-labelledby="title description">
+<title id="title">Density change under a displacement gradient</title>
+<desc id="description">Fixed positive charges have the same spacing in both views. In the second view the electron spacing grows, lowering their number per unit length and leaving positive bulk charge.</desc>
+<rect x="1" y="1" width="758" height="423" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="381" y="52" fill="#eff5ff" font-size="29" font-weight="620">Stretching an electron layer</text>
+<text x="45" y="102" fill="#aebed4" font-size="24" font-weight="500" text-anchor="start">Initially neutral</text>
+<circle cx="125" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="125" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="125" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="125" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="176" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="176" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="176" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="176" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="227" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="227" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="227" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="227" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="278" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="278" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="278" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="278" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="329" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="329" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="329" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="329" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="380" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="380" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="380" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="380" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="431" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="431" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="431" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="431" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="482" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="482" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="482" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="482" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="533" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="533" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="533" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="533" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="584" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="584" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="584" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="584" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="635" cy="144" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="635" y="151" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="635" cy="186" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="635" y="192" fill="#101925" font-size="20" font-weight="670">−</text>
+<text x="45" y="248" fill="#aebed4" font-size="24" font-weight="500" text-anchor="start">After displacement</text>
+<circle cx="125" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="125" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="75" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="75" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="176" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="176" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="136" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="136" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="227" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="227" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="197" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="197" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="278" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="278" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="258" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="258" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="329" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="329" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="319" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="319" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="380" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="380" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="380" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="380" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="431" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="431" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="441" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="441" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="482" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="482" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="502" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="502" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="533" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="533" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="563" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="563" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="584" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="584" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="624" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="624" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<circle cx="635" cy="290" r="13" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="635" y="297" fill="#101925" font-size="19" font-weight="650">+</text>
+<circle cx="685" cy="332" r="13" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="685" y="338" fill="#101925" font-size="20" font-weight="670">−</text>
+<path d="M232 382L85.45 382" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M76 382L95.05 373L90.1 382L95.05 391Z" fill="#6ee3d2"/>
+<path d="M528 382L674.55 382" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M684 382L664.95 391L669.9 382L664.95 373Z" fill="#6ee3d2"/>
+<text x="380" y="389" fill="#6ee3d2" font-size="24" font-weight="500">Electrons spread</text>
+</g>
+</svg>

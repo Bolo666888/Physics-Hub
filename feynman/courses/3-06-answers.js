@@ -1,0 +1,602 @@
+Feynman.add('3-06', 'answers', {
+ "MCQ-01": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Each projector keeps one component and discards the other. In the ordered basis <span class=\"fl-inline\">|+\\rangle,|-\\rangle</span> the two matrices add to the identity.</p><span class=\"fl-display\">\\begin{pmatrix}1&amp;0\\\\0&amp;0\\end{pmatrix}+\\begin{pmatrix}0&amp;0\\\\0&amp;1\\end{pmatrix}=I.</span><p>The complete sum therefore recovers any vector in this two-dimensional space.</p>",
+  "other": {
+   "A": "<p>The sum of kets alone is not the identity operator.</p>",
+   "B": "<p>Distinct orthonormal states have zero overlap.</p>",
+   "D": "<p>Equating the basis states destroys the two-dimensional space.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "C",
+  "page": 3,
+  "why": "<p>Prepare spin down along the analyzer axis and test for spin up along that same axis. The up output has probability <span class=\"fl-inline\">|\\langle+|-\\rangle|^2=0</span>. Only a zero complex amplitude has zero squared magnitude, which is the orthogonality condition.</p>",
+  "other": {
+   "A": "<p>Unit overlap would make the states identical.</p>",
+   "B": "<p>A minus sign is a phase, not orthogonality.</p>",
+   "D": "<p>A nonzero imaginary overlap also violates orthogonality.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "A",
+  "page": 3,
+  "why": "<p>In a common orthonormal basis <span class=\"fl-inline\">\\langle\\chi|\\psi\\rangle=\\sum_i\\chi_i^*\\psi_i</span>. Taking the complex conjugate exchanges the roles of the components and yields <span class=\"fl-inline\">\\langle\\psi|\\chi\\rangle</span>. Both overlaps therefore have the same magnitude even when their phases differ.</p>",
+  "other": {
+   "B": "<p>The minus sign would require a purely imaginary overlap. For identical normalized spinors the overlap is real and equals one.</p>",
+   "C": "<p>The expression on the right gives a probability. An overlap can carry a complex phase and have a magnitude between zero and one.</p>",
+   "D": "<p>This equality holds when the overlap is real. A nonzero imaginary part changes sign on interchanging the two spinors.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>Expand the input in the old basis, <span class=\"fl-inline\">|\\psi\\rangle=\\sum_i C_i|i_S\\rangle</span>. Project onto the new outcome <span class=\"fl-inline\">|j_T\\rangle</span> to get</p><span class=\"fl-display\">C'_j=\\langle j_T|\\psi\\rangle=\\sum_i\\langle j_T|i_S\\rangle C_i.</span><p>The new label indexes a row of the overlap matrix, and the old one indexes a column.</p>",
+  "other": {
+   "A": "<p>Probabilities cannot retain the phase needed for a basis change.</p>",
+   "B": "<p>A path count is not a complex transition amplitude.</p>",
+   "C": "<p>Only identical bases have the identity overlap matrix.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>A change of basis relabels the same physical preparation and analyzer. For any columns <span class=\"fl-inline\">u,v</span> their overlap transforms to <span class=\"fl-inline\">(Ru)^\\dagger(Rv)=u^\\dagger R^\\dagger Rv</span>. Requiring this to equal <span class=\"fl-inline\">u^\\dagger v</span> for every pair gives <span class=\"fl-inline\">R^\\dagger R=I</span>, including preservation of total probability when <span class=\"fl-inline\">u=v</span>.</p>",
+  "other": {
+   "A": "<p>If a linear map takes a nonzero vector to a real column, it takes <span class=\"fl-inline\">i</span> times that vector to a purely imaginary column.</p>",
+   "C": "<p>A relative phase can affect a later spin projection. A reversible change of coordinates must preserve that information.</p>",
+   "D": "<p>A change of basis can redistribute the components even though the physical preparation stays fixed.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "D",
+  "page": 4,
+  "why": "<p>The first rotation produces the intermediate column <span class=\"fl-inline\">C'=R_1 C</span>. Substitute that column in the second operation,</p><span class=\"fl-display\">C''=R_2 C'=R_2R_1 C.</span><p>The order follows directly from matrix action on a column. Reversing it generally describes a different sequence of rotations.</p>",
+  "other": {
+   "A": "<p>The factor next to the input column acts first. This order applies <span class=\"fl-inline\">R_2</span> first, and the two rotations need not commute.</p>",
+   "B": "<p>These inverse rotations would undo the full sequence, beginning with the inverse of the second operation.</p>",
+   "C": "<p>The order here follows the stated chronology, but each adjoint reverses its rotation.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "A",
+  "page": 5,
+  "why": "<p>Every test amplitude acquires the same factor when the entire ket is rephased. For a normalized test <span class=\"fl-inline\">|\\chi\\rangle</span>,</p><span class=\"fl-display\">|\\langle\\chi|e^{i\\delta}\\psi\\rangle|^2</span><span class=\"fl-display\">=|e^{i\\delta}|^2|\\langle\\chi|\\psi\\rangle|^2.</span><p>The prefactor is one. The bra and ket phases also cancel in every expectation value.</p>",
+  "other": {
+   "B": "<p>If both components are present this changes their relative phase and can alter a transverse spin measurement.</p>",
+   "C": "<p>Changing one probability violates normalization unless compensated.</p>",
+   "D": "<p>An orthogonal ray predicts different outcomes.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>Let the active unitary be <span class=\"fl-inline\">U</span>. Rotating the state in fixed axes produces <span class=\"fl-inline\">UC</span>. For a basis whose new kets are <span class=\"fl-inline\">U|j\\rangle</span>, the same physical state has components</p><span class=\"fl-display\">C'_j=\\langle j|U^\\dagger|\\psi\\rangle.</span><p>The passive map is <span class=\"fl-inline\">U^\\dagger=U^{-1}</span>. Transforming both state and test consistently as coordinates preserves all predictions.</p>",
+  "other": {
+   "A": "<p>This is the action of the specified rotation on the state. Rotating the basis changes the bras used to take the overlaps.</p>",
+   "B": "<p>A transpose alone misses complex conjugation. A diagonal rotation with complex phases provides a direct counterexample.</p>",
+   "D": "<p>The physical state is unchanged but its coordinates generally change. Projecting onto the new basis kets gives those new coordinates.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>In the chapter's passive convention the component of spin projection <span class=\"fl-inline\">m\\hbar</span> acquires the factor <span class=\"fl-inline\">e^{im\\phi}</span>. For <span class=\"fl-inline\">m=+1/2</span>,</p><span class=\"fl-display\">C'_+=e^{i\\phi/2}C_+.</span><p>Its magnitude is unchanged. The other component gets the opposite half-angle phase, giving a relative phase shift of <span class=\"fl-inline\">\\phi</span>.</p>",
+  "other": {
+   "A": "<p>The full angle describes a different representation.</p>",
+   "C": "<p>A pure phase is required because the <i>z</i>-outcome probability stays fixed.</p>",
+   "D": "<p>Channel exchange occurs only for suitable rotations about transverse axes.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>Use the continuous spin-half rotation starting from the identity. For any unit axis <span class=\"fl-inline\">\\hat{\\mathbf n}</span> the active rotation is</p><span class=\"fl-display\">U(\\theta)=\\cos(\\theta/2)I</span><span class=\"fl-display\">\\quad-i\\sin(\\theta/2)\\,\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma.</span><p>At <span class=\"fl-inline\">2\\pi</span> the sine vanishes and the cosine equals <span class=\"fl-inline\">-1</span>, leaving <span class=\"fl-inline\">-I</span>. A second full turn restores <span class=\"fl-inline\">I</span>.</p>",
+  "other": {
+   "A": "<p>The Bloch vector returns, but the selected continuous spinor representative is <i>-I</i>.</p>",
+   "B": "<p>A rotation cannot annihilate a normalized state.</p>",
+   "D": "<p>The phase is fixed by continuous composition, not universally <i>i</i>.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>For a spin-half rotation about a fixed axis the two eigenvalues are <span class=\"fl-inline\">e^{\\pm i\\theta/2}</span>. To recover the identity matrix both must be <span class=\"fl-inline\">+1</span>, which requires</p><span class=\"fl-display\">\\theta/2=2\\pi n,\\qquad n\\in\\mathbb Z.</span><p>The smallest positive angle is <span class=\"fl-inline\">4\\pi</span>. At <span class=\"fl-inline\">2\\pi</span> the entire spinor has opposite sign.</p>",
+  "other": {
+   "A": "<p>A quarter- or half-turn changes direction.</p>",
+   "B": "<p>A <i>π</i> rotation is not identity.</p>",
+   "C": "<p>At <i>2π</i> only the ray, not the chosen spinor, returns exactly.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>At one balanced output let each unrotated branch contribute amplitude <span class=\"fl-inline\">1/2</span>. The probability starts at <span class=\"fl-inline\">|1/2+1/2|^2=1</span>. A full spin turn on one arm changes it to</p><span class=\"fl-display\">P=|1/2-1/2|^2=0.</span><p>Keeping both branches coherent makes the relative sign visible. Other arm phases must be controlled to isolate it.</p>",
+  "other": {
+   "A": "<p>The sign multiplies a normalized spinor by a factor of unit magnitude. It cannot by itself change the number of transmitted particles.</p>",
+   "C": "<p>Every spin projection acquires the same minus sign. Even a complete set of spin probabilities loses that common phase.</p>",
+   "D": "<p>Both path amplitudes would reverse sign together. The relative phase between them would stay fixed.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>For the passive <span class=\"fl-inline\">y</span> rotation, let <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>. At <span class=\"fl-inline\">\\theta=\\pi</span> these are zero and one, respectively. Thus</p><span class=\"fl-display\">R_y(\\pi)=\\begin{pmatrix}0&amp;1\\\\-1&amp;0\\end{pmatrix},</span><span class=\"fl-display\">R_y(\\pi)C=(C_-,-C_+)^T.</span><p>The minus sign makes a second such rotation give <span class=\"fl-inline\">-I</span>.</p>",
+  "other": {
+   "A": "<p>The new positive axis points along the old negative axis. The two populations must exchange places.</p>",
+   "B": "<p>This phase reversal leaves both original populations in place. A half-turn about <span class=\"fl-inline\">y</span> interchanges them.</p>",
+   "C": "<p>A plain swap squares to the identity. Two successive positive half-turns must instead give a full spinor turn with matrix <span class=\"fl-inline\">-I</span>.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 7,
+  "why": "<p>The chapter's passive <span class=\"fl-inline\">y</span> convention has the negative sine in the lower left. At <span class=\"fl-inline\">\\theta=\\pi/2</span> the two half-angle functions equal <span class=\"fl-inline\">1/\\sqrt2</span>, giving</p><span class=\"fl-display\">R_y(\\pi/2)C=\\frac1{\\sqrt2}</span><span class=\"fl-display\">\\quad\\times\\begin{pmatrix}C_++C_-\\\\-C_++C_-\\end{pmatrix}.</span><p>The two output rows have unit norm and zero overlap. Applying this same matrix twice gives the signed half-turn.</p>",
+  "other": {
+   "A": "<p>Even an initial <span class=\"fl-inline\">+z</span> eigenstate must give equal probabilities along the perpendicular axis. Keeping the column fixed fails this check.</p>",
+   "B": "<p>Each row has squared norm two. The missing factor <span class=\"fl-inline\">1/\\sqrt2</span> would make the sum of the probabilities twice as large as it should be.</p>",
+   "C": "<p>These sine signs implement the inverse change of axes. The chapter puts the negative sine in the lower left of the passive <span class=\"fl-inline\">y</span> matrix.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>The real <span class=\"fl-inline\">y</span>-rotation matrix has <span class=\"fl-inline\">\\cos(\\theta/2)</span> along the diagonal and opposite signed sines off it. Negating the angle flips just the two sine terms, exactly transposing the matrix,</p><span class=\"fl-display\">R_y(-\\theta)=R_y(\\theta)^\\dagger=R_y(\\theta)^{-1}.</span><p>This follows because the rows are orthonormal.</p>",
+  "other": {
+   "A": "<p>Repeating the transformation adds the angles. A rotation by twice the angle generally does not undo the first one.</p>",
+   "C": "<p>In this real convention conjugation changes no entries. Inversion requires a transpose that exchanges the two signed sines.</p>",
+   "D": "<p>Composing these two rotations adds their angles to <span class=\"fl-inline\">\\pi</span>. The result interchanges the spin populations instead of restoring them.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 8,
+  "why": "<p>With <span class=\"fl-inline\">c=\\cos(\\alpha/2)</span> and <span class=\"fl-inline\">s=\\sin(\\alpha/2)</span> the passive <span class=\"fl-inline\">x</span> matrix is</p><span class=\"fl-display\">R_x=\\begin{pmatrix}c&amp;is\\\\is&amp;c\\end{pmatrix}.</span><p>The columns have overlap <span class=\"fl-inline\">cis-isc=0</span> and squared norms <span class=\"fl-inline\">c^2+s^2=1</span>. The imaginary factor distinguishes this transverse axis from the real <span class=\"fl-inline\">y</span> rotation in the same phase convention.</p>",
+  "other": {
+   "A": "<p>The coefficients are amplitudes. Taking their squared magnitudes gives real, nonnegative probabilities.</p>",
+   "B": "<p>The modulus of <span class=\"fl-inline\">i</span> is one. Each column has squared norm <span class=\"fl-inline\">\\cos^2(\\alpha/2)+\\sin^2(\\alpha/2)=1</span>.</p>",
+   "D": "<p>The diagonal terms are real. Multiplying just the mixing terms by <span class=\"fl-inline\">i</span> affects relative phases and the results of later tests.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>A spin-half component has eigenvalue <span class=\"fl-inline\">\\pm\\hbar/2</span>. Exponentiating the rotation generator gives phases <span class=\"fl-inline\">e^{\\mp i\\theta/2}</span> for an active turn through <span class=\"fl-inline\">\\theta</span>. A full turn reverses both signs, while a second restores them. This is the two-to-one map from spinor rotations to ordinary spatial rotations.</p>",
+  "other": {
+   "A": "<p>The Bloch vector makes the full spatial turn. Its components are quadratic in the spinor amplitudes.</p>",
+   "B": "<p>An ordinary vector in a plane uses the full angle in its rotation matrix. The generator acting on a spinor has different eigenvalues.</p>",
+   "C": "<p>A probability fixes an amplitude magnitude, leaving the phase undetermined. The signed half-angle phases follow from the angular momentum generator.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>The projector onto spin up along <span class=\"fl-inline\">\\hat{\\mathbf a}</span> is <span class=\"fl-inline\">P_+=(I+\\hat{\\mathbf a}\\cdot\\boldsymbol\\sigma)/2</span>. Take its expectation value using <span class=\"fl-inline\">\\mathbf s=\\langle\\boldsymbol\\sigma\\rangle</span>,</p><span class=\"fl-display\">P({+}\\hat{\\mathbf a})=\\frac{1+\\mathbf s\\cdot\\hat{\\mathbf a}}{2}.</span><p>For unit <span class=\"fl-inline\">\\mathbf s</span> the dot product lies between minus one and one, so the result always lies in the probability interval.</p>",
+  "other": {
+   "B": "<p>This signed expectation is the difference between the two outcome probabilities. It can be negative for an obtuse angle.</p>",
+   "C": "<p>This predicts zero when the spin is aligned with the analyzer. It gives the probability of the negative outcome.</p>",
+   "D": "<p>The square assigns certainty to both parallel and antiparallel states. A spin-up test must distinguish them.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "A",
+  "page": 9,
+  "why": "<p>Distribute the azimuthal phase symmetrically between the two entries,</p><span class=\"fl-display\">|\\hat{\\mathbf n},+\\rangle=\\begin{pmatrix}e^{-i\\phi/2}\\cos(\\theta/2)\\\\e^{i\\phi/2}\\sin(\\theta/2)\\end{pmatrix}.</span><p>The squared magnitudes sum to one and their difference is <span class=\"fl-inline\">\\cos\\theta</span>. The product <span class=\"fl-inline\">2C_+^*C_-=\\sin\\theta\\,e^{i\\phi}</span> supplies the two transverse Bloch components.</p>",
+  "other": {
+   "B": "<p>These phases make <span class=\"fl-inline\">2C_+^*C_-=\\sin\\theta\\,e^{-i\\phi}</span>. They reverse the azimuth in the transverse plane.</p>",
+   "C": "<p>The second component leads the first by <span class=\"fl-inline\">2\\phi</span>. The target direction requires a relative phase of <span class=\"fl-inline\">\\phi</span>.</p>",
+   "D": "<p>Interchanging the sine and cosine gives <span class=\"fl-inline\">|C_+|^2-|C_-|^2=-\\cos\\theta</span>. This reverses the longitudinal spin component.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>Take the normalized columns <span class=\"fl-inline\">(1,1)^T/\\sqrt2</span> and <span class=\"fl-inline\">(1,-1)^T/\\sqrt2</span>. Their <span class=\"fl-inline\">z</span> counts are identical, yet their inner product is zero. They represent opposite <span class=\"fl-inline\">x</span> directions, so a positive <span class=\"fl-inline\">x</span> test accepts the first and rejects the second.</p>",
+  "other": {
+   "A": "<p>An <span class=\"fl-inline\">x</span> test can distinguish the equal superpositions with relative phases zero and <span class=\"fl-inline\">\\pi</span> perfectly, despite their identical <span class=\"fl-inline\">z</span> counts.</p>",
+   "C": "<p>A common factor multiplies both entries and cancels from the ratio <span class=\"fl-inline\">C_-/C_+</span>. A change in that ratio survives any global rephasing.</p>",
+   "D": "<p>The sum <span class=\"fl-inline\">|C_+|^2+|C_-|^2</span> is one in both cases. Changing the relative phase can redistribute counts in another basis while preserving their total.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>The Pauli products depend on order,</p><span class=\"fl-display\">\\sigma_x\\sigma_y=i\\sigma_z,\\qquad \\sigma_y\\sigma_x=-i\\sigma_z.</span><p>When the rotation matrices are multiplied, the terms containing both sines therefore acquire opposite signs in the two orders. Special angles can make those terms vanish, but generically they survive.</p>",
+  "other": {
+   "A": "<p>If their generators commuted, so would the two rotation exponentials. The product reverses sign when the axes are exchanged.</p>",
+   "C": "<p>Both squares equal <span class=\"fl-inline\">I</span>. The order dependence comes from the cross term containing one matrix of each kind.</p>",
+   "D": "<p>Both Pauli matrices are Hermitian. Multiplication by <span class=\"fl-inline\">-i</span> in the active generator makes the resulting transformation unitary.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>Define <span class=\"fl-inline\">N=\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma</span>. For a unit axis, <span class=\"fl-inline\">N^2=I</span>, so even powers of the generator give the identity and odd powers give <span class=\"fl-inline\">N</span>. Group the terms in the active exponential,</p><span class=\"fl-display\">U=e^{-i\\theta N/2}</span><span class=\"fl-display\">=\\cos(\\theta/2)I-i\\sin(\\theta/2)N.</span><p>Negating the angle produces the adjoint, as required for the inverse turn.</p>",
+  "other": {
+   "B": "<p>This is the adjoint of the active operator. It reverses the specified angle and implements the corresponding passive change of axes.</p>",
+   "C": "<p>Using the full angle in these functions gives a spatial rotation by <span class=\"fl-inline\">2\\theta</span>. At <span class=\"fl-inline\">\\theta=2\\pi</span> it would return <span class=\"fl-inline\">I</span> instead of <span class=\"fl-inline\">-I</span>.</p>",
+   "D": "<p>Removing the imaginary factor leaves a cross term in <span class=\"fl-inline\">U^\\dagger U</span>. For example, at <span class=\"fl-inline\">\\theta=\\pi/2</span> this map annihilates a positive eigenstate of <span class=\"fl-inline\">N</span>.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 10,
+  "why": "<p>A physical spin direction is encoded by the Pauli expectations. Replacing a rotation by its negative gives</p><span class=\"fl-display\">(-U)^\\dagger\\sigma_j(-U)=U^\\dagger\\sigma_j U.</span><p>All three expectations therefore rotate in exactly the same way. A coherent reference can still detect a relative sign placed in one arm only.</p>",
+  "other": {
+   "B": "<p>The adjoint implements the inverse rotation. A quarter-turn and its inverse generally send a given direction to different vectors.</p>",
+   "C": "<p>A square applies the rotation twice. Two quarter-turns give a half-turn, which has a different action on a transverse vector.</p>",
+   "D": "<p>Entrywise conjugation can reverse a <span class=\"fl-inline\">z</span> rotation. For real rotation matrices it can even give back the same matrix, so this cannot specify the distinct pair.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Each intermediate channel contributes a product of overlaps to the chosen final outcome. If the two contributions <span class=\"fl-inline\">a,b</span> reach the same final mode with identical records and a stable relative phase, the probability is</p><span class=\"fl-display\">|a+b|^2=|a|^2+|b|^2+2\\operatorname{Re}(a^*b).</span><p>Orthogonal records remove the last term from the unsorted counts.</p>",
+  "other": {
+   "A": "<p>A path record suppresses their cross term.</p>",
+   "B": "<p>Blocking removes rather than coherently includes an alternative.</p>",
+   "C": "<p>Completeness relies on coherent resolution when used as an identity operation.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>For a two-state system write <span class=\"fl-inline\">\\rho=(I+\\mathbf s\\cdot\\boldsymbol\\sigma)/2</span>. Squaring and tracing gives</p><span class=\"fl-display\">\\operatorname{Tr}(\\rho^2)=\\frac{1+|\\mathbf s|^2}{2}.</span><p>Pure states have trace of the square equal to one and hence unit Bloch radius. A mixed state gives a smaller value and an interior vector.</p>",
+  "other": {
+   "A": "<p>Equal probabilities for opposite pure states give <span class=\"fl-inline\">\\rho=I/2</span> and radius zero. Convex mixtures can have a radius below one.</p>",
+   "B": "<p>A global phase cancels in <span class=\"fl-inline\">|\\psi\\rangle\\langle\\psi|</span>. Away from the poles it is the relative phase of the two components that determines longitude.</p>",
+   "D": "<p>At the center <span class=\"fl-inline\">\\rho=I/2</span> still has trace one. An analyzer along any direction finds the two outcomes equally often.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "C",
+  "page": 12,
+  "why": "<p>Apply the projectors separately to <span class=\"fl-inline\">|\\psi\\rangle=a|+\\rangle+b|-\\rangle</span>. The first returns <span class=\"fl-inline\">a|+\\rangle</span> and the second <span class=\"fl-inline\">b|-\\rangle</span>. Their sum is the original state, including the relative phase of its two components.</p>",
+  "other": {
+   "A": "<p>A complete projector sum is the identity, not the zero operator.</p>",
+   "B": "<p>The positive projector returns only the positive component. The second projector restores the negative component with its original amplitude.</p>",
+   "D": "<p>Identity action preserves normalization rather than multiplying it.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>The state <span class=\"fl-inline\">|+\\rangle</span> has components <span class=\"fl-inline\">(1,0)</span> in its own analyzer basis. Its overlap with itself is</p><span class=\"fl-display\">\\langle+|+\\rangle=1^*1+0^*0=1.</span><p>This is a property of the normalized basis state. An arbitrary input <span class=\"fl-inline\">|\\psi\\rangle</span> instead reaches that analyzer output with probability <span class=\"fl-inline\">|\\langle+|\\psi\\rangle|^2</span>.</p>",
+  "other": {
+   "A": "<p>A normalized state has unit self-overlap.</p>",
+   "B": "<p>Half-integer spin does not make a norm negative.</p>",
+   "C": "<p>Self-overlap is fixed at one and is not one component population.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>Swapping bra and ket conjugates the overlap. Thus <span class=\"fl-inline\">(i/2)^*=-i/2</span>. Both directions give probability <span class=\"fl-inline\">1/4</span>. The sign change is visible in an interference calculation even though either overlap alone has the same squared magnitude.</p>",
+  "other": {
+   "A": "<p>Interchanging the bra and ket reverses the sign of the imaginary part. Here the entire overlap is imaginary.</p>",
+   "C": "<p>Probability is the absolute square, not the reverse amplitude.</p>",
+   "D": "<p>Reciprocal and conjugate are different operations.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 13,
+  "why": "<p>Multiply <span class=\"fl-inline\">C'=RC</span> from the left by <span class=\"fl-inline\">R^\\dagger</span>. The product <span class=\"fl-inline\">R^\\dagger R</span> is the identity, so <span class=\"fl-inline\">R^\\dagger C'=C</span>. The complex conjugation matters even for a diagonal matrix whose entries are pure phases.</p>",
+  "other": {
+   "A": "<p>Transpose alone fails for complex entries.</p>",
+   "B": "<p>A generic rotation is not self-inverse.</p>",
+   "C": "<p>Entrywise reciprocal is not matrix inversion.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>The entries of <span class=\"fl-inline\">R^\\dagger R</span> are inner products of the columns of <span class=\"fl-inline\">R</span>. Ones on the diagonal enforce unit length and zeros off the diagonal enforce orthogonality. Consequently every pair of transformed vectors has the same overlap as before.</p>",
+  "other": {
+   "B": "<p>The unitary diagonal matrix <span class=\"fl-inline\">\\operatorname{diag}(1,i)</span> squares to <span class=\"fl-inline\">\\operatorname{diag}(1,-1)</span>, so a second application need not undo the first.</p>",
+   "C": "<p>Hermiticity alone allows matrices such as <span class=\"fl-inline\">2I</span>, which doubles all vector lengths. Conversely <span class=\"fl-inline\">iI</span> preserves all inner products without being Hermitian.</p>",
+   "D": "<p>A unitary matrix has nonzero determinant of unit modulus.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>Equality on every input column requires <span class=\"fl-inline\">(R_2R_1-R_1R_2)C=0</span> for all <span class=\"fl-inline\">C</span>, hence a vanishing commutator. Rotations about one axis commute because their angles simply add. If only isolated probabilities are compared, an overall sign difference can escape detection.</p>",
+  "other": {
+   "B": "<p>Unitarity alone does not make two matrices commute.</p>",
+   "C": "<p>Perpendicular-axis rotations usually do not commute.</p>",
+   "D": "<p>Normalization of one input says nothing about operator commutation.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>A reference branch lets the two possible histories contribute <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">e^{i\\delta}b</span> to one event. Their probability is</p><span class=\"fl-display\">|a|^2+|b|^2+2\\operatorname{Re}(a^*be^{i\\delta}).</span><p>Changing the phase on one branch changes the cross term. Rephasing both together would leave it fixed.</p>",
+  "other": {
+   "A": "<p>A phase on the whole state remains global.</p>",
+   "B": "<p>Destroying the reference prevents phase comparison.</p>",
+   "D": "<p>Randomization suppresses rather than reveals a stable fringe.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 14,
+  "why": "<p>At the same physical angle the active state rotation is the inverse of the passive coordinate rotation. For the upper component take the reciprocal of its unit-modulus phase,</p><span class=\"fl-display\">(e^{i\\phi/2})^{-1}=e^{-i\\phi/2}.</span><p>Applying the two transformations in succession recovers the initial column.</p>",
+  "other": {
+   "B": "<p>Applying this factor again would leave a net <span class=\"fl-inline\">e^{i\\phi}</span>. The active operation must undo the passive change of coordinates.</p>",
+   "C": "<p>The upper component has spin projection <span class=\"fl-inline\">+\\hbar/2</span>. Dividing that projection by <span class=\"fl-inline\">\\hbar</span> gives the half-angle in the exponent.</p>",
+   "D": "<p>This retains only the real part of the phase and generally changes the component magnitude. A rotation about <span class=\"fl-inline\">z</span> preserves the two <span class=\"fl-inline\">z</span> populations.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>The active unitary is <span class=\"fl-inline\">U_z=e^{-i\\phi S_z/\\hbar}</span>. Substitute the lower eigenvalue <span class=\"fl-inline\">S_z=-\\hbar/2</span> to obtain</p><span class=\"fl-display\">C'_-=\\exp[-i\\phi(-1/2)]C_-=e^{i\\phi/2}C_-.</span><p>The minus in the generator and the negative eigenvalue cancel.</p>",
+  "other": {
+   "A": "<p>This is the upper component's active phase. The lower component has the opposite spin eigenvalue.</p>",
+   "B": "<p>The lower diagonal entry also contains <span class=\"fl-inline\">+i\\sin(\\phi/2)</span>. Its modulus remains one even for a half-turn.</p>",
+   "D": "<p>A <span class=\"fl-inline\">z</span> rotation is diagonal in this basis. This factor alone would even erase the lower component at zero angle.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>A full turn sends the spinor to <span class=\"fl-inline\">-|\\psi\\rangle</span>. Any isolated analyzer then sees</p><span class=\"fl-display\">|\\langle\\chi|(-\\psi)\\rangle|^2=|\\langle\\chi|\\psi\\rangle|^2.</span><p>Both outcomes have the original probabilities. If just one arm of a coherent interferometer receives the rotation, the same minus sign becomes relative to the unrotated arm.</p>",
+  "other": {
+   "A": "<p>The rotation negates both components together. It leaves the ratio of their amplitudes unchanged in any analyzer basis.</p>",
+   "B": "<p>An initial eigenstate is still an eigenstate after a full turn. A change of overall sign creates no mixing.</p>",
+   "D": "<p>There is no second arm carrying the original phase in this test. A relative sign would require a coherent reference.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "B",
+  "page": 15,
+  "why": "<p>Build the density matrix after the turn. With <span class=\"fl-inline\">|\\psi'\\rangle=-|\\psi\\rangle</span>,</p><span class=\"fl-display\">\\rho'=(-|\\psi\\rangle)(-\\langle\\psi|)=\\rho.</span><p>Every analyzer probability <span class=\"fl-inline\">\\operatorname{Tr}(\\rho P)</span> and every component of the Bloch vector <span class=\"fl-inline\">\\operatorname{Tr}(\\rho\\boldsymbol\\sigma)</span> is therefore unchanged.</p>",
+  "other": {
+   "A": "<p>The continuous spinor returns only up to a minus sign.</p>",
+   "C": "<p>Observable directions already return after <i>2π</i>.</p>",
+   "D": "<p>The returned Bloch vector is a physical expectation, not a random phase.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 16,
+  "why": "<p>If one branch acquires a minus sign, a balanced output changes from the plus to the minus interference law,</p><span class=\"fl-display\">\\left|\\frac{1\\pm e^{i\\delta}}2\\right|^2=\\frac{1\\pm\\cos\\delta}{2}.</span><p>Since <span class=\"fl-inline\">-\\cos\\delta=\\cos(\\delta+\\pi)</span>, the peaks shift by half a fringe period and the ideal contrast stays unchanged.</p>",
+  "other": {
+   "A": "<p>Multiplying only one contribution by <span class=\"fl-inline\">-1</span> reverses the cross term. Only a common sign on both arms would leave it unchanged.</p>",
+   "C": "<p>A quarter period corresponds to a factor of <span class=\"fl-inline\">i</span> or <span class=\"fl-inline\">-i</span>. The factor <span class=\"fl-inline\">-1</span> adds a phase of <span class=\"fl-inline\">\\pi</span>.</p>",
+   "D": "<p>A fixed relative phase leaves coherence intact. A uniformly random phase across trials could remove the fringes.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>Apply the signed exchange of components twice. The first step takes <span class=\"fl-inline\">(C_+,C_-)</span> to <span class=\"fl-inline\">(C_-,-C_+)</span>. Repeating on those new entries gives</p><span class=\"fl-display\">(C'_-, -C'_+)=(-C_+,-C_-).</span><p>Both signs reverse together, so the norm is preserved and every single-arm probability returns.</p>",
+  "other": {
+   "A": "<p>The spatial orientation returns after this sequence. The spinor column requires a second full turn for an exact return.</p>",
+   "B": "<p>This pair is the result after just the first half-turn. The second applies the signed interchange again.</p>",
+   "C": "<p>One component changes sign at each interchange. After two steps each original entry has acquired one minus sign.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>For a <span class=\"fl-inline\">+z</span> input the initial column is <span class=\"fl-inline\">(1,0)^T</span>. The positive row of the <span class=\"fl-inline\">90^\\circ</span> analyzer is <span class=\"fl-inline\">(1,1)/\\sqrt2</span>, so</p><span class=\"fl-display\">\\langle{+}x|{+}z\\rangle=\\frac1{\\sqrt2},</span><span class=\"fl-display\">P({+}x\\mid{+}z)=\\left|\\frac1{\\sqrt2}\\right|^2=\\frac12.</span><p>The negative output takes the remaining half. Perpendicular spatial axes do not imply orthogonal positive-spin kets.</p>",
+  "other": {
+   "A": "<p>Preparation along <span class=\"fl-inline\">+z</span> guarantees transmission through a matching <span class=\"fl-inline\">+z</span> filter. The <span class=\"fl-inline\">x</span> analyzer uses a different pair of eigenstates.</p>",
+   "C": "<p>The spinor orthogonal to <span class=\"fl-inline\">|{+}z\\rangle</span> is <span class=\"fl-inline\">|{-}z\\rangle</span>. Spatially perpendicular <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">z</span> axes give nonzero overlaps.</p>",
+   "D": "<p>This is the magnitude of the spinor overlap at a right angle. The transmitted fraction is its square.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "D",
+  "page": 17,
+  "why": "<p>Write <span class=\"fl-inline\">s=\\sin(\\theta/2)</span> and <span class=\"fl-inline\">c=\\cos(\\theta/2)</span>. In the product of the two matrices the diagonal entries are <span class=\"fl-inline\">c^2+s^2</span> and the off-diagonal entries cancel,</p><span class=\"fl-display\">R_y(-\\theta)R_y(\\theta)=\\begin{pmatrix}1&amp;0\\\\0&amp;1\\end{pmatrix}.</span><p>These rotations undo one another. Two half-turns with the <b>same</b> sign would instead produce a full turn.</p>",
+  "other": {
+   "A": "<p>A full turn from two equal, same-sense half-turns gives this sign. Opposite turns retrace the rotation with zero net angle.</p>",
+   "B": "<p>This is the result of two turns through the same signed angle. The first argument in the given product is negative.</p>",
+   "C": "<p>At <span class=\"fl-inline\">\\theta=0</span> each rotation is the identity. Their product cannot be a fixed matrix that exchanges the two components.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>Cosine is even and sine is odd. Reversing the angle sends the common off-diagonal entry <span class=\"fl-inline\">i\\sin(\\alpha/2)</span> to <span class=\"fl-inline\">-i\\sin(\\alpha/2)</span>, giving</p><span class=\"fl-display\">R_x(-\\alpha)=R_x(\\alpha)^\\dagger.</span><p>Thus angle reversal preserves all entry magnitudes and yields the inverse unitary, as expected.</p>",
+  "other": {
+   "A": "<p>The diagonal cosine is even. The sine in each off-diagonal term is odd and changes sign under this reversal.</p>",
+   "B": "<p>The two off-diagonal entries of <span class=\"fl-inline\">\\sigma_x</span> are equal. Their common coefficient must transform in the same way.</p>",
+   "D": "<p>Both entries contain the same imaginary factor. Taking the adjoint conjugates that factor in both positions.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "B",
+  "page": 18,
+  "why": "<p>A spatial rotation acts on the spin-vector operator by conjugation. The two minus signs in <span class=\"fl-inline\">(-U)\\sigma_j(-U)^\\dagger</span> cancel, so <span class=\"fl-inline\">U</span> and <span class=\"fl-inline\">-U</span> act identically. Any further common factor <span class=\"fl-inline\">e^{i\\gamma}</span> must obey <span class=\"fl-inline\">e^{2i\\gamma}=1</span> to keep determinant one. Only the two signs qualify.</p>",
+  "other": {
+   "A": "<p>Multiplying both rows by <span class=\"fl-inline\">-1</span> leaves the determinant equal to one and cancels out of the transformation of the spin vector.</p>",
+   "C": "<p>The two signs cannot be chosen independently for the two components. A relative sign can change a transverse spin direction.</p>",
+   "D": "<p>Multiplication by <span class=\"fl-inline\">e^{i\\gamma}</span> changes the determinant by <span class=\"fl-inline\">e^{2i\\gamma}</span>. Only phases equal to <span class=\"fl-inline\">+1</span> or <span class=\"fl-inline\">-1</span> preserve unit determinant.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>For a normalized axis and its opposite, <span class=\"fl-inline\">\\mathbf s\\cdot\\hat{\\mathbf a}=-|\\hat{\\mathbf a}|^2=-1</span>. Inserting the value gives</p><span class=\"fl-display\">P({+}\\hat{\\mathbf a})=\\frac{1-1}{2}=0.</span><p>The complementary negative channel has probability one, as expected for a state prepared opposite to the positive analyzer axis.</p>",
+  "other": {
+   "B": "<p>The negative outcome is certain here. The positive outcome would be certain for a Bloch vector pointing along the analyzer axis.</p>",
+   "C": "<p>Equal probabilities require <span class=\"fl-inline\">\\mathbf s\\cdot\\hat{\\mathbf a}=0</span>. The two vectors in this question are antiparallel.</p>",
+   "D": "<p>This is the expectation value of the signed Pauli measurement. Its probability of a positive result is half of one plus that expectation.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "D",
+  "page": 18,
+  "why": "<p>The spin-up state at polar angle <span class=\"fl-inline\">\\theta</span> has positive <span class=\"fl-inline\">z</span> amplitude <span class=\"fl-inline\">e^{-i\\phi/2}\\cos(\\theta/2)</span> in the symmetric convention. Its squared magnitude is</p><span class=\"fl-display\">P({+}z)=\\cos^2(\\theta/2)=\\frac{1+\\cos\\theta}{2}.</span><p>The azimuthal factor cancels. At <span class=\"fl-inline\">\\theta=\\pi</span> the probability vanishes.</p>",
+  "other": {
+   "A": "<p>A full-angle square would predict certainty at <span class=\"fl-inline\">\\theta=\\pi</span>. The antiparallel state must have zero chance of a positive result.</p>",
+   "B": "<p>This is the squared magnitude of the lower spinor component. It is the chance of passing the opposite filter.</p>",
+   "C": "<p>A change of azimuth changes the relative phase. It leaves the magnitudes of both <span class=\"fl-inline\">z</span> components fixed.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>The <span class=\"fl-inline\">z</span> measurement determines <span class=\"fl-inline\">|C_+|^2</span> and <span class=\"fl-inline\">|C_-|^2</span>. The transverse tests also measure interference,</p><span class=\"fl-display\">P({+}x)=\\tfrac12+\\operatorname{Re}(C_+^*C_-),</span><span class=\"fl-display\">P({+}y)=\\tfrac12+\\operatorname{Im}(C_+^*C_-).</span><p>Together they determine the complex cross term and distinguish different relative phases when both components are nonzero.</p>",
+  "other": {
+   "B": "<p>The two <span class=\"fl-inline\">z</span> distributions are exactly equal. More counts cannot determine the missing relative phase.</p>",
+   "C": "<p>Both spinors have unit norm. A sum over the two outputs loses the information in their individual probabilities.</p>",
+   "D": "<p>Multiplying a whole spinor by a phase preserves its component ratio. No change in the <span class=\"fl-inline\">z</span> probabilities follows.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>For a common axis the two rotations are exponentials of the same generator. For either order they combine as</p><span class=\"fl-display\">U_{\\hat{\\mathbf n}}(\\alpha)U_{\\hat{\\mathbf n}}(\\beta)=U_{\\hat{\\mathbf n}}(\\alpha+\\beta).</span><p>This argument works for arbitrary angles. More generally exact matrix order independence means the two rotation operators commute.</p>",
+  "other": {
+   "B": "<p>Finite rotations inherit the noncommutation of their generators.</p>",
+   "C": "<p>Perpendicular generators have a nonzero commutator.</p>",
+   "D": "<p>Same-axis rotations commute for arbitrary angles.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "B",
+  "page": 19,
+  "why": "<p>Substitution of <span class=\"fl-inline\">\\theta=0</span> into the active axis-angle formula gives</p><span class=\"fl-display\">U(0)=\\cos0\\,I-i\\sin0\\,\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma=I.</span><p>The vanishing sine removes just the generator term. Every input spinor therefore emerges unchanged, whatever the chosen axis.</p>",
+  "other": {
+   "A": "<p>This matrix represents a continuous <span class=\"fl-inline\">2\\pi</span> turn. The path starting at zero angle begins with positive unit cosine.</p>",
+   "C": "<p>A half-turn would set the cosine term to zero and the sine to one. At zero angle the sine vanishes.</p>",
+   "D": "<p>The generator term vanishes, but the coefficient of the identity remains one. A zero matrix would destroy the norm.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>Follow a fixed rotation axis continuously from zero. The spatial orientation returns after one full turn, yet the spinor factors are then <span class=\"fl-inline\">e^{\\pm i\\pi}=-1</span>. The spinor matrix returns to <span class=\"fl-inline\">I</span> only after the second turn. These two histories differ even though the endpoint orientations agree.</p>",
+  "other": {
+   "B": "<p>After two full spatial turns the spinor has acquired two minus signs. Their product gives the starting matrix <span class=\"fl-inline\">I</span>.</p>",
+   "C": "<p>A quarter-turn takes a transverse vector to a perpendicular direction. The spatial orientation has yet to return.</p>",
+   "D": "<p>No turn leaves both the axes and the spinor matrix at their starting values. The required endpoint is <span class=\"fl-inline\">-I</span>.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "C",
+  "page": 20,
+  "why": "<p>A detector can correlate each channel with a different record <span class=\"fl-inline\">|D_j\\rangle</span>. The probability in a later output contains the cross term</p><span class=\"fl-display\">2\\operatorname{Re}(a^*b\\langle D_1|D_2\\rangle).</span><p>Perfectly distinguishable records have zero overlap. Ignoring them gives an incoherent mixture even when the combined spin and detector state is pure.</p>",
+  "other": {
+   "A": "<p>A distinguishable record removes the open-basis identity operation.</p>",
+   "B": "<p>Physical entanglement matters whether or not anyone reads the record.</p>",
+   "D": "<p>Record overlap cannot create more contrast than perfect coherence.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>The maximally mixed spin state is <span class=\"fl-inline\">\\rho=I/2</span>. In <span class=\"fl-inline\">\\rho=(I+\\mathbf s\\cdot\\boldsymbol\\sigma)/2</span> all three Pauli coefficients vanish, so the Bloch vector is at the origin. Each analyzer then gives probabilities <span class=\"fl-inline\">(1/2,1/2)</span> regardless of its orientation.</p>",
+  "other": {
+   "A": "<p>At the north pole a <span class=\"fl-inline\">+z</span> test succeeds with certainty. A maximally mixed spin gives one half along every axis.</p>",
+   "C": "<p>A pure equatorial state has equal <span class=\"fl-inline\">z</span> populations but a definite transverse spin direction. Its Bloch radius is one.</p>",
+   "D": "<p>A state with radius <span class=\"fl-inline\">1/2</span> still gives a positive probability of <span class=\"fl-inline\">3/4</span> along its own direction. Maximum mixing has no favored axis.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 21,
+  "why": "<p><b>(a)</b> Take <span class=\"fl-inline\">S</span> and <span class=\"fl-inline\">T</span> to be complete orthonormal spin bases with outcomes <span class=\"fl-inline\">+,-</span>. For one fixed physical state define</p><span class=\"fl-display\">C_i=\\langle i_S|\\psi\\rangle,\\qquad C'_j=\\langle j_T|\\psi\\rangle.</span><p>The old basis spans the whole spin space, so <span class=\"fl-inline\">\\sum_i |i_S\\rangle\\langle i_S|=I</span>. The two columns are coordinates of the same ket.</p><p><b>(b)</b> Insert the old identity between the new test bra and the prepared ket,</p><span class=\"fl-display\">C'_j=\\sum_i\\langle j_T|i_S\\rangle\\langle i_S|\\psi\\rangle</span><span class=\"fl-display\">=\\sum_i R_{ji} C_i.</span><p>The overlap <span class=\"fl-inline\">R_{ji}</span> connects input label <span class=\"fl-inline\">i</span> to output label <span class=\"fl-inline\">j</span>. The intermediate components are combined as amplitudes.</p><p><b>(c)</b> Now use completeness of <span class=\"fl-inline\">T</span> to evaluate the inner product of two columns,</p><span class=\"fl-display\">(R^\\dagger R)_{ik}=\\sum_j R_{ji}^*R_{jk}</span><span class=\"fl-display\">=\\langle i_S|I|k_S\\rangle=\\delta_{ik}.</span><p>Hence <span class=\"fl-inline\">C'^\\dagger C'=C^\\dagger C=1</span>. The two ideal analyzer fractions <span class=\"fl-inline\">|C'_j|^2</span> can change with orientation, but they still sum to one.</p><p><b>(d)</b> Rephase one old ket by <span class=\"fl-inline\">|i_S\\rangle\\mapsto e^{i\\chi_i}|i_S\\rangle</span>. Its bra gains the conjugate phase. The two factors change oppositely,</p><span class=\"fl-display\">C_i\\mapsto e^{-i\\chi_i} C_i,\\qquad R_{ji}\\mapsto e^{i\\chi_i}R_{ji}.</span><p>The product in each detector amplitude remains unchanged and so do its interference with the other terms and the final probabilities.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define the two bases. Write the component overlaps. Resolve the old identity.</li><li><b>Part (b), 3 points.</b> Insert completeness. Identify the matrix entries. Form the new amplitudes.</li><li><b>Part (c), 3 points.</b> Conjugate the correct overlap. Establish unitarity. Relate norm to total counts.</li><li><b>Part (d), 3 points.</b> Rephase ket and bra consistently. Track the two compensating factors. Show unchanged detector amplitudes.</li></ul><h4>Alternative approach</h4><p>Bra-ket insertion or explicit two-by-two component algebra is acceptable if unitarity is derived.</p><h4>Common errors</h4><p>A phase attached to a basis vector also changes the component defined by its bra. Rephasing only the coordinate would generally represent a different physical preparation.</p>"
+ },
+ "FRQ-02": {
+  "page": 22,
+  "why": "<p><b>(a)</b> Let <span class=\"fl-inline\">c_i=\\langle i|\\chi\\rangle</span> and <span class=\"fl-inline\">d_i=\\langle i|\\psi\\rangle</span> in the same orthonormal basis. Preparation <span class=\"fl-inline\">\\psi</span> and test <span class=\"fl-inline\">\\chi</span> give <span class=\"fl-inline\">A_{\\chi\\leftarrow\\psi}=\\langle\\chi|\\psi\\rangle</span>. The reverse amplitude is <span class=\"fl-inline\">A_{\\psi\\leftarrow\\chi}=\\langle\\psi|\\chi\\rangle</span>. The probabilities are the moduli squared of the respective amplitudes.</p><p><b>(b)</b> Taking the adjoint of the test ket conjugates its coefficients. Thus</p><span class=\"fl-display\">\\langle\\chi|\\psi\\rangle=\\sum_i c_i^*d_i,</span><span class=\"fl-display\">\\langle\\chi|\\psi\\rangle^*=\\sum_i d_i^*c_i=\\langle\\psi|\\chi\\rangle.</span><p>This explains the equality of reverse probabilities even when the two complex amplitudes differ.</p><p><b>(c)</b> Suppose one branch contributes <span class=\"fl-inline\">A_1=a\\langle\\chi|\\psi\\rangle</span> and another contributes <span class=\"fl-inline\">A_2=b</span> to the same event. With no record distinguishing them,</p><span class=\"fl-display\">P=|A_1|^2+|A_2|^2+2\\operatorname{Re}(A_1^*A_2).</span><p>For instance, <span class=\"fl-inline\">A_1=i/2</span> and <span class=\"fl-inline\">A_2=i/2</span> give probability one. Conjugating just the first route changes the result to zero even though each separate magnitude is unchanged.</p><p><b>(d)</b> Let <span class=\"fl-inline\">\\chi</span> acquire phase <span class=\"fl-inline\">\\alpha</span> and <span class=\"fl-inline\">\\psi</span> phase <span class=\"fl-inline\">\\beta</span>. The forward amplitude gains <span class=\"fl-inline\">e^{i(\\beta-\\alpha)}</span> and the reverse gains its conjugate. All routes between those same endpoints gain the same factor. Their relative phases and every measured probability remain invariant.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define both sets of coefficients. Order the transition bras and kets. Identify the measured probabilities.</li><li><b>Part (b), 3 points.</b> Conjugate the test coefficients. Conjugate the overlap sum. Derive reciprocity of the probabilities.</li><li><b>Part (c), 3 points.</b> Embed the overlap in a coherent route. Expand the squared sum. Explain the role of relative phase.</li><li><b>Part (d), 3 points.</b> Track the endpoint phases. Give the reverse factor. Check the full interference pattern.</li></ul><h4>Alternative approach</h4><p>Component-sum or abstract inner-product axioms are acceptable if ordered phases and the cross term are shown.</p><h4>Common errors</h4><p>Reciprocal overlaps have the same magnitude. Replacing just one route by its conjugate is a physical change to a coherent calculation unless its other factors compensate.</p>"
+ },
+ "FRQ-03": {
+  "page": 23,
+  "why": "<p><b>(a)</b> Let <span class=\"fl-inline\">C</span> be the column of overlaps of a fixed physical state with the input spin basis. With <span class=\"fl-inline\">R_1</span> mapping components into the intermediate frame and <span class=\"fl-inline\">R_2</span> into the final frame, <span class=\"fl-inline\">C'=R_1C</span> and <span class=\"fl-inline\">C''=R_2C'</span>. Neither step records a spin outcome or removes a component.</p><p><b>(b)</b> Substitution gives <span class=\"fl-inline\">C''=R_2R_1C</span>. The first matrix to act is on the right. Because each maps between orthonormal bases,</p><span class=\"fl-display\">(R_2R_1)^\\dagger(R_2R_1)=R_1^\\dagger R_2^\\dagger R_2R_1=I.</span><p>The adjoint reverses the product order, allowing the inner pair to cancel first.</p><p><b>(c)</b> Return to the original basis by undoing the last rotation first. Thus</p><span class=\"fl-display\">(R_2R_1)^{-1}=R_1^\\dagger R_2^\\dagger.</span><p>The norm is <span class=\"fl-inline\">C''^\\dagger C''=C^\\dagger C=1</span>. Each choice of a complete analyzer has total probability one, although its two individual port probabilities can differ.</p><p><b>(d)</b> Use <span class=\"fl-inline\">C=(1,1)^T/\\sqrt2</span>, <span class=\"fl-inline\">R_z=\\operatorname{diag}(e^{i\\pi/4},e^{-i\\pi/4})</span> and</p><span class=\"fl-display\">R_y=\\frac1{\\sqrt2}\\begin{pmatrix}1&amp;1\\\\-1&amp;1\\end{pmatrix}.</span><p>The first component of <span class=\"fl-inline\">R_yR_zC</span> is <span class=\"fl-inline\">\\cos(\\pi/4)</span>, so the final plus-port probability is <span class=\"fl-inline\">1/2</span>. In reverse order <span class=\"fl-inline\">R_yC=(1,0)^T</span> and <span class=\"fl-inline\">R_z</span> changes only its phase, giving probability one. The physical analyzer axes differ. Merely transforming the state and the same fixed detector into another coordinate basis leaves every probability unchanged.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define the passive convention. Label the two component changes. Exclude an intermediate projection.</li><li><b>Part (b), 3 points.</b> Form the ordered product. Reverse order under adjoint. Reduce the two unitary pairs.</li><li><b>Part (c), 3 points.</b> Undo the last rotation first. Write the complete inverse. Prove norm preservation.</li><li><b>Part (d), 3 points.</b> Use two consistently signed quarter-turns. Compute both final plus probabilities. Distinguish analyzer reorientation from a coordinate description.</li></ul><h4>Alternative approach</h4><p>An active-rotation convention is equivalent with the corresponding inverse rotations. A three-dimensional rotation of the analyzer axes also gives the two probabilities from their projections onto the prepared spin direction.</p><h4>Common errors</h4><p>Individual matrix entries depend on the basis. A changed prediction requires a physically different analyzer or preparation, and reversing two rotations is generally different from inverting their product.</p>"
+ },
+ "FRQ-04": {
+  "page": 24,
+  "why": "<p><b>(a)</b> Use a right-handed positive angle about <span class=\"fl-inline\">+z</span>. In the passive description the basis kets turn and the state stays fixed. In the active experiment the state turns and the laboratory basis stays fixed. Compare them using the same physical analyzer event.</p><p><b>(b)</b> The active map is <span class=\"fl-inline\">U=\\exp(-i\\phi S_z/\\hbar)</span>. The eigenvalues <span class=\"fl-inline\">\\pm\\hbar/2</span> give</p><span class=\"fl-display\">U=\\operatorname{diag}(e^{-i\\phi/2},e^{i\\phi/2}).</span><p>When the basis kets are rotated by <span class=\"fl-inline\">U</span>, the new components use their bras. Hence</p><span class=\"fl-display\">R=U^\\dagger=\\operatorname{diag}(e^{i\\phi/2},e^{-i\\phi/2}).</span><p><b>(c)</b> Start with <span class=\"fl-inline\">C=(1,1)^T/\\sqrt2</span> and fix <span class=\"fl-inline\">\\phi=\\pi/2</span>. The two columns are</p><span class=\"fl-display\">RC=\\frac1{\\sqrt2}\\begin{pmatrix}e^{i\\pi/4}\\\\e^{-i\\pi/4}\\end{pmatrix},</span><span class=\"fl-display\">UC=\\frac1{\\sqrt2}\\begin{pmatrix}e^{-i\\pi/4}\\\\e^{i\\pi/4}\\end{pmatrix}.</span><p>The active column is <span class=\"fl-inline\">|{+}y\\rangle</span> up to phase. Thus the probabilities along <span class=\"fl-inline\">y</span> are <span class=\"fl-inline\">(1,0)</span>. Move the active rotation onto the test using <span class=\"fl-inline\">\\langle a|U|\\psi\\rangle=\\langle Ra|\\psi\\rangle</span>, where <span class=\"fl-inline\">|Ra\\rangle=R|a\\rangle</span>. The rotated test <span class=\"fl-inline\">R|{+}y\\rangle</span> points along <span class=\"fl-inline\">+x</span>, confirming unit transmission for the original state.</p><p><b>(d)</b> Treating <span class=\"fl-inline\">RC</span> as the actively rotated state in fixed laboratory axes gives a lower-to-upper ratio <span class=\"fl-inline\">-i</span>, the <span class=\"fl-inline\">-y</span> spinor. It would predict zero transmission in the laboratory <span class=\"fl-inline\">+y</span> channel. The correct active ratio is <span class=\"fl-inline\">i</span>. Using the wrong coordinates reverses the inferred transverse direction.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Set the axis and angle sign. Specify the passive change. Specify the active change.</li><li><b>Part (b), 3 points.</b> Use the spin-half generator. Obtain both active phases. Derive the passive inverse.</li><li><b>Part (c), 3 points.</b> Compute both columns. Predict the active outcome. Translate the test and verify agreement.</li><li><b>Part (d), 3 points.</b> Identify the mixed conventions. Compare the relative signs. Exhibit the wrong probability.</li></ul><h4>Alternative approach</h4><p>Either convention may be used if every angle sign and analyzer orientation is translated consistently.</p><h4>Common errors</h4><p>A basis change alone cannot tilt a physical spin. Keep the same analyzer and preparation represented in compatible coordinates before comparing the two answers.</p>"
+ },
+ "FRQ-05": {
+  "page": 25,
+  "why": "<p><b>(a)</b> Preserving the two separate <span class=\"fl-inline\">z</span> probabilities for every input permits the diagonal form</p><span class=\"fl-display\">R(\\phi)=\\operatorname{diag}(e^{ia(\\phi)},e^{ib(\\phi)}).</span><p>Choose continuous phases starting at zero. Factor out their common phase <span class=\"fl-inline\">e^{i(a+b)/2}</span> to obtain the determinant-one representative with entries <span class=\"fl-inline\">e^{\\pm i f(\\phi)}</span>, where <span class=\"fl-inline\">f=(a-b)/2</span>.</p><p><b>(b)</b> Composition requires <span class=\"fl-inline\">f(\\phi_1+\\phi_2)=f(\\phi_1)+f(\\phi_2)</span> on the continuous angle path. Thus <span class=\"fl-inline\">f(\\phi)=m\\phi</span>. For <span class=\"fl-inline\">+x</span> input the lower-to-upper component ratio becomes</p><span class=\"fl-display\">C'_-/C'_+=e^{-2im\\phi}.</span><p>The fixed laboratory <span class=\"fl-inline\">+x</span> direction has azimuth <span class=\"fl-inline\">-\\phi</span> in the new frame. Its transverse Bloch components require the ratio <span class=\"fl-inline\">e^{-i\\phi}</span>. Matching at every angle fixes <span class=\"fl-inline\">m=1/2</span>.</p><p><b>(c)</b> In this continuous determinant-one convention each component at <span class=\"fl-inline\">2\\pi</span> acquires <span class=\"fl-inline\">e^{\\pm i\\pi}=-1</span>. After two full turns each has <span class=\"fl-inline\">e^{\\pm2\\pi i}=1</span>. Therefore</p><span class=\"fl-display\">R(2\\pi)=-I,\\qquad R(4\\pi)=I.</span><p>Isolated spin probabilities already return after the first turn.</p><p><b>(d)</b> A full-angle coefficient <span class=\"fl-inline\">m=1</span> would give a positive <span class=\"fl-inline\">x'</span> probability <span class=\"fl-inline\">\\cos^2\\phi</span> from the <span class=\"fl-inline\">+x</span> input, since the two components sum to give a test amplitude <span class=\"fl-inline\">\\cos\\phi</span>. At <span class=\"fl-inline\">\\phi=\\pi</span> this predicts certainty. The rotated positive analyzer now points along <span class=\"fl-inline\">-x</span>, so transmission must be zero, as <span class=\"fl-inline\">\\cos^2(\\phi/2)</span> correctly predicts.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Give the general two phases. Set the identity at zero. Remove the common phase consistently.</li><li><b>Part (b), 3 points.</b> Use continuous composition. Relate the component ratio to the rotated azimuth. Derive the signed half angle.</li><li><b>Part (c), 3 points.</b> Evaluate both phases at one turn. Evaluate them at two turns. Explain what isolated probabilities detect.</li><li><b>Part (d), 3 points.</b> Try the full-angle rule. Compute a transverse probability. Exhibit its contradiction with geometry.</li></ul><h4>Alternative approach</h4><p>A group-composition or transverse-spin eigenstate derivation is acceptable if the <i>2π</i> and <i>4π</i> endpoints follow.</p><h4>Common errors</h4><p>The diagonal form alone allows independent phases. The relative phase is fixed by comparing transverse measurements, and the common phase is fixed here by the continuous determinant-one convention.</p>"
+ },
+ "FRQ-06": {
+  "page": 27,
+  "why": "<p><b>(a)</b> Use equal coherent arms <span class=\"fl-inline\">r,s</span> with a common normalized spin state <span class=\"fl-inline\">|\\chi\\rangle</span>. In <span class=\"fl-inline\">s</span> only, let the interaction be</p><span class=\"fl-display\">H_s(t)=\\frac{\\hbar\\Omega(t)}2\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma,</span><span class=\"fl-display\">\\int\\Omega(t)\\,dt=2\\pi.</span><p>For a fixed axis this gives <span class=\"fl-inline\">U_s=-I</span>. Calibrate the spin coupling and pulse area, match scalar path and dynamical phases and leave a controlled reference phase <span class=\"fl-inline\">\\delta</span>. Compare port counts with and without the spin pulse.</p><p><b>(b)</b> The arm amplitude for <span class=\"fl-inline\">s</span> reverses sign for either spin component. Immediately before the balanced recombiner the joint ket is</p><span class=\"fl-display\">\\frac{e^{i\\delta}|r\\rangle-|s\\rangle}{\\sqrt2}\\otimes|\\chi\\rangle.</span><p>At zero reference phase the sum of the original arms has become their difference. The spin by itself still has its initial directional probabilities.</p><p><b>(c)</b> Use the sum and difference port basis. The amplitudes are <span class=\"fl-inline\">(e^{i\\delta}-1)/2</span> and <span class=\"fl-inline\">(e^{i\\delta}+1)/2</span>, so</p><span class=\"fl-display\">P_1=\\frac{1-\\cos\\delta}{2},\\qquad P_2=\\frac{1+\\cos\\delta}{2}.</span><p>The sum is one. Removing the pulse interchanges the two fringes. At <span class=\"fl-inline\">\\delta=0</span> this swaps the bright and dark ports.</p><p><b>(d)</b> Attach normalized path records <span class=\"fl-inline\">|D_r\\rangle,|D_s\\rangle</span>. The first port now has probability</p><span class=\"fl-display\">P_1=\\tfrac12-\\tfrac12\\operatorname{Re}(e^{-i\\delta}\\langle D_r|D_s\\rangle).</span><p>Orthogonal records set the last term to zero. Both ports then give <span class=\"fl-inline\">1/2</span> for any reference phase and either spin sign.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Give a one-arm Hamiltonian. Fix the pulse area and axis. Control path phases and identify port counts.</li><li><b>Part (b), 3 points.</b> Prepare equal arms. Apply the sign to just one branch. Interpret the relative phase.</li><li><b>Part (c), 3 points.</b> Normalize the recombined amplitudes. Obtain complementary probabilities. Compare with the reference experiment.</li><li><b>Part (d), 3 points.</b> Introduce path records. Identify the record overlap in the interference term. Derive equal incoherent outputs.</li></ul><h4>Alternative approach</h4><p>A Mach-Zehnder amplitude table or controlled-unitary calculation is acceptable if ordinary path phases are calibrated.</p><h4>Common errors</h4><p>A common minus sign on the entire interferometer leaves the fringe unchanged. A relative minus sign requires rotating just one coherent arm.</p>"
+ },
+ "FRQ-07": {
+  "page": 28,
+  "why": "<p><b>(a)</b> A positive half-turn about <span class=\"fl-inline\">y</span> sends the new <span class=\"fl-inline\">z'</span> axis along <span class=\"fl-inline\">-z</span>. The old negative eigenstate is now the positive channel and conversely. The two diagonal entries vanish and the two off-diagonal entries have unit magnitude.</p><p><b>(b)</b> Denote the off-diagonal entries by <span class=\"fl-inline\">u,v</span>. The square is <span class=\"fl-inline\">uvI</span>, so two half-turns require <span class=\"fl-inline\">uv=-1</span>. In the real convention the entries have opposite signs. Continuing the chapter's positive-angle matrix from zero, the upper-right entry is <span class=\"fl-inline\">\\sin(\\theta/2)</span>, fixing</p><span class=\"fl-display\">R_y(\\pi)=\\begin{pmatrix}0&amp;1\\\\-1&amp;0\\end{pmatrix}.</span><p>The product condition alone would still permit basis-phase choices.</p><p><b>(c)</b> Apply this matrix twice,</p><span class=\"fl-display\">\\begin{pmatrix}C_+\\\\C_-\\end{pmatrix}\\mapsto\\begin{pmatrix}C_-\\\\-C_+\\end{pmatrix}</span><span class=\"fl-display\">\\quad\\mapsto\\begin{pmatrix}-C_+\\\\-C_-\\end{pmatrix}.</span><p>Every step preserves <span class=\"fl-inline\">|C_+|^2+|C_-|^2</span>. The final column is the negative of the original, in agreement with <span class=\"fl-inline\">R_y(2\\pi)=-I</span>.</p><p><b>(d)</b> Rephase the negative basis ket with <span class=\"fl-inline\">D=\\operatorname{diag}(1,-1)</span>. The new representation is</p><span class=\"fl-display\">D^\\dagger R_y(\\pi)D=\\begin{pmatrix}0&amp;-1\\\\1&amp;0\\end{pmatrix}.</span><p>With <span class=\"fl-inline\">C'=D^\\dagger C</span> and <span class=\"fl-inline\">a'=D^\\dagger a</span>, the amplitude <span class=\"fl-inline\">a'^\\dagger(D^\\dagger R_yD)C'</span> is <span class=\"fl-inline\">a^\\dagger R_y C</span>. The minus sign has moved but every consistently calculated probability is unchanged.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Reverse the analyzer axis. Identify the exchanged labels. Infer the off-diagonal form.</li><li><b>Part (b), 3 points.</b> Square the general exchange matrix. Fix the product of its entries. Choose the signs by the continuous convention.</li><li><b>Part (c), 3 points.</b> Perform the first swap. Show the full-turn sign. Verify the norm.</li><li><b>Part (d), 3 points.</b> Choose a basis rephasing. Transform the matrix and columns. Recover the same detector amplitude.</li></ul><h4>Alternative approach</h4><p>A continuity argument or Pauli-exponential derivation is acceptable in the declared phase convention.</p><h4>Common errors</h4><p>The two positive off-diagonal entries of a plain swap would square to the identity. The relative minus sign is essential, though its location depends on the phase convention.</p>"
+ },
+ "FRQ-08": {
+  "page": 29,
+  "why": "<p><b>(a)</b> A real unitary connected to the identity has determinant <span class=\"fl-inline\">+1</span> and orthonormal columns. In the passive convention write the quarter-turn candidate as</p><span class=\"fl-display\">Q=\\begin{pmatrix}a&amp;b\\\\-b&amp;a\\end{pmatrix},\\qquad a^2+b^2=1.</span><p>We require <span class=\"fl-inline\">Q^2</span> to have diagonal zero and off-diagonal entries <span class=\"fl-inline\">+1,-1</span>.</p><p><b>(b)</b> Multiplication gives <span class=\"fl-inline\">a^2-b^2=0</span> and <span class=\"fl-inline\">2ab=1</span>. Thus <span class=\"fl-inline\">a=b=\\pm1/\\sqrt2</span> with the same sign. For the direct turn the spinor angle grows from zero to <span class=\"fl-inline\">\\pi/4</span> without extra winding. The positive branch yields</p><span class=\"fl-display\">Q=\\frac1{\\sqrt2}\\begin{pmatrix}1&amp;1\\\\-1&amp;1\\end{pmatrix}.</span><p>The square alone does not distinguish <span class=\"fl-inline\">Q</span> from <span class=\"fl-inline\">-Q</span>.</p><p><b>(c)</b> Acting on <span class=\"fl-inline\">(1,0)^T</span> gives <span class=\"fl-inline\">(1,-1)^T/\\sqrt2</span>, hence probabilities <span class=\"fl-inline\">(1/2,1/2)</span>. The square is</p><span class=\"fl-display\">Q^2=\\frac12\\begin{pmatrix}0&amp;2\\\\-2&amp;0\\end{pmatrix}=R_y(\\pi).</span><p>It sends the same input to <span class=\"fl-inline\">(0,-1)^T</span>, the signed half-turn result.</p><p><b>(d)</b> Reverse the angle by changing the sine signs. The resulting matrix is <span class=\"fl-inline\">Q^T</span> and</p><span class=\"fl-display\">Q^TQ=\\frac12\\begin{pmatrix}2&amp;0\\\\0&amp;2\\end{pmatrix}=I.</span><p>Since the matrix is real this transpose is also the conjugate transpose and the inverse.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use orthogonality and determinant one. Parameterize all four entries. State the target square.</li><li><b>Part (b), 3 points.</b> Solve the diagonal equation. Solve the signed off-diagonal equation. Select the branch for the stated path.</li><li><b>Part (c), 3 points.</b> Transform the prepared state. Compute both probabilities. Verify the square and its action.</li><li><b>Part (d), 3 points.</b> Reverse the sine entries. Identify the adjoint. Multiply to obtain identity.</li></ul><h4>Alternative approach</h4><p>Solving the matrix square root or using the arbitrary-angle group law is acceptable if the identity-connected branch is chosen.</p><h4>Common errors</h4><p>The other square root <span class=\"fl-inline\">-Q</span> changes the sign of every entry. The inverse <span class=\"fl-inline\">Q^T</span> changes the off-diagonal signs alone and undoes the turn.</p>"
+ },
+ "FRQ-09": {
+  "page": 30,
+  "why": "<p><b>(a)</b> With <span class=\"fl-inline\">Y=R_y(\\pi/2)</span>, act first with <span class=\"fl-inline\">Y</span>, then <span class=\"fl-inline\">R_z(\\alpha)</span>, then <span class=\"fl-inline\">Y^\\dagger=R_y(-\\pi/2)</span>. This temporarily makes the intended <span class=\"fl-inline\">x</span> axis the axis of the known rotation. On columns the product is <span class=\"fl-inline\">Y^\\dagger R_z(\\alpha)Y</span>.</p><p><b>(b)</b> Put <span class=\"fl-inline\">u=e^{i\\alpha/2}</span>. Multiplying the real quarter-turn matrices around <span class=\"fl-inline\">\\operatorname{diag}(u,u^*)</span> gives</p><span class=\"fl-display\">R_x=\\frac12\\begin{pmatrix}u+u^*&amp;u-u^*\\\\u-u^*&amp;u+u^*\\end{pmatrix}.</span><p>Since <span class=\"fl-inline\">u+u^*=2\\cos(\\alpha/2)</span> and <span class=\"fl-inline\">u-u^*=2i\\sin(\\alpha/2)</span>, this is <span class=\"fl-inline\">\\cos(\\alpha/2)I+i\\sin(\\alpha/2)\\sigma_x</span>.</p><p><b>(c)</b> At <span class=\"fl-inline\">\\alpha=\\pi/2</span> the positive <span class=\"fl-inline\">z</span> input becomes <span class=\"fl-inline\">(1,i)^T/\\sqrt2</span> in the rotated frame. Both <span class=\"fl-inline\">z</span> populations there are half. The positive <span class=\"fl-inline\">y</span> bra in those coordinates gives <span class=\"fl-inline\">(1-i^2)/2=1</span>, so that analyzer is certain. The opposite transverse outcome has zero probability.</p><p><b>(d)</b> Take the adjoint of the full product. The outer factors exchange positions and invert, while the middle angle changes sign,</p><span class=\"fl-display\">R_x(\\alpha)^\\dagger=Y^\\dagger R_z(-\\alpha)Y.</span><p>Multiplying by the forward map cancels <span class=\"fl-inline\">YY^\\dagger</span>, then the two <span class=\"fl-inline\">z</span> rotations, then <span class=\"fl-inline\">Y^\\dagger Y</span>, giving the identity.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the initial change of axes. Apply the known rotation. Undo the axis change in the correct order.</li><li><b>Part (b), 3 points.</b> Define both diagonal phases. Multiply the matrices. Recover the complex transverse terms.</li><li><b>Part (c), 3 points.</b> Apply the first column. Calculate the direct populations. Verify the signed transverse result.</li><li><b>Part (d), 3 points.</b> Reverse and invert every step. Identify the angle reversal. Verify cancellation.</li></ul><h4>Alternative approach</h4><p>Pauli exponentiation may replace the conjugation construction if the same active or passive convention is retained.</p><h4>Common errors</h4><p>Simply reversing the order without inverting each operation can implement a different turn. Keep track of the conjugations and the frame of the final analyzer.</p>"
+ },
+ "FRQ-10": {
+  "page": 31,
+  "why": "<p><b>(a)</b> The candidates are <span class=\"fl-inline\">|\\psi_x\\rangle=(1,1)^T/\\sqrt2</span> and <span class=\"fl-inline\">|\\psi_y\\rangle=(1,i)^T/\\sqrt2</span>. Both give <span class=\"fl-inline\">(1/2,1/2)</span> along <span class=\"fl-inline\">z</span>. Those two counts discard the relative phase that distinguishes the second component.</p><p><b>(b)</b> Use <span class=\"fl-inline\">\\langle\\pm x|=(1,\\pm1)/\\sqrt2</span> and <span class=\"fl-inline\">\\langle\\pm y|=(1,\\mp i)/\\sqrt2</span>. In positive, negative order the <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> amplitude pairs for the first source are</p><span class=\"fl-display\">A_x(\\psi_x)=(1,0),</span><span class=\"fl-display\">A_y(\\psi_x)=\\left(\\frac{1-i}{2},\\frac{1+i}{2}\\right).</span><p>For the second source the roles change,</p><span class=\"fl-display\">A_x(\\psi_y)=\\left(\\frac{1+i}{2},\\frac{1-i}{2}\\right),</span><span class=\"fl-display\">A_y(\\psi_y)=(1,0).</span><p><b>(c)</b> Repeated measurements along <span class=\"fl-inline\">x</span> alone distinguish these two candidate ensembles statistically. The first gives <span class=\"fl-inline\">(1,0)</span> and the second <span class=\"fl-inline\">(1/2,1/2)</span>. Each pair sums to one. A <span class=\"fl-inline\">y</span> test reverses the two patterns and provides a cross-check. One detected particle cannot distinguish the nonorthogonal states with certainty. For an arbitrary unknown pure state, two Cartesian expectations generally leave the sign of the third undecided.</p><p><b>(d)</b> For either state a common phase multiplies every analyzer amplitude by <span class=\"fl-inline\">e^{i\\gamma}</span>. In the corresponding probabilities,</p><span class=\"fl-display\">|e^{i\\gamma}A_j|^2=e^{-i\\gamma}e^{i\\gamma}|A_j|^2=|A_j|^2.</span><p>Equivalently the phase cancels in every density matrix element. The conclusion holds independently for each source.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Write the two normalized spinors. Compute their common direct probabilities. Identify the missing information.</li><li><b>Part (b), 3 points.</b> Form the correctly conjugated test bras. Compute both pairs for the first input. Compute both pairs for the second.</li><li><b>Part (c), 3 points.</b> Square the transverse overlaps. Verify normalization. Give a sufficient test for these specific candidates.</li><li><b>Part (d), 3 points.</b> Transform the complete ket. Trace the phase through the analyzer. Show its cancellation in all probabilities.</li></ul><h4>Alternative approach</h4><p>Bloch-vector or density-matrix tomography is acceptable if it identifies the transverse measurement that distinguishes the states.</p><h4>Common errors</h4><p>Distinguishing two promised sources by accumulated counts is a smaller task than full state reconstruction. For example, <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">-z</span> have the same pair of <span class=\"fl-inline\">x,y</span> expectations.</p>"
+ },
+ "FRQ-11": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Let <span class=\"fl-inline\">N=\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma</span>. For real vectors the Pauli product rule is</p><span class=\"fl-display\">(\\mathbf a\\cdot\\boldsymbol\\sigma)(\\mathbf b\\cdot\\boldsymbol\\sigma)</span><span class=\"fl-display\">=(\\mathbf a\\cdot\\mathbf b)I+i(\\mathbf a\\times\\mathbf b)\\cdot\\boldsymbol\\sigma.</span><p>For two copies of the unit axis the dot product is one and the cross product vanishes. Thus <span class=\"fl-inline\">N^2=I</span>, <span class=\"fl-inline\">N^{2m}=I</span> and <span class=\"fl-inline\">N^{2m+1}=N</span> for nonnegative integers <span class=\"fl-inline\">m</span>.</p><p><b>(b)</b> For a right-handed active rotation put <span class=\"fl-inline\">q=\\theta/2</span>. The spin generator gives <span class=\"fl-inline\">U=e^{-iqN}</span>. Separate its series,</p><span class=\"fl-display\">U=(1-q^2/2!+q^4/4!-\\cdots)I</span><span class=\"fl-display\">\\quad-i(q-q^3/3!+q^5/5!-\\cdots)N.</span><p>The coefficients are cosine and sine, hence <span class=\"fl-inline\">U=\\cos q\\,I-i\\sin q\\,N</span>.</p><p><b>(c)</b> The generator is Hermitian. In <span class=\"fl-inline\">U^\\dagger U</span> the terms linear in <span class=\"fl-inline\">N</span> cancel, leaving</p><span class=\"fl-display\">U^\\dagger U=\\cos^2q\\,I+\\sin^2q\\,N^2=I.</span><p>At <span class=\"fl-inline\">\\theta=0,2\\pi,4\\pi</span> the sine vanishes while cosine takes <span class=\"fl-inline\">1,-1,1</span>. The spinor matrices are <span class=\"fl-inline\">I,-I,I</span> respectively.</p><p><b>(d)</b> Reversing the axis sends <span class=\"fl-inline\">N</span> to <span class=\"fl-inline\">-N</span>. This reverses just the sine term, exactly as negating the angle does,</p><span class=\"fl-display\">U_{-\\hat{\\mathbf n}}(\\theta)=U_{\\hat{\\mathbf n}}(-\\theta)=U_{\\hat{\\mathbf n}}^\\dagger(\\theta).</span><p>A rotation followed by that reversed operation restores the original spinor.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use the Pauli product. Evaluate the axis square. Classify all integer powers.</li><li><b>Part (b), 3 points.</b> Use the active generator. Group the even and odd terms. Identify the two trigonometric sums.</li><li><b>Part (c), 3 points.</b> Take the adjoint. Show norm preservation. Evaluate all three endpoints.</li><li><b>Part (d), 3 points.</b> Reverse the generator. Use the parity of sine and cosine. Identify the adjoint inverse.</li></ul><h4>Alternative approach</h4><p>Power-series or spectral-projector derivations are acceptable if the half angle and sign convention are explicit.</p><h4>Common errors</h4><p>The generator eigenvalues carry the half angle. Evaluating the ordinary cosine of <span class=\"fl-inline\">\\theta</span> in the spinor formula would miss the full-turn sign.</p>"
+ },
+ "FRQ-12": {
+  "page": 33,
+  "why": "<p><b>(a)</b> For a normalized column <span class=\"fl-inline\">(u,v)^T</span> take <span class=\"fl-inline\">s_j=\\langle\\psi|\\sigma_j|\\psi\\rangle</span>. The three real expectations are</p><span class=\"fl-display\">s_x=2\\operatorname{Re}(u^*v),\\qquad s_y=2\\operatorname{Im}(u^*v),</span><span class=\"fl-display\">s_z=|u|^2-|v|^2.</span><p>Their squared length is <span class=\"fl-inline\">(|u|^2+|v|^2)^2=1</span>. They are averages for alternative measurements on identically prepared systems.</p><p><b>(b)</b> Set <span class=\"fl-inline\">N=\\hat{\\mathbf n}\\cdot\\boldsymbol\\sigma</span>, <span class=\"fl-inline\">A=\\mathbf a\\cdot\\boldsymbol\\sigma</span> and <span class=\"fl-inline\">U=cI-isN</span> with <span class=\"fl-inline\">c=\\cos(\\theta/2)</span>, <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>. The Pauli product gives <span class=\"fl-inline\">NAN=2(\\hat{\\mathbf n}\\cdot\\mathbf a)N-A</span>. Thus</p><span class=\"fl-display\">U^\\dagger A U=c^2A+ics[N,A]+s^2 NAN.</span><p>Since <span class=\"fl-inline\">[N,A]=2i(\\hat{\\mathbf n}\\times\\mathbf a)\\cdot\\boldsymbol\\sigma</span>, the transformed test direction is <span class=\"fl-inline\">R^{-1}\\mathbf a</span>. Its expectation satisfies <span class=\"fl-inline\">\\mathbf a\\cdot\\mathbf s'=(R^{-1}\\mathbf a)\\cdot\\mathbf s</span>. For every test vector this means <span class=\"fl-inline\">\\mathbf s'=R\\mathbf s</span>, or explicitly</p><span class=\"fl-display\">\\mathbf s'=\\mathbf s\\cos\\theta+(\\hat{\\mathbf n}\\times\\mathbf s)\\sin\\theta</span><span class=\"fl-display\">\\quad+\\hat{\\mathbf n}(\\hat{\\mathbf n}\\cdot\\mathbf s)(1-\\cos\\theta).</span><p><b>(c)</b> At <span class=\"fl-inline\">2\\pi</span> the continuous spinor acquires a minus sign. In <span class=\"fl-inline\">U^\\dagger A U</span> that sign occurs twice and cancels. The Bloch vector and every isolated spin measurement have returned, while the spinor matrix requires <span class=\"fl-inline\">4\\pi</span> to return to <span class=\"fl-inline\">I</span>.</p><p><b>(d)</b> For <span class=\"fl-inline\">\\rho=(I+\\mathbf s\\cdot\\boldsymbol\\sigma)/2</span> use <span class=\"fl-inline\">\\rho'=U\\rho U^\\dagger</span>. The vector part rotates forward to <span class=\"fl-inline\">R\\mathbf s</span> and retains its length. Equivalently, the eigenvalues <span class=\"fl-inline\">(1\\pm|\\mathbf s|)/2</span> are invariant. A mixed state inside the sphere stays on the same interior radius.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define the Pauli expectations. Obtain their component values. Interpret the unit vector.</li><li><b>Part (b), 3 points.</b> Expand the conjugation. Derive the inverse rotation of a test vector. Recover the forward rotation of the state vector.</li><li><b>Part (c), 3 points.</b> Evaluate the spinor endpoint. Show cancellation in conjugation. State the observable consequence.</li><li><b>Part (d), 3 points.</b> Rotate the density operator. Track the vector part. Demonstrate unchanged mixed-state length.</li></ul><h4>Alternative approach</h4><p>Pauli conjugation or density-matrix evolution is acceptable if the two-to-one map is explained.</p><h4>Common errors</h4><p>With the active convention, <span class=\"fl-inline\">U\\rho U^\\dagger</span> rotates the state forward and <span class=\"fl-inline\">U^\\dagger A U</span> rotates the test axis backward. Giving both the same angle sign reverses a transverse prediction.</p>"
+ },
+ "FRQ-13": {
+  "page": 34,
+  "why": "<p><b>(a)</b> The Hermitian matrix <span class=\"fl-inline\">A=\\hat{\\mathbf a}\\cdot\\boldsymbol\\sigma</span> obeys <span class=\"fl-inline\">A^2=I</span> and has eigenvalues <span class=\"fl-inline\">+1,-1</span>. Therefore the operator</p><span class=\"fl-display\">\\Pi_+=\\tfrac12(I+A)</span><p>acts as one on the positive eigenspace and zero on the negative one. Squaring gives <span class=\"fl-inline\">(I+2A+A^2)/4=\\Pi_+</span>.</p><p><b>(b)</b> Taking the expectation with <span class=\"fl-inline\">\\langle\\boldsymbol\\sigma\\rangle=\\mathbf s</span> gives</p><span class=\"fl-display\">P_+=\\frac{1+\\mathbf s\\cdot\\hat{\\mathbf a}}2.</span><p>For a pure state, the unit Bloch vector forms angle <span class=\"fl-inline\">\\eta</span> with the analyzer. The dot product becomes <span class=\"fl-inline\">\\cos\\eta</span>, so <span class=\"fl-inline\">P_+=\\cos^2(\\eta/2)</span>.</p><p><b>(c)</b> For parallel, perpendicular and antiparallel directions <span class=\"fl-inline\">\\eta=0,\\pi/2,\\pi</span> respectively. The positive probabilities are <span class=\"fl-inline\">1,1/2,0</span> and the negative ones are <span class=\"fl-inline\">0,1/2,1</span>. Each pair sums to one.</p><p><b>(d)</b> A zero Bloch vector corresponds to the mixed state <span class=\"fl-inline\">\\rho=I/2</span>. Every positive projector has trace one, so <span class=\"fl-inline\">\\operatorname{Tr}(\\rho\\Pi_+)=1/2</span> in every direction. The complementary outcome also has probability <span class=\"fl-inline\">1/2</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the axis eigenvalues. Construct the positive projector. Check idempotence or its action on both states.</li><li><b>Part (b), 3 points.</b> Evaluate the expectation. Use the angle for a pure input. Convert to the half-angle form.</li><li><b>Part (c), 3 points.</b> Evaluate the parallel case. Evaluate the perpendicular case. Evaluate the antiparallel case.</li><li><b>Part (d), 3 points.</b> Identify the mixed input. Find both probabilities. Show independence of analyzer direction.</li></ul><h4>Alternative approach</h4><p>Projector expectation or direct spinor overlap is acceptable if the half-angle law and limiting cases are checked.</p><h4>Common errors</h4><p>The geometric angle formula assumes two unit directions. At the center of the sphere the state has no preferred direction, so use the dot-product expression directly.</p>"
+ },
+ "FRQ-14": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Start with the <span class=\"fl-inline\">z</span> column <span class=\"fl-inline\">(u,v)^T</span> satisfying <span class=\"fl-inline\">|u|^2+|v|^2=1</span>. Choose the common phase so that the azimuthal factors will be shared symmetrically between the two entries. A different overall phase describes the same ray.</p><p><b>(b)</b> For the unit direction <span class=\"fl-inline\">(\\sin\\theta\\cos\\phi,\\sin\\theta\\sin\\phi,\\cos\\theta)</span> the positive eigenvalue condition gives</p><span class=\"fl-display\">\\begin{pmatrix}\\cos\\theta&amp;e^{-i\\phi}\\sin\\theta\\\\e^{i\\phi}\\sin\\theta&amp;-\\cos\\theta\\end{pmatrix}</span><span class=\"fl-display\">\\quad\\times\\begin{pmatrix}u\\\\v\\end{pmatrix}=\\begin{pmatrix}u\\\\v\\end{pmatrix}.</span><p>Away from the poles the first row yields <span class=\"fl-inline\">v/u=e^{i\\phi}(1-\\cos\\theta)/\\sin\\theta=e^{i\\phi}\\tan(\\theta/2)</span>. With <span class=\"fl-inline\">c=\\cos(\\theta/2)</span> and <span class=\"fl-inline\">s=\\sin(\\theta/2)</span>, normalization gives</p><span class=\"fl-display\">|{+}\\mathbf n\\rangle=\\begin{pmatrix}c e^{-i\\phi/2}\\\\s e^{i\\phi/2}\\end{pmatrix}.</span><p><b>(c)</b> The <span class=\"fl-inline\">z</span> probabilities are <span class=\"fl-inline\">c^2</span> and <span class=\"fl-inline\">s^2</span>, summing to one. Since <span class=\"fl-inline\">2u^*v=\\sin\\theta\\,e^{i\\phi}</span>, the positive transverse probabilities are</p><span class=\"fl-display\">P_{+x}=\\frac{1+\\sin\\theta\\cos\\phi}{2},</span><span class=\"fl-display\">P_{+y}=\\frac{1+\\sin\\theta\\sin\\phi}{2}.</span><p>Together the two transverse tests resolve the azimuth away from the poles.</p><p><b>(d)</b> An orthogonal unit column is</p><span class=\"fl-display\">|{-}\\mathbf n\\rangle=\\begin{pmatrix}-s e^{-i\\phi/2}\\\\c e^{i\\phi/2}\\end{pmatrix}.</span><p>Its overlap with the positive state is <span class=\"fl-inline\">-cs+sc=0</span>. At <span class=\"fl-inline\">\\theta=0</span> or <span class=\"fl-inline\">\\pi</span> only one entry survives in each ket. Its apparent <span class=\"fl-inline\">\\phi</span> dependence can be removed by a local common phase. North and south phase choices agree on the physical projectors wherever both are defined.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify the ordered basis. Enforce unit norm. Declare the common-phase convention.</li><li><b>Part (b), 3 points.</b> Write the direction eigenvalue equation. Solve for the relative amplitude. Give the normalized spinor.</li><li><b>Part (c), 3 points.</b> Check the longitudinal probabilities. Calculate a transverse interference term. Recover both azimuthal projections.</li><li><b>Part (d), 3 points.</b> Construct an orthogonal partner. Verify its norm and overlap. Explain the apparent pole phase.</li></ul><h4>Alternative approach</h4><p>Direct eigenvector solution or rotation from <i>+z</i> is acceptable with a declared global-phase convention.</p><h4>Common errors</h4><p>A ratio of spinor entries is undefined when its denominator vanishes. At a pole use a nonsingular component or solve the eigenvalue equation directly.</p>"
+ },
+ "FRQ-15": {
+  "page": 36,
+  "why": "<p><b>(a)</b> For active right-handed quarter turns use</p><span class=\"fl-display\">U_x=(I-i\\sigma_x)/\\sqrt2,\\qquad U_y=(I-i\\sigma_y)/\\sqrt2.</span><p>The rightmost operator acts first, so <span class=\"fl-inline\">U_xU_y</span> denotes a <span class=\"fl-inline\">y</span> turn followed by an <span class=\"fl-inline\">x</span> turn.</p><p><b>(b)</b> Expand the products. The Pauli rules <span class=\"fl-inline\">\\sigma_x\\sigma_y=i\\sigma_z</span> and <span class=\"fl-inline\">\\sigma_y\\sigma_x=-i\\sigma_z</span> give</p><span class=\"fl-display\">U_xU_y=\\tfrac12[I-i(\\sigma_x+\\sigma_y+\\sigma_z)],</span><span class=\"fl-display\">U_yU_x=\\tfrac12[I-i(\\sigma_x+\\sigma_y-\\sigma_z)].</span><p>Only the last contribution changes sign.</p><p><b>(c)</b> Prepare <span class=\"fl-inline\">+z</span> and test along <span class=\"fl-inline\">x</span>. For <span class=\"fl-inline\">U_xU_y</span> the first turn sends <span class=\"fl-inline\">+z</span> to <span class=\"fl-inline\">+x</span> and the second preserves that direction. For <span class=\"fl-inline\">U_yU_x</span> the first turn sends <span class=\"fl-inline\">+z</span> to <span class=\"fl-inline\">-y</span> and the second leaves it there. Thus</p><span class=\"fl-display\">P_{xy}({+}x)=1,\\qquad P_{yx}({+}x)=1/2,</span><p>where subscripts follow matrix order. The negative probabilities are zero and one half, respectively. Both output pairs sum to one.</p><p><b>(d)</b> For <span class=\"fl-inline\">\\rho=I/2</span> and either product <span class=\"fl-inline\">W</span>,</p><span class=\"fl-display\">W\\rho W^\\dagger=\\tfrac12WW^\\dagger=I/2.</span><p>Every ideal spin analyzer gives equal populations. The operators still fail to commute, but this input is invariant under both products.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Give the active sign convention. Write both quarter turns. Identify the time order.</li><li><b>Part (b), 3 points.</b> Expand the two products. Use the ordered Pauli identities. Resolve the opposite signs.</li><li><b>Part (c), 3 points.</b> Specify a common preparation and test. Predict both final directions. Compare normalized channel probabilities.</li><li><b>Part (d), 3 points.</b> Use the mixed input. Show unitary invariance. Explain why order cannot be detected here.</li></ul><h4>Alternative approach</h4><p>Matrix multiplication or Bloch-sphere rotations are acceptable if one analyzer prediction distinguishes the orders.</p><h4>Common errors</h4><p>A difference of matrices does not guarantee a count difference for every source or analyzer. Choose an input and projection that distinguish their actions.</p>"
+ },
+ "FRQ-16": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Choose <span class=\"fl-inline\">|\\pm y\\rangle=(|{+}z\\rangle\\pm i|{-}z\\rangle)/\\sqrt2</span>. Both input overlaps equal <span class=\"fl-inline\">1/\\sqrt2</span>. After matching the motional modes the joint state is</p><span class=\"fl-display\">\\frac{|{+}y\\rangle|r_+\\rangle+|{-}y\\rangle|r_-\\rangle}{\\sqrt2}.</span><p>For a balanced coherent device the two records coincide. A perfect tag gives orthogonal record states.</p><p><b>(b)</b> Projecting on <span class=\"fl-inline\">+z</span> and <span class=\"fl-inline\">-z</span> leaves the respective record amplitudes</p><span class=\"fl-display\">A_+=\\tfrac12(|r_+\\rangle+|r_-\\rangle),</span><span class=\"fl-display\">A_-=\\tfrac i2(|r_+\\rangle-|r_-\\rangle).</span><p>With a common record the two terms add for <span class=\"fl-inline\">+z</span> and cancel for <span class=\"fl-inline\">-z</span>. With orthogonal records each route contributes <span class=\"fl-inline\">1/4</span> to each output.</p><p><b>(c)</b> Coherent recombination gives <span class=\"fl-inline\">(1,0)</span> and orthogonal tags give <span class=\"fl-inline\">(1/2,1/2)</span>. For the positive output the two self terms sum to <span class=\"fl-inline\">1/2</span> and the coherent cross term adds <span class=\"fl-inline\">1/2</span>. The negative output has the opposite cross term. The tags remove both without changing the total counts.</p><p><b>(d)</b> Put <span class=\"fl-inline\">q=\\langle r_-|r_+\\rangle</span>. Add a phase <span class=\"fl-inline\">e^{i\\delta}</span> to the positive path and square both record amplitudes,</p><span class=\"fl-display\">P_{\\pm z}=\\tfrac12[1\\pm\\operatorname{Re}(e^{i\\delta}q)].</span><p>At zero phase the difference of outputs is <span class=\"fl-inline\">\\operatorname{Re}q</span>. Scanning the phase gives fringe visibility <span class=\"fl-inline\">|q|</span>. A complex phase of <span class=\"fl-inline\">q</span> shifts the fringes, while its magnitude controls their contrast.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Choose a signed basis. Find both split amplitudes. Represent the records.</li><li><b>Part (b), 3 points.</b> Multiply the channel overlaps. Retain both relative signs. Identify incoherent route weights.</li><li><b>Part (c), 3 points.</b> Compute the coherent distribution. Compute the recorded distribution. Quantify the missing cross terms.</li><li><b>Part (d), 3 points.</b> Define the record overlap. Derive both probabilities. Separate the fixed-phase signal from scanned visibility.</li></ul><h4>Alternative approach</h4><p>Path amplitudes or reduced-density-matrix reasoning is acceptable if record overlap controls the cross term.</p><h4>Common errors</h4><p>A purely imaginary overlap can give equal counts at zero added phase even though the records still allow high visibility. A phase scan distinguishes that case from orthogonal tagging.</p>"
+ },
+ "FRQ-17": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Let the columns of the two basis frames be <span class=\"fl-inline\">S</span> and <span class=\"fl-inline\">T</span>. A second convention uses <span class=\"fl-inline\">SD_S</span> and <span class=\"fl-inline\">TD_T</span>, where, for example,</p><span class=\"fl-display\">D_S=\\operatorname{diag}(e^{i\\alpha_+},e^{i\\alpha_-}).</span><p>Define <span class=\"fl-inline\">D_T</span> similarly with independent output phases. The underlying analyzer eigenstates as rays are unchanged.</p><p><b>(b)</b> The input and test columns transform with the adjoints, <span class=\"fl-inline\">c'=D_S^\\dagger c</span> and <span class=\"fl-inline\">a'=D_T^\\dagger a</span>. The matrix of overlaps obeys</p><span class=\"fl-display\">R'=(TD_T)^\\dagger(SD_S)=D_T^\\dagger R D_S.</span><p>For <span class=\"fl-inline\">D_S=D_T=\\operatorname{diag}(1,-1)</span> this moves the minus sign of the real <span class=\"fl-inline\">y</span> half-turn from the lower left entry to the upper right.</p><p><b>(c)</b> Substitute all three changes,</p><span class=\"fl-display\">a'^\\dagger R'c'=a^\\dagger D_TD_T^\\dagger R D_SD_S^\\dagger c</span><span class=\"fl-display\">=a^\\dagger Rc.</span><p>The extra factors cancel in pairs because each <span class=\"fl-inline\">D</span> is unitary. Every resulting detector probability agrees.</p><p><b>(d)</b> In this example <span class=\"fl-inline\">R'=-R</span>. Using <span class=\"fl-inline\">R'</span> with both old columns gives a spurious minus sign on the transition amplitude. Its isolated probability happens to agree. If this inconsistent sign is used on only one coherent arm, two supposed equal contributions <span class=\"fl-inline\">1/2+1/2</span> become <span class=\"fl-inline\">1/2-1/2</span>, predicting a false dark port. Consistent endpoint phases remove the discrepancy.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> State the ket rephasing. Give diagonal unitary matrices. Distinguish signs from physical channels.</li><li><b>Part (b), 3 points.</b> Transform the input column. Transform the test column. Derive the two-sided matrix change.</li><li><b>Part (c), 3 points.</b> Substitute the transformed factors. Cancel both identities. Show agreement of probabilities.</li><li><b>Part (d), 3 points.</b> Mix the conventions explicitly. Locate the false sign. Explain when it would spoil an interference prediction.</li></ul><h4>Alternative approach</h4><p>An explicit rephased numerical example may replace the diagonal-matrix proof if all compensating phases are traced.</p><h4>Common errors</h4><p>An overall sign of a matrix is invisible in a single isolated probability. To compare arms of an interferometer, express all amplitudes in the same endpoint conventions.</p>"
+ },
+ "FRQ-18": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Act first with the passive <span class=\"fl-inline\">z</span> turn through <span class=\"fl-inline\">\\beta</span>, next with the intermediate <span class=\"fl-inline\">x</span> turn through <span class=\"fl-inline\">\\alpha</span>, and last with the <span class=\"fl-inline\">z</span> turn through <span class=\"fl-inline\">\\gamma</span>. On component columns this is</p><span class=\"fl-display\">R=R_z(\\gamma)R_x(\\alpha)R_z(\\beta).</span><p>The first operation is on the right.</p><p><b>(b)</b> Let <span class=\"fl-inline\">c=\\cos(\\alpha/2)</span>, <span class=\"fl-inline\">s=\\sin(\\alpha/2)</span>, <span class=\"fl-inline\">p=(\\beta+\\gamma)/2</span> and <span class=\"fl-inline\">q=(\\beta-\\gamma)/2</span>. The right diagonal matrix supplies phases to columns of <span class=\"fl-inline\">R_x</span> and the left one to rows. Thus</p><span class=\"fl-display\">R=\\begin{pmatrix}ce^{ip}&amp;is e^{-iq}\\\\is e^{iq}&amp;ce^{-ip}\\end{pmatrix}.</span><p>At <span class=\"fl-inline\">\\beta=\\gamma=0</span> this is the passive <span class=\"fl-inline\">x</span> rotation. At <span class=\"fl-inline\">\\alpha=0</span> only a <span class=\"fl-inline\">z</span> turn through <span class=\"fl-inline\">\\beta+\\gamma</span> remains.</p><p><b>(c)</b> Either column has squared norm <span class=\"fl-inline\">c^2+s^2=1</span>. Their inner product is <span class=\"fl-inline\">ics e^{-i(p+q)}-ics e^{-i(p+q)}=0</span>. The determinant is <span class=\"fl-inline\">c^2-(is)^2=1</span>. Inverting each factor in reverse order gives</p><span class=\"fl-display\">R^{-1}=R_z(-\\beta)R_x(-\\alpha)R_z(-\\gamma)=R^\\dagger.</span><p>The rightmost inverse undoes the last turn first.</p><p><b>(d)</b> Follow the fixed-axis path <span class=\"fl-inline\">\\alpha=\\gamma=0</span> while increasing <span class=\"fl-inline\">\\beta</span>. At <span class=\"fl-inline\">2\\pi</span> the two spinor phases are both <span class=\"fl-inline\">-1</span>, so the ordinary orientation returns while the spinor matrix is <span class=\"fl-inline\">-I</span>. At <span class=\"fl-inline\">4\\pi</span> the matrix is <span class=\"fl-inline\">I</span> and both descriptions return to their starting points.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Order the axes. Match the three specified angles. Write the passive product.</li><li><b>Part (b), 3 points.</b> Combine the diagonal phases. Resolve the signed off-diagonal phases. Verify a single-axis limit.</li><li><b>Part (c), 3 points.</b> Verify orthonormal columns. Calculate the determinant. Construct the inverse.</li><li><b>Part (d), 3 points.</b> Choose a continuous path. Compare the first full-turn endpoints. Compare the second full-turn endpoints.</li></ul><h4>Alternative approach</h4><p>An equivalent Euler convention is acceptable only when its axes, order, and phase table are stated consistently.</p><h4>Common errors</h4><p>The transverse rotation uses <span class=\"fl-inline\">\\alpha</span>. Interchanging the first and final angles reverses the sign of <span class=\"fl-inline\">q</span> and generally alters the off-diagonal phases.</p>"
+ },
+ "FRQ-19": {
+  "page": 41,
+  "why": "<p><b>(a)</b> The pure input is <span class=\"fl-inline\">(1,1)^T/\\sqrt2</span>. Its projector and the equal mixture of the two <span class=\"fl-inline\">z</span> eigenstates are</p><span class=\"fl-display\">\\rho_x=\\frac12\\begin{pmatrix}1&amp;1\\\\1&amp;1\\end{pmatrix},\\qquad</span><span class=\"fl-display\">\\rho_{\\rm mix}=\\frac12\\begin{pmatrix}1&amp;0\\\\0&amp;1\\end{pmatrix}.</span><p>Both have trace one. The purities <span class=\"fl-inline\">\\operatorname{Tr}(\\rho^2)</span> are one and one half, respectively. A single ket cannot describe the mixture.</p><p><b>(b)</b> The two Bloch vectors are <span class=\"fl-inline\">(1,0,0)</span> and <span class=\"fl-inline\">(0,0,0)</span>. Use <span class=\"fl-inline\">P_{\\pm j}=(1\\pm s_j)/2</span>. Along <span class=\"fl-inline\">x</span> the pure state gives <span class=\"fl-inline\">(1,0)</span> and the mixture gives <span class=\"fl-inline\">(1/2,1/2)</span>. Along both <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span>, both give <span class=\"fl-inline\">(1/2,1/2)</span>.</p><p><b>(c)</b> Measure the asymmetry <span class=\"fl-inline\">(N_+-N_-)/(N_++N_-)</span> along <span class=\"fl-inline\">x</span>. Its expected value is one for the pure source and zero for the mixture. If the coherent phase were unknown a second transverse test along <span class=\"fl-inline\">y</span> would reveal the other component. A <span class=\"fl-inline\">z</span> histogram alone misses both.</p><p><b>(d)</b> Let the upper off-diagonal element be <span class=\"fl-inline\">q/2</span>. Then</p><span class=\"fl-display\">\\rho(q)=\\frac12\\begin{pmatrix}1&amp;q\\\\q^*&amp;1\\end{pmatrix},</span><span class=\"fl-display\">\\mathbf s=(\\operatorname{Re}q,-\\operatorname{Im}q,0).</span><p>The eigenvalues <span class=\"fl-inline\">(1\\pm|q|)/2</span> require <span class=\"fl-inline\">|q|\\le1</span>. The length <span class=\"fl-inline\">|q|</span> controls the transverse visibility. Its phase sets the azimuth, with <span class=\"fl-inline\">q=1</span> giving <span class=\"fl-inline\">+x</span> and <span class=\"fl-inline\">q=0</span> the center.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Write the pure spinor. Construct both density matrices. Compare the coherences or purities.</li><li><b>Part (b), 3 points.</b> Find the two vectors. Compute the differing <span class=\"fl-inline\">x</span> distributions. Check the common <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> distributions.</li><li><b>Part (c), 3 points.</b> Choose a transverse test. Predict the contrasting data. Explain the limitation of equal populations.</li><li><b>Part (d), 3 points.</b> Give a Hermitian dephased matrix. Derive the vector and its length. Check positivity and endpoints.</li></ul><h4>Alternative approach</h4><p>Spinor-plus-ensemble or density-matrix methods are acceptable if one transverse statistic distinguishes them.</p><h4>Common errors</h4><p>Equal diagonal entries do not characterize a mixture uniquely. In this convention the upper off-diagonal entry is <span class=\"fl-inline\">(s_x-is_y)/2</span>, which fixes the sign of <span class=\"fl-inline\">s_y</span>.</p>"
+ },
+ "FRQ-20": {
+  "page": 42,
+  "why": "<p><b>(a)</b> Use the active <span class=\"fl-inline\">U_j(\\theta)=\\cos(\\theta/2)I-i\\sin(\\theta/2)\\sigma_j</span>. With input <span class=\"fl-inline\">(1,0)^T</span>, the chronological sequence is represented by</p><span class=\"fl-display\">U=U_y(-\\pi/2)U_z(\\phi)U_x(\\pi/2).</span><p>The negative final angle gives a positive upper-right entry in the <span class=\"fl-inline\">y</span> matrix.</p><p><b>(b)</b> The first turn gives <span class=\"fl-inline\">(1,-i)^T/\\sqrt2</span>. Write <span class=\"fl-inline\">u=e^{-i\\phi/2}</span>. The <span class=\"fl-inline\">z</span> step gives <span class=\"fl-inline\">(u,-iu^*)^T/\\sqrt2</span>. Applying the final matrix,</p><span class=\"fl-display\">\\begin{pmatrix}C_+\\\\C_-\\end{pmatrix}</span><span class=\"fl-display\">=\\frac12\\begin{pmatrix}1&amp;1\\\\-1&amp;1\\end{pmatrix}\\begin{pmatrix}u\\\\-iu^*\\end{pmatrix}</span><span class=\"fl-display\">=\\frac12\\begin{pmatrix}u-iu^*\\\\-u-iu^*\\end{pmatrix}.</span><p><b>(c)</b> The cross term in <span class=\"fl-inline\">|u-iu^*|^2</span> is <span class=\"fl-inline\">2\\operatorname{Re}(-ie^{i\\phi})=2\\sin\\phi</span>. For the other output it changes sign. Thus</p><span class=\"fl-display\">P_{\\pm z}=\\frac{1\\pm\\sin\\phi}{2}.</span><p>The sum is one. The difference measures <span class=\"fl-inline\">\\sin\\phi</span>, with the steepest response near integer multiples of <span class=\"fl-inline\">\\pi</span>.</p><p><b>(d)</b> Multiplying the entire input or an intermediate column by <span class=\"fl-inline\">e^{i\\delta}</span> multiplies both final amplitudes equally, leaving the signal unchanged. An extra relative <span class=\"fl-inline\">z</span> phase before the last pulse replaces <span class=\"fl-inline\">\\phi</span> with <span class=\"fl-inline\">\\phi+\\delta</span> and shifts the fringe. Applied after the final pulse, a diagonal phase would leave these <span class=\"fl-inline\">z</span> counts unchanged.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify the active convention. Set the input column. Order the three pulse factors.</li><li><b>Part (b), 3 points.</b> Propagate through the first turn. Apply both diagonal phases. Multiply out the final amplitudes.</li><li><b>Part (c), 3 points.</b> Evaluate the signed cross terms. Obtain the normalized probabilities. Identify the phase-sensitive observable.</li><li><b>Part (d), 3 points.</b> Cancel a common phase. Predict a relative phase shift. Identify the stage at which the relative phase matters.</li></ul><h4>Alternative approach</h4><p>Sequential state propagation or one precomputed product matrix is acceptable if both final amplitudes are displayed.</p><h4>Common errors</h4><p>A diagonal phase needs a later mixing pulse to change the measured populations. Replacing the negative final angle with a positive turn would reverse the sign of the signal.</p>"
+ }
+});

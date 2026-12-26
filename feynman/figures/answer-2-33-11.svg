@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="504" viewBox="0 0 720 504" role="img" aria-labelledby="title description">
+<title id="title">Reflected power from a glass pane</title>
+<desc id="description">For glass of index 1.50 in air, coherent reflectance repeats between zero and 14.79 percent as the round-trip phase changes. Uniform phase averaging gives 7.69 percent, above the 4 percent reflection from one face.</desc>
+<rect x="1" y="1" width="718" height="502" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="33" y="45" fill="#eff5ff" font-size="29" text-anchor="start" font-weight="650">Reflected power (%)</text>
+<path d="M36 87L76 87" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<text x="93" y="95" fill="#6ee3d2" font-size="24" text-anchor="start" font-weight="550">Coherent</text>
+<path d="M269 87L314 87" fill="none" stroke="#ffbe78" stroke-width="3" stroke-dasharray="10 7"/>
+<text x="328" y="95" fill="#ffbe78" font-size="24" text-anchor="start" font-weight="550">Phase average  7.69%</text>
+<path d="M96 114L96 386" fill="none" stroke="#40536c" stroke-width="1.5"/>
+<text x="96" y="426" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">0</text>
+<path d="M241 114L241 386" fill="none" stroke="#40536c" stroke-width="1.5"/>
+<text x="241" y="426" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">π</text>
+<path d="M386 114L386 386" fill="none" stroke="#40536c" stroke-width="1.5"/>
+<text x="386" y="426" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">2π</text>
+<path d="M531 114L531 386" fill="none" stroke="#40536c" stroke-width="1.5"/>
+<text x="531" y="426" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">3π</text>
+<path d="M676 114L676 386" fill="none" stroke="#40536c" stroke-width="1.5"/>
+<text x="676" y="426" fill="#b5c8df" font-size="25" text-anchor="middle" font-weight="550">4π</text>
+<path d="M96 386L676 386" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="73" y="394" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0</text>
+<path d="M96 318L676 318" fill="none" stroke="#40536c" stroke-width="1.5"/>
+<text x="73" y="326" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">4</text>
+<path d="M96 250L676 250" fill="none" stroke="#40536c" stroke-width="1.5"/>
+<text x="73" y="258" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">8</text>
+<path d="M96 182L676 182" fill="none" stroke="#40536c" stroke-width="1.5"/>
+<text x="73" y="190" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">12</text>
+<path d="M96 114L676 114" fill="none" stroke="#40536c" stroke-width="1.5"/>
+<text x="73" y="122" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">16</text>
+<path d="M96 114L96 386" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M96 255.23L676 255.23" fill="none" stroke="#ffbe78" stroke-width="3" stroke-dasharray="10 7"/>
+<path d="M96 386L97.81 385.89L99.62 385.55L101.44 384.98L103.25 384.19L105.06 383.17L106.88 381.93L108.69 380.48L110.5 378.81L112.31 376.93L114.12 374.84L115.94 372.55L117.75 370.07L119.56 367.39L121.38 364.53L123.19 361.49L125 358.28L126.81 354.9L128.62 351.36L130.44 347.68L132.25 343.85L134.06 339.89L135.88 335.8L137.69 331.59L139.5 327.27L141.31 322.85L143.12 318.34L144.94 313.74L146.75 309.07L148.56 304.33L150.38 299.54L152.19 294.69L154 289.8L155.81 284.88L157.62 279.94L159.44 274.98L161.25 270.01L163.06 265.04L164.88 260.08L166.69 255.14L168.5 250.22L170.31 245.33L172.12 240.48L173.94 235.67L175.75 230.91L177.56 226.22L179.38 221.59L181.19 217.02L183 212.54L184.81 208.14L186.62 203.82L188.44 199.6L190.25 195.48L192.06 191.46L193.88 187.55L195.69 183.75L197.5 180.07L199.31 176.51L201.12 173.08L202.94 169.77L204.75 166.6L206.56 163.56L208.38 160.65L210.19 157.89L212 155.28L213.81 152.8L215.62 150.48L217.44 148.31L219.25 146.29L221.06 144.43L222.88 142.72L224.69 141.17L226.5 139.78L228.31 138.55L230.12 137.49L231.94 136.58L233.75 135.84L235.56 135.26L237.38 134.85L239.19 134.6L241 134.52L242.81 134.6L244.62 134.85L246.44 135.26L248.25 135.84L250.06 136.58L251.88 137.49L253.69 138.55L255.5 139.78L257.31 141.17L259.12 142.72L260.94 144.43L262.75 146.29L264.56 148.31L266.38 150.48L268.19 152.8L270 155.28L271.81 157.89L273.62 160.65L275.44 163.56L277.25 166.6L279.06 169.77L280.88 173.08L282.69 176.51L284.5 180.07L286.31 183.75L288.12 187.55L289.94 191.46L291.75 195.48L293.56 199.6L295.38 203.82L297.19 208.14L299 212.54L300.81 217.02L302.62 221.59L304.44 226.22L306.25 230.91L308.06 235.67L309.88 240.48L311.69 245.33L313.5 250.22L315.31 255.14L317.12 260.08L318.94 265.04L320.75 270.01L322.56 274.98L324.38 279.94L326.19 284.88L328 289.8L329.81 294.69L331.62 299.54L333.44 304.33L335.25 309.07L337.06 313.74L338.88 318.34L340.69 322.85L342.5 327.27L344.31 331.59L346.12 335.8L347.94 339.89L349.75 343.85L351.56 347.68L353.38 351.36L355.19 354.9L357 358.28L358.81 361.49L360.62 364.53L362.44 367.39L364.25 370.07L366.06 372.55L367.88 374.84L369.69 376.93L371.5 378.81L373.31 380.48L375.12 381.93L376.94 383.17L378.75 384.19L380.56 384.98L382.38 385.55L384.19 385.89L386 386L387.81 385.89L389.62 385.55L391.44 384.98L393.25 384.19L395.06 383.17L396.88 381.93L398.69 380.48L400.5 378.81L402.31 376.93L404.12 374.84L405.94 372.55L407.75 370.07L409.56 367.39L411.38 364.53L413.19 361.49L415 358.28L416.81 354.9L418.62 351.36L420.44 347.68L422.25 343.85L424.06 339.89L425.88 335.8L427.69 331.59L429.5 327.27L431.31 322.85L433.12 318.34L434.94 313.74L436.75 309.07L438.56 304.33L440.38 299.54L442.19 294.69L444 289.8L445.81 284.88L447.62 279.94L449.44 274.98L451.25 270.01L453.06 265.04L454.88 260.08L456.69 255.14L458.5 250.22L460.31 245.33L462.12 240.48L463.94 235.67L465.75 230.91L467.56 226.22L469.38 221.59L471.19 217.02L473 212.54L474.81 208.14L476.62 203.82L478.44 199.6L480.25 195.48L482.06 191.46L483.88 187.55L485.69 183.75L487.5 180.07L489.31 176.51L491.12 173.08L492.94 169.77L494.75 166.6L496.56 163.56L498.38 160.65L500.19 157.89L502 155.28L503.81 152.8L505.62 150.48L507.44 148.31L509.25 146.29L511.06 144.43L512.88 142.72L514.69 141.17L516.5 139.78L518.31 138.55L520.12 137.49L521.94 136.58L523.75 135.84L525.56 135.26L527.38 134.85L529.19 134.6L531 134.52L532.81 134.6L534.62 134.85L536.44 135.26L538.25 135.84L540.06 136.58L541.88 137.49L543.69 138.55L545.5 139.78L547.31 141.17L549.12 142.72L550.94 144.43L552.75 146.29L554.56 148.31L556.38 150.48L558.19 152.8L560 155.28L561.81 157.89L563.62 160.65L565.44 163.56L567.25 166.6L569.06 169.77L570.88 173.08L572.69 176.51L574.5 180.07L576.31 183.75L578.12 187.55L579.94 191.46L581.75 195.48L583.56 199.6L585.38 203.82L587.19 208.14L589 212.54L590.81 217.02L592.62 221.59L594.44 226.22L596.25 230.91L598.06 235.67L599.88 240.48L601.69 245.33L603.5 250.22L605.31 255.14L607.12 260.08L608.94 265.04L610.75 270.01L612.56 274.98L614.38 279.94L616.19 284.88L618 289.8L619.81 294.69L621.62 299.54L623.44 304.33L625.25 309.07L627.06 313.74L628.88 318.34L630.69 322.85L632.5 327.27L634.31 331.59L636.12 335.8L637.94 339.89L639.75 343.85L641.56 347.68L643.38 351.36L645.19 354.9L647 358.28L648.81 361.49L650.62 364.53L652.44 367.39L654.25 370.07L656.06 372.55L657.88 374.84L659.69 376.93L661.5 378.81L663.31 380.48L665.12 381.93L666.94 383.17L668.75 384.19L670.56 384.98L672.38 385.55L674.19 385.89L676 386" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<circle cx="96" cy="386" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="241" cy="134.52" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="386" cy="386" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="531" cy="134.52" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="676" cy="386" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<text x="386" y="478" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Round-trip phase</text>
+<text x="670" y="45" fill="#6ee3d2" font-size="25" text-anchor="end" font-weight="650">Peak  14.79%</text>
+</g>
+</svg>

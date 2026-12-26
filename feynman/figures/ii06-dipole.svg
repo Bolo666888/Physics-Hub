@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="438" viewBox="0 0 760 438" role="img" aria-labelledby="title description">
+<title id="title">Dipole field at two points equally distant from the center</title>
+<desc id="description">The dipole moment points from negative to positive along the upward axis. The far field at the top is upward and twice the magnitude of the downward field at the equator.</desc>
+<rect x="1" y="1" width="758" height="436" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="45" fill="#eff5ff" font-size="28" font-weight="630">Axial and equatorial dipole fields</text>
+<path d="M286 67L286 406" fill="none" stroke="#aebed4" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M62 281L642 281" fill="none" stroke="#aebed4" stroke-width="2" stroke-dasharray="7 8"/>
+<circle cx="286" cy="281" r="128" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="286" cy="260" r="16" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="286" y="268" fill="#101925" font-size="25" font-weight="600">+</text>
+<circle cx="286" cy="302" r="16" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+<text x="286" y="310" fill="#101925" font-size="25" font-weight="600">−</text>
+<path d="M215 306L215 249.45" fill="none" stroke="#ffb66c" stroke-width="4.4"/>
+<path d="M215 240L224 259.05L215 254.1L206 259.05Z" fill="#ffb66c"/>
+<text x="191" y="267" fill="#ffb66c" font-size="27" font-weight="500">p</text>
+<path d="M286 153L286 76.45" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M286 67L295 86.05L286 81.1L277 86.05Z" fill="#6ee3d2"/>
+<circle cx="286" cy="153" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M414 281L414 314.55" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M414 324L405 304.95L414 309.9L423 304.95Z" fill="#6ee3d2"/>
+<circle cx="414" cy="281" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<text x="317" y="102" fill="#6ee3d2" font-size="27" font-weight="620" text-anchor="start">2E₀</text>
+<text x="64" y="155" fill="#aebed4" font-size="25" font-weight="500" text-anchor="start">Axis</text>
+<text x="454" y="246" fill="#aebed4" font-size="25" font-weight="500" text-anchor="start">Equator</text>
+<text x="443" y="329" fill="#6ee3d2" font-size="27" font-weight="630" text-anchor="start">E₀</text>
+<text x="456" y="388" fill="#eff5ff" font-size="25" font-weight="500" text-anchor="start">Equal radius</text>
+</g>
+</svg>

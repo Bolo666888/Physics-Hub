@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="465" viewBox="0 0 760 465" role="img" aria-labelledby="title description">
+<title id="title">One temporal period and two spatial decay scales</title>
+<desc id="description">Over one period the displacement of an ideal plasma oscillator returns to its initial value. Over a Debye length a screened potential falls to 37 percent. Over one grid spacing the lowest harmonic nearly vanishes.</desc>
+<rect x="1" y="1" width="758" height="463" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="50" fill="#eff5ff" font-size="28" font-weight="630">Three characteristic scales</text>
+<text x="42" y="124" fill="#eff5ff" font-size="25" font-weight="610" text-anchor="start">Plasma</text>
+<text x="42" y="158" fill="#aebed4" font-size="23" font-weight="500" text-anchor="start">One period T</text>
+<path d="M271 168L687 168" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M271 94L687 94" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M271 94L271 168" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M271 131L687 131" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M271 94L276.2 94.11L281.4 94.46L286.6 95.02L291.8 95.81L297 96.82L302.2 98.03L307.4 99.45L312.6 101.07L317.8 102.86L323 104.84L328.2 106.97L333.4 109.25L338.6 111.67L343.8 114.2L349 116.84L354.2 119.57L359.4 122.36L364.6 125.21L369.8 128.1L375 131L380.2 133.9L385.4 136.79L390.6 139.64L395.8 142.43L401 145.16L406.2 147.8L411.4 150.33L416.6 152.75L421.8 155.03L427 157.16L432.2 159.14L437.4 160.93L442.6 162.55L447.8 163.97L453 165.18L458.2 166.19L463.4 166.98L468.6 167.54L473.8 167.89L479 168L484.2 167.89L489.4 167.54L494.6 166.98L499.8 166.19L505 165.18L510.2 163.97L515.4 162.55L520.6 160.93L525.8 159.14L531 157.16L536.2 155.03L541.4 152.75L546.6 150.33L551.8 147.8L557 145.16L562.2 142.43L567.4 139.64L572.6 136.79L577.8 133.9L583 131L588.2 128.1L593.4 125.21L598.6 122.36L603.8 119.57L609 116.84L614.2 114.2L619.4 111.67L624.6 109.25L629.8 106.97L635 104.84L640.2 102.86L645.4 101.07L650.6 99.45L655.8 98.03L661 96.82L666.2 95.81L671.4 95.02L676.6 94.46L681.8 94.11L687 94" fill="none" stroke="#ffb66c" stroke-width="4.2"/>
+<circle cx="687" cy="94" r="4.7" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="42" y="248" fill="#eff5ff" font-size="25" font-weight="610" text-anchor="start">Screening</text>
+<text x="42" y="282" fill="#aebed4" font-size="23" font-weight="500" text-anchor="start">One length λ<tspan dy="6" font-size="16">D</tspan></text>
+<path d="M271 292L687 292" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M271 218L687 218" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M271 218L271 292" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M271 218L276.2 218.92L281.4 219.83L286.6 220.72L291.8 221.61L297 222.48L302.2 223.35L307.4 224.2L312.6 225.04L317.8 225.87L323 226.7L328.2 227.51L333.4 228.31L338.6 229.1L343.8 229.88L349 230.65L354.2 231.41L359.4 232.17L364.6 232.91L369.8 233.64L375 234.37L380.2 235.08L385.4 235.79L390.6 236.49L395.8 237.18L401 237.86L406.2 238.53L411.4 239.2L416.6 239.85L421.8 240.5L427 241.14L432.2 241.77L437.4 242.4L442.6 243.01L447.8 243.62L453 244.22L458.2 244.82L463.4 245.4L468.6 245.98L473.8 246.55L479 247.12L484.2 247.67L489.4 248.22L494.6 248.77L499.8 249.31L505 249.84L510.2 250.36L515.4 250.88L520.6 251.39L525.8 251.89L531 252.39L536.2 252.88L541.4 253.37L546.6 253.85L551.8 254.32L557 254.79L562.2 255.25L567.4 255.71L572.6 256.16L577.8 256.61L583 257.04L588.2 257.48L593.4 257.91L598.6 258.33L603.8 258.75L609 259.16L614.2 259.57L619.4 259.97L624.6 260.37L629.8 260.76L635 261.15L640.2 261.54L645.4 261.91L650.6 262.29L655.8 262.66L661 263.02L666.2 263.38L671.4 263.74L676.6 264.09L681.8 264.43L687 264.78" fill="none" stroke="#6ee3d2" stroke-width="4.2"/>
+<circle cx="687" cy="264.78" r="4.7" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<text x="42" y="372" fill="#eff5ff" font-size="25" font-weight="610" text-anchor="start">First grid mode</text>
+<text x="42" y="406" fill="#aebed4" font-size="23" font-weight="500" text-anchor="start">One spacing a</text>
+<path d="M271 416L687 416" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M271 342L687 342" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M271 342L271 416" fill="none" stroke="#34455b" stroke-width="2"/>
+<path d="M271 342L276.2 347.59L281.4 352.76L286.6 357.53L291.8 361.95L297 366.03L302.2 369.81L307.4 373.3L312.6 376.52L317.8 379.5L323 382.26L328.2 384.81L333.4 387.17L338.6 389.34L343.8 391.36L349 393.22L354.2 394.94L359.4 396.53L364.6 398L369.8 399.36L375 400.62L380.2 401.78L385.4 402.85L390.6 403.85L395.8 404.76L401 405.61L406.2 406.4L411.4 407.12L416.6 407.79L421.8 408.41L427 408.99L432.2 409.52L437.4 410.01L442.6 410.46L447.8 410.88L453 411.26L458.2 411.62L463.4 411.95L468.6 412.26L473.8 412.54L479 412.8L484.2 413.04L489.4 413.27L494.6 413.47L499.8 413.66L505 413.84L510.2 414L515.4 414.15L520.6 414.29L525.8 414.42L531 414.54L536.2 414.65L541.4 414.75L546.6 414.85L551.8 414.94L557 415.02L562.2 415.09L567.4 415.16L572.6 415.22L577.8 415.28L583 415.34L588.2 415.39L593.4 415.43L598.6 415.47L603.8 415.51L609 415.55L614.2 415.59L619.4 415.62L624.6 415.65L629.8 415.67L635 415.7L640.2 415.72L645.4 415.74L650.6 415.76L655.8 415.78L661 415.8L666.2 415.81L671.4 415.83L676.6 415.84L681.8 415.85L687 415.86" fill="none" stroke="#8cc6ff" stroke-width="4.2"/>
+<circle cx="687" cy="415.86" r="4.7" fill="#8cc6ff" stroke="none" stroke-width="2"/>
+</g>
+</svg>

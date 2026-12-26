@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="478" viewBox="0 0 720 478" role="img" aria-labelledby="title description">
+<title id="title">Positive charges in a crossed-field selector</title>
+<desc id="description">The beam travels right. The magnetic field points out of the page. At the selected speed the upward electric force balances the downward magnetic force. Slower positive charges bend up and faster ones bend down.</desc>
+<rect x="1" y="1" width="718" height="476" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="253" cy="104" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="253" cy="104" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="253" cy="167" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="253" cy="167" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="253" cy="305" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="253" cy="305" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="253" cy="368" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="253" cy="368" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="321" cy="104" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="321" cy="104" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="321" cy="167" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="321" cy="167" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="321" cy="305" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="321" cy="305" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="321" cy="368" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="321" cy="368" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="389" cy="104" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="389" cy="104" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="389" cy="305" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="389" cy="305" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="389" cy="368" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="389" cy="368" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="457" cy="104" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="457" cy="104" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="457" cy="305" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="457" cy="305" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="457" cy="368" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="457" cy="368" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="525" cy="104" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="525" cy="104" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="525" cy="167" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="525" cy="167" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="525" cy="368" r="9" fill="#101925" stroke="#40536c" stroke-width="1.8"/>
+<circle cx="525" cy="368" r="2.5" fill="#40536c" stroke="#40536c" stroke-width="0"/>
+<circle cx="261" cy="43" r="11" fill="#101925" stroke="#b5c8df" stroke-width="2.2"/>
+<circle cx="261" cy="43" r="3" fill="#b5c8df" stroke="#b5c8df" stroke-width="0"/>
+<text x="285" y="51" fill="#b5c8df" font-size="24" text-anchor="start" font-weight="550">B out of page</text>
+<text x="23" y="50" fill="#eff5ff" font-size="22" text-anchor="start" font-weight="620">Positive charge</text>
+<text x="611" y="51" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">Exit slit</text>
+<path d="M576 77L576 217" fill="none" stroke="#b5c8df" stroke-width="10"/>
+<path d="M576 255L576 417" fill="none" stroke="#b5c8df" stroke-width="10"/>
+<path d="M175 236L176.78 235.99L178.56 235.97L180.34 235.94L182.13 235.89L183.91 235.82L185.7 235.74L187.48 235.65L189.27 235.54L191.06 235.42L192.85 235.28L194.64 235.13L196.44 234.97L198.23 234.79L200.04 234.6L201.84 234.39L203.65 234.17L205.46 233.94L207.27 233.69L209.09 233.43L210.91 233.15L212.74 232.86L214.57 232.56L216.4 232.24L218.24 231.91L220.09 231.56L221.94 231.21L223.79 230.84L225.65 230.45L227.52 230.05L229.39 229.64L231.27 229.22L233.16 228.79L235.05 228.34L236.95 227.88L238.86 227.4L240.77 226.92L242.69 226.42L244.62 225.91L246.56 225.38L248.5 224.85L250.45 224.3L252.42 223.74L254.38 223.17L256.36 222.59L258.35 222L260.34 221.4L262.35 220.78L264.36 220.15L266.39 219.52L268.42 218.87L270.46 218.21L272.51 217.54L274.58 216.86L276.65 216.18L278.73 215.48L280.83 214.77L282.93 214.05L285.05 213.32L287.17 212.59L289.31 211.84L291.46 211.09L293.62 210.32L295.79 209.55L297.97 208.77L300.17 207.98L302.37 207.18L304.59 206.38L306.82 205.57L309.07 204.75L311.32 203.92L313.59 203.08L315.87 202.24L318.16 201.39L320.47 200.54L322.79 199.68L325.12 198.81L327.46 197.94L329.82 197.06L332.19 196.17L334.58 195.28L336.98 194.38L339.39 193.48L341.81 192.58L344.25 191.67L346.7 190.75L349.17 189.83L351.65 188.91L354.14 187.98L356.65 187.05L359.17 186.12L361.7 185.18L364.25 184.24L366.82 183.3L369.39 182.36L371.99 181.41L374.59 180.46L377.21 179.51L379.85 178.55L382.49 177.6L385.16 176.64L387.83 175.69L390.53 174.73L393.23 173.77L395.95 172.81L398.69 171.85L401.44 170.89L404.2 169.93L406.98 168.98L409.77 168.02L412.57 167.06L415.4 166.11L418.23 165.15L421.08 164.2L423.94 163.25L426.82 162.3L429.71 161.35L432.62 160.41L435.54 159.46L438.47 158.52L441.42 157.59L444.38 156.66L447.36 155.73L450.35 154.8L453.36 153.88L456.37 152.96L459.4 152.05L462.45 151.14L465.51 150.23L468.58 149.33L471.67 148.44L474.77 147.55L477.88 146.66L481 145.78L484.14 144.91L487.29 144.05L490.46 143.19L493.64 142.33L496.83 141.49L500.03 140.64L503.25 139.81L506.47 138.99L509.71 138.17L512.97 137.36L516.23 136.55L519.51 135.76L522.79 134.97L526.09 134.19L529.41 133.42L532.73 132.66L536.06 131.91L539.41 131.16L542.77 130.43L546.13 129.7L549.51 128.99L552.9 128.28L556.3 127.58L559.71 126.9L563.13 126.22L566.56 125.55L570 124.9" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<text x="598" y="132.9" fill="#6ee3d2" font-size="25" text-anchor="start" font-weight="550">Slower</text>
+<path d="M175 236L177.81 236L180.62 236.02L183.43 236.04L186.23 236.07L189.04 236.1L191.85 236.15L194.66 236.2L197.46 236.26L200.27 236.34L203.07 236.41L205.88 236.5L208.68 236.6L211.48 236.7L214.28 236.81L217.08 236.93L219.88 237.06L222.68 237.19L225.47 237.34L228.26 237.49L231.05 237.65L233.84 237.82L236.63 237.99L239.42 238.18L242.2 238.37L244.98 238.57L247.76 238.78L250.54 238.99L253.31 239.22L256.08 239.45L258.85 239.69L261.61 239.94L264.38 240.19L267.14 240.46L269.89 240.73L272.65 241.01L275.4 241.29L278.14 241.58L280.89 241.89L283.63 242.19L286.37 242.51L289.1 242.83L291.83 243.17L294.55 243.5L297.28 243.85L299.99 244.2L302.71 244.56L305.42 244.93L308.12 245.3L310.82 245.69L313.52 246.07L316.21 246.47L318.9 246.87L321.58 247.28L324.26 247.7L326.93 248.12L329.6 248.55L332.27 248.99L334.93 249.43L337.58 249.88L340.23 250.34L342.87 250.8L345.51 251.27L348.14 251.74L350.77 252.22L353.39 252.71L356.01 253.2L358.62 253.7L361.22 254.21L363.82 254.72L366.41 255.24L369 255.76L371.58 256.29L374.16 256.82L376.73 257.37L379.29 257.91L381.85 258.46L384.4 259.02L386.94 259.58L389.48 260.15L392.01 260.72L394.53 261.3L397.05 261.88L399.56 262.47L402.07 263.06L404.57 263.66L407.06 264.26L409.54 264.86L412.02 265.47L414.49 266.09L416.95 266.71L419.41 267.33L421.86 267.96L424.3 268.59L426.74 269.23L429.16 269.87L431.58 270.51L434 271.16L436.4 271.81L438.8 272.47L441.19 273.13L443.57 273.79L445.95 274.46L448.32 275.13L450.68 275.8L453.03 276.47L455.37 277.15L457.71 277.84L460.04 278.52L462.36 279.21L464.68 279.9L466.98 280.59L469.28 281.28L471.57 281.98L473.85 282.68L476.13 283.38L478.39 284.09L480.65 284.79L482.9 285.5L485.14 286.21L487.38 286.92L489.6 287.64L491.82 288.35L494.03 289.07L496.23 289.79L498.43 290.51L500.61 291.23L502.79 291.95L504.96 292.67L507.12 293.4L509.27 294.12L511.41 294.85L513.55 295.57L515.68 296.3L517.8 297.03L519.91 297.76L522.01 298.48L524.1 299.21L526.19 299.94L528.27 300.67L530.34 301.4L532.4 302.12L534.45 302.85L536.5 303.58L538.53 304.31L540.56 305.03L542.58 305.76L544.59 306.48L546.6 307.21L548.59 307.93L550.58 308.65L552.56 309.37L554.53 310.09L556.49 310.81L558.44 311.53L560.39 312.24L562.33 312.96L564.26 313.67L566.18 314.38L568.09 315.09L570 315.8" fill="none" stroke="#ffbe78" stroke-width="4" stroke-dasharray="11 7"/>
+<text x="598" y="323.8" fill="#ffbe78" font-size="25" text-anchor="start" font-weight="550">Faster</text>
+<path d="M30 236L676.76 236" fill="none" stroke="#eff5ff" stroke-width="3.5"/>
+<path d="M687 236L671 243.68L674.52 236L671 228.32Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+<text x="636" y="222" fill="#eff5ff" font-size="28" text-anchor="middle" font-weight="550">v₀</text>
+<text x="80" y="221" fill="#eff5ff" font-size="28" text-anchor="middle" font-weight="550">v</text>
+<path d="M82 236L130.12 236" fill="none" stroke="#eff5ff" stroke-width="3.5"/>
+<path d="M141 236L124 244.16L127.74 236L124 227.84Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+<path d="M175 236L175 114.44" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M175 101L185.08 122L175 117.38L164.92 122Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M175 236L175 357.56" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M175 371L164.92 350L175 354.62L185.08 350Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="151" y="131" fill="#6ee3d2" font-size="28" text-anchor="end" font-weight="550">qE</text>
+<text x="151" y="359" fill="#ffbe78" font-size="28" text-anchor="end" font-weight="550">qv₀B</text>
+<circle cx="175" cy="236" r="15" fill="#eff5ff" stroke="#101925" stroke-width="3"/>
+<text x="175" y="244" fill="#101925" font-size="24" text-anchor="middle" font-weight="750">+</text>
+<text x="360" y="450" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">Electric field upward • Beam to the right</text>
+</g>
+</svg>

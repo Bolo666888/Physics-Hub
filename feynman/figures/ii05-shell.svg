@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="427" viewBox="0 0 760 427" role="img" aria-labelledby="title description">
+<title id="title">Field and potential of a positive spherical shell</title>
+<desc id="description">Inside radius R, the field vanishes while potential is constant. Outside, field and potential fall as the inverse square and inverse radius respectively. Each plot uses its own exterior surface value as one.</desc>
+<rect x="1" y="1" width="758" height="425" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="190" y="50" fill="#6ee3d2" font-size="28" font-weight="630">Field magnitude</text>
+<text x="575" y="50" fill="#ffb66c" font-size="28" font-weight="630">Potential</text>
+<path d="M70 292L70 84.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M70 78L76 90.7L70 87.4L64 90.7Z" fill="#aebed4"/>
+<path d="M65 287L328.7 287" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M335 287L322.3 293L325.6 287L322.3 281Z" fill="#aebed4"/>
+<text x="44" y="297" fill="#aebed4" font-size="23" font-weight="500">0</text>
+<text x="330" y="324" fill="#aebed4" font-size="24" font-weight="500">r</text>
+<text x="154" y="324" fill="#aebed4" font-size="25" font-weight="500">R</text>
+<text x="45" y="122" fill="#aebed4" font-size="23" font-weight="500">1</text>
+<path d="M70 114L154 114" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M154 114L154 287" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M70 287L151 287" fill="none" stroke="#6ee3d2" stroke-width="5.5"/>
+<path d="M154 114L156.21 122.76L158.42 130.87L160.63 138.39L162.84 145.38L165.05 151.89L167.26 157.96L169.47 163.64L171.68 168.94L173.89 173.91L176.11 178.57L178.32 182.96L180.53 187.08L182.74 190.96L184.95 194.61L187.16 198.07L189.37 201.33L191.58 204.42L193.79 207.34L196 210.11L198.21 212.74L200.42 215.24L202.63 217.61L204.84 219.86L207.05 222.01L209.26 224.06L211.47 226.01L213.68 227.87L215.89 229.65L218.11 231.35L220.32 232.97L222.53 234.53L224.74 236.02L226.95 237.44L229.16 238.81L231.37 240.12L233.58 241.38L235.79 242.59L238 243.75L240.21 244.87L242.42 245.94L244.63 246.97L246.84 247.97L249.05 248.92L251.26 249.85L253.47 250.74L255.68 251.6L257.89 252.42L260.11 253.22L262.32 254L264.53 254.74L266.74 255.46L268.95 256.16L271.16 256.83L273.37 257.49L275.58 258.12L277.79 258.73L280 259.32L282.21 259.89L284.42 260.45L286.63 260.99L288.84 261.51L291.05 262.02L293.26 262.51L295.47 262.99L297.68 263.45L299.89 263.9L302.11 264.34L304.32 264.77L306.53 265.18L308.74 265.58L310.95 265.97L313.16 266.35L315.37 266.72L317.58 267.09L319.79 267.44L322 267.78" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<circle cx="154" cy="114" r="6" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<circle cx="154" cy="287" r="6" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="201" y="389" fill="#eff5ff" font-size="25" font-weight="600">Jump at R</text>
+<path d="M445 292L445 84.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M445 78L451 90.7L445 87.4L439 90.7Z" fill="#aebed4"/>
+<path d="M440 287L703.7 287" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M710 287L697.3 293L700.6 287L697.3 281Z" fill="#aebed4"/>
+<text x="419" y="297" fill="#aebed4" font-size="23" font-weight="500">0</text>
+<text x="705" y="324" fill="#aebed4" font-size="24" font-weight="500">r</text>
+<text x="529" y="324" fill="#aebed4" font-size="25" font-weight="500">R</text>
+<text x="420" y="122" fill="#aebed4" font-size="23" font-weight="500">1</text>
+<path d="M445 114L529 114" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M529 114L529 287" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M445 114L526 114" fill="none" stroke="#ffb66c" stroke-width="5.5"/>
+<path d="M529 114L531.21 118.44L533.42 122.65L535.63 126.66L537.84 130.48L540.05 134.12L542.26 137.59L544.47 140.91L546.68 144.09L548.89 147.13L551.11 150.04L553.32 152.84L555.53 155.52L557.74 158.1L559.95 160.58L562.16 162.96L564.37 165.26L566.58 167.47L568.79 169.61L571 171.67L573.21 173.66L575.42 175.58L577.63 177.43L579.84 179.23L582.05 180.97L584.26 182.65L586.47 184.28L588.68 185.86L590.89 187.39L593.11 188.88L595.32 190.32L597.53 191.72L599.74 193.09L601.95 194.41L604.16 195.69L606.37 196.95L608.58 198.16L610.79 199.35L613 200.5L615.21 201.62L617.42 202.72L619.63 203.78L621.84 204.83L624.05 205.84L626.26 206.83L628.47 207.8L630.68 208.74L632.89 209.66L635.11 210.56L637.32 211.44L639.53 212.3L641.74 213.13L643.95 213.96L646.16 214.76L648.37 215.54L650.58 216.31L652.79 217.06L655 217.8L657.21 218.52L659.42 219.23L661.63 219.92L663.84 220.6L666.05 221.26L668.26 221.91L670.47 222.55L672.68 223.17L674.89 223.79L677.11 224.39L679.32 224.98L681.53 225.56L683.74 226.13L685.95 226.69L688.16 227.24L690.37 227.77L692.58 228.3L694.79 228.82L697 229.33" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<circle cx="529" cy="114" r="5.5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="576" y="389" fill="#eff5ff" font-size="25" font-weight="600">Continuous at R</text>
+</g>
+</svg>

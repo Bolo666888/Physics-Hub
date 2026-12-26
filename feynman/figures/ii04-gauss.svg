@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="438" viewBox="0 0 760 438" role="img" aria-labelledby="title description">
+<title id="title">Flux of a spherical charge distribution</title>
+<desc id="description">A cross section shows a spherical Gaussian surface at radius r. Only the enclosed charge determines its net flux. The small dots represent samples of a smooth radial density.</desc>
+<rect x="1" y="1" width="758" height="436" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="51" fill="#eff5ff" font-size="29" font-weight="610">Charge inside a Gaussian surface</text>
+<circle cx="215" cy="245" r="159" fill="#202f43" stroke="none" stroke-width="2"/>
+<circle cx="215" cy="245" r="104" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<circle cx="215" cy="245" r="104" fill="none" stroke="#6ee3d2" stroke-width="3"/>
+<path d="M287.28 265L337.82 278.99" fill="none" stroke="#6ee3d2" stroke-width="3.5"/>
+<path d="M345.11 281.01L328.5 283.88L334.24 278L332.34 270Z" fill="#6ee3d2"/>
+<path d="M251.97 310.26L277.81 355.89" fill="none" stroke="#6ee3d2" stroke-width="3.5"/>
+<path d="M281.54 362.46L267.76 352.75L275.98 352.65L280.29 345.65Z" fill="#6ee3d2"/>
+<path d="M195 317.28L181.01 367.82" fill="none" stroke="#6ee3d2" stroke-width="3.5"/>
+<path d="M178.99 375.11L176.12 358.5L182 364.24L190 362.34Z" fill="#6ee3d2"/>
+<path d="M149.74 281.97L104.11 307.81" fill="none" stroke="#6ee3d2" stroke-width="3.5"/>
+<path d="M97.54 311.54L107.25 297.76L107.35 305.98L114.35 310.29Z" fill="#6ee3d2"/>
+<path d="M142.72 225L92.18 211.01" fill="none" stroke="#6ee3d2" stroke-width="3.5"/>
+<path d="M84.89 208.99L101.5 206.12L95.76 212L97.66 220Z" fill="#6ee3d2"/>
+<path d="M178.03 179.74L152.19 134.11" fill="none" stroke="#6ee3d2" stroke-width="3.5"/>
+<path d="M148.46 127.54L162.24 137.25L154.02 137.35L149.71 144.35Z" fill="#6ee3d2"/>
+<path d="M235 172.72L248.99 122.18" fill="none" stroke="#6ee3d2" stroke-width="3.5"/>
+<path d="M251.01 114.89L253.88 131.5L248 125.76L240 127.66Z" fill="#6ee3d2"/>
+<path d="M280.26 208.03L325.89 182.19" fill="none" stroke="#6ee3d2" stroke-width="3.5"/>
+<path d="M332.46 178.46L322.75 192.24L322.65 184.02L315.65 179.71Z" fill="#6ee3d2"/>
+<circle cx="269" cy="245" r="4" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="256.37" cy="279.71" r="4" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="224.38" cy="298.18" r="4" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="188" cy="291.77" r="4" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="164.26" cy="263.47" r="4" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="164.26" cy="226.53" r="4" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="188" cy="198.23" r="4" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="224.38" cy="191.82" r="4" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="256.37" cy="210.29" r="4" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="215" cy="245" r="4" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<path d="M215 245L319 245" fill="none" stroke="#eff5ff" stroke-width="2.2"/>
+<text x="291" y="230" fill="#eff5ff" font-size="26" font-weight="500">r</text>
+<circle cx="363" cy="245" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="351.73" cy="301.64" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="319.65" cy="349.65" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="271.64" cy="381.73" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="215" cy="393" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="158.36" cy="381.73" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="110.35" cy="349.65" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="78.27" cy="301.64" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="67" cy="245" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="78.27" cy="188.36" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="110.35" cy="140.35" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="158.36" cy="108.27" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="215" cy="97" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="271.64" cy="108.27" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="319.65" cy="140.35" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="351.73" cy="188.36" r="4" fill="#aebed4" stroke="none" stroke-width="2"/>
+<circle cx="435" cy="134" r="6" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="457" y="142" fill="#eff5ff" font-size="25" font-weight="500" text-anchor="start">Enclosed charge</text>
+<circle cx="435" cy="199" r="6" fill="#aebed4" stroke="none" stroke-width="2"/>
+<text x="457" y="208" fill="#eff5ff" font-size="25" font-weight="500" text-anchor="start">Charge outside</text>
+<path d="M427 266L445 266" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<text x="457" y="273" fill="#eff5ff" font-size="25" font-weight="500" text-anchor="start">Gaussian surface</text>
+<path d="M423 308L703 308" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="563" y="357" fill="#6ee3d2" font-size="29" font-weight="600">Φ = Q(r) / ε₀</text>
+</g>
+</svg>

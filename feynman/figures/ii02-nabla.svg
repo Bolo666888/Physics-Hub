@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="482" viewBox="0 0 760 482" role="img" aria-labelledby="title description">
+<title id="title">Four uses of nabla</title>
+<desc id="description">The gradient turns a scalar into a vector. The divergence of a vector is scalar, its curl is an axial vector, and the Laplacian of a scalar is scalar.</desc>
+<rect x="1" y="1" width="758" height="480" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="45" y="56" fill="#aebed4" font-size="24" font-weight="600" text-anchor="start">Field</text>
+<text x="286" y="56" fill="#aebed4" font-size="24" font-weight="600" text-anchor="start">Operation</text>
+<text x="534" y="56" fill="#aebed4" font-size="24" font-weight="600" text-anchor="start">Result</text>
+<path d="M35 79L725 79" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="45" y="136" fill="#eff5ff" font-size="27" font-weight="500" text-anchor="start">Scalar T</text>
+<path d="M194 126L238.7 126" fill="none" stroke="#aebed4" stroke-width="2.7"/>
+<path d="M245 126L232.3 132L235.6 126L232.3 120Z" fill="#aebed4"/>
+<text x="350" y="126" fill="#6ee3d2" font-size="30" font-weight="640">∇T</text>
+<text x="350" y="158" fill="#aebed4" font-size="23" font-weight="500">Gradient</text>
+<path d="M457 126L501.7 126" fill="none" stroke="#aebed4" stroke-width="2.7"/>
+<path d="M508 126L495.3 132L498.6 126L495.3 120Z" fill="#aebed4"/>
+<text x="534" y="136" fill="#6ee3d2" font-size="26" font-weight="560" text-anchor="start">Vector</text>
+<path d="M35 178L725 178" fill="none" stroke="#202f43" stroke-width="2"/>
+<text x="45" y="234" fill="#eff5ff" font-size="27" font-weight="500" text-anchor="start">Vector A</text>
+<path d="M194 224L238.7 224" fill="none" stroke="#aebed4" stroke-width="2.7"/>
+<path d="M245 224L232.3 230L235.6 224L232.3 218Z" fill="#aebed4"/>
+<text x="350" y="224" fill="#ffb66c" font-size="30" font-weight="640">∇ · A</text>
+<text x="350" y="256" fill="#aebed4" font-size="23" font-weight="500">Divergence</text>
+<path d="M457 224L501.7 224" fill="none" stroke="#aebed4" stroke-width="2.7"/>
+<path d="M508 224L495.3 230L498.6 224L495.3 218Z" fill="#aebed4"/>
+<text x="534" y="234" fill="#ffb66c" font-size="26" font-weight="560" text-anchor="start">Scalar</text>
+<path d="M35 276L725 276" fill="none" stroke="#202f43" stroke-width="2"/>
+<text x="45" y="332" fill="#eff5ff" font-size="27" font-weight="500" text-anchor="start">Vector A</text>
+<path d="M194 322L238.7 322" fill="none" stroke="#aebed4" stroke-width="2.7"/>
+<path d="M245 322L232.3 328L235.6 322L232.3 316Z" fill="#aebed4"/>
+<text x="350" y="322" fill="#b7afff" font-size="30" font-weight="640">∇ × A</text>
+<text x="350" y="354" fill="#aebed4" font-size="23" font-weight="500">Curl</text>
+<path d="M457 322L501.7 322" fill="none" stroke="#aebed4" stroke-width="2.7"/>
+<path d="M508 322L495.3 328L498.6 322L495.3 316Z" fill="#aebed4"/>
+<text x="534" y="332" fill="#b7afff" font-size="26" font-weight="560" text-anchor="start">Axial vector</text>
+<path d="M35 374L725 374" fill="none" stroke="#202f43" stroke-width="2"/>
+<text x="45" y="430" fill="#eff5ff" font-size="27" font-weight="500" text-anchor="start">Scalar T</text>
+<path d="M194 420L238.7 420" fill="none" stroke="#aebed4" stroke-width="2.7"/>
+<path d="M245 420L232.3 426L235.6 420L232.3 414Z" fill="#aebed4"/>
+<text x="350" y="420" fill="#ffb66c" font-size="30" font-weight="640">∇²T</text>
+<text x="350" y="452" fill="#aebed4" font-size="23" font-weight="500">Laplacian</text>
+<path d="M457 420L501.7 420" fill="none" stroke="#aebed4" stroke-width="2.7"/>
+<path d="M508 420L495.3 426L498.6 420L495.3 414Z" fill="#aebed4"/>
+<text x="534" y="430" fill="#ffb66c" font-size="26" font-weight="560" text-anchor="start">Scalar</text>
+</g>
+</svg>

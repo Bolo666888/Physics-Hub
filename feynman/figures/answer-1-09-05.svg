@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="464" viewBox="0 0 720 464" role="img" aria-labelledby="title description">
+<title id="title">A car following a circular track</title>
+<desc id="description">At the top of a circular track the car moves to the right. Acceleration and net force both point down the radius toward the center.</desc>
+<rect x="1" y="1" width="718" height="462" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="45" fill="#eff5ff" font-size="31" text-anchor="middle" font-weight="665">One instant on a circular track</text>
+<circle cx="231" cy="268" r="152" stroke="#40536c" stroke-width="11" fill="none"/>
+<circle cx="231" cy="268" r="152" stroke="#b5c8df" stroke-width="2" stroke-dasharray="9 12" fill="none"/>
+<circle cx="231" cy="268" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="231" y="308" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Center</text>
+<path d="M231 116L231 268" fill="none" stroke="#b5c8df" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M255 116V140H231" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M231 116L467.48 116" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M479 116L461 124.64L464.96 116L461 107.36Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M231 116L231 226.48" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M231 238L222.36 220L231 223.96L239.64 220Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="231" cy="116" r="10" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="515" y="124" fill="#6ee3d2" font-size="30" text-anchor="middle" font-weight="550">v</text>
+<text x="349" y="91" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">20.0 m/s</text>
+<text x="197" y="199" fill="#ffbe78" font-size="24" text-anchor="end" font-weight="550">a, F</text>
+<text x="545" y="219" fill="#ffbe78" font-size="28" text-anchor="middle" font-weight="550">Inward</text>
+<text x="545" y="264" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">a = 5.00 m/s²</text>
+<text x="545" y="307" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">F = 4,500 N</text>
+<text x="545" y="376" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Radius 80.0 m</text>
+</g>
+</svg>

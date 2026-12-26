@@ -1,0 +1,602 @@
+Feynman.add('1-38', 'answers', {
+ "MCQ-01": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>Write the original amplitude as <span class=\"fl-inline\">\\psi=Ae^{i\\phi}</span>. Its phase cancels in <span class=\"fl-inline\">\\psi^*\\psi</span>. Doubling the amplitude before any overall renormalization gives</p><span class=\"fl-display\">|2\\psi|^2=(2\\psi)^*(2\\psi)=4A^2.</span>",
+  "other": {
+   "A": "<p>Two is the multiplier for the field amplitude. The complex conjugate also acquires that factor.</p>",
+   "B": "<p>Halving the density would require a reduction of the amplitude magnitude to <span class=\"fl-inline\">A/\\sqrt2</span>.</p>",
+   "C": "<p>A factor of eight would come from cubing the multiplier. The probability density contains two factors.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "D",
+  "page": 3,
+  "why": "<p>For <span class=\"fl-inline\">\\psi=Ae^{i\\mathbf k\\cdot\\mathbf r}</span> the exponent changes with position while <span class=\"fl-inline\">|\\psi|^2=|A|^2</span> everywhere. This ideal momentum eigenstate has <span class=\"fl-inline\">\\mathbf p=\\hbar\\mathbf k</span>. In unbounded space it is a limiting description of a wide packet, since a nonzero constant density cannot integrate to one.</p>",
+  "other": {
+   "A": "<p>A wavelength is the distance for the phase to repeat. The wave continues through many such intervals.</p>",
+   "B": "<p>The wave vector may be nonzero, and changing frames can also change the momentum.</p>",
+   "C": "<p>The real part of a plane wave oscillates. Its absolute square is nonnegative and constant.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>One wavelength corresponds to <span class=\"fl-inline\">2\\pi</span> radians, so <span class=\"fl-inline\">k=2\\pi/\\lambda</span>. Combining this with <span class=\"fl-inline\">p=h/\\lambda</span> fixes the constant of proportionality, and the momentum points along the wave vector.</p><span class=\"fl-display\">\\mathbf p=\\frac{h}{2\\pi}\\mathbf k=\\hbar\\mathbf k.</span>",
+  "other": {
+   "A": "<p>Multiplying by <span class=\"fl-inline\">h</span> works for spatial frequency in cycles per length. A wave number in radians per length is larger by <span class=\"fl-inline\">2\\pi</span>.</p>",
+   "C": "<p>Momentum times length has units of action. This expression would give inverse action for that product.</p>",
+   "D": "<p>The product <span class=\"fl-inline\">\\hbar\\omega</span> gives energy. Momentum is a vector and requires the spatial wave vector.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>The phase difference of two components changes by <span class=\"fl-inline\">(k_2-k_1)x</span> over distance <span class=\"fl-inline\">x</span>. A range of wave numbers lets the terms reinforce near the packet center and cancel elsewhere. A single wave number gives no spatial change in magnitude.</p>",
+  "other": {
+   "A": "<p>The preparation sets the wave-number spread. The value of <span class=\"fl-inline\">\\hbar</span> stays fixed.</p>",
+   "B": "<p>A single wave number describes a perfectly good ideal momentum eigenstate, but its density is uniform.</p>",
+   "C": "<p>Superposition predicts a distribution of momentum outcomes without assigning simultaneous definite classical values.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "C",
+  "page": 5,
+  "why": "<p>The two routes end in the same complete state, so add the amplitudes and take the squared magnitude of the result.</p><span class=\"fl-display\">P=|a+(-a)|^2=0.</span><p>Each route could produce counts alone. The relative phase <span class=\"fl-inline\">\\pi</span> cancels them at this outcome when both are open.</p>",
+  "other": {
+   "A": "<p>Adding the two route probabilities would apply if distinguishable records removed the interference term.</p>",
+   "B": "<p>Four times the single-route probability requires equal amplitudes in phase.</p>",
+   "D": "<p>This is the weight for one route alone. The other amplitude is equally large here.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "B",
+  "page": 6,
+  "why": "<p>For a uniformly illuminated slit of width <span class=\"fl-inline\">B</span> the first diffraction minimum satisfies <span class=\"fl-inline\">B\\sin\\theta=\\lambda</span>. In the small-angle regime the central peak has angular width about <span class=\"fl-inline\">2\\lambda/B</span>. Halving the slit width doubles this spread and increases the range of transverse momenta.</p>",
+  "other": {
+   "A": "<p>Narrowing the position interval increases the angle needed for a wavelength of path difference across it.</p>",
+   "C": "<p>The width depends on the ratio <span class=\"fl-inline\">\\lambda/B</span>. Holding the wavelength fixed leaves the aperture dependence.</p>",
+   "D": "<p>A narrower opening can reduce transmitted power, but the angular distribution of the transmitted wave still has finite width.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>The commutator <span class=\"fl-inline\">[x,p_x]=i\\hbar</span> sets a lower bound on the product of the two standard deviations in a prepared state.</p><span class=\"fl-display\">\\Delta x\\,\\Delta p_x\\ge\\frac{\\hbar}{2}.</span><p>A minimum-uncertainty Gaussian attains equality. Other states can have larger products.</p>",
+  "other": {
+   "A": "<p>Both spreads cannot be finite with one exactly zero in a normalizable free-space state.</p>",
+   "B": "<p>This would make <span class=\"fl-inline\">\\hbar/2</span> an upper limit and exclude states with large spreads in both variables.</p>",
+   "C": "<p>A length and a momentum have different dimensions. Their product has units of action.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>For a train of length <span class=\"fl-inline\">L</span>, a wave-number mismatch <span class=\"fl-inline\">\\delta k</span> produces a phase drift <span class=\"fl-inline\">\\delta k L</span>. Doubling <span class=\"fl-inline\">L</span> halves the mismatch needed for the same drift. For example, a rectangular train has its first spectral zero at <span class=\"fl-inline\">|\\delta k|=2\\pi/L</span>.</p>",
+  "other": {
+   "B": "<p>A longer observation resolves more closely spaced wave numbers, which narrows the peak.</p>",
+   "C": "<p>Squaring the amplitude to get intensity leaves the locations of spectral zeros unchanged.</p>",
+   "D": "<p>The central wave number can stay fixed while the envelope length changes the width around it.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>Prepare many identical packets. Measure position on one set and momentum on another. Their standard deviations obey <span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span> even though no particle undergoes both measurements. A detector can also disturb a state, which is a separate physical effect.</p>",
+  "other": {
+   "B": "<p>Removing calibration errors still leaves the spread of outcomes for a fixed quantum state.</p>",
+   "C": "<p>Perfect resolution cannot turn a finite packet into a state with sharp position and momentum together.</p>",
+   "D": "<p>Momentum transfer depends on physical interactions. A stored record has the same effect before anyone reads it.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "D",
+  "page": 8,
+  "why": "<p>The inequality gives a floor for momentum spread at each specified position spread.</p><span class=\"fl-display\">(\\Delta p_x)_{\\min}=\\frac{\\hbar}{2\\Delta x}.</span><p>Halving <span class=\"fl-inline\">\\Delta x</span> doubles this floor. Two arbitrary packets can both lie above their respective bounds, so their actual momentum widths need not follow the same ratio.</p>",
+  "other": {
+   "A": "<p>The product of two widths that both shrink in proportion would eventually fall below the required minimum.</p>",
+   "B": "<p>A finite position spread requires a strictly positive lower bound on momentum spread.</p>",
+   "C": "<p>Charge does not enter the position–momentum commutator. The relevant constant is <span class=\"fl-inline\">\\hbar</span>.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "B",
+  "page": 9,
+  "why": "<p>For two rays reflected by adjacent planes, each extra path segment is the projection of the spacing <span class=\"fl-inline\">d</span> along the ray. Measuring <span class=\"fl-inline\">\\theta</span> up from the plane gives <span class=\"fl-inline\">d\\sin\\theta</span> on each leg and</p><span class=\"fl-display\">2d\\sin\\theta=n\\lambda.</span><p>The angle between incident and diffracted propagation directions is <span class=\"fl-inline\">2\\theta</span>.</p>",
+  "other": {
+   "A": "<p>An angle <span class=\"fl-inline\">\\alpha</span> measured from the normal would give <span class=\"fl-inline\">2d\\cos\\alpha</span> for the path difference.</p>",
+   "C": "<p>The angle between beams is twice the glancing angle in this geometry.</p>",
+   "D": "<p>Tilting the apparatus changes its relation to the vertical while leaving the ray-to-plane angle fixed if beam and crystal rotate together.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Before using the inverse sine, check whether the path difference can reach the desired number of wavelengths. Its maximum is <span class=\"fl-inline\">2d</span>, so <span class=\"fl-inline\">n\\lambda&gt;2d</span> excludes that order for the given spacing at every angle.</p>",
+  "other": {
+   "A": "<p>A glancing angle of <span class=\"fl-inline\">90^\\circ</span> gives a ratio exactly equal to one.</p>",
+   "B": "<p>Both the wavelength and the spacing are positive. The inequality limits the order.</p>",
+   "D": "<p>Tilting a fixed crystal changes the path projection, without changing its lattice spacing.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Translating from one cell to the next by <span class=\"fl-inline\">\\mathbf R</span> changes the scattering phase by <span class=\"fl-inline\">\\mathbf q\\cdot\\mathbf R</span>, with <span class=\"fl-inline\">\\mathbf q</span> the change in wave vector. Constructive addition across cells requires</p><span class=\"fl-display\">\\mathbf q\\cdot\\mathbf R=2\\pi m</span><p>for each lattice translation, with <span class=\"fl-inline\">m</span> an integer. This selects the possible spot positions. The contents of each cell can suppress some of them.</p>",
+  "other": {
+   "A": "<p>Detector brightness controls how faint a spot can be seen. It cannot impose a periodic set of phase conditions.</p>",
+   "B": "<p>More unit cells can sharpen peaks. Samples of equal mass can still have different spacings and diffraction patterns.</p>",
+   "C": "<p>Neutral particles can also show the diffraction pattern of a periodic lattice.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "B",
+  "page": 11,
+  "why": "<p>At an allowed scattering vector <span class=\"fl-inline\">\\mathbf q</span> the cells add in phase. The amplitudes from different sites <span class=\"fl-inline\">\\mathbf r_j</span> within one cell must still be combined.</p><span class=\"fl-display\">F(\\mathbf q)=\\sum_j f_j e^{i\\mathbf q\\cdot\\mathbf r_j}.</span><p>In the single-scattering approximation the intensity after geometric corrections is proportional to <span class=\"fl-inline\">|F|^2</span>. Both site positions and scattering strengths matter.</p>",
+  "other": {
+   "A": "<p>An order label alone gives no atom positions or scattering strengths for the sum.</p>",
+   "C": "<p>Wavelength sets part of the geometry. Changing the arrangement within a cell can change the intensity at the same wavelength.</p>",
+   "D": "<p>Visible color depends on optical response and does not specify the phases of the diffracted waves.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "D",
+  "page": 11,
+  "why": "<p>Suppose two sites contribute equal amplitudes with relative phase <span class=\"fl-inline\">\\pi</span>. Even at a Bragg angle the unit-cell sum is</p><span class=\"fl-display\">F=f+fe^{i\\pi}=0.</span><p>Repeating the cell reinforces that zero. A missing reflection can therefore give information about the positions of the scatterers.</p>",
+  "other": {
+   "A": "<p>Complex amplitudes with opposite phase cancel exactly when they have equal magnitudes.</p>",
+   "B": "<p>Both electrons and neutrons can satisfy the Bragg condition at appropriate wavelengths.</p>",
+   "C": "<p>Finite scattering strengths are sufficient for cancellation. No singular density is required.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "B",
+  "page": 12,
+  "why": "<p>A neutron of momentum <span class=\"fl-inline\">p</span> has wavelength <span class=\"fl-inline\">h/p</span> and can scatter elastically from nuclei. A beam with sufficient coherence and <span class=\"fl-inline\">\\lambda</span> comparable to the plane spacing can produce sharp angular maxima satisfying Bragg’s law, just as suitable electron or x-ray beams can.</p>",
+  "other": {
+   "A": "<p>Visible wavelengths are ordinarily much larger than atomic spacings. Waves at other wavelengths also diffract.</p>",
+   "C": "<p>Neutrons have no net charge, yet interactions with nuclei supply scattering amplitudes.</p>",
+   "D": "<p>A model with only independent classical trajectories lacks the relative phases needed for this interference pattern.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "D",
+  "page": 12,
+  "why": "<p>The largest path difference between neighboring planes is <span class=\"fl-inline\">2d</span>. If <span class=\"fl-inline\">\\lambda&gt;2d</span>, that is less than one wavelength. All nonzero orders are excluded even though a transmitted forward beam may remain.</p>",
+  "other": {
+   "A": "<p>For photons, momentum <span class=\"fl-inline\">h/\\lambda</span> decreases as wavelength grows.</p>",
+   "B": "<p>The same lattice is present when the illumination wavelength changes.</p>",
+   "C": "<p>The geometric restriction holds even in the absence of absorption.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 13,
+  "why": "<p>In a simple cubic crystal a cube of side <span class=\"fl-inline\">a</span> can serve as a unit cell. Translating it by multiples of <span class=\"fl-inline\">a</span> along the three axes fills space. The lattice describes translations, the unit cell specifies a repeating region and the basis describes the atomic motif attached to a lattice point.</p>",
+  "other": {
+   "B": "<p>Arbitrary distant planes need not bound a region that tiles space by translations.</p>",
+   "C": "<p>A specimen typically contains many unit cells and can change shape without changing the cell.</p>",
+   "D": "<p>A unit cell accounts for the atoms in its region, with boundary sites shared between neighboring cells.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>Confinement to a radius of order <span class=\"fl-inline\">a</span> gives a momentum scale <span class=\"fl-inline\">p\\sim\\hbar/a</span>. Use the square of that momentum in the nonrelativistic energy.</p><span class=\"fl-display\">K\\sim\\frac{\\hbar^2}{2m_e a^2}.</span><p>A trial radius half as large costs about four times the kinetic energy.</p>",
+  "other": {
+   "A": "<p>The attractive potential is negative. The kinetic term measures a squared momentum divided by twice the electron mass and is positive for a localized state.</p>",
+   "B": "<p>This is the dependence of the momentum scale. The energy involves its square.</p>",
+   "D": "<p>This would make the localization cost smaller in a tighter space, reversing the effect of confinement.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 14,
+  "why": "<p>With zero energy at infinite separation, the electrostatic energy at distance <span class=\"fl-inline\">a</span> is proportional to the product of the charges.</p><span class=\"fl-display\">U(a)=\\frac{(+e)(-e)}{4\\pi\\epsilon_0 a}.</span><p>At half the separation the potential energy is twice as negative.</p>",
+  "other": {
+   "A": "<p>Equal-sign charges have a positive product. The proton and electron have opposite signs.</p>",
+   "B": "<p>The Coulomb force varies as inverse distance squared. Integrating it to obtain energy removes one inverse power.</p>",
+   "D": "<p>The work needed to separate the charges depends on how far apart they begin.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Write the estimated energy as <span class=\"fl-inline\">E(a)=A/a^2-B/a</span> with positive <span class=\"fl-inline\">A</span> and <span class=\"fl-inline\">B</span>. At small <span class=\"fl-inline\">a</span> the kinetic term drives the energy upward. At large <span class=\"fl-inline\">a</span> the energy approaches zero from below. The balance occurs where</p><span class=\"fl-display\">\\frac{dE}{da}=\\frac{Ba-2A}{a^3}=0.</span><p>The derivative changes from negative to positive at <span class=\"fl-inline\">a=2A/B</span>, giving a minimum.</p>",
+  "other": {
+   "B": "<p>Two constants would give no preferred radius at all.</p>",
+   "C": "<p>Comparing energies of trial states uses a fixed energy function. The system does not have to lose energy at the minimum.</p>",
+   "D": "<p>Both gravity and electrostatic attraction pull these particles together. The opposing energy cost comes from localization.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>Taking the separated particles at rest as the zero of internal energy, the threshold energy supplied is</p><span class=\"fl-display\">\\Delta E=0-(-13.6\\,\\mathrm{eV})=13.6\\,\\mathrm{eV}.</span><p>This is the ideal ionization energy in the model. Additional energy can appear as kinetic energy of the separated particles.</p>",
+  "other": {
+   "A": "<p>The internal energy is measured relative to separated constituents. Their rest energies remain much larger and positive.</p>",
+   "B": "<p>A stationary ground state has no lower hydrogen state available for continuous radiative decay.</p>",
+   "D": "<p>The attractive potential energy is negative enough to outweigh the positive kinetic energy.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "A",
+  "page": 16,
+  "why": "<p>A given one-electron spatial orbital accommodates at most two electrons with opposite spins. Filling many distinct states requires higher momentum components. Compressing the available volume pushes these occupied energies upward and contributes to the resistance of matter to compression.</p>",
+  "other": {
+   "B": "<p>Electron spin controls the number of states available per spatial orbital. Removing it would change that counting.</p>",
+   "C": "<p>Unrestricted occupation of one state would remove the energy cost associated with filling higher states.</p>",
+   "D": "<p>Gravity is much too weak at atomic scales to account for the structure of ordinary matter.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "C",
+  "page": 16,
+  "why": "<p>Minimize the estimate <span class=\"fl-inline\">E(a)=\\hbar^2/(2m_e a^2)-e^2/(4\\pi\\epsilon_0 a)</span>. Set the derivative to zero. Use <span class=\"fl-inline\">\\hbar=h/(2\\pi)</span> with the tabulated <span class=\"fl-inline\">h</span> to keep extra digits in this squared factor. The atomic length scale is</p><span class=\"fl-display\">a_0=\\frac{4\\pi\\epsilon_0\\hbar^2}{m_e e^2}</span><span class=\"fl-display\">\\simeq5.29\\times10^{-11}\\,\\mathrm m.</span><p>This is <span class=\"fl-inline\">0.0529\\,\\mathrm{nm}</span>, a fraction of a nanometer.</p>",
+  "other": {
+   "A": "<p>This is several millimeters. An ordinary atom is about eight orders of magnitude smaller.</p>",
+   "B": "<p>This is eight orders of magnitude below the electronic length scale and much smaller than a proton.</p>",
+   "D": "<p>The positive exponent gives a distance comparable to planetary orbital dimensions.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>The estimate substitutes <span class=\"fl-inline\">p\\sim\\hbar/a</span> and <span class=\"fl-inline\">r\\sim a</span>. To obtain the coefficients from a wave function one would need a normalized state and the expectations of <span class=\"fl-inline\">p^2</span> and <span class=\"fl-inline\">1/r</span>. Different choices of shape can give different coefficients while preserving the same powers of <span class=\"fl-inline\">a</span>.</p>",
+  "other": {
+   "A": "<p>Minimizing the energy expectation of a trial state is a valid variational method. The issue here is how the expectation was estimated.</p>",
+   "C": "<p>The constant <span class=\"fl-inline\">\\hbar</span> is known. The relation between a vaguely specified size and a precise statistical width is the approximation.</p>",
+   "D": "<p>The attractive Coulomb term is essential. With the kinetic term alone the estimate would favor infinitely large <span class=\"fl-inline\">a</span>.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>A bound atomic wave function must remain well behaved near the nucleus and be normalizable at large distance. Only selected energies satisfy both conditions. In a stationary state the spatial probability density stays fixed while the amplitude acquires a phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>.</p>",
+  "other": {
+   "B": "<p>A stationary energy eigenstate yields one energy on measurement. A uniform probability over all real energies could not be normalized.</p>",
+   "C": "<p>The density is time independent because the time-dependent phase cancels in the absolute square.</p>",
+   "D": "<p>An energy eigenvalue does not specify a particle orbit. The position can have a broad distribution.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "C",
+  "page": 18,
+  "why": "<p>For emission, the initial atomic energy supplies both the final atomic energy and the energy of the photon. Ignoring recoil,</p><span class=\"fl-display\">E_i=E_f+\\hbar\\omega,\\qquad \\omega=\\frac{E_i-E_f}{\\hbar}.</span><p>The numerator is positive for a downward transition.</p>",
+  "other": {
+   "A": "<p>This subtraction gives the negative energy change of the atom divided by <span class=\"fl-inline\">\\hbar</span>.</p>",
+   "B": "<p>The sum depends on the chosen energy zero. Also, dividing an energy gap by <span class=\"fl-inline\">h</span> gives cycles per second.</p>",
+   "D": "<p>The product divided by <span class=\"fl-inline\">\\hbar</span> still carries an extra factor of energy.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>Add a constant <span class=\"fl-inline\">C</span> to both level energies. The energy released in a transition becomes</p><span class=\"fl-display\">(E_i+C)-(E_f+C)=E_i-E_f.</span><p>Energy conservation therefore predicts the same photon frequency for either choice of zero, with the same recoil correction if included.</p>",
+  "other": {
+   "B": "<p>A reference such as the ionization threshold lets us quote individual level energies consistently.</p>",
+   "C": "<p>A photon of nonzero frequency has energy <span class=\"fl-inline\">h\\nu</span>.</p>",
+   "D": "<p>At least two atomic states are needed for a line between bound levels. Different atoms have different sets of gaps.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "D",
+  "page": 20,
+  "why": "<p>Take three levels in descending order <span class=\"fl-inline\">E_3&gt;E_2&gt;E_1</span>. The intermediate level cancels when its two gaps are added.</p><span class=\"fl-display\">h\\nu_{32}+h\\nu_{21}=E_3-E_1=h\\nu_{31}.</span><p>For a common set of levels this predicts candidate frequencies, whether or not the direct line is intense enough to observe.</p>",
+  "other": {
+   "A": "<p>The two smaller gaps may be unequal. Only their sum is fixed by the outer levels.</p>",
+   "B": "<p>A frequency relation contains no transition matrix element and cannot predict equal intensities.</p>",
+   "C": "<p>A combination relation is useful precisely because several lines can share energy levels.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>Matching a photon energy to a gap fixes the possible frequency. For an electric dipole process the strength also depends on the square of the transition amplitude <span class=\"fl-inline\">\\langle f|\\mathbf d\\cdot\\boldsymbol\\epsilon|i\\rangle</span>. A symmetry can make this vanish even for a positive gap.</p>",
+  "other": {
+   "A": "<p>A missing line is compatible with exact energy conservation. The coupling can forbid a transition at the required energy.</p>",
+   "C": "<p>The initial and final levels can both be measured through other transitions.</p>",
+   "D": "<p>A positive real gap gives a real frequency. It does not guarantee a nonzero emission probability.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>Set the energy of a separated ion and electron at rest to zero. An electron escaping to infinity can carry kinetic energy <span class=\"fl-inline\">p^2/(2m_e)</span> with continuously variable momentum. These scattering states form the continuum above the threshold.</p>",
+  "other": {
+   "A": "<p>The boundary condition of spatial confinement no longer applies to the outgoing electron.</p>",
+   "C": "<p>Vanishing asymptotic kinetic energy describes the threshold itself. Extra supplied energy can increase the outgoing speed.</p>",
+   "D": "<p>With this energy reference the continuum lies at and above zero.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 21,
+  "why": "<p>With atomic energy defined to include recoil, total energy before and after emission is the same. Hence</p><span class=\"fl-display\">\\Delta E_{\\rm atom}+E_\\gamma=0,</span><p>so the atom’s total energy changes by <span class=\"fl-inline\">-3.0\\,\\mathrm{eV}</span>. The photon carries the missing energy.</p>",
+  "other": {
+   "A": "<p>A positive change of this size would describe energy entering the atom during absorption.</p>",
+   "B": "<p>The total for atom plus radiation is constant. The atom alone supplies the emitted energy.</p>",
+   "D": "<p>The photon and the atomic energy loss describe one transfer. Counting both as losses doubles it.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "C",
+  "page": 22,
+  "why": "<p>For example, a wave confined by two nodes a distance <span class=\"fl-inline\">L</span> apart can fit <span class=\"fl-inline\">n</span> half-wavelengths, so <span class=\"fl-inline\">k_n=n\\pi/L</span>. For a nonrelativistic particle in an infinite well,</p><span class=\"fl-display\">E_n=\\frac{\\hbar^2 k_n^2}{2m}.</span><p>The boundary conditions permit a sequence of modes, and <span class=\"fl-inline\">E_n=\\hbar\\omega_n</span> links each temporal phase frequency to an energy.</p>",
+  "other": {
+   "A": "<p>A vibrating string supports many harmonics. The restriction is to a discrete set.</p>",
+   "B": "<p>Standing waves arise from superposition and are evidence of wave behavior under confinement.</p>",
+   "D": "<p>The relation between energy and angular frequency is what makes this mode analogy useful.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "A",
+  "page": 23,
+  "why": "<p>A theory can specify an intermediate quantity through observable consequences. For instance, evolve a proposed wave function through a pair of slits and calculate the probability in each detector bin. Repeated measurements can test the predicted positions and contrasts of the fringes.</p>",
+  "other": {
+   "B": "<p>A quantity can be inferred from many measurements or tested through its consequences without a single direct reading.</p>",
+   "C": "<p>A wave function can be complex and supplies amplitudes for outcomes. A visible fluid would imply additional material properties.</p>",
+   "D": "<p>Changing relative phases can move an interference maximum to a minimum.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 23,
+  "why": "<p>If a preparation predicts probability <span class=\"fl-inline\">p</span> for a specified outcome, then <span class=\"fl-inline\">N</span> independent trials give an expected count <span class=\"fl-inline\">Np</span>. The standard deviation is</p><span class=\"fl-display\">\\sigma_N=\\sqrt{Np(1-p)}.</span><p>For <span class=\"fl-inline\">p=0.25</span> and <span class=\"fl-inline\">N=400</span>, one expects <span class=\"fl-inline\">100</span> counts with a spread of about <span class=\"fl-inline\">8.7</span>. These numbers can be checked experimentally.</p>",
+  "other": {
+   "A": "<p>Both the mean count and the fluctuations are quantitative predictions.</p>",
+   "C": "<p>A counter can store the outcomes without a person present.</p>",
+   "D": "<p>Conservation laws restrict which final states are possible, even when several allowed outcomes have nonzero probability.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "A",
+  "page": 24,
+  "why": "<p>In <span class=\"fl-inline\">\\Delta x\\,\\Delta p_x\\ge\\hbar/2</span> the two widths refer to measured distributions for a specified state. Ordinary indecision supplies neither a pair of such observables nor a prediction for their statistics.</p>",
+  "other": {
+   "B": "<p>The slit width and far-field distribution provide concrete preparation and measurement scales.</p>",
+   "C": "<p>A spectrum gives measurable frequencies and widths against which a model can be tested.</p>",
+   "D": "<p>Comparing packet spreads with relevant distances and momenta is a physical way to assess trajectory accuracy.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "B",
+  "page": 24,
+  "why": "<p>A narrow packet in a slowly varying force field can follow the classical trajectory over the observation time. Large action compared with <span class=\"fl-inline\">\\hbar</span> can put interference features below the detector’s resolution. Environmental records can also suppress interference between separated paths.</p>",
+  "other": {
+   "A": "<p>A small relative spread can be experimentally negligible while still satisfying the quantum bound.</p>",
+   "C": "<p>Mass changes the wavelength at a given speed. Planck’s constant stays the same.</p>",
+   "D": "<p>The amplitudes continue to evolve even when the recorded trajectory is well approximated by classical mechanics.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 25,
+  "why": "<p>An energy eigenstate satisfies <span class=\"fl-inline\">H\\psi=E\\psi</span>. Acting twice gives <span class=\"fl-inline\">H^2\\psi=E^2\\psi</span>, so the energy variance vanishes.</p><span class=\"fl-display\">(\\Delta H)^2=\\langle H^2\\rangle-\\langle H\\rangle^2=0.</span><p>The same state can still have a nonzero position spread.</p>",
+  "other": {
+   "B": "<p>A finite position width and momentum width must have product at least <span class=\"fl-inline\">\\hbar/2</span>.</p>",
+   "C": "<p>The eigenvalue equation for <span class=\"fl-inline\">H</span> alone gives no common eigenstate for all other observables.</p>",
+   "D": "<p>A stationary state can be specified without any orbital phase along a classical path.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "A",
+  "page": 26,
+  "why": "<p>Probabilities of mutually exclusive detector regions add. Covering the entire allowed domain with those regions and shrinking the bin size gives</p><span class=\"fl-display\">\\int |\\psi(\\mathbf r,t)|^2\\,d^3r=1.</span><p>The integrand is a density, so the factor of volume is essential.</p>",
+  "other": {
+   "B": "<p>The integrated probability is dimensionless. A momentum value also requires a physical unit.</p>",
+   "C": "<p>Distinct phase profiles can have identical density and normalization.</p>",
+   "D": "<p>States of different energies can all be normalized to the same total probability.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 26,
+  "why": "<p>A global phase multiplies every outcome amplitude by the same unit complex number. In any measurement basis,</p><span class=\"fl-display\">|e^{i\\phi}a_j|^2=e^{-i\\phi}e^{i\\phi}|a_j|^2=|a_j|^2.</span><p>All relative phases between alternatives are preserved, so interference patterns are also unchanged.</p>",
+  "other": {
+   "A": "<p>The complex exponential has magnitude one for any real phase angle.</p>",
+   "B": "<p>Multiplication by a common phase cannot alter the charge associated with a state.</p>",
+   "D": "<p>Integrating the unchanged probability density still gives one.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "C",
+  "page": 27,
+  "why": "<p>For coherent alternatives write <span class=\"fl-inline\">a_j=A_j e^{i\\phi_j}</span>. Expanding the absolute square gives</p><span class=\"fl-display\">|a_1+a_2|^2=A_1^2+A_2^2</span><span class=\"fl-display\">\\qquad{}+2A_1A_2\\cos(\\phi_1-\\phi_2).</span><p>The relative phase controls whether the extra term raises or lowers the probability at this detector.</p>",
+  "other": {
+   "A": "<p>Matching the final state permits interference. It does not determine which phase is accumulated on either path.</p>",
+   "B": "<p>A consistent change of units leaves the phase difference in radians unchanged.</p>",
+   "D": "<p>Separate probabilities contain no phase information and cannot reproduce the cross term.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "A",
+  "page": 27,
+  "why": "<p>Each electron gives a single localized record. Repeating the preparation samples the density <span class=\"fl-inline\">|\\psi_1+\\psi_2|^2</span>, so a histogram of many records can resolve fringes even when only one electron is in flight at a time.</p>",
+  "other": {
+   "B": "<p>A permanently distributed charge would fail to account for the localized deposition of a whole electron charge in each ideal event.</p>",
+   "C": "<p>In the dilute limit the alternatives for one electron interfere even when successive electrons are well separated in time.</p>",
+   "D": "<p>A probability distribution may have peaks and zeros. They are predicted by the phase-dependent amplitude sum.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "B",
+  "page": 28,
+  "why": "<p>For a pulse of duration <span class=\"fl-inline\">T</span>, two frequencies separated by <span class=\"fl-inline\">\\Delta f</span> slip by <span class=\"fl-inline\">\\Delta f T</span> cycles across the pulse. Shorten the pulse and a larger frequency separation is needed for the same phase slip. Rescaling a fixed envelope gives <span class=\"fl-inline\">\\Delta f\\propto1/T</span>.</p>",
+  "other": {
+   "A": "<p>Frequency counts cycles per unit time. The envelope duration tells how long those cycles persist.</p>",
+   "C": "<p>A short pulse can carry finite energy. Its duration restricts how sharply frequency can be specified.</p>",
+   "D": "<p>The bandwidth follows from the Fourier transform of the pulse before any detector response is included.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "A",
+  "page": 29,
+  "why": "<p>Consider an excited population decaying as <span class=\"fl-inline\">e^{-t/\\tau}</span>. The corresponding amplitude decays as <span class=\"fl-inline\">e^{-t/(2\\tau)}</span>. Its Fourier intensity is proportional to</p><span class=\"fl-display\">\\frac{1}{(\\omega-\\omega_0)^2+(1/2\\tau)^2}.</span><p>The full width at half maximum is <span class=\"fl-inline\">1/\\tau</span> in angular frequency, giving <span class=\"fl-inline\">\\Delta E=\\hbar/\\tau</span> for this line and width convention.</p>",
+  "other": {
+   "B": "<p>A lifetime and a full spectral width have different definitions from the standard deviations of two canonical observables.</p>",
+   "C": "<p>The distribution of transition energies is compatible with conservation for the full system.</p>",
+   "D": "<p>Here time labels the evolution and the lifetime characterizes the decay. This argument requires no time operator.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "D",
+  "page": 29,
+  "why": "<p>At the original wavelength the neutron momentum is <span class=\"fl-inline\">p=h/\\lambda</span>. After the wavelength doubles,</p><span class=\"fl-display\">p'=\\frac{h}{2\\lambda}=\\frac p2.</span><p>For comparison the nonrelativistic kinetic energy <span class=\"fl-inline\">p^2/(2m)</span> falls to a quarter.</p>",
+  "other": {
+   "A": "<p>A larger wavelength means a smaller wave number and hence a smaller momentum.</p>",
+   "B": "<p>A square enters the kinetic energy, while momentum itself scales inversely with wavelength.</p>",
+   "C": "<p>A fixed neutron mass still allows the speed and momentum to change.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "D",
+  "page": 30,
+  "why": "<p>At fixed lattice spacing, first-order peaks obey <span class=\"fl-inline\">\\sin\\theta=\\lambda/(2d)</span>. Changing neutron speed changes <span class=\"fl-inline\">\\lambda=h/(mv)</span> and shifts the peaks by a predictable amount. This angular pattern tests phase interference even if every neutron is counted separately.</p>",
+  "other": {
+   "A": "<p>Zero net charge tells us about electric coupling and gives no test of spatial phase.</p>",
+   "B": "<p>Both classical and quantum objects can have mass.</p>",
+   "C": "<p>Localized counts by themselves also occur for classical projectiles. The distribution across angles provides the additional evidence.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 31,
+  "why": "<p>In the hydrogen estimate the kinetic cost is <span class=\"fl-inline\">A/a^2</span> and the attractive potential is <span class=\"fl-inline\">-B/a</span>. Replacing <span class=\"fl-inline\">a</span> by <span class=\"fl-inline\">a/2</span> gives</p><span class=\"fl-display\">K'=4K,\\qquad U'=2U.</span><p>The potential becomes more negative. The kinetic cost grows faster under repeated compression.</p>",
+  "other": {
+   "A": "<p>Only the inverse-first-power contribution doubles. The kinetic term depends on inverse radius squared.</p>",
+   "B": "<p>A tighter packet raises the kinetic energy, and the Coulomb potential has only one inverse power of radius.</p>",
+   "D": "<p>Both terms depend on the assumed size of the electron distribution.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 31,
+  "why": "<p>The two gaps share level 1. Its energy cancels when the downward transition energies are added.</p><span class=\"fl-display\">h f_{30}=(E_3-E_1)+(E_1-E_0).</span><p>Thus <span class=\"fl-inline\">f_{30}=f_{31}+f_{10}=5+2=7</span> in the given units, regardless of whether a direct transition is strong enough to see.</p>",
+  "other": {
+   "A": "<p>Subtracting these adjacent gaps would count the shared intermediate energy twice with the same sign.</p>",
+   "C": "<p>Multiplying the frequencies would give squared frequency units. The gaps combine by addition.</p>",
+   "D": "<p>The common intermediate level gives exactly the relation needed to eliminate its unknown absolute energy.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 32,
+  "why": "<p>A double slit gives a useful test. Localized detection events are easy to describe in particle language. Predicting the distribution of those events requires interference between path amplitudes. The rule <span class=\"fl-inline\">P=|a_1+a_2|^2</span> accounts for both observations in the coherent case.</p>",
+  "other": {
+   "A": "<p>An ordinary mixture of definite classical routes misses the phase-dependent minima in the count distribution.</p>",
+   "C": "<p>A classical mechanical wave alone does not explain why an ideal electron detector records individual quanta of charge.</p>",
+   "D": "<p>Adding classical route probabilities and coherent amplitudes for the same pair of alternatives would give conflicting predictions.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 32,
+  "why": "<p>For independent repetitions with fixed outcome probability <span class=\"fl-inline\">p</span>, the observed fraction has standard deviation</p><span class=\"fl-display\">\\sigma_{\\hat p}=\\sqrt{\\frac{p(1-p)}{N}}.</span><p>Increasing the sample size by a factor of four halves this sampling uncertainty. Persistent deviations larger than the expected fluctuations invite a test of the preparation, apparatus and prediction.</p>",
+  "other": {
+   "A": "<p>Repetition sharpens an estimate of the distribution. Individual results can continue to vary.</p>",
+   "B": "<p>The same quantum constants enter every trial, however many trials are collected.</p>",
+   "C": "<p>Detector settings and efficiency still affect measured frequencies and must be kept under control.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 33,
+  "why": "<p><b>(a)</b> Both routes reach the same pixel with no distinguishable record. Their amplitude is <span class=\"fl-inline\">A=a(1+e^{i\\phi})</span>. Multiply by the complex conjugate for the unnormalized weight.</p><span class=\"fl-display\">W=|a|^2(1+e^{i\\phi})(1+e^{-i\\phi})</span><span class=\"fl-display\">=2|a|^2(1+\\cos\\phi)</span><span class=\"fl-display\">=4|a|^2\\cos^2(\\phi/2).</span><p><b>(b)</b> For <span class=\"fl-inline\">\\phi=0</span> the amplitudes point together and <span class=\"fl-inline\">W=4|a|^2</span>. For <span class=\"fl-inline\">\\phi=\\pi</span> they point in opposite directions and <span class=\"fl-inline\">W=0</span>. These are weights at a single pixel, so their absolute scale still depends on normalization.</p><p><b>(c)</b> If mutually orthogonal marker states <span class=\"fl-inline\">D_1,D_2</span> record the alternatives, their inner product vanishes. Summing over the unobserved marker eliminates the interference term, leaving <span class=\"fl-inline\">W=|a|^2+|a|^2=2|a|^2</span> at every phase.</p><p><b>(d)</b> Change one optical path by <span class=\"fl-inline\">\\Delta L</span> to scan <span class=\"fl-inline\">\\phi</span> by <span class=\"fl-inline\">2\\pi\\Delta L/\\lambda</span> and record counts at fixed exposure. If transmission through the two routes is unequal, the minimum becomes <span class=\"fl-inline\">(|a_1|-|a_2|)^2</span> and need not reach zero.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Add the complex amplitudes. Include the conjugate in the square. Obtain the phase-dependent weight including the cross term.</li><li><b>Part (b), 3 points.</b> Identify alignment and opposition. Give the constructive weight. Give the zero at destructive interference.</li><li><b>Part (c), 3 points.</b> Specify physically distinct records. Explain why the cross term disappears. Obtain the phase-independent sum.</li><li><b>Part (d), 3 points.</b> Name a physical phase control. Specify a measured signal. Relate a real limitation to the observed contrast.</li></ul><h4>Alternative approach</h4><p>Draw two equal phasors and bisect their angle. The resultant length is <span class=\"fl-inline\">2|a||\\cos(\\phi/2)|</span>, whose square gives the same weight.</p><h4>Common errors</h4><p>A sum of two probabilities from the outset predicts no dark fringe. A result above one for a raw weight calls for normalizing over all outcomes.</p>"
+ },
+ "FRQ-02": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Express the given standard deviation as <span class=\"fl-inline\">5.0\\times10^{-10}\\,\\mathrm m</span>. The smallest allowed momentum spread comes from equality in the uncertainty relation.</p><span class=\"fl-display\">\\Delta p_x\\ge\\frac{\\hbar}{2\\Delta x}</span><span class=\"fl-display\">=\\frac{1.055\\times10^{-34}}{1.0\\times10^{-9}}</span><span class=\"fl-display\">\\simeq1.06\\times10^{-25}\\,\\mathrm{kg\\,m/s}.</span><p><b>(b)</b> Since <span class=\"fl-inline\">p_x=m_e v_x</span>, dividing a distribution of momentum values by <span class=\"fl-inline\">m_e</span> divides its standard deviation by the same factor.</p><span class=\"fl-display\">(\\Delta v_x)_{\\min}=\\frac{(\\Delta p_x)_{\\min}}{m_e}</span><span class=\"fl-display\">\\simeq1.16\\times10^5\\,\\mathrm{m/s}.</span><p><b>(c)</b> At <span class=\"fl-inline\">0.25\\,\\mathrm{nm}</span> the two lower bounds double. Using the same constants before rounding gives <span class=\"fl-inline\">2.11\\times10^{-25}\\,\\mathrm{kg\\,m/s}</span> and <span class=\"fl-inline\">2.32\\times10^5\\,\\mathrm{m/s}</span>.</p><p><b>(d)</b> Equality requires a minimum-uncertainty state, such as a Gaussian with no position–momentum correlation. Release identically prepared packets and record their positions after a long free flight of known duration <span class=\"fl-inline\">T</span>. If initial size is negligible compared with the spreading distance, the measured width gives <span class=\"fl-inline\">\\Delta p_x\\simeq m_e\\Delta x(T)/T</span> after correcting for detector resolution.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Convert nanometers to meters. Use the standard-deviation bound with the factor two. Evaluate the minimum in momentum units.</li><li><b>Part (b), 3 points.</b> Relate velocity and momentum widths. Divide by the electron mass. Give the minimum velocity width in meters per second.</li><li><b>Part (c), 3 points.</b> Apply inverse scaling to the bounds. Give the new momentum scale. Give the corresponding velocity scale.</li><li><b>Part (d), 3 points.</b> Identify why the bound need not be attained. Specify repeated free-flight or momentum measurements. Relate the measured distribution to its momentum width.</li></ul><h4>Alternative approach</h4><p>A calibrated far-field angular distribution with known longitudinal momentum gives the transverse distribution through <span class=\"fl-inline\">p_x\\simeq p_z\\theta</span> for small angles.</p><h4>Common errors</h4><p>The inequality constrains the spread. It leaves the mean momentum unspecified. A velocity component can have both signs, so its standard deviation need not equal that of its absolute value.</p>"
+ },
+ "FRQ-03": {
+  "page": 35,
+  "why": "<p><b>(a)</b> For a uniformly illuminated slit of width <span class=\"fl-inline\">B</span>, the phase difference across the aperture reaches a full turn at the first zero of the far-field amplitude. Hence <span class=\"fl-inline\">B\\sin\\theta_1=\\lambda</span>. Here the angle is small.</p><span class=\"fl-display\">\\theta_1\\simeq\\frac{0.080\\,\\mathrm{nm}}{20\\,\\mathrm{nm}}</span><span class=\"fl-display\">=4.0\\times10^{-3}\\,\\mathrm{rad}.</span><p><b>(b)</b> The first minimum is <span class=\"fl-inline\">L\\tan\\theta_1\\simeq8.0\\,\\mathrm{mm}</span> from the center. There is another equally far away on the other side, so the peak spans <span class=\"fl-inline\">16\\,\\mathrm{mm}</span> between first minima.</p><p><b>(c)</b> The transverse momentum at the first zero sets a useful spread scale. Since <span class=\"fl-inline\">p=h/\\lambda</span>,</p><span class=\"fl-display\">|p_{y,1}|=p\\sin\\theta_1=\\frac hB</span><span class=\"fl-display\">\\simeq3.31\\times10^{-26}\\,\\mathrm{kg\\,m/s}.</span><p>The product of the aperture width and this one-sided momentum scale is <span class=\"fl-inline\">h</span>.</p><p><b>(d)</b> A uniform position distribution over the slit has standard deviation <span class=\"fl-inline\">B/\\sqrt{12}</span>. The distance to the first diffraction zero is likewise a different statistic from the rms momentum spread. The ideal sharp-edged slit even gives long momentum tails, so the product of these two characteristic widths cannot be identified with the minimum standard-deviation product.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> State the slit minimum condition. Use the small-angle limit with consistent lengths. Find the one-sided angle in radians.</li><li><b>Part (b), 3 points.</b> Project to the screen. Find the one-sided distance. Double it for the width between minima.</li><li><b>Part (c), 3 points.</b> Use <span class=\"fl-inline\">p=h/\\lambda</span>. Resolve the transverse component. Relate the first-zero scale to <span class=\"fl-inline\">h/B</span>.</li><li><b>Part (d), 3 points.</b> Distinguish slit width from position deviation. Distinguish first-zero scale from momentum deviation. Explain why the product is only a scale estimate.</li></ul><h4>Alternative approach</h4><p>Pair points separated by half the slit width. Their waves cancel pairwise when the relative path is half a wavelength.</p><h4>Common errors</h4><p>Using <span class=\"fl-inline\">8.0\\,\\mathrm{mm}</span> as the full width misses the second side of the peak. The first-zero calculation uses <span class=\"fl-inline\">h</span> because the edge-to-edge phase shift is <span class=\"fl-inline\">2\\pi</span>.</p>"
+ },
+ "FRQ-04": {
+  "page": 36,
+  "why": "<p><b>(a)</b> A wave-number offset <span class=\"fl-inline\">\\delta k</span> changes phase by <span class=\"fl-inline\">\\delta k L</span> along the train. A full cycle of relative phase gives the requested resolution estimate.</p><span class=\"fl-display\">\\Delta k\\sim\\frac{2\\pi}{5.0\\times10^{-6}\\,\\mathrm m}</span><span class=\"fl-display\">\\simeq1.26\\times10^6\\,\\mathrm{m^{-1}}.</span><p><b>(b)</b> Since <span class=\"fl-inline\">k=2\\pi/\\lambda</span>, small fractional widths obey <span class=\"fl-inline\">|\\delta k|/k\\simeq|\\delta\\lambda|/\\lambda</span>. Using the width above gives</p><span class=\"fl-display\">\\frac{\\Delta\\lambda}{\\lambda}\\sim\\frac{\\lambda}{L}</span><span class=\"fl-display\">=\\frac{10^{-10}}{5.0\\times10^{-6}}=2.0\\times10^{-5}.</span><p>The grating samples a path span <span class=\"fl-inline\">Nm\\lambda</span>, so <span class=\"fl-inline\">Nm=L/\\lambda=5.0\\times10^4</span> and the fractional width is <span class=\"fl-inline\">1/(Nm)</span>.</p><p><b>(c)</b> Each component has momentum <span class=\"fl-inline\">\\hbar k</span>. Its width on this same first-zero scale is</p><span class=\"fl-display\">\\Delta p\\sim\\hbar\\Delta k=\\frac hL</span><span class=\"fl-display\">\\simeq1.33\\times10^{-28}\\,\\mathrm{kg\\,m/s}.</span><p><b>(d)</b> Stretching any fixed envelope shape by a factor of two halves its spectral width. A rectangular envelope has a first zero, while a Gaussian has none and can be described by its half-maximum width. The numerical coefficients depend on that choice of shape and width.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Express the train length in meters. Use a <span class=\"fl-inline\">2\\pi</span> phase slip. Obtain the wave-number width in inverse meters.</li><li><b>Part (b), 3 points.</b> Relate the small fractional widths. Calculate the fractional wavelength resolution. Connect it to the product of order and illuminated line count.</li><li><b>Part (c), 3 points.</b> Use the reduced Planck constant with wave number. Simplify the scale to <span class=\"fl-inline\">h/L</span>. Give the numerical momentum width.</li><li><b>Part (d), 3 points.</b> Explain inverse scaling under stretching. Give a concrete distinction between envelopes. State how the width convention affects the prefactor.</li></ul><h4>Alternative approach</h4><p>Count the <span class=\"fl-inline\">50{,}000</span> carrier wavelengths in the pulse. A fractional shift of one part in that count accumulates one cycle of phase slip.</p><h4>Common errors</h4><p>Treating <span class=\"fl-inline\">1/L</span> as the angular wave-number width loses <span class=\"fl-inline\">2\\pi</span> in the specified convention. Using <span class=\"fl-inline\">h\\Delta k</span> then conceals the error in the momentum estimate.</p>"
+ },
+ "FRQ-05": {
+  "page": 37,
+  "why": "<p><b>(a)</b> The glancing angle is measured from the planes. The first peak requires one wavelength of path difference.</p><span class=\"fl-display\">\\lambda=2d\\sin\\theta_1</span><span class=\"fl-display\">=2(0.180\\,\\mathrm{nm})\\sin25.0^\\circ</span><span class=\"fl-display\">\\simeq0.15214\\,\\mathrm{nm}.</span><p><b>(b)</b> Using <span class=\"fl-inline\">hc\\simeq1240\\,\\mathrm{eV\\,nm}</span> and retaining extra digits in the wavelength gives</p><span class=\"fl-display\">E=\\frac{hc}{\\lambda}\\simeq\\frac{1240}{0.15214}\\,\\mathrm{eV}</span><span class=\"fl-display\">\\simeq8.15\\times10^3\\,\\mathrm{eV}.</span><p><b>(c)</b> The second order requires <span class=\"fl-inline\">\\sin\\theta_2=2\\sin25.0^\\circ\\simeq0.8452</span>. This is below one, so it is possible at <span class=\"fl-inline\">\\theta_2\\simeq57.7^\\circ</span>. Its observed strength depends on the unit-cell scattering amplitudes.</p><p><b>(d)</b> A diverging incident beam supplies a range of incidence angles. A detector with a finite angular aperture collects several outgoing directions at each setting. Both spread the measured counts over an interval even for a narrow intrinsic peak.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use the glancing angle. Set the order to one in Bragg’s law. Obtain about <span class=\"fl-inline\">0.152\\,\\mathrm{nm}</span>.</li><li><b>Part (b), 3 points.</b> Use the photon energy relation. Convert the length and energy units consistently. Find about <span class=\"fl-inline\">8.15\\,\\mathrm{keV}</span> allowing for rounding.</li><li><b>Part (c), 3 points.</b> Double the required path difference. Compare the sine with one. Give the second-order glancing angle.</li><li><b>Part (d), 3 points.</b> Name two distinct instrumental effects. Explain the spread from the first. Explain the spread from the second.</li></ul><h4>Alternative approach</h4><p>In a detector scan relative to the direct beam the readings would be <span class=\"fl-inline\">2\\theta_1=50.0^\\circ</span> and <span class=\"fl-inline\">2\\theta_2\\simeq115.4^\\circ</span>. Halve those angles before using the sine law.</p><h4>Common errors</h4><p>Doubling the order doubles the required sine. Doubling the angle itself predicts the wrong peak position. Rounding <span class=\"fl-inline\">\\lambda</span> prematurely shifts the last digit of the energy.</p>"
+ },
+ "FRQ-06": {
+  "page": 38,
+  "why": "<p><b>(a)</b> The sites are separated by half the chosen cell length <span class=\"fl-inline\">a</span>. At order <span class=\"fl-inline\">n</span> the wave-vector transfer is <span class=\"fl-inline\">2\\pi n/a</span>, giving the stated phase difference. Let <span class=\"fl-inline\">f</span> denote one scattering amplitude.</p><span class=\"fl-display\">F_n=f+fe^{in\\pi}=f[1+(-1)^n].</span><p><b>(b)</b> For odd <span class=\"fl-inline\">n</span> the factor in brackets vanishes. For even <span class=\"fl-inline\">n</span> the amplitudes add to <span class=\"fl-inline\">2f</span>, and <span class=\"fl-inline\">|F_n|^2=4|f|^2</span>. These intensities are per cell before the common lattice factor.</p><p><b>(c)</b> The chosen translations by <span class=\"fl-inline\">a</span> select candidate directions. Within each cell the two paths still carry a relative phase. With identical sites and no other structure, the actual repeat is <span class=\"fl-inline\">a/2</span>, so the missing odd orders also follow from using that smaller repeat.</p><p><b>(d)</b> With amplitudes <span class=\"fl-inline\">f_1</span> and <span class=\"fl-inline\">f_2</span> the odd and even peak strengths are proportional to</p><span class=\"fl-display\">I_{\\rm odd}\\propto|f_1-f_2|^2,\\qquad</span><span class=\"fl-display\">I_{\\rm even}\\propto|f_1+f_2|^2.</span><p>A small mismatch restores the odd peaks with intensity quadratic in the mismatch.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define the amplitude for one site. Include the relative phase. Factor the two-site sum.</li><li><b>Part (b), 3 points.</b> Show exact cancellation at odd orders. Find the even-order amplitude. Square its magnitude for the strength.</li><li><b>Part (c), 3 points.</b> Identify the role of translations. Explain the internal phase difference. Relate the cell sum to intensity or the smaller period.</li><li><b>Part (d), 3 points.</b> Write the unequal-site amplitude or equivalent. Give the odd-order residual intensity. Explain when exact extinction is lost.</li></ul><h4>Alternative approach</h4><p>Relabel the identical-site chain with spacing <span class=\"fl-inline\">a/2</span>. Its reciprocal spacing <span class=\"fl-inline\">4\\pi/a</span> picks out exactly the even orders of the larger cell.</p><h4>Common errors</h4><p>Summing separate intensities gives <span class=\"fl-inline\">2|f|^2</span> at every order and misses both cancellation and enhancement.</p>"
+ },
+ "FRQ-07": {
+  "page": 39,
+  "why": "<p><b>(a)</b> The first-order condition is <span class=\"fl-inline\">\\lambda=2d\\sin\\theta</span>. The largest possible value occurs at <span class=\"fl-inline\">\\theta=90^\\circ</span>.</p><span class=\"fl-display\">\\lambda_{\\rm cut}=2d=0.40\\,\\mathrm{nm}.</span><p><b>(b)</b> Convert to <span class=\"fl-inline\">4.0\\times10^{-10}\\,\\mathrm m</span> and use the neutron mass in the reference data.</p><span class=\"fl-display\">v=\\frac{h}{m_n\\lambda_{\\rm cut}}</span><span class=\"fl-display\">\\simeq9.89\\times10^2\\,\\mathrm{m/s}.</span><p>This is much less than <span class=\"fl-inline\">c</span>, consistent with using <span class=\"fl-inline\">p=m_n v</span>.</p><p><b>(c)</b> Slower neutrons have longer wavelengths. Once <span class=\"fl-inline\">\\lambda&gt;2d</span>, even first order cannot occur for this family of planes. Higher orders require still more path difference, so fewer neutrons are diverted from the forward beam by these planes.</p><p><b>(d)</b> Other plane families can still satisfy a reflection condition at the same wavelength. Also, absorption can remove neutrons even where no Bragg condition holds. Orientation spread, defects and incoherent scattering can further alter the measured transmission.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Apply the first-order law. Use the largest possible sine. State the limiting wavelength.</li><li><b>Part (b), 3 points.</b> Combine the matter-wave and momentum relations. Use the neutron mass and wavelength in SI. Give a speed near <span class=\"fl-inline\">990\\,\\mathrm{m/s}</span>.</li><li><b>Part (c), 3 points.</b> Relate lower speed to longer wavelength. Exclude every positive order above the cutoff. Explain the increased transmission.</li><li><b>Part (d), 3 points.</b> Give one additional scattering condition or process. Give a second independent limitation. Connect a limitation to the transmitted beam.</li></ul><h4>Alternative approach</h4><p>Set <span class=\"fl-inline\">p_{\\rm cut}=h/(2d)</span> first. The ratio <span class=\"fl-inline\">p_{\\rm cut}/m_n</span> gives the speed directly.</p><h4>Common errors</h4><p>The cutoff for one family does not imply a perfectly transparent crystal. Using <span class=\"fl-inline\">c=\\lambda f</span> for a neutron also loses the mass dependence.</p>"
+ },
+ "FRQ-08": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Write <span class=\"fl-inline\">C=e^2/(4\\pi\\epsilon_0)</span> to keep the two powers of <span class=\"fl-inline\">a</span> visible. At the stationary point,</p><span class=\"fl-display\">E'(a)=-\\frac{\\hbar^2}{ma^3}+\\frac C{a^2}=0.</span><p>Multiplying by <span class=\"fl-inline\">a^3</span> gives <span class=\"fl-inline\">Ca_0=\\hbar^2/m</span>, so</p><span class=\"fl-display\">a_0=\\frac{\\hbar^2}{mC}=\\frac{4\\pi\\epsilon_0\\hbar^2}{me^2}.</span><p><b>(b)</b> The sign of <span class=\"fl-inline\">E'(a)</span> is the sign of <span class=\"fl-inline\">Ca-\\hbar^2/m</span>. Below <span class=\"fl-inline\">a_0</span> the energy falls as <span class=\"fl-inline\">a</span> increases, and above <span class=\"fl-inline\">a_0</span> it rises. Equivalently,</p><span class=\"fl-display\">E''(a_0)=\\frac{3\\hbar^2}{ma_0^4}-\\frac{2C}{a_0^3}</span><span class=\"fl-display\">=\\frac{C}{a_0^3}&gt;0.</span><p><b>(c)</b> At the minimum <span class=\"fl-inline\">\\hbar^2/(2ma_0^2)=C/(2a_0)</span>. Thus the attraction is twice the kinetic cost in magnitude.</p><span class=\"fl-display\">E(a_0)=-\\frac{C}{2a_0}=-\\frac{m C^2}{2\\hbar^2}</span><span class=\"fl-display\">\\simeq-13.6\\,\\mathrm{eV}.</span><p><b>(d)</b> The estimate explains why the atom neither collapses nor spreads indefinitely. It inserts characteristic sizes for momentum and separation. A full solution must justify the coefficients through a normalized wave function and the Hamiltonian, including the boundary conditions.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Differentiate both terms with correct signs. Set the derivative to zero for positive <span class=\"fl-inline\">a</span>. Isolate the minimizing radius.</li><li><b>Part (b), 3 points.</b> Establish a derivative or curvature test. Evaluate the signs using the stationary condition. Infer a minimum.</li><li><b>Part (c), 3 points.</b> Simplify the kinetic term. Combine with the full negative potential. Give the algebraic energy with its negative sign.</li><li><b>Part (d), 3 points.</b> Identify the competition of the terms. State an assumed width or coefficient. Specify what a full solution would determine.</li></ul><h4>Alternative approach</h4><p>Complete the square in <span class=\"fl-inline\">u=1/a</span>. The expression <span class=\"fl-inline\">\\hbar^2(u-mC/\\hbar^2)^2/(2m)-mC^2/(2\\hbar^2)</span> gives the minimizing radius and energy at once.</p><h4>Common errors</h4><p>The derivative of <span class=\"fl-inline\">-C/a</span> is positive. Balancing the energies themselves would put the total at zero and miss the minimum.</p>"
+ },
+ "FRQ-09": {
+  "page": 41,
+  "why": "<p><b>(a)</b> Write <span class=\"fl-inline\">K(a)=A/a^2</span> with <span class=\"fl-inline\">A&gt;0</span>. The coefficient cancels in the ratio.</p><span class=\"fl-display\">\\frac{K(0.80a)}{K(a)}=\\frac{1}{0.80^2}=1.5625.</span><p>The kinetic energy increases by <span class=\"fl-inline\">56.25\\%</span>.</p><p><b>(b)</b> With <span class=\"fl-inline\">U(a)=-B/a</span> and <span class=\"fl-inline\">B&gt;0</span>, the magnitude increases by <span class=\"fl-inline\">1/0.80=1.25</span>. The signed change is <span class=\"fl-inline\">-0.25 B/a</span>, so the attraction lowers the total energy.</p><p><b>(c)</b> For this compression the net change is</p><span class=\"fl-display\">\\Delta E=0.5625K(a)-0.25|U(a)|.</span><p>Its sign depends on the starting point. Under continued compression <span class=\"fl-inline\">K/|U|=A/(Ba)</span> grows without bound. Consequently the positive kinetic term dominates and <span class=\"fl-inline\">E</span> rises as <span class=\"fl-inline\">a</span> approaches zero.</p><p><b>(d)</b> The Pauli exclusion principle forbids two electrons from occupying the same complete one-particle state. A compressed many-electron system must populate distinct states, adding a kinetic cost. One common spacing omits the crystal geometry, detailed bonding and repulsion between the ions.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Set up the inverse-square dependence. Form a dimensionless ratio. Obtain the factor <span class=\"fl-inline\">1.5625</span>.</li><li><b>Part (b), 3 points.</b> Use inverse distance. Compute the factor <span class=\"fl-inline\">1.25</span>. State the direction of the potential energy change.</li><li><b>Part (c), 3 points.</b> Compare the signed changes. Show which term dominates at small spacing. Explain why collapse is unfavorable.</li><li><b>Part (d), 3 points.</b> Name the exclusion principle. Connect state filling to the energy cost. Give a concrete missing interaction or structural detail.</li></ul><h4>Alternative approach</h4><p>Set <span class=\"fl-inline\">x=a_{\\rm new}/a_{\\rm old}</span>. A plot of <span class=\"fl-inline\">K_0/x^2-|U_0|/x</span> makes the small-spacing rise and the finite minimum visible.</p><h4>Common errors</h4><p>A larger magnitude of the negative term lowers the energy. The different growth factors alone do not establish the sign of the first compression step.</p>"
+ },
+ "FRQ-10": {
+  "page": 42,
+  "why": "<p><b>(a)</b> Neglect recoil and subtract the final energy from the initial energy. Negative level energies still give positive energy releases.</p><span class=\"fl-display\">E_2-E_1=-2.0-(-6.0)=4.0\\,\\mathrm{eV},</span><span class=\"fl-display\">E_1-E_0=-6.0-(-10.0)=4.0\\,\\mathrm{eV},</span><span class=\"fl-display\">E_2-E_0=-2.0-(-10.0)=8.0\\,\\mathrm{eV}.</span><p><b>(b)</b> Divide <span class=\"fl-inline\">hc</span> by the photon energy for each transition.</p><span class=\"fl-display\">\\lambda_{21}=\\lambda_{10}=\\frac{1240}{4.0}\\,\\mathrm{nm}=310\\,\\mathrm{nm},</span><span class=\"fl-display\">\\lambda_{20}=\\frac{1240}{8.0}\\,\\mathrm{nm}=155\\,\\mathrm{nm}.</span><p><b>(c)</b> The two upward energy differences sum to <span class=\"fl-inline\">E_2-E_0</span>. Since each is <span class=\"fl-inline\">hf</span> for the corresponding downward line,</p><span class=\"fl-display\">f_{20}=f_{21}+f_{10}=2f_{10}.</span><p>The outer transition has twice the frequency and half the wavelength of either adjacent transition.</p><p><b>(d)</b> Transition amplitudes, selection rules, state populations, lifetimes, and detector response determine intensity. Energy arithmetic supplies only possible frequencies. Here the two distinct <i>4.0 eV</i> transitions have the same ideal wavelength and may be unresolved, so their measured contributions can overlap rather than appear as two separate lines.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Evaluate the upper adjacent gap. Evaluate the lower adjacent gap. Give the direct outer gap.</li><li><b>Part (b), 3 points.</b> Use the inverse energy dependence. Give the shared longer wavelength. Give the shorter wavelength with units.</li><li><b>Part (c), 3 points.</b> Show cancellation of the intermediate energy. Convert energy differences to frequencies. Check the factor of two.</li><li><b>Part (d), 3 points.</b> Identify a physical influence on transition strength. Explain why a gap alone cannot specify intensity. Recognize that the two equal gaps can give one coincident spectral feature.</li></ul><h4>Alternative approach</h4><p>A line diagram with a single long arrow beside two shorter arrows shows why the two paths between the same endpoints release equal total energy.</p><h4>Common errors</h4><p>Adding the two <span class=\"fl-inline\">310\\,\\mathrm{nm}</span> wavelengths gives the wrong result. Frequency and reciprocal wavelength are proportional to energy.</p>"
+ },
+ "FRQ-11": {
+  "page": 43,
+  "why": "<p><b>(a)</b> Set the continuum threshold to zero. Absorbing a <span class=\"fl-inline\">12.0\\,\\mathrm{eV}</span> photon from the ground state would give</p><span class=\"fl-display\">E_f=-13.6\\,\\mathrm{eV}+12.0\\,\\mathrm{eV}=-1.6\\,\\mathrm{eV}.</span><p>The electron cannot escape in this one-photon process. A bound excitation would also require an allowed state within the relevant linewidth.</p><p><b>(b)</b> The shortfall is <span class=\"fl-inline\">13.6-12.0=1.6\\,\\mathrm{eV}</span>. Increasing the single photon’s energy by this amount would reach the ideal threshold. The problem gives no additional energy source.</p><p><b>(c)</b> Neglecting recoil, the electron receives the photon energy left after paying the binding energy.</p><span class=\"fl-display\">K_e=15.0\\,\\mathrm{eV}-13.6\\,\\mathrm{eV}=1.4\\,\\mathrm{eV}.</span><p><b>(d)</b> A nonzero transition matrix element, polarization, angular-momentum rules, linewidth, flux, and competing channels also affect whether absorption occurs.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the ground-state binding energy. Compare the available energy with the continuum threshold. Exclude single-photon ionization.</li><li><b>Part (b), 3 points.</b> Set up a threshold difference. Evaluate the <span class=\"fl-inline\">1.6\\,\\mathrm{eV}</span> shortfall. Explain what additional energy would accomplish.</li><li><b>Part (c), 3 points.</b> Balance photon energy against binding plus motion. Apply the no-recoil limit. Give the positive excess energy.</li><li><b>Part (d), 3 points.</b> Distinguish energy matching from the probability of absorption. Identify a coupling or selection rule. Name an experimental or state property affecting absorption.</li></ul><h4>Alternative approach</h4><p>Compare wavelengths with the ionization edge near <span class=\"fl-inline\">1240/13.6\\simeq91.2\\,\\mathrm{nm}</span>. The <span class=\"fl-inline\">12\\,\\mathrm{eV}</span> photons have longer wavelengths and the <span class=\"fl-inline\">15\\,\\mathrm{eV}</span> photons shorter ones.</p><h4>Common errors</h4><p>Below threshold the result of subtracting the binding energy cannot be an escaping electron with negative kinetic energy.</p>"
+ },
+ "FRQ-12": {
+  "page": 44,
+  "why": "<p><b>(a)</b> Convert the mean population lifetime to <span class=\"fl-inline\">\\tau=1.0\\times10^{-8}\\,\\mathrm s</span>. For an isolated exponentially decaying state with a sharp lower level, the natural full width at half maximum in angular frequency is</p><span class=\"fl-display\">\\Delta\\omega=\\frac1\\tau=1.0\\times10^8\\,\\mathrm{rad/s}.</span><p><b>(b)</b> Use <span class=\"fl-inline\">\\hbar=h/(2\\pi)</span> and retain extra digits in converting to electron-volts.</p><span class=\"fl-display\">\\Delta E=\\hbar\\Delta\\omega\\simeq1.055\\times10^{-26}\\,\\mathrm J</span><span class=\"fl-display\">\\simeq6.58\\times10^{-8}\\,\\mathrm{eV}.</span><p><b>(c)</b> The reciprocal lifetime doubles when the lifetime falls to <span class=\"fl-inline\">5\\,\\mathrm{ns}</span>. The angular width becomes <span class=\"fl-inline\">2.0\\times10^8\\,\\mathrm{rad/s}</span> and the energy width about <span class=\"fl-inline\">1.32\\times10^{-7}\\,\\mathrm{eV}</span>.</p><p><b>(d)</b> Natural width follows finite coherent lifetime; instrumental width comes from spectrometer response. Doppler, collision, and field inhomogeneity provide additional physical broadening.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Convert nanoseconds. Take the inverse lifetime. State the angular linewidth with units.</li><li><b>Part (b), 3 points.</b> Pair angular frequency with <span class=\"fl-inline\">\\hbar</span>. Calculate the joule width. Convert to electron-volts within rounding.</li><li><b>Part (c), 3 points.</b> State the inverse scaling. Apply the factor of two to angular width. Apply it to energy width.</li><li><b>Part (d), 3 points.</b> Connect natural width to decay of the source. Identify finite spectrometer response. Describe an independent broadening mechanism or an experimental way to separate contributions.</li></ul><h4>Alternative approach</h4><p>For frequency in hertz use <span class=\"fl-inline\">\\Delta f=1/(2\\pi\\tau)</span> and <span class=\"fl-inline\">\\Delta E=h\\Delta f</span>. Calibrating the spectrometer against a much narrower source tests its contribution.</p><h4>Common errors</h4><p>Confusing full and half widths introduces a factor of two. Confusing cycles and radians introduces a factor of <span class=\"fl-inline\">2\\pi</span>.</p>"
+ },
+ "FRQ-13": {
+  "page": 45,
+  "why": "<p><b>(a)</b> For any final state <span class=\"fl-inline\">f</span>, the new amplitude is <span class=\"fl-inline\">\\langle f|e^{i\\beta}\\psi\\rangle=e^{i\\beta}\\langle f|\\psi\\rangle</span>. Since the prefactor has magnitude one, the probability of every outcome stays fixed.</p><p><b>(b)</b> Expand the density as the sum of <span class=\"fl-inline\">|N|^2(|\\phi_1|^2+|\\phi_2|^2)</span> and the interference term</p><span class=\"fl-display\">2|N|^2\\operatorname{Re}\\!\\left(e^{i\\alpha}\\phi_1^*\\phi_2\\right).</span><p>This term depends on the relative phase. If the components have nonzero inner product, even the normalizing factor can depend on <span class=\"fl-inline\">\\alpha</span>, since integrating the cross term can change the total weight.</p><p><b>(c)</b> Where the supports do not overlap, the cross term is locally zero and a position measurement cannot reveal relative phase there.</p><p><b>(d)</b> Recombine two coherent paths so that both reach one output. Scan a known extra phase <span class=\"fl-inline\">\\delta</span> in one arm. Equal paths and an ideal balanced recombiner give</p><span class=\"fl-display\">P_+(\\delta)=\\tfrac12[1+\\cos(\\alpha+\\delta)]</span><p>for a suitable phase convention. The position of the maximum determines <span class=\"fl-inline\">\\alpha</span> modulo <span class=\"fl-inline\">2\\pi</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Apply the same phase to the entire state. Track the factor into a measurement amplitude. Cancel it against its conjugate.</li><li><b>Part (b), 3 points.</b> Retain the normalization factor. Show the conjugated product and its relative phase. Combine the two cross terms into a real number.</li><li><b>Part (c), 3 points.</b> Use the vanishing pointwise product. Eliminate the position cross term. Limit the conclusion to measurements without further mixing.</li><li><b>Part (d), 3 points.</b> Describe a device that mixes the components. Specify a controlled scan. Connect a measured count pattern to relative phase.</li></ul><h4>Alternative approach</h4><p>Compare count differences between the two output ports at <span class=\"fl-inline\">\\delta=0</span> and <span class=\"fl-inline\">\\delta=\\pi/2</span>. They give the cosine and negative sine of the unknown phase.</p><h4>Common errors</h4><p>Orthogonal states can have overlapping position distributions. A zero integrated inner product alone does not force the cross term to vanish at each position.</p>"
+ },
+ "FRQ-14": {
+  "page": 46,
+  "why": "<p><b>(a)</b> Use the given standard deviation, converting micrometers to meters. Keeping <span class=\"fl-inline\">\\hbar=h/(2\\pi)</span> before rounding gives</p><span class=\"fl-display\">(\\Delta p_x)_{\\min}=\\frac{\\hbar}{2\\Delta x}</span><span class=\"fl-display\">\\simeq5.27\\times10^{-29}\\,\\mathrm{kg\\,m/s}.</span><p><b>(b)</b> For the nonrelativistic bead <span class=\"fl-inline\">p_x=Mv_x</span>. Divide by <span class=\"fl-inline\">M=2.0\\times10^{-3}\\,\\mathrm{kg}</span>.</p><span class=\"fl-display\">(\\Delta v_x)_{\\min}=\\frac{\\hbar}{2M\\Delta x}</span><span class=\"fl-display\">\\simeq2.64\\times10^{-26}\\,\\mathrm{m/s}.</span><p><b>(c)</b> The resolution divided by the minimum spread is about <span class=\"fl-inline\">3.8\\times10^{19}</span>. The instrument cannot resolve a spread at that minimum. Actual velocity fluctuations could be much larger, for instance from environmental forces.</p><p><b>(d)</b> If the packet stays narrow relative to the scales being tracked, a smooth force moves its center approximately along a classical trajectory. Environmental interactions suppress coherent superpositions of macroscopically different trajectories. The underlying spreads can be finite throughout.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Interpret the width as a standard deviation. Use the factor two in the lower bound. State the momentum scale and units.</li><li><b>Part (b), 3 points.</b> Convert the mass to kilograms. Divide momentum spread by mass. Obtain the velocity scale.</li><li><b>Part (c), 3 points.</b> Form a ratio of comparable quantities. Obtain the roughly twenty-decade separation. Distinguish resolution of the bound from the actual measured fluctuations.</li><li><b>Part (d), 3 points.</b> Compare packet width to the measurement scale. Identify a condition supporting stable trajectories. Explain why finite quantum width is consistent with the approximation.</li></ul><h4>Alternative approach</h4><p>In one second the minimum velocity spread alone would contribute a displacement scale near <span class=\"fl-inline\">2.6\\times10^{-26}\\,\\mathrm m</span> during free motion.</p><h4>Common errors</h4><p>Converting grams directly as kilograms introduces a factor of a thousand. Treating a lower bound as the actual experimental noise floor also overstates the conclusion.</p>"
+ },
+ "FRQ-15": {
+  "page": 47,
+  "why": "<p><b>(a)</b> Hold the incident flux and exposure fixed. Scan the relative phase and record background-corrected counts at one output. From their extrema form</p><span class=\"fl-display\">\\mathcal V=\\frac{I_{\\max}-I_{\\min}}{I_{\\max}+I_{\\min}}.</span><p>For a nonzero signal, <span class=\"fl-inline\">\\mathcal V</span> runs from zero for a flat trace to one for a trace with a dark minimum.</p><p><b>(b)</b> Let <span class=\"fl-inline\">D_1,D_2</span> be normalized probe states correlated with the paths. For equal arm weights and otherwise perfect coherence, the normalized intensity varies as</p><span class=\"fl-display\">I(\\phi)=1+\\operatorname{Re}\\!\\left(e^{i\\phi}\\langle D_1|D_2\\rangle\\right).</span><p>The visibility is <span class=\"fl-inline\">|\\langle D_1|D_2\\rangle|</span>. Perfect distinguishability means orthogonal probe states, so the unconditioned fringes disappear.</p><p><b>(c)</b> If the probe remains coherent and no other system stores route information, measure it in the basis <span class=\"fl-inline\">(D_1\\pm D_2)/\\sqrt2</span> for the orthogonal case. Sorting counts by that result gives complementary patterns proportional to <span class=\"fl-inline\">1+\\cos\\phi</span> and <span class=\"fl-inline\">1-\\cos\\phi</span>. Their sum is flat. Earlier counts remain unchanged.</p><p><b>(d)</b> Block each arm in turn to measure the two single-arm intensities. Unequal transmission can reduce visibility even without a path record. The loss of coherence from entanglement does not require anyone to read the probe.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify a phase scan with comparable counts. Give the normalized difference. Interpret the visibility limits.</li><li><b>Part (b), 3 points.</b> Identify the physical marker. Relate distinguishability to a reduced cross term. Predict zero visibility for orthogonal records.</li><li><b>Part (c), 3 points.</b> Describe a coherent measurement in a basis that mixes the records. Sort events by probe outcome. Show why the two complementary patterns cancel in the unsorted counts.</li><li><b>Part (d), 3 points.</b> Specify a control. Explain what alternative effect it tests. Correct a misconception about the role of an observer.</li></ul><h4>Alternative approach</h4><p>With single-arm intensities <span class=\"fl-inline\">I_1,I_2</span>, multiply the marker overlap magnitude by <span class=\"fl-inline\">2\\sqrt{I_1I_2}/(I_1+I_2)</span> to account for unequal amplitudes.</p><h4>Common errors</h4><p>Deleting an ordinary data file after decoherence cannot implement a coherent change of marker basis. A conditional pattern cannot be used to change an already recorded unsorted distribution.</p>"
+ },
+ "FRQ-16": {
+  "page": 48,
+  "why": "<p><b>(a)</b> Write <span class=\"fl-inline\">\\psi'(x)=e^{i\\chi(x)}\\psi(x)</span> for a real phase profile. At the instant of application the position density stays fixed point by point.</p><span class=\"fl-display\">|\\psi'(x)|^2=e^{-i\\chi(x)}e^{i\\chi(x)}|\\psi(x)|^2.</span><p><b>(b)</b> For a physical phase operation with the external potentials held fixed, the momentum operator differentiates the phase as well as the old packet. In a field-free region with <span class=\"fl-inline\">\\chi(x)=qx</span>,</p><span class=\"fl-display\">-i\\hbar\\partial_x\\psi'=e^{iqx}(-i\\hbar\\partial_x+\\hbar q)\\psi.</span><p>The momentum distribution shifts by <span class=\"fl-inline\">\\hbar q</span>. Different phases at two positions can also change interference after recombination.</p><p><b>(c)</b> Compare identical free packets with and without a known linear phase ramp. After the same time <span class=\"fl-inline\">T</span> the relative centroid displacement should be <span class=\"fl-inline\">\\hbar qT/m</span>. Reversing the slope should reverse the shift. A reproducible shift rejects the proposed universal claim.</p><p><b>(d)</b> A physical modification changes at least one observable distribution under the same experimental conditions. A consistent gauge change can transform both the matter phase and electromagnetic potentials while preserving all observables. Such a change is a different description of the same experiment.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify a real local phase. Multiply by the conjugate. State the instantaneous position prediction.</li><li><b>Part (b), 3 points.</b> Distinguish a phase gradient from a global phase. Show how it enters the momentum or relative path phase. Give an observable consequence.</li><li><b>Part (c), 3 points.</b> Describe a control preparation. Give a measurable difference. State which outcome falsifies the claim.</li><li><b>Part (d), 3 points.</b> State an operational criterion. Recognize equivalence if every measured distribution agrees. Keep track of which fields or operators are also changed.</li></ul><h4>Alternative approach</h4><p>Fourier transformation of <span class=\"fl-inline\">e^{iqx}\\psi(x)</span> translates the momentum amplitude to <span class=\"fl-inline\">\\widetilde\\psi(p-\\hbar q)</span>.</p><h4>Common errors</h4><p>Equal densities at one time do not establish equivalence under later evolution. A position-dependent phase also cannot be treated as a common factor inside a derivative.</p>"
+ },
+ "FRQ-17": {
+  "page": 49,
+  "why": "<p><b>(a)</b> A rectangular slit width <span class=\"fl-inline\">B</span> usually denotes the full aperture. For a uniform transmitted density its position standard deviation is <span class=\"fl-inline\">B/\\sqrt{12}</span>. A Gaussian has no sharp edge. If <span class=\"fl-inline\">B</span> is its intensity width at half maximum, then <span class=\"fl-inline\">B=2\\sqrt{2\\ln2}\\,\\sigma_x</span>. Equal quoted widths can describe different spreads.</p><p><b>(b)</b> For finite standard deviations of position and canonical momentum in the same state,</p><span class=\"fl-display\">\\sigma_x\\sigma_{p_x}\\ge\\frac{\\hbar}{2}.</span><p>A minimum-uncertainty Gaussian attains equality.</p><p><b>(c)</b> A uniform amplitude cut off abruptly at both edges has a momentum density proportional to</p><span class=\"fl-display\">\\left[\\frac{\\sin(p_xB/2\\hbar)}{p_xB/2\\hbar}\\right]^2.</span><p>In the second moment, multiplication by <span class=\"fl-inline\">p_x^2</span> leaves oscillations with nonzero mean at large momentum. The integral diverges for that ideal state. Rounding the edges changes the tails.</p><p><b>(d)</b> Report the aperture width and the distance from the central maximum to the first zero, <span class=\"fl-inline\">|p_{x,1}|=h/B</span>, for the rectangular slit. For a Gaussian report both standard deviations. Identify the Fourier convention <span class=\"fl-inline\">p_x=\\hbar k_x</span> and any finite measurement window before comparing products.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify different width conventions. Give a concrete conversion or shape comparison. Explain why products of quoted widths can differ.</li><li><b>Part (b), 3 points.</b> Use standard deviations in the same state. Give the inequality with correct constant. Explain when equality is possible.</li><li><b>Part (c), 3 points.</b> Obtain a sinc amplitude or its squared density. Examine the second-moment integrand. Explain the divergent ideal variance or the role of edge smoothing.</li><li><b>Part (d), 3 points.</b> Define both position and momentum widths. Specify the state or envelope. Specify the Fourier convention and keep characteristic widths separate from the rigorous bound.</li></ul><h4>Alternative approach</h4><p>Integrate <span class=\"fl-inline\">x^2/B</span> over the centered slit to recover <span class=\"fl-inline\">\\sigma_x^2=B^2/12</span>. The first momentum zero follows by requiring a full turn of phase across the aperture.</p><h4>Common errors</h4><p>Inserting the full slit width and a first-zero distance as standard deviations leads to a spurious test of the uncertainty inequality.</p>"
+ },
+ "FRQ-18": {
+  "page": 50,
+  "why": "<p><b>(a)</b> At speed <span class=\"fl-inline\">v</span> the momentum magnitude is <span class=\"fl-inline\">mv</span>, so the matter wavelength is <span class=\"fl-inline\">\\lambda=h/(mv)</span>. At twice the speed the beam wavelength halves, provided the nonrelativistic approximation remains valid.</p><p><b>(b)</b> Substitution into the Bragg condition gives</p><span class=\"fl-display\">\\sin\\theta_n=\\frac{nh}{2dmv}.</span><p>For fixed order and spacing, increasing speed reduces the glancing angle. If the speed doubles, the sine halves. Only at small angles does the angle itself approximately halve.</p><p><b>(c)</b> Each detector hit deposits a particle’s signal locally. The probability of a hit at a given angle depends on the squared magnitude of the coherent sum of scattering amplitudes from the crystal. Repeated particles sample that distribution, building up peaks one count at a time.</p><p><b>(d)</b> Check the zero of angle against the direct beam at every speed and repeat the scan with a calibrated detector position. For a charged beam, remove the crystal and check for speed-dependent steering by stray fields. A direct beam shift in this control would require correction before interpreting the crystal data.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Express the momentum at low speed. Use the matter-wave relation. Show its inverse speed dependence.</li><li><b>Part (b), 3 points.</b> Write the Bragg condition with the speed dependence. Hold <span class=\"fl-inline\">n</span> and <span class=\"fl-inline\">d</span> fixed. Predict the angular trend.</li><li><b>Part (c), 3 points.</b> Describe individual events. Explain the coherent sum for a given particle. Connect the histogram to its angular probability.</li><li><b>Part (d), 3 points.</b> Name a geometric alternative. Identify a second cause of a speed-dependent shift. Describe a control that distinguishes it.</li></ul><h4>Alternative approach</h4><p>Plot <span class=\"fl-inline\">\\sin\\theta_n</span> against <span class=\"fl-inline\">1/v</span>. A straight line of slope <span class=\"fl-inline\">nh/(2dm)</span> is a stronger test than the direction of a single shift.</p><h4>Common errors</h4><p>A detector often reports the full scattering angle <span class=\"fl-inline\">2\\theta</span>. Its sine does not in general vary as <span class=\"fl-inline\">1/v</span>.</p>"
+ },
+ "FRQ-19": {
+  "page": 51,
+  "why": "<p><b>(a)</b> Let <span class=\"fl-inline\">\\Omega</span> be the common unit of angular frequency. Express the energies as <span class=\"fl-inline\">\\epsilon_j=E_j/(\\hbar\\Omega)</span> and choose the zero freely. Take</p><span class=\"fl-display\">(\\epsilon_0,\\epsilon_1,\\epsilon_2)=(0,1,2.5).</span><p>The adjacent gaps give <span class=\"fl-inline\">1.0</span> and <span class=\"fl-inline\">1.5</span>. The outer gap gives <span class=\"fl-inline\">2.5</span>, so three lines already fit.</p><p><b>(b)</b> Add <span class=\"fl-inline\">\\epsilon_3=4.0</span>. The outer transition <span class=\"fl-inline\">3\\to0</span> gives the fourth line, with the combination relation</p><span class=\"fl-display\">\\omega_{30}=\\omega_{32}+\\omega_{20}</span><span class=\"fl-display\">=(1.5+2.5)\\Omega=4.0\\Omega.</span><p>The gap <span class=\"fl-inline\">3\\to1</span> would give <span class=\"fl-inline\">3.0\\Omega</span>. A weak or forbidden transition could explain its absence.</p><p><b>(c)</b> The set <span class=\"fl-inline\">(0,1.5,2.5,4.0)</span> also fits. It has an inner gap of <span class=\"fl-inline\">1.0</span>, two gaps of <span class=\"fl-inline\">1.5</span>, two of <span class=\"fl-inline\">2.5</span> and one of <span class=\"fl-inline\">4.0</span>. Coincident transitions need not resolve as separate peaks. The frequency list alone leaves the endpoints and unobserved transitions unknown.</p><p><b>(d)</b> Prepare atoms only in the ground state and check for one-photon absorption at <span class=\"fl-inline\">\\Omega</span>. A confirmed ground-state resonance there fits the first scheme. The second has no level at that energy above the ground state. A null result alone would be less decisive because of selection rules.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define energy units consistently with angular frequency. Give three candidate levels. Match three lines to specific gaps.</li><li><b>Part (b), 3 points.</b> Place the additional level. Identify the transition for the fourth line. Verify a frequency sum through a shared level.</li><li><b>Part (c), 3 points.</b> Identify the ambiguity of transition assignments. Explain coincident or missing lines. Demonstrate an alternative scheme or comparable source of nonuniqueness.</li><li><b>Part (d), 3 points.</b> Specify a known initial state or comparable control. Predict an observable. Explain how it restricts the reconstruction.</li></ul><h4>Alternative approach</h4><p>An observed line at <span class=\"fl-inline\">3.0\\Omega</span> from these four levels would also distinguish the two specific proposals because only the first has that gap.</p><h4>Common errors</h4><p>Frequencies determine gaps. Assigning every observed line to a ground-state transition without evidence can invent extra levels.</p>"
+ },
+ "FRQ-20": {
+  "page": 52,
+  "why": "<p><b>(a)</b> Localized source and detector events, conserved charge, and approximate packet centers justify particle language in suitable contexts.</p><p><b>(b)</b> If the two routes were exclusive classical alternatives with unchanged individual weights, one would add their probabilities. For indistinguishable coherent alternatives the prediction is</p><span class=\"fl-display\">P=|a_1|^2+|a_2|^2+2\\operatorname{Re}(a_1^*a_2).</span><p>For <span class=\"fl-inline\">a_2=-a_1</span> the pixel is dark even if either slit alone illuminates it. Ignorance of an ordinary, unaltered route cannot account for this result.</p><p><b>(c)</b> A marker can correlate each path with a distinct apparatus state. The interference term then carries the overlap of the two marker states. Orthogonal records suppress the unconditioned interference even when the detector writes to unattended storage.</p><p><b>(d)</b> Use trajectories when wave-packet spreads and interference features are far below resolution, actions are large relative to ℏ, and environmental decoherence is rapid compared with the experiment. Even then, deterministic classical dynamics can become practically unpredictable when tiny initial-condition errors are rapidly amplified; that epistemic limitation is distinct from a quantum state specifying only probabilities for individual outcomes.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify a localized record. Give a conserved particle property. Specify a setting where a trajectory or packet center is useful.</li><li><b>Part (b), 3 points.</b> State the classical probability rule. Exhibit the interference term. Show an outcome that distinguishes the predictions.</li><li><b>Part (c), 3 points.</b> Describe physical coupling. Relate distinguishability to loss of interference. Explain why a human reader is unnecessary.</li><li><b>Part (d), 3 points.</b> Compare packet and interference scales with the resolution. Describe amplification of classical initial-data errors. Contrast this with the probability distribution predicted for a prepared quantum state.</li></ul><h4>Alternative approach</h4><p>A balanced two-output interferometer gives the same test by steering counts from one exit to the other as a phase varies while each arm intensity stays fixed.</p><h4>Common errors</h4><p>The experiment rules out the unmodified classical mixture in part (b). A claim about every possible interpretation would require further assumptions.</p>"
+ }
+});

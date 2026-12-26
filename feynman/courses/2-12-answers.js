@@ -1,0 +1,602 @@
+Feynman.add('2-12', 'answers', {
+ "MCQ-01": {
+  "answer": "B",
+  "page": 4,
+  "why": "<p>On <span class=\"fl-inline\">0&lt;x&lt;L</span> the same equation <span class=\"fl-inline\">u''=0</span> admits every straight line <span class=\"fl-inline\">u=A+Bx</span>. Setting <span class=\"fl-inline\">u(0)=0</span> and <span class=\"fl-inline\">u(L)=1</span> selects <span class=\"fl-inline\">u=x/L</span>. Changing either the interval or an endpoint value changes the result. Match the region and boundary data as well as the operator and sources.</p>",
+  "other": {
+   "A": "<p>Corresponding fields can have different units when the scale dictionary is explicit.</p>",
+   "C": "<p>Changing a symbol does not alter a mathematical solution.</p>",
+   "D": "<p>An analogy relates mathematical structure and does not require identical microscopic carriers.</p>"
+  }
+ },
+ "MCQ-02": {
+  "answer": "C",
+  "page": 4,
+  "why": "<p>Write the flux as <span class=\"fl-inline\">\\mathbf j=-c\\nabla u</span> and the steady conservation law as <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j=s</span>. Substitution gives</p><span class=\"fl-display\">\\nabla\\cdot(c\\nabla u)=-s.</span><p>Only a spatially constant scalar coefficient can be taken outside this divergence without an additional term for general <span class=\"fl-inline\">u</span>.</p>",
+  "other": {
+   "A": "<p>An algebraic proportionality ignores geometry, flux, and boundary data.</p>",
+   "B": "<p>A vector gradient cannot generally equal a scalar source.</p>",
+   "D": "<p>This temporal relation omits spatial transport and describes no boundary-value operator.</p>"
+  }
+ },
+ "MCQ-03": {
+  "answer": "D",
+  "page": 5,
+  "why": "<p>Prescribing <span class=\"fl-inline\">u=g</span> on the boundary fixes the field value at each boundary point. A membrane clamped to a specified height profile and a wall held at a specified temperature both give Dirichlet data.</p>",
+  "other": {
+   "A": "<p>A specified normal flux constrains a derivative of the field when the conductivity is known. That is a Neumann condition. A specified surface temperature would instead be a Dirichlet condition.</p>",
+   "B": "<p>That is a property of the domain equation, not boundary data.</p>",
+   "C": "<p>A constant solution is much more restrictive than general Dirichlet data.</p>"
+  }
+ },
+ "MCQ-04": {
+  "answer": "B",
+  "page": 5,
+  "why": "<p>Imagine a thin pillbox touching the plane. Insulation prevents energy transfer across the face, so the outward heat flux there obeys</p><span class=\"fl-display\">\\hat{\\mathbf n}\\cdot\\mathbf h=-K\\frac{\\partial T}{\\partial n}=0.</span><p>For positive scalar conductivity the normal temperature gradient vanishes. Heat can still flow along the surface.</p>",
+  "other": {
+   "A": "<p>Only the normal derivative at the surface is constrained; tangential variation may remain.</p>",
+   "C": "<p>Insulation does not require zero temperature.</p>",
+   "D": "<p>A buried source can exist while the boundary remains insulating.</p>"
+  }
+ },
+ "MCQ-05": {
+  "answer": "D",
+  "page": 6,
+  "why": "<p>If <span class=\"fl-inline\">Lu_i=s_i</span> and <span class=\"fl-inline\">Bu_i=g_i</span> with fixed linear operators, the sum solves</p><span class=\"fl-display\">L(u_1+u_2)=s_1+s_2,\\qquad</span><span class=\"fl-display\">B(u_1+u_2)=g_1+g_2.</span><p>For instance, adding two solutions that both equal one on a boundary gives a value of two there. Check that the summed data are the intended data.</p>",
+  "other": {
+   "A": "<p>Superposition is not restricted to any particular geometry.</p>",
+   "B": "<p>Units belong to the dictionary and are irrelevant to linearity.</p>",
+   "C": "<p>A nonunit fixed coefficient can still give a linear equation.</p>"
+  }
+ },
+ "MCQ-06": {
+  "answer": "C",
+  "page": 6,
+  "why": "<p>In an isotropic conductor the local heat flux is <span class=\"fl-inline\">\\mathbf h=-K\\nabla T</span>. For <span class=\"fl-inline\">K&gt;0</span>,</p><span class=\"fl-display\">\\mathbf h\\cdot\\nabla T=-K|\\nabla T|^2\\le0.</span><p>The sign sends heat toward lower temperature. Conductivity times temperature gradient has units of power per area.</p>",
+  "other": {
+   "A": "<p>This lacks a gradient and has the wrong vector character.</p>",
+   "B": "<p>Divergence is set by sources, not directly by conductivity alone.</p>",
+   "D": "<p>The missing minus sign predicts heat flowing toward hotter regions.</p>"
+  }
+ },
+ "MCQ-07": {
+  "answer": "A",
+  "page": 7,
+  "why": "<p>With no change in stored energy, the net power leaving a small volume equals the power generated inside it.</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf h\\cdot d\\mathbf A=\\int_V s\\,dV.</span><p>Apply the divergence theorem and shrink the volume about any regular point to get <span class=\"fl-inline\">\\nabla\\cdot\\mathbf h=s</span>. Both sides have units of <span class=\"fl-inline\">\\mathrm{W/m^3}</span>.</p>",
+  "other": {
+   "B": "<p>It is zero only in source-free steady regions.</p>",
+   "C": "<p>This algebraic rule is neither conservation nor Fourier conduction.</p>",
+   "D": "<p>A vector temperature gradient cannot equal the scalar source rate.</p>"
+  }
+ },
+ "MCQ-08": {
+  "answer": "B",
+  "page": 7,
+  "why": "<p>Surround a length <span class=\"fl-inline\">L</span> of the source by a coaxial cylinder of radius <span class=\"fl-inline\">r</span>. Neglecting end effects, all of the generated power <span class=\"fl-inline\">G</span> leaves through the curved surface.</p><span class=\"fl-display\">2\\pi rL\\,h_r=G,\\qquad h_r=\\frac{G}{2\\pi rL}.</span><p>Doubling the radius doubles the area sharing the same power and halves the flux.</p>",
+  "other": {
+   "A": "<p>Conservation fixes the flux scaling even if conductivity varies radially. Conductivity determines the required temperature gradient.</p>",
+   "C": "<p>With constant conductivity, integrating a <span class=\"fl-inline\">1/r</span> gradient gives a logarithmic temperature difference.</p>",
+   "D": "<p>Outside the source, enclosed power is constant.</p>"
+  }
+ },
+ "MCQ-09": {
+  "answer": "A",
+  "page": 8,
+  "why": "<p>At each radius, Fourier's law gives <span class=\"fl-inline\">-K\\,dT/dr=G/(2\\pi rL)</span>. Integrating from the inner radius <span class=\"fl-inline\">a</span> to the outer radius <span class=\"fl-inline\">b</span> gives</p><span class=\"fl-display\">R_{\\rm th}=\\frac{T(a)-T(b)}{G}</span><span class=\"fl-display\">=\\frac{1}{2\\pi KL}\\int_a^b\\frac{dr}{r}=\\frac{\\ln(b/a)}{2\\pi KL}.</span><p>The logarithm comes from the changing area through which heat passes.</p>",
+  "other": {
+   "B": "<p>Conductivity belongs in the denominator of thermal resistance.</p>",
+   "C": "<p>This has units of power per temperature. The conductance itself would divide <span class=\"fl-inline\">2\\pi KL</span> by the logarithm.</p>",
+   "D": "<p>That flat-slab expression uses a constant cross-sectional area, unlike a cylinder.</p>"
+  }
+ },
+ "MCQ-10": {
+  "answer": "B",
+  "page": 8,
+  "why": "<p>At fixed surface temperatures and radii the steady power through the cylindrical layer is</p><span class=\"fl-display\">G=\\frac{2\\pi KL[T(a)-T(b)]}{\\ln(b/a)}.</span><p>Only <span class=\"fl-inline\">K</span> changes. Replacing it by <span class=\"fl-inline\">2K</span> doubles the power, while the thermal resistance of the layer halves.</p>",
+  "other": {
+   "A": "<p>That would describe the resistance, not the heat rate at fixed temperature difference.</p>",
+   "C": "<p>The two boundary temperatures fix the logarithmic temperature profile. Doubling <span class=\"fl-inline\">K</span> at the same gradient doubles the magnitude of the heat flux <span class=\"fl-inline\">-K\\nabla T</span>.</p>",
+   "D": "<p>There is no squared conductivity in the linear model.</p>"
+  }
+ },
+ "MCQ-11": {
+  "answer": "C",
+  "page": 9,
+  "why": "<p>Outside a point source of power <span class=\"fl-inline\">G</span>, conservation gives <span class=\"fl-inline\">h_r=G/(4\\pi r^2)</span>. Use <span class=\"fl-inline\">h_r=-K\\,dT/dr</span> and fix the temperature at infinity.</p><span class=\"fl-display\">T(r)-T_\\infty=\\int_r^\\infty\\frac{G\\,ds}{4\\pi K s^2}</span><span class=\"fl-display\">=\\frac{G}{4\\pi Kr}.</span><p>One radial integration changes the inverse-square flux into an inverse-distance temperature rise.</p>",
+  "other": {
+   "A": "<p>That is the flux scaling, not the temperature scaling.</p>",
+   "B": "<p>A quadratic profile occurs inside a uniform volume source, not outside a point source.</p>",
+   "D": "<p>A logarithm belongs to two-dimensional or cylindrical spreading.</p>"
+  }
+ },
+ "MCQ-12": {
+  "answer": "D",
+  "page": 9,
+  "why": "<p>Set the plane at <span class=\"fl-inline\">z=0</span>. Equal sources at <span class=\"fl-inline\">z=\\pm a</span> give a temperature even in <span class=\"fl-inline\">z</span>. Its derivative is odd and therefore zero on the plane. Fourier's law then gives zero normal flux everywhere on the insulating surface.</p>",
+  "other": {
+   "A": "<p>It changes normalization but does not enforce pointwise normal cancellation.</p>",
+   "B": "<p>Insulation prevents normal flow, not tangential variation or a temperature rise.</p>",
+   "C": "<p>Opposite signs produce a temperature rise odd in <span class=\"fl-inline\">z</span>, fixing the surface temperature instead of its normal derivative.</p>"
+  }
+ },
+ "MCQ-13": {
+  "answer": "B",
+  "page": 10,
+  "why": "<p>At the surface point above the source, both the real source and its same-sign image are a distance <span class=\"fl-inline\">a</span> away. Their temperature rises add.</p><span class=\"fl-display\">\\Delta T(0)=2\\frac{G}{4\\pi Ka}=\\frac{G}{2\\pi Ka}.</span><p>The normal derivatives cancel, although the scalar rise doubles.</p>",
+  "other": {
+   "A": "<p>The same-sign image adds a second equal contribution.</p>",
+   "C": "<p>That would follow from opposite signs and a fixed-temperature boundary.</p>",
+   "D": "<p>The insulating boundary redirects rather than removes the ideal heat flow.</p>"
+  }
+ },
+ "MCQ-14": {
+  "answer": "D",
+  "page": 10,
+  "why": "<p>Divide the rise at radius <span class=\"fl-inline\">\\rho</span> by its value at the center. The unknown power and conductivity cancel.</p><span class=\"fl-display\">\\frac{a}{\\sqrt{\\rho^2+a^2}}=\\frac12</span><span class=\"fl-display\">\\Longrightarrow\\quad \\rho^2+a^2=4a^2.</span><p>Hence <span class=\"fl-inline\">\\rho=\\sqrt3\\,a</span> since the lateral distance is nonnegative.</p>",
+  "other": {
+   "A": "<p>This gives <i>1/√(5)</i>, smaller than one half.</p>",
+   "B": "<p>This gives <i>1/√(2)</i>, not one half.</p>",
+   "C": "<p>At <span class=\"fl-inline\">\\rho=a/2</span> the ratio is <span class=\"fl-inline\">2/\\sqrt5</span>, which is still close to the peak.</p>"
+  }
+ },
+ "MCQ-15": {
+  "answer": "A",
+  "page": 11,
+  "why": "<p>Perfect thermal contact gives <span class=\"fl-inline\">T_1=T_2</span>. A thin pillbox crossing the interface has no net generation or storage. Along the same normal direction on both sides this requires</p><span class=\"fl-display\">-K_1\\partial_nT_1=-K_2\\partial_nT_2.</span><p>The normal gradients can differ when the conductivities differ.</p>",
+  "other": {
+   "B": "<p>No general interface law requires matching curvature.</p>",
+   "C": "<p>Materials may have different conductivities, so their gradients adjust.</p>",
+   "D": "<p>Normal flux conservation is the direct no-accumulation condition.</p>"
+  }
+ },
+ "MCQ-16": {
+  "answer": "C",
+  "page": 11,
+  "why": "<p>In the small-slope approximation, the vertical displacement <span class=\"fl-inline\">u</span> obeys</p><span class=\"fl-display\">\\nabla_\\perp\\cdot(\\tau\\nabla_\\perp u)=-f.</span><p>Compare this with <span class=\"fl-inline\">\\nabla\\cdot(\\epsilon\\nabla\\phi)=-\\rho</span>. The height corresponds to potential, tension to permittivity, and transverse load to source density in the two-dimensional model.</p>",
+  "other": {
+   "A": "<p>Tension maps to a material coefficient, not the scalar potential.</p>",
+   "B": "<p>The chapter's analog is static and has no frequency.</p>",
+   "D": "<p>Mass does not enter the static equilibrium equation.</p>"
+  }
+ },
+ "MCQ-17": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>The slopes on opposite sides of a small patch differ slightly. Their vertical tension components give a net force per projected area <span class=\"fl-inline\">\\tau(u_{xx}+u_{yy})</span>. Balancing a signed load <span class=\"fl-inline\">f</span> gives</p><span class=\"fl-display\">\\tau\\nabla_\\perp^2u+f=0,\\qquad \\nabla_\\perp^2u=-f/\\tau.</span><p>A positive load thus produces negative curvature in the sum of the two directions.</p>",
+  "other": {
+   "B": "<p>The sign and dimensions are both incorrect.</p>",
+   "C": "<p>Force balance involves changes of slope, hence second spatial derivatives.</p>",
+   "D": "<p>That is a temporal acceleration and does not describe static equilibrium.</p>"
+  }
+ },
+ "MCQ-18": {
+  "answer": "A",
+  "page": 12,
+  "why": "<p>If a section is inclined at angle <span class=\"fl-inline\">\\theta</span>, its slope is <span class=\"fl-inline\">s=\\tan\\theta</span>. The vertical component of tension per unit length is</p><span class=\"fl-display\">\\tau\\sin\\theta=\\frac{\\tau s}{\\sqrt{1+s^2}}\\simeq\\tau s.</span><p>The approximation requires <span class=\"fl-inline\">|s|\\ll1</span> wherever it is applied. It does not constrain the absolute height.</p>",
+  "other": {
+   "B": "<p>The local derivation works for varying load if slopes stay small.</p>",
+   "C": "<p>Mass is irrelevant in static balance and would not justify the geometry.</p>",
+   "D": "<p>A membrane can be shifted vertically without changing its slopes. The small-angle approximation depends on height differences per horizontal distance, so the entire rim may sit above zero.</p>"
+  }
+ },
+ "MCQ-19": {
+  "answer": "B",
+  "page": 13,
+  "why": "<p>The rod enforces <span class=\"fl-inline\">u=u_0</span> on its contact line. A conductor maintained at potential <span class=\"fl-inline\">\\phi_0</span> imposes the same type of Dirichlet data. The force on the rod, like the charge required on the conductor, is determined by the solution.</p>",
+  "other": {
+   "A": "<p>Insulation fixes normal flux, not height.</p>",
+   "C": "<p>The rod supplies Dirichlet data and does not represent a material coefficient.</p>",
+   "D": "<p>That fixes a flux jump rather than the scalar value.</p>"
+  }
+ },
+ "MCQ-20": {
+  "answer": "C",
+  "page": 13,
+  "why": "<p>With uniform tension, no load and axial symmetry, the membrane equation reduces to</p><span class=\"fl-display\">\\frac1r\\frac{d}{dr}\\left(r\\frac{du}{dr}\\right)=0.</span><p>Thus <span class=\"fl-inline\">r\\,du/dr=A</span>. A second integration gives <span class=\"fl-inline\">u(r)=u(a)+A\\ln(r/a)</span> for inner radius <span class=\"fl-inline\">a&gt;0</span>. The outer height fixes <span class=\"fl-inline\">A</span>.</p>",
+  "other": {
+   "A": "<p>The standard result assumes constant tension.</p>",
+   "B": "<p>The membrane is a two-dimensional scalar problem, not a spherical one.</p>",
+   "D": "<p>For example, <span class=\"fl-inline\">u=x</span> is harmonic and linear. The logarithm here follows from radial symmetry in two dimensions.</p>"
+  }
+ },
+ "MCQ-21": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>With areal mass density <span class=\"fl-inline\">\\mu</span> and constant tension <span class=\"fl-inline\">\\tau</span>, Newton's law for a small vibrating patch gives</p><span class=\"fl-display\">\\mu\\frac{\\partial^2u}{\\partial t^2}=\\tau\\nabla_\\perp^2u+f.</span><p>Initial displacement and velocity now affect the solution. Only the static limit drops the inertial term and restores the electrostatic analogy.</p>",
+  "other": {
+   "A": "<p>A scalar height is precisely what supports the static analogy.</p>",
+   "B": "<p>Fixed boundaries are compatible with both static and dynamic membrane equations.</p>",
+   "C": "<p>Different units do not prevent a mathematical analogy.</p>"
+  }
+ },
+ "MCQ-22": {
+  "answer": "D",
+  "page": 14,
+  "why": "<p>More neutrons typically arrive from the denser side of a small surface than from the less dense side. For positive scalar diffusion coefficient <span class=\"fl-inline\">D</span>, the resulting number current points down the density gradient.</p><span class=\"fl-display\">\\mathbf J=-D\\nabla N.</span><p>Multiplying <span class=\"fl-inline\">\\mathrm{m^2/s}</span> by a number-density gradient in <span class=\"fl-inline\">\\mathrm{m^{-4}}</span> gives particles per area per time.</p>",
+  "other": {
+   "A": "<p>The sign would drive particles toward higher density.</p>",
+   "B": "<p>This lacks a gradient and has incorrect units for current.</p>",
+   "C": "<p>Divergence is determined by source and accumulation, not by the coefficient alone.</p>"
+  }
+ },
+ "MCQ-23": {
+  "answer": "C",
+  "page": 15,
+  "why": "<p>For independent isotropic flight directions and exponentially distributed path lengths <span class=\"fl-inline\">s</span> of mean <span class=\"fl-inline\">\\ell</span>, <span class=\"fl-inline\">\\langle s^2\\rangle=2\\ell^2</span>. In a long time <span class=\"fl-inline\">t</span> there are about <span class=\"fl-inline\">vt/\\ell</span> flights. The cross terms in the mean squared displacement average to zero.</p><span class=\"fl-display\">6Dt\\simeq\\frac{vt}{\\ell}\\,2\\ell^2,\\qquad D\\simeq\\frac{\\ell v}{3}.</span><p>The result has units of area per time.</p>",
+  "other": {
+   "A": "<p>The ratio <span class=\"fl-inline\">v/\\ell</span> counts flights per unit time. A diffusion coefficient must have units of area per time, requiring a further length squared.</p>",
+   "B": "<p>The units are fourth power of length per time squared.</p>",
+   "D": "<p>The units are time, not area per time.</p>"
+  }
+ },
+ "MCQ-24": {
+  "answer": "A",
+  "page": 15,
+  "why": "<p>Count production as positive and outward flow as a loss from a fixed volume. The local number balance is</p><span class=\"fl-display\">\\partial_t N=S-\\nabla\\cdot\\mathbf J.</span><p>In a steady state the stored number no longer changes, so the divergence equals the net source rate <span class=\"fl-inline\">S</span>.</p>",
+  "other": {
+   "B": "<p>With outward flux convention, positive production gives positive divergence.</p>",
+   "C": "<p>That would ignore diffusion and is not the steady condition.</p>",
+   "D": "<p>A vector current cannot equal a scalar production density.</p>"
+  }
+ },
+ "MCQ-25": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>The gradient law describes a current averaged over many collisions. If the density changes over length <span class=\"fl-inline\">L</span>, the approximation needs <span class=\"fl-inline\">\\ell/L\\ll1</span> and weak angular bias. Very near a source or boundary a few directed flights can dominate and a scalar diffusion law can lose accuracy.</p>",
+  "other": {
+   "A": "<p>They move between scattering events; their speed helps set <i>D</i>.</p>",
+   "B": "<p>Conservation with explicit sources and sinks is central to the model.</p>",
+   "C": "<p>The Laplacian is naturally three-dimensional here.</p>"
+  }
+ },
+ "MCQ-26": {
+  "answer": "D",
+  "page": 16,
+  "why": "<p>For <span class=\"fl-inline\">r&lt;a</span>, production in a ball of radius <span class=\"fl-inline\">r</span> equals its outward current. Divide <span class=\"fl-inline\">S_0(4\\pi r^3/3)</span> by <span class=\"fl-inline\">4\\pi r^2</span> to get <span class=\"fl-inline\">J_r=S_0r/3</span>. Integrate Fick's law from the regular center.</p><span class=\"fl-display\">N(r)=N(0)-\\int_0^r\\frac{S_0s}{3D}\\,ds</span><span class=\"fl-display\">=N(0)-\\frac{S_0r^2}{6D}.</span>",
+  "other": {
+   "A": "<p>Uniform production does not cancel outward diffusive leakage locally.</p>",
+   "B": "<p>That exterior form is singular and cannot describe a regular finite center.</p>",
+   "C": "<p>No absorption length or screened equation is present in the ideal model.</p>"
+  }
+ },
+ "MCQ-27": {
+  "answer": "B",
+  "page": 17,
+  "why": "<p>For every <span class=\"fl-inline\">r&gt;a</span> the enclosed production is the same, so <span class=\"fl-inline\">4\\pi r^2 J_r</span> is constant. With <span class=\"fl-inline\">N(\\infty)=0</span> and constant <span class=\"fl-inline\">D</span>,</p><span class=\"fl-display\">N(r)=\\int_r^\\infty\\frac{J_r(s)}{D}\\,ds\\propto\\frac1r.</span><p>The current falls one power of radius faster than the density.</p>",
+  "other": {
+   "A": "<p>That grows at infinity and violates the far-field condition.</p>",
+   "C": "<p>The chosen infinite-medium condition makes density vanish far away.</p>",
+   "D": "<p>That is the current scaling; density is its radial integral.</p>"
+  }
+ },
+ "MCQ-28": {
+  "answer": "C",
+  "page": 17,
+  "why": "<p>The exterior solution at the source edge gives <span class=\"fl-inline\">N(a)=S_0a^2/(3D)</span>. The interior quadratic raises the center above the edge by <span class=\"fl-inline\">S_0a^2/(6D)</span>. Dividing yields</p><span class=\"fl-display\">\\frac{N(0)}{N(a)}=1+\\frac{1/6}{1/3}=\\frac32.</span><p>All dimensional parameters cancel for the same diffusion coefficient inside and outside.</p>",
+  "other": {
+   "A": "<p>A ratio must be dimensionless and cannot retain dimensional parameters.</p>",
+   "B": "<p>That would incorrectly assume uniform density.</p>",
+   "D": "<p>The exact geometric ratio is smaller.</p>"
+  }
+ },
+ "MCQ-29": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>At the edge <span class=\"fl-inline\">N(a)=S_0a^2/(3D)</span> and at the center <span class=\"fl-inline\">N(0)=S_0a^2/(2D)</span>. With production per volume and diffusivity fixed, both scale with <span class=\"fl-inline\">a^2</span>. Replacing <span class=\"fl-inline\">a</span> by <span class=\"fl-inline\">2a</span> multiplies both by four and leaves their ratio unchanged.</p>",
+  "other": {
+   "B": "<p>The radius enters quadratically, not linearly.</p>",
+   "C": "<p>Total production scales as volume, but density also reflects spreading geometry.</p>",
+   "D": "<p>The diffusion distance and total production both change.</p>"
+  }
+ },
+ "MCQ-30": {
+  "answer": "A",
+  "page": 18,
+  "why": "<p>Integrate the steady conservation equation over a shell straddling <span class=\"fl-inline\">r=a</span>. The finite source in a shell of vanishing thickness contributes vanishing production, so <span class=\"fl-inline\">J_r</span> is continuous. With no interface barrier the density is continuous too.</p><span class=\"fl-display\">J_r(a^-)=J_r(a^+)=\\frac{S_0a}{3}.</span><p>The source step changes the curvature of the density profile.</p>",
+  "other": {
+   "B": "<p>The source itself jumps from <i>S<sub>0</sub></i> to zero.</p>",
+   "C": "<p>The second derivative changes because the source changes.</p>",
+   "D": "<p>Global production is conserved, but local matching also requires field and flux continuity.</p>"
+  }
+ },
+ "MCQ-31": {
+  "answer": "A",
+  "page": 19,
+  "why": "<p>With a loss rate <span class=\"fl-inline\">\\Lambda N</span> and no exterior production, the steady equation is <span class=\"fl-inline\">D\\nabla^2N-\\Lambda N=0</span>. For spherical symmetry set <span class=\"fl-inline\">w=rN</span>. Then</p><span class=\"fl-display\">w''=\\frac{w}{L^2},\\qquad L=\\sqrt{D/\\Lambda}.</span><p>Reject the growing branch at infinity. The remaining density is <span class=\"fl-inline\">N=Ce^{-r/L}/r</span>, which falls faster than the unscreened profile.</p>",
+  "other": {
+   "B": "<p>Laplace's equation is recovered only when the sink vanishes.</p>",
+   "C": "<p>The modified differential equation still requires data.</p>",
+   "D": "<p>A sink does not remove spatial gradients.</p>"
+  }
+ },
+ "MCQ-32": {
+  "answer": "C",
+  "page": 19,
+  "why": "<p>For a fluid with no mass sources, local conservation reads</p><span class=\"fl-display\">\\partial_t\\rho+\\nabla\\cdot(\\rho\\mathbf v)=0.</span><p>Constant positive density removes the time derivative and factors out of the divergence, leaving <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span>. The fluid can still rotate.</p>",
+  "other": {
+   "A": "<p>Incompressible fluid can move while preserving volume.</p>",
+   "B": "<p>That is irrotationality, a separate requirement.</p>",
+   "D": "<p>This does not follow directly from incompressibility alone.</p>"
+  }
+ },
+ "MCQ-33": {
+  "answer": "A",
+  "page": 20,
+  "why": "<p>In a simply connected region a smooth curl-free velocity has zero circulation around every closed loop by Stokes' theorem. A path integral from a fixed reference point therefore defines a single-valued potential. With the chapter's sign convention,</p><span class=\"fl-display\">\\psi(B)-\\psi(A)=-\\int_A^B\\mathbf v\\cdot d\\boldsymbol\\ell.</span><p>Taking a gradient recovers <span class=\"fl-inline\">\\mathbf v=-\\nabla\\psi</span>.</p>",
+  "other": {
+   "B": "<p>Direction can vary and circulation can remain even at constant speed.</p>",
+   "C": "<p>Pressure is not the mathematical integrability condition.</p>",
+   "D": "<p>Rigid rotation has zero divergence and nonzero circulation, so incompressibility alone is insufficient.</p>"
+  }
+ },
+ "MCQ-34": {
+  "answer": "B",
+  "page": 20,
+  "why": "<p>Irrotationality permits <span class=\"fl-inline\">\\mathbf v=-\\nabla\\psi</span> here. Incompressibility then gives <span class=\"fl-inline\">0=\\nabla\\cdot\\mathbf v=-\\nabla^2\\psi</span>. The steady inviscid model uses a stationary impermeable boundary with tangential slip permitted. These conditions describe the chapter's sphere problem.</p>",
+  "other": {
+   "A": "<p>Viscosity and no-slip require different equations and surface behavior.</p>",
+   "C": "<p>Every listed feature conflicts with the ideal potential-flow construction.</p>",
+   "D": "<p>Thermal uniformity does not enforce divergence and curl conditions.</p>"
+  }
+ },
+ "MCQ-35": {
+  "answer": "B",
+  "page": 21,
+  "why": "<p>The sphere is stationary and the outward normal is radial. Impermeability requires <span class=\"fl-inline\">\\mathbf v\\cdot\\hat{\\mathbf r}=0</span>, or</p><span class=\"fl-display\">v_r(a,\\theta)=-\\partial_r\\psi(a,\\theta)=0.</span><p>The potential may vary along the surface, allowing tangential flow.</p>",
+  "other": {
+   "A": "<p>The far field is a nonzero uniform stream.</p>",
+   "C": "<p>No penetration fixes a derivative, not necessarily the potential value.</p>",
+   "D": "<p>The ideal inviscid model permits tangential slip.</p>"
+  }
+ },
+ "MCQ-36": {
+  "answer": "D",
+  "page": 21,
+  "why": "<p>The uniform term <span class=\"fl-inline\">-v_0r\\cos\\theta</span> contributes a normal velocity <span class=\"fl-inline\">v_0\\cos\\theta</span> at the sphere. A harmonic correction <span class=\"fl-inline\">A\\cos\\theta/r^2</span> contributes <span class=\"fl-inline\">2A\\cos\\theta/a^3</span> there. Its coefficient can cancel the original term for every angle while its velocity falls as <span class=\"fl-inline\">1/r^3</span> at large radius.</p>",
+  "other": {
+   "A": "<p>It is chosen to cancel radial velocity, not impose no-slip.</p>",
+   "B": "<p>A dipole has no net source flux and the physical domain excludes the sphere interior.</p>",
+   "C": "<p>The construction remains inviscid potential flow.</p>"
+  }
+ },
+ "MCQ-37": {
+  "answer": "A",
+  "page": 22,
+  "why": "<p>Start with <span class=\"fl-inline\">\\psi=(-v_0r+A/r^2)\\cos\\theta</span> and use <span class=\"fl-inline\">\\mathbf v=-\\nabla\\psi</span>. No penetration gives</p><span class=\"fl-display\">v_r(a,\\theta)=(v_0+2A/a^3)\\cos\\theta=0,</span><p>so <span class=\"fl-inline\">A=-v_0a^3/2</span>. Substituting yields</p><span class=\"fl-display\">\\psi=-v_0\\cos\\theta\\left(r+\\frac{a^3}{2r^2}\\right).</span><p>The correction decays and the prescribed uniform stream remains at infinity.</p>",
+  "other": {
+   "B": "<p>This is a monopole-like source or sink and has the wrong far-field behavior.</p>",
+   "C": "<p>This lacks angular dependence and does not represent a uniform vector flow along one axis.</p>",
+   "D": "<p>The coefficient and sign do not satisfy zero normal velocity on the sphere.</p>"
+  }
+ },
+ "MCQ-38": {
+  "answer": "A",
+  "page": 22,
+  "why": "<p>Differentiating the sphere potential along increasing polar angle gives the signed component</p><span class=\"fl-display\">v_\\theta=-\\frac1r\\partial_\\theta\\psi</span><span class=\"fl-display\">=-v_0\\sin\\theta\\left(1+\\frac{a^3}{2r^3}\\right).</span><p>At <span class=\"fl-inline\">r=a</span> and <span class=\"fl-inline\">\\theta=\\pi/2</span> it equals <span class=\"fl-inline\">-3v_0/2</span>. The requested speed is its positive magnitude.</p>",
+  "other": {
+   "B": "<p>The dipole correction adds <span class=\"fl-inline\">v_0/2</span> to the uniform tangential speed <span class=\"fl-inline\">v_0</span> there. This choice counts only the correction.</p>",
+   "C": "<p>The dipole adds half the uniform tangential speed at the equator. A factor of two applies to a different geometry, the circular cylinder.</p>",
+   "D": "<p>Zero speed occurs at the stagnation poles, not the equator.</p>"
+  }
+ },
+ "MCQ-39": {
+  "answer": "D",
+  "page": 23,
+  "why": "<p>On the surface the solution gives <span class=\"fl-inline\">v_r=0</span> and <span class=\"fl-inline\">v_\\theta=-(3v_0/2)\\sin\\theta</span>. Except at the poles the tangential velocity is nonzero. A stationary no-slip wall would require both components to vanish.</p>",
+  "other": {
+   "A": "<p>That is exactly the boundary condition used to choose the solution.</p>",
+   "B": "<p>The harmonic potential yields divergence-free flow.</p>",
+   "C": "<p>The uniform term ensures this far-field behavior.</p>"
+  }
+ },
+ "MCQ-40": {
+  "answer": "C",
+  "page": 23,
+  "why": "<p>Points at polar angles <span class=\"fl-inline\">\\theta</span> and <span class=\"fl-inline\">\\pi-\\theta</span> on the ideal sphere have equal speeds. Bernoulli's relation gives equal pressures there, so their axial pressure forces cancel. The inviscid model has no shear stress. Viscous shear and an asymmetric separated wake can each produce drag in real flow.</p>",
+  "other": {
+   "A": "<p>The mathematical analog uses a zero-normal-flux excluded sphere, not charge on a conductor.</p>",
+   "B": "<p>They do, but boundary-layer physics changes the force.</p>",
+   "D": "<p>Real fluids still obey mass conservation. Viscous stresses and separation can alter the momentum flux in the wake without destroying mass.</p>"
+  }
+ },
+ "MCQ-41": {
+  "answer": "B",
+  "page": 24,
+  "why": "<p>Let <span class=\"fl-inline\">\\theta</span> be the angle between the surface normal pointing toward the source and the direction from the patch to the source. A patch <span class=\"fl-inline\">dA</span> presents the projected area <span class=\"fl-inline\">dA\\cos\\theta</span> to incoming rays. It intercepts less power as it tilts and approaches zero interception at grazing incidence.</p>",
+  "other": {
+   "A": "<p>Distance spreading and projection both apply.</p>",
+   "C": "<p>The isotropic source emission is unchanged; only intercepted power per area changes.</p>",
+   "D": "<p>Vacuum light speed is independent of incidence angle.</p>"
+  }
+ },
+ "MCQ-42": {
+  "answer": "D",
+  "page": 24,
+  "why": "<p>The distance from an isotropic source of strength <span class=\"fl-inline\">S</span> per solid angle to the patch is <span class=\"fl-inline\">r=\\sqrt{\\rho^2+z^2}</span>. The patch subtends a solid angle per area of <span class=\"fl-inline\">(z/r)/r^2</span>, so</p><span class=\"fl-display\">I_n=\\frac{S}{r^2}\\frac{z}{r}=\\frac{Sz}{(\\rho^2+z^2)^{3/2}}.</span><p>Directly below the source this reduces to <span class=\"fl-inline\">S/z^2</span>.</p>",
+  "other": {
+   "A": "<p>Inverse-square spreading gives the flux through a patch normal to the ray. The horizontal patch presents only the fraction <span class=\"fl-inline\">\\cos\\theta=z/r</span> of its area to that ray.</p>",
+   "B": "<p>That would project onto a lateral rather than vertical normal.</p>",
+   "C": "<p>This grows rather than decays with distance and is dimensionless.</p>"
+  }
+ },
+ "MCQ-43": {
+  "answer": "C",
+  "page": 25,
+  "why": "<p>Both the ray flux vector and a point-charge field have a radial <span class=\"fl-inline\">1/r^2</span> dependence. Power crossing a patch depends on the projection through the area. With the normal chosen along the incoming side of the ray path,</p><span class=\"fl-display\">I_n=\\frac{S}{r^2}|\\hat{\\mathbf r}\\cdot\\hat{\\mathbf n}|.</span><p>A ray parallel to the plane gives no incident flux through it.</p>",
+  "other": {
+   "A": "<p>An electrostatic field is curl free and curl does not represent incident power.</p>",
+   "B": "<p>Potential falls as inverse distance and lacks the projection needed for illumination.</p>",
+   "D": "<p>Tangential rays have zero projected interception by an ideal plane.</p>"
+  }
+ },
+ "MCQ-44": {
+  "answer": "C",
+  "page": 25,
+  "why": "<p>The nonzero lateral harmonic has wavenumber <span class=\"fl-inline\">k_n=2\\pi n/b</span> for <span class=\"fl-inline\">n&gt;0</span>. In the source-free half-space Laplace's equation gives <span class=\"fl-inline\">F_n''=k_n^2F_n</span>. Only the decreasing exponential stays bounded at large positive height.</p><span class=\"fl-display\">F_n(z)=F_n(0)e^{-2\\pi n z/b}.</span>",
+  "other": {
+   "A": "<p>The growing branch violates bounded far-field behavior.</p>",
+   "B": "<p>Periodic spatial modes have exponential, wavenumber-dependent decay.</p>",
+   "D": "<p>Only the zero harmonic can persist without exponential attenuation.</p>"
+  }
+ },
+ "MCQ-45": {
+  "answer": "A",
+  "page": 26,
+  "why": "<p>For an infinite periodic plane, power crossing one repeat area is conserved as height changes. This fixes the mean illumination. Spatial variations have factors <span class=\"fl-inline\">e^{-kz}</span>, so among the present nonzero modes the smallest wavenumber has the longest range.</p>",
+  "other": {
+   "B": "<p>Short-wavelength detail has the largest decay exponent.</p>",
+   "C": "<p>Decay rate is proportional to harmonic index.</p>",
+   "D": "<p>Physical illumination is nonnegative; Fourier components can have signs but their sum represents the pattern.</p>"
+  }
+ },
+ "MCQ-46": {
+  "answer": "C",
+  "page": 26,
+  "why": "<p>For <span class=\"fl-inline\">0&lt;\\delta&lt;1</span> and unit first-harmonic coefficient, take logarithms of the ripple inequality.</p><span class=\"fl-display\">e^{-2\\pi z/b}\\le\\delta</span><span class=\"fl-display\">\\Longrightarrow\\quad 2\\pi z/b\\ge\\ln(1/\\delta).</span><p>Since the logarithm is positive, <span class=\"fl-inline\">b\\le2\\pi z/\\ln(1/\\delta)</span>. Closer spacing suppresses the variation.</p>",
+  "other": {
+   "A": "<p>A much smaller spacing may also work. This equality does not give the limiting spacing obtained from the exponential dependence.</p>",
+   "B": "<p>The inequality direction and algebra are wrong; wider spacing increases ripple.</p>",
+   "D": "<p>This has inverse-length units and cannot be a spacing.</p>"
+  }
+ },
+ "MCQ-47": {
+  "answer": "C",
+  "page": 27,
+  "why": "<p>For comparable source coefficients, the second harmonic relative to the first contains an extra factor <span class=\"fl-inline\">e^{-2\\pi z/b}</span>. At <span class=\"fl-inline\">z=b</span> this is only about <span class=\"fl-inline\">0.0019</span>. At <span class=\"fl-inline\">z=0.05b</span> it is about <span class=\"fl-inline\">0.73</span>, so several harmonics may be needed close to the lamps.</p>",
+  "other": {
+   "A": "<p>Periodic harmonic solutions are precisely the basis of the estimate.</p>",
+   "B": "<p>Radiant contributions do not reverse sign.</p>",
+   "D": "<p>The mean is fixed by the emitted power per repeat interval. Near the lamps a growing number of nonzero harmonics is needed to represent the narrow peaks.</p>"
+  }
+ },
+ "MCQ-48": {
+  "answer": "B",
+  "page": 27,
+  "why": "<p>Local conservation <span class=\"fl-inline\">\\nabla\\cdot\\mathbf F=s</span> combined with a linear gradient response <span class=\"fl-inline\">\\mathbf F=-c\\nabla u</span> gives</p><span class=\"fl-display\">\\nabla\\cdot(c\\nabla u)=-s.</span><p>Heat and particle transport can share this structure while having different carriers, units and microscopic explanations. The boundary conditions decide which solutions can be transferred.</p>",
+  "other": {
+   "A": "<p>A field variable is not a material substance.</p>",
+   "C": "<p>Dynamics, nonlinearity, microscopic behavior, and many other operators exist.</p>",
+   "D": "<p>They are essential to a valid translation.</p>"
+  }
+ },
+ "MCQ-49": {
+  "answer": "B",
+  "page": 28,
+  "why": "<p>A cylindrical temperature proportional to <span class=\"fl-inline\">\\ln(r/a)</span> solves the source-free equation away from the axis for any multiplier. Only the boundary temperatures or the integrated power fix its coefficient. Checking the units, flux and limiting behavior can then expose a sign or normalization error.</p>",
+  "other": {
+   "A": "<p>Visual familiarity cannot detect a wrong sign, coefficient, or boundary.</p>",
+   "C": "<p>A lone number cannot establish dimensional or boundary consistency.</p>",
+   "D": "<p>Symbol names carry no physical guarantee.</p>"
+  }
+ },
+ "MCQ-50": {
+  "answer": "D",
+  "page": 28,
+  "why": "<p>For concentric circles with fixed values <span class=\"fl-inline\">u(a)</span> and <span class=\"fl-inline\">u(b)</span>, define the normalized height, temperature or potential as</p><span class=\"fl-display\">\\frac{u(r)-u(a)}{u(b)-u(a)}=\\frac{\\ln(r/a)}{\\ln(b/a)}.</span><p>With uniform coefficients, no sources and unequal boundary values, all three fields have the same fraction at the same radius. For instance <span class=\"fl-inline\">r=\\sqrt{ab}</span> gives one half.</p>",
+  "other": {
+   "A": "<p>Conductivity, permittivity, tension, and diffusion coefficient have different meanings and units.</p>",
+   "B": "<p>Microscopic physics is specifically what the analog need not share.</p>",
+   "C": "<p>Energy functionals differ between physical systems.</p>"
+  }
+ },
+ "FRQ-01": {
+  "page": 29,
+  "why": "<p><b>(a)</b> Define the outward transport flux <span class=\"fl-inline\">\\mathbf F=-c\\nabla u</span>. Then the given equation becomes <span class=\"fl-inline\">\\nabla\\cdot\\mathbf F=s</span>. Applying the divergence theorem to a volume <span class=\"fl-inline\">V</span> gives</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf F\\cdot\\hat{\\mathbf n}\\,dA=\\int_V s\\,dV.</span><p>A positive net source produces positive net outward flow.</p><p><b>(b)</b> For steady heat conduction, <span class=\"fl-inline\">u</span> is temperature <span class=\"fl-inline\">T</span>, <span class=\"fl-inline\">c</span> is conductivity <span class=\"fl-inline\">K</span> and <span class=\"fl-inline\">\\mathbf F</span> is heat flux <span class=\"fl-inline\">\\mathbf h</span>. The source <span class=\"fl-inline\">s</span> is thermal power generated per volume.</p><span class=\"fl-display\">\\mathbf h=-K\\nabla T,\\qquad \\nabla\\cdot\\mathbf h=s.</span><p>Flux has units of <span class=\"fl-inline\">\\mathrm{W/m^2}</span> and its divergence has units of <span class=\"fl-inline\">\\mathrm{W/m^3}</span>.</p><p><b>(c)</b> A wall held at temperature <span class=\"fl-inline\">T_w</span> gives Dirichlet data <span class=\"fl-inline\">T=T_w</span>. A perfectly insulating surface has <span class=\"fl-inline\">\\hat{\\mathbf n}\\cdot\\mathbf h=0</span>. For finite positive scalar conductivity, Fourier's law gives the homogeneous Neumann condition <span class=\"fl-inline\">\\partial_nT=0</span> there.</p><p><b>(d)</b> An electrostatic solution cannot identify the microscopic heat carriers. It also says nothing about how quickly the temperature settles, since the steady equation contains no heat capacity. Even a valid transfer of shape requires independent thermal coefficients, units and boundary data.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define the flux with its sign. Recover the local conservation law. Relate the total source to the outward flux.</li><li><b>Part (b), 3 points.</b> Map the scalar and coefficient. Give the thermal flux relation. Identify the source as a rate per volume.</li><li><b>Part (c), 3 points.</b> Give a prescribed-temperature example. Interpret insulation as zero normal flux. State the condition for a zero normal derivative.</li><li><b>Part (d), 3 points.</b> Identify two distinct limits on inference. Explain one using missing physical information. State what must be supplied to use the analogy.</li></ul><h4>Alternative approach</h4><p>Any notation for flux earns full credit if its sign is carried consistently and conservation is stated.</p><h4>Common errors</h4><p>An electric potential and a temperature have different units. Copying a solution also requires matching the boundary data, including the signs assigned to normal fluxes.</p>"
+ },
+ "FRQ-02": {
+  "page": 30,
+  "why": "<p><b>(a)</b> Neglect heat lost through the ends. Every coaxial cylinder between <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">b</span> then carries the same total power <span class=\"fl-inline\">G</span> across an area <span class=\"fl-inline\">2\\pi rL</span>. By radial symmetry,</p><span class=\"fl-display\">2\\pi rLh_r=G,\\qquad h_r(r)=\\frac{G}{2\\pi rL}.</span><p>Positive <span class=\"fl-inline\">G</span> means outward flow.</p><p><b>(b)</b> For a homogeneous shell with constant conductivity <span class=\"fl-inline\">K</span>, Fourier's law gives <span class=\"fl-inline\">dT/dr=-G/(2\\pi KLr)</span>. Integrating from <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">r</span> and using <span class=\"fl-inline\">T(a)=T_1</span> gives</p><span class=\"fl-display\">T(r)=T_1-\\frac{G}{2\\pi KL}\\ln\\frac ra.</span><p>At <span class=\"fl-inline\">r=b</span> this must equal <span class=\"fl-inline\">T_2</span>. Eliminating <span class=\"fl-inline\">G</span> gives</p><span class=\"fl-display\">T(r)=T_1+(T_2-T_1)\\frac{\\ln(r/a)}{\\ln(b/a)}.</span><p><b>(c)</b> Solve the outer boundary equation for the power. The resistance is the temperature drop per watt.</p><span class=\"fl-display\">G=\\frac{2\\pi KL(T_1-T_2)}{\\ln(b/a)},</span><span class=\"fl-display\">R_{\\rm th}=\\frac{T_1-T_2}{G}=\\frac{\\ln(b/a)}{2\\pi KL}.</span><p>For <span class=\"fl-inline\">T_1&gt;T_2</span> the power and resistance are both positive.</p><p><b>(d)</b> With ideal contact and no source at <span class=\"fl-inline\">c</span>, temperature and radial heat flux are continuous. Thus both layers carry the same <span class=\"fl-inline\">G</span> and the temperature drops add.</p><span class=\"fl-display\">R_{\\rm th}=\\frac{\\ln(c/a)}{2\\pi K_1L}+\\frac{\\ln(b/c)}{2\\pi K_2L}.</span><p>If <span class=\"fl-inline\">K_1=K_2</span> the logarithms combine to recover the single shell.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Choose a coaxial surface. Use the fixed power and lateral area. Solve for the directed flux.</li><li><b>Part (b), 3 points.</b> Apply Fourier's law. Integrate to a logarithm. Apply both boundary temperatures.</li><li><b>Part (c), 3 points.</b> Calculate the total power. Define the thermal resistance. Give the correct geometry and conductivity dependence.</li><li><b>Part (d), 3 points.</b> Match temperature. Match normal heat flux. Add the two layer resistances with the correct radii.</li></ul><h4>Alternative approach</h4><p>A derivation using an electrostatic coaxial analogy earns full credit if normalization and thermal units are checked.</p><h4>Common errors</h4><p>A single fixed area misses the radial change in area. At a conductivity jump it is <span class=\"fl-inline\">K\\,dT/dr</span> that stays continuous for ideal contact and no surface source.</p>"
+ },
+ "FRQ-03": {
+  "page": 31,
+  "why": "<p><b>(a)</b> Put the material in <span class=\"fl-inline\">z&lt;0</span>, the source at <span class=\"fl-inline\">z=-a</span> and the insulating plane at <span class=\"fl-inline\">z=0</span>. With finite <span class=\"fl-inline\">K&gt;0</span> the boundary condition is</p><span class=\"fl-display\">h_z=-K\\partial_zT=0\\qquad(z=0).</span><p>The value of <span class=\"fl-inline\">T</span> along the plane is free to vary.</p><p><b>(b)</b> Use an equal positive image at <span class=\"fl-inline\">z=+a</span> outside the material. Define <span class=\"fl-inline\">r_\\pm=\\sqrt{\\rho^2+(z\\mp a)^2}</span>. Each source adds a rise proportional to its inverse distance. At <span class=\"fl-inline\">z=0</span> both distances have the common value <span class=\"fl-inline\">R</span>, and</p><span class=\"fl-display\">\\left.\\partial_z\\left(\\frac1{r_-}+\\frac1{r_+}\\right)\\right|_0</span><span class=\"fl-display\">=-\\frac{a}{R^3}+\\frac{a}{R^3}=0.</span><p>This cancellation works at every lateral radius.</p><p><b>(c)</b> The infinite-medium temperature rise from one source at distance <span class=\"fl-inline\">r</span> is <span class=\"fl-inline\">G/(4\\pi Kr)</span> by spherical power conservation and Fourier's law. On the plane <span class=\"fl-inline\">R=\\sqrt{\\rho^2+a^2}</span>, so the rises add to</p><span class=\"fl-display\">T(\\rho,0)-T_\\infty=\\frac{G}{2\\pi K\\sqrt{\\rho^2+a^2}}.</span><p><b>(d)</b> Divide by the central rise <span class=\"fl-inline\">G/(2\\pi Ka)</span>. Half height requires</p><span class=\"fl-display\">\\frac a{\\sqrt{\\rho^2+a^2}}=\\frac12,\\qquad \\rho=\\sqrt3\\,a.</span><p>Convection or radiation at a real surface can carry power across the plane. A finite source broadens the profile near the center. Transient measurements and nearby side boundaries can also alter the inferred depth.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify coordinates. Set normal heat flux to zero. Give the derivative condition.</li><li><b>Part (b), 3 points.</b> Select the mirror point. Use the same source strength and sign. Demonstrate cancellation of both normal derivatives.</li><li><b>Part (c), 3 points.</b> Use the normalized point-source solution. Evaluate the common distance. Sum the two contributions relative to the far field.</li><li><b>Part (d), 3 points.</b> Normalize to the central value. Solve for the nonnegative radius. Give two physical causes of disagreement.</li></ul><h4>Alternative approach</h4><p>A coordinate system with the material above rather than below the plane is acceptable if the mirrored geometry and signs remain consistent.</p><h4>Common errors</h4><p>An opposite-sign image imposes a fixed surface temperature. The image is outside the physical half-space, so it contributes to the mathematical field without adding a second physical heater.</p>"
+ },
+ "FRQ-04": {
+  "page": 32,
+  "why": "<p><b>(a)</b> Let <span class=\"fl-inline\">\\rho_{1/2}</span> be the radial distance from the peak to half its height. Divide by <span class=\"fl-inline\">\\Delta T(0)=A/a</span> to eliminate <span class=\"fl-inline\">A</span>.</p><span class=\"fl-display\">\\frac{a}{\\sqrt{\\rho_{1/2}^2+a^2}}=\\frac12,</span><span class=\"fl-display\">\\rho_{1/2}^2=3a^2,\\qquad a=\\frac{\\rho_{1/2}}{\\sqrt3}.</span><p>A full width measured through the peak must first be halved.</p><p><b>(b)</b> The real source and same-sign image each contribute <span class=\"fl-inline\">G/(4\\pi Ka)</span> to the central rise. Thus</p><span class=\"fl-display\">\\Delta T(0)=\\frac{G}{2\\pi Ka},\\qquad G=2\\pi Ka\\Delta T(0).</span><p>Multiplying conductivity by length and temperature difference gives watts.</p><p><b>(c)</b> Compare scans in several horizontal directions to test radial symmetry. Independently, repeat the scan after further heating to check stationarity. The normalized profile should have a <span class=\"fl-inline\">1/\\rho</span> tail for <span class=\"fl-inline\">\\rho\\gg a</span>. If flux measurements are available, the power through a distant hemisphere should approach <span class=\"fl-inline\">G</span>.</p><p><b>(d)</b> The normalized shape gives <span class=\"fl-inline\">a</span>. The amplitude gives <span class=\"fl-inline\">A=G/(2\\pi K)</span>, so replacing <span class=\"fl-inline\">(G,K)</span> by <span class=\"fl-inline\">(cG,cK)</span> for any <span class=\"fl-inline\">c&gt;0</span> leaves every reading unchanged. A separate calibration of power or conductivity breaks this ambiguity.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Normalize by the central value. Solve the half-height equation. Recover a positive depth from the radius.</li><li><b>Part (b), 3 points.</b> Account for the insulating boundary. Isolate the physical power. Check its units.</li><li><b>Part (c), 3 points.</b> Propose a spatial test. Propose an independent check. State the predicted outcome of the checks.</li><li><b>Part (d), 3 points.</b> Identify the parameter obtained from shape. Determine the amplitude combination. Explain the ambiguity and how to resolve it.</li></ul><h4>Alternative approach</h4><p>A fit using more than the half-width earns full credit if it distinguishes shape from amplitude parameters.</p><h4>Common errors</h4><p>The image provides the second temperature contribution, while the physical power is still <span class=\"fl-inline\">G</span>. A single peak reading does not determine the depth without an amplitude calibration.</p>"
+ },
+ "FRQ-05": {
+  "page": 32,
+  "why": "<p><b>(a)</b> For small slopes, tension <span class=\"fl-inline\">\\tau</span> per unit length gives an upward force <span class=\"fl-inline\">\\tau u_x\\,dy</span> at the right edge of a rectangular patch and the opposite signed expression on the left. Their sum is the change in <span class=\"fl-inline\">\\tau u_x</span> across <span class=\"fl-inline\">dx</span>, times <span class=\"fl-inline\">dy</span>.</p><span class=\"fl-display\">dF_z^{(x)}\\simeq\\partial_x(\\tau u_x)\\,dx\\,dy.</span><p>The other two edges contribute <span class=\"fl-inline\">\\partial_y(\\tau u_y)\\,dx\\,dy</span>. For constant tension it is the change of slope across the patch that survives.</p><p><b>(b)</b> Take <span class=\"fl-inline\">u</span> and the applied force per area <span class=\"fl-inline\">f</span> positive upward. Divide the total force balance by <span class=\"fl-inline\">dx\\,dy</span> and use <span class=\"fl-inline\">\\nabla_\\perp=(\\partial_x,\\partial_y)</span>.</p><span class=\"fl-display\">\\partial_x(\\tau u_x)+\\partial_y(\\tau u_y)+f=0,</span><span class=\"fl-display\">\\nabla_\\perp\\cdot(\\tau\\nabla_\\perp u)=-f.</span><p><b>(c)</b> For uniform <span class=\"fl-inline\">\\tau</span> this gives <span class=\"fl-inline\">\\nabla_\\perp^2u=-f/\\tau</span>. Under the electrostatic analogy, height maps to potential, tension to permittivity and transverse load density to source density. The negative gradient of height corresponds to the electric field after scaling.</p><p><b>(d)</b> The model assumes small slopes, controlled and often uniform tension, negligible bending stiffness, static equilibrium, and a truly two-dimensional sheet. Friction at rods, sag, thickness, anisotropy, creep, and measurement error also reduce accuracy.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Interpret tension per length. Subtract opposite-edge components. Recognize the slope derivatives in both directions.</li><li><b>Part (b), 3 points.</b> Declare a sign convention. Balance force per area. Express the result as a planar divergence.</li><li><b>Part (c), 3 points.</b> Reduce at constant tension. Map the scalar, coefficient and source. Identify the field analog.</li><li><b>Part (d), 3 points.</b> Identify one slope or tension limitation. Give an independent limitation. Give a third distinct assumption or source of error.</li></ul><h4>Alternative approach</h4><p>A coordinate-free force-balance derivation is acceptable if it reaches the divergence form and defines the load sign.</p><h4>Common errors</h4><p>The subscript <span class=\"fl-inline\">\\perp</span> refers to the two coordinates in the reference plane. For spatially varying tension, differentiating the product also differentiates <span class=\"fl-inline\">\\tau</span>.</p>"
+ },
+ "FRQ-06": {
+  "page": 34,
+  "why": "<p><b>(a)</b> Rotational symmetry makes <span class=\"fl-inline\">u</span> a function of <span class=\"fl-inline\">r</span> alone. A regular quadratic has zero slope at the center and constant Laplacian. The boundary height fixes the additive term, suggesting</p><span class=\"fl-display\">u(r)=A(R^2-r^2).</span><p><b>(b)</b> Since <span class=\"fl-inline\">r^2=x^2+y^2</span>, each Cartesian second derivative of <span class=\"fl-inline\">r^2</span> equals two. Substituting in the equilibrium equation gives</p><span class=\"fl-display\">\\nabla_\\perp^2u=-4A=-\\frac f\\tau,\\qquad A=\\frac{f}{4\\tau}.</span><p><b>(c)</b> Set <span class=\"fl-inline\">r=0</span> for the peak. Differentiate with respect to outward radius and set <span class=\"fl-inline\">r=R</span> for the edge slope.</p><span class=\"fl-display\">u(0)=\\frac{fR^2}{4\\tau},\\qquad u'(R)=-\\frac{fR}{2\\tau}.</span><p>The slope is dimensionless. Requiring <span class=\"fl-inline\">|f|R/(2\\tau)\\ll1</span> checks the small-slope approximation at its most demanding point.</p><p><b>(d)</b> For a long uniformly charged cylinder, the interior solution with <span class=\"fl-inline\">\\phi(R)=0</span> follows by replacing <span class=\"fl-inline\">f/\\tau</span> with <span class=\"fl-inline\">\\rho/\\epsilon</span>. This yields <span class=\"fl-inline\">\\phi=\\rho(R^2-r^2)/(4\\epsilon)</span> and an outward field <span class=\"fl-inline\">\\rho r/(2\\epsilon)</span> for positive charge. The interior analogy leaves the exterior problem separate. Elastic energy, vibration and large-slope changes of tension have their own physics.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Invoke radial symmetry. Avoid a singular term at zero. Satisfy the edge condition.</li><li><b>Part (b), 3 points.</b> Evaluate the two-dimensional Laplacian. Match the signed source. Solve for the coefficient.</li><li><b>Part (c), 3 points.</b> Calculate the center height. Differentiate the profile. Obtain the signed edge slope.</li><li><b>Part (d), 3 points.</b> Map the source and coefficient. Interpret the interior shape or field. Give a limitation of the transfer.</li></ul><h4>Alternative approach</h4><p>Direct radial integration of the Poisson equation is fully acceptable if regularity removes the logarithmic term.</p><h4>Common errors</h4><p>In three dimensions <span class=\"fl-inline\">\\nabla^2(x^2+y^2+z^2)=6</span>, while on the plane <span class=\"fl-inline\">\\nabla_\\perp^2(x^2+y^2)=4</span>. The sheet requires the planar operator, even when the surface is viewed in three dimensions.</p>"
+ },
+ "FRQ-07": {
+  "page": 35,
+  "why": "<p><b>(a)</b> Stretch a nearly uniform-tension sheet over a fixed frame. Press rigid shapes with electrode cross sections to heights proportional to their prescribed potentials, and fix the outer boundary height to the desired reference. Keep remaining regions unloaded.</p><p><b>(b)</b> Calibrate the conversion <span class=\"fl-inline\">\\phi=\\phi_{\\rm ref}+Cu</span> and use a grid with spacing <span class=\"fl-inline\">h</span> in the target coordinates. Equal-height curves give equipotentials. Estimate the field components from central differences, for example</p><span class=\"fl-display\">E_x(x,y)\\simeq-C\\frac{u(x+h,y)-u(x-h,y)}{2h}.</span><p>Use the neighboring points above and below for <span class=\"fl-inline\">E_y</span>.</p><p><b>(c)</b> For a square grid the source-free equation gives the local test</p><span class=\"fl-display\">u_C\\simeq\\frac{u_E+u_W+u_N+u_S}{4}.</span><p>Check the discrepancy against measurement precision and repeat at finer spacing. Around the entire perimeter and each electrode, compare the measured heights with the prescribed values. Check any imposed symmetry separately.</p><p><b>(d)</b> Gravity pulls a ball down the height gradient. If <span class=\"fl-inline\">C&gt;0</span>, an electron feels <span class=\"fl-inline\">\\mathbf F=(-e)(-\\nabla\\phi)=eC\\nabla u</span>, pointing toward higher potential. Even after reversing the height scale, rolling inertia, friction, slipping and the curved constraint change the dynamics. The static potential correspondence alone does not calibrate a moving particle.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Model both electrode shapes. Set the boundary heights and reference. Keep the free sheet unloaded with controlled tension.</li><li><b>Part (b), 3 points.</b> Establish the height and length scales. Use a signed difference quotient. Recover both field components.</li><li><b>Part (c), 3 points.</b> Test the interior harmonic condition. Compare with the full boundary. Account for spatial resolution or symmetry.</li><li><b>Part (d), 3 points.</b> Explain the gravitational force. Include the electron charge sign. Identify a dynamical mismatch.</li></ul><h4>Alternative approach</h4><p>A conductive-sheet or electrolytic-tank analog is acceptable if its own variable dictionary and boundary implementation are explicit.</p><h4>Common errors</h4><p>A height gives a potential after calibration. A field estimate needs both height differences and distances. A correct contour plot cannot by itself validate the timing or direction of rolling motion.</p>"
+ },
+ "FRQ-08": {
+  "page": 36,
+  "why": "<p><b>(a)</b> <span class=\"fl-inline\">N</span> counts neutrons per volume in <span class=\"fl-inline\">\\mathrm{m^{-3}}</span>. The vector <span class=\"fl-inline\">\\mathbf J</span> measures net number crossing unit area per time in <span class=\"fl-inline\">\\mathrm{m^{-2}s^{-1}}</span>. The diffusivity <span class=\"fl-inline\">D</span> has units <span class=\"fl-inline\">\\mathrm{m^2/s}</span>. The volume production rate <span class=\"fl-inline\">S</span> counts particles created per volume per time in <span class=\"fl-inline\">\\mathrm{m^{-3}s^{-1}}</span>.</p><p><b>(b)</b> A gradient drives net transport toward lower density. Outward flux reduces the stored number while production increases it. For these signs,</p><span class=\"fl-display\">\\mathbf J=-D\\nabla N,\\qquad \\partial_tN+\\nabla\\cdot\\mathbf J=S.</span><p>Each term in the second equation has units of density per time.</p><p><b>(c)</b> Substitute the current and keep the diffusivity inside the divergence until it is known to be spatially constant.</p><span class=\"fl-display\">\\partial_tN=\\nabla\\cdot(D\\nabla N)+S.</span><p>Setting <span class=\"fl-inline\">\\partial_tN=0</span> with constant <span class=\"fl-inline\">D</span> then gives the Poisson equation <span class=\"fl-inline\">\\nabla^2N=-S/D</span>.</p><p><b>(d)</b> For isotropic scattering at fixed speed <span class=\"fl-inline\">v</span>, take independent exponentially distributed free paths with mean <span class=\"fl-inline\">\\ell</span>. In time <span class=\"fl-inline\">t</span> there are about <span class=\"fl-inline\">vt/\\ell</span> flights, each contributing mean square <span class=\"fl-inline\">2\\ell^2</span>. Independent directions cancel cross terms, so</p><span class=\"fl-display\">6Dt=\\langle r^2\\rangle\\simeq2v\\ell t,\\qquad D\\simeq\\ell v/3.</span><p>This estimate requires many collisions and a density varying little over one path. Directional memory or a broad range of speeds changes the model.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define density and source with units. Define number current with units. Give the meaning and dimensions of diffusivity.</li><li><b>Part (b), 3 points.</b> Give Fick's law. Write time-dependent conservation. Interpret the flux and production signs.</li><li><b>Part (c), 3 points.</b> Combine the laws. Use stationarity. Obtain the constant-coefficient equation with its sign.</li><li><b>Part (d), 3 points.</b> Motivate the transport scale. Explain the three-dimensional estimate. Give an applicable limit or breakdown condition.</li></ul><h4>Alternative approach</h4><p>An equivalent continuity convention earns credit if source and divergence signs are defined and carried consistently.</p><h4>Common errors</h4><p>Current is a vector flow per area. Density is a scalar count per volume. Setting the time derivative to zero still allows a nonzero steady current.</p>"
+ },
+ "FRQ-09": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Assume steady diffusion without absorption and zero density at infinity. The integral of the outward current over a sphere equals the number generated inside it per time. The producing radius is <span class=\"fl-inline\">\\min(r,a)</span>, so</p><span class=\"fl-display\">4\\pi r^2J_r=\\frac{4\\pi S_0}{3}\\min(r,a)^3,</span><span class=\"fl-display\">J_r=\\begin{cases}S_0r/3,&amp;r\\le a,\\\\ S_0a^3/(3r^2),&amp;r\\ge a.\\end{cases}</span><p><b>(b)</b> In the exterior, <span class=\"fl-inline\">dN/dr=-J_r/D</span>. Integrating toward the reference at infinity gives</p><span class=\"fl-display\">N_{\\rm out}(r)=\\int_r^\\infty\\frac{S_0a^3}{3Ds^2}\\,ds</span><span class=\"fl-display\">=\\frac{S_0a^3}{3Dr}.</span><p>The far-field condition removes the additive constant.</p><p><b>(c)</b> Inside, integrating <span class=\"fl-inline\">dN/dr=-S_0r/(3D)</span> gives <span class=\"fl-inline\">N=C-S_0r^2/(6D)</span>. With no barrier at <span class=\"fl-inline\">a</span>, require <span class=\"fl-inline\">N(a)=S_0a^2/(3D)</span>. Thus</p><span class=\"fl-display\">C=\\frac{S_0a^2}{2D},\\qquad</span><span class=\"fl-display\">N_{\\rm in}(r)=\\frac{S_0}{6D}(3a^2-r^2).</span><p><b>(d)</b> Taking the ratio cancels all dimensional scales.</p><span class=\"fl-display\">\\frac{N(0)}{N(a)}=\\frac{S_0a^2/(2D)}{S_0a^2/(3D)}=\\frac32.</span><p>The gradient vanishes at the center. Both currents equal <span class=\"fl-inline\">S_0a/3</span> at the edge. For every exterior sphere <span class=\"fl-inline\">4\\pi r^2J_r</span> equals the full production <span class=\"fl-inline\">4\\pi S_0a^3/3</span>.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use total enclosed production. Obtain the interior current. Obtain the exterior current.</li><li><b>Part (b), 3 points.</b> Use the signed gradient law. Integrate the inverse square. Apply the zero-density reference.</li><li><b>Part (c), 3 points.</b> Integrate the linear current. Determine the constant from continuity. Obtain the regular interior density.</li><li><b>Part (d), 3 points.</b> Calculate the ratio. Check local regularity or interface matching. Provide a second independent consistency check.</li></ul><h4>Alternative approach</h4><p>A derivation transferred from the uniformly charged sphere is acceptable if all coefficients are recovered through flux normalization.</p><h4>Common errors</h4><p>The exterior <span class=\"fl-inline\">1/r</span> density would diverge at the center. Use the interior source there and distinguish the density from the inverse-square exterior current.</p>"
+ },
+ "FRQ-10": {
+  "page": 37,
+  "why": "<p><b>(a)</b> Define <span class=\"fl-inline\">x=r/a</span> and <span class=\"fl-inline\">n=ND/(S_0a^2)</span>. Substitution in the regular interior and decaying exterior solutions gives</p><span class=\"fl-display\">n(x)=\\begin{cases}(3-x^2)/6,&amp;0\\le x\\le1,\\\\ 1/(3x),&amp;x\\ge1.\\end{cases}</span><p>Both sides give <span class=\"fl-inline\">n(1)=1/3</span>.</p><p><b>(b)</b> The dimensionless center value is <span class=\"fl-inline\">1/2</span>. At unchanged <span class=\"fl-inline\">D</span> the new physical center density therefore satisfies</p><span class=\"fl-display\">\\frac{N'(0)}{N(0)}=\\frac{2S_0(3a)^2}{S_0a^2}=18.</span><p>Here the prime labels the new configuration.</p><p><b>(c)</b> The derivative with respect to physical distance introduces <span class=\"fl-inline\">1/a</span>. Thus at fixed <span class=\"fl-inline\">x</span> the current is</p><span class=\"fl-display\">J_r=-S_0a\\frac{dn}{dx}=\\frac{S_0a}{3}</span><span class=\"fl-display\">{}\\times\\begin{cases}x,&amp;x\\le1,\\\\1/x^2,&amp;x\\ge1.\\end{cases}</span><p>It changes by <span class=\"fl-inline\">2\\cdot3=6</span>. The total rate through the corresponding sphere also includes its ninefold larger area and changes by <span class=\"fl-inline\">54</span>.</p><p><b>(d)</b> The center-to-edge ratio <span class=\"fl-inline\">n(0)/n(1)=3/2</span> cancels radius, production, diffusivity, units and a common multiplicative calibration. It transfers between systems with the same dimensionless equation and boundary data. Absolute density still requires a physical scale.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define both dimensionless variables. Transform the interior. Transform the exterior.</li><li><b>Part (b), 3 points.</b> Identify the density scale. Apply the squared radius ratio. Obtain the factor of 18.</li><li><b>Part (c), 3 points.</b> Convert the gradient to scaled coordinates. Identify the current scale at fixed <span class=\"fl-inline\">x</span>. Calculate the factor of six.</li><li><b>Part (d), 3 points.</b> Identify the canceled parameters. Give the normalized ratio. State when the shape is transferable.</li></ul><h4>Alternative approach</h4><p>Any consistent dimensionless density scale earns full credit if the resulting profiles and scaling conclusions are correct.</p><h4>Common errors</h4><p>The volumetric source strength differs from total production. Likewise, the radial current per area differs from the integral over a sphere.</p>"
+ },
+ "FRQ-11": {
+  "page": 38,
+  "why": "<p><b>(a)</b> Absorption removes particles at rate <span class=\"fl-inline\">\\Lambda N</span> per volume, with <span class=\"fl-inline\">\\Lambda&gt;0</span> in inverse seconds. Steady conservation becomes</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf J=S-\\Lambda N.</span><p>Substituting <span class=\"fl-inline\">\\mathbf J=-D\\nabla N</span> for uniform diffusivity yields <span class=\"fl-inline\">D\\nabla^2N-\\Lambda N=-S</span>.</p><p><b>(b)</b> In the exterior set <span class=\"fl-inline\">S=0</span> and divide by <span class=\"fl-inline\">D</span>.</p><span class=\"fl-display\">\\nabla^2N-\\frac{N}{L_D^2}=0,\\qquad L_D=\\sqrt{\\frac D\\Lambda}.</span><p>The units of <span class=\"fl-inline\">D/\\Lambda</span> are area. The distance <span class=\"fl-inline\">L_D</span> makes the diffusion time scale <span class=\"fl-inline\">L_D^2/D</span> equal to the removal time <span class=\"fl-inline\">1/\\Lambda</span>.</p><p><b>(c)</b> For a spherical solution define <span class=\"fl-inline\">w=rN</span>. Then <span class=\"fl-inline\">\\nabla^2N=w''/r</span>, so <span class=\"fl-inline\">w''=w/L_D^2</span>. Reject the exponential that grows at infinity. Dividing the decaying branch by <span class=\"fl-inline\">r</span> gives</p><span class=\"fl-display\">N(r)=\\frac A r e^{-r/L_D}.</span><p>The source and matching conditions fix <span class=\"fl-inline\">A</span>.</p><p><b>(d)</b> As <span class=\"fl-inline\">\\Lambda\\to0^+</span>, <span class=\"fl-inline\">L_D\\to\\infty</span> and <span class=\"fl-inline\">e^{-r/L_D}\\to1</span> at fixed radius. For finite limiting amplitude the exterior profile becomes proportional to <span class=\"fl-inline\">1/r</span>, as for an unscreened three-dimensional electrostatic point source. A nearby finite boundary changes the solution, and energy-dependent scattering can require more than one diffusion coefficient.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify the sink. Give the net outward balance. Combine with the diffusion law.</li><li><b>Part (b), 3 points.</b> Obtain the source-free equation. Define a length with correct dimensions. Interpret the balance of time scales.</li><li><b>Part (c), 3 points.</b> Reduce the radial equation. Select the decaying exponential. Include the geometric inverse-radius factor.</li><li><b>Part (d), 3 points.</b> Take the zero-loss limit. Identify the electrostatic counterpart. Explain a physical limitation.</li></ul><h4>Alternative approach</h4><p>Using a shifted exponential such as <span class=\"fl-inline\">e^{-(r-a)/L_D}</span><i>/r</i> is equivalent after amplitude redefinition.</p><h4>Common errors</h4><p>A source-free exterior can still absorb particles. Retaining a growing exponential gives an unbounded density in an infinite medium.</p>"
+ },
+ "FRQ-12": {
+  "page": 39,
+  "why": "<p><b>(a)</b> For density <span class=\"fl-inline\">\\rho_m</span> and velocity <span class=\"fl-inline\">\\mathbf v</span>, the mass current is <span class=\"fl-inline\">\\rho_m\\mathbf v</span>. With no mass sources, continuity requires</p><span class=\"fl-display\">\\partial_t\\rho_m+\\nabla\\cdot(\\rho_m\\mathbf v)=0.</span><p>Steady, uniform, positive density sets the first term to zero and allows division by <span class=\"fl-inline\">\\rho_m</span>. This gives <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span>.</p><p><b>(b)</b> Require irrotational flow, <span class=\"fl-inline\">\\nabla\\times\\mathbf v=0</span>. In a simply connected region this is enough for a smooth field to have a single-valued potential. In a region with holes, check that circulation around every independent loop vanishes. Use the convention</p><span class=\"fl-display\">\\mathbf v=-\\nabla\\psi.</span><p><b>(c)</b> Substitute this relation into the divergence condition.</p><span class=\"fl-display\">0=\\nabla\\cdot\\mathbf v=-\\nabla^2\\psi.</span><p>Thus <span class=\"fl-inline\">\\psi</span> obeys Laplace's equation. Boundary velocities and far-field behavior constrain the solution. Adding a constant leaves the velocity unchanged.</p><p><b>(d)</b> For rigid rotation <span class=\"fl-inline\">\\mathbf v=(-\\Omega y,\\Omega x,0)</span>, the divergence is zero, but the curl is <span class=\"fl-inline\">2\\Omega\\hat{\\mathbf z}</span>. A nonzero rotation rate therefore rules out this potential representation. A line vortex outside its core illustrates a separate problem. Its local curl vanishes there, yet a loop enclosing the excluded core can have nonzero circulation.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Form the mass current. Write local conservation. Reduce using constant density.</li><li><b>Part (b), 3 points.</b> State irrotationality. Address global circulation or simple connectivity. Declare the potential sign.</li><li><b>Part (c), 3 points.</b> Take the divergence. Obtain a harmonic potential. Explain the role of the data or reference.</li><li><b>Part (d), 3 points.</b> Give an explicit counterexample. Establish zero divergence. Demonstrate the obstruction to a potential.</li></ul><h4>Alternative approach</h4><p>A differential-forms or circulation argument is acceptable if it distinguishes local curl-free behavior from global single-valuedness.</p><h4>Common errors</h4><p>Incompressibility and irrotationality are independent. A velocity potential has units of area per time, so it cannot be identified directly with mechanical energy.</p>"
+ },
+ "FRQ-13": {
+  "page": 40,
+  "why": "<p><b>(a)</b> Use <span class=\"fl-inline\">\\mathbf v=-\\nabla\\psi</span> in the frame of a fixed sphere of radius <span class=\"fl-inline\">a</span>. The uniform stream <span class=\"fl-inline\">v_0\\hat{\\mathbf z}</span> has potential <span class=\"fl-inline\">-v_0z=-v_0r\\cos\\theta</span>. Add the decaying dipole harmonic outside the sphere.</p><span class=\"fl-display\">\\psi=-v_0r\\cos\\theta+\\frac{A\\cos\\theta}{r^2}.</span><p>Both terms satisfy Laplace's equation for <span class=\"fl-inline\">r&gt;a</span>.</p><p><b>(b)</b> At fixed <span class=\"fl-inline\">\\theta</span> the radial velocity is</p><span class=\"fl-display\">v_r=-\\partial_r\\psi=\\left(v_0+\\frac{2A}{r^3}\\right)\\cos\\theta.</span><p>The stationary sphere requires <span class=\"fl-inline\">v_r(a,\\theta)=0</span> for every angle. Thus <span class=\"fl-inline\">v_0+2A/a^3=0</span> and <span class=\"fl-inline\">A=-v_0a^3/2</span>.</p><p><b>(c)</b> Substitute this coefficient to obtain</p><span class=\"fl-display\">\\psi=-v_0\\cos\\theta\\left(r+\\frac{a^3}{2r^2}\\right).</span><p>The added potential falls as <span class=\"fl-inline\">r^{-2}</span> and its velocity as <span class=\"fl-inline\">r^{-3}</span>. Only the uniform stream survives far from the sphere.</p><p><b>(d)</b> The normal component of the incident flow changes sign between the poles and vanishes at the equator. Its <span class=\"fl-inline\">\\cos\\theta</span> variation must be canceled point by point. A monopole gives a normal velocity of just one sign on the sphere, and a single higher multipole has a different angular dependence. Neither alone can cancel this pattern.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Represent the axial stream. Choose a harmonic correction with the proper angular dependence. Make it decay at infinity.</li><li><b>Part (b), 3 points.</b> Differentiate with the correct sign. Impose zero normal velocity. Determine the coefficient.</li><li><b>Part (c), 3 points.</b> Write the completed potential. Identify the declining correction. Recover the far-field velocity.</li><li><b>Part (d), 3 points.</b> Identify the angular variation to cancel. Explain why the dipole works at every angle. Rule out an incompatible mode.</li></ul><h4>Alternative approach</h4><p>The opposite sign convention for velocity potential earns credit if the final velocity and boundary conditions match.</p><h4>Common errors</h4><p>A sphere impermeable to flow fixes the normal derivative. Setting the potential to one value everywhere on the sphere would also force zero tangential velocity and solve a different boundary problem.</p>"
+ },
+ "FRQ-14": {
+  "page": 41,
+  "why": "<p><b>(a)</b> The radial derivative is taken at fixed angle. Along the polar direction an angular increment <span class=\"fl-inline\">d\\theta</span> corresponds to distance <span class=\"fl-inline\">r\\,d\\theta</span>, so the gradient includes <span class=\"fl-inline\">1/r</span>.</p><span class=\"fl-display\">v_r=-\\partial_r\\psi=v_0\\cos\\theta\\left(1-\\frac{a^3}{r^3}\\right),</span><span class=\"fl-display\">v_\\theta=-\\frac1r\\partial_\\theta\\psi</span><span class=\"fl-display\">=-v_0\\sin\\theta\\left(1+\\frac{a^3}{2r^3}\\right).</span><p>There is no azimuthal component.</p><p><b>(b)</b> Set <span class=\"fl-inline\">r=a</span> to obtain <span class=\"fl-inline\">v_r=0</span> and <span class=\"fl-inline\">v_\\theta=-(3/2)v_0\\sin\\theta</span>. The velocity vanishes at <span class=\"fl-inline\">\\theta=0,\\pi</span>, the two stagnation poles. Its surface magnitude peaks at the equator with value <span class=\"fl-inline\">3v_0/2</span>.</p><p><b>(c)</b> At large <span class=\"fl-inline\">r</span> the terms in <span class=\"fl-inline\">(a/r)^3</span> vanish. Recombining the spherical components gives</p><span class=\"fl-display\">\\mathbf v\\to v_0(\\cos\\theta\\,\\hat{\\mathbf r}-\\sin\\theta\\,\\hat{\\boldsymbol\\theta})</span><span class=\"fl-display\">=v_0\\hat{\\mathbf z}.</span><p>The direction is constant despite the angular dependence of the components.</p><p><b>(d)</b> A real stationary solid imposes no-slip as well as no penetration, creating a viscous boundary layer. Separation can form a wake and break fore-aft symmetry, producing drag that the ideal potential solution cannot predict.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Apply the signed gradient. Obtain the radial component. Include the polar scale factor and derivative.</li><li><b>Part (b), 3 points.</b> Check impermeability. Calculate the surface tangential velocity. Locate both zero-speed points.</li><li><b>Part (c), 3 points.</b> Take the large-radius limit. Recover both limiting components. Identify the uniform Cartesian vector.</li><li><b>Part (d), 3 points.</b> Explain tangential slip in the ideal model. Identify the viscous boundary layer. Connect separation or shear to drag.</li></ul><h4>Alternative approach</h4><p>A convention with positive velocity gradient reverses the sign of the potential. The velocities, surface zeros and incident stream are invariant under that simultaneous change.</p><h4>Common errors</h4><p>The polar derivative needs its metric factor. At a surface pole both components vanish, while at the equator the radial component alone vanishes.</p>"
+ },
+ "FRQ-15": {
+  "page": 42,
+  "why": "<p><b>(a)</b> For an isotropic point source of power <span class=\"fl-inline\">P_0</span> in a transparent medium, all that power crosses each surrounding sphere. Divide by the area normal to the rays and define <span class=\"fl-inline\">S=P_0/(4\\pi)</span>, the power per solid angle.</p><span class=\"fl-display\">I_\\perp(r)=\\frac{P_0}{4\\pi r^2}=\\frac S{r^2}.</span><p><b>(b)</b> Choose the receiving normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span> to face the source. If <span class=\"fl-inline\">\\hat{\\mathbf r}</span> points along propagation, the incidence angle satisfies <span class=\"fl-inline\">\\cos\\theta=-\\hat{\\mathbf r}\\cdot\\hat{\\mathbf n}</span>. A front-lit patch of area <span class=\"fl-inline\">dA</span> presents <span class=\"fl-inline\">dA\\cos\\theta</span> to the incoming beam. Thus</p><span class=\"fl-display\">dP=I_\\perp\\cos\\theta\\,dA,\\qquad I_n=\\frac{S\\cos\\theta}{r^2}.</span><p>For a one-sided receiver a source behind the patch gives zero direct irradiance on the front.</p><p><b>(c)</b> Write <span class=\"fl-inline\">r=\\sqrt{\\rho^2+z^2}</span> for <span class=\"fl-inline\">z&gt;0</span>. The incidence cosine is <span class=\"fl-inline\">z/r</span>, giving</p><span class=\"fl-display\">I_n(\\rho)=\\frac{Sz}{(\\rho^2+z^2)^{3/2}}.</span><p>At the center <span class=\"fl-inline\">I_n=S/z^2</span>. Integrating <span class=\"fl-inline\">2\\pi\\rho I_n</span> from zero to infinity gives <span class=\"fl-inline\">2\\pi S=P_0/2</span>, the power into the lower hemisphere.</p><p><b>(d)</b> This is the normal component of an inverse-square electric field from a point charge. Directional emission, finite source size, reflection, absorption, scattering, diffraction, and receiver angular response lie outside the simplest analogy.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use conservation of radiated power. Divide by the spherical area. Define the source strength used thereafter.</li><li><b>Part (b), 3 points.</b> Define the angle relative to the normal. Project the receiving area. Calculate incident power per actual area.</li><li><b>Part (c), 3 points.</b> Find the slant distance. Find the normal projection. Obtain the radial profile.</li><li><b>Part (d), 3 points.</b> Identify the electric-field component. Give one excluded optical effect. Give a second independent effect.</li></ul><h4>Alternative approach</h4><p>A source normalization containing <i>4π</i> is acceptable if introduced consistently.</p><h4>Common errors</h4><p>An electrostatic potential has a different distance dependence. If the angle is measured from the plane, the appropriate factor is its sine. A normal directed along propagation reverses the dot-product sign convention.</p>"
+ },
+ "FRQ-16": {
+  "page": 43,
+  "why": "<p><b>(a)</b> A pattern repeating every <span class=\"fl-inline\">b</span> can be expanded in a constant and sinusoidal terms. The allowed wavenumbers satisfy <span class=\"fl-inline\">k_n b=2\\pi n</span>. The constant is the mean illumination and the harmonics with positive integer <span class=\"fl-inline\">n</span> describe the spatial variation.</p><p><b>(b)</b> In the source-free gap the analog potential obeys Laplace's equation. Substitute <span class=\"fl-inline\">F_n(z)\\cos(k_nx)</span> for one mode. Then</p><span class=\"fl-display\">F_n''-k_n^2F_n=0,\\qquad</span><span class=\"fl-display\">F_n(z)=F_n(0)e^{-2\\pi nz/b}.</span><p>Boundedness as <span class=\"fl-inline\">z\\to\\infty</span> removes the growing branch. Differentiating with respect to height to obtain the normal field preserves the exponential factor.</p><p><b>(c)</b> With first-harmonic ratio <span class=\"fl-inline\">C_1&gt;0</span>, impose <span class=\"fl-inline\">C_1e^{-2\\pi z/b}\\le\\delta</span>. For <span class=\"fl-inline\">0&lt;\\delta&lt;C_1</span>, taking logarithms gives</p><span class=\"fl-display\">\\frac{2\\pi z}{b}\\ge\\ln\\frac{C_1}{\\delta},\\qquad</span><span class=\"fl-display\">b\\le b_{\\max}=\\frac{2\\pi z}{\\ln(C_1/\\delta)}.</span><p>For <span class=\"fl-inline\">\\delta\\ge C_1</span> the first harmonic alone sets no upper bound.</p><p><b>(d)</b> At the limiting spacing for <span class=\"fl-inline\">C_1=1</span> and <span class=\"fl-inline\">\\delta=10^{-3}</span>,</p><span class=\"fl-display\">\\frac{b_{\\max}}z=\\frac{2\\pi}{\\ln1000}\\simeq0.910.</span><p>Higher harmonics matter near the lamps and a finite array produces edge effects. Real source shape and angular emission change the coefficient, while reflections can add further variations.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Use periodicity. Determine the allowed wavenumbers. Distinguish the mean from the ripple.</li><li><b>Part (b), 3 points.</b> Separate a lateral harmonic. Use the bounded height solution. Explain why the normal field shares the decay.</li><li><b>Part (c), 3 points.</b> Set a ripple inequality. Take logarithms with the correct ordering. Solve for a maximum spacing in the applicable range.</li><li><b>Part (d), 3 points.</b> Substitute the dimensionless tolerance. Obtain the numerical bound. Explain two limitations of the approximation.</li></ul><h4>Alternative approach</h4><p>A derivation using the electric field of a periodic wire grid is acceptable if the harmonic exponent is explicitly justified.</p><h4>Common errors</h4><p>A tighter tolerance requires a smaller maximum spacing. Reversing the inequality would predict that separating the lamps improves uniformity at a fixed height.</p>"
+ },
+ "FRQ-17": {
+  "page": 44,
+  "why": "<p><b>(a)</b> A grounded conducting plane fixes <span class=\"fl-inline\">\\phi=0</span> along the boundary. The tangential electric field vanishes because the potential is constant there. The normal field can be nonzero and is related to the surface charge.</p><p><b>(b)</b> For a perfect thermal insulator, <span class=\"fl-inline\">\\mathbf h\\cdot\\hat{\\mathbf n}=-K\\partial_nT=0</span> implies <span class=\"fl-inline\">\\partial_nT=0</span> for positive conductivity. At a stationary impermeable wall, <span class=\"fl-inline\">\\mathbf v\\cdot\\hat{\\mathbf n}=-\\partial_n\\psi=0</span>. Both are homogeneous Neumann data.</p><p><b>(c)</b> A point and its mirror are equidistant from every point on the plane. An opposite-sign image makes the scalar odd under reflection and zero there. An equal same-sign image makes it even, so the normal derivative vanishes. The image lies outside the domain solved for.</p><p><b>(d)</b> For a perfect interface without a sheet source, use the same normal on the two sides and match</p><span class=\"fl-display\">u_1=u_2,\\qquad c_1\\partial_n u_1=c_2\\partial_n u_2.</span><p>For a source in medium 1, measure reflected and transmitted amplitudes <span class=\"fl-inline\">R,T</span> relative to its scalar potential in uniform medium 1. At the plane <span class=\"fl-inline\">1+R=T</span> while <span class=\"fl-inline\">c_1(1-R)=c_2T</span>. Therefore</p><span class=\"fl-display\">R=\\frac{c_1-c_2}{c_1+c_2}.</span><p>A matched pair needs no image. A very small or very large <span class=\"fl-inline\">c_2</span> recovers the same-sign or opposite-sign limit, respectively.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Specify the grounded value. Identify Dirichlet data through a fixed surface value. Distinguish the normal and tangential fields.</li><li><b>Part (b), 3 points.</b> State the flux condition. Translate both physical examples to derivatives. Name the common boundary type.</li><li><b>Part (c), 3 points.</b> Choose the mirror position. Justify the Dirichlet sign. Justify the Neumann sign.</li><li><b>Part (d), 3 points.</b> Match the scalar. Match normal flux. Explain how the two coefficients determine the required image and transmitted field.</li></ul><h4>Alternative approach</h4><p>A qualitative interface answer earns full credit without the exact dielectric image coefficient if both matching conditions are correct.</p><h4>Common errors</h4><p>A fixed scalar value differs from a fixed normal derivative. Equating normal derivatives across an interface with unequal coefficients generally violates flux conservation.</p>"
+ },
+ "FRQ-18": {
+  "page": 45,
+  "why": "<p><b>(a)</b> For square spacing <span class=\"fl-inline\">h</span>, label a center node <span class=\"fl-inline\">C</span> and its four neighbors <span class=\"fl-inline\">E,W,N,S</span>. Replace each second derivative in <span class=\"fl-inline\">\\nabla^2u=0</span> by its centered difference.</p><span class=\"fl-display\">\\frac{u_E-2u_C+u_W}{h^2}+\\frac{u_N-2u_C+u_S}{h^2}=0.</span><p>Collect the center terms and update only the free nodes using</p><span class=\"fl-display\">u_C\\leftarrow\\frac{u_E+u_W+u_N+u_S}{4}.</span><p><b>(b)</b> For corresponding shapes and boundary values, solve once for a dimensionless array <span class=\"fl-inline\">U</span>. Restore units with <span class=\"fl-inline\">u=u_{\\rm ref}+u_*U</span> to get potential, temperature, membrane height or neutron density. The physical gradient also requires the length scale, and a flux requires the appropriate response coefficient. Any additional source or absorption term must agree with the model.</p><p><b>(c)</b> Track the largest discrete residual and the largest update while holding prescribed values fixed. Halve <span class=\"fl-inline\">h</span> and compare both the field and its gradients at corresponding positions. Sum the outward numerical flux times face length around a closed contour. In a source-free region the result should approach zero.</p><p><b>(d)</b> For <span class=\"fl-inline\">\\,\\nabla\\cdot(c\\nabla u)=0</span>, form one flux per face using the coefficient appropriate to that face. On a square grid the source-free balance is</p><span class=\"fl-display\">\\sum_j c_{Cj}(u_j-u_C)=0,\\qquad</span><span class=\"fl-display\">u_C=\\frac{\\sum_j c_{Cj}u_j}{\\sum_j c_{Cj}}.</span><p>For two equal half-cells in series, the effective face coefficient is the harmonic mean <span class=\"fl-inline\">2c_Cc_j/(c_C+c_j)</span>. Neighboring cells share a flux with opposite signs, preserving conservation at jumps.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Approximate both second derivatives. Collect the center coefficient. State the interior update.</li><li><b>Part (b), 3 points.</b> Match domain and boundary data. Assign a field scale and physical interpretation. Convert gradients and fluxes with the right units.</li><li><b>Part (c), 3 points.</b> Test convergence of the iteration. Compare two mesh resolutions. Check integrated flux against sources.</li><li><b>Part (d), 3 points.</b> Keep the coefficient inside the divergence. Weight the face contributions. Explain normal-flux continuity at an interface.</li></ul><h4>Alternative approach</h4><p>Finite elements or finite volumes are acceptable alternatives if boundary enforcement and a refinement test are described.</p><h4>Common errors</h4><p>A small update can result from heavy under-relaxation even when the residual is large. Smooth contours alone cannot show that the computed field is accurate.</p>"
+ },
+ "FRQ-19": {
+  "page": 46,
+  "why": "<p><b>(a)</b> In a stationary medium with volumetric heat capacity <span class=\"fl-inline\">C_V</span>, transient conduction obeys</p><span class=\"fl-display\">C_V\\partial_tT=\\nabla\\cdot(K\\nabla T)+s.</span><p>The steady approximation drops heat storage. Convection transports heat with matter and radiation transfers energy electromagnetically. A temperature-dependent conductivity can also make the equation nonlinear.</p><p><b>(b)</b> The vertical tension component is linear in slope only for <span class=\"fl-inline\">|\\nabla_\\perp u|\\ll1</span>. The moving sheet has inertia. With constant tension and areal mass <span class=\"fl-inline\">\\mu</span> it obeys</p><span class=\"fl-display\">\\mu\\partial_t^2u=\\tau\\nabla_\\perp^2u+f.</span><p>Vibration then requires initial data. Bending stiffness, damping and variations of tension can change the dynamics further.</p><p><b>(c)</b> Diffusion requires many scatterings on the relevant length scale and a nearly isotropic distribution of directions. A loss term must be restored if absorption matters. The steady potential-flow analogy uses incompressibility to obtain zero divergence and irrotational motion with zero circulation on noncontractible loops for a global potential. The inviscid wall model allows slip.</p><p><b>(d)</b> Illumination assumes ray propagation, an isotropic or specified source, simple inverse-square spreading, and ideal projected-area response without complex reflections or diffraction. Limits identify testable conditions and prevent a correct formal solution from being used outside its evidence.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Identify heat storage. Describe transport by moving matter. Identify radiative transfer.</li><li><b>Part (b), 3 points.</b> State the small-slope assumption. Restore the inertial term. Explain one consequence of leaving static equilibrium.</li><li><b>Part (c), 3 points.</b> Give two restrictions on diffusion. Give two restrictions on the flow analogy. Connect at least one restriction to the governing equation or boundary.</li><li><b>Part (d), 3 points.</b> Identify a ray-propagation assumption. Identify a source, detector or medium assumption. Explain how to test the limits of the analogy.</li></ul><h4>Alternative approach</h4><p>Other scientifically valid limitations earn credit when linked to the term or assumption they modify.</p><h4>Common errors</h4><p>A mismatch near one boundary can occur even when the interior differential equation remains valid. Identify which approximation is violated and what observable it changes.</p>"
+ },
+ "FRQ-20": {
+  "page": 47,
+  "why": "<p><b>(a)</b> For a fixed linear operator <span class=\"fl-inline\">L</span>, let <span class=\"fl-inline\">G(\\mathbf r,\\mathbf r')</span> be the response to a unit point source at <span class=\"fl-inline\">\\mathbf r'</span> with homogeneous boundary conditions. Superposition gives a response to a distributed source.</p><span class=\"fl-display\">u(\\mathbf r)=u_b(\\mathbf r)+\\int_\\Omega G(\\mathbf r,\\mathbf r')s(\\mathbf r')\\,dV'.</span><p>The source-free term <span class=\"fl-inline\">u_b</span> supplies any prescribed nonzero boundary data. The Green function depends on the domain, dimension and boundary type.</p><p><b>(b)</b> In a uniform medium let <span class=\"fl-inline\">F_r=-c\\,du/dr</span>. For a three-dimensional source of strength <span class=\"fl-inline\">Q</span> and zero field value at infinity,</p><span class=\"fl-display\">F_r=\\frac{Q}{4\\pi r^2},\\qquad u(r)=\\frac{Q}{4\\pi cr}.</span><p>For a straight source of strength <span class=\"fl-inline\">q</span> per length the area per length is <span class=\"fl-inline\">2\\pi r</span>, so</p><span class=\"fl-display\">F_r=\\frac{q}{2\\pi r},\\qquad u(r)-u(r_0)=\\frac{q}{2\\pi c}\\ln\\frac{r_0}{r}.</span><p>The logarithm needs a finite reference radius.</p><p><b>(c)</b> For a plane, add the free-space response at the mirror point outside the physical region. An opposite-sign image cancels the scalar at the plane. A same-sign image cancels its normal derivative. Within the domain the added term is source free, so it changes the boundary behavior while preserving the physical source.</p><p><b>(d)</b> For heat conduction <span class=\"fl-inline\">u=T</span> and <span class=\"fl-inline\">\\mathbf F</span> is heat flux. The same-sign construction describes an insulating plane, but the steady solution gives no heat capacity or equilibration time. For nonabsorbing diffusion <span class=\"fl-inline\">u=N</span> and <span class=\"fl-inline\">\\mathbf F</span> is particle current. A zero-current wall also uses a same-sign image. The average density cannot determine individual particle trajectories.</p>",
+  "review": "<p>Award one point per criterion, up to three per part and 12 overall.</p><ul><li><b>Part (a), 3 points.</b> Define a normalized point response. Superpose the weighted contributions. Account for boundary data.</li><li><b>Part (b), 3 points.</b> Relate flux to the spreading area. Integrate the three-dimensional flux. Obtain the logarithmic two-dimensional shape.</li><li><b>Part (c), 3 points.</b> Place the image outside the region. Choose its sign for the boundary. Explain why the source inside is unchanged.</li><li><b>Part (d), 3 points.</b> Map two systems to the correct variables. Give a physical limitation in heat conduction. Give a distinct limitation in particle transport.</li></ul><h4>Alternative approach</h4><p>A membrane or illumination translation is acceptable if the correct scalar or normal-field role and a genuine limitation are stated.</p><h4>Common errors</h4><p>Repeating a solution with nonzero boundary values for every point source would also repeat those values. Use the source-free boundary contribution once.</p>"
+ }
+});

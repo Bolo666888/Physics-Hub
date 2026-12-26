@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="435" viewBox="0 0 760 435" role="img" aria-labelledby="title description">
+<title id="title">Winding in a punctured plane</title>
+<desc id="description">For a counterclockwise field of speed 1/r, a counterclockwise circle enclosing the excluded origin has circulation 2π. A circle that misses it has zero circulation even though the field is present.</desc>
+<rect x="1" y="1" width="758" height="433" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M380 21L380 371" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="188" y="50" fill="#eff5ff" font-size="26" font-weight="600">Encloses the hole</text>
+<text x="570" y="50" fill="#eff5ff" font-size="26" font-weight="600">Misses the hole</text>
+<circle cx="185" cy="205" r="54" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="185" cy="205" r="111" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="185" cy="205" r="136" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<path d="M318.29 232.02L318.29 186.8" fill="none" stroke="#ffb66c" stroke-width="3.8"/>
+<path d="M318.29 177.98L326.69 195.76L318.29 191.14L309.89 195.76Z" fill="#ffb66c"/>
+<path d="M157.98 338.29L203.2 338.29" fill="none" stroke="#ffb66c" stroke-width="3.8"/>
+<path d="M212.02 338.29L194.24 346.69L198.86 338.29L194.24 329.89Z" fill="#ffb66c"/>
+<path d="M51.71 177.98L51.71 223.2" fill="none" stroke="#ffb66c" stroke-width="3.8"/>
+<path d="M51.71 232.02L43.31 214.24L51.71 218.86L60.11 214.24Z" fill="#ffb66c"/>
+<path d="M212.02 71.71L166.8 71.71" fill="none" stroke="#ffb66c" stroke-width="3.8"/>
+<path d="M157.98 71.71L175.76 63.31L171.14 71.71L175.76 80.11Z" fill="#ffb66c"/>
+<path d="M239 205L239 177.67" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M239 172L244.4 183.43L239 180.46L233.6 183.43Z" fill="#aebed4"/>
+<path d="M223.18 243.18L242.51 223.86" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M246.52 219.85L242.25 231.75L240.54 225.83L234.62 224.11Z" fill="#aebed4"/>
+<path d="M185 259L212.33 259" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M218 259L206.57 264.4L209.54 259L206.57 253.6Z" fill="#aebed4"/>
+<path d="M146.82 243.18L166.14 262.51" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M170.15 266.52L158.25 262.25L164.17 260.54L165.89 254.62Z" fill="#aebed4"/>
+<path d="M131 205L131 232.33" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M131 238L125.6 226.57L131 229.54L136.4 226.57Z" fill="#aebed4"/>
+<path d="M146.82 166.82L127.49 186.14" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M123.48 190.15L127.75 178.25L129.46 184.17L135.38 185.89Z" fill="#aebed4"/>
+<path d="M185 151L157.67 151" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M152 151L163.43 145.6L160.46 151L163.43 156.4Z" fill="#aebed4"/>
+<path d="M223.18 166.82L203.86 147.49" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M199.85 143.48L211.75 147.75L205.83 149.46L204.11 155.38Z" fill="#aebed4"/>
+<circle cx="185" cy="205" r="13" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<path d="M180 200L190 210" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<path d="M190 200L180 210" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<text x="187" y="395" fill="#ffb66c" font-size="26" font-weight="620">Circulation = 2π</text>
+<circle cx="505" cy="205" r="54" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="505" cy="205" r="111" fill="none" stroke="#34455b" stroke-width="2"/>
+<circle cx="618" cy="205" r="82" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M698.37 221.29L698.37 197.33" fill="none" stroke="#6ee3d2" stroke-width="3.8"/>
+<path d="M698.37 188.71L706.58 206.09L698.37 201.57L690.15 206.09Z" fill="#6ee3d2"/>
+<path d="M601.71 285.37L625.67 285.37" fill="none" stroke="#6ee3d2" stroke-width="3.8"/>
+<path d="M634.29 285.37L616.91 293.58L621.43 285.37L616.91 277.15Z" fill="#6ee3d2"/>
+<path d="M537.63 188.71L537.63 212.67" fill="none" stroke="#6ee3d2" stroke-width="3.8"/>
+<path d="M537.63 221.29L529.42 203.91L537.63 208.43L545.85 203.91Z" fill="#6ee3d2"/>
+<path d="M634.29 124.63L610.33 124.63" fill="none" stroke="#6ee3d2" stroke-width="3.8"/>
+<path d="M601.71 124.63L619.09 116.42L614.57 124.63L619.09 132.85Z" fill="#6ee3d2"/>
+<path d="M559 205L559 177.67" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M559 172L564.4 183.43L559 180.46L553.6 183.43Z" fill="#aebed4"/>
+<path d="M543.18 243.18L562.51 223.86" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M566.52 219.85L562.25 231.75L560.54 225.83L554.62 224.11Z" fill="#aebed4"/>
+<path d="M505 259L532.33 259" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M538 259L526.57 264.4L529.54 259L526.57 253.6Z" fill="#aebed4"/>
+<path d="M466.82 243.18L486.14 262.51" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M490.15 266.52L478.25 262.25L484.17 260.54L485.89 254.62Z" fill="#aebed4"/>
+<path d="M451 205L451 232.33" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M451 238L445.6 226.57L451 229.54L456.4 226.57Z" fill="#aebed4"/>
+<path d="M466.82 166.82L447.49 186.14" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M443.48 190.15L447.75 178.25L449.46 184.17L455.38 185.89Z" fill="#aebed4"/>
+<path d="M505 151L477.67 151" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M472 151L483.43 145.6L480.46 151L483.43 156.4Z" fill="#aebed4"/>
+<path d="M543.18 166.82L523.86 147.49" fill="none" stroke="#aebed4" stroke-width="3"/>
+<path d="M519.85 143.48L531.75 147.75L525.83 149.46L524.11 155.38Z" fill="#aebed4"/>
+<circle cx="505" cy="205" r="13" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<path d="M500 200L510 210" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<path d="M510 200L500 210" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<text x="570" y="395" fill="#6ee3d2" font-size="26" font-weight="620">Circulation = 0</text>
+</g>
+</svg>

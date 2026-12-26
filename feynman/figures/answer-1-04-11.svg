@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="512" viewBox="0 0 720 512" role="img" aria-labelledby="title description">
+<title id="title">Energy account for the cart and spring</title>
+<desc id="description">From zero to three seconds the kinetic energy rises from zero to five joules and spring energy falls from eight to zero joules. Mechanical energy falls from eight to five joules, while total energy stays at eight.</desc>
+<rect x="1" y="1" width="718" height="510" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="45" fill="#eff5ff" font-size="30" text-anchor="middle" font-weight="665">Where the mechanical energy goes</text>
+<text x="97" y="94" fill="#b5c8df" font-size="25" text-anchor="start" font-weight="550">Energy (J)</text>
+<text x="639" y="94" fill="#eff5ff" font-size="25" text-anchor="end" font-weight="550">Total</text>
+<path d="M96 411L633 411" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="72" y="419" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">0</text>
+<path d="M96 341L633 341" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="72" y="349" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">2</text>
+<path d="M96 271L633 271" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="72" y="279" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">4</text>
+<path d="M96 201L633 201" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="72" y="209" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">6</text>
+<path d="M96 131L633 131" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="72" y="139" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">8</text>
+<path d="M96 411L96 131" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="96" y="450" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M275 411L275 131" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="275" y="450" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">1</text>
+<path d="M454 411L454 131" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="454" y="450" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">2</text>
+<path d="M633 411L633 131" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="633" y="450" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">3</text>
+<text x="362" y="489" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Time (s)</text>
+<path d="M96 131L275 131L454 131L633 131" fill="none" stroke="#eff5ff" stroke-width="4" stroke-dasharray="10 9"/>
+<circle cx="96" cy="131" r="10" fill="#eff5ff" stroke="#101925" stroke-width="1"/>
+<circle cx="275" cy="131" r="10" fill="#eff5ff" stroke="#101925" stroke-width="1"/>
+<circle cx="454" cy="131" r="10" fill="#eff5ff" stroke="#101925" stroke-width="1"/>
+<circle cx="633" cy="131" r="10" fill="#eff5ff" stroke="#101925" stroke-width="1"/>
+<path d="M96 131L275 166L454 201L633 236" fill="none" stroke="#8ec8ff" stroke-width="4"/>
+<circle cx="96" cy="131" r="7" fill="#8ec8ff" stroke="#101925" stroke-width="1"/>
+<circle cx="275" cy="166" r="7" fill="#8ec8ff" stroke="#101925" stroke-width="1"/>
+<circle cx="454" cy="201" r="7" fill="#8ec8ff" stroke="#101925" stroke-width="1"/>
+<circle cx="633" cy="236" r="7" fill="#8ec8ff" stroke="#101925" stroke-width="1"/>
+<path d="M96 131L275 236L454 341L633 411" fill="none" stroke="#ffbe78" stroke-width="4" stroke-dasharray="16 9"/>
+<circle cx="96" cy="131" r="5" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="275" cy="236" r="5" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="454" cy="341" r="5" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="633" cy="411" r="5" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M96 411L275 341L454 271L633 236" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<circle cx="96" cy="411" r="5" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="275" cy="341" r="5" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="454" cy="271" r="5" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<circle cx="633" cy="236" r="5" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="366" y="164" fill="#8ec8ff" font-size="24" text-anchor="middle" font-weight="550">Mechanical</text>
+<text x="176" y="248" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">Spring</text>
+<text x="561" y="315" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">Kinetic</text>
+<path d="M655 131L655 236" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<path d="M648 131L662 131" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<path d="M648 236L662 236" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<text x="674" y="191" fill="#eff5ff" font-size="21" text-anchor="middle" font-weight="550" transform="rotate(90 674 191)">3 J</text>
+</g>
+</svg>

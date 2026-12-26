@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="508" viewBox="0 0 720 508" role="img" aria-labelledby="title description">
+<title id="title">First three positions in the orbit</title>
+<desc id="description">The three successive positions move up and left. At each marked point an acceleration arrow aims at the origin, turning progressively downward and shortening as the radius grows.</desc>
+<rect x="1" y="1" width="718" height="506" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M86 416L668.4 416" fill="none" stroke="#b5c8df" stroke-width="2.7"/>
+<path d="M678 416L663 423.2L666.3 416L663 408.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M86 416L86 44.6" fill="none" stroke="#b5c8df" stroke-width="2.7"/>
+<path d="M86 35L93.2 50L86 46.7L78.8 50Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="672" y="457" fill="#eff5ff" font-size="28" text-anchor="middle" font-weight="550">x</text>
+<text x="49" y="55" fill="#eff5ff" font-size="28" text-anchor="middle" font-weight="550">y</text>
+<path d="M186 417L186 426" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="186" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0.1</text>
+<path d="M286 417L286 426" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="286" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0.2</text>
+<path d="M386 417L386 426" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="386" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0.3</text>
+<path d="M486 417L486 426" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="486" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0.4</text>
+<path d="M586 417L586 426" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="586" y="456" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">0.5</text>
+<path d="M77 316L86 316" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="67" y="324" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.1</text>
+<path d="M77 216L86 216" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="67" y="224" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.2</text>
+<path d="M77 116L86 116" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="67" y="124" fill="#b5c8df" font-size="24" text-anchor="end" font-weight="550">0.3</text>
+<text x="68" y="452" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">0</text>
+<path d="M586 416L566 253L509.15 102.51" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M86 416L394 416" fill="none" stroke="#b5c8df" stroke-width="2" stroke-dasharray="6 8"/>
+<path d="M586 416L406.8 416" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M394 416L414 406.4L409.6 416L414 425.6Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="434" y="392" fill="#ffbe78" font-size="29" text-anchor="middle" font-weight="550">a₀</text>
+<circle cx="586" cy="416" r="8" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<text x="612" y="398" fill="#6ee3d2" font-size="28" text-anchor="start" font-weight="550">P₀</text>
+<path d="M86 416L389.13 313.06" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="6 8"/>
+<path d="M566 253L401.25 308.95" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M389.13 313.06L404.98 297.54L403.9 308.05L411.15 315.72Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="429.13" y="274.06" fill="#ffbe78" font-size="29" text-anchor="middle" font-weight="550">a₁</text>
+<circle cx="566" cy="253" r="8" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<text x="592" y="261" fill="#6ee3d2" font-size="28" text-anchor="start" font-weight="550">P₁</text>
+<path d="M86 416L370.08 205.54" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="6 8"/>
+<path d="M509.15 102.51L380.36 197.92" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M370.08 205.54L380.44 185.92L382.61 196.26L391.86 201.35Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="410.08" y="148.54" fill="#ffbe78" font-size="29" text-anchor="middle" font-weight="550">a₂</text>
+<circle cx="509.15" cy="102.51" r="8" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<text x="535.15" y="110.51" fill="#6ee3d2" font-size="28" text-anchor="start" font-weight="550">P₂</text>
+<circle cx="86" cy="416" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="132" y="67" fill="#eff5ff" font-size="25" text-anchor="start" font-weight="550">Δt = 0.100</text>
+</g>
+</svg>

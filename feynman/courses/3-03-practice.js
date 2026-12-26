@@ -1,0 +1,744 @@
+Feynman.add('3-03', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 4,
+   "prompt": "<p>Two unmarked chains lead from one preparation to the same detector. In chain <span class=\"fl-inline\">j</span> the successive transition amplitudes are <span class=\"fl-inline\">a_j</span> and <span class=\"fl-inline\">b_j</span>. Which probability allows those chains to interfere?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">|b_1a_1+b_2a_2|^2</span>",
+    "<span class=\"fl-inline\">|b_1a_1|^2+|b_2a_2|^2</span>",
+    "<span class=\"fl-inline\">|(a_1+b_1)(a_2+b_2)|^2</span>",
+    "<span class=\"fl-inline\">|a_1a_2b_1b_2|^2</span>"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-02",
+   "page": 4,
+   "prompt": "<p>The first stage has matrix elements <span class=\"fl-inline\">U_{ji}=A(j\\leftarrow i)</span> and the second <span class=\"fl-inline\">V_{fj}=A(f\\leftarrow j)</span>. Which expression gives <span class=\"fl-inline\">A(f\\leftarrow i)</span> without an intermediate record?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\sum_j |V_{fj}U_{ji}|^2</span>",
+    "<span class=\"fl-inline\">\\sum_{j,k} V_{fj}U_{ki}</span>",
+    "<span class=\"fl-inline\">\\sum_j V_{fj}^*U_{ji}</span>",
+    "<span class=\"fl-inline\">\\sum_j V_{fj}U_{ji}</span>"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-03",
+   "page": 4,
+   "prompt": "<p>Three stages act in order <span class=\"fl-inline\">U</span>, <span class=\"fl-inline\">V</span>, <span class=\"fl-inline\">W</span> on column states. Each of the two intermediate bases has two unrecorded states. What gives the final amplitude from <span class=\"fl-inline\">i</span> to <span class=\"fl-inline\">f</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">(WVU)_{fi}</span>, summing over both intermediate labels",
+    "<span class=\"fl-inline\">(UVW)_{fi}</span>, reading the operations from left to right",
+    "<span class=\"fl-inline\">(U+V+W)_{fi}</span>",
+    "<span class=\"fl-inline\">\\sum_j W_{fj}V_{jj}U_{ji}</span> for an arbitrary middle stage"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-04",
+   "page": 5,
+   "prompt": "<p>A normalized input passes through a unitary transition matrix. Which check verifies that interference redistributes rather than creates total probability?</p>",
+   "choices": [
+    "Check that every output probability equals its corresponding input probability.",
+    "Verify that each row of amplitudes sums to one.",
+    "Require that all off-diagonal entries vanish.",
+    "Use <span class=\"fl-inline\">U^\\dagger U=I</span> to verify equality of the input and output squared norms."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-05",
+   "page": 5,
+   "prompt": "<p>A lossy subsystem map is treated as a closed unitary matrix. Which missing outcomes or environment states must be restored before applying the chapter's normalization argument?</p>",
+   "choices": [
+    "Declare the surviving submatrix unitary because its entries have magnitude below one.",
+    "Restore the lost channels and relevant environment states in the closed description.",
+    "Divide the transmitted amplitudes by the surviving norm and claim that no loss occurred.",
+    "Add the missing probability as a complex amplitude in the same output."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-06",
+   "page": 5,
+   "prompt": "<p>One chain to an output has successive amplitudes <span class=\"fl-inline\">a=1/\\sqrt2</span> and <span class=\"fl-inline\">b=i/\\sqrt2</span>. A coherent alternative contributes <span class=\"fl-inline\">c=-i/2</span>. Which expression gives the total output amplitude?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">a+b+c=(1+i)/\\sqrt2-i/2</span>",
+    "<span class=\"fl-inline\">ab+c=0</span>",
+    "<span class=\"fl-inline\">abc=1/4</span>",
+    "<span class=\"fl-inline\">|ab|^2+|c|^2=1/2</span>"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-07",
+   "page": 6,
+   "prompt": "<p>At a dark two-slit fringe both single-slit amplitudes are appreciable and nearly equal in magnitude. Why is the both-open count probability small?</p>",
+   "choices": [
+    "The particle must be unable to reach the point from either slit.",
+    "Each slit supplies a negative probability.",
+    "The apparatus records the two paths perfectly.",
+    "The two amplitudes almost cancel because their relative phase is near <span class=\"fl-inline\">\\pi</span>."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-08",
+   "page": 6,
+   "prompt": "<p>For coherent slit contributions with squared magnitudes <span class=\"fl-inline\">P_1,P_2</span> and relative phase <span class=\"fl-inline\">\\delta</span>, which term must be added to <span class=\"fl-inline\">P_1+P_2</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">2P_1P_2\\cos\\delta</span>",
+    "<span class=\"fl-inline\">2\\sqrt{P_1P_2}\\cos\\delta</span>",
+    "<span class=\"fl-inline\">2\\sqrt{P_1P_2}\\sin\\delta</span>",
+    "<span class=\"fl-inline\">(P_1+P_2)\\cos^2\\delta</span>"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-09",
+   "page": 6,
+   "prompt": "<p>Two slits are separated by <span class=\"fl-inline\">d</span> and a distant screen is <span class=\"fl-inline\">L</span> away. What is the adjacent bright-fringe spacing near the axis for wavelength <span class=\"fl-inline\">\\lambda</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\lambda d/L</span>",
+    "<span class=\"fl-inline\">\\lambda L/d</span>",
+    "<span class=\"fl-inline\">2\\lambda L/d</span>",
+    "<span class=\"fl-inline\">dL/\\lambda</span>"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-10",
+   "page": 7,
+   "prompt": "<p>With two identical finite slits, what does blocking one opening reveal about the broad diffraction envelope and the fine interference fringes?</p>",
+   "choices": [
+    "Both patterns disappear at every angle.",
+    "The narrow fringes remain with half their old intensity.",
+    "The narrow two-slit fringes disappear while the single-slit diffraction pattern remains.",
+    "The remaining slit produces a spatially uniform intensity at every angle."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-11",
+   "page": 7,
+   "prompt": "<p>A source has finite spatial extent and normalized mutual coherence <span class=\"fl-inline\">|\\gamma|&lt;1</span> between the slits. What changes in the ideal two-slit calculation?</p>",
+   "choices": [
+    "Multiply every intensity by <span class=\"fl-inline\">|\\gamma|</span> but keep the same visibility.",
+    "Replace the slit separation by <span class=\"fl-inline\">|\\gamma|d</span>.",
+    "Include the complex coherence factor in the interference term.",
+    "Keep unit visibility whenever the separate slit intensities agree."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-12",
+   "page": 7,
+   "prompt": "<p>Distinct orthogonal photon outcomes <span class=\"fl-inline\">A,B</span> have electron amplitudes <span class=\"fl-inline\">u_A(x),u_B(x)</span> at the same screen point. Which expression gives the unsorted electron density?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">|u_A+u_B|^2</span>",
+    "<span class=\"fl-inline\">|u_A|^2+|u_B|^2</span>",
+    "<span class=\"fl-inline\">|u_Au_B|^2</span>",
+    "<span class=\"fl-inline\">(|u_A|+|u_B|)^2</span>"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>A crystal produces one-particle counts at sharp reciprocal-lattice directions even though no atom is tagged. Which amplitude account explains the peaks?</p>",
+   "choices": [
+    "One tagged atom directs every particle into a fixed detector pixel.",
+    "Amplitudes from repeated cells align at reciprocal vectors, with strength set by the unit-cell amplitude.",
+    "Only the intensities of independent cells are added.",
+    "Every scattering angle has the same relative phase between cells."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>Define <span class=\"fl-inline\">L=\\sum_n e^{-i\\mathbf q\\cdot\\mathbf R_n}</span> for the translations and <span class=\"fl-inline\">F=\\sum_s f_s e^{-i\\mathbf q\\cdot\\mathbf r_s}</span> for identical unit cells. What is the total single-scattering amplitude?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">L+F</span>",
+    "<span class=\"fl-inline\">|L|^2|F|^2</span>",
+    "<span class=\"fl-inline\">LF</span>",
+    "<span class=\"fl-inline\">LF^*</span> for every basis"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-15",
+   "page": 8,
+   "prompt": "<p>A chain contains <span class=\"fl-inline\">N&gt;1</span> equal coherent scatterers of spacing <span class=\"fl-inline\">a</span>. In units of one scatterer’s intensity, what are the peak height and the distance in wave number from its center to its first zero?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">N^2,\\ 2\\pi/(Na)</span>",
+    "<span class=\"fl-inline\">N,\\ 2\\pi/(Na)</span>",
+    "<span class=\"fl-inline\">N^2,\\ 4\\pi/(Na)</span>",
+    "<span class=\"fl-inline\">N^2,\\ 2\\pi/a</span>"
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>At a reciprocal vector, a two-atom basis has equal amplitudes with opposite phase. Which check explains a systematic absence?</p>",
+   "choices": [
+    "Equal sites always give twice the single-site amplitude.",
+    "The reciprocal vector must disappear from the lattice itself.",
+    "The unit-cell structure factor vanishes while the lattice sum is allowed.",
+    "An additional identical cell restores the missing peak."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>A crystal has thermally displaced nuclei and scattering can leave a spin record at one site. How should the ideal coherent lattice sum be extended?</p>",
+   "choices": [
+    "Leave all phases unchanged and multiply by the temperature.",
+    "Include the displacement phases and weight interference terms by final-state overlaps.",
+    "Delete every single-site intensity whenever a spin flips.",
+    "Add a common phase to every site to represent all thermal and spin effects."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>A neutron flips one particular nucleus, leaving orthogonal final crystal states for different sites. Why does the spin-flip background add differently from the no-flip Bragg amplitude?</p>",
+   "choices": [
+    "Add the spin-flip probabilities, while a common no-flip final state allows a coherent sum of amplitudes.",
+    "Square the sum of site amplitudes in both channels because the neutron is identical.",
+    "Ignore spin flips because the detector records only the neutron.",
+    "Multiply all the spin-flip amplitudes to obtain the background."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-19",
+   "page": 10,
+   "prompt": "<p>Direct and exchanged assignments of two identical particles both reach detectors <span class=\"fl-inline\">c,d</span>. What permits an exchange cross term to affect the observed coincidence rate?</p>",
+   "choices": [
+    "A collision between the particles is essential.",
+    "An orthogonal record of each origin must survive.",
+    "The final records overlap and the relative phase is preserved.",
+    "Only one assignment has nonzero amplitude."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>For a coincidence in distinct output modes, let <span class=\"fl-inline\">D</span> and <span class=\"fl-inline\">X</span> be the direct and exchanged products of single-particle amplitudes. Which pair gives the boson and same-spin fermion amplitudes respectively?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">D-X,\\ D+X</span>",
+    "<span class=\"fl-inline\">|D|^2+|X|^2,\\ |D|^2-|X|^2</span>",
+    "<span class=\"fl-inline\">DX,\\ -DX</span>",
+    "<span class=\"fl-inline\">D+X,\\ D-X</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>Why does the exchange contribution for independently propagating particles contain a product of two one-particle amplitudes before it combines with the direct contribution?</p>",
+   "choices": [
+    "The two one-particle events are exclusive alternatives.",
+    "Both transitions are required within that assignment.",
+    "A probability must be formed after each one-particle transition.",
+    "Exchange multiplies all four transitions of the direct and exchanged assignments."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-22",
+   "page": 11,
+   "prompt": "<p>Dummy particle labels are swapped throughout a calculation. Which invariance check must every predicted coincidence probability satisfy?</p>",
+   "choices": [
+    "The coincidence probability stays invariant even when an antisymmetric amplitude changes sign.",
+    "Every complex amplitude must retain its original sign.",
+    "A fermionic probability reverses sign.",
+    "The relabeling must create an extra factor of two in every count."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-23",
+   "page": 11,
+   "prompt": "<p>Two identical particles start with orthogonal spin labels that are preserved and distinguish the output assignments. What changes in the coincidence calculation if the spins are ignored?</p>",
+   "choices": [
+    "The particles change from fermions to bosons.",
+    "The orthogonal final spin records remove the mixed term in the spin-summed probability.",
+    "The two spin assignments become the same ket as soon as spin is ignored.",
+    "The exchange product becomes zero for every choice of propagation amplitudes."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-24",
+   "page": 11,
+   "prompt": "<p>In the same two-detector counting convention let <span class=\"fl-inline\">f(\\theta)=f(\\pi-\\theta)=f\\ne0</span> at <span class=\"fl-inline\">90^\\circ</span>. In units of <span class=\"fl-inline\">|f|^2</span>, what are the coincidence intensities for spinless bosons, parallel-spin fermions and distinguishable particles, in that order?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">(2,2,2)</span>",
+    "<span class=\"fl-inline\">(4,0,2)</span>",
+    "<span class=\"fl-inline\">(0,4,2)</span>",
+    "<span class=\"fl-inline\">(4,0,4)</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>Two indistinguishable assignments to a pair of distinct detector modes have the same complex amplitude <span class=\"fl-inline\">A</span>. What are the total boson and same-spin fermion amplitudes respectively?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">2A,\\ 0</span>",
+    "<span class=\"fl-inline\">4|A|^2,\\ 0</span>",
+    "<span class=\"fl-inline\">0,\\ 2A</span>",
+    "<span class=\"fl-inline\">\\sqrt2 A,\\ \\sqrt2 A</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-26",
+   "page": 12,
+   "prompt": "<p>The intermediate alternatives form a continuous coordinate and the system interacts with an uncontrolled environment. Which limitation requires integrals or an enlarged state description?</p>",
+   "choices": [
+    "Replace every integral by the value on the most probable path.",
+    "Keep a closed one-channel amplitude whenever the environment is unread.",
+    "Use the continuous resolution of identity and include the environment or the system’s reduced state.",
+    "Normalize each infinitesimal path probability to one."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-27",
+   "page": 12,
+   "prompt": "<p>An intermediate basis ket is rephased while the physical apparatus is unchanged. Which invariance check must the complete transition amplitude pass?</p>",
+   "choices": [
+    "The two phase factors for each intermediate label cancel.",
+    "Every chain picks up <span class=\"fl-inline\">e^{2i\\chi_j}</span>.",
+    "Only a common rephasing of all intermediate states is permitted.",
+    "The observed probability changes with the choice of basis phases."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-28",
+   "page": 12,
+   "prompt": "<p>A quantum circuit applies <span class=\"fl-inline\">U</span> and then <span class=\"fl-inline\">V</span> to a column state. An unmeasured coherent gate <span class=\"fl-inline\">G</span> is inserted between them. Which matrix now acts on the input?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">VGU</span>",
+    "<span class=\"fl-inline\">UGV</span>",
+    "<span class=\"fl-inline\">G+VU</span>",
+    "<span class=\"fl-inline\">GVU</span>"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-29",
+   "page": 13,
+   "prompt": "<p>A diagram shows several routes and a detector with two orthogonal final records. Which rule decides whether quantities should be added or multiplied?</p>",
+   "choices": [
+    "Multiply all arrows shown anywhere in the diagram.",
+    "Add amplitudes for every history regardless of its final record.",
+    "Convert every arrow to a probability before composing stages.",
+    "Multiply along histories, sum amplitudes for indistinguishable histories, and add probabilities over distinct recorded outcomes."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-30",
+   "page": 13,
+   "prompt": "<p>A two-route calculation is refined by attaching a marker state to each history. Which comparison isolates the effect of the new record on a specified output?</p>",
+   "choices": [
+    "Change the source and the marker together.",
+    "Hold the count rate fixed by renormalizing each route separately.",
+    "Replace the old output by a different detector bin without changing the calculation.",
+    "Keep the source and output definition fixed, retain each chain amplitude, and include marker overlaps."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-31",
+   "page": 13,
+   "prompt": "<p>In a closed quantum system an unobserved intermediate position is continuous. What replaces the discrete composition rule for a propagator <span class=\"fl-inline\">K</span>?</p>",
+   "choices": [
+    "Integrate the product of the two transition probabilities.",
+    "Integrate the product of the two propagation amplitudes.",
+    "Multiply the separate integrals over unrelated intermediate coordinates.",
+    "Keep only the intermediate point with largest amplitude magnitude."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-32",
+   "page": 14,
+   "prompt": "<p>A screen is moved into the Fresnel regime, and its counting pixels are wider than the expected fringes. What calculation addresses both limits of the ideal far-field model?</p>",
+   "choices": [
+    "Evaluate only the ideal far-field formula at each pixel center.",
+    "Add the intensities of the two slits before propagating the fields.",
+    "Attribute all loss of contrast to a change of source coherence.",
+    "Use near-field propagation, then integrate the resulting density with the pixel response."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-33",
+   "page": 14,
+   "prompt": "<p>One slit is closed and then the two paths are balanced with unit coherence. Which endpoint checks should the visibility formula pass?</p>",
+   "choices": [
+    "Zero two-route visibility with one slit, then unit visibility for balanced coherent paths.",
+    "Unit visibility in both arrangements.",
+    "Zero visibility in both arrangements.",
+    "Unit visibility with one slit, then one half for balanced paths."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-34",
+   "page": 14,
+   "prompt": "<p>In the small-angle far field, screen distance <span class=\"fl-inline\">L</span>, wavelength <span class=\"fl-inline\">\\lambda</span> and slit separation <span class=\"fl-inline\">d</span> are doubled in three separate trials. Which factors multiply the fringe spacing in those trials, in that order?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">(1/2,2,2)</span>",
+    "<span class=\"fl-inline\">(2,1/2,2)</span>",
+    "<span class=\"fl-inline\">(2,2,2)</span>",
+    "<span class=\"fl-inline\">(2,2,1/2)</span>"
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-35",
+   "page": 14,
+   "prompt": "<p>A detector position is dark with two coherent routes open and bright when either one is closed. Which explanation fits the observation?</p>",
+   "choices": [
+    "The detector cannot respond at that location.",
+    "Both individual paths have zero amplitude there.",
+    "Nonzero route amplitudes cancel in the both-open experiment.",
+    "An extra force at the screen pushes particles away whenever a fringe forms."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-36",
+   "page": 15,
+   "prompt": "<p>A near-field calculation replaces the far-field approximation. What must be held fixed to isolate the effect of that change?</p>",
+   "choices": [
+    "Only the wavelength, while changing both slit widths.",
+    "Only the aperture, while switching to a different source state.",
+    "Only the source, while comparing a point density with the probability in a wide bin.",
+    "The preparation, geometry and measured detector event."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-37",
+   "page": 15,
+   "prompt": "<p>A quantum-control sequence has two coherent alternatives with a tunable phase. Which two-slit principle legitimately transfers to its output probabilities?</p>",
+   "choices": [
+    "Multiply the alternative sequence probabilities.",
+    "Add only the probabilities and expect a phase-dependent fringe.",
+    "Add a common phase to both sequences to move the fringe.",
+    "Add the two coherent sequence amplitudes before squaring and scan their relative phase."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-38",
+   "page": 15,
+   "prompt": "<p>Multiple scattering and absorption become strong in a thick crystal. Which limitation warns against the first-Born factorization?</p>",
+   "choices": [
+    "Keep the thin-sample expression and increase the power of the number of cells.",
+    "Include repeated scattering and attenuation when the incident-wave approximation breaks down.",
+    "Treat absorption as a common phase of unit magnitude.",
+    "Change only the reciprocal vectors and leave all amplitudes unmodified."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-39",
+   "page": 16,
+   "prompt": "<p>Every atom in a crystal is translated by <span class=\"fl-inline\">\\mathbf r_0</span> under uniform plane-wave illumination. Using phases <span class=\"fl-inline\">e^{-i\\mathbf q\\cdot\\mathbf r_j}</span>, what is the effect on the far-field amplitude at fixed momentum transfer?</p>",
+   "choices": [
+    "The amplitude is identical for every possible displacement.",
+    "Each site acquires an independent phase.",
+    "A common phase <span class=\"fl-inline\">e^{-i\\mathbf q\\cdot\\mathbf r_0}</span> leaves the intensity unchanged.",
+    "The intensity acquires the same complex phase as the amplitude."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-40",
+   "page": 16,
+   "prompt": "<p>A basis with two atoms per cell is changed while the Bravais lattice stays fixed. Which crystallographic conclusion transfers from the structure factor?</p>",
+   "choices": [
+    "Every allowed reciprocal vector must shift continuously with the basis.",
+    "The basis affects only the global phase of every reflection.",
+    "No systematic absence can depend on the relative positions of atoms.",
+    "Candidate peak positions stay fixed while intensities and extinctions can change."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-41",
+   "page": 16,
+   "prompt": "<p>A report infers that some atoms must be missing because one expected diffraction order has zero intensity. What alternative explanation should be checked?</p>",
+   "choices": [
+    "Every unit cell has necessarily disappeared.",
+    "A uniform translation has extinguished just that intensity.",
+    "Atoms that are present can cancel in the unit-cell structure factor.",
+    "A zero amplitude implies each site contribution was individually zero."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-42",
+   "page": 17,
+   "prompt": "<p>A realistic neutron model adds target-spin states. Which incident preparation, momentum transfer, and final record must be retained when refining the calculation?</p>",
+   "choices": [
+    "Keep the incident state and scattering geometry fixed and include the final target-spin states in the overlap calculation.",
+    "Replace the momentum transfer with a new value for every possible spin label by definition.",
+    "Discard all target spins because only the neutron detector is read.",
+    "Add every spin channel coherently even when the final states are orthogonal."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-43",
+   "page": 17,
+   "prompt": "<p>Under uniform coherent illumination and weak scattering, identical motifs repeat at known translations. Which part of the crystal structure-factor argument predicts the far-field image?</p>",
+   "choices": [
+    "Add the motif intensity once per translation without phase information.",
+    "The motif alone fixes the array of reciprocal-lattice vectors.",
+    "The translation pattern alone fixes every observed peak intensity.",
+    "Multiply the translated-array amplitude sum by the single-motif amplitude."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-44",
+   "page": 17,
+   "prompt": "<p>A detector begins to resolve the internal structure of composite particles in an exchange experiment. What must be reconsidered?</p>",
+   "choices": [
+    "Include the resolved internal outcomes or constituents when deciding which complete assignments interfere.",
+    "The particles automatically switch between Bose and Fermi statistics.",
+    "All exchange symmetry disappears as soon as structure is resolved.",
+    "Ignore the internal records because the center-of-mass paths have stayed the same."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-45",
+   "page": 18,
+   "prompt": "<p>Both final one-particle states, including spin and every internal label, are identical. What does the exchange test predict for ordinary bosons and fermions?</p>",
+   "choices": [
+    "Neither species can share that state.",
+    "Both species are allowed because the spatial amplitudes agree.",
+    "The symmetric boson terms reinforce, while the antisymmetric fermion terms cancel.",
+    "Only the fermions can occupy that state twice."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-46",
+   "page": 18,
+   "prompt": "<p>One particle enters each port of the lossless mixer <span class=\"fl-inline\">U=\\frac1{\\sqrt2}\\begin{pmatrix}1&amp;i\\\\i&amp;1\\end{pmatrix}</span>. What are the probabilities of one particle in each output for identical bosons and for identical parallel-spin fermions, respectively?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">(1/2,1/2)</span>",
+    "<span class=\"fl-inline\">(1,0)</span>",
+    "<span class=\"fl-inline\">(0,1)</span>",
+    "<span class=\"fl-inline\">(1/4,1/4)</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-47",
+   "page": 18,
+   "prompt": "<p>A student describes exchange as a new mechanical force requiring the particles to collide. Which misconception does the amplitude derivation correct?</p>",
+   "choices": [
+    "A new repulsive interaction must arise for all identical particles.",
+    "Indistinguishable assignments interfere even for independently propagating particles.",
+    "The exchange term depends only on the distance of closest approach.",
+    "One can remove exchange by omitting all interaction terms from the Hamiltonian."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-48",
+   "page": 19,
+   "prompt": "<p>Independent particles carry normalized internal states <span class=\"fl-inline\">|u\\rangle,|v\\rangle</span> unchanged to distinct outputs <span class=\"fl-inline\">c,d</span>. Which factor multiplies the usual exchange cross term when the labels are ignored?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">|\\langle u|v\\rangle|^2</span>",
+    "<span class=\"fl-inline\">\\langle u|v\\rangle</span> alone",
+    "<span class=\"fl-inline\">1-|\\langle u|v\\rangle|^2</span>",
+    "The entire probability, including both diagonal terms, is multiplied by the overlap."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-49",
+   "page": 19,
+   "prompt": "<p>A two-particle interferometer keeps its arms spatially disjoint until final mixing. Which exchange principle still applies without a collision?</p>",
+   "choices": [
+    "Direct and exchanged assignments can interfere if final mixing erases the origin distinction.",
+    "Disjoint incoming arms guarantee distinguishable final coincidences.",
+    "A collision in an incoming arm must create the exchange amplitude.",
+    "The assignments always add as ordinary probabilities at a mixer."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-50",
+   "page": 19,
+   "prompt": "<p>The particles acquire orthogonal internal labels. How does the unsorted assignment interference change?</p>",
+   "choices": [
+    "Only the direct assignment survives.",
+    "Both assignments vanish.",
+    "The exchange cross term vanishes while both individual probabilities remain.",
+    "The sign of the exchange interference reverses."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "FRQ-01",
+   "page": 20,
+   "title": "Two-stage coherent alternatives",
+   "prompt": "<p>An input reaches final state <i>f</i> through unobserved intermediates 1 and 2 with amplitudes <i>a<sub>j</sub></i> followed by <i>b<sub>j</sub></i>.</p><p><b>(a) (3 points)</b> Draw both sequential chains and state why amplitudes multiply within a chain but add between the two unobserved alternatives.</p><p><b>(b) (3 points)</b> Derive <i>A<sub>f</sub></i>, form <i>P<sub>f</sub></i>, and display the relative-phase cross term.</p><p><b>(c) (3 points)</b> Identify phases that maximize and cancel the final event rate, and check the one-intermediate limit.</p><p><b>(d) (3 points)</b> Install a detector that records the intermediate label. Recompute the unsorted probability and then replace the discrete alternatives by a continuous coordinate.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 20,
+   "title": "Three-stage matrix composition",
+   "prompt": "<p>Transition matrices <i>U</i>, <i>V</i>, and <i>W</i> describe three coherent stages.</p><p><b>(a) (3 points)</b> Assign indices to the two intermediate stages and explain why the temporal order <i>U</i>, then <i>V</i>, then <i>W</i> appears as <i>WVU</i>.</p><p><b>(b) (3 points)</b> Expand <i>(WVU)<sub>fi</sub></i> into its double sum and identify one complete <i>i→ j→ k→ f</i> chain.</p><p><b>(c) (3 points)</b> Explain which terms interfere and verify the result by direct matrix multiplication for a two-state example.</p><p><b>(d) (3 points)</b> Record the first intermediate index in an orthogonal apparatus state. Show how to preserve unitarity in an enlarged space and apply the reasoning to three filters.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 20,
+   "title": "Intermediate basis rephasing",
+   "prompt": "<p>Every intermediate basis ket <i>|j</i>⟩ is redefined by phase <span class=\"fl-inline\">e^{i\\chi_j}</span>.</p><p><b>(a) (3 points)</b> Write the phase redefinition of <i>|j</i>⟩, its bra, and the two matrix elements adjacent to that intermediate state.</p><p><b>(b) (3 points)</b> Multiply the rephased entering and leaving elements and show explicitly that their phase factors cancel.</p><p><b>(c) (3 points)</b> Extend the cancellation to the sum over every intermediate label and explain why the detector probability is basis-convention invariant.</p><p><b>(d) (3 points)</b> Contrast this relabelling with a physical phase shifter, then demonstrate invariance of a closed-loop product.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 20,
+   "title": "Normalization after a unitary stage",
+   "prompt": "<p>A normalized input passes through a transition matrix <i>U</i> whose columns are orthonormal.</p><p><b>(a) (3 points)</b> State the orthonormal-column condition on <i>U</i> and its equivalent matrix identity.</p><p><b>(b) (3 points)</b> Starting from <i>ψ'<sub>f</sub>=Σ<sub>i</sub>U<sub>fi</sub>ψ<sub>i</sub></i>, prove that the exhaustive output probabilities sum to one.</p><p><b>(c) (3 points)</b> Explain how individual outputs may gain or lose probability through interference while the total remains fixed.</p><p><b>(d) (3 points)</b> Model loss or postselection as coupling to omitted outcomes, then construct an enlarged unitary that restores normalization.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 21,
+   "title": "Two-slit phase geometry",
+   "prompt": "<p>Two narrow slits separated by <i>d</i> illuminate a screen distance <i>L</i> away at small coordinate <i>x</i>.</p><p><b>(a) (3 points)</b> Use the two slit-to-screen distances to define path difference and phase difference in the far-field geometry.</p><p><b>(b) (3 points)</b> Apply the paraxial approximation and derive <i>δ(x)</i> and adjacent-fringe spacing.</p><p><b>(c) (3 points)</b> Locate equal-amplitude maxima and minima and check how spacing changes with <i>d</i>, <i>L</i>, and <i>λ</i>.</p><p><b>(d) (3 points)</b> Move the screen toward the slits. Write the exact distance difference and its first correction beyond the paraxial result. Distinguish the Fresnel phase across a finite aperture from this higher-order correction.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 21,
+   "title": "Two-slit envelope",
+   "prompt": "<p>Each of two slits has rectangular width <i>a</i> and center separation <i>d</i>.</p><p><b>(a) (3 points)</b> Represent one rectangular slit as a continuous aperture amplitude and explain why two translated copies produce an envelope times a two-center sum.</p><p><b>(b) (3 points)</b> Derive the intensity in terms of <i>α</i> and <i>β</i>, stating all geometric definitions.</p><p><b>(c) (3 points)</b> Find the single-slit zeros and two-center maxima, and determine the condition for a missing interference order.</p><p><b>(d) (3 points)</b> Give the two slits unequal widths. Predict the changes in their envelope amplitudes, contrast, and missing-order pattern.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 21,
+   "title": "Partial source coherence",
+   "prompt": "<p>Two path amplitudes have coherence factor <i>γ=|γ|e<sup>iχ</sup></i>.</p><p><b>(a) (3 points)</b> Define the complex coherence factor and explain which cross term it multiplies without changing the one-path probabilities.</p><p><b>(b) (3 points)</b> Derive the partially coherent two-path probability and the balanced visibility and phase shift.</p><p><b>(c) (3 points)</b> Evaluate the limits <i>|γ|=0</i> and <i>|γ|=1</i>, and distinguish coherence loss from path-amplitude imbalance.</p><p><b>(d) (3 points)</b> Add finite pixel convolution as a separate effect. Design measurements versus source separation and pixel width that estimate coherence independently of blur.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 21,
+   "title": "Three-slit roots of unity",
+   "prompt": "<p>Three equal path amplitudes have phases separated by <i>2π/3</i>.</p><p><b>(a) (3 points)</b> Place the three equal amplitudes at the specified phases on a complex-plane diagram and justify summing them before applying the Born rule.</p><p><b>(b) (3 points)</b> Evaluate the roots-of-unity sum algebraically and calculate the event probability.</p><p><b>(c) (3 points)</b> Explain why every path can have nonzero one-path probability while their coherent complete-event probability vanishes.</p><p><b>(d) (3 points)</b> Orthogonally mark one path, recalculate the coherent pair plus marked probability, and generalize the cancellation to <i>N</i> equally spaced phases.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 22,
+   "title": "One-dimensional crystal sum",
+   "prompt": "<p>A chain of <i>N</i> identical scatterers has positions <i>na</i>.</p><p><b>(a) (3 points)</b> Write the site amplitude at position <i>na</i> in terms of transfer <i>q</i>, and identify the phase ratio of the resulting geometric series.</p><p><b>(b) (3 points)</b> Evaluate the finite sum in centered sine-ratio form, including its overall phase.</p><p><b>(c) (3 points)</b> Take the reciprocal-lattice limit to find peak amplitude, intensity scaling, and approximate width in <i>q</i>.</p><p><b>(d) (3 points)</b> Add random site displacements. Predict peak and diffuse changes, then connect the coherent width with domain length <i>Na</i>.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 22,
+   "title": "Reciprocal-lattice selection",
+   "prompt": "<p>A three-dimensional Bravais lattice scatters elastically from <b><i>k</i></b><i><sub>i</sub></i> to <b><i>k</i></b><i><sub>f</sub></i>.</p><p><b>(a) (3 points)</b> Define <b><i>q</i></b> and state the two independent requirements imposed by lattice periodicity and elastic energy conservation.</p><p><b>(b) (3 points)</b> Derive <b><i>k</i></b><i><sub>f</sub>-</i> <b><i>k</i></b><i><sub>i</sub>=</i> <b><i>G</i></b>, the momentum transfer, and the fixed wave-vector magnitude.</p><p><b>(c) (3 points)</b> Construct an Ewald sphere and explain how crystal rotation changes which reciprocal points give detector peaks.</p><p><b>(d) (3 points)</b> Allow inelastic energy transfer. Describe the changed sphere radius and the additional conservation information required.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 22,
+   "title": "Basis extinction",
+   "prompt": "<p>A cell has equal scatterers at <i>0</i> and <i>a/2</i> in a one-dimensional lattice.</p><p><b>(a) (3 points)</b> Add the two basis amplitudes at a lattice-allowed reciprocal vector and identify their relative phase.</p><p><b>(b) (3 points)</b> Evaluate <i>F</i> at <i>G=2π m/a</i> and simplify it separately for even and odd <i>m</i>.</p><p><b>(c) (3 points)</b> Calculate the surviving amplitudes and intensities, and explain why an odd absence is cancellation rather than a missing lattice order.</p><p><b>(d) (3 points)</b> Let the two scattering strengths become unequal. Predict the odd-order intensity and infer how a general basis separation could be recovered from extinctions.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 23,
+   "title": "Crystal translation invariance",
+   "prompt": "<p>Every crystal position is shifted by <b><i>r</i></b><i><sub>0</sub></i>.</p><p><b>(a) (3 points)</b> Apply the common displacement <b><i>r</i></b><i><sub>0</sub></i> to every site in the crystal amplitude sum.</p><p><b>(b) (3 points)</b> Factor out the translation phase and prove that ordinary diffraction intensity is invariant.</p><p><b>(c) (3 points)</b> Explain why this means diffraction determines relative structure but not an absolute coordinate origin.</p><p><b>(d) (3 points)</b> Introduce an external coherent reference wave. Show qualitatively how its cross term can make the formerly common translation phase observable.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 23,
+   "title": "Debye-Waller reasoning",
+   "prompt": "<p>Each lattice site fluctuates thermally about equilibrium with random displacement <b><i>u</i></b>.</p><p><b>(a) (3 points)</b> Insert a random site displacement <b><i>u</i></b> into the lattice phase factor and identify the thermal average that controls coherent amplitude.</p><p><b>(b) (3 points)</b> Evaluate that average for Gaussian displacement and state the corresponding multiplicative factor in coherent intensity.</p><p><b>(c) (3 points)</b> Predict the dependence on momentum transfer and displacement variance, including where the lost Bragg intensity appears.</p><p><b>(d) (3 points)</b> Cool the harmonic crystal. Relate reduced thermal variance to stronger peaks and outline a temperature-dependence estimate.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 23,
+   "title": "Direct and exchange assignments",
+   "prompt": "<p>Identical particles in inputs <i>a,b</i> are detected in outputs <i>c,d</i>.</p><p><b>(a) (3 points)</b> Write the direct and exchanged mappings from inputs <i>a,b</i> to outputs <i>c,d</i>, multiplying the one-particle amplitudes within each mapping.</p><p><b>(b) (3 points)</b> Combine the two mapping products for bosons and fermions and expand the probability to expose the exchange cross term.</p><p><b>(c) (3 points)</b> Explain why persistent particle names cannot be attached to the alternatives and how the statistics sign changes the observable coincidence.</p><p><b>(d) (3 points)</b> Attach orthogonal internal records to the origins. Recompute the distinguishable probability and outline the three-particle permutation generalization.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 23,
+   "title": "Hong-Ou-Mandel cancellation from a unitary mixer",
+   "prompt": "<p>Two identical bosons, one in each input mode <i>a</i> and <i>b</i>, enter a lossless balanced mixer. Use <i>a</i><sup>†</sup> <i>maps to (c</i><sup>†</sup><i>+i d</i><sup>†</sup><i>)/√(2)</i> and <i>b</i><sup>†</sup> <i>maps to (i c</i><sup>†</sup><i>+d</i><sup>†</sup><i>)/√(2)</i>.</p><p><b>(a) (3 points)</b> Verify that the two single-particle output columns are orthonormal and explain why the relative reflection phase is required.</p><p><b>(b) (3 points)</b> Apply the transformation to <i>a</i><sup>†</sup> <i>b</i><sup>†</sup><i>|0</i>⟩, use bosonic commutation, and show every term in the two-particle output state.</p><p><b>(c) (3 points)</b> Read the coincidence and same-output probabilities from the normalized state and explain why the result is interference rather than attraction.</p><p><b>(d) (3 points)</b> Give the particles orthogonal internal labels and recompute the unsorted coincidence probability. Then state the result for internal-state overlap <i>s</i>.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 24,
+   "title": "Fermion exclusion",
+   "prompt": "<p>Two identical fermions are assigned the same complete one-particle state <i>u</i>.</p><p><b>(a) (3 points)</b> Construct the antisymmetrized state for two fermions assigned to the same complete one-particle state.</p><p><b>(b) (3 points)</b> Show algebraically that the two terms cancel and that the proposed state has zero norm.</p><p><b>(c) (3 points)</b> Explain why the exclusion statement concerns the complete spin-orbital state rather than merely spatial overlap.</p><p><b>(d) (3 points)</b> Give the fermions orthogonal spins in one spatial orbital and apply the result to a two-electron atomic configuration.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 24,
+   "title": "Partial internal distinguishability",
+   "prompt": "<p>Two identical particles have pure internal states <i>|α</i>⟩, <i>|β</i>⟩ with overlap <i>s</i>.</p><p><b>(a) (3 points)</b> Write the internal-state overlap <i>s</i> and explain why it determines whether direct and exchange assignments are distinguishable.</p><p><b>(b) (3 points)</b> Show how tracing over the internal states weights the exchange cross term by <i>|s|<sup>2</sup></i>, with the statistics sign kept explicit.</p><p><b>(c) (3 points)</b> Evaluate the identical and orthogonal internal-state limits and relate each to a measurable coincidence rate.</p><p><b>(d) (3 points)</b> Replace the pure internal states by mixed density matrices and state an overlap measure that could be inferred from a bunching curve.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 24,
+   "title": "Exchange twice",
+   "prompt": "<p>Exchanging two identical particles multiplies a state amplitude by phase <i>η</i>.</p><p><b>(a) (3 points)</b> Apply one exchange and then the same exchange again, tracking the multiplicative phase <i>η</i>.</p><p><b>(b) (3 points)</b> Use return to the original configuration to derive <i>η<sup>2</sup>=1</i> and its two ordinary three-dimensional solutions.</p><p><b>(c) (3 points)</b> Identify the bosonic and fermionic exchange symmetries and explain why they are state-space rules rather than force laws.</p><p><b>(d) (3 points)</b> Contrast the topology of exchanges in two dimensions, then discuss when a composite particle behaves as a boson or fermion.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 25,
+   "title": "Exchange without collision",
+   "prompt": "<p>Two identical particles travel disjoint arms and arrive at two detectors with direct and exchanged assignments.</p><p><b>(a) (3 points)</b> Draw direct and exchanged source-to-detector assignments for disjoint arms and state the condition under which the assignments remain indistinguishable.</p><p><b>(b) (3 points)</b> Write the statistics-signed sum of assignment products and explain why no local collision term appears.</p><p><b>(c) (3 points)</b> Identify the final mixing or detection statistic that can reveal exchange interference despite spatially separated propagation.</p><p><b>(d) (3 points)</b> Add orthogonal source labels and then propose a delayed-choice label measurement. Predict the unsorted and conditionally sorted coincidence data.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 25,
+   "title": "Recorded versus unrecorded alternative",
+   "prompt": "<p>An intermediate marker has states <i>|D<sub>j</sub></i>⟩ correlated with quantum alternatives <i>j</i>.</p><p><b>(a) (3 points)</b> Write the joint system-marker state with amplitudes <i>A<sub>j</sub></i> and record states <i>|D<sub>j</sub></i>⟩.</p><p><b>(b) (3 points)</b> Take the norm for final event <i>f</i> and derive the double sum weighted by record-state overlaps.</p><p><b>(c) (3 points)</b> Evaluate identical-record and orthogonal-record limits, explaining why merely ignoring an existing record does not restore a coherent sum.</p><p><b>(d) (3 points)</b> Measure the marker in a superposition basis. Predict conditional interference subsets, prove that their unsorted marginal is preserved, and quantify partial overlap.</p>",
+   "section": "1"
+  }
+ ]
+});

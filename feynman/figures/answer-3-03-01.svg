@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="592" viewBox="0 0 720 592" role="img" aria-labelledby="title description">
+<title id="title">When the path record survives</title>
+<desc id="description">At the top both chains reach the same final state f. Below, each chain reaches f with its own orthogonal marker record, so the two complete outcomes are distinct.</desc>
+<rect x="1" y="1" width="718" height="590" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 296L685 296" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="36" y="46" fill="#eff5ff" font-size="25" text-anchor="start" font-weight="650">No record</text>
+<text x="682" y="46" fill="#c5acff" font-size="27" text-anchor="end" font-weight="620">|C₁ + C₂|²</text>
+<circle cx="94" cy="151" r="27" fill="#101925" stroke="#b5c8df" stroke-width="3"/>
+<text x="94" y="160" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">i</text>
+<circle cx="619" cy="151" r="27" fill="#101925" stroke="#b5c8df" stroke-width="3"/>
+<text x="619" y="160" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">f</text>
+<circle cx="340" cy="85" r="26" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="340" y="94" fill="#6ee3d2" font-size="26" text-anchor="middle" font-weight="550">1</text>
+<path d="M122.98 143.23L300.17 95.69" fill="none" stroke="#6ee3d2" stroke-width="3.6"/>
+<path d="M310.06 93.03L296.6 104.6L298.01 96.27L292.62 89.76Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="217" y="98" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">a₁</text>
+<path d="M369.19 91.91L578.87 141.51" fill="none" stroke="#6ee3d2" stroke-width="3.6"/>
+<path d="M588.83 143.86L571.49 147.65L576.69 140.99L575.03 132.71Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="479.5" y="98" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">b₁</text>
+<circle cx="340" cy="217" r="26" fill="#101925" stroke="#ffbe78" stroke-width="3"/>
+<text x="340" y="226" fill="#ffbe78" font-size="26" text-anchor="middle" font-weight="550">2</text>
+<path d="M122.98 158.77L300.17 206.31" fill="none" stroke="#ffbe78" stroke-width="3.6"/>
+<path d="M310.06 208.97L292.62 212.24L298.01 205.73L296.6 197.4Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="217" y="220" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">a₂</text>
+<path d="M369.19 210.09L578.87 160.49" fill="none" stroke="#ffbe78" stroke-width="3.6"/>
+<path d="M588.83 158.14L575.03 169.29L576.69 161.01L571.49 154.35Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="479.5" y="220" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">b₂</text>
+<text x="36" y="329" fill="#eff5ff" font-size="25" text-anchor="start" font-weight="650">Orthogonal records</text>
+<text x="682" y="329" fill="#c5acff" font-size="27" text-anchor="end" font-weight="620">|C₁|² + |C₂|²</text>
+<circle cx="94" cy="447" r="27" fill="#101925" stroke="#b5c8df" stroke-width="3"/>
+<text x="94" y="456" fill="#eff5ff" font-size="27" text-anchor="middle" font-weight="550">i</text>
+<circle cx="340" cy="381" r="26" fill="#101925" stroke="#6ee3d2" stroke-width="3"/>
+<text x="340" y="390" fill="#6ee3d2" font-size="26" text-anchor="middle" font-weight="550">1</text>
+<path d="M122.98 439.23L300.17 391.69" fill="none" stroke="#6ee3d2" stroke-width="3.6"/>
+<path d="M310.06 389.03L296.6 400.6L298.01 392.27L292.62 385.76Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="217" y="394" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">a₁</text>
+<path d="M370 381L499.76 381" fill="none" stroke="#6ee3d2" stroke-width="3.6"/>
+<path d="M510 381L494 388.68L497.52 381L494 373.32Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="425" y="361" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">b₁</text>
+<text x="530" y="389" fill="#6ee3d2" font-size="24" text-anchor="start" font-weight="550">f  with  R₁</text>
+<circle cx="340" cy="513" r="26" fill="#101925" stroke="#ffbe78" stroke-width="3"/>
+<text x="340" y="522" fill="#ffbe78" font-size="26" text-anchor="middle" font-weight="550">2</text>
+<path d="M122.98 454.77L300.17 502.31" fill="none" stroke="#ffbe78" stroke-width="3.6"/>
+<path d="M310.06 504.97L292.62 508.24L298.01 501.73L296.6 493.4Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="217" y="516" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">a₂</text>
+<path d="M370 513L499.76 513" fill="none" stroke="#ffbe78" stroke-width="3.6"/>
+<path d="M510 513L494 520.68L497.52 513L494 505.32Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="425" y="549" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">b₂</text>
+<text x="530" y="521" fill="#ffbe78" font-size="24" text-anchor="start" font-weight="550">f  with  R₂</text>
+</g>
+</svg>

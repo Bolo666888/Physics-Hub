@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="446" viewBox="0 0 760 446" role="img" aria-labelledby="title description">
+<title id="title">Projection of a disk perpendicular to the field</title>
+<desc id="description">The field points upward in both panels. Tilt the disk until its normal is sixty degrees from the field. The projected area and the flux both fall to one half.</desc>
+<rect x="1" y="1" width="758" height="444" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M382 33L382 369" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="190" y="51" fill="#eff5ff" font-size="28" font-weight="620">Face-on</text>
+<text x="568" y="51" fill="#eff5ff" font-size="28" font-weight="620">Tilted</text>
+<path d="M66 345L66 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M66 89L73.2 104.24L66 100.28L58.8 104.24Z" fill="#34455b"/>
+<path d="M108 345L108 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M108 89L115.2 104.24L108 100.28L100.8 104.24Z" fill="#34455b"/>
+<path d="M150 345L150 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M150 89L157.2 104.24L150 100.28L142.8 104.24Z" fill="#34455b"/>
+<path d="M192 345L192 96.56" fill="none" stroke="#aebed4" stroke-width="2.7"/>
+<path d="M192 89L199.2 104.24L192 100.28L184.8 104.24Z" fill="#aebed4"/>
+<path d="M234 345L234 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M234 89L241.2 104.24L234 100.28L226.8 104.24Z" fill="#34455b"/>
+<path d="M276 345L276 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M276 89L283.2 104.24L276 100.28L268.8 104.24Z" fill="#34455b"/>
+<path d="M318 345L318 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M318 89L325.2 104.24L318 100.28L310.8 104.24Z" fill="#34455b"/>
+<path d="M65 221L319 221" fill="none" stroke="#ffb66c" stroke-width="7"/>
+<path d="M192 221L192 121.08" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M192 111L201.6 131.32L192 126.04L182.4 131.32Z" fill="#6ee3d2"/>
+<circle cx="192" cy="221" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M65 362L319 362" fill="none" stroke="#8cc6ff" stroke-width="5"/>
+<text x="192" y="408" fill="#8cc6ff" font-size="26" font-weight="610">Full flux</text>
+<path d="M442 345L442 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M442 89L449.2 104.24L442 100.28L434.8 104.24Z" fill="#34455b"/>
+<path d="M484 345L484 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M484 89L491.2 104.24L484 100.28L476.8 104.24Z" fill="#34455b"/>
+<path d="M526 345L526 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M526 89L533.2 104.24L526 100.28L518.8 104.24Z" fill="#34455b"/>
+<path d="M568 345L568 96.56" fill="none" stroke="#aebed4" stroke-width="2.7"/>
+<path d="M568 89L575.2 104.24L568 100.28L560.8 104.24Z" fill="#aebed4"/>
+<path d="M610 345L610 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M610 89L617.2 104.24L610 100.28L602.8 104.24Z" fill="#34455b"/>
+<path d="M652 345L652 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M652 89L659.2 104.24L652 100.28L644.8 104.24Z" fill="#34455b"/>
+<path d="M694 345L694 96.56" fill="none" stroke="#34455b" stroke-width="2.7"/>
+<path d="M694 89L701.2 104.24L694 100.28L686.8 104.24Z" fill="#34455b"/>
+<path d="M504.5 111.01L631.5 330.99" fill="none" stroke="#ffb66c" stroke-width="7"/>
+<path d="M568 221L654.53 171.04" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M663.26 166L650.47 184.47L650.24 173.52L640.87 167.85Z" fill="#6ee3d2"/>
+<circle cx="568" cy="221" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M568 173L571.86 173.16L575.7 173.62L579.49 174.39L583.2 175.47L586.81 176.84L590.31 178.5L593.65 180.43L596.84 182.63L599.83 185.07L602.62 187.75L605.18 190.64L607.5 193.73L609.57 197" fill="none" stroke="#eff5ff" stroke-width="2.4"/>
+<text x="604" y="158" fill="#eff5ff" font-size="23" font-weight="500">60°</text>
+<path d="M504.5 111.01L504.5 362" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M631.5 330.99L631.5 362" fill="none" stroke="#34455b" stroke-width="2" stroke-dasharray="7 8"/>
+<path d="M504.5 362L631.5 362" fill="none" stroke="#8cc6ff" stroke-width="5"/>
+<text x="568" y="408" fill="#8cc6ff" font-size="26" font-weight="610">Half flux</text>
+</g>
+</svg>

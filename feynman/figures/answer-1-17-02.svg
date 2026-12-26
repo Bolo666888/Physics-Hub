@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="606" viewBox="0 0 720 606" role="img" aria-labelledby="title description">
+<title id="title">Calibrating the boosted time axis</title>
+<desc id="description">The primed time axis passes through Q at x 600 meters and ct 1000 meters. A curve of invariant interval 800 meters meets the unprimed time axis at 800 meters. The primed space axis is below the light line.</desc>
+<rect x="1" y="1" width="718" height="604" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="42" fill="#eff5ff" font-size="28" text-anchor="middle" font-weight="650">Coordinates of the same event</text>
+<path d="M121 535L608.2 535" fill="none" stroke="#b5c8df" stroke-width="2.6"/>
+<path d="M617.8 535L602.8 542.2L606.1 535L602.8 527.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M121 535L121 85.6" fill="none" stroke="#b5c8df" stroke-width="2.6"/>
+<path d="M121 76L128.2 91L121 87.7L113.8 91Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="107" y="89" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">ct (m)</text>
+<text x="638" y="542" fill="#b5c8df" font-size="22" text-anchor="start" font-weight="550">x (m)</text>
+<path d="M115.6 247L121 247" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="105" y="254" fill="#8ec8ff" font-size="22" text-anchor="end" font-weight="550">800</text>
+<path d="M115.6 175L121 175" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="105" y="182" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">1000</text>
+<path d="M121 175L337 175" fill="none" stroke="#40536c" stroke-width="1.8" stroke-dasharray="5 6"/>
+<path d="M337 535L337 175" fill="none" stroke="#40536c" stroke-width="1.8" stroke-dasharray="5 6"/>
+<text x="337" y="569" fill="#b5c8df" font-size="22" text-anchor="middle" font-weight="550">600</text>
+<text x="104" y="562" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">0</text>
+<path d="M121 535L556.6 99.4" fill="none" stroke="#b5c8df" stroke-width="2.5" stroke-dasharray="10 10"/>
+<text x="564" y="105" fill="#b5c8df" font-size="23" text-anchor="start" font-weight="550">light</text>
+<path d="M121 535L379.91 103.48" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M384.52 95.8L383.08 111.26L378.9 105.16L371.55 104.35Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M121 535L570.52 265.29" fill="none" stroke="#ffbe78" stroke-width="4"/>
+<path d="M578.2 260.68L569.65 273.65L568.84 266.3L562.74 262.12Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="369" y="94" fill="#6ee3d2" font-size="26" text-anchor="end" font-weight="640">ct′</text>
+<text x="593" y="262" fill="#ffbe78" font-size="26" text-anchor="start" font-weight="640">x′</text>
+<path d="M121 247L122.8 246.99L124.6 246.98L126.4 246.95L128.2 246.91L130 246.86L131.8 246.8L133.6 246.72L135.4 246.64L137.2 246.54L139 246.44L140.8 246.32L142.6 246.19L144.4 246.05L146.2 245.9L148 245.74L149.8 245.56L151.6 245.38L153.4 245.18L155.2 244.98L157 244.76L158.8 244.53L160.6 244.29L162.4 244.04L164.2 243.78L166 243.51L167.8 243.22L169.6 242.93L171.4 242.62L173.2 242.31L175 241.98L176.8 241.64L178.6 241.3L180.4 240.94L182.2 240.57L184 240.19L185.8 239.8L187.6 239.4L189.4 238.99L191.2 238.57L193 238.14L194.8 237.69L196.6 237.24L198.4 236.78L200.2 236.31L202 235.83L203.8 235.33L205.6 234.83L207.4 234.32L209.2 233.8L211 233.27L212.8 232.72L214.6 232.17L216.4 231.61L218.2 231.04L220 230.46L221.8 229.87L223.6 229.27L225.4 228.66L227.2 228.04L229 227.42L230.8 226.78L232.6 226.13L234.4 225.48L236.2 224.81L238 224.14L239.8 223.46L241.6 222.77L243.4 222.07L245.2 221.36L247 220.64L248.8 219.92L250.6 219.18L252.4 218.44L254.2 217.69L256 216.93L257.8 216.16L259.6 215.38L261.4 214.6L263.2 213.81L265 213.01L266.8 212.2L268.6 211.38L270.4 210.56L272.2 209.72L274 208.88L275.8 208.03L277.6 207.18L279.4 206.31L281.2 205.44L283 204.56L284.8 203.68L286.6 202.78L288.4 201.88L290.2 200.98L292 200.06L293.8 199.14L295.6 198.21L297.4 197.27L299.2 196.33L301 195.38L302.8 194.42L304.6 193.46L306.4 192.48L308.2 191.51L310 190.52L311.8 189.53L313.6 188.53L315.4 187.53L317.2 186.52L319 185.5L320.8 184.48L322.6 183.45L324.4 182.42L326.2 181.37L328 180.33L329.8 179.27L331.6 178.21L333.4 177.15L335.2 176.08L337 175L338.8 173.92L340.6 172.83L342.4 171.73L344.2 170.63L346 169.53L347.8 168.42L349.6 167.3L351.4 166.18L353.2 165.05L355 163.92L356.8 162.78L358.6 161.64L360.4 160.49L362.2 159.34L364 158.18L365.8 157.02L367.6 155.85L369.4 154.68L371.2 153.5L373 152.31L374.8 151.13L376.6 149.93L378.4 148.74L380.2 147.54L382 146.33L383.8 145.12L385.6 143.9L387.4 142.68L389.2 141.46L391 140.23L392.8 139L394.6 137.76L396.4 136.52L398.2 135.27L400 134.02L401.8 132.77L403.6 131.51L405.4 130.24L407.2 128.98L409 127.71L410.8 126.43L412.6 125.15L414.4 123.87L416.2 122.58L418 121.29L419.8 120L421.6 118.7L423.4 117.4L425.2 116.09L427 114.79L428.8 113.47L430.6 112.16L432.4 110.84L434.2 109.51L436 108.19L437.8 106.86L439.6 105.52L441.4 104.19L443.2 102.85L445 101.5L446.8 100.16" fill="none" stroke="#8ec8ff" stroke-width="3.6"/>
+<circle cx="121" cy="247" r="6" fill="#8ec8ff" stroke="#101925" stroke-width="2"/>
+<circle cx="337" cy="175" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="313" y="159" fill="#eff5ff" font-size="25" text-anchor="end" font-weight="680">Q</text>
+<text x="218" y="272" fill="#8ec8ff" font-size="22" text-anchor="middle" font-weight="600">s = 800 m</text>
+<text x="494" y="428" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="630">x′ = 0 at Q</text>
+<text x="494" y="465" fill="#8ec8ff" font-size="24" text-anchor="middle" font-weight="630">ct′ = 800 m</text>
+</g>
+</svg>

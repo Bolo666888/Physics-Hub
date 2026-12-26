@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="397" viewBox="0 0 760 397" role="img" aria-labelledby="title description">
+<title id="title">Temperature contours in an isotropic conductor</title>
+<desc id="description">Parallel contours descend in ten-kelvin steps. The temperature gradient points perpendicularly toward 330 K. Heat flows in the opposite direction toward 300 K.</desc>
+<rect x="1" y="1" width="758" height="395" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 105L415 40" fill="none" stroke="#34455b" stroke-width="3"/>
+<text x="439" y="49" fill="#aebed4" font-size="24" font-weight="500" text-anchor="start">330 K</text>
+<path d="M52 175L415 110" fill="none" stroke="#34455b" stroke-width="3"/>
+<text x="439" y="119" fill="#aebed4" font-size="24" font-weight="500" text-anchor="start">320 K</text>
+<path d="M52 245L415 180" fill="none" stroke="#34455b" stroke-width="3"/>
+<text x="439" y="189" fill="#aebed4" font-size="24" font-weight="500" text-anchor="start">310 K</text>
+<path d="M52 315L415 250" fill="none" stroke="#34455b" stroke-width="3"/>
+<text x="439" y="259" fill="#aebed4" font-size="24" font-weight="500" text-anchor="start">300 K</text>
+<path d="M240 211.34L219.68 97.85" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<path d="M217.79 87.31L231.64 106.76L220.61 103.04L211.56 110.36Z" fill="#ffb66c"/>
+<path d="M240 211.34L260.32 324.82" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M262.21 335.36L248.36 315.91L259.39 319.63L268.44 312.31Z" fill="#6ee3d2"/>
+<circle cx="240" cy="211.34" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<path d="M236.12 189.68l21.66 -3.88l3.88 21.66" fill="none" stroke="#eff5ff" stroke-width="2"/>
+<path d="M553 32L553 365" fill="none" stroke="#34455b" stroke-width="2"/>
+<text x="652" y="99" fill="#ffb66c" font-size="35" font-weight="600">∇T</text>
+<text x="652" y="135" fill="#eff5ff" font-size="26" font-weight="500">Hotter</text>
+<text x="652" y="249" fill="#6ee3d2" font-size="35" font-weight="600">h</text>
+<text x="652" y="286" fill="#eff5ff" font-size="25" font-weight="500">Heat flow</text>
+<text x="652" y="319" fill="#aebed4" font-size="23" font-weight="500">to colder</text>
+</g>
+</svg>

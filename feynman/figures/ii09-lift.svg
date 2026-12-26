@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="448" viewBox="0 0 760 448" role="img" aria-labelledby="title description">
+<title id="title">Comparing a parcel with its surroundings at the same height</title>
+<desc id="description">At a height of one kilometre, a dry parcel has cooled by 9.8 kelvins while the environment is 6 kelvins cooler. The parcel is 3.8 kelvins colder than its surroundings.</desc>
+<rect x="1" y="1" width="758" height="446" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="48" fill="#eff5ff" font-size="29" font-weight="620">Lifting an unsaturated parcel</text>
+<path d="M82 327L82 86.3" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M82 80L88 92.7L82 89.4L76 92.7Z" fill="#aebed4"/>
+<path d="M82 327L681.7 327" fill="none" stroke="#aebed4" stroke-width="2"/>
+<path d="M688 327L675.3 333L678.6 327L675.3 321Z" fill="#aebed4"/>
+<path d="M82 124L650 124" fill="none" stroke="#aebed4" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="54" y="133" fill="#aebed4" font-size="24" font-weight="500">1</text>
+<text x="54" y="336" fill="#aebed4" font-size="24" font-weight="500">0</text>
+<path d="M630 327L140 124" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M630 327L330 124" fill="none" stroke="#ffb66c" stroke-width="5"/>
+<circle cx="630" cy="327" r="6" fill="#eff5ff" stroke="none" stroke-width="2"/>
+<circle cx="140" cy="124" r="5" fill="#6ee3d2" stroke="none" stroke-width="2"/>
+<circle cx="330" cy="124" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<text x="140" y="102" fill="#6ee3d2" font-size="23" font-weight="500">−9.8 K</text>
+<text x="330" y="102" fill="#ffb66c" font-size="23" font-weight="500">−6 K</text>
+<text x="630" y="366" fill="#aebed4" font-size="24" font-weight="500">0 K</text>
+<text x="251" y="236" fill="#6ee3d2" font-size="25" font-weight="500">Dry parcel</text>
+<text x="566" y="195" fill="#ffb66c" font-size="25" font-weight="500">Surroundings</text>
+<text x="380" y="409" fill="#aebed4" font-size="24" font-weight="500">Temperature change (K)</text>
+<text x="439" y="90" fill="#aebed4" font-size="22" font-weight="500" text-anchor="start">1 km altitude</text>
+</g>
+</svg>

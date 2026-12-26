@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="455" viewBox="0 0 760 455" role="img" aria-labelledby="title description">
+<title id="title">Gauss’s law for a line charge</title>
+<desc id="description">A charged line runs on the axis of a cylinder of radius s and length L. The field is normal to the curved wall and parallel to each flat end, so only the wall contributes.</desc>
+<rect x="1" y="1" width="758" height="453" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="380" y="49" fill="#eff5ff" font-size="28" font-weight="600">A cylindrical Gaussian surface</text>
+<path d="M181 121H579C638 121 638 322 579 322H181Z" fill="#202f43" stroke="#34455b" stroke-width="2"/>
+<ellipse cx="181" cy="221.5" rx="45" ry="100.5" fill="#172435" stroke="#8cc6ff" stroke-width="3"/>
+<ellipse cx="579" cy="221.5" rx="45" ry="100.5" fill="none" stroke="#8cc6ff" stroke-width="3"/>
+<path d="M181 121L579 121" fill="none" stroke="#8cc6ff" stroke-width="3"/>
+<path d="M181 322L579 322" fill="none" stroke="#8cc6ff" stroke-width="3"/>
+<path d="M52 221.5L708 221.5" fill="none" stroke="#ffb66c" stroke-width="4"/>
+<circle cx="80" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="140" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="260" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="320" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="380" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="440" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="500" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="560" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="620" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<circle cx="680" cy="221.5" r="5" fill="#ffb66c" stroke="none" stroke-width="2"/>
+<path d="M272 176L272 87.45" fill="none" stroke="#6ee3d2" stroke-width="4.6"/>
+<path d="M272 78L281 97.05L272 92.1L263 97.05Z" fill="#6ee3d2"/>
+<path d="M272 273L272 362.55" fill="none" stroke="#6ee3d2" stroke-width="4.6"/>
+<path d="M272 372L263 352.95L272 357.9L281 352.95Z" fill="#6ee3d2"/>
+<path d="M356 176L356 87.45" fill="none" stroke="#6ee3d2" stroke-width="4.6"/>
+<path d="M356 78L365 97.05L356 92.1L347 97.05Z" fill="#6ee3d2"/>
+<path d="M356 273L356 362.55" fill="none" stroke="#6ee3d2" stroke-width="4.6"/>
+<path d="M356 372L347 352.95L356 357.9L365 352.95Z" fill="#6ee3d2"/>
+<path d="M440 176L440 87.45" fill="none" stroke="#6ee3d2" stroke-width="4.6"/>
+<path d="M440 78L449 97.05L440 92.1L431 97.05Z" fill="#6ee3d2"/>
+<path d="M440 273L440 362.55" fill="none" stroke="#6ee3d2" stroke-width="4.6"/>
+<path d="M440 372L431 352.95L440 357.9L449 352.95Z" fill="#6ee3d2"/>
+<path d="M524 176L524 87.45" fill="none" stroke="#6ee3d2" stroke-width="4.6"/>
+<path d="M524 78L533 97.05L524 92.1L515 97.05Z" fill="#6ee3d2"/>
+<path d="M524 273L524 362.55" fill="none" stroke="#6ee3d2" stroke-width="4.6"/>
+<path d="M524 372L515 352.95L524 357.9L533 352.95Z" fill="#6ee3d2"/>
+<path d="M181 221L181 121" fill="none" stroke="#eff5ff" stroke-width="2.8"/>
+<text x="162" y="183" fill="#eff5ff" font-size="25" font-weight="500">s</text>
+<text x="680" y="201" fill="#ffb66c" font-size="27" font-weight="500">λ</text>
+<path d="M181 380v20m0-10h398m0 10v-20" fill="none" stroke="#aebed4" stroke-width="2.2"/>
+<text x="380" y="426" fill="#aebed4" font-size="26" font-weight="500">L</text>
+</g>
+</svg>

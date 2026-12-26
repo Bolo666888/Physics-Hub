@@ -1,0 +1,744 @@
+Feynman.add('2-01', 'practice', {
+ "questions": [
+  {
+   "id": "MCQ-01",
+   "page": 5,
+   "prompt": "<p>What does charge neutrality imply for two ordinary objects whose proton and electron counts nearly balance?</p>",
+   "choices": [
+    "Almost all electric interactions vanish inside each object.",
+    "Large opposite charges can leave a small net charge.",
+    "Net charge counts all charged particles regardless of sign.",
+    "Gravity dominates the force for any small charge imbalance."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-02",
+   "page": 5,
+   "prompt": "<p>A dust grain loses a few electrons. A student argues that the neutral grain had no electrical interactions before the loss. Which correction fits the charge balance?</p>",
+   "choices": [
+    "The grain already contained interacting charges. It now has a small positive excess.",
+    "Losing electrons reduces the charge to a small negative value.",
+    "The remaining charge counts all of the protons in the grain.",
+    "Losing the electrons creates the first electrical forces inside the grain."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-03",
+   "page": 5,
+   "prompt": "<p>Which statement describes the electric force between two stationary point charges separated by <span class=\"fl-inline\">r</span> in vacuum?</p>",
+   "choices": [
+    "It acts along the separation line and scales as <span class=\"fl-inline\">1/r^2</span>.",
+    "Its magnitude falls in proportion to <span class=\"fl-inline\">1/r</span>.",
+    "Matching charge signs give a force toward each other.",
+    "The same instantaneous law holds during any acceleration."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-04",
+   "page": 5,
+   "prompt": "<p>A student says the electric force falls as <span class=\"fl-inline\">1/r</span>. Two charges at rest are moved from separation <span class=\"fl-inline\">r</span> to <span class=\"fl-inline\">3r</span> and held there. How do the initial and final magnitudes compare?</p>",
+   "choices": [
+    "The final force is one third of the initial force.",
+    "The final force is one ninth of the initial force.",
+    "The final force is three times the initial force.",
+    "The final force equals the initial force."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-05",
+   "page": 6,
+   "prompt": "<p>Three source charges contribute to the field at one point. How does superposition determine the total electric field?</p>",
+   "choices": [
+    "Add the field vectors component by component.",
+    "Add the magnitudes and point toward the nearest source.",
+    "Multiply the three field magnitudes together.",
+    "Reverse each source field if the probe is negative."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-06",
+   "page": 6,
+   "prompt": "<p>Two electrodes produce overlapping electric fields. A student adds their magnitudes because each magnitude is positive. Which correction works for any electrode arrangement?</p>",
+   "choices": [
+    "Multiply the magnitudes wherever the fields overlap.",
+    "Use the stronger field and ignore the weaker one.",
+    "Add the vectors with their individual directions.",
+    "Subtract the magnitudes for all relative angles."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-07",
+   "page": 6,
+   "prompt": "<p>What distinguishes the electric field near fixed sources from the force on a stationary probe?</p>",
+   "choices": [
+    "A negative probe reverses the electric field itself.",
+    "The sources and boundaries set the field. The force is <span class=\"fl-inline\">q\\mathbf E</span>.",
+    "The field disappears when the probe is removed.",
+    "A larger charge always improves the measurement."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-08",
+   "page": 6,
+   "prompt": "<p>A student replaces a tiny positive stationary probe by a negative one of equal charge magnitude and says the source field reverses. What changes?</p>",
+   "choices": [
+    "Both the source field and the force reverse.",
+    "The force reverses and the source field stays fixed.",
+    "The source field reverses and the force stays fixed.",
+    "The measured force vanishes for the negative probe."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-09",
+   "page": 7,
+   "prompt": "<p>A positive charge moves through perpendicular electric and magnetic fields. Which operation gives its total force?</p>",
+   "choices": [
+    "Add a force along <span class=\"fl-inline\">\\mathbf B</span> to the electric force.",
+    "Form <span class=\"fl-inline\">\\mathbf E+\\mathbf v\\times\\mathbf B</span> and multiply by <span class=\"fl-inline\">q</span>.",
+    "Multiply the electric term by the particle speed.",
+    "Reverse just the magnetic term when changing the charge sign."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-10",
+   "page": 7,
+   "prompt": "<p>An electron enters crossed fields with velocity perpendicular to a nonzero <span class=\"fl-inline\">\\mathbf B</span>. A student predicts a magnetic force along <span class=\"fl-inline\">\\mathbf B</span>. Which direction is correct for the magnetic part?</p>",
+   "choices": [
+    "Along <span class=\"fl-inline\">\\mathbf B</span>, because the field sets the force direction.",
+    "Along the velocity, because the electron is moving.",
+    "Along <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span>, as for a positive charge.",
+    "Opposite to <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span>, because the electron is negative."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-11",
+   "page": 7,
+   "prompt": "<p>A charge moves under a magnetic force alone. How can that force affect its motion?</p>",
+   "choices": [
+    "The field continuously increases kinetic energy.",
+    "The force can bend the path while keeping the speed fixed.",
+    "Zero work forces the entire trajectory to be straight.",
+    "The force changes speed while keeping direction fixed."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-12",
+   "page": 7,
+   "prompt": "<p>A student claims that an orbiting particle gains kinetic energy on each turn because the magnetic force keeps accelerating it. Which correction explains the circular motion?</p>",
+   "choices": [
+    "The force adds energy on one half-turn and removes it on the other.",
+    "The acceleration increases speed on every turn.",
+    "The force must vanish once the particle reaches the orbit.",
+    "The acceleration changes direction of motion with zero magnetic work."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-13",
+   "page": 8,
+   "prompt": "<p>How should we classify temperature and air velocity measured throughout a room?</p>",
+   "choices": [
+    "Temperature is a scalar field and velocity is a vector field.",
+    "Both are vectors because each depends on three coordinates.",
+    "Temperature is a vector whenever it has a spatial gradient.",
+    "Both are scalars because each instrument gives numerical readings."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-14",
+   "page": 8,
+   "prompt": "<p>In a plasma with isotropic pressure, a student collects three pressure readings and three magnetic-field components. Does any set of three readings define a vector?</p>",
+   "choices": [
+    "Yes, three values always form a physical vector.",
+    "Only the pressures do, since pressure acts on surfaces.",
+    "Only the field components do here, as their rotation law shows.",
+    "Neither does, since the instruments report one number at a time."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-15",
+   "page": 8,
+   "prompt": "<p>What can be inferred from a field-line drawing of a nonuniform electric field?</p>",
+   "choices": [
+    "A released particle must follow one of the drawn curves.",
+    "Each curve represents exactly one coulomb of charge.",
+    "Tangents give direction. Density needs a convention to indicate strength.",
+    "Two lines may cross at a regular point and give different field directions."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-16",
+   "page": 9,
+   "prompt": "<p>A student looks at magnetic field arrows around a wire and says that charged particles must follow the field lines. What do the arrows actually tell us?</p>",
+   "choices": [
+    "They specify the trajectory of a positive particle at any speed.",
+    "They indicate the direction of magnetic force for any charge.",
+    "They give the local field direction. A trajectory also depends on motion.",
+    "They give the particle speed without a force measurement."
+   ],
+   "section": "2"
+  },
+  {
+   "id": "MCQ-17",
+   "page": 9,
+   "prompt": "<p>A uniform electric field meets a tilted open surface. Which quantity must be multiplied by its area to obtain signed electric flux through a flat patch?</p>",
+   "choices": [
+    "The magnitude of the component tangent to the patch.",
+    "The component along the chosen unit normal.",
+    "The full field magnitude regardless of tilt.",
+    "The rate of change of the field along the rim."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-18",
+   "page": 9,
+   "prompt": "<p>A student divides a curved surface into small patches and proposes using the tangential field on each one for flux. Which sum approaches the correct result?</p>",
+   "choices": [
+    "Tangential magnitude times patch perimeter.",
+    "Full field magnitude times patch area.",
+    "Field along a single fixed axis times every patch area.",
+    "Signed projection on each local normal times patch area."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-19",
+   "page": 9,
+   "prompt": "<p>A closed Gaussian surface encloses positive and negative charges, with other charges just outside. What determines the net outward electric flux?</p>",
+   "choices": [
+    "The sum of all enclosed charge magnitudes.",
+    "The algebraic sum of enclosed charges.",
+    "The charge nearest the surface, whether inside or out.",
+    "The total surface area and the largest field value."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-20",
+   "page": 10,
+   "prompt": "<p>A student deforms a Gaussian surface without crossing a charge and claims that nearby external charges must now be included. How does the total outward flux change?</p>",
+   "choices": [
+    "It grows as the boundary approaches an external charge.",
+    "It changes in direct proportion to the new area.",
+    "It stays fixed because the enclosed net charge is unchanged.",
+    "It vanishes once the surface loses its original symmetry."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-21",
+   "page": 10,
+   "prompt": "<p>A closed surface encloses only the north end of a bar magnet. What is the net magnetic flux through it?</p>",
+   "choices": [
+    "Positive, proportional to the field at the pole.",
+    "Negative, because the rest of the magnet is outside.",
+    "Zero, including the part that cuts through the bar.",
+    "Positive only if the surface hugs the end closely."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-22",
+   "page": 10,
+   "prompt": "<p>A closed magnetic field line passes through a surface enclosing one end of a magnet. A student counts only its outward crossing. What is missing from this argument?</p>",
+   "choices": [
+    "The line contributes twice its outward flux.",
+    "The line also crosses inward through the closed surface.",
+    "Only crossings outside the magnetic material should count.",
+    "Flux must be summed using unsigned field strengths."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-23",
+   "page": 10,
+   "prompt": "<p>You sample a vector field along a counterclockwise loop. Which sum approximates the circulation as the spacing of samples decreases?</p>",
+   "choices": [
+    "The outward component times each boundary length.",
+    "The signed tangent component times each step length.",
+    "The field magnitude times each step length.",
+    "The normal component times each interior area."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-24",
+   "page": 11,
+   "prompt": "<p>A student calls circulation the flow through a loop's interior. If the counterclockwise circulation is <span class=\"fl-inline\">+6</span> in some units, what is the clockwise circulation of the same field?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">-6</span>, from reversing the path tangent.",
+    "<span class=\"fl-inline\">+6</span>, from keeping the same enclosed area.",
+    "Zero, because the loop closes on itself.",
+    "Undetermined without the interior field."
+   ],
+   "section": "3"
+  },
+  {
+   "id": "MCQ-25",
+   "page": 11,
+   "prompt": "<p>A stationary conducting loop encloses a changing magnetic flux. What determines the signed electric circulation around it?</p>",
+   "choices": [
+    "The flux divided by the loop area.",
+    "The negative of the instantaneous flux.",
+    "The negative time derivative of the flux.",
+    "The time integral of the magnetic flux."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-26",
+   "page": 11,
+   "prompt": "<p>A student equates emf with magnetic flux. A stationary rigid loop holds a constant flux of <span class=\"fl-inline\">0.20\\,\\mathrm{Wb}</span> for <span class=\"fl-inline\">2.0\\,\\mathrm s</span>. What is the induced emf during that interval?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">0.10\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">0.20\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">0.40\\,\\mathrm V</span>",
+    "<span class=\"fl-inline\">0\\,\\mathrm V</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-27",
+   "page": 11,
+   "prompt": "<p>A passive resistive ring lies in the page. The external flux directed toward you is increasing. Which current and induced field at the center follow?</p>",
+   "choices": [
+    "Counterclockwise current, field toward you.",
+    "Clockwise current, field toward you.",
+    "Clockwise current, field away from you.",
+    "Counterclockwise current, field away from you."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-28",
+   "page": 12,
+   "prompt": "<p>An outward field points toward you through a resistive ring and grows weaker. A student expects the induced field always to oppose the external field. Which response follows from Lenz's law?</p>",
+   "choices": [
+    "A clockwise current speeds the decrease.",
+    "A counterclockwise current opposes the decrease.",
+    "The current stays zero until the external field reverses.",
+    "The current direction depends only on the field direction."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-29",
+   "page": 12,
+   "prompt": "<p>A long straight wire carries steady current <span class=\"fl-inline\">I</span> in vacuum. Which quantity is the same for every concentric circle in a plane perpendicular to the wire, outside it?</p>",
+   "choices": [
+    "The local field magnitude <span class=\"fl-inline\">B</span>.",
+    "The ratio <span class=\"fl-inline\">B/r</span>.",
+    "The product <span class=\"fl-inline\">B r^2</span>.",
+    "The magnetic circulation <span class=\"fl-inline\">2\\pi r B</span>."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-30",
+   "page": 12,
+   "prompt": "<p>A student predicts an inverse-square field around a long wire. Two concentric circles of radii <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">2r</span> enclose the same steady current. What is <span class=\"fl-inline\">B(2r)/B(r)</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1/4</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">2</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-31",
+   "page": 12,
+   "prompt": "<p>A loop encircles a capacitor lead. One spanning surface cuts the charging wire and another passes through the vacuum gap. What supplies the equivalent current in the gap?</p>",
+   "choices": [
+    "Electrons drifting from one plate to the other.",
+    "The rate of change of electric flux times <span class=\"fl-inline\">\\epsilon_0</span>.",
+    "The electric flux divided by the plate separation.",
+    "A static sheet of charge on either plate."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-32",
+   "page": 13,
+   "prompt": "<p>A student argues that no magnetic circulation can exist in a charging capacitor's vacuum gap because electrons cannot cross. What happens for a loop enclosing increasing electric flux?</p>",
+   "choices": [
+    "Circulation vanishes until an electron crosses the gap.",
+    "Circulation depends only on the instantaneous plate charge.",
+    "The changing flux produces nonzero magnetic circulation.",
+    "The circulation appears only after charging finishes."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-33",
+   "page": 13,
+   "prompt": "<p>A point charge in otherwise empty space produces the same net flux through every centered sphere. With spherical symmetry, how must the field magnitude vary?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">E\\propto 1/r^2</span>",
+    "<span class=\"fl-inline\">E\\propto 1/r</span>",
+    "<span class=\"fl-inline\">E\\propto r</span>",
+    "<span class=\"fl-inline\">E\\propto r^2</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-34",
+   "page": 13,
+   "prompt": "<p>A student thinks fixed electric flux means fixed field. A centered point charge produces a field of magnitude <span class=\"fl-inline\">E</span> at radius <span class=\"fl-inline\">r</span>. What is its magnitude at <span class=\"fl-inline\">3r</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">E/9</span>",
+    "<span class=\"fl-inline\">E/3</span>",
+    "<span class=\"fl-inline\">E</span>",
+    "<span class=\"fl-inline\">3E</span>"
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-35",
+   "page": 13,
+   "prompt": "<p>A straight wire of length <span class=\"fl-inline\">L</span> carries current <span class=\"fl-inline\">I</span> in a uniform field <span class=\"fl-inline\">B</span> at angle <span class=\"fl-inline\">\\theta</span> to the wire. Which pair gives the magnetic force magnitude and direction for <span class=\"fl-inline\">0&lt;\\theta&lt;\\pi/2</span>?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">ILB\\cos\\theta</span>, along the current.",
+    "<span class=\"fl-inline\">ILB\\sin\\theta</span>, along the field.",
+    "<span class=\"fl-inline\">ILB\\cos\\theta</span>, perpendicular to both.",
+    "<span class=\"fl-inline\">ILB\\sin\\theta</span>, perpendicular to both."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-36",
+   "page": 14,
+   "prompt": "<p>Two opposite sides of a rectangular motor coil carry equal currents in opposite directions in a uniform magnetic field. Their nonzero magnetic forces act along distinct parallel lines. A student draws both forces along the wires. What should the corrected diagram show?</p>",
+   "choices": [
+    "Equal forces along the currents and zero torque.",
+    "Forces in the same direction and a net translation.",
+    "Opposite transverse forces with zero total torque.",
+    "Opposite transverse forces that form a couple."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-37",
+   "page": 14,
+   "prompt": "<p>Two long parallel wires a fixed distance apart carry steady currents in the same direction. What does each wire's magnetic field do to the other wire?</p>",
+   "choices": [
+    "It pushes the other wire away.",
+    "It pushes the other wire along its current.",
+    "It produces no force because the currents are parallel.",
+    "It pulls the other wire inward."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-38",
+   "page": 14,
+   "prompt": "<p>Two long parallel wires carry currents in the same direction. Reverse one current while keeping both magnitudes and the wire separation fixed. How does their magnetic interaction change?</p>",
+   "choices": [
+    "Repulsion becomes attraction.",
+    "Attraction becomes repulsion.",
+    "Attraction remains unchanged.",
+    "Both forces vanish."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-39",
+   "page": 14,
+   "prompt": "<p>A uniform static electric field fills the vacuum gap of a large parallel-plate capacitor. Which energy density belongs to a region far from both plates and edges?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">\\epsilon_0 E^2/2</span>",
+    "Zero because there is no local charge.",
+    "<span class=\"fl-inline\">\\epsilon_0 E^2</span>",
+    "<span class=\"fl-inline\">2\\epsilon_0 E^2</span>"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-40",
+   "page": 15,
+   "prompt": "<p>A student claims only moving particles can store energy. Which observation in an ideal inductor of constant inductance <span class=\"fl-inline\">L</span> supports the magnetic field energy description?</p>",
+   "choices": [
+    "Steady current consumes energy at a constant rate.",
+    "The stored energy changes sign when current reverses.",
+    "An energy <span class=\"fl-inline\">LI^2/2</span> can be recovered as current decays.",
+    "Doubling the current doubles the recoverable energy."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-41",
+   "page": 15,
+   "prompt": "<p>A source changes abruptly at time zero. A receiver at distance <span class=\"fl-inline\">R</span> is at rest in the same frame, with vacuum between them. When can a signal of that change first arrive?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">R\\sqrt{\\mu_0\\epsilon_0}</span>",
+    "Immediately at time zero.",
+    "After a round trip of <span class=\"fl-inline\">2R/c</span>.",
+    "Only after the source has returned to rest."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-42",
+   "page": 15,
+   "prompt": "<p>A receiver is <span class=\"fl-inline\">300\\,\\mathrm{km}</span> from a source when the source begins to move. Both were initially at rest in the same inertial frame. What is the earliest delay before a signal of the motion reaches the receiver through vacuum?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">1.0\\,\\mathrm{ms}</span>",
+    "<span class=\"fl-inline\">1.0\\,\\mathrm{\\mu s}</span>",
+    "<span class=\"fl-inline\">1.0\\,\\mathrm s</span>",
+    "Zero"
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-43",
+   "page": 15,
+   "prompt": "<p>A compact radiation pulse has left its source and has yet to reach an absorber. How can we account for energy and momentum during its flight through empty space?</p>",
+   "choices": [
+    "Both remain at the source until absorption.",
+    "Only the energy travels between the bodies.",
+    "Both have already transferred to the absorber.",
+    "Both are carried by the fields of the pulse."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-44",
+   "page": 16,
+   "prompt": "<p>A student doubts that a mathematical field can have a measurable effect. A light pulse of energy <span class=\"fl-inline\">U</span> reflects normally from a massive ideal mirror at rest. What impulse does the mirror receive in the limit of negligible recoil?</p>",
+   "choices": [
+    "Zero because all the energy is reflected.",
+    "<span class=\"fl-inline\">U/c</span> along the incident beam.",
+    "<span class=\"fl-inline\">2U/c</span> along the incident beam.",
+    "<span class=\"fl-inline\">2U/c</span> opposite the incident beam."
+   ],
+   "section": "5"
+  },
+  {
+   "id": "MCQ-45",
+   "page": 16,
+   "prompt": "<p>A plane electromagnetic wave travels in the positive <span class=\"fl-inline\">z</span> direction in vacuum. At an instant when <span class=\"fl-inline\">\\mathbf E</span> points along positive <span class=\"fl-inline\">x</span>, which magnetic field accompanies it?</p>",
+   "choices": [
+    "Positive <span class=\"fl-inline\">y</span> with magnitude <span class=\"fl-inline\">E/c</span>.",
+    "Negative <span class=\"fl-inline\">y</span> with magnitude <span class=\"fl-inline\">E/c</span>.",
+    "Positive <span class=\"fl-inline\">z</span> with magnitude <span class=\"fl-inline\">E/c</span>.",
+    "Positive <span class=\"fl-inline\">x</span> with magnitude <span class=\"fl-inline\">E/c</span>."
+   ],
+   "section": "4"
+  },
+  {
+   "id": "MCQ-46",
+   "page": 16,
+   "prompt": "<p>A student calls radio a purely electric wave. Which comparison with visible light is correct for freely propagating plane waves in vacuum?</p>",
+   "choices": [
+    "Radio has only an electric field, while light has both fields.",
+    "Radio has both fields but travels more slowly than light.",
+    "Both have both fields and travel at the same speed.",
+    "Only visible light can carry energy through empty space."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-47",
+   "page": 16,
+   "prompt": "<p>The two coils of an ideal transformer share a changing flux. The secondary has one fifth as many turns as the primary and supplies a resistive load. How do the rms values compare?</p>",
+   "choices": [
+    "Five times the voltage and one fifth the current.",
+    "One fifth the voltage and one fifth the current.",
+    "The same voltage and five times the current.",
+    "One fifth the voltage and five times the current."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-48",
+   "page": 17,
+   "prompt": "<p>The secondary has one fifth the primary turns. A student expects steady output from a transformer after the primary current and core flux have become constant. What will an open-circuit secondary voltmeter show?</p>",
+   "choices": [
+    "Zero induced voltage after the switching transient.",
+    "A steady voltage set by the final flux.",
+    "One fifth of the primary supply voltage indefinitely.",
+    "An alternating voltage at the original switch rate."
+   ],
+   "section": "6"
+  },
+  {
+   "id": "MCQ-49",
+   "page": 17,
+   "prompt": "<p>A charged particle enters crossed fields perpendicular to both, in the direction for which the forces oppose. For <span class=\"fl-inline\">0&lt;E&lt;cB</span>, which speed produces no deflection?</p>",
+   "choices": [
+    "<span class=\"fl-inline\">E/(2B)</span>",
+    "<span class=\"fl-inline\">2E/B</span>",
+    "<span class=\"fl-inline\">c</span> for every pair of fields.",
+    "<span class=\"fl-inline\">E/B</span>"
+   ],
+   "section": "1"
+  },
+  {
+   "id": "MCQ-50",
+   "page": 17,
+   "prompt": "<p>A student claims that a magnetic field acts equally on a stationary charge and a charge moving across it. Which comparison holds in an ideal velocity selector?</p>",
+   "choices": [
+    "Both charges experience the same magnetic force.",
+    "The stationary charge feels neither field.",
+    "The moving charge feels only the magnetic force.",
+    "Only the moving charge can have its electric force balanced magnetically."
+   ],
+   "section": "1"
+  },
+  {
+   "id": "FRQ-01",
+   "page": 18,
+   "title": "Neutrality versus force strength",
+   "prompt": "<p>Two identical <i>0.50 kg</i> spheres are <i>0.20 m</i> apart. Each has an excess charge <i>+2.0 nC</i>. Use <i>k=8.99×10<sup>9</sup> N m<sup>2</sup> C<sup>−2</sup></i> and <i>G=6.67×10<sup>−11</sup> N m<sup>2</sup> kg<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Calculate the electric repulsion.</p><p><b>(b) (3 points)</b> Calculate the gravitational attraction and the ratio <i>F<sub>e</sub>/F<sub>g</sub></i>.</p><p><b>(c) (3 points)</b> Explain why the result does not imply that everyday neutral objects strongly repel.</p><p><b>(d) (3 points)</b> Predict how the ratio changes if separation doubles and both excess charges remain fixed.</p>",
+   "section": "1"
+  },
+  {
+   "id": "FRQ-02",
+   "page": 18,
+   "title": "Lorentz-force vector audit",
+   "prompt": "<p>A particle with charge <i>+3.0 nC</i> moves with <b><i>v</i></b> <i>=2.0×10<sup>5</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i> m s<sup>−1</sup></i> in <b><i>E</i></b> <i>=400</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span><i> N C<sup>−1</sup></i> and <b><i>B</i></b> <i>=2.0×10<sup>−3</sup></i> <span class=\"fl-inline\">\\hat{\\mathbf{z}}</span><i> T</i>.</p><p><b>(a) (3 points)</b> Find <b><i>v</i></b> <i>×</i> <b><i>B</i></b> in electric-field units.</p><p><b>(b) (3 points)</b> Find the total force vector.</p><p><b>(c) (3 points)</b> Repeat the force direction for a particle with charge <i>-3.0 nC</i> but the same velocity.</p><p><b>(d) (3 points)</b> Determine the speed at which the two field contributions would cancel if velocity were reversed.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-03",
+   "page": 18,
+   "title": "Superposition on an axis",
+   "prompt": "<p>Charges <i>+q</i> are at <i>x=± a</i>. An observation point lies at <i>(0,y)</i> with <i>y&gt;0</i>.</p><p><b>(a) (3 points)</b> Draw and label the two electric-field contributions at the observation point.</p><p><b>(b) (3 points)</b> Derive the total field in terms of <i>q</i>, <i>a</i>, and <i>y</i>.</p><p><b>(c) (3 points)</b> Find the leading behavior when <i>y&gt;&gt; a</i>.</p><p><b>(d) (3 points)</b> State how the result changes if the charge at <i>+a</i> becomes <i>-q</i>.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-04",
+   "page": 18,
+   "title": "Field map or particle path?",
+   "prompt": "<p>A diagram shows curved electric field lines becoming denser toward the right. A positive particle is released from rest at one marked point; a second particle crosses that point with substantial upward velocity.</p><p><b>(a) (3 points)</b> Explain what the line tangent and relative density encode.</p><p><b>(b) (3 points)</b> State the initial acceleration direction of the released positive particle.</p><p><b>(c) (3 points)</b> Explain why the moving particle need not follow the field line.</p><p><b>(d) (3 points)</b> Describe how the answers change for a negative particle.</p>",
+   "section": "2"
+  },
+  {
+   "id": "FRQ-05",
+   "page": 19,
+   "title": "Flux through a box",
+   "prompt": "<p>A uniform electric field <b><i>E</i></b> <i>=E<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> crosses a rectangular box with side lengths <i>L<sub>x</sub>,L<sub>y</sub>,L<sub>z</sub></i>.</p><p><b>(a) (3 points)</b> Find the flux through the face at maximum <i>x</i>.</p><p><b>(b) (3 points)</b> Find the flux through the face at minimum <i>x</i>.</p><p><b>(c) (3 points)</b> Find total closed flux and infer enclosed net charge.</p><p><b>(d) (3 points)</b> Repeat the total-flux conclusion if the box rotates rigidly in the same uniform field.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-06",
+   "page": 19,
+   "title": "Gauss law and a point charge",
+   "prompt": "<p>A point charge <i>+Q</i> sits at the center of a spherical Gaussian surface of radius <i>r</i>. A second charge <i>-Q/2</i> lies outside the sphere.</p><p><b>(a) (3 points)</b> Write the total closed electric flux.</p><p><b>(b) (3 points)</b> Explain whether the external charge changes the field on the sphere.</p><p><b>(c) (3 points)</b> Under what condition may one set the flux equal to <i>E4π r<sup>2</sup></i>?</p><p><b>(d) (3 points)</b> Predict the flux if the sphere expands until it encloses both charges.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-07",
+   "page": 19,
+   "title": "Circulation of a swirling field",
+   "prompt": "<p>In the plane, <b><i>A</i></b> <i>=(-α y)</i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span><i>+(α x)</i> <span class=\"fl-inline\">\\hat{\\mathbf{y}}</span>. Consider a counterclockwise circle of radius <i>R</i> centered at the origin.</p><p><b>(a) (3 points)</b> Show that <b><i>A</i></b> is tangent to the circle and find its magnitude there.</p><p><b>(b) (3 points)</b> Evaluate the counterclockwise circulation.</p><p><b>(c) (3 points)</b> State the value for clockwise traversal.</p><p><b>(d) (3 points)</b> Compare with the circulation of a constant field <i>A<sub>0</sub></i> <span class=\"fl-inline\">\\hat{\\mathbf{x}}</span> around the same circle.</p>",
+   "section": "3"
+  },
+  {
+   "id": "FRQ-08",
+   "page": 19,
+   "title": "Induction in a circular loop",
+   "prompt": "<p>A <i>50</i>-turn coil of radius <i>0.040 m</i> has its normal parallel to a uniform field <i>B(t)=0.30t<sup>2</sup> T</i>, with <i>t</i> in seconds.</p><p><b>(a) (3 points)</b> Find the magnetic flux through one turn.</p><p><b>(b) (3 points)</b> Find the emf magnitude as a function of time.</p><p><b>(c) (3 points)</b> Determine the emf magnitude at <i>t=2.0 s</i>.</p><p><b>(d) (3 points)</b> Explain the sign if positive loop orientation corresponds to the field direction.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-09",
+   "page": 19,
+   "title": "Moving loop and flux",
+   "prompt": "<p>A conducting bar of length <i>L</i> slides right at speed <i>v</i> on rails in a uniform magnetic field into the page, completing a rectangular circuit of resistance <i>R</i>.</p><p><b>(a) (3 points)</b> Find the rate of change of enclosed area and magnetic flux magnitude.</p><p><b>(b) (3 points)</b> Find the induced emf and current magnitude.</p><p><b>(c) (3 points)</b> Determine the magnetic force magnitude opposing the motion.</p><p><b>(d) (3 points)</b> Show that required mechanical power equals electrical heating power.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-10",
+   "page": 20,
+   "title": "Magnetic flux through a closed surface",
+   "prompt": "<p>A cube is placed in a nonuniform magnetic field. Measurements report outward magnetic fluxes through five faces as <i>2,-1,4,-3,1 mWb</i>.</p><p><b>(a) (3 points)</b> Find the required flux through the sixth face.</p><p><b>(b) (3 points)</b> Explain why the result does not require a uniform field.</p><p><b>(c) (3 points)</b> State what a positive sixth-face value would mean geometrically.</p><p><b>(d) (3 points)</b> Compare with the electric case if the same five electric fluxes were measured and charge lay inside.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-11",
+   "page": 20,
+   "title": "Straight-wire magnetic field",
+   "prompt": "<p>A long straight wire carries steady current <i>I</i>. Assume cylindrical symmetry and choose a circular loop of radius <i>r</i>.</p><p><b>(a) (3 points)</b> Explain why the magnetic field is tangent and constant in magnitude on the loop.</p><p><b>(b) (3 points)</b> Derive <i>B(r)</i>.</p><p><b>(c) (3 points)</b> Find the ratio <i>B(2r)/B(r)</i>.</p><p><b>(d) (3 points)</b> State why Ampere's law alone would not permit factoring <i>B</i> out on an arbitrary off-center loop.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-12",
+   "page": 20,
+   "title": "Charging-capacitor consistency",
+   "prompt": "<p>A capacitor is charged by a wire current <i>I(t)</i>. A circular path surrounds the wire. One spanning surface cuts the wire; another bulges between the capacitor plates and cuts no conductor.</p><p><b>(a) (3 points)</b> State the source term for the surface cutting the wire.</p><p><b>(b) (3 points)</b> State the source term for the surface between the plates.</p><p><b>(c) (3 points)</b> Use charge conservation to relate <i>dΦ<sub>E</sub>/dt</i> to <i>I</i> for an ideal parallel-plate capacitor.</p><p><b>(d) (3 points)</b> Explain what inconsistency would arise without the changing-electric-flux term.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-13",
+   "page": 20,
+   "title": "Force between parallel currents",
+   "prompt": "<p>Two long wires are <i>0.050 m</i> apart and carry <i>4.0 A</i> and <i>6.0 A</i> in the same direction. Use <i>μ<sub>0</sub>=4π×10<sup>−7</sup> N A<sup>−2</sup></i>.</p><p><b>(a) (3 points)</b> Find the magnetic field of the first wire at the second.</p><p><b>(b) (3 points)</b> Find force per unit length on the second wire.</p><p><b>(c) (3 points)</b> Determine attraction or repulsion with a right-hand-rule explanation.</p><p><b>(d) (3 points)</b> Predict the change if the second current reverses and doubles.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-14",
+   "page": 21,
+   "title": "Field energy in a capacitor",
+   "prompt": "<p>An approximately uniform field <i>E</i> occupies the volume <i>Ad</i> between large parallel plates; fringing is neglected.</p><p><b>(a) (3 points)</b> Write the electric energy density and total stored energy.</p><p><b>(b) (3 points)</b> Use <i>E=V/d</i> to express energy in terms of <i>V,A,d</i>.</p><p><b>(c) (3 points)</b> Identify the parallel-plate capacitance and recover <i>U=CV<sup>2</sup>/2</i>.</p><p><b>(d) (3 points)</b> Predict how energy changes if voltage doubles while geometry stays fixed.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-15",
+   "page": 21,
+   "title": "Propagation and causality",
+   "prompt": "<p>A spacecraft is <i>1.5×10<sup>11</sup> m</i> from Earth when its transmitter changes state. Take <i>c=3.0×10<sup>8</sup> m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Find the earliest Earth detection time after the change.</p><p><b>(b) (3 points)</b> Explain what occupies the intervening region during propagation.</p><p><b>(c) (3 points)</b> State why a direct instantaneous-force account is incomplete.</p><p><b>(d) (3 points)</b> Predict the delay if distance increases by 20 percent.</p>",
+   "section": "5"
+  },
+  {
+   "id": "FRQ-16",
+   "page": 21,
+   "title": "Motor-coil torque",
+   "prompt": "<p>A rectangular coil of <i>N</i> turns, area <i>A</i>, and current <i>I</i> lies in a uniform magnetic field <i>B</i>. Its area normal makes angle <i>θ</i> with <b><i>B</i></b>.</p><p><b>(a) (3 points)</b> Explain why opposite sides can have zero net force but nonzero torque.</p><p><b>(b) (3 points)</b> State the torque magnitude.</p><p><b>(c) (3 points)</b> Find the orientations of maximum and zero torque.</p><p><b>(d) (3 points)</b> Describe the energy conversion in a driven motor.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-17",
+   "page": 21,
+   "title": "Transformer and ideal power",
+   "prompt": "<p>An ideal transformer has <i>N<sub>p</sub>=800</i>, <i>N<sub>s</sub>=200</i>, and primary rms voltage <i>240 V</i>. It supplies a <i>12 Ω</i> resistive load.</p><p><b>(a) (3 points)</b> Find the secondary voltage.</p><p><b>(b) (3 points)</b> Find the secondary current and output power.</p><p><b>(c) (3 points)</b> Find the ideal primary current.</p><p><b>(d) (3 points)</b> Explain why steady direct current would not maintain the output.</p>",
+   "section": "6"
+  },
+  {
+   "id": "FRQ-18",
+   "page": 21,
+   "title": "Electromagnetic-wave consistency",
+   "prompt": "<p>In a vacuum plane wave, electric field amplitude is <i>E<sub>0</sub>=300 V m<sup>−1</sup></i>. Use <i>c=3.0×10<sup>8</sup> m s<sup>−1</sup></i>.</p><p><b>(a) (3 points)</b> Find magnetic field amplitude.</p><p><b>(b) (3 points)</b> State the relative directions of <b><i>E</i></b>, <b><i>B</i></b>, and propagation.</p><p><b>(c) (3 points)</b> Explain qualitatively how Faraday and Ampere-Maxwell laws support propagation.</p><p><b>(d) (3 points)</b> Predict what changes when wave frequency doubles in vacuum at fixed amplitude.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-19",
+   "page": 22,
+   "title": "Maxwell-law classification",
+   "prompt": "<p>Four observations are made: net electric flux from a charged shell; zero net magnetic flux from a closed surface; voltage around a loop near changing magnetic flux; and magnetic circulation around a charging capacitor.</p><p><b>(a) (3 points)</b> Match the first observation to a law and identify its source.</p><p><b>(b) (3 points)</b> Match the second observation and state what it forbids classically.</p><p><b>(c) (3 points)</b> Match the third observation and explain its minus sign.</p><p><b>(d) (3 points)</b> Match the fourth observation and name both possible source terms.</p>",
+   "section": "4"
+  },
+  {
+   "id": "FRQ-20",
+   "page": 22,
+   "title": "Integrated device explanation",
+   "prompt": "<p>A hand-crank emergency radio uses a rotating generator, a circuit, a loudspeaker, and an antenna that receives a broadcast.</p><p><b>(a) (3 points)</b> Trace mechanical input through the generator to electrical output using induction.</p><p><b>(b) (3 points)</b> Explain how the loudspeaker converts current to motion.</p><p><b>(c) (3 points)</b> Explain how the antenna receives information from an electromagnetic wave.</p><p><b>(d) (3 points)</b> Identify two approximations in a simplified device model and when they could fail.</p>",
+   "section": "6"
+  }
+ ]
+});

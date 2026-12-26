@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="484" viewBox="0 0 720 484" role="img" aria-labelledby="title description">
+<title id="title">A block at the threshold of sliding</title>
+<desc id="description">On a ramp rising to the right, gravity points down, the normal force points up and left, and limiting static friction points uphill. The two contact forces sum to the opposite of the weight.</desc>
+<rect x="1" y="1" width="718" height="482" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="50" fill="#eff5ff" font-size="33" text-anchor="middle" font-weight="668">Just before downward slip</text>
+<path d="M76.78 407.36L655.24 170.71" fill="none" stroke="#b5c8df" stroke-width="5"/>
+<path d="M76.78 407.36L640 407.36" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M180.44 364.95 A112 112 0 0 1 188.78 407.36" fill="none" stroke="#eff5ff" stroke-width="2.4"/>
+<text x="226" y="395" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">θ</text>
+<path d="M343 279L293.39 157.74" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M289.03 147.08L303.84 160.47L294.35 160.07L287.85 167.01Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M343 279L388.08 260.56" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M396.97 256.92L385.81 269.26L386.14 261.35L380.36 255.94Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M343 279L343 421.48" fill="none" stroke="#8ec8ff" stroke-width="5"/>
+<path d="M343 433L334.36 415L343 418.96L351.64 415Z" fill="#8ec8ff" stroke="#8ec8ff" stroke-width="1"/>
+<circle cx="343" cy="279" r="12" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="248" y="130" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">Normal</text>
+<text x="433" y="201" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">Static friction</text>
+<text x="388" y="440" fill="#8ec8ff" font-size="26" text-anchor="middle" font-weight="550">mg</text>
+<text x="574" y="113" fill="#b5c8df" font-size="24" text-anchor="middle" font-weight="550">Uphill</text>
+</g>
+</svg>

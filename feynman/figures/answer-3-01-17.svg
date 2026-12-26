@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" aria-labelledby="title description">
+<title id="title">Three equal phasors close into a triangle</title>
+<desc id="description">Equal phasors at zero, 120 and 240 degrees start at the complex origin. Placed tip to tail, the three arrows return to their starting point.</desc>
+<rect x="1" y="1" width="718" height="403" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M365 28L365 378" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="180" y="44" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Common origin</text>
+<text x="545" y="44" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Tip to tail</text>
+<path d="M35 217L324.32 217" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M332 217L320 222.76L322.64 217L320 211.24Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M172 364L172 81.68" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M172 74L177.76 86L172 83.36L166.24 86Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="197" y="95" fill="#b5c8df" font-size="21" text-anchor="middle" font-weight="550">Im</text>
+<text x="311" y="247" fill="#b5c8df" font-size="21" text-anchor="middle" font-weight="550">Re</text>
+<path d="M172 217L279.48 217" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M291 217L273 225.64L276.96 217L273 208.36Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="267" y="200" fill="#6ee3d2" font-size="25" text-anchor="middle" font-weight="550">0°</text>
+<path d="M452 304L632.48 304" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M644 304L626 312.64L629.96 304L626 295.36Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M172 217L118.26 123.92" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M112.5 113.94L128.98 125.21L119.52 126.1L114.02 133.85Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<text x="67" y="103" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">120°</text>
+<path d="M644 304L553.76 147.7" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M548 137.72L564.48 148.99L555.02 149.88L549.52 157.63Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<path d="M172 217L118.26 310.08" fill="none" stroke="#c5acff" stroke-width="5"/>
+<path d="M112.5 320.06L114.02 300.15L119.52 307.9L128.98 308.79Z" fill="#c5acff" stroke="#c5acff" stroke-width="1"/>
+<text x="67" y="352" fill="#c5acff" font-size="25" text-anchor="middle" font-weight="550">240°</text>
+<path d="M548 137.72L457.76 294.02" fill="none" stroke="#c5acff" stroke-width="5"/>
+<path d="M452 304L453.52 284.09L459.02 291.84L468.48 292.73Z" fill="#c5acff" stroke="#c5acff" stroke-width="1"/>
+<circle cx="172" cy="217" r="6" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="452" cy="304" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="548" y="339" fill="#6ee3d2" font-size="24" text-anchor="middle" font-weight="550">0°</text>
+<text x="633" y="212" fill="#ffbe78" font-size="23" text-anchor="middle" font-weight="550">120°</text>
+<text x="455" y="212" fill="#c5acff" font-size="23" text-anchor="middle" font-weight="550">240°</text>
+<text x="548" y="105" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">Sum = 0</text>
+</g>
+</svg>
