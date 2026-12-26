@@ -48,7 +48,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Lamp A delivers <i>2.0</i> arbitrary radiometric units at <i>650 nm</i>; Lamp B delivers <i>1.0</i> unit at <i>510 nm</i>. In a toy photopic model let the relative sensitivities be <i>V(650)=0.10</i> and <i>V(510)=0.50</i>. Then</p><span class=\"fl-display\">R_A=2.0(0.10)=0.20,\\quad  R_B=1.0(0.50)=0.50</span><p>In a toy scotopic model let <i>V'(650)=0.001</i> and <i>V'(510)=0.99</i>. Then</p><span class=\"fl-display\">R'_A=0.002,\\quad  R'_B=0.99</span><p>The blue-green lamp dominates much more strongly after rod adaptation. The numbers are illustrative, not standard-observer table entries, but the calculation reveals the mechanism.</p>",
+    "body": "<p>Lamp A delivers <span class=\"fl-inline\">2.0</span> radiometric units at <span class=\"fl-inline\">650\\ \\mathrm{nm}</span> and lamp B delivers <span class=\"fl-inline\">1.0</span> at <span class=\"fl-inline\">510\\ \\mathrm{nm}</span>. For these narrow lines, the spectral integral reduces to each lamp's power times the sensitivity at its wavelength. A common scale factor cancels when comparing the lamps. Use illustrative photopic weights <span class=\"fl-inline\">V(650)=0.10</span> and <span class=\"fl-inline\">V(510)=0.50</span>.</p><span class=\"fl-display\">R_A=2.0(0.10)=0.20,\\quad  R_B=1.0(0.50)=0.50</span><p>For a rod-dominated comparison, use illustrative scotopic weights <span class=\"fl-inline\">V'(650)=0.001</span> and <span class=\"fl-inline\">V'(510)=0.99</span>. The radiometric power ratio stays the same.</p><span class=\"fl-display\">R'_A=0.002,\\quad  R'_B=0.99</span><p>The response ratio <span class=\"fl-inline\">R_B/R_A</span> rises from <span class=\"fl-inline\">2.5</span> to <span class=\"fl-inline\">495</span>. B leads in both cases. These numbers illustrate an increase in relative contrast rather than a reversal of order. They are model weights chosen for the calculation.</p>",
     "heading": "Worked Example 2 - A two-line dusk comparison",
     "kind": "example"
    },
@@ -58,7 +58,7 @@ Feynman.add('1-35', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Long-wavelength light weakly stimulates rods relative to shorter-wavelength light, so a dim red display can permit reading with less rod bleaching than a visually comparable blue-green display. It is not magic: sufficiently bright red light still drives cones, changes adaptation, and can scatter. The useful design statement is conditional-low radiance, long wavelength, and limited exposure reduce disruption of rod sensitivity.</p>",
+    "body": "<p>Use the weights from Worked Example 2 to compare a red display and a blue-green display adjusted to the <b>same photopic response</b>. Take the blue-green power as one unit. How much red power is needed, and what does the model then predict for the rod-weighted responses?</p><p><b>Solution.</b> Match the cone-weighted readings first. The red power <span class=\"fl-inline\">P_R</span> must satisfy <span class=\"fl-inline\">0.10P_R=0.50(1)</span>, giving <span class=\"fl-inline\">P_R=5</span>. Now switch to the rod weights without changing either power.</p><span class=\"fl-display\">R'_R=5(0.001)=0.005,\\qquad R'_B=1(0.99)=0.99.</span><p>The red display gives about <span class=\"fl-inline\">1/198</span> of the blue-green rod-weighted response in this simplified comparison. This is a relative sensitivity estimate. It does not quantify bleaching or a recovery time. A bright or prolonged exposure can still affect adaptation, so the wavelength alone cannot guarantee preservation of night vision.</p>",
     "heading": "Worked Example 3 - Why a red flashlight preserves night vision imperfectly",
     "kind": "example"
    },
@@ -67,6 +67,12 @@ Feynman.add('1-35', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p>Not necessarily. Its appearance changes because the observer moves toward a different spectral weighting and because cone signals become too weak for stable chromatic discrimination.</p>"
+   },
+   {
+    "heading": "Self-check · When the lamp ranking reverses",
+    "kind": "check",
+    "body": "<p>Keep the blue-green lamp at one radiometric unit. In the same model, what range of red power makes red lead in the photopic comparison but blue-green lead in the scotopic comparison? Test a red power of ten units.</p>",
+    "answer": "<p>A photopic lead requires <span class=\"fl-inline\">0.10P_R&gt;0.50</span>, while a scotopic deficit requires <span class=\"fl-inline\">0.001P_R&lt;0.99</span>. Both hold for</p><span class=\"fl-display\">5&lt;P_R&lt;990.</span><p>At ten units the red and blue-green photopic responses are <span class=\"fl-inline\">1.0</span> and <span class=\"fl-inline\">0.50</span>. The rod-weighted responses are <span class=\"fl-inline\">0.010</span> and <span class=\"fl-inline\">0.99</span>, respectively. At either endpoint one of the two comparisons is a tie.</p>"
    }
   ]
  },
