@@ -73,6 +73,10 @@ function inspect(value, where) {
     }
   }
   assert.doesNotMatch(value, /data-pending|fl-source-math|tmp\/pics\//, where);
+  // Some imported graphics left a single axis number or a short, lowercase
+  // label in a separate bold paragraph immediately before the diagram.
+  assert.doesNotMatch(value, /<p><b>(?:\d|[a-z]+(?: [a-zA-Z]+)?)<\/b><\/p>\s*<figure\b/,
+    where + ' isolated diagram label');
   // Catch broken HTML and literal TeX left in the prose around rendered formulas.
   const tags = [];
   for (const [, closing, tag] of value.matchAll(/<(\/?)(\w+)\b[^>]*>/g)) {
