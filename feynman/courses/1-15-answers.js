@@ -122,17 +122,17 @@ Feynman.add('1-15', 'answers', {
  "MCQ-13": {
   "answer": "D",
   "page": 6,
-  "why": "<p><i>Δ t=(2.00)(3.00 s)=6.00 s</i>.</p><p><b>Diagnostic note.</b> Proper time is the clock reading on the moving worldline and is the smaller positive interval between the specified inertial endpoints.</p>",
+  "why": "<p>Both ticks occur at the same place in the clock's rest frame. Its own reading is the proper time <span class=\"fl-inline\">\\Delta\\tau</span>. In the frame where it moves, two synchronized clocks at the two tick locations give</p><span class=\"fl-display\">\\Delta t=\\gamma\\Delta\\tau</span><span class=\"fl-display\">=(2.00)(3.00\\,\\mathrm s)=6.00\\,\\mathrm s.</span><p>The moving clock advances by one second per two seconds of coordinate time in this frame.</p>",
   "other": {
-   "A": "<p>Dividing <i>3.00 s</i> by <i>γ</i> would make proper time larger than the moving-frame coordinate time in reverse.</p>",
+   "A": "<p>The given interval was measured by one clock at both events. Dividing by <span class=\"fl-inline\">\\gamma</span> would be appropriate if the coordinate interval were given instead.</p>",
    "B": "<p>Equality holds only when relative speed is zero.</p>",
-   "C": "<p><i>4.00 s</i> does not follow from <i>Δ t=γΔτ</i>.</p>"
+   "C": "<p>The time ratio must equal <span class=\"fl-inline\">\\gamma=2.00</span>. A coordinate interval of <span class=\"fl-inline\">4.00\\,\\mathrm s</span> would give a ratio of only <span class=\"fl-inline\">4/3</span>.</p>"
   }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Each observer compares the other moving clock with a different sequence of synchronized distant clocks, using a different simultaneity convention.</p><p><b>Diagnostic note.</b> A paradox arises only if distinct event comparisons are silently treated as the same comparison. Always list departure, sampling, and reunion events.</p>",
+  "why": "<p>In frame A, compare successive ticks of clock B with the synchronized A clocks it passes. In frame B, reverse the experiment and compare successive ticks of clock A with B's array. The selected pairs of ticks lie on different worldlines.</p><p>For example, two separated A clocks read together at <span class=\"fl-inline\">\\Delta t=0</span>, but their readings are sampled at times separated in B by</p><span class=\"fl-display\">\\Delta t'=-\\gamma v\\Delta x/c^2.</span><p>Both frames can use the same light-signal synchronization rule and still disagree about which distant readings are simultaneous.</p>",
   "other": {
    "A": "<p>Reciprocal time dilation is a predicted symmetry, not an experimental mistake.</p>",
    "C": "<p>Proper time is directly measured by a clock and is invariant for its specified path.</p>",
@@ -152,11 +152,11 @@ Feynman.add('1-15', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Proper length is the simultaneous endpoint separation in the object's own rest frame.</p><p><b>Diagnostic note.</b> \"Rest frame of the object\" defines <i>L<sub>0</sub></i>; \"one clock at both events\" defines <i>Δτ</i>. Keep these definitions separate.</p>",
+  "why": "<p>A rod at rest has fixed endpoint coordinates <span class=\"fl-inline\">x'_1</span> and <span class=\"fl-inline\">x'_2</span>. Recording both at one rest-frame time gives <span class=\"fl-inline\">L_0=x'_2-x'_1</span>. A frame seeing longitudinal motion must sample both ends at one time of its own.</p><span class=\"fl-display\">\\Delta x'=\\gamma(\\Delta x-v\\Delta t)=\\gamma L</span><p>Here <span class=\"fl-inline\">\\Delta t=0</span>, so <span class=\"fl-inline\">L_0=\\gamma L</span>. A photograph instead collects light arriving together, which can have been emitted at different times.</p>",
   "other": {
    "A": "<p>A photograph samples emissions at different times and includes optical appearance effects.</p>",
-   "C": "<p>Any valid length measurement requires simultaneous endpoint positions in the measuring frame.</p>",
-   "D": "<p>Since <i>L=L<sub>0</sub>/γ</i>, the proper length is <i>γ L</i>, not <i>L/γ</i>.</p>"
+   "C": "<p>Sampling at different times while the rod moves adds a displacement due to the rod's motion to the endpoint separation.</p>",
+   "D": "<p>Longitudinal contraction gives <span class=\"fl-inline\">L=L_0/\\gamma</span>. Recovering the rest length requires multiplying the measured moving length by <span class=\"fl-inline\">\\gamma</span>.</p>"
   }
  },
  "MCQ-17": {
@@ -182,17 +182,17 @@ Feynman.add('1-15', 'answers', {
  "MCQ-19": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Spacelike events cannot exchange a subluminal signal, and different frames may reverse their coordinate order.</p><p><b>Diagnostic note.</b> Order reversal is compatible with causality precisely because the events cannot be cause and effect under special-relativistic signal limits.</p>",
+  "why": "<p>Align the boost with the spatial separation and take <span class=\"fl-inline\">\\Delta x&gt;0</span>. Solve for the speed that makes the events simultaneous.</p><span class=\"fl-display\">0=\\gamma(\\Delta t-v\\Delta x/c^2),</span><span class=\"fl-display\">v=\\frac{c^2\\Delta t}{\\Delta x}.</span><p>This is a possible frame speed only if <span class=\"fl-inline\">c|\\Delta t|&lt;\\Delta x</span>. For that spacelike separation, speeds just above and below the solution give opposite signs of <span class=\"fl-inline\">\\Delta t'</span>.</p>",
   "other": {
    "A": "<p>Timelike-separated events preserve order in every inertial frame.</p>",
-   "B": "<p>Lightlike order is also invariant because the light cone is preserved.</p>",
-   "C": "<p>Neither causally connectible class permits reversal.</p>"
+   "B": "<p>Making a lightlike separation simultaneous would require a boost of magnitude <span class=\"fl-inline\">c</span>, unavailable to an inertial observer.</p>",
+   "C": "<p>For timelike or lightlike separation, the required boost speed to reach simultaneity equals or exceeds the speed of light.</p>"
   }
  },
  "MCQ-20": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Lorentz transformations preserve the future light cone, so a possible cause remains earlier than its possible effect.</p><p><b>Diagnostic note.</b> The invariant causal structure, not universal simultaneity, protects cause-and-effect order.</p>",
+  "why": "<p>Suppose an effect occurs after its cause and a signal can reach it at speed at most <span class=\"fl-inline\">c</span>. Then <span class=\"fl-inline\">|\\Delta x|\\le c\\Delta t</span> for the separation along any chosen boost direction. Hence</p><span class=\"fl-display\">\\Delta t'=\\gamma(\\Delta t-v\\Delta x/c^2)</span><span class=\"fl-display\">\\ge\\gamma\\Delta t(1-|v|/c)&gt;0.</span><p>Even a light signal traveling parallel to the boost retains a positive travel time in every physical inertial frame.</p>",
   "other": {
    "B": "<p>Only spacelike-separated events can be simultaneous in some material inertial frame.</p>",
    "C": "<p>Coordinate time is operationally meaningful once a frame and synchronization are specified.</p>",
@@ -202,10 +202,10 @@ Feynman.add('1-15', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 8,
-  "why": "<p>Equal temporal and spatial scales give <i>Δ s<sup>2</sup>=500<sup>2</sup>-500<sup>2</sup>=0</i>.</p><p><b>Diagnostic note.</b> A zero interval identifies a possible light connection; no massive rest frame can move with that path.</p>",
+  "why": "<p>Subtract the squared spatial distance from the squared time separation expressed as a length.</p><span class=\"fl-display\">\\Delta s^2=(c\\Delta t)^2-|\\Delta\\mathbf r|^2</span><span class=\"fl-display\">=(500\\,\\mathrm m)^2-(500\\,\\mathrm m)^2=0.</span><p>These are distinct events. A light signal in vacuum could cover exactly the stated distance in the elapsed time. No inertial rest frame exists for that signal.</p>",
   "other": {
    "A": "<p>Timelike separation requires <i>c|Δ t|</i> greater than spatial separation.</p>",
-   "B": "<p>Spacelike separation requires the spatial magnitude to be greater.</p>",
+   "B": "<p>A spacelike interval requires <span class=\"fl-inline\">|\\Delta\\mathbf r|&gt;c|\\Delta t|</span>. Here the two lengths are equal.</p>",
    "C": "<p>The sign of the interval is Lorentz-invariant.</p>"
   }
  },

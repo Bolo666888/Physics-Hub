@@ -147,7 +147,7 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>A moving clock has <i>γ=2.00</i> and records <i>3.00 s</i> between two events on its worldline. What coordinate time elapses in the frame where it moves?</p>",
+   "prompt": "<p>A clock moving uniformly with <span class=\"fl-inline\">\\gamma=2.00</span> records <span class=\"fl-inline\">3.00\\,\\mathrm s</span> between two ticks. What coordinate time separates them in the frame where it moves?</p>",
    "choices": [
     "<i>1.50 s</i>",
     "<i>3.00 s</i>",
@@ -162,7 +162,7 @@ Feynman.add('1-15', 'practice', {
    "prompt": "<p>Why can each of two inertial observers say the other's clocks run slow?</p>",
    "choices": [
     "One statement must be an experimental error.",
-    "The comparisons use different simultaneity slices and distant clock sets.",
+    "Each comparison uses the observer's own synchronized clocks and definition of simultaneity.",
     "Proper time has no measurable meaning.",
     "Light speed differs in the two frames."
    ],
@@ -183,12 +183,12 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>The proper length of a rod is measured</p>",
+   "prompt": "<p>How is the proper length of a rigid rod moving uniformly along its axis defined?</p>",
    "choices": [
-    "from a photograph taken in any frame.",
-    "in the rod's rest frame.",
-    "only in a frame where its endpoints are not simultaneous.",
-    "by multiplying its moving length by <i>1/γ</i>."
+    "By its apparent size in a photograph in any frame.",
+    "By the simultaneous endpoint separation in its rest frame.",
+    "By the endpoint separation measured only at different times in a moving frame.",
+    "By dividing the moving length by <span class=\"fl-inline\">\\gamma</span>."
    ],
    "section": "5"
   },
@@ -233,7 +233,7 @@ Feynman.add('1-15', 'practice', {
    "page": 8,
    "prompt": "<p>Why does relativity of simultaneity not permit an effect to precede its cause?</p>",
    "choices": [
-    "Causally connectible timelike or lightlike events retain their order.",
+    "Timelike and lightlike pairs preserve their causal order.",
     "Every event pair is simultaneous in some frame.",
     "Coordinate time is physically meaningless.",
     "Forces propagate instantaneously."
@@ -243,12 +243,12 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>If <i>cΔ t=500 m</i> and the spatial separation has magnitude <i>500 m</i>, the interval is</p>",
+   "prompt": "<p>Two distinct events have <span class=\"fl-inline\">c\\Delta t=500\\,\\mathrm m</span> and <span class=\"fl-inline\">|\\Delta\\mathbf r|=500\\,\\mathrm m</span>. How is their separation classified?</p>",
    "choices": [
-    "timelike.",
-    "spacelike.",
-    "frame-dependent in sign.",
-    "lightlike."
+    "Timelike",
+    "Spacelike",
+    "Its sign depends on the frame",
+    "Lightlike"
    ],
    "section": "7"
   },
