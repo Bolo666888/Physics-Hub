@@ -51,7 +51,7 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Self-check · What sign can a spectral line reveal?",
     "kind": "check",
     "body": "<p>Two spin-half species have <span class=\"fl-inline\">\\gamma_1=+\\gamma</span> and <span class=\"fl-inline\">\\gamma_2=-\\gamma</span> with <span class=\"fl-inline\">\\gamma&gt;0</span>. Can the positive resonance frequency alone identify them? Compare the labels and moments of the lower states.</p>",
-    "answer": "<p>Both frequencies are <span class=\"fl-inline\">\\gamma B/(2\\pi)</span> in cycles per second. Minimizing <span class=\"fl-inline\">-\\gamma_i m\\hbar B</span> selects <span class=\"fl-inline\">m=+1/2</span> for the first species and <span class=\"fl-inline\">m=-1/2</span> for the second. Both lower states have <span class=\"fl-inline\">\\mu_z=+\\gamma\\hbar/2</span>. A signed measurement such as the direction of precession distinguishes the two ratios.</p>"
+    "answer": "<p>For <span class=\"fl-inline\">B&gt;0</span> the level energy is <span class=\"fl-inline\">-\\gamma_i m\\hbar B</span>. Changing the sign of <span class=\"fl-inline\">\\gamma_i</span> exchanges the two energy labels, leaving the positive frequency</p><span class=\"fl-display\">f=\\frac{|\\Delta E|}{2\\pi\\hbar}=\\frac{|\\gamma_i|B}{2\\pi}</span><p>the same for both species. The lower state has <span class=\"fl-inline\">m=+1/2</span> for <span class=\"fl-inline\">\\gamma_1=+\\gamma</span> and <span class=\"fl-inline\">m=-1/2</span> for <span class=\"fl-inline\">\\gamma_2=-\\gamma</span>. Both have <span class=\"fl-inline\">\\mu_z=+\\gamma\\hbar/2</span>. A signed measurement, such as the direction of precession, could distinguish them.</p>"
    }
   ]
  },
@@ -112,7 +112,7 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Self-check · Insert a drift",
     "kind": "check",
     "body": "<p>Separate these two magnets by a field-gradient-free flight lasting <span class=\"fl-inline\">10\\,\\mu\\mathrm s</span>. Does the final velocity change? What is the separation of components with opposite accelerations at the exit?</p>",
-    "answer": "<p>The middle drift adds no impulse. Each component exits with zero vertical velocity. Its offset gains an extra <span class=\"fl-inline\">|v_1|t_d=10\\,\\mu\\mathrm m</span>, so the two components emerge at <span class=\"fl-inline\">\\pm30\\,\\mu\\mathrm m</span>. Their separation is <span class=\"fl-inline\">60\\,\\mu\\mathrm m</span> and stays fixed in a further ideal drift.</p>"
+    "answer": "<p>The drift adds no impulse. The two magnets still give velocity changes of opposite sign and equal magnitude, leaving zero vertical velocity. During the gap each component travels an extra distance <span class=\"fl-inline\">|v_1|t_d=(1.0\\,\\mathrm{m/s})(10\\,\\mu\\mathrm s)=10\\,\\mu\\mathrm m</span>. The separation is</p><span class=\"fl-display\">\\Delta z=2(20+10)\\,\\mu\\mathrm m=60\\,\\mu\\mathrm m.</span><p>The exit positions are <span class=\"fl-inline\">\\pm30\\,\\mu\\mathrm m</span>. Further ideal drift preserves this separation because both exit velocities are parallel.</p>"
    }
   ]
  },
@@ -352,7 +352,7 @@ Feynman.add('2-35', 'lessons', [
     "heading": "Self-check · Two half-widths off resonance",
     "kind": "check",
     "body": "<p>For that same line, tune the frequency <span class=\"fl-inline\">20\\,\\mathrm{Hz}</span> above the center. What fraction of the peak absorption remains? Would the full width change if the intrinsic coherence time doubled?</p>",
-    "answer": "<p>The frequency offset is twice the half-width, so <span class=\"fl-inline\">|\\Delta|T_2=2</span>. The line shape gives <span class=\"fl-inline\">L(\\Delta)/L(0)=1/(1+2^2)=1/5</span>. A doubled <span class=\"fl-inline\">T_2</span> halves the full width to <span class=\"fl-inline\">10\\,\\mathrm{Hz}</span> if other broadening mechanisms stay negligible.</p>"
+    "answer": "<p>The <span class=\"fl-inline\">20\\,\\mathrm{Hz}</span> detuning is twice the <span class=\"fl-inline\">10\\,\\mathrm{Hz}</span> half-width. In angular units <span class=\"fl-inline\">|\\Delta|T_2=2</span>. The Lorentzian therefore gives</p><span class=\"fl-display\">\\frac{L(\\Delta)}{L(0)}=\\frac{1}{1+(\\Delta T_2)^2}=\\frac15.</span><p>The full width in hertz is <span class=\"fl-inline\">1/(\\pi T_2)</span>. Doubling <span class=\"fl-inline\">T_2</span> halves the full width to <span class=\"fl-inline\">10\\,\\mathrm{Hz}</span> if other sources of broadening remain negligible.</p>"
    }
   ]
  },
