@@ -134,9 +134,9 @@ Feynman.add('2-17', 'answers', {
   "page": 12,
   "why": "<p>Orient a fixed circular path positively about the axis. By symmetry the tangential electric field is the same at every point on the circle. Faraday's law gives</p><span class=\"fl-display\">2\\pi rE_\\theta=-\\frac{d}{dt}(\\pi r^2B_{\\rm av}),</span><span class=\"fl-display\">E_\\theta=-\\frac r2\\frac{dB_{\\rm av}}{dt}.</span><p>Here <span class=\"fl-inline\">B_{\\rm av}</span> is the signed area average over the whole enclosed disk.</p>",
   "other": {
-   "B": "<p>Dividing the enclosed area by the circumference gives <span class=\"fl-inline\">\\pi r^2/(2\\pi r)=r/2</span>.</p>",
-   "C": "<p>Changing enclosed flux produces nonzero circulation.</p>",
-   "D": "<p>The time derivative is essential.</p>"
+   "B": "<p>The circumference is <span class=\"fl-inline\">2\\pi r</span> and the area is <span class=\"fl-inline\">\\pi r^2</span>. Dividing the flux rate by the circumference puts the factor of two in the denominator.</p>",
+   "C": "<p>This replacement works for a spatially uniform changing field. In general, changing the field inside the circle changes the enclosed flux even at fixed rim field.</p>",
+   "D": "<p>The outward normal and positive circulation are related by the right-hand rule. Faraday's minus sign makes a growing positive axial flux drive negative electric circulation.</p>"
   }
  },
  "MCQ-15": {
@@ -144,9 +144,9 @@ Feynman.add('2-17', 'answers', {
   "page": 13,
   "why": "<p>The particle's energy changes at the rate <span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf v</span> because the magnetic force is perpendicular to its velocity. In a betatron the induced <span class=\"fl-inline\">E_\\theta</span> supplies a tangential force, while the local axial magnetic field bends the orbit.</p>",
   "other": {
-   "A": "<p>Gravity is negligible and not the accelerator mechanism.</p>",
-   "B": "<p>Magnetic force is perpendicular to velocity and does no work.</p>",
-   "D": "<p>A single-valued electrostatic potential gives zero loop work.</p>"
+   "A": "<p>A radial force is perpendicular to the tangential velocity in a circle. It can bend the trajectory without increasing the kinetic energy.</p>",
+   "B": "<p>The force <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> contributes zero to <span class=\"fl-inline\">\\mathbf F\\cdot\\mathbf v</span> even as the guiding field changes. Evaluate the electric work to find the energy gain.</p>",
+   "D": "<p>A single-valued static scalar potential gives zero net work around a closed orbit. The time-varying flux supplies the required electric circulation.</p>"
   }
  },
  "MCQ-16": {
@@ -154,9 +154,9 @@ Feynman.add('2-17', 'answers', {
   "page": 13,
   "why": "<p>For a circular orbit of fixed radius, write <span class=\"fl-inline\">p_\\theta</span> for the signed kinetic momentum component along increasing angle. Its rate of change is <span class=\"fl-inline\">qE_\\theta</span>. Integrate the induced field over time.</p><span class=\"fl-display\">\\Delta p_\\theta=q\\int E_\\theta\\,dt=-\\frac{qr}{2}\\Delta B_{\\rm av}.</span><p>Using a signed component keeps the charge and field orientations explicit.</p>",
   "other": {
-   "B": "<p>Radius belongs in the numerator and a factor one half is missing.</p>",
-   "C": "<p>The induced electric field changes momentum magnitude.</p>",
-   "D": "<p>This lacks time or field change and has wrong dimensions.</p>"
+   "B": "<p>With the stated positive angular direction a positive flux change induces a negative electric circulation. Keep the minus sign before inserting the signed particle charge.</p>",
+   "C": "<p>This misses the ratio of the enclosed area to the circumference. Their quotient is <span class=\"fl-inline\">r/2</span>, even though the magnetic bending law uses the full radius.</p>",
+   "D": "<p>The accelerating field depends on the change in the entire enclosed flux. The rim field can change by only half the change of the average in a fixed-radius betatron.</p>"
   }
  },
  "MCQ-17": {
@@ -164,19 +164,19 @@ Feynman.add('2-17', 'answers', {
   "page": 14,
   "why": "<p>The momentum direction turns at rate <span class=\"fl-inline\">v/r</span>. Its transverse rate of change is therefore <span class=\"fl-inline\">pv/r</span>, even when the momentum magnitude is relativistic. Equating it to the magnetic bending force gives</p><span class=\"fl-display\">\\frac{pv}{r}=|q|vB_{\\rm orbit},\\qquad p=|q|rB_{\\rm orbit}.</span><p>Here <span class=\"fl-inline\">p=\\gamma mv</span> and <span class=\"fl-inline\">B_{\\rm orbit}</span> is the local field magnitude.</p>",
   "other": {
-   "A": "<p>Relativistic momentum is permitted and preferred at high energy.</p>",
-   "B": "<p>An extra radius gives wrong dimensions.</p>",
-   "C": "<p>Radius scaling is inverted.</p>"
+   "A": "<p>This gives <span class=\"fl-inline\">mv</span> after substituting the orbit condition. The kinetic momentum whose direction rotates is <span class=\"fl-inline\">\\gamma mv</span>.</p>",
+   "B": "<p>The factor <span class=\"fl-inline\">\\gamma</span> already enters the relation between momentum and speed. The transverse rate of change <span class=\"fl-inline\">pv/r</span> uses the full relativistic momentum.</p>",
+   "C": "<p>The half belongs to the tangential electric acceleration from changing flux. Bending uses the local force <span class=\"fl-inline\">|q|vB_{\\rm orbit}</span> with no area average.</p>"
   }
  },
  "MCQ-18": {
   "answer": "D",
   "page": 14,
-  "why": "<p>In a fixed-radius betatron with negligible losses, the increasing momentum magnitude must satisfy both the bending and accelerating conditions. For an increasing field in the accelerating orientation,</p><span class=\"fl-display\">|q|r\\,\\Delta B_{\\rm orbit}=\\frac{|q|r}{2}\\Delta B_{\\rm av}.</span><p>Canceling the common factors gives <span class=\"fl-inline\">\\Delta B_{\\rm av}=2\\Delta B_{\\rm orbit}</span>. The condition concerns changes, allowing an initial offset.</p>",
+  "why": "<p>At fixed radius the bending law gives the change of the momentum magnitude. The induced tangential electric field must give the same increment. In the accelerating orientation,</p><span class=\"fl-display\">|q|r\\,\\Delta B_{\\rm orbit}=\\frac{|q|r}{2}\\Delta B_{\\rm av}.</span><p>Cancel the common <span class=\"fl-inline\">|q|r</span>. The required changes obey</p><span class=\"fl-display\">\\Delta B_{\\rm av}=2\\Delta B_{\\rm orbit}=0.160\\,\\mathrm T.</span><p>This condition compares field changes. It fixes the absolute two-to-one ratio only if the initial fields have the corresponding relation. Radiation losses would require additional accelerating work.</p>",
   "other": {
-   "A": "<p>The accelerating field depends on half the rate of change of the enclosed average. That average must change twice as fast as the orbit field.</p>",
-   "B": "<p>A shaped radial profile is required.</p>",
-   "C": "<p>Zero fields cannot bend and accelerate a moving charge on the prescribed orbit.</p>"
+   "A": "<p>This reverses the two-to-one condition. The orbit momentum change would then be four times what the induced tangential electric field can supply.</p>",
+   "B": "<p>Equal changes would induce only half the momentum increase needed at the specified bending radius.</p>",
+   "C": "<p>Doubling the required average change would give twice the needed momentum gain. The induced momentum increment is linear in the flux change.</p>"
   }
  },
  "MCQ-19": {
@@ -184,9 +184,9 @@ Feynman.add('2-17', 'answers', {
   "page": 15,
   "why": "<p>Even at constant speed the electron changes direction, so it accelerates and radiates. At fixed bending radius the radiated power rises rapidly with energy. When radiation losses per turn approach the electrical work supplied per turn, the net energy gain approaches zero.</p>",
   "other": {
-   "A": "<p>Their charge remains.</p>",
-   "C": "<p>The law remains; radiation adds another energy channel.</p>",
-   "D": "<p>Magnetic force remains perpendicular to velocity.</p>"
+   "A": "<p>Even at fixed speed the momentum changes direction around the orbit. The transverse acceleration is <span class=\"fl-inline\">v^2/r</span> and remains nonzero.</p>",
+   "C": "<p>At fixed radius the transverse acceleration can approach a constant, but the relativistic radiation factor still increases with energy. Loss per turn can catch up with the work supplied each turn.</p>",
+   "D": "<p>The magnetic Lorentz force remains perpendicular to the velocity at every speed. Energy radiated away must be included separately in the work balance.</p>"
   }
  },
  "MCQ-20": {

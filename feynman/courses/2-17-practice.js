@@ -163,17 +163,17 @@ Feynman.add('2-17', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">E_\\theta=-(r/2)\\,dB_{\\rm av}/dt</span>",
     "<span class=\"fl-inline\">E_\\theta=-2r\\,dB_{\\rm av}/dt</span>",
-    "<span class=\"fl-inline\">E_\\theta=0</span>",
-    "<span class=\"fl-inline\">E_\\theta=-B_{\\rm av}/r</span>"
+    "<span class=\"fl-inline\">E_\\theta=-(r/2)\\,dB_{\\rm orbit}/dt</span> using only the local field on the circle",
+    "<span class=\"fl-inline\">E_\\theta=+(r/2)\\,dB_{\\rm av}/dt</span> for positive circulation about the chosen axis"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>Which field changes a betatron particle's energy?</p>",
+   "prompt": "<p>What supplies the net kinetic energy gain per revolution of a charged particle in a betatron?</p>",
    "choices": [
-    "Gravity alone.",
+    "The radial electric force that holds the trajectory circular.",
     "The transverse magnetic field alone.",
     "The induced tangential electric field.",
     "A static scalar potential around the closed orbit."
@@ -186,9 +186,9 @@ Feynman.add('2-17', 'practice', {
    "prompt": "<p>At fixed radius <span class=\"fl-inline\">r</span> in an axially symmetric betatron, how does the signed tangential momentum of a charge <span class=\"fl-inline\">q</span> change with the average enclosed field? Use positive circulation about the positive field axis.</p>",
    "choices": [
     "<span class=\"fl-inline\">\\Delta p_\\theta=-qr\\Delta B_{\\rm av}/2</span>",
-    "<span class=\"fl-inline\">\\Delta p_\\theta=q\\Delta B_{\\rm av}/r</span>",
-    "<span class=\"fl-inline\">\\Delta p_\\theta=0</span>",
-    "<span class=\"fl-inline\">\\Delta p_\\theta=qB_{\\rm orbit}^2</span>"
+    "<span class=\"fl-inline\">\\Delta p_\\theta=+qr\\Delta B_{\\rm av}/2</span>",
+    "<span class=\"fl-inline\">\\Delta p_\\theta=-qr\\Delta B_{\\rm av}</span>",
+    "<span class=\"fl-inline\">\\Delta p_\\theta=-(qr/2)\\Delta B_{\\rm orbit}</span> using just the rim field"
    ],
    "section": "3"
   },
@@ -197,9 +197,9 @@ Feynman.add('2-17', 'practice', {
    "page": 9,
    "prompt": "<p>What relation holds for the kinetic momentum magnitude <span class=\"fl-inline\">p</span> of a relativistic particle on a circular orbit of radius <span class=\"fl-inline\">r</span> bent by a perpendicular magnetic field of magnitude <span class=\"fl-inline\">B_{\\rm orbit}</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">p=mv</span> at all speeds",
-    "<span class=\"fl-inline\">p=qB_{\\rm orbit}r^2</span>",
-    "<span class=\"fl-inline\">p=|q|B_{\\rm orbit}/r</span>",
+    "<span class=\"fl-inline\">p=|q|rB_{\\rm orbit}/\\gamma</span>",
+    "<span class=\"fl-inline\">p=\\gamma|q|rB_{\\rm orbit}</span>",
+    "<span class=\"fl-inline\">p=|q|rB_{\\rm orbit}/2</span>",
     "<span class=\"fl-inline\">p=|q|rB_{\\rm orbit}</span>"
    ],
    "section": "3"
@@ -207,12 +207,12 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>What is the betatron two-to-one condition?</p>",
+   "prompt": "<p>In a lossless betatron the particle orbit stays at fixed radius while the bending field increases by <span class=\"fl-inline\">0.080\\,\\mathrm T</span> without reversing. What increase of the average enclosed axial field is required, with the same field-axis convention?</p>",
    "choices": [
-    "Orbit field is twice average field change.",
-    "Average and orbit fields are always identical.",
-    "Both fields must be zero.",
-    "Average enclosed field change is twice the orbit-field change."
+    "<span class=\"fl-inline\">0.040\\,\\mathrm T</span>",
+    "<span class=\"fl-inline\">0.080\\,\\mathrm T</span>",
+    "<span class=\"fl-inline\">0.320\\,\\mathrm T</span>",
+    "<span class=\"fl-inline\">0.160\\,\\mathrm T</span>"
    ],
    "section": "3"
   },
@@ -221,10 +221,10 @@ Feynman.add('2-17', 'practice', {
    "page": 9,
    "prompt": "<p>Why does synchrotron radiation limit very-high-energy electron betatrons?</p>",
    "choices": [
-    "Electrons cease carrying charge.",
+    "The particle no longer accelerates once its speed is nearly <span class=\"fl-inline\">c</span>.",
     "Accelerated transverse motion radiates increasing power.",
-    "Faraday's law changes sign at high energy.",
-    "Magnetic field begins doing longitudinal work."
+    "The radiated energy per turn is fixed by the radius alone.",
+    "The magnetic field begins doing negative longitudinal work on fast particles."
    ],
    "section": "3"
   },
