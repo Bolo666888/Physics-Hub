@@ -2,42 +2,82 @@ Feynman.add('2-32', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>In <span class=\"fl-inline\">\\ddot x+\\gamma\\dot x+\\omega_0^2x=qE_{\\rm loc}/m</span>, a time derivative of <span class=\"fl-inline\">e^{-i\\omega t}</span> brings down <span class=\"fl-inline\">-i\\omega</span>. Damping therefore contributes <span class=\"fl-inline\">-i\\gamma\\omega</span> alongside the real part <span class=\"fl-inline\">\\omega_0^2-\\omega^2</span>.</p>"
+  "why": "<p>In <span class=\"fl-inline\">\\ddot x+\\gamma\\dot x+\\omega_0^2x=qE_{\\rm loc}/m</span>, a time derivative of <span class=\"fl-inline\">e^{-i\\omega t}</span> brings down <span class=\"fl-inline\">-i\\omega</span>. Damping therefore contributes <span class=\"fl-inline\">-i\\gamma\\omega</span> alongside the real part <span class=\"fl-inline\">\\omega_0^2-\\omega^2</span>.</p>",
+  "other": {
+   "A": "<p>The positive imaginary sign comes from differentiating <span class=\"fl-inline\">e^{+i\\omega t}</span>. Here the exponent has the opposite sign.</p>",
+   "C": "<p>The ratio <span class=\"fl-inline\">\\gamma/\\omega</span> is dimensionless. Each term in the unscaled oscillator denominator must have units of frequency squared.</p>",
+   "D": "<p>The drag force remains proportional to the velocity during steady oscillations. It contributes at every nonzero driving frequency for <span class=\"fl-inline\">\\gamma&gt;0</span>.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The field exerts force <span class=\"fl-inline\">q\\mathbf E_{\\rm loc}</span>, so the displacement is proportional to the charge <span class=\"fl-inline\">q</span>. The dipole is <span class=\"fl-inline\">\\mathbf p=q\\mathbf x</span>. Multiplying by charge a second time gives the <span class=\"fl-inline\">q^2</span> numerator in the polarizability.</p>"
+  "why": "<p>The field exerts force <span class=\"fl-inline\">q\\mathbf E_{\\rm loc}</span>, so the displacement is proportional to the charge <span class=\"fl-inline\">q</span>. The dipole is <span class=\"fl-inline\">\\mathbf p=q\\mathbf x</span>. Multiplying by charge a second time gives the <span class=\"fl-inline\">q^2</span> numerator in the polarizability.</p>",
+  "other": {
+   "A": "<p>An electron has negative charge. It moves opposite the driving force on a positive charge, and the dipole definition supplies another negative sign.</p>",
+   "B": "<p>The same squared charge occurs for a lossless oscillator. Linear drag changes the denominator of the response.</p>",
+   "C": "<p>The displacement and induced dipole are each linear in the applied field. Squaring the field would predict no reversal when the drive reverses.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>A complex response separates the dipole component in phase with the field from the component in quadrature. With <span class=\"fl-inline\">e^{-i\\omega t}</span> the cycle-averaged work rate on one dipole is <span class=\"fl-inline\">\\omega\\epsilon_0\\,\\operatorname{Im}\\alpha\\,|E_{\\rm loc}|^2/2</span>. This is positive for passive absorption.</p>"
+  "why": "<p>A complex response separates the dipole component in phase with the field from the component in quadrature. With <span class=\"fl-inline\">e^{-i\\omega t}</span> the cycle-averaged work rate on one dipole is <span class=\"fl-inline\">\\omega\\epsilon_0\\,\\operatorname{Im}\\alpha\\,|E_{\\rm loc}|^2/2</span>. This is positive for passive absorption.</p>",
+  "other": {
+   "B": "<p>The charge is real. Complex amplitudes describe the relative timing of two real oscillations.</p>",
+   "C": "<p>An isotropic sample can absorb energy even when its polarizability is the same in every direction.</p>",
+   "D": "<p>The work done on the oscillator supplies the dissipated heat. Including that energy restores the full balance.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>A dipole distribution that points outward through a closed surface exposes more positive ends outside the enclosed region. The bound charge inside is <span class=\"fl-inline\">-\\oint\\mathbf P\\cdot d\\mathbf A</span>. The divergence theorem yields <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span> in the bulk.</p>"
+  "why": "<p>A dipole distribution that points outward through a closed surface exposes more positive ends outside the enclosed region. The bound charge inside is <span class=\"fl-inline\">-\\oint\\mathbf P\\cdot d\\mathbf A</span>. The divergence theorem yields <span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span> in the bulk.</p>",
+  "other": {
+   "A": "<p>Curl measures circulation and produces a vector. Enclosed bound charge comes from the outward flux of polarization.</p>",
+   "B": "<p>A time derivative of polarization gives a current per area. Bound charge density is a scalar per volume.</p>",
+   "D": "<p>Squaring the polarization would make opposite polarization patterns carry the same charge. Their bound charges have opposite signs.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 5,
-  "why": "<p>A change of bound charge in any small volume must match the net outgoing polarization current. Their local sum is</p><span class=\"fl-display\">\\partial_t\\rho_b+\\nabla\\cdot\\mathbf J_b=-\\partial_t\\nabla\\cdot\\mathbf P+\\nabla\\cdot\\partial_t\\mathbf P=0 .</span>"
+  "why": "<p>A change of bound charge in any small volume must match the net outgoing polarization current. Their local sum is</p><span class=\"fl-display\">\\partial_t\\rho_b+\\nabla\\cdot\\mathbf J_b=-\\partial_t\\nabla\\cdot\\mathbf P+\\nabla\\cdot\\partial_t\\mathbf P=0 .</span>",
+  "other": {
+   "A": "<p>A nonuniform polarization can leave unequal amounts of positive and negative bound charge in a small volume.</p>",
+   "C": "<p>A varying divergence of polarization implies a nonzero divergence of polarization current. This exactly balances the changing charge density.</p>",
+   "D": "<p>Binding charges restricts how they move. The net charge in a volume still changes by current crossing its boundary.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "C",
   "page": 5,
-  "why": "<p>In SI, Gauss's law for the electric field reads <span class=\"fl-inline\">\\epsilon_0\\nabla\\cdot\\mathbf E=\\rho_f-\\nabla\\cdot\\mathbf P</span>. Moving the polarization term to the left combines the two fields under one divergence. The vector is <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>.</p>"
+  "why": "<p>In SI, Gauss's law for the electric field reads <span class=\"fl-inline\">\\epsilon_0\\nabla\\cdot\\mathbf E=\\rho_f-\\nabla\\cdot\\mathbf P</span>. Moving the polarization term to the left combines the two fields under one divergence. The vector is <span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>.</p>",
+  "other": {
+   "A": "<p>The two terms have different SI units before multiplying <span class=\"fl-inline\">\\mathbf E</span> by <span class=\"fl-inline\">\\epsilon_0</span>. The sign follows from moving the bound charge to the field side.</p>",
+   "B": "<p>This has magnetic field strength units. The displacement field collects the electric and polarization terms in Gauss's law.</p>",
+   "D": "<p>The force on a single charge uses its local electric field and charge. Displacement describes a macroscopic field with charge per area units.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>A uniformly polarized sphere contributes an internal field <span class=\"fl-inline\">-\\mathbf P/(3\\epsilon_0)</span>. Carving out a spherical cavity removes this contribution. With the near-neighbor sum cancelling by symmetry, the field at the center is <span class=\"fl-inline\">\\mathbf E+\\mathbf P/(3\\epsilon_0)</span>.</p>"
+  "why": "<p>A uniformly polarized sphere contributes an internal field <span class=\"fl-inline\">-\\mathbf P/(3\\epsilon_0)</span>. Carving out a spherical cavity removes this contribution. With the near-neighbor sum cancelling by symmetry, the field at the center is <span class=\"fl-inline\">\\mathbf E+\\mathbf P/(3\\epsilon_0)</span>.</p>",
+  "other": {
+   "A": "<p>Removing a uniformly polarized sphere removes its opposing field, so the correction adds to the bulk field. Converting polarization to field also requires division by <span class=\"fl-inline\">\\epsilon_0</span>.</p>",
+   "B": "<p>Cubic symmetry can cancel the discrete contribution inside the sphere. The applied and cavity fields can both remain.</p>",
+   "C": "<p>The local force on a stationary charge depends on an electric field. Magnetic induction has different units and a different force law.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Let <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span>, so <span class=\"fl-inline\">\\alpha</span> is a volume. Substitution into <span class=\"fl-inline\">\\mathbf P=N\\mathbf p</span> puts a term <span class=\"fl-inline\">N\\alpha\\mathbf P/3</span> on the right. Move it to the left and divide by the macroscopic field.</p><span class=\"fl-display\">\\chi=\\frac{N\\alpha}{1-N\\alpha/3}</span>"
+  "why": "<p>Let <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span>, so <span class=\"fl-inline\">\\alpha</span> is a volume. Substitution into <span class=\"fl-inline\">\\mathbf P=N\\mathbf p</span> puts a term <span class=\"fl-inline\">N\\alpha\\mathbf P/3</span> on the right. Move it to the left and divide by the macroscopic field.</p><span class=\"fl-display\">\\chi=\\frac{N\\alpha}{1-N\\alpha/3}</span>",
+  "other": {
+   "A": "<p>The unknown polarization occurs on both sides. After collecting terms the coefficient <span class=\"fl-inline\">1-N\\alpha/3</span> divides the driving term.</p>",
+   "B": "<p>In the dilute limit this expression diverges even as the number of dipoles tends to zero. The susceptibility must vanish in that limit.</p>",
+   "C": "<p>The density is an inverse volume and the stated polarizability is a volume. Their product can be a dimensionless susceptibility, their sum cannot.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",

@@ -3,11 +3,11 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>With phasors proportional to <i>e<sup>−iω t</sup></i>, what damping term appears in the oscillator denominator?</p>",
+   "prompt": "<p>A driven bound charge obeys <span class=\"fl-inline\">\\ddot x+\\gamma\\dot x+\\omega_0^2x=qE_{\\rm loc}/m</span>. With phasors proportional to <span class=\"fl-inline\">e^{-i\\omega t}</span>, what does damping add to the denominator <span class=\"fl-inline\">\\omega_0^2-\\omega^2</span>?</p>",
    "choices": [
-    "<i>+iγω</i>.",
-    "<i>-iγω</i>.",
-    "<i>+γ/ω</i> without an imaginary unit.",
+    "<span class=\"fl-inline\">+i\\gamma\\omega</span>",
+    "<span class=\"fl-inline\">-i\\gamma\\omega</span>",
+    "<span class=\"fl-inline\">+\\gamma/\\omega</span> without an imaginary unit.",
     "No damping term can appear."
    ],
    "section": "1"
@@ -27,7 +27,7 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>What does the imaginary part of passive polarizability encode?</p>",
+   "prompt": "<p>For an oscillator with internal friction and negligible radiation, use <span class=\"fl-inline\">p=\\epsilon_0\\alpha E_{\\rm loc}</span>. What does the imaginary part of the passive polarizability encode?</p>",
    "choices": [
     "Phase lag and absorption, with sign set by convention.",
     "A literally complex charge.",
@@ -41,10 +41,10 @@ Feynman.add('2-32', 'practice', {
    "page": 4,
    "prompt": "<p>What is bound volume charge density?</p>",
    "choices": [
-    "<i>ρ<sub>b</sub>=</i> ∇ <i>×</i> <b><i>P</i></b>.",
-    "<i>ρ<sub>b</sub>=∂<sub>t</sub></i> <b><i>P</i></b>.",
-    "<i>ρ<sub>b</sub>=-</i> ∇ <i>·</i> <b><i>P</i></b>.",
-    "<i>ρ<sub>b</sub>=</i> <b><i>P</i></b> <i><sup>2</sup></i>."
+    "<span class=\"fl-inline\">\\rho_b=\\nabla\\times\\mathbf P</span>",
+    "<span class=\"fl-inline\">\\rho_b=\\partial_t\\mathbf P</span>",
+    "<span class=\"fl-inline\">\\rho_b=-\\nabla\\cdot\\mathbf P</span>",
+    "<span class=\"fl-inline\">\\rho_b=|\\mathbf P|^2</span>"
    ],
    "section": "2"
   },
@@ -54,7 +54,7 @@ Feynman.add('2-32', 'practice', {
    "prompt": "<p>Why do the polarization-source formulas conserve charge?</p>",
    "choices": [
     "Bound charge is always zero.",
-    "<i>∂<sub>t</sub>ρ<sub>b</sub>+</i> ∇ <i>·</i> <b><i>J</i></b><i><sub>b</sub>=0</i>.",
+    "<span class=\"fl-inline\">\\partial_t\\rho_b+\\nabla\\cdot\\mathbf J_b=0</span>.",
     "Polarization current has zero divergence separately.",
     "Continuity does not apply in matter."
    ],
@@ -65,9 +65,9 @@ Feynman.add('2-32', 'practice', {
    "page": 5,
    "prompt": "<p>What is the displacement field?</p>",
    "choices": [
-    "<b><i>D</i></b> <i>=</i> <b><i>E</i></b> <i>-</i> <b><i>P</i></b>.",
-    "<b><i>D</i></b> <i>=</i> <b><i>B</i></b> <i>/μ<sub>0</sub></i>.",
-    "<b><i>D</i></b> <i>=ε<sub>0</sub></i> <b><i>E</i></b> <i>+</i> <b><i>P</i></b>.",
+    "<span class=\"fl-inline\">\\mathbf D=\\mathbf E-\\mathbf P</span>",
+    "<span class=\"fl-inline\">\\mathbf D=\\mathbf B/\\mu_0</span>",
+    "<span class=\"fl-inline\">\\mathbf D=\\epsilon_0\\mathbf E+\\mathbf P</span>",
     "A microscopic force on one electron."
    ],
    "section": "2"
@@ -75,12 +75,12 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What is the Lorentz local field in an isotropic or cubic dielectric?</p>",
+   "prompt": "<p>In the quasistatic Lorentz model, a spherical cavity in a uniformly polarized dielectric has a vanishing discrete near-neighbor sum by symmetry. What local electric field acts at its center?</p>",
    "choices": [
-    "<b><i>E</i></b><i><sub>loc</sub>=</i> <b><i>E</i></b> <i>-3ε<sub>0</sub></i> <b><i>P</i></b>.",
-    "<b><i>E</i></b><i><sub>loc</sub>=0</i> always.",
-    "<b><i>E</i></b><i><sub>loc</sub>=</i> <b><i>B</i></b>.",
-    "<b><i>E</i></b><i><sub>loc</sub>=</i> <b><i>E</i></b> <i>+</i> <b><i>P</i></b> <i>/(3ε<sub>0</sub>)</i>."
+    "<span class=\"fl-inline\">\\mathbf E_{\\rm loc}=\\mathbf E-3\\epsilon_0\\mathbf P</span>",
+    "<span class=\"fl-inline\">\\mathbf E_{\\rm loc}=0</span> always.",
+    "<span class=\"fl-inline\">\\mathbf E_{\\rm loc}=\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf E_{\\rm loc}=\\mathbf E+\\mathbf P/(3\\epsilon_0)</span>"
    ],
    "section": "3"
   },
@@ -89,10 +89,10 @@ Feynman.add('2-32', 'practice', {
    "page": 5,
    "prompt": "<p>For <span class=\"fl-inline\">\\mathbf p=\\epsilon_0\\alpha\\mathbf E_{\\rm loc}</span>, density <span class=\"fl-inline\">N</span> and <span class=\"fl-inline\">\\mathbf E_{\\rm loc}=\\mathbf E+\\mathbf P/(3\\epsilon_0)</span>, what is the susceptibility defined by <span class=\"fl-inline\">\\mathbf P=\\epsilon_0\\chi\\mathbf E</span>?</p>",
    "choices": [
-    "<i>χ=Nα(1-Nα/3)</i>.",
-    "<i>χ=3/(Nα)</i> always.",
-    "<i>χ=N+α</i>.",
-    "<i>χ=Nα/(1-Nα/3)</i>."
+    "<span class=\"fl-inline\">\\chi=N\\alpha(1-N\\alpha/3)</span>",
+    "<span class=\"fl-inline\">\\chi=3/(N\\alpha)</span> always.",
+    "<span class=\"fl-inline\">\\chi=N+\\alpha</span>",
+    "<span class=\"fl-inline\">\\chi=N\\alpha/(1-N\\alpha/3)</span>"
    ],
    "section": "3"
   },
