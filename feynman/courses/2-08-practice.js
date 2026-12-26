@@ -387,96 +387,96 @@ Feynman.add('2-08', 'practice', {
   {
    "id": "MCQ-33",
    "page": 13,
-   "prompt": "<p>How can we express the total electrostatic energy in terms of a smooth localized charge density and its potential?</p>",
+   "prompt": "<p>A smooth localized charge distribution produces a potential <span class=\"fl-inline\">\\phi</span> that vanishes at infinity. A calculation gives <span class=\"fl-inline\">\\int \\rho\\phi\\,dV=18\\,\\mathrm{mJ}</span>. What is the energy of assembly?</p>",
    "choices": [
-    "For suitable localized sources, <i>U=½∫ρφ dV</i>.",
-    "The result is zero for every geometry and charge choice.",
-    "No boundary condition or constraint is ever needed.",
-    "Charge-free space can never contain energy."
+    "<span class=\"fl-inline\">9\\,\\mathrm{mJ}</span>",
+    "<span class=\"fl-inline\">18\\,\\mathrm{mJ}</span>",
+    "<span class=\"fl-inline\">36\\,\\mathrm{mJ}</span>",
+    "<span class=\"fl-inline\">-9\\,\\mathrm{mJ}</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>For suitable localized sources, <i>U=½∫ρφ dV</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A numerical model divides a smooth localized source into small cells of charge <span class=\"fl-inline\">\\Delta q_i</span>. The total electrostatic potential <span class=\"fl-inline\">\\phi_i</span> at each cell includes the finite contribution of the cell itself, with zero at infinity. Which sum approximates the total assembly energy?</p>",
    "choices": [
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "The result must be independent of charge, distance, and geometry.",
-    "Charge-free space can never contain energy.",
-    "Charge-bearing volume elements provide a global energy ledger."
+    "<span class=\"fl-inline\">\\sum_i\\phi_i\\Delta q_i</span>",
+    "<span class=\"fl-inline\">\\tfrac12\\sum_i|\\phi_i\\Delta q_i|</span>",
+    "<span class=\"fl-inline\">\\tfrac12(\\sum_i\\phi_i)(\\sum_i\\Delta q_i)</span>",
+    "<span class=\"fl-inline\">\\tfrac12\\sum_i\\phi_i\\Delta q_i</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>How can we express the energy of a static field in vacuum as a volume integral?</p>",
+   "prompt": "<p>Which integral over all space equals the electrostatic assembly energy of a smooth finite charge cloud in vacuum, with zero potential at infinity?</p>",
    "choices": [
-    "Vacuum field energy is <i>(ε<sub>0</sub>/2)∫ E<sup>2</sup>dV</i>.",
-    "The result is zero for every geometry and charge choice.",
-    "Only points with nonzero <i>ρ</i> contribute.",
-    "No boundary condition or constraint is ever needed."
+    "<span class=\"fl-inline\">\\displaystyle\\frac{\\epsilon_0}{2}\\int |\\mathbf E|^2\\,dV</span>",
+    "<span class=\"fl-inline\">\\displaystyle-\\frac{\\epsilon_0}{2}\\int |\\mathbf E|^2\\,dV</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\epsilon_0\\int |\\mathbf E|^2\\,dV</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\frac{1}{2\\epsilon_0}\\int |\\mathbf E|^2\\,dV</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>Vacuum field energy is <i>(ε<sub>0</sub>/2)∫ E<sup>2</sup>dV</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A parallel-plate capacitor has voltage <span class=\"fl-inline\">V</span>, vacuum gap <span class=\"fl-inline\">d</span> and area <span class=\"fl-inline\">A</span>. Neglect fringing. How much electric field energy is stored in the charge-free gap?</p>",
    "choices": [
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "A charge-free region may contribute if its field is nonzero.",
-    "The result must be independent of charge, distance, and geometry.",
-    "Only points with nonzero <i>ρ</i> contribute."
+    "Zero, since <span class=\"fl-inline\">\\rho=0</span> between the plates.",
+    "<span class=\"fl-inline\">\\epsilon_0 A V^2/(2d)</span>",
+    "<span class=\"fl-inline\">\\epsilon_0 A V^2/d</span>",
+    "<span class=\"fl-inline\">\\epsilon_0 V^2/(2d^2)</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-37",
    "page": 13,
-   "prompt": "<p>What happens at the boundary when we convert the charge integral to a field integral?</p>",
+   "prompt": "<p>In electrostatics, define <span class=\"fl-inline\">U_\\rho=\\tfrac12\\int_V\\rho\\phi\\,dV</span> and <span class=\"fl-inline\">U_E=\\tfrac{\\epsilon_0}2\\int_V E^2\\,dV</span> for a finite region. With the normal outward, what is <span class=\"fl-inline\">U_\\rho-U_E</span>?</p>",
    "choices": [
-    "The charge-to-field derivation produces a surface term.",
-    "The result is zero for every geometry and charge choice.",
-    "No boundary condition or constraint is ever needed.",
-    "Every divergence integral is automatically zero."
+    "<span class=\"fl-inline\">\\displaystyle\\frac{\\epsilon_0}2\\oint_{\\partial V}\\phi\\mathbf E\\cdot d\\mathbf a</span>",
+    "<span class=\"fl-inline\">\\displaystyle-\\frac{\\epsilon_0}2\\oint_{\\partial V}\\phi\\mathbf E\\cdot d\\mathbf a</span>",
+    "Zero on every closed surface.",
+    "<span class=\"fl-inline\">\\displaystyle\\epsilon_0\\oint_{\\partial V}\\phi\\mathbf E\\cdot d\\mathbf a</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 14,
-   "prompt": "<p>The charge-to-field derivation produces a surface term. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A localized charge distribution has nonzero net charge. Set <span class=\"fl-inline\">\\phi=0</span> at infinity. How does the leading contribution to <span class=\"fl-inline\">\\oint_{r=R}\\phi\\mathbf E\\cdot d\\mathbf a</span> vary at large <span class=\"fl-inline\">R</span>?</p>",
    "choices": [
-    "It vanishes at infinity only with adequate falloff.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "The result must be independent of charge, distance, and geometry.",
-    "Every divergence integral is automatically zero."
+    "It decreases as <span class=\"fl-inline\">1/R</span>.",
+    "It decreases as <span class=\"fl-inline\">1/R^3</span>.",
+    "It approaches a nonzero constant.",
+    "It decreases as <span class=\"fl-inline\">1/R^2</span>."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-39",
    "page": 14,
-   "prompt": "<p>What advantage does a local field-energy density offer when we consider changing fields?</p>",
+   "prompt": "<p>An experiment measures the electromagnetic field energy in a box as a function of time. What other quantities must be compared with its rate of change to test the local energy balance?</p>",
    "choices": [
-    "Static electrostatics alone supplies the full wave energy-flux law.",
-    "No boundary condition or constraint is ever needed.",
-    "Field-energy language supports local energy accounting.",
-    "The result is zero for every geometry and charge choice."
+    "Only the net charge and the box volume.",
+    "Only the electric flux through the surface.",
+    "Net outward electromagnetic power and the power delivered to matter inside.",
+    "Only the particle energy currently in the box."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-40",
    "page": 14,
-   "prompt": "<p>Field-energy language supports local energy accounting. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A light pulse crosses a fixed empty box in vacuum. During one short interval, <span class=\"fl-inline\">7\\,\\mathrm{mJ}</span> enters through the near face and <span class=\"fl-inline\">2\\,\\mathrm{mJ}</span> leaves through the far face. No energy crosses the sides. What happens to the field energy inside?</p>",
    "choices": [
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "Static electrostatics alone supplies the full wave energy-flux law.",
-    "The result must be independent of charge, distance, and geometry.",
-    "Later dynamics can describe energy flow through empty space."
+    "It stays fixed because there is no charge.",
+    "It increases by <span class=\"fl-inline\">9\\,\\mathrm{mJ}</span>.",
+    "It decreases by <span class=\"fl-inline\">5\\,\\mathrm{mJ}</span>.",
+    "It increases by <span class=\"fl-inline\">5\\,\\mathrm{mJ}</span>."
    ],
    "section": "5"
   },

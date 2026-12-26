@@ -322,11 +322,11 @@ Feynman.add('2-08', 'answers', {
  "MCQ-33": {
   "answer": "A",
   "page": 22,
-  "why": "<p>For a smooth localized distribution, assemble the charge by adding the same fraction everywhere. The potential grows linearly with the amount assembled. The average potential during the process is half the final <span class=\"fl-inline\">\\phi</span>, giving <span class=\"fl-inline\">U=\\tfrac12\\int\\rho\\phi\\,dV</span>.</p>",
+  "why": "<p>Grow the entire charge distribution by a parameter <span class=\"fl-inline\">\\lambda</span> running from zero to one. At each step the potential is <span class=\"fl-inline\">\\lambda\\phi</span> and the added density is <span class=\"fl-inline\">\\rho\\,d\\lambda</span>. Hence</p><span class=\"fl-display\">U=\\left(\\int_0^1\\lambda\\,d\\lambda\\right)\\int\\rho\\phi\\,dV</span><span class=\"fl-display\">=\\tfrac12(18\\,\\mathrm{mJ})=9\\,\\mathrm{mJ}.</span>",
   "other": {
-   "B": "<p>The density may have zero net integral while remaining correlated with a nonuniform potential.</p>",
-   "C": "<p>The isolated-source expression fixes the potential reference and assumes a finite self-energy.</p>",
-   "D": "<p>A total calculated from the sources need not describe the local distribution of field energy.</p>"
+   "B": "<p>The final potential would apply throughout if it were maintained by fixed external sources. Here it grows with the distribution being assembled.</p>",
+   "C": "<p>The integral already contains both orderings of each interaction. Doubling it moves still farther from the single-count energy.</p>",
+   "D": "<p>This would reverse the sign of the supplied work. The field formed from zero has positive total energy here.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('2-08', 'answers', {
   "page": 23,
   "why": "<p>Divide the charged matter into small elements <span class=\"fl-inline\">dq=\\rho\\,dV</span>. Add <span class=\"fl-inline\">\\phi\\,dq/2</span> over them to recover the total. This way of computing the total uses only the values of the potential at sources, even when a field extends far beyond them.</p>",
   "other": {
-   "A": "<p>The integral measures reversible assembly work and so has a direct energy interpretation.</p>",
-   "B": "<p>The potential at one element is determined by the other elements and their separations.</p>",
-   "C": "<p>A total calculated from the sources need not describe the local distribution of field energy.</p>"
+   "A": "<p>The full product treats every increment as if the final source were already present. The self-generated potential rises from zero.</p>",
+   "B": "<p>Opposite charges can supply negative local contributions to this sum. Taking absolute values loses the signed cross terms.</p>",
+   "C": "<p>This pairs each potential with every cell charge. A neutral capacitor would incorrectly give zero even with a field in its gap.</p>"
   }
  },
  "MCQ-35": {
@@ -344,9 +344,9 @@ Feynman.add('2-08', 'answers', {
   "page": 23,
   "why": "<p>Substitute <span class=\"fl-inline\">\\rho=\\epsilon_0\\nabla\\cdot\\mathbf E</span> into the energy integral and integrate by parts. For isolated sources the distant boundary term vanishes. Since <span class=\"fl-inline\">\\nabla\\phi=-\\mathbf E</span>, the volume term becomes <span class=\"fl-inline\">(\\epsilon_0/2)\\int |\\mathbf E|^2\\,dV</span>.</p>",
   "other": {
-   "B": "<p>A nonzero field in a region of finite volume contributes positive energy.</p>",
-   "C": "<p>Charge-free space can have nonzero electric field. Gauss’s law there only requires zero divergence.</p>",
-   "D": "<p>The derivation requires controlling the boundary term when converting from the source integral.</p>"
+   "B": "<p>Integration by parts contributes a minus sign, but <span class=\"fl-inline\">\\nabla\\phi=-\\mathbf E</span> supplies a second minus sign.</p>",
+   "C": "<p>Replacing the charge density by the field divergence does not remove the factor of one half from the assembly integral.</p>",
+   "D": "<p>The reciprocal permittivity belongs with <span class=\"fl-inline\">|\\mathbf D|^2</span>. With the electric field, Gauss's law gives <span class=\"fl-inline\">\\rho=\\epsilon_0\\nabla\\cdot\\mathbf E</span>.</p>"
   }
  },
  "MCQ-36": {
@@ -354,9 +354,9 @@ Feynman.add('2-08', 'answers', {
   "page": 24,
   "why": "<p>Between the plates of a vacuum capacitor the charge density is zero but the electric field is finite. Integrating <span class=\"fl-inline\">\\epsilon_0 E^2/2</span> over the gap volume <span class=\"fl-inline\">Ad</span> gives <span class=\"fl-inline\">CV^2/2</span> when <span class=\"fl-inline\">E=V/d</span> and <span class=\"fl-inline\">C=\\epsilon_0 A/d</span>.</p>",
   "other": {
-   "A": "<p>The field integral and charge integral give the same total under the stated boundary conditions.</p>",
-   "C": "<p>The geometry of the conductors determines both the field and the volume where it is appreciable.</p>",
-   "D": "<p>Charge-free space can have nonzero electric field. Gauss’s law there only requires zero divergence.</p>"
+   "A": "<p>A region can have nonzero <span class=\"fl-inline\">\\mathbf E</span> even if its divergence vanishes. The gap has the field <span class=\"fl-inline\">V/d</span>.</p>",
+   "C": "<p>The gap volume multiplies the density <span class=\"fl-inline\">\\epsilon_0 E^2/2</span>. Omitting its half doubles the result.</p>",
+   "D": "<p>This is the energy per volume. Multiply by <span class=\"fl-inline\">Ad</span> to get the energy throughout the gap.</p>"
   }
  },
  "MCQ-37": {
@@ -364,9 +364,9 @@ Feynman.add('2-08', 'answers', {
   "page": 24,
   "why": "<p>The product rule gives <span class=\"fl-inline\">\\phi\\nabla\\cdot\\mathbf E=\\nabla\\cdot(\\phi\\mathbf E)+E^2</span>. The divergence theorem turns the first term into a surface integral of <span class=\"fl-inline\">\\phi\\mathbf E\\cdot d\\mathbf A</span>. Its value depends on the boundary.</p>",
   "other": {
-   "B": "<p>A finite sphere around a net charge can carry finite potential and nonzero electric flux.</p>",
-   "C": "<p>The surface location and the asymptotic potential reference affect the boundary term.</p>",
-   "D": "<p>The divergence theorem replaces a volume integral by a flux, which need not vanish.</p>"
+   "B": "<p>This sign would give the reversed difference <span class=\"fl-inline\">U_E-U_\\rho</span> with the same outward normal.</p>",
+   "C": "<p>A closed surface can have nonzero electric flux and nonzero potential. Closure alone does not eliminate their surface integral.</p>",
+   "D": "<p>The divergence theorem preserves the prefactor <span class=\"fl-inline\">\\epsilon_0/2</span> already multiplying the volume integral.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('2-08', 'answers', {
   "page": 25,
   "why": "<p>For a localized source at large radius <span class=\"fl-inline\">R</span>, <span class=\"fl-inline\">\\phi</span> falls at least as <span class=\"fl-inline\">1/R</span> and <span class=\"fl-inline\">E</span> at least as <span class=\"fl-inline\">1/R^2</span> when the potential vanishes at infinity. The surface area grows as <span class=\"fl-inline\">R^2</span>, so the integral falls at least as <span class=\"fl-inline\">1/R</span>.</p>",
   "other": {
-   "B": "<p>Retaining the boundary term makes the two energy calculations agree on finite domains.</p>",
-   "C": "<p>Flux involves the field, potential, area and orientation of the chosen surface.</p>",
-   "D": "<p>The divergence theorem replaces a volume integral by a flux, which need not vanish.</p>"
+   "B": "<p>This is the falloff of the integrand before including the sphere's growing area.</p>",
+   "C": "<p>The electric flux alone is constant, but the surface integral also contains the decreasing potential.</p>",
+   "D": "<p>That is the leading electric field. The potential contributes another inverse power and the area contributes two positive powers.</p>"
   }
  },
  "MCQ-39": {
@@ -384,19 +384,19 @@ Feynman.add('2-08', 'answers', {
   "page": 26,
   "why": "<p>A density assigns an energy to any chosen region by integration. In a changing electromagnetic field one can then compare the local change with energy crossing the surface and with work done on matter inside.</p>",
   "other": {
-   "A": "<p>Statics provides the electric energy density. The propagation and flux law also require time-dependent electromagnetic equations.</p>",
-   "B": "<p>A local balance needs a specified region so flow through its boundary can be counted.</p>",
-   "D": "<p>A region can contain energy in the field even if it contains no charged matter.</p>"
+   "A": "<p>A neutral box can gain or lose electromagnetic energy through its surface or through work on its charges.</p>",
+   "B": "<p>Electric flux counts enclosed charge through Gauss's law. The energy flux also depends on the magnetic field.</p>",
+   "D": "<p>Stored energy is measured in joules. A local rate balance also needs energy crossing the boundary and work per second.</p>"
   }
  },
  "MCQ-40": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Consider a pulse crossing a vacuum region with no charges. Its electric and magnetic fields can store energy there temporarily. A dynamical balance explains the increase as the pulse enters and the decrease as it leaves through the far boundary.</p>",
+  "why": "<p>In vacuum with no current, the material work term vanishes. The increase in electromagnetic energy is the negative of the net outward transfer.</p><span class=\"fl-display\">\\Delta U=-(2-7)\\,\\mathrm{mJ}=5\\,\\mathrm{mJ}.</span><p>The pulse temporarily stores energy in the electric and magnetic fields in the box. When the remaining pulse exits, that contribution leaves with it.</p>",
   "other": {
-   "A": "<p>Local conservation is precisely the requirement that changes match net flow and exchanges with matter.</p>",
-   "B": "<p>Statics provides the electric energy density. The propagation and flux law also require time-dependent electromagnetic equations.</p>",
-   "C": "<p>Energy crossing a surface depends on the strength and direction of the fields there.</p>"
+   "A": "<p>Zero current removes the work term. It still allows unequal incoming and outgoing energy at the boundary.</p>",
+   "B": "<p>Energy crossing the exit face reduces the amount stored inside. Adding magnitudes counts both directions as inward.</p>",
+   "C": "<p>The net outward transfer is negative, so the stored energy rises by the opposite amount.</p>"
   }
  },
  "MCQ-41": {
