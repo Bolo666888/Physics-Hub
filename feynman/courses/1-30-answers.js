@@ -322,7 +322,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Atomic spacings are tenths of nanometres, comparable with typical crystallographic x-ray wavelengths.</p><p><b>Diagnostic note.</b> Comparable wavelength makes lattice-scale phase differences measurable.</p>",
+  "why": "<p>For lattice planes a distance <span class=\"fl-inline\">d</span> apart the first Bragg order needs <span class=\"fl-inline\">\\sin\\theta=\\lambda/(2d)</span>. For example, let <span class=\"fl-inline\">d=0.20\\,\\mathrm{nm}</span> and use x-rays with <span class=\"fl-inline\">\\lambda=0.10\\,\\mathrm{nm}</span>.</p><span class=\"fl-display\">\\sin\\theta=\\frac{0.10}{2(0.20)}=0.25.</span><p>The resulting angle is about <span class=\"fl-inline\">14.5^\\circ</span> to the planes. Visible light at <span class=\"fl-inline\">500\\,\\mathrm{nm}</span> would require a sine of <span class=\"fl-inline\">1250</span> for this order, which is impossible.</p>",
   "other": {
    "A": "<p>X-rays carry momentum and exchange it during scattering.</p>",
    "B": "<p>Some crystals transmit visible light; universal absorption is false.</p>",
@@ -332,7 +332,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-34": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Atomic amplitudes form a complex structure factor, and measured intensity is proportional to <i>|F|<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Peak positions describe lattice periodicity; intensities probe contents of the unit cell.</p>",
+  "why": "<p>At a lattice peak the cells contribute in step. Within each cell the atoms can still have different phases. If two identical scatterers have amplitude <span class=\"fl-inline\">f</span> and relative phase <span class=\"fl-inline\">\\phi</span>, the cell contributes</p><span class=\"fl-display\">F=f(1+e^{i\\phi}),\\qquad |F|^2=4|f|^2\\cos^2(\\phi/2).</span><p>This intensity factor can range from zero to <span class=\"fl-inline\">4|f|^2</span>. A lattice direction can satisfy Bragg geometry while the arrangement inside each cell extinguishes the peak.</p>",
   "other": {
    "A": "<p>Shape affects broadening, but atomic basis strongly controls individual peak intensities.</p>",
    "B": "<p>Temperature modifies intensities through motion but is not the sole determinant.</p>",
@@ -342,7 +342,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-35": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Huygens-Fresnel aperture sources are a calculational representation of boundary fields.</p><p><b>Diagnostic note.</b> A rigorous boundary formulation explains why the effective-source construction works.</p>",
+  "why": "<p>Divide the opening into small patches. In the scalar aperture approximation assign each patch the local incident field and propagate its contribution to the observation point with the appropriate distance and phase. Add these complex contributions.</p><p>The patches represent boundary data for the transmitted wave. Their phases remain related under coherent illumination. No extra particles or powered emitters need to be placed in the opening.</p>",
   "other": {
    "B": "<p>Removing material does not create suspended atoms in the hole.</p>",
    "C": "<p>Their prescribed relative phase is essential to the diffraction pattern.</p>",
@@ -352,21 +352,21 @@ Feynman.add('1-30', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 14,
-  "why": "<p>Subtract the on-axis path <span class=\"fl-inline\">s</span> and rationalize the difference. The excess is <span class=\"fl-inline\">h^2/(\\sqrt{s^2+h^2}+s)</span>. For <span class=\"fl-inline\">|h|\\ll s</span> the denominator is approximately <span class=\"fl-inline\">2s</span>, giving the leading correction <span class=\"fl-inline\">h^2/(2s)</span>.</p><p><b>Diagnostic note.</b> Quadratic phase distinguishes finite-distance Fresnel diffraction from a linear far-field phase ramp.</p>",
+  "why": "<p>A contribution originating a distance <span class=\"fl-inline\">h</span> from the axis travels the hypotenuse of a right triangle to the detector. Subtract the axial distance and rationalize.</p><span class=\"fl-display\">\\Delta r=\\sqrt{s^2+h^2}-s</span><span class=\"fl-display\">=\\frac{h^2}{\\sqrt{s^2+h^2}+s}\\simeq\\frac{h^2}{2s}.</span><p>The approximation requires <span class=\"fl-inline\">|h|\\ll s</span>. Multiplying by <span class=\"fl-inline\">2\\pi/\\lambda</span> gives the quadratic propagation phase <span class=\"fl-inline\">\\pi h^2/(\\lambda s)</span>.</p>",
   "other": {
    "A": "<p>It has area units, not length.</p>",
-   "B": "<p>It is dimensionless.</p>",
-   "D": "<p>It diverges as <i>h→0</i>, opposite the geometry.</p>"
+   "B": "<p>The ratio <span class=\"fl-inline\">h/s</span> is a small angle scale with no length units. The requested difference must have units of distance.</p>",
+   "D": "<p>This expression grows without bound when <span class=\"fl-inline\">h</span> approaches zero. The paths actually become identical on the axis.</p>"
   }
  },
  "MCQ-37": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Each endpoint represents an accumulated Fresnel integral, and the chord gives complex amplitude over selected limits.</p><p><b>Diagnostic note.</b> Squared chord length, not the spiral coordinate itself, yields relative intensity.</p>",
+  "why": "<p>Use a dimensionless transverse coordinate <span class=\"fl-inline\">u</span> so the quadratic phase is <span class=\"fl-inline\">\\pi u^2/2</span>. The Cornu spiral plots the real and imaginary parts of the running integral</p><span class=\"fl-display\">F(u)=\\int_0^u e^{i\\pi v^2/2}\\,dv.</span><p>An opening between <span class=\"fl-inline\">u_1</span> and <span class=\"fl-inline\">u_2</span> gives an amplitude proportional to the directed chord <span class=\"fl-inline\">F(u_2)-F(u_1)</span>. Squaring the chord length gives the corresponding intensity factor.</p>",
   "other": {
    "A": "<p>The spiral lives in amplitude space, not physical space.</p>",
    "C": "<p>Real screen edges need not be spiral shaped.</p>",
-   "D": "<p>It is not a spectrum relation.</p>"
+   "D": "<p>The two axes are accumulated cosine and sine contributions. Neither axis is the optical frequency.</p>"
   }
  },
  "MCQ-38": {
@@ -382,7 +382,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-39": {
   "answer": "A",
   "page": 15,
-  "why": "<p>A full aperture may contain out-of-phase contributions; blocking some can increase the remaining resultant locally.</p><p><b>Diagnostic note.</b> Local overshoot is compatible with reduced total transmitted power.</p>",
+  "why": "<p>At a detector near a straight edge, the field is a sum of contributions with different propagation phases. Suppose the field from the region left open has amplitude <span class=\"fl-inline\">1.1</span> and the part about to be covered contributes <span class=\"fl-inline\">-0.1</span> in the same units.</p><span class=\"fl-display\">I_{\\rm before}\\propto|1.1-0.1|^2=1,</span><span class=\"fl-display\">I_{\\rm after}\\propto|1.1|^2=1.21.</span><p>This example illustrates how removing an opposing contribution can increase the intensity at a point. Actual edge fringes follow from the Fresnel integral over the region left open.</p>",
   "other": {
    "B": "<p>Passive diffraction redistributes energy and does not create it.</p>",
    "C": "<p>Vacuum propagation speed is unchanged beside the edge.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-40": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Small <i>a<sup>2</sup>/(λ s)</i> means quadratic phase across the aperture is small enough for far-field treatment.</p><p><b>Diagnostic note.</b> Source distance and lenses can modify the exact regime test, so the number is a guide with stated geometry.</p>",
+  "why": "<p>For a plane incident wave and an aperture extending a distance <span class=\"fl-inline\">a</span> from its center, the excess path at the rim is approximately <span class=\"fl-inline\">a^2/(2s)</span>. Its phase relative to the center is</p><span class=\"fl-display\">\\Delta\\phi\\simeq\\frac{2\\pi}{\\lambda}\\frac{a^2}{2s}=\\pi N_F.</span><p>When <span class=\"fl-inline\">N_F\\ll1</span> the quadratic phase is small. The angular phase variation is still present and produces the far-field diffraction pattern. A nearby source or a lens can change this phase estimate.</p>",
   "other": {
    "A": "<p>Large, not small, Fresnel number signals strong near-field structure for this simple comparison.</p>",
    "C": "<p>Fraunhofer diffraction is still wave behavior, not the elimination of diffraction.</p>",
@@ -402,11 +402,11 @@ Feynman.add('1-30', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Ideal complementary aperture and obstacle fields add to the unobstructed field, relating their patterns.</p><p><b>Diagnostic note.</b> Babinet's principle helps explain why a disk and matching hole share related nonforward diffraction.</p>",
+  "why": "<p>Let two ideal complementary screens have transmission functions <span class=\"fl-inline\">t</span> and <span class=\"fl-inline\">1-t</span>. Their sum is unity, so linear scalar propagation gives</p><span class=\"fl-display\">E_{\\rm opening}+E_{\\rm obstacle}=E_{\\rm free}.</span><p>Away from the direct beam in the far field, the unobstructed contribution is negligible. The two diffracted amplitudes there are opposite and give equal intensities. This explains the related patterns of a circular hole and a disk of matching size.</p>",
   "other": {
-   "A": "<p>That is order overlap, not complementarity.</p>",
+   "A": "<p>Coincident grating orders compare different combinations of wavelength and order. Complementary screens exchange the open and covered areas at the same wavelength.</p>",
    "C": "<p>Phase and group velocity involve dispersion.</p>",
-   "D": "<p>Detector incoherence is unrelated.</p>"
+   "D": "<p>The relation follows from linear propagation of fields through complementary apertures. It does not require any particular pair of detectors.</p>"
   }
  },
  "MCQ-42": {

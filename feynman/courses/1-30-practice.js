@@ -413,7 +413,7 @@ Feynman.add('1-30', 'practice', {
    "page": 10,
    "prompt": "<p>Effective sources placed across an aperture in scalar diffraction are</p>",
    "choices": [
-    "an equivalent boundary representation, not literal charges floating in the opening.",
+    "A representation of the wave field over the opening",
     "actual atoms created by removing the screen.",
     "incoherent by definition.",
     "restricted to radio wavelengths."
@@ -423,12 +423,12 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>For detector distance <i>s</i> and small transverse coordinate <i>h</i>, the Fresnel path excess is approximately</p>",
+   "prompt": "<p>For axial detector distance <span class=\"fl-inline\">s&gt;0</span> and transverse offset <span class=\"fl-inline\">|h|\\ll s</span>, what is the leading excess path length over the axial route?</p>",
    "choices": [
-    "<i>hs</i>",
-    "<i>h/s</i>",
-    "<i>h<sup>2</sup>/(2s)</i>",
-    "<i>2s<sup>2</sup>/h</i>"
+    "<span class=\"fl-inline\">hs</span>",
+    "<span class=\"fl-inline\">h/s</span>",
+    "<span class=\"fl-inline\">h^2/(2s)</span>",
+    "<span class=\"fl-inline\">2s^2/h</span>"
    ],
    "section": "6"
   },
@@ -471,12 +471,12 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>The Fresnel number <i>N<sub>F</sub>=a<sup>2</sup>/(λ s)</i> is much smaller than one. This generally favors</p>",
+   "prompt": "<p>A plane wave illuminates an aperture of half-width <span class=\"fl-inline\">a</span> with observation distance <span class=\"fl-inline\">s</span>. If the Fresnel number <span class=\"fl-inline\">N_F=a^2/(\\lambda s)</span> is much smaller than one, which approximation is generally favored?</p>",
    "choices": [
-    "a strongly near-field-only description.",
-    "the Fraunhofer approximation.",
-    "geometric optics with no wave effects at any scale.",
-    "total internal reflection."
+    "A strongly near-field description only",
+    "The Fraunhofer approximation",
+    "Geometric optics with no wave effects at any scale",
+    "Total internal reflection"
    ],
    "section": "6"
   },
