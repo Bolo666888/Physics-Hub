@@ -225,7 +225,7 @@ Feynman.add('2-22', 'answers', {
   "why": "<p>If <span class=\"fl-inline\">n=N_p/N_s</span>, the primary voltage is <span class=\"fl-inline\">n</span> times the secondary voltage. For currents directed into the primary and out of the secondary, <span class=\"fl-inline\">I_p=I_s/n</span>. Dividing gives <span class=\"fl-inline\">Z_{\\rm in}=n^2 Z_L</span>.</p>",
   "other": {
    "A": "<p>This counts the voltage transformation alone. The inverse current transformation supplies a second factor of the turns ratio.</p>",
-   "B": "<p>Exchanging the input and output reverses the turns ratio. The definition of the observed port therefore matters.</p>",
+   "B": "<p>The factor <span class=\"fl-inline\">1/n^2</span> converts a primary load to the impedance seen at the secondary. Here the load is on the secondary.</p>",
    "D": "<p>With a two-to-one primary-to-secondary ratio the same load appears four times larger at the primary.</p>"
   }
  },
@@ -305,7 +305,7 @@ Feynman.add('2-22', 'answers', {
   "why": "<p>In the open-load limit the current tends to zero. The internal voltage drop <span class=\"fl-inline\">IZ_s</span> disappears, leaving the full open-circuit voltage across the terminals.</p>",
   "other": {
    "B": "<p>Vanishing current makes the drop across the internal impedance vanish. The voltage across the open port can still be finite.</p>",
-   "C": "<p>A half-voltage divider results from equal finite source and load impedances. Here their magnitude ratio tends to zero for source over load.</p>",
+   "C": "<p>A half-voltage divider results from equal finite source and load impedances. Here <span class=\"fl-inline\">|Z_s/Z_L|</span> tends to zero.</p>",
    "D": "<p>The current decreases as the impedance grows. Their product tends to the finite source voltage.</p>"
   }
  },
