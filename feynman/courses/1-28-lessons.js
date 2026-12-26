@@ -150,7 +150,7 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Dipole intensity and total power"
    },
    {
-    "body": "<p>For the dipole in Worked Example 8,</p><span class=\"fl-display\">\\langle P\\rangle=\\frac{(2.00\\times10^{-8})^2(2\\pi\\times10^7)^4}{12\\pi(8.854\\times10^{-12})(2.998\\times10^8)^3}=0.693\\ \\mathrm W</span><p>The equatorial intensity at <i>100 m</i> is</p><span class=\"fl-display\">\\langle S\\rangle_{\\mathrm{eq}}=\\frac12\\epsilon _0cE_0^2=8.28\\times10^{-6}\\ \\mathrm{W\\,m^{-2}}</span><p>An isotropic source of the same total power would have <i>P/(4π r<sup>2</sup>)=5.52×10<sup>−6</sup> W m<sup>−2</sup></i>. The dipole equatorial value is <i>1.50</i> times the isotropic average, consistent with the ideal short-dipole directivity.</p>",
+    "body": "<p>For the sinusoidal short dipole of Worked Example 8, <span class=\"fl-inline\">p_0=2.00\\times10^{-8}\\ \\mathrm{C\\,m}</span> and <span class=\"fl-inline\">f=10.0\\ \\mathrm{MHz}</span>. The equatorial radiation field is proportional to <span class=\"fl-inline\">\\ddot p</span>. Squaring and averaging replaces <span class=\"fl-inline\">\\ddot p^{\\,2}</span> by <span class=\"fl-inline\">p_0^2\\omega^4/2</span>. Integrating the <span class=\"fl-inline\">\\sin^2\\theta</span> pattern as in Worked Example 7 therefore gives</p><span class=\"fl-display\">\\langle P\\rangle=\\frac{(2.00\\times10^{-8})^2(2\\pi\\times10^7)^4}{12\\pi(8.854\\times10^{-12})(2.998\\times10^8)^3}=0.693\\ \\mathrm W</span><p>At <span class=\"fl-inline\">100\\ \\mathrm m</span>, using the previously rounded equatorial field amplitude <span class=\"fl-inline\">0.0790\\ \\mathrm{V/m}</span> gives</p><span class=\"fl-display\">\\langle S\\rangle_{\\mathrm{eq}}=\\frac12\\epsilon _0cE_0^2=8.28\\times10^{-6}\\ \\mathrm{W\\,m^{-2}}</span><p>Keeping the field unrounded gives <span class=\"fl-inline\">8.27\\times10^{-6}\\ \\mathrm{W/m^2}</span>. A direct check uses the total power. Since <span class=\"fl-inline\">\\int\\sin^2\\theta\\,d\\Omega=8\\pi/3</span>,</p><span class=\"fl-display\">\\langle S\\rangle_{\\rm eq}=\\frac{3\\langle P\\rangle}{8\\pi r^2}.</span><p>This is <span class=\"fl-inline\">1.50</span> times the spherical average <span class=\"fl-inline\">\\langle P\\rangle/(4\\pi r^2)\\approx5.52\\times10^{-6}\\ \\mathrm{W/m^2}</span>. The ratio comes entirely from the angular distribution.</p>",
     "heading": "Worked Example 10 - Total dipole power",
     "kind": "example"
    },
@@ -163,6 +163,12 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Charges along the source must accelerate with nearly the same phase for the simple dipole-moment model. If source length is a significant fraction of wavelength, phase and current vary along it and the radiation pattern changes.</p>"
+   },
+   {
+    "heading": "Self-check · Power inside an axial cone",
+    "kind": "check",
+    "body": "<p>A detector covers the full azimuth and polar angles from <span class=\"fl-inline\">0</span> to <span class=\"fl-inline\">60^\\circ</span> measured from one end of a short dipole. Does it intercept one quarter of the power, as the same cone would for an isotropic source?</p>",
+    "answer": "<p>Weight the solid-angle element by <span class=\"fl-inline\">\\sin^2\\theta</span>. Put <span class=\"fl-inline\">u=\\cos\\theta</span>, so the numerator covers <span class=\"fl-inline\">1/2\\le u\\le1</span> and the denominator covers the whole sphere.</p><span class=\"fl-display\">\\frac{P_{\\rm cone}}{P}=\\frac{\\int_{1/2}^1(1-u^2)\\,du}{\\int_{-1}^1(1-u^2)\\,du}=\\frac5{32}.</span><p>The cone collects about <span class=\"fl-inline\">15.6\\%</span>, less than a quarter because it contains the axial null.</p>"
    }
   ]
  },
@@ -176,7 +182,7 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Add fields first, then calculate intensity"
    },
    {
-    "body": "<p>Each source alone produces intensity <i>I<sub>0</sub>=2.00 mW m<sup>−2</sup></i> at a detector with matching polarization. Together:</p><ul><li>in phase, <i>I=4I<sub>0</sub>=8.00 mW m<sup>−2</sup></i>;</li><li><i>90°</i> apart, <i>I=2I<sub>0</sub>=4.00 mW m<sup>−2</sup></i>;</li><li><i>180°</i> apart, <i>I=0</i>.</li></ul><p>The in-phase result is not <i>2I<sub>0</sub></i> because equal electric-field amplitudes add before squaring. The <i>90°</i> case has a vanishing time-average cross-term even though the fields remain mutually coherent. Integrating the complete radiation pattern, including how the paired sources exchange power with their common drive, resolves any apparent total-power paradox.</p>",
+    "body": "<p>Each of two coherent sources alone produces intensity <span class=\"fl-inline\">I_0=2.00\\ \\mathrm{mW/m^2}</span> at a detector. Take the waves to arrive with the same propagation direction and polarization. Express their fields as phasors of equal magnitude with relative phase <span class=\"fl-inline\">\\delta</span>. Squaring their sum gives</p><span class=\"fl-display\">I=I_0|1+e^{i\\delta}|^2=2I_0(1+\\cos\\delta).</span><p>At <span class=\"fl-inline\">\\delta=0</span>, the field doubles and the intensity is <span class=\"fl-inline\">8.00\\ \\mathrm{mW/m^2}</span>. At <span class=\"fl-inline\">90^\\circ</span> the cross term vanishes and <span class=\"fl-inline\">I=4.00\\ \\mathrm{mW/m^2}</span>. At <span class=\"fl-inline\">180^\\circ</span> the fields cancel and <span class=\"fl-inline\">I=0</span>.</p><p>The middle result does not establish incoherence. A fixed quarter-cycle phase difference also makes the average cross term zero. To infer total emitted power one must integrate over the full radiation pattern and account for the power supplied to the coupled sources.</p>",
     "heading": "Worked Example 11 - Equal-source interference",
     "kind": "example"
    },
@@ -185,7 +191,7 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Source phase plus propagation phase"
    },
    {
-    "body": "<p>Two co-located, parallel sources radiate at <i>f=300 MHz</i> with equal amplitudes toward a distant broadside detector. Their free-space wavelength is approximately</p><span class=\"fl-display\">\\lambda =\\frac cf=\\frac{2.998\\times10^8}{3.00\\times10^8}=0.999\\ \\mathrm m</span><p>To make the source currents <i>180°</i> out of phase using a cable with propagation speed <i>v<sub>p</sub>=2.00×10<sup>8</sup> m s<sup>−1</sup></i>, the extra cable delay must be half a period:</p><span class=\"fl-display\">\\Delta t=\\frac1{2f}=1.667\\ \\mathrm{ns}</span><p>The required extra cable length is</p><span class=\"fl-display\">\\Delta\\ell=v_p\\Delta t=0.333\\ \\mathrm m</span><p>Using half the free-space wavelength would be wrong because phase travels more slowly in the cable. Any additional odd half guided wavelength also produces the same source phase reversal.</p>",
+    "body": "<p>Two parallel radiators at <span class=\"fl-inline\">300\\ \\mathrm{MHz}</span> have equal free-space path lengths to a broadside detector and produce equal field amplitudes there. Their free-space wavelength is</p><span class=\"fl-display\">\\lambda =\\frac cf=\\frac{2.998\\times10^8}{3.00\\times10^8}=0.999\\ \\mathrm m</span><p>Assume the feeds start in phase and ignore reflections and loss. With equal propagation distances outside the cables, cancellation requires a relative feed phase of <span class=\"fl-inline\">\\pi</span> modulo <span class=\"fl-inline\">2\\pi</span>. The shortest added delay is</p><span class=\"fl-display\">\\Delta t=\\frac1{2f}=1.667\\ \\mathrm{ns}</span><p>The phase speed in the cable is <span class=\"fl-inline\">v_p=2.00\\times10^8\\ \\mathrm{m/s}</span>, so the shortest extra cable length is</p><span class=\"fl-display\">\\Delta\\ell=v_p\\Delta t=0.333\\ \\mathrm m</span><p>The total extra length must be an odd multiple of the <b>guided</b> half-wavelength. Starting from this solution, add any whole guided wavelength to keep cancellation. Adding just one further half-wavelength restores constructive interference.</p>",
     "heading": "Worked Example 12 - Cable delay for cancellation",
     "kind": "example"
    },
@@ -245,6 +251,12 @@ Feynman.add('1-28', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. Their vectors are perpendicular and cannot be equal opposites. They can form linear, elliptical, or circular polarization depending on phase.</p>"
+   },
+   {
+    "heading": "Self-check · A cable cut for the wrong medium",
+    "kind": "check",
+    "body": "<p>A technician adds <span class=\"fl-inline\">0.500\\ \\mathrm m</span> of the same cable at <span class=\"fl-inline\">300\\ \\mathrm{MHz}</span>, using half of the approximate wavelength in air. What intensity results at the equal-path detector if each radiator alone gives <span class=\"fl-inline\">I_0</span>?</p>",
+    "answer": "<p>The delay is <span class=\"fl-inline\">0.500/(2.00\\times10^8)=2.50\\ \\mathrm{ns}</span>, or <span class=\"fl-inline\">0.750</span> cycle. The relative phase is <span class=\"fl-inline\">3\\pi/2</span> in magnitude. Its cosine is zero, so <span class=\"fl-inline\">I=2I_0</span>. The two fields are in quadrature and the intended null is lost.</p>"
    }
   ]
  },
