@@ -164,9 +164,9 @@ Feynman.add('1-49', 'answers', {
   "page": 7,
   "why": "<p>The lowest fixed-end mode fits half a wavelength into the string. Doubling the length therefore doubles its wavelength. At unchanged wave speed,</p><span class=\"fl-display\">f'_1=\\frac{c}{2(2L)}=\\frac{f_1}{2}.</span><p>The period becomes twice as long because a round trip covers twice the distance.</p>",
   "other": {
-   "A": "<p>This reverses the length dependence.</p>",
-   "C": "<p>No squared length appears.</p>",
-   "D": "<p>The boundary spacing selects wavelength.</p>"
+   "A": "<p>A doubled frequency would require a shorter round trip. The longer string increases the travel time at fixed wave speed.</p>",
+   "C": "<p>A fourfold increase would require the wavelength to shrink to one quarter. The new fundamental spans twice the original wavelength.</p>",
+   "D": "<p>At fixed speed a round trip along twice the length takes twice as long. The period cannot stay fixed.</p>"
   }
  },
  "MCQ-18": {
@@ -325,7 +325,7 @@ Feynman.add('1-49', 'answers', {
   "why": "<p>Suppose <span class=\"fl-inline\">X_1</span> and <span class=\"fl-inline\">X_2</span> satisfy the same linear homogeneous boundary conditions and <span class=\"fl-inline\">\\nabla^2X_j=-k^2X_j</span>. For <span class=\"fl-inline\">X=aX_1+bX_2</span>,</p><span class=\"fl-display\">\\nabla^2X=-k^2(aX_1+bX_2)=-k^2X.</span><p>The same <span class=\"fl-inline\">k</span> and frequency apply to the combined shape. Its nodal pattern can be different from either original pattern.</p>",
   "other": {
    "A": "<p>Both components accumulate the same phase rate.</p>",
-   "C": "<p>Superposition remains valid.</p>",
+   "C": "<p>Both the wave equation and the fixed-edge conditions are linear and homogeneous. Their residuals remain zero when the two shapes are added.</p>",
    "D": "<p>Two independent mode shapes can sum to the zero field only when both coefficients vanish. The question excludes that case.</p>"
   }
  },
@@ -375,7 +375,7 @@ Feynman.add('1-49', 'answers', {
   "why": "<p>The symmetric frequency is always <span class=\"fl-inline\">\\omega_0</span>. For the antisymmetric motion take the limit</p><span class=\"fl-display\">\\lim_{k\\to0}\\sqrt{\\omega_0^2+2k/m}=\\omega_0.</span><p>Both independent oscillations then share the same frequency. With no coupling a displacement of just one bob can persist as a single-frequency motion.</p>",
   "other": {
    "A": "<p>Removing a spring cannot create infinite stiffness.</p>",
-   "C": "<p>Gravity remains.</p>",
+   "C": "<p>Removing the coupling leaves each bob's gravitational restoring force. The individual pendulums still oscillate at <span class=\"fl-inline\">\\omega_0</span>.</p>",
    "D": "<p>For weak coupling the splitting is approximately <span class=\"fl-inline\">k/(m\\omega_0)</span> and tends to zero with <span class=\"fl-inline\">k</span>.</p>"
   }
  },

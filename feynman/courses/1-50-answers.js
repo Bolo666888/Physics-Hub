@@ -44,9 +44,9 @@ Feynman.add('1-50', 'answers', {
   "page": 5,
   "why": "<p>With fixed wave speed, the round-trip time is proportional to the length. Halving the length halves that time, giving</p><span class=\"fl-display\">\\frac{f'_1}{f_1}=\\frac{c/[2(L/2)]}{c/(2L)}=2.</span><p>A fundamental at <span class=\"fl-inline\">220\\,\\mathrm{Hz}</span> would rise to <span class=\"fl-inline\">440\\,\\mathrm{Hz}</span> under this change.</p>",
   "other": {
-   "B": "<p>This reverses the length dependence.</p>",
-   "C": "<p>No squared length appears.</p>",
-   "D": "<p>The endpoints select the wavelength.</p>"
+   "B": "<p>To halve the frequency at constant speed one would have to double the vibrating length. The string here is shortened.</p>",
+   "C": "<p>The period is a single round-trip distance divided by speed. Halving that distance doubles the frequency. A fourfold increase would require two successive halvings.</p>",
+   "D": "<p>The fundamental must still fit half a wavelength between the endpoints. Bringing them closer reduces that wavelength.</p>"
   }
  },
  "MCQ-06": {
