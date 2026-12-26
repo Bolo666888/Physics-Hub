@@ -162,7 +162,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 8,
-  "why": "<p>For the same small angular displacement, vertical motions are proportional to lever arms. Balance gives <i>(240)(0.300)=F(0.900)</i>, so <i>F=80.0 N</i>.</p><p><b>Diagnostic note.</b> Virtual work and torque balance give the same result for this ideal lever. The smaller force moves through three times the distance, so both sides exchange equal energy during a small displacement.</p>",
+  "why": "<p>Give the bar a small counterclockwise rotation <span class=\"fl-inline\">\\delta\\theta</span>. The left end moves down while the right end moves up. For the two downward forces, the corresponding virtual works have opposite signs.</p><span class=\"fl-display\">(240)(0.300)\\delta\\theta-F(0.900)\\delta\\theta=0</span><span class=\"fl-display\">F=240\\,\\mathrm N\\frac{0.300}{0.900}=80.0\\,\\mathrm N.</span><p>Each side exerts a torque of magnitude <span class=\"fl-inline\">72.0\\,\\mathrm{N\\,m}</span>. The smaller force moves three times as far.</p>",
   "other": {
    "B": "<p><i>160 N</i> does not make either the virtual works or the moments equal.</p>",
    "C": "<p>Equal forces would balance only at equal perpendicular lever arms; here the second arm is three times longer.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-18": {
   "answer": "C",
   "page": 8,
-  "why": "<p>Ideal balance requires <i>350(0.0020)=F(0.0050)</i>, giving <i>F=140 N</i>. The opposite displacement directions make their virtual works opposite in sign.</p><p><b>Diagnostic note.</b> The load that moves farther must be smaller. Using actual virtual displacements automatically incorporates the bar geometry and avoids confusing force equality with equilibrium.</p>",
+  "why": "<p>The first load moves in the direction of its weight and supplies positive virtual work. The other rises against its weight. Their signed work sum must vanish, so the magnitudes match.</p><span class=\"fl-display\">(350\\,\\mathrm N)(0.0020\\,\\mathrm m)=F(0.0050\\,\\mathrm m)</span><span class=\"fl-display\">F=\\frac{0.70\\,\\mathrm J}{0.0050\\,\\mathrm m}=140\\,\\mathrm N.</span><p>The second point travels <span class=\"fl-inline\">2.5</span> times as far and can therefore balance the first with <span class=\"fl-inline\">1/2.5</span> as much force.</p>",
   "other": {
    "A": "<p>A <i>1400 N</i> second load would do ten times the opposing virtual work and cannot represent equilibrium.</p>",
    "B": "<p><i>875 N</i> arises from multiplying by the displacement ratio instead of requiring signed work to cancel.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-19": {
   "answer": "C",
   "page": 9,
-  "why": "<p><i>F<sub>in</sub>d<sub>in</sub>=F<sub>out</sub>d<sub>out</sub></i>, and <i>d<sub>in</sub>/d<sub>out</sub>=5</i>, so <i>F<sub>out</sub>/F<sub>in</sub>=5</i>.</p><p><b>Diagnostic note.</b> Ideal mechanical advantage is paid for by distance: applying one fifth the output force over five times the distance gives equal work. No ideal machine multiplies energy.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">d</span> be the distance traveled by the load. The applied force acts through <span class=\"fl-inline\">5d</span>. Equating the magnitudes of the input and output work gives</p><span class=\"fl-display\">F_{\\rm in}(5d)=F_{\\rm out}d</span><span class=\"fl-display\">\\frac{F_{\\rm out}}{F_{\\rm in}}=5.</span><p>The force gain is exactly offset by the shorter output travel, leaving the work unchanged.</p>",
   "other": {
    "A": "<p>Squaring the distance ratio has no basis in ideal work balance and predicts a force increase on the wrong side.</p>",
    "B": "<p>One fifth is the ratio of output distance to input distance, not the output-to-input force ratio.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-20": {
   "answer": "B",
   "page": 9,
-  "why": "<p>A force characterizes an interaction; when its point of application moves, its component along displacement contributes work and can transfer energy.</p><p><b>Diagnostic note.</b> A lever or ramp makes the distinction vivid. It changes the force-distance combination while preserving ideal work, so force alone is neither energy nor a measure of the total transfer.</p>",
+  "why": "<p>Force is a vector and work is a scalar. For a constant force, only its component along the displacement contributes to the transfer.</p><span class=\"fl-display\">W=\\mathbf F\\cdot\\Delta\\mathbf r=F\\Delta r\\cos\\theta.</span><p>A force can be large yet do no work if its application point stays still. An ideal ramp lets a smaller force do the same lifting work by acting over a longer distance.</p>",
   "other": {
    "A": "<p>Force is a vector measured in newtons, while energy is a scalar measured in joules.</p>",
    "C": "<p>The same energy transfer can involve a small force over a long distance or a large force over a short distance.</p>",
@@ -202,7 +202,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-21": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Kinetic energy is a scalar within any chosen frame, but different uniformly moving observers can assign different values to the same object.</p><p><b>Diagnostic note.</b> Frame dependence does not undermine conservation. Each inertial observer must use one consistent frame for every object and transfer in a complete ledger; their totals then evolve according to that frame's equations.</p>",
+  "why": "<p>Rotating the spatial axes leaves the dot product in <span class=\"fl-inline\">K=m\\mathbf v\\cdot\\mathbf v/2</span> unchanged. Changing to an observer moving at velocity <span class=\"fl-inline\">\\mathbf U</span> changes the measured velocity itself.</p><span class=\"fl-display\">K'=\\tfrac12 m|\\mathbf v-\\mathbf U|^2.</span><p>An observer traveling with the object measures zero kinetic energy at that instant. Each inertial observer can still check conservation by using one frame throughout the calculation.</p>",
   "other": {
    "A": "<p>Velocity and momentum are vectors, but <i>K=½mv<sup>2</sup></i> uses the squared speed and has no direction.</p>",
    "B": "<p>A change of inertial frame changes the measured velocity and therefore generally changes kinetic energy.</p>",
@@ -212,7 +212,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-22": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Conservation gives <i>mgh=½mv<sup>2</sup></i>, so <i>v=√(2gh)=√(2(9.80)(0.800))=3.96 m s<sup>−1</sup></i>.</p><p><b>Diagnostic note.</b> The bob's mass cancels, so ideal speed depends only on vertical drop. A result near <i>4 m s<sup>−1</sup></i> is consistent with falling through somewhat less than one metre.</p>",
+  "why": "<p>The string tension is perpendicular to the bob's motion and does no work. The decrease in gravitational energy becomes kinetic energy. Starting from rest gives</p><span class=\"fl-display\">mgh=\\tfrac12mv^2</span><span class=\"fl-display\">v=\\sqrt{2gh}=\\sqrt{2(9.80)(0.800)}\\,\\mathrm{m/s}</span><span class=\"fl-display\">\\simeq3.96\\,\\mathrm{m/s}.</span><p>The mass cancels. Only the vertical drop enters, even though the bob travels along an arc.</p>",
   "other": {
    "B": "<p><i>7.84</i> is <i>gh</i> numerically and has units of speed squared, not speed.</p>",
    "C": "<p>This is roughly half the correct speed, often produced by dividing by two after taking the square root.</p>",
@@ -222,7 +222,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 10,
-  "why": "<p><i>K=½(4.00 kg)(3.00 m s<sup>−1</sup>)<sup>2</sup>=18.0 J</i>.</p><p><b>Diagnostic note.</b> Retaining units during the square gives <i>kg m<sup>2</sup> s<sup>−2</sup></i>, confirming joules. The value also doubles if mass doubles and quadruples if speed doubles.</p>",
+  "why": "<p>Square the speed before multiplying by half the mass. For the cart this gives</p><span class=\"fl-display\">K=\\tfrac12mv^2</span><span class=\"fl-display\">=\\tfrac12(4.00\\,\\mathrm{kg})(3.00\\,\\mathrm{m/s})^2</span><span class=\"fl-display\">=18.0\\,\\mathrm J.</span><p>The squared velocity supplies the two powers of length and inverse time in a joule. Doubling only the mass doubles <span class=\"fl-inline\">K</span>, while doubling only the speed quadruples it.</p>",
   "other": {
    "A": "<p><i>6.00 J</i> resembles <i>½mv</i>, which omits one factor of speed and is dimensionally not energy.</p>",
    "C": "<p><i>24.0 J</i> follows from an unrelated product and does not implement the square-of-speed dependence.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-24": {
   "answer": "C",
   "page": 10,
-  "why": "<p><i>K<sub>f</sub>/K<sub>i</sub>=(3v)<sup>2</sup>/v<sup>2</sup>=9</i> for unchanged mass, so the kinetic energy becomes nine times as large.</p><p><b>Diagnostic note.</b> Scaling ratios avoid unnecessary substitution. The quadratic law explains why modest speed increases demand much larger energy inputs and, under constant resistance, much longer stopping distances.</p>",
+  "why": "<p>Form the ratio of final to initial kinetic energy. The common mass and factor of one half cancel.</p><span class=\"fl-display\">\\frac{K_f}{K_i}=\\frac{(3v)^2}{v^2}=9.</span><p>The increase is eight times the initial energy, since one initial share was already present. A constant opposing force would need nine times the distance to remove all the final kinetic energy.</p>",
   "other": {
    "A": "<p>A factor of three would follow from a linear speed dependence, but kinetic energy contains <i>v<sup>2</sup></i>.</p>",
    "B": "<p>Six multiplies the speed factor by the numerical denominator two rather than comparing the same formula before and after.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-04', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Constant resistance gives <i>Fd=½mv<sup>2</sup></i>. Doubling speed makes the initial kinetic energy and therefore <i>d</i> four times larger.</p><p><b>Diagnostic note.</b> This ideal scaling holds only when mass and resisting force are unchanged. Real braking may involve speed-dependent drag, tire limits, reaction distance, or thermal fade, all of which require additional modeling.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">F&gt;0</span> be the magnitude of the force opposing motion. Its work over stopping distance <span class=\"fl-inline\">d</span> is negative and cancels the initial kinetic energy.</p><span class=\"fl-display\">-Fd=0-\\tfrac12mv^2,\\qquad d=\\frac{mv^2}{2F}.</span><p>At unchanged <span class=\"fl-inline\">m</span> and <span class=\"fl-inline\">F</span>, replacing <span class=\"fl-inline\">v</span> by <span class=\"fl-inline\">2v</span> gives <span class=\"fl-inline\">4d</span>. This describes the modeled braking interval only. Any distance traveled before the force acts is a separate contribution.</p>",
   "other": {
    "A": "<p>A faster vehicle begins with more, not less, kinetic energy under the same mass and therefore cannot stop in half the distance at the same resisting force.</p>",
    "B": "<p>Doubling distance would match a linear speed dependence, not the <i>v<sup>2</sup></i> kinetic-energy law.</p>",

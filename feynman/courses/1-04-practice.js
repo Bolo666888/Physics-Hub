@@ -195,7 +195,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>An ideal horizontal lever pivots at its center. A <i>240 N</i> force acts <i>0.300 m</i> to the left of the pivot. What downward force <i>0.900 m</i> to the right gives virtual-work balance?</p>",
+   "prompt": "<p>An ideal horizontal lever pivots about its center. A downward force of <span class=\"fl-inline\">240\\,\\mathrm N</span> acts <span class=\"fl-inline\">0.300\\,\\mathrm m</span> to the left of the pivot. Which downward force <span class=\"fl-inline\">0.900\\,\\mathrm m</span> to the right gives virtual-work balance?</p>",
    "choices": [
     "<i>80.0 N</i>",
     "<i>160 N</i>",
@@ -255,7 +255,7 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>A pendulum bob is released from rest <i>0.800 m</i> above its lowest point. Neglecting resistance, what speed does it have at the bottom?</p>",
+   "prompt": "<p>A pendulum bob on a taut string is released from rest <span class=\"fl-inline\">0.800\\,\\mathrm m</span> above its lowest point. Take <span class=\"fl-inline\">g=9.80\\,\\mathrm{m/s^2}</span> and neglect resistance. What speed does it have at the bottom?</p>",
    "choices": [
     "<i>3.96 m s<sup>−1</sup></i>",
     "<i>7.84 m s<sup>−1</sup></i>",
@@ -279,12 +279,12 @@ Feynman.add('1-04', 'practice', {
   {
    "id": "MCQ-24",
    "page": 9,
-   "prompt": "<p>The speed of an object is tripled while its mass is unchanged. Its kinetic energy becomes</p>",
+   "prompt": "<p>An object of fixed mass triples its nonzero speed in the Newtonian regime. How does its kinetic energy change?</p>",
    "choices": [
-    "three times as large.",
-    "six times as large.",
-    "nine times as large.",
-    "unchanged because direction is unchanged."
+    "It triples.",
+    "It increases to six times its original value.",
+    "It increases to nine times its original value.",
+    "It stays fixed if the direction stays fixed."
    ],
    "section": "3"
   },
