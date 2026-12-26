@@ -242,11 +242,11 @@ Feynman.add('1-16', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The four-momentum norm is <i>p<sup>μ</sup> p<sub>μ</sub>=(E/c)<sup>2</sup>-p<sup>2</sup>=m<sup>2</sup>c<sup>2</sup></i>, equivalent to the stated relation.</p><p><b>Diagnostic note.</b> Special cases follow immediately: at rest <i>E=mc<sup>2</sup></i>, and for <i>m=0</i>, <i>E=pc</i>.</p>",
+  "why": "<p>For a massive particle, substitute <span class=\"fl-inline\">E=\\gamma mc^2</span> and <span class=\"fl-inline\">p=\\gamma mv</span> in the squared four-momentum relation.</p><span class=\"fl-display\">E^2-p^2c^2=\\gamma^2m^2c^4(1-v^2/c^2)</span><span class=\"fl-display\">=m^2c^4.</span><p>Moving the momentum term to the right gives the required plus sign. At rest the positive-energy solution is <span class=\"fl-inline\">mc^2</span>. At high momentum its leading term is <span class=\"fl-inline\">pc</span>.</p>",
   "other": {
-   "A": "<p>The mass term has the wrong sign for the <i>(+,-,-,-)</i> convention.</p>",
-   "B": "<p>Energy is not generally the arithmetic sum <i>pc+mc<sup>2</sup></i>.</p>",
-   "C": "<p>The powers of <i>c</i> give inconsistent dimensions.</p>"
+   "A": "<p>At <span class=\"fl-inline\">p=0</span> this would make <span class=\"fl-inline\">E^2</span> negative. A massive particle has a real positive rest energy.</p>",
+   "B": "<p>Squaring the proposed sum produces an extra cross term <span class=\"fl-inline\">2pmc^3</span>. It vanishes at rest but is present at every positive momentum for <span class=\"fl-inline\">m&gt;0</span>.</p>",
+   "C": "<p>Energy squared has units of momentum squared times speed squared. This expression gives the first term two extra powers of speed and the second two too few.</p>"
   }
  },
  "MCQ-26": {
@@ -262,7 +262,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Setting <i>m=0</i> in <i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i> and taking positive energy gives <i>E=pc</i>.</p><p><b>Diagnostic note.</b> Zero invariant mass does not mean zero energy or momentum. It means the four-momentum norm is null.</p>",
+  "why": "<p>A photon has a nonzero four-momentum with zero squared norm. Substituting <span class=\"fl-inline\">m=0</span> and selecting positive energy gives</p><span class=\"fl-display\">E^2-p^2c^2=0,\\qquad E=pc.</span><p>For light of frequency <span class=\"fl-inline\">f</span>, the same relation gives <span class=\"fl-inline\">p=hf/c=h/\\lambda</span>. A photon can therefore transfer momentum even though its rest mass vanishes.</p>",
   "other": {
    "B": "<p>A photon has zero invariant mass, so nonzero <i>m</i> is inconsistent.</p>",
    "C": "<p>A photon with nonzero energy has momentum <i>p=E/c</i>.</p>",
@@ -292,20 +292,20 @@ Feynman.add('1-16', 'answers', {
  "MCQ-30": {
   "answer": "D",
   "page": 10,
-  "why": "<p>This is the invariant norm of total four-momentum after all energies and momentum vectors are added.</p><p><b>Diagnostic note.</b> Never calculate each constituent's invariant mass and then add as a substitute for forming the total four-vector.</p>",
+  "why": "<p>First add energies and add momenta as vectors in the same frame. Boost the resulting four-vector to the center-of-momentum frame of a massive system. There the total energy is <span class=\"fl-inline\">Mc^2</span> and spatial momentum vanishes, so invariance gives</p><span class=\"fl-display\">M^2c^4=E_{\\rm tot}^2-|\\mathbf P_{\\rm tot}|^2c^2.</span><p>For two photons of energy <span class=\"fl-inline\">\\epsilon</span> traveling in opposite directions, <span class=\"fl-inline\">M=2\\epsilon/c^2</span>. Each photon separately has zero mass.</p>",
   "other": {
    "A": "<p>Internal kinetic, binding, and field energies make system mass differ from the simple constituent-mass sum.</p>",
-   "B": "<p>Adding individual relativistic masses is frame-dependent and ignores vector momentum cancellation.</p>",
+   "B": "<p>Even for free massive constituents this sum gives the frame-dependent <span class=\"fl-inline\">E_{\\rm tot}/c^2</span>. It equals <span class=\"fl-inline\">M</span> only when the net momentum vanishes.</p>",
    "C": "<p>The powers of <i>c</i> are dimensionally inconsistent for the stated quantities.</p>"
   }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Equal opposite beam momenta make <b><i>P</i></b><i><sub>tot</sub>=0</i>, so <i>Mc<sup>2</sup>=E<sub>tot</sub></i>; little energy is tied up in bulk recoil.</p><p><b>Diagnostic note.</b> Fixed-target collisions must carry large forward momentum after impact, consuming energy that cannot become new rest mass in the center-of-momentum frame.</p>",
+  "why": "<p>Give each beam particle energy <span class=\"fl-inline\">E</span> and opposite momenta <span class=\"fl-inline\">\\mathbf p</span> and <span class=\"fl-inline\">-\\mathbf p</span>. The system already has zero net momentum in the laboratory.</p><span class=\"fl-display\">M^2c^4=(2E)^2-|\\mathbf p-\\mathbf p|^2c^2=4E^2.</span><p>The full <span class=\"fl-inline\">2E</span> is therefore center-of-momentum energy. In a fixed-target setup the system carries forward momentum, leaving less center-of-momentum energy for the same total laboratory energy.</p>",
   "other": {
    "A": "<p>Momentum is not rest energy, and a laboratory label does not create usable energy.</p>",
-   "C": "<p>The system mass includes beam kinetic energy and greatly exceeds the constituent-mass sum.</p>",
+   "C": "<p>The pair has mass <span class=\"fl-inline\">2E/c^2</span>. This exceeds twice the rest mass whenever the incoming particles have nonzero kinetic energy.</p>",
    "D": "<p>Total energy is conserved; its allocation among rest, kinetic, and internal forms changes.</p>"
   }
  },
@@ -332,17 +332,17 @@ Feynman.add('1-16', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Four-momentum conservation is impossible: the initial photon has zero norm, whereas the pair's total four-momentum is timelike with positive invariant mass.</p><p><b>Diagnostic note.</b> A nearby nucleus or another photon can supply recoil, allowing the total initial invariant mass to meet the pair-production requirement.</p>",
+  "why": "<p>A single photon has <span class=\"fl-inline\">E^2-p^2c^2=0</span> at every energy. In the center-of-momentum frame of an electron and a positron their total momentum is zero, but each energy is at least <span class=\"fl-inline\">m_ec^2</span>. Thus</p><span class=\"fl-display\">M_{\\rm pair}^2c^4\\ge(2m_ec^2)^2&gt;0.</span><p>Equal four-momenta must have equal squared norms. The mismatch rules out the isolated process. A second photon arriving from the opposite direction or a recoiling nucleus changes the four-momentum balance.</p>",
   "other": {
-   "A": "<p>A photon has energy <i>E=hν</i>.</p>",
+   "A": "<p>A photon can carry energy far above <span class=\"fl-inline\">2m_ec^2</span>. Increasing that energy also increases its momentum, keeping its squared norm zero.</p>",
    "B": "<p>An electron-positron pair has zero net charge, matching the photon.</p>",
-   "C": "<p>Electron invariant mass is frame-independent.</p>"
+   "C": "<p>Every frame assigns the same positive rest mass to the electron. Boosting cannot turn the pair's timelike total momentum into a null vector.</p>"
   }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 12,
-  "why": "<p>This Lorentz-invariant combination is the norm of the summed daughter four-momenta and therefore reconstructs the parent invariant mass.</p><p><b>Diagnostic note.</b> Experimental resonance searches build distributions of this invariant; a concentration near one value can reveal a short-lived parent.</p>",
+  "why": "<p>In a complete two-body decay, conservation identifies the parent's four-momentum with the sum of the daughters' four-momenta. Form the norm of that sum.</p><span class=\"fl-display\">M=\\frac{\\sqrt{E_{\\rm tot}^2-c^2|\\mathbf P_{\\rm tot}|^2}}{c^2}.</span><p>For a parent at rest, this reduces to <span class=\"fl-inline\">E_{\\rm tot}/c^2</span>. For a moving parent the momentum term removes the bulk motion. A peak in many such reconstructed masses can reveal a resonance.</p>",
   "other": {
    "A": "<p>Total energy divided by <i>c<sup>2</sup></i> equals the parent mass only in the reconstructed system's rest frame.</p>",
    "C": "<p>Momentum alone is frame-dependent and omits energy.</p>",
@@ -352,7 +352,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-36": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The four-vector equality <span class=\"fl-inline\">P^\\mu_{\\rm in}=P^\\mu_{\\rm out}</span> holds in every frame, while each component Lorentz-transforms.</p><p><b>Diagnostic note.</b> Ask two separate questions: \"Does it change during the process?\" and \"Does a different observer assign the same number?\"</p>",
+  "why": "<p>In one frame compare the total four-momentum before and after the reaction. Conservation gives <span class=\"fl-inline\">P^\\mu_{\\rm in}=P^\\mu_{\\rm out}</span>. Applying the same boost to both sides preserves the equality.</p><span class=\"fl-display\">\\Lambda P_{\\rm in}=\\Lambda P_{\\rm out}.</span><p>The new observer can obtain a different total energy from the original observer and still find it unchanged across the collision. The mass inferred from the total four-momentum is the same for both observers.</p>",
   "other": {
    "A": "<p>Energy is conserved for an isolated process but takes different values in different inertial frames.</p>",
    "B": "<p>Invariance concerns comparison under transformations, whereas conservation concerns change between states.</p>",

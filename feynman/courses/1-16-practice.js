@@ -291,12 +291,12 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>Which energy-momentum relation is correct for a particle of invariant mass <i>m</i>?</p>",
+   "prompt": "<p>Which relation holds for the total energy <span class=\"fl-inline\">E</span>, momentum magnitude <span class=\"fl-inline\">p</span> and positive invariant mass <span class=\"fl-inline\">m</span> of a free particle?</p>",
    "choices": [
-    "<i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>-m<sup>2</sup>c<sup>4</sup></i>",
-    "<i>E=pc+mc<sup>2</sup></i>",
-    "<i>E<sup>2</sup>=p<sup>2</sup>c<sup>4</sup>+m<sup>2</sup>c<sup>2</sup></i>",
-    "<i>E<sup>2</sup>=p<sup>2</sup>c<sup>2</sup>+m<sup>2</sup>c<sup>4</sup></i>"
+    "<span class=\"fl-inline\">E^2=p^2c^2-m^2c^4</span>",
+    "<span class=\"fl-inline\">E=pc+mc^2</span>",
+    "<span class=\"fl-inline\">E^2=p^2c^4+m^2c^2</span>",
+    "<span class=\"fl-inline\">E^2=p^2c^2+m^2c^4</span>"
    ],
    "section": "5"
   },
@@ -315,12 +315,12 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>For a photon in vacuum, which relation follows from zero invariant mass?</p>",
+   "prompt": "<p>For a photon in vacuum with momentum magnitude <span class=\"fl-inline\">p&gt;0</span>, which relation follows from zero invariant mass?</p>",
    "choices": [
-    "<i>E=pc</i>",
-    "<i>E=mc<sup>2</sup></i> with nonzero <i>m</i>",
-    "<i>p=0</i>",
-    "<i>E=p/c</i>"
+    "<span class=\"fl-inline\">E=pc</span>",
+    "<span class=\"fl-inline\">E=mc^2</span> with nonzero <span class=\"fl-inline\">m</span>",
+    "<span class=\"fl-inline\">p=0</span>",
+    "<span class=\"fl-inline\">E=p/c</span>"
    ],
    "section": "5"
   },
@@ -351,22 +351,22 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>Which formula gives the invariant mass <i>M</i> of a closed system?</p>",
+   "prompt": "<p>Which formula gives the invariant mass <span class=\"fl-inline\">M</span> of a closed system from its total energy and momentum in any inertial frame?</p>",
    "choices": [
-    "<i>Mc<sup>2</sup>=Σ<sub>i</sub> m<sub>i</sub>c<sup>2</sup></i>",
-    "<i>M=Σ<sub>i</sub>γ<sub>i</sub>m<sub>i</sub></i>",
-    "<i>M<sup>2</sup>c<sup>2</sup>=E<sup>2</sup>-P<sup>2</sup></i>",
-    "<i>M<sup>2</sup>c<sup>4</sup>=E<sub>tot</sub><sup>2</sup>-|</i><b><i>P</i></b><i><sub>tot</sub>|<sup>2</sup>c<sup>2</sup></i>"
+    "<span class=\"fl-inline\">Mc^2=\\sum_i m_i c^2</span>",
+    "<span class=\"fl-inline\">M=\\sum_i\\gamma_i m_i</span>",
+    "<span class=\"fl-inline\">M^2c^2=E_{\\rm tot}^2-|\\mathbf P_{\\rm tot}|^2</span>",
+    "<span class=\"fl-inline\">M^2c^4=E_{\\rm tot}^2-|\\mathbf P_{\\rm tot}|^2c^2</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Why are equal-energy head-on colliders efficient for creating new particles?</p>",
+   "prompt": "<p>Why are equal-energy head-on collisions between particles of the same mass efficient for creating new particles?</p>",
    "choices": [
     "Each beam's momentum increases the laboratory rest energy.",
-    "Opposite momenta cancel, so nearly all beam energy is center-of-momentum energy.",
+    "The equal and opposite momenta cancel, making the full beam-pair energy available in the center-of-momentum frame.",
     "Their invariant mass is simply the sum of constituent invariant masses.",
     "Relativistic kinetic energy is not conserved."
    ],
@@ -411,11 +411,11 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>Two detected particles have total energy <i>E<sub>tot</sub></i> and total momentum <b><i>P</i></b><i><sub>tot</sub></i>. Which observable reconstructs a possible parent resonance mass?</p>",
+   "prompt": "<p>Two detected particles are the only decay products of a possible parent resonance. From their summed energy <span class=\"fl-inline\">E_{\\rm tot}</span> and vector momentum <span class=\"fl-inline\">\\mathbf P_{\\rm tot}</span>, which observable reconstructs the parent mass in any inertial frame?</p>",
    "choices": [
-    "<i>E<sub>tot</sub>/c<sup>2</sup></i> in every frame",
-    "<i>√(E<sub>tot</sub><sup>2</sup>-|</i><b><i>P</i></b><i><sub>tot</sub>|<sup>2</sup>c<sup>2</sup>)/c<sup>2</sup></i>",
-    "<i>|</i><b><i>P</i></b><i><sub>tot</sub>|/c</i>",
+    "<span class=\"fl-inline\">E_{\\rm tot}/c^2</span>",
+    "<span class=\"fl-inline\">\\sqrt{E_{\\rm tot}^2-c^2|\\mathbf P_{\\rm tot}|^2}/c^2</span>",
+    "<span class=\"fl-inline\">|\\mathbf P_{\\rm tot}|/c</span>",
     "The arithmetic mean of the daughter masses"
    ],
    "section": "5"
