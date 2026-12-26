@@ -332,42 +332,82 @@ Feynman.add('2-38', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 20,
-  "why": "<p>By definition <span class=\"fl-inline\">K=-p/(\\Delta V/V)</span> for a small uniform pressure increase from zero. The minus sign makes <span class=\"fl-inline\">K</span> positive because positive pressure reduces volume. Shear modulus governs a change of shape at fixed volume.</p>"
+  "why": "<p>By definition <span class=\"fl-inline\">K=-p/(\\Delta V/V)</span> for a small uniform pressure increase from zero. The minus sign makes <span class=\"fl-inline\">K</span> positive because positive pressure reduces volume. Shear modulus governs a change of shape at fixed volume.</p>",
+  "other": {
+   "A": "<p>An axial test with free sides measures <span class=\"fl-inline\">Y</span>. Converting that result to the volume change under three equal normal stresses also requires the lateral response.</p>",
+   "B": "<p>Uniform compression preserves the shape of an isotropic material element. Two materials can have the same shear modulus but different compressibilities.</p>",
+   "C": "<p>Torsional stiffness depends on the length and polar moment of a member. A local pressure–volume law needs no shaft geometry.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "A",
   "page": 20,
-  "why": "<p>A longitudinal plane wave changes the separation of planes normal to its travel direction while leaving the in-plane distances unchanged. Its speed is <span class=\"fl-inline\">\\sqrt{(K+4G/3)/\\rho}</span>. A thin rod with free lateral surfaces can instead contract or expand sideways.</p>"
+  "why": "<p>A longitudinal plane wave changes the separation of planes normal to its travel direction while leaving the in-plane distances unchanged. Its speed is <span class=\"fl-inline\">\\sqrt{(K+4G/3)/\\rho}</span>. A thin rod with free lateral surfaces can instead contract or expand sideways.</p>",
+  "other": {
+   "B": "<p>Particle motion is perpendicular to the propagation direction. The restoring stress is shear and uses <span class=\"fl-inline\">G</span>.</p>",
+   "C": "<p>Twisting a circular cross section produces tangential displacements and shear strains. The relevant stiffness contains the polar area moment and <span class=\"fl-inline\">G</span>.</p>",
+   "D": "<p>A beam in flexure stretches some fibers and compresses others. Its dispersion involves <span class=\"fl-inline\">YI</span> and the mass per length.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Rearranging the torque relation gives <span class=\"fl-inline\">\\phi=TL/(GJ_p)</span>. Twice the shear modulus means half the strain at a given shear stress, so the twist angle halves.</p>"
+  "why": "<p>Rearranging the torque relation gives <span class=\"fl-inline\">\\phi=TL/(GJ_p)</span>. Twice the shear modulus means half the strain at a given shear stress, so the twist angle halves.</p>",
+  "other": {
+   "A": "<p>At fixed twist a stiffer shaft would need twice the torque. The question fixes the torque, so the twist decreases.</p>",
+   "C": "<p>A factor of four would require quadrupling <span class=\"fl-inline\">G</span> at the same geometry. The angle depends on its inverse first power.</p>",
+   "D": "<p>The same torque gives the same stress distribution in this shaft. The shear strain associated with that stress changes when <span class=\"fl-inline\">G</span> changes.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "A",
   "page": 21,
-  "why": "<p>Its area grows by four and the squared lever arm of each corresponding area element also grows by four. The product gives a factor of sixteen, in agreement with <span class=\"fl-inline\">J_p(2a)/J_p(a)=2^4</span>.</p>"
+  "why": "<p>Its area grows by four and the squared lever arm of each corresponding area element also grows by four. The product gives a factor of sixteen, in agreement with <span class=\"fl-inline\">J_p(2a)/J_p(a)=2^4</span>.</p>",
+  "other": {
+   "B": "<p>A factor of two describes linear dimensions such as the circumference. The integral for the polar moment includes both an area and a squared distance.</p>",
+   "C": "<p>The area alone grows by four. Each area element also moves twice as far from the axis in the scaled cross section.</p>",
+   "D": "<p>A cubic dependence would arise from weighting area by just one power of radius. In torsion one factor comes from the shear strain and one from the moment arm.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 22,
-  "why": "<p>For a given applied torque <span class=\"fl-inline\">T</span>, <span class=\"fl-inline\">\\tau=Tr/J_p</span>. The denominator is fixed by the whole section and the lever arm is greatest at the outer surface, so that is where <span class=\"fl-inline\">|\\tau|</span> is largest.</p>"
+  "why": "<p>For a given applied torque <span class=\"fl-inline\">T</span>, <span class=\"fl-inline\">\\tau=Tr/J_p</span>. The denominator is fixed by the whole section and the lever arm is greatest at the outer surface, so that is where <span class=\"fl-inline\">|\\tau|</span> is largest.</p>",
+  "other": {
+   "A": "<p>A point at zero radius has zero tangential displacement under twist. In the circular shaft the torsional stress vanishes there.</p>",
+   "C": "<p>At half the radius the shear stress reaches half its outer value. The stress keeps rising beyond that point.</p>",
+   "D": "<p>The twist per length is common across the section. Shear strain multiplies that twist rate by the local radius.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 23,
-  "why": "<p>More mass must accelerate for the same shear restoring force. Since speed varies as <span class=\"fl-inline\">\\rho^{-1/2}</span>, increasing the density to <span class=\"fl-inline\">4\\rho</span> multiplies the speed by <span class=\"fl-inline\">1/\\sqrt4=1/2</span>.</p>"
+  "why": "<p>More mass must accelerate for the same shear restoring force. Since speed varies as <span class=\"fl-inline\">\\rho^{-1/2}</span>, increasing the density to <span class=\"fl-inline\">4\\rho</span> multiplies the speed by <span class=\"fl-inline\">1/\\sqrt4=1/2</span>.</p>",
+  "other": {
+   "A": "<p>A heavier medium needs more time to respond to the same restoring force. Doubling the speed would require a fourfold reduction in density.</p>",
+   "B": "<p>The square of the speed falls by four. The speed takes the square root of that ratio.</p>",
+   "D": "<p>This treats inertia as a direct multiplier of speed. At fixed stiffness a larger density reduces the acceleration of a given displacement pattern.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 23,
-  "why": "<p>Compressional P waves use the larger longitudinal modulus. With a comparable propagation distance, their higher speed gives the shorter travel time. S waves involve transverse shear and arrive later.</p>"
+  "why": "<p>Compressional P waves use the larger longitudinal modulus. With a comparable propagation distance, their higher speed gives the shorter travel time. S waves involve transverse shear and arrive later.</p>",
+  "other": {
+   "B": "<p>The shear wave uses only the shear stiffness. Its smaller speed gives a longer time to traverse the same distance.</p>",
+   "C": "<p>The density is common to both speeds, but compression and shear involve different restoring stresses.</p>",
+   "D": "<p>In the linear wave equations amplitude can be scaled without changing the propagation speed. Polarization identifies different elastic modes.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 24,
-  "why": "<p>For fixed <span class=\"fl-inline\">Y</span> and total area, increase <span class=\"fl-inline\">I=\\int y^2dA</span> by placing more area far from the neutral axis. Doubling the distance of one area element quadruples its contribution. This is the role of an I-beam's flanges.</p>"
+  "why": "<p>For fixed <span class=\"fl-inline\">Y</span> and total area, increase <span class=\"fl-inline\">I=\\int y^2dA</span> by placing more area far from the neutral axis. Doubling the distance of one area element quadruples its contribution. This is the role of an I-beam's flanges.</p>",
+  "other": {
+   "A": "<p>Material close to the neutral axis has both a small axial strain and a short moment arm. It adds little bending stiffness.</p>",
+   "B": "<p>Shortening a beam changes its end displacement under load. The local moment needed for unit curvature stays fixed at the same <span class=\"fl-inline\">YI</span>.</p>",
+   "C": "<p>Sliding lets each layer bend about its own neutral axis. Losing the separation between the load-carrying fibers of the combined section reduces stiffness.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "C",

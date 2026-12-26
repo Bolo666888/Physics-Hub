@@ -471,7 +471,7 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>Which seismic body waves typically arrive first at a station when both paths are through the same solid?</p>",
+   "prompt": "<p>In a uniform isotropic elastic solid, which seismic body wave first reaches a station along the same straight path from a common event?</p>",
    "choices": [
     "Compressional P waves.",
     "Transverse S waves.",
@@ -486,7 +486,7 @@ Feynman.add('2-38', 'practice', {
    "prompt": "<p>How can the cross-sectional geometry of a beam raise bending rigidity without adding material?</p>",
    "choices": [
     "Concentrate more of the area close to the neutral axis.",
-    "Shorten the beam while keeping the same cross section to increase <span class=\"fl-inline\">YI</span>.",
+    "Shorten the beam at the same section to increase <span class=\"fl-inline\">YI</span>.",
     "Divide the same section into unconnected layers that can slide freely.",
     "Move area farther from the neutral axis."
    ],
