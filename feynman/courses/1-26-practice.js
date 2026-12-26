@@ -123,19 +123,19 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>Light travels in a transparent medium with index <i>1.60</i>. Its phase speed is</p>",
+   "prompt": "<p>Light travels in a transparent medium of index <span class=\"fl-inline\">1.60</span>. Using <span class=\"fl-inline\">c=3.00\\times10^8\\,\\mathrm{m/s}</span>, what is its phase speed to three significant figures?</p>",
    "choices": [
-    "<i>1.88×10<sup>8</sup> m s<sup>−1</sup></i>",
-    "<i>3.00×10<sup>8</sup> m s<sup>−1</sup></i>",
-    "<i>4.80×10<sup>8</sup> m s<sup>−1</sup></i>",
-    "<i>5.33×10<sup>−9</sup> m s<sup>−1</sup></i>"
+    "<span class=\"fl-inline\">1.88\\times10^8\\,\\mathrm{m/s}</span>",
+    "<span class=\"fl-inline\">3.00\\times10^8\\,\\mathrm{m/s}</span>",
+    "<span class=\"fl-inline\">4.80\\times10^8\\,\\mathrm{m/s}</span>",
+    "<span class=\"fl-inline\">5.33\\times10^{-9}\\,\\mathrm{m/s}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 6,
-   "prompt": "<p>At normal incidence from air into glass, which statement is best?</p>",
+   "prompt": "<p>What happens to monochromatic light transmitted at normal incidence from air into stationary glass of higher refractive index?</p>",
    "choices": [
     "Nothing changes because the ray does not bend.",
     "Frequency and wavelength both double.",
@@ -159,19 +159,19 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Optical path length along a route is</p>",
+   "prompt": "<p>For a ray through stationary, nondispersive media with refractive index <span class=\"fl-inline\">n</span>, which expression gives its optical path length?</p>",
    "choices": [
-    "<i>L=∫ n ds</i>.",
-    "<i>L=∫ ds/n<sup>2</sup></i>.",
-    "<i>L=c∫ n dt</i>.",
-    "<i>L=∫ f ds</i> for every medium."
+    "<span class=\"fl-inline\">L_{\\rm opt}=\\int n\\,ds</span>",
+    "<span class=\"fl-inline\">L_{\\rm opt}=\\int ds/n^2</span>",
+    "<span class=\"fl-inline\">L_{\\rm opt}=c\\int n\\,dt</span>",
+    "<span class=\"fl-inline\">L_{\\rm opt}=\\int f\\,ds</span> with <span class=\"fl-inline\">f</span> the frequency"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>For a route containing <i>2.00 m</i> of air followed by <i>1.00 m</i> of glass with <i>n=1.50</i>, the optical path length is</p>",
+   "prompt": "<p>A route contains <span class=\"fl-inline\">2.00\\,\\mathrm m</span> of air with index <span class=\"fl-inline\">1.00</span> and <span class=\"fl-inline\">1.00\\,\\mathrm m</span> of glass with index <span class=\"fl-inline\">1.50</span>. What is the optical path length?</p>",
    "choices": [
     "<i>2.50 m</i>",
     "<i>3.50 m</i>",
@@ -207,12 +207,12 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-18",
    "page": 7,
-   "prompt": "<p>For refraction through two uniform media, varying the interface crossing point and requiring <i>dt/dx=0</i> yields</p>",
+   "prompt": "<p>Two uniform nondispersive media meet at a plane. Angles are measured from its normal. Which relation follows by varying the crossing point <span class=\"fl-inline\">x</span> and requiring <span class=\"fl-inline\">dt/dx=0</span>?</p>",
    "choices": [
-    "<i>sinθ<sub>1</sub>/v<sub>1</sub>=sinθ<sub>2</sub>/v<sub>2</sub></i>.",
-    "<i>v<sub>1</sub>sinθ<sub>1</sub>=v<sub>2</sub>sinθ<sub>2</sub></i>.",
-    "<i>θ<sub>1</sub>/v<sub>1</sub>=θ<sub>2</sub>/v<sub>2</sub></i> exactly.",
-    "<i>v<sub>1</sub>cosθ<sub>1</sub>=v<sub>2</sub>cosθ<sub>2</sub></i>."
+    "<span class=\"fl-inline\">\\sin\\theta_1/v_1=\\sin\\theta_2/v_2</span>",
+    "<span class=\"fl-inline\">v_1\\sin\\theta_1=v_2\\sin\\theta_2</span>",
+    "<span class=\"fl-inline\">\\theta_1/v_1=\\theta_2/v_2</span> exactly",
+    "<span class=\"fl-inline\">v_1\\cos\\theta_1=v_2\\cos\\theta_2</span>"
    ],
    "section": "3"
   },

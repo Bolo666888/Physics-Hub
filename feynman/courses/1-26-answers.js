@@ -102,17 +102,17 @@ Feynman.add('1-26', 'answers', {
  "MCQ-11": {
   "answer": "A",
   "page": 7,
-  "why": "<p><i>v=c/n=(3.00×10<sup>8</sup>)/1.60=1.875×10<sup>8</sup> m s<sup>−1</sup></i>, rounded to <i>1.88×10<sup>8</sup></i>.</p><p><b>Diagnostic note.</b> Index is dimensionless, so dividing <i>c</i> leaves velocity units.</p>",
+  "why": "<p>The refractive index is the ratio of vacuum speed to phase speed, <span class=\"fl-inline\">n=c/v</span>. Divide by the given dimensionless index using the specified value of <span class=\"fl-inline\">c</span>.</p><span class=\"fl-display\">v=\\frac{3.00\\times10^8}{1.60}\\,\\mathrm{m/s}</span><span class=\"fl-display\">=1.875\\times10^8\\,\\mathrm{m/s}\\simeq1.88\\times10^8\\,\\mathrm{m/s}.</span><p>The result is below the stated vacuum speed, consistent with <span class=\"fl-inline\">n&gt;1</span>.</p>",
   "other": {
    "B": "<p>This is the vacuum speed; the phase speed in an index-greater-than-one medium is smaller.</p>",
    "C": "<p>Multiplying by <i>n</i> instead of dividing produces a super-vacuum value contrary to the stated definition.</p>",
-   "D": "<p>This is the reciprocal of a speed-like number and has neither the correct magnitude nor construction.</p>"
+   "D": "<p>The calculation <span class=\"fl-inline\">n/c</span> gives travel time per unit length, about <span class=\"fl-inline\">5.33\\,\\mathrm{ns/m}</span>, with reciprocal speed units.</p>"
   }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Symmetry keeps the ray on the normal, but <i>v=c/n</i> and <i>λ=λ<sub>0</sub>/n</i> decrease.</p><p><b>Diagnostic note.</b> Direction is only one property of propagation; never equate \"no bend\" with \"no optical effect.\"</p>",
+  "why": "<p>At normal incidence <span class=\"fl-inline\">\\sin\\theta_1=0</span>. Snell's law then gives <span class=\"fl-inline\">\\sin\\theta_2=0</span>, so the transmitted ray stays on the normal. The stationary boundary preserves frequency, while</p><span class=\"fl-display\">\\frac{v_g}{v_a}=\\frac{\\lambda_g}{\\lambda_a}=\\frac{n_a}{n_g}&lt;1.</span><p>The shorter wavelength means more cycles fit into a given length of glass even though the ray travels straight through.</p>",
   "other": {
    "A": "<p>Absence of angular bending does not imply absence of delay, wavelength change, partial reflection, or phase shift.</p>",
    "B": "<p>Frequency stays fixed, while wavelength becomes smaller rather than doubling in ordinary glass.</p>",
@@ -132,19 +132,19 @@ Feynman.add('1-26', 'answers', {
  "MCQ-14": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Each small geometrical length contributes its local index times length; integrating gives <i>L=∫ n ds</i>.</p><p><b>Diagnostic note.</b> Because <i>n</i> is dimensionless, optical path has units of length and <i>t=L/c</i>.</p>",
+  "why": "<p>Over a short element <span class=\"fl-inline\">ds</span> the local phase speed is <span class=\"fl-inline\">c/n</span>. In a nondispersive medium the time for this element is <span class=\"fl-inline\">dt=n\\,ds/c</span>. Add the elements and multiply by the vacuum speed to obtain an equivalent vacuum distance.</p><span class=\"fl-display\">L_{\\rm opt}=c\\int dt=\\int n\\,ds.</span><p>The same integral gives the accumulated phase at a fixed frequency through <span class=\"fl-inline\">\\phi=2\\pi L_{\\rm opt}/\\lambda_0</span>.</p>",
   "other": {
    "B": "<p>Dividing by <i>n<sup>2</sup></i> would assign less optical path to a slower medium, opposite the accumulated phase.</p>",
-   "C": "<p>Since <i>ds=(c/n)dt</i>, the expression would introduce an extra index factor and is not the definition.</p>",
+   "C": "<p>The element <span class=\"fl-inline\">c\\,dt</span> already equals <span class=\"fl-inline\">n\\,ds</span>. Multiplying by <span class=\"fl-inline\">n</span> again would weight a length element by <span class=\"fl-inline\">n^2</span>.</p>",
    "D": "<p>Frequency alone does not turn length into optical path; the medium index is essential.</p>"
   }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 8,
-  "why": "<p><i>L=(1.00)(2.00)+(1.50)(1.00)=3.50 m</i>.</p><p><b>Diagnostic note.</b> Piecewise uniform optical paths are simple sums <i>Σ<sub>i</sub> n<sub>i</sub>L<sub>i</sub></i>.</p>",
+  "why": "<p>Multiply each geometric length by the refractive index of its own segment before adding the two contributions.</p><span class=\"fl-display\">L_{\\rm opt}=n_a\\ell_a+n_g\\ell_g</span><span class=\"fl-display\">=(1.00)(2.00\\,\\mathrm m)+(1.50)(1.00\\,\\mathrm m)</span><span class=\"fl-display\">=3.50\\,\\mathrm m.</span><p>The glass adds <span class=\"fl-inline\">0.50\\,\\mathrm m</span> of optical path compared with the same <span class=\"fl-inline\">3.00\\,\\mathrm m</span> route entirely in air.</p>",
   "other": {
-   "A": "<p>This subtracts or averages contributions rather than adding index-weighted lengths.</p>",
+   "A": "<p>This would place the optical path below the geometric length even though both refractive indices are at least one.</p>",
    "C": "<p>This is only the total geometrical distance and ignores the glass delay.</p>",
    "D": "<p>It effectively applies the glass index to all <i>3.00 m</i>, including the air segment.</p>"
   }
@@ -152,7 +152,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Mirror symmetry gives <i>XB=XB'</i>, converting every allowed broken reflected length into <i>AX+XB'</i>.</p><p><b>Diagnostic note.</b> Once unfolded, the minimum broken path becomes an ordinary straight line to the image point.</p>",
+  "why": "<p>Reflect the destination <span class=\"fl-inline\">B</span> across the plane to <span class=\"fl-inline\">B'</span>. A candidate reflection point <span class=\"fl-inline\">X</span> lies on the perpendicular bisector plane of <span class=\"fl-inline\">BB'</span>, so <span class=\"fl-inline\">XB=XB'</span>. Therefore</p><span class=\"fl-display\">AX+XB=AX+XB'\\ge AB'.</span><p>The straight line from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B'</span> selects the shortest allowed reflected route when its intersection lies on the mirror. Folding that line back gives equal angles at <span class=\"fl-inline\">X</span>.</p>",
   "other": {
    "A": "<p>An ideal stationary mirror changes direction, not the propagation speed in the surrounding medium.</p>",
    "C": "<p>The selected contact point generally has a nonzero incidence angle.</p>",
@@ -162,7 +162,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 8,
-  "why": "<p>The physical rays remain in front of the mirror and diverge. Their backward extensions locate the apparent source behind it.</p><p><b>Diagnostic note.</b> A virtual image can be viewed by an eye but cannot be caught on a screen placed at the apparent location without additional optics.</p>",
+  "why": "<p>Trace two rays from an object point to different points on a plane mirror. After reflection they diverge in front of the mirror. Extend their straight outgoing segments backward. By equal reflection angles the extensions meet at the reflected point, as far behind the mirror as the object is in front.</p><p>Only the extensions pass through this point, so a screen there cannot collect a focused reflected image. An eye in front can refocus the actual reflected rays.</p>",
   "other": {
    "A": "<p>Plane-mirror images are visible throughout the ordinary reflected spectrum, not only in ultraviolet.</p>",
    "B": "<p>Reflection preserves enough directional and phase information to form coherent images; phase is not universally erased.</p>",
@@ -172,7 +172,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Differentiating the two segment times yields equality of <i>sinθ/v</i> at the stationary crossing.</p><p><b>Diagnostic note.</b> Substituting <i>v=c/n</i> into the correct relation immediately gives Snell's law.</p>",
+  "why": "<p>Put the source a height <span class=\"fl-inline\">a</span> above the interface and the target a depth <span class=\"fl-inline\">b</span> below it, with horizontal separation <span class=\"fl-inline\">D</span>. Vary the crossing coordinate <span class=\"fl-inline\">x</span> measured from the source's projection.</p><span class=\"fl-display\">t(x)=\\frac{\\sqrt{a^2+x^2}}{v_1}+\\frac{\\sqrt{b^2+(D-x)^2}}{v_2}.</span><p>The first length grows while the second shrinks. Each horizontal projection divided by its segment length is the sine of the normal-referenced angle.</p><span class=\"fl-display\">\\frac{dt}{dx}=\\frac{\\sin\\theta_1}{v_1}-\\frac{\\sin\\theta_2}{v_2}=0.</span><p>Substituting <span class=\"fl-inline\">v_j=c/n_j</span> gives Snell's law.</p>",
   "other": {
    "B": "<p>This puts velocities in the numerator. It would predict the opposite index dependence.</p>",
    "C": "<p>Replacing sine by angle is only a small-angle approximation, not the exact variational result.</p>",
@@ -182,7 +182,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-19": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Total time weights each segment by inverse speed. Extra distance in a fast region can compensate for reduced distance in a slow region.</p><p><b>Diagnostic note.</b> The lifeguard analogy captures the mathematics: run farther if doing so substantially reduces slower swimming distance.</p>",
+  "why": "<p>Consider a runner who moves twice as fast on land as in water. Put the endpoints one meter on either side of a straight shoreline and two meters apart along it. Use speeds of <span class=\"fl-inline\">2</span> and <span class=\"fl-inline\">1\\,\\mathrm{m/s}</span>. The straight route crosses halfway and takes</p><span class=\"fl-display\">t_{\\rm straight}=\\sqrt2/2+\\sqrt2\\simeq2.12\\,\\mathrm s.</span><p>Crossing <span class=\"fl-inline\">1.5\\,\\mathrm m</span> along the shore from the starting projection instead gives</p><span class=\"fl-display\">t=\\sqrt{1+1.5^2}/2+\\sqrt{1+0.5^2}\\simeq2.02\\,\\mathrm s.</span><p>The longer detour spends less distance in the slow region. Refraction uses the same weighting of each length by inverse speed.</p>",
   "other": {
    "B": "<p>Geometrical and optical distances are measurable; the issue is which quantity controls travel time.</p>",
    "C": "<p>Fermat's rule is stationary time and often a local minimum, never a blanket longest-route rule.</p>",
