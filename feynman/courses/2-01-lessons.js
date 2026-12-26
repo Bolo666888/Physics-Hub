@@ -49,6 +49,12 @@ Feynman.add('2-01', 'lessons', [
     "body": "<p>A magnetic field does not push every nearby charge. The magnetic term requires motion relative to the chosen frame, and it remains perpendicular to the instantaneous velocity. Another error is to say the field depends on the test charge. In the test-particle idealization the sources determine the field; changing the test charge changes the sampled force in proportion to that charge without redefining the background field.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · A force balance with gravity",
+    "kind": "check",
+    "body": "<p>Each <span class=\"fl-inline\">1.0\\,\\mathrm{kg}</span> object in Example 1 now carries the same unknown charge <span class=\"fl-inline\">q</span>. Treat them as point sources. What charge magnitude would let their electric repulsion just balance gravity? Would the balance restore their original separation after a small radial displacement?</p>",
+    "answer": "<p>The forces have opposite directions for like charges. Equate their magnitudes and cancel the common inverse square of the separation.</p><span class=\"fl-display\">kq^2=Gm^2,\\qquad |q|=m\\sqrt{\\frac Gk}</span><span class=\"fl-display\">|q|\\simeq8.61\\times10^{-11}\\,\\mathrm C=86.1\\,\\mathrm{pC}.</span><p>The same balance holds at every separation in this point-source model. Moving the objects slightly apart produces no restoring force. Giving them a small relative velocity would let them drift apart. Opposite charge signs would make both forces attractive.</p>"
    }
   ]
  },
@@ -102,6 +108,17 @@ Feynman.add('2-01', 'lessons', [
     "body": "<p>Field lines are not trajectories in general. A massive charged particle has inertia, and a magnetic force depends on velocity, so its path need not follow either electric or magnetic field lines. Lines also do not collide or exert forces on one another; those phrases are only visual shorthand for properties of the underlying vector function.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Worked Example · Measuring two fields by reversing the probe",
+    "kind": "example",
+    "body": "<p>A positive probe has charge <span class=\"fl-inline\">2.0\\,\\mathrm{nC}</span>. At the same point in steady fields its measured forces for opposite speeds <span class=\"fl-inline\">v=1000\\,\\mathrm{m/s}</span> along <span class=\"fl-inline\">x</span> are</p><span class=\"fl-display\">\\mathbf F_+=(6,-2,4)\\,\\mathrm{nN},\\qquad \\mathbf F_-=(6,10,4)\\,\\mathrm{nN}.</span><p>Find <span class=\"fl-inline\">\\mathbf E</span> and as much of <span class=\"fl-inline\">\\mathbf B</span> as these data determine.</p><p><b>Solution.</b> Adding the trials cancels the magnetic term. Subtracting them cancels the electric term. Since a nanonewton divided by a nanocoulomb is a newton per coulomb,</p><span class=\"fl-display\">\\mathbf E=\\frac{\\mathbf F_++\\mathbf F_-}{2q}=(3,2,2)\\,\\mathrm{N/C},</span><span class=\"fl-display\">v\\hat{\\mathbf x}\\times\\mathbf B=\\frac{\\mathbf F_+-\\mathbf F_-}{2q}</span><span class=\"fl-display\">=(0,-3,0)\\,\\mathrm{N/C}.</span><p>The components of <span class=\"fl-inline\">v\\hat{\\mathbf x}\\times\\mathbf B</span> are <span class=\"fl-inline\">(0,-vB_z,vB_y)</span>. Thus <span class=\"fl-inline\">B_z=3.0\\,\\mathrm{mT}</span> and <span class=\"fl-inline\">B_y=0</span>. Both trials are blind to <span class=\"fl-inline\">B_x</span> because that component is parallel to the velocity. The average force <span class=\"fl-inline\">(6,4,4)\\,\\mathrm{nN}</span> is what a stationary probe of this charge would feel.</p>"
+   },
+   {
+    "heading": "Self-check · The missing component",
+    "kind": "check",
+    "body": "<p>Send the same positive probe through the same point at <span class=\"fl-inline\">1000\\,\\mathrm{m/s}</span> along <span class=\"fl-inline\">+y</span>. It now measures <span class=\"fl-inline\">(12,4,0)\\,\\mathrm{nN}</span>. What is <span class=\"fl-inline\">B_x</span>? Which force component checks the earlier value of <span class=\"fl-inline\">B_z</span>?</p>",
+    "answer": "<p>Subtract the stationary force <span class=\"fl-inline\">(6,4,4)\\,\\mathrm{nN}</span> and divide by <span class=\"fl-inline\">q</span>. The residual per unit charge is</p><span class=\"fl-display\">(3,0,-2)\\,\\mathrm{N/C}=v(B_z,0,-B_x).</span><p>The negative <span class=\"fl-inline\">z</span> component gives <span class=\"fl-inline\">B_x=+2.0\\,\\mathrm{mT}</span>. The positive <span class=\"fl-inline\">x</span> component independently gives <span class=\"fl-inline\">B_z=3.0\\,\\mathrm{mT}</span> again. A different value from that component would call the assumption of unchanged fields into question.</p>"
    }
   ]
  },
@@ -155,6 +172,12 @@ Feynman.add('2-01', 'lessons', [
     "body": "<p>Flux is not necessarily the flow of a substance. For a fluid velocity field it can represent volume flow rate, but for an electric field it is a mathematical surface integral with different units. Circulation also need not mean material circulating. Its value is defined by tangent projection and orientation for any vector field.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · Circulation without net flux",
+    "kind": "check",
+    "body": "<p>Use the field <span class=\"fl-inline\">\\mathbf A=(-y,x,0)</span> from Example 6. Take a closed box over its square, <span class=\"fl-inline\">-a\\le x,y\\le a</span> and <span class=\"fl-inline\">0\\le z\\le h</span>. Can the outward flux vanish even though circulation around the upper rim is nonzero? Check by comparing opposite faces.</p>",
+    "answer": "<p>Both horizontal faces have zero contribution because <span class=\"fl-inline\">A_z=0</span>. On the right and left faces the normal projections are <span class=\"fl-inline\">-y</span> and <span class=\"fl-inline\">+y</span> at corresponding points. On the other pair they are <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">-x</span>. Each pair cancels, so</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf A\\cdot d\\mathbf a=0.</span><p>On the upper rim the field still has the same tangential components as in Example 6. Counterclockwise circulation seen from above is <span class=\"fl-inline\">8a^2</span>. Surface flux and boundary circulation use different projections.</p>"
    }
   ]
  },
