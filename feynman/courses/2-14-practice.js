@@ -709,7 +709,7 @@ Feynman.add('2-14', 'practice', {
    "id": "FRQ-16",
    "page": 19,
    "title": "Vector potential of a thin circuit",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <b><i>j</i></b> <i>dV=I d</i> <b><i>ℓ</i></b> for a fine wire.</p><p><b>(b) (3 points)</b> Write the resulting circuit vector-potential integral.</p><p><b>(c) (3 points)</b> Explain how branches with different currents are handled.</p><p><b>(d) (3 points)</b> Identify a failure mode near the wire surface.</p>",
+   "prompt": "<p>A fine wire has a steady current parallel to its local axis. The observer is far enough from the wire that the distance varies little across a section.</p><p><b>(a) (3 points)</b> Integrate <span class=\"fl-inline\">\\mathbf j\\,dV'</span> across a slice and show when it can be replaced by <span class=\"fl-inline\">I\\,d\\boldsymbol\\ell'</span>.</p><p><b>(b) (3 points)</b> Write the resulting circuit vector-potential integral.</p><p><b>(c) (3 points)</b> Explain how to combine branches carrying different currents.</p><p><b>(d) (3 points)</b> Identify a failure mode near the wire surface.</p>",
    "section": "6"
   },
   {
@@ -723,14 +723,14 @@ Feynman.add('2-14', 'practice', {
    "id": "FRQ-18",
    "page": 20,
    "title": "Finite straight segment by Biot-Savart",
-   "prompt": "<p><b>(a) (3 points)</b> Set up the field from a straight segment at a point a perpendicular distance <i>s</i> away.</p><p><b>(b) (3 points)</b> Identify the direction of every contribution.</p><p><b>(c) (3 points)</b> Integrate to obtain the standard endpoint-angle form.</p><p><b>(d) (3 points)</b> Recover the infinite-wire limit and state the return-path caveat.</p>",
+   "prompt": "<p>A straight section of a closed circuit carries current <span class=\"fl-inline\">I&gt;0</span> from <span class=\"fl-inline\">z_1</span> to <span class=\"fl-inline\">z_2&gt;z_1</span> along the <span class=\"fl-inline\">z</span> axis. The observer is at <span class=\"fl-inline\">(s,0,0)</span> with <span class=\"fl-inline\">s&gt;0</span>.</p><p><b>(a) (3 points)</b> Set up the source-to-observer displacement and distance.</p><p><b>(b) (3 points)</b> Identify the direction of every contribution.</p><p><b>(c) (3 points)</b> Integrate to obtain the endpoint-angle form, defining signed angles from the perpendicular.</p><p><b>(d) (3 points)</b> Recover the infinite-wire limit and state when the return-path contribution can be neglected.</p>",
    "section": "7"
   },
   {
    "id": "FRQ-19",
    "page": 20,
    "title": "Circular loop center and axis",
-   "prompt": "<p><b>(a) (3 points)</b> Use Biot-Savart to derive the field at the center of a circular loop.</p><p><b>(b) (3 points)</b> Explain why transverse contributions cancel for a point on the loop axis.</p><p><b>(c) (3 points)</b> State the axial field at distance <i>z</i> and recover the center limit.</p><p><b>(d) (3 points)</b> Show that its far limit matches a magnetic dipole.</p>",
+   "prompt": "<p>A circular loop of radius <span class=\"fl-inline\">a</span> in the <span class=\"fl-inline\">xy</span> plane carries current <span class=\"fl-inline\">I</span> counterclockwise as viewed from <span class=\"fl-inline\">+z</span>.</p><p><b>(a) (3 points)</b> Derive the central field from the Biot–Savart law.</p><p><b>(b) (3 points)</b> Explain why transverse contributions cancel on the axis.</p><p><b>(c) (3 points)</b> Find the axial field at height <span class=\"fl-inline\">z\\ge0</span> and recover the center limit.</p><p><b>(d) (3 points)</b> Show that its far limit agrees with the magnetic dipole field.</p>",
    "section": "7"
   },
   {
