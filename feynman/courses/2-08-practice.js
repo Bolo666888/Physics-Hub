@@ -604,42 +604,42 @@ Feynman.add('2-08', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Discrete pair energy",
-   "prompt": "<p><b>(a) (3 points)</b> Write the unordered-pair expression and explain its reference state.</p><p><b>(b) (3 points)</b> Compute the energy of three specified charges symbolically.</p><p><b>(c) (3 points)</b> Show assembly-order independence.</p><p><b>(d) (3 points)</b> Discuss self-energy exclusion.</p>",
+   "prompt": "<p>Three point charges <span class=\"fl-inline\">q_1,q_2,q_3</span> have nonzero separations <span class=\"fl-inline\">r_{12},r_{13},r_{23}</span> in vacuum.</p><p><b>(a) (3 points)</b> Write the general energy of a set of point charges as an unordered-pair sum and specify its reference.</p><p><b>(b) (3 points)</b> Evaluate that sum symbolically for these three charges.</p><p><b>(c) (3 points)</b> Compare the work in two different assembly orders.</p><p><b>(d) (3 points)</b> Explain how the expression treats each charge's self-energy.</p>",
    "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 17,
    "title": "Continuous energy",
-   "prompt": "<p><b>(a) (3 points)</b> Derive the one-half factor in <i>U=½∫ρφ dV</i>.</p><p><b>(b) (3 points)</b> Apply it to two separated charge clouds qualitatively.</p><p><b>(c) (3 points)</b> Explain potential-reference independence for zero net charge.</p><p><b>(d) (3 points)</b> Identify a divergence risk.</p>",
+   "prompt": "<p>Two smooth localized charge clouds with densities <span class=\"fl-inline\">\\rho_1</span> and <span class=\"fl-inline\">\\rho_2</span> are held at rest in vacuum. Take the potential to vanish at infinity.</p><p><b>(a) (3 points)</b> Derive the factor <span class=\"fl-inline\">1/2</span> in <span class=\"fl-inline\">U=\\tfrac12\\int\\rho\\phi\\,dV</span>.</p><p><b>(b) (3 points)</b> Separate the self and mutual terms for the two clouds.</p><p><b>(c) (3 points)</b> Explain why adding a constant to the potential in this expression leaves the result unchanged for zero net charge.</p><p><b>(d) (3 points)</b> Describe a limit in which the energy can diverge.</p>",
    "section": "1"
   },
   {
    "id": "FRQ-03",
    "page": 17,
    "title": "Uniform sphere assembly",
-   "prompt": "<p><b>(a) (3 points)</b> Find enclosed charge and shell charge at radius <i>r</i>.</p><p><b>(b) (3 points)</b> Derive the full energy integral.</p><p><b>(c) (3 points)</b> Express the result in terms of total <i>Q</i> and radius <i>a</i>.</p><p><b>(d) (3 points)</b> Compare with a shell.</p>",
+   "prompt": "<p>A solid sphere of radius <span class=\"fl-inline\">a</span> has total charge <span class=\"fl-inline\">Q</span> uniformly distributed through its volume. Assemble it from concentric shells in vacuum.</p><p><b>(a) (3 points)</b> Find the enclosed charge and the added shell charge at radius <span class=\"fl-inline\">r</span>.</p><p><b>(b) (3 points)</b> Derive the work integral for the assembly.</p><p><b>(c) (3 points)</b> Evaluate it in terms of <span class=\"fl-inline\">Q</span> and <span class=\"fl-inline\">a</span>.</p><p><b>(d) (3 points)</b> Compare with the energy of a thin spherical shell at the same radius and charge.</p>",
    "section": "1"
   },
   {
    "id": "FRQ-04",
    "page": 17,
    "title": "Capacitor charging",
-   "prompt": "<p><b>(a) (3 points)</b> Derive <i>U=Q<sup>2</sup>/(2C)</i> from incremental work.</p><p><b>(b) (3 points)</b> Obtain the other two standard forms.</p><p><b>(c) (3 points)</b> Calculate energy for given <i>C</i> and <i>V</i>.</p><p><b>(d) (3 points)</b> State assumptions.</p>",
+   "prompt": "<p>A linear capacitor of capacitance <span class=\"fl-inline\">C</span> is initially uncharged. Its geometry stays fixed.</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">U=Q^2/(2C)</span> by adding the incremental work.</p><p><b>(b) (3 points)</b> Obtain the two equivalent forms involving the voltage <span class=\"fl-inline\">V</span>.</p><p><b>(c) (3 points)</b> Find the stored energy for <span class=\"fl-inline\">C=2.0\\,\\mu\\mathrm F</span> and <span class=\"fl-inline\">V=12\\,\\mathrm V</span>.</p><p><b>(d) (3 points)</b> State the assumptions and explain where any charging losses enter.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-05",
    "page": 17,
    "title": "Parallel-plate force at fixed charge",
-   "prompt": "<p><b>(a) (3 points)</b> Write capacitance and energy versus spacing.</p><p><b>(b) (3 points)</b> Differentiate for force magnitude and direction.</p><p><b>(c) (3 points)</b> Express the answer using <i>σ</i> and field.</p><p><b>(d) (3 points)</b> Audit edge effects.</p>",
+   "prompt": "<p>Two large conducting plates of area <span class=\"fl-inline\">A</span> carry fixed charges <span class=\"fl-inline\">+Q</span> and <span class=\"fl-inline\">-Q</span> and are separated by a small vacuum gap <span class=\"fl-inline\">d</span>.</p><p><b>(a) (3 points)</b> Express the capacitance and stored energy in terms of the gap.</p><p><b>(b) (3 points)</b> Differentiate to find the force conjugate to increasing <span class=\"fl-inline\">d</span>.</p><p><b>(c) (3 points)</b> Express the attractive pressure in terms of <span class=\"fl-inline\">\\sigma=Q/A</span> and the gap field.</p><p><b>(d) (3 points)</b> Explain how finite edges affect this calculation.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-06",
    "page": 17,
    "title": "Fixed-voltage energy ledger",
-   "prompt": "<p><b>(a) (3 points)</b> Find capacitor energy change when <i>C</i> changes at fixed <i>V</i>.</p><p><b>(b) (3 points)</b> Find source work.</p><p><b>(c) (3 points)</b> Infer mechanical work and force sign.</p><p><b>(d) (3 points)</b> Explain the apparent paradox.</p>",
+   "prompt": "<p>An ideal source holds a linear capacitor at voltage <span class=\"fl-inline\">V</span> while a plate moves slowly. Its capacitance changes by <span class=\"fl-inline\">dC</span> and other losses are negligible.</p><p><b>(a) (3 points)</b> Find the change in stored field energy.</p><p><b>(b) (3 points)</b> Find the electrical work done by the source.</p><p><b>(c) (3 points)</b> Infer the mechanical work and the force direction when the coordinate is the plate separation.</p><p><b>(d) (3 points)</b> Explain why differentiating only the field energy gives a misleading sign.</p>",
    "section": "2"
   },
   {
