@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="473" viewBox="0 0 720 473" role="img" aria-labelledby="title description">
+<title id="title">Visibility and optimal path discrimination</title>
+<desc id="description">For equal path weights and pure marker states, visibility rises linearly from zero to one as the absolute overlap increases. Distinguishability falls from one to zero. At overlap 0.60, visibility is 0.60 and distinguishability is 0.80.</desc>
+<rect x="1" y="1" width="718" height="471" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M45 41L94 41" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<text x="107" y="50" fill="#6ee3d2" font-size="25" text-anchor="start" font-weight="550">Visibility   V</text>
+<path d="M320 41L370 41" fill="none" stroke="#ffbe78" stroke-width="5" stroke-dasharray="10 7"/>
+<text x="384" y="50" fill="#ffbe78" font-size="25" text-anchor="start" font-weight="550">Distinguishability   D</text>
+<path d="M96 379L96 81.6" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M96 72L103.2 87L96 83.7L88.8 87Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M96 379L674.4 379" fill="none" stroke="#b5c8df" stroke-width="2.5"/>
+<path d="M684 379L669 386.2L672.3 379L669 371.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M96 206.8L412.2 206.8" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="80" y="214.8" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">0.6</text>
+<path d="M96 149.4L412.2 149.4" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="80" y="157.4" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">0.8</text>
+<path d="M96 92L623 92" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="80" y="100" fill="#b5c8df" font-size="23" text-anchor="end" font-weight="550">1</text>
+<path d="M96 379L96 385" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="96" y="409" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">0</text>
+<path d="M201.4 379L201.4 385" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="201.4" y="409" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">0.2</text>
+<path d="M306.8 379L306.8 385" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="306.8" y="409" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">0.4</text>
+<path d="M412.2 379L412.2 385" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="412.2" y="409" fill="#eff5ff" font-size="23" text-anchor="middle" font-weight="550">0.6</text>
+<path d="M517.6 379L517.6 385" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="517.6" y="409" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">0.8</text>
+<path d="M623 379L623 385" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="623" y="409" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">1</text>
+<path d="M412.2 379L412.2 149.4" fill="none" stroke="#b5c8df" stroke-width="2.5" stroke-dasharray="6 7"/>
+<path d="M623 379L623 92" fill="none" stroke="#40536c" stroke-width="2" stroke-dasharray="4 6"/>
+<path d="M96 379L623 92" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M96 92L101.52 92.02L107.04 92.06L112.55 92.14L118.07 92.25L123.58 92.39L129.09 92.57L134.6 92.77L140.1 93.01L145.6 93.27L151.09 93.57L156.57 93.9L162.05 94.26L167.52 94.66L172.99 95.08L178.44 95.53L183.89 96.02L189.32 96.54L194.75 97.08L200.17 97.66L205.57 98.27L210.96 98.91L216.34 99.58L221.71 100.28L227.06 101.02L232.4 101.78L237.72 102.57L243.03 103.4L248.32 104.25L253.59 105.13L258.85 106.05L264.09 106.99L269.31 107.96L274.51 108.97L279.7 110L284.86 111.06L290 112.15L295.12 113.28L300.22 114.43L305.3 115.6L310.35 116.81L315.38 118.05L320.39 119.31L325.37 120.61L330.32 121.93L335.25 123.28L340.16 124.66L345.03 126.07L349.88 127.5L354.71 128.96L359.5 130.45L364.26 131.97L369 133.51L373.71 135.08L378.38 136.68L383.02 138.3L387.64 139.95L392.22 141.63L396.77 143.33L401.28 145.06L405.76 146.81L410.21 148.59L414.62 150.4L419 152.23L423.34 154.08L427.65 155.96L431.92 157.86L436.16 159.79L440.35 161.74L444.51 163.72L448.63 165.72L452.71 167.74L456.76 169.79L460.76 171.85L464.72 173.95L468.65 176.06L472.53 178.2L476.37 180.35L480.17 182.53L483.92 184.74L487.64 186.96L491.31 189.2L494.94 191.47L498.52 193.75L502.06 196.06L505.56 198.39L509.01 200.73L512.41 203.1L515.77 205.48L519.08 207.88L522.35 210.31L525.57 212.75L528.75 215.21L531.87 217.68L534.95 220.18L537.98 222.69L540.96 225.22L543.89 227.76L546.78 230.33L549.61 232.91L552.4 235.5L555.13 238.11L557.81 240.74L560.45 243.38L563.03 246.03L565.56 248.7L568.04 251.39L570.47 254.09L572.84 256.8L575.17 259.53L577.44 262.27L579.66 265.02L581.82 267.78L583.93 270.56L585.99 273.35L588 276.15L589.95 278.96L591.84 281.78L593.69 284.62L595.47 287.46L597.21 290.31L598.88 293.18L600.51 296.05L602.07 298.93L603.59 301.82L605.04 304.72L606.44 307.63L607.79 310.54L609.08 313.46L610.31 316.39L611.48 319.33L612.6 322.27L613.67 325.22L614.67 328.18L615.62 331.14L616.51 334.1L617.35 337.07L618.12 340.05L618.84 343.03L619.51 346.01L620.11 349L620.66 351.99L621.15 354.98L621.58 357.98L621.96 360.98L622.28 363.98L622.54 366.98L622.74 369.99L622.88 372.99L622.97 375.99L623 379" fill="none" stroke="#ffbe78" stroke-width="5" stroke-dasharray="12 8"/>
+<circle cx="96" cy="379" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="623" cy="92" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="96" cy="92" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="623" cy="379" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="412.2" cy="206.8" r="7" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="412.2" cy="149.4" r="7" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="370" y="452" fill="#eff5ff" font-size="26" text-anchor="middle" font-weight="550">Marker overlap   |γ|</text>
+</g>
+</svg>
