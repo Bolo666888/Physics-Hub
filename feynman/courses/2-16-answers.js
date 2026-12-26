@@ -26,7 +26,7 @@ Feynman.add('2-16', 'answers', {
   "other": {
    "B": "<p>Commutation is about current direction, not compulsory capacitive storage.</p>",
    "C": "<p>That would prevent current and torque.</p>",
-   "D": "<p>A motor requires magnetic coupling.</p>"
+   "D": "<p>The torque comes from the coil's magnetic moment interacting with the field. Switching the current lets that torque keep driving the rotor as its orientation changes.</p>"
   }
  },
  "MCQ-04": {
@@ -66,7 +66,7 @@ Feynman.add('2-16', 'answers', {
   "other": {
    "A": "<p>Despite its name, emf is not measured in newtons.</p>",
    "B": "<p>Flux is the quantity whose time change relates to emf.</p>",
-   "D": "<p>That is charge, not emf.</p>"
+   "D": "<p>At constant current the product <span class=\"fl-inline\">I\\Delta t</span> is transported charge in coulombs. Emf measures work per unit charge in joules per coulomb.</p>"
   }
  },
  "MCQ-08": {
@@ -104,7 +104,7 @@ Feynman.add('2-16', 'answers', {
   "page": 8,
   "why": "<p>With <span class=\"fl-inline\">\\theta=\\omega t</span> measured from maximum positive flux, the flux linkage is <span class=\"fl-inline\">\\lambda=NAB\\cos(\\omega t)</span>. Differentiating gives</p><span class=\"fl-display\">\\mathcal E=-\\frac{d\\lambda}{dt}=NAB\\omega\\sin(\\omega t).</span><p>The maximum emf occurs as the flux passes through zero. At a flux extremum the emf vanishes.</p>",
   "other": {
-   "A": "<p>Uniform rotation changes orientation periodically.</p>",
+   "A": "<p>The flux repeats after a complete revolution, so the integral of the induced emf over one turn is zero. A nonzero constant emf would give a nonzero integral.</p>",
    "B": "<p>Flux changes except at isolated instants.</p>",
    "D": "<p>Periodic geometry produces a periodic emf.</p>"
   }
@@ -136,7 +136,7 @@ Feynman.add('2-16', 'answers', {
   "other": {
    "A": "<p>Mutual inductance can exist in an ideal lossless system.</p>",
    "B": "<p>A steady primary current gives no continuing induced emf.</p>",
-   "C": "<p>Resistance is not magnetic coupling.</p>"
+   "C": "<p>Dividing winding resistance by a turn count still gives ohms. Mutual inductance measures flux linkage per ampere, in henries.</p>"
   }
  },
  "MCQ-15": {
@@ -174,9 +174,9 @@ Feynman.add('2-16', 'answers', {
   "page": 12,
   "why": "<p>A stationary secondary winding senses the rate of change of linked magnetic flux. For constant mutual inductance,</p><span class=\"fl-display\">\\mathcal E_2=-M\\frac{dI_1}{dt}.</span><p>A switch-on transient can give a pulse. Once the primary current settles to a constant value, the linked flux is steady and the induced emf vanishes.</p>",
   "other": {
-   "A": "<p>Geometry remains unchanged.</p>",
+   "A": "<p>Both windings retain all their turns. The same turns ratio applies during a new change of primary current, which will again induce a voltage.</p>",
    "B": "<p>It governs polarity, not a blanket prohibition.</p>",
-   "D": "<p>Copper carries dc readily.</p>"
+   "D": "<p>A resistive copper winding can carry a steady current and dissipate <span class=\"fl-inline\">I^2R</span>. That steady current can maintain flux while producing no change of flux.</p>"
   }
  },
  "MCQ-19": {
@@ -194,7 +194,7 @@ Feynman.add('2-16', 'answers', {
   "page": 12,
   "why": "<p>Under the passive sign convention current enters the terminal marked positive. The terminal drop balances the internally induced emf. For constant <span class=\"fl-inline\">L</span> the linkage is <span class=\"fl-inline\">\\lambda=LI</span>, so</p><span class=\"fl-display\">v_L=\\frac{d\\lambda}{dt}=L\\frac{dI}{dt}.</span><p>The loop emf opposing the change has the opposite sign.</p>",
   "other": {
-   "A": "<p>The dimensions are not volts.</p>",
+   "A": "<p>If <span class=\"fl-inline\">I</span> is a nonzero constant, <span class=\"fl-inline\">I/L</span> remains nonzero while the ideal inductor voltage is zero. The product of inductance and current rate of change has voltage units.</p>",
    "B": "<p>This is flux linkage, not voltage.</p>",
    "C": "<p>No derivative means it cannot encode opposition to change.</p>"
   }
@@ -205,7 +205,7 @@ Feynman.add('2-16', 'answers', {
   "why": "<p>After subtracting the final steady current from the circuit equation, the remaining deviation <span class=\"fl-inline\">i</span> satisfies <span class=\"fl-inline\">L\\,di/dt+Ri=0</span>. Separate variables and integrate.</p><span class=\"fl-display\">i(t)=i(0)e^{-Rt/L}=i(0)e^{-t/\\tau}.</span><p>Matching exponents gives <span class=\"fl-inline\">\\tau=L/R</span>. Increasing inductance slows the transient at fixed resistance.</p>",
   "other": {
    "A": "<p>The product does not generally have time units.</p>",
-   "B": "<p>This has inverse-time units.</p>",
+   "B": "<p>The factor <span class=\"fl-inline\">R/L</span> is a decay rate in <span class=\"fl-inline\">\\mathrm{s^{-1}}</span>. One time constant is the interval that makes <span class=\"fl-inline\">(R/L)t=1</span> in the exponential.</p>",
    "D": "<p>This has neither the correct scale nor units.</p>"
   }
  },
