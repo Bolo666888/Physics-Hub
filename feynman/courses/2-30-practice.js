@@ -519,12 +519,12 @@ Feynman.add('2-30', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>A transition removes inversion symmetry from a bulk crystal. Which new response may then become possible, subject to the remaining symmetries?</p>",
+   "prompt": "<p>A bulk crystal loses inversion symmetry at a phase transition. Which statement correctly describes the effect on its allowed material responses?</p>",
    "choices": [
-    "A nonzero mass density for the first time.",
-    "Previously forbidden polar couplings.",
-    "The disappearance of every linear dielectric response.",
-    "A spontaneous polarization of fixed nonzero magnitude in every noncentrosymmetric phase."
+    "Mass density becomes allowed for the first time.",
+    "A polar coupling previously forbidden by inversion may become allowed.",
+    "Every linear dielectric response must disappear.",
+    "Every such phase must have a nonzero spontaneous polarization."
    ],
    "section": "6"
   },

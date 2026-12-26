@@ -412,47 +412,92 @@ Feynman.add('2-30', 'answers', {
  "MCQ-42": {
   "answer": "D",
   "page": 25,
-  "why": "<p>The seven are triclinic, monoclinic, orthorhombic, tetragonal, trigonal, hexagonal and cubic. A crystal system can accommodate more than one choice of lattice centering. Cubic structures alone can be primitive, body-centered or face-centered.</p>"
+  "why": "<p>The seven are triclinic, monoclinic, orthorhombic, tetragonal, trigonal, hexagonal and cubic. A crystal system can accommodate more than one choice of lattice centering. Cubic structures alone can be primitive, body-centered or face-centered.</p>",
+  "other": {
+   "A": "<p>Five refers to the Bravais lattice types in two dimensions. Three dimensions allow a different set of point symmetries.</p>",
+   "B": "<p>Fourteen distinguishes three-dimensional Bravais lattices, separating choices of centering that can belong to the same crystal system.</p>",
+   "C": "<p>Thirty-two counts the individual crystallographic point groups. Several such groups can fall within one crystal system.</p>"
+  }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 25,
-  "why": "<p>Half-turns about the coordinate axes change the sign of the mixed entries, forcing those entries to vanish. The rotations that exchange axes equate all three diagonal entries. The result is <span class=\"fl-inline\">\\chi_{ij}=\\chi_0\\delta_{ij}</span>.</p>"
+  "why": "<p>Half-turns about the coordinate axes change the sign of the mixed entries, forcing those entries to vanish. The rotations that exchange axes equate all three diagonal entries. The result is <span class=\"fl-inline\">\\chi_{ij}=\\chi_0\\delta_{ij}</span>.</p>",
+  "other": {
+   "A": "<p>Cubic rotations carry symmetry-equivalent directions into one another. Independent component values would generally distinguish those directions.</p>",
+   "C": "<p>The half-turns of a cube actually eliminate the mixed components. A scalar diagonal response remains allowed.</p>",
+   "D": "<p>A unique preferred axis would distinguish one of the three equivalent cubic directions. The zero-bias second-rank response cannot select one.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "B",
   "page": 26,
-  "why": "<p>The symmetry test that forced a polar response to an inversion-even input to vanish is gone. This can permit a piezoelectric coupling. Other symmetry operations still constrain the tensor, and a symmetry-allowed coupling can also be small.</p>"
+  "why": "<p>The symmetry test that forced a polar response to an inversion-even input to vanish is gone. This can permit a piezoelectric coupling. Other symmetry operations still constrain the tensor, and a symmetry-allowed coupling can also be small.</p>",
+  "other": {
+   "A": "<p>Inversion leaves mass density unchanged, so a centrosymmetric phase already permits a finite density.</p>",
+   "C": "<p>A linear relation between electric field and polarization respects inversion because both vectors reverse. Losing inversion does not require that relation to vanish.</p>",
+   "D": "<p>Other symmetry operations can still rule out a permanent polar vector. Even a permitted response can have a zero coefficient.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 27,
-  "why": "<p>A sample with few active sources may have to nucleate a dislocation before it can slip. This requires more stress than moving an existing one. Surface imperfections can still initiate failure, so an ideal value is not guaranteed.</p>"
+  "why": "<p>A sample with few active sources may have to nucleate a dislocation before it can slip. This requires more stress than moving an existing one. Surface imperfections can still initiate failure, so an ideal value is not guaranteed.</p>",
+  "other": {
+   "A": "<p>A shortage of mobile defects removes easy slip mechanisms. It can take considerable stress to create a new one.</p>",
+   "B": "<p>A common chemical composition does not imply equal densities of mobile dislocations. A bulk specimen can begin to slip sooner.</p>",
+   "D": "<p>A surface flaw can concentrate stress and initiate a defect or crack before the ideal strength is reached.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 27,
-  "why": "<p>Opposite steps cancel in the reference lattice. Without a defect inside, the path can be shrunk to zero without encountering a mismatch. Its net Burgers vector is zero. Several enclosed dislocations with cancelling vectors can give the same result.</p>"
+  "why": "<p>Opposite steps cancel in the reference lattice. Without a defect inside, the path can be shrunk to zero without encountering a mismatch. Its net Burgers vector is zero. Several enclosed dislocations with cancelling vectors can give the same result.</p>",
+  "other": {
+   "A": "<p>A primitive-sized closure failure would indicate a nonzero Burgers vector. No dislocation contributes one here.</p>",
+   "B": "<p>Increasing the enclosed area in a perfect lattice only adds steps that cancel in pairs.</p>",
+   "D": "<p>Reversing the traversal reverses a preexisting closure mismatch. It cannot turn a zero vector into a screw component.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 28,
-  "why": "<p>Thermal mobility lets dislocations rearrange into lower-energy configurations or annihilate with partners of opposite sign. Recrystallization can replace strained regions with grains having fewer tangles. Subsequent glide then faces less resistance.</p>"
+  "why": "<p>Thermal mobility lets dislocations rearrange into lower-energy configurations or annihilate with partners of opposite sign. Recrystallization can replace strained regions with grains having fewer tangles. Subsequent glide then faces less resistance.</p>",
+  "other": {
+   "A": "<p>Additional intersections would normally obstruct glide. Recovery can reduce stored defect energy by rearrangement and annihilation.</p>",
+   "C": "<p>A solid can soften through changes in the dislocation network while interatomic bonding remains intact.</p>",
+   "D": "<p>More obstacles to glide would tend to preserve or increase the hardening. Suitable heat treatment lets dislocations move and reorganize.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "C",
   "page": 28,
-  "why": "<p>When additional slip is harder, a sample often accommodates less further plastic strain before necking or fracture. A tensile test can show an increased yield stress alongside a smaller elongation to failure.</p>"
+  "why": "<p>When additional slip is harder, a sample often accommodates less further plastic strain before necking or fracture. A tensile test can show an increased yield stress alongside a smaller elongation to failure.</p>",
+  "other": {
+   "A": "<p>The initial elastic slope and the strain attainable before failure describe different processes. Making glide harder does not require an increase in either one.</p>",
+   "B": "<p>The additional dislocation interactions from cold work generally raise the stress needed to restart plastic flow.</p>",
+   "D": "<p>Work-hardened metal can still deform reversibly at sufficiently low stress. It is the available further plastic strain that often falls.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "B",
   "page": 29,
-  "why": "<p>A fluctuation can build a sufficiently large island on a terrace. Once it exceeds its critical size its perimeter acts as a growing step. At sufficiently high driving force many such islands can form, or the interface can become rough.</p>"
+  "why": "<p>A fluctuation can build a sufficiently large island on a terrace. Once it exceeds its critical size its perimeter acts as a growing step. At sufficiently high driving force many such islands can form, or the interface can become rough.</p>",
+  "other": {
+   "A": "<p>A terrace island has a closed step around its edge. Such a step can advance without a dislocation at its center.</p>",
+   "C": "<p>Exact balance would give zero net growth. To advance on average the surface must gain more atoms than it loses.</p>",
+   "D": "<p>An atom landing beside a growing island can bind to its edge as well as the terrace underneath.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>A single floating layer has surface forces, drag and planar neighbor geometry. It illustrates defect motion and packing well. Quantitative electronic bonding energies, three-dimensional slip systems and metal elastic constants require other information.</p>"
+  "why": "<p>A single floating layer has surface forces, drag and planar neighbor geometry. It illustrates defect motion and packing well. Quantitative electronic bonding energies, three-dimensional slip systems and metal elastic constants require other information.</p>",
+  "other": {
+   "A": "<p>The ability to observe individual rearrangements is a benefit of using bubbles. Their scale makes defect motion accessible.</p>",
+   "C": "<p>Bubble interactions arise from surface and fluid forces. Similar geometry does not imply identical microscopic energy laws.</p>",
+   "D": "<p>A planar layer lacks a third direction for the full variety of curved dislocation lines and slip planes present in a bulk metal.</p>"
+  }
  },
  "FRQ-01": {
   "page": 30,
