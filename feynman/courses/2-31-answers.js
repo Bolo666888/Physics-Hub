@@ -422,42 +422,82 @@ Feynman.add('2-31', 'answers', {
  "MCQ-43": {
   "answer": "C",
   "page": 26,
-  "why": "<p>Each contraction pairs two indices and sums them away. Starting with six indices across the two tensors, the two pairings remove four. Only <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">j</span> remain, so the result transforms as a second-rank tensor.</p>"
+  "why": "<p>Each contraction pairs two indices and sums them away. Starting with six indices across the two tensors, the two pairings remove four. Only <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">j</span> remain, so the result transforms as a second-rank tensor.</p>",
+  "other": {
+   "A": "<p>Six indices would remain for the tensor product with no sums. Here two index pairs are contracted.</p>",
+   "B": "<p>A single contraction would leave four free indices. Both <span class=\"fl-inline\">k</span> and <span class=\"fl-inline\">l</span> are summed over in this law.</p>",
+   "D": "<p>The indices <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">j</span> still label a stress component. A scalar would require another contraction.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "D",
   "page": 26,
-  "why": "<p>Separate strain into a volume change and a traceless shape change. Isotropy allows a bulk modulus for the first and a shear modulus for the second. Equivalently the two Lamé parameters specify the whole law.</p>"
+  "why": "<p>Separate strain into a volume change and a traceless shape change. Isotropy allows a bulk modulus for the first and a shear modulus for the second. Equivalently the two Lamé parameters specify the whole law.</p>",
+  "other": {
+   "A": "<p>An equal expansion in every direction and a shear deformation measure two independent responses. Isotropy does not tie them together.</p>",
+   "B": "<p>A cubic crystal can distinguish shear relative to different sets of axes. Full rotational symmetry imposes another relation on its three moduli.</p>",
+   "C": "<p>Twenty-one applies to the most general conservative anisotropic law. Isotropy requires invariance under every rotation.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 27,
-  "why": "<p>At one face, a reversal of the normal would exchange the material with its surroundings. The face usually lacks that symmetry. A surface-specific coupling can then be allowed, though its magnitude depends on the remaining symmetry and microscopic structure.</p>"
+  "why": "<p>At one face, a reversal of the normal would exchange the material with its surroundings. The face usually lacks that symmetry. A surface-specific coupling can then be allowed, though its magnitude depends on the remaining symmetry and microscopic structure.</p>",
+  "other": {
+   "A": "<p>An operation that maps this face to another part of the crystal need not preserve the local environment at this face.</p>",
+   "B": "<p>Both stress indices change sign under inversion, so stress remains even. The boundary instead introduces a distinguished normal.</p>",
+   "D": "<p>Loss of inversion can permit a coupling. Even when allowed by symmetry, its coefficient could vanish for a particular surface.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "A",
   "page": 27,
-  "why": "<p>The wave translates its energy at speed <span class=\"fl-inline\">c</span>, so <span class=\"fl-inline\">|\\mathbf S|=uc</span>. Divide by <span class=\"fl-inline\">c^2</span> to obtain <span class=\"fl-inline\">|\\mathbf g|=u/c</span>. A standing-wave superposition can have nonzero energy where the net energy flux vanishes.</p>"
+  "why": "<p>The wave translates its energy at speed <span class=\"fl-inline\">c</span>, so <span class=\"fl-inline\">|\\mathbf S|=uc</span>. Divide by <span class=\"fl-inline\">c^2</span> to obtain <span class=\"fl-inline\">|\\mathbf g|=u/c</span>. A standing-wave superposition can have nonzero energy where the net energy flux vanishes.</p>",
+  "other": {
+   "B": "<p>This is the magnitude of the Poynting vector. Momentum density is smaller by the factor <span class=\"fl-inline\">1/c^2</span> in SI.</p>",
+   "C": "<p>Dividing energy density by <span class=\"fl-inline\">c^2</span> gives an equivalent mass density. Momentum density requires one additional factor of velocity.</p>",
+   "D": "<p>Energy and momentum have different units in SI. For light, each unit of energy carries momentum <span class=\"fl-inline\">1/c</span> along the ray.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "D",
   "page": 28,
-  "why": "<p>With both indices raised and <span class=\"fl-inline\">x^0=ct</span>, <span class=\"fl-inline\">T^{i0}=S_i/c</span> describes energy flow and <span class=\"fl-inline\">T^{0i}=cg_i</span> describes momentum density. The factors of <span class=\"fl-inline\">c</span> put both in the units of energy density.</p>"
+  "why": "<p>With both indices raised and <span class=\"fl-inline\">x^0=ct</span>, <span class=\"fl-inline\">T^{i0}=S_i/c</span> describes energy flow and <span class=\"fl-inline\">T^{0i}=cg_i</span> describes momentum density. The factors of <span class=\"fl-inline\">c</span> put both in the units of energy density.</p>",
+  "other": {
+   "A": "<p>Electric current and potential enter other four-vectors. The stress-energy tensor tracks energy and momentum, even in a charge-free wave.</p>",
+   "B": "<p>Neither scalar density specifies the direction of transport. Each mixed entry has a spatial index that selects a direction.</p>",
+   "C": "<p>Diagonal pressures are associated with two spatial indices. The components in the question each include a time index.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "B",
   "page": 29,
-  "why": "<p>In the indicated convention, <span class=\"fl-inline\">T^{i0}=S_i/c</span> and <span class=\"fl-inline\">T^{0i}=cg_i</span>. Since the two numbers are equal, interchanging the raised indices preserves the entry. Lowering just one index with metric signature <span class=\"fl-inline\">(+---)</span> can change the relative sign.</p>"
+  "why": "<p>In the indicated convention, <span class=\"fl-inline\">T^{i0}=S_i/c</span> and <span class=\"fl-inline\">T^{0i}=cg_i</span>. Since the two numbers are equal, interchanging the raised indices preserves the entry. Lowering just one index with metric signature <span class=\"fl-inline\">(+---)</span> can change the relative sign.</p>",
+  "other": {
+   "A": "<p>A sign difference can arise with mixed index positions. The question keeps both indices raised, where the tensor is symmetric.</p>",
+   "C": "<p>The conversion by <span class=\"fl-inline\">c^2</span> applies between <span class=\"fl-inline\">\\mathbf S</span> and <span class=\"fl-inline\">\\mathbf g</span>. The entries have already absorbed factors of <span class=\"fl-inline\">c</span>.</p>",
+   "D": "<p>A nonzero flux along direction <span class=\"fl-inline\">i</span> gives <span class=\"fl-inline\">T^{i0}=S_i/c</span> and hence a nonzero partner with exchanged indices.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 29,
-  "why": "<p>First identify which quantity multiplies a surface normal and which one appears as an outward flux in a conservation law. Then check coordinate units, metric signature and index positions. Only after translating these definitions can the same physical force be compared.</p>"
+  "why": "<p>First identify which quantity multiplies a surface normal and which one appears as an outward flux in a conservation law. Then check coordinate units, metric signature and index positions. Only after translating these definitions can the same physical force be compared.</p>",
+  "other": {
+   "B": "<p>SI fixes dimensions and conversion factors. It leaves the choice of inward traction versus outward momentum flux to the author.</p>",
+   "C": "<p>The electric and magnetic terms in the stress are quadratic, so reversing both fields leaves the tensor unchanged.</p>",
+   "D": "<p>Absolute values discard the direction of momentum transfer. The signed quantities are needed to predict forces on a surface.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Local exchange is equal and opposite. Matter gains four-momentum at the rate <span class=\"fl-inline\">f^\\nu</span>, so the field has divergence <span class=\"fl-inline\">-f^\\nu</span>. Adding the field and matter tensors gives zero total divergence for a closed system.</p>"
+  "why": "<p>Local exchange is equal and opposite. Matter gains four-momentum at the rate <span class=\"fl-inline\">f^\\nu</span>, so the field has divergence <span class=\"fl-inline\">-f^\\nu</span>. Adding the field and matter tensors gives zero total divergence for a closed system.</p>",
+  "other": {
+   "A": "<p>This sign would assign the same gain to field and matter. Their exchange terms must cancel in the sum.</p>",
+   "C": "<p>Absorption removes energy and momentum from the field. Only the combined balance has zero divergence in an isolated system.</p>",
+   "D": "<p>Even neutral matter with a current can feel a magnetic force. The source needs all four components of the exchange.</p>"
+  }
  },
  "FRQ-01": {
   "page": 31,

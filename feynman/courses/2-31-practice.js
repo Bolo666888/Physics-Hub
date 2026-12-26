@@ -545,7 +545,7 @@ Feynman.add('2-31', 'practice', {
    "page": 13,
    "prompt": "<p>For a single traveling plane electromagnetic wave in vacuum with energy density <span class=\"fl-inline\">u</span>, what is the magnitude of its momentum density?</p>",
    "choices": [
-    "<i>u/c</i>.",
+    "<span class=\"fl-inline\">u/c</span>",
     "<span class=\"fl-inline\">uc</span>.",
     "<span class=\"fl-inline\">u/c^2</span>.",
     "<span class=\"fl-inline\">u</span> in SI units."
@@ -570,7 +570,7 @@ Feynman.add('2-31', 'practice', {
    "prompt": "<p>With <span class=\"fl-inline\">x^0=ct</span> and both indices raised, which relation connects the two time-space components of the symmetric electromagnetic stress-energy tensor?</p>",
    "choices": [
     "<span class=\"fl-inline\">T^{0i}=-T^{i0}</span> for any propagating field.",
-    "<i>T<sup>0i</sup>=T<sup>i0</sup></i>.",
+    "<span class=\"fl-inline\">T^{0i}=T^{i0}</span>",
     "<span class=\"fl-inline\">T^{0i}=c^2T^{i0}</span> in SI units.",
     "<span class=\"fl-inline\">T^{0i}=0</span> even when the wave transports energy."
    ],
