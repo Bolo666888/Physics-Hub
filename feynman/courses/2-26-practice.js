@@ -425,9 +425,9 @@ Feynman.add('2-26', 'practice', {
    "page": 13,
    "prompt": "<p>Which equation gives the exact relativistic electromagnetic three-force law in the lab for a particle with fixed rest mass?</p>",
    "choices": [
-    "<span class=\"fl-inline\">d\\mathbf u/d\\tau=\\mathbf0</span> for every field",
-    "<span class=\"fl-inline\">m\\,d\\mathbf u/dt=q\\mathbf E</span> at every speed",
-    "<span class=\"fl-inline\">d(mc^2)/dt=qB</span>",
+    "<span class=\"fl-inline\">\\gamma_u m\\,d\\mathbf u/dt=q(\\mathbf E+\\mathbf u\\times\\mathbf B)</span>",
+    "<span class=\"fl-inline\">m\\,d\\mathbf u/dt=q(\\mathbf E+\\mathbf u\\times\\mathbf B)</span>",
+    "<span class=\"fl-inline\">d(\\gamma_u m\\mathbf u)/d\\tau=q(\\mathbf E+\\mathbf u\\times\\mathbf B)</span>",
     "<span class=\"fl-inline\">\\dfrac{d(\\gamma_u m\\mathbf u)}{dt}=q(\\mathbf E+\\mathbf u\\times\\mathbf B)</span>"
    ],
    "section": "4"
@@ -437,8 +437,8 @@ Feynman.add('2-26', 'practice', {
    "page": 13,
    "prompt": "<p>Which velocity belongs in the Lorentz force on a test charge?</p>",
    "choices": [
-    "The relative speed of any two observers.",
-    "The speed of light.",
+    "The velocity of the frame used to generate the fields by a boost.",
+    "The test particle's proper velocity <span class=\"fl-inline\">\\gamma_u\\mathbf u</span> in the ordinary three-force.",
     "The test particle's velocity <span class=\"fl-inline\">\\mathbf u</span> in the frame where the fields are given.",
     "Always the source velocity <span class=\"fl-inline\">\\mathbf v</span>."
    ],
@@ -447,11 +447,11 @@ Feynman.add('2-26', 'practice', {
   {
    "id": "MCQ-38",
    "page": 13,
-   "prompt": "<p>Which formula gives the mechanical power delivered to a point charge by an electromagnetic field?</p>",
+   "prompt": "<p>Which formula gives the mechanical power <span class=\"fl-inline\">d\\mathcal E/dt</span> delivered to a point charge in the lab?</p>",
    "choices": [
     "<span class=\"fl-inline\">d\\mathcal E/dt=q\\mathbf E\\cdot\\mathbf u</span>",
-    "<span class=\"fl-inline\">q\\mathbf B\\cdot\\mathbf u</span>",
-    "<span class=\"fl-inline\">qEc</span> in every case",
+    "<span class=\"fl-inline\">q(\\mathbf E+\\mathbf u\\times\\mathbf B)\\cdot\\gamma_u\\mathbf u</span>",
+    "<span class=\"fl-inline\">qE|\\mathbf u|</span> regardless of direction",
     "<span class=\"fl-inline\">q|\\mathbf E\\times\\mathbf u|</span>"
    ],
    "section": "4"
@@ -461,9 +461,9 @@ Feynman.add('2-26', 'practice', {
    "page": 13,
    "prompt": "<p>Why does <span class=\"fl-inline\">dP^\\mu/dt</span> generally fail to transform as a four-vector?</p>",
    "choices": [
-    "Four-momentum is not a four-vector.",
-    "The numerator has too many units.",
-    "Differentiation is forbidden in relativity.",
+    "The change of four-momentum between the same two events is not a four-vector.",
+    "The energy component <span class=\"fl-inline\">\\mathcal E/c</span> has different units from the spatial components.",
+    "An accelerating particle has no proper time along its trajectory.",
     "Coordinate time is frame dependent."
    ],
    "section": "4"
@@ -475,8 +475,8 @@ Feynman.add('2-26', 'practice', {
    "choices": [
     "<span class=\"fl-inline\">d\\tau=dt/\\gamma_u</span>",
     "<span class=\"fl-inline\">d\\tau=\\gamma_u dt</span>",
-    "<span class=\"fl-inline\">d\\tau=dt+\\gamma_u</span>",
-    "<span class=\"fl-inline\">d\\tau=0</span> for massive particles"
+    "<span class=\"fl-inline\">d\\tau=dt/\\gamma_u^2</span>",
+    "<span class=\"fl-inline\">d\\tau=dt</span> for any constant velocity"
    ],
    "section": "4"
   },
@@ -485,10 +485,10 @@ Feynman.add('2-26', 'practice', {
    "page": 14,
    "prompt": "<p>Which expression defines the four-force on a massive particle moving along its worldline?</p>",
    "choices": [
-    "<span class=\"fl-inline\">K^\\mu=dP^\\mu/dx</span>",
+    "<span class=\"fl-inline\">K^\\mu=dP^\\mu/dt</span>",
     "<span class=\"fl-inline\">K^\\mu=dP^\\mu/d\\tau</span>",
-    "<span class=\"fl-inline\">K^\\mu=P^\\mu\\tau</span>",
-    "<span class=\"fl-inline\">K^\\mu=d\\mathbf p/dt</span>"
+    "<span class=\"fl-inline\">K^\\mu=\\gamma_u^{-1}dP^\\mu/dt</span>",
+    "<span class=\"fl-inline\">K^\\mu=(0,\\gamma_u\\mathbf F)</span> for all forces"
    ],
    "section": "4"
   },
@@ -498,8 +498,8 @@ Feynman.add('2-26', 'practice', {
    "prompt": "<p>How do the spatial components <span class=\"fl-inline\">\\mathbf K</span> of four-force relate to the ordinary three-force <span class=\"fl-inline\">\\mathbf F</span> in the same frame?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mathbf K=\\mathbf F/\\gamma_u</span>",
-    "<span class=\"fl-inline\">\\mathbf K=\\mathbf0</span> always",
-    "<span class=\"fl-inline\">\\mathbf K=\\mathbf F+c</span>",
+    "<span class=\"fl-inline\">\\mathbf K=\\mathbf F</span> for every speed",
+    "<span class=\"fl-inline\">\\mathbf K=\\gamma_u^3\\mathbf F</span>",
     "<span class=\"fl-inline\">\\mathbf K=\\gamma_u\\mathbf F</span>"
    ],
    "section": "4"
@@ -510,9 +510,9 @@ Feynman.add('2-26', 'practice', {
    "prompt": "<p>For a particle with fixed rest mass, three-force <span class=\"fl-inline\">\\mathbf F</span> and velocity <span class=\"fl-inline\">\\mathbf u</span>, what is the time component of four-force?</p>",
    "choices": [
     "<span class=\"fl-inline\">K^0=\\gamma_u(\\mathbf F\\cdot\\mathbf u)/c</span>",
-    "<span class=\"fl-inline\">K^0=mc</span> always",
-    "<span class=\"fl-inline\">K^0=\\mathbf F\\times\\mathbf u</span>",
-    "<span class=\"fl-inline\">K^0=qB</span>"
+    "<span class=\"fl-inline\">K^0=\\mathbf F\\cdot\\mathbf u/c</span>",
+    "<span class=\"fl-inline\">K^0=\\gamma_u|\\mathbf F|\\,|\\mathbf u|/c</span>",
+    "<span class=\"fl-inline\">K^0=\\gamma_u|\\mathbf F\\times\\mathbf u|/c</span>"
    ],
    "section": "4"
   },

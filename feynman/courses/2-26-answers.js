@@ -354,9 +354,9 @@ Feynman.add('2-26', 'answers', {
   "page": 19,
   "why": "<p>For a particle of fixed rest mass, the relativistic three-momentum is <span class=\"fl-inline\">\\mathbf p=\\gamma_u m\\mathbf u</span>. The lab Lorentz force gives its rate of change. When <span class=\"fl-inline\">u\\ll c</span>, <span class=\"fl-inline\">\\gamma_u\\simeq1</span> and the result reduces to</p><span class=\"fl-display\">m\\frac{d\\mathbf u}{dt}\\simeq q(\\mathbf E+\\mathbf u\\times\\mathbf B).</span>",
   "other": {
-   "A": "<p>External fields accelerate the particle.</p>",
-   "B": "<p>This omits relativistic momentum and magnetic force.</p>",
-   "C": "<p>The force can change the particle's kinetic energy. Its rest energy is fixed, and <span class=\"fl-inline\">qB</span> does not have units of power.</p>"
+   "A": "<p>Pulling <span class=\"fl-inline\">\\gamma_u</span> outside the derivative drops the contribution from a changing speed. This relation works for pure bending but fails for a force along the motion.</p>",
+   "B": "<p>This is the low-speed limit. It would predict constant acceleration under a constant longitudinal electric force even as the speed approaches <span class=\"fl-inline\">c</span>.</p>",
+   "C": "<p>The denominator here is proper time. Converting the lab force to this rate multiplies the right side by <span class=\"fl-inline\">dt/d\\tau=\\gamma_u</span>.</p>"
   }
  },
  "MCQ-37": {
@@ -364,9 +364,9 @@ Feynman.add('2-26', 'answers', {
   "page": 20,
   "why": "<p>The moving source determines the field at the event. Evaluate <span class=\"fl-inline\">q(\\mathbf E+\\mathbf u\\times\\mathbf B)</span> with the test particle's velocity measured in that same frame. A stationary test charge has no magnetic force even if the source moves.</p>",
   "other": {
-   "A": "<p>The force uses the particle's local velocity.</p>",
-   "B": "<p>A massive test charge generally has <i>u&lt;c</i>.</p>",
-   "D": "<p>Source velocity determines fields, not test-particle force directly.</p>"
+   "A": "<p>The frame choice determines the measured fields. Two test charges moving differently in that one frame can still feel different magnetic forces.</p>",
+   "B": "<p>The lab force is a derivative with respect to lab time. The extra <span class=\"fl-inline\">\\gamma_u</span> enters when forming spatial four-force and then multiplies the electric term too.</p>",
+   "D": "<p>A source velocity helps determine <span class=\"fl-inline\">\\mathbf B</span>, but the test particle can be at rest in that same field. It would then feel no magnetic force.</p>"
   }
  },
  "MCQ-38": {
@@ -374,9 +374,9 @@ Feynman.add('2-26', 'answers', {
   "page": 20,
   "why": "<p>Work per time is the force dotted with velocity. Since <span class=\"fl-inline\">(\\mathbf u\\times\\mathbf B)\\cdot\\mathbf u=0</span>, only the electric force contributes.</p><span class=\"fl-display\">\\frac{d\\mathcal E}{dt}=q\\mathbf E\\cdot\\mathbf u</span><p>If <span class=\"fl-inline\">\\mathbf E</span> is also perpendicular to <span class=\"fl-inline\">\\mathbf u</span>, the instantaneous power vanishes even when the force changes the direction of motion.</p>",
   "other": {
-   "B": "<p>Magnetic field does not contribute this scalar power.</p>",
-   "C": "<p>Orientation and particle speed matter.</p>",
-   "D": "<p>A cross product would be largest when the electric force is perpendicular to the displacement, where the correct power is zero.</p>"
+   "B": "<p>This multiplies the lab power by <span class=\"fl-inline\">\\gamma_u</span>. It gives the energy change per unit proper time instead of per unit coordinate time.</p>",
+   "C": "<p>At a right angle the electric field changes the direction of motion without doing instantaneous work. The component along <span class=\"fl-inline\">\\mathbf u</span> determines the power.</p>",
+   "D": "<p>The sine of the angle appears in this magnitude, making it zero for parallel motion. That is precisely the direction giving the largest work rate at fixed speeds and field strength.</p>"
   }
  },
  "MCQ-39": {
@@ -384,9 +384,9 @@ Feynman.add('2-26', 'answers', {
   "page": 20,
   "why": "<p>The numerator <span class=\"fl-inline\">dP^\\mu</span> transforms as a four-vector, but two observers use different coordinate-time increments between its endpoints. Dividing by the particle's common proper-time increment instead gives</p><span class=\"fl-display\">K^\\mu=\\frac{dP^\\mu}{d\\tau}=\\gamma_u\\frac{dP^\\mu}{dt}.</span>",
   "other": {
-   "A": "<p>Four-momentum and its differential both transform as four-vectors. The additional frame dependence enters through the chosen time interval.</p>",
-   "B": "<p>Its components share momentum units.</p>",
-   "C": "<p>Proper-time differentiation is covariant.</p>"
+   "A": "<p>The same linear Lorentz matrix acts on both endpoint momenta. Subtraction commutes with that matrix, so their difference transforms correctly.</p>",
+   "B": "<p>Dividing the energy by <span class=\"fl-inline\">c</span> puts every entry in momentum units. The problem lies in the time interval used for the rate.</p>",
+   "C": "<p>Successive events along a massive particle's accelerating path still define timelike intervals. Integrating their proper-time increments gives the reading of a carried clock.</p>"
   }
  },
  "MCQ-40": {
@@ -394,9 +394,9 @@ Feynman.add('2-26', 'answers', {
   "page": 21,
   "why": "<p>The invariant interval gives <span class=\"fl-inline\">c^2d\\tau^2=c^2dt^2-|\\mathbf u\\,dt|^2</span>. Divide by <span class=\"fl-inline\">c^2</span> and take the positive square root. At <span class=\"fl-inline\">u=0.6c</span>, <span class=\"fl-inline\">\\gamma_u=1.25</span> and <span class=\"fl-inline\">d\\tau=0.8\\,dt</span>.</p>",
   "other": {
-   "B": "<p>The factor is inverted.</p>",
-   "C": "<p>The units do not match.</p>",
-   "D": "<p>Timelike worldlines have nonzero proper time.</p>"
+   "B": "<p>At <span class=\"fl-inline\">u=0.6c</span> this would make the moving particle accumulate <span class=\"fl-inline\">1.25</span> seconds per lab second. The timelike interval subtracts a positive spatial term, shortening the particle's elapsed time.</p>",
+   "C": "<p>The interval gives <span class=\"fl-inline\">d\\tau^2=dt^2/\\gamma_u^2</span>. Taking the future-directed square root removes one power of <span class=\"fl-inline\">\\gamma_u</span>.</p>",
+   "D": "<p>A constant nonzero speed makes the ratio of the two increments constant. Equality requires the particle to be at rest in the lab.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('2-26', 'answers', {
   "page": 21,
   "why": "<p>Proper time is the particle's invariant clock reading, so differentiating the four-momentum by it gives a four-vector. For fixed rest mass, use <span class=\"fl-inline\">d\\mathcal E/dt=\\mathbf F\\cdot\\mathbf u</span> to expand the result.</p><span class=\"fl-display\">K^\\mu=\\gamma_u\\left(\\frac{\\mathbf F\\cdot\\mathbf u}{c},\\mathbf F\\right)</span>",
   "other": {
-   "A": "<p>A chosen coordinate is not the worldline invariant parameter.</p>",
-   "C": "<p>Multiplication is not momentum-change rate.</p>",
-   "D": "<p>That is a three-vector and lacks a time component.</p>"
+   "A": "<p>Observers use different coordinate-time intervals. Multiplying this lab derivative by <span class=\"fl-inline\">\\gamma_u</span> converts it to the rate with respect to the invariant interval of the particle's clock.</p>",
+   "C": "<p>Since <span class=\"fl-inline\">d\\tau=dt/\\gamma_u</span>, dividing by that smaller time increment increases the rate by <span class=\"fl-inline\">\\gamma_u</span>.</p>",
+   "D": "<p>This drops the time component when the particle gains energy. A force parallel to <span class=\"fl-inline\">\\mathbf u</span> has <span class=\"fl-inline\">\\mathbf F\\cdot\\mathbf u\\ne0</span> for nonzero motion.</p>"
   }
  },
  "MCQ-42": {
@@ -414,9 +414,9 @@ Feynman.add('2-26', 'answers', {
   "page": 22,
   "why": "<p>The spatial part of <span class=\"fl-inline\">P^\\mu</span> is <span class=\"fl-inline\">\\mathbf p</span>, while the three-force is <span class=\"fl-inline\">\\mathbf F=d\\mathbf p/dt</span>. Multiplying by <span class=\"fl-inline\">dt/d\\tau</span> gives</p><span class=\"fl-display\">\\mathbf K=\\frac{d\\mathbf p}{d\\tau}=\\gamma_u\\mathbf F .</span><p>At instantaneous rest <span class=\"fl-inline\">\\gamma_u=1</span>, so the two spatial vectors agree.</p>",
   "other": {
-   "A": "<p>The conversion factor is inverted.</p>",
-   "B": "<p>External fields can produce nonzero force.</p>",
-   "C": "<p>A speed cannot be added to force.</p>"
+   "A": "<p>Between the same two events the particle accumulates less proper time than lab time. The same momentum change divided by the shorter interval gives a larger rate.</p>",
+   "B": "<p>The two rates agree at rest. At <span class=\"fl-inline\">u=0.6c</span>, for example, the proper-time rate for nonzero force is <span class=\"fl-inline\">1.25</span> times the coordinate-time rate.</p>",
+   "C": "<p>The cube occurs in the relation between longitudinal force and acceleration. Here <span class=\"fl-inline\">\\mathbf F</span> is already a momentum derivative. Only the clock conversion remains.</p>"
   }
  },
  "MCQ-43": {
@@ -424,9 +424,9 @@ Feynman.add('2-26', 'answers', {
   "page": 22,
   "why": "<p>Differentiate the temporal momentum <span class=\"fl-inline\">P^0=\\mathcal E/c</span> with respect to the particle's proper time. Converting to lab time brings in <span class=\"fl-inline\">\\gamma_u</span>.</p><span class=\"fl-display\">K^0=\\frac{\\gamma_u}{c}\\frac{d\\mathcal E}{dt}=\\frac{\\gamma_u}{c}\\mathbf F\\cdot\\mathbf u</span><p>A purely magnetic force is perpendicular to <span class=\"fl-inline\">\\mathbf u</span>, so it gives <span class=\"fl-inline\">K^0=0</span> even when the spatial force is nonzero.</p>",
   "other": {
-   "B": "<p>That is related to rest-frame momentum, not force.</p>",
-   "C": "<p>A cross product is spatial vector, not time component.</p>",
-   "D": "<p>Magnetic magnitude alone is not power.</p>"
+   "B": "<p>This differentiates <span class=\"fl-inline\">\\mathcal E/c</span> with respect to lab time. A four-force uses proper time, requiring the additional factor <span class=\"fl-inline\">dt/d\\tau</span>.</p>",
+   "C": "<p>The magnitudes discard the sign and direction of the work. Braking can give a negative time component, and a perpendicular force gives zero.</p>",
+   "D": "<p>A purely magnetic force can have a large cross product with velocity. Its power is zero, so it cannot generate a time component of four-force.</p>"
   }
  },
  "MCQ-44": {
