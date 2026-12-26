@@ -495,12 +495,12 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Any ocular control loop can oscillate if correction is too strong relative to delay. A simplified discrete error rule is</p><span class=\"fl-display\">e_{n+1}=(1-g)e_n</span><p>where <i>g</i> is loop gain. For <i>0&lt;g&lt;1</i>, error decays without sign reversal. For <i>1&lt;g&lt;2</i>, it alternates while shrinking. At <i>g≥2</i>, the simple loop fails to converge.</p>",
+    "body": "<p>Suppose each correction removes a fraction <span class=\"fl-inline\">g</span> of the current defocus. The error left after one step is</p><span class=\"fl-display\">e_{n+1}=(1-g)e_n</span><p>For <span class=\"fl-inline\">0&lt;g&lt;1</span> the error shrinks on the same side of focus. At <span class=\"fl-inline\">g=1</span> the ideal controller reaches focus in one step. For <span class=\"fl-inline\">1&lt;g&lt;2</span> it alternates while shrinking. At <span class=\"fl-inline\">g=2</span> it alternates without decaying, and for <span class=\"fl-inline\">g&gt;2</span> its magnitude grows. Extra delays would require a different stability calculation.</p>",
     "heading": "Workshop 15 - Feedback stability",
     "major": true
    },
    {
-    "body": "<p>If initial defocus is <i>2.0 D</i> and <i>g=0.60</i>, successive errors are <i>2.0,0.80,0.32,0.128 D</i>. Biological loops are continuous and nonlinear, but the calculation explains why gain and latency must be coordinated.</p>",
+    "body": "<p>Start with <span class=\"fl-inline\">2.0\\,\\mathrm D</span> of defocus. For a gain of <span class=\"fl-inline\">0.60</span>, how many steps bring the error below <span class=\"fl-inline\">0.15\\,\\mathrm D</span>?</p><p><b>Solution.</b> Each step leaves <span class=\"fl-inline\">40\\%</span> of the preceding error. Iterate the same multiplier.</p><span class=\"fl-display\">e_n=(2.0\\,\\mathrm D)(0.40)^n</span><span class=\"fl-display\">(e_1,e_2,e_3)=(0.80,0.32,0.128)\\,\\mathrm D.</span><p>It takes three steps. With gain <span class=\"fl-inline\">1.40</span>, the multiplier would be <span class=\"fl-inline\">-0.40</span>. The error would have the same magnitude after three steps but the opposite sign. The ideal model isolates the effect of gain. Actual accommodation also involves delays and nonlinear response.</p>",
     "heading": "Worked Example 26 - Accommodation steps",
     "kind": "example"
    },
@@ -526,7 +526,7 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A grating repeats every <i>0.25<sup>°</sup></i>. Its spatial frequency is <i>1/0.25=4</i> cycles per degree. If threshold Michelson contrast is <i>0.02</i>, contrast sensitivity is <i>50</i>.</p>",
+    "body": "<p>At the detection threshold a grating repeats every <span class=\"fl-inline\">0.25^\\circ</span>. Its peak and trough luminances are <span class=\"fl-inline\">51</span> and <span class=\"fl-inline\">49\\,\\mathrm{cd/m^2}</span>. At which spatial frequency should we plot the contrast sensitivity, and how high is the point?</p><p><b>Solution.</b> Invert the angle per cycle for the horizontal coordinate. Compute the Michelson contrast before inverting it for the vertical coordinate.</p><span class=\"fl-display\">f=\\frac{1}{0.25^\\circ}=4\\ \\text{cycles per degree},</span><span class=\"fl-display\">C_{\\rm th}=\\frac{51-49}{51+49}=0.02,\\qquad S=\\frac1{C_{\\rm th}}=50.</span><p>Doubling both luminances leaves this contrast unchanged. Whether the observer's threshold also stays fixed requires a new measurement.</p>",
     "heading": "Worked Example 27 - From period to frequency",
     "kind": "example"
    },
@@ -546,12 +546,12 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Scaling arguments reveal what a full model must respect. Pupil collection grows as <i>D<sup>2</sup></i>; circular-aperture blur falls roughly as <i>1/D</i>; compound-facet sampling grows as <i>δ/r</i>; facet diffraction falls as <i>1/δ</i>; shot-noise signal-to-noise grows as <i>√(N)</i>; and sampling angle falls as receptor spacing divided by focal length. A proposed design that contradicts one of these trends needs an explicit compensating mechanism.</p><p>Scaling also prevents false precision. The compound-eye derivation predicts a geometric-mean size even when facet shape and waveguide physics are unknown. The coefficient may move, but a claimed optimum ten thousand times away demands new physics or a missing cost. Use order-of-magnitude results to audit detailed simulations, not to replace them.</p>",
+    "body": "<p>Pupil area grows as <span class=\"fl-inline\">D^2</span>, the ideal circular-aperture blur angle falls as <span class=\"fl-inline\">1/D</span>, and the shot-noise-limited signal-to-noise ratio grows as <span class=\"fl-inline\">\\sqrt N</span>. Retinal sampling angle depends on receptor spacing divided by focal length. Enlarging the pupil alone leaves this last angle unchanged.</p><p>For a compound eye of radius <span class=\"fl-inline\">r</span> and facet diameter <span class=\"fl-inline\">\\delta</span>, the sampling angle scales as <span class=\"fl-inline\">\\delta/r</span> and the diffraction angle as <span class=\"fl-inline\">\\lambda/\\delta</span>. Balancing them predicts <span class=\"fl-inline\">\\delta\\sim\\sqrt{\\lambda r}</span>. Facet shape and waveguide physics can change the coefficient. If a detailed model predicts a vastly different scale, look for an additional constraint such as a minimum photon count.</p>",
     "heading": "Workshop 22 - Scaling laws before detailed simulation",
     "major": true
    },
    {
-    "body": "<p>Double a circular aperture diameter while keeping focal length and wavelength fixed. Ideal diffraction angle halves, collected photon number quadruples, and shot-noise-limited signal-to-noise doubles. If aberrations grow strongly for marginal rays, actual resolution may not halve. Three favorable ideal trends do not remove a neglected fourth effect.</p>",
+    "body": "<p>Double the diameter <span class=\"fl-inline\">D</span> of a circular aperture while holding focal length, wavelength, exposure and illumination fixed. Does this double the resolution of the whole system?</p><p><b>Solution.</b> With unchanged transmission the ratios for diffraction angle, photon count and shot-noise-limited signal-to-noise ratio are</p><span class=\"fl-display\">\\frac{\\theta'}{\\theta}=\\frac{D}{2D}=\\frac12,\\qquad \\frac{N'}{N}=\\frac{(2D)^2}{D^2}=4,\\qquad \\frac{\\sqrt{N'}}{\\sqrt N}=2.</span><p>For example, if receptor sampling already requires a separation of <span class=\"fl-inline\">3</span> arcminutes and diffraction improves from <span class=\"fl-inline\">2</span> to <span class=\"fl-inline\">1</span> arcminute, sampling still sets the coarser scale. Aberrations of marginal rays can impose an additional limit.</p>",
     "heading": "Worked Example 28 - Coupled scaling",
     "kind": "example"
    },
