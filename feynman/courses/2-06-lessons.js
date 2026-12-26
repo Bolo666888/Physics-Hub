@@ -15,7 +15,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>In electrostatics, <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i>, so Gauss' law becomes</p><span class=\"fl-display\">\\nabla ^2\\phi =-\\frac{\\rho }{\\epsilon_0 }</span><p>In charge-free space, ∇ <i><sup>2</sup>φ=0</i>. Dirichlet data prescribe <i>φ</i> on a boundary; Neumann data prescribe its normal derivative, with an additive constant left free.</p><p>Taking the divergence of <i>-</i> ∇ <i>φ</i> supplies both the Laplacian and the minus sign. To prove uniqueness for fixed boundary potential, subtract two candidate solutions. Their difference is harmonic and zero on the boundary. The maximum principle or an energy integral forces that difference to vanish everywhere.</p>",
+    "body": "<p>In electrostatics <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>. Substitute into <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0</span> to get Poisson’s equation.</p><span class=\"fl-display\">\\nabla ^2\\phi =-\\frac{\\rho }{\\epsilon_0 }</span><p>Fixed boundary potentials are Dirichlet data. For two solutions with the same sources and boundary values, their difference is harmonic with zero boundary values. On a bounded domain its maximum and minimum occur on the boundary, so the difference vanishes throughout.</p><p>Prescribing <span class=\"fl-inline\">\\partial_n\\phi</span> instead gives Neumann data. Integrating Poisson’s equation over the volume and applying the divergence theorem supplies a consistency condition.</p><span class=\"fl-display\">\\oint_{\\partial V}\\partial_n\\phi\\,dA=-\\frac{Q_{\\rm inside}}{\\epsilon_0}</span><p>For a connected region with compatible data, one additive constant remains free. A reference potential fixes that constant.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -39,6 +39,12 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Adding 7 V leaves every derivative unchanged, so the two solutions give identical outward fields and can satisfy the same compatible Neumann data. Grounding fixes an actual potential value. At the grounded boundary the two answers would differ by 7 V, so at most one satisfies that condition.</p>"
+   },
+   {
+    "heading": "Self-check · Can all six readings be correct?",
+    "kind": "check",
+    "body": "<p>A charge-free cube of side <span class=\"fl-inline\">L</span> has a uniform outward normal field <span class=\"fl-inline\">E_0&gt;0</span> on five faces. What must the <b>average</b> outward normal field on the sixth be? Could a different voltage zero make all six readings positive?</p>",
+    "answer": "<p>The signed flux over the full boundary must vanish. Since all faces have the same area,</p><span class=\"fl-display\">5E_0L^2+\\overline{E}_{n,6}L^2=0</span><p>so the sixth face must average <span class=\"fl-inline\">-5E_0</span>. An offset in <span class=\"fl-inline\">\\phi</span> leaves each normal derivative unchanged. Positive readings on all six faces would imply positive enclosed charge or an error in the data.</p>"
    }
   ]
  },
@@ -58,7 +64,7 @@ Feynman.add('2-06', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For charges <i>+q</i> and <i>-q</i> separated by <b><i>d</i></b> from negative to positive, <b><i>p</i></b> <i>=q</i> <b><i>d</i></b>. Far away,</p><span class=\"fl-display\">\\phi =\\frac{\\mathbf p\\cdot \\hat{\\mathbf r}}{4\\pi\\epsilon_0r^2},\\quad \\mathbf E=\\frac{3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p}{4\\pi\\epsilon_0r^3}</span><p>Start from the exact two-charge potentials and expand <i>1/|</i> <b><i>r</i></b> <i>-/+</i> <b><i>d</i></b> <i>/2|</i> to first order in <i>d/r</i>. The monopole pieces cancel because total charge is zero. The surviving projection is <b><i>p</i></b> <i>·</i> <span class=\"fl-inline\">\\hat{\\mathbf{r}}</span>. Differentiating the approximate potential gives the field.</p>",
+    "body": "<p>Place <span class=\"fl-inline\">+q</span> at <span class=\"fl-inline\">\\mathbf d/2</span> and <span class=\"fl-inline\">-q</span> at <span class=\"fl-inline\">-\\mathbf d/2</span>, so <span class=\"fl-inline\">\\mathbf p=q\\mathbf d</span> points from negative to positive. For <span class=\"fl-inline\">r\\gg|\\mathbf d|</span>, expand both inverse distances.</p><span class=\"fl-display\">\\frac{1}{|\\mathbf r\\mp\\mathbf d/2|}\\simeq\\frac1r\\pm\\frac{\\hat{\\mathbf r}\\cdot\\mathbf d}{2r^2}</span><p>Subtracting cancels the common <span class=\"fl-inline\">1/r</span> term and doubles the projection term. Keeping the leading dipole potential and taking its negative gradient gives</p><span class=\"fl-display\">\\phi =\\frac{\\mathbf p\\cdot \\hat{\\mathbf r}}{4\\pi\\epsilon_0r^2},\\quad \\mathbf E=\\frac{3(\\mathbf p\\cdot \\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p}{4\\pi\\epsilon_0r^3}</span><p>These expressions are exact for an ideal point dipole away from its location. For the centered pair the next potential term is cubic in the separation because even powers cancel in the subtraction.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -82,6 +88,17 @@ Feynman.add('2-06', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>With direction fixed, the angular factors are unchanged. The potential falls as <span class=\"fl-inline\">1/r^2</span> and becomes one quarter as large. The field is a spatial derivative and falls as <span class=\"fl-inline\">1/r^3</span>, becoming one eighth as large. For a physical pair of charges this scaling applies far from the pair compared with its separation.</p>"
+   },
+   {
+    "heading": "Worked Example · How far away is far enough?",
+    "kind": "example",
+    "body": "<p>Two charges <span class=\"fl-inline\">\\pm q</span> lie at <span class=\"fl-inline\">z=\\pm d/2</span>. At <span class=\"fl-inline\">z&gt;d/2</span>, how close is the dipole potential to the exact potential? Measure error as a fraction of the exact value.</p><p><b>Solution.</b> On the axis the distances are <span class=\"fl-inline\">z-d/2</span> and <span class=\"fl-inline\">z+d/2</span>. With <span class=\"fl-inline\">k=1/(4\\pi\\epsilon_0)</span>, subtract the exact terms first.</p><span class=\"fl-display\">\\phi_{\\rm exact}=kq\\left(\\frac1{z-d/2}-\\frac1{z+d/2}\\right)</span><span class=\"fl-display\">=\\frac{kqd}{z^2-d^2/4}</span><p>The dipole expression <span class=\"fl-inline\">\\phi_{\\rm dip}=kqd/z^2</span> underestimates this value. The fractional shortfall is particularly simple.</p><span class=\"fl-display\">1-\\frac{\\phi_{\\rm dip}}{\\phi_{\\rm exact}}=\\frac{d^2}{4z^2}</span><p>At <span class=\"fl-inline\">z=5d</span> the error is exactly <span class=\"fl-inline\">1\\%</span>. To keep it strictly below <span class=\"fl-inline\">1\\%</span>, move farther than <span class=\"fl-inline\">5d</span> from the midpoint along this axis.</p>"
+   },
+   {
+    "heading": "Self-check · Does the same tolerance hold for the field?",
+    "kind": "check",
+    "body": "<p>At <span class=\"fl-inline\">z=5d</span>, the axial potential of this pair is reproduced to <span class=\"fl-inline\">1\\%</span>. Is the axial field also accurate to <span class=\"fl-inline\">1\\%</span>?</p>",
+    "answer": "<p>Differentiate the exact expression before comparing. For <span class=\"fl-inline\">z&gt;d/2</span>,</p><span class=\"fl-display\">E_{\\rm exact}=\\frac{2kqdz}{(z^2-d^2/4)^2},\\qquad E_{\\rm dip}=\\frac{2kqd}{z^3}.</span><p>Their ratio <span class=\"fl-inline\">E_{\\rm dip}/E_{\\rm exact}=(1-d^2/4z^2)^2</span> is <span class=\"fl-inline\">0.9801</span> at <span class=\"fl-inline\">5d</span>. The field falls short by <span class=\"fl-inline\">1.99\\%</span>. Taking the derivative changes the relative size of the correction.</p>"
    }
   ]
  },
