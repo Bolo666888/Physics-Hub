@@ -243,12 +243,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>Rhodopsin is densely packed in</p>",
+   "prompt": "<p>Which structure provides a large membrane area for rhodopsin within a single rod cell?</p>",
    "choices": [
-    "iris radial muscles.",
-    "rod outer-segment discs.",
-    "corneal collagen only.",
-    "optic-nerve myelin only."
+    "The circular muscle of the iris.",
+    "The stacked discs in the rod's outer segment.",
+    "The transparent tissue at the front of the cornea.",
+    "The axons carrying retinal output along the optic nerve."
    ],
    "section": "3"
   },
@@ -267,12 +267,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Modern rod phototransduction is best described as</p>",
+   "prompt": "<p>Which sequence describes the response of a rod to an absorbed photon?</p>",
    "choices": [
-    "a single classical electron flying unchanged down the whole rod.",
-    "direct lens motion after every photon.",
-    "spontaneous emission from the optic disc.",
-    "photoisomerization followed by an amplified biochemical cascade."
+    "The pupil contracts first, causing a change in the rod pigment.",
+    "The activated pigment leaves cyclic GMP unchanged and changes lens curvature directly.",
+    "A pulse from the optic nerve initiates the light-sensitive molecular transition.",
+    "A molecular configuration changes, triggering a cascade that modifies the rod's membrane current."
    ],
    "section": "3"
   },
@@ -291,12 +291,12 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>Why do conjugated molecular chains often absorb strongly in or near the visible?</p>",
+   "prompt": "<p>Why can a conjugated molecular chain in a visual pigment absorb a visible photon efficiently?</p>",
    "choices": [
-    "They contain macroscopic wires.",
-    "Their delocalized electronic states support strong optical transitions.",
-    "They violate energy conservation.",
-    "They focus light geometrically."
+    "An extended chain must behave like a macroscopic conductor at every frequency.",
+    "Delocalized electronic states can have an allowed transition with an energy gap in the visible range.",
+    "Conjugation permits absorption at any frequency regardless of the molecular energy levels.",
+    "The entire molecule acts as a geometrical lens focusing the photon onto a single atom."
    ],
    "section": "3"
   },
@@ -435,24 +435,24 @@ Feynman.add('1-36', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>The similarity of vertebrate and cephalopod camera eyes is an example of</p>",
+   "prompt": "<p>In the comparison between vertebrate and cephalopod eyes, what term describes the independent development of similar camera-like optics?</p>",
    "choices": [
-    "divergent refraction.",
-    "lateral inhibition.",
-    "color metamerism.",
-    "convergent evolution."
+    "Chromatic adaptation.",
+    "Lateral inhibition.",
+    "Metamerism.",
+    "Convergent evolution."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A major retinal-layout difference is that</p>",
+   "prompt": "<p>Which feature of a cephalopod camera eye avoids the vertebrate optic-disc blind spot?</p>",
    "choices": [
-    "cephalopod photoreceptors face incoming light without a vertebrate-like optic-disc exit through the receptor sheet.",
-    "cephalopods have no lens.",
-    "vertebrates have compound ommatidia.",
-    "neither eye forms an image."
+    "The wiring runs behind receptors that face the incoming light.",
+    "A lens directs all incident light around the missing receptor region.",
+    "Individual facets form separate directional samples in place of a retina.",
+    "A second eye fills in the missing information before it reaches the receptors."
    ],
    "section": "5"
   },

@@ -202,11 +202,11 @@ Feynman.add('1-36', 'answers', {
  "MCQ-21": {
   "answer": "B",
   "page": 11,
-  "why": "<p>Rod outer segments contain stacks of membrane discs carrying dense rhodopsin. This geometry provides large absorbing area within a narrow receptor.</p><p>It names rhodopsin's characteristic cellular location.</p>",
+  "why": "<p>Stacking many discs inside a narrow outer segment increases the membrane area available for pigment. The geometry provides many opportunities for absorption along the path of incoming light.</p>",
   "other": {
-   "A": "<p>Iris muscle controls pupil size and does not store rod pigment.</p>",
-   "C": "<p>Cornea is transparent focusing tissue.</p>",
-   "D": "<p>Myelin supports axons and is not the visual-pigment reservoir.</p>"
+   "A": "<p>This muscle changes pupil size. It regulates incoming light before that light reaches the rod's absorbing membranes.</p>",
+   "C": "<p>The cornea refracts light at the front of the eye. The rod is a receptor at the retina.</p>",
+   "D": "<p>Those axons carry signals after retinal processing. Rhodopsin absorbs the incident light at an earlier stage.</p>"
   }
  },
  "MCQ-22": {
@@ -222,11 +222,11 @@ Feynman.add('1-36', 'answers', {
  "MCQ-23": {
   "answer": "D",
   "page": 12,
-  "why": "<p>One absorbed photon can activate rhodopsin, transducin, phosphodiesterase, cyclic-GMP changes, and ion-channel modulation. The cascade provides molecular amplification.</p><p>It summarizes the established sequence at the needed level.</p>",
+  "why": "<p>Photon absorption changes the configuration of retinal in rhodopsin. The activated pigment triggers a cascade involving transducin and phosphodiesterase. Cyclic GMP decreases, closing gated channels and changing the electrical signal. Several stages can amplify the effect of the initiating photon.</p>",
   "other": {
-   "A": "<p>The historical sliding-electron image is not modern phototransduction.</p>",
-   "B": "<p>Lens motion is controlled at the organ level, not per photon.</p>",
-   "C": "<p>The optic disc lacks photoreceptors.</p>"
+   "A": "<p>Pupil feedback can follow a retinal signal. It cannot explain how that initial light response was generated inside the rod.</p>",
+   "B": "<p>The signal is amplified within the receptor and affects membrane current. Lens curvature is controlled by a separate mechanism.</p>",
+   "C": "<p>In this sequence the incident photon starts the response in the rod. Output spikes arise downstream after retinal processing.</p>"
   }
  },
  "MCQ-24": {
@@ -242,11 +242,11 @@ Feynman.add('1-36', 'answers', {
  "MCQ-25": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Conjugation creates delocalized molecular orbitals with energy separations and transition strengths that can lie in the visible. Protein environment further tunes visual pigments.</p><p>It gives the quantum-chemical reason without overclaiming a classical trajectory.</p>",
+  "why": "<p>The relevant comparison is between a transition energy and <span class=\"fl-inline\">hc/\\lambda</span>. For example, a <span class=\"fl-inline\">500\\,\\mathrm{nm}</span> photon carries about <span class=\"fl-inline\">1240/500=2.48\\,\\mathrm{eV}</span>. Conjugation can bring an allowed electronic transition into this range, and the surrounding protein can shift its energy.</p>",
   "other": {
-   "A": "<p>Molecular chains are not macroscopic conducting wires.</p>",
-   "C": "<p>Absorption conserves total energy.</p>",
-   "D": "<p>Molecular electronic absorption is not geometric focusing.</p>"
+   "A": "<p>Delocalization over part of a molecule still allows discrete electronic levels. A continuous conducting path through the receptor is unnecessary.</p>",
+   "C": "<p>Energy conservation still requires an available excitation. Delocalization changes the available states and the coupling between them.</p>",
+   "D": "<p>Concentrating light and absorbing light are different effects. Absorption requires a molecular transition that couples to the field.</p>"
   }
  },
  "MCQ-26": {
@@ -362,21 +362,21 @@ Feynman.add('1-36', 'answers', {
  "MCQ-37": {
   "answer": "D",
   "page": 15,
-  "why": "<p>Vertebrates and cephalopods independently evolved lens-based image-forming eyes. Similar physical demands produced similar high-level solutions despite separate ancestry.</p><p>Independent arrival at analogous form is convergent evolution.</p>",
+  "why": "<p>Both designs use an aperture and a lens to form an image on a receptor sheet. The shared optical function arose through different evolutionary histories. Their different receptor orientations illustrate why similar optics need not imply identical anatomy.</p>",
   "other": {
-   "A": "<p>Refraction describes ray bending, not evolutionary similarity.</p>",
-   "B": "<p>Lateral inhibition is a neural computation.</p>",
-   "C": "<p>Metamerism concerns spectral matches.</p>"
+   "A": "<p>Adaptation describes a change in response with viewing conditions. It does not describe how similar optical architectures arose in separate lineages.</p>",
+   "B": "<p>Lateral inhibition changes a receptor pathway's response depending on neighboring signals. The question concerns the origin of a shared optical design.</p>",
+   "C": "<p>A metameric pair consists of different spectra that give one observer the same color match. This concept concerns stimuli and responses within a visual system.</p>"
   }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Cephalopod photoreceptors face incident light and their wiring exits behind the receptor layer. Vertebrate wiring lies in front and passes through at the optic disc.</p><p>It identifies the well-known orientation and blind-spot difference.</p>",
+  "why": "<p>In the vertebrate layout the output fibers exit through a region without photoreceptors. The cephalopod layout routes the fibers from behind the receptors, so a corresponding exit through the image-sampling layer is unnecessary.</p>",
   "other": {
-   "B": "<p>Cephalopods possess a focusing lens.</p>",
-   "C": "<p>Vertebrate eyes are camera type, not ommatidial compound arrays.</p>",
-   "D": "<p>Both systems form retinal images.</p>"
+   "B": "<p>Both camera designs can focus an image. The difference concerns whether output fibers must pass through the receptor sheet.</p>",
+   "C": "<p>That describes a compound eye. The cephalopod example uses a camera-style lens and retina.</p>",
+   "D": "<p>Binocular viewing may conceal a gap in experience. It does not remove the anatomical gap from either retinal sheet.</p>"
   }
  },
  "MCQ-39": {
