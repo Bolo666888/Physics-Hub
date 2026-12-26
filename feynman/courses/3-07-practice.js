@@ -303,60 +303,60 @@ Feynman.add('3-07', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>For one exact energy eigenstate and a time-independent observable, how does the expectation value depend on time?</p>",
+   "prompt": "<p>A fixed observable <span class=\"fl-inline\">O</span> does not commute with a time-independent Hamiltonian <span class=\"fl-inline\">H</span>. If the system starts in an exact energy eigenstate, how does <span class=\"fl-inline\">\\langle O\\rangle</span> evolve?</p>",
    "choices": [
-    "It oscillates at <i>E/</i>ℏ even when the observable is time independent.",
+    "It oscillates at <span class=\"fl-inline\">E/\\hbar</span> because the ket rotates.",
     "It remains constant.",
-    "It decays because the state phase rotates.",
-    "It is defined only when the eigenvalue is zero."
+    "It changes because the commutator is nonzero as an operator.",
+    "It is always zero because the observables lack a common eigenbasis."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Can a stationary state have nonzero momentum?</p>",
+   "prompt": "<p>A free particle on a ring of circumference <span class=\"fl-inline\">L</span> has a stationary traveling mode with <span class=\"fl-inline\">k=2\\pi n/L</span>, <span class=\"fl-inline\">n\\ne0</span>. Can it carry a steady probability current?</p>",
    "choices": [
-    "A stationary density forces zero momentum.",
-    "Only if the total energy is zero.",
-    "Only during the instant of a momentum measurement.",
-    "A stationary state can have nonzero momentum, as for a traveling mode on a ring."
+    "No, because its position density is time independent.",
+    "No, because periodicity requires equal waves going both ways.",
+    "Yes, but its current must reverse after half a period of its phase.",
+    "Yes, the uniform density can coexist with momentum <span class=\"fl-inline\">\\hbar k</span> around the ring."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>What is the beat angular frequency for <i>E<sub>1</sub>,E<sub>2</sub></i>?</p>",
+   "prompt": "<p>Two distinct energy components <span class=\"fl-inline\">E_1</span> and <span class=\"fl-inline\">E_2</span> interfere in a fixed analyzer. What is the beat angular frequency?</p>",
    "choices": [
-    "<i>(E<sub>1</sub>+E<sub>2</sub>)/</i>ℏ.",
-    "<i>|E<sub>2</sub>-E<sub>1</sub>|/</i>ℏ.",
-    "<i>E<sub>1</sub>E<sub>2</sub>/</i>ℏ.",
-    "Zero for every superposition of energy eigenstates."
+    "<span class=\"fl-inline\">|E_1+E_2|/\\hbar</span>",
+    "<span class=\"fl-inline\">|E_2-E_1|/\\hbar</span>",
+    "<span class=\"fl-inline\">|E_2-E_1|/h</span>",
+    "<span class=\"fl-inline\">|E_2-E_1|/(2\\hbar)</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>A coherent state <i>a|1</i>⟩<i>+b|2</i>⟩ receives an energy offset <i>A</i> only on <i>|2</i>⟩ for time <i>T</i>. What observable change can result?</p>",
+   "prompt": "<p>Both coefficients in <span class=\"fl-inline\">a|1\\rangle+b|2\\rangle</span> are nonzero. An extra energy <span class=\"fl-inline\">A</span> is applied only to state <span class=\"fl-inline\">|2\\rangle</span> for time <span class=\"fl-inline\">T</span> without mixing the states. What effect can be detected after recombination?</p>",
    "choices": [
     "It is still only a global phase.",
-    "The affected component loses normalization.",
-    "The relative component phase gains <span class=\"fl-inline\">e^{-iAT/\\hbar}</span> and can shift interference.",
-    "The offset automatically destroys coherence."
+    "The population of state <span class=\"fl-inline\">|2\\rangle</span> changes by a factor <span class=\"fl-inline\">\\cos^2(AT/\\hbar)</span>.",
+    "The amplitude ratio gains the factor <span class=\"fl-inline\">e^{-iAT/\\hbar}</span>, shifting an interference signal.",
+    "Even a precisely controlled offset eliminates the interference term."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>With exponential population decay and a stable lower level, how does shortening the upper-level lifetime affect the natural linewidth?</p>",
+   "prompt": "<p>An emission line has only natural broadening, with exponential upper-level population decay into a stable lower level. What happens to the full width at half maximum in angular frequency when the lifetime halves?</p>",
    "choices": [
-    "It narrows the natural line.",
-    "It leaves lifetime width unchanged.",
-    "It moves the transition frequency to zero without broadening.",
-    "It broadens the line."
+    "It halves.",
+    "It remains fixed if the line center stays the same.",
+    "It quadruples.",
+    "It doubles."
    ],
    "section": "1"
   },
@@ -366,21 +366,21 @@ Feynman.add('3-07', 'practice', {
    "prompt": "<p>For the plane wave <span class=\"fl-inline\">e^{i(\\mathbf{p}\\cdot\\mathbf{r}-Et)/\\hbar}</span>, which operator derivatives return momentum and energy?</p>",
    "choices": [
     "<span class=\"fl-inline\">-i\\hbar\\nabla</span> gives the momentum and <span class=\"fl-inline\">i\\hbar\\partial_t</span> the energy.",
-    "The spatial gradient extracts energy and the time derivative extracts momentum.",
-    "Both derivatives return position.",
-    "A plane wave is an eigenfunction of neither generator."
+    "<span class=\"fl-inline\">+i\\hbar\\nabla</span> gives <span class=\"fl-inline\">\\mathbf p</span> and <span class=\"fl-inline\">i\\hbar\\partial_t</span> gives <span class=\"fl-inline\">E</span>.",
+    "<span class=\"fl-inline\">-i\\hbar\\nabla</span> gives <span class=\"fl-inline\">\\mathbf p</span> and <span class=\"fl-inline\">-i\\hbar\\partial_t</span> gives <span class=\"fl-inline\">E</span>.",
+    "<span class=\"fl-inline\">+i\\hbar\\nabla</span> gives <span class=\"fl-inline\">\\mathbf p</span> and <span class=\"fl-inline\">-i\\hbar\\partial_t</span> gives <span class=\"fl-inline\">E</span>."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>What happens to a free particle's de Broglie wavelength as its nonzero momentum magnitude increases?</p>",
+   "prompt": "<p>A beam's momentum magnitude doubles from <span class=\"fl-inline\">p</span> to <span class=\"fl-inline\">2p</span>. How does its de Broglie wavelength change?</p>",
    "choices": [
-    "It increases in direct proportion.",
-    "It decreases.",
-    "It remains fixed.",
-    "It becomes imaginary for every increase in momentum."
+    "It doubles.",
+    "It halves.",
+    "It falls to one quarter.",
+    "It stays fixed if the mass stays fixed."
    ],
    "section": "2"
   },
@@ -389,10 +389,10 @@ Feynman.add('3-07', 'practice', {
    "page": 10,
    "prompt": "<p>For a one-dimensional packet with <span class=\"fl-inline\">E(p)=p^2/(2M)</span>, what happens to its group velocity when the nonzero central momentum is reversed?</p>",
    "choices": [
-    "It remains in the original direction.",
+    "The group velocity is unchanged because the energy is even in momentum.",
     "Group velocity reverses.",
-    "It becomes exactly <i>c</i>.",
-    "It changes the particle mass instead of velocity."
+    "The group velocity becomes zero because the two momenta cancel.",
+    "The group speed doubles because the momentum changes by <span class=\"fl-inline\">2|p|</span>."
    ],
    "section": "2"
   },
@@ -404,7 +404,7 @@ Feynman.add('3-07', 'practice', {
     "By selecting one exact momentum eigenstate.",
     "By averaging energies without coherent phases.",
     "By coherently combining a range of momenta with suitable phases.",
-    "By measuring a global phase."
+    "By changing all plane-wave phases by the same amount."
    ],
    "section": "2"
   },
@@ -414,9 +414,9 @@ Feynman.add('3-07', 'practice', {
    "prompt": "<p>When can translation at a single group velocity be a poor description of a localized wave packet?</p>",
    "choices": [
     "When dispersion makes the group velocity vary substantially across its occupied spectrum.",
-    "For every sufficiently narrow packet, even with nearly linear dispersion.",
-    "Only when the packet is an exact stationary energy state.",
-    "Whenever the particle has nonzero mass, regardless of bandwidth."
+    "When every occupied component has the same group velocity.",
+    "Whenever the phase velocity differs from the group velocity.",
+    "Whenever the central momentum is zero."
    ],
    "section": "2"
   },

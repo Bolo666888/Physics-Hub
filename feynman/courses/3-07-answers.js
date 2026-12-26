@@ -254,9 +254,9 @@ Feynman.add('3-07', 'answers', {
   "page": 12,
   "why": "<p>For an energy eigenket the time-dependent bra and ket carry opposite phases. For any fixed observable <span class=\"fl-inline\">O</span>,</p><span class=\"fl-display\">\\langle O\\rangle_t=e^{iEt/\\hbar}e^{-iEt/\\hbar}\\langle E|O|E\\rangle</span><span class=\"fl-display\">=\\langle E|O|E\\rangle.</span><p>This result only needs the state to have a definite energy. The observable need not commute with the Hamiltonian.</p>",
   "other": {
-   "A": "<p>A common eigenstate phase cancels from the expectation.</p>",
-   "C": "<p>Unit-modulus phase does not cause decay.</p>",
-   "D": "<p>Stationarity does not require zero energy.</p>"
+   "A": "<p>The phase in the ket and its complex conjugate in the bra multiply to one in the expectation value.</p>",
+   "C": "<p>The expectation of that commutator in an energy eigenstate is <span class=\"fl-inline\">E\\langle O\\rangle-E\\langle O\\rangle=0</span>. Other states can behave differently.</p>",
+   "D": "<p>Adding an identity term to <span class=\"fl-inline\">O</span> shifts its mean while leaving the commutator unchanged. Noncommutation cannot require a zero mean.</p>"
   }
  },
  "MCQ-27": {
@@ -264,9 +264,9 @@ Feynman.add('3-07', 'answers', {
   "page": 12,
   "why": "<p>On a free ring of circumference <span class=\"fl-inline\">L</span> choose <span class=\"fl-inline\">k=2\\pi n/L</span> with <span class=\"fl-inline\">n\\ne0</span>. A stationary momentum eigenstate has wavefunction</p><span class=\"fl-display\">\\psi(x,t)=L^{-1/2}e^{i(kx-Et/\\hbar)}.</span><p>Its density is the constant <span class=\"fl-inline\">1/L</span>, yet its momentum is <span class=\"fl-inline\">\\hbar k</span>. It even carries a steady probability current <span class=\"fl-inline\">\\hbar k/(mL)</span>.</p>",
   "other": {
-   "A": "<p>A momentum-energy plane wave can be stationary in its density.</p>",
-   "B": "<p>Zero energy is not required.</p>",
-   "C": "<p>Stationarity is an evolution property, not a measurement instant.</p>"
+   "A": "<p>A stationary density requires the same current entering and leaving a small arc. A constant current can satisfy that balance.</p>",
+   "B": "<p>Each traveling factor <span class=\"fl-inline\">e^{ikx}</span> with <span class=\"fl-inline\">kL=2\\pi n</span> is periodic on its own. Equal counterpropagating amplitudes are optional.</p>",
+   "C": "<p>A global minus sign affects the ket and its conjugate together. The probability current is unchanged.</p>"
   }
  },
  "MCQ-28": {
@@ -274,9 +274,9 @@ Feynman.add('3-07', 'answers', {
   "page": 13,
   "why": "<p>Divide the dynamical phase of component two by that of component one. The ratio is <span class=\"fl-inline\">e^{-i(E_2-E_1)t/\\hbar}</span>, so an interference term completes a cycle in <span class=\"fl-inline\">2\\pi\\hbar/|E_2-E_1|</span> for unequal energies. The beat angular frequency is therefore</p><span class=\"fl-display\">\\omega_b=\\frac{|E_2-E_1|}{\\hbar}.</span>",
   "other": {
-   "A": "<p>Beats use a difference, not a sum.</p>",
-   "C": "<p>This has wrong dimensions for angular frequency.</p>",
-   "D": "<p>Different coherent phase rates generally produce a beat.</p>"
+   "A": "<p>The detector probability contains the product of one amplitude with the conjugate of the other. Conjugation makes their phase rates subtract.</p>",
+   "C": "<p>This is the beat frequency in cycles per second. Converting cycles to radians multiplies it by <span class=\"fl-inline\">2\\pi</span>.</p>",
+   "D": "<p>A sum of two waves can display a half-difference inside a cosine amplitude. Squaring that amplitude gives the full difference frequency in the counts.</p>"
   }
  },
  "MCQ-29": {
@@ -284,9 +284,9 @@ Feynman.add('3-07', 'answers', {
   "page": 13,
   "why": "<p>After removing the known unshifted evolution, the two components are</p><span class=\"fl-display\">a|1\\rangle+b e^{-iAT/\\hbar}|2\\rangle.</span><p>The populations are unchanged, but a coherent recombination can compare the phases. For <span class=\"fl-inline\">AT=\\pi\\hbar</span> the shifted component reverses sign and a constructive contribution can become destructive.</p>",
   "other": {
-   "A": "<p>A state-selective shift changes a relative phase.</p>",
-   "B": "<p>Unitary phase evolution preserves each component magnitude.</p>",
-   "D": "<p>A coherent Hamiltonian shift does not itself dephase.</p>"
+   "A": "<p>Only the second component acquires the extra phase. The first supplies a reference against which that phase can be observed.</p>",
+   "B": "<p>A diagonal offset multiplies the amplitude by a factor of unit modulus. Population changes require subsequent mixing or another process.</p>",
+   "D": "<p>A reproducible phase shifts the fringe location. Fluctuations among runs can wash out fringes if the phases are averaged.</p>"
   }
  },
  "MCQ-30": {
@@ -294,9 +294,9 @@ Feynman.add('3-07', 'answers', {
   "page": 13,
   "why": "<p>For exponential population decay <span class=\"fl-inline\">e^{-t/\\tau}</span> the amplitude envelope is <span class=\"fl-inline\">e^{-t/(2\\tau)}</span>. Its frequency-domain intensity has the shape</p><span class=\"fl-display\">I(\\omega)\\propto\\frac1{(\\omega-\\omega_0)^2+1/(4\\tau^2)}.</span><p>Half-maximum occurs at offsets <span class=\"fl-inline\">\\pm1/(2\\tau)</span>, so the full natural width in angular frequency is <span class=\"fl-inline\">1/\\tau</span>. Halving the lifetime doubles this width.</p>",
   "other": {
-   "A": "<p>Shorter time means poorer energy resolution.</p>",
-   "B": "<p>Lifetime and linewidth are linked.</p>",
-   "C": "<p>Broadening is not the same as shifting the line to zero.</p>"
+   "A": "<p>A shorter emission time broadens the range of frequencies contributing with appreciable amplitude. The width is proportional to the inverse lifetime.</p>",
+   "B": "<p>The energy gap fixes the central frequency. The envelope decay rate independently fixes the width.</p>",
+   "C": "<p>The squared detuning at half maximum increases by a factor of four. The magnitude of the detuning itself increases by a factor of two.</p>"
   }
  },
  "MCQ-31": {
@@ -304,9 +304,9 @@ Feynman.add('3-07', 'answers', {
   "page": 14,
   "why": "<p>Acting on the given exponential, the spatial derivative contributes <span class=\"fl-inline\">i\\mathbf p/\\hbar</span> and the time derivative <span class=\"fl-inline\">-iE/\\hbar</span>. With the operator factors this gives</p><span class=\"fl-display\">-i\\hbar\\nabla\\psi=\\mathbf p\\,\\psi,</span><span class=\"fl-display\">i\\hbar\\partial_t\\psi=E\\psi.</span><p>The opposite signs reflect the opposite spatial and temporal phase signs.</p>",
   "other": {
-   "B": "<p>The assignments are reversed.</p>",
-   "C": "<p>The translation generators do not both equal position.</p>",
-   "D": "<p>The plane wave is an eigenfunction of both energy and momentum generators.</p>"
+   "B": "<p>The spatial derivative contributes <span class=\"fl-inline\">i\\mathbf p/\\hbar</span>. Multiplication by <span class=\"fl-inline\">+i\\hbar</span> would return <span class=\"fl-inline\">-\\mathbf p</span>.</p>",
+   "C": "<p>The time derivative produces <span class=\"fl-inline\">-iE/\\hbar</span>, requiring <span class=\"fl-inline\">+i\\hbar</span> to recover positive <span class=\"fl-inline\">E</span> in this phase convention.</p>",
+   "D": "<p>Reversing both signs would be appropriate for the conjugate exponential. On the stated wave both eigenvalues would be reversed.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('3-07', 'answers', {
   "page": 14,
   "why": "<p>For a free particle the de Broglie wavelength is inversely proportional to momentum magnitude. For example, doubling <span class=\"fl-inline\">p</span> gives</p><span class=\"fl-display\">\\lambda(2p)=\\frac{h}{2p}=\\frac12\\lambda(p).</span><p>The spatial phase accumulates twice as quickly, producing a shorter wavelength.</p>",
   "other": {
-   "A": "<p>The relation is inverse.</p>",
-   "C": "<p>A momentum change changes wave number.</p>",
-   "D": "<p>Real momentum remains real merely because its magnitude grows.</p>"
+   "A": "<p>The wave number <span class=\"fl-inline\">k=p/\\hbar</span> doubles, which halves the length required for one complete phase cycle.</p>",
+   "C": "<p>For a nonrelativistic particle the kinetic energy quadruples. The wavelength is proportional to the inverse square root of that energy.</p>",
+   "D": "<p>The wavelength depends on momentum, so accelerating the same species still changes its wavelength.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('3-07', 'answers', {
   "page": 14,
   "why": "<p>The energy <span class=\"fl-inline\">E(p)=p^2/(2M)</span> is even, while its derivative is odd. Substituting the reversed momentum gives</p><span class=\"fl-display\">v_g(-p)=-p/M=-v_g(p).</span><p>The speed and kinetic energy are unchanged, but the packet now moves in the opposite direction.</p>",
   "other": {
-   "A": "<p>For <i>p<sup>2</sup>/(2M)</i>, velocity is odd in momentum.</p>",
-   "C": "<p>The nonrelativistic model does not force speed <i>c</i>.</p>",
-   "D": "<p>Reversing momentum does not alter mass.</p>"
+   "A": "<p>Opposite momenta have the same energy, but their tangents to the dispersion curve have opposite slopes.</p>",
+   "C": "<p>Replacing the central momentum by its negative gives a new traveling packet. A cancellation would require combining opposite contributions.</p>",
+   "D": "<p>The momentum change measures the difference of the two velocities times the mass. Each individual velocity has the same magnitude.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('3-07', 'answers', {
   "page": 15,
   "why": "<p>A localized packet combines extended waves with phases chosen to reinforce near one location and cancel farther away. For example, a momentum amplitude with factor <span class=\"fl-inline\">e^{-ipx_0/\\hbar}</span> makes the spatial phase <span class=\"fl-inline\">p(x-x_0)/\\hbar</span>, aligning the contributions at <span class=\"fl-inline\">x=x_0</span>.</p>",
   "other": {
-   "A": "<p>One exact momentum is delocalized.</p>",
-   "B": "<p>Localization is coherent interference, not an energy average.</p>",
-   "D": "<p>Global phase carries no position information.</p>"
+   "A": "<p>The modulus of one plane wave is constant. No relative spatial phase is available to select a location.</p>",
+   "B": "<p>Adding the separate plane-wave probabilities averages uniform profiles. Localization uses the cross terms between different momenta.</p>",
+   "D": "<p>A common phase leaves the entire position density unchanged. Positioning the peak requires phases that depend on momentum.</p>"
   }
  },
  "MCQ-35": {
@@ -344,9 +344,9 @@ Feynman.add('3-07', 'answers', {
   "page": 15,
   "why": "<p>A single group speed comes from keeping only the linear term of <span class=\"fl-inline\">\\omega(k)</span> about the carrier. The quadratic phase across bandwidth <span class=\"fl-inline\">\\Delta k</span> grows on the scale</p><span class=\"fl-display\">\\tfrac12|\\omega''(k_0)|(\\Delta k)^2t.</span><p>When this is appreciable the envelope can spread or distort, even though each narrow spectral slice still has its own group velocity.</p>",
   "other": {
-   "B": "<p>Narrow bandwidth and a nearly straight dispersion curve usually make the common group velocity approximation accurate.</p>",
-   "C": "<p>Stationarity is not the stated breakdown mechanism.</p>",
-   "D": "<p>Bandwidth and dispersion, not mass alone, decide.</p>"
+   "B": "<p>A linear dispersion law across the occupied band adds a phase linear in wave number. This translates the envelope without dispersion.</p>",
+   "C": "<p>Crests can move through an envelope even when that envelope translates essentially unchanged. Differences among group velocities cause distortion.</p>",
+   "D": "<p>A single group speed of zero can correctly describe a nearly stationary envelope over times short compared with its spreading time.</p>"
   }
  },
  "MCQ-36": {
