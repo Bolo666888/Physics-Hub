@@ -660,7 +660,7 @@ Feynman.add('2-28', 'practice', {
    "id": "FRQ-09",
    "page": 15,
    "title": "Runaway solution audit",
-   "prompt": "<p>Consider the point equation <span class=\"fl-inline\">m a=F_{\\rm ext}+m\\tau\\dot a</span> with <span class=\"fl-inline\">\\tau&gt;0</span>.</p><p><b>(a) (3 points)</b> Identify the extra initial datum in the equation for position.</p><p><b>(b) (3 points)</b> Solve when the external force vanishes.</p><p><b>(c) (3 points)</b> Explain the effect of imposing bounded motion at late times.</p><p><b>(d) (3 points)</b> Obtain a reduced equation through first order in <span class=\"fl-inline\">\\tau</span> for a slowly varying prescribed force.</p>",
+   "prompt": "<p>Consider the point equation <span class=\"fl-inline\">m a=F_{\\rm ext}+m\\tau\\dot a</span> with <span class=\"fl-inline\">\\tau&gt;0</span>.</p><p><b>(a) (3 points)</b> Identify the extra initial datum in the equation for position.</p><p><b>(b) (3 points)</b> Solve when the external force vanishes.</p><p><b>(c) (3 points)</b> For an applied force of finite duration, impose bounded acceleration at late times. What does this imply about the source times entering the solution?</p><p><b>(d) (3 points)</b> Obtain a reduced equation through first order in <span class=\"fl-inline\">\\tau</span> for a slowly varying prescribed force.</p>",
    "section": "4"
   },
   {
