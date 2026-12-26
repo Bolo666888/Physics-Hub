@@ -82,42 +82,82 @@ Feynman.add('2-06', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 7,
-  "why": "<p>From <span class=\"fl-inline\">\\mathbf p=\\sum_i q_i\\mathbf r_i</span> the two contributions give <span class=\"fl-inline\">\\mathbf p=q(\\mathbf r_+-\\mathbf r_-)</span> for charges <span class=\"fl-inline\">\\pm q</span> with <span class=\"fl-inline\">q&gt;0</span>. The displacement starts at the negative charge and ends at the positive charge. Its product with <span class=\"fl-inline\">q</span> has units of coulomb meters.</p>"
+  "why": "<p>From <span class=\"fl-inline\">\\mathbf p=\\sum_i q_i\\mathbf r_i</span> the two contributions give <span class=\"fl-inline\">\\mathbf p=q(\\mathbf r_+-\\mathbf r_-)</span> for charges <span class=\"fl-inline\">\\pm q</span> with <span class=\"fl-inline\">q&gt;0</span>. The displacement starts at the negative charge and ends at the positive charge. Its product with <span class=\"fl-inline\">q</span> has units of coulomb meters.</p>",
+  "other": {
+   "A": "<p>The field between the two charges points this way. The moment is defined by the signed sum of position vectors.</p>",
+   "B": "<p>The observation direction changes as a probe moves. The moment belongs to the fixed charge distribution.</p>",
+   "D": "<p>Taking the difference of the two charge positions gives a vector along the line joining them.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The two terms point the same way in the moment sum. The contribution of the negative charge is <span class=\"fl-inline\">(-q)(-2a)=2qa</span> and the contribution of the positive charge is <span class=\"fl-inline\">qa</span>. Their sum is <span class=\"fl-inline\">3qa</span> along <span class=\"fl-inline\">+x</span>. Translating the origin cannot change this moment since the total charge is zero.</p>"
+  "why": "<p>The two terms point the same way in the moment sum. The contribution of the negative charge is <span class=\"fl-inline\">(-q)(-2a)=2qa</span> and the contribution of the positive charge is <span class=\"fl-inline\">qa</span>. Their sum is <span class=\"fl-inline\">3qa</span> along <span class=\"fl-inline\">+x</span>. Translating the origin cannot change this moment since the total charge is zero.</p>",
+  "other": {
+   "A": "<p>The positive charge lies to the right of the negative one. The separation vector from negative to positive has a positive component.</p>",
+   "B": "<p>Adding the two coordinates ignores the negative sign of the charge at <span class=\"fl-inline\">-2a</span>.</p>",
+   "C": "<p>This includes only the positive charge. The negative charge at negative <span class=\"fl-inline\">x</span> adds another <span class=\"fl-inline\">2qa</span> to the moment.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 9,
-  "why": "<p>The opposite charges cancel the <span class=\"fl-inline\">1/r</span> term. The first surviving term is proportional to the separation times a derivative of <span class=\"fl-inline\">1/r</span>, so it scales as <span class=\"fl-inline\">1/r^2</span>. In vacuum,</p><span class=\"fl-display\">\\phi=\\frac{k\\,\\mathbf p\\cdot\\hat{\\mathbf r}}{r^2}.</span><p>On the equator the numerator vanishes. The question specifies a direction where it is nonzero.</p>"
+  "why": "<p>The opposite charges cancel the <span class=\"fl-inline\">1/r</span> term. The first surviving term is proportional to the separation times a derivative of <span class=\"fl-inline\">1/r</span>, so it scales as <span class=\"fl-inline\">1/r^2</span>. In vacuum,</p><span class=\"fl-display\">\\phi=\\frac{k\\,\\mathbf p\\cdot\\hat{\\mathbf r}}{r^2}.</span><p>On the equator the numerator vanishes. The question specifies a direction where it is nonzero.</p>",
+  "other": {
+   "B": "<p>The coefficient of <span class=\"fl-inline\">1/r</span> is proportional to net charge, which vanishes for the dipole.</p>",
+   "C": "<p>This is the power for the field. Taking a spatial derivative of the potential supplies the additional inverse distance.</p>",
+   "D": "<p>The reference at infinity rules out a nonzero constant. The angle condition also excludes the dipole's nodal plane.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 9,
-  "why": "<p>For a fixed direction the dipole potential scales as <span class=\"fl-inline\">r^{-2}</span>. Increasing radius by a factor of three divides the potential by nine. A factor of three in the denominator alone would describe a nonzero net charge.</p>"
+  "why": "<p>For a fixed direction the dipole potential scales as <span class=\"fl-inline\">r^{-2}</span>. Increasing radius by a factor of three divides the potential by nine. A factor of three in the denominator alone would describe a nonzero net charge.</p>",
+  "other": {
+   "A": "<p>Dividing by three uses the potential law for a single point charge. Here the two monopole terms cancel.</p>",
+   "C": "<p>The angle stays fixed but the distance grows. The potential falls even on the positive axis.</p>",
+   "D": "<p>Dividing by <span class=\"fl-inline\">27</span> applies the dipole <b>field</b> scaling to its potential.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Take the negative gradient of <span class=\"fl-inline\">kp\\cos\\theta/r^2</span>. The radial derivative gives one extra inverse power of <span class=\"fl-inline\">r</span>. The angular derivative also carries a factor <span class=\"fl-inline\">1/r</span> in the gradient. Both components therefore scale as <span class=\"fl-inline\">r^{-3}</span> at fixed angle.</p>"
+  "why": "<p>Take the negative gradient of <span class=\"fl-inline\">kp\\cos\\theta/r^2</span>. The radial derivative gives one extra inverse power of <span class=\"fl-inline\">r</span>. The angular derivative also carries a factor <span class=\"fl-inline\">1/r</span> in the gradient. Both components therefore scale as <span class=\"fl-inline\">r^{-3}</span> at fixed angle.</p>",
+  "other": {
+   "A": "<p>The inverse square is the leading potential dependence. Differentiating that potential adds another power of <span class=\"fl-inline\">1/r</span>.</p>",
+   "B": "<p>This is the potential of a point charge. The dipole has zero net charge, and the field requires an additional derivative.</p>",
+   "C": "<p>Growth with distance would make the field large far from a localized neutral source. The two charge contributions nearly cancel there.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Doubling distance multiplies a dipole field by <span class=\"fl-inline\">2^{-3}=1/8</span>. The result is <span class=\"fl-inline\">3.0\\,\\mathrm{N/C}</span>. A prediction of <span class=\"fl-inline\">6.0\\,\\mathrm{N/C}</span> would use the inverse-square power that belongs to the dipole potential or the field of a net point charge.</p>"
+  "why": "<p>Doubling distance multiplies a dipole field by <span class=\"fl-inline\">2^{-3}=1/8</span>. The result is <span class=\"fl-inline\">3.0\\,\\mathrm{N/C}</span>. A prediction of <span class=\"fl-inline\">6.0\\,\\mathrm{N/C}</span> would use the inverse-square power that belongs to the dipole potential or the field of a net point charge.</p>",
+  "other": {
+   "A": "<p>A factor of two reduction would correspond to an inverse-distance field, as for an infinite charged line.</p>",
+   "B": "<p>Dividing by four applies the scaling of dipole potential. The field decreases more rapidly.</p>",
+   "D": "<p>Dividing by sixteen uses four inverse powers of distance. The leading dipole field has three.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The field of an ideal dipole at <span class=\"fl-inline\">r&gt;0</span> is</p><span class=\"fl-display\">\\mathbf E=\\frac{k}{r^3}\\left[3(\\mathbf p\\cdot\\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p\\right].</span><p>In the equatorial plane <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}=0</span>. The remaining term <span class=\"fl-inline\">-k\\mathbf p/r^3</span> points opposite to the moment. The potential can vanish there while its normal derivative is nonzero.</p>"
+  "why": "<p>The field of an ideal dipole at <span class=\"fl-inline\">r&gt;0</span> is</p><span class=\"fl-display\">\\mathbf E=\\frac{k}{r^3}\\left[3(\\mathbf p\\cdot\\hat{\\mathbf r})\\hat{\\mathbf r}-\\mathbf p\\right].</span><p>In the equatorial plane <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}=0</span>. The remaining term <span class=\"fl-inline\">-k\\mathbf p/r^3</span> points opposite to the moment. The potential can vanish there while its normal derivative is nonzero.</p>",
+  "other": {
+   "A": "<p>The axial field points parallel to the moment. In the equatorial plane the term proportional to <span class=\"fl-inline\">\\mathbf p\\cdot\\hat{\\mathbf r}</span> vanishes.</p>",
+   "C": "<p>The potential is constant along the plane. A radial field in that plane would produce a change of potential along a radius.</p>",
+   "D": "<p>Zero potential throughout the plane still permits a nonzero derivative across it.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The moment points from the negative charge to the positive charge, along <span class=\"fl-inline\">+z</span>. At the equatorial observation point the horizontal field contributions cancel. The positive charge repels a positive probe downward, and the negative charge attracts it downward. Their <span class=\"fl-inline\">z</span> components add.</p>"
+  "why": "<p>The moment points from the negative charge to the positive charge, along <span class=\"fl-inline\">+z</span>. At the equatorial observation point the horizontal field contributions cancel. The positive charge repels a positive probe downward, and the negative charge attracts it downward. Their <span class=\"fl-inline\">z</span> components add.</p>",
+  "other": {
+   "A": "<p>The positive charge repels a positive probe downward and the negative charge attracts it downward. Both vertical components are negative.</p>",
+   "C": "<p>The outward horizontal component from the positive charge is canceled by the horizontal attraction toward the negative charge.</p>",
+   "D": "<p>The two distances are equal. The negative charge's leftward contribution is balanced by the rightward one from the positive charge.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "C",
