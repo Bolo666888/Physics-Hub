@@ -231,60 +231,60 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>What quantity is omitted in the naive charged-disc paradox?</p>",
+   "prompt": "<p>A stationary charged disk surrounds a coaxial solenoid carrying steady current. The disk can begin rotating when the current decays. What initial contribution is missed by counting only the visible bodies' mechanical angular momenta?</p>",
    "choices": [
     "Electromagnetic field angular momentum.",
-    "Electric charge conservation.",
-    "The definition of mass.",
-    "A second time coordinate."
+    "A rotational kinetic energy necessarily present in the stationary disk.",
+    "A net linear impulse along the solenoid axis.",
+    "The magnetic energy of the solenoid treated as a signed angular momentum."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>What is electromagnetic momentum density in vacuum?</p>",
+   "prompt": "<p>In vacuum, which momentum density <span class=\"fl-inline\">\\mathbf g</span> should enter the field angular momentum <span class=\"fl-inline\">\\int\\mathbf r\\times\\mathbf g\\,dV</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\epsilon_0\\mathbf E\\cdot\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\epsilon_0\\mathbf B\\times\\mathbf E</span>",
     "<span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span>",
-    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf B</span>",
-    "<span class=\"fl-inline\">\\mathbf E+\\mathbf B</span>"
+    "<span class=\"fl-inline\">\\mathbf E\\times\\mathbf B/\\mu_0</span>",
+    "<span class=\"fl-inline\">\\mathbf S/c</span> with <span class=\"fl-inline\">\\mathbf S</span> the Poynting vector"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>When solenoid flux in the charged-disc setup decays, why may the disc rotate without violating conservation?</p>",
+   "prompt": "<p>A positive charge <span class=\"fl-inline\">Q</span> is spread uniformly around a freely rotating ring. An axial solenoid's linked flux falls slowly from <span class=\"fl-inline\">\\Phi_0&gt;0</span> to zero. With positive angle set by the initial field direction, what angular impulse does the induced electric field give the ring?</p>",
    "choices": [
-    "The disc creates angular momentum from resistance.",
-    "Angular momentum conservation has an exception for magnets.",
-    "The induced electric field has no torque.",
-    "Field angular momentum decreases and transfers to matter and sources."
+    "<span class=\"fl-inline\">-Q\\Phi_0/(2\\pi)</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">Q\\Phi_0</span>",
+    "<span class=\"fl-inline\">+Q\\Phi_0/(2\\pi)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-23",
    "page": 10,
-   "prompt": "<p>What changes if the solenoid current decays extremely rapidly?</p>",
+   "prompt": "<p>What additional issue must be checked if the solenoid current in the charged-disk experiment decays on the light travel time across the apparatus?</p>",
    "choices": [
-    "The induced electric field must vanish.",
-    "Conservation stops applying.",
-    "Radiation and exported angular momentum may become more important.",
-    "The initial field angular momentum never existed."
+    "A short decay makes the induced field negligible because less time is available.",
+    "The entire apparatus can still be assigned one instantaneous steady-current field.",
+    "Retardation and any angular momentum carried across the outer boundary can matter.",
+    "A faster later decay removes the field angular momentum that was present initially."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-24",
    "page": 10,
-   "prompt": "<p>For an ideal rotating coil with sinusoidal flux linkage, when does the induced emf reach its largest magnitude?</p>",
+   "prompt": "<p>A rotating coil has flux linkage <span class=\"fl-inline\">\\lambda(t)=\\lambda_0\\cos\\omega t</span> with <span class=\"fl-inline\">\\lambda_0,\\omega&gt;0</span>. When is the <b>magnitude</b> of its induced emf maximal?</p>",
    "choices": [
-    "When flux is at a maximum.",
-    "Whenever current is zero, regardless of angle.",
-    "Only when the coil stops.",
-    "When magnetic flux crosses zero most rapidly."
+    "At the positive maximum of the flux linkage.",
+    "Only at a crossing from positive to negative linkage.",
+    "At the negative minimum of the flux linkage.",
+    "At both types of zero crossing of the flux linkage."
    ],
    "section": "5"
   },
@@ -293,10 +293,10 @@ Feynman.add('2-17', 'practice', {
    "page": 11,
    "prompt": "<p>An <span class=\"fl-inline\">N</span>-turn coil of area <span class=\"fl-inline\">S</span> rotates at angular speed <span class=\"fl-inline\">\\omega</span> about an in-plane axis perpendicular to a uniform field of magnitude <span class=\"fl-inline\">B</span>. What is its peak emf?</p>",
    "choices": [
-    "<span class=\"fl-inline\">NISB</span>",
+    "<span class=\"fl-inline\">IBSN</span>",
     "<span class=\"fl-inline\">NBS/\\omega</span>",
     "<span class=\"fl-inline\">NBS\\omega</span>",
-    "<span class=\"fl-inline\">NB\\omega/S</span>"
+    "<span class=\"fl-inline\">NBS\\omega/\\sqrt2</span>"
    ],
    "section": "5"
   },

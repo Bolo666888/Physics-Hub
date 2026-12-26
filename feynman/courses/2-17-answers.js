@@ -194,9 +194,9 @@ Feynman.add('2-17', 'answers', {
   "page": 16,
   "why": "<p>Initially stationary matter can coexist with nonzero electromagnetic momentum density <span class=\"fl-inline\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B</span>. In the charged-disk geometry this density can circulate around the axis. Its moment gives</p><span class=\"fl-display\">\\mathbf L_{\\rm field}=\\int\\mathbf r\\times\\mathbf g\\,dV.</span><p>Ignoring that initial contribution leaves the subsequent mechanical rotation unexplained.</p>",
   "other": {
-   "B": "<p>Charge is already included.</p>",
-   "C": "<p>Mass affects final speed but not the missing inventory.</p>",
-   "D": "<p>No such object is needed.</p>"
+   "B": "<p>The visible disk is initially at rest. The crossed electric and magnetic fields can carry angular momentum without any initial rotation of that disk.</p>",
+   "C": "<p>An axial impulse changes linear momentum but supplies no torque about that same axis. Here an azimuthal distribution of momentum is relevant.</p>",
+   "D": "<p>Magnetic storage is scalar and proportional to the square of current. Reversing the current keeps that energy but reverses the field angular momentum in this geometry.</p>"
   }
  },
  "MCQ-21": {
@@ -204,19 +204,19 @@ Feynman.add('2-17', 'answers', {
   "page": 16,
   "why": "<p>In vacuum the field momentum per volume is the Poynting vector divided by <span class=\"fl-inline\">c^2</span>. Using <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span> and <span class=\"fl-inline\">\\mu_0\\epsilon_0 c^2=1</span> gives</p><span class=\"fl-display\">\\mathbf g=\\frac{\\mathbf S}{c^2}=\\epsilon_0\\mathbf E\\times\\mathbf B.</span><p>The vector points in the direction of energy flow.</p>",
   "other": {
-   "A": "<p>The dot product is scalar and not momentum density.</p>",
-   "C": "<p>This vanishes without monopoles and is not momentum.</p>",
-   "D": "<p>The fields have different units and cannot simply be added.</p>"
+   "A": "<p>Reversing the cross product reverses the circulating momentum and the sign of its moment about the axis.</p>",
+   "C": "<p>This is the energy flux, which has to be divided by <span class=\"fl-inline\">c^2</span> before multiplying by the lever arm and integrating over volume.</p>",
+   "D": "<p>Dividing energy flux by a single speed gives energy-density units. Momentum per volume requires a second inverse power of speed.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 17,
-  "why": "<p>A falling flux drives a tangential electric field. For charge <span class=\"fl-inline\">Q</span> carried around a circle of radius <span class=\"fl-inline\">R</span> linking the flux, the torque is</p><span class=\"fl-display\">\\tau_z=QR E_\\varphi=-\\frac{Q}{2\\pi}\\frac{d\\Phi_B}{dt}.</span><p>The mechanical angular momentum gained by matter is balanced by changes in field angular momentum and any transfer to sources or supports.</p>",
+  "why": "<p>On a circle of radius <span class=\"fl-inline\">R</span>, Faraday's law gives <span class=\"fl-inline\">2\\pi R E_\\varphi=-d\\Phi_B/dt</span>. The rotational effect on the charged ring is</p><span class=\"fl-display\">\\tau_z=QR E_\\varphi=-\\frac{Q}{2\\pi}\\frac{d\\Phi_B}{dt}.</span><p>Integrate the torque from the start to the end of the decay.</p><span class=\"fl-display\">\\Delta L_z=-\\frac{Q}{2\\pi}(0-\\Phi_0)=\\frac{Q\\Phi_0}{2\\pi}.</span><p>For the same endpoints a slower decay gives a smaller torque for longer. The mechanical angular momentum gained by matter is balanced by changes in field angular momentum and any transfer to sources and supports.</p>",
   "other": {
-   "A": "<p>Resistance dissipates energy but does not create total angular momentum.</p>",
-   "B": "<p>There is no exception.</p>",
-   "C": "<p>The induced field is tangent to the charge orbit, so each tangential electric force has a lever arm about the rotation axis.</p>"
+   "A": "<p>The torque has a minus sign in front of the flux derivative. The derivative is negative during the decay, so the impulse on positive charge is positive.</p>",
+   "B": "<p>The force vectors on opposite parts of the ring cancel in translation. Their torques about the center add because the position vectors reverse too.</p>",
+   "C": "<p>The electric circulation is <span class=\"fl-inline\">2\\pi R E_\\varphi</span>. The torque uses <span class=\"fl-inline\">R E_\\varphi</span>, so the circumference leaves a divisor of <span class=\"fl-inline\">2\\pi</span>.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('2-17', 'answers', {
   "page": 17,
   "why": "<p>If the decay time approaches the time for light to traverse the apparatus, the field cannot adjust everywhere instantaneously. For a volume with no external torque the accounting becomes</p><span class=\"fl-display\">\\Delta\\mathbf L_{\\rm matter}+\\Delta\\mathbf L_{\\rm field}+\\mathbf L_{\\rm out}=0.</span><p>Outgoing radiation can carry part of the original angular momentum across the boundary.</p>",
   "other": {
-   "A": "<p>Faster flux change generally increases its magnitude.</p>",
-   "B": "<p>Conservation still includes radiation.</p>",
-   "D": "<p>Initial static fields are unchanged by later decay rate.</p>"
+   "A": "<p>A given flux drop in less time can produce a larger electric circulation. The time integral of that circulation remains tied to the flux change through the path.</p>",
+   "B": "<p>During a rapid change, near and far parts of the apparatus can sample substantially different parts of the source history. The quasistatic construction needs a timescale check.</p>",
+   "D": "<p>The initial crossed fields determine their initial momentum. Changing the subsequent switch-off changes how that momentum is distributed or exported.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('2-17', 'answers', {
   "page": 18,
   "why": "<p>In uniform rotation with sinusoidal linkage <span class=\"fl-inline\">\\lambda=\\lambda_0\\cos\\omega t</span>, the induced emf is <span class=\"fl-inline\">\\mathcal E=\\omega\\lambda_0\\sin\\omega t</span>. Flux crosses zero where the magnitude of its slope is largest, so those are the instants of peak emf.</p>",
   "other": {
-   "A": "<p>Its derivative is zero there.</p>",
-   "B": "<p>Open circuit can have nonzero emf.</p>",
-   "C": "<p>Stopping removes flux change.</p>"
+   "A": "<p>The linkage has a horizontal tangent at its maximum. The induced emf, which measures its negative slope, vanishes there.</p>",
+   "B": "<p>That crossing gives a positive extremum of the emf. The opposite crossing gives an equally large negative extremum.</p>",
+   "C": "<p>At a negative minimum the flux momentarily stops changing. The largest magnitude of a derivative occurs between these extrema in a sinusoid.</p>"
   }
  },
  "MCQ-25": {
@@ -244,9 +244,9 @@ Feynman.add('2-17', 'answers', {
   "page": 18,
   "why": "<p>Use the projected area of one turn, <span class=\"fl-inline\">S\\cos\\omega t</span>, for a coil starting with its normal along the field. With <span class=\"fl-inline\">N</span> linked turns,</p><span class=\"fl-display\">\\mathcal E=-\\frac d{dt}(NBS\\cos\\omega t)</span><span class=\"fl-display\">=NBS\\omega\\sin\\omega t.</span><p>The peak magnitude is <span class=\"fl-inline\">NBS\\omega</span> and does not depend on a load current.</p>",
   "other": {
-   "A": "<p>That is a torque-related factor containing current, not open-circuit emf.</p>",
-   "B": "<p>Faster rotation increases emf.</p>",
-   "D": "<p>Area scaling and units are wrong.</p>"
+   "A": "<p>This has units of energy and gives the peak magnetic torque magnitude in a specified current. An open rotating coil can have an emf even when <span class=\"fl-inline\">I=0</span>.</p>",
+   "B": "<p>A faster rotation changes the same flux in less time. Differentiating <span class=\"fl-inline\">\\cos\\omega t</span> multiplies by <span class=\"fl-inline\">\\omega</span> and converts webers to volts.</p>",
+   "D": "<p>This gives the rms value for the sinusoidal emf. The peak occurs where the sine reaches unit magnitude.</p>"
   }
  },
  "MCQ-26": {
