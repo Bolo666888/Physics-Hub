@@ -3,60 +3,60 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-01",
    "page": 5,
-   "prompt": "<p>The <i>z</i>-component of torque <b><i>r</i></b><i>×</i><b><i>F</i></b> is</p>",
+   "prompt": "<p>A force <span class=\"fl-inline\">\\mathbf F</span> acts at displacement <span class=\"fl-inline\">\\mathbf r=(x,y,z)</span> from a pivot in right-handed axes. Which signed component gives its turning effect about <span class=\"fl-inline\">+z</span>?</p>",
    "choices": [
-    "<i>xF<sub>x</sub>+yF<sub>y</sub></i>.",
-    "<i>yF<sub>z</sub>-zF<sub>y</sub></i>.",
-    "<i>xF<sub>y</sub>-yF<sub>x</sub></i>.",
-    "<i>zF<sub>x</sub>-xF<sub>z</sub></i>."
+    "<span class=\"fl-inline\">xF_x+yF_y</span>",
+    "<span class=\"fl-inline\">yF_z-zF_y</span>",
+    "<span class=\"fl-inline\">xF_y-yF_x</span>",
+    "<span class=\"fl-inline\">zF_x-xF_z</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 5,
-   "prompt": "<p>The correct cyclic expression for <i>τ<sub>y</sub></i> is</p>",
+   "prompt": "<p>In a right-handed frame, which expression for <span class=\"fl-inline\">\\tau_y</span> gives a positive contribution when a force along <span class=\"fl-inline\">+x</span> acts at positive <span class=\"fl-inline\">z</span>?</p>",
    "choices": [
-    "<i>zF<sub>x</sub>-xF<sub>z</sub></i>.",
-    "<i>xF<sub>z</sub>-zF<sub>x</sub></i>.",
-    "<i>xF<sub>y</sub>-yF<sub>x</sub></i>.",
-    "<i>yF<sub>z</sub>-zF<sub>y</sub></i>."
+    "<span class=\"fl-inline\">zF_x-xF_z</span>",
+    "<span class=\"fl-inline\">xF_z-zF_x</span>",
+    "<span class=\"fl-inline\">xF_y-yF_x</span>",
+    "<span class=\"fl-inline\">yF_z-zF_y</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 5,
-   "prompt": "<p>Why is checking component transformation under coordinate rotation important?</p>",
+   "prompt": "<p>Why check how three proposed torque components change under a proper rotation of the coordinate axes?</p>",
    "choices": [
-    "It proves torque has no units.",
-    "It makes every component invariant.",
-    "It eliminates the need for an origin.",
-    "Three listed numbers form a vector only if they transform with the vector rule."
+    "To show each numerical component stays fixed under all rotations.",
+    "To establish that the torque has the same value for all choices of origin.",
+    "To distinguish an axial vector from a polar vector using proper rotations alone.",
+    "To verify that the triples in the two coordinate systems represent one geometric vector."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>Under a proper rotation about the <i>z</i>-axis, which statement is correct?</p>",
+   "prompt": "<p>Rotate the coordinate axes by <span class=\"fl-inline\">+90^\\circ</span> about <span class=\"fl-inline\">z</span>, so <span class=\"fl-inline\">\\hat{\\mathbf x}'=\\hat{\\mathbf y}</span> and <span class=\"fl-inline\">\\hat{\\mathbf y}'=-\\hat{\\mathbf x}</span>. A fixed torque has components <span class=\"fl-inline\">(2,3,4)\\,\\mathrm{N\\,m}</span>. What are its new components in the same units?</p>",
    "choices": [
-    "<i>τ<sub>z</sub></i> changes sign.",
-    "<i>τ<sub>z</sub></i> stays fixed while <i>τ<sub>x</sub>,τ<sub>y</sub></i> mix as vector components.",
-    "All torque components vanish.",
-    "Torque becomes a scalar."
+    "<span class=\"fl-inline\">(-3,2,4)</span>",
+    "<span class=\"fl-inline\">(3,-2,4)</span>",
+    "<span class=\"fl-inline\">(3,2,4)</span>",
+    "<span class=\"fl-inline\">(2,3,-4)</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 6,
-   "prompt": "<p>Torque is called an axial vector because under complete spatial inversion</p>",
+   "prompt": "<p>Invert a physical arrangement through the origin while keeping the reference axes fixed. How do the polar vectors <span class=\"fl-inline\">\\mathbf r,\\mathbf F</span> and the torque <span class=\"fl-inline\">\\boldsymbol\\tau=\\mathbf r\\times\\mathbf F</span> transform?</p>",
    "choices": [
-    "it reverses like position.",
-    "it remains unchanged while polar vectors reverse.",
-    "it becomes zero.",
-    "its magnitude becomes negative."
+    "All three reverse.",
+    "Both polar vectors reverse and the torque stays fixed.",
+    "The displacement reverses, the force stays fixed and the torque reverses.",
+    "Both polar vectors and the torque stay fixed."
    ],
    "section": "1"
   },

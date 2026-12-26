@@ -2,51 +2,51 @@ Feynman.add('1-20', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>Projection into the <i>xy</i>-plane gives the right-handed component <i>xF<sub>y</sub>-yF<sub>x</sub></i>.</p><p><b>Reasoning checkpoint:</b> Use the cyclic order <i>x→ y→ z→ x</i>.</p>",
+  "why": "<p>Project the two vectors onto the <span class=\"fl-inline\">xy</span> plane. A force along <span class=\"fl-inline\">+y</span> applied at positive <span class=\"fl-inline\">x</span> turns toward <span class=\"fl-inline\">+z</span> by the right-hand rule. A force along <span class=\"fl-inline\">+x</span> at positive <span class=\"fl-inline\">y</span> turns the other way. Adding gives</p><span class=\"fl-display\">\\tau_z=xF_y-yF_x.</span><p>The component <span class=\"fl-inline\">F_z</span> has no moment about an axis parallel to itself.</p>",
   "other": {
-   "A": "<p>This dot-product-like combination measures radial alignment, not a moment.</p>",
-   "B": "<p>This is <i>τ<sub>x</sub></i>, the moment in the <i>yz</i>-plane.</p>",
-   "D": "<p>This is <i>τ<sub>y</sub></i>.</p>"
+   "A": "<p>This is the dot product of the in-plane projections. A radial force could give a large value here while producing no torque.</p>",
+   "B": "<p>This uses the <span class=\"fl-inline\">yz</span> plane. Its oriented area gives the component about <span class=\"fl-inline\">x</span>.</p>",
+   "D": "<p>These are terms from the <span class=\"fl-inline\">zx</span> plane. They set the component about <span class=\"fl-inline\">y</span>.</p>"
   }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>The cyclic <i>y</i>-component is <i>zF<sub>x</sub>-xF<sub>z</sub></i>.</p><p><b>Reasoning checkpoint:</b> Write all three components in cyclic order rather than expanding a memorized determinant blindly.</p>",
+  "why": "<p>In the cyclic order <span class=\"fl-inline\">x,y,z</span>, the pair giving <span class=\"fl-inline\">+y</span> is <span class=\"fl-inline\">\\hat{\\mathbf z}\\times\\hat{\\mathbf x}</span>. Its reverse gives <span class=\"fl-inline\">-y</span>. The two contributions are therefore</p><span class=\"fl-display\">\\tau_y=zF_x-xF_z.</span><p>For <span class=\"fl-inline\">\\mathbf r=2\\hat{\\mathbf z}\\,\\mathrm m</span> and <span class=\"fl-inline\">\\mathbf F=3\\hat{\\mathbf x}\\,\\mathrm N</span>, this gives <span class=\"fl-inline\">+6\\,\\mathrm{N\\,m}</span>.</p>",
   "other": {
-   "B": "<p>This is its negative.</p>",
-   "C": "<p>This is the <i>z</i>-component.</p>",
-   "D": "<p>This is the <i>x</i>-component.</p>"
+   "B": "<p>This reverses the cross product. It predicts negative torque for the stated test force.</p>",
+   "C": "<p>The <span class=\"fl-inline\">xy</span> projection gives the turning effect about <span class=\"fl-inline\">z</span> and omits the stated lever arm <span class=\"fl-inline\">z</span>.</p>",
+   "D": "<p>Both terms use the <span class=\"fl-inline\">yz</span> plane and give the moment about <span class=\"fl-inline\">x</span>. Neither contains the applied <span class=\"fl-inline\">F_x</span>.</p>"
   }
  },
  "MCQ-03": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Transformation behavior distinguishes a geometric vector from an arbitrary triple of numbers.</p><p><b>Reasoning checkpoint:</b> A vector is defined partly by how its components change under coordinates.</p>",
+  "why": "<p>Label the proper rotation of component columns by <span class=\"fl-inline\">R</span>. With the same origin, the torque in the new coordinates must satisfy</p><span class=\"fl-display\">(R\\mathbf r)\\times(R\\mathbf F)=R(\\mathbf r\\times\\mathbf F).</span><p>This ensures that changing axes and computing torque commute. An arbitrary list of three physical quantities need not obey this rule.</p>",
   "other": {
-   "A": "<p>Torque retains physical dimensions.</p>",
-   "B": "<p>Components normally mix when axes rotate.</p>",
-   "C": "<p>Torque still depends on a chosen origin.</p>"
+   "A": "<p>Only the projection on the rotation axis is guaranteed to stay fixed. The perpendicular components can mix.</p>",
+   "B": "<p>Rotating the axes while keeping the pivot fixed is different from moving the pivot. A translation can change the lever arm.</p>",
+   "C": "<p>Both obey the same rule for proper rotations. A reflection or inversion is needed to distinguish their transformation properties.</p>"
   }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The transverse components rotate into one another exactly like position components.</p><p><b>Reasoning checkpoint:</b> Physical magnitude and geometry stay fixed while coordinates change.</p>",
+  "why": "<p>Project the original torque on the three new axes. The <span class=\"fl-inline\">x'</span> projection is the old <span class=\"fl-inline\">y</span> component, the <span class=\"fl-inline\">y'</span> projection is the negative old <span class=\"fl-inline\">x</span> component and the <span class=\"fl-inline\">z</span> projection is unchanged. Thus</p><span class=\"fl-display\">\\boldsymbol\\tau'=(3,-2,4)\\,\\mathrm{N\\,m}.</span><p>Both triples have squared magnitude <span class=\"fl-inline\">29</span> in the same squared units.</p>",
   "other": {
-   "A": "<p>A proper rotation about <i>z</i> leaves that axis and its component unchanged.</p>",
-   "C": "<p>A coordinate change cannot erase a nonzero physical torque.</p>",
-   "D": "<p>Torque remains an axial vector.</p>"
+   "A": "<p>This actively rotates the torque through <span class=\"fl-inline\">+90^\\circ</span>. The axes rotate here while the torque itself stays fixed.</p>",
+   "C": "<p>Interchanging the first two entries without a sign change would reverse the handedness of the axes.</p>",
+   "D": "<p>The <span class=\"fl-inline\">z</span> basis vector has not moved. The axial nature of torque produces no extra sign under a proper rotation.</p>"
   }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>Both polar inputs reverse under inversion, so their cross product does not.</p><p><b>Reasoning checkpoint:</b> Two sign reversals cancel in <i>(-</i><b><i>r</i></b><i>)×(-</i><b><i>F</i></b><i>)</i>.</p>",
+  "why": "<p>Under inversion the force and lever arm each acquire a minus sign. Bilinearity of the cross product gives</p><span class=\"fl-display\">(-\\mathbf r)\\times(-\\mathbf F)=\\mathbf r\\times\\mathbf F.</span><p>This is the parity behavior of an axial vector. A proper rotation alone would transform it in the same way as a polar vector.</p>",
   "other": {
-   "A": "<p>Position is polar and reverses; torque behaves differently.</p>",
-   "C": "<p>Reflection does not make torque vanish.</p>",
-   "D": "<p>Magnitudes are nonnegative.</p>"
+   "A": "<p>Reversing only one input reverses a cross product. Inversion reverses both inputs together.</p>",
+   "C": "<p>This corresponds to moving just the application point to its opposite while leaving the applied force unchanged.</p>",
+   "D": "<p>Polar vectors change sign under a full inversion. The torque is axial because it is built from two such vectors.</p>"
   }
  },
  "MCQ-06": {
