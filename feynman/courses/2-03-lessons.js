@@ -215,6 +215,17 @@ Feynman.add('2-03', 'lessons', [
     "body": "<p>Gauss's theorem does not create conservation; it translates a boundary flux into a volume divergence. Conservation is the physical postulate, while Fourier's law is a material response relation. Keeping these roles separate makes signs and assumptions easier to audit.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Worked Example · Two slabs carrying one heat current",
+    "kind": "example",
+    "body": "<p>Two slabs of equal area are in perfect thermal contact. Each is <span class=\"fl-inline\">0.020\\,\\mathrm m</span> thick. Their conductivities from left to right are <span class=\"fl-inline\">2.0</span> and <span class=\"fl-inline\">6.0\\,\\mathrm{W/(m\\,K)}</span>. The outer faces stay at <span class=\"fl-inline\">360</span> and <span class=\"fl-inline\">300\\,\\mathrm K</span>, respectively. In steady one-dimensional conduction with no internal heating, find the interface temperature and both slopes.</p><p><b>Solution.</b> Balance a thin pillbox around the junction. No energy is stored or created, so the rightward heat flux <span class=\"fl-inline\">H</span> must be the same on both sides. Perfect contact also gives one interface temperature <span class=\"fl-inline\">T_i</span>.</p><span class=\"fl-display\">H=\\kappa_1\\frac{360-T_i}{0.020}=\\kappa_2\\frac{T_i-300}{0.020}</span><p>Here the temperatures and thicknesses are inserted in SI units. Rearranging gives</p><span class=\"fl-display\">T_i=\\frac{2(360)+6(300)}{2+6}\\,\\mathrm K=315\\,\\mathrm K.</span><p>The two temperature drops are <span class=\"fl-inline\">45</span> and <span class=\"fl-inline\">15\\,\\mathrm K</span>. Dividing the signed changes by the thickness gives slopes <span class=\"fl-inline\">-2250</span> and <span class=\"fl-inline\">-750\\,\\mathrm{K/m}</span>. Either side gives <span class=\"fl-inline\">H=-\\kappa T_x=4500\\,\\mathrm{W/m^2}</span>. The slope jumps but the flux is continuous.</p>"
+   },
+   {
+    "heading": "Self-check · A heater at the interface",
+    "kind": "check",
+    "body": "<p>Insert a very thin heater at that same junction. It supplies <span class=\"fl-inline\">1200\\,\\mathrm{W/m^2}</span> in steady state. Keeping rightward positive, is <span class=\"fl-inline\">H_2-H_1</span> positive or negative? What is the new junction temperature if the end temperatures remain fixed?</p>",
+    "answer": "<p>The outgoing power on the right minus the incoming power on the left must equal the heater output. Thus <span class=\"fl-inline\">H_2-H_1=+1200\\,\\mathrm{W/m^2}</span>. Insert the two conductivity laws in SI units.</p><span class=\"fl-display\">6(T_i-300)-2(360-T_i)=1200(0.020)</span><p>The new interface temperature is <span class=\"fl-inline\">318\\,\\mathrm K</span>. The fluxes are <span class=\"fl-inline\">H_1=4200</span> and <span class=\"fl-inline\">H_2=5400\\,\\mathrm{W/m^2}</span>. The heater reduces the power drawn from the hot side and raises the power delivered to the cold side.</p>"
    }
   ]
  },
@@ -264,6 +275,12 @@ Feynman.add('2-03', 'lessons', [
     "body": "<p>Circulation is not vector-field magnitude times perimeter unless the field is everywhere tangent with constant signed magnitude. On many loops the field changes and different sections cancel. Orientation must be retained through every segment.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · Opposite circulations in two half-rectangles",
+    "kind": "check",
+    "body": "<p>Let <span class=\"fl-inline\">\\mathbf A=(0,x^2,0)</span> on <span class=\"fl-inline\">-a\\le x\\le a</span> and <span class=\"fl-inline\">0\\le y\\le b</span>, with <span class=\"fl-inline\">a,b&gt;0</span>. Compute the counterclockwise circulation around the whole rectangle and around its right half, viewed from <span class=\"fl-inline\">+z</span>. How can the two results differ?</p>",
+    "answer": "<p>The horizontal edges give zero since <span class=\"fl-inline\">A_x=0</span>. On the full rectangle the right edge contributes <span class=\"fl-inline\">a^2b</span> upward and the left edge <span class=\"fl-inline\">-a^2b</span> downward. The total is zero.</p><p>The right half has a return edge at <span class=\"fl-inline\">x=0</span>, where the field vanishes. Its circulation is therefore <span class=\"fl-inline\">a^2b</span>. The left half contributes <span class=\"fl-inline\">-a^2b</span>. The same cancellation follows from the curl,</p><span class=\"fl-display\">(\\nabla\\times\\mathbf A)_z=2x,\\qquad\\int_0^a 2xb\\,dx=a^2b.</span><p>One large loop has hidden the two opposite contributions.</p>"
    }
   ]
  },
