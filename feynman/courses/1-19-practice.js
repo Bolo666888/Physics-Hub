@@ -327,67 +327,67 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-28",
    "page": 10,
-   "prompt": "<p>The parallel-axis theorem is</p>",
+   "prompt": "<p>A body has mass <span class=\"fl-inline\">M</span> and moment <span class=\"fl-inline\">I_{\\rm CM}</span> about a line through its center of mass. What is its inertia about a parallel axis a perpendicular distance <span class=\"fl-inline\">d</span> away?</p>",
    "choices": [
-    "<i>I=I<sub>CM</sub>-Md<sup>2</sup></i>.",
-    "<i>I<sub>z</sub>=I<sub>x</sub>+I<sub>y</sub></i>.",
-    "<i>I=Md</i>.",
-    "<i>I=I<sub>CM</sub>+Md<sup>2</sup></i>."
+    "<span class=\"fl-inline\">I_{\\rm CM}-Md^2</span>",
+    "<span class=\"fl-inline\">I_{\\rm CM}+2Md^2</span>",
+    "<span class=\"fl-inline\">I_{\\rm CM}+Md</span>",
+    "<span class=\"fl-inline\">I_{\\rm CM}+Md^2</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-29",
    "page": 10,
-   "prompt": "<p>Which condition is essential for the parallel-axis theorem?</p>",
+   "prompt": "<p>Two parallel axes are separated by <span class=\"fl-inline\">d&gt;0</span>. When can the shift <span class=\"fl-inline\">I_2=I_1+Md^2</span> be guaranteed for an arbitrary body with no additional first-moment information?</p>",
    "choices": [
-    "The axes are perpendicular.",
-    "Both axes pass through arbitrary boundary points.",
-    "The axes are parallel and the reference one passes through the center of mass.",
-    "The body is a thin lamina."
+    "Whenever the axes pass through opposite edges of the body.",
+    "Whenever the axes are in the same plane as a flat plate.",
+    "When the first axis passes through the center of mass.",
+    "Whenever the first axis has less inertia than the second."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>Among all axes parallel to a given direction, which has the smallest inertia?</p>",
+   "prompt": "<p>Consider all axes of a given direction through or near a body of positive mass. Which one has the smallest moment of inertia?</p>",
    "choices": [
-    "A tangent axis",
-    "The parallel axis through the center of mass",
-    "The farthest possible axis",
-    "Every axis has the same inertia"
+    "An axis tangent to the outer surface.",
+    "The parallel axis through the center of mass.",
+    "An axis that passes through the largest local density.",
+    "Any parallel axis through the material."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>For a planar lamina in the <i>xy</i>-plane with concurrent axes,</p>",
+   "prompt": "<p>A thin lamina lies in the <span class=\"fl-inline\">xy</span> plane. The three mutually perpendicular axes meet at an arbitrary point of this plane. Which identity holds for every such lamina?</p>",
    "choices": [
-    "<i>I<sub>z</sub>=I<sub>x</sub>+I<sub>y</sub></i>.",
-    "<i>I<sub>x</sub>=I<sub>y</sub>+I<sub>z</sub></i>.",
-    "<i>I<sub>z</sub>=I<sub>x</sub>-I<sub>y</sub></i>.",
-    "<i>I<sub>x</sub>I<sub>y</sub>=I<sub>z</sub></i>."
+    "<span class=\"fl-inline\">I_z=I_x+I_y</span>",
+    "<span class=\"fl-inline\">I_x=I_y+I_z</span>",
+    "<span class=\"fl-inline\">I_z=|I_x-I_y|</span>",
+    "<span class=\"fl-inline\">I_z=(I_x+I_y)/2</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 11,
-   "prompt": "<p>Why does the perpendicular-axis theorem not apply unchanged to a thick three-dimensional body?</p>",
+   "prompt": "<p>For a three-dimensional body with mass away from the <span class=\"fl-inline\">xy</span> plane, what is the correction to the planar result, using three perpendicular axes through one point?</p>",
    "choices": [
-    "Its mass is too large.",
-    "It has no center of mass.",
-    "Parallel axes cannot be drawn.",
-    "<i>I<sub>x</sub></i> and <i>I<sub>y</sub></i> contain additional <i>z<sup>2</sup></i> contributions."
+    "<span class=\"fl-inline\">I_x+I_y-I_z=0</span> for every symmetric body.",
+    "<span class=\"fl-inline\">I_x+I_y-I_z=\\int z^2\\,dm</span>.",
+    "<span class=\"fl-inline\">I_x+I_y-I_z=-2\\int z^2\\,dm</span>.",
+    "<span class=\"fl-inline\">I_x+I_y-I_z=2\\int z^2\\,dm</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 11,
-   "prompt": "<p>A uniform disk has <i>I<sub>z</sub>=MR<sup>2</sup>/2</i>. Its inertia about a diameter is</p>",
+   "prompt": "<p>A uniform thin disk of mass <span class=\"fl-inline\">M</span> and radius <span class=\"fl-inline\">R</span> has <span class=\"fl-inline\">I_z=MR^2/2</span> about its central normal axis. What is its inertia about a diameter?</p>",
    "choices": [
     "<span class=\"fl-inline\">MR^2</span>.",
     "<span class=\"fl-inline\">MR^2/2</span>.",

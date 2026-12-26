@@ -272,51 +272,51 @@ Feynman.add('1-19', 'answers', {
  "MCQ-28": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Expansion about the center cancels first-moment cross terms, leaving <i>I<sub>CM</sub>+Md<sup>2</sup></i>.</p><p><b>Reasoning checkpoint:</b> The positive added term proves the center axis is minimal among parallels.</p>",
+  "why": "<p>Take the center as origin and move the axis by <span class=\"fl-inline\">d</span> in the <span class=\"fl-inline\">x</span> direction. The new squared distance is <span class=\"fl-inline\">(x-d)^2+y^2</span>. Integrating term by term gives</p><span class=\"fl-display\">I=I_{\\rm CM}-2d\\int x\\,dm+Md^2.</span><p>The first moment is zero by the definition of the mass center. Only the positive quadratic correction survives.</p>",
   "other": {
-   "A": "<p>Displacing a parallel axis cannot reduce inertia below the center-axis value.</p>",
-   "B": "<p>This is the perpendicular-axis theorem.</p>",
-   "C": "<p><i>Md</i> has wrong dimensions.</p>"
+   "A": "<p>This would decrease inertia when moving away from the center and could even make it negative for a sufficiently distant axis.</p>",
+   "B": "<p>The factor two multiplies the term linear in the offset when a square is expanded. That term averages to zero at the mass center.</p>",
+   "C": "<p>The added term would have units of mass times length, while both inertias have units of mass times length squared.</p>"
   }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 9,
-  "why": "<p>One axis must pass through the center of mass and the desired axis must be parallel at separation <i>d</i>.</p><p><b>Reasoning checkpoint:</b> Check direction before checking distance.</p>",
+  "why": "<p>For axes at signed offsets <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">a+d</span> along the same line of shifts from the central axis, apply the parallel-axis theorem to each.</p><span class=\"fl-display\">I_2-I_1=M[(a+d)^2-a^2]</span><span class=\"fl-display\">=2Mad+Md^2</span><p>Starting at <span class=\"fl-inline\">a=0</span> removes the cross term. Merely knowing that two axes are parallel is insufficient.</p>",
   "other": {
-   "A": "<p>Perpendicular axes require a different theorem.</p>",
-   "B": "<p>Arbitrary boundary axes lack the needed center reference.</p>",
-   "D": "<p>The theorem applies to three-dimensional bodies too.</p>"
+   "A": "<p>In a uniform plate two symmetrically placed edge axes can have equal inertia at nonzero separation. Adding <span class=\"fl-inline\">Md^2</span> would contradict that symmetry.</p>",
+   "B": "<p>A planar body still has a cross term if the starting axis is displaced from the center. Flatness does not remove that term.</p>",
+   "D": "<p>The inequality alone gives no magnitude. Shifts from <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">2a</span> from the center add <span class=\"fl-inline\">3Ma^2</span>, even though the separation is only <span class=\"fl-inline\">a</span>.</p>"
   }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 10,
-  "why": "<p><i>I=I<sub>CM</sub>+Md<sup>2</sup></i> is minimized at <i>d=0</i>.</p><p><b>Reasoning checkpoint:</b> This is a direct inequality consequence of the parallel-axis theorem.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">d</span> measure the perpendicular displacement from the parallel axis through the center of mass. The difference is a nonnegative square.</p><span class=\"fl-display\">I(d)-I_{\\rm CM}=Md^2\\ge0</span><p>Equality requires <span class=\"fl-inline\">d=0</span>. This minimum is taken with direction fixed. Changing the direction can change even the central inertia.</p>",
   "other": {
-   "A": "<p>A tangent parallel axis adds a positive <i>Md<sup>2</sup></i>.</p>",
-   "C": "<p>Greater displacement increases the added term.</p>",
-   "D": "<p>Axis location matters.</p>"
+   "A": "<p>For a sphere a tangent is one radius from the central parallel axis and adds <span class=\"fl-inline\">MR^2</span> to its moment.</p>",
+   "C": "<p>A small dense inclusion can be far from the mass center. The full integral over the body decides the minimum.</p>",
+   "D": "<p>A line can stay inside the body while moving away from the center. Even a small perpendicular shift <span class=\"fl-inline\">d</span> adds <span class=\"fl-inline\">Md^2</span>.</p>"
   }
  },
  "MCQ-31": {
   "answer": "A",
   "page": 10,
-  "why": "<p>For a lamina, <i>I<sub>z</sub>=∫(x<sup>2</sup>+y<sup>2</sup>)dm=I<sub>x</sub>+I<sub>y</sub></i>.</p><p><b>Reasoning checkpoint:</b> The normal-axis squared radius is the sum of the two in-plane squared distances.</p>",
+  "why": "<p>For an element at <span class=\"fl-inline\">(x,y,0)</span>, the squared distances to the <span class=\"fl-inline\">x</span>, <span class=\"fl-inline\">y</span> and <span class=\"fl-inline\">z</span> axes are <span class=\"fl-inline\">y^2</span>, <span class=\"fl-inline\">x^2</span> and <span class=\"fl-inline\">x^2+y^2</span>. Sum over the same mass elements.</p><span class=\"fl-display\">I_z=\\int(x^2+y^2)\\,dm=I_y+I_x</span><p>The origin can be off center. The important geometric fact is that each element has <span class=\"fl-inline\">z=0</span>.</p>",
   "other": {
-   "B": "<p>This would imply a negative contribution when rearranged.</p>",
-   "C": "<p>Squared distances add rather than subtract.</p>",
-   "D": "<p>The product has wrong dimensions.</p>"
+   "B": "<p>The perpendicular axis is <span class=\"fl-inline\">z</span>. Exchanging it with <span class=\"fl-inline\">x</span> would require all the mass to lie in the <span class=\"fl-inline\">yz</span> plane for the same theorem to apply.</p>",
+   "C": "<p>A circular disk centered on the origin has <span class=\"fl-inline\">I_x=I_y</span> and positive <span class=\"fl-inline\">I_z</span>. Subtraction would set its normal inertia to zero.</p>",
+   "D": "<p>Each element contributes its squared distances from both in-plane axes to the normal-axis inertia. Taking their average leaves half that contribution.</p>"
   }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Away from the plane, <i>I<sub>x</sub></i> and <i>I<sub>y</sub></i> each include <i>z<sup>2</sup></i>, so their sum double-counts it.</p><p><b>Reasoning checkpoint:</b> The proof uses <i>z=0</i> for every mass element.</p>",
+  "why": "<p>Work with a single element before integrating. Its squared distances to the three axes give</p><span class=\"fl-display\">(y^2+z^2)+(x^2+z^2)-(x^2+y^2)=2z^2.</span><p>Multiplication by <span class=\"fl-inline\">dm</span> and integration give a positive correction whenever a nonzero amount of mass lies off the plane. The planar theorem follows when this integral vanishes.</p>",
   "other": {
-   "A": "<p>Total mass does not determine theorem applicability.</p>",
-   "B": "<p>Three-dimensional bodies still have centers of mass.</p>",
-   "C": "<p>Parallel axes exist but are irrelevant here.</p>"
+   "A": "<p>For a uniform sphere the three moments are equal and positive. Adding two and subtracting one leaves a positive moment.</p>",
+   "B": "<p>The distance from the <span class=\"fl-inline\">x</span> axis and the distance from the <span class=\"fl-inline\">y</span> axis each include <span class=\"fl-inline\">z^2</span>. Both copies must be counted.</p>",
+   "C": "<p>Off-plane displacement adds to the distances from the in-plane axes. It leaves the distance from the <span class=\"fl-inline\">z</span> axis unchanged.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('1-19', 'answers', {
   "page": 10,
   "why": "<p>Choose two perpendicular diameters as the <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> axes. The disk is planar, so summing <span class=\"fl-inline\">x^2+y^2</span> with mass weighting gives <span class=\"fl-inline\">I_z=I_x+I_y</span>. Rotational symmetry then gives</p><span class=\"fl-display\">I_x=I_y=\\frac{I_z}{2}=\\frac{MR^2}{4}.</span>",
   "other": {
-   "A": "<p>This is the thin-ring normal-axis value.</p>",
-   "B": "<p>This repeats the normal disk inertia.</p>",
-   "D": "<p>This halves one time too many.</p>"
+   "A": "<p>This would put every mass element a full radius from the chosen line. Points on the diameter have zero distance to it.</p>",
+   "B": "<p>This repeats the moment for the normal axis. The two equal diameter moments share that total.</p>",
+   "D": "<p>Dividing the normal moment by two already accounts for both equally weighted diameters. This value divides it a second time.</p>"
   }
  },
  "MCQ-34": {
