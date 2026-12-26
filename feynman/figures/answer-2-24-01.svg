@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="406" viewBox="0 0 720 406" role="img" aria-labelledby="title description">
+<title id="title">An infinitesimal lossless transmission-line segment</title>
+<desc id="description">Two conductors run from z to z + dz. On the upper conductor the current points right through a series inductance L′ dz. A capacitance C′ dz connects the conductors. Both voltages are positive on the upper conductor.</desc>
+<rect x="1" y="1" width="718" height="404" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<path d="M78 110L215 110" fill="none" stroke="#eff5ff" stroke-width="4"/>
+<path d="M215 110 q15 -46 30 0 q15 -46 30 0 q15 -46 30 0 q15 -46 30 0 q15 -46 30 0" fill="none" stroke="#eff5ff" stroke-width="4"/>
+<path d="M365 110L642 110" fill="none" stroke="#eff5ff" stroke-width="4"/>
+<path d="M78 298L642 298" fill="none" stroke="#eff5ff" stroke-width="4"/>
+<circle cx="78" cy="110" r="7" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<circle cx="78" cy="298" r="7" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<circle cx="642" cy="110" r="7" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<circle cx="642" cy="298" r="7" fill="#101925" stroke="#eff5ff" stroke-width="3"/>
+<path d="M104 110L177.84 110" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M190 110L171 119.12L175.18 110L171 100.88Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M509 110L595.84 110" fill="none" stroke="#6ee3d2" stroke-width="4"/>
+<path d="M608 110L589 119.12L593.18 110L589 100.88Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="145" y="72" fill="#6ee3d2" font-size="28" text-anchor="middle" font-weight="550">I(z)</text>
+<text x="561" y="72" fill="#6ee3d2" font-size="28" text-anchor="middle" font-weight="550">I(z + dz)</text>
+<text x="290" y="51" fill="#eff5ff" font-size="29" text-anchor="middle" font-weight="550">L′ dz</text>
+<path d="M420 110L420 194" fill="none" stroke="#eff5ff" stroke-width="4"/>
+<path d="M420 214L420 298" fill="none" stroke="#eff5ff" stroke-width="4"/>
+<path d="M381 194L459 194" fill="none" stroke="#eff5ff" stroke-width="5"/>
+<path d="M381 214L459 214" fill="none" stroke="#eff5ff" stroke-width="5"/>
+<circle cx="420" cy="110" r="6" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+<circle cx="420" cy="298" r="6" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+<text x="479" y="214" fill="#eff5ff" font-size="29" text-anchor="start" font-weight="550">C′ dz</text>
+<path d="M353 145L353 189.12" fill="none" stroke="#6ee3d2" stroke-width="3"/>
+<path d="M353 200L344.84 183L353 186.74L361.16 183Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<text x="336" y="175" fill="#6ee3d2" font-size="23" text-anchor="end" font-weight="550">I(z) − I(z + dz)</text>
+<text x="78" y="156" fill="#ffbe78" font-size="31" text-anchor="middle" font-weight="550">+</text>
+<text x="78" y="214" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">V(z)</text>
+<text x="78" y="273" fill="#ffbe78" font-size="31" text-anchor="middle" font-weight="550">−</text>
+<text x="642" y="156" fill="#ffbe78" font-size="31" text-anchor="middle" font-weight="550">+</text>
+<text x="642" y="214" fill="#ffbe78" font-size="25" text-anchor="middle" font-weight="550">V(z + dz)</text>
+<text x="642" y="273" fill="#ffbe78" font-size="31" text-anchor="middle" font-weight="550">−</text>
+<path d="M78 314L78 355" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M642 314L642 355" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M317 346L87.68 346" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M80 346L92 340.24L89.36 346L92 351.76Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M403 346L632.32 346" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M640 346L628 351.76L630.64 346L628 340.24Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="360" y="355" fill="#b5c8df" font-size="27" text-anchor="middle" font-weight="550">dz</text>
+<text x="78" y="383" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">z</text>
+<text x="642" y="383" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">z + dz</text>
+</g>
+</svg>
