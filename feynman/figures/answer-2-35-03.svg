@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="485" viewBox="0 0 720 485" role="img" aria-labelledby="title description">
+<title id="title">Resolved trajectories in a Stern–Gerlach experiment</title>
+<desc id="description">The two deflections curve from zero to plus and minus 0.010 millimeter over 0.10 meter in the magnet, then continue straight to plus and minus 0.110 millimeter at 0.60 meter. The detector separation is 0.220 millimeter.</desc>
+<rect x="1" y="1" width="718" height="483" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="32" y="46" fill="#eff5ff" font-size="27" text-anchor="start" font-weight="650">Vertical displacement (mm)</text>
+<text x="678" y="46" fill="#eff5ff" font-size="24" text-anchor="end" font-weight="550">Detector</text>
+<path d="M68 71L148 71L148 393L68 393Z" fill="#273e58" stroke="none" stroke-width="0"/>
+<text x="38" y="116" fill="#6ee3d2" font-size="26" text-anchor="middle" font-weight="550">+</text>
+<text x="38" y="378" fill="#ffbe78" font-size="26" text-anchor="middle" font-weight="550">−</text>
+<path d="M68 398L68 73.96" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<path d="M68 65L74.72 79L68 75.92L61.28 79Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M68 240L548 240" fill="none" stroke="#b5c8df" stroke-width="2" stroke-dasharray="8 7"/>
+<path d="M148 73L148 397" fill="none" stroke="#8ec8ff" stroke-width="2.3" stroke-dasharray="5 7"/>
+<text x="160" y="99" fill="#8ec8ff" font-size="22" text-anchor="start" font-weight="550">Field ends</text>
+<text x="342" y="268" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">Field-free drift</text>
+<path d="M548 70L548 397" fill="none" stroke="#b5c8df" stroke-width="4"/>
+<path d="M68 397L548 397" fill="none" stroke="#40536c" stroke-width="2"/>
+<path d="M68 397L68 405" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="68" y="433" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">0</text>
+<path d="M148 397L148 405" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="148" y="433" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">0.10</text>
+<path d="M548 397L548 405" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="548" y="433" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">0.60</text>
+<text x="343" y="464" fill="#eff5ff" font-size="24" text-anchor="middle" font-weight="550">Distance along beam (m)</text>
+<path d="M68 240L69.6 240L71.2 239.98L72.8 239.96L74.4 239.92L76 239.88L77.6 239.82L79.2 239.75L80.8 239.68L82.4 239.59L84 239.5L85.6 239.4L87.2 239.28L88.8 239.16L90.4 239.02L92 238.88L93.6 238.72L95.2 238.56L96.8 238.38L98.4 238.19L100 238L101.6 237.79L103.2 237.58L104.8 237.35L106.4 237.12L108 236.88L109.6 236.62L111.2 236.35L112.8 236.08L114.4 235.79L116 235.5L117.6 235.19L119.2 234.88L120.8 234.56L122.4 234.22L124 233.88L125.6 233.52L127.2 233.16L128.8 232.78L130.4 232.4L132 232L133.6 231.59L135.2 231.18L136.8 230.75L138.4 230.32L140 229.88L141.6 229.42L143.2 228.96L144.8 228.48L146.4 228L148 227.5L548 102.5" fill="none" stroke="#6ee3d2" stroke-width="4.5"/>
+<circle cx="148" cy="227.5" r="6" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<circle cx="548" cy="102.5" r="8" fill="#6ee3d2" stroke="#101925" stroke-width="2"/>
+<text x="533" y="163.5" fill="#6ee3d2" font-size="24" text-anchor="end" font-weight="550">+0.110</text>
+<path d="M562 102.5L633 102.5" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M621 200L621 111.46" fill="none" stroke="#eff5ff" stroke-width="2.7"/>
+<path d="M621 102.5L627.72 116.5L621 113.42L614.28 116.5Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+<path d="M68 240L69.6 240L71.2 240.02L72.8 240.04L74.4 240.08L76 240.12L77.6 240.18L79.2 240.25L80.8 240.32L82.4 240.41L84 240.5L85.6 240.6L87.2 240.72L88.8 240.84L90.4 240.98L92 241.12L93.6 241.28L95.2 241.44L96.8 241.62L98.4 241.81L100 242L101.6 242.21L103.2 242.42L104.8 242.65L106.4 242.88L108 243.12L109.6 243.38L111.2 243.65L112.8 243.92L114.4 244.21L116 244.5L117.6 244.81L119.2 245.12L120.8 245.44L122.4 245.78L124 246.12L125.6 246.48L127.2 246.84L128.8 247.22L130.4 247.6L132 248L133.6 248.41L135.2 248.82L136.8 249.25L138.4 249.68L140 250.12L141.6 250.58L143.2 251.04L144.8 251.52L146.4 252L148 252.5L548 377.5" fill="none" stroke="#ffbe78" stroke-width="4.5"/>
+<circle cx="148" cy="252.5" r="6" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<circle cx="548" cy="377.5" r="8" fill="#ffbe78" stroke="#101925" stroke-width="2"/>
+<text x="533" y="333.5" fill="#ffbe78" font-size="24" text-anchor="end" font-weight="550">−0.110</text>
+<path d="M562 377.5L633 377.5" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<path d="M621 280L621 368.54" fill="none" stroke="#eff5ff" stroke-width="2.7"/>
+<path d="M621 377.5L614.28 363.5L621 366.58L627.72 363.5Z" fill="#eff5ff" stroke="#eff5ff" stroke-width="1"/>
+<text x="621" y="235" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="680">0.220</text>
+<text x="621" y="264" fill="#b5c8df" font-size="23" text-anchor="middle" font-weight="550">mm</text>
+<text x="165" y="333" fill="#8ec8ff" font-size="22" text-anchor="start" font-weight="550">At exit</text>
+<text x="165" y="362" fill="#8ec8ff" font-size="24" text-anchor="start" font-weight="550">±0.010</text>
+</g>
+</svg>
