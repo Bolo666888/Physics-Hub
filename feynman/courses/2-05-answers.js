@@ -422,42 +422,82 @@ Feynman.add('2-05', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 27,
-  "why": "<p>A conducting surface is equipotential. A small spacing to the next equipotential means a large normal potential gradient. Charge redistribution often makes these contours crowd near an exposed point. The local geometry and the rest of the boundary together determine the enhancement.</p>"
+  "why": "<p>A conducting surface is equipotential. A small spacing to the next equipotential means a large normal potential gradient. Charge redistribution often makes these contours crowd near an exposed point. The local geometry and the rest of the boundary together determine the enhancement.</p>",
+  "other": {
+   "B": "<p>A field inside the metal would drive mobile charge. The enhanced field is just outside the point.</p>",
+   "C": "<p>Mobile charges redistribute over the surface. A high density on a small patch is compatible with fixed total charge.</p>",
+   "D": "<p>The potential is continuous at an ordinary charged surface. Its <b>normal derivative</b> changes abruptly there.</p>"
+  }
  },
  "MCQ-44": {
   "answer": "C",
   "page": 28,
-  "why": "<p>For two well-separated spheres joined by a thin wire, approximate each surface potential by <span class=\"fl-inline\">V=kQ/R</span>. Equal potentials require charge proportional to radius. The surface field is then <span class=\"fl-inline\">E=kQ/R^2=V/R</span>. The smaller sphere has the larger field outside while both interiors remain field-free.</p>"
+  "why": "<p>For two well-separated spheres joined by a thin wire, approximate each surface potential by <span class=\"fl-inline\">V=kQ/R</span>. Equal potentials require charge proportional to radius. The surface field is then <span class=\"fl-inline\">E=kQ/R^2=V/R</span>. The smaller sphere has the larger field outside while both interiors remain field-free.</p>",
+  "other": {
+   "A": "<p>The equilibrium field in the metal vanishes in both spheres. A nonzero ratio of interior field strengths has no meaning here.</p>",
+   "B": "<p>Equal surface potentials constrain <span class=\"fl-inline\">Q/R</span> for each sphere. The surface field depends on <span class=\"fl-inline\">Q/R^2</span>.</p>",
+   "D": "<p>The larger sphere carries three times the charge spread over nine times the area, giving a smaller surface density.</p>"
+  }
  },
  "MCQ-45": {
   "answer": "B",
   "page": 29,
-  "why": "<p>The empty cavity has no volume charge, so <span class=\"fl-inline\">\\nabla^2\\phi=0</span>. Its whole wall lies on one connected equipotential conductor. A constant potential equal to that wall value solves the problem. By uniqueness it is the only solution, giving zero field throughout the cavity.</p>"
+  "why": "<p>The empty cavity has no volume charge, so <span class=\"fl-inline\">\\nabla^2\\phi=0</span>. Its whole wall lies on one connected equipotential conductor. A constant potential equal to that wall value solves the problem. By uniqueness it is the only solution, giving zero field throughout the cavity.</p>",
+  "other": {
+   "A": "<p>A nonzero uniform field would give different potentials at opposite ends of the cavity, contrary to the common wall voltage.</p>",
+   "C": "<p>The full potential must satisfy the boundary condition around the entire wall. Selecting one element ignores the rest of the conductor.</p>",
+   "D": "<p>Electrostatics also requires zero curl and a constant potential on the closed wall. These conditions fix the empty-cavity solution.</p>"
+  }
  },
  "MCQ-46": {
   "answer": "C",
   "page": 29,
-  "why": "<p>The cavity wall is at the conductor's common potential. With no interior source the potential is constant throughout the cavity, so the field is zero. Outside electrodes may change the conductor's potential relative to a remote reference without creating a potential difference between two interior points.</p>"
+  "why": "<p>The cavity wall is at the conductor's common potential. With no interior source the potential is constant throughout the cavity, so the field is zero. Outside electrodes may change the conductor's potential relative to a remote reference without creating a potential difference between two interior points.</p>",
+  "other": {
+   "A": "<p>The metal fixes the wall at <span class=\"fl-inline\">+12\\,\\mathrm V</span> and redistributes its charge to screen the external static field.</p>",
+   "B": "<p>A constant solution fits the entire boundary for any cavity shape. Uniqueness excludes a second solution with a nonzero field.</p>",
+   "D": "<p>Zero electric field implies a constant voltage. Here the wall sets that constant at <span class=\"fl-inline\">+12\\,\\mathrm V</span>.</p>"
+  }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 30,
-  "why": "<p>Surround the cavity by a closed Gaussian surface lying wholly in the conducting material. The field there is zero. The enclosed charge therefore obeys <span class=\"fl-inline\">q+Q_{\\rm inner}=0</span>. This fixes the total induced charge regardless of whether the source sits at the cavity center.</p>"
+  "why": "<p>Surround the cavity by a closed Gaussian surface lying wholly in the conducting material. The field there is zero. The enclosed charge therefore obeys <span class=\"fl-inline\">q+Q_{\\rm inner}=0</span>. This fixes the total induced charge regardless of whether the source sits at the cavity center.</p>",
+  "other": {
+   "A": "<p>This would make the enclosed charge <span class=\"fl-inline\">2q</span> for a Gaussian surface just inside the metal. The flux through that surface must vanish.</p>",
+   "C": "<p>An initially neutral conductor can redistribute charge between its inner and outer surfaces. Neutrality alone does not fix either one.</p>",
+   "D": "<p>This would leave <span class=\"fl-inline\">q/2</span> enclosed by the Gaussian surface in the metal, requiring nonzero flux there.</p>"
+  }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 30,
-  "why": "<p>A Gaussian surface in the metal must enclose zero net charge. The source contributes <span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span>, so the inner wall carries <span class=\"fl-inline\">-3.0\\,\\mathrm{nC}</span>. An off-center source breaks spherical symmetry. The local density can vary sharply even though its integral is fixed.</p>"
+  "why": "<p>A Gaussian surface in the metal must enclose zero net charge. The source contributes <span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span>, so the inner wall carries <span class=\"fl-inline\">-3.0\\,\\mathrm{nC}</span>. An off-center source breaks spherical symmetry. The local density can vary sharply even though its integral is fixed.</p>",
+  "other": {
+   "B": "<p>This would reinforce the enclosed source and give <span class=\"fl-inline\">+6.0\\,\\mathrm{nC}</span> inside a Gaussian surface in the metal.</p>",
+   "C": "<p>A uniform spherical layer would contribute the same potential everywhere on the wall. It could not cancel the angular variation from the displaced charge.</p>",
+   "D": "<p>This would leave the full central region's <span class=\"fl-inline\">+3.0\\,\\mathrm{nC}</span> inside a surface of zero electric flux.</p>"
+  }
  },
  "MCQ-49": {
   "answer": "C",
   "page": 31,
-  "why": "<p>Keep the charge in the cavity separate from the charge belonging to the metal. The inner surface carries <span class=\"fl-inline\">-q</span>. For neutral isolated metal, <span class=\"fl-inline\">Q_{\\rm inner}+Q_{\\rm outer}=0</span>, so the outside has <span class=\"fl-inline\">+q</span>. A Gaussian surface outside the whole system then encloses net charge <span class=\"fl-inline\">q</span>.</p>"
+  "why": "<p>Keep the charge in the cavity separate from the charge belonging to the metal. The inner surface carries <span class=\"fl-inline\">-q</span>. For neutral isolated metal, <span class=\"fl-inline\">Q_{\\rm inner}+Q_{\\rm outer}=0</span>, so the outside has <span class=\"fl-inline\">+q</span>. A Gaussian surface outside the whole system then encloses net charge <span class=\"fl-inline\">q</span>.</p>",
+  "other": {
+   "A": "<p>The negative of the inserted charge is already on the inner wall. Putting the same amount outside would change the metal's total charge.</p>",
+   "B": "<p>With zero outer charge the metal itself would carry <span class=\"fl-inline\">-q</span>. Its isolation prevents such a change in net charge.</p>",
+   "D": "<p>Subtracting the inner contribution from this amount leaves <span class=\"fl-inline\">+q</span> on the metal. The suspended source never transfers its charge.</p>"
+  }
  },
  "MCQ-50": {
   "answer": "D",
   "page": 32,
-  "why": "<p>The inner wall carries <span class=\"fl-inline\">-q</span> to cancel the enclosed source in a Gaussian surface inside the metal. The isolated conductor retains its own net charge <span class=\"fl-inline\">Q</span>. Thus</p><span class=\"fl-display\">Q_{\\rm outer}=Q-Q_{\\rm inner}=Q+q.</span><p>For <span class=\"fl-inline\">Q=0</span> this reduces to <span class=\"fl-inline\">+q</span>. If the conductor were grounded, charge could be exchanged with the reservoir and the fixed-<span class=\"fl-inline\">Q</span> step would need revision.</p>"
+  "why": "<p>The inner wall carries <span class=\"fl-inline\">-q</span> to cancel the enclosed source in a Gaussian surface inside the metal. The isolated conductor retains its own net charge <span class=\"fl-inline\">Q</span>. Thus</p><span class=\"fl-display\">Q_{\\rm outer}=Q-Q_{\\rm inner}=Q+q.</span><p>For <span class=\"fl-inline\">Q=0</span> this reduces to <span class=\"fl-inline\">+q</span>. If the conductor were grounded, charge could be exchanged with the reservoir and the fixed-<span class=\"fl-inline\">Q</span> step would need revision.</p>",
+  "other": {
+   "A": "<p>This gives the charge of the inner wall. The outer surface must also account for the metal's initial charge.</p>",
+   "B": "<p>The inner surface gains <span class=\"fl-inline\">-q</span>. Subtracting that signed amount from <span class=\"fl-inline\">Q</span> adds <span class=\"fl-inline\">q</span>.</p>",
+   "C": "<p>Keeping the outer charge fixed would make the metal's final charge <span class=\"fl-inline\">Q-q</span>, even though it is isolated.</p>"
+  }
  },
  "FRQ-01": {
   "page": 32,
