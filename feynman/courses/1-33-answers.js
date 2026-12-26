@@ -372,7 +372,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 13,
-  "why": "<p>The German-derived s label denotes the electric field perpendicular to the plane containing ray and normal.</p><p><b>Diagnostic note.</b> Draw the plane of incidence first; s and p cannot be assigned from the surface alone.</p>",
+  "why": "<p>Draw the incident wave vector and the surface normal. For oblique incidence these two directions define a plane. The electric field of the <span class=\"fl-inline\">s</span> component lies along</p><span class=\"fl-display\">\\hat{\\mathbf s}\\propto\\hat{\\mathbf n}\\times\\hat{\\mathbf k}_i.</span><p>It is perpendicular to that plane and parallel to the interface. At exact normal incidence the plane is no longer unique, so a choice of transverse reference axes is needed.</p>",
   "other": {
    "A": "<p>A normal electric component belongs to p geometry in general, not to the definition of s.</p>",
    "B": "<p>Electric field parallel to wavevector would be longitudinal and is excluded for the incident plane wave here.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-39": {
   "answer": "C",
   "page": 13,
-  "why": "<p><i>R=[(1.50-1)/(1.50+1)]<sup>2</sup>=(0.50/2.50)<sup>2</sup>=0.040</i>.</p><p><b>Diagnostic note.</b> Four percent is for one clean interface; a glass slab has multiple interfaces and internal reflections.</p>",
+  "why": "<p>Refer the electric fields to a common transverse axis. At one normal air–glass interface the field ratio is</p><span class=\"fl-display\">r=\\frac{n_1-n_2}{n_1+n_2}=\\frac{1.00-1.50}{1.00+1.50}=-0.20.</span><p>The reflected and incident waves occupy the same medium, so the power ratio is <span class=\"fl-inline\">R=|r|^2=0.040</span>. The remaining <span class=\"fl-inline\">96\\%</span> crosses the single lossless interface. A second surface would introduce additional reflected paths.</p>",
   "other": {
    "A": "<p><i>0.20</i> is the magnitude of the amplitude ratio, not its squared power reflectance.</p>",
    "B": "<p>This would correspond to an amplitude magnitude <i>0.40</i>, too large for the stated index contrast.</p>",
@@ -392,7 +392,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Combining Snell's law with the perpendicular-ray condition gives <i>tan i<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>.</p><p><b>Diagnostic note.</b> For air to glass with <i>n<sub>2</sub>=1.50</i>, the correct result is about <i>56.3°</i>.</p>",
+  "why": "<p>At Brewster incidence the transmitted angle <span class=\"fl-inline\">r_B</span> is complementary to the incidence angle <span class=\"fl-inline\">i_B</span>. Insert <span class=\"fl-inline\">\\sin r_B=\\cos i_B</span> in Snell's law.</p><span class=\"fl-display\">n_1\\sin i_B=n_2\\cos i_B,</span><span class=\"fl-display\">\\tan i_B=\\frac{n_2}{n_1}.</span><p>For air to glass with index ratio <span class=\"fl-inline\">1.50</span>, the result is <span class=\"fl-inline\">i_B=\\arctan(1.50)\\simeq56.3^\\circ</span>.</p>",
   "other": {
    "B": "<p>This can exceed one for air-to-glass and therefore cannot be a universal sine relation.</p>",
    "C": "<p>The cosine ratio is not obtained from the Brewster geometry and Snell's law.</p>",
@@ -402,7 +402,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 14,
-  "why": "<p>At Brewster incidence <i>i<sub>B</sub>+r<sub>B</sub>=90°</i>, so the reflected and transmitted propagation directions are perpendicular.</p><p><b>Diagnostic note.</b> The right-angle geometry supplies the dipole-radiation intuition for the missing p-reflected field.</p>",
+  "why": "<p>The reflected direction makes the incidence angle <span class=\"fl-inline\">i_B</span> with the normal, and the transmitted direction makes <span class=\"fl-inline\">r_B</span> with the opposite normal. The angle between the outgoing rays is therefore</p><span class=\"fl-display\">180^\\circ-i_B-r_B=180^\\circ-90^\\circ=90^\\circ.</span><p>In the dipole picture, the transmitted <span class=\"fl-inline\">p</span> field then drives oscillations along the reflected direction, an axial null for dipole radiation.</p>",
   "other": {
    "A": "<p>Parallel reflected and refracted rays would not occupy the required opposite interface directions.</p>",
    "C": "<p>Equality of reflected incidence angles is the reflection law and does not describe the refracted ray.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-42": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The p reflection coefficient vanishes ideally while the s coefficient remains nonzero, leaving s-polarized reflected light.</p><p><b>Diagnostic note.</b> Brewster's angle eliminates only ideal p reflection, not all reflection from the interface.</p>",
+  "why": "<p>Resolve the unpolarized incident light into equal average powers in <span class=\"fl-inline\">s</span> and <span class=\"fl-inline\">p</span>. The ideal Brewster condition gives <span class=\"fl-inline\">R_p=0</span> while <span class=\"fl-inline\">R_s&gt;0</span> at a boundary with index contrast.</p><span class=\"fl-display\">I_{r,p}=0,\\qquad I_{r,s}=\\tfrac12R_s I_{\\rm in}.</span><p>The reflected beam has finite power and only the component perpendicular to the plane of incidence. The transmitted beam still contains both polarizations.</p>",
   "other": {
    "B": "<p>p is the component specifically suppressed at Brewster incidence.</p>",
    "C": "<p>Removing one linear component from an incoherent unpolarized mixture leaves a linear, not circular, state.</p>",
@@ -432,7 +432,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-44": {
   "answer": "A",
   "page": 15,
-  "why": "<p>A negative real field ratio means the reflected sinusoid reverses sign, equivalent to a <i>π</i> phase shift.</p><p><b>Diagnostic note.</b> Interference can detect the phase sign even though a power meter records only a nonnegative reflectance.</p>",
+  "why": "<p>In a fixed incident and reflected basis, write the real negative coefficient as <span class=\"fl-inline\">r=-|r|</span>. Then the reflected phasor is</p><span class=\"fl-display\">E_r=-|r|E_i=|r|e^{i\\pi}E_i.</span><p>An interference experiment can detect this relative phase. A detector measuring reflected power alone records <span class=\"fl-inline\">R=|r|^2</span>, which is positive. Reversing a basis vector can change the reported phase sign, so its orientation must be specified.</p>",
   "other": {
    "B": "<p>Field phase does not reverse the incident beam's energy-flow direction beyond the ordinary reflected direction.</p>",
    "C": "<p>Physical power reflectance is <i>|r|<sup>2</sup></i> and cannot be negative.</p>",
@@ -442,7 +442,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-45": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Different indices and angles change wave impedance and the surface-normal component of energy flow.</p><p><b>Diagnostic note.</b> Under the stated assumptions <i>T=(n<sub>2</sub>cos r)/(n<sub>1</sub>cos i)|t|<sup>2</sup></i>, allowing <i>R+T=1</i>.</p>",
+  "why": "<p>For a plane wave in a transparent nonmagnetic medium, the normal energy flux is proportional to <span class=\"fl-inline\">n|E|^2\\cos\\theta</span>. Divide the transmitted flux by the incident flux, using <span class=\"fl-inline\">t=E_t/E_i</span> for the full electric amplitude of a given polarization.</p><span class=\"fl-display\">T=\\frac{n_2\\cos r}{n_1\\cos i}|t|^2.</span><p>At normal incidence from air to glass of index <span class=\"fl-inline\">1.50</span>, <span class=\"fl-inline\">t=0.80</span> gives <span class=\"fl-inline\">T=1.50(0.80)^2=0.96</span>. The reflected fraction <span class=\"fl-inline\">0.04</span> brings the total to one.</p>",
   "other": {
    "A": "<p>A transmitted electromagnetic wave has linked electric and magnetic fields.</p>",
    "B": "<p>Amplitude coefficients are squared routinely, but the result needs the correct flux normalization.</p>",
@@ -452,7 +452,7 @@ Feynman.add('1-33', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Total internal reflection gives unit magnitude for both coefficients but generally different phases, creating relative retardance.</p><p><b>Diagnostic note.</b> A coherent linear combination becomes elliptical when its orthogonal components retain amplitudes but gain a nonzero relative phase.</p>",
+  "why": "<p>With no absorption and no propagating transmitted wave, the two reflection coefficients have unit modulus. Write <span class=\"fl-inline\">r_s=e^{i\\phi_s}</span> and <span class=\"fl-inline\">r_p=e^{i\\phi_p}</span>. A linearly polarized incident wave with both components present acquires the relative phase</p><span class=\"fl-display\">\\Delta\\phi=\\phi_p-\\phi_s.</span><p>If the new relative phase is neither zero nor <span class=\"fl-inline\">\\pi</span> modulo <span class=\"fl-inline\">2\\pi</span>, the two components no longer reverse together. Their tip generally traces an ellipse even though no reflected power has been lost.</p>",
   "other": {
    "B": "<p>No component must become longitudinal and vanish; both s and p fields reflect.</p>",
    "C": "<p>Unit reflectance returns the incident power rather than amplifying it.</p>",

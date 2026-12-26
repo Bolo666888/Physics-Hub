@@ -447,19 +447,19 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>At a planar interface, s polarization has its electric field</p>",
+   "prompt": "<p>At oblique incidence on a plane dielectric interface, where does the electric field of the incident <span class=\"fl-inline\">s</span> polarization point?</p>",
    "choices": [
-    "along the surface normal.",
-    "parallel to the incident wavevector.",
-    "within the plane of incidence.",
-    "perpendicular to the plane of incidence."
+    "Along the surface normal",
+    "Parallel to the incident wave vector",
+    "In the plane of incidence",
+    "Perpendicular to the plane of incidence"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>What is the normal-incidence power reflectance from air to glass of index <i>1.50</i>?</p>",
+   "prompt": "<p>What is the normal-incidence power reflectance at one clean interface from air of index <span class=\"fl-inline\">1.00</span> to transparent nonmagnetic glass of index <span class=\"fl-inline\">1.50</span>?</p>",
    "choices": [
     "<i>0.20</i>",
     "<i>0.16</i>",
@@ -471,12 +471,12 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>For incidence from <i>n<sub>1</sub></i> to a lossless dielectric <i>n<sub>2</sub></i>, Brewster's angle satisfies</p>",
+   "prompt": "<p>For incidence between transparent nonmagnetic dielectrics of distinct positive indices <span class=\"fl-inline\">n_1</span> and <span class=\"fl-inline\">n_2</span>, which equation determines Brewster's angle from the normal?</p>",
    "choices": [
-    "<i>tan i<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>.",
-    "<i>sin i<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i> for every index pair.",
-    "<i>cos i<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>.",
-    "<i>i<sub>B</sub>=45°</i> for every interface."
+    "<span class=\"fl-inline\">\\tan i_B=n_2/n_1</span>",
+    "<span class=\"fl-inline\">\\sin i_B=n_2/n_1</span> for every index pair",
+    "<span class=\"fl-inline\">\\cos i_B=n_2/n_1</span>",
+    "<span class=\"fl-inline\">i_B=45^\\circ</span> for every interface"
    ],
    "section": "6"
   },
@@ -495,12 +495,12 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Unpolarized light reflects at the Brewster angle of a clean lossless dielectric. The reflected beam is ideally</p>",
+   "prompt": "<p>Unpolarized light reflects at the Brewster angle between two lossless nonmagnetic dielectrics with unequal indices. How is the reflected beam polarized?</p>",
    "choices": [
-    "s polarized.",
-    "p polarized.",
-    "circularly polarized.",
-    "unpolarized with zero total intensity."
+    "Purely <span class=\"fl-inline\">s</span> polarized",
+    "Purely <span class=\"fl-inline\">p</span> polarized",
+    "Circularly polarized",
+    "Unpolarized with zero total intensity"
    ],
    "section": "6"
   },
@@ -519,9 +519,9 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>A negative real Fresnel amplitude reflection coefficient indicates</p>",
+   "prompt": "<p>In a specified electric-field basis, what does a negative real Fresnel amplitude reflection coefficient indicate?</p>",
    "choices": [
-    "a <i>π</i> phase reversal in the chosen field basis, not negative power.",
+    "A <span class=\"fl-inline\">\\pi</span> phase reversal of that field component",
     "energy flows backward inside the incident beam.",
     "reflectance is physically negative.",
     "no reflected field exists."
@@ -531,7 +531,7 @@ Feynman.add('1-33', 'practice', {
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>Why is transmitted power generally not just <i>|t|<sup>2</sup></i>?</p>",
+   "prompt": "<p>Why is the power transmittance of a propagating wave generally different from <span class=\"fl-inline\">|t|^2</span> when <span class=\"fl-inline\">t</span> is an electric-field amplitude coefficient at a lossless dielectric interface?</p>",
    "choices": [
     "Transmitted light has no magnetic field.",
     "Amplitude coefficients cannot be squared.",
