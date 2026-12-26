@@ -246,7 +246,7 @@ Feynman.add('2-23', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Project Maxwell's equations onto one normalized mode. Its electric and magnetic energies are quadratic in one generalized coordinate and its time derivative, producing the harmonic-oscillator equation. Small loss removes energy at a rate proportional to stored energy. Solving the energy balance gives exponential energy ringdown. The driven steady-state response has a narrow resonance whose fractional half-power bandwidth is approximately the reciprocal of quality factor when loss is weak.</p>",
+    "body": "<p>For a single isolated cavity mode the field pattern is fixed and its amplitude oscillates. Electric and magnetic energies alternate as they do in a lumped <span class=\"fl-inline\">LC</span> oscillator. Let <span class=\"fl-inline\">U</span> denote the total stored energy averaged over the rapid oscillation. After the drive is removed, use <span class=\"fl-inline\">P_{\\rm loss}=\\omega_0U/Q</span> for a constant loaded quality factor.</p><span class=\"fl-display\">\\frac{dU}{dt}=-\\frac{\\omega_0}{Q}U,\\qquad \\ln\\frac{U(t)}{U(0)}=-\\frac{\\omega_0t}{Q}</span><p>Since energy is quadratic in field amplitude, the amplitude envelope has time constant <span class=\"fl-inline\">\\tau_A=2Q/\\omega_0</span>. Let <span class=\"fl-inline\">\\gamma=1/\\tau_A</span>. For a weakly damped isolated mode the response near resonance to a continuous drive at detuning <span class=\"fl-inline\">\\Delta=\\omega-\\omega_0</span> has the shape</p><span class=\"fl-display\">\\frac{|A(\\Delta)|^2}{|A(0)|^2}\\simeq\\frac{\\gamma^2}{\\gamma^2+\\Delta^2}.</span><p>The two half-power points are <span class=\"fl-inline\">\\Delta=\\pm\\gamma</span>. Their full separation is <span class=\"fl-inline\">2\\gamma=\\omega_0/Q</span> in angular frequency, or <span class=\"fl-inline\">f_0/Q</span> in hertz. Loading by a detector can broaden this line and shorten the decay measured in the time domain.</p>",
     "heading": "Derivation"
    },
    {
@@ -280,6 +280,12 @@ Feynman.add('2-23', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Energy is proportional to squared amplitude. If energy decays as <span class=\"fl-inline\">e^{-\\omega_0t/Q_L}</span>, amplitude decays as <span class=\"fl-inline\">e^{-\\omega_0t/(2Q_L)}</span>. Its time constant is</p><span class=\"fl-display\">\\tau_A=\\frac{2Q_L}{\\omega_0}=\\frac{4000}{\\pi(3.0\\times10^9)}\\,\\mathrm s\\simeq0.424\\,\\mu\\mathrm s.</span><p>A detector proportional to stored energy would report half that time constant.</p>"
+   },
+   {
+    "heading": "Self-check · Cross-check decay and linewidth",
+    "kind": "check",
+    "body": "<p>A detector measures a field amplitude that halves every <span class=\"fl-inline\">0.294\\,\\mu\\mathrm s</span> after switch-off. What half-power linewidth in hertz follows for a single weakly damped mode? Is that consistent with the worked cavity’s <span class=\"fl-inline\">750\\,\\mathrm{kHz}</span> linewidth?</p>",
+    "answer": "<p>For amplitude <span class=\"fl-inline\">A(t)=A_0e^{-t/\\tau_A}</span>, the half-time is <span class=\"fl-inline\">t_{1/2}=\\tau_A\\ln2</span>. In hertz the full width is</p><span class=\"fl-display\">\\Delta f=\\frac{1}{\\pi\\tau_A}=\\frac{\\ln2}{\\pi t_{1/2}}\\simeq7.50\\times10^5\\,\\mathrm{Hz}.</span><p>This agrees with the loaded linewidth. In the same interval the energy falls to one quarter, so reading the detector as an energy meter would introduce a factor-of-two error.</p>"
    }
   ]
  },
