@@ -244,7 +244,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Self-check · A bin with 500 counts",
     "kind": "check",
     "body": "<p>In the same setup, suppose many runs give an average of 500 clicks per 10,000 launches at one setting. Can this result distinguish a stable phase of <span class=\"fl-inline\">\\pi/2</span> from a uniformly random phase?</p>",
-    "answer": "<p>Both give zero mean cross term and <span class=\"fl-inline\">P_{12}=0.050</span>. Shift the second route by a controlled <span class=\"fl-inline\">+\\pi/2</span>. The stable phase becomes <span class=\"fl-inline\">\\pi</span> and predicts 100 mean clicks. Adding a fixed phase to a uniform distribution leaves it uniform, so that model still predicts 500.</p>"
+    "answer": "<p>The one-path amplitudes have magnitudes <span class=\"fl-inline\">0.20</span> and <span class=\"fl-inline\">0.10</span>. With an added phase <span class=\"fl-inline\">\\alpha</span>, the bin probability averaged over many trials is</p><span class=\"fl-display\">\\langle P\\rangle=0.050+0.040\\langle\\cos(\\delta+\\alpha)\\rangle.</span><p>At <span class=\"fl-inline\">\\alpha=0</span> both preparations give <span class=\"fl-inline\">500</span> expected clicks per <span class=\"fl-inline\">10{,}000</span> launches. Add <span class=\"fl-inline\">\\alpha=\\pi/2</span>. A fixed initial phase of <span class=\"fl-inline\">\\pi/2</span> becomes <span class=\"fl-inline\">\\pi</span>, giving <span class=\"fl-inline\">0.010</span> or <span class=\"fl-inline\">100</span> expected clicks. A uniform phase distribution remains uniform and still predicts <span class=\"fl-inline\">500</span>. The second setting distinguishes the models.</p>"
    }
   ]
  },
@@ -309,7 +309,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Self-check · Balancing the arms",
     "kind": "check",
     "body": "<p>A filter cuts the stronger path's count rate to one ninth of its previous value without disturbing phase coherence. What happens to the maximum rate and visibility?</p>",
-    "answer": "<p>The filter cuts the amplitude by a factor of three. Both magnitudes now equal <span class=\"fl-inline\">10</span>, so the extrema are <span class=\"fl-inline\">(10+10)^2=400</span> and <span class=\"fl-inline\">(10-10)^2=0</span> per minute. The visibility reaches one even though the maximum count rate fell by a factor of four.</p>"
+    "answer": "<p>A rate transmission of <span class=\"fl-inline\">1/9</span> multiplies the amplitude by <span class=\"fl-inline\">1/3</span>. The stronger amplitude falls from <span class=\"fl-inline\">30</span> to <span class=\"fl-inline\">10</span> in the same units as the weaker one. In counts per minute the new extremes are</p><span class=\"fl-display\">R_{\\max}=(10+10)^2=400,\\qquad R_{\\min}=(10-10)^2=0.</span><p>The visibility is <span class=\"fl-inline\">(400-0)/(400+0)=1</span>. Balancing the beams makes a completely dark fringe possible even though the maximum rate is now one quarter of its original value.</p>"
    }
   ]
  },
@@ -367,7 +367,7 @@ Feynman.add('3-01', 'lessons', [
     "body": "<p>At a bin where the amplitudes are <span class=\"fl-inline\">a</span> and <span class=\"fl-inline\">ia</span>, what are the two joint probabilities? Can the screen alone reveal which detector basis was used?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The projections are <span class=\"fl-inline\">a(1+i)/\\sqrt2</span> and <span class=\"fl-inline\">a(1-i)/\\sqrt2</span>. Each contributes <span class=\"fl-inline\">|a|^2</span>, giving <span class=\"fl-inline\">2|a|^2</span> in total. Reading the original left and right labels gives the same total. Only a comparison with the detector records can reveal the correlations.</p>"
+    "answer": "<p>The projections on the two detector labels are <span class=\"fl-inline\">a(1+i)/\\sqrt2</span> and <span class=\"fl-inline\">a(1-i)/\\sqrt2</span>. Both factors <span class=\"fl-inline\">1\\pm i</span> have squared magnitude two, so</p><span class=\"fl-display\">P(x,+)=P(x,-)=\\frac{2|a|^2}{2}=|a|^2.</span><p>Ignoring the detector gives <span class=\"fl-inline\">2|a|^2</span>. Reading the original path labels gives the same sum <span class=\"fl-inline\">|a|^2+|ia|^2</span>. The screen alone cannot identify the detector basis. Comparing the records across bins can reveal their correlations.</p>"
    },
    {
     "heading": "Worked Example · What is hidden among the missing flashes?",
@@ -506,7 +506,7 @@ Feynman.add('3-01', 'lessons', [
     "heading": "Self-check · Partial path information",
     "kind": "check",
     "body": "<p>For two equally strong paths, a Gaussian plate position distribution of standard deviation <span class=\"fl-inline\">\\sigma</span> gives visibility <span class=\"fl-inline\">V=\\exp[-(\\delta P\\,\\sigma/\\hbar)^2/2]</span>. If one preparation has <span class=\"fl-inline\">V=1/2</span>, what is the visibility after doubling <span class=\"fl-inline\">\\sigma</span> at fixed kick separation?</p>",
-    "answer": "<p>Doubling the width multiplies the exponent by four. Therefore <span class=\"fl-inline\">V_{\\rm new}=V^4=1/16</span>. The kick separation has stayed the same, but its relative phase now varies more across the initial packet. For a minimum-uncertainty plate packet the initial momentum spread also halves, making the kicks easier to distinguish.</p>"
+    "answer": "<p>The Gaussian exponent contains <span class=\"fl-inline\">\\sigma^2</span>. At fixed kick separation, doubling the width multiplies the exponent by four. Hence</p><span class=\"fl-display\">V(2\\sigma)=\\big[V(\\sigma)\\big]^4=\\left(\\tfrac12\\right)^4=\\frac1{16}.</span><p>The same kick difference now produces a wider spread of relative phases. For a minimum-uncertainty packet the initial momentum spread also halves, making the two kicks easier to distinguish.</p>"
    }
   ]
  },
