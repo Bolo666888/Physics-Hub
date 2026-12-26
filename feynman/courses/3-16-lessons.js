@@ -51,7 +51,7 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Self-check - Where the continuum approximation fails",
     "kind": "check",
     "body": "<p>For a component <span class=\"fl-inline\">C_n=e^{iknb}</span>, compare the exact kinetic energy relative to the band bottom with <span class=\"fl-inline\">Ab^2 k^2</span> at <span class=\"fl-inline\">kb=\\pi</span>. Why do they differ?</p>",
-    "answer": "<p>Substitution gives <span class=\"fl-inline\">E-E_{\\min}=2A[1-\\cos(kb)]</span> for <span class=\"fl-inline\">A&gt;0</span>. At <span class=\"fl-inline\">kb=\\pi</span> this equals <span class=\"fl-inline\">4A</span>, while the quadratic approximation gives <span class=\"fl-inline\">\\pi^2 A</span>. The phase changes by half a turn over a single site, so the Taylor truncation valid for <span class=\"fl-inline\">|kb|\\ll1</span> fails.</p>"
+    "answer": "<p>For the plane wave the neighboring amplitudes are <span class=\"fl-inline\">C_ne^{\\pm ikb}</span>. Combining their contributions with the central term gives</p><span class=\"fl-display\">E-E_{\\min}=A(2-e^{ikb}-e^{-ikb})=2A[1-\\cos(kb)].</span><p>At <span class=\"fl-inline\">kb=\\pi</span> the exact result is <span class=\"fl-inline\">4A</span>. The quadratic estimate <span class=\"fl-inline\">Ab^2k^2=\\pi^2A</span> is too large by a factor <span class=\"fl-inline\">\\pi^2/4\\simeq2.47</span>. Adjacent amplitudes have opposite signs here, far outside the slowly varying regime <span class=\"fl-inline\">|kb|\\ll1</span>.</p>"
    }
   ]
  },
@@ -107,7 +107,7 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Self-check - Global and relative phase",
     "kind": "check",
     "body": "<p>At one detector position two coherent contributions are both <span class=\"fl-inline\">a</span>. How does the local density change if both acquire the factor <span class=\"fl-inline\">i</span>? What if just one acquires it?</p>",
-    "answer": "<p>The initial density is <span class=\"fl-inline\">|2a|^2=4|a|^2</span>. A common factor gives <span class=\"fl-inline\">|2ia|^2=4|a|^2</span>. With only one phase changed, the density becomes <span class=\"fl-inline\">|(1+i)a|^2=2|a|^2</span>. The relative quarter turn has removed the constructive cross term at this position.</p>"
+    "answer": "<p>Initially the two contributions add to <span class=\"fl-inline\">2a</span> and the local density is <span class=\"fl-inline\">4|a|^2</span>. Compare the amplitude sums after applying the phase factor.</p><span class=\"fl-display\">|ia+ia|^2=4|a|^2,\\qquad |ia+a|^2=|1+i|^2|a|^2=2|a|^2.</span><p>A common phase leaves the density unchanged. A relative quarter-turn makes the cross term <span class=\"fl-inline\">2|a|^2\\cos(\\pi/2)</span> vanish, halving the density at this detector.</p>"
    }
   ]
  },
@@ -213,7 +213,7 @@ Feynman.add('3-16', 'lessons', [
     "body": "<p>If the coordinate instead changes as <span class=\"fl-inline\">y=-3x</span>, does reversing the axis produce a negative probability density or a negative delta normalization?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>Neither. Reversing the integration limits cancels the sign of the coordinate derivative. The density contains <span class=\"fl-inline\">|dx/dy|=1/3</span> and the amplitude magnitude acquires <span class=\"fl-inline\">1/\\sqrt3</span>. In general the delta scaling factor uses the absolute value of the derivative.</p>"
+    "answer": "<p>Neither quantity becomes negative. When <span class=\"fl-inline\">y=-3x</span>, the integration limits reverse, cancelling the sign of <span class=\"fl-inline\">dx/dy</span>. An interval of length <span class=\"fl-inline\">|dy|</span> covers length <span class=\"fl-inline\">|dy|/3</span> on the original axis.</p><span class=\"fl-display\">|\\psi_y(y)|^2=\\frac13|\\psi_x(-y/3)|^2,\\qquad \\delta(-3x+3a)=\\frac13\\delta(x-a).</span><p>The amplitude magnitude acquires the square root <span class=\"fl-inline\">1/\\sqrt3</span>. Both transformations use an absolute Jacobian, preserving positive probability and unit area for the delta in its own coordinate.</p>"
    },
    {
     "heading": "Self-check - What happens when a bin narrows?",
@@ -345,7 +345,7 @@ Feynman.add('3-16', 'lessons', [
     "heading": "Self-check - The first odd trial wave",
     "kind": "check",
     "body": "<p>In the same units, test <span class=\"fl-inline\">a(x)=xe^{-x^2/2}</span>. Which energy makes it a stationary solution? How many interior nodes distinguish it from the even ground state?</p>",
-    "answer": "<p>Differentiation gives <span class=\"fl-inline\">a'=(1-x^2)e^{-x^2/2}</span> and <span class=\"fl-inline\">a''=(x^3-3x)e^{-x^2/2}=(x^2-3)a</span>. Hence <span class=\"fl-inline\">2E=3</span> and <span class=\"fl-inline\">E=3/2</span>. The only interior node is at <span class=\"fl-inline\">x=0</span>, exactly one more than for the ground state.</p>"
+    "answer": "<p>Differentiate once to get <span class=\"fl-inline\">a'=(1-x^2)e^{-x^2/2}</span>. Differentiating again gives a multiple of the trial state.</p><span class=\"fl-display\">a''=(x^3-3x)e^{-x^2/2}=(x^2-3)a.</span><p>Comparing with <span class=\"fl-inline\">a''=(x^2-2E)a</span> gives <span class=\"fl-inline\">E=3/2</span>. The exponential is positive for every finite <span class=\"fl-inline\">x</span>, so the factor <span class=\"fl-inline\">x</span> supplies the only interior node, at the origin. The even ground state has none.</p>"
    }
   ]
  },
