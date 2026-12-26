@@ -156,7 +156,7 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A probability alone loses phase. Two amplitudes with the same absolute square can interfere differently with a reference. For example, <i>φ=1/√(2)</i> and <i>φ=i/√(2)</i> each have probability <i>1/2</i>, but adding a real reference <i>1/√(2)</i> yields total probabilities <i>2</i> and <i>1</i>, respectively, before overall normalization and geometry are considered. Complex phase carries relational information not contained in separate probabilities.</p>",
+    "body": "<p>Suppose the two arms of a balanced interferometer carry amplitudes <span class=\"fl-inline\">a=1/\\sqrt2</span> and <span class=\"fl-inline\">b=e^{i\\delta}/\\sqrt2</span>. A path measurement gives equal probabilities for every phase <span class=\"fl-inline\">\\delta</span>. A second balanced splitter sends amplitudes <span class=\"fl-inline\">(a+b)/\\sqrt2</span> and <span class=\"fl-inline\">(a-b)/\\sqrt2</span> to the two outputs. For the first output,</p><span class=\"fl-display\">P_+=\\left|\\frac{1+e^{i\\delta}}2\\right|^2=\\frac{1+\\cos\\delta}{2}.</span><p>The other output has <span class=\"fl-inline\">P_-=1-P_+</span>. At <span class=\"fl-inline\">\\delta=0</span> every particle exits at the first port. At <span class=\"fl-inline\">\\delta=\\pi/2</span> the two ports share the flux equally. The extra factor from the splitter is essential. Squaring the unscaled sums would give weights of <span class=\"fl-inline\">2</span> and <span class=\"fl-inline\">1</span> for the first port in the two experiments, before normalization.</p>",
     "heading": "Why phase matters",
     "major": true
    },
@@ -166,7 +166,7 @@ Feynman.add('1-37', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>If <i>φ<sub>1</sub>=0.25</i> and <i>φ<sub>2</sub>=-0.25</i>, then <i>P=0</i>, even though each one-path probability is <i>0.0625</i>. Closing either opening increases arrivals at this bin. That counterintuitive fact is exactly what a classical mixture cannot reproduce.</p>",
+    "body": "<p>Two openings contribute amplitudes <span class=\"fl-inline\">\\phi_1=0.25</span> and <span class=\"fl-inline\">\\phi_2=-0.25</span> to a particular bin. Which opening should we close to increase the count there?</p><p><b>Solution.</b> With both open and no path record, the two contributions have opposite signs.</p><span class=\"fl-display\">P_{12}=|0.25-0.25|^2=0.</span><p>With either alone the probability is <span class=\"fl-inline\">|0.25|^2=0.0625</span> per incident particle, assuming the remaining contribution is unchanged. Closing either opening increases arrivals at this bin. Adding independent path probabilities would predict <span class=\"fl-inline\">0.125</span> with both open and miss the dark fringe completely.</p>",
     "heading": "Worked Example 9 - Destructive amplitude",
     "kind": "example"
    },
@@ -243,17 +243,17 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For mutually exclusive final detector bins <i>i</i>,</p><span class=\"fl-display\">\\sum_iP_i=1</span><p>If an amplitude calculation produces unnormalized weights <i>w<sub>i</sub>=|φ<sub>i</sub>|<sup>2</sup></i>, probabilities are</p><span class=\"fl-display\">P_i=\\frac{w_i}{\\sum_jw_j}</span><p>Postselection changes the sample space. The probability of detector bin <i>x</i> conditional on marker result <i>m</i> is (P(x|m)); the unconditional distribution obeys</p><span class=\"fl-display\">P(x)=\\sum_mP(m)P(x\\mid m)</span><p>Interference can exist within a conditional subensemble even when complementary subensembles cancel in the unconditioned sum.</p>",
+    "body": "<p>For a complete list of mutually exclusive final outcomes, including a missed detection if appropriate, the probabilities obey</p><span class=\"fl-display\">\\sum_iP_i=1</span><p>Given raw amplitudes <span class=\"fl-inline\">\\phi_i</span>, compute the weights <span class=\"fl-inline\">w_i=|\\phi_i|^2</span> separately. Normalize by their sum.</p><span class=\"fl-display\">P_i=\\frac{w_i}{\\sum_jw_j}</span><p>Selecting one marker result <span class=\"fl-inline\">m</span> changes the sample space. To recover the original probability of a bin <span class=\"fl-inline\">x</span>, average its conditional probability <span class=\"fl-inline\">P(x\\mid m)</span> over all marker results with the frequencies at which they occur.</p><span class=\"fl-display\">P(x)=\\sum_mP(m)P(x\\mid m)</span><p>Complementary fringes can cancel in this average even when each selected sample has high visibility.</p>",
     "heading": "Normalization and conditional probability",
     "major": true
    },
    {
-    "body": "<p>Three detector outcomes have raw amplitudes (1,i,) and <i>1+i</i>. Their weights are (1,1,) and <i>2</i>, totaling <i>4</i>. The normalized probabilities are (1/4,1/4,) and <i>1/2</i>. Adding amplitudes across these mutually exclusive final outcomes would be wrong because the detector identifies which outcome occurred.</p>",
+    "body": "<p>Three distinct detector outcomes have raw amplitudes <span class=\"fl-inline\">1</span>, <span class=\"fl-inline\">i</span> and <span class=\"fl-inline\">1+i</span>. Find the normalized amplitudes and the outcome probabilities.</p><p><b>Solution.</b> Square the magnitude of each entry. In particular <span class=\"fl-inline\">|1+i|^2=(1+i)(1-i)=2</span>. The sum of the three weights is <span class=\"fl-inline\">1+1+2=4</span>, so divide the amplitudes by <span class=\"fl-inline\">\\sqrt4</span>.</p><span class=\"fl-display\">\\boldsymbol\\phi=\\tfrac12(1,i,1+i),\\qquad \\mathbf P=\\left(\\tfrac14,\\tfrac14,\\tfrac12\\right).</span><p>The probabilities sum to one. Adding the three complex entries first would incorrectly allow interference between distinct detector records.</p>",
     "heading": "Worked Example 12 - Normalizing amplitudes",
     "kind": "example"
    },
    {
-    "body": "<p>Two internal atomic routes lead to the same emitted photon frequency, polarization, direction, and final atom state. If no other degree of freedom distinguishes them, add their amplitudes. If the routes leave different final atom states, the complete outcomes are distinguishable; an observer ignoring the atom sums the corresponding probabilities after accounting for entanglement.</p>",
+    "body": "<p>Two atomic routes give the same photon frequency, polarization and direction. Suppose the amplitudes for a particular photon bin are <span class=\"fl-inline\">a=0.20</span> and <span class=\"fl-inline\">b=0.30</span>. Is that enough information to predict the detection probability?</p><p><b>Solution.</b> Check what the atom and its environment retain. If both routes end in the same complete state, sum the amplitudes. If the atom ends in orthogonal states, the combined outcomes are distinct and the unobserved atomic result is summed over.</p><span class=\"fl-display\">P_{\\rm same}=|a+b|^2=0.25,</span><span class=\"fl-display\">P_{\\rm orthogonal}=|a|^2+|b|^2=0.13.</span><p>The difference <span class=\"fl-inline\">0.12</span> is the interference term. Distinct atomic states with partial overlap can retain part of this term, so the photon data alone are insufficient.</p>",
     "heading": "Worked Example 13 - Which rule applies?",
     "kind": "example"
    },
