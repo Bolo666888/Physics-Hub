@@ -18,7 +18,7 @@ Feynman.add('1-32', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>An antenna model has <i>R<sub>rad</sub>=36.0 Ω</i>, material loss resistance <i>R<sub>loss</sub>=4.00 Ω</i>, and its reactance has been tuned to zero. The efficiency is</p><span class=\"fl-display\">\\eta=\\frac{36.0}{36.0+4.00}=0.900</span><p>With <i>I<sub>rms</sub>=1.50 A</i>, radiated power is <i>81.0 W</i>, heat loss is <i>9.00 W</i>, and total input power is <i>90.0 W</i>. The three results satisfy conservation. Calling the entire <i>40.0 Ω</i> input resistance \"radiation resistance\" would overstate radiated power by <i>11.1%</i>.</p>",
+    "body": "<p>An antenna has radiation resistance <span class=\"fl-inline\">36.0\\ \\Omega</span> and material loss resistance <span class=\"fl-inline\">4.00\\ \\Omega</span> referred to the same feed current. Its reactance has been tuned to zero. Each contribution to real power is <span class=\"fl-inline\">I_{\\rm rms}^2 R</span>. Dividing the radiated power by the total cancels the squared current.</p><span class=\"fl-display\">\\eta=\\frac{36.0}{36.0+4.00}=0.900</span><p>For <span class=\"fl-inline\">I_{\\rm rms}=1.50\\ \\mathrm A</span> the two powers are</p><span class=\"fl-display\">P_{\\rm rad}=(1.50)^2(36.0)=81.0\\ \\mathrm W,</span><span class=\"fl-display\">P_{\\rm heat}=(1.50)^2(4.00)=9.00\\ \\mathrm W.</span><p>Their sum <span class=\"fl-inline\">90.0\\ \\mathrm W</span> equals the terminal power. The loss is <span class=\"fl-inline\">10\\%</span> of the <b>input</b>. Calling all <span class=\"fl-inline\">40.0\\ \\Omega</span> radiation resistance would overestimate the actual <b>radiated</b> power by <span class=\"fl-inline\">9/81\\approx11.1\\%</span>.</p>",
     "heading": "Worked Example 2 - Radiation efficiency",
     "kind": "example"
    },
@@ -27,7 +27,7 @@ Feynman.add('1-32', 'lessons', [
     "heading": "Where does the back-action force come from?"
    },
    {
-    "body": "<p>A transmitter delivers <i>120 W</i> at its antenna terminals. Calorimetric and cable-loss measurements account for <i>18 W</i>, while far-field integration estimates <i>96 W</i> radiated. The unexplained difference is <i>6 W</i>, or <i>5%</i> of input.</p><p>Possible causes include incomplete angular sampling, mismatch between measured and actual feed-plane power, ground absorption, structure currents outside the modeled antenna, and calibration uncertainty. Energy conservation does not license setting the discrepancy to zero by definition; it provides an audit that reveals missing channels. A credible report includes uncertainty intervals for all three measurements.</p>",
+    "body": "<p>A transmitter delivers a net <span class=\"fl-inline\">120\\ \\mathrm W</span> at the antenna terminals after cable loss and reflection are accounted for. Calorimetry finds <span class=\"fl-inline\">18\\ \\mathrm W</span> of heat in the antenna assembly. Integrating the measured far-field pattern gives <span class=\"fl-inline\">96\\ \\mathrm W</span> of radiation. For this steady-state test the unaccounted power is</p><span class=\"fl-display\">P_{\\rm residual}=120-18-96=6\\ \\mathrm W.</span><p>This is <span class=\"fl-inline\">6/120=5\\%</span> of the terminal input. Loss in the upstream cable must not be subtracted again. If the input had been measured at the transmitter instead, the intervening cable would be inside the power balance.</p><p>Check for missing directions in the angular scan, power absorbed in the ground, currents on supporting structures, and calibration error. The size of the residual alone does not identify its cause. Compare it with the combined uncertainties of the three readings.</p>",
     "heading": "Worked Example 3 - Power balance as a diagnostic",
     "kind": "example"
    },
@@ -36,6 +36,12 @@ Feynman.add('1-32', 'lessons', [
     "heading": "Concept Check 1",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Yes. Even with zero ohmic loss, it can draw real power that leaves as radiation. The real input component representing that channel is radiation resistance.</p>"
+   },
+   {
+    "heading": "Self-check · Is six watts significant?",
+    "kind": "check",
+    "body": "<p>In the terminal power balance above, take independent standard uncertainties of <span class=\"fl-inline\">2.0\\ \\mathrm W</span> in input, <span class=\"fl-inline\">1.0\\ \\mathrm W</span> in heat and <span class=\"fl-inline\">3.0\\ \\mathrm W</span> in radiated power. How large is the residual in units of its standard uncertainty?</p>",
+    "answer": "<p>Independent variances add even though the two outputs are subtracted.</p><span class=\"fl-display\">u_r=\\sqrt{2.0^2+1.0^2+3.0^2}\\ \\mathrm W\\approx3.74\\ \\mathrm W.</span><p>The <span class=\"fl-inline\">6\\ \\mathrm W</span> residual is about <span class=\"fl-inline\">1.60</span> standard uncertainties. This warrants a check of the setup but cannot by itself establish another loss channel. Shared calibration errors would require covariance terms.</p>"
    }
   ]
  },
@@ -63,7 +69,7 @@ Feynman.add('1-32', 'lessons', [
     "heading": "How much power lies near broadside?"
    },
    {
-    "body": "<p>Find the fraction radiated between <i>60°</i> and <i>120°</i>. Using the antiderivative <i>-cosθ+cos<sup>3</sup>θ/3</i>,</p><span class=\"fl-display\">\\int_{\\pi/3}^{2\\pi/3}\\sin ^3\\theta \\,d\\theta =\\frac{11}{12}</span><p>Dividing by the full integral <i>4/3</i> gives</p><span class=\"fl-display\">f=\\frac{11/12}{4/3}=\\frac{11}{16}=0.6875</span><p>Thus about <i>68.8%</i> of the power lies in this <i>60°</i>-wide equatorial band. The fraction is below one and larger than the band's one-third share of polar-angle span, consistent with broadside concentration.</p>",
+    "body": "<p>What fraction of the radiation of an ideal electric dipole lies between polar angles <span class=\"fl-inline\">60^\\circ</span> and <span class=\"fl-inline\">120^\\circ</span>? Use all azimuths. The intensity supplies <span class=\"fl-inline\">\\sin^2\\theta</span> and the spherical band supplies another <span class=\"fl-inline\">\\sin\\theta</span> through <span class=\"fl-inline\">d\\Omega</span>. The common azimuth factor <span class=\"fl-inline\">2\\pi</span> cancels in the fraction. With <span class=\"fl-inline\">u=\\cos\\theta</span>, the band integral is <span class=\"fl-inline\">\\int_{-1/2}^{1/2}(1-u^2)\\,du</span>.</p><span class=\"fl-display\">\\int_{\\pi/3}^{2\\pi/3}\\sin ^3\\theta \\,d\\theta =\\frac{11}{12}</span><p>Divide by the corresponding integral over all directions.</p><span class=\"fl-display\">f=\\frac{11/12}{4/3}=\\frac{11}{16}=0.6875</span><p>About <span class=\"fl-inline\">68.8\\%</span> of the power lies in this band. An isotropic source would put <b>half</b> its power there, since <span class=\"fl-inline\">\\cos\\theta</span> ranges over one unit out of two. Comparing equal solid angles shows the dipole's concentration toward broadside.</p>",
     "heading": "Worked Example 6 - Fraction in a broadside band",
     "kind": "example"
    },
@@ -72,7 +78,7 @@ Feynman.add('1-32', 'lessons', [
     "heading": "Harmonic acceleration"
    },
    {
-    "body": "<p>Two identical charges oscillate with the same <i>x<sub>0</sub></i>. Oscillator B has frequency <i>1.50</i> times oscillator A. Then</p><span class=\"fl-display\">\\frac{\\langle P_B\\rangle}{\\langle P_A\\rangle}=(1.50)^4=5.0625</span><p>If B instead had half the displacement amplitude, the ratio would be <i>5.0625(0.5)<sup>2</sup>=1.266</i>. Frequency enters to the fourth power only when displacement amplitude is held fixed. A fixed-energy or fixed-drive comparison can scale differently.</p>",
+    "body": "<p>Two identical nonrelativistic charges oscillate sinusoidally with the same displacement amplitude <span class=\"fl-inline\">x_0</span>. Oscillator B has frequency <span class=\"fl-inline\">1.50</span> times that of A. Differentiate <span class=\"fl-inline\">x=x_0\\cos\\omega t</span> twice. The acceleration amplitude is <span class=\"fl-inline\">\\omega^2 x_0</span>, so the mean square is <span class=\"fl-inline\">\\omega^4x_0^2/2</span>. Larmor power is proportional to this mean square, giving</p><span class=\"fl-display\">\\frac{\\langle P_B\\rangle}{\\langle P_A\\rangle}=(1.50)^4=5.0625</span><p>If B instead has half the displacement amplitude, the ratio falls to <span class=\"fl-inline\">5.0625(0.5)^2\\approx1.266</span>. The fourth-power scaling at equal amplitude need not hold at equal energy or fixed drive.</p>",
     "heading": "Worked Example 7 - Harmonic radiation scaling",
     "kind": "example"
    },
@@ -89,6 +95,12 @@ Feynman.add('1-32', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Flux falls as <i>1/r<sup>2</sup></i>, while every spherical band area grows as <i>r<sup>2</sup></i>. Their product is independent of radius in the lossless far zone.</p>"
+   },
+   {
+    "heading": "Self-check · Changing frequency at equal energy",
+    "kind": "check",
+    "body": "<p>The two harmonic oscillators have equal masses and equal mechanical energies. Oscillator B still has <span class=\"fl-inline\">1.50</span> times the frequency of A. What is their mean radiated power ratio for weak damping and equal charges?</p>",
+    "answer": "<p>At a turning point the energy is <span class=\"fl-inline\">m\\omega^2x_0^2/2</span>. Equal energies require <span class=\"fl-inline\">x_{0B}/x_{0A}=1/1.50</span>. Consequently</p><span class=\"fl-display\">\\frac{\\langle P_B\\rangle}{\\langle P_A\\rangle}=(1.50)^4(1/1.50)^2=2.25.</span><p>The higher-frequency source moves through a smaller distance at the same peak speed, so its acceleration amplitude increases by only a factor of <span class=\"fl-inline\">1.50</span>.</p>"
    }
   ]
  },
