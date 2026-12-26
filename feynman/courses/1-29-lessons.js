@@ -53,7 +53,7 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Why intensity is proportional to field squared"
    },
    {
-    "body": "<p>A far-zone sinusoidal wave has peak electric field <i>E<sub>0</sub>=12.0 V m<sup>−1</sup></i>. Using <i>ε<sub>0</sub>=8.854×10<sup>−12</sup> F m<sup>−1</sup></i>,</p><span class=\"fl-display\">\\langle S\\rangle=\\frac12(2.9979\\times10^8)(8.854\\times10^{-12})12^2=0.191\\ \\mathrm{W\\,m^{-2}}</span><p>Equivalently, <i>E<sub>rms</sub>=12.0/√(2)=8.49 V m<sup>−1</sup></i>, and <i>cε<sub>0</sub>E<sub>rms</sub><sup>2</sup></i> gives the same value. The units reduce to power per area. A value near <i>0.2 W m<sup>−2</sup></i> is plausible because the vacuum impedance is about <i>377 Ω</i>, so <i>E<sub>rms</sub><sup>2</sup>/Z<sub>0</sub>≈72/377</i>.</p>",
+    "body": "<p>A sinusoidal plane wave in vacuum has peak electric field <span class=\"fl-inline\">E_0=12.0\\ \\mathrm{V/m}</span>. The magnetic field is in phase with it, so the instantaneous energy flux has a factor <span class=\"fl-inline\">\\cos^2\\phi</span>. Using <span class=\"fl-inline\">\\cos^2\\phi=(1+\\cos2\\phi)/2</span>, the oscillatory part integrates to zero over one cycle. With <span class=\"fl-inline\">\\epsilon_0=8.854\\times10^{-12}\\ \\mathrm{F/m}</span> the mean irradiance is</p><span class=\"fl-display\">\\langle S\\rangle=\\frac12(2.9979\\times10^8)(8.854\\times10^{-12})12^2=0.191\\ \\mathrm{W\\,m^{-2}}</span><p>An independent check uses the vacuum wave impedance <span class=\"fl-inline\">Z_0=1/(c\\epsilon_0)\\approx377\\ \\Omega</span> and the rms field <span class=\"fl-inline\">E_{\\rm rms}=12.0/\\sqrt2\\approx8.49\\ \\mathrm{V/m}</span>.</p><span class=\"fl-display\">\\langle S\\rangle=\\frac{E_{\\rm rms}^2}{Z_0}\\approx\\frac{72}{377}\\ \\mathrm{W/m^2}.</span><p>The rms conversion already includes the average over a cycle. Applying another factor of <span class=\"fl-inline\">1/2</span> would undercount the power.</p>",
     "heading": "Worked Example 4 - From electric field to irradiance",
     "kind": "example"
    },
@@ -79,7 +79,13 @@ Feynman.add('1-29', 'lessons', [
     "body": "<p>Can two equal coherent sources produce four times the one-source intensity in one direction without violating energy conservation?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> Yes. The enhanced direction is accompanied by reduced intensity in other directions, and the sources' required input power and mutual interaction must be treated consistently. The factor of four is a local directional result produced by doubling field amplitude.</p>"
+    "answer": "<p>Yes. Where the fields reinforce, <span class=\"fl-inline\">|E_1+E_1|^2=4|E_1|^2</span>. To test conservation, integrate over all directions and compare with the actual power supplied. Separated sources can reinforce in some directions and cancel in others. Mutual interaction can also change the power needed to maintain their currents, so two independently measured source powers need not sum to the power drawn when both operate.</p>"
+   },
+   {
+    "heading": "Self-check · A receiver with a variable area",
+    "kind": "check",
+    "body": "<p>In Worked Example 5 a <span class=\"fl-inline\">4.00\\ \\mathrm{m^2}</span> receiver at <span class=\"fl-inline\">20.0\\ \\mathrm m</span> collects <span class=\"fl-inline\">16.0\\ \\mathrm W</span>. At <span class=\"fl-inline\">80.0\\ \\mathrm m</span> each side of a square receiver is doubled. How much power is collected now if it still faces the source?</p>",
+    "answer": "<p>Quadrupling the range divides the irradiance by <span class=\"fl-inline\">16</span>. Doubling each side multiplies the area by <span class=\"fl-inline\">4</span>. The net power is <span class=\"fl-inline\">16.0(4/16)=4.00\\ \\mathrm W</span>. Keeping the original power would require quadrupling each side so that the receiver subtends the same solid angle.</p>"
    }
   ]
  },
@@ -111,7 +117,7 @@ Feynman.add('1-29', 'lessons', [
     "heading": "The radiation zone and accuracy"
    },
    {
-    "body": "<p>An array is <i>D=12.0 m</i> wide and operates at <i>λ=0.600 m</i>. A detector is <i>r=100 m</i> away. The wavelength ratio is <i>r/λ=167</i>, so near-field terms of each small element are likely weak. But the aperture criterion gives</p><span class=\"fl-display\">\\frac{2D^2}{\\lambda }=\\frac{2(12.0)^2}{0.600}=480\\ \\mathrm m</span><p>The detector is not in the conservative Fraunhofer region of the whole array. Parallel-ray path-difference formulas may have appreciable curvature error. This example shows why checking only <i>r&gt;&gt;λ</i> is insufficient for an extended source.</p>",
+    "body": "<p>An array of width <span class=\"fl-inline\">D=12.0\\ \\mathrm m</span> radiates at <span class=\"fl-inline\">\\lambda=0.600\\ \\mathrm m</span>. A detector is on the perpendicular bisector at range <span class=\"fl-inline\">r=100\\ \\mathrm m</span>. This is about <span class=\"fl-inline\">167</span> wavelengths away, but the two edges are farther from the detector than the center. The edge-to-center excess is</p><span class=\"fl-display\">\\Delta r=\\sqrt{r^2+(D/2)^2}-r</span><span class=\"fl-display\">=\\frac{D^2/4}{\\sqrt{r^2+D^2/4}+r}\\approx\\frac{D^2}{8r}.</span><p>At this range the exact excess is about <span class=\"fl-inline\">0.180\\ \\mathrm m</span>, giving <span class=\"fl-inline\">360^\\circ\\Delta r/\\lambda\\approx108^\\circ</span> of phase error if curvature is ignored. Requiring <span class=\"fl-inline\">\\Delta r\\lesssim\\lambda/16</span> gives a common far-field range estimate</p><span class=\"fl-display\">\\frac{2D^2}{\\lambda }=\\frac{2(12.0)^2}{0.600}=480\\ \\mathrm m</span><p>Each small element can already be in its radiation zone while the whole aperture still requires curved propagation paths.</p>",
     "heading": "Worked Example 9 - Two far-zone tests",
     "kind": "example"
    },
@@ -120,6 +126,12 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Concept Check 3",
     "kind": "check",
     "answer": "<p><b>Answer:</b> Period and wavelength are halved, wave number is doubled, and the propagation speed remains <i>c</i>. The relation <i>λν=c</i> enforces the changes.</p>"
+   },
+   {
+    "heading": "Self-check · Choosing a phase tolerance",
+    "kind": "check",
+    "body": "<p>The array in Worked Example 9 must have edge-to-center phase error below <span class=\"fl-inline\">10^\\circ</span> at broadside. Using the leading curvature correction, how far away should the detector be?</p>",
+    "answer": "<p>Ten degrees corresponds to <span class=\"fl-inline\">\\lambda/36</span> of path. Set <span class=\"fl-inline\">D^2/(8r)&lt;\\lambda/36</span> and solve for range.</p><span class=\"fl-display\">r&gt;\\frac{36D^2}{8\\lambda}=1080\\ \\mathrm m.</span><p>The stricter tolerance demands more than twice the usual <span class=\"fl-inline\">480\\ \\mathrm m</span> estimate. At this range the exact path excess is slightly below the approximate value.</p>"
    }
   ]
  },
@@ -133,7 +145,7 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Geometry converts direction into path difference"
    },
    {
-    "body": "<p>Let <i>d=λ/2</i> and <i>α=0</i>. At broadside, <i>θ=0</i>, so <i>Δ r=0</i> and the fields arrive in phase. Each contributes amplitude <i>E<sub>1</sub></i>; the total amplitude is <i>2E<sub>1</sub></i>, and the normalized intensity is <i>4</i>.</p><p>At either endfire direction, <i>|sinθ|=1</i>, so the path difference has magnitude <i>λ/2</i>. The phase difference is <i>±π</i>, and equal fields cancel. At <i>θ=30°</i>, the path difference is <i>λ/4</i>, giving <i>Δφ=π/2</i>. The two equal phasors are perpendicular. Their resultant magnitude is <i>√(2)E<sub>1</sub></i>, so the intensity is <i>2I<sub>1</sub></i>.</p><p>This three-direction comparison is a powerful calibration:</p><ul><li>zero phase difference gives normalized intensity <i>4</i>;</li><li>a quarter-cycle difference gives normalized intensity <i>2</i>;</li><li>a half-cycle difference gives normalized intensity <i>0</i>.</li></ul><p>The middle value is not the arithmetic average of amplitudes. It follows from vector addition in phase space and then squaring.</p>",
+    "body": "<p>Let <span class=\"fl-inline\">d=\\lambda/2</span> and feed two identical elements in phase. Define <span class=\"fl-inline\">\\theta</span> from broadside in a plane where the element responses are equal. The path difference is <span class=\"fl-inline\">d\\sin\\theta</span>, giving phase <span class=\"fl-inline\">\\Delta\\phi=\\pi\\sin\\theta</span>. Factor out the common field phasor <span class=\"fl-inline\">E_1</span>.</p><span class=\"fl-display\">E=E_1(1+e^{i\\Delta\\phi}),\\qquad I\\propto|E|^2.</span><p><b>Broadside.</b> At <span class=\"fl-inline\">\\theta=0</span> the path difference vanishes, so the field doubles and <span class=\"fl-inline\">I/I_1=4</span>.</p><p><b>Thirty degrees.</b> The extra path is <span class=\"fl-inline\">\\lambda/4</span>. The phasors are perpendicular, so <span class=\"fl-inline\">|E|=\\sqrt2|E_1|</span> and <span class=\"fl-inline\">I/I_1=2</span>.</p><p><b>Endfire.</b> At <span class=\"fl-inline\">\\theta=\\pm90^\\circ</span> the phase difference is <span class=\"fl-inline\">\\pm\\pi</span>. The equal fields cancel and <span class=\"fl-inline\">I/I_1=0</span>. These three directions check both the phase convention and the conversion from amplitude to intensity.</p>",
     "heading": "Two equal, in-phase sources separated by half a wavelength"
    },
    {
@@ -155,7 +167,7 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Quarter-wave spacing and a one-sided endfire pattern"
    },
    {
-    "body": "<p>Choose <i>α=-π/2</i>, <i>d=λ/4</i>, and define positive <i>θ</i> toward the direction in which propagation contributes <i>+π/2</i>. Then</p><span class=\"fl-display\">\\Delta\\phi =-\\frac\\pi2+\\frac\\pi2\\sin \\theta</span><p>At <i>θ=+90°</i>, <i>Δφ=0</i>, so <i>I/I<sub>1</sub>=4</i>. At <i>θ=-90°</i>, <i>Δφ=-π</i>, so <i>I/I<sub>1</sub>=0</i>. At broadside, <i>Δφ=-π/2</i>, so <i>I/I<sub>1</sub>=2</i>. These values also show why merely saying \"quarter-wave spacing makes an endfire beam\" is incomplete: the feed phase and its sign are essential.</p>",
+    "body": "<p>For a spacing <span class=\"fl-inline\">d=\\lambda/4</span>, take <span class=\"fl-inline\">\\alpha=-\\pi/2</span> and define the positive endfire direction so that propagation contributes <span class=\"fl-inline\">+\\pi/2</span> there. The relative phase is</p><span class=\"fl-display\">\\Delta\\phi =-\\frac\\pi2+\\frac\\pi2\\sin \\theta</span><p>Use <span class=\"fl-inline\">I/I_1=2+2\\cos\\Delta\\phi</span> in the plane of equal element responses. At <span class=\"fl-inline\">+90^\\circ</span> the two phase terms cancel and <span class=\"fl-inline\">I/I_1=4</span>. At <span class=\"fl-inline\">-90^\\circ</span> they add to <span class=\"fl-inline\">-\\pi</span> and <span class=\"fl-inline\">I/I_1=0</span>. At broadside the propagation term vanishes, leaving <span class=\"fl-inline\">I/I_1=2</span>.</p><p>Reversing the feed phase exchanges the two endfire directions. Spacing alone cannot specify which way the array radiates.</p>",
     "heading": "Worked Example 12 - Audit of the quarter-wave endfire array",
     "kind": "example"
    },
@@ -195,6 +207,17 @@ Feynman.add('1-29', 'lessons', [
     "heading": "Concept Check 4",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. Larger spacing can narrow a local lobe but also creates additional maxima, including grating lobes. Source size, element pattern, scan range, bandwidth, and far-zone distance must all be considered.</p>"
+   },
+   {
+    "heading": "Worked Example · A second maximum after steering",
+    "kind": "example",
+    "body": "<p>Worked Example 11 steers an array of spacing <span class=\"fl-inline\">d=0.750\\lambda</span> toward <span class=\"fl-inline\">\\theta_0=20.0^\\circ</span>. Is this the only direction of maximum array factor in <span class=\"fl-inline\">-90^\\circ\\le\\theta\\le90^\\circ</span>?</p><p><b>Solution.</b> Insert the steering phase <span class=\"fl-inline\">\\alpha=-kd\\sin\\theta_0</span> into the condition for alignment.</p><span class=\"fl-display\">kd(\\sin\\theta-\\sin\\theta_0)=2\\pi m,</span><span class=\"fl-display\">\\sin\\theta=\\sin20^\\circ+\\frac{m}{0.750}.</span><p>The intended direction has <span class=\"fl-inline\">m=0</span>. The order <span class=\"fl-inline\">m=-1</span> gives <span class=\"fl-inline\">\\sin\\theta\\approx-0.9913</span>, hence <span class=\"fl-inline\">\\theta\\approx-82.4^\\circ</span>. All other orders require a sine outside <span class=\"fl-inline\">[-1,1]</span>. A second full-strength maximum lies close to negative endfire. Its observed strength also depends on the individual radiator pattern.</p>"
+   },
+   {
+    "heading": "Self-check · Removing the extra maximum",
+    "kind": "check",
+    "body": "<p>For the same <span class=\"fl-inline\">20.0^\\circ</span> steering angle, what upper bound on <span class=\"fl-inline\">d/\\lambda</span> excludes the <span class=\"fl-inline\">m=-1</span> maximum even at negative endfire? Assume the feed phase is retuned for the new spacing.</p>",
+    "answer": "<p>Push the unwanted solution below <span class=\"fl-inline\">-1</span> by requiring <span class=\"fl-inline\">\\sin20^\\circ-\\lambda/d&lt;-1</span>. Solving gives</p><span class=\"fl-display\">\\frac d\\lambda&lt;\\frac1{1+\\sin20^\\circ}\\approx0.745.</span><p>Equality still gives a maximum at <span class=\"fl-inline\">-90^\\circ</span>. This is why <span class=\"fl-inline\">0.750\\lambda</span> was just large enough to introduce a second direction.</p>"
    }
   ]
  },
