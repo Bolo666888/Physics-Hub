@@ -15,48 +15,48 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-02",
    "page": 5,
-   "prompt": "<p>Which statement about a ring's center of mass is correct?</p>",
+   "prompt": "<p>An otherwise uniform thin ring of mass <span class=\"fl-inline\">M</span> and radius <span class=\"fl-inline\">R</span> has a small bead of mass <span class=\"fl-inline\">M/3</span> fixed on the rim at <span class=\"fl-inline\">x=R</span>. With the ring centered at the origin, where is the combined center of mass?</p>",
    "choices": [
-    "It must lie on material.",
-    "It lies on the rim because all mass is there.",
-    "It exists only in uniform gravity.",
-    "It can lie at the empty geometric center."
+    "At <span class=\"fl-inline\">x=0</span>, because a ring is circular.",
+    "At <span class=\"fl-inline\">x=R/3</span>, inside the ring.",
+    "At <span class=\"fl-inline\">x=R</span>, because the bead is the only concentrated mass.",
+    "At <span class=\"fl-inline\">x=R/4</span>, in the empty interior."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 5,
-   "prompt": "<p>The grouping theorem permits each subsystem to be replaced, for finding the total center of mass, by</p>",
+   "prompt": "<p>A machine is assembled from irregular parts. Which replacement of every part is guaranteed to preserve the total center of mass?</p>",
    "choices": [
-    "its total mass located at its own center of mass.",
-    "equal point masses at its boundary.",
-    "its moment of inertia at the origin.",
-    "its geometric center regardless of density."
+    "Concentrate each part's own mass at its own center of mass.",
+    "Place equal masses at each part's center of mass.",
+    "Concentrate the mass of each part at the center of its bounding box.",
+    "Replace each part by its mass at a point with the same distance from the origin as its center."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>A shape is mirror-symmetric about the <i>y</i>-axis, but its density is greater on the right. What follows?</p>",
+   "prompt": "<p>A rectangular plate spans <span class=\"fl-inline\">-a\\le x\\le a</span>. Its left half has uniform surface density <span class=\"fl-inline\">\\sigma</span> and its right half has <span class=\"fl-inline\">2\\sigma</span>. What is the horizontal center coordinate?</p>",
    "choices": [
-    "<i>X=0</i> because the outline is symmetric.",
-    "<i>Y=0</i> regardless of other symmetry.",
-    "Outline symmetry alone does not force <i>X=0</i>.",
-    "The center of mass must be outside the shape."
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-a/6</span>",
+    "<span class=\"fl-inline\">+a/6</span>",
+    "<span class=\"fl-inline\">+a/3</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>Center of gravity coincides with center of mass when</p>",
+   "prompt": "<p>Which condition guarantees that the weight of any small rigid body can be represented by the total weight acting at its center of mass, with the correct moment about every origin?</p>",
    "choices": [
-    "an object is spherical.",
-    "the object is at rest.",
-    "the gravitational field is effectively uniform over the body.",
-    "the density is constant."
+    "A spherical outer surface.",
+    "The body is held at rest.",
+    "The gravitational field is effectively uniform over the whole body.",
+    "Uniform material density."
    ],
    "section": "1"
   },
@@ -87,24 +87,24 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-08",
    "page": 6,
-   "prompt": "<p>An object balances on a narrow support in uniform gravity when the vertical line through its center of mass</p>",
+   "prompt": "<p>A stationary object rests on a horizontal support patch with no other contacts. In uniform gravity, where must the vertical projection of its center of mass fall for static balance to be possible?</p>",
    "choices": [
-    "is always outside the support.",
-    "falls through the available support region.",
-    "passes through the object's geometric center only.",
-    "is horizontal."
+    "Strictly outside the convex hull of the contact patch.",
+    "Within the support region, including its boundary in the ideal limiting case.",
+    "Exactly at the geometric center of the patch.",
+    "Exactly at the highest point of pressure."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 6,
-   "prompt": "<p>Which quantity is preserved when a component is replaced by a point mass at its own center for a composite center calculation?</p>",
+   "prompt": "<p>A uniform thin rod of length <span class=\"fl-inline\">2a</span> lies along the <span class=\"fl-inline\">x</span> axis from <span class=\"fl-inline\">0</span> to <span class=\"fl-inline\">2a</span>. A student replaces it by its mass <span class=\"fl-inline\">M</span> at <span class=\"fl-inline\">x=a</span> in a composite-body calculation. What is guaranteed to survive this replacement?</p>",
    "choices": [
-    "Its mass and first mass moment",
-    "Its inertia about every axis",
-    "Its surface area",
-    "Its internal kinetic energy"
+    "The mass and first mass moment about the origin.",
+    "The moment of inertia about an axis through the midpoint perpendicular to the rod.",
+    "The moment of inertia about the corresponding perpendicular axis through <span class=\"fl-inline\">x=0</span>.",
+    "The rotational kinetic energy for any angular velocity about the midpoint."
    ],
    "section": "1"
   },

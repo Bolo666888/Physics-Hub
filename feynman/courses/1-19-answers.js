@@ -12,41 +12,41 @@ Feynman.add('1-19', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>A ring is the standard example of a center of mass located in empty space.</p><p><b>Reasoning checkpoint:</b> Separate \"where mass is\" from the point representing its first moment.</p>",
+  "why": "<p>The ring's first moment vanishes by symmetry. Its mass still enters the denominator when the bead is included.</p><span class=\"fl-display\">X=\\frac{M(0)+(M/3)R}{M+M/3}=\\frac R4.</span><p>The bead shifts the center toward the rim. The result is in empty space, as is the center of the bare ring.</p>",
   "other": {
-   "A": "<p>A calculated mass center need not coincide with material.</p>",
-   "B": "<p>Opposite rim elements balance, placing the center at the geometric center rather than on the rim.</p>",
-   "C": "<p>The definition exists independently of a gravitational field.</p>"
+   "A": "<p>Opposite pieces of the bare ring balance at zero. The bead supplies a positive first moment with no partner on the other side.</p>",
+   "B": "<p>This divides the bead's moment by the mass of the ring alone. The bead also contributes to the combined mass.</p>",
+   "C": "<p>The distributed mass still counts in the denominator. Placing the entire mass at the bead would overstate the first moment.</p>"
   }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 3,
-  "why": "<p>Grouping preserves a subsystem's mass and first moment by locating that mass at its own center.</p><p><b>Reasoning checkpoint:</b> Grouping is exact for total mass and first moment, not every mechanical property.</p>",
+  "why": "<p>Group the particles by part <span class=\"fl-inline\">j</span>. Define each part's mass <span class=\"fl-inline\">M_j</span> and center <span class=\"fl-inline\">\\mathbf R_j</span> using the same coordinate system.</p><span class=\"fl-display\">\\sum_{i\\in j}m_i\\mathbf r_i=M_j\\mathbf R_j</span><p>Adding over parts and dividing by the total mass gives</p><span class=\"fl-display\">\\mathbf R=\\frac{\\sum_j M_j\\mathbf R_j}{\\sum_j M_j}.</span><p>Each group contributes exactly its original mass and its vector first moment.</p>",
   "other": {
-   "B": "<p>Boundary points do not generally reproduce the first moment.</p>",
-   "C": "<p>Inertia is a second moment and is not what the grouping theorem substitutes.</p>",
-   "D": "<p>Geometric center equals mass center only for suitable uniform symmetry.</p>"
+   "B": "<p>The center of a heavy part must have greater weight than the center of a light one. Equal weights would give an average over parts.</p>",
+   "C": "<p>A dense motor near one end can shift the first moment without changing the outer dimensions of its box.</p>",
+   "D": "<p>The direction of the displacement matters. Points on opposite ends of a diameter have the same distance and opposite moments.</p>"
   }
  },
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Greater right-side density breaks mass symmetry, so <i>X</i> can shift right.</p><p><b>Reasoning checkpoint:</b> Test symmetry on the full mass distribution.</p>",
+  "why": "<p>Both halves have equal area. If the left has mass <span class=\"fl-inline\">m</span>, the right has mass <span class=\"fl-inline\">2m</span>. The half-plate centers are at <span class=\"fl-inline\">-a/2</span> and <span class=\"fl-inline\">+a/2</span>.</p><span class=\"fl-display\">X=\\frac{m(-a/2)+2m(a/2)}{3m}=\\frac a6.</span><p>The shift to the right lies between the dividing line and the center of the heavier half.</p>",
   "other": {
-   "A": "<p>The reflection must leave density as well as outline unchanged.</p>",
-   "B": "<p>Mirror symmetry about <i>y</i> says nothing universal about the vertical coordinate.</p>",
-   "D": "<p>Positive weighted coordinates remain within the coordinate range, though the point may lie outside material in concave shapes.</p>"
+   "A": "<p>The outline is symmetric. The mass distribution fails the reflection test because the two half-plates have different densities.</p>",
+   "B": "<p>This is the result of putting the denser half on the left. The heavier side here has positive <span class=\"fl-inline\">x</span>.</p>",
+   "D": "<p>Each half acts at its own midpoint, a distance <span class=\"fl-inline\">a/2</span> from the dividing line. Using the outer edges as the centers doubles the shift.</p>"
   }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Uniform <b><i>g</i></b> makes each force <i>m<sub>i</sub></i><b><i>g</i></b>, so their resultant passes through the mass center.</p><p><b>Reasoning checkpoint:</b> Coincidence follows from force being proportional to mass with one common vector field.</p>",
+  "why": "<p>With the same gravitational acceleration <span class=\"fl-inline\">\\mathbf g</span> for every element, the total weight is <span class=\"fl-inline\">M\\mathbf g</span>. Factor the common field out of the moment sum.</p><span class=\"fl-display\">\\sum_i\\mathbf r_i\\times m_i\\mathbf g</span><span class=\"fl-display\">=\\left(\\sum_i m_i\\mathbf r_i\\right)\\times\\mathbf g</span><span class=\"fl-display\">=\\mathbf R_{\\rm CM}\\times M\\mathbf g</span><p>The weight through the mass center therefore reproduces both the force and its moment. A varying field can prevent this factorization.</p>",
   "other": {
-   "A": "<p>Shape alone does not make gravitational acceleration uniform.</p>",
-   "B": "<p>Motion or rest is irrelevant to the geometrical coincidence.</p>",
-   "D": "<p>Constant density is neither necessary nor sufficient when the field varies appreciably.</p>"
+   "A": "<p>A spherical shell can enclose an uneven mass distribution. If the field varies across it, its individual weights need different gravitational factors.</p>",
+   "B": "<p>A clamp can keep an object stationary even while balancing an extra torque from a varying gravitational field.</p>",
+   "D": "<p>Equal masses at different heights can experience different weights in a field with a gradient. Density alone cannot remove that difference.</p>"
   }
  },
  "MCQ-06": {
@@ -72,21 +72,21 @@ Feynman.add('1-19', 'answers', {
  "MCQ-08": {
   "answer": "B",
   "page": 5,
-  "why": "<p>A support resultant can balance gravity while the projected center lies within the support region.</p><p><b>Reasoning checkpoint:</b> Stability depends on the center's vertical projection relative to the support polygon.</p>",
+  "why": "<p>The support must supply an upward force equal to the weight. Let <span class=\"fl-inline\">x_R</span> be the horizontal coordinate of the support resultant in a cross section. Torque balance requires</p><span class=\"fl-display\">Mg(x_R-X_{\\rm CM})=0.</span><p>The same argument holds for the other horizontal coordinate. Nonnegative contact pressures can place the resultant only in the convex hull of the contacts. Reaching its edge is the tipping threshold.</p>",
   "other": {
-   "A": "<p>An external vertical line produces an overturning gravitational torque.</p>",
-   "C": "<p>Material symmetry is not required for balance.</p>",
-   "D": "<p>A vertical gravitational line cannot be horizontal.</p>"
+   "A": "<p>About the nearest edge the weight would tip the object outward. An upward support force inside the patch cannot oppose that moment.</p>",
+   "C": "<p>The pressure can redistribute across the patch. The resultant can move toward an edge before the object tips.</p>",
+   "D": "<p>The resultant is located by the first moment of all contact pressures. Its location can differ from the pressure maximum.</p>"
   }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 5,
-  "why": "<p>The point replacement exactly reproduces <i>M<sub>j</sub></i> and <i>M<sub>j</sub></i><b><i>R</i></b><i><sub>j</sub></i>.</p><p><b>Reasoning checkpoint:</b> Know which moment the theorem preserves.</p>",
+  "why": "<p>The line density is <span class=\"fl-inline\">M/(2a)</span>. Integrating the first moment gives exactly the moment of the proposed point.</p><span class=\"fl-display\">\\int_0^{2a}x\\frac{M}{2a}\\,dx=Ma.</span><p>In the second moment the integrand is proportional to <span class=\"fl-inline\">x^2</span>. Its average is sensitive to how widely the mass is spread around <span class=\"fl-inline\">a</span>, information that the point has lost.</p>",
   "other": {
-   "B": "<p>A point replacement destroys intrinsic inertia about most axes.</p>",
-   "C": "<p>Surface area is unrelated to the mass first moment.</p>",
-   "D": "<p>Internal energy and motion are not preserved by this geometric abstraction.</p>"
+   "B": "<p>The point mass then lies on the axis and contributes zero inertia. The original rod has mass at nonzero distances.</p>",
+   "C": "<p>The point gives <span class=\"fl-inline\">Ma^2</span>. The full rod gives <span class=\"fl-inline\">M(2a)^2/3</span>, which includes its spread around the midpoint.</p>",
+   "D": "<p>The point at the midpoint has zero speed in this rotation. The original rod's ends move and carry kinetic energy.</p>"
   }
  },
  "MCQ-10": {
