@@ -246,7 +246,7 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For small deflection <i>w</i>, moment equilibrium gives <i>YIw''+Pw=0</i> under a consistent sign convention. Pinned boundary conditions <i>w(0)=w(L)=0</i> permit sine modes only when <i>√(P/(YI))L=nπ</i>. End restraint changes the admissible mode and effective length: fixed-pinned has <i>K<sub>e</sub>≈0.699</i>. Because load scales as inverse effective length squared and with the weak-axis <i>I</i>, boundary details and orientation are decisive.</p>",
+    "body": "<p>With pinned ends, the compressive force acts along the line joining the pins. If <span class=\"fl-inline\">w</span> is the lateral departure from that line, the bending moment is <span class=\"fl-inline\">-Pw</span>. A straight, uniform column in the small-slope model satisfies</p><span class=\"fl-display\">YI w''+P w=0,\\qquad w=A\\sin(kx)+B\\cos(kx),\\qquad k^2=\\frac{P}{YI}.</span><p>The pin at zero sets <span class=\"fl-inline\">B=0</span>. The other pin requires <span class=\"fl-inline\">A\\sin(kL)=0</span>. Besides the straight solution <span class=\"fl-inline\">A=0</span>, nonzero shapes are possible for <span class=\"fl-inline\">kL=n\\pi</span> with positive integer <span class=\"fl-inline\">n</span>.</p><span class=\"fl-display\">P_n=\\frac{n^2\\pi^2YI}{L^2},\\qquad w_n=A\\sin(n\\pi x/L)</span><p>The first mode has the smallest load. Other supports can apply end moments or transverse reactions, so the same two-constant solution does not describe all restraints. Solving the corresponding boundary problem gives an effective length <span class=\"fl-inline\">K_eL</span>, with <span class=\"fl-inline\">K_e\\simeq0.699</span> for a fixed–pinned column. Check both directions because the second moment and the restraints can differ.</p>",
     "heading": "Derivation"
    },
    {
@@ -280,6 +280,17 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The unbraced direction would require 72 kN. The braced direction still admits a mode at 48 kN. The two halves bow in opposite senses, giving a smooth shape that passes through the original axis at the midpoint.</p>"
+   },
+   {
+    "heading": "Worked Example · Follow a slight bow below the Euler load",
+    "kind": "example",
+    "body": "<p>A pin-ended column is initially stress free with a slight bow <span class=\"fl-inline\">w_0=a\\sin(\\pi x/L)</span>, <span class=\"fl-inline\">a=0.40\\,\\mathrm{mm}</span>. Let <span class=\"fl-inline\">P_{\\rm cr}=20\\,\\mathrm{kN}</span> for the corresponding straight member. Estimate the total midpoint offset when <span class=\"fl-inline\">P=15\\,\\mathrm{kN}</span> in the linear bending model.</p><p><b>Solution.</b> The curvature change from the stress-free shape produces the moment, but the moment arm is the total offset <span class=\"fl-inline\">w</span>. Put <span class=\"fl-inline\">w=A\\sin(\\pi x/L)</span> in the moment balance.</p><span class=\"fl-display\">YI(w''-w_0'')=-Pw</span><span class=\"fl-display\">P_{\\rm cr}(A-a)=PA,\\qquad A=\\frac{a}{1-P/P_{\\rm cr}}</span><p>Here the denominator is <span class=\"fl-inline\">0.25</span>. The total offset is <span class=\"fl-inline\">1.60\\,\\mathrm{mm}</span>, of which <span class=\"fl-inline\">1.20\\,\\mathrm{mm}</span> is added by the load. The model requires the amplified slope to remain small.</p>"
+   },
+   {
+    "heading": "Self-check · Which offset sets the bending moment?",
+    "kind": "check",
+    "body": "<p>For the bowed column at <span class=\"fl-inline\">15\\,\\mathrm{kN}</span>, calculate the magnitude of the midpoint bending moment. Does the formula for <span class=\"fl-inline\">A</span> imply an infinite physical offset at <span class=\"fl-inline\">20\\,\\mathrm{kN}</span>?</p>",
+    "answer": "<p>The load acts along the line of the pins, so its lever arm is the full <span class=\"fl-inline\">1.60\\,\\mathrm{mm}</span>.</p><span class=\"fl-display\">|M|=(15000\\,\\mathrm N)(0.0016\\,\\mathrm m)=24\\,\\mathrm{N\\,m}</span><p>The curvature change gives the same magnitude, <span class=\"fl-inline\">P_{\\rm cr}(A-a)=24\\,\\mathrm{N\\,m}</span>. The divergence of the prediction signals that small-deflection theory loses validity as the load approaches the ideal critical value.</p>"
    }
   ]
  },
