@@ -282,7 +282,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-29": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Equal optical path gives equal phase, modulo full cycles, so contributions from across the aperture reinforce at the image point.</p><p><b>Diagnostic note.</b> Aberrations can be understood as optical-path differences that vary across the pupil.</p>",
+  "why": "<p>Compare any two rays from the same monochromatic point source to the proposed image. With common reflection phases, an optical path difference <span class=\"fl-inline\">\\Delta L</span> gives</p><span class=\"fl-display\">\\Delta\\phi=\\frac{2\\pi\\Delta L}{\\lambda_0}.</span><p>Equal optical paths produce equal phases. At one wavelength, paths differing by whole vacuum wavelengths also reinforce. Uncontrolled phase differences across the pupil reduce the central intensity and blur the focus.</p>",
   "other": {
    "A": "<p>One surviving ray would deliver little aperture and cannot explain coherent convergence of a broad wavefront.</p>",
    "B": "<p>A monochromatic point source supplies the same frequency along all paths in a stationary system.</p>",
@@ -292,7 +292,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-30": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The defining ellipse relation <i>r<sub>1</sub>+r<sub>2</sub>=2a</i> makes all ideal one-reflection focus-to-focus path lengths equal.</p><p><b>Diagnostic note.</b> Equal length plus the local reflection law makes the same surface both variationally and geometrically consistent.</p>",
+  "why": "<p>Take a point <span class=\"fl-inline\">P</span> on an ellipsoidal reflector with distinct foci <span class=\"fl-inline\">F_1,F_2</span> and semimajor axis <span class=\"fl-inline\">a</span>. The defining relation gives</p><span class=\"fl-display\">|P-F_1|+|P-F_2|=2a.</span><p>In a uniform medium every such reflected path has the same travel time <span class=\"fl-inline\">2a/v</span>. Moving <span class=\"fl-inline\">P</span> along the mirror leaves the total length stationary, so its tangential derivative vanishes and the local reflection angles agree.</p>",
   "other": {
    "B": "<p>Equal distance from a center defines a circle, a special shape without two distinct foci.</p>",
    "C": "<p>Focal distances are positive for ordinary points on an ellipse, so their product does not vanish.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-31": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Equal distance to a focus and directrix ensures equal path from an incoming plane wavefront to the focus after reflection.</p><p><b>Diagnostic note.</b> Reciprocity also says a source at the parabolic focus produces an on-axis collimated beam.</p>",
+  "why": "<p>In a meridian plane, write the parabola as <span class=\"fl-inline\">x^2=4fz</span>, with focus at <span class=\"fl-inline\">z=f</span> and directrix at <span class=\"fl-inline\">z=-f</span>. The point <span class=\"fl-inline\">(x,z)</span> is a distance <span class=\"fl-inline\">z+f</span> from the focus. For a wave traveling along <span class=\"fl-inline\">-z</span> from a plane <span class=\"fl-inline\">z=H</span> above the mirror,</p><span class=\"fl-display\">L=(H-z)+(z+f)=H+f.</span><p>Every part of the incoming wavefront has the same path length to the focus. Reversing the construction gives a parallel outgoing beam from a point source at the focus.</p>",
   "other": {
    "A": "<p>Constant sum to two foci defines an ellipse, not a parabola.</p>",
    "C": "<p>Some conic sections can be obtained as projections, but this is not the optical focusing property requested.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-26', 'answers', {
  "MCQ-32": {
   "answer": "C",
   "page": 12,
-  "why": "<p><i>n<sub>w→ g</sub>=n<sub>g</sub>/n<sub>w</sub>=1.520/1.333=1.140</i>.</p><p><b>Diagnostic note.</b> Keep the direction explicit: \"from <i>i</i> to <i>j</i>\" corresponds to <i>n<sub>j</sub>/n<sub>i</sub></i>.</p>",
+  "why": "<p>Divide the glass index relative to air by the water index relative to air. The common reference speed cancels.</p><span class=\"fl-display\">n_{g/w}=\\frac{v_a/v_g}{v_a/v_w}=\\frac{v_w}{v_g}</span><span class=\"fl-display\">=\\frac{1.520}{1.333}\\simeq1.140.</span><p>The ratio exceeds one, consistent with a lower phase speed in glass than in water.</p>",
   "other": {
    "A": "<p>This subtracts the two absolute indices, which is not how relative speeds compose.</p>",
    "B": "<p>Multiplying the indices does not cancel the shared air reference.</p>",
@@ -322,27 +322,27 @@ Feynman.add('1-26', 'answers', {
  "MCQ-33": {
   "answer": "D",
   "page": 12,
-  "why": "<p>With <i>n<sub>water</sub>&gt;n<sub>air</sub></i> and <i>v=c/n</i>, water speed must be lower by the corresponding ratio.</p><p><b>Diagnostic note.</b> This was important because a principle inferred from angle data made a separately testable speed prediction.</p>",
+  "why": "<p>Measure the angles in air and water and use Snell's law to infer the relative index. In a speed model with <span class=\"fl-inline\">n=c/v</span>, the same ratio predicts the ratio of phase speeds.</p><span class=\"fl-display\">\\frac{v_w}{v_a}=\\frac{n_a}{n_w}.</span><p>For a relative index of <span class=\"fl-inline\">4/3</span>, the water speed is three quarters of the air speed. This gives a quantitative prediction that an independent speed experiment can test.</p>",
   "other": {
    "A": "<p>Bending toward the normal identifies the destination as the higher-index, slower-phase-speed medium in the Fermat model.</p>",
    "B": "<p>Identical speed would make all absolute indices equal and remove ordinary refraction between materials.</p>",
-   "C": "<p>Speed can be measured by time-of-flight or interference independently of a refraction-angle table.</p>"
+   "C": "<p>A separate phase-delay measurement over a known distance can determine phase speed without measuring a refraction angle.</p>"
   }
  },
  "MCQ-34": {
   "answer": "C",
   "page": 13,
-  "why": "<p><i>ΔL=(1.50-1.00)(6.0 mm)=3.0 mm</i>.</p><p><b>Diagnostic note.</b> When material replaces air, use <i>(n-1)d</i>, not simply <i>nd</i>.</p>",
+  "why": "<p>The glass contributes an optical length <span class=\"fl-inline\">n_g d</span>, but the original air path already contributed <span class=\"fl-inline\">n_a d</span>. Subtract the two for the added length.</p><span class=\"fl-display\">\\Delta L=(n_g-n_a)d</span><span class=\"fl-display\">=(1.50-1.00)(6.0\\,\\mathrm{mm})=3.0\\,\\mathrm{mm}.</span><p>At fixed vacuum wavelength this also gives the added phase <span class=\"fl-inline\">2\\pi\\Delta L/\\lambda_0</span>.</p>",
   "other": {
    "A": "<p><i>9.0 mm</i> is the entire optical path inside the glass, not the extra amount beyond the replaced air.</p>",
    "B": "<p>This is the geometrical thickness; air already contributed <i>6.0 mm</i> before replacement.</p>",
-   "D": "<p>This uses half the correct thickness change or an unjustified extra division.</p>"
+   "D": "<p>The index difference already accounts for the replaced air. No further factor of one half enters a single pass.</p>"
   }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Off-axis spreading and fringes are wave-interference signatures absent from an ideal straight-ray prediction.</p><p><b>Diagnostic note.</b> Diffraction becomes prominent when <i>a</i> is not very large compared with <i>λ</i>.</p>",
+  "why": "<p>At angle <span class=\"fl-inline\">\\theta</span> the path difference across a slit of width <span class=\"fl-inline\">a</span> is <span class=\"fl-inline\">a\\sin\\theta</span>. When this equals one wavelength, each contribution from one half has a partner a half wavelength out of phase in the other half.</p><p>The resulting dark direction and neighboring bright bands require phase addition. Straight rays passing through an opening alone do not predict those fringes.</p>",
   "other": {
    "A": "<p>A passive stationary slit does not reduce transmitted light to zero frequency.</p>",
    "C": "<p>Some light passes through any open slit; narrowing usually reduces total transmitted power but does not force total reflection.</p>",
@@ -352,9 +352,9 @@ Feynman.add('1-26', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 13,
-  "why": "<p>The first minimum satisfies <i>sinθ<sub>1</sub>=λ/a</i>, so reducing <i>a</i> raises <i>θ<sub>1</sub></i>.</p><p><b>Diagnostic note.</b> This inverse relation is a clear example of why the ray approximation cannot be extrapolated to arbitrarily small openings.</p>",
+  "why": "<p>For a uniformly illuminated slit the first dark direction satisfies <span class=\"fl-inline\">a\\sin\\theta_1=\\lambda</span>. At fixed wavelength,</p><span class=\"fl-display\">\\theta_1=\\arcsin(\\lambda/a).</span><p>Changing the slit width from <span class=\"fl-inline\">10\\lambda</span> to <span class=\"fl-inline\">5\\lambda</span> moves this minimum from about <span class=\"fl-inline\">5.7^\\circ</span> to <span class=\"fl-inline\">11.5^\\circ</span>. The central bright region extends between the two symmetric minima and therefore widens.</p>",
   "other": {
-   "A": "<p>The relation is inverse: a smaller width gives a larger characteristic angle.</p>",
+   "A": "<p>The product <span class=\"fl-inline\">a\\sin\\theta_1</span> must stay equal to <span class=\"fl-inline\">\\lambda</span>. A smaller width therefore requires a larger first-minimum angle.</p>",
    "B": "<p>Slit width directly controls path-phase range and therefore the interference envelope.</p>",
    "C": "<p>Narrowing changes which phases are admitted; it does not make phase differences cease to exist.</p>"
   }

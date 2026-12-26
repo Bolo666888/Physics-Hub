@@ -339,19 +339,19 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>An ideal point-to-point focusing system requires, in the ray-wave connection,</p>",
+   "prompt": "<p>For a coherent monochromatic point source, what allows contributions across the pupil to reinforce fully at an ideal image point?</p>",
    "choices": [
     "exactly one geometrical ray to remain.",
     "every ray to have a different frequency.",
     "the central ray to have zero path length.",
-    "relevant rays to arrive with matched optical path or phase."
+    "Matched phases at the image, including any reflection and transmission phases."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 9,
-   "prompt": "<p>Which geometric property makes an ellipsoidal mirror focus rays from one focus to the other?</p>",
+   "prompt": "<p>Which property of the elliptical cross section makes an ellipsoidal mirror focus rays from one focus to the other?</p>",
    "choices": [
     "The sum of distances to the two foci is constant on the ellipse.",
     "Every point is equally distant from the center.",
@@ -375,7 +375,7 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>Air-to-water and air-to-glass indices are <i>1.333</i> and <i>1.520</i>. The water-to-glass relative index is closest to</p>",
+   "prompt": "<p>Relative to air, the refractive indices of water and glass are <span class=\"fl-inline\">1.333</span> and <span class=\"fl-inline\">1.520</span>. For light going from water into glass, what is the relative index of glass with respect to water?</p>",
    "choices": [
     "<i>0.187</i>",
     "<i>2.027</i>",
@@ -387,7 +387,7 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Which historical prediction follows from connecting index with speed?</p>",
+   "prompt": "<p>What prediction for ordinary visible light follows from <span class=\"fl-inline\">n=c/v</span> and a refractive index larger in water than in air?</p>",
    "choices": [
     "Light should move faster in water because it bends toward the normal.",
     "All media should have identical light speed.",
@@ -399,7 +399,7 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A path replaces <i>6.0 mm</i> of air with glass of <i>n=1.50</i>. The added optical path is</p>",
+   "prompt": "<p>A ray originally passes through <span class=\"fl-inline\">6.0\\,\\mathrm{mm}</span> of air of index <span class=\"fl-inline\">1.00</span>. Glass of index <span class=\"fl-inline\">1.50</span> replaces that segment at normal incidence. What optical path length is added?</p>",
    "choices": [
     "<i>9.0 mm</i>",
     "<i>6.0 mm</i>",
@@ -411,7 +411,7 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>Which observation most directly reveals the breakdown of straight-ray optics at a narrow slit?</p>",
+   "prompt": "<p>Which observation in the far field of a narrow slit illuminated by a monochromatic plane wave most directly shows the limits of straight-ray optics?</p>",
    "choices": [
     "The transmitted frequency becomes zero.",
     "The outgoing intensity spreads into a broad pattern with fringes.",
@@ -423,7 +423,7 @@ Feynman.add('1-26', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>For a single slit, reducing width <i>a</i> while holding wavelength fixed generally</p>",
+   "prompt": "<p>In single-slit far-field diffraction, reducing the slit width <span class=\"fl-inline\">a</span> while keeping <span class=\"fl-inline\">a&gt;\\lambda</span> and wavelength fixed generally</p>",
    "choices": [
     "reduces the angular spread in direct proportion to <i>a</i>.",
     "leaves the pattern unchanged.",
