@@ -123,22 +123,22 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-11",
    "page": 7,
-   "prompt": "<p>For <i>f(x)=2x+3</i>, what is <i>f<sup>−1</sup>(y)</i>?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">f(x)=2x+3</span> on the real numbers, what is <span class=\"fl-inline\">f^{-1}(y)</span>?</p>",
    "choices": [
-    "<i>(y-3)/2</i>",
-    "<i>1/(2y+3)</i>",
-    "<i>2y-3</i>",
-    "<i>(y+3)/2</i>"
+    "<span class=\"fl-inline\">(y-3)/2</span>",
+    "<span class=\"fl-inline\">1/(2y+3)</span>",
+    "<span class=\"fl-inline\">2y-3</span>",
+    "<span class=\"fl-inline\">(y+3)/2</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 7,
-   "prompt": "<p>Why must <i>x<sup>2</sup></i> be restricted before it has a real inverse function?</p>",
+   "prompt": "<p>Why must the real domain of <span class=\"fl-inline\">f(x)=x^2</span> be restricted to obtain a single-valued inverse on its range?</p>",
    "choices": [
     "It has no real outputs.",
-    "It maps <i>x</i> and <i>-x</i> to the same value.",
+    "It maps <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">-x</span> to the same value.",
     "Its derivative is never defined.",
     "It is not closed under addition."
    ],
@@ -151,7 +151,7 @@ Feynman.add('1-22', 'practice', {
    "choices": [
     "They are always identical.",
     "A reciprocal reverses addition.",
-    "An inverse function exchanges input and output; a reciprocal is <i>1/f(x)</i>.",
+    "An inverse function recovers an input from its output. A reciprocal gives <span class=\"fl-inline\">1/f(x)</span> when <span class=\"fl-inline\">f(x)\\ne0</span>.",
     "An inverse function exists for every function without restriction."
    ],
    "section": "2"
@@ -159,10 +159,10 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-14",
    "page": 7,
-   "prompt": "<p>Solving <i>√(x)=x-2</i> by squaring produces candidates. What must be done last?</p>",
+   "prompt": "<p>Squaring <span class=\"fl-inline\">\\sqrt x=x-2</span> leads to a quadratic equation. What final step verifies which of its roots solve the original equation?</p>",
    "choices": [
-    "Divide both candidates by zero.",
-    "Keep only the negative candidate.",
+    "Use the squared equation alone to accept both candidates.",
+    "Keep the smaller candidate because the square root denotes the principal branch.",
     "Take another square root automatically.",
     "Substitute each candidate into the original equation."
    ],
@@ -171,24 +171,24 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>For <i>b&gt;0</i>, <i>b≠1</i>, and <i>x&gt;0</i>, what does <i>log<sub>b</sub>x</i> represent?</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">b&gt;0</span>, <span class=\"fl-inline\">b\\ne1</span> and <span class=\"fl-inline\">x&gt;0</span>, what does <span class=\"fl-inline\">\\log_b x</span> represent?</p>",
    "choices": [
-    "The exponent to which <i>b</i> must be raised to obtain <i>x</i>",
-    "The reciprocal of <i>b<sup>x</sup></i>",
-    "The square root of <i>x</i>",
-    "The remainder after dividing <i>x</i> by <i>b</i>"
+    "The exponent to which <span class=\"fl-inline\">b</span> must be raised to obtain <span class=\"fl-inline\">x</span>",
+    "The reciprocal of <span class=\"fl-inline\">b^x</span>",
+    "The square root of <span class=\"fl-inline\">x</span>",
+    "The remainder after dividing <span class=\"fl-inline\">x</span> by <span class=\"fl-inline\">b</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 8,
-   "prompt": "<p>Which logarithm law is correct for positive <i>x,y</i>?</p>",
+   "prompt": "<p>For positive <span class=\"fl-inline\">x,y</span> and a base <span class=\"fl-inline\">b&gt;0</span> with <span class=\"fl-inline\">b\\ne1</span>, which logarithm law holds for all such inputs?</p>",
    "choices": [
-    "<i>log<sub>b</sub>(x+y)=log<sub>b</sub>x+log<sub>b</sub>y</i>",
-    "<i>log<sub>b</sub>(xy)=log<sub>b</sub>x+log<sub>b</sub>y</i>",
-    "<i>log<sub>b</sub>(xy)=log<sub>b</sub>x log<sub>b</sub>y</i>",
-    "<i>log<sub>b</sub>(x/y)=log<sub>b</sub>x+log<sub>b</sub>y</i>"
+    "<span class=\"fl-inline\">\\log_b(x+y)=\\log_b x+\\log_b y</span>",
+    "<span class=\"fl-inline\">\\log_b(xy)=\\log_b x+\\log_b y</span>",
+    "<span class=\"fl-inline\">\\log_b(xy)=(\\log_b x)(\\log_b y)</span>",
+    "<span class=\"fl-inline\">\\log_b(x/y)=\\log_b x+\\log_b y</span>"
    ],
    "section": "2"
   },

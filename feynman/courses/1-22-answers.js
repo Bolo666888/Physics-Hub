@@ -82,7 +82,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 5,
-  "why": "<p>An inverse <i>q</i> would require <i>0q=1</i>, contradicting the multiplication rule <i>0q=0</i>.</p><p><b>Diagnostic connection:</b> Restrictions are part of algebraic statements. Omitting <i>b≠0</i> from cancellation can discard or invent solutions.</p>",
+  "why": "<p>To define <span class=\"fl-inline\">a/b</span> as a number <span class=\"fl-inline\">q</span>, require <span class=\"fl-inline\">bq=a</span> and a unique answer. At <span class=\"fl-inline\">b=0</span> the left side is always zero. For <span class=\"fl-inline\">a\\ne0</span> there is no solution, and for <span class=\"fl-inline\">a=0</span> every <span class=\"fl-inline\">q</span> works. Neither case defines a unique quotient. In particular, zero cannot have a reciprocal because <span class=\"fl-inline\">0q=1</span> is impossible.</p>",
   "other": {
    "A": "<p>Zero has no ordinary multiplicative reciprocal, not two.</p>",
    "B": "<p>Zero is rational and integer; classification as irrational is irrelevant.</p>",
@@ -92,19 +92,19 @@ Feynman.add('1-22', 'answers', {
  "MCQ-10": {
   "answer": "D",
   "page": 5,
-  "why": "<p>Squaring maps positive and negative inputs to the same output and can create candidates that fail the original equation.</p><p><b>Diagnostic connection:</b> After a non-one-to-one step, return every candidate to the original equation rather than trusting only the transformed equation.</p>",
+  "why": "<p>Start with <span class=\"fl-inline\">x=-3</span>. Squaring produces <span class=\"fl-inline\">x^2=9</span>, which admits both <span class=\"fl-inline\">-3</span> and <span class=\"fl-inline\">+3</span>. Only <span class=\"fl-inline\">-3</span> satisfies the original equation. Squaring discards sign information, so any extra candidates must be checked in the original relation.</p>",
   "other": {
    "A": "<p>Addition of the same defined quantity is reversible by subtraction.</p>",
    "B": "<p>A known nonzero constant has a reciprocal, making the step reversible.</p>",
-   "C": "<p>Subtraction is reversed by addition.</p>"
+   "C": "<p>For an expression defined on the stated domain, adding it back recovers the original equality without a choice of sign.</p>"
   }
  },
  "MCQ-11": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Solving <i>y=2x+3</i> for <i>x</i> gives <i>x=(y-3)/2</i>.</p><p><b>Diagnostic connection:</b> Composition checks the result: <i>f<sup>−1</sup>(f(x))=[(2x+3)-3]/2=x</i>.</p>",
+  "why": "<p>Set <span class=\"fl-inline\">y=2x+3</span>. Undo the addition first, then divide out the multiplier.</p><span class=\"fl-display\">y-3=2x,\\qquad f^{-1}(y)=\\frac{y-3}{2}.</span><p>For a check, feed <span class=\"fl-inline\">x=4</span> through the original function to get <span class=\"fl-inline\">11</span>. The inverse returns <span class=\"fl-inline\">(11-3)/2=4</span>.</p>",
   "other": {
-   "B": "<p>This is a reciprocal expression, not the inverse function.</p>",
+   "B": "<p>At <span class=\"fl-inline\">y=11</span> this gives <span class=\"fl-inline\">1/25</span>, the reciprocal of <span class=\"fl-inline\">f(11)</span>. The inverse must instead find the input that produced <span class=\"fl-inline\">11</span>.</p>",
    "C": "<p>It does not undo the original scaling and shift in reverse order.</p>",
    "D": "<p>The shift must be subtracted before dividing.</p>"
   }
@@ -112,7 +112,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-12": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Two inputs with opposite signs share one square, so a global single-valued inverse cannot select the original.</p><p><b>Diagnostic connection:</b> Restricting to <i>x≥0</i> or <i>x≤0</i> creates a one-to-one branch with a corresponding inverse.</p>",
+  "why": "<p>Both <span class=\"fl-inline\">3</span> and <span class=\"fl-inline\">-3</span> give <span class=\"fl-inline\">9</span>. An inverse defined on the full range could not return a unique original input unless we first choose a branch.</p><span class=\"fl-display\">x\\ge0:\\quad x=\\sqrt y,\\qquad x\\le0:\\quad x=-\\sqrt y.</span><p>A domain restriction decides which inverse applies. The identity <span class=\"fl-inline\">\\sqrt{x^2}=|x|</span> shows where the sign would otherwise be lost.</p>",
   "other": {
    "A": "<p>Squaring produces all nonnegative real outputs.</p>",
    "C": "<p>The derivative exists everywhere, although it vanishes at zero.</p>",
@@ -122,7 +122,7 @@ Feynman.add('1-22', 'answers', {
  "MCQ-13": {
   "answer": "C",
   "page": 6,
-  "why": "<p><i>f<sup>−1</sup></i> reverses the input-output mapping, whereas <i>1/f(x)</i> reciprocates each nonzero output.</p><p><b>Diagnostic connection:</b> Superscript <i>-1</i> is overloaded notation, so the surrounding object and definition must determine meaning.</p>",
+  "why": "<p>Take <span class=\"fl-inline\">f(x)=2x</span> and compare the two operations at the same argument. The inverse function asks which input produces six. The reciprocal asks what multiplies the output at six to give one.</p><span class=\"fl-display\">f^{-1}(6)=3,\\qquad \\frac1{f(6)}=\\frac1{12}.</span><p>The first calculation uses a one-to-one function. The second only requires a nonzero output at the chosen point.</p>",
   "other": {
    "A": "<p>They coincide only in special accidental cases, not by definition.</p>",
    "B": "<p>A reciprocal reverses nonzero multiplication, not addition.</p>",
@@ -132,17 +132,17 @@ Feynman.add('1-22', 'answers', {
  "MCQ-14": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Substitution detects extraneous candidates created by squaring.</p><p><b>Diagnostic connection:</b> Record radical-domain and sign restrictions before squaring; they can eliminate impossible candidates early.</p>",
+  "why": "<p>The principal square root is nonnegative, so any solution requires <span class=\"fl-inline\">x\\ge2</span>. Squaring and factoring gives</p><span class=\"fl-display\">x=(x-2)^2,\\qquad (x-1)(x-4)=0.</span><p>Check both candidates in the original equation. At <span class=\"fl-inline\">x=1</span> the sides are <span class=\"fl-inline\">1</span> and <span class=\"fl-inline\">-1</span>, so this candidate fails. At <span class=\"fl-inline\">x=4</span> both sides are <span class=\"fl-inline\">2</span>, so <span class=\"fl-inline\">4</span> is the only solution.</p>",
   "other": {
-   "A": "<p>Division by zero is never a validation step.</p>",
-   "B": "<p>Sign cannot be chosen without checking the original radical equation and its domain.</p>",
+   "A": "<p>The squared equation accepts <span class=\"fl-inline\">1</span> because it cannot distinguish <span class=\"fl-inline\">1</span> from <span class=\"fl-inline\">-1</span> after squaring.</p>",
+   "B": "<p>The principal branch constrains the sign of the square root. It makes <span class=\"fl-inline\">x-2\\ge0</span> necessary and excludes the smaller root here.</p>",
    "C": "<p>Repeating an irreversible operation does not restore equivalence.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 6,
-  "why": "<p>By definition, <i>r=log<sub>b</sub>x</i> means <i>b<sup>r</sup>=x</i>.</p><p><b>Diagnostic connection:</b> The restrictions on <i>b</i> and <i>x</i> ensure the real exponential is one-to-one and its output positive.</p>",
+  "why": "<p>An exponential maps an exponent <span class=\"fl-inline\">r</span> to the positive number <span class=\"fl-inline\">b^r</span>. The logarithm runs this mapping backward.</p><span class=\"fl-display\">r=\\log_b x\\quad\\Longleftrightarrow\\quad b^r=x.</span><p>For example, <span class=\"fl-inline\">\\log_{1/2}8=-3</span> because <span class=\"fl-inline\">(1/2)^{-3}=8</span>. The rule works for bases between zero and one as well as for bases above one. Base one fails because every exponent gives the same output.</p>",
   "other": {
    "B": "<p>A reciprocal exponential is <i>b<sup>−x</sup></i>, not a logarithm.</p>",
    "C": "<p>A square root is one particular power and does not invert arbitrary exponentiation.</p>",
@@ -152,11 +152,11 @@ Feynman.add('1-22', 'answers', {
  "MCQ-16": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Products add exponents, so their logarithms add.</p><p><b>Diagnostic connection:</b> Test with <i>x=y=b</i>: the product law gives <i>log<sub>b</sub>(b<sup>2</sup>)=2=1+1</i>.</p>",
+  "why": "<p>Write <span class=\"fl-inline\">x=b^u</span> and <span class=\"fl-inline\">y=b^v</span>. Multiplying these positive numbers adds the exponents, so</p><span class=\"fl-display\">\\log_b(xy)=\\log_b(b^{u+v})=u+v</span><span class=\"fl-display\">=\\log_b x+\\log_b y.</span><p>For example, if <span class=\"fl-inline\">x=y=b</span>, the two logs add to <span class=\"fl-inline\">2</span>, the exponent needed to produce <span class=\"fl-inline\">b^2</span>.</p>",
   "other": {
    "A": "<p>Logarithms do not turn addition inside an argument into addition of logarithms.</p>",
    "C": "<p>Multiplying logarithms has no general product-law basis.</p>",
-   "D": "<p>A quotient produces subtraction: <i>log<sub>b</sub>x-log<sub>b</sub>y</i>.</p>"
+   "D": "<p>Dividing <span class=\"fl-inline\">b^u</span> by <span class=\"fl-inline\">b^v</span> gives <span class=\"fl-inline\">b^{u-v}</span>. Taking the logarithm therefore subtracts the two exponents.</p>"
   }
  },
  "MCQ-17": {
