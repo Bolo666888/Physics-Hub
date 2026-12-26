@@ -604,7 +604,7 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-01",
    "page": 16,
    "title": "Torque components and coordinate rotation",
-   "prompt": "<p>A force <b><i>F</i></b><i>=(4,5,-2) N</i> acts at <b><i>r</i></b><i>=(2,-1,3) m</i>.</p><p><b>(a)</b> Compute <i>τ<sub>x</sub>,τ<sub>y</sub>,τ<sub>z</sub></i> from the cyclic component formulas. <b>(3 points)</b></p><p><b>(b)</b> Verify the result using <b><i>r</i></b><i>×</i><b><i>F</i></b>. <b>(3 points)</b></p><p><b>(c)</b> Rotate coordinate axes <i>90°</i> about <i>+z</i>, using <i>τ<sub>x</sub>'=τ<sub>y</sub>,τ<sub>y</sub>'=-τ<sub>x</sub></i>, and find the new components. <b>(3 points)</b></p><p><b>(d)</b> Show that torque magnitude is unchanged and explain what this demonstrates. <b>(3 points)</b></p>",
+   "prompt": "<p>A force <span class=\"fl-inline\">\\mathbf F=(4,5,-2)\\,\\mathrm N</span> acts at <span class=\"fl-inline\">\\mathbf r=(2,-1,3)\\,\\mathrm m</span>. Find its torque about the origin in right-handed Cartesian coordinates.</p><p><b>(a)</b> Compute <i>τ<sub>x</sub>,τ<sub>y</sub>,τ<sub>z</sub></i> from the cyclic component formulas. <b>(3 points)</b></p><p><b>(b)</b> Verify the result using <b><i>r</i></b><i>×</i><b><i>F</i></b>. <b>(3 points)</b></p><p><b>(c)</b> Rotate coordinate axes <i>90°</i> about <i>+z</i>, using <i>τ<sub>x</sub>'=τ<sub>y</sub>,τ<sub>y</sub>'=-τ<sub>x</sub></i>, and find the new components. <b>(3 points)</b></p><p><b>(d)</b> Show that torque magnitude is unchanged and explain what this demonstrates. <b>(3 points)</b></p>",
    "section": "1"
   },
   {
@@ -674,7 +674,7 @@ Feynman.add('1-20', 'practice', {
    "id": "FRQ-11",
    "page": 18,
    "title": "Gyroscope direction and pivot force",
-   "prompt": "<p>At one instant a supported wheel center is at <i>+x</i>, gravity is <i>-z</i>, spin angular momentum is <i>+x</i>, and precession is steady.</p><p><b>(a)</b> Find gravitational torque direction. <b>(3 points)</b></p><p><b>(b)</b> Find precession direction satisfying <b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>. <b>(3 points)</b></p><p><b>(c)</b> For precession radius <i>d</i> and rate <i>Ω</i>, find center acceleration direction and magnitude. <b>(3 points)</b></p><p><b>(d)</b> Find the vector form of pivot force and explain why it is not simply <i>Mg</i><span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>. <b>(3 points)</b></p>",
+   "prompt": "<p>A wheel of mass <span class=\"fl-inline\">M</span> on a negligible-mass axle precesses steadily about the vertical through a fixed pivot. Its center moves in a horizontal circle of radius <span class=\"fl-inline\">d</span>. At the instant considered the center lies along <span class=\"fl-inline\">+x</span>, gravity points along <span class=\"fl-inline\">-z</span>, and the wheel's spin angular momentum is <span class=\"fl-inline\">L\\hat{\\mathbf x}</span>. Assume no other external force besides gravity and the pivot reaction.</p><p><b>(a)</b> Find gravitational torque direction. <b>(3 points)</b></p><p><b>(b)</b> Find precession direction satisfying <b><i>τ</i></b><i>=</i><b><i>Ω</i></b><i>×</i><b><i>L</i></b>. <b>(3 points)</b></p><p><b>(c)</b> For precession radius <i>d</i> and rate <i>Ω</i>, find center acceleration direction and magnitude. <b>(3 points)</b></p><p><b>(d)</b> Find the vector form of pivot force and explain why it is not simply <i>Mg</i><span class=\"fl-inline\">\\hat{\\mathbf{z}}</span>. <b>(3 points)</b></p>",
    "section": "3"
   },
   {
