@@ -387,7 +387,7 @@ Feynman.add('2-41', 'practice', {
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>Where is the speed maximal in fully developed pressure-driven laminar flow in a stationary circular pipe?</p>",
+   "prompt": "<p>In fully developed laminar flow of a Newtonian fluid driven by a nonzero pressure gradient through a stationary circular pipe with no slip, where is the speed greatest?</p>",
    "choices": [
     "At the wall.",
     "At the centerline.",

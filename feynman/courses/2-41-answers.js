@@ -252,42 +252,82 @@ Feynman.add('2-41', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 15,
-  "why": "<p>In the wall frame the solid has zero velocity. Impermeability sets the normal component to zero, and no slip sets both tangential components to zero. Fluid even a short distance away can move and sustain a shear stress.</p>"
+  "why": "<p>In the wall frame the solid has zero velocity. Impermeability sets the normal component to zero, and no slip sets both tangential components to zero. Fluid even a short distance away can move and sustain a shear stress.</p>",
+  "other": {
+   "B": "<p>Upstream fluid can move relative to the solid. The boundary layer connects that motion to the speed of the wall itself.</p>",
+   "C": "<p>This describes an impermeable slip wall. Adherence to a stationary surface also fixes both components parallel to the wall.</p>",
+   "D": "<p>A thin layer can have a large gradient. The velocities on its two sides can both remain finite.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The relation <span class=\"fl-inline\">\\tau=\\eta\\,du/dy</span> is linear at fixed viscosity. Replacing the gradient by twice its value produces twice the stress. The local heating rate per volume, which contains another factor of the gradient, would quadruple.</p>"
+  "why": "<p>The relation <span class=\"fl-inline\">\\tau=\\eta\\,du/dy</span> is linear at fixed viscosity. Replacing the gradient by twice its value produces twice the stress. The local heating rate per volume, which contains another factor of the gradient, would quadruple.</p>",
+  "other": {
+   "A": "<p>Stress at fixed viscosity is proportional to the gradient. Halving the gradient would be needed for half the stress.</p>",
+   "C": "<p>The quadratic dependence applies to power dissipated per volume, since that power is the product of stress and shear rate.</p>",
+   "D": "<p>Viscosity determines the slope of the stress versus shear-rate graph. Moving to a different rate changes the stress even on the same straight line.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Kinematic viscosity is <span class=\"fl-inline\">\\eta/\\rho</span>. Dividing <span class=\"fl-inline\">\\mathrm{kg/(m\\,s)}</span> by <span class=\"fl-inline\">\\mathrm{kg/m^3}</span> gives <span class=\"fl-inline\">\\mathrm{m^2/s}</span>. These are the units of a diffusivity, consistent with the spread of velocity changes by viscosity.</p>"
+  "why": "<p>Kinematic viscosity is <span class=\"fl-inline\">\\eta/\\rho</span>. Dividing <span class=\"fl-inline\">\\mathrm{kg/(m\\,s)}</span> by <span class=\"fl-inline\">\\mathrm{kg/m^3}</span> gives <span class=\"fl-inline\">\\mathrm{m^2/s}</span>. These are the units of a diffusivity, consistent with the spread of velocity changes by viscosity.</p>",
+  "other": {
+   "B": "<p>Dynamic viscosity has units of pascal seconds. A density division converts it to a momentum diffusivity.</p>",
+   "C": "<p>Shear stress is a tangential force per area, measured in pascals.</p>",
+   "D": "<p>Density measures mass per volume and contains no time unit. A diffusivity involves a length squared and a time.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Substitute <span class=\"fl-inline\">2\\rho</span> into <span class=\"fl-inline\">\\nu=\\eta/\\rho</span> without changing the numerator. The ratio is <span class=\"fl-inline\">1/2</span>. The same viscous force per volume now accelerates twice as much mass per volume.</p>"
+  "why": "<p>Substitute <span class=\"fl-inline\">2\\rho</span> into <span class=\"fl-inline\">\\nu=\\eta/\\rho</span> without changing the numerator. The ratio is <span class=\"fl-inline\">1/2</span>. The same viscous force per volume now accelerates twice as much mass per volume.</p>",
+  "other": {
+   "A": "<p>A denser fluid has more inertia for the same stress gradient. The velocity change diffuses more slowly at fixed dynamic viscosity.</p>",
+   "C": "<p>The relation involves one inverse power of density. There is no squaring of the density ratio in that conversion.</p>",
+   "D": "<p>Equal dynamic viscosities ensure equal shear stresses at the same velocity gradient. The accelerations produced by a given force density can still differ.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "B",
   "page": 17,
-  "why": "<p>For rotation about <span class=\"fl-inline\">z</span>, <span class=\"fl-inline\">v_x=-\\Omega y</span> and <span class=\"fl-inline\">v_y=\\Omega x</span>. The two cross derivatives cancel in the symmetric gradient and the diagonal derivatives vanish. The vorticity is nonzero, but neighboring particles retain their separation.</p>"
+  "why": "<p>For rotation about <span class=\"fl-inline\">z</span>, <span class=\"fl-inline\">v_x=-\\Omega y</span> and <span class=\"fl-inline\">v_y=\\Omega x</span>. The two cross derivatives cancel in the symmetric gradient and the diagonal derivatives vanish. The vorticity is nonzero, but neighboring particles retain their separation.</p>",
+  "other": {
+   "A": "<p>Twice the angular velocity is the vorticity. A rigid spin creates no symmetric rate of deformation for the viscosity to act on.</p>",
+   "C": "<p>The tangential speed grows with radius. The angular speed, which measures the relative turning of neighboring rings, remains uniform.</p>",
+   "D": "<p>The radial pressure gradient supplies centripetal acceleration. It belongs to the normal pressure part of the stress tensor.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "A",
   "page": 18,
-  "why": "<p>If velocity changes by order <span class=\"fl-inline\">U</span> over a distance <span class=\"fl-inline\">\\delta</span>, the second derivative can be of order <span class=\"fl-inline\">U/\\delta^2</span>. The small thickness of a boundary layer can compensate the small factor <span class=\"fl-inline\">\\eta</span>. A uniform gradient alone would produce constant stress with zero divergence.</p>"
+  "why": "<p>If velocity changes by order <span class=\"fl-inline\">U</span> over a distance <span class=\"fl-inline\">\\delta</span>, the second derivative can be of order <span class=\"fl-inline\">U/\\delta^2</span>. The small thickness of a boundary layer can compensate the small factor <span class=\"fl-inline\">\\eta</span>. A uniform gradient alone would produce constant stress with zero divergence.</p>",
+  "other": {
+   "B": "<p>Spatial uniformity makes the entire velocity gradient vanish. No local shear-stress divergence can arise from that profile.</p>",
+   "C": "<p>A common translation of all fluid particles leaves the spatial derivatives unchanged. Large absolute speed alone gives no internal viscous force.</p>",
+   "D": "<p>Increasing pressure by an arbitrary constant can leave every velocity derivative unchanged in the constant-property model.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 19,
-  "why": "<p>Dropping the viscous stress leaves <span class=\"fl-inline\">\\rho D\\mathbf v/Dt=-\\nabla p-\\rho\\nabla\\phi</span>. This is Euler's equation. The convective acceleration remains, and incompressibility must still be imposed.</p>"
+  "why": "<p>Dropping the viscous stress leaves <span class=\"fl-inline\">\\rho D\\mathbf v/Dt=-\\nabla p-\\rho\\nabla\\phi</span>. This is Euler's equation. The convective acceleration remains, and incompressibility must still be imposed.</p>",
+  "other": {
+   "A": "<p>Hydrostatics also requires zero fluid acceleration. Removing viscosity still allows acceleration under the pressure and body forces.</p>",
+   "B": "<p>The Stokes approximation neglects inertia while retaining viscous stress. Here the viscous stress is the term being removed.</p>",
+   "C": "<p>The remaining equation describes vector momentum and includes pressure and advection. Removing the viscosity eliminates the momentum diffusion term.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Symmetry gives zero slope at <span class=\"fl-inline\">r=0</span> and no slip gives zero speed at <span class=\"fl-inline\">r=R</span>. Between them the speed decreases quadratically with distance from the axis. The centerline therefore has the greatest speed.</p>"
+  "why": "<p>Symmetry gives zero slope at <span class=\"fl-inline\">r=0</span> and no slip gives zero speed at <span class=\"fl-inline\">r=R</span>. Between them the speed decreases quadratically with distance from the axis. The centerline therefore has the greatest speed.</p>",
+  "other": {
+   "A": "<p>No slip at a stationary wall sets the local speed there to zero.</p>",
+   "C": "<p>Inserting <span class=\"fl-inline\">r=R/2</span> into the parabolic profile yields three quarters of the center speed. The speed continues to increase inward.</p>",
+   "D": "<p>A uniform moving profile would violate no slip. A uniform stationary profile could not carry the pressure-driven flux.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
