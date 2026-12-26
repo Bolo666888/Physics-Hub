@@ -531,72 +531,72 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-45",
    "page": 15,
-   "prompt": "<p>A frame <span class=\"fl-inline\">S'</span> moves at speed <span class=\"fl-inline\">u</span> along the positive <span class=\"fl-inline\">x</span> axis of <span class=\"fl-inline\">S</span>. How is the charge density in <span class=\"fl-inline\">S'</span> related to the density and current in <span class=\"fl-inline\">S</span>?</p>",
+   "prompt": "<p>Frame <span class=\"fl-inline\">S'</span> moves at speed <span class=\"fl-inline\">u</span> along the positive <span class=\"fl-inline\">x</span> axis of <span class=\"fl-inline\">S</span>. Given the charge density <span class=\"fl-inline\">\\rho</span> and current component <span class=\"fl-inline\">j_x</span> in <span class=\"fl-inline\">S</span>, which expression gives <span class=\"fl-inline\">\\rho'</span>?</p>",
    "choices": [
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "<i>ρ'=γ<sub>u</sub>(ρ-u j<sub>x</sub>/c<sup>2</sup>)</i> for the stated <i>x</i>-boost.",
-    "The correct density term is <i>ρ-u j<sub>x</sub></i> without <i>c<sup>2</sup></i>.",
-    "The result is zero for every source, geometry, and reference frame."
+    "<span class=\"fl-inline\">\\gamma_u(\\rho+u j_x/c^2)</span>",
+    "<span class=\"fl-inline\">\\gamma_u(\\rho-u j_x/c^2)</span>",
+    "<span class=\"fl-inline\">\\gamma_u\\rho</span>",
+    "<span class=\"fl-inline\">\\rho-u j_x/c^2</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>For a frame moving at <span class=\"fl-inline\">+u</span> along the <span class=\"fl-inline\">x</span> axis, <span class=\"fl-inline\">\\rho'=\\gamma_u(\\rho-u j_x/c^2)</span>. What check supports this transformation?</p>",
+   "prompt": "<p>In a proposed boost formula <span class=\"fl-inline\">\\rho'=\\gamma_u(\\rho-u j_x/c^p)</span>, which power <span class=\"fl-inline\">p</span> makes the terms inside parentheses have the same SI units?</p>",
    "choices": [
-    "The conclusion violates charge conservation in every possible circuit.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "The correct density term is <i>ρ-u j<sub>x</sub></i> without <i>c<sup>2</sup></i>.",
-    "The factor <i>c<sup>2</sup></i> makes the mixed terms dimensionally consistent."
+    "<span class=\"fl-inline\">p=0</span>",
+    "<span class=\"fl-inline\">p=1</span>",
+    "<span class=\"fl-inline\">p=3</span>",
+    "<span class=\"fl-inline\">p=2</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-47",
    "page": 15,
-   "prompt": "<p>How should the magnetic fields of several prescribed steady currents in vacuum be combined?</p>",
+   "prompt": "<p>Three prescribed steady currents produce fields <span class=\"fl-inline\">\\mathbf B_1,\\mathbf B_2,\\mathbf B_3</span> at one point in free space when operated separately. How do the fields combine when the currents flow together?</p>",
    "choices": [
-    "The result is zero for every source, geometry, and reference frame.",
-    "Magnetic-field magnitudes always add as positive scalars.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "Fields from prescribed steady currents add vectorially."
+    "Add the three magnitudes and point the result along the strongest field.",
+    "Take the square root of the sum of the three squared magnitudes.",
+    "Average the three field vectors.",
+    "Add the three vectors component by component."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-48",
    "page": 16,
-   "prompt": "<p>Fields from prescribed steady currents add vectorially. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Two identical, very long, straight parallel wires carry equal nonzero currents in the same direction. At the midpoint between them, which statement about their magnetic fields holds?</p>",
    "choices": [
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "Two nonzero fields may cancel at a point.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "Magnetic-field magnitudes always add as positive scalars."
+    "The two field magnitudes add because the currents have the same direction.",
+    "The two fields cancel because the distances are equal and the local directions are opposite.",
+    "Each individual field vanishes there because the midpoint is outside both wires.",
+    "The resultant points parallel to the wire axes."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-49",
    "page": 16,
-   "prompt": "<p>How do magnetic field and force behave under a reversal of spatial handedness?</p>",
+   "prompt": "<p>Under a full spatial inversion of a physical configuration, how do the magnetic field <span class=\"fl-inline\">\\mathbf B</span> and the magnetic force <span class=\"fl-inline\">\\mathbf F</span> at corresponding points transform?</p>",
    "choices": [
-    "A left-handed convention reverses every physical attraction into repulsion.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "Magnetic field is axial while force is polar.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
+    "Both retain their signs.",
+    "Both change sign.",
+    "<span class=\"fl-inline\">\\mathbf B</span> retains its sign and <span class=\"fl-inline\">\\mathbf F</span> changes sign.",
+    "<span class=\"fl-inline\">\\mathbf B</span> changes sign and <span class=\"fl-inline\">\\mathbf F</span> retains its sign."
    ],
    "section": "8"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>Magnetic field is axial while force is polar. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Two physicists use opposite handed conventions for both the field around a current and the magnetic force law. They describe the same physical pair of wires. What happens to the predicted acceleration of the second wire?</p>",
    "choices": [
-    "A left-handed convention reverses every physical attraction into repulsion.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "Changing handed convention consistently leaves observed acceleration unchanged."
+    "It reverses because the stated magnetic field direction reverses.",
+    "It vanishes because either convention can be chosen.",
+    "Only its magnitude changes because the cross product has a different scale.",
+    "The two convention changes cancel and the physical acceleration is the same."
    ],
    "section": "8"
   },

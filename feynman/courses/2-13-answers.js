@@ -444,9 +444,9 @@ Feynman.add('2-13', 'answers', {
   "page": 33,
   "why": "<p>Apply the Lorentz transformation to the time component of <span class=\"fl-inline\">(c\\rho,j_x,j_y,j_z)</span>. It gives <span class=\"fl-inline\">c\\rho'=\\gamma_u(c\\rho-(u/c)j_x)</span>. Dividing by <span class=\"fl-inline\">c</span> supplies the second power of <span class=\"fl-inline\">c</span> in the denominator. At <span class=\"fl-inline\">u=0</span> the original density is recovered.</p>",
   "other": {
-   "A": "<p>The minus sign specifies the transformation to a frame moving along the positive axis.</p>",
-   "C": "<p>Without division by <span class=\"fl-inline\">c^2</span>, the product <span class=\"fl-inline\">u j_x</span> has the wrong units for a charge density in SI.</p>",
-   "D": "<p>A source at rest with nonzero density has <span class=\"fl-inline\">\\rho'=\\gamma_u\\rho</span>, which is still nonzero.</p>"
+   "A": "<p>This uses the inverse boost. A frame moving along positive <span class=\"fl-inline\">x</span> subtracts the longitudinal mixing term.</p>",
+   "C": "<p>This works when the initial longitudinal current is zero. A current along the boost mixes into the measured charge density.</p>",
+   "D": "<p>This keeps the leading mixing term but omits the Lorentz factor. A moving bunch at rest in <span class=\"fl-inline\">S</span> would then show no length contraction.</p>"
   }
  },
  "MCQ-46": {
@@ -454,9 +454,9 @@ Feynman.add('2-13', 'answers', {
   "page": 34,
   "why": "<p>Since <span class=\"fl-inline\">j_x</span> has units <span class=\"fl-inline\">\\mathrm{C/(m^2\\,s)}</span> and <span class=\"fl-inline\">u/c^2</span> has units <span class=\"fl-inline\">\\mathrm{s/m}</span>, the product has units <span class=\"fl-inline\">\\mathrm{C/m^3}</span>. Only quantities with these same dimensions can be subtracted in a density transformation.</p>",
   "other": {
-   "A": "<p>The accompanying longitudinal current transformation ensures the continuity equation is preserved.</p>",
-   "B": "<p>The boost speed and the current parallel to it both occur in the expression.</p>",
-   "C": "<p>Without division by <span class=\"fl-inline\">c^2</span>, the product <span class=\"fl-inline\">u j_x</span> has the wrong units for a charge density in SI.</p>"
+   "A": "<p>Speed times current density has units of charge per length per time squared. Two powers of speed must still be removed.</p>",
+   "B": "<p>A single factor of <span class=\"fl-inline\">c</span> makes <span class=\"fl-inline\">u/c</span> dimensionless, leaving current-density units instead of charge-density units.</p>",
+   "C": "<p>Dividing by a third speed would leave an extra time per length compared with a charge density.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('2-13', 'answers', {
   "page": 35,
   "why": "<p>Magnetostatic equations in vacuum are linear in the fields and sources. Adding the vector solutions for two prescribed currents gives a field with the sum of their curls and zero divergence, subject to compatible boundary conditions.</p>",
   "other": {
-   "A": "<p>Where the fields reinforce, the sum can exceed either field alone.</p>",
-   "B": "<p>The sum of magnitudes works only for fields pointing in the same direction.</p>",
-   "C": "<p>Boundary conditions and the directions of all contributions are needed to find the resulting vector.</p>"
+   "A": "<p>A weaker transverse field can turn the resultant away from the strongest vector. Magnitudes alone discard this information.</p>",
+   "B": "<p>This special magnitude rule needs pairwise orthogonal vectors or vanishing total cross terms. General source directions need the dot products too.</p>",
+   "C": "<p>Each prescribed current retains its full strength. Dividing by three would scale all three sources down.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('2-13', 'answers', {
   "page": 35,
   "why": "<p>At the midpoint between equal parallel currents flowing in the same direction, the two fields have equal magnitudes but opposite directions. Their sum is zero there even though each wire alone produces a finite field.</p>",
   "other": {
-   "A": "<p>Moving closer to one wire changes the relative magnitudes and can destroy cancellation.</p>",
-   "C": "<p>Adding two conserved steady current distributions gives another distribution with zero divergence.</p>",
-   "D": "<p>The sum of magnitudes works only for fields pointing in the same direction.</p>"
+   "A": "<p>The midpoint lies on opposite sides of the two axes. The same circulation sense gives opposite local field directions.</p>",
+   "C": "<p>The full current of each wire is enclosed by a separate circle about its own axis passing through the midpoint. Each field is finite there.</p>",
+   "D": "<p>Both fields lie in the transverse plane. A sum of transverse vectors cannot acquire a nonzero axial component.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('2-13', 'answers', {
   "page": 36,
   "why": "<p>Under spatial inversion a polar vector such as velocity changes sign. The cross product of two polar vectors is axial and keeps its sign under inversion. Magnetic field has this axial behavior, making <span class=\"fl-inline\">\\mathbf v\\times\\mathbf B</span> transform like a polar force.</p>",
   "other": {
-   "A": "<p>Using opposite conventions consistently leaves the attraction or repulsion observable between the wires unchanged.</p>",
-   "B": "<p>Reflection changes how components are represented. It does not require zero field or force.</p>",
-   "D": "<p>The source rule and force rule must use the same orientation convention.</p>"
+   "A": "<p>The magnetic field is axial, but the force is polar. The inverted particle velocity changes the force sign.</p>",
+   "B": "<p>A field built from a cross product of two polar vectors acquires two minus signs under inversion, which cancel.</p>",
+   "D": "<p>This exchanges the polar and axial roles. The force must transform like the particle's change of momentum.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('2-13', 'answers', {
   "page": 37,
   "why": "<p>In a consistent change of handed convention the rule assigning a field direction around a current changes sign. The cross-product convention in the force law changes sign too. The two changes cancel in the predicted motion of a second wire.</p>",
   "other": {
-   "A": "<p>Using opposite conventions consistently leaves the attraction or repulsion observable between the wires unchanged.</p>",
-   "B": "<p>Changing a coordinate convention has no effect on the amount of electric charge in the system.</p>",
-   "C": "<p>Observed attraction is independent of handed convention, but its strength still depends on currents and separation.</p>"
+   "A": "<p>This changes the field convention while leaving the force rule untouched. The force rule also needs the corresponding reversal.</p>",
+   "B": "<p>A convention can change intermediate signs without eliminating the measured interaction.</p>",
+   "C": "<p>A handedness convention changes orientation. The magnitude <span class=\"fl-inline\">ab|\\sin\\theta|</span> is the same.</p>"
   }
  },
  "FRQ-01": {
