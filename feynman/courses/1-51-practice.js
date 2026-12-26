@@ -519,7 +519,7 @@ Feynman.add('1-51', 'practice', {
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>In the shallow-water long-wave limit <i>kh&lt;&lt;1</i>, the phase speed is approximately</p>",
+   "prompt": "<p>For a surface gravity wave on water of depth <span class=\"fl-inline\">h</span> with <span class=\"fl-inline\">kh\\ll1</span>, what is the leading phase speed? Neglect surface tension.</p>",
    "choices": [
     "<span class=\"fl-inline\">\\sqrt{g/k}</span>",
     "<span class=\"fl-inline\">g/k</span>",

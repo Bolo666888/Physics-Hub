@@ -14,7 +14,7 @@ Feynman.add('1-52', 'answers', {
   "page": 3,
   "why": "<p>Start with an arrow along <span class=\"fl-inline\">+x</span>. An active counterclockwise quarter turn sends its components from <span class=\"fl-inline\">(1,0)</span> to <span class=\"fl-inline\">(0,1)</span> on the fixed grid. A passive counterclockwise quarter turn of the grid leaves the arrow in place and gives components <span class=\"fl-inline\">(0,-1)</span> in the new axes. In general the component map for this change of axes is the inverse rotation.</p>",
   "other": {
-   "A": "<p>That describes the passive interpretation.</p>",
+   "A": "<p>Changing the axes while leaving the arrow fixed is a passive rotation. The inverse rotation of the components accounts for the changed basis.</p>",
    "B": "<p>Even when the arrow moves on the grid, its length is the same. A change of every scalar reading is unnecessary.</p>",
    "D": "<p>The distinction is used throughout classical and quantum physics.</p>"
   }
@@ -334,7 +334,7 @@ Feynman.add('1-52', 'answers', {
   "page": 13,
   "why": "<p>The two directions have cosines <span class=\"fl-inline\">+1</span> and <span class=\"fl-inline\">-1</span>. A negative <span class=\"fl-inline\">A</span> suppresses the forward count and enhances the backward count. The common normalization cancels,</p><span class=\"fl-display\">\\frac{W(0)}{W(\\pi)}=\\frac{1+A}{1-A}</span><span class=\"fl-display\">=\\frac{1-0.50}{1+0.50}=\\frac13.</span><p>As a check, taking <span class=\"fl-inline\">A</span> to zero gives equal rates and a ratio of one.</p>",
   "other": {
-   "B": "<p>This reverses numerator and denominator.</p>",
+   "B": "<p>The factor <span class=\"fl-inline\">3</span> would compare the larger backward count with the smaller forward count. The question asks for the forward count divided by the backward count.</p>",
    "C": "<p>That is the parity-even value for <i>A=0</i>.</p>",
    "D": "<p>A probability ratio is nonnegative; both intensities here are positive.</p>"
   }
@@ -355,7 +355,7 @@ Feynman.add('1-52', 'answers', {
   "why": "<p>Consider a massive particle moving along <span class=\"fl-inline\">+z</span> at <span class=\"fl-inline\">v=0.60c</span> with spin pointing along <span class=\"fl-inline\">+z</span>. An observer moving along the same line at <span class=\"fl-inline\">u=0.80c</span> obtains</p><span class=\"fl-display\">v'=\\frac{v-u}{1-uv/c^2}=\\frac{-0.20c}{0.52}\\simeq-0.385c.</span><p>This collinear boost reverses momentum without rotating the spin axis. The projection onto the direction of travel changes sign. A massless particle moving at <span class=\"fl-inline\">c</span> cannot be overtaken by an inertial observer.</p>",
   "other": {
    "A": "<p>Massive particles can carry intrinsic spin.</p>",
-   "C": "<p>Three-momentum is frame dependent.</p>",
+   "C": "<p>A boost along <span class=\"fl-inline\">z</span> gives <span class=\"fl-inline\">p'_z=\\gamma_u(p_z-uE/c^2)</span>. The second term can exceed the first when the observer overtakes a massive particle.</p>",
    "D": "<p>Parity is a discrete spatial inversion and is not a proper Lorentz boost.</p>"
   }
  },
@@ -366,7 +366,7 @@ Feynman.add('1-52', 'answers', {
   "other": {
    "B": "<p>That fails for massive states and ignores their different definitions.</p>",
    "C": "<p>Chirality concerns Lorentz representation and weak coupling structure, not electric charge.</p>",
-   "D": "<p>Helicity is a spin-momentum projection.</p>"
+   "D": "<p>A position coordinate tells where a particle is. Helicity is the projection of spin on the direction of motion, <span class=\"fl-inline\">\\mathbf S\\cdot\\hat{\\mathbf p}</span>.</p>"
   }
  },
  "MCQ-38": {
@@ -435,8 +435,8 @@ Feynman.add('1-52', 'answers', {
   "why": "<p>An exact CP symmetry would require equal probabilities for a process and its fully CP-transformed counterpart. Weak decays of neutral kaons supplied evidence against exact CP symmetry, followed by tests in other systems. This limits the historical proposal to an approximation in suitable settings. It does not remove the independent requirement of energy conservation.</p>",
   "other": {
    "A": "<p>This is contradicted by measured CP-violating decays and oscillations.</p>",
-   "C": "<p>The two symmetry statements are independent.</p>",
-   "D": "<p>No such geometric conclusion follows.</p>"
+   "C": "<p>CP compares charge-conjugated, spatially reflected processes. Energy conservation instead follows from time-translation symmetry, so a rate asymmetry need not violate energy conservation.</p>",
+   "D": "<p>Charge conjugation exchanges particles with their antiparticles and parity reverses spatial directions. Both operations act within the same number of spatial dimensions.</p>"
   }
  },
  "MCQ-45": {

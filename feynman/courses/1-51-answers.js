@@ -434,9 +434,9 @@ Feynman.add('1-51', 'answers', {
   "page": 13,
   "why": "<p>For <span class=\"fl-inline\">kh\\ll1</span> expand <span class=\"fl-inline\">\\tanh(kh)</span> to first order in <span class=\"fl-inline\">kh</span>. The dispersion law becomes</p><span class=\"fl-display\">\\omega^2=gk\\tanh(kh)\\simeq ghk^2.</span><p>For positive <span class=\"fl-inline\">k</span> both <span class=\"fl-inline\">\\omega/k</span> and <span class=\"fl-inline\">d\\omega/dk</span> approach <span class=\"fl-inline\">\\sqrt{gh}</span>. The leading speed depends on depth and is independent of wavelength.</p>",
   "other": {
-   "A": "<p><i>√(g/k)</i> is the deep-water phase speed.</p>",
-   "B": "<p><i>g/k</i> is speed squared and belongs to neither requested limit as written.</p>",
-   "D": "<p><i>gh</i> is speed squared.</p>"
+   "A": "<p>When <span class=\"fl-inline\">kh\\gg1</span>, the hyperbolic tangent tends to one and <span class=\"fl-inline\">\\omega/k</span> approaches <span class=\"fl-inline\">\\sqrt{g/k}</span>. In shallow water the depth remains in the leading term.</p>",
+   "B": "<p>The quantity <span class=\"fl-inline\">g/k</span> has units <span class=\"fl-inline\">\\mathrm{m^2/s^2}</span> and is the squared phase speed for the deep-water limit.</p>",
+   "D": "<p>The product <span class=\"fl-inline\">gh</span> has units of speed squared. For example, at <span class=\"fl-inline\">h=1.00\\,\\mathrm m</span> and <span class=\"fl-inline\">g=9.81\\,\\mathrm{m/s^2}</span> the speed is about <span class=\"fl-inline\">3.13\\,\\mathrm{m/s}</span>.</p>"
   }
  },
  "MCQ-45": {

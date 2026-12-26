@@ -423,7 +423,7 @@ Feynman.add('1-52', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>For a massive particle, helicity can be frame dependent because</p>",
+   "prompt": "<p>Why can helicity depend on the inertial frame for a massive particle with spin and nonzero momentum?</p>",
    "choices": [
     "massive particles have no spin",
     "an observer can overtake the particle and reverse its momentum direction relative to spin",
