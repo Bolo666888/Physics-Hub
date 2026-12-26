@@ -107,7 +107,7 @@ Feynman.add('3-07', 'lessons', [
     "body": "<p>Two narrow packets of equal mass start with central momenta <span class=\"fl-inline\">+p_0</span> and <span class=\"fl-inline\">-p_0</span> and equal small momentum spreads. Compare their group velocities and leading spreads in velocity.</p>",
     "heading": "Self-check - A packet with opposite momentum",
     "kind": "check",
-    "answer": "<p>The group velocities are opposite because <span class=\"fl-inline\">E(p)</span> is even and <span class=\"fl-inline\">dE/dp</span> is odd. The leading velocity spread <span class=\"fl-inline\">|d^2E/dp^2|\\Delta p</span> is the same for both. Reversing the central momentum reverses propagation while retaining this source of spreading.</p>"
+    "answer": "<p>For a free relativistic particle <span class=\"fl-inline\">E(p)=\\sqrt{m^2c^4+p^2c^2}</span>. The group velocity is <span class=\"fl-inline\">dE/dp</span>, and the leading velocity spread follows from the slope of that velocity. At the two packet centers put <span class=\"fl-inline\">E_0=E(p_0)=E(-p_0)</span>.</p><span class=\"fl-display\">v_\\pm=\\pm\\frac{p_0c^2}{E_0},\\qquad \\Delta v_\\pm\\simeq\\frac{m^2c^6}{E_0^3}\\Delta p.</span><p>The first derivative of this even energy is odd and the second is even. Reversing the momentum reverses the propagation with the same leading spread. At low speeds the spread becomes <span class=\"fl-inline\">\\Delta p/m</span>.</p>"
    }
   ]
  },
@@ -286,7 +286,7 @@ Feynman.add('3-07', 'lessons', [
     "body": "<p>Two runs start in <span class=\"fl-inline\">+x</span> and use fields of opposite sign for the same time. If <span class=\"fl-inline\">|a|t=\\pi/8</span>, can a positive <span class=\"fl-inline\">x</span> test tell the runs apart? What about a positive <span class=\"fl-inline\">y</span> test?</p>",
     "heading": "Self-check - Which analyzer sees field reversal?",
     "kind": "check",
-    "answer": "<p>The positive <span class=\"fl-inline\">x</span> probability is <span class=\"fl-inline\">(1+\\cos2at)/2=(2+\\sqrt2)/4</span> for either sign. The positive <span class=\"fl-inline\">y</span> probability is <span class=\"fl-inline\">(1-\\sin2at)/2</span>, giving <span class=\"fl-inline\">(2-\\sqrt2)/4</span> for <span class=\"fl-inline\">a&gt;0</span> and <span class=\"fl-inline\">(2+\\sqrt2)/4</span> for <span class=\"fl-inline\">a&lt;0</span>. Only the sine measurement distinguishes these runs.</p>"
+    "answer": "<p>Define the signed phase rate <span class=\"fl-inline\">a=\\mu B/\\hbar</span>. In the <span class=\"fl-inline\">z</span> basis the evolving column is <span class=\"fl-inline\">(e^{iat},e^{-iat})^{\\mathsf T}/\\sqrt2</span>. The positive <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span> bras are <span class=\"fl-inline\">(1,1)/\\sqrt2</span> and <span class=\"fl-inline\">(1,-i)/\\sqrt2</span>. Squaring the projections gives</p><span class=\"fl-display\">P_{+x}=\\frac{1+\\cos(2at)}{2},\\qquad P_{+y}=\\frac{1-\\sin(2at)}{2}.</span><p>For <span class=\"fl-inline\">|a|t=\\pi/8</span> both signs give <span class=\"fl-inline\">P_{+x}=(2+\\sqrt2)/4</span>. The <span class=\"fl-inline\">+y</span> probability is <span class=\"fl-inline\">(2-\\sqrt2)/4</span> for <span class=\"fl-inline\">a&gt;0</span> and <span class=\"fl-inline\">(2+\\sqrt2)/4</span> for <span class=\"fl-inline\">a&lt;0</span>. Only the sine measurement distinguishes these two runs.</p>"
    },
    {
     "heading": "Self-check · Reading two opposed counters",
