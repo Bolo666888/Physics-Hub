@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="606" viewBox="0 0 720 606" role="img" aria-labelledby="title description">
+<title id="title">A hypothetical round trip outside the light cone</title>
+<desc id="description">In the original frame, E sends to R, three seconds of light travel away. The receiver at R immediately replies. The answer reaches the original position ten elevenths of a second before E. The dashed rays mark light paths passing through E.</desc>
+<rect x="1" y="1" width="718" height="604" rx="21" fill="#101925" stroke="#34455b" stroke-width="2"/>
+<g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle" fill="#eff5ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="360" y="42" fill="#eff5ff" font-size="28" text-anchor="middle" font-weight="650">A hypothetical faster-than-light reply</text>
+<path d="M149 512.39L149 104.14" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<path d="M149 94.54L156.2 109.54L149 106.24L141.8 109.54Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<path d="M149 311L675.07 311" fill="none" stroke="#b5c8df" stroke-width="2.4"/>
+<path d="M684.67 311L669.67 318.2L672.97 311L669.67 303.8Z" fill="#b5c8df" stroke="#b5c8df" stroke-width="1"/>
+<text x="130" y="95" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">t (s)</text>
+<text x="680" y="343" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">x/c (s)</text>
+<path d="M286 304.56L286 317.44" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="286" y="294" fill="#b5c8df" font-size="21" text-anchor="middle" font-weight="550">1</text>
+<path d="M423 304.56L423 317.44" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="423" y="294" fill="#b5c8df" font-size="21" text-anchor="middle" font-weight="550">2</text>
+<path d="M560 304.56L560 317.44" fill="none" stroke="#b5c8df" stroke-width="2"/>
+<text x="577" y="294" fill="#b5c8df" font-size="21" text-anchor="middle" font-weight="550">3</text>
+<path d="M149 174L560 174" fill="none" stroke="#40536c" stroke-width="1.9" stroke-dasharray="5 6"/>
+<path d="M560 174L560 311" fill="none" stroke="#40536c" stroke-width="1.9" stroke-dasharray="5 6"/>
+<text x="131" y="181" fill="#b5c8df" font-size="22" text-anchor="end" font-weight="550">1</text>
+<path d="M149 311L361.35 98.65" fill="none" stroke="#b5c8df" stroke-width="2.4" stroke-dasharray="9 9"/>
+<path d="M149 311L283.26 445.26" fill="none" stroke="#b5c8df" stroke-width="2.4" stroke-dasharray="9 9"/>
+<text x="321" y="102" fill="#b5c8df" font-size="21" text-anchor="end" font-weight="550">light</text>
+<path d="M296.96 502.8L612.61 108.24" fill="none" stroke="#c5acff" stroke-width="3.2"/>
+<text x="353" y="483" fill="#c5acff" font-size="24" text-anchor="start" font-weight="680">B</text>
+<path d="M149 311L560 174" fill="none" stroke="#6ee3d2" stroke-width="5"/>
+<path d="M375.05 235.65L359.11 251.08L360.25 240.58L353.04 232.87Z" fill="#6ee3d2" stroke="#6ee3d2" stroke-width="1"/>
+<path d="M560 174L149 435.55" fill="none" stroke="#ffbe78" stroke-width="5"/>
+<path d="M383.27 286.46L394.99 267.63L396.43 278.09L405.3 283.83Z" fill="#ffbe78" stroke="#ffbe78" stroke-width="1"/>
+<circle cx="149" cy="311" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="560" cy="174" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<circle cx="149" cy="435.55" r="7" fill="#eff5ff" stroke="#101925" stroke-width="2"/>
+<text x="128" y="318" fill="#6ee3d2" font-size="24" text-anchor="end" font-weight="630">E   0</text>
+<text x="131" y="443.55" fill="#ffbe78" font-size="22" text-anchor="end" font-weight="630">A  −10/11</text>
+<text x="548" y="144" fill="#eff5ff" font-size="24" text-anchor="end" font-weight="630">R = R′</text>
+<text x="351" y="217" fill="#6ee3d2" font-size="22" text-anchor="middle" font-weight="640" transform="rotate(-18.435 351 217)">outbound</text>
+<text x="310" y="373" fill="#ffbe78" font-size="22" text-anchor="middle" font-weight="640" transform="rotate(-32.47 310 373)">reply</text>
+<path d="M36 526L684 526" fill="none" stroke="#40536c" stroke-width="2"/>
+<text x="360" y="560" fill="#eff5ff" font-size="25" text-anchor="middle" font-weight="550">B moves at 0.80c. Each sender uses 3c.</text>
+<text x="360" y="589" fill="#ffbe78" font-size="23" text-anchor="middle" font-weight="550">The reply arrives before the original send.</text>
+</g>
+</svg>
