@@ -241,7 +241,7 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Balance streamwise inertia in an attached boundary layer with transverse viscous diffusion. The estimate gives <i>δ~√(ν L/V)</i>. As <i>ν→0</i>, the layer narrows but wall shear and vorticity need not vanish because gradients grow. Outside the layer, nearly irrotational potential flow can be accurate. Inside and downstream, no-slip, separation, vorticity flux, and dissipation determine drag. Removing viscosity first lowers differential order and discards a boundary condition, changing the mathematical problem.</p>",
+    "body": "<p>A parcel moving along a wall over length <span class=\"fl-inline\">L</span> at speed of order <span class=\"fl-inline\">V</span> has about <span class=\"fl-inline\">L/V</span> for momentum to diffuse across the layer. Diffusion over distance <span class=\"fl-inline\">\\delta</span> takes time of order <span class=\"fl-inline\">\\delta^2/\\nu</span>. Equating the times gives</p><span class=\"fl-display\">\\frac{\\delta^2}{\\nu}\\sim\\frac{L}{V},\\qquad \\frac{\\delta}{L}\\sim\\sqrt{\\frac{\\nu}{VL}}=\\mathrm{Re}^{-1/2}.</span><p>The same estimate follows by balancing streamwise inertia with transverse viscous diffusion in an attached laminar layer. In that balance</p><span class=\"fl-display\">\\nu\\frac{V}{\\delta^2}\\sim\\frac{V^2}{L},\\qquad |\\tau_w|\\sim\\rho\\nu\\frac{V}{\\delta}\\sim\\frac{\\rho V^2}{\\sqrt{\\mathrm{Re}}}.</span><p>At fixed <span class=\"fl-inline\">V,L,\\rho</span> the wall stress in this scaling decreases with viscosity even while the velocity gradient grows. The viscous acceleration in the layer stays comparable with inertia. This attached-layer estimate cannot determine the drag in a separated or turbulent wake.</p><p>Setting <span class=\"fl-inline\">\\nu=0</span> at the start loses the highest spatial derivative and generally leaves too few boundary conditions to impose no slip. The outer flow may be close to potential flow while the wall and wake still require viscous physics.</p>",
     "heading": "Derivation"
    },
    {
@@ -275,6 +275,17 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The layer becomes ten times thinner and its gradient increases tenfold. Since <span class=\"fl-inline\">\\eta=\\rho\\nu</span>, shear of order <span class=\"fl-inline\">\\eta U/\\delta</span> falls by a factor of ten. The acceleration scale <span class=\"fl-inline\">\\nu U/\\delta^2</span> remains of order <span class=\"fl-inline\">U/t</span>. A small coefficient can still multiply a large second derivative.</p>"
+   },
+   {
+    "heading": "Worked Example · Give the diffusion thickness a precise meaning",
+    "kind": "example",
+    "body": "<p>The suddenly moving wall problem has <span class=\"fl-inline\">u(0,t)=U</span> and <span class=\"fl-inline\">u(\\infty,t)=0</span> for <span class=\"fl-inline\">t&gt;0</span>, with the fluid initially at rest. Find the speed at twice the length scale <span class=\"fl-inline\">\\sqrt{\\nu t}</span>.</p><p><b>Solution.</b> Try <span class=\"fl-inline\">u=U f(\\xi)</span> with <span class=\"fl-inline\">\\xi=y/(2\\sqrt{\\nu t})</span>. The diffusion equation gives</p><span class=\"fl-display\">-\\frac{\\xi}{2t}f'=\\frac{1}{4t}f'',\\qquad f''+2\\xi f'=0.</span><p>Integrating once gives <span class=\"fl-inline\">f'\\propto e^{-\\xi^2}</span>. Set <span class=\"fl-inline\">f(0)=1</span> and <span class=\"fl-inline\">f(\\infty)=0</span> to obtain</p><span class=\"fl-display\">\\frac{u}{U}=\\frac{2}{\\sqrt\\pi}\\int_\\xi^\\infty e^{-s^2}\\,ds=\\operatorname{erfc}(\\xi).</span><p>At <span class=\"fl-inline\">y=2\\sqrt{\\nu t}</span> the speed is <span class=\"fl-inline\">0.1573\\,U</span>. For <span class=\"fl-inline\">\\nu=10^{-6}\\,\\mathrm{m^2/s}</span> at <span class=\"fl-inline\">t=0.10\\,\\mathrm s</span>, that point is <span class=\"fl-inline\">0.632\\,\\mathrm{mm}</span> from the wall. The layer has a smooth tail.</p>"
+   },
+   {
+    "heading": "Self-check · Can the starting impulse be finite?",
+    "kind": "check",
+    "body": "<p>Differentiate the error-function profile at the wall. What impulse per area has the wall delivered to the fluid by time <span class=\"fl-inline\">T</span>? The idealized wall starts instantaneously with <span class=\"fl-inline\">U&gt;0</span>.</p>",
+    "answer": "<p>The outward normal of the fluid at its lower wall is <span class=\"fl-inline\">-\\hat{\\mathbf y}</span>. The wall exerts positive shear on the fluid.</p><span class=\"fl-display\">-\\eta\\left.\\frac{\\partial u}{\\partial y}\\right|_{0}=\\frac{\\eta U}{\\sqrt{\\pi\\nu t}}</span><p>Integrating this stress gives <span class=\"fl-inline\">2\\eta U\\sqrt{T/(\\pi\\nu)}</span> per unit area. Although the starting stress diverges as <span class=\"fl-inline\">t^{-1/2}</span>, its integral is finite and tends to zero with <span class=\"fl-inline\">\\sqrt T</span>.</p>"
    }
   ]
  },
@@ -291,7 +302,7 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For purely azimuthal steady flow, the relevant shear is <i>τ<sub>rθ</sub>=η(dv<sub>θ</sub>/dr-v<sub>θ</sub>/r)=η r d(v<sub>θ</sub>/r)/dr</i>. Since <i>τ<sub>rθ</sub>=-2η B/r<sup>2</sup></i>, the signed torque associated with an outward-normal traction convention is <i>-4πη lB</i>; its measurable magnitude is <i>4πη l|B|</i>. Constancy of that torque gives angular velocity as a constant plus an inverse-square term and tangential speed as <i>Ar+B/r</i>. Boundary values determine <i>A,B</i>. If the inner cylinder rotates sufficiently fast, radially displaced fluid can find itself centrifugally mismatched, leading to axisymmetric Taylor vortices, then wavy vortices and turbulence.</p>",
+    "body": "<p>For a steady, axisymmetric azimuthal flow, rigid rotation must have zero shear. The combination that measures differential rotation is</p><span class=\"fl-display\">\\tau_{r\\theta}=\\eta\\left(\\frac{dv_\\theta}{dr}-\\frac{v_\\theta}{r}\\right)=\\eta r\\frac{d\\omega}{dr}.</span><p>The torque on a cylindrical cut with outward radial normal is <span class=\"fl-inline\">2\\pi l r^2\\tau_{r\\theta}</span>. Without angular acceleration or end effects this is independent of radius. Thus <span class=\"fl-inline\">r^3d\\omega/dr</span> is constant. Integrate and impose no slip.</p><span class=\"fl-display\">\\omega=A+\\frac{B}{r^2},\\qquad B=\\frac{\\Omega_a-\\Omega_b}{a^{-2}-b^{-2}},\\qquad A=\\Omega_b-\\frac B{b^2}</span><p>Hence <span class=\"fl-inline\">v_\\theta=Ar+B/r</span> and <span class=\"fl-inline\">\\tau_{r\\theta}=-2\\eta B/r^2</span>. The signed torque across the cut is <span class=\"fl-inline\">-4\\pi\\eta lB</span>. The actual inner boundary of the fluid has the opposite normal.</p><p>The specific angular momentum is <span class=\"fl-inline\">r^2\\omega=Ar^2+B</span>. Its radial distribution matters for centrifugal stability. At sufficient inner drive the laminar profile may give way to Taylor vortices, then wavy vortices and more complex flow.</p>",
     "heading": "Derivation"
    },
    {
@@ -325,6 +336,12 @@ Feynman.add('2-41', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The angular velocity difference stays fixed, so <span class=\"fl-inline\">B</span> and the viscous torque remain unchanged. The added solid-body rotation changes <span class=\"fl-inline\">A</span> and hence the radial distribution of specific angular momentum <span class=\"fl-inline\">r^2\\omega</span>. That distribution matters for centrifugal stability, so the available laminar operating range can change.</p>"
+   },
+   {
+    "heading": "Self-check · Do two rotating walls dissipate more?",
+    "kind": "check",
+    "body": "<p>Use the measured torque magnitude <span class=\"fl-inline\">1.81\\times10^{-4}\\,\\mathrm{N\\,m}</span> from the example. The inner and outer angular velocities are now <span class=\"fl-inline\">5</span> and <span class=\"fl-inline\">3\\,\\mathrm{rad/s}</span> in the same direction. Assuming laminar flow, find the power supplied by each wall to the liquid and the net heating rate.</p>",
+    "answer": "<p>The relative rate is still <span class=\"fl-inline\">2\\,\\mathrm{rad/s}</span>, so the torque magnitude is unchanged. The inner wall drives the fluid. The outer wall takes power back.</p><span class=\"fl-display\">P_a=0.905\\,\\mathrm{mW},\\qquad P_b=-0.543\\,\\mathrm{mW}</span><span class=\"fl-display\">P_{\\rm heat}=|\\mathcal T|(\\Omega_a-\\Omega_b)=0.362\\,\\mathrm{mW}</span><p>The common added rotation changes the individual powers by equal and opposite amounts. The net heating equals that with the outer wall fixed.</p>"
    }
   ]
  },
