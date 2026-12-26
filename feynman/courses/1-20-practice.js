@@ -63,60 +63,60 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-06",
    "page": 6,
-   "prompt": "<p>Total torque is independent of translated origin when</p>",
+   "prompt": "<p>Which condition is necessary and sufficient for a system’s total torque to be the same about <b>every</b> translated origin at a given instant?</p>",
    "choices": [
-    "every individual force is zero.",
-    "angular velocity is constant.",
-    "the center of mass is at the origin.",
-    "net force is zero."
+    "Every individual force is zero.",
+    "The torque vanishes about one chosen point.",
+    "The body has zero instantaneous angular velocity.",
+    "The resultant force is zero."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 6,
-   "prompt": "<p>A force couple consists of</p>",
+   "prompt": "<p>Two parallel forces have equal nonzero magnitudes. Which arrangement gives a pure couple, with zero resultant force and nonzero torque?</p>",
    "choices": [
-    "two equal and opposite parallel forces acting along distinct lines, producing zero net force and nonzero torque.",
-    "equal parallel forces in the same direction.",
-    "one force through the origin.",
-    "three mutually perpendicular forces."
+    "Opposite directions on distinct parallel lines.",
+    "The same direction on opposite sides of a midpoint.",
+    "Opposite directions on a common line.",
+    "The same direction along a common line."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 6,
-   "prompt": "<p>Spatial static equilibrium of a free rigid body requires</p>",
+   "prompt": "<p>A free rigid body is at rest in an inertial frame. Which balances must hold for it to remain in static equilibrium under steady applied loads?</p>",
    "choices": [
-    "only <i>Σ F<sub>z</sub>=0</i>.",
-    "only <i>Σ</i><b><i>τ</i></b><i>=0</i>.",
-    "<i>Σ</i><b><i>F</i></b><i>=</i><b><i>0</i></b> and <i>Σ</i><b><i>τ</i></b><i>=</i><b><i>0</i></b>.",
-    "<b><i>L</i></b><i>=</i><b><i>0</i></b>."
+    "Zero net force, with no condition on the total torque.",
+    "Zero torque about its center of mass, with no condition on net force.",
+    "Zero net force and zero total torque about one point.",
+    "Only the components of force and torque along the vertical must vanish."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-09",
    "page": 6,
-   "prompt": "<p>A force whose line of action passes through origin <i>O</i> has torque about <i>O</i></p>",
+   "prompt": "<p>A cable exerts a nonzero force along a line passing through point <span class=\"fl-inline\">O</span>. The point where it pulls is a distance <span class=\"fl-inline\">r&gt;0</span> from <span class=\"fl-inline\">O</span>. What can be inferred about the moment?</p>",
    "choices": [
-    "zero.",
-    "equal to its magnitude.",
-    "parallel to the force.",
-    "dependent only on mass."
+    "Its moment about <span class=\"fl-inline\">O</span> is zero even though the force is nonzero.",
+    "Its magnitude about <span class=\"fl-inline\">O</span> is <span class=\"fl-inline\">rF</span>.",
+    "It has a nonzero moment parallel to the cable.",
+    "Its moment is zero about every point in space."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-10",
    "page": 7,
-   "prompt": "<p>If net force is nonzero and the torque origin is shifted by <b><i>a</i></b>, the new torque is</p>",
+   "prompt": "<p>The origin moves from <span class=\"fl-inline\">O</span> to <span class=\"fl-inline\">O'=O+\\mathbf a</span> with the axes unchanged. If the resultant force is nonzero, which expression gives the torque about <span class=\"fl-inline\">O'</span> for an arbitrary shift?</p>",
    "choices": [
-    "<b><i>τ</i></b><i>+</i><b><i>F</i></b><i><sub>net</sub></i>.",
-    "<b><i>τ</i></b><i>-</i><b><i>a</i></b><i>×</i><b><i>F</i></b><i><sub>net</sub></i>.",
-    "always unchanged.",
-    "<b><i>a</i></b><i>·</i><b><i>F</i></b><i><sub>net</sub></i>."
+    "<span class=\"fl-inline\">\\boldsymbol\\tau_O+\\mathbf a\\times\\mathbf F_{\\rm net}</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau_O-\\mathbf a\\times\\mathbf F_{\\rm net}</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau_O</span> for all shifts.",
+    "<span class=\"fl-inline\">\\boldsymbol\\tau_O-\\mathbf F_{\\rm net}\\times\\mathbf a</span>"
    ],
    "section": "1"
   },

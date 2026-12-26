@@ -52,51 +52,51 @@ Feynman.add('1-20', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 4,
-  "why": "<p>The shift term <i>-</i><b><i>a</i></b><i>×</i><b><i>F</i></b><i><sub>net</sub></i> vanishes when net force is zero.</p><p><b>Reasoning checkpoint:</b> Origin change couples to resultant force.</p>",
+  "why": "<p>Move the origin by <span class=\"fl-inline\">\\mathbf a</span>. Each lever arm changes by <span class=\"fl-inline\">-\\mathbf a</span>, so</p><span class=\"fl-display\">\\boldsymbol\\tau'-\\boldsymbol\\tau=-\\mathbf a\\times\\mathbf F_{\\rm net}.</span><p>Zero resultant force makes this vanish for every shift. Conversely, if the resultant is nonzero, choose a shift perpendicular to it and the torque changes.</p>",
   "other": {
-   "A": "<p>Individual forces may be nonzero in a couple.</p>",
-   "B": "<p>Angular velocity does not control origin dependence.</p>",
-   "C": "<p>A center origin is convenient but not sufficient when net force is nonzero.</p>"
+   "A": "<p>This is sufficient but too restrictive. Two nonzero, equal and opposite forces can have an origin-independent torque.</p>",
+   "B": "<p>A single force through that point gives zero torque there but a nonzero torque about an off-axis point.</p>",
+   "C": "<p>At release the body can be stationary even with a nonzero resultant force and an origin-dependent torque.</p>"
   }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 4,
-  "why": "<p>Equal and opposite forces on distinct parallel lines cancel as a resultant force but reinforce as a free torque.</p><p><b>Reasoning checkpoint:</b> A couple changes rotation without center-of-mass acceleration.</p>",
+  "why": "<p>Apply <span class=\"fl-inline\">\\mathbf F</span> at <span class=\"fl-inline\">\\mathbf r_1</span> and <span class=\"fl-inline\">-\\mathbf F</span> at <span class=\"fl-inline\">\\mathbf r_2</span>. Their moments combine to give</p><span class=\"fl-display\">\\boldsymbol\\tau=(\\mathbf r_1-\\mathbf r_2)\\times\\mathbf F.</span><p>The magnitude is <span class=\"fl-inline\">Fd_\\perp</span>, where <span class=\"fl-inline\">d_\\perp</span> is the distance between the lines. A nonzero separation gives a torque independent of the chosen origin while the net force stays zero.</p>",
   "other": {
-   "B": "<p>Same-direction forces produce nonzero resultant.</p>",
-   "C": "<p>One force is not a couple.</p>",
-   "D": "<p>Three forces are not the defining pair.</p>"
+   "B": "<p>Their moments about the midpoint can cancel, but the two forces add to a nonzero resultant.</p>",
+   "C": "<p>The forces cancel, and the separation has no component perpendicular to them. The total torque vanishes too.</p>",
+   "D": "<p>The forces combine into a single force of twice the magnitude along that line.</p>"
   }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 5,
-  "why": "<p>All three force and all three torque components must vanish.</p><p><b>Reasoning checkpoint:</b> Spatial equilibrium supplies six scalar conditions.</p>",
+  "why": "<p>The three force components determine the acceleration of the center of mass. Three more torque components determine the change of angular momentum about that center. For a body initially at rest, require</p><span class=\"fl-display\">\\sum_i\\mathbf F_i=\\mathbf0,\\qquad\\sum_i\\boldsymbol\\tau_{O,i}=\\mathbf0.</span><p>Once force balance holds, translating <span class=\"fl-inline\">O</span> leaves the total torque unchanged.</p>",
   "other": {
-   "A": "<p>One force component is insufficient.</p>",
-   "B": "<p>Zero torque alone permits translation.</p>",
-   "D": "<p>A body can be in equilibrium while possessing constant angular momentum only if it is not at rest; static equilibrium specifically concerns rest.</p>"
+   "A": "<p>A pure couple gives zero force and can still start the body rotating.</p>",
+   "B": "<p>A force through the center can accelerate the entire body with no torque about that center.</p>",
+   "D": "<p>A horizontal force can produce translation even if the vertical balances hold. A horizontal torque can also tip the body.</p>"
   }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Position from <i>O</i> is parallel to the force line, so their cross product is zero.</p><p><b>Reasoning checkpoint:</b> Zero lever arm means zero moment about that origin.</p>",
+  "why": "<p>The lever arm drawn from <span class=\"fl-inline\">O</span> to the point of application is parallel or antiparallel to the cable. Its angle to the force has zero sine, so</p><span class=\"fl-display\">|\\boldsymbol\\tau_O|=rF\\sin\\phi=0.</span><p>Moving the application point along the same line cannot change that result.</p>",
   "other": {
-   "B": "<p>Force magnitude alone is not torque.</p>",
-   "C": "<p>A cross product is perpendicular, not parallel, when nonzero.</p>",
-   "D": "<p>Torque geometry does not require mass.</p>"
+   "B": "<p>The product <span class=\"fl-inline\">rF</span> gives the largest possible moment, attained for a perpendicular lever arm. The cable here is radial.</p>",
+   "C": "<p>A cross product is perpendicular to the force whenever it is nonzero. A force has no torque component along its own direction.</p>",
+   "D": "<p>Only points on the cable line have zero moment arm. A point off that line has a positive perpendicular distance.</p>"
   }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Substituting <b><i>r</i></b><i>'=</i><b><i>r</i></b><i>-</i><b><i>a</i></b> yields the stated shift.</p><p><b>Reasoning checkpoint:</b> Keep the cross product order and shift direction explicit.</p>",
+  "why": "<p>Replace every <span class=\"fl-inline\">\\mathbf r_i</span> by <span class=\"fl-inline\">\\mathbf r_i-\\mathbf a</span> and distribute the cross product,</p><span class=\"fl-display\">\\begin{aligned}\\boldsymbol\\tau_{O'}&amp;=\\sum_i(\\mathbf r_i-\\mathbf a)\\times\\mathbf F_i\\\\&amp;=\\boldsymbol\\tau_O-\\mathbf a\\times\\mathbf F_{\\rm net}.\\end{aligned}</span><p>For example, moving the origin in <span class=\"fl-inline\">+x</span> past a force applied at the old origin along <span class=\"fl-inline\">+y</span> creates a negative <span class=\"fl-inline\">z</span> moment.</p>",
   "other": {
-   "A": "<p>A vector force cannot simply be added to torque; dimensions differ.</p>",
-   "C": "<p>Invariance requires zero net force.</p>",
-   "D": "<p>A dot product is scalar and cannot represent torque change.</p>"
+   "A": "<p>This would describe a shift of the origin by <span class=\"fl-inline\">-\\mathbf a</span>. The new position vectors are shorter by the vector <span class=\"fl-inline\">\\mathbf a</span>.</p>",
+   "C": "<p>A particular shift parallel to the resultant changes no torque. A perpendicular shift does, so this cannot hold for arbitrary shifts.</p>",
+   "D": "<p>Swapping the order changes the sign of the correction. This is equivalent to adding <span class=\"fl-inline\">\\mathbf a\\times\\mathbf F_{\\rm net}</span>.</p>"
   }
  },
  "MCQ-11": {
