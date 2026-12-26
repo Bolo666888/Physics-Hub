@@ -82,47 +82,92 @@ Feynman.add('2-33', 'answers', {
  "MCQ-09": {
   "answer": "C",
   "page": 7,
-  "why": "<p>For fixed tangential electric directions, continuity at normal incidence gives <span class=\"fl-inline\">1+r=t</span> and <span class=\"fl-inline\">n_1(1-r)=n_2t</span>. Eliminate <span class=\"fl-inline\">t</span> to obtain <span class=\"fl-inline\">r=(n_1-n_2)/(n_1+n_2)</span>. The reflected and incident waves are in the same medium, so <span class=\"fl-inline\">R=|r|^2</span>.</p>"
+  "why": "<p>For fixed tangential electric directions, continuity at normal incidence gives <span class=\"fl-inline\">1+r=t</span> and <span class=\"fl-inline\">n_1(1-r)=n_2t</span>. Eliminate <span class=\"fl-inline\">t</span> to obtain <span class=\"fl-inline\">r=(n_1-n_2)/(n_1+n_2)</span>. The reflected and incident waves are in the same medium, so <span class=\"fl-inline\">R=|r|^2</span>.</p>",
+  "other": {
+   "A": "<p>This predicts reflection even when the media are identical and can exceed the incident power by a large factor.</p>",
+   "B": "<p>Equal indices make this ratio one. A matched boundary should give zero reflection and full transmission.</p>",
+   "D": "<p>An index difference can be negative. A reflected power fraction needs a normalized amplitude and its absolute square.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 7,
-  "why": "<p>For s polarization the tangential electric field gives <span class=\"fl-inline\">1+r_s=t_s</span>. The tangential magnetic components contribute the normal direction cosines. With <span class=\"fl-inline\">Y_j=n_j\\cos\\theta_j</span> their equality gives <span class=\"fl-inline\">Y_1(1-r_s)=Y_2t_s</span>. Eliminate <span class=\"fl-inline\">t_s</span> to find</p><span class=\"fl-display\">r_s=\\frac{n_1\\cos\\theta_i-n_2\\cos\\theta_t}{n_1\\cos\\theta_i+n_2\\cos\\theta_t}.</span>"
+  "why": "<p>For s polarization the tangential electric field gives <span class=\"fl-inline\">1+r_s=t_s</span>. The tangential magnetic components contribute the normal direction cosines. With <span class=\"fl-inline\">Y_j=n_j\\cos\\theta_j</span> their equality gives <span class=\"fl-inline\">Y_1(1-r_s)=Y_2t_s</span>. Eliminate <span class=\"fl-inline\">t_s</span> to find</p><span class=\"fl-display\">r_s=\\frac{n_1\\cos\\theta_i-n_2\\cos\\theta_t}{n_1\\cos\\theta_i+n_2\\cos\\theta_t}.</span>",
+  "other": {
+   "B": "<p>This expression diverges for equal indices, when there should be no reflected wave. It also omits the incidence angle.</p>",
+   "C": "<p>Snell's law gives this ratio as <span class=\"fl-inline\">n_2/n_1</span> at oblique incidence. It is generally nonzero even with perfectly matched media.</p>",
+   "D": "<p>The product is nonzero at equal indices and carries no information about the direction of the magnetic field at the surface.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 8,
-  "why": "<p>With <span class=\"fl-inline\">\\mathbf e_p=\\mathbf e_s\\times\\hat{\\mathbf k}</span>, the reflected tangential electric direction has the opposite sign. Boundary matching gives <span class=\"fl-inline\">(1-r_p)\\cos\\theta_i=t_p\\cos\\theta_t</span> and <span class=\"fl-inline\">n_1(1+r_p)=n_2t_p</span>. Eliminating <span class=\"fl-inline\">t_p</span> yields</p><span class=\"fl-display\">r_p=\\frac{n_2\\cos\\theta_i-n_1\\cos\\theta_t}{n_2\\cos\\theta_i+n_1\\cos\\theta_t}.</span>"
+  "why": "<p>With <span class=\"fl-inline\">\\mathbf e_p=\\mathbf e_s\\times\\hat{\\mathbf k}</span>, the reflected tangential electric direction has the opposite sign. Boundary matching gives <span class=\"fl-inline\">(1-r_p)\\cos\\theta_i=t_p\\cos\\theta_t</span> and <span class=\"fl-inline\">n_1(1+r_p)=n_2t_p</span>. Eliminating <span class=\"fl-inline\">t_p</span> yields</p><span class=\"fl-display\">r_p=\\frac{n_2\\cos\\theta_i-n_1\\cos\\theta_t}{n_2\\cos\\theta_i+n_1\\cos\\theta_t}.</span>",
+  "other": {
+   "A": "<p>These are the s-polarized admittance factors. For p polarization the electric field itself must be projected onto the tangent.</p>",
+   "C": "<p>The difference vanishes by Snell's law for every transmitted ray. Only particular incidence conditions give zero p reflection at an unmatched interface.</p>",
+   "D": "<p>At a matched boundary there is no reflection. Even for two different ordinary dielectrics the p reflection can vanish at the Brewster angle.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 8,
-  "why": "<p>For a propagating wave in a nonmagnetic transparent medium, the mean normal flux is proportional to <span class=\"fl-inline\">n|E|^2\\cos\\theta</span>. The amplitude coefficient compares electric magnitudes alone. Both the medium and the projection onto the interface normal can change at transmission.</p>"
+  "why": "<p>For a propagating wave in a nonmagnetic transparent medium, the mean normal flux is proportional to <span class=\"fl-inline\">n|E|^2\\cos\\theta</span>. The amplitude coefficient compares electric magnitudes alone. Both the medium and the projection onto the interface normal can change at transmission.</p>",
+  "other": {
+   "A": "<p>For fixed intensity, increasing obliquity reduces the normal power per area. The projection factor depends on the angle.</p>",
+   "C": "<p>A stationary linear interface preserves frequency. The energy flux can still change with the ratio of magnetic to electric amplitude.</p>",
+   "D": "<p>A reflected wave carries a magnetic field and transports energy back into the incident medium. Transmission depends on both transmitted fields as well.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "A",
   "page": 9,
-  "why": "<p>In a steady state there is no net accumulation of energy at a lossless boundary. Equating the incoming normal power with the sum of outgoing normal powers and dividing by the incident value gives <span class=\"fl-inline\">R_q+T_q=1</span> separately for each polarization <span class=\"fl-inline\">q</span>.</p>"
+  "why": "<p>In a steady state there is no net accumulation of energy at a lossless boundary. Equating the incoming normal power with the sum of outgoing normal powers and dividing by the incident value gives <span class=\"fl-inline\">R_q+T_q=1</span> separately for each polarization <span class=\"fl-inline\">q</span>.</p>",
+  "other": {
+   "B": "<p>Both outgoing fractions are defined as positive. With zero reflection, subtraction would imply negative transmission.</p>",
+   "C": "<p>Equal reflected and transmitted powers are a special case. In matched media the entire incident power crosses the boundary.</p>",
+   "D": "<p>Vanishing total outgoing power would require loss or accumulation of all incoming energy. Neither occurs in steady lossless transmission.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 9,
-  "why": "<p>A negative real coefficient has argument <span class=\"fl-inline\">\\pi</span> modulo <span class=\"fl-inline\">2\\pi</span>. In the stated amplitude basis the reflected field oscillates with opposite sign. The reflected power involves its absolute square, so a negative amplitude still gives positive reflectance.</p>"
+  "why": "<p>A negative real coefficient has argument <span class=\"fl-inline\">\\pi</span> modulo <span class=\"fl-inline\">2\\pi</span>. In the stated amplitude basis the reflected field oscillates with opposite sign. The reflected power involves its absolute square, so a negative amplitude still gives positive reflectance.</p>",
+  "other": {
+   "A": "<p>A power fraction uses the modulus squared. For example a coefficient of <span class=\"fl-inline\">-0.2</span> gives a reflected fraction of <span class=\"fl-inline\">0.04</span>.</p>",
+   "B": "<p>The ray direction and geometry determine where the reflected energy goes. The sign of a field component specifies phase.</p>",
+   "D": "<p>The ordinary dielectric boundary conditions themselves give a negative tangential reflection coefficient for normal incidence from air into glass.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "C",
   "page": 10,
-  "why": "<p>The p numerator vanishes for <span class=\"fl-inline\">n_2\\cos\\theta_i=n_1\\cos\\theta_t</span>. Together with Snell's law and distinct indices this yields <span class=\"fl-inline\">\\theta_i+\\theta_t=90^\\circ</span>. Replace <span class=\"fl-inline\">\\sin\\theta_t</span> with <span class=\"fl-inline\">\\cos\\theta_i</span> in Snell's law to find <span class=\"fl-inline\">\\tan\\theta_B=n_2/n_1</span>.</p>"
+  "why": "<p>The p numerator vanishes for <span class=\"fl-inline\">n_2\\cos\\theta_i=n_1\\cos\\theta_t</span>. Together with Snell's law and distinct indices this yields <span class=\"fl-inline\">\\theta_i+\\theta_t=90^\\circ</span>. Replace <span class=\"fl-inline\">\\sin\\theta_t</span> with <span class=\"fl-inline\">\\cos\\theta_i</span> in Snell's law to find <span class=\"fl-inline\">\\tan\\theta_B=n_2/n_1</span>.</p>",
+  "other": {
+   "A": "<p>A critical-angle condition uses a sine and the smaller-to-larger index ratio. The p zero instead follows by making the reflected and transmitted rays perpendicular.</p>",
+   "B": "<p>At normal incidence distinct indices give an impedance mismatch. Neither polarization then has zero reflection at a bare nonmagnetic interface.</p>",
+   "D": "<p>From a lower to a higher index there is no critical angle, yet there is a Brewster angle.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 10,
-  "why": "<p>At a sharp step, the forward wave on one side usually cannot satisfy both field boundary conditions by itself. A smooth transition spreads small reflections over many positions with different phases. If the impedance varies slowly on a wavelength scale and there is no turning point, the backward contributions can largely cancel.</p>"
+  "why": "<p>At a sharp step, the forward wave on one side usually cannot satisfy both field boundary conditions by itself. A smooth transition spreads small reflections over many positions with different phases. If the impedance varies slowly on a wavelength scale and there is no turning point, the backward contributions can largely cancel.</p>",
+  "other": {
+   "A": "<p>A stratified index can conserve the tangential wave number at every depth. The ray direction changes continuously with the local index.</p>",
+   "B": "<p>A stationary graded material preserves the incident frequency throughout the transition. Its local wavelength can vary.</p>",
+   "C": "<p>The reduction comes from smooth field matching. No singular concentration of charge is required.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "D",
   "page": 11,
-  "why": "<p>With a fixed tangential electric direction, a normal-incidence boundary still requires <span class=\"fl-inline\">1+r=t</span> and <span class=\"fl-inline\">n_1(1-r)=\\widetilde n_2t</span>. Elimination gives <span class=\"fl-inline\">r=(n_1-\\widetilde n_2)/(n_1+\\widetilde n_2)</span>. Its phase can be neither zero nor <span class=\"fl-inline\">\\pi</span> in a metal.</p>"
+  "why": "<p>With a fixed tangential electric direction, a normal-incidence boundary still requires <span class=\"fl-inline\">1+r=t</span> and <span class=\"fl-inline\">n_1(1-r)=\\widetilde n_2t</span>. Elimination gives <span class=\"fl-inline\">r=(n_1-\\widetilde n_2)/(n_1+\\widetilde n_2)</span>. Its phase can be neither zero nor <span class=\"fl-inline\">\\pi</span> in a metal.</p>",
+  "other": {
+   "A": "<p>A matched pair of real indices should produce zero reflection. The sum alone gives a finite result even in that limit.</p>",
+   "B": "<p>The ratio becomes large for a highly conducting metal. A passive metal cannot reflect more power than it receives at normal incidence.</p>",
+   "C": "<p>A complex index generally presents an impedance mismatch with a lossless incident medium. Part of the incident wave can return even when the rest is absorbed.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "B",

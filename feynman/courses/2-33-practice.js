@@ -99,35 +99,35 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What is normal-incidence reflectance between real nonmagnetic indexes?</p>",
+   "prompt": "<p>Light is normally incident from index <span class=\"fl-inline\">n_1</span> onto a bare interface with index <span class=\"fl-inline\">n_2</span>. For transparent nonmagnetic media with positive real indices, what is the power reflectance?</p>",
    "choices": [
-    "<i>(n<sub>1</sub>+n<sub>2</sub>)<sup>2</sup></i>.",
-    "<i>(n<sub>1</sub>/n<sub>2</sub>)<sup>2</sup></i>.",
-    "<i>[(n<sub>1</sub>-n<sub>2</sub>)/(n<sub>1</sub>+n<sub>2</sub>)]<sup>2</sup></i>.",
-    "<i>n<sub>1</sub>-n<sub>2</sub></i> without squaring."
+    "<span class=\"fl-inline\">(n_1+n_2)^2</span>",
+    "<span class=\"fl-inline\">(n_1/n_2)^2</span>",
+    "<span class=\"fl-inline\">\\left[(n_1-n_2)/(n_1+n_2)\\right]^2</span>",
+    "<span class=\"fl-inline\">n_1-n_2</span> without squaring."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>What is <i>r<sub>s</sub></i> for lossless nonmagnetic media?</p>",
+   "prompt": "<p>Light enters a bare interface from index <span class=\"fl-inline\">n_1</span> toward <span class=\"fl-inline\">n_2</span> in lossless nonmagnetic media. For propagating rays at angles <span class=\"fl-inline\">\\theta_i,\\theta_t</span> to the normal, what is <span class=\"fl-inline\">r_s=E_{r,s}/E_{i,s}</span> with the same s direction for both rays?</p>",
    "choices": [
-    "<i>(n<sub>1</sub>cosθ<sub>i</sub>-n<sub>2</sub>cosθ<sub>t</sub>)/(n<sub>1</sub>cosθ<sub>i</sub>+n<sub>2</sub>cosθ<sub>t</sub>)</i>.",
-    "<i>(n<sub>1</sub>+n<sub>2</sub>)/(n<sub>1</sub>-n<sub>2</sub>)</i>.",
-    "<i>sinθ<sub>i</sub>/sinθ<sub>t</sub></i>.",
-    "<i>n<sub>1</sub>n<sub>2</sub></i> only."
+    "<span class=\"fl-inline\">\\dfrac{n_1\\cos\\theta_i-n_2\\cos\\theta_t}{n_1\\cos\\theta_i+n_2\\cos\\theta_t}</span>",
+    "<span class=\"fl-inline\">\\dfrac{n_1+n_2}{n_1-n_2}</span>",
+    "<span class=\"fl-inline\">\\sin\\theta_i/\\sin\\theta_t</span>",
+    "<span class=\"fl-inline\">n_1n_2</span> only."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>For lossless nonmagnetic media, use the same <span class=\"fl-inline\">\\mathbf e_s</span> for all rays and <span class=\"fl-inline\">\\mathbf e_p=\\mathbf e_s\\times\\hat{\\mathbf k}</span> on each ray. What is the p-polarized reflection amplitude?</p>",
+   "prompt": "<p>For propagating rays across a bare lossless nonmagnetic interface, let <span class=\"fl-inline\">n_1,\\theta_i</span> describe the incident wave and <span class=\"fl-inline\">n_2,\\theta_t</span> the transmitted wave, with angles from the normal. Use the same <span class=\"fl-inline\">\\mathbf e_s</span> and define <span class=\"fl-inline\">\\mathbf e_p=\\mathbf e_s\\times\\hat{\\mathbf k}</span> on each ray. What is <span class=\"fl-inline\">r_p</span> in these bases?</p>",
    "choices": [
-    "<i>(n<sub>1</sub>cosθ<sub>i</sub>-n<sub>2</sub>cosθ<sub>t</sub>)/(n<sub>1</sub>cosθ<sub>i</sub>+n<sub>2</sub>cosθ<sub>t</sub>)</i>.",
-    "<i>(n<sub>2</sub>cosθ<sub>i</sub>-n<sub>1</sub>cosθ<sub>t</sub>)/(n<sub>2</sub>cosθ<sub>i</sub>+n<sub>1</sub>cosθ<sub>t</sub>)</i>.",
-    "<i>n<sub>1</sub>sinθ<sub>i</sub>-n<sub>2</sub>sinθ<sub>t</sub></i>.",
+    "<span class=\"fl-inline\">\\dfrac{n_1\\cos\\theta_i-n_2\\cos\\theta_t}{n_1\\cos\\theta_i+n_2\\cos\\theta_t}</span>",
+    "<span class=\"fl-inline\">\\dfrac{n_2\\cos\\theta_i-n_1\\cos\\theta_t}{n_2\\cos\\theta_i+n_1\\cos\\theta_t}</span>",
+    "<span class=\"fl-inline\">n_1\\sin\\theta_i-n_2\\sin\\theta_t</span>",
     "It equals one at every angle."
    ],
    "section": "4"
@@ -137,7 +137,7 @@ Feynman.add('2-33', 'practice', {
    "page": 6,
    "prompt": "<p>Why is the transmitted normal power fraction generally different from the squared electric-field amplitude ratio <span class=\"fl-inline\">|t|^2</span>?</p>",
    "choices": [
-    "Intensity can be negative.",
+    "Projection onto the surface normal increases the power of a more oblique ray.",
     "Normal Poynting flux includes medium admittance and propagation-angle factors.",
     "Frequency always doubles.",
     "Reflection has no magnetic field."
@@ -147,12 +147,12 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What energy check applies to one lossless interface?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">R_q,T_q</span> be the nonnegative reflected and transmitted normal power fractions for polarization <span class=\"fl-inline\">q</span>. What energy check applies at a single lossless interface?</p>",
    "choices": [
-    "<i>R<sub>q</sub>+T<sub>q</sub>=1</i>.",
-    "<i>R<sub>q</sub>-T<sub>q</sub>=1</i>.",
-    "<i>R<sub>q</sub>=T<sub>q</sub></i> always.",
-    "<i>R<sub>q</sub>+T<sub>q</sub>=0</i>."
+    "<span class=\"fl-inline\">R_q+T_q=1</span>",
+    "<span class=\"fl-inline\">R_q-T_q=1</span>",
+    "<span class=\"fl-inline\">R_q=T_q</span> always.",
+    "<span class=\"fl-inline\">R_q+T_q=0</span>"
    ],
    "section": "4"
   },
@@ -171,11 +171,11 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>At which angle does p-polarized reflection vanish for a bare interface between two distinct transparent, nonmagnetic media?</p>",
+   "prompt": "<p>A wave travels from index <span class=\"fl-inline\">n_1</span> toward <span class=\"fl-inline\">n_2</span> at a bare interface between distinct transparent, nonmagnetic media of positive index. At which angle from the normal does p-polarized reflection vanish?</p>",
    "choices": [
-    "<i>sinθ<sub>B</sub>=n<sub>1</sub>/n<sub>2</sub></i> for every direction.",
-    "<i>θ<sub>B</sub>=0</i> always.",
-    "<i>tanθ<sub>B</sub>=n<sub>2</sub>/n<sub>1</sub></i>.",
+    "<span class=\"fl-inline\">\\sin\\theta_B=n_1/n_2</span> for every direction.",
+    "<span class=\"fl-inline\">\\theta_B=0</span> always.",
+    "<span class=\"fl-inline\">\\tan\\theta_B=n_2/n_1</span>",
     "At the s-polarization critical angle only."
    ],
    "section": "4"
@@ -195,12 +195,12 @@ Feynman.add('2-33', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>At normal incidence from a transparent medium of real index <span class=\"fl-inline\">n_1</span> into a nonmagnetic metal of index <span class=\"fl-inline\">\\widetilde n_2</span>, what is the electric reflection amplitude in one fixed tangential direction?</p>",
+   "prompt": "<p>At normal incidence from a transparent nonmagnetic medium of real index <span class=\"fl-inline\">n_1</span> into a nonmagnetic metal of complex index <span class=\"fl-inline\">\\widetilde n_2</span>, what is the electric reflection amplitude in one fixed tangential direction?</p>",
    "choices": [
-    "<i>r=n<sub>1</sub>+ñ<sub>2</sub></i>.",
-    "<i>r=ñ<sub>2</sub>/n<sub>1</sub></i> always.",
-    "<i>r=0</i> for every metal.",
-    "<i>r=(n<sub>1</sub>-ñ<sub>2</sub>)/(n<sub>1</sub>+ñ<sub>2</sub>)</i>."
+    "<span class=\"fl-inline\">r=n_1+\\widetilde n_2</span>",
+    "<span class=\"fl-inline\">r=\\widetilde n_2/n_1</span> always.",
+    "<span class=\"fl-inline\">r=0</span> for every metal.",
+    "<span class=\"fl-inline\">r=\\dfrac{n_1-\\widetilde n_2}{n_1+\\widetilde n_2}</span>"
    ],
    "section": "5"
   },
