@@ -59,7 +59,7 @@ Feynman.add('1-20', 'lessons', [
     "heading": "Self-check · Representing the load by one force",
     "kind": "check",
     "body": "<p>Change the torque about <span class=\"fl-inline\">O</span> to <span class=\"fl-inline\">(0,-20,0)\\,\\mathrm{N\\,m}</span> without changing the net force. Can a single force now reproduce the given force and torque? Where would its line of action be?</p>",
-    "answer": "<p>Yes. A <span class=\"fl-inline\">10\\,\\mathrm N</span> force parallel to <span class=\"fl-inline\">+z</span> through <span class=\"fl-inline\">(2,0,0)\\,\\mathrm m</span> gives <span class=\"fl-inline\">(2,0,0)\\times(0,0,10)=(0,-20,0)</span> in newton meters. Every point on the line <span class=\"fl-inline\">x=2\\,\\mathrm m</span>, <span class=\"fl-inline\">y=0</span> gives the same moment.</p>"
+    "answer": "<p>Yes. With force <span class=\"fl-inline\">(0,0,10)\\,\\mathrm N</span> a point <span class=\"fl-inline\">(x,y,z)</span> on the line of action must have moment <span class=\"fl-inline\">\\mathbf r\\times\\mathbf F=(0,-20,0)\\,\\mathrm{N\\,m}</span>. For coordinates in metres, the component equations are</p><span class=\"fl-display\">(10y,-10x,0)=(0,-20,0).</span><p>They give <span class=\"fl-inline\">y=0</span> and <span class=\"fl-inline\">x=2</span>. The coordinate <span class=\"fl-inline\">z</span> drops out. Every point on the line through <span class=\"fl-inline\">(2,0,0)\\,\\mathrm m</span> parallel to the force gives the same moment.</p>"
    }
   ]
  },

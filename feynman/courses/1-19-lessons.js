@@ -65,7 +65,7 @@ Feynman.add('1-19', 'lessons', [
     "heading": "Self-check - Reversing the radial motion",
     "kind": "check",
     "body": "<p>At the same radius, both masses now slide inward with speed <span class=\"fl-inline\">u</span>. What changes in the net Coriolis force, the torque from the guides and the inertial angular momentum?</p>",
-    "answer": "<p>Reversing both velocities still gives zero total Coriolis force. The guides now apply torque <span class=\"fl-inline\">-4m\\Omega ru</span> about <span class=\"fl-inline\">z</span>. At this instant <span class=\"fl-inline\">L_z=2mr^2\\Omega</span> is unchanged from the outward case at the same radius, but <span class=\"fl-inline\">dL_z/dt</span> has changed sign.</p>"
+    "answer": "<p>The inward velocities reverse both Coriolis forces, so their sum is still zero. Their torques add, and the guides supply the opposite torque. In the inertial frame <span class=\"fl-inline\">L_z=2mr^2\\Omega</span> has the same instantaneous value as before. Differentiate at constant <span class=\"fl-inline\">\\Omega</span> using <span class=\"fl-inline\">\\dot r=-u</span>,</p><span class=\"fl-display\">\\tau_{{\\rm guides},z}=\\frac{dL_z}{dt}=4m\\Omega r\\dot r=-4m\\Omega ru.</span><p>The reversal changes the sign of the rate of change of angular momentum even though the present radius is unchanged.</p>"
    }
   ]
  },
