@@ -97,6 +97,10 @@ function inspect(value, where) {
     where + ' unrendered approximation, digit separator or tuple');
   assert.doesNotMatch(prose, /[_^]/, where + ' unrendered index or power');
   assert.doesNotMatch(prose, /\b(?:a\s*bla|n\s+abla)\s*[·×]/i, where + ' broken nabla operator');
+  // A dropped backslash can turn i \ne j into "ine j", even across tags.
+  // Keep ordinary words and legitimate subscripts such as n_e out of the test.
+  assert.doesNotMatch(prose, /\b(?![Oo]ne\b)[a-zA-Z]ne(?=\s+[a-zA-Z]\b|[-+]?\d)|[)'′]ne(?=[-+]?\d|[A-Z]\b)|\bhnu\b/,
+    where + ' unrendered inequality or photon frequency');
   // Page breaks in the source can cut a matrix product, a sentence or
   // a scoring list in two even when every HTML tag is balanced.
   assert.doesNotMatch(value, /†<\/sup>(?:<\/i>)?<\/p><p>|<\/p><p>(?:[.,;]|[a-z]{2,}\s)/,
@@ -156,6 +160,20 @@ function inspect(value, where) {
   }
   assert.equal(found, (value.match(/class="fl-(display|inline)"/g) || []).length, where);
   expressions += found;
+}
+
+// A numerical option may occur twice in different notation, e.g. 3600 J
+// and 3.6 × 10^3 J. Compare simple quantities with identical units. Leave
+// compound expressions, vectors and prose to the other checks.
+function quantityKey(markup) {
+  const s = markup.replaceAll('<sup>', '^').replace(/<[^>]*>/g, '')
+    .replaceAll('−', '-').replaceAll('\\times', '×').replace(/\\[, ]/g, ' ')
+    .replace(/\\mathrm(?:\{([a-zA-Z]+)\}|\s+([a-zA-Z]+))/g, '$1$2').trim();
+  const match = /^([+-]?\d+(?:\.\d+)?)(?:\s*×\s*10\^\{?([+-]?\d+)\}?)?\s*([a-zA-Z]*)\.?$/.exec(s);
+  if (!match) return;
+  const [, coefficient, exponent = '0', unit] = match;
+  const value = Number(coefficient + 'e' + exponent);
+  if (Number.isFinite(value)) return value + ' ' + unit;
 }
 
 for (const [index, chapters] of [52, 42, 21].entries()) {
@@ -246,6 +264,8 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         const choices = q.choices.map(s => s.replace(/<[^>]*>/g, '').trim());
         assert(choices.every(Boolean), id);
         assert.equal(new Set(choices).size, 4, id + ' duplicate choice');
+        const quantities = q.choices.map(quantityKey).filter(k => k !== undefined);
+        assert.equal(new Set(quantities).size, quantities.length, id + ' duplicate numerical quantity');
         assert.match(solution.answer, /^[ABCD]$/, id);
         assert(solution.other, id + ' missing wrong-choice feedback');
         const wrong = [...'ABCD'].filter(letter => letter !== solution.answer);
