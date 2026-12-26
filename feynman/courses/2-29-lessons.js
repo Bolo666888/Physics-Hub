@@ -125,15 +125,15 @@ Feynman.add('2-29', 'lessons', [
     "body": "<p>How can an axially symmetric electric field focus charged particles even though the main field accelerates them along the axis?</p>"
    },
    {
-    "body": "<p>Near an axis with cylindrical symmetry and no local charge, ∇ <i>·</i> <b><i>E</i></b> <i>=0</i>. If axial field <i>E<sub>z</sub></i> changes with <i>z</i>, a small radial component must appear. In the paraxial approximation, <i>E<sub>r</sub>≈-(r/2) dE<sub>z</sub>/dz</i>. A particle crosses entrance and exit fringe fields while its axial speed changes.</p><span class=\"fl-display\">E_r\\simeq-\\frac r2\\frac{dE_z}{dz},\\quad\\Delta p_r=q\\int E_r\\,dt</span>",
+    "body": "<p>Near the axis of a rotationally symmetric electrostatic lens, the axial field is <span class=\"fl-inline\">E_z(z)</span> to leading order. The radial component vanishes on the axis by symmetry. In a charge-free gap, a change of <span class=\"fl-inline\">E_z</span> along the beam requires a radial field.</p><span class=\"fl-display\">E_r\\simeq-\\frac r2\\frac{dE_z}{dz},\\quad\\Delta p_r=q\\int E_r\\,dt</span><p>Here <span class=\"fl-inline\">r</span> is the distance from the axis and the impulse is a signed radial momentum change for a ray with no azimuthal motion. The approximation keeps only the leading term in <span class=\"fl-inline\">r</span>.</p>",
     "heading": "Building the model"
    },
    {
-    "body": "<p>Expand the radial field near the axis as <i>E<sub>r</sub>=Cr</i>. Cylindrical divergence gives <i>2C+∂ E<sub>z</sub>/∂ z=0</i>, producing the radial relation. At the entrance and exit, radial impulses have opposite signs in space, but their time weights differ because the particle speed differs. The impulses therefore need not cancel. With suitable electrode potentials their net effect bends paraxial trajectories toward the axis.</p>",
+    "body": "<p>Write <span class=\"fl-inline\">E_r=C(z)r</span> near the axis and substitute into the source-free divergence equation in cylindrical coordinates.</p><span class=\"fl-display\">0=\\frac1r\\partial_r(rE_r)+\\partial_z E_z\\simeq2C(z)+\\frac{dE_z}{dz}</span><p>The two transverse directions give the factor of two. Solving gives <span class=\"fl-inline\">E_r\\simeq-(r/2)E_z'</span>. For a paraxial ray moving forward, <span class=\"fl-inline\">dt=dz/v_z</span>. Thus</p><span class=\"fl-display\">\\Delta p_r\\simeq-\\frac q2\\int\\frac{r(z)}{v_z(z)}\\frac{dE_z}{dz}\\,dz.</span><p>Even if the entrance and exit changes of <span class=\"fl-inline\">E_z</span> have equal and opposite magnitudes, the weighting <span class=\"fl-inline\">r/v_z</span> can differ at the two edges. A slow crossing gives a greater impulse at a given displacement. The ray can also change its radius between edges.</p>",
     "heading": "Derivation"
    },
    {
-    "body": "<p>Focusing comes from fringe geometry and changing transit speed, not from a uniform axial field. Electrostatic lenses conserve total energy only when source and detector potentials are the same; within the lens, kinetic and potential energy exchange.</p>",
+    "body": "<p>For a particle acted on only by a static electric field, the total energy <span class=\"fl-inline\">K+q\\phi</span> is conserved throughout the lens. Equal endpoint potentials are needed for equal endpoint <b>kinetic</b> energies, assuming nonzero charge.</p><span class=\"fl-display\">K_{\\rm out}-K_{\\rm in}=q(\\phi_{\\rm in}-\\phi_{\\rm out})</span><p>A lens with equal entry and exit potentials can still bend the ray. The kinetic energy changes inside the device, and the radial impulses can change the final direction even when the final speed matches the initial one.</p>",
     "heading": "Physical interpretation"
    },
    {
@@ -163,6 +163,17 @@ Feynman.add('2-29', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>On the axis <span class=\"fl-inline\">r=0</span> forces the radial kick to vanish by rotational symmetry. Doubling a small off-axis displacement doubles the kick when the axial speeds are unchanged. This linear dependence is the basis of the paraxial lens model and need not hold for wide rays.</p>"
+   },
+   {
+    "heading": "Worked Example · Focusing with equal entry and exit potentials",
+    "kind": "example",
+    "body": "<p>An initially parallel nonrelativistic beam passes through a weak, axisymmetric lens. Let the on-axis kinetic energy <span class=\"fl-inline\">K(z)&gt;0</span> have the same value and zero slope at both ends. Can a smooth energy variation focus the beam without changing its final energy?</p><p><b>Solution.</b> In the paraxial approximation <span class=\"fl-inline\">K\\simeq mv_z^2/2</span> and <span class=\"fl-inline\">K'=qE_z</span>, where primes denote <span class=\"fl-inline\">z</span> derivatives. For a meridional ray of transverse coordinate <span class=\"fl-inline\">r</span>, use <span class=\"fl-inline\">\\ddot r=v_z^2r''+\\dot v_z r'</span> in <span class=\"fl-inline\">m\\ddot r\\simeq-q rE_z'/2</span>. Since <span class=\"fl-inline\">m\\dot v_z=K'</span>, this gives</p><span class=\"fl-display\">r''+\\frac{K'}{2K}r'+\\frac{K''}{4K}r=0.</span><p>To remove the first derivative, put <span class=\"fl-inline\">u=(K/K_{\\rm in})^{1/4}r</span>. Differentiating twice cancels the <span class=\"fl-inline\">K''</span> terms.</p><span class=\"fl-display\">u''+\\frac{3}{16}\\left(\\frac{K'}K\\right)^2u=0</span><p>At both ends <span class=\"fl-inline\">u=r</span> and <span class=\"fl-inline\">u'=r'</span>. For a thin, weak lens <span class=\"fl-inline\">u</span> changes little while crossing. Integrating gives <span class=\"fl-inline\">\\Delta r'\\simeq-r_{\\rm in}/f</span> with</p><span class=\"fl-display\">\\frac1f\\simeq\\frac{3}{16}\\int\\left(\\frac{K'}K\\right)^2dz.</span><p>The integral is positive for a nonconstant profile. The ray turns toward the axis even though its outgoing kinetic energy is unchanged. This approximation requires forward motion and fails near a turning point.</p>"
+   },
+   {
+    "heading": "Self-check · Reverse the order of acceleration and deceleration",
+    "kind": "check",
+    "body": "<p>Compare two weak lenses whose kinetic energies on <span class=\"fl-inline\">0&lt;z&lt;D</span> are <span class=\"fl-inline\">K_\\pm=K_0\\exp[\\pm\\eta\\sin^2(\\pi z/D)]</span>, with small <span class=\"fl-inline\">\\eta&gt;0</span>. Which gives stronger focusing in the thin-lens estimate?</p>",
+    "answer": "<p>The logarithmic derivatives have opposite signs.</p><span class=\"fl-display\">\\frac{K_\\pm'}{K_\\pm}=\\pm\\frac{\\eta\\pi}{D}\\sin(2\\pi z/D)</span><p>Their squares are identical. Since the average of the sine squared over the interval is <span class=\"fl-inline\">1/2</span>, both give</p><span class=\"fl-display\">\\frac1f\\simeq\\frac{3\\eta^2\\pi^2}{32D}.</span><p>Changing the order of the energy changes reverses the local axial field but leaves this leading focusing strength unchanged.</p>"
    }
   ]
  },
