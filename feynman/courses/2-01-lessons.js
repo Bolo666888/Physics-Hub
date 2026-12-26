@@ -231,6 +231,12 @@ Feynman.add('2-01', 'lessons', [
     "body": "<p>The equations are not four unrelated recipes. Their orientations and time derivatives make them mutually consistent, and their local versions imply charge conservation and electromagnetic waves. Also, a vanishing closed magnetic flux does not mean magnetic fields vanish; it means as much magnetic flux enters a closed surface as leaves it.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · A loop outside the growing field",
+    "kind": "check",
+    "body": "<p>A magnetic field points out of the page and increases at <span class=\"fl-inline\">0.50\\,\\mathrm{T/s}</span> inside a circular region of radius <span class=\"fl-inline\">a=0.10\\,\\mathrm m</span>. Model it as zero outside. A concentric stationary circular path has radius <span class=\"fl-inline\">r=0.20\\,\\mathrm m</span>. Is the electric circulation zero because the magnetic field vanishes on the path? Find the mean tangential electric field, counting counterclockwise as positive.</p>",
+    "answer": "<p>Faraday's law uses the magnetic flux through the area bounded by the path. Only the inner disk contributes, giving</p><span class=\"fl-display\">\\oint \\mathbf E\\cdot d\\boldsymbol\\ell=-\\pi a^2\\dot B.</span><p>The mean tangential field around the larger circle is the circulation divided by its circumference.</p><span class=\"fl-display\">\\overline{E_t}=-\\frac{a^2}{2r}\\dot B=-0.0125\\,\\mathrm{V/m}.</span><p>The circulation is clockwise. Any still larger concentric circle encloses the same changing flux, so its mean tangential field decreases as <span class=\"fl-inline\">1/r</span>. The result does not require a conducting wire.</p>"
    }
   ]
  },
@@ -284,6 +290,17 @@ Feynman.add('2-01', 'lessons', [
     "body": "<p>Saying that fields are physical does not mean field lines are little ropes. Conversely, calling the field a mathematical function does not make it arbitrary: its values are constrained by Maxwell's laws, boundary conditions, energy-momentum conservation, and measurement. The productive view keeps mathematical representation and operational evidence connected.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Worked Example · Where a reflected pulse sends momentum",
+    "kind": "example",
+    "body": "<p>A light pulse in vacuum carries energy <span class=\"fl-inline\">U=3.0\\,\\mathrm{mJ}</span> and hits a stationary surface at normal incidence along <span class=\"fl-inline\">+x</span>. The surface reflects <span class=\"fl-inline\">60\\%</span> of the energy directly backward and absorbs the rest. Find the energy absorbed and the impulse delivered during the pulse. Neglect recoil energy and later thermal emission.</p><p><b>Solution.</b> The reflected energy is <span class=\"fl-inline\">0.60U</span>, leaving <span class=\"fl-inline\">0.40U=1.2\\,\\mathrm{mJ}</span> in the surface. For the impulse, keep the direction of the reflected momentum.</p><span class=\"fl-display\">p_{\\rm in}=\\frac Uc,\\qquad p_{\\rm out}=-\\frac{0.60U}{c}</span><p>The momentum gained by the surface is what the light loses.</p><span class=\"fl-display\">J_x=p_{\\rm in}-p_{\\rm out}=\\frac{1.60U}{c}</span><span class=\"fl-display\">=\\frac{1.60(3.0\\times10^{-3})}{3.0\\times10^8}\\,\\mathrm{N\\,s}</span><span class=\"fl-display\">=1.6\\times10^{-11}\\,\\mathrm{N\\,s}</span><p>Complete absorption would transfer <span class=\"fl-inline\">U/c</span> and perfect reflection <span class=\"fl-inline\">2U/c</span>. The calculated impulse lies between those limits even though the surface absorbed less than half the energy.</p>"
+   },
+   {
+    "heading": "Self-check · Detecting the same light by heat and by force",
+    "kind": "check",
+    "body": "<p>The source sends <span class=\"fl-inline\">2.0\\times10^3</span> of those pulses per second at the same surface. What heating power and mean force would two independent detectors report, ignoring later emission and losses?</p>",
+    "answer": "<p>Multiply the energy gained per pulse by the repetition rate for power. Multiply the impulse per pulse by the same rate for force.</p><span class=\"fl-display\">P_{\\rm abs}=(1.2\\times10^{-3})(2.0\\times10^3)\\,\\mathrm W=2.4\\,\\mathrm W</span><span class=\"fl-display\">\\bar F_x=(1.6\\times10^{-11})(2.0\\times10^3)\\,\\mathrm N</span><span class=\"fl-display\">=3.2\\times10^{-8}\\,\\mathrm N.</span><p>Using <span class=\"fl-inline\">P_{\\rm abs}/c</span> for the force would miss the recoil from reflected light. The force includes both the absorbed part and twice the reflected part of the incident momentum per second.</p>"
    }
   ]
  },
@@ -337,6 +354,12 @@ Feynman.add('2-01', 'lessons', [
     "body": "<p>A device label is not an explanation. Saying 'a motor uses magnetism' omits current, local force direction, reaction force, torque, and energy flow. Equally, a successful lumped circuit model does not make fields disappear; it is a controlled approximation that packages the field solution into voltages, currents, capacitances, and inductances.</p>",
     "heading": "Misconception clinic",
     "kind": "alert"
+   },
+   {
+    "heading": "Self-check · Can the whole cable share one voltage?",
+    "kind": "check",
+    "body": "<p>A cable is <span class=\"fl-inline\">2.0\\,\\mathrm m</span> long and carries a sinusoidal traveling wave at <span class=\"fl-inline\">2.0\\times10^8\\,\\mathrm{m/s}</span>. Compare the phase delay between its ends at <span class=\"fl-inline\">1.0\\,\\mathrm{kHz}</span> and <span class=\"fl-inline\">25\\,\\mathrm{MHz}</span>. Ignore reflections. At which frequency is a single instantaneous voltage a poor model of the cable?</p>",
+    "answer": "<p>The transit time is fixed by the cable length and propagation speed.</p><span class=\"fl-display\">\\Delta t=\\frac{2.0}{2.0\\times10^8}\\,\\mathrm s=10\\,\\mathrm{ns}</span><p>Each period is <span class=\"fl-inline\">360^\\circ</span>, so the phase lag is <span class=\"fl-inline\">360^\\circ f\\Delta t</span>. At <span class=\"fl-inline\">1.0\\,\\mathrm{kHz}</span> the lag is <span class=\"fl-inline\">0.0036^\\circ</span>. At <span class=\"fl-inline\">25\\,\\mathrm{MHz}</span> it is <span class=\"fl-inline\">90^\\circ</span>. In the second case one end can be at peak voltage while the other crosses zero. The variation along the cable must be included.</p>"
    }
   ]
  },
