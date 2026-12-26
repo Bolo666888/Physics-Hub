@@ -64,7 +64,7 @@ Feynman.add('1-36', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>At normal incidence nothing bends, but for oblique rays Snell's law depends on the ratio of refractive indices. Replacing air, <i>n≈1.00</i>, with water, <i>n≈1.33</i>, greatly reduces the contrast with corneal tissue, <i>n≈1.37</i>. The cornea then bends rays much less. The lens cannot usually supply enough extra power to compensate.</p>",
+    "body": "<p>A ray reaches the outer corneal surface at <span class=\"fl-inline\">30^\\circ</span> to the normal. Compare its deflection from air and from water. Use <span class=\"fl-inline\">n_{\\rm air}=1.00</span>, <span class=\"fl-inline\">n_{\\rm water}=1.33</span> and <span class=\"fl-inline\">n_{\\rm cornea}=1.37</span>.</p><p><b>Solution.</b> At the same incidence angle, Snell’s law gives</p><span class=\"fl-display\">\\sin\\theta_t=\\frac{n_{\\rm in}}{1.37}\\sin30^\\circ.</span><span class=\"fl-display\">\\theta_{t,\\rm air}\\simeq21.4^\\circ,\\qquad\\theta_{t,\\rm water}\\simeq29.0^\\circ.</span><p>The ray turns about <span class=\"fl-inline\">8.6^\\circ</span> in the first case and just <span class=\"fl-inline\">1.0^\\circ</span> in the second. The smaller index contrast in water greatly reduces the focusing power of the front surface. The lens usually cannot compensate for the lost power. A ray along the normal would pass straight through in both media, so it would miss this effect.</p>",
     "heading": "Worked Example 4 - Why underwater focusing fails",
     "kind": "example"
    },
@@ -150,12 +150,12 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Take <i>r=3.0 mm</i> and <i>λ=400 nm</i>. Then</p><span class=\"fl-display\">\\delta _{\\mathrm{opt}}=\\sqrt{(4.00\\times10^{-7})(3.00\\times10^{-3})}\\ \\mathrm m=3.46\\times10^{-5}\\ \\mathrm m=34.6\\ \\mu\\mathrm m</span><p>The approximate minimum angle is</p><span class=\"fl-display\">2\\sqrt{\\frac{4.00\\times10^{-7}}{3.00\\times10^{-3}}}=0.0231\\ \\mathrm{rad}=1.32^\\circ</span><p>Constants of order one and biological optics change the exact value, but the scale and tradeoff are robust.</p>",
+    "body": "<p>Take an effective eye radius <span class=\"fl-inline\">r=3.0\\,\\mathrm{mm}</span> and wavelength <span class=\"fl-inline\">\\lambda=400\\,\\mathrm{nm}</span>. Estimate the facet diameter that minimizes the sum of geometric and diffraction blur.</p><p><b>Solution.</b> At the optimum the two angle estimates are equal, <span class=\"fl-inline\">\\delta/r=\\lambda/\\delta</span>. Convert both lengths to meters before taking their geometric mean.</p><span class=\"fl-display\">\\delta _{\\mathrm{opt}}=\\sqrt{(4.00\\times10^{-7})(3.00\\times10^{-3})}\\ \\mathrm m=3.46\\times10^{-5}\\ \\mathrm m=34.6\\ \\mu\\mathrm m</span><p>Each term contributes about <span class=\"fl-inline\">0.0115</span> radian. Adding the two gives</p><span class=\"fl-display\">2\\sqrt{\\frac{4.00\\times10^{-7}}{3.00\\times10^{-3}}}=0.0231\\ \\mathrm{rad}=1.32^\\circ</span><p>The omitted diffraction factor and biological optics affect the exact angle. The equal contributions check that the diameter balances the two effects.</p>",
     "heading": "Worked Example 8 - Bee-scale optimum",
     "kind": "example"
    },
    {
-    "body": "<p>If the eye radius increases by a factor of four at fixed wavelength, the optimal facet diameter grows by <i>√(4)=2</i>, while the minimum angular blur falls by <i>1/√(4)=1/2</i>. Large eyes can support finer angular resolution; miniature eyes face an unavoidable diffraction-sampling constraint.</p>",
+    "body": "<p>The eye radius grows by a factor of four at fixed wavelength. How do the best facet diameter and smallest angular blur change?</p><p><b>Solution.</b> Substitute <span class=\"fl-inline\">4r</span> for <span class=\"fl-inline\">r</span> in both expressions and form ratios.</p><span class=\"fl-display\">\\frac{\\delta_{\\rm opt}(4r)}{\\delta_{\\rm opt}(r)}=\\frac{\\sqrt{4\\lambda r}}{\\sqrt{\\lambda r}}=2,</span><span class=\"fl-display\">\\frac{\\Delta\\theta_{\\min}(4r)}{\\Delta\\theta_{\\min}(r)}=\\sqrt{\\frac{r}{4r}}=\\frac12.</span><p>For the preceding example the radius becomes <span class=\"fl-inline\">12\\,\\mathrm{mm}</span>. The best diameter is then about <span class=\"fl-inline\">69.3\\,\\mu\\mathrm m</span> and the blur is <span class=\"fl-inline\">0.662^\\circ</span>. Larger facets collect more light while the larger eye keeps their angular separation small.</p>",
     "heading": "Worked Example 9 - Scaling the eye",
     "kind": "example"
    },
@@ -165,10 +165,10 @@ Feynman.add('1-36', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Why not make ommatidia arbitrarily small?</p>",
+    "body": "<p>Why would halving each facet diameter eventually make fine details harder to see? Start at the optimum and hold the eye radius and wavelength fixed.</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p>Smaller facets allow more sampling directions on a fixed surface. But halving the diameter of each facet reduces its collecting area to a quarter. It also roughly doubles the diffraction angle at fixed wavelength. Beyond a point, adjacent facets sample nearly the same blurred view with fewer photons.</p>"
+    "answer": "<p>At the optimum each contribution is <span class=\"fl-inline\">a=\\sqrt{\\lambda/r}</span>. Halving the diameter halves the sampling angle but doubles the diffraction angle.</p><span class=\"fl-display\">\\Delta\\theta_{\\rm new}=\\tfrac12a+2a=\\tfrac52a.</span><p>Relative to <span class=\"fl-inline\">2a</span>, the blur has increased by <span class=\"fl-inline\">25\\%</span>. The collecting area also falls to one quarter. Adjacent facets then sample overlapping blurred views with fewer photons.</p>"
    }
   ]
  },
