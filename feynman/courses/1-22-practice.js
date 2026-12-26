@@ -618,7 +618,7 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-03",
    "page": 16,
    "title": "Algebra with dimensions",
-   "prompt": "<p>A pendulum model gives <i>T=2π√(L/g)</i>.</p><p><b>(a) (3 points)</b> Solve algebraically for <i>g</i>.</p><p><b>(b) (3 points)</b> Check the dimensions of the result.</p><p><b>(c) (3 points)</b> For <i>L=0.950 m</i> and <i>T=1.96 s</i>, calculate <i>g</i>.</p><p><b>(d) (3 points)</b> Propagate small independent relative uncertainties <i>u<sub>L</sub>/L=0.20%</i> and <i>u<sub>T</sub>/T=0.50%</i>, and name one model limitation.</p>",
+   "prompt": "<p>A simple pendulum has small-angle period <span class=\"fl-inline\">T=2\\pi\\sqrt{L/g}</span>.</p><p><b>(a) (3 points)</b> Solve for the acceleration <span class=\"fl-inline\">g</span>.</p><p><b>(b) (3 points)</b> Check the dimensions of the result.</p><p><b>(c) (3 points)</b> For <span class=\"fl-inline\">L=0.950\\,\\mathrm m</span> and <span class=\"fl-inline\">T=1.96\\,\\mathrm s</span>, calculate <span class=\"fl-inline\">g</span>.</p><p><b>(d) (3 points)</b> Propagate independent relative standard uncertainties <span class=\"fl-inline\">u_L/L=0.20\\%</span> and <span class=\"fl-inline\">u_T/T=0.50\\%</span>. State one model limitation.</p>",
    "section": "1"
   },
   {
@@ -632,7 +632,7 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-05",
    "page": 17,
    "title": "Inverse function versus reciprocal",
-   "prompt": "<p>Let <i>f(x)=3x-5</i>.</p><p><b>(a) (3 points)</b> Derive <i>f<sup>−1</sup></i> and verify both compositions.</p><p><b>(b) (3 points)</b> Write <i>1/f(x)</i> and state its domain.</p><p><b>(c) (3 points)</b> Explain why <i>f<sup>−1</sup>(x)≠1/f(x)</i>.</p><p><b>(d) (3 points)</b> Give a function that needs domain restriction before inversion and specify a valid restriction.</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">f(x)=3x-5</span> on the real numbers.</p><p><b>(a) (3 points)</b> Derive <span class=\"fl-inline\">f^{-1}</span> and verify both compositions.</p><p><b>(b) (3 points)</b> Write <span class=\"fl-inline\">1/f(x)</span> and state its domain.</p><p><b>(c) (3 points)</b> Explain why the two operations define different functions.</p><p><b>(d) (3 points)</b> Give a function that needs a domain restriction before inversion. Specify such a restriction and the resulting inverse.</p>",
    "section": "2"
   },
   {
@@ -716,7 +716,7 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-17",
    "page": 19,
    "title": "Derive Euler's relation",
-   "prompt": "<p><b>(a) (3 points)</b> Write the power series for <i>e<sup>x</sup>,cos x,sin x</i>.</p><p><b>(b) (3 points)</b> Substitute <i>x=iθ</i> and separate even and odd powers.</p><p><b>(c) (3 points)</b> obtain Euler's relation and evaluate it at <i>0,π/2,π</i>.</p><p><b>(d) (3 points)</b> State convergence/representation assumptions and explain why the identity is more than a mnemonic.</p>",
+   "prompt": "<p><b>(a) (3 points)</b> Write the power series for <span class=\"fl-inline\">e^x</span>, <span class=\"fl-inline\">\\cos x</span> and <span class=\"fl-inline\">\\sin x</span>.</p><p><b>(b) (3 points)</b> Substitute <span class=\"fl-inline\">x=i\\theta</span> in the exponential and separate the even and odd powers.</p><p><b>(c) (3 points)</b> Derive Euler's relation and evaluate it at <span class=\"fl-inline\">0,\\pi/2,\\pi</span>.</p><p><b>(d) (3 points)</b> Explain which convergence and representation properties justify the derivation.</p>",
    "section": "6"
   },
   {
@@ -730,7 +730,7 @@ Feynman.add('1-22', 'practice', {
    "id": "FRQ-19",
    "page": 20,
    "title": "Complex amplitudes",
-   "prompt": "<p>Two same-frequency signals are represented by <i>Z<sub>1</sub>=3e<sup>i20°</sup></i> and <i>Z<sub>2</sub>=5e<sup>−i70°</sup></i>.</p><p><b>(a) (3 points)</b> Convert both to rectangular form.</p><p><b>(b) (3 points)</b> Add them and find resultant magnitude and argument.</p><p><b>(c) (3 points)</b> Write the corresponding real time signal at angular frequency <i>ω</i>.</p><p><b>(d) (3 points)</b> Give a magnitude bound, phase-quadrant check, and one measurement limitation.</p>",
+   "prompt": "<p>Two signals of the same frequency have phasors <span class=\"fl-inline\">Z_1=3e^{i20^\\circ}</span> and <span class=\"fl-inline\">Z_2=5e^{-i70^\\circ}</span>.</p><p><b>(a) (3 points)</b> Convert both to rectangular form.</p><p><b>(b) (3 points)</b> Add them and find resultant magnitude and argument.</p><p><b>(c) (3 points)</b> Write the corresponding real time signal at angular frequency <i>ω</i>.</p><p><b>(d) (3 points)</b> Give a magnitude bound, phase-quadrant check, and one measurement limitation.</p>",
    "section": "6"
   },
   {
