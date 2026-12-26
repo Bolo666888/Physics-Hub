@@ -315,72 +315,72 @@ Feynman.add('2-08', 'practice', {
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>What do similar excitation spectra of mirror nuclei suggest about nuclear forces?</p>",
+   "prompt": "<p>Two mirror nuclei have proton and neutron counts interchanged. Several corresponding excitation energies, measured from each nucleus's own ground state, nearly coincide. What does that pattern support?</p>",
    "choices": [
-    "The result is zero for every geometry and charge choice.",
-    "No boundary condition or constraint is ever needed.",
-    "They prove proton charge is zero.",
-    "Similar mirror-nucleus level patterns support approximate strong-force charge symmetry."
+    "The nuclei have precisely equal ground-state masses.",
+    "The electrical repulsion is identical in the two nuclei.",
+    "The strong interaction is much weaker than the Coulomb interaction.",
+    "Much of the nuclear interaction is approximately symmetric under proton–neutron interchange."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>Similar mirror-nucleus level patterns support approximate strong-force charge symmetry. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Two mirror nuclei show similar level spacings. To estimate the Coulomb contribution to the displacement of the entire pattern, which comparison is most useful?</p>",
    "choices": [
-    "The conclusion becomes impossible because electrostatic energy is not conserved.",
-    "An overall offset can expose smaller Coulomb effects.",
-    "The result must be independent of charge, distance, and geometry.",
-    "They prove proton charge is zero."
+    "Subtract the first excitation energies measured above the respective ground states.",
+    "Compare absolute nuclear energies after correcting for the change in constituent rest masses.",
+    "Use the raw mass difference as an exact measure of electrical energy.",
+    "Average the excitation spacings of the two nuclei."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>How should proton pairs be counted when estimating the Coulomb energy of a small nucleus?</p>",
+   "prompt": "<p>A nucleus contains six protons. How many distinct proton–proton pairs contribute to the mutual Coulomb energy, excluding self-interactions?</p>",
    "choices": [
-    "It must use <i>Z<sup>2</sup>+Z</i>.",
-    "No boundary condition or constraint is ever needed.",
-    "The result is zero for every geometry and charge choice.",
-    "A small-nucleus Coulomb estimate uses <i>Z(Z-1)</i>."
+    "<span class=\"fl-inline\">36</span>",
+    "<span class=\"fl-inline\">30</span>",
+    "<span class=\"fl-inline\">21</span>",
+    "<span class=\"fl-inline\">15</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>A small-nucleus Coulomb estimate uses <i>Z(Z-1)</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Why does a pair-based model of nuclear Coulomb repulsion use <span class=\"fl-inline\">Z(Z-1)</span> in place of <span class=\"fl-inline\">Z^2</span> when the proton number <span class=\"fl-inline\">Z</span> is small?</p>",
    "choices": [
-    "The result must be independent of charge, distance, and geometry.",
-    "It must use <i>Z<sup>2</sup>+Z</i>.",
-    "It excludes proton self-pairs.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved."
+    "It compensates for the difference between the proton and neutron masses.",
+    "It corrects the radius by removing one neutron from the volume.",
+    "It removes each proton's interaction with itself.",
+    "It cancels the second ordering of every distinct pair."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>How does nuclear radius depend on mass number if nuclear density is nearly constant?</p>",
+   "prompt": "<p>In a spherical nuclear model the average number of nucleons per unit volume is independent of mass number <span class=\"fl-inline\">A</span>. Which dependence of radius <span class=\"fl-inline\">R</span> follows?</p>",
    "choices": [
-    "The result is zero for every geometry and charge choice.",
-    "Approximately constant nuclear density gives <i>R ∝ A<sup>1/3</sup></i>.",
-    "An eightfold mass number gives eight times the radius.",
-    "No boundary condition or constraint is ever needed."
+    "<span class=\"fl-inline\">R\\propto A</span>",
+    "<span class=\"fl-inline\">R\\propto A^{1/3}</span>",
+    "<span class=\"fl-inline\">R\\propto A^{1/2}</span>",
+    "<span class=\"fl-inline\">R\\propto A^{-1/3}</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>Approximately constant nuclear density gives <i>R ∝ A<sup>1/3</sup></i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A model nucleus with mass number <span class=\"fl-inline\">16</span> has radius <span class=\"fl-inline\">3.0\\,\\mathrm{fm}</span>. What radius does the same uniform-density model predict for mass number <span class=\"fl-inline\">128</span>?</p>",
    "choices": [
-    "An eightfold mass number gives twice the radius.",
-    "The result must be independent of charge, distance, and geometry.",
-    "An eightfold mass number gives eight times the radius.",
-    "The conclusion becomes impossible because electrostatic energy is not conserved."
+    "<span class=\"fl-inline\">6.0\\,\\mathrm{fm}</span>",
+    "<span class=\"fl-inline\">24\\,\\mathrm{fm}</span>",
+    "<span class=\"fl-inline\">8.5\\,\\mathrm{fm}</span>",
+    "<span class=\"fl-inline\">1.5\\,\\mathrm{fm}</span>"
    ],
    "section": "4"
   },

@@ -264,9 +264,9 @@ Feynman.add('2-08', 'answers', {
   "page": 19,
   "why": "<p>Mirror nuclei exchange proton and neutron numbers while keeping the total nucleon count fixed. Closely matching excitation patterns imply that much of the internal interaction changes little under that exchange. A different proton count still changes the electrostatic repulsion.</p>",
   "other": {
-   "A": "<p>Similar spacings do not imply a zero difference between the absolute energies.</p>",
-   "B": "<p>One must identify corresponding nuclear states and specify the contributions included in the mass comparison.</p>",
-   "C": "<p>Electrical repulsion can shift a whole spectrum without destroying the similarity of its level spacings.</p>"
+   "A": "<p>Excitation energies subtract the ground-state energy. Matching differences leave the absolute baseline undetermined.</p>",
+   "B": "<p>Swapping proton and neutron counts generally changes the number of charged pairs even at equal mass number.</p>",
+   "C": "<p>A pattern that survives changing the number of proton pairs points toward an important contribution insensitive to that change.</p>"
   }
  },
  "MCQ-28": {
@@ -274,19 +274,19 @@ Feynman.add('2-08', 'answers', {
   "page": 19,
   "why": "<p>Align corresponding levels and compare their spacings separately from the displacement of the whole pattern. Correcting the absolute mass difference for the proton-neutron rest-mass change lets the remaining offset probe Coulomb energy, subject to smaller nuclear corrections.</p>",
   "other": {
-   "A": "<p>Each nucleus has its own energy spectrum. Comparing the spectra involves no failure of conservation.</p>",
-   "C": "<p>The number of charged pairs and their spatial distribution affect the Coulomb offset.</p>",
-   "D": "<p>Electrical repulsion can shift a whole spectrum without destroying the similarity of its level spacings.</p>"
+   "A": "<p>Subtracting each ground-state energy has already removed any common displacement of all the levels in that nucleus.</p>",
+   "C": "<p>Exchanging protons and neutrons changes the free constituent rest energies. Smaller differences in nuclear interactions can remain too.</p>",
+   "D": "<p>Averaging can describe the common spacing scale but removes the information needed to measure an offset between the patterns.</p>"
   }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 20,
-  "why": "<p>With <span class=\"fl-inline\">Z</span> protons, each can be paired with <span class=\"fl-inline\">Z-1</span> others. This counts each pair in both orders, so there are <span class=\"fl-inline\">Z(Z-1)/2</span> distinct pairs. A uniform-sphere estimate of the mutual energy therefore scales as <span class=\"fl-inline\">Z(Z-1)</span>.</p>",
+  "why": "<p>Each of <span class=\"fl-inline\">Z</span> protons can be paired with <span class=\"fl-inline\">Z-1</span> others. The interaction is symmetric under interchange, so divide the ordered count by two.</p><span class=\"fl-display\">N_{\\rm pairs}=\\frac{Z(Z-1)}2=\\frac{6(5)}2=15.</span><p>Equivalently, the successive protons add <span class=\"fl-inline\">0+1+2+3+4+5</span> new interactions. If the average inverse separation is held fixed, the mutual energy scales with <span class=\"fl-inline\">Z(Z-1)</span>.</p>",
   "other": {
-   "A": "<p>The expression <span class=\"fl-inline\">Z^2+Z</span> predicts a nonzero mutual energy even for an isolated proton.</p>",
-   "B": "<p>The counting convention explicitly excludes a proton’s interaction with itself.</p>",
-   "C": "<p>Two protons already form one distinct electrostatic pair with positive mutual energy.</p>"
+   "A": "<p>The product <span class=\"fl-inline\">6\\times6</span> includes six self-pairs and both orderings of each physical pair.</p>",
+   "B": "<p>Choosing six first protons and five partners counts the pair <span class=\"fl-inline\">(1,2)</span> again as <span class=\"fl-inline\">(2,1)</span>.</p>",
+   "C": "<p>Counting the upper triangle including its diagonal adds six self-terms to the actual fifteen pairs.</p>"
   }
  },
  "MCQ-30": {
@@ -294,9 +294,9 @@ Feynman.add('2-08', 'answers', {
   "page": 20,
   "why": "<p>Test <span class=\"fl-inline\">Z=1</span>. There are no other protons to repel the single proton, so the mutual contribution must vanish. The factor <span class=\"fl-inline\">Z(Z-1)</span> passes this test and approaches <span class=\"fl-inline\">Z^2</span> in relative accuracy for large <span class=\"fl-inline\">Z</span>.</p>",
   "other": {
-   "A": "<p>The pair count fixes a factor. Mean inverse separation still sets the energy scale.</p>",
-   "B": "<p>The expression <span class=\"fl-inline\">Z^2+Z</span> predicts a nonzero mutual energy even for an isolated proton.</p>",
-   "D": "<p>Separating out one-body self-energies is consistent with conserving the full energy.</p>"
+   "A": "<p>Rest masses enter the mass balance. The change from <span class=\"fl-inline\">Z</span> to <span class=\"fl-inline\">Z-1</span> in the partner count is independent of both masses.</p>",
+   "B": "<p>The nuclear size depends on total nucleon count. Excluding one like label from a pair sum changes no radius.</p>",
+   "D": "<p>Removing the second ordering introduces a factor of one half. Subtracting <span class=\"fl-inline\">Z</span> from <span class=\"fl-inline\">Z^2</span> removes the diagonal entries.</p>"
   }
  },
  "MCQ-31": {
@@ -304,19 +304,19 @@ Feynman.add('2-08', 'answers', {
   "page": 21,
   "why": "<p>At approximately constant nucleon number density <span class=\"fl-inline\">n</span>, the mass number <span class=\"fl-inline\">A</span> is proportional to volume. For a nearly spherical nucleus <span class=\"fl-inline\">A=n(4\\pi R^3/3)</span>. Solving gives <span class=\"fl-inline\">R=(3A/4\\pi n)^{1/3}</span>.</p>",
   "other": {
-   "A": "<p>A finite number of nucleons at finite density occupies a nonzero volume.</p>",
-   "C": "<p>An eightfold radius increase would multiply the volume by <span class=\"fl-inline\">8^3=512</span> at the same density.</p>",
-   "D": "<p>The cube-root scaling assumes similar shapes and essentially unchanged mean nucleon density.</p>"
+   "A": "<p>A radius proportional to <span class=\"fl-inline\">A</span> would make volume grow as <span class=\"fl-inline\">A^3</span> and number density fall as <span class=\"fl-inline\">A^{-2}</span>.</p>",
+   "C": "<p>This holds the number per surface area fixed. The model fixes the number per volume.</p>",
+   "D": "<p>This would shrink the volume as nucleons are added, raising the density instead of preserving it.</p>"
   }
  },
  "MCQ-32": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Take the ratio for two nuclei with equal mean number density. Their radii have ratio <span class=\"fl-inline\">(A_2/A_1)^{1/3}</span>. An eightfold increase in nucleons therefore gives a factor of two in radius, which restores the factor of eight in volume.</p>",
+  "why": "<p>At equal number density, volume is proportional to mass number. Divide the two spherical volume equations to cancel the common factors.</p><span class=\"fl-display\">\\left(\\frac{R_2}{R_1}\\right)^3=\\frac{128}{16}=8.</span><p>The radius doubles, so <span class=\"fl-inline\">R_2=2(3.0\\,\\mathrm{fm})=6.0\\,\\mathrm{fm}</span>. Cubing the radius ratio recovers the required volume ratio.</p>",
   "other": {
-   "B": "<p>The radius depends on mass number and the shape used to infer volume.</p>",
-   "C": "<p>An eightfold radius increase would multiply the volume by <span class=\"fl-inline\">8^3=512</span> at the same density.</p>",
-   "D": "<p>The scaling follows from counting particles in a volume and makes no assumption of lost energy.</p>"
+   "B": "<p>The factor of eight applies to the volume. Multiplying the radius by eight would multiply the volume by <span class=\"fl-inline\">512</span>.</p>",
+   "C": "<p>This uses the square root of the number ratio and would keep the number per surface area fixed.</p>",
+   "D": "<p>This halves the radius and reduces the volume to one eighth, whereas the second nucleus needs eight times the volume.</p>"
   }
  },
  "MCQ-33": {
