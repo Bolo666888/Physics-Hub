@@ -190,7 +190,7 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For circular irrotational flow outside an excluded axis, constant circulation gives <i>2π rv<sub>θ</sub>=Γ</i>, hence the inverse-radius speed. The curl is zero at every accessible point <i>r&gt;0</i>, yet a loop enclosing the excluded core cannot be shrunk to a point without leaving the domain. Superpose this circulation with uniform potential flow around a cylinder. One side gains speed and the other loses it; Bernoulli produces a pressure imbalance and an ideal lift per span whose magnitude is <i>ρ U|Γ|</i>, with sign set by orientation.</p>",
+    "body": "<p>Take counterclockwise circulation as positive when seen from <span class=\"fl-inline\">+z</span>. On a circular streamline with speed component <span class=\"fl-inline\">v_\\theta(r)</span>, every element contributes <span class=\"fl-inline\">v_\\theta r\\,d\\theta</span>. For an irrotational annulus, Stokes’ theorem applied between two radii gives</p><span class=\"fl-display\">\\Gamma(r_2)-\\Gamma(r_1)=\\int_{r_1&lt;r&lt;r_2}\\omega_z\\,dA=0.</span><p>Thus <span class=\"fl-inline\">\\Gamma=2\\pi r v_\\theta</span> is constant and <span class=\"fl-inline\">v_\\theta=\\Gamma/(2\\pi r)</span>. A contour enclosing the excluded core has no spanning disk entirely within that annulus.</p><p>For uniform flow <span class=\"fl-inline\">U\\hat{\\mathbf x}</span> past a cylinder of radius <span class=\"fl-inline\">a</span>, add this circulation to the surface velocity. Bernoulli gives the surface pressure.</p><span class=\"fl-display\">v_\\theta(a)=-2U\\sin\\theta+\\frac{\\Gamma}{2\\pi a},\\qquad p=p_\\infty+\\tfrac12\\rho(U^2-v_\\theta^2)</span><p>The vertical pressure force per span is <span class=\"fl-inline\">-a\\int_0^{2\\pi}p\\sin\\theta\\,d\\theta</span>. Only the cross term in <span class=\"fl-inline\">v_\\theta^2</span> survives the integration.</p><span class=\"fl-display\">F_y'=-\\frac{\\rho U\\Gamma}{\\pi}\\int_0^{2\\pi}\\sin^2\\theta\\,d\\theta=-\\rho U\\Gamma</span><p>Positive circulation slows the flow over the top, so the ideal force is downward with this convention.</p>",
     "heading": "Derivation"
    },
    {
@@ -198,7 +198,7 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>Reversing loop orientation reverses <i>Γ</i>. The inverse-radius field gives the same circulation for every concentric loop. A loop not enclosing the excluded core gives zero circulation. Dimensions of circulation are area per time. Reversing circulation reverses the side of lower pressure and hence ideal lift direction.</p><p>Estimate an order of magnitude whenever a numerical scale is available. Agreement among these independent checks is stronger evidence than repeating the same algebra.</p>",
+    "body": "<p>For <span class=\"fl-inline\">\\Gamma=0.40\\,\\mathrm{m^2/s}</span>, circular speeds at <span class=\"fl-inline\">r=0.10</span> and <span class=\"fl-inline\">0.20\\,\\mathrm m</span> are <span class=\"fl-inline\">0.637</span> and <span class=\"fl-inline\">0.318\\,\\mathrm{m/s}</span>. The second contour is twice as long, giving the same circulation. Reversing either contour reverses its line integral. A loop in the curl-free region that does not wind around the core has zero circulation.</p><p>As a separate force check, with <span class=\"fl-inline\">\\rho=1.2\\,\\mathrm{kg/m^3}</span> and <span class=\"fl-inline\">U=10\\,\\mathrm{m/s}</span> this circulation gives <span class=\"fl-inline\">F_y'=-4.8\\,\\mathrm{N/m}</span>. Reversing the circulation swaps the side with lower pressure and reverses the force.</p>",
     "heading": "Independent checks"
    },
    {
@@ -224,6 +224,12 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The bottom now contributes <span class=\"fl-inline\">UL</span> and the top gives <span class=\"fl-inline\">-(U+Sh)L</span>. The uniform contributions cancel on the closed path. The circulation stays at <span class=\"fl-inline\">-SLh</span>, consistent with the zero curl of a constant velocity field.</p>"
+   },
+   {
+    "heading": "Self-check · Resolve a finite vortex core",
+    "kind": "check",
+    "body": "<p>A circular vortex rotates rigidly at <span class=\"fl-inline\">\\Omega</span> for <span class=\"fl-inline\">r\\le a</span>, and the velocity outside is <span class=\"fl-inline\">v_\\theta=\\Omega a^2/r</span>. What fraction of the circulation at <span class=\"fl-inline\">2a</span> is measured at <span class=\"fl-inline\">a/2</span>? Why does Stokes’ theorem work on the entire disk now?</p>",
+    "answer": "<p>Inside the core <span class=\"fl-inline\">\\Gamma(r)=2\\pi\\Omega r^2</span>. Outside, it is <span class=\"fl-inline\">2\\pi\\Omega a^2</span>. The ratio is <span class=\"fl-inline\">1/4</span>. The inner vorticity is <span class=\"fl-inline\">2\\Omega</span>, so the flux inside the whole core is</p><span class=\"fl-display\">\\int_0^a 2\\Omega\\,2\\pi r\\,dr=2\\pi\\Omega a^2.</span><p>Velocity is continuous at the join. The idealized derivative changes there, but applying Stokes’ theorem on each region cancels the common boundary contributions. There is no missing singular axis.</p>"
    }
   ]
  },
@@ -240,7 +246,7 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Take curl of Euler: pressure and conservative-potential gradients vanish. Expand the curl of <b><i>v</i></b> <i>×</i> <b><i>ω</i></b>; incompressibility, ∇ <i>·</i> <b><i>v</i></b> <i>=0</i>, and ∇ <i>·</i> <b><i>ω</i></b> <i>=0</i> leave material advection plus the vortex-stretching term. For a material loop, differentiate the circulation while both velocity and line elements move; Euler's acceleration reduces the change to integrals of exact gradients, which vanish around the loop. Vorticity flux through a material tube is therefore frozen under the stated assumptions.</p>",
+    "body": "<p>For an inviscid barotropic fluid, write the pressure term as a gradient with <span class=\"fl-inline\">dh=dp/\\rho</span>. With a conservative body force, Euler’s equation can be written</p><span class=\"fl-display\">\\partial_t\\mathbf v=\\mathbf v\\times\\boldsymbol\\omega-\\nabla(h+\\phi+v^2/2).</span><p>Taking the curl removes the gradient. Expand the remaining curl, using <span class=\"fl-inline\">\\nabla\\cdot\\boldsymbol\\omega=0</span> and, for incompressible flow, <span class=\"fl-inline\">\\nabla\\cdot\\mathbf v=0</span>.</p><span class=\"fl-display\">\\partial_t\\boldsymbol\\omega=(\\boldsymbol\\omega\\cdot\\nabla)\\mathbf v-(\\mathbf v\\cdot\\nabla)\\boldsymbol\\omega</span><p>Moving the last term to the left gives the material derivative. A velocity change along a vortex line can stretch or turn its vorticity.</p><p>For a material loop, both the velocity and the line element move. Neighboring parcel positions obey <span class=\"fl-inline\">D(d\\boldsymbol\\ell)/Dt=d\\mathbf v</span>. Thus</p><span class=\"fl-display\">\\frac{d\\Gamma}{dt}=\\oint\\frac{D\\mathbf v}{Dt}\\cdot d\\boldsymbol\\ell+\\oint\\mathbf v\\cdot d\\mathbf v</span><span class=\"fl-display\">=-\\oint d(h+\\phi)+\\oint d(v^2/2)=0.</span><p>This circulation argument also holds for compressible barotropic flow. With a spanning surface in the fluid, Stokes’ theorem equates the conserved circulation to vorticity flux.</p>",
     "heading": "Derivation"
    },
    {
@@ -274,6 +280,12 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The initial magnitude is <span class=\"fl-inline\">\\sqrt{4^2+3^2}=5\\,\\mathrm{s^{-1}}</span>. Its perpendicular rate of change has magnitude <span class=\"fl-inline\">12\\,\\mathrm{s^{-2}}</span>. Dividing by the vector length gives a turning rate of <span class=\"fl-inline\">12/5=2.4\\,\\mathrm{rad/s}</span>. These are instantaneous values for the specified velocity field.</p>"
+   },
+   {
+    "heading": "Self-check · Double the stretching time",
+    "kind": "check",
+    "body": "<p>A slender material vortex tube in an incompressible flow experiences a constant axial stretching rate <span class=\"fl-inline\">s=2\\,\\mathrm{s^{-1}}</span>. Its vorticity is initially parallel to the stretching direction. How long does its magnitude take to double? What happens to its cross-sectional area after twice that time?</p>",
+    "answer": "<p>With no tilting, the equation for the magnitude along a parcel path is <span class=\"fl-inline\">D\\omega/Dt=s\\omega</span>, so <span class=\"fl-inline\">\\omega=\\omega_0e^{st}</span>. Doubling takes <span class=\"fl-inline\">t_d=\\ln2/s\\simeq0.347\\,\\mathrm s</span>. After <span class=\"fl-inline\">2t_d</span> the magnitude is four times its initial value. For a thin tube of nearly uniform vorticity,</p><span class=\"fl-display\">\\omega A=\\omega_0 A_0,\\qquad A(2t_d)=A_0/4.</span><p>This agrees with volume conservation because a material length has also grown by a factor of four.</p>"
    }
   ]
  },
