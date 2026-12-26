@@ -92,21 +92,21 @@ Feynman.add('1-23', 'answers', {
  "MCQ-10": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Dividing force by velocity gives <i>N/(m s<sup>−1</sup>)=N s m<sup>−1</sup></i>.</p><p>The equivalent base-unit form is <i>kg s<sup>−1</sup></i>.</p>",
+  "why": "<p>A viscous coefficient multiplies speed to give force. Dividing the newton by the meter per second gives</p><span class=\"fl-display\">[c]=\\frac{\\mathrm N}{\\mathrm{m/s}}=\\mathrm{N\\,s/m}=\\mathrm{kg/s}.</span><p>The minus sign in the force specifies opposition to motion and leaves the units unchanged.</p>",
   "other": {
-   "B": "<p><i>N m<sup>−1</sup></i> is stiffness.</p>",
-   "C": "<p><i>kg m s<sup>−1</sup></i> is momentum, not a coefficient.</p>",
-   "D": "<p><i>J s<sup>−1</sup></i> is power.</p>"
+   "B": "<p>Multiplying <span class=\"fl-inline\">\\mathrm{N/m}</span> by displacement would give a force. Velocity requires one more factor of time in the coefficient.</p>",
+   "C": "<p>These are units of momentum. Dividing that momentum by distance gives the required <span class=\"fl-inline\">\\mathrm{kg/s}</span>.</p>",
+   "D": "<p>Joules per second measure power. Dissipated power is <span class=\"fl-inline\">c\\dot x^2</span>, so two factors of speed separate those units from the units of <span class=\"fl-inline\">c</span>.</p>"
   }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 5,
-  "why": "<p>Substitution of <i>Xe<sup>iω t</sup></i> produces the dynamic stiffness <i>k-mω<sup>2</sup>+icω</i>.</p><p>Multiplying the proposed <i>X</i> by the dynamic stiffness recovers <i>F<sub>0</sub></i>, an immediate verification.</p>",
+  "why": "<p>Differentiate <span class=\"fl-inline\">Xe^{i\\omega t}</span> once to multiply by <span class=\"fl-inline\">i\\omega</span> and twice to multiply by <span class=\"fl-inline\">-\\omega^2</span>. Cancel the common exponential in the equation of motion.</p><span class=\"fl-display\">(k-m\\omega^2+ic\\omega)X=F_0.</span><p>Divide by the complex stiffness to find <span class=\"fl-inline\">X</span>. Its magnitude is the displacement amplitude and its argument gives the phase relative to a real positive <span class=\"fl-inline\">F_0</span>.</p>",
   "other": {
-   "A": "<p>Exponential decay belongs to a transient, not the sinusoidal steady amplitude.</p>",
-   "C": "<p>It loses the inertial sign and treats damping as a real stiffness.</p>",
-   "D": "<p>It inverts response and drive.</p>"
+   "A": "<p>A decaying factor would leave no response at long times even though the periodic drive continues. The steady phasor is constant.</p>",
+   "C": "<p>The second derivative contributes <span class=\"fl-inline\">-\\omega^2</span> and the first contributes <span class=\"fl-inline\">i\\omega</span>. Replacing both by positive real factors loses the phase lag.</p>",
+   "D": "<p>The proposed quotient has units of inverse length. Dividing force by dynamic stiffness gives a displacement.</p>"
   }
  },
  "MCQ-12": {
@@ -132,21 +132,21 @@ Feynman.add('1-23', 'answers', {
  "MCQ-14": {
   "answer": "D",
   "page": 6,
-  "why": "<p>The spring balances a slowly changing force, giving the static displacement <i>F<sub>0</sub>/k</i>.</p><p>The phase tends to zero because the system can follow the slowly varying drive.</p>",
+  "why": "<p>At fixed drive amplitude, both the inertial and viscous terms vanish relative to <span class=\"fl-inline\">k</span> as <span class=\"fl-inline\">\\omega\\to0</span>. Thus <span class=\"fl-inline\">X=F_0/(k-m\\omega^2+ic\\omega)</span> tends to the real positive static displacement <span class=\"fl-inline\">F_0/k</span>. The phase lag tends to zero.</p>",
   "other": {
    "A": "<p>Inertial dominance is the high-frequency limit.</p>",
-   "B": "<p>A finite static compliance remains.</p>",
+   "B": "<p>The spring has finite static compliance <span class=\"fl-inline\">1/k</span>. Under a slowly varying nonzero load it follows the force with a finite displacement.</p>",
    "C": "<p>Damping does not dominate as frequency tends to zero when <i>k&gt;0</i>.</p>"
   }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 6,
-  "why": "<p>The magnitude of <i>-mω<sup>2</sup></i> dominates the dynamic stiffness.</p><p>The negative inertial term also makes displacement nearly opposite the force.</p>",
+  "why": "<p>The real part of the dynamic stiffness approaches <span class=\"fl-inline\">-m\\omega^2</span> in the high-frequency limit. Taking the magnitude gives</p><span class=\"fl-display\">|X|=\\frac{F_0}{\\sqrt{(k-m\\omega^2)^2+c^2\\omega^2}}\\sim\\frac{F_0}{m\\omega^2}.</span><p>The negative real sign makes the displacement nearly opposite to the force. Doubling a sufficiently high frequency reduces the amplitude by about a factor of four.</p>",
   "other": {
-   "B": "<p>This is the quasi-static limit.</p>",
-   "C": "<p>Damping grows as <i>ω</i>, slower than inertia's <i>ω<sup>2</sup></i>.</p>",
-   "D": "<p>It has inverse compliance dimensions and grows rather than decays.</p>"
+   "B": "<p>A response set only by the spring is appropriate when inertia and damping are negligible. At high frequency the inertial term dominates.</p>",
+   "C": "<p>The damping term grows linearly in frequency. Its ratio to <span class=\"fl-inline\">m\\omega^2</span> is <span class=\"fl-inline\">c/(m\\omega)</span>, which tends to zero.</p>",
+   "D": "<p>This amplitude would grow with frequency. A fixed force produces a limited acceleration, so the displacement needed to produce it falls as frequency rises.</p>"
   }
  },
  "MCQ-16": {
@@ -164,9 +164,9 @@ Feynman.add('1-23', 'answers', {
   "page": 6,
   "why": "<p>For a fixed drive amplitude, maximize displacement by minimizing the squared magnitude of the dynamic stiffness, <span class=\"fl-inline\">D=(k-m\\omega^2)^2+c^2\\omega^2</span>. At a positive peak, <span class=\"fl-inline\">dD/d\\omega=0</span> implies</p><span class=\"fl-display\">2m(k-m\\omega^2)=c^2.</span><p>With <span class=\"fl-inline\">\\beta=c/(2m)</span> this gives <span class=\"fl-inline\">\\omega_{\\rm peak}=\\sqrt{\\omega_0^2-2\\beta^2}</span>. For weak damping this is slightly below <span class=\"fl-inline\">\\omega_0</span>. A nonzero displacement peak requires <span class=\"fl-inline\">\\omega_0^2&gt;2\\beta^2</span>.</p>",
   "other": {
-   "A": "<p>Inertia suppresses high-frequency displacement.</p>",
+   "A": "<p>At frequencies far above <span class=\"fl-inline\">\\omega_0</span> the displacement decreases as <span class=\"fl-inline\">1/\\omega^2</span>. The inertial term prevents a large response there.</p>",
    "B": "<p>A resonant peak, when present, is not the static endpoint.</p>",
-   "C": "<p>Damping shifts the displacement maximum.</p>"
+   "C": "<p>For positive damping the displacement peak satisfies <span class=\"fl-inline\">\\omega_{\\rm peak}^2=\\omega_0^2-2\\beta^2</span> when a finite-frequency peak exists. The power peak stays at <span class=\"fl-inline\">\\omega_0</span>.</p>"
   }
  },
  "MCQ-18": {
@@ -186,7 +186,7 @@ Feynman.add('1-23', 'answers', {
   "other": {
    "B": "<p>It lacks a frequency factor and uses the displacement-phase cosine.</p>",
    "C": "<p>The velocity relation changes the relevant phase factor from cosine to sine.</p>",
-   "D": "<p>Its dimensions are not power.</p>"
+   "D": "<p>Force times displacement is energy. Dividing that product by angular frequency gives joule seconds, whereas power requires joules per second.</p>"
   }
  },
  "MCQ-20": {
@@ -222,11 +222,11 @@ Feynman.add('1-23', 'answers', {
  "MCQ-23": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Smaller loss gives smaller fractional bandwidth and a slower decay of stored energy.</p><p>Selectivity and response speed are opposing design considerations.</p>",
+  "why": "<p>For a lightly damped mode with a fixed central frequency, the power bandwidth is <span class=\"fl-inline\">\\Delta\\omega=\\omega_0/Q</span> while the amplitude decay time is <span class=\"fl-inline\">\\tau_A=2Q/\\omega_0</span>. A larger <span class=\"fl-inline\">Q</span> sharpens the frequency selection but increases the wait for the old oscillation to die away.</p>",
   "other": {
-   "A": "<p>Finite <i>Q</i> explicitly indicates loss.</p>",
-   "C": "<p>It reverses both consequences of increased <i>Q</i>.</p>",
-   "D": "<p>High <i>Q</i> lengthens rather than removes transients.</p>"
+   "A": "<p>The fractional energy lost per cycle is about <span class=\"fl-inline\">2\\pi/Q</span> for a weakly damped mode. A large finite <span class=\"fl-inline\">Q</span> still allows loss.</p>",
+   "C": "<p>The bandwidth varies inversely with <span class=\"fl-inline\">Q</span>, and the settling time grows with <span class=\"fl-inline\">Q</span>. A broader, faster response comes from more damping.</p>",
+   "D": "<p>After a drive change, the transient decays more slowly as the losses decrease. It can dominate a measurement taken too soon.</p>"
   }
  },
  "MCQ-24": {

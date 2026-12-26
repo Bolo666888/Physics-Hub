@@ -123,12 +123,12 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>With a complex drive <i>F<sub>0</sub>e<sup>iω t</sup></i>, the steady displacement amplitude is</p>",
+   "prompt": "<p>An oscillator obeys <span class=\"fl-inline\">m\\ddot x+c\\dot x+kx=F_0e^{i\\omega t}</span> with positive coefficients. What is the complex steady displacement coefficient <span class=\"fl-inline\">X</span> in <span class=\"fl-inline\">x=Xe^{i\\omega t}</span>?</p>",
    "choices": [
-    "<i>X=F<sub>0</sub>e<sup>−ct/m</sup></i>.",
-    "<i>X=F<sub>0</sub>/(k-mω<sup>2</sup>+icω)</i>.",
-    "<i>X=F<sub>0</sub>/(k+mω<sup>2</sup>+cω)</i>.",
-    "<i>X=(k-mω<sup>2</sup>+icω)/F<sub>0</sub></i>."
+    "<span class=\"fl-inline\">\\dfrac{F_0}{k}e^{-ct/m}</span>",
+    "<span class=\"fl-inline\">\\dfrac{F_0}{k-m\\omega^2+ic\\omega}</span>",
+    "<span class=\"fl-inline\">\\dfrac{F_0}{k+m\\omega^2+c\\omega}</span>",
+    "<span class=\"fl-inline\">\\dfrac{k-m\\omega^2+ic\\omega}{F_0}</span>"
    ],
    "section": "2"
   },
@@ -159,24 +159,24 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-14",
    "page": 7,
-   "prompt": "<p>As <i>ω→0</i>, the steady displacement approaches</p>",
+   "prompt": "<p>For a damped oscillator with positive stiffness <span class=\"fl-inline\">k</span>, what happens to the steady displacement as the angular frequency <span class=\"fl-inline\">\\omega</span> of a fixed-amplitude force tends to zero?</p>",
    "choices": [
-    "<i>F<sub>0</sub>/(mω<sup>2</sup>)</i>, opposite the force.",
+    "<span class=\"fl-inline\">F_0/(m\\omega^2)</span>, opposite the force",
     "zero with a quarter-cycle lag.",
-    "<i>F<sub>0</sub>/(cω)</i>.",
-    "<i>F<sub>0</sub>/k</i>, nearly in phase with the force."
+    "<span class=\"fl-inline\">F_0/(c\\omega)</span>",
+    "<span class=\"fl-inline\">F_0/k</span>, nearly in phase with the force"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-15",
    "page": 7,
-   "prompt": "<p>At very high frequency, the leading displacement amplitude is</p>",
+   "prompt": "<p>For a viscously damped mass and spring with fixed <span class=\"fl-inline\">m,c,k&gt;0</span> and drive amplitude <span class=\"fl-inline\">F_0</span>, what is the leading high-frequency displacement amplitude?</p>",
    "choices": [
-    "<i>F<sub>0</sub>/(mω<sup>2</sup>)</i>.",
-    "<i>F<sub>0</sub>/k</i>.",
-    "<i>F<sub>0</sub>/(cω)</i>.",
-    "<i>F<sub>0</sub>mω<sup>2</sup></i>."
+    "<span class=\"fl-inline\">F_0/(m\\omega^2)</span>",
+    "<span class=\"fl-inline\">F_0/k</span>",
+    "<span class=\"fl-inline\">F_0/(c\\omega)</span>",
+    "<span class=\"fl-inline\">F_0m\\omega^2/k^2</span>"
    ],
    "section": "2"
   },
