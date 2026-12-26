@@ -22,7 +22,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-03": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The perpendicular components give <i>|3+4i|=√(3<sup>2</sup>+4<sup>2</sup>)=5</i>.</p><p>The answer satisfies the triangle bounds <i>1≤|3+4i|≤7</i> and the right-triangle geometry.</p>",
+  "why": "<p>For the same angular frequency, add the complex coefficients before taking a magnitude. Their real and imaginary parts form the legs of a right triangle.</p><span class=\"fl-display\">Z=3+4i,\\qquad |Z|=\\sqrt{3^2+4^2}=5.</span><p>The phase relative to the first signal is <span class=\"fl-inline\">\\arctan(4/3)\\simeq53.1^\\circ</span>. The amplitude lies between the two collinear limits <span class=\"fl-inline\">4-3=1</span> and <span class=\"fl-inline\">4+3=7</span>.</p>",
   "other": {
    "A": "<p>Multiplying components does not compute a sum's modulus.</p>",
    "C": "<p>Adding magnitudes assumes the phasors point in the same direction.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-05": {
   "answer": "B",
   "page": 4,
-  "why": "<p>From <i>X=χF</i>, moduli give <i>|X|=|χ||F|</i>.</p><p>The argument of <i>χ</i> gives the response phase shift, complementing its gain.</p>",
+  "why": "<p>At fixed frequency take the modulus of <span class=\"fl-inline\">X=\\chi(\\omega)F</span>. Complex magnitudes multiply and the force amplitude is nonzero, so</p><span class=\"fl-display\">|X|=|\\chi(\\omega)|\\,|F|,\\qquad |\\chi|=\\frac{|X|}{|F|}.</span><p>For instance, a <span class=\"fl-inline\">2\\,\\mathrm N</span> drive producing a <span class=\"fl-inline\">6\\,\\mathrm{mm}</span> displacement amplitude gives <span class=\"fl-inline\">|\\chi|=3\\,\\mathrm{mm/N}</span>. The argument of <span class=\"fl-inline\">\\chi</span> specifies the phase shift separately.</p>",
   "other": {
    "A": "<p>Frequency is the independent argument of the susceptibility.</p>",
    "C": "<p>Energy loss also requires the phase and a power calculation.</p>",
@@ -192,7 +192,7 @@ Feynman.add('1-23', 'answers', {
  "MCQ-20": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A periodic steady state repeats its stored energy, so net input per cycle equals dissipative loss.</p><p>For viscous damping the loss is <span class=\"fl-inline\">\\tfrac12 c\\omega^2 A^2</span>.</p>",
+  "why": "<p>The mechanical energy returns to its starting value after one complete steady cycle. Its mean rate of change therefore vanishes. For a viscous force <span class=\"fl-inline\">-c\\dot x</span>, balancing work and dissipation gives</p><span class=\"fl-display\">\\langle P_{\\rm in}\\rangle=c\\langle\\dot x^2\\rangle</span><span class=\"fl-display\">=\\tfrac12c\\omega^2A^2.</span><p>The last step uses the mean square of a sinusoidal velocity of amplitude <span class=\"fl-inline\">\\omega A</span>. The energy dissipated in one cycle is this average power times the period.</p>",
   "other": {
    "A": "<p>Average stored energy is steady, so its cycle-average time derivative is zero.</p>",
    "B": "<p>Positive damping permits positive net input that replaces losses.</p>",
@@ -202,17 +202,17 @@ Feynman.add('1-23', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 7,
-  "why": "<p>With <i>Δω≈ c/m</i>, <i>Q=ω<sub>0</sub>/Δω≈ mω<sub>0</sub>/c</i>.</p><p>Large <i>Q</i> corresponds to small fractional energy loss per cycle.</p>",
+  "why": "<p>For a viscous force <span class=\"fl-inline\">-c\\dot x</span>, the power response falls to half its peak when <span class=\"fl-inline\">|k-m\\omega^2|=c\\omega</span>. The two positive roots have separation <span class=\"fl-inline\">\\Delta\\omega=c/m</span>. Thus</p><span class=\"fl-display\">Q=\\frac{\\omega_0}{\\Delta\\omega}=\\frac{m\\omega_0}{c}.</span><p>A smaller damping coefficient gives a narrower peak. For weak loss the fractional energy loss per cycle during free decay is approximately <span class=\"fl-inline\">2\\pi/Q</span>.</p>",
   "other": {
-   "A": "<p>At one frequency this ratio need not define the bandwidth-based quality factor.</p>",
+   "A": "<p>With drive force amplitude <span class=\"fl-inline\">F_0</span> and displacement amplitude <span class=\"fl-inline\">A</span>, this ratio has units of inverse seconds. A quality factor is dimensionless.</p>",
    "B": "<p>It is the reciprocal of the desired weak-loss measure.</p>",
-   "D": "<p>Substituting <i>k=mω<sub>0</sub><sup>2</sup></i> makes it another expression with the wrong dependence.</p>"
+   "D": "<p>Substituting <span class=\"fl-inline\">k=m\\omega_0^2</span> reduces this expression to <span class=\"fl-inline\">m/c</span>, a time. It still needs a frequency factor.</p>"
   }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 8,
-  "why": "<p>The bandwidth is <i>104-96=8 rad s<sup>−1</sup></i>, so <i>Q=100/8=12.5</i>.</p><p>Because angular frequency appears in both numerator and denominator, <i>Q</i> is dimensionless.</p>",
+  "why": "<p>Subtract the lower half-power frequency from the upper to obtain the full width. Divide the peak frequency by that width.</p><span class=\"fl-display\">\\Delta\\omega=(104-96)\\,\\mathrm{rad/s}=8\\,\\mathrm{rad/s},</span><span class=\"fl-display\">Q\\simeq\\frac{100}{8}=12.5.</span><p>The angular-frequency units cancel. The distance from the peak to one side is only about half the width and would overestimate <span class=\"fl-inline\">Q</span> by a factor of two.</p>",
   "other": {
    "A": "<p>Multiplying center and width gives a dimensional quantity, not <i>Q</i>.</p>",
    "B": "<p>Eight is the bandwidth, not the quality factor.</p>",
@@ -292,10 +292,10 @@ Feynman.add('1-23', 'answers', {
  "MCQ-30": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Equal reactance magnitudes cancel the imaginary impedance, minimizing <i>|Z|</i> for fixed <i>R</i>.</p><p>The cancellation gives <i>ω<sub>0</sub>=1/√(LC)</i>.</p>",
+  "why": "<p>For fixed driving voltage magnitude, <span class=\"fl-inline\">|I|=|V|/|Z|</span> is largest at the smallest impedance magnitude. In a series circuit,</p><span class=\"fl-display\">|Z|^2=R^2+\\left(\\omega L-\\frac1{\\omega C}\\right)^2.</span><p>The square vanishes when the reactance magnitudes match. This gives <span class=\"fl-inline\">\\omega_0=1/\\sqrt{LC}</span> and the finite peak current <span class=\"fl-inline\">|V|/R</span>.</p>",
   "other": {
    "B": "<p>Both written terms are positive magnitudes and cannot sum to zero.</p>",
-   "C": "<p>Zero resistance is neither required nor realistic for resonance.</p>",
+   "C": "<p>The resonance condition depends on both reactive elements. Changing <span class=\"fl-inline\">C</span> at fixed <span class=\"fl-inline\">R,L</span> changes the peak frequency.</p>",
    "D": "<p>Equality of dimensional component values is meaningless and not the condition.</p>"
   }
  },

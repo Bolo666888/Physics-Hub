@@ -27,7 +27,7 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-03",
    "page": 5,
-   "prompt": "<p>Two same-frequency signals have complex amplitudes <i>3</i> and <i>4i</i>. What is the resultant amplitude?</p>",
+   "prompt": "<p>Two same-frequency signals have complex amplitudes <span class=\"fl-inline\">3</span> and <span class=\"fl-inline\">4i</span> in the same units and time convention. What is the amplitude of their sum?</p>",
    "choices": [
     "<i>12</i>",
     "<i>5</i>",
@@ -51,7 +51,7 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-05",
    "page": 5,
-   "prompt": "<p>For <i>X=χ(ω)F</i>, what does <i>|χ|</i> represent?</p>",
+   "prompt": "<p>A sinusoidal force of complex amplitude <span class=\"fl-inline\">F\\ne0</span> produces a displacement with complex amplitude <span class=\"fl-inline\">X=\\chi(\\omega)F</span>. What does <span class=\"fl-inline\">|\\chi|</span> represent?</p>",
    "choices": [
     "The absolute frequency.",
     "Response amplitude per unit drive amplitude.",
@@ -231,7 +231,7 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>In mechanical steady state, average input power equals</p>",
+   "prompt": "<p>In a viscously damped oscillator driven into sinusoidal steady motion, average input power equals</p>",
    "choices": [
     "the time derivative of a constant positive stored energy.",
     "zero at every drive frequency.",
@@ -243,19 +243,19 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For weak damping, which expression estimates mechanical <i>Q</i>?</p>",
+   "prompt": "<p>For a weakly damped oscillator with mass <span class=\"fl-inline\">m</span>, stiffness <span class=\"fl-inline\">k</span>, natural angular frequency <span class=\"fl-inline\">\\omega_0</span> and viscous drag <span class=\"fl-inline\">-c\\dot x</span>, which expression estimates the mechanical quality factor <span class=\"fl-inline\">Q</span>?</p>",
    "choices": [
-    "<i>F<sub>0</sub>/(cA)</i>",
-    "<i>c/(mω<sub>0</sub>)</i>",
-    "<i>mω<sub>0</sub>/c</i>",
-    "<i>k/(cω<sub>0</sub><sup>2</sup>)</i>"
+    "<span class=\"fl-inline\">F_0/(cA)</span>",
+    "<span class=\"fl-inline\">c/(m\\omega_0)</span>",
+    "<span class=\"fl-inline\">m\\omega_0/c</span>",
+    "<span class=\"fl-inline\">k/(c\\omega_0^2)</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-22",
    "page": 9,
-   "prompt": "<p>A power resonance centered at <i>100 rad s<sup>−1</sup></i> has half-power points at <i>96</i> and <i>104 rad s<sup>−1</sup></i>. What is <i>Q</i>?</p>",
+   "prompt": "<p>A measured power resonance peaks near <span class=\"fl-inline\">100\\,\\mathrm{rad/s}</span>. Its half-power frequencies round to <span class=\"fl-inline\">96</span> and <span class=\"fl-inline\">104\\,\\mathrm{rad/s}</span>. What quality factor follows from the reported values?</p>",
    "choices": [
     "<i>800</i>",
     "<i>8</i>",
@@ -351,12 +351,12 @@ Feynman.add('1-23', 'practice', {
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>The series current is maximal when</p>",
+   "prompt": "<p>In a series RLC circuit with fixed positive <span class=\"fl-inline\">R,L,C</span> and fixed sinusoidal source voltage amplitude, when is the current amplitude largest?</p>",
    "choices": [
-    "<i>ω L=1/(ω C)</i>.",
-    "<i>ω L+1/(ω C)=0</i>.",
-    "<i>R=0</i> is imposed regardless of frequency.",
-    "<i>L=C</i> numerically."
+    "<span class=\"fl-inline\">\\omega L=1/(\\omega C)</span>",
+    "<span class=\"fl-inline\">\\omega L+1/(\\omega C)=0</span>",
+    "<span class=\"fl-inline\">\\omega=R/L</span> for every capacitance",
+    "<span class=\"fl-inline\">L=C</span> numerically"
    ],
    "section": "3"
   },
