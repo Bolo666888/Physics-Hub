@@ -24,10 +24,10 @@ Feynman.add('1-37', 'lessons', [
     "heading": "How stable should the frequency be?"
    },
    {
-    "body": "<p>Does probabilistic prediction mean the apparatus was poorly built?</p>",
+    "body": "<p>A model predicts that each of <span class=\"fl-inline\">1000</span> independent electrons lands in one detector bin with probability <span class=\"fl-inline\">0.10</span>. A run gives <span class=\"fl-inline\">105</span> counts. Does the departure from <span class=\"fl-inline\">100</span> imply a poorly built apparatus?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p>No. An ideal preparation can still predict a probability distribution over detector locations. Test the apparatus by repeating the preparation. The pattern of counts and its changes when the settings change can agree precisely with the predicted distribution even though the next landing point is uncertain.</p>"
+    "answer": "<p>The binomial count has mean <span class=\"fl-inline\">Np=100</span> and standard deviation</p><span class=\"fl-display\">\\sigma=\\sqrt{Np(1-p)}=\\sqrt{90}\\approx9.49.</span><p>A count of <span class=\"fl-inline\">105</span> is only <span class=\"fl-inline\">5/9.49\\approx0.53</span> standard deviations above the mean. Such a fluctuation is quite compatible with the model. Test calibration by repeating the preparation and comparing the distribution over many runs and settings. Even ideal measurements can have uncertain individual outcomes.</p>"
    }
   ]
  },
@@ -138,10 +138,10 @@ Feynman.add('1-37', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>If only one electron is in the apparatus at a time, what interferes?</p>",
+    "body": "<p>Only one electron is in the apparatus at a time. Two indistinguishable alternatives contribute amplitudes <span class=\"fl-inline\">0.20</span> and <span class=\"fl-inline\">0.20i</span> to one bin. What interferes? How does the bin probability change if the second contribution gains an additional phase <span class=\"fl-inline\">\\pi/2</span>?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p>The alternatives for a single electron to reach the same detector contribute amplitudes. When the two paths leave no distinguishing record, those amplitudes interfere. Each electron still gives one localized detection. The pattern builds up across many such events.</p>"
+    "answer": "<p>The two amplitudes describe ways for the same electron to reach this detector. Initially</p><span class=\"fl-display\">P=|0.20+0.20i|^2=0.080.</span><p>The phase change multiplies the second term by <span class=\"fl-inline\">i</span>, giving <span class=\"fl-inline\">P'=|0.20-0.20|^2=0</span>. Neither one-path probability has changed. Individual events are localized, and their accumulated distribution reveals the interference. A distinguishing path record would remove this phase dependence in the unsorted counts.</p>"
    }
   ]
  },

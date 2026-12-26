@@ -44,10 +44,10 @@ Feynman.add('1-38', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Does a narrow slit prove that the apparatus gave each electron one definite random kick?</p>",
+    "body": "<p>If the width <span class=\"fl-inline\">B</span> of a uniformly illuminated slit is halved at fixed wavelength, what happens to the transverse momentum at the first diffraction minimum? Does the pattern require one definite random kick per electron?</p>",
     "heading": "Concept Check 2",
     "kind": "check",
-    "answer": "<p><b>Resolution.</b> No. A recoil account can be consistent, but the diffraction pattern follows from the transmitted amplitude's wave-number spread and does not require a hidden definite kick.</p>"
+    "answer": "<p>From <span class=\"fl-inline\">\\sin\\theta=\\lambda/B</span> and <span class=\"fl-inline\">p=h/\\lambda</span>, the first minimum has transverse momentum magnitude</p><span class=\"fl-display\">|p_x|=p\\sin\\theta=\\frac{h}{B}.</span><p>It doubles if the slit width halves, provided the minimum still exists. This scale describes the first zero of the diffraction pattern. It is not an RMS spread. The transmitted amplitude already has a distribution of wave numbers. A recoil description can be consistent with the result without assigning each electron a hidden definite kick.</p>"
    }
   ]
  },
@@ -107,10 +107,10 @@ Feynman.add('1-38', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>Why does the electron not lower its energy indefinitely by approaching the proton?</p>",
+    "body": "<p>In the energy model <span class=\"fl-inline\">E(a)=A/a^2-B/a</span> the minimum is at <span class=\"fl-inline\">a_*=2A/B</span>. How much energy does it cost to halve that radius? Why does the electron fail to collapse into the proton?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p>Halve the radius of the localized state. The uncertainty in momentum roughly doubles, so the kinetic energy grows by a factor of four. The magnitude of the attractive energy only doubles. At sufficiently small radii the kinetic cost wins, and squeezing the state further raises its energy.</p>"
+    "answer": "<p>The localization energy grows fourfold, while the magnitude of the attraction only doubles. At <span class=\"fl-inline\">a_*/2=A/B</span> the terms cancel,</p><span class=\"fl-display\">E(a_*/2)=\\frac{B^2}{A}-\\frac{B^2}{A}=0.</span><p>The starting energy is <span class=\"fl-inline\">-B^2/(4A)</span>, so the required increase is <span class=\"fl-inline\">B^2/(4A)</span>. At still smaller radii the positive inverse-square term dominates. This rules out collapse within the model.</p>"
    }
   ]
  },
@@ -133,10 +133,10 @@ Feynman.add('1-38', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>If two transition frequencies add to a third, are all three lines guaranteed to be intense?</p>",
+    "body": "<p>Three levels have energies <span class=\"fl-inline\">0</span>, <span class=\"fl-inline\">2</span> and <span class=\"fl-inline\">5\\,\\mathrm{eV}</span>. Ignoring recoil, how are the possible one-photon transition frequencies related? Does this relation guarantee three intense lines?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p>No. The frequency sums follow from energy differences. Brightness also depends on how often the upper level is occupied and how strongly the two states couple to light. A weakly populated level can give a faint line even when the transition is allowed.</p>"
+    "answer": "<p>Label the levels from low to high. The two steps release <span class=\"fl-inline\">3\\,\\mathrm{eV}</span> and <span class=\"fl-inline\">2\\,\\mathrm{eV}</span>. A direct drop releases <span class=\"fl-inline\">5\\,\\mathrm{eV}</span>. Dividing by Planck's constant gives</p><span class=\"fl-display\">\\nu_{32}+\\nu_{21}=\\frac{(3+2)\\,\\mathrm{eV}}{h}=\\nu_{31}.</span><p>This arithmetic fixes the frequencies for allowed transitions. A weakly populated upper level or a vanishing transition amplitude can leave a line faint or absent.</p>"
    }
   ]
  },
