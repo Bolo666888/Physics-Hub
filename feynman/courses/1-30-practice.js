@@ -5,7 +5,7 @@ Feynman.add('1-30', 'practice', {
    "page": 4,
    "prompt": "<p>Which statement best relates interference and diffraction?</p>",
    "choices": [
-    "Both arise from coherent amplitude addition; their naming distinction is mostly conventional.",
+    "Both arise from coherent amplitude addition. Which name is used depends largely on the geometry.",
     "Interference applies only to matter waves, diffraction only to light.",
     "Diffraction adds intensities, while interference adds amplitudes.",
     "They are caused by unrelated physical interactions."
@@ -27,43 +27,43 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>At <i>φ=0</i>, <i>N</i> identical coherent sources produce peak intensity</p>",
+   "prompt": "<p>At a point where all <span class=\"fl-inline\">N</span> equal, coherent, identically polarized source fields arrive in phase, each contributes intensity <span class=\"fl-inline\">I_0</span> alone. What is the combined intensity there?</p>",
    "choices": [
-    "<i>I<sub>0</sub></i>",
-    "<i>NI<sub>0</sub></i>",
-    "<i>N<sup>2</sup>I<sub>0</sub></i>",
-    "<i>I<sub>0</sub>/N</i>"
+    "<span class=\"fl-inline\">I_0</span>",
+    "<span class=\"fl-inline\">NI_0</span>",
+    "<span class=\"fl-inline\">N^2I_0</span>",
+    "<span class=\"fl-inline\">I_0/N</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>The first zero adjacent to a principal maximum in phase occurs at</p>",
+   "prompt": "<p>For <span class=\"fl-inline\">N\\ge2</span> equal phasors with successive phase increment <span class=\"fl-inline\">\\phi</span>, where is the first zero at positive <span class=\"fl-inline\">\\phi</span> next to the principal maximum at zero?</p>",
    "choices": [
-    "<i>φ=π N</i>",
-    "<i>φ=π/N</i>",
-    "<i>φ=2π/N</i>",
-    "<i>φ=2π N</i>"
+    "<span class=\"fl-inline\">\\phi=\\pi N</span>",
+    "<span class=\"fl-inline\">\\phi=\\pi/N</span>",
+    "<span class=\"fl-inline\">\\phi=2\\pi/N</span>",
+    "<span class=\"fl-inline\">\\phi=2\\pi N</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>Six equal phasors have successive phase <i>60°</i>. Their resultant is</p>",
+   "prompt": "<p>Six phasors of magnitude <span class=\"fl-inline\">A&gt;0</span> have successive phase increment <span class=\"fl-inline\">60^\\circ</span>. What is the magnitude of their sum?</p>",
    "choices": [
-    "<i>6A</i>",
-    "zero",
-    "<i>3A</i>",
-    "<i>A√(6)</i>"
+    "<span class=\"fl-inline\">6A</span>",
+    "Zero",
+    "<span class=\"fl-inline\">3A</span>",
+    "<span class=\"fl-inline\">A\\sqrt6</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Why does an <i>N<sup>2</sup>I<sub>0</sub></i> directional peak not violate energy conservation?</p>",
+   "prompt": "<p>Why can a coherent array give a directional peak of <span class=\"fl-inline\">N^2 I_0</span> without violating energy conservation?</p>",
    "choices": [
     "Coherence narrows and redistributes the radiation pattern, with suppression elsewhere.",
     "Intensity is not related to energy flow.",
@@ -75,12 +75,12 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>For a line array with drive phase increment <i>α</i>, the adjacent-source phase toward angle <i>θ</i> is</p>",
+   "prompt": "<p>Use fields proportional to <span class=\"fl-inline\">e^{i(\\omega t-kr)}</span> for a line array of spacing <span class=\"fl-inline\">d</span>. At angle <span class=\"fl-inline\">\\theta</span> from broadside the next element has a path shorter by <span class=\"fl-inline\">d\\sin\\theta</span> and a drive phase advance <span class=\"fl-inline\">\\alpha</span>. What is its phase relative to the preceding element?</p>",
    "choices": [
-    "<i>α+(2π d/λ)sinθ</i>",
-    "<i>α+λ/(2π dsinθ)</i>",
-    "<i>2πα dcosθ</i>",
-    "<i>α<sup>2</sup>+d<sup>2</sup>θ<sup>2</sup></i>"
+    "<span class=\"fl-inline\">\\alpha+(2\\pi d/\\lambda)\\sin\\theta</span>",
+    "<span class=\"fl-inline\">\\alpha+\\lambda/(2\\pi d\\sin\\theta)</span>",
+    "<span class=\"fl-inline\">2\\pi\\alpha d\\cos\\theta</span>",
+    "<span class=\"fl-inline\">\\alpha^2+d^2\\theta^2</span>"
    ],
    "section": "1"
   },
@@ -99,7 +99,7 @@ Feynman.add('1-30', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Which change most directly suppresses sidelobes of a finite array?</p>",
+   "prompt": "<p>Which change most directly suppresses sidelobes relative to the main peak of a uniformly spaced, coherent finite array?</p>",
    "choices": [
     "Smoothly tapering element amplitudes toward the edges",
     "Increasing every amplitude equally",

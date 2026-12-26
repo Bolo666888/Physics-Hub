@@ -2,7 +2,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Both phenomena arise when complex wave contributions with stable relative phase are summed and the squared magnitude is detected.</p><p><b>Diagnostic note.</b> Few-source patterns are often called interference and many-source or aperture patterns diffraction, but the calculation principle is continuous.</p>",
+  "why": "<p>For a set of coherent contributions the detector responds to the squared magnitude of the field sum.</p><span class=\"fl-display\">I\\propto\\left|\\sum_j A_j e^{i\\phi_j}\\right|^2.</span><p>Two separated slits suggest the name interference. Subdividing one wide slit into many strips and adding their fields gives a diffraction calculation. The number and geometry of contributions change, while the addition rule stays the same.</p>",
   "other": {
    "B": "<p>Light, sound, water waves, and matter waves can all show both effects.</p>",
    "C": "<p>Coherent diffraction also requires amplitude addition before intensity is formed.</p>",
@@ -22,7 +22,7 @@ Feynman.add('1-30', 'answers', {
  "MCQ-03": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The field is <i>NA</i>; squaring relative to one-source field gives <i>N<sup>2</sup>I<sub>0</sub></i>.</p><p><b>Diagnostic note.</b> The sharper angular pattern compensates for high peak intensity in energy bookkeeping.</p>",
+  "why": "<p>At <span class=\"fl-inline\">\\phi=0</span> each source produces the same phasor <span class=\"fl-inline\">A</span> at the detector. Sum the fields first and compare the squared magnitude with that due to one source.</p><span class=\"fl-display\">E=NA,\\qquad \\frac{I}{I_0}=\\frac{|NA|^2}{|A|^2}=N^2.</span><p>For instance, four aligned sources give a peak sixteen times the single-source intensity. This is a peak in a particular direction, not an integral over the pattern.</p>",
   "other": {
    "A": "<p>This would ignore every source except one.</p>",
    "B": "<p><i>N</i> is the scale for incoherent intensity addition, not in-phase field addition.</p>",
@@ -32,40 +32,40 @@ Feynman.add('1-30', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 7,
-  "why": "<p>Setting <i>Nφ/2=π</i> gives <i>φ=2π/N</i>, provided the denominator is nonzero.</p><p><b>Diagnostic note.</b> Peak phase width scales inversely with <i>N</i>.</p>",
+  "why": "<p>For equal amplitudes the array factor is proportional to <span class=\"fl-inline\">\\sin(N\\phi/2)/\\sin(\\phi/2)</span>. Move to positive phase from the central maximum. The first new numerator zero occurs at</p><span class=\"fl-display\">N\\phi/2=\\pi,\\qquad \\phi=\\frac{2\\pi}{N}.</span><p>For <span class=\"fl-inline\">N\\ge2</span> the denominator there is <span class=\"fl-inline\">\\sin(\\pi/N)\\ne0</span>. The corresponding zero on the opposite side is at <span class=\"fl-inline\">-2\\pi/N</span>, giving a full central width of <span class=\"fl-inline\">4\\pi/N</span> in phase.</p>",
   "other": {
    "A": "<p>This grows with source count instead of narrowing the peak.</p>",
-   "B": "<p>It is too small by a factor of two for the numerator's first zero.</p>",
+   "B": "<p>At <span class=\"fl-inline\">\\pi/N</span> the numerator is <span class=\"fl-inline\">\\sin(\\pi/2)=1</span>. The first cancellation requires twice this phase increment.</p>",
    "D": "<p>This represents many complete turns, not the nearest zero.</p>"
   }
  },
  "MCQ-05": {
   "answer": "B",
   "page": 7,
-  "why": "<p>Six <i>60°</i> steps form a closed regular hexagon, so the vector sum is zero.</p><p><b>Diagnostic note.</b> Here <i>Nφ=360°</i>, the first-zero closure condition.</p>",
+  "why": "<p>Label the six contributions in order. Each has a partner three steps later, separated by <span class=\"fl-inline\">3(60^\\circ)=180^\\circ</span>.</p><span class=\"fl-display\">Ae^{ij\\pi/3}+Ae^{i(j+3)\\pi/3}=0.</span><p>The pairs with <span class=\"fl-inline\">j=0,1,2</span> exhaust the sum. Placed head to tail, the six arrows therefore close a regular hexagon.</p>",
   "other": {
    "A": "<p><i>6A</i> occurs when all six arrows align, not when they span a full circle.</p>",
    "C": "<p>Pairing some arrows does not leave a three-arrow remainder; opposite pairs cancel.</p>",
-   "D": "<p>Root-sum-square applies to unrelated orthogonal components, not this coherent polygon.</p>"
+   "D": "<p>A root-mean-square sum of unrelated phases would have this scale. The fixed phases here pair every arrow with an opposite arrow.</p>"
   }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Constructive directions become bright while destructive directions lose intensity; the angular distribution changes.</p><p><b>Diagnostic note.</b> Peak height alone is not total power; integrate over direction and include source work.</p>",
+  "why": "<p>A peak value describes a direction. To see how the pattern compensates, average the ideal equal-amplitude array factor over a full phase interval. Every cross term <span class=\"fl-inline\">e^{i(j-k)\\phi}</span> with <span class=\"fl-inline\">j\\ne k</span> integrates to zero.</p><span class=\"fl-display\">\\frac1{2\\pi}\\int_0^{2\\pi}\\left|\\sum_{j=0}^{N-1} e^{ij\\phi}\\right|^2d\\phi=N.</span><p>The maximum is <span class=\"fl-inline\">N^2</span> but the phase average is only <span class=\"fl-inline\">N</span>. To obtain actual radiated power, integrate the weighted pattern over solid angle and account for the power supplied to the coupled sources.</p>",
   "other": {
-   "B": "<p>Electromagnetic intensity measures energy flux.</p>",
-   "C": "<p>The coherent array does not grant each oscillator extra energy by decree; drive and coupling must be included.</p>",
+   "B": "<p>Intensity measures power per unit area. To obtain total power one must integrate the outward flux over a surrounding surface.</p>",
+   "C": "<p>Coupling can affect the required drive power, but one bright direction alone does not determine the work done on each oscillator.</p>",
    "D": "<p>The peak can persist for steady monochromatic excitation.</p>"
   }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 7,
-  "why": "<p>The drive adds <i>α</i>, and adjacent propagation path adds <i>kdsinθ</i>.</p><p><b>Diagnostic note.</b> Setting the total increment to <i>2π m</i> locates steered principal directions.</p>",
+  "why": "<p>With the specified convention the next radiator has a phasor advance <span class=\"fl-inline\">\\alpha</span> at emission and is closer to the observer by <span class=\"fl-inline\">d\\sin\\theta</span>. The shorter propagation distance reduces its phase lag by <span class=\"fl-inline\">kd\\sin\\theta</span>.</p><span class=\"fl-display\">\\phi=\\alpha+\\frac{2\\pi d}{\\lambda}\\sin\\theta.</span><p>A principal maximum occurs whenever <span class=\"fl-inline\">\\phi=2\\pi m</span> for an integer <span class=\"fl-inline\">m</span>. Changing the drive phase can therefore steer a peak without moving the sources.</p>",
   "other": {
    "B": "<p>Phase grows with path difference rather than its reciprocal.</p>",
-   "C": "<p>It is dimensionally and geometrically wrong.</p>",
+   "C": "<p>The length <span class=\"fl-inline\">d</span> requires a wave number to give a phase. This expression would also erase the propagation phase whenever <span class=\"fl-inline\">\\alpha=0</span>.</p>",
    "D": "<p>Phase contributions add linearly, not as squared lengths.</p>"
   }
  },
@@ -76,13 +76,13 @@ Feynman.add('1-30', 'answers', {
   "other": {
    "A": "<p>It is too narrow by nearly a factor of six.</p>",
    "B": "<p>This corresponds roughly to half the correct wavelength-to-aperture ratio.</p>",
-   "D": "<p>This would correspond to <i>λ/L=0.100</i>.</p>"
+   "D": "<p>This angle has sine about <span class=\"fl-inline\">0.10</span>. It gives two wavelengths of path difference across the opening, locating the second null.</p>"
   }
  },
  "MCQ-09": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Edge taper removes the abrupt aperture discontinuity and lowers sidelobes, though it broadens the main lobe.</p><p><b>Diagnostic note.</b> Apodization trades angular sharpness and peak gain for lower sidelobes.</p>",
+  "why": "<p>For prescribed element weights <span class=\"fl-inline\">w_j</span>, the field pattern is a weighted sum.</p><span class=\"fl-display\">E(\\phi)=\\sum_j w_j e^{ij\\phi}.</span><p>Uniform weights stop abruptly at the edges. Reducing the outer weights smoothly makes the edge transition gentler and typically lowers the sidelobes relative to the main peak. The central peak generally broadens because the strongly illuminated region is shorter.</p>",
   "other": {
    "B": "<p>Uniform scaling raises all field magnitudes without changing the normalized pattern.</p>",
    "C": "<p>Random phases destroy the desired coherent beam rather than selectively suppress sidelobes.</p>",
