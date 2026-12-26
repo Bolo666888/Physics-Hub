@@ -4,9 +4,9 @@ Feynman.add('2-27', 'answers', {
   "page": 5,
   "why": "<p>Imagine charge in box A falls by <span class=\"fl-inline\">1\\,\\mathrm C</span> while the charge in a distant box B increases by the same amount. Their sum is fixed. If no current crosses either box, the changes violate local conservation in each box separately.</p>",
   "other": {
-   "B": "<p>Density may change when flux crosses the boundary.</p>",
-   "C": "<p>A total can remain fixed through disconnected loss and gain.</p>",
-   "D": "<p>It applies to arbitrary small regions.</p>"
+   "B": "<p>Pass a charged bunch through a small box. Its density rises as charge enters and falls as charge leaves, with the same total charge in the larger system throughout.</p>",
+   "C": "<p>A loss in A can cancel a gain in B in this sum. The sum alone gives no account of transport across either boundary.</p>",
+   "D": "<p>A charged sphere can keep a steady excess of positive charge with no current. Local balance constrains changes and allows a nonzero initial charge.</p>"
   }
  },
  "MCQ-02": {
@@ -14,9 +14,9 @@ Feynman.add('2-27', 'answers', {
   "page": 5,
   "why": "<p>Positive divergence measures net current leaving a small volume per unit volume. Its negative gives the local rate of charge accumulation. Integrating over a fixed volume and applying the divergence theorem gives</p><span class=\"fl-display\">\\frac{d}{dt}\\int_V\\rho\\,dV=-\\oint_{\\partial V}\\mathbf J\\cdot d\\mathbf a.</span>",
   "other": {
-   "B": "<p>The sum has mismatched units and types.</p>",
-   "C": "<p>The time derivative and units are missing.</p>",
-   "D": "<p>A scalar cannot equal a vector curl.</p>"
+   "B": "<p>At a point with net outflow, this sign would give increasing charge density. The outward current must deplete the charge inside.</p>",
+   "C": "<p>This is the special case of a steady density. It excludes the accumulation of charge on a capacitor plate as it charges.</p>",
+   "D": "<p>The conventional current already includes the transported charge per volume. For a single carrier species <span class=\"fl-inline\">\\mathbf J=\\rho\\mathbf v</span>, so multiplying again counts that density twice.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('2-27', 'answers', {
   "page": 6,
   "why": "<p>With the normal pointing out, the continuity equation sets the enclosed charge rate equal to minus the net outward current. For example, <span class=\"fl-inline\">+2\\,\\mathrm A</span> outward means <span class=\"fl-inline\">dQ/dt=-2\\,\\mathrm{C/s}</span>. Reversing every current reverses that rate.</p>",
   "other": {
-   "B": "<p>A positive increase would require negative net outward current. The sign convention here makes inflow negative.</p>",
-   "C": "<p>No creation is implied.</p>",
-   "D": "<p>The integral is explicitly positive.</p>"
+   "B": "<p>An increase requires more signed charge flowing in than out. That would give a negative integral with this outward normal.</p>",
+   "C": "<p>The flux fixes a derivative. A box initially carrying <span class=\"fl-inline\">-3\\,\\mathrm C</span> can lose <span class=\"fl-inline\">1\\,\\mathrm C</span> of positive charge and end up at <span class=\"fl-inline\">-4\\,\\mathrm C</span>.</p>",
+   "D": "<p>Currents of <span class=\"fl-inline\">3\\,\\mathrm A</span> out and <span class=\"fl-inline\">1\\,\\mathrm A</span> in give a positive integral despite the inward current on one patch.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('2-27', 'answers', {
   "page": 6,
   "why": "<p>Suppose two events separated along <span class=\"fl-inline\">x</span> have <span class=\"fl-inline\">\\Delta t=0</span> and <span class=\"fl-inline\">\\Delta x\\ne0</span>. A frame moving along <span class=\"fl-inline\">x</span> assigns them a time difference</p><span class=\"fl-display\">\\Delta t'=-\\frac{\\gamma v\\Delta x}{c^2}.</span><p>The local relation <span class=\"fl-inline\">\\partial_\\mu J^\\mu=0</span> holds in every frame without relying on a simultaneous transfer between distant points.</p>",
   "other": {
-   "A": "<p>Units are unrelated to the issue.</p>",
-   "B": "<p>They transform events but do not forbid them.</p>",
-   "D": "<p>For separated events a boost along the separation changes their coordinate-time difference.</p>"
+   "A": "<p>A spacelike separation has no frame in which the events coincide in space. For <span class=\"fl-inline\">\\Delta t=0</span> the longitudinal separation becomes <span class=\"fl-inline\">\\gamma\\Delta x</span>.</p>",
+   "B": "<p>Reversing a boost along the separation reverses the sign of the transformed time difference. Either event can occur first in the new coordinates.</p>",
+   "D": "<p>Equality of the charges refers to what is transferred. The Lorentz transformation of the times also involves the distance between the two events.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('2-27', 'answers', {
   "page": 6,
   "why": "<p>For a continuously differentiable current in a volume with a piecewise smooth closed boundary, use the divergence theorem with the outward normal.</p><span class=\"fl-display\">\\oint_{\\partial V}\\mathbf J\\cdot d\\mathbf a=\\int_V\\nabla\\cdot\\mathbf J\\,dV</span><p>A singular source inside calls for a weak formulation or explicit treatment of the singularity.</p>",
   "other": {
-   "A": "<p>No quadratic equation is involved.</p>",
-   "B": "<p>It does not convert surface to volume.</p>",
-   "D": "<p>The circulation form of Stokes's theorem relates a line integral to a surface integral of a curl. Here the required volume integrand is a divergence.</p>"
+   "A": "<p>Divergence counts excess outward flux per volume with a positive sign. The minus sign belongs in the relation of outward current to the rate of change of charge.</p>",
+   "B": "<p>Sources and sinks of equal strengths cancel in the net flux. The absolute value would make their contributions add.</p>",
+   "D": "<p>The curl measures circulation. For <span class=\"fl-inline\">\\mathbf J=k\\mathbf r</span> the curl vanishes while the divergence is <span class=\"fl-inline\">3k</span>, giving a finite flux for <span class=\"fl-inline\">k\\ne0</span>.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('2-27', 'answers', {
   "page": 7,
   "why": "<p>A continuous residual that is positive at a point stays positive throughout some small neighborhood. Its integral there cannot be zero. The same argument excludes a negative value. For a point charge, use <span class=\"fl-inline\">\\rho=q\\delta^3(\\mathbf x-\\mathbf r(t))</span> and <span class=\"fl-inline\">\\mathbf J=\\rho\\dot{\\mathbf r}</span> in the integrated or distributional equation.</p>",
   "other": {
-   "A": "<p>Opposing errors in two regions can cancel in one total. Repeating the test on small volumes prevents that cancellation from hiding a local violation.</p>",
-   "B": "<p>Local inference uses arbitrary volumes.</p>",
-   "D": "<p>Spatially varying fields can satisfy local balance.</p>"
+   "A": "<p>The function <span class=\"fl-inline\">R=x</span> integrates to zero on a cube centered at the origin. The two halves still have opposite nonzero residuals.</p>",
+   "B": "<p>Put the origin at that center. A residual proportional to <span class=\"fl-inline\">x</span> still cancels between the two hemispheres for every radius.</p>",
+   "D": "<p>A sine wave with one complete period across each cell averages to zero in each one. Resolving smaller regions reveals its variation.</p>"
   }
  },
  "MCQ-07": {
@@ -64,9 +64,9 @@ Feynman.add('2-27', 'answers', {
   "page": 7,
   "why": "<p>A moving boundary of velocity <span class=\"fl-inline\">\\mathbf w</span> sweeps charge into or out of the volume. The Reynolds transport theorem adds that swept amount to the integral of the local rate, giving the relative-current form</p><span class=\"fl-display\">\\frac{dQ}{dt}=-\\oint_{\\partial V(t)}(\\mathbf J-\\rho\\mathbf w)\\cdot d\\mathbf a .</span><p>A surface moving with a single carrier population encloses a fixed amount when <span class=\"fl-inline\">\\mathbf J=\\rho\\mathbf w</span>.</p>",
   "other": {
-   "A": "<p>Relative flux generally remains.</p>",
-   "C": "<p>Local conservation remains valid. The set of points included in the integral changes with time, which changes how the rate is computed.</p>",
-   "D": "<p>A moving surface still has normals.</p>"
+   "A": "<p>Even in a stationary charge cloud with <span class=\"fl-inline\">\\mathbf J=0</span>, an expanding surface encloses more charge. The swept volume contributes to the balance.</p>",
+   "C": "<p>A boundary moving with the charges has <span class=\"fl-inline\">\\mathbf J=\\rho\\mathbf w</span>. The plus sign would double the current when there is no relative crossing.</p>",
+   "D": "<p>Holding the boundary fixed would set this expression to zero. Charges can still cross that fixed boundary with current density <span class=\"fl-inline\">\\mathbf J</span>.</p>"
   }
  },
  "MCQ-08": {
@@ -74,9 +74,9 @@ Feynman.add('2-27', 'answers', {
   "page": 8,
   "why": "<p>The component <span class=\"fl-inline\">\\Pi_{ij}</span> records transport of the <span class=\"fl-inline\">i</span> component of momentum through a plane normal to <span class=\"fl-inline\">j</span>. This allows sideways transfer as well as normal pressure. Energy is a scalar, so its flux <span class=\"fl-inline\">\\mathbf S</span> requires only the direction of crossing.</p>",
   "other": {
-   "A": "<p>Stress and momentum flux are common tensor quantities.</p>",
-   "B": "<p>Momentum is a vector.</p>",
-   "C": "<p>Scalar-quantity flux is a vector.</p>"
+   "A": "<p>A shearing force transfers tangential momentum through the surface. An isotropic pressure describes only a special case.</p>",
+   "B": "<p>Rotate the surface from perpendicular to parallel to a beam. The crossing rate changes while the beam momentum direction stays fixed.</p>",
+   "C": "<p>A particle moving obliquely can carry <span class=\"fl-inline\">x</span> momentum across a plane of constant <span class=\"fl-inline\">y</span>. That contribution is an off-diagonal entry.</p>"
   }
  },
  "MCQ-09": {
@@ -84,9 +84,9 @@ Feynman.add('2-27', 'answers', {
   "page": 8,
   "why": "<p>Draw a closed surface and label its outward normal. If only field energy is counted, <span class=\"fl-inline\">\\mathbf J\\cdot\\mathbf E</span> represents power transferred to matter per volume. Counting both fields and matter cancels that internal exchange, while material energy crossing the surface must still be included.</p>",
   "other": {
-   "A": "<p>That must be justified.</p>",
-   "B": "<p>Sources and accumulation may be present.</p>",
-   "C": "<p>Material transport may be essential.</p>"
+   "A": "<p>A capacitor can store energy while it charges. Whether input equals output depends on how much energy accumulates in the chosen system.</p>",
+   "B": "<p>If the charges and fields are both inside the energy account, work on the charges transfers energy internally. Counting it again as an external loss double counts it.</p>",
+   "C": "<p>A pulse may enter one face and leave through another. Both contributions enter the change of stored energy.</p>"
   }
  },
  "MCQ-10": {
@@ -94,9 +94,9 @@ Feynman.add('2-27', 'answers', {
   "page": 8,
   "why": "<p>In SI take <span class=\"fl-inline\">J^\\mu=(c\\rho,\\mathbf J)</span> with <span class=\"fl-inline\">x^0=ct</span>. Contracting the derivative with the current cancels the two time-component conversion factors.</p><span class=\"fl-display\">\\partial_\\mu J^\\mu=\\partial_t\\rho+\\nabla\\cdot\\mathbf J=0</span><p>This scalar equation states the local balance in every inertial frame.</p>",
   "other": {
-   "A": "<p>Derivative and current are not generally equal.</p>",
-   "C": "<p>A conserved current need not vanish.</p>",
-   "D": "<p>A static charge distribution with <span class=\"fl-inline\">\\rho\\ne0</span> and <span class=\"fl-inline\">\\mathbf J=0</span> has a nonzero four-current norm while obeying continuity.</p>"
+   "A": "<p>A steady circulating current can have nonzero spatial curl while its divergence vanishes. The antisymmetric derivatives would forbid such a flow.</p>",
+   "C": "<p>A static charge cloud can have a nonuniform density. These equations would force every component to be constant in both space and time.</p>",
+   "D": "<p>In the rest frame of nonzero stationary charge density the current has only a time component. Its squared length has magnitude <span class=\"fl-inline\">c^2\\rho^2</span>, yet charge is conserved.</p>"
   }
  },
  "MCQ-11": {

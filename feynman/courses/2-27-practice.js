@@ -3,24 +3,24 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>What distinguishes local conservation from global constancy?</p>",
+   "prompt": "<p>What must a local conservation law for signed charge establish beyond constancy of the total in an isolated system?</p>",
    "choices": [
-    "Local conservation requires density change to be connected to boundary flux.",
-    "Local conservation forbids any density change.",
-    "Global constancy always supplies a current.",
-    "Local conservation applies only to the whole universe."
+    "The change of charge in any fixed subvolume equals the net charge carried in through its boundary.",
+    "Charge density at each point must be time independent.",
+    "The sum over all subvolumes is constant, even if internal currents are unspecified.",
+    "Each subvolume must contain as much positive charge as negative charge."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Which equation expresses local charge conservation?</p>",
+   "prompt": "<p>Which equation expresses local charge conservation for an arbitrary time-dependent density <span class=\"fl-inline\">\\rho</span> and conventional current density <span class=\"fl-inline\">\\mathbf J</span>?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\partial_t\\rho+\\nabla\\cdot\\mathbf J=0</span>",
-    "<span class=\"fl-inline\">\\rho+\\mathbf J=0</span>",
-    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf J=\\rho</span>",
-    "<span class=\"fl-inline\">\\partial_t\\rho=\\nabla\\times\\mathbf J</span>"
+    "<span class=\"fl-inline\">\\partial_t\\rho-\\nabla\\cdot\\mathbf J=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf J=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot(\\rho\\mathbf J)=-\\partial_t\\rho</span>"
    ],
    "section": "1"
   },
@@ -29,10 +29,10 @@ Feynman.add('2-27', 'practice', {
    "page": 6,
    "prompt": "<p>With an outward normal, what does <span class=\"fl-inline\">\\oint_{\\partial V}\\mathbf J\\cdot\\hat{\\mathbf n}\\,da&gt;0</span> imply about signed charge inside a fixed volume?</p>",
    "choices": [
-    "Net charge is leaving the volume.",
+    "Enclosed signed charge is decreasing.",
     "Enclosed charge must increase.",
-    "Charge is necessarily created inside.",
-    "The current vanishes."
+    "The enclosed charge is positive.",
+    "Every patch of the surface carries outward current."
    ],
    "section": "1"
   },
@@ -41,57 +41,57 @@ Feynman.add('2-27', 'practice', {
    "page": 6,
    "prompt": "<p>A proposed model makes charge disappear here and reappear far away at the same instant, with no intervening current. Why is its appeal to simultaneity problematic in relativity?</p>",
    "choices": [
-    "Charge has no units.",
-    "Lorentz transformations forbid all distant events.",
+    "The two events must take place at the same position in a moving frame.",
+    "Every moving frame assigns the disappearance an earlier time.",
     "Distant simultaneity depends on inertial frame.",
-    "Every observer agrees on simultaneity."
+    "Since charge is invariant, the time difference must also be invariant."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which theorem converts a closed outward flux into a volume integral of the current divergence?</p>",
+   "prompt": "<p>A fixed region <span class=\"fl-inline\">V</span> has outward normal <span class=\"fl-inline\">\\hat{\\mathbf n}</span>. Which identity converts its total outward current into a volume integral for a smooth <span class=\"fl-inline\">\\mathbf J</span>?</p>",
    "choices": [
-    "The quadratic formula.",
-    "The chain rule.",
-    "The divergence theorem.",
-    "Stokes's theorem for a line integral only."
+    "<span class=\"fl-inline\">\\displaystyle\\oint_{\\partial V}\\mathbf J\\cdot d\\mathbf a=-\\int_V\\nabla\\cdot\\mathbf J\\,dV</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\oint_{\\partial V}\\mathbf J\\cdot d\\mathbf a=\\int_V|\\nabla\\cdot\\mathbf J|\\,dV</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\oint_{\\partial V}\\mathbf J\\cdot d\\mathbf a=\\int_V\\nabla\\cdot\\mathbf J\\,dV</span>",
+    "<span class=\"fl-inline\">\\displaystyle\\oint_{\\partial V}\\mathbf J\\cdot d\\mathbf a=\\int_V\\hat{\\mathbf n}_0\\cdot(\\nabla\\times\\mathbf J)\\,dV</span> for a fixed unit vector <span class=\"fl-inline\">\\hat{\\mathbf n}_0</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>When can an arbitrary-volume integral balance imply a pointwise equation?</p>",
+   "prompt": "<p>A continuous residual <span class=\"fl-inline\">R=\\partial_t\\rho+\\nabla\\cdot\\mathbf J</span> integrates to zero. Which family of tests suffices to conclude <span class=\"fl-inline\">R=0</span> at every point of an open region?</p>",
    "choices": [
-    "Whenever one chosen surface gives zero flux.",
-    "Only when the volume is the entire universe.",
-    "When it holds for every sufficiently small volume and fields are regular enough.",
-    "Only for constant densities."
+    "One test on the whole region.",
+    "Tests on every ball centered at a single fixed point.",
+    "Tests on every sufficiently small ball about each point.",
+    "Tests on a fixed grid of equal cells, one integral per cell."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>What changes for a moving control volume?</p>",
+   "prompt": "<p>A closed surface moves locally with velocity <span class=\"fl-inline\">\\mathbf w</span>. Which current density belongs in its outward flux when computing the loss of enclosed charge?</p>",
    "choices": [
-    "Every flux becomes zero.",
-    "Boundary motion adds a transport term.",
-    "Conservation becomes invalid.",
-    "The outward normal ceases to exist."
+    "<span class=\"fl-inline\">\\mathbf J</span> alone",
+    "<span class=\"fl-inline\">\\mathbf J-\\rho\\mathbf w</span>",
+    "<span class=\"fl-inline\">\\mathbf J+\\rho\\mathbf w</span>",
+    "<span class=\"fl-inline\">\\rho\\mathbf w</span> alone"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p>Why does momentum flux require a tensor?</p>",
+   "prompt": "<p>For a surface of arbitrary orientation, why is a rank-two tensor needed to describe general momentum flux in three dimensions?</p>",
    "choices": [
-    "Tensors are needed only for gravity.",
-    "Momentum has no direction.",
-    "Flux is always a scalar.",
+    "The flux is always normal to the surface, so one pressure value fixes it.",
+    "A separate scalar is needed for each component of momentum, independent of the surface normal.",
+    "Only the three diagonal components can represent physical transfers.",
     "Each of three momentum components can cross in three spatial directions."
    ],
    "section": "6"
@@ -101,9 +101,9 @@ Feynman.add('2-27', 'practice', {
    "page": 7,
    "prompt": "<p>What is the first step in a control-volume conservation problem?</p>",
    "choices": [
-    "Assume steady state.",
-    "Set every divergence to zero.",
-    "Ignore matter crossing the surface.",
+    "Assume inflow and outflow must be equal.",
+    "Include Joule heating as an external loss for any choice of subsystem.",
+    "Count only the flux through the face nearest the source.",
     "Declare the subsystem and orient the complete boundary."
    ],
    "section": "2"
@@ -111,12 +111,12 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-10",
    "page": 8,
-   "prompt": "<p>Which covariant equation expresses conservation of electric charge?</p>",
+   "prompt": "<p>Which covariant relation must hold for every conserved electric four-current <span class=\"fl-inline\">J^\\mu</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\partial_\\mu=J_\\mu</span>",
+    "<span class=\"fl-inline\">\\partial_\\mu J_\\nu-\\partial_\\nu J_\\mu=0</span>",
     "<span class=\"fl-inline\">\\partial_\\mu J^\\mu=0</span>",
-    "<span class=\"fl-inline\">J^\\mu=0</span>",
-    "<span class=\"fl-inline\">J^\\mu J_\\mu=0</span> always"
+    "<span class=\"fl-inline\">\\partial_\\nu J^\\mu=0</span> for all <span class=\"fl-inline\">\\mu,\\nu</span>",
+    "<span class=\"fl-inline\">J^\\mu J_\\mu=0</span>"
    ],
    "section": "1"
   },
