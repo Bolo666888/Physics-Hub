@@ -279,7 +279,7 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>A <i>2.0 kg</i> body and a <i>3.0 kg</i> body approach with a relative speed of <i>5.0 m/s</i> and stick. How much translational kinetic energy is converted to internal forms?</p>",
+   "prompt": "<p>Isolated carts of masses <span class=\"fl-inline\">2.0\\,\\mathrm{kg}</span> and <span class=\"fl-inline\">3.0\\,\\mathrm{kg}</span> approach head-on with relative speed <span class=\"fl-inline\">5.0\\,\\mathrm{m/s}</span> and stick without rotating. How much translational kinetic energy becomes internal energy?</p>",
    "choices": [
     "<i>30 J</i>",
     "<i>15 J</i>",
@@ -303,7 +303,7 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>A <i>1.0 kg</i> cart moving at <i>+4.0 m/s</i> collides elastically with a stationary <i>3.0 kg</i> cart. What are <i>(v<sub>1f</sub>,v<sub>2f</sub>)</i>?</p>",
+   "prompt": "<p>In a head-on elastic collision, a <span class=\"fl-inline\">1.0\\,\\mathrm{kg}</span> cart moving at <span class=\"fl-inline\">+4.0\\,\\mathrm{m/s}</span> hits a stationary <span class=\"fl-inline\">3.0\\,\\mathrm{kg}</span> cart. What are the final velocities in that order?</p>",
    "choices": [
     "<i>(0,+4.0) m/s</i>",
     "<i>(+2.0,+2.0) m/s</i>",
@@ -327,7 +327,7 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>Two bodies approach with relative speed <i>8.0 m/s</i> and separate with relative speed <i>2.0 m/s</i>. What is their coefficient of restitution?</p>",
+   "prompt": "<p>Two bodies approach in a straight line at a relative speed of <span class=\"fl-inline\">8.0\\,\\mathrm{m/s}</span> and rebound along that line with relative speed <span class=\"fl-inline\">2.0\\,\\mathrm{m/s}</span>. What is the coefficient of restitution?</p>",
    "choices": [
     "<i>0.25</i>",
     "<i>0.40</i>",
@@ -363,11 +363,11 @@ Feynman.add('1-10', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>A projectile and launcher have equal and opposite momentum magnitudes after firing. In Newtonian mechanics, which object has greater kinetic energy?</p>",
+   "prompt": "<p>After firing, a projectile and launcher of different masses have equal and opposite nonzero momenta. In Newtonian mechanics, which object has greater kinetic energy?</p>",
    "choices": [
     "The heavier object, always",
     "They have equal kinetic energies.",
-    "The lighter object, because <i>K=p<sup>2</sup>/(2m)</i>",
+    "The lighter object",
     "The one moving backward"
    ],
    "section": "4"

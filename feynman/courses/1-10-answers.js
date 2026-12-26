@@ -222,7 +222,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-23": {
   "answer": "A",
   "page": 9,
-  "why": "<p><span class=\"fl-inline\">\\mu=m_1m_2/(m_1+m_2)</span> gives <span class=\"fl-inline\">(2.0)(3.0)/5.0=1.2\\,\\mathrm{kg}</span>.</p><p><b>Diagnostic idea:</b> Reduced mass is always smaller than either positive constituent mass, so <i>1.2 kg</i> is the only plausible option even before arithmetic.</p>",
+  "why": "<p>In relative motion the inverse masses add. Solving <span class=\"fl-inline\">1/\\mu=1/m_1+1/m_2</span> gives</p><span class=\"fl-display\">\\mu=\\frac{m_1m_2}{m_1+m_2}</span><span class=\"fl-display\">=\\frac{(2.0)(3.0)}{2.0+3.0}\\,\\mathrm{kg}=1.2\\,\\mathrm{kg}.</span><p>Each inverse mass is positive, so <span class=\"fl-inline\">\\mu</span> must be less than the smaller mass. This excludes the other three options even before doing the division.</p>",
   "other": {
    "B": "<p><i>2.5 kg</i> is the arithmetic average of the masses, not the reduced mass.</p>",
    "C": "<p><i>5.0 kg</i> is the total mass. It describes center-of-mass motion rather than the effective inertia of relative motion.</p>",
@@ -232,7 +232,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 10,
-  "why": "<p>A sticking collision converts <span class=\"fl-inline\">\\tfrac12(1.2)(5.0)^2=15\\,\\mathrm J</span> of relative translational kinetic energy to internal forms.</p><p><b>Diagnostic idea:</b> The loss depends on relative speed, not the common drift velocity. It is the same in every Galilean inertial frame.</p>",
+  "why": "<p>Work in the center-of-mass frame, where the two bodies end at rest. The reduced mass is <span class=\"fl-inline\">\\mu=(2.0)(3.0)/(2.0+3.0)=1.2\\,\\mathrm{kg}</span>. The initial relative kinetic energy is therefore</p><span class=\"fl-display\">K_{\\rm rel}=\\tfrac12\\mu v_{\\rm rel}^2</span><span class=\"fl-display\">=\\tfrac12(1.2\\,\\mathrm{kg})(5.0\\,\\mathrm{m/s})^2=15\\,\\mathrm J.</span><p>In another Galilean frame the center of mass may move, but its kinetic energy is the same before and after the impact. The loss is still <span class=\"fl-inline\">15\\,\\mathrm J</span>.</p>",
   "other": {
    "A": "<p><i>30 J</i> omits the factor of one-half in <span class=\"fl-inline\">K_{\\rm rel}=\\tfrac12\\mu v_{\\rm rel}^2</span>.</p>",
    "C": "<p>Multiplying reduced mass by relative speed, <i>(1.2)(5.0)</i>, gives a momentum-like value, not energy.</p>",
@@ -242,7 +242,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-25": {
   "answer": "D",
   "page": 10,
-  "why": "<p>Momentum and kinetic-energy equations for equal masses imply exchange of velocities. The incident cart stops and the initially stationary target departs at the incident speed.</p><p><b>Diagnostic idea:</b> In the center-of-momentum frame, an elastic collision reverses both equal and opposite velocities; transforming back produces the exchange rule.</p>",
+  "why": "<p>Let the incident speed be <span class=\"fl-inline\">u&gt;0</span>. For equal masses the center of mass moves at <span class=\"fl-inline\">u/2</span>. Subtract this drift to get incoming velocities <span class=\"fl-inline\">+u/2</span> and <span class=\"fl-inline\">-u/2</span>. An elastic head-on rebound reverses both in that frame. Add the drift back to obtain</p><span class=\"fl-display\">v_{1f}=-u/2+u/2=0</span><span class=\"fl-display\">v_{2f}=u/2+u/2=u.</span><p>The target carries away the original momentum and kinetic energy.</p>",
   "other": {
    "A": "<p>Shared half-speed is the equal-mass perfectly inelastic result, which conserves momentum but loses kinetic energy.</p>",
    "B": "<p>If the incident mass simply reversed while the target stayed still, total momentum would reverse and violate conservation.</p>",
@@ -252,7 +252,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-26": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Elastic formulas give <i>v<sub>1f</sub>=[(1-3)/(1+3)]4=-2 m/s</i> and <span class=\"fl-inline\">v_{2f}=\\frac{2(1)}{4}(4\\,\\mathrm{m/s})=+2\\,\\mathrm{m/s}</span>.</p><p><b>Diagnostic idea:</b> Check both ledgers: final momentum <i>-2+3(2)=4</i> and final kinetic energy <i>2+6=8 J</i>, matching the initial values.</p>",
+  "why": "<p>The initial momentum is <span class=\"fl-inline\">4.0\\,\\mathrm{kg\\,m/s}</span> and the total mass is <span class=\"fl-inline\">4.0\\,\\mathrm{kg}</span>. The center of mass therefore travels at <span class=\"fl-inline\">+1.0\\,\\mathrm{m/s}</span>. Subtracting this gives incoming velocities <span class=\"fl-inline\">(+3,-1)</span> in meters per second. Reverse these for the elastic rebound, then restore the drift.</p><span class=\"fl-display\">(v_{1f},v_{2f})=(-3+1,1+1)\\,\\mathrm{m/s}</span><span class=\"fl-display\">=(-2,+2)\\,\\mathrm{m/s}.</span><p>The final momentum is <span class=\"fl-inline\">(-2+6)\\,\\mathrm{kg\\,m/s}</span> and the final energy is <span class=\"fl-inline\">(2+6)\\,\\mathrm J</span>. Both match the initial values.</p>",
   "other": {
    "A": "<p>A light incident cart cannot hand its full <i>4.0 m/s</i> speed to a three-times-heavier target while conserving kinetic energy and momentum.</p>",
    "B": "<p>Equal final velocities mean the carts stick, so this is an inelastic proposal. It also gives total momentum <i>8 kg m/s</i>, twice the initial value.</p>",
@@ -262,7 +262,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-27": {
   "answer": "B",
   "page": 10,
-  "why": "<p>By definition, <i>e</i> is relative separation speed divided by relative approach speed along the line of impact.</p><p><b>Diagnostic idea:</b> Restitution is an empirical kinematic relation, not a conservation law. Momentum remains the accompanying balance equation.</p>",
+  "why": "<p>For an impact with <span class=\"fl-inline\">v_{1i}&gt;v_{2i}</span> and the first body initially behind the second, the gap closes at <span class=\"fl-inline\">v_{1i}-v_{2i}</span>. After rebound it opens at <span class=\"fl-inline\">v_{2f}-v_{1f}</span>. Restitution compares those two rates,</p><span class=\"fl-display\">e=\\frac{v_{2f}-v_{1f}}{v_{1i}-v_{2i}}.</span><p>This measured property of the encounter supplies one equation. Momentum conservation supplies another if external impulse is negligible.</p>",
   "other": {
    "A": "<p>Total momentum ratio is one for any isolated collision, so it cannot distinguish elasticity or measure rebound behavior.</p>",
    "C": "<p>Energy ratios depend on masses and center-of-mass motion. They are not generally equal to <i>e</i>, though relative kinetic energy scales with <i>e<sup>2</sup></i> in the simple model.</p>",
@@ -272,7 +272,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-28": {
   "answer": "A",
   "page": 11,
-  "why": "<p><i>e=v<sub>sep</sub>/v<sub>app</sub>=2.0/8.0=0.25</i>.</p><p><b>Diagnostic idea:</b> For an ordinary passive collision, <i>0≤ e≤1</i>. The value <i>0.25</i> signals a strongly inelastic rebound but not complete sticking.</p>",
+  "why": "<p>The two speeds are already relative speeds, so no individual masses are needed. Put the speed after impact in the numerator.</p><span class=\"fl-display\">e=\\frac{v_{\\rm sep}}{v_{\\rm app}}=\\frac{2.0}{8.0}=0.25.</span><p>A positive value means the bodies separate. In a head-on collision with unchanged masses, the fraction of relative kinetic energy retained is <span class=\"fl-inline\">e^2=1/16</span>.</p>",
   "other": {
    "B": "<p><i>0.40</i> does not follow from the stated ratio and may reflect subtracting or misreading one of the speeds.</p>",
    "C": "<p><i>4.0</i> reverses the ratio. It would describe separation four times faster than approach, contrary to the data.</p>",
@@ -282,7 +282,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-29": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Internal chemical energy can become kinetic energy. Fragment momenta can be large but sum vectorially to the initial zero total.</p><p><b>Diagnostic idea:</b> Explosions are often called superelastic interactions: translational kinetic energy increases while total energy and total momentum remain conserved.</p>",
+  "why": "<p>Consider two fragments. In the original rest frame their momenta can be <span class=\"fl-inline\">\\mathbf p</span> and <span class=\"fl-inline\">-\\mathbf p</span>, whose sum is zero. For nonrelativistic fragments their kinetic energies add,</p><span class=\"fl-display\">K_f=\\frac{p^2}{2m_1}+\\frac{p^2}{2m_2}&gt;0</span><p>for nonzero <span class=\"fl-inline\">p</span>. The decrease in stored chemical energy can supply the increase in kinetic energy without changing the total momentum.</p>",
   "other": {
    "B": "<p>Zero total momentum does not mean every fragment momentum or kinetic energy is zero. Opposite vectors cancel while positive kinetic energies add.</p>",
    "C": "<p>An isolated system cannot acquire net momentum from its own internal release; the other fragments must balance the largest fragment's momentum.</p>",
@@ -302,7 +302,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Since <i>K=p<sup>2</sup>/(2m)</i>, the smaller mass has the larger kinetic energy at the same <i>|p|</i>. Its speed is correspondingly greater.</p><p><b>Diagnostic idea:</b> Momentum is linear in velocity while kinetic energy is quadratic. Equal-and-opposite momenta do not imply equal shares of released energy.</p>",
+  "why": "<p>At equal nonzero momentum magnitudes, <span class=\"fl-inline\">v=p/m</span>. Substituting into the kinetic energy gives <span class=\"fl-inline\">K=p^2/(2m)</span>. If <span class=\"fl-inline\">M</span> denotes the launcher mass and <span class=\"fl-inline\">m</span> the projectile mass, then</p><span class=\"fl-display\">\\frac{K_{\\rm projectile}}{K_{\\rm launcher}}=\\frac{M}{m}.</span><p>For a launcher a hundred times as massive, the projectile takes a hundred times as much kinetic energy as the launcher.</p>",
   "other": {
    "A": "<p>For equal momentum magnitude <i>p</i>, kinetic energy is inversely proportional to mass, not directly proportional to it.</p>",
    "B": "<p>Equal momenta imply equal kinetic energies only if the masses are also equal. A projectile-launcher pair generally has very unequal masses.</p>",
@@ -312,7 +312,7 @@ Feynman.add('1-10', 'answers', {
  "MCQ-32": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Exhaust receives backward momentum, while the remaining rocket receives forward momentum. Rocket plus exhaust retains the original total momentum.</p><p><b>Diagnostic idea:</b> A rocket pushes on its exhaust, not on air or \"space.\" The exhaust is the reaction partner and momentum carrier.</p>",
+  "why": "<p>Consider a short burst in a frame where the rocket was initially at rest. Include both the remaining rocket and the expelled gas. With no external impulse their total momentum remains zero.</p><span class=\"fl-display\">\\mathbf p_{\\rm rocket}=-\\mathbf p_{\\rm exhaust}.</span><p>The engine accelerates the exhaust backward, so the rocket gains forward momentum. This exchange works with no surrounding atmosphere.</p>",
   "other": {
    "A": "<p>Vacuum cannot exert an ordinary supporting normal force, and no atmosphere is needed for propulsion.</p>",
    "B": "<p>A conventional rocket expels material. Mass-energy conversion may power the process, but forward momentum cannot appear without compensating momentum elsewhere.</p>",
