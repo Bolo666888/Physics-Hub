@@ -211,8 +211,8 @@ Feynman.add('2-39', 'practice', {
    "choices": [
     "Pure shear creates a principal tensile stress on a plane rotated by <span class=\"fl-inline\">45^\\circ</span>.",
     "There is no tensile stress in torsion.",
-    "Gravity selects the crack.",
-    "Every material fails at the same angle."
+    "The direction of gravity fixes the helix independently of the applied torque.",
+    "All failure mechanisms select the same fracture angle."
    ],
    "section": "4"
   },
@@ -257,9 +257,9 @@ Feynman.add('2-39', 'practice', {
    "page": 8,
    "prompt": "<p>In the zero-pressure central-force lattice model, what is a Cauchy relation?</p>",
    "choices": [
-    "A requirement of cubic symmetry alone.",
+    "An equality implied by cubic symmetry alone.",
     "A universal law for polymers.",
-    "The continuity equation for fluids.",
+    "A constraint on displacement imposed solely by mass conservation.",
     "An extra equality predicted by a restricted central-force crystal model."
    ],
    "section": "5"
@@ -269,9 +269,9 @@ Feynman.add('2-39', 'practice', {
    "page": 8,
    "prompt": "<p>Which observation most directly identifies the polarization of a linearly polarized bulk elastic wave?</p>",
    "choices": [
-    "Only wave color.",
-    "Specimen mass without motion.",
-    "The sign of temperature.",
+    "The frequency alone.",
+    "The mass density alone.",
+    "The peak displacement magnitude alone.",
     "Particle displacement direction relative to propagation."
    ],
    "section": "3"
@@ -281,10 +281,10 @@ Feynman.add('2-39', 'practice', {
    "page": 8,
    "prompt": "<p>Why can minimizing a potential be used to find a stable equilibrium in a conservative elastic problem?</p>",
    "choices": [
-    "For conservative elasticity, stable equilibrium minimizes total potential subject to boundaries.",
-    "Stress is always zero.",
-    "Kinetic energy is maximal.",
-    "Boundary conditions never matter."
+    "A strict local minimum resists small allowed disturbances by an increase in total potential.",
+    "Every stress must vanish in equilibrium.",
+    "The kinetic energy is maximal in a static equilibrium.",
+    "The constraints never affect the energy test."
    ],
    "section": "2"
   },
@@ -293,10 +293,10 @@ Feynman.add('2-39', 'practice', {
    "page": 8,
    "prompt": "<p>When does linear strain become unreliable?</p>",
    "choices": [
-    "Whenever a ruler is used.",
+    "Whenever the absolute displacement is large, even for a pure translation.",
     "Only when stress is zero.",
     "For every homogeneous deformation.",
-    "When displacement gradients or rotations are not small."
+    "When finite rotations or displacement gradients make quadratic terms significant."
    ],
    "section": "1"
   },

@@ -172,42 +172,82 @@ Feynman.add('2-39', 'answers', {
  "MCQ-18": {
   "answer": "A",
   "page": 11,
-  "why": "<p>In the local axial and circumferential directions the two shear entries are equal and the normal entries vanish. The principal stresses are <span class=\"fl-inline\">+\\lvert\\tau\\rvert</span> and <span class=\"fl-inline\">-\\lvert\\tau\\rvert</span>. Their axes lie at <span class=\"fl-inline\">45^\\circ</span> to the original axes. Tension can therefore open an inclined crack.</p>"
+  "why": "<p>In the local axial and circumferential directions the two shear entries are equal and the normal entries vanish. The principal stresses are <span class=\"fl-inline\">+\\lvert\\tau\\rvert</span> and <span class=\"fl-inline\">-\\lvert\\tau\\rvert</span>. Their axes lie at <span class=\"fl-inline\">45^\\circ</span> to the original axes. Tension can therefore open an inclined crack.</p>",
+  "other": {
+   "B": "<p>Normal stress is zero on the initial axial and tangential coordinate planes. A rotated normal can have a positive traction projection.</p>",
+   "C": "<p>Reversing the shear reverses which diagonal is in tension even with gravity unchanged. The local stress directions explain the inclination.</p>",
+   "D": "<p>Brittle fracture can follow a tensile opening criterion. A ductile specimen may instead deform strongly on planes of large shear.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 12,
-  "why": "<p>With constant strain and a fixed elastic modulus, an ideal spring would hold the same stress. A time-dependent decrease means some internal degree of freedom can rearrange and relieve elastic loading even when the ends remain fixed.</p>"
+  "why": "<p>With constant strain and a fixed elastic modulus, an ideal spring would hold the same stress. A time-dependent decrease means some internal degree of freedom can rearrange and relieve elastic loading even when the ends remain fixed.</p>",
+  "other": {
+   "A": "<p>With the ends held, internal elastic energy can be converted to heat. The absence of further boundary work is consistent with relaxation.</p>",
+   "B": "<p>In a spring and dashpot connected in series, a finite viscosity sets the relaxation time. The stress can fall gradually.</p>",
+   "D": "<p>A rigid-body description lacks the internal strains needed to store and redistribute the initial deformation.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 12,
-  "why": "<p>For each initially relaxed spring, a small extension <span class=\"fl-inline\">\\Delta\\ell</span> costs <span class=\"fl-inline\">k(\\Delta\\ell)^2/2</span>. Express each extension in terms of strain, count each bond once and divide the sum by volume. Matching the quadratic coefficients gives the stiffnesses.</p>"
+  "why": "<p>For each initially relaxed spring, a small extension <span class=\"fl-inline\">\\Delta\\ell</span> costs <span class=\"fl-inline\">k(\\Delta\\ell)^2/2</span>. Express each extension in terms of strain, count each bond once and divide the sum by volume. Matching the quadratic coefficients gives the stiffnesses.</p>",
+  "other": {
+   "A": "<p>Equilibrium length fixes the location of an energy minimum. Its curvature can vary at the same minimum position.</p>",
+   "C": "<p>Counting atoms alone misses how many bonds stretch in a given direction and the force needed for each extension.</p>",
+   "D": "<p>Different strains sample different projections along the bonds. Even isotropic symmetry generally leaves two independent stiffnesses.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The endpoints differ in displacement by <span class=\"fl-inline\">(\\nabla\\mathbf u)\\mathbf R</span>. Project this difference onto the unit vector <span class=\"fl-inline\">\\mathbf R/R</span>. Only the symmetric part survives the projection. The result has dimensions of length, as an extension must.</p>"
+  "why": "<p>The endpoints differ in displacement by <span class=\"fl-inline\">(\\nabla\\mathbf u)\\mathbf R</span>. Project this difference onto the unit vector <span class=\"fl-inline\">\\mathbf R/R</span>. Only the symmetric part survives the projection. The result has dimensions of length, as an extension must.</p>",
+  "other": {
+   "A": "<p>The trace has no units. Dividing it by length squared gives the wrong dimensions and ignores the bond orientation.</p>",
+   "C": "<p>Products <span class=\"fl-inline\">R_iR_j</span> are symmetric under index interchange. Contracting them with an antisymmetric rotation always gives zero.</p>",
+   "D": "<p>A uniform dilation <span class=\"fl-inline\">e=aI</span> stretches every bond by <span class=\"fl-inline\">aR</span> to first order. Zero extension cannot hold for all strains.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "D",
   "page": 13,
-  "why": "<p>In a simple unstressed Bravais lattice with central pair forces, the bond energy involves four factors of the same direction vector. Extra index permutations then equate stiffnesses. In a cubic example the prediction is <span class=\"fl-inline\">C_{12}=C_{44}</span>.</p>"
+  "why": "<p>In a simple unstressed Bravais lattice with central pair forces, the bond energy involves four factors of the same direction vector. Extra index permutations then equate stiffnesses. In a cubic example the prediction is <span class=\"fl-inline\">C_{12}=C_{44}</span>.</p>",
+  "other": {
+   "A": "<p>Cubic symmetry leaves three independent elastic constants. Equating two of those constants demands an additional microscopic assumption.</p>",
+   "B": "<p>Directional bonding, internal rearrangements and other interactions can violate a central-pair prediction. A polymer has no general obligation to obey it.</p>",
+   "C": "<p>Conservation of mass applies broadly. A Cauchy relation instead connects specific entries of a solid’s elastic stiffness tensor.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Track a small part of the material over a cycle and compare the direction of its motion with the direction of phase advance. A particle may move along the wave vector or across it. Its oscillation direction identifies the linear polarization.</p>"
+  "why": "<p>Track a small part of the material over a cycle and compare the direction of its motion with the direction of phase advance. A particle may move along the wave vector or across it. Its oscillation direction identifies the linear polarization.</p>",
+  "other": {
+   "A": "<p>Two differently polarized modes can have the same frequency. Their directions of vibration would still differ.</p>",
+   "B": "<p>A density measurement gives no directional information about how a material point moves during a cycle.</p>",
+   "C": "<p>An amplitude gives the size of the oscillation. A longitudinal and a transverse wave can have the same displacement amplitude.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Equilibrium requires the first variation of total potential to vanish for every displacement respecting the constraints. A positive second variation gives a strict local minimum. The external forces and prescribed displacements are part of the specification.</p>"
+  "why": "<p>Equilibrium requires the first variation of total potential to vanish for every displacement respecting the constraints. A positive second variation gives a strict local minimum. The external forces and prescribed displacements are part of the specification.</p>",
+  "other": {
+   "B": "<p>A bar held at a fixed extension can be in equilibrium with a nonzero tensile stress. The constraint supplies balancing forces.</p>",
+   "C": "<p>In static equilibrium the material may be entirely at rest. The relevant test compares potential energies of nearby admissible shapes.</p>",
+   "D": "<p>Changing a fixed end to a free end changes the allowed variations. A minimum under one set of constraints need not persist under another.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 15,
-  "why": "<p>The exact change of squared length includes a term quadratic in the displacement gradient. Dropping it is safe only when the deformation permits that approximation. A large rigid rotation is a useful counterexample even though it causes no actual strain.</p>"
+  "why": "<p>The exact change of squared length includes a term quadratic in the displacement gradient. Dropping it is safe only when the deformation permits that approximation. A large rigid rotation is a useful counterexample even though it causes no actual strain.</p>",
+  "other": {
+   "A": "<p>A long body can translate through a large distance without any relative displacement between neighboring points. The gradient governs the approximation.</p>",
+   "B": "<p>A stress-free rotation can be arbitrarily small, and a small strain can carry finite stress. A stress value alone cannot set the kinematic error.</p>",
+   "C": "<p>A uniform gradient can be small. For a uniform extension of one part in a thousand the omitted quadratic term is much smaller than the linear one.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "C",
