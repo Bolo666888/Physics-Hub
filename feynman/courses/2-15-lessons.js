@@ -280,10 +280,10 @@ Feynman.add('2-15', 'lessons', [
     "body": "<p>A sample of thickness <span class=\"fl-inline\">L=3.0\\,\\mathrm{mm}</span> has <span class=\"fl-inline\">\\epsilon=4\\epsilon_0</span>, <span class=\"fl-inline\">\\sigma=2.0\\times10^{-4}\\,\\mathrm{S/m}</span> and is driven at <span class=\"fl-inline\">1.0\\,\\mathrm{MHz}</span>. Use <span class=\"fl-inline\">\\epsilon_0=8.85\\times10^{-12}\\,\\mathrm{F/m}</span>. Estimate the vacuum crossing phase and compare the two current amplitudes.</p><p><b>Solution.</b> The vacuum phase scale is small.</p><span class=\"fl-display\">\\frac{2\\pi f L}{c}=\\frac{2\\pi(10^6)(0.0030)}{3.0\\times10^8}\\simeq6.3\\times10^{-5}.</span><p>For the currents in this sample, use the stated constitutive law.</p><span class=\"fl-display\">\\frac{J_{\\rm disp,0}}{J_{\\rm cond,0}}=\\frac{2\\pi(10^6)(4)(8.85\\times10^{-12})}{2.0\\times10^{-4}}\\simeq1.11.</span><p>The two contributions are comparable despite the small crossing phase. The vacuum phase estimates a geometric scale. It does not measure the phase lag due to the material.</p>"
    },
    {
-    "heading": "Self-check · Combining currents in phase",
+    "heading": "Self-check · Adding currents in quadrature",
     "kind": "check",
     "body": "<p>For the sample above, the applied field varies as <span class=\"fl-inline\">\\cos\\omega t</span>. If the conduction current amplitude is <span class=\"fl-inline\">1.0\\,\\mathrm{mA}</span>, what is the amplitude of the sum of conduction and displacement currents? Assume a common plane cross section.</p>",
-    "answer": "<p>The displacement term is proportional to the time derivative of the field. It leads the Ohmic term by a quarter cycle. Add the perpendicular phasors to find</p><span class=\"fl-display\">I_{\\rm total,0}\\simeq\\sqrt{1.0^2+1.11^2}\\,\\mathrm{mA}\\simeq1.49\\,\\mathrm{mA}.</span><p>The two maxima occur at different instants. Adding their peak magnitudes would overestimate the measured amplitude.</p>"
+    "answer": "<p>The displacement term is proportional to the time derivative of the field. It leads the Ohmic term by a quarter cycle. Keep one more digit in the current ratio and add the perpendicular phasors to find</p><span class=\"fl-display\">I_{\\rm total,0}\\simeq\\sqrt{1.0^2+1.112^2}\\,\\mathrm{mA}\\simeq1.5\\,\\mathrm{mA}.</span><p>The two maxima occur at different instants. Adding their peak magnitudes would overestimate the measured amplitude.</p>"
    }
   ]
  },
