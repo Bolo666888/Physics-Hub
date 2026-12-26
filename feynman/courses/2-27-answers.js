@@ -424,9 +424,9 @@ Feynman.add('2-27', 'answers', {
   "page": 22,
   "why": "<p>In vacuum the momentum per unit volume is the energy flux divided by <span class=\"fl-inline\">c^2</span>. Substituting the field expression and using <span class=\"fl-inline\">1/(\\mu_0 c^2)=\\epsilon_0</span> gives</p><span class=\"fl-display\">\\mathbf g=\\frac{\\mathbf S}{c^2}=\\epsilon_0\\mathbf E\\times\\mathbf B.</span><p>The SI units are momentum per cubic meter.</p>",
   "other": {
-   "A": "<p>The product has incorrect dimensions.</p>",
-   "B": "<p>Energy flux divided by one power of <span class=\"fl-inline\">c</span> has units of pressure. Momentum density requires one more inverse power.</p>",
-   "C": "<p>The factor is inverted.</p>"
+   "A": "<p>Both field contributions are already included in the wave relation <span class=\"fl-inline\">S=cu</span>. A factor of one half would give only half the observed impulse for complete absorption.</p>",
+   "B": "<p>Dividing a flux in <span class=\"fl-inline\">\\mathrm{W/m^2}</span> by a speed gives <span class=\"fl-inline\">\\mathrm{J/m^3}</span>. To obtain momentum per volume one more division by speed is needed.</p>",
+   "C": "<p>The conversion must reduce <span class=\"fl-inline\">\\mathrm{kg/s^3}</span> to <span class=\"fl-inline\">\\mathrm{kg/(m^2\\,s)}</span>. Multiplying by a squared speed moves both exponents in the wrong direction.</p>"
   }
  },
  "MCQ-44": {
@@ -434,9 +434,9 @@ Feynman.add('2-27', 'answers', {
   "page": 22,
   "why": "<p>In a traveling plane wave, the momentum density points along <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span>, in the direction of propagation. The coefficient follows from substituting <span class=\"fl-inline\">\\mathbf S=\\mathbf E\\times\\mathbf B/\\mu_0</span> into <span class=\"fl-inline\">\\mathbf g=\\mathbf S/c^2</span>.</p>",
   "other": {
-   "A": "<p>This is not a vector and mixes units.</p>",
-   "B": "<p>The coefficient is <span class=\"fl-inline\">1/(\\mu_0c^2)</span> after converting flux to momentum density. This equals <span class=\"fl-inline\">\\epsilon_0</span>.</p>",
-   "D": "<p>This is a scalar.</p>"
+   "A": "<p>For <span class=\"fl-inline\">\\mathbf E</span> along <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">\\mathbf B</span> along <span class=\"fl-inline\">y</span>, the momentum of a plane wave is along <span class=\"fl-inline\">+z</span>. Reversing the order reverses that prediction.</p>",
+   "B": "<p>This gives the energy flux. To convert it to momentum density, divide by <span class=\"fl-inline\">c^2</span> and use the vacuum relation <span class=\"fl-inline\">\\mu_0\\epsilon_0 c^2=1</span>.</p>",
+   "D": "<p>Even a pulse capable of pushing a mirror has perpendicular electric and magnetic fields in the plane-wave limit. This dot product would assign it zero momentum.</p>"
   }
  },
  "MCQ-45": {
@@ -444,9 +444,9 @@ Feynman.add('2-27', 'answers', {
   "page": 23,
   "why": "<p>For energy density <span class=\"fl-inline\">u</span> moving in one direction, <span class=\"fl-inline\">S=cu</span> and <span class=\"fl-inline\">g=S/c^2=u/c</span>. Integrate over the pulse volume to find</p><span class=\"fl-display\">P=\\int\\frac{u}{c}\\,dV=\\frac Uc .</span><p>A target that fully absorbs the pulse receives this much forward impulse in the absence of other momentum transfers.</p>",
   "other": {
-   "B": "<p>That resembles mass equivalent, not photon momentum.</p>",
-   "C": "<p>Light transfers momentum.</p>",
-   "D": "<p>The speed factor is inverted.</p>"
+   "B": "<p>Energy divided by speed squared has the dimensions of mass. A momentum also requires one power of speed in the numerator relative to those mass units.</p>",
+   "C": "<p>Two equally energetic counterpropagating pulses could have zero total momentum. Here every contribution travels in the same direction and adds.</p>",
+   "D": "<p>Multiplying <span class=\"fl-inline\">\\mathrm{kg\\,m^2/s^2}</span> by <span class=\"fl-inline\">\\mathrm{m/s}</span> introduces extra length and inverse-time factors. Dividing by speed gives <span class=\"fl-inline\">\\mathrm{kg\\,m/s}</span>.</p>"
   }
  },
  "MCQ-46": {
@@ -454,9 +454,9 @@ Feynman.add('2-27', 'answers', {
   "page": 23,
   "why": "<p>A surface element of area <span class=\"fl-inline\">A</span> intercepts energy <span class=\"fl-inline\">IA\\Delta t</span> in time <span class=\"fl-inline\">\\Delta t</span>. Complete absorption transfers momentum <span class=\"fl-inline\">IA\\Delta t/c</span>. Dividing by the area and the time gives</p><span class=\"fl-display\">p_{\\rm abs}=\\frac Ic .</span><p>A perfect mirror would reverse the incoming momentum and receive twice the pressure.</p>",
   "other": {
-   "B": "<p>This is the incident momentum per unit volume. Pressure is momentum crossing unit area per unit time, which brings in the speed <span class=\"fl-inline\">c</span>.</p>",
-   "C": "<p>That is the ideal reflecting value.</p>",
-   "D": "<p>The speed factor is inverted.</p>"
+   "B": "<p>This is the incident momentum per unit volume. Each second a length <span class=\"fl-inline\">c</span> times one second of the beam reaches the target, converting density into momentum flux.</p>",
+   "C": "<p>A stationary mirror sends the incoming momentum back in the opposite direction. Absorption removes it from the beam once, with no return beam.</p>",
+   "D": "<p>The expected pressure has units <span class=\"fl-inline\">\\mathrm{N/m^2}</span>. Dividing the incident power per area by speed converts watts to newtons. Multiplication cannot do that.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('2-27', 'answers', {
   "page": 23,
   "why": "<p>An incident packet carries forward momentum <span class=\"fl-inline\">U/c</span>. Reversing it gives the beam a momentum change of <span class=\"fl-inline\">-2U/c</span>. For an opaque surface reflecting fraction <span class=\"fl-inline\">R</span> and absorbing the rest, the pressure is</p><span class=\"fl-display\">p=\\frac{I}{c}[(1-R)+2R]=(1+R)\\frac Ic .</span><p>The mirror limit <span class=\"fl-inline\">R=1</span> doubles the absorber pressure at the same intensity.</p>",
   "other": {
-   "B": "<p>It remains <i>c</i>.</p>",
-   "C": "<p>Reflection from an ideal stationary surface preserves the reflected packet's energy. Its momentum direction reverses.</p>",
-   "D": "<p>The incident beam carries momentum.</p>"
+   "B": "<p>The incident and reflected energy fluxes have opposite normal directions. A stationary perfect mirror takes no net energy from a steady beam.</p>",
+   "C": "<p>Reflection at a stationary ideal mirror preserves the photon frequency. The momentum changes sign while its magnitude stays fixed.</p>",
+   "D": "<p>The outgoing beam carries negative normal momentum. Including that outgoing contribution explains the extra impulse on the mirror.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('2-27', 'answers', {
   "page": 24,
   "why": "<p>The flux must specify both the transported momentum component and the surface orientation. With the convention <span class=\"fl-inline\">\\mathbf f=\\nabla\\cdot\\mathbf T-\\partial_t\\mathbf g</span>, the Maxwell stress gives the traction</p><span class=\"fl-display\">t_i=\\sum_j T_{ij}n_j .</span><p>The outward field momentum flux per unit area is the negative of this traction.</p>",
   "other": {
-   "A": "<p>It gives energy flux and momentum density, not full momentum flux.</p>",
-   "B": "<p>The scalar potential alone cannot encode magnetic stress or distinguish the different directions of momentum crossing a surface.</p>",
-   "C": "<p>That is a scalar source.</p>"
+   "A": "<p>A static electric field with <span class=\"fl-inline\">\\mathbf B=0</span> has zero Poynting vector but can exert pressure on a plate. The momentum flux includes stresses even then.</p>",
+   "B": "<p>A density specifies how much momentum occupies a volume. It supplies no second index for the normal of a surface through which momentum is transported.</p>",
+   "C": "<p>The electric stress along a uniform field differs in sign from the transverse stress. An isotropic pressure would predict the same normal stress on both faces.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('2-27', 'answers', {
   "page": 24,
   "why": "<p>Over a fixed region containing the particles, the net force on matter can be balanced by a field momentum change and a stress integral.</p><span class=\"fl-display\">\\mathbf F_m=\\oint\\mathbf T\\cdot d\\mathbf a-\\frac{d\\mathbf P_f}{dt}</span><p>Accounting for both contributions allows conservation even if the simultaneous particle forces fail to cancel.</p>",
   "other": {
-   "A": "<p>Forces on separated charges use different retarded source events. They can have transverse magnetic components that do not cancel pairwise.</p>",
-   "B": "<p>Charge is invariant.</p>",
-   "D": "<p>Total local conservation remains.</p>"
+   "A": "<p>A particle momentum defined at an earlier time does not measure the present rate of change in the chosen region. The intervening fields transport momentum.</p>",
+   "B": "<p>Those central pair forces cancel identically. For moving sources they omit magnetic and propagation effects responsible for the imbalance.</p>",
+   "D": "<p>Far-zone radiation can be absent while momentum in nearby fields changes. The balance needs both a local storage term and transport through the chosen boundary.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('2-27', 'answers', {
   "page": 25,
   "why": "<p>Stationary crossed fields can give <span class=\"fl-inline\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B\\ne\\mathbf0</span>. If the integrated field momentum is nonzero in a closed system with fixed center of energy, internal mechanical momentum compensates it. Slowly reducing the magnet current changes the stored momentum. Include impulses on the charge, magnet and supports in the balance.</p>",
   "other": {
-   "A": "<p>Fields themselves carry momentum.</p>",
-   "C": "<p>They can coexist and cross.</p>",
-   "D": "<p>Field and matter contributions can sum to a constant total momentum while the energy is also conserved.</p>"
+   "A": "<p>A fixed center of energy constrains the sum of mechanical and electromagnetic momenta. It does not require each term to vanish separately.</p>",
+   "C": "<p>The cross product <span class=\"fl-inline\">\\epsilon_0\\mathbf E\\times\\mathbf B</span> contains no time derivatives. Static fields from charges and steady currents can give a nonzero contribution.</p>",
+   "D": "<p>Oppositely directed contributions can cancel. A symmetric azimuthal circulation, for instance, has zero vector sum around each complete ring.</p>"
   }
  },
  "FRQ-01": {

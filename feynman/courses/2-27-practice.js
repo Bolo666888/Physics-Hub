@@ -509,7 +509,7 @@ Feynman.add('2-27', 'practice', {
    "page": 14,
    "prompt": "<p>In vacuum, how is the electromagnetic momentum density <span class=\"fl-inline\">\\mathbf g</span> related to the Poynting vector?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf g=u\\mathbf S</span>",
+    "<span class=\"fl-inline\">\\mathbf g=\\mathbf S/(2c^2)</span>",
     "<span class=\"fl-inline\">\\mathbf g=\\mathbf S/c</span>",
     "<span class=\"fl-inline\">\\mathbf g=c^2\\mathbf S</span>",
     "<span class=\"fl-inline\">\\mathbf g=\\mathbf S/c^2</span>"
@@ -521,10 +521,10 @@ Feynman.add('2-27', 'practice', {
    "page": 14,
    "prompt": "<p>Which field expression gives electromagnetic momentum density in vacuum in SI?</p>",
    "choices": [
-    "<span class=\"fl-inline\">\\mathbf g=\\epsilon_0(E^2+B^2)</span>",
-    "<span class=\"fl-inline\">\\mathbf g=\\mu_0\\mathbf E\\times\\mathbf B</span>",
+    "<span class=\"fl-inline\">\\mathbf g=\\epsilon_0\\mathbf B\\times\\mathbf E</span>",
+    "<span class=\"fl-inline\">\\mathbf g=(\\mathbf E\\times\\mathbf B)/\\mu_0</span>",
     "<span class=\"fl-inline\">\\mathbf g=\\epsilon_0\\mathbf E\\times\\mathbf B</span>",
-    "<span class=\"fl-inline\">\\mathbf g=\\mathbf E\\cdot\\mathbf B</span>"
+    "<span class=\"fl-inline\">\\mathbf g=\\epsilon_0(\\mathbf E\\cdot\\mathbf B)\\hat{\\mathbf k}</span> for a wave along <span class=\"fl-inline\">\\hat{\\mathbf k}</span>"
    ],
    "section": "6"
   },
@@ -558,9 +558,9 @@ Feynman.add('2-27', 'practice', {
    "prompt": "<p>At normal incidence in vacuum, why does a perfect stationary mirror experience twice the radiation pressure of a perfect absorber?</p>",
    "choices": [
     "Reflection reverses the normal momentum, while absorption stops it.",
-    "The speed of light doubles.",
-    "The reflected energy doubles.",
-    "The field momentum vanishes before impact."
+    "The incident and reflected beams add to give twice the net energy flux into the mirror.",
+    "The energy of each reflected photon doubles at the mirror.",
+    "The mirror absorbs all the incident momentum twice without returning any."
    ],
    "section": "6"
   },
@@ -569,9 +569,9 @@ Feynman.add('2-27', 'practice', {
    "page": 15,
    "prompt": "<p>Which object supplies all components of electromagnetic momentum flux through an arbitrarily oriented surface in vacuum?</p>",
    "choices": [
-    "Poynting vector with no further structure.",
-    "The scalar potential alone.",
-    "Charge density.",
+    "The Poynting vector alone.",
+    "The momentum density <span class=\"fl-inline\">\\mathbf g</span> alone.",
+    "A single isotropic pressure <span class=\"fl-inline\">u</span>.",
     "The Maxwell stress tensor."
    ],
    "section": "6"
@@ -579,24 +579,24 @@ Feynman.add('2-27', 'practice', {
   {
    "id": "MCQ-49",
    "page": 15,
-   "prompt": "<p>What resolves unequal and nonopposite forces between moving charges?</p>",
+   "prompt": "<p>In an isolated system of moving charges, what must be included to account for a nonzero sum of the simultaneous electromagnetic forces on particles in a fixed region?</p>",
    "choices": [
-    "Forces are actually always Newtonian pairs.",
-    "Charge changes sign under motion.",
+    "Only the particle momenta, with each velocity replaced by its retarded value.",
+    "Only the instantaneous Coulomb forces calculated from the present separation.",
     "Field momentum change and momentum flux through the boundary.",
-    "Momentum conservation is abandoned."
+    "Only the radiated momentum reaching a distant detector."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>Can a static charge-magnet system contain field momentum?</p>",
+   "prompt": "<p>Can the electromagnetic field in a stationary, isolated charge-and-magnet system have nonzero integrated momentum?</p>",
    "choices": [
-    "No, because every object is stationary.",
+    "No, because a stationary center of energy forces the field momentum alone to vanish.",
     "Yes, and matter may contain compensating hidden mechanical momentum.",
-    "No, because electric and magnetic fields cannot coexist.",
-    "Only if energy is not conserved."
+    "No, because a nonzero momentum density requires time-varying fields.",
+    "Yes, and a nonzero local cross product anywhere guarantees nonzero integrated field momentum."
    ],
    "section": "6"
   },
