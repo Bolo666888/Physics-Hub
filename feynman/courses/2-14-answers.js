@@ -12,7 +12,7 @@ Feynman.add('2-14', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Substitute into the divergence to get <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=\\nabla\\cdot(\\nabla\\times\\mathbf A)</span>. Each mixed second derivative appears twice with opposite signs. For a smooth potential these pairs cancel, giving zero everywhere.</p>",
+  "why": "<p>Form the magnetic field by taking the curl of the potential. Now take the divergence.</p><span class=\"fl-display\">\\nabla\\cdot\\mathbf B=\\nabla\\cdot(\\nabla\\times\\mathbf A).</span><p>For example, <span class=\"fl-inline\">+\\partial_x\\partial_y A_z</span> cancels <span class=\"fl-inline\">-\\partial_y\\partial_x A_z</span> because the mixed derivatives commute. The other two pairs cancel in the same way. The result is zero for every such potential.</p>",
   "other": {
    "A": "<p>This is a possible gauge choice. Taking a curl leaves freedom to change the divergence of the potential.</p>",
    "B": "<p>A double curl can be nonzero. For example, a steady current density can give magnetic circulation.</p>",
@@ -52,7 +52,7 @@ Feynman.add('2-14', 'answers', {
  "MCQ-06": {
   "answer": "D",
   "page": 7,
-  "why": "<p>The identity <span class=\"fl-inline\">\\nabla\\times(\\nabla\\times\\mathbf A)=\\nabla(\\nabla\\cdot\\mathbf A)-\\nabla^2\\mathbf A</span> has two terms. The first vanishes in this gauge. The steady curl law then reduces to <span class=\"fl-inline\">\\nabla^2\\mathbf A=-\\mu_0\\mathbf j</span>.</p>",
+  "why": "<p>Expanding the double curl gives two terms.</p><span class=\"fl-display\">\\nabla\\times(\\nabla\\times\\mathbf A)</span><span class=\"fl-display\">=\\nabla(\\nabla\\cdot\\mathbf A)-\\nabla^2\\mathbf A.</span><p>The Coulomb gauge sets the divergence to zero, so its gradient vanishes too. The result is <span class=\"fl-inline\">-\\nabla^2\\mathbf A</span>. In magnetostatics this gives <span class=\"fl-inline\">\\nabla^2\\mathbf A=-\\mu_0\\mathbf j</span>.</p>",
   "other": {
    "A": "<p>A zero divergence removes one term of the double curl. The vector Laplacian may still be nonzero.</p>",
    "B": "<p>The identity subtracts the vector Laplacian from the gradient of the divergence. Setting the latter to zero leaves a minus sign.</p>",

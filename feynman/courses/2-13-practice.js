@@ -279,7 +279,7 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>A proposed steady current density has <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j\\ne0</span> inside a smooth region. What happens when one tries to solve <span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mu_0\\mathbf j</span> there?</p>",
+   "prompt": "<p>A proposed steady current density has <span class=\"fl-inline\">\\nabla\\cdot\\mathbf j\\ne0</span> inside a smooth region. What happens when one tries to find a magnetic field satisfying the magnetostatic form of Ampère's law there?</p>",
    "choices": [
     "An arbitrary constant magnetic field can correct the mismatch.",
     "The divergence of a curl vanishes, so the proposed source is incompatible with the steady equation.",

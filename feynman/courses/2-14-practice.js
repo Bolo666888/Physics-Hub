@@ -15,7 +15,7 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p>Suppose <span class=\"fl-inline\">\\mathbf A</span> has continuous second derivatives and <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>. Which condition follows without a gauge choice or any assumption about the sources?</p>",
+   "prompt": "<p>A magnetic field <span class=\"fl-inline\">\\mathbf B</span> is represented by a vector potential <span class=\"fl-inline\">\\mathbf A</span> with continuous second derivatives. Which condition follows without a gauge choice or any assumption about the sources?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>",
     "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mathbf0</span>",
@@ -63,7 +63,7 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>In a region where <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>, what does <span class=\"fl-inline\">\\nabla\\times(\\nabla\\times\\mathbf A)</span> reduce to?</p>",
+   "prompt": "<p>In the Coulomb gauge, what does the double curl <span class=\"fl-inline\">\\nabla\\times(\\nabla\\times\\mathbf A)</span> reduce to?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mathbf0</span>",
     "<span class=\"fl-inline\">+\\nabla^2\\mathbf A</span>",

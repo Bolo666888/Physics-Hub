@@ -232,7 +232,7 @@ Feynman.add('2-13', 'answers', {
  "MCQ-24": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Take the divergence of both sides. The divergence of any smooth curl is zero, so <span class=\"fl-inline\">\\mu_0\\nabla\\cdot\\mathbf j=0</span>. Continuity then gives <span class=\"fl-inline\">\\partial_t\\rho=0</span>, consistent with steady conditions.</p>",
+  "why": "<p>Test the proposed source with the magnetostatic form of Ampère's law. Taking a divergence gives</p><span class=\"fl-display\">\\mu_0\\nabla\\cdot\\mathbf j=\\nabla\\cdot(\\nabla\\times\\mathbf B)=0.</span><p>A nonzero current divergence violates this identity. Charge continuity would require <span class=\"fl-inline\">\\partial_t\\rho=-\\nabla\\cdot\\mathbf j\\ne0</span>, so the assumed steady state cannot hold.</p>",
   "other": {
    "A": "<p>Adding a constant leaves the curl unchanged. It cannot change the divergence of the proposed source.</p>",
    "C": "<p>Magnetic charge would concern the divergence of <span class=\"fl-inline\">\\mathbf B</span>. The inconsistency concerns the divergence of its curl.</p>",
