@@ -15,7 +15,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>The compact field equations are</p><span class=\"fl-display\">\\nabla \\cdot \\mathbf E=\\frac{\\rho }{\\epsilon_0 },\\quad \\nabla \\times\\mathbf E=\\mathbf 0</span><p>Equivalently, <b><i>E</i></b> <i>=-</i> ∇ <i>φ</i> and ∇ <i><sup>2</sup>φ=-ρ/ε<sub>0</sub></i>, supplemented by physical boundary conditions.</p><p>Divergence alone cannot distinguish fields that share the same sources but differ by a divergence-free addition. The zero-curl condition eliminates circulating electrostatic additions, while specified potentials or normal fields on boundaries select the physical solution. A uniqueness theorem formalizes this logic.</p>",
+    "body": "<p>In electrostatics we need a source law, a circulation law and boundary conditions. The local field equations in vacuum are</p><span class=\"fl-display\">\\nabla \\cdot \\mathbf E=\\frac{\\rho }{\\epsilon_0 },\\quad \\nabla \\times\\mathbf E=\\mathbf 0</span><p>Where a single-valued potential exists, write <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>. The curl condition then holds for smooth <span class=\"fl-inline\">\\phi</span>. The divergence equation becomes Poisson's equation,</p><span class=\"fl-display\">\\nabla^2\\phi=-\\frac{\\rho}{\\epsilon_0}.</span><p>Suppose two potentials solve this equation for the same charge density in a bounded connected region. Their difference <span class=\"fl-inline\">u=\\phi_1-\\phi_2</span> obeys <span class=\"fl-inline\">\\nabla^2u=0</span>. Apply the product rule to <span class=\"fl-inline\">u\\nabla u</span> and integrate over the region.</p><span class=\"fl-display\">\\nabla\\cdot(u\\nabla u)=|\\nabla u|^2+u\\nabla^2u</span><span class=\"fl-display\">\\int_V|\\nabla u|^2\\,dV=\\oint_{\\partial V}u\\,\\partial_n u\\,dA</span><p>If the two potentials agree everywhere on the boundary, the surface term vanishes. The nonnegative integrand must then vanish throughout the region, so <span class=\"fl-inline\">u</span> is constant. Its boundary value fixes that constant to zero. The argument assumes sufficient smoothness for the divergence theorem.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -39,6 +39,12 @@ Feynman.add('2-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Both potentials are harmonic and generate curl-free fields. The second corresponds to a uniform field <span class=\"fl-inline\">-A\\hat{\\mathbf x}</span>. Grounding requires zero potential at every point of every wall. The function <span class=\"fl-inline\">Ax</span> fails there, and uniqueness selects the zero solution. The local equations alone leave room for a field produced by sources outside the box.</p>"
+   },
+   {
+    "heading": "Self-check · Equal normal fields instead of equal voltages",
+    "kind": "check",
+    "body": "<p>Two smooth solutions in the same bounded connected region have identical charge densities and the same normal electric field everywhere on the boundary. Must their electric fields agree inside? Must their potentials have the same numerical values? What extra condition fixes the ambiguity?</p>",
+    "answer": "<p>For their potential difference <span class=\"fl-inline\">u</span>, equal normal fields give <span class=\"fl-inline\">\\partial_nu=0</span>. The same surface integral vanishes, so <span class=\"fl-inline\">\\nabla u=\\mathbf0</span> and the two fields agree. The potentials may differ by a common additive constant. A single reference potential fixes it. The specified normal field must also be compatible with the enclosed charge,</p><span class=\"fl-display\">\\oint_{\\partial V}E_n\\,dA=\\frac{Q_{\\rm enc}}{\\epsilon_0}.</span><p>For instance a nonzero total charge and a zero normal field on every boundary patch would admit no solution.</p>"
    }
   ]
  },
@@ -58,7 +64,7 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>For a particle of charge <i>q</i>, equilibrium requires</p><span class=\"fl-display\">\\mathbf F=q\\mathbf E+\\mathbf F_{\\mathrm{other}}=\\mathbf 0</span><p>If only electrostatic force acts and <i>q≠0</i>, then <b><i>E</i></b> <i>=</i> <b><i>0</i></b> at equilibrium. Stability requires a local minimum of total potential energy, not merely zero first derivative.</p><p>Expand a one-dimensional potential energy near an equilibrium point: <i>U(x)=U<sub>0</sub>+½ U''(x<sub>0</sub>)(x-x<sub>0</sub>)<sup>2</sup>+..</i> Positive curvature gives restoring force; negative curvature gives instability. In three dimensions, all independent curvatures must support a minimum for stable confinement.</p>",
+    "body": "<p>A bead with charge <span class=\"fl-inline\">q</span> is in equilibrium when all the forces on it balance.</p><span class=\"fl-display\">\\mathbf F=q\\mathbf E+\\mathbf F_{\\mathrm{other}}=\\mathbf 0</span><p>With only an electric force and <span class=\"fl-inline\">q\\ne0</span>, this requires <span class=\"fl-inline\">\\mathbf E=\\mathbf0</span>. For a constrained bead test the force along the allowed direction of motion. A support can balance a transverse component.</p><p>For one conservative coordinate <span class=\"fl-inline\">x</span> near an equilibrium <span class=\"fl-inline\">x_0</span>, put <span class=\"fl-inline\">\\xi=x-x_0</span>. The linear term in the energy expansion vanishes because <span class=\"fl-inline\">U'(x_0)=0</span>.</p><span class=\"fl-display\">U(x_0+\\xi)=U(x_0)+\\tfrac12 U''(x_0)\\xi^2+O(\\xi^3)</span><span class=\"fl-display\">F_x=-U''(x_0)\\xi+O(\\xi^2)</span><p>Positive curvature produces a linear restoring force. Negative curvature drives a perturbation farther away. If the curvature vanishes, inspect higher orders. With several freely moving coordinates a minimum along one slice is insufficient. A downhill direction can escape the test altogether.</p>",
     "heading": "Mathematical development",
     "major": true
    },
@@ -68,13 +74,13 @@ Feynman.add('2-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Calling every point with <b><i>E</i></b> <i>=0</i> stable, or ignoring non-electrical forces in the force ledger.</p>",
+    "body": "<p>A zero electric field identifies a candidate equilibrium for a freely moving charge. Include every other force and test what a displacement does in each accessible direction before calling the equilibrium stable.</p>",
     "heading": "Common mistake",
     "kind": "alert"
    },
    {
-    "body": "<p><b>Problem.</b> Near <i>x=0</i>, a charged bead has total potential energy <i>U(x)=U<sub>0</sub>+ax<sup>2</sup>+bx<sup>4</sup></i>. Classify the equilibrium for <i>a&gt;0</i>, <i>a&lt;0</i>, and <i>a=0,b&gt;0</i>.</p><p><b>Solution.</b> Differentiate the total energy to find the force, then displace the bead slightly to the right.</p><span class=\"fl-display\">F_x=-\\frac{dU}{dx}=-2ax-4bx^3.</span><p>For <span class=\"fl-inline\">a&gt;0</span> the linear term points back toward zero for either sign of a sufficiently small displacement. For <span class=\"fl-inline\">a&lt;0</span> it points away. If <span class=\"fl-inline\">a=0</span> and <span class=\"fl-inline\">b&gt;0</span>, the cubic force still points back on both sides. This last minimum has zero curvature at its center, so a test using only the second derivative would miss it.</p>",
-    "heading": "Worked Example 2 - Equilibrium in an electrostatic field",
+    "body": "<p><b>Problem.</b> Near <span class=\"fl-inline\">x=0</span> a bead's total potential energy is <span class=\"fl-inline\">U(x)=U_0+ax^2+bx^4</span>. Classify the equilibrium for <span class=\"fl-inline\">a&gt;0</span>, <span class=\"fl-inline\">a&lt;0</span>, and <span class=\"fl-inline\">a=0</span> with <span class=\"fl-inline\">b&gt;0</span>.</p><p><b>Solution.</b> Differentiate the total energy to find the force, then displace the bead slightly to the right.</p><span class=\"fl-display\">F_x=-\\frac{dU}{dx}=-2ax-4bx^3.</span><p>For <span class=\"fl-inline\">a&gt;0</span> the linear term points back toward zero for either sign of a sufficiently small displacement. For <span class=\"fl-inline\">a&lt;0</span> it points away. If <span class=\"fl-inline\">a=0</span> and <span class=\"fl-inline\">b&gt;0</span>, the cubic force still points back on both sides. This last minimum has zero curvature at its center, so a test using only the second derivative would miss it.</p>",
+    "heading": "Worked Example 2 - Testing a flat equilibrium",
     "kind": "example"
    },
    {
@@ -82,6 +88,17 @@ Feynman.add('2-05', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The force is <span class=\"fl-inline\">-4bx^3</span>. Doubling the displacement multiplies the magnitude by eight. At the origin <span class=\"fl-inline\">U''=0</span>, so the linearized equation has no restoring term. Stability comes from the cubic force, and the oscillation period depends on amplitude.</p>"
+   },
+   {
+    "heading": "Worked Example · A finite period with no linear restoring term",
+    "kind": "example",
+    "body": "<p>For the quartic well <span class=\"fl-inline\">U=bx^4</span> with <span class=\"fl-inline\">b&gt;0</span>, release a bead of mass <span class=\"fl-inline\">m</span> from rest at <span class=\"fl-inline\">x=A&gt;0</span>. Does it return to its starting point in finite time, and how does the period depend on <span class=\"fl-inline\">A</span>?</p><p><b>Solution.</b> The energy is <span class=\"fl-inline\">bA^4</span>. On the way down the speed is</p><span class=\"fl-display\">|\\dot x|=\\sqrt{\\frac{2b}{m}}\\sqrt{A^4-x^4}.</span><p>The time to reach the center is one quarter period by symmetry. Substitute <span class=\"fl-inline\">u=x/A</span> in the time integral.</p><span class=\"fl-display\">T=4\\sqrt{\\frac m{2b}}\\int_0^A\\frac{dx}{\\sqrt{A^4-x^4}}</span><span class=\"fl-display\">=\\frac4A\\sqrt{\\frac m{2b}}\\int_0^1\\frac{du}{\\sqrt{1-u^4}}.</span><p>Near <span class=\"fl-inline\">u=1</span> the integrand behaves as <span class=\"fl-inline\">1/(2\\sqrt{1-u})</span>, which has a finite integral. The dimensionless integral is about <span class=\"fl-inline\">1.311</span>. Every nonzero release amplitude gives a finite period proportional to <span class=\"fl-inline\">1/A</span>. The period grows without bound as <span class=\"fl-inline\">A</span> tends to zero, consistent with the absence of a nonzero linear oscillation frequency.</p>"
+   },
+   {
+    "heading": "Self-check · Energy, speed and period in a quartic well",
+    "kind": "check",
+    "body": "<p>Repeat the release in <span class=\"fl-inline\">U=bx^4</span> with the same bead but twice the initial amplitude. Compare the total energy, maximum speed and period with the original motion.</p>",
+    "answer": "<p>Energy grows as <span class=\"fl-inline\">A^4</span>, so it increases by a factor of <span class=\"fl-inline\">16</span>. The maximum speed at the center follows from <span class=\"fl-inline\">\\tfrac12mv_{\\max}^2=bA^4</span>, giving a factor of <span class=\"fl-inline\">4</span>. The period scales as <span class=\"fl-inline\">1/A</span> and is halved. Each cycle covers twice the distance with a speed profile scaled up by four.</p>"
    }
   ]
  },
