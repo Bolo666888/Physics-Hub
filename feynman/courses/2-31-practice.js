@@ -243,7 +243,7 @@ Feynman.add('2-31', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>What is electromagnetic momentum density in vacuum?</p>",
+   "prompt": "<p>The stress-energy tensor of a traveling plane wave contains both its energy flux <span class=\"fl-inline\">\\mathbf S</span> and its momentum density <span class=\"fl-inline\">\\mathbf g</span>. In vacuum, which SI relation connects them?</p>",
    "choices": [
     "<span class=\"fl-inline\">\\mathbf g=c^2\\mathbf S</span>",
     "<span class=\"fl-inline\">\\mathbf g=\\mathbf S</span> numerically in SI.",

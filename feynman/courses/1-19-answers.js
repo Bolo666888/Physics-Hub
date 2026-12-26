@@ -2,11 +2,11 @@ Feynman.add('1-19', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>Center of mass is the mass-weighted position sum normalized by total mass.</p><p><b>Reasoning checkpoint:</b> A weighted average has weighted quantity upstairs and total weight downstairs.</p>",
+  "why": "<p>The replacement point must have the same first moment as the original group. Write the total mass <span class=\"fl-inline\">M=\\sum_i m_i</span> and set <span class=\"fl-inline\">M\\mathbf R=\\sum_i m_i\\mathbf r_i</span>. Dividing by <span class=\"fl-inline\">M</span> gives</p><span class=\"fl-display\">\\mathbf R=\\sum_i \\frac{m_i}{M}\\,\\mathbf r_i.</span><p>The weights sum to one. If all the particles sit at one position, the replacement point lies there too.</p>",
   "other": {
-   "A": "<p>An ordinary coordinate average works only when all masses are equal.</p>",
-   "C": "<p>Dividing mass by vector position is dimensionally and geometrically meaningless.</p>",
-   "D": "<p>Multiplying by total mass fails to normalize the first moment.</p>"
+   "A": "<p>Equal weights work for equal masses. For two unequal masses at different positions this gives the midpoint, even though the center should be closer to the heavier one.</p>",
+   "C": "<p>Particle count is dimensionless. The numerator still has dimensions of mass times length after division by <span class=\"fl-inline\">N</span>.</p>",
+   "D": "<p>This multiplies the first moment by a second mass factor. It would make the calculated position scale as the square of a common rescaling of all masses.</p>"
   }
  },
  "MCQ-02": {

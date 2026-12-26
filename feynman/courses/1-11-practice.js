@@ -591,7 +591,7 @@ Feynman.add('1-11', 'practice', {
   {
    "id": "MCQ-50",
    "page": 14,
-   "prompt": "<p>Which statement best unifies the chapter?</p>",
+   "prompt": "<p>Two observers describe the same experiment using fixed Cartesian axes rotated relative to each other. Why can they write the same laws of mechanics?</p>",
    "choices": [
     "Vector notation eliminates the need to state physical assumptions.",
     "Components are physical invariants, while vectors depend on axes.",

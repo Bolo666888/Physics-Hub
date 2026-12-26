@@ -492,10 +492,10 @@ Feynman.add('1-11', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Vectors carry coordinate-dependent components according to precise rules, while magnitudes and dot products provide invariants. Equations built from these objects preserve physical content across coordinate choices.</p>",
+  "why": "<p>Write a displacement as <span class=\"fl-inline\">\\mathbf r=(3,4)</span> in one set of axes. Rotating the axes a quarter turn counterclockwise gives components <span class=\"fl-inline\">(4,-3)</span>. The scalar product <span class=\"fl-inline\">\\mathbf r\\cdot\\mathbf r</span> remains <span class=\"fl-inline\">25</span> in both systems.</p><span class=\"fl-display\">(R\\mathbf a)\\cdot(R\\mathbf b)=\\mathbf a\\cdot\\mathbf b</span><p>The general identity follows from <span class=\"fl-inline\">R^{\\mathsf T}R=I</span>. Both observers can therefore use the same vector law in their respective coordinates.</p>",
   "other": {
    "A": "<p>Vector notation makes transformation structure clear but cannot replace system boundaries, initial conditions, or model assumptions.</p>",
-   "B": "<p>This reverses the central distinction: components depend on axes, while the vector is the common geometric object.</p>",
+   "B": "<p>The numerical entries change when the axes turn. Both lists of components describe the same physical vector.</p>",
    "D": "<p>The chapter proves that fixed translations and rotations do not supply a preferred origin or orientation for the law.</p>"
   }
  },

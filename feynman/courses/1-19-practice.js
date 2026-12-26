@@ -3,12 +3,12 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Which expression defines the center of mass of discrete particles?</p>",
+   "prompt": "<p>A group of <span class=\"fl-inline\">N</span> particles with masses <span class=\"fl-inline\">m_i</span> at positions <span class=\"fl-inline\">\\mathbf r_i</span> is replaced by its total mass <span class=\"fl-inline\">M</span> at a single point. Which position preserves the first moment for arbitrary positive masses?</p>",
    "choices": [
-    "<i>Σ<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub>/N</i> for every system",
-    "<i>Σ<sub>i</sub> m<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub>/Σ<sub>i</sub> m<sub>i</sub></i>",
-    "<i>Σ<sub>i</sub> m<sub>i</sub>/Σ<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub></i>",
-    "<i>MΣ<sub>i</sub> m<sub>i</sub></i><b><i>r</i></b><i><sub>i</sub></i>"
+    "<span class=\"fl-inline\">\\frac{1}{N}\\sum_i\\mathbf r_i</span>",
+    "<span class=\"fl-inline\">\\frac{\\sum_i m_i\\mathbf r_i}{\\sum_i m_i}</span>",
+    "<span class=\"fl-inline\">\\frac{1}{N}\\sum_i m_i\\mathbf r_i</span>",
+    "<span class=\"fl-inline\">M\\sum_i m_i\\mathbf r_i</span>"
    ],
    "section": "1"
   },
