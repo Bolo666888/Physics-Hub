@@ -327,12 +327,12 @@ Feynman.add('3-05', 'practice', {
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>For a fixed input <i>iS</i>, which normalization condition must its <i>T</i>-basis amplitude column satisfy?</p>",
+   "prompt": "<p>A normalized spin state <span class=\"fl-inline\">|iS\\rangle</span> has overlaps <span class=\"fl-inline\">c_j=\\langle jT|iS\\rangle</span> for <span class=\"fl-inline\">j=+,0,-</span>. Which equation holds for every analyzer orientation and phase convention?</p>",
    "choices": [
-    "<i>Σ<sub>j</sub></i>⟨ <i>jT|iS</i>⟩<i>=1</i> for every phase convention.",
-    "<i>Σ<sub>j=+,0,-</sub>|</i>⟨ <i>jT|iS</i>⟩<i>|<sup>2</sup>=1</i>.",
-    "<i>Σ<sub>j</sub>|</i>⟨ <i>jT|iS</i>⟩<i>|=1</i> without squaring.",
-    "<i>|</i>⟨ <i>+T|iS</i>⟩<i>|<sup>2</sup>=1</i> for every relative orientation."
+    "<span class=\"fl-inline\">\\sum_j c_j=1</span>",
+    "<span class=\"fl-inline\">\\sum_j |c_j|^2=1</span>",
+    "<span class=\"fl-inline\">\\sum_j |c_j|=1</span>",
+    "<span class=\"fl-inline\">|c_+|^2=1</span>"
    ],
    "section": "2"
   },
@@ -341,70 +341,70 @@ Feynman.add('3-05', 'practice', {
    "page": 9,
    "prompt": "<p>A spin-one atom in <span class=\"fl-inline\">|{+}S\\rangle</span> enters a <span class=\"fl-inline\">T</span> analyzer rotated by <span class=\"fl-inline\">60^\\circ</span> about <span class=\"fl-inline\">y</span>. What is the probability for <span class=\"fl-inline\">+T</span>?</p>",
    "choices": [
-    "<i>3/4</i>, obtained by squaring only one cosine factor.",
-    "<i>3/8</i>, which is the central-channel probability.",
-    "<i>9/16</i>.",
-    "<i>1/16</i>, which is the opposite outer-channel probability."
+    "<span class=\"fl-inline\">3/4</span>",
+    "<span class=\"fl-inline\">3/8</span>",
+    "<span class=\"fl-inline\">9/16</span>",
+    "<span class=\"fl-inline\">1/16</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>Why can measuring only the corresponding <i>T</i>-channel count after preparing <i>|+S</i>⟩ fail to reveal an erroneous plus sign in the amplitude ⟨ <i>0T|+S</i>⟩<i>=-1/√(2)</i>?</p>",
+   "prompt": "<p>At <span class=\"fl-inline\">\\alpha=\\pi/2</span> a calculation changes <span class=\"fl-inline\">\\langle 0T|{+}S\\rangle=-1/\\sqrt2</span> to <span class=\"fl-inline\">+1/\\sqrt2</span> while keeping every other overlap fixed. What happens when the prediction is tested?</p>",
    "choices": [
-    "The sign is a global phase shared by every matrix entry in all experiments.",
-    "Its channel probability depends on the squared magnitude, but later interference depends on the sign.",
-    "Probabilities are linear in the signed amplitude and therefore reveal it directly.",
-    "The sign changes the number of Stern-Gerlach channels from three to two."
+    "Every detector is insensitive to the change, even after coherent recombination.",
+    "The direct <span class=\"fl-inline\">0T</span> count is unchanged, but the recombined beam can give different counts.",
+    "The direct <span class=\"fl-inline\">0T</span> count reverses sign and the other counts stay fixed.",
+    "The two outer channels exchange their direct count rates and <span class=\"fl-inline\">0T</span> vanishes."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Two inputs reach <i>0T</i> with probabilities <i>0.20</i> and <i>0.45</i>. If <i>P(+R|0T)=1/4</i>, what are their joint <i>+R</i> throughputs?</p>",
+   "prompt": "<p>Two preparations reach <span class=\"fl-inline\">0T</span> with probabilities <span class=\"fl-inline\">0.20</span> and <span class=\"fl-inline\">0.45</span>. For each, <span class=\"fl-inline\">P({+}R\\mid 0T)=1/4</span>. What fractions of the incident beams pass both selections, in order?</p>",
    "choices": [
-    "<i>0.25</i> and <i>0.25</i>, ignoring the chance of reaching <i>0T</i>.",
-    "<i>0.20</i> and <i>0.45</i>, ignoring the final <i>R</i> selection.",
-    "<i>0.80</i> and <i>1.80</i>, dividing rather than multiplying probabilities.",
-    "<i>0.05</i> and <i>0.1125</i>."
+    "<span class=\"fl-inline\">0.25</span> and <span class=\"fl-inline\">0.25</span>",
+    "<span class=\"fl-inline\">0.20</span> and <span class=\"fl-inline\">0.45</span>",
+    "<span class=\"fl-inline\">0.15</span> and <span class=\"fl-inline\">0.3375</span>",
+    "<span class=\"fl-inline\">0.05</span> and <span class=\"fl-inline\">0.1125</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>With a nonzero denominator, why is <span class=\"fl-inline\">P(rR,tT\\mid sS)/P(qR,tT\\mid sS)</span> independent of the initially selected <span class=\"fl-inline\">S</span> state?</p>",
+   "prompt": "<p>A filter passes only <span class=\"fl-inline\">tT</span> before an <span class=\"fl-inline\">R</span> measurement. Why does the ratio <span class=\"fl-inline\">P(rR,tT\\mid sS)/P(qR,tT\\mid sS)</span> have no dependence on <span class=\"fl-inline\">s</span> when its denominator is nonzero?</p>",
    "choices": [
-    "The first filter always transmits exactly one third of every input beam.",
-    "The two final overlaps must be equal for any analyzer orientation.",
-    "Quantum probabilities ignore every apparatus placed before the last one.",
-    "The common factor <i>|</i>⟨ <i>tT|sS</i>⟩<i>|<sup>2</sup></i> cancels from the ratio."
+    "Every <span class=\"fl-inline\">S</span> state reaches <span class=\"fl-inline\">tT</span> with the same probability.",
+    "The two final channels receive equal fractions of the selected beam.",
+    "The intermediate selection preserves the input spin while reducing its intensity.",
+    "Both joint probabilities contain the same factor <span class=\"fl-inline\">|\\langle tT|sS\\rangle|^2</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>What would overlapping output spots in the first filter imply about the nominally selected spin-only state?</p>",
+   "prompt": "<p>A mask over the central spot of a Stern–Gerlach analyzer also admits tails of the two outer spots. How can that affect a second, ideal analyzer with the same axis?</p>",
    "choices": [
-    "The atom has ceased to possess any quantum state whatsoever.",
-    "The mask can transmit unwanted spin-motion components, so repeat filtering may not be perfectly deterministic.",
-    "The three base-state amplitudes must all be exactly equal and coherent.",
-    "The apparatus becomes an ideal projective filter with greater purity."
+    "The three outputs must have equal intensity.",
+    "Some transmitted atoms may appear in the outer channels.",
+    "The central beam must disappear through destructive interference.",
+    "The mask guarantees central output because it covers the center of that spot."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A phase shifter adds <i>e<sup>iδ</sup></i> only to the <i>0T</i> path of a wide-open filter. What is the safest conclusion?</p>",
+   "prompt": "<p>A lossless spin-one analyzer separates and recombines all three <span class=\"fl-inline\">T</span> channels coherently. A phase plate multiplies only the <span class=\"fl-inline\">0T</span> amplitude by <span class=\"fl-inline\">e^{i\\delta}</span>. What can happen?</p>",
    "choices": [
-    "The device remains exactly the identity because no atom is absorbed.",
-    "Only the direct <i>T</i>-basis populations can change before recombination.",
-    "The atom becomes an incoherent one-third mixture for every nonzero phase.",
-    "Transmission can remain complete while later spin interference changes with <i>δ</i>."
+    "The plate changes the total transmitted intensity as <span class=\"fl-inline\">\\cos^2\\delta</span>.",
+    "The separated <span class=\"fl-inline\">0T</span> intensity oscillates before the paths recombine.",
+    "The phase shift erases coherence between the three paths for any fixed <span class=\"fl-inline\">\\delta</span>.",
+    "Total transmission stays fixed while a later spin measurement can depend on <span class=\"fl-inline\">\\delta</span>."
    ],
    "section": "5"
   },

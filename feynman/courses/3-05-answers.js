@@ -274,9 +274,9 @@ Feynman.add('3-05', 'answers', {
   "page": 14,
   "why": "<p>A complete set of analyzer channels has <span class=\"fl-inline\">\\sum_j|jT\\rangle\\langle jT|=I</span>. Take the expectation in the normalized prepared state,</p><span class=\"fl-display\">\\sum_j|\\langle jT|iS\\rangle|^2=\\langle iS|I|iS\\rangle=1.</span><p>The moduli squared are probabilities of mutually exclusive outputs. No comparable rule requires summing their signed amplitudes to one.</p>",
   "other": {
-   "A": "<p>Amplitudes can cancel and need not sum to one.</p>",
-   "C": "<p>Probability uses squared magnitude, not magnitude.</p>",
-   "D": "<p>Only a matching eigenstate gives one certain channel.</p>"
+   "A": "<p>Rephasing even one basis vector changes its coefficient. A signed sum need not stay fixed.</p>",
+   "C": "<p>Two equally likely channels each have amplitude magnitude <span class=\"fl-inline\">1/\\sqrt2</span>, so their magnitudes sum to <span class=\"fl-inline\">\\sqrt2</span>.</p>",
+   "D": "<p>Aligned states can give a certain positive result. Turning the analyzer generally redistributes probability among all three channels.</p>"
   }
  },
  "MCQ-29": {
@@ -284,9 +284,9 @@ Feynman.add('3-05', 'answers', {
   "page": 14,
   "why": "<p>At <span class=\"fl-inline\">\\alpha=60^\\circ</span> the positive-to-positive amplitude in the real rotation convention is</p><span class=\"fl-display\">\\cos^2(30^\\circ)=\\left(\\frac{\\sqrt3}{2}\\right)^2=\\frac34.</span><p>One more square gives <span class=\"fl-inline\">P({+}T\\mid{+}S)=9/16</span>. The center and opposite channels carry <span class=\"fl-inline\">6/16</span> and <span class=\"fl-inline\">1/16</span>, completing the probability.</p>",
   "other": {
-   "A": "<p>Spin one uses a fourth power for this probability.</p>",
-   "B": "<p>The center uses <i>sin<sup>2</sup>α/2</i>.</p>",
-   "D": "<p>The far outer path uses the sine half-angle.</p>"
+   "A": "<p>This is the overlap <span class=\"fl-inline\">\\cos^2(30^\\circ)</span>. Taking its squared magnitude gives the probability of the positive outcome.</p>",
+   "B": "<p>The middle path has probability <span class=\"fl-inline\">\\sin^2(60^\\circ)/2=3/8</span>. Its angular dependence differs from that of either outer path.</p>",
+   "D": "<p>The opposite projection uses <span class=\"fl-inline\">\\sin^4(30^\\circ)=1/16</span>. The positive projection survives with certainty as the angle approaches zero.</p>"
   }
  },
  "MCQ-30": {
@@ -294,9 +294,9 @@ Feynman.add('3-05', 'answers', {
   "page": 14,
   "why": "<p>Both signs of <span class=\"fl-inline\">1/\\sqrt2</span> yield probability <span class=\"fl-inline\">1/2</span> at the central detector. A coherent sum with a reference <span class=\"fl-inline\">b</span> instead contains</p><span class=\"fl-display\">|a+b|^2=|a|^2+|b|^2+2\\operatorname{Re}(a^*b).</span><p>Changing just <span class=\"fl-inline\">a</span> to <span class=\"fl-inline\">-a</span> can reverse that last term. A consistent basis rephasing also changes the matching downstream amplitude, leaving all physical predictions invariant.</p>",
   "other": {
-   "A": "<p>A single relative sign is not generally one common global phase.</p>",
-   "C": "<p>Born probabilities use squared magnitude.</p>",
-   "D": "<p>The representation dimension is unchanged.</p>"
+   "A": "<p>Only the one path has changed phase. A common phase of the whole state would leave all interference patterns unchanged.</p>",
+   "C": "<p>Both real amplitudes have squared magnitude <span class=\"fl-inline\">1/2</span>. A counting probability cannot acquire a minus sign.</p>",
+   "D": "<p>Changing the central sign preserves all three individual magnitudes. The central overlap is still nonzero.</p>"
   }
  },
  "MCQ-31": {
@@ -304,9 +304,9 @@ Feynman.add('3-05', 'answers', {
   "page": 15,
   "why": "<p>For either input the joint probability is the chance of passing <span class=\"fl-inline\">0T</span> multiplied by the conditional chance of subsequently passing <span class=\"fl-inline\">+R</span>. Therefore</p><span class=\"fl-display\">0.20(1/4)=0.050,\\qquad 0.45(1/4)=0.1125.</span><p>Among survivors the final fraction is the same. Relative to the incident beams the throughputs differ.</p>",
   "other": {
-   "A": "<p>Those are conditional rather than joint values.</p>",
-   "B": "<p>The final filter removes an additional fraction.</p>",
-   "C": "<p>Joint probabilities cannot exceed one here.</p>"
+   "A": "<p>A quarter of each surviving beam passes the second filter. The requested fractions use the original incident counts as denominators.</p>",
+   "B": "<p>These fractions reach the intermediate channel. Three quarters of each group then fail the final selection.</p>",
+   "C": "<p>Multiplying by <span class=\"fl-inline\">3/4</span> counts the atoms rejected at the second stage after passing the first one.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('3-05', 'answers', {
   "page": 15,
   "why": "<p>In the ideal selected sequence, write <span class=\"fl-inline\">p=|\\langle tT|sS\\rangle|^2</span>. Provided the denominator is nonzero, the joint-probability ratio reduces to</p><span class=\"fl-display\">\\frac{p|\\langle rR|tT\\rangle|^2}{p|\\langle qR|tT\\rangle|^2}</span><span class=\"fl-display\">=\\frac{|\\langle rR|tT\\rangle|^2}{|\\langle qR|tT\\rangle|^2}.</span><p>The original <span class=\"fl-inline\">S</span> label appears only through the canceled factor.</p>",
   "other": {
-   "A": "<p>Middle throughput is not universally one third.</p>",
-   "B": "<p>Final overlaps can differ; their ratio remains.</p>",
-   "C": "<p>Earlier apparatus affects absolute counts, just not this conditioned ratio.</p>"
+   "A": "<p>If the two analyzer axes coincide, the <span class=\"fl-inline\">T</span> filter accepts one <span class=\"fl-inline\">S</span> projection with certainty and rejects the others.</p>",
+   "B": "<p>A selected state can have unequal overlaps with <span class=\"fl-inline\">rR</span> and <span class=\"fl-inline\">qR</span>. Independence of the input does not require a ratio of one.</p>",
+   "C": "<p>An ideal single-channel filter prepares <span class=\"fl-inline\">|tT\\rangle</span> from any input that passes it. The output spin need not equal the input spin.</p>"
   }
  },
  "MCQ-33": {
@@ -324,9 +324,9 @@ Feynman.add('3-05', 'answers', {
   "page": 16,
   "why": "<p>A mask selects a spatial window. If several spin projections have wave packets in that window, the transmitted beam can retain spin correlated with its motion. A repeated analyzer can then detect unwanted channels. Their counts provide an experimental estimate of leakage.</p>",
   "other": {
-   "A": "<p>A larger Hilbert-space state still exists.</p>",
-   "C": "<p>Overlap does not force equal coherent amplitudes.</p>",
-   "D": "<p>A window overlapping more than one packet does not by itself select a single spin eigenstate. It can reduce the purity of the spin preparation.</p>"
+   "A": "<p>The weights depend on the incident amplitudes and on how much of each wave packet passes the mask. Spatial overlap alone fixes neither.</p>",
+   "C": "<p>An ideal analyzer separates the three orthogonal spin projections. An outer component cannot cancel the central projection in that measurement.</p>",
+   "D": "<p>A spatial opening transmits every wave packet in its window, including tails associated with other spin projections.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('3-05', 'answers', {
   "page": 16,
   "why": "<p>Put <span class=\"fl-inline\">P_0=|0T\\rangle\\langle0T|</span>. The phase shifter and balanced recombiner implement</p><span class=\"fl-display\">U=I+(e^{i\\delta}-1)P_0.</span><p>The middle component acquires a phase of unit magnitude. The <span class=\"fl-inline\">T</span> probabilities stay fixed, but an analyzer mixing this path with either unaffected component can reveal the relative phase.</p>",
   "other": {
-   "A": "<p>Identity requires matched phases as well as transmission.</p>",
-   "B": "<p>A phase alone does not alter separated-path magnitudes.</p>",
-   "C": "<p>A fixed, known phase is a coherent unitary operation. Losing phase information over many trials would be a different process.</p>"
+   "A": "<p>Multiplication by a unit complex number preserves norm. A later analyzer may redistribute counts, but summing over its outputs recovers the full intensity.</p>",
+   "B": "<p>An isolated middle-path detector sees <span class=\"fl-inline\">|e^{i\\delta}c_0|^2=|c_0|^2</span> regardless of the phase.</p>",
+   "C": "<p>A fixed phase leaves a definite relative phase. Averaging over random phases would be a different operation.</p>"
   }
  },
  "MCQ-35": {
