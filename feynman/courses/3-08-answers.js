@@ -324,9 +324,9 @@ Feynman.add('3-08', 'answers', {
   "page": 14,
   "why": "<p>In the energy basis <span class=\"fl-inline\">H|n\\rangle=E_n|n\\rangle</span>. With time-independent <span class=\"fl-inline\">H</span>, each coefficient evolves separately as <span class=\"fl-inline\">c_n(t)=e^{-iE_nt/\\hbar}c_n(0)</span>, with no coupled equations left to solve.</p>",
   "other": {
-   "B": "<p>The energy basis diagonalizes time evolution.</p>",
-   "C": "<p>Position is not universally privileged.</p>",
-   "D": "<p>A useful basis must be complete in the model.</p>"
+   "B": "<p>This makes the initial column simple, but other components can immediately develop if that ket is coupled to them.</p>",
+   "C": "<p>This simplifies the readout. A noncommuting Hamiltonian can still mix the measurement outcomes during evolution.</p>",
+   "D": "<p>Orthogonality sets <span class=\"fl-inline\">\\langle i\\vert j\\rangle</span> to zero for distinct labels. It does not set <span class=\"fl-inline\">\\langle i\\vert H\\vert j\\rangle</span> to zero.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('3-08', 'answers', {
   "page": 14,
   "why": "<p>If the collision energy and other couplings are too small to excite the atom appreciably, one can keep a fixed internal ground state and propagate its center-of-mass wave packet. Recheck the approximation near a resonance or when virtual excitation matters.</p>",
   "other": {
-   "A": "<p>Resolving the entire continuum can be unnecessary for a low-energy translation problem. Its small virtual effects may still enter effective parameters.</p>",
-   "B": "<p>The approximation fails when internal channels become accessible.</p>",
-   "D": "<p>Low internal energy does not eliminate translational degrees of freedom.</p>"
+   "A": "<p>That would discard the binding that keeps the atom in its ground state at these energies.</p>",
+   "B": "<p>A fixed nucleus suppresses the motion needed to describe recoil of the atom.</p>",
+   "D": "<p>Even without internal excitation the atom can exchange translational momentum with the scatterer.</p>"
   }
  },
  "MCQ-35": {
@@ -344,9 +344,9 @@ Feynman.add('3-08', 'answers', {
   "page": 15,
   "why": "<p>The first device produces <span class=\"fl-inline\">A|\\phi\\rangle</span>. Feeding that output into the second gives <span class=\"fl-inline\">B(A|\\phi\\rangle)=(BA)|\\phi\\rangle</span>. For a concrete check, a phase flip before a superposition is created can have a different effect from one applied afterward.</p>",
   "other": {
-   "B": "<p>This order would apply <i>B</i> before <i>A</i>.</p>",
-   "C": "<p>Successive linear maps compose by multiplication.</p>",
-   "D": "<p>Coherent component amplitudes must be propagated before any final absolute square.</p>"
+   "B": "<p>This acts with <span class=\"fl-inline\">B</span> first. For example, a phase flip changes the relative sign only if the superposition has already been prepared.</p>",
+   "C": "<p>The two stages are successive operations on the same input. A sum of amplitudes would describe alternative paths leading to one output.</p>",
+   "D": "<p>This would use the adjoint of the second operation. A unitary <span class=\"fl-inline\">B^\\dagger</span> sends the second device’s output backward to its input.</p>"
   }
  },
  "MCQ-36": {
@@ -354,9 +354,9 @@ Feynman.add('3-08', 'answers', {
   "page": 15,
   "why": "<p>Write <span class=\"fl-inline\">U=U(t_2,t_1)</span>. Evolution back to the initial time must undo <span class=\"fl-inline\">U</span> on every state. Since <span class=\"fl-inline\">U^\\dagger U=I</span>, the backward map is <span class=\"fl-inline\">U^\\dagger</span>.</p>",
   "other": {
-   "A": "<p>Backward evolution uses the adjoint.</p>",
-   "B": "<p>A global minus is not the inverse generally.</p>",
-   "D": "<p>An absolute square is not an operator inverse.</p>"
+   "A": "<p>A second forward step gives <span class=\"fl-inline\">U^2</span>. A phase of <span class=\"fl-inline\">i</span> on one component would become <span class=\"fl-inline\">-1</span> instead of returning to one.</p>",
+   "B": "<p>Transposition alone leaves complex diagonal phases unchanged. The inverse needs their complex conjugates.</p>",
+   "D": "<p>For a real rotation the conjugated matrix is the original rotation. Undoing the rotation generally requires its transpose.</p>"
   }
  },
  "MCQ-37": {
@@ -374,9 +374,9 @@ Feynman.add('3-08', 'answers', {
   "page": 16,
   "why": "<p>For a constant diagonal Hamiltonian each equation closes on one coefficient, <span class=\"fl-inline\">i\\hbar\\dot C_j=E_j C_j</span>. Integration gives</p><span class=\"fl-display\">C_j(t)=C_j(0)e^{-iE_jt/\\hbar}.</span><p>Each population stays fixed. If two occupied components have different energies, their relative phase can still change a measurement made in another basis.</p>",
   "other": {
-   "A": "<p>A nonzero energy generates a changing phase even when its probability stays constant.</p>",
-   "C": "<p>Diagonal form only removes coupling. It places no equality requirement on the energies.</p>",
-   "D": "<p>With no coupling, every initially occupied level retains its weight. Evolution alone does not select one level.</p>"
+   "A": "<p>An occupied level with nonzero energy acquires a phase even when its population stays fixed.</p>",
+   "C": "<p>Occupying two different diagonal energies gives a relative phase rate proportional to their difference.</p>",
+   "D": "<p>The component equations have no transfer terms. Relaxation would require physics beyond this isolated diagonal evolution.</p>"
   }
  },
  "MCQ-39": {
@@ -394,9 +394,9 @@ Feynman.add('3-08', 'answers', {
   "page": 17,
   "why": "<p>An offset <span class=\"fl-inline\">\\delta|1\\rangle\\langle1|</span> leaves the second diagonal entry alone. Without mixing, it adds <span class=\"fl-inline\">-\\delta t/\\hbar</span> to the phase of component 1 relative to 2. With mixing, it can alter the amount of population transfer.</p>",
   "other": {
-   "A": "<p>A state-selective offset changes relative phase.</p>",
-   "B": "<p>A diagonal Hamiltonian preserves the two populations but can rotate their relative phase.</p>",
-   "C": "<p>Population equality is not implied.</p>"
+   "A": "<p>The second state receives no offset. A common phase would require shifting both diagonal entries by the same amount.</p>",
+   "B": "<p>Without mixing, unequal diagonal energies still rotate the two occupied phase factors at different rates.</p>",
+   "C": "<p>A diagonal Hamiltonian preserves the initial populations, even if one is three times the other.</p>"
   }
  },
  "MCQ-41": {
@@ -404,9 +404,9 @@ Feynman.add('3-08', 'answers', {
   "page": 17,
   "why": "<p>The ratio of component 2 to component 1 acquires <span class=\"fl-inline\">e^{-i(E_2-E_1)t/\\hbar}</span>. Projecting onto a superposition of the two can turn that phase into oscillating counts while an energy measurement shows constant populations.</p>",
   "other": {
-   "B": "<p>Different energy phases create beats.</p>",
-   "C": "<p>The common sum phase is not the relative rate.</p>",
-   "D": "<p>Closed coherent evolution is not decay.</p>"
+   "B": "<p>A test that overlaps both levels has an interference term. The phase difference of the two amplitudes changes with time.</p>",
+   "C": "<p>A common energy shift changes this sum. In the interference term one component is conjugated, so the common shift drops out.</p>",
+   "D": "<p>Both phase factors have unit modulus. The original relative phase returns after a full cycle.</p>"
   }
  },
  "MCQ-42": {

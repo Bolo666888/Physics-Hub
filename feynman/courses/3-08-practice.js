@@ -387,48 +387,48 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-33",
    "page": 10,
-   "prompt": "<p>For a time-independent Hamiltonian, which basis often simplifies evolution most?</p>",
+   "prompt": "<p>For a fixed finite-dimensional Hermitian Hamiltonian, which basis guarantees that every coefficient obeys its own independent phase equation?</p>",
    "choices": [
-    "An energy eigenbasis.",
-    "The localized basis in every problem.",
-    "The position basis even when no position degree is retained.",
-    "Any randomly selected incomplete basis."
+    "An orthonormal basis of energy eigenstates.",
+    "A basis containing the initial ket as its first member.",
+    "An eigenbasis of the measured observable.",
+    "Any orthonormal basis, because distinct basis vectors have zero overlap."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>A hydrogen atom is probed at energies well below roughly <i>10 eV</i>, with no internal transition driven. Which truncation is often useful?</p>",
+   "prompt": "<p>A ground-state hydrogen atom scatters at translational energies well below its first electronic excitation. No internal transition is driven. Which simplification retains the atom’s recoil?</p>",
    "choices": [
-    "Resolve ionized proton-electron continuum states even though the probe cannot reach them.",
-    "Assume the one-object model remains exact above every excitation and ionization threshold.",
-    "Treat the ground-state atom as one effective object while monitoring the omitted internal gap.",
-    "Delete center-of-mass motion because internal excitation is energetically inaccessible."
+    "Treat the electron and proton as free particles throughout the collision.",
+    "Fix the nucleus in space and propagate only the electron.",
+    "Propagate the atomic center of mass with the internal state fixed, checking the excitation scale.",
+    "Keep only an internal ground-state amplitude and discard the motion of the atom."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-35",
    "page": 11,
-   "prompt": "<p>A state passes first through device <i>A</i> and then through device <i>B</i>. Which total operator acts on the input ket?</p>",
+   "prompt": "<p>An input column passes through device <span class=\"fl-inline\">A</span> and then device <span class=\"fl-inline\">B</span>, with no measurement between them. Which operator gives the output for general noncommuting devices?</p>",
    "choices": [
-    "<i>BA</i>.",
-    "<i>AB</i>, with the first device written leftmost.",
-    "<i>A+B</i>, because serial amplitudes add directly.",
-    "<i>|B|<sup>2</sup>|A|<sup>2</sup></i>, with each device converted to probabilities first."
+    "<span class=\"fl-inline\">BA</span>",
+    "<span class=\"fl-inline\">AB</span>",
+    "<span class=\"fl-inline\">A+B</span>",
+    "<span class=\"fl-inline\">B^\\dagger A</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>Given the forward unitary propagator <span class=\"fl-inline\">U(t_2,t_1)</span>, which map always returns the evolved ket to its state at <span class=\"fl-inline\">t_1</span>?</p>",
+   "prompt": "<p>Write <span class=\"fl-inline\">U=U(t_2,t_1)</span> for the forward unitary propagator. Which matrix returns every evolved column to its original value?</p>",
    "choices": [
-    "<i>U(t<sub>2</sub>,t<sub>1</sub>)</i> itself.",
-    "<i>-U(t<sub>2</sub>,t<sub>1</sub>)</i>.",
-    "<i>U(t<sub>1</sub>,t<sub>2</sub>)=U(t<sub>2</sub>,t<sub>1</sub>)</i><sup>†</sup>",
-    "<i>|U(t<sub>2</sub>,t<sub>1</sub>)|<sup>2</sup></i>."
+    "<span class=\"fl-inline\">U</span>",
+    "<span class=\"fl-inline\">U^{\\mathsf T}</span>",
+    "<span class=\"fl-inline\">U^\\dagger</span>",
+    "<span class=\"fl-inline\">U^*</span>, with the star denoting elementwise conjugation."
    ],
    "section": "4"
   },
@@ -447,12 +447,12 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>Suppose a time-independent Hermitian Hamiltonian has no off-diagonal entries in a chosen basis. How do the components evolve in this basis?</p>",
+   "prompt": "<p>In a fixed basis, <span class=\"fl-inline\">H</span> is diagonal and time independent, with real entries <span class=\"fl-inline\">E_j</span>. What holds for a general initial column?</p>",
    "choices": [
-    "Every component remains constant rather than acquiring phase.",
-    "Each component evolves independently by its diagonal energy phase.",
-    "All diagonal energies must be equal.",
-    "The state instantly becomes one eigenbasis vector."
+    "Every nonzero component is constant as a complex number.",
+    "Each component acquires its own phase factor <span class=\"fl-inline\">e^{-iE_jt/\\hbar}</span>.",
+    "All components acquire the same phase regardless of the entries.",
+    "The probability in the lowest level grows to one."
    ],
    "section": "5"
   },
@@ -471,24 +471,24 @@ Feynman.add('3-08', 'practice', {
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>In a two-state system, a real energy offset is applied only to the first basis state. What can happen?</p>",
+   "prompt": "<p>What can a real energy offset <span class=\"fl-inline\">\\delta</span> applied only to basis state 1 of a coherent two-state system do?</p>",
    "choices": [
-    "Only an unobservable global phase changes.",
-    "The relative phase remains fixed because the Hamiltonian is diagonal.",
-    "Both basis populations must become equal.",
-    "A relative phase or detuning changes observable dynamics."
+    "Add only a global phase.",
+    "Leave the relative phase fixed whenever the Hamiltonian is diagonal.",
+    "Force the two populations to become equal.",
+    "Change the relative phase, or change the extent of transfer when the states are coupled."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>A coherent superposition contains two different energy eigenvalues. What can develop?</p>",
+   "prompt": "<p>A coherent pure state has nonzero amplitudes at two different energies <span class=\"fl-inline\">E_1,E_2</span> of a fixed Hamiltonian. What can a suitable measurement reveal over time?</p>",
    "choices": [
-    "An observable relative phase at the energy-gap frequency.",
-    "No time dependence because both components are stationary separately.",
-    "Only a common phase at <i>(E<sub>1</sub>+E<sub>2</sub>)/</i>ℏ.",
-    "An irreversible decay with rate <i>|E<sub>2</sub>-E<sub>1</sub>|/</i>ℏ."
+    "Beats at angular frequency <span class=\"fl-inline\">\\lvert E_2-E_1\\rvert/\\hbar</span>.",
+    "Only constant signals because the two eigenstates are individually stationary.",
+    "Beats at angular frequency <span class=\"fl-inline\">\\lvert E_1+E_2\\rvert/\\hbar</span> for every choice of energy origin.",
+    "Irreversible decay at rate <span class=\"fl-inline\">\\lvert E_2-E_1\\rvert/\\hbar</span>."
    ],
    "section": "5"
   },
