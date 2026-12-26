@@ -4,9 +4,9 @@ Feynman.add('3-07', 'answers', {
   "page": 3,
   "why": "<p>Write <span class=\"fl-inline\">|\\psi(t)\\rangle=c(t)|E\\rangle</span> with <span class=\"fl-inline\">H|E\\rangle=E|E\\rangle</span>. Schrödinger's equation reduces to</p><span class=\"fl-display\">i\\hbar\\dot c=Ec,\\qquad c(t)=c(0)e^{-iEt/\\hbar}.</span><p>The energy is real, so the phase factor has modulus one. All components of this energy eigenstate acquire it together.</p>",
   "other": {
-   "A": "<p>Unitary evolution preserves norm.</p>",
-   "B": "<p>The ket is constant in time only for a special choice such as <span class=\"fl-inline\">E=0</span>. In general its complex phase evolves.</p>",
-   "C": "<p>A closed eigenstate does not randomly change energy.</p>"
+   "A": "<p>This real exponential would change the norm. The factor <span class=\"fl-inline\">i</span> on the time derivative in Schrödinger's equation requires phase rotation.</p>",
+   "B": "<p>The probabilities are stationary, but the ket acquires a time-dependent phase at nonzero energy.</p>",
+   "C": "<p>Acting with <span class=\"fl-inline\">i\\hbar\\partial_t</span> on this factor gives <span class=\"fl-inline\">-E</span> times the factor, reversing the stated energy.</p>"
   }
  },
  "MCQ-02": {
@@ -14,9 +14,9 @@ Feynman.add('3-07', 'answers', {
   "page": 3,
   "why": "<p>For a time-independent test state <span class=\"fl-inline\">|a\\rangle</span>, the transition amplitude is <span class=\"fl-inline\">e^{-iEt/\\hbar}\\langle a|E\\rangle</span>. Taking its squared magnitude removes the common phase,</p><span class=\"fl-display\">P(a,t)=|\\langle a|E\\rangle|^2.</span><p>This holds for every fixed analyzer, so the measurement statistics are stationary.</p>",
   "other": {
-   "A": "<p>A nonzero energy eigenvalue gives an evolving phase while leaving the probabilities fixed.</p>",
-   "C": "<p>Definite energy often implies delocalization rather than known position.</p>",
-   "D": "<p>Any eigenvalue can define a stationary state.</p>"
+   "A": "<p>A nonzero component at energy <span class=\"fl-inline\">E</span> acquires the phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>. Taking its squared magnitude removes that phase.</p>",
+   "C": "<p>A standing wave in a box can extend throughout the box and still have time-independent detection probabilities.</p>",
+   "D": "<p>A momentum eigenstate on a ring can carry a steady current while its position density stays uniform in time.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('3-07', 'answers', {
   "page": 3,
   "why": "<p>Take a superposition with amplitudes <span class=\"fl-inline\">a,b</span> at distinct energies and a test that overlaps both components. The cross term in its probability contains</p><span class=\"fl-display\">2\\operatorname{Re}(A^*B e^{-i(E_2-E_1)t/\\hbar}),</span><p>where <span class=\"fl-inline\">A,B</span> include the prepared amplitudes and test overlaps. The beat requires coherence and a measurement sensitive to both contributions.</p>",
   "other": {
-   "A": "<p>One phase is global.</p>",
-   "C": "<p>A common shift cancels from energy differences.</p>",
-   "D": "<p>Beats are interference and require amplitudes.</p>"
+   "A": "<p>All its components have the same phase evolution, so a projection onto a fixed analyzer contains no beat term.</p>",
+   "C": "<p>Coherence alone allows interference. Equal energies give a fixed relative phase and zero beat frequency.</p>",
+   "D": "<p>Mixing probabilities removes the cross term that would carry the phase difference between the two energies.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('3-07', 'answers', {
   "page": 4,
   "why": "<p>For an energy shift common to all components, the evolution operator factorizes,</p><span class=\"fl-display\">e^{-i(H+AI)t/\\hbar}=e^{-iAt/\\hbar}e^{-iHt/\\hbar}.</span><p>Because the first factor is a common phase, it cancels in probabilities. The differences <span class=\"fl-inline\">(E_i+A)-(E_j+A)</span> also remain <span class=\"fl-inline\">E_i-E_j</span>.</p>",
   "other": {
-   "A": "<p>Energy differences are unchanged.</p>",
-   "B": "<p>A unit phase does not decay probability.</p>",
-   "C": "<p>A constant energy origin does not set momentum.</p>"
+   "A": "<p>The shift is common to the initial and final energies. It cancels from <span class=\"fl-inline\">(E_f-E_i)/\\hbar</span>.</p>",
+   "B": "<p>Both components receive the same phase increment. Subtracting their phases removes it.</p>",
+   "C": "<p>A fixed analyzer cannot see the global phase, but in the stated Schrödinger description the ket still acquires it.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('3-07', 'answers', {
   "page": 4,
   "why": "<p>A bare excited atom with the field in vacuum couples to states containing a lower atomic level and an emitted photon. The initial preparation is therefore generally a superposition of exact energies of the coupled system. Its finite lifetime gives the spectral line a natural width while total energy remains conserved.</p>",
   "other": {
-   "A": "<p>Choosing a zero of energy cannot prevent the state from coupling to other atom–field configurations.</p>",
-   "B": "<p>Decay still has quantum phases.</p>",
-   "C": "<p>The total atom-plus-field energy is conserved.</p>"
+   "A": "<p>The atom itself is excited. The issue is coupling between the prepared state and other states of the combined system.</p>",
+   "B": "<p>An eigenstate of the full closed Hamiltonian evolves with a single real energy and a phase of fixed magnitude. Its projection on itself cannot decay.</p>",
+   "C": "<p>A time-independent interaction can redistribute amplitude between bare atomic and radiation states, conserving the total energy distribution.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('3-07', 'answers', {
   "page": 4,
   "why": "<p>Choose the time convention <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>. A displacement along <span class=\"fl-inline\">\\mathbf p</span> must advance the spatial phase at rate <span class=\"fl-inline\">|\\mathbf p|/\\hbar</span>, so the combined factor is</p><span class=\"fl-display\">e^{i(\\mathbf p\\cdot\\mathbf r-Et)/\\hbar}.</span><p>Both <span class=\"fl-inline\">\\mathbf p\\cdot\\mathbf r</span> and <span class=\"fl-inline\">Et</span> have units of action. Their difference divided by <span class=\"fl-inline\">\\hbar</span> is a dimensionless scalar.</p>",
   "other": {
-   "A": "<p>Momentum squared and position squared have different dimensions. The negative real exponential would also vary in magnitude.</p>",
-   "C": "<p>A real cosine alone does not carry the stated traveling complex phase.</p>",
-   "D": "<p>Energy and momentum multiply the wrong coordinates.</p>"
+   "A": "<p>The spatial phase has the requested sign, but the time derivative gives energy <span class=\"fl-inline\">-E</span>.</p>",
+   "C": "<p>The cosine contains equal contributions with momenta <span class=\"fl-inline\">\\mathbf p</span> and <span class=\"fl-inline\">-\\mathbf p</span>. A momentum measurement could give either one.</p>",
+   "D": "<p>The time dependence is correct, but applying <span class=\"fl-inline\">-i\\hbar\\nabla</span> gives the opposite momentum.</p>"
   }
  },
  "MCQ-07": {
@@ -64,9 +64,9 @@ Feynman.add('3-07', 'answers', {
   "page": 5,
   "why": "<p>Advancing one wavelength along the direction of motion raises the plane-wave phase by <span class=\"fl-inline\">2\\pi</span>. Thus</p><span class=\"fl-display\">\\frac{p\\lambda}{\\hbar}=2\\pi,\\qquad \\lambda=\\frac hp</span><p>for nonzero momentum magnitude <span class=\"fl-inline\">p</span>. The units are action divided by momentum, giving length.</p>",
   "other": {
-   "A": "<p>This has inverse-length units.</p>",
-   "B": "<p>The product has wrong dimensions.</p>",
-   "D": "<p>The photon relation is not the general massive-particle expression.</p>"
+   "A": "<p>Momentum divided by action gives inverse length. This is the number of complete cycles per unit distance.</p>",
+   "B": "<p>This distance advances the phase by one radian. A full cycle requires a factor of <span class=\"fl-inline\">2\\pi</span>.</p>",
+   "D": "<p>This substitution uses <span class=\"fl-inline\">E=pc</span>, valid for zero rest mass. A massive particle satisfies <span class=\"fl-inline\">E^2=p^2c^2+M^2c^4</span>.</p>"
   }
  },
  "MCQ-08": {
@@ -74,9 +74,9 @@ Feynman.add('3-07', 'answers', {
   "page": 5,
   "why": "<p>For a packet centered at momentum <span class=\"fl-inline\">p</span> the group velocity is <span class=\"fl-inline\">d\\omega/dk</span>. With <span class=\"fl-inline\">E=\\hbar\\omega</span> and <span class=\"fl-inline\">p=\\hbar k</span>,</p><span class=\"fl-display\">v_g=\\frac{dE}{dp}=\\frac{d}{dp}\\frac{p^2}{2M}=\\frac pM.</span><p>For this kinetic-energy convention the phase velocity <span class=\"fl-inline\">E/p</span> is only half the group velocity.</p>",
   "other": {
-   "A": "<p>Energy divided by momentum is phase velocity here.</p>",
-   "B": "<p>This would diverge as the packet's central momentum approached zero. The slope of the given quadratic dispersion instead goes to zero.</p>",
-   "C": "<p>Massive nonrelativistic packets move below <i>c</i>.</p>"
+   "A": "<p>This gives <span class=\"fl-inline\">E/p</span>, the phase velocity for the chosen energy origin. The slope of the parabola is twice this value.</p>",
+   "B": "<p>Differentiating <span class=\"fl-inline\">p^2</span> supplies a factor two that cancels the two in <span class=\"fl-inline\">2M</span>.</p>",
+   "C": "<p>In <span class=\"fl-inline\">d\\omega/dk</span>, the <span class=\"fl-inline\">\\hbar</span> from <span class=\"fl-inline\">dp/dk</span> cancels the <span class=\"fl-inline\">1/\\hbar</span> from <span class=\"fl-inline\">\\omega=E/\\hbar</span>. No action factor remains.</p>"
   }
  },
  "MCQ-09": {
@@ -84,9 +84,9 @@ Feynman.add('3-07', 'answers', {
   "page": 6,
   "why": "<p>A single free plane wave <span class=\"fl-inline\">\\psi=Ae^{i(kx-\\omega t)}</span> has modulus squared <span class=\"fl-inline\">|A|^2</span> at every point. It gives no localized peak. In a finite periodic box it is spread uniformly across the box. On the infinite line it cannot be normalized to one as an ordinary position probability density.</p>",
   "other": {
-   "A": "<p>The plane wave has definite energy under free dispersion.</p>",
-   "B": "<p>Momentum can be nonzero.</p>",
-   "D": "<p>A free propagating mode with real momentum has real wave number <span class=\"fl-inline\">k=p/\\hbar</span>. Its constant magnitude is what prevents localization.</p>"
+   "A": "<p>For a free particle with real <span class=\"fl-inline\">k</span>, the plane wave has a definite energy <span class=\"fl-inline\">\\hbar^2 k^2/(2M)</span>. Definite energy is compatible with an extended state.</p>",
+   "B": "<p>A single factor <span class=\"fl-inline\">e^{ikx}</span> is a momentum eigenstate with eigenvalue <span class=\"fl-inline\">\\hbar k</span>, which can be nonzero.</p>",
+   "D": "<p>The real part of the wave oscillates, but its modulus stays constant. Peaks in probability require interference of different wave numbers.</p>"
   }
  },
  "MCQ-10": {
@@ -94,9 +94,9 @@ Feynman.add('3-07', 'answers', {
   "page": 6,
   "why": "<p>Two close wave numbers interfere to give a slow envelope with phase <span class=\"fl-inline\">(\\Delta k\\,x-\\Delta\\omega\\,t)/2</span>. A fixed feature therefore travels at <span class=\"fl-inline\">\\Delta\\omega/\\Delta k</span>. In the narrow-band limit,</p><span class=\"fl-display\">v_g=\\frac{d\\omega}{dk}.</span><p>Individual carrier crests generally travel at the different speed <span class=\"fl-inline\">\\omega/k</span>.</p>",
   "other": {
-   "B": "<p>Phase velocity can differ.</p>",
-   "C": "<p>Quantum theory predicts detection statistics rather than adding a hidden trajectory.</p>",
-   "D": "<p>A global phase has no spatial envelope.</p>"
+   "B": "<p>A crest follows <span class=\"fl-inline\">kx-\\omega t=\\mathrm{constant}</span>, so it moves at <span class=\"fl-inline\">\\omega/k</span>. In a dispersive medium it can cross the envelope.</p>",
+   "C": "<p>Each isolated component has its own phase velocity. The group speed comes from the difference in their phases.</p>",
+   "D": "<p>A common change of phase leaves the envelope unchanged. Its peak is set by the relative phase of the spatial components.</p>"
   }
  },
  "MCQ-11": {

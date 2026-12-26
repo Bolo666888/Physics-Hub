@@ -3,12 +3,12 @@ Feynman.add('3-07', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>How does an exact energy eigenstate evolve under a time-independent Hamiltonian?</p>",
+   "prompt": "<p>Suppose <span class=\"fl-inline\">H|E\\rangle=E|E\\rangle</span>, with real nonzero <span class=\"fl-inline\">E</span> and time-independent <span class=\"fl-inline\">H</span>. Which factor multiplies the initial ket after time <span class=\"fl-inline\">t</span>?</p>",
    "choices": [
-    "Its probability norm grows exponentially.",
-    "It remains numerically identical with no phase change.",
-    "It jumps randomly among all energies.",
-    "It gains the phase <span class=\"fl-inline\">e^{-iEt/\\hbar}</span>."
+    "<span class=\"fl-inline\">e^{-Et/\\hbar}</span>",
+    "<span class=\"fl-inline\">1</span>",
+    "<span class=\"fl-inline\">e^{+iEt/\\hbar}</span>",
+    "<span class=\"fl-inline\">e^{-iEt/\\hbar}</span>"
    ],
    "section": "1"
   },
@@ -17,10 +17,10 @@ Feynman.add('3-07', 'practice', {
    "page": 4,
    "prompt": "<p>Why is an energy eigenstate called stationary?</p>",
    "choices": [
-    "Its amplitude has no time dependence.",
+    "Each complex amplitude in any fixed basis is constant.",
     "Its probabilities for time-independent observables do not change.",
-    "The particle has a known classical position.",
-    "Its energy must be zero."
+    "Its position distribution is concentrated at a single point.",
+    "It has zero current through every surface."
    ],
    "section": "1"
   },
@@ -29,21 +29,21 @@ Feynman.add('3-07', 'practice', {
    "page": 4,
    "prompt": "<p>Which preparation can give observable quantum beats in a measurement that mixes the energy components?</p>",
    "choices": [
-    "One isolated energy component alone.",
+    "A single exact energy eigenstate.",
     "A coherent superposition of components with different energies.",
-    "A global energy shift applied equally to all components.",
-    "Adding probabilities before amplitudes."
+    "A coherent superposition confined to one degenerate energy level.",
+    "An incoherent mixture of the same two distinct energies."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>What is the effect of adding the same constant <i>A</i> to every energy?</p>",
+   "prompt": "<p>For an isolated state evolving under <span class=\"fl-inline\">H</span>, replace <span class=\"fl-inline\">H</span> by <span class=\"fl-inline\">H+AI</span> with real constant <span class=\"fl-inline\">A</span>. What changes at time <span class=\"fl-inline\">t</span>?</p>",
    "choices": [
-    "Every transition frequency increases by <i>A/</i>ℏ.",
-    "All probabilities decay.",
-    "The momentum necessarily doubles.",
+    "Every transition angular frequency increases by <span class=\"fl-inline\">A/\\hbar</span>.",
+    "Every relative phase advances by <span class=\"fl-inline\">At/\\hbar</span>.",
+    "The ket remains identical, including its phase, at every time.",
     "The whole state gains a global factor <span class=\"fl-inline\">e^{-iAt/\\hbar}</span>."
    ],
    "section": "1"
@@ -53,9 +53,9 @@ Feynman.add('3-07', 'practice', {
    "page": 5,
    "prompt": "<p>Why is an initially excited atom with a finite radiative lifetime, together with the vacuum field, generally not an exact eigenstate of the full atom–field Hamiltonian?</p>",
    "choices": [
-    "Its energy is exactly zero.",
-    "It cannot have any phase.",
-    "Energy conservation fails during decay.",
+    "The vacuum field has zero photons, so the product state has no energy.",
+    "Any exact energy eigenstate has an amplitude that decays with its natural lifetime.",
+    "The Hamiltonian must become time-dependent for a photon to appear.",
     "It couples to lower atom states plus radiation and has a finite energy width."
    ],
    "section": "1"
@@ -63,36 +63,36 @@ Feynman.add('3-07', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What phase describes a free momentum eigenstate?</p>",
+   "prompt": "<p>Using <span class=\"fl-inline\">i\\hbar\\partial_t\\psi=H\\psi</span> and <span class=\"fl-inline\">\\mathbf p_{\\rm op}=-i\\hbar\\nabla</span>, which factor describes a free eigenstate of specified nonzero momentum <span class=\"fl-inline\">\\mathbf p</span> and positive energy <span class=\"fl-inline\">E</span>?</p>",
    "choices": [
-    "<span class=\"fl-inline\">e^{-(p^2+r^2)t}</span>.",
-    "<span class=\"fl-inline\">e^{i(\\mathbf{p}\\cdot\\mathbf{r}-Et)/\\hbar}</span>.",
-    "<i>cos(</i> <b><i>p</i></b> <i>·</i> <b><i>r</i></b> <i>)</i> alone.",
-    "<span class=\"fl-inline\">e^{i(E\\mathbf{r}-\\mathbf{p}t)/\\hbar}</span>."
+    "<span class=\"fl-inline\">e^{i(\\mathbf p\\cdot\\mathbf r+Et)/\\hbar}</span>",
+    "<span class=\"fl-inline\">e^{i(\\mathbf p\\cdot\\mathbf r-Et)/\\hbar}</span>",
+    "<span class=\"fl-inline\">\\cos(\\mathbf p\\cdot\\mathbf r/\\hbar)e^{-iEt/\\hbar}</span>",
+    "<span class=\"fl-inline\">e^{-i(\\mathbf p\\cdot\\mathbf r+Et)/\\hbar}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What is the de Broglie wavelength?</p>",
+   "prompt": "<p>A free massive particle has nonzero momentum magnitude <span class=\"fl-inline\">p</span>. What spatial period corresponds to one complete turn of its wave phase?</p>",
    "choices": [
-    "<i>λ=p/h</i>.",
-    "<i>λ=</i>ℏ <i>p</i>.",
-    "<i>λ=h/p</i>.",
-    "<i>λ=hc/E</i> for every massive nonrelativistic particle."
+    "<span class=\"fl-inline\">\\lambda=p/h</span>",
+    "<span class=\"fl-inline\">\\lambda=\\hbar/p</span>",
+    "<span class=\"fl-inline\">\\lambda=h/p</span>",
+    "<span class=\"fl-inline\">\\lambda=hc/E</span> with <span class=\"fl-inline\">E</span> the total relativistic energy"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>What is the nonrelativistic group velocity for <i>E=p<sup>2</sup>/(2M)</i>?</p>",
+   "prompt": "<p>A narrow free-particle packet is centered at <span class=\"fl-inline\">p&gt;0</span> with dispersion <span class=\"fl-inline\">E=p^2/(2M)</span>. What is its group velocity?</p>",
    "choices": [
-    "<i>E/p=p/(2M)</i>.",
-    "<i>Mc<sup>2</sup>/p</i>.",
-    "Always <i>c</i>.",
-    "<i>p/M</i>."
+    "<span class=\"fl-inline\">p/(2M)</span>",
+    "<span class=\"fl-inline\">2p/M</span>",
+    "<span class=\"fl-inline\">\\hbar p/M</span>",
+    "<span class=\"fl-inline\">p/M</span>"
    ],
    "section": "2"
   },
@@ -102,21 +102,21 @@ Feynman.add('3-07', 'practice', {
    "prompt": "<p>Why cannot one plane wave represent a localized particle?</p>",
    "choices": [
     "Its energy is undefined.",
-    "Its momentum is always zero.",
+    "It must have zero momentum.",
     "Its probability density is uniform throughout space.",
-    "Its wave number must be imaginary."
+    "Its spatial oscillations produce a chain of equally likely localized peaks."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-10",
    "page": 6,
-   "prompt": "<p>What moves at the group velocity?</p>",
+   "prompt": "<p>Two nearby wave numbers form a narrow packet in a dispersive medium. Which feature moves approximately at <span class=\"fl-inline\">d\\omega/dk</span> before appreciable spreading?</p>",
    "choices": [
-    "The envelope of a narrow wave packet.",
-    "Every individual phase crest necessarily.",
-    "A classical hidden particle independent of the amplitude.",
-    "The global phase of a stationary state."
+    "The slowly varying envelope of the packet.",
+    "Every individual phase crest inside the envelope.",
+    "A surface of fixed phase of either component separately.",
+    "A location determined by the absolute time phase of the state."
    ],
    "section": "2"
   },
