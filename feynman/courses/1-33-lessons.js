@@ -15,7 +15,7 @@ Feynman.add('1-33', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p><b>Problem.</b> Classify <b><i>J</i></b><i>=(1,i)<sup>T</sup>/√(2)</i> and <b><i>J</i></b><i>=(2,i)<sup>T</sup>/√(5)</i> under a fixed <i>e<sup>i(kz-ω t)</sup></i> convention.</p><p><b>Solution.</b> The first has equal amplitudes and quarter-cycle relative phase, so it is circular. The second has the same quarter-cycle phase but unequal amplitudes, so it is elliptical with axes along <i>x,y</i>. Its semiaxis amplitude ratio is <i>2:1</i>.</p><p><b>Reasonableness check.</b> Removing the <i>i</i> would turn both into linear states.</p>",
+    "body": "<p><b>Problem.</b> Classify <span class=\"fl-inline\">\\mathbf J_1=(1,i)^T/\\sqrt2</span> and <span class=\"fl-inline\">\\mathbf J_2=(2,i)^T/\\sqrt5</span> with the convention <span class=\"fl-inline\">e^{i(kz-\\omega t)}</span>.</p><p><b>Solution.</b> At <span class=\"fl-inline\">z=0</span>, take the real parts after multiplying by <span class=\"fl-inline\">e^{-i\\omega t}</span>. The factor <span class=\"fl-inline\">i</span> turns the second component into a positive sine.</p><span class=\"fl-display\">\\mathbf E_1=\\frac1{\\sqrt2}(\\cos\\omega t,\\sin\\omega t),</span><span class=\"fl-display\">\\mathbf E_2=\\frac1{\\sqrt5}(2\\cos\\omega t,\\sin\\omega t).</span><p>For the first vector <span class=\"fl-inline\">E_x^2+E_y^2=1/2</span>, a circle. The second obeys</p><span class=\"fl-display\">\\frac{E_x^2}{4/5}+\\frac{E_y^2}{1/5}=1.</span><p>Its semiaxes lie along <span class=\"fl-inline\">x</span> and <span class=\"fl-inline\">y</span>, with ratio <span class=\"fl-inline\">2</span> to <span class=\"fl-inline\">1</span>. Both fields start on the positive <span class=\"fl-inline\">x</span> axis and move toward positive <span class=\"fl-inline\">y</span> at this location. Removing the factor <span class=\"fl-inline\">i</span> puts the components in phase and produces linear polarization in both cases.</p>",
     "heading": "Worked Example 2 - Circular and elliptical cases",
     "kind": "example"
    },
@@ -39,6 +39,12 @@ Feynman.add('1-33', 'lessons', [
     "heading": "Concept Check 1",
     "kind": "check",
     "answer": "<p><b>Answer.</b> No. Ideal circularly polarized light also has equal projection intensity on every linear analyzer axis. Add a quarter-wave plate before the analyzer or measure full Stokes parameters.</p>"
+   },
+   {
+    "heading": "Self-check · Distinguishing two rotating fields",
+    "kind": "check",
+    "body": "<p>The second component of <span class=\"fl-inline\">\\mathbf J_1</span> is changed from <span class=\"fl-inline\">i/\\sqrt2</span> to <span class=\"fl-inline\">-i/\\sqrt2</span>. Can a rotating ideal linear analyzer reveal this reversal? What happens if a plate first multiplies the <span class=\"fl-inline\">y</span> component by <span class=\"fl-inline\">-i</span>?</p>",
+    "answer": "<p>For an analyzer at angle <span class=\"fl-inline\">\\alpha</span> the two transmitted intensity fractions are identical.</p><span class=\"fl-display\">\\frac12|\\cos\\alpha\\pm i\\sin\\alpha|^2=\\frac12.</span><p>The plate instead converts the two inputs to <span class=\"fl-inline\">(1,\\pm1)^T/\\sqrt2</span>. These linear polarizations are perpendicular. An analyzer at <span class=\"fl-inline\">+45^\\circ</span> then transmits the original state completely and blocks the reversed one.</p>"
    }
   ]
  },
@@ -57,7 +63,7 @@ Feynman.add('1-33', 'lessons', [
     "heading": "Predicting the polarization at an intermediate angle"
    },
    {
-    "body": "<p><b>Problem.</b> Incident light travels along <i>+z</i>; an observer lies along <i>+x</i>. Which incident electric component contributes to observed scattered light?</p><p><b>Solution.</b> A charge driven along <i>x</i> does not radiate along <i>+x</i>. A charge driven along <i>y</i> radiates toward <i>+x</i> with electric polarization along <i>y</i>. Therefore only the <i>y</i> incident component contributes ideally.</p><p><b>Interpretation.</b> Side-scattered light is linearly polarized perpendicular to the scattering plane <i>xz</i>.</p><p><b>Reasonableness check.</b> The observed electric field must also be perpendicular to <i>+x</i>.</p><p>Real sky light is not perfectly described by single dipole scattering. Multiple scattering, aerosols, ground reflection, and finite solar angular size reduce the degree of polarization. Still, polarized skylight and glare-reducing filters are direct consequences of vector scattering.</p>",
+    "body": "<p><b>Problem.</b> Incident light travels along <span class=\"fl-inline\">+z</span> and drives an isotropic point dipole. An observer lies along <span class=\"fl-inline\">+x</span>. Which incident electric component contributes to the scattered radiation?</p><p><b>Solution.</b> Write the incident field as <span class=\"fl-inline\">(E_x,E_y,0)</span>. The scattered electric field is proportional to its projection onto the plane perpendicular to the viewing direction.</p><span class=\"fl-display\">\\mathbf E_\\perp=\\mathbf E-(\\hat{\\mathbf n}\\cdot\\mathbf E)\\hat{\\mathbf n}.</span><p>With <span class=\"fl-inline\">\\hat{\\mathbf n}=\\hat{\\mathbf x}</span> this gives <span class=\"fl-inline\">(0,E_y,0)</span>. A purely <span class=\"fl-inline\">x</span>-polarized incident field gives no radiation toward this observer. Whenever a scattered field is present here, it is linearly polarized along <span class=\"fl-inline\">y</span>, perpendicular to the <span class=\"fl-inline\">xz</span> scattering plane.</p><p>Real skylight can be less polarized because of multiple scattering, aerosols, ground reflection and the angular extent of the Sun. A linear filter can reduce the polarized component by placing its transmission axis perpendicular to that component.</p>",
     "heading": "Worked Example 4 - Right-angle scattering",
     "kind": "example"
    },
@@ -66,6 +72,17 @@ Feynman.add('1-33', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p><b>Answer.</b> Electromagnetic radiation is transverse. The acceleration component perpendicular to the observation direction generates the radiative field; along the acceleration axis that component is zero.</p>"
+   },
+   {
+    "heading": "Worked Example · Inferring a scattering angle from an analyzer",
+    "kind": "example",
+    "body": "<p>With an unpolarized incident beam, an ideal rotating analyzer on the scattered light gives maximum and minimum readings of <span class=\"fl-inline\">9.00</span> and <span class=\"fl-inline\">3.00\\ \\mathrm{mW/m^2}</span>. What scattering angles fit a single isotropic dipole? Find the degree of linear polarization.</p><p><b>Solution.</b> The maximum selects light perpendicular to the scattering plane. The parallel component is weaker by <span class=\"fl-inline\">\\cos^2\\Theta</span>.</p><span class=\"fl-display\">\\cos^2\\Theta=\\frac{I_{\\min}}{I_{\\max}}=\\frac13.</span><p>Taking both signs of the square root gives <span class=\"fl-inline\">\\Theta\\approx54.7^\\circ</span> or <span class=\"fl-inline\">125.3^\\circ</span>. The relative intensity difference gives</p><span class=\"fl-display\">P_L=\\frac{I_{\\max}-I_{\\min}}{I_{\\max}+I_{\\min}}=\\frac{9-3}{9+3}=0.500.</span><p>The analyzer contrast alone cannot distinguish forward from backward scattering because the cosine is squared.</p>"
+   },
+   {
+    "heading": "Self-check · Turning the analyzer halfway",
+    "kind": "check",
+    "body": "<p>In the preceding experiment, what irradiance passes at <span class=\"fl-inline\">45^\\circ</span> from the maximum axis? Why can the two contributions be added in intensity?</p>",
+    "answer": "<p>For a single isotropic dipole driven by unpolarized light the two orthogonal driving components have zero mean cross term. Their projected intensities add.</p><span class=\"fl-display\">I(\\alpha)=9\\cos^2\\alpha+3\\sin^2\\alpha</span><p>in <span class=\"fl-inline\">\\mathrm{mW/m^2}</span>. At <span class=\"fl-inline\">45^\\circ</span> the reading is <span class=\"fl-inline\">6.00\\ \\mathrm{mW/m^2}</span>. Half of each component passes.</p>"
    }
   ]
  },
