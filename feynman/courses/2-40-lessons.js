@@ -62,16 +62,16 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Balance mass in a fixed control volume to obtain continuity; localization gives the differential equation. Constant density turns it into ∇ <i>·</i> <b><i>v</i></b> <i>=0</i>. Follow a marked parcel for <i>dt</i>: it changes position by <b><i>v</i></b> <i>dt</i>, so the chain rule adds the convective term to the local time derivative. Newton's law per unit volume is <i>ρ D</i> <b><i>v</i></b> <i>/Dt=-</i> ∇ <i>p-ρ</i> ∇ <i>φ</i>. Using <i>(</i> <b><i>v</i></b> <i>·</i> ∇ <i>)</i> <b><i>v</i></b> <i>=</i> ∇ <i>(v<sup>2</sup>/2)+</i> <b><i>ω</i></b> <i>×</i> <b><i>v</i></b>, with <b><i>ω</i></b> <i>=</i> ∇ <i>×</i> <b><i>v</i></b>, exposes energy and rotation structure.</p>",
-    "heading": "Derivation"
+    "body": "<p><b>Mass.</b> Enclose a fixed region <span class=\"fl-inline\">V</span> and take <span class=\"fl-inline\">d\\mathbf S</span> to point outward. The mass inside decreases by the outward mass flux.</p><span class=\"fl-display\">\\frac{d}{dt}\\int_V\\rho\\,dV=-\\oint_{\\partial V}\\rho\\mathbf v\\cdot d\\mathbf S.</span><p>The divergence theorem turns the surface flux into a volume integral. Since the region was arbitrary, the integrands obey continuity. Apply the product rule to expose the rate of density change along the path.</p><span class=\"fl-display\">\\partial_t\\rho+\\nabla\\cdot(\\rho\\mathbf v)=0,</span><span class=\"fl-display\">\\frac{D\\rho}{Dt}=-\\rho\\,\\nabla\\cdot\\mathbf v.</span><p>A parcel of fixed nonzero density therefore moves in a divergence-free velocity field.</p><p><b>Acceleration.</b> A marked parcel is at <span class=\"fl-inline\">\\mathbf x(t)</span>, with <span class=\"fl-inline\">\\dot{\\mathbf x}=\\mathbf v(\\mathbf x(t),t)</span>. Differentiate each component of the measured velocity using the chain rule.</p><span class=\"fl-display\">\\frac{d}{dt}v_i(\\mathbf x(t),t)=\\partial_t v_i+\\sum_j v_j\\partial_j v_i.</span><p>The gradient term records how the parcel samples different places. The pressure force on a small volume is <span class=\"fl-inline\">-\\nabla p\\,dV</span>, since the high-pressure side pushes harder. Include a body force <span class=\"fl-inline\">-\\nabla\\phi</span> per unit mass and divide by the mass <span class=\"fl-inline\">\\rho\\,dV</span>.</p><span class=\"fl-display\">\\partial_t\\mathbf v+(\\mathbf v\\cdot\\nabla)\\mathbf v=-\\frac{\\nabla p}{\\rho}-\\nabla\\phi.</span><p><b>Rotation.</b> With <span class=\"fl-inline\">\\boldsymbol\\omega=\\nabla\\times\\mathbf v</span>, rewrite the convective term as</p><span class=\"fl-display\">(\\mathbf v\\cdot\\nabla)\\mathbf v=\\nabla\\left(\\frac{v^2}{2}\\right)+\\boldsymbol\\omega\\times\\mathbf v.</span><p>The cross product is perpendicular to the flow. In a steady flow of uniform density, projecting along a streamline now gives a constant <span class=\"fl-inline\">p/\\rho+\\phi+v^2/2</span> along that streamline.</p>",
+    "heading": "Following a parcel through a velocity field"
    },
    {
     "body": "<p>A steady field can accelerate parcels because velocity may vary along their paths. Incompressible means a parcel's density does not change and the velocity divergence is zero; it does not require uniform speed. Pressure is not a separate equation of state in the incompressible model; it adjusts as a constraint enforcing divergence-free motion and boundary conditions.</p>",
     "heading": "Physical interpretation"
    },
    {
-    "body": "<p>Uniform constant velocity has zero material acceleration. A steady nozzle flow has nonzero convective acceleration. Taking divergence of a constant-density field tests incompressibility. Taking curl of Euler's equation removes pressure and conservative body-force gradients, yielding vorticity evolution. Every term in Euler's equation has acceleration units.</p>",
-    "heading": "Independent checks"
+    "body": "<p>Each term of Euler's equation has acceleration units. Uniform, time-independent translation makes both parts of the material acceleration vanish. In a steady nozzle with changing area only the local time derivative vanishes.</p><p>For uniform density, taking the curl eliminates the pressure term and any conservative body force. If the density varies in space, the pressure term can instead supply vorticity through</p><span class=\"fl-display\">\\nabla\\times\\left(-\\frac{\\nabla p}{\\rho}\\right)=\\frac{\\nabla\\rho\\times\\nabla p}{\\rho^2}.</span><p>An incompressible parcel can carry its density unchanged while neighboring parcels have different densities. The distinction matters when using the curl test.</p>",
+    "heading": "Checks on the equation of motion"
    },
    {
     "body": "<p>Euler flow omits viscosity, no-slip layers, heat transfer, shocks, and dissipative turbulence. Constant density is accurate when pressure changes weakly affect density, often at speeds well below sound speed. A free boundary, solid impermeability, inlet data, and initial vorticity remain necessary.</p>",
@@ -96,6 +96,17 @@ Feynman.add('2-40', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>Multiplying the two solutions cancels their exponential factors, so <span class=\"fl-inline\">xy=x_0y_0</span> is a positive constant. The path is a hyperbola. It cannot pass through the origin, where the product would have to vanish.</p>"
+   },
+   {
+    "heading": "Worked example - A changing velocity field with zero horizontal acceleration",
+    "kind": "example",
+    "body": "<p>Modify the steady stagnation flow by taking <span class=\"fl-inline\">v_x=a(t)x</span> and <span class=\"fl-inline\">v_y=-a(t)y</span>, where <span class=\"fl-inline\">a=1/(t+t_0)</span> and <span class=\"fl-inline\">t_0&gt;0</span>. Can a probe at fixed positive <span class=\"fl-inline\">x</span> register a decreasing horizontal velocity while a marked parcel maintains its horizontal velocity?</p><p><b>Solution.</b> The divergence still vanishes. At a fixed point, <span class=\"fl-inline\">\\partial_t v_x=\\dot a x=-a^2x</span>. A parcel moving in the positive <span class=\"fl-inline\">x</span> direction samples a larger <span class=\"fl-inline\">x</span> as time passes. Its convective contribution is <span class=\"fl-inline\">v_x\\partial_xv_x=a^2x</span>. The terms cancel horizontally and add vertically.</p><span class=\"fl-display\">\\frac{Dv_x}{Dt}=0,\\qquad \\frac{Dv_y}{Dt}=2a^2y.</span><p>A direct trajectory check follows from integrating the two velocity components from <span class=\"fl-inline\">t=0</span>.</p><span class=\"fl-display\">x=x_0\\frac{t+t_0}{t_0},\\qquad y=y_0\\frac{t_0}{t+t_0}.</span><p>The first coordinate is linear in time. A stationary instrument sees different parcels go by, so its reading need not be the velocity history of any one parcel.</p>"
+   },
+   {
+    "heading": "Self-check · Which way does the pressure rise?",
+    "kind": "check",
+    "body": "<p>For this time-dependent flow with uniform density and no body force, find <span class=\"fl-inline\">p(x,y,t)-p(0,0,t)</span>. Where is the pressure highest at fixed time?</p>",
+    "answer": "<p>The horizontal acceleration vanishes, so <span class=\"fl-inline\">\\partial_x p=0</span>. The vertical acceleration requires <span class=\"fl-inline\">\\partial_y p=-2\\rho a^2y</span>. Integrating at fixed time gives</p><span class=\"fl-display\">p(x,y,t)-p(0,0,t)=-\\rho a(t)^2y^2.</span><p>The pressure is greatest along the entire line <span class=\"fl-inline\">y=0</span>. On either side the pressure force pushes the parcel away from that line, even when the parcel is still moving toward it.</p>"
    }
   ]
  },
