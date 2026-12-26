@@ -305,7 +305,7 @@ Feynman.add('2-28', 'practice', {
    "page": 9,
    "prompt": "<p>A point charge is replaced by a uniformly charged thin shell of radius <span class=\"fl-inline\">a</span>. How does the model make the electrostatic energy integral finite?</p>",
    "choices": [
-    "Keep <i>a&gt;0</i> and state it as a model parameter.",
+    "Keep a positive shell radius <span class=\"fl-inline\">a</span> with zero field inside.",
     "Cut off only the far end of the radial integral.",
     "Set the potential equal to zero at the shell without changing the electric field.",
     "Let the shell radius vanish at fixed nonzero charge."

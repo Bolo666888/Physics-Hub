@@ -252,42 +252,82 @@ Feynman.add('2-28', 'answers', {
  "MCQ-26": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The shell’s electric field vanishes inside and matches the point-charge field outside. The integral starts at the physical radius <span class=\"fl-inline\">a&gt;0</span>, giving <span class=\"fl-inline\">\\int_a^\\infty dr/r^2=1/a</span>. The divergence returns if this radius is sent to zero at fixed charge.</p>"
+  "why": "<p>The shell’s electric field vanishes inside and matches the point-charge field outside. The integral starts at the physical radius <span class=\"fl-inline\">a&gt;0</span>, giving <span class=\"fl-inline\">\\int_a^\\infty dr/r^2=1/a</span>. The divergence returns if this radius is sent to zero at fixed charge.</p>",
+  "other": {
+   "B": "<p>The energy integral already converges at its upper limit. The unbounded contribution comes from the region nearest the point charge.</p>",
+   "C": "<p>A voltage reference shift leaves the local energy density <span class=\"fl-inline\">\\epsilon_0 E^2/2</span> unchanged.</p>",
+   "D": "<p>The shell energy contains a factor <span class=\"fl-inline\">1/a</span>. Taking the radius back to zero restores the divergence.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 16,
-  "why": "<p>At fixed charge the energy varies as <span class=\"fl-inline\">1/a</span>. Replacing <span class=\"fl-inline\">a</span> by <span class=\"fl-inline\">2a</span> therefore gives <span class=\"fl-inline\">U(2a)=U(a)/2</span>. During a slow expansion the repelling charges can do work as the field energy falls.</p>"
+  "why": "<p>At fixed charge the energy varies as <span class=\"fl-inline\">1/a</span>. Replacing <span class=\"fl-inline\">a</span> by <span class=\"fl-inline\">2a</span> therefore gives <span class=\"fl-inline\">U(2a)=U(a)/2</span>. During a slow expansion the repelling charges can do work as the field energy falls.</p>",
+  "other": {
+   "A": "<p>At the larger radius the same charge produces a lower surface voltage. The assembly work <span class=\"fl-inline\">qV/2</span> decreases.</p>",
+   "C": "<p>The surface potential is proportional to <span class=\"fl-inline\">1/a</span>, while the surface field goes as <span class=\"fl-inline\">1/a^2</span>. Energy at fixed charge follows the potential.</p>",
+   "D": "<p>A shell can do work on its surroundings as it expands without losing charge. The field energy depends on size too.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Replacing <span class=\"fl-inline\">q</span> by <span class=\"fl-inline\">-q</span> reverses both <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span>. Their cross product stays the same at every point. Thus the total field momentum, which is proportional to <span class=\"fl-inline\">q^2</span>, has unchanged direction and magnitude.</p>"
+  "why": "<p>Replacing <span class=\"fl-inline\">q</span> by <span class=\"fl-inline\">-q</span> reverses both <span class=\"fl-inline\">\\mathbf E</span> and <span class=\"fl-inline\">\\mathbf B</span>. Their cross product stays the same at every point. Thus the total field momentum, which is proportional to <span class=\"fl-inline\">q^2</span>, has unchanged direction and magnitude.</p>",
+  "other": {
+   "B": "<p>Changing the sign of just one factor would reverse <span class=\"fl-inline\">\\mathbf E\\times\\mathbf B</span>. Both factors change sign here.</p>",
+   "C": "<p>The two signs describe separate experiments. There is no superposition of opposite fields that could cancel within either one.</p>",
+   "D": "<p>Reversing the charge introduces no new preferred transverse direction. Each shell remains spherically symmetric in its rest frame.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The field exerts outward stress on the shell. Its energy and momentum alone need not transform as a closed particle’s four-momentum. Direct integration gives <span class=\"fl-inline\">\\mathbf P_{\\rm em}=\\tfrac43(U_{\\rm em}/c^2)\\mathbf v</span>. A complete model also accounts for the stabilizing matter.</p>"
+  "why": "<p>The field exerts outward stress on the shell. Its energy and momentum alone need not transform as a closed particle’s four-momentum. Direct integration gives <span class=\"fl-inline\">\\mathbf P_{\\rm em}=\\tfrac43(U_{\\rm em}/c^2)\\mathbf v</span>. A complete model also accounts for the stabilizing matter.</p>",
+  "other": {
+   "A": "<p>A moving observer sees a magnetic field as well as an electric field. Their cross product gives a nonzero momentum density.</p>",
+   "B": "<p>The field energy and momentum both contain two powers of charge, so the sign of <span class=\"fl-inline\">q</span> cannot change the coefficient.</p>",
+   "C": "<p>The quantity <span class=\"fl-inline\">U_{\\rm em}</span> is already a volume integral. Multiplying it by a volume would give the wrong units for the proposed momentum.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Deliver a known external impulse and measure the small change in the velocity of the complete system. The coefficient <span class=\"fl-inline\">\\Delta P_{\\rm total}/\\Delta v</span> includes field, material and binding contributions. Isolating the field momentum would omit some of them.</p>"
+  "why": "<p>Deliver a known external impulse and measure the small change in the velocity of the complete system. The coefficient <span class=\"fl-inline\">\\Delta P_{\\rm total}/\\Delta v</span> includes field, material and binding contributions. Isolating the field momentum would omit some of them.</p>",
+  "other": {
+   "B": "<p>This neglects the rest energies of the material and binding system. The full rest energy is required for a closed-system mass.</p>",
+   "C": "<p>That slope measures just the field contribution. The stresses holding the shell together also carry momentum in the moving frame.</p>",
+   "D": "<p>Equal surface charges can be supported on shells of different radii and different material masses. Charge alone cannot determine the total inertia.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "D",
   "page": 18,
-  "why": "<p>The supporting material has rest energy, and its stresses contribute to momentum density in a moving frame. For a static isolated system the integrated supporting stresses balance the field stresses. Keeping both restores the closed-system transformation law.</p>"
+  "why": "<p>The supporting material has rest energy, and its stresses contribute to momentum density in a moving frame. For a static isolated system the integrated supporting stresses balance the field stresses. Keeping both restores the closed-system transformation law.</p>",
+  "other": {
+   "A": "<p>The central potential depends on the charge and radius. It supplies no information about the stress or mass of the supports.</p>",
+   "B": "<p>Duplicating an energy term does not account for the momentum contributed by stresses after a boost.</p>",
+   "C": "<p>A charge distribution translating uniformly in free space produces no acceleration radiation. Its supporting matter still has energy and momentum.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 19,
-  "why": "<p>The definition fixes a length scale. It contains no measurement of how the charge is distributed. A hollow shell and a solid sphere can have the same charge and mass yet different electrostatic energies at the same geometric radius.</p>"
+  "why": "<p>The definition fixes a length scale. It contains no measurement of how the charge is distributed. A hollow shell and a solid sphere can have the same charge and mass yet different electrostatic energies at the same geometric radius.</p>",
+  "other": {
+   "A": "<p>The defining relation <span class=\"fl-inline\">r_e=e^2/(4\\pi\\epsilon_0m_e c^2)</span> puts the mass in the denominator, so this scaling does follow.</p>",
+   "C": "<p>Both quantities have dimensions of length. Their ratio is dimensionless regardless of the particle's internal structure.</p>",
+   "D": "<p>Dividing the Coulomb coefficient <span class=\"fl-inline\">e^2/(4\\pi\\epsilon_0)</span> by a length does give an energy. At <span class=\"fl-inline\">r_e</span> it equals <span class=\"fl-inline\">m_ec^2</span>.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Energy density, momentum density and stress are components of a single energy–momentum tensor. Changing frames mixes these components. A stress present in the rest frame can contribute to momentum in a moving frame, even for steady translation.</p>"
+  "why": "<p>Energy density, momentum density and stress are components of a single energy–momentum tensor. Changing frames mixes these components. A stress present in the rest frame can contribute to momentum in a moving frame, even for steady translation.</p>",
+  "other": {
+   "A": "<p>The stabilizing stresses balance the shell's outward pressure. They make no change to the vacuum wave speed.</p>",
+   "B": "<p>The aim is precisely to account for all contributions required by total momentum conservation.</p>",
+   "C": "<p>Mechanical support need not cancel the magnetic field due to the moving charge. It supplies inward traction in the rest frame.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "A",
