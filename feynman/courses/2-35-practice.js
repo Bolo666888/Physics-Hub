@@ -723,7 +723,7 @@ Feynman.add('2-35', 'practice', {
    "id": "FRQ-18",
    "page": 17,
    "title": "Continuous-wave NMR",
-   "prompt": "<p>In an elementary continuous-wave NMR measurement, a transverse coil drives protons in water at <span class=\"fl-inline\">8.516\\,\\mathrm{MHz}</span>. The bias field is modulated slowly about a positive mean. Use <span class=\"fl-inline\">|\\gamma_p|/(2\\pi)=42.58\\,\\mathrm{MHz/T}</span> and neglect shielding.</p><p><b>(a) (3 points)</b> Find the resonance field.</p><p><b>(b) (3 points)</b> Under what condition does the modulation cross resonance twice per cycle?</p><p><b>(c) (3 points)</b> Explain how absorption appears in the circuit and how the field is calibrated.</p><p><b>(d) (3 points)</b> What can excessive modulation speed or amplitude do to the signal?</p>",
+   "prompt": "<p>In an elementary continuous-wave NMR measurement, a transverse coil drives protons in water at <span class=\"fl-inline\">8.516\\,\\mathrm{MHz}</span>. Sweep the bias slowly as <span class=\"fl-inline\">B(t)=B_c+b\\cos\\Omega t</span> with <span class=\"fl-inline\">0&lt;b&lt;B_c</span>. Use <span class=\"fl-inline\">|\\gamma_p|/(2\\pi)=42.58\\,\\mathrm{MHz/T}</span> and neglect shielding.</p><p><b>(a) (3 points)</b> Find the resonance field.</p><p><b>(b) (3 points)</b> Under what condition does the modulation cross resonance twice per cycle?</p><p><b>(c) (3 points)</b> Explain how absorption appears in the circuit and how the field is calibrated.</p><p><b>(d) (3 points)</b> What can excessive modulation speed or amplitude do to the signal?</p>",
    "section": "6"
   },
   {
