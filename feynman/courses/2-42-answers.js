@@ -2,42 +2,82 @@ Feynman.add('2-42', 'answers', {
  "MCQ-01": {
   "answer": "A",
   "page": 3,
-  "why": "<p>A surveyor on a surface can measure lengths along it and angles between geodesics. Those measurements determine relations such as the angle sum of a small geodesic triangle. Their departure from Euclidean predictions is independent of how the surface is drawn or embedded.</p>"
+  "why": "<p>A surveyor on a surface can measure lengths along it and angles between geodesics. Those measurements determine relations such as the angle sum of a small geodesic triangle. Their departure from Euclidean predictions is independent of how the surface is drawn or embedded.</p>",
+  "other": {
+   "B": "<p>Viewing a surface from a higher dimension concerns its embedding. A distance or angle test performed entirely on the surface already probes its intrinsic geometry.</p>",
+   "C": "<p>A circle drawn on flat paper is a curved coordinate line in polar coordinates. Its shape gives no evidence that the paper itself has intrinsic curvature.</p>",
+   "D": "<p>Changing the grid can bend its coordinate lines without changing any measured triangle angles or distances.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "A",
   "page": 3,
-  "why": "<p>A cylinder of radius <span class=\"fl-inline\">R</span> has line element <span class=\"fl-inline\">ds^2=R^2d\\theta^2+dz^2</span>. In a patch set <span class=\"fl-inline\">x=R\\theta</span> to obtain <span class=\"fl-inline\">ds^2=dx^2+dz^2</span>. Flattening the patch without stretching preserves all intrinsic distances and angles.</p>"
+  "why": "<p>A cylinder of radius <span class=\"fl-inline\">R</span> has line element <span class=\"fl-inline\">ds^2=R^2d\\theta^2+dz^2</span>. In a patch set <span class=\"fl-inline\">x=R\\theta</span> to obtain <span class=\"fl-inline\">ds^2=dx^2+dz^2</span>. Flattening the patch without stretching preserves all intrinsic distances and angles.</p>",
+  "other": {
+   "B": "<p>The circular cross section is visibly curved from outside. This extrinsic bend leaves the metric of a small unrolled patch Euclidean.</p>",
+   "C": "<p>A finite radius changes how much distance corresponds to an angular step. The coordinate <span class=\"fl-inline\">x=R\\theta</span> absorbs that factor for any positive radius.</p>",
+   "D": "<p>A loop around the cylinder cannot contract to a point on its lateral surface. That global property coexists with local flatness.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>With central angle <span class=\"fl-inline\">\\theta=r/R</span>, a geodesic circle on a sphere of radius <span class=\"fl-inline\">R</span> lies on a parallel of ordinary radius <span class=\"fl-inline\">R\\sin\\theta</span>. Its circumference is <span class=\"fl-inline\">2\\pi R\\sin(r/R)</span>. For positive small <span class=\"fl-inline\">\\theta</span> the sine is smaller than the angle.</p>"
+  "why": "<p>With central angle <span class=\"fl-inline\">\\theta=r/R</span>, a geodesic circle on a sphere of radius <span class=\"fl-inline\">R</span> lies on a parallel of ordinary radius <span class=\"fl-inline\">R\\sin\\theta</span>. Its circumference is <span class=\"fl-inline\">2\\pi R\\sin(r/R)</span>. For positive small <span class=\"fl-inline\">\\theta</span> the sine is smaller than the angle.</p>",
+  "other": {
+   "A": "<p>An excess in circumference at fixed small geodesic radius would signal negative curvature. Positive spherical curvature produces a deficit.</p>",
+   "C": "<p>The leading term agrees with the Euclidean result, but the next term is <span class=\"fl-inline\">-\\pi r^3/(3R^2)</span>. The equality fails for finite positive <span class=\"fl-inline\">r</span>.</p>",
+   "D": "<p>Rotating the sphere can carry the center to a pole without changing the geodesic radius or circumference. No point on a round sphere is distinguished.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "B",
   "page": 4,
-  "why": "<p>For a simple convex triangle of great-circle arcs on a sphere, the excess of its angle sum over <span class=\"fl-inline\">\\pi</span> equals its area divided by <span class=\"fl-inline\">R^2</span>. A nondegenerate triangle has positive area. One octant, for instance, has three right angles.</p>"
+  "why": "<p>For a simple convex triangle of great-circle arcs on a sphere, the excess of its angle sum over <span class=\"fl-inline\">\\pi</span> equals its area divided by <span class=\"fl-inline\">R^2</span>. A nondegenerate triangle has positive area. One octant, for instance, has three right angles.</p>",
+  "other": {
+   "A": "<p>An angular deficit corresponds to a region of negative curvature. A sphere has positive curvature everywhere.</p>",
+   "C": "<p>The flat-space value is approached as the area shrinks to zero. A nondegenerate spherical triangle still has a positive excess.</p>",
+   "D": "<p>The two tangent directions at each vertex lie in a common tangent plane. Their angle is a well-defined local measurement.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Carry a vector parallel to itself around a small closed loop. The leading change comes from the failure of two covariant derivatives to commute. It depends on the vector and on the curvature tensor acting through the loop's oriented area.</p>"
+  "why": "<p>Carry a vector parallel to itself around a small closed loop. The leading change comes from the failure of two covariant derivatives to commute. It depends on the vector and on the curvature tensor acting through the loop's oriented area.</p>",
+  "other": {
+   "A": "<p>Parallel transport around the same oriented curve is unchanged by a smooth reparameterization. Traversal speed alone cannot determine the result.</p>",
+   "B": "<p>Tidal curvature can exist in a vacuum. A single transported vector also samples only particular components of the curvature.</p>",
+   "D": "<p>Equal perimeters can enclose different oriented areas. Reversing a loop keeps its perimeter but reverses the leading change.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The metric fixes lengths and angles and gives a rule for parallel transport. Comparing transports around small loops in different planes can reveal curvature within the three-dimensional geometry itself. An extra spatial direction is optional for visualization.</p>"
+  "why": "<p>The metric fixes lengths and angles and gives a rule for parallel transport. Comparing transports around small loops in different planes can reveal curvature within the three-dimensional geometry itself. An extra spatial direction is optional for visualization.</p>",
+  "other": {
+   "A": "<p>A metric on the three-dimensional region gives distances and a transport law internally. Neither requires an external normal direction.</p>",
+   "B": "<p>A spatial geometry can be specified on a slice of a spacetime. The existence of a time coordinate does not prevent intrinsic spatial curvature.</p>",
+   "C": "<p>An observer confined to the region can measure geodesic distances and angles in different planes. Such measurements use no drawing of the space.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "C",
   "page": 6,
-  "why": "<p>A freely falling particle has zero proper acceleration. Yet two nearby free particles can change their separation because their geodesics sample differing gravitational conditions. The geodesic-deviation equation relates the relative acceleration to curvature and their separation.</p>"
+  "why": "<p>A freely falling particle has zero proper acceleration. Yet two nearby free particles can change their separation because their geodesics sample differing gravitational conditions. The geodesic-deviation equation relates the relative acceleration to curvature and their separation.</p>",
+  "other": {
+   "A": "<p>The coordinate acceleration of a single path can change under a coordinate transformation. Comparing neighboring free paths probes the tidal effect.</p>",
+   "B": "<p>Changing coordinate labels cannot by itself alter the locally measured separation history of the particles.</p>",
+   "D": "<p>A supported particle feels an applied force and need not follow a geodesic. The comparison here uses two particles in free fall.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p>The Ricci tensor is a contraction of the Riemann tensor. In four spacetime dimensions this contraction loses information. With zero Ricci tensor the remaining curvature is the Weyl tensor, which can distort a small falling cloud even when its first-order tidal volume acceleration vanishes.</p>"
+  "why": "<p>The Ricci tensor is a contraction of the Riemann tensor. In four spacetime dimensions this contraction loses information. With zero Ricci tensor the remaining curvature is the Weyl tensor, which can distort a small falling cloud even when its first-order tidal volume acceleration vanishes.</p>",
+  "other": {
+   "A": "<p>Contraction discards the trace-free part of the curvature. Vanishing Ricci components do not reconstruct all the components that were contracted away.</p>",
+   "B": "<p>Pressure is a property of the source in a matter model. It is not the remaining part of the curvature tensor after a trace is removed.</p>",
+   "D": "<p>Flat spacetime itself has vanishing Ricci tensor and finite zero curvature. The equation imposes no divergence of curvature.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "D",

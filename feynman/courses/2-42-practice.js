@@ -29,10 +29,10 @@ Feynman.add('2-42', 'practice', {
    "page": 4,
    "prompt": "<p>A circle on a sphere of radius <span class=\"fl-inline\">R</span> has small positive geodesic radius <span class=\"fl-inline\">r</span>. How does its circumference compare with the Euclidean value <span class=\"fl-inline\">2\\pi r</span>?</p>",
    "choices": [
-    "It is always larger.",
+    "It is larger than <span class=\"fl-inline\">2\\pi r</span>.",
     "It is smaller than <span class=\"fl-inline\">2\\pi r</span>.",
     "It is equal at every radius.",
-    "It is zero for every radius."
+    "It depends on the orientation of the circle’s center relative to the poles."
    ],
    "section": "1"
   },
