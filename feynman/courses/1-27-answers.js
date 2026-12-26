@@ -142,11 +142,11 @@ Feynman.add('1-27', 'answers', {
  "MCQ-15": {
   "answer": "B",
   "page": 9,
-  "why": "<p><i>1/s'=1/100-1/300=2/300=1/150 mm<sup>−1</sup></i>, so <i>s'=150 mm</i>.</p><p>Because the object lies beyond <i>2f=200 mm</i>, the real image should lie between <i>f</i> and <i>2f</i>. The computed <i>150 mm</i> passes that qualitative check.</p>",
+  "why": "<p>Use positive distances for a real object and image on opposite sides of the lens. Subtract the object vergence from the lens power.</p><span class=\"fl-display\">\\frac1{s'}=\\frac1f-\\frac1s</span><span class=\"fl-display\">=\\left(\\frac1{100}-\\frac1{300}\\right)\\mathrm{mm}^{-1}</span><span class=\"fl-display\">=\\frac1{150}\\,\\mathrm{mm}^{-1}.</span><p>Thus <span class=\"fl-inline\">s'=150\\,\\mathrm{mm}</span>. Since <span class=\"fl-inline\">s&gt;2f</span>, the real image should fall between <span class=\"fl-inline\">f</span> and <span class=\"fl-inline\">2f</span>, as this answer does.</p>",
   "other": {
    "A": "<p>This lies inside the focal distance and cannot be the real image for an object beyond the focus.</p>",
    "C": "<p>This can result from subtracting distances rather than reciprocal vergences.</p>",
-   "D": "<p>It does not satisfy <i>1/300+1/400=1/100</i>.</p>"
+   "D": "<p>At this distance the reciprocal sum would be <span class=\"fl-inline\">1/300+1/400=7/1200</span> in inverse millimeters, below the required <span class=\"fl-inline\">1/100</span>.</p>"
   }
  },
  "MCQ-16": {
@@ -162,9 +162,9 @@ Feynman.add('1-27', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Signed lateral magnification is <i>m=-s'/s=-240/120=-2.00</i>. The image is inverted and twice as tall.</p><p>The sign carries orientation information. A mere statement \"magnification two\" is incomplete unless the convention or orientation is given.</p>",
+  "why": "<p>A paraxial ray through the center of a thin lens in air continues straight. The object and image triangles lie on opposite sides of the optical axis, giving the signed ratio</p><span class=\"fl-display\">m=\\frac{h'}h=-\\frac{s'}s=-\\frac{240}{120}=-2.00.</span><p>A <span class=\"fl-inline\">5\\,\\mathrm{mm}</span> upward object therefore has an image extending <span class=\"fl-inline\">10\\,\\mathrm{mm}</span> below the axis. The sign records the inversion.</p>",
   "other": {
-   "B": "<p>This reverses the distance ratio.</p>",
+   "B": "<p>Dividing the object distance by the image distance gives the inverse scale. Here the image triangle is twice as long as the object triangle.</p>",
    "C": "<p>It reverses the ratio and loses inversion.</p>",
    "D": "<p>It has the correct magnitude but wrong sign; a positive value would describe an upright image.</p>"
   }
@@ -224,7 +224,7 @@ Feynman.add('1-27', 'answers', {
   "page": 11,
   "why": "<p>The individual powers are <span class=\"fl-inline\">P_1=5.0\\ \\mathrm D</span> and <span class=\"fl-inline\">P_2=10.0\\ \\mathrm D</span>. Because propagation between the lenses changes the ray height at lens 2, include the separation term.</p><span class=\"fl-display\">P_{\\rm eq}=P_1+P_2-dP_1P_2</span><span class=\"fl-display\">=[15.0-0.05(5.0)(10.0)]\\,\\mathrm D=12.5\\ \\mathrm D.</span><p>The effective focal length is <span class=\"fl-inline\">0.080\\ \\mathrm m</span>. Locating a focal point relative to the lens hardware also requires the corresponding principal plane.</p>",
   "other": {
-   "A": "<p>This undercounts the separated-lens power.</p>",
+   "A": "<p>The two lenses in contact would supply <span class=\"fl-inline\">15.0\\,\\mathrm D</span>. The actual separation removes only <span class=\"fl-inline\">2.5\\,\\mathrm D</span>, so the power stays above <span class=\"fl-inline\">7.5\\,\\mathrm D</span>.</p>",
    "C": "<p><i>15.0 D</i> is the contact value and omits separation.</p>",
    "D": "<p>The separation term is subtracted for two positive powers, not added.</p>"
   }
@@ -272,9 +272,9 @@ Feynman.add('1-27', 'answers', {
  "MCQ-28": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Excluding marginal and off-axis rays often reduces geometrical aberration. A smaller pupil, however, spreads the wave-optical point response more strongly.</p><p>The best aperture is task-dependent and may occur where combined aberration and diffraction blur is minimal, subject also to light level and depth-of-field requirements.</p>",
+  "why": "<p>Reducing the diameter <span class=\"fl-inline\">D</span> blocks marginal rays, which often have the largest focusing errors. For a uniformly illuminated circular opening the first diffraction minimum lies at a small angle of approximately</p><span class=\"fl-display\">\\theta_1\\simeq1.22\\,\\frac{\\lambda}{D}.</span><p>Halving the aperture doubles this diffraction angle. At the same time only a quarter of the original area admits light. The best setting depends on how much aberration, diffraction and light loss the image can tolerate.</p>",
   "other": {
-   "A": "<p>It reverses the usual trends.</p>",
+   "A": "<p>Removing marginal rays can reduce spherical aberration. A smaller pupil spreads the diffraction pattern over a larger angle.</p>",
    "B": "<p>Aperture directly controls admitted ray height and diffraction width.</p>",
    "C": "<p>Stopping down does not remove the wavelength dependence of refractive index.</p>"
   }
@@ -332,11 +332,11 @@ Feynman.add('1-27', 'answers', {
  "MCQ-34": {
   "answer": "D",
   "page": 14,
-  "why": "<p><i>W/λ=120/600=0.20</i> cycle, equivalent to <i>0.40π</i> radians.</p><p>The calculation uses optical path, not necessarily physical surface height. In reflection, for example, a surface displacement can produce twice that optical-path change.</p>",
+  "why": "<p>Count the number of vacuum wavelengths in the optical path difference <span class=\"fl-inline\">W</span>, then multiply by <span class=\"fl-inline\">2\\pi</span> to convert cycles to radians.</p><span class=\"fl-display\">\\frac W{\\lambda_0}=\\frac{120\\,\\mathrm{nm}}{600\\,\\mathrm{nm}}=0.20,</span><span class=\"fl-display\">|\\Delta\\phi|=2\\pi(0.20)=0.40\\pi\\,\\mathrm{rad}.</span><p>The given distance already measures optical path. For a mirror moved normally under normal incidence the optical path changes by twice the displacement, so <span class=\"fl-inline\">60\\,\\mathrm{nm}</span> of mirror motion in air would suffice.</p>",
   "other": {
-   "A": "<p><i>120/600</i> is not <i>0.02</i>.</p>",
-   "B": "<p>This would correspond to <i>60 nm</i>.</p>",
-   "C": "<p>A half cycle would require <i>300 nm</i>.</p>"
+   "A": "<p>This fraction of a cycle corresponds to only <span class=\"fl-inline\">0.02(600\\,\\mathrm{nm})=12\\,\\mathrm{nm}</span>.</p>",
+   "B": "<p>One tenth of a cycle requires <span class=\"fl-inline\">60\\,\\mathrm{nm}</span> of optical path difference. That is half the stated difference.</p>",
+   "C": "<p>Half a cycle would require <span class=\"fl-inline\">300\\,\\mathrm{nm}</span> of optical path difference and give a phase offset of <span class=\"fl-inline\">\\pi</span>.</p>"
   }
  },
  "MCQ-35": {
@@ -352,11 +352,11 @@ Feynman.add('1-27', 'answers', {
  "MCQ-36": {
   "answer": "D",
   "page": 15,
-  "why": "<p><i>NA=nsinθ=(1.50)(0.80)=1.20</i>.</p><p>Numerical aperture may exceed one in an immersion medium; <i>sinθ≤1</i>, but its product with <i>n&gt;1</i> need not be below one.</p>",
+  "why": "<p>Numerical aperture measures the cone of accepted rays weighted by the refractive index of the object medium. Multiply the index by the sine of the cone half-angle.</p><span class=\"fl-display\">\\mathrm{NA}=n\\sin\\theta=(1.50)(0.80)=1.20.</span><p>The sine is bounded by one, so the numerical aperture is bounded by <span class=\"fl-inline\">n</span>. Immersion in oil allows values above one.</p>",
   "other": {
-   "A": "<p>This divides <i>sinθ</i> by <i>n</i>.</p>",
+   "A": "<p>Dividing by <span class=\"fl-inline\">n</span> would make the numerical aperture smaller in oil at a fixed angle. The index multiplies the sine in this definition.</p>",
    "B": "<p>It is smaller than <i>sinθ</i> despite the medium index exceeding one.</p>",
-   "C": "<p>This omits the refractive index.</p>"
+   "C": "<p>The sine alone would give the numerical aperture for the same cone in an index-one medium.</p>"
   }
  },
  "MCQ-37": {
@@ -364,7 +364,7 @@ Feynman.add('1-27', 'answers', {
   "page": 15,
   "why": "<p>Substitute the vacuum wavelength and numerical aperture into the specified Abbe estimate.</p><span class=\"fl-display\">d\\approx\\frac{\\lambda_0}{2\\,\\mathrm{NA}}=\\frac{500\\ \\mathrm{nm}}{2(1.00)}=250\\ \\mathrm{nm}.</span><p>This is a spatial scale under the chosen criterion. The contrast observed in an image also depends on illumination coherence, aberrations and detector sampling.</p>",
   "other": {
-   "A": "<p>This multiplies wavelength by two.</p>",
+   "A": "<p>For <span class=\"fl-inline\">\\mathrm{NA}=1</span> the given criterion divides the vacuum wavelength by two. Doubling it would predict a resolution scale four times too large.</p>",
    "B": "<p>It omits the factor <i>2</i> in the stated criterion.</p>",
    "D": "<p>It divides by four instead of two.</p>"
   }

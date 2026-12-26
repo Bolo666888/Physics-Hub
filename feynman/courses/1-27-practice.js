@@ -171,7 +171,7 @@ Feynman.add('1-27', 'practice', {
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>A <i>+100 mm</i> thin lens receives an object at <i>300 mm</i>. The image distance is</p>",
+   "prompt": "<p>A converging thin lens in air has focal length <span class=\"fl-inline\">+100\\,\\mathrm{mm}</span>. A real object is <span class=\"fl-inline\">300\\,\\mathrm{mm}</span> in front of it. How far behind the lens is the image?</p>",
    "choices": [
     "<i>75.0 mm</i>",
     "<i>150 mm</i>",
@@ -195,7 +195,7 @@ Feynman.add('1-27', 'practice', {
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>An object has <i>s=120 mm</i> and a real image has <i>s'=240 mm</i>. The signed lateral magnification is</p>",
+   "prompt": "<p>For a thin lens in air, a real object is <span class=\"fl-inline\">120\\,\\mathrm{mm}</span> in front and a real image is <span class=\"fl-inline\">240\\,\\mathrm{mm}</span> behind. What is the signed lateral magnification?</p>",
    "choices": [
     "<i>-2.00</i>",
     "<i>-0.500</i>",
@@ -399,7 +399,7 @@ Feynman.add('1-27', 'practice', {
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>At <i>λ=600 nm</i>, an optical-path difference of <i>120 nm</i> is</p>",
+   "prompt": "<p>At vacuum wavelength <span class=\"fl-inline\">600\\,\\mathrm{nm}</span>, how many cycles correspond to a <span class=\"fl-inline\">120\\,\\mathrm{nm}</span> optical path difference?</p>",
    "choices": [
     "<i>0.02</i> cycle",
     "<i>0.10</i> cycle",
@@ -423,7 +423,7 @@ Feynman.add('1-27', 'practice', {
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>An objective operates in oil with <i>n=1.50</i> and half-angle satisfying <i>sinθ=0.80</i>. Its numerical aperture is</p>",
+   "prompt": "<p>An immersion objective operates in oil with <span class=\"fl-inline\">n=1.50</span>. The accepted cone has half-angle <span class=\"fl-inline\">\\theta</span> with <span class=\"fl-inline\">\\sin\\theta=0.80</span>. What is its numerical aperture?</p>",
    "choices": [
     "<i>0.533</i>",
     "<i>0.700</i>",
