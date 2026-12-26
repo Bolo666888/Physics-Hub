@@ -2,47 +2,92 @@ Feynman.add('2-38', 'answers', {
  "MCQ-01": {
   "answer": "C",
   "page": 3,
-  "why": "<p>A cut perpendicular to the bar carries the axial force <span class=\"fl-inline\">F</span>. In uniform loading each unit of area carries an equal share, so the normal stress is <span class=\"fl-inline\">\\sigma=F/A</span> in newtons per square meter. Tension is positive here.</p>"
+  "why": "<p>A cut perpendicular to the bar carries the axial force <span class=\"fl-inline\">F</span>. In uniform loading each unit of area carries an equal share, so the normal stress is <span class=\"fl-inline\">\\sigma=F/A</span> in newtons per square meter. Tension is positive here.</p>",
+  "other": {
+   "A": "<p>Force times length has the dimensions of energy. At a given load a longer uniform bar still transmits the same axial force through each cut.</p>",
+   "B": "<p>Fractional extension measures strain. Materials with different stiffness can carry different stresses at the same strain.</p>",
+   "D": "<p>Modulus times area has units of force. It gives the load per unit axial strain in the linear model.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "C",
   "page": 3,
-  "why": "<p>To compare deformation in bars of different lengths, divide the extension by the original gauge length. The ratio <span class=\"fl-inline\">\\varepsilon=\\Delta L/L</span> is dimensionless. A 1 mm extension in a 1 m length gives strain 0.001.</p>"
+  "why": "<p>To compare deformation in bars of different lengths, divide the extension by the original gauge length. The ratio <span class=\"fl-inline\">\\varepsilon=\\Delta L/L</span> is dimensionless. A 1 mm extension in a 1 m length gives strain 0.001.</p>",
+  "other": {
+   "A": "<p>Dividing the force by area gives a stress. To obtain a strain from it in a linear bar, divide by Young’s modulus.</p>",
+   "B": "<p>Multiplying two dimensional quantities here gives units of pressure times force. Strain is dimensionless.</p>",
+   "D": "<p>Area divided by length has units of length. It also fails to vanish for an undeformed bar.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>In uniaxial linear elasticity <span class=\"fl-inline\">Y=\\sigma/\\varepsilon</span>. Strain is a ratio of lengths with no units, so dividing by it leaves the unit of stress, <span class=\"fl-inline\">\\mathrm{N/m^2}</span> or pascals.</p>"
+  "why": "<p>In uniaxial linear elasticity <span class=\"fl-inline\">Y=\\sigma/\\varepsilon</span>. Strain is a ratio of lengths with no units, so dividing by it leaves the unit of stress, <span class=\"fl-inline\">\\mathrm{N/m^2}</span> or pascals.</p>",
+  "other": {
+   "B": "<p>A newton measures a load. The stress entering the definition is the load per unit area.</p>",
+   "C": "<p>Extension has units of length, but dividing it by the gauge length cancels those units in the strain.</p>",
+   "D": "<p>A ratio is dimensionless only if its units cancel. The numerator here has stress units and the denominator is a pure number.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Substitute the uniform stress and strain in Hooke's law, <span class=\"fl-inline\">F/A=Y\\Delta L/L</span>. Solving for the force per extension gives <span class=\"fl-inline\">k=F/\\Delta L=YA/L</span>. A wider bar has more material carrying the load in parallel.</p>"
+  "why": "<p>Substitute the uniform stress and strain in Hooke's law, <span class=\"fl-inline\">F/A=Y\\Delta L/L</span>. Solving for the force per extension gives <span class=\"fl-inline\">k=F/\\Delta L=YA/L</span>. A wider bar has more material carrying the load in parallel.</p>",
+  "other": {
+   "A": "<p>At fixed area, doubling the length doubles the extension for a given load. This expression would make the longer bar stiffer.</p>",
+   "B": "<p>Multiplying by length produces an energy scale. A spring constant must give force when multiplied by a displacement.</p>",
+   "C": "<p>Increasing the area puts more material in parallel. This formula incorrectly decreases the stiffness when the area grows.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>Poisson's ratio is <span class=\"fl-inline\">\\nu=-\\varepsilon_\\perp/\\varepsilon_\\parallel</span>. Tension gives positive axial strain, so a positive <span class=\"fl-inline\">\\nu</span> requires negative transverse strain. Both free lateral dimensions become smaller.</p>"
+  "why": "<p>Poisson's ratio is <span class=\"fl-inline\">\\nu=-\\varepsilon_\\perp/\\varepsilon_\\parallel</span>. Tension gives positive axial strain, so a positive <span class=\"fl-inline\">\\nu</span> requires negative transverse strain. Both free lateral dimensions become smaller.</p>",
+  "other": {
+   "A": "<p>A positive transverse strain accompanying extension would correspond to a negative Poisson ratio.</p>",
+   "B": "<p>For finite positive <span class=\"fl-inline\">Y</span>, the axial strain under a nonzero uniaxial tensile stress is positive.</p>",
+   "D": "<p>The side faces are free of traction. Their contraction can occur with zero transverse stress.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "B",
   "page": 5,
-  "why": "<p>A small volume change at fixed shape stores energy density <span class=\"fl-inline\">\\tfrac12K(\\Delta V/V)^2</span>. A simple shear stores <span class=\"fl-inline\">\\tfrac12G\\gamma^2</span>. Either deformation can occur independently, so stability requires positive stiffness in both, <span class=\"fl-inline\">K&gt;0</span> and <span class=\"fl-inline\">G&gt;0</span>.</p>"
+  "why": "<p>A small volume change at fixed shape stores energy density <span class=\"fl-inline\">\\tfrac12K(\\Delta V/V)^2</span>. A simple shear stores <span class=\"fl-inline\">\\tfrac12G\\gamma^2</span>. Either deformation can occur independently, so stability requires positive stiffness in both, <span class=\"fl-inline\">K&gt;0</span> and <span class=\"fl-inline\">G&gt;0</span>.</p>",
+  "other": {
+   "A": "<p>A negative bulk or shear modulus gives a negative quadratic energy along an allowed deformation. The undeformed state would then fail the stability test.</p>",
+   "C": "<p>A zero axial modulus allows extension without a positive quadratic energy cost. That contradicts strict positivity.</p>",
+   "D": "<p>A finite positive pair of moduli already makes both quadratic terms positive. Infinite moduli would constrain the allowed deformations.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "A",
   "page": 6,
-  "why": "<p>Under pressure <span class=\"fl-inline\">p</span>, each normal stress is <span class=\"fl-inline\">-p</span>. Adding the direct strain and two Poisson contributions gives <span class=\"fl-inline\">-(1-2\\nu)p/Y</span> along each axis. The fractional volume change is three times that, so <span class=\"fl-inline\">K=-p/(\\Delta V/V)=Y/[3(1-2\\nu)]</span>.</p>"
+  "why": "<p>Under pressure <span class=\"fl-inline\">p</span>, each normal stress is <span class=\"fl-inline\">-p</span>. Adding the direct strain and two Poisson contributions gives <span class=\"fl-inline\">-(1-2\\nu)p/Y</span> along each axis. The fractional volume change is three times that, so <span class=\"fl-inline\">K=-p/(\\Delta V/V)=Y/[3(1-2\\nu)]</span>.</p>",
+  "other": {
+   "B": "<p>The factor <span class=\"fl-inline\">1-2\\nu</span> reduces volume strain at fixed pressure. As it tends to zero the bulk modulus must grow.</p>",
+   "C": "<p>This relation gives the shear modulus, obtained from a shape change instead of a uniform compression.</p>",
+   "D": "<p>Density divided by pressure has dimensions of inverse speed squared. A static bulk modulus has the units of pressure.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "C",
   "page": 6,
-  "why": "<p>A pure shear stress <span class=\"fl-inline\">\\tau</span> becomes principal stresses <span class=\"fl-inline\">+\\tau</span> and <span class=\"fl-inline\">-\\tau</span> on axes turned through <span class=\"fl-inline\">45^\\circ</span>. Each principal strain has magnitude <span class=\"fl-inline\">(1+\\nu)\\tau/Y</span>. Their difference gives engineering shear strain <span class=\"fl-inline\">\\gamma=2(1+\\nu)\\tau/Y</span>. Therefore <span class=\"fl-inline\">G=\\tau/\\gamma=Y/[2(1+\\nu)]</span>.</p>"
+  "why": "<p>A pure shear stress <span class=\"fl-inline\">\\tau</span> becomes principal stresses <span class=\"fl-inline\">+\\tau</span> and <span class=\"fl-inline\">-\\tau</span> on axes turned through <span class=\"fl-inline\">45^\\circ</span>. Each principal strain has magnitude <span class=\"fl-inline\">(1+\\nu)\\tau/Y</span>. Their difference gives engineering shear strain <span class=\"fl-inline\">\\gamma=2(1+\\nu)\\tau/Y</span>. Therefore <span class=\"fl-inline\">G=\\tau/\\gamma=Y/[2(1+\\nu)]</span>.</p>",
+  "other": {
+   "A": "<p>This expression measures resistance to volume change. A shear can preserve volume to first order.</p>",
+   "B": "<p>The factor <span class=\"fl-inline\">2(1+\\nu)</span> multiplies the shear compliance relative to <span class=\"fl-inline\">1/Y</span>. Solving for stiffness puts it in the denominator.</p>",
+   "D": "<p>Multiplication by density gives an extra mass per volume. Shear stress divided by strain has only pressure units.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>Hydrostatic pressure pushes inward perpendicular to every plane. Its stress tensor is <span class=\"fl-inline\">-pI</span>, unchanged by rotating the axes. No tangential traction or preferred direction arises.</p>"
+  "why": "<p>Hydrostatic pressure pushes inward perpendicular to every plane. Its stress tensor is <span class=\"fl-inline\">-pI</span>, unchanged by rotating the axes. No tangential traction or preferred direction arises.</p>",
+  "other": {
+   "A": "<p>Shear requires tangential traction on a plane. Pressure is perpendicular to every plane through the point.</p>",
+   "B": "<p>Pressure acts inward on opposing faces with equal magnitude. Loading only one face would single out a direction.</p>",
+   "C": "<p>A uniform pressure has zero resultant on a closed body. Opposing forces can still change its volume.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "D",

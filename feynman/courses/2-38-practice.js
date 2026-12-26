@@ -3,31 +3,31 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>Axial stress is</p>",
+   "prompt": "<p>A straight bar of length <span class=\"fl-inline\">L</span> and cross-sectional area <span class=\"fl-inline\">A</span> carries a uniform axial load <span class=\"fl-inline\">F</span>. What is its average normal stress?</p>",
    "choices": [
-    "<i>σ=FL</i>.",
-    "<i>σ=Δ L/L</i>.",
-    "<i>σ=F/A</i>.",
-    "<i>σ=YA</i>."
+    "<span class=\"fl-inline\">\\sigma=FL</span>",
+    "<span class=\"fl-inline\">\\sigma=\\Delta L/L</span>",
+    "<span class=\"fl-inline\">\\sigma=F/A</span>",
+    "<span class=\"fl-inline\">\\sigma=YA</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Axial strain is</p>",
+   "prompt": "<p>A bar of original length <span class=\"fl-inline\">L</span> extends by <span class=\"fl-inline\">\\Delta L</span>. Which expression gives the axial engineering strain?</p>",
    "choices": [
-    "<i>ε=F/A</i>.",
-    "<i>ε=YF</i>.",
-    "<i>ε=Δ L/L</i>.",
-    "<i>ε=A/L</i>."
+    "<span class=\"fl-inline\">\\varepsilon=F/A</span>",
+    "<span class=\"fl-inline\">\\varepsilon=YF</span>",
+    "<span class=\"fl-inline\">\\varepsilon=\\Delta L/L</span>",
+    "<span class=\"fl-inline\">\\varepsilon=A/L</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>Young's modulus has units of</p>",
+   "prompt": "<p>Which SI unit applies to Young’s modulus?</p>",
    "choices": [
     "Pascals.",
     "Newtons.",
@@ -39,19 +39,19 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>The axial spring constant of a uniform bar is</p>",
+   "prompt": "<p>A uniform bar of length <span class=\"fl-inline\">L</span>, area <span class=\"fl-inline\">A</span> and Young’s modulus <span class=\"fl-inline\">Y</span> is used as a spring in small axial extension. What is its stiffness?</p>",
    "choices": [
-    "<i>k=YL/A</i>.",
-    "<i>k=YAL</i>.",
-    "<i>k=Y/A L</i>.",
-    "<i>k=YA/L</i>."
+    "<span class=\"fl-inline\">k=YL/A</span>",
+    "<span class=\"fl-inline\">k=YAL</span>",
+    "<span class=\"fl-inline\">k=Y/(AL)</span>",
+    "<span class=\"fl-inline\">k=YA/L</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 4,
-   "prompt": "<p>For positive Poisson ratio, axial tension causes</p>",
+   "prompt": "<p>A bar with positive Poisson ratio is stretched axially with its side faces free. What happens to its dimensions?</p>",
    "choices": [
     "Transverse expansion.",
     "No axial strain.",
@@ -63,48 +63,48 @@ Feynman.add('2-38', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Positive elastic energy in an isotropic solid requires</p>",
+   "prompt": "<p>Which condition ensures positive elastic energy for every nonzero small strain in a homogeneous isotropic linear solid?</p>",
    "choices": [
-    "<i>K&lt;0</i> and <i>G&lt;0</i>.",
-    "<i>K&gt;0</i> and <i>G&gt;0</i>.",
-    "<i>Y=0</i>.",
-    "Every modulus infinite."
+    "<span class=\"fl-inline\">K&lt;0</span> and <span class=\"fl-inline\">G&lt;0</span>.",
+    "<span class=\"fl-inline\">K&gt;0</span> and <span class=\"fl-inline\">G&gt;0</span>.",
+    "<span class=\"fl-inline\">Y=0</span>.",
+    "Every modulus must be infinite."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>The bulk modulus is</p>",
+   "prompt": "<p>In isotropic linear elasticity, which expression gives the bulk modulus in terms of Young’s modulus <span class=\"fl-inline\">Y</span> and Poisson ratio <span class=\"fl-inline\">\\nu</span>?</p>",
    "choices": [
-    "<i>K=Y/[3(1-2ν)]</i>.",
-    "<i>K=Y(1-2ν)</i>.",
-    "<i>K=Y/[2(1+ν)]</i>.",
-    "<i>K=ρ/Y</i>."
+    "<span class=\"fl-inline\">K=Y/[3(1-2\\nu)]</span>",
+    "<span class=\"fl-inline\">K=Y(1-2\\nu)</span>",
+    "<span class=\"fl-inline\">K=Y/[2(1+\\nu)]</span>",
+    "<span class=\"fl-inline\">K=\\rho/Y</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>The shear modulus is</p>",
+   "prompt": "<p>Which expression gives the shear modulus of an isotropic linear solid?</p>",
    "choices": [
-    "<i>G=Y/[3(1-2ν)]</i>.",
-    "<i>G=2Y(1+ν)</i>.",
-    "<i>G=Y/[2(1+ν)]</i>.",
-    "<i>G=Yρ</i>."
+    "<span class=\"fl-inline\">G=Y/[3(1-2\\nu)]</span>",
+    "<span class=\"fl-inline\">G=2Y(1+\\nu)</span>",
+    "<span class=\"fl-inline\">G=Y/[2(1+\\nu)]</span>",
+    "<span class=\"fl-inline\">G=Y\\rho</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>Hydrostatic pressure produces</p>",
+   "prompt": "<p>What stress state corresponds to a uniform positive hydrostatic pressure?</p>",
    "choices": [
     "Pure shear only.",
     "Tension on one face only.",
-    "Rigid translation.",
-    "Equal compressive normal stresses on all directions."
+    "A pure rigid translation without stress.",
+    "Equal compressive normal stresses in every direction."
    ],
    "section": "2"
   },
