@@ -284,19 +284,19 @@ Feynman.add('2-09', 'answers', {
   "page": 20,
   "why": "<p>A lifted unsaturated parcel expands as the surrounding pressure falls. If it cools more per meter than the surrounding temperature decreases, it arrives colder and denser than its surroundings at the same pressure. The resulting buoyancy opposes the displacement.</p>",
   "other": {
-   "A": "<p>A warm surface alone supplies no information about how quickly the environment cools with height.</p>",
-   "B": "<p>Neutral buoyancy occurs only when the two relevant lapse rates match for this displacement.</p>",
-   "D": "<p>Stability is a comparison between the parcel's response and a measured or modeled environmental profile.</p>"
+   "A": "<p>The surrounding air is less dense aloft too. Compare the two densities at the same final pressure.</p>",
+   "B": "<p>Equal pressure permits different densities if the temperatures differ.</p>",
+   "D": "<p>Starting from equal temperatures, the larger temperature decrease makes the parcel colder after a rise.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 20,
-  "why": "<p>Compare the parcel and surroundings at their common new height. For a small rise <span class=\"fl-inline\">\\Delta z</span>, the temperature excess is approximately <span class=\"fl-inline\">(\\Gamma_{\\rm env}-\\Gamma_{\\rm dry})\\Delta z</span> for initially equal temperatures. A negative value gives restoring buoyancy in this dry model.</p>",
+  "why": "<p>Write the two final temperatures using the same initial value <span class=\"fl-inline\">T_0</span>. It cancels on subtraction.</p><span class=\"fl-display\">T_{\\rm parcel}-T_{\\rm env}</span><span class=\"fl-display\">=(\\Gamma_{\\rm env}-\\Gamma_{\\rm dry})\\Delta z</span><span class=\"fl-display\">=(6.0-9.8)(0.50)\\,\\mathrm K=-1.9\\,\\mathrm K.</span><p>At equal pressure this cooler parcel has restoring buoyancy in the dry model.</p>",
   "other": {
-   "A": "<p>A column can contain both stable and unstable layers. One worldwide average cannot classify a particular layer.</p>",
-   "B": "<p>Reversing the lapse-rate sign would predict the opposite buoyancy. Temperature gradients must be measured over comparable heights.</p>",
-   "C": "<p>A warm surface alone supplies no information about how quickly the environment cools with height.</p>"
+   "A": "<p>This subtracts the parcel temperature from the environmental temperature, reversing the requested order.</p>",
+   "B": "<p>This is the change of the parcel alone. The surrounding air at the new height is also cooler.</p>",
+   "C": "<p>The two temperatures decrease from a common starting point. Their difference uses the difference of the lapse rates.</p>"
   }
  },
  "MCQ-31": {
@@ -304,19 +304,19 @@ Feynman.add('2-09', 'answers', {
   "page": 21,
   "why": "<p>When saturated air rises, expansion cools it and some vapor condenses. Condensation releases latent energy into the parcel, partly compensating for expansion cooling. Under comparable conditions the saturated parcel cools more slowly with height than dry air.</p>",
   "other": {
-   "A": "<p>Latent heating offsets part of the cooling. Exact cancellation is not implied.</p>",
-   "B": "<p>A dry parcel lacks the heat release associated with condensing water vapor during saturated ascent.</p>",
-   "D": "<p>The difference depends on the moisture available, the pressure and the temperature along the ascent.</p>"
+   "A": "<p>Pressure still falls with height. The saturated parcel can expand and do work on its surroundings.</p>",
+   "B": "<p>Evaporation absorbs latent energy. Condensation releases it to the parcel.</p>",
+   "D": "<p>The saturation water content varies with temperature and pressure. The parcel can keep cooling while vapor condenses.</p>"
   }
  },
  "MCQ-32": {
   "answer": "B",
   "page": 21,
-  "why": "<p>Track the change of water content along with the work of expansion. A condensed mass <span class=\"fl-inline\">\\Delta m</span> releases approximately <span class=\"fl-inline\">L_v\\Delta m</span> of energy. That contribution reduces the temperature drop compared with an otherwise similar rise without condensation.</p>",
+  "why": "<p>Convert the condensed mass to kilograms and multiply by the latent heat per kilogram.</p><span class=\"fl-display\">L_v\\Delta m=(2.5\\times10^6)(2.0\\times10^{-3})\\,\\mathrm J</span><span class=\"fl-display\">=5.0\\times10^3\\,\\mathrm J.</span><p>This released energy offsets part of the cooling during expansion. The net temperature change also depends on the expansion work and the rest of the parcel.</p>",
   "other": {
-   "A": "<p>The amount condensed depends strongly on the local temperature and water content of the parcel.</p>",
-   "C": "<p>The sign of the phase change matters because evaporation absorbs energy while condensation releases it.</p>",
-   "D": "<p>A dry parcel lacks the heat release associated with condensing water vapor during saturated ascent.</p>"
+   "A": "<p>This would describe evaporation of the same mass. Condensation makes latent energy available for heating.</p>",
+   "C": "<p>The latent heat is specified per kilogram. The condensed mass is <span class=\"fl-inline\">0.0020\\,\\mathrm{kg}</span>.</p>",
+   "D": "<p>The mass can be conserved while its phase changes. Vapor and liquid have different specific enthalpies.</p>"
   }
  },
  "MCQ-33": {
@@ -324,19 +324,19 @@ Feynman.add('2-09', 'answers', {
   "page": 22,
   "why": "<p>For a warm, moist updraft surrounded by cooler, drier air, entrainment mixes environmental air into the rising flow. The mixture carries less water vapor per unit mass. Evaporation of cloud droplets into it can cool it further and reduce buoyancy.</p>",
   "other": {
-   "A": "<p>Dilution changes a parcel property toward the environmental value. It need not bring the value to zero.</p>",
-   "B": "<p>An actual updraft can entrain surrounding air through its sides. Its mass and properties may change with altitude.</p>",
-   "C": "<p>The result depends on the fraction mixed in and on the difference between the two air masses.</p>"
+   "A": "<p>The drier air dilutes the vapor, but the entrained air is cooler and also lowers the temperature.</p>",
+   "B": "<p>The added mass has a smaller vapor fraction, so the mixed fraction must fall between the two initial values.</p>",
+   "C": "<p>Entrainment adds both mass and energy. The final specific quantities include a contribution from the environment.</p>"
   }
  },
  "MCQ-34": {
   "answer": "A",
   "page": 22,
-  "why": "<p>Let a mass fraction <span class=\"fl-inline\">f</span> of the mixture come from the environment. Before any phase change a conserved specific quantity <span class=\"fl-inline\">s</span> becomes <span class=\"fl-inline\">(1-f)s_{\\rm up}+f s_{\\rm env}</span>. Apply this to total water and account for latent energy when estimating temperature.</p>",
+  "why": "<p>Consider one kilogram of the final mixture. It contains <span class=\"fl-inline\">0.75\\,\\mathrm{kg}</span> from the updraft and <span class=\"fl-inline\">0.25\\,\\mathrm{kg}</span> from outside. The water mass is</p><span class=\"fl-display\">m_w=[0.75(12)+0.25(4)]\\,\\mathrm g=10\\,\\mathrm g.</span><p>That gives <span class=\"fl-inline\">10\\,\\mathrm{g/kg}</span>. A later phase change can move this water between vapor and droplets while preserving the total if none leaves.</p>",
   "other": {
-   "B": "<p>A single mean air state erases the contrast that drives the change during mixing.</p>",
-   "C": "<p>A reliable mixing estimate needs the relative masses and the signs of the temperature and humidity differences.</p>",
-   "D": "<p>An actual updraft can entrain surrounding air through its sides. Its mass and properties may change with altitude.</p>"
+   "B": "<p>A simple average of the two concentrations would assume equal masses. The updraft supplies three quarters of the final mass.</p>",
+   "C": "<p>This includes the water from the original updraft alone. The entrained air contributes another gram per kilogram of mixture.</p>",
+   "D": "<p>This gives the environmental air three quarters of the weight and the updraft only one quarter.</p>"
   }
  },
  "MCQ-35": {
@@ -344,9 +344,9 @@ Feynman.add('2-09', 'answers', {
   "page": 23,
   "why": "<p>A mature storm can keep rising warm, buoyant air in one part of the cell while precipitation drag and evaporation promote sinking air elsewhere. A vertical velocity map can therefore contain both signs at the same time.</p>",
   "other": {
-   "A": "<p>The position of the rain core and the local flow velocities are evidence for the separate motions.</p>",
-   "B": "<p>The cell exchanges air with its surroundings and contains many parcels. One isolated parcel cannot represent two simultaneous flow regions.</p>",
-   "D": "<p>A vanishing average vertical velocity can hide strong positive and negative velocities in different parts of the same storm.</p>"
+   "A": "<p>Falling precipitation can drag some air downward while rising air continues to feed the cloud elsewhere.</p>",
+   "B": "<p>Rain-driven descent can be localized. Warm, buoyant inflow may still rise beside it.</p>",
+   "D": "<p>A steady mean height constrains an average. Opposite local vertical motions can coexist and partly cancel.</p>"
   }
  },
  "MCQ-36": {
@@ -354,9 +354,9 @@ Feynman.add('2-09', 'answers', {
   "page": 24,
   "why": "<p>Compare velocity, humidity and precipitation in distinct parts of the cell over time. A rising inflow and a separate rain-cooled descending region can coexist. Following only one parcel would leave the cell-wide circulation unresolved.</p>",
   "other": {
-   "A": "<p>Averaging over the cell can cancel opposite motions and obscure the very structure under investigation.</p>",
-   "B": "<p>The direction of vertical motion and the location of precipitation distinguish an updraft from a downdraft.</p>",
-   "D": "<p>The cell exchanges air with its surroundings and contains many parcels. One isolated parcel cannot represent two simultaneous flow regions.</p>"
+   "A": "<p>A daily maximum loses the spatial and temporal information needed to test simultaneity.</p>",
+   "B": "<p>The same accumulated rain can accompany either circulation. It does not give vertical velocities at distinct positions.</p>",
+   "D": "<p>A parcel can reveal its own changes of direction. It cannot show what a neighboring region was doing at the same instant.</p>"
   }
  },
  "MCQ-37": {

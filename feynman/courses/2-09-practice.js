@@ -339,96 +339,96 @@ Feynman.add('2-09', 'practice', {
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>Which statement about dry stability is best?</p>",
+   "prompt": "<p>A dry air parcel starts at the temperature of its surroundings. Lift it a short distance without mixing. It cools faster with height than the environment, and its pressure equilibrates. What is its initial buoyant response at the new height?</p>",
    "choices": [
-    "Any warm surface makes the entire column unstable.",
-    "The quantity is zero under every atmospheric condition.",
-    "A lifted dry parcel that cools faster than its environment becomes negatively buoyant.",
-    "No measurement or boundary condition is needed."
+    "It keeps rising because any expansion lowers its density below the new surroundings.",
+    "It is neutrally buoyant because its pressure matches the environment.",
+    "It is colder and denser than its surroundings, so buoyancy tends to return it downward.",
+    "It is warmer and less dense because its cooling rate is larger."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>Which reasoning test best follows from this claim: A lifted dry parcel that cools faster than its environment becomes negatively buoyant.</p>",
+   "prompt": "<p>An unsaturated parcel initially matches the local temperature. Its dry cooling rate is <span class=\"fl-inline\">9.8\\,\\mathrm{K/km}</span> and the surrounding temperature falls at <span class=\"fl-inline\">6.0\\,\\mathrm{K/km}</span>. Ignoring mixing, what is <span class=\"fl-inline\">T_{\\rm parcel}-T_{\\rm env}</span> after a <span class=\"fl-inline\">0.50\\,\\mathrm{km}</span> rise?</p>",
    "choices": [
-    "Replace every local value by the same global average.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Any warm surface makes the entire column unstable.",
-    "Compare lapse rates at the same altitude."
+    "<span class=\"fl-inline\">+1.9\\,\\mathrm K</span>",
+    "<span class=\"fl-inline\">-4.9\\,\\mathrm K</span>",
+    "<span class=\"fl-inline\">-7.9\\,\\mathrm K</span>",
+    "<span class=\"fl-inline\">-1.9\\,\\mathrm K</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>Which statement about moist ascent is best?</p>",
+   "prompt": "<p>Why can a saturated rising parcel undergoing condensation cool more slowly with height than an otherwise comparable dry parcel?</p>",
    "choices": [
-    "The quantity is zero under every atmospheric condition.",
-    "Moist and dry parcels cool identically.",
-    "Condensation reduces the cooling rate of saturated rising air.",
-    "No measurement or boundary condition is needed."
+    "Its pressure stays fixed throughout the ascent.",
+    "Condensing vapor absorbs energy from the parcel and enhances cooling.",
+    "Condensation releases latent energy that offsets part of the cooling from expansion.",
+    "Saturation forces the temperature to stay constant."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-32",
    "page": 13,
-   "prompt": "<p>Which reasoning test best follows from this claim: Condensation reduces the cooling rate of saturated rising air.</p>",
+   "prompt": "<p>During ascent, <span class=\"fl-inline\">2.0\\,\\mathrm g</span> of water vapor condenses inside an air parcel. With <span class=\"fl-inline\">L_v=2.5\\times10^6\\,\\mathrm{J/kg}</span>, what energy contribution belongs in the parcel's thermal balance?</p>",
    "choices": [
-    "Replace every local value by the same global average.",
-    "Latent heat enters the parcel energy budget.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Moist and dry parcels cool identically."
+    "<span class=\"fl-inline\">5.0\\,\\mathrm{kJ}</span> absorbed from the air.",
+    "<span class=\"fl-inline\">5.0\\,\\mathrm{kJ}</span> released to the parcel.",
+    "<span class=\"fl-inline\">5.0\\,\\mathrm{MJ}</span> released to the parcel.",
+    "Zero, because the total mass of water stays the same."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-33",
    "page": 13,
-   "prompt": "<p>Which statement about entrainment is best?</p>",
+   "prompt": "<p>A warm, moist updraft entrains cooler, drier air at nearly the same pressure. With similar heat capacities and no initial phase change, what happens just after mixing?</p>",
    "choices": [
-    "The quantity is zero under every atmospheric condition.",
-    "An updraft contains only original surface air.",
-    "No measurement or boundary condition is needed.",
-    "Environmental mixing cools and dries an idealized updraft."
+    "Its temperature rises and its vapor mass fraction falls.",
+    "Its temperature falls and its vapor mass fraction rises.",
+    "Its temperature and vapor mass fraction stay fixed by the original updraft.",
+    "Its temperature and vapor mass fraction both decrease."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>Which reasoning test best follows from this claim: Environmental mixing cools and dries an idealized updraft.</p>",
+   "prompt": "<p>An updraft contains <span class=\"fl-inline\">12\\,\\mathrm g</span> of water per kilogram of air mixture. The surrounding air contains <span class=\"fl-inline\">4\\,\\mathrm{g/kg}</span>. If one quarter of the final mass comes from the surroundings and no water leaves, find the mixed water content.</p>",
    "choices": [
-    "Use a mass-weighted property budget.",
-    "Replace every local value by the same global average.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "An updraft contains only original surface air."
+    "<span class=\"fl-inline\">10\\,\\mathrm{g/kg}</span>",
+    "<span class=\"fl-inline\">8\\,\\mathrm{g/kg}</span>",
+    "<span class=\"fl-inline\">9\\,\\mathrm{g/kg}</span>",
+    "<span class=\"fl-inline\">6\\,\\mathrm{g/kg}</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>Which statement about cell stages is best?</p>",
+   "prompt": "<p>A mature storm cell has a strong warm inflow on one side and falling precipitation on the other. Which vertical-velocity map is consistent with this structure?</p>",
    "choices": [
-    "No measurement or boundary condition is needed.",
-    "The same isolated parcel rises and falls without exchange.",
-    "A mature cell can contain strong updraft and precipitation-driven downdraft simultaneously.",
-    "The quantity is zero under every atmospheric condition."
+    "Every parcel must rise until the entire cloud is mature.",
+    "Every parcel must descend once rain begins.",
+    "Simultaneous rising and sinking regions occupy different parts of the cell.",
+    "The whole cell must have zero vertical speed at every point if its mean height is steady."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>Which reasoning test best follows from this claim: A mature cell can contain strong updraft and precipitation-driven downdraft simultaneously.</p>",
+   "prompt": "<p>Which measurement would best distinguish an active updraft beside a rain-cooled downdraft from a single air column that alternately rises and sinks?</p>",
    "choices": [
-    "Replace every local value by the same global average.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Track distinct mixed air masses through time.",
-    "The same isolated parcel rises and falls without exchange."
+    "The maximum cloud height at the end of the day.",
+    "The total mass of rain reaching the ground.",
+    "Synchronized maps of vertical velocity, moisture and precipitation across the cell.",
+    "One parcel's altitude recorded throughout the event."
    ],
    "section": "4"
   },
