@@ -162,52 +162,102 @@ Feynman.add('2-04', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 12,
-  "why": "<p>The gradient points along the direction of steepest increase. The electrostatic field is <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>, so at this point it points toward decreasing <span class=\"fl-inline\">x</span>. A positive probe released there initially accelerates down the potential slope.</p>"
+  "why": "<p>The gradient points along the direction of steepest increase. The electrostatic field is <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span>, so at this point it points toward decreasing <span class=\"fl-inline\">x</span>. A positive probe released there initially accelerates down the potential slope.</p>",
+  "other": {
+   "B": "<p>This is the direction of <span class=\"fl-inline\">\\nabla\\phi</span>. The electric field points in the direction of steepest potential decrease.</p>",
+   "C": "<p>Adding a constant can make the potential positive without changing the field. The given nonzero slope already excludes a zero field.</p>",
+   "D": "<p>The first derivatives determine the field direction. Its divergence would require information about second derivatives of the potential.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 13,
-  "why": "<p>As <span class=\"fl-inline\">x</span> increases, the potential rises. A centered difference gives the exact slope for this linear map.</p><span class=\"fl-display\">E_x=-\\frac{16-10}{0.030}\\,\\mathrm{V/m}=-200\\,\\mathrm{V/m}.</span><p>Leaving out the minus sign reverses the field. Leaving the separation in centimeters would change its numerical value by a factor of a hundred.</p>"
+  "why": "<p>As <span class=\"fl-inline\">x</span> increases, the potential rises. A centered difference gives the exact slope for this linear map.</p><span class=\"fl-display\">E_x=-\\frac{16-10}{0.030}\\,\\mathrm{V/m}=-200\\,\\mathrm{V/m}.</span><p>Leaving out the minus sign reverses the field. Leaving the separation in centimeters would change its numerical value by a factor of a hundred.</p>",
+  "other": {
+   "A": "<p>The rate of increase is <span class=\"fl-inline\">+200\\,\\mathrm{V/m}</span>. Negating that slope gives the field.</p>",
+   "B": "<p>Dividing six volts by three centimetres gives <span class=\"fl-inline\">2\\,\\mathrm{V/cm}</span>. Converting to metres and taking the negative of the slope are both necessary.</p>",
+   "D": "<p>The sign is correct. The size is <span class=\"fl-inline\">2.0\\,\\mathrm{V/cm}</span>, or one hundred times that numerical value in volts per metre.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "C",
   "page": 13,
-  "why": "<p>The value of a function at a point does not give its slope. Both <span class=\"fl-inline\">\\phi=0</span> everywhere and <span class=\"fl-inline\">\\phi=bx</span> vanish at the origin, yet their fields are <span class=\"fl-inline\">\\mathbf0</span> and <span class=\"fl-inline\">-b\\hat{\\mathbf x}</span>. To determine the charge density one needs the divergence of the field, not the local potential value.</p>"
+  "why": "<p>The value of a function at a point does not give its slope. Both <span class=\"fl-inline\">\\phi=0</span> everywhere and <span class=\"fl-inline\">\\phi=bx</span> vanish at the origin, yet their fields are <span class=\"fl-inline\">\\mathbf0</span> and <span class=\"fl-inline\">-b\\hat{\\mathbf x}</span>. To determine the charge density one needs the divergence of the field, not the local potential value.</p>",
+  "other": {
+   "A": "<p>For <span class=\"fl-inline\">\\phi=bx</span> with <span class=\"fl-inline\">b\\ne0</span>, the potential vanishes at <span class=\"fl-inline\">x=0</span> while the field is the nonzero constant <span class=\"fl-inline\">-b\\hat{\\mathbf x}</span>.</p>",
+   "B": "<p>A value of zero leaves the curvature undetermined. For example, <span class=\"fl-inline\">\\phi=ax^2</span> vanishes at the origin but gives <span class=\"fl-inline\">\\rho=-2\\epsilon_0a</span>.</p>",
+   "D": "<p>A test charge is in electrostatic equilibrium only where its net electric force vanishes. A zero choice of potential reference cannot ensure that.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 14,
-  "why": "<p>At the midpoint each charge lies a distance <span class=\"fl-inline\">a</span> away. The two scalar potentials are <span class=\"fl-inline\">kq/a</span> and <span class=\"fl-inline\">-kq/a</span>, so they cancel. Both fields point from the positive charge toward the negative one. Each contributes <span class=\"fl-inline\">kq/a^2</span> along <span class=\"fl-inline\">+x</span>.</p>"
+  "why": "<p>At the midpoint each charge lies a distance <span class=\"fl-inline\">a</span> away. The two scalar potentials are <span class=\"fl-inline\">kq/a</span> and <span class=\"fl-inline\">-kq/a</span>, so they cancel. Both fields point from the positive charge toward the negative one. Each contributes <span class=\"fl-inline\">kq/a^2</span> along <span class=\"fl-inline\">+x</span>.</p>",
+  "other": {
+   "A": "<p>The potential contributions cancel, but the positive source pushes a positive probe right and the negative source attracts it right.</p>",
+   "C": "<p>This would describe two positive sources at those positions. The right-hand source has a negative potential contribution.</p>",
+   "D": "<p>Each field points from the positive charge toward the negative charge at this midpoint, which is toward increasing <span class=\"fl-inline\">x</span>.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "D",
   "page": 14,
-  "why": "<p>An infinitesimal step tangent to an equipotential has <span class=\"fl-inline\">d\\phi=0</span>. Since <span class=\"fl-inline\">d\\phi=-\\mathbf E\\cdot d\\boldsymbol\\ell</span>, every such step is perpendicular to a nonzero field. A step along the field gives a negative potential change.</p>"
+  "why": "<p>An infinitesimal step tangent to an equipotential has <span class=\"fl-inline\">d\\phi=0</span>. Since <span class=\"fl-inline\">d\\phi=-\\mathbf E\\cdot d\\boldsymbol\\ell</span>, every such step is perpendicular to a nonzero field. A step along the field gives a negative potential change.</p>",
+  "other": {
+   "A": "<p>A tangent step stays at constant potential to first order. It cannot point along a nonzero rate of potential increase.</p>",
+   "B": "<p>At <span class=\"fl-inline\">45^\\circ</span> the field would have a nonzero component in the tangent plane and the potential would vary within that plane.</p>",
+   "C": "<p>The force on a probe depends on its sign. The field and its relation to the source equipotentials are independent of that probe.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 15,
-  "why": "<p>The neighboring equipotential has a lower value to the left, so the field points left. The potential rises by <span class=\"fl-inline\">2.0\\,\\mathrm V</span> over <span class=\"fl-inline\">0.010\\,\\mathrm m</span> toward the right. The field is normal to the vertical lines and has magnitude <span class=\"fl-inline\">2.0/0.010=200\\,\\mathrm{V/m}</span>.</p>"
+  "why": "<p>The neighboring equipotential has a lower value to the left, so the field points left. The potential rises by <span class=\"fl-inline\">2.0\\,\\mathrm V</span> over <span class=\"fl-inline\">0.010\\,\\mathrm m</span> toward the right. The field is normal to the vertical lines and has magnitude <span class=\"fl-inline\">2.0/0.010=200\\,\\mathrm{V/m}</span>.</p>",
+  "other": {
+   "B": "<p>Moving right raises the potential by two volts per centimetre. This is the positive gradient direction and the field points the other way.</p>",
+   "C": "<p>An upward step stays on a single contour. The vertical component of the electric field is therefore zero.</p>",
+   "D": "<p>The potential is unchanged on a downward step too. The nonzero potential difference is between neighboring vertical lines.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 16,
-  "why": "<p>The quantity that crosses a small oriented patch is proportional to the normal projection <span class=\"fl-inline\">E_n</span>. The signed contribution is <span class=\"fl-inline\">E_n\\,dA</span>, and summing these patches gives the flux. Reversing the normal reverses this number. A drawing can use any convenient number of lines.</p>"
+  "why": "<p>The quantity that crosses a small oriented patch is proportional to the normal projection <span class=\"fl-inline\">E_n</span>. The signed contribution is <span class=\"fl-inline\">E_n\\,dA</span>, and summing these patches gives the flux. Reversing the normal reverses this number. A drawing can use any convenient number of lines.</p>",
+  "other": {
+   "A": "<p>This integral counts the full magnitude even where the field runs along the surface. It also loses the sign under reversal of the normal.</p>",
+   "C": "<p>A different drawing can use twice as many lines for the same physical flux. Only a calibrated convention relates the two.</p>",
+   "D": "<p>An open patch in empty space can intercept flux from distant charges while carrying no local charge.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Only the projection on the chosen normal contributes. Since the angle exceeds <span class=\"fl-inline\">90^\\circ</span>, the field crosses opposite to the positive orientation.</p><span class=\"fl-display\">\\Phi_E=EA\\cos120^\\circ=-\\tfrac12 EA.</span><p>Using the magnitude of the field alone would lose both the projection and its sign.</p>"
+  "why": "<p>Only the projection on the chosen normal contributes. Since the angle exceeds <span class=\"fl-inline\">90^\\circ</span>, the field crosses opposite to the positive orientation.</p><span class=\"fl-display\">\\Phi_E=EA\\cos120^\\circ=-\\tfrac12 EA.</span><p>Using the magnitude of the field alone would lose both the projection and its sign.</p>",
+  "other": {
+   "A": "<p>This requires the field and the chosen normal to be parallel, giving <span class=\"fl-inline\">\\cos\\theta=1</span>.</p>",
+   "B": "<p>The magnitude is right, but at an obtuse angle the projection on the chosen normal is negative.</p>",
+   "D": "<p>A flux of <span class=\"fl-inline\">-EA</span> requires <span class=\"fl-inline\">\\theta=180^\\circ</span>. At <span class=\"fl-inline\">120^\\circ</span> the field has only half its magnitude along the negative normal.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "D",
   "page": 17,
-  "why": "<p>The outward normals on each pair of opposite faces are negatives of each other. The field and areas are equal on the two faces, so their dot products sum to zero for each pair. This cancellation agrees with Gauss's law for zero enclosed charge.</p>"
+  "why": "<p>The outward normals on each pair of opposite faces are negatives of each other. The field and areas are equal on the two faces, so their dot products sum to zero for each pair. This cancellation agrees with Gauss's law for zero enclosed charge.</p>",
+  "other": {
+   "A": "<p>A nonzero field can enter through one face and leave through the opposite face. The signed sum then vanishes.</p>",
+   "B": "<p>Opposite normals produce opposite signs and equal magnitudes in a uniform field. There is no net excess of inward flux.</p>",
+   "C": "<p>Multiplying by all six areas ignores both the direction of the field and the different outward normals.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "B",
   "page": 17,
-  "why": "<p>Each face contributes its area times the component along its outward normal. The two <span class=\"fl-inline\">x</span> faces therefore give <span class=\"fl-inline\">3E_0a^2</span> and <span class=\"fl-inline\">-3E_0a^2</span>. The <span class=\"fl-inline\">y</span> faces also cancel and the <span class=\"fl-inline\">z</span> faces have no flux. A large field on one face is compatible with zero total flux.</p>"
+  "why": "<p>Each face contributes its area times the component along its outward normal. The two <span class=\"fl-inline\">x</span> faces therefore give <span class=\"fl-inline\">3E_0a^2</span> and <span class=\"fl-inline\">-3E_0a^2</span>. The <span class=\"fl-inline\">y</span> faces also cancel and the <span class=\"fl-inline\">z</span> faces have no flux. A large field on one face is compatible with zero total flux.</p>",
+  "other": {
+   "A": "<p>The magnitude is <span class=\"fl-inline\">5E_0</span>, but only the <span class=\"fl-inline\">x</span> component crosses the <span class=\"fl-inline\">+x</span> face.</p>",
+   "C": "<p>This counts just the positive faces. The <span class=\"fl-inline\">-x</span> and <span class=\"fl-inline\">-y</span> faces contribute the exact opposite sum.</p>",
+   "D": "<p>This is the result for the <span class=\"fl-inline\">-x</span> face followed by the whole cube. The specified face has normal <span class=\"fl-inline\">+\\hat{\\mathbf x}</span>.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "A",
