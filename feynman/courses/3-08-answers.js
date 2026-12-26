@@ -204,9 +204,9 @@ Feynman.add('3-08', 'answers', {
   "page": 10,
   "why": "<p>The transfer probability is <span class=\"fl-inline\">\\sin^2(At/\\hbar)</span>. Its first maximum requires <span class=\"fl-inline\">At/\\hbar=\\pi/2</span>, so <span class=\"fl-inline\">t=\\pi\\hbar/(2A)</span>. At this instant the energy components differ in phase by <span class=\"fl-inline\">\\pi</span>.</p>",
   "other": {
-   "A": "<p>This returns the probability to zero.</p>",
-   "B": "<p>At <span class=\"fl-inline\">t=\\hbar/A</span> the argument is one radian, giving a probability of about <span class=\"fl-inline\">0.71</span>.</p>",
-   "C": "<p>Initially the opposite-state probability is zero.</p>"
+   "A": "<p>The transfer probability has completed a full cycle at this time. The molecule is back in the starting configuration.</p>",
+   "B": "<p>This is the characteristic time scale. At that instant the transferred fraction is <span class=\"fl-inline\">\\sin^2(1)\\simeq0.71</span>.</p>",
+   "C": "<p>The phase difference between the stationary states is only <span class=\"fl-inline\">\\pi/2</span>, giving equal localized probabilities.</p>"
   }
  },
  "MCQ-22": {
@@ -214,9 +214,9 @@ Feynman.add('3-08', 'answers', {
   "page": 10,
   "why": "<p>Writing <span class=\"fl-inline\">H=E_0 I-A\\sigma_x</span> isolates the common energy. Every localized output amplitude contains <span class=\"fl-inline\">e^{-iE_0t/\\hbar}</span>, whose absolute square is one. Only the difference between the two stationary phase rates affects transfer.</p>",
   "other": {
-   "A": "<p>No collapse is required.</p>",
-   "B": "<p>Energy differences remain physical.</p>",
-   "D": "<p>No magnitude comparison is needed.</p>"
+   "A": "<p>In a localized state the mean energy equals the diagonal entry <span class=\"fl-inline\">E_0</span>, which can be nonzero.</p>",
+   "B": "<p>Opposite phases would affect the relative phase. The common term has identical diagonal entries.</p>",
+   "D": "<p>The factor disappears in the modulus square at each instant, even before a single transfer.</p>"
   }
  },
  "MCQ-23": {
@@ -224,9 +224,9 @@ Feynman.add('3-08', 'answers', {
   "page": 10,
   "why": "<p>If the input is exactly <span class=\"fl-inline\">|j\\rangle</span>, the initial slope of a different coefficient is</p><span class=\"fl-display\">\\dot C_i(0)=-iH_{ij}/\\hbar.</span><p>Thus <span class=\"fl-inline\">H_{ij}</span> sets the complex rate of amplitude transfer after division by <span class=\"fl-inline\">i\\hbar</span>. It has dimensions of energy.</p>",
   "other": {
-   "A": "<p>One must evolve amplitudes before forming probabilities.</p>",
-   "C": "<p>Eigenvalues survive basis changes; entries do not.</p>",
-   "D": "<p>Hermitian off-diagonal entries can be complex.</p>"
+   "A": "<p>For a finite coupling the short-time probability starts as <span class=\"fl-inline\">\\lvert H_{ij}\\rvert^2 t^2/\\hbar^2</span>. Its slope at zero is zero.</p>",
+   "C": "<p>In an energy eigenbasis all off-diagonal entries vanish while the energy spectrum stays the same.</p>",
+   "D": "<p>With only <span class=\"fl-inline\">C_j</span> populated, the <span class=\"fl-inline\">j</span> row gives <span class=\"fl-inline\">i\\hbar\\dot C_j=H_{jj}</span>. The element <span class=\"fl-inline\">H_{ij}</span> feeds a different row.</p>"
   }
  },
  "MCQ-24": {
@@ -234,9 +234,9 @@ Feynman.add('3-08', 'answers', {
   "page": 11,
   "why": "<p>For a retained unstable component with effective energy <span class=\"fl-inline\">E-i\\hbar\\Gamma/2</span>, where <span class=\"fl-inline\">\\Gamma&gt;0</span> is a decay rate,</p><span class=\"fl-display\">C(t)=C(0)e^{-iEt/\\hbar}e^{-\\Gamma t/2}.</span><p>The survival probability falls as <span class=\"fl-inline\">e^{-\\Gamma t}</span> because the missing norm represents probability in discarded channels.</p>",
   "other": {
-   "A": "<p>Exact closed evolution needs a Hermitian generator.</p>",
-   "B": "<p>Complex bases are compatible with Hermitian matrices.</p>",
-   "C": "<p>Real eigenvalues alone do not justify arbitrary non-Hermitian dynamics.</p>"
+   "A": "<p>This energy decreases the norm of a state initially in this mode. The full evolution would also have to account for the decay products.</p>",
+   "B": "<p>A real offset rotates a phase. The negative imaginary part instead multiplies the amplitude by a decaying real factor.</p>",
+   "C": "<p>The modulus squared of the retained component decays. Pure dephasing would leave that population unchanged.</p>"
   }
  },
  "MCQ-25": {
@@ -244,9 +244,9 @@ Feynman.add('3-08', 'answers', {
   "page": 11,
   "why": "<p>Retain the two low-lying inversion states within a specified molecular manifold. This works while the preparation and perturbation leave other states negligibly populated and any appreciable virtual corrections are included in the effective parameters.</p>",
   "other": {
-   "A": "<p>Real molecules have many more states.</p>",
-   "B": "<p>Those degrees are deliberately omitted.</p>",
-   "D": "<p>Strong driving can invalidate the truncation.</p>"
+   "A": "<p>Resolving a doublet identifies two levels. A later pulse can still excite a third one.</p>",
+   "B": "<p>Appreciable transitions into other manifolds require additional amplitudes or an explicit model for their loss.</p>",
+   "D": "<p>Far from resonance, weak couplings can produce small energy shifts with negligible real population transfer. Exact decoupling is a stronger condition than needed.</p>"
   }
  },
  "MCQ-26": {

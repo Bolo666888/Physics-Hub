@@ -245,58 +245,58 @@ Feynman.add('3-08', 'practice', {
    "page": 8,
    "prompt": "<p>In an unbiased inversion doublet with coupling <span class=\"fl-inline\">-A</span> and <span class=\"fl-inline\">A&gt;0</span>, when is transfer from one localized state to the other first complete?</p>",
    "choices": [
-    "<i>t=π</i>ℏ<i>/A</i>",
-    "<i>t=</i>ℏ<i>/A</i> exactly",
-    "<i>t=0</i>",
-    "<i>t=π</i>ℏ<i>/(2A)</i>"
+    "<span class=\"fl-inline\">\\pi\\hbar/A</span>",
+    "<span class=\"fl-inline\">\\hbar/A</span>",
+    "<span class=\"fl-inline\">\\pi\\hbar/(4A)</span>",
+    "<span class=\"fl-inline\">\\pi\\hbar/(2A)</span>"
    ],
    "section": "6"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>Why is the common ammonia energy <i>E<sub>0</sub></i> absent from localized probabilities?</p>",
+   "prompt": "<p>Why can the midpoint energy <span class=\"fl-inline\">E_0</span> of the ammonia doublet be removed when computing probabilities of the two localized outcomes?</p>",
    "choices": [
-    "It is assumed to be zero by measurement collapse.",
-    "It cancels because energies are not physical.",
-    "It produces the same global phase in both stationary components.",
-    "It is smaller than <i>A</i> in every molecule."
+    "The localized preparation makes the expectation of the energy zero.",
+    "The two localized configurations acquire opposite phases from <span class=\"fl-inline\">E_0</span>.",
+    "It gives both stationary components the same phase factor.",
+    "Its contribution averages to zero only after many inversion cycles."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>What is an off-diagonal Hamiltonian element in a chosen basis?</p>",
+   "prompt": "<p>In a fixed orthonormal basis, what does a nonzero off-diagonal entry <span class=\"fl-inline\">H_{ij}</span> determine for a system initially in <span class=\"fl-inline\">\\lvert j\\rangle</span>?</p>",
    "choices": [
-    "The probability that a measurement instantly jumps.",
-    "A complex energy-valued coupling that transfers amplitude between basis components.",
-    "A basis-independent energy eigenvalue.",
-    "Necessarily a positive real number."
+    "The initial probability per unit time of finding <span class=\"fl-inline\">i</span>.",
+    "The initial rate of change of amplitude <span class=\"fl-inline\">C_i</span>, after division by <span class=\"fl-inline\">i\\hbar</span>.",
+    "An energy level that is unchanged by a basis transformation.",
+    "The slope of the initial amplitude <span class=\"fl-inline\">C_j</span>."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>When may an effective Hamiltonian be non-Hermitian?</p>",
+   "prompt": "<p>A model uses an effective energy <span class=\"fl-inline\">E-i\\hbar\\Gamma/2</span> with real <span class=\"fl-inline\">E</span> and <span class=\"fl-inline\">\\Gamma&gt;0</span>. What physical situation can this describe?</p>",
    "choices": [
-    "For any isolated system with exact probability conservation.",
-    "Whenever a basis has complex components.",
-    "Only when every eigenvalue is real.",
-    "When eliminated decay channels are intentionally represented by norm loss in a subsystem."
+    "Exact evolution of every channel of a closed system with total norm one.",
+    "A shift of the zero of energy.",
+    "Pure loss of relative phase with no change in the surviving population.",
+    "Loss from a retained state into unobserved decay channels."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>Which statement best describes the two-state ammonia approximation?</p>",
+   "prompt": "<p>When is a two-state description of ammonia inversion within a chosen rotational manifold justified?</p>",
    "choices": [
-    "It proves ammonia literally has only two states.",
-    "It includes every rotational, vibrational, and collision channel exactly.",
-    "It freezes other molecular degrees of freedom and retains the inversion doublet.",
-    "It is valid at arbitrary energy and field strength."
+    "Whenever two inversion levels have been resolved, regardless of how they are driven.",
+    "Whenever a strong drive mixes the doublet with other rotational levels.",
+    "When other levels stay negligibly populated and relevant virtual shifts are included in the doublet parameters.",
+    "Only if every matrix element coupling to another state is exactly zero."
    ],
    "section": "6"
   },
