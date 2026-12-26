@@ -254,9 +254,9 @@ Feynman.add('2-17', 'answers', {
   "page": 19,
   "why": "<p>In the rotating conductor the magnetic force on moving charges separates them. Surface charges on the stationary leads establish the electric field and terminal potentials sensed by a high-impedance meter. This explanation assumes a compact quasistatic circuit and leads that link negligible additional changing flux.</p>",
   "other": {
-   "A": "<p>The meter may sit where the magnetic field is negligible.</p>",
-   "B": "<p>It responds to electrical potential difference, not flux itself.</p>",
-   "D": "<p>Stationary leads and slip contacts can carry the terminal potential.</p>"
+   "A": "<p>The meter responds to its terminal voltage. Electric fields established by charges on the leads can convey the terminal difference to a location outside the active magnetic field.</p>",
+   "B": "<p>The measuring leads are arranged to minimize additional pickup. Motional charge separation in the rotating winding supplies the terminal voltage.</p>",
+   "D": "<p>Open-circuit charge separation can produce a finite terminal voltage. Large input resistance keeps the measuring current small and reduces loading of the generator.</p>"
   }
  },
  "MCQ-27": {
@@ -264,19 +264,19 @@ Feynman.add('2-17', 'answers', {
   "page": 19,
   "why": "<p>In periodic steady operation there is no net change in stored energy over one cycle. For an ideal lossless generator,</p><span class=\"fl-display\">\\langle P_{\\rm shaft}\\rangle=\\frac1T\\int_0^T\\mathcal E(t)I(t)\\,dt.</span><p>Average the product. A sinusoidal voltage and current can each have zero mean while their product has positive mean.</p>",
   "other": {
-   "A": "<p>The prime mover works on the conductors while magnetic forces mediate transfer.</p>",
-   "C": "<p>This has resistance units, not power units.</p>",
-   "D": "<p>Load power is part of the electrical output.</p>"
+   "A": "<p>For a sinusoidal resistive load both individual means are zero. The product <span class=\"fl-inline\">\\mathcal E(t)I(t)</span> is nevertheless positive during most of the cycle.</p>",
+   "C": "<p>For a sinusoidal current lagging the voltage by <span class=\"fl-inline\">\\phi</span>, the mean has an additional factor <span class=\"fl-inline\">\\cos\\phi</span>. Reactive current need not transfer net energy over a cycle.</p>",
+   "D": "<p>An ideal lossless generator has zero winding loss. The external load can still absorb real power supplied through the shaft.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 20,
-  "why": "<p>At fixed angular speed the required mean shaft torque is <span class=\"fl-inline\">\\langle P_{\\rm mech}\\rangle/\\omega</span>. When a resistive load draws more current at the same voltage it receives more real power. The increased electromagnetic reaction torque must be balanced by the drive to maintain speed.</p>",
+  "why": "<p>In periodic operation the drive keeps the rotor speed constant by balancing the opposing electromagnetic torque. With an ideal lossless generator and a resistive load,</p><span class=\"fl-display\">\\langle\\tau_{\\rm drive}\\rangle=\\frac{\\langle P_{\\rm mech}\\rangle}{\\omega}=\\frac{V_{\\rm rms}I_{\\rm rms}}{\\omega}.</span><p>Both voltage and speed are fixed. The doubled current therefore calls for twice the mean driving torque. The rotor need not speed up for its mechanical input to rise.</p>",
   "other": {
-   "A": "<p>Its material inertia need not change.</p>",
-   "B": "<p>A passive load consumes rather than supplies power.</p>",
-   "D": "<p>The field-current interaction creates the reaction torque.</p>"
+   "A": "<p>Constant speed means that the external torque balances the reaction torque. Both can change together while leaving the rotor acceleration at zero.</p>",
+   "B": "<p>At fixed voltage, reducing <span class=\"fl-inline\">R</span> to <span class=\"fl-inline\">R/2</span> doubles <span class=\"fl-inline\">V_{\\rm rms}^2/R</span>. A greater mechanical power is required at the same speed.</p>",
+   "D": "<p>At fixed terminal voltage the resistance also changes. Doubling the current requires half the resistance, so the factor of four from current is reduced to two.</p>"
   }
  },
  "MCQ-29": {
@@ -284,19 +284,19 @@ Feynman.add('2-17', 'answers', {
   "page": 21,
   "why": "<p>For instantaneous conversion choose positive input shaft torque to balance the electromagnetic reaction. In the sinusoidal coil model this gives</p><span class=\"fl-display\">\\tau_{\\rm drive}\\omega=NI BS\\omega\\sin\\theta=\\mathcal E I.</span><p>The equality describes conversion between mechanical and electrical power. Energy storage or losses would require additional terms in a terminal power balance.</p>",
   "other": {
-   "B": "<p>A loaded generator has both.</p>",
-   "C": "<p>Magnetic flux scale alone is not power.</p>",
-   "D": "<p>Voltage divided by current is resistance.</p>"
+   "B": "<p>The torque exerted by the field on the rotor opposes the drive. The input here uses the balancing torque applied to the shaft, so input and delivered power have matching signs.</p>",
+   "C": "<p>The factor of one half can appear when averaging products of sinusoidal peak values. Mechanical power at a given instant is torque times angular speed.</p>",
+   "D": "<p>Rms quantities describe a cycle. Even a resistor drawing sinusoidal current receives zero instantaneous power at a voltage zero and peak power at a crest.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 21,
-  "why": "<p>In the resistive limit the induced emf is <span class=\"fl-inline\">Bwv</span>, so the current is proportional to the signed velocity. The reaction force satisfies <span class=\"fl-inline\">Fv=-I^2R</span>. Reversing the motion reverses the current and force, while the mechanical energy loss remains positive for nonzero speed.</p>",
+  "why": "<p>For positive speed choose the current convention giving <span class=\"fl-inline\">\\mathcal E=Bwv</span>. With signed velocity <span class=\"fl-inline\">v</span> and negligible inductance the current is <span class=\"fl-inline\">I=Bwv/R</span>. The bar experiences the opposing magnetic reaction</p><span class=\"fl-display\">F=-BIw=-\\frac{B^2w^2}{R}v .</span><p>Multiplication by the velocity gives <span class=\"fl-inline\">Fv=-I^2R</span>. Reversing the motion reverses the current and force while the resistive energy loss remains positive for nonzero speed.</p>",
   "other": {
-   "A": "<p>That would create energy rather than dissipate it.</p>",
-   "B": "<p>That would diverge at rest despite zero motional emf.</p>",
-   "C": "<p>Both determine current and force.</p>"
+   "A": "<p>A force along the motion would deliver mechanical power to the bar as the resistor also absorbs energy. With no other source the induced force must oppose motion.</p>",
+   "B": "<p>Heating scales as <span class=\"fl-inline\">v^2</span>. Dividing the power by the speed, for nonzero <span class=\"fl-inline\">v</span>, removes one factor of speed in the force.</p>",
+   "C": "<p>As <span class=\"fl-inline\">v</span> goes to zero, the motional emf and current go to zero. The magnetic force on that induced current must then vanish.</p>"
   }
  },
  "MCQ-31": {
@@ -304,9 +304,9 @@ Feynman.add('2-17', 'answers', {
   "page": 22,
   "why": "<p>The current magnitude is <span class=\"fl-inline\">I=Bwv/R</span>. In the perpendicular geometry, integrate the magnetic force along the bar to obtain</p><span class=\"fl-display\">|F|=BIw=\\frac{B^2w^2v}{R}.</span><p>One field factor sets the induced current. The second converts that current into force. The power check gives <span class=\"fl-inline\">|F|v=I^2R</span>.</p>",
   "other": {
-   "A": "<p>The speed and resistance dependences are reversed.</p>",
-   "C": "<p>This is current rather than force.</p>",
-   "D": "<p>Only one factor of speed enters the linear resistive regime.</p>"
+   "A": "<p>Every part of the sliding bar has the same speed. A factor of one half from averaging a varying speed along a rotating radius does not apply.</p>",
+   "C": "<p>This is the induced current in amperes. Multiplying by the product of field and bar length converts that current to force.</p>",
+   "D": "<p>This gives the resistive loss in watts, equal to the power an external drive must provide to maintain the speed. Force times speed gives that power.</p>"
   }
  },
  "MCQ-32": {
@@ -314,9 +314,9 @@ Feynman.add('2-17', 'answers', {
   "page": 22,
   "why": "<p>In a calibrated induction meter the cycle-averaged driving torque tracks real power. A speed-dependent braking torque balances it, so disk speed tracks power under steady conditions. The revolution count accumulates that speed and therefore measures</p><span class=\"fl-display\">W=\\int_{t_1}^{t_2}P(t)\\,dt.</span><p>A constant load of <span class=\"fl-inline\">500\\,\\mathrm W</span> for two hours registers <span class=\"fl-inline\">1\\,\\mathrm{kWh}</span>.</p>",
   "other": {
-   "A": "<p>A voltmeter measures voltage; the meter combines voltage and current over time.</p>",
-   "B": "<p>That has neither energy units nor the intended meaning.</p>",
-   "D": "<p>Flux is part of the mechanism, not the billed quantity.</p>"
+   "A": "<p>For a steady load the rotation rate tracks power. The accumulated number of revolutions also depends on how long the disk spins.</p>",
+   "B": "<p>A half-kilowatt load would use this energy in one hour. The meter turns for two hours in the stated run.</p>",
+   "D": "<p>This would require an average real power of <span class=\"fl-inline\">1.0\\,\\mathrm{kW}</span> for two hours, double the stated value.</p>"
   }
  },
  "MCQ-33": {

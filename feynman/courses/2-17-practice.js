@@ -305,10 +305,10 @@ Feynman.add('2-17', 'practice', {
    "page": 11,
    "prompt": "<p>A small generator is connected by stationary leads and slip rings to a high-impedance meter outside the active field. If the measuring leads link negligible changing flux, why can the meter register a voltage?</p>",
    "choices": [
-    "The magnetic field must extend uniformly to the voltmeter.",
-    "The voltmeter measures magnetic flux directly.",
+    "A voltage reading requires the same magnetic field at the meter as at the rotating coil.",
+    "The small measuring loop must itself intercept the generator's full changing flux.",
     "Charge redistribution in the leads establishes the terminal electric potential difference.",
-    "Voltage can be measured only inside the rotating wire."
+    "A high-impedance meter cannot register voltage because the load current is too small."
    ],
    "section": "5"
   },
@@ -317,22 +317,22 @@ Feynman.add('2-17', 'practice', {
    "page": 11,
    "prompt": "<p>What average mechanical power must an ideal lossless generator receive while supplying a load in periodic steady operation?</p>",
    "choices": [
-    "Always zero because magnetic force does no work on a point charge.",
+    "The product of the separate time averages <span class=\"fl-inline\">\\langle\\mathcal E\\rangle\\langle I\\rangle</span>.",
     "The same average power <span class=\"fl-inline\">\\langle\\mathcal E(t)I(t)\\rangle</span> that it delivers electrically.",
-    "<span class=\"fl-inline\">\\mathcal E/I</span>",
-    "Only <span class=\"fl-inline\">I^2R</span> inside the coil, even for an external load."
+    "The product <span class=\"fl-inline\">\\mathcal E_{\\rm rms}I_{\\rm rms}</span> for every load.",
+    "Only the power dissipated inside the rotating winding."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-28",
    "page": 11,
-   "prompt": "<p>At fixed speed and terminal rms voltage, why does an ideal generator require more mean driving torque when a resistive load draws more current?</p>",
+   "prompt": "<p>At fixed rotation speed and terminal rms voltage an ideal generator supplies a resistive load. The rms current doubles. How does the required mean driving torque change?</p>",
    "choices": [
-    "The rotor mass instantly increases.",
-    "The load supplies mechanical torque in the same direction.",
-    "The current in the field experiences a reaction torque opposing the drive.",
-    "The magnetic field ceases to act on the coil."
+    "It stays fixed because the angular speed stays fixed.",
+    "It halves because the load resistance halves.",
+    "It doubles because the electromagnetic reaction torque increases.",
+    "It quadruples because the power is <span class=\"fl-inline\">I_{\\rm rms}^2 R</span>."
    ],
    "section": "5"
   },
@@ -342,20 +342,20 @@ Feynman.add('2-17', 'practice', {
    "prompt": "<p>For a lossless rotating coil at fixed speed with negligible internal energy storage changes, take mechanical input and electrical output as positive. Which instantaneous power relation applies?</p>",
    "choices": [
     "<span class=\"fl-inline\">P_{\\rm mech}=\\tau_{\\rm drive}\\omega=\\mathcal E I=P_{\\rm elec}</span>",
-    "<span class=\"fl-inline\">P_{\\rm elec}=0</span> whenever torque is nonzero.",
-    "<span class=\"fl-inline\">P_{\\rm mech}=BS</span> regardless of speed and current.",
-    "<span class=\"fl-inline\">P_{\\rm mech}=\\mathcal E/I</span>"
+    "<span class=\"fl-inline\">P_{\\rm mech}=-\\mathcal E I</span> with the stated input and output convention.",
+    "<span class=\"fl-inline\">P_{\\rm mech}=\\tau_{\\rm drive}\\omega/2</span> at every instant.",
+    "<span class=\"fl-inline\">P_{\\rm mech}=\\mathcal E_{\\rm rms}I_{\\rm rms}</span> at every instant."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>For a conducting bar sliding on rails through a resistor in uniform field, how does low-speed magnetic drag scale?</p>",
+   "prompt": "<p>A bar slides on straight rails through a passive resistor in a uniform perpendicular magnetic field. In the regime of negligible inductance and fixed resistance, how does the magnetic force vary with the bar's velocity?</p>",
    "choices": [
-    "It points along the motion for a passive resistor.",
-    "It is proportional to the inverse of speed.",
-    "It is independent of resistance and speed.",
+    "It is proportional to speed and points along the motion.",
+    "It opposes the motion with magnitude proportional to speed squared.",
+    "It has a constant magnitude set only by field and geometry.",
     "It is proportional to speed and opposite the motion."
    ],
    "section": "5"
@@ -363,24 +363,24 @@ Feynman.add('2-17', 'practice', {
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>What is the drag-force magnitude on a bar of length <i>w</i>, speed <i>v</i>, circuit resistance <i>R</i>, and perpendicular field <i>B</i>?</p>",
+   "prompt": "<p>A conducting bar of length <span class=\"fl-inline\">w</span> and speed <span class=\"fl-inline\">v</span> moves perpendicular to itself through a uniform field <span class=\"fl-inline\">B</span> normal to its plane. What is the magnetic drag magnitude with total resistance <span class=\"fl-inline\">R</span> and negligible inductance?</p>",
    "choices": [
-    "<span class=\"fl-inline\">BR/(wv)</span>",
+    "<span class=\"fl-inline\">B^2w^2v/(2R)</span>",
     "<span class=\"fl-inline\">B^2w^2v/R</span>",
     "<span class=\"fl-inline\">Bwv/R</span>",
-    "<span class=\"fl-inline\">B^2wv^2R</span>"
+    "<span class=\"fl-inline\">B^2w^2v^2/R</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>What does an induction-type watt-hour meter accumulate?</p>",
+   "prompt": "<p>A calibrated induction watt-hour meter serves a steady <span class=\"fl-inline\">500\\,\\mathrm W</span> load for two hours. What does the <b>increase in its revolution count</b> represent?</p>",
    "choices": [
-    "Instantaneous voltage only.",
-    "Resistance divided by elapsed time.",
-    "Electrical energy, the time integral of power.",
-    "Magnetic flux with no time weighting."
+    "The power <span class=\"fl-inline\">0.50\\,\\mathrm{kW}</span> at the end of the run.",
+    "The energy <span class=\"fl-inline\">0.50\\,\\mathrm{kWh}</span>.",
+    "The time integral of real power, <span class=\"fl-inline\">1.0\\,\\mathrm{kWh}</span>.",
+    "The energy <span class=\"fl-inline\">2.0\\,\\mathrm{kWh}</span>."
    ],
    "section": "5"
   },
