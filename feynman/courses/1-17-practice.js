@@ -291,7 +291,7 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-25",
    "page": 9,
-   "prompt": "<p>What property defines a four-vector?</p>",
+   "prompt": "<p>In special relativity, what makes four quantities <span class=\"fl-inline\">A^\\mu</span> the components of a four-vector?</p>",
    "choices": [
     "It contains any four measured numbers.",
     "Its components are identical in every inertial frame.",
@@ -303,72 +303,72 @@ Feynman.add('1-17', 'practice', {
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>For <i>U<sup>μ</sup>=γ(c,</i><b><i>u</i></b><i>)</i>, what is <i>U<sup>μ</sup> U<sub>μ</sub></i>?</p>",
+   "prompt": "<p>For a massive particle with four-velocity <span class=\"fl-inline\">U^\\mu=\\gamma_u(c,\\mathbf u)</span>, what is <span class=\"fl-inline\">U^\\mu U_\\mu</span> in the <span class=\"fl-inline\">(+,-,-,-)</span> convention?</p>",
    "choices": [
-    "<i>0</i>",
-    "<i>c<sup>2</sup></i>",
-    "<i>u<sup>2</sup></i>",
-    "<i>γ<sup>2</sup>c<sup>2</sup></i>"
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">c^2</span>",
+    "<span class=\"fl-inline\">|\\mathbf u|^2</span>",
+    "<span class=\"fl-inline\">\\gamma_u^2c^2</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>Which component order correctly represents four-momentum in this chapter?</p>",
+   "prompt": "<p>This chapter uses <span class=\"fl-inline\">x^\\mu=(ct,x,y,z)</span> and momentum units for every component of <span class=\"fl-inline\">p^\\mu</span>. For a massive particle of invariant mass <span class=\"fl-inline\">m</span> moving in the laboratory, which tuple is its four-momentum?</p>",
    "choices": [
-    "<i>(mc,</i><b><i>p</i></b><i>)</i>",
-    "<i>(E/c,p<sub>x</sub>,p<sub>y</sub>,p<sub>z</sub>)</i>",
-    "<i>(E,p<sub>x</sub>c,p<sub>y</sub>c,p<sub>z</sub>c)</i> in SI component units",
-    "<i>(</i><b><i>p</i></b><i>,E/c)</i> with no declared order"
+    "<span class=\"fl-inline\">(mc,p_x,p_y,p_z)</span>",
+    "<span class=\"fl-inline\">(E/c,p_x,p_y,p_z)</span>",
+    "<span class=\"fl-inline\">(E,cp_x,cp_y,cp_z)</span>",
+    "<span class=\"fl-inline\">(p_x,p_y,p_z,E/c)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-28",
    "page": 9,
-   "prompt": "<p>How does energy transform under a boost <i>+V</i> along <i>x</i>?</p>",
+   "prompt": "<p>The primed frame moves at <span class=\"fl-inline\">+V</span> along <span class=\"fl-inline\">x</span> relative to the laboratory. How does a particle's energy transform from the lab into that frame?</p>",
    "choices": [
-    "<i>E'=E-Vp<sub>x</sub></i>",
-    "<i>E'=γ<sub>V</sub>(E+Vp<sub>x</sub>)</i>",
-    "<i>E'=γ<sub>V</sub>(E-Vp<sub>x</sub>)</i>",
-    "<i>E'=E/γ<sub>V</sub></i>"
+    "<span class=\"fl-inline\">E'=E-Vp_x</span>",
+    "<span class=\"fl-inline\">E'=\\gamma_V(E+Vp_x)</span>",
+    "<span class=\"fl-inline\">E'=\\gamma_V(E-Vp_x)</span>",
+    "<span class=\"fl-inline\">E'=E/\\gamma_V</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-29",
    "page": 9,
-   "prompt": "<p>How does longitudinal momentum transform under the same boost?</p>",
+   "prompt": "<p>An observer moves with velocity <span class=\"fl-inline\">+V\\hat{\\mathbf x}</span> relative to a laboratory. In terms of the lab values <span class=\"fl-inline\">E,p_x</span>, what longitudinal momentum does the observer measure?</p>",
    "choices": [
-    "<i>p'<sub>x</sub>=γ<sub>V</sub>(p<sub>x</sub>-VE/c<sup>2</sup>)</i>",
-    "<i>p'<sub>x</sub>=p<sub>x</sub>-Vm</i>",
-    "<i>p'<sub>x</sub>=γ<sub>V</sub>(p<sub>x</sub>+VE/c<sup>2</sup>)</i>",
-    "<i>p'<sub>x</sub>=p<sub>x</sub>/γ<sub>V</sub></i>"
+    "<span class=\"fl-inline\">p'_x=\\gamma_V(p_x-VE/c^2)</span>",
+    "<span class=\"fl-inline\">p'_x=p_x-mV</span>",
+    "<span class=\"fl-inline\">p'_x=\\gamma_V(p_x+VE/c^2)</span>",
+    "<span class=\"fl-inline\">p'_x=p_x/\\gamma_V</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-30",
    "page": 10,
-   "prompt": "<p>What happens to transverse momentum under a boost along <i>x</i>?</p>",
+   "prompt": "<p>A massive particle has transverse momentum <span class=\"fl-inline\">p_y</span> in the lab. What changes when we boost along <span class=\"fl-inline\">+x</span> with speed <span class=\"fl-inline\">V</span>?</p>",
    "choices": [
-    "<i>p'<sub>y</sub>=p<sub>y</sub>/γ<sub>V</sub></i>",
-    "<i>p'<sub>y</sub>=γ<sub>V</sub>p<sub>y</sub></i>",
-    "<i>p'<sub>y</sub>=p<sub>y</sub>-V E/c<sup>2</sup></i>",
-    "<i>p'<sub>y</sub>=p<sub>y</sub></i>, while transverse velocity generally changes"
+    "<span class=\"fl-inline\">p'_y=p_y/\\gamma_V</span>",
+    "<span class=\"fl-inline\">p'_y=\\gamma_Vp_y</span>",
+    "<span class=\"fl-inline\">p'_y=p_y-VE/c^2</span>",
+    "<span class=\"fl-inline\">p'_y=p_y</span>, while <span class=\"fl-inline\">u'_y</span> can differ from <span class=\"fl-inline\">u_y</span>."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>Which identity is central to deriving the energy transformation from velocity addition?</p>",
+   "prompt": "<p>Given initial velocity <span class=\"fl-inline\">\\mathbf u</span> and a standard boost at <span class=\"fl-inline\">+V</span> along <span class=\"fl-inline\">x</span>, which identity gives the Lorentz factor of the transformed velocity <span class=\"fl-inline\">\\mathbf u'</span>?</p>",
    "choices": [
-    "<i>γ<sub>u'</sub>=γ<sub>u</sub>/γ<sub>V</sub></i>",
-    "<i>γ<sub>u'</sub>=γ<sub>V</sub>γ<sub>u</sub>(1-u<sub>x</sub>V/c<sup>2</sup>)</i>",
-    "<i>γ<sub>u'</sub>=γ<sub>V</sub>+γ<sub>u</sub></i>",
-    "<i>γ<sub>u'</sub>=1-u<sub>x</sub>V/c<sup>2</sup></i>"
+    "<span class=\"fl-inline\">\\gamma_{u'}=\\gamma_u/\\gamma_V</span>",
+    "<span class=\"fl-inline\">\\gamma_{u'}=\\gamma_V\\gamma_u(1-u_xV/c^2)</span>",
+    "<span class=\"fl-inline\">\\gamma_{u'}=\\gamma_V+\\gamma_u</span>",
+    "<span class=\"fl-inline\">\\gamma_{u'}=1-u_xV/c^2</span>"
    ],
    "section": "4"
   },

@@ -242,11 +242,11 @@ Feynman.add('1-17', 'answers', {
  "MCQ-25": {
   "answer": "C",
   "page": 9,
-  "why": "<p>A four-vector is defined by linear transformation with the Lorentz matrix.</p><p><b>Diagnostic note.</b> Transformation behavior is the test; component count is necessary but not sufficient.</p>",
+  "why": "<p>Under each Lorentz transformation the components must transform with the same matrix as a spacetime displacement.</p><span class=\"fl-display\">A'^\\mu=\\Lambda^\\mu{}_\\nu A^\\nu</span><p>For example, a boost along <span class=\"fl-inline\">x</span> mixes <span class=\"fl-inline\">A^0</span> and <span class=\"fl-inline\">A^1</span> while preserving <span class=\"fl-inline\">A^2</span> and <span class=\"fl-inline\">A^3</span>. A candidate must follow the rule for all boost directions and rotations.</p>",
   "other": {
-   "A": "<p>Four unrelated scalars do not become a vector by packaging.</p>",
-   "B": "<p>Four-vector components generally change between frames.</p>",
-   "D": "<p>Four-momentum and four-position commonly have nonzero spatial components.</p>"
+   "A": "<p>Four temperature readings at four sites form a list of four numbers, with no reason for them to mix under a boost like space and time.</p>",
+   "B": "<p>In general a boost changes individual components. A scalar contraction such as <span class=\"fl-inline\">A^\\mu A_\\mu</span> stays fixed.</p>",
+   "D": "<p>A vanishing spatial part is a special frame property of a timelike vector. Lightlike vectors have a nonzero spatial part in every inertial frame.</p>"
   }
  },
  "MCQ-26": {
@@ -254,49 +254,49 @@ Feynman.add('1-17', 'answers', {
   "page": 9,
   "why": "<p>Lower the spatial signs using the metric and contract the four-velocity with itself.</p><span class=\"fl-display\">U^\\mu U_\\mu=\\gamma^2(c^2-u^2)</span><span class=\"fl-display\">=\\frac{c^2-u^2}{1-u^2/c^2}=c^2.</span><p>The result is constant along the worldline. Differentiating with respect to proper time gives <span class=\"fl-inline\">2U\\cdot A=0</span>, so four-acceleration is orthogonal to four-velocity.</p>",
   "other": {
-   "A": "<p>Zero norm describes a photon-like null direction, not a massive particle's four-velocity.</p>",
-   "C": "<p>Coordinate speed is frame-dependent and has the wrong invariant behavior.</p>",
-   "D": "<p>Expanding the norm cancels the extra <i>γ</i> dependence.</p>"
+   "A": "<p>A lightlike vector has zero norm. A massive particle has a rest frame in which its four-velocity is <span class=\"fl-inline\">(c,\\mathbf0)</span>.</p>",
+   "C": "<p>The ordinary speed depends on the frame. In the particle's rest frame it vanishes while the time component of four-velocity remains <span class=\"fl-inline\">c</span>.</p>",
+   "D": "<p>This retains only the squared time component. The contraction also subtracts <span class=\"fl-inline\">\\gamma_u^2|\\mathbf u|^2</span>.</p>"
   }
  },
  "MCQ-27": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Every component then has momentum units and transforms like <i>x<sup>μ</sup>=(ct,</i><b><i>x</i></b><i>)</i>.</p><p><b>Diagnostic note.</b> Writing the component order at the start prevents energy and momentum from being placed in the wrong boost equations.</p>",
+  "why": "<p>Multiply the four-velocity by the invariant mass.</p><span class=\"fl-display\">p^\\mu=m\\gamma_u(c,\\mathbf u)</span><span class=\"fl-display\">=\\left(\\frac{\\gamma_umc^2}{c},\\gamma_um\\mathbf u\\right)</span><p>With <span class=\"fl-inline\">E=\\gamma_umc^2</span> and <span class=\"fl-inline\">\\mathbf p=\\gamma_um\\mathbf u</span>, the first component is <span class=\"fl-inline\">E/c</span>. It has the same units as each spatial component.</p>",
   "other": {
-   "A": "<p>The time component is total energy divided by <i>c</i>, not invariant mass times <i>c</i> except in the rest frame.</p>",
-   "C": "<p>These entries have energy units, but the stated four-position analogy and SI component convention use <i>E/c</i>.</p>",
-   "D": "<p>A vector order can differ by convention only if it is declared and its matrices change consistently.</p>"
+   "A": "<p>The temporal entry is <span class=\"fl-inline\">\\gamma_u mc</span> for a moving particle. Only in its rest frame is this equal to <span class=\"fl-inline\">mc</span>.</p>",
+   "C": "<p>This is a valid rescaled four-vector <span class=\"fl-inline\">cp^\\mu</span>. Its entries are energies and the question asks for momentum units.</p>",
+   "D": "<p>A time-last notation exists, but the specified transformation matrices use the temporal component in the first row.</p>"
   }
  },
  "MCQ-28": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Energy is the time component of four-momentum: <i>E'=γ(E-Vp<sub>x</sub>)</i>.</p><p><b>Diagnostic note.</b> Chasing a <i>+x</i> photon must redshift it, which immediately checks the minus sign.</p>",
+  "why": "<p>Transform the first component of <span class=\"fl-inline\">(E/c,p_x,p_y,p_z)</span> with <span class=\"fl-inline\">\\beta_V=V/c</span>. Then multiply by <span class=\"fl-inline\">c</span>.</p><span class=\"fl-display\">\\frac{E'}c=\\gamma_V\\left(\\frac Ec-\\beta_Vp_x\\right)</span><span class=\"fl-display\">E'=\\gamma_V(E-Vp_x)</span><p>For a forward photon, <span class=\"fl-inline\">p_x=E/c</span>. The frequency factor <span class=\"fl-inline\">\\gamma_V(1-\\beta_V)</span> is below one for <span class=\"fl-inline\">0&lt;V&lt;c</span>, checking the sign of the boost.</p>",
   "other": {
-   "A": "<p>It omits the Lorentz factor.</p>",
-   "B": "<p>The plus sign describes the inverse boost or an oppositely directed convention.</p>",
-   "D": "<p>Momentum direction affects the energy change; it is not pure time dilation.</p>"
+   "A": "<p>This misses the common Lorentz factor. Even at <span class=\"fl-inline\">p_x=0</span>, a nonzero boost changes the energy by the factor <span class=\"fl-inline\">\\gamma_V</span>.</p>",
+   "B": "<p>The plus sign would describe the inverse boost. A forward photon would be blueshifted for an observer chasing it, contrary to the direction of motion.</p>",
+   "D": "<p>This can hold for a particle at rest in the primed frame, where <span class=\"fl-inline\">p_x=VE/c^2</span>. It is not the general relation for arbitrary momentum.</p>"
   }
  },
  "MCQ-29": {
   "answer": "A",
   "page": 10,
-  "why": "<p>This is the spatial partner of the energy transformation and has correct momentum units.</p><p><b>Diagnostic note.</b> Setting <i>p<sub>x</sub>=0</i> gives negative <i>p'<sub>x</sub></i>, as expected when the primed observer sees an originally resting particle move backward.</p>",
+  "why": "<p>Use the spatial row of the boost matrix on <span class=\"fl-inline\">(E/c,p_x)</span>. The energy contribution is <span class=\"fl-inline\">(V/c)(E/c)</span>, which has momentum units.</p><span class=\"fl-display\">p'_x=\\gamma_V\\left(p_x-\\frac{VE}{c^2}\\right)</span><p>For a particle initially at rest, <span class=\"fl-inline\">p_x=0</span> and <span class=\"fl-inline\">E=mc^2</span>. The result <span class=\"fl-inline\">p'_x=-\\gamma_VmV</span> has the velocity sign the moving observer expects.</p>",
   "other": {
-   "B": "<p>It resembles Galilean momentum subtraction and fails at high speed.</p>",
-   "C": "<p>It uses the inverse-boost sign.</p>",
-   "D": "<p>Momentum mixes with energy and cannot transform by a lone scale factor.</p>"
+   "B": "<p>This is the low-speed form for a massive particle. The exact boost involves total energy and also applies to light.</p>",
+   "C": "<p>A particle stationary in the lab must move toward negative <span class=\"fl-inline\">x</span> in the primed frame. This sign predicts the opposite direction.</p>",
+   "D": "<p>A lab particle with <span class=\"fl-inline\">p_x=0</span> still acquires longitudinal momentum under the boost. Rescaling <span class=\"fl-inline\">p_x</span> alone cannot produce it.</p>"
   }
  },
  "MCQ-30": {
   "answer": "D",
   "page": 10,
-  "why": "<p><i>p<sub>y</sub>,p<sub>z</sub></i> remain unchanged, although <i>u<sub>y</sub>,u<sub>z</sub></i> generally do not.</p><p><b>Diagnostic note.</b> Distinguishing momentum from velocity is crucial in the source's derivation of the complete four-vector.</p>",
+  "why": "<p>The boost mixes only <span class=\"fl-inline\">E/c</span> and <span class=\"fl-inline\">p_x</span>. The transverse rows give <span class=\"fl-inline\">p'_y=p_y</span> and <span class=\"fl-inline\">p'_z=p_z</span>. For a massive particle velocity is related to momentum by</p><span class=\"fl-display\">u_y=\\frac{c^2p_y}{E},\\qquad u'_y=\\frac{c^2p_y}{E'}.</span><p>A changed energy therefore changes the transverse velocity when <span class=\"fl-inline\">p_y\\ne0</span>, despite the unchanged transverse momentum.</p>",
   "other": {
-   "A": "<p>This is closer to a special transverse-velocity factor, not momentum.</p>",
-   "B": "<p>The particle Lorentz-factor change cancels the transverse-velocity denominator.</p>",
-   "C": "<p>An <i>x</i>-boost does not mix energy with a <i>y</i>-component.</p>"
+   "A": "<p>The transverse velocity can pick up this factor when the original longitudinal velocity vanishes. The energy change cancels it in the momentum.</p>",
+   "B": "<p>The Lorentz factor in the longitudinal boost matrix multiplies the energy and <span class=\"fl-inline\">x</span> combinations. The <span class=\"fl-inline\">y</span> row of that matrix acts as the identity.</p>",
+   "C": "<p>The momentum correction along the boost direction belongs to the <span class=\"fl-inline\">x</span> component. A pure <span class=\"fl-inline\">x</span> boost cannot create <span class=\"fl-inline\">y</span> momentum from zero.</p>"
   }
  },
  "MCQ-31": {
@@ -304,9 +304,9 @@ Feynman.add('1-17', 'answers', {
   "page": 10,
   "why": "<p>Write <span class=\"fl-inline\">D=1-u_xV/c^2</span>. Squaring the transformed longitudinal and transverse velocities and combining them gives</p><span class=\"fl-display\">1-\\frac{u'^2}{c^2}=\\frac{1-u^2/c^2}{\\gamma_V^2D^2}.</span><p>Take the positive reciprocal square root to get <span class=\"fl-inline\">\\gamma_{u'}=\\gamma_V\\gamma_u D</span>. Multiplying by <span class=\"fl-inline\">mc^2</span> then yields <span class=\"fl-inline\">E'=\\gamma_V(E-Vp_x)</span>.</p>",
   "other": {
-   "A": "<p>It omits dependence on the particle's direction and is generally false.</p>",
-   "C": "<p>Lorentz factors do not add.</p>",
-   "D": "<p>This can be less than one and lacks both Lorentz factors.</p>"
+   "A": "<p>Put the particle at rest in the lab. This would give <span class=\"fl-inline\">\\gamma_{u'}</span> below one for <span class=\"fl-inline\">V\\ne0</span>, impossible for a massive particle.</p>",
+   "C": "<p>Even a zero boost would add one to <span class=\"fl-inline\">\\gamma_u</span>. Leaving the observer unchanged must preserve the original value.</p>",
+   "D": "<p>For motion transverse to the boost this predicts one even when the particle is moving. The missing factors account for the speeds of particle and observer.</p>"
   }
  },
  "MCQ-32": {
