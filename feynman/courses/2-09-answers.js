@@ -204,19 +204,19 @@ Feynman.add('2-09', 'answers', {
   "page": 15,
   "why": "<p>The total is the integral of normal current density over area. As an order-of-magnitude example, a mean <span class=\"fl-inline\">2\\times10^{-12}\\,\\mathrm{A/m^2}</span> across <span class=\"fl-inline\">5\\times10^{14}\\,\\mathrm{m^2}</span> gives <span class=\"fl-inline\">10^3</span> A. A small local density can matter on a planetary scale.</p>",
   "other": {
-   "B": "<p>Current density has units A/m². Current has units A and depends on the area traversed.</p>",
-   "C": "<p>The measured fair-weather current can be small without being zero.</p>",
-   "D": "<p>Converting a local reading into a total requires a representative area and an estimate of spatial variation.</p>"
+   "B": "<p>A picoampere is <span class=\"fl-inline\">10^{-12}</span> ampere. The area supplies a factor of <span class=\"fl-inline\">10^{14}</span> and the numerical coefficients supply another factor of ten.</p>",
+   "C": "<p>This is what passes through just one square metre at the stated mean density. The return path covers many such elements.</p>",
+   "D": "<p>This result would follow from using nanoamperes per square metre, a factor of a thousand larger than the given density.</p>"
   }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Add the current through each surface element, <span class=\"fl-inline\">I=\\int\\mathbf J\\cdot d\\mathbf A</span>. If the density varies, multiply each regional mean by its area before adding. Keep a consistent normal so generator regions and return paths have opposite signs.</p>",
+  "why": "<p>Integrate the normal component over each region with the same sign convention. Each factor of <span class=\"fl-inline\">10^{12}\\,\\mathrm{m^2}</span> cancels the <span class=\"fl-inline\">10^{-12}</span> in picoamperes per square metre.</p><span class=\"fl-display\">I=\\sum_i J_{n,i}A_i</span><span class=\"fl-display\">=(+6.0\\,\\mathrm A)+(-4.0\\,\\mathrm A)=+2.0\\,\\mathrm A.</span><p>The positive result means a net downward current.</p>",
   "other": {
-   "A": "<p>Current density has units A/m². Current has units A and depends on the area traversed.</p>",
-   "C": "<p>A global mean can be useful for an estimate only after specifying the region and weighting local values by area.</p>",
-   "D": "<p>Sign distinguishes incoming and outgoing current. Area determines whether a tiny local value becomes a large integrated value.</p>"
+   "A": "<p>An unweighted average of the two densities assigns equal areas to the regions. The positive contribution covers three times as much area.</p>",
+   "C": "<p>This counts just the first region. The opposite flow in the second region must also enter the net current.</p>",
+   "D": "<p>Adding the magnitudes gives the total unsigned traffic. The second region carries current upward and reduces the signed sum.</p>"
   }
  },
  "MCQ-23": {
@@ -224,19 +224,19 @@ Feynman.add('2-09', 'answers', {
   "page": 16,
   "why": "<p>A charge <span class=\"fl-inline\">dq</span> crossing a potential drop <span class=\"fl-inline\">\\Delta V</span> releases energy <span class=\"fl-inline\">\\Delta V\\,dq</span>. Dividing by time gives power <span class=\"fl-inline\">P\\simeq I\\Delta V</span>. For example, a 250 kV drop and a 1000 A total current correspond to about 250 MW over the whole return path.</p>",
   "other": {
-   "A": "<p>Finite current through a finite potential drop transfers energy even if the dissipation per cubic meter is small.</p>",
-   "B": "<p>A one-square-meter electrode intercepts only a tiny fraction of the total current. The full atmospheric voltage is also distributed over a large height.</p>",
-   "C": "<p>A power estimate needs both a voltage difference and a rate of charge transfer.</p>"
+   "A": "<p>The ratio of voltage to current gives <span class=\"fl-inline\">250\\,\\Omega</span> in this model. Power uses their product.</p>",
+   "B": "<p>This treats the drop as <span class=\"fl-inline\">250\\,\\mathrm V</span>. Convert the kilovolts before multiplying by the current in amperes.</p>",
+   "C": "<p>The one-half factor for charging an initially uncharged capacitor does not enter a steady voltage drop.</p>"
   }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 17,
-  "why": "<p>For a nearly common potential difference across many parallel air columns, add their powers <span class=\"fl-inline\">\\sum_i I_i\\Delta V</span>. This gives <span class=\"fl-inline\">\\Delta V</span> times their total current. In a steady model the storm generators must replace the energy dissipated by conduction.</p>",
+  "why": "<p>Each path dissipates <span class=\"fl-inline\">I_i\\Delta V</span>. The common voltage drop factors out of the sum, so the total is</p><span class=\"fl-display\">P=(200+300+500)\\,\\mathrm A</span><span class=\"fl-display\">\\quad{}\\times(200\\times10^3\\,\\mathrm V)=200\\,\\mathrm{MW}.</span><p>The generators must supply that same power to maintain constant energy in the circuit model.</p>",
   "other": {
-   "A": "<p>When voltage and current vary together, a product of independent averages need not equal the average of their product.</p>",
-   "B": "<p>The current direction determines whether a component supplies or absorbs power, and the scale distinguishes local from global power.</p>",
-   "C": "<p>A one-square-meter electrode intercepts only a tiny fraction of the total current. The full atmospheric voltage is also distributed over a large height.</p>"
+   "A": "<p>This supplies only the first path. The other two carry an additional <span class=\"fl-inline\">800\\,\\mathrm A</span> at the same voltage.</p>",
+   "B": "<p>The paths are in parallel. Their currents add, while adding their voltage drops as well would triple the power.</p>",
+   "C": "<p>Constant stored energy requires generation to replenish the energy continually dissipated in the return paths.</p>"
   }
  },
  "MCQ-25": {
@@ -244,19 +244,19 @@ Feynman.add('2-09', 'answers', {
   "page": 17,
   "why": "<p>The atmosphere conducts weakly, so separated charge would leak away without a source. Electrified storms transport charge and help keep the upper conducting region positive relative to Earth. The average fair-weather current forms the return path.</p>",
   "other": {
-   "B": "<p>Both storm and return currents can be nonzero while their sum leaves the average stored charge nearly steady.</p>",
-   "C": "<p>A common negative cloud-to-ground discharge transfers negative charge to Earth. The full storm system also exchanges charge through other pathways.</p>",
-   "D": "<p>A proposed generator must match the observed polarity and supply enough current to replace the leakage.</p>"
+   "B": "<p>Conduction down a potential drop dissipates energy. Without a generator the separated charge decreases.</p>",
+   "C": "<p>Ionization creates both signs. A net separation requires transport after the pairs form.</p>",
+   "D": "<p>A conducting upper region can redistribute charge horizontally, but the return current still crosses the atmosphere.</p>"
   }
  },
  "MCQ-26": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Use charge balance for the upper region. With the generator current defined as positive into it, <span class=\"fl-inline\">dQ/dt=I_{\\rm storm}-I_{\\rm return}</span>. A sustained mean potential requires the two long-time average currents to nearly balance.</p>",
+  "why": "<p>Count current into the upper region as positive. Over the stated interval</p><span class=\"fl-display\">\\Delta Q=(I_{\\rm storm}-I_{\\rm return})\\Delta t</span><span class=\"fl-display\">=(900-960)(5.0)\\,\\mathrm C=-300\\,\\mathrm C.</span><p>For a steady long-term mean charge, the time averages of these currents must agree. Individual intervals can show an imbalance.</p>",
   "other": {
-   "B": "<p>A sign error would turn a proposed source into another loss. A current budget tests whether the source is large enough.</p>",
-   "C": "<p>A common negative cloud-to-ground discharge transfers negative charge to Earth. The full storm system also exchanges charge through other pathways.</p>",
-   "D": "<p>A global average over generator and return regions can hide the opposite currents that maintain the circuit.</p>"
+   "B": "<p>The outward current is larger than the inward one. The sign of accumulation must be negative.</p>",
+   "C": "<p>The imbalance is <span class=\"fl-inline\">60</span> coulombs per second and persists for five seconds.</p>",
+   "D": "<p>This counts only the entering storm current and omits the larger outward transfer.</p>"
   }
  },
  "MCQ-27": {
@@ -264,19 +264,19 @@ Feynman.add('2-09', 'answers', {
   "page": 18,
   "why": "<p>A conducting upper region can communicate changes in the total storm-generator activity to widely separated fair-weather columns. A shared variation with universal time is therefore consistent with a common upper potential, even where local solar times differ.</p>",
   "other": {
-   "A": "<p>This inference comes from comparing the timing of calibrated field measurements at separated sites.</p>",
-   "C": "<p>Local noon occurs at different universal times around Earth. A shared universal-time peak need not occur near noon at each station.</p>",
-   "D": "<p>A reproducible daily modulation requires a nonzero varying signal.</p>"
+   "A": "<p>Local noon occurs at different universal times. This mechanism predicts a longitude-dependent shift.</p>",
+   "C": "<p>Even with a common potential difference, different local conductivity profiles can give different surface fields.</p>",
+   "D": "<p>A fixed local charge could offset one reading. It supplies no shared time dependence at distant stations.</p>"
   }
  },
  "MCQ-28": {
   "answer": "B",
   "page": 19,
-  "why": "<p>Compare records from distant longitudes on both universal-time and local-time scales. Peaks aligned in universal time favor a common global driver. A response tied to local solar heating would generally shift in universal time with longitude.</p>",
+  "why": "<p>The Earth turns through about <span class=\"fl-inline\">360^\\circ</span> in <span class=\"fl-inline\">24</span> hours. The expected difference for local solar timing is</p><span class=\"fl-display\">\\Delta t=\\frac{90^\\circ}{360^\\circ}(24\\,\\mathrm h)=6\\,\\mathrm h.</span><p>A peak appearing at the same universal time instead supports a common driver. Multiple stations and repeated days help distinguish that pattern from a local fluctuation.</p>",
   "other": {
-   "A": "<p>Averaging all stations before comparing their phases destroys much of the timing evidence.</p>",
-   "C": "<p>Local weather, terrain and instrument response may create apparent differences. Comparable conditions are essential for a timing test.</p>",
-   "D": "<p>Local noon occurs at different universal times around Earth. A shared universal-time peak need not occur near noon at each station.</p>"
+   "A": "<p>Noon follows the Sun across longitudes and would separate the peaks in universal time.</p>",
+   "C": "<p>That shift is precisely the expected local-noon difference at this longitude separation.</p>",
+   "D": "<p>Equal means contain no information about when the daily peaks occur.</p>"
   }
  },
  "MCQ-29": {

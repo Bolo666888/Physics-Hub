@@ -243,96 +243,96 @@ Feynman.add('2-09', 'practice', {
   {
    "id": "MCQ-21",
    "page": 10,
-   "prompt": "<p>Which statement about global current is best?</p>",
+   "prompt": "<p>For an order-of-magnitude estimate, suppose the mean downward fair-weather current density is <span class=\"fl-inline\">2.0\\,\\mathrm{pA/m^2}</span> across an effective area of <span class=\"fl-inline\">5.0\\times10^{14}\\,\\mathrm{m^2}</span>. What is the total downward return current?</p>",
    "choices": [
-    "Tiny current density integrated over Earth can yield kiloampere total current.",
-    "Local current density equals global current.",
-    "The quantity is zero under every atmospheric condition.",
-    "No measurement or boundary condition is needed."
+    "<span class=\"fl-inline\">1.0\\,\\mathrm{kA}</span>",
+    "<span class=\"fl-inline\">1.0\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">2.0\\,\\mathrm{pA}</span>",
+    "<span class=\"fl-inline\">1.0\\,\\mathrm{MA}</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-22",
    "page": 10,
-   "prompt": "<p>Which reasoning test best follows from this claim: Tiny current density integrated over Earth can yield kiloampere total current.</p>",
+   "prompt": "<p>Take downward current as positive. A fair-weather region of area <span class=\"fl-inline\">3.0\\times10^{12}\\,\\mathrm{m^2}</span> carries <span class=\"fl-inline\">+2.0\\,\\mathrm{pA/m^2}</span>. A second region of area <span class=\"fl-inline\">1.0\\times10^{12}\\,\\mathrm{m^2}</span> carries <span class=\"fl-inline\">-4.0\\,\\mathrm{pA/m^2}</span>. What net current crosses the combined area?</p>",
    "choices": [
-    "Local current density equals global current.",
-    "Integrate over area rather than judging one square meter.",
-    "Replace every local value by the same global average.",
-    "Ignore sign, scale, and instrument disturbance."
+    "<span class=\"fl-inline\">-4.0\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">+2.0\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">+6.0\\,\\mathrm A</span>",
+    "<span class=\"fl-inline\">+10.0\\,\\mathrm A</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-23",
    "page": 11,
-   "prompt": "<p>Which statement about power is best?</p>",
+   "prompt": "<p>Across the conducting return paths of a model global circuit, the drop is <span class=\"fl-inline\">250\\,\\mathrm{kV}</span> and the total current is <span class=\"fl-inline\">1000\\,\\mathrm A</span>. What is the dissipated power?</p>",
    "choices": [
-    "The quantity is zero under every atmospheric condition.",
-    "The same power is easily collected by a one-square-meter electrode.",
-    "No measurement or boundary condition is needed.",
-    "Global electrical power is approximately upper-atmosphere voltage times total current."
+    "<span class=\"fl-inline\">250\\,\\mathrm W</span>",
+    "<span class=\"fl-inline\">250\\,\\mathrm{kW}</span>",
+    "<span class=\"fl-inline\">125\\,\\mathrm{MW}</span>",
+    "<span class=\"fl-inline\">250\\,\\mathrm{MW}</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-24",
    "page": 11,
-   "prompt": "<p>Which reasoning test best follows from this claim: Global electrical power is approximately upper-atmosphere voltage times total current.</p>",
+   "prompt": "<p>Three atmospheric return paths in parallel carry <span class=\"fl-inline\">200</span>, <span class=\"fl-inline\">300</span> and <span class=\"fl-inline\">500\\,\\mathrm A</span> across a common <span class=\"fl-inline\">200\\,\\mathrm{kV}</span> drop. In a steady, lossless generator model, how much power must the generators supply to sustain those paths?</p>",
    "choices": [
-    "Replace every local value by the same global average.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "The same power is easily collected by a one-square-meter electrode.",
-    "Use a whole-circuit ledger."
+    "<span class=\"fl-inline\">40\\,\\mathrm{MW}</span>",
+    "<span class=\"fl-inline\">600\\,\\mathrm{MW}</span>",
+    "Zero, since the upper region's stored energy is steady.",
+    "<span class=\"fl-inline\">200\\,\\mathrm{MW}</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-25",
    "page": 11,
-   "prompt": "<p>Which statement about storm generator is best?</p>",
+   "prompt": "<p>In the global atmospheric circuit model, what offsets the slow discharge through weakly conducting fair-weather air?</p>",
    "choices": [
-    "Thunderstorms transfer charge in the sense needed to maintain the global circuit.",
-    "The quantity is zero under every atmospheric condition.",
-    "Lightning only erases Earth's negative charge.",
-    "No measurement or boundary condition is needed."
+    "Electrified storms transfer charge that sustains the upper region's potential relative to Earth.",
+    "The fair-weather return current alone increases the voltage that drives it.",
+    "Ionization creates a net positive charge from neutral air in every column.",
+    "The conducting upper region blocks all vertical current."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 11,
-   "prompt": "<p>Which reasoning test best follows from this claim: Thunderstorms transfer charge in the sense needed to maintain the global circuit.</p>",
+   "prompt": "<p>In a model with no other paths, <span class=\"fl-inline\">900\\,\\mathrm A</span> enters the upper conducting region from storms and <span class=\"fl-inline\">960\\,\\mathrm A</span> leaves through return currents for <span class=\"fl-inline\">5.0\\,\\mathrm s</span>. How does the charge of that region change?</p>",
    "choices": [
-    "Balance storm and fair-weather currents over long time.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Lightning only erases Earth's negative charge.",
-    "Replace every local value by the same global average."
+    "It decreases by <span class=\"fl-inline\">300\\,\\mathrm C</span>.",
+    "It increases by <span class=\"fl-inline\">300\\,\\mathrm C</span>.",
+    "It decreases by <span class=\"fl-inline\">60\\,\\mathrm C</span>.",
+    "It increases by <span class=\"fl-inline\">4500\\,\\mathrm C</span>."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 11,
-   "prompt": "<p>Which statement about universal time is best?</p>",
+   "prompt": "<p>Far-apart fair-weather stations at different longitudes often show a shared daily variation when plotted against universal time. Which circuit feature could explain this?</p>",
    "choices": [
-    "No measurement or boundary condition is needed.",
-    "Synchronized universal-time variation supports a shared conductive upper node.",
-    "Every location must peak at local noon.",
-    "The quantity is zero under every atmospheric condition."
+    "Independent heating at each station's local noon.",
+    "A conducting upper region whose potential responds to total storm activity.",
+    "A requirement that the vertical field have exactly the same magnitude at every station.",
+    "A constant space charge at one isolated site."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-28",
    "page": 12,
-   "prompt": "<p>Which reasoning test best follows from this claim: Synchronized universal-time variation supports a shared conductive upper node.</p>",
+   "prompt": "<p>Two stations are separated by <span class=\"fl-inline\">90^\\circ</span> of longitude. Which observation would favor a common atmospheric driver over a variation tied to local solar noon?</p>",
    "choices": [
-    "Replace every local value by the same global average.",
-    "Contrast with a local-solar-time prediction.",
-    "Ignore sign, scale, and instrument disturbance.",
-    "Every location must peak at local noon."
+    "The peaks occur at local noon at both stations.",
+    "The peaks coincide in universal time despite a six-hour difference in local solar time.",
+    "The eastern station peaks six hours earlier in universal time.",
+    "Only the two daily mean field values agree."
    ],
    "section": "3"
   },
