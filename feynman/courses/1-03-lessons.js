@@ -33,6 +33,12 @@ Feynman.add('1-03', 'lessons', [
    {
     "body": "<p><b>Misconception: Fundamental means the only level that is real.</b> Higher-level patterns are physically instantiated and often provide the only tractable explanation at their scale.</p><p><b>Misconception: If a subject is not experimental, it has no standards.</b> Mathematics has proof; history uses documents and causal evidence; ethics uses arguments and values. The standards differ from experimental natural science.</p><p><b>Misconception: Department names mark joints built into nature.</b> They organize human work. A photosynthesizing leaf simultaneously involves quantum absorption, chemistry, cell biology, ecology, and evolutionary history.</p>",
     "heading": "Common misconceptions"
+   },
+   {
+    "heading": "Self-check · Locate the missing energy",
+    "kind": "check",
+    "body": "<p>The motor lifts the same <span class=\"fl-inline\">2.0\\,\\mathrm{kg}</span> load by <span class=\"fl-inline\">3.0\\,\\mathrm m</span> in <span class=\"fl-inline\">5.0\\,\\mathrm s</span> on a <span class=\"fl-inline\">20\\,\\mathrm W</span> supply. Its measured temperature rise is <span class=\"fl-inline\">0.30\\,\\mathrm K</span> and its heat capacity is <span class=\"fl-inline\">80\\,\\mathrm{J/K}</span>. How much input energy is still unaccounted for? Does that identify where it went?</p>",
+    "answer": "<p>The measured rise accounts for <span class=\"fl-inline\">80(0.30)=24\\,\\mathrm J</span> in the motor. Include the load’s <span class=\"fl-inline\">58.8\\,\\mathrm J</span> gain separately.</p><span class=\"fl-display\">E_{\\rm other}=100-58.8-24=17.2\\,\\mathrm J</span><p>That is <span class=\"fl-inline\">3.44\\,\\mathrm W</span> on average over the lift. Measuring cable heating or heat transferred to the surroundings could account for part of it. The energy balance by itself cannot divide the remainder among these possibilities.</p>"
    }
   ]
  },
@@ -52,7 +58,7 @@ Feynman.add('1-03', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Suppose an impossibly efficient record stores only 24 bytes of state information for each molecule in one mole. The storage required would be</p><span class=\"fl-display\">S=(6.022\\times10^{23})(24\\ \\text{bytes})\\approx1.45\\times10^{25}\\ \\text{bytes}</span><p>That is about <i>14.5</i> yottabytes before recording interactions, uncertainty, or even a second instant. The calculation is deliberately crude; its purpose is to show why a collective description is not an optional luxury.</p>",
+    "body": "<p>Suppose a simplified record stores only 24 bytes of state information for each molecule. How much space would one snapshot of one mole require? Estimate how long it would take to write at a hypothetical <span class=\"fl-inline\">10^{15}</span> bytes per second.</p><p><b>Solution.</b> Multiply the number of molecules by the assumed record size.</p><span class=\"fl-display\">S=(6.022\\times10^{23})(24\\ \\text{bytes})\\approx1.45\\times10^{25}\\ \\text{bytes}</span><p>That is about <span class=\"fl-inline\">14.5</span> yottabytes in decimal units before recording interactions, uncertainties or a second instant. Retain the unrounded product to estimate the write time.</p><span class=\"fl-display\">t=\\frac{(6.022\\times10^{23})(24)}{10^{15}}\\,\\mathrm s\\simeq1.45\\times10^{10}\\,\\mathrm s\\simeq458\\,\\mathrm{yr}</span><p>Even this idealized snapshot has an enormous cost. A question such as the mean pressure can often be answered by averaging over microscopic states or sampling a small representative region.</p>",
     "heading": "Worked example 1: why direct tracking loses immediately",
     "kind": "example"
    },
@@ -80,6 +86,12 @@ Feynman.add('1-03', 'lessons', [
    {
     "body": "<p><b>Misconception: Statistical mechanics assumes microscopic laws are false.</b> It uses those laws statistically because direct tracking is unnecessary and usually impossible.</p><p><b>Misconception: Organic molecules contain a special life-only force.</b> Their complexity and organization are special; their atoms and interactions are not exempt from ordinary chemistry.</p><p><b>Misconception: \"Explained in principle\" means \"easy to calculate.\"</b> Foundational explanation and computational tractability are different achievements.</p>",
     "heading": "Common misconceptions"
+   },
+   {
+    "heading": "Self-check · Which information did the average lose?",
+    "kind": "check",
+    "body": "<p>In a toy gas, two equal-mass molecules move along <span class=\"fl-inline\">x</span>. One sample has velocities <span class=\"fl-inline\">+v,-v</span> and another <span class=\"fl-inline\">+2v,-2v</span>. Both have zero mean velocity. Do they have the same kinetic energy? Which second average distinguishes them?</p>",
+    "answer": "<p>Positive and negative velocities cancel in the mean. They add after squaring.</p><span class=\"fl-display\">\\langle v_x^2\\rangle_1=v^2,\\qquad \\langle v_x^2\\rangle_2=4v^2</span><p>Multiplying by <span class=\"fl-inline\">m/2</span> gives the mean kinetic energy per molecule in this one-dimensional model. The second sample has four times the energy. A useful collective description retains the averages that determine the quantity being predicted.</p>"
    }
   ]
  },
@@ -99,7 +111,7 @@ Feynman.add('1-03', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Take a membrane patch with capacitance <i>C=10<sup>−11</sup></i> F and a voltage change of <i>Δ V=0.10</i> V. The separated charge changes by</p><span class=\"fl-display\">Q=C\\Delta V=(10^{-11}\\,\\mathrm F)(0.10\\,\\mathrm V)=1.0\\times10^{-12}\\,\\mathrm C</span><p>The equivalent number of singly charged ions is</p><span class=\"fl-display\">N=\\frac Qe=\\frac{1.0\\times10^{-12}}{1.602\\times10^{-19}}\\approx6.2\\times10^6</span><p>Millions sounds large, yet a cell contains vastly more ions. A membrane voltage requires a tiny imbalance near the surface, not wholesale separation of every positive and negative ion.</p>",
+    "body": "<p>Model a membrane patch as a capacitor with <span class=\"fl-inline\">C=10^{-11}\\,\\mathrm F</span>. How many elementary charges correspond to a voltage change of magnitude <span class=\"fl-inline\">0.10\\,\\mathrm V</span>?</p><p><b>Solution.</b> Use the change of charge on one face. A farad is a coulomb per volt, so the product below has charge units.</p><span class=\"fl-display\">Q=C\\Delta V=(10^{-11}\\,\\mathrm F)(0.10\\,\\mathrm V)=1.0\\times10^{-12}\\,\\mathrm C</span><p>The opposite face has the opposite change. To express the magnitude on either face in units of the elementary charge <span class=\"fl-inline\">e=1.602\\times10^{-19}\\,\\mathrm C</span>, divide once.</p><span class=\"fl-display\">N=\\frac Qe=\\frac{1.0\\times10^{-12}}{1.602\\times10^{-19}}\\approx6.2\\times10^6</span><p>This gives a charge equivalent. The two opposite face charges describe the same separation and should not be counted twice. The charge imbalance is small compared with the total charge carried by all the ions.</p>",
     "heading": "Worked example 2: only a small charge separation is needed",
     "kind": "example"
    },
@@ -172,6 +184,12 @@ Feynman.add('1-03', 'lessons', [
    {
     "body": "<p><b>Misconception: An action potential is electrons flowing down a wire.</b> It is a regenerative change in membrane voltage produced mainly by ion movement through selective channels.</p><p><b>Misconception: Catalysts push only the desired direction.</b> They lower barriers for both directions. Net direction comes from thermodynamics and maintained conditions.</p><p><b>Misconception: DNA directly builds protein.</b> Transcription, RNA processing, ribosomes, transfer RNAs, enzymes, energy carriers, and quality-control systems mediate the process.</p><p><b>Misconception: Every enzyme is a protein.</b> Most textbook enzymes are proteins, but catalytic RNAs are genuine exceptions.</p><p><b>Misconception: Knowing a protein's coordinates automatically explains its behavior.</b> Structure constrains function, but dynamics, partners, chemistry, and experiments remain necessary.</p>",
     "heading": "Common misconceptions"
+   },
+   {
+    "heading": "Self-check · Compare two capacitor areas",
+    "kind": "check",
+    "body": "<p>Two patches of the same insulating material have the same thickness, but one has three times the area. Neglect edge effects. If the same charge magnitude is separated on each capacitor, compare the voltage changes and the stored energies starting from zero.</p>",
+    "answer": "<p>Parallel-plate capacitance is proportional to area for fixed thickness. With <span class=\"fl-inline\">C_2=3C_1</span> and equal <span class=\"fl-inline\">Q</span>,</p><span class=\"fl-display\">\\frac{\\Delta V_2}{\\Delta V_1}=\\frac{Q/C_2}{Q/C_1}=\\frac13,\\qquad \\frac{U_2}{U_1}=\\frac{Q^2/(2C_2)}{Q^2/(2C_1)}=\\frac13.</span><p>At the same separated charge the larger area spreads that charge more thinly, so the field and voltage change are smaller.</p>"
    }
   ]
  },
