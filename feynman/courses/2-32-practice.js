@@ -315,7 +315,7 @@ Feynman.add('2-32', 'practice', {
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>In the bound-oscillator model, does reversing the sign of the mobile charge at fixed magnitude, mass and restoring force change the dipole response?</p>",
+   "prompt": "<p>In the bound-oscillator model, does reversing the mobile charge at fixed magnitude, mass, restoring stiffness and damping change its steady dipole response to the same harmonic field?</p>",
    "choices": [
     "Yes. Only the driving force changes sign.",
     "Yes. The resonance frequency changes sign and the response becomes its reciprocal.",

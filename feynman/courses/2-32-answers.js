@@ -12,9 +12,9 @@ Feynman.add('2-32', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The field exerts force <span class=\"fl-inline\">q\\mathbf E_{\\rm loc}</span>, so the displacement is proportional to the charge <span class=\"fl-inline\">q</span>. The dipole is <span class=\"fl-inline\">\\mathbf p=q\\mathbf x</span>. Multiplying by charge a second time gives the <span class=\"fl-inline\">q^2</span> numerator in the polarizability.</p>",
+  "why": "<p>The field exerts force <span class=\"fl-inline\">q\\mathbf E_{\\rm loc}</span> and the dipole is <span class=\"fl-inline\">\\mathbf p=q\\mathbf x</span>. The first relation supplies a charge factor in the displacement. The second supplies another factor in the dipole. For example, at zero frequency a spring of stiffness <span class=\"fl-inline\">k</span> gives</p><span class=\"fl-display\">x=\\frac{qE_{\\rm loc}}{k},\\qquad p=\\frac{q^2 E_{\\rm loc}}{k}.</span><p>At nonzero frequency the spring stiffness is replaced by a complex dynamic stiffness. The same two charge factors remain.</p>",
   "other": {
-   "A": "<p>An electron has negative charge. It moves opposite the driving force on a positive charge, and the dipole definition supplies another negative sign.</p>",
+   "A": "<p>An electron has negative charge. Reversing the charge reverses the driving force, and the dipole definition supplies a second sign reversal.</p>",
    "B": "<p>The same squared charge occurs for a lossless oscillator. Linear drag changes the denominator of the response.</p>",
    "C": "<p>The displacement and induced dipole are each linear in the applied field. Squaring the field would predict no reversal when the drive reverses.</p>"
   }
@@ -262,7 +262,7 @@ Feynman.add('2-32', 'answers', {
  "MCQ-27": {
   "answer": "C",
   "page": 16,
-  "why": "<p>A negative charge moves oppositely to a positive charge under the same field. The definition of the dipole then multiplies that reversed displacement by the reversed charge. The two sign changes cancel in <span class=\"fl-inline\">\\mathbf p</span>.</p>",
+  "why": "<p>Hold the damping and all mechanical parameters fixed. At a frequency with a finite steady response, define <span class=\"fl-inline\">D=m(\\omega_0^2-\\omega^2-i\\gamma\\omega)</span>. For equal and opposite charges the displacements and dipoles obey</p><span class=\"fl-display\">x_\\pm=\\frac{\\pm |q|E}{D},\\qquad p_\\pm=\\frac{|q|^2E}{D}.</span><p>The two displacements are opposite to each other even when neither is in phase with the field. Their dipoles have the same amplitude and phase.</p>",
   "other": {
    "A": "<p>The force reverses, but the sign of the charge multiplying the displacement in the dipole also reverses.</p>",
    "B": "<p>The natural frequency follows from mass and restoring stiffness. Neither changes in this comparison.</p>",
