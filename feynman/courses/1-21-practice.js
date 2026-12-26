@@ -435,12 +435,12 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>In the low-frequency limit, the driven response approaches</p>",
+   "prompt": "<p>In an undamped oscillator driven by <span class=\"fl-inline\">F_0\\cos\\omega t</span> with <span class=\"fl-inline\">F_0&gt;0</span>, what does the particular response amplitude approach as <span class=\"fl-inline\">\\omega\\to0</span>?</p>",
    "choices": [
-    "the static displacement <i>F<sub>0</sub>/k</i>.",
-    "zero at every instant.",
-    "<i>F<sub>0</sub>/(mω<sup>2</sup>)</i> with opposite phase.",
-    "an amplitude independent of force."
+    "The static displacement <span class=\"fl-inline\">F_0/k</span>.",
+    "Zero.",
+    "The inertial estimate <span class=\"fl-inline\">F_0/(m\\omega^2)</span>.",
+    "A nonzero value independent of force."
    ],
    "section": "5"
   },
@@ -452,7 +452,7 @@ Feynman.add('1-21', 'practice', {
     "negative distance.",
     "negative mass.",
     "energy nonconservation.",
-    "a phase reversal of <i>π</i> relative to the force."
+    "a phase reversal of <span class=\"fl-inline\">\\pi</span> relative to the force."
    ],
    "section": "5"
   },
@@ -471,31 +471,31 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>Two angular frequencies differ by <i>0.50 rad s<sup>−1</sup></i>. What is the beat period?</p>",
+   "prompt": "<p>Two close angular frequencies differ by <span class=\"fl-inline\">0.50\\,\\mathrm{rad/s}</span>. What is the time between successive beat maxima?</p>",
    "choices": [
-    "<i>0.50 s</i>",
-    "<i>2.00 s</i>",
-    "<i>4π s</i>",
-    "<i>2π(0.50) s</i>"
+    "<span class=\"fl-inline\">0.50\\,\\mathrm s</span>",
+    "<span class=\"fl-inline\">2.00\\,\\mathrm s</span>",
+    "<span class=\"fl-inline\">4\\pi\\,\\mathrm s</span>",
+    "<span class=\"fl-inline\">8\\pi\\,\\mathrm s</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>At exact resonance in an ideal undamped oscillator, the particular-solution envelope grows approximately</p>",
+   "prompt": "<p>A sinusoidal force drives an ideal undamped oscillator at exact resonance from rest at equilibrium. How does the displacement envelope grow?</p>",
    "choices": [
-    "exponentially without a drive.",
-    "as the square of time.",
-    "toward a smaller static value.",
-    "linearly with time."
+    "Exponentially without further driving.",
+    "As the square of time.",
+    "It approaches a smaller static value.",
+    "Linearly with time."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Why does ideal resonant growth not violate energy conservation?</p>",
+   "prompt": "<p>Why does resonant growth from rest under a sinusoidal drive in an ideal undamped oscillator obey energy conservation?</p>",
    "choices": [
     "The oscillator creates energy internally.",
     "The external driver performs positive net work over successive cycles.",
@@ -507,7 +507,7 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Which neglected effect most directly rounds an ideal resonance singularity into a finite steady peak?</p>",
+   "prompt": "<p>Which effect turns the ideal linear resonance singularity into a finite steady response peak when it is weak?</p>",
    "choices": [
     "Damping",
     "The use of angular frequency",

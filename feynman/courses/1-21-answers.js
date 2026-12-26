@@ -362,7 +362,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-37": {
   "answer": "A",
   "page": 13,
-  "why": "<p>As <i>ω→0</i>, inertia becomes negligible and the oscillator follows the instantaneous static balance <i>kx≈ F</i>.</p><p><b>Diagnostic connection:</b> Limiting cases audit formulas without a full recalculation. Low frequency tests stiffness control; high frequency tests inertial control.</p>",
+  "why": "<p>Write the particular solution using <span class=\"fl-inline\">\\omega_0^2=k/m</span>. Separating the static response from the frequency dependence gives</p><span class=\"fl-display\">x_p(t)=\\frac{F_0}{k}\\frac{\\cos\\omega t}{1-(\\omega/\\omega_0)^2}.</span><p>At <span class=\"fl-inline\">\\omega\\ll\\omega_0</span> the denominator approaches one. The spring nearly balances the instantaneous force, so the response amplitude approaches <span class=\"fl-inline\">F_0/k</span>. An undamped free oscillation, if present, must be added separately.</p>",
   "other": {
    "B": "<p>A slowly varying nonzero force produces a finite displacement rather than zero response.</p>",
    "C": "<p>The inertial approximation applies at frequencies far above, not below, the natural frequency.</p>",
@@ -372,7 +372,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-38": {
   "answer": "D",
   "page": 13,
-  "why": "<p>A negative cosine coefficient equals a positive amplitude with an added phase shift of <i>π</i>.</p><p><b>Diagnostic connection:</b> Reporting amplitude magnitude and phase separately is clearer than calling an amplitude negative. Above resonance, displacement opposes the applied force in this ideal particular response.</p>",
+  "why": "<p>Above the natural frequency, <span class=\"fl-inline\">m\\omega^2&gt;k</span>, so the coefficient <span class=\"fl-inline\">C=F_0/(k-m\\omega^2)</span> is negative for positive <span class=\"fl-inline\">F_0</span>. Shift the phase to express this response with positive amplitude.</p><span class=\"fl-display\">C\\cos\\omega t=|C|\\cos(\\omega t+\\pi).</span><p>The particular displacement reaches its most negative value when the applied force reaches its positive maximum. This describes the forced component alone.</p>",
   "other": {
    "A": "<p>Displacement is signed, but the issue is not an impossible negative distance or amplitude magnitude.</p>",
    "B": "<p>The physical mass remains positive; the sign arises from the dynamic denominator.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-39": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Superposing nearby free and driven frequencies produces slow constructive and destructive interference called beats.</p><p><b>Diagnostic connection:</b> The beat envelope is not an independent mysterious oscillation. Its time scale is set by the difference between the two component frequencies.</p>",
+  "why": "<p>Let the free oscillation at <span class=\"fl-inline\">\\omega_0</span> and the forced motion at a nearby <span class=\"fl-inline\">\\omega</span> have equal amplitudes and start in phase. With <span class=\"fl-inline\">\\bar\\omega=(\\omega+\\omega_0)/2</span> and <span class=\"fl-inline\">\\Delta\\omega=\\omega-\\omega_0</span>, the sum becomes</p><span class=\"fl-display\">x(t)=2A\\cos\\!\\left(\\frac{\\Delta\\omega\\,t}{2}\\right)\\cos(\\bar\\omega t).</span><p>The first factor varies slowly and controls the size of the rapid oscillation. Unequal amplitudes also beat, but their cancellation at the minima is incomplete.</p>",
   "other": {
    "A": "<p>A constant offset cannot generate a waxing-and-waning envelope.</p>",
    "C": "<p>A static force shifts equilibrium without creating two close oscillatory frequencies.</p>",
@@ -392,17 +392,17 @@ Feynman.add('1-21', 'answers', {
  "MCQ-40": {
   "answer": "C",
   "page": 14,
-  "why": "<p><i>T<sub>beat</sub>=2π/|Δω|=2π/0.50=4π s</i>.</p><p><b>Diagnostic connection:</b> As component frequencies approach one another, the beat period must grow. That qualitative trend immediately rejects formulas proportional to the difference.</p>",
+  "why": "<p>Consecutive maxima of the beat magnitude occur when the two sinusoids gain a full cycle of relative phase. Therefore</p><span class=\"fl-display\">|\\Delta\\omega|T_{\\rm beat}=2\\pi,</span><span class=\"fl-display\">T_{\\rm beat}=\\frac{2\\pi}{0.50\\,\\mathrm{rad/s}}=4\\pi\\,\\mathrm s.</span><p>The signed envelope changes sign after this time. Its absolute magnitude has already returned to a maximum, so the beat period is about <span class=\"fl-inline\">12.6\\,\\mathrm s</span>.</p>",
   "other": {
    "A": "<p>The angular-frequency difference itself is not a time.</p>",
    "B": "<p>Taking a simple reciprocal omits the <i>2π</i> needed for a full phase cycle.</p>",
-   "D": "<p>Multiplying by the frequency difference has the wrong inverse dependence and wrong units.</p>"
+   "D": "<p>This is the full period of the signed cosine envelope. Its positive and negative extremes both produce maxima of the observed beat magnitude.</p>"
   }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 14,
-  "why": "<p>The resonant particular solution contains <i>tsinω<sub>0</sub>t</i>, giving an envelope proportional to elapsed time.</p><p><b>Diagnostic connection:</b> Since energy scales with amplitude squared, ideal resonant energy grows quadratically with time while the driver continuously supplies work.</p>",
+  "why": "<p>For a resonant force <span class=\"fl-inline\">F_0\\cos\\omega_0 t</span> on a mass initially at rest at equilibrium, try <span class=\"fl-inline\">x=At\\sin\\omega_0t</span>. Substituting gives</p><span class=\"fl-display\">\\ddot x+\\omega_0^2x=2A\\omega_0\\cos\\omega_0t.</span><p>Matching the drive divided by <span class=\"fl-inline\">m</span> gives <span class=\"fl-inline\">A=F_0/(2m\\omega_0)</span>. The displacement is bounded by the straight lines <span class=\"fl-inline\">\\pm At</span> for positive <span class=\"fl-inline\">A</span>. Its envelope grows linearly, while energy sampled at complete cycles grows quadratically.</p>",
   "other": {
    "A": "<p>Exponential growth is not the particular behavior of the ideal additively forced harmonic oscillator at resonance.</p>",
    "B": "<p>The displacement envelope, rather than energy, grows linearly in the ideal resonant solution.</p>",
@@ -412,7 +412,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-42": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Properly phased force and velocity yield positive average power, transferring energy from the driver cycle after cycle.</p><p><b>Diagnostic connection:</b> Always name the system. Oscillator mechanical energy is not conserved under external work, while a larger closed system can conserve total energy.</p>",
+  "why": "<p>Multiply <span class=\"fl-inline\">m\\ddot x+kx=F(t)</span> by <span class=\"fl-inline\">\\dot x</span>. The left side becomes the rate of change of the oscillator's mechanical energy.</p><span class=\"fl-display\">\\frac d{dt}\\left(\\frac12m\\dot x^2+\\frac12kx^2\\right)=F(t)\\dot x.</span><p>For the resonant response from rest, at integer periods <span class=\"fl-inline\">t=nT</span> the displacement vanishes and the speed is <span class=\"fl-inline\">F_0t/(2m)</span>. The energy <span class=\"fl-inline\">F_0^2t^2/(8m)</span> then equals the cumulative work supplied by the driver.</p>",
   "other": {
    "A": "<p>The oscillator does not create energy; its boundary excludes the source that is doing work.</p>",
    "C": "<p>Spring potential energy is nonnegative relative to its equilibrium reference and need not be redefined to explain the transfer.</p>",
@@ -422,7 +422,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Damping removes energy and produces a finite frequency-response peak in the long-time driven state.</p><p><b>Diagnostic connection:</b> Nonlinearity, finite drive duration, and actuator limits also bound real response, but damping is the standard effect that rounds the steady linear resonance curve.</p>",
+  "why": "<p>Include a small viscous force <span class=\"fl-inline\">-b\\dot x</span> with <span class=\"fl-inline\">b&gt;0</span>. The amplitude of the steady response to <span class=\"fl-inline\">F_0\\cos\\omega t</span> becomes</p><span class=\"fl-display\">A(\\omega)=\\frac{F_0}{\\sqrt{(k-m\\omega^2)^2+b^2\\omega^2}}.</span><p>At <span class=\"fl-inline\">\\omega_0=\\sqrt{k/m}</span> this equals <span class=\"fl-inline\">F_0/(b\\omega_0)</span>, which is finite. The peak for weak damping lies slightly below <span class=\"fl-inline\">\\omega_0</span>. Over each steady cycle the driver replaces energy dissipated by the damping force.</p>",
   "other": {
    "B": "<p>Unit choice cannot regularize a physical singularity.</p>",
    "C": "<p>Shifting the coordinate origin changes notation but not resonant dynamics.</p>",
