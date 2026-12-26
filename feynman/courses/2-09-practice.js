@@ -171,72 +171,72 @@ Feynman.add('2-09', 'practice', {
   {
    "id": "MCQ-15",
    "page": 9,
-   "prompt": "<p>Which statement about cosmic rays is best?</p>",
+   "prompt": "<p>A balloon carries a calibrated ionization detector above a region with radioactive soil. Which observation conflicts with a model in which all incident ionizing radiation comes from the ground and is attenuated by the air?</p>",
    "choices": [
-    "Increasing ionization aloft contradicted an exclusively ground-radioactivity source.",
-    "No measurement or boundary condition is needed.",
-    "The quantity is zero under every atmospheric condition.",
-    "It proved all radioactivity lies in clouds."
+    "After an initial fall, the corrected ionization rate rises substantially at high altitude.",
+    "The rate falls just above the surface.",
+    "Two ground stations over different soils report different rates.",
+    "More shielding around the instrument lowers its reading."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-16",
    "page": 9,
-   "prompt": "<p>Which reasoning test best follows from this claim: Increasing ionization aloft contradicted an exclusively ground-radioactivity source.</p>",
+   "prompt": "<p>A team wants to test an additional source of ionization arriving from above against a ground-only attenuation model. Which comparison most directly tests the models?</p>",
    "choices": [
-    "Use the predicted altitude trend as a falsifiable test.",
-    "Replace every local value by the same global average.",
-    "It proved all radioactivity lies in clouds.",
-    "Ignore sign, scale, and instrument disturbance."
+    "Compare predicted and measured altitude profiles with a calibrated detector and controlled response.",
+    "Compare the total raw counts on two flights of different durations.",
+    "Compare the signs of the ions produced at the ground.",
+    "Use the surface field direction as the direction of the incoming radiation."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-17",
    "page": 9,
-   "prompt": "<p>Which statement about aerosols is best?</p>",
+   "prompt": "<p>Small atmospheric ions attach to initially neutral aerosol particles. The resulting charged particles have lower drift mobility. If the number and charge magnitude of the carriers stay fixed, what happens to their conductivity contribution?</p>",
    "choices": [
-    "Aerosol attachment can lower conductivity by replacing mobile small ions with slow carriers.",
-    "More charged particles always means higher conductivity.",
-    "The quantity is zero under every atmospheric condition.",
-    "No measurement or boundary condition is needed."
+    "It decreases because each carrier drifts more slowly at the same field.",
+    "It stays constant because the total charge magnitude is conserved.",
+    "It increases in proportion to particle mass.",
+    "It vanishes because the aerosol was originally neutral."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-18",
    "page": 9,
-   "prompt": "<p>Which reasoning test best follows from this claim: Aerosol attachment can lower conductivity by replacing mobile small ions with slow carriers.</p>",
+   "prompt": "<p>Half of a population of identical singly charged ions attaches to aerosols and retains one tenth of the free-ion mobility. The remaining ions are unchanged. What fraction of the original conductivity of this population remains?</p>",
    "choices": [
-    "Mobility matters as well as number.",
-    "More charged particles always means higher conductivity.",
-    "Replace every local value by the same global average.",
-    "Ignore sign, scale, and instrument disturbance."
+    "<span class=\"fl-inline\">0.55</span>",
+    "<span class=\"fl-inline\">0.10</span>",
+    "<span class=\"fl-inline\">0.50</span>",
+    "<span class=\"fl-inline\">0.95</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-19",
    "page": 10,
-   "prompt": "<p>Which statement about altitude conductivity is best?</p>",
+   "prompt": "<p>In an idealized layer aloft, more small ions survive per cubic metre and each has higher drift mobility than at the surface. Their charge magnitudes stay the same. Which conclusion follows?</p>",
    "choices": [
-    "Field must grow wherever conductivity grows.",
-    "The quantity is zero under every atmospheric condition.",
-    "Higher ionization and mobility generally raise conductivity aloft.",
-    "No measurement or boundary condition is needed."
+    "The conductivity falls because the neutral gas is less dense.",
+    "The conductivity stays fixed if positive and negative charges balance.",
+    "The conductivity rises because the density and mobility factors reinforce one another.",
+    "The conductivity can be inferred from the ion production rate alone."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-20",
    "page": 10,
-   "prompt": "<p>Which reasoning test best follows from this claim: Higher ionization and mobility generally raise conductivity aloft.</p>",
+   "prompt": "<p>A steady vertical current passes through two atmospheric layers of equal cross section with no lateral leakage. The upper conductivity is ten times the lower one. If the lower field magnitude is <span class=\"fl-inline\">120\\,\\mathrm{V/m}</span>, what is the upper field magnitude?</p>",
    "choices": [
-    "Field must grow wherever conductivity grows.",
-    "Replace every local value by the same global average.",
-    "Same current then requires a weaker field.",
-    "Ignore sign, scale, and instrument disturbance."
+    "<span class=\"fl-inline\">1200\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">120\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">12\\,\\mathrm{V/m}</span>",
+    "<span class=\"fl-inline\">1.2\\,\\mathrm{V/m}</span>"
    ],
    "section": "2"
   },

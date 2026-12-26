@@ -144,9 +144,9 @@ Feynman.add('2-09', 'answers', {
   "page": 12,
   "why": "<p>A source confined to the ground predicts less ionizing radiation as a detector climbs away through absorbing air. An increase high in the atmosphere contradicts that exclusive ground-source picture and indicates a substantial contribution arriving from above.</p>",
   "other": {
-   "B": "<p>The comparison relies on measurements at different heights and a prediction about attenuation.</p>",
-   "C": "<p>A detector recording ionization aloft directly contradicts a universal zero ionization rate.</p>",
-   "D": "<p>A failure of a ground-only explanation does not locate all radioactive sources in clouds. Multiple sources can contribute.</p>"
+   "B": "<p>Attenuation of radiation from below naturally gives a decrease with increasing height near the ground.</p>",
+   "C": "<p>Spatial variation of soil radioactivity is compatible with sources confined to the ground.</p>",
+   "D": "<p>Extra shielding can attenuate a ground contribution too. This observation does not establish where the radiation originated.</p>"
   }
  },
  "MCQ-16": {
@@ -154,9 +154,9 @@ Feynman.add('2-09', 'answers', {
   "page": 12,
   "why": "<p>Make a prediction before looking at the altitude profile. The ground-only model predicts attenuation aloft. Comparing readings from comparable calibrated instruments at different heights tests that prediction, even without first identifying the additional source.</p>",
   "other": {
-   "B": "<p>Replacing measurements at individual heights by one average would remove the trend that tests the model.</p>",
-   "C": "<p>A failure of a ground-only explanation does not locate all radioactive sources in clouds. Multiple sources can contribute.</p>",
-   "D": "<p>A changing detector response with pressure or temperature could imitate an altitude trend, so calibration matters.</p>"
+   "B": "<p>A longer flight can record more events at exactly the same rate. The totals also discard the height dependence.</p>",
+   "C": "<p>Ionization creates carriers of both signs whether the incoming radiation originates above or below.</p>",
+   "D": "<p>The field governs ion drift after production. It does not reconstruct the direction of the radiation that produced the ions.</p>"
   }
  },
  "MCQ-17": {
@@ -164,19 +164,19 @@ Feynman.add('2-09', 'answers', {
   "page": 13,
   "why": "<p>When a small ion attaches to an aerosol, the charge can remain available while its drift mobility falls. The larger charged particle moves more slowly for the same weak field, reducing its current contribution.</p>",
   "other": {
-   "B": "<p>Adding slowly moving carriers while removing fast small ions can lower the total conductivity.</p>",
-   "C": "<p>Attachment can reduce mobility without bringing every charge carrier to rest.</p>",
-   "D": "<p>A conductivity estimate requires knowledge of the carrier mixture or a current measurement at a known field.</p>"
+   "B": "<p>Charge conservation fixes the available charge. Mobility still determines how fast that charge is transported.</p>",
+   "C": "<p>Drift conductivity is weighted by mobility. Adding mass without adding charge does not supply an extra current term.</p>",
+   "D": "<p>After attachment the aerosol carries the ion's charge. Its slower motion still produces current.</p>"
   }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Compare <span class=\"fl-inline\">n|q|\\mu</span> before and after attachment. If the same total charge density is carried by particles with one tenth of the original mobility, their conductivity contribution falls by a factor of ten. A count of charged particles alone misses this change.</p>",
+  "why": "<p>Let the original density be <span class=\"fl-inline\">n</span> and mobility <span class=\"fl-inline\">\\mu</span>. Add the two carrier contributions and divide by the original <span class=\"fl-inline\">ne\\mu</span>.</p><span class=\"fl-display\">\\frac{\\kappa'}{\\kappa}=\\frac12+\\frac12\\frac{\\mu/10}{\\mu}</span><span class=\"fl-display\">=0.50+0.05=0.55.</span><p>The lost fraction is <span class=\"fl-inline\">0.45</span>, even though every charge is still present.</p>",
   "other": {
-   "B": "<p>Adding slowly moving carriers while removing fast small ions can lower the total conductivity.</p>",
-   "C": "<p>Aerosol loading can change locally. A global concentration cannot give the conductivity in a polluted or unusually clean air sample.</p>",
-   "D": "<p>The size and mobility of the collected particles affect the current recorded by a probe.</p>"
+   "B": "<p>A tenth would remain if every carrier were slowed by this factor. Half still have their initial mobility.</p>",
+   "C": "<p>This ignores the slow carriers. They contribute a further <span class=\"fl-inline\">0.05</span> of the initial conductivity.</p>",
+   "D": "<p>The attached half loses nine tenths of its contribution. A tenth of that half is what it retains.</p>"
   }
  },
  "MCQ-19": {
@@ -184,19 +184,19 @@ Feynman.add('2-09', 'answers', {
   "page": 14,
   "why": "<p>Higher ion production supplies more charge carriers, and reduced gas density often lets each carrier drift faster for a given field. Both effects can increase <span class=\"fl-inline\">\\kappa=\\sum_s n_s|q_s|\\mu_s</span> with altitude, subject to losses such as recombination.</p>",
   "other": {
-   "A": "<p>A greater conductivity raises the current at fixed field. At fixed current the field instead decreases.</p>",
-   "B": "<p>A nonzero steady current with finite conductivity requires a nonzero field.</p>",
-   "D": "<p>A height profile requires measurements or a model of ion production, losses and drift at each altitude.</p>"
+   "A": "<p>Neutral gas density affects collision rates, but the given carrier densities and mobilities both raise the conductivity.</p>",
+   "B": "<p>A neutral gas can conduct. Oppositely charged ions drifting oppositely contribute current in the same direction.</p>",
+   "D": "<p>Losses through attachment and recombination help set the number of surviving carriers. Their drift mobilities also enter.</p>"
   }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 14,
-  "why": "<p>In a steady vertical current through a column of fixed area with no lateral leakage, the current density stays fixed. Rearranging <span class=\"fl-inline\">J=\\kappa E</span> gives <span class=\"fl-inline\">E=J/\\kappa</span>. A tenfold increase in conductivity would then reduce the required field tenfold.</p>",
+  "why": "<p>The same current crosses the same area in each layer. Use <span class=\"fl-inline\">J=\\kappa E</span> with the two conductivities.</p><span class=\"fl-display\">\\kappa_{\\rm low} E_{\\rm low}=\\kappa_{\\rm high} E_{\\rm high}.</span><p>The upper field is <span class=\"fl-inline\">E_{\\rm low}/10=12\\,\\mathrm{V/m}</span>. Multiplying it by the upper conductivity reproduces the specified current density.</p>",
   "other": {
-   "A": "<p>A greater conductivity raises the current at fixed field. At fixed current the field instead decreases.</p>",
-   "B": "<p>A constant mean conductivity discards precisely the change with altitude that explains the changing field.</p>",
-   "D": "<p>The conclusion depends on the controlled quantity. Holding the field fixed describes a different experiment from holding the current fixed.</p>"
+   "A": "<p>This multiplies by the conductivity ratio. At a fixed current density a larger conductivity needs a smaller driving field.</p>",
+   "B": "<p>Current continuity fixes the same current density in the two layers. The electric field depends on each layer's conductivity.</p>",
+   "D": "<p>The relation between current and field is linear. Dividing twice by the conductivity ratio would give one tenth of the required current.</p>"
   }
  },
  "MCQ-21": {
