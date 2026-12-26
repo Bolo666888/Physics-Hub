@@ -399,84 +399,84 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-34",
    "page": 10,
-   "prompt": "<p>If total external torque about a fixed inertial axis is zero, then total angular momentum about that axis is</p>",
+   "prompt": "<p>A system has zero total external torque about a fixed inertial axis throughout a time interval. What follows for its angular momentum component about that axis?</p>",
    "choices": [
-    "zero.",
-    "decreasing.",
-    "constant.",
-    "equal to kinetic energy."
+    "It must be zero.",
+    "It must decrease if the system's moment of inertia increases.",
+    "It retains its initial value.",
+    "It has the same numerical value as the rotational kinetic energy."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-35",
    "page": 10,
-   "prompt": "<p>Angular impulse equals</p>",
+   "prompt": "<p>Which integral gives the signed angular impulse about a fixed axis over an interval?</p>",
    "choices": [
-    "<i>∫ Ldt</i>.",
-    "<i>∫ω dt</i>.",
-    "<i>∫ I dθ</i>.",
-    "<i>∫τ<sub>ext</sub>dt=Δ L</i>."
+    "<span class=\"fl-inline\">\\int L\\,dt</span>",
+    "<span class=\"fl-inline\">\\int\\omega\\,dt</span>",
+    "<span class=\"fl-inline\">\\int\\tau_{\\rm ext}\\,d\\theta</span>",
+    "<span class=\"fl-inline\">\\int\\tau_{\\rm ext}\\,dt=\\Delta L</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>Why do internal central-force torques cancel for a many-particle system?</p>",
+   "prompt": "<p>Equal and opposite internal forces act along the line joining two particles. Why do their torques about a common origin cancel?</p>",
    "choices": [
-    "Equal-opposite forces share one line, giving equal-opposite moments.",
-    "Each particle has zero angular momentum.",
-    "Internal forces are perpendicular to separations.",
-    "The center of mass is always the origin."
+    "The pair's shared line of action makes their signed moments equal and opposite.",
+    "Each particle has zero angular momentum about the origin.",
+    "The forces point perpendicular to the separation vector.",
+    "The origin has to be the center of mass."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-37",
    "page": 11,
-   "prompt": "<p>A spinning skater reduces the moment of inertia about the rotation axis while external torque is negligible. The angular speed</p>",
+   "prompt": "<p>A spinning skater starts and finishes in rigid poses about the same vertical axis. The final moment of inertia is smaller. With negligible external angular impulse about that axis, how does the final spin speed compare?</p>",
    "choices": [
-    "decreases in the same ratio.",
-    "remains fixed.",
-    "increases so <i>Iω</i> remains constant.",
-    "becomes zero."
+    "It decreases in the same ratio as the inertia.",
+    "It stays fixed.",
+    "It increases so that <span class=\"fl-inline\">I\\omega</span> remains constant.",
+    "It increases by the square root of the inertia ratio <span class=\"fl-inline\">I_1/I_2</span>."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>At fixed angular momentum, rotational kinetic energy is</p>",
+   "prompt": "<p>A rotor turns about a fixed axis with nonzero angular momentum <span class=\"fl-inline\">L</span> along it. How does its rotational kinetic energy depend on <span class=\"fl-inline\">I</span> when <span class=\"fl-inline\">L</span> is held fixed?</p>",
    "choices": [
-    "<i>LI/2</i>.",
-    "<i>L<sup>2</sup>/(2I)</i>.",
-    "<i>2I/L<sup>2</sup></i>.",
-    "independent of <i>I</i>."
+    "<span class=\"fl-inline\">L^2/I</span>",
+    "<span class=\"fl-inline\">L^2/(2I)</span>",
+    "<span class=\"fl-inline\">2I/L^2</span>",
+    "The energy is independent of <span class=\"fl-inline\">I</span>."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>When a skater pulls inward and spins faster, the increased rotational kinetic energy comes from</p>",
+   "prompt": "<p>A skater pulls both arms inward while spinning on level ice. External torque and the change in gravitational potential energy are negligible. Where does the increase in rotational kinetic energy come from?</p>",
    "choices": [
-    "creation of angular momentum.",
-    "gravity in every case.",
-    "a violation of energy conservation.",
-    "internal work, such as chemical energy converted by muscles."
+    "The pull adds angular momentum to the whole skater.",
+    "Gravity does positive net work.",
+    "The ice supplies work through a stationary point of contact.",
+    "Internal energy is converted into rotational energy through muscular work."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>In a perfectly inelastic capture on a low-friction turntable, which quantity is generally conserved during the brief impact?</p>",
+   "prompt": "<p>A lump of putty has zero initial angular momentum about a turntable's vertical bearing axis and sticks to its spinning rim. External angular impulse about that axis is negligible. Which quantity has the same value just before and after capture?</p>",
    "choices": [
-    "Total angular momentum about the bearing axis",
-    "Rotational kinetic energy",
-    "Angular speed of each object",
-    "Moment of inertia"
+    "Total angular momentum of the putty and turntable about the bearing axis.",
+    "Total kinetic energy of the putty and turntable.",
+    "The angular velocity of the turntable.",
+    "The angular momentum of the turntable alone."
    ],
    "section": "4"
   },

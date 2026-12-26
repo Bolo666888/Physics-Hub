@@ -332,31 +332,31 @@ Feynman.add('1-18', 'answers', {
  "MCQ-34": {
   "answer": "C",
   "page": 11,
-  "why": "<p>From <i>dL/dt=0</i>, angular momentum is constant throughout the interval.</p><p><b>Reasoning checkpoint:</b> A conservation law states constancy, not necessarily zero.</p>",
+  "why": "<p>Integrate the torque law from the start of the interval to any later time within it.</p><span class=\"fl-display\">L_z(t)-L_z(t_0)=\\int_{t_0}^t\\tau_{\\rm ext,z}\\,dt'=0</span><p>The initial value is carried through the interval. Torques perpendicular to this axis can still change other angular momentum components.</p>",
   "other": {
-   "A": "<p>Zero torque fixes the time derivative, not the value; <i>L</i> may be nonzero.</p>",
-   "B": "<p>Decrease would require a negative external torque in the chosen sign convention.</p>",
-   "D": "<p>Angular momentum and energy have different units and are not equal.</p>"
+   "A": "<p>A flywheel already spinning in an ideal bearing can retain nonzero angular momentum without an applied torque.</p>",
+   "B": "<p>A skater can increase inertia and slow down while the product <span class=\"fl-inline\">I\\omega</span> stays fixed.</p>",
+   "D": "<p>The energy of a rotor involves an extra factor of angular speed, <span class=\"fl-inline\">K=L\\omega/2</span>, and has different units.</p>"
   }
  },
  "MCQ-35": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Integrating <i>dL/dt=τ<sub>ext</sub></i> gives <i>Δ L=∫τ<sub>ext</sub>dt</i>.</p><p><b>Reasoning checkpoint:</b> Area under a torque-time graph is a signed angular-momentum change.</p>",
+  "why": "<p>The instantaneous rate of change of angular momentum is the external torque. Accumulate the signed areas on a torque-time graph.</p><span class=\"fl-display\">\\Delta L=\\int_{t_i}^{t_f}\\tau_{\\rm ext}(t)\\,dt</span><p>For <span class=\"fl-inline\">+4\\,\\mathrm{N\\,m}</span> over <span class=\"fl-inline\">2\\,\\mathrm s</span> and <span class=\"fl-inline\">-3\\,\\mathrm{N\\,m}</span> over <span class=\"fl-inline\">1\\,\\mathrm s</span>, the result is <span class=\"fl-inline\">(8-3)\\,\\mathrm{N\\,m\\,s}=5\\,\\mathrm{kg\\,m^2/s}</span>.</p>",
   "other": {
-   "A": "<p>Integrating angular momentum over time does not produce angular impulse.</p>",
-   "B": "<p>Integrating angular velocity gives angular displacement.</p>",
-   "C": "<p>This is not the time integral of the rotational driving quantity.</p>"
+   "A": "<p>A freely spinning rotor has nonzero <span class=\"fl-inline\">L</span> and zero angular impulse. Integrating that <span class=\"fl-inline\">L</span> would give a nonzero result.</p>",
+   "B": "<p>This area on a spin-rate graph is angular displacement, measured in radians.</p>",
+   "C": "<p>Integrating torque over angle gives work. A brake can exert appreciable angular impulse during a small angular displacement.</p>"
   }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 11,
-  "why": "<p>A central action-reaction pair lies on one common line, so its two moments about any origin cancel.</p><p><b>Reasoning checkpoint:</b> Equal-opposite force alone ensures force cancellation; collinearity additionally ensures torque cancellation.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\mathbf F</span> act on particle 1 and <span class=\"fl-inline\">-\\mathbf F</span> on particle 2. Combine their moments before using the direction of the force.</p><span class=\"fl-display\">\\boldsymbol\\tau_{\\rm pair}=(\\mathbf r_1-\\mathbf r_2)\\times\\mathbf F</span><p>The separation is parallel to the force line, so this product vanishes. Equal and opposite forces on distinct parallel lines would cancel in the force sum while leaving a moment.</p>",
   "other": {
-   "B": "<p>Individual particles can carry substantial angular momentum.</p>",
-   "C": "<p>Internal central forces are parallel to separation, not perpendicular.</p>",
-   "D": "<p>Cancellation holds about any fixed origin, not only the center of mass.</p>"
+   "B": "<p>Two orbiting masses can each carry angular momentum about their common center. Their mutual torques still sum to zero.</p>",
+   "C": "<p>Opposite forces perpendicular to the separation would form a couple and produce a nonzero total moment.</p>",
+   "D": "<p>The torque sum depends on the difference between the two positions. A common shift of origin cancels from that difference.</p>"
   }
  },
  "MCQ-37": {
@@ -364,9 +364,9 @@ Feynman.add('1-18', 'answers', {
   "page": 12,
   "why": "<p>The skater starts with nonzero angular momentum. Negligible external angular impulse keeps it constant during the change of shape.</p><span class=\"fl-display\">I_1\\omega_1=I_2\\omega_2</span><span class=\"fl-display\">\\frac{\\omega_2}{\\omega_1}=\\frac{I_1}{I_2}.</span><p>Halving the inertia, for instance, doubles the final angular speed.</p>",
   "other": {
-   "A": "<p>If both <span class=\"fl-inline\">I</span> and <span class=\"fl-inline\">\\omega</span> halved, their product would fall to one quarter of its original value.</p>",
-   "B": "<p>Fixed angular speed with smaller <i>I</i> would reduce angular momentum.</p>",
-   "D": "<p>Zero speed would make final angular momentum zero despite a nonzero initial value.</p>"
+   "A": "<p>Decreasing both factors in <span class=\"fl-inline\">I\\omega</span> would remove angular momentum. That requires an external angular impulse.</p>",
+   "B": "<p>With constant angular speed a smaller inertia would reduce <span class=\"fl-inline\">L</span> in direct proportion.</p>",
+   "D": "<p>That scaling would keep <span class=\"fl-inline\">\\tfrac12 I\\omega^2</span> constant. The skater's muscles can transfer energy to the rotation.</p>"
   }
  },
  "MCQ-38": {
@@ -374,29 +374,29 @@ Feynman.add('1-18', 'answers', {
   "page": 12,
   "why": "<p>Express the angular speed of a fixed-axis rotor in terms of its angular momentum, <span class=\"fl-inline\">\\omega=L/I</span>. Substitution gives</p><span class=\"fl-display\">K=\\tfrac12 I\\left(\\frac{L}{I}\\right)^2=\\frac{L^2}{2I}.</span><p>At fixed nonzero <span class=\"fl-inline\">L</span>, reducing <span class=\"fl-inline\">I</span> increases <span class=\"fl-inline\">K</span>. For a skater, muscles do work during the inward pull.</p>",
   "other": {
-   "A": "<p>This product has incorrect dependence and does not follow from rotational energy.</p>",
-   "C": "<p>This is essentially the reciprocal of energy and has wrong dimensions.</p>",
-   "D": "<p>At fixed <i>L</i>, changing inertia changes the energy inversely.</p>"
+   "A": "<p>This equals <span class=\"fl-inline\">I\\omega^2</span>. The energy sum over the moving mass elements contains the factor <span class=\"fl-inline\">1/2</span>.</p>",
+   "C": "<p>This expression has units of inverse energy and increases with <span class=\"fl-inline\">I</span> for fixed <span class=\"fl-inline\">L</span>.</p>",
+   "D": "<p>Halving the inertia doubles the angular speed at fixed <span class=\"fl-inline\">L</span>. The product <span class=\"fl-inline\">L\\omega/2</span> therefore doubles.</p>"
   }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Muscles do work against the outward dynamical tendency, converting biochemical energy into rotational kinetic energy.</p><p><b>Reasoning checkpoint:</b> Test each conservation law independently and include internal energy in the system ledger.</p>",
+  "why": "<p>Compare the initial and final rigid poses at the same angular momentum. With <span class=\"fl-inline\">I_2&lt;I_1</span> the change in rotational energy is positive.</p><span class=\"fl-display\">\\Delta K=\\frac{L^2}{2}\\left(\\frac1{I_2}-\\frac1{I_1}\\right)&gt;0</span><p>The muscular pull does work while the arms move inward. Chemical energy decreases, with some also going to heat. The rotational energy alone is free to change.</p>",
   "other": {
-   "A": "<p>External torque is negligible, so total angular momentum is redistributed rather than created.</p>",
-   "B": "<p>The effect also occurs in microgravity; gravity need not supply the energy.</p>",
-   "C": "<p>Total energy remains conserved when internal chemical-energy decrease is included.</p>"
+   "A": "<p>Internal forces redistribute angular momentum among body parts. The skater's total angular momentum about the vertical stays fixed.</p>",
+   "B": "<p>The problem fixes the gravitational potential energy. Gravity therefore supplies no net energy over the pull.</p>",
+   "C": "<p>A stationary contact point has zero velocity and the contact force supplies no power there.</p>"
   }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 12,
-  "why": "<p>About the bearing axis, negligible external angular impulse makes total angular momentum conserved during impact.</p><p><b>Reasoning checkpoint:</b> Inelastic describes energy conversion, not failure of momentum conservation.</p>",
+  "why": "<p>Take the putty and turntable together. Let <span class=\"fl-inline\">I</span> be the turntable's inertia and <span class=\"fl-inline\">m</span> the mass of the small lump at radius <span class=\"fl-inline\">r</span>. The axial angular impulse from outside is negligible.</p><span class=\"fl-display\">I\\omega_i=(I+mr^2)\\omega_f</span><span class=\"fl-display\">\\frac{\\omega_f}{\\omega_i}=\\frac{I}{I+mr^2}</span><p>The same fraction of the original turntable rotational energy remains as rotation of the joined system. The missing rotational energy went into the inelastic capture.</p>",
   "other": {
-   "B": "<p>Sticking is inelastic and normally converts some mechanical energy to heat, sound, and deformation.</p>",
-   "C": "<p>The objects change angular speeds as they reach a common final rotation.</p>",
-   "D": "<p>The captured object's radius changes the system moment of inertia.</p>"
+   "B": "<p>The putty and rim have different tangential velocities before contact. Sticking removes their relative motion and converts part of the kinetic energy into deformation and heat.</p>",
+   "C": "<p>The putty acquires angular momentum on the rim. With zero initial axial angular momentum it must draw this from the spinning turntable, slowing it.</p>",
+   "D": "<p>Contact exerts an angular impulse on the putty and an equal opposite one on the turntable. These cancel only for the combined system.</p>"
   }
  },
  "MCQ-41": {
