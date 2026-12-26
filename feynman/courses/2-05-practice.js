@@ -159,7 +159,7 @@ Feynman.add('2-05', 'practice', {
   {
    "id": "MCQ-14",
    "page": 6,
-   "prompt": "<p>Compare the field just outside a conductor with the field on one side of an isolated infinite nonconducting sheet. Both have the same positive local surface charge density, with vacuum outside. What is the ratio of the conductor field to the sheet field?</p>",
+   "prompt": "<p>Compare the normal field just outside a smooth conductor in electrostatic equilibrium with the field on one side of an isolated infinite, uniformly charged nonconducting sheet. Both have the same positive surface charge density at the points compared, with vacuum outside. What is the ratio of the conductor field to the sheet field?</p>",
    "choices": [
     "<span class=\"fl-inline\">1/2</span>",
     "<span class=\"fl-inline\">2</span>",

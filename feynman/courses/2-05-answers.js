@@ -82,42 +82,82 @@ Feynman.add('2-05', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 8,
-  "why": "<p>A persistent macroscopic field in the conducting material would drive mobile charges. During relaxation the charges redistribute until their induced field cancels the interior field. The potential is then constant throughout each connected piece, even when the exterior field is large.</p>"
+  "why": "<p>A persistent macroscopic field in the conducting material would drive mobile charges. During relaxation the charges redistribute until their induced field cancels the interior field. The potential is then constant throughout each connected piece, even when the exterior field is large.</p>",
+  "other": {
+   "A": "<p>Even a spatially uniform nonzero field would exert a force on mobile charges and cause redistribution.</p>",
+   "B": "<p>The expression <span class=\"fl-inline\">\\sigma/(2\\epsilon_0)</span> describes the normal field of a uniform isolated charge sheet. A tangential field in the metal would drive current.</p>",
+   "C": "<p>Local fields near individual particles are distinct from the macroscopic field averaged over many atoms.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Integrate through the connected metal from one point to the other. The electrostatic field in the bulk is zero along the entire path.</p><span class=\"fl-display\">\\phi_B-\\phi_A=-\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell=0.</span><p>The conductor can still carry surface charge and have a nonzero potential relative to infinity.</p>"
+  "why": "<p>Integrate through the connected metal from one point to the other. The electrostatic field in the bulk is zero along the entire path.</p><span class=\"fl-display\">\\phi_B-\\phi_A=-\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell=0.</span><p>The conductor can still carry surface charge and have a nonzero potential relative to infinity.</p>",
+  "other": {
+   "A": "<p>This uses the initially applied field as the final field inside the metal. The redistributed surface charge cancels that field in the bulk.</p>",
+   "C": "<p>The negative sign is appropriate for a step along a positive field, but the final total field along the interior path is zero.</p>",
+   "D": "<p>The response of an ideal conductor cancels the entire static interior field, with no residual factor of one half.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "D",
   "page": 9,
-  "why": "<p>Connect any two points through the metal. Along that path <span class=\"fl-inline\">\\mathbf E=0</span>, so the integral giving their potential difference vanishes. An isolated charged conductor can have a nonzero common potential. Grounding fixes the potential relative to the ground reference.</p>"
+  "why": "<p>Connect any two points through the metal. Along that path <span class=\"fl-inline\">\\mathbf E=0</span>, so the integral giving their potential difference vanishes. An isolated charged conductor can have a nonzero common potential. Grounding fixes the potential relative to the ground reference.</p>",
+  "other": {
+   "A": "<p>A linear drop would require a nonzero bulk electric field and would move the free charges.</p>",
+   "B": "<p>An isolated charged sphere can have surface potential <span class=\"fl-inline\">kQ/R</span> when the value at infinity is zero. Equilibrium fixes constancy through the metal.</p>",
+   "C": "<p>The question concerns the macroscopic potential. Atomic-scale variations do not imply alternating macroscopic voltages within a connected conductor.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Write a proposed depth dependence as <span class=\"fl-inline\">\\phi(z)=\\phi_0+bz</span>. A nonzero slope gives <span class=\"fl-inline\">E_z=-b</span>, which would drive mobile charge. The only allowed slope in the conducting bulk at electrostatic equilibrium is zero. This restriction leaves the constant <span class=\"fl-inline\">\\phi_0</span> free until a reference and boundary conditions are supplied.</p>"
+  "why": "<p>Write a proposed depth dependence as <span class=\"fl-inline\">\\phi(z)=\\phi_0+bz</span>. A nonzero slope gives <span class=\"fl-inline\">E_z=-b</span>, which would drive mobile charge. The only allowed slope in the conducting bulk at electrostatic equilibrium is zero. This restriction leaves the constant <span class=\"fl-inline\">\\phi_0</span> free until a reference and boundary conditions are supplied.</p>",
+  "other": {
+   "A": "<p>Setting the intercept to zero still allows <span class=\"fl-inline\">E_z=-b</span> to drive charges. The slope must vanish independently of the zero reference.</p>",
+   "C": "<p>Positive charge can raise the common potential of an isolated conductor. It does not create a potential slope inside the bulk.</p>",
+   "D": "<p>Grounding sets a reference value throughout the connected metal, leaving the internal slope zero.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 10,
-  "why": "<p>A thin Gaussian pillbox straddling the conductor surface gives <span class=\"fl-inline\">E_{\\rm out,n}-E_{\\rm in,n}=\\sigma/\\epsilon_0</span>. The inner face is in metal where the field vanishes. The entire jump therefore appears in the outer normal component.</p>"
+  "why": "<p>A thin Gaussian pillbox straddling the conductor surface gives <span class=\"fl-inline\">E_{\\rm out,n}-E_{\\rm in,n}=\\sigma/\\epsilon_0</span>. The inner face is in metal where the field vanishes. The entire jump therefore appears in the outer normal component.</p>",
+  "other": {
+   "A": "<p>For an isolated symmetric sheet two faces of a pillbox share the flux equally. For a conductor the interior face has zero field.</p>",
+   "B": "<p>The interior normal component vanishes, but the surface charge produces a jump across the interface.</p>",
+   "D": "<p>The pillbox obeys <span class=\"fl-inline\">E_n A=\\sigma A/\\epsilon_0</span>. Multiplying by <span class=\"fl-inline\">\\epsilon_0</span> would give the wrong field units.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "B",
   "page": 10,
-  "why": "<p>Both pillboxes enclose <span class=\"fl-inline\">\\sigma A</span>. For a free uniform sheet in otherwise empty space, reflection symmetry splits the flux equally between the two faces. For the metal the inner face contributes zero, so the outer field is twice the single-sheet value.</p>"
+  "why": "<p>Both pillboxes enclose <span class=\"fl-inline\">\\sigma A</span>. For a free uniform sheet in otherwise empty space, reflection symmetry splits the flux equally between the two faces. For the metal the inner face contributes zero, so the outer field is twice the single-sheet value.</p>",
+  "other": {
+   "A": "<p>This is the inverse ratio. The free sheet divides the flux between two sides, leaving a smaller field on either one.</p>",
+   "C": "<p>The jumps in normal field agree, but the field on the other side is zero only for the conductor.</p>",
+   "D": "<p>Replacing two identical flux-carrying faces by one doubles the field. A factor of four would apply to the ratio of the squared fields.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "A",
   "page": 11,
-  "why": "<p>Run a rectangular loop along the surface with one long edge in the metal and the other just outside. Let its short edges shrink to zero. Zero circulation forces the tangential fields on the two long edges to agree. The interior edge has zero field, so the exterior tangent component vanishes too.</p>"
+  "why": "<p>Run a rectangular loop along the surface with one long edge in the metal and the other just outside. Let its short edges shrink to zero. Zero circulation forces the tangential fields on the two long edges to agree. The interior edge has zero field, so the exterior tangent component vanishes too.</p>",
+  "other": {
+   "B": "<p>The pillbox version of Gauss's law relates normal components. A tangential component does not cross either broad face.</p>",
+   "C": "<p>The half-field rule relies on two-side symmetry of an isolated sheet. It gives no condition on a field directed along a conductor.</p>",
+   "D": "<p>The surface is equipotential. A voltage change along it would cause mobile charges to move until equilibrium was restored.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "B",
   "page": 12,
-  "why": "<p>A pillbox measures the normal jump through its two faces. To test a tangent component, integrate along a narrow rectangle with long sides parallel to the surface. The electrostatic circulation vanishes, so there is no tangential jump. Together the two arguments determine the field just outside a smooth conductor.</p>"
+  "why": "<p>A pillbox measures the normal jump through its two faces. To test a tangent component, integrate along a narrow rectangle with long sides parallel to the surface. The electrostatic circulation vanishes, so there is no tangential jump. Together the two arguments determine the field just outside a smooth conductor.</p>",
+  "other": {
+   "A": "<p>The pillbox compares normal projections on the two broad faces. Its shrinking side area eliminates the terms needed to test a tangential field.</p>",
+   "C": "<p>The sphere tests the total enclosed charge. It cannot resolve a local tangential component at the metal surface.</p>",
+   "D": "<p>A normal step samples the normal projection alone. To compare tangential fields one needs directed steps parallel to the surface on both sides.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "A",
