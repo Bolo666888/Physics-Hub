@@ -314,9 +314,13 @@ for (const [index, chapters] of [52, 42, 21].entries()) {
         // without any indication of which principle the calculation uses.
         assert.doesNotMatch(solution.why, /<p>(?:<b>)?\([a-d]\)(?:<\/b>)?<\/p>\s*<span class="fl-display">/,
           id + ' missing explanation before the calculation');
-        if (solution.why.includes('<b>(b)</b>')) {
-          assert(solution.why.includes('<b>(a)</b>'), id + ' missing first solution label');
-        }
+        // Some early questions have three or five parts, or no lettered
+        // parts at all. Match the prompt instead of assuming four parts.
+        const parts = [...prompt.matchAll(/<p>(?:<b>)?\(([a-z])\)/g)].map(m => m[1]);
+        const solved = [...solution.why.matchAll(/<p><b>\(([a-z])\)<\/b>/g)].map(m => m[1]);
+        assert.deepEqual(solved, parts, id + ' solution parts do not match the prompt');
+        assert.doesNotMatch(solution.why, /^<p><b>Model (?:answer|response)<\/b><\/p>/,
+          id + ' duplicate solution heading');
         if (q.id === 'Extension') extensions++;
         else frq++;
       }
