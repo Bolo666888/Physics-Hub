@@ -422,11 +422,11 @@ Feynman.add('1-15', 'answers', {
  "MCQ-43": {
   "answer": "A",
   "page": 14,
-  "why": "<p><i>(m s<sup>−1</sup>)(m)/(m<sup>2</sup> s<sup>−2</sup>)=s</i>.</p><p><b>Diagnostic note.</b> Dimensional analysis catches missing factors of <i>c</i>, one of the most common errors in Lorentz transformations.</p>",
+  "why": "<p>For the subtraction in <span class=\"fl-inline\">t'=\\gamma(t-vx/c^2)</span> to be meaningful, both terms in parentheses must be times. Write the second term as a product of a speed ratio and a light-travel time.</p><span class=\"fl-display\">\\frac{vx}{c^2}=\\frac vc\\frac xc.</span><p>For example, <span class=\"fl-inline\">v=0.60c</span> and <span class=\"fl-inline\">x=3.0</span> light-seconds give a time correction of <span class=\"fl-inline\">1.8\\,\\mathrm s</span> before multiplication by <span class=\"fl-inline\">\\gamma</span>.</p>",
   "other": {
-   "B": "<p>Dividing by <i>c<sup>2</sup></i> removes two powers of speed.</p>",
-   "C": "<p>The term is not dimensionless because it must be subtracted from <i>t</i>.</p>",
-   "D": "<p>It does not have length units.</p>"
+   "B": "<p>The numerator <span class=\"fl-inline\">vx</span> has units of area per time. Dividing by a squared speed leaves a time.</p>",
+   "C": "<p>Only <span class=\"fl-inline\">v/c</span> is dimensionless. The remaining factor <span class=\"fl-inline\">x/c</span> measures a light-travel time.</p>",
+   "D": "<p>A single factor of <span class=\"fl-inline\">c</span> in the denominator would leave a length. The second converts that length to time.</p>"
   }
  },
  "MCQ-44": {
@@ -434,17 +434,17 @@ Feynman.add('1-15', 'answers', {
   "page": 14,
   "why": "<p>For stationary endpoints the Einstein convention assigns equal travel times on the two legs. Put the reflection event midway between the local emission and reception readings.</p><span class=\"fl-display\">t_r-t_1=t_2-t_r</span><span class=\"fl-display\">t_r=\\frac{t_1+t_2}{2}.</span><p>The difference <span class=\"fl-inline\">t_2-t_1</span> gives the whole round-trip duration.</p>",
   "other": {
-   "B": "<p><i>t<sub>2</sub>-t<sub>1</sub></i> is the total round-trip duration.</p>",
-   "C": "<p>This asymmetric combination has no midpoint interpretation.</p>",
-   "D": "<p>Multiplying times produces squared-time units.</p>"
+   "B": "<p>This gives the full round-trip duration. Add half of it to the emission reading to locate the reflection event.</p>",
+   "C": "<p>For <span class=\"fl-inline\">t_2&gt;t_1</span> this expression puts the reflection before the light was emitted.</p>",
+   "D": "<p>The product has dimensions of time squared and cannot be a clock reading.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 14,
-  "why": "<p>A camera receives photons emitted at different source times, whereas coordinate length uses simultaneous endpoints in one frame.</p><p><b>Diagnostic note.</b> Distinguish an optical image, corrected radar reconstruction, and simultaneous coordinate measurement before invoking contraction.</p>",
+  "why": "<p>Label the distances from the camera to the two emission points by <span class=\"fl-inline\">d_1</span> and <span class=\"fl-inline\">d_2</span> in the camera frame. Light received in one short exposure at time <span class=\"fl-inline\">t</span> left the endpoints at</p><span class=\"fl-display\">t_1=t-d_1/c,\\qquad t_2=t-d_2/c.</span><p>When the distances differ, the endpoint positions in the image belong to different times. Measuring coordinate length requires reconstructing both positions at a single time in that frame.</p>",
   "other": {
-   "A": "<p>Cameras routinely detect moving objects.</p>",
+   "A": "<p>A short exposure can record a moving object sharply and still collect light emitted at different times.</p>",
    "B": "<p>Transverse Lorentz contraction is absent; optical appearance is a different issue.</p>",
    "D": "<p>A photograph does not automatically reconstruct the object's rest-frame endpoint separation.</p>"
   }
@@ -452,27 +452,27 @@ Feynman.add('1-15', 'answers', {
  "MCQ-46": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The two frames disagree about the timing order of spatially separated door events, not about whether each event occurs.</p><p><b>Diagnostic note.</b> Apparent extended-object paradoxes are usually solved by transforming the complete set of endpoint events.</p>",
+  "why": "<p>Let the pole move along <span class=\"fl-inline\">+x</span>. The two doors briefly close simultaneously in the barn frame, with the far door a distance <span class=\"fl-inline\">L</span> ahead of the entrance. Transform the far event minus the entrance event.</p><span class=\"fl-display\">\\Delta t'=\\gamma(0-vL/c^2)&lt;0.</span><p>In the pole frame the far door closes first and can reopen before the near door closes. Both observers agree on each local encounter. No abrupt stop of the pole is required.</p>",
   "other": {
    "B": "<p>A momentary-fit version requires no destruction; stopping introduces additional stress physics.</p>",
    "C": "<p>The barn retains its proper length in its own frame.</p>",
-   "D": "<p>Doors are ordinary physical systems whose event sequence can be transformed.</p>"
+   "D": "<p>The timing difference follows from transforming two separate events. No impulse or signal between doors is needed to change the pole's length.</p>"
   }
  },
  "MCQ-47": {
   "answer": "B",
   "page": 15,
-  "why": "<p>It split coherent light and compared recombined round-trip phases along perpendicular arms.</p><p><b>Diagnostic note.</b> The distinction matters because round-trip light measurements avoid a separate distant-clock synchronization step.</p>",
+  "why": "<p>The beam splitter sends parts of the same wave down perpendicular arms. Each part returns after reflecting from a mirror. For optical frequency <span class=\"fl-inline\">f</span> the travel-time difference contributes a phase difference</p><span class=\"fl-display\">\\Delta\\phi=2\\pi f(t_1-t_2).</span><p>The beams interfere at a common location, so changes in this phase can be detected without synchronizing a clock at either distant mirror.</p>",
   "other": {
    "A": "<p>The apparatus did not require separated clocks for each one-way arm transit.</p>",
-   "C": "<p>No photon rest-mass measurement was involved.</p>",
+   "C": "<p>The fringe pattern responds to the phase difference accumulated by light in the two arms. It supplies no before-and-after photon weighing.</p>",
    "D": "<p>Gravitational redshift is unrelated to the ether-wind design.</p>"
   }
  },
  "MCQ-48": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Each item is frame-independent once the event pair, path, or system is specified.</p><p><b>Diagnostic note.</b> Relativity is rich in invariants; the challenge is attaching each invariant to the correct geometric or physical object.</p>",
+  "why": "<p>For an event pair, boosts preserve the squared interval. Along a specified timelike path, integrate the invariant infinitesimal clock reading. For a system, form the squared norm of its total four-momentum.</p><span class=\"fl-display\">d\\tau=\\frac{\\sqrt{c^2dt^2-|d\\mathbf r|^2}}{c},</span><span class=\"fl-display\">M^2c^4=E_{\\rm tot}^2-c^2|\\mathbf p_{\\rm tot}|^2.</span><p>Observers may use different coordinates to evaluate these expressions and still obtain the same elapsed proper time and mass.</p>",
   "other": {
    "B": "<p>Coordinate time, moving length, and energy generally change under boosts.</p>",
    "C": "<p>Momentum components, distant simultaneity, and wavelength are frame-dependent.</p>",
@@ -482,17 +482,17 @@ Feynman.add('1-15', 'answers', {
  "MCQ-49": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Different gravitational potentials alter clock rates, an effect outside flat-spacetime special relativity.</p><p><b>Diagnostic note.</b> Real satellite timing combines special-relativistic motion with general-relativistic gravitational effects.</p>",
+  "why": "<p>Compare a satellite clock with one on the ground using a common Earth-centered coordinate time. At low speeds and in a weak, approximately static field, the fractional rate difference to leading order is</p><span class=\"fl-display\">\\frac{\\Delta(d\\tau)}{dt}\\simeq\\frac{\\Phi_s-\\Phi_g}{c^2}-\\frac{v_s^2-v_g^2}{2c^2}.</span><p>A higher gravitational potential speeds the satellite clock relative to the ground clock, while greater orbital speed slows it. Special relativity accounts for the velocity term. The gravitational term also matters at high precision.</p>",
   "other": {
-   "A": "<p>Satellites move far below <i>c</i>.</p>",
-   "B": "<p>Atomic clocks are excellent proper-time instruments.</p>",
+   "A": "<p>Even speeds far below <span class=\"fl-inline\">c</span> cause measurable time dilation when the clocks are precise enough.</p>",
+   "B": "<p>Each atomic clock measures proper time along its own path. The question is how to compare those readings across different paths and potentials.</p>",
    "D": "<p>Lorentz transformations apply to all inertial events and particles, not only photons.</p>"
   }
  },
  "MCQ-50": {
   "answer": "B",
   "page": 15,
-  "why": "<p>Conservation of total four-momentum simultaneously enforces total energy and three momentum components.</p><p><b>Diagnostic note.</b> Four-momentum conservation is the organizing rule for decay, collision, creation, annihilation, and binding calculations.</p>",
+  "why": "<p>Sum the four-momenta of every incoming and outgoing particle, including radiation. Equality of the time components enforces conservation of total energy. Equality of the three spatial components enforces conservation of total momentum.</p><span class=\"fl-display\">\\sum_{\\rm in} P^\\mu=\\sum_{\\rm out} P^\\mu.</span><p>For example, in a two-body decay at rest the daughters have opposite momenta. Their kinetic energies can come from the difference between the parent rest energy and the sum of their rest energies.</p>",
   "other": {
    "A": "<p>Speeds do not add linearly and their sum is not a conserved reaction quantity.</p>",
    "C": "<p>The invariant mass assigned to a selected composite can change when its internal energy or membership changes.</p>",

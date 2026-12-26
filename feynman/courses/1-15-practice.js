@@ -507,7 +507,7 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Why is <i>vx/c<sup>2</sup></i> allowed in the time transformation?</p>",
+   "prompt": "<p>Why can <span class=\"fl-inline\">vx/c^2</span> be subtracted from <span class=\"fl-inline\">t</span> in the Lorentz transformation?</p>",
    "choices": [
     "It has dimensions of time.",
     "It has dimensions of speed.",
@@ -521,10 +521,10 @@ Feynman.add('1-15', 'practice', {
    "page": 12,
    "prompt": "<p>A light pulse leaves a local clock at time <span class=\"fl-inline\">t_1</span>, reflects immediately at a stationary remote clock and returns at <span class=\"fl-inline\">t_2</span>. What time does Einstein synchronization assign to the reflection?</p>",
    "choices": [
-    "<i>(t<sub>1</sub>+t<sub>2</sub>)/2</i>.",
-    "<i>t<sub>2</sub>-t<sub>1</sub></i>.",
-    "<i>2t<sub>1</sub>-t<sub>2</sub></i>.",
-    "<i>t<sub>1</sub>t<sub>2</sub></i>."
+    "<span class=\"fl-inline\">(t_1+t_2)/2</span>",
+    "<span class=\"fl-inline\">t_2-t_1</span>",
+    "<span class=\"fl-inline\">2t_1-t_2</span>",
+    "<span class=\"fl-inline\">t_1t_2</span>"
    ],
    "section": "6"
   },
@@ -535,7 +535,7 @@ Feynman.add('1-15', 'practice', {
    "choices": [
     "Cameras cannot detect moving objects.",
     "Transverse dimensions also contract in a photograph.",
-    "Light reaching the camera left different points at different times.",
+    "The photons received together can have left the two ends at different times.",
     "A photograph always shows proper length."
    ],
    "section": "5"
@@ -543,12 +543,12 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-46",
    "page": 13,
-   "prompt": "<p>What resolves the pole-barn paradox?</p>",
+   "prompt": "<p>In the ideal pole-and-barn experiment the doors close momentarily and reopen without striking the moving pole. How can the pole fit in the barn frame although the moving barn is shorter than the pole in the pole frame?</p>",
    "choices": [
     "Door-closing events that are simultaneous in the barn frame are not simultaneous in the pole frame.",
     "The pole is physically destroyed in every version.",
     "The barn expands in its own rest frame.",
-    "Relativity forbids doors."
+    "The closing of one door instantly changes the length of the pole."
    ],
    "section": "6"
   },
