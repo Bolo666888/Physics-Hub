@@ -197,10 +197,10 @@ Feynman.add('2-28', 'practice', {
    "page": 7,
    "prompt": "<p>What does mass renormalization do in the classical point model?</p>",
    "choices": [
-    "Deletes radiated power.",
-    "Makes the pion massless.",
+    "It eliminates the radiated power.",
+    "It makes the bare Coulomb field integral converge.",
     "Absorbs a divergent inertial coefficient into the measured mass parameter.",
-    "Changes <i>q</i> to zero."
+    "It sends the source charge to zero."
    ],
    "section": "4"
   },
@@ -223,20 +223,20 @@ Feynman.add('2-28', 'practice', {
    "choices": [
     "No, neutrality removes every field.",
     "Yes, if it has internal charge or current structure.",
-    "Only if its mass is zero.",
-    "Only in an electric field-free universe."
+    "Only if its rest mass is zero.",
+    "Only if all applied fields vanish."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-20",
    "page": 7,
-   "prompt": "<p>What distance dependence does the static potential of a point source have for a massive scalar mediator in three dimensions?</p>",
+   "prompt": "<p>For a static point source in three dimensions, the scalar mediator has inverse range <span class=\"fl-inline\">\\mu&gt;0</span>. Which radial dependence gives a potential that vanishes at infinity?</p>",
    "choices": [
-    "A constant at all distance.",
-    "A pure <i>r<sup>2</sup></i> growth.",
-    "A Yukawa form <i>e<sup>−μ r</sup>/r</i>.",
-    "An unscreened logarithm in three dimensions."
+    "<span class=\"fl-inline\">1/r</span>",
+    "<span class=\"fl-inline\">e^{-\\mu r}</span>",
+    "<span class=\"fl-inline\">e^{-\\mu r}/r</span>",
+    "<span class=\"fl-inline\">e^{\\mu r}/r</span>"
    ],
    "section": "6"
   },
@@ -255,24 +255,24 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>What does a pion-exchange model best describe today?</p>",
+   "prompt": "<p>What part of the interaction between nucleons does the low-energy pion-exchange model in this lesson describe?</p>",
    "choices": [
-    "The complete fundamental strong interaction.",
-    "A useful low-energy long-range part of the nucleon-nucleon interaction.",
-    "Only electrostatic attraction.",
-    "Gravity between nuclei."
+    "The entire strong interaction at all scales.",
+    "The longer-range part of the nucleon–nucleon force.",
+    "The Coulomb potential between protons.",
+    "Only the short-distance core of the force."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Which limit checks the Yukawa equation against electromagnetism?</p>",
+   "prompt": "<p>Which limit of the Yukawa equation recovers the Poisson equation and an unscreened point-source potential for fixed nonzero coupling?</p>",
    "choices": [
-    "<i>μ→0</i>.",
-    "<i>μ→∞</i> while <i>r→∞</i>.",
-    "<i>q→0</i> only.",
-    "<i>c→0</i>."
+    "<span class=\"fl-inline\">\\mu\\to0</span>",
+    "<span class=\"fl-inline\">\\mu\\to\\infty</span>",
+    "<span class=\"fl-inline\">q\\to0</span> only",
+    "<span class=\"fl-inline\">r\\to0</span> at fixed <span class=\"fl-inline\">\\mu</span>"
    ],
    "section": "6"
   },
@@ -291,10 +291,10 @@ Feynman.add('2-28', 'practice', {
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Which check most directly exposes a missing <i>c<sup>2</sup></i> in a mass-energy formula?</p>",
+   "prompt": "<p>Which check most directly exposes a missing factor of <span class=\"fl-inline\">c^2</span> in an SI mass–energy formula?</p>",
    "choices": [
     "Changing charge sign.",
-    "Counting diagrams.",
+    "Changing a dimensionless geometric factor.",
     "Dimensional analysis.",
     "Choosing a gauge."
    ],

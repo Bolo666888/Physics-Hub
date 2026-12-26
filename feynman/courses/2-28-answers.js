@@ -162,47 +162,92 @@ Feynman.add('2-28', 'answers', {
  "MCQ-17": {
   "answer": "C",
   "page": 11,
-  "why": "<p>The small shell contributes an inertial term proportional to <span class=\"fl-inline\">1/a</span>. In the equation of motion it can be combined with the mechanical mass so that <span class=\"fl-inline\">m_{\\rm obs}=m_{\\rm bare}(a)+m_{\\rm em}(a)</span> is fixed. This bookkeeping alone does not solve the dynamics of the point limit.</p>"
+  "why": "<p>The small shell contributes an inertial term proportional to <span class=\"fl-inline\">1/a</span>. In the equation of motion it can be combined with the mechanical mass so that <span class=\"fl-inline\">m_{\\rm obs}=m_{\\rm bare}(a)+m_{\\rm em}(a)</span> is fixed. This bookkeeping alone does not solve the dynamics of the point limit.</p>",
+  "other": {
+   "A": "<p>The finite radiation-reaction term depends on the time derivative of acceleration. Combining two coefficients of acceleration leaves it in place.</p>",
+   "B": "<p>The field energy of the point source still diverges. The prescription holds a measured mass fixed as the shell radius changes.</p>",
+   "D": "<p>A neutral limit would remove the Coulomb field. Mass renormalization keeps the physical charge fixed while adjusting a mass parameter.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "A",
   "page": 11,
-  "why": "<p>In SI units the nonrelativistic power is <span class=\"fl-inline\">P=q^2|\\mathbf a|^2/(6\\pi\\epsilon_0c^3)</span>. The radiation field is linear in transverse acceleration. The energy flux is quadratic in that field, giving the squared acceleration dependence.</p>"
+  "why": "<p>In SI units the nonrelativistic power is <span class=\"fl-inline\">P=q^2|\\mathbf a|^2/(6\\pi\\epsilon_0c^3)</span>. The radiation field is linear in transverse acceleration. The energy flux is quadratic in that field, giving the squared acceleration dependence.</p>",
+  "other": {
+   "B": "<p>Uniform motion can have nonzero speed and zero acceleration. It gives no radiation in the free-space Larmor model.</p>",
+   "C": "<p>The radiation should vanish as acceleration tends to zero. An inverse law would diverge instead.</p>",
+   "D": "<p>The Larmor formula for a point charge contains no source volume. A source size matters only when the point approximation fails.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Net charge is an integral over the charge distribution. Opposite contributions can cancel that integral while leaving electric fields inside the object. Internal currents can also support magnetic fields. Both kinds of field contribute to the energy.</p>"
+  "why": "<p>Net charge is an integral over the charge distribution. Opposite contributions can cancel that integral while leaving electric fields inside the object. Internal currents can also support magnetic fields. Both kinds of field contribute to the energy.</p>",
+  "other": {
+   "A": "<p>A neutral pair of separated opposite charges has a dipole field. Total charge alone fixes only the leading monopole contribution.</p>",
+   "C": "<p>A massive neutral object can contain separated charges. The rest mass is not a condition for cancellation of local fields.</p>",
+   "D": "<p>The self-energy refers to fields sourced by the object. It can be present with or without an applied field.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Outside a localized source let <span class=\"fl-inline\">u=r\\phi</span>. The static massive-field equation reduces to <span class=\"fl-inline\">u''=\\mu^2u</span>. The growing exponential is excluded at large radius. Dividing the remaining solution by <span class=\"fl-inline\">r</span> gives the Yukawa factor.</p>"
+  "why": "<p>Outside a localized source let <span class=\"fl-inline\">u=r\\phi</span>. The static massive-field equation reduces to <span class=\"fl-inline\">u''=\\mu^2u</span>. The growing exponential is excluded at large radius. Dividing the remaining solution by <span class=\"fl-inline\">r</span> gives the Yukawa factor.</p>",
+  "other": {
+   "A": "<p>An unscreened <span class=\"fl-inline\">1/r</span> profile gives a constant <span class=\"fl-inline\">u=r\\phi</span>. For <span class=\"fl-inline\">\\mu&gt;0</span> this fails <span class=\"fl-inline\">u''=\\mu^2u</span> unless the solution vanishes.</p>",
+   "B": "<p>A pure exponential omits the radial factor required by the three-dimensional Laplacian. It would solve the reduced equation for <span class=\"fl-inline\">u</span>.</p>",
+   "D": "<p>The growing exponential solves the local radial equation but violates the condition at large distance.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 13,
-  "why": "<p>The exponential falls to <span class=\"fl-inline\">1/e</span> of its original factor at <span class=\"fl-inline\">\\mu r=1</span>. With <span class=\"fl-inline\">\\mu=mc/\\hbar</span>, this length is <span class=\"fl-inline\">\\ell=\\hbar/(mc)</span>. A larger mass shortens the range.</p>"
+  "why": "<p>The exponential falls to <span class=\"fl-inline\">1/e</span> of its original factor at <span class=\"fl-inline\">\\mu r=1</span>. With <span class=\"fl-inline\">\\mu=mc/\\hbar</span>, this length is <span class=\"fl-inline\">\\ell=\\hbar/(mc)</span>. A larger mass shortens the range.</p>",
+  "other": {
+   "A": "<p>A larger mass increases the coefficient of <span class=\"fl-inline\">r</span> in the exponential. The same attenuation then occurs at a shorter distance.</p>",
+   "C": "<p>The decay scale contains the mediator mass explicitly through <span class=\"fl-inline\">\\mu=mc/\\hbar</span>.</p>",
+   "D": "<p>The field equation contains a mass squared, but solving for the exponential decay constant takes a square root. The length is its reciprocal.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Among exchanged hadrons, a light pion has a relatively long range <span class=\"fl-inline\">\\hbar/(m_\\pi c)</span>. Its exchange captures a long-distance contribution to the force between nucleons. Short-distance structure and many-body effects require additional terms.</p>"
+  "why": "<p>Among exchanged hadrons, a light pion has a relatively long range <span class=\"fl-inline\">\\hbar/(m_\\pi c)</span>. Its exchange captures a long-distance contribution to the force between nucleons. Short-distance structure and many-body effects require additional terms.</p>",
+  "other": {
+   "A": "<p>A model built from nucleons and exchanged pions describes an effective interaction. It does not account for every scale or all the internal dynamics of the constituents.</p>",
+   "C": "<p>A Yukawa tail has a finite decay length set by the mediator mass. A vacuum Coulomb potential falls as <span class=\"fl-inline\">1/r</span> without that exponential.</p>",
+   "D": "<p>The light mediator gives the longest spatial tail among the exchanged hadrons considered here. Short-distance structure needs more information.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 14,
-  "why": "<p>The static operator is <span class=\"fl-inline\">\\nabla^2-\\mu^2</span>. Taking <span class=\"fl-inline\">\\mu\\to0</span> returns the Poisson operator. For a point source with a fixed coupling, the corresponding solution has the same <span class=\"fl-inline\">1/r</span> dependence as an electrostatic potential.</p>"
+  "why": "<p>The static operator is <span class=\"fl-inline\">\\nabla^2-\\mu^2</span>. Taking <span class=\"fl-inline\">\\mu\\to0</span> returns the Poisson operator. For a point source with a fixed coupling, the corresponding solution has the same <span class=\"fl-inline\">1/r</span> dependence as an electrostatic potential.</p>",
+  "other": {
+   "B": "<p>Increasing <span class=\"fl-inline\">\\mu</span> suppresses the interaction at any fixed positive distance. The unscreened limit requires an increasing range.</p>",
+   "C": "<p>Turning off the source makes both fields vanish and gives no test of the radial dependence.</p>",
+   "D": "<p>Sending <span class=\"fl-inline\">r</span> to zero tests a small region near the source. It does not remove the mass term from the field equation.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "B",
   "page": 14,
-  "why": "<p>A stable extended particle needs internal forces to hold its charge distribution together. Those forces contribute to the energy and momentum measured in different frames. The field calculation alone leaves out the mechanism that makes the model stable.</p>"
+  "why": "<p>A stable extended particle needs internal forces to hold its charge distribution together. Those forces contribute to the energy and momentum measured in different frames. The field calculation alone leaves out the mechanism that makes the model stable.</p>",
+  "other": {
+   "A": "<p>The calculation identifies one contribution to inertia. It leaves the energy and stress of the binding mechanism undetermined.</p>",
+   "C": "<p>The divergent field energy and the problematic free solutions of the reaction equation remain issues for the ideal classical point model.</p>",
+   "D": "<p>Conservation of the full energy and momentum is exactly what reveals the omitted degrees of freedom.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Energy has units <span class=\"fl-inline\">\\mathrm{kg\\,m^2/s^2}</span>. Dividing by <span class=\"fl-inline\">c^2</span> removes the two powers of speed and leaves kilograms. A formula lacking that factor fails the units test before any numerical substitution.</p>"
+  "why": "<p>Energy has units <span class=\"fl-inline\">\\mathrm{kg\\,m^2/s^2}</span>. Dividing by <span class=\"fl-inline\">c^2</span> removes the two powers of speed and leaves kilograms. A formula lacking that factor fails the units test before any numerical substitution.</p>",
+  "other": {
+   "A": "<p>A change of charge sign preserves an energy proportional to <span class=\"fl-inline\">q^2</span> whether or not the conversion factor is correct.</p>",
+   "B": "<p>A dimensionless geometric factor can alter the numerical coefficient. It cannot supply the missing units of squared speed.</p>",
+   "D": "<p>Gauge changes preserve the fields and their energy. They cannot convert joules to kilograms.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "A",
