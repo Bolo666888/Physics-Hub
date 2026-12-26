@@ -35,6 +35,12 @@ Feynman.add('1-12', 'lessons', [
     "body": "<p>A spring is statically calibrated: forces <i>1.00,2.00,3.00 N</i> produce extensions <i>0.020,0.040,0.060 m</i>. Thus</p><span class=\"fl-display\">k=F/x=50.0\\ \\mathrm{N\\,m^{-1}}</span><p>Without using oscillation data, predict the period for a <i>0.500 kg</i> cart:</p><span class=\"fl-display\">T=2\\pi\\sqrt{\\frac mk}=2\\pi\\sqrt{\\frac{0.500}{50.0}}\\approx0.628\\ \\mathrm s</span><p>If repeated free oscillations give <i>T=0.635±0.004 s</i>, the difference is <i>0.007 s</i>, about <i>1.1%</i>. That small discrepancy can motivate tests for spring mass, friction, or calibration bias.</p><p><b>Interpretation.</b> The period prediction is noncircular because <i>k</i> came from separate static measurements.</p><p><b>Reasonableness check.</b> Increasing <i>m</i> would lengthen the period; increasing <i>k</i> would shorten it, consistent with inertia and stiffness.</p>",
     "heading": "Worked Example 1A - Predictive calibration",
     "kind": "example"
+   },
+   {
+    "heading": "Self-check · Test an extra mass hypothesis",
+    "kind": "check",
+    "body": "<p>For the calibrated spring <span class=\"fl-inline\">k=50.0\\,\\mathrm{N/m}</span>, assume the observed <span class=\"fl-inline\">0.635\\,\\mathrm s</span> period of a <span class=\"fl-inline\">0.500\\,\\mathrm{kg}</span> cart is entirely due to a small additional moving mass. How much mass would be needed? What independent test could distinguish this hypothesis from a spring calibration error?</p>",
+    "answer": "<p>Solve <span class=\"fl-inline\">T=2\\pi\\sqrt{m_{\\rm eff}/k}</span> for the effective moving mass.</p><span class=\"fl-display\">m_{\\rm eff}=k\\left(\\frac T{2\\pi}\\right)^2\\simeq0.5107\\,\\mathrm{kg}</span><p>The central estimate for the extra mass is about <span class=\"fl-inline\">0.0107\\,\\mathrm{kg}</span> or <span class=\"fl-inline\">11\\,\\mathrm g</span>. This fit alone cannot identify its cause. Repeat with several known cart masses. In <span class=\"fl-inline\">T^2=(4\\pi^2/k)(m+m_{\\rm extra})</span>, constant extra mass shifts the intercept while a change in <span class=\"fl-inline\">k</span> changes the slope. Compare those fitted quantities with their uncertainties.</p>"
    }
   ]
  },
@@ -93,6 +99,17 @@ Feynman.add('1-12', 'lessons', [
     "heading": "Concept Check 2",
     "kind": "check",
     "answer": "<p><b>Answer.</b> <i>2 N</i>, not <i>10 N</i>. Static friction supplies what is needed for no relative motion, up to the approximate maximum.</p>"
+   },
+   {
+    "heading": "Worked Example · Which pull angle gives the largest acceleration?",
+    "kind": "example",
+    "body": "<p>The <span class=\"fl-inline\">12.0\\,\\mathrm{kg}</span> crate is already sliding to the right on a level floor. Keep the pull at <span class=\"fl-inline\">F=50.0\\,\\mathrm N</span> and <span class=\"fl-inline\">\\mu_k=0.300</span>. Choose an angle <span class=\"fl-inline\">0\\le\\theta\\le90^\\circ</span> above the horizontal. Which angle maximizes the rightward acceleration while the crate stays in contact?</p><p><b>Solution.</b> Vertical balance gives <span class=\"fl-inline\">N=mg-F\\sin\\theta</span>. Subtract kinetic friction from the horizontal pull.</p><span class=\"fl-display\">ma_x=F(\\cos\\theta+\\mu_k\\sin\\theta)-\\mu_kmg</span><p>The bracket is the dot product of the unit direction of the pull with <span class=\"fl-inline\">(1,\\mu_k)</span>. The largest value occurs when the vectors are parallel.</p><span class=\"fl-display\">\\theta_*=\\tan^{-1}\\mu_k\\simeq16.7^\\circ,\\qquad \\max(\\cos\\theta+\\mu_k\\sin\\theta)=\\sqrt{1+\\mu_k^2}</span><span class=\"fl-display\">a_{\\max}=\\frac{50.0\\sqrt{1+0.300^2}}{12.0}-0.300(9.81)\\simeq1.41\\,\\mathrm{m/s^2}</span><p>The pull is smaller than the weight, so the normal force stays positive for every angle considered. This maximum exceeds the <span class=\"fl-inline\">1.22</span> and <span class=\"fl-inline\">1.29\\,\\mathrm{m/s^2}</span> results for horizontal and <span class=\"fl-inline\">30^\\circ</span> pulls.</p>"
+   },
+   {
+    "heading": "Self-check · A second angle with the original acceleration",
+    "kind": "check",
+    "body": "<p>At what nonzero angle does the same pull produce exactly the horizontal-pull acceleration again? Use the fact that the force-dependent term is symmetric about <span class=\"fl-inline\">\\theta_*</span>.</p>",
+    "answer": "<p>The angular factor can be written as <span class=\"fl-inline\">\\sqrt{1+\\mu_k^2}\\cos(\\theta-\\theta_*)</span>. At zero angle its argument is <span class=\"fl-inline\">-\\theta_*</span>. By evenness of cosine it has the same value at <span class=\"fl-inline\">+\\theta_*</span>.</p><span class=\"fl-display\">\\theta=2\\theta_*=2\\tan^{-1}(0.300)\\simeq33.4^\\circ</span><p>At that angle the loss in horizontal pull exactly balances the reduction in friction. Above it the rightward acceleration is smaller than for the horizontal pull.</p>"
    }
   ]
  },
