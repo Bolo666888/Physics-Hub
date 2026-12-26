@@ -462,9 +462,9 @@ Feynman.add('1-22', 'answers', {
  "MCQ-47": {
   "answer": "B",
   "page": 14,
-  "why": "<p>Both trigonometric components repeat when <i>θ</i> advances by <i>2π</i>.</p><p><b>Diagnostic connection:</b> Periodicity also follows from <i>e<sup>i(θ+2π)</sup>=e<sup>iθ</sup>e<sup>i2π</sup>=e<sup>iθ</sup></i>.</p>",
+  "why": "<p>Euler's formula gives the horizontal and vertical coordinates <span class=\"fl-inline\">\\cos\\theta</span> and <span class=\"fl-inline\">\\sin\\theta</span>. Both return to their starting values after one full turn. The exponential product law gives the same result.</p><span class=\"fl-display\">e^{i(\\theta+2\\pi)}=e^{i\\theta}e^{2\\pi i}=e^{i\\theta}.</span><p>The point moves during the turn and returns after <span class=\"fl-inline\">2\\pi</span> radians. Only the value repeats, while the angle keeps increasing.</p>",
   "other": {
-   "A": "<p>The exponent varies with <i>θ</i>.</p>",
+   "A": "<p>As the angle grows by <span class=\"fl-inline\">2\\pi</span>, the exponent changes by <span class=\"fl-inline\">2\\pi i</span>. The exponential of this increment is one.</p>",
    "C": "<p>Nonconstant real exponentials are not periodic.</p>",
    "D": "<p>Multiplication by <i>i</i> advances phase by a quarter turn rather than destroying it.</p>"
   }
@@ -475,16 +475,16 @@ Feynman.add('1-22', 'answers', {
   "why": "<p>Apply the chain rule. The derivative of the exponent is <span class=\"fl-inline\">i\\omega</span>, so</p><span class=\"fl-display\">\\frac{d}{dt}e^{i\\omega t}=i\\omega e^{i\\omega t}.</span><p>For <span class=\"fl-inline\">\\omega&gt;0</span> the multiplier rotates the phasor by <span class=\"fl-inline\">+\\pi/2</span>. For <span class=\"fl-inline\">\\omega&lt;0</span> the rotation is <span class=\"fl-inline\">-\\pi/2</span>. In both cases the magnitude scales by <span class=\"fl-inline\">|\\omega|</span>. The derivative vanishes when <span class=\"fl-inline\">\\omega=0</span>.</p>",
   "other": {
    "A": "<p>It omits the imaginary unit from the chain-rule derivative.</p>",
-   "B": "<p>This is the second derivative.</p>",
-   "C": "<p>It resembles integration rather than differentiation.</p>"
+   "B": "<p>This multiplier appears after two derivatives, since <span class=\"fl-inline\">(i\\omega)^2=-\\omega^2</span>. One derivative supplies just one factor of <span class=\"fl-inline\">i\\omega</span>.</p>",
+   "C": "<p>Dividing by <span class=\"fl-inline\">i\\omega</span> gives an antiderivative for <span class=\"fl-inline\">\\omega\\ne0</span>. Differentiation multiplies by the same factor.</p>"
   }
  },
  "MCQ-49": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Euler's relation makes the real component exactly <i>Acos(ω t-φ)</i>.</p><p><b>Diagnostic connection:</b> Always state whether the real or imaginary part represents the physical observable.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\theta=\\omega t-\\phi</span> and take <span class=\"fl-inline\">A</span> real. Euler's formula separates the real and imaginary parts.</p><span class=\"fl-display\">A e^{i\\theta}=A\\cos\\theta+iA\\sin\\theta.</span><p>Selecting the real part gives the specified cosine including its phase delay. Selecting the imaginary part would instead give a sine with the same argument.</p>",
   "other": {
-   "B": "<p>Modulus removes oscillatory phase and stays <i>A</i>.</p>",
+   "B": "<p>For this exponential representation the modulus stays at <span class=\"fl-inline\">|A|</span> and loses the oscillation and phase.</p>",
    "C": "<p>The imaginary unit alone contains neither amplitude nor time dependence.</p>",
    "D": "<p>Setting time to zero discards the motion.</p>"
   }
@@ -492,9 +492,9 @@ Feynman.add('1-22', 'answers', {
  "MCQ-50": {
   "answer": "C",
   "page": 15,
-  "why": "<p>One complex coefficient packages two real coefficients and makes multiplication, differentiation, and phase addition efficient.</p><p><b>Diagnostic connection:</b> A representation simplifies reasoning only when the map back to observables is explicit.</p>",
+  "why": "<p>For the convention <span class=\"fl-inline\">e^{i\\omega t}</span>, store two real coefficients <span class=\"fl-inline\">a,b</span> in <span class=\"fl-inline\">Z=a-ib</span>. Restoring the time factor and taking the real part gives</p><span class=\"fl-display\">\\operatorname{Re}(Z e^{i\\omega t})=a\\cos\\omega t+b\\sin\\omega t.</span><p>For example, <span class=\"fl-inline\">Z=3-4i</span> gives <span class=\"fl-inline\">x(0)=3</span> and <span class=\"fl-inline\">\\dot x(0)=4\\omega</span>. Differentiating the complex expression amounts to multiplying <span class=\"fl-inline\">Z</span> by <span class=\"fl-inline\">i\\omega</span> before projecting back onto the real axis.</p>",
   "other": {
-   "A": "<p>Complex representation is calculational; the defined measured output remains real.</p>",
+   "A": "<p>The measured displacement in this example is the real projection. The imaginary coordinate carries the companion sinusoid used in the calculation.</p>",
    "B": "<p>Phase convention remains essential for interpreting complex amplitudes.</p>",
    "D": "<p>Complex methods are especially effective for linear harmonic systems.</p>"
   }

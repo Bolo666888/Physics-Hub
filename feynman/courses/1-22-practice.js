@@ -555,10 +555,10 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-47",
    "page": 14,
-   "prompt": "<p>Why is <i>e<sup>iθ</sup></i> periodic?</p>",
+   "prompt": "<p>Why is <span class=\"fl-inline\">e^{i\\theta}</span> periodic as a function of real <span class=\"fl-inline\">\\theta</span>?</p>",
    "choices": [
     "Its exponent is always zero.",
-    "Its cosine and sine components repeat after <i>2π</i>.",
+    "Its cosine and sine components both repeat after <span class=\"fl-inline\">2\\pi</span>.",
     "Real exponentials are periodic.",
     "Multiplication by <i>i</i> destroys phase."
    ],
@@ -579,9 +579,9 @@ Feynman.add('1-22', 'practice', {
   {
    "id": "MCQ-49",
    "page": 14,
-   "prompt": "<p>How is a real cosine represented with a complex exponential?</p>",
+   "prompt": "<p>For real <span class=\"fl-inline\">A,\\omega,\\phi</span>, how is the signal <span class=\"fl-inline\">A\\cos(\\omega t-\\phi)</span> recovered using a complex exponential?</p>",
    "choices": [
-    "As the real part of <i>Ae<sup>i(ω t-φ)</sup></i>",
+    "As the real part of <span class=\"fl-inline\">A e^{i(\\omega t-\\phi)}</span>",
     "As the modulus of every complex number",
     "As the imaginary unit alone",
     "By replacing time with zero"
@@ -595,7 +595,7 @@ Feynman.add('1-22', 'practice', {
    "choices": [
     "It makes measured displacement literally nonreal.",
     "It removes the need to state phase conventions.",
-    "It stores two real coefficients and simplifies algebra; the observable is recovered explicitly.",
+    "It combines two real coefficients and simplifies the algebra while keeping a rule for recovering the observable.",
     "It applies only to nonlinear motion."
    ],
    "section": "6"
