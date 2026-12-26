@@ -162,52 +162,102 @@ Feynman.add('2-05', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 12,
-  "why": "<p>In a charge-free ball, the average potential on each concentric sphere equals the potential at its center. A strict minimum would place every point on a small sphere above that center value. A strict maximum would place them all below it. Either would change the average. This argument also covers points at which all second derivatives vanish.</p>"
+  "why": "<p>In a charge-free ball, the average potential on each concentric sphere equals the potential at its center. A strict minimum would place every point on a small sphere above that center value. A strict maximum would place them all below it. Either would change the average. This argument also covers points at which all second derivatives vanish.</p>",
+  "other": {
+   "B": "<p>Between parallel plates a charge-free region can have a uniform field. The potential then changes linearly, with lower values on one side of each point.</p>",
+   "C": "<p>Any constant potential satisfies Laplace's equation. Its actual value depends on the boundary and reference choice.</p>",
+   "D": "<p>If <span class=\"fl-inline\">\\phi</span> is harmonic, so is <span class=\"fl-inline\">-\\phi</span>. The mean-value argument rules out strict interior maxima and minima equally.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "B",
   "page": 13,
-  "why": "<p>A uniform electric field is a counterexample. Its potential decreases steadily along the field, even though the region has no charge. More generally, a harmonic potential has the same value at a point as its average on any sufficiently small sphere centered there. This rules out a strict isolated minimum or maximum.</p>"
+  "why": "<p>A uniform electric field is a counterexample. Its potential decreases steadily along the field, even though the region has no charge. More generally, a harmonic potential has the same value at a point as its average on any sufficiently small sphere centered there. This rules out a strict isolated minimum or maximum.</p>",
+  "other": {
+   "A": "<p>At a strict minimum the value must be lower than nearby values. A constant potential has the same value throughout.</p>",
+   "C": "<p>For <span class=\"fl-inline\">\\phi=x^2-y^2</span> the two nonzero curvatures have opposite signs and add to zero. The origin is a saddle.</p>",
+   "D": "<p>Finiteness only rules out a divergence. For <span class=\"fl-inline\">\\phi=x</span> there are smaller and larger finite values arbitrarily close to every point.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "A",
   "page": 13,
-  "why": "<p>Static electric forces alone cannot produce a strict isolated energy minimum for a test charge in empty space. A classical orbit introduces another difficulty. The orbiting electron accelerates and would radiate energy. Quantum mechanics retains Coulomb attraction while supplying stationary bound states.</p>"
+  "why": "<p>Static electric forces alone cannot produce a strict isolated energy minimum for a test charge in empty space. A classical orbit introduces another difficulty. The orbiting electron accelerates and would radiate energy. Quantum mechanics retains Coulomb attraction while supplying stationary bound states.</p>",
+  "other": {
+   "B": "<p>The attraction between opposite charges still enters the hydrogen energy. The difficulty is explaining a stable size and energy.</p>",
+   "C": "<p>Electrons in an atom are negatively charged. Overall neutrality can result when the nuclear and electronic charges cancel.</p>",
+   "D": "<p>Gauss's law accounts for the electrostatic field of an isolated charge in vacuum. It alone does not describe a bound electron state.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "B",
   "page": 14,
-  "why": "<p>For a bound electron localized on a scale <span class=\"fl-inline\">a</span>, the momentum scale is of order <span class=\"fl-inline\">\\hbar/a</span>. The kinetic cost grows as <span class=\"fl-inline\">1/a^2</span>, while the attractive potential energy scales as <span class=\"fl-inline\">-1/a</span>. As the state shrinks the kinetic term eventually dominates. This model gives a finite energy-minimizing scale while retaining the attraction.</p>"
+  "why": "<p>For a bound electron localized on a scale <span class=\"fl-inline\">a</span>, the momentum scale is of order <span class=\"fl-inline\">\\hbar/a</span>. The kinetic cost grows as <span class=\"fl-inline\">1/a^2</span>, while the attractive potential energy scales as <span class=\"fl-inline\">-1/a</span>. As the state shrinks the kinetic term eventually dominates. This model gives a finite energy-minimizing scale while retaining the attraction.</p>",
+  "other": {
+   "A": "<p>The ideal Coulomb energy <span class=\"fl-inline\">-ke^2/r</span> becomes more negative at shorter separation.</p>",
+   "C": "<p>Binding changes the state and energy of the electron while its charge remains <span class=\"fl-inline\">-e</span>.</p>",
+   "D": "<p>The attractive potential <span class=\"fl-inline\">-ke^2/r</span> is monotone for <span class=\"fl-inline\">r&gt;0</span>. A finite minimum appears in the estimate of <b>total</b> energy once the kinetic cost is included.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "C",
   "page": 15,
-  "why": "<p>Choose a coaxial cylinder of radius <span class=\"fl-inline\">s</span> and length <span class=\"fl-inline\">L</span>. Its side has area <span class=\"fl-inline\">2\\pi sL</span>, and the end caps have no normal field. Gauss's law gives</p><span class=\"fl-display\">E_s(2\\pi sL)=\\frac{\\lambda L}{\\epsilon_0},</span><span class=\"fl-display\">E_s=\\frac{\\lambda}{2\\pi\\epsilon_0s}.</span><p>The circumference grows linearly with radius, so the field falls as <span class=\"fl-inline\">1/s</span>.</p>"
+  "why": "<p>Choose a coaxial cylinder of radius <span class=\"fl-inline\">s</span> and length <span class=\"fl-inline\">L</span>. Its side has area <span class=\"fl-inline\">2\\pi sL</span>, and the end caps have no normal field. Gauss's law gives</p><span class=\"fl-display\">E_s(2\\pi sL)=\\frac{\\lambda L}{\\epsilon_0},</span><span class=\"fl-display\">E_s=\\frac{\\lambda}{2\\pi\\epsilon_0s}.</span><p>The circumference grows linearly with radius, so the field falls as <span class=\"fl-inline\">1/s</span>.</p>",
+  "other": {
+   "A": "<p>Inverse-square falloff comes from flux spreading over a spherical area. A cylinder of fixed length has side area proportional to <span class=\"fl-inline\">s</span>.</p>",
+   "B": "<p>Linear growth would occur inside an infinite cylinder with uniform volume charge, where the enclosed charge grows as <span class=\"fl-inline\">s^2</span>.</p>",
+   "D": "<p>A constant radial field would make the cylinder's flux grow with <span class=\"fl-inline\">s</span> even though its enclosed line charge stays the same.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "A",
   "page": 15,
-  "why": "<p>A cylinder of twice the radius encloses the same line charge for fixed length and has twice the side area. Its field is half as large, so the second reading is <span class=\"fl-inline\">60\\,\\mathrm{N/C}</span>. A fall to one quarter would describe a point source at twice the distance.</p>"
+  "why": "<p>A cylinder of twice the radius encloses the same line charge for fixed length and has twice the side area. Its field is half as large, so the second reading is <span class=\"fl-inline\">60\\,\\mathrm{N/C}</span>. A fall to one quarter would describe a point source at twice the distance.</p>",
+  "other": {
+   "B": "<p>This quarters the field when the distance doubles, as for a point charge. A line has a different radial dependence.</p>",
+   "C": "<p>Constant field with changing distance describes an ideal uniform plane of charge. The field of a line weakens.</p>",
+   "D": "<p>Doubling the radius doubles the flux-carrying area. The field must fall to maintain the same flux.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "C",
   "page": 16,
-  "why": "<p>The field is radial in the plane normal to the line. The end-cap normals point along the line, so their dot products with the field vanish. On the side the outward normal is radial and the signed flux is <span class=\"fl-inline\">E_s(2\\pi sL)</span>.</p>"
+  "why": "<p>The field is radial in the plane normal to the line. The end-cap normals point along the line, so their dot products with the field vanish. On the side the outward normal is radial and the signed flux is <span class=\"fl-inline\">E_s(2\\pi sL)</span>.</p>",
+  "other": {
+   "A": "<p>The end normals run along the line charge, perpendicular to its radial field. Both cap integrals vanish.</p>",
+   "B": "<p>The field magnitude on the caps varies with radius, but even where it is large its cap-normal projection is zero.</p>",
+   "D": "<p>The field lies in the cap planes and is normal to the curved side. That side accounts for the entire enclosed charge.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "A",
   "page": 16,
-  "why": "<p>Neither cap contributes. Doubling the length doubles both the side area and the enclosed charge. The radial field at a fixed radius stays the same, so the side flux doubles.</p>"
+  "why": "<p>Neither cap contributes. Doubling the length doubles both the side area and the enclosed charge. The radial field at a fixed radius stays the same, so the side flux doubles.</p>",
+  "other": {
+   "B": "<p>The cap flux is already zero because the field is perpendicular to the axis. Increasing the length leaves that projection zero.</p>",
+   "C": "<p>Radial field crosses the curved surface, while both caps see tangential field. The longer side collects more flux.</p>",
+   "D": "<p>The field at the chosen radius stays fixed, but the curved area and the enclosed charge both double.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "B",
   "page": 17,
-  "why": "<p>The radial field tends to zero as <span class=\"fl-inline\">1/s</span>, but its integral to infinity diverges. Between finite positive radii the voltage is well defined.</p><span class=\"fl-display\">\\phi(s_2)-\\phi(s_1)=-\\frac{\\lambda}{2\\pi\\epsilon_0}\\ln\\frac{s_2}{s_1}.</span><p>As <span class=\"fl-inline\">s_2</span> grows without bound, the logarithm grows without bound. Fix the reference at a finite radius for the ideal infinite line.</p>"
+  "why": "<p>The radial field tends to zero as <span class=\"fl-inline\">1/s</span>, but its integral to infinity diverges. Between finite positive radii the voltage is well defined.</p><span class=\"fl-display\">\\phi(s_2)-\\phi(s_1)=-\\frac{\\lambda}{2\\pi\\epsilon_0}\\ln\\frac{s_2}{s_1}.</span><p>As <span class=\"fl-inline\">s_2</span> grows without bound, the logarithm grows without bound. Fix the reference at a finite radius for the ideal infinite line.</p>",
+  "other": {
+   "A": "<p>The field actually tends to zero. The integral <span class=\"fl-inline\">\\int_s^R dr/r=\\ln(R/s)</span> still grows without bound as <span class=\"fl-inline\">R</span> increases.</p>",
+   "C": "<p>Pick any finite reference radius <span class=\"fl-inline\">s_0&gt;0</span>. Potential differences to other positive finite radii are well defined.</p>",
+   "D": "<p>The model assumes a nonzero charge per unit length. Its extension over arbitrarily large distances causes the reference problem.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "D",
   "page": 18,
-  "why": "<p>With <span class=\"fl-inline\">E(s)=K/s</span> for <span class=\"fl-inline\">K&gt;0</span>, integrating from <span class=\"fl-inline\">s</span> to <span class=\"fl-inline\">2s</span> gives a drop <span class=\"fl-inline\">K\\ln2</span>. From <span class=\"fl-inline\">2s</span> to <span class=\"fl-inline\">4s</span> the ratio of the endpoints is again two. The weaker field is integrated over a longer distance, leaving the same drop.</p>"
+  "why": "<p>With <span class=\"fl-inline\">E(s)=K/s</span> for <span class=\"fl-inline\">K&gt;0</span>, integrating from <span class=\"fl-inline\">s</span> to <span class=\"fl-inline\">2s</span> gives a drop <span class=\"fl-inline\">K\\ln2</span>. From <span class=\"fl-inline\">2s</span> to <span class=\"fl-inline\">4s</span> the ratio of the endpoints is again two. The weaker field is integrated over a longer distance, leaving the same drop.</p>",
+  "other": {
+   "A": "<p>The field points outward, so potential decreases when moving to a larger radius.</p>",
+   "B": "<p>The interval is twice as long as the first one. The weaker field is integrated over that longer path, preserving the drop.</p>",
+   "C": "<p>This would be the total change from <span class=\"fl-inline\">s</span> to <span class=\"fl-inline\">4s</span>. The requested interval begins at <span class=\"fl-inline\">2s</span>.</p>"
+  }
  },
  "MCQ-27": {
   "answer": "C",
