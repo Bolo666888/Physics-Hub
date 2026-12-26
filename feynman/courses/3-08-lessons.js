@@ -45,7 +45,7 @@ Feynman.add('3-08', 'lessons', [
     "body": "<p>Could an ideal lossless device first send <span class=\"fl-inline\">|a\\rangle</span> and <span class=\"fl-inline\">|b\\rangle</span> into two orthogonal states of the full apparatus with certainty? Use the inner product.</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>A unitary device preserves <span class=\"fl-inline\">\\langle Ua|Ub\\rangle=\\langle a|b\\rangle</span>. The initial overlap is nonzero, while orthogonal records would have zero overlap. No unitary mapping with the apparatus initially in the same state can implement that perfect deterministic separation.</p>"
+    "answer": "<p>No. Include the apparatus in its common ready state <span class=\"fl-inline\">|r\\rangle</span>. A lossless unitary evolution of the joint system preserves the input overlap.</p><span class=\"fl-display\">\\langle a,r|U^\\dagger U|b,r\\rangle=\\langle a|b\\rangle\\langle r|r\\rangle=\\frac{1+i}{2}.</span><p>Orthogonal records would make the left side zero. A device that always reports a definite label must sometimes make an error if the only information it receives is the prepared state.</p>"
    },
    {
     "body": "<p>A filter and preparation both have column <span class=\"fl-inline\">(1,i)^{\\mathsf T}/\\sqrt2</span>. What does the filter transmit? Which spurious result would follow from multiplying matching entries without conjugation?</p>",
@@ -101,7 +101,7 @@ Feynman.add('3-08', 'lessons', [
     "body": "<p>If a device discards the third channel and keeps the other two coherent, what normalized state describes the transmitted particles? What was the success probability?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>The surviving vector has norm <span class=\"fl-inline\">\\sqrt{1/3}</span>. Dividing by it gives <span class=\"fl-inline\">(|1\\rangle+i|2\\rangle)/\\sqrt2</span>. This normalization describes the survivors. The probability of entering that ensemble remains <span class=\"fl-inline\">1/3</span> of the original beam.</p>"
+    "answer": "<p>Let <span class=\"fl-inline\">P</span> project onto the two open channels. The probability of transmission is the squared norm before renormalization.</p><span class=\"fl-display\">P|\\psi\\rangle=\\frac{|1\\rangle+i|2\\rangle}{\\sqrt6},\\qquad p=\\frac{1+1}{6}=\\frac13.</span><p>Divide the transmitted vector by <span class=\"fl-inline\">\\sqrt p</span> to describe only the survivors.</p><span class=\"fl-display\">|\\psi_{\\rm out}\\rangle=\\frac{P|\\psi\\rangle}{\\sqrt p}=\\frac{|1\\rangle+i|2\\rangle}{\\sqrt2}.</span><p>The relative phase survives. Either open channel has probability <span class=\"fl-inline\">1/2</span> among transmitted particles and <span class=\"fl-inline\">1/6</span> per incident particle.</p>"
    },
    {
     "body": "<p>A beam in <span class=\"fl-inline\">|0\\rangle</span> meets two filters, one for <span class=\"fl-inline\">|0\\rangle</span> and one for <span class=\"fl-inline\">|+\\rangle=(|0\\rangle+|1\\rangle)/\\sqrt2</span>. What fraction survives in each order?</p>",
@@ -157,7 +157,7 @@ Feynman.add('3-08', 'lessons', [
     "body": "<p>A source instead chooses <span class=\"fl-inline\">|00\\rangle</span> or <span class=\"fl-inline\">|11\\rangle</span> by a fair coin. What measurement distinguishes that mixture from the coherent state?</p>",
     "heading": "Self-check",
     "kind": "check",
-    "answer": "<p>Analyze both systems in the <span class=\"fl-inline\">|\\pm\\rangle=(|0\\rangle\\pm|1\\rangle)/\\sqrt2</span> basis. The coherent state becomes <span class=\"fl-inline\">(|++\\rangle+|--\\rangle)/\\sqrt2</span> and still gives perfect agreement. Each product preparation in the mixture gives independent equal chances in this basis, so agreement occurs half the time.</p>"
+    "answer": "<p>Measure both systems in the <span class=\"fl-inline\">|\\pm\\rangle=(|0\\rangle\\pm|1\\rangle)/\\sqrt2</span> basis. When the two amplitudes add coherently, the opposite-sign terms cancel.</p><span class=\"fl-display\">\\frac{|00\\rangle+|11\\rangle}{\\sqrt2}=\\frac{|++\\rangle+|--\\rangle}{\\sqrt2}.</span><p>The two signs therefore agree on every trial. For either product state selected by the coin, each joint outcome has probability <span class=\"fl-inline\">1/4</span>, so the agreement probability is <span class=\"fl-inline\">1/4+1/4=1/2</span>. A single opposite-sign observation rules out the ideal coherent preparation.</p>"
    },
    {
     "body": "<p>Compare <span class=\"fl-inline\">(|00\\rangle+|01\\rangle+|10\\rangle+|11\\rangle)/2</span> with the state obtained by reversing only the last sign. Can both be written as products? Would a direct count of those four alternatives distinguish them?</p>",
@@ -219,7 +219,7 @@ Feynman.add('3-08', 'lessons', [
     "body": "<p>In units with <span class=\"fl-inline\">\\hbar=1</span>, a constant Hamiltonian has eigenvalues <span class=\"fl-inline\">0</span> and <span class=\"fl-inline\">1</span>. Prepare their equal superposition. Does inserting an identity resolution halfway through a time <span class=\"fl-inline\">\\pi</span> change the probability of returning to that state? Compare with an actual energy measurement halfway through.</p>",
     "heading": "Self-check - Reconstructing a two-pulse probability",
     "kind": "check",
-    "answer": "<p>The accumulated relative phase is <span class=\"fl-inline\">\\pi</span>, so the coherent return amplitude is <span class=\"fl-inline\">(1-1)/2=0</span>. An identity resolution changes nothing. An energy measurement prepares either eigenstate with probability <span class=\"fl-inline\">1/2</span>, and each passes the final test with probability <span class=\"fl-inline\">1/2</span>, giving total return probability <span class=\"fl-inline\">1/2</span>.</p>"
+    "answer": "<p>Each energy contributes a factor <span class=\"fl-inline\">1/2</span> from the preparation and final projection. Over two half intervals the upper level picks up the factor <span class=\"fl-inline\">(-i)^2</span>.</p><span class=\"fl-display\">P_{\\rm coherent}=\\left|\\frac12+\\frac12 e^{-i\\pi/2}e^{-i\\pi/2}\\right|^2=0.</span><p>Inserting an identity only labels the terms of that sum. An energy measurement leaves distinguishable records, so weight each conditional return probability by the chance of its record.</p><span class=\"fl-display\">P_{\\rm measured}=\\frac12\\cdot\\frac12+\\frac12\\cdot\\frac12=\\frac12.</span>"
    }
   ]
  },
@@ -331,7 +331,7 @@ Feynman.add('3-08', 'lessons', [
     "body": "<p>A tunneling doublet has measured separation <span class=\"fl-inline\">(E_a-E_s)/h=20\\,\\mathrm{GHz}</span>. When does a localized preparation first invert and when does its original population return? What changes if both levels are raised equally?</p>",
     "heading": "Self-check - Inversion time from line spacing",
     "kind": "check",
-    "answer": "<p>The period is <span class=\"fl-inline\">1/(20\\times10^9\\,\\mathrm{Hz})=50\\,\\mathrm{ps}</span>. Full inversion comes halfway through, at <span class=\"fl-inline\">25\\,\\mathrm{ps}</span>. A common shift gives both components the same additional phase and leaves both times unchanged.</p>"
+    "answer": "<p>The symmetric and antisymmetric components start with equal weights. A relative phase of <span class=\"fl-inline\">\\pi</span> interchanges the localized states, and <span class=\"fl-inline\">2\\pi</span> restores the initial population.</p><span class=\"fl-display\">P_{\\rm original}(t)=\\left|\\frac{1+e^{-2\\pi i\\nu t}}{2}\\right|^2=\\cos^2(\\pi\\nu t).</span><p>With <span class=\"fl-inline\">\\nu=20\\,\\mathrm{GHz}</span>, inversion occurs at <span class=\"fl-inline\">1/(2\\nu)=25\\,\\mathrm{ps}</span> and the first full return at <span class=\"fl-inline\">1/\\nu=50\\,\\mathrm{ps}</span>. Raising both energies by <span class=\"fl-inline\">C</span> multiplies the amplitude by <span class=\"fl-inline\">e^{-iCt/\\hbar}</span> and leaves both times unchanged.</p>"
    }
   ]
  },
