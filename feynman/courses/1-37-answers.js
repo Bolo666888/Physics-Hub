@@ -382,71 +382,71 @@ Feynman.add('1-37', 'answers', {
  "MCQ-39": {
   "answer": "C",
   "page": 17,
-  "why": "<p>Ordinary deletion changes a macroscopic record representation but does not reverse the many uncontrolled physical correlations created during measurement.</p><p>Decoherence concerns physical states, not human access to a file.</p>",
+  "why": "<p>Suppose the file and the environment both carry a record. Even if the file is reset to a common state, orthogonal environmental states still label the paths. An unsorted fringe requires coherence of the complete alternatives reaching the chosen event.</p>",
   "other": {
-   "A": "<p>Coherence is not restored by forgetting or file deletion.</p>",
-   "B": "<p>Past scattering dynamics are not time reversed.</p>",
-   "D": "<p>Electron amplitudes are not set to zero by deletion.</p>"
+   "A": "<p>Deleting the file leaves the other records correlated with the paths. Their distinguishability still suppresses interference.</p>",
+   "B": "<p>Changing a stored result does not apply the inverse scattering interaction to the electron and detector.</p>",
+   "D": "<p>Visibility depends on the overlap of the remaining records. There is no universal half-contrast rule for deleting one copy.</p>"
   }
  },
  "MCQ-40": {
   "answer": "A",
   "page": 17,
-  "why": "<p>When no complete-state record distinguishes the ways, their complex contributions lead to the same event and must be summed before applying <i>P=|φ|<sup>2</sup></i>.</p><p>It is the central superposition rule.</p>",
+  "why": "<p>Each route ends in the same state, so each contributes to its amplitude. Form the sum first and multiply by its complex conjugate.</p><span class=\"fl-display\">P=\\sum_j|a_j|^2+2\\sum_{i&lt;j}\\operatorname{Re}(a_i^*a_j).</span><p>For example, a pair of equal and opposite contributions cancels in the total.</p>",
   "other": {
-   "B": "<p>Post-measurement labels are not the predictive combination.</p>",
-   "C": "<p>Multiplying probabilities describes neither alternatives nor sequential conditional events here.</p>",
-   "D": "<p>Small amplitudes can be essential through interference.</p>"
+   "B": "<p>A sum of individual probabilities drops the cross terms between routes. It would be appropriate if the final states carried distinct records.</p>",
+   "C": "<p>A product can describe a sequence of conditional selections. Alternative histories reaching the same outcome are combined in a sum.</p>",
+   "D": "<p>This uses the largest possible resultant for given magnitudes. It ignores phase differences that can reduce the signal.</p>"
   }
  },
  "MCQ-41": {
   "answer": "D",
   "page": 17,
-  "why": "<p>Distinguishable final records define mutually exclusive complete events. An observer who ignores the record marginalizes by adding their nonnegative probabilities.</p><p>It is the exclusive-alternative rule.</p>",
+  "why": "<p>Each click in the bin belongs to exactly one recorded group. Summing the numbers of clicks over the groups and dividing by the total number of trials gives</p><span class=\"fl-display\">P(x)=\\sum_j P(x,j).</span><p>If the data are instead conditional on the marker, multiply <span class=\"fl-inline\">P(x\\mid j)</span> by <span class=\"fl-inline\">P(j)</span> before summing.</p>",
   "other": {
-   "A": "<p>Phase alone cannot combine exclusive recorded outcomes.</p>",
-   "B": "<p>Orthogonality removes the relevant cross term.</p>",
-   "C": "<p>Squaring probabilities is not the Born rule.</p>"
+   "A": "<p>This counts only the most frequent joint outcome and discards all other records associated with the bin.</p>",
+   "B": "<p>This produces positive interference terms between distinct records. The orthogonal final labels prevent those terms in unsorted data.</p>",
+   "C": "<p>Each joint probability is already a squared magnitude. Squaring the total again would generally reduce the measured probability.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 18,
-  "why": "<p>Total raw weight is <i>1+1+2=4</i>, so the third normalized probability is <i>2/4=1/2</i>.</p><p>It divides by the full weight sum.</p>",
+  "why": "<p>The total weight is <span class=\"fl-inline\">1+1+2=4</span>. Divide each weight by this same total, giving <span class=\"fl-inline\">(1/4,1/4,1/2)</span>. The third outcome therefore occurs as frequently on average as the first two combined.</p>",
   "other": {
-   "A": "<p>Raw weight is not yet a probability and exceeds one.</p>",
-   "B": "<p>It would follow from equal three-way weights.</p>",
-   "D": "<p>This is the probability of either first outcome.</p>"
+   "A": "<p>A raw weight can exceed one. A normalized probability cannot exceed one.</p>",
+   "B": "<p>This would give equal weight to the three labels. The third carries twice the weight of either of the others.</p>",
+   "D": "<p>This is the probability of either of the first two outcomes. The third has two units of weight.</p>"
   }
  },
  "MCQ-43": {
   "answer": "B",
   "page": 18,
-  "why": "<p>If every electron carried a fixed route and landing position independent of the other slit's state, the both-open distribution would be an ordinary mixture, contradicting the fringe.</p><p>It states exactly the simple model rejected.</p>",
+  "why": "<p>Write the single-slit bin probabilities as <span class=\"fl-inline\">p_1,p_2&gt;0</span>. Any mixture <span class=\"fl-inline\">wp_1+(1-w)p_2</span> with <span class=\"fl-inline\">0\\le w\\le1</span> is at least <span class=\"fl-inline\">\\min(p_1,p_2)&gt;0</span>. A coherent sum of amplitudes, by contrast, can be zero. The observation therefore excludes the unchanged-mixture prediction.</p>",
   "other": {
-   "A": "<p>More general contextual theories require additional assumptions and tests.</p>",
-   "C": "<p>Electron charge is measured independently and remains elementary.</p>",
-   "D": "<p>Empirical predictions do not uniquely select one interpretation.</p>"
+   "A": "<p>The comparison tests a specific prediction with fixed conditional distributions. It does not cover models that change the dynamics when the apparatus changes.</p>",
+   "C": "<p>Both are measured positive. A negative interference term can cancel their sum while every observed probability remains nonnegative.</p>",
+   "D": "<p>Several interpretations give the same probabilities for the two-slit setup. The observed pattern excludes predictions that disagree with it.</p>"
   }
  },
  "MCQ-44": {
   "answer": "A",
   "page": 18,
-  "why": "<p>Conditioning on marker result <i>m</i> selects (P(x|m)), which can differ from the unconditioned sum <i>Σ<sub>m</sub>P(m)P(x|m)</i>. Complementary subensembles may contain shifted fringes.</p><p>It describes how selection changes the statistical question.</p>",
+  "why": "<p>Selecting the marker result defines a conditional distribution.</p><span class=\"fl-display\">P(x\\mid m)=\\frac{P(x,m)}{P(m)}.</span><p>Different selected groups may show complementary fringes that cancel in the pooled counts. Weighting each conditional distribution by its group fraction restores <span class=\"fl-inline\">P(x)</span>.</p>",
   "other": {
-   "B": "<p>Fundamental constants do not depend on data filtering.</p>",
-   "C": "<p>Charge is unchanged by postselection.</p>",
-   "D": "<p>Every conditional distribution still requires normalization.</p>"
+   "B": "<p>The selection filters the sample being analyzed. Sorting the saved records leaves the original histogram unchanged.</p>",
+   "C": "<p>Postselection changes how many trials enter the subset, without changing the particles that reached the screen.</p>",
+   "D": "<p>Conditional probabilities must be normalized within the selected sample. The relevant denominator becomes the number of trials with that marker outcome.</p>"
   }
  },
  "MCQ-45": {
   "answer": "C",
   "page": 18,
-  "why": "<p>The idealization removes uncontrolled external variables and specifies relevant endpoints. It does not mean one particular outcome is certain.</p><p>It matches the operational definition used for amplitude rules.</p>",
+  "why": "<p>An ideal experiment states the input, the relevant transformations and the event counted at the output. For instance, an ideal coherent two-path setup excludes a stray photon that could record the path. The resulting prediction can still be a distribution over many outcomes.</p>",
   "other": {
-   "A": "<p>Quantum ideal experiments can remain intrinsically probabilistic.</p>",
-   "B": "<p>Apparatus can be massive and still well characterized.</p>",
-   "D": "<p>Probability is the primary predicted quantity.</p>"
+   "A": "<p>Even in an ideal interference experiment the incident state can have nonzero probabilities in several bins.</p>",
+   "B": "<p>If events are lost, a per-incident-particle model must include those outcomes. A distribution conditional on detection needs its own stated normalization.</p>",
+   "D": "<p>Distinct recorded outcomes remain exclusive in an ideal experiment. Idealization does not erase their physical differences.</p>"
   }
  },
  "MCQ-46": {

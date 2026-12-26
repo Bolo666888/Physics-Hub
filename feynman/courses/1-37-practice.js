@@ -459,84 +459,84 @@ Feynman.add('1-37', 'practice', {
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>Deleting a classical file containing an already decohered path record ordinarily</p>",
+   "prompt": "<p>A detector records each slit and leaves copies of that information in its surroundings. What happens if the visible file is deleted before the screen data are analyzed?</p>",
    "choices": [
-    "restores the original coherent interference automatically.",
-    "reverses photon scattering.",
-    "does not undo the physical environmental correlations.",
-    "makes both path amplitudes zero."
+    "The unsorted fringes return because the file can no longer be read.",
+    "The electron's momentum transfer to the detector is reversed.",
+    "The physical correlations with the surroundings can remain.",
+    "Each path regains half of its original interference contrast."
    ],
    "section": "6"
   },
   {
    "id": "MCQ-40",
    "page": 11,
-   "prompt": "<p>For an indistinguishable set of alternative ways to the same complete event, quantum mechanics says to</p>",
+   "prompt": "<p>Several coherent routes have amplitudes <span class=\"fl-inline\">a_j</span> for reaching the same complete final state. Which rule applies for general complex <span class=\"fl-inline\">a_j</span>?</p>",
    "choices": [
-    "add amplitudes before taking the absolute square.",
-    "add detector labels after measurement only.",
-    "multiply ordinary probabilities.",
-    "select the largest probability and discard the rest."
+    "<span class=\"fl-inline\">P=|\\sum_j a_j|^2</span>",
+    "<span class=\"fl-inline\">P=\\sum_j|a_j|^2</span>",
+    "<span class=\"fl-inline\">P=\\prod_j|a_j|^2</span>",
+    "<span class=\"fl-inline\">P=(\\sum_j |a_j|)^2</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>For exclusive alternatives stored in distinguishable final records, one should</p>",
+   "prompt": "<p>An experiment gives joint probabilities <span class=\"fl-inline\">p_j=P(x,j)</span> for one detector bin <span class=\"fl-inline\">x</span> and mutually exclusive records <span class=\"fl-inline\">j</span>. What is the probability of that bin if all records are accepted?</p>",
    "choices": [
-    "add their phases only.",
-    "interfere every record regardless of orthogonality.",
-    "square the sum of probabilities.",
-    "add the corresponding probabilities."
+    "<span class=\"fl-inline\">\\max_j p_j</span>",
+    "<span class=\"fl-inline\">(\\sum_j\\sqrt{p_j})^2</span>",
+    "<span class=\"fl-inline\">(\\sum_j p_j)^2</span>",
+    "<span class=\"fl-inline\">\\sum_j p_j</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Raw outcome probability weights are <i>1,1,2</i>. The normalized probability of the third outcome is</p>",
+   "prompt": "<p>Three mutually exclusive and exhaustive outcomes have raw probability weights <span class=\"fl-inline\">1,1,2</span>. What is the normalized probability of the third outcome?</p>",
    "choices": [
-    "<i>2</i>",
-    "<i>1/3</i>",
-    "<i>1/2</i>",
-    "<i>1/4</i>"
+    "<span class=\"fl-inline\">2</span>",
+    "<span class=\"fl-inline\">1/3</span>",
+    "<span class=\"fl-inline\">1/2</span>",
+    "<span class=\"fl-inline\">1/4</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>Which statement about the double slit is appropriately limited?</p>",
+   "prompt": "<p>With both slits open a detector bin is dark, even though each slit separately gives positive weight there. Which conclusion follows from this comparison?</p>",
    "choices": [
-    "It proves all conceivable hidden-variable theories false by itself.",
-    "It rules out a simple context-independent mixture of preassigned paths and landing points.",
-    "It proves electrons have no charge.",
-    "It determines which interpretation must be used."
+    "A particle description is impossible even if its dynamics depend on the other open slit.",
+    "A mixture of the unchanged single-slit distributions with positive route weights cannot explain that bin.",
+    "At least one of the two single-slit probabilities must be negative.",
+    "A unique interpretation of quantum mechanics has been selected."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-44",
    "page": 12,
-   "prompt": "<p>Postselecting on a marker outcome changes</p>",
+   "prompt": "<p>A two-slit experiment records the screen position <span class=\"fl-inline\">x</span> and a marker result <span class=\"fl-inline\">m</span>. What can change when the data are restricted to one marker result with <span class=\"fl-inline\">P(m)&gt;0</span>?</p>",
    "choices": [
-    "the conditional sample and therefore potentially its observed interference.",
-    "the numerical value of <i>h</i>.",
-    "the electron's elementary charge.",
-    "whether probabilities need normalization."
+    "The normalized distribution of screen positions in the selected subset.",
+    "The original unsorted counts recorded at the screen.",
+    "The number of electrons that had reached the screen before sorting.",
+    "The rule that the selected probabilities sum to one."
    ],
    "section": "7"
   },
   {
    "id": "MCQ-45",
    "page": 12,
-   "prompt": "<p>An ideal quantum experiment in this chapter means primarily one in which</p>",
+   "prompt": "<p>What is the main role of idealizing a quantum experiment in this chapter?</p>",
    "choices": [
-    "every single result is predetermined.",
-    "all apparatus is massless.",
-    "relevant initial and final conditions are specified without uncontrolled influences.",
-    "no probability is used."
+    "To ensure that every trial yields the same detector label.",
+    "To permit arbitrary losses without accounting for them.",
+    "To specify what is prepared and measured while excluding uncontrolled influences on the prediction.",
+    "To treat distinct detector outcomes as one coherent alternative."
    ],
    "section": "7"
   },
