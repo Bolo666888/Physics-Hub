@@ -2,7 +2,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-01": {
   "answer": "B",
   "page": 3,
-  "why": "<p>A differential equation relates an unknown function to derivatives with respect to one or more independent variables, so its solution is a function rather than one number.</p><p><b>Diagnostic connection:</b> Ask what kind of object is unknown. If the unknown is an entire time history <i>x(t)</i>, the equation can constrain slopes or curvatures at every time.</p>",
+  "why": "<p>A falling particle near Earth, with height measured upward, obeys <span class=\"fl-inline\">y''(t)=-g</span>. The equation constrains the curvature of an entire trajectory. Integrating twice gives</p><span class=\"fl-display\">y(t)=y_0+v_0t-\\tfrac12 gt^2.</span><p>Every choice of the constants <span class=\"fl-inline\">y_0</span> and <span class=\"fl-inline\">v_0</span> gives a function satisfying the equation. Initial height and velocity select one trajectory.</p>",
   "other": {
    "A": "<p>An algebraic equation can have only numbers and unknown constants, but a differential equation is specifically about a function and its rates of change.</p>",
    "C": "<p>\"Linear\" refers to the way the unknown function enters the operator. Curved sine and exponential graphs can solve linear differential equations.</p>",
@@ -12,9 +12,9 @@ Feynman.add('1-21', 'answers', {
  "MCQ-02": {
   "answer": "D",
   "page": 3,
-  "why": "<p>The unknown and its derivatives occur only to the first power with fixed coefficients, and the right side is zero.</p><p><b>Diagnostic connection:</b> Order, linearity, and homogeneity are separate classifications. A second-order equation can be linear or nonlinear, and a linear equation can be homogeneous or driven.</p>",
+  "why": "<p>Test how the unknown enters the equation, then look for an independent driving term. For <span class=\"fl-inline\">L[x]=x''+4x</span>, differentiation and multiplication by four both distribute over a linear combination.</p><span class=\"fl-display\">L[au+bv]=aL[u]+bL[v].</span><p>This establishes linearity for constant <span class=\"fl-inline\">a,b</span>. The equation <span class=\"fl-inline\">L[x]=0</span> is also homogeneous. The highest derivative makes it second order, a separate classification.</p>",
   "other": {
-   "A": "<p>The square <i>x<sup>2</sup></i> prevents superposition; substituting a sum generates a cross term that is absent for the individual functions.</p>",
+   "A": "<p>Substituting <span class=\"fl-inline\">u+v</span> in the square produces the extra term <span class=\"fl-inline\">2uv</span>. This breaks linearity even though there is no external drive.</p>",
    "B": "<p>This equation is linear, but the nonzero cosine on the right makes it nonhomogeneous or driven.</p>",
    "C": "<p>Multiplying <i>x</i> by its own second derivative is nonlinear in the unknown function.</p>"
   }
@@ -22,9 +22,9 @@ Feynman.add('1-21', 'answers', {
  "MCQ-03": {
   "answer": "A",
   "page": 4,
-  "why": "<p>A linear homogeneous operator maps any constant combination of two zero-output solutions to the same constant combination of zeros.</p><p><b>Diagnostic connection:</b> Superposition permits addition and constant multiplication. It does not permit arbitrary multiplication, squaring, or shifting by a constant unless separately verified.</p>",
+  "why": "<p>Put <span class=\"fl-inline\">y=5x_1-2x_2</span>. Differentiate twice, collect the terms belonging to each solution, and use the equation they satisfy.</p><span class=\"fl-display\">y''+9y=5(x_1''+9x_1)-2(x_2''+9x_2)</span><span class=\"fl-display\">=5(0)-2(0)=0.</span><p>For a counterexample to the sum of squares, take <span class=\"fl-inline\">x_1=\\cos3t</span> and <span class=\"fl-inline\">x_2=\\sin3t</span>. Their squares add to <span class=\"fl-inline\">1</span>, which gives a residual of <span class=\"fl-inline\">9</span>.</p>",
   "other": {
-   "B": "<p>Products of solutions are not guaranteed solutions; differentiating the product introduces cross terms.</p>",
+   "B": "<p>Choosing <span class=\"fl-inline\">\\sin3t</span> and <span class=\"fl-inline\">\\cos3t</span> gives the product <span class=\"fl-inline\">\\tfrac12\\sin6t</span>. Its angular frequency is twice the required value.</p>",
    "C": "<p>Squaring solutions is a nonlinear operation and generally creates constant and double-frequency terms.</p>",
    "D": "<p>A nonzero constant has second derivative zero but contributes <i>9(3)</i>, so it does not satisfy the homogeneous equation.</p>"
   }
@@ -32,7 +32,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-04": {
   "answer": "C",
   "page": 4,
-  "why": "<p>Linearity gives <i>L[x<sub>p</sub>+x<sub>h</sub>]=L[x<sub>p</sub>]+L[x<sub>h</sub>]=F(t)+0</i>.</p><p><b>Diagnostic connection:</b> This decomposition supplies the general driven solution: one particular response handles the input, while the homogeneous freedom enforces initial conditions.</p>",
+  "why": "<p>Apply the same linear operator to the two pieces. Only the particular response produces the drive.</p><span class=\"fl-display\">L[x_p+x_h]=L[x_p]+L[x_h]=F(t)+0.</span><p>For example, <span class=\"fl-inline\">x''+x=2</span> has the particular solution <span class=\"fl-inline\">2</span>. Adding <span class=\"fl-inline\">A\\cos t+B\\sin t</span> lets us fit the initial position and velocity while retaining the right-hand side <span class=\"fl-inline\">2</span>.</p>",
   "other": {
    "A": "<p>The particular part still produces <i>F(t)</i>, so adding a homogeneous motion cannot make the forcing disappear.</p>",
    "B": "<p>Only one summand produces the forcing; the homogeneous summand contributes zero rather than another copy of <i>F(t)</i>.</p>",
@@ -42,7 +42,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-05": {
   "answer": "C",
   "page": 4,
-  "why": "<p>A second-order linear oscillator solution contains two independent constants, commonly fixed by initial position and initial velocity.</p><p><b>Diagnostic connection:</b> Position alone is insufficient because the same position can be crossed in two directions. The pair <i>(x,v)</i> specifies a state for the ideal oscillator.</p>",
+  "why": "<p>Write the unforced oscillator solution with two independent constants and differentiate it. At the initial instant the sine vanishes and the cosine is one.</p><span class=\"fl-display\">x(t)=A\\cos\\omega_0t+B\\sin\\omega_0t,</span><span class=\"fl-display\">x(0)=A,\\qquad v(0)=\\omega_0 B.</span><p>Knowing the position fixes only <span class=\"fl-inline\">A</span>. Two trajectories with the same <span class=\"fl-inline\">A</span> and opposite nonzero <span class=\"fl-inline\">B</span> cross that position in opposite directions.</p>",
   "other": {
    "A": "<p>Derivatives do not each represent a new force. The second derivative here is acceleration, while forces enter through the modeled equation.</p>",
    "B": "<p>One reference instant is sufficient; two different state values can be specified at that same instant.</p>",
@@ -52,21 +52,21 @@ Feynman.add('1-21', 'answers', {
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>Differentiating twice multiplies the cosine by <i>-4<sup>2</sup>=-16</i>, so <i>x''+16x=0</i>.</p><p><b>Diagnostic connection:</b> Frequency is the square root of the coefficient multiplying displacement. Always verify a proposed solution through derivatives rather than visual resemblance.</p>",
+  "why": "<p>Each differentiation of a sinusoid brings down one factor of its angular frequency. Differentiating the proposed cosine twice gives</p><span class=\"fl-display\">x=3\\cos4t,\\qquad x'=-12\\sin4t,</span><span class=\"fl-display\">x''=-48\\cos4t=-16x.</span><p>The residual <span class=\"fl-inline\">x''+16x</span> vanishes at every time. The coefficient <span class=\"fl-inline\">16</span> is the square of the angular frequency.</p>",
   "other": {
-   "B": "<p>Its second derivative contributes <i>-16<sup>2</sup>x</i>, which does not cancel <i>16x</i>.</p>",
-   "C": "<p>The second derivative is <i>16x</i>, so the left side becomes <i>32x</i>, not zero.</p>",
+   "B": "<p>The second derivative would be <span class=\"fl-inline\">-16^2 x=-256x</span>, leaving the nonzero residual <span class=\"fl-inline\">-240x</span>.</p>",
+   "C": "<p>The real exponential has <span class=\"fl-inline\">x''=+16x</span>. An oscillation needs the opposite sign here.</p>",
    "D": "<p>A quadratic has constant second derivative, and <i>16x</i> remains time dependent.</p>"
   }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The cubic term fails the linear-operator test because the cube of a sum is not the sum of cubes.</p><p><b>Diagnostic connection:</b> Real springs and pendulums often acquire nonlinear terms at larger amplitude. Small-amplitude linearity is a domain-limited approximation, not a universal identity.</p>",
+  "why": "<p>Double a trial function <span class=\"fl-inline\">x(t)</span>. Both the acceleration and the linear spring term double, while the cubic term increases eightfold. With <span class=\"fl-inline\">L[x]=x''+\\omega_0^2x+\\alpha x^3</span>,</p><span class=\"fl-display\">L[2x]-2L[x]=6\\alpha x^3.</span><p>For nonzero <span class=\"fl-inline\">\\alpha</span> this generally prevents superposition. A linear approximation is still useful when <span class=\"fl-inline\">|\\alpha|x^2\\ll\\omega_0^2</span>.</p>",
   "other": {
    "A": "<p>A linear differential equation may be of first, second, or higher order; derivative order does not itself determine linearity.</p>",
    "B": "<p>Constant coefficients are fully compatible with linearity and often make solution methods simpler.</p>",
-   "C": "<p>A zero right side establishes homogeneity but does not guarantee linearity.</p>"
+   "C": "<p>A zero right-hand side indicates the absence of an external drive here. Linearity still depends on how the unknown function enters the left-hand side.</p>"
   }
  },
  "MCQ-08": {

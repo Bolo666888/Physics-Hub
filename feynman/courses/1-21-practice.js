@@ -6,7 +6,7 @@ Feynman.add('1-21', 'practice', {
    "prompt": "<p>Which statement correctly describes a differential equation?</p>",
    "choices": [
     "It can contain only numbers and unknown constants.",
-    "It relates an unknown function to one or more of its derivatives.",
+    "It constrains an unknown function through one or more of its derivatives.",
     "It is linear whenever its graph is a straight line.",
     "It never requires initial data."
    ],
@@ -15,35 +15,35 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Which equation is linear and homogeneous in <i>x(t)</i>?</p>",
+   "prompt": "<p>Which equation is linear and homogeneous in <span class=\"fl-inline\">x(t)</span>?</p>",
    "choices": [
-    "<i>x''+x<sup>2</sup>=0</i>",
-    "<i>x''+x=3cos t</i>",
-    "<i>xx''+x=0</i>",
-    "<i>x''+4x=0</i>"
+    "<span class=\"fl-inline\">x''+x^2=0</span>",
+    "<span class=\"fl-inline\">x''+x=3\\cos t</span>",
+    "<span class=\"fl-inline\">xx''+x=0</span>",
+    "<span class=\"fl-inline\">x''+4x=0</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 5,
-   "prompt": "<p>If <i>x<sub>1</sub></i> and <i>x<sub>2</sub></i> solve <i>x''+9x=0</i>, which function must also solve it?</p>",
+   "prompt": "<p>If <span class=\"fl-inline\">x_1</span> and <span class=\"fl-inline\">x_2</span> solve <span class=\"fl-inline\">x''+9x=0</span>, which function must also solve it?</p>",
    "choices": [
-    "<i>5x<sub>1</sub>-2x<sub>2</sub></i>",
-    "<i>x<sub>1</sub>x<sub>2</sub></i>",
-    "<i>x<sub>1</sub><sup>2</sup>+x<sub>2</sub> <sup>2</sup></i>",
-    "<i>x<sub>1</sub>+3</i>"
+    "<span class=\"fl-inline\">5x_1-2x_2</span>",
+    "<span class=\"fl-inline\">x_1x_2</span>",
+    "<span class=\"fl-inline\">x_1^2+x_2^2</span>",
+    "<span class=\"fl-inline\">x_1+3</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 5,
-   "prompt": "<p>If <i>x<sub>p</sub></i> solves <i>L[x]=F(t)</i> and <i>x<sub>h</sub></i> solves <i>L[x]=0</i> for a linear operator <i>L</i>, what does <i>x<sub>p</sub>+x<sub>h</sub></i> solve?</p>",
+   "prompt": "<p>For a linear operator <span class=\"fl-inline\">L</span> and a drive <span class=\"fl-inline\">F(t)</span> that is not identically zero, suppose <span class=\"fl-inline\">L[x_p]=F(t)</span> and <span class=\"fl-inline\">L[x_h]=0</span>. What does <span class=\"fl-inline\">x_p+x_h</span> solve?</p>",
    "choices": [
-    "<i>L[x]=0</i>",
-    "<i>L[x]=2F(t)</i>",
-    "<i>L[x]=F(t)</i>",
+    "<span class=\"fl-inline\">L[x]=0</span>",
+    "<span class=\"fl-inline\">L[x]=2F(t)</span>",
+    "<span class=\"fl-inline\">L[x]=F(t)</span>",
     "No definite equation follows."
    ],
    "section": "1"
@@ -63,19 +63,19 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>Which proposed function solves <i>x''+16x=0</i>?</p>",
+   "prompt": "<p>Which proposed function solves <span class=\"fl-inline\">x''+16x=0</span>?</p>",
    "choices": [
-    "<i>x=3cos4t</i>",
-    "<i>x=3cos16t</i>",
-    "<i>x=3e<sup>4t</sup></i>",
-    "<i>x=3t<sup>2</sup></i>"
+    "<span class=\"fl-inline\">x=3\\cos4t</span>",
+    "<span class=\"fl-inline\">x=3\\cos16t</span>",
+    "<span class=\"fl-inline\">x=3e^{4t}</span>",
+    "<span class=\"fl-inline\">x=3t^2</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which feature makes <i>x''+ω<sub>0</sub><sup>2</sup>x+α x<sup>3</sup>=0</i> nonlinear?</p>",
+   "prompt": "<p>With <span class=\"fl-inline\">\\alpha\\ne0</span>, which feature makes <span class=\"fl-inline\">x''+\\omega_0^2x+\\alpha x^3=0</span> nonlinear?</p>",
    "choices": [
     "It contains a second derivative.",
     "It contains a constant coefficient.",
