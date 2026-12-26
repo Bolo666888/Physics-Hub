@@ -99,11 +99,11 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-09",
    "page": 5,
-   "prompt": "<p>What is the perfect-conductor condition on cavity electric field?</p>",
+   "prompt": "<p>What boundary condition must an electromagnetic cavity mode satisfy on a perfectly conducting wall?</p>",
    "choices": [
-    "Every normal electric component vanishes.",
-    "Electric field must be uniform.",
-    "Magnetic field must be zero everywhere.",
+    "The normal electric field must vanish.",
+    "The electric field must be uniform throughout the cavity.",
+    "The tangential magnetic field must vanish.",
     "Its tangential component vanishes at the wall."
    ],
    "section": "3"
@@ -111,24 +111,24 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-10",
    "page": 5,
-   "prompt": "<p>Why are cavity frequencies discrete?</p>",
+   "prompt": "<p>Why are the natural frequencies of a closed, finite, perfectly conducting vacuum cavity discrete?</p>",
    "choices": [
     "Only standing fields satisfying all wall boundary conditions are self-consistent.",
-    "The speed of light is discrete.",
-    "Energy conservation forbids continuous frequency in free space.",
-    "Conductors eliminate phase."
+    "The vacuum wave speed can take only a discrete set of values.",
+    "Energy conservation permits only discrete frequencies even without walls.",
+    "Reflections erase phase information."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>What equation governs source-free cavity fields?</p>",
+   "prompt": "<p>Besides the conducting wall conditions, what equations must the fields of a source-free vacuum cavity mode satisfy?</p>",
    "choices": [
-    "Poisson's equation alone with arbitrary sources.",
-    "The electromagnetic wave equation together with divergence constraints.",
-    "A direct-current resistor law.",
-    "Only a scalar frequency table."
+    "Only the electrostatic equation for a scalar potential.",
+    "Maxwell's curl equations and the two zero-divergence conditions.",
+    "Independent wave equations with no relation between field components.",
+    "The two zero-divergence conditions alone."
    ],
    "section": "3"
   },
@@ -147,7 +147,7 @@ Feynman.add('2-23', 'practice', {
   {
    "id": "MCQ-13",
    "page": 6,
-   "prompt": "<p>What does a cavity mode label specify?</p>",
+   "prompt": "<p>In an ideal cavity, what does a complete mode label identify, including polarization when needed?</p>",
    "choices": [
     "Only total stored energy.",
     "Only wall material.",
@@ -162,32 +162,32 @@ Feynman.add('2-23', 'practice', {
    "prompt": "<p>What causes geometric degeneracy in a symmetric cavity?</p>",
    "choices": [
     "All fields become zero.",
-    "Loss makes every frequency identical.",
+    "Loss makes nearby resonance lines overlap.",
     "Different index arrangements can give the same squared wave number.",
-    "Only one mode exists."
+    "A single pattern can oscillate with several amplitudes."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-15",
    "page": 6,
-   "prompt": "<p>Can every nonnegative integer triple be used for every TE and TM family?</p>",
+   "prompt": "<p>In a rectangular conducting cavity, can every nonnegative integer triple label a nonzero mode in both the TE and TM families relative to <span class=\"fl-inline\">z</span>?</p>",
    "choices": [
-    "Yes, including the all-zero field.",
-    "No; Maxwell constraints and zero-index restrictions remove trivial or invalid cases.",
-    "Only negative indices are allowed.",
-    "Mode indices have no physical meaning."
+    "Yes, including the all-zero triple.",
+    "No. The wall conditions and Maxwell equations impose family-specific restrictions.",
+    "No. At least one index must be negative.",
+    "Yes, provided at least one index is nonzero."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-16",
    "page": 7,
-   "prompt": "<p>What is mode orthogonality useful for?</p>",
+   "prompt": "<p>What does mode orthogonality allow in an ideal linear cavity?</p>",
    "choices": [
-    "Making all fields parallel.",
-    "Eliminating boundary conditions.",
-    "Turning loss into gain.",
+    "Concluding that different modal fields are perpendicular at every point.",
+    "Omitting the wall conditions when constructing eigenmodes.",
+    "Ruling out equal eigenfrequencies for distinct modes.",
     "Expanding a general field into independently evolving ideal modal amplitudes."
    ],
    "section": "4"

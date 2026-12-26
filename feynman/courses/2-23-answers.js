@@ -82,42 +82,82 @@ Feynman.add('2-23', 'answers', {
  "MCQ-09": {
   "answer": "D",
   "page": 7,
-  "why": "<p>A perfect conductor supports no tangential electric field in its interior. Apply Faraday’s law to a narrow rectangular loop straddling the surface. The flux term vanishes as the loop becomes thin, so the tangential field on the cavity side must also vanish.</p>"
+  "why": "<p>A perfect conductor supports no tangential electric field in its interior. Apply Faraday’s law to a narrow rectangular loop straddling the surface. The flux term vanishes as the loop becomes thin, so the tangential field on the cavity side must also vanish.</p>",
+  "other": {
+   "A": "<p>Surface charge on a conducting wall supports a normal electric field on the cavity side.</p>",
+   "B": "<p>The electric field can have nodes and antinodes in the interior. The wall condition constrains its tangential components only at the surface.</p>",
+   "C": "<p>A tangential magnetic field at the wall can be supported by a surface current.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "A",
   "page": 8,
-  "why": "<p>A wave must return to the same phase after a round trip including reflections. For two parallel conducting walls the allowed transverse patterns fit a whole number of half wavelengths. The remaining walls impose further restrictions on the wave vector.</p>"
+  "why": "<p>A wave must return to the same phase after a round trip including reflections. For two parallel conducting walls the allowed transverse patterns fit a whole number of half wavelengths. The remaining walls impose further restrictions on the wave vector.</p>",
+  "other": {
+   "B": "<p>The same wave speed applies to all the modes of an empty cavity. Their wavelengths differ because each pattern must fit the walls.</p>",
+   "C": "<p>In free space waves of continuously varying frequency conserve energy. The restrictions arise when the field must satisfy enclosing boundaries.</p>",
+   "D": "<p>Reflection changes phase in a definite way. The phase on return is essential to the standing-wave condition.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 8,
-  "why": "<p>Maxwell’s curl equations give wave equations for the electric and magnetic fields. In empty space Gauss’s laws also impose <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span> and <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>. A trial field must satisfy these conditions as well as the walls.</p>"
+  "why": "<p>Maxwell’s curl equations give wave equations for the electric and magnetic fields. In empty space Gauss’s laws also impose <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span> and <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>. A trial field must satisfy these conditions as well as the walls.</p>",
+  "other": {
+   "A": "<p>A static scalar potential alone cannot describe the electric field induced by a time-varying magnetic field.</p>",
+   "C": "<p>A scalar wave equation for each component by itself also admits fields with nonzero divergence. Vacuum modes must satisfy the Gauss constraints.</p>",
+   "D": "<p>The divergence equations alone allow many time dependences. Maxwell's curl equations tie the electric and magnetic oscillations together.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Scaling the cavity by two lets the same mode pattern fit with twice the wavelength. In an unchanged nondispersive medium, <span class=\"fl-inline\">f=v/\\lambda</span> then gives half the original frequency for each mode.</p>"
+  "why": "<p>Scaling the cavity by two lets the same mode pattern fit with twice the wavelength. In an unchanged nondispersive medium, <span class=\"fl-inline\">f=v/\\lambda</span> then gives half the original frequency for each mode.</p>",
+  "other": {
+   "B": "<p>Doubling the frequency would halve the wavelength. The same pattern in a larger cavity requires longer waves.</p>",
+   "C": "<p>The propagation speed stays fixed. The length of a round trip doubles, so the time for that trip doubles too.</p>",
+   "D": "<p>Although the mode equation contains squared wave numbers, frequency is proportional to the magnitude of the wave vector.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 10,
-  "why": "<p>A complete mode label identifies a solution of the vector field equations and boundary conditions, including its polarization when needed. Its spatial shape and frequency are fixed. The drive determines how strongly that pattern is excited.</p>"
+  "why": "<p>A complete mode label identifies a solution of the vector field equations and boundary conditions, including its polarization when needed. Its spatial shape and frequency are fixed. The drive determines how strongly that pattern is excited.</p>",
+  "other": {
+   "A": "<p>Energy depends on the amplitude. The same mode can hold different amounts of energy as the drive changes.</p>",
+   "B": "<p>Different modes share the same cavity walls. Their numbers and positions of nodes distinguish them.</p>",
+   "C": "<p>A drive can couple to several modes, and each mode still has a natural frequency when the drive is removed.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "C",
   "page": 10,
-  "why": "<p>In a rectangular cavity the squared wave number contains <span class=\"fl-inline\">(m\\pi/a)^2+(n\\pi/b)^2</span>. When <span class=\"fl-inline\">a=b</span>, exchanging two different allowed indices leaves the sum unchanged. The patterns can differ while the frequencies agree.</p>"
+  "why": "<p>In a rectangular cavity the squared wave number contains <span class=\"fl-inline\">(m\\pi/a)^2+(n\\pi/b)^2</span>. When <span class=\"fl-inline\">a=b</span>, exchanging two different allowed indices leaves the sum unchanged. The patterns can differ while the frequencies agree.</p>",
+  "other": {
+   "A": "<p>A degenerate frequency supports multiple independent nonzero patterns. The zero field has no defined mode frequency.</p>",
+   "B": "<p>Loss broadens resonance lines. Two lines can overlap without their underlying lossless eigenfrequencies being equal.</p>",
+   "D": "<p>Degeneracy requires at least two independent modes at the same frequency. A single mode cannot supply that pair.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>An allowed set of indices must produce a nonzero field satisfying the wall and divergence conditions. In a rectangular cavity, for example, a TM mode relative to <span class=\"fl-inline\">z</span> has a longitudinal electric field with sine factors in both transverse directions. A zero transverse index makes it vanish.</p>"
+  "why": "<p>An allowed set of indices must produce a nonzero field satisfying the wall and divergence conditions. In a rectangular cavity, for example, a TM mode relative to <span class=\"fl-inline\">z</span> has a longitudinal electric field with sine factors in both transverse directions. A zero transverse index makes it vanish.</p>",
+  "other": {
+   "A": "<p>The all-zero field solves the homogeneous equations at any frequency. It cannot represent an oscillating mode with finite energy.</p>",
+   "C": "<p>Nonnegative indices count standing-wave variations. A negative sign in a sine factor can be absorbed into the amplitude.</p>",
+   "D": "<p>A nonzero triple can still make a required sine factor vanish everywhere. The relevant restrictions depend on the polarization family.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Orthogonality lets a field be projected onto one ideal mode while the contributions of other orthogonal modes integrate to zero. Each expansion coefficient can then be evolved using its own oscillator equation.</p>"
+  "why": "<p>Orthogonality lets a field be projected onto one ideal mode while the contributions of other orthogonal modes integrate to zero. Each expansion coefficient can then be evolved using its own oscillator equation.</p>",
+  "other": {
+   "A": "<p>Orthogonality concerns an integral over the whole cavity. At one position the two field vectors can even point in the same direction.</p>",
+   "B": "<p>The mode functions already satisfy the boundary conditions. Those conditions are used to derive the orthogonality relation.</p>",
+   "C": "<p>Even modes at the same frequency can be chosen orthogonal. The projection uses their different spatial patterns.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "C",
