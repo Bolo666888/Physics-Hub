@@ -196,7 +196,7 @@ Feynman.add('1-15', 'answers', {
   "other": {
    "B": "<p>Only spacelike-separated events can be simultaneous in some material inertial frame.</p>",
    "C": "<p>Coordinate time is operationally meaningful once a frame and synchronization are specified.</p>",
-   "D": "<p>Relativity rejects controllable instantaneous propagation.</p>"
+   "D": "<p>An instantaneous controllable signal would connect spacelike-separated events. For a nonzero separation, other inertial frames could then reverse their time order.</p>"
   }
  },
  "MCQ-21": {

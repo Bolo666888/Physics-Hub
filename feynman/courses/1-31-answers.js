@@ -422,7 +422,7 @@ Feynman.add('1-31', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 18,
-  "why": "<span class=\"fl-display\">E_{\\mathrm{disk}}\\simeq-E_{\\mathrm{hole}}.</span><p>Squaring magnitudes gives approximately equal diffracted intensities.</p><p>A global minus sign changes phase by <i>π</i> but not isolated intensity.</p>",
+  "why": "<p>In scalar diffraction, the opening and its complementary obstacle together reproduce the unobstructed incident field by linearity.</p><span class=\"fl-display\">E_{\\mathrm{disk}}+E_{\\mathrm{hole}}=E_{\\mathrm{free}}.</span><p>Away from the direct beam in the far field, <span class=\"fl-inline\">E_{\\mathrm{free}}</span> is negligible, leaving</p><span class=\"fl-display\">E_{\\mathrm{disk}}\\simeq-E_{\\mathrm{hole}}.</span><p>The minus sign changes the relative phase by <span class=\"fl-inline\">\\pi</span>. Taking the squared magnitude gives approximately equal intensities there. Near the forward beam one must retain the unobstructed contribution.</p>",
   "other": {
    "A": "<p>A small disk and a hole have drastically different total forward transmission, so equal total power is not the basis.</p>",
    "B": "<p>Induced currents on the disk are exactly what produce its scattered field.</p>",
