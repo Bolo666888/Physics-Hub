@@ -181,7 +181,7 @@ Feynman.add('2-21', 'lessons', [
     "heading": "Self-check · A common denominator and a false maximum",
     "kind": "check",
     "body": "<p>A line as in the worked example has <span class=\"fl-inline\">L=2\\lambda</span> and is viewed at <span class=\"fl-inline\">60^\\circ</span> to its axis. All distances differ from <span class=\"fl-inline\">R</span> by a tiny fraction of <span class=\"fl-inline\">R</span>. Would replacing every retarded time by <span class=\"fl-inline\">t-R/c</span> preserve the far-field prediction?</p>",
-    "answer": "<p>The end-to-end path difference is <span class=\"fl-inline\">L\\cos60^\\circ=\\lambda</span>. The source phases sampled at a fixed detector time cover a full cycle. Thus <span class=\"fl-inline\">u=\\pi</span> and <span class=\"fl-inline\">\\sin u/u=0</span>. A common delay would align all contributions and predict the maximum amplitude. The inverse-distance approximation and the common-delay approximation have different accuracy requirements.</p>"
+    "answer": "<p>The fractional change in distance is small, but the end-to-end path difference is <span class=\"fl-inline\">L\\cos60^\\circ=\\lambda</span>. The phases therefore span a full cycle. The normalized amplitude is</p><span class=\"fl-display\">\\frac{A(60^\\circ)}{A(90^\\circ)}\\simeq\\frac{\\sin u}{u}=0,\\qquad u=\\frac{\\pi L\\cos60^\\circ}{\\lambda}=\\pi.</span><p>Replacing every retarded time by <span class=\"fl-inline\">t-R/c</span> would put all terms in phase and predict a ratio of one. A small error compared with <span class=\"fl-inline\">R</span> can still be large compared with the wavelength.</p>"
    }
   ]
  },
@@ -235,7 +235,7 @@ Feynman.add('2-21', 'lessons', [
     "heading": "Self-check · Power in one polar cap",
     "kind": "check",
     "body": "<p>What fraction of the power is emitted into the cap <span class=\"fl-inline\">0\\le\\theta&lt;60^\\circ</span>? Would an isotropic source send more or less into it?</p>",
-    "answer": "<p>The two caps are related by reflection and share what is left after removing the band. Each receives <span class=\"fl-inline\">(1-11/16)/2=5/32</span>. An isotropic source sends the fraction <span class=\"fl-inline\">(1-\\cos60^\\circ)/2=1/4</span> into the same solid angle. The dipole sends less because of the axial node.</p>"
+    "answer": "<p>The equatorial band receives <span class=\"fl-inline\">11/16</span> of the power. The two remaining polar caps are mirror images and therefore share the rest equally,</p><span class=\"fl-display\">\\frac{P_{\\rm cap}}{P_{\\rm all}}=\\frac12\\left(1-\\frac{11}{16}\\right)=\\frac5{32}.</span><p>For an isotropic source the fraction is the solid-angle fraction <span class=\"fl-inline\">(1-\\cos60^\\circ)/2=1/4</span>. The dipole sends less into this cap because its radiation vanishes along the axis.</p>"
    }
   ]
  },

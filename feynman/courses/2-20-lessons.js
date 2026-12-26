@@ -185,7 +185,7 @@ Feynman.add('2-20', 'lessons', [
     "body": "<p><b>Question.</b> Does a vivid picture become scientifically useful merely by being intuitive?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> No. A useful picture links its features to measurable quantities. For example, a drawing of a traveling electric field should predict which of two separated probes records a crest first and the delay between them. In vacuum the predicted delay along the propagation direction is the separation divided by <span class=\"fl-inline\">c</span>. A picture that gets that order wrong fails a direct test.</p>"
+    "answer": "<p>Intuition can suggest a model. A useful model also makes predictions that can fail. For instance, draw a wave crest propagating in vacuum toward two probes on the same ray, with B a distance <span class=\"fl-inline\">d</span> beyond A. The predicted delay is</p><span class=\"fl-display\">t_B-t_A=\\frac dc\\approx10.0\\,\\mathrm{ns}\\quad\\text{for }d=3.00\\,\\mathrm m.</span><p>Probe A should record the crest first. Increasing the separation should increase the delay in proportion. Repeating at a second distance helps separate propagation from a constant mismatch between the clocks.</p>"
    }
   ]
  },
