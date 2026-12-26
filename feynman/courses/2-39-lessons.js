@@ -234,7 +234,7 @@ Feynman.add('2-39', 'lessons', [
     "heading": "Self-check · Can a fully recovered specimen have dissipated work?",
     "kind": "check",
     "body": "<p>For the parallel element in the pulse example, how much work per volume has the source supplied by the release time? How much is still stored in the spring then, and where does it go during recovery?</p>",
-    "answer": "<p>At fixed stress the work per volume is <span class=\"fl-inline\">\\sigma_0 e_V(T)=2.00\\,\\mathrm{kJ/m^3}</span>. The spring holds <span class=\"fl-inline\">Ye_V(T)^2/2=0.50\\,\\mathrm{kJ/m^3}</span>. The dashpot has already dissipated the remaining <span class=\"fl-inline\">1.50\\,\\mathrm{kJ/m^3}</span>. After release the external stress is zero, so the returning spring does no work on the source. Its remaining energy is dissipated in the dashpot as the strain tends to zero.</p>"
+    "answer": "<p>The parallel element reaches strain <span class=\"fl-inline\">e_V(T)=0.00100</span> at release. During loading the constant external stress multiplies the entire strain change. In the spring the stress grows linearly with strain. The two areas per unit volume are</p><span class=\"fl-display\">w_{\\rm in}=\\sigma_0 e_V(T)=2.00\\,\\mathrm{kJ/m^3},</span><span class=\"fl-display\">u_{\\rm spring}=\\tfrac12Y e_V(T)^2=0.50\\,\\mathrm{kJ/m^3}.</span><p>The dashpot has already dissipated <span class=\"fl-inline\">1.50\\,\\mathrm{kJ/m^3}</span>. After release the external stress is zero, so no work returns to the source. The remaining <span class=\"fl-inline\">0.50\\,\\mathrm{kJ/m^3}</span> is dissipated as the spring drives the dashpot back toward zero strain.</p>"
    }
   ]
  },

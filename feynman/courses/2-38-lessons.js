@@ -173,7 +173,7 @@ Feynman.add('2-38', 'lessons', [
     "heading": "Self-check · Balance the transmitted power",
     "kind": "check",
     "body": "<p>For the same junction the traveling-wave power at fixed frequency and material is proportional to <span class=\"fl-inline\">J_p|\\phi|^2</span>. Check the balance. What changes if the wave approaches from the thin side?</p>",
-    "answer": "<p>From the thick side the reflected power fraction is <span class=\"fl-inline\">(3/5)^2=9/25</span> and the transmitted fraction is <span class=\"fl-inline\">(1/4)(8/5)^2=16/25</span>. The two sum to one. Reversing incidence gives <span class=\"fl-inline\">r=-3/5</span> and <span class=\"fl-inline\">t=2/5</span>. The moment ratio in the power calculation becomes four, so transmission is still <span class=\"fl-inline\">4(2/5)^2=16/25</span>.</p>"
+    "answer": "<p>Reflected and incident waves share the same shaft, so the reflected power fraction is <span class=\"fl-inline\">r^2=9/25</span>. Across the joint, include the ratio of polar moments in the power carried by a given twist amplitude,</p><span class=\"fl-display\">\\frac{P_t}{P_i}=\\frac{J_2}{J_1}|t|^2=\\frac14\\left(\\frac85\\right)^2=\\frac{16}{25}.</span><p>The two fractions sum to one. Incidence from the thin side gives <span class=\"fl-inline\">r=-3/5</span> and <span class=\"fl-inline\">t=1+r=2/5</span>. The reflected twist changes sign and the moment ratio becomes four. Thus <span class=\"fl-inline\">4(2/5)^2=16/25</span> of the power still gets through.</p>"
    }
   ]
  },
