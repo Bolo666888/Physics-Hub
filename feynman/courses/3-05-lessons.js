@@ -408,7 +408,7 @@ Feynman.add('3-05', 'lessons', [
     "heading": "Self-check · Measuring only the square",
     "kind": "check",
     "body": "<p>Prepare <span class=\"fl-inline\">(|+\\rangle+|-\\rangle)/\\sqrt2</span>. Compare the probability of returning to this state after an ideal measurement of <span class=\"fl-inline\">S_z^2</span> alone and after a measurement that also records the sign but leaves the sign unread.</p>",
-    "answer": "<p>The square gives <span class=\"fl-inline\">\\hbar^2</span> with certainty, and its projector leaves the entire state unchanged. The return probability is one. With a sign record the two outcomes have equal weight and each has return probability <span class=\"fl-inline\">1/2</span>. The mixture therefore returns with probability <span class=\"fl-inline\">1/2</span>.</p>"
+    "answer": "<p>The state lies entirely in the <span class=\"fl-inline\">\\hbar^2</span> eigenspace of <span class=\"fl-inline\">S_z^2</span>. The projector onto that whole space preserves both amplitudes and their relative phase, so the return probability is one.</p><p>Recording the sign leaves two orthogonal records. Ignoring the records means averaging the two return probabilities,</p><span class=\"fl-display\">P_{\\rm return}=\\tfrac12|\\langle\\psi|+\\rangle|^2+\\tfrac12|\\langle\\psi|-\\rangle|^2=\\tfrac12.</span><p>The squared spin has the same value in both experiments. The sign measurement removes the coherence inside that eigenspace.</p>"
    }
   ]
  },
@@ -476,7 +476,7 @@ Feynman.add('3-05', 'lessons', [
     "heading": "Self-check · Rotating complex Cartesian components",
     "kind": "check",
     "body": "<p>Start with <span class=\"fl-inline\">C_+=1</span> and <span class=\"fl-inline\">C_0=C_-=0</span>. The axes turn through <span class=\"fl-inline\">\\beta=\\pi/2</span> about <span class=\"fl-inline\">z</span>. Compute <span class=\"fl-inline\">C'_x</span> and <span class=\"fl-inline\">C'_y</span> both from the diagonal phase matrix and by rotating the Cartesian components.</p>",
-    "answer": "<p>The new spin components are <span class=\"fl-inline\">(i,0,0)</span>, giving <span class=\"fl-inline\">C'_x=-i/\\sqrt2</span> and <span class=\"fl-inline\">C'_y=1/\\sqrt2</span>. The old Cartesian pair was <span class=\"fl-inline\">(-1/\\sqrt2,-i/\\sqrt2)</span>. A quarter-turn of the axes takes <span class=\"fl-inline\">(C_x,C_y)</span> to <span class=\"fl-inline\">(C_y,-C_x)</span>, reproducing both signs.</p>"
+    "answer": "<p>The positive component gains <span class=\"fl-inline\">e^{i\\pi/2}=i</span>, giving <span class=\"fl-inline\">(i,0,0)</span> in spin coordinates. Substitution in the Cartesian definitions gives</p><span class=\"fl-display\">C'_x=-\\frac i{\\sqrt2},\\qquad C'_y=-\\frac{i(i)}{\\sqrt2}=\\frac1{\\sqrt2}.</span><p>The original Cartesian pair was <span class=\"fl-inline\">(-1/\\sqrt2,-i/\\sqrt2)</span>. A passive quarter turn about <span class=\"fl-inline\">z</span> sends <span class=\"fl-inline\">(C_x,C_y)</span> to <span class=\"fl-inline\">(C_y,-C_x)</span>, reproducing both signs.</p>"
    }
   ]
  },
@@ -544,7 +544,7 @@ Feynman.add('3-05', 'lessons', [
     "heading": "Self-check · A mask in an unpolarized beam",
     "kind": "check",
     "body": "<p>A mask passes two of three basis states of an unpolarized beam. After the mask, a detector accepts the normalized equal sum of those two states. What fraction of the incident beam arrives, and what fraction of the transmitted beam?</p>",
-    "answer": "<p>Each passed input has weight <span class=\"fl-inline\">1/3</span> and probability <span class=\"fl-inline\">1/2</span> to pass the final test. The total is <span class=\"fl-inline\">2(1/3)(1/2)=1/3</span> per incident atom. The mask transmitted <span class=\"fl-inline\">2/3</span> of the original beam. Dividing gives <span class=\"fl-inline\">1/2</span> per transmitted atom. The mask has left a mixture of two states.</p>"
+    "answer": "<p>The two transmitted inputs are incoherent and each has initial weight <span class=\"fl-inline\">1/3</span>. The final detector has squared overlap <span class=\"fl-inline\">1/2</span> with each one. The probability per incident particle is</p><span class=\"fl-display\">P_{\\rm incident}=2\\left(\\frac13\\right)\\left(\\frac12\\right)=\\frac13.</span><p>The mask transmits <span class=\"fl-inline\">2/3</span>, so the probability conditional on transmission is <span class=\"fl-inline\">(1/3)/(2/3)=1/2</span>. The mask leaves an equal mixture of the two states. A pure equal superposition with the detector's phase would instead pass that last test with certainty.</p>"
    }
   ]
  },
