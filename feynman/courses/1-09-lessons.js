@@ -217,7 +217,7 @@ Feynman.add('1-09', 'lessons', [
     "heading": "Initial conditions select one motion"
    },
    {
-    "body": "<p>Let <i>ω=2.00 s<sup>−1</sup></i>, <i>x(0)=0.300 m</i>, <i>v(0)=-0.400 m s<sup>−1</sup></i>, and <i>Δ t=0.0500 s</i>.</p><p>At <i>t=0</i>,</p><span class=\"fl-display\">a(0)=-\\omega^2x(0)=-(2.00)^2(0.300)=-1.20\\ \\mathrm{m\\,s^{-2}}</span><p>Using beginning-of-step values,</p><span class=\"fl-display\">x(0.0500)\\approx0.300+(-0.400)(0.0500)=0.280\\ \\mathrm m</span><span class=\"fl-display\">v(0.0500)\\approx-0.400+(-1.20)(0.0500)=-0.460\\ \\mathrm{m\\,s^{-1}}</span><p><b>Interpretation.</b> The cart begins at positive <i>x</i> while moving toward negative <i>x</i>. The negative acceleration makes that negative velocity more negative, so it speeds toward equilibrium.</p><p><b>Exact comparison.</b></p><span class=\"fl-display\">x_{\\mathrm{exact}}(0.0500)=0.300\\cos(0.100)-\\frac{0.400}{2.00}\\sin(0.100)\\approx0.2785\\ \\mathrm m</span><p>The approximate position is high by about <i>0.0015 m</i>.</p><p><b>Reasonableness check.</b> A <i>0.0500 s</i> step is one-sixty-third of the period <i>T=π s</i>, so a millimeter-scale first-step position error is plausible.</p>",
+    "body": "<p>For the oscillator <span class=\"fl-inline\">\\ddot x=-\\omega^2 x</span> use <span class=\"fl-inline\">\\omega=2.00\\,\\mathrm{s^{-1}}</span>, <span class=\"fl-inline\">x(0)=0.300\\,\\mathrm m</span>, <span class=\"fl-inline\">v(0)=-0.400\\,\\mathrm{m/s}</span> and <span class=\"fl-inline\">\\Delta t=0.0500\\,\\mathrm s</span>. Estimate the state one step later with the forward Euler rule.</p><p><b>Solution.</b> Evaluate the right side at the initial position. This gives the rate at which velocity is changing.</p><span class=\"fl-display\">a(0)=-\\omega^2x(0)=-(2.00)^2(0.300)=-1.20\\ \\mathrm{m\\,s^{-2}}</span><p>Use the initial velocity for the position update. Use the initial acceleration for the velocity update. Both increments start at the same instant.</p><span class=\"fl-display\">x(0.0500)\\approx0.300+(-0.400)(0.0500)=0.280\\ \\mathrm m</span><span class=\"fl-display\">v(0.0500)\\approx-0.400+(-1.20)(0.0500)=-0.460\\ \\mathrm{m\\,s^{-1}}</span><p>The negative acceleration initially increases the speed because the cart is already moving toward negative <span class=\"fl-inline\">x</span>. To check the position, use the exact solution <span class=\"fl-inline\">x(t)=x_0\\cos(\\omega t)+(v_0/\\omega)\\sin(\\omega t)</span>.</p><span class=\"fl-display\">x_{\\mathrm{exact}}(0.0500)=0.300\\cos(0.100)-\\frac{0.400}{2.00}\\sin(0.100)\\approx0.2785\\ \\mathrm m</span><p>The approximate position is high by about <span class=\"fl-inline\">0.0015\\,\\mathrm m</span>. The omitted bending of the path begins with <span class=\"fl-inline\">\\tfrac12a_0(\\Delta t)^2=-0.00150\\,\\mathrm m</span>, consistent with that error even for a step of only about one sixty-third of a period.</p>",
     "heading": "Worked Example 10 - Reading a local dynamical rule",
     "kind": "example"
    },
@@ -230,10 +230,16 @@ Feynman.add('1-09', 'lessons', [
     "heading": "Why the small-step formulas are approximations"
    },
    {
-    "body": "<p>Two particles have the same position in the same force field but different velocities. Do they have the same future?</p>",
+    "body": "<p>Two particles have the same position in the same force field but different velocities. When must their instantaneous accelerations agree? Would that guarantee the same future motion?</p>",
     "heading": "Concept Check 5",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> They have the same instantaneous acceleration if the force depends only on position, but different states and therefore different subsequent trajectories. If the force also depends on velocity, even their instantaneous accelerations may differ.</p>"
+    "answer": "<p>For the same mass and a force depending only on position at that instant, both have <span class=\"fl-inline\">\\mathbf a=\\mathbf F(\\mathbf x)/m</span>. With different masses a common force need not give a common acceleration. If the acceleration law itself depends only on position, as in ideal free fall, equal positions suffice. A velocity-dependent force can also make the initial accelerations different.</p><p>Even if the accelerations agree, the next position depends on the velocity. To first order their separation after a short time is <span class=\"fl-inline\">(\\mathbf v_2-\\mathbf v_1)\\Delta t</span>.</p>"
+   },
+   {
+    "heading": "Self-check · Keep the acceleration correction",
+    "kind": "check",
+    "body": "<p>In that oscillator step use <span class=\"fl-inline\">x_0+v_0 h+a_0h^2/2</span> instead of <span class=\"fl-inline\">x_0+v_0 h</span>, with <span class=\"fl-inline\">h=0.0500\\,\\mathrm s</span>. Does the new position agree exactly with the true motion? Why is the next term positive?</p>",
+    "answer": "<p>The correction is <span class=\"fl-inline\">-0.00150\\,\\mathrm m</span>, giving <span class=\"fl-inline\">0.27850\\,\\mathrm m</span>. The exact position is about <span class=\"fl-inline\">0.278535\\,\\mathrm m</span>. Acceleration is already changing, with <span class=\"fl-inline\">\\dot a_0=-\\omega^2v_0=+1.60\\,\\mathrm{m/s^3}</span>. The next contribution is</p><span class=\"fl-display\">\\frac{\\dot a_0 h^3}{6}\\simeq3.33\\times10^{-5}\\,\\mathrm m.</span><p>It has the sign and size of the remaining difference. Keeping a constant acceleration throughout the step bends the path slightly too much.</p>"
    }
   ]
  },
@@ -265,7 +271,7 @@ Feynman.add('1-09', 'lessons', [
     "heading": "How to judge a numerical trajectory"
    },
    {
-    "body": "<p>A step can be too large even if every line of arithmetic is correct. Forward Euler applied to an undamped oscillator is unconditionally energy-growing: smaller steps slow the drift but do not change its long-term tendency. The staggered method is stable for the ideal oscillator only when the dimensionless step satisfies roughly</p><span class=\"fl-display\">\\omega\\Delta t&lt;2</span><p>Accuracy normally demands a much smaller value. Orbits with close approaches require especially small or adaptive steps because acceleration varies rapidly as <i>1/r<sup>2</sup></i>. A fixed coarse step can jump across a region where the force changes greatly.</p>",
+    "body": "<p>For an undamped oscillator forward Euler adds numerical energy even for small steps. The staggered method has a different stability test. Subtract two successive position updates and use the half-step velocity equation with <span class=\"fl-inline\">a_n=-\\omega^2 x_n</span>. For step <span class=\"fl-inline\">h=\\Delta t</span>,</p><span class=\"fl-display\">x_{n+1}-2x_n+x_{n-1}=-(\\omega h)^2 x_n.</span><p>Try <span class=\"fl-inline\">x_n=z^n</span> and divide by <span class=\"fl-inline\">z^{n-1}</span>.</p><span class=\"fl-display\">z^2-[2-(\\omega h)^2]z+1=0</span><p>For positive <span class=\"fl-inline\">\\omega</span> and <span class=\"fl-inline\">h</span>, the roots are distinct complex conjugates of unit magnitude when the middle coefficient has magnitude less than two. This gives</p><span class=\"fl-display\">\\omega\\Delta t&lt;2</span><p>At <span class=\"fl-inline\">\\omega h=2</span> the repeated root <span class=\"fl-inline\">-1</span> permits a term <span class=\"fl-inline\">n(-1)^n</span>, so the endpoint can grow. Beyond it one real root has magnitude greater than one. Even inside the stable range, accuracy normally demands a much smaller step. In an orbit, close approaches require special care because the <span class=\"fl-inline\">1/r^2</span> acceleration changes rapidly.</p>",
     "heading": "Stability and step-size limitations"
    },
    {
@@ -286,6 +292,12 @@ Feynman.add('1-09', 'lessons', [
     "heading": "Concept Check 6",
     "kind": "check",
     "answer": "<p><b>Answer.</b> No. It supports numerical convergence for the equations implemented. The force model, parameter values, reference frame, and initial data can still be wrong or incomplete.</p>"
+   },
+   {
+    "heading": "Self-check · Predict the energy after a hundred Euler steps",
+    "kind": "check",
+    "body": "<p>For the scaled oscillator <span class=\"fl-inline\">a=-x</span>, let <span class=\"fl-inline\">E=(x^2+v^2)/2</span> and <span class=\"fl-inline\">h=0.10</span>. Use the forward Euler updates to find the factor by which <span class=\"fl-inline\">E</span> changes after 100 steps. Does choosing a smaller positive step eliminate the growth?</p>",
+    "answer": "<p>Substitute both updates before expanding. Their mixed terms cancel.</p><span class=\"fl-display\">2E_{n+1}=(x_n+hv_n)^2+(v_n-hx_n)^2=(1+h^2)2E_n</span><p>After 100 steps the factor is <span class=\"fl-inline\">1.01^{100}\\simeq2.705</span>. A smaller step reduces the growth over a fixed duration, but <span class=\"fl-inline\">1+h^2</span> exceeds one for every positive step. The physical oscillator conserves its energy.</p>"
    }
   ]
  },
