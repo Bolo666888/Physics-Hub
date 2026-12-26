@@ -82,42 +82,82 @@ Feynman.add('2-04', 'answers', {
  "MCQ-09": {
   "answer": "A",
   "page": 7,
-  "why": "<p>Reflection through the perpendicular bisector exchanges the two equal sources. Their components along the source axis have opposite signs, and the components toward the observation point along the bisector have equal signs. At the midpoint all components vanish, so that special point is excluded here.</p>"
+  "why": "<p>Reflection through the perpendicular bisector exchanges the two equal sources. Their components along the source axis have opposite signs, and the components toward the observation point along the bisector have equal signs. At the midpoint all components vanish, so that special point is excluded here.</p>",
+  "other": {
+   "B": "<p>Complete cancellation requires two equal and opposite fields. Away from the midpoint both fields point to the same side of the line through the charges.</p>",
+   "C": "<p>This is the component pattern for opposite charges of equal magnitude. Here both perpendicular projections have the same sign.</p>",
+   "D": "<p>Positive charges give outward fields from two different centers. Their projections along the line joining those centers have opposite signs.</p>"
+  }
  },
  "MCQ-10": {
   "answer": "C",
   "page": 8,
-  "why": "<p>At <span class=\"fl-inline\">(0,a)</span> each charge is a distance <span class=\"fl-inline\">\\sqrt2 a</span> away. The field from each has magnitude <span class=\"fl-inline\">kq/(2a^2)</span>, and its upward projection is that magnitude divided by <span class=\"fl-inline\">\\sqrt2</span>. Add the two upward projections. Only the horizontal components cancel.</p>"
+  "why": "<p>At <span class=\"fl-inline\">(0,a)</span> each charge is a distance <span class=\"fl-inline\">\\sqrt2 a</span> away. The field from each has magnitude <span class=\"fl-inline\">kq/(2a^2)</span>, and its upward projection is that magnitude divided by <span class=\"fl-inline\">\\sqrt2</span>. Add the two upward projections. Only the horizontal components cancel.</p>",
+  "other": {
+   "A": "<p>Both charges lie below the observation point and give positive <span class=\"fl-inline\">y</span> components. Reflection symmetry cancels only the <span class=\"fl-inline\">x</span> components.</p>",
+   "B": "<p>The two charges are related by reflection across the <span class=\"fl-inline\">y</span> axis, so neither horizontal direction is preferred.</p>",
+   "D": "<p>Each charge is at distance <span class=\"fl-inline\">\\sqrt2a</span> and each field is tilted by <span class=\"fl-inline\">45^\\circ</span> to the vertical. Both the squared distance and the projection matter.</p>"
+  }
  },
  "MCQ-11": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Moving a test charge from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span>, the field does work <span class=\"fl-inline\">q\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell</span>. The potential energy change is the negative of that work. Divide by <span class=\"fl-inline\">q</span> to get the potential change. The dot product accounts for whether a step is along, across or against the field.</p>"
+  "why": "<p>Moving a test charge from <span class=\"fl-inline\">A</span> to <span class=\"fl-inline\">B</span>, the field does work <span class=\"fl-inline\">q\\int_A^B\\mathbf E\\cdot d\\boldsymbol\\ell</span>. The potential energy change is the negative of that work. Divide by <span class=\"fl-inline\">q</span> to get the potential change. The dot product accounts for whether a step is along, across or against the field.</p>",
+  "other": {
+   "A": "<p>The positive line integral gives the work done by the field per unit charge. The potential change has the opposite sign.</p>",
+   "C": "<p>Multiplying by <span class=\"fl-inline\">q</span> gives work in joules. A potential difference has units of joules per coulomb and is independent of the probe charge.</p>",
+   "D": "<p>Field magnitude would count even a perpendicular step along an equipotential. The signed projection on the path is essential.</p>"
+  }
  },
  "MCQ-12": {
   "answer": "D",
   "page": 9,
-  "why": "<p>The segment parallel to the field contributes <span class=\"fl-inline\">(200)(0.030)=6.0\\,\\mathrm V</span> to the line integral. The transverse segment contributes zero because its tangent is perpendicular to the field. The potential change is the negative of that integral.</p>"
+  "why": "<p>The segment parallel to the field contributes <span class=\"fl-inline\">(200)(0.030)=6.0\\,\\mathrm V</span> to the line integral. The transverse segment contributes zero because its tangent is perpendicular to the field. The potential change is the negative of that integral.</p>",
+  "other": {
+   "A": "<p>This gives the work per unit charge done by the electric field. Potential decreases in the direction of the field.</p>",
+   "B": "<p>The straight-line distance is <span class=\"fl-inline\">5.0\\,\\mathrm{cm}</span>, but only its <span class=\"fl-inline\">3.0\\,\\mathrm{cm}</span> projection onto the field enters the dot product.</p>",
+   "C": "<p>This multiplies the full path length of <span class=\"fl-inline\">7.0\\,\\mathrm{cm}</span> by the field and also omits the negative sign for the potential change.</p>"
+  }
  },
  "MCQ-13": {
   "answer": "C",
   "page": 10,
-  "why": "<p>Write the new potential as <span class=\"fl-inline\">\\phi'=\\phi+C</span>. The derivative of a constant is zero, so <span class=\"fl-inline\">\\mathbf E'=-\\nabla\\phi'=\\mathbf E</span>. The two copies of <span class=\"fl-inline\">C</span> also cancel in <span class=\"fl-inline\">\\phi'_B-\\phi'_A</span>. A fixed charge's assigned potential energy changes by the same amount <span class=\"fl-inline\">qC</span> at every point.</p>"
+  "why": "<p>Write the new potential as <span class=\"fl-inline\">\\phi'=\\phi+C</span>. The derivative of a constant is zero, so <span class=\"fl-inline\">\\mathbf E'=-\\nabla\\phi'=\\mathbf E</span>. The two copies of <span class=\"fl-inline\">C</span> also cancel in <span class=\"fl-inline\">\\phi'_B-\\phi'_A</span>. A fixed charge's assigned potential energy changes by the same amount <span class=\"fl-inline\">qC</span> at every point.</p>",
+  "other": {
+   "A": "<p>Adding a uniform field would require a potential term linear in position. A constant shift has zero gradient.</p>",
+   "B": "<p>The energy of a given charge shifts by <span class=\"fl-inline\">qC</span> everywhere. A spatially constant energy shift gives no extra force.</p>",
+   "D": "<p>The electric flux is unchanged since the field is unchanged. The charge inferred from Gauss's law therefore stays the same.</p>"
+  }
  },
  "MCQ-14": {
   "answer": "A",
   "page": 10,
-  "why": "<p>Differentiating <span class=\"fl-inline\">bx</span> gives <span class=\"fl-inline\">b</span>, so <span class=\"fl-inline\">E_x=-b</span> both before and after the change. To add a uniform field along <span class=\"fl-inline\">x</span> one would have to change the slope of the potential. A vertical shift of its graph changes only the reference.</p>"
+  "why": "<p>Differentiating <span class=\"fl-inline\">bx</span> gives <span class=\"fl-inline\">b</span>, so <span class=\"fl-inline\">E_x=-b</span> both before and after the change. To add a uniform field along <span class=\"fl-inline\">x</span> one would have to change the slope of the potential. A vertical shift of its graph changes only the reference.</p>",
+  "other": {
+   "B": "<p>This is the slope of the potential. The electric field is its negative.</p>",
+   "C": "<p>Only the derivative of <span class=\"fl-inline\">C</span> is zero. The original <span class=\"fl-inline\">bx</span> term still contributes its nonzero slope.</p>",
+   "D": "<p>This would require a second linear term with slope <span class=\"fl-inline\">b</span>. Adding the constant shifts the intercept alone.</p>"
+  }
  },
  "MCQ-15": {
   "answer": "B",
   "page": 11,
-  "why": "<p>The potential difference is the change in energy per unit charge. With the corresponding zero of energy, <span class=\"fl-inline\">U=q\\phi</span>. The units check is <span class=\"fl-inline\">\\mathrm{C}\\cdot\\mathrm{V}=\\mathrm J</span>. Dividing by charge again would give the wrong units, and multiplying field by charge gives force.</p>"
+  "why": "<p>The potential difference is the change in energy per unit charge. With the corresponding zero of energy, <span class=\"fl-inline\">U=q\\phi</span>. The units check is <span class=\"fl-inline\">\\mathrm{C}\\cdot\\mathrm{V}=\\mathrm J</span>. Dividing by charge again would give the wrong units, and multiplying field by charge gives force.</p>",
+  "other": {
+   "A": "<p>The potential is already energy per charge. Dividing by charge again gives units of joules per coulomb squared.</p>",
+   "C": "<p>Charge times electric field gives force. A displacement and an integration are needed to obtain an energy change from a force.</p>",
+   "D": "<p>The minus sign appears when taking the negative gradient to obtain force. With <span class=\"fl-inline\">U=q\\phi</span> this gives <span class=\"fl-inline\">\\mathbf F=q\\mathbf E</span>.</p>"
+  }
  },
  "MCQ-16": {
   "answer": "D",
   "page": 12,
-  "why": "<p>Use <span class=\"fl-inline\">\\Delta U=q\\Delta\\phi</span>. Multiplication by a negative charge reverses the sign of the potential change.</p><span class=\"fl-display\">\\Delta U=(-2.0\\times10^{-6}\\,\\mathrm C)(3.0\\,\\mathrm V)</span><span class=\"fl-display\">=-6.0\\,\\mu\\mathrm J.</span><p>The field does positive work in this displacement. A negative particle can lose potential energy while moving to higher electric potential.</p>"
+  "why": "<p>Use <span class=\"fl-inline\">\\Delta U=q\\Delta\\phi</span>. Multiplication by a negative charge reverses the sign of the potential change.</p><span class=\"fl-display\">\\Delta U=(-2.0\\times10^{-6}\\,\\mathrm C)(3.0\\,\\mathrm V)</span><span class=\"fl-display\">=-6.0\\,\\mu\\mathrm J.</span><p>The field does positive work in this displacement. A negative particle can lose potential energy while moving to higher electric potential.</p>",
+  "other": {
+   "A": "<p>This uses the magnitude of the charge. For a negative charge, a positive potential change lowers the potential energy.</p>",
+   "B": "<p>The direction is correct, but the number <span class=\"fl-inline\">1.5</span> comes from division. Multiply coulombs by volts to obtain joules.</p>",
+   "C": "<p>Dividing potential by charge gives neither the energy units nor the correct magnitude. The negative charge also reverses the sign of the change.</p>"
+  }
  },
  "MCQ-17": {
   "answer": "A",
