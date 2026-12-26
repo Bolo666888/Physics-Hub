@@ -262,42 +262,82 @@ Feynman.add('2-04', 'answers', {
  "MCQ-27": {
   "answer": "A",
   "page": 18,
-  "why": "<p>A small surface patch subtending signed solid angle <span class=\"fl-inline\">d\\Omega</span> receives flux <span class=\"fl-inline\">q\\,d\\Omega/(4\\pi\\epsilon_0)</span>. Integrate over the closed surface. For a charge strictly inside, the total signed solid angle is <span class=\"fl-inline\">4\\pi</span>, canceling the <span class=\"fl-inline\">4\\pi</span> in Coulomb's law.</p>"
+  "why": "<p>A small surface patch subtending signed solid angle <span class=\"fl-inline\">d\\Omega</span> receives flux <span class=\"fl-inline\">q\\,d\\Omega/(4\\pi\\epsilon_0)</span>. Integrate over the closed surface. For a charge strictly inside, the total signed solid angle is <span class=\"fl-inline\">4\\pi</span>, canceling the <span class=\"fl-inline\">4\\pi</span> in Coulomb's law.</p>",
+  "other": {
+   "B": "<p>This is the flux per unit solid angle. A closed surface surrounding the point covers a net solid angle of <span class=\"fl-inline\">4\\pi</span> steradians.</p>",
+   "C": "<p>The vacuum permittivity divides the charge in the flux formula. Moving it to the numerator produces the wrong units.</p>",
+   "D": "<p>Changing the shape redistributes flux among patches. The signed solid angle around a strictly enclosed point remains <span class=\"fl-inline\">4\\pi</span>.</p>"
+  }
  },
  "MCQ-28": {
   "answer": "D",
   "page": 19,
-  "why": "<p>The factor <span class=\"fl-inline\">q/(4\\pi\\epsilon_0)</span> gives the flux per steradian for a point charge. Multiply by the cap's solid angle <span class=\"fl-inline\">\\pi</span>. The cap covers one quarter of the full sphere and receives one quarter of the total flux.</p>"
+  "why": "<p>The factor <span class=\"fl-inline\">q/(4\\pi\\epsilon_0)</span> gives the flux per steradian for a point charge. Multiply by the cap's solid angle <span class=\"fl-inline\">\\pi</span>. The cap covers one quarter of the full sphere and receives one quarter of the total flux.</p>",
+  "other": {
+   "A": "<p>The given cap covers <span class=\"fl-inline\">\\pi</span> steradians. The flux per steradian must be multiplied by that angular measure.</p>",
+   "B": "<p>This would be the whole sphere's flux, corresponding to <span class=\"fl-inline\">4\\pi</span> steradians.</p>",
+   "C": "<p>A hemisphere subtends <span class=\"fl-inline\">2\\pi</span> steradians. The stated cap occupies half as much solid angle as a hemisphere.</p>"
+  }
  },
  "MCQ-29": {
   "answer": "C",
   "page": 19,
-  "why": "<p>Apply Gauss's law to the field of the exterior charge alone. Its enclosed charge is zero. An individual patch can still have nonzero normal field. The signed flux entering through some patches is exactly balanced by that leaving through the rest.</p>"
+  "why": "<p>Apply Gauss's law to the field of the exterior charge alone. Its enclosed charge is zero. An individual patch can still have nonzero normal field. The signed flux entering through some patches is exactly balanced by that leaving through the rest.</p>",
+  "other": {
+   "A": "<p>This is the net flux from a charge enclosed by the surface. The specified charge is outside.</p>",
+   "B": "<p>The inward flux has the opposite sign to the outward flux. Adding them as positive amounts loses the cancellation.</p>",
+   "D": "<p>The charge lies away from the boundary, so its field can be integrated over a nonspherical surface as well.</p>"
+  }
  },
  "MCQ-30": {
   "answer": "A",
   "page": 20,
-  "why": "<p>Superpose the two fields before integrating. The inner charge contributes <span class=\"fl-inline\">q/\\epsilon_0</span> and the outer one contributes zero net flux. Moving that outer charge closer can change the field on every patch without changing the flux total, provided it stays outside.</p>"
+  "why": "<p>Superpose the two fields before integrating. The inner charge contributes <span class=\"fl-inline\">q/\\epsilon_0</span> and the outer one contributes zero net flux. Moving that outer charge closer can change the field on every patch without changing the flux total, provided it stays outside.</p>",
+  "other": {
+   "B": "<p>This adds the outside charge <span class=\"fl-inline\">-2q</span> to the enclosed charge. Its field contributes zero net flux to this surface.</p>",
+   "C": "<p>Both magnitudes have been counted, including the one outside. Only the signed charge inside enters the closed flux.</p>",
+   "D": "<p>The surface contains a nonzero charge <span class=\"fl-inline\">+q</span>. The external field can redistribute the flux but cannot cancel its integral.</p>"
+  }
  },
  "MCQ-31": {
   "answer": "B",
   "page": 20,
-  "why": "<p>Integrating <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0</span> over the enclosed volume converts the divergence into outward flux. Integrating <span class=\"fl-inline\">\\rho</span> over that same volume counts all enclosed charges with their signs. Exterior charges can affect the local field but contribute no net flux.</p>"
+  "why": "<p>Integrating <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0</span> over the enclosed volume converts the divergence into outward flux. Integrating <span class=\"fl-inline\">\\rho</span> over that same volume counts all enclosed charges with their signs. Exterior charges can affect the local field but contribute no net flux.</p>",
+  "other": {
+   "A": "<p>Distant external charges contribute to the field on each patch but have balanced entry and exit contributions to the total flux.</p>",
+   "C": "<p>Enclosing an electron contributes negative outward flux. Ignoring negative charges would give the wrong result even for a neutral pair.</p>",
+   "D": "<p>Enlarging the surface without enclosing another charge leaves the flux fixed. An extra area factor would change it.</p>"
+  }
  },
  "MCQ-32": {
   "answer": "C",
   "page": 21,
-  "why": "<p>Add only the signed enclosed charges. The two internal charges sum to <span class=\"fl-inline\">-2q</span>, while the external charge gives zero net flux. The negative total means more field enters the surface than leaves it.</p>"
+  "why": "<p>Add only the signed enclosed charges. The two internal charges sum to <span class=\"fl-inline\">-2q</span>, while the external charge gives zero net flux. The negative total means more field enters the surface than leaves it.</p>",
+  "other": {
+   "A": "<p>Including the external <span class=\"fl-inline\">+4q</span> would turn <span class=\"fl-inline\">-2q</span> into <span class=\"fl-inline\">+2q</span>. That charge contributes zero to the integral.</p>",
+   "B": "<p>This adds <span class=\"fl-inline\">3q</span> and <span class=\"fl-inline\">5q</span> as magnitudes, losing the sign of the larger enclosed charge.</p>",
+   "D": "<p>The enclosed <span class=\"fl-inline\">-5q</span> also contributes. Keeping only <span class=\"fl-inline\">+3q</span> misses the dominant inward flux.</p>"
+  }
  },
  "MCQ-33": {
   "answer": "A",
   "page": 22,
-  "why": "<p>For a shrinking volume around a regular point, divide the net outward flux by the volume. Its limit is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E</span>. The enclosed charge divided by the volume tends to <span class=\"fl-inline\">\\rho</span>, giving the local form of Gauss's law. Both sides are scalars.</p>"
+  "why": "<p>For a shrinking volume around a regular point, divide the net outward flux by the volume. Its limit is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E</span>. The enclosed charge divided by the volume tends to <span class=\"fl-inline\">\\rho</span>, giving the local form of Gauss's law. Both sides are scalars.</p>",
+  "other": {
+   "B": "<p>Curl is a vector measuring local circulation. The charge density on the right is a scalar source of electric flux.</p>",
+   "C": "<p>Zero divergence applies at a regular point with zero charge density. A nonzero density produces a net flux from a small enclosing volume.</p>",
+   "D": "<p>The gradient of potential is the vector <span class=\"fl-inline\">-\\mathbf E</span>. Taking its divergence introduces a second derivative and the sign needed for Poisson's equation.</p>"
+  }
  },
  "MCQ-34": {
   "answer": "D",
   "page": 22,
-  "why": "<p>Each diagonal derivative contributes <span class=\"fl-inline\">a</span> and all mixed derivatives vanish. Thus <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=3a</span> and <span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf0</span>. Use <span class=\"fl-inline\">\\rho=\\epsilon_0\\nabla\\cdot\\mathbf E</span>. A curl-free field can have nonzero charge density.</p>"
+  "why": "<p>Each diagonal derivative contributes <span class=\"fl-inline\">a</span> and all mixed derivatives vanish. Thus <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=3a</span> and <span class=\"fl-inline\">\\nabla\\times\\mathbf E=\\mathbf0</span>. Use <span class=\"fl-inline\">\\rho=\\epsilon_0\\nabla\\cdot\\mathbf E</span>. A curl-free field can have nonzero charge density.</p>",
+  "other": {
+   "A": "<p>The curl vanishes here, but the field points outward and grows with distance from the origin. A surrounding sphere has positive net flux.</p>",
+   "B": "<p>This keeps only one diagonal derivative. The other two coordinates supply equal contributions.</p>",
+   "C": "<p>The derivative of each component with respect to its own coordinate is positive. The negative sign used in <span class=\"fl-inline\">\\mathbf E=-\\nabla\\phi</span> is already accounted for when the field is given.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "B",
