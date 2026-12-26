@@ -339,96 +339,96 @@ Feynman.add('2-13', 'practice', {
   {
    "id": "MCQ-29",
    "page": 12,
-   "prompt": "<p>How does the field outside a very long straight current-carrying wire depend on distance from the axis?</p>",
+   "prompt": "<p>An effectively infinite straight wire carries current <span class=\"fl-inline\">I&gt;0</span> along <span class=\"fl-inline\">+z</span>. Which is the magnetic field magnitude at distance <span class=\"fl-inline\">r</span> outside the wire in vacuum?</p>",
    "choices": [
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "Outside a long straight wire, <i>B=μ<sub>0</sub>I/(2π r)</i>.",
-    "The field falls as inverse square of distance.",
-    "The result is zero for every source, geometry, and reference frame."
+    "<span class=\"fl-inline\">\\mu_0 I/(4\\pi r)</span>",
+    "<span class=\"fl-inline\">\\mu_0 I/(2\\pi r)</span>",
+    "<span class=\"fl-inline\">\\mu_0 I/(\\pi r^2)</span>",
+    "<span class=\"fl-inline\">\\mu_0 I r/(2\\pi a^2)</span>, where <span class=\"fl-inline\">a</span> is the wire radius."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-30",
    "page": 12,
-   "prompt": "<p>Outside a long straight wire, <i>B=μ<sub>0</sub>I/(2π r)</i>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A sensor reads <span class=\"fl-inline\">12\\,\\mu\\mathrm T</span> due to a very long straight wire at <span class=\"fl-inline\">3.0\\,\\mathrm{cm}</span> from its axis. With fixed current, what does it read at <span class=\"fl-inline\">6.0\\,\\mathrm{cm}</span>? Both locations are outside the wire.</p>",
    "choices": [
-    "The field falls as inverse square of distance.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "Doubling distance halves the ideal field.",
-    "The prediction must be independent of charge, current, distance, and reference frame."
+    "<span class=\"fl-inline\">24\\,\\mu\\mathrm T</span>",
+    "<span class=\"fl-inline\">12\\,\\mu\\mathrm T</span>",
+    "<span class=\"fl-inline\">6.0\\,\\mu\\mathrm T</span>",
+    "<span class=\"fl-inline\">3.0\\,\\mu\\mathrm T</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-31",
    "page": 12,
-   "prompt": "<p>How do two long parallel wires interact when their currents run in the same direction?</p>",
+   "prompt": "<p>Two long, straight, parallel wires carrying currents in the same direction are a distance <span class=\"fl-inline\">d</span> apart. What is the direction of their mutual magnetic force?</p>",
    "choices": [
-    "Long parallel currents in the same direction attract.",
-    "Both same and opposite currents attract.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed."
+    "Each wire is pulled toward the other.",
+    "Each wire is pushed away from the other.",
+    "Both are pushed parallel to the currents.",
+    "There is no force because the two currents are parallel."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-32",
    "page": 12,
-   "prompt": "<p>Long parallel currents in the same direction attract. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Two long parallel wires initially attract with magnetic force per length <span class=\"fl-inline\">f</span>. Reverse only the second current, keeping both current magnitudes and the spacing fixed. What changes?</p>",
    "choices": [
-    "Both same and opposite currents attract.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "Reversing only one current makes them repel.",
-    "The conclusion violates charge conservation in every possible circuit."
+    "The wires still attract with force per length <span class=\"fl-inline\">f</span>.",
+    "The wires repel with force per length <span class=\"fl-inline\">2f</span>.",
+    "The wires repel with force per length <span class=\"fl-inline\">f</span>.",
+    "The force vanishes because the signed currents can cancel."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-33",
    "page": 12,
-   "prompt": "<p>What sets the magnetic field deep inside a long, tightly wound solenoid in vacuum?</p>",
+   "prompt": "<p>A long tightly wound solenoid in vacuum has <span class=\"fl-inline\">n</span> turns per metre and current <span class=\"fl-inline\">I</span>. Which magnitude is predicted deep inside, far from either end?</p>",
    "choices": [
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "The ideal interior field is proportional to solenoid radius.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "A long ideal solenoid has <i>B≈μ<sub>0</sub>nI</i> inside."
+    "<span class=\"fl-inline\">\\mu_0 n I/2</span>",
+    "<span class=\"fl-inline\">\\mu_0 I/(2\\pi a)</span>, where <span class=\"fl-inline\">a</span> is the coil radius.",
+    "<span class=\"fl-inline\">\\mu_0 n I a</span>",
+    "<span class=\"fl-inline\">\\mu_0 n I</span>"
    ],
    "section": "5"
   },
   {
    "id": "MCQ-34",
    "page": 13,
-   "prompt": "<p>A long ideal solenoid has <i>B≈μ<sub>0</sub>nI</i> inside. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>A tightly wound solenoid is stretched uniformly to twice its original length without changing its turn count, radius or current. It remains long and closely wound. What happens to its central field?</p>",
    "choices": [
-    "Turns per length, not total turns alone, sets the ideal field.",
-    "The conclusion violates charge conservation in every possible circuit.",
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "The ideal interior field is proportional to solenoid radius."
+    "The field falls to half its original value.",
+    "The field is unchanged because every turn carries the same current as before.",
+    "The field doubles because the winding is longer.",
+    "The field falls to one quarter because of inverse-square decay."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-35",
    "page": 13,
-   "prompt": "<p>How can a permanent magnet produce a field without a current supplied through external wires?</p>",
+   "prompt": "<p>A permanent magnet retains a field after its external magnetizing coil has been disconnected. Which microscopic feature accounts for this?</p>",
    "choices": [
-    "Aligned microscopic electron moments can produce permanent magnetism.",
-    "No orientation, boundary, symmetry, or steady-current condition is ever needed.",
-    "The result is zero for every source, geometry, and reference frame.",
-    "Permanent magnets require isolated magnetic charge."
+    "A persistent net alignment of electron magnetic moments.",
+    "A net positive charge stored at one end and a negative charge at the other.",
+    "A net flow of electrons from one end of the isolated bar to the other.",
+    "Equal populations of opposite moments with equal magnitudes throughout the bar."
    ],
    "section": "5"
   },
   {
    "id": "MCQ-36",
    "page": 13,
-   "prompt": "<p>Aligned microscopic electron moments can produce permanent magnetism. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Model a uniformly magnetized cylindrical bar by closely packed, aligned microscopic current loops. Which effective current remains when adjacent loop edges are combined?</p>",
    "choices": [
-    "The prediction must be independent of charge, current, distance, and reference frame.",
-    "Permanent magnets require isolated magnetic charge.",
-    "A uniformly magnetized bar is macroscopically current-like.",
-    "The conclusion violates charge conservation in every possible circuit."
+    "A uniform axial current from the bottom face to the top.",
+    "A uniform volume current growing toward the axis.",
+    "A circulating current on the curved side, like a solenoid winding.",
+    "An equal outward current through each flat end."
    ],
    "section": "5"
   },

@@ -284,19 +284,19 @@ Feynman.add('2-13', 'answers', {
   "page": 22,
   "why": "<p>Cylindrical symmetry puts the field along circles centered on the wire with the same magnitude everywhere on each circle. Ampère’s law then reads <span class=\"fl-inline\">2\\pi r B=\\mu_0 I</span> outside the wire. Dividing by the circumference gives the inverse-distance law.</p>",
   "other": {
-   "A": "<p>The result relies on cylindrical symmetry and observation far from the wire ends.</p>",
-   "C": "<p>An inverse-square field on a circle would give circulation decreasing as <span class=\"fl-inline\">1/r</span> despite the same enclosed current.</p>",
-   "D": "<p>A loop surrounding a long wire with nonzero current has a finite circulation.</p>"
+   "A": "<p>A circular path around the wire has length <span class=\"fl-inline\">2\\pi r</span>. Using a denominator twice that size would give only half the required circulation.</p>",
+   "C": "<p>This divides by a disk area. Ampère's circulation involves path length and the field along the path.</p>",
+   "D": "<p>This expression holds inside a wire with uniform current density. Outside, the entire current is enclosed.</p>"
   }
  },
  "MCQ-30": {
   "answer": "C",
   "page": 23,
-  "why": "<p>At twice the radius the integration path is twice as long while the enclosed current is unchanged. The tangential field must be half as large for the circulation to stay fixed.</p>",
+  "why": "<p>Both centered circles enclose the same current. Their circumferences differ, so <span class=\"fl-inline\">2\\pi r_1B_1=2\\pi r_2B_2</span>. Thus</p><span class=\"fl-display\">B_2=B_1\\frac{r_1}{r_2}</span><span class=\"fl-display\">=(12\\,\\mu\\mathrm T)\\frac{3.0}{6.0}=6.0\\,\\mu\\mathrm T.</span>",
   "other": {
-   "A": "<p>An inverse-square field on a circle would give circulation decreasing as <span class=\"fl-inline\">1/r</span> despite the same enclosed current.</p>",
-   "B": "<p>Constant circulation for loops enclosing the same current is consistent with charge conservation.</p>",
-   "D": "<p>The result explicitly depends on the current and radial distance from the wire.</p>"
+   "A": "<p>Growth with radius would occur inside a uniformly conducting wire. The exterior encloses no new current as the path expands.</p>",
+   "B": "<p>The circulation stays fixed while the path length doubles, so the field along it must decrease.</p>",
+   "D": "<p>This assumes inverse-square decay. The cylindrical field of a long wire varies as <span class=\"fl-inline\">1/r</span>.</p>"
   }
  },
  "MCQ-31": {
@@ -304,9 +304,9 @@ Feynman.add('2-13', 'answers', {
   "page": 24,
   "why": "<p>Each wire sits in the circular magnetic field of the other. For two currents along <span class=\"fl-inline\">+\\hat{\\mathbf z}</span> separated along <span class=\"fl-inline\">x</span>, the field of the left wire at the right wire points along <span class=\"fl-inline\">+\\hat{\\mathbf y}</span>. The force on the right wire points along <span class=\"fl-inline\">-\\hat{\\mathbf x}</span>, toward its neighbor.</p>",
   "other": {
-   "B": "<p>The sign of the product of directed currents changes when only one current reverses.</p>",
-   "C": "<p>Two separated parallel wires with nonzero currents exert a force on each other.</p>",
-   "D": "<p>The relative current directions determine whether the transverse force attracts or repels.</p>"
+   "B": "<p>Repulsion occurs when the currents are antiparallel. Here the field of each wire directs the force on the other inward.</p>",
+   "C": "<p>The force on a wire element is transverse to the conventional current. It has no component along the wire.</p>",
+   "D": "<p>The relevant cross product uses the current of one wire and the circular field of the other. Those vectors are perpendicular.</p>"
   }
  },
  "MCQ-32": {
@@ -314,19 +314,19 @@ Feynman.add('2-13', 'answers', {
   "page": 24,
   "why": "<p>Reversing only the second current reverses the force it feels in the first wire’s field. It also reverses its own field at the first wire. Both forces now point away from the other wire, with the same magnitude per length <span class=\"fl-inline\">\\mu_0|I_1I_2|/(2\\pi d)</span>.</p>",
   "other": {
-   "A": "<p>The sign of the product of directed currents changes when only one current reverses.</p>",
-   "B": "<p>Doubling the separation halves the magnitude of the force per length for fixed currents.</p>",
-   "D": "<p>Steady currents with balanced inflow and outflow can exert mechanical forces while conserving charge.</p>"
+   "A": "<p>The field of the second wire reverses at the first, and the current in the second reverses in the unchanged first-wire field. Both forces reverse.</p>",
+   "B": "<p>Reversal changes a sign in <span class=\"fl-inline\">I_1I_2</span>. The magnitude of that product remains unchanged.</p>",
+   "D": "<p>The field at each wire comes from the other wire. Cancellation of the total enclosed current in a distant loop would not remove this local field.</p>"
   }
  },
  "MCQ-33": {
   "answer": "D",
   "page": 25,
-  "why": "<p>Choose a rectangular Ampère loop with length <span class=\"fl-inline\">L</span> inside the winding and its return side outside. In the long-solenoid limit the exterior contribution is negligible. The surface cuts <span class=\"fl-inline\">nL</span> turns, so <span class=\"fl-inline\">BL\\simeq\\mu_0 nLI</span>.</p>",
+  "why": "<p>Use a rectangular Ampère loop with a length <span class=\"fl-inline\">L</span> inside the coil and a return side outside where the field is negligible. The transverse sides contribute negligibly. The surface cuts <span class=\"fl-inline\">nL</span> turns carrying current <span class=\"fl-inline\">I</span>.</p><span class=\"fl-display\">BL\\simeq\\mu_0(nL)I,\\qquad B\\simeq\\mu_0 nI.</span><p>The axial path length cancels because doubling it also doubles the number of enclosed turns.</p>",
   "other": {
-   "A": "<p>Negligible end effects and approximate axial symmetry are needed for the simple interior estimate.</p>",
-   "B": "<p>The ideal field depends on turns per unit length. Radius enters end corrections and total flux.</p>",
-   "C": "<p>The current from many turns adds to produce a nearly uniform nonzero interior field.</p>"
+   "A": "<p>The half-field estimate applies close to the end of a long open solenoid. The specified point is deep inside.</p>",
+   "B": "<p>This is the azimuthal field of a straight wire at radius <span class=\"fl-inline\">a</span>. A long solenoid produces an approximately axial interior field.</p>",
+   "C": "<p>Multiplication by the radius introduces a length that does not cancel. The Ampère path length already cancels against the number of turns it spans.</p>"
   }
  },
  "MCQ-34": {
@@ -334,9 +334,9 @@ Feynman.add('2-13', 'answers', {
   "page": 26,
   "why": "<p>If <span class=\"fl-inline\">N</span> turns occupy length <span class=\"fl-inline\">\\ell</span>, their density is <span class=\"fl-inline\">n=N/\\ell</span>. Stretching the winding to twice the length at fixed turn count and current halves the ideal field, provided the solenoid stays long and tightly wound.</p>",
   "other": {
-   "B": "<p>Each turn can carry a steady closed current without any charge accumulating in the winding.</p>",
-   "C": "<p>The interior field is proportional to the current and the winding density.</p>",
-   "D": "<p>The ideal field depends on turns per unit length. Radius enters end corrections and total flux.</p>"
+   "B": "<p>The same current passes through fewer turns per unit length. A fixed-length interior path now encloses less current.</p>",
+   "C": "<p>Doubling the length at fixed turn count spreads the turns apart and reduces the turns per metre.</p>",
+   "D": "<p>The interior field scales with winding density. The distance from the axis to the windings has stayed fixed.</p>"
   }
  },
  "MCQ-35": {
@@ -344,9 +344,9 @@ Feynman.add('2-13', 'answers', {
   "page": 26,
   "why": "<p>Electrons carry magnetic moments from spin and orbital motion. When many moments have a common orientation, their fields reinforce instead of averaging away. A magnet can retain a net moment even after an applied aligning field is removed.</p>",
   "other": {
-   "B": "<p>Moment orientation and sample boundaries determine how microscopic contributions combine.</p>",
-   "C": "<p>A sample with a net aligned moment can produce a measurable field outside itself.</p>",
-   "D": "<p>A bar has two poles as part of one dipolar field. No isolated magnetic charge is required.</p>"
+   "B": "<p>Separated static electric charges would make an electric dipole. Permanent magnetization can exist in neutral material.</p>",
+   "C": "<p>A sustained open-ended flow would accumulate charge. Localized moments can give a static field without a through-current.</p>",
+   "D": "<p>Equal and opposite moments cancel in each small volume. A net magnetization requires an imbalance in their vector sum.</p>"
   }
  },
  "MCQ-36": {
@@ -354,9 +354,9 @@ Feynman.add('2-13', 'answers', {
   "page": 27,
   "why": "<p>Represent aligned dipole moments by small current loops. Adjacent edges carry opposing effective currents that cancel in the interior of a uniformly magnetized sample. The remaining surface current produces the field of a bar magnet, like a solenoid winding.</p>",
   "other": {
-   "A": "<p>Macroscopic field strength depends on the density of aligned moments and the shape of the sample.</p>",
-   "B": "<p>A bar has two poles as part of one dipolar field. No isolated magnetic charge is required.</p>",
-   "D": "<p>An equivalent surface current can form closed paths with no charge building up at a point.</p>"
+   "A": "<p>Adjacent loops circulate around the axis. Their edges do not combine into a transport current along the bar.</p>",
+   "B": "<p>Equal neighboring loops have opposing currents on shared edges. In the uniform interior these cancel.</p>",
+   "D": "<p>Closed microscopic loops do not supply a net current out of either end. The surviving current is tangent to the side.</p>"
   }
  },
  "MCQ-37": {
