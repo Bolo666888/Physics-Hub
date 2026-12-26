@@ -543,12 +543,12 @@ Feynman.add('2-20', 'practice', {
   {
    "id": "MCQ-46",
    "page": 15,
-   "prompt": "<p>Why is an outgoing rather than incoming solution normally selected for an isolated driven source?</p>",
+   "prompt": "<p>For an isolated emitter switched on in otherwise empty space, what selects an outward solution in its exterior?</p>",
    "choices": [
-    "Maxwell equations algebraically forbid incoming waves.",
-    "Incoming waves have imaginary speed.",
+    "The local second-order wave equation excludes all profiles depending on <span class=\"fl-inline\">t+r/c</span>.",
+    "Requiring the amplitude to tend to zero at large radius selects the outward direction.",
     "Initial and boundary conditions specify no coordinated incoming wave from infinity.",
-    "Energy conservation requires only inward flux."
+    "Positive energy density requires the flux through a surrounding sphere to be outward."
    ],
    "section": "4"
   },
@@ -557,9 +557,9 @@ Feynman.add('2-20', 'practice', {
    "page": 15,
    "prompt": "<p>At a time with <span class=\"fl-inline\">f(t)\\ne0</span>, why does extending a smooth outgoing scalar profile <span class=\"fl-inline\">f(t-r/c)/r</span> to the origin require extra source or boundary data?</p>",
    "choices": [
-    "The wave equation is invalid everywhere.",
-    "The origin has infinite radius.",
-    "One-over-radius is always constant.",
+    "A purely outgoing wave has nonzero charge density throughout the exterior.",
+    "The condition that <span class=\"fl-inline\">r\\psi</span> is finite forces <span class=\"fl-inline\">\\psi</span> to be finite as well.",
+    "A smooth waveform has a zero numerator at the center for any time.",
     "It diverges there, and the derivation is valid only for positive radius."
    ],
    "section": "4"
@@ -570,9 +570,9 @@ Feynman.add('2-20', 'practice', {
    "prompt": "<p>Why is a scalar spherical wave not by itself a complete electromagnetic radiation field?</p>",
    "choices": [
     "Real Maxwell radiation needs transverse vector and angular structure.",
-    "Electromagnetic fields can never spread outward.",
-    "Scalars cannot satisfy any wave equation.",
-    "The <i>1/r</i> factor is always wrong."
+    "A spherical scalar profile has no information about propagation delay.",
+    "A radial field with the electric vector pointing along every ray is automatically transverse.",
+    "A nonzero fixed electric direction can be perpendicular to every ray of a sphere."
    ],
    "section": "4"
   },
@@ -581,22 +581,22 @@ Feynman.add('2-20', 'practice', {
    "page": 16,
    "prompt": "<p>Which observation most strongly indicates far-zone radiation rather than reactive near field?</p>",
    "choices": [
-    "A purely longitudinal field proportional to <i>1/r<sup>3</sup></i>.",
-    "Field behavior independent of source and distance at all scales.",
+    "A longitudinal electric component falling as <span class=\"fl-inline\">1/r^3</span>.",
+    "Transverse <span class=\"fl-inline\">1/r</span> electric and magnetic fields in time quadrature with zero cycle-averaged outward flux.",
     "Energy oscillating locally with zero average outward flux.",
-    "Transverse fields proportional to <i>1/r</i>, nearly in phase with <i>E=cB</i>, and outward <i>1/r<sup>2</sup></i> average flux."
+    "Transverse fields proportional to <span class=\"fl-inline\">1/r</span>, nearly in phase with <span class=\"fl-inline\">E\\simeq cB</span>, and positive outward mean flux proportional to <span class=\"fl-inline\">1/r^2</span>."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-50",
    "page": 16,
-   "prompt": "<p>What is the most reliable final audit of a proposed electromagnetic wave?</p>",
+   "prompt": "<p>A proposed field pair for a pulsed vacuum experiment solves the scalar wave equation for every Cartesian component. Which further tests give the strongest check of the proposed solution?</p>",
    "choices": [
-    "Trust a vivid animation without equations.",
-    "Check only that one component resembles a sine.",
-    "Check only the scalar wave equation and ignore boundaries.",
-    "Check domain and sources, all Maxwell constraints, propagation and polarization, detector response, and energy scaling."
+    "Fit the phase velocity at one detector and assume that fixes both vector fields.",
+    "Check only that both divergences vanish everywhere in the observation region.",
+    "Check the energy density at a single time and use it to infer the outgoing flux.",
+    "Check both divergence and curl laws, the source and boundary data, and predicted polarization, arrival times and power at the detectors."
    ],
    "section": "2"
   },

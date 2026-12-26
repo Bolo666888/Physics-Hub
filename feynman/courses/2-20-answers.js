@@ -454,9 +454,9 @@ Feynman.add('2-20', 'answers', {
   "page": 28,
   "why": "<p>Both <span class=\"fl-inline\">f(t-r/c)/r</span> and <span class=\"fl-inline\">g(t+r/c)/r</span> solve the exterior scalar wave equation. For an isolated emitter switched on from rest with no incident field, a detector first responds after the outward travel delay. The initial state and outgoing radiation condition exclude the independently converging profile.</p>",
   "other": {
-   "A": "<p>The time reverse of an outgoing vacuum pulse is an incoming solution with correspondingly reversed wave data.</p>",
-   "B": "<p>They also propagate at <i>c</i>.</p>",
-   "D": "<p>An emitting source supplies outward energy.</p>"
+   "A": "<p>Multiplying an inward radial field by <span class=\"fl-inline\">r</span> gives a function of <span class=\"fl-inline\">t+r/c</span> that solves the reduced equation. The differential equation admits both signs.</p>",
+   "B": "<p>Inward and outward spherical waves can both have amplitudes proportional to <span class=\"fl-inline\">1/r</span>. A condition that distinguishes the direction of propagation is needed.</p>",
+   "D": "<p>An inward pulse has positive energy while carrying it toward decreasing radius. The sign of the normal flux depends on the direction of motion.</p>"
   }
  },
  "MCQ-47": {
@@ -464,9 +464,9 @@ Feynman.add('2-20', 'answers', {
   "page": 29,
   "why": "<p>At a time with <span class=\"fl-inline\">f(t)\\ne0</span>, a smooth outgoing profile satisfies</p><span class=\"fl-display\">\\frac{f(t-r/c)}{r}=\\frac{f(t)}r-\\frac{f'(t)}c+O(r).</span><p>The leading term diverges at the center. The exterior formula needs an interior source model or a boundary. A regular solution through the center needs cancellation of the singular coefficient.</p>",
   "other": {
-   "A": "<p>It is valid in the exterior region.</p>",
-   "B": "<p>The origin is the zero-radius singular point.</p>",
-   "C": "<p>It diverges as radius tends to zero.</p>"
+   "A": "<p>For every strictly positive radius the scalar profile satisfies the homogeneous wave equation. The issue appears at the missing central point.</p>",
+   "B": "<p>A constant nonzero <span class=\"fl-inline\">r\\psi</span> gives <span class=\"fl-inline\">\\psi</span> proportional to <span class=\"fl-inline\">1/r</span>. A regular center would require <span class=\"fl-inline\">r\\psi</span> to vanish there.</p>",
+   "C": "<p>At fixed <span class=\"fl-inline\">t</span>, the numerator approaches <span class=\"fl-inline\">f(t)</span> as <span class=\"fl-inline\">r\\to0</span>. Smoothness controls the approach to this value but cannot make a nonzero value disappear.</p>"
   }
  },
  "MCQ-48": {
@@ -474,9 +474,9 @@ Feynman.add('2-20', 'answers', {
   "page": 29,
   "why": "<p>A scalar can encode the radial delay and amplitude. Electromagnetic radiation must also give transverse vector directions and their angular dependence. For example, radiation from an oscillating electric dipole has a leading amplitude proportional to <span class=\"fl-inline\">\\sin\\theta/r</span>, with a null along the dipole axis.</p>",
   "other": {
-   "B": "<p>They do, with angular patterns.</p>",
-   "C": "<p>Scalar wave equations are valid mathematical models.</p>",
-   "D": "<p>It is the correct leading far-zone amplitude scaling.</p>"
+   "B": "<p>The argument <span class=\"fl-inline\">t-r/c</span> already records the correct travel delay. What it leaves unspecified is the direction of each field at each observation angle.</p>",
+   "C": "<p>A vector along the ray is longitudinal. The leading electric field of an outward electromagnetic wave must be tangent to the local wavefront.</p>",
+   "D": "<p>Some rays are parallel to any chosen fixed vector. The radiation pattern or the transverse direction must vary with angle.</p>"
   }
  },
  "MCQ-49": {
@@ -484,9 +484,9 @@ Feynman.add('2-20', 'answers', {
   "page": 30,
   "why": "<p>In the far zone the leading transverse fields satisfy <span class=\"fl-inline\">\\mathbf B\\simeq\\hat{\\mathbf r}\\times\\mathbf E/c</span>. They give positive outward flux with</p><span class=\"fl-display\">\\langle S_r\\rangle\\simeq\\epsilon_0 c\\langle E^2\\rangle.</span><p>Field amplitudes proportional to <span class=\"fl-inline\">1/r</span> then carry the same power per solid angle through successively larger spheres. A reactive field can return stored energy during the cycle.</p>",
   "other": {
-   "A": "<p>That is characteristic of a faster-falling near term.</p>",
-   "B": "<p>Real finite-source zones have distinct scaling.</p>",
-   "C": "<p>That indicates reactive storage.</p>"
+   "A": "<p>This is consistent with the quasistatic part of a dipole field. At twice the distance it falls to one eighth, much faster than a radiating field amplitude.</p>",
+   "B": "<p>The phase matters as well as the distance dependence. The cycle average of two sinusoidal components in quadrature gives zero, so this observation does not establish transported power.</p>",
+   "C": "<p>Reactive energy can flow out and back in a cycle, giving no net transport. Outgoing radiation has positive mean power in a direction where the radiation amplitude is nonzero.</p>"
   }
  },
  "MCQ-50": {
@@ -494,9 +494,9 @@ Feynman.add('2-20', 'answers', {
   "page": 30,
   "why": "<p>Start by checking the domain, sources and boundary data. Test the two divergences and two curls, then predict polarization, arrival time, detector signal and energy flow. For example, a longitudinal sinusoid can pass the scalar wave test while failing the electric divergence law.</p>",
   "other": {
-   "A": "<p>Visualization alone cannot enforce constraints.</p>",
-   "B": "<p>A sine can have wrong direction or vector structure.</p>",
-   "C": "<p>That misses Maxwell and physical selection conditions.</p>"
+   "A": "<p>The correct speed can occur for an inadmissible longitudinal candidate. Measuring or computing polarization and the magnetic partner tests more than the phase speed.</p>",
+   "B": "<p>Two transverse waves can each have zero divergence and still have the wrong relative sign or delay. The curl equations must tie them together.</p>",
+   "C": "<p>Reversing the magnetic sign leaves the energy density unchanged and reverses the Poynting vector. Boundary data and the field history matter.</p>"
   }
  },
  "FRQ-01": {
