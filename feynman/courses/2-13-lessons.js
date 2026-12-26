@@ -33,7 +33,7 @@ Feynman.add('2-13', 'lessons', [
     "body": "<p><b>Question.</b> Can a nonzero magnetic force transfer kinetic energy to a point charge?</p>",
     "heading": "Concept Check 1",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The magnetic force can turn the momentum but its power vanishes because <span class=\"fl-inline\">\\mathbf v\\cdot(\\mathbf v\\times\\mathbf B)=0</span>. A particle that returns to its initial direction after a whole orbit had constant kinetic energy throughout that orbit, provided no other force did work.</p>"
+    "answer": "<p>A magnetic field can turn a charged particle's momentum. Its instantaneous power is the projection of the magnetic force along the velocity multiplied by the speed,</p><span class=\"fl-display\">\\left.\\frac{dK}{dt}\\right|_B=q\\,\\mathbf v\\cdot(\\mathbf v\\times\\mathbf B)=0.</span><p>The magnetic force therefore changes no kinetic energy, even during a fraction of an orbit. If a changing magnetic field induces an electric field, the latter can transfer energy through <span class=\"fl-inline\">q\\mathbf E\\cdot\\mathbf v</span>.</p>"
    },
    {
     "heading": "Worked example 2A - Reading a helix from two projections",
@@ -189,7 +189,7 @@ Feynman.add('2-13', 'lessons', [
     "body": "<p><b>Question.</b> May Ampere's law be simplified to <i>B</i> times loop length for any loop?</p>",
     "heading": "Concept Check 4",
     "kind": "check",
-    "answer": "<p><b>Answer.</b> The quantity fixed by the current is <span class=\"fl-inline\">\\oint B_{\\rm tangent}\\,d\\ell</span>. Dividing by the path length returns a mean tangential component. Identifying that mean with the field magnitude at a particular point requires a further argument about direction and constancy.</p>"
+    "answer": "<p>For steady currents, divide Ampère's law by the loop length <span class=\"fl-inline\">L</span>. This determines an average,</p><span class=\"fl-display\">\\frac1L\\oint B_{\\rm tangent}\\,d\\ell=\\frac{\\mu_0 I_{\\rm enc}}{L}.</span><p>The result equals a local field magnitude only with extra information. On a centered circle around an ideal straight wire, symmetry gives a constant tangential field in the positive direction for positive enclosed current. A displaced loop around the same wire can have the same circulation with a varying tangential component.</p>"
    },
    {
     "heading": "Worked example 7A - A circle displaced from the wire",
@@ -253,7 +253,7 @@ Feynman.add('2-13', 'lessons', [
     "heading": "Self-check · Redistribute the same current",
     "kind": "check",
     "body": "<p>Keep the radius <span class=\"fl-inline\">a</span> and total current fixed but redistribute the current uniformly over the cross section. What happens to <span class=\"fl-inline\">B(a/2)</span>, <span class=\"fl-inline\">B(a)</span> and the field outside?</p>",
-    "answer": "<p>The uniform wire encloses a fraction <span class=\"fl-inline\">(r/a)^2</span> of the total current. The field ratio is then <span class=\"fl-inline\">B(r)/B(a)=r/a</span>, so the half-radius field drops from <span class=\"fl-inline\">7B(a)/8</span> to <span class=\"fl-inline\">B(a)/2</span>. On and outside the surface the whole current is enclosed in both cases, giving identical fields.</p>"
+    "answer": "<p>With uniform current density the fraction of total current inside radius <span class=\"fl-inline\">r</span> is <span class=\"fl-inline\">(r/a)^2</span>. For each Amperian circle divide the enclosed current by its circumference to compare the fields,</p><span class=\"fl-display\">\\frac{B(r)}{B(a)}=\\frac{r^2}{a^2}\\frac ar=\\frac ra,\\qquad 0&lt;r\\le a.</span><p>The half-radius value falls from <span class=\"fl-inline\">7B(a)/8</span> to <span class=\"fl-inline\">B(a)/2</span>. At the surface and outside it, both current distributions enclose the same total current and produce identical fields.</p>"
    }
   ]
  },

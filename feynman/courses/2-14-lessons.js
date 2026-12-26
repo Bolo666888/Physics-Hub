@@ -149,7 +149,7 @@ Feynman.add('2-14', 'lessons', [
     "heading": "Self-check · Where is the energy concentrated?",
     "kind": "check",
     "body": "<p>What fraction of the internal energy lies between <span class=\"fl-inline\">r=a/2</span> and <span class=\"fl-inline\">r=a</span>? Compare the fraction of the current in the same annulus.</p>",
-    "answer": "<p>The energy integrand is proportional to <span class=\"fl-inline\">r^3</span>, so the inner half-radius region contains <span class=\"fl-inline\">1/16</span> of the energy. The outer annulus contains <span class=\"fl-inline\">15/16</span>. The uniform current scales only with area and has fraction <span class=\"fl-inline\">1-(1/2)^2=3/4</span> in the outer annulus. The energy is weighted more strongly toward the surface.</p>"
+    "answer": "<p>In a uniform wire carrying steady current, <span class=\"fl-inline\">B</span> grows linearly with <span class=\"fl-inline\">r</span> inside. The magnetic energy density grows as <span class=\"fl-inline\">r^2</span> and the volume of an annulus contributes another factor of <span class=\"fl-inline\">r</span>. The outer energy fraction is</p><span class=\"fl-display\">\\frac{\\int_{a/2}^a r^3\\,dr}{\\int_0^a r^3\\,dr}=1-\\left(\\tfrac12\\right)^4=\\frac{15}{16}.</span><p>Only <span class=\"fl-inline\">1/16</span> lies in the inner core. The current fraction in the annulus follows area alone, giving <span class=\"fl-inline\">1-(1/2)^2=3/4</span>. The field energy is more concentrated toward the surface.</p>"
    }
   ]
  },
