@@ -75,12 +75,12 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-07",
    "page": 6,
-   "prompt": "<p>A uniform plate has a small hole cut from its right side. Its new center of mass shifts</p>",
+   "prompt": "<p>A uniform plate of mass <span class=\"fl-inline\">M</span> is centered at the origin. A hole removes mass <span class=\"fl-inline\">m</span> centered at <span class=\"fl-inline\">(a,0)</span>, where <span class=\"fl-inline\">0&lt;m&lt;M</span> and <span class=\"fl-inline\">a&gt;0</span>. Where is the new horizontal center?</p>",
    "choices": [
-    "right, toward the hole.",
-    "nowhere; holes have no mass.",
-    "vertically only.",
-    "left, away from the removed material."
+    "<span class=\"fl-inline\">+ma/(M-m)</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">-ma/M</span>",
+    "<span class=\"fl-inline\">-ma/(M-m)</span>"
    ],
    "section": "2"
   },
@@ -123,36 +123,36 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-11",
    "page": 6,
-   "prompt": "<p>For a nonuniform rod with line density <i>λ(x)</i>, its center coordinate is</p>",
+   "prompt": "<p>A rod runs from <span class=\"fl-inline\">x=0</span> to <span class=\"fl-inline\">L</span> and has positive line density <span class=\"fl-inline\">\\lambda(x)</span>. Which expression gives its center of mass for an arbitrary density profile?</p>",
    "choices": [
-    "<i>∫ x dx/L</i>.",
-    "<i>∫λ dx/∫ xλ dx</i>.",
-    "<i>∫ xλ(x) dx/∫λ(x) dx</i>.",
-    "<i>L/2</i> for every <i>λ</i>."
+    "<span class=\"fl-inline\">\\dfrac{\\int_0^L x\\,dx}{L}</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\int_0^L \\lambda(x)\\,dx}{\\int_0^L x\\lambda(x)\\,dx}</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\int_0^L x\\lambda(x)\\,dx}{\\int_0^L \\lambda(x)\\,dx}</span>",
+    "<span class=\"fl-inline\">\\dfrac{\\int_0^L x^2\\lambda(x)\\,dx}{\\int_0^L x\\lambda(x)\\,dx}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-12",
    "page": 7,
-   "prompt": "<p>A hole in a uniform composite lamina is most efficiently handled by</p>",
+   "prompt": "<p>A uniform lamina has overlapping cutouts. The full plate and each cutout have known areas and centroids, as does their overlap. How can you use their first moments to locate the remaining center?</p>",
    "choices": [
-    "ignoring it if its center is known.",
-    "assigning its would-be area or mass a negative sign in both numerator and denominator.",
-    "moving the origin into the hole.",
-    "applying the perpendicular-axis theorem."
+    "Subtract both whole cutouts from the plate and stop.",
+    "For both area and first moment, subtract the two cutouts and add their overlap back once.",
+    "Subtract each cutout's moment but keep the area of the original plate.",
+    "Add the overlap back only to the area."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-13",
    "page": 7,
-   "prompt": "<p>The centroid of a uniform triangle lies, measured from a base along the corresponding altitude, at</p>",
+   "prompt": "<p>A uniform scalene triangle has a horizontal base of length <span class=\"fl-inline\">b</span> and perpendicular height <span class=\"fl-inline\">H</span>. What is the perpendicular distance of the centroid from the base line?</p>",
    "choices": [
-    "<i>2H/3</i>.",
-    "<i>H/2</i>.",
-    "<i>H/4</i>.",
-    "<i>H/3</i>."
+    "<span class=\"fl-inline\">2H/3</span>",
+    "<span class=\"fl-inline\">H/2</span>",
+    "<span class=\"fl-inline\">H/4</span>",
+    "<span class=\"fl-inline\">H/3</span>"
    ],
    "section": "2"
   },
@@ -231,24 +231,24 @@ Feynman.add('1-19', 'practice', {
   {
    "id": "MCQ-20",
    "page": 8,
-   "prompt": "<p>For a uniform region between <i>y=0</i> and <i>y=f(x)</i>, a vertical strip's own centroid is at</p>",
+   "prompt": "<p>A uniform plane region lies between <span class=\"fl-inline\">y=0</span> and <span class=\"fl-inline\">y=f(x)&gt;0</span>. At a given <span class=\"fl-inline\">x</span>, what height do you use for the centroid of an infinitesimal vertical strip when computing its first moment about the horizontal axis?</p>",
    "choices": [
-    "<i>y=f(x)/2</i>.",
-    "<i>y=f(x)</i>.",
-    "<i>y=0</i>.",
-    "<i>y=2f(x)</i>."
+    "<span class=\"fl-inline\">f(x)/2</span>",
+    "<span class=\"fl-inline\">f(x)</span>",
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">2f(x)/3</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>A triangle centroid divides each median in what ratio measured from the vertex?</p>",
+   "prompt": "<p>In a uniform triangle let <span class=\"fl-inline\">A</span> be a vertex, <span class=\"fl-inline\">D</span> the midpoint of the opposite side and <span class=\"fl-inline\">G</span> the centroid. What is the ratio <span class=\"fl-inline\">AG:GD</span> on this median?</p>",
    "choices": [
-    "<i>1:1</i>",
-    "<i>2:1</i>",
-    "<i>3:1</i>",
-    "<i>1:2</i>"
+    "<span class=\"fl-inline\">1:1</span>",
+    "<span class=\"fl-inline\">2:1</span>",
+    "<span class=\"fl-inline\">3:1</span>",
+    "<span class=\"fl-inline\">1:2</span>"
    ],
    "section": "2"
   },

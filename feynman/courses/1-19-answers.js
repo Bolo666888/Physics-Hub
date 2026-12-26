@@ -62,11 +62,11 @@ Feynman.add('1-19', 'answers', {
  "MCQ-07": {
   "answer": "D",
   "page": 4,
-  "why": "<p>Negative-mass bookkeeping shows the center moves away from removed material.</p><p><b>Reasoning checkpoint:</b> A hole contributes a negative first moment at its would-be center.</p>",
+  "why": "<p>Think of replacing the missing piece. The remaining plate and the piece together must have the original zero first moment.</p><span class=\"fl-display\">(M-m)X+ma=0</span><span class=\"fl-display\">X=-\\frac{ma}{M-m}</span><p>The center moves left. Taking <span class=\"fl-inline\">m</span> to zero brings the result continuously back to the original center.</p>",
   "other": {
-   "A": "<p>Removing right-side mass reduces the right first moment rather than attracting the center.</p>",
-   "B": "<p>A hole changes both total mass and its mass moment.</p>",
-   "C": "<p>If the hole remains vertically symmetric, no vertical shift occurs.</p>"
+   "A": "<p>A positive first moment would come from adding material on the right. Cutting it out leaves a negative first moment.</p>",
+   "B": "<p>The hole has no mass now, but the removed material supplied a positive moment to the original balanced plate.</p>",
+   "C": "<p>This subtracts the correct first moment but still uses the mass of the whole plate to normalize it.</p>"
   }
  },
  "MCQ-08": {
@@ -102,31 +102,31 @@ Feynman.add('1-19', 'answers', {
  "MCQ-11": {
   "answer": "C",
   "page": 5,
-  "why": "<p>With <i>dm=λ(x)dx</i>, the numerator is first moment and denominator is mass.</p><p><b>Reasoning checkpoint:</b> Replace <i>dm</i> first; the correct ratio then follows automatically.</p>",
+  "why": "<p>A slice of length <span class=\"fl-inline\">dx</span> contributes mass <span class=\"fl-inline\">dm=\\lambda(x)\\,dx</span> and moment <span class=\"fl-inline\">x\\,dm</span>. Divide the summed moment by the summed mass.</p><span class=\"fl-display\">X=\\frac{\\int_0^L x\\lambda(x)\\,dx}{\\int_0^L\\lambda(x)\\,dx}</span><p>For example, <span class=\"fl-inline\">\\lambda(x)=\\lambda_0(1+x/L)</span> gives <span class=\"fl-inline\">M=3\\lambda_0 L/2</span> and first moment <span class=\"fl-inline\">5\\lambda_0L^2/6</span>, so <span class=\"fl-inline\">X=5L/9</span>. The denser right end moves the center beyond halfway.</p>",
   "other": {
-   "A": "<p>This assumes uniform density and omits mass weighting.</p>",
-   "B": "<p>It inverts first moment and mass, producing inverse-length dimensions.</p>",
-   "D": "<p><i>L/2</i> follows only from reflection-symmetric density.</p>"
+   "A": "<p>This gives <span class=\"fl-inline\">L/2</span> for any rod. A heavy coating on one end would shift the mass center while leaving this length average fixed.</p>",
+   "B": "<p>Mass divided by the first moment has units of inverse length. The coordinate must have units of length.</p>",
+   "D": "<p>This weights each mass element by an extra factor of position. Even for a uniform rod it predicts <span class=\"fl-inline\">2L/3</span>.</p>"
   }
  },
  "MCQ-12": {
   "answer": "B",
   "page": 6,
-  "why": "<p>Subtracting its would-be mass and first moment is exact linear bookkeeping.</p><p><b>Reasoning checkpoint:</b> Holes subtract from every mass moment about the chosen reference.</p>",
+  "why": "<p>With uniform surface density use areas as weights. Let <span class=\"fl-inline\">A_0</span> be the original area, <span class=\"fl-inline\">A_1,A_2</span> the cutouts and <span class=\"fl-inline\">A_c</span> their common part. Apply the same signs to the area and to the first moment.</p><span class=\"fl-display\">A=A_0-A_1-A_2+A_c</span><span class=\"fl-display\">AX=A_0X_0-A_1X_1-A_2X_2+A_cX_c</span><p>Divide by <span class=\"fl-inline\">A</span> and repeat with <span class=\"fl-inline\">Y</span>. The common part has net coefficient <span class=\"fl-inline\">-1-1+1=-1</span>, exactly one removal.</p>",
   "other": {
-   "A": "<p>A missing region changes mass and moment even when its center is known.</p>",
-   "C": "<p>Moving the origin changes coordinates but not the physical missing material.</p>",
-   "D": "<p>The perpendicular-axis theorem concerns second moments, not centroids.</p>"
+   "A": "<p>Each subtraction removes the common region. Stopping there would remove that region twice from both the mass and its moment.</p>",
+   "C": "<p>The denominator must equal the remaining area, and the overlap requires a correction in the numerator as well.</p>",
+   "D": "<p>That corrects the mass but leaves the overlap's first moment subtracted twice unless it happens to vanish.</p>"
   }
  },
  "MCQ-13": {
   "answer": "D",
   "page": 6,
-  "why": "<p>Direct integration gives <i>ȳ=H/3</i> from the base.</p><p><b>Reasoning checkpoint:</b> State the reference side whenever quoting the <i>1:2</i> median division.</p>",
+  "why": "<p>By similar triangles a horizontal strip has width <span class=\"fl-inline\">b(1-y/H)</span>. Its lateral offset does not affect its height moment. Integrate from the base upward.</p><span class=\"fl-display\">A=\\int_0^H b(1-y/H)\\,dy=\\frac{bH}{2}</span><span class=\"fl-display\">A\\bar y=\\int_0^H yb(1-y/H)\\,dy=\\frac{bH^2}{6}</span><p>Division gives <span class=\"fl-inline\">\\bar y=H/3</span>. This fixes the height of the centroid. For a scalene triangle the centroid generally lies off the altitude line.</p>",
   "other": {
-   "A": "<p><i>2H/3</i> is the distance from the opposite vertex, not from the base.</p>",
-   "B": "<p>The centroid is not halfway up because horizontal strip width decreases with height.</p>",
-   "C": "<p><i>H/4</i> is too close to the base for a uniform triangle.</p>"
+   "A": "<p>That is the vertical drop from the top vertex to the centroid. The question measures upward from the base.</p>",
+   "B": "<p>Equal vertical thicknesses do not contain equal areas. The strips near the base are wider.</p>",
+   "C": "<p>At height <span class=\"fl-inline\">y</span> the strip length decreases linearly as <span class=\"fl-inline\">1-y/H</span>. A squared taper would give <span class=\"fl-inline\">H/4</span> but describes a different shape.</p>"
   }
  },
  "MCQ-14": {
@@ -192,21 +192,21 @@ Feynman.add('1-19', 'answers', {
  "MCQ-20": {
   "answer": "A",
   "page": 7,
-  "why": "<p>A uniform vertical strip from <i>0</i> to <i>f(x)</i> has its centroid at the midpoint <i>f(x)/2</i>.</p><p><b>Reasoning checkpoint:</b> Find the centroid of each differential element before taking its global first moment.</p>",
+  "why": "<p>At fixed <span class=\"fl-inline\">x</span> the strip has area <span class=\"fl-inline\">f(x)\\,dx</span>. Integrate height against the little area <span class=\"fl-inline\">dy\\,dx</span> before dividing by the strip's area.</p><span class=\"fl-display\">dQ_x=dx\\int_0^{f(x)}y\\,dy=\\frac{f(x)^2}{2}\\,dx</span><span class=\"fl-display\">y_{\\rm strip}=\\frac{dQ_x}{dA}=\\frac{f(x)}2</span><p>For the full region add the moments of the strips and divide by total area. Taller strips carry correspondingly greater weight.</p>",
   "other": {
-   "B": "<p><i>f(x)</i> is the strip's top edge.</p>",
-   "C": "<p>Zero is its bottom edge.</p>",
-   "D": "<p>This lies outside the strip.</p>"
+   "B": "<p>This is the strip's top edge. Placing the strip there doubles its first moment.</p>",
+   "C": "<p>The bottom edge has zero height but the rest of the strip has positive height and contributes a positive first moment.</p>",
+   "D": "<p>This height would follow if the density within the strip grew in proportion to <span class=\"fl-inline\">y</span>. The specified strip is uniform.</p>"
   }
  },
  "MCQ-21": {
   "answer": "B",
   "page": 8,
-  "why": "<p>The centroid is two-thirds of each median from the vertex, leaving one-third toward the opposite side.</p><p><b>Reasoning checkpoint:</b> \"Two from the vertex, one to the side\" removes the common ambiguity.</p>",
+  "why": "<p>Take the opposite side as the base. The centroid is at height <span class=\"fl-inline\">H/3</span> and lies on the median because the midpoints of all strips parallel to the base lie on <span class=\"fl-inline\">AD</span>.</p><span class=\"fl-display\">\\frac{GD}{AD}=\\frac{H/3}{H}=\\frac13</span><p>Thus <span class=\"fl-inline\">AG=2AD/3</span> and <span class=\"fl-inline\">AG:GD=2:1</span>. Comparing the height fractions works even when the median is slanted.</p>",
   "other": {
-   "A": "<p>A <i>1:1</i> split would place the centroid at the median midpoint.</p>",
-   "C": "<p>A <i>3:1</i> split is too near the side.</p>",
-   "D": "<p>This reverses the reference direction.</p>"
+   "A": "<p>The midpoint of the median lies halfway in height. The wide portion near the base draws the centroid farther down the median.</p>",
+   "C": "<p>This would leave only one quarter of the total height above the base. A triangular area has centroid height <span class=\"fl-inline\">H/3</span>.</p>",
+   "D": "<p>This is the reverse ratio <span class=\"fl-inline\">GD:AG</span>. Starting from the vertex gives the longer segment first.</p>"
   }
  },
  "MCQ-22": {
