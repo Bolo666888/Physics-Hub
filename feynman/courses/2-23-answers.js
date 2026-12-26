@@ -332,42 +332,82 @@ Feynman.add('2-23', 'answers', {
  "MCQ-34": {
   "answer": "A",
   "page": 22,
-  "why": "<p>The boundary condition <span class=\"fl-inline\">\\hat{\\mathbf n}\\times\\mathbf E=0</span> holds at every point on every conducting wall. One local violation invalidates the proposed mode. A normal electric field can be supported by surface charge.</p>"
+  "why": "<p>The boundary condition <span class=\"fl-inline\">\\hat{\\mathbf n}\\times\\mathbf E=0</span> holds at every point on every conducting wall. One local violation invalidates the proposed mode. A normal electric field can be supported by surface charge.</p>",
+  "other": {
+   "B": "<p>An oscillating tangential field can average to zero while driving surface charges during each half cycle. The perfect-conductor condition holds at every instant.</p>",
+   "C": "<p>Boundary data are local. Satisfying the condition on five faces cannot compensate for its violation on the sixth.</p>",
+   "D": "<p>The normal field may be nonzero because of surface charge. Setting it to zero leaves the forbidden tangential component unchanged.</p>"
+  }
  },
  "MCQ-35": {
   "answer": "B",
   "page": 22,
-  "why": "<p>The wave-number component along a side of length <span class=\"fl-inline\">a</span> is <span class=\"fl-inline\">m\\pi/a</span>. With <span class=\"fl-inline\">m\\ne0</span> fixed, increasing <span class=\"fl-inline\">a</span> lowers this component’s square. The total wave number and the corresponding resonant frequency fall.</p>"
+  "why": "<p>The wave-number component along a side of length <span class=\"fl-inline\">a</span> is <span class=\"fl-inline\">m\\pi/a</span>. With <span class=\"fl-inline\">m\\ne0</span> fixed, increasing <span class=\"fl-inline\">a</span> lowers this component’s square. The total wave number and the corresponding resonant frequency fall.</p>",
+  "other": {
+   "A": "<p>For the same number of half wavelengths a longer side requires a smaller wave-number component.</p>",
+   "C": "<p>Constant wave speed relates frequency to the magnitude of the wave vector. The allowed wave vector changes when the wall moves.</p>",
+   "D": "<p>A mode whose wave vector lies mostly along the enlarged dimension shifts more than one dominated by its transverse components.</p>"
+  }
  },
  "MCQ-36": {
   "answer": "C",
   "page": 23,
-  "why": "<p>Gauss’s law there requires <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0=0</span>. The trial electric field would require volume charge. Adjusting its overall normalization cannot repair a nonzero divergence without removing the field.</p>"
+  "why": "<p>Gauss’s law there requires <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=\\rho/\\epsilon_0=0</span>. The trial electric field would require volume charge. Adjusting its overall normalization cannot repair a nonzero divergence without removing the field.</p>",
+  "other": {
+   "A": "<p>Eigenfrequency alone cannot certify a mode. The corresponding vector field must also satisfy Gauss's law at every interior point.</p>",
+   "B": "<p>Wall charge affects the normal field at the boundary. A small Gaussian surface in empty space encloses none of that charge.</p>",
+   "D": "<p>Multiplication by a constant phase factor also multiplies the divergence by that factor. It leaves a nonzero magnitude nonzero.</p>"
+  }
  },
  "MCQ-37": {
   "answer": "D",
   "page": 24,
-  "why": "<p>With fixed mode indices each wave-number component is proportional to the reciprocal of a length. Each triples, so <span class=\"fl-inline\">|\\mathbf k|</span> and <span class=\"fl-inline\">\\omega=c|\\mathbf k|</span> triple as well.</p>"
+  "why": "<p>With fixed mode indices each wave-number component is proportional to the reciprocal of a length. Each triples, so <span class=\"fl-inline\">|\\mathbf k|</span> and <span class=\"fl-inline\">\\omega=c|\\mathbf k|</span> triple as well.</p>",
+  "other": {
+   "A": "<p>Dividing the frequency by three would require a wavelength three times longer. The shorter cavity requires a shorter wavelength.</p>",
+   "B": "<p>The <b>squared</b> wave number increases ninefold. Frequency depends on its square root.</p>",
+   "C": "<p>Similar shape preserves the dimensionless mode pattern. The physical travel time across the cavity falls to one third.</p>"
+  }
  },
  "MCQ-38": {
   "answer": "A",
   "page": 24,
-  "why": "<p>Degeneracy means two linearly independent field patterns have the same eigenfrequency. A probe at one point can couple strongly to one and barely at all to the other because their local fields can differ.</p>"
+  "why": "<p>Degeneracy means two linearly independent field patterns have the same eigenfrequency. A probe at one point can couple strongly to one and barely at all to the other because their local fields can differ.</p>",
+  "other": {
+   "B": "<p>Identical fields would give the same spatial solution twice, contradicting independence of the two modes.</p>",
+   "C": "<p>The amplitudes depend on excitation and initial conditions. A drive may populate one mode while leaving the other unexcited.</p>",
+   "D": "<p>Equal frequency does not fix local field components. A probe aligned with one polarization may be perpendicular to the other.</p>"
+  }
  },
  "MCQ-39": {
   "answer": "D",
   "page": 25,
-  "why": "<p>The two patterns generally overlap the changed region differently. For example, lengthening just one of two equal sides gives different wave-number corrections to modes with exchanged indices. The common resonance usually separates into two.</p>"
+  "why": "<p>The two patterns generally overlap the changed region differently. For example, lengthening just one of two equal sides gives different wave-number corrections to modes with exchanged indices. The common resonance usually separates into two.</p>",
+  "other": {
+   "A": "<p>Equal shifts would preserve degeneracy. The two patterns can sample a displaced wall very differently.</p>",
+   "B": "<p>A small shape change generally produces a small correction to a finite resonance frequency. It does not turn an oscillating mode into a static field.</p>",
+   "C": "<p>Even a slight difference in two formerly equal side lengths changes the two exchanged-index frequency formulas by different amounts.</p>"
+  }
  },
  "MCQ-40": {
   "answer": "B",
   "page": 25,
-  "why": "<p>All spatial wave-number components would vanish, so the frequency from <span class=\"fl-inline\">\\omega=c|\\mathbf k|</span> would be zero. The all-zero choice supplies no nontrivial oscillating mode. Possible static fields are a different boundary-value problem.</p>"
+  "why": "<p>All spatial wave-number components would vanish, so the frequency from <span class=\"fl-inline\">\\omega=c|\\mathbf k|</span> would be zero. The all-zero choice supplies no nontrivial oscillating mode. Possible static fields are a different boundary-value problem.</p>",
+  "other": {
+   "A": "<p>A finite TE resonance requires nonzero wave number. With all three indices zero, no oscillating standing-wave pattern remains.</p>",
+   "C": "<p>A nonzero uniform electric field would be tangential to some walls of a closed rectangular box. It cannot satisfy all six boundary conditions.</p>",
+   "D": "<p>Degeneracy requires independent solutions at a common frequency. The zero triple supplies no finite-frequency solution.</p>"
+  }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 26,
-  "why": "<p>In the ideal basis the loss term can have nonzero overlap between different modes. Their coefficients then satisfy coupled equations. Eigenmodes of the lossy problem may require a different projection rule from the lossless one.</p>"
+  "why": "<p>In the ideal basis the loss term can have nonzero overlap between different modes. Their coefficients then satisfy coupled equations. Eigenmodes of the lossy problem may require a different projection rule from the lossless one.</p>",
+  "other": {
+   "B": "<p>Different modes sample lossy regions differently. Their decay rates can differ and the loss can mix their amplitudes.</p>",
+   "C": "<p>A new spatially varying loss term changes the mode equations. Unchanged frequencies and patterns would require additional conditions.</p>",
+   "D": "<p>Rescaling a basis vector cannot generally eliminate cross terms connecting its amplitude to the amplitudes of other modes.</p>"
+  }
  },
  "MCQ-42": {
   "answer": "C",
