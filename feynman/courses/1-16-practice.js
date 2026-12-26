@@ -439,7 +439,7 @@ Feynman.add('1-16', 'practice', {
    "choices": [
     "Relativistic particles have no kinetic energy.",
     "Magnetic fields vanish in the particle frame.",
-    "<b><i>F</i></b><i>=q</i><b><i>v</i></b><i>×</i><b><i>B</i></b> is perpendicular to <b><i>v</i></b>, so <i>dE/dt=</i><b><i>F</i></b><i>·</i><b><i>v</i></b><i>=0</i>.",
+    "The force <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> has zero dot product with <span class=\"fl-inline\">\\mathbf v</span>.",
     "Momentum remains a constant vector."
    ],
    "section": "5"
@@ -447,11 +447,11 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-38",
    "page": 11,
-   "prompt": "<p>A sealed box is heated while remaining at rest as a whole. What happens to its invariant mass?</p>",
+   "prompt": "<p>A rigid sealed box gains a net internal energy <span class=\"fl-inline\">\\Delta E_{\\rm int}&gt;0</span> from an external heater. The box as a whole is at rest before and after heating. How does its invariant mass change?</p>",
    "choices": [
     "It decreases because thermal velocities cancel.",
     "It stays fixed because the number of particles is fixed.",
-    "It increases by <i>Δ E<sub>internal</sub>/c<sup>2</sup></i>.",
+    "It increases by <span class=\"fl-inline\">\\Delta E_{\\rm int}/c^2</span>.",
     "It becomes frame-dependent."
    ],
    "section": "5"
@@ -471,7 +471,7 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-40",
    "page": 12,
-   "prompt": "<p>A parent of mass <i>M</i> at rest decays into daughters of masses <i>m<sub>1</sub></i> and <i>m<sub>2</sub></i>. What constraint follows in the parent rest frame?</p>",
+   "prompt": "<p>A particle of mass <span class=\"fl-inline\">M</span> at rest decays into exactly two daughters of unequal masses <span class=\"fl-inline\">m_1</span> and <span class=\"fl-inline\">m_2</span>, with <span class=\"fl-inline\">M&gt;m_1+m_2</span>. Which constraint must hold in the parent rest frame?</p>",
    "choices": [
     "The daughters have equal and opposite momenta.",
     "The daughters must have equal energies.",
@@ -495,9 +495,9 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>Which detector measurement set is sufficient in principle to test four-momentum conservation in a collision?</p>",
+   "prompt": "<p>Which data are sufficient in principle for an independent test of four-momentum conservation in a fully observed collision?</p>",
    "choices": [
-    "Energies and three-momenta of all incoming and outgoing products, including inferred missing components",
+    "Energies and three-momenta of every incoming and outgoing particle, including any radiation",
     "Only the rest masses of visible particles",
     "Only the largest outgoing kinetic energy",
     "The collision location and clock time without momentum data"
@@ -507,12 +507,12 @@ Feynman.add('1-16', 'practice', {
   {
    "id": "MCQ-43",
    "page": 12,
-   "prompt": "<p>In particle-physics units with <i>c=1</i>, which pairing is dimensionally conventional?</p>",
+   "prompt": "<p>In particle physics with <span class=\"fl-inline\">c=1</span>, which choice uses a common energy unit consistently?</p>",
    "choices": [
     "Momentum in joules and energy in seconds",
     "Mass in meters and momentum in kilograms",
     "Energy in electronvolts and momentum in newtons",
-    "Mass, energy, and momentum quoted in corresponding powers of electronvolts, with suppressed <i>c</i> factors"
+    "Mass, energy and momentum all quoted in GeV with the factors of <span class=\"fl-inline\">c</span> understood"
    ],
    "section": "5"
   },

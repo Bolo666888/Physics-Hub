@@ -362,17 +362,17 @@ Feynman.add('1-16', 'answers', {
  "MCQ-37": {
   "answer": "C",
   "page": 12,
-  "why": "<p>The cross product is perpendicular to velocity, hence instantaneous power <b><i>F</i></b><i>·</i><b><i>v</i></b> is zero; direction changes but speed and energy do not.</p><p><b>Diagnostic note.</b> A force can change momentum without changing energy. Energy tracks the component of force along velocity.</p>",
+  "why": "<p>Take the dot product of the magnetic force with the instantaneous velocity. The cross product has no component along that velocity.</p><span class=\"fl-display\">P_B=q(\\mathbf v\\times\\mathbf B)\\cdot\\mathbf v=0.</span><p>In a magnetic field alone, neglecting radiation, the particle keeps its energy and speed. A nonzero magnetic force turns the momentum vector while preserving its magnitude.</p>",
   "other": {
    "A": "<p>Relativistic particles possess kinetic energy, often very large.</p>",
    "B": "<p>A Lorentz transformation generally mixes electric and magnetic fields rather than making the magnetic field vanish.</p>",
-   "D": "<p>The momentum direction changes continuously in a magnetic field.</p>"
+   "D": "<p>Momentum can turn continuously if the particle has a velocity component across the field. Motion exactly along the field is the special case with zero magnetic force.</p>"
   }
  },
  "MCQ-38": {
   "answer": "C",
   "page": 13,
-  "why": "<p>In the box rest frame, added internal energy raises total rest-frame energy, so <i>Δ M=Δ E<sub>internal</sub>/c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Thermal energy, chemical energy, stress energy, and field energy all gravitate and contribute to a closed system's mass budget.</p>",
+  "why": "<p>Compare the box before and after heating in their common rest frame. Opposite particle momenta can cancel, while the particles' contributions to internal energy add. With zero total momentum the rest energy equals the total energy, so</p><span class=\"fl-display\">M_f c^2-M_i c^2=\\Delta E_{\\rm int},</span><span class=\"fl-display\">\\Delta M=\\Delta E_{\\rm int}/c^2.</span><p>Include the matter and any energy stored in the walls or trapped radiation. Energy from an external heater crosses the box boundary.</p>",
   "other": {
    "A": "<p>Momentum cancellation does not cancel positive constituent energies.</p>",
    "B": "<p>Particle count alone does not determine system invariant mass.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 13,
-  "why": "<p>The total four-momentum includes every energy and momentum contribution; its norm need not equal the scalar sum of individual norms.</p><p><b>Diagnostic note.</b> Addition occurs at the four-vector level first and the invariant norm is taken afterward.</p>",
+  "why": "<p>Consider two free particles of the same mass <span class=\"fl-inline\">m</span> with opposite nonzero momenta of magnitude <span class=\"fl-inline\">p</span>. Their total spatial momentum vanishes. Their energies add, giving the system mass</p><span class=\"fl-display\">Mc^2=2\\sqrt{m^2c^4+p^2c^2}&gt;2mc^2.</span><p>Binding can instead lower the rest energy relative to separated constituents. The total four-momentum must include all internal motion and interaction energy before its norm is taken.</p>",
   "other": {
    "A": "<p>In special cases, such as noninteracting constituents all at rest together with negligible binding, masses can add.</p>",
    "B": "<p>Constituents retain their invariant properties, although unstable or interacting states may require careful definitions.</p>",
@@ -392,11 +392,11 @@ Feynman.add('1-16', 'answers', {
  "MCQ-40": {
   "answer": "A",
   "page": 13,
-  "why": "<p>The parent's initial momentum is zero, so momentum conservation requires <b><i>p</i></b><i><sub>1</sub>+</i><b><i>p</i></b><i><sub>2</sub>=0</i>.</p><p><b>Diagnostic note.</b> Two-body decay kinematics is tightly constrained: one momentum magnitude fixes both energies and directions are back-to-back.</p>",
+  "why": "<p>With the parent at rest and exactly two daughters, the entire momentum balance is</p><span class=\"fl-display\">\\mathbf0=\\mathbf p_1+\\mathbf p_2.</span><p>The daughters therefore leave back-to-back with a common momentum magnitude <span class=\"fl-inline\">p</span>. Their energy difference follows from</p><span class=\"fl-display\">E_1^2-E_2^2=(m_1^2-m_2^2)c^4.</span><p>Even with equal momentum magnitudes the heavier daughter carries more total energy.</p>",
   "other": {
    "B": "<p>Equal momentum magnitudes give unequal energies if the daughter masses differ.</p>",
-   "C": "<p>Unless <i>M=m<sub>1</sub>+m<sub>2</sub></i> exactly, released rest energy becomes daughter kinetic energy.</p>",
-   "D": "<p>Most allowed decays have positive kinetic energy in the parent rest frame.</p>"
+   "C": "<p>Daughters at rest would account for only <span class=\"fl-inline\">(m_1+m_2)c^2</span> of energy, leaving the excess rest energy unaccounted for.</p>",
+   "D": "<p>Their total kinetic energy is <span class=\"fl-inline\">(M-m_1-m_2)c^2</span>, strictly positive for the stated mass inequality.</p>"
   }
  },
  "MCQ-41": {
@@ -412,7 +412,7 @@ Feynman.add('1-16', 'answers', {
  "MCQ-42": {
   "answer": "A",
   "page": 14,
-  "why": "<p>Testing four-momentum conservation requires all four components on both sides; missing energy or momentum may infer unseen particles when initial conditions are known.</p><p><b>Diagnostic note.</b> Detector acceptance and resolution matter: an apparently missing component may indicate an invisible particle or simply an unmeasured ordinary product.</p>",
+  "why": "<p>Form one energy residual and three momentum residuals from all independently measured contributions in a common frame.</p><span class=\"fl-display\">R^\\mu=\\sum_{\\rm in}P_i^\\mu-\\sum_{\\rm out}P_j^\\mu.</span><p>Check whether all components of <span class=\"fl-inline\">R^\\mu</span> are consistent with zero within measurement uncertainties. A residual may flag an undetected particle or a detector gap. Assigning an unseen particle exactly that residual assumes conservation and cannot independently test it.</p>",
   "other": {
    "B": "<p>Rest masses do not specify kinetic energy or momentum direction.</p>",
    "C": "<p>One extreme particle cannot represent the complete final state.</p>",
@@ -422,11 +422,11 @@ Feynman.add('1-16', 'answers', {
  "MCQ-43": {
   "answer": "D",
   "page": 14,
-  "why": "<p>With <i>c=1</i>, energy, momentum, and mass are expressed in compatible energy units; restoring <i>c</i> gives, for example, <i>GeV/c</i> and <i>GeV/c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Suppressed constants simplify algebra but do not abolish dimensions; restore <i>c</i> before mixing with SI quantities.</p>",
+  "why": "<p>Start with <span class=\"fl-inline\">E^2=(pc)^2+(mc^2)^2</span>. Each term is an energy squared. Setting <span class=\"fl-inline\">c=1</span> lets us quote <span class=\"fl-inline\">E</span>, <span class=\"fl-inline\">p</span> and <span class=\"fl-inline\">m</span> in the same energy unit.</p><p>For example, <span class=\"fl-inline\">m=3</span> and <span class=\"fl-inline\">p=4</span> in GeV units give <span class=\"fl-inline\">E=5\\,\\mathrm{GeV}</span>. Restore the speed of light for conventional units.</p><span class=\"fl-display\">m=3\\,\\mathrm{GeV}/c^2,\\qquad p=4\\,\\mathrm{GeV}/c.</span>",
   "other": {
    "A": "<p>Joules and seconds represent energy and time, not a conventional energy-momentum pairing.</p>",
-   "B": "<p>These units do not exploit the <i>c=1</i> convention.</p>",
-   "C": "<p>A newton is force, not momentum.</p>"
+   "B": "<p>A meter is a length. Setting <span class=\"fl-inline\">c=1</span> relates time and length units, but does not identify a mass with a length.</p>",
+   "C": "<p>A newton measures force. Momentum in conventional units could instead be given in newton-seconds.</p>"
   }
  },
  "MCQ-44": {
