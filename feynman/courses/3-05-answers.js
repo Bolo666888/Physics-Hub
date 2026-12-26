@@ -14,9 +14,9 @@ Feynman.add('3-05', 'answers', {
   "page": 3,
   "why": "<p>The operator for the spin component along <span class=\"fl-inline\">S</span> has eigenvalues <span class=\"fl-inline\">m\\hbar</span>. For spin one the allowed integers run from <span class=\"fl-inline\">-1</span> to <span class=\"fl-inline\">+1</span>, giving</p><span class=\"fl-display\">m\\hbar\\in\\{-\\hbar,0,+\\hbar\\}.</span><p>The zero projection is a real analyzer outcome. The total angular momentum is still that of a spin-one particle.</p>",
   "other": {
-   "A": "<p>A spin-half system has two projections <span class=\"fl-inline\">\\pm\\hbar/2</span>. A spin-one system also includes a central outcome.</p>",
-   "B": "<p>Quantized projection is discrete rather than continuous.</p>",
-   "C": "<p>The total system's spin representation fixes the projection spacing.</p>"
+   "A": "<p>The <span class=\"fl-inline\">m=0</span> projection is also a spin-one eigenvalue. In the ideal field geometry that central beam has no first-order deflection.</p>",
+   "B": "<p>A continuous range describes classical projections. The quantum measurement selects one of the discrete eigenvalues of <span class=\"fl-inline\">J_S</span>.</p>",
+   "C": "<p>Allowed neighboring projections differ by <span class=\"fl-inline\">\\hbar</span>. Half-integer endpoint values belong to a different spin representation.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('3-05', 'answers', {
   "page": 3,
   "why": "<p>For each prepared state <span class=\"fl-inline\">|iS\\rangle</span> record a column of amplitudes <span class=\"fl-inline\">\\langle jT|iS\\rangle</span> for the three possible <span class=\"fl-inline\">T</span> outcomes. Three inputs times three outputs give nine <b>entries</b>. Normalization and orthogonality constrain the entries, so they are not nine independently adjustable complex parameters.</p>",
   "other": {
-   "B": "<p>A new input selects a different column.</p>",
-   "C": "<p>Complex amplitudes are not ordinary direction angles.</p>",
-   "D": "<p>The two-basis transformation itself has three times three entries.</p>"
+   "B": "<p>A single prepared input gives three output amplitudes. Each of the other two inputs requires its own column.</p>",
+   "C": "<p>Orthogonality constrains the entries, but the full table still has a position for each ordered input and output pair.</p>",
+   "D": "<p>A third channel label would describe an extra intermediate stage. This table connects just the input and output bases.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('3-05', 'answers', {
   "page": 4,
   "why": "<p>For a spin-one <span class=\"fl-inline\">+S</span> input the magnitudes in the <span class=\"fl-inline\">T</span> basis are <span class=\"fl-inline\">\\cos^2(\\alpha/2)</span>, <span class=\"fl-inline\">|\\sin\\alpha|/\\sqrt2</span> and <span class=\"fl-inline\">\\sin^2(\\alpha/2)</span>. At <span class=\"fl-inline\">90^\\circ</span> this gives</p><span class=\"fl-display\">(1/2,\\ 1/\\sqrt2,\\ 1/2).</span><p>Squaring each magnitude gives <span class=\"fl-inline\">(1/4,1/2,1/4)</span>, which sums to one. A pure state can give several possible outcomes in a rotated basis.</p>",
   "other": {
-   "A": "<p>Equal outcome count does not imply equal probability.</p>",
-   "C": "<p>The zero channel is the most probable at this angle.</p>",
-   "D": "<p>The state stays pure under a basis change. Only a matching analyzer eigenstate would guarantee the single outcome <span class=\"fl-inline\">+T</span>.</p>"
+   "A": "<p>An equal mixture would give this distribution along every axis. Here the prepared input is one specific spin state.</p>",
+   "C": "<p>The central amplitude has magnitude <span class=\"fl-inline\">1/\\sqrt2</span> at this angle. Its probability is therefore one half.</p>",
+   "D": "<p>An immediate test along the preparation axis gives this result. Rotating the test by a right angle mixes all three channels.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('3-05', 'answers', {
   "page": 4,
   "why": "<p>With rows labeling <span class=\"fl-inline\">T</span> outputs and columns labeling <span class=\"fl-inline\">S</span> inputs, the rotated <span class=\"fl-inline\">+S</span> column in the lesson's convention is</p><span class=\"fl-display\">\\begin{pmatrix}\\cos^2(\\alpha/2)\\\\-\\sin\\alpha/\\sqrt2\\\\\\sin^2(\\alpha/2)\\end{pmatrix}.</span><p>Read the middle component for <span class=\"fl-inline\">0T</span>. The sign belongs to the chosen phase convention. Any rephasing must be applied to every related amplitude.</p>",
   "other": {
-   "B": "<p>Transposing exchanges the indices and reverses the angle. The specified <span class=\"fl-inline\">d_{+0}</span> is odd in that angle.</p>",
-   "C": "<p>The squared expression is not an amplitude.</p>",
-   "D": "<p>The center-to-center entry is a different matrix element.</p>"
+   "B": "<p>This is the <span class=\"fl-inline\">+0</span> element. Transposition changes the angle to <span class=\"fl-inline\">-\\alpha</span>, so the odd sine reverses sign.</p>",
+   "C": "<p>The squared magnitude gives the channel probability. It cannot carry the sign of the transition amplitude.</p>",
+   "D": "<p>This is the <span class=\"fl-inline\">00</span> entry. It equals one at zero angle, when the transition from <span class=\"fl-inline\">+</span> to <span class=\"fl-inline\">0</span> must vanish.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('3-05', 'answers', {
   "page": 5,
   "why": "<p>Let <span class=\"fl-inline\">p</span> be the nonzero probability of passing the <span class=\"fl-inline\">0T</span> selector. The joint probability of passing it and reaching channel <span class=\"fl-inline\">rR</span> is <span class=\"fl-inline\">p|\\langle rR|0T\\rangle|^2</span>. Divide by <span class=\"fl-inline\">p</span> to find</p><span class=\"fl-display\">P(rR\\mid 0T)=|\\langle rR|0T\\rangle|^2.</span><p>The first preparation affects how many atoms reach the selector. All surviving atoms enter the final ideal analyzer in the same selected state.</p>",
   "other": {
-   "A": "<p>The lecture's history-independence result rejects a permanent first label.</p>",
-   "C": "<p>Joint counts must be conditioned on middle transmission.</p>",
-   "D": "<p>The zero label does not imply random future outcomes.</p>"
+   "A": "<p>The middle selection prepares <span class=\"fl-inline\">0T</span>. Keeping <span class=\"fl-inline\">S</span> and <span class=\"fl-inline\">R</span> fixed while changing <span class=\"fl-inline\">T</span> can change the final distribution.</p>",
+   "C": "<p>This product scales the number reaching the final analyzer. It divides out when conditioning on arrival there.</p>",
+   "D": "<p>Taking <span class=\"fl-inline\">R=T</span> gives a certain central result. The zero magnetic quantum number still specifies a pure state.</p>"
   }
  },
  "MCQ-07": {
@@ -64,9 +64,9 @@ Feynman.add('3-05', 'answers', {
   "page": 5,
   "why": "<p>Selection of <span class=\"fl-inline\">tT</span> inserts the projector <span class=\"fl-inline\">|tT\\rangle\\langle tT|</span>. Sandwich it between the prepared ket and the final bra,</p><span class=\"fl-display\">\\mathcal A=\\langle rR|tT\\rangle\\langle tT|sS\\rangle.</span><p>Read the product from right to left in chronological order. Only after multiplying these successive amplitudes does the modulus square give the joint probability.</p>",
   "other": {
-   "A": "<p>Alternative routes add; successive stages multiply.</p>",
-   "B": "<p>Squaring belongs after forming the total amplitude.</p>",
-   "C": "<p>Reversing the two individual overlaps gives the complex conjugate of the forward product. Its phase can be different even when both magnitudes agree.</p>"
+   "A": "<p>Addition combines alternatives leading to one final event. In this history the atom must complete both successive steps.</p>",
+   "B": "<p>This is the probability for the selected sequence. It omits the complex phase needed in an amplitude.</p>",
+   "C": "<p>Conjugating both overlaps gives the product for the reversed transitions. This need not equal the forward amplitude.</p>"
   }
  },
  "MCQ-08": {
@@ -84,9 +84,9 @@ Feynman.add('3-05', 'answers', {
   "page": 6,
   "why": "<p>For equal transmission and matched paths, summing all intermediate spin projections inserts the identity,</p><span class=\"fl-display\">\\sum_{t}|tT\\rangle\\langle tT|=I.</span><p>The final amplitude is unchanged up to a common phase. Unequal phases, loss or orthogonal path records can change the action even if every mask is open.</p>",
   "other": {
-   "B": "<p>Orthogonal records remove cross terms.</p>",
-   "C": "<p>Equal intensities do not fix phases.</p>",
-   "D": "<p>Physical blocking changes the map whether observed or not.</p>"
+   "B": "<p>Permanent orthogonal records leave a distinguishable alternative for each path. Ignoring those records removes the interference terms required for coherent recombination.</p>",
+   "C": "<p>Identical path intensities still allow relative phase shifts. For example, a sign change in just one amplitude leaves its intensity unchanged while changing later interference.</p>",
+   "D": "<p>A blocked path removes a term from the completeness sum even when nobody examines the apparatus.</p>"
   }
  },
  "MCQ-10": {

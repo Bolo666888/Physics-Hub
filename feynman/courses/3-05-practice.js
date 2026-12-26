@@ -15,36 +15,36 @@ Feynman.add('3-05', 'practice', {
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>Which projection values appear in an ideal spin-one Stern-Gerlach analyzer along axis <i>S</i>?</p>",
+   "prompt": "<p>Which set of angular momentum projections is available in an ideal spin-one Stern–Gerlach analyzer along an axis <span class=\"fl-inline\">S</span>?</p>",
    "choices": [
-    "Only <i>+</i>ℏ and <i>-</i>ℏ, because zero is not magnetic.",
-    "Every value between <i>-</i>ℏ and <i>+</i>ℏ, as for a classical arrow.",
-    "<i>+</i>ℏ<i>/2</i>, <i>0</i>, and <i>-</i>ℏ<i>/2</i>, because all atoms contain electrons.",
-    "<i>+</i>ℏ, <i>0</i>, and <i>-</i>ℏ."
+    "<span class=\"fl-inline\">+\\hbar,-\\hbar</span>",
+    "Every value from <span class=\"fl-inline\">-\\hbar</span> to <span class=\"fl-inline\">+\\hbar</span>",
+    "<span class=\"fl-inline\">+\\hbar/2,0,-\\hbar/2</span>",
+    "<span class=\"fl-inline\">+\\hbar,0,-\\hbar</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>How many transition amplitudes are needed to relate the three pure states of one analyzer basis to the three pure states of another?</p>",
+   "prompt": "<p>For two spin-one analyzer bases, how many entries are in the full table of transition amplitudes from one basis to the other, including entries fixed by symmetry?</p>",
    "choices": [
-    "Nine amplitudes arranged as three output rows by three input columns.",
-    "Three probabilities, one for each output, independent of the prepared input state.",
-    "Six real angles, because every amplitude must be an ordinary spatial direction.",
-    "Twenty-seven amplitudes, one for every imagined three-filter history before measurement."
+    "Nine",
+    "Three",
+    "Six",
+    "Twenty-seven"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>A <i>+S</i> state is analyzed by a <i>T</i> apparatus rotated through <i>90<sup>°</sup></i> about the common <i>y</i>-axis. What are the <i>+T,0T,-T</i> probabilities?</p>",
+   "prompt": "<p>A spin-one atom is prepared in <span class=\"fl-inline\">|{+}S\\rangle</span> and analyzed along <span class=\"fl-inline\">T</span>, rotated by <span class=\"fl-inline\">90^\\circ</span> about the common <span class=\"fl-inline\">y</span> axis. What are the probabilities in the order <span class=\"fl-inline\">+T,0T,-T</span>?</p>",
    "choices": [
-    "<i>(1/3, 1/3, 1/3)</i>, because there are three outputs.",
-    "<i>(1/4, 1/2, 1/4)</i>.",
-    "<i>(1/2, 0, 1/2)</i>, because the zero path is assumed inactive.",
-    "<i>(1, 0, 0)</i>, because the incoming state was already pure."
+    "<span class=\"fl-inline\">(1/3,1/3,1/3)</span>",
+    "<span class=\"fl-inline\">(1/4,1/2,1/4)</span>",
+    "<span class=\"fl-inline\">(1/2,0,1/2)</span>",
+    "<span class=\"fl-inline\">(1,0,0)</span>"
    ],
    "section": "2"
   },
@@ -53,34 +53,34 @@ Feynman.add('3-05', 'practice', {
    "page": 5,
    "prompt": "<p>In the lesson's real <span class=\"fl-inline\">y</span>-rotation convention, <span class=\"fl-inline\">d_{+0}=\\sin\\alpha/\\sqrt2</span> and <span class=\"fl-inline\">d(\\alpha)^T=d(-\\alpha)</span>. What is <span class=\"fl-inline\">\\langle0T|{+}S\\rangle=d_{0+}(\\alpha)</span>?</p>",
    "choices": [
-    "<i>-sinα/√(2)</i>.",
-    "<i>+sinα/√(2)</i>, with the relative sign removed.",
-    "<i>-sin<sup>2</sup>α/2</i>, after prematurely converting to probability.",
-    "<i>cosα</i>, which belongs to the <i>0S</i> input and <i>0T</i> output."
+    "<span class=\"fl-inline\">-\\sin\\alpha/\\sqrt2</span>",
+    "<span class=\"fl-inline\">+\\sin\\alpha/\\sqrt2</span>",
+    "<span class=\"fl-inline\">\\sin^2\\alpha/2</span>",
+    "<span class=\"fl-inline\">\\cos\\alpha</span>"
    ],
    "section": "7"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>An initial beam is filtered to <i>+S</i>, then selected into <i>0T</i>, and finally analyzed by <i>R</i>. What determines the normalized distribution of <i>R</i> outcomes after the <i>0T</i> filter?</p>",
+   "prompt": "<p>An ideal filter selects <span class=\"fl-inline\">+S</span>, followed by a filter selecting <span class=\"fl-inline\">0T</span> with nonzero transmission. What fixes the normalized distribution measured by a final <span class=\"fl-inline\">R</span> analyzer among the survivors?</p>",
    "choices": [
-    "The original <i>+S</i> label alone, because the atom permanently remembers its first filter.",
-    "Only the prepared state <i>0T</i> and the orientation of the <i>R</i> analyzer.",
-    "The product of all earlier beam intensities without any conditional normalization.",
-    "A uniform one-third distribution, because the middle label is zero."
+    "The angle between <span class=\"fl-inline\">S</span> and <span class=\"fl-inline\">R</span> alone",
+    "The prepared state <span class=\"fl-inline\">0T</span> and the orientation of <span class=\"fl-inline\">R</span>",
+    "The product of the two earlier transmission probabilities",
+    "Three equal probabilities for every <span class=\"fl-inline\">R</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>Which amplitude describes the selected serial history <i>sS→ tT→ rR</i>?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">a=\\langle tT|sS\\rangle</span> and <span class=\"fl-inline\">b=\\langle rR|tT\\rangle</span>. Which expression gives the amplitude for the <b>selected</b> sequence <span class=\"fl-inline\">sS\\to tT\\to rR</span> for general complex overlaps?</p>",
    "choices": [
-    "⟨ <i>rR|tT</i>⟩<i>+</i>⟨ <i>tT|sS</i>⟩, adding successive steps.",
-    "<i>|</i>⟨ <i>rR|tT</i>⟩<i>|<sup>2</sup>|</i>⟨ <i>tT|sS</i>⟩<i>|<sup>2</sup></i>, already a probability.",
-    "⟨ <i>tT|rR</i>⟩⟨ <i>sS|tT</i>⟩, reversing both transitions without conjugation.",
-    "⟨ <i>rR|tT</i>⟩⟨ <i>tT|sS</i>⟩."
+    "<span class=\"fl-inline\">a+b</span>",
+    "<span class=\"fl-inline\">|b|^2|a|^2</span>",
+    "<span class=\"fl-inline\">b^*a^*</span>",
+    "<span class=\"fl-inline\">ba</span>"
    ],
    "section": "3"
   },
