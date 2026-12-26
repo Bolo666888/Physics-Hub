@@ -411,7 +411,7 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-35",
    "page": 12,
-   "prompt": "<p>For a fixed nonzero <span class=\"fl-inline\">\\mathbf L</span> and <span class=\"fl-inline\">\\boldsymbol\\tau\\perp\\mathbf L</span>, the equation <span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\Omega\\times\\mathbf L</span> determines which part of <span class=\"fl-inline\">\\boldsymbol\\Omega</span>? How does that part respond if <span class=\"fl-inline\">\\mathbf L</span> reverses at fixed torque?</p>",
+   "prompt": "<p>At one instant <span class=\"fl-inline\">\\mathbf L</span> and the torque <span class=\"fl-inline\">\\boldsymbol\\tau</span> are nonzero and perpendicular. Which part of <span class=\"fl-inline\">\\boldsymbol\\Omega</span> is determined by <span class=\"fl-inline\">\\boldsymbol\\tau=\\boldsymbol\\Omega\\times\\mathbf L</span>, and how does that part change when <span class=\"fl-inline\">\\mathbf L</span> reverses at fixed torque?</p>",
    "choices": [
     "Its perpendicular part is determined and reverses.",
     "Its parallel part is determined and reverses.",
@@ -435,72 +435,72 @@ Feynman.add('1-20', 'practice', {
   {
    "id": "MCQ-37",
    "page": 12,
-   "prompt": "<p>The general rigid-body relation about a fixed point is</p>",
+   "prompt": "<p>For a rigid body rotating about a fixed point, which rule relates <span class=\"fl-inline\">\\mathbf L</span> about that point to <span class=\"fl-inline\">\\boldsymbol\\omega</span> for arbitrary orientations of an asymmetric body?</p>",
    "choices": [
-    "<b><i>L</i></b><i>=</i><b><i>Iω</i></b>.",
-    "<b><i>L</i></b><i>=I</i><b><i>ω</i></b> with one scalar for every axis.",
-    "<b><i>L</i></b><i>=</i><b><i>ω</i></b><i>×</i><b><i>I</i></b>.",
-    "<b><i>L</i></b><i>=</i><b><i>0</i></b>."
+    "Apply the inertia tensor, a linear map represented by a matrix, to <span class=\"fl-inline\">\\boldsymbol\\omega</span>.",
+    "Multiply <span class=\"fl-inline\">\\boldsymbol\\omega</span> by a single scalar fixed for every axis of the body.",
+    "Multiply every component of <span class=\"fl-inline\">\\boldsymbol\\omega</span> by the moment about its instantaneous axis.",
+    "Take a vector perpendicular to <span class=\"fl-inline\">\\boldsymbol\\omega</span> with magnitude <span class=\"fl-inline\">2K/\\omega</span>."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-38",
    "page": 12,
-   "prompt": "<p>Principal axes are</p>",
+   "prompt": "<p>Which property identifies an orthonormal set of principal axes of a rigid body about a specified point?</p>",
    "choices": [
-    "any three drawn axes.",
-    "orthogonal eigenvector directions that diagonalize the inertia tensor.",
-    "always laboratory axes.",
-    "axes on which inertia is zero."
+    "They are any three mutually perpendicular axes through that point.",
+    "They are eigenvectors of the inertia tensor, so its matrix is diagonal in that basis.",
+    "They are directions that stay fixed in the laboratory during arbitrary body rotation.",
+    "They are the axes about which the kinetic energy vanishes at a fixed nonzero spin rate."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-39",
    "page": 12,
-   "prompt": "<p>In principal components,</p>",
+   "prompt": "<p>In principal axes the moments are <span class=\"fl-inline\">(2,3,5)\\,\\mathrm{kg\\,m^2}</span> and <span class=\"fl-inline\">\\boldsymbol\\omega=(1,2,0)\\,\\mathrm{rad/s}</span>. What is <span class=\"fl-inline\">\\mathbf L</span> in <span class=\"fl-inline\">\\mathrm{kg\\,m^2/s}</span>?</p>",
    "choices": [
-    "<i>L<sub>1</sub>=A/ω<sub>1</sub></i>.",
-    "<i>L<sub>1</sub>=Bω<sub>1</sub></i>.",
-    "<i>L<sub>1</sub>=Aω<sub>1</sub></i>, with analogous relations for <i>2,3</i>.",
-    "<i>L<sub>1</sub>=ω<sub>2</sub>ω<sub>3</sub></i>."
+    "<span class=\"fl-inline\">(2,4,0)</span>",
+    "<span class=\"fl-inline\">(3,6,0)</span>",
+    "<span class=\"fl-inline\">(2,6,0)</span>",
+    "<span class=\"fl-inline\">(6,2,0)</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-40",
    "page": 13,
-   "prompt": "<p>When are <b><i>L</i></b> and <b><i>ω</i></b> guaranteed parallel?</p>",
+   "prompt": "<p>A rigid body has three distinct positive principal moments. At an instant with nonzero spin, when must <span class=\"fl-inline\">\\mathbf L</span> be parallel to <span class=\"fl-inline\">\\boldsymbol\\omega</span> about the same fixed point?</p>",
    "choices": [
-    "For every asymmetric-body motion",
-    "Whenever energy is nonzero",
-    "Whenever torque is nonzero",
-    "For rotation exactly about one principal axis"
+    "Whenever the net torque vanishes.",
+    "Whenever the kinetic energy is positive.",
+    "Whenever two nonzero angular velocity components are equal in a principal frame.",
+    "When the spin lies entirely along a principal axis."
    ],
    "section": "4"
   },
   {
    "id": "MCQ-41",
    "page": 13,
-   "prompt": "<p>General spatial rotational kinetic energy is</p>",
+   "prompt": "<p>What is the rotational kinetic energy about a fixed point for general <span class=\"fl-inline\">\\mathbf L</span> and <span class=\"fl-inline\">\\boldsymbol\\omega</span>?</p>",
    "choices": [
-    "<i>K=</i><b><i>ω</i></b><i>·</i><b><i>L</i></b><i>/2</i>.",
-    "<i>K=|</i><b><i>ω</i></b><i>||</i><b><i>L</i></b><i>|/2</i> always.",
-    "<i>K=</i><b><i>L</i></b><i>×</i><b><i>ω</i></b>.",
-    "<i>K=Iω</i>."
+    "<span class=\"fl-inline\">\\tfrac12\\boldsymbol\\omega\\cdot\\mathbf L</span>",
+    "<span class=\"fl-inline\">\\tfrac12\\lvert\\boldsymbol\\omega\\rvert\\lvert\\mathbf L\\rvert</span> for every axis.",
+    "<span class=\"fl-inline\">\\tfrac12\\lvert\\boldsymbol\\omega\\times\\mathbf L\\rvert</span>",
+    "<span class=\"fl-inline\">\\boldsymbol\\omega\\cdot\\mathbf L</span>"
    ],
    "section": "4"
   },
   {
    "id": "MCQ-42",
    "page": 13,
-   "prompt": "<p>With zero external torque on an asymmetric free body,</p>",
+   "prompt": "<p>A freely rotating asymmetric rigid body has zero external torque about its center of mass. Which statement holds for a general initial spin?</p>",
    "choices": [
-    "body-frame <b><i>ω</i></b> must be constant.",
-    "energy must be zero.",
-    "inertial <b><i>L</i></b> is constant while body-frame <b><i>ω</i></b> components can change.",
-    "all principal moments become equal."
+    "The angular velocity components in the body’s principal axes must be constant.",
+    "The components of angular momentum in the body axes must be constant.",
+    "The inertial angular momentum is constant, while the body-frame components of angular velocity can change.",
+    "The spin must align with the largest-moment axis after enough time."
    ],
    "section": "4"
   },

@@ -344,9 +344,9 @@ Feynman.add('1-20', 'answers', {
   "page": 11,
   "why": "<p>Cross both sides on the left by <span class=\"fl-inline\">\\mathbf L</span>. The triple-product identity projects out the component of <span class=\"fl-inline\">\\boldsymbol\\Omega</span> perpendicular to <span class=\"fl-inline\">\\mathbf L</span>,</p><span class=\"fl-display\">\\begin{aligned}\\mathbf L\\times\\boldsymbol\\tau&amp;=L^2\\boldsymbol\\Omega-\\mathbf L(\\mathbf L\\cdot\\boldsymbol\\Omega)\\\\&amp;=L^2\\boldsymbol\\Omega_\\perp.\\end{aligned}</span><p>Thus <span class=\"fl-inline\">\\boldsymbol\\Omega_\\perp=(\\mathbf L\\times\\boldsymbol\\tau)/L^2</span> reverses with <span class=\"fl-inline\">\\mathbf L</span>. Specifying a precession axis supplies additional information.</p>",
   "other": {
-   "B": "<p>Adding any multiple of <span class=\"fl-inline\">\\mathbf L</span> to <span class=\"fl-inline\">\\boldsymbol\\Omega</span> contributes zero to the cross product. The parallel part is unconstrained by this equation.</p>",
-   "C": "<p>Holding this component fixed while reversing <span class=\"fl-inline\">\\mathbf L</span> would reverse the torque.</p>",
-   "D": "<p>The torque only specifies motion of the tip of <span class=\"fl-inline\">\\mathbf L</span>. Rotation about <span class=\"fl-inline\">\\mathbf L</span> itself leaves that tip in place.</p>"
+   "B": "<p>The equation gives no information about a component along <span class=\"fl-inline\">\\mathbf L</span>, because crossing that component with <span class=\"fl-inline\">\\mathbf L</span> gives zero.</p>",
+   "C": "<p>If the perpendicular component stayed fixed, reversing <span class=\"fl-inline\">\\mathbf L</span> would reverse the torque, contrary to the imposed condition.</p>",
+   "D": "<p>The tip of <span class=\"fl-inline\">\\mathbf L</span> traces the same instantaneous motion for any added rotation about <span class=\"fl-inline\">\\mathbf L</span> itself. The parallel component is free.</p>"
   }
  },
  "MCQ-36": {
@@ -362,31 +362,31 @@ Feynman.add('1-20', 'answers', {
  "MCQ-37": {
   "answer": "A",
   "page": 11,
-  "why": "<p>The inertia tensor is the linear map from <b><i>ω</i></b> to <b><i>L</i></b>.</p><p><b>Reasoning checkpoint:</b> Spatial distribution couples components through a matrix.</p>",
+  "why": "<p>The velocities of the mass elements are linear in <span class=\"fl-inline\">\\boldsymbol\\omega</span>. Taking their moments and summing keeps that linear dependence,</p><span class=\"fl-display\">L_i=\\sum_j I_{ij}\\omega_j.</span><p>In a principal frame the matrix is diagonal, but the three diagonal moments of an asymmetric body are different. This is why a tensor is needed.</p>",
   "other": {
-   "B": "<p>One scalar works only for principal-axis or isotropic special cases.</p>",
-   "C": "<p>A tensor is not crossed with angular velocity.</p>",
-   "D": "<p>Rotating bodies generally have nonzero angular momentum.</p>"
+   "B": "<p>Unequal principal moments scale the components differently. A common scalar works for an isotropic tensor.</p>",
+   "C": "<p>The moment about that axis determines the projection of <span class=\"fl-inline\">\\mathbf L</span> along it. A transverse component can remain.</p>",
+   "D": "<p>For a spinning body with positive kinetic energy, <span class=\"fl-inline\">\\boldsymbol\\omega\\cdot\\mathbf L=2K&gt;0</span>. The two vectors cannot be perpendicular.</p>"
   }
  },
  "MCQ-38": {
   "answer": "B",
   "page": 12,
-  "why": "<p>A symmetric inertia tensor has orthogonal eigenvectors called principal axes.</p><p><b>Reasoning checkpoint:</b> Along an eigenvector, <b><i>I</i></b> changes magnitude but not direction.</p>",
+  "why": "<p>The inertia matrix is real and symmetric, so it has an orthonormal eigenbasis. Along any eigenvector <span class=\"fl-inline\">\\mathbf e_j</span> it obeys</p><span class=\"fl-display\">\\mathsf I\\mathbf e_j=I_j\\mathbf e_j.</span><p>Its matrix in that basis has diagonal entries <span class=\"fl-inline\">I_j</span>. Repeated eigenvalues allow several equally valid choices of principal directions.</p>",
   "other": {
-   "A": "<p>Arbitrary axes need not diagonalize the tensor.</p>",
-   "C": "<p>Principal axes are body properties and rotate with the body.</p>",
-   "D": "<p>Principal moments need not vanish.</p>"
+   "A": "<p>Orthogonality alone leaves the products of inertia unrestricted. A general rotation of the axes can reintroduce off-diagonal entries.</p>",
+   "C": "<p>The tensor is tied to the mass distribution. Its distinct principal axes generally rotate with the body.</p>",
+   "D": "<p>Each principal moment contributes <span class=\"fl-inline\">I_i\\omega^2/2</span>. A positive moment gives positive energy.</p>"
   }
  },
  "MCQ-39": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Diagonal form gives <i>L<sub>i</sub>=I<sub>i</sub>ω<sub>i</sub></i>.</p><p><b>Reasoning checkpoint:</b> Principal axes remove off-diagonal response coupling.</p>",
+  "why": "<p>Multiply the angular velocity by the diagonal inertia matrix, one component at a time,</p><span class=\"fl-display\">\\mathbf L=(2\\cdot1,3\\cdot2,5\\cdot0)\\,\\mathrm{kg\\,m^2/s}.</span><p>The nonzero ratios <span class=\"fl-inline\">L_1/\\omega_1</span> and <span class=\"fl-inline\">L_2/\\omega_2</span> differ. The output therefore points in a different direction from <span class=\"fl-inline\">\\boldsymbol\\omega</span>.</p>",
   "other": {
-   "A": "<p>Inertia multiplies rather than divides angular velocity.</p>",
-   "B": "<p>Each component uses its corresponding principal moment.</p>",
-   "D": "<p>Products appear in Euler dynamics, not the diagonal mapping itself.</p>"
+   "A": "<p>This uses the first moment for both components. The second component must use the second principal moment.</p>",
+   "B": "<p>The second entry is correct. The first component has its own moment of <span class=\"fl-inline\">2\\,\\mathrm{kg\\,m^2}</span>.</p>",
+   "D": "<p>This exchanges the first two outputs. A diagonal tensor scales each component without swapping its axis.</p>"
   }
  },
  "MCQ-40": {
@@ -394,29 +394,29 @@ Feynman.add('1-20', 'answers', {
   "page": 12,
   "why": "<p>For a nonzero spin about a principal axis of positive moment <span class=\"fl-inline\">I_j</span>, the inertia tensor simply multiplies that direction by its eigenvalue.</p><span class=\"fl-display\">\\mathbf L=\\mathsf I\\boldsymbol\\omega=I_j\\boldsymbol\\omega.</span><p>Combining components with unequal principal moments generally changes the direction. In a degenerate eigenspace every direction in the subspace is itself principal.</p>",
   "other": {
-   "A": "<p>Mixed-axis motion in an asymmetric body generally misaligns the vectors.</p>",
-   "B": "<p>Nonzero energy alone says nothing about direction.</p>",
-   "C": "<p>Torque can exist in any direction.</p>"
+   "A": "<p>A torque-free body can have components along several principal axes. Its inertial angular momentum stays fixed while its angular velocity can move.</p>",
+   "B": "<p>Positive energy requires an acute angle or alignment. A positive dot product alone does not imply parallel vectors.</p>",
+   "C": "<p>Multiplying two equal components by unequal moments makes the corresponding angular momentum components unequal.</p>"
   }
  },
  "MCQ-41": {
   "answer": "A",
   "page": 12,
-  "why": "<p>General rigid-body energy is one-half the dot product <b><i>ω</i></b><i>·</i><b><i>L</i></b>.</p><p><b>Reasoning checkpoint:</b> Energy is a scalar quadratic form.</p>",
+  "why": "<p>In principal axes, sum the three contributions to the quadratic energy. With <span class=\"fl-inline\">L_i=I_i\\omega_i</span> the result can be expressed in any orthonormal frame,</p><span class=\"fl-display\">K=\\tfrac12\\sum_i I_i\\omega_i^2=\\tfrac12\\boldsymbol\\omega\\cdot\\mathbf L.</span><p>For <span class=\"fl-inline\">(I_1,I_2,I_3)=(2,3,5)</span> and <span class=\"fl-inline\">\\boldsymbol\\omega=(1,2,0)</span> in SI units this is <span class=\"fl-inline\">(2+12)/2=7\\,\\mathrm J</span>.</p>",
   "other": {
-   "B": "<p>Magnitude multiplication is valid only when the vectors are parallel.</p>",
-   "C": "<p>A cross product is vector-valued.</p>",
-   "D": "<p>This has angular-momentum dimensions.</p>"
+   "B": "<p>The product of magnitudes misses the cosine of the angle. A nonprincipal spin can make that angle nonzero.</p>",
+   "C": "<p>This would give zero for a pure principal-axis spin. Such a rotation has positive energy for a positive moment.</p>",
+   "D": "<p>The kinetic energy of each mass element contains a factor of one half. This expression gives twice the energy.</p>"
   }
  },
  "MCQ-42": {
   "answer": "C",
   "page": 12,
-  "why": "<p>Inertial <b><i>L</i></b> is fixed, while rotating body axes see changing components.</p><p><b>Reasoning checkpoint:</b> Always name the frame when saying a vector or component is constant.</p>",
+  "why": "<p>Zero torque sets the inertial derivative of angular momentum to zero. Express that derivative in axes turning with the body,</p><span class=\"fl-display\">\\mathbf0=\\left(\\frac{d\\mathbf L}{dt}\\right)_{\\rm body}+\\boldsymbol\\omega\\times\\mathbf L.</span><p>When the cross product is nonzero, the body components of <span class=\"fl-inline\">\\mathbf L</span> change. The fixed principal moments then imply corresponding changes of the body components of <span class=\"fl-inline\">\\boldsymbol\\omega</span>.</p>",
   "other": {
-   "A": "<p>Body components can evolve through Euler's equations.</p>",
-   "B": "<p>Torque-free motion can retain positive energy.</p>",
-   "D": "<p>Principal moments remain body-dependent and unequal.</p>"
+   "A": "<p>For a spin with several nonzero components the Euler equations include products of those components and differences of the moments.</p>",
+   "B": "<p>The axes themselves turn. A fixed vector in space can have changing projections onto those axes.</p>",
+   "D": "<p>Free rigid motion conserves energy. Relaxation toward the lowest energy at fixed angular momentum would need a dissipation mechanism.</p>"
   }
  },
  "MCQ-43": {
