@@ -143,7 +143,7 @@ Feynman.add('1-48', 'lessons', [
     "heading": "Self-check · Recovering a suppressed carrier signal",
     "kind": "check",
     "body": "<p>Suppose the transmitter sends only <span class=\"fl-inline\">s(t)=M(t)\\cos(\\omega_ct)</span>, where <span class=\"fl-inline\">M</span> has frequencies far below the carrier. A receiver multiplies by <span class=\"fl-inline\">2\\cos(\\omega_ct+\\phi)</span> and filters out the high frequencies. What appears for <span class=\"fl-inline\">\\phi=0</span>, <span class=\"fl-inline\">\\pi/3</span> and <span class=\"fl-inline\">\\pi/2</span>?</p>",
-    "answer": "<p>Expand the product of cosines to obtain</p><span class=\"fl-display\">M(t)[\\cos\\phi+\\cos(2\\omega_ct+\\phi)].</span><p>The filter removes the second term. The output <span class=\"fl-inline\">M(t)\\cos\\phi</span> is the original message, half the message or zero, respectively. A receiver can lose the signal even with the correct frequency if its reference is a quarter cycle out of phase.</p>"
+    "answer": "<p>Before filtering, the product of cosines gives a low-frequency term and a term centered at twice the carrier frequency.</p><span class=\"fl-display\">y(t)=M(t)[\\cos\\phi+\\cos(2\\omega_ct+\\phi)].</span><p>The filter removes the second term. The output <span class=\"fl-inline\">M(t)\\cos\\phi</span> is the original message, half the message or zero, respectively. A receiver can lose the signal even with the correct frequency if its reference is a quarter cycle out of phase.</p>"
    }
   ]
  },

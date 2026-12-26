@@ -360,7 +360,7 @@ Feynman.add('1-52', 'lessons', [
     "heading": "Self-check · A missing decay channel",
     "kind": "check",
     "body": "<p>In the same hypothetical model, an experiment measures an antiparticle lifetime of <span class=\"fl-inline\">0.100\\ \\mathrm s</span> but sees only a channel with partial rate <span class=\"fl-inline\">5.5\\ \\mathrm{s^{-1}}</span>. If the two-channel assumption holds, what rate is missing? Would the reciprocal of the observed partial rate give the lifetime?</p>",
-    "answer": "<p>For two competing exponential decay channels, the rates add. The measured lifetime fixes their sum at <span class=\"fl-inline\">1/\\tau=10.0\\,\\mathrm{s^{-1}}</span>. Therefore</p><span class=\"fl-display\">\\Gamma_{\\rm missing}=\\frac1\\tau-\\Gamma_{\\rm seen}=(10.0-5.5)\\,\\mathrm{s^{-1}}=4.5\\,\\mathrm{s^{-1}}.</span><p>The reciprocal of the observed partial rate is about <span class=\"fl-inline\">0.182\\,\\mathrm s</span>. It overestimates the lifetime because the other channel can also end the particle's life.</p>"
+    "answer": "<p>For two competing exponential decay channels, the rates add. The measured lifetime fixes their sum at <span class=\"fl-inline\">1/\\tau=10.0\\,\\mathrm{s^{-1}}</span>. Therefore</p><span class=\"fl-display\">\\lambda_{\\rm missing}=\\frac1\\tau-\\lambda_{\\rm seen}=(10.0-5.5)\\,\\mathrm{s^{-1}}=4.5\\,\\mathrm{s^{-1}}.</span><p>The reciprocal of the observed partial rate is about <span class=\"fl-inline\">0.182\\,\\mathrm s</span>. It overestimates the lifetime because the other channel can also end the particle's life.</p>"
    }
   ]
  },
