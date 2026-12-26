@@ -4,9 +4,9 @@ Feynman.add('3-09', 'answers', {
   "page": 3,
   "why": "<p>With <span class=\"fl-inline\">A&gt;0</span> the localized Hamiltonian has row sums <span class=\"fl-inline\">E_0-A</span>. Acting on the equal-component column therefore gives</p><span class=\"fl-display\">H|II\\rangle=(E_0-A)|II\\rangle.</span><p>The opposite-sign column has energy <span class=\"fl-inline\">E_0+A</span>, larger by <span class=\"fl-inline\">2A</span>.</p>",
   "other": {
-   "A": "<p>The antisymmetric state has energy <i>E<sub>0</sub>+A</i>.</p>",
-   "B": "<p>Localized states are not energy eigenstates when <i>A≠0</i>.</p>",
-   "D": "<p>Tunneling lifts the degeneracy.</p>"
+   "A": "<p>The opposite signs of its components reverse the sign of the tunneling contribution, giving <span class=\"fl-inline\">E_0+A</span>.</p>",
+   "B": "<p>Acting on a localized state produces an amplitude <span class=\"fl-inline\">-A</span> in the other configuration. The resulting vector is not parallel to the initial one.</p>",
+   "D": "<p>The two diagonal entries are equal in the localized basis, but a nonzero tunneling matrix element splits the parity states by <span class=\"fl-inline\">2A</span>.</p>"
   }
  },
  "MCQ-02": {
@@ -14,9 +14,9 @@ Feynman.add('3-09', 'answers', {
   "page": 3,
   "why": "<p>The phases of the two energy amplitudes separate at an angular rate given by the level spacing divided by <span class=\"fl-inline\">\\hbar</span>.</p><span class=\"fl-display\">\\omega_0=\\frac{(E_0+A)-(E_0-A)}{\\hbar}=\\frac{2A}{\\hbar}.</span><p>The ordinary line frequency in cycles per second is <span class=\"fl-inline\">2A/h</span>.</p>",
   "other": {
-   "A": "<p>This uses only half the gap.</p>",
-   "C": "<p>The common energy origin is not the transition gap.</p>",
-   "D": "<p>The absolute energy does not set the line.</p>"
+   "A": "<p>Each level shifts by <span class=\"fl-inline\">A</span> from the midpoint. The transition spans both shifts.</p>",
+   "C": "<p>Dividing the gap by <span class=\"fl-inline\">h</span> gives cycles per second. The angular frequency is larger by a factor of <span class=\"fl-inline\">2\\pi</span>.</p>",
+   "D": "<p>This is the phase rate in magnitude of the upper level for a particular energy origin. The lower level also accumulates phase.</p>"
   }
  },
  "MCQ-03": {
@@ -24,9 +24,9 @@ Feynman.add('3-09', 'answers', {
   "page": 3,
   "why": "<p>In either parity state the two opposite localized orientations have probabilities <span class=\"fl-inline\">1/2</span> each. Their dipole contributions sum to <span class=\"fl-inline\">\\mu/2-\\mu/2=0</span> despite the finite dipole magnitude in each configuration.</p>",
   "other": {
-   "A": "<p>Opposite localized contributions cancel.</p>",
-   "B": "<p>Neither parity state has one definite localized orientation.</p>",
-   "D": "<p>All expectations of fixed operators are constant in a single stationary state.</p>"
+   "A": "<p>Each state contains equal weights of the two opposite dipoles. The positive orientation contributes just <span class=\"fl-inline\">+\\mu/2</span> and the negative orientation cancels it.</p>",
+   "B": "<p>The change between the two parity eigenvectors is a relative sign. Their localized populations and mean dipoles are identical.</p>",
+   "D": "<p>The energy eigenstate acquires one common phase. Dipole oscillations require a coherent combination of both parity eigenstates.</p>"
   }
  },
  "MCQ-04": {
@@ -34,9 +34,9 @@ Feynman.add('3-09', 'answers', {
   "page": 4,
   "why": "<p>Subtract <span class=\"fl-inline\">E_0 I</span> and denote the remaining eigenvalue by <span class=\"fl-inline\">x</span>. Setting the determinant of the shifted matrix to zero gives</p><span class=\"fl-display\">(\\mu E-x)(-\\mu E-x)-A^2=0.</span><p>Thus <span class=\"fl-inline\">x=\\pm\\sqrt{A^2+\\mu^2E^2}</span>. Add the common energy back to obtain the two branches.</p>",
   "other": {
-   "A": "<p>Adding the magnitudes would introduce a spurious linear shift at weak field. The bias and coupling enter different matrix entries.</p>",
-   "C": "<p>It omits tunneling coupling.</p>",
-   "D": "<p>The square-root argument has wrong dimensions.</p>"
+   "A": "<p>Interchanging the direction of the bias interchanges the two localized configurations and leaves the spectrum invariant. This linear shift fails that test.</p>",
+   "C": "<p>These are the diagonal entries before mixing. At zero field they coincide even though tunneling gives a gap of <span class=\"fl-inline\">2A</span>.</p>",
+   "D": "<p>The secular determinant contains <span class=\"fl-inline\">x^2-\\mu^2E^2-A^2</span>. A negative bias contribution inside the root would make the energies complex at large real fields.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('3-09', 'answers', {
   "page": 4,
   "why": "<p>For <span class=\"fl-inline\">|\\mu E|\\ll A</span>, factor <span class=\"fl-inline\">A&gt;0</span> from the exact square root and expand in <span class=\"fl-inline\">(\\mu E/A)^2</span>.</p><span class=\"fl-display\">\\sqrt{A^2+\\mu^2E^2}\\simeq A+\\frac{\\mu^2E^2}{2A}.</span><p>Relative to zero field the upper level rises by the second term, and the lower falls by the same amount.</p>",
   "other": {
-   "B": "<p>The first-order term vanishes by parity.</p>",
-   "C": "<p>This expression is dimensionless.</p>",
-   "D": "<p>This is a strong-field-style inverse expansion.</p>"
+   "B": "<p>This is the scale of the localized-state bias. The zero-field parity states have zero diagonal dipole, so their first-order shifts vanish.</p>",
+   "C": "<p>Expanding <span class=\"fl-inline\">\\sqrt{1+x}</span> gives <span class=\"fl-inline\">1+x/2</span> at first order. The missing half would give the change in the full gap as the shift of each level.</p>",
+   "D": "<p>This is the leading correction to the magnitude of the strong-field bias. It diverges in the weak-field limit of the question.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('3-09', 'answers', {
   "page": 4,
   "why": "<p>For a molecule following a local internal eigenstate, the branch energy <span class=\"fl-inline\">U_j(\\mathbf r)</span> acts as a potential. Its center-of-mass force is <span class=\"fl-inline\">\\mathbf F_j=-\\nabla U_j</span>. A uniform shift has zero slope even when it is large.</p>",
   "other": {
-   "A": "<p>Uniform internal shifts produce no center-of-mass force.</p>",
-   "B": "<p>Frequency alone does not specify force.</p>",
-   "C": "<p>A universal constant has zero gradient.</p>"
+   "A": "<p>A spatially constant energy can alter the phase accumulated in time. Its position derivative vanishes.</p>",
+   "B": "<p>The field-free molecule already has an inversion gap <span class=\"fl-inline\">2A</span>. That gap is the same everywhere, so it produces no force.</p>",
+   "C": "<p>In a uniform field the forces on the positive and negative charges cancel in the sum. A torque can still be possible for a misaligned dipole.</p>"
   }
  },
  "MCQ-07": {
@@ -64,9 +64,9 @@ Feynman.add('3-09', 'answers', {
   "page": 5,
   "why": "<p>The lower branch has weak-field shift <span class=\"fl-inline\">-\\mu^2E^2/(2A)</span>. Taking the negative spatial gradient gives</p><span class=\"fl-display\">\\mathbf F_-=\\frac{\\mu^2}{2A}\\nabla E^2.</span><p>This points toward increasing field magnitude. The upper branch has the opposite slope and force.</p>",
   "other": {
-   "A": "<p>The upper level rises with field magnitude.</p>",
-   "C": "<p>Their opposite energy slopes give opposite forces.</p>",
-   "D": "<p>Neutral objects with dipoles can feel gradient forces.</p>"
+   "A": "<p>The upper branch rises by <span class=\"fl-inline\">\\mu^2E^2/(2A)</span>. Its force points toward a decrease in that energy.</p>",
+   "C": "<p>The shifts of the two energies have equal magnitudes and opposite signs. Taking their gradients preserves this opposition.</p>",
+   "D": "<p>Neutrality cancels the forces in a uniform field. A gradient allows the two ends of a dipole to experience unequal forces.</p>"
   }
  },
  "MCQ-08": {

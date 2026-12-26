@@ -5,22 +5,22 @@ Feynman.add('3-09', 'practice', {
    "page": 4,
    "prompt": "<p>In the localized basis the diagonal energies are <span class=\"fl-inline\">E_0</span> and the coupling is <span class=\"fl-inline\">-A</span>, with <span class=\"fl-inline\">A&gt;0</span>. Which unperturbed ammonia state lies lower?</p>",
    "choices": [
-    "The antisymmetric state <i>|I</i>⟩ with energy <i>E<sub>0</sub>-A</i>.",
-    "A localized state with energy <i>E<sub>0</sub>-2A</i>.",
-    "The symmetric state <i>|II</i>⟩ with energy <i>E<sub>0</sub>-A</i>.",
-    "Both parity states with identical energy <i>E<sub>0</sub></i>."
+    "The antisymmetric state <span class=\"fl-inline\">|{\\rm I}\\rangle</span> with energy <span class=\"fl-inline\">E_0-A</span>.",
+    "A localized state with energy <span class=\"fl-inline\">E_0-A</span>.",
+    "The symmetric state <span class=\"fl-inline\">|{\\rm II}\\rangle</span> with energy <span class=\"fl-inline\">E_0-A</span>.",
+    "Both parity states with energy <span class=\"fl-inline\">E_0</span>."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What is the inversion-doublet angular frequency?</p>",
+   "prompt": "<p>The localized states have equal diagonal energies <span class=\"fl-inline\">E_0</span> and tunneling matrix element <span class=\"fl-inline\">-A</span>, with <span class=\"fl-inline\">A&gt;0</span>. What is the angular frequency of the inversion line?</p>",
    "choices": [
-    "<i>ω<sub>0</sub>=A/</i>ℏ",
-    "<i>ω<sub>0</sub>=2A/</i>ℏ",
-    "<i>ω<sub>0</sub>=E<sub>0</sub>/</i>ℏ",
-    "<i>ω<sub>0</sub>=2E<sub>0</sub>/</i>ℏ"
+    "<span class=\"fl-inline\">\\omega_0=A/\\hbar</span>",
+    "<span class=\"fl-inline\">\\omega_0=2A/\\hbar</span>",
+    "<span class=\"fl-inline\">\\omega_0=2A/h</span>",
+    "<span class=\"fl-inline\">\\omega_0=(E_0+A)/\\hbar</span>"
    ],
    "section": "1"
   },
@@ -29,8 +29,8 @@ Feynman.add('3-09', 'practice', {
    "page": 4,
    "prompt": "<p>What is the permanent dipole expectation of either zero-field parity eigenstate?</p>",
    "choices": [
-    "It is <i>+μ</i> in both states.",
-    "It is <i>-μ</i> in the lower state only.",
+    "<span class=\"fl-inline\">+\\mu</span> for both states.",
+    "<span class=\"fl-inline\">-\\mu</span> for the lower state and <span class=\"fl-inline\">+\\mu</span> for the upper.",
     "Zero.",
     "It oscillates even in a stationary eigenstate."
    ],
@@ -41,10 +41,10 @@ Feynman.add('3-09', 'practice', {
    "page": 4,
    "prompt": "<p>For an inversion doublet with tunneling element <span class=\"fl-inline\">-A</span>, which spectrum follows when a static field shifts the localized energies from <span class=\"fl-inline\">E_0</span> to <span class=\"fl-inline\">E_0\\pm\\mu E</span>?</p>",
    "choices": [
-    "<i>E<sub>±</sub>=E<sub>0</sub>±(A+μE)</i> exactly",
-    "<i>E<sub>±</sub>=E<sub>0</sub>±√(A<sup>2</sup>+μ<sup>2</sup>E<sup>2</sup>)</i>",
-    "<i>E<sub>±</sub>=E<sub>0</sub>±μE</i> for every field",
-    "<i>E<sub>±</sub>=E<sub>0</sub>±√(A+μE)</i>"
+    "<span class=\"fl-inline\">E_\\pm=E_0\\pm(A+\\mu E)</span>",
+    "<span class=\"fl-inline\">E_\\pm=E_0\\pm\\sqrt{A^2+\\mu^2E^2}</span>",
+    "<span class=\"fl-inline\">E_\\pm=E_0\\pm\\mu E</span>",
+    "<span class=\"fl-inline\">E_\\pm=E_0\\pm\\sqrt{A^2-\\mu^2E^2}</span>"
    ],
    "section": "2"
   },
@@ -53,21 +53,21 @@ Feynman.add('3-09', 'practice', {
    "page": 5,
    "prompt": "<p>For <span class=\"fl-inline\">|\\mu E|\\ll A</span> and <span class=\"fl-inline\">A&gt;0</span>, what is the leading Stark correction to the two ammonia energy levels relative to zero field?</p>",
    "choices": [
-    "<i>±μ<sup>2</sup>E<sup>2</sup>/(2A)</i>",
-    "<i>±μE</i>",
-    "<i>μE/A</i>",
-    "<i>± A<sup>2</sup>/(2μE)</i>"
+    "<span class=\"fl-inline\">\\pm\\mu^2 E^2/(2A)</span>",
+    "<span class=\"fl-inline\">\\pm\\mu E</span>",
+    "<span class=\"fl-inline\">\\pm\\mu^2 E^2/A</span>",
+    "<span class=\"fl-inline\">\\pm A^2/(2|\\mu E|)</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What is required for a static field to deflect the molecular center of mass?</p>",
+   "prompt": "<p>In the adiabatic two-state model, what produces a net force on the center of mass of a neutral ammonia molecule in a static electric field?</p>",
    "choices": [
-    "A perfectly uniform field of any duration.",
-    "Only a nonzero transition frequency.",
-    "A global shift applied equally to all states and positions.",
+    "A spatially uniform shift of its occupied energy branch.",
+    "A nonzero energy separation between the two branches.",
+    "A nonzero dipole expectation even in a uniform field.",
     "A spatial gradient of the state-dependent energy."
    ],
    "section": "2"
@@ -75,7 +75,7 @@ Feynman.add('3-09', 'practice', {
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>In the weak-field limit, which state is attracted toward larger field magnitude under the stated convention?</p>",
+   "prompt": "<p>For zero-field energies <span class=\"fl-inline\">E_0\\pm A</span> with <span class=\"fl-inline\">A&gt;0</span>, which adiabatic branch is attracted toward larger field magnitude in a weak, inhomogeneous electric field?</p>",
    "choices": [
     "The upper-energy state.",
     "The lower-energy inversion state.",
