@@ -12,7 +12,7 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>A permanent moment has energy <i>-</i> <b><i>μ</i></b> <i>·</i> <b><i>B</i></b>, while an induced linear moment acquires the factor one half because it grows from zero as the field is raised. Summing induced response over volume gives the weak-susceptibility energy estimate. Its gradient points a positive-<i>χ<sub>m</sub></i> sample toward increasing <i>B<sup>2</sup></i> and a negative-<i>χ<sub>m</sub></i> sample away. Paramagnetism originates from partially alignable permanent quantum moments; diamagnetism is an induced moment opposing the applied field. A material can contain both contributions, and the measured sign is their sum.</p>",
+    "body": "<p>For a fixed vector moment the interaction energy is <span class=\"fl-inline\">-\\boldsymbol\\mu\\cdot\\mathbf B</span>. A weak isotropic sample instead develops a net moment <span class=\"fl-inline\">\\boldsymbol\\mu=V\\mathbf M\\simeq(\\chi_m V/\\mu_0)\\mathbf B</span>. At fixed temperature, integrate the magnetic contribution <span class=\"fl-inline\">-\\boldsymbol\\mu\\cdot d\\mathbf B</span> to the mechanical potential from zero field.</p><span class=\"fl-display\">U(B)-U(0)=-\\frac{\\chi_m V}{\\mu_0}\\int_0^B b\\,db=-\\frac{\\chi_m V}{2\\mu_0}B^2</span><p>The factor of one half comes from the linear growth of the moment, including the case where permanent microscopic moments gradually align. A position derivative at fixed external currents gives</p><span class=\"fl-display\">F_x=-\\partial_x U=\\frac{\\chi_m V}{\\mu_0} B\\,\\partial_x B,</span><p>where <span class=\"fl-inline\">B</span> denotes the field magnitude. A paramagnetic contribution favors the higher field. A diamagnetic contribution opposes the applied field and favors the lower field. The measured force contains both.</p>",
     "heading": "Derivation"
    },
    {
@@ -46,6 +46,17 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The induced magnetization reverses with the field. The energy depends on <span class=\"fl-inline\">B^2</span>, which is unchanged point by point, so its gradient and the force are unchanged. A permanently magnetized object whose moment is held fixed could behave differently.</p>"
+   },
+   {
+    "heading": "Worked Example · A sample that switches direction",
+    "kind": "example",
+    "body": "<p>A material has <span class=\"fl-inline\">\\chi_m(T)=C/T-\\chi_d</span> with <span class=\"fl-inline\">C=3.0\\times10^{-3}\\,\\mathrm K</span> and <span class=\"fl-inline\">\\chi_d=1.0\\times10^{-5}</span>. At fixed position the field strength increases along <span class=\"fl-inline\">+x</span>. Find the temperature of zero force and compare the forces at <span class=\"fl-inline\">200</span> and <span class=\"fl-inline\">400\\,\\mathrm K</span>.</p><p><b>Solution.</b> The terms cancel at <span class=\"fl-inline\">T_*=C/\\chi_d=300\\,\\mathrm K</span>. Away from that temperature the common field gradient and volume factors cancel from the ratio.</p><span class=\"fl-display\">\\chi_m(200\\,\\mathrm K)=5.0\\times10^{-6},\\quad\\chi_m(400\\,\\mathrm K)=-2.5\\times10^{-6}</span><span class=\"fl-display\">F_x(200\\,\\mathrm K)/F_x(400\\,\\mathrm K)=-2</span><p>The cooler sample moves toward the magnet’s stronger field with twice the force magnitude. These results assume the same sample volume and linear response throughout.</p>"
+   },
+   {
+    "heading": "Self-check · Null reading at one temperature",
+    "kind": "check",
+    "body": "<p>Could a force reading of zero at <span class=\"fl-inline\">300\\,\\mathrm K</span> distinguish cancellation of these two responses from a locally uniform field? Suggest a second measurement that would separate them.</p>",
+    "answer": "<p>Either <span class=\"fl-inline\">\\chi_m=0</span> or <span class=\"fl-inline\">\\partial_x B^2=0</span> makes <span class=\"fl-inline\">F_x</span> vanish. Repeat at <span class=\"fl-inline\">200\\,\\mathrm K</span> without moving the sample or changing the magnet. The model predicts <span class=\"fl-inline\">\\chi_m=5.0\\times10^{-6}</span>, so a positive gradient gives a positive force. A vanishing gradient gives zero at both temperatures.</p>"
    }
   ]
  },
@@ -62,7 +73,7 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>For a circular orbit of radius <i>r</i> and speed <i>v</i>, current is <i>qv/(2π r)</i>, area is <i>π r<sup>2</sup></i>, and <i>μ=qvr/2</i>. Since <i>L=mvr</i>, their ratio is <i>q/(2m)</i>, independent of orbit size and speed. For electron orbital motion, moment and angular momentum point oppositely. Quantum electron spin has <i>g<sub>s</sub></i> close to two, whereas pure orbital motion has <i>g<sub>L</sub>=1</i>. Coupled spin and orbital angular momenta produce a state-dependent atomic <i>g</i>, and nuclei use the much smaller nuclear-magneton mass scale.</p>",
+    "body": "<p>For a circular orbit the period is <span class=\"fl-inline\">2\\pi r/v</span>. The signed current <span class=\"fl-inline\">qv/(2\\pi r)</span> times area <span class=\"fl-inline\">\\pi r^2</span> gives <span class=\"fl-inline\">\\mu=qvr/2</span>. Dividing by <span class=\"fl-inline\">L=mvr</span> removes both orbit size and speed.</p><p>The same ratio holds for a time-averaged closed orbit. Over one period <span class=\"fl-inline\">T</span> the directed area swept by the radius vector and the mean angular momentum are</p><span class=\"fl-display\">\\mathbf A=\\tfrac12\\oint\\mathbf r\\times d\\mathbf r,\\qquad \\langle\\mathbf L\\rangle=\\frac{m}{T}\\oint\\mathbf r\\times d\\mathbf r.</span><p>Hence <span class=\"fl-inline\">\\boldsymbol\\mu=(q/T)\\mathbf A=(q/2m)\\langle\\mathbf L\\rangle</span>. A negative electron charge gives a moment opposite the orbital angular momentum.</p><p>Orbital motion has <span class=\"fl-inline\">g_L=1</span>, whereas intrinsic electron spin has <span class=\"fl-inline\">g_s</span> close to two. Coupled orbital and spin angular momenta give an atomic <span class=\"fl-inline\">g</span> that depends on the state. Nuclear moments use a smaller magneton scale because the proton mass replaces the electron mass in the denominator.</p>",
     "heading": "Derivation"
    },
    {
@@ -96,6 +107,12 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The angular momentum stays <span class=\"fl-inline\">MR^2\\omega/2</span>, while the magnetic moment rises to <span class=\"fl-inline\">QR^2\\omega/2</span>. Their ratio becomes <span class=\"fl-inline\">Q/M</span>, twice the original value. The common charge-to-mass ratio of each moving element was essential to the original derivation.</p>"
+   },
+   {
+    "heading": "Self-check · Test an elliptical orbit",
+    "kind": "check",
+    "body": "<p>A charge follows <span class=\"fl-inline\">x=a\\cos\\omega t</span>, <span class=\"fl-inline\">y=b\\sin\\omega t</span> with <span class=\"fl-inline\">\\omega&gt;0</span>. Its speed varies. Find <span class=\"fl-inline\">L_z</span> directly and check the ratio of moment to angular momentum for <span class=\"fl-inline\">a\\ne b</span>.</p>",
+    "answer": "<p>The two products add to a constant because the minus sign in <span class=\"fl-inline\">\\dot x</span> cancels the subtraction.</p><span class=\"fl-display\">L_z=m(x\\dot y-y\\dot x)=mab\\omega(\\cos^2\\omega t+\\sin^2\\omega t)=mab\\omega</span><p>The current is <span class=\"fl-inline\">q\\omega/(2\\pi)</span> and the area is <span class=\"fl-inline\">\\pi ab</span>. Thus <span class=\"fl-inline\">\\mu_z=qab\\omega/2</span> and <span class=\"fl-inline\">\\mu_z/L_z=q/(2m)</span>, independent of the aspect ratio.</p>"
    }
   ]
  },
