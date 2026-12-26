@@ -531,7 +531,7 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-45",
    "page": 13,
-   "prompt": "<p>At fixed drive frequency in a linear regime, doubling <i>F<sub>0</sub></i> should</p>",
+   "prompt": "<p>For a linear oscillator with a finite nonzero steady response at the chosen frequency, doubling <span class=\"fl-inline\">F_0</span> while keeping all other parameters fixed should</p>",
    "choices": [
     "leave response amplitude unchanged.",
     "double response amplitude.",
@@ -579,7 +579,7 @@ Feynman.add('1-21', 'practice', {
   {
    "id": "MCQ-49",
    "page": 14,
-   "prompt": "<p>Why is sinusoidal response a useful building block for a general periodic drive?</p>",
+   "prompt": "<p>Why is the sinusoidal response of a linear oscillator useful for predicting its response to a general periodic drive?</p>",
    "choices": [
     "Every periodic function is a single cosine.",
     "Linear response to Fourier components can be calculated separately and added.",

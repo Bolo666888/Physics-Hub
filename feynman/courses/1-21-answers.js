@@ -442,17 +442,17 @@ Feynman.add('1-21', 'answers', {
  "MCQ-45": {
   "answer": "B",
   "page": 15,
-  "why": "<p>With parameters and frequency fixed, response amplitude is directly proportional to <i>F<sub>0</sub></i>.</p><p><b>Diagnostic connection:</b> Testing several force amplitudes at fixed frequency is a direct linearity check. Structured deviations can reveal nonlinear stiffness, saturation, or heating.</p>",
+  "why": "<p>In a linear system the steady amplitude at a fixed frequency is the drive amplitude times a response factor determined by the oscillator.</p><span class=\"fl-display\">A=|H(\\omega)|F_0,\\qquad A'=|H(\\omega)|(2F_0)=2A.</span><p>The ratio <span class=\"fl-inline\">A/F_0</span> should stay constant when the force changes. A reproducible drift in that ratio warrants checking for heating, saturation or nonlinear restoring forces.</p>",
   "other": {
    "A": "<p>Force independence would contradict the linear particular-solution coefficient.</p>",
    "C": "<p>Quadratic scaling describes oscillator energy versus amplitude, not amplitude versus drive force in a linear equation.</p>",
-   "D": "<p>Halving would reverse the observed causal scaling.</p>"
+   "D": "<p>Halving the amplitude when the force doubles would reduce the response per unit force by a factor of four. A fixed linear system has a constant response per unit force at a given frequency.</p>"
   }
  },
  "MCQ-46": {
   "answer": "D",
   "page": 15,
-  "why": "<p>An amplitude-dependent period or resonance shift is a characteristic sign that the restoring relation is no longer purely linear.</p><p><b>Diagnostic connection:</b> Repeat measurements in randomized amplitude order so slow drift is not mistaken for nonlinearity, and inspect waveform harmonics as an additional diagnostic.</p>",
+  "why": "<p>An ideal linear spring gives <span class=\"fl-inline\">T=2\\pi\\sqrt{m/k}</span> at every amplitude. A weak additional force <span class=\"fl-inline\">-\\alpha x^3</span> changes the restoring force per unit displacement to</p><span class=\"fl-display\">-F_s/x=k+\\alpha x^2\\quad (x\\ne0).</span><p>Larger excursions then sample different restoring strengths, which can shift the period. Randomize the order of amplitudes, repeat readings and check for harmonics to separate this effect from drift or scatter.</p>",
   "other": {
    "A": "<p>Direct proportionality is evidence supporting a linear response within that tested range.</p>",
    "B": "<p>Random scatter consistent with uncertainty does not establish a systematic amplitude effect.</p>",
@@ -462,10 +462,10 @@ Feynman.add('1-21', 'answers', {
  "MCQ-47": {
   "answer": "C",
   "page": 16,
-  "why": "<p>Starting conditions add a transient that may not yet have decayed to the intended driven long-time behavior.</p><p><b>Diagnostic connection:</b> A narrow resonance can have a long settling time. Sweep rate is therefore part of the experimental protocol and can bias measured amplitude and phase.</p>",
+  "why": "<p>After the drive changes, the measured motion includes a free response determined by the preceding setting. For an underdamped oscillator with damping force <span class=\"fl-inline\">-b\\dot x</span>, its envelope satisfies</p><span class=\"fl-display\">A_h(t)=A_h(0)e^{-t/\\tau},\\qquad \\tau=2m/b.</span><p>After five time constants about <span class=\"fl-inline\">0.67\\%</span> of the initial transient amplitude remains. Compare that residual with the desired precision and the new signal amplitude before recording amplitude and phase.</p>",
   "other": {
    "A": "<p>Frequency can be measured throughout a run; waiting is about system response, not definitional impossibility.</p>",
-   "B": "<p>Ordinary oscillation does not change invariant mass appreciably at these scales.</p>",
+   "B": "<p>The mass parameter can stay exactly fixed while the oscillator carries motion inherited from the previous frequency.</p>",
    "D": "<p>Superposition does not require integer-valued frequencies.</p>"
   }
  },
@@ -482,7 +482,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-49": {
   "answer": "B",
   "page": 16,
-  "why": "<p>Fourier decomposition plus linear superposition lets each frequency response be found separately and then recombined.</p><p><b>Diagnostic connection:</b> Frequency response is a reusable system description. It predicts filtering of periodic inputs without solving the time-domain differential equation from scratch each time.</p>",
+  "why": "<p>A periodic force can be decomposed into a mean and harmonics of its fundamental frequency. For a linear oscillator with constant coefficients, solve the equation for each input. For example,</p><span class=\"fl-display\">L[x_1]=F_1\\cos\\omega t,\\qquad L[x_2]=F_2\\sin2\\omega t</span><p>imply <span class=\"fl-inline\">L[x_1+x_2]=F_1\\cos\\omega t+F_2\\sin2\\omega t</span>. Each harmonic may have its own amplitude factor and phase shift. Add the free motion once to satisfy any remaining initial conditions.</p>",
   "other": {
    "A": "<p>A general periodic waveform usually contains multiple sinusoidal harmonics rather than one cosine.</p>",
    "C": "<p>Nonlinear systems mix frequencies and do not generally permit componentwise superposition.</p>",
@@ -492,7 +492,7 @@ Feynman.add('1-21', 'answers', {
  "MCQ-50": {
   "answer": "D",
   "page": 16,
-  "why": "<p>Linearization near stable equilibrium makes the oscillator widely applicable, but its assumptions and error pattern must be tested.</p><p><b>Diagnostic connection:</b> A useful approximation is neither \"merely false\" nor universally exact. Its scientific value comes from explicit scope, quantitative prediction, and identifiable failure modes.</p>",
+  "why": "<p>At a smooth equilibrium <span class=\"fl-inline\">x=0</span> with positive potential curvature <span class=\"fl-inline\">k=U''(0)</span>, the first derivative vanishes. Keeping the leading change in potential gives</p><span class=\"fl-display\">U(x)\\simeq U(0)+\\tfrac12kx^2,\\qquad F\\simeq-kx.</span><p>The predicted period is then independent of amplitude. Varying the amplitude tests neglected higher powers. If the quadratic curvature itself vanishes, as in a pure quartic well, stability alone does not give a nonzero harmonic frequency.</p>",
   "other": {
    "A": "<p>Large displacement, material limits, nonlinear geometry, and damping can all invalidate exact harmonic behavior.</p>",
    "B": "<p>A second-order free motion needs two initial data, while a driven motion also needs a specified input.</p>",
