@@ -195,7 +195,7 @@ Feynman.add('2-36', 'practice', {
   {
    "id": "MCQ-17",
    "page": 7,
-   "prompt": "<p>Why is an air gap often the dominant reluctance?</p>",
+   "prompt": "<p>In a magnetic circuit of uniform cross section with a high-permeability core, why can a short air gap supply most of the reluctance?</p>",
    "choices": [
     "Its permeability is far below the core permeability.",
     "Its length is always larger than the core.",
@@ -209,9 +209,9 @@ Feynman.add('2-36', 'practice', {
    "page": 7,
    "prompt": "<p>In an ideal equal-area magnetic core and air gap, which field quantity is continuous across the interface by the magnetic flux law?</p>",
    "choices": [
-    "The tangential <i>H</i> magnitude regardless of surface current.",
-    "Magnetization <i>M</i>.",
-    "The normal component of <i>B</i>.",
+    "The tangential <span class=\"fl-inline\">H</span> magnitude regardless of surface current.",
+    "Magnetization <span class=\"fl-inline\">\\mathbf M</span>.",
+    "The normal component of <span class=\"fl-inline\">\\mathbf B</span>.",
     "Permeability."
    ],
    "section": "5"
@@ -221,10 +221,10 @@ Feynman.add('2-36', 'practice', {
    "page": 7,
    "prompt": "<p>A coil with <span class=\"fl-inline\">N_t</span> turns and current <span class=\"fl-inline\">I</span> drives an electromagnet whose single narrow air gap of length <span class=\"fl-inline\">g</span> dominates reluctance. Neglect fringing. What is the estimated gap induction?</p>",
    "choices": [
-    "<i>B≈ N<sub>t</sub>I/(μ<sub>0</sub>g)</i>.",
-    "<i>B≈μ<sub>0</sub>g/(N<sub>t</sub>I)</i>.",
-    "<i>B≈0</i>.",
-    "<i>B≈μ<sub>0</sub>N<sub>t</sub>I/g</i>."
+    "<span class=\"fl-inline\">B\\simeq N_t I/(\\mu_0g)</span>",
+    "<span class=\"fl-inline\">B\\simeq\\mu_0 g/(N_t I)</span>",
+    "<span class=\"fl-inline\">B\\simeq0</span>",
+    "<span class=\"fl-inline\">B\\simeq\\mu_0N_t I/g</span>"
    ],
    "section": "5"
   },
@@ -233,10 +233,10 @@ Feynman.add('2-36', 'practice', {
    "page": 7,
    "prompt": "<p>What is the magnitude of the attraction across one nearly uniform air gap of pole area <span class=\"fl-inline\">A</span> and normal flux density <span class=\"fl-inline\">B</span>, neglecting fringing?</p>",
    "choices": [
-    "<i>F≈ BA/μ<sub>0</sub></i>.",
-    "<i>F≈2μ<sub>0</sub>B/A</i>.",
-    "<i>F≈ B<sup>2</sup>A/(2μ<sub>0</sub>)</i>.",
-    "<i>F≈ B<sup>2</sup>/(Aμ<sub>0</sub>)</i>."
+    "<span class=\"fl-inline\">F\\simeq BA/\\mu_0</span>",
+    "<span class=\"fl-inline\">F\\simeq 2\\mu_0B/A</span>",
+    "<span class=\"fl-inline\">F\\simeq B^2A/(2\\mu_0)</span>",
+    "<span class=\"fl-inline\">F\\simeq B^2/(A\\mu_0)</span>"
    ],
    "section": "5"
   },
@@ -245,7 +245,7 @@ Feynman.add('2-36', 'practice', {
    "page": 8,
    "prompt": "<p>Why can finding the field of a gapped iron-core electromagnet require intersecting a magnetic circuit load line with a material curve?</p>",
    "choices": [
-    "The core <i>B</i>-<i>H</i> relation may be nonlinear and history-dependent.",
+    "The core <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H</span> relation may be nonlinear and history-dependent.",
     "Ampere's law fails in iron.",
     "Flux is never conserved.",
     "The gap has infinite field."
@@ -281,10 +281,10 @@ Feynman.add('2-36', 'practice', {
    "page": 8,
    "prompt": "<p>Just above the Curie point at weak applied field, what temperature dependence does the Weiss model predict for the susceptibility?</p>",
    "choices": [
-    "<i>1/T<sub>C</sub></i> only.",
-    "<i>T-T<sub>C</sub></i>.",
-    "<i>1/(T+T<sub>C</sub>)<sup>2</sup></i>.",
-    "<i>1/(T-T<sub>C</sub>)</i>."
+    "<span class=\"fl-inline\">1/T_C</span> only.",
+    "<span class=\"fl-inline\">T-T_C</span>",
+    "<span class=\"fl-inline\">1/(T+T_C)^2</span>",
+    "<span class=\"fl-inline\">1/(T-T_C)</span>"
    ],
    "section": "6"
   },

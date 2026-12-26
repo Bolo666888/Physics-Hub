@@ -162,47 +162,92 @@ Feynman.add('2-36', 'answers', {
  "MCQ-17": {
   "answer": "A",
   "page": 11,
-  "why": "<p>A section of length <span class=\"fl-inline\">\\ell</span> and area <span class=\"fl-inline\">A</span> has reluctance <span class=\"fl-inline\">\\ell/(\\mu A)</span> in the linear model. For equal areas the ratio of gap to core reluctance is <span class=\"fl-inline\">\\mu_r g/\\ell_c</span>. A sufficiently large core permeability can make this ratio large even for a short gap.</p>"
+  "why": "<p>A section of length <span class=\"fl-inline\">\\ell</span> and area <span class=\"fl-inline\">A</span> has reluctance <span class=\"fl-inline\">\\ell/(\\mu A)</span> in the linear model. For equal areas the ratio of gap to core reluctance is <span class=\"fl-inline\">\\mu_r g/\\ell_c</span>. A sufficiently large core permeability can make this ratio large even for a short gap.</p>",
+  "other": {
+   "B": "<p>The gap can be a small fraction of the path length. The comparison involves length divided by permeability and area.</p>",
+   "C": "<p>Air supports a magnetic field. Normal flux continues across the boundary while field strength changes sharply.</p>",
+   "D": "<p>A nonzero gap induction requires a relatively large field strength in air. That is why the gap can consume much of the available ampere-turns.</p>"
+  }
  },
  "MCQ-18": {
   "answer": "C",
   "page": 11,
-  "why": "<p>A thin pillbox crossing the interface encloses zero magnetic charge since <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>. Its two main faces therefore carry equal normal flux per area. With equal area and negligible fringing one can use a common <span class=\"fl-inline\">B</span> for the core and gap.</p>"
+  "why": "<p>A thin pillbox crossing the interface encloses zero magnetic charge since <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>. Its two main faces therefore carry equal normal flux per area. With equal area and negligible fringing one can use a common <span class=\"fl-inline\">B</span> for the core and gap.</p>",
+  "other": {
+   "A": "<p>Tangential magnetic field strength can jump across a free current sheet. The flux law constrains a normal component.</p>",
+   "B": "<p>Strongly magnetized iron can face nearly unmagnetized air. Bound sources account for the change in material response.</p>",
+   "D": "<p>Permeability is a material property. The interface can separate two different permeabilities while preserving normal magnetic flux.</p>"
+  }
  },
  "MCQ-19": {
   "answer": "D",
   "page": 12,
-  "why": "<p>The magnetic circuit obeys <span class=\"fl-inline\">N_t I=H_c\\ell_c+Bg/\\mu_0</span>. When the gap dominates, the core term is a small correction. Dividing by <span class=\"fl-inline\">g/\\mu_0</span> gives <span class=\"fl-inline\">B\\simeq\\mu_0N_t I/g</span>. This estimate fails as the gap approaches zero.</p>"
+  "why": "<p>The magnetic circuit obeys <span class=\"fl-inline\">N_t I=H_c\\ell_c+Bg/\\mu_0</span>. When the gap dominates, the core term is a small correction. Dividing by <span class=\"fl-inline\">g/\\mu_0</span> gives <span class=\"fl-inline\">B\\simeq\\mu_0N_t I/g</span>. This estimate fails as the gap approaches zero.</p>",
+  "other": {
+   "A": "<p>Dividing ampere-turns by gap length gives field strength. To obtain induction in the gap multiply that strength by <span class=\"fl-inline\">\\mu_0</span>.</p>",
+   "B": "<p>A larger current increases the gap induction, whereas a longer air gap at fixed current reduces it. Both dependences are reversed here.</p>",
+   "C": "<p>The gap carries flux. Dominant reluctance means the gap uses nearly all of the magnetomotive force, giving <span class=\"fl-inline\">H_g g\\simeq N_tI</span>.</p>"
+  }
  },
  "MCQ-20": {
   "answer": "C",
   "page": 12,
-  "why": "<p>A nearly uniform field normal to a pole face gives a magnetic pressure <span class=\"fl-inline\">B^2/(2\\mu_0)</span> in the air gap. Multiplying by effective area <span class=\"fl-inline\">A</span> gives the magnitude of the force tending to close the gap. The units are energy per volume times area, or force.</p>"
+  "why": "<p>A nearly uniform field normal to a pole face gives a magnetic pressure <span class=\"fl-inline\">B^2/(2\\mu_0)</span> in the air gap. Multiplying by effective area <span class=\"fl-inline\">A</span> gives the magnitude of the force tending to close the gap. The units are energy per volume times area, or force.</p>",
+  "other": {
+   "A": "<p>A single power of induction cannot make the required magnetic pressure. Reversing the excitation must leave the attraction unchanged.</p>",
+   "B": "<p>For a fixed uniform induction, increasing pole area increases the force. Pressure is multiplied by the face area.</p>",
+   "D": "<p>The quantity <span class=\"fl-inline\">B^2/\\mu_0</span> already has pressure units. Dividing by area gives the wrong dimensions and misses the factor of one half.</p>"
+  }
  },
  "MCQ-21": {
   "answer": "A",
   "page": 13,
-  "why": "<p>A fixed current and gap impose the line <span class=\"fl-inline\">H_c=(N_t I-Bg/\\mu_0)/\\ell_c</span>. The core must also obey its own measured <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H_c</span> curve. Their intersection determines an operating point that a single constant permeability may miss.</p>"
+  "why": "<p>A fixed current and gap impose the line <span class=\"fl-inline\">H_c=(N_t I-Bg/\\mu_0)/\\ell_c</span>. The core must also obey its own measured <span class=\"fl-inline\">B</span>–<span class=\"fl-inline\">H_c</span> curve. Their intersection determines an operating point that a single constant permeability may miss.</p>",
+  "other": {
+   "B": "<p>The load line itself follows from the circulation law for field strength. The material relation supplies a second constraint.</p>",
+   "C": "<p>With leakage neglected, the same flux traverses core and gap. That conservation is what permits a common induction for equal areas.</p>",
+   "D": "<p>For finite current and a finite air gap the field can be large but bounded. The intersection accounts for the core's share of the excitation.</p>"
+  }
  },
  "MCQ-22": {
   "answer": "C",
   "page": 13,
-  "why": "<p>Exchange can favor collective order below the Curie temperature. In one ordered region the thermal average of the moment can remain nonzero even after the applied field is removed. A macroscopic sample can contain many such regions.</p>"
+  "why": "<p>Exchange can favor collective order below the Curie temperature. In one ordered region the thermal average of the moment can remain nonzero even after the applied field is removed. A macroscopic sample can contain many such regions.</p>",
+  "other": {
+   "A": "<p>Neighboring domains can point in different directions. Their distant fields can largely cancel even with strong local order.</p>",
+   "B": "<p>Heating can disorder the orientations of existing moments. A loss of long-range order need not eliminate the individual moments.</p>",
+   "D": "<p>Bound atomic moments can align through interactions even with no current in an external winding.</p>"
+  }
  },
  "MCQ-23": {
   "answer": "B",
   "page": 14,
-  "why": "<p>In the Weiss picture, <span class=\"fl-inline\">H_{\\rm eff}=H+\\lambda M</span>. The thermal response to this field predicts <span class=\"fl-inline\">M</span>, which also occurs inside the field used to make the prediction. A solution must satisfy both requirements at once.</p>"
+  "why": "<p>In the Weiss picture, <span class=\"fl-inline\">H_{\\rm eff}=H+\\lambda M</span>. The thermal response to this field predicts <span class=\"fl-inline\">M</span>, which also occurs inside the field used to make the prediction. A solution must satisfy both requirements at once.</p>",
+  "other": {
+   "A": "<p>Temperature is normally an independent control variable. The repeated unknown in the mean-field equation is the magnetization.</p>",
+   "C": "<p>The effective field includes the externally applied field as well as the contribution from neighboring moments. Both terms can be present.</p>",
+   "D": "<p>The coefficient multiplying magnetization is precisely the parameter that models the strength and sign of collective alignment.</p>"
+  }
  },
  "MCQ-24": {
   "answer": "D",
   "page": 14,
-  "why": "<p>Above <span class=\"fl-inline\">T_C</span>, linearize the independent response in the effective field. This gives <span class=\"fl-inline\">M=C(H+\\lambda M)/T</span>. Solving yields <span class=\"fl-inline\">\\chi=M/H=C/(T-C\\lambda)</span> with <span class=\"fl-inline\">T_C=C\\lambda</span>.</p>"
+  "why": "<p>Above <span class=\"fl-inline\">T_C</span>, linearize the independent response in the effective field. This gives <span class=\"fl-inline\">M=C(H+\\lambda M)/T</span>. Solving yields <span class=\"fl-inline\">\\chi=M/H=C/(T-C\\lambda)</span> with <span class=\"fl-inline\">T_C=C\\lambda</span>.</p>",
+  "other": {
+   "A": "<p>A temperature-independent value misses the rapid growth of the small-field susceptibility on approaching the transition.</p>",
+   "B": "<p>This would decrease to zero at the transition. The feedback from the magnetization instead amplifies the response in the Weiss model.</p>",
+   "C": "<p>The mean-field feedback subtracts the ordering scale from the temperature. A squared sum stays finite at the predicted transition.</p>"
+  }
  },
  "MCQ-25": {
   "answer": "A",
   "page": 15,
-  "why": "<p>Comparing <span class=\"fl-inline\">\\mu B_{\\rm dip}</span> with <span class=\"fl-inline\">k_BT</span> gives a thermal ordering scale far below that of ordinary iron or nickel. The classical dipole field alone is too weak to account for the observed collective ordering. Quantum exchange supplies a much larger energy scale.</p>"
+  "why": "<p>Comparing <span class=\"fl-inline\">\\mu B_{\\rm dip}</span> with <span class=\"fl-inline\">k_BT</span> gives a thermal ordering scale far below that of ordinary iron or nickel. The classical dipole field alone is too weak to account for the observed collective ordering. Quantum exchange supplies a much larger energy scale.</p>",
+  "other": {
+   "B": "<p>The model starts with permanent atomic dipoles. Its problem is the weakness of their mutual magnetic energy relative to thermal disorder.</p>",
+   "C": "<p>Ordinary dipole interactions miss the much larger exchange energy responsible for robust ferromagnetic ordering in these metals.</p>",
+   "D": "<p>Magnetic flux conservation holds in the dipole model. Estimating the ordering temperature requires the scale of the aligning interaction.</p>"
+  }
  },
  "MCQ-26": {
   "answer": "A",
