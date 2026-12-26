@@ -243,84 +243,84 @@ Feynman.add('1-18', 'practice', {
   {
    "id": "MCQ-21",
    "page": 8,
-   "prompt": "<p>For a constant torque on a fixed-axis body of constant moment of inertia, angular acceleration is</p>",
+   "prompt": "<p>A rigid rotor has constant moment of inertia <span class=\"fl-inline\">I</span> about a fixed axis. A constant net torque <span class=\"fl-inline\">\\tau</span> acts about that axis. What is its angular acceleration?</p>",
    "choices": [
-    "<i>I/τ</i>.",
-    "<i>τ I</i>.",
-    "<i>τ/I</i>.",
-    "<i>τ/ω</i>."
+    "<span class=\"fl-inline\">I/\\tau</span>",
+    "<span class=\"fl-inline\">\\tau I</span>",
+    "<span class=\"fl-inline\">\\tau/I</span>",
+    "<span class=\"fl-inline\">\\tau/\\omega</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-22",
    "page": 8,
-   "prompt": "<p>The rotational power delivered by a planar torque is</p>",
+   "prompt": "<p>A rigid body turns about a fixed axis with signed angular velocity <span class=\"fl-inline\">\\omega</span>. What instantaneous power does a torque <span class=\"fl-inline\">\\tau</span> about that axis supply?</p>",
    "choices": [
-    "<i>P=τ/ω</i>.",
-    "<i>P=τω</i>.",
-    "<i>P=Iα<sup>2</sup></i>.",
-    "<i>P=τθ</i>."
+    "<span class=\"fl-inline\">P=\\tau/\\omega</span>",
+    "<span class=\"fl-inline\">P=\\tau\\omega</span>",
+    "<span class=\"fl-inline\">P=I\\alpha^2</span>",
+    "<span class=\"fl-inline\">P=\\tau\\theta</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-23",
    "page": 8,
-   "prompt": "<p>Why are torque and energy not interchangeable even though both use <i>N·m</i>?</p>",
+   "prompt": "<p>A wrench exerts a steady torque on a bolt that does not turn. How can the torque have units of <span class=\"fl-inline\">\\mathrm{N\\,m}</span> even though no work is done on the bolt?</p>",
    "choices": [
-    "Torque is tied to angular displacement through <i>dW=τ dθ</i>, while energy is a scalar transfer or state quantity.",
-    "Torque has no dimensions.",
-    "Energy is always a vector.",
-    "A newton-meter is forbidden for torque."
+    "Torque is a moment of force. To find work one integrates the torque over angular displacement, which here is zero.",
+    "A torque has units of force only when the bolt is stationary.",
+    "The bolt gains energy equal to the torque in each second of the push.",
+    "Opposite signs of work on the two ends of the bolt cancel."
    ],
    "section": "2"
   },
   {
    "id": "MCQ-24",
    "page": 8,
-   "prompt": "<p>A wheel has <i>I=2.0 kg·m<sup>2</sup></i> and net torque <i>6.0 N·m</i>. Its angular acceleration is</p>",
+   "prompt": "<p>A wheel has <span class=\"fl-inline\">I=2.0\\,\\mathrm{kg\\,m^2}</span> about its fixed axis. The net torque about that axis is <span class=\"fl-inline\">6.0\\,\\mathrm{N\\,m}</span>. What is the angular acceleration?</p>",
    "choices": [
-    "<i>12 rad·s<sup>−2</sup></i>.",
-    "<i>0.33 rad·s<sup>−2</sup></i>.",
-    "<i>8.0 rad·s<sup>−2</sup></i>.",
-    "<i>3.0 rad·s<sup>−2</sup></i>."
+    "<span class=\"fl-inline\">12\\,\\mathrm{rad\\,s^{-2}}</span>",
+    "<span class=\"fl-inline\">0.33\\,\\mathrm{rad\\,s^{-2}}</span>",
+    "<span class=\"fl-inline\">1.5\\,\\mathrm{rad\\,s^{-2}}</span>",
+    "<span class=\"fl-inline\">3.0\\,\\mathrm{rad\\,s^{-2}}</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-25",
    "page": 8,
-   "prompt": "<p>Which definition gives a particle's planar angular momentum about the origin?</p>",
+   "prompt": "<p>A particle in the <span class=\"fl-inline\">xy</span> plane has momentum <span class=\"fl-inline\">(p_x,p_y)</span> at <span class=\"fl-inline\">(x,y)</span>. Which quantity is its signed angular momentum about the origin, positive for counterclockwise motion?</p>",
    "choices": [
-    "<i>xp<sub>x</sub>+yp<sub>y</sub></i>",
-    "<i>mv<sup>2</sup>/2</i>",
-    "<i>xp<sub>y</sub>-yp<sub>x</sub></i>",
-    "<i>xF<sub>y</sub>-yF<sub>x</sub></i>"
+    "<span class=\"fl-inline\">xp_x+yp_y</span>",
+    "<span class=\"fl-inline\">yp_x-xp_y</span>",
+    "<span class=\"fl-inline\">xp_y-yp_x</span>",
+    "<span class=\"fl-inline\">xF_y-yF_x</span>"
    ],
    "section": "3"
   },
   {
    "id": "MCQ-26",
    "page": 9,
-   "prompt": "<p>Only which momentum component contributes to <i>L=rp<sub>⊥</sub></i>?</p>",
+   "prompt": "<p>A particle in the plane has both radial and tangential momentum about a fixed origin. Which signed component enters <span class=\"fl-inline\">L_z=r p_\\perp</span>?</p>",
    "choices": [
-    "The radial component",
-    "The tangential component",
-    "The vertical component regardless of origin",
-    "The component parallel to position"
+    "The component along the radius.",
+    "The component along the positive tangent to the circle about the origin.",
+    "The component along the fixed <span class=\"fl-inline\">y</span> axis at every point.",
+    "The full momentum magnitude, independent of direction."
    ],
    "section": "3"
   },
   {
    "id": "MCQ-27",
    "page": 9,
-   "prompt": "<p>A particle moves radially outward from the origin. Its angular momentum about that origin is</p>",
+   "prompt": "<p>A particle at distance <span class=\"fl-inline\">r&gt;0</span> moves directly away from a fixed origin at speed <span class=\"fl-inline\">v&gt;0</span>. What is its signed angular momentum about that origin?</p>",
    "choices": [
-    "zero.",
-    "<i>mrv</i>.",
-    "<i>mv/r</i>.",
-    "necessarily negative."
+    "<span class=\"fl-inline\">0</span>",
+    "<span class=\"fl-inline\">+mrv</span>",
+    "<span class=\"fl-inline\">-mrv</span>",
+    "<span class=\"fl-inline\">+mrv/2</span>"
    ],
    "section": "3"
   },

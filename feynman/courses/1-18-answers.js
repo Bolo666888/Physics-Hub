@@ -202,11 +202,11 @@ Feynman.add('1-18', 'answers', {
  "MCQ-21": {
   "answer": "C",
   "page": 8,
-  "why": "<p>From <i>τ=Iα</i>, constant-axis angular acceleration is <i>α=τ/I</i>.</p><p><b>Reasoning checkpoint:</b> Moment of inertia resists angular acceleration analogously to mass resisting linear acceleration.</p>",
+  "why": "<p>The angular momentum component along the axis is <span class=\"fl-inline\">I\\omega</span>. Differentiate at fixed <span class=\"fl-inline\">I</span> and use the torque law.</p><span class=\"fl-display\">\\tau=\\frac{d(I\\omega)}{dt}=I\\alpha,\\qquad\\alpha=\\frac{\\tau}{I}.</span><p>For a time interval <span class=\"fl-inline\">T</span> the spin rate therefore changes by <span class=\"fl-inline\">\\tau T/I</span>, including its sign.</p>",
   "other": {
-   "A": "<p>This reciprocal would predict smaller acceleration for larger torque incorrectly.</p>",
-   "B": "<p>Multiplying by inertia has wrong dimensions and wrong physical scaling.</p>",
-   "D": "<p><i>τ/ω</i> is power divided by angular-speed squared, not acceleration.</p>"
+   "A": "<p>The reciprocal has units of time squared. At fixed torque it also predicts that greater inertia makes the acceleration larger.</p>",
+   "B": "<p>Increasing the inertia at fixed torque reduces the change in spin rate per second. This product grows with inertia.</p>",
+   "D": "<p>A rotor can accelerate from rest with a finite torque. Dividing by the initial angular velocity would then be undefined.</p>"
   }
  },
  "MCQ-22": {
@@ -214,19 +214,19 @@ Feynman.add('1-18', 'answers', {
   "page": 8,
   "why": "<p>The small amount of work done by a fixed-axis torque is <span class=\"fl-inline\">dW=\\tau\\,d\\theta</span>. Divide by the time interval to obtain the instantaneous power.</p><span class=\"fl-display\">P=\\frac{dW}{dt}=\\tau\\frac{d\\theta}{dt}=\\tau\\omega.</span><p>A braking torque gives negative power when it opposes the rotation.</p>",
   "other": {
-   "A": "<p>Dividing torque by angular speed does not give power dimensions.</p>",
-   "C": "<p><i>Iα<sup>2</sup></i> does not represent instantaneous mechanical power.</p>",
-   "D": "<p><i>τθ</i> is work for constant torque, not work per time.</p>"
+   "A": "<p>At fixed torque, turning twice as fast means twice as much work per second. Division would predict half the power.</p>",
+   "C": "<p>Squaring the acceleration loses the sign needed for a braking torque. The units would also be <span class=\"fl-inline\">\\mathrm{kg\\,m^2\\,s^{-4}}</span>.</p>",
+   "D": "<p>For constant torque and displacement <span class=\"fl-inline\">\\theta</span>, this gives the work over the turn. Power requires the rate of that work.</p>"
   }
  },
  "MCQ-23": {
   "answer": "A",
   "page": 8,
-  "why": "<p>Torque is a signed rotational influence; work is its integral over angular displacement and energy is scalar.</p><p><b>Reasoning checkpoint:</b> Equal dimensions do not make physical quantities identical; mathematical transformation properties and definitions matter.</p>",
+  "why": "<p>Torque measures a force's turning effect about an axis. Energy transferred by rotation is a scalar obtained by accumulating the signed torque through the angle turned.</p><span class=\"fl-display\">W=\\int_{\\theta_i}^{\\theta_f}\\tau\\,d\\theta</span><p>For the stationary bolt <span class=\"fl-inline\">d\\theta=0</span> throughout. A constant <span class=\"fl-inline\">6\\,\\mathrm{N\\,m}</span> torque would transfer <span class=\"fl-inline\">3\\,\\mathrm J</span> if the bolt instead moved half a radian in the direction of the torque.</p>",
   "other": {
-   "B": "<p>Torque has dimensions of force times length.</p>",
-   "C": "<p>Energy is a scalar, not a vector.</p>",
-   "D": "<p>Newton-meter is the correct SI expression for torque, though joule notation is reserved for energy.</p>"
+   "B": "<p>The lever arm still multiplies the force while the wrench is held still. Its length contributes the meter.</p>",
+   "C": "<p>Work per second is <span class=\"fl-inline\">\\tau\\omega</span> and the angular speed of this bolt is zero.</p>",
+   "D": "<p>The ideal bolt is stationary. No displacement is available for either applied force to do work on it.</p>"
   }
  },
  "MCQ-24": {
@@ -234,39 +234,39 @@ Feynman.add('1-18', 'answers', {
   "page": 9,
   "why": "<p>For a rigid wheel rotating about its fixed symmetry axis, <span class=\"fl-inline\">L=I\\omega</span> with constant <span class=\"fl-inline\">I</span>. Differentiate to get <span class=\"fl-inline\">\\tau=I\\alpha</span>, then solve.</p><span class=\"fl-display\">\\alpha=\\frac{6.0\\,\\mathrm{N\\,m}}{2.0\\,\\mathrm{kg\\,m^2}}</span><span class=\"fl-display\">=3.0\\,\\mathrm{rad/s^2}.</span><p>A newton-meter divided by a kilogram-meter squared leaves inverse seconds squared, as required for angular acceleration.</p>",
   "other": {
-   "A": "<p>Multiplying <i>Iτ</i> produces <i>12</i> but not the required acceleration.</p>",
-   "B": "<p>This is approximately <i>I/τ</i>, the reciprocal of the correct relation.</p>",
-   "C": "<p>Adding the numerical values is unjustified.</p>"
+   "A": "<p>Multiplying the given numbers gives <span class=\"fl-inline\">12</span>. The torque is already the product <span class=\"fl-inline\">I\\alpha</span>, so solving for <span class=\"fl-inline\">\\alpha</span> requires division by <span class=\"fl-inline\">I</span>.</p>",
+   "B": "<p>This number is <span class=\"fl-inline\">I/\\tau</span>, with units of seconds squared. The acceleration must have inverse seconds squared.</p>",
+   "C": "<p>The factor <span class=\"fl-inline\">1/2</span> in rotational kinetic energy does not appear in <span class=\"fl-inline\">\\tau=I\\alpha</span>. This rate would account for only <span class=\"fl-inline\">3.0\\,\\mathrm{N\\,m}</span>.</p>"
   }
  },
  "MCQ-25": {
   "answer": "C",
   "page": 9,
-  "why": "<p>The signed planar moment of momentum is <i>L=xp<sub>y</sub>-yp<sub>x</sub></i>.</p><p><b>Reasoning checkpoint:</b> Torque and angular momentum share geometry but use force and momentum respectively.</p>",
+  "why": "<p>Resolve momentum along the tangent <span class=\"fl-inline\">\\hat{\\boldsymbol\\phi}=(-y,x)/r</span> for <span class=\"fl-inline\">r&gt;0</span>. Multiplying that component by the radius removes the denominator.</p><span class=\"fl-display\">L_z=r\\,\\mathbf p\\cdot\\hat{\\boldsymbol\\phi}=xp_y-yp_x.</span><p>The component expression also gives zero at the origin, where the lever arm vanishes.</p>",
   "other": {
-   "A": "<p>This dot-product-like expression measures radial alignment rather than going-around motion.</p>",
-   "B": "<p><i>mv<sup>2</sup>/2</i> is kinetic energy.</p>",
-   "D": "<p>Replacing momentum with force gives torque, the time derivative of angular momentum.</p>"
+   "A": "<p>This is the dot product with position. It vanishes for circular motion, precisely where all the momentum contributes to angular momentum.</p>",
+   "B": "<p>A particle moving upward at positive <span class=\"fl-inline\">x</span> has positive angular momentum. This expression gives the opposite sign.</p>",
+   "D": "<p>This is the moment of the force. It gives the rate of change of the angular momentum.</p>"
   }
  },
  "MCQ-26": {
   "answer": "B",
   "page": 9,
-  "why": "<p>Only motion perpendicular to radius sweeps area and contributes <i>L=rp<sub>⊥</sub></i>.</p><p><b>Reasoning checkpoint:</b> Angular momentum measures circulation around the origin, not motion toward or away from it.</p>",
+  "why": "<p>Take the positive tangent in the direction of increasing polar angle. Write <span class=\"fl-inline\">\\mathbf p=p_r\\hat{\\mathbf r}+p_\\phi\\hat{\\boldsymbol\\phi}</span> and cross it with <span class=\"fl-inline\">r\\hat{\\mathbf r}</span>.</p><span class=\"fl-display\">L_z=rp_r(0)+rp_\\phi(1)=rp_\\phi.</span><p>The radial part affects the distance from the origin but sweeps no area by itself.</p>",
   "other": {
-   "A": "<p>Radial momentum's line passes through the origin and has zero momentum lever arm.</p>",
-   "C": "<p>\"Vertical\" depends on coordinates and is not generally the tangential direction.</p>",
-   "D": "<p>A component parallel to position is radial and contributes zero.</p>"
+   "A": "<p>A radial component has its line of action through the origin and gives zero moment even if the particle moves rapidly.</p>",
+   "C": "<p>This works at a point on the positive <span class=\"fl-inline\">x</span> axis. At a point on the positive <span class=\"fl-inline\">y</span> axis that same component is radial.</p>",
+   "D": "<p>A magnitude cannot distinguish clockwise from counterclockwise motion. It also includes any radial momentum.</p>"
   }
  },
  "MCQ-27": {
   "answer": "A",
   "page": 9,
-  "why": "<p>Radial momentum is parallel to position, so <i>xp<sub>y</sub>-yp<sub>x</sub></i> and the lever arm both vanish.</p><p><b>Reasoning checkpoint:</b> Nonzero speed and momentum do not guarantee nonzero angular momentum about a selected origin.</p>",
+  "why": "<p>The velocity is <span class=\"fl-inline\">v\\hat{\\mathbf r}</span>, so both position and momentum point along the same line. Their cross product is</p><span class=\"fl-display\">\\mathbf L=r\\hat{\\mathbf r}\\times mv\\hat{\\mathbf r}=\\mathbf0.</span><p>The statement is about the specified origin. An observer using a different origin off that line can find a nonzero angular momentum.</p>",
   "other": {
-   "B": "<p><i>mrv</i> applies when velocity is entirely tangential.</p>",
-   "C": "<p>Momentum divided by radius is not angular momentum.</p>",
-   "D": "<p>There is no negative sign because the angular momentum is zero.</p>"
+   "B": "<p>This is the positive value for motion perpendicular to the radius in the counterclockwise sense.</p>",
+   "C": "<p>A negative value of this magnitude needs clockwise tangential motion. Outward motion is radial.</p>",
+   "D": "<p>The factor of one half belongs in the area formula. A purely radial displacement sweeps zero area even before multiplying by that factor.</p>"
   }
  },
  "MCQ-28": {
