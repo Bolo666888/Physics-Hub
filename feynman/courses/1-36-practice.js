@@ -604,21 +604,21 @@ Feynman.add('1-36', 'practice', {
    "id": "FRQ-01",
    "page": 14,
    "title": "Context and opponent signals",
-   "prompt": "<p>Two identical gray patches are placed in red-biased and blue-biased surrounds. Let their cone inputs be <i>(L,M,S)=(0.60,0.50,0.20)</i>.</p><p><b>(a) (3 points)</b> Explain why their local spectra can match while appearance differs.</p><p><b>(b) (3 points)</b> Calculate <i>Y=L+M</i>, <i>R<sub>G</sub>=L-M</i>, and <i>B<sub>Y</sub>=S-0.50(L+M)</i>.</p><p><b>(c) (3 points)</b> Explain how surround adaptation could alter opponent baselines.</p><p><b>(d) (3 points)</b> Design controls separating optical differences from contextual processing.</p>",
+   "prompt": "<p>Two identical gray patches are placed in red-biased and blue-biased surrounds. Their local cone inputs are <span class=\"fl-inline\">(L,M,S)=(0.60,0.50,0.20)</span> in each case.</p><p><b>(a) (3 points)</b> Explain why their local spectra can match while appearance differs.</p><p><b>(b) (3 points)</b> Calculate <i>Y=L+M</i>, <i>R<sub>G</sub>=L-M</i>, and <i>B<sub>Y</sub>=S-0.50(L+M)</i>.</p><p><b>(c) (3 points)</b> Explain how surround adaptation could alter opponent baselines.</p><p><b>(d) (3 points)</b> Design controls separating optical differences from contextual processing.</p>",
    "section": "1"
   },
   {
    "id": "FRQ-02",
    "page": 14,
    "title": "Cornea under water",
-   "prompt": "<p>Use <i>n<sub>air</sub>=1.00</i>, <i>n<sub>water</sub>=1.33</i>, and <i>n<sub>cornea</sub>=1.37</i>.</p><p><b>(a) (3 points)</b> Compare qualitative index contrasts for air-cornea and water-cornea boundaries.</p><p><b>(b) (3 points)</b> Use Snell's law at an incidence angle of <i>30.0<sup>°</sup></i> to calculate the refracted angle in cornea for each external medium.</p><p><b>(c) (3 points)</b> Explain why reduced bending causes blur.</p><p><b>(d) (3 points)</b> Explain how an air-filled mask restores useful focusing and state a model limitation.</p>",
+   "prompt": "<p>In a model of the front corneal surface use <span class=\"fl-inline\">n_{\\rm air}=1.00</span>, <span class=\"fl-inline\">n_{\\rm water}=1.33</span> and <span class=\"fl-inline\">n_{\\rm cornea}=1.37</span>. Measure each angle from the local normal.</p><p><b>(a) (3 points)</b> Compare qualitative index contrasts for air-cornea and water-cornea boundaries.</p><p><b>(b) (3 points)</b> Use Snell's law at an incidence angle of <i>30.0<sup>°</sup></i> to calculate the refracted angle in cornea for each external medium.</p><p><b>(c) (3 points)</b> Explain why reduced bending causes blur.</p><p><b>(d) (3 points)</b> Explain how an air-filled mask restores useful focusing and state a model limitation.</p>",
    "section": "2"
   },
   {
    "id": "FRQ-03",
    "page": 14,
    "title": "Pupil and accommodation",
-   "prompt": "<p>A pupil contracts from <i>6.0 mm</i> to <i>2.0 mm</i>.</p><p><b>(a) (3 points)</b> Calculate the ideal area and collected-power ratio.</p><p><b>(b) (3 points)</b> Explain benefits and costs of constriction.</p><p><b>(c) (3 points)</b> Define accommodation and thin-lens optical power.</p><p><b>(d) (3 points)</b> Explain why pupil adjustment alone cannot account for full visual adaptation.</p>",
+   "prompt": "<p>A circular pupil contracts from diameter <span class=\"fl-inline\">6.0\\,\\mathrm{mm}</span> to diameter <span class=\"fl-inline\">2.0\\,\\mathrm{mm}</span> at fixed incident irradiance.</p><p><b>(a) (3 points)</b> Calculate the ideal area and collected-power ratio.</p><p><b>(b) (3 points)</b> Explain benefits and costs of constriction.</p><p><b>(c) (3 points)</b> Define accommodation and thin-lens optical power.</p><p><b>(d) (3 points)</b> Explain why pupil adjustment alone cannot account for full visual adaptation.</p>",
    "section": "2"
   },
   {
