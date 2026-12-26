@@ -358,7 +358,7 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Choose the longitudinal field component and solve its transverse Helmholtz equation with the appropriate derivative or value boundary condition. Maxwell curl equations reconstruct transverse fields and determine modal impedance. The eigenfunctions are orthogonal across the guide cross-section, so a source excites each in proportion to overlap. A frequency above several cutoffs admits a superposition of propagating modes with different axial constants.</p>",
+    "body": "<p>Separate the axial dependence from the longitudinal field in an empty rectangular guide. A transverse magnetic mode has <span class=\"fl-inline\">B_z=0</span> and its longitudinal electric field must vanish on every side wall, giving</p><span class=\"fl-display\">E_z\\propto\\sin(m\\pi x/a)\\sin(n\\pi y/b).</span><p>Either zero index would make this field identically zero. For a transverse electric mode, <span class=\"fl-inline\">E_z=0</span> and the wall condition gives zero normal derivative of the longitudinal magnetic field. Its pattern is</p><span class=\"fl-display\">B_z\\propto\\cos(m\\pi x/a)\\cos(n\\pi y/b).</span><p>One zero index is possible. If both indices vanish, the transverse derivatives vanish and a uniform oscillating axial flux would require a nonzero electric circulation along the conducting perimeter. That candidate fails Faraday’s law.</p><p>The curl equations determine the transverse components. Orthogonality lets us project an excitation onto each pattern. Exceeding a mode’s cutoff allows it to propagate, but does not guarantee that a particular source couples to it.</p>",
     "heading": "Derivation"
    },
    {
@@ -392,6 +392,12 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The <span class=\"fl-inline\">20</span> cutoff stays at 10 GHz. The <span class=\"fl-inline\">01</span> cutoff drops to <span class=\"fl-inline\">c/(2b)=8.33\\,\\mathrm{GHz}</span>. It is now the first competing mode, so only the interval from 5.0 to 8.33 GHz is single-mode, excluding the cutoffs themselves.</p>"
+   },
+   {
+    "heading": "Self-check · Suppress one of two allowed modes",
+    "kind": "check",
+    "body": "<p>In the <span class=\"fl-inline\">30\\,\\mathrm{mm}</span> by <span class=\"fl-inline\">12\\,\\mathrm{mm}</span> guide at <span class=\"fl-inline\">11\\,\\mathrm{GHz}</span>, both <span class=\"fl-inline\">\\mathrm{TE}_{10}</span> and <span class=\"fl-inline\">\\mathrm{TE}_{20}</span> can propagate. Suppose two short <span class=\"fl-inline\">y</span>-directed electric sources of equal strength are centered at <span class=\"fl-inline\">x=a/4</span> and <span class=\"fl-inline\">3a/4</span> in the same transverse plane. Which of the two modes do they excite in phase? What changes if one drive reverses?</p>",
+    "answer": "<p>Their overlap with <span class=\"fl-inline\">\\mathrm{TE}_{m0}</span> is proportional to the weighted sum of the two <span class=\"fl-inline\">\\sin(m\\pi x/a)</span> values. For the same drive phase,</p><span class=\"fl-display\">S_1=\\sin(\\pi/4)+\\sin(3\\pi/4)=\\sqrt2</span><span class=\"fl-display\">S_2=\\sin(\\pi/2)+\\sin(3\\pi/2)=0.</span><p>The symmetric drive suppresses <span class=\"fl-inline\">\\mathrm{TE}_{20}</span>. Reversing the second source replaces the sums by differences, giving <span class=\"fl-inline\">S_1=0</span> and <span class=\"fl-inline\">S_2=2</span>. The allowed frequencies have stayed the same.</p>"
    }
   ]
  },
@@ -408,7 +414,7 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Each constituent plane wave moves at <i>c</i> along an oblique path. The intersection of equal-phase fronts with the guide axis advances faster than <i>c</i> because it is a geometric sweep, giving axial phase speed <i>c/cosθ</i>. Energy advances only by the axial projection of its velocity, <i>ccosθ</i>. As frequency approaches cutoff, the wave vector becomes almost transverse, so axial energy progress vanishes and axial phase speed diverges.</p>",
+    "body": "<p>Let <span class=\"fl-inline\">\\theta</span> be the angle of a constituent plane wave to the guide axis. Its wave vector has axial component <span class=\"fl-inline\">\\beta=k\\cos\\theta</span> and transverse component <span class=\"fl-inline\">k_c=k\\sin\\theta</span>. Reflection reverses the transverse component and preserves the axial component. Two opposite transverse directions can therefore form a standing pattern across the guide while both advance along it.</p><p>For a fixed axis position in the cross section a phase crest obeys <span class=\"fl-inline\">\\beta z-\\omega t=\\text{constant}</span>. Its axial speed is <span class=\"fl-inline\">\\omega/\\beta=c/\\cos\\theta</span>. Now compare a ray segment between reflections from walls separated by <span class=\"fl-inline\">a</span>.</p><span class=\"fl-display\">\\Delta z=a\\cot\\theta,\\qquad \\Delta t=\\frac{a}{c\\sin\\theta}</span><span class=\"fl-display\">\\frac{\\Delta z}{\\Delta t}=c\\cos\\theta=v_g</span><p>This is the axial speed of energy transport in the ideal guide. As cutoff is approached the ray becomes almost transverse. A crest can sweep far along the axis in little time while the energy advances very little.</p>",
     "heading": "Derivation"
    },
    {
@@ -442,6 +448,12 @@ Feynman.add('2-24', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The transverse wave number is fixed. Since <span class=\"fl-inline\">\\sin\\theta=k_c/k</span>, the angle tends to <span class=\"fl-inline\">90^\\circ</span>. The axial advance <span class=\"fl-inline\">a/\\tan\\theta</span> tends to zero, while the path length approaches <span class=\"fl-inline\">a</span> and the time approaches <span class=\"fl-inline\">a/c</span>. The field can still oscillate across the guide even as the net axial group velocity vanishes.</p>"
+   },
+   {
+    "heading": "Self-check · Convert a measured delay to a crossing count",
+    "kind": "check",
+    "body": "<p>A narrow pulse in a vacuum guide takes <span class=\"fl-inline\">2.0\\,\\mathrm{ns}</span> to advance <span class=\"fl-inline\">0.36\\,\\mathrm m</span>. Treat its mode as rays reflecting across a width of <span class=\"fl-inline\">30\\,\\mathrm{mm}</span>. What is the angle to the axis, and how many full wall spacings does one ray traverse in that time? Use <span class=\"fl-inline\">c=3.0\\times10^8\\,\\mathrm{m/s}</span>.</p>",
+    "answer": "<p>The axial speed is <span class=\"fl-inline\">0.60c</span>, so <span class=\"fl-inline\">\\cos\\theta=0.60</span> and <span class=\"fl-inline\">\\theta\\simeq53.1^\\circ</span>. The total path length is <span class=\"fl-inline\">c\\Delta t=0.60\\,\\mathrm m</span>. Its transverse travel, with successive crossings counted positively, is</p><span class=\"fl-display\">c\\Delta t\\sin\\theta=(0.60)(0.80)\\,\\mathrm m=0.48\\,\\mathrm m.</span><p>That is <span class=\"fl-inline\">0.48/0.030=16</span> wall spacings. Unfolding the reflections gives the same result from <span class=\"fl-inline\">\\sqrt{(0.60)^2-(0.36)^2}\\,\\mathrm m</span>.</p>"
    }
   ]
  },
