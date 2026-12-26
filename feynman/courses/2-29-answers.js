@@ -2,42 +2,82 @@ Feynman.add('2-29', 'answers', {
  "MCQ-01": {
   "answer": "D",
   "page": 3,
-  "why": "<p>Magnetic force <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> is perpendicular to velocity. The instantaneous power <span class=\"fl-inline\">\\mathbf F\\cdot\\mathbf v</span> vanishes. A moving charge with a transverse velocity component therefore turns while retaining its speed, energy and momentum magnitude.</p>"
+  "why": "<p>Magnetic force <span class=\"fl-inline\">q\\mathbf v\\times\\mathbf B</span> is perpendicular to velocity. The instantaneous power <span class=\"fl-inline\">\\mathbf F\\cdot\\mathbf v</span> vanishes. A moving charge with a transverse velocity component therefore turns while retaining its speed, energy and momentum magnitude.</p>",
+  "other": {
+   "A": "<p>The magnetic force is perpendicular to the velocity. Its scalar product with velocity, and therefore its power, is zero.</p>",
+   "B": "<p>A magnetic deflection changes the direction of motion without altering the particle's invariant mass.</p>",
+   "C": "<p>Charge sets the magnitude and sign of the force. The Lorentz equation leaves that charge unchanged.</p>"
+  }
  },
  "MCQ-02": {
   "answer": "B",
   "page": 3,
-  "why": "<p>The transverse momentum turns without changing its magnitude. It rotates at angular rate <span class=\"fl-inline\">v_\\perp/R</span>, so <span class=\"fl-inline\">p_\\perp v_\\perp/R=|q|v_\\perp B</span>. The parallel component contributes no magnetic force. Canceling <span class=\"fl-inline\">v_\\perp</span> gives the stated radius.</p>"
+  "why": "<p>The transverse momentum turns without changing its magnitude. It rotates at angular rate <span class=\"fl-inline\">v_\\perp/R</span>, so <span class=\"fl-inline\">p_\\perp v_\\perp/R=|q|v_\\perp B</span>. The parallel component contributes no magnetic force. Canceling <span class=\"fl-inline\">v_\\perp</span> gives the stated radius.</p>",
+  "other": {
+   "A": "<p>This is the curvature <span class=\"fl-inline\">1/R</span>. Larger transverse momentum makes the trajectory bend less at fixed field.</p>",
+   "C": "<p>A stronger field bends the track more sharply, so the field strength belongs in the denominator of the radius.</p>",
+   "D": "<p>The transverse momentum already incorporates the mass dependence. This formula also predicts a shrinking orbit as momentum grows.</p>"
+  }
  },
  "MCQ-03": {
   "answer": "B",
   "page": 4,
-  "why": "<p>The magnetic force has no component along the field, so <span class=\"fl-inline\">v_\\parallel</span> stays constant. In the perpendicular plane it bends the path into a circle. The combination is a helix with pitch <span class=\"fl-inline\">v_\\parallel T</span> per cyclotron period <span class=\"fl-inline\">T</span>.</p>"
+  "why": "<p>The magnetic force has no component along the field, so <span class=\"fl-inline\">v_\\parallel</span> stays constant. In the perpendicular plane it bends the path into a circle. The combination is a helix with pitch <span class=\"fl-inline\">v_\\parallel T</span> per cyclotron period <span class=\"fl-inline\">T</span>.</p>",
+  "other": {
+   "A": "<p>Parabolic motion would follow from a fixed acceleration vector. Here the transverse force turns with the particle.</p>",
+   "C": "<p>The parallel component moves uniformly, but the transverse component gives a nonzero magnetic force.</p>",
+   "D": "<p>A changing transverse speed would require an exchange of energy or momentum with another degree of freedom. The ideal uniform field keeps both speed components constant in magnitude.</p>"
+  }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 4,
-  "why": "<p>At the same velocity and magnetic field, changing <span class=\"fl-inline\">q</span> to <span class=\"fl-inline\">-q</span> reverses the Lorentz force. Its magnitude is unchanged. Thus the particle bends to the other side, and for the same momentum magnitude the radius stays fixed.</p>"
+  "why": "<p>At the same velocity and magnetic field, changing <span class=\"fl-inline\">q</span> to <span class=\"fl-inline\">-q</span> reverses the Lorentz force. Its magnitude is unchanged. Thus the particle bends to the other side, and for the same momentum magnitude the radius stays fixed.</p>",
+  "other": {
+   "A": "<p>The radius depends on <span class=\"fl-inline\">|q|</span>, which is fixed when only the sign changes.</p>",
+   "B": "<p>Either sign gives zero instantaneous magnetic power. The force reverses without changing the kinetic energy.</p>",
+   "C": "<p>The cross product of velocity and field is still nonzero. Replacing <span class=\"fl-inline\">q</span> by <span class=\"fl-inline\">-q</span> negates the force.</p>"
+  }
  },
  "MCQ-05": {
   "answer": "C",
   "page": 5,
-  "why": "<p>After a half-turn, the entrance point and exit point are opposite ends of a diameter. The displacement along that diameter is <span class=\"fl-inline\">2R</span>. The distance traveled along the arc is <span class=\"fl-inline\">\\pi R</span>, a different quantity.</p>"
+  "why": "<p>After a half-turn, the entrance point and exit point are opposite ends of a diameter. The displacement along that diameter is <span class=\"fl-inline\">2R</span>. The distance traveled along the arc is <span class=\"fl-inline\">\\pi R</span>, a different quantity.</p>",
+  "other": {
+   "A": "<p>The radius connects the center to one endpoint. The endpoints themselves span the entire diameter.</p>",
+   "B": "<p>A circumference is the distance around a complete turn. The detector instead records the straight separation of the endpoints.</p>",
+   "D": "<p>A larger momentum gives a larger radius, so the exit point moves farther along the detector.</p>"
+  }
  },
  "MCQ-06": {
   "answer": "A",
   "page": 5,
-  "why": "<p>At fixed <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">|q|</span>, momentum is proportional to the detector coordinate, <span class=\"fl-inline\">p=|q|Bx/2</span>. The same factor multiplies an uncertainty in <span class=\"fl-inline\">x</span>. Dividing <span class=\"fl-inline\">\\Delta p</span> by <span class=\"fl-inline\">p</span> leaves <span class=\"fl-inline\">\\Delta x/x</span>.</p>"
+  "why": "<p>At fixed <span class=\"fl-inline\">B</span> and <span class=\"fl-inline\">|q|</span>, momentum is proportional to the detector coordinate, <span class=\"fl-inline\">p=|q|Bx/2</span>. The same factor multiplies an uncertainty in <span class=\"fl-inline\">x</span>. Dividing <span class=\"fl-inline\">\\Delta p</span> by <span class=\"fl-inline\">p</span> leaves <span class=\"fl-inline\">\\Delta x/x</span>.</p>",
+  "other": {
+   "B": "<p>The reciprocal <span class=\"fl-inline\">x/\\Delta x</span> is the resolving power <span class=\"fl-inline\">p/\\Delta p</span>. The question asks for the fractional uncertainty.</p>",
+   "C": "<p>A detector with finite position resolution leaves a corresponding spread in the inferred momentum.</p>",
+   "D": "<p>Position enters linearly in <span class=\"fl-inline\">p=|q|Bx/2</span>. Its first derivative is nonzero, so no squaring is required.</p>"
+  }
  },
  "MCQ-07": {
   "answer": "D",
   "page": 6,
-  "why": "<p>A ray entering at a small angle <span class=\"fl-inline\">\\alpha</span> relative to the nominal direction returns to the detector line at <span class=\"fl-inline\">x=2R\\cos\\alpha</span>. Since <span class=\"fl-inline\">\\cos\\alpha\\simeq1-\\alpha^2/2</span>, the spread in position starts at second order in <span class=\"fl-inline\">\\alpha</span>. This is first-order direction focusing.</p>"
+  "why": "<p>A ray entering at a small angle <span class=\"fl-inline\">\\alpha</span> relative to the nominal direction returns to the detector line at <span class=\"fl-inline\">x=2R\\cos\\alpha</span>. Since <span class=\"fl-inline\">\\cos\\alpha\\simeq1-\\alpha^2/2</span>, the spread in position starts at second order in <span class=\"fl-inline\">\\alpha</span>. This is first-order direction focusing.</p>",
+  "other": {
+   "A": "<p>Different momenta still give different radii. That separation is the purpose of the spectrometer.</p>",
+   "B": "<p>Changing the charge sign sends the particle toward the opposite side. Focusing does not bring those two trajectories onto the same image.</p>",
+   "C": "<p>Magnetic deflection conserves each particle's energy. The focusing arises from the geometry of the return to the detector.</p>"
+  }
  },
  "MCQ-08": {
   "answer": "D",
   "page": 6,
-  "why": "<p>In an axisymmetric charge-free region <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span>. A changing axial field means a small coaxial cylinder has unequal fluxes through its ends. Flux through its curved side must compensate, producing a radial component.</p>"
+  "why": "<p>In an axisymmetric charge-free region <span class=\"fl-inline\">\\nabla\\cdot\\mathbf E=0</span>. A changing axial field means a small coaxial cylinder has unequal fluxes through its ends. Flux through its curved side must compensate, producing a radial component.</p>",
+  "other": {
+   "A": "<p>A uniform axial field supplies equal and opposite fluxes through the end caps of a small cylinder. It requires no compensating radial flux.</p>",
+   "B": "<p>The voltage reference can shift by a constant without changing any component of the electric field.</p>",
+   "C": "<p>A particle's mass affects its acceleration in a given field. It cannot set the lens field in the test-particle limit.</p>"
+  }
  },
  "MCQ-09": {
   "answer": "B",

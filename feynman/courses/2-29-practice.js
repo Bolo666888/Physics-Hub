@@ -3,31 +3,31 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-01",
    "page": 4,
-   "prompt": "<p>A charged particle moves obliquely to a uniform magnetic field with no other force. What does that field change?</p>",
+   "prompt": "<p>A particle with nonzero charge and both parallel and transverse velocity components moves in a uniform magnetic field. With only the magnetic Lorentz force acting, what changes?</p>",
    "choices": [
     "Kinetic energy continuously.",
     "Rest mass.",
     "Charge magnitude.",
-    "The direction of momentum, not its magnitude."
+    "The direction of momentum while its magnitude stays fixed."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 4,
-   "prompt": "<p>What is the radius of perpendicular motion in uniform <i>B</i>?</p>",
+   "prompt": "<p>A charged particle has transverse momentum magnitude <span class=\"fl-inline\">p_\\perp&gt;0</span> in a uniform magnetic field of magnitude <span class=\"fl-inline\">B&gt;0</span>. What is the radius of its projection on a plane perpendicular to the field?</p>",
    "choices": [
-    "<i>R=|q|B/p<sub>⊥</sub></i>.",
-    "<i>R=p<sub>⊥</sub> /(|q|B)</i>.",
-    "<i>R=p<sub>⊥</sub> |q|B</i>.",
-    "<i>R=m/(|q|Bp<sub>⊥</sub> )</i>."
+    "<span class=\"fl-inline\">R=|q|B/p_\\perp</span>",
+    "<span class=\"fl-inline\">R=p_\\perp/(|q|B)</span>",
+    "<span class=\"fl-inline\">R=p_\\perp|q|B</span>",
+    "<span class=\"fl-inline\">R=m/(|q|Bp_\\perp)</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 4,
-   "prompt": "<p>What path results from nonzero velocity both parallel and perpendicular to uniform <i>B</i>?</p>",
+   "prompt": "<p>A charged particle has nonzero velocity components both parallel and perpendicular to a uniform magnetic field. What path follows from the magnetic Lorentz force alone?</p>",
    "choices": [
     "A parabola.",
     "A cylindrical helix.",
@@ -39,9 +39,9 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-04",
    "page": 4,
-   "prompt": "<p>How does charge sign affect uniform-field circular motion?</p>",
+   "prompt": "<p>A particle moves perpendicularly to a uniform magnetic field. How does reversing the sign of its charge at unchanged mass and initial velocity affect the trajectory?</p>",
    "choices": [
-    "It changes radius magnitude for equal <i>|q|</i>.",
+    "It changes the magnitude of the radius.",
     "It changes kinetic energy.",
     "It eliminates the force.",
     "It reverses the sense of curvature."
@@ -63,22 +63,22 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-06",
    "page": 5,
-   "prompt": "<p>What first-order relation links spatial and momentum resolution in the ideal semicircle analyzer?</p>",
+   "prompt": "<p>A semicircular magnetic analyzer measures the diameter <span class=\"fl-inline\">x</span> with uncertainty <span class=\"fl-inline\">\\Delta x</span>. At fixed field and charge magnitude, what fractional momentum uncertainty follows?</p>",
    "choices": [
-    "<i>Δ p/p≈Δ x/x</i>.",
-    "<i>Δ p/p≈ x/Δ x</i>.",
-    "<i>Δ p=0</i> always.",
-    "<i>Δ p/p≈(Δ x/x)<sup>2</sup></i>."
+    "<span class=\"fl-inline\">\\Delta p/p\\simeq\\Delta x/x</span>",
+    "<span class=\"fl-inline\">\\Delta p/p\\simeq x/\\Delta x</span>",
+    "<span class=\"fl-inline\">\\Delta p=0</span>",
+    "<span class=\"fl-inline\">\\Delta p/p\\simeq(\\Delta x/x)^2</span>"
    ],
    "section": "2"
   },
   {
    "id": "MCQ-07",
    "page": 5,
-   "prompt": "<p>What does <i>180<sup>°</sup></i> direction focusing accomplish?</p>",
+   "prompt": "<p>What does first-order direction focusing mean in a <span class=\"fl-inline\">180^\\circ</span> magnetic analyzer for particles of one charge?</p>",
    "choices": [
     "All momenta meet together.",
-    "Opposite charges become neutral.",
+    "Reversing the charge preserves the image position.",
     "Magnetic work equalizes energies.",
     "Equal-momentum rays with nearby entrance angles meet near one image point."
    ],
@@ -87,12 +87,12 @@ Feynman.add('2-29', 'practice', {
   {
    "id": "MCQ-08",
    "page": 5,
-   "prompt": "<p>Near an electrostatic-lens axis, what produces radial field?</p>",
+   "prompt": "<p>In an axisymmetric, charge-free electrostatic lens, what gives the leading radial field just off the axis?</p>",
    "choices": [
     "A uniform axial field alone.",
-    "Magnetic monopoles.",
-    "Particle rest mass.",
-    "Spatial variation of the axial field."
+    "The chosen zero of potential.",
+    "The mass of the test particle.",
+    "The axial derivative of the on-axis electric field."
    ],
    "section": "3"
   },
