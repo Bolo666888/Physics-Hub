@@ -25,10 +25,10 @@ Feynman.add('1-05', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>A ball's displacement at <i>1 s</i> is <i>0.20 m</i>. If <i>D∝ t<sup>2</sup></i>, what are its displacements at <i>2 s</i> and <i>3 s</i>?</p>",
+    "body": "<p>A ball's displacement after <span class=\"fl-inline\">1\\,\\mathrm s</span> is <span class=\"fl-inline\">0.20\\,\\mathrm m</span>. If <span class=\"fl-inline\">D\\propto t^2</span>, find its displacements at <span class=\"fl-inline\">2</span> and <span class=\"fl-inline\">3\\,\\mathrm s</span>. How far does it travel during the third second alone?</p>",
     "heading": "Concept check 1",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> <i>0.80 m</i> and <i>1.80 m</i>, because the time factors are squared.</p><p><b>Misconception - measuring only one variable is enough.</b> A ruler without a clock cannot reveal a law of motion, and a clock without positions cannot either. Motion joins spatial and temporal observations.</p>"
+    "answer": "<p>The displacement law is <span class=\"fl-inline\">D(t)=(0.20\\,\\mathrm{m/s^2})t^2</span>. Squaring the time factors gives</p><span class=\"fl-display\">D(2\\,\\mathrm s)=0.80\\,\\mathrm m,\\qquad D(3\\,\\mathrm s)=1.80\\,\\mathrm m.</span><p>The motion is in one direction, so the distance during the third second is <span class=\"fl-inline\">1.80-0.80=1.00\\,\\mathrm m</span>. Measuring both time and position lets us distinguish cumulative displacement from the distance in a single interval.</p>"
    }
   ]
  },
@@ -171,10 +171,10 @@ Feynman.add('1-05', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>Two samples contain the same fraction of parent isotope, but one isotope's half-life is ten times larger. Which sample's inferred age is larger under otherwise identical assumptions?</p>",
+    "body": "<p>Two closed samples retain the same fraction of their initial parent isotope. Sample B's isotope has ten times the half-life of sample A's. Which inferred age is larger? Check your answer for a remaining fraction of <span class=\"fl-inline\">1/8</span>.</p>",
     "heading": "Concept check 4",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> The sample dated with the longer-lived isotope. The same number of half-lives represents ten times as much elapsed time.</p><p><b>Misconception - a radiometric age is obtained from the half-life alone.</b> One also needs measured isotope ratios, an initial-condition model or isotope-system method, evidence about system closure, and uncertainty analysis.</p>"
+    "answer": "<p>Write the remaining fraction as <span class=\"fl-inline\">f=2^{-t/T}</span> with half-life <span class=\"fl-inline\">T</span>. Solving for time gives</p><span class=\"fl-display\">t=T\\log_2(1/f).</span><p>For <span class=\"fl-inline\">f=1/8</span> both ages are three half-lives. Since <span class=\"fl-inline\">T_B=10T_A</span>, sample B is ten times as old. This comparison assumes a known initial fraction and no gain or loss of parent atoms other than decay. Real dating also needs an uncertainty estimate.</p>"
    },
    {
     "kind": "check",
@@ -360,6 +360,12 @@ Feynman.add('1-05', 'lessons', [
     "heading": "Concept check 7",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. Quantum uncertainty constrains state spreads and becomes important at appropriate scales. Macroscopic length standards can be realized with extraordinarily small relative uncertainty while remaining consistent with quantum mechanics.</p><p><b>Misconception - cross section is always the literal geometric area of a solid nucleus.</b> It is an experimentally defined effective interaction area and may depend on projectile, energy, and reaction channel.</p>"
+   },
+   {
+    "heading": "Self-check · Effective area and beam energy",
+    "kind": "check",
+    "body": "<p>A thin target gives an interaction probability of <span class=\"fl-inline\">0.002</span> for one beam energy. The cross section at another energy is three times larger. In the dilute limit what happens to the fraction interacting? Did the target particles necessarily change size?</p>",
+    "answer": "<p>The interaction probability is approximately the number of target particles per unit area times the cross section, <span class=\"fl-inline\">p\\simeq n_A\\sigma</span>. Therefore</p><span class=\"fl-display\">p_2\\simeq3p_1=0.006=0.6\\%.</span><p>The cross section measures the effectiveness of an interaction at that energy. An energy-dependent interaction can change the probability with no change in geometric size.</p>"
    }
   ]
  },

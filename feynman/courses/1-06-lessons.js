@@ -231,10 +231,10 @@ Feynman.add('1-06', 'lessons', [
     "kind": "example"
    },
    {
-    "body": "<p>After ten heads in a row from independent fair tosses, is tails \"due\" on the next toss?</p>",
+    "body": "<p>After ten heads in a row from independent fair tosses, is tails “due” on the next toss? Compare the probability of the entire sequence ending in tails with the conditional probability of tails given the streak.</p>",
     "heading": "Concept check 3",
     "kind": "check",
-    "answer": "<p><b>Answer:</b> No. Conditional on the model of independent fair tosses, the next-toss probability remains <i>1/2</i>. The completed streak is improbable as a specified sequence, but it does not exert a compensating force.</p>"
+    "answer": "<p>Before any toss, the probability of the specified eleven-toss sequence is <span class=\"fl-inline\">2^{-11}</span>. The ten-head prefix has probability <span class=\"fl-inline\">2^{-10}</span>. Once that prefix has occurred, divide the joint probability by the probability of the prefix.</p><span class=\"fl-display\">P(T_{11}\\mid H_1\\cdots H_{10})=\\frac{2^{-11}}{2^{-10}}=\\frac12.</span><p>The streak is rare, but independence gives the next toss no memory of it.</p>"
    }
   ]
  },
