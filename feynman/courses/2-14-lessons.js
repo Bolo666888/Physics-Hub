@@ -44,7 +44,7 @@ Feynman.add('2-14', 'lessons', [
     "answer": "<p><b>Answer.</b> No. Let <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\psi</span> with <span class=\"fl-inline\">\\psi</span> smooth. Taking the curl gives</p><span class=\"fl-display\">\\mathbf B'=\\nabla\\times\\mathbf A+\\nabla\\times\\nabla\\psi</span><span class=\"fl-display\">=\\mathbf B.</span><p>The added term vanishes because the mixed partial derivatives cancel in pairs. Thus different vector potentials can describe the same magnetic field.</p>"
    },
    {
-    "heading": "Worked example - Removing divergence in two steps",
+    "heading": "Worked example 2A - Removing divergence in two steps",
     "kind": "example",
     "body": "<p>A proposed potential is <span class=\"fl-inline\">\\mathbf A=(gx,B_0x,0)</span> with constants <span class=\"fl-inline\">g</span> and <span class=\"fl-inline\">B_0</span>. Put it into the divergence-free gauge. Can a second transformation make it symmetric while keeping that gauge?</p><p><b>Solution.</b> The curl is <span class=\"fl-inline\">B_0\\hat{\\mathbf z}</span> and the divergence is <span class=\"fl-inline\">g</span>. Choose <span class=\"fl-inline\">\\psi_1=-gx^2/2</span>. Its Laplacian is <span class=\"fl-inline\">-g</span>, and its gradient removes the first component.</p><span class=\"fl-display\">\\mathbf A_1=\\mathbf A+\\nabla\\psi_1=(0,B_0x,0).</span><p>Now use <span class=\"fl-inline\">\\psi_2=-B_0xy/2</span>. This scalar has zero Laplacian. The added gradient shares the two components symmetrically.</p><span class=\"fl-display\">\\mathbf A_2=\\mathbf A_1+\\nabla\\psi_2=\\frac{B_0}{2}(-y,x,0).</span><p>Both <span class=\"fl-inline\">\\mathbf A_1</span> and <span class=\"fl-inline\">\\mathbf A_2</span> have zero divergence and the prescribed curl. This construction is local, with no decay condition at infinity.</p>"
    },
@@ -92,7 +92,7 @@ Feynman.add('2-14', 'lessons', [
     "answer": "<p>The integral is linear in current density, so the two contributions cancel in the source-integral gauge with the usual decay condition. Adding a smooth gradient <span class=\"fl-inline\">\\nabla\\chi</span> can give a nonzero potential in another gauge. Its curl is still zero, so both descriptions agree on the vanishing magnetic field.</p>"
    },
    {
-    "heading": "Worked example - A current spread through a slab",
+    "heading": "Worked example 3A - A current spread through a slab",
     "kind": "example",
     "body": "<p><b>Problem.</b> An infinite slab <span class=\"fl-inline\">|x|&lt;a</span> carries uniform current density <span class=\"fl-inline\">j_0\\hat{\\mathbf z}</span>. Set <span class=\"fl-inline\">\\mathbf A=A_z(x)\\hat{\\mathbf z}</span> with <span class=\"fl-inline\">A_z(0)=0</span>. Find the field inside and outside, taking the symmetric solution with no imposed background field.</p><p><b>Solution.</b> The divergence vanishes. Inside, <span class=\"fl-inline\">A_z''=-\\mu_0j_0</span>. Symmetry sets <span class=\"fl-inline\">A_z'(0)=0</span>. Integrating twice and taking the curl gives</p><span class=\"fl-display\">A_z=-\\tfrac12\\mu_0j_0x^2,\\qquad B_y=-A_z'=\\mu_0j_0x.</span><p>Outside, <span class=\"fl-inline\">A_z''=0</span>, so <span class=\"fl-inline\">B_y</span> is constant on each side. With no singular sheet current at either face, match <span class=\"fl-inline\">B_y</span> continuously at <span class=\"fl-inline\">x=\\pm a</span>.</p><span class=\"fl-display\">B_y(x)=\\mu_0j_0a\\,\\operatorname{sgn}(x),\\qquad |x|&gt;a.</span><p>The sign reverses across the midplane. The infinite slab has a nonzero field arbitrarily far away. That is why we fixed the potential at the center instead of imposing decay at infinity.</p>"
    },
@@ -141,7 +141,7 @@ Feynman.add('2-14', 'lessons', [
     "answer": "<p>Replacing <span class=\"fl-inline\">r_0</span> by <span class=\"fl-inline\">r_1</span> shifts the exterior <span class=\"fl-inline\">A_z</span> by <span class=\"fl-inline\">(\\mu_0I/2\\pi)\\ln(r_1/r_0)</span>. Matching at the surface adds the same constant to the interior potential. The curl differentiates that constant to zero in both regions.</p>"
    },
    {
-    "heading": "Worked example - Magnetic energy inside a solid wire",
+    "heading": "Worked example 5A - Magnetic energy inside a solid wire",
     "kind": "example",
     "body": "<p>A long nonmagnetic wire of radius <span class=\"fl-inline\">a</span> carries a uniform direct current <span class=\"fl-inline\">I</span>. What magnetic energy is stored <b>inside the metal</b> per unit length? Does changing the radius at fixed current change this contribution?</p><p><b>Solution.</b> A shell between <span class=\"fl-inline\">r</span> and <span class=\"fl-inline\">r+dr</span> has volume <span class=\"fl-inline\">2\\pi r\\,dr</span> per unit length. Insert the interior field into the vacuum magnetic energy density, appropriate here for permeability <span class=\"fl-inline\">\\mu_0</span>.</p><span class=\"fl-display\">\\frac{U_{\\rm in}}{\\ell}=\\int_0^a\\frac{1}{2\\mu_0}\\left(\\frac{\\mu_0 I r}{2\\pi a^2}\\right)^2 2\\pi r\\,dr</span><span class=\"fl-display\">=\\frac{\\mu_0 I^2}{4\\pi a^4}\\int_0^a r^3\\,dr=\\frac{\\mu_0 I^2}{16\\pi}.</span><p>At fixed current the surface field scales as <span class=\"fl-inline\">1/a</span>. Squaring the field cancels the <span class=\"fl-inline\">a^2</span> scaling of the cross-sectional area. This independence applies to the internal contribution for the stated profile. The exterior field energy depends on the return geometry.</p>"
    },
@@ -194,7 +194,7 @@ Feynman.add('2-14', 'lessons', [
     "kind": "example"
    },
    {
-    "heading": "Worked example - Reversing the rotation of the charged shell",
+    "heading": "Worked example 7A - Reversing the rotation of the charged shell",
     "kind": "example",
     "body": "<p>Let a radial wire extend from the axis to the inner surface at <span class=\"fl-inline\">r=a</span>. In the ideal open-wire approximation, find the potential of the rim relative to the center due to the motional contribution. If both shell and wire reverse rotation, does the sign reverse?</p><p><b>Solution.</b> In steady rotation the balancing field in the wire is <span class=\"fl-inline\">E_r=-\\omega r B_z</span>. Integrate with the voltage sign <span class=\"fl-inline\">\\Delta V=V(a)-V(0)</span>.</p><span class=\"fl-display\">\\Delta V=-\\int_0^a E_r\\,dr=\\frac12\\omega B_za^2.</span><p>Here the shell itself supplies <span class=\"fl-inline\">B_z=\\mu_0\\sigma a\\omega</span>. Substitution gives</p><span class=\"fl-display\">\\Delta V=\\frac12\\mu_0\\sigma a^3\\omega^2.</span><p>Reversing rotation reverses both the wire velocity and the magnetic field. The two signs cancel, so the voltage retains its sign. Reversing the charge density alone changes the voltage sign. This calculation compares steady states and excludes the induced fields during the reversal.</p>"
    },
@@ -344,7 +344,7 @@ Feynman.add('2-14', 'lessons', [
     "answer": "<p><b>Answer.</b> The displacement is <span class=\"fl-inline\">\\mathbf R=\\mathbf r-\\mathbf r'</span>, from the source to the observer. With that choice the oriented product is <span class=\"fl-inline\">d\\boldsymbol\\ell'\\times\\hat{\\mathbf R}</span>. Reversing the displacement alone would reverse every contribution and the predicted magnetic field.</p>"
    },
    {
-    "heading": "Worked example - A square loop and the straight-wire limit",
+    "heading": "Worked example 14A - A square loop and the straight-wire limit",
     "kind": "example",
     "body": "<p>A square wire loop of side <span class=\"fl-inline\">2a</span> carries current <span class=\"fl-inline\">I</span> counterclockwise as seen from <span class=\"fl-inline\">+z</span>. Use the finite-segment result to calculate the field at its center. How large an error would result from treating each side as an infinite wire?</p><p><b>Solution.</b> For each side the perpendicular distance <span class=\"fl-inline\">s</span> and the half-length <span class=\"fl-inline\">L</span> both equal <span class=\"fl-inline\">a</span>. A single side therefore supplies <span class=\"fl-inline\">1/\\sqrt2</span> of the infinite-wire result. All four contributions point along <span class=\"fl-inline\">+z</span>.</p><span class=\"fl-display\">B_{\\rm square}=4\\frac{\\mu_0 I}{2\\pi a}\\frac1{\\sqrt2}=\\frac{\\sqrt2\\mu_0 I}{\\pi a}.</span><p>The infinite-wire approximation is larger by a factor <span class=\"fl-inline\">\\sqrt2</span>, an overestimate of about <span class=\"fl-inline\">41\\%</span>. Making the square bigger does not improve this ratio because the distance from each side grows with its length.</p>"
    },
