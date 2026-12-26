@@ -3,96 +3,96 @@ Feynman.add('2-14', 'practice', {
   {
    "id": "MCQ-01",
    "page": 6,
-   "prompt": "<p>Which operation on a magnetic vector potential <span class=\"fl-inline\">\\mathbf A</span> gives the magnetic field <span class=\"fl-inline\">\\mathbf B</span>?</p>",
+   "prompt": "<p>A smooth magnetic vector potential <span class=\"fl-inline\">\\mathbf A</span> is given throughout a region. Which operation yields the magnetic field there?</p>",
    "choices": [
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "The result is zero for every current and observation point.",
-    "<span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>.",
-    "<b><i>B</i></b> <i>=-</i> ∇ <i>A</i> for every current geometry."
+    "<span class=\"fl-inline\">\\mathbf B=-\\nabla\\cdot\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf B=-\\nabla^2\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf B=-\\partial_t\\mathbf A</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-02",
    "page": 6,
-   "prompt": "<p><span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Suppose <span class=\"fl-inline\">\\mathbf A</span> has continuous second derivatives and <span class=\"fl-inline\">\\mathbf B=\\nabla\\times\\mathbf A</span>. Which condition follows without a gauge choice or any assumption about the sources?</p>",
    "choices": [
-    "<b><i>B</i></b> <i>=-</i> ∇ <i>A</i> for every current geometry.",
-    "The conclusion requires electric charge to be destroyed.",
-    "The magnetic field must be independent of the current and geometry.",
-    "Magnetic divergence then vanishes identically."
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>",
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf B=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\nabla^2\\mathbf A=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=0</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-03",
    "page": 6,
-   "prompt": "<p>Which change to a smooth vector potential leaves its magnetic field unchanged?</p>",
+   "prompt": "<p>Which modification preserves <span class=\"fl-inline\">\\mathbf B</span> for every smooth <span class=\"fl-inline\">\\mathbf A</span> and every smooth single-valued scalar <span class=\"fl-inline\">\\psi</span>? Here <span class=\"fl-inline\">\\mathbf r</span> is the position vector.</p>",
    "choices": [
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "The result is zero for every current and observation point.",
-    "<span class=\"fl-inline\">\\mathbf A+\\nabla\\psi</span> gives the same magnetic field as <span class=\"fl-inline\">\\mathbf A</span>.",
-    "Every gauge transformation changes the magnetic force."
+    "<span class=\"fl-inline\">\\mathbf A\\mapsto2\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf A\\mapsto\\psi\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\mathbf A\\mapsto\\mathbf A+\\nabla\\psi</span>",
+    "<span class=\"fl-inline\">\\mathbf A\\mapsto\\mathbf A+\\psi\\mathbf r</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-04",
    "page": 6,
-   "prompt": "<p><span class=\"fl-inline\">\\mathbf A+\\nabla\\psi</span> gives the same magnetic field as <span class=\"fl-inline\">\\mathbf A</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>Let <span class=\"fl-inline\">\\mathbf A'=\\mathbf A+\\nabla\\psi</span> with <span class=\"fl-inline\">\\psi</span> smooth and single-valued. A path from <span class=\"fl-inline\">P</span> to <span class=\"fl-inline\">Q</span> has <span class=\"fl-inline\">\\psi(Q)-\\psi(P)=3\\,\\mu\\mathrm{Wb}</span>. How much does the line integral of the potential change on that path and on a closed loop?</p>",
    "choices": [
-    "The conclusion requires electric charge to be destroyed.",
-    "The result must be independent of current, distance, and source geometry.",
-    "Every gauge transformation changes the magnetic force.",
-    "Closed-loop circulation is unchanged for smooth single-valued <i>ψ</i>."
+    "Zero on the path and zero on a loop.",
+    "<span class=\"fl-inline\">-3\\,\\mu\\mathrm{Wb}</span> on the path and zero on a loop.",
+    "<span class=\"fl-inline\">+3\\,\\mu\\mathrm{Wb}</span> on the path and on every loop.",
+    "<span class=\"fl-inline\">+3\\,\\mu\\mathrm{Wb}</span> on the path and zero on a loop."
    ],
    "section": "1"
   },
   {
    "id": "MCQ-05",
    "page": 7,
-   "prompt": "<p>Which gauge choice simplifies the equation for the vector potential of steady currents?</p>",
+   "prompt": "<p>For a steady current distribution, which gauge condition removes the gradient of the divergence from the double curl of the vector potential?</p>",
    "choices": [
-    "It is a separately measurable law of nature.",
-    "A convenient steady-current choice is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>.",
-    "The vector potential must vanish throughout every region with zero divergence.",
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed."
+    "<span class=\"fl-inline\">\\nabla\\times\\mathbf A=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>",
+    "<span class=\"fl-inline\">\\nabla^2\\mathbf A=\\mathbf0</span>",
+    "<span class=\"fl-inline\">\\partial_t\\mathbf A=\\mathbf0</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-06",
    "page": 7,
-   "prompt": "<p>A convenient steady-current choice is <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>In a region where <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>, what does <span class=\"fl-inline\">\\nabla\\times(\\nabla\\times\\mathbf A)</span> reduce to?</p>",
    "choices": [
-    "The result must be independent of current, distance, and source geometry.",
-    "It is a separately measurable law of nature.",
-    "The conclusion requires electric charge to be destroyed.",
-    "It simplifies the double curl to a vector Laplacian."
+    "<span class=\"fl-inline\">\\mathbf0</span>",
+    "<span class=\"fl-inline\">+\\nabla^2\\mathbf A</span>",
+    "<span class=\"fl-inline\">\\nabla(\\nabla\\cdot\\mathbf A)</span>",
+    "<span class=\"fl-inline\">-\\nabla^2\\mathbf A</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-07",
    "page": 7,
-   "prompt": "<p>Which vector potential represents a uniform magnetic field <span class=\"fl-inline\">\\mathbf B_0</span>?</p>",
+   "prompt": "<p>Which potential has curl <span class=\"fl-inline\">B_0\\hat{\\mathbf z}</span> for a constant <span class=\"fl-inline\">B_0\\ne0</span>? The components are in Cartesian order.</p>",
    "choices": [
-    "No gauge, boundary, orientation, or steady-current assumption is ever needed.",
-    "Its curl vanishes everywhere.",
-    "The result is zero for every current and observation point.",
-    "<span class=\"fl-inline\">\\mathbf A=\\tfrac12\\mathbf B_0\\times\\mathbf r</span> represents a uniform field <span class=\"fl-inline\">\\mathbf B_0</span>."
+    "<span class=\"fl-inline\">\\frac{B_0}{2}(y,-x,0)</span>",
+    "<span class=\"fl-inline\">B_0(-y,x,0)</span>",
+    "<span class=\"fl-inline\">\\frac{B_0}{2}(x,y,0)</span>",
+    "<span class=\"fl-inline\">\\frac{B_0}{2}(-y,x,0)</span>"
    ],
    "section": "1"
   },
   {
    "id": "MCQ-08",
    "page": 7,
-   "prompt": "<p><span class=\"fl-inline\">\\mathbf A=\\tfrac12\\mathbf B_0\\times\\mathbf r</span> represents a uniform field <span class=\"fl-inline\">\\mathbf B_0</span>. Which conclusion or test follows from this statement?</p>",
+   "prompt": "<p>For the symmetric potential <span class=\"fl-inline\">\\mathbf A=\\tfrac12\\mathbf B_0\\times\\mathbf r</span> with <span class=\"fl-inline\">\\mathbf B_0=B_0\\hat{\\mathbf z}</span>, <span class=\"fl-inline\">B_0&gt;0</span>, what is <span class=\"fl-inline\">|\\mathbf A|</span> at <span class=\"fl-inline\">(3a,4a,12a)</span> for <span class=\"fl-inline\">a&gt;0</span>?</p>",
    "choices": [
-    "Its magnitude grows linearly with distance from the axis.",
-    "The conclusion requires electric charge to be destroyed.",
-    "Its curl vanishes everywhere.",
-    "The result must be independent of current, distance, and source geometry."
+    "<span class=\"fl-inline\">5B_0a/2</span>",
+    "<span class=\"fl-inline\">13B_0a/2</span>",
+    "<span class=\"fl-inline\">5B_0a</span>",
+    "<span class=\"fl-inline\">12B_0a/2</span>"
    ],
    "section": "1"
   },

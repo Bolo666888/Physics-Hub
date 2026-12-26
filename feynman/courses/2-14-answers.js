@@ -4,9 +4,9 @@ Feynman.add('2-14', 'answers', {
   "page": 4,
   "why": "<p>Magnetic flux density is the curl of the vector potential. Locally, each component of <span class=\"fl-inline\">\\mathbf B</span> measures the circulation of <span class=\"fl-inline\">\\mathbf A</span> per unit area in a plane with that normal. A spatially varying potential can therefore generate a magnetic field.</p>",
   "other": {
-   "A": "<p>A source and boundary conditions are needed to select a particular potential, with gauge freedom still available.</p>",
-   "B": "<p>A potential proportional to <span class=\"fl-inline\">\\hat{\\mathbf z}\\times\\mathbf r</span> has a nonzero uniform curl.</p>",
-   "D": "<p>The gradient of a vector contains a matrix of derivatives. The curl combines the antisymmetric derivatives into the required vector.</p>"
+   "A": "<p>Divergence gives a scalar. A component of the magnetic field instead measures circulation in the plane perpendicular to that component.</p>",
+   "B": "<p>In a common magnetostatic gauge the negative vector Laplacian is proportional to current density. It involves one derivative too many for the field.</p>",
+   "D": "<p>The time derivative contributes to the electric field. A time-independent vector potential can already have a nonzero magnetic field.</p>"
   }
  },
  "MCQ-02": {
@@ -14,9 +14,9 @@ Feynman.add('2-14', 'answers', {
   "page": 4,
   "why": "<p>Substitute into the divergence to get <span class=\"fl-inline\">\\nabla\\cdot\\mathbf B=\\nabla\\cdot(\\nabla\\times\\mathbf A)</span>. Each mixed second derivative appears twice with opposite signs. For a smooth potential these pairs cancel, giving zero everywhere.</p>",
   "other": {
-   "A": "<p>The gradient of a vector contains a matrix of derivatives. The curl combines the antisymmetric derivatives into the required vector.</p>",
-   "B": "<p>The divergence identity concerns magnetic flux and places no demand on destruction of electric charge.</p>",
-   "C": "<p>The divergence is zero for all smooth curls. The field itself still changes with its sources.</p>"
+   "A": "<p>This is a possible gauge choice. Taking a curl leaves freedom to change the divergence of the potential.</p>",
+   "B": "<p>A double curl can be nonzero. For example, a steady current density can give magnetic circulation.</p>",
+   "C": "<p>Even in the Coulomb gauge the magnetostatic Laplacian need not vanish inside a current distribution.</p>"
   }
  },
  "MCQ-03": {
@@ -24,19 +24,19 @@ Feynman.add('2-14', 'answers', {
   "page": 5,
   "why": "<p>Replace <span class=\"fl-inline\">\\mathbf A</span> by <span class=\"fl-inline\">\\mathbf A+\\nabla\\psi</span>. The additional curl vanishes because the second mixed derivatives of smooth <span class=\"fl-inline\">\\psi</span> commute. The magnetic field and the magnetic force on a test charge at given velocity stay the same.</p>",
   "other": {
-   "A": "<p>The allowed transformation must respect the regularity and boundary conditions of the chosen description.</p>",
-   "B": "<p>A gauge change can preserve a nonzero field and a nonzero circulation.</p>",
-   "D": "<p>The magnetic force depends on the curl of the potential, which this change preserves.</p>"
+   "A": "<p>The curl is linear. Doubling the potential doubles a nonzero magnetic field.</p>",
+   "B": "<p>The curl becomes <span class=\"fl-inline\">\\nabla\\psi\\times\\mathbf A+\\psi\\mathbf B</span>. Both terms can alter the result.</p>",
+   "D": "<p>The added curl is <span class=\"fl-inline\">\\nabla\\psi\\times\\mathbf r</span>, which is generally nonzero when the gradient has a tangential component.</p>"
   }
  },
  "MCQ-04": {
   "answer": "D",
   "page": 5,
-  "why": "<p>The added circulation is the line integral of a gradient. It equals the final value of <span class=\"fl-inline\">\\psi</span> minus its initial value. On a closed loop these coincide for a smooth single-valued function, so the circulation is unchanged.</p>",
+  "why": "<p>The change on any path is the integral of the added gradient. The fundamental theorem for line integrals gives</p><span class=\"fl-display\">\\int_P^Q(\\mathbf A'-\\mathbf A)\\cdot d\\boldsymbol\\ell</span><span class=\"fl-display\">=\\psi(Q)-\\psi(P)=3\\,\\mu\\mathrm{Wb}.</span><p>For a closed path the endpoint difference vanishes. Individual open segments can change while their sum around the loop stays fixed.</p>",
   "other": {
-   "A": "<p>Adding a gradient changes the mathematical description while leaving the physical current and charges intact.</p>",
-   "B": "<p>Gauge invariance leaves the circulation free to depend on the linked flux and hence the source current.</p>",
-   "C": "<p>The magnetic force depends on the curl of the potential, which this change preserves.</p>"
+   "A": "<p>Gauge invariance of the magnetic field does not force an open-path integral to stay fixed. Its change is the endpoint difference.</p>",
+   "B": "<p>For the specified plus-gradient change, subtract the initial value from the final one. The negative value belongs to the reversed path.</p>",
+   "C": "<p>A closed loop has coincident endpoints. A single-valued gauge function returns to the original value there.</p>"
   }
  },
  "MCQ-05": {
@@ -44,9 +44,9 @@ Feynman.add('2-14', 'answers', {
   "page": 6,
   "why": "<p>The freedom to add a gradient allows us to choose a vector potential with <span class=\"fl-inline\">\\nabla\\cdot\\mathbf A=0</span>. Starting from another potential, solve <span class=\"fl-inline\">\\nabla^2\\psi=-\\nabla\\cdot\\mathbf A</span> with suitable boundary conditions. This is the Coulomb gauge.</p>",
   "other": {
-   "A": "<p>Different gauges give the same magnetic field, so its measurement cannot independently fix this divergence.</p>",
-   "C": "<p>The Coulomb gauge sets only the divergence to zero. A potential identically zero throughout a region has zero curl there.</p>",
-   "D": "<p>The divergence condition is precisely the gauge choice that removes the first term.</p>"
+   "A": "<p>This would remove the magnetic field itself. A gauge choice cannot erase a physical nonzero field.</p>",
+   "C": "<p>A vanishing Laplacian would conflict with the Coulomb-gauge source equation wherever the current is nonzero.</p>",
+   "D": "<p>A static potential can still have spatially varying divergence. Removing its time dependence does not impose the needed spatial condition.</p>"
   }
  },
  "MCQ-06": {
@@ -54,9 +54,9 @@ Feynman.add('2-14', 'answers', {
   "page": 7,
   "why": "<p>The identity <span class=\"fl-inline\">\\nabla\\times(\\nabla\\times\\mathbf A)=\\nabla(\\nabla\\cdot\\mathbf A)-\\nabla^2\\mathbf A</span> has two terms. The first vanishes in this gauge. The steady curl law then reduces to <span class=\"fl-inline\">\\nabla^2\\mathbf A=-\\mu_0\\mathbf j</span>.</p>",
   "other": {
-   "A": "<p>The current density remains on the right of the simplified equation and determines the solution with boundary data.</p>",
-   "B": "<p>Different gauges give the same magnetic field, so its measurement cannot independently fix this divergence.</p>",
-   "C": "<p>This gauge imposes a condition on a potential and leaves every physical source unchanged.</p>"
+   "A": "<p>A zero divergence removes one term of the double curl. The vector Laplacian may still be nonzero.</p>",
+   "B": "<p>The identity subtracts the vector Laplacian from the gradient of the divergence. Setting the latter to zero leaves a minus sign.</p>",
+   "C": "<p>This is the term that vanishes in the stated gauge. It omits the remaining second derivatives.</p>"
   }
  },
  "MCQ-07": {
@@ -64,19 +64,19 @@ Feynman.add('2-14', 'answers', {
   "page": 7,
   "why": "<p>Align the uniform field with <span class=\"fl-inline\">z</span>. The potential <span class=\"fl-inline\">\\mathbf A=\\tfrac12\\mathbf B_0\\times\\mathbf r</span> then has <span class=\"fl-inline\">A_x=-B_0y/2</span> and <span class=\"fl-inline\">A_y=B_0x/2</span>. The difference <span class=\"fl-inline\">\\partial_x A_y-\\partial_y A_x</span> adds two halves of <span class=\"fl-inline\">B_0</span>, giving the required axial field.</p>",
   "other": {
-   "A": "<p>The origin and axis specify this particular symmetric choice of potential.</p>",
-   "B": "<p>The tangential potential varies with radius, and its curl equals the imposed uniform field.</p>",
-   "C": "<p>Only points on the chosen axis have zero potential in this gauge for nonzero field.</p>"
+   "A": "<p>Here <span class=\"fl-inline\">\\partial_x A_y=-B_0/2</span> and <span class=\"fl-inline\">\\partial_y A_x=B_0/2</span>. Their difference gives <span class=\"fl-inline\">-B_0</span>.</p>",
+   "B": "<p>Both derivatives contribute a full <span class=\"fl-inline\">B_0</span> to the axial curl. The result is twice the requested field.</p>",
+   "C": "<p>This radial potential is proportional to the gradient of <span class=\"fl-inline\">x^2+y^2</span>. Its curl vanishes.</p>"
   }
  },
  "MCQ-08": {
   "answer": "A",
   "page": 8,
-  "why": "<p>The cross product keeps only the displacement perpendicular to the field axis. At cylindrical distance <span class=\"fl-inline\">s</span> its magnitude is <span class=\"fl-inline\">B_0s</span>. The stated potential therefore has magnitude <span class=\"fl-inline\">B_0s/2</span>, zero on the axis and twice as large at twice the distance.</p>",
+  "why": "<p>Resolve the position into its transverse and longitudinal parts. The transverse distance from the <span class=\"fl-inline\">z</span> axis is <span class=\"fl-inline\">s=\\sqrt{(3a)^2+(4a)^2}=5a</span>. Hence</p><span class=\"fl-display\">|\\mathbf A|=\\frac{B_0s}{2}=\\frac52 B_0a.</span><p>Moving along the axis direction at fixed <span class=\"fl-inline\">x,y</span> changes neither this value nor the azimuthal direction in this gauge.</p>",
   "other": {
-   "B": "<p>A static uniform magnetic field can be represented without changing any source charge.</p>",
-   "C": "<p>The tangential potential varies with radius, and its curl equals the imposed uniform field.</p>",
-   "D": "<p>In the stated gauge the magnitude depends directly on the perpendicular distance from the axis.</p>"
+   "B": "<p>This uses the distance to the origin. The displacement parallel to the field contributes no cross product.</p>",
+   "C": "<p>The transverse distance is correct, but the symmetric potential includes a factor of one half.</p>",
+   "D": "<p>The <span class=\"fl-inline\">z</span> component is parallel to the field. It is the one part removed by the cross product.</p>"
   }
  },
  "MCQ-09": {
