@@ -240,7 +240,7 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>The magnetic force is <i>q</i> <b><i>v</i></b> <i>×</i> <b><i>B</i></b>. In the rotating description, the first-order Coriolis contribution can be written <i>2m</i> <b><i>v</i></b> <i>×</i> <b><i>ω</i></b>. Choosing <i>2m</i> <b><i>ω</i></b> <i>=-q</i> <b><i>B</i></b> cancels the two velocity-dependent forces. To first order, the remaining motion obeys the zero-field central-force equations in the rotating frame. Thus the field-added motion is a slow common rotation at the Larmor angular velocity. For an electron <i>q=-e</i>, its signed rotation is opposite that for a positive charge.</p>",
+    "body": "<p>Write the laboratory velocity as <span class=\"fl-inline\">\\mathbf v+\\boldsymbol\\Omega\\times\\mathbf r</span>, with <span class=\"fl-inline\">\\mathbf v</span> measured in the rotating frame. Take <span class=\"fl-inline\">\\boldsymbol\\Omega</span> constant and of first order in the uniform magnetic field. Combine the part of the magnetic force proportional to <span class=\"fl-inline\">\\mathbf v</span> with the Coriolis force.</p><span class=\"fl-display\">q\\mathbf v\\times\\mathbf B-2m\\boldsymbol\\Omega\\times\\mathbf v=\\mathbf v\\times(q\\mathbf B+2m\\boldsymbol\\Omega)</span><p>The coefficient vanishes for every velocity if <span class=\"fl-inline\">\\boldsymbol\\Omega=-q\\mathbf B/(2m)</span>. A central force has the same form in the rotating coordinates. The magnetic force on the frame velocity and the centrifugal force are both second order in <span class=\"fl-inline\">B</span>.</p><p>The motion in this frame thus obeys the zero-field equations through first order. The laboratory sees that motion plus a slow rotation. For an electron the rotation vector points along <span class=\"fl-inline\">\\mathbf B</span>, reversing the direction found for a positive charge.</p>",
     "heading": "Derivation"
    },
    {
@@ -274,6 +274,17 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The required angular velocity is <span class=\"fl-inline\">-q\\mathbf B/(2m)</span> for each particle. Opposite charge signs already demand opposite directions, and different masses alter the magnitudes. A single rigidly rotating frame works for a collection only under the appropriate common charge-to-mass condition.</p>"
+   },
+   {
+    "heading": "Worked Example · Find the term left over in the Larmor frame",
+    "kind": "example",
+    "body": "<p>A particle has a planar restoring force <span class=\"fl-inline\">-m\\omega_0^2\\mathbf r</span>, perpendicular to a steady magnetic field. What correction remains after canceling the velocity terms? Take <span class=\"fl-inline\">\\Omega=|\\boldsymbol\\Omega|</span>.</p><p><b>Solution.</b> Use <span class=\"fl-inline\">q\\mathbf B=-2m\\boldsymbol\\Omega</span> and <span class=\"fl-inline\">\\mathbf r\\cdot\\boldsymbol\\Omega=0</span>. The frame velocity contributes a magnetic force directed inward.</p><span class=\"fl-display\">q(\\boldsymbol\\Omega\\times\\mathbf r)\\times\\mathbf B=-2m\\Omega^2\\mathbf r</span><p>The centrifugal force adds <span class=\"fl-inline\">+m\\Omega^2\\mathbf r</span>. Their sum is an inward spring force, giving the rotating-frame frequency</p><span class=\"fl-display\">\\omega'=\\sqrt{\\omega_0^2+\\Omega^2}\\simeq\\omega_0+\\frac{\\Omega^2}{2\\omega_0}.</span><p>The neglected shift is quadratic. Including only the centrifugal force would predict the wrong sign.</p>"
+   },
+   {
+    "heading": "Self-check · Compare the two circular frequencies",
+    "kind": "check",
+    "body": "<p>For <span class=\"fl-inline\">\\omega_0=100\\,\\mathrm{rad/s}</span> and <span class=\"fl-inline\">\\Omega=10\\,\\mathrm{rad/s}</span>, what are the positive laboratory frequencies of the two circular motions? Compare their separation with their average shift.</p>",
+    "answer": "<p>Transforming back adds the frame rotation to one signed frequency and reduces the magnitude of the other.</p><span class=\"fl-display\">\\omega_\\pm=\\sqrt{10100}\\pm10\\simeq110.50,\\ 90.50\\,\\mathrm{rad/s}</span><p>Their difference is <span class=\"fl-inline\">20\\,\\mathrm{rad/s}</span>, linear in the field magnitude. The mean shifts upward by about <span class=\"fl-inline\">0.50\\,\\mathrm{rad/s}</span>. Their product is exactly <span class=\"fl-inline\">\\omega_0^2</span> in the planar harmonic model.</p>"
    }
   ]
  },
@@ -290,7 +301,7 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>At each position, shift the canonical momentum integration variable by <i>q</i> <b><i>A</i></b>. The Jacobian is one and the integration range remains all momentum space, so the partition function loses its magnetic-field dependence. Therefore equilibrium free energy and magnetization are field independent: the Bohr-van Leeuwen theorem. In an orbit-only argument, one may count induced bulk currents but omit compensating changes at boundaries or fail to let the system re-equilibrate. Magnetic force does no work, so the complete classical equilibrium distribution cannot favor one circulation direction.</p>",
+    "body": "<p>Hold all particle positions fixed in the classical canonical integral. The momentum part for particle <span class=\"fl-inline\">a</span> then contains an ordinary translation by the fixed vector <span class=\"fl-inline\">q_a\\mathbf A(\\mathbf r_a)</span>. Write <span class=\"fl-inline\">\\boldsymbol\\pi_a=\\mathbf p_a-q_a\\mathbf A(\\mathbf r_a)</span> and <span class=\"fl-inline\">\\beta=1/(k_BT)</span>.</p><span class=\"fl-display\">\\int_{\\mathbb R^3}e^{-\\beta\\boldsymbol\\pi_a^2/(2m_a)}\\,d^3p_a=\\left(\\frac{2\\pi m_a}{\\beta}\\right)^{3/2}</span><p>The translation has unit Jacobian and leaves the complete integration domain unchanged. Every momentum factor is independent of the field. If the remaining potential and container are field independent, then</p><span class=\"fl-display\">Z(B)=Z(0),\\qquad -\\frac{\\partial F}{\\partial B}=k_BT\\frac{\\partial\\ln Z}{\\partial B}=0.</span><p>This is the Bohr–van Leeuwen result for classical orbital motion in equilibrium. Counting only closed bulk trajectories can miss boundary contributions. The fact that magnetic force does no work on a moving charge is insufficient by itself to establish this equilibrium result.</p>",
     "heading": "Derivation"
    },
    {
@@ -324,6 +335,12 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>After the substitution, the integration limits become <span class=\"fl-inline\">-p_{\\max}-p_*</span> and <span class=\"fl-inline\">p_{\\max}-p_*</span>. They are generally asymmetric about the Gaussian peak. The translation argument depended on integrating over all momenta. A finite cutoff can create an artificial response, so check convergence as the range grows.</p>"
+   },
+   {
+    "heading": "Self-check · Does the velocity spread disappear too?",
+    "kind": "check",
+    "body": "<p>In one Cartesian direction the canonical momentum is centered on <span class=\"fl-inline\">qA_x</span>. Find the mean velocity and mean squared velocity at a fixed point. Do particles stop moving when the average current vanishes?</p>",
+    "answer": "<p>Set <span class=\"fl-inline\">\\pi_x=p_x-qA_x=mv_x</span>. The Gaussian weight in <span class=\"fl-inline\">\\pi_x</span> is even, so the mean velocity vanishes. Its width follows from the logarithmic derivative of the one-dimensional integral <span class=\"fl-inline\">Z_x\\propto\\beta^{-1/2}</span>.</p><span class=\"fl-display\">\\tfrac12m\\langle v_x^2\\rangle=-\\partial_\\beta\\ln Z_x=\\frac{1}{2\\beta}</span><p>Thus <span class=\"fl-inline\">\\langle v_x^2\\rangle=k_BT/m</span>. Both directions remain populated even though the mean current is zero.</p>"
    }
   ]
  },
@@ -390,7 +407,7 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Building the model"
    },
    {
-    "body": "<p>Choose the quantization axis along the field. Because <i>J<sub>z</sub>=m<sub>j</sub></i>ℏ, the moment component is <i>μ<sub>z</sub>=-gμ<sub>B</sub>m<sub>j</sub></i>. Substitution into <i>-μ<sub>z</sub>B</i> gives the stated energies. Adjacent <i>m<sub>j</sub></i> levels differ by <i>gμ<sub>B</sub>B</i>, creating <i>2j+1</i> equally spaced levels in the simple linear model. For positive <i>g</i> and <i>B</i>, negative <i>m<sub>j</sub></i> has lower energy because the electron magnetic moment then aligns more closely with the field.</p>",
+    "body": "<p>Use a fixed <span class=\"fl-inline\">z</span> axis along the initial field. On a state with <span class=\"fl-inline\">J_z=m_j\\hbar</span>, the moment component is <span class=\"fl-inline\">\\mu_z=-g\\mu_Bm_j</span>. In the linear Zeeman regime,</p><span class=\"fl-display\">U_{m_j}=-\\mu_zB_z=g\\mu_Bm_j B_z.</span><p>Increasing <span class=\"fl-inline\">m_j</span> by one raises the energy by <span class=\"fl-inline\">g\\mu_BB_z</span> when <span class=\"fl-inline\">gB_z&gt;0</span>. The lowest state then has <span class=\"fl-inline\">m_j=-j</span>, so its moment has positive projection along the field.</p><p>There are <span class=\"fl-inline\">2j+1</span> labels from <span class=\"fl-inline\">-j</span> to <span class=\"fl-inline\">+j</span>, hence <span class=\"fl-inline\">2j</span> adjacent intervals. The total span is <span class=\"fl-inline\">2j|g\\mu_B B_z|</span>. Opposite projections have opposite shifts, so the arithmetic mean of all the shifts vanishes.</p>",
     "heading": "Derivation"
    },
    {
@@ -424,6 +441,12 @@ Feynman.add('2-34', 'lessons', [
     "heading": "Self-check",
     "kind": "check",
     "answer": "<p>The shift <span class=\"fl-inline\">g\\mu_B m_j B_z</span> changes sign for each fixed label. The <span class=\"fl-inline\">m_j=+3/2</span> state becomes lowest and <span class=\"fl-inline\">m_j=-3/2</span> highest for the reversed field. The total span depends on the magnitude of the field and is unchanged.</p>"
+   },
+   {
+    "heading": "Self-check · Equal spacing and unequal populations",
+    "kind": "check",
+    "body": "<p>For <span class=\"fl-inline\">j=1</span> and <span class=\"fl-inline\">g\\mu_B B_z=k_BT\\ln2</span>, find the equilibrium population fractions and the mean magnetic moment. Does a zero arithmetic mean shift imply a zero thermal moment?</p>",
+    "answer": "<p>In order <span class=\"fl-inline\">m_j=-1,0,+1</span> the Boltzmann weights are <span class=\"fl-inline\">2,1,1/2</span>. Divide by <span class=\"fl-inline\">7/2</span> to obtain fractions <span class=\"fl-inline\">4/7,2/7,1/7</span>.</p><span class=\"fl-display\">\\langle\\mu_z\\rangle=-g\\mu_B\\left(-\\frac47+\\frac17\\right)=\\frac37g\\mu_B</span><p>Equal weighting would cancel the outer pair. In equilibrium the lower state is more populated, giving a positive moment.</p>"
    }
   ]
  },
