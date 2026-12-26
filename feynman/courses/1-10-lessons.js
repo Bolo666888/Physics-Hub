@@ -25,7 +25,7 @@ Feynman.add('1-10', 'lessons', [
     "major": true
    },
    {
-    "body": "<p>A <i>2.0 kg</i> book near Earth experiences weight</p><span class=\"fl-display\">F_{\\mathrm{Earth}\\to\\mathrm{book}}=mg=(2.0)(9.81)\\approx19.6\\ \\mathrm N</span><p>downward. The book exerts <i>19.6 N</i> upward on Earth. With Earth mass <i>M<sub>E</sub>≈5.97×10<sup>24</sup> kg</i>, its acceleration magnitude is</p><span class=\"fl-display\">a_E=\\frac{19.6}{5.97\\times10^{24}}\\approx3.28\\times10^{-24}\\ \\mathrm{m\\,s^{-2}}</span><p><b>Interpretation:</b> The reaction force is not missing; Earth's enormous mass makes its acceleration imperceptible.</p><p><b>Reasonableness check:</b> Both forces have newton units and exactly equal magnitudes, while acceleration scales inversely with mass.</p>",
+    "body": "<p>A <span class=\"fl-inline\">2.0\\,\\mathrm{kg}</span> book is freely falling close to Earth. How large is the acceleration of Earth due to the book’s gravity alone? Neglect all other bodies for this comparison.</p><p><b>Solution.</b> First find the magnitude of the downward gravitational force on the book.</p><span class=\"fl-display\">F_{\\mathrm{Earth}\\to\\mathrm{book}}=mg=(2.0)(9.81)\\approx19.6\\ \\mathrm N</span><p>By Newton’s third law the book exerts an equally large gravitational force on Earth toward the book. To find the acceleration of Earth’s center of mass from this interaction, divide by Earth’s mass, <span class=\"fl-inline\">M_E\\simeq5.97\\times10^{24}\\,\\mathrm{kg}</span>.</p><span class=\"fl-display\">a_E=\\frac{19.6}{5.97\\times10^{24}}\\approx3.28\\times10^{-24}\\ \\mathrm{m\\,s^{-2}}</span><p>The acceleration ratio is <span class=\"fl-inline\">a_E/g=m/M_E</span>. The two force magnitudes agree even though the accelerations differ enormously. If the book is supported, contact forces also enter the net force calculation.</p>",
     "heading": "Worked example 2 - Book and Earth",
     "kind": "example"
    },
@@ -54,6 +54,12 @@ Feynman.add('1-10', 'lessons', [
     "heading": "Concept check 1",
     "kind": "check",
     "answer": "<p><b>Answer:</b> No. Both act on the mug. Their partners act on the table and Earth, respectively. The two forces can balance, but balance is not what defines a third-law pair.</p>"
+   },
+   {
+    "heading": "Self-check · Do the skaters share kinetic energy equally?",
+    "kind": "check",
+    "body": "<p>The skaters have masses <span class=\"fl-inline\">50</span> and <span class=\"fl-inline\">75\\,\\mathrm{kg}</span> and leave the push with opposite momenta of magnitude <span class=\"fl-inline\">48\\,\\mathrm{kg\\,m/s}</span>. What fraction of their total translational kinetic energy belongs to the lighter skater? How can that energy increase while total momentum stays zero?</p>",
+    "answer": "<p>Express the energy in terms of momentum. The common numerator makes energy inversely proportional to mass.</p><span class=\"fl-display\">K_A=\\frac{48^2}{2(50)}\\,\\mathrm J=23.04\\,\\mathrm J,\\qquad K_B=\\frac{48^2}{2(75)}\\,\\mathrm J=15.36\\,\\mathrm J</span><p>The lighter skater carries <span class=\"fl-inline\">23.04/38.40=0.60</span> of the kinetic energy. Energy stored internally by the skaters supplies the increase. Opposite impulses cancel in the momentum sum, while both skaters gain kinetic energy.</p>"
    }
   ]
  },
@@ -200,6 +206,17 @@ Feynman.add('1-10', 'lessons', [
     "heading": "Concept check 3",
     "kind": "check",
     "answer": "<p><b>Answer:</b> With positive masses, the final velocity is a weighted average of the two initial velocities, so it lies between them. If extra internal energy drives an explosion rather than simple sticking, the objects need not share one final velocity and this conclusion does not apply.</p>"
+   },
+   {
+    "heading": "Worked Example · Remove a common velocity offset",
+    "kind": "example",
+    "body": "<p>Use the recoil measurements <span class=\"fl-inline\">+0.842</span> and <span class=\"fl-inline\">-0.834\\,\\mathrm{m/s}</span> for equal <span class=\"fl-inline\">0.2500\\,\\mathrm{kg}</span> carts. A stationary marker processed by the same tracking program appears to move at <span class=\"fl-inline\">+0.004\\,\\mathrm{m/s}</span>. Suppose the same additive offset affects all three readings. What are the corrected total momentum and the speed of separation?</p><p><b>Solution.</b> Subtract the marker reading from both signed velocities.</p><span class=\"fl-display\">v_1=0.842-0.004=0.838\\,\\mathrm{m/s}</span><span class=\"fl-display\">v_2=-0.834-0.004=-0.838\\,\\mathrm{m/s}</span><p>The corrected total momentum vanishes to the displayed precision. The original excess was <span class=\"fl-inline\">2m(0.004\\,\\mathrm{m/s})=0.0020\\,\\mathrm{kg\\,m/s}</span>. The separation speed is unchanged.</p><span class=\"fl-display\">v_1-v_2=0.838-(-0.838)=1.676\\,\\mathrm{m/s}</span><p>A common translation of the tracking frame affects the sum of velocities and cancels from their difference.</p>"
+   },
+   {
+    "heading": "Self-check · A single calibration used twice",
+    "kind": "check",
+    "body": "<p>Suppose each original cart velocity has independent standard uncertainty <span class=\"fl-inline\">0.004\\,\\mathrm{m/s}</span>, and the marker correction has independent standard uncertainty <span class=\"fl-inline\">0.003\\,\\mathrm{m/s}</span>. What is the standard uncertainty of the corrected momentum? Does the marker contribute to the uncertainty of separation speed?</p>",
+    "answer": "<p>Write the measured cart velocities as <span class=\"fl-inline\">u_1,u_2</span> and the marker velocity as <span class=\"fl-inline\">b</span>. The corrected momentum is <span class=\"fl-inline\">m(u_1+u_2-2b)</span>. The same marker enters twice, so multiply its uncertainty by two before squaring.</p><span class=\"fl-display\">\\sigma_P=0.2500\\sqrt{2(0.004)^2+4(0.003)^2}\\,\\mathrm{kg\\,m/s}</span><span class=\"fl-display\">\\simeq0.00206\\,\\mathrm{kg\\,m/s}</span><p>In <span class=\"fl-inline\">(u_1-b)-(u_2-b)</span> the correction cancels exactly. Only the two original velocity uncertainties contribute to this difference, giving <span class=\"fl-inline\">\\sqrt2(0.004)\\simeq0.00566\\,\\mathrm{m/s}</span>.</p>"
    }
   ]
  },
