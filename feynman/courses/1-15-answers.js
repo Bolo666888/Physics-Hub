@@ -302,17 +302,17 @@ Feynman.add('1-15', 'answers', {
  "MCQ-31": {
   "answer": "C",
   "page": 11,
-  "why": "<p>Setting <i>p=0</i> in the invariant relation gives <i>E<sub>0</sub>=mc<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> Rest energy is present even when kinetic energy and momentum vanish; it is not \"stored motion\" in a particular external frame.</p>",
+  "why": "<p>In a massive particle's rest frame, its spatial momentum is zero. Substitute that condition in the energy–momentum relation and take the positive root.</p><span class=\"fl-display\">E_0^2=m^2c^4+0,\\qquad E_0=mc^2.</span><p>This energy is already present before the particle gains kinetic energy. A different observer may assign more total energy while inferring the same rest energy.</p>",
   "other": {
    "A": "<p><i>mv</i> is classical momentum and vanishes at rest.</p>",
    "B": "<p><i>mvc</i> depends on speed and has energy units but is not rest energy.</p>",
-   "D": "<p><i>m/c<sup>2</sup></i> has the wrong dimensions.</p>"
+   "D": "<p>Dividing mass by a squared speed gives <span class=\"fl-inline\">\\mathrm{kg\\,s^2/m^2}</span>. Energy requires <span class=\"fl-inline\">\\mathrm{kg\\,m^2/s^2}</span>.</p>"
   }
  },
  "MCQ-32": {
   "answer": "D",
   "page": 11,
-  "why": "<p>Mass-energy equivalence gives <i>Δ m=Δ E/c<sup>2</sup></i>.</p><p><b>Diagnostic note.</b> The change is tiny for chemical energy because <i>c<sup>2</sup></i> is large, but tiny is not the same as exactly zero.</p>",
+  "why": "<p>Compare the battery before and after charging in its rest frame. Use the net energy retained after any heat has escaped. Subtraction of the two rest energies gives</p><span class=\"fl-display\">\\Delta E=(m_f-m_i)c^2,\\qquad \\Delta m=\\frac{\\Delta E}{c^2}.</span><p>For example, storing <span class=\"fl-inline\">3.6\\,\\mathrm{MJ}</span> adds about <span class=\"fl-inline\">4.0\\times10^{-11}\\,\\mathrm{kg}</span>. A battery can gain mass without gaining material.</p>",
   "other": {
    "A": "<p>Internal energy contributes to the invariant mass of the complete sealed system.</p>",
    "B": "<p>Dividing by one power of <i>c</i> leaves momentum units.</p>",
@@ -342,17 +342,17 @@ Feynman.add('1-15', 'answers', {
  "MCQ-35": {
   "answer": "B",
   "page": 12,
-  "why": "<p>Energy released during binding lowers center-of-momentum energy and therefore lowers system invariant mass.</p><p><b>Diagnostic note.</b> A positive binding energy is the energy required to restore separated constituents; it corresponds to a mass deficit <i>B/c<sup>2</sup></i>.</p>",
+  "why": "<p>Let <span class=\"fl-inline\">\\sum_i m_i</span> be the sum of the free constituent masses and <span class=\"fl-inline\">M</span> the bound nuclear mass. Supplying the positive binding energy <span class=\"fl-inline\">B</span> to separate the nucleus into constituents at rest relative to one another gives the energy balance</p><span class=\"fl-display\">Mc^2+B=\\sum_i m_i c^2.</span><p>The mass deficit is <span class=\"fl-inline\">\\sum_i m_i-M=B/c^2</span>. In the reverse process the energy difference can leave as radiation and recoil energy.</p>",
   "other": {
    "A": "<p>Nuclear binding does not require nucleons to lose their conserved electric charges.</p>",
-   "C": "<p>Total four-momentum remains conserved.</p>",
+   "C": "<p>The nucleus can recoil as radiation carries momentum away. Including the recoil and radiation restores the full four-momentum balance.</p>",
    "D": "<p>The invariant speed <i>c</i> does not change inside matter.</p>"
   }
  },
  "MCQ-36": {
   "answer": "A",
   "page": 12,
-  "why": "<p>Modern convention treats <i>m</i> as invariant and represents frame dependence through <i>E</i> and <b><i>p</i></b>.</p><p><b>Diagnostic note.</b> Historical terminology may be translated algebraically, but solutions should state which mass convention is being used.</p>",
+  "why": "<p>Define the mass from the squared norm of the particle's four-momentum. Two observers may obtain different energies and momenta but infer the same mass.</p><span class=\"fl-display\">m^2=\\frac{E^2}{c^4}-\\frac{p^2}{c^2}.</span><p>The older quantity called relativistic mass is <span class=\"fl-inline\">\\gamma m=E/c^2</span>. Using invariant <span class=\"fl-inline\">m</span> and specifying the observer's <span class=\"fl-inline\">E</span> and <span class=\"fl-inline\">\\mathbf p</span> makes that frame dependence explicit.</p>",
   "other": {
    "B": "<p><i>γ m</i> changes with frame and therefore is not an invariant rest mass.</p>",
    "C": "<p>Mass remains the invariant norm of four-momentum for a massive particle or system.</p>",
@@ -382,7 +382,7 @@ Feynman.add('1-15', 'answers', {
  "MCQ-39": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Motion away in the photon direction produces a relativistic Doppler redshift while leaving speed equal to <i>c</i>.</p><p><b>Diagnostic note.</b> Invariant propagation speed does not imply invariant frequency, wavelength, energy, or momentum.</p>",
+  "why": "<p>For a photon along <span class=\"fl-inline\">+x</span>, <span class=\"fl-inline\">p_x=E/c</span>. Transform the time component of its four-momentum and use <span class=\"fl-inline\">E=hf</span>.</p><span class=\"fl-display\">E'=\\gamma(E-vp_x)=\\gamma E(1-\\beta),</span><span class=\"fl-display\">\\frac{f'}f=\\sqrt{\\frac{1-\\beta}{1+\\beta}}&lt;1.</span><p>For instance, at <span class=\"fl-inline\">\\beta=0.60</span> the frequency halves. The wavelength doubles, leaving <span class=\"fl-inline\">f'\\lambda'=c</span>.</p>",
   "other": {
    "A": "<p>Every inertial observer measures photon speed <i>c</i>, not a reduced speed.</p>",
    "B": "<p>Lorentz transformations do not produce superluminal photon propagation.</p>",
@@ -402,19 +402,19 @@ Feynman.add('1-15', 'answers', {
  "MCQ-41": {
   "answer": "B",
   "page": 13,
-  "why": "<p>Switching from <i>(+,-,-,-)</i> to <i>(-,+,+,+)</i> multiplies the interval norm by <i>-1</i>.</p><p><b>Diagnostic note.</b> Before comparing signs across sources, identify both metric signature and component ordering.</p>",
+  "why": "<p>Keep the coordinate ordering fixed. Changing the sign of every diagonal entry in the metric changes the sign of each term in the quadratic form.</p><span class=\"fl-display\">\\Delta s_+^2=c^2\\Delta t^2-|\\Delta\\mathbf r|^2,</span><span class=\"fl-display\">\\Delta s_-^2=-\\Delta s_+^2.</span><p>A timelike interval now has negative squared length, and a lightlike one remains zero. The events that can be linked by a signal stay the same.</p>",
   "other": {
    "A": "<p>Metric-sign conventions do not change observable causal relations when all formulas are consistent.</p>",
-   "C": "<p>Four-momentum works in either standard signature.</p>",
+   "C": "<p>In the opposite convention <span class=\"fl-inline\">P^\\mu P_\\mu=-m^2c^2</span>. The same physical mass follows after using the consistent sign.</p>",
    "D": "<p><i>c</i> is the same invariant speed independent of notation.</p>"
   }
  },
  "MCQ-42": {
   "answer": "D",
   "page": 13,
-  "why": "<p>Substituting <i>x=t=0</i> into both Lorentz equations gives <i>x'=t'=0</i>.</p><p><b>Diagnostic note.</b> The common-origin event anchors standard configuration and is a useful sign and offset check.</p>",
+  "why": "<p>A standard boost contains no translation. Substituting the coordinates of the common origin event into both equations gives</p><span class=\"fl-display\">x'=\\gamma(0-v\\cdot0)=0,</span><span class=\"fl-display\">t'=\\gamma(0-v\\cdot0/c^2)=0.</span><p>At later times the two origins no longer coincide for nonzero relative velocity. For example, <span class=\"fl-inline\">x'=0</span> then describes the line <span class=\"fl-inline\">x=vt</span> in the unprimed frame.</p>",
   "other": {
-   "A": "<p>At the shared origin event both coordinates vanish; it is not an extended worldline statement.</p>",
+   "A": "<p>A worldline relates the locations of one object at many times. The single event specified here is where the two origin worldlines intersect.</p>",
    "B": "<p><i>γ</i> is dimensionless and cannot be a time coordinate.</p>",
    "C": "<p>Event transformation does not depend on which photon might be discussed.</p>"
   }

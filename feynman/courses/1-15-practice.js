@@ -363,24 +363,24 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-31",
    "page": 10,
-   "prompt": "<p>What is the rest energy of invariant mass <i>m</i>?</p>",
+   "prompt": "<p>What is the rest energy of a particle of invariant mass <span class=\"fl-inline\">m&gt;0</span>?</p>",
    "choices": [
-    "<i>mv</i>",
-    "<i>mvc</i>",
-    "<i>mc<sup>2</sup></i>",
-    "<i>m/c<sup>2</sup></i>"
+    "<span class=\"fl-inline\">mv</span>",
+    "<span class=\"fl-inline\">mvc</span>",
+    "<span class=\"fl-inline\">mc^2</span>",
+    "<span class=\"fl-inline\">m/c^2</span>"
    ],
    "section": "9"
   },
   {
    "id": "MCQ-32",
    "page": 10,
-   "prompt": "<p>A sealed battery stores additional energy <i>Δ E</i>. Its total mass changes by</p>",
+   "prompt": "<p>A battery keeps the same material contents and gains net internal energy <span class=\"fl-inline\">\\Delta E</span> during charging. How much does its invariant mass increase?</p>",
    "choices": [
-    "zero exactly.",
-    "<i>Δ E/c</i>.",
-    "<i>Δ E c<sup>2</sup></i>.",
-    "<i>Δ E/c<sup>2</sup></i>."
+    "Zero",
+    "<span class=\"fl-inline\">\\Delta E/c</span>",
+    "<span class=\"fl-inline\">\\Delta E\\,c^2</span>",
+    "<span class=\"fl-inline\">\\Delta E/c^2</span>"
    ],
    "section": "9"
   },
@@ -423,10 +423,10 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-36",
    "page": 11,
-   "prompt": "<p>Which terminology is preferred in modern particle physics?</p>",
+   "prompt": "<p>Which description uses the invariant-mass convention for the same free particle viewed from different inertial frames?</p>",
    "choices": [
     "Keep invariant mass fixed and describe frame-dependent energy and momentum.",
-    "Treat <i>γ m</i> as a new invariant rest mass.",
+    "Treat <span class=\"fl-inline\">\\gamma m</span> as a new invariant rest mass.",
     "Say mass is absent from relativity.",
     "Use \"relativistic mass\" in every force equation."
    ],
@@ -459,12 +459,12 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-39",
    "page": 11,
-   "prompt": "<p>A photon travels in <i>+x</i>. An observer also moves in <i>+x</i>. Compared with the original frame, the observer generally measures</p>",
+   "prompt": "<p>In vacuum a photon travels along <span class=\"fl-inline\">+x</span>. A second observer moves along <span class=\"fl-inline\">+x</span> at <span class=\"fl-inline\">0&lt;v&lt;c</span> relative to the first. What does the second observer measure?</p>",
    "choices": [
-    "a photon speed below <i>c</i> and unchanged frequency.",
-    "a photon speed above <i>c</i>.",
-    "zero photon momentum.",
-    "the same speed <i>c</i> but a lower frequency."
+    "A speed below <span class=\"fl-inline\">c</span> and unchanged frequency.",
+    "A speed above <span class=\"fl-inline\">c</span>.",
+    "Zero photon momentum.",
+    "The same speed <span class=\"fl-inline\">c</span> and a lower frequency."
    ],
    "section": "2"
   },
@@ -483,10 +483,10 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-41",
    "page": 12,
-   "prompt": "<p>Another textbook uses metric signature <i>(-,+,+,+)</i>. Which statement is correct?</p>",
+   "prompt": "<p>This course uses <span class=\"fl-inline\">(+,-,-,-)</span>. What changes when another text uses the metric signature <span class=\"fl-inline\">(-,+,+,+)</span>?</p>",
    "choices": [
     "It predicts different causal physics.",
-    "Its interval is the negative of ours if used consistently.",
+    "Its squared interval is the negative of ours for the same events.",
     "It cannot describe four-momentum.",
     "It requires a different value of <i>c</i>."
    ],
@@ -495,12 +495,12 @@ Feynman.add('1-15', 'practice', {
   {
    "id": "MCQ-42",
    "page": 12,
-   "prompt": "<p>An event at the common origins has <i>x=t=0</i>. What coordinates does every standard Lorentz-related frame assign it?</p>",
+   "prompt": "<p>Two frames in standard configuration set their clocks to zero when their origins coincide. Which primed coordinates describe this event at <span class=\"fl-inline\">x=t=0</span>?</p>",
    "choices": [
-    "<i>x'=vt'</i>, <i>t'≠0</i>",
-    "<i>x'=0</i>, <i>t'=γ</i>",
-    "Coordinates depend on photon direction.",
-    "<i>x'=0</i>, <i>t'=0</i>"
+    "<span class=\"fl-inline\">x'=vt'</span>, <span class=\"fl-inline\">t'\\ne0</span>",
+    "<span class=\"fl-inline\">x'=0</span>, <span class=\"fl-inline\">t'=\\gamma</span>",
+    "The coordinates depend on photon direction.",
+    "<span class=\"fl-inline\">x'=0</span>, <span class=\"fl-inline\">t'=0</span>"
    ],
    "section": "2"
   },
