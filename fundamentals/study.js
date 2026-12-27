@@ -209,7 +209,7 @@ const Fundamentals = (() => {
       const doneMark=done[n-1].has(id)?'<span class="fo-progress-count">✓ Completed</span>':'';
       return `<article class="fo-hit">
         <a href="${url(n,id)}">
-          <span class="fo-hit-label">${esc(label)} ${doneMark}</span>
+          <span class="fo-hit-label">${esc(label)}${lessonSummary(key(n,id),' · ')} ${doneMark}</span>
           <strong>${esc(title || catalog[n-1].title)}</strong>
           <small>Ch. ${n} · ${esc(catalog[n-1].title)} · Vol.&nbsp;${n>20?2:1} · ${book.pageLabel(n,id)}</small>
         </a>
@@ -443,7 +443,8 @@ const Fundamentals = (() => {
     const here=k=>url(n,k)+(focused?'?set=lesson':'');
     remember('last',{n,id,focused});
     const options=catalog.map((v,i)=>`<option value="${i+1}" ${n===i+1?'selected':''}>${i+1}. ${esc(v.title)}</option>`).join('');
-    const lessonLinks=ids.map((k,i)=>`<a href="${url(n,k)}" ${k===id?'aria-current="page"':''}><span>${n}.${i+1}</span>${esc(b.lessons[i])}</a>`).join('');
+    const lessonLinks=ids.map((k,i)=>`<a href="${url(n,k)}" ${k===id?'aria-current="page"':''}>
+      <span>${n}.${i+1}</span><div>${esc(b.lessons[i])}${lessonPreview(key(n,k))}</div></a>`).join('');
     const ex=ch.exercises.get(id);
     const label = studying ? 'Lesson '+n+'.'+topic : book.label(n,id);
     const headline=studying ? b.lessons[topic-1] : ex.title;
@@ -498,6 +499,7 @@ const Fundamentals = (() => {
             <div class="fo-shortcuts">${referenceButton()}<span data-fo-save="${key(n,id)}"></span></div>
           </div>
           <h1>${esc(headline)}</h1>
+          ${studying ? lessonMeta(key(n,id)) : ''}
           ${studying ? lessonBody() : problemBody()}
           ${pager()}
         </article>

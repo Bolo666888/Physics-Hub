@@ -294,18 +294,19 @@ const APStudy = (() => {
       u.questions.length ? `<a class="practice-link" href="${u.url}/practice">Practice unit ${u.number}</a>` : '';
     const links = u.lessons.map(l => `
       <a href="${l.url}" ${l === lesson ? 'aria-current="page"' : ''}>
-        <span>${l.number}</span>${esc(l.title)}</a>`).join('');
+        <span>${l.number}</span><div>${esc(l.title)}${lessonPreview(itemKey(l.url))}</div></a>`).join('');
     root().innerHTML = `${unitHeader(c, u, false)}
       <div class="ap-layout">
         <aside class="lesson-menu"><a class="rail-title" href="${c.url}">${icon('arrow')} All units</a>
           <div class="syllabus">${links}</div>
           <label class="mobile-jump">Lesson
-            <select>${u.lessons.map(l => `<option value="${l.url}" ${l === lesson ? 'selected' : ''}>${l.number} · ${esc(l.title)}</option>`).join('')}</select>
+            <select>${u.lessons.map(l => `<option value="${l.url}" ${l === lesson ? 'selected' : ''}>${l.number} · ${esc(l.title)}${lessonSummary(itemKey(l.url), ' · ')}</option>`).join('')}</select>
           </label>
         </aside>
         <article class="lesson" data-lesson>
           <div class="lesson-info"><span class="eyebrow">Lesson ${lesson.number}</span>${practiceLink}${saveSlot(itemKey(lesson.url))}</div>
           <h2>${esc(lesson.title)}</h2>
+          ${lessonMeta(itemKey(lesson.url))}
           ${lessonBlock(lesson.lines[0])}
           ${mathRefresher(lesson.mathHelp)}
           ${lesson.lines.slice(1, -1).map(lessonBlock).join('')}

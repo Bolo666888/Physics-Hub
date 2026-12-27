@@ -155,6 +155,43 @@ function icon(name) {
   return `<svg class="icon" aria-hidden="true"><use href="#${name}"/></svg>`;
 }
 
+// The same bookmark key identifies a lesson in the reader, menus and finder.
+function lessonInfo(key) {
+  const entry = typeof LESSON_DATA !== 'undefined' && LESSON_DATA[key];
+  if (!entry) return;
+  const [minutes, rank] = entry;
+  return {minutes, rank, level: ['Beginner', 'Intermediate', 'Advanced'][rank - 1]};
+}
+
+function lessonSummary(key, prefix = '') {
+  const info = lessonInfo(key);
+  return info ? `${prefix}${info.minutes} min · ${info.level}` : '';
+}
+
+function lessonPreview(key, prefix) {
+  const summary = lessonSummary(key, prefix);
+  return summary ? `<small class="lesson-preview">${summary}</small>` : '';
+}
+
+function lessonMeta(key) {
+  const info = lessonInfo(key);
+  if (!info) return '';
+  const {minutes, rank, level} = info;
+  return `<div class="lesson-meta">
+    <time datetime="PT${minutes}M" title="Estimated reading time, excluding practice">
+      ${icon('clock')}<span class="sr-only">Estimated reading time </span>${minutes} min read
+    </time>
+    <span class="lesson-level" data-level="${rank}">
+      <svg viewBox="0 0 18 18" aria-hidden="true">
+        <rect x="1" y="10" width="4" height="6" rx="1"/>
+        <rect x="7" y="6" width="4" height="10" rx="1"/>
+        <rect x="13" y="2" width="4" height="14" rx="1"/>
+      </svg>
+      <span class="sr-only">Difficulty </span>${level}
+    </span>
+  </div>`;
+}
+
 // Each example changes one physical quantity and holds the others fixed.
 const experiments = [
   {
@@ -402,6 +439,9 @@ function itemLink(item, className) {
   link.innerHTML = `<strong></strong><span></span>${icon(item.external ? 'external' : 'arrow')}`;
   link.querySelector('strong').textContent = item.title;
   link.querySelector('span').textContent = item.group;
+  // Feynman chapter bookmarks open just the introduction.
+  const prefix = /^fl-\d-\d+$/.test(item.key) ? 'Introduction · ' : '';
+  link.insertAdjacentHTML('beforeend', lessonPreview(item.key, prefix));
   return link;
 }
 
@@ -458,6 +498,7 @@ function navigate(focusPage) {
   if (page.id === 'ap-physics' && APStudy.render(topic, ...path)) page = $('#ap-study');
   if (page.id !== 'ap-study') $('#ap-study').replaceChildren();
   for (const section of pages) section.hidden = section !== page;
+  if (page.id === 'ap-study') revealLessonLink();
   for (const link of all('nav a')) {
     if (link.hash === '#' + page.id) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');

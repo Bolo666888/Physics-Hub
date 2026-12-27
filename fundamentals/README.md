@@ -4,6 +4,8 @@ Visit [Fundamentals of Physics](https://physics-hub-f2h.pages.dev/#fundamentals)
 
 ## Study a topic
 
+Check the reading time and difficulty in the lesson list or under the lesson title. The estimate includes time to read equations and diagrams. Budget separately for practice. **About** explains how to interpret the three levels.
+
 In a lesson, select **Reading mode** (the book icon beside Search) to hide the navigation and center the text. Diagrams and the physics reference remain available. Select **Exit reading mode** or press **Esc** to restore the outline and full exercise list. Your browser remembers this choice for lessons across Physics Hub.
 
 1. Choose **Volume 1** for Chapters 1–20 or **Volume 2** for Chapters 21–44. Search covers both volumes. Try `interference`, `4.2`, `ch 3 q5`, `14 p23` or `vol 1 page 58`.
@@ -35,6 +37,7 @@ Prompts and drawings are adapted for the reader. Each exercise has its own expla
 
 - `catalog.js` holds the chapter order, lesson names, pages, exercise ranges and manual page references. Each pair in a range gives the first number and its value until the next change.
 - `chapters/NN.js` registers one chapter with `PhysicsBook.add`. The two raw strings hold lessons and exercises. `content.js` parses them. Loaded content stays in the current tab.
+- Set the difficulty of new lessons in [lesson-data.js](../lesson-data.js) using each lesson’s bookmark key. Run `node tests/check-lesson-info.cjs --write` from the site root to update reading times after changing the text. See [Editing the site](../ap/README.md#editing-the-site) for the shared rating and timing guidelines.
 - In a lesson, use `# 1` to start lesson 1, `## Heading` for a section, $…$ for inline math, `= ` at the beginning of a line for display math, `> ` for a takeaway and `@name` for a figure. Use `@table Caption ~ Heading / Heading ~ Value / Value` for a small table.
 - Each exercise occupies one line. The tag takes the form `p12@3` for Problem 12 assigned to lesson 3. Other prefixes are `q`, `c` and `s`. A bare integer is also a problem. Checkpoints and samples use a lesson number and a sequence number such as `c3.1`.
 - The fields are `tag Title | Prompt | Answer | First step | Second step`. Separate multiple prompt blocks with ` // `. Put diagrams that interpret a result in a solution step. The fields use vertical bars outside math as delimiters.

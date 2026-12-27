@@ -153,6 +153,7 @@
 .fo-article { min-width: 0; line-height: 1.77; color: var(--copy); font-size: 1.065rem; overflow-wrap: anywhere; }
 .fo-ref { color: var(--soft); margin-left: 15px; display: inline-block; font-weight: 440; }
 #fundamentals .fo-article h1 { margin: 10px 0 24px; font-size: clamp(2rem, 3.2vw, 2.8rem); font-weight: 560; color: var(--text); }
+#fundamentals .fo-article[data-lesson] h1 { margin-bottom: 0; }
 .fo-article h2, .fo-article h3 { color: var(--text); font-size: 1.35rem; line-height: 1.34; font-weight: 580; letter-spacing: -.03em; margin: 36px 0 13px; }
 .fo-prose p, .fo-prompt p { margin: 0 0 1em; }
 .fo-prose > p:first-child, .fo-prompt { color: var(--text); font-size: 1.12em; letter-spacing: -.012em; }

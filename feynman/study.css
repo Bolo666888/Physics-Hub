@@ -150,6 +150,7 @@
   font-size: clamp(1.65rem,2.5vw,2.18rem); font-weight: 590; line-height: 1.23; letter-spacing: -.04em;
   text-wrap: pretty; margin: 8px 0 21px;
 }
+#fl-lesson-title { margin-bottom: 0; }
 .fl-prose, .fl-choices, .fl-key {
   font-size: clamp(1rem,1.19vw,1.1rem); line-height: 1.77;
   letter-spacing: -.006em; color: var(--copy); font-weight: 400;

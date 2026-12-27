@@ -122,7 +122,7 @@
 .lesson strong, .reasoning strong { font-weight: 600; }
 .lesson p, .lesson .math-line + p { margin-top: 15px; }
 .lesson h3 + p { margin-top: 10px; }
-.lesson > h2 + p { font-size: 1.1em; color: var(--text); line-height: 1.7; }
+.lesson > :is(h2, .lesson-meta) + p { font-size: 1.1em; color: var(--text); line-height: 1.7; }
 .math-help { margin-top: 17px; font-size: .96em; }
 .math-help summary {
   display: flex; align-items: center; gap: 12px; width: fit-content; max-width: 100%;
