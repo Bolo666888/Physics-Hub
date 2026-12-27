@@ -387,9 +387,12 @@ for (const link of all('.card-link, .resource')) {
     row.append(resource, bookmarkButton(item));
   }
 }
+items.set('progress', {key: 'progress', title: 'Progress dashboard', url: '#progress',
+  group: 'Physics Hub', theme: 'study-tool', keywords: 'accuracy topics completed lessons weak areas study history'});
 APStudy.init();
 Fundamentals.init();
 window.Feynman?.init();
+StudyProgress.init();
 updateButtons();
 
 function itemLink(item, className) {
@@ -469,6 +472,7 @@ function navigate(focusPage) {
   $('.sky').classList.toggle('dim', page.id !== 'home');
   if (focusPage) $('#main').focus({preventScroll: true});
   window.scrollTo(0, 0);
+  if (page.id === 'progress') StudyProgress.render(topic);
   Fundamentals.navigate(page.id === 'fundamentals', topic, path[0]);
   if (page.id === 'fundamentals' && topic) {
     const summary = all('summary').find(element => element.dataset.key === topic);
