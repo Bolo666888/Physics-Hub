@@ -12,6 +12,7 @@ Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a 
 ## How to study
 
 - The site opens in light mode. Select **Night mode** (the moon beside Search on a phone) to use a dark background. The sun switches back to light mode. This preference is saved in the current browser when storage is available.
+- In a lesson, select **Reading mode** (the book icon beside Search) to hide the navigation and center the text. Diagrams, hints and worked examples stay interactive. Select **Exit reading mode** or press **Esc** to bring the navigation back. Your browser remembers this choice for lessons across Physics Hub.
 - Start with a lesson. **Math help** reviews the specific math used there. Try the interactive diagram and predict the change before moving its slider. Click the diagram for a larger view.
 - Attempt the worked example on paper. **Show hint**, **Show derivation** and the final self-check’s **Show explanation** open independently. All four courses have these activities in every lesson.
 - In every course, **Practice** at the top of a unit opens the whole collection. The numbered practice link inside a lesson selects questions on that topic. **Review** takes you back to the relevant lesson.
