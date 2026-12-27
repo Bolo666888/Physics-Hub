@@ -29,6 +29,8 @@ Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a 
 
 ## Track your progress
 
+After you open a lesson or a question, **Continue studying** on [Home](https://physics-hub-f2h.pages.dev/#home) shows your last lesson and up to three recent questions across all three libraries. Select a library under **Lesson progress** to see its dashboard. Opening a question adds a shortcut without counting it as practice.
+
 Choose **Progress** in the main menu. Use **All courses** to narrow the dashboard to a single course. Select a summary number to jump to its details.
 
 - **Accuracy by topic** uses the latest check or self-grade for each distinct question. A question appears under the lesson shown by its **Review** link. Repeated worksheets share the same result. An earlier saved AP multiple-choice mark counts until you check that question again.
@@ -88,6 +90,7 @@ Run these from the website root. The first check uses Node and the files in this
 node tests/check-ap.cjs
 node tests/check-lesson-info.cjs
 node tests/browser-lesson-info.cjs
+node tests/browser-continue.cjs
 node tests/browser-progress.cjs
 node tests/browser-backup.cjs
 node tests/browser-ap.cjs --quick
