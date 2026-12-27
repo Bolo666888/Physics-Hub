@@ -1,5 +1,5 @@
 /* global FeynmanCatalog, FeynmanCovers, FeynmanModels, katex, $, icon, items, studyStore, StudyProgress,
-          bookmarkButton, updateButtons, openDialog */
+          bookmarkButton, updateButtons, openDialog, lessonSummary, lessonPreview, lessonMeta */
 'use strict';
 
 // Only this controller touches the shared hub. Chapter scripts are regular
@@ -214,7 +214,8 @@ window.Feynman = (() => {
             </a>
             <a href="${c.url}/practice" class="fl-count">${c.count} problems ${icon('arrow')}</a>
             ${saveSlot(chapterId(c))}
-            ${hits.length ? `<div class="fl-hits">${hits.map(([id, title]) => `<a href="${makeURL(c, id)}">${c.num}.${id} · ${html(title)}</a>`).join('')}</div>` : ''}
+            ${hits.length ? `<div class="fl-hits">${hits.map(([id, title]) =>
+              `<a href="${makeURL(c, id)}">${c.num}.${id} · ${html(title)}${lessonPreview(keyOf(c, id))}</a>`).join('')}</div>` : ''}
           </div>`;
         }).join('');
         if (!rows) return '';
@@ -261,11 +262,12 @@ window.Feynman = (() => {
       <div class="fl-meter"><i style="width:${100 * complete.size / c.topics.length}%"></i></div>
       <div class="fl-topic-links">${entries.map(([slug, title]) =>
         `<a href="${makeURL(c, slug)}" ${slug === id ? 'aria-current="step"' : ''} class="${label(slug) ? 'fl-numbered' : 'fl-extra'}">
-           ${label(slug) ? `<span>${label(slug)}</span>` : ''}${html(title)}
+           ${label(slug) ? `<span>${label(slug)}</span>` : ''}
+           <div>${html(title)}${lessonPreview(keyOf(c, slug))}</div>
            ${complete.has(slug) ? '<span class="fl-done" aria-label="Read">✓</span>' : ''}</a>`).join('')}</div>
       <label class="fl-mobile-topic">Section
         <select aria-label="Choose a lesson">${entries.map(([slug, title]) =>
-          `<option value="${makeURL(c, slug)}" ${slug === id ? 'selected' : ''}>${label(slug)} ${html(title)}${complete.has(slug) ? ' ✓' : ''}</option>`).join('')}</select>
+          `<option value="${makeURL(c, slug)}" ${slug === id ? 'selected' : ''}>${label(slug)} ${html(title)}${complete.has(slug) ? ' ✓' : ''}${lessonSummary(keyOf(c, slug), ' · ')}</option>`).join('')}</select>
       </label>
       <a class="fl-toc-practice" href="${c.url}/practice">Practice this chapter ${icon('arrow')}</a>
     </aside>`;
@@ -385,6 +387,7 @@ window.Feynman = (() => {
           ${slug !== 'start' ? saveSlot(keyOf(c, slug)) : ''}
         </div>
         <h2 id="fl-lesson-title">${html(doc.title)}</h2>
+        ${lessonMeta(keyOf(c, slug))}
         <div class="fl-prose"></div>
         ${ref ? '<div class="lesson-progress"><button type="button" class="fl-mark"></button><a href="#progress">View progress ' + icon('arrow') + '</a></div>' : ''}
         <div class="fl-pager">
