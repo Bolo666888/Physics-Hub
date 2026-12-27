@@ -222,6 +222,33 @@ footer button { transition: color .2s; }
 .row .save:hover { background: var(--hover); color: var(--accent); }
 .resource:hover, .result:hover, .result:focus-visible { background-color: var(--inset); }
 .resource:hover strong, .result:hover strong, details[open] strong { color: var(--accent); }
+
+/* Lesson details use the current collection's accent in both palettes. */
+.lesson-meta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 12px 0 20px;
+  color: var(--soft); font-size: .9rem; font-weight: 480; line-height: 1.4;
+}
+.lesson-meta time, .lesson-level {
+  display: inline-flex; align-items: center; gap: 7px; white-space: nowrap;
+}
+.lesson-meta svg { width: 17px; height: 17px; color: var(--accent); }
+.lesson-level { border-left: 1px solid var(--line); padding-left: 14px; }
+.lesson-level svg { fill: currentColor; }
+.lesson-level[data-level="1"] rect:nth-child(n+2),
+.lesson-level[data-level="2"] rect:last-child { opacity: .22; }
+.lesson-preview {
+  display: block; margin-top: 4px; color: var(--soft); font-size: .79rem;
+  font-weight: 440; line-height: 1.4; font-variant-numeric: tabular-nums;
+}
+a[aria-current] .lesson-preview { color: inherit; }
+@media (min-width: 741px) {
+  #saved .row .save { top: 50%; translate: 0 -50%; }
+}
+@media (max-width: 420px) {
+  .lesson-meta { font-size: .84rem; column-gap: 11px; }
+  .lesson-level { padding-left: 11px; }
+}
+
 .empty { padding: 60px 24px; text-align: center; }
 .empty h2 { margin-top: 15px; letter-spacing: -.04em; }
 .empty > .icon { color: var(--accent); width: 30px; height: 30px; }
