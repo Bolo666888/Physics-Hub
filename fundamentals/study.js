@@ -519,8 +519,9 @@ const Fundamentals = (() => {
     bookmarks(el);
     setModels(el,studying?n:0);
     if (studying) {
-      StudyProgress.lesson(key(n,id),el.querySelector('.fo-practice'));
+      StudyProgress.lesson(key(n,id),el.querySelector('.fo-practice'),{focused});
     } else {
+      StudyProgress.visit(key(n,id),{focused});
       remember('return-'+n,id);
       const mark=$('#fo-mark');
       const reveal=$('#fo-reveal');
@@ -550,6 +551,7 @@ const Fundamentals = (() => {
         el.querySelector('.fo-mode a:last-child').href=here(id);
         try { history.replaceState(null,'',here(id)); } catch { /* file viewer */ }
         remember('last',{n,id,focused});
+        StudyProgress.visit(key(n,id),{focused});
         refresh();
         $('#announcement').textContent=links.length+' exercises in this set.';
       });
@@ -651,6 +653,7 @@ const Fundamentals = (() => {
         if(previous===at)return;
         previous=at;
         remember('last',{n,id,focused,at});
+        StudyProgress.visit(key(n,id),{focused,section:at});
       }
       trackSection=()=>{
         if(!list.isConnected || restoreFigure || scrollY===lastY)return;

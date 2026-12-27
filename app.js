@@ -513,6 +513,7 @@ function navigate(focusPage) {
   $('.sky').classList.toggle('dim', page.id !== 'home');
   if (focusPage) $('#main').focus({preventScroll: true});
   window.scrollTo(0, 0);
+  if (page.id === 'home') StudyProgress.home();
   if (page.id === 'progress') StudyProgress.render(topic);
   Fundamentals.navigate(page.id === 'fundamentals', topic, path[0]);
   if (page.id === 'fundamentals' && topic) {

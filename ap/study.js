@@ -536,6 +536,10 @@ const APStudy = (() => {
     });
     setMode();
     fillBookmarks(panel);
+    StudyProgress.visit(q.progressId, {
+      source: q.id !== q.progressId ? q.id : undefined,
+      category: q.topics.includes(topic) ? topic : undefined
+    });
     const reveal = panel.querySelector('.reveal');
     const explanation = panel.querySelector('#explanation');
     const attempt = panel.querySelector('.attempt');
