@@ -1,4 +1,4 @@
-/* global FeynmanCatalog, FeynmanCovers, FeynmanModels, katex, $, icon, items, saved,
+/* global FeynmanCatalog, FeynmanCovers, FeynmanModels, katex, $, icon, items, studyStore,
           bookmarkButton, updateButtons, openDialog */
 'use strict';
 
@@ -39,8 +39,6 @@ window.Feynman = (() => {
   const normalize = s => unaccent(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const html = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const plain = s => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-  const storePrefix = 'physics-hub:feynman:';
-  const local = new Map();
   let root, revision = 0;
   const loadCache = new Map();
   const requests = new Map();
@@ -65,22 +63,8 @@ window.Feynman = (() => {
   const sectionCount = chapters.reduce((n, c) => n + c.topics.length, 0);
   const numbers = n => n.toLocaleString('en-US');
 
-  function read(name, fallback) {
-    if (local.has(name)) return local.get(name);
-    try {
-      const data = localStorage.getItem(storePrefix + name);
-      if (data !== null) return JSON.parse(data);
-    } catch { /* Browsers can disallow file storage. The tab still works. */ }
-    return fallback;
-  }
-  function write(name, value) {
-    local.set(name, value);
-    try {
-      if (value === null || value === '') localStorage.removeItem(storePrefix + name);
-      else localStorage.setItem(storePrefix + name, JSON.stringify(value));
-      return true;
-    } catch { return false; }
-  }
+  const read = (name, fallback) => studyStore.read('feynman:' + name, fallback);
+  const write = (name, value) => studyStore.write('feynman:' + name, value === '' ? null : value);
   const done = c => new Set(read('read-' + c.key, []));
   const attempted = c => new Set(read('attempted-' + c.key, []));
   function remember(c, path, label) {
@@ -133,6 +117,18 @@ window.Feynman = (() => {
     const label = id === 'Extension' ? 'Extension' : id.replace('-', ' ');
     return register(keyOf(c, id), c.title + ' · ' + label, forChapter(c), questionURL(c, id), '', true);
   }
+  function validQuestion(key, id) {
+    if (!Object.hasOwn(FeynmanCatalog, key) || typeof id !== 'string') return false;
+    const chapter = FeynmanCatalog[key];
+    if (id === 'Extension') return !!chapter.bonus;
+    const m = /^(MCQ|FRQ)-(\d{2})$/.exec(id);
+    return !!m && +m[2] >= 1 && +m[2] <= chapter[m[1].toLowerCase()];
+  }
+  // A question may arrive in a backup before its chapter has ever opened.
+  function questionBookmark(key) {
+    const m = typeof key === 'string' && /^fl-([123]-\d{2})-(.+)$/.exec(key);
+    if (m && validQuestion(m[1], m[2])) return questionItem(chapters.find(c => c.key === m[1]), m[2]);
+  }
   function init() {
     root = $('#feynman');
     volumes.forEach((v, index) => {
@@ -146,13 +142,6 @@ window.Feynman = (() => {
         const ref = /^\d+$/.test(id) ? c.num + '.' + id : '';
         register(keyOf(c, id), title, `${group} · ${c.title}`, makeURL(c, id), ref);
       }
-    }
-    for (const key of saved) {
-      if (typeof key !== 'string') continue;
-      const m = key.match(/^fl-([123])-(\d\d)-((?:MCQ|FRQ)-\d\d|Extension)$/);
-      if (!m) continue;
-      const c = matchChapter(m[1], m[2]);
-      if (c) questionItem(c, m[3]);
     }
     setupDiagram();
   }
@@ -419,7 +408,7 @@ window.Feynman = (() => {
       update();
       mark.onclick = () => {
         const set = done(c);
-        if (set.has(slug)) set.delete(slug);
+        if (mark.getAttribute('aria-pressed') === 'true') set.delete(slug);
         else set.add(slug);
         write('read-' + c.key, [...set]);
         update();
@@ -440,7 +429,7 @@ window.Feynman = (() => {
     const position = `${idx + 1} of ${qs.length}`;
     const item = questionItem(c, q.id);
     const choiceKey = 'work-' + c.key + '-' + q.id;
-    const answerSet = attempted(c);
+    let answerSet = attempted(c);
     const preferred = read(choiceKey, '');
     const sub = c.topics.find(([id]) => id === q.section);
     const previous = qs[idx - 1], next = qs[idx + 1];
@@ -535,6 +524,8 @@ window.Feynman = (() => {
           ${related ? '<div class="fl-related">' + related + '</div>' : ''}
         </div>`;
       toggle.onexpand = () => {
+        // Retain reviews imported from another tab while this question was open.
+        answerSet = attempted(c);
         answerSet.add(q.id);
         write('attempted-' + c.key, [...answerSet]);
         active.classList.add('fl-attempt');
@@ -548,7 +539,7 @@ window.Feynman = (() => {
       };
     }, 'fl-full');
     pane.querySelector('.fl-solution').append(toggle);
-    let savedLocally = true;
+    let savedLocally = !studyStore.isTemporary('feynman:' + choiceKey);
     function status(value) {
       clear.hidden = !value;
       note.textContent = value ? (savedLocally ? 'Saved in this browser' : 'Saved for this tab') :
@@ -664,5 +655,5 @@ window.Feynman = (() => {
     }
   }
 
-  return { init, render, add, leave };
+  return { init, render, add, leave, validQuestion, questionBookmark };
 })();
