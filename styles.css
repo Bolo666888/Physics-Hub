@@ -72,7 +72,7 @@ sup { font-size: .49em; vertical-align: super; line-height: 0; margin-left: .1em
   width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor;
   stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
 }
-.sr-only, .skip:not(:focus) {
+.sr-only, .skip:not(:focus), :root[data-reading-mode]:has([data-lesson]) :is(.title-row, .fl-heading) h1 {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
 }
 .skip:focus { position: fixed; z-index: 5; left: 16px; top: 12px; background: var(--page); padding: 12px; }
@@ -109,16 +109,19 @@ nav [aria-current]::after {
 }
 nav > :hover, footer button:hover { color: var(--accent); }
 .header-tools { gap: 12px; }
-.search-trigger, .theme-toggle {
+.search-trigger, .reading-toggle, .theme-toggle {
   height: 42px; gap: 9px; border: 1px solid var(--line); border-radius: 22px;
   padding: 0 10px 0 16px; font-size: .89rem; font-weight: 500; color: var(--copy); background: var(--panel);
   white-space: nowrap;
 }
 .theme-toggle { padding: 0 15px; min-width: 137px; justify-content: center; }
-.theme-toggle .icon { color: var(--accent); }
+.reading-toggle { display: none; align-items: center; justify-content: center; padding: 0 15px; }
+body:has([data-lesson]) .reading-toggle { display: flex; }
+.reading-toggle .icon + .icon, .reading-toggle kbd { display: none; }
+.reading-toggle .icon, .theme-toggle .icon { color: var(--accent); }
 [data-theme="dark"] .theme-toggle .moon, [data-theme="light"] .theme-toggle .sun { display: none; }
 [data-theme="dark"] .theme-toggle .icon.sun { color: #ffd388; }
-.search-trigger:hover, .theme-toggle:hover, .dialog-head button:hover { background-color: var(--hover); color: var(--accent); }
+.search-trigger:hover, .reading-toggle:hover, .theme-toggle:hover, .dialog-head button:hover { background-color: var(--hover); color: var(--accent); }
 .header-tools .icon { width: 18px; height: 18px; }
 kbd {
   font: 500 .72rem Inter, sans-serif; border: 1px solid var(--line); padding: 3px 6px; border-radius: 6px;
@@ -269,6 +272,10 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(7px); }
   .card .save { right: 12px; top: 12px; }
   .intro { padding-bottom: 26px; }
 }
+@media (max-width: 1100px) {
+  .reading-toggle { width: 42px; padding: 0; }
+  .reading-toggle span { display: none; }
+}
 @media (max-width: 990px) {
   .theme-toggle { min-width: 42px; padding: 0; }
   .mode-name { display: none; }
@@ -297,7 +304,9 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(7px); }
   .brand { font-size: 1.18rem; }
   .brand img { width: 34px; }
   .header-tools { gap: 5px; }
-  .menu-trigger, .search-trigger, .theme-toggle { display: grid; min-width: 0; color: var(--text); padding: 0; background: none; border: none; width: 40px; height: 40px; }
+  .menu-trigger, .search-trigger, .theme-toggle { display: grid; }
+  .menu-trigger, .search-trigger, .reading-toggle, .theme-toggle { min-width: 0; color: var(--text); padding: 0; background: none; border: none; width: 40px; height: 40px; }
+  .search-trigger { justify-content: center; }
   .menu-trigger { margin-right: -8px; }
   .menu-trigger .icon { width: 25px; height: 25px; }
   .header-tools .icon { width: 21px; height: 21px; }
@@ -356,6 +365,49 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(7px); }
   .brand { font-size: 1.05rem; gap: 5px; }
   .brand img { width: 31px; }
 }
+
+/* A saved preference only changes pages that contain a lesson, including
+   lessons loaded asynchronously or reached from a bookmark. */
+:root[data-reading-mode]:has([data-lesson]) {
+  --reading-bar: 56px;
+  --reading-width: 42rem;
+
+  .brand, #navigation, .menu-trigger, .search-trigger, .mode-name, footer,
+  .crumbs, .title-row .save, .study-tabs, .study-line, .lesson-menu, .lesson-info .practice-link,
+  .fo-trail, .fo-rail, .fo-jumps, .fo-return, .fo-practice-group, .fo-practice .fo-done,
+  .fl-crumbs, .fl-heading .save, .fl-tabs, .fl-toc {
+    display: none;
+  }
+  .header { position: sticky; top: 0; background: var(--page); border: 0; }
+  .header-row, main { max-width: var(--reading-width); }
+  .header-row { height: var(--reading-bar); border-bottom: 1px solid var(--line); }
+  .header-tools { width: 100%; justify-content: space-between; }
+  .reading-toggle, .theme-toggle {
+    background: transparent; color: var(--soft); border: none; border-radius: 10px;
+    min-width: 42px; width: auto; padding: 0 9px;
+  }
+  .reading-toggle { margin-left: -9px; }
+  .reading-toggle .icon:first-child { display: none; }
+  .reading-toggle .icon + .icon, .reading-toggle span { display: block; }
+  .reading-toggle .icon { color: inherit; }
+  @media (min-width: 741px) and (pointer: fine) {
+    .reading-toggle kbd { display: block; margin-left: 4px; }
+  }
+  .theme-toggle { margin-right: -9px; }
+  .reading-toggle:hover, .theme-toggle:hover { background: var(--hover); color: var(--text); }
+
+  main { padding-bottom: 4rem; }
+  [data-lesson] :is(a, button, input, select, summary, [tabindex]) { scroll-margin-top: calc(var(--reading-bar) + 20px); }
+  .ap-layout, .fo-grid, .fl-stage { display: block; margin-top: 0; padding-top: 0; border: none; }
+  .lesson, .fo-article, .fl-prose { font-size: clamp(1.0625rem, 1rem + .2vw, 1.125rem); line-height: 1.8; }
+  .fo-practice { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; padding: 0; border: 0; background: none; }
+  .fo-practice h2 { margin: 0; font-size: 1.05rem; }
+  @media (max-width: 400px) {
+    /* Long aligned equations need the standard phone example size. */
+    .fl-display { font-size: .97rem; }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
   .card:has(.card-link:hover), .card-link:hover img { transform: none; }
