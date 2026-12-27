@@ -4,6 +4,8 @@ Visit [Fundamentals of Physics](https://physics-hub-f2h.pages.dev/#fundamentals)
 
 ## Study a topic
 
+In a lesson, select **Reading mode** (the book icon beside Search) to hide the navigation and center the text. Diagrams and the physics reference remain available. Select **Exit reading mode** or press **Esc** to restore the outline and full exercise list. Your browser remembers this choice for lessons across Physics Hub.
+
 1. Choose **Volume 1** for Chapters 1–20 or **Volume 2** for Chapters 21–44. Search covers both volumes. Try `interference`, `4.2`, `ch 3 q5`, `14 p23` or `vol 1 page 58`.
 2. Open **In this lesson** to jump to a section. Use **Interactive examples** to find diagrams with controls. **Enlarge** keeps the current settings of the live example.
 3. Select **Practice** for the chapter, or the practice link inside a lesson for related exercises. Move between the two lists using **Whole chapter** or **Lesson … only**.
