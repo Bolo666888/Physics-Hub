@@ -585,6 +585,7 @@ window.Feynman = (() => {
     };
     write('question-' + c.key, q.id);
     remember(c, questionURL(c, q.id), q.id);
+    StudyProgress.visit(item.key);
   }
 
   function setupDiagram() {
