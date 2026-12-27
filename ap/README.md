@@ -1,6 +1,6 @@
 # AP Physics in Physics Hub
 
-Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a browser. For offline study, keep `index.html`, `app.js`, `backup.js`, `styles.css`, `assets/`, `ap/`, `fundamentals/` and `feynman/` together and open `index.html`. No build or sign-in is needed.
+Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a browser. For offline study, keep `index.html`, `app.js`, `backup.js`, `progress.js`, `styles.css`, `progress.css`, `assets/`, `ap/`, `fundamentals/` and `feynman/` together and open `index.html`. No build or sign-in is needed.
 
 | Course | Units | Lessons | Imported question entries |
 | --- | --- | ---: | ---: |
@@ -22,13 +22,22 @@ Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a 
 - **Reading view** fits the question and choices to your screen. **Original sheet** shows the printed problem with any answer highlighting removed. You can enlarge figures in either view.
 - For multiple choice, select an answer and click **Check answer**. If the question asks for two choices, select both. A green check marks a correct answer as complete. A red × means you can change your answer and try again. A later mistake leaves an earlier completion intact.
 - **Show explanation** opens the solution separately. You can reveal it without selecting an option. Changing the answer or moving to another question hides the solution. If a separate worked guide was supplied, it is inside the explanation.
-- For free response, compare your work with the solution. At the bottom, choose **Mark complete** or **Needs more work**. Select the same button again to clear that mark.
+- For free response, compare your work with the solution. At the bottom, choose **Correct · Mark complete** or **Needs more work**. Select the same button again to clear that mark.
 - The grid shows your progress across all pages of the filtered results. Repeated copies of the same question share a mark. **Clear filters** keeps your progress. This browser saves marks locally when storage is available. Each question opens with the choices blank.
 - Use the bookmark icon to save a course, unit, lesson or individual question in your browser. A question bookmark reopens with its solution hidden.
 
+## Track your progress
+
+Choose **Progress** in the main menu. Use **All courses** to narrow the dashboard to a single course. Select a summary number to jump to its details.
+
+- **Accuracy by topic** uses the latest check or self-grade for each distinct question. A question appears under the lesson shown by its **Review** link. Repeated worksheets share the same result. An earlier saved AP multiple-choice mark counts until you check that question again.
+- **Weak areas** lists topics with outstanding mistakes, starting with the lowest accuracy. Select a topic to review the lesson or **Retry** to open a missed question. A correct retry clears the mistake. The AP practice grid still remembers earlier completions.
+- **Completed lessons** includes AP and Fundamentals lessons you mark complete and numbered Feynman sections you mark as read. Select the same control again to undo completion.
+- **Study history** includes lessons opened, practice reviews, checks and completion changes. Select a day in the weekly chart or use the date menu for older entries. Work saved before the dashboard has no date and adds no study days.
+
 ## Move your bookmarks and progress
 
-Open **Bookmarks** and select **Export** to download a JSON file. It includes bookmarks, AP results, completed Fundamentals exercises, reading positions, Feynman reviews and saved answers. Keep the file private because it can contain your written work.
+Open **Bookmarks** and select **Export** to download a JSON file. It includes bookmarks, lesson completions, study history, AP results, completed Fundamentals exercises, reading positions, Feynman reviews and saved answers. Keep the file private because it can contain your written work.
 
 In the other browser, open **Bookmarks**, choose **Import** and select the file. Review the summary and select **Import backup**. Repeated bookmarks appear once and completed questions stay complete. You can choose to replace conflicting answers and reading positions. Your theme and reading mode stay on each device.
 
@@ -75,6 +84,7 @@ Run these from the website root. The first check uses Node and the files in this
 
 ```sh
 node tests/check-ap.cjs
+node tests/browser-progress.cjs
 node tests/browser-backup.cjs
 node tests/browser-ap.cjs --quick
 node tests/browser-ap.cjs
