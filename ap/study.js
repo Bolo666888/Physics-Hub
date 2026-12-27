@@ -309,7 +309,7 @@ const APStudy = (() => {
             <select>${u.lessons.map(l => `<option value="${l.url}" ${l === lesson ? 'selected' : ''}>${l.number} · ${esc(l.title)}</option>`).join('')}</select>
           </label>
         </aside>
-        <article class="lesson">
+        <article class="lesson" data-lesson>
           <div class="lesson-info"><span class="eyebrow">Lesson ${lesson.number}</span>${practiceLink}${saveSlot(itemKey(lesson.url))}</div>
           <h2>${esc(lesson.title)}</h2>
           ${lessonBlock(lesson.lines[0])}
