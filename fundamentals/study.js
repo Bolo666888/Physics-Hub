@@ -420,7 +420,7 @@ const Fundamentals = (() => {
     const b=catalog[n-1];
     const current=items.get(key(n,id));
     document.title=current.title+' · '+b.title+' · Physics Hub';
-    reader.innerHTML='<p role="status" class="lead">Opening chapter '+n+'…</p>';
+    reader.innerHTML=`<p role="status" class="lead"${id.startsWith('l')?' data-lesson':''}>Opening chapter ${n}…</p>`;
     let ch;
     try { [ch]=await Promise.all([loadChapter(n),loadFigures()]); }
     catch (err) {
@@ -501,7 +501,7 @@ const Fundamentals = (() => {
               <div class="fo-done"></div><div class="fo-groups">${buttons()}</div>`}
           </div>
         </aside>
-        <article class="fo-article">
+        <article class="fo-article"${studying?' data-lesson':''}>
           <div class="fo-title">
             <div><span class="fo-overline">${esc(label)}</span><span class="fo-ref">${esc(ref)}</span></div>
             <div class="fo-shortcuts">${referenceButton()}<span data-fo-save="${key(n,id)}"></span></div>
@@ -881,5 +881,5 @@ const Fundamentals = (() => {
     }
     await Promise.allSettled([...chapters].map(loadChapter));
   }
-  return {init,navigate,quickLink,resultsUrl,bookmarkTitles};
+  return {init,navigate,quickLink,resultsUrl,bookmarkTitles,fitEquations};
 })();
