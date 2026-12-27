@@ -14,7 +14,7 @@ In a lesson, select **Reading mode** (the book icon beside Search) to hide the n
 4. Work from the prompt and any data shown. **Show answer and explanation** displays the result and the reasoning. **Hide solution** removes them. Moving to another page also closes the answer. **Mark complete** is independent of revealing the answer.
 5. At the end of a solution, you can grade your answer with **Correct** or **Needs work**. The latest grade counts toward topic accuracy. Select it again to clear it. Viewing the solution or completing an exercise leaves the grade unchanged.
 6. Choose **Mark lesson complete** before the lesson’s practice section. Use **Progress** to see completed lessons, topic accuracy and study history across all three collections. Under **Weak areas**, open a lesson or retry a missed exercise.
-7. **Continue** on the course index goes back to the latest exercise or the section of a lesson you were reading. Your browser saves your progress locally.
+7. **Continue** on the course index goes back to your latest exercise or lesson section. On [Home](https://physics-hub-f2h.pages.dev/#home), **Continue studying** keeps your last lesson, up to three recent questions and lesson counts across all three libraries. Your browser saves this activity locally.
 8. To move your work, choose **Bookmarks → Export**. The JSON file covers all three courses and can contain written answers. Keep it private. On the other device, select **Bookmarks → Import**, choose the file and review the summary. **Import backup** combines bookmarks, completed work and study history. Existing answers and reading positions are kept unless you choose to replace them.
 
 ## Source and coverage
@@ -59,6 +59,7 @@ For a shorter review while editing a chapter, substitute its number in both comm
 ```sh
 node tests/check-fundamentals.cjs 4
 node tests/browser-fundamentals.cjs 4
+node tests/browser-continue.cjs
 node tests/browser-progress.cjs
 node tests/browser-backup.cjs
 ```
