@@ -23,6 +23,48 @@ window.addEventListener('storage', event => {
   labelThemeToggle();
 });
 
+// Only rendered lessons opt in. Changing the layout leaves live diagrams,
+// expanded explanations and in-lesson links intact.
+const readingKey = 'physics-hub:reading-mode';
+const readingToggle = $('.reading-toggle');
+
+// A lesson opened with its sidebar hidden couldn't scroll to the current link.
+function revealLessonLink() {
+  const rails = '.lesson-menu, #fo-picker, .fl-topic-links';
+  const link = $(`:is(${rails}) [aria-current]`);
+  if (!link?.offsetHeight) return;
+  const rail = link.closest(rails);
+  const y = link.getBoundingClientRect().top - rail.getBoundingClientRect().top;
+  if (y < 0 || y + link.offsetHeight > rail.clientHeight) rail.scrollTop += y - rail.clientHeight / 2;
+}
+
+function applyReadingMode(enabled) {
+  const lesson = $('[data-lesson]');
+  // Keep the first visible passage in place as the column changes width.
+  const blocks = 'h1, h2, h3, p, figure, li, .math-line, .fo-math, .fo-data, .fl-display';
+  const anchor = lesson && scrollY > 0 && [...lesson.querySelectorAll(blocks)]
+    .find(node => node.getBoundingClientRect().bottom > Math.min(120, innerHeight * .2));
+  const top = anchor && anchor.getBoundingClientRect().top;
+
+  document.documentElement.toggleAttribute('data-reading-mode', enabled);
+  const label = enabled ? 'Exit reading mode' : 'Reading mode';
+  readingToggle.querySelector('span').textContent = label;
+  readingToggle.setAttribute('aria-label', label);
+  readingToggle.title = enabled ? label + ' (Esc)' : label;
+  if (enabled) readingToggle.setAttribute('aria-keyshortcuts', 'Escape');
+  else readingToggle.removeAttribute('aria-keyshortcuts');
+
+  if (lesson?.classList.contains('fo-article')) Fundamentals.fitEquations(lesson);
+  if (lesson && !enabled) revealLessonLink();
+  if (anchor) window.scrollBy(0, anchor.getBoundingClientRect().top - top);
+}
+try { if (localStorage.getItem(readingKey) === 'on') applyReadingMode(true); } catch { /* Storage may be disabled. */ }
+readingToggle.addEventListener('click', () => {
+  const enable = !document.documentElement.hasAttribute('data-reading-mode');
+  applyReadingMode(enable);
+  try { localStorage.setItem(readingKey, enable ? 'on' : 'off'); } catch { storageWarning(); }
+});
+
 function initHomeWave() {
   const intro = $('#home .intro');
   const wave = intro.querySelector('.wave');
@@ -469,5 +511,8 @@ document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && $('#navigation').classList.contains('open')) {
     showMenu(false);
     menu.focus();
+  } else if (event.key === 'Escape' && !event.defaultPrevented && !event.isComposing &&
+      !$('dialog[open]') && $('[data-reading-mode] [data-lesson]')) {
+    readingToggle.click();
   }
 });
