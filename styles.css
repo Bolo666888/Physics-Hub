@@ -95,7 +95,7 @@ sup { font-size: .49em; vertical-align: super; line-height: 0; margin-left: .1em
   display: flex; align-items: center;
 }
 .header-row { height: var(--header); gap: clamp(22px, 3.2vw, 52px); }
-.brand { gap: 11px; margin-right: auto; font-size: 1.39rem; letter-spacing: -.052em; font-weight: 650; }
+.brand { gap: 11px; margin-right: auto; font-size: 1.39rem; letter-spacing: -.052em; font-weight: 650; white-space: nowrap; }
 [data-theme="light"] .brand img { filter: brightness(.53) saturate(245%); }
 nav { gap: clamp(26px, 2.65vw, 44px); height: 100%; }
 nav > * {
@@ -304,11 +304,11 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(7px); }
   .card .save { right: 12px; top: 12px; }
   .intro { padding-bottom: 26px; }
 }
-@media (max-width: 1100px) {
+@media (max-width: 1240px) {
   .reading-toggle { width: 42px; padding: 0; }
   .reading-toggle span { display: none; }
 }
-@media (max-width: 990px) {
+@media (max-width: 1040px) {
   .theme-toggle { min-width: 42px; padding: 0; }
   .mode-name { display: none; }
 }
@@ -328,6 +328,13 @@ dialog::backdrop { background: var(--backdrop); backdrop-filter: blur(7px); }
   .search-trigger { padding: 0 15px; }
   .brand { font-size: 1.27rem; gap: 8px; }
   .brand img { width: 36px; }
+}
+@media (min-width: 741px) and (max-width: 830px) {
+  nav { gap: 20px; }
+  .header-row { gap: 18px; }
+  .header-tools { gap: 8px; }
+  body:has([data-lesson]) .search-trigger { width: 42px; justify-content: center; padding: 0; }
+  body:has([data-lesson]) .search-trigger span { display: none; }
 }
 @media (max-width: 740px) {
   :root { --header: 68px; --intro: clamp(237px, 49vw, 288px); }
