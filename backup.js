@@ -76,6 +76,7 @@
   }
 
   function category(name, value) {
+    if (name === 'lessons' || name.startsWith('history:')) return StudyProgress.category(name, value);
     const [course, key, extra] = name.split(':');
     if (!key || extra !== undefined) return;
     if (course === 'practice' && Object.hasOwn(AP_TOPICS, key) &&
@@ -93,7 +94,7 @@
     const bookmarks = [...readBookmarks()].filter(knownBookmark);
     const progress = {};
     for (const name of [...studyStore.names()].sort()) {
-      if (!/^(practice|fundamentals|feynman):/.test(name)) continue;
+      if (name !== 'lessons' && !/^(practice|fundamentals|feynman|history):/.test(name)) continue;
       const value = studyStore.read(name);
       if (category(name, value)) progress[name] = value;
     }
@@ -111,7 +112,8 @@
   });
 
   const labels = {
-    bookmarks: 'Bookmarks', practice: 'AP practice results', exercises: 'Fundamentals exercises completed',
+    bookmarks: 'Bookmarks', lessons: 'AP and Fundamentals lessons completed',
+    history: 'Study history entries', practice: 'AP practice results', exercises: 'Fundamentals exercises completed',
     sections: 'Feynman sections read', reviewed: 'Feynman questions reviewed', answers: 'Saved answers',
     positions: 'Study positions'
   };
@@ -129,7 +131,8 @@
     for (const [name, value] of Object.entries(data.progress)) {
       const group = category(name, value);
       if (!group) throw new Error(invalid);
-      if (Array.isArray(value)) data.progress[name] = [...new Set(value)];
+      if (group === 'history') data.progress[name] = StudyProgress.mergeHistory([], value);
+      else if (Array.isArray(value)) data.progress[name] = [...new Set(value)];
       counts[group] = (counts[group] || 0) + (Array.isArray(value) ? data.progress[name].length : 1);
     }
     return counts;
@@ -146,7 +149,11 @@
     if (bookmarks.size > before) changes.set('bookmarks', [...bookmarks]);
     for (const [name, value] of Object.entries(data.progress)) {
       const current = studyStore.read(name);
-      if (Array.isArray(value)) {
+      if (name.startsWith('history:')) {
+        const events = Array.isArray(current) ? current : [];
+        const merged = StudyProgress.mergeHistory(events, value);
+        if (merged.length > events.length) changes.set(name, merged);
+      } else if (Array.isArray(value)) {
         const combined = new Set(Array.isArray(current) ? current : []);
         const size = combined.size;
         for (const id of value) combined.add(id);
