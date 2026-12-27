@@ -10,20 +10,11 @@ const Fundamentals = (() => {
   const count = (n, id) => book.entries(n).filter(k=>!id || k[0]===id).length;
   const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
   const kinds = {c:'Checkpoints', s:'Sample problems', q:'Questions', p:'Problems'};
-  const base = 'physics-hub:fundamentals:';
+  const obtain = name => studyStore.read('fundamentals:' + name);
+  const remember = (name, value) => studyStore.write('fundamentals:' + name, value);
   const pending = new Map();
-  const memory = new Map();
   let epoch = 0;
   let trackSection = null;
-  function obtain(name) {
-    try { return JSON.parse(localStorage.getItem(base+name)); }
-    catch { return memory.get(name); }
-  }
-  function remember(name,value) {
-    memory.set(name,value);
-    try { localStorage.setItem(base+name,JSON.stringify(value)); }
-    catch { storageWarning(); }
-  }
   function init() {
     for (const [i,b] of catalog.entries()) {
       const n = i+1;
@@ -446,7 +437,7 @@ const Fundamentals = (() => {
     const fromLesson=order.filter(k=>ch.exercises.get(k).topic===topic);
     const target=studying ? (canReturn?review:fromLesson[0]||order[0]) : id;
     const activeLesson='l'+(topic||1);
-    const done=completion(n);
+    let done=completion(n);
     let focused=!!topic && params.get('set')==='lesson';
     let links=studying ? ids : focused ? fromLesson : order;
     const here=k=>url(n,k)+(focused?'?set=lesson':'');
@@ -559,7 +550,9 @@ const Fundamentals = (() => {
         $('#announcement').textContent=links.length+' exercises in this set.';
       });
       mark.addEventListener('click',()=>{
-        if(done.has(id)) done.delete(id);
+        // Another tab may have imported more completed exercises since this opened.
+        done=completion(n);
+        if(mark.getAttribute('aria-pressed')==='true') done.delete(id);
         else done.add(id);
         remember('completed-'+n,[...done]);
         refresh();

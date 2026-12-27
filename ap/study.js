@@ -83,13 +83,10 @@ const APStudy = (() => {
   // Keep only the result. Returning to a problem never gives away an answer.
   const progressPrefix = 'physics-hub:practice:';
   const progress = new Map();
-  let temporaryProgress = false;
 
   function progressOf(id) {
     if (!progress.has(id)) {
-      let value;
-      try { value = localStorage.getItem(progressPrefix + id); }
-      catch { temporaryProgress = true; }
+      const value = studyStore.read('practice:' + id);
       progress.set(id, value === 'complete' || value === 'retry' ? value : '');
     }
     return progress.get(id);
@@ -102,10 +99,7 @@ const APStudy = (() => {
   function saveProgress(id, state) {
     if (state === progressOf(id)) return;
     progress.set(id, state);
-    try {
-      if (state) localStorage.setItem(progressPrefix + id, state);
-      else localStorage.removeItem(progressPrefix + id);
-    } catch { temporaryProgress = true; }
+    studyStore.write('practice:' + id, state || null);
     updateMarks();
   }
 
@@ -728,7 +722,7 @@ const APStudy = (() => {
       for (const button of panel.querySelectorAll('.self-grade button')) {
         button.setAttribute('aria-pressed', String(button.dataset.mark === mark));
       }
-      panel.querySelector('.progress-note').hidden = !(mark && temporaryProgress);
+      panel.querySelector('.progress-note').hidden = !(mark && studyStore.isTemporary('practice:' + current.progressId));
     }
     grid.addEventListener('progresschange', paintProgress);
     function paintGrid(start) {
@@ -818,5 +812,5 @@ const APStudy = (() => {
     return true;
   }
 
-  return {init, render};
+  return {init, render, refreshProgress() { progress.clear(); updateMarks(); }};
 })();

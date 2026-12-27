@@ -1,6 +1,6 @@
 # AP Physics in Physics Hub
 
-Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a browser. For offline study, keep `index.html`, `app.js`, `styles.css`, `assets/`, `ap/` and `fundamentals/` together and open `index.html`. No build or sign-in is needed.
+Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a browser. For offline study, keep `index.html`, `app.js`, `backup.js`, `styles.css`, `assets/`, `ap/`, `fundamentals/` and `feynman/` together and open `index.html`. No build or sign-in is needed.
 
 | Course | Units | Lessons | Imported question entries |
 | --- | --- | ---: | ---: |
@@ -25,6 +25,12 @@ Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a 
 - For free response, compare your work with the solution. At the bottom, choose **Mark complete** or **Needs more work**. Select the same button again to clear that mark.
 - The grid shows your progress across all pages of the filtered results. Repeated copies of the same question share a mark. **Clear filters** keeps your progress. This browser saves marks locally when storage is available. Each question opens with the choices blank.
 - Use the bookmark icon to save a course, unit, lesson or individual question in your browser. A question bookmark reopens with its solution hidden.
+
+## Move your bookmarks and progress
+
+Open **Bookmarks** and select **Export** to download a JSON file. It includes bookmarks, AP results, completed Fundamentals exercises, reading positions, Feynman reviews and saved answers. Keep the file private because it can contain your written work.
+
+In the other browser, open **Bookmarks**, choose **Import** and select the file. Review the summary and select **Import backup**. Repeated bookmarks appear once and completed questions stay complete. You can choose to replace conflicting answers and reading positions. Your theme and reading mode stay on each device.
 
 ## What the counts include
 
@@ -69,6 +75,7 @@ Run these from the website root. The first check uses Node and the files in this
 
 ```sh
 node tests/check-ap.cjs
+node tests/browser-backup.cjs
 node tests/browser-ap.cjs --quick
 node tests/browser-ap.cjs
 node tests/browser-ap.cjs --night

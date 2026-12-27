@@ -56,6 +56,7 @@
   <script defer src="feynman/models.js"></script>
   <script defer src="feynman/study.js"></script>
   <script defer src="app.js"></script>
+  <script defer src="backup.js"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
@@ -249,8 +250,23 @@
 
     <section id="bookmarks" class="page inner js-only">
       <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
-      <h1>Bookmarks</h1>
-      <p class="lead" id="storage-hint">Saved in this browser on this device.</p>
+      <div class="bookmarks-head">
+        <h1>Bookmarks</h1>
+        <div class="backup-actions" role="group" aria-label="Bookmarks and progress">
+          <button type="button" id="export-backup" aria-label="Export backup">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+            Export
+          </button>
+          <button type="button" id="import-backup" aria-label="Import backup">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m-5 5 5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+            Import
+          </button>
+          <input type="file" id="backup-file" accept=".json,application/json" aria-label="Choose a Physics Hub backup" hidden>
+        </div>
+      </div>
+      <p class="lead">Export your bookmarks, progress and saved answers as a JSON file. Import it in another browser to pick up where you left off.</p>
+      <p id="storage-hint" role="status"></p>
+      <p id="backup-status" role="status"></p>
       <div class="list" id="saved"></div>
       <div class="empty">
         <svg class="icon" aria-hidden="true"><use href="#bookmark"/></svg>
@@ -267,6 +283,27 @@
     <noscript>AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.</noscript>
   </footer>
 
+  <dialog id="backup-preview" aria-labelledby="backup-title" aria-describedby="backup-policy">
+    <div class="dialog-head">
+      <h2 id="backup-title">Import backup</h2>
+      <button type="button" data-close aria-label="Close preview" autofocus><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <div class="backup-body" role="region" aria-label="Backup details" tabindex="0">
+      <p id="backup-source"></p>
+      <p id="backup-policy"></p>
+      <label hidden><input id="backup-answers" type="checkbox"><span></span></label>
+      <label hidden><input id="backup-positions" type="checkbox">Use the backup’s reading positions</label>
+      <dl id="backup-contents"></dl>
+    </div>
+    <div class="backup-footer">
+      <p id="backup-error" role="alert"></p>
+      <div class="backup-actions">
+        <button type="button" id="cancel-import">Cancel</button>
+        <button type="button" id="confirm-import">Import backup</button>
+      </div>
+    </div>
+  </dialog>
+
   <dialog id="about" aria-labelledby="about-title">
     <div class="dialog-head">
       <h2 id="about-title">About Physics Hub</h2>
@@ -274,7 +311,7 @@
     </div>
     <div class="about-copy">
       <p>Created by <strong>ChenYang Qu</strong></p>
-      <p>Physics Hub is an independent study site. Use it to find a course, try a physics problem, or go straight to a lecture. Your bookmarks, practice progress, theme and reading mode preference stay in this browser.</p>
+      <p>Physics Hub is an independent study site. Use it to find a course, try a physics problem, or go straight to a lecture. Open <a href="#bookmarks">Bookmarks</a> to export or import your progress and saved work. Backups are handled in your browser. Your theme and reading mode preferences stay on this device.</p>
       <h3>Credits &amp; copyright</h3>
       <p>© 2026 Physics Hub for original site content. Practice materials and linked works belong to their respective rights holders. Equations are typeset with <a href="ap/katex/LICENSE">KaTeX</a>.</p>
       <p>AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this site.</p>
