@@ -256,7 +256,9 @@ window.Feynman = (() => {
         <a href="${questionURL(c, inProgress)}" ${practice ? 'aria-current="page"' : ''}>Practice <span>${c.count}</span></a>
         ${external(c.ref + (/^\d+$/.test(slug) ? '#Ch' + c.num + '-S' + slug : ''), 'Read at Caltech')}
       </div>
-      <div class="fl-stage" aria-busy="true"><p class="fl-wait" role="status">Opening ${practice ? 'practice' : 'lesson'}…</p></div>`;
+      <div class="fl-stage" aria-busy="true">
+        <p class="fl-wait" role="status"${practice ? '' : ' data-lesson'}>Opening ${practice ? 'practice' : 'lesson'}…</p>
+      </div>`;
   }
   function entryList(c) {
     return [['start', 'Start here'], ...c.lessons];
@@ -388,7 +390,7 @@ window.Feynman = (() => {
     const ref = /^\d+$/.test(slug) ? c.num + '.' + slug : '';
     const heading = slug === 'start' ? 'Chapter introduction' : (ref ? 'Section ' + ref : 'Study guide');
     stage.innerHTML = `${topicSelector(c, slug)}
-      <article class="fl-reader" aria-labelledby="fl-lesson-title">
+      <article class="fl-reader" data-lesson aria-labelledby="fl-lesson-title">
         <div class="fl-topline">
           <div class="fl-kicker">${heading}</div>
           ${slug !== 'start' ? saveSlot(keyOf(c, slug)) : ''}
