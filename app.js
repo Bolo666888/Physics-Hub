@@ -244,17 +244,91 @@ for (const example of experiments) {
 // Cards and rows provide a single index for the search and bookmark lists.
 const pages = all('.page');
 const items = new Map();
-const storageKey = 'physics-hub:bookmarks';
-let saved = new Set();
 function storageWarning() {
-  $('#storage-hint').textContent = 'Browser storage is unavailable. Changes will last until you reload this tab.';
+  const hint = $('#storage-hint');
+  if (!hint.textContent) hint.textContent = 'Browser storage is unavailable. Export your work before reloading or closing this tab.';
 }
-try {
-  const ids = JSON.parse(localStorage.getItem(storageKey) || '[]');
-  if (Array.isArray(ids)) saved = new Set(ids);
-} catch {
-  storageWarning();
+
+// Keep the original storage keys and encodings. Readers and backups share the
+// same fallback so work saved only in this tab can still be exported.
+const studyStore = (() => {
+  const prefix = 'physics-hub:';
+  const temporary = new Map();
+  function read(name, fallback = null) {
+    if (temporary.has(name)) return temporary.get(name) ?? fallback;
+    let raw;
+    try { raw = localStorage.getItem(prefix + name); }
+    catch { storageWarning(); return fallback; }
+    if (raw === null) return fallback;
+    if (name.startsWith('practice:')) return raw;
+    try { return JSON.parse(raw); } catch { return fallback; }
+  }
+  function persist(name, value) {
+    if (value === null) localStorage.removeItem(prefix + name);
+    else localStorage.setItem(prefix + name, name.startsWith('practice:') ? value : JSON.stringify(value));
+  }
+  function write(name, value) {
+    try {
+      persist(name, value);
+      temporary.delete(name);
+      return true;
+    } catch {
+      temporary.set(name, value);
+      storageWarning();
+      return false;
+    }
+  }
+  function names() {
+    const keys = new Set(temporary.keys());
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i);
+        if (key?.startsWith(prefix)) keys.add(key.slice(prefix.length));
+      }
+    } catch { storageWarning(); }
+    return keys;
+  }
+  function importChanges(changes) {
+    try { localStorage.getItem(prefix + 'bookmarks'); }
+    catch {
+      for (const [name, value] of changes) temporary.set(name, value);
+      storageWarning();
+      return false;
+    }
+    // Storage has no multi-key transaction. Keep exact old strings until
+    // every write succeeds, including when a large draft hits the quota.
+    const previous = new Map();
+    try {
+      for (const [name, value] of changes) {
+        const key = prefix + name;
+        const old = localStorage.getItem(key);
+        persist(name, value);
+        previous.set(key, old);
+      }
+    } catch (error) {
+      for (const [key, old] of [...previous].reverse()) {
+        if (old === null) localStorage.removeItem(key);
+        else localStorage.setItem(key, old);
+      }
+      throw error;
+    }
+    for (const name of changes.keys()) temporary.delete(name);
+    return true;
+  }
+  return {read, write, names, importChanges, isTemporary: name => temporary.has(name)};
+})();
+
+function readBookmarks() {
+  const ids = studyStore.read('bookmarks');
+  return new Set(Array.isArray(ids) ? ids : []);
 }
+let saved = readBookmarks();
+window.addEventListener('storage', event => {
+  if (event.key !== 'physics-hub:bookmarks' && event.key !== null) return;
+  saved = readBookmarks();
+  if ($('#bookmarks').hidden) updateButtons();
+  else renderBookmarks();
+});
 
 function bookmarkButton(item) {
   const button = document.createElement('button');
@@ -264,14 +338,11 @@ function bookmarkButton(item) {
   button.innerHTML = icon('bookmark');
   button.setAttribute('aria-label', `Bookmark ${item.title}`);
   button.addEventListener('click', () => {
-    const removing = saved.has(item.key);
+    const removing = button.getAttribute('aria-pressed') === 'true';
+    saved = readBookmarks();
     if (removing) saved.delete(item.key);
     else saved.add(item.key);
-    try {
-      localStorage.setItem(storageKey, JSON.stringify([...saved]));
-    } catch {
-      storageWarning();
-    }
+    studyStore.write('bookmarks', [...saved]);
     $('#announcement').textContent = item.title + (removing ? ' removed from bookmarks' : ' added to bookmarks');
     if (!$('#bookmarks').hidden) {
       const next = button.closest('.row').nextElementSibling || button.closest('.row').previousElementSibling;
@@ -334,7 +405,7 @@ function itemLink(item, className) {
 function renderBookmarks() {
   const rows = [];
   for (const key of saved) {
-    const item = items.get(key);
+    const item = items.get(key) || window.Feynman?.questionBookmark(key);
     if (!item) continue;
     const row = document.createElement('div');
     row.className = 'row ' + item.theme;
@@ -376,6 +447,9 @@ $('.skip').addEventListener('click', event => {
 
 function navigate(focusPage) {
   $('#reader[open]')?.close();
+  $('#about[open]')?.close();
+  $('#backup-preview[open]')?.close();
+  $('#backup-status').textContent = '';
   const [route, topic, ...path] = location.hash.slice(1).split('/');
   let page = pages.find(section => section.id === route && section.id !== 'ap-study') || $('#home');
   if (page.id === 'ap-physics' && APStudy.render(topic, ...path)) page = $('#ap-study');
