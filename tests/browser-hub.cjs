@@ -8,6 +8,32 @@ const assert=require('node:assert/strict');
 const mac='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const base=process.env.PHYSICS_URL || pathToFileURL(resolve('index.html')).href;
 
+async function checkHomeWave(page,width) {
+  const wave=page.locator('#home .wave');
+  const box=await wave.boundingBox();
+  if(width===375)return assert.equal(box,null);
+  assert(box);
+  const line=wave.locator('polyline').first();
+  const rest=await line.getAttribute('points');
+  const waitForRest=()=>page.waitForFunction(points=>
+    document.querySelector('#home .wave polyline').getAttribute('points')===points,rest);
+  const hover=async()=>{
+    await page.mouse.move(box.x+box.width/2,box.y+box.height/2);
+    await page.waitForFunction(points=>
+      document.querySelector('#home .wave polyline').getAttribute('points')!==points,rest);
+  };
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await hover();
+  await page.mouse.move(1,1);
+  await waitForRest();
+  await hover();
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await waitForRest();
+  await page.mouse.move(box.x+box.width*.7,box.y+box.height*.3,{steps:5});
+  assert.equal(await line.getAttribute('points'),rest);
+  await page.emulateMedia({reducedMotion:'no-preference'});
+}
+
 (async()=>{
   const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||(existsSync(mac)?mac:undefined)});
   try {
@@ -37,6 +63,7 @@ const base=process.env.PHYSICS_URL || pathToFileURL(resolve('index.html')).href;
       await page.goto(base);
       await show('#home .card.fundamentals a');
       await theme('light');
+      await checkHomeWave(page,width);
       assert.equal(await page.locator('script[src*="katex.min.js"]').count(),1);
       await click('a[href="#ap-physics"]');
       await click('#ap-courses [data-course="physics-1"] .save');
