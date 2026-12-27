@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="ap/study.css">
   <link rel="stylesheet" href="fundamentals/study.css">
   <link rel="stylesheet" href="feynman/study.css">
+  <link rel="stylesheet" href="progress.css">
   <script defer src="ap/katex/katex.min.js"></script>
   <script defer src="ap/bank/index.js"></script>
   <script defer src="ap/catalog.js"></script>
@@ -55,6 +56,7 @@
   <script defer src="feynman/illustrations.js"></script>
   <script defer src="feynman/models.js"></script>
   <script defer src="feynman/study.js"></script>
+  <script defer src="progress.js"></script>
   <script defer src="app.js"></script>
   <script defer src="backup.js"></script>
 </head>
@@ -66,6 +68,11 @@
     <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
     <symbol id="bookmark" viewBox="0 0 24 24"><path d="M6.8 3h10.4A1.8 1.8 0 0 1 19 4.8v15.6a.6.6 0 0 1-.96.48L12 16.5l-6.04 4.38a.6.6 0 0 1-.96-.48V4.8A1.8 1.8 0 0 1 6.8 3Z"/></symbol>
     <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+    <symbol id="pencil" viewBox="0 0 24 24"><path d="m4 16 12.5-12.5a2.8 2.8 0 0 1 4 4L8 20l-5 1zM14 6l4 4"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M7 3v4m10-4v4M3 10h18M7.5 14h1m3 0h1m3 0h1m-9 3.5h1m3 0h1"/></symbol>
+    <symbol id="retry" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8m-2-14v6h6"/></symbol>
+    <symbol id="filter" viewBox="0 0 24 24"><path d="M3 6h5m4 0h9M3 17h9m4 0h5"/><circle cx="10" cy="6" r="2.4"/><circle cx="14" cy="17" r="2.4"/></symbol>
     <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
     <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
     <symbol id="fo-book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5V20Q8 18 12 21Q16 18 22 20V5Q16 3 12 6V21"/></symbol>
@@ -81,6 +88,7 @@
       </a>
       <nav aria-label="Main" id="navigation">
         <a href="#home" aria-current="page">Home</a>
+        <a href="#progress" class="js-only">Progress</a>
         <a href="#bookmarks" class="js-only">Bookmarks</a>
         <button type="button" data-open="about" class="js-only">About</button>
       </nav>
@@ -248,6 +256,48 @@
       </div>
     </section>
 
+    <section id="progress" class="page inner js-only" hidden>
+      <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
+      <div class="progress-head">
+        <h1>Your progress</h1>
+        <label class="progress-filter">
+          <svg class="icon" aria-hidden="true"><use href="#filter"/></svg>
+          <select id="progress-course" aria-label="Filter progress by course">
+            <option value="">All courses</option>
+          </select>
+          <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
+        </label>
+      </div>
+      <p id="progress-warning" role="status"></p>
+      <dl class="progress-stats" aria-label="Progress summary"></dl>
+      <div class="progress-layout">
+        <div class="progress-column">
+          <section id="topic-accuracy" class="progress-panel" aria-labelledby="accuracy-title">
+            <h2 id="accuracy-title">Accuracy by topic</h2>
+            <div class="progress-body"></div>
+          </section>
+          <section id="study-history" class="progress-panel" aria-labelledby="history-title">
+            <div class="progress-head">
+              <h2 id="history-title">Study history</h2>
+              <select id="history-date" aria-label="Filter study history by date" hidden></select>
+            </div>
+            <div class="progress-body"></div>
+          </section>
+        </div>
+        <div class="progress-column">
+          <section id="weak-areas" class="progress-panel" aria-labelledby="weak-title">
+            <h2 id="weak-title">Weak areas</h2>
+            <div class="progress-body"></div>
+          </section>
+          <section id="completed-lessons" class="progress-panel" aria-labelledby="completed-title">
+            <h2 id="completed-title">Completed lessons</h2>
+            <div class="progress-body"></div>
+          </section>
+        </div>
+      </div>
+      <p class="progress-note-local"><span>Progress is saved in this browser.</span> <a href="#bookmarks">Export or import a backup</a></p>
+    </section>
+
     <section id="bookmarks" class="page inner js-only">
       <a class="back" href="#home"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>Home</a>
       <div class="bookmarks-head">
@@ -264,7 +314,7 @@
           <input type="file" id="backup-file" accept=".json,application/json" aria-label="Choose a Physics Hub backup" hidden>
         </div>
       </div>
-      <p class="lead">Export your bookmarks, progress and saved answers as a JSON file. Import it in another browser to pick up where you left off.</p>
+      <p class="lead">Export your bookmarks, <a href="#progress">progress</a>, study history and saved answers as a JSON file. Import it in another browser to pick up where you left off.</p>
       <p id="storage-hint" role="status"></p>
       <p id="backup-status" role="status"></p>
       <div class="list" id="saved"></div>

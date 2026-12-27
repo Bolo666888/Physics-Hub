@@ -516,7 +516,9 @@ const Fundamentals = (() => {
     open.addEventListener('click',align);
     bookmarks(el);
     setModels(el,studying?n:0);
-    if (!studying) {
+    if (studying) {
+      StudyProgress.lesson(key(n,id),el.querySelector('.fo-practice'));
+    } else {
       remember('return-'+n,id);
       const mark=$('#fo-mark');
       const reveal=$('#fo-reveal');
@@ -555,6 +557,7 @@ const Fundamentals = (() => {
         if(mark.getAttribute('aria-pressed')==='true') done.delete(id);
         else done.add(id);
         remember('completed-'+n,[...done]);
+        StudyProgress.record(key(n,id),done.has(id)?'completed':'reopened',key(n,activeLesson));
         refresh();
         $('#announcement').textContent=$('.fo-done').textContent;
       });
@@ -579,6 +582,8 @@ const Fundamentals = (() => {
           ${manual?`<p class="fo-note">Also worked in the Student Solutions Manual · PDF p. ${manual}</p>`:''}`;
         setModels(result);
         fitEquations(result);
+        StudyProgress.record(key(n,id),'reviewed',key(n,activeLesson));
+        StudyProgress.selfCheck(result,key(n,id),key(n,activeLesson));
         if(result.offsetHeight>innerHeight*.8) {
           result.insertAdjacentHTML('beforeend',`<button type="button" class="fo-collapse">Hide solution ${icon('chevron')}</button>`);
           result.querySelector('.fo-collapse').addEventListener('click',()=>{

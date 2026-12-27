@@ -323,6 +323,7 @@ const APStudy = (() => {
     $('.mobile-jump select').onchange = event => location.hash = event.target.value;
     setupExample(lesson.example);
     APFigures.mount(root(), enlargeModel);
+    StudyProgress.lesson(itemKey(lesson.url), $('.lesson-end'));
   }
 
   // A classic script per unit works both on a static server and when index.html
@@ -541,6 +542,8 @@ const APStudy = (() => {
     const feedback = panel.querySelector('.check-result');
     const inputs = [...panel.querySelectorAll('.answers input')];
     const chosen = () => inputs.filter(input => input.checked).map(input => input.value).join('');
+    const log = action => StudyProgress.record(q.progressId, action, itemKey(related.url), q.id);
+    let checked = '';
     if (check) check.onclick = () => {
       const guess = chosen();
       if (guess.length !== record.key.length) return;
@@ -551,6 +554,8 @@ const APStudy = (() => {
       if (correct || progressOf(q.progressId) !== 'complete') {
         saveProgress(q.progressId, correct ? 'complete' : 'retry');
       }
+      if (checked !== guess) log(correct ? 'correct' : 'incorrect');
+      checked = guess;
     };
     function toggle(open) {
       reveal.setAttribute('aria-expanded', String(open));
@@ -577,14 +582,17 @@ const APStudy = (() => {
         ${guide}
         ${record.key ? '' : `<fieldset class="self-grade">
           <legend>How did your work compare with the solution?</legend>
-          <button type="button" data-mark="complete">${icon('check')} Mark complete</button>
+          <button type="button" data-mark="complete">${icon('check')} Correct · Mark complete</button>
           <button type="button" data-mark="retry">${icon('cross')} Needs more work</button>
         </fieldset>`}`;
+      log('reviewed');
       if (!record.key) {
         for (const button of explanation.querySelectorAll('.self-grade button')) {
           button.onclick = () => {
             const mark = button.dataset.mark;
-            saveProgress(q.progressId, progressOf(q.progressId) === mark ? '' : mark);
+            const clear = progressOf(q.progressId) === mark;
+            saveProgress(q.progressId, clear ? '' : mark);
+            log(clear ? 'cleared' : mark === 'complete' ? 'right' : 'wrong');
           };
         }
         updateMarks();
@@ -812,5 +820,5 @@ const APStudy = (() => {
     return true;
   }
 
-  return {init, render, refreshProgress() { progress.clear(); updateMarks(); }};
+  return {init, render, question, refreshProgress() { progress.clear(); updateMarks(); }};
 })();

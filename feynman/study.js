@@ -1,4 +1,4 @@
-/* global FeynmanCatalog, FeynmanCovers, FeynmanModels, katex, $, icon, items, studyStore,
+/* global FeynmanCatalog, FeynmanCovers, FeynmanModels, katex, $, icon, items, studyStore, StudyProgress,
           bookmarkButton, updateButtons, openDialog */
 'use strict';
 
@@ -386,7 +386,7 @@ window.Feynman = (() => {
         </div>
         <h2 id="fl-lesson-title">${html(doc.title)}</h2>
         <div class="fl-prose"></div>
-        ${ref ? '<button type="button" class="fl-mark"></button>' : ''}
+        ${ref ? '<div class="lesson-progress"><button type="button" class="fl-mark"></button><a href="#progress">View progress ' + icon('arrow') + '</a></div>' : ''}
         <div class="fl-pager">
           ${prev ? `<a class="fl-prev" href="${makeURL(c, prev[0])}">${icon('arrow')}<span>Previous<strong>${html(prev[1])}</strong></span></a>` : ''}
           <a class="fl-next" href="${next ? makeURL(c, next[0]) : c.url + '/practice'}">
@@ -411,6 +411,7 @@ window.Feynman = (() => {
         if (mark.getAttribute('aria-pressed') === 'true') set.delete(slug);
         else set.add(slug);
         write('read-' + c.key, [...set]);
+        StudyProgress.record(keyOf(c, slug), set.has(slug) ? 'completed' : 'reopened');
         update();
         stage.querySelector('.fl-toc').outerHTML = topicSelector(c, slug);
         wireToc(c, slug);
@@ -418,6 +419,7 @@ window.Feynman = (() => {
     }
     remember(c, makeURL(c, slug), ref ? 'Section ' + ref : slug === 'start' ? '' : doc.title);
     write('lesson-' + c.key, slug);
+    StudyProgress.lesson(keyOf(c, slug));
   }
 
   function bank(c, packet, requested, stage) {
@@ -505,6 +507,7 @@ window.Feynman = (() => {
     const choices = pane.querySelector('.fl-choices');
     const controls = () => [...pane.querySelectorAll('.fl-choices input')];
     const selected = () => controls().find(input => input.checked)?.value || '';
+    let checked = '';
     const toggle = disclosure('Show answer and explanation', async panel => {
       const answers = await load(c, 'answers');
       if (!toggle.isConnected) return;
@@ -523,11 +526,17 @@ window.Feynman = (() => {
           ${solution.review ? `<details class="fl-more"><summary>Scoring and common mistakes ${icon('chevron')}</summary>${solution.review}</details>` : ''}
           ${related ? '<div class="fl-related">' + related + '</div>' : ''}
         </div>`;
+      const topic = keyOf(c, q.section);
+      if (!multiple) StudyProgress.selfCheck(panel, item.key, topic);
       toggle.onexpand = () => {
         // Retain reviews imported from another tab while this question was open.
         answerSet = attempted(c);
         answerSet.add(q.id);
         write('attempted-' + c.key, [...answerSet]);
+        if (multiple && choice) {
+          if (choice !== checked) StudyProgress.record(item.key, choice === solution.answer ? 'correct' : 'incorrect', topic);
+          checked = choice;
+        } else StudyProgress.record(item.key, 'reviewed', topic);
         active.classList.add('fl-attempt');
         active.setAttribute('aria-label', q.id + ', reviewed');
         progress();
