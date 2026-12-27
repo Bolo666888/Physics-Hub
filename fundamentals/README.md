@@ -10,7 +10,8 @@ In a lesson, select **Reading mode** (the book icon beside Search) to hide the n
 2. Open **In this lesson** to jump to a section. Use **Interactive examples** to find diagrams with controls. **Enlarge** keeps the current settings of the live example.
 3. Select **Practice** for the chapter, or the practice link inside a lesson for related exercises. Move between the two lists using **Whole chapter** or **Lesson … only**.
 4. Work from the prompt and any data shown. **Show answer and explanation** displays the result and the reasoning. **Hide solution** removes them. Moving to another page also closes the answer. **Mark complete** is independent of revealing the answer.
-5. **Continue** on the course index goes back to the latest exercise or the section of a lesson you were reading. Progress and bookmarks belong to this browser on this device. Browser storage policies, private browsing and moving the files can affect persistence.
+5. **Continue** on the course index goes back to the latest exercise or the section of a lesson you were reading. Your browser saves your progress locally.
+6. To move your work, choose **Bookmarks → Export**. The JSON file covers all three courses and can contain written answers. Keep it private. On the other device, select **Bookmarks → Import**, choose the file and review the summary. **Import backup** combines bookmarks and completed work. Existing answers and reading positions are kept unless you choose to replace them.
 
 ## Source and coverage
 
@@ -53,6 +54,7 @@ For a shorter review while editing a chapter, substitute its number in both comm
 ```sh
 node tests/check-fundamentals.cjs 4
 node tests/browser-fundamentals.cjs 4
+node tests/browser-backup.cjs
 ```
 
 The browser suite defaults to the local site. `PHYSICS_URL` can specify an absolute URL to the root `index.html`. `WIDTHS=320,375,941,1280` changes the course test widths. Pass `--night` to `browser-fundamentals.cjs` for night mode. Run `node tests/browser-hub.cjs` to check shared navigation, lazy loading, bookmarks and theme changes. `SAMPLES=100` adds seeded trials per adjustable figure in `browser-models.cjs`.
