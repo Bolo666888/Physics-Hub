@@ -23,17 +23,91 @@ window.addEventListener('storage', event => {
   labelThemeToggle();
 });
 
-// Phase-shifted waves fade out before reaching the home page text.
-$('.wave g').innerHTML = Array.from({length: 23}, (_, i) => {
-  const phase = (i - 11) / 11;
-  const points = Array.from({length: 151}, (_, n) => {
-    const x = n * 4;
-    const envelope = Math.exp(-(((x - 325) / 198) ** 2));
-    const y = 113 + 19 * phase + 91 * envelope * Math.sin(x / 51 - 1.3 + phase * 1.75);
-    return x + ',' + y.toFixed(1);
+function initHomeWave() {
+  const intro = $('#home .intro');
+  const wave = intro.querySelector('.wave');
+  const group = wave.querySelector('g');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const radius = 140;
+  const lines = Array.from({length: 23}, (_, i) => {
+    const phase = (i - 11) / 11;
+    const points = Array.from({length: 151}, (_, n) => {
+      const x = n * 4;
+      const envelope = Math.exp(-(((x - 325) / 198) ** 2));
+      const y = 113 + 19 * phase + 91 * envelope * Math.sin(x / 51 - 1.3 + phase * 1.75);
+      return {x, y, dx: 0, dy: 0};
+    });
+    const line = document.createElementNS(wave.namespaceURI, 'polyline');
+    group.append(line);
+    return {line, points};
   });
-  return '<polyline points="' + points.join(' ') + '"/>';
-}).join('');
+
+  let cursor = null;
+  function draw(ease = 1) {
+    let moving = false;
+    for (const {line, points} of lines) {
+      line.setAttribute('points', points.map(point => {
+        const x = cursor ? cursor.x - point.x : 0;
+        const y = cursor ? cursor.y - point.y : 0;
+        // The pull peaks at about 8 SVG units and fades with distance.
+        const pull = 0.13 * Math.exp(-(x * x + y * y) / (radius * radius));
+        const dx = x * pull - point.dx;
+        const dy = y * pull - point.dy;
+        const step = dx * dx + dy * dy < 0.001 ? 1 : ease;
+        if (step < 1) moving = true;
+        point.dx += dx * step;
+        point.dy += dy * step;
+        return (point.x + point.dx).toFixed(1) + ',' + (point.y + point.dy).toFixed(1);
+      }).join(' '));
+    }
+    return moving;
+  }
+  draw();
+
+  let frame = 0;
+  let lastTime = 0;
+  function animate(time) {
+    const elapsed = lastTime ? time - lastTime : 16;
+    lastTime = time;
+    const moving = draw(1 - Math.exp(-elapsed / 75));
+    frame = moving ? requestAnimationFrame(animate) : 0;
+  }
+  function follow(position) {
+    if (!position && !cursor) return;
+    cursor = position;
+    if (!frame) {
+      lastTime = 0;
+      frame = requestAnimationFrame(animate);
+    }
+  }
+  function release() { follow(null); }
+  function reset() {
+    if (!cursor && !frame) return;
+    cancelAnimationFrame(frame);
+    frame = 0;
+    cursor = null;
+    draw();
+  }
+  intro.addEventListener('pointermove', event => {
+    if (event.pointerType !== 'mouse' || reducedMotion.matches) return;
+    const bounds = wave.getBoundingClientRect();
+    if (!bounds.width) return;
+    const scale = wave.viewBox.baseVal.width / bounds.width;
+    const x = (event.clientX - bounds.left) * scale;
+    if (x < -2 * radius) return release();
+    follow({x, y: (event.clientY - bounds.top) * scale});
+  });
+  intro.addEventListener('pointerleave', release);
+  intro.addEventListener('pointercancel', release);
+  window.addEventListener('blur', release);
+  reducedMotion.addEventListener('change', reset);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) reset();
+    }).observe(wave);
+  }
+}
+initHomeWave();
 
 function icon(name) {
   return `<svg class="icon" aria-hidden="true"><use href="#${name}"/></svg>`;
