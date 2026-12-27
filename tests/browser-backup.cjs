@@ -94,6 +94,8 @@ async function makeBackup(browser) {
   assert.deepEqual(file.progress['feynman:read-1-01'], ['1']);
   assert.deepEqual(file.progress['feynman:attempted-2-02'], ['MCQ-01']);
   assert.equal(file.progress['feynman:work-2-02-FRQ-06'], draft);
+  assert.deepEqual(file.progress.recent.lesson, {key: 'fl-1-01-1'});
+  assert.deepEqual(file.progress.recent.questions.map(q => q.key), ['fl-2-02-FRQ-06', 'fl-2-02-MCQ-01', 'fo-1-p13']);
   assert(!/not study data|reading-mode|theme/.test(JSON.stringify(file)));
   const expected = Object.fromEntries(Object.entries(raw).filter(([k]) =>
     !['unrelated', 'physics-hub:theme', 'physics-hub:reading-mode', 'physics-hub:feynman:other'].includes(k)));
@@ -115,6 +117,9 @@ async function transfer(browser, {file, expected}) {
   await p.waitForSelector('#backup-preview', {state: 'hidden'});
   assert.deepEqual(await storage(p), before);
   await preview(p, file);
+  // Priming the AP cache also opened a question on this device.
+  assert(!await p.isChecked('#backup-positions'));
+  await p.check('#backup-positions');
   await accept(p);
   assert.deepEqual(await storage(p), {...before, ...expected});
   assert.equal(await p.locator('#saved .row').count(), 3);
@@ -156,6 +161,7 @@ async function conflicts(browser, {file}) {
     'physics-hub:practice:bem8a-108': 'retry',
     'physics-hub:fundamentals:completed-1': '["p1"]',
     'physics-hub:fundamentals:last': JSON.stringify({n: 1, id: 'l1', focused: false}),
+    'physics-hub:recent': JSON.stringify({lesson: {key: 'fo-1-l1'}, questions: []}),
     'physics-hub:feynman:read-1-01': '["2"]',
     'physics-hub:feynman:attempted-2-02': '["FRQ-01"]',
     'physics-hub:feynman:work-2-02-FRQ-06': '"My newer draft"',
@@ -174,7 +180,7 @@ async function conflicts(browser, {file}) {
   const merged = await storage(p);
   assert.deepEqual(JSON.parse(merged['physics-hub:bookmarks']), ['physics-2', ...file.bookmarks]);
   for (const key of ['unrelated', 'physics-hub:reading-mode', 'physics-hub:feynman:work-2-02-FRQ-06',
-    'physics-hub:fundamentals:last', 'physics-hub:practice:b1-53']) assert.equal(merged[key], initial[key]);
+    'physics-hub:fundamentals:last', 'physics-hub:recent', 'physics-hub:practice:b1-53']) assert.equal(merged[key], initial[key]);
   assert.equal(merged['physics-hub:practice:bem8a-108'], 'complete');
   assert.deepEqual(JSON.parse(merged['physics-hub:fundamentals:completed-1']), ['p1', 'p13']);
   assert.deepEqual(JSON.parse(merged['physics-hub:feynman:read-1-01']), ['2', '1']);
@@ -189,6 +195,7 @@ async function conflicts(browser, {file}) {
   await p.check('#backup-positions');
   await accept(p);
   assert.deepEqual(JSON.parse((await storage(p))['physics-hub:fundamentals:last']), file.progress['fundamentals:last']);
+  assert.deepEqual(JSON.parse((await storage(p))['physics-hub:recent']), file.progress.recent);
   await p.close();
   console.log('Non-destructive merging, progress upgrades and separate conflict choices passed');
 }
@@ -204,6 +211,11 @@ async function rejectedFiles(browser, {file}) {
     'not json', {}, {...file, version: 20}, {...file, bookmarks: ['fl-1-01-FRQ-99']},
     extra({'theme': 'dark'}), extra({'practice:b1-1': 'unknown'}),
     extra({'fundamentals:completed-1': ['p13', 'p300']}),
+    extra({recent: {lesson: {key: 'fo-1-l1', section: 'bad&at=1'}, questions: []}}),
+    extra({recent: {lesson: {key: 'b1-1'}, questions: []}}),
+    extra({recent: {questions: [{key: 'fl-1-01-MCQ-01', url: 'https://example.com'}]}}),
+    extra({recent: {questions: [{key: 'b1-1', category: '9.1'}]}}),
+    extra({recent: {questions: [{key: 'b1-1'}, {key: 'b1-1'}]}}),
     extra({'feynman:recent': {key: '1-01', path: 'https://example.com', label: 'Unknown'}}),
     extra({'feynman:work-1-01-MCQ-01': 'E'}), extra({'feynman:attempted-2-02': 'MCQ-01'})
   ]) {
