@@ -1,6 +1,6 @@
 # AP Physics in Physics Hub
 
-Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a browser. For offline study, keep `index.html`, `app.js`, `backup.js`, `progress.js`, `styles.css`, `progress.css`, `assets/`, `ap/`, `fundamentals/` and `feynman/` together and open `index.html`. No build or sign-in is needed.
+Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a browser. For offline study, keep `index.html`, `app.js`, `lesson-data.js`, `backup.js`, `progress.js`, `styles.css`, `progress.css`, `assets/`, `ap/`, `fundamentals/` and `feynman/` together and open `index.html`. No build or sign-in is needed.
 
 | Course | Units | Lessons | Imported question entries |
 | --- | --- | ---: | ---: |
@@ -12,6 +12,7 @@ Open [the course directory](https://physics-hub-f2h.pages.dev/#ap-physics) in a 
 ## How to study
 
 - The site opens in light mode. Select **Night mode** (the moon beside Search on a phone) to use a dark background. The sun switches back to light mode. This preference is saved in the current browser when storage is available.
+- Use the minutes and difficulty level in the lesson list to plan a study session. The estimate includes reading the worked example. Allow extra time for math help, self-check answers and practice. **About** explains the three levels.
 - In a lesson, select **Reading mode** (the book icon beside Search) to hide the navigation and center the text. Diagrams, hints and worked examples stay interactive. Select **Exit reading mode** or press **Esc** to bring the navigation back. Your browser remembers this choice for lessons across Physics Hub.
 - Start with a lesson. **Math help** reviews the specific math used there. Try the interactive diagram and predict the change before moving its slider. Click the diagram for a larger view.
 - Attempt the worked example on paper. **Show hint**, **Show derivation** and the final self-check’s **Show explanation** open independently. All four courses have these activities in every lesson.
@@ -77,6 +78,7 @@ In Physics C E&M the Unit 10 bank grades question 43 as B because the printed so
 - Use `note` for a clarification needed to attempt a question. Use `guideNote` for an explanation of a discrepancy that should appear only when the learner opens the original guide.
 - In a record, `reading.parts` holds the prompt followed by the choices. `¶` separates paragraphs and `§0§` is the first figure in `reading.art`. Its four pixel coordinates and description refer to `reading.sheet`. The `solution` string separates steps with ` | `. Keep copies with the same `ref` synchronized. Preserve question IDs and lesson order so links and saved items still work.
 - `study.js` renders the pages, filters, sheet notes and reveal controls. `study.css` styles them. `katex/` includes the local typesetter, fonts and license.
+- The shared [lesson data](../lesson-data.js) uses the same keys as bookmarks. Pick a difficulty for each new lesson based on the background it assumes. Use 1 for basic concepts, 2 for combining ideas or multistep calculations and 3 for advanced math or abstract models. After editing lessons in any collection, run `node tests/check-lesson-info.cjs --write` from the site root to refresh the minutes. The estimate uses 180 words per minute plus 1 second per inline formula, 8 per displayed equation and 15 per diagram or table. The browser uses the saved values so it can show previews without opening chapters.
 
 ## Verification
 
@@ -84,6 +86,8 @@ Run these from the website root. The first check uses Node and the files in this
 
 ```sh
 node tests/check-ap.cjs
+node tests/check-lesson-info.cjs
+node tests/browser-lesson-info.cjs
 node tests/browser-progress.cjs
 node tests/browser-backup.cjs
 node tests/browser-ap.cjs --quick
