@@ -123,7 +123,104 @@ const StudyProgress = (() => {
 
   const completable = key => readings.get(key)?.number && !key.startsWith('fl-');
 
+  // These are reading positions, separate from grades and daily history.
+  // Store catalog keys only, never arbitrary URLs, search terms or answers.
+  const recentLimit = 3;
+  function validPosition(position, lesson) {
+    if (typeof position?.key !== 'string') return false;
+    const {key, source, category, focused, section} = position;
+    const item = lesson ? readings.get(key) : question(key);
+    if (!item) return false;
+    const fields = ['key'];
+    if (item.unit) {
+      fields.push('source', 'category');
+      if (source !== undefined && (apUnits.get(source)?.slug !== item.course.id ||
+          question(source).auto !== item.auto)) return false;
+      if (category !== undefined && !AP_TOPICS[source || key].includes(category)) return false;
+    } else if (item.course.id === 'fundamentals') {
+      fields.push('focused');
+      if (focused !== undefined && typeof focused !== 'boolean') return false;
+      if (lesson) fields.push('section');
+      if (section !== undefined && (typeof section !== 'string' || !/^\w{0,64}$/.test(section))) return false;
+    }
+    return Object.keys(position).every(field => fields.includes(field));
+  }
+
+  function validRecent(value) {
+    return Array.isArray(value?.questions) && value.questions.length <= recentLimit &&
+      Object.keys(value).every(key => key === 'lesson' || key === 'questions') &&
+      (!Object.hasOwn(value, 'lesson') || validPosition(value.lesson, true)) &&
+      value.questions.every(position => validPosition(position, false)) &&
+      new Set(value.questions.map(q => q.key)).size === value.questions.length;
+  }
+
+  function positions() {
+    const recent = studyStore.read('recent');
+    // The tab-only store returns its original object. Work on a fresh list
+    // so drawing the homepage never changes a stored reading position.
+    return validRecent(recent) ? {...recent, questions: [...recent.questions]} : {questions: []};
+  }
+
+  // Older backups and work from before the homepage update can fill empty
+  // slots. Never infer an order from undated completion marks.
+  function recentWork() {
+    const result = positions();
+    if (result.lesson && result.questions.length === recentLimit) return result;
+    const visits = [];
+    for (const name of studyStore.names()) {
+      if (!name.startsWith('history:')) continue;
+      const key = name.slice(8);
+      if (readings.has(key) ? result.lesson :
+          result.questions.length === recentLimit || result.questions.some(q => q.key === key)) continue;
+      const event = readHistory(key).at(-1);
+      if (event) visits.push({key, ...event});
+    }
+    for (const {key, source, topic} of visits.sort((a, b) => b.at - a.at)) {
+      if (readings.has(key)) result.lesson ??= {key};
+      else if (result.questions.length < recentLimit) {
+        const position = {key};
+        if (source) position.source = source;
+        const number = readings.get(topic)?.number;
+        if (apUnits.get(source || key)?.number === parseInt(number, 10)) position.category = number;
+        result.questions.push(position);
+      }
+      if (result.lesson && result.questions.length === recentLimit) break;
+    }
+    // Old reader positions can include an ungraded question or a diagram.
+    const last = studyStore.read('fundamentals:last');
+    if (last && Number.isInteger(last.n) && typeof last.id === 'string') {
+      const key = 'fo-' + last.n + '-' + last.id;
+      const position = {key, focused: last.focused};
+      if (readings.has(key)) {
+        position.section = last.at;
+        if ((!result.lesson || result.lesson.key === key) && validPosition(position, true)) result.lesson = position;
+      } else if (validPosition(position, false)) {
+        const index = result.questions.findIndex(q => q.key === key);
+        if (index >= 0) result.questions[index] = position;
+        else if (result.questions.length < recentLimit) result.questions.push(position);
+      }
+    }
+    const fl = studyStore.read('feynman:recent');
+    if (typeof fl?.path === 'string' && typeof fl.key === 'string') {
+      const chapter = 'fl-' + fl.key;
+      const key = fl.path === readings.get(chapter)?.url ? chapter : chapter + '-' + fl.path.split('/').at(-1);
+      if (readings.get(key)?.url === fl.path) result.lesson ??= {key};
+      else if (result.questions.length < recentLimit && !result.questions.some(q => q.key === key) &&
+          question(key)?.url === fl.path) result.questions.push({key});
+    }
+    return result;
+  }
+
+  function visit(key, options) {
+    const recent = positions();
+    const position = {key, ...options};
+    if (readings.has(key)) recent.lesson = position;
+    else recent.questions = [position, ...recent.questions.filter(q => q.key !== key)].slice(0, recentLimit);
+    studyStore.write('recent', recent);
+  }
+
   function category(name, value) {
+    if (name === 'recent' && validRecent(value)) return 'positions';
     if (!Array.isArray(value)) return;
     if (name === 'lessons' && value.every(completable)) return 'lessons';
     if (!name.startsWith('history:') || !value.length) return;
@@ -145,7 +242,8 @@ const StudyProgress = (() => {
     }).sort((a, b) => a.at - b.at);
   }
 
-  function lesson(key, before) {
+  function lesson(key, before, options) {
+    visit(key, options);
     record(key, 'opened');
     if (!before) return; // Feynman already has its own section controls.
     const controls = document.createElement('div');
@@ -210,10 +308,24 @@ const StudyProgress = (() => {
     refresh();
   }
 
+  function completedLessons() {
+    const complete = new Set(list('lessons').filter(completable));
+    if (window.Feynman) {
+      for (const chapter of Object.keys(FeynmanCatalog)) {
+        for (const id of list('feynman:read-' + chapter)) {
+          if (typeof id !== 'string') continue;
+          const key = 'fl-' + chapter + '-' + id;
+          if (readings.get(key)?.number) complete.add(key);
+        }
+      }
+    }
+    return complete;
+  }
+
   // Imported work from before history was introduced has no reliable date.
   // Keep it accessible, without crediting it to the day it was imported.
   function savedWork() {
-    const complete = new Set(list('lessons').filter(completable));
+    const complete = completedLessons();
     const marks = new Map();
     const logs = new Map();
     for (const name of studyStore.names()) {
@@ -227,7 +339,7 @@ const StudyProgress = (() => {
         if (apUnits.has(key) && (mark === 'complete' || mark === 'retry')) marks.set(key, mark);
       } else {
         const book = /^fundamentals:completed-([1-9]\d?)$/.exec(name);
-        const lectures = /^feynman:(read|attempted)-([123]-\d{2})$/.exec(name);
+        const lectures = /^feynman:attempted-([123]-\d{2})$/.exec(name);
         if (book) {
           for (const id of list(name)) {
             if (typeof id !== 'string') continue;
@@ -237,10 +349,7 @@ const StudyProgress = (() => {
         } else if (lectures) {
           for (const id of list(name)) {
             if (typeof id !== 'string') continue;
-            const key = 'fl-' + lectures[2] + '-' + id;
-            if (lectures[1] === 'read') {
-              if (readings.get(key)?.number) complete.add(key);
-            } else if (window.Feynman?.validQuestion(lectures[2], id)) marks.set(key, 'reviewed');
+            if (window.Feynman?.validQuestion(lectures[1], id)) marks.set('fl-' + lectures[1] + '-' + id, 'reviewed');
           }
         }
       }
@@ -249,21 +358,31 @@ const StudyProgress = (() => {
   }
 
   const groups = [
-    {id: 'ap-physics', name: 'AP Physics', ids: Object.keys(AP_COURSES)},
-    {id: 'fundamentals', name: 'Fundamentals of Physics', ids: ['fundamentals']},
-    {id: 'feynman', name: 'The Feynman Lectures', ids: ['feynman']}
+    {id: 'ap-physics', name: 'AP Physics', short: 'AP Physics', ids: Object.keys(AP_COURSES)},
+    {id: 'fundamentals', name: 'Fundamentals of Physics', short: 'Fundamentals', ids: ['fundamentals']},
+    {id: 'feynman', name: 'The Feynman Lectures', short: 'Feynman', ids: ['feynman']}
   ];
 
-  function summarize({complete, marks, logs}, filter) {
-    const visible = groups.flatMap(group => {
+  function libraries(complete, filter) {
+    const counts = new Map();
+    for (const key of complete) {
+      const {course} = readings.get(key);
+      counts.set(course, (counts.get(course) || 0) + 1);
+    }
+    return groups.flatMap(group => {
       const entries = group.ids.filter(id => courses.has(id) && (!filter || filter === group.id || filter === id))
         .map(id => courses.get(id));
       if (!entries.length) return [];
       const single = entries.length === 1;
       return [{...group, entries, name: single ? entries[0].name : group.name,
         url: single ? entries[0].url : '#' + group.id, start: entries[0].start, image: entries[0].image,
-        done: 0, total: entries.reduce((count, c) => count + c.total, 0)}];
+        done: entries.reduce((sum, c) => sum + (counts.get(c) || 0), 0),
+        total: entries.reduce((sum, c) => sum + c.total, 0)}];
     });
+  }
+
+  function summarize({complete, marks, logs}, filter) {
+    const visible = libraries(complete, filter);
     const history = [];
     const days = new Map();
     const lessons = [];
@@ -277,7 +396,6 @@ const StudyProgress = (() => {
       const events = logs.get(key) || [];
       const mark = marks.get(key);
       if (reading && complete.has(key)) {
-        group.done++;
         lessons.push({item, at: events.findLast(event => event.action === 'completed')?.at || 0});
       }
       if (!events.length) {
@@ -386,6 +504,73 @@ const StudyProgress = (() => {
     // An AP question can cover several topics, including a review from
     // another unit. Only the current unit's own topics are valid filters.
     return item.unit === parseInt(topic?.number, 10) ? item.url + '?category=' + topic.number : item.url;
+  }
+
+  function resumeUrl(item, position) {
+    const params = new URLSearchParams();
+    if (position.category) params.set('category', position.category);
+    if (position.focused) params.set('set', 'lesson');
+    if (position.section) params.set('at', position.section);
+    return item.url + (params.size ? '?' + params : '');
+  }
+
+  function resumeLink(position) {
+    if (!position) return '<p>Your last lesson will appear here.</p>';
+    const lesson = readings.get(position.key);
+    const item = lesson || question(position.source || position.key);
+    let course = item.course.name;
+    if (item.number) course += ' · ' + item.number;
+    else if (lesson) course = items.get(item.key).group;
+    return `<a class="${item.course.id}" href="${esc(resumeUrl(item, position))}">
+        <span class="progress-meta">${esc(course)}</span>
+        <strong>${esc(item.title)}</strong>
+        <span class="cta">Resume ${lesson ? 'lesson' : 'question'} ${icon('arrow')}</span>
+      </a>`;
+  }
+
+  function recentQuestion(position) {
+    const item = question(position.source || position.key);
+    const {course, key, label} = item;
+    let name;
+    if (item.unit) {
+      const short = course.id === 'electricity' ? 'AP Physics C: E&M' : course.name;
+      const prompt = label.replace('Question bank · ', '').replace('Progress check', 'Check').replace('Practice exam', 'Exam');
+      name = short + ' · Unit ' + item.unit + ' · ' + prompt;
+    } else if (course.id === 'fundamentals') {
+      name = 'Fundamentals · Ch. ' + key.split('-')[1] + ' · ' + label;
+    } else {
+      const [, volume, chapter] = key.split('-');
+      name = 'Feynman ' + 'I'.repeat(+volume) + ' · Ch. ' + Number(chapter) + ' · ' + label;
+    }
+    return `<li><a class="${course.id}" href="${esc(resumeUrl(item, position))}">
+        <span>${esc(name)}</span>${icon('chevron')}</a></li>`;
+  }
+
+  function home() {
+    const panel = $('#continue-studying');
+    const {lesson, questions} = recentWork();
+    const complete = completedLessons();
+    panel.hidden = !lesson && !questions.length && !complete.size;
+    if (panel.hidden) {
+      for (const content of panel.querySelectorAll('.continue-lesson, ul')) content.replaceChildren();
+      return;
+    }
+    const focused = panel.contains(document.activeElement) && document.activeElement.hash;
+    const others = lesson ? questions : questions.slice(1);
+    $('.continue-lesson').innerHTML = resumeLink(lesson || questions[0]);
+    $('.continue-practice').hidden = !others.length;
+    $('.continue-practice ul').innerHTML = others.map(recentQuestion).join('');
+    $('.continue-progress ul').innerHTML = libraries(complete).map(group => `
+      <li><a href="#progress/${group.id}" class="${group.id}"
+          aria-label="${group.short} ${group.done} of ${group.total} lessons completed">
+        <span>${group.short}</span>
+        <span class="progress-track" aria-hidden="true">${group.done ? `<i style="width:${100 * group.done / group.total}%"></i>` : ''}</span>
+        <span>${group.done} of ${group.total}</span>
+      </a></li>`).join('');
+    if (focused) {
+      const link = [...panel.querySelectorAll('a')].find(a => a.hash === focused);
+      (link || $('.continue-progress h3 a')).focus({preventScroll: true});
+    }
   }
 
   function accuracy() {
@@ -592,13 +777,16 @@ const StudyProgress = (() => {
     });
     let frame;
     window.addEventListener('storage', event => {
-      if ($('#progress').hidden || (event.key && !/^physics-hub:(history:|practice:|lessons$|fundamentals:completed-|feynman:(read|attempted)-)/.test(event.key))) return;
+      if ($('#progress').hidden && $('#home').hidden) return;
+      if ($('#home').hidden && event.key === 'physics-hub:recent') return;
+      if (event.key && !/^physics-hub:(recent$|history:|practice:|lessons$|fundamentals:completed-|feynman:(read|attempted)-)/.test(event.key)) return;
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
+        if (!$('#home').hidden) home();
         if (!$('#progress').hidden) render(selector.value, true);
       });
     });
   }
 
-  return {init, render, record, lesson, selfCheck, category, mergeHistory};
+  return {init, render, home, visit, record, lesson, selfCheck, category, mergeHistory};
 })();

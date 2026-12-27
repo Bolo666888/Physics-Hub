@@ -76,7 +76,7 @@
   }
 
   function category(name, value) {
-    if (name === 'lessons' || name.startsWith('history:')) return StudyProgress.category(name, value);
+    if (name === 'recent' || name === 'lessons' || name.startsWith('history:')) return StudyProgress.category(name, value);
     const [course, key, extra] = name.split(':');
     if (!key || extra !== undefined) return;
     if (course === 'practice' && Object.hasOwn(AP_TOPICS, key) &&
@@ -94,7 +94,7 @@
     const bookmarks = [...readBookmarks()].filter(knownBookmark);
     const progress = {};
     for (const name of [...studyStore.names()].sort()) {
-      if (name !== 'lessons' && !/^(practice|fundamentals|feynman|history):/.test(name)) continue;
+      if (name !== 'recent' && name !== 'lessons' && !/^(practice|fundamentals|feynman|history):/.test(name)) continue;
       const value = studyStore.read(name);
       if (category(name, value)) progress[name] = value;
     }
